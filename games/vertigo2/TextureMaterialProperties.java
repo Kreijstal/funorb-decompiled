@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ui {
+final class TextureMaterialProperties {
     short field_f;
     static UiPanel field_b;
     boolean field_c;
@@ -168,7 +168,7 @@ final class ui {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > -100) {
-            ui.a(-32, -26, -60, -33, 84, -75, 106, 100, 13);
+            TextureMaterialProperties.a(-32, -26, -60, -33, 84, -75, 106, 100, 13);
           }
           stackIn_10_0 = (null != DiskCacheWorker.field_m) && (DiskCacheWorker.field_m.canUseAdaptiveSize(false));
           return stackIn_10_0;
@@ -239,13 +239,13 @@ final class ui {
           }
           if (2 == field_g &&
             !ByteStorage.a((byte) 127)) {
-            if (!c.a(sm.field_Kb, (byte) -125)) {
+            if (!AccountNameLoginRequest.a(sm.field_Kb, (byte) -125)) {
               var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, RandomAccessCacheFile.field_b, param0 ^ 410);
               if (var10 != 0) {
-                var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, qo.field_E, 91);
+                var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, ShapeDrawingTextureFilter.field_E, 91);
               }
             } else {
-              var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, qo.field_E, 91);
+              var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, ShapeDrawingTextureFilter.field_E, 91);
             }
             if (BufferedSocket.field_a) {
               ByteStorage.a((byte) -114, (String) (var2), 2, (String) null, 0, (String) null);
@@ -278,11 +278,11 @@ final class ui {
               }
             } else {
               if (0 == var6) {
-                if (gd.field_j == null &&
+                if (BezierTexturePrimitive.field_j == null &&
                   IndexedSpriteState.field_i) {
                   var4 = "[" + SpriteState.field_A + "] ";
                 }
-                if (gd.field_j != null) {
+                if (BezierTexturePrimitive.field_j != null) {
                   boolean decompiledSharedTail0 = (!(ViewportSizingController.field_t) ||
                     null == LoginCredentialRequest.field_a);
                   if (!decompiledSharedTail0) {
@@ -290,12 +290,12 @@ final class ui {
                     decompiledSharedTail0 = (var10 != 0);
                   }
                   if (decompiledSharedTail0) {
-                    var4 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{gd.field_j.field_Nb}, ie.field_Rb, param0 ^ 411) + "] ";
+                    var4 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, ie.field_Rb, param0 ^ 411) + "] ";
                   }
                   var6 = 1;
                 }
               }
-              if (tb.a((byte) 118)) {
+              if (ArchiveTextureSource.a((byte) 118)) {
                 stackIn_59_0 = ": ";
               } else {
                 stackIn_59_0 = "<img=3>: ";
@@ -316,7 +316,7 @@ final class ui {
                 var4 = "<col=999999>" + var4 + ah.field_k + "</col>";
               }
               var9 = GameKeyHandler.field_f.stringWidth(var4);
-              if (!tb.a((byte) 122)) {
+              if (!ArchiveTextureSource.a((byte) 122)) {
                 if (dj.field_d.field_pb &&
                   var9 > (-dj.field_d.field_ob + PacketBuffer.field_n)) {
                   if (!MusicPatchNode.field_r) {

@@ -876,7 +876,7 @@ final class LevelSimulation {
             stackIn_17_0 = 0;
           } else {
             if (this.field_n > 10) {
-              stackIn_17_0 = (jq.a((byte) 29) < 10) ? 1 : 0;
+              stackIn_17_0 = (TextureDrawingPrimitive.a((byte) 29) < 10) ? 1 : 0;
             } else {
               stackIn_17_0 = 0;
             }
@@ -907,7 +907,7 @@ final class LevelSimulation {
                   if (var7 != 3) {
                     if (4 == var7) {
                       if (this.field_n > 10 &&
-                        jq.a((byte) 29) < 10) {
+                        TextureDrawingPrimitive.a((byte) 29) < 10) {
                         this.field_e = 7;
                         if (!this.field_C &&
                           param4) {
@@ -934,7 +934,7 @@ final class LevelSimulation {
                   } else {
                     if (!this.field_C &&
                       this.field_n > 10 &&
-                      jq.a((byte) 29) < 10) {
+                      TextureDrawingPrimitive.a((byte) 29) < 10) {
                       if (this.field_w == 0) {
                         ln.field_d.a(2, false);
                         lc.field_d = false;
@@ -956,7 +956,7 @@ final class LevelSimulation {
               } else {
                 if (0 == this.field_w) {
                   if (this.field_n > 10 &&
-                    jq.a((byte) 29) < 10 &&
+                    TextureDrawingPrimitive.a((byte) 29) < 10 &&
                     !this.field_f[0].isMovingDownward(-1)) {
                     this.field_e = 7;
                     if (!this.field_C &&
@@ -1300,7 +1300,7 @@ final class LevelSimulation {
             gi.field_u = var4Lifetime1 + 8768;
             ProxySocketConnector.field_e = 5180;
             RichTextWidget.field_R = 617;
-            c.field_h = 9170;
+            AccountNameLoginRequest.field_h = 9170;
             var3_int++;
           }
           this.field_L = param1.field_L;

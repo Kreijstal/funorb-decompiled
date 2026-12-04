@@ -71,7 +71,7 @@ final class j extends IntrusiveNode {
           while (true) {
             if (0 > m.field_A) {
               SoundCache.field_f.position = 0;
-              if (!c.a(1, (byte) -104)) {
+              if (!AccountNameLoginRequest.a(1, (byte) -104)) {
                 return false;
               }
               m.field_A = SoundCache.field_f.readCipheredByte((byte) 35);

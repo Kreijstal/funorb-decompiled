@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class g {
-    static ve field_f;
+    static QuickChatParameterType field_f;
     int field_d;
     int field_c;
     int field_a;
@@ -18,7 +18,7 @@ final class g {
         if (param1 == -25349) {
           return var3;
         }
-        field_f = (ve) null;
+        field_f = (QuickChatParameterType) null;
         return var3;
     }
 
@@ -76,7 +76,7 @@ final class g {
         if (param0 != -10) {
           return;
         }
-        ui.field_g = 0;
+        TextureMaterialProperties.field_g = 0;
         nb.h(param0 - 14819);
     }
 
@@ -179,7 +179,7 @@ final class g {
             uh.field_Xb = null;
             ProgressDialog.field_eb.clear(0);
             ml.field_z = 0;
-            jq.field_e = 0;
+            TextureDrawingPrimitive.field_e = 0;
             DiskCacheWorker.field_l = 0;
             WidgetWrapper.field_D.clear(0);
             SectorCacheStore.field_f = false;
@@ -225,7 +225,7 @@ final class g {
                 uh.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
                 ml.field_z = 0;
-                jq.field_e = 0;
+                TextureDrawingPrimitive.field_e = 0;
                 DiskCacheWorker.field_l = 0;
                 WidgetWrapper.field_D.clear(0);
                 SectorCacheStore.field_f = false;
@@ -252,7 +252,7 @@ final class g {
                 uh.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
                 ml.field_z = 0;
-                jq.field_e = 0;
+                TextureDrawingPrimitive.field_e = 0;
                 DiskCacheWorker.field_l = 0;
                 WidgetWrapper.field_D.clear(0);
                 SectorCacheStore.field_f = false;
@@ -273,7 +273,7 @@ final class g {
               uh.field_Xb = null;
               ProgressDialog.field_eb.clear(0);
               ml.field_z = 0;
-              jq.field_e = 0;
+              TextureDrawingPrimitive.field_e = 0;
               DiskCacheWorker.field_l = 0;
               WidgetWrapper.field_D.clear(0);
               SectorCacheStore.field_f = false;
@@ -314,7 +314,7 @@ final class g {
                 uh.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
                 ml.field_z = 0;
-                jq.field_e = 0;
+                TextureDrawingPrimitive.field_e = 0;
                 DiskCacheWorker.field_l = 0;
                 WidgetWrapper.field_D.clear(0);
                 SectorCacheStore.field_f = false;
@@ -344,7 +344,7 @@ final class g {
               uh.field_Xb = null;
               ProgressDialog.field_eb.clear(0);
               ml.field_z = 0;
-              jq.field_e = 0;
+              TextureDrawingPrimitive.field_e = 0;
               DiskCacheWorker.field_l = 0;
               WidgetWrapper.field_D.clear(0);
               SectorCacheStore.field_f = false;
@@ -362,7 +362,7 @@ final class g {
                 uh.field_Xb = null;
                 ProgressDialog.field_eb.clear(0);
                 ml.field_z = 0;
-                jq.field_e = 0;
+                TextureDrawingPrimitive.field_e = 0;
                 DiskCacheWorker.field_l = 0;
                 WidgetWrapper.field_D.clear(0);
                 SectorCacheStore.field_f = false;
@@ -392,7 +392,7 @@ final class g {
             uh.field_Xb = null;
             ProgressDialog.field_eb.clear(0);
             ml.field_z = 0;
-            jq.field_e = 0;
+            TextureDrawingPrimitive.field_e = 0;
             DiskCacheWorker.field_l = 0;
             WidgetWrapper.field_D.clear(0);
             SectorCacheStore.field_f = false;
@@ -418,7 +418,7 @@ final class g {
     }
 
     static {
-        field_f = new ve(0, 2, 2, 1);
+        field_f = new QuickChatParameterType(0, 2, 2, 1);
         field_e = "You are invited to <%0>'s game.";
         field_b = "Seriously offensive language";
     }

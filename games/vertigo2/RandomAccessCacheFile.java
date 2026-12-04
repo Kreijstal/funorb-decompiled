@@ -9,7 +9,7 @@ final class RandomAccessCacheFile {
     private long field_a;
     private long field_e;
     static tj field_f;
-    static ve field_g;
+    static QuickChatParameterType field_g;
     static ArgbSprite field_j;
     static byte[] field_i;
     static la field_c;
@@ -55,7 +55,7 @@ final class RandomAccessCacheFile {
 
     final void close(int param0) throws IOException {
         if (param0 != 0) {
-          field_g = (ve) null;
+          field_g = (QuickChatParameterType) null;
         }
         if (this.field_d != null) {
           this.field_d.close();
@@ -142,7 +142,7 @@ final class RandomAccessCacheFile {
         int var0 = 0;
         field_h = 0;
         field_f = new tj();
-        field_g = new ve(10, 2, 2, 0);
+        field_g = new QuickChatParameterType(10, 2, 2, 0);
         field_i = new byte[4096];
         for (var0 = 0; var0 < 4096; var0++) {
           field_i[var0] = (byte)-56;

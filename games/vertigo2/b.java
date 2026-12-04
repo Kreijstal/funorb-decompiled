@@ -85,7 +85,7 @@ final class b {
     final void a(int param0) {
         String var3 = null;
         int var4 = Vertigo2.field_L ? 1 : 0;
-        if (null != gd.field_j) {
+        if (null != BezierTexturePrimitive.field_j) {
           if (param0 == 2) {
             return;
           }
@@ -497,7 +497,7 @@ final class b {
           this.field_j = -69;
           return;
         }
-        if (null == gd.field_j) {
+        if (null == BezierTexturePrimitive.field_j) {
           if (param0 == 0) {
             return;
           }
@@ -515,17 +515,17 @@ final class b {
         var4 = eq.a(this.field_o, (byte) 84);
         var5 = this.a(true);
         if (var4 != null) {
-          if (!gd.field_j.field_kc) {
+          if (!BezierTexturePrimitive.field_j.field_kc) {
             this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, vi.field_s, -126), 1, 0);
           } else {
-            if (gd.field_j.field_Yb >= 0) {
+            if (BezierTexturePrimitive.field_j.field_Yb >= 0) {
               this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, vi.field_s, -126), 1, 0);
             }
           }
         } else {
           if (var7 != null &&
-            gd.field_j.field_vc &&
-            gd.field_j.field_Qb < gd.field_j.field_uc) {
+            BezierTexturePrimitive.field_j.field_vc &&
+            BezierTexturePrimitive.field_j.field_Qb < BezierTexturePrimitive.field_j.field_uc) {
             if (var7.field_Yb) {
               this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, kh.field_a, param0 ^ -118), 1, 0);
             } else {
@@ -556,7 +556,7 @@ final class b {
           return true;
         }
         if (0 == param0) {
-          ui.a(this.field_o, param1, (byte) 103);
+          TextureMaterialProperties.a(this.field_o, param1, (byte) 103);
           return true;
         }
         if (1 == param0) {

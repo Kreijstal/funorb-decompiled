@@ -39,7 +39,7 @@ final class in {
         if (!param9 && (DraggableWidgetContainer.field_G != SoftwareRasterizer.field_e ||
           SoftwareRasterizer.field_j != om.field_D) && (SoftwareRasterizer.field_j == TextLayout.field_g.field_d &&
           TextLayout.field_g.field_i == SoftwareRasterizer.field_e)) {
-          if (null != gd.field_j) {
+          if (null != BezierTexturePrimitive.field_j) {
             BlastDebrisBatch.layoutLobbyPanels(param8 ^ -66, false);
           } else {
             if (MultiplayerRejectionOverlayState.field_d != null) {
@@ -70,7 +70,7 @@ final class in {
           gj.a(param0, param5, param9, param8 ^ -66, param3);
         }
         if (BufferedRandomAccessFile.field_g &&
-          gd.field_j.field_Qb >= gd.field_j.field_uc) {
+          BezierTexturePrimitive.field_j.field_Qb >= BezierTexturePrimitive.field_j.field_uc) {
           BufferedRandomAccessFile.field_j.field_lb = false;
           ja.field_f.field_Lb.field_S = ProgressDialog.field_db;
           DelegatingCanvas.a(0, ja.field_f.field_Nb);

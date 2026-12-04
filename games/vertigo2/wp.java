@@ -16,7 +16,7 @@ final class wp {
         if (param1 < 72) {
           return (Sprite[]) null;
         }
-        return nr.a(param3, 1, param2, param0, -33);
+        return CachedMaterialTextureSource.a(param3, 1, param2, param0, -33);
     }
 
     public static void resetStaticState(int param0) {

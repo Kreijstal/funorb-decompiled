@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-class c extends LoginCredentialRequest {
+class AccountNameLoginRequest extends LoginCredentialRequest {
     private long field_g;
     static String field_i;
     static String field_f;
@@ -38,12 +38,12 @@ class c extends LoginCredentialRequest {
         }
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentials(PacketBuffer param0, int param1) {
         try {
           param0.writeLong((byte) -126, this.field_g);
           if (param1 != 47) {
             PacketBuffer var4 = (PacketBuffer) null;
-            this.a((PacketBuffer) null, 82);
+            this.writeCredentials((PacketBuffer) null, 82);
           }
           param0.writeBase38Name(param1 ^ 47, this.field_d);
         } catch (RuntimeException runtimeException) {
@@ -90,7 +90,7 @@ class c extends LoginCredentialRequest {
             rm.b((byte) 114);
           }
           if (param1 != -104) {
-            c.a(-128, -125);
+            AccountNameLoginRequest.a(-128, -125);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {
@@ -100,7 +100,7 @@ class c extends LoginCredentialRequest {
         }
     }
 
-    tq a(byte param0) {
+    tq getLoginRequestType(byte param0) {
         if (param0 != -83) {
           return (tq) null;
         }
@@ -129,7 +129,7 @@ class c extends LoginCredentialRequest {
           var2 = var3 * var3 * 8192 / 1100;
         }
         if (param1 != -3797) {
-          c.a(-62, -13);
+          AccountNameLoginRequest.a(-62, -13);
         }
         var4 = 1;
         var5 = 0;
@@ -182,7 +182,7 @@ class c extends LoginCredentialRequest {
         field_i = null;
         field_f = null;
         if (param0 < 113) {
-          c.a(-58, -80);
+          AccountNameLoginRequest.a(-58, -80);
         }
     }
 
@@ -244,7 +244,7 @@ class c extends LoginCredentialRequest {
         }
     }
 
-    c(long param0, String param1) {
+    AccountNameLoginRequest(long param0, String param1) {
         try {
           this.field_d = param1;
           this.field_g = param0;

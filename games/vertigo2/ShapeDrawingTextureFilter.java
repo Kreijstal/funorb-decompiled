@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qo extends TextureOperator {
-    private jq[] field_z;
+final class ShapeDrawingTextureFilter extends TextureOperator {
+    private TextureDrawingPrimitive[] field_z;
     static IntrusiveDeque field_B;
     static Model field_A;
     static Sprite field_y;
     static String field_E;
     static lb field_D;
 
-    public qo() {
+    public ShapeDrawingTextureFilter() {
         super(0, true);
     }
 
@@ -47,7 +47,7 @@ final class qo extends TextureOperator {
           var5 = aa.field_Vb;
           var29 = new int[var5][var4];
           var30 = this.field_v.a(0);
-          this.a(17989, var29);
+          this.renderTexturePrimitives(17989, var29);
           for (var8 = 0; var8 < aa.field_Vb; var8++) {
             var32 = var29[var8];
             var31 = var30[var8];
@@ -79,24 +79,24 @@ final class qo extends TextureOperator {
         var7 = Vertigo2.field_L ? 1 : 0;
         try {
           if (param1 == 0) {
-            this.field_z = new jq[param2.readUnsignedByte(param0 - 121)];
+            this.field_z = new TextureDrawingPrimitive[param2.readUnsignedByte(param0 - 121)];
             for (var4_int = 0; var4_int < this.field_z.length; var4_int++) {
               var5 = param2.readUnsignedByte(-11);
               var6 = var5;
               if (var6 != 0) {
                 if (var6 == 1) {
-                  this.field_z[var4_int] = (jq) ((Object) FrameTimer.a(param2, 46));
+                  this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) FrameTimer.a(param2, 46));
                 } else {
                   if (var6 == 2) {
-                    this.field_z[var4_int] = (jq) ((Object) td.a(false, param2));
+                    this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) td.a(false, param2));
                   } else {
                     if (var6 == 3) {
-                      this.field_z[var4_int] = (jq) ((Object) EllipsePrimitiveDecoder.decodeEllipsePrimitive((byte) 104, param2));
+                      this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) EllipsePrimitiveDecoder.decodeEllipsePrimitive((byte) 104, param2));
                     }
                   }
                 }
               } else {
-                this.field_z[var4_int] = (jq) ((Object) lb.a(param2, (byte) 92));
+                this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) lb.a(param2, (byte) 92));
               }
             }
           } else {
@@ -106,7 +106,7 @@ final class qo extends TextureOperator {
             }
           }
           if (param0 != 110) {
-            this.a(12, (int[][]) null);
+            this.renderTexturePrimitives(12, (int[][]) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -130,16 +130,16 @@ final class qo extends TextureOperator {
         int[] var4 = this.field_x.a(param0, (byte) 98);
         int[] var3 = var4;
         if (this.field_x.field_i) {
-          this.a(17989, this.field_x.a(100));
+          this.renderTexturePrimitives(17989, this.field_x.a(100));
         }
         return var4;
     }
 
-    private final void a(int param0, int[][] param1) {
+    private final void renderTexturePrimitives(int param0, int[][] param1) {
         int var5 = 0;
         int var3_int = 0;
         int var4 = 0;
-        jq var6 = null;
+        TextureDrawingPrimitive var6 = null;
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
@@ -164,13 +164,13 @@ final class qo extends TextureOperator {
               var8 = var6.field_a;
               if (var7 < 0) {
                 if (var8 >= 0) {
-                  var6.a(var4, var3_int, 45);
+                  var6.drawScaledOutline(var4, var3_int, 45);
                 }
               } else {
                 if (var8 < 0) {
-                  var6.a(var4, (byte) -117, var3_int);
+                  var6.drawScaledFill(var4, (byte) -117, var3_int);
                 } else {
-                  var6.b(var3_int, (byte) 124, var4);
+                  var6.drawScaledFillAndOutline(var3_int, (byte) 124, var4);
                 }
               }
             }

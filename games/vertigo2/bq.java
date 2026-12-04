@@ -154,7 +154,7 @@ final class bq extends TextureOperator {
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_jp = GameKeyHandler.field_b[var3];
             var4_ref_jp.a((byte) 117);
-            c.a(var3, -3797);
+            AccountNameLoginRequest.a(var3, -3797);
             var5 = var4_ref_jp.field_D + var4_ref_jp.field_S >> 1;
             var6 = var4_ref_jp.field_E + var4_ref_jp.field_t >> 1;
             var7 = var4_ref_jp.field_B + var4_ref_jp.field_k >> 1;
@@ -202,7 +202,7 @@ final class bq extends TextureOperator {
             }
             var21[var16] = -2147483648;
             var17 = GameKeyHandler.field_b[var16];
-            c.a(var16, -3797);
+            AccountNameLoginRequest.a(var16, -3797);
             for (var18 = 0; var18 < 3; var18++) {
               ba.field_g[var18] = ba.field_g[var18] + LevelTile.field_j[var15][var18];
             }

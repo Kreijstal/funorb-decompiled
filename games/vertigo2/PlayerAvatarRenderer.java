@@ -426,7 +426,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                         this.field_i = vl.field_a[12][this.field_m];
                       }
                     }
-                    FullscreenNoticeType.field_e[2] = ui.field_e;
+                    FullscreenNoticeType.field_e[2] = TextureMaterialProperties.field_e;
                     FullscreenNoticeType.field_e[0] = this.field_h;
                     FullscreenNoticeType.field_e[1] = this.field_i;
                     this.field_h = new Model(FullscreenNoticeType.field_e, 3);
@@ -470,7 +470,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                     break;
                   case 10:
                     this.requestAvatarAnimation(10, (byte) -36);
-                    FullscreenNoticeType.field_e[1] = qo.field_A;
+                    FullscreenNoticeType.field_e[1] = ShapeDrawingTextureFilter.field_A;
                     FullscreenNoticeType.field_e[0] = this.field_h;
                     var5 = 1;
                     this.field_h = new Model(FullscreenNoticeType.field_e, 2);

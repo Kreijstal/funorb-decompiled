@@ -158,7 +158,7 @@ final class pp extends IntrusiveNode {
           RuntimeException var2_ref2 = null;
           var7 = Vertigo2.field_L ? 1 : 0;
           try {
-            if (tb.field_b) {
+            if (ArchiveTextureSource.field_b) {
               return true;
             }
             try {

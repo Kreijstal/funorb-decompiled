@@ -31,7 +31,7 @@ final class so extends TextureOperator {
           ArchiveSourceManager.field_c = param5;
           RadialSelectorWidget.field_N = -1L;
           ol.field_A = param5.length;
-          gd.field_j = null;
+          BezierTexturePrimitive.field_j = null;
           qc.field_w = new byte[(FullscreenStatusDialog.field_Z + 7) / 8];
           qn.field_q = false;
           MultiplayerRejectionOverlayState.field_d = null;
@@ -57,8 +57,8 @@ final class so extends TextureOperator {
           if (param4.field_M == null) {
             param4.field_M = new IntrusiveDeque();
           }
-          nr.field_p = param4.field_M;
-          nr.field_p.clear(0);
+          CachedMaterialTextureSource.field_p = param4.field_M;
+          CachedMaterialTextureSource.field_p.clear(0);
           lh.field_b = new SecondaryNodeHashTable(param3);
           if (null == param0.field_M) {
             param0.field_M = new IntrusiveDeque();

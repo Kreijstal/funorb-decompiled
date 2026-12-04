@@ -274,7 +274,7 @@ final class BlastDebrisModel extends LevelRenderable {
           if (param4) {
             stackIn_4_0 = RichTextWidget.field_L;
           } else {
-            stackIn_4_0 = pl.field_n;
+            stackIn_4_0 = EllipseTexturePrimitive.field_n;
           }
           var7 = stackIn_4_0;
           var8 = this.field_g;

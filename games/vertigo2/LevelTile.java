@@ -185,7 +185,7 @@ class LevelTile extends LevelRenderable {
             var6_int = 8;
           }
           if (!param4) {
-            stackIn_19_0 = pl.field_n;
+            stackIn_19_0 = EllipseTexturePrimitive.field_n;
           } else {
             stackIn_19_0 = RichTextWidget.field_L;
           }

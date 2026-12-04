@@ -18,14 +18,14 @@ final class ok {
         NumericDateInputWidget.field_S = null;
         hm.g(74);
         if (param7 == 12423) {
-          param11 = ve.a(param1, param0, param9, param7 + 9488, param11, param12, param2);
+          param11 = QuickChatParameterType.a(param1, param0, param9, param7 + 9488, param11, param12, param2);
           in.a(param8, param3, param6, param11, param5, param9, param10, param13, (byte) -66, param4);
           BlastDebrisBatch.refreshSocialListPanels(24285, param3, param10);
           NumericDateInputWidget.a(param11, param10, param12, true);
           return;
         }
         field_a = (String) null;
-        param11 = ve.a(param1, param0, param9, param7 + 9488, param11, param12, param2);
+        param11 = QuickChatParameterType.a(param1, param0, param9, param7 + 9488, param11, param12, param2);
         in.a(param8, param3, param6, param11, param5, param9, param10, param13, (byte) -66, param4);
         BlastDebrisBatch.refreshSocialListPanels(24285, param3, param10);
         NumericDateInputWidget.a(param11, param10, param12, true);

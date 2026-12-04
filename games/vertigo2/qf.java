@@ -36,7 +36,7 @@ final class qf implements jh {
         f stackIn_134_0 = null;
         dp stackIn_136_0 = null;
         lm stackIn_138_0 = null;
-        qo stackIn_140_0 = null;
+        ShapeDrawingTextureFilter stackIn_140_0 = null;
         bm stackIn_142_0 = null;
         ii stackIn_144_0 = null;
         hm stackIn_146_0 = null;
@@ -175,7 +175,7 @@ final class qf implements jh {
             return (TextureOperator) ((Object) stackIn_138_0);
           }
           if (29 == var2_int) {
-            stackIn_140_0 = new qo();
+            stackIn_140_0 = new ShapeDrawingTextureFilter();
             return (TextureOperator) ((Object) stackIn_140_0);
           }
           if (30 == var2_int) {

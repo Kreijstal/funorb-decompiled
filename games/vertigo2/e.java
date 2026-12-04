@@ -112,7 +112,7 @@ final class e {
           var8 = (String) null;
           ir.a((String) null, MatchSession.field_p, var5, 0, 0);
           ha.field_a = dj.field_d;
-          gj.field_z = ui.field_b;
+          gj.field_z = TextureMaterialProperties.field_b;
           dj.field_d.field_B = ((np.field_Ib.field_B & 16711422) >> 1) + MatchSession.field_p - (8355711 & MatchSession.field_p >> 1);
           dj.field_d.field_H = -((16711423 & MatchSession.field_p) >> 1) + MatchSession.field_p + ((16711422 & np.field_Ib.field_H) >> 1);
           dj.field_d.field_K = MatchSession.field_p - (((16711422 & MatchSession.field_p) >> 1) - (np.field_Ib.field_K >> 1 & 8355711));
@@ -127,8 +127,8 @@ final class e {
           dj.field_d = new UiPanel(0L, param3);
           dj.field_d.field_z = GameKeyHandler.field_f;
           gg.field_o.b(dj.field_d, 125);
-          ui.field_b = new UiPanel(0L, gj.field_z);
-          gg.field_o.b(ui.field_b, 125);
+          TextureMaterialProperties.field_b = new UiPanel(0L, gj.field_z);
+          gg.field_o.b(TextureMaterialProperties.field_b, 125);
           kk.field_a = new UiPanel(0L, np.field_Ib, AccountCreationResultPanel.field_rb);
           ConfirmedEmailAvailabilityValidator.field_s = new UiPanel(0L, np.field_Ib);
           gk.field_c.b(PlayerAvatarRenderer.field_j, 127);

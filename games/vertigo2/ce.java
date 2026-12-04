@@ -134,16 +134,16 @@ final class ce {
           if (!param0) {
             field_b = -90;
           }
-          var2 = (uh) (nr.field_p.beginBackward((byte) 100));
+          var2 = (uh) (CachedMaterialTextureSource.field_p.beginBackward((byte) 100));
           while (var2 != null) {
             if (var2.a(true, param1)) {
-              var2 = (uh) (nr.field_p.nextBackward(25));
+              var2 = (uh) (CachedMaterialTextureSource.field_p.nextBackward(25));
               continue;
             }
             break;
           }
           if (var2 == null) {
-            nr.field_p.addFirst(param1, false);
+            CachedMaterialTextureSource.field_p.addFirst(param1, false);
           } else {
             jn.a(param1, var2, 18724);
           }

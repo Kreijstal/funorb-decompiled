@@ -85,7 +85,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           return;
         }
         try {
-          ui.field_g = 2;
+          TextureMaterialProperties.field_g = 2;
           ea.field_b = param1;
           var5 = (CharSequence) ((Object) param1);
           sm.field_Kb = rc.a(var5, 320);
@@ -367,8 +367,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var1_int = 0;
           var2 = 0;
           while (NodeHashTableIterator.a(false)) {
-            ve.field_d.handleVerticalNavigation((byte) 81);
-            if (ve.field_d.isActivationRequested(84)) {
+            QuickChatParameterType.field_d.handleVerticalNavigation((byte) 81);
+            if (QuickChatParameterType.field_d.isActivationRequested(84)) {
               var1_int = 1;
             }
             if (DebouncedFieldValidator.field_f != 13) {
@@ -376,14 +376,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             var2 = 1;
           }
-          ve.field_d.updatePointerSelection((byte) -29, CrossfadingMidiPcmStream.b(gb.field_d, 1282642017, PacketBuffer.field_n), CrossfadingMidiPcmStream.b(MultiplayerLobbyState.field_e, 1282642017, ModalDialogHost.field_N));
-          if (ve.field_d.isActivationRequested(84)) {
+          QuickChatParameterType.field_d.updatePointerSelection((byte) -29, CrossfadingMidiPcmStream.b(gb.field_d, 1282642017, PacketBuffer.field_n), CrossfadingMidiPcmStream.b(MultiplayerLobbyState.field_e, 1282642017, ModalDialogHost.field_N));
+          if (QuickChatParameterType.field_d.isActivationRequested(84)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
-            0 <= ve.field_d.selectedIndex) {
-            var3 = gi.field_n[ve.field_d.selectedIndex];
+            0 <= QuickChatParameterType.field_d.selectedIndex) {
+            var3 = gi.field_n[QuickChatParameterType.field_d.selectedIndex];
             if (var3 == 2) {
               hd.a((byte) 47);
             } else if (var3 == 5) {

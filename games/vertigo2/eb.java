@@ -52,9 +52,9 @@ final class eb {
             eb.openHttpUrlOnWindows((String) null, true);
           }
           for (var3 = 0; mn.field_q.length > var3; var3++) {
-            var4 = gd.field_s[var3];
+            var4 = BezierTexturePrimitive.field_s[var3];
             if (var4 >= 0) {
-              if (var4 == ve.field_d.selectedIndex) {
+              if (var4 == QuickChatParameterType.field_d.selectedIndex) {
                 var5 = SecondaryNodeDeque.field_a;
               } else {
                 var5 = ImageProducerRasterBuffer.field_m;
@@ -104,7 +104,7 @@ final class eb {
             var7Lifetime1 = uc.a(stackIn_40_0, stackIn_41_1, false);
             var8Lifetime1 = CanvasInputAndViewportState.field_c - (var7Lifetime1 >> 1);
             if (0 <= var4) {
-              if (var4 == ve.field_d.selectedIndex) {
+              if (var4 == QuickChatParameterType.field_d.selectedIndex) {
                 stackIn_45_0 = mq.field_v;
               } else {
                 stackIn_45_0 = MusicPatchEnvelope.field_i;
@@ -121,7 +121,7 @@ final class eb {
               var1_int = var1_int + (GameShell.field_z + MusicPatch.field_z + qc.field_z);
             } else {
               mf.field_c.drawString(var6, var8Lifetime1, gj.field_y + var1_int, var5, -1);
-              var1_int = var1_int + gd.field_k;
+              var1_int = var1_int + BezierTexturePrimitive.field_k;
             }
           }
           return;

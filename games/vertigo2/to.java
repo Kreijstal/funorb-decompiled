@@ -55,10 +55,10 @@ final class to {
             return;
           }
           var3 = var8.readInt(true);
-          var4 = (hn) (qo.field_B.beginBackward((byte) 100));
+          var4 = (hn) (ShapeDrawingTextureFilter.field_B.beginBackward((byte) 100));
           while (var4 != null) {
             if (var3 != var4.field_q) {
-              var4 = (hn) (qo.field_B.nextBackward(29));
+              var4 = (hn) (ShapeDrawingTextureFilter.field_B.nextBackward(29));
               continue;
             }
             break;

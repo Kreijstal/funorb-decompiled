@@ -218,7 +218,7 @@ final class uo {
               var45.field_ab = 1;
               for (var18_int = 0; ol.field_A > var18_int; var18_int++) {
                 var12.field_Zb[var18_int] = new UiPanel(0L, (UiPanel) null);
-                if ((1 << qr.field_n + var18_int & var14) != 0) {
+                if ((1 << RectangleTexturePrimitive.field_n + var18_int & var14) != 0) {
                   var12.field_pc.b(var12.field_Zb[var18_int], 121);
                 }
                 var12.field_Zb[var18_int].field_ab = 1;
@@ -430,11 +430,11 @@ final class uo {
                 var12.field_Kb.a(84, var53_ref.field_x, var12.field_pc.field_db, 0, var34_int);
                 var34_int = var34_int + (Archive.field_j + var53_ref.field_x);
               }
-              if (null != jq.field_c) {
+              if (null != TextureDrawingPrimitive.field_c) {
                 for (var36Lifetime1 = 0; var36Lifetime1 < ol.field_A; var36Lifetime1++) {
-                  if (null != jq.field_c[var36Lifetime1] &&
-                    (var14Lifetime1 & 1 << qr.field_n + var36Lifetime1) != 0) {
-                    var42 = jq.field_c[var36Lifetime1][255 & var12.field_fc[var36Lifetime1]];
+                  if (null != TextureDrawingPrimitive.field_c[var36Lifetime1] &&
+                    (var14Lifetime1 & 1 << RectangleTexturePrimitive.field_n + var36Lifetime1) != 0) {
+                    var42 = TextureDrawingPrimitive.field_c[var36Lifetime1][255 & var12.field_fc[var36Lifetime1]];
                     var54 = var42;
                     var12.field_Zb[var36Lifetime1].field_Db = var42;
                     var12.field_Zb[var36Lifetime1].a(90, var54.field_x, var12.field_pc.field_db, 0, var34_int);
@@ -580,7 +580,7 @@ final class uo {
                   AccountNameAvailabilityValidator.a(param2, (byte) 60, var12.a((byte) -38));
                 }
               } else {
-                ve.a((byte) 117, var12, var32, param4);
+                QuickChatParameterType.a((byte) 117, var12, var32, param4);
               }
             }
             var12 = (uh) (var8.nextBackward(param6 ^ 61));

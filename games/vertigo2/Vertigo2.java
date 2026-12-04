@@ -24,7 +24,7 @@ public final class Vertigo2 extends GameShell {
           if (param0 != 50) {
             return;
           }
-          ap.field_d = new bl(40, 100, 260, 300, DefaultTextWidgetRenderer.field_s, qr.field_h, IntrusiveNode.field_m, tb.field_d, pc.field_c);
+          ap.field_d = new bl(40, 100, 260, 300, DefaultTextWidgetRenderer.field_s, RectangleTexturePrimitive.field_h, IntrusiveNode.field_m, ArchiveTextureSource.field_d, pc.field_c);
           ap.field_d.field_K = ViewportSizingController.field_a;
           ap.field_d.field_J = 0;
           ap.field_d.field_F = 16777215;
@@ -85,7 +85,7 @@ public final class Vertigo2 extends GameShell {
         var16 = null;
         var14 = field_L ? 1 : 0;
         try {
-          jq.a((byte) 29);
+          TextureDrawingPrimitive.a((byte) 29);
           AccountRegistrationPanel.field_M = PlayerAvatarRenderer.getMouseIdleTicks((byte) 119);
           ArrayWidgetContainer.serviceClientAudio(0);
           var2_int = -90 % ((-13 - param0) / 47);
@@ -308,7 +308,7 @@ public final class Vertigo2 extends GameShell {
                 }
               }
               ml.field_z = ml.field_z | var3Lifetime1Lifetime2;
-              jq.field_e = jq.field_e | var3Lifetime1Lifetime2;
+              TextureDrawingPrimitive.field_e = TextureDrawingPrimitive.field_e | var3Lifetime1Lifetime2;
               continue;
             }
             if (lc.field_f != 57 &&
@@ -453,7 +453,7 @@ public final class Vertigo2 extends GameShell {
         Sprite var4 = new Sprite(nn.field_y.getFileByName("", "planet_1.jpg", 0), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
         Sprite var5 = new Sprite(nn.field_y.getFileByName("", "stars.jpg", 0), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
         Sprite var6 = new Sprite(nn.field_y.getFileByName("", "asteroids.jpg", 0), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
-        qr.field_l = new rp(true, new Sprite[]{var7, var3, var4, var5, var7.copy(), var6});
+        RectangleTexturePrimitive.field_l = new rp(true, new Sprite[]{var7, var3, var4, var5, var7.copy(), var6});
         RegistrationAgreementPane.field_N = new Sprite(640, 480);
         RegistrationAgreementPane.field_N.bindAsRenderTarget();
         var8.drawOpaque(0, 0);
@@ -580,7 +580,7 @@ public final class Vertigo2 extends GameShell {
         RuntimeException var2 = null;
         var3 = field_L ? 1 : 0;
         try {
-          FullscreenFocusCanvas.field_d = new bl(40, 100, 260, 300, DefaultTextWidgetRenderer.field_s, qr.field_h, IntrusiveNode.field_m, tb.field_d, pc.field_c);
+          FullscreenFocusCanvas.field_d = new bl(40, 100, 260, 300, DefaultTextWidgetRenderer.field_s, RectangleTexturePrimitive.field_h, IntrusiveNode.field_m, ArchiveTextureSource.field_d, pc.field_c);
           if (param0 < 80) {
             field_C = (ArgbSprite) null;
           }
@@ -610,7 +610,7 @@ public final class Vertigo2 extends GameShell {
           this.initializeFramework(4, 0, 19, 1, false, -16, 2, 64);
           var3 = new MidiPcmStream();
           var3.setChannelProgram(9, true, 128);
-          nr.a(true, var3, 22050, gi.field_s, 1024, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
+          CachedMaterialTextureSource.a(true, var3, 22050, gi.field_s, 1024, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
           DiskCacheWorker.field_c = 4473924;
           oi.field_b = 16777215;
           SecondaryNodeDeque.field_a = 16777215;
@@ -707,8 +707,8 @@ public final class Vertigo2 extends GameShell {
           DefaultTextWidgetRenderer.field_s = new wn(w.a(vi.field_n, MovingLevelTile.field_u, "interface_font", "", param0 + 96));
           ResignationAndConnectionState.field_b = tn.a("options_brush_01", MovingLevelTile.field_u, -94, "");
           or.field_b = tn.a("options_brush_02", MovingLevelTile.field_u, -103, "");
-          tb.field_d = tn.a("levelselect_tab", MovingLevelTile.field_u, -110, "");
-          qr.field_h = tn.a("levelselect_arrow_normal", MovingLevelTile.field_u, -126, "");
+          ArchiveTextureSource.field_d = tn.a("levelselect_tab", MovingLevelTile.field_u, -110, "");
+          RectangleTexturePrimitive.field_h = tn.a("levelselect_arrow_normal", MovingLevelTile.field_u, -126, "");
           IntrusiveNode.field_m = tn.a("levelselect_arrow_pressed", MovingLevelTile.field_u, -121, "");
           pc.field_c = null;
           qp.field_h = (ArgbSprite) (MusicPatchPcmStream.a(MovingLevelTile.field_u, "interface_box_mid", "", (byte) 98));
@@ -763,7 +763,7 @@ public final class Vertigo2 extends GameShell {
           var4 = new Sprite[][]{new Sprite[]{tn.a("coop_icon", MovingLevelTile.field_u, -79, ""), tn.a("versus_icon", MovingLevelTile.field_u, -108, "")}, gk.a(MovingLevelTile.field_u, "", "start_icon", true), gk.a(MovingLevelTile.field_u, "", "end_icon", true)};
           mh.a(true, var4, PixelCacheSlot.field_q, 3, DropTargetWidgetContainer.field_G, m.field_z, true, BlastDebrisBatch.field_e, PlayerState.field_V, IsaacCipher.field_e, var4, 2, IsaacCipher.field_e, rm.field_A, ml.field_y);
           IntrusiveNodeHashTable.field_g = (Sprite) ((Object) NameSuggestionsPanel.field_L);
-          FullscreenNoticeType.initializeLobbyPlayerSlots((byte) -111, 200);
+          FullscreenNoticeType.initializeChatHistory((byte) -111, 200);
           DirectByteStorage.field_g = true;
           FullscreenStatusDialog.field_W = SocketArchiveNetworkClient.field_s;
           dl.field_b = vg.field_c;
@@ -803,7 +803,7 @@ public final class Vertigo2 extends GameShell {
           GameApplet.c((byte) 26);
           MouseInputHandler.clearStaticReferences(-31417);
           TriangleRasterizer.clearStaticReferences();
-          nr.b((byte) 120);
+          CachedMaterialTextureSource.b((byte) 120);
           fa.clearStaticReferences((byte) -128);
           IntrusiveDeque.clearStaticReferences(0);
           SoftwareRasterizer.clearStaticReferences();
@@ -898,9 +898,9 @@ public final class Vertigo2 extends GameShell {
           AccountFormValue.clearStaticReferences((byte) 56);
           mc.resetStaticState(-119);
           ok.clearStaticReferences(2);
-          tb.clearStaticReferences(30272);
+          ArchiveTextureSource.clearStaticReferences(30272);
           la.clearStaticReferences(false);
-          ui.a(64);
+          TextureMaterialProperties.a(64);
           he.clearStaticReferences((byte) -125);
           wj.clearStaticReferences(-112);
           wg.d(-900429434);
@@ -1078,7 +1078,7 @@ public final class Vertigo2 extends GameShell {
           f.clearStaticReferences((byte) -98);
           dp.clearStaticReferences(-102);
           lm.clearStaticReferences((byte) 121);
-          qo.clearStaticReferences((byte) -128);
+          ShapeDrawingTextureFilter.clearStaticReferences((byte) -128);
           bm.clearDeclaredStaticReferences(true);
           ii.clearStaticReferences(125);
           hm.b(true);
@@ -1096,7 +1096,7 @@ public final class Vertigo2 extends GameShell {
           IterableNodeHashTable.clearStaticReferences(false);
           SecondaryNodeDeque.clearStaticReferences(true);
           qc.clearStaticReferences(0);
-          ve.clearStaticReferences((byte) -126);
+          QuickChatParameterType.clearStaticReferences((byte) -126);
           oq.resetStaticState(false);
           ProxySocketConnector.clearStaticReferences(false);
           LobbyAndChatMessages.clearStaticReferences(92);
@@ -1139,8 +1139,8 @@ public final class Vertigo2 extends GameShell {
           BlastDebrisBatch.clearBlastDebrisBatchGlobals(11579568);
           nn.clearStaticReferences(5);
           ej.clearStaticReferences(113);
-          c.b(122);
-          nd.clearDeclaredStaticReferences(-44);
+          AccountNameLoginRequest.b(122);
+          AlternateAccountNameLoginRequest.clearDeclaredStaticReferences(-44);
           EmailAndPasswordLoginRequest.clearDeclaredStaticReferences(93);
           e.clearStaticReferences(-120);
           TextLineMetrics.clearTextLayoutResources(false);
@@ -1160,11 +1160,11 @@ public final class Vertigo2 extends GameShell {
           mn.clearStaticReferences(6);
           PixelCacheSlot.clearStaticReferences(-16836);
           km.h(83);
-          jq.clearStaticReferences(-113);
-          nh.clearStaticReferences(false);
-          gd.resetStaticState(true);
-          qr.clearStaticReferences(false);
-          pl.clearStaticReferences(true);
+          TextureDrawingPrimitive.clearStaticReferences(-113);
+          LineTexturePrimitive.clearStaticReferences(false);
+          BezierTexturePrimitive.resetStaticState(true);
+          RectangleTexturePrimitive.clearStaticReferences(false);
+          EllipseTexturePrimitive.clearStaticReferences(true);
           wp.resetStaticState(10);
           this.field_u = null;
         } catch (RuntimeException runtimeException) {
@@ -1469,9 +1469,9 @@ public final class Vertigo2 extends GameShell {
           if (null == DualLinkNode.field_s) {
             mn.a(false);
             if (null != MovingLevelTile.field_u) {
-              ProxySocketConnector.setClientLoadingProgress(false, 86.0f, nh.field_p);
+              ProxySocketConnector.setClientLoadingProgress(false, 86.0f, LineTexturePrimitive.field_p);
               this.renderClientFrame(-17);
-              TriangleRasterizer.setTextureProvider(new nr(BlastDebrisModel.field_o, ii.field_C, MovingLevelTile.field_u, 13, false));
+              TriangleRasterizer.setTextureProvider(new CachedMaterialTextureSource(BlastDebrisModel.field_o, ii.field_C, MovingLevelTile.field_u, 13, false));
               ii.field_C = null;
               this.loadFonts((byte) 31);
             }
@@ -1705,10 +1705,10 @@ public final class Vertigo2 extends GameShell {
               if (go.field_h == DiskCacheWorker.field_f) {
                 if (!ag.b(49)) {
                   if (uh.field_Xb != null) {
-                    nr.a(3, -22754, uh.field_Xb);
+                    CachedMaterialTextureSource.a(3, -22754, uh.field_Xb);
                   }
                   if (j.field_n != null) {
-                    nr.a(3, -22754, j.field_n);
+                    CachedMaterialTextureSource.a(3, -22754, j.field_n);
                   }
                   lb.a(11141);
                   LevelRenderer.field_n = lp.field_C;
@@ -1913,7 +1913,7 @@ public final class Vertigo2 extends GameShell {
             LevelRenderer.field_n = lc.field_b;
           }
           if (LevelRenderer.field_n == -5) {
-            qk.d(gd.field_j.a((byte) -38), 11, 18964);
+            qk.d(BezierTexturePrimitive.field_j.a((byte) -38), 11, 18964);
             kj.field_C = true;
             LevelRenderer.field_n = lc.field_b;
           }

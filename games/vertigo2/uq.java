@@ -59,7 +59,7 @@ final class uq {
                   decompiledFrameCompleted2 = false;
                   break;
                 }
-                gd.field_r = true;
+                BezierTexturePrimitive.field_r = true;
                 decompiledFrameCompleted1 = false;
                 break;
               }
@@ -169,7 +169,7 @@ final class uq {
                     param6 = var11;
                   }
                   uq.a(param0, param1, 20473, param3, param4 + 1, param5, param6, param7);
-                  if (gd.field_r) {
+                  if (BezierTexturePrimitive.field_r) {
                     return;
                   }
                 }
@@ -198,9 +198,9 @@ final class uq {
                   var12 = stackIn_76_0;
                 } else {
                   if (param4 == -1) {
-                    stackIn_67_0 = (rc.field_a[var11] != gd.field_j.field_uc) ? 0 : 1;
+                    stackIn_67_0 = (rc.field_a[var11] != BezierTexturePrimitive.field_j.field_uc) ? 0 : 1;
                   } else {
-                    stackIn_67_0 = (var11 != (255 & gd.field_j.field_fc[param4])) ? 0 : 1;
+                    stackIn_67_0 = (var11 != (255 & BezierTexturePrimitive.field_j.field_fc[param4])) ? 0 : 1;
                   }
                   var12 = stackIn_67_0;
                 }
@@ -209,7 +209,7 @@ final class uq {
                 uq.a(param0, param1, param2 ^ 0, param3, 1 + param4, param5, param6, param7);
                 var10Lifetime1 = 1;
               }
-              if (gd.field_r) {
+              if (BezierTexturePrimitive.field_r) {
                 return;
               }
               var11++;

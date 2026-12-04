@@ -8,9 +8,9 @@ final class oi {
     final static int a(int param0) {
         if (param0 > -89) {
           oi.clearStaticReferences((byte) -32);
-          return -sg.field_d + c.field_e;
+          return -sg.field_d + AccountNameLoginRequest.field_e;
         }
-        return -sg.field_d + c.field_e;
+        return -sg.field_d + AccountNameLoginRequest.field_e;
     }
 
     public static void clearStaticReferences(byte param0) {

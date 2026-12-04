@@ -78,20 +78,20 @@ final class td implements WidgetListener {
         }
     }
 
-    final static qr a(boolean param0, PacketBuffer param1) {
+    final static RectangleTexturePrimitive a(boolean param0, PacketBuffer param1) {
         RuntimeException var2 = null;
-        qr stackIn_2_0 = null;
-        qr stackIn_4_0 = null;
+        RectangleTexturePrimitive stackIn_2_0 = null;
+        RectangleTexturePrimitive stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            stackIn_4_0 = new qr(param1.readSignedShort(2), param1.readSignedShort(2), param1.readSignedShort(2), param1.readSignedShort(2), param1.readUnsignedMedium(0), param1.readUnsignedMedium(0), param1.readUnsignedByte(-11));
+            stackIn_4_0 = new RectangleTexturePrimitive(param1.readSignedShort(2), param1.readSignedShort(2), param1.readSignedShort(2), param1.readSignedShort(2), param1.readUnsignedMedium(0), param1.readUnsignedMedium(0), param1.readUnsignedByte(-11));
             return stackIn_4_0;
           }
-          stackIn_2_0 = (qr) null;
+          stackIn_2_0 = (RectangleTexturePrimitive) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -12,7 +12,7 @@ final class WhirlpoolHasher {
     private long[] field_l;
     static char[] field_d;
     private long[] field_b;
-    static ve field_e;
+    static QuickChatParameterType field_e;
     static String field_g;
     static int field_f;
 
@@ -283,7 +283,7 @@ final class WhirlpoolHasher {
     static {
         field_d = new char[]{(char)95, (char)97, (char)98, (char)99, (char)100, (char)101, (char)102, (char)103, (char)104, (char)105, (char)106, (char)107, (char)108, (char)109, (char)110, (char)111, (char)112, (char)113, (char)114, (char)115, (char)116, (char)117, (char)118, (char)119, (char)120, (char)121, (char)122, (char)48, (char)49, (char)50, (char)51, (char)52, (char)53, (char)54, (char)55, (char)56, (char)57};
         field_g = "This private message is prefixed with \"<col=9090FF>To <%1>:</col>\" on your screen.<br>On <%1>'s screen, it will be prefixed with \"<col=FF6060>From <%0>:</col>\", which is<br>a different length and may leave less room for the message itself.<br><br>This shading covers the area which is not available on <%1>'s screen.<br>Provided your message fits to the left of the shaded area,<br><%1> should be able to see it in full.<br><br>(Note: this may be inaccurate if <%1> is playing in a different<br>language from you.)";
-        field_e = new ve(9, 0, 4, 1);
+        field_e = new QuickChatParameterType(9, 0, 4, 1);
         field_f = 0;
     }
 }

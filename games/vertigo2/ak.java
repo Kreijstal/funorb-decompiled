@@ -114,7 +114,7 @@ final class ak {
             return false;
           }
           var2_int = 83 / ((14 - param0) / 60);
-          if (ui.field_g == 2 &&
+          if (TextureMaterialProperties.field_g == 2 &&
             sm.field_Kb != null) {
             var3 = (CharSequence) ((Object) param1);
             if (!sm.field_Kb.equals(rc.a(var3, 320))) {

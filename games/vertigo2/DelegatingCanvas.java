@@ -3,7 +3,7 @@
  */
 final class DelegatingCanvas extends java.awt.Canvas {
     private java.awt.Component field_b;
-    static ve field_c;
+    static QuickChatParameterType field_c;
     static long field_a;
     static int field_e;
     static String field_d;
@@ -126,7 +126,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
     static {
         field_d = "You must play <%1> more rated games before playing with the current options.";
         field_e = 256;
-        field_c = new ve(11, 0, 1, 2);
+        field_c = new QuickChatParameterType(11, 0, 1, 2);
         field_f = 65536.0;
     }
 }

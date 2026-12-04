@@ -47,7 +47,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               bk.field_f = 0;
               gh.field_a = param4;
               AccountNameAvailabilityValidator.field_m = param4;
-              nh.field_h = LoginPanel.getActiveApplet((byte) -106);
+              LineTexturePrimitive.field_h = LoginPanel.getActiveApplet((byte) -106);
               if (param1 < 8) {
                 return;
               }

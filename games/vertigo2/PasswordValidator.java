@@ -41,7 +41,7 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_5_0);
           }
           var5 = var4;
-          if (nh.a(var5, (byte) -113)) {
+          if (LineTexturePrimitive.a(var5, (byte) -113)) {
             stackIn_8_0 = IntrusiveDeque.field_f;
             return stackIn_8_0;
           }
@@ -66,7 +66,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_25_0;
           }
           if (hl.a((byte) -88, var3, var5)) {
-            stackIn_30_0 = nd.field_l;
+            stackIn_30_0 = AlternateAccountNameLoginRequest.field_l;
             return stackIn_30_0;
           }
           if (!gm.a(param0 ^ 3700, var3, var5)) {
@@ -367,7 +367,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mu_x_joined_your_game", false);
                 if (var2 != null) {
-                  nd.field_j = in.a(param0 ^ 0, var2);
+                  AlternateAccountNameLoginRequest.field_j = in.a(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mu_x_entered_other_game", false);
                 if (var2 != null) {
@@ -623,7 +623,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("mu_chat_lobby_show_all", false);
                 if (null != var2) {
-                  c.field_i = in.a(0, var2);
+                  AccountNameLoginRequest.field_i = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("mu_chat_lobby_friends_only", false);
                 if (var2 != null) {
@@ -895,7 +895,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("multiconst_similar_rating", false);
                 if (var2 != null) {
-                  ve.field_b = in.a(param0 ^ 0, var2);
+                  QuickChatParameterType.field_b = in.a(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("multiconst_open", false);
                 if (null != var2) {
@@ -923,7 +923,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("dob_enterforchat", false);
                 if (null != var2) {
-                  jq.field_d = in.a(0, var2);
+                  TextureDrawingPrimitive.field_d = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("tab_hidechattemporarily", false);
                 if (var2 != null) {
@@ -955,7 +955,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("privatechat_friend_offline", false);
                 if (null != var2) {
-                  qo.field_E = in.a(0, var2);
+                  ShapeDrawingTextureFilter.field_E = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("privatechat_friend_notlisted", false);
                 if (null != var2) {
@@ -1119,7 +1119,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("ra_mutethisplayer", false);
                 if (var2 != null) {
-                  tb.field_c = in.a(0, var2);
+                  ArchiveTextureSource.field_c = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("ra_suggestmute", false);
                 if (var2 != null) {
@@ -1657,7 +1657,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("create_more_suggestions", false);
                 if (var2 != null) {
-                  pl.field_p = in.a(0, var2);
+                  EllipseTexturePrimitive.field_p = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("create_select_alternative", false);
                 if (null != var2) {
@@ -1829,7 +1829,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("create_alert_passcontainsname_partial", false);
                 if (null != var2) {
-                  nd.field_l = in.a(0, var2);
+                  AlternateAccountNameLoginRequest.field_l = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("create_alert_checkname", false);
                 if (null != var2) {
@@ -1901,7 +1901,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("friendlistdupe", false);
                 if (null != var2) {
-                  nh.field_n = in.a(0, var2);
+                  LineTexturePrimitive.field_n = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("friendnotfound", false);
                 if (var2 != null) {
@@ -2053,7 +2053,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("unpacking_graphics", false);
                 if (var2 != null) {
-                  nh.field_p = in.a(param0 ^ 0, var2);
+                  LineTexturePrimitive.field_p = in.a(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("unpacking_models", false);
                 if (var2 != null) {
@@ -2483,7 +2483,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("orbpoints_colon", false);
                 if (var2 != null) {
-                  pl.field_j = in.a(0, var2);
+                  EllipseTexturePrimitive.field_j = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("orbcoins_colon", false);
                 if (null != var2) {
@@ -2706,27 +2706,27 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("quickchat_shortcut_keys,0", false);
                 if (var2 != null) {
-                  qr.field_k[0] = in.a(0, var2);
+                  RectangleTexturePrimitive.field_k[0] = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("quickchat_shortcut_keys,1", false);
                 if (null != var2) {
-                  qr.field_k[1] = in.a(ArchiveNetworkClient.bitwiseXor(param0, 0), var2);
+                  RectangleTexturePrimitive.field_k[1] = in.a(ArchiveNetworkClient.bitwiseXor(param0, 0), var2);
                 }
                 var2 = ArchiveNetworkClient.a("quickchat_shortcut_keys,2", false);
                 if (null != var2) {
-                  qr.field_k[2] = in.a(0, var2);
+                  RectangleTexturePrimitive.field_k[2] = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("quickchat_shortcut_keys,3", false);
                 if (null != var2) {
-                  qr.field_k[3] = in.a(0, var2);
+                  RectangleTexturePrimitive.field_k[3] = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("quickchat_shortcut_keys,4", false);
                 if (var2 != null) {
-                  qr.field_k[4] = in.a(0, var2);
+                  RectangleTexturePrimitive.field_k[4] = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("quickchat_shortcut_keys,5", false);
                 if (var2 != null) {
-                  qr.field_k[5] = in.a(0, var2);
+                  RectangleTexturePrimitive.field_k[5] = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("keychar_the_character_under_questionmark", false);
                 if (var2 != null) {
@@ -2882,7 +2882,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.a("fs_nonmember", false);
                 if (null != var2) {
-                  qr.field_o = in.a(0, var2);
+                  RectangleTexturePrimitive.field_o = in.a(0, var2);
                 }
                 var2 = ArchiveNetworkClient.a("fs_button_close", false);
                 if (var2 != null) {

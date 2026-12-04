@@ -5,7 +5,7 @@ final class bp extends TextureOperator {
     static int[] field_E;
     private int field_D;
     static wp field_A;
-    static ve field_y;
+    static QuickChatParameterType field_y;
     static UiPanel field_C;
     static int field_z;
 
@@ -207,6 +207,6 @@ final class bp extends TextureOperator {
     static {
         field_E = new int[]{600, 600, 1200, 600, 900, 1100, 2500, 1750, 2500, 2500, 1300, 2100, 2250, 3200, 6500, 9000, 5000, 8250, 6000, 5250, 6000, 5500, 5250, 7500, 6400, 7750, 6000, 7750, 12000, 6000, 6000, 8000, 7500, 6750, 7500, 10000, 9000, 6500, 9000, 7500, 7000, 7500, 6000, 6000, 4500, 6000, 6750, 10500, 6000, 8250};
         field_A = new wp();
-        field_y = new ve(12, 0, 1, 0);
+        field_y = new QuickChatParameterType(12, 0, 1, 0);
     }
 }

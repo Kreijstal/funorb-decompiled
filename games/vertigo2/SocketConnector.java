@@ -108,7 +108,7 @@ abstract class SocketConnector {
 
     final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         String var7 = null;
-        if (param2 != ui.field_g) {
+        if (param2 != TextureMaterialProperties.field_g) {
           var7 = up.field_D;
         } else {
           var7 = vj.field_e;

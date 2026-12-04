@@ -51,7 +51,7 @@ final class cp {
           if (param0 != 64) {
             return false;
           }
-          var6 = nr.field_o;
+          var6 = CachedMaterialTextureSource.field_o;
           var2 = var6;
           for (var3 = 0; var6.length > var3; var3++) {
             var4 = var6[var3];

@@ -72,18 +72,18 @@ final class ViewportSizingController {
         int var3 = var2.position;
         var2.writeByte(5, -105);
         if (param0 == 953354214) {
-          var2.writeByte(gd.field_j.field_uc, -116);
-          var4 = (gd.field_j.field_xc << 6) + gd.field_j.field_Ub;
+          var2.writeByte(BezierTexturePrimitive.field_j.field_uc, -116);
+          var4 = (BezierTexturePrimitive.field_j.field_xc << 6) + BezierTexturePrimitive.field_j.field_Ub;
           var2.writeByte(var4, -109);
-          var2.writeBytes(0, -10140, gd.field_j.field_fc, gd.field_j.field_fc.length);
+          var2.writeBytes(0, -10140, BezierTexturePrimitive.field_j.field_fc, BezierTexturePrimitive.field_j.field_fc.length);
           var2.patchByteLength((byte) 6, -var3 + var2.position);
           return;
         }
         ViewportSizingController.setSceneViewportBounds(-18, (byte) -22, -75, 35, 98);
-        var2.writeByte(gd.field_j.field_uc, -116);
-        var4Lifetime1 = (gd.field_j.field_xc << 6) + gd.field_j.field_Ub;
+        var2.writeByte(BezierTexturePrimitive.field_j.field_uc, -116);
+        var4Lifetime1 = (BezierTexturePrimitive.field_j.field_xc << 6) + BezierTexturePrimitive.field_j.field_Ub;
         var2.writeByte(var4Lifetime1, -109);
-        var2.writeBytes(0, -10140, gd.field_j.field_fc, gd.field_j.field_fc.length);
+        var2.writeBytes(0, -10140, BezierTexturePrimitive.field_j.field_fc, BezierTexturePrimitive.field_j.field_fc.length);
         var2.patchByteLength((byte) 6, -var3 + var2.position);
     }
 
@@ -282,7 +282,7 @@ final class ViewportSizingController {
         int var5 = -101 % ((-38 - param1) / 53);
         GameShell.field_z = param0;
         GrowableIntArray.field_g = param3;
-        gd.field_k = param2;
+        BezierTexturePrimitive.field_k = param2;
         gj.field_y = param4;
     }
 

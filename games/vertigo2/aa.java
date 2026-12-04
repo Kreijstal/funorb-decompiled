@@ -254,17 +254,17 @@ final class aa extends UiPanel {
               bm.g(0);
             } else {
               var5 = this.field_Ob[param0] | 32768;
-              var6 = ui.field_g;
+              var6 = TextureMaterialProperties.field_g;
               if (var6 == 0 &&
-                null != gd.field_j) {
+                null != BezierTexturePrimitive.field_j) {
                 var6 = 1;
               }
               if (ArchiveProvider.a(0, var6) == 2) {
                 SecondaryNodeDequeIterator.a(var6, 1, param3, (byte) 119);
               }
               var8 = (String) null;
-              tf.a(ui.field_g, ea.field_b, 47, (String) null, param1, var5);
-              FrameTimer.a(ui.field_g, param2 - 32771, var5, ie.field_Nb, ea.field_b);
+              tf.a(TextureMaterialProperties.field_g, ea.field_b, 47, (String) null, param1, var5);
+              FrameTimer.a(TextureMaterialProperties.field_g, param2 - 32771, var5, ie.field_Nb, ea.field_b);
               bm.g(param2 - 32768);
               kk.a((byte) 43);
             }

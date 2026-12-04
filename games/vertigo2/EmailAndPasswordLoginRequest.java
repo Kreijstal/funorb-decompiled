@@ -18,17 +18,17 @@ final class EmailAndPasswordLoginRequest extends LoginCredentialRequest {
         field_h = null;
     }
 
-    final tq a(byte param0) {
+    final tq getLoginRequestType(byte param0) {
         if (param0 != -83) {
           return (tq) null;
         }
         return lb.field_e;
     }
 
-    final void a(PacketBuffer param0, int param1) {
+    final void writeCredentials(PacketBuffer param0, int param1) {
         try {
           if (param1 != 47) {
-            this.a((byte) -76);
+            this.getLoginRequestType((byte) -76);
           }
           param0.writeCircumfixedString(684868900, this.field_e);
           param0.writeBase38Name(0, this.field_i);

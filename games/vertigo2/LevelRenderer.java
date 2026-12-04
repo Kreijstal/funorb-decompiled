@@ -306,7 +306,7 @@ final class LevelRenderer {
           if (!hn.field_t) {
             RegistrationAgreementPane.field_N.drawOpaque(0, 0);
           } else {
-            qr.field_l.a(this.field_s.field_e, 28580);
+            RectangleTexturePrimitive.field_l.a(this.field_s.field_e, 28580);
           }
           YawTransformConfiguration.setYawTransform(true, ProxyAuthenticationRequiredException.field_f);
           var6Lifetime1 = this.field_s.field_e[0];
@@ -752,7 +752,7 @@ final class LevelRenderer {
             ((PlayerAvatarRenderer) (Object) stackIn_34_0).syncPlayerPosition(stackIn_35_1, var33[var13]);
           }
           if (hn.field_t) {
-            qr.field_l.a(this.field_s.field_e, 28580);
+            RectangleTexturePrimitive.field_l.a(this.field_s.field_e, 28580);
           } else {
             RegistrationAgreementPane.field_N.drawOpaque(0, 0);
           }
@@ -1471,7 +1471,7 @@ final class LevelRenderer {
             if (!hn.field_t) {
               RegistrationAgreementPane.field_N.drawOpaque(0, 0);
             } else {
-              qr.field_l.a(this.field_s.field_e, 28580);
+              RectangleTexturePrimitive.field_l.a(this.field_s.field_e, 28580);
             }
             YawTransformConfiguration.setYawTransform(true, ProxyAuthenticationRequiredException.field_f);
           }

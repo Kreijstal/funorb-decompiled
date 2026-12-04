@@ -132,7 +132,7 @@ final class gh {
             var11 = kb.field_d[0];
             var20 = var11;
             var20Lifetime2 = var11;
-            var10 = c.field_i;
+            var10 = AccountNameLoginRequest.field_i;
             var9.field_n.a(var10, var11, 11, -78);
             var12 = un.field_Lb;
             var14 = kb.field_d[1];

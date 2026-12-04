@@ -373,7 +373,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.a((byte) -7, "INSTRUCTIONS_MULTIPLAYER_3");
                 if (var2 != null) {
-                  nh.field_i = in.a(0, var2);
+                  LineTexturePrimitive.field_i = in.a(0, var2);
                 }
                 var2 = en.a((byte) -109, "TEXT_DETAIL");
                 if (null != var2) {
@@ -1472,7 +1472,7 @@ class ah extends LobbyAndChatMessages {
                 }
                 var2 = en.a((byte) -98, "keycode_turnright");
                 if (var2 != null) {
-                  ve.field_a = 255 & var2[0];
+                  QuickChatParameterType.field_a = 255 & var2[0];
                 }
                 var2 = en.a((byte) -43, "keycode_dynamite");
                 if (null != var2) {

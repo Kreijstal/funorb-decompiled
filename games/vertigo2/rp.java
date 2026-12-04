@@ -4,7 +4,7 @@
 final class rp implements TextureProvider {
     private Sprite[] field_h;
     private SoftwareModelMesh field_g;
-    static ve field_f;
+    static QuickChatParameterType field_f;
     static String field_b;
     static int field_a;
     static String[] field_e;
@@ -194,7 +194,7 @@ final class rp implements TextureProvider {
     }
 
     static {
-        field_f = new ve(14, 0, 4, 1);
+        field_f = new QuickChatParameterType(14, 0, 4, 1);
         field_d = "Blue won!";
         field_b = "<%0> is not a member, and cannot play with the current options.";
     }

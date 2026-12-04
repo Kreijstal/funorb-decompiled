@@ -145,7 +145,7 @@ final class bm extends TextureOperator {
         if (null != TextureOperator.field_n) {
           TextureOperator.field_n.a((byte) 34);
         }
-        if (ui.field_g != param0) {
+        if (TextureMaterialProperties.field_g != param0) {
           SpriteState.h(0);
         }
         FullscreenStatusDialog.field_Y = 0;

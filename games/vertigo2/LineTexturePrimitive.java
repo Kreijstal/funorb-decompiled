@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nh extends jq {
+final class LineTexturePrimitive extends TextureDrawingPrimitive {
     private int field_j;
     private int field_q;
     static String[] field_l;
@@ -29,7 +29,7 @@ final class nh extends jq {
             }
             if (param1 != -113) {
               var3 = (String) null;
-              nh.a((String) null, (byte) 14);
+              LineTexturePrimitive.a((String) null, (byte) 14);
             }
             return false;
           }
@@ -48,7 +48,7 @@ final class nh extends jq {
         }
     }
 
-    nh(int param0, int param1, int param2, int param3, int param4, int param5) {
+    LineTexturePrimitive(int param0, int param1, int param2, int param3, int param4, int param5) {
         super(-1, param4, param5);
         this.field_q = param2;
         this.field_j = param0;
@@ -72,19 +72,19 @@ final class nh extends jq {
         field_p = null;
     }
 
-    final void b(int param0, byte param1, int param2) {
+    final void drawScaledFillAndOutline(int param0, byte param1, int param2) {
         if (param1 < 26) {
           field_i = (String) null;
         }
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void drawScaledFill(int param0, byte param1, int param2) {
         if (param1 >= -31) {
           this.field_k = 41;
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawScaledOutline(int param0, int param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;

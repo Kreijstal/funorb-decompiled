@@ -79,7 +79,7 @@ final class np extends UiPanel {
           var10 = 50;
           var11 = 0;
           for (var12 = 0; ModalDialogHost.field_M.length > var12; var12++) {
-            var13 = new UiPanel(0L, param3, qr.field_k[var12]);
+            var13 = new UiPanel(0L, param3, RectangleTexturePrimitive.field_k[var12]);
             var14 = new UiPanel(0L, param3, ModalDialogHost.field_M[var12]);
             var15 = param3.field_z.stringWidth(ModalDialogHost.field_M[var12]);
             var13.a(115, 65, 15, var10, 20);

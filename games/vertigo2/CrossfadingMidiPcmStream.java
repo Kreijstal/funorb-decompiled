@@ -368,7 +368,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     final static void setAppletStartupMarker(java.applet.Applet param0, int param1) {
         String var3 = null;
         long var4 = 0L;
-        tb.field_b = true;
+        ArchiveTextureSource.field_b = true;
         String var2 = "tuhstatbut";
         if (param1 != 11514) {
           return;
@@ -474,9 +474,9 @@ final class CrossfadingMidiPcmStream extends PcmStream {
           var3_int = 0;
           var4 = be.field_t;
           while (mn.field_q.length > var3_int) {
-            var5 = gd.field_s[var3_int];
+            var5 = BezierTexturePrimitive.field_s[var3_int];
             if (0 > var5) {
-              var4 = var4 + gd.field_k;
+              var4 = var4 + BezierTexturePrimitive.field_k;
             } else {
               var6 = uc.a(mn.field_q[var3_int], true, false);
               var7 = -(var6 >> 1) + CanvasInputAndViewportState.field_c;

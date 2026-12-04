@@ -6,7 +6,7 @@ import java.io.*;
 final class f extends TextureOperator {
     private int field_G;
     private int field_z;
-    static ve field_H;
+    static QuickChatParameterType field_H;
     static int field_y;
     static long field_F;
     static int field_B;
@@ -29,7 +29,7 @@ final class f extends TextureOperator {
             uh.field_Wb = new BitPacketBuffer(param2);
             ArchiveSourceManager.field_g = param3;
             DisplayMode.field_d = param6;
-            pl.field_i = param8;
+            EllipseTexturePrimitive.field_i = param8;
             lm.field_G = param10;
             if (param13 != 6) {
               f.b(true);
@@ -171,7 +171,7 @@ final class f extends TextureOperator {
             }
             if (1 == MusicPatch.field_t) {
               if (IntHashTable.field_f.status == 2) {
-                stackIn_14_0 = pl.a((byte) 11, -1);
+                stackIn_14_0 = EllipseTexturePrimitive.a((byte) 11, -1);
                 return stackIn_14_0;
               }
               if (IntHashTable.field_f.status == 1) {
@@ -192,13 +192,13 @@ final class f extends TextureOperator {
               if (fn.field_y.availableBytes(15166) > 0) {
                 var1_int = fn.field_y.readByteOrEof((byte) -113);
                 if (0 != var1_int) {
-                  stackIn_30_0 = pl.a((byte) 11, var1_int);
+                  stackIn_30_0 = EllipseTexturePrimitive.a((byte) 11, var1_int);
                   return stackIn_30_0;
                 }
                 MusicPatch.field_t = MusicPatch.field_t + 1;
               } else {
                 if (IntHashTable.field_e < gk.correctedCurrentTimeMillis(param0 + 75)) {
-                  stackIn_26_0 = pl.a((byte) 11, -2);
+                  stackIn_26_0 = EllipseTexturePrimitive.a((byte) 11, -2);
                   return stackIn_26_0;
                 }
               }
@@ -215,7 +215,7 @@ final class f extends TextureOperator {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return pl.a((byte) 11, -3);
+            return EllipseTexturePrimitive.a((byte) 11, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -389,7 +389,7 @@ final class f extends TextureOperator {
     }
 
     static {
-        field_H = new ve(6, 0, 4, 2);
+        field_H = new QuickChatParameterType(6, 0, 4, 2);
         field_I = new String[]{"Waiting for text", "Warte auf Text", "En attente du texte", "Aguardando textos", "Op tekst wachten", "Esperando a texto"};
         field_D = "Rating";
         field_J = "Remove <%0> from ignore list";

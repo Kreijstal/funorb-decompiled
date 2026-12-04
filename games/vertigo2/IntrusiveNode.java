@@ -30,16 +30,16 @@ class IntrusiveNode {
         }
     }
 
-    final static ve findGameModeById(int param0, int param1) {
+    final static QuickChatParameterType findQuickChatParameterType(int param0, int param1) {
         int var3 = 0;
-        ve[] var2;
+        QuickChatParameterType[] var2;
         int var4;
-        ve[] var5;
+        QuickChatParameterType[] var5;
         var4 = Vertigo2.field_L ? 1 : 0;
         if (param1 >= -21) {
           field_g = (int[]) null;
         }
-        var5 = GzipDecompressor.getRegisteredGameModes(-15922);
+        var5 = GzipDecompressor.getQuickChatParameterTypes(-15922);
         var2 = var5;
         for (var3 = 0; var3 < var5.length; var3++) {
           if (var5[var3].field_e == param0) {

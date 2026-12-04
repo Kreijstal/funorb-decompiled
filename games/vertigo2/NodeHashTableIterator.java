@@ -176,11 +176,11 @@ final class NodeHashTableIterator implements Iterator {
           null == gk.field_c) {
           var3 = 0;
         }
-        if (ui.field_g == 0 &&
+        if (TextureMaterialProperties.field_g == 0 &&
           null != MultiplayerRejectionOverlayState.field_d) {
           var3 = 0;
         }
-        if (ui.field_g == 2 &&
+        if (TextureMaterialProperties.field_g == 2 &&
           !ByteStorage.a((byte) 127)) {
           var3 = 0;
         }
@@ -191,15 +191,15 @@ final class NodeHashTableIterator implements Iterator {
             } else {
               var4_ref_String = SpriteState.field_D.toString();
               if (!wn.a(var4_ref_String, 0)) {
-                var5 = ui.field_g;
+                var5 = TextureMaterialProperties.field_g;
                 if (var5 == 0 &&
-                  gd.field_j != null) {
+                  BezierTexturePrimitive.field_j != null) {
                   var5 = 1;
                 }
                 if (ArchiveProvider.a(0, var5) == 2) {
                   SecondaryNodeDequeIterator.a(var5, 1, param0, (byte) 118);
                 }
-                tf.a(ui.field_g, ea.field_b, -117, var4_ref_String, param1, -1);
+                tf.a(TextureMaterialProperties.field_g, ea.field_b, -117, var4_ref_String, param1, -1);
                 SpriteState.h(0);
               } else {
                 var13 = (String) null;
@@ -212,7 +212,7 @@ final class NodeHashTableIterator implements Iterator {
               }
             }
           } else {
-            if (ui.field_g != 0) {
+            if (TextureMaterialProperties.field_g != 0) {
               SpriteState.h(0);
             }
           }
@@ -243,9 +243,9 @@ final class NodeHashTableIterator implements Iterator {
         var17 = ValidationStatusWidget.field_V;
         var16 = jk.a(15709, var17);
         var19 = var16;
-        if (ui.field_g != 2) {
+        if (TextureMaterialProperties.field_g != 2) {
           var7 = "";
-          if (ui.field_g != 0) {
+          if (TextureMaterialProperties.field_g != 0) {
             var28 = var7 + var19 + ": ";
             var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var28);
             if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
@@ -253,9 +253,9 @@ final class NodeHashTableIterator implements Iterator {
             }
             return true;
           }
-          if (gd.field_j == null) {
+          if (BezierTexturePrimitive.field_j == null) {
             if (!IndexedSpriteState.field_i) {
-              if (gd.field_j == null) {
+              if (BezierTexturePrimitive.field_j == null) {
                 var33 = var7 + var19 + ": ";
                 var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var33);
                 if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
@@ -264,7 +264,7 @@ final class NodeHashTableIterator implements Iterator {
                 return true;
               }
               if (!ViewportSizingController.field_t) {
-                var31 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{gd.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
+                var31 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
                 var32 = var31 + var19 + ": ";
                 var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var32);
                 if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
@@ -273,7 +273,7 @@ final class NodeHashTableIterator implements Iterator {
                 return true;
               }
               if (null == LoginCredentialRequest.field_a) {
-                var29 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{gd.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
+                var29 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
                 var30 = var29 + var19 + ": ";
                 var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var30);
                 if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
@@ -291,9 +291,9 @@ final class NodeHashTableIterator implements Iterator {
             }
             var7 = "[" + SpriteState.field_A + "] ";
           }
-          if (gd.field_j != null) {
+          if (BezierTexturePrimitive.field_j != null) {
             if (!ViewportSizingController.field_t) {
-              var36 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{gd.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
+              var36 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
               var37 = var36 + var19 + ": ";
               var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var37);
               if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
@@ -302,7 +302,7 @@ final class NodeHashTableIterator implements Iterator {
               return true;
             }
             if (null == LoginCredentialRequest.field_a) {
-              var34 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{gd.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
+              var34 = "[" + Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, ie.field_Rb, -112) + "] ";
               var35 = var34 + var19 + ": ";
               var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var35);
               if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {

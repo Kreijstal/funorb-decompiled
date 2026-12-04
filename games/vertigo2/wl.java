@@ -24,7 +24,7 @@ final class wl {
           UiWidget.field_x.writeInt(he.field_u[3], 0);
           LevelCamera.writeRandomDatBytes(UiWidget.field_x, 117);
           UiWidget.field_x.writeShort(param3, -1783);
-          param4.a(UiWidget.field_x, 47);
+          param4.writeCredentials(UiWidget.field_x, 47);
           uh.field_Wb.position = 0;
           if (param0) {
             uh.field_Wb.writeByte(18, 95);
@@ -38,7 +38,7 @@ final class wl {
           uh.field_Wb.writeInt(ng.field_c, 0);
           uh.field_Wb.writeLong((byte) -116, ArchiveIndex.field_d);
           var6 = 0;
-          if (pl.field_i) {
+          if (EllipseTexturePrimitive.field_i) {
             var6 = var6 | 1;
           }
           if (lm.field_G) {

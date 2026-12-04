@@ -11,7 +11,7 @@ final class hj {
     static int field_d;
 
     final static void a(int param0, byte param1) {
-        nd.field_k = param0;
+        AlternateAccountNameLoginRequest.field_k = param0;
         if (null != qc.field_v) {
           qc.field_v.setMasterVolume(-82, param0);
         }
@@ -62,7 +62,7 @@ final class hj {
         boolean stackIn_50_11 = false;
         int var2;
         ByteArrayPoolSupport.a((byte) -59);
-        if (gd.field_j == null) {
+        if (BezierTexturePrimitive.field_j == null) {
           var2 = 0;
           stackIn_3_0 = 109;
           stackIn_3_1 = 13;
@@ -78,7 +78,7 @@ final class hj {
           stackIn_9_11 = (LevelRenderer.field_b) || (PacketBuffer.field_q);
           fn.updateLobbyInterfaceWithIntGuard(stackIn_3_0, stackIn_3_1, stackIn_3_2 != 0, stackIn_3_3, stackIn_3_4, stackIn_4_5, stackIn_7_6, stackIn_7_7, stackIn_7_8, stackIn_7_9, stackIn_7_10, stackIn_9_11);
         } else {
-          if (kh.a(-3, gd.field_j.field_Qb)) {
+          if (kh.a(-3, BezierTexturePrimitive.field_j.field_Qb)) {
             var2 = 1;
             stackIn_44_0 = 109;
             stackIn_44_1 = 13;

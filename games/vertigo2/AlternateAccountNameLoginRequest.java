@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nd extends c {
+final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
     static String field_l;
     static String field_j;
     static int field_k;
@@ -9,7 +9,7 @@ final class nd extends c {
     public static void clearDeclaredStaticReferences(int param0) {
         field_l = null;
         if (param0 >= -15) {
-          nd.clearDeclaredStaticReferences(-114);
+          AlternateAccountNameLoginRequest.clearDeclaredStaticReferences(-114);
           field_j = null;
           return;
         }
@@ -49,7 +49,7 @@ final class nd extends c {
           oq.a((od) (stackIn_2_0), stackIn_2_1, stackIn_2_2, stackIn_3_3, param0.field_l, (int[]) null, param0.field_e, param0.field_b, param0.field_a);
           if (param0.field_s == 0 &&
             !ja.a(param1 ^ -32193) &&
-            gd.field_j == null &&
+            BezierTexturePrimitive.field_j == null &&
             MultiplayerRejectionOverlayState.field_d == null) {
             if (!hj.field_b) {
               var5 = un.field_Lb;
@@ -62,8 +62,8 @@ final class nd extends c {
           }
           if (param0.field_s == 1 &&
             !ja.a(-1) &&
-            null != gd.field_j &&
-            param0.field_q == gd.field_j.a((byte) -38)) {
+            null != BezierTexturePrimitive.field_j &&
+            param0.field_q == BezierTexturePrimitive.field_j.a((byte) -38)) {
             if (!hj.field_b) {
               var9 = un.field_Lb;
               var10 = up.field_D;
@@ -100,11 +100,11 @@ final class nd extends c {
         }
     }
 
-    nd(long param0, String param1) {
+    AlternateAccountNameLoginRequest(long param0, String param1) {
         super(param0, param1);
     }
 
-    final tq a(byte param0) {
+    final tq getLoginRequestType(byte param0) {
         if (param0 != -83) {
           field_k = 28;
           return hj.field_a;

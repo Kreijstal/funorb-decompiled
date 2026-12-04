@@ -134,7 +134,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           if (param3 == 1) {
             param3 = 0;
           }
-          ui.field_g = param3;
+          TextureMaterialProperties.field_g = param3;
           ea.field_b = param1;
           var7 = (CharSequence) ((Object) param1);
           sm.field_Kb = rc.a(var7, 320);

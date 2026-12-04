@@ -491,7 +491,7 @@ final class wn {
             ProxyAuthenticationRequiredException.field_d = SecondaryNodeHashTable.field_b;
           }
           if (SecondaryNodeHashTable.field_b == ProxyAuthenticationRequiredException.field_d &&
-            c.a(1, (byte) -104)) {
+            AccountNameLoginRequest.a(1, (byte) -104)) {
             var9Lifetime1 = SoundCache.field_f.readUnsignedByte(-11);
             SoundCache.field_f.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -512,18 +512,18 @@ final class wn {
                 ProxyAuthenticationRequiredException.field_d = NumericDateInputWidget.field_O;
                 ca.field_b = -1;
               } else {
-                c.a(ArchiveNetworkClient.c(1), (byte) -104);
-                mr.field_a = new Boolean(nr.a(SoundCache.field_f, 67));
+                AccountNameLoginRequest.a(ArchiveNetworkClient.c(1), (byte) -104);
+                mr.field_a = new Boolean(CachedMaterialTextureSource.a(SoundCache.field_f, 67));
                 SoundCache.field_f.position = 0;
               }
             }
           }
           if (ProxyAuthenticationRequiredException.field_d == RandomAccessCacheFile.field_f) {
             var9Lifetime2 = 2;
-            if (c.a(var9Lifetime2, (byte) -104)) {
+            if (AccountNameLoginRequest.a(var9Lifetime2, (byte) -104)) {
               var10Lifetime1 = SoundCache.field_f.readUnsignedShort((byte) -11);
               SoundCache.field_f.position = 0;
-              if (c.a(var10Lifetime1, (byte) -104)) {
+              if (AccountNameLoginRequest.a(var10Lifetime1, (byte) -104)) {
                 var11 = AgeValidator.field_m.length;
                 for (var12 = 0; var12 < var11; var12++) {
                   AgeValidator.field_m[var12] = SoundCache.field_f.readCircumfixedString(true);

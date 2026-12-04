@@ -290,7 +290,7 @@ final class cb extends UiPanel {
                 stackIn_8_0Lifetime1 = this;
                 stackIn_8_1Lifetime1 = null;
                 stackIn_8_2Lifetime1 = null;
-                stackIn_8_5 = tb.field_c;
+                stackIn_8_5 = ArchiveTextureSource.field_c;
               }
               this.field_Ob = new sm(stackIn_6_3, stackIn_6_4, stackIn_8_5);
               this.field_Nb.b(this.field_Ob, 120);

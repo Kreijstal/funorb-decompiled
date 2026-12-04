@@ -16,7 +16,7 @@ final class kq extends UiPanel {
     private int field_Ob;
     private int field_Tb;
     private int field_Ib;
-    static ve field_Lb;
+    static QuickChatParameterType field_Lb;
     static IntrusiveDeque field_Rb;
     private int field_Hb;
     private nk[] field_Wb;
@@ -89,7 +89,7 @@ final class kq extends UiPanel {
     final static void b(int param0, boolean param1) {
         AccountRequestState.a(8, param1);
         if (param0 > -45) {
-          field_Lb = (ve) null;
+          field_Lb = (QuickChatParameterType) null;
         }
         SpriteState.a(0, param1);
     }
@@ -284,6 +284,6 @@ final class kq extends UiPanel {
         field_Vb = "Loading animations";
         field_Jb = 22;
         field_Ub = "Join <%0>'s game";
-        field_Lb = new ve(13, 0, 1, 0);
+        field_Lb = new QuickChatParameterType(13, 0, 1, 0);
     }
 }

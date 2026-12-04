@@ -42,7 +42,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
         if (null != un.field_Lb) {
           un.field_Lb.a(param1, -64);
-          gd.a(3206, param1);
+          BezierTexturePrimitive.a(3206, param1);
           if (up.field_z == null) {
             dc.a(param1, (byte) -110);
             if (param0 == 53) {
@@ -59,7 +59,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           }
           return;
         }
-        gd.a(3206, param1);
+        BezierTexturePrimitive.a(3206, param1);
         if (up.field_z != null) {
           up.field_z.b(param1, 0);
           dc.a(param1, (byte) -110);

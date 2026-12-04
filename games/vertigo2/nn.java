@@ -34,9 +34,9 @@ final class nn extends IntrusiveNode {
           MultiplayerStatusMessages.field_f.a(89, var6_int - 6, -6 + td.field_c.field_db, 3, 3);
           var7 = -5 + MultiplayerStatusMessages.field_f.field_db;
           bp.field_C.a(94, 485 + param1 + (2 + param3), param2, var7 - param2, 5);
-          dj.field_d.a(115, -param1 + bp.field_C.field_Fb - ui.field_b.field_Fb, param2, 0, param1);
+          dj.field_d.a(115, -param1 + bp.field_C.field_Fb - TextureMaterialProperties.field_b.field_Fb, param2, 0, param1);
           var7 = var7 - (2 + param2);
-          ui.field_b.a(82, ui.field_b.field_Fb, param2, 0, param1 + dj.field_d.field_Fb);
+          TextureMaterialProperties.field_b.a(82, TextureMaterialProperties.field_b.field_Fb, param2, 0, param1 + dj.field_d.field_Fb);
           LabeledWidgetContainer.field_R.a(5, 2, param3, var7 - 5, 5, param1 + 485 + (2 + param3), param0 ^ 3125);
           if (null != TextLineMetrics.field_a) {
             TextLineMetrics.field_a.setBounds(false, LabeledWidgetContainer.field_R.field_wb, LabeledWidgetContainer.field_R.field_N, LabeledWidgetContainer.field_R.field_db, LabeledWidgetContainer.field_R.field_Fb);

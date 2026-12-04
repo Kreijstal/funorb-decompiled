@@ -27,17 +27,17 @@ final class ClientException extends RuntimeException {
         }
         stackIn_9_0 = ca.field_h;
         stackIn_9_1 = param0 ^ 0;
-        stackIn_10_2 = (param3) && (!param2) && (!ce.field_c) && (null == gd.field_j) && (MultiplayerRejectionOverlayState.field_d == null);
+        stackIn_10_2 = (param3) && (!param2) && (!ce.field_c) && (null == BezierTexturePrimitive.field_j) && (MultiplayerRejectionOverlayState.field_d == null);
         ((UiPanel) (Object) stackIn_9_0).a(stackIn_9_1, stackIn_10_2);
         stackIn_16_0 = ud.field_A;
         stackIn_16_1 = 0;
-        stackIn_17_2 = (param3) && (!param2) && (!ce.field_c) && (gd.field_j == null) && (null == MultiplayerRejectionOverlayState.field_d);
+        stackIn_17_2 = (param3) && (!param2) && (!ce.field_c) && (BezierTexturePrimitive.field_j == null) && (null == MultiplayerRejectionOverlayState.field_d);
         ((UiPanel) (Object) stackIn_16_0).a(stackIn_16_1, stackIn_17_2);
         stackIn_21_0 = oc.field_v;
         stackIn_21_1 = 0;
         stackIn_22_2 = (param3) && (!param2) && (ce.field_c);
         ((UiPanel) (Object) stackIn_21_0).a(stackIn_21_1, stackIn_22_2);
-        qo.field_D.field_b.k(0);
+        ShapeDrawingTextureFilter.field_D.field_b.k(0);
         if (0 != DirectByteStorage.field_j.field_tb) {
           LevelCamera.field_v = true;
         }
@@ -147,12 +147,12 @@ final class ClientException extends RuntimeException {
           var6 = 0;
           var7 = 0;
           var8 = 0;
-          if (gd.field_j != null && (null != sf.field_f ||
+          if (BezierTexturePrimitive.field_j != null && (null != sf.field_f ||
             te.field_D != null ||
             null != SectorCacheStore.field_e ||
             MouseWheelInput.field_b != null)) {
             for (var9 = 0; ol.field_A > var9; var9++) {
-              var10_int = gd.field_j.field_fc[var9] & 255;
+              var10_int = BezierTexturePrimitive.field_j.field_fc[var9] & 255;
               if (sf.field_f != null &&
                 sf.field_f[var9] != null &&
                 sf.field_f[var9][var10_int]) {
@@ -280,7 +280,7 @@ final class ClientException extends RuntimeException {
               var13.field_Tb.field_H = var25_int;
               var13.field_Tb.field_B = var25_int;
               if (vd.field_d == param1) {
-                if (!gd.field_j.field_kc) {
+                if (!BezierTexturePrimitive.field_j.field_kc) {
                   var13.field_Lb.field_S = LevelSimulation.field_F;
                 }
               } else {
@@ -298,7 +298,7 @@ final class ClientException extends RuntimeException {
                 }
               }
               var26_int = 0;
-              if (gd.field_j != null &&
+              if (BezierTexturePrimitive.field_j != null &&
                 LevelCamera.isLocalPlayerLobbyHost(false) &&
                 RadialSelectorWidget.field_N != var13.field_Pb) {
                 if (var13.field_Tb.field_S != null) {
@@ -371,7 +371,7 @@ final class ClientException extends RuntimeException {
                   tj.a(ModalDialogHost.field_N, 0, param1, var13, false, 0, MultiplayerLobbyState.field_e);
                 }
               } else {
-                ui.a(var13.field_Pb, param4, (byte) 99);
+                TextureMaterialProperties.a(var13.field_Pb, param4, (byte) 99);
               }
             }
             var11 = var13;
@@ -453,7 +453,7 @@ final class ClientException extends RuntimeException {
                 var26 = null;
                 var27Lifetime1 = 0;
                 for (var28_int = 0; ol.field_A > var28_int; var28_int++) {
-                  var29 = gd.field_j.field_fc[var28_int] & 255;
+                  var29 = BezierTexturePrimitive.field_j.field_fc[var28_int] & 255;
                   var30 = 0;
                   if (sf.field_f != null &&
                     sf.field_f[var28_int] != null &&
@@ -521,7 +521,7 @@ final class ClientException extends RuntimeException {
                 }
                 if (vd.field_d == param1 &&
                   !LevelCamera.isLocalPlayerLobbyHost(false)) {
-                  var28 = gd.field_j.field_Nb;
+                  var28 = BezierTexturePrimitive.field_j.field_Nb;
                   var25Lifetime2 = (String) (var25Lifetime2) + "<br>" + Vertigo2.substituteIndexedPlaceholders(new String[]{var28}, DropTargetWidgetContainer.field_J, -119);
                 }
                 NumericDateInputWidget.field_S = (String) (var25Lifetime2);

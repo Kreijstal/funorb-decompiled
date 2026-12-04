@@ -175,7 +175,7 @@ final class bs extends UiPanel {
             var2.drawSilhouette(-2, -2, 16777215);
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
           }
-          pl.field_h.bindAsRenderTarget();
+          EllipseTexturePrimitive.field_h.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           ln.d(-28558);
         } catch (RuntimeException runtimeException) {
@@ -187,7 +187,7 @@ final class bs extends UiPanel {
         UiPanel var3 = null;
         UiPanel var4 = null;
         try {
-          qr.field_q = tn.a("display_name_changed", param0, -99, "basic");
+          RectangleTexturePrimitive.field_q = tn.a("display_name_changed", param0, -99, "basic");
           h.field_D = new dm(0L, pb.field_b, StripedProgressWidget.field_J, nf.field_o);
           RadialSelectorWidget.field_O = new dm(0L, pb.field_b, RichTextLayout.field_s, eq.field_B);
           EmailAndPasswordLoginRequest.field_g = new UiPanel(0L, (UiPanel) null);

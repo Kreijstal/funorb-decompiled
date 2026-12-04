@@ -8,7 +8,7 @@ final class nb extends TextureOperator {
     private int field_C;
     static UiPanel field_D;
     static PixelCacheSlot field_F;
-    static ve field_B;
+    static QuickChatParameterType field_B;
     static String field_y;
 
     final static void a(int param0, BitmapFont param1, BitmapFont param2, byte param3) {
@@ -338,10 +338,10 @@ final class nb extends TextureOperator {
         RuntimeException var2_ref = null;
         var3 = Vertigo2.field_L ? 1 : 0;
         try {
-          var4 = (hn) (qo.field_B.beginBackward((byte) 100));
+          var4 = (hn) (ShapeDrawingTextureFilter.field_B.beginBackward((byte) 100));
           while (var4 != null) {
             lh.a(param0, var4, (byte) 81);
-            var4 = (hn) (qo.field_B.nextBackward(45));
+            var4 = (hn) (ShapeDrawingTextureFilter.field_B.nextBackward(45));
           }
           var2 = vf.field_C.beginBackward((byte) 100);
           while (var2 != null) {
@@ -421,6 +421,6 @@ final class nb extends TextureOperator {
         field_E = "Select mode";
         field_z = true;
         field_F = new PixelCacheSlot(0, 0);
-        field_B = new ve(15, 0, 1, 0);
+        field_B = new QuickChatParameterType(15, 0, 1, 0);
     }
 }

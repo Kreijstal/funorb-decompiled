@@ -105,9 +105,9 @@ final class fm {
           dj.field_d.field_z = GameKeyHandler.field_f;
           bp.field_C.b(dj.field_d, 120);
           bp.field_C.i(-2147483648);
-          ui.field_b = new UiPanel(0L, (UiPanel) null);
-          ui.field_b.field_Bb = var16;
-          bp.field_C.b(ui.field_b, 121);
+          TextureMaterialProperties.field_b = new UiPanel(0L, (UiPanel) null);
+          TextureMaterialProperties.field_b.field_Bb = var16;
+          bp.field_C.b(TextureMaterialProperties.field_b, 121);
           hl.field_q = new UiPanel[5];
           w.field_C = new UiPanel[5];
           gh.field_d = new UiPanel[5];

@@ -64,17 +64,17 @@ final class GameplayScreen {
           if (ln.field_d != null &&
             ln.field_d.field_B >= 0 &&
             null == AccountCreationResultPanel.field_pb) {
-            stackIn_17_0 = ((1 << var5 & qr.field_j) == 0) ? 0 : 1;
+            stackIn_17_0 = ((1 << var5 & RectangleTexturePrimitive.field_j) == 0) ? 0 : 1;
             var6 = stackIn_17_0;
             if (var6 == 0) {
-              qr.field_j = qr.field_j | 1 << var5;
+              RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | 1 << var5;
               sk.field_b = sk.field_b - (1 << var5);
             }
           }
-          jq.field_e = jq.field_e | var4_int;
+          TextureDrawingPrimitive.field_e = TextureDrawingPrimitive.field_e | var4_int;
           LevelRenderable.field_b.addFirst(new fa(param1), false);
           if (!this.field_c) {
-            ProgressDialog.field_eb.addFirst(new nf(param1, param2, qr.field_j, sk.field_b, GrowableIntArray.field_j, ki.field_c), false);
+            ProgressDialog.field_eb.addFirst(new nf(param1, param2, RectangleTexturePrimitive.field_j, sk.field_b, GrowableIntArray.field_j, ki.field_c), false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -185,43 +185,43 @@ final class GameplayScreen {
               var5 = (DebouncedFieldValidator.field_f ^ ln.field_d.field_s) % 8;
               switch (var5) {
                 case 0:
-                  c.field_h = c.field_h - 1;
+                  AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h - 1;
                   gi.field_u = gi.field_u + ProxySocketConnector.field_e;
                   break;
                 case 1:
-                  gi.field_u = gi.field_u + c.field_h;
+                  gi.field_u = gi.field_u + AccountNameLoginRequest.field_h;
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e - 1;
                   break;
                 case 3:
-                  gi.field_u = gi.field_u - c.field_h;
+                  gi.field_u = gi.field_u - AccountNameLoginRequest.field_h;
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e + 1;
                   break;
                 case 6:
                   RichTextWidget.field_R = RichTextWidget.field_R - ProxySocketConnector.field_e;
-                  c.field_h = c.field_h - 1;
+                  AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h - 1;
                 default:
                   break;
                 case 7:
-                  RichTextWidget.field_R = RichTextWidget.field_R - c.field_h;
+                  RichTextWidget.field_R = RichTextWidget.field_R - AccountNameLoginRequest.field_h;
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e - 1;
                   if (var12 == 0) {
                     break;
                   }
                 case 5:
-                  RichTextWidget.field_R = RichTextWidget.field_R + c.field_h;
+                  RichTextWidget.field_R = RichTextWidget.field_R + AccountNameLoginRequest.field_h;
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e + 1;
                   if (var12 == 0) {
                     break;
                   }
                 case 4:
-                  c.field_h = c.field_h + 1;
+                  AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h + 1;
                   RichTextWidget.field_R = RichTextWidget.field_R + ProxySocketConnector.field_e;
                   if (var12 == 0) {
                     break;
                   }
                 case 2:
                   gi.field_u = gi.field_u - ProxySocketConnector.field_e;
-                  c.field_h = c.field_h + 1;
+                  AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h + 1;
                   break;
               }
               var5 = (ln.field_d.field_s ^ DebouncedFieldValidator.field_f + var4) % 5;
@@ -253,7 +253,7 @@ final class GameplayScreen {
                     break;
                   }
                 case 0:
-                  qr.field_j = qr.field_j | ki.field_c + sk.field_b << 17;
+                  RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | ki.field_c + sk.field_b << 17;
                   break;
               }
               var5 = (gi.field_u + DebouncedFieldValidator.field_f * ProxySocketConnector.field_e) % 8;
@@ -457,51 +457,51 @@ final class GameplayScreen {
                 var7 = (ln.field_d.field_s ^ DebouncedFieldValidator.field_f) % 8;
                 switch (var7) {
                   case 3:
-                    gi.field_u = gi.field_u - c.field_h;
+                    gi.field_u = gi.field_u - AccountNameLoginRequest.field_h;
                     ProxySocketConnector.field_e = ProxySocketConnector.field_e + 1;
                     break;
                   case 4:
-                    c.field_h = c.field_h + 1;
+                    AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h + 1;
                     RichTextWidget.field_R = RichTextWidget.field_R + ProxySocketConnector.field_e;
                     break;
                   case 6:
                     RichTextWidget.field_R = RichTextWidget.field_R - ProxySocketConnector.field_e;
-                    c.field_h = c.field_h - 1;
+                    AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h - 1;
                   default:
                     break;
                   case 7:
-                    RichTextWidget.field_R = RichTextWidget.field_R - c.field_h;
+                    RichTextWidget.field_R = RichTextWidget.field_R - AccountNameLoginRequest.field_h;
                     ProxySocketConnector.field_e = ProxySocketConnector.field_e - 1;
                     if (var12 == 0) {
                       break;
                     }
                   case 5:
-                    RichTextWidget.field_R = RichTextWidget.field_R + c.field_h;
+                    RichTextWidget.field_R = RichTextWidget.field_R + AccountNameLoginRequest.field_h;
                     ProxySocketConnector.field_e = ProxySocketConnector.field_e + 1;
                     if (var12 == 0) {
                       break;
                     }
                   case 2:
-                    c.field_h = c.field_h + 1;
+                    AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h + 1;
                     gi.field_u = gi.field_u - ProxySocketConnector.field_e;
                     if (var12 == 0) {
                       break;
                     }
                   case 1:
-                    gi.field_u = gi.field_u + c.field_h;
+                    gi.field_u = gi.field_u + AccountNameLoginRequest.field_h;
                     ProxySocketConnector.field_e = ProxySocketConnector.field_e - 1;
                     if (var12 == 0) {
                       break;
                     }
                   case 0:
-                    c.field_h = c.field_h - 1;
+                    AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h - 1;
                     gi.field_u = gi.field_u + ProxySocketConnector.field_e;
                     break;
                 }
                 var7 = (ln.field_d.field_s ^ var6 + DebouncedFieldValidator.field_f) % 5;
                 switch (var7) {
                   case 0:
-                    qr.field_j = qr.field_j | sk.field_b + ki.field_c << 17;
+                    RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | sk.field_b + ki.field_c << 17;
                     break;
                   case 2:
                     sk.field_b = sk.field_b - GrowableIntArray.field_j;
@@ -682,7 +682,7 @@ final class GameplayScreen {
           if (!this.field_o) {
             this.field_C = 0;
             if (this.field_w &&
-              jq.a((byte) 29) < 10 &&
+              TextureDrawingPrimitive.a((byte) 29) < 10 &&
               this.field_D.field_r.field_n > 100 &&
               this.field_D.field_r.getSimulationPhase(9979) == 1) {
               this.field_w = false;
@@ -899,9 +899,9 @@ final class GameplayScreen {
           if (uh.field_Xb == null &&
             this.field_D.field_l[this.field_B].field_W > 0 &&
             !this.field_c) {
-            uh.field_Xb = new vi(0, 65535, gi.field_u, RichTextWidget.field_R, ProxySocketConnector.field_e, c.field_h, new int[]{this.field_D.field_l[this.field_B].field_W});
+            uh.field_Xb = new vi(0, 65535, gi.field_u, RichTextWidget.field_R, ProxySocketConnector.field_e, AccountNameLoginRequest.field_h, new int[]{this.field_D.field_l[this.field_B].field_W});
             if (!ag.b(49)) {
-              nr.a(3, -22754, uh.field_Xb);
+              CachedMaterialTextureSource.a(3, -22754, uh.field_Xb);
             }
           }
           if (param0 != 0) {
@@ -944,7 +944,7 @@ final class GameplayScreen {
               this.d(0);
             }
             if (!ag.b(49)) {
-              if (jq.field_e == 0) {
+              if (TextureDrawingPrimitive.field_e == 0) {
                 if (uh.field_Xb != null) {
                   var3_int = param1 ? 1 : 0;
                   gj.a((byte) -113, var3_int != 0, LevelRenderer.field_n, 5);
@@ -971,7 +971,7 @@ final class GameplayScreen {
                 return;
               }
             }
-            if (jq.field_e != 0 ||
+            if (TextureDrawingPrimitive.field_e != 0 ||
               uh.field_Xb != null ||
               AnimationSkeleton.field_y != null ||
               null != j.field_n) {
@@ -1143,47 +1143,47 @@ final class GameplayScreen {
               switch (var4) {
                 case 2:
                   gi.field_u = gi.field_u - ProxySocketConnector.field_e;
-                  c.field_h = c.field_h + 1;
+                  AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h + 1;
                 default:
                   break;
                 case 7:
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e - 1;
-                  RichTextWidget.field_R = RichTextWidget.field_R - c.field_h;
+                  RichTextWidget.field_R = RichTextWidget.field_R - AccountNameLoginRequest.field_h;
                   if (var8 == 0) {
                     break;
                   }
                 case 6:
                   RichTextWidget.field_R = RichTextWidget.field_R - ProxySocketConnector.field_e;
-                  c.field_h = c.field_h - 1;
+                  AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h - 1;
                   if (var8 == 0) {
                     break;
                   }
                 case 5:
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e + 1;
-                  RichTextWidget.field_R = RichTextWidget.field_R + c.field_h;
+                  RichTextWidget.field_R = RichTextWidget.field_R + AccountNameLoginRequest.field_h;
                   if (var8 == 0) {
                     break;
                   }
                 case 4:
                   RichTextWidget.field_R = RichTextWidget.field_R + ProxySocketConnector.field_e;
-                  c.field_h = c.field_h + 1;
+                  AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h + 1;
                   if (var8 == 0) {
                     break;
                   }
                 case 3:
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e + 1;
-                  gi.field_u = gi.field_u - c.field_h;
+                  gi.field_u = gi.field_u - AccountNameLoginRequest.field_h;
                   if (var8 == 0) {
                     break;
                   }
                 case 1:
-                  gi.field_u = gi.field_u + c.field_h;
+                  gi.field_u = gi.field_u + AccountNameLoginRequest.field_h;
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e - 1;
                   if (var8 == 0) {
                     break;
                   }
                 case 0:
-                  c.field_h = c.field_h - 1;
+                  AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h - 1;
                   gi.field_u = gi.field_u + ProxySocketConnector.field_e;
                   break;
               }
@@ -1209,7 +1209,7 @@ final class GameplayScreen {
                     break;
                   }
                 case 0:
-                  qr.field_j = qr.field_j | ki.field_c + sk.field_b << 17;
+                  RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | ki.field_c + sk.field_b << 17;
                   break;
               }
               var4 = (gi.field_u + ProxySocketConnector.field_e * DebouncedFieldValidator.field_f) % 8;
@@ -1462,7 +1462,7 @@ final class GameplayScreen {
                 bc.field_b == DebouncedFieldValidator.field_f) {
                 this.field_G.rotateCameraLeft(15481);
               }
-              if (ve.field_a == DebouncedFieldValidator.field_f ||
+              if (QuickChatParameterType.field_a == DebouncedFieldValidator.field_f ||
                 ~jb.field_y == ~DebouncedFieldValidator.field_f) {
                 this.field_G.rotateCameraRight((byte) 119);
               }
@@ -1472,7 +1472,7 @@ final class GameplayScreen {
               bc.field_b == DebouncedFieldValidator.field_f) {
               this.field_G.rotateCameraLeft(15481);
             }
-            if (ve.field_a == DebouncedFieldValidator.field_f ||
+            if (QuickChatParameterType.field_a == DebouncedFieldValidator.field_f ||
               ~jb.field_y == ~DebouncedFieldValidator.field_f) {
               this.field_G.rotateCameraRight((byte) 119);
             }
@@ -2056,8 +2056,8 @@ final class GameplayScreen {
           stackIn_4_1 = !(2 > fn.field_z);
           this.field_A = stackIn_4_1;
           this.field_B = param2;
-          jq.field_e = 0;
-          qr.field_j = 0;
+          TextureDrawingPrimitive.field_e = 0;
+          RectangleTexturePrimitive.field_j = 0;
           hj.field_c = 2035;
           f.field_B = 43310;
           ki.field_c = 126;
@@ -2069,7 +2069,7 @@ final class GameplayScreen {
           ChatPanelTransitionState.field_b = 1982;
           ProxySocketConnector.field_e = 5180;
           RichTextWidget.field_R = 617;
-          c.field_h = 9170;
+          AccountNameLoginRequest.field_h = 9170;
           gi.field_u = 8768;
           BirthDateValidator.field_k = 2127;
           ca.field_g = 1220;

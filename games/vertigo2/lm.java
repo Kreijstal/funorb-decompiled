@@ -162,13 +162,13 @@ final class lm extends TextureOperator {
           var6 < 50) {
           if (var6 < 20) {
             var7 = var6 * 256 / 20;
-            pl.field_h.drawAdditive(var3, var4, var7);
+            EllipseTexturePrimitive.field_h.drawAdditive(var3, var4, var7);
           } else {
             if (var6 >= 30) {
               var7 = (-(var6 * 256) + 12800) / 20;
-              pl.field_h.drawAdditive(var3, var4, var7);
+              EllipseTexturePrimitive.field_h.drawAdditive(var3, var4, var7);
             } else {
-              pl.field_h.drawAdditive(var3, var4, 256);
+              EllipseTexturePrimitive.field_h.drawAdditive(var3, var4, 256);
             }
           }
         }

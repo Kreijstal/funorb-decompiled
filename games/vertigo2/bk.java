@@ -42,8 +42,8 @@ final class bk {
           if (param0 >= -90) {
             return;
           }
-          ui.field_d = -(sf.field_d >> 1) + kf.field_b;
-          var2 = ui.field_d;
+          TextureMaterialProperties.field_d = -(sf.field_d >> 1) + kf.field_b;
+          var2 = TextureMaterialProperties.field_d;
           for (var3 = 0; MusicPatch.field_y.length > var3; var3++) {
             var4 = ClientException.field_f[var3];
             if (var4 < 0) {

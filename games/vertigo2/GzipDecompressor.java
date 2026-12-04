@@ -17,16 +17,16 @@ final class GzipDecompressor {
         var2 = Vertigo2.field_L ? 1 : 0;
         try {
           MultiplayerRejectionOverlayState.field_d = null;
-          gd.field_j = null;
+          BezierTexturePrimitive.field_j = null;
           qn.field_q = param0;
           if (AccountRegistrationPanel.field_J != null) {
             AccountRegistrationPanel.field_J.clear(0);
             AccountRegistrationPanel.field_J = null;
           }
           GameShell.field_l = null;
-          if (null != nr.field_p) {
-            nr.field_p.clear(0);
-            nr.field_p = null;
+          if (null != CachedMaterialTextureSource.field_p) {
+            CachedMaterialTextureSource.field_p.clear(0);
+            CachedMaterialTextureSource.field_p = null;
           }
           lh.field_b = null;
           if (null != kq.field_Rb) {
@@ -67,11 +67,11 @@ final class GzipDecompressor {
         field_b = null;
     }
 
-    final static ve[] getRegisteredGameModes(int param0) {
+    final static QuickChatParameterType[] getQuickChatParameterTypes(int param0) {
         if (param0 != -15922) {
-          return (ve[]) null;
+          return (QuickChatParameterType[]) null;
         }
-        return new ve[]{g.field_f, EmailFormatValidator.field_o, gi.field_t, ti.field_b, f.field_H, kk.field_e, ValidatedTextField.field_Y, WhirlpoolHasher.field_e, RandomAccessCacheFile.field_g, DelegatingCanvas.field_c, bp.field_y, kq.field_Lb, rp.field_f, nb.field_B};
+        return new QuickChatParameterType[]{g.field_f, EmailFormatValidator.field_o, gi.field_t, ti.field_b, f.field_H, kk.field_e, ValidatedTextField.field_Y, WhirlpoolHasher.field_e, RandomAccessCacheFile.field_g, DelegatingCanvas.field_c, bp.field_y, kq.field_Lb, rp.field_f, nb.field_B};
     }
 
     final void decompress(PacketBuffer param0, byte param1, byte[] param2) {

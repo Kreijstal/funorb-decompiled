@@ -155,7 +155,7 @@ final class DiskCacheWorker implements Runnable {
         }
         if (hj.field_e != null &&
           hj.field_e.field_o) {
-          jq.field_e = jq.field_e & ~hj.field_e.field_p;
+          TextureDrawingPrimitive.field_e = TextureDrawingPrimitive.field_e & ~hj.field_e.field_p;
           ml.field_z = ml.field_z | hj.field_e.field_p;
           ResizableModalDialog.field_V = true;
           hj.field_e = null;
@@ -178,7 +178,7 @@ final class DiskCacheWorker implements Runnable {
           le.a(468713154);
           jn.a(param0 ^ 41);
           if (lc.field_b == 9 &&
-            jq.field_e == 0) {
+            TextureDrawingPrimitive.field_e == 0) {
             lc.field_b = 5;
             gj.a((byte) -123, false, LevelRenderer.field_n, 5);
           }
@@ -545,21 +545,21 @@ final class DiskCacheWorker implements Runnable {
           stackIn_26_4 = !(param4);
           stackIn_25_0.field_gb = gk.a(stackIn_25_1, stackIn_25_2, stackIn_25_3, stackIn_26_4);
           bq.field_B.field_O = 1;
-          qr.field_m = new UiPanel(0L, ja.field_e);
-          qr.field_m.field_O = 1;
-          stackIn_28_0 = qr.field_m;
+          RectangleTexturePrimitive.field_m = new UiPanel(0L, ja.field_e);
+          RectangleTexturePrimitive.field_m.field_O = 1;
+          stackIn_28_0 = RectangleTexturePrimitive.field_m;
           stackIn_28_1 = (Archive) (param3);
           stackIn_28_2 = "lobby";
           stackIn_28_3 = "tab_inactive";
           stackIn_29_4 = !(param4);
           stackIn_28_0.field_Bb = hq.a(gk.a(stackIn_28_1, stackIn_28_2, stackIn_28_3, stackIn_29_4), 202);
-          stackIn_31_0 = qr.field_m;
+          stackIn_31_0 = RectangleTexturePrimitive.field_m;
           stackIn_31_1 = (Archive) (param3);
           stackIn_31_2 = "lobby";
           stackIn_31_3 = "tab_mouseover";
           stackIn_32_4 = !(param4);
           stackIn_31_0.field_Q = hq.a(gk.a(stackIn_31_1, stackIn_31_2, stackIn_31_3, stackIn_32_4), 202);
-          qr.field_m.field_T = var14;
+          RectangleTexturePrimitive.field_m.field_T = var14;
           ArchiveProvider.field_d = new UiPanel(0L, (UiPanel) null);
           ArchiveProvider.field_d.field_Bb = vl.a(206, 3, 0, -1, 1856141, 1127256);
           dj.field_b = new UiPanel(0L, (UiPanel) null);
@@ -668,11 +668,11 @@ final class DiskCacheWorker implements Runnable {
           stackIn_59_3 = !(param4);
           var17 = gk.a(stackIn_58_0, stackIn_58_1, stackIn_58_2, stackIn_59_3);
           LoopingGameSoundController.field_a = new sm(0L, var17[1], var17[0], 1, ja.field_e, (String) null);
-          tb.field_a = new UiPanel(0L, (UiPanel) null);
-          tb.field_a.field_Bb = DialogMessagePane.a(tn.a("slideregion", param3, -90, "lobby"), -27140);
-          tb.field_a.field_Q = DialogMessagePane.a(tn.a("slideregion_mouseover", param3, -95, "lobby"), -27140);
-          tb.field_a.field_cb = DialogMessagePane.a(tn.a("slideregion_mouseheld", param3, -77, "lobby"), -27140);
-          tb.field_a.field_gb = DialogMessagePane.a(tn.a("slideregion_disabled", param3, -89, "lobby"), -27140);
+          ArchiveTextureSource.field_a = new UiPanel(0L, (UiPanel) null);
+          ArchiveTextureSource.field_a.field_Bb = DialogMessagePane.a(tn.a("slideregion", param3, -90, "lobby"), -27140);
+          ArchiveTextureSource.field_a.field_Q = DialogMessagePane.a(tn.a("slideregion_mouseover", param3, -95, "lobby"), -27140);
+          ArchiveTextureSource.field_a.field_cb = DialogMessagePane.a(tn.a("slideregion_mouseheld", param3, -77, "lobby"), -27140);
+          ArchiveTextureSource.field_a.field_gb = DialogMessagePane.a(tn.a("slideregion_disabled", param3, -89, "lobby"), -27140);
           MultiplayerRejectionOverlayState.field_c = new UiPanel(0L, (UiPanel) null);
           MultiplayerRejectionOverlayState.field_c.field_Bb = hq.a(gk.a(param3, "lobby", "dragbar", true), 202);
           stackIn_61_0 = MultiplayerRejectionOverlayState.field_c;
@@ -693,7 +693,7 @@ final class DiskCacheWorker implements Runnable {
           lc.field_e.field_W = tn.a("downbutton_mouseover", param3, -77, "lobby");
           lc.field_e.field_Ab = tn.a("downbutton_mouseheld", param3, -114, "lobby");
           lc.field_e.field_I = tn.a("downbutton_disabled", param3, -99, "lobby");
-          ol.field_H = new ie(0L, MultiplayerStatusMessages.field_e, lc.field_e, tb.field_a, MultiplayerRejectionOverlayState.field_c);
+          ol.field_H = new ie(0L, MultiplayerStatusMessages.field_e, lc.field_e, ArchiveTextureSource.field_a, MultiplayerRejectionOverlayState.field_c);
           pb.field_b = new dm(0L, (UiPanel) null, ua.field_c, ol.field_H, CachedArchiveSource.field_e, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

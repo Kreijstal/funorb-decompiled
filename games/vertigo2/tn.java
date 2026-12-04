@@ -88,7 +88,7 @@ final class tn {
             return 1;
           }
           if (ba.field_d == 2 &&
-            c.a(this.field_a, (byte) -49)) {
+            AccountNameLoginRequest.a(this.field_a, (byte) -49)) {
             return 1;
           }
           return 0;

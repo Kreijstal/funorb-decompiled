@@ -241,7 +241,7 @@ final class gj extends TextureOperator {
         var19 = Vertigo2.field_L ? 1 : 0;
         try {
           hq.b(mp.field_b, -127);
-          if (null != gd.field_j) {
+          if (null != BezierTexturePrimitive.field_j) {
             boolean decompiledFrameRemainder3 = true;
             DisplayNameSelectionPanel.field_G.field_lb = true;
             var22 = fo.field_f;
@@ -255,7 +255,7 @@ final class gj extends TextureOperator {
             var7 = kk.field_f;
             var7.field_Fb = 0;
             if (!LevelCamera.isLocalPlayerLobbyHost(false)) {
-              var9_ref_String = gd.field_j.field_Nb;
+              var9_ref_String = BezierTexturePrimitive.field_j.field_Nb;
               ud.field_x.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var9_ref_String}, ie.field_Rb, 20).toUpperCase();
               kk.field_f.a(88, lb.field_c.field_Fb, 40, -40 + lb.field_c.field_db, 0);
               kk.field_f.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var9_ref_String}, od.field_Ob, 78);
@@ -266,7 +266,7 @@ final class gj extends TextureOperator {
               ud.field_x.field_S = IndexedSpriteState.field_a.toUpperCase();
               var9 = (2 + lb.field_c.field_Fb) / 2;
               fo.field_f.a(93, var9 - 2, 40, lb.field_c.field_db - 40, 0);
-              if (gd.field_j.field_uc > gd.field_j.field_Qb) {
+              if (BezierTexturePrimitive.field_j.field_uc > BezierTexturePrimitive.field_j.field_Qb) {
                 fo.field_f.field_S = eh.field_g.toUpperCase();
                 fo.field_f.field_lb = true;
                 if (var19 != 0) {
@@ -340,9 +340,9 @@ final class gj extends TextureOperator {
                             stackIn_55_1 = -1;
                             if (stackIn_55_0 == stackIn_55_1) {
                               if (var10 == 0) {
-                                stackIn_48_0 = gd.field_j.field_uc;
+                                stackIn_48_0 = BezierTexturePrimitive.field_j.field_uc;
                               } else {
-                                stackIn_48_0 = gd.field_j.field_Qb;
+                                stackIn_48_0 = BezierTexturePrimitive.field_j.field_Qb;
                               }
                               var17_int = stackIn_48_0;
                               if (var16 != var17_int &&
@@ -350,7 +350,7 @@ final class gj extends TextureOperator {
                                 break scanLoop2;
                               }
                             } else {
-                              if ((255 & gd.field_j.field_fc[var15]) != var16) {
+                              if ((255 & BezierTexturePrimitive.field_j.field_fc[var15]) != var16) {
                                 break scanLoop2;
                               }
                             }
@@ -413,7 +413,7 @@ final class gj extends TextureOperator {
                 var16 = 0;
                 boolean decompiledNaturalLoopExit0 = false;
                 while (!(decompiledNaturalLoopExit0 = (!(var16 < ol.field_A)))) {
-                  var17_int = 255 & gd.field_j.field_fc[var16];
+                  var17_int = 255 & BezierTexturePrimitive.field_j.field_fc[var16];
                   if (var19 == 0) {
                     if (sf.field_f != null &&
                       sf.field_f[var16] != null &&
@@ -611,7 +611,7 @@ final class gj extends TextureOperator {
               }
               var8.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var9)}, GameOptionsAndLoadingMessages.field_a, param3 ^ 89);
             }
-            nb.field_D.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(gd.field_j.field_Qb), Integer.toString(gd.field_j.field_uc)}, DiskArchiveRequest.field_I, 9);
+            nb.field_D.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(BezierTexturePrimitive.field_j.field_Qb), Integer.toString(BezierTexturePrimitive.field_j.field_uc)}, DiskArchiveRequest.field_I, 9);
           }
           stackIn_178_0 = AccountNameAvailabilityValidator.field_o;
           stackIn_178_1 = 0;
@@ -626,9 +626,9 @@ final class gj extends TextureOperator {
           stackIn_189_2 = (param4) && (!param2) && (BufferedRandomAccessFile.field_g);
           ((UiPanel) (Object) stackIn_188_0).a(stackIn_188_1, stackIn_189_2);
           IterableNodeHashTable.field_e.field_b.k(0);
-          if (gd.field_j != null) {
+          if (BezierTexturePrimitive.field_j != null) {
             if (DisplayNameSelectionPanel.field_G.field_tb != 0) {
-              qk.d(gd.field_j.a((byte) -38), param1, 18964);
+              qk.d(BezierTexturePrimitive.field_j.a((byte) -38), param1, 18964);
             }
             if (hd.field_g.field_tb != 0) {
               AgeValidator.field_p = true;
@@ -639,7 +639,7 @@ final class gj extends TextureOperator {
             if (Vertigo2.field_M.field_tb != 0) {
               BufferedRandomAccessFile.field_g = false;
             }
-            LabeledWidgetContainer.a(false, param1, false, gd.field_j);
+            LabeledWidgetContainer.a(false, param1, false, BezierTexturePrimitive.field_j);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

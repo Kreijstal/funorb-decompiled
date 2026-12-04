@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gd extends jq {
+final class BezierTexturePrimitive extends TextureDrawingPrimitive {
     private int field_h;
     private int field_n;
     private int field_m;
@@ -20,7 +20,7 @@ final class gd extends jq {
         if (null != rc.field_d) {
           rc.field_d.b(param1, 0);
           if (param0 != 3206) {
-            gd.resetStaticState(true);
+            BezierTexturePrimitive.resetStaticState(true);
             return;
           }
           return;
@@ -28,7 +28,7 @@ final class gd extends jq {
         if (param0 == 3206) {
           return;
         }
-        gd.resetStaticState(true);
+        BezierTexturePrimitive.resetStaticState(true);
     }
 
     public static void resetStaticState(boolean param0) {
@@ -40,13 +40,13 @@ final class gd extends jq {
         }
     }
 
-    final void b(int param0, byte param1, int param2) {
+    final void drawScaledFillAndOutline(int param0, byte param1, int param2) {
         if (param1 <= 26) {
           this.field_i = -11;
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawScaledOutline(int param0, int param1, int param2) {
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
@@ -67,13 +67,13 @@ final class gd extends jq {
         }
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void drawScaledFill(int param0, byte param1, int param2) {
         if (param1 >= -31) {
-          this.a(21, (byte) 23, -88);
+          this.drawScaledFill(21, (byte) 23, -88);
         }
     }
 
-    gd(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    BezierTexturePrimitive(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         super(-1, param8, param9);
         this.field_p = param2;
         this.field_o = param3;

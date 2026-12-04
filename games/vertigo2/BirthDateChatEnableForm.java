@@ -32,7 +32,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           return;
         }
         try {
-          nr.a((byte) 115, this.field_I.getYear(false), this.field_I.getDay(-32410), this.field_I.getMonthIndex(0));
+          CachedMaterialTextureSource.a((byte) 115, this.field_I.getYear(false), this.field_I.getDay(-32410), this.field_I.getMonthIndex(0));
           int var6_int = -75 / ((-63 - param2) / 51);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ql.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
@@ -45,7 +45,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           this.updatePointer((byte) 54, -43, -84, (UiWidget) null);
         }
         super.drawWidget(param0, param1, param2, param3);
-        bl.field_N.drawString(jq.field_d, param2 - (-this.x - 4), bl.field_N.field_z + (this.y + param3 + 4), 16777215, -1);
+        bl.field_N.drawString(TextureDrawingPrimitive.field_d, param2 - (-this.x - 4), bl.field_N.field_z + (this.y + param3 + 4), 16777215, -1);
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {
@@ -131,14 +131,14 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             if (null != var6.field_Ib &&
               !var6.field_Ib.equals("")) {
               var6.field_Ob.field_B = 16737894;
-              var6.field_Ob.field_Db = qr.field_q;
-              var6.field_Ob.a(126, qr.field_q.field_x + 3, Archive.field_f, 0, 0);
+              var6.field_Ob.field_Db = RectangleTexturePrimitive.field_q;
+              var6.field_Ob.a(126, RectangleTexturePrimitive.field_q.field_x + 3, Archive.field_f, 0, 0);
               var8 = 1;
             }
             var9 = 0;
             var10 = var6.field_Fb;
             if (var8 != 0) {
-              var9 = qr.field_q.field_x + 3;
+              var9 = RectangleTexturePrimitive.field_q.field_x + 3;
               var10 = var10 - var9;
             }
             stackIn_20_0 = var6.field_Jb;

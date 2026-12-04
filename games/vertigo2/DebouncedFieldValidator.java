@@ -111,7 +111,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public final ba getValidationStatus(int param0) {
         if (this.hasMissingInput(-12211)) {
-          return nh.field_r;
+          return LineTexturePrimitive.field_r;
         }
         if (param0 != -23996) {
           field_d = (int[]) null;

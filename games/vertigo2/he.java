@@ -224,7 +224,7 @@ final class he extends DualLinkNode {
             if (this.field_w.length <= var4_intLifetime1) {
               return true;
             }
-            if (param1.f(0, this.field_w[var4_intLifetime1])) {
+            if (param1.isTextureReady(0, this.field_w[var4_intLifetime1])) {
               var4_intLifetime1++;
               continue;
             }
@@ -285,7 +285,7 @@ final class he extends DualLinkNode {
           var12 = new int[var2_int][];
           this.field_v = new TextureOperator[var2_int];
           for (var6 = 0; var2_int > var6; var6++) {
-            var13 = ve.a((byte) -109, param0);
+            var13 = QuickChatParameterType.a((byte) -109, param0);
             var14 = var13;
             if (0 <= var14.a((byte) -117)) {
               var3++;

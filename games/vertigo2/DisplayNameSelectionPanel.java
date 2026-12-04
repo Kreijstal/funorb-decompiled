@@ -44,9 +44,9 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         }
         MouseWheelInput.field_k.b(BufferedRandomAccessFile.field_j, 118);
         if (!param0) {
-          qo.field_D = new lb(SpriteState.field_A, MouseWheelInput.field_k);
+          ShapeDrawingTextureFilter.field_D = new lb(SpriteState.field_A, MouseWheelInput.field_k);
           ca.field_h = new UiPanel(0L, (UiPanel) null);
-          ca.field_h.b(qo.field_D.field_b, 123);
+          ca.field_h.b(ShapeDrawingTextureFilter.field_D.field_b, 123);
           ca.field_h.b(DirectByteStorage.field_j, 123);
           PcmOutputWorker.layoutLobbyAndGamePanels(98);
           return;

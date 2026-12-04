@@ -129,7 +129,7 @@ final class PcmOutputWorker implements Runnable {
         DraggableWidgetContainer.field_G = SoftwareRasterizer.field_e;
         om.field_D = SoftwareRasterizer.field_j;
         km.i(202);
-        qo.field_D.a(0, 14017, ca.field_h.field_Fb, 0, -2 + (-40 + ca.field_h.field_db));
+        ShapeDrawingTextureFilter.field_D.a(0, 14017, ca.field_h.field_Fb, 0, -2 + (-40 + ca.field_h.field_db));
         bf.field_c.a(86, MouseWheelInput.field_k.field_Fb, Archive.field_f, 0, 0);
         int var1 = 2 + Archive.field_f;
         BufferedRandomAccessFile.field_j.a(94, MouseWheelInput.field_k.field_Fb, MouseWheelInput.field_k.field_db - (MidiPcmStream.field_S ? var1 : 0), !MidiPcmStream.field_S ? 0 : var1, 0);
@@ -139,7 +139,7 @@ final class PcmOutputWorker implements Runnable {
         ja.field_b.a(115, ud.field_A.field_Fb, -30 + (-2 + ud.field_A.field_db - 40), 30, 0);
         PauseMenuResources.field_a.a(72, 68, 30, 5, 5);
         mn.field_n.a(82, 78, 30, 5, 75);
-        ve.field_f.a(73, 48, 30, 5, 155);
+        QuickChatParameterType.field_f.a(73, 48, 30, 5, 155);
         int var2 = 52 / ((param0 - 27) / 42);
         ok.field_b.a(78, 48, 30, 5, 205);
         int var3 = !MidiPcmStream.field_S ? 200 : 250;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ValidatedTextField extends EditableTextField implements FieldValidatorProvider {
-    static ve field_Y;
+    static QuickChatParameterType field_Y;
     static String field_W;
     static String field_S;
     private FieldValidator field_Z;
@@ -37,7 +37,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             break;
           }
           if (param2 != 8) {
-            field_Y = (ve) null;
+            field_Y = (QuickChatParameterType) null;
           }
           param0.setVisible(false);
           param0.dispose();
@@ -130,7 +130,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             stackIn_17_0 = eb.field_i;
             return stackIn_17_0;
           }
-          if (c.a(param0, (byte) -116)) {
+          if (AccountNameLoginRequest.a(param0, (byte) -116)) {
             stackIn_21_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param0}, wb.field_C, -4);
             return stackIn_21_0;
           }
@@ -210,6 +210,6 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
     static {
         field_W = "Quick Chat Help";
         field_S = "Please enter your age in years";
-        field_Y = new ve(8, 0, 4, 1);
+        field_Y = new QuickChatParameterType(8, 0, 4, 1);
     }
 }

@@ -15,7 +15,7 @@ final class ja {
         if (!MouseWheelInput.field_a) {
           return false;
         }
-        if (param0 != ~ui.field_g) {
+        if (param0 != ~TextureMaterialProperties.field_g) {
           return false;
         }
         return true;

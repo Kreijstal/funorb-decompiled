@@ -100,7 +100,7 @@ final class q extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        ve var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         var9 = Vertigo2.field_L ? 1 : 0;
         try {
@@ -118,7 +118,7 @@ final class q extends DualLinkNode {
                 this.field_A = new int[var4_int][];
                 for (var5 = 0; var4_int > var5; var5++) {
                   var6 = param0.readUnsignedShort((byte) -11);
-                  var7 = IntrusiveNode.findGameModeById(var6, -72);
+                  var7 = IntrusiveNode.findQuickChatParameterType(var6, -72);
                   if (var7 != null) {
                     this.field_C[var5] = var6;
                     array$0 = new int[var7.field_c];

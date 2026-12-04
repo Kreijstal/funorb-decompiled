@@ -301,7 +301,7 @@ final class mj {
     }
 
     final static void a(byte param0) {
-        ui.field_g = 0;
+        TextureMaterialProperties.field_g = 0;
         if (param0 != 4) {
           byte[] var2 = (byte[]) null;
           mj.decodeCp1252String(31, (byte[]) null, -75, 56);

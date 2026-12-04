@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ve {
+final class QuickChatParameterType {
     static MenuSelectionCursor field_d;
     int field_e;
     int field_c;
@@ -134,12 +134,12 @@ final class ve {
           param4 = false;
         }
         if (param3 != 21911) {
-          ve.clearStaticReferences((byte) 13);
+          QuickChatParameterType.clearStaticReferences((byte) 13);
         }
         return param4;
     }
 
-    ve(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_e = param0;
         this.field_c = param3;
     }
@@ -149,7 +149,7 @@ final class ve {
         field_f = null;
         field_d = null;
         if (param0 > -124) {
-          ve.clearStaticReferences((byte) -20);
+          QuickChatParameterType.clearStaticReferences((byte) -20);
         }
     }
 

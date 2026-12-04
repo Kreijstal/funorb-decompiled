@@ -250,7 +250,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               if (LevelCamera.isLocalPlayerLobbyHost(false)) {
                 NumericDateInputWidget.field_S = qn.field_z;
               } else {
-                NumericDateInputWidget.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{gd.field_j.field_Nb}, e.field_e, 77);
+                NumericDateInputWidget.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, e.field_e, 77);
               }
             }
           }
@@ -464,7 +464,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 var11 = 0;
                 var12 = 0;
               }
-              gd.field_r = true;
+              BezierTexturePrimitive.field_r = true;
               if (var10 == 0 &&
                 var11 == 0 &&
                 var12 == 0 &&
@@ -487,16 +487,16 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                   mn.field_t = new boolean[ol.field_A];
                   e.field_c = new byte[ol.field_A];
                 }
-                gd.field_r = false;
+                BezierTexturePrimitive.field_r = false;
                 for (var17_int = 0; var17_int < var7; var17_int++) {
                   mn.field_t[var17_int] = false;
                 }
                 uq.a(param3, var7, 20473, 0, -1, var9, -1, param2);
                 if (fn.field_z >= 2 &&
                   UiPanel.field_eb[12]) {
-                  gd.field_r = true;
+                  BezierTexturePrimitive.field_r = true;
                 }
-                if (!gd.field_r) {
+                if (!BezierTexturePrimitive.field_r) {
                   var16Lifetime1 = 1;
                 }
               }
@@ -590,7 +590,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                   var21 = le.field_b;
                 }
                 if (var4_int != 0 &&
-                  !gd.field_r) {
+                  !BezierTexturePrimitive.field_r) {
                   var22 = null;
                   if (ng.field_a) {
                     var22 = "</col>" + MusicPatchPcmStream.field_v + "<col=A00000>";
@@ -638,7 +638,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               }
               if (!param2) {
                 stackIn_328_0 = var17;
-                stackIn_329_1 = (gd.field_r) && (param3.field_fc[var7] == (byte)var9);
+                stackIn_329_1 = (BezierTexturePrimitive.field_r) && (param3.field_fc[var7] == (byte)var9);
                 stackIn_328_0.field_V = stackIn_329_1;
               } else {
                 if (-1 == var9) {

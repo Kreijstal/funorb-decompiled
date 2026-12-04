@@ -258,12 +258,12 @@ final class AnimationFrameSet extends DualLinkNode {
           vl.field_a[3][1] = Model.load(param0, "", "character/vertigo_char_jetp_nopaint_P2");
           vl.field_a[4][1] = Model.load(param0, "", "character/vertigo_char_jetp_paint_P2");
           vl.field_a[5][1] = Model.load(param0, "", "character/vertigo_char_jetp_paint_blue_P2");
-          qo.field_A = Model.load(param0, "", "character/dynamite");
+          ShapeDrawingTextureFilter.field_A = Model.load(param0, "", "character/dynamite");
           AccountServiceResult.field_d[0] = Model.load(param0, "", "character/vertigo_blobs");
           AccountServiceResult.field_d[1] = Model.load(param0, "", "character/vertigo_blobs_blue");
           rp.field_c = Model.load(param0, "", "character/flame");
           Model.load(param0, "", "character/death_block");
-          ui.field_e = Model.load(param0, "", "character/death_block_electric");
+          TextureMaterialProperties.field_e = Model.load(param0, "", "character/death_block_electric");
           kn.field_p = Model.load(param0, "", "character/mouth");
           RichTextLayout.field_u = Model.load(param0, "", "character/spikes");
           SpriteState.field_v = Model.load(param0, "", "character/char_shadow");

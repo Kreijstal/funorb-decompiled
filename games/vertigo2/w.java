@@ -261,7 +261,7 @@ final class w extends TextureOperator {
           if (DialogMessagePane.a(param2 ^ 288, param0)) {
             return false;
           }
-          if (nh.a(param0, (byte) -113)) {
+          if (LineTexturePrimitive.a(param0, (byte) -113)) {
             return false;
           }
           if (param1.length() == param2) {

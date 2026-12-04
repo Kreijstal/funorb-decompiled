@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class gi extends ah {
-    static ve field_t;
+    static QuickChatParameterType field_t;
     static PlatformTaskDispatcher field_s;
     static Archive field_p;
     static int field_m;
@@ -46,7 +46,7 @@ final class gi extends ah {
           if (var3_int >= 12) {
             return false;
           }
-          if (!jq.isAccountNameSeparator(param1, param2 - 127)) {
+          if (!TextureDrawingPrimitive.isAccountNameSeparator(param1, param2 - 127)) {
             return true;
           }
           if (var3_int != 0) {
@@ -83,7 +83,7 @@ final class gi extends ah {
     }
 
     static {
-        field_t = new ve(2, 4, 4, 0);
+        field_t = new QuickChatParameterType(2, 4, 4, 0);
         field_r = false;
         field_m = 640;
         field_q = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!#$%&'*+-/=?^_{}~";

@@ -365,11 +365,11 @@ final class hm extends TextureOperator {
           int[] var2 = (int[]) null;
           hm.a(-60, -51, 24, 49, (byte) 92, -38, 53, (int[]) null, -113, -61);
         }
-        if (null != nr.field_q) {
-          var3 = nr.field_q;
+        if (null != CachedMaterialTextureSource.field_q) {
+          var3 = CachedMaterialTextureSource.field_q;
           String var1 = var3;
           fh.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, ua.field_b, 92), -19615);
-          nr.field_q = null;
+          CachedMaterialTextureSource.field_q = null;
         }
     }
 

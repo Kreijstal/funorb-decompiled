@@ -13,9 +13,9 @@ abstract class EllipsePrimitiveDecoder {
         }
     }
 
-    final static pl decodeEllipsePrimitive(byte param0, PacketBuffer param1) {
+    final static EllipseTexturePrimitive decodeEllipsePrimitive(byte param0, PacketBuffer param1) {
         RuntimeException var2 = null;
-        pl stackIn_3_0 = null;
+        EllipseTexturePrimitive stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -24,7 +24,7 @@ abstract class EllipsePrimitiveDecoder {
           if (param0 <= 80) {
             field_b = (String) null;
           }
-          stackIn_3_0 = new pl(param1.readSignedShort(2), param1.readSignedShort(2), param1.readSignedShort(2), param1.readSignedShort(2), param1.readUnsignedMedium(0), param1.readUnsignedMedium(0), param1.readUnsignedByte(-11));
+          stackIn_3_0 = new EllipseTexturePrimitive(param1.readSignedShort(2), param1.readSignedShort(2), param1.readSignedShort(2), param1.readSignedShort(2), param1.readUnsignedMedium(0), param1.readUnsignedMedium(0), param1.readUnsignedByte(-11));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

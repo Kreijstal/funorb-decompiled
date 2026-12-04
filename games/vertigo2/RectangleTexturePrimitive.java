@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qr extends jq {
+final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
     private int field_i;
     private int field_s;
     static rp field_l;
@@ -15,7 +15,7 @@ final class qr extends jq {
     private int field_p;
     static int field_j;
 
-    qr(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    RectangleTexturePrimitive(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         super(param4, param5, param6);
         this.field_i = param0;
         this.field_s = param2;
@@ -125,7 +125,7 @@ final class qr extends jq {
         return (tn) (var4);
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawScaledOutline(int param0, int param1, int param2) {
         int var4 = this.field_i * param1 >> 12;
         int var5 = this.field_s * param1 >> 12;
         int var6 = this.field_p * param0 >> 12;
@@ -148,7 +148,7 @@ final class qr extends jq {
         field_h = null;
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void drawScaledFill(int param0, byte param1, int param2) {
         int var4 = this.field_i * param2 >> 12;
         int var5 = this.field_s * param2 >> 12;
         if (param1 >= -31) {
@@ -159,7 +159,7 @@ final class qr extends jq {
         ml.a(this.field_g, var4, var7, var6, var5, -109);
     }
 
-    final void b(int param0, byte param1, int param2) {
+    final void drawScaledFillAndOutline(int param0, byte param1, int param2) {
         int var4 = this.field_i * param0 >> 12;
         int var5 = this.field_s * param0 >> 12;
         if (param1 < 26) {

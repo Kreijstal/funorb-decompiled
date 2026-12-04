@@ -21,7 +21,7 @@ final class ca {
         }
         try {
           PlayerAvatarRenderer.field_j.field_S = param6;
-          if (2 != ui.field_g) {
+          if (2 != TextureMaterialProperties.field_g) {
             ConfirmedEmailAvailabilityValidator.field_s.field_S = ml.field_x;
           } else {
             ConfirmedEmailAvailabilityValidator.field_s.field_S = IntrusiveDeque.field_c;
@@ -29,9 +29,9 @@ final class ca {
           var9_int = 495;
           var10 = 5;
           gg.field_o.a(88, -10 + var9_int, param3, var10, 5);
-          dj.field_d.a(97, -ui.field_b.field_Fb + gg.field_o.field_Fb, param3, 0, 0);
+          dj.field_d.a(97, -TextureMaterialProperties.field_b.field_Fb + gg.field_o.field_Fb, param3, 0, 0);
           var10 = var10 + (param8 + param3);
-          ui.field_b.a(83, ui.field_b.field_Fb, param3, 0, dj.field_d.field_Fb);
+          TextureMaterialProperties.field_b.a(83, TextureMaterialProperties.field_b.field_Fb, param3, 0, dj.field_d.field_Fb);
           kk.field_a.a(94, kk.field_a.j(-21391), param1, var10, 5);
           var11 = ConfirmedEmailAvailabilityValidator.field_s.j(-21391);
           ConfirmedEmailAvailabilityValidator.field_s.a(120, var11, param1, var10, -5 + var9_int - var11);

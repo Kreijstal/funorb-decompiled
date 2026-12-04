@@ -261,9 +261,9 @@ final class an {
               stackIn_39_0.field_S = Vertigo2.substituteIndexedPlaceholders(stackIn_39_1, stackIn_40_2, -122);
               DisplayNameSelectionPanel.field_G.field_lb = true;
               kk.field_f.field_S = MatchSession.field_A;
-              gd.field_r = true;
+              BezierTexturePrimitive.field_r = true;
               if (null != FullscreenStatusDialog.field_W) {
-                gd.field_r = false;
+                BezierTexturePrimitive.field_r = false;
                 ng.field_a = false;
                 if (e.field_c == null) {
                   mn.field_t = new boolean[ol.field_A];
@@ -278,10 +278,10 @@ final class an {
                 uq.a(MultiplayerRejectionOverlayState.field_d, ol.field_A, 20473, 0, -1, -1, -1, true);
                 if (!(fn.field_z < 2) &&
                   UiPanel.field_eb[12]) {
-                  gd.field_r = true;
+                  BezierTexturePrimitive.field_r = true;
                 }
               }
-              if (!gd.field_r) {
+              if (!BezierTexturePrimitive.field_r) {
                 hd.field_g.field_lb = false;
                 if (hd.field_g.field_G) {
                   var9 = null;
@@ -517,7 +517,7 @@ final class an {
         this.field_i.a(this.field_b, 55);
         this.field_i.a(this.field_d, -9);
         if (hn.field_t) {
-          qr.field_l.a(this.field_d, 28580);
+          RectangleTexturePrimitive.field_l.a(this.field_d, 28580);
         } else {
           RegistrationAgreementPane.field_N.drawOpaque(0, 0);
         }
@@ -566,7 +566,7 @@ final class an {
             return stackIn_2_0;
           }
           if (param2 == 2) {
-            stackIn_6_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, nd.field_j, 15);
+            stackIn_6_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, AlternateAccountNameLoginRequest.field_j, 15);
             return stackIn_6_0;
           }
           if (param2 == 3) {

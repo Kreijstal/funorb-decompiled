@@ -1,39 +1,39 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class tb implements TextureSource {
+class ArchiveTextureSource implements TextureSource {
     private int field_f;
     private Archive field_i;
     static String field_c;
     private la field_h;
-    private ui[] field_g;
+    private TextureMaterialProperties[] field_g;
     static boolean field_b;
     private Archive field_e;
     static UiPanel field_a;
     static Sprite field_d;
 
-    public final ui e(int param0, int param1) {
+    public final TextureMaterialProperties getTextureMaterialProperties(int param0, int param1) {
         if (param1 != -1) {
-          tb.clearStaticReferences(12);
+          ArchiveTextureSource.clearStaticReferences(12);
         }
         return this.field_g[param0];
     }
 
-    public final int[] a(int param0, float param1, int param2, boolean param3, int param4, int param5) {
+    public final int[] renderTexturePixels(int param0, float param1, int param2, boolean param3, int param4, int param5) {
         if (param0 != -9718) {
-          tb.clearStaticReferences(26);
+          ArchiveTextureSource.clearStaticReferences(26);
         }
-        return this.g(param0 ^ -28760, param2).a(this.field_e, (double)param1, param3, this.field_g[param2].field_i, param5, 27127, param4, (TextureSource) (this));
+        return this.getTextureDefinition(param0 ^ -28760, param2).a(this.field_e, (double)param1, param3, this.field_g[param2].field_i, param5, 27127, param4, (TextureSource) (this));
     }
 
-    he g(int param0, int param1) {
+    he getTextureDefinition(int param0, int param1) {
         DualLinkNode var3 = this.field_h.a((long)param1, false);
         if (var3 != null) {
           return (he) (var3);
         }
         byte[] var4 = this.field_i.getFlatFile(true, param1);
         if (param0 != 21922) {
-          this.e(-77, -84);
+          this.getTextureMaterialProperties(-77, -84);
         }
         if (var4 == null) {
           return null;
@@ -43,10 +43,10 @@ class tb implements TextureSource {
         return var5;
     }
 
-    public final boolean f(int param0, int param1) {
+    public final boolean isTextureReady(int param0, int param1) {
         he var3;
         boolean stackIn_6_0 = false;
-        var3 = this.g(21922, param1);
+        var3 = this.getTextureDefinition(21922, param1);
         if (param0 != 0) {
           field_d = (Sprite) null;
         }
@@ -56,7 +56,7 @@ class tb implements TextureSource {
 
     final static boolean a(byte param0) {
         if (param0 <= 112) {
-          tb.a((byte) 109);
+          ArchiveTextureSource.a((byte) 109);
         }
         return ha.field_a != null ? true : false;
     }
@@ -70,12 +70,12 @@ class tb implements TextureSource {
         field_a = null;
     }
 
-    tb(Archive param0, Archive param1, Archive param2) {
-        ui stackIn_11_0 = null;
+    ArchiveTextureSource(Archive param0, Archive param1, Archive param2) {
+        TextureMaterialProperties stackIn_11_0 = null;
         boolean stackIn_12_1 = false;
-        ui stackIn_19_0 = null;
+        TextureMaterialProperties stackIn_19_0 = null;
         boolean stackIn_20_1 = false;
-        ui stackIn_72_0 = null;
+        TextureMaterialProperties stackIn_72_0 = null;
         boolean stackIn_73_1 = false;
         RuntimeException stackIn_113_0 = null;
         StringBuilder stackIn_113_1 = null;
@@ -113,10 +113,10 @@ class tb implements TextureSource {
           this.field_i = param1;
           var7 = new PacketBuffer(param0.getFile(0, 0, (byte) -74));
           this.field_f = var7.readUnsignedShort((byte) -11);
-          this.field_g = new ui[this.field_f];
+          this.field_g = new TextureMaterialProperties[this.field_f];
           for (var5 = 0; var5 < this.field_f; var5++) {
             if (var7.readUnsignedByte(-11) == 1) {
-              this.field_g[var5] = new ui();
+              this.field_g[var5] = new TextureMaterialProperties();
             }
           }
           for (var5Lifetime1 = 0; var5Lifetime1 < this.field_f; var5Lifetime1++) {

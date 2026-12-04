@@ -10,20 +10,20 @@ final class lb {
     static double field_g;
     static LevelSimulation field_d;
 
-    final static nh a(PacketBuffer param0, byte param1) {
+    final static LineTexturePrimitive a(PacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
-        nh stackIn_2_0 = null;
-        nh stackIn_4_0 = null;
+        LineTexturePrimitive stackIn_2_0 = null;
+        LineTexturePrimitive stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == 92) {
-            stackIn_4_0 = new nh(param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(2), param0.readUnsignedMedium(0), param0.readUnsignedByte(-11));
+            stackIn_4_0 = new LineTexturePrimitive(param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(2), param0.readUnsignedMedium(0), param0.readUnsignedByte(-11));
             return stackIn_4_0;
           }
-          stackIn_2_0 = (nh) null;
+          stackIn_2_0 = (LineTexturePrimitive) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -93,7 +93,7 @@ final class lb {
         try {
           var3 = new String[]{param0, uo.field_j, dm.field_Ib};
           var4 = new UiPanel[]{param1, EmailAndPasswordLoginRequest.field_g, (UiPanel) ((Object) RadialSelectorWidget.field_O)};
-          this.field_b = new kl(0L, qr.field_m, var3, ArchiveProvider.field_d, var4, 0);
+          this.field_b = new kl(0L, RectangleTexturePrimitive.field_m, var3, ArchiveProvider.field_d, var4, 0);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

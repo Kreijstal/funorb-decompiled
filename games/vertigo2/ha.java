@@ -65,7 +65,7 @@ final class ha {
           w.field_z = param2;
           MusicPatchEnvelope.field_p = param5;
           lh.field_c = param11;
-          jq.field_c = param4;
+          TextureDrawingPrimitive.field_c = param4;
           oq.field_G = param12;
           md.field_C = param6;
           MatchingFieldValidator.field_m = param3;
@@ -83,7 +83,7 @@ final class ha {
           gm.field_c[0] = fh.field_x;
           gm.field_c[2] = fa.field_q;
           gm.field_c[4] = IntHashTable.field_g;
-          gm.field_c[3] = ve.field_b;
+          gm.field_c[3] = QuickChatParameterType.field_b;
           BufferedRandomAccessFile.field_j = new UiPanel(0L, (UiPanel) null);
           hr.field_C = new UiPanel((long)param9, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
           ArchiveRequest.field_v = new UiPanel(0L, MouseInputHandler.field_a, f.field_D);
@@ -105,7 +105,7 @@ final class ha {
           ja.field_b = new UiPanel(0L, dj.field_b);
           PauseMenuResources.field_a = new UiPanel(0L, MidiPcmStream.field_t, MusicPatchNode.field_u);
           mn.field_n = new UiPanel(0L, kl.field_Ib, he.field_B);
-          ve.field_f = new UiPanel(0L, kl.field_Ib, MenuSelectionCursor.field_h);
+          QuickChatParameterType.field_f = new UiPanel(0L, kl.field_Ib, MenuSelectionCursor.field_h);
           ok.field_b = new UiPanel(0L, kl.field_Ib, SecondaryNodeHashTable.field_j);
           SocialListPlayerRow.field_Nb = new UiPanel(0L, kl.field_Ib, eq.field_C);
           MouseInputHandler.field_b = new UiPanel(0L, MouseInputHandler.field_a, fm.field_a);
@@ -131,7 +131,7 @@ final class ha {
           ud.field_A.b(ja.field_b, 125);
           ja.field_b.b(PauseMenuResources.field_a, param9 + 124);
           ja.field_b.b(mn.field_n, 120);
-          ja.field_b.b(ve.field_f, param9 ^ 121);
+          ja.field_b.b(QuickChatParameterType.field_f, param9 ^ 121);
           if (MidiPcmStream.field_S) {
             ja.field_b.b(ok.field_b, 125);
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nr extends tb implements TextureProvider {
+final class CachedMaterialTextureSource extends ArchiveTextureSource implements TextureProvider {
     static String field_q;
     private Archive field_j;
     private Archive field_m;
@@ -21,18 +21,18 @@ final class nr extends tb implements TextureProvider {
 
     public final boolean hasTexture(int param0, int param1) {
         if (param0 <= -114) {
-          return !this.e(param1, -1).field_a ? true : false;
+          return !this.getTextureMaterialProperties(param1, -1).field_a ? true : false;
         }
         this.getTexturePixels(0.3591744601726532f, 110, 81);
-        return !this.e(param1, -1).field_a ? true : false;
+        return !this.getTextureMaterialProperties(param1, -1).field_a ? true : false;
     }
 
     public final int getTextureAlphaMode(int param0, int param1) {
         if (param0 == 212) {
-          return this.e(param1, -1).field_h;
+          return this.getTextureMaterialProperties(param1, -1).field_h;
         }
         this.field_m = (Archive) null;
-        return this.e(param1, -1).field_h;
+        return this.getTextureMaterialProperties(param1, -1).field_h;
     }
 
     final static void a(int param0, int param1, vi param2) {
@@ -47,7 +47,7 @@ final class nr extends tb implements TextureProvider {
         }
     }
 
-    private final ta a(int param0, byte param1) {
+    private final ta getCachedMaterial(int param0, byte param1) {
         ta var3 = (ta) (this.field_n.a((long)param0, false));
         if (var3 != null) {
           return var3;
@@ -88,7 +88,7 @@ final class nr extends tb implements TextureProvider {
         Object stackIn_14_1Lifetime1;
         ta var4Lifetime1;
         if (param2 == 233) {
-          var4 = this.a(param1, (byte) 79);
+          var4 = this.getCachedMaterial(param1, (byte) 79);
           if (var4 == null) {
             return null;
           }
@@ -99,7 +99,7 @@ final class nr extends tb implements TextureProvider {
           stackIn_14_3 = param0;
           if (!this.field_k) {
             stackIn_15_1 = this;
-            if (!this.e(param1, -1).field_c) {
+            if (!this.getTextureMaterialProperties(param1, -1).field_c) {
               stackIn_16_4 = false;
               decompiledFrameRemainder1 = false;
             }
@@ -113,7 +113,7 @@ final class nr extends tb implements TextureProvider {
           return ((ta) (Object) stackIn_14_0).a((TextureSource) (this), stackIn_14_2, stackIn_14_3, stackIn_16_4);
         }
         field_p = (IntrusiveDeque) null;
-        var4Lifetime1 = this.a(param1, (byte) 79);
+        var4Lifetime1 = this.getCachedMaterial(param1, (byte) 79);
         if (var4Lifetime1 == null) {
           return null;
         }
@@ -124,7 +124,7 @@ final class nr extends tb implements TextureProvider {
         stackIn_5_3 = param0;
         if (!this.field_k) {
           stackIn_6_1 = this;
-          if (!this.e(param1, -1).field_c) {
+          if (!this.getTextureMaterialProperties(param1, -1).field_c) {
             stackIn_7_4 = false;
             decompiledFrameRemainder0 = false;
           }
@@ -143,7 +143,7 @@ final class nr extends tb implements TextureProvider {
         field_q = null;
         field_p = null;
         if (param0 <= 113) {
-          nr.a((byte) 16, -123, 67, -3);
+          CachedMaterialTextureSource.a((byte) 16, -123, 67, -3);
         }
     }
 
@@ -151,25 +151,25 @@ final class nr extends tb implements TextureProvider {
         if (this.field_k) {
           return true;
         }
-        if (this.e(param1, -1).field_c) {
+        if (this.getTextureMaterialProperties(param1, -1).field_c) {
           return true;
         }
         if (param0 == 1) {
           return false;
         }
-        ta discarded$0 = this.a(-80, (byte) 53);
+        ta discarded$0 = this.getCachedMaterial(-80, (byte) 53);
         return false;
     }
 
-    final he g(int param0, int param1) {
+    final he getTextureDefinition(int param0, int param1) {
         ta var3 = null;
         ta var3Lifetime1;
         if (param0 == 21922) {
-          var3 = this.a(param1, (byte) 92);
+          var3 = this.getCachedMaterial(param1, (byte) 92);
           return var3 == null ? null : var3.field_v;
         }
         this.field_l = -110;
-        var3Lifetime1 = this.a(param1, (byte) 92);
+        var3Lifetime1 = this.getCachedMaterial(param1, (byte) 92);
         return var3Lifetime1 == null ? null : var3Lifetime1.field_v;
     }
 
@@ -210,7 +210,7 @@ final class nr extends tb implements TextureProvider {
         if (param1 != 65535) {
           return 91;
         }
-        return this.e(param0, -1).field_f & 65535;
+        return this.getTextureMaterialProperties(param0, -1).field_f & 65535;
     }
 
     final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
@@ -236,7 +236,7 @@ final class nr extends tb implements TextureProvider {
         return var5;
     }
 
-    nr(Archive param0, Archive param1, Archive param2, int param3, boolean param4) {
+    CachedMaterialTextureSource(Archive param0, Archive param1, Archive param2, int param3, boolean param4) {
         super(param1, param0, param2);
         this.field_l = 50;
         this.field_k = false;
@@ -272,7 +272,7 @@ final class nr extends tb implements TextureProvider {
           uh.field_Wb.patchByteLength((byte) -95, -var4 + uh.field_Wb.position);
           return;
         }
-        nr.a(-111, -84, -8, -110, 72);
+        CachedMaterialTextureSource.a(-111, -84, -8, -110, 72);
         UiWidget.field_x.writeByte(param2, 101);
         UiWidget.field_x.writeByte(param3, -67);
         UiWidget.field_x.writeShort(param1, param0 ^ -1670);

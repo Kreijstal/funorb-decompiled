@@ -13,7 +13,7 @@ final class gb {
         if (param3 != 28290) {
           field_d = -33;
         }
-        return ui.a(1, 1, param4, param1, param0, 1, 5, param2, 3);
+        return TextureMaterialProperties.a(1, 1, param4, param1, param0, 1, 5, param2, 3);
     }
 
     final static int a(byte param0, char param1, CharSequence param2) {

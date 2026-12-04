@@ -127,17 +127,17 @@ final class ir {
 
     final static void a(String param0, int param1, String param2, int param3, int param4) {
         try {
-          dj.field_d.field_Fb = dj.field_d.field_Fb + ui.field_b.field_Fb;
+          dj.field_d.field_Fb = dj.field_d.field_Fb + TextureMaterialProperties.field_b.field_Fb;
           dj.field_d.field_S = param2;
           dj.field_d.field_J = param0;
           dj.field_d.field_A = param1;
-          ui.field_b.field_wb = ui.field_b.field_wb + ui.field_b.field_Fb;
-          ui.field_b.field_Fb = param3;
-          dj.field_d.field_Fb = dj.field_d.field_Fb - ui.field_b.field_Fb;
+          TextureMaterialProperties.field_b.field_wb = TextureMaterialProperties.field_b.field_wb + TextureMaterialProperties.field_b.field_Fb;
+          TextureMaterialProperties.field_b.field_Fb = param3;
+          dj.field_d.field_Fb = dj.field_d.field_Fb - TextureMaterialProperties.field_b.field_Fb;
           if (param4 != 0) {
             ir.clearStaticReferences(true);
           }
-          ui.field_b.field_wb = ui.field_b.field_wb - ui.field_b.field_Fb;
+          TextureMaterialProperties.field_b.field_wb = TextureMaterialProperties.field_b.field_wb - TextureMaterialProperties.field_b.field_Fb;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ir.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }

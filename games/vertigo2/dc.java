@@ -127,7 +127,7 @@ final class dc extends TextureOperator {
           var5 = var4 >> 12;
           var6 = 1 + var5;
           for (var14 = 0; var14 < StripedProgressWidget.field_M; var14++) {
-            pl.field_q = 2147483647;
+            EllipseTexturePrimitive.field_q = 2147483647;
             PlayerAvatarRenderer.field_p = 2147483647;
             hj.field_d = 2147483647;
             IndexedSpriteState.field_g = 2147483647;
@@ -220,7 +220,7 @@ final class dc extends TextureOperator {
                 } else {
                   var11 = var9 * var9 + var10 * var10 >> 12;
                 }
-                if (var11 >= pl.field_q) {
+                if (var11 >= EllipseTexturePrimitive.field_q) {
                   if (hj.field_d <= var11) {
                     if (PlayerAvatarRenderer.field_p > var11) {
                       IndexedSpriteState.field_g = PlayerAvatarRenderer.field_p;
@@ -238,20 +238,20 @@ final class dc extends TextureOperator {
                 } else {
                   IndexedSpriteState.field_g = PlayerAvatarRenderer.field_p;
                   PlayerAvatarRenderer.field_p = hj.field_d;
-                  hj.field_d = pl.field_q;
-                  pl.field_q = var11;
+                  hj.field_d = EllipseTexturePrimitive.field_q;
+                  EllipseTexturePrimitive.field_q = var11;
                 }
               }
             }
             var18Lifetime1 = this.field_C;
             if (var18Lifetime1 == 0) {
-              var3[var14] = pl.field_q;
+              var3[var14] = EllipseTexturePrimitive.field_q;
             } else {
               if (1 != var18Lifetime1) {
                 if (var18Lifetime1 != 3) {
                   if (var18Lifetime1 != 4) {
                     if (var18Lifetime1 == 2) {
-                      var3[var14] = -pl.field_q + hj.field_d;
+                      var3[var14] = -EllipseTexturePrimitive.field_q + hj.field_d;
                     }
                   } else {
                     var3[var14] = IndexedSpriteState.field_g;

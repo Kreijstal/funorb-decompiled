@@ -21,7 +21,7 @@ abstract class SpriteState extends DualLinkNode {
 
     final static void h(int param0) {
         field_D.setLength(param0);
-        ui.field_g = 0;
+        TextureMaterialProperties.field_g = 0;
     }
 
     final static boolean i(int param0) {

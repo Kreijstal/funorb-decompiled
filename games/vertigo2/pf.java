@@ -120,10 +120,10 @@ final class pf {
               var12 = 0;
               if (var7.field_Ib != null &&
                 !var7.field_Ib.equals("")) {
-                var7.field_Ob.field_Db = qr.field_q;
+                var7.field_Ob.field_Db = RectangleTexturePrimitive.field_q;
                 var7.field_Ob.field_B = var11;
                 var12 = 1;
-                var7.field_Ob.a(100, qr.field_q.field_x + 3, Archive.field_f, var9, 0);
+                var7.field_Ob.a(100, RectangleTexturePrimitive.field_q.field_x + 3, Archive.field_f, var9, 0);
               }
               var7.field_Kb.field_B = var11;
               var7.field_Jb.field_B = var11;
@@ -136,7 +136,7 @@ final class pf {
               var13 = 0;
               var14 = -2 + var7.field_Fb - 80;
               if (var12 != 0) {
-                var13 = 3 + qr.field_q.field_x;
+                var13 = 3 + RectangleTexturePrimitive.field_q.field_x;
                 var14 = var14 - var13;
               }
               stackIn_37_0 = var7.field_Jb;

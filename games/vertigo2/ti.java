@@ -3,7 +3,7 @@
  */
 final class ti {
     static String field_a;
-    static ve field_b;
+    static QuickChatParameterType field_b;
 
     final static void b(int param0) {
         int var1_int = 0;
@@ -43,7 +43,7 @@ final class ti {
           ba.field_f[1] = uo.field_j;
           ba.field_f[2] = vg.field_a;
           if (param2 != 4) {
-            field_b = (ve) null;
+            field_b = (QuickChatParameterType) null;
           }
           ba.field_f[0] = lo.field_g;
           MusicPatchPcmStream.a(IntrusiveNode.field_e, param2 - 2, param3);
@@ -96,7 +96,7 @@ final class ti {
         try {
           kk.b((byte) 112);
           if (param0 > -83) {
-            field_b = (ve) null;
+            field_b = (QuickChatParameterType) null;
           }
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ti.F(" + param0 + ')');
@@ -367,6 +367,6 @@ final class ti {
 
     static {
         field_a = "Invite";
-        field_b = new ve(4, 1, 1, 1);
+        field_b = new QuickChatParameterType(4, 1, 1, 1);
     }
 }

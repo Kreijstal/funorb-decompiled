@@ -138,12 +138,12 @@ abstract class ByteStorage {
               }
               uh.field_Wb.position = 0;
               uh.field_Wb.writeByte(14, -47);
-              uh.field_Wb.writeByte(qn.field_y.a((byte) -83).field_b, param0 ^ 24323);
+              uh.field_Wb.writeByte(qn.field_y.getLoginRequestType((byte) -83).field_b, param0 ^ 24323);
               lf.d(72, -1);
               ProxyAuthenticationRequiredException.field_d = vi.field_D;
             }
             if (ProxyAuthenticationRequiredException.field_d == vi.field_D &&
-              c.a(1, (byte) -104)) {
+              AccountNameLoginRequest.a(1, (byte) -104)) {
               var6_int = SoundCache.field_f.readUnsignedByte(-11);
               SoundCache.field_f.position = 0;
               if (var6_int != 0) {
@@ -151,11 +151,11 @@ abstract class ByteStorage {
                 ca.field_b = -1;
                 ProxyAuthenticationRequiredException.field_d = hj.field_f;
               } else {
-                ProxyAuthenticationRequiredException.field_d = gd.field_l;
+                ProxyAuthenticationRequiredException.field_d = BezierTexturePrimitive.field_l;
               }
             }
-            if (gd.field_l == ProxyAuthenticationRequiredException.field_d &&
-              c.a(8, (byte) -104)) {
+            if (BezierTexturePrimitive.field_l == ProxyAuthenticationRequiredException.field_d &&
+              AccountNameLoginRequest.a(8, (byte) -104)) {
               dc.field_F = SoundCache.field_f.readLong(-31016);
               SoundCache.field_f.position = 0;
               wl.a(param5, param1, (byte) 101, param4, qn.field_y);
@@ -163,7 +163,7 @@ abstract class ByteStorage {
             }
             boolean decompiledFrameRemainder0 = true;
             if (ir.field_c == ProxyAuthenticationRequiredException.field_d &&
-              c.a(1, (byte) -104)) {
+              AccountNameLoginRequest.a(1, (byte) -104)) {
               var6_intLifetime1 = SoundCache.field_f.readUnsignedByte(-11);
               lc.field_f = var6_intLifetime1;
               SoundCache.field_f.position = 0;
@@ -227,10 +227,10 @@ abstract class ByteStorage {
               Vertigo2.field_F = rc.a(var12, 320);
               rc.field_b = SoundCache.field_f.readUnsignedByte(-11);
               ProxyAuthenticationRequiredException.field_d = bm.field_I;
-              if (qn.field_y.a((byte) -83) == lb.field_e) {
+              if (qn.field_y.getLoginRequestType((byte) -83) == lb.field_e) {
                 IntrusiveNode.field_j.rememberLoginMethod(LoginPanel.getActiveApplet((byte) -93), (byte) -121);
               } else {
-                if (qn.field_y.a((byte) -83) == MatchingFieldValidator.field_n) {
+                if (qn.field_y.getLoginRequestType((byte) -83) == MatchingFieldValidator.field_n) {
                   la.field_i.rememberLoginMethod(LoginPanel.getActiveApplet((byte) 116), (byte) -99);
                 }
               }
@@ -255,7 +255,7 @@ abstract class ByteStorage {
                 }
               }
               if (0 < q.field_y) {
-                pl.field_i = true;
+                EllipseTexturePrimitive.field_i = true;
               }
               uh.field_Wb.setCipherSeed(he.field_u, 124);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {

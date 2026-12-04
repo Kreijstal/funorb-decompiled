@@ -160,7 +160,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
               this.field_G[var5].setBounds(false, 0, 20 + var5 * 16, 15, 80);
               this.addChild((byte) -29, this.field_G[var5]);
             }
-            this.field_G[var3_int] = new InteractiveWidget(pl.field_p, (WidgetEventListener) (this));
+            this.field_G[var3_int] = new InteractiveWidget(EllipseTexturePrimitive.field_p, (WidgetEventListener) (this));
             this.field_G[var3_int].listener = (WidgetListener) ((Object) var4);
             this.field_G[var3_int].setBounds(false, 0, 20 + (16 * var3_int + 16), 15, 100);
             this.addChild((byte) -39, this.field_G[var3_int]);

@@ -124,10 +124,10 @@ abstract class FrameTimer {
         }
     }
 
-    final static gd a(PacketBuffer param0, int param1) {
+    final static BezierTexturePrimitive a(PacketBuffer param0, int param1) {
         RuntimeException var2 = null;
         String var3 = null;
-        gd stackIn_3_0 = null;
+        BezierTexturePrimitive stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -137,7 +137,7 @@ abstract class FrameTimer {
             var3 = (String) null;
             FrameTimer.a((String) null, (byte) -93);
           }
-          stackIn_3_0 = new gd(param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(param1 - 44), param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(param1 ^ 44), param0.readUnsignedMedium(0), param0.readUnsignedByte(param1 - 57));
+          stackIn_3_0 = new BezierTexturePrimitive(param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(param1 - 44), param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(2), param0.readSignedShort(param1 ^ 44), param0.readUnsignedMedium(0), param0.readUnsignedByte(param1 - 57));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

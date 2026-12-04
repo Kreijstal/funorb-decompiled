@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class jq {
+abstract class TextureDrawingPrimitive {
     static String field_d;
     int field_a;
     static int field_e;
@@ -50,7 +50,7 @@ abstract class jq {
         return true;
     }
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawScaledOutline(int param0, int param1, int param2);
 
     final static int a(byte param0) {
         if (param0 != 29) {
@@ -59,7 +59,7 @@ abstract class jq {
         return mm.field_a;
     }
 
-    abstract void b(int param0, byte param1, int param2);
+    abstract void drawScaledFillAndOutline(int param0, byte param1, int param2);
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         Sprite var6 = new Sprite(param3, param4);
@@ -76,7 +76,7 @@ abstract class jq {
           var6.draw(param1, param2);
           return;
         }
-        jq.a(1, 91, 33, -110, -47);
+        TextureDrawingPrimitive.a(1, 91, 33, -110, -47);
         SoftwareRasterizer.fillRoundedRectangle(4, 4, -8 + param3, param4 - 8, 8, 0);
         TextLayout.field_g.setAsRasterTarget(-127);
         SoftwareRasterizer.setClip(param1, param2, param1 + param3, param2 + 40);
@@ -87,13 +87,13 @@ abstract class jq {
         var6.draw(param1, param2);
     }
 
-    jq(int param0, int param1, int param2) {
+    TextureDrawingPrimitive(int param0, int param1, int param2) {
         this.field_g = param0;
         this.field_f = param2;
         this.field_a = param1;
     }
 
-    abstract void a(int param0, byte param1, int param2);
+    abstract void drawScaledFill(int param0, byte param1, int param2);
 
     static {
         field_d = "Please enter your date of birth to enable chat:";

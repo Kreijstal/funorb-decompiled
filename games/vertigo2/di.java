@@ -232,7 +232,7 @@ final class di extends TextureOperator {
 
     final static void a(byte param0, long param1, String param2) {
         ea.field_b = param2;
-        ui.field_g = 2;
+        TextureMaterialProperties.field_g = 2;
         CharSequence var5 = (CharSequence) ((Object) param2);
         sm.field_Kb = rc.a(var5, 320);
         MouseWheelInput.field_a = true;

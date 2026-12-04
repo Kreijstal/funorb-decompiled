@@ -29,7 +29,7 @@ final class mn extends IntrusiveNode {
         int var3;
         var3 = Vertigo2.field_L ? 1 : 0;
         if (param0 ||
-          null == gd.field_j) {
+          null == BezierTexturePrimitive.field_j) {
           BufferedRandomAccessFile.field_g = false;
         }
         if (param0) {
@@ -45,7 +45,7 @@ final class mn extends IntrusiveNode {
             ArchiveRequest.field_y = ArchiveRequest.field_y - 1;
           }
         } else {
-          if (null != gd.field_j) {
+          if (null != BezierTexturePrimitive.field_j) {
             if (0 >= ArchiveRequest.field_y) {
               if (NumericDateInputWidget.field_P > 0) {
                 NumericDateInputWidget.field_P = NumericDateInputWidget.field_P - 1;

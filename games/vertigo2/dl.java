@@ -130,7 +130,7 @@ final class dl {
         int var1 = 0;
         int var1Lifetime1;
         if (-1 == ca.field_b) {
-          if (!c.a(1, (byte) -104)) {
+          if (!AccountNameLoginRequest.a(1, (byte) -104)) {
             return false;
           }
           ca.field_b = SoundCache.field_f.readUnsignedByte(-11);
@@ -138,15 +138,15 @@ final class dl {
         }
         if (ca.field_b != -2) {
           var1 = -112 % ((param0 - 11) / 52);
-          return c.a(ca.field_b, (byte) -104);
+          return AccountNameLoginRequest.a(ca.field_b, (byte) -104);
         }
-        if (!c.a(2, (byte) -104)) {
+        if (!AccountNameLoginRequest.a(2, (byte) -104)) {
           return false;
         }
         ca.field_b = SoundCache.field_f.readUnsignedShort((byte) -11);
         SoundCache.field_f.position = 0;
         var1Lifetime1 = -112 % ((param0 - 11) / 52);
-        return c.a(ca.field_b, (byte) -104);
+        return AccountNameLoginRequest.a(ca.field_b, (byte) -104);
     }
 
     static {

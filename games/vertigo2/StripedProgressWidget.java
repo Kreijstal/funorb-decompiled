@@ -124,7 +124,7 @@ final class StripedProgressWidget extends UiWidget {
             return stackIn_3_0;
           }
           var3_int = 0;
-          var4 = ui.field_d;
+          var4 = TextureMaterialProperties.field_d;
           while (var3_int < MusicPatch.field_y.length) {
             var5 = ClientException.field_f[var3_int];
             if (var5 >= 0) {
@@ -326,7 +326,7 @@ final class StripedProgressWidget extends UiWidget {
         try {
           LevelSimulation.field_a = gk.a(param1, "commonui", "frame_top", true);
           ki.field_b = gk.a(param1, "commonui", "frame_bottom", true);
-          qo.field_y = tn.a("jagex_logo_grey", param1, param3 - 38, "commonui");
+          ShapeDrawingTextureFilter.field_y = tn.a("jagex_logo_grey", param1, param3 - 38, "commonui");
           q.field_z = gk.a(param1, "commonui", "button", true);
           jn.field_b = BitPacketBuffer.a("validation", param1, (byte) 34, "commonui");
           if (param3 != -57) {

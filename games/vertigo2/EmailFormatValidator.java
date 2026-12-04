@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class EmailFormatValidator extends TextFieldValidator {
-    static ve field_o;
+    static QuickChatParameterType field_o;
     static String field_m;
     static String field_l;
     static String field_n;
@@ -184,7 +184,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     }
 
     static {
-        field_o = new ve(1, 2, 2, 0);
+        field_o = new QuickChatParameterType(1, 2, 2, 0);
         field_n = "Loading extra data";
         field_l = "Macroing or use of bots";
         field_m = "<%0> is RED";

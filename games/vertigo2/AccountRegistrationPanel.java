@@ -59,7 +59,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           if (var5 == ArchiveNetworkClient.field_n) {
             return false;
           }
-          if (var5 != nh.field_r) {
+          if (var5 != LineTexturePrimitive.field_r) {
             return true;
           }
           return false;

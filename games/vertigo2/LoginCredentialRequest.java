@@ -7,9 +7,9 @@ abstract class LoginCredentialRequest {
     static String field_b;
     private static String field_z;
 
-    abstract void a(PacketBuffer param0, int param1);
+    abstract void writeCredentials(PacketBuffer param0, int param1);
 
-    abstract tq a(byte param0);
+    abstract tq getLoginRequestType(byte param0);
 
     public static void clearStaticReferences(int param0) {
         field_a = null;

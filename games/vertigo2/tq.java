@@ -247,11 +247,11 @@ final class tq {
               return;
             }
             if (var2 == 10) {
-              var31 = (uh) (nr.field_p.beginBackward((byte) 100));
+              var31 = (uh) (CachedMaterialTextureSource.field_p.beginBackward((byte) 100));
               while (var31 != null) {
                 var31.unlink(2);
                 var31.unlinkSecondary(-103);
-                var31 = (uh) (nr.field_p.nextBackward(49));
+                var31 = (uh) (CachedMaterialTextureSource.field_p.nextBackward(49));
               }
               return;
             }
@@ -287,7 +287,7 @@ final class tq {
                     if (var7 == null) {
                       var7 = new bs(var26, var27, var3_longLifetime2);
                       ToggleButton.field_I.put(var7, var3_longLifetime2, param0 - 1);
-                      gd.field_j.field_Qb = gd.field_j.field_Qb + 1;
+                      BezierTexturePrimitive.field_j.field_Qb = BezierTexturePrimitive.field_j.field_Qb + 1;
                     }
                     var7.field_Rb = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
                     var8 = ((PacketBuffer) ((Object) var1)).readVarInt(false);
@@ -315,11 +315,11 @@ final class tq {
                       var14.field_Hb = var5Lifetime1;
                     }
                     var28.unlinkSecondary(param0 ^ 58);
-                    gd.field_j.field_Qb = gd.field_j.field_Qb - 1;
+                    BezierTexturePrimitive.field_j.field_Qb = BezierTexturePrimitive.field_j.field_Qb - 1;
                     return;
                   }
                   if (var2 == 20) {
-                    MidiNoteMask.a(gd.field_j, true, var1, false);
+                    MidiNoteMask.a(BezierTexturePrimitive.field_j, true, var1, false);
                     return;
                   }
                   if (var2 == 21) {
@@ -412,17 +412,17 @@ final class tq {
             var3_ref_bsLifetime1 = (bs) (GameShell.field_l.next((byte) -60));
           }
           if (var2 == 1 &&
-            gd.field_j != null) {
-            nr.field_q = gd.field_j.field_Nb;
+            BezierTexturePrimitive.field_j != null) {
+            CachedMaterialTextureSource.field_q = BezierTexturePrimitive.field_j.field_Nb;
           }
           if (4 == var2) {
             var3Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
-            gd.field_j = new uh(ol.field_A);
-            gd.field_j.setSecondaryKey(-1, (long)var3Lifetime1);
-            MidiNoteMask.a(gd.field_j, true, var1, false);
+            BezierTexturePrimitive.field_j = new uh(ol.field_A);
+            BezierTexturePrimitive.field_j.setSecondaryKey(-1, (long)var3Lifetime1);
+            MidiNoteMask.a(BezierTexturePrimitive.field_j, true, var1, false);
             Archive.field_h = 0L;
           } else {
-            gd.field_j = null;
+            BezierTexturePrimitive.field_j = null;
           }
           if (var2 != 2 &&
             var2 != 3) {

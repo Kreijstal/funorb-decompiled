@@ -4,7 +4,7 @@
 import java.util.*;
 
 final class kk {
-    static ve field_e;
+    static QuickChatParameterType field_e;
     private mn[] field_m;
     private IntrusiveDeque field_i;
     private int field_g;
@@ -170,7 +170,7 @@ final class kk {
         gk.field_c = null;
         if (null != ha.field_a) {
           dj.field_d = ha.field_a;
-          ui.field_b = gj.field_z;
+          TextureMaterialProperties.field_b = gj.field_z;
           dj.field_d.field_B = -1;
           dj.field_d.field_H = -1;
           gj.field_z = null;
@@ -211,7 +211,7 @@ final class kk {
     }
 
     static {
-        field_e = new ve(7, 0, 1, 1);
+        field_e = new QuickChatParameterType(7, 0, 1, 1);
         field_h = "You need to play <%0> more rated games to unlock this option.";
     }
 }

@@ -22,7 +22,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     }
 
     final void resizeCompleted(byte param0) {
-        if (this.field_cb == nh.field_m) {
+        if (this.field_cb == LineTexturePrimitive.field_m) {
           return;
         }
         if (param0 < -19) {
@@ -142,7 +142,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         UiWidget var4Lifetime3;
         UiWidget var4Lifetime4;
         if (this.field_cb != null) {
-          if (nh.field_m == this.field_cb) {
+          if (LineTexturePrimitive.field_m == this.field_cb) {
             fieldTemp$0 = this.field_eb + 1;
             this.field_eb = this.field_eb + 1;
             if (fieldTemp$0 != this.field_Y) {
@@ -251,11 +251,11 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.field_eb = 0;
             return;
           }
-          if (nh.field_m == this.field_cb) {
+          if (LineTexturePrimitive.field_m == this.field_cb) {
             return;
           }
           this.field_eb = 0;
-          this.field_cb = nh.field_m;
+          this.field_cb = LineTexturePrimitive.field_m;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

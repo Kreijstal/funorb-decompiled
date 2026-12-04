@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pl extends jq {
+final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
     static String field_p;
     static Sprite field_h;
     private int field_m;
@@ -22,7 +22,7 @@ final class pl extends jq {
         field_p = null;
     }
 
-    final void b(int param0, byte param1, int param2) {
+    final void drawScaledFillAndOutline(int param0, byte param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -172,7 +172,7 @@ final class pl extends jq {
         return -1;
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void drawScaledFill(int param0, byte param1, int param2) {
         int var6 = 0;
         int var7 = 0;
         int var4 = param2 * this.field_k >> 12;
@@ -185,13 +185,13 @@ final class pl extends jq {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawScaledOutline(int param0, int param1, int param2) {
         if (param2 != 45) {
-          pl.a((byte) -97, -32);
+          EllipseTexturePrimitive.a((byte) -97, -32);
         }
     }
 
-    pl(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    EllipseTexturePrimitive(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         super(param4, param5, param6);
         this.field_m = param1;
         this.field_o = param3;

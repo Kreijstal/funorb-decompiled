@@ -61,7 +61,7 @@ abstract class GameShell extends GameApplet {
         if (AccountCreationResultPanel.isGameConnectionInActiveState(param1 + 85)) {
           var3 = 1200 * IterableNodeHashTable.getTargetFrameRate(true);
           if (this.field_t ||
-            !(jq.a((byte) 29) <= var3) &&
+            !(TextureDrawingPrimitive.a((byte) 29) <= var3) &&
             !(PlayerAvatarRenderer.getMouseIdleTicks((byte) -122) <= var3)) {
             this.field_t = false;
             rm.b((byte) 85);
@@ -189,7 +189,7 @@ abstract class GameShell extends GameApplet {
           vl.b(2147483647);
           LabeledWidgetContainer.field_O = false;
           IntrusiveNode.field_h = mq.field_t;
-          StripedProgressWidget.a(kb.field_b, pl.field_i, (byte) -7, HuffmanCodec.field_b, la.field_e);
+          StripedProgressWidget.a(kb.field_b, EllipseTexturePrimitive.field_i, (byte) -7, HuffmanCodec.field_b, la.field_e);
           if (pb.field_f ||
             null != MouseWheelInput.field_f) {
             stackIn_102_0 = MouseWheelInput.field_f;
@@ -339,7 +339,7 @@ abstract class GameShell extends GameApplet {
             }
           }
           if (var4 == 4) {
-            if (pl.field_i) {
+            if (EllipseTexturePrimitive.field_i) {
               lb.a(LoginPanel.getActiveApplet((byte) 105), (byte) 80);
             } else {
               hn.field_w = 10;
@@ -574,7 +574,7 @@ abstract class GameShell extends GameApplet {
                         this.readSessionCookieUpdate((byte) -117);
                       }
                     } else {
-                      c.c(4);
+                      AccountNameLoginRequest.c(4);
                     }
                   }
                 }

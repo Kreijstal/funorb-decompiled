@@ -66,7 +66,7 @@ final class rm extends TextureOperator {
           if (param0 >= -122) {
             field_E = (String) null;
           }
-          stackIn_11_0 = (null != gd.field_j) && (null != eq.a(param1, (byte) 102));
+          stackIn_11_0 = (null != BezierTexturePrimitive.field_j) && (null != eq.a(param1, (byte) 102));
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

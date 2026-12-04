@@ -295,7 +295,7 @@ final class fo {
     }
 
     private final void d(int param0) {
-        jq.a(92, 20, 110, 360, 310);
+        TextureDrawingPrimitive.a(92, 20, 110, 360, 310);
         if (!ag.b(49)) {
           this.g(2);
         } else {
@@ -316,7 +316,7 @@ final class fo {
         int var2Lifetime2;
         int var2Lifetime3;
         var3 = Vertigo2.field_L ? 1 : 0;
-        jq.a(87, 160, 180, 320, 140);
+        TextureDrawingPrimitive.a(87, 160, 180, 320, 140);
         if (null == SocketConnector.field_c) {
           return;
         }
@@ -419,7 +419,7 @@ final class fo {
         if (!param1) {
           stackIn_3_0 = ml.field_z;
         } else {
-          stackIn_3_0 = jq.field_e;
+          stackIn_3_0 = TextureDrawingPrimitive.field_e;
         }
         var5 = stackIn_3_0;
         if (param0 != ~(4096 & var5) ||
@@ -504,7 +504,7 @@ final class fo {
               ArchiveNetworkClient.field_c.drawString(var13[var16], 250, var10, 16777215, -1);
               var10 = var10 + var8Lifetime1;
             }
-            ArchiveNetworkClient.field_c.drawString(pl.field_j + aq.field_d[var7Lifetime1], 250, -(GzipDecompressor.field_c.field_t * 2) + var12 - ArchiveNetworkClient.field_c.field_M, 16777215, -1);
+            ArchiveNetworkClient.field_c.drawString(EllipseTexturePrimitive.field_j + aq.field_d[var7Lifetime1], 250, -(GzipDecompressor.field_c.field_t * 2) + var12 - ArchiveNetworkClient.field_c.field_M, 16777215, -1);
             ArchiveNetworkClient.field_c.drawString(vl.field_f, 250, -ArchiveNetworkClient.field_c.field_M + var12, 16777215, -1);
             var16Lifetime1 = ArchiveNetworkClient.field_c.stringWidth(vl.field_f) + 250;
             var17 = -((GzipDecompressor.field_c.field_t + DefaultTextWidgetRenderer.field_s.field_j) / 2) + (var12 - ArchiveNetworkClient.field_c.field_M);
@@ -647,11 +647,11 @@ final class fo {
         }
         if (7 == this.field_b) {
           if (param0 == 0 &&
-            0 == jq.field_b) {
+            0 == TextureDrawingPrimitive.field_b) {
             return false;
           }
           if (1 == param0 &&
-            jq.field_b == 4) {
+            TextureDrawingPrimitive.field_b == 4) {
             return false;
           }
         }
@@ -833,7 +833,7 @@ final class fo {
         if (var4 == 20) {
           stackIn_64_0 = DelegatingCanvas.field_e * 120 / 256;
         } else {
-          stackIn_64_0 = 120 * nd.field_k / 128;
+          stackIn_64_0 = 120 * AlternateAccountNameLoginRequest.field_k / 128;
         }
         var18 = stackIn_64_0;
         stackIn_66_0 = var10;
@@ -896,7 +896,7 @@ final class fo {
         var3 = var4;
         var4Lifetime1 = var3;
         var3Lifetime1 = var4Lifetime1;
-        jq.a(63, 332, 270, 274, 150);
+        TextureDrawingPrimitive.a(63, 332, 270, 274, 150);
         DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 76, -1, 348, ni.field_c, DefaultTextWidgetRenderer.field_s.field_j + 280);
         DefaultTextWidgetRenderer.field_s.a(580, -34, 16777215, DefaultTextWidgetRenderer.field_s.field_j + 280, -1, LobbyAndChatMessages.field_f);
         if (RegistrationAgreementPane.field_J.field_s) {
@@ -1049,7 +1049,7 @@ final class fo {
         if (!param0) {
           stackIn_3_0 = ml.field_z;
         } else {
-          stackIn_3_0 = jq.field_e;
+          stackIn_3_0 = TextureDrawingPrimitive.field_e;
         }
         var7 = stackIn_3_0;
         if (param2 <= 118) {
@@ -1386,7 +1386,7 @@ final class fo {
                   if (var8 != 22) {
                     if (5 == var8) {
                       if (!(!this.field_a.isActivationRequested(84))) {
-                        jq.field_b = 0;
+                        TextureDrawingPrimitive.field_b = 0;
                         var8 = param2 ? 1 : 0;
                         gj.a((byte) 33, var8 != 0, LevelRenderer.field_n, 7);
                       }
@@ -1487,15 +1487,15 @@ final class fo {
                           }
                         }
                         if (this.field_a.isLeftPressed(-90)) {
-                          hj.a(nd.field_k - 16, (byte) 125);
+                          hj.a(AlternateAccountNameLoginRequest.field_k - 16, (byte) 125);
                         }
                         if (this.field_a.isRightPressed(-98)) {
-                          hj.a(nd.field_k + 16, (byte) 122);
+                          hj.a(AlternateAccountNameLoginRequest.field_k + 16, (byte) 122);
                         }
-                        if (nd.field_k >= 128) {
+                        if (AlternateAccountNameLoginRequest.field_k >= 128) {
                           hj.a(128, (byte) 126);
                         }
-                        if (!(nd.field_k > 0)) {
+                        if (!(AlternateAccountNameLoginRequest.field_k > 0)) {
                           hj.a(0, (byte) 122);
                         }
                         break regionExit1;
@@ -1625,7 +1625,7 @@ final class fo {
                                   if (!this.b(param3, (byte) 72)) {
                                     break regionExit2;
                                   }
-                                  jq.field_b = jq.field_b - 1;
+                                  TextureDrawingPrimitive.field_b = TextureDrawingPrimitive.field_b - 1;
                                   break regionExit1;
                                 }
                                 if (var8 == 26) {
@@ -1635,7 +1635,7 @@ final class fo {
                                   if (!this.b(param3, (byte) 111)) {
                                     break regionExit2;
                                   }
-                                  jq.field_b = jq.field_b + 1;
+                                  TextureDrawingPrimitive.field_b = TextureDrawingPrimitive.field_b + 1;
                                   break regionExit1;
                                 }
                                 if (var8 == 19) {
@@ -1849,16 +1849,16 @@ final class fo {
                       var2 += 40;
                       stackIn_32_0 = DefaultTextWidgetRenderer.field_s;
                       stackIn_32_1 = true;
-                      stackIn_33_2 = (jq.field_e != 0);
+                      stackIn_33_2 = (TextureDrawingPrimitive.field_e != 0);
                       ((wn) (Object) stackIn_32_0).a(eb.a(stackIn_32_1, stackIn_33_2, 6337, true), 16777215, -1, 320, var2, 2);
                       var2 += 100;
                       stackIn_35_0 = DefaultTextWidgetRenderer.field_s;
                       stackIn_35_1 = 116;
-                      stackIn_36_2 = (0 != jq.field_e);
+                      stackIn_36_2 = (0 != TextureDrawingPrimitive.field_e);
                       ((wn) (Object) stackIn_35_0).a(vi.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_35_1, stackIn_36_2, true, true), 16777215, -1, 320, var2, 2);
                       var2 += 80;
                       stackIn_38_0 = DefaultTextWidgetRenderer.field_s;
-                      stackIn_39_1 = (jq.field_e != 0);
+                      stackIn_39_1 = (TextureDrawingPrimitive.field_e != 0);
                       ((wn) (Object) stackIn_38_0).a(SoundCache.a(stackIn_39_1, 1342181375, true, true), 16777215, -1, 320, var2, 2);
                     }
                   }
@@ -1912,7 +1912,7 @@ final class fo {
         int var3Lifetime1;
         int var3Lifetime1Lifetime1;
         var9 = Vertigo2.field_L ? 1 : 0;
-        jq.a(78, 20, 100, 600, 320);
+        TextureDrawingPrimitive.a(78, 20, 100, 600, 320);
         if (ag.b(49)) {
           this.b(126);
           return;

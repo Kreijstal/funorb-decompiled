@@ -552,19 +552,19 @@ final class HuffmanCodec {
             }
             var9 = mr.a("&", (byte) -48, "%26", var8);
             var10 = mr.a("#", (byte) -48, "%23", var9);
-            if (null == nh.field_h) {
+            if (null == LineTexturePrimitive.field_h) {
               return;
             }
             stackIn_14_0 = mr.field_b;
             stackIn_14_1 = param2 + 111;
             stackIn_14_2 = null;
             stackIn_14_3 = null;
-            stackIn_14_4 = nh.field_h.getCodeBase();
+            stackIn_14_4 = LineTexturePrimitive.field_h.getCodeBase();
             stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(oq.field_I).append("&u=");
-            if (c.field_f != null) {
+            if (AccountNameLoginRequest.field_f != null) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
-              stackIn_15_6 = c.field_f;
+              stackIn_15_6 = AccountNameLoginRequest.field_f;
             } else {
               stackIn_15_2 = null;
               stackIn_15_3 = null;

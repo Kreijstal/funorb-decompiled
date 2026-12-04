@@ -126,7 +126,7 @@ final class MovingLevelTile extends LevelTile {
             var6_int = 8;
           }
           if (!param4) {
-            stackIn_8_0 = pl.field_n;
+            stackIn_8_0 = EllipseTexturePrimitive.field_n;
           } else {
             stackIn_8_0 = RichTextWidget.field_L;
           }

@@ -254,7 +254,7 @@ final class BitPacketBuffer extends PacketBuffer {
         if (var2 == 0) {
           RichTextWidget.field_L = 1;
           be.field_q = false;
-          pl.field_n = 1;
+          EllipseTexturePrimitive.field_n = 1;
           TriangleRasterizer.field_i = true;
           hn.field_t = false;
           LevelCamera.field_r = false;
@@ -262,7 +262,7 @@ final class BitPacketBuffer extends PacketBuffer {
           return;
         }
         if (var2 == 1) {
-          pl.field_n = 0;
+          EllipseTexturePrimitive.field_n = 0;
           be.field_q = false;
           TriangleRasterizer.field_i = true;
           lf.field_C = true;
@@ -276,7 +276,7 @@ final class BitPacketBuffer extends PacketBuffer {
         }
         LevelCamera.field_r = true;
         hn.field_t = true;
-        pl.field_n = 0;
+        EllipseTexturePrimitive.field_n = 0;
         be.field_q = true;
         lf.field_C = true;
         RichTextWidget.field_L = 0;

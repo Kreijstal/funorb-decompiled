@@ -182,15 +182,15 @@ final class dp extends TextureOperator {
             var4 = rc.a(param0, 320);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!jq.isAccountNameSeparator(var4.charAt(0), -96) &&
-                !jq.isAccountNameSeparator(var4.charAt(-1 + var4.length()), -96)) {
+              if (!TextureDrawingPrimitive.isAccountNameSeparator(var4.charAt(0), -96) &&
+                !TextureDrawingPrimitive.isAccountNameSeparator(var4.charAt(-1 + var4.length()), -96)) {
                 var5 = 0;
                 if (param1) {
                   dp.clearStaticReferences(-57);
                 }
                 for (var6 = 0; param0.length() > var6; var6++) {
                   var7 = param0.charAt(var6);
-                  if (!jq.isAccountNameSeparator((char) var7, -96)) {
+                  if (!TextureDrawingPrimitive.isAccountNameSeparator((char) var7, -96)) {
                     var5 = 0;
                   } else {
                     var5++;
@@ -309,8 +309,8 @@ final class dp extends TextureOperator {
     final static LoginCredentialRequest a(String param0, String param1, byte param2, boolean param3, long param4) {
         RuntimeException var6 = null;
         EmailAndPasswordLoginRequest stackIn_3_0 = null;
-        nd stackIn_7_0 = null;
-        c stackIn_11_0 = null;
+        AlternateAccountNameLoginRequest stackIn_7_0 = null;
+        AccountNameLoginRequest stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -324,13 +324,13 @@ final class dp extends TextureOperator {
             return (LoginCredentialRequest) ((Object) stackIn_3_0);
           }
           if (param3) {
-            stackIn_7_0 = new nd(param4, param0);
+            stackIn_7_0 = new AlternateAccountNameLoginRequest(param4, param0);
             return (LoginCredentialRequest) ((Object) stackIn_7_0);
           }
           if (param2 != -7) {
             dp.b((byte) 42);
           }
-          stackIn_11_0 = new c(param4, param0);
+          stackIn_11_0 = new AccountNameLoginRequest(param4, param0);
           return (LoginCredentialRequest) ((Object) stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
