@@ -100,7 +100,7 @@ final class ona extends UiComponent {
           } else {
             stackIn_53_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -132,7 +132,7 @@ final class ona extends UiComponent {
           }
           this.field_zb = param2;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ona.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ona.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -17,7 +17,7 @@ final class jv extends tia {
           this.field_g = 128;
           this.field_l = new IntrusiveDeque();
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "jv.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "jv.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

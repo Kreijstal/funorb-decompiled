@@ -31,7 +31,7 @@ final class tw {
           int var4 = 21 / ((param2 - 3) / 60);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var3_int);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "tw.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tw.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -62,7 +62,7 @@ final class tw {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -65,7 +65,7 @@ final class via implements WidgetRenderer {
         BitPacketBuffer var8 = null;
         pda var9 = null;
         var7 = BachelorFridge.field_y;
-        var8 = ig.field_m;
+        var8 = BrickPatternOperator.field_m;
         if (param0 != -10183) {
           field_c = (String) null;
         }
@@ -103,14 +103,14 @@ final class via implements WidgetRenderer {
           }
         }
         if (!param1) {
-          qk.field_n = oka.readHuffmanCompressedText(var8, 80, (byte) -68);
+          EdgeDetectOperator.field_n = oka.readHuffmanCompressedText(var8, 80, (byte) -68);
           hv.field_a = null;
           return new gs(param1);
         }
         var5 = var8.readUnsignedShort((byte) 123);
         try {
           var9 = cea.field_h.a(-22834, var5);
-          qk.field_n = var9.d((byte) 117);
+          EdgeDetectOperator.field_n = var9.d((byte) 117);
           if (!qia.field_b.equals(cha.field_l)) {
             stackIn_25_0 = var9.field_s;
           } else {
@@ -121,7 +121,7 @@ final class via implements WidgetRenderer {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
           SpiltMilkEvent.a(1, "CC1", (Throwable) ((Object) var6));
-          qk.field_n = null;
+          EdgeDetectOperator.field_n = null;
           hv.field_a = null;
           return new gs(param1);
         }
@@ -188,7 +188,7 @@ final class via implements WidgetRenderer {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -267,7 +267,7 @@ final class via implements WidgetRenderer {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -282,7 +282,7 @@ final class via implements WidgetRenderer {
           this.field_g = param2;
           this.field_b = param4;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "via.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "via.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 

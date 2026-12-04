@@ -277,8 +277,8 @@ class GameMenuScreen {
               Crc32Table.a(33, (byte) 98);
             }
           }
-          lfa.field_l.a(19842, true);
-          if (lfa.field_l.field_R == 1) {
+          CrossedSineBandsOperator.field_l.a(19842, true);
+          if (CrossedSineBandsOperator.field_l.field_R == 1) {
             StatusEffectInfo.a(true);
             sia.field_h = true;
             lg.a(true, -3, true);
@@ -360,7 +360,7 @@ class GameMenuScreen {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2_ref), "jla.RA(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2_ref), "jla.RA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -374,11 +374,11 @@ class GameMenuScreen {
 
     void drawMenuBackground(int param0) {
         int var2;
-        ada.field_p.drawOpaque(0, 0);
+        ColorGradientOperator.field_p.drawOpaque(0, 0);
         DirectByteStorage.field_j.drawOpaque(137, 0);
         ml.field_a.drawOpaque(127, 0);
         var2 = 137;
-        bh.field_r.draw(418 + var2, 41);
+        VoronoiNoiseOperator.field_r.draw(418 + var2, 41);
         if (FloodEvent.field_q &&
           GasCloudEvent.field_u) {
           gca.field_g.draw(var2 + 410, 148);
@@ -471,7 +471,7 @@ class GameMenuScreen {
           var3 = 2;
           if (15 != this.field_b) {
             if (this.field_b == 1) {
-              var3 = (-wt.field_q.field_p + 480) / 2;
+              var3 = (-HslAdjustOperator.field_q.field_p + 480) / 2;
               if (var4 != 0) {
                 var3 = 180;
               }
@@ -480,11 +480,11 @@ class GameMenuScreen {
             var3 = 180;
           }
           if (var2 != 255) {
-            wt.field_q.drawWithOpacity((640 - wt.field_q.field_q) / 2, var3, var2);
+            HslAdjustOperator.field_q.drawWithOpacity((640 - HslAdjustOperator.field_q.field_q) / 2, var3, var2);
           }
           if (var2 == 255 ||
             var4 != 0) {
-            wt.field_q.draw((640 - wt.field_q.field_q) / 2, var3);
+            HslAdjustOperator.field_q.draw((640 - HslAdjustOperator.field_q.field_q) / 2, var3);
           }
           if (this.field_b == 2 ||
             this.field_b == 4) {
@@ -1409,14 +1409,14 @@ class GameMenuScreen {
         int var4;
         int var5;
         if (null == eea.field_a) {
-          boolean decompiledSharedTail0 = (null == wq.field_k);
+          boolean decompiledSharedTail0 = (null == ColorizeOperator.field_k);
           if (!decompiledSharedTail0) {
-            eea.field_a = wq.field_k;
+            eea.field_a = ColorizeOperator.field_k;
             decompiledSharedTail0 = (BachelorFridge.field_y != 0);
           }
           if (decompiledSharedTail0) {
             dupTemp$1 = FullHealEvent.a("creatureviewer_bg", IterableNodeHashTable.field_a, "basic", (byte) 58);
-            wq.field_k = dupTemp$1;
+            ColorizeOperator.field_k = dupTemp$1;
             eea.field_a = dupTemp$1;
           }
           BoardChange.field_i = new CreatureSpriteRenderer(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
@@ -1430,16 +1430,16 @@ class GameMenuScreen {
         var3++;
         var3 = var3 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_k[1], 25, 30 + var3 * MidiNoteMask.field_g.field_u, var2, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var4 = 35 + MidiNoteMask.field_g.field_u * var3 + eea.field_a.field_p / 4;
-        bh.field_r.draw(25, var4 - bh.field_r.field_p / 2);
+        VoronoiNoiseOperator.field_r.draw(25, var4 - VoronoiNoiseOperator.field_r.field_p / 2);
         BoardChange.field_i.advanceAnimation(11);
         SoundCache.field_d.advanceAnimation(11);
-        BoardChange.field_i.drawCreature(false, false, 2048, 2048, 0, -121, 256, bh.field_r.field_q + 45, -(3 * bd.field_i.field_p / 8) + var4);
+        BoardChange.field_i.drawCreature(false, false, 2048, 2048, 0, -121, 256, VoronoiNoiseOperator.field_r.field_q + 45, -(3 * bd.field_i.field_p / 8) + var4);
         eea.field_a.drawScaled(615 - eea.field_a.field_q / 2, -(eea.field_a.field_p / 4) + var4, eea.field_a.field_q / 2, eea.field_a.field_p / 2);
         SoundCache.field_d.drawCreature(false, false, 2048, 2048, 0, -46, 256, 615 - eea.field_a.field_q * 15 / 32, var4 - bd.field_i.field_p * 29 / 64);
-        SoftwareRasterizer.fillRectangle(45 + bh.field_r.field_q, var4 - 5, 20, 4, 3518976);
-        SoftwareRasterizer.fillRectangle(53 + bh.field_r.field_q, var4 - 13, 4, 20, 3518976);
-        SoftwareRasterizer.fillRectangle(163 + bh.field_r.field_q, -8 + var4, 20, 4, 3518976);
-        SoftwareRasterizer.fillRectangle(bh.field_r.field_q + 163, var4 - 2, 20, 4, 3518976);
+        SoftwareRasterizer.fillRectangle(45 + VoronoiNoiseOperator.field_r.field_q, var4 - 5, 20, 4, 3518976);
+        SoftwareRasterizer.fillRectangle(53 + VoronoiNoiseOperator.field_r.field_q, var4 - 13, 4, 20, 3518976);
+        SoftwareRasterizer.fillRectangle(163 + VoronoiNoiseOperator.field_r.field_q, -8 + var4, 20, 4, 3518976);
+        SoftwareRasterizer.fillRectangle(VoronoiNoiseOperator.field_r.field_q + 163, var4 - 2, 20, 4, 3518976);
         var5 = -116 % ((-51 - param0) / 57);
         var3 += 16;
         LinkTextWidget.field_D.drawText(EventAnimation.field_k[2], 25, 40 + MidiNoteMask.field_g.field_u * var3, FullHealAnimation.field_v, -1);
@@ -1870,7 +1870,7 @@ class GameMenuScreen {
             var6 = -16384;
           }
           if (param0) {
-            et.field_p.drawRotated(var6, var5_int, var4, -1049413117, 2048);
+            WaveformOperator.field_p.drawRotated(var6, var5_int, var4, -1049413117, 2048);
             if (var16 == 0) {
               return;
             }

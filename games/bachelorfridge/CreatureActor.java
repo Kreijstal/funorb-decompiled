@@ -49,7 +49,7 @@ final class CreatureActor extends IntrusiveNode {
           }
           this.field_t.addLast(new FloatingNotice(ActorAnimation.field_u, param2, param0, 4096, 20, 30, 50, (-8 + ActorAnimation.field_u.field_F) * (-1 + this.field_t.countWithOffset(0)) + 8), true);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ad.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ad.F(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -208,7 +208,7 @@ final class CreatureActor extends IntrusiveNode {
           } else {
             stackIn_40_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(',').append(param4).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -316,7 +316,7 @@ final class CreatureActor extends IntrusiveNode {
           this.field_s = param0;
           this.c((byte) -126);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ad.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ad.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

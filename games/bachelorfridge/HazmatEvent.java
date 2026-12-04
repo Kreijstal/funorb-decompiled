@@ -13,7 +13,7 @@ final class HazmatEvent extends SpecialEvent {
           param0.setTerrain((byte) 40, 33, this.field_t, this.field_r);
           int var3_int = -24 / ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "jaa.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "jaa.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -32,7 +32,7 @@ final class HazmatEvent extends SpecialEvent {
           this.field_r = param3;
           this.field_t = param2;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "jaa.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "jaa.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -61,7 +61,7 @@ final class HazmatEvent extends SpecialEvent {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -82,7 +82,7 @@ final class HazmatEvent extends SpecialEvent {
           this.field_t = param0.readUnsignedByte(16711935);
           this.field_r = param0.readUnsignedByte(16711935);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "jaa.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "jaa.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -95,7 +95,7 @@ final class HazmatEvent extends SpecialEvent {
           param1.writeByte(this.field_t, 0);
           param1.writeByte(this.field_r, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "jaa.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "jaa.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

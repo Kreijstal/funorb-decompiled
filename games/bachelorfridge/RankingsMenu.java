@@ -75,7 +75,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
           var5 = this.canUseMenuButton(param1, 26891) ? 1 : 0;
           var13 = this.getMenuButtonLabel(false, BufferedSocket.field_b[this.field_b][param1]);
           String var6 = var13;
-          var7 = fn.field_n;
+          var7 = EmbossOperator.field_n;
           var8 = var5 != 0 ? param0 ? 10 : 9 : 8;
           var9 = this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40) >> 1;
           var10 = this.getButtonTop(param1, (byte) -74) + (this.getButtonHeight(param2 - 119, param1) >> 1);
@@ -91,7 +91,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         Sprite var14 = this.getButtonIcon(param1, (byte) 81);
         var5Lifetime1 = this.canUseMenuButton(param1, 26891) ? 1 : 0;
         String var15 = this.getMenuButtonLabel(false, BufferedSocket.field_b[this.field_b][param1]);
-        var7Lifetime1 = fn.field_n;
+        var7Lifetime1 = EmbossOperator.field_n;
         var8Lifetime1 = var5Lifetime1 != 0 ? param0 ? 10 : 9 : 8;
         var9Lifetime1 = this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40) >> 1;
         var10Lifetime1 = this.getButtonTop(param1, (byte) -74) + (this.getButtonHeight(param2 - 119, param1) >> 1);
@@ -113,7 +113,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
           var6_int = oja.field_a[param2] + oja.field_a[1 + param2] >> 1;
           this.field_k.drawCentred(param3, var6_int, param0, param1, -1);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "eca.UA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "eca.UA(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -375,7 +375,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -387,10 +387,10 @@ final class RankingsMenu extends IconButtonMenuScreen {
             SoftwareRasterizer.drawVerticalLineAlpha(oja.field_a[param0], 80, 276, 0, 64);
           }
           var4_int = oja.field_a[1 + param0] + oja.field_a[param0] >> 1;
-          var5 = fn.field_n;
+          var5 = EmbossOperator.field_n;
           ((BitmapFont) ((Object) var5)).drawCentred(param1, var4_int, 100, 10, -1);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "eca.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "eca.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

@@ -22,10 +22,10 @@ class pu extends bia {
         try {
           ha.field_i = param4;
           oaa.field_b = param0;
-          qb.field_l = param3;
-          ai.field_d = new SoundCache(qb.field_l, ha.field_i);
+          SpriteSampleOperator.field_l = param3;
+          ai.field_d = new SoundCache(SpriteSampleOperator.field_l, ha.field_i);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pu.I(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pu.I(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 

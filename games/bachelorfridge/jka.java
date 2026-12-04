@@ -15,7 +15,7 @@ final class jka extends pu {
             TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
             return;
           }
-          if (an.field_q > param6) {
+          if (SpriteTileOperator.field_q > param6) {
             TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
             return;
           }
@@ -34,7 +34,7 @@ final class jka extends pu {
           TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
           return;
         }
-        if (an.field_q > param6) {
+        if (SpriteTileOperator.field_q > param6) {
           TileEffectAnimation.a(param0, 127, param4, param7, param1, param3, param2, param6);
           return;
         }

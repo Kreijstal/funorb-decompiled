@@ -24,7 +24,7 @@ final class ConsumeCreatureRemainsEffect extends EventEffect {
         try {
           ((BattleCreature) (var4)).field_A = false;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pea.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pea.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -46,7 +46,7 @@ final class ConsumeCreatureRemainsEffect extends EventEffect {
           param0.writeByte(this.field_j, 0);
           param0.writeByte(this.field_i, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pea.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pea.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -56,7 +56,7 @@ final class ConsumeCreatureRemainsEffect extends EventEffect {
           this.target = param0;
           this.field_j = param1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pea.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pea.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -78,7 +78,7 @@ final class ConsumeCreatureRemainsEffect extends EventEffect {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "pea.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "pea.B(" + param0 + ')');
         }
     }
 

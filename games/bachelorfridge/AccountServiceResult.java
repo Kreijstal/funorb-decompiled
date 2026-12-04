@@ -111,7 +111,7 @@ final class AccountServiceResult {
           } else {
             stackIn_39_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(',').append(param2).append(')').toString());
         }
     }
 

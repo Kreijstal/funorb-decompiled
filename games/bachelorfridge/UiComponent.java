@@ -110,7 +110,7 @@ class UiComponent extends UiNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -124,7 +124,7 @@ class UiComponent extends UiNode {
           }
           this.children.addLast(param1, true);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "sna.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sna.N(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -266,7 +266,7 @@ class UiComponent extends UiNode {
           } else {
             stackIn_100_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_99_0), ((StringBuilder) (Object) stackIn_99_1).append(stackIn_100_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_99_0), ((StringBuilder) (Object) stackIn_99_1).append(stackIn_100_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -352,7 +352,7 @@ class UiComponent extends UiNode {
           this.b(68, -125);
         }
         mu.field_k = !param1 ? true : false;
-        on.field_x = !param1 ? true : false;
+        ProceduralTextureGraph.field_x = !param1 ? true : false;
         this.a(true, 0, false, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0);
     }
 
@@ -666,7 +666,7 @@ class UiComponent extends UiNode {
             this.field_ib = 0;
           }
         }
-        stackIn_30_1 = (!on.field_x) && (SoftwareRasterizer.field_f <= CreatureProfileDialog.field_p) && (SoftwareRasterizer.field_h > CreatureProfileDialog.field_p) && (SoftwareRasterizer.field_j <= gd.field_m) && (gd.field_m < SoftwareRasterizer.field_k);
+        stackIn_30_1 = (!ProceduralTextureGraph.field_x) && (SoftwareRasterizer.field_f <= CreatureProfileDialog.field_p) && (SoftwareRasterizer.field_h > CreatureProfileDialog.field_p) && (SoftwareRasterizer.field_j <= gd.field_m) && (gd.field_m < SoftwareRasterizer.field_k);
         this.field_E = stackIn_30_1;
         if (LevitateEvent.field_t == 0) {
           this.field_ib = 0;
@@ -684,7 +684,7 @@ class UiComponent extends UiNode {
           mu.field_k = true;
         }
         if (this.field_E) {
-          on.field_x = true;
+          ProceduralTextureGraph.field_x = true;
         }
         SoftwareRasterizer.setClip(var8, var9, var10, var11);
         if (this.field_ib != 0 &&
@@ -778,7 +778,7 @@ class UiComponent extends UiNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 

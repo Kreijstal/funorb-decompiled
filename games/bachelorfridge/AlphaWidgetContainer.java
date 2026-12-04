@@ -156,7 +156,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(')').toString());
         }
     }
 
@@ -175,7 +175,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
           this.field_F = 256;
           this.child = param0;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "hl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hl.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -237,7 +237,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
             field_D = (Sprite[]) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "hl.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hl.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -40,7 +40,7 @@ final class ClearTileFlagEffect extends EventEffect {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -56,7 +56,7 @@ final class ClearTileFlagEffect extends EventEffect {
           param0.writeByte(this.field_i, 0);
           param0.writeByte(this.field_l, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ro.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ro.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

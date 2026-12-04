@@ -20,7 +20,7 @@ final class bu extends TileEffect {
           var5.drawGrayRampTinted(0, 0, 16777215);
           db.b(62);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "bu.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bu.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -38,7 +38,7 @@ final class bu extends TileEffect {
         try {
           SoftwareRasterizer.setTarget(param1.field_v, param1.field_n, param1.field_o);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "bu.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bu.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

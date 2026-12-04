@@ -37,7 +37,7 @@ final class bs extends IntrusiveNode {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -118,7 +118,7 @@ final class bs extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1_ref), "bs.A(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1_ref), "bs.A(" + param0 + ')');
         }
     }
 
@@ -128,7 +128,7 @@ final class bs extends IntrusiveNode {
           this.field_f = param0;
           this.field_i = param1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "bs.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bs.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

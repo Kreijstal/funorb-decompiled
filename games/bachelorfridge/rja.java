@@ -52,7 +52,7 @@ final class rja extends mv {
               al.a(109, this.field_q.moveId);
               this.f(-120);
             } else {
-              var5.a(16761024, 110, dc.field_o);
+              var5.a(16761024, 110, PerlinNoiseOperator.field_o);
             }
           }
           this.addChild(27799, new MoveEventAnimation(this.field_p, this.field_q.creature, this.field_q.moveId, this.field_q.field_q, this.field_q.field_v, false));
@@ -73,7 +73,7 @@ final class rja extends mv {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

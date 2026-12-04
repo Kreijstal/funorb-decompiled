@@ -17,13 +17,13 @@ final class IncomingAnimation extends EventAnimation {
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, String param6, String param7, int param8) {
         try {
-          WhirlpoolDigest.field_e[pe.field_m] = (MoveDefinition) ((Object) new a(param1, param4, param0, param6, param7, param3, param5, param8));
+          WhirlpoolDigest.field_e[VerticalGradientOperator.field_m] = (MoveDefinition) ((Object) new a(param1, param4, param0, param6, param7, param3, param5, param8));
           if (param2 != 12635) {
             IncomingAnimation.f(-58);
           }
-          pe.field_m = pe.field_m + 1;
+          VerticalGradientOperator.field_m = VerticalGradientOperator.field_m + 1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pm.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pm.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ')');
         }
     }
 
@@ -82,7 +82,7 @@ final class IncomingAnimation extends EventAnimation {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -244,7 +244,7 @@ final class IncomingAnimation extends EventAnimation {
     final static void f(int param0) {
         int var1 = (FullscreenFocusCanvas.field_b - 640) / 2;
         int var2 = FridgeInterface.field_b * FridgeInterface.field_b;
-        int var3 = var2 - lfa.field_q * lfa.field_q;
+        int var3 = var2 - CrossedSineBandsOperator.field_q * CrossedSineBandsOperator.field_q;
         MoveInfoPanel.field_e.a(-94 + (-120 + SoftwareRasterizer.field_c), param0 ^ 31336, 199, -(param0 * var3 / var2) + var1, 90);
         FullHealSpecial.field_r.a(-4 + (SoftwareRasterizer.field_c - 120), 31407, 438, 438 * var3 / var2 + 202 + var1, 0);
     }

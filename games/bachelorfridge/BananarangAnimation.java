@@ -33,15 +33,15 @@ final class BananarangAnimation extends EventAnimation {
         a.field_n = null;
         ArchiveRequest.field_r = null;
         RageSpecial.field_p = null;
-        wq.field_k = null;
+        ColorizeOperator.field_k = null;
         ew.field_q = null;
         gg.field_a = null;
         gba.field_xb = null;
         iq.field_l = null;
-        dc.field_y = null;
+        PerlinNoiseOperator.field_y = null;
         wd.field_w = null;
         kja.field_e = null;
-        an.field_r = null;
+        SpriteTileOperator.field_r = null;
         vl.field_c = null;
         ZombiesEvent.field_q = null;
         if (param0 == 17035) {
@@ -52,8 +52,8 @@ final class BananarangAnimation extends EventAnimation {
           kaa.field_l = null;
           jf.field_l = null;
           hh.field_b = null;
-          lfa.field_s = null;
-          ska.field_k = null;
+          CrossedSineBandsOperator.field_s = null;
+          BlendModeOperator.field_k = null;
           SnowAnimation.field_y = null;
           AccountServiceResult.field_b = null;
           us.field_b = null;
@@ -72,7 +72,7 @@ final class BananarangAnimation extends EventAnimation {
           RefreshingAnimation.field_v = null;
           mq.field_b = null;
           wja.field_l = null;
-          ada.field_m = null;
+          ColorGradientOperator.field_m = null;
           Runtime.getRuntime().gc();
           return;
         }
@@ -85,8 +85,8 @@ final class BananarangAnimation extends EventAnimation {
         kaa.field_l = null;
         jf.field_l = null;
         hh.field_b = null;
-        lfa.field_s = null;
-        ska.field_k = null;
+        CrossedSineBandsOperator.field_s = null;
+        BlendModeOperator.field_k = null;
         SnowAnimation.field_y = null;
         AccountServiceResult.field_b = null;
         us.field_b = null;
@@ -105,7 +105,7 @@ final class BananarangAnimation extends EventAnimation {
         RefreshingAnimation.field_v = null;
         mq.field_b = null;
         wja.field_l = null;
-        ada.field_m = null;
+        ColorGradientOperator.field_m = null;
         Runtime.getRuntime().gc();
     }
 
@@ -125,7 +125,7 @@ final class BananarangAnimation extends EventAnimation {
           this.field_I = this.field_R.field_s.tileY;
           this.field_J = nha.field_a.toRgbSprite();
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "baa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "baa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -223,7 +223,7 @@ final class BananarangAnimation extends EventAnimation {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 

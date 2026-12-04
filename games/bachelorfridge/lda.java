@@ -44,7 +44,7 @@ final class lda {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -79,7 +79,7 @@ final class lda {
             return stackIn_2_0;
           }
           if (um.field_c != 2) {
-            stackIn_5_0 = ama.field_l;
+            stackIn_5_0 = ShapeRasterizerOperator.field_l;
             return stackIn_5_0;
           }
           if (wb.a((byte) 52, param2)) {
@@ -125,7 +125,7 @@ final class lda {
           } else {
             stackIn_31_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_30_0), ((StringBuilder) (Object) stackIn_30_1).append(stackIn_31_2).append(')').toString());
         }
     }
 
@@ -139,7 +139,7 @@ final class lda {
         try {
           this.field_c = param0;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "lda.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lda.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

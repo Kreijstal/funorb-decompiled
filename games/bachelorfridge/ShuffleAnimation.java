@@ -132,7 +132,7 @@ final class ShuffleAnimation extends EventAnimation {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -181,7 +181,7 @@ final class ShuffleAnimation extends EventAnimation {
             param0.field_d == SnowAnimation.field_w.f((byte) -106)) {
             if (!sea.field_j) {
               var10 = NetworkGameClient.field_u;
-              var11 = ama.field_k;
+              var11 = ShapeRasterizerOperator.field_k;
               var10.field_a.a(var11, true, 14);
             }
             var12 = NetworkGameClient.field_u;
@@ -212,7 +212,7 @@ final class ShuffleAnimation extends EventAnimation {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -330,7 +330,7 @@ final class ShuffleAnimation extends EventAnimation {
           } else {
             stackIn_39_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(')').toString());
         }
     }
 

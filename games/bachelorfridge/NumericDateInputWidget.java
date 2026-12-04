@@ -16,7 +16,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         try {
           this.setBounds(param2, param5, (byte) 59, param4, param3);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "uma.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uma.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -30,7 +30,7 @@ final class NumericDateInputWidget extends DateInputWidget {
           this.field_N.listener = (WidgetListener) ((Object) param0);
           this.field_L.listener = (WidgetListener) ((Object) param0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "uma.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uma.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -81,7 +81,7 @@ final class NumericDateInputWidget extends DateInputWidget {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 
@@ -148,7 +148,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "uma.F(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "uma.F(" + param0 + ')');
         }
     }
 
@@ -189,7 +189,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         try {
           oc.field_l.drawCentred(param2, param4 + param1.x + (param1.width >> 1), -5 + param1.y + param3, 16777215, -1);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "uma.Q(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uma.Q(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -212,7 +212,7 @@ final class NumericDateInputWidget extends DateInputWidget {
           }
           this.addChild(this.field_L, -128);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "uma.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uma.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

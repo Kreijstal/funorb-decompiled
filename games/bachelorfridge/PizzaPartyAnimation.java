@@ -36,7 +36,7 @@ final class PizzaPartyAnimation extends EventAnimation {
           this.field_x = new ActorAnimation(this.screen, this.field_w.field_q, this.field_w.field_t);
           this.addChild(27799, this.field_x);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "jga.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "jga.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

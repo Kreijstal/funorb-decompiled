@@ -110,7 +110,7 @@ final class r extends pu {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param14).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param14).append(')').toString());
         }
     }
 
@@ -167,7 +167,7 @@ final class r extends pu {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 

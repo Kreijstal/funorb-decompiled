@@ -57,7 +57,7 @@ final class TeleportAnimation extends EventAnimation {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -148,7 +148,7 @@ final class TeleportAnimation extends EventAnimation {
           this.field_n.field_p = -256;
           this.field_A = param1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ln.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ln.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -162,7 +162,7 @@ final class TeleportAnimation extends EventAnimation {
           }
           int var2 = -38 % ((param0 - 43) / 46);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ln.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ln.B(" + param0 + ')');
         }
     }
 

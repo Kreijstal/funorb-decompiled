@@ -65,7 +65,7 @@ final class CreatureSelectPanel {
         if (this.field_d) {
           stackIn_17_0 = wda.field_g;
         } else {
-          stackIn_17_0 = bh.field_p;
+          stackIn_17_0 = VoronoiNoiseOperator.field_p;
         }
         var7 = stackIn_17_0;
         var3 = var7;
@@ -692,7 +692,7 @@ final class CreatureSelectPanel {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            this.field_g = new UiComponent("commit", param1, 490, 430, 100, 40, bh.field_p);
+            this.field_g = new UiComponent("commit", param1, 490, 430, 100, 40, VoronoiNoiseOperator.field_p);
             this.field_a = new UiComponent[8];
           }
           var5 = 0;
@@ -728,7 +728,7 @@ final class CreatureSelectPanel {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 

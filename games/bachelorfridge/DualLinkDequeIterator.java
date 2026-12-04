@@ -34,7 +34,7 @@ final class DualLinkDequeIterator implements Iterator {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "ev.A(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "ev.A(" + param0 + ')');
         }
     }
 
@@ -78,7 +78,7 @@ final class DualLinkDequeIterator implements Iterator {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -101,7 +101,7 @@ final class DualLinkDequeIterator implements Iterator {
           this.field_c = this.field_b.field_a.secondaryNext;
           this.field_a = null;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ev.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ev.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -26,7 +26,7 @@ final class SplitSpecial extends SpecialOrder {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -229,7 +229,7 @@ final class SplitSpecial extends SpecialOrder {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "hj.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "hj.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -264,7 +264,7 @@ final class SplitSpecial extends SpecialOrder {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -275,7 +275,7 @@ final class SplitSpecial extends SpecialOrder {
             field_p = (UiComponent) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "hj.D(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hj.D(" + param0 + ')');
         }
     }
 

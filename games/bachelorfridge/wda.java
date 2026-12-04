@@ -35,7 +35,7 @@ final class wda {
         int var11Lifetime1;
         var12 = BachelorFridge.field_y;
         try {
-          var14 = ig.field_m;
+          var14 = BrickPatternOperator.field_m;
           var2 = var14.readUnsignedByte(16711935);
           var3 = (ne) (rg.field_f.beginForward((byte) 90));
           if (param0 < 98) {
@@ -83,7 +83,7 @@ final class wda {
             var9 = 0;
             var10 = 0;
             while (var8 > var9) {
-              var11 = fn.field_k[var9];
+              var11 = EmbossOperator.field_k[var9];
               var6[0][var10] = vs.field_a[var11];
               var7[0][4 * var10] = gk.field_a[var11];
               var7[0][1 + var10 * 4] = mba.field_a[var11];
@@ -101,7 +101,7 @@ final class wda {
             var13 = 0;
             var10Lifetime1 = var13;
             while (var9Lifetime1 < var8) {
-              var11Lifetime1 = fn.field_k[var5 + var9Lifetime1];
+              var11Lifetime1 = EmbossOperator.field_k[var5 + var9Lifetime1];
               var6[1][var13] = vs.field_a[var11Lifetime1];
               var7[1][4 * var13] = gk.field_a[var11Lifetime1];
               var7[1][4 * var13 + 1] = mba.field_a[var11Lifetime1];
@@ -122,7 +122,7 @@ final class wda {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "wda.C(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "wda.C(" + param0 + ')');
         }
     }
 
@@ -166,7 +166,7 @@ final class wda {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -199,7 +199,7 @@ final class wda {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

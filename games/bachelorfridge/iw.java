@@ -16,7 +16,7 @@ final class iw {
           iea.a(SoftwareRasterizer.field_c / 2, SoftwareRasterizer.field_i / 2, (byte) -98);
           StampedeSpecial.a(param3.field_v, param2.field_v, 3, param3.field_B + param3.field_v, param2.field_v + param2.field_B);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "iw.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iw.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -44,9 +44,9 @@ final class iw {
               !(uc.field_k.length >= param2)) {
               uc.field_k = new int[param2 * 2];
             }
-            if (fn.field_k == null ||
-              !(param0 + param2 <= fn.field_k.length)) {
-              fn.field_k = new int[(param0 + param2) * 2];
+            if (EmbossOperator.field_k == null ||
+              !(param0 + param2 <= EmbossOperator.field_k.length)) {
+              EmbossOperator.field_k = new int[(param0 + param2) * 2];
             }
             if (null == sr.field_c ||
               !(sr.field_c.length >= param2)) {
@@ -59,9 +59,9 @@ final class iw {
                 !(uc.field_k.length >= param2)) {
                 uc.field_k = new int[param2 * 2];
               }
-              if (fn.field_k == null ||
-                !(param0 + param2 <= fn.field_k.length)) {
-                fn.field_k = new int[(param0 + param2) * 2];
+              if (EmbossOperator.field_k == null ||
+                !(param0 + param2 <= EmbossOperator.field_k.length)) {
+                EmbossOperator.field_k = new int[(param0 + param2) * 2];
               }
               if (null == sr.field_c ||
                 !(sr.field_c.length >= param2)) {
@@ -70,9 +70,9 @@ final class iw {
             } else {
               if (uc.field_k == null) {
                 uc.field_k = new int[param2 * 2];
-                if (fn.field_k == null ||
-                  !(param0 + param2 <= fn.field_k.length)) {
-                  fn.field_k = new int[(param0 + param2) * 2];
+                if (EmbossOperator.field_k == null ||
+                  !(param0 + param2 <= EmbossOperator.field_k.length)) {
+                  EmbossOperator.field_k = new int[(param0 + param2) * 2];
                 }
                 if (null == sr.field_c ||
                   !(sr.field_c.length >= param2)) {
@@ -81,29 +81,29 @@ final class iw {
               } else {
                 if (uc.field_k.length < param2) {
                   uc.field_k = new int[param2 * 2];
-                  if (fn.field_k == null ||
-                    !(param0 + param2 <= fn.field_k.length)) {
-                    fn.field_k = new int[(param0 + param2) * 2];
+                  if (EmbossOperator.field_k == null ||
+                    !(param0 + param2 <= EmbossOperator.field_k.length)) {
+                    EmbossOperator.field_k = new int[(param0 + param2) * 2];
                   }
                   if (null == sr.field_c ||
                     !(sr.field_c.length >= param2)) {
                     sr.field_c = new boolean[param2 * 2];
                   }
                 } else {
-                  if (fn.field_k == null) {
-                    fn.field_k = new int[(param0 + param2) * 2];
+                  if (EmbossOperator.field_k == null) {
+                    EmbossOperator.field_k = new int[(param0 + param2) * 2];
                     if (null == sr.field_c ||
                       !(sr.field_c.length >= param2)) {
                       sr.field_c = new boolean[param2 * 2];
                     }
                   } else {
-                    if (param0 + param2 <= fn.field_k.length) {
+                    if (param0 + param2 <= EmbossOperator.field_k.length) {
                       if (null == sr.field_c ||
                         !(sr.field_c.length >= param2)) {
                         sr.field_c = new boolean[param2 * 2];
                       }
                     } else {
-                      fn.field_k = new int[(param0 + param2) * 2];
+                      EmbossOperator.field_k = new int[(param0 + param2) * 2];
                       if (null == sr.field_c ||
                         !(sr.field_c.length >= param2)) {
                         sr.field_c = new boolean[param2 * 2];
@@ -130,9 +130,9 @@ final class iw {
                 !(uc.field_k.length >= param2)) {
                 uc.field_k = new int[param2 * 2];
               }
-              if (fn.field_k == null ||
-                !(param0 + param2 <= fn.field_k.length)) {
-                fn.field_k = new int[(param0 + param2) * 2];
+              if (EmbossOperator.field_k == null ||
+                !(param0 + param2 <= EmbossOperator.field_k.length)) {
+                EmbossOperator.field_k = new int[(param0 + param2) * 2];
               }
               if (null == sr.field_c ||
                 !(sr.field_c.length >= param2)) {
@@ -145,9 +145,9 @@ final class iw {
                   !(uc.field_k.length >= param2)) {
                   uc.field_k = new int[param2 * 2];
                 }
-                if (fn.field_k == null ||
-                  !(param0 + param2 <= fn.field_k.length)) {
-                  fn.field_k = new int[(param0 + param2) * 2];
+                if (EmbossOperator.field_k == null ||
+                  !(param0 + param2 <= EmbossOperator.field_k.length)) {
+                  EmbossOperator.field_k = new int[(param0 + param2) * 2];
                 }
                 if (null == sr.field_c ||
                   !(sr.field_c.length >= param2)) {
@@ -156,9 +156,9 @@ final class iw {
               } else {
                 if (uc.field_k == null) {
                   uc.field_k = new int[param2 * 2];
-                  if (fn.field_k == null ||
-                    !(param0 + param2 <= fn.field_k.length)) {
-                    fn.field_k = new int[(param0 + param2) * 2];
+                  if (EmbossOperator.field_k == null ||
+                    !(param0 + param2 <= EmbossOperator.field_k.length)) {
+                    EmbossOperator.field_k = new int[(param0 + param2) * 2];
                   }
                   if (null == sr.field_c ||
                     !(sr.field_c.length >= param2)) {
@@ -167,29 +167,29 @@ final class iw {
                 } else {
                   if (uc.field_k.length < param2) {
                     uc.field_k = new int[param2 * 2];
-                    if (fn.field_k == null ||
-                      !(param0 + param2 <= fn.field_k.length)) {
-                      fn.field_k = new int[(param0 + param2) * 2];
+                    if (EmbossOperator.field_k == null ||
+                      !(param0 + param2 <= EmbossOperator.field_k.length)) {
+                      EmbossOperator.field_k = new int[(param0 + param2) * 2];
                     }
                     if (null == sr.field_c ||
                       !(sr.field_c.length >= param2)) {
                       sr.field_c = new boolean[param2 * 2];
                     }
                   } else {
-                    if (fn.field_k == null) {
-                      fn.field_k = new int[(param0 + param2) * 2];
+                    if (EmbossOperator.field_k == null) {
+                      EmbossOperator.field_k = new int[(param0 + param2) * 2];
                       if (null == sr.field_c ||
                         !(sr.field_c.length >= param2)) {
                         sr.field_c = new boolean[param2 * 2];
                       }
                     } else {
-                      if (param0 + param2 <= fn.field_k.length) {
+                      if (param0 + param2 <= EmbossOperator.field_k.length) {
                         if (null == sr.field_c ||
                           !(sr.field_c.length >= param2)) {
                           sr.field_c = new boolean[param2 * 2];
                         }
                       } else {
-                        fn.field_k = new int[(param0 + param2) * 2];
+                        EmbossOperator.field_k = new int[(param0 + param2) * 2];
                         if (null == sr.field_c ||
                           !(sr.field_c.length >= param2)) {
                           sr.field_c = new boolean[param2 * 2];
@@ -216,20 +216,20 @@ final class iw {
                 !(uc.field_k.length >= param2)) {
                 uc.field_k = new int[param2 * 2];
               }
-              if (fn.field_k == null) {
-                fn.field_k = new int[(param0 + param2) * 2];
+              if (EmbossOperator.field_k == null) {
+                EmbossOperator.field_k = new int[(param0 + param2) * 2];
                 if (null == sr.field_c ||
                   !(sr.field_c.length >= param2)) {
                   sr.field_c = new boolean[param2 * 2];
                 }
               } else {
-                if (param0 + param2 <= fn.field_k.length) {
+                if (param0 + param2 <= EmbossOperator.field_k.length) {
                   if (null == sr.field_c ||
                     !(sr.field_c.length >= param2)) {
                     sr.field_c = new boolean[param2 * 2];
                   }
                 } else {
-                  fn.field_k = new int[(param0 + param2) * 2];
+                  EmbossOperator.field_k = new int[(param0 + param2) * 2];
                   if (null == sr.field_c ||
                     !(sr.field_c.length >= param2)) {
                     sr.field_c = new boolean[param2 * 2];
@@ -243,9 +243,9 @@ final class iw {
                   !(uc.field_k.length >= param2)) {
                   uc.field_k = new int[param2 * 2];
                 }
-                if (fn.field_k == null ||
-                  !(param0 + param2 <= fn.field_k.length)) {
-                  fn.field_k = new int[(param0 + param2) * 2];
+                if (EmbossOperator.field_k == null ||
+                  !(param0 + param2 <= EmbossOperator.field_k.length)) {
+                  EmbossOperator.field_k = new int[(param0 + param2) * 2];
                 }
                 if (null == sr.field_c ||
                   !(sr.field_c.length >= param2)) {
@@ -254,20 +254,20 @@ final class iw {
               } else {
                 if (uc.field_k == null) {
                   uc.field_k = new int[param2 * 2];
-                  if (fn.field_k == null) {
-                    fn.field_k = new int[(param0 + param2) * 2];
+                  if (EmbossOperator.field_k == null) {
+                    EmbossOperator.field_k = new int[(param0 + param2) * 2];
                     if (null == sr.field_c ||
                       !(sr.field_c.length >= param2)) {
                       sr.field_c = new boolean[param2 * 2];
                     }
                   } else {
-                    if (param0 + param2 <= fn.field_k.length) {
+                    if (param0 + param2 <= EmbossOperator.field_k.length) {
                       if (null == sr.field_c ||
                         !(sr.field_c.length >= param2)) {
                         sr.field_c = new boolean[param2 * 2];
                       }
                     } else {
-                      fn.field_k = new int[(param0 + param2) * 2];
+                      EmbossOperator.field_k = new int[(param0 + param2) * 2];
                       if (null == sr.field_c ||
                         !(sr.field_c.length >= param2)) {
                         sr.field_c = new boolean[param2 * 2];
@@ -276,20 +276,20 @@ final class iw {
                   }
                 } else {
                   if (uc.field_k.length >= param2) {
-                    if (fn.field_k == null) {
-                      fn.field_k = new int[(param0 + param2) * 2];
+                    if (EmbossOperator.field_k == null) {
+                      EmbossOperator.field_k = new int[(param0 + param2) * 2];
                       if (null == sr.field_c ||
                         !(sr.field_c.length >= param2)) {
                         sr.field_c = new boolean[param2 * 2];
                       }
                     } else {
-                      if (param0 + param2 <= fn.field_k.length) {
+                      if (param0 + param2 <= EmbossOperator.field_k.length) {
                         if (null == sr.field_c ||
                           !(sr.field_c.length >= param2)) {
                           sr.field_c = new boolean[param2 * 2];
                         }
                       } else {
-                        fn.field_k = new int[(param0 + param2) * 2];
+                        EmbossOperator.field_k = new int[(param0 + param2) * 2];
                         if (null == sr.field_c ||
                           !(sr.field_c.length >= param2)) {
                           sr.field_c = new boolean[param2 * 2];
@@ -298,20 +298,20 @@ final class iw {
                     }
                   } else {
                     uc.field_k = new int[param2 * 2];
-                    if (fn.field_k == null) {
-                      fn.field_k = new int[(param0 + param2) * 2];
+                    if (EmbossOperator.field_k == null) {
+                      EmbossOperator.field_k = new int[(param0 + param2) * 2];
                       if (null == sr.field_c ||
                         !(sr.field_c.length >= param2)) {
                         sr.field_c = new boolean[param2 * 2];
                       }
                     } else {
-                      if (param0 + param2 <= fn.field_k.length) {
+                      if (param0 + param2 <= EmbossOperator.field_k.length) {
                         if (null == sr.field_c ||
                           !(sr.field_c.length >= param2)) {
                           sr.field_c = new boolean[param2 * 2];
                         }
                       } else {
-                        fn.field_k = new int[(param0 + param2) * 2];
+                        EmbossOperator.field_k = new int[(param0 + param2) * 2];
                         if (null == sr.field_c ||
                           !(sr.field_c.length >= param2)) {
                           sr.field_c = new boolean[param2 * 2];
@@ -325,7 +325,7 @@ final class iw {
           }
         }
         ut.field_l = 0;
-        wt.field_u = -2147483648;
+        HslAdjustOperator.field_u = -2147483648;
         AccountRequestState.field_c = -2147483648;
         waa.field_a = 2147483647;
         ScavengerSpecial.field_r = 2147483647;
@@ -333,14 +333,14 @@ final class iw {
 
     final static void a(int param0, byte param1) {
         if (param1 < -8) {
-          on.field_t = param0;
+          ProceduralTextureGraph.field_t = param0;
           kw.field_k = new gs[15 * param0];
           oma.field_a = new int[3];
           qs.field_n = 0;
           return;
         }
         field_a = (UiComponent) null;
-        on.field_t = param0;
+        ProceduralTextureGraph.field_t = param0;
         kw.field_k = new gs[15 * param0];
         oma.field_a = new int[3];
         qs.field_n = 0;

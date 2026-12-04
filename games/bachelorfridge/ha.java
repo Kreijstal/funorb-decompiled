@@ -57,7 +57,7 @@ final class ha extends tia {
         if (param2) {
           ha.releaseStatics(true);
         }
-        hda.field_o = param0;
+        StripeOperator.field_o = param0;
     }
 
     final void a(int param0, int param1, int param2) {
@@ -73,7 +73,7 @@ final class ha extends tia {
           this.field_g = 128;
           this.field_j = new IntrusiveDeque();
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ha.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ha.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

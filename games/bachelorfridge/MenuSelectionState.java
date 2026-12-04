@@ -21,7 +21,7 @@ final class MenuSelectionState {
     }
 
     final static void drawChatOverlayWidgets(boolean param0, byte param1) {
-        if (lfa.field_q <= 0) {
+        if (CrossedSineBandsOperator.field_q <= 0) {
           if (ld.field_p > 0) {
             if (w.field_e) {
               SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);

@@ -18,7 +18,7 @@ final class oe implements so {
           param1.writeShort(param2.field_b, -114);
           param1.writeByte(param2.field_a ? 1 : 0, param0 ^ param0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "oe.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "oe.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -66,7 +66,7 @@ final class oe implements so {
           }
           if (0 == var7) {
             if (0 != var6_int) {
-              ada.a(param0, param1, param5, 117, param4);
+              ColorGradientOperator.a(param0, param1, param5, 117, param4);
             }
             return;
           }
@@ -133,7 +133,7 @@ final class oe implements so {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var6), "oe.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var6), "oe.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 

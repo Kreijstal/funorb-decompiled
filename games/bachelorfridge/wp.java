@@ -36,7 +36,7 @@ final class wp extends tga {
           var7.field_s.applyDamageOrHealing(48, 45);
           param0.addChild(27799, new DamagePopupAnimation(var8, var7, 45));
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "wp.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wp.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -74,7 +74,7 @@ final class wp extends tga {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -94,7 +94,7 @@ final class wp extends tga {
           this.a((byte) -116, this.field_o + 1, this.field_n, param1);
           super.applyToBattle(param0, param1);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "wp.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wp.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -571,7 +571,7 @@ final class wp extends tga {
                         var31Lifetime1 = var21;
                         var21 = var31Lifetime1;
                       } else {
-                        var21 = afa.field_k;
+                        var21 = CurveOperator.field_k;
                       }
                     }
                     if (var12 != 0) {
@@ -708,7 +708,7 @@ final class wp extends tga {
           } else {
             stackIn_353_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_352_0), ((StringBuilder) (Object) stackIn_352_1).append(stackIn_353_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_352_0), ((StringBuilder) (Object) stackIn_352_1).append(stackIn_353_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -749,7 +749,7 @@ final class wp extends tga {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -71,7 +71,7 @@ final class CreatureType {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(')').toString());
         }
     }
 
@@ -162,7 +162,7 @@ final class CreatureType {
           } else {
             stackIn_48_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_47_1).append(stackIn_48_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_44_0), ((StringBuilder) (Object) stackIn_47_1).append(stackIn_48_2).append(')').toString());
         }
     }
 
@@ -365,7 +365,7 @@ final class CreatureType {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -393,7 +393,7 @@ final class CreatureType {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "wca.C(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "wca.C(" + param0 + ')');
         }
     }
 
@@ -470,7 +470,7 @@ final class CreatureType {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

@@ -54,14 +54,14 @@ final class AchievementsMenu extends IconButtonMenuScreen {
 
     final void drawMenu(int param0) {
         this.drawMenuBackground(-12988);
-        InsanoSauceEvent.a(rc.field_k, 40, 16760896, true, 320, false);
+        InsanoSauceEvent.a(InvertOperator.field_k, 40, 16760896, true, 320, false);
         SoftwareRasterizer.fillRoundedRectangleAlpha(40, 60, 342, 335, 20, 0, 80);
         SoftwareRasterizer.fillRoundedRectangleAlpha(390, 60, 210, 335, 20, 0, 80);
         SoftwareRasterizer.fillRoundedRectangleAlpha(399, 69, 192, 136, 11, 0, 80);
         this.drawAchievementGrid(true);
         this.drawAchievementDetails(param0 - 2);
         this.drawEnabledMenuButtons(true);
-        fn.field_n.drawParagraph(kw.field_m, 89, 340, 250, 100, 10, -1, 1, 0, 12);
+        EmbossOperator.field_n.drawParagraph(kw.field_m, 89, 340, 250, 100, 10, -1, 1, 0, 12);
         if (param0 != 9) {
           this.field_m = (String) null;
         }
@@ -218,18 +218,18 @@ final class AchievementsMenu extends IconButtonMenuScreen {
         var8 = this.getAchievementTitleSprite(872364388, var6);
         var8.drawWithOpacity((210 - var8.field_n >> 1) + 390, -(var8.field_o >> 1) + 235, 160);
         if (this.isAchievementUnlocked(var2, true)) {
-          fn.field_n.drawCentred(DualLinkNode.field_g, 495, 265, 10, -1);
+          EmbossOperator.field_n.drawCentred(DualLinkNode.field_g, 495, 265, 10, -1);
         } else {
-          fn.field_n.drawCentred(ed.field_e, 495, 265, 10, -1);
+          EmbossOperator.field_n.drawCentred(ed.field_e, 495, 265, 10, -1);
         }
-        var9 = wt.field_k;
+        var9 = HslAdjustOperator.field_k;
         ((BitmapFont) ((Object) var9)).drawParagraph(var7, 400, 275, 190, 100, 16777215, -1, 3, 0, ((BitmapFont) ((Object) var9)).field_u);
         var10_int = 0;
         if (param0 != 7) {
           this.isMenuButtonEnabled(8, -78);
         }
         var11 = 405;
-        while (on.field_u[var2] > var10_int) {
+        while (ProceduralTextureGraph.field_u[var2] > var10_int) {
           SleepSpecial.field_p.draw(var11, 330);
           var11 += 20;
           var10_int++;
@@ -396,7 +396,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

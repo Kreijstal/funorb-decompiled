@@ -14,7 +14,7 @@ final class hba extends AttackEvent {
           this.field_w = param3;
           this.field_t = param7 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "hba.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hba.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }
     }
 
@@ -26,7 +26,7 @@ final class hba extends AttackEvent {
           }
           this.field_w = param1.readUnsignedByte(16711935);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "hba.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hba.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -42,7 +42,7 @@ final class hba extends AttackEvent {
           var3.moveInDirection(param1, this.field_w, this.field_q);
           super.apply(param0, false);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "hba.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hba.K(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -130,8 +130,8 @@ final class hba extends AttackEvent {
           DelegatingCanvas.field_c = var11[3];
           nv.field_wb = var11[5];
           BuffVendorAnimation.field_C = var11[4];
-          aea.field_k = new Sprite(256, 256);
-          aea.field_k.bindAsRenderTarget();
+          KaleidoscopeOperator.field_k = new Sprite(256, 256);
+          KaleidoscopeOperator.field_k.bindAsRenderTarget();
           var11[6].draw(0, 0);
           var11[7].draw(128, 0);
           ProgressDialog.field_U.setAsRasterTarget((byte) 119);
@@ -179,7 +179,7 @@ final class hba extends AttackEvent {
           for (var6_intLifetime3 = 0; var6_intLifetime3 < ls.field_a.length; var6_intLifetime3++) {
             as.field_a[var6_intLifetime3] = ls.field_a[var6_intLifetime3].copyFlippedHorizontal();
           }
-          sj.field_k = RageSpecial.a(29611, "basic", "win_takenhold", param1);
+          GrayscaleOperator.field_k = RageSpecial.a(29611, "basic", "win_takenhold", param1);
           DisableMoveSlotEffect.field_j = RageSpecial.a(29611, "basic", "win_ctf", param1);
           IncomingAnimation.field_v = RageSpecial.a(29611, "basic", "fly_small", param1);
           MatchingFieldValidator.field_k = new IndexedSprite[2];
@@ -232,13 +232,13 @@ final class hba extends AttackEvent {
           ed.field_f = pi.a(param1, -8845, "basic", "v_particles");
           iga.field_a = pi.a(param1, -8845, "basic", "p_particles");
           lw.field_b = pi.a(param1, -8845, "basic", "goo_particles");
-          qna.field_l = pi.a(param1, -8845, "basic", "heal_particles");
+          NormalMapOperator.field_l = pi.a(param1, -8845, "basic", "heal_particles");
           MusicPatchEnvelope.field_m = FullHealEvent.a("swipe", param1, "basic", (byte) 78);
           OneSpecial.field_r = (Sprite) ((Object) ((ArgbSprite) (MusicPatchEnvelope.field_m)).copyArgb());
           OneSpecial.field_r.flipHorizontal();
           FullHealEvent.a("hit_star", param1, "basic", (byte) -23);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "hba.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hba.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -253,7 +253,7 @@ final class hba extends AttackEvent {
           }
           param1.writeByte(this.field_w, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "hba.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hba.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -312,7 +312,7 @@ final class hba extends AttackEvent {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -341,7 +341,7 @@ final class hba extends AttackEvent {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -373,7 +373,7 @@ final class hba extends AttackEvent {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
@@ -395,7 +395,7 @@ final class hba extends AttackEvent {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "hba.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "hba.B(" + param0 + ')');
         }
     }
 

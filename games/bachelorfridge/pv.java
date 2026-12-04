@@ -213,7 +213,7 @@ class pv extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "pv.B(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "pv.B(" + param0 + ',' + param1 + ')');
         }
     }
 

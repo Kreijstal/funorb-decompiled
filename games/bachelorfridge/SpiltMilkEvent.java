@@ -37,17 +37,17 @@ final class SpiltMilkEvent extends SpecialEvent {
               var3 = var3 + param1;
             }
             DamageTileEffect.a((byte) -86, var3);
-            var7 = ig.a(param0 - 19385, var3, ":", "%3a");
-            var8 = ig.a(-19384, var7, "@", "%40");
-            var9 = ig.a(param0 - 19385, var8, "&", "%26");
-            var10 = ig.a(-19384, var9, "#", "%23");
-            if (jia.field_m == null) {
+            var7 = BrickPatternOperator.a(param0 - 19385, var3, ":", "%3a");
+            var8 = BrickPatternOperator.a(-19384, var7, "@", "%40");
+            var9 = BrickPatternOperator.a(param0 - 19385, var8, "&", "%26");
+            var10 = BrickPatternOperator.a(-19384, var9, "#", "%23");
+            if (BoxBlurOperator.field_m == null) {
               return;
             }
             stackIn_13_0 = BufferedCacheFile.field_d;
             stackIn_13_1 = null;
             stackIn_13_2 = null;
-            stackIn_13_3 = jia.field_m.getCodeBase();
+            stackIn_13_3 = BoxBlurOperator.field_m.getCodeBase();
             stackIn_13_4 = new StringBuilder().append("clienterror.ws?c=").append(ej.field_p).append("&u=");
             if (null == da.field_b) {
               stackIn_14_1 = null;
@@ -108,7 +108,7 @@ final class SpiltMilkEvent extends SpecialEvent {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var6), "cv.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var6), "cv.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -137,7 +137,7 @@ final class SpiltMilkEvent extends SpecialEvent {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -146,7 +146,7 @@ final class SpiltMilkEvent extends SpecialEvent {
           this.a(param0, (byte) -2);
           int var3_int = -4 / ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "cv.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "cv.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -164,7 +164,7 @@ final class SpiltMilkEvent extends SpecialEvent {
             }
             return;
           }
-          pja.field_e.processInput(true, MassPoisonEvent.field_q, ef.field_k, param0 + 6382);
+          pja.field_e.processInput(true, MassPoisonEvent.field_q, RangeOperator.field_k, param0 + 6382);
           if (param0 != -1) {
             return;
           }
@@ -176,7 +176,7 @@ final class SpiltMilkEvent extends SpecialEvent {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "cv.C(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "cv.C(" + param0 + ')');
         }
     }
 
@@ -213,7 +213,7 @@ final class SpiltMilkEvent extends SpecialEvent {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 

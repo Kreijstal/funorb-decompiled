@@ -55,7 +55,7 @@ final class iu extends AnimationNode {
           var8_ref_gs = kw.field_k[var7];
           var9 = 0;
           if (!AlphaWidgetContainer.field_I &&
-            on.field_t > var5) {
+            ProceduralTextureGraph.field_t > var5) {
             var10_int = AccountRequestState.a(var8_ref_gs.field_p, 26291);
             if (var10_int <= var8_ref_gs.a((byte) 122) && (var8_ref_gs.field_i ||
               !DisableAnimation.a((byte) 5, var8_ref_gs.field_g))) {
@@ -75,7 +75,7 @@ final class iu extends AnimationNode {
               var11 = var10 + BitmapFont.escapeMarkup(var8_ref_gs.field_n);
               var12 = WidgetRenderStyle.getChatMessageColor(false, var8_ref_gs);
               var8_ref_gs.field_h = new UiComponent(0L, uc.field_l, var11);
-              var8_ref_gs.field_h.field_jb = dc.field_r;
+              var8_ref_gs.field_h.field_jb = PerlinNoiseOperator.field_r;
               var6 = var6 + param3;
               var8_ref_gs.field_h.field_ab = ((uc.field_l.field_ab & 16711422) >> 1) + var12 - (var12 >> 1 & 8355711);
               var8_ref_gs.field_h.field_gb = var12;
@@ -289,7 +289,7 @@ final class iu extends AnimationNode {
             iu.d(-98);
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "iu.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iu.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

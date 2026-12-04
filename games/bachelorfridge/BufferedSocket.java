@@ -119,7 +119,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -137,7 +137,7 @@ final class BufferedSocket implements Runnable {
             BufferedSocket.a(true, (ResourceArchive) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -190,7 +190,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -229,7 +229,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -297,7 +297,7 @@ final class BufferedSocket implements Runnable {
           var12 = -var8;
           var13 = -1;
           var14 = -1;
-          if (an.field_q <= param0 &&
+          if (SpriteTileOperator.field_q <= param0 &&
             param0 <= ha.field_n) {
             var39 = tj.field_b[param0];
             var16 = IntHashTable.a(DualLinkNode.field_l, param3 - param4, SnowAnimation.field_x, 0);
@@ -328,7 +328,7 @@ final class BufferedSocket implements Runnable {
               var10 = var10 - (var9 << 1);
               var15 = -var9 + param0;
               var16Lifetime1 = param0 + var9;
-              if (var16Lifetime1 >= an.field_q &&
+              if (var16Lifetime1 >= SpriteTileOperator.field_q &&
                 ha.field_n >= var15) {
                 if (var8 > var9) {
                   var17Lifetime1 = it.field_l[var9];
@@ -342,7 +342,7 @@ final class BufferedSocket implements Runnable {
                     hba.a(param6, var21, var40, 7, var20);
                     hba.a(param5, var20, var40, 7, var18Lifetime1);
                   }
-                  if (an.field_q <= var15) {
+                  if (SpriteTileOperator.field_q <= var15) {
                     var41 = tj.field_b[var15];
                     hba.a(param5, var19Lifetime1, var41, 7, var21);
                     hba.a(param6, var21, var41, param2 ^ 173, var20);
@@ -354,7 +354,7 @@ final class BufferedSocket implements Runnable {
                   if (ha.field_n >= var16Lifetime1) {
                     hba.a(param5, var18Lifetime1, tj.field_b[var16Lifetime1], 7, var17Lifetime1);
                   }
-                  if (an.field_q <= var15) {
+                  if (SpriteTileOperator.field_q <= var15) {
                     hba.a(param5, var18Lifetime1, tj.field_b[var15], 7, var17Lifetime1);
                   }
                 }
@@ -362,7 +362,7 @@ final class BufferedSocket implements Runnable {
             }
             var15Lifetime1 = param0 - var7_int;
             var16Lifetime1Lifetime1 = param0 + var7_int;
-            if (var16Lifetime1Lifetime1 < an.field_q) {
+            if (var16Lifetime1Lifetime1 < SpriteTileOperator.field_q) {
               continue;
             }
             if (ha.field_n < var15Lifetime1) {
@@ -382,7 +382,7 @@ final class BufferedSocket implements Runnable {
               if (var16Lifetime1Lifetime1 <= ha.field_n) {
                 hba.a(param5, var18Lifetime1Lifetime1, tj.field_b[var16Lifetime1Lifetime1], 7, var17Lifetime1Lifetime1);
               }
-              if (var15Lifetime1 < an.field_q) {
+              if (var15Lifetime1 < SpriteTileOperator.field_q) {
                 continue;
               }
               hba.a(param5, var18Lifetime1Lifetime1, tj.field_b[var15Lifetime1], param2 - 163, var17Lifetime1Lifetime1);
@@ -402,7 +402,7 @@ final class BufferedSocket implements Runnable {
               hba.a(param6, var21Lifetime1, var42, 7, var20Lifetime1);
               hba.a(param5, var20Lifetime1, var42, 7, var17Lifetime1Lifetime1);
             }
-            if (an.field_q > var15Lifetime1) {
+            if (SpriteTileOperator.field_q > var15Lifetime1) {
               continue;
             }
             var43 = tj.field_b[var15Lifetime1];
@@ -413,7 +413,7 @@ final class BufferedSocket implements Runnable {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var7), "pj.I(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var7), "pj.I(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -526,7 +526,7 @@ final class BufferedSocket implements Runnable {
           this.field_p = this.field_k.getOutputStream();
           this.field_e = param2;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -586,7 +586,7 @@ final class BufferedSocket implements Runnable {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 

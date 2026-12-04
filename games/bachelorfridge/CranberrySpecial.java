@@ -42,7 +42,7 @@ final class CranberrySpecial extends SpecialOrder {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -51,7 +51,7 @@ final class CranberrySpecial extends SpecialOrder {
         try {
           this.field_j = param2;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ija.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ija.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -90,7 +90,7 @@ final class CranberrySpecial extends SpecialOrder {
             boolean decompiledFrameRemainder0 = true;
             if (kw.field_k[var3].field_p == param1.field_p) {
               var4 = kw.field_k[var3].a((byte) 119);
-              if (oma.field_a[var4] > on.field_t) {
+              if (oma.field_a[var4] > ProceduralTextureGraph.field_t) {
                 oma.field_a[var4] = oma.field_a[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
@@ -117,7 +117,7 @@ final class CranberrySpecial extends SpecialOrder {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_23_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 

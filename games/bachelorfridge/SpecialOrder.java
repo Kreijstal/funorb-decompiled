@@ -31,7 +31,7 @@ class SpecialOrder extends CreatureOrder {
           param1.writeByte(!this.field_m ? 0 : 1, 0);
           int var3_int = 71 % ((61 - param0) / 53);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "td.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "td.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -107,7 +107,7 @@ class SpecialOrder extends CreatureOrder {
           } else {
             stackIn_28_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_27_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 
@@ -125,7 +125,7 @@ class SpecialOrder extends CreatureOrder {
         try {
           this.field_m = param2 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "td.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "td.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -367,7 +367,7 @@ class SpecialOrder extends CreatureOrder {
           } else {
             stackIn_137_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) (stackIn_136_0), ((StringBuilder) (Object) stackIn_136_1).append(stackIn_137_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) (stackIn_136_0), ((StringBuilder) (Object) stackIn_136_1).append(stackIn_137_2).append(',').append(param1).append(')').toString());
         }
     }
 

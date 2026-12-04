@@ -494,7 +494,7 @@ final class GasCloudAnimation extends EventAnimation {
                   if (var13.field_Bb) {
                     var13.field_hc.field_Z = hja.field_g;
                   } else {
-                    var13.field_hc.field_Z = an.field_s;
+                    var13.field_hc.field_Z = SpriteTileOperator.field_s;
                   }
                   decompiledFrameRemainder1 = false;
                 }
@@ -731,7 +731,7 @@ final class GasCloudAnimation extends EventAnimation {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var7), "sma.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var7), "sma.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -747,7 +747,7 @@ final class GasCloudAnimation extends EventAnimation {
           this.field_G = this.field_w.field_s;
           this.field_F = this.field_w.field_r;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "sma.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sma.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -1004,11 +1004,11 @@ final class GasCloudAnimation extends EventAnimation {
           uaa.field_i.field_db = dupTemp$3;
           var17 = gw.a("lobby", "checkbox", param2, -76);
           RageAnimation.field_v = new daa(0L, var17[1], var17[0], 1, dla.field_k, (String) null);
-          cd.field_n = new UiComponent(0L, (UiComponent) null);
-          cd.field_n.field_eb = TextFieldValidator.a(hca.a("lobby", param2, -56, "slideregion"), true);
-          cd.field_n.field_A = TextFieldValidator.a(hca.a("lobby", param2, 110, "slideregion_mouseover"), true);
-          cd.field_n.field_db = TextFieldValidator.a(hca.a("lobby", param2, 81, "slideregion_mouseheld"), true);
-          cd.field_n.field_X = TextFieldValidator.a(hca.a("lobby", param2, param0 - 30970, "slideregion_disabled"), true);
+          ClampOperator.field_n = new UiComponent(0L, (UiComponent) null);
+          ClampOperator.field_n.field_eb = TextFieldValidator.a(hca.a("lobby", param2, -56, "slideregion"), true);
+          ClampOperator.field_n.field_A = TextFieldValidator.a(hca.a("lobby", param2, 110, "slideregion_mouseover"), true);
+          ClampOperator.field_n.field_db = TextFieldValidator.a(hca.a("lobby", param2, 81, "slideregion_mouseheld"), true);
+          ClampOperator.field_n.field_X = TextFieldValidator.a(hca.a("lobby", param2, param0 - 30970, "slideregion_disabled"), true);
           dj.field_d = new UiComponent(0L, (UiComponent) null);
           dj.field_d.field_eb = tj.a(gw.a("lobby", "dragbar", param2, param0 - 30977), (byte) -94);
           dj.field_d.field_A = tj.a(gw.a("lobby", "dragbar_mouseover", param2, -125), (byte) -82);
@@ -1024,7 +1024,7 @@ final class GasCloudAnimation extends EventAnimation {
           lla.field_l.field_U = hca.a("lobby", param2, 120, "downbutton_mouseover");
           lla.field_l.field_y = hca.a("lobby", param2, param0 ^ -30859, "downbutton_mouseheld");
           lla.field_l.field_H = hca.a("lobby", param2, param0 ^ -30898, "downbutton_disabled");
-          MoveEventAnimation.field_y = new cw(0L, LinkTextWidget.field_F, lla.field_l, cd.field_n, dj.field_d);
+          MoveEventAnimation.field_y = new cw(0L, LinkTextWidget.field_F, lla.field_l, ClampOperator.field_n, dj.field_d);
           ob.field_g = new ok(0L, (UiComponent) null, vg.field_k, MoveEventAnimation.field_y, ria.field_k, (String) null, (String) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1055,7 +1055,7 @@ final class GasCloudAnimation extends EventAnimation {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(')').toString());
         }
     }
 

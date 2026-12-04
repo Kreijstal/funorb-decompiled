@@ -108,7 +108,7 @@ final class fw extends IntrusiveNode {
           } else {
             stackIn_45_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param6).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_44_1).append(stackIn_45_2).append(',').append(param6).append(')').toString());
         }
     }
 
@@ -158,7 +158,7 @@ final class fw extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 

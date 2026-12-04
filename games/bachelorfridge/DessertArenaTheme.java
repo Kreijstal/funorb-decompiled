@@ -122,7 +122,7 @@ final class DessertArenaTheme extends ArenaTheme {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -131,7 +131,7 @@ final class DessertArenaTheme extends ArenaTheme {
           this.field_b = RageSpecial.a(29611, "basic", "tiles_dessert", param0);
           this.buildArenaCornerSprites((byte) -117);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pla.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pla.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

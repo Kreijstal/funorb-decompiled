@@ -21,10 +21,10 @@ final class im {
         int var6Lifetime1;
         int var7Lifetime1;
         MusicPatchEnvelope.field_a[ut.field_l] = param0;
-        fn.field_k[ut.field_l] = ut.field_l;
+        EmbossOperator.field_k[ut.field_l] = ut.field_l;
         gk.field_a[ut.field_l] = param1;
         if (param1 >= waa.field_a) {
-          if (wt.field_u < param1) {
+          if (HslAdjustOperator.field_u < param1) {
             AccountRequestState.field_c = param1;
           }
           mba.field_a[ut.field_l] = param5;
@@ -51,7 +51,7 @@ final class im {
           return;
         }
         ScavengerSpecial.field_r = param1;
-        if (wt.field_u < param1) {
+        if (HslAdjustOperator.field_u < param1) {
           AccountRequestState.field_c = param1;
         }
         mba.field_a[ut.field_l] = param5;
@@ -108,7 +108,7 @@ final class im {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 

@@ -93,7 +93,7 @@ final class FridgeScreen {
           }
         }
         this.updateFridgeNavigation(-11);
-        if (null == dc.field_y) {
+        if (null == PerlinNoiseOperator.field_y) {
           return;
         }
         var2Lifetime1 = 0;
@@ -103,7 +103,7 @@ final class FridgeScreen {
         while (var2Lifetime1 < this.field_i.length) {
           for (var3 = 0; var3 < this.field_i.length; var3++) {
             if (null != this.field_i[var2Lifetime1][var3].field_f &&
-              dc.field_y[this.field_i[var2Lifetime1][var3].field_e].isOpaqueAt(this.field_i[var2Lifetime1][var3].field_f.field_p, this.field_i[var2Lifetime1][var3].field_f.field_j, CreatureProfileDialog.field_p, gd.field_m)) {
+              PerlinNoiseOperator.field_y[this.field_i[var2Lifetime1][var3].field_e].isOpaqueAt(this.field_i[var2Lifetime1][var3].field_f.field_p, this.field_i[var2Lifetime1][var3].field_f.field_j, CreatureProfileDialog.field_p, gd.field_m)) {
               Crc32Table.a(7, (byte) 119);
             }
           }
@@ -237,7 +237,7 @@ final class FridgeScreen {
         }
         var4 = (FridgeCreature) (this.field_m.beginForward((byte) 90));
         while (var4 != null) {
-          nk.a(qa.field_k, param1 + (var4.field_n + 22), 9 + var4.field_k, 28, 18);
+          nk.a(WhiteNoiseOperator.field_k, param1 + (var4.field_n + 22), 9 + var4.field_k, 28, 18);
           var4.drawCreature((byte) 83, param1);
           var4 = (FridgeCreature) (this.field_m.nextForward(0));
         }
@@ -326,7 +326,7 @@ final class FridgeScreen {
           if (param0 > -45) {
             field_p = (AccountRequestState) null;
           }
-          var28 = ig.field_m;
+          var28 = BrickPatternOperator.field_m;
           var2 = var28.readUnsignedByte(16711935);
           if (var2 == 0) {
             var3 = var28.readUnsignedShort((byte) 70);
@@ -447,7 +447,7 @@ final class FridgeScreen {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "ola.H(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "ola.H(" + param0 + ')');
         }
     }
 
@@ -562,7 +562,7 @@ final class FridgeScreen {
           boolean decompiledFrameRemainder0 = true;
           if (!this.field_m.isEmpty(12917) && (!AttackUpAllAnimation.e(-29919) ||
             AccountRequestState.field_a)) {
-            qa.d(123);
+            WhiteNoiseOperator.d(123);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -670,7 +670,7 @@ final class FridgeScreen {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -702,7 +702,7 @@ final class FridgeScreen {
           this.field_c = param1;
           this.field_k = new FoodShopPanel(this);
           this.createFridgeNavigationButtons(59);
-          qa.field_k = new Sprite(49, 49);
+          WhiteNoiseOperator.field_k = new Sprite(49, 49);
           var6 = new int[256];
           var3 = var6;
           if (param0) {
@@ -711,11 +711,11 @@ final class FridgeScreen {
           for (var4 = 0; 256 > var4; var4++) {
             var6[var4] = var4 * 65793;
           }
-          qa.field_k.bindAsRenderTarget();
+          WhiteNoiseOperator.field_k.bindAsRenderTarget();
           SoftwareRasterizer.addRadialGlow(400, 400, 384, 77, var3);
           ProgressDialog.field_U.setAsRasterTarget((byte) 122);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ola.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ola.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -765,7 +765,7 @@ final class FridgeScreen {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -811,7 +811,7 @@ final class FridgeScreen {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 

@@ -40,7 +40,7 @@ final class mma {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
-            if (eia.field_a == rga.field_c) {
+            if (ColorRowCache.field_a == rga.field_c) {
               if (!param3) {
                 uaa.field_f = li.a(26130, false, param4, param1);
               } else {
@@ -51,39 +51,39 @@ final class mma {
               StandardContentDialog.field_fb.writeByte(14, 0);
               StandardContentDialog.field_fb.writeByte(uaa.field_f.a((byte) -106).field_b, 0);
               ConfirmedEmailAvailabilityValidator.a(-1, 71);
-              eia.field_a = ArchiveSourceManager.field_e;
+              ColorRowCache.field_a = ArchiveSourceManager.field_e;
             }
-            if (ArchiveSourceManager.field_e == eia.field_a &&
+            if (ArchiveSourceManager.field_e == ColorRowCache.field_a &&
               CreatureEvent.b(1, 0)) {
-              var6_int = ig.field_m.readUnsignedByte(16711935);
+              var6_int = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if (var6_int != 0) {
                 dw.field_f = -1;
                 ri.field_a = var6_int;
-                eia.field_a = lf.field_a;
+                ColorRowCache.field_a = lf.field_a;
               } else {
-                eia.field_a = mn.field_m;
+                ColorRowCache.field_a = mn.field_m;
               }
-              ig.field_m.position = 0;
+              BrickPatternOperator.field_m.position = 0;
             }
-            if (eia.field_a == mn.field_m &&
+            if (ColorRowCache.field_a == mn.field_m &&
               CreatureEvent.b(8, 0)) {
-              IconButtonMenuScreen.field_j = ig.field_m.readLong(-121);
-              ig.field_m.position = 0;
+              IconButtonMenuScreen.field_j = BrickPatternOperator.field_m.readLong(-121);
+              BrickPatternOperator.field_m.position = 0;
               TileEffectAnimation.a(param5, 0, uaa.field_f, param0, param3);
-              eia.field_a = DisplayMode.field_c;
+              ColorRowCache.field_a = DisplayMode.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (eia.field_a == DisplayMode.field_c &&
+            if (ColorRowCache.field_a == DisplayMode.field_c &&
               CreatureEvent.b(1, 0)) {
-              var6_intLifetime1 = ig.field_m.readUnsignedByte(16711935);
+              var6_intLifetime1 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               ij.field_m = null;
-              ig.field_m.position = 0;
+              BrickPatternOperator.field_m.position = 0;
               ri.field_a = var6_intLifetime1;
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
                   dw.field_f = -1;
-                  eia.field_a = lf.field_a;
+                  ColorRowCache.field_a = lf.field_a;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -95,18 +95,18 @@ final class mma {
               }
               if (decompiledFrameRemainder0) {
                 dw.field_f = -1;
-                eia.field_a = gca.field_f;
+                ColorRowCache.field_a = gca.field_f;
               }
             }
-            if (eia.field_a == gca.field_f &&
+            if (ColorRowCache.field_a == gca.field_f &&
               StickyEvent.d((byte) -67)) {
-              DefaultWidgetRenderer.field_a = ig.field_m.readLong(-108);
+              DefaultWidgetRenderer.field_a = BrickPatternOperator.field_m.readLong(-108);
               kda.field_b = param1;
-              BananarangSpecial.field_r = ig.field_m.readUnsignedByte(16711935);
-              AgeValidator.field_i = ig.field_m.readUnsignedByte(16711935);
-              ProxySocketConnector.field_f = ig.field_m.readUnsignedShort((byte) 115);
-              var11 = ig.field_m.readNullableString((byte) 65);
-              var7 = ig.field_m.readUnsignedByte(16711935);
+              BananarangSpecial.field_r = BrickPatternOperator.field_m.readUnsignedByte(16711935);
+              AgeValidator.field_i = BrickPatternOperator.field_m.readUnsignedByte(16711935);
+              ProxySocketConnector.field_f = BrickPatternOperator.field_m.readUnsignedShort((byte) 115);
+              var11 = BrickPatternOperator.field_m.readNullableString((byte) 65);
+              var7 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if ((1 & var7) != 0) {
                 gma.b(99);
               }
@@ -124,20 +124,20 @@ final class mma {
                 }
               }
               if (IntHashTable.field_b) {
-                ig.field_m.readUnsignedByte(16711935);
-                ig.field_m.readUnsignedByte(16711935);
-                ig.field_m.readInt(-64);
-                an.field_t = ig.field_m.readUnsignedShort((byte) 77);
-                AirstrikeSpecial.field_q = new byte[an.field_t];
-                for (var8 = 0; var8 < an.field_t; var8++) {
-                  AirstrikeSpecial.field_q[var8] = ig.field_m.readByte(true);
+                BrickPatternOperator.field_m.readUnsignedByte(16711935);
+                BrickPatternOperator.field_m.readUnsignedByte(16711935);
+                BrickPatternOperator.field_m.readInt(-64);
+                SpriteTileOperator.field_t = BrickPatternOperator.field_m.readUnsignedShort((byte) 77);
+                AirstrikeSpecial.field_q = new byte[SpriteTileOperator.field_t];
+                for (var8 = 0; var8 < SpriteTileOperator.field_t; var8++) {
+                  AirstrikeSpecial.field_q[var8] = BrickPatternOperator.field_m.readByte(true);
                 }
               }
-              cha.field_l = ig.field_m.readString(-107);
+              cha.field_l = BrickPatternOperator.field_m.readString(-107);
               var12 = (CharSequence) ((Object) cha.field_l);
               JaggrabDownloader.field_a = HomingMissileSpecial.a(0, var12);
-              rja.field_o = ig.field_m.readUnsignedByte(16711935);
-              eia.field_a = Crc32Table.field_a;
+              rja.field_o = BrickPatternOperator.field_m.readUnsignedByte(16711935);
+              ColorRowCache.field_a = Crc32Table.field_a;
               if (uaa.field_f.a((byte) -106) == bs.field_g) {
                 DiskCacheRequest.field_u.rememberLoginMethod(94, nia.d(-31768));
               } else {
@@ -172,11 +172,11 @@ final class mma {
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 ImageProducerRasterBuffer.field_i[var8Lifetime1] = ImageProducerRasterBuffer.field_i[var8Lifetime1] + 50;
               }
-              ig.field_m.seedCipher(ImageProducerRasterBuffer.field_i, 8829);
+              BrickPatternOperator.field_m.seedCipher(ImageProducerRasterBuffer.field_i, 8829);
               stackIn_83_0 = ri.field_a;
               return stackIn_83_0;
             }
-            if (lf.field_a == eia.field_a &&
+            if (lf.field_a == ColorRowCache.field_a &&
               StickyEvent.d((byte) -67)) {
               vc.a((byte) -128);
               if (ri.field_a == 7 &&
@@ -188,7 +188,7 @@ final class mma {
               if (ri.field_a == 7) {
                 ri.field_a = 3;
               }
-              vt.field_m = ig.field_m.readString(81);
+              vt.field_m = BrickPatternOperator.field_m.readString(81);
               DiskCacheRequest.field_x = false;
               stackIn_94_0 = ri.field_a;
               return stackIn_94_0;
@@ -196,7 +196,7 @@ final class mma {
             var6_intLifetime2 = 52 / ((-58 - param2) / 58);
             if (null == dma.field_b) {
               if (DiskCacheRequest.field_x) {
-                if (ag.e(-9109) <= 30000L) {
+                if (TileOperator.e(-9109) <= 30000L) {
                   vt.field_m = qd.field_n;
                 } else {
                   vt.field_m = nca.field_b;
@@ -228,7 +228,7 @@ final class mma {
             } else {
               stackIn_112_2 = "{...}";
             }
-            throw pe.wrapException((Throwable) ((Object) stackIn_108_0), ((StringBuilder) (Object) stackIn_111_1).append(stackIn_112_2).append(',').append(param5).append(')').toString());
+            throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_108_0), ((StringBuilder) (Object) stackIn_111_1).append(stackIn_112_2).append(',').append(param5).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

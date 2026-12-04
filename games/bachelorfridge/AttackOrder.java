@@ -163,7 +163,7 @@ final class AttackOrder extends CreatureOrder {
           } else {
             stackIn_53_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_52_0), ((StringBuilder) (Object) stackIn_52_1).append(stackIn_53_2).append(')').toString());
         }
     }
 
@@ -264,7 +264,7 @@ final class AttackOrder extends CreatureOrder {
           } else {
             stackIn_40_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_39_0), ((StringBuilder) (Object) stackIn_39_1).append(stackIn_40_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -524,7 +524,7 @@ final class AttackOrder extends CreatureOrder {
           } else {
             stackIn_138_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_134_0), ((StringBuilder) (Object) stackIn_137_1).append(stackIn_138_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_134_0), ((StringBuilder) (Object) stackIn_137_1).append(stackIn_138_2).append(')').toString());
         }
     }
 
@@ -533,7 +533,7 @@ final class AttackOrder extends CreatureOrder {
           int var3_int = 84 / ((61 - param0) / 53);
           param1.writeByte(this.field_j | this.field_k << 3, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "hia.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hia.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -547,7 +547,7 @@ final class AttackOrder extends CreatureOrder {
               lr.field_k[12] = IterableNodeHashTable.field_g;
             } else {
               if ((1 << dj.field_c.field_h.playerCount) - 1 == (1 << dj.field_c.field_n | dj.field_c.field_V)) {
-                lr.field_k[12] = ama.field_m;
+                lr.field_k[12] = ShapeRasterizerOperator.field_m;
               } else {
                 lr.field_k[12] = IntrusiveDequeCursor.field_b;
               }

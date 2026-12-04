@@ -37,7 +37,7 @@ final class fu extends AnimationNode {
           }
           qs.field_n = 0;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fu.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fu.B(" + param0 + ')');
         }
     }
 
@@ -142,17 +142,17 @@ final class fu extends AnimationNode {
           qs.field_l[12] = dupTemp$12;
           wo.field_k[12] = SocketArchiveNetworkClient.a(SauceOfFlameAnimation.field_w, false);
           dupTemp$13 = fw.a(10, (byte) -74);
-          ama.field_o = dupTemp$13;
+          ShapeRasterizerOperator.field_o = dupTemp$13;
           qs.field_l[13] = dupTemp$13;
-          wo.field_k[13] = SocketArchiveNetworkClient.a(ama.field_o, false);
+          wo.field_k[13] = SocketArchiveNetworkClient.a(ShapeRasterizerOperator.field_o, false);
           ClamsAnimation.field_y = BagpipeSpecial.a(param0, -1, "basic", "uparrow");
           DefaultWidgetRenderer.field_b = ClamsAnimation.field_y.copy();
           DefaultWidgetRenderer.field_b.flipVertically();
-          ada.field_l = BagpipeSpecial.a(param0, -1, "basic", "scrollarrow_hover");
-          oaa.field_a = ada.field_l.copy();
+          ColorGradientOperator.field_l = BagpipeSpecial.a(param0, -1, "basic", "scrollarrow_hover");
+          oaa.field_a = ColorGradientOperator.field_l.copy();
           oaa.field_a.flipVertically();
           RemoveDefeatedCreatureEffect.field_m = FullHealEvent.a("stain", param0, "basic", (byte) -64);
-          pr.field_h = pi.a(param0, -8845, "basic", "stains");
+          MonochromeRowCache.field_h = pi.a(param0, -8845, "basic", "stains");
           TextLayout.field_c = pi.a(param0, -8845, "basic", "cursors");
           var6 = TextLayout.field_c;
           Sprite[] var2 = var6;
@@ -167,22 +167,22 @@ final class fu extends AnimationNode {
           BattleScreen.field_F = FullHealEvent.a("med_button", param0, "basic", (byte) -68);
           EventAnimation.field_r = FullHealEvent.a("small_button", param0, "basic", (byte) -17);
           StripedProgressWidget.field_A = MidiNote.a("frame_tape", param0, "basic", 7);
-          bh.field_r = FullHealEvent.a("mag", param0, "basic", (byte) 62);
+          VoronoiNoiseOperator.field_r = FullHealEvent.a("mag", param0, "basic", (byte) 62);
           cba.field_a = FullHealEvent.a("bag", param0, "basic", (byte) -105);
           gca.field_g = FullHealEvent.a("bag_full", param0, "basic", (byte) 106);
           ls.field_c = hca.a("basic", param0, 94, "sound_bar_empty");
           ni.field_j = hca.a("basic", param0, -42, "sound_bar_full");
           qw.field_c = FullHealEvent.a("sound_button", param0, "basic", (byte) 123);
-          wt.field_q = FullHealEvent.a("options_slime_a", param0, "basic", (byte) 57);
+          HslAdjustOperator.field_q = FullHealEvent.a("options_slime_a", param0, "basic", (byte) 57);
           pi.a(param0, -8845, "basic", "frank");
           sia.field_j = FullHealEvent.a("tutorial_arrow_black", param0, "basic", (byte) -96);
-          et.field_p = FullHealEvent.a("tutorial_arrow_green", param0, "basic", (byte) 59);
+          WaveformOperator.field_p = FullHealEvent.a("tutorial_arrow_green", param0, "basic", (byte) 59);
           qt.field_m = hca.a("basic", param0, -80, "close_cross");
           mr.field_f = hca.a("basic", param0, 109, "instructions_back_tile");
           BasicMoveDefinition.a(0, param0);
           param0 = null;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fu.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fu.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -207,7 +207,7 @@ final class fu extends AnimationNode {
           var10 = new dha((int)((double)var6_int * (0.2 * (double)this.field_q) + (double)this.field_r), (int)(-(0.2 * (double)this.field_n * (double)var6_int) + (double)this.field_j));
           this.field_t = new gw(var7, var9, var10, var8, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fu.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fu.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 

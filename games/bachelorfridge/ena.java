@@ -30,25 +30,25 @@ final class ena extends pu {
         kja.field_e = FullHealEvent.a("ice_cube", param1, "basic", (byte) 113);
         GameMenuScreen.field_d = BagpipeSpecial.a(param1, -1, "basic", "ice_tray_mid");
         vl.field_c = BagpipeSpecial.a(param1, -1, "basic", "ice_tray_top");
-        an.field_r = BagpipeSpecial.a(param1, -1, "basic", "ice_tray_lower");
+        SpriteTileOperator.field_r = BagpipeSpecial.a(param1, -1, "basic", "ice_tray_lower");
         BagpipeSpecial.a(param1, -1, "basic", "freezer_open");
-        dc.field_y = pi.a(param1, param0 ^ 8871, "basic", "food_icons");
+        PerlinNoiseOperator.field_y = pi.a(param1, param0 ^ 8871, "basic", "food_icons");
         ca.field_c = pi.a(param1, -8845, "basic", "food_icons_mouldy");
         a.field_n = pi.a(param1, -8845, "basic", "food_icons_eaten");
-        gr.field_a = new Sprite[dc.field_y.length];
+        gr.field_a = new Sprite[PerlinNoiseOperator.field_y.length];
         for (var2_int = 0; var2_int < gr.field_a.length; var2_int++) {
           gr.field_a[var2_int] = new Sprite(39, 39);
           gr.field_a[var2_int].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 39, 39, 16700762);
-          nk.a((ArgbSprite) (dc.field_y[var2_int])).drawDownscaledAreaAveraged(0, 0, 39, 39);
+          nk.a((ArgbSprite) (PerlinNoiseOperator.field_y[var2_int])).drawDownscaledAreaAveraged(0, 0, 39, 39);
         }
         ProgressDialog.field_U.setAsRasterTarget((byte) -10);
-        kka.field_i = new Sprite[dc.field_y.length];
+        kka.field_i = new Sprite[PerlinNoiseOperator.field_y.length];
         for (var2_intLifetime1 = 0; kka.field_i.length > var2_intLifetime1; var2_intLifetime1++) {
           kka.field_i[var2_intLifetime1] = new Sprite(39, 39);
           kka.field_i[var2_intLifetime1].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 39, 39, 12688481);
-          nk.a((ArgbSprite) (dc.field_y[var2_intLifetime1])).drawDownscaledAreaAveraged(0, 0, 39, 39);
+          nk.a((ArgbSprite) (PerlinNoiseOperator.field_y[var2_intLifetime1])).drawDownscaledAreaAveraged(0, 0, 39, 39);
         }
         ProgressDialog.field_U.setAsRasterTarget((byte) 114);
         hk.a("basic_frame", param1, param0 + 152, "basic");
@@ -57,7 +57,7 @@ final class ena extends pu {
         BattleState.field_I = hk.a("button_frame_pressed", param1, 60, "basic");
         DreamsEvent.field_r = pi.a(param1, -8845, "basic", "stars");
         DiveBomberAnimation.a(DreamsEvent.field_r, 96);
-        wq.field_k = FullHealEvent.a("creatureviewer_bg", param1, "basic", (byte) -127);
+        ColorizeOperator.field_k = FullHealEvent.a("creatureviewer_bg", param1, "basic", (byte) -127);
         a.field_o = FullHealEvent.a("selected_splat", param1, "basic", (byte) 106);
         SnowAnimation.field_y = FullHealEvent.a("creatureviewer_button", param1, "basic", (byte) -46);
         OneAnimation.field_E = FullHealEvent.a("action_bg", param1, "basic", (byte) -97);
@@ -97,7 +97,7 @@ final class ena extends pu {
         for (var3 = 0; var3 < var7.length; var3++) {
           var5[var3] = 65793 * var3;
         }
-        ska.field_k = FullHealEvent.a("shop_list", param1, "basic", (byte) -22);
+        BlendModeOperator.field_k = FullHealEvent.a("shop_list", param1, "basic", (byte) -22);
         PetAttackEvent.field_s = FullHealEvent.a("shop_list_hover", param1, "basic", (byte) 60);
         rfa.field_a = FullHealEvent.a("mag_hover", param1, "basic", (byte) 122);
         FullHealEvent.a("rag", param1, "basic", (byte) -35);
@@ -122,19 +122,19 @@ final class ena extends pu {
         gba.field_xb = hca.a("basic", param1, 123, "counter_frame");
         TeleportAnimation.field_v = hca.a("basic", param1, 125, "counter_icon");
         ew.field_q = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_arena");
-        lfa.field_s = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_bag");
+        CrossedSineBandsOperator.field_s = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_bag");
         rj.field_l = BagpipeSpecial.a(param1, param0 ^ 43, "basic", "tutorial_highlight_bin");
         if (param0 != -44) {
           return;
         }
         try {
-          ada.field_m = BagpipeSpecial.a(param1, param0 ^ 43, "basic", "tutorial_highlight_freezer");
+          ColorGradientOperator.field_m = BagpipeSpecial.a(param1, param0 ^ 43, "basic", "tutorial_highlight_freezer");
           wa.field_n = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_list");
           bn.field_i = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_mag");
           var2 = null;
           gg.field_a = FullHealEvent.a("padlock_freezer", param1, "basic", (byte) -58);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ena.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ena.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

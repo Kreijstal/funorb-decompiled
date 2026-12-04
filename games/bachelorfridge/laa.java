@@ -50,7 +50,7 @@ final class laa extends pv {
             var9 = param1;
             var10 = param4;
             for (var11 = param6; param2 > var11; var11++) {
-              var12 = fn.field_k[var11];
+              var12 = EmbossOperator.field_k[var11];
               if (!param3) {
                 stackIn_23_0 = uc.field_k[var12];
               } else {
@@ -62,10 +62,10 @@ final class laa extends pv {
                   var10 = var13;
                 }
               } else {
-                fn.field_k[var11] = fn.field_k[var8];
+                EmbossOperator.field_k[var11] = EmbossOperator.field_k[var8];
                 incrementValue$0 = var8;
                 var8++;
-                fn.field_k[incrementValue$0] = var12;
+                EmbossOperator.field_k[incrementValue$0] = var12;
                 if (var13 < var9) {
                   var9 = var13;
                 }
@@ -77,11 +77,11 @@ final class laa extends pv {
           }
           for (var7_intLifetime1 = param2 - 1; param6 < var7_intLifetime1; var7_intLifetime1--) {
             for (var8Lifetime1 = param6; var8Lifetime1 < var7_intLifetime1; var8Lifetime1++) {
-              var9Lifetime1 = fn.field_k[var8Lifetime1];
-              var10Lifetime1 = fn.field_k[1 + var8Lifetime1];
+              var9Lifetime1 = EmbossOperator.field_k[var8Lifetime1];
+              var10Lifetime1 = EmbossOperator.field_k[1 + var8Lifetime1];
               if (MusicPatchEnvelope.a(param3, var10Lifetime1, -17596, var9Lifetime1)) {
-                fn.field_k[var8Lifetime1] = var10Lifetime1;
-                fn.field_k[var8Lifetime1 + 1] = var9Lifetime1;
+                EmbossOperator.field_k[var8Lifetime1] = var10Lifetime1;
+                EmbossOperator.field_k[var8Lifetime1 + 1] = var9Lifetime1;
               }
             }
           }
@@ -89,7 +89,7 @@ final class laa extends pv {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var7 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var7), "laa.K(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var7), "laa.K(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -137,7 +137,7 @@ final class laa extends pv {
           WidgetWrapper.field_z.drawText(param4, param2, param0, param5, -1);
           jha.field_g.drawText(param4, param2, param0, param3, -1);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "laa.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "laa.G(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }
     }
 
@@ -178,7 +178,7 @@ final class laa extends pv {
           this.field_k = this.field_f.field_k;
           this.field_l = (double)this.field_o / (double)this.c((byte) 107);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "laa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "laa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

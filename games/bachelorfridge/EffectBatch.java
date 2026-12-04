@@ -32,7 +32,7 @@ final class EffectBatch extends BattleUpdate {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -40,7 +40,7 @@ final class EffectBatch extends BattleUpdate {
         try {
           this.field_m.addLast(param1, param0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "rv.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rv.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -51,19 +51,19 @@ final class EffectBatch extends BattleUpdate {
           return;
         }
         if (param7 - param4 < DualLinkNode.field_l) {
-          eia.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
+          ColorRowCache.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
           return;
         }
         if (SnowAnimation.field_x < param4 + param7) {
-          eia.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
+          ColorRowCache.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
           return;
         }
-        if (param5 - param2 < an.field_q) {
-          eia.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
+        if (param5 - param2 < SpriteTileOperator.field_q) {
+          ColorRowCache.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
           return;
         }
         if (param2 + param5 > ha.field_n) {
-          eia.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
+          ColorRowCache.a(param0, param1, (byte) -95, param2, param6, param5, param7, param4);
           return;
         }
         SnowAnimation.a(true, param4, param1, param6, param5, param2, param0, param7);
@@ -98,7 +98,7 @@ final class EffectBatch extends BattleUpdate {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -146,7 +146,7 @@ final class EffectBatch extends BattleUpdate {
               continue;
             }
             if (5 == var3) {
-              this.field_m.addLast(k.a(false, param0), true);
+              this.field_m.addLast(TextureOperator.a(false, param0), true);
               continue;
             }
             if (var3 == 6) {
@@ -168,7 +168,7 @@ final class EffectBatch extends BattleUpdate {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
@@ -230,7 +230,7 @@ final class EffectBatch extends BattleUpdate {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_24_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param1).append(')').toString());
         }
     }
 

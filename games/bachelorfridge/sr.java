@@ -184,7 +184,7 @@ final class sr {
               if (var8 != 0) {
                 stackIn_30_0 = wk.field_e;
               } else {
-                stackIn_30_0 = sk.field_p;
+                stackIn_30_0 = WeaveOperator.field_p;
               }
               var16 = stackIn_30_0;
               var9 = var16;
@@ -221,7 +221,7 @@ final class sr {
           BitPacketBuffer.field_n.field_a.f(18632);
           if (null != EffectBatch.field_n) {
             if (jj.field_wb.field_R != 0) {
-              wt.b(-22908, param2);
+              HslAdjustOperator.b(-22908, param2);
             }
             if (PlaceCreatureEffect.field_j.field_R != 0) {
               if (ce.field_y) {
@@ -236,7 +236,7 @@ final class sr {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var4), "sr.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var4), "sr.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -264,13 +264,13 @@ final class sr {
         if (param1 < 5) {
           field_c = (boolean[]) null;
         }
-        dc.field_m = da.field_a[param0];
+        PerlinNoiseOperator.field_m = da.field_a[param0];
         OneAnimation.field_G = sb.field_m[param0];
         rj.field_q = BattleResultsMenu.field_k[param0];
     }
 
     final static void a(int param0) {
-        et.field_m = null;
+        WaveformOperator.field_m = null;
         tb.field_b = null;
         if (param0 != 48) {
           sr.resetStaticState((byte) 41);

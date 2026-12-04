@@ -26,7 +26,7 @@ final class lt {
           if (null == dma.field_b) {
             return false;
           }
-          if (eia.field_a.a(23716)) {
+          if (ColorRowCache.field_a.a(23716)) {
             return true;
           }
           return false;
@@ -34,7 +34,7 @@ final class lt {
         if (null == dma.field_b) {
           return false;
         }
-        if (eia.field_a.a(23716)) {
+        if (ColorRowCache.field_a.a(23716)) {
           return true;
         }
         return false;

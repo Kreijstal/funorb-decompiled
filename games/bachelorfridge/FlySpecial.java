@@ -16,7 +16,7 @@ final class FlySpecial extends SpecialOrder {
           this.field_n = param3;
           this.field_k = param2;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "nw.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nw.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -50,7 +50,7 @@ final class FlySpecial extends SpecialOrder {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -105,7 +105,7 @@ final class FlySpecial extends SpecialOrder {
           vi.b(16);
           TeleportAnimation.f(-93);
           hba.c(7);
-          kma.d(param1 - 109);
+          TextureSampleOperator.d(param1 - 109);
           lg.c(8);
           li.e(-117);
           CreatureProfileDialog.buildAnimationNameLookup((byte) -43);
@@ -134,7 +134,7 @@ final class FlySpecial extends SpecialOrder {
           var2Lifetime3 = var7;
           PacketBuffer var3 = new PacketBuffer(var16);
           qs.b(false);
-          an.a(var16, -49);
+          SpriteTileOperator.a(var16, -49);
           wv.a((byte) -73, var16);
           fi.field_m = null;
           BuffVendorEvent.field_t = null;
@@ -148,7 +148,7 @@ final class FlySpecial extends SpecialOrder {
           DualLinkNode.field_f = null;
           SoundCache.field_h = null;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "nw.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nw.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

@@ -33,7 +33,7 @@ final class nha {
           param1.field_i = var6.readInt(-76);
           var6.writeLengthByte((byte) 117, var6.position - var4);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "nha.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nha.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -63,7 +63,7 @@ final class nha {
         var10 = BachelorFridge.field_y;
         try {
           if (param2 <= ha.field_n &&
-            an.field_q <= param1) {
+            SpriteTileOperator.field_q <= param1) {
             if (param4 < DualLinkNode.field_l) {
               var6_int = 0;
               param4 = DualLinkNode.field_l;
@@ -86,8 +86,8 @@ final class nha {
                 var7 = 1;
               }
             }
-            if (param2 < an.field_q) {
-              param2 = an.field_q;
+            if (param2 < SpriteTileOperator.field_q) {
+              param2 = SpriteTileOperator.field_q;
             } else {
               incrementValue$0 = param2;
               param2++;
@@ -130,7 +130,7 @@ final class nha {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var6), "nha.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var6), "nha.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 

@@ -24,7 +24,7 @@ final class gb extends IntrusiveNode {
         int[] var11 = null;
         int[] var12 = null;
         try {
-          k.c(param3 + 3685);
+          TextureOperator.c(param3 + 3685);
           var12 = SoftwareRasterizer.field_e;
           var11 = var12;
           var10 = var11;
@@ -47,7 +47,7 @@ final class gb extends IntrusiveNode {
             if (param4) {
               fw.a(param0, cea.field_i, var9, param2, true, oa.field_Bb, param1);
             } else {
-              fn.a(param2, (byte) 11, var9, param0, param1, cea.field_i);
+              EmbossOperator.a(param2, (byte) 11, var9, param0, param1, cea.field_i);
             }
             return;
           }
@@ -62,7 +62,7 @@ final class gb extends IntrusiveNode {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -74,7 +74,7 @@ final class gb extends IntrusiveNode {
         int var8 = BachelorFridge.field_y;
         int var2_int = param0 > 0 ? (param0 + 0 << 8) / 255 : 0;
         int var3 = 137 * var2_int >> 8;
-        ada.field_p.drawOpaque(-var3, 0);
+        ColorGradientOperator.field_p.drawOpaque(-var3, 0);
         gs.field_f.drawFridgeInterface(param1 ^ 16777213, -var3 + 137, false);
         if (au.field_b) {
           if (!bf.field_f) {
@@ -104,7 +104,7 @@ final class gb extends IntrusiveNode {
           TextInputWidget.field_G = new int[]{-var4, 90, -42, var6, 0, -var7, 0, 65536, 0, var7, 0, var6};
           ni.field_l.a(mu.field_j, TextInputWidget.field_G);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gb.B(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gb.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -150,7 +150,7 @@ final class gb extends IntrusiveNode {
           if (param1 > SnowAnimation.field_x) {
             qn.a(param4, param1, param3, param2, 69, param5);
           } else {
-            if (param3 < an.field_q) {
+            if (param3 < SpriteTileOperator.field_q) {
               qn.a(param4, param1, param3, param2, 69, param5);
             } else {
               if (param5 > ha.field_n) {

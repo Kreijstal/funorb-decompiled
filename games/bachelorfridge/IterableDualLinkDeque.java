@@ -61,7 +61,7 @@ final class IterableDualLinkDeque implements Iterable {
           }
           param0.secondaryNext.secondaryPrevious = param0;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ou.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ou.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

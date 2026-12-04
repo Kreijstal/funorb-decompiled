@@ -799,7 +799,7 @@ final class fi extends BoardChange {
           } else {
             stackIn_240_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_233_0), ((StringBuilder) (Object) stackIn_239_1).append(stackIn_240_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_233_0), ((StringBuilder) (Object) stackIn_239_1).append(stackIn_240_2).append(')').toString());
         }
     }
 
@@ -858,7 +858,7 @@ final class fi extends BoardChange {
             } else {
               stackIn_20_2 = "{...}";
             }
-            throw pe.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+            throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -876,7 +876,7 @@ final class fi extends BoardChange {
           dupTemp$0 = param1.tiles[this.field_r][this.field_q];
           dupTemp$0.field_j = dupTemp$0.field_j + 1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fi.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fi.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -886,7 +886,7 @@ final class fi extends BoardChange {
           param0.writeByte(this.field_q, 0);
           int var3_int = 20 / ((37 - param1) / 38);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fi.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fi.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -903,7 +903,7 @@ final class fi extends BoardChange {
           ((TileEffect) ((Object) var4)).a(0);
           var3.field_s.field_F = 0;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fi.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fi.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -919,7 +919,7 @@ final class fi extends BoardChange {
           this.field_r = param0.readUnsignedByte(16711935);
           this.field_q = param0.readUnsignedByte(16711935);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fi.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

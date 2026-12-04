@@ -3,14 +3,14 @@
  */
 final class cg extends DualLinkNode {
     private int[] field_n;
-    on field_q;
+    ProceduralTextureGraph field_q;
     private float field_r;
     private boolean field_p;
     private boolean field_s;
     private int field_o;
 
     cg(PacketBuffer param0) {
-        this.field_q = new on(param0);
+        this.field_q = new ProceduralTextureGraph(param0);
         this.field_p = param0.readUnsignedByte(16711935) == 1 ? true : false;
         this.field_s = param0.readUnsignedByte(16711935) == 1 ? true : false;
         param0.readUnsignedByte(16711935);
@@ -105,7 +105,7 @@ final class cg extends DualLinkNode {
         int var9Lifetime3Lifetime1;
         int var9Lifetime3Lifetime2;
         if (this.field_n == null) {
-          if (!this.field_q.a(param0, param1, -90)) {
+          if (!this.field_q.hasTextureDependencies(param0, param1, -90)) {
             return null;
           }
           if (!param3) {
@@ -114,7 +114,7 @@ final class cg extends DualLinkNode {
             stackIn_6_1 = 64;
           }
           this.field_o = stackIn_6_1;
-          this.field_n = this.field_q.a((double)param2, this.field_s, param0, this.field_o, this.field_o, param1, true, -1);
+          this.field_n = this.field_q.renderTexturePixels((double)param2, this.field_s, param0, this.field_o, this.field_o, param1, true, -1);
           this.field_r = param2;
           if (!this.field_p) {
             return this.field_n;
@@ -204,7 +204,7 @@ final class cg extends DualLinkNode {
         if (this.field_r == param2) {
           return this.field_n;
         }
-        if (!this.field_q.a(param0, param1, -90)) {
+        if (!this.field_q.hasTextureDependencies(param0, param1, -90)) {
           return null;
         }
         if (!param3) {
@@ -213,7 +213,7 @@ final class cg extends DualLinkNode {
           stackIn_56_1 = 64;
         }
         this.field_o = stackIn_56_1;
-        this.field_n = this.field_q.a((double)param2, this.field_s, param0, this.field_o, this.field_o, param1, true, -1);
+        this.field_n = this.field_q.renderTexturePixels((double)param2, this.field_s, param0, this.field_o, this.field_o, param1, true, -1);
         this.field_r = param2;
         if (!this.field_p) {
           return this.field_n;

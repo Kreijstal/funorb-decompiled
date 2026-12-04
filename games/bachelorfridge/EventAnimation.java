@@ -22,7 +22,7 @@ abstract class EventAnimation extends AnimationNode {
             EventAnimation.a(75, (String) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ana.O(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ana.O(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -116,7 +116,7 @@ abstract class EventAnimation extends AnimationNode {
           } else {
             stackIn_33_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_32_0), ((StringBuilder) (Object) stackIn_32_1).append(stackIn_33_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -137,7 +137,7 @@ abstract class EventAnimation extends AnimationNode {
           this.field_n.a(16776960, 119, DebouncedFieldValidator.a(param1, true));
           this.field_l = 100;
           if (param1.field_p) {
-            this.field_n.a(16761024, 111, dc.field_o);
+            this.field_n.a(16761024, 111, PerlinNoiseOperator.field_o);
           }
           if (this.field_n.field_s.hasEquippedMove(param1.moveId, 9)) {
             this.field_n.field_s.applyMoveCooldown(param1.moveId, (byte) -118);
@@ -165,7 +165,7 @@ abstract class EventAnimation extends AnimationNode {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -220,7 +220,7 @@ abstract class EventAnimation extends AnimationNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var5), "ana.N(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var5), "ana.N(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 

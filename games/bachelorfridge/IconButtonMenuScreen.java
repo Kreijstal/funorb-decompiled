@@ -134,7 +134,7 @@ abstract class IconButtonMenuScreen extends GameMenuScreen {
           } else {
             stackIn_57_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_56_0), ((StringBuilder) (Object) stackIn_56_1).append(stackIn_57_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_56_0), ((StringBuilder) (Object) stackIn_56_1).append(stackIn_57_2).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 
@@ -162,7 +162,7 @@ abstract class IconButtonMenuScreen extends GameMenuScreen {
         Sprite var11 = this.getButtonIcon(param1, (byte) 74);
         int var5 = this.canUseMenuButton(param1, param2 + 26891) ? 1 : 0;
         String var6 = this.getMenuButtonLabel(false, BufferedSocket.field_b[this.field_b][param1]);
-        PalettedBitmapFont var7 = fn.field_n;
+        PalettedBitmapFont var7 = EmbossOperator.field_n;
         int var8 = var5 != 0 ? !param0 ? 9 : 10 : 8;
         int var9 = this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40) >> 1;
         if (param2 == 0) {

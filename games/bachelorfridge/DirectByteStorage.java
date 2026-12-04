@@ -37,7 +37,7 @@ final class DirectByteStorage extends ByteStorage {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -64,9 +64,9 @@ final class DirectByteStorage extends ByteStorage {
           it.field_s = new lda(param3);
           MidiNote.field_v = param2;
           lda.field_a = param1;
-          oba.d(-1488922239);
+          FlipOperator.d(-1488922239);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gla.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gla.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -83,7 +83,7 @@ final class DirectByteStorage extends ByteStorage {
             DirectByteStorage.a((PacketBuffer) null, (byte) 36);
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gla.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gla.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

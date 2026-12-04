@@ -75,7 +75,7 @@ final class BattleScreen extends dfa {
           }
           this.field_A.setCreature(0, param0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.AA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.AA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -214,7 +214,7 @@ final class BattleScreen extends dfa {
             Crc32Table.a(20, (byte) -63);
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -294,7 +294,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(')').toString());
         }
     }
 
@@ -305,7 +305,7 @@ final class BattleScreen extends dfa {
           }
           this.field_S.addLast(new FloatingNotice(param1, 20, 30, 50), true);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.DB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.DB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -337,7 +337,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -517,7 +517,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -655,9 +655,9 @@ final class BattleScreen extends dfa {
         var7 = BachelorFridge.field_y;
         var2 = 0;
         if (this.field_h.field_J > this.field_h.field_A) {
-          var2Lifetime1 = CreatureActor.field_h.stringWidth(cd.field_o[this.field_h.field_o - 1]);
+          var2Lifetime1 = CreatureActor.field_h.stringWidth(ClampOperator.field_o[this.field_h.field_o - 1]);
         } else {
-          var2Lifetime1 = Math.max(CreatureActor.field_h.stringWidth(cd.field_o[this.field_h.field_o - 1]), CreatureActor.field_h.stringWidth(tw.field_b));
+          var2Lifetime1 = Math.max(CreatureActor.field_h.stringWidth(ClampOperator.field_o[this.field_h.field_o - 1]), CreatureActor.field_h.stringWidth(tw.field_b));
         }
         SoftwareRasterizer.fillRoundedRectangleAlpha(635 + (-var2Lifetime1 - 10), -ScavengerAnimation.field_w.field_p + SoundCache.field_a.field_rb - 26, var2Lifetime1 + 20, 32, 7, 65793, 128);
         if (this.field_h.field_J <= this.field_h.field_A) {
@@ -669,7 +669,7 @@ final class BattleScreen extends dfa {
           var8 = (CreatureActor) null;
           this.findQueuedCreatureOrder((CreatureActor) null, true);
         }
-        CreatureActor.field_h.drawRightAligned(cd.field_o[-1 + this.field_h.field_o], 630, -ScavengerAnimation.field_w.field_p + SoundCache.field_a.field_rb, 0, -1);
+        CreatureActor.field_h.drawRightAligned(ClampOperator.field_o[-1 + this.field_h.field_o], 630, -ScavengerAnimation.field_w.field_p + SoundCache.field_a.field_rb, 0, -1);
         var3 = -(this.field_h.playerCount * 132) + 592;
         ScavengerAnimation.field_w.draw(var3, 4 - ScavengerAnimation.field_w.field_p + SoundCache.field_a.field_rb);
         for (var4 = 0; var4 < this.field_h.playerCount; var4++) {
@@ -688,7 +688,7 @@ final class BattleScreen extends dfa {
             }
           } else if (this.field_h.field_o == 2) {
             for (var6 = 0; var6 < this.field_T[var4]; var6++) {
-              sj.field_k[0].draw(10 + var5 + var3 + var6 * 14, -ScavengerAnimation.field_w.field_p + SoundCache.field_a.field_rb + 22);
+              GrayscaleOperator.field_k[0].draw(10 + var5 + var3 + var6 * 14, -ScavengerAnimation.field_w.field_p + SoundCache.field_a.field_rb + 22);
             }
           } else {
             if (3 == this.field_h.field_o) {
@@ -729,7 +729,7 @@ final class BattleScreen extends dfa {
           this.field_bb = new UiComponent("abortorder", (UiComponent) null, 15, 125, 16, 16, "");
           this.field_bb.field_v = fe.field_j;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.JB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.JB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -749,7 +749,7 @@ final class BattleScreen extends dfa {
           this.field_l = false;
           Crc32Table.a(21, (byte) 122);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.TA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.TA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -924,7 +924,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -1207,7 +1207,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -1233,7 +1233,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1273,7 +1273,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1296,7 +1296,7 @@ final class BattleScreen extends dfa {
           this.applyCreatureTileEntry(param0, param1, true);
           this.applyCreatureTileEntry(param1, param0, !param2 ? true : false);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.PA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.PA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -1436,7 +1436,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_61_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_57_0), ((StringBuilder) (Object) stackIn_60_1).append(stackIn_61_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_57_0), ((StringBuilder) (Object) stackIn_60_1).append(stackIn_61_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -1491,7 +1491,7 @@ final class BattleScreen extends dfa {
           param0.field_s.tileX = param3;
           this.applyCreatureTileEntry(param0, param2, true);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.J(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -1510,7 +1510,7 @@ final class BattleScreen extends dfa {
             discarded$0 = this.canReturnCarriedFlag((byte) -101, (CreatureActor) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.LA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.LA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -1576,7 +1576,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -1616,7 +1616,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -1710,7 +1710,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -1721,7 +1721,7 @@ final class BattleScreen extends dfa {
           }
           this.moveCreatureInDirection(132, (CreatureActor) null, param1, param3, param2);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.M(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.M(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -1885,7 +1885,7 @@ final class BattleScreen extends dfa {
           this.relocateCreature(param1, param3, (CreatureActor) null, param0, (byte) -126);
           int var5_int = 108 % ((-45 - param2) / 42);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -1946,7 +1946,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -1973,7 +1973,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -1995,7 +1995,7 @@ final class BattleScreen extends dfa {
           }
           this.field_D = new TileEffect[this.field_h.width][this.field_h.height];
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gj.MA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.MA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -2488,7 +2488,7 @@ final class BattleScreen extends dfa {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(')').toString());
         }
     }
 

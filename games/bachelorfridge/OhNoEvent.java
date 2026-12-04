@@ -25,7 +25,7 @@ final class OhNoEvent extends SpecialEvent {
         SetFriendlyEffect.field_k = null;
         ls.field_a = null;
         du.field_b = null;
-        sj.field_k = null;
+        GrayscaleOperator.field_k = null;
         LabeledWidgetContainer.field_K = null;
         iga.field_a = null;
         SnowAnimation.field_y = null;
@@ -62,7 +62,7 @@ final class OhNoEvent extends SpecialEvent {
         IncomingAnimation.field_v = null;
         MusicPatchEnvelope.field_m = null;
         GasCloudEvent.field_q = null;
-        aea.field_k = null;
+        KaleidoscopeOperator.field_k = null;
         lga.field_k = null;
         hp.field_b = null;
         nha.field_a = null;
@@ -71,7 +71,7 @@ final class OhNoEvent extends SpecialEvent {
         nv.field_wb = null;
         ProxyAuthenticationRequiredException.field_a = null;
         DebouncedFieldValidator.field_b = null;
-        qna.field_l = null;
+        NormalMapOperator.field_l = null;
         CreatureDetailsPanel.field_g = null;
         cba.field_c = null;
         ff.field_u = null;
@@ -136,7 +136,7 @@ final class OhNoEvent extends SpecialEvent {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -167,7 +167,7 @@ final class OhNoEvent extends SpecialEvent {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -188,7 +188,7 @@ final class OhNoEvent extends SpecialEvent {
           this.field_q = param0.readUnsignedByte(16711935);
           this.field_r = param0.readUnsignedByte(16711935);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "iba.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iba.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -198,7 +198,7 @@ final class OhNoEvent extends SpecialEvent {
           param0.setTerrain((byte) -85, 34, this.field_q, this.field_r);
           int var3_int = -88 % ((param1 - 12) / 35);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "iba.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iba.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -211,7 +211,7 @@ final class OhNoEvent extends SpecialEvent {
         try {
           param1.writeByte(this.field_r, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "iba.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iba.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

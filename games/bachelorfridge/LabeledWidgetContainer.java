@@ -78,7 +78,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -103,25 +103,25 @@ final class LabeledWidgetContainer extends WidgetWrapper {
             field_K = (IndexedSprite) null;
           }
           if (SauceOfFlameAnimation.field_x.status != 1) {
-            eia.field_a = CreatureProfileDialog.field_o;
+            ColorRowCache.field_a = CreatureProfileDialog.field_o;
           } else {
             try {
               dma.field_b = new BufferedSocket((java.net.Socket) (SauceOfFlameAnimation.field_x.result), cc.field_e);
-              var4 = ig.field_m;
+              var4 = BrickPatternOperator.field_m;
               var5 = var4;
               StandardContentDialog.field_fb.position = 0;
               stackIn_13_0 = (!param1) ? -1 : -2;
               f.field_b = stackIn_13_0;
-              ef.field_l = stackIn_13_0;
+              RangeOperator.field_l = stackIn_13_0;
               bd.field_j = stackIn_13_0;
-              eia.field_a = rga.field_c;
+              ColorRowCache.field_a = rga.field_c;
               var5.position = 0;
               HazmatAnimation.a(StandardContentDialog.field_fb, fl.field_q, (byte) -106, GameKeyHandler.field_a, kha.field_k);
               ConfirmedEmailAvailabilityValidator.a(-1, 117);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;
-              eia.field_a = CreatureProfileDialog.field_o;
+              ColorRowCache.field_a = CreatureProfileDialog.field_o;
               SauceOfFlameAnimation.field_x = null;
               return true;
             }
@@ -168,7 +168,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
           ResourceArchive.configureClientUi(param8, param3, param6, param6, param10, param7, param0, param3, param4, param5, param2, param11, param1, param8, 480);
           int var12_int = 3 / ((param9 + 6) / 43);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ge.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ',' + param9 + ',' + param10 + ',' + (param11 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ge.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ',' + param9 + ',' + param10 + ',' + (param11 != null ? "{...}" : "null") + ')');
         }
     }
 

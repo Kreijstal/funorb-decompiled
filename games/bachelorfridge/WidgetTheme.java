@@ -117,7 +117,7 @@ final class WidgetTheme {
           var19 = new wd(var4, true);
           var19.a(var13, -79);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "qh.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qh.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -138,7 +138,7 @@ final class WidgetTheme {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "qh.E(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "qh.E(" + param0 + ')');
         }
     }
 
@@ -228,7 +228,7 @@ final class WidgetTheme {
           } else {
             stackIn_29_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_28_1).append(stackIn_29_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -269,7 +269,7 @@ final class WidgetTheme {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -342,7 +342,7 @@ final class WidgetTheme {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1_ref), "qh.J(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1_ref), "qh.J(" + param0 + ')');
         }
     }
 
@@ -379,7 +379,7 @@ final class WidgetTheme {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -394,13 +394,13 @@ final class WidgetTheme {
           gd.field_m = dia.field_A;
           dda.field_f = gja.field_j;
           gja.field_j = false;
-          lf.field_c = jh.field_l;
+          lf.field_c = BevelOperator.field_l;
           if (param0 <= 103) {
             WidgetTheme.a(94, -48, 114, -68, -92, -64, 34, 23);
           }
           nfa.field_a = FishRainEvent.field_u;
           jc.field_r = dma.field_c;
-          jh.field_l = 0;
+          BevelOperator.field_l = 0;
           nd.field_h = BattleUpdate.field_f;
         }
     }

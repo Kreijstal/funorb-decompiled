@@ -21,12 +21,12 @@ final class uc extends pv {
         }
         if (param0 >= 9) {
           var1.a(SoftwareRasterizer.field_f, SoftwareRasterizer.field_c, SoftwareRasterizer.field_k, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h, SoftwareRasterizer.field_e, (byte) -92, SoftwareRasterizer.field_i);
-          kma.field_o.addLast(var1, true);
+          TextureSampleOperator.field_o.addLast(var1, true);
           return;
         }
         uc.releaseStatics((byte) -24);
         var1.a(SoftwareRasterizer.field_f, SoftwareRasterizer.field_c, SoftwareRasterizer.field_k, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h, SoftwareRasterizer.field_e, (byte) -92, SoftwareRasterizer.field_i);
-        kma.field_o.addLast(var1, true);
+        TextureSampleOperator.field_o.addLast(var1, true);
     }
 
     final boolean b(boolean param0) {
@@ -65,7 +65,7 @@ final class uc extends pv {
         try {
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "uc.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uc.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -10,7 +10,7 @@ abstract class CreatureOrder extends IntrusiveNode {
 
     final static void a(int param0, int param1, byte param2, int param3, int param4) {
         int var5 = -51 % ((-79 - param2) / 46);
-        if (param3 < an.field_q) {
+        if (param3 < SpriteTileOperator.field_q) {
           return;
         }
         if (param3 <= ha.field_n) {
@@ -27,7 +27,7 @@ abstract class CreatureOrder extends IntrusiveNode {
           this.field_f = param0;
           this.moveId = param1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "sfa.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sfa.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -55,7 +55,7 @@ abstract class CreatureOrder extends IntrusiveNode {
         try {
           int var3_int = 34 % ((param0 - 61) / 53);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "sfa.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sfa.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

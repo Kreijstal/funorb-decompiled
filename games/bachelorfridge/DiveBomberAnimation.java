@@ -44,7 +44,7 @@ final class DiveBomberAnimation extends EventAnimation {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -95,7 +95,7 @@ final class DiveBomberAnimation extends EventAnimation {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -149,7 +149,7 @@ final class DiveBomberAnimation extends EventAnimation {
 
     final static String f(int param0) {
         if (!(SuperSpeedAllEvent.field_r >= 2)) {
-          return dc.field_m;
+          return PerlinNoiseOperator.field_m;
         }
         if (null != lh.field_s) {
           if (!lh.field_s.ensureIndexLoaded(0)) {
@@ -167,7 +167,7 @@ final class DiveBomberAnimation extends EventAnimation {
           return is.field_d;
         }
         if (!fi.field_n.tryLoadGroupByName("commonui", 20637)) {
-          return jh.field_m + " - " + fi.field_n.getGroupLoadPercentByName(0, "commonui") + "%";
+          return BevelOperator.field_m + " - " + fi.field_n.getGroupLoadPercentByName(0, "commonui") + "%";
         }
         if (!FullscreenStatusDialog.field_T.ensureIndexLoaded(0)) {
           return AirstrikeSpecial.field_p;
@@ -212,7 +212,7 @@ final class DiveBomberAnimation extends EventAnimation {
         try {
           this.field_v = param1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "kla.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "kla.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

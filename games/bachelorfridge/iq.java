@@ -10,7 +10,7 @@ final class iq extends lw {
         try {
           this.field_c = new int[][]{new int[]{160, 390}, new int[]{160, 390}, new int[]{160, 350}, new int[]{160, 390}, new int[]{160, 380}, new int[]{160, 400}};
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "iq.<init>()");
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iq.<init>()");
         }
     }
 
@@ -22,7 +22,7 @@ final class iq extends lw {
         try {
           field_l = null;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "iq.A(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iq.A(" + param0 + ')');
         }
     }
 
@@ -41,7 +41,7 @@ final class iq extends lw {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "iq.D(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "iq.D(" + param0 + ')');
         }
     }
 
@@ -128,7 +128,7 @@ final class iq extends lw {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "iq.E(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "iq.E(" + param0 + ',' + param1 + ')');
         }
     }
 

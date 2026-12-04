@@ -74,27 +74,27 @@ final class kf {
                   return true;
                 }
                 var5 = (String) null;
-                PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, hda.field_l, param2);
+                PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
                 return true;
               }
               if (var3 == 0) {
                 if (IntrusiveDequeCursor.b(7)) {
                   var5 = (String) null;
-                  PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, hda.field_l, param2);
+                  PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
                   return true;
                 }
                 return true;
               }
               return false;
             }
-            if (eea.a(hda.field_l, we.field_b, 83)) {
+            if (eea.a(StripeOperator.field_l, we.field_b, 83)) {
               if (EmailFormatValidator.field_h != 2 &&
                 var3 != 0) {
                 return false;
               }
               if (IntrusiveDequeCursor.b(7)) {
                 var5Lifetime2 = (String) null;
-                PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, hda.field_l, param2);
+                PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
                 return true;
               }
               return true;
@@ -119,7 +119,7 @@ final class kf {
         if (11 == gf.field_k &&
           PasswordValidator.field_g) {
           if (EmailFormatValidator.field_h == 2 &&
-            !eea.a(hda.field_l, we.field_b, 83)) {
+            !eea.a(StripeOperator.field_l, we.field_b, 83)) {
             return false;
           }
           if (EmailFormatValidator.field_h != 2 &&
@@ -128,7 +128,7 @@ final class kf {
           }
           if (IntrusiveDequeCursor.b(7)) {
             var5Lifetime1 = (String) null;
-            PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, hda.field_l, param2);
+            PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
             return true;
           }
           return true;

@@ -807,7 +807,7 @@ final class qg {
           } else {
             stackIn_242_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_235_0), ((StringBuilder) (Object) stackIn_241_1).append(stackIn_242_2).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_235_0), ((StringBuilder) (Object) stackIn_241_1).append(stackIn_242_2).append(',').append(param9).append(',').append(param10).append(',').append(param11).append(',').append(param12).append(',').append(param13).append(',').append(param14).append(',').append(param15).append(',').append(param16).append(')').toString());
         }
     }
 

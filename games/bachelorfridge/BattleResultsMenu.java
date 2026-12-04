@@ -184,7 +184,7 @@ final class BattleResultsMenu extends GameMenuScreen {
         Sprite var11 = this.getResultsButtonIcon(param1, (byte) 96);
         int var5 = this.canUseMenuButton(param1, 26891) ? 1 : 0;
         String var6 = this.getMenuButtonLabel(false, BufferedSocket.field_b[this.field_b][param1]);
-        PalettedBitmapFont var7 = fn.field_n;
+        PalettedBitmapFont var7 = EmbossOperator.field_n;
         int var8 = var5 != 0 ? !param0 ? 9 : 10 : 8;
         if (param2 != 0) {
           field_k = (String[]) null;

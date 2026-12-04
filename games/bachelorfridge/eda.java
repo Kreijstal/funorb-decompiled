@@ -42,7 +42,7 @@ final class eda extends TileEffect {
           this.field_g = param4;
           this.field_h = param3;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "eda.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "eda.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -71,7 +71,7 @@ final class eda extends TileEffect {
           ValidationStatusIcon.a(param4, param0, param2, param1, (byte) -23);
           return;
         }
-        if (an.field_q > -param2 + param0) {
+        if (SpriteTileOperator.field_q > -param2 + param0) {
           ValidationStatusIcon.a(param4, param0, param2, param1, (byte) -23);
           return;
         }

@@ -66,8 +66,8 @@ final class wja extends pu {
           }
           return -1;
         }
-        if (et.field_l <= param0 &&
-          et.field_l + ug.field_o.field_p > param0) {
+        if (WaveformOperator.field_l <= param0 &&
+          WaveformOperator.field_l + ug.field_o.field_p > param0) {
           return 0;
         }
         if (param2) {

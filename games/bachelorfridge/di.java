@@ -80,7 +80,7 @@ final class di extends pu {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -93,7 +93,7 @@ final class di extends pu {
           st.field_c = hca.a("benefits", vb.field_j, 101, "members_benefits_price");
           f.field_c = hca.a("benefits", vb.field_j, param0 - 167, "members_benefits_logo");
           PlayerContextMenu.field_l = gw.a("benefits", "members_benefits_screenshots", vb.field_j, param0 - 143);
-          EventEffect.a(qk.field_k, -84, ChangeCreatureStatOrHealthEffect.field_l);
+          EventEffect.a(EdgeDetectOperator.field_k, -84, ChangeCreatureStatOrHealthEffect.field_l);
           gd.a(param0, -2400, 40, (byte) -85, st.field_c, 16744576, 80, 2, LinkTextWidget.field_D, 80, 15);
           ResetAnimation.a(3, PlayerContextMenu.field_l);
           TBomberSpecial.a((byte) 94, f.field_c);
@@ -141,7 +141,7 @@ final class di extends pu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2_ref), "di.D(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2_ref), "di.D(" + param0 + ',' + param1 + ')');
         }
     }
 

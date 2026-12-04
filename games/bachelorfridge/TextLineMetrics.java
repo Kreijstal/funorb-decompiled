@@ -96,7 +96,7 @@ final class TextLineMetrics {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1_ref2), "mla.D(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1_ref2), "mla.D(" + param0 + ')');
         }
     }
 

@@ -24,7 +24,7 @@ abstract class CreatureEvent extends BattleUpdate {
             CreatureEvent.a((String) null, false, -42, (uha) null);
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ii.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ii.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -37,7 +37,7 @@ abstract class CreatureEvent extends BattleUpdate {
           }
           this.a((byte) -54, param0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ii.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ii.O(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -58,7 +58,7 @@ abstract class CreatureEvent extends BattleUpdate {
           int var2_int = 0;
           IOException var2 = null;
           Throwable decompiledCaughtException = null;
-          if (param0 <= ig.field_m.position) {
+          if (param0 <= BrickPatternOperator.field_m.position) {
             return true;
           }
           if (dma.field_b == null) {
@@ -71,22 +71,22 @@ abstract class CreatureEvent extends BattleUpdate {
                 vc.a((byte) -106);
                 return false;
               }
-              if (30000L >= ag.e(param1 ^ -9109)) {
+              if (30000L >= TileOperator.e(param1 ^ -9109)) {
                 return false;
               }
               vc.a((byte) -106);
               return false;
             }
-            if (-ig.field_m.position + param0 < var2_int) {
-              var2_int = -ig.field_m.position + param0;
+            if (-BrickPatternOperator.field_m.position + param0 < var2_int) {
+              var2_int = -BrickPatternOperator.field_m.position + param0;
             }
-            dma.field_b.readFully(ig.field_m.position, (byte) 75, ig.field_m.payload, var2_int);
+            dma.field_b.readFully(BrickPatternOperator.field_m.position, (byte) 75, BrickPatternOperator.field_m.payload, var2_int);
             DebouncedFieldValidator.field_c = f.correctedCurrentTimeMillis((byte) 73);
-            ig.field_m.position = ig.field_m.position + var2_int;
-            if (param0 > ig.field_m.position) {
+            BrickPatternOperator.field_m.position = BrickPatternOperator.field_m.position + var2_int;
+            if (param0 > BrickPatternOperator.field_m.position) {
               return false;
             }
-            ig.field_m.position = 0;
+            BrickPatternOperator.field_m.position = 0;
             return true;
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -112,7 +112,7 @@ abstract class CreatureEvent extends BattleUpdate {
           param1.addFocusListener(TextLayout.field_e);
           int var2_int = -78 / ((13 - param0) / 48);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ii.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ii.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -149,7 +149,7 @@ abstract class CreatureEvent extends BattleUpdate {
           if (param1) {
             if (hja.field_i != NetworkGameClient.field_u.field_k) {
               var13 = NetworkGameClient.field_u;
-              var14 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, jh.field_k);
+              var14 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, BevelOperator.field_k);
               var13.field_a.a(var14, true, 15);
             } else {
               var11 = NetworkGameClient.field_u;
@@ -181,7 +181,7 @@ abstract class CreatureEvent extends BattleUpdate {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(')').toString());
         }
     }
 
@@ -191,7 +191,7 @@ abstract class CreatureEvent extends BattleUpdate {
           this.moveId = param1;
           this.creature = param2;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ii.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ii.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 

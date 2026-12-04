@@ -43,7 +43,7 @@ final class Bzip2State {
         if (param0 >= -6) {
           return 31;
         }
-        return qk.field_l;
+        return EdgeDetectOperator.field_l;
     }
 
     final static void b(int param0) {
@@ -196,7 +196,7 @@ final class Bzip2State {
           } else {
             stackIn_73_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_72_0), ((StringBuilder) (Object) stackIn_72_1).append(stackIn_73_2).append(')').toString());
         }
     }
 

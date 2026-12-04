@@ -11,7 +11,7 @@ final class pt implements WidgetRenderer {
           field_a = null;
           field_b = null;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pt.C(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pt.C(" + param0 + ')');
         }
     }
 
@@ -37,7 +37,7 @@ final class pt implements WidgetRenderer {
             var8.drawAdditive((param1.width - var8.field_n >> 1) + var6_int + 1, var7 + 1 + (param1.height - var8.field_o >> 1), 256);
           }
           if (param1.isFocused(param2 ^ 31832)) {
-            uv.drawClippedDottedRectangle(-4 + param1.width, var7 + 2, param1.height - 4, 2 + var6_int, false);
+            HorizontalGradientOperator.drawClippedDottedRectangle(-4 + param1.width, var7 + 2, param1.height - 4, 2 + var6_int, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -50,7 +50,7 @@ final class pt implements WidgetRenderer {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -161,7 +161,7 @@ final class pt implements WidgetRenderer {
                   }
                 }
                 if (param5) {
-                  on.field_w[var23Lifetime2] = var27Lifetime1 >> TeleportEvent.field_s;
+                  ProceduralTextureGraph.field_w[var23Lifetime2] = var27Lifetime1 >> TeleportEvent.field_s;
                   ra.field_s[var23Lifetime2] = var28Lifetime1 >> TeleportEvent.field_s;
                   ji.field_i[var23Lifetime2] = var29Lifetime1;
                 }
@@ -262,7 +262,7 @@ final class pt implements WidgetRenderer {
           } else {
             stackIn_82_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_81_1).append(stackIn_82_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_73_0), ((StringBuilder) (Object) stackIn_81_1).append(stackIn_82_2).append(')').toString());
         }
     }
 
@@ -372,7 +372,7 @@ final class pt implements WidgetRenderer {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var9 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var9), "pt.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var9), "pt.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 

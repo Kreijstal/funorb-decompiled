@@ -87,7 +87,7 @@ final class DualLinkDeque {
           int var3_int = -71 / ((param1 - 20) / 55);
           param0.secondaryNext.secondaryPrevious = param0;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "in.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "in.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

@@ -113,7 +113,7 @@ final class ah extends tia {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -175,7 +175,7 @@ final class ah extends tia {
                 param0.field_j == 0) {
                 var4_ref = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, iia.field_q);
               } else {
-                var4_ref = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, wla.field_n);
+                var4_ref = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var2)}, ColorKeyOperator.field_n);
               }
             }
           }
@@ -191,7 +191,7 @@ final class ah extends tia {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) (stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) (stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param1).append(')').toString());
         }
     }
 

@@ -61,134 +61,134 @@ final class ffa extends TileEffect {
           this.field_f = param1;
           this.field_g = 80;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ffa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ffa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
-    final static k a(int param0, int param1) {
+    final static TextureOperator createTextureOperator(int param0, int param1) {
         int var2;
         int var3;
         var3 = BachelorFridge.field_y;
         var2 = param1;
         if (var2 == 0) {
-          return (k) ((Object) new kfa());
+          return (TextureOperator) ((Object) new MonochromeFillOperator());
         }
         if (var2 == 1) {
-          return (k) ((Object) new pma());
+          return (TextureOperator) ((Object) new ColorFillOperator());
         }
         if (var2 == 2) {
-          return (k) ((Object) new uv());
+          return (TextureOperator) ((Object) new HorizontalGradientOperator());
         }
         if (3 == var2) {
-          return (k) ((Object) new pe());
+          return (TextureOperator) ((Object) new VerticalGradientOperator());
         }
         if (var2 == 4) {
-          return (k) ((Object) new ig());
+          return (TextureOperator) ((Object) new BrickPatternOperator());
         }
         if (5 == var2) {
-          return (k) ((Object) new jia());
+          return (TextureOperator) ((Object) new BoxBlurOperator());
         }
         if (var2 == 6) {
-          return (k) ((Object) new cd());
+          return (TextureOperator) ((Object) new ClampOperator());
         }
         if (var2 == 7) {
-          return (k) ((Object) new ska());
+          return (TextureOperator) ((Object) new BlendModeOperator());
         }
         if (var2 == 8) {
-          return (k) ((Object) new afa());
+          return (TextureOperator) ((Object) new CurveOperator());
         }
         if (var2 == 9) {
-          return (k) ((Object) new oba());
+          return (TextureOperator) ((Object) new FlipOperator());
         }
         if (var2 == 10) {
-          return (k) ((Object) new ada());
+          return (TextureOperator) ((Object) new ColorGradientOperator());
         }
         if (11 == var2) {
-          return (k) ((Object) new wq());
+          return (TextureOperator) ((Object) new ColorizeOperator());
         }
         if (var2 == 12) {
-          return (k) ((Object) new et());
+          return (TextureOperator) ((Object) new WaveformOperator());
         }
         if (var2 == 13) {
-          return (k) ((Object) new qa());
+          return (TextureOperator) ((Object) new WhiteNoiseOperator());
         }
         if (var2 == 14) {
-          return (k) ((Object) new jh());
+          return (TextureOperator) ((Object) new BevelOperator());
         }
         if (var2 == 15) {
-          return (k) ((Object) new bh());
+          return (TextureOperator) ((Object) new VoronoiNoiseOperator());
         }
         if (var2 == 16) {
-          return (k) ((Object) new sk());
+          return (TextureOperator) ((Object) new WeaveOperator());
         }
         if (var2 == 17) {
-          return (k) ((Object) new wt());
+          return (TextureOperator) ((Object) new HslAdjustOperator());
         }
         if (18 == var2) {
-          return (k) ((Object) new an());
+          return (TextureOperator) ((Object) new SpriteTileOperator());
         }
         if (var2 == 19) {
-          return (k) ((Object) new kba());
+          return (TextureOperator) ((Object) new DisplacementOperator());
         }
         if (20 == var2) {
-          return (k) ((Object) new ag());
+          return (TextureOperator) ((Object) new TileOperator());
         }
         if (21 == var2) {
-          return (k) ((Object) new jq());
+          return (TextureOperator) ((Object) new MaskBlendOperator());
         }
         if (var2 == 22) {
-          return (k) ((Object) new rc());
+          return (TextureOperator) ((Object) new InvertOperator());
         }
         if (var2 == 23) {
-          return (k) ((Object) new aea());
+          return (TextureOperator) ((Object) new KaleidoscopeOperator());
         }
         if (24 == var2) {
-          return (k) ((Object) new sj());
+          return (TextureOperator) ((Object) new GrayscaleOperator());
         }
         if (var2 == 25) {
-          return (k) ((Object) new wla());
+          return (TextureOperator) ((Object) new ColorKeyOperator());
         }
         if (var2 == 26) {
-          return (k) ((Object) new wr());
+          return (TextureOperator) ((Object) new ThresholdOperator());
         }
         if (var2 == 27) {
-          return (k) ((Object) new hda());
+          return (TextureOperator) ((Object) new StripeOperator());
         }
         if (var2 == 28) {
-          return (k) ((Object) new gt());
+          return (TextureOperator) ((Object) new RandomBrickOperator());
         }
         if (var2 == 29) {
-          return (k) ((Object) new ama());
+          return (TextureOperator) ((Object) new ShapeRasterizerOperator());
         }
         if (30 == var2) {
-          return (k) ((Object) new ef());
+          return (TextureOperator) ((Object) new RangeOperator());
         }
         if (var2 == 31) {
-          return (k) ((Object) new oj());
+          return (TextureOperator) ((Object) new MandelbrotOperator());
         }
         if (32 == var2) {
-          return (k) ((Object) new fn());
+          return (TextureOperator) ((Object) new EmbossOperator());
         }
         if (var2 == 33) {
-          return (k) ((Object) new qna());
+          return (TextureOperator) ((Object) new NormalMapOperator());
         }
         if (var2 == 34) {
-          return (k) ((Object) new dc());
+          return (TextureOperator) ((Object) new PerlinNoiseOperator());
         }
         if (35 == var2) {
-          return (k) ((Object) new qk());
+          return (TextureOperator) ((Object) new EdgeDetectOperator());
         }
         if (var2 == 36) {
-          return (k) ((Object) new kma());
+          return (TextureOperator) ((Object) new TextureSampleOperator());
         }
         if (var2 == 37) {
-          return (k) ((Object) new lfa());
+          return (TextureOperator) ((Object) new CrossedSineBandsOperator());
         }
         if (38 == var2) {
-          return (k) ((Object) new qca());
+          return (TextureOperator) ((Object) new LineNoiseOperator());
         }
         if (var2 == 39) {
-          return (k) ((Object) new qb());
+          return (TextureOperator) ((Object) new SpriteSampleOperator());
         }
         if (param0 == -16) {
           return null;
@@ -202,7 +202,7 @@ final class ffa extends TileEffect {
           DropTargetWidgetContainer.field_D = param0;
           ep.a(param1, 8192);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ffa.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ffa.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

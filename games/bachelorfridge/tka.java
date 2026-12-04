@@ -92,7 +92,7 @@ final class tka extends TileEffect {
           this.field_g = DiveBomberAnimation.a(129, m.field_a, -2147483648) - 64;
           this.field_h = DiveBomberAnimation.a(65, m.field_a, -2147483648) - 32;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "tka.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tka.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

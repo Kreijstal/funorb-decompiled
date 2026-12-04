@@ -27,7 +27,7 @@ abstract class TileEffect {
           }
           return;
         }
-        pma.b(mg.field_m.field_g, 20208);
+        ColorFillOperator.b(mg.field_m.field_g, 20208);
         FlirtAnimation.e((byte) -93);
         if (param0 == -88) {
           Crc32Table.a(0, (byte) 101);
@@ -66,7 +66,7 @@ abstract class TileEffect {
           this.field_d = param1;
           this.field_c = param2;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "kj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "kj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

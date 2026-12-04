@@ -73,7 +73,7 @@ final class gna extends UiComponent {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
@@ -84,7 +84,7 @@ final class gna extends UiComponent {
           }
           PacketBuffer.a(0, param6, 0, (byte) -4, 0, param0, param7, 0, param2, 0, param4, SoftwareRasterizer.field_e, param5, param6.field_v, param3, param8, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gna.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gna.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -183,7 +183,7 @@ final class gna extends UiComponent {
         int[] var11 = null;
         int[] var12 = null;
         try {
-          k.c(3685);
+          TextureOperator.c(3685);
           var12 = SoftwareRasterizer.field_e;
           var11 = var12;
           var10 = var11;
@@ -229,7 +229,7 @@ final class gna extends UiComponent {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -285,7 +285,7 @@ final class gna extends UiComponent {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "gna.EA(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "gna.EA(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 

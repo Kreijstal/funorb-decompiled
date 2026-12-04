@@ -272,9 +272,9 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             if (var5 != null &&
               var19.length > 2) {
-              gt.field_l.reset();
-              gt.field_l.update(var5, 0, -2 + var19.length);
-              var7_int = (int)gt.field_l.getValue();
+              RandomBrickOperator.field_l.reset();
+              RandomBrickOperator.field_l.update(var5, 0, -2 + var19.length);
+              var7_int = (int)RandomBrickOperator.field_l.getValue();
               if (this.field_d.field_p[param2] != var7_int) {
                 throw new RuntimeException();
               }
@@ -323,9 +323,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         try {
           if (var5 != null &&
             var19.length > 2) {
-            gt.field_l.reset();
-            gt.field_l.update(var5, 0, var19.length - 2);
-            var7_int = (int)gt.field_l.getValue();
+            RandomBrickOperator.field_l.reset();
+            RandomBrickOperator.field_l.update(var5, 0, var19.length - 2);
+            var7_int = (int)RandomBrickOperator.field_l.getValue();
             if (this.field_d.field_p[param2] != var7_int) {
               throw new RuntimeException();
             }
@@ -574,7 +574,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           } else {
             stackIn_25_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_24_1).append(stackIn_25_2).append(',').append(param7).append(',').append(param8).append(')').toString());
         }
     }
 

@@ -45,7 +45,7 @@ final class qs extends pu {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -69,7 +69,7 @@ final class qs extends pu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "qs.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "qs.B(" + param0 + ')');
         }
     }
 
@@ -83,8 +83,8 @@ final class qs extends pu {
 
     final static void c(int param0) {
         int var2 = BachelorFridge.field_y;
-        if (lfa.field_q > 0) {
-          lfa.field_q = lfa.field_q - 1;
+        if (CrossedSineBandsOperator.field_q > 0) {
+          CrossedSineBandsOperator.field_q = CrossedSineBandsOperator.field_q - 1;
         } else {
           if (ld.field_p > 0) {
             ld.field_p = ld.field_p - 1;
@@ -94,7 +94,7 @@ final class qs extends pu {
             }
           }
         }
-        if (lfa.field_q > 0) {
+        if (CrossedSineBandsOperator.field_q > 0) {
           IncomingAnimation.f(param0 + 11100);
         }
         if (ld.field_p > 0) {

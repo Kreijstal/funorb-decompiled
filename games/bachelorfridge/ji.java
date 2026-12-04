@@ -22,9 +22,9 @@ final class ji extends IntrusiveNode {
             ji.releaseStatics(-69);
           }
           if (ld.field_n == -1 &&
-            hda.field_o == -1) {
+            StripeOperator.field_o == -1) {
             ld.field_n = CreatureProfileDialog.field_p;
-            hda.field_o = gd.field_m;
+            StripeOperator.field_o = gd.field_m;
           }
           boolean decompiledFrameRemainder0 = true;
           MoveEvent.field_o = MoveEvent.field_o + 1;
@@ -65,7 +65,7 @@ final class ji extends IntrusiveNode {
               }
             }
             SuperSpeedEvent.field_s = ld.field_n;
-            IntrusiveDeque.field_b = hda.field_o;
+            IntrusiveDeque.field_b = StripeOperator.field_o;
           }
           ov.field_g = param1;
           if (!b.field_r &&
@@ -73,12 +73,12 @@ final class ji extends IntrusiveNode {
             dda.field_f) {
             SuperSpeedEvent.field_s = ld.field_n;
             MoveEvent.field_o = 0;
-            IntrusiveDeque.field_b = hda.field_o;
+            IntrusiveDeque.field_b = StripeOperator.field_o;
           }
           ld.field_n = -1;
-          hda.field_o = -1;
+          StripeOperator.field_o = -1;
           if (b.field_r &&
-            MoveEvent.field_o == lfa.field_o) {
+            MoveEvent.field_o == CrossedSineBandsOperator.field_o) {
             MoveEvent.field_o = 0;
             b.field_r = false;
             return;
@@ -94,7 +94,7 @@ final class ji extends IntrusiveNode {
           } else {
             stackIn_44_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(')').toString());
         }
     }
 
@@ -105,12 +105,12 @@ final class ji extends IntrusiveNode {
     final static void a(boolean param0, int param1) {
         if (param1 >= 40) {
           jna.a(true, param0);
-          hda.a((byte) -91, param0);
+          StripeOperator.a((byte) -91, param0);
           return;
         }
         field_f = (jg) null;
         jna.a(true, param0);
-        hda.a((byte) -91, param0);
+        StripeOperator.a((byte) -91, param0);
     }
 
     public static void releaseStatics(int param0) {

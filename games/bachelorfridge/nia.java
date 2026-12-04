@@ -148,7 +148,7 @@ final class nia extends lw {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "nia.H(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "nia.H(" + param0 + ')');
         }
     }
 
@@ -162,13 +162,13 @@ final class nia extends lw {
         if (param0 > -80) {
           return (String) null;
         }
-        String var6 = "(" + f.field_b + " " + ef.field_l + " " + bd.field_j + ") " + ri.field_a;
+        String var6 = "(" + f.field_b + " " + RangeOperator.field_l + " " + bd.field_j + ") " + ri.field_a;
         String var1 = var6;
         if (dw.field_f > 0) {
           var1 = var6 + ":";
           for (var2 = 0; var2 < dw.field_f; var2++) {
             var7 = var1 + ' ';
-            var3 = 255 & ig.field_m.payload[var2];
+            var3 = 255 & BrickPatternOperator.field_m.payload[var2];
             var4 = var3 >> 4;
             if (var4 < 10) {
               var4 += 48;

@@ -18,7 +18,7 @@ final class nja {
           return;
         }
         if (param0) {
-          if (0 >= lfa.field_q) {
+          if (0 >= CrossedSineBandsOperator.field_q) {
             if (ld.field_p <= 0) {
               if (dja.field_m > 0) {
                 dja.field_m = dja.field_m - 1;
@@ -27,12 +27,12 @@ final class nja {
               ld.field_p = ld.field_p - 1;
             }
           } else {
-            lfa.field_q = lfa.field_q - 1;
+            CrossedSineBandsOperator.field_q = CrossedSineBandsOperator.field_q - 1;
           }
         } else {
           if (SnowAnimation.field_w == null) {
             if (EffectBatch.field_n != null) {
-              if (lfa.field_q <= 0) {
+              if (CrossedSineBandsOperator.field_q <= 0) {
                 if (dja.field_m > 0) {
                   dja.field_m = dja.field_m - 1;
                 } else {
@@ -44,7 +44,7 @@ final class nja {
                   }
                 }
               } else {
-                lfa.field_q = lfa.field_q - 1;
+                CrossedSineBandsOperator.field_q = CrossedSineBandsOperator.field_q - 1;
               }
             } else {
               w.field_e = false;
@@ -52,11 +52,11 @@ final class nja {
                 if (0 < dja.field_m) {
                   dja.field_m = dja.field_m - 1;
                 } else {
-                  if (lfa.field_q < FridgeInterface.field_b) {
-                    if (lfa.field_q == 0) {
+                  if (CrossedSineBandsOperator.field_q < FridgeInterface.field_b) {
+                    if (CrossedSineBandsOperator.field_q == 0) {
                       ft.a(2048);
                     }
-                    lfa.field_q = lfa.field_q + 1;
+                    CrossedSineBandsOperator.field_q = CrossedSineBandsOperator.field_q + 1;
                   }
                 }
               } else {
@@ -64,8 +64,8 @@ final class nja {
               }
             }
           } else {
-            if (lfa.field_q > 0) {
-              lfa.field_q = lfa.field_q - 1;
+            if (CrossedSineBandsOperator.field_q > 0) {
+              CrossedSineBandsOperator.field_q = CrossedSineBandsOperator.field_q - 1;
             } else {
               if (ld.field_p <= 0) {
                 if (dja.field_m < FridgeInterface.field_b) {
@@ -125,7 +125,7 @@ final class nja {
           return;
         }
         AlphaWidgetContainer.field_I = false;
-        sea.field_j = ig.field_m.readUnsignedByte(16711935) == 0 ? true : false;
+        sea.field_j = BrickPatternOperator.field_m.readUnsignedByte(16711935) == 0 ? true : false;
     }
 
     static {

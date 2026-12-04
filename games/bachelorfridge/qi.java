@@ -33,7 +33,7 @@ final class qi {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -50,7 +50,7 @@ final class qi {
     final static void a(byte param0) {
         int var2 = BachelorFridge.field_y;
         if ((dj.field_c.field_h.field_h & 1 << dj.field_c.field_n) != 0) {
-          lr.field_k[10] = cd.field_k;
+          lr.field_k[10] = ClampOperator.field_k;
           if (param0 < 27) {
             field_b = (AccountCreationPanel) null;
             return;
@@ -65,7 +65,7 @@ final class qi {
           }
           return;
         }
-        lr.field_k[10] = gt.field_r;
+        lr.field_k[10] = RandomBrickOperator.field_r;
         if (param0 >= 27) {
           return;
         }

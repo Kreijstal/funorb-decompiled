@@ -11,16 +11,16 @@ class w implements q {
     private ResourceArchive field_d;
     private int field_f;
 
-    on d(int param0, int param1) {
+    ProceduralTextureGraph d(int param0, int param1) {
         DualLinkNode var3 = this.field_a.a(param1 ^ -23159, (long)param0);
         if (var3 != null) {
-          return (on) (var3);
+          return (ProceduralTextureGraph) (var3);
         }
         byte[] var4 = this.field_d.getSingleFile(param0, 0);
         if (var4 == null) {
           return null;
         }
-        on var5 = new on(new PacketBuffer(var4));
+        ProceduralTextureGraph var5 = new ProceduralTextureGraph(new PacketBuffer(var4));
         this.field_a.a(var5, (long)param0, 97);
         if (param1 != -23060) {
           field_h = (int[][]) null;
@@ -102,7 +102,7 @@ class w implements q {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "w.F(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "w.F(" + param0 + ')');
         }
     }
 
@@ -286,7 +286,7 @@ class w implements q {
           } else {
             stackIn_120_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_113_0), ((StringBuilder) (Object) stackIn_119_1).append(stackIn_120_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_113_0), ((StringBuilder) (Object) stackIn_119_1).append(stackIn_120_2).append(')').toString());
         }
     }
 
@@ -294,17 +294,17 @@ class w implements q {
         if (param0 != 0) {
           return (int[]) null;
         }
-        return this.d(param4, param0 ^ -23060).a((double)param3, this.field_c[param4].field_a, (q) (this), param5, param2, this.field_b, param1, -1);
+        return this.d(param4, param0 ^ -23060).renderTexturePixels((double)param3, this.field_c[param4].field_a, (q) (this), param5, param2, this.field_b, param1, -1);
     }
 
     public final boolean c(byte param0, int param1) {
-        on var3;
+        ProceduralTextureGraph var3;
         boolean stackIn_6_0 = false;
         var3 = this.d(param1, -23060);
         if (param0 >= -45) {
           this.c(-79, 92);
         }
-        stackIn_6_0 = (var3 != null) && (var3.a((q) (this), this.field_b, -63));
+        stackIn_6_0 = (var3 != null) && (var3.hasTextureDependencies((q) (this), this.field_b, -63));
         return stackIn_6_0;
     }
 

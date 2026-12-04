@@ -82,7 +82,7 @@ final class uaa extends TileEffect {
           } else {
             stackIn_14_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_13_1).append(stackIn_14_2).append(')').toString());
         }
     }
 
@@ -173,7 +173,7 @@ final class uaa extends TileEffect {
         }
         vu.field_p.field_Y = 1;
         IntrusiveNode.field_a = new UiComponent("checkout", vu.field_p, 444, 324, 167, 38, "");
-        lfa.field_l = new UiComponent("back", vu.field_p, 440, 428, 177, 28, "");
+        CrossedSineBandsOperator.field_l = new UiComponent("back", vu.field_p, 440, 428, 177, 28, "");
         EffectBatch.field_l = new UiComponent("up", vu.field_p, 440, 137, 140, 16, "");
         hk.field_c = new UiComponent("down", vu.field_p, 440, 328, 140, 16, "");
         DiskCacheRequest.field_s = new UiComponent[8];

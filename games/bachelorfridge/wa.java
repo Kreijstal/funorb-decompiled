@@ -50,7 +50,7 @@ final class wa extends lw {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -79,7 +79,7 @@ final class wa extends lw {
     }
 
     wa() {
-        super(true, new String[]{qca.field_p}, GameMenuScreen.field_f);
+        super(true, new String[]{LineNoiseOperator.field_p}, GameMenuScreen.field_f);
         this.field_c = new int[][]{new int[]{160, 180}, new int[]{160, 180}};
     }
 
@@ -108,7 +108,7 @@ final class wa extends lw {
           MoveEventAnimation.e(20434);
           MeshObject.a(-119);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "wa.F(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wa.F(" + param0 + ')');
         }
     }
 

@@ -13,7 +13,7 @@ class tga extends BoardChange {
           int var3_int = -77 % ((param1 - 37) / 38);
           param0.writeByte(this.field_o, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "tga.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tga.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -27,7 +27,7 @@ class tga extends BoardChange {
           this.applyToBattle(false, var3.field_h);
           var3.field_s.rebuildTerrainCornerMasks(73);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "tga.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tga.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -44,7 +44,7 @@ class tga extends BoardChange {
           }
           param1.setTerrain((byte) 76, var3_int, this.field_n, this.field_o);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "tga.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tga.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -71,7 +71,7 @@ class tga extends BoardChange {
           this.field_n = param0.readUnsignedByte(16711935);
           this.field_o = param0.readUnsignedByte(16711935);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "tga.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tga.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -24,7 +24,7 @@ final class ProgressDialog extends ResizableModalDialog {
           this.field_W = false;
           this.addChild(this.field_T, 25);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "hga.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hga.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -95,7 +95,7 @@ final class ProgressDialog extends ResizableModalDialog {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -132,7 +132,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           TextInputWidget.field_E = qs.a(false, new PacketBuffer(param1));
           WhirlpoolDigest.field_e = new MoveDefinition[TextInputWidget.field_E.length - 1];
-          pe.field_m = 0;
+          VerticalGradientOperator.field_m = 0;
           var2_int = 1;
           if (!param0) {
             field_U = (RasterBuffer) null;
@@ -181,7 +181,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var19 = mq.a(13, 207, var2_int);
               var20 = oaa.a(-74, var2_int);
               var21 = PasswordValidator.a(var2_int, (byte) 83);
-              ag.a(var7, var4, var16, var15, var5, var19, var10, var13, var20, var21, var14, var12, var6, var8, var11, var9, var17, var3, var18, -4313);
+              TileOperator.a(var7, var4, var16, var15, var5, var19, var10, var13, var20, var21, var14, var12, var6, var8, var11, var9, var17, var3, var18, -4313);
             }
             var2_int++;
           }
@@ -196,7 +196,7 @@ final class ProgressDialog extends ResizableModalDialog {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 

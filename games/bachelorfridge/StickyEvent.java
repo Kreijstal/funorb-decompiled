@@ -47,7 +47,7 @@ final class StickyEvent extends SpecialEvent {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -91,7 +91,7 @@ final class StickyEvent extends SpecialEvent {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2_ref), "u.C(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2_ref), "u.C(" + param0 + ')');
         }
     }
 
@@ -118,7 +118,7 @@ final class StickyEvent extends SpecialEvent {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -171,7 +171,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "error_js5io");
                 if (null != var2) {
-                  dc.field_u = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  PerlinNoiseOperator.field_u = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "error_js5connect_full");
                 if (var2 != null) {
@@ -355,7 +355,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "mu_lobby_friend_rm");
                 if (null != var2) {
-                  cd.field_p = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  ClampOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "mu_lobby_name_add");
                 if (var2 != null) {
@@ -439,7 +439,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "mu_invite_players");
                 if (null != var2) {
-                  pe.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  VerticalGradientOperator.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "close");
                 if (null != var2) {
@@ -459,7 +459,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "rm_x_from_ignore");
                 if (null != var2) {
-                  oj.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MandelbrotOperator.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "send_pm_to_x");
                 if (null != var2) {
@@ -527,7 +527,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "mu_chat_lobby_show_all");
                 if (var2 != null) {
-                  pr.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MonochromeRowCache.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "mu_chat_lobby_friends_only");
                 if (null != var2) {
@@ -599,7 +599,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "searching_for_opponent_singular");
                 if (null != var2) {
-                  sk.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  WeaveOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "searching_for_opponents_plural");
                 if (var2 != null) {
@@ -667,7 +667,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "message_game");
                 if (null != var2) {
-                  ama.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ShapeRasterizerOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "message_team");
                 if (null != var2) {
@@ -719,7 +719,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "status_private");
                 if (null != var2) {
-                  an.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SpriteTileOperator.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "status_full");
                 if (var2 != null) {
@@ -771,7 +771,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "show_players_in_xs_game");
                 if (var2 != null) {
-                  jh.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BevelOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "connecting_to_friend_server_twoline");
                 if (var2 != null) {
@@ -787,7 +787,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "multiconst_invite_only");
                 if (null != var2) {
-                  cd.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ClampOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "multiconst_clan");
                 if (null != var2) {
@@ -843,7 +843,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "privatequickchat_from_x");
                 if (null != var2) {
-                  wla.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ColorKeyOperator.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "privatequickchat_to_x");
                 if (var2 != null) {
@@ -867,7 +867,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "chatviewscrolledup");
                 if (null != var2) {
-                  cd.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  ClampOperator.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "thisisrunescapeclan");
                 if (var2 != null) {
@@ -891,7 +891,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "gameopt_1moreratedgame");
                 if (var2 != null) {
-                  afa.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CurveOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "gameopt_moreratedgames");
                 if (null != var2) {
@@ -951,7 +951,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "gameopt_playerhasntunlocked");
                 if (var2 != null) {
-                  bh.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  VoronoiNoiseOperator.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "gameopt_youhaventunlocked");
                 if (null != var2) {
@@ -975,7 +975,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "gameopt_mightchange");
                 if (var2 != null) {
-                  ef.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  RangeOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "gameopt_playersdontqualify");
                 if (null != var2) {
@@ -991,11 +991,11 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "gameopt_pleaseselectoption1");
                 if (var2 != null) {
-                  qk.field_p = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  EdgeDetectOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "gameopt_pleaseselectoption2");
                 if (null != var2) {
-                  ag.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  TileOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "gameopt_badnumplayers");
                 if (var2 != null) {
@@ -1049,7 +1049,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "rule_0_0");
                 if (var2 != null) {
-                  on.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ProceduralTextureGraph.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "rule_0_1");
                 if (var2 != null) {
@@ -1153,7 +1153,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "toserverlist");
                 if (var2 != null) {
-                  pr.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MonochromeRowCache.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "tocustomersupport");
                 if (null != var2) {
@@ -1657,7 +1657,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "create_age_tooltip");
                 if (null != var2) {
-                  wq.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ColorizeOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "create_optin_news_tooltip");
                 if (null != var2) {
@@ -1717,7 +1717,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "create_alert_passrepeated");
                 if (null != var2) {
-                  uv.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  HorizontalGradientOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "create_alert_passlength");
                 if (var2 != null) {
@@ -1785,7 +1785,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "unable_to_add_friend");
                 if (null != var2) {
-                  ama.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ShapeRasterizerOperator.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "unable_to_add_ignore");
                 if (var2 != null) {
@@ -1845,7 +1845,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "enterignore_del");
                 if (var2 != null) {
-                  kma.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  TextureSampleOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "text_removed_from_game");
                 if (null != var2) {
@@ -1921,7 +1921,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "loading_fonts");
                 if (null != var2) {
-                  jh.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  BevelOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "loading_soundeffects");
                 if (var2 != null) {
@@ -2027,7 +2027,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "achievements");
                 if (var2 != null) {
-                  rc.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  InvertOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "achievementsthisgame");
                 if (null != var2) {
@@ -2187,11 +2187,11 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "canceldraw");
                 if (var2 != null) {
-                  cd.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ClampOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "acceptdraw");
                 if (null != var2) {
-                  gt.field_r = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  RandomBrickOperator.field_r = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "resign");
                 if (null != var2) {
@@ -2471,7 +2471,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "mp_rematchnewgame_unrated");
                 if (null != var2) {
-                  ama.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ShapeRasterizerOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "mp_x_wantstodraw");
                 if (null != var2) {
@@ -2570,11 +2570,11 @@ final class StickyEvent extends SpecialEvent {
                   StickyEvent.loadSharedInterfaceText(true, (ResourceArchive) null);
                 }
                 if (var2 != null) {
-                  qca.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  LineNoiseOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "autorespond");
                 if (null != var2) {
-                  pe.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  VerticalGradientOperator.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "quickchat_help");
                 if (null != var2) {
@@ -2802,7 +2802,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "fs_unavailable_try_signed_applet");
                 if (null != var2) {
-                  qca.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LineNoiseOperator.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "fs_focus");
                 if (var2 != null) {
@@ -2814,7 +2814,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "fs_timeout");
                 if (var2 != null) {
-                  jia.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BoxBlurOperator.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "fs_button_tryagain");
                 if (null != var2) {
@@ -3157,7 +3157,7 @@ final class StickyEvent extends SpecialEvent {
                   } else {
                     stackIn_2619_2 = "{...}";
                   }
-                  throw pe.wrapException((Throwable) ((Object) stackIn_2618_0), ((StringBuilder) (Object) stackIn_2618_1).append(stackIn_2619_2).append(')').toString());
+                  throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_2618_0), ((StringBuilder) (Object) stackIn_2618_1).append(stackIn_2619_2).append(')').toString());
                 }
                 if (var3 != 0) {
                   var4 = GameAppletShell.field_a;
@@ -3182,22 +3182,22 @@ final class StickyEvent extends SpecialEvent {
             if (!CreatureEvent.b(1, 0)) {
               return false;
             }
-            dw.field_f = ig.field_m.readUnsignedByte(16711935);
-            ig.field_m.position = 0;
+            dw.field_f = BrickPatternOperator.field_m.readUnsignedByte(16711935);
+            BrickPatternOperator.field_m.position = 0;
           }
           if (dw.field_f == -2) {
             if (!CreatureEvent.b(2, param0 + 67)) {
               return false;
             }
-            dw.field_f = ig.field_m.readUnsignedShort((byte) 84);
-            ig.field_m.position = 0;
+            dw.field_f = BrickPatternOperator.field_m.readUnsignedShort((byte) 84);
+            BrickPatternOperator.field_m.position = 0;
           }
           stackIn_20_0 = CreatureEvent.b(dw.field_f, 0);
           return stackIn_20_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "u.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "u.B(" + param0 + ')');
         }
     }
 
@@ -3225,7 +3225,7 @@ final class StickyEvent extends SpecialEvent {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -3251,7 +3251,7 @@ final class StickyEvent extends SpecialEvent {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
         }
     }
 

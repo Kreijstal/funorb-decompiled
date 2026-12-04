@@ -49,7 +49,7 @@ final class ok extends UiComponent {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -77,7 +77,7 @@ final class ok extends UiComponent {
           this.a(-1, this.field_Ab);
           this.a(-1, this.field_yb);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ok.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ok.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -159,7 +159,7 @@ final class ok extends UiComponent {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
-        if (an.field_q > param0) {
+        if (SpriteTileOperator.field_q > param0) {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
@@ -167,7 +167,7 @@ final class ok extends UiComponent {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
-        if (an.field_q > param3) {
+        if (SpriteTileOperator.field_q > param3) {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
@@ -175,7 +175,7 @@ final class ok extends UiComponent {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
-        if (param7 < an.field_q) {
+        if (param7 < SpriteTileOperator.field_q) {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
@@ -183,7 +183,7 @@ final class ok extends UiComponent {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }
-        if (an.field_q > param2) {
+        if (SpriteTileOperator.field_q > param2) {
           ResetEvent.a(param4, param5, param6, param0, param9, param7, param8, -128, param2, param3);
           return;
         }

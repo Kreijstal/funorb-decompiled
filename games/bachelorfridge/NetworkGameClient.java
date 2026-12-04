@@ -91,7 +91,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           } else {
             stackIn_26_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_25_0), ((StringBuilder) (Object) stackIn_25_1).append(stackIn_26_2).append(')').toString());
         }
     }
 
@@ -231,7 +231,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               ih.e(10);
               if (3 != AttackUpAllAnimation.field_x) {
                 if (AttackUpAllAnimation.field_x == 4) {
-                  ns.a(dc.field_u, -11, 256);
+                  ns.a(PerlinNoiseOperator.field_u, -11, 256);
                 } else {
                   if (AttackUpAllAnimation.field_x == 2) {
                     ns.a(OneEvent.field_r, -11, 256);
@@ -379,7 +379,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -1) {
           return;
         }
-        jia.writeAppletSessionCookie(var2, param0 - 103, nia.d(param0 - 31767));
+        BoxBlurOperator.writeAppletSessionCookie(var2, param0 - 103, nia.d(param0 - 31767));
     }
 
     final static UiComponent getLobbyGameListContent(int param0) {
@@ -408,7 +408,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 this.readSessionCookieUpdate(-1);
                 break;
               case 8:
-                cda.a(dw.field_f, ig.field_m, DiveBomberEvent.field_r, true);
+                cda.a(dw.field_f, BrickPatternOperator.field_m, DiveBomberEvent.field_r, true);
                 break;
               case 16:
                 MusicPatchPcmStream.b(-1048576);
@@ -612,7 +612,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   var10 = (String) null;
                   EventAnimation.a(-1, (String) null);
                 } else {
-                  var8 = gt.decodeCp1252String(0, var7.payload, (byte) 104, var7.position);
+                  var8 = RandomBrickOperator.decodeCp1252String(0, var7.payload, (byte) 104, var7.position);
                   EventAnimation.a(-1, var8);
                 }
                 lf.field_d = null;
@@ -716,11 +716,11 @@ abstract class NetworkGameClient extends GameAppletShell {
 
     private final void handleOpenUrlPacket(int param0) {
         int discarded$0 = 0;
-        int var2 = ig.field_m.readUnsignedByte(16711935);
+        int var2 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
         int var3 = (1 & var2) != 0 ? 1 : 0;
         int var4 = dw.field_f - 1;
         byte[] var5 = new byte[var4];
-        ig.field_m.readCipheredBytes(var5, var4, 0, param0 - 31918);
+        BrickPatternOperator.field_m.readCipheredBytes(var5, var4, 0, param0 - 31918);
         gja.a(var3 != 0, nia.d(-31768), ChangeCreatureStatOrHealthEffect.a(var5, false), 38);
         if (param0 != 10) {
           discarded$0 = this.processAccountUiActions(false, 81, false);
@@ -768,7 +768,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           this.readAppletParameters(640, param2, 480, param0 + 19898, param1);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ms.NA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ms.NA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

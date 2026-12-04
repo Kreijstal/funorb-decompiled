@@ -32,7 +32,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             return true;
           }
           if (param1 != 0) {
-            var6 = on.field_s;
+            var6 = ProceduralTextureGraph.field_s;
             var2 = var6;
             for (var3 = 0; var6.length > var3; var3++) {
               var4 = var6[var3];
@@ -45,7 +45,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2_ref), "cga.C(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2_ref), "cga.C(" + param0 + ',' + param1 + ')');
         }
     }
 

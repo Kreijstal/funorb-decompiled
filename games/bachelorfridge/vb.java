@@ -62,7 +62,7 @@ final class vb extends vo {
         int var6 = this.field_k * param2 >> 12;
         if (param1 == -25222) {
           var7 = this.field_l * param2 >> 12;
-          wt.a(var5, 1, this.field_e, var6, var7, var4, this.field_f);
+          HslAdjustOperator.a(var5, 1, this.field_e, var6, var7, var4, this.field_f);
           return;
         }
     }

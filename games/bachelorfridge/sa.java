@@ -86,7 +86,7 @@ final class sa extends pu {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
@@ -165,7 +165,7 @@ final class sa extends pu {
         var3_ref = null;
         var11 = BachelorFridge.field_y;
         try {
-          var1 = ig.field_m;
+          var1 = BrickPatternOperator.field_m;
           if (param0 != -7) {
             sa.c(41);
           }
@@ -461,7 +461,7 @@ final class sa extends pu {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1_ref), "sa.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1_ref), "sa.B(" + param0 + ')');
         }
     }
 

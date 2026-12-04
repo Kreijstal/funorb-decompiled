@@ -22,7 +22,7 @@ final class mia extends BattleParticle {
           }
           DiskCacheWorker.field_f = 0;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "mia.I(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mia.I(" + param0 + ')');
         }
     }
 

@@ -101,7 +101,7 @@ final class FoodShopPanel {
         }
         if (!this.field_c.field_s.field_T ||
           this.field_a == 0) {
-          ska.field_k.draw(param0 + 519, 11);
+          BlendModeOperator.field_k.draw(param0 + 519, 11);
           if (var11 != 0) {
             PetAttackEvent.field_s.draw(525 + param0, 11);
           }
@@ -160,7 +160,7 @@ final class FoodShopPanel {
           var3 = 0;
           do {
             if (var3 >= 8) {
-              an.field_r.draw(param0 - this.field_b + 656, 398);
+              SpriteTileOperator.field_r.draw(param0 - this.field_b + 656, 398);
               break;
             }
             GameMenuScreen.field_d.draw(param0 - this.field_b + 656, GameMenuScreen.field_d.field_e * var3 + 118);
@@ -508,7 +508,7 @@ final class FoodShopPanel {
         if (this.field_i >= 256) {
           this.field_q.a(true, 7802);
           if (this.field_q.field_vb.field_T) {
-            ada.field_l.draw(594, 160);
+            ColorGradientOperator.field_l.draw(594, 160);
             if (var3 != 0) {
               ClamsAnimation.field_y.draw(594, 160);
             }
@@ -883,7 +883,7 @@ final class FoodShopPanel {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 
@@ -993,7 +993,7 @@ final class FoodShopPanel {
           this.field_o = new int[50];
           this.createShopControls(12716);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "jt.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "jt.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

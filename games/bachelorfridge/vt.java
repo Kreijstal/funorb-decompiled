@@ -331,7 +331,7 @@ final class vt extends tia {
                     if (var6 <= var12.field_Jb) {
                       if (0 != (var8 & ~var12.field_xb)) {
                         var25_int = ho.a(91, ~var12.field_xb & var8);
-                        var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{var20}, bh.field_s);
+                        var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{var20}, VoronoiNoiseOperator.field_s);
                         if (0 < var25_int &&
                           null != ffa.field_j &&
                           var25_int <= ffa.field_j.length &&
@@ -452,7 +452,7 @@ final class vt extends tia {
                 if (SnowEvent.field_q == param0 &&
                   !ZombiesEvent.d(-121)) {
                   var27 = SnowAnimation.field_w.field_Jb;
-                  var24Lifetime2 = (String) (var24Lifetime2) + "<br>" + lga.substituteIndexedPlaceholders(true, new String[]{var27}, ef.field_m);
+                  var24Lifetime2 = (String) (var24Lifetime2) + "<br>" + lga.substituteIndexedPlaceholders(true, new String[]{var27}, RangeOperator.field_m);
                 }
                 MusicPatchPcmStream.field_m = (String) (var24Lifetime2);
               }
@@ -470,7 +470,7 @@ final class vt extends tia {
           } else {
             stackIn_217_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_216_0), ((StringBuilder) (Object) stackIn_216_1).append(stackIn_217_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_216_0), ((StringBuilder) (Object) stackIn_216_1).append(stackIn_217_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -495,7 +495,7 @@ final class vt extends tia {
           this.field_j = new IntrusiveDeque();
           this.field_g = 192;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "vt.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "vt.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

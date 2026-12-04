@@ -60,7 +60,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           } else {
             stackIn_27_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_26_0), ((StringBuilder) (Object) stackIn_26_1).append(stackIn_27_2).append(')').toString());
         }
     }
 
@@ -106,7 +106,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           var12 = var12 + param8;
           IconButtonMenuScreen.field_h.a(var12, 31407, var9_int, param2 - var9_int / 2, -(var12 / 2) + param6);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "qfa.M(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qfa.M(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -156,7 +156,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             } else {
               stackIn_11_2 = "{...}";
             }
-            throw pe.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+            throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -231,7 +231,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           } else {
             stackIn_35_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_34_0), ((StringBuilder) (Object) stackIn_34_1).append(stackIn_35_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -257,7 +257,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         byte[] var14 = null;
         var6 = BachelorFridge.field_y;
         try {
-          var10 = ig.field_m;
+          var10 = BrickPatternOperator.field_m;
           var2 = var10.readUnsignedByte(16711935);
           if (param0 >= -44) {
             return;
@@ -289,10 +289,10 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           var3 = var10.readInt(-108);
-          var4_ref_bga = (bga) (on.field_r.beginForward((byte) 90));
+          var4_ref_bga = (bga) (ProceduralTextureGraph.field_r.beginForward((byte) 90));
           while (var4_ref_bga != null) {
             if (var4_ref_bga.field_i != var3) {
-              var4_ref_bga = (bga) (on.field_r.nextForward(0));
+              var4_ref_bga = (bga) (ProceduralTextureGraph.field_r.nextForward(0));
               continue;
             }
             break;
@@ -306,7 +306,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "qfa.L(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "qfa.L(" + param0 + ')');
         }
     }
 
@@ -335,7 +335,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1_ref), "qfa.P(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1_ref), "qfa.P(" + param0 + ')');
         }
     }
 

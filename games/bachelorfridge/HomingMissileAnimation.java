@@ -38,10 +38,10 @@ final class HomingMissileAnimation extends EventAnimation {
             this.field_A.a(0);
             return false;
           }
-          this.field_z = fn.field_m;
+          this.field_z = EmbossOperator.field_m;
           MartyrAnimation.a(28, (byte) 3);
         }
-        if (this.field_z == fn.field_m) {
+        if (this.field_z == EmbossOperator.field_m) {
           if (this.field_A.field_h) {
             return false;
           }
@@ -57,7 +57,7 @@ final class HomingMissileAnimation extends EventAnimation {
         if (fieldTemp$0 > 0) {
           return false;
         }
-        if (fn.field_m == this.field_z) {
+        if (EmbossOperator.field_m == this.field_z) {
           this.field_v = new ActorAnimation(this.screen, this.field_C.field_q, this.field_C.field_r);
           this.addChild(27799, this.field_v);
           this.field_z = qn.field_i;
@@ -101,7 +101,7 @@ final class HomingMissileAnimation extends EventAnimation {
         var4 = var16.width;
         var5 = var16.height;
         var6 = this.field_C.creature.resolveCreatureView(-27449, this.screen);
-        var7 = sj.field_l[param1];
+        var7 = GrayscaleOperator.field_l[param1];
         var8 = MassPoisonSpecial.field_q.length + param0;
         for (var9 = -var8; var8 >= var9; var9++) {
           for (var10 = -var8; var10 <= var8; var10++) {
@@ -153,7 +153,7 @@ final class HomingMissileAnimation extends EventAnimation {
         IntPoint var10 = null;
         int var3 = 0;
         int var9 = BachelorFridge.field_y;
-        if (fn.field_m == this.field_z) {
+        if (EmbossOperator.field_m == this.field_z) {
           var2 = this.field_l;
           var3_ref_ad = this.field_C.creature.resolveCreatureView(-27449, this.screen);
           var4 = this.screen.field_s.getTileScreenPosition(var3_ref_ad.field_s.tileY, (byte) 33, var3_ref_ad.field_s.tileX);
@@ -199,7 +199,7 @@ final class HomingMissileAnimation extends EventAnimation {
           var3 = this.field_C.creature.resolveCreature(34, this.screen.field_h);
           this.field_A = new dda(this.screen, var3.tileX, var3.tileY);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "aka.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aka.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

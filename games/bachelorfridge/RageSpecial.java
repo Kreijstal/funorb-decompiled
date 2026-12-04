@@ -50,7 +50,7 @@ final class RageSpecial extends SpecialOrder {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -64,7 +64,7 @@ final class RageSpecial extends SpecialOrder {
           LabeledWidgetContainer.field_I = param3;
           EmailFormatValidator.e((byte) 122);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "bla.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bla.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -106,7 +106,7 @@ final class RageSpecial extends SpecialOrder {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -115,7 +115,7 @@ final class RageSpecial extends SpecialOrder {
         try {
           this.field_j = param2;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "bla.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bla.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -134,7 +134,7 @@ final class RageSpecial extends SpecialOrder {
         lw.field_k = new String[FlyEvent.field_v];
         lw.field_k[7] = BuffVendorEvent.field_q;
         lw.field_k[18] = FridgeInterface.field_r;
-        lw.field_k[6] = on.field_p;
+        lw.field_k[6] = ProceduralTextureGraph.field_p;
         lw.field_k[19] = HailSpecial.field_q;
         lw.field_k[16] = PetAttackEvent.field_q;
         lw.field_k[param0] = FloodAnimation.field_y;

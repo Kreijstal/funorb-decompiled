@@ -288,7 +288,7 @@ final class ba extends mv {
           } else {
             stackIn_183_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_182_0), ((StringBuilder) (Object) stackIn_182_1).append(stackIn_183_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_182_0), ((StringBuilder) (Object) stackIn_182_1).append(stackIn_183_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -350,7 +350,7 @@ final class ba extends mv {
             var5.a(16777152, 54, m.field_c);
           } else {
             if (this.field_o.field_n) {
-              var5.a(16761024, 89, dc.field_o);
+              var5.a(16761024, 89, PerlinNoiseOperator.field_o);
             } else {
               if (!this.field_o.field_t) {
                 al.a(-115, this.field_o.moveId);
@@ -380,7 +380,7 @@ final class ba extends mv {
           } else {
             stackIn_18_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_17_1).append(stackIn_18_2).append(')').toString());
         }
     }
 

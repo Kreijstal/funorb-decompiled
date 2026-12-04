@@ -83,7 +83,7 @@ final class gaa extends lg {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -123,18 +123,18 @@ final class gaa extends lg {
           HailAnimation.field_A.field_ab = ((uc.field_l.field_ab & 16711423) >> 1) - (8355711 & SlowAllAnimation.field_w >> 1) + SlowAllAnimation.field_w;
           HailAnimation.field_A.field_w = ((uc.field_l.field_w & 16711423) >> 1) + (-((SlowAllAnimation.field_w & 16711423) >> 1) + SlowAllAnimation.field_w);
           CreatureSpriteRenderer.field_C = HailAnimation.field_A;
-          qk.field_q = DisableSpecial.field_r;
+          EdgeDetectOperator.field_q = DisableSpecial.field_r;
           IconButtonMenuScreen.field_h = new UiComponent(0L, param4);
           qc.field_b = new UiComponent(0L, param3);
           tga.field_m = new UiComponent(0L, (UiComponent) null);
           aja.field_p = new UiComponent(0L, param1);
           HailAnimation.field_A = new UiComponent(0L, param0);
-          HailAnimation.field_A.field_jb = dc.field_r;
+          HailAnimation.field_A.field_jb = PerlinNoiseOperator.field_r;
           aja.field_p.a(-1, HailAnimation.field_A);
           if (param2 != 55) {
             field_k = -39;
           }
-          DisableSpecial.field_r = new UiComponent(0L, qk.field_q);
+          DisableSpecial.field_r = new UiComponent(0L, EdgeDetectOperator.field_q);
           aja.field_p.a(param2 ^ -56, DisableSpecial.field_r);
           BoardChangeAnimation.field_k = new UiComponent(0L, uc.field_l, FlySpecial.field_s);
           ChangeCreatureStatOrHealthEffect.field_k = new UiComponent(0L, uc.field_l);
@@ -172,20 +172,20 @@ final class gaa extends lg {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(')').toString());
         }
     }
 
     final static void a(String param0, int param1) {
         try {
           gja.a(param0, (byte) 92);
-          uv.a(false, oc.field_m, false);
+          HorizontalGradientOperator.a(false, oc.field_m, false);
           if (param1 > -81) {
             String var3 = (String) null;
             gaa.a((String) null, -56);
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gaa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gaa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -212,7 +212,7 @@ final class gaa extends lg {
           this.field_h = param5;
           this.a((byte) 82);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gaa.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gaa.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -221,7 +221,7 @@ final class gaa extends lg {
         SoftwareRasterizer.fillRoundedRectangleAlpha(this.field_g + 40, this.field_f + 20, this.field_d - 110, this.field_c - 30, 20, 65793, 64);
         this.field_h.field_v.drawCreature(false, false, 2048, 2048, param0, -28, 256, 230, 150);
         if (this.field_j) {
-          wq.a(1, 14, 300, 16777215, this.field_f + 10, 300, 65793, true, qi.field_a, 0, this.field_g + 54);
+          ColorizeOperator.a(1, 14, 300, 16777215, this.field_f + 10, 300, 65793, true, qi.field_a, 0, this.field_g + 54);
           laa.a(284, (byte) -56, 310, 16777215, lga.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_g.field_o.field_h}, he.field_o), 65793);
           EventAnimation.field_r.draw(244, 330);
           laa.a(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);
@@ -229,7 +229,7 @@ final class gaa extends lg {
           laa.a(356, (byte) -65, 402, 16777215, BananarangSpecial.field_s, 65793);
           return;
         }
-        wq.a(1, 14, 300, 16777215, this.field_f + 16, 300, 65793, true, FishRainEvent.field_r, 0, this.field_g + 54);
+        ColorizeOperator.a(1, 14, 300, 16777215, this.field_f + 16, 300, 65793, true, FishRainEvent.field_r, 0, this.field_g + 54);
         laa.a(284, (byte) -95, 310, 16777215, us.field_a, 65793);
         EventAnimation.field_r.draw(244, 330);
         laa.a(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);

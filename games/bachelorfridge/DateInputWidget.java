@@ -20,7 +20,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
           this.field_F = param0;
           this.field_F.field_e = this;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "sh.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sh.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -44,7 +44,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
         var9 = BachelorFridge.field_y;
         try {
           var1_int = -96 / ((19 - param0) / 53);
-          var2 = ig.field_m;
+          var2 = BrickPatternOperator.field_m;
           var3 = var2.readUnsignedByte(16711935);
           if (var3 == 0) {
             var12 = TextLayout.a((byte) 123);
@@ -92,7 +92,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "sh.T(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "sh.T(" + param0 + ')');
         }
     }
 

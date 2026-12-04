@@ -56,7 +56,7 @@ abstract class ArchiveNetworkClient {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -75,7 +75,7 @@ abstract class ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "vm.G(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "vm.G(" + param0 + ')');
         }
     }
 
@@ -114,7 +114,7 @@ abstract class ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var6), "vm.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var6), "vm.E(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -261,7 +261,7 @@ abstract class ArchiveNetworkClient {
           } else {
             stackIn_68_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_67_1).append(stackIn_68_2).append(',').append(param4).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_67_0), ((StringBuilder) (Object) stackIn_67_1).append(stackIn_68_2).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -282,7 +282,7 @@ abstract class ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "vm.K(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "vm.K(" + param0 + ')');
         }
     }
 
@@ -301,7 +301,7 @@ abstract class ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "vm.C(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "vm.C(" + param0 + ')');
         }
     }
 
@@ -313,7 +313,7 @@ abstract class ArchiveNetworkClient {
           int var1_int = -127 % ((param0 - 71) / 46);
           field_g = null;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "vm.H(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "vm.H(" + param0 + ')');
         }
     }
 
@@ -330,7 +330,7 @@ abstract class ArchiveNetworkClient {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "vm.L(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "vm.L(" + param0 + ')');
         }
     }
 

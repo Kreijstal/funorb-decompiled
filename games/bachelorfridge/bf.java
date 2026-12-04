@@ -89,7 +89,7 @@ abstract class bf extends IntrusiveNode {
           } else {
             stackIn_47_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_46_1).append(stackIn_47_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_46_1).append(stackIn_47_2).append(')').toString());
         }
     }
 
@@ -104,7 +104,7 @@ abstract class bf extends IntrusiveNode {
         if (var3 != null) {
           NetworkGameClient.field_u.addCurrentGamePlayerActions(117, false);
           var5 = NetworkGameClient.field_u;
-          var6_ref_String = cd.field_p;
+          var6_ref_String = ClampOperator.field_p;
           var5.field_a.a(var6_ref_String, true, 5);
           var5Lifetime1 = NetworkGameClient.field_u;
           var6 = nfa.field_a;

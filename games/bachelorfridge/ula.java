@@ -81,7 +81,7 @@ final class ula {
           StandardContentDialog.field_fb.writeByte(!param4 ? 0 : 1, param1 - 75);
           StandardContentDialog.field_fb.writeLengthByte((byte) -127, StandardContentDialog.field_fb.position - var7_int);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ula.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ula.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 
@@ -96,7 +96,7 @@ final class ula {
           this.field_c.field_v.setCreatureAnimationState((byte) 46, this.field_c.field_g.field_o.field_b, 3);
           RasterBuffer.a(5, 7758);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ula.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ula.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 

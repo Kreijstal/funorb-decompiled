@@ -91,7 +91,7 @@ final class PlayerContextMenu {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 
@@ -250,7 +250,7 @@ final class PlayerContextMenu {
                 2 != param2 &&
                 !AlphaWidgetContainer.field_I) {
                 this.field_c = param0;
-                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, pe.field_n), true, 19);
+                this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, VerticalGradientOperator.field_n), true, 19);
               }
             }
             if (var5 != null) {
@@ -262,7 +262,7 @@ final class PlayerContextMenu {
                 this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, lga.field_i), true, 18);
                 if (param0 != null) {
                   this.field_c = param0;
-                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, pe.field_n), true, 19);
+                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, VerticalGradientOperator.field_n), true, 19);
                 }
               }
               this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, BirthDateValidator.field_g), true, 5);
@@ -270,7 +270,7 @@ final class PlayerContextMenu {
             if (var6 == 0) {
               return;
             }
-            this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, oj.field_n), true, 7);
+            this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, MandelbrotOperator.field_n), true, 7);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -283,7 +283,7 @@ final class PlayerContextMenu {
           } else {
             stackIn_32_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_31_0), ((StringBuilder) (Object) stackIn_31_1).append(stackIn_32_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -383,13 +383,13 @@ final class PlayerContextMenu {
           var4.writeByte(param3, param2 ^ param2);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var5);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ik.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ik.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
     private final boolean openPlayerReportDialog(int param0, int param1, int param2) {
         if (param0 == 17) {
-          wt.field_n = new uq(this.field_g.field_D, this.field_g.field_M, this.field_g.field_sb, this.field_g.field_p, param1, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, dla.field_k, this.field_j, this.field_e);
+          HslAdjustOperator.field_n = new uq(this.field_g.field_D, this.field_g.field_M, this.field_g.field_sb, this.field_g.field_p, param1, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, dla.field_k, this.field_j, this.field_e);
           return true;
         }
         if (param2 != -12211) {
@@ -443,7 +443,7 @@ final class PlayerContextMenu {
           this.field_c = param6;
           param0.field_t = true;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ik.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ik.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ')');
         }
     }
 

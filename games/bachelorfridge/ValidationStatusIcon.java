@@ -109,7 +109,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         try {
           this.field_A = param0;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "wu.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wu.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -118,7 +118,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           this.field_D = this.field_D + 1;
           super.updateMouseOver(param0, param1, param2, param3);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "wu.O(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wu.O(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
@@ -172,14 +172,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
               var7 = var7 - (var6 << 1);
               var11 = param1 - var6;
               var12 = param1 + var6;
-              if (an.field_q <= var12 &&
+              if (SpriteTileOperator.field_q <= var12 &&
                 var11 <= ha.field_n) {
                 var13 = IntHashTable.a(DualLinkNode.field_l, param3 + var5_int, SnowAnimation.field_x, 0);
                 var14 = IntHashTable.a(DualLinkNode.field_l, -var5_int + param3, SnowAnimation.field_x, 0);
                 if (var12 <= ha.field_n) {
                   hba.a(param0, var14, tj.field_b[var12], 7, var13);
                 }
-                if (var11 >= an.field_q) {
+                if (var11 >= SpriteTileOperator.field_q) {
                   hba.a(param0, var14, tj.field_b[var11], 7, var13);
                 }
               }
@@ -187,7 +187,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var5_int++;
             var11Lifetime1 = param1 - var5_int;
             var12Lifetime1 = param1 + var5_int;
-            if (an.field_q > var12Lifetime1) {
+            if (SpriteTileOperator.field_q > var12Lifetime1) {
               continue;
             }
             if (var11Lifetime1 > ha.field_n) {
@@ -198,7 +198,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (var12Lifetime1 <= ha.field_n) {
               hba.a(param0, var14Lifetime1, tj.field_b[var12Lifetime1], 7, var13Lifetime1);
             }
-            if (an.field_q > var11Lifetime1) {
+            if (SpriteTileOperator.field_q > var11Lifetime1) {
               continue;
             }
             hba.a(param0, var14Lifetime1, tj.field_b[var11Lifetime1], param4 + 30, var13Lifetime1);
@@ -207,7 +207,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var5), "wu.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var5), "wu.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -237,7 +237,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(')').toString());
         }
     }
 
@@ -263,7 +263,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 

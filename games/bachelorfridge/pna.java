@@ -33,7 +33,7 @@ final class pna extends UiComponent {
           this.field_Hb[this.field_yb] = param2;
           this.field_yb = this.field_yb + 1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pna.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pna.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -89,18 +89,18 @@ final class pna extends UiComponent {
           var11 = var13 + (var12 * DualLinkNode.field_l >> 12);
           var9 = DualLinkNode.field_l;
         }
-        if (an.field_q > var10) {
-          var10 = an.field_q;
-          var8 = (an.field_q - var13 << 12) / var12;
+        if (SpriteTileOperator.field_q > var10) {
+          var10 = SpriteTileOperator.field_q;
+          var8 = (SpriteTileOperator.field_q - var13 << 12) / var12;
         } else {
           if (ha.field_n < var10) {
             var8 = (ha.field_n - var13 << 12) / var12;
             var10 = ha.field_n;
           }
         }
-        if (var11 < an.field_q) {
-          var11 = an.field_q;
-          var9 = (an.field_q - var13 << 12) / var12;
+        if (var11 < SpriteTileOperator.field_q) {
+          var11 = SpriteTileOperator.field_q;
+          var9 = (SpriteTileOperator.field_q - var13 << 12) / var12;
         } else {
           if (var11 > ha.field_n) {
             var9 = (ha.field_n - var13 << 12) / var12;
@@ -185,7 +185,7 @@ final class pna extends UiComponent {
           GasCloudAnimation.field_H = gw.a("lobby", "opentome", param2, -78);
           EffectBatch.field_k = gw.a("lobby", "allowspectators", param2, -72);
           cc.field_d = new String[5];
-          cc.field_d[0] = cd.field_m;
+          cc.field_d[0] = ClampOperator.field_m;
           cc.field_d[4] = OneEvent.field_s;
           cc.field_d[2] = FullscreenFocusCanvas.field_c;
           cc.field_d[3] = pv.field_h;
@@ -369,7 +369,7 @@ final class pna extends UiComponent {
           ho.field_g.a(-1, PlayerContextMenu.field_i);
           ho.field_g.a(-1, PlaceCreatureEffect.field_j);
           ho.field_g.a(-1, cw.field_yb);
-          FridgeInterface.field_f = new UiComponent(0L, mda.field_c, pe.field_l.toUpperCase());
+          FridgeInterface.field_f = new UiComponent(0L, mda.field_c, VerticalGradientOperator.field_l.toUpperCase());
           FloatingNotice.field_h = new UiComponent(0L, sn.field_l, HomingMissileEvent.field_t.toUpperCase());
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -442,7 +442,7 @@ final class pna extends UiComponent {
           } else {
             stackIn_110_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_109_1).append(stackIn_110_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_79_0), ((StringBuilder) (Object) stackIn_109_1).append(stackIn_110_2).append(')').toString());
         }
     }
 
@@ -465,7 +465,7 @@ final class pna extends UiComponent {
           this.field_wb = param8;
           this.field_vb = param6;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pna.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pna.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 
@@ -540,7 +540,7 @@ final class pna extends UiComponent {
           this.field_Hb[this.field_yb] = param3;
           this.field_yb = this.field_yb + 1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pna.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pna.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 

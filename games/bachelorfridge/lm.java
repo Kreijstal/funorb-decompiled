@@ -21,7 +21,7 @@ final class lm {
           var4 = new UiComponent[]{param1, ov.field_d, (UiComponent) ((Object) RageAnimation.field_w)};
           this.field_a = new dna(0L, CreatureActor.field_q, var3, FridgeCreature.field_f, var4, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "lm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

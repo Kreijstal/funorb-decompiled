@@ -34,7 +34,7 @@ final class fa extends TileEffect {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -54,7 +54,7 @@ final class fa extends TileEffect {
         BitPacketBuffer var3;
         BitPacketBuffer var3Lifetime1;
         ah.a(640 + SoftwareRasterizer.field_i >> 1, (byte) 106, 0, SoftwareRasterizer.field_i - 640 >> 1, SoftwareRasterizer.field_c);
-        if (0 < lfa.field_q) {
+        if (0 < CrossedSineBandsOperator.field_q) {
           if (nda.field_l != null) {
             nda.field_l.drawOpaque(MoveInfoPanel.field_e.field_kb, 0);
           }
@@ -113,7 +113,7 @@ final class fa extends TileEffect {
           param0.field_s.field_p.drawGrayRampTinted(0, 0, 16711680);
           db.b(107);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 

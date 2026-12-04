@@ -31,7 +31,7 @@ final class OhNoSpecial extends SpecialOrder {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -47,7 +47,7 @@ final class OhNoSpecial extends SpecialOrder {
             if (SnowAnimation.field_x < param1 + param4) {
               vda.a(param0, param5, param3, param1, (byte) -115, param4);
             } else {
-              if (param3 - param0 < an.field_q) {
+              if (param3 - param0 < SpriteTileOperator.field_q) {
                 vda.a(param0, param5, param3, param1, (byte) -115, param4);
               } else {
                 if (param3 + param0 > ha.field_n) {
@@ -89,7 +89,7 @@ final class OhNoSpecial extends SpecialOrder {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -99,7 +99,7 @@ final class OhNoSpecial extends SpecialOrder {
           this.field_k = param2;
           this.field_n = param3;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fc.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fc.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 

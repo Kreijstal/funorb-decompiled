@@ -27,7 +27,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
         int[] var13 = null;
         var9 = BachelorFridge.field_y;
         try {
-          var11 = ig.field_m;
+          var11 = BrickPatternOperator.field_m;
           var2 = var11.readUnsignedByte(16711935);
           var3 = -49 / ((param0 + 10) / 41);
           var4 = var11.readUnsignedByte(16711935);
@@ -74,7 +74,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "eha.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "eha.B(" + param0 + ')');
         }
     }
 
@@ -118,7 +118,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+            throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -133,7 +133,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
           this.field_n = param3;
           this.field_k = param2;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "eha.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "eha.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -165,7 +165,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -253,7 +253,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
           } else {
             stackIn_36_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_35_0), ((StringBuilder) (Object) stackIn_35_1).append(stackIn_36_2).append(',').append(param1).append(')').toString());
         }
     }
 

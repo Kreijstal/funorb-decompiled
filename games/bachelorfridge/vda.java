@@ -17,7 +17,7 @@ final class vda {
           IOException var15 = null;
           RuntimeException var15_ref = null;
           try {
-            ig.field_m = new BitPacketBuffer(param6);
+            BrickPatternOperator.field_m = new BitPacketBuffer(param6);
             StandardContentDialog.field_fb = new BitPacketBuffer(param2);
             vs.field_c = param5;
             oja.field_c = param9;
@@ -60,7 +60,7 @@ final class vda {
             } else {
               stackIn_20_2 = "{...}";
             }
-            throw pe.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param12).append(',').append(param13).append(')').toString());
+            throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(',').append(param12).append(',').append(param13).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -117,7 +117,7 @@ final class vda {
           var18 = var10 * (3 + (var6_int << 1));
           var19 = (-3 + (var7 << 1)) * var11;
           var20 = var17 * (1 + var6_int);
-          if (an.field_q <= param2 &&
+          if (SpriteTileOperator.field_q <= param2 &&
             ha.field_n >= param2) {
             var22 = IntHashTable.a(DualLinkNode.field_l, param3 + param5, SnowAnimation.field_x, 0);
             var23 = IntHashTable.a(DualLinkNode.field_l, param5 - param3, SnowAnimation.field_x, 0);
@@ -151,7 +151,7 @@ final class vda {
             var21 = var21 - var16;
             var22Lifetime1 = param2 - var7;
             var23Lifetime1 = param2 + var7;
-            if (var23Lifetime1 < an.field_q) {
+            if (var23Lifetime1 < SpriteTileOperator.field_q) {
               continue;
             }
             if (ha.field_n < var22Lifetime1) {
@@ -159,7 +159,7 @@ final class vda {
             }
             var24 = IntHashTable.a(DualLinkNode.field_l, var6_int + param5, SnowAnimation.field_x, 0);
             var25 = IntHashTable.a(DualLinkNode.field_l, -var6_int + param5, SnowAnimation.field_x, 0);
-            if (var22Lifetime1 >= an.field_q) {
+            if (var22Lifetime1 >= SpriteTileOperator.field_q) {
               hba.a(param1, var25, tj.field_b[var22Lifetime1], 7, var24);
             }
             if (var23Lifetime1 > ha.field_n) {
@@ -170,7 +170,7 @@ final class vda {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var6), "vda.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var6), "vda.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 

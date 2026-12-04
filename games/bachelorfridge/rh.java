@@ -43,7 +43,7 @@ final class rh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "rh.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "rh.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -77,7 +77,7 @@ final class rh {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 
@@ -127,7 +127,7 @@ final class rh {
             var5 = r.field_l[var4_int];
             if (var5 != null) {
               if (0 != var5.field_R) {
-                qca.a(var4_int, var5, (byte) 124);
+                LineNoiseOperator.a(var4_int, var5, (byte) 124);
               }
               var6 = AccountRequestState.a(var4_int, 26291);
               PasswordValidator.field_i[var4_int].field_v = ClientException.field_b[var6];
@@ -135,7 +135,7 @@ final class rh {
             }
           }
           if (FullscreenFocusCanvas.field_a.field_R != 0) {
-            wt.field_n = new uq(FullscreenFocusCanvas.field_a.field_D, FullscreenFocusCanvas.field_a.field_M, FullscreenFocusCanvas.field_a.field_sb, FullscreenFocusCanvas.field_a.field_p, param3, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, dla.field_k, (String) null, 0L);
+            HslAdjustOperator.field_n = new uq(FullscreenFocusCanvas.field_a.field_D, FullscreenFocusCanvas.field_a.field_M, FullscreenFocusCanvas.field_a.field_sb, FullscreenFocusCanvas.field_a.field_p, param3, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, dla.field_k, (String) null, 0L);
           }
           var10 = iu.a(param0, (byte) 114, gba.field_Bb, rg.field_h);
           if (var10 != null) {
@@ -149,7 +149,7 @@ final class rh {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var4), "rh.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var4), "rh.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -184,7 +184,7 @@ final class rh {
           StandardContentDialog.field_fb.position = var5;
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, -var2_int + StandardContentDialog.field_fb.position);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "rh.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rh.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

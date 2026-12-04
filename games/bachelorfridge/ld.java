@@ -276,7 +276,7 @@ final class ld extends pu {
           } else {
             stackIn_93_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_92_1).append(stackIn_93_2).append(',').append(param6).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_80_0), ((StringBuilder) (Object) stackIn_92_1).append(stackIn_93_2).append(',').append(param6).append(')').toString());
         }
     }
 

@@ -51,7 +51,7 @@ final class qma extends pu {
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var6 = (RuntimeException) (Object) decompiledCaughtException;
-            throw pe.wrapException((Throwable) (var6), field_z + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+            throw VerticalGradientOperator.wrapException((Throwable) (var6), field_z + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

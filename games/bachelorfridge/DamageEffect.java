@@ -14,7 +14,7 @@ final class DamageEffect extends EventEffect {
           }
           this.a((byte) -27, param0, param1, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "iv.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iv.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -33,7 +33,7 @@ final class DamageEffect extends EventEffect {
           param0.writeByte(this.field_k, 0);
           int var4 = -49 / ((param1 - 34) / 58);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "iv.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iv.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -133,7 +133,7 @@ final class DamageEffect extends EventEffect {
           } else {
             stackIn_55_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_51_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_51_0), ((StringBuilder) (Object) stackIn_54_1).append(stackIn_55_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -185,7 +185,7 @@ final class DamageEffect extends EventEffect {
             stackIn_8_0 = -1;
             return stackIn_8_0;
           }
-          if (eia.field_a == rga.field_c) {
+          if (ColorRowCache.field_a == rga.field_c) {
             vg.field_l = null;
             StandardContentDialog.field_fb.position = 0;
             if (param4 != null) {
@@ -238,15 +238,15 @@ final class DamageEffect extends EventEffect {
               StandardContentDialog.field_fb.writeLengthByte((byte) -97, StandardContentDialog.field_fb.position - var9);
             }
             ConfirmedEmailAvailabilityValidator.a(-1, 116);
-            eia.field_a = dc.field_k;
+            ColorRowCache.field_a = PerlinNoiseOperator.field_k;
           }
-          if (eia.field_a == dc.field_k &&
+          if (ColorRowCache.field_a == PerlinNoiseOperator.field_k &&
             CreatureEvent.b(1, param0 ^ -15)) {
-            var9Lifetime1 = ig.field_m.readUnsignedByte(16711935);
-            ig.field_m.position = 0;
+            var9Lifetime1 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
+            BrickPatternOperator.field_m.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
-              eia.field_a = RasterBuffer.field_g;
+              ColorRowCache.field_a = RasterBuffer.field_g;
               WidgetContainer.field_B = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
@@ -259,24 +259,24 @@ final class DamageEffect extends EventEffect {
               }
               if (var9Lifetime1 == 99) {
                 CreatureEvent.b(md.d((byte) -125), param0 ^ -15);
-                vg.field_l = new Boolean(qla.a((byte) 112, ig.field_m));
-                ig.field_m.position = 0;
+                vg.field_l = new Boolean(qla.a((byte) 112, BrickPatternOperator.field_m));
+                BrickPatternOperator.field_m.position = 0;
               } else {
-                eia.field_a = mba.field_b;
+                ColorRowCache.field_a = mba.field_b;
                 ri.field_a = var9Lifetime1;
                 dw.field_f = -1;
               }
             }
           }
-          if (eia.field_a == RasterBuffer.field_g) {
+          if (ColorRowCache.field_a == RasterBuffer.field_g) {
             var9Lifetime2 = 2;
             if (CreatureEvent.b(var9Lifetime2, 0)) {
-              var10Lifetime1 = ig.field_m.readUnsignedShort((byte) 118);
-              ig.field_m.position = 0;
+              var10Lifetime1 = BrickPatternOperator.field_m.readUnsignedShort((byte) 118);
+              BrickPatternOperator.field_m.position = 0;
               if (CreatureEvent.b(var10Lifetime1, 0)) {
                 var11 = WidgetContainer.field_B.length;
                 for (var12 = 0; var12 < var11; var12++) {
-                  WidgetContainer.field_B[var12] = ig.field_m.readPrefixedString(0);
+                  WidgetContainer.field_B[var12] = BrickPatternOperator.field_m.readPrefixedString(0);
                 }
                 vc.a((byte) -91);
                 DiskCacheRequest.field_x = false;
@@ -285,12 +285,12 @@ final class DamageEffect extends EventEffect {
               }
             }
           }
-          if (mba.field_b == eia.field_a &&
+          if (mba.field_b == ColorRowCache.field_a &&
             StickyEvent.d((byte) -67)) {
             if (ri.field_a != 255) {
-              vt.field_m = ig.field_m.readString(125);
+              vt.field_m = BrickPatternOperator.field_m.readString(125);
             } else {
-              var9_ref_String = ig.field_m.readNullableString((byte) 56);
+              var9_ref_String = BrickPatternOperator.field_m.readNullableString((byte) 56);
               if (var9_ref_String != null) {
                 hp.writeAppletSettingsCookie(nia.d(param0 - 31753), var9_ref_String, 3);
               }
@@ -302,7 +302,7 @@ final class DamageEffect extends EventEffect {
           }
           if (dma.field_b == null) {
             if (DiskCacheRequest.field_x) {
-              if (ag.e(-9109) <= 30000L) {
+              if (TileOperator.e(-9109) <= 30000L) {
                 vt.field_m = qd.field_n;
               } else {
                 vt.field_m = nca.field_b;
@@ -340,7 +340,7 @@ final class DamageEffect extends EventEffect {
           } else {
             stackIn_75_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_68_0), ((StringBuilder) (Object) stackIn_74_1).append(stackIn_75_2).append(')').toString());
         }
     }
 
@@ -486,7 +486,7 @@ final class DamageEffect extends EventEffect {
           } else {
             stackIn_97_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_93_0), ((StringBuilder) (Object) stackIn_96_1).append(stackIn_97_2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_93_0), ((StringBuilder) (Object) stackIn_96_1).append(stackIn_97_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -498,7 +498,7 @@ final class DamageEffect extends EventEffect {
           this.field_k = param4;
           this.field_f = param3;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "iv.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iv.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -558,7 +558,7 @@ final class DamageEffect extends EventEffect {
           } else {
             stackIn_15_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_14_1).append(stackIn_15_2).append(')').toString());
         }
     }
 

@@ -238,17 +238,17 @@ final class ke extends pu {
           MoveEventAnimation.field_x[7] = ai.field_d.getSoundEffectByName("", "bf_small_food_step_8", -28494);
           MoveEventAnimation.field_x[8] = ai.field_d.getSoundEffectByName("", "bf_small_food_step_9", -28494);
           MoveEventAnimation.field_x[9] = ai.field_d.getSoundEffectByName("", "bf_small_food_step_10", -28494);
-          wt.field_m[0] = ai.field_d.getSoundEffectByName("", "bf_fridge_bghum_loop", -28494);
-          wt.field_m[1] = ai.field_d.getSoundEffectByName("", "bf_under_fridge_motor_hum", -28494);
-          wt.field_m[2] = ai.field_d.getSoundEffectByName("", "bf_atmospheric_pizza_loop", -28494);
-          wt.field_m[3] = ai.field_d.getSoundEffectByName("", "bf_atmospheric_dessert_icy_wind", -28494);
-          wt.field_m[5] = ai.field_d.getSoundEffectByName("", "bf_atmospheric_curry_haze_loop", -28494);
-          wt.field_m[4] = ai.field_d.getSoundEffectByName("", "bf_atmospheric_curry_bubbles_loop", -28494);
+          HslAdjustOperator.field_m[0] = ai.field_d.getSoundEffectByName("", "bf_fridge_bghum_loop", -28494);
+          HslAdjustOperator.field_m[1] = ai.field_d.getSoundEffectByName("", "bf_under_fridge_motor_hum", -28494);
+          HslAdjustOperator.field_m[2] = ai.field_d.getSoundEffectByName("", "bf_atmospheric_pizza_loop", -28494);
+          HslAdjustOperator.field_m[3] = ai.field_d.getSoundEffectByName("", "bf_atmospheric_dessert_icy_wind", -28494);
+          HslAdjustOperator.field_m[5] = ai.field_d.getSoundEffectByName("", "bf_atmospheric_curry_haze_loop", -28494);
+          HslAdjustOperator.field_m[4] = ai.field_d.getSoundEffectByName("", "bf_atmospheric_curry_bubbles_loop", -28494);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "ke.A(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ke.A(" + param0 + ')');
         }
     }
 

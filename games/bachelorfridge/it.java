@@ -50,17 +50,17 @@ final class it {
         if (this.field_a) {
           RemoveDefeatedCreatureEffect.field_m.drawRotated(0, 20 + this.field_j, 36 + (this.field_p + param1), -1049413117, (-this.field_b + 1024) * 4);
         }
-        nk.a(qa.field_k, param1 + 16 + this.field_p, 4 + this.field_j, 48, 28);
+        nk.a(WhiteNoiseOperator.field_k, param1 + 16 + this.field_p, 4 + this.field_j, 48, 28);
         if (this.field_a) {
           if (this.field_b == 0) {
             ca.field_c[this.field_e].draw(16 + this.field_p + param1, -22 + this.field_j);
           } else {
-            dc.field_y[this.field_e].draw(param1 + (16 + this.field_p), -22 + this.field_j);
+            PerlinNoiseOperator.field_y[this.field_e].draw(param1 + (16 + this.field_p), -22 + this.field_j);
             if (256 - (this.field_b >> 2) > 0) {
-              tr.a(this.field_j - 22, dc.field_y[this.field_e], -(this.field_b >> 2) + 256, this.field_k, ua.field_d, this.field_q, -26512, param1 + this.field_p + 16);
+              tr.a(this.field_j - 22, PerlinNoiseOperator.field_y[this.field_e], -(this.field_b >> 2) + 256, this.field_k, ua.field_d, this.field_q, -26512, param1 + this.field_p + 16);
             }
             if (0 < -(this.field_b >> 1) + 256) {
-              tr.a(-22 + this.field_j, dc.field_y[this.field_e], -(this.field_b >> 1) + 256, this.field_k, SauceOfFlameAnimation.field_y, this.field_q, -26512, param1 + (16 + this.field_p));
+              tr.a(-22 + this.field_j, PerlinNoiseOperator.field_y[this.field_e], -(this.field_b >> 1) + 256, this.field_k, SauceOfFlameAnimation.field_y, this.field_q, -26512, param1 + (16 + this.field_p));
             }
           }
         } else {
@@ -118,12 +118,12 @@ final class it {
         RuntimeException var2 = null;
         var3 = BachelorFridge.field_y;
         try {
-          laa.a(param1, wt.field_u, ut.field_l, true, waa.field_a, param0 - 2392, 0);
+          laa.a(param1, HslAdjustOperator.field_u, ut.field_l, true, waa.field_a, param0 - 2392, 0);
           if (param0 != 8766) {
             it.a(127, 20);
           }
           for (var2_int = 0; var2_int < ut.field_l; var2_int++) {
-            fn.field_k[var2_int + param1] = var2_int;
+            EmbossOperator.field_k[var2_int + param1] = var2_int;
           }
           laa.a(param1 + param1, AccountRequestState.field_c, param1 + ut.field_l, false, ScavengerSpecial.field_r, 6374, param1);
           if (param1 < ut.field_l) {
@@ -133,7 +133,7 @@ final class it {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "it.B(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "it.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -160,7 +160,7 @@ final class it {
           this.field_b = param0.readUnsignedShort((byte) 87);
           this.field_a = param0.readUnsignedByte(16711935) == 1 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "it.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "it.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

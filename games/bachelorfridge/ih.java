@@ -29,7 +29,7 @@ final class ih extends lw {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -93,7 +93,7 @@ final class ih extends lw {
     final static void d(byte param0) {
         di.c(67);
         c.f((byte) 48);
-        wt.field_n = null;
+        HslAdjustOperator.field_n = null;
         int var1 = 62 % ((58 - param0) / 40);
         OhNoAnimation.g(-26);
     }

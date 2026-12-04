@@ -42,7 +42,7 @@ final class SetTileTerrainEffect extends EventEffect {
           param0.writeByte(this.field_k, 0);
           param0.writeByte(this.field_l, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "bm.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bm.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -54,12 +54,12 @@ final class SetTileTerrainEffect extends EventEffect {
           }
           param1.setTerrain((byte) 76, this.field_j, this.field_k, this.field_l);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "bm.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bm.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
-        an.field_q = param1;
+        SpriteTileOperator.field_q = param1;
         ha.field_n = param0;
         DualLinkNode.field_l = param4;
         if (param3 != -14702) {

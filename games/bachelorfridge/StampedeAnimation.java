@@ -51,12 +51,12 @@ final class StampedeAnimation extends EventAnimation {
         try {
           oea.field_s = gw.a("commonui", "frame_top", param1, -107);
           LevitateAnimation.field_v = gw.a("commonui", "frame_bottom", param1, -84);
-          gt.field_s = hca.a("commonui", param1, -59, "jagex_logo_grey");
+          RandomBrickOperator.field_s = hca.a("commonui", param1, -59, "jagex_logo_grey");
           DamageTileEffect.field_k = gw.a("commonui", "button", param1, -61);
           fr.field_q = pi.a(param1, -8845, "commonui", "validation");
-          oc.field_l = (BitmapFont) ((Object) rc.a(param3, (byte) 113, param1, "arezzo12", "commonui"));
-          jca.field_a = (BitmapFont) ((Object) rc.a(param3, (byte) 113, param1, "arezzo14", "commonui"));
-          qia.field_a = (BitmapFont) ((Object) rc.a(param3, (byte) 113, param1, "arezzo14bold", "commonui"));
+          oc.field_l = (BitmapFont) ((Object) InvertOperator.a(param3, (byte) 113, param1, "arezzo12", "commonui"));
+          jca.field_a = (BitmapFont) ((Object) InvertOperator.a(param3, (byte) 113, param1, "arezzo14", "commonui"));
+          qia.field_a = (BitmapFont) ((Object) InvertOperator.a(param3, (byte) 113, param1, "arezzo14bold", "commonui"));
           var17 = new Sprite(param0.getFileByName((byte) 123, "", "button.gif"), (java.awt.Component) ((Object) TBomberAnimation.field_y));
           BagpipeSpecial.a(param1, -1, "commonui", "dropdown");
           var5 = RageSpecial.a(29611, "commonui", "screen_options", param1);
@@ -100,7 +100,7 @@ final class StampedeAnimation extends EventAnimation {
           db.b(103);
           DamageTileEffect.field_k = new Sprite[]{var10, var12, var15};
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "nm.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nm.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -256,7 +256,7 @@ final class StampedeAnimation extends EventAnimation {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_13_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 

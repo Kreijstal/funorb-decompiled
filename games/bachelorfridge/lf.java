@@ -32,11 +32,11 @@ final class lf {
           SnowEvent.field_t = "";
           var1 = BananarangAnimation.field_Q;
           if (var1 == 0) {
-            SnowEvent.field_t = kma.field_m;
+            SnowEvent.field_t = TextureSampleOperator.field_m;
             return;
           }
           if (var1 == 1) {
-            SnowEvent.field_t = oj.field_o;
+            SnowEvent.field_t = MandelbrotOperator.field_o;
             return;
           }
           if (var1 == 2) {
@@ -56,7 +56,7 @@ final class lf {
             return;
           }
           if (var1 == 6) {
-            SnowEvent.field_t = oj.field_m;
+            SnowEvent.field_t = MandelbrotOperator.field_m;
             return;
           }
           if (7 == var1) {
@@ -77,11 +77,11 @@ final class lf {
         SnowEvent.field_t = "";
         var1Lifetime1 = BananarangAnimation.field_Q;
         if (var1Lifetime1 == 0) {
-          SnowEvent.field_t = kma.field_m;
+          SnowEvent.field_t = TextureSampleOperator.field_m;
           return;
         }
         if (var1Lifetime1 == 1) {
-          SnowEvent.field_t = oj.field_o;
+          SnowEvent.field_t = MandelbrotOperator.field_o;
           return;
         }
         if (var1Lifetime1 == 2) {
@@ -101,7 +101,7 @@ final class lf {
           return;
         }
         if (var1Lifetime1 == 6) {
-          SnowEvent.field_t = oj.field_m;
+          SnowEvent.field_t = MandelbrotOperator.field_m;
           return;
         }
         if (7 == var1Lifetime1) {

@@ -170,7 +170,7 @@ final class lha {
         if (!param0) {
           this.field_c = -117;
         }
-        dc.field_y[this.field_g].draw((int)this.field_f - 12, -12 + (int)this.field_d);
+        PerlinNoiseOperator.field_y[this.field_g].draw((int)this.field_f - 12, -12 + (int)this.field_d);
     }
 
     private final boolean a(float param0, float param1, byte param2) {
@@ -259,10 +259,10 @@ final class lha {
               param1 = new java.awt.Color(140, 17, 17);
             }
             try {
-              if (null == et.field_m) {
-                et.field_m = TBomberAnimation.field_y.createImage(304, 34);
+              if (null == WaveformOperator.field_m) {
+                WaveformOperator.field_m = TBomberAnimation.field_y.createImage(304, 34);
               }
-              var10 = et.field_m.getGraphics();
+              var10 = WaveformOperator.field_m.getGraphics();
               var10.setColor(param1);
               var10.drawRect(0, 0, 303, 33);
               var10.fillRect(2, 2, 3 * param2, 30);
@@ -272,7 +272,7 @@ final class lha {
               var10.setFont(tb.field_b);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (304 - 6 * param0.length()) / 2, 22);
-              var9.drawImage(et.field_m, dda.field_j / 2 - 152, -18 + MouseInputHandler.field_b / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(WaveformOperator.field_m, dda.field_j / 2 - 152, -18 + MouseInputHandler.field_b / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
@@ -315,7 +315,7 @@ final class lha {
           } else {
             stackIn_24_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_23_1).append(stackIn_24_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -351,7 +351,7 @@ final class lha {
             } else {
               stackIn_9_2 = "{...}";
             }
-            throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+            throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

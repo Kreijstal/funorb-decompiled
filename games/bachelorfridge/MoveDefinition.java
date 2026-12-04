@@ -47,7 +47,7 @@ class MoveDefinition {
           var2 = FridgeCreature.field_q[BananarangAnimation.field_Q];
           for (var3 = 0; var2.field_d > var3; var3++) {
             var4 = var2.field_a[var3].field_b;
-            var5 = dc.field_y[var4];
+            var5 = PerlinNoiseOperator.field_y[var4];
             var6 = var2.field_a[var3].field_h;
             var7 = var2.field_a[var3].field_f;
             var8 = new uu(var5, var4, var6, var7);
@@ -63,7 +63,7 @@ class MoveDefinition {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "oha.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "oha.B(" + param0 + ')');
         }
     }
 
@@ -95,7 +95,7 @@ class MoveDefinition {
             stackIn_10_1 = !(13 <= fga.field_f);
             vo.field_d = ShieldAnimation.createAccountSuccessResultWithIntGuard(stackIn_9_0, stackIn_10_1);
             var6 = (String[]) null;
-            wr.a((String[]) null, (byte) -38);
+            ThresholdOperator.a((String[]) null, (byte) -38);
           } else {
             if (param1 < 100) {
               vo.field_d = ValidationStatusIcon.createAccountErrorResult(param1, (byte) -56, param3);
@@ -104,7 +104,7 @@ class MoveDefinition {
                 vo.field_d = ValidationStatusIcon.createAccountErrorResult(param1, (byte) -56, param3);
               } else {
                 var4 = args;
-                wr.a(var4, (byte) -38);
+                ThresholdOperator.a(var4, (byte) -38);
                 vo.field_d = kw.createAccountSuggestionsResult(false, args);
               }
             }
@@ -130,7 +130,7 @@ class MoveDefinition {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -155,7 +155,7 @@ class MoveDefinition {
           this.field_l = param5;
           this.field_g = param8;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "oha.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "oha.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 

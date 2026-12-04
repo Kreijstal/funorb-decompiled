@@ -117,14 +117,14 @@ final class dp extends lw {
 
     final static void a(java.applet.Applet param0, int param1) {
         try {
-          jia.writeAppletSessionCookie("", -76, param0);
+          BoxBlurOperator.writeAppletSessionCookie("", -76, param0);
           NetworkArchiveRequest.reloadAppletPage(param0, -118);
           if (param1 >= -78) {
             java.applet.Applet var3 = (java.applet.Applet) null;
             dp.a((java.applet.Applet) null, 36);
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "dp.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "dp.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

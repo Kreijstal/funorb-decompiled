@@ -36,9 +36,9 @@ final class RichTextLayout extends TextLayout {
           var9 = var8;
           var9.field_a[0] = param3 - param0.stringWidth(param1);
           var9.field_a[param1.length()] = param3;
-          jia.a(param0, var9, 0, (byte) -79, param1);
+          BoxBlurOperator.a(param0, var9, 0, (byte) -79, param1);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "tq.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tq.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -61,9 +61,9 @@ final class RichTextLayout extends TextLayout {
           var7 = param2.stringWidth(param3);
           var8.field_a[0] = param4 - (var7 >> 1);
           var8.field_a[param3.length()] = (var7 >> 1) + param4;
-          jia.a(param2, var8, 0, (byte) -75, param3);
+          BoxBlurOperator.a(param2, var8, 0, (byte) -75, param3);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "tq.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tq.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
         }
     }
 
@@ -177,7 +177,7 @@ final class RichTextLayout extends TextLayout {
               } else {
                 stackIn_41_2 = this.computeJustificationStep(-1, var13, param0.stringWidth(var13), param7);
               }
-              jia.a(stackIn_40_0, stackIn_40_1, stackIn_41_2, (byte) -96, var13);
+              BoxBlurOperator.a(stackIn_40_0, stackIn_40_1, stackIn_41_2, (byte) -96, var13);
             }
             var11 = var11 + param1;
             this.field_a[var12Lifetime1] = var14;
@@ -199,7 +199,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_50_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_49_1).append(stackIn_50_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_46_0), ((StringBuilder) (Object) stackIn_49_1).append(stackIn_50_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -239,7 +239,7 @@ final class RichTextLayout extends TextLayout {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -263,9 +263,9 @@ final class RichTextLayout extends TextLayout {
           var8 = var7;
           var7.field_a[0] = param4;
           var8.field_a[param1.length()] = param4 + param2.stringWidth(param1);
-          jia.a(param2, var8, param0, (byte) -109, param1);
+          BoxBlurOperator.a(param2, var8, param0, (byte) -109, param1);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "tq.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tq.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }
     }
 

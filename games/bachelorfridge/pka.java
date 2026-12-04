@@ -52,7 +52,7 @@ final class pka implements WidgetRenderer {
             } else {
               var10 = var10 + (param1.height - var8);
             }
-            uv.drawClippedDottedRectangle(var7 + 4, var10 + 2, var8, var9 - 2, false);
+            HorizontalGradientOperator.drawClippedDottedRectangle(var7 + 4, var10 + 2, var8, var9 - 2, false);
           }
           if (param2 == 32679) {
             return;
@@ -70,7 +70,7 @@ final class pka implements WidgetRenderer {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(')').toString());
         }
     }
 
@@ -97,19 +97,19 @@ final class pka implements WidgetRenderer {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
     final static void a(MusicTrack param0, boolean param1, byte param2) {
         try {
-          hda.a(-1, param0, param1, 256);
+          StripeOperator.a(-1, param0, param1, 256);
           if (param2 != 73) {
             PacketBuffer var4 = (PacketBuffer) null;
             pka.a((PacketBuffer) null, false);
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pka.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pka.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -149,7 +149,7 @@ final class pka implements WidgetRenderer {
           this.field_e = param2;
           this.field_d = param1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "pka.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pka.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

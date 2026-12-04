@@ -13,7 +13,7 @@ final class HomingMissileEvent extends SpecialEvent {
           this.field_q = param2;
           this.field_r = param3;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fk.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fk.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -42,7 +42,7 @@ final class HomingMissileEvent extends SpecialEvent {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -61,7 +61,7 @@ final class HomingMissileEvent extends SpecialEvent {
           int var4 = -119 / ((param1 - 12) / 35);
           var3.field_A = false;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fk.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fk.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -82,7 +82,7 @@ final class HomingMissileEvent extends SpecialEvent {
           this.field_q = param0.readUnsignedByte(16711935);
           this.field_r = param0.readUnsignedByte(16711935);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fk.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fk.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -94,24 +94,24 @@ final class HomingMissileEvent extends SpecialEvent {
         RuntimeException var2_ref = null;
         var3 = BachelorFridge.field_y;
         try {
-          var4 = (bga) (on.field_r.beginForward((byte) 90));
+          var4 = (bga) (ProceduralTextureGraph.field_r.beginForward((byte) 90));
           while (var4 != null) {
             nha.a(param1, var4, (byte) -85);
-            var4 = (bga) (on.field_r.nextForward(0));
+            var4 = (bga) (ProceduralTextureGraph.field_r.nextForward(0));
           }
           var2 = us.field_e.beginForward((byte) 90);
           if (param0 > -12) {
             HomingMissileEvent.d((byte) -20);
           }
           while (var2 != null) {
-            qna.b(param1, 0);
+            NormalMapOperator.b(param1, 0);
             var2 = us.field_e.nextForward(0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2_ref), "fk.B(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2_ref), "fk.B(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -124,7 +124,7 @@ final class HomingMissileEvent extends SpecialEvent {
           param1.writeByte(this.field_q, 0);
           param1.writeByte(this.field_r, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "fk.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fk.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -280,7 +280,7 @@ final class HomingMissileEvent extends SpecialEvent {
 
     final static void d(byte param0) {
         SoftwareRasterizer.field_j = FlyAnimation.field_D;
-        SoftwareRasterizer.field_k = eia.field_d;
+        SoftwareRasterizer.field_k = ColorRowCache.field_d;
         int var1 = -34 % ((-63 - param0) / 42);
         SoftwareRasterizer.field_h = RichTextLayout.field_r;
         SoftwareRasterizer.field_f = jf.field_m;

@@ -27,8 +27,8 @@ final class aq {
         AirstrikeEvent.d(param1 ^ 92);
         if (0 != param0) {
           if (param0 == 1) {
-            IntHashTable.field_c = PcmSampleStream.createWithVolume(wt.field_m[1], 256, 96);
-            sla.field_a = PcmSampleStream.createWithVolume(wt.field_m[2], 256, 96);
+            IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[1], 256, 96);
+            sla.field_a = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[2], 256, 96);
             IntHashTable.field_c.setLoopCount(-1);
             sla.field_a.setLoopCount(-1);
             ofa.a(0, IntHashTable.field_c);
@@ -47,9 +47,9 @@ final class aq {
               }
               return;
             }
-            IntHashTable.field_c = PcmSampleStream.createWithVolume(wt.field_m[1], 256, 96);
-            sla.field_a = PcmSampleStream.createWithVolume(wt.field_m[5], 256, 96);
-            m.field_b = PcmSampleStream.createWithVolume(wt.field_m[4], 256, 96);
+            IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[1], 256, 96);
+            sla.field_a = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[5], 256, 96);
+            m.field_b = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[4], 256, 96);
             IntHashTable.field_c.setLoopCount(-1);
             sla.field_a.setLoopCount(-1);
             m.field_b.setLoopCount(-1);
@@ -62,8 +62,8 @@ final class aq {
             aq.a(-13, (byte) 0);
             return;
           }
-          IntHashTable.field_c = PcmSampleStream.createWithVolume(wt.field_m[1], 256, 96);
-          sla.field_a = PcmSampleStream.createWithVolume(wt.field_m[3], 256, 96);
+          IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[1], 256, 96);
+          sla.field_a = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[3], 256, 96);
           IntHashTable.field_c.setLoopCount(-1);
           sla.field_a.setLoopCount(-1);
           ofa.a(param1 + 1, IntHashTable.field_c);
@@ -74,7 +74,7 @@ final class aq {
           aq.a(-13, (byte) 0);
           return;
         }
-        IntHashTable.field_c = PcmSampleStream.createWithVolume(wt.field_m[0], 256, 96);
+        IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[0], 256, 96);
         IntHashTable.field_c.setLoopCount(-1);
         ofa.a(0, IntHashTable.field_c);
         if (param1 == -1) {

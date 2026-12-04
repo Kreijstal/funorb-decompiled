@@ -54,7 +54,7 @@ final class te extends TileEffect {
           } catch (java.lang.RuntimeException decompiledCaughtParameter2) {
             decompiledCaughtException = decompiledCaughtParameter2;
             var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-            throw pe.wrapException((Throwable) ((Object) var1_ref), "te.J(" + param0 + ')');
+            throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1_ref), "te.J(" + param0 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -138,7 +138,7 @@ final class te extends TileEffect {
           this.field_i = DiveBomberAnimation.a(129, m.field_a, -2147483648) - 64;
           this.field_h = -32 + DiveBomberAnimation.a(65, m.field_a, -2147483648);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "te.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "te.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 

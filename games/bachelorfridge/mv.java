@@ -198,7 +198,7 @@ class mv extends AnimationNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "mv.H(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "mv.H(" + param0 + ')');
         }
     }
 
@@ -213,7 +213,7 @@ class mv extends AnimationNode {
         try {
           this.field_k.creature.resolveCreatureView(-27449, this.field_l).b(false);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "mv.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mv.B(" + param0 + ')');
         }
     }
 
@@ -300,7 +300,7 @@ class mv extends AnimationNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "mv.A(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "mv.A(" + param0 + ')');
         }
     }
 
@@ -329,7 +329,7 @@ class mv extends AnimationNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2_ref), "mv.I(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2_ref), "mv.I(" + param0 + ')');
         }
     }
 
@@ -420,7 +420,7 @@ class mv extends AnimationNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "mv.F(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "mv.F(" + param0 + ')');
         }
     }
 
@@ -431,7 +431,7 @@ class mv extends AnimationNode {
             field_m = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "mv.G(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mv.G(" + param0 + ')');
         }
     }
 
@@ -467,7 +467,7 @@ class mv extends AnimationNode {
                   this.field_j = 100;
                   var4.field_s.applyMoveCooldown(this.field_k.moveId, (byte) -120);
                 } else {
-                  var4.a(16761024, 84, dc.field_o);
+                  var4.a(16761024, 84, PerlinNoiseOperator.field_o);
                 }
               } else {
                 var4.a(16777152, 41, m.field_c);
@@ -497,7 +497,7 @@ class mv extends AnimationNode {
             stackIn_28_0 = stackIn_23_0;
             stackIn_28_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_28_0), ((StringBuilder) (Object) stackIn_27_1).append(stackIn_28_2).append(')').toString());
         }
     }
 

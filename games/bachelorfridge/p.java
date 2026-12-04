@@ -14,7 +14,7 @@ final class p extends pu {
           vc.a((byte) -72);
           return;
         }
-        BitPacketBuffer var3 = ig.field_m;
+        BitPacketBuffer var3 = BrickPatternOperator.field_m;
         var3.readInt(-64);
         var3.readInt(48);
         var3.readInt(-108);
@@ -63,7 +63,7 @@ final class p extends pu {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param2).append(')').toString());
         }
     }
 

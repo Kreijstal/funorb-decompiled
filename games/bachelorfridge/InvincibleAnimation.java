@@ -78,7 +78,7 @@ final class InvincibleAnimation extends EventAnimation {
         if (FullscreenStatusDialog.d((byte) -104)) {
           return true;
         }
-        if (wt.field_n != null) {
+        if (HslAdjustOperator.field_n != null) {
           return true;
         }
         if (!MoveInfoPanel.hasActiveGameOverlay(92)) {
@@ -92,7 +92,7 @@ final class InvincibleAnimation extends EventAnimation {
         try {
           this.field_x = param1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "lb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

@@ -15,7 +15,7 @@ final class DamageTileEffect extends EventEffect {
           param0.writeByte(this.field_i, 0);
           param0.writeByte(this.field_l, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "sl.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sl.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -23,7 +23,7 @@ final class DamageTileEffect extends EventEffect {
         if (param0 >= -67) {
           return;
         }
-        System.out.println("Error: " + ig.a(-19384, param1, "%0a", "\n"));
+        System.out.println("Error: " + BrickPatternOperator.a(-19384, param1, "%0a", "\n"));
     }
 
     final static boolean a(boolean param0, byte param1, CharSequence param2) {
@@ -86,7 +86,7 @@ final class DamageTileEffect extends EventEffect {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(')').toString());
         }
     }
 
@@ -149,7 +149,7 @@ final class DamageTileEffect extends EventEffect {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_17_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(')').toString());
         }
     }
 

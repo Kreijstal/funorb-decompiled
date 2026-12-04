@@ -15,7 +15,7 @@ class LinkTextWidget extends InteractiveWidget {
           super.setBounds(param0, param1, param2, param3, param4);
           this.rebuildHotspotBounds(21646);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "aha.P(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aha.P(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -41,7 +41,7 @@ class LinkTextWidget extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "aha.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aha.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -74,7 +74,7 @@ class LinkTextWidget extends InteractiveWidget {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -105,7 +105,7 @@ class LinkTextWidget extends InteractiveWidget {
                 IsaacRandom.field_g = param1;
                 var2 = BuffVendorAnimation.a("text_game_name", (byte) 105);
                 if (var2 != null) {
-                  qk.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  EdgeDetectOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("text_benefits,0", (byte) 124);
                 if (null != var2) {
@@ -801,15 +801,15 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("gamemode_names,0", (byte) 105);
                 if (var2 != null) {
-                  cd.field_o[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ClampOperator.field_o[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gamemode_names,1", (byte) 121);
                 if (var2 != null) {
-                  cd.field_o[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ClampOperator.field_o[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("gamemode_names,2", (byte) 76);
                 if (null != var2) {
-                  cd.field_o[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ClampOperator.field_o[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("open_fridge", (byte) 90);
                 if (var2 != null) {
@@ -825,11 +825,11 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("all", (byte) 115);
                 if (null != var2) {
-                  kma.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  TextureSampleOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("bakery", (byte) 102);
                 if (null != var2) {
-                  oj.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MandelbrotOperator.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("meat", (byte) 80);
                 if (null != var2) {
@@ -849,7 +849,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("drinks", (byte) 85);
                 if (null != var2) {
-                  oj.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MandelbrotOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("readymeal", (byte) 96);
                 if (var2 != null) {
@@ -905,7 +905,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("start", (byte) 83);
                 if (null != var2) {
-                  bh.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  VoronoiNoiseOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("wait", (byte) 88);
                 if (var2 != null) {
@@ -1063,7 +1063,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("failed", (byte) 90);
                 if (null != var2) {
-                  dc.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  PerlinNoiseOperator.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("no_target", (byte) 97);
                 if (var2 != null) {
@@ -2060,7 +2060,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("TUT_FRIDGE_WELCOME", (byte) 90);
                 if (var2 != null) {
-                  qca.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LineNoiseOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("TUT_OBJECTS_HELP", (byte) 74);
                 if (null != var2) {
@@ -2072,11 +2072,11 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("TUT_SHOPPING_BAG", (byte) 88);
                 if (null != var2) {
-                  sk.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  WeaveOperator.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("TUT_MAGNIFIER", (byte) 80);
                 if (var2 != null) {
-                  sk.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  WeaveOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("TUT_BIN", (byte) 126);
                 if (null != var2) {
@@ -2503,7 +2503,7 @@ class LinkTextWidget extends InteractiveWidget {
                   } else {
                     stackIn_2086_2 = "{...}";
                   }
-                  throw pe.wrapException((Throwable) ((Object) stackIn_2085_0), ((StringBuilder) (Object) stackIn_2085_1).append(stackIn_2086_2).append(')').toString());
+                  throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_2085_0), ((StringBuilder) (Object) stackIn_2085_1).append(stackIn_2086_2).append(')').toString());
                 }
                 if (GameAppletShell.field_a != 0) {
                   var3++;
@@ -2556,7 +2556,7 @@ class LinkTextWidget extends InteractiveWidget {
           } else {
             stackIn_22_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_21_0), ((StringBuilder) (Object) stackIn_21_1).append(stackIn_22_2).append(')').toString());
         }
     }
 
@@ -2567,7 +2567,7 @@ class LinkTextWidget extends InteractiveWidget {
             this.draw((byte) 33, 18, 3, 92);
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "aha.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aha.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -2592,7 +2592,7 @@ class LinkTextWidget extends InteractiveWidget {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -2643,7 +2643,7 @@ class LinkTextWidget extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var4_ref), "aha.C(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var4_ref), "aha.C(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -2735,7 +2735,7 @@ class LinkTextWidget extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aha.F(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aha.F(" + param0 + ')');
         }
     }
 
@@ -2766,7 +2766,7 @@ class LinkTextWidget extends InteractiveWidget {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -2790,7 +2790,7 @@ class LinkTextWidget extends InteractiveWidget {
             var8 = var6.getTextOriginX(param3, 0, (UiWidget) (this));
             var9 = var6.getTextOriginY((UiWidget) (this), param1, (byte) -54);
             do {
-              uv.drawClippedDottedRectangle(var7.field_k + 2, -2 + var9 + var7.field_h, var7.field_j + 2, var8 + var7.field_f - 2, false);
+              HorizontalGradientOperator.drawClippedDottedRectangle(var7.field_k + 2, -2 + var9 + var7.field_h, var7.field_j + 2, var8 + var7.field_f - 2, false);
               var7 = var7.field_i;
             } while (null != var7);
             return;
@@ -2799,7 +2799,7 @@ class LinkTextWidget extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "aha.K(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aha.K(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -2829,7 +2829,7 @@ class LinkTextWidget extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aha.U(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aha.U(" + param0 + ')');
         }
     }
 
@@ -2848,7 +2848,7 @@ class LinkTextWidget extends InteractiveWidget {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "aha.G(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "aha.G(" + param0 + ')');
         }
     }
 

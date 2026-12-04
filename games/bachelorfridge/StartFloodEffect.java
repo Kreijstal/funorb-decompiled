@@ -10,7 +10,7 @@ final class StartFloodEffect extends EventEffect {
           super.write(param0, (byte) -57);
           int var3_int = -49 % ((34 - param1) / 58);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "tfa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tfa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -44,7 +44,7 @@ final class StartFloodEffect extends EventEffect {
           } else {
             stackIn_13_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_12_0), ((StringBuilder) (Object) stackIn_12_1).append(stackIn_13_2).append(')').toString());
         }
     }
 
@@ -134,7 +134,7 @@ final class StartFloodEffect extends EventEffect {
           } else if (2 != BoardChangeAnimation.field_j) {
             if (BoardChangeAnimation.field_j == 3) {
               if (!DiveBomberEvent.field_r.privilegedTasksEnabled) {
-                var3_int = ut.a(ec.field_a, FullHealEvent.field_s, qca.field_l, CreaturePoseAnimation.field_o, -10);
+                var3_int = ut.a(ec.field_a, FullHealEvent.field_s, LineNoiseOperator.field_l, CreaturePoseAnimation.field_o, -10);
               } else {
                 var3_int = ut.a(ec.field_a, FullHealEvent.field_s, ej.field_o, CreaturePoseAnimation.field_o, -5);
               }
@@ -172,7 +172,7 @@ final class StartFloodEffect extends EventEffect {
               if (BoardChangeAnimation.field_j != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = ut.a(ec.field_a, FullHealEvent.field_s, jia.field_l, CreaturePoseAnimation.field_o, -126);
+              var3_int = ut.a(ec.field_a, FullHealEvent.field_s, BoxBlurOperator.field_l, CreaturePoseAnimation.field_o, -126);
               var4 = var3_int + 3;
               fr.field_l = new int[var4];
               mj.field_h = new String[var4];
@@ -306,18 +306,18 @@ final class StartFloodEffect extends EventEffect {
             }
           }
           RaiseSpecial.field_p = mg.field_k - (var3_intLifetime1 >> 1);
-          qk.field_l = (um.field_d + cba.field_d << 1) * dp.field_o.field_e;
+          EdgeDetectOperator.field_l = (um.field_d + cba.field_d << 1) * dp.field_o.field_e;
           rj.field_i = var3_intLifetime1 + mg.field_k - (var3_intLifetime1 >> 1);
           for (var4Lifetime2 = 0; mj.field_h.length > var4Lifetime2; var4Lifetime2++) {
-            stackIn_116_0 = qk.field_l;
+            stackIn_116_0 = EdgeDetectOperator.field_l;
             if (fr.field_l[var4Lifetime2] < 0) {
               stackIn_117_1 = FlyAnimation.field_z;
             } else {
               stackIn_117_1 = DialogMessagePane.field_D;
             }
-            qk.field_l = stackIn_116_0 + stackIn_117_1;
+            EdgeDetectOperator.field_l = stackIn_116_0 + stackIn_117_1;
           }
-          HailSpecial.field_s = BoundedRandomAccessFile.field_c - (qk.field_l >> 1);
+          HailSpecial.field_s = BoundedRandomAccessFile.field_c - (EdgeDetectOperator.field_l >> 1);
           a.field_m = new int[mj.field_h.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = HailSpecial.field_s;
@@ -347,7 +347,7 @@ final class StartFloodEffect extends EventEffect {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "tfa.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "tfa.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -360,7 +360,7 @@ final class StartFloodEffect extends EventEffect {
           }
           param1.field_F = 0;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "tfa.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tfa.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 

@@ -79,7 +79,7 @@ final class FishRainAnimation extends EventAnimation {
           this.field_w = new ActorAnimation(this.screen, this.field_x.field_q, this.field_x.field_s);
           this.addChild(27799, this.field_w);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "qr.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qr.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

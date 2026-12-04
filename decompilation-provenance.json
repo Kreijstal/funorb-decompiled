@@ -10588,17 +10588,17 @@
       "inputTreeSha256": "586536b61048e998648f845ea39178275d77af8a6d8e1437c000bdea32f7f42d",
       "sources": {
         "files": 865,
-        "sha256": "217dd5e7dc1b9409c1692b6f5de46dc249552418546c4626e2ac3f1d40322107"
+        "sha256": "33690d363c5dcd853f78ea20be1710d8ea7ad5c6eb43e0d6923a5dd7871cbb50"
       },
       "dictionary": {
         "path": "decompilation/bachelorfridge-naming.json",
-        "sha256": "d884d3b1084bccd9487cf5c3fbb7e9f42d9de647b288f32e95bf3b04ea29e7ae"
+        "sha256": "082b1f214c4d44568752679eb3d119235873bb0c4c70d43a724fb6c770fd198a"
       },
       "readingGuide": {
         "path": "games/bachelorfridge/README.md",
-        "sha256": "b4fc44b33d2ea5872317f3aace314f1311be1ade8c760efdfd1a2c29e72964dd"
+        "sha256": "b0d9c1d5b2c8b3865430906fc848f283ddb771721fbbf777946356a83ff81883"
       },
-      "rulesSha256": "076c7640e1a4aaa7fb8854baad819206a28e6127045db455e8024a8e60b3c6d4",
+      "rulesSha256": "5f89fc20de05541c2196c25404035cbefa282cc59c655bda679b594736ba8e01",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -11743,7 +11743,7 @@
         },
         "publishedSources": {
           "files": 865,
-          "sha256": "217dd5e7dc1b9409c1692b6f5de46dc249552418546c4626e2ac3f1d40322107"
+          "sha256": "33690d363c5dcd853f78ea20be1710d8ea7ad5c6eb43e0d6923a5dd7871cbb50"
         }
       },
       "bouncedown": {

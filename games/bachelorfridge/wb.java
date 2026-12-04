@@ -10,9 +10,9 @@ final class wb extends lw {
           di.c(-87);
           return true;
         }
-        if (null != wt.field_n &&
-          wt.field_n.f((byte) -116)) {
-          wt.field_n = null;
+        if (null != HslAdjustOperator.field_n &&
+          HslAdjustOperator.field_n.f((byte) -116)) {
+          HslAdjustOperator.field_n = null;
           di.c(96);
           return true;
         }
@@ -33,7 +33,7 @@ final class wb extends lw {
     }
 
     wb() {
-        super(false, new String[]{PasswordValidator.field_h, sk.field_n, sk.field_m, WidgetTheme.field_g, paa.field_h, TeleportSpecial.field_p}, BoardChange.field_h);
+        super(false, new String[]{PasswordValidator.field_h, WeaveOperator.field_n, WeaveOperator.field_m, WidgetTheme.field_g, paa.field_h, TeleportSpecial.field_p}, BoardChange.field_h);
         this.field_c = new int[][]{new int[]{180, 20}, new int[]{110, 190}, new int[]{70, 30}, new int[]{190, 310}, new int[]{30, 90}, new int[]{160, 350}, new int[]{200, 190}};
     }
 
@@ -204,13 +204,13 @@ final class wb extends lw {
           if (RageAnimation.field_w.field_yb.field_R == 0) {
             return;
           }
-          RefreshingSpecial.field_p = new oa(RageAnimation.field_w.field_yb.field_D, RageAnimation.field_w.field_yb.field_M, RageAnimation.field_w.field_yb.field_sb, RageAnimation.field_w.field_yb.field_p, kma.field_p, kha.field_i, qs.field_m, qs.field_m);
+          RefreshingSpecial.field_p = new oa(RageAnimation.field_w.field_yb.field_D, RageAnimation.field_w.field_yb.field_M, RageAnimation.field_w.field_yb.field_sb, RageAnimation.field_w.field_yb.field_p, TextureSampleOperator.field_p, kha.field_i, qs.field_m, qs.field_m);
           GzipDecompressor.field_f = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "wb.B(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "wb.B(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -236,7 +236,7 @@ final class wb extends lw {
           } else {
             stackIn_5_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_4_0), ((StringBuilder) (Object) stackIn_4_1).append(stackIn_5_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -265,19 +265,19 @@ final class wb extends lw {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
-    final static k b(PacketBuffer param0, int param1) {
+    final static TextureOperator decodeTextureOperator(PacketBuffer param0, int param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
-        k var3 = null;
+        TextureOperator var3 = null;
         int var4 = 0;
         int var6 = 0;
         int var7 = 0;
-        k stackIn_7_0 = null;
+        TextureOperator stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -289,14 +289,14 @@ final class wb extends lw {
           }
           param0.readUnsignedByte(16711935);
           var2_int = param0.readUnsignedByte(16711935);
-          var3 = ffa.a(-16, var2_int);
+          var3 = ffa.createTextureOperator(-16, var2_int);
           var3.field_i = param0.readUnsignedByte(16711935);
           var4 = param0.readUnsignedByte(16711935);
           for (var5 = 0; var4 > var5; var5++) {
             var6 = param0.readUnsignedByte(16711935);
-            var3.a((byte) -71, param0, var6);
+            var3.decodeParameter((byte) -71, param0, var6);
           }
-          var3.d((byte) -68);
+          var3.finishDecoding((byte) -68);
           stackIn_7_0 = var3;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -309,7 +309,7 @@ final class wb extends lw {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -319,7 +319,7 @@ final class wb extends lw {
           wa.field_n.drawWithOpacity(520, 12, var2);
         }
         if ((4 & this.field_e) == 0) {
-          lfa.field_s.drawWithOpacity(419, 149, var2);
+          CrossedSineBandsOperator.field_s.drawWithOpacity(419, 149, var2);
         }
         if ((this.field_e & 8) == 0) {
           bn.field_i.drawWithOpacity(419, 42, var2);
@@ -331,7 +331,7 @@ final class wb extends lw {
           wb.a(-31, 72, false, 62);
         }
         if ((this.field_e & 32) == 0) {
-          ada.field_m.drawWithOpacity(10, 7, var2);
+          ColorGradientOperator.field_m.drawWithOpacity(10, 7, var2);
         }
         if ((this.field_e & 64) == 0) {
           ew.field_q.drawWithOpacity(36, 330, var2);

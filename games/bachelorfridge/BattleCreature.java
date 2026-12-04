@@ -60,7 +60,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3_ref), "aga.U(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3_ref), "aga.U(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -80,7 +80,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3_ref), "aga.OA(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3_ref), "aga.OA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -96,7 +96,7 @@ final class BattleCreature extends CreatureProfile {
           mn.field_l = new hca(var1[0], var1[1], kda.b(97));
           ImageProducerRasterBuffer.field_h = new hca(320, 400, bf.field_h[CreatureType.field_n].field_j);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "aga.GA(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aga.GA(" + param0 + ')');
         }
     }
 
@@ -132,7 +132,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var4), "aga.I(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var4), "aga.I(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -254,7 +254,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aga.K(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aga.K(" + param0 + ')');
         }
     }
 
@@ -310,7 +310,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aga.BA(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aga.BA(" + param0 + ')');
         }
     }
 
@@ -347,7 +347,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "aga.H(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aga.H(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -366,7 +366,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aga.R(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aga.R(" + param0 + ')');
         }
     }
 
@@ -378,7 +378,7 @@ final class BattleCreature extends CreatureProfile {
         try {
           this.field_K[param0] = var3.field_g + 1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "aga.M(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aga.M(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -407,7 +407,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "aga.A(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aga.A(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -473,7 +473,7 @@ final class BattleCreature extends CreatureProfile {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -503,7 +503,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "aga.T(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "aga.T(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -528,7 +528,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aga.O(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aga.O(" + param0 + ')');
         }
     }
 
@@ -548,7 +548,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "aga.DA(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "aga.DA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -593,7 +593,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "aga.L(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "aga.L(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -740,7 +740,7 @@ final class BattleCreature extends CreatureProfile {
           } else {
             stackIn_126_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_125_0), ((StringBuilder) (Object) stackIn_125_1).append(stackIn_126_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_125_0), ((StringBuilder) (Object) stackIn_125_1).append(stackIn_126_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -781,7 +781,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aga.W(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aga.W(" + param0 + ')');
         }
     }
 
@@ -936,7 +936,7 @@ final class BattleCreature extends CreatureProfile {
           } else {
             stackIn_135_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_126_0), ((StringBuilder) (Object) stackIn_134_1).append(stackIn_135_2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_126_0), ((StringBuilder) (Object) stackIn_134_1).append(stackIn_135_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -988,7 +988,7 @@ final class BattleCreature extends CreatureProfile {
           } else {
             stackIn_42_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_41_1).append(stackIn_42_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -1039,7 +1039,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2_ref), "aga.FA(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2_ref), "aga.FA(" + param0 + ')');
         }
     }
 
@@ -1055,7 +1055,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "aga.NA(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "aga.NA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1074,7 +1074,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aga.PA(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aga.PA(" + param0 + ')');
         }
     }
 
@@ -1098,7 +1098,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aga.MA(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aga.MA(" + param0 + ')');
         }
     }
 
@@ -1150,7 +1150,7 @@ final class BattleCreature extends CreatureProfile {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_18_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -1190,7 +1190,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "aga.E(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "aga.E(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1231,7 +1231,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "aga.G(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "aga.G(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1255,7 +1255,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "aga.C(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "aga.C(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1308,7 +1308,7 @@ final class BattleCreature extends CreatureProfile {
           } else {
             stackIn_19_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_14_0), ((StringBuilder) (Object) stackIn_18_1).append(stackIn_19_2).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -1347,7 +1347,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2_ref), "aga.KA(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2_ref), "aga.KA(" + param0 + ')');
         }
     }
 
@@ -1371,7 +1371,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "aga.J(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aga.J(" + param0 + ')');
         }
     }
 
@@ -1390,7 +1390,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var4), "aga.V(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var4), "aga.V(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -1421,7 +1421,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "aga.LA(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "aga.LA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1500,7 +1500,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var4), "aga.F(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var4), "aga.F(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -1521,7 +1521,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3_ref), "aga.Q(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3_ref), "aga.Q(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1579,7 +1579,7 @@ final class BattleCreature extends CreatureProfile {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_20_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(')').toString());
         }
     }
 
@@ -1674,7 +1674,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aga.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aga.B(" + param0 + ')');
         }
     }
 
@@ -1690,7 +1690,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aga.S(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aga.S(" + param0 + ')');
         }
     }
 
@@ -1710,7 +1710,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var4), "aga.IA(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var4), "aga.IA(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -1734,7 +1734,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "aga.HA(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "aga.HA(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -1799,7 +1799,7 @@ final class BattleCreature extends CreatureProfile {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "aga.P(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "aga.P(" + param0 + ')');
         }
     }
 

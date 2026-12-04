@@ -29,7 +29,7 @@ final class hp {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -70,7 +70,7 @@ final class hp {
             }
             InsanoSauceSpecial.a(-123, param0);
           } catch (RuntimeException runtimeException) {
-            throw pe.wrapException((Throwable) ((Object) runtimeException), "hp.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+            throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hp.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -110,7 +110,7 @@ final class hp {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -196,26 +196,26 @@ final class hp {
               var20 = param5 + var8 * param3 / (var9 + var8);
               var19 = param5 + var8 * param3 / (var9 + var8);
             }
-            SoftwareRasterizer.saveClip(qb.field_m);
+            SoftwareRasterizer.saveClip(SpriteSampleOperator.field_m);
             if (param4[0] != null) {
               SoftwareRasterizer.intersectClip(param1, param5, var17, var19);
               param4[0].draw(param1, param5);
-              SoftwareRasterizer.restoreClip(qb.field_m);
+              SoftwareRasterizer.restoreClip(SpriteSampleOperator.field_m);
             }
             if (null != param4[2]) {
               SoftwareRasterizer.intersectClip(var18, param5, var11, var19);
               param4[2].draw(var14, param5);
-              SoftwareRasterizer.restoreClip(qb.field_m);
+              SoftwareRasterizer.restoreClip(SpriteSampleOperator.field_m);
             }
             if (param4[6] != null) {
               SoftwareRasterizer.intersectClip(param1, var20, var17, var12);
               param4[6].draw(param1, var16);
-              SoftwareRasterizer.restoreClip(qb.field_m);
+              SoftwareRasterizer.restoreClip(SpriteSampleOperator.field_m);
             }
             if (param4[8] != null) {
               SoftwareRasterizer.intersectClip(var18, var20, var11, var12);
               param4[8].draw(var14, var16);
-              SoftwareRasterizer.restoreClip(qb.field_m);
+              SoftwareRasterizer.restoreClip(SpriteSampleOperator.field_m);
             }
             if (null != param4[1] &&
               param4[1].field_n != 0) {
@@ -223,7 +223,7 @@ final class hp {
               for (var21 = var13; var21 < var14; var21 = var21 + param4[1].field_n) {
                 param4[1].draw(var21, param5);
               }
-              SoftwareRasterizer.restoreClip(qb.field_m);
+              SoftwareRasterizer.restoreClip(SpriteSampleOperator.field_m);
             }
             if (null != param4[7] &&
               param4[7].field_n != 0) {
@@ -231,7 +231,7 @@ final class hp {
               for (var21Lifetime1 = var13; var21Lifetime1 < var14; var21Lifetime1 = var21Lifetime1 + param4[7].field_n) {
                 param4[7].draw(var21Lifetime1, var16);
               }
-              SoftwareRasterizer.restoreClip(qb.field_m);
+              SoftwareRasterizer.restoreClip(SpriteSampleOperator.field_m);
             }
             if (param4[3] != null &&
               0 != param4[3].field_o) {
@@ -239,7 +239,7 @@ final class hp {
               for (var21Lifetime2 = var15; var21Lifetime2 < var16; var21Lifetime2 = var21Lifetime2 + param4[3].field_o) {
                 param4[3].draw(param1, var21Lifetime2);
               }
-              SoftwareRasterizer.restoreClip(qb.field_m);
+              SoftwareRasterizer.restoreClip(SpriteSampleOperator.field_m);
             }
             if (param4[5] != null &&
               0 != param4[5].field_o) {
@@ -247,7 +247,7 @@ final class hp {
               for (var21Lifetime3 = var15; var16 > var21Lifetime3; var21Lifetime3 = var21Lifetime3 + param4[5].field_o) {
                 param4[5].draw(var14, var21Lifetime3);
               }
-              SoftwareRasterizer.restoreClip(qb.field_m);
+              SoftwareRasterizer.restoreClip(SpriteSampleOperator.field_m);
             }
             if (null != param4[4] &&
               param4[4].field_n != 0) {
@@ -260,7 +260,7 @@ final class hp {
                   param4[4].draw(var22, var21Lifetime4);
                 }
               }
-              SoftwareRasterizer.restoreClip(qb.field_m);
+              SoftwareRasterizer.restoreClip(SpriteSampleOperator.field_m);
             }
             return;
           }
@@ -275,7 +275,7 @@ final class hp {
           } else {
             stackIn_76_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param5).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_75_0), ((StringBuilder) (Object) stackIn_75_1).append(stackIn_76_2).append(',').append(param5).append(')').toString());
         }
     }
 

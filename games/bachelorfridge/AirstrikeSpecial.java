@@ -38,7 +38,7 @@ final class AirstrikeSpecial extends SpecialOrder {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(')').toString());
         }
     }
 
@@ -48,7 +48,7 @@ final class AirstrikeSpecial extends SpecialOrder {
         UiComponent var3 = null;
         try {
           TeleportAnimation.field_x = hca.a("basic", param1, param0 + 12213, "display_name_changed");
-          rba.field_a = new ok(0L, ob.field_g, BananarangAnimation.field_A, cd.field_p);
+          rba.field_a = new ok(0L, ob.field_g, BananarangAnimation.field_A, ClampOperator.field_p);
           RageAnimation.field_w = new ok(0L, ob.field_g, ClamsAnimation.field_z, SleepEvent.field_r);
           ov.field_d = new UiComponent(0L, (UiComponent) null);
           FullscreenFocusCanvas.field_d = new UiComponent(0L, qs.field_m);
@@ -74,7 +74,7 @@ final class AirstrikeSpecial extends SpecialOrder {
           RageAnimation.field_w.field_xb.field_wb.field_Y = 1;
           var3.field_N = 1;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "kea.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "kea.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -84,7 +84,7 @@ final class AirstrikeSpecial extends SpecialOrder {
           this.field_n = param3;
           this.field_k = param2;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "kea.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "kea.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -207,7 +207,7 @@ final class AirstrikeSpecial extends SpecialOrder {
           } else {
             stackIn_41_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_40_0), ((StringBuilder) (Object) stackIn_40_1).append(stackIn_41_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -268,7 +268,7 @@ final class AirstrikeSpecial extends SpecialOrder {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var6), "kea.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var6), "kea.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 

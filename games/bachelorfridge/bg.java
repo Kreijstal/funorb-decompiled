@@ -13,7 +13,7 @@ final class bg extends BoardChange {
           param1.field_K = 0;
           param1.field_x = param0 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "bg.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bg.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -21,7 +21,7 @@ final class bg extends BoardChange {
         try {
           this.field_j = 5;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "bg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bg.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 
@@ -43,11 +43,11 @@ final class bg extends BoardChange {
           BoardChangeAnimation.field_k = null;
           return;
         }
-        DisableSpecial.field_r = qk.field_q;
+        DisableSpecial.field_r = EdgeDetectOperator.field_q;
         HailAnimation.field_A = CreatureSpriteRenderer.field_C;
         HailAnimation.field_A.field_ab = -1;
         HailAnimation.field_A.field_G = -1;
-        qk.field_q = null;
+        EdgeDetectOperator.field_q = null;
         CreatureSpriteRenderer.field_C = null;
         BoardChangeAnimation.field_k = null;
     }

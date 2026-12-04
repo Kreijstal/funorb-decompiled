@@ -37,7 +37,7 @@ final class qn extends TileEffect {
           var8.appendCrc32(var4, 19);
           var8.writeLengthByte((byte) -108, -var4 + var8.position);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "qn.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qn.J(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -61,8 +61,8 @@ final class qn extends TileEffect {
         RuntimeException var6 = null;
         var11 = BachelorFridge.field_y;
         try {
-          var6_int = IntHashTable.a(an.field_q, param2, ha.field_n, 0);
-          var7 = IntHashTable.a(an.field_q, param5, ha.field_n, 0);
+          var6_int = IntHashTable.a(SpriteTileOperator.field_q, param2, ha.field_n, 0);
+          var7 = IntHashTable.a(SpriteTileOperator.field_q, param5, ha.field_n, 0);
           if (param4 <= 28) {
             qn.releaseStatics((byte) -62);
           }
@@ -75,7 +75,7 @@ final class qn extends TileEffect {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var6), "qn.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var6), "qn.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
     }
 

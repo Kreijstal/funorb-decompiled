@@ -18,7 +18,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           if (param1) {
             ChangeCreatureStatOrHealthEffect.createMouseWheelInput(82);
           }
-          stackIn_4_0 = gt.decodeCp1252String(0, param0, (byte) 104, param0.length);
+          stackIn_4_0 = RandomBrickOperator.decodeCp1252String(0, param0, (byte) 104, param0.length);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -30,7 +30,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -57,7 +57,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -102,7 +102,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(')').toString());
         }
     }
 
@@ -134,7 +134,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
             var5 = param1.substring(1 + var2_int);
             var6 = ona.a(var4, -15679);
             if (var6 == null) {
-              stackIn_15_0 = jq.a((byte) 117, var5);
+              stackIn_15_0 = MaskBlendOperator.a((byte) 117, var5);
               return stackIn_15_0;
             }
             stackIn_13_0 = var6;
@@ -152,7 +152,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           } else {
             stackIn_20_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_19_0), ((StringBuilder) (Object) stackIn_19_1).append(stackIn_20_2).append(')').toString());
         }
     }
 
@@ -198,7 +198,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           HazmatEvent.field_u[0] = 16764000;
           HazmatEvent.field_u[3] = 16736511;
           HazmatEvent.field_u[2] = 9474303;
-          dc.field_r = param4;
+          PerlinNoiseOperator.field_r = param4;
           ResizableModalDialog.field_O = param11;
           HazmatEvent.field_u[1] = 6356832;
           wp.field_q[2] = 16736352;
@@ -230,7 +230,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           ResetAnimation.field_w = new UiComponent(0L, param3);
           DefaultWidgetRenderer.field_d.a(-1, ResetAnimation.field_w);
           HailAnimation.field_A = new UiComponent(0L, param6);
-          HailAnimation.field_A.field_jb = dc.field_r;
+          HailAnimation.field_A.field_jb = PerlinNoiseOperator.field_r;
           ResetAnimation.field_w.a(-1, HailAnimation.field_A);
           ResetAnimation.field_w.d((byte) 116);
           DisableSpecial.field_r = new UiComponent(0L, (UiComponent) null);
@@ -359,7 +359,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           } else {
             stackIn_78_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(',').append(param11).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_41_0), ((StringBuilder) (Object) stackIn_77_1).append(stackIn_78_2).append(',').append(param11).append(')').toString());
         }
     }
 
@@ -393,7 +393,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -437,7 +437,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           } else {
             stackIn_21_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_20_1).append(stackIn_21_2).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -464,7 +464,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
             var1_ref = (RuntimeException) (Object) decompiledCaughtException;
-            throw pe.wrapException((Throwable) ((Object) var1_ref), "qq.K(" + param0 + ')');
+            throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1_ref), "qq.K(" + param0 + ')');
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -487,7 +487,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1), "qq.F(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1), "qq.F(" + param0 + ')');
         }
     }
 
@@ -512,7 +512,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 

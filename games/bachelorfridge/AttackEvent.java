@@ -52,7 +52,7 @@ class AttackEvent extends CreatureEvent {
           } else {
             stackIn_16_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_15_0), ((StringBuilder) (Object) stackIn_15_1).append(stackIn_16_2).append(')').toString());
         }
     }
 
@@ -66,7 +66,7 @@ class AttackEvent extends CreatureEvent {
         if (param1 <= -31) {
           if (var2 >= 128 &&
             var2 < 160) {
-            var3 = on.field_s[var2 - 128];
+            var3 = ProceduralTextureGraph.field_s[var2 - 128];
             if (0 == var3) {
               var3 = 63;
             }
@@ -76,7 +76,7 @@ class AttackEvent extends CreatureEvent {
           AttackEvent.a((byte) 40, true);
           if (var2 >= 128 &&
             var2 < 160) {
-            var3 = on.field_s[var2 - 128];
+            var3 = ProceduralTextureGraph.field_s[var2 - 128];
             if (0 == var3) {
               var3 = 63;
             }
@@ -96,7 +96,7 @@ class AttackEvent extends CreatureEvent {
           this.field_s = param6 ? true : false;
           this.field_o = new IntrusiveDeque();
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "vja.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "vja.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
@@ -130,7 +130,7 @@ class AttackEvent extends CreatureEvent {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(')').toString());
         }
     }
 
@@ -185,7 +185,7 @@ class AttackEvent extends CreatureEvent {
           } else {
             stackIn_17_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_16_0), ((StringBuilder) (Object) stackIn_16_1).append(stackIn_17_2).append(')').toString());
         }
     }
 
@@ -276,7 +276,7 @@ class AttackEvent extends CreatureEvent {
           } else {
             stackIn_43_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_42_0), ((StringBuilder) (Object) stackIn_42_1).append(stackIn_43_2).append(',').append(param1).append(')').toString());
         }
     }
 

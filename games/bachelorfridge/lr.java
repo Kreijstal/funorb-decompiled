@@ -41,11 +41,11 @@ final class lr extends IntrusiveNode {
         if (!param6) {
           ce.field_t = (-640 + FullscreenFocusCanvas.field_b) / 2;
         } else {
-          ce.field_t = wq.field_n;
+          ce.field_t = ColorizeOperator.field_n;
         }
         nja.a(param6, (byte) 81);
-        if (lfa.field_q > 0) {
-          ada.a(param9, 0, param4, param6);
+        if (CrossedSineBandsOperator.field_q > 0) {
+          ColorGradientOperator.a(param9, 0, param4, param6);
         }
         cw.field_yb.field_L = rea.field_g.field_L;
         cw.field_yb.field_N = param5;
@@ -111,7 +111,7 @@ final class lr extends IntrusiveNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -194,7 +194,7 @@ final class lr extends IntrusiveNode {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_11_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 
@@ -258,7 +258,7 @@ final class lr extends IntrusiveNode {
           } else {
             stackIn_23_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_22_0), ((StringBuilder) (Object) stackIn_22_1).append(stackIn_23_2).append(')').toString());
         }
     }
 

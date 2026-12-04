@@ -29,7 +29,7 @@ final class InvincibleEvent extends SpecialEvent {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -62,7 +62,7 @@ final class InvincibleEvent extends SpecialEvent {
           } else {
             stackIn_8_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_7_0), ((StringBuilder) (Object) stackIn_7_1).append(stackIn_8_2).append(')').toString());
         }
     }
 
@@ -81,13 +81,13 @@ final class InvincibleEvent extends SpecialEvent {
           int var3_int = 123 / ((param1 - 12) / 35);
           this.a(param0, (byte) -2);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "wga.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wga.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
     final static du[] d(int param0) {
         if (param0 == 0) {
-          return new du[]{MidiNote.field_i, DamageTileEffect.field_j, MoveCreatureEffect.field_k, HailEvent.field_u, Crc32Table.field_b, wn.field_j, tj.field_d, mj.field_l, PetAttackEvent.field_r, SpiltMilkSpecial.field_p, BananarangSpecial.field_p, ed.field_d, jq.field_l, mda.field_a};
+          return new du[]{MidiNote.field_i, DamageTileEffect.field_j, MoveCreatureEffect.field_k, HailEvent.field_u, Crc32Table.field_b, wn.field_j, tj.field_d, mj.field_l, PetAttackEvent.field_r, SpiltMilkSpecial.field_p, BananarangSpecial.field_p, ed.field_d, MaskBlendOperator.field_l, mda.field_a};
         }
         return (du[]) null;
     }

@@ -22,7 +22,7 @@ final class CreaturePoseEffect extends EventEffect {
           FlirtAnimation.a(this.target, 126, param0);
           param0.writeByte(this.field_i ? 1 : 0, 0);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "mh.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mh.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
@@ -32,7 +32,7 @@ final class CreaturePoseEffect extends EventEffect {
             this.field_i = true;
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "mh.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mh.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
     }
 
@@ -129,11 +129,11 @@ final class CreaturePoseEffect extends EventEffect {
                 PlayerContextMenu.field_i.field_Z = oia.field_i.toUpperCase();
                 PlayerContextMenu.field_i.field_u = false;
                 if (var19 != 0) {
-                  PlayerContextMenu.field_i.field_Z = pe.field_l.toUpperCase();
+                  PlayerContextMenu.field_i.field_Z = VerticalGradientOperator.field_l.toUpperCase();
                   PlayerContextMenu.field_i.field_u = true;
                 }
               } else {
-                PlayerContextMenu.field_i.field_Z = pe.field_l.toUpperCase();
+                PlayerContextMenu.field_i.field_Z = VerticalGradientOperator.field_l.toUpperCase();
                 PlayerContextMenu.field_i.field_u = true;
               }
               PlayerContextMenu.field_i.field_eb = vo.field_b.field_eb;
@@ -300,11 +300,11 @@ final class CreaturePoseEffect extends EventEffect {
                     var13_ref_String = LinkTextWidget.field_H;
                     boolean decompiledSharedTail1 = (var12 == 0);
                     if (!decompiledSharedTail1) {
-                      var14_ref_String = ag.field_k + (String) (var11_ref);
+                      var14_ref_String = TileOperator.field_k + (String) (var11_ref);
                       decompiledSharedTail1 = (var19 != 0);
                     }
                     if (decompiledSharedTail1) {
-                      var14_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var11_ref)}, qk.field_p);
+                      var14_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{(String) (var11_ref)}, EdgeDetectOperator.field_p);
                     }
                   }
                   MusicPatchPcmStream.field_m = "<col=A00000>" + var13_ref_String + "<br>" + var14_ref_String;
@@ -475,7 +475,7 @@ final class CreaturePoseEffect extends EventEffect {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var5_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var5_ref), "mh.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var5_ref), "mh.D(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
@@ -484,7 +484,7 @@ final class CreaturePoseEffect extends EventEffect {
           this.target = param0;
           this.field_i = param1 ? true : false;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "mh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mh.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 

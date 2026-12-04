@@ -11,7 +11,7 @@ final class gr {
         try {
           field_a = null;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "gr.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gr.B(" + param0 + ')');
         }
     }
 
@@ -58,21 +58,21 @@ final class gr {
           if (null == var2 &&
             !WidgetTheme.field_l &&
             null == IconButtonMenuScreen.field_h) {
-            var2 = cd.field_l;
+            var2 = ClampOperator.field_l;
           }
           if (var2 != null) {
             EventEffect.a(SlowAllAnimation.field_w, param0 + 3, (String) (var2), 0, (String) null);
           } else {
             var3 = cha.field_l;
-            var3 = kba.a(-123, var3);
+            var3 = DisplacementOperator.a(-123, var3);
             var4 = "";
             var5 = "|";
             var6 = gk.field_d;
             var7 = 0;
             if (var6 == 2) {
               var4 = lga.substituteIndexedPlaceholders(true, new String[]{bd.field_k}, iia.field_q);
-              var8 = lga.substituteIndexedPlaceholders(true, new String[]{var3}, wla.field_n);
-              var7 = -485 + (DisableSpecial.field_r.field_sb + HailAnimation.field_A.field_sb + dc.field_r.stringWidth(var8) - dc.field_r.stringWidth(var4));
+              var8 = lga.substituteIndexedPlaceholders(true, new String[]{var3}, ColorKeyOperator.field_n);
+              var7 = -485 + (DisableSpecial.field_r.field_sb + HailAnimation.field_A.field_sb + PerlinNoiseOperator.field_r.stringWidth(var8) - PerlinNoiseOperator.field_r.stringWidth(var4));
               if (var7 < 0) {
                 var7 = 0;
               }
@@ -84,7 +84,7 @@ final class gr {
                 }
                 if (null != SnowAnimation.field_w) {
                   var6 = 1;
-                  if (!ada.field_k ||
+                  if (!ColorGradientOperator.field_k ||
                     null == jc.field_n) {
                     var4 = "[" + lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
                     if (var10 != 0) {
@@ -105,7 +105,7 @@ final class gr {
               if (!AlphaWidgetContainer.field_I) {
                 if (sea.field_j) {
                   var5 = "";
-                  var4 = "<col=999999>" + var4 + qca.field_m + "</col>";
+                  var4 = "<col=999999>" + var4 + LineNoiseOperator.field_m + "</col>";
                   if (var10 != 0) {
                     var5 = "";
                     var4 = "<col=999999>" + var4 + kna.field_h + "</col>";
@@ -115,14 +115,14 @@ final class gr {
                 var5 = "";
                 var4 = "<col=999999>" + var4 + kna.field_h + "</col>";
               }
-              var9 = dc.field_r.stringWidth(var4);
+              var9 = PerlinNoiseOperator.field_r.stringWidth(var4);
               if (!SnowEvent.e(param0 - 1377)) {
                 if (HailAnimation.field_A.field_T &&
                   -HailAnimation.field_A.field_D + CreatureProfileDialog.field_p < var9) {
                   if (AlphaWidgetContainer.field_I) {
                     var1 = "Broken!";
                   } else {
-                    var1 = qca.field_m;
+                    var1 = LineNoiseOperator.field_m;
                   }
                 }
                 if (0 != HailAnimation.field_A.field_R &&
@@ -145,7 +145,7 @@ final class gr {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) (var1), "gr.A(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) (var1), "gr.A(" + param0 + ')');
         }
     }
 

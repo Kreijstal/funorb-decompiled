@@ -45,7 +45,7 @@ final class qha {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(',').append(param1).append(',').append(param2).append(')').toString());
         }
     }
 
@@ -59,9 +59,9 @@ final class qha {
           }
           FullscreenStatusDialog.field_S = FullHealEvent.a("loading", param1, "minimal", (byte) -74);
           ml.field_a = BagpipeSpecial.a(param1, -1, "minimal", "fridgedoor2d");
-          ada.field_p = BagpipeSpecial.a(param1, -1, "minimal", "fridge_left");
+          ColorGradientOperator.field_p = BagpipeSpecial.a(param1, -1, "minimal", "fridge_left");
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "qha.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qha.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 

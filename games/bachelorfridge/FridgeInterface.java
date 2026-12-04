@@ -56,7 +56,7 @@ final class FridgeInterface {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2_ref), "saa.C(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2_ref), "saa.C(" + param0 + ')');
         }
     }
 
@@ -78,7 +78,7 @@ final class FridgeInterface {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           runtimeException = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "saa.I(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "saa.I(" + param0 + ')');
         }
     }
 
@@ -89,7 +89,7 @@ final class FridgeInterface {
         try {
           mg.field_m.field_c = this.field_d.field_c.field_n;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "saa.L(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "saa.L(" + param0 + ')');
         }
     }
 
@@ -101,7 +101,7 @@ final class FridgeInterface {
           }
           rba.a(mg.field_m, (byte) 58);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "saa.H(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "saa.H(" + param0 + ')');
         }
     }
 
@@ -201,7 +201,7 @@ final class FridgeInterface {
                   mg.field_m.field_e.field_j.field_d = true;
                 } else {
                   RasterBuffer.a(11, 7758);
-                  ag.a(this.field_k, (byte) -104);
+                  TileOperator.a(this.field_k, (byte) -104);
                   this.field_n = 12;
                   this.field_k.unlink(false);
                   mg.field_m.field_e.field_j = null;
@@ -364,7 +364,7 @@ final class FridgeInterface {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "saa.P(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "saa.P(" + param0 + ')');
         }
     }
 
@@ -389,7 +389,7 @@ final class FridgeInterface {
           } else {
             stackIn_7_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_6_0), ((StringBuilder) (Object) stackIn_6_1).append(stackIn_7_2).append(')').toString());
         }
     }
 
@@ -406,7 +406,7 @@ final class FridgeInterface {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2), "saa.J(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2), "saa.J(" + param0 + ')');
         }
     }
 
@@ -418,7 +418,7 @@ final class FridgeInterface {
           field_f = null;
           field_a = null;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "saa.D(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "saa.D(" + param0 + ')');
         }
     }
 
@@ -441,7 +441,7 @@ final class FridgeInterface {
           } else {
             stackIn_6_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_5_0), ((StringBuilder) (Object) stackIn_5_1).append(stackIn_6_2).append(')').toString());
         }
     }
 
@@ -477,7 +477,7 @@ final class FridgeInterface {
           } else {
             stackIn_11_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_10_0), ((StringBuilder) (Object) stackIn_10_1).append(stackIn_11_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -503,7 +503,7 @@ final class FridgeInterface {
           cf.field_b = new UiComponent("close", var2, -50, -50, 50, 20, "Close");
           cf.field_b.field_L = 10;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "saa.G(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "saa.G(" + param0 + ')');
         }
     }
 
@@ -604,7 +604,7 @@ final class FridgeInterface {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "saa.N(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "saa.N(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -621,7 +621,7 @@ final class FridgeInterface {
               this.field_d.field_c.field_k.field_a != 0) {
               rfa.field_a.draw(param1 + 418, 31);
             } else {
-              bh.field_r.draw(param1 + 418, 41);
+              VoronoiNoiseOperator.field_r.draw(param1 + 418, 41);
             }
           }
           iea.field_a.drawWithOpacity(param1 + 524, 420, 64);
@@ -670,7 +670,7 @@ final class FridgeInterface {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var4), "saa.K(" + param0 + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var4), "saa.K(" + param0 + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -720,7 +720,7 @@ final class FridgeInterface {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2_ref), "saa.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2_ref), "saa.B(" + param0 + ')');
         }
     }
 
@@ -754,7 +754,7 @@ final class FridgeInterface {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var3 = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var3), "saa.O(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var3), "saa.O(" + param0 + ',' + param1 + ')');
         }
     }
 
@@ -764,7 +764,7 @@ final class FridgeInterface {
             field_u = (String) null;
           }
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "saa.E(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "saa.E(" + param0 + ')');
         }
     }
 
@@ -803,7 +803,7 @@ final class FridgeInterface {
           } else {
             stackIn_9_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_8_1).append(stackIn_9_2).append(')').toString());
         }
     }
 

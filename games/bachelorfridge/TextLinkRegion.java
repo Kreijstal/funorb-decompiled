@@ -119,7 +119,7 @@ final class TextLinkRegion extends IntrusiveNode {
             AirstrikeSpecial.a(SoftwareRasterizer.field_i, SoftwareRasterizer.field_c * 2 / 3, 16711680, 64, 0, 0);
             SoftwareRasterizer.setTarget(var27, var2, var3);
             SoftwareRasterizer.restoreClip(ie.field_b);
-            et.field_l = 390 + (HomingMissileAnimation.field_E.field_p - ug.field_o.field_p) / 2;
+            WaveformOperator.field_l = 390 + (HomingMissileAnimation.field_E.field_p - ug.field_o.field_p) / 2;
             SnowEvent.field_u = 434 + (-ug.field_o.field_q + HomingMissileAnimation.field_E.field_q) / 2;
             sha.field_l = null;
             AgeValidator.field_h = (HomingMissileAnimation.field_E.field_p - ug.field_o.field_p) / 2 + 390;
@@ -273,7 +273,7 @@ final class TextLinkRegion extends IntrusiveNode {
               var1.drawAdditive(-1, -1, var2Lifetime4);
             }
             stackIn_56_0 = qs.field_o;
-            stackIn_56_1 = et.field_l;
+            stackIn_56_1 = WaveformOperator.field_l;
             stackIn_56_2 = 91;
             stackIn_57_3 = (ClearPendingPetAttackEffect.field_i.field_g == 0);
             rg.drawBenefitsButtonFrameWithIntGuard(stackIn_56_0, stackIn_56_1, stackIn_56_2, stackIn_57_3);
@@ -323,7 +323,7 @@ final class TextLinkRegion extends IntrusiveNode {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var1_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var1_ref), "aia.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var1_ref), "aia.B(" + param0 + ')');
         }
     }
 

@@ -16,7 +16,7 @@ final class FishRainSpecial extends SpecialOrder {
           this.field_n = param3;
           this.field_k = param2;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "eb.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "eb.<init>(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
     }
 
@@ -99,7 +99,7 @@ final class FishRainSpecial extends SpecialOrder {
           } else {
             stackIn_38_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_37_0), ((StringBuilder) (Object) stackIn_37_1).append(stackIn_38_2).append(',').append(param1).append(')').toString());
         }
     }
 
@@ -143,7 +143,7 @@ final class FishRainSpecial extends SpecialOrder {
           stackIn_15_1 = ow.field_n;
           stackIn_15_2 = 530;
           stackIn_15_3 = 446;
-          if (!lfa.field_l.field_T) {
+          if (!CrossedSineBandsOperator.field_l.field_T) {
             stackIn_16_4 = 16777215;
           } else {
             stackIn_16_4 = 16699649;
@@ -183,7 +183,7 @@ final class FishRainSpecial extends SpecialOrder {
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2_ref = decompiledCaughtException;
-          throw pe.wrapException((Throwable) ((Object) var2_ref), "eb.C(" + param0 + ',' + param1 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) var2_ref), "eb.C(" + param0 + ',' + param1 + ')');
         }
     }
 

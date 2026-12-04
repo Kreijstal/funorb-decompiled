@@ -29,7 +29,7 @@ final class uw extends DualLinkNode {
           var1.drawHalfSize(0, 0);
           db.b(78);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "uw.B(" + param0 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uw.B(" + param0 + ')');
         }
     }
 
@@ -70,7 +70,7 @@ final class uw extends DualLinkNode {
         try {
           this.field_n = param0;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "uw.<init>(" + (param0 != null ? "{...}" : "null") + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uw.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }
     }
 

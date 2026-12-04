@@ -79,7 +79,7 @@ final class cc {
           } else {
             stackIn_12_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_8_0), ((StringBuilder) (Object) stackIn_11_1).append(stackIn_12_2).append(')').toString());
         }
     }
 
@@ -178,7 +178,7 @@ final class cc {
             }
             var14Lifetime2 = stackIn_18_0;
             var15 = param7 * var62[var13] - (-(param2 * var63[var13]) - param6 * var61[var13]) >> 8;
-            stackIn_20_0 = qk.field_m;
+            stackIn_20_0 = EdgeDetectOperator.field_m;
             if (var15 >= 0) {
               stackIn_21_1 = var15;
             } else {
@@ -278,7 +278,7 @@ final class cc {
           } else {
             stackIn_56_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_55_0), ((StringBuilder) (Object) stackIn_55_1).append(stackIn_56_2).append(',').append(param5).append(',').append(param6).append(',').append(param7).append(')').toString());
         }
     }
 
@@ -299,7 +299,7 @@ final class cc {
           oea.field_q = new DiskCacheWorker(param5);
           ga.field_c = new ArchiveSourceManager(HomingMissileAnimation.field_G, oea.field_q);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "cc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "cc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 

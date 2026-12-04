@@ -45,7 +45,7 @@ final class rea extends IntrusiveNode {
             if (var8 > 256) {
               var8 = 256;
             }
-            qna.field_l[var7.field_i].drawWithOpacity((int)var7.field_m + param2 - 128, param5 + ((int)var7.field_l - 64 - 16), 4 * var7.field_n);
+            NormalMapOperator.field_l[var7.field_i].drawWithOpacity((int)var7.field_m + param2 - 128, param5 + ((int)var7.field_l - 64 - 16), 4 * var7.field_n);
             var7 = (rea) (param0.nextForward(0));
           }
           return;
@@ -59,7 +59,7 @@ final class rea extends IntrusiveNode {
           } else {
             stackIn_10_2 = "{...}";
           }
-          throw pe.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) stackIn_9_0), ((StringBuilder) (Object) stackIn_9_1).append(stackIn_10_2).append(',').append(param1).append(',').append(param2).append(',').append(param3).append(',').append(param4).append(',').append(param5).append(')').toString());
         }
     }
 

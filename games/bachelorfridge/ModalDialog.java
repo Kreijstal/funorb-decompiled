@@ -15,7 +15,7 @@ abstract class ModalDialog extends WidgetContainer {
           this.field_E = 0;
           this.field_C = false;
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "vf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "vf.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
@@ -91,46 +91,46 @@ abstract class ModalDialog extends WidgetContainer {
           }
           return;
         }
-        if (null == lfa.field_u) {
-          lfa.field_u = new Sprite(this.width, this.height);
-          bu.a(0, lfa.field_u);
+        if (null == CrossedSineBandsOperator.field_u) {
+          CrossedSineBandsOperator.field_u = new Sprite(this.width, this.height);
+          bu.a(0, CrossedSineBandsOperator.field_u);
           SoftwareRasterizer.clear();
           var5 = 42 % ((-20 - param0) / 54);
           this.drawDialogBackground(0, (byte) -109, 0);
           super.draw((byte) 43, -this.y - param1, param2, -param3 - this.x);
           db.b(110);
-          lfa.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
+          CrossedSineBandsOperator.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
           return;
         }
-        if (this.width > lfa.field_u.field_q) {
-          lfa.field_u = new Sprite(this.width, this.height);
-          bu.a(0, lfa.field_u);
+        if (this.width > CrossedSineBandsOperator.field_u.field_q) {
+          CrossedSineBandsOperator.field_u = new Sprite(this.width, this.height);
+          bu.a(0, CrossedSineBandsOperator.field_u);
           SoftwareRasterizer.clear();
           var5Lifetime1 = 42 % ((-20 - param0) / 54);
           this.drawDialogBackground(0, (byte) -109, 0);
           super.draw((byte) 43, -this.y - param1, param2, -param3 - this.x);
           db.b(110);
-          lfa.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
+          CrossedSineBandsOperator.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
           return;
         }
-        if (this.height > lfa.field_u.field_p) {
-          lfa.field_u = new Sprite(this.width, this.height);
-          bu.a(0, lfa.field_u);
+        if (this.height > CrossedSineBandsOperator.field_u.field_p) {
+          CrossedSineBandsOperator.field_u = new Sprite(this.width, this.height);
+          bu.a(0, CrossedSineBandsOperator.field_u);
           SoftwareRasterizer.clear();
           var5Lifetime2 = 42 % ((-20 - param0) / 54);
           this.drawDialogBackground(0, (byte) -109, 0);
           super.draw((byte) 43, -this.y - param1, param2, -param3 - this.x);
           db.b(110);
-          lfa.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
+          CrossedSineBandsOperator.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
           return;
         }
-        bu.a(0, lfa.field_u);
+        bu.a(0, CrossedSineBandsOperator.field_u);
         SoftwareRasterizer.clear();
         var5Lifetime3 = 42 % ((-20 - param0) / 54);
         this.drawDialogBackground(0, (byte) -109, 0);
         super.draw((byte) 43, -this.y - param1, param2, -param3 - this.x);
         db.b(110);
-        lfa.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
+        CrossedSineBandsOperator.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
     }
 
     final static void a(String param0, int param1, int param2, String param3, String param4, int param5) {
@@ -140,7 +140,7 @@ abstract class ModalDialog extends WidgetContainer {
           CranberrySpecial.a((byte) 105, var6);
           int var7 = -6 / ((70 - param2) / 45);
         } catch (RuntimeException runtimeException) {
-          throw pe.wrapException((Throwable) ((Object) runtimeException), "vf.EA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
+          throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "vf.EA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
         }
     }
 
