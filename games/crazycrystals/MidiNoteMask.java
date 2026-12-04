@@ -4,7 +4,7 @@
 final class MidiNoteMask extends IntrusiveNode {
     static boolean field_h;
     byte[] field_g;
-    static ra field_f;
+    static HuffmanDecoder field_f;
 
     MidiNoteMask(byte[] param0) {
         try {

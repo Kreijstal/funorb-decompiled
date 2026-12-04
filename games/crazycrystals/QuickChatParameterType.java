@@ -46,7 +46,7 @@ final class QuickChatParameterType {
 
     final static void configureMembershipPreviewLayout(RgbSprite param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8) {
         try {
-          wn.field_c = param4;
+          CheckboxIconRenderer.field_c = param4;
           MouseInputHandler.field_c = param0;
           if (param8 < 108) {
             QuickChatParameterType.clearSharedSoundAndChecksumReferences(5);
@@ -73,7 +73,7 @@ final class QuickChatParameterType {
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = 13 % ((-38 - param3) / 55);
-          if (gm.decodeArchivedSpriteSheet(param2, param0, true, param1)) {
+          if (ArchivedSpriteDecoder.decodeArchivedSpriteSheet(param2, param0, true, param1)) {
             stackIn_4_0 = OffsetSparkBurstOverlay.createFirstRgbSprite(true);
             return stackIn_4_0;
           }

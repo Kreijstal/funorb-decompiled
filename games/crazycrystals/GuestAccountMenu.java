@@ -170,7 +170,7 @@ final class GuestAccountMenu extends FrontendMenu {
           if (var12 != 0) {
             stackIn_77_0 = PlayerLevelStatistics.field_n;
           } else {
-            stackIn_77_0 = an.field_o[var5];
+            stackIn_77_0 = LevelMenuRow.field_o[var5];
           }
           var13 = stackIn_77_0;
           var14 = 1 + FriendlyFirePenalty.field_l.lineCount(var13, 191);
@@ -208,7 +208,7 @@ final class GuestAccountMenu extends FrontendMenu {
           }
         }
         if ((var6 & 4096) != 0) {
-          an.field_q.drawCentred(CampaignProgressRequest.field_i, 320, this.field_j, 8438015, -1);
+          LevelMenuRow.field_q.drawCentred(CampaignProgressRequest.field_i, 320, this.field_j, 8438015, -1);
         }
         if (rc.isOfflinePlayActive(param0 - 110)) {
           FriendlyFirePenalty.field_l.drawCentred(SingleSequencePlayerAnimation.field_f, 320, this.field_e, 16760896, -1);
@@ -352,7 +352,7 @@ final class GuestAccountMenu extends FrontendMenu {
           this.field_d[0] = (MenuControl) ((Object) new TextMenuButton(200, var4, 240, AccountServiceResult.field_a, 2));
         }
         if (null != this.field_t) {
-          this.field_d[1] = (MenuControl) ((Object) new TextMenuButton(200, var5, 240, gm.field_b, 2));
+          this.field_d[1] = (MenuControl) ((Object) new TextMenuButton(200, var5, 240, ArchivedSpriteDecoder.field_b, 2));
         }
         this.field_d[2] = (MenuControl) ((Object) new TextMenuButton(200, var6, 240, ag.field_a, 2));
         return;

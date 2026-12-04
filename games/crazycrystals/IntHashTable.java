@@ -8,7 +8,7 @@ final class IntHashTable {
     static int field_d;
     private int[] field_e;
 
-    final static int a(BitmapFont param0, String param1, int param2, int param3, String[] param4) {
+    final static int wrapTextToBalancedLines(BitmapFont param0, String param1, int param2, int param3, String[] param4) {
         int var9 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -114,7 +114,7 @@ final class IntHashTable {
         field_a = null;
     }
 
-    final static int a(int param0, CharSequence param1) {
+    final static int hashCp1252Text(int param0, CharSequence param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -182,8 +182,8 @@ final class IntHashTable {
           if (param0 != 28297) {
             field_d = -9;
           }
-          if (gm.decodeArchivedSpriteSheet(param3, param2, true, param1)) {
-            return ScoreTallyCountPhase.d(-128);
+          if (ArchivedSpriteDecoder.decodeArchivedSpriteSheet(param3, param2, true, param1)) {
+            return ScoreTallyCountPhase.takeFirstDecodedIndexedSprite(-128);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

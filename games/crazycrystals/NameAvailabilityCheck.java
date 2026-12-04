@@ -39,7 +39,7 @@ final class NameAvailabilityCheck {
         field_b = null;
         if (param0) {
           ResourceArchive var2 = (ResourceArchive) null;
-          NameAvailabilityCheck.a(-15, (ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null);
+          NameAvailabilityCheck.loadCommonInterfaceAssets(-15, (ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null);
         }
     }
 
@@ -67,7 +67,7 @@ final class NameAvailabilityCheck {
         return this.field_d;
     }
 
-    final static void a(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
+    final static void loadCommonInterfaceAssets(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
         RgbSprite var17 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -86,14 +86,14 @@ final class NameAvailabilityCheck {
         int var8Lifetime1;
         int var9Lifetime1;
         try {
-          gk.field_d = FullscreenNoticeType.loadNamedRgbSprites(param0 - 5, "frame_top", "commonui", param2);
+          RadialSelectorRenderer.field_d = FullscreenNoticeType.loadNamedRgbSprites(param0 - 5, "frame_top", "commonui", param2);
           ArchiveLoadTask.field_g = FullscreenNoticeType.loadNamedRgbSprites(-1, "frame_bottom", "commonui", param2);
           PauseMenu.field_f = ArchiveRequest.loadNamedRgbSprite("jagex_logo_grey", param2, 10, "commonui");
           ValidationStatusIcon.field_B = FullscreenNoticeType.loadNamedRgbSprites(-1, "button", "commonui", param2);
           ao.field_b = LevelProgressUpdate.loadNamedSpriteSet("validation", "commonui", param2, false);
-          BombClearingBonus.field_i = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo12", 17153));
-          AsyncUrlDownload.field_h = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14", 17153));
-          DelayedIncomingPacket.field_m = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14bold", 17153));
+          BombClearingBonus.field_i = (BitmapFont) ((Object) lj.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo12", 17153));
+          AsyncUrlDownload.field_h = (BitmapFont) ((Object) lj.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo14", 17153));
+          DelayedIncomingPacket.field_m = (BitmapFont) ((Object) lj.loadNamedBinaryBitmapFont(param2, "commonui", param3, "arezzo14bold", 17153));
           var17 = new RgbSprite(param1.getFileByName(7693, "", "button.gif"), (java.awt.Component) ((Object) DialogMessagePane.field_D));
           CachedArchiveSource.loadNamedIndexedSprite(param2, "commonui", (byte) -92, "dropdown");
           var5 = SafeTile.loadNamedIndexedSprites(param2, "screen_options", "commonui", false);
@@ -120,7 +120,7 @@ final class NameAvailabilityCheck {
             }
           }
           var9Lifetime1 = var17.field_u;
-          hd.a(false);
+          hd.pushRasterState(false);
           var17.bindAsRenderTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d);
           var15 = new RgbSprite(var9Lifetime1, var9Lifetime1);
@@ -133,7 +133,7 @@ final class NameAvailabilityCheck {
           var12 = new RgbSprite(var17.field_l - 2 * var9Lifetime1, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           ValidationStatusIcon.field_B = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "e.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');

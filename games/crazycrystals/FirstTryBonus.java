@@ -4,7 +4,7 @@
 final class FirstTryBonus extends ScoreModifier {
     static RgbSprite[][] field_g;
 
-    final static void a(int param0) {
+    final static void readAchievementAndProgressResponse(int param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -95,7 +95,7 @@ final class FirstTryBonus extends ScoreModifier {
           return ImageProducerRasterBuffer.field_i;
         }
         if (param0 != -20) {
-          FirstTryBonus.a(-107);
+          FirstTryBonus.readAchievementAndProgressResponse(-107);
         }
         return (java.applet.Applet) ((Object) BoundedRandomAccessFile.field_h);
     }

@@ -24,7 +24,7 @@ final class WidgetStateStyle {
         return this;
     }
 
-    final static void a(int param0, LevelProgressUpdate param1, byte param2) {
+    final static void writeLevelProgressUpdate(int param0, LevelProgressUpdate param1, byte param2) {
         CipherPacketBuffer var5 = tp.field_f;
         var5.writeCipheredByte(8, param0);
         var5.position = var5.position + 1;

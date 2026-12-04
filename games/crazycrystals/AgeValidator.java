@@ -30,7 +30,7 @@ final class AgeValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3_int = SpiderCountStep.a(param1 ^ -30, var5);
+          var3_int = SpiderCountStep.parseDecimalInteger(param1 ^ -30, var5);
           if (var3_int > 0 &&
             var3_int <= 130) {
             if (param1 == -122) {
@@ -58,10 +58,10 @@ final class AgeValidator extends TextFieldValidator {
 
     final static RgbSprite[] a(int param0, int param1, byte param2, int param3, int param4) {
         if (param2 == -70) {
-          return rc.a(3, 1, param1, param3, 1, param0, param4, param2 ^ -3020, 1);
+          return rc.createShadedNineSliceFrame(3, 1, param1, param3, 1, param0, param4, param2 ^ -3020, 1);
         }
         field_j = (String) null;
-        return rc.a(3, 1, param1, param3, 1, param0, param4, param2 ^ -3020, 1);
+        return rc.createShadedNineSliceFrame(3, 1, param1, param3, 1, param0, param4, param2 ^ -3020, 1);
     }
 
     final static String substituteIndexedPlaceholders(String[] args, String param1, int param2) {
@@ -116,7 +116,7 @@ final class AgeValidator extends TextFieldValidator {
                 continue;
               }
               var5++;
-              var8 = SpiderCountStep.a(param2 ^ 103, (CharSequence) ((Object) var7_ref_String));
+              var8 = SpiderCountStep.parseDecimalInteger(param2 ^ 103, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (args[var8].length() + (var6_int - var5));
               continue;
             }
@@ -154,7 +154,7 @@ final class AgeValidator extends TextFieldValidator {
               continue;
             }
             var5Lifetime1++;
-            var10 = SpiderCountStep.a(100, (CharSequence) ((Object) var9));
+            var10 = SpiderCountStep.parseDecimalInteger(100, (CharSequence) ((Object) var9));
             discarded$0 = var6.append(param1.substring(var7, var8Lifetime1));
             var7 = var5Lifetime1;
             discarded$1 = var6.append(args[var10]);

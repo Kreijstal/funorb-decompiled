@@ -34,9 +34,9 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         this.field_G.field_t = BallRevealStep.field_k;
         this.field_G.setFieldValidator(true, new AccountNameAvailabilityValidator(this.field_G));
         this.field_B.field_x = false;
-        this.field_B.field_i = (WidgetRenderer) ((Object) new ve());
-        this.field_C.field_i = (WidgetRenderer) ((Object) new ok());
-        this.field_G.field_i = (WidgetRenderer) ((Object) new wc(10000536));
+        this.field_B.field_i = (WidgetRenderer) ((Object) new TintedFrameButtonRenderer());
+        this.field_C.field_i = (WidgetRenderer) ((Object) new TextLinkRenderer());
+        this.field_G.field_i = (WidgetRenderer) ((Object) new BorderedTextFieldRenderer(10000536));
         int var3 = 20;
         int var4 = 4;
         var2.setBounds(50, 20, var3, 270, (byte) -52);
@@ -191,7 +191,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!gm.decodeArchivedSpriteSheet(param2, param3, true, param1)) {
+          if (!ArchivedSpriteDecoder.decodeArchivedSpriteSheet(param2, param3, true, param1)) {
             return null;
           }
           if (param0) {

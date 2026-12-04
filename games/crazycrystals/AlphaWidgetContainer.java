@@ -29,24 +29,24 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         if (param1 <= -12) {
           PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, var6);
           this.field_w.drawWidget(0, (byte) -121, 0, param3);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           var6.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_z);
           return;
         }
         this.drawWidget(75, (byte) 112, 48, 106);
         PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, var6);
         this.field_w.drawWidget(0, (byte) -121, 0, param3);
-        QuickChatPhraseRepository.a(1);
+        QuickChatPhraseRepository.popRasterState(1);
         var6.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_z);
     }
 
-    final static void a(int param0, int param1) {
+    final static void selectLocalizedLoadingMessages(int param0, int param1) {
         hd.field_b = CampaignLevel.field_f[param0];
         ModelMesh.field_h = StandardContentDialog.field_fb[param0];
         if (param1 > -24) {
           return;
         }
-        ge.field_a = gk.field_k[param0];
+        ge.field_a = RadialSelectorRenderer.field_k[param0];
     }
 
     AlphaWidgetContainer(UiWidget param0) {

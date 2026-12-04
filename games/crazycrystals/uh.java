@@ -20,7 +20,7 @@ final class uh extends EncodedNameLoginCredentials {
         super(param0, param1);
     }
 
-    final static String a(byte[] param0, int param1, int param2, int param3) {
+    final static String decodeLegacyUtf8Text(byte[] param0, int param1, int param2, int param3) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;

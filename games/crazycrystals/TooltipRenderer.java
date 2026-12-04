@@ -71,7 +71,7 @@ final class TooltipRenderer {
         int var7_int = 0;
         StyledWidgetRenderer var6 = null;
         StyledWidgetRenderer var7 = null;
-        gk discarded$0 = null;
+        RadialSelectorRenderer discarded$0 = null;
         MarkedValueWidgetRenderer discarded$1 = null;
         StyledWidgetRenderer var8 = null;
         RgbSprite[] var9 = null;
@@ -102,9 +102,9 @@ final class TooltipRenderer {
           this.field_f = -1;
           var4.field_e = 15658734;
           this.field_c = 15658734;
-          var4.createStateStyle((byte) -127, 0).setTextColor(15658734, -46).setFrameSprites(60, NanoFrameTimer.a(10066329, 7829367, 8947848, (byte) 127));
-          var4.createStateStyle((byte) 61, 1).setFrameSprites(33, NanoFrameTimer.a(10066329, 13421772, 11184810, (byte) 127));
-          var4.createStateStyle((byte) -13, 3).setFrameSprites(24, NanoFrameTimer.a(7829367, 10066329, 8947848, (byte) 127)).setHorizontalContentOffset(-123, 1).setVerticalContentOffset(-64, 1);
+          var4.createStateStyle((byte) -127, 0).setTextColor(15658734, -46).setFrameSprites(60, NanoFrameTimer.createSolidPanelFrame(10066329, 7829367, 8947848, (byte) 127));
+          var4.createStateStyle((byte) 61, 1).setFrameSprites(33, NanoFrameTimer.createSolidPanelFrame(10066329, 13421772, 11184810, (byte) 127));
+          var4.createStateStyle((byte) -13, 3).setFrameSprites(24, NanoFrameTimer.createSolidPanelFrame(7829367, 10066329, 8947848, (byte) 127)).setHorizontalContentOffset(-123, 1).setVerticalContentOffset(-64, 1);
           var5 = new RgbSprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -122,11 +122,11 @@ final class TooltipRenderer {
           var7.setFrameSpritesForStates(Spider.createSolidPanelFrame(127, 8947848), 0);
           var7.createStateStyle((byte) 101, 1).setFrameSprites(44, Spider.createSolidPanelFrame(-90, 11184810)).setTextColor(2236962, -48);
           this.field_i = (WidgetRenderer) ((Object) new CheckboxRenderer(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new gk(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$0 = new RadialSelectorRenderer(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new MarkedValueWidgetRenderer(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StyledWidgetRenderer();
           var17.copyStyleTo((byte) 119, var8);
-          var8.createStateStyle((byte) 8, 0).setFrameSprites(105, NanoFrameTimer.a(7829367, 10066329, 15658734, (byte) 127)).setTextColor(1118481, -51).setTextShadowColor(-1, 0);
+          var8.createStateStyle((byte) 8, 0).setFrameSprites(105, NanoFrameTimer.createSolidPanelFrame(7829367, 10066329, 15658734, (byte) 127)).setTextColor(1118481, -51).setTextShadowColor(-1, 0);
           var8.createStateStyle((byte) -3, 4).setResetBeforeApplying(false, true).setFrameSprites(69, var5);
           this.field_q = (WidgetRenderer) ((Object) var8);
           var9 = new RgbSprite[9];
@@ -229,8 +229,8 @@ final class TooltipRenderer {
           var11 = 1;
           if (var8 < var9 ||
             param0.indexOf("<br>") != -1) {
-            if (nk.field_h == null) {
-              nk.field_h = new String[16];
+            if (TextMenuLabel.field_h == null) {
+              TextMenuLabel.field_h = new String[16];
             }
             if (var8 >= var9) {
               var12 = var8;
@@ -238,11 +238,11 @@ final class TooltipRenderer {
               var13 = var9 / var8;
               var12 = (var13 + var9 % var8 - 1) / var13 * 2 + var8;
             }
-            var11Lifetime1 = this.field_m.wrapText(param0, new int[]{var12}, nk.field_h);
+            var11Lifetime1 = this.field_m.wrapText(param0, new int[]{var12}, TextMenuLabel.field_h);
             var9 = 0;
             var10 = var10 + var7 * (var11Lifetime1 - 1);
             for (var13Lifetime2 = 0; var11Lifetime1 > var13Lifetime2; var13Lifetime2++) {
-              var14 = this.field_m.stringWidth(nk.field_h[var13Lifetime2]);
+              var14 = this.field_m.stringWidth(TextMenuLabel.field_h[var13Lifetime2]);
               if (var14 > var9) {
                 var9 = var14;
               }

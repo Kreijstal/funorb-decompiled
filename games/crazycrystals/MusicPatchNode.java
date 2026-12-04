@@ -61,7 +61,7 @@ final class MusicPatchNode extends IntrusiveNode {
               var3_int = 1;
               DisplayMode.field_f = false;
             }
-            ContentTransitionDialog.drawStartupProgressBar(SpiderRevealStep.d(-3), param2 + 60, MatchingFieldValidator.e((byte) -110), cf.field_e, var3_int != 0);
+            ContentTransitionDialog.drawStartupProgressBar(SpiderRevealStep.getStartupLoadingStatusText(-3), param2 + 60, MatchingFieldValidator.getCommonUiLoadProgress((byte) -110), cf.field_e, var3_int != 0);
             return;
           }
           if (!SparkBurstTileOverlay.hasStartupLogoIntroElapsed(250)) {
@@ -71,7 +71,7 @@ final class MusicPatchNode extends IntrusiveNode {
             return;
           }
           if (0 != hp.field_s) {
-            to.a(0, param1);
+            to.drawLoadingFrameToCanvas(0, param1);
             return;
           }
           AccountRegistrationPanel.a(param0, (byte) 107, false);
@@ -92,7 +92,7 @@ final class MusicPatchNode extends IntrusiveNode {
     }
 
     final static void e(int param0) {
-        dj.field_t = false;
+        InheritableUiStyle.field_t = false;
         ne.field_d = false;
         rc.setPendingAccountMenuAction(-25537, -1);
         lc.field_c = SocketConnector.field_e;
@@ -123,7 +123,7 @@ final class MusicPatchNode extends IntrusiveNode {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!gm.decodeArchivedSpriteSheet(param3, param1, true, param0)) {
+          if (!ArchivedSpriteDecoder.decodeArchivedSpriteSheet(param3, param1, true, param0)) {
             return null;
           }
           if (param2 == -11) {

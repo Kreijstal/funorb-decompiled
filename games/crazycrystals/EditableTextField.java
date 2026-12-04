@@ -525,7 +525,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_7_0 = var1_int;
             return stackIn_7_0;
           }
-          if (dj.field_t) {
+          if (InheritableUiStyle.field_t) {
             stackIn_11_0 = 3;
             return stackIn_11_0;
           }
@@ -533,7 +533,7 @@ class EditableTextField extends InteractiveWidget {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
-          if (!gk.field_e.isComplete(param0 - 75)) {
+          if (!RadialSelectorRenderer.field_e.isComplete(param0 - 75)) {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }

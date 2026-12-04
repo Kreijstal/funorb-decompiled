@@ -27,15 +27,15 @@ final class ge {
         Throwable decompiledCaughtException = null;
         var1_ref = uf.field_c;
         synchronized (var1_ref) {
-          if (WhirlpoolHasher.field_g == td.field_d) {
+          if (WhirlpoolHasher.field_g == StartupProgressState.field_d) {
             return false;
           }
           if (param0 > -1) {
             field_a = (String) null;
           }
-          WallTile.field_q = MainMenu.field_o[td.field_d];
-          LaserHubTile.field_p = tp.field_i[td.field_d];
-          td.field_d = td.field_d + 1 & 127;
+          WallTile.field_q = MainMenu.field_o[StartupProgressState.field_d];
+          LaserHubTile.field_p = tp.field_i[StartupProgressState.field_d];
+          StartupProgressState.field_d = StartupProgressState.field_d + 1 & 127;
           stackIn_7_0 = true;
         }
         return stackIn_7_0;

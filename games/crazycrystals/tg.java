@@ -8,16 +8,16 @@ final class tg {
     static String field_a;
     static byte[][] field_e;
 
-    final static void a(float param0, String param1, byte param2, boolean param3) {
+    final static void drawStartupProgressDialog(float param0, String param1, byte param2, boolean param3) {
         try {
           if (param2 != -41) {
             field_a = (String) null;
           }
-          if (td.field_b == null) {
-            td.field_b = new ProgressDialog(LastCrystalBonus.field_g, ValidatedTextField.field_T);
-            LastCrystalBonus.field_g.showDialog(param2 ^ 3223, td.field_b);
+          if (StartupProgressState.field_b == null) {
+            StartupProgressState.field_b = new ProgressDialog(LastCrystalBonus.field_g, ValidatedTextField.field_T);
+            LastCrystalBonus.field_g.showDialog(param2 ^ 3223, StartupProgressState.field_b);
           }
-          td.field_b.setProgress(8405024, param3, param0, param1);
+          StartupProgressState.field_b.setProgress(8405024, param3, param0, param1);
           SoftwareRasterizer.clearRaster();
           d.a((byte) -75, true);
         } catch (RuntimeException runtimeException) {
@@ -92,7 +92,7 @@ final class tg {
             var61 = var45.field_o;
             ScoreModifier.bucketModelFaceIndices(-17512, 0, var61, to.field_b, 0);
           } else {
-            FallingTileEntity.h(-30693);
+            FallingTileEntity.compactMeshDepthBuckets(-30693);
           }
           var55 = new int[param6.field_D];
           var50 = var55;

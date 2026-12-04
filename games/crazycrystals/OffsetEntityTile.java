@@ -12,7 +12,7 @@ final class OffsetEntityTile extends TileOverlay {
     static String field_u;
     static java.security.SecureRandom field_s;
 
-    private final void a(int param0, int param1, PuzzleTile[][] param2, int param3, PuzzleTile param4) {
+    private final void replaceUnderlyingEntityInBoard(int param0, int param1, PuzzleTile[][] param2, int param3, PuzzleTile param4) {
         TileOverlay var6 = null;
         int var7 = 0;
         RuntimeException stackIn_12_0 = null;
@@ -68,14 +68,14 @@ final class OffsetEntityTile extends TileOverlay {
         return stackIn_6_0;
     }
 
-    final static void a(BitmapFont param0, BitmapFont param1, int param2, int param3) {
+    final static void configureOverlayFonts(BitmapFont param0, BitmapFont param1, int param2, int param3) {
         try {
           LoginPanel.field_L = param3;
           SurvivalBonus.field_m = param0;
           int var4_int = 37 / ((param2 - 58) / 47);
           BouncyBall.field_F = param1;
           TextMenuButton.a(SoftwareRasterizer.field_l / 2, -20, SoftwareRasterizer.field_d / 2);
-          DelayedIncomingPacket.a(param0.field_u + param0.field_A, param1.field_A, param0.field_A, param1.field_A + param1.field_u, (byte) -16);
+          DelayedIncomingPacket.setOverlayLineMetrics(param0.field_u + param0.field_A, param1.field_A, param0.field_A, param1.field_A + param1.field_u, (byte) -16);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sl.BA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
@@ -197,7 +197,7 @@ final class OffsetEntityTile extends TileOverlay {
           if (var9 == this.field_o) {
             return (PuzzleTile) (this);
           }
-          this.a(param1, param2, param3, 12, var9);
+          this.replaceUnderlyingEntityInBoard(param1, param2, param3, 12, var9);
           stackIn_16_0 = this.field_l;
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -250,7 +250,7 @@ final class OffsetEntityTile extends TileOverlay {
           if (param2) {
             var6 = this.field_o.onMovingEntityLaserHit(param3, param0.field_a, param0.field_c, param0.field_b, true);
             if (this.field_o != var6) {
-              this.a(param0.field_c, param0.field_b, param3, 12, var6);
+              this.replaceUnderlyingEntityInBoard(param0.field_c, param0.field_b, param3, 12, var6);
               stackIn_8_0 = this.field_l;
               return stackIn_8_0;
             }
@@ -376,7 +376,7 @@ final class OffsetEntityTile extends TileOverlay {
         int var9 = 0;
         if (this.field_p &&
           this.field_o.field_s >= 0) {
-          var10 = jf.a(SoftwareRasterizer.field_j, param4, 0, param4 + param1 * 2, SoftwareRasterizer.field_b);
+          var10 = RasterClipManager.a(SoftwareRasterizer.field_j, param4, 0, param4 + param1 * 2, SoftwareRasterizer.field_b);
           if (var10 == null) {
             return;
           }
@@ -460,7 +460,7 @@ final class OffsetEntityTile extends TileOverlay {
           this.field_l = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -126, param5, param6);
           if (param4 > -87) {
             var9 = (BitmapFont) null;
-            OffsetEntityTile.a((BitmapFont) null, (BitmapFont) null, -42, -91);
+            OffsetEntityTile.configureOverlayFonts((BitmapFont) null, (BitmapFont) null, -42, -91);
           }
           if (param1 == this.field_o) {
             return (PuzzleTile) (this);
@@ -470,7 +470,7 @@ final class OffsetEntityTile extends TileOverlay {
             !(this.field_o.field_p * param1.field_p > param1.field_p * this.field_o.field_m + this.field_o.field_p * param1.field_m)) {
             var10 = this.field_o.onMovingEntityCollision(param0, param2 + param5 - this.field_o.field_o, param6, -31135, -this.field_o.field_s + (param0 + param3), param2, param1);
             if (this.field_o != var10) {
-              this.a(param3 + param0, param5 + param2, param6, 12, var10);
+              this.replaceUnderlyingEntityInBoard(param3 + param0, param5 + param2, param6, 12, var10);
               stackIn_13_0 = this.field_l;
               return stackIn_13_0;
             }
@@ -589,7 +589,7 @@ final class OffsetEntityTile extends TileOverlay {
         field_r = null;
         if (!param0) {
           BitmapFont var2 = (BitmapFont) null;
-          OffsetEntityTile.a((BitmapFont) null, (BitmapFont) null, 111, 59);
+          OffsetEntityTile.configureOverlayFonts((BitmapFont) null, (BitmapFont) null, 111, 59);
         }
     }
 
@@ -653,7 +653,7 @@ final class OffsetEntityTile extends TileOverlay {
           if (var7 == this.field_o) {
             return (PuzzleTile) (this);
           }
-          this.a(param0, param1, param2, 12, var7);
+          this.replaceUnderlyingEntityInBoard(param0, param1, param2, 12, var7);
           stackIn_6_0 = this.field_l;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

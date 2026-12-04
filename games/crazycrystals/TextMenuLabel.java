@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class nk extends MenuControl {
+class TextMenuLabel extends MenuControl {
     static String field_m;
     static String[] field_h;
     static PcmSample field_j;
@@ -83,7 +83,7 @@ class nk extends MenuControl {
         }
     }
 
-    nk(int param0, int param1, String param2, int param3) {
+    TextMenuLabel(int param0, int param1, String param2, int param3) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;

@@ -75,7 +75,7 @@ final class rg {
 
     final static void a(String param0, int param1, int param2) {
         int var3_int = 0;
-        dj.field_t = false;
+        InheritableUiStyle.field_t = false;
         if (param2 != -257) {
           return;
         }

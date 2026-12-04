@@ -9,7 +9,7 @@ final class SpiderCountStep extends SpiderTallyStep {
     static PcmSample field_m;
     static String field_j;
 
-    final static int a(int param0, CharSequence param1) {
+    final static int parseDecimalInteger(int param0, CharSequence param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         int stackIn_3_0 = 0;
@@ -20,7 +20,7 @@ final class SpiderCountStep extends SpiderTallyStep {
         try {
           if (param0 != 100) {
             var3 = (CharSequence) null;
-            SpiderCountStep.a(92, (CharSequence) null);
+            SpiderCountStep.parseDecimalInteger(92, (CharSequence) null);
           }
           stackIn_3_0 = ContentTransitionDialog.parseIntInRadix(param1, 10, (byte) -76, true);
           return stackIn_3_0;

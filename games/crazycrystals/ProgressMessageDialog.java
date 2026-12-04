@@ -87,7 +87,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             } else {
               if (6 != param0) {
                 if (param0 == 9) {
-                  var6.addListenerButton(nk.field_k, (WidgetEventListener) (this), 52);
+                  var6.addListenerButton(TextMenuLabel.field_k, (WidgetEventListener) (this), 52);
                 }
               } else {
                 var6.addActionButton(ValidationStatusIcon.field_C, (byte) -124, 9);
@@ -239,7 +239,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           RasterClipSnapshot.showLoginFormInAccountDialog((byte) -12);
         } else {
           if (this.field_db) {
-            DelayedIncomingPacket.a((byte) -103);
+            DelayedIncomingPacket.reopenLoginFormWithRetainedName((byte) -103);
           }
         }
         if (param0 <= -9) {

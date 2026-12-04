@@ -23,8 +23,8 @@ final class ao {
         try {
           var1 = uf.field_c;
           synchronized (var1) {
-            td.field_d = WhirlpoolHasher.field_g;
-            jf.field_a = jf.field_a + 1;
+            StartupProgressState.field_d = WhirlpoolHasher.field_g;
+            RasterClipManager.field_a = RasterClipManager.field_a + 1;
             if (param0 >= -32) {
               return;
             }

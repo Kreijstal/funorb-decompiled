@@ -23,7 +23,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         return null;
     }
 
-    final static String a(int param0, DataInputStream param1) throws IOException {
+    final static String readVersionedString(int param0, DataInputStream param1) throws IOException {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -47,7 +47,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             stackIn_6_0 = ResourceArchive.decodeLegacyUtf8((byte) 109, var4);
             return stackIn_6_0;
           }
-          stackIn_4_0 = EncodedNameLoginCredentials.a((byte) -80, var4);
+          stackIn_4_0 = EncodedNameLoginCredentials.decodeCp1252Text((byte) -80, var4);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -99,11 +99,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
     }
 
-    final static void a(ResourceArchive param0, int param1) {
+    final static void loadLevelLostSound(ResourceArchive param0, int param1) {
         try {
           if (param1 != 18180) {
             ResourceArchive var3 = (ResourceArchive) null;
-            ValidationStatusIcon.a((ResourceArchive) null, 6);
+            ValidationStatusIcon.loadLevelLostSound((ResourceArchive) null, 6);
           }
           hb.field_k = VorbisSample.loadByName(param0, "initialset", "level-lost").decodeAllToPcm();
         } catch (RuntimeException runtimeException) {
@@ -196,7 +196,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
           }
           var22.drawRotatedAbout(112, 144, var22.field_n << 4, var22.field_o << 4, -this.field_D << 10, 4096);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           ImageProducerRasterBuffer.field_l.drawAdditive(-var22.field_n + var5, -var22.field_o + var6, 256);
           return;
         }
@@ -216,7 +216,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, ImageProducerRasterBuffer.field_l);
           }
           var15.drawRotatedAbout(112, 144, var15.field_n << 4, var15.field_o << 4, -this.field_D << 10, 4096);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           ImageProducerRasterBuffer.field_l.drawAdditive(-var15.field_n + var5, -var15.field_o + var6, 256);
           return;
         }
@@ -247,7 +247,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, ImageProducerRasterBuffer.field_l);
         }
         var16.drawRotatedAbout(112, 144, var16.field_n << 4, var16.field_o << 4, -this.field_D << 10, 4096);
-        QuickChatPhraseRepository.a(1);
+        QuickChatPhraseRepository.popRasterState(1);
         ImageProducerRasterBuffer.field_l.drawAdditive(-var16.field_n + var5, -var16.field_o + var6, 256);
     }
 

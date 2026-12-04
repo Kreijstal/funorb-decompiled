@@ -47,7 +47,7 @@ abstract class SpriteGeometry extends DualLinkNode {
         return null;
     }
 
-    final static RgbSprite a(int param0, int param1, int param2) {
+    final static RgbSprite createSolidSquareSprite(int param0, int param1, int param2) {
         RgbSprite var6 = null;
         RgbSprite var3 = null;
         int var4 = 0;

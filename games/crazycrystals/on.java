@@ -30,7 +30,7 @@ final class on {
           }
           FirstCrystalCountStep.field_k.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "on.A(" + param0 + ')');
         }

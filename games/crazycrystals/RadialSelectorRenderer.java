@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gk implements WidgetRenderer {
+final class RadialSelectorRenderer implements WidgetRenderer {
     private int field_f;
     private int field_b;
     static NameAvailabilityCheck field_e;
@@ -87,12 +87,12 @@ final class gk implements WidgetRenderer {
           field_d = null;
           return;
         }
-        gk.clearStaticReferences(-93);
+        RadialSelectorRenderer.clearStaticReferences(-93);
         field_j = null;
         field_d = null;
     }
 
-    gk(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    RadialSelectorRenderer(BitmapFont param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
           this.field_g = param1;
           this.field_f = param5;

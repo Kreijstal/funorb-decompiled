@@ -43,7 +43,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 16 | (var8 | var8 << 8));
           }
         }
-        QuickChatPhraseRepository.a(1);
+        QuickChatPhraseRepository.popRasterState(1);
         return var3;
     }
 
@@ -192,7 +192,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(this.field_v + var7, var6, this.field_v, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(-this.field_v + var7, var6, this.field_v, var12Lifetime1);
         }
-        QuickChatPhraseRepository.a(1);
+        QuickChatPhraseRepository.popRasterState(1);
         return var14;
     }
 
@@ -216,13 +216,13 @@ final class StripedProgressWidget extends UiWidget {
           for (var6 = -this.field_I + param3; var6 < var5_int; var6 = var6 + param1.field_l) {
             param1.draw(var6, param2);
           }
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           if (this.field_z.field_l + param3 >= SoftwareRasterizer.field_c) {
             PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, this.field_D);
             param1.draw(-this.field_I, 0);
             param1.draw(2 * this.field_v - this.field_I, 0);
             this.field_B.drawMultiply(0, 0);
-            QuickChatPhraseRepository.a(1);
+            QuickChatPhraseRepository.popRasterState(1);
             this.field_D.draw(param3, param2);
           }
           if (SoftwareRasterizer.field_g >= var5_int - this.field_z.field_l) {
@@ -232,7 +232,7 @@ final class StripedProgressWidget extends UiWidget {
             param1.draw(-var7, 0);
             param1.draw(-var7 + 2 * this.field_v, 0);
             this.field_z.drawMultiply(0, 0);
-            QuickChatPhraseRepository.a(1);
+            QuickChatPhraseRepository.popRasterState(1);
             this.field_D.draw(-this.field_z.field_l + var5_int, param2);
             return;
           }
@@ -264,7 +264,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_A < 65536) {
           qp.a((this.field_A * this.field_g >> 16) + var5, this.field_f + var6, var5 + this.field_g, (byte) 73, var6);
           this.drawStripeTexture((byte) 119, this.field_y[1], var6, var5);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
         }
     }
 

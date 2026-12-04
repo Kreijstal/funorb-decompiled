@@ -41,7 +41,7 @@ final class ResumeLoginMenu extends FrontendMenu {
         var11 = ArchiveIndex.field_o;
         stackIn_3_0 = (InteractiveWidget.field_y != 0);
         stackIn_6_1 = (null == this.field_i) ? false : true;
-        var3 = gm.a(stackIn_3_0, stackIn_6_1, true, 12184);
+        var3 = ArchivedSpriteDecoder.a(stackIn_3_0, stackIn_6_1, true, 12184);
         stackIn_9_0 = (InteractiveWidget.field_y != 0);
         stackIn_12_1 = (null == this.field_i) ? false : true;
         var4 = fp.a(stackIn_9_0, stackIn_12_1, true, (byte) -69);

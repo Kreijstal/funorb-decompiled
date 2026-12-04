@@ -10,7 +10,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
           if (null != IntrusiveDequeIterator.field_b) {
-            aq.field_s = 0;
+            PasswordFieldRenderer.field_s = 0;
             PlayerTileEntity.field_C = param0.getX();
             OffsetSparkBurstOverlay.field_s = param0.getY();
             ArchiveRequest.field_m = true;
@@ -29,7 +29,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (null != IntrusiveDequeIterator.field_b) {
-            aq.field_s = 0;
+            PasswordFieldRenderer.field_s = 0;
             FloatingScoreLabel.field_g = param0.getX();
             ValidationStatusIcon.field_I = param0.getY();
             lo.correctedCurrentTimeMillis((byte) -57);
@@ -75,7 +75,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (IntrusiveDequeIterator.field_b != null) {
-            aq.field_s = 0;
+            PasswordFieldRenderer.field_s = 0;
             PlayerTileEntity.field_C = -1;
             OffsetSparkBurstOverlay.field_s = -1;
             ArchiveRequest.field_m = true;
@@ -98,7 +98,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
           if (IntrusiveDequeIterator.field_b != null) {
-            aq.field_s = 0;
+            PasswordFieldRenderer.field_s = 0;
             PlayerTileEntity.field_C = param0.getX();
             OffsetSparkBurstOverlay.field_s = param0.getY();
             ArchiveRequest.field_m = true;
@@ -111,7 +111,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
           if (IntrusiveDequeIterator.field_b != null) {
-            aq.field_s = 0;
+            PasswordFieldRenderer.field_s = 0;
             PlayerTileEntity.field_C = param0.getX();
             OffsetSparkBurstOverlay.field_s = param0.getY();
             ArchiveRequest.field_m = true;
@@ -130,7 +130,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException var2 = null;
         try {
           if (null != IntrusiveDequeIterator.field_b) {
-            aq.field_s = 0;
+            PasswordFieldRenderer.field_s = 0;
             MenuOverlay.field_b = 0;
             ArchiveRequest.field_m = true;
             var2_int = param0.getModifiers();
@@ -177,12 +177,12 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (param2 != 0) {
             return;
           }
-          OffsetEntityTile.a(param5, param8, 107, param18);
-          DelayedIncomingPacket.a(param20, param3, param4, param0, (byte) -16);
+          OffsetEntityTile.configureOverlayFonts(param5, param8, 107, param18);
+          DelayedIncomingPacket.setOverlayLineMetrics(param20, param3, param4, param0, (byte) -16);
           TextMenuButton.a(param7, -20, param1);
           PuzzleTile.a(param16, param15, param17, param13, param14, (byte) 104);
           AccountRequestState.a(param6, param12, 250, param9);
-          KeyboardInputHandler.a(param11, (byte) 118, param10, param19);
+          KeyboardInputHandler.setOverlayTextColors(param11, (byte) 118, param10, param19);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -266,7 +266,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         CharSequence var3;
         var2 = CrazyCrystals.field_B;
         ValidatedTextField.field_T = null;
-        dj.field_t = false;
+        InheritableUiStyle.field_t = false;
         if (param0 != 63) {
           var3 = (CharSequence) null;
           MouseInputHandler.a(-70, (CharSequence) null);
@@ -363,7 +363,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           SpiderTallyStep.field_h = true;
           SpatialSoundEffect.field_g = param1;
           if (SpatialSoundEffect.field_g == 0) {
-            var3_int = IntHashTable.a(SurvivalBonus.field_m, IntrusiveNodeHashTable.field_a, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+            var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, IntrusiveNodeHashTable.field_a, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = 3 + var3_int;
             ClientContextException.field_b = new int[var4];
             je.field_i = new String[var4];
@@ -382,7 +382,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ClientContextException.field_b[-1 + var4] = 1;
             sn.field_a[1] = 5;
           } else if (SpatialSoundEffect.field_g == 1) {
-            var3_int = IntHashTable.a(SurvivalBonus.field_m, IntrusiveNodeHashTable.field_a, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+            var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, IntrusiveNodeHashTable.field_a, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = var3_int + 2;
             ClientContextException.field_b = new int[var4];
             je.field_i = new String[var4];
@@ -400,9 +400,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           } else if (SpatialSoundEffect.field_g != 2) {
             if (3 == SpatialSoundEffect.field_g) {
               if (ResultScene.field_a.privilegedTasksEnabled) {
-                var3_int = IntHashTable.a(SurvivalBonus.field_m, WeightedCacheEntry.field_m, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+                var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, WeightedCacheEntry.field_m, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               } else {
-                var3_int = IntHashTable.a(SurvivalBonus.field_m, FullscreenStatusDialog.field_U, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+                var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, FullscreenStatusDialog.field_U, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               }
               var4 = var3_int + 2;
               ClientContextException.field_b = new int[var4];
@@ -419,7 +419,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               ClientContextException.field_b[-1 + var4] = 0;
               sn.field_a[0] = 5;
             } else if (SpatialSoundEffect.field_g == 4) {
-              var3_int = IntHashTable.a(SurvivalBonus.field_m, NameSuggestionsPanel.field_C, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+              var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, NameSuggestionsPanel.field_C, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               var4 = var3_int + 2;
               ClientContextException.field_b = new int[var4];
               je.field_i = new String[var4];
@@ -438,7 +438,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               if (SpatialSoundEffect.field_g != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = IntHashTable.a(SurvivalBonus.field_m, BallClearingBonus.field_i, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+              var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, BallClearingBonus.field_i, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               var4 = var3_int + 3;
               je.field_i = new String[var4];
               ClientContextException.field_b = new int[var4];
@@ -458,7 +458,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               sn.field_a[1] = 5;
             }
           } else {
-            var3_int = IntHashTable.a(SurvivalBonus.field_m, AgeValidator.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, rg.field_b, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+            var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, AgeValidator.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, rg.field_b, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(NetworkGameClient.field_y[var5])) {
@@ -474,7 +474,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 0, jl.field_a, 0, var4);
             lo.field_c = new String[-1 + var3_int - var4];
             ArrayBlockSupport.copyObjectRange(NetworkGameClient.field_y, 1 + var4, lo.field_c, 0, -1 + (-var4 + var3_int));
-            var3_int = IntHashTable.a(SurvivalBonus.field_m, AgeValidator.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ModelMesh.field_t, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
+            var3_int = IntHashTable.wrapTextToBalancedLines(SurvivalBonus.field_m, AgeValidator.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, ModelMesh.field_t, 3), -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(NetworkGameClient.field_y[var5])) {
@@ -574,7 +574,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               }
             }
           }
-          ri.field_a = ViewportSizingController.field_b + (var3_intLifetime1 - (var3_intLifetime1 >> 1));
+          DisplayModeCatalog.field_a = ViewportSizingController.field_b + (var3_intLifetime1 - (var3_intLifetime1 >> 1));
           gp.field_a = (field_a + SoundCache.field_c << 1) * DefaultTextWidgetRenderer.field_l.field_b;
           FullscreenNoticeType.field_c = -(var3_intLifetime1 >> 1) + ViewportSizingController.field_b;
           for (var4Lifetime2 = 0; var4Lifetime2 < je.field_i.length; var4Lifetime2++) {

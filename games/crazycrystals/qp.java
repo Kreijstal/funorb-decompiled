@@ -8,7 +8,7 @@ final class qp extends IntrusiveNode {
     static String[] field_g;
 
     final static void a(int param0, int param1, int param2, byte param3, int param4) {
-        hd.a(false);
+        hd.pushRasterState(false);
         SoftwareRasterizer.intersectClip(param0, param4, param2, param1);
         if (param3 != 73) {
           qp.a(90, 81, -14, (byte) -52, 17);

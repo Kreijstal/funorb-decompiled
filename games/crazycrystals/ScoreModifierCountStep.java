@@ -45,7 +45,7 @@ final class ScoreModifierCountStep extends ScoreModifierTallyStep {
           if (vj.field_a[var4_int] != null) {
             return false;
           }
-          td.a((float)param1, oi.field_b, false);
+          StartupProgressState.setStartupLoadingStatus((float)param1, oi.field_b, false);
           FadeOutTallyBoardPhase.field_g.renderClientFrame(param0 - 9384);
           while (var4_int < 23 * (1 + param2) >> 2) {
             array$0 = new RgbSprite[bp.field_c[var4_int]];

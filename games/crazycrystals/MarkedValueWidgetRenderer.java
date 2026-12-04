@@ -77,7 +77,7 @@ final class MarkedValueWidgetRenderer implements WidgetRenderer {
         LevelLostEntrancePhase.field_g = 0;
         LoginMethodToken.field_f = ByteArrayPoolSupport.field_b;
         FrontendMenu.field_a = 0;
-        wn.field_b = 0;
+        CheckboxIconRenderer.field_b = 0;
         AwtRasterBuffer.field_f = new MenuSelectionInput(2);
         AwtRasterBuffer.field_f.initializeSelection((byte) 41, param1, DequeWidgetContainer.a(param0, IsaacRandom.field_h, ScoreModifierCountStep.field_i), -1);
     }

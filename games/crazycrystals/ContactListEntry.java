@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ContactListEntry extends dj {
+final class ContactListEntry extends InheritableUiStyle {
     static int field_gb;
     String field_fb;
     static String field_bb;
@@ -80,7 +80,7 @@ final class ContactListEntry extends dj {
     }
 
     ContactListEntry() {
-        super(0L, (dj) null);
+        super(0L, (InheritableUiStyle) null);
     }
 
     static {

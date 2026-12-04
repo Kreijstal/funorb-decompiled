@@ -83,14 +83,14 @@ final class WhirlpoolHasher {
         }
         if (param0 != 18236) {
           var7 = (PlatformTaskDispatcher) null;
-          WhirlpoolHasher.a((PacketBuffer) null, -120, 88, (PlatformTaskDispatcher) null);
+          WhirlpoolHasher.decodeAndQueueReflectionCheck((PacketBuffer) null, -120, 88, (PlatformTaskDispatcher) null);
         }
         for (var2Lifetime3 = 0; var2Lifetime3 < 8; var2Lifetime3++) {
           this.field_h[var2Lifetime3] = SecondaryIntrusiveDeque.bitwiseXor(this.field_h[var2Lifetime3], SecondaryIntrusiveDeque.bitwiseXor(this.field_k[var2Lifetime3], this.field_n[var2Lifetime3]));
         }
     }
 
-    final static void a(PacketBuffer param0, int param1, int param2, PlatformTaskDispatcher param3) {
+    final static void decodeAndQueueReflectionCheck(PacketBuffer param0, int param1, int param2, PlatformTaskDispatcher param3) {
         try {
           int var6 = 0;
           int var12_int = 0;
@@ -411,7 +411,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static byte[] a(String param0, int param1) {
+    final static byte[] readLocalizedTextResource(String param0, int param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -529,7 +529,7 @@ final class WhirlpoolHasher {
             try {
               if (param0 > -46) {
                 var6 = (String) null;
-                WhirlpoolHasher.a((String) null, -38);
+                WhirlpoolHasher.readLocalizedTextResource((String) null, -38);
               }
               var7 = param2.getParameter("cookieprefix");
               var5 = var7;

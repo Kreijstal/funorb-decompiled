@@ -221,7 +221,7 @@ abstract class PositionedTileEntity extends TileOverlay {
           var7 = this.removeEntityFromTile(param4, param0, param2, 11460, param1);
           if (var7 != this &&
             (this.field_s | this.field_o) != 0) {
-            this.a(param1, param4, param0, (byte) -90);
+            this.removePositionedEntityProxy(param1, param4, param0, (byte) -90);
           }
           stackIn_5_0 = var7;
           return stackIn_5_0;
@@ -422,7 +422,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    final OffsetEntityTile a(int param0, PuzzleTile[][] param1, int param2, byte param3) {
+    final OffsetEntityTile removePositionedEntityProxy(int param0, PuzzleTile[][] param1, int param2, byte param3) {
         OffsetEntityTile stackIn_6_0 = null;
         OffsetEntityTile stackIn_11_0 = null;
         RuntimeException stackIn_15_0 = null;
@@ -555,7 +555,7 @@ abstract class PositionedTileEntity extends TileOverlay {
             }
             this.onLeavingTileSupport(param3, param1, -663, param0);
             var6 = this.field_l;
-            var7 = this.a(param3, param0, param1, (byte) -88);
+            var7 = this.removePositionedEntityProxy(param3, param0, param1, (byte) -88);
             this.field_l = param0[this.field_s + param1][this.field_o + param3];
             param0[this.field_s + param1][this.field_o + param3] = this.finishEntityMove(var7, param0, this.field_o, param1 + this.field_s, 17512, this.field_s, param3 + this.field_o);
             this.field_m = 0;
@@ -998,7 +998,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         if (this.field_s > 0) {
           return;
         }
-        RasterClipSnapshot var8 = jf.a(SoftwareRasterizer.field_j, param4, 0, param4 + 2 * param1, SoftwareRasterizer.field_b);
+        RasterClipSnapshot var8 = RasterClipManager.a(SoftwareRasterizer.field_j, param4, 0, param4 + 2 * param1, SoftwareRasterizer.field_b);
         if (var8 != null) {
           var9 = 2 * this.field_m * param1 / this.field_p;
           var10 = param2 * (this.field_m * 2) / this.field_p;

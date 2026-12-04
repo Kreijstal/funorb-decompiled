@@ -11,7 +11,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
     static int field_l;
     int field_j;
 
-    final static void a(byte param0) {
+    final static void reopenLoginFormWithRetainedName(byte param0) {
         String var2 = (String) null;
         LevelSelectionMenu.showLoginFormWithPrefill(dg.field_a, 114, (String) null);
         if (param0 >= -53) {
@@ -19,7 +19,7 @@ final class DelayedIncomingPacket extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4) {
+    final static void setOverlayLineMetrics(int param0, int param1, int param2, int param3, byte param4) {
         BouncyBall.field_w = param3;
         CampaignLevel.field_h = param1;
         ValidationStatusWidget.field_O = param0;

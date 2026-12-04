@@ -288,9 +288,9 @@ final class LevelSelectionMenu extends FrontendMenu {
           var11 = this.field_p;
           var3 = var11;
           var4 = this.field_h;
-          DraggableWidgetContainer.a(false, var3, 320, 320, var4 * (double)var11.length, 31, var4, 130, (byte) -32, (double)var11[0].length * var4);
+          DraggableWidgetContainer.drawBoardTiles(false, var3, 320, 320, var4 * (double)var11.length, 31, var4, 130, (byte) -32, (double)var11[0].length * var4);
           if (this.field_e > this.field_i) {
-            var6 = AgeValidator.substituteIndexedPlaceholders(new String[]{((an) (this.field_d[this.field_e])).field_p}, ValidationStatusWidget.field_J, 3);
+            var6 = AgeValidator.substituteIndexedPlaceholders(new String[]{((LevelMenuRow) (this.field_d[this.field_e])).field_p}, ValidationStatusWidget.field_J, 3);
             var7 = Bomb.field_E;
             var8 = 20 * FriendlyFirePenalty.field_l.lineCount(var6, 304);
             var9 = FriendlyFirePenalty.field_l.lineCount(var7, 304) * 20;
@@ -314,7 +314,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           if (this.field_e >= 0) {
             if (this.field_e >= this.field_g) {
               if (this.getCollapsedLevelRangeEnd(param0 + 112, this.field_e) == this.field_e) {
-                var3_ref = an.field_u;
+                var3_ref = LevelMenuRow.field_u;
               } else {
                 var3_ref = MirrorTile.field_t;
               }
@@ -575,9 +575,9 @@ final class LevelSelectionMenu extends FrontendMenu {
         int var5 = 0;
         var5 = CrazyCrystals.field_B;
         try {
-          wn.field_b = wn.field_b + 65536;
-          while (65536 <= TileOverlay.multiplyFixed16(wn.field_b, 160, ByteArrayPoolSupport.field_a)) {
-            wn.field_b = wn.field_b - ByteArrayPoolSupport.field_a;
+          CheckboxIconRenderer.field_b = CheckboxIconRenderer.field_b + 65536;
+          while (65536 <= TileOverlay.multiplyFixed16(CheckboxIconRenderer.field_b, 160, ByteArrayPoolSupport.field_a)) {
+            CheckboxIconRenderer.field_b = CheckboxIconRenderer.field_b - ByteArrayPoolSupport.field_a;
             LevelLostEntrancePhase.field_g = LevelLostEntrancePhase.field_g + 1;
           }
           var2_int = -1;
@@ -609,7 +609,7 @@ final class LevelSelectionMenu extends FrontendMenu {
             }
             if (LoginMethodToken.field_f >= ByteArrayPoolSupport.field_c) {
               SpiderTallyStep.field_f = FrontendMenu.field_a;
-              if (!ve.field_t) {
+              if (!TintedFrameButtonRenderer.field_t) {
                 FrontendMenu.field_a = FrontendMenu.field_a - 1;
                 if (0 > FrontendMenu.field_a) {
                   FrontendMenu.field_a = FrontendMenu.field_a + var2_int;
@@ -623,7 +623,7 @@ final class LevelSelectionMenu extends FrontendMenu {
               LoginMethodToken.field_f = LoginMethodToken.field_f - ByteArrayPoolSupport.field_c;
             }
             if (LoginMethodToken.field_f > ByteArrayPoolSupport.field_b) {
-              ve.field_t = true;
+              TintedFrameButtonRenderer.field_t = true;
             }
           }
           if (DisplayNameSelectionPanel.field_H != null) {
@@ -635,13 +635,13 @@ final class LevelSelectionMenu extends FrontendMenu {
               if (to.field_a > 269 - DisplayNameSelectionPanel.field_H.field_l &&
                 269 > to.field_a) {
                 var4 = 1;
-                ve.field_t = false;
+                TintedFrameButtonRenderer.field_t = false;
                 LoginMethodToken.field_f = ByteArrayPoolSupport.field_c;
               }
               if (to.field_a > 586 &&
                 DisplayNameSelectionPanel.field_H.field_l + 586 > to.field_a) {
                 var4 = 1;
-                ve.field_t = true;
+                TintedFrameButtonRenderer.field_t = true;
                 LoginMethodToken.field_f = ByteArrayPoolSupport.field_c;
               }
             }
@@ -1236,7 +1236,7 @@ final class LevelSelectionMenu extends FrontendMenu {
               var7Lifetime5 = CipherPacketBuffer.field_t[3];
             }
           }
-          this.field_d[var3] = (MenuControl) ((Object) new an(-FriendlyFirePenalty.field_l.stringWidth(var12) + 410, this.getLevelRowY(var3, -15), var6 + var4, 0, (String) (var7Lifetime5)));
+          this.field_d[var3] = (MenuControl) ((Object) new LevelMenuRow(-FriendlyFirePenalty.field_l.stringWidth(var12) + 410, this.getLevelRowY(var3, -15), var6 + var4, 0, (String) (var7Lifetime5)));
         }
         if (rc.isOfflinePlayActive(-98)) {
           this.field_d[this.field_m] = (MenuControl) ((Object) new TextMenuButton(380, 398, 240, TextMenuButton.field_m, 2));

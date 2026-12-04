@@ -66,7 +66,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         RuntimeException decompiledCaughtException = null;
         try {
           this.field_X = param0;
-          if (ok.field_b != this.field_Q) {
+          if (TextLinkRenderer.field_b != this.field_Q) {
             if (this.field_Q != MenuSelectionInput.field_f) {
               this.field_Q = MenuSelectionInput.field_f;
               this.field_Y = 0;
@@ -182,7 +182,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         int fieldTemp$1 = this.field_Y + 1;
         this.field_Y = this.field_Y + 1;
         if (this.field_T == fieldTemp$1) {
-          this.field_Q = ok.field_b;
+          this.field_Q = TextLinkRenderer.field_b;
           this.resizeDialog(this.field_ab, this.field_X.field_f + (12 + this.field_R), (byte) -93, this.field_X.field_g + 12);
           this.field_Y = 0;
           this.field_V.field_z = 0;

@@ -27,7 +27,7 @@ final class hp extends IntrusiveNode {
         }
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, int param1, String param2, ResourceArchive param3, String param4) {
+    final static BinaryBitmapFont loadNamedAlphaBitmapFont(ResourceArchive param0, int param1, String param2, ResourceArchive param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -47,7 +47,7 @@ final class hp extends IntrusiveNode {
           var5_int = param3.getGroupIdByName(param4, -1);
           if (param1 != 0) {
             var7 = (String) null;
-            hp.a((ResourceArchive) null, 9, (String) null, (ResourceArchive) null, (String) null);
+            hp.loadNamedAlphaBitmapFont((ResourceArchive) null, 9, (String) null, (ResourceArchive) null, (String) null);
           }
           var6 = param3.getFileIdByName(-2862, param2, var5_int);
           stackIn_3_0 = MusicPatchNode.loadBinaryBitmapFontById(var5_int, var6, param1 ^ -11, param3, param0);
@@ -84,7 +84,7 @@ final class hp extends IntrusiveNode {
         }
     }
 
-    final static String d(int param0) {
+    final static String getLoginPassword(int param0) {
         if (ResultScenePhase.field_b == lc.field_c) {
           return SpiderClearingBonus.field_i;
         }

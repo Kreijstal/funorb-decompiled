@@ -28,8 +28,8 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           return;
         }
         try {
-          if (ok.field_g != null) {
-            ok.field_g.detach((byte) 55, (java.awt.Component) ((Object) param1));
+          if (TextLinkRenderer.field_g != null) {
+            TextLinkRenderer.field_g.detach((byte) 55, (java.awt.Component) ((Object) param1));
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "fq.TC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -818,7 +818,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
               return;
             }
             if ((this.field_s | this.field_o) != 0) {
-              this.a(param3, param2, param0, (byte) -115);
+              this.removePositionedEntityProxy(param3, param2, param0, (byte) -115);
             }
             if (this != param2[param0][param3]) {
               var5 = (TileOverlay) (param2[param0][param3]);

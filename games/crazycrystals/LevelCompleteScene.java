@@ -181,8 +181,8 @@ final class LevelCompleteScene extends AnimatedResultScene {
             if (!PlayerLevelStatistics.field_a) {
               for (var5 = WeightedCacheEntry.field_l[var2]; LevelLostScene.field_i[var2] > var5; var5++) {
                 var6 = (ScoreModifier) (ArchiveLoadingProgress.field_j[var2].elementAt(var5));
-                an.field_q.drawString(var6.field_a, -37 + HighscoreCategoryMenu.field_l[var2] * 15, 252 + (jj.field_b - 255) + 15 * (var5 + TextHotspotBounds.field_m[var2]), var4, -1);
-                stackIn_20_0 = an.field_q;
+                LevelMenuRow.field_q.drawString(var6.field_a, -37 + HighscoreCategoryMenu.field_l[var2] * 15, 252 + (jj.field_b - 255) + 15 * (var5 + TextHotspotBounds.field_m[var2]), var4, -1);
+                stackIn_20_0 = LevelMenuRow.field_q;
                 if (var6.field_e == 0) {
                   stackIn_21_1 = "<times>2";
                 } else {
@@ -261,7 +261,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         int var4Lifetime1;
         this.field_g = 0;
         bp.field_b = new Vector();
-        TextLayout.field_d.playSampleWithPan(wc.field_q, 100, 128 * StrongCacheEntry.field_r, 8192);
+        TextLayout.field_d.playSampleWithPan(BorderedTextFieldRenderer.field_q, 100, 128 * StrongCacheEntry.field_r, 8192);
         var2 = 31;
         var3 = 11;
         if (SecondCrystalRevealStep.field_g != 1) {
@@ -392,7 +392,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         } else {
           stackIn_18_3 = null;
           stackIn_18_4 = null;
-          stackIn_18_5 = ra.field_a;
+          stackIn_18_5 = HuffmanDecoder.field_a;
         }
         stackIn_17_1[stackIn_17_2] = (ScoreModifier) ((Object) new BombClearingBonus(stackIn_18_5, 50, var2, var3));
         stackIn_20_2 = 4;

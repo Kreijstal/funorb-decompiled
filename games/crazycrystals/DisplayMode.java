@@ -33,7 +33,7 @@ final class DisplayMode {
         if (param0) {
           return -37;
         }
-        return aq.field_s;
+        return PasswordFieldRenderer.field_s;
     }
 
     static {

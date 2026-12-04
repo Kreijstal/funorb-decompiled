@@ -9,12 +9,12 @@ final class to {
     static int field_c;
     static String field_f;
 
-    final static void a(int param0, java.awt.Canvas param1) {
+    final static void drawLoadingFrameToCanvas(int param0, java.awt.Canvas param1) {
         try {
           if (11 == hp.field_s) {
             KeyRevealStep.c((byte) 95);
           }
-          tg.a(WallTile.field_p, AnimatedScoreTallyPhase.field_i, (byte) -41, BallTallyStep.field_f);
+          tg.drawStartupProgressDialog(WallTile.field_p, AnimatedScoreTallyPhase.field_i, (byte) -41, BallTallyStep.field_f);
           EmailLoginCredentials.drawRasterToCanvas(param1, param0, 0, 4);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "to.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

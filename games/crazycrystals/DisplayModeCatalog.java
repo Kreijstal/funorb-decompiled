@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ri {
+final class DisplayModeCatalog {
     static int field_a;
 
     final static DisplayMode[] enumerateDisplayModes(PlatformTaskDispatcher param0, byte param1) {
@@ -42,7 +42,7 @@ final class ri {
           var4 = new DisplayMode[var11.length >> 2];
           if (param1 <= 13) {
             var8 = (PlatformTaskDispatcher) null;
-            ri.enumerateDisplayModes((PlatformTaskDispatcher) null, (byte) -59);
+            DisplayModeCatalog.enumerateDisplayModes((PlatformTaskDispatcher) null, (byte) -59);
           }
           for (var5 = 0; var5 < var4.length; var5++) {
             var6 = new DisplayMode();

@@ -57,9 +57,9 @@ final class SpiderRevealStep extends SpiderTallyStep {
         RuntimeException var2 = null;
         var6 = CrazyCrystals.field_B;
         try {
-          var2_int = an.field_q.lineCount(param0, 148);
+          var2_int = LevelMenuRow.field_q.lineCount(param0, 148);
           var3 = new String[var2_int];
-          an.field_q.wrapText(param0, new int[]{148}, var3);
+          LevelMenuRow.field_q.wrapText(param0, new int[]{148}, var3);
           var4 = 0;
           while (true) {
             if (var4 >= var3.length) {
@@ -158,7 +158,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
         field_o = null;
         field_p = null;
         if (param0 >= -72) {
-          SpiderRevealStep.d(-52);
+          SpiderRevealStep.getStartupLoadingStatusText(-52);
         }
         field_q = null;
         field_k = null;
@@ -169,7 +169,7 @@ final class SpiderRevealStep extends SpiderTallyStep {
         this.field_m = 0;
     }
 
-    final static String d(int param0) {
+    final static String getStartupLoadingStatusText(int param0) {
         if (param0 < ~FirstCrystalCountStep.field_j) {
           return hd.field_b;
         }
@@ -185,11 +185,11 @@ final class SpiderRevealStep extends SpiderTallyStep {
         if (!MembershipBenefitsMenu.field_k.tryLoadGroupByName(-20402, "commonui")) {
           return ProfileDataRequest.field_j + " - " + MembershipBenefitsMenu.field_k.getGroupLoadPercentByName("commonui", -38) + "%";
         }
-        if (!ok.field_c.ensureIndexLoaded((byte) 102)) {
+        if (!TextLinkRenderer.field_c.ensureIndexLoaded((byte) 102)) {
           return NetworkArchiveRequest.field_w;
         }
-        if (!ok.field_c.tryLoadGroupByName(param0 ^ 20403, "commonui")) {
-          return PasswordValidator.field_k + " - " + ok.field_c.getGroupLoadPercentByName("commonui", -60) + "%";
+        if (!TextLinkRenderer.field_c.tryLoadGroupByName(param0 ^ 20403, "commonui")) {
+          return PasswordValidator.field_k + " - " + TextLinkRenderer.field_c.getGroupLoadPercentByName("commonui", -60) + "%";
         }
         if (!FullscreenFocusCanvas.field_a.ensureIndexLoaded((byte) 102)) {
           return gf.field_d;

@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class wc extends DefaultTextWidgetRenderer {
+class BorderedTextFieldRenderer extends DefaultTextWidgetRenderer {
     static PcmSample field_q;
 
-    wc(int param0) {
+    BorderedTextFieldRenderer(int param0) {
         this(AsyncUrlDownload.field_h, param0);
     }
 
@@ -28,7 +28,7 @@ class wc extends DefaultTextWidgetRenderer {
         }
     }
 
-    wc(BitmapFont param0, int param1) {
+    BorderedTextFieldRenderer(BitmapFont param0, int param1) {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.field_o, -1, 2147483647, false);
     }
 

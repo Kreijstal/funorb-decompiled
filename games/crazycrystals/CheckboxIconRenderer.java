@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wn implements WidgetRenderer {
+final class CheckboxIconRenderer implements WidgetRenderer {
     static int field_c;
     static int field_b;
     static String field_a;
 
-    final static void a(int param0, int param1, int param2, String param3, int param4, int param5) {
+    final static void drawMenuLabelWithHighlights(int param0, int param1, int param2, String param3, int param4, int param5) {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
@@ -45,7 +45,7 @@ final class wn implements WidgetRenderer {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, int param3, byte param4, int param5, int param6) {
+    final static boolean containsPoint(int param0, int param1, int param2, int param3, byte param4, int param5, int param6) {
         if (param4 != -30) {
           field_a = (String) null;
           if (param1 < param3) {
@@ -80,7 +80,7 @@ final class wn implements WidgetRenderer {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 <= 48) {
-          wn.a(-68, 71, -50, 47, (byte) 118, 122, -66);
+          CheckboxIconRenderer.containsPoint(-68, 71, -50, 47, (byte) 118, 122, -66);
         }
     }
 

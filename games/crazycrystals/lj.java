@@ -5,7 +5,7 @@ final class lj {
     static int field_b;
     static String field_a;
 
-    final static CoverageBitmapFont a(ResourceArchive param0, String param1, ResourceArchive param2, String param3, int param4) {
+    final static CoverageBitmapFont loadNamedBinaryBitmapFont(ResourceArchive param0, String param1, ResourceArchive param2, String param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -24,11 +24,11 @@ final class lj {
         try {
           if (param4 != 17153) {
             var7 = (LevelProgressUpdate) null;
-            lj.a(96, (LevelProgressUpdate) null, -65);
+            lj.queueLevelProgressUpdate(96, (LevelProgressUpdate) null, -65);
           }
           var5_int = param0.getGroupIdByName(param1, param4 ^ -17154);
           var6 = param0.getFileIdByName(-2862, param3, var5_int);
-          stackIn_3_0 = ve.a(103, param0, var6, param2, var5_int);
+          stackIn_3_0 = TintedFrameButtonRenderer.loadBinaryBitmapFontById(103, param0, var6, param2, var5_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -62,10 +62,10 @@ final class lj {
         }
     }
 
-    final static void a(int param0, LevelProgressUpdate param1, int param2) {
+    final static void queueLevelProgressUpdate(int param0, LevelProgressUpdate param1, int param2) {
         try {
           TextLayout.field_b.addLast(0, param1);
-          WidgetStateStyle.a(param0, param1, (byte) 71);
+          WidgetStateStyle.writeLevelProgressUpdate(param0, param1, (byte) 71);
           if (param2 > -38) {
             field_b = -2;
           }
@@ -78,7 +78,7 @@ final class lj {
         field_a = null;
         if (param0 != 30447) {
           LevelProgressUpdate var2 = (LevelProgressUpdate) null;
-          lj.a(45, (LevelProgressUpdate) null, 63);
+          lj.queueLevelProgressUpdate(45, (LevelProgressUpdate) null, 63);
         }
     }
 

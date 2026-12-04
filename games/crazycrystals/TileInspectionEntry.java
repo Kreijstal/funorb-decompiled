@@ -55,7 +55,7 @@ final class TileInspectionEntry {
         String var22;
         String var7_ref_StringLifetime1;
         var11 = CrazyCrystals.field_B;
-        var13 = jf.a(72 + (param1 + 4), 486, 0, 534, param1 + 4);
+        var13 = RasterClipManager.a(72 + (param1 + 4), 486, 0, 534, param1 + 4);
         var4 = -126 % ((71 - param0) / 38);
         if (var13 == null) {
           return;
@@ -88,7 +88,7 @@ final class TileInspectionEntry {
           var12 = 0;
           var7 = var12;
           while (this.field_o.length > var12) {
-            an.field_q.drawString(this.field_o[var12], 486, 4 + (4 + param1 + 72) + (12 + var12 * 12), 8438015, -1);
+            LevelMenuRow.field_q.drawString(this.field_o[var12], 486, 4 + (4 + param1 + 72) + (12 + var12 * 12), 8438015, -1);
             var12++;
           }
         } else {
@@ -154,7 +154,7 @@ final class TileInspectionEntry {
             param1 -= 12;
           }
           for (var7 = 0; var7 < this.field_d; var7++) {
-            an.field_q.drawString(this.field_o[var7], 486, var7 * 12 + (72 + param1 + 4) + 4 + 12, 8438015, -1);
+            LevelMenuRow.field_q.drawString(this.field_o[var7], 486, var7 * 12 + (72 + param1 + 4) + 4 + 12, 8438015, -1);
           }
           var20 = this.field_o[this.field_d].substring(0, this.field_j);
           var7_ref_StringLifetime1 = var20;
@@ -163,7 +163,7 @@ final class TileInspectionEntry {
             (8 & this.field_m) == 0) {
             var7_ref_StringLifetime1 = var20 + '_';
           }
-          an.field_q.drawString(var7_ref_StringLifetime1, 486, 12 * this.field_d + (param1 + 92), 8438015, -1);
+          LevelMenuRow.field_q.drawString(var7_ref_StringLifetime1, 486, 12 * this.field_d + (param1 + 92), 8438015, -1);
         }
         if (this.field_n != null && (this.field_i ||
           0 == this.field_g)) {

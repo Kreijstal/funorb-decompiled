@@ -88,7 +88,7 @@ final class AccountFormValue {
             if (var7 != null) {
               var2_int = LoginMethodToken.field_f * (var7.field_n + 60) / ByteArrayPoolSupport.field_b;
               var3 = var2_int - 30;
-              if (!ve.field_t) {
+              if (!TintedFrameButtonRenderer.field_t) {
                 InteractiveWidget.a(199, 617553576, 256 * (-var3 + var7.field_n) / 30, var7, -256 * var3 / 30, 245);
               } else {
                 InteractiveWidget.a(199, 617553576, var3 * -256 / 30, var7, (-var3 + var7.field_n) * 256 / 30, 245);

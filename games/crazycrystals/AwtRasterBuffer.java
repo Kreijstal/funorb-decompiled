@@ -57,7 +57,7 @@ abstract class AwtRasterBuffer {
           if (var5 < 256) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, 0, 256 - var5);
           }
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           if (sn.field_c < 150) {
             rk.field_a.drawHalfSize(var3, var4);
           } else {
@@ -117,7 +117,7 @@ abstract class AwtRasterBuffer {
         if (var5Lifetime1 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, 0, 256 - var5Lifetime1);
         }
-        QuickChatPhraseRepository.a(1);
+        QuickChatPhraseRepository.popRasterState(1);
         if (sn.field_c >= 150) {
           EarthTile.field_p.drawWithOpacity(15 + var3Lifetime1, 10 + var4Lifetime1, var5Lifetime1);
           var6Lifetime1 = sn.field_c - 125;

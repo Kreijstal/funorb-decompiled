@@ -13,9 +13,9 @@ final class mm {
           if (!param1) {
             mm.countSetBits(-16, (byte) -13);
           }
-          aq.attachMouseListeners((byte) 60, (java.awt.Component) ((Object) param0));
-          if (ok.field_g != null) {
-            ok.field_g.attach(13212, (java.awt.Component) ((Object) param0));
+          PasswordFieldRenderer.attachMouseListeners((byte) 60, (java.awt.Component) ((Object) param0));
+          if (TextLinkRenderer.field_g != null) {
+            TextLinkRenderer.field_g.attach(13212, (java.awt.Component) ((Object) param0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -32,7 +32,7 @@ final class mm {
         }
     }
 
-    final static RgbSprite[] a(int param0) {
+    final static RgbSprite[] createDecodedRgbSprites(int param0) {
         int var3 = 0;
         byte[] var10 = null;
         int[] var11 = null;
@@ -54,7 +54,7 @@ final class mm {
           }
           var1[var2] = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], var11);
         }
-        ok.a(2188450);
+        TextLinkRenderer.clearDecodedSpriteData(2188450);
         var2Lifetime1 = -46 % ((-74 - param0) / 50);
         return var1;
     }

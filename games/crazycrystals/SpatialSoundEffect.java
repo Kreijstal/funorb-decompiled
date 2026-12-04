@@ -135,7 +135,7 @@ final class SpatialSoundEffect {
         return stackIn_9_0;
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, int param2) {
+    final static void loadMenuBackdropAndLogo(ResourceArchive param0, ResourceArchive param1, int param2) {
         int var5_int = 0;
         int[] stackIn_29_0 = null;
         RuntimeException stackIn_34_0 = null;
@@ -248,7 +248,7 @@ final class SpatialSoundEffect {
         try {
           lc.field_a = param3 * AdvanceLevelAfterTallyPhase.d((byte) -104) / 1000;
           PlayerFallIntoHoleAnimation.predecodeStartupLogoSound(param2, 640);
-          ArchiveProvider.a(param2, (byte) 65);
+          ArchiveProvider.loadStartupLogoMeshes(param2, (byte) 65);
           HoleTile.loadFinalFrameLayers((byte) -67, param2);
           SpiderClearingBonus.a(true);
           on.buildStartupLogoGlowSprite(-85);

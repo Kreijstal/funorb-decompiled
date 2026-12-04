@@ -21,11 +21,11 @@ abstract class FrameTimer {
             var3 = (CipherPacketBuffer) null;
             FrameTimer.a((CipherPacketBuffer) null, -96);
           }
-          if (gk.field_e.isComplete(param1 ^ -28494) &&
-            !param0.equals(gk.field_e.getCheckedName(125))) {
-            gk.field_e = lc.createNameAvailabilityCheck(param0, (byte) 51);
+          if (RadialSelectorRenderer.field_e.isComplete(param1 ^ -28494) &&
+            !param0.equals(RadialSelectorRenderer.field_e.getCheckedName(125))) {
+            RadialSelectorRenderer.field_e = lc.createNameAvailabilityCheck(param0, (byte) 51);
           }
-          stackIn_7_0 = gk.field_e;
+          stackIn_7_0 = RadialSelectorRenderer.field_e;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -46,7 +46,7 @@ abstract class FrameTimer {
     final static void a(String param0, boolean param1, int param2) {
         try {
           ContentTransitionDialog.field_U = param1;
-          dj.field_t = true;
+          InheritableUiStyle.field_t = true;
           SectorCacheStore.field_a = new ProgressMessageDialog(LastCrystalBonus.field_g, DelayedIncomingPacket.field_m, param0, ne.field_d, ContentTransitionDialog.field_U);
           if (param2 != -13) {
             field_a = (String) null;

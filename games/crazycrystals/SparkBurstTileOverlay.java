@@ -310,7 +310,7 @@ final class SparkBurstTileOverlay extends TileOverlay {
         int var14;
         int var15;
         var16 = CrazyCrystals.field_B;
-        var17 = jf.a(480, param6, 0, param6 + param2 * 2, 0);
+        var17 = RasterClipManager.a(480, param6, 0, param6 + param2 * 2, 0);
         if (var17 == null) {
           return;
         }

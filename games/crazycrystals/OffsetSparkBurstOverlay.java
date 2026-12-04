@@ -28,7 +28,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
             OffsetSparkBurstOverlay.createFirstRgbSprite(false);
           }
           var2 = new BinaryBitmapFont(param0, PlayerExplosionAnimation.field_k, MouseWheelInput.field_a, PlayerExplosionAnimation.field_l, je.field_c, ui.field_c);
-          ok.a(2188450);
+          TextLinkRenderer.clearDecodedSpriteData(2188450);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -300,7 +300,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
             var3[var4_int] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd(255, (int) var7[var4_int])];
           }
           var4 = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], je.field_c[0], var3);
-          ok.a(2188450);
+          TextLinkRenderer.clearDecodedSpriteData(2188450);
           return var4;
         }
         OffsetSparkBurstOverlay.clearStaticReferences(87);
@@ -308,7 +308,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
           var3[var4_intLifetime1] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd(255, (int) var7[var4_intLifetime1])];
         }
         var4Lifetime1 = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[0], MouseWheelInput.field_a[0], PlayerExplosionAnimation.field_l[0], je.field_c[0], var3);
-        ok.a(2188450);
+        TextLinkRenderer.clearDecodedSpriteData(2188450);
         return var4Lifetime1;
     }
 

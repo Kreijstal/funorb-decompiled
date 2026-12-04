@@ -86,7 +86,7 @@ class RichTextWidget extends InteractiveWidget {
           if (param1 >= -35) {
             RichTextWidget.clearStaticReferences((byte) 56);
           }
-          stackIn_3_0 = nk.a(false, (byte) 66, param0);
+          stackIn_3_0 = TextMenuLabel.a(false, (byte) 66, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -123,10 +123,10 @@ class RichTextWidget extends InteractiveWidget {
           RichTextWidget.clearStaticReferences((byte) 124);
         }
         LastCrystalBonus.field_g.closeAllDialogs((byte) -119);
-        if (null == td.field_b) {
-          td.field_b = new ProgressDialog(LastCrystalBonus.field_g, ValidatedTextField.field_T);
+        if (null == StartupProgressState.field_b) {
+          StartupProgressState.field_b = new ProgressDialog(LastCrystalBonus.field_g, ValidatedTextField.field_T);
         }
-        LastCrystalBonus.field_g.showDialog(param0 ^ -3261, td.field_b);
+        LastCrystalBonus.field_g.showDialog(param0 ^ -3261, StartupProgressState.field_b);
     }
 
     final static void a(IntrusiveNode param0, IntrusiveNode param1, int param2) {

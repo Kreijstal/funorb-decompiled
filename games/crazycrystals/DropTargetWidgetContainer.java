@@ -16,21 +16,21 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         DraggableWidgetContainer var7 = null;
         try {
           super.pointerReleased(param0, param1, param2, param3, param4, param5);
-          var7 = ok.field_e;
+          var7 = TextLinkRenderer.field_e;
           if (var7 != null) {
             if (!this.containsPointer(param0, param2, false, param1, param3)) {
               return;
             }
             if (this.field_l instanceof WidgetDropListener) {
               ((WidgetDropListener) (this.field_l)).widgetDropped(this, -27167, var7);
-              ok.field_e = null;
+              TextLinkRenderer.field_e = null;
               return;
             }
             if (!(var7.field_l instanceof WidgetDropListener)) {
               return;
             }
             ((WidgetDropListener) (var7.field_l)).widgetDropped(this, -27167, var7);
-            ok.field_e = null;
+            TextLinkRenderer.field_e = null;
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ed.PA(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');

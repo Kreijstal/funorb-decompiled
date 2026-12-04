@@ -349,7 +349,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             if ((ge.field_c & 1 << var3) != 0) {
               var4 = KeyboardInputHandler.field_b[var3];
               var5 = MouseWheelInput.field_e[var3];
-              var6 = AgeValidator.substituteIndexedPlaceholders(new String[]{an.field_o[var3]}, wn.field_a, 3);
+              var6 = AgeValidator.substituteIndexedPlaceholders(new String[]{LevelMenuRow.field_o[var3]}, CheckboxIconRenderer.field_a, 3);
               var7 = new TileInspectionEntry(var4, var5, var6);
               if (var2 != null) {
                 if (((TileInspectionEntry) (var2)).field_i) {
@@ -602,7 +602,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -122 % ((param1 + 54) / 35);
-          stackIn_1_0 = an.field_q.lineCount(param0, 148);
+          stackIn_1_0 = LevelMenuRow.field_q.lineCount(param0, 148);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -842,8 +842,8 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         try {
           AccountServiceResult.field_e.applySpatialMix((byte) -93);
           AccountServiceResult.field_e = null;
-          td.field_e.applySpatialMix((byte) -87);
-          td.field_e = null;
+          StartupProgressState.field_e.applySpatialMix((byte) -87);
+          StartupProgressState.field_e = null;
           AwtRasterBuffer.field_a.applySpatialMix((byte) -82);
           AwtRasterBuffer.field_a = null;
           dn.field_d.applySpatialMix((byte) -87);

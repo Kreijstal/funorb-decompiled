@@ -68,7 +68,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_z = new ValidatedTextField("", (WidgetEventListener) null, 3);
         int var1 = 1;
         this.field_F = new CheckboxWidget("", (WidgetEventListener) null, var1 != 0);
-        this.field_G = new InteractiveWidget(ok.field_i, (WidgetEventListener) null);
+        this.field_G = new InteractiveWidget(TextLinkRenderer.field_i, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(ProfileDataRequest.field_i, (WidgetEventListener) null);
         this.field_N.field_t = BallRevealStep.field_k;
         this.field_A.field_t = FriendlyFirePenalty.field_g;
@@ -84,15 +84,15 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_I.setFieldValidator(true, new MatchingFieldValidator(this.field_I, this.field_M));
         this.field_z.setFieldValidator(true, new AgeValidator(this.field_z));
         this.field_G.field_x = false;
-        this.field_G.field_i = (WidgetRenderer) ((Object) new ve());
-        this.field_E.field_i = (WidgetRenderer) ((Object) new ok());
-        this.field_N.field_i = (WidgetRenderer) ((Object) new wc(10000536));
-        wc dupTemp$0 = new wc(10000536);
+        this.field_G.field_i = (WidgetRenderer) ((Object) new TintedFrameButtonRenderer());
+        this.field_E.field_i = (WidgetRenderer) ((Object) new TextLinkRenderer());
+        this.field_N.field_i = (WidgetRenderer) ((Object) new BorderedTextFieldRenderer(10000536));
+        BorderedTextFieldRenderer dupTemp$0 = new BorderedTextFieldRenderer(10000536);
         this.field_K.field_i = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_A.field_i = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_z.field_i = (WidgetRenderer) ((Object) new wc(10000536));
-        this.field_F.field_i = (WidgetRenderer) ((Object) new wn());
-        aq dupTemp$1 = new aq(10000536);
+        this.field_z.field_i = (WidgetRenderer) ((Object) new BorderedTextFieldRenderer(10000536));
+        this.field_F.field_i = (WidgetRenderer) ((Object) new CheckboxIconRenderer());
+        PasswordFieldRenderer dupTemp$1 = new PasswordFieldRenderer(10000536);
         this.field_I.field_i = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_M.field_i = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = AgeValidator.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) -102), this.getLinkCloseMarkup(true)}, SingleSequencePlayerAnimation.field_h, 3);
@@ -350,7 +350,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           var7 = (CharSequence) ((Object) param1);
           var3_long = DualLinkNode.a(true, var7);
-          var5 = (MusicTrack) (ra.field_d.findByKey(var3_long, 0));
+          var5 = (MusicTrack) (HuffmanDecoder.field_d.findByKey(var3_long, 0));
           if (var5 == null) {
             var5 = (MusicTrack) (WhirlpoolHasher.field_a.findByKey(var3_long, 0));
             if (var5 == null) {
@@ -376,7 +376,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             if (!((MidiPcmStream) (Object) stackIn_9_0).prepareTrackSamples(stackIn_9_1, stackIn_9_2, stackIn_9_3, stackIn_9_4, stackIn_10_5)) {
               return null;
             }
-            ra.field_d.put(-22072, var3_long, var5);
+            HuffmanDecoder.field_d.put(-22072, var3_long, var5);
           }
           var6 = -4 % ((param2 + 64) / 35);
           stackIn_15_0 = var5;

@@ -111,7 +111,7 @@ final class ll {
             WidgetStateStyle.field_d = 0;
             to.field_c = 0;
             BoundedRandomAccessFile.field_e = 0;
-            gm.field_c = new int[2];
+            ArchivedSpriteDecoder.field_c = new int[2];
             IntrusiveDequeIterator.field_d = CipherPacketBuffer.copyPuzzleTilesWithBorder(var8, false, var7, -93, var4);
             AccountNameAvailabilityValidator.a(var8, -8383, var7, IntrusiveDequeIterator.field_d);
             if (null == SpiderRevealStep.field_q ||
@@ -122,7 +122,7 @@ final class ll {
             ConfirmedEmailAvailabilityValidator.field_l = TileInspectionEntry.calculateBoardOverviewCamera(45, var8, var7);
             if (!param1) {
               cn.field_d = null;
-              td.field_c = null;
+              StartupProgressState.field_c = null;
               EmailLoginCredentials.field_i = ContactListEntry.computePlayerCameraTarget((byte) -126);
               if (EmailLoginCredentials.field_i == null) {
                 EmailLoginCredentials.field_i = ConfirmedEmailAvailabilityValidator.field_l;
@@ -130,12 +130,12 @@ final class ll {
             } else {
               cn.field_d = ConfirmedEmailAvailabilityValidator.field_l;
               EmailLoginCredentials.field_i = ConfirmedEmailAvailabilityValidator.field_l;
-              td.field_c = ContactListEntry.computePlayerCameraTarget((byte) -125);
-              if (null != td.field_c) {
+              StartupProgressState.field_c = ContactListEntry.computePlayerCameraTarget((byte) -125);
+              if (null != StartupProgressState.field_c) {
                 AchievementSubmission.field_j = -60;
                 Spider.i(22075);
               } else {
-                td.field_c = EmailLoginCredentials.field_i;
+                StartupProgressState.field_c = EmailLoginCredentials.field_i;
                 AchievementSubmission.field_j = -60;
                 Spider.i(22075);
               }

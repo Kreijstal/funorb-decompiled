@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ok implements WidgetRenderer {
+final class TextLinkRenderer implements WidgetRenderer {
     static fp field_b;
     private int field_d;
     static String field_i;
@@ -12,7 +12,7 @@ final class ok implements WidgetRenderer {
     static ResourceArchive field_c;
     static IntrusiveDeque field_a;
 
-    final static void a(int param0) {
+    final static void clearDecodedSpriteData(int param0) {
         MouseWheelInput.field_a = null;
         ui.field_c = (byte[][]) null;
         if (param0 != 2188450) {
@@ -192,7 +192,7 @@ final class ok implements WidgetRenderer {
         }
     }
 
-    public ok() {
+    public TextLinkRenderer() {
         try {
           this.field_h = AsyncUrlDownload.field_h;
           this.field_f = 1;
@@ -202,7 +202,7 @@ final class ok implements WidgetRenderer {
         }
     }
 
-    ok(BitmapFont param0, int param1, int param2) {
+    TextLinkRenderer(BitmapFont param0, int param1, int param2) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;

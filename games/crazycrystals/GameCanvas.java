@@ -58,9 +58,9 @@ final class GameCanvas extends java.awt.Canvas {
             ResourceArchive var6 = (ResourceArchive) null;
             GameCanvas.a((byte) 43, (ResourceArchive) null, false, (ResourceArchive) null, (ResourceArchive) null);
           }
-          gk.field_e = lc.createNameAvailabilityCheck("", (byte) 51);
-          gk.field_e.completeNameAvailabilityCheck(106, false);
-          NameAvailabilityCheck.a(4, param1, param4, param3);
+          RadialSelectorRenderer.field_e = lc.createNameAvailabilityCheck("", (byte) 51);
+          RadialSelectorRenderer.field_e.completeNameAvailabilityCheck(106, false);
+          NameAvailabilityCheck.loadCommonInterfaceAssets(4, param1, param4, param3);
           MeshMaterial.a(-3121);
           sg.field_b = SocketConnector.field_e;
           lc.field_c = SocketConnector.field_e;
@@ -95,7 +95,7 @@ final class GameCanvas extends java.awt.Canvas {
             return (java.awt.Frame) (stackIn_3_0);
           }
           if (param5 == 0) {
-            var10 = ri.enumerateDisplayModes(param4, (byte) 27);
+            var10 = DisplayModeCatalog.enumerateDisplayModes(param4, (byte) 27);
             var6 = var10;
             if (var6 == null) {
               stackIn_7_0 = null;

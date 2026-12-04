@@ -27,7 +27,7 @@ final class CampaignKeyRequest extends IntrusiveNode {
         return 0;
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setTooltipAnchor(int param0, int param1, int param2) {
         int var3 = -60 % ((59 - param1) / 58);
         ContactListEntry.field_gb = param2;
         RasterStateSnapshot.field_i = param0;

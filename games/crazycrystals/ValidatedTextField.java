@@ -71,7 +71,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return null;
           }
           if (null != this.field_t) {
-            CampaignKeyRequest.a(ScoreModifierCountStep.field_i + this.field_g - this.field_P, 125, IsaacRandom.field_h);
+            CampaignKeyRequest.setTooltipAnchor(ScoreModifierCountStep.field_i + this.field_g - this.field_P, 125, IsaacRandom.field_h);
             return this.field_t;
           }
           return null;
@@ -80,7 +80,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (null != this.field_t) {
-          CampaignKeyRequest.a(ScoreModifierCountStep.field_i + this.field_g - this.field_P, 125, IsaacRandom.field_h);
+          CampaignKeyRequest.setTooltipAnchor(ScoreModifierCountStep.field_i + this.field_g - this.field_P, 125, IsaacRandom.field_h);
           return this.field_t;
         }
         return null;

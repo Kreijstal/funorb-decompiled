@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gm {
+final class ArchivedSpriteDecoder {
     static String field_a;
     static int[] field_c;
     static String field_b;
@@ -17,7 +17,7 @@ final class gm {
           Throwable decompiledCaughtException = null;
           try {
             if (param1 != 2) {
-              gm.clearStaticReferences(false);
+              ArchivedSpriteDecoder.clearStaticReferences(false);
             }
             try {
               var2 = new java.net.URL(param0.getCodeBase(), "toserverlist.ws");
@@ -52,7 +52,7 @@ final class gm {
         field_a = null;
         field_c = null;
         if (!param0) {
-          gm.clearStaticReferences(false);
+          ArchivedSpriteDecoder.clearStaticReferences(false);
           field_b = null;
           return;
         }
@@ -76,7 +76,7 @@ final class gm {
           if (var5 == null) {
             return false;
           }
-          ByteArrayPoolSupport.a(var5, param2);
+          ByteArrayPoolSupport.decodeIndexedSpriteSheet(var5, param2);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

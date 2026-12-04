@@ -14,7 +14,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           if (!param1) {
             BallClearingBonus.field_j = BallClearingBonus.field_j - ArchiveNetworkClient.field_l;
             ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
-            gm.field_c[this.field_n] = gm.field_c[this.field_n] + 1;
+            ArchivedSpriteDecoder.field_c[this.field_n] = ArchivedSpriteDecoder.field_c[this.field_n] + 1;
             return;
           }
           return;
@@ -22,7 +22,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
         if (!param1) {
           BallClearingBonus.field_j = BallClearingBonus.field_j - ArchiveNetworkClient.field_l;
           ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
-          gm.field_c[this.field_n] = gm.field_c[this.field_n] + 1;
+          ArchivedSpriteDecoder.field_c[this.field_n] = ArchivedSpriteDecoder.field_c[this.field_n] + 1;
           return;
         }
     }
@@ -36,7 +36,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (gm.decodeArchivedSpriteSheet(param2, param3, param0, param1)) {
+          if (ArchivedSpriteDecoder.decodeArchivedSpriteSheet(param2, param3, param0, param1)) {
             stackIn_4_0 = KeyCountStep.createDecodedRgbOrArgbSprites(0);
             return stackIn_4_0;
           }
@@ -180,7 +180,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
           BallClearingBonus.field_j = BallClearingBonus.field_j + ScrollArrowButton.field_j;
           CampaignKeyRequest.field_i[this.field_n].accumulateSpatialSound(128, 12 * (param5 + param2), 12 * (param3 + param0), 0, (byte) -111);
-          gm.field_c[this.field_n] = gm.field_c[this.field_n] - 1;
+          ArchivedSpriteDecoder.field_c[this.field_n] = ArchivedSpriteDecoder.field_c[this.field_n] - 1;
           var10 = (PlayerTileEntity) (param1);
           var11 = var10;
           if (null == ModalDialog.field_D) {

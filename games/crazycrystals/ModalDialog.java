@@ -248,7 +248,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(30, 0, 0);
           super.drawWidget(-this.field_j - param0, (byte) -89, -this.field_r - param2, param3);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           if (param1 < -12) {
             hp.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
             return;
@@ -261,7 +261,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(30, 0, 0);
           super.drawWidget(-this.field_j - param0, (byte) -89, -this.field_r - param2, param3);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           if (param1 < -12) {
             hp.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
             return;
@@ -274,7 +274,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground(30, 0, 0);
           super.drawWidget(-this.field_j - param0, (byte) -89, -this.field_r - param2, param3);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           if (param1 < -12) {
             hp.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
             return;
@@ -285,7 +285,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground(30, 0, 0);
         super.drawWidget(-this.field_j - param0, (byte) -89, -this.field_r - param2, param3);
-        QuickChatPhraseRepository.a(1);
+        QuickChatPhraseRepository.popRasterState(1);
         if (param1 < -12) {
           hp.field_g.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_B);
           return;
@@ -296,17 +296,17 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (param0 != -49) {
           field_D = (ResultScene) null;
           if (null == LastCrystalBonus.field_g) {
-            if (td.field_b == null) {
+            if (StartupProgressState.field_b == null) {
               StandardContentDialog.m(0);
               return;
             }
-            td.field_b.freezeNormalProgressAnimation((byte) 32);
+            StartupProgressState.field_b.freezeNormalProgressAnimation((byte) 32);
             StandardContentDialog.m(0);
             return;
           }
           LastCrystalBonus.field_g.snapAndPruneDialogs(0);
-          if (td.field_b != null) {
-            td.field_b.freezeNormalProgressAnimation((byte) 32);
+          if (StartupProgressState.field_b != null) {
+            StartupProgressState.field_b.freezeNormalProgressAnimation((byte) 32);
             StandardContentDialog.m(0);
             return;
           }
@@ -315,19 +315,19 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
         if (null != LastCrystalBonus.field_g) {
           LastCrystalBonus.field_g.snapAndPruneDialogs(0);
-          if (td.field_b == null) {
+          if (StartupProgressState.field_b == null) {
             StandardContentDialog.m(0);
             return;
           }
-          td.field_b.freezeNormalProgressAnimation((byte) 32);
+          StartupProgressState.field_b.freezeNormalProgressAnimation((byte) 32);
           StandardContentDialog.m(0);
           return;
         }
-        if (td.field_b == null) {
+        if (StartupProgressState.field_b == null) {
           StandardContentDialog.m(0);
           return;
         }
-        td.field_b.freezeNormalProgressAnimation((byte) 32);
+        StartupProgressState.field_b.freezeNormalProgressAnimation((byte) 32);
         StandardContentDialog.m(0);
     }
 

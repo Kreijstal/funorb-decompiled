@@ -108,7 +108,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         try {
           this.field_sb = true;
           if (param2.success) {
-            var4 = td.field_a;
+            var4 = StartupProgressState.field_a;
           } else {
             if (null == param2.suggestions) {
               var4 = param2.message;

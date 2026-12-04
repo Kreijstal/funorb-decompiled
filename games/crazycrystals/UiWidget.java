@@ -365,13 +365,13 @@ class UiWidget extends IntrusiveNode {
                   if (gg.field_c == 0 &&
                     DisplayNameSelectionPanel.field_D != 0) {
                     this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
-                    var8 = ok.field_e;
+                    var8 = TextLinkRenderer.field_e;
                     var6 = var8;
                     if (var8 != null) {
                       if (var8.field_l instanceof WidgetDropListener) {
                         ((WidgetDropListener) (var8.field_l)).widgetDropped((DropTargetWidgetContainer) null, -27167, var8);
                       }
-                      ok.field_e = null;
+                      TextLinkRenderer.field_e = null;
                     }
                     if (var7 != 0 &&
                       var5 != 0 &&
@@ -386,13 +386,13 @@ class UiWidget extends IntrusiveNode {
                       if (gg.field_c == 0 &&
                         DisplayNameSelectionPanel.field_D != 0) {
                         this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
-                        var9 = ok.field_e;
+                        var9 = TextLinkRenderer.field_e;
                         var6Lifetime1 = var9;
                         if (var9 != null) {
                           if (var9.field_l instanceof WidgetDropListener) {
                             ((WidgetDropListener) (var9.field_l)).widgetDropped((DropTargetWidgetContainer) null, -27167, var9);
                           }
-                          ok.field_e = null;
+                          TextLinkRenderer.field_e = null;
                         }
                         if (var7 != 0 &&
                           var5 != 0 &&
@@ -406,13 +406,13 @@ class UiWidget extends IntrusiveNode {
                   if (((gg.field_c == 0)) &&
                     ((DisplayNameSelectionPanel.field_D != 0))) {
                     this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
-                    var11 = ok.field_e;
+                    var11 = TextLinkRenderer.field_e;
                     var6Lifetime2 = var11;
                     if (var11 != null) {
                       if (var11.field_l instanceof WidgetDropListener) {
                         ((WidgetDropListener) (var11.field_l)).widgetDropped((DropTargetWidgetContainer) null, -27167, var11);
                       }
-                      ok.field_e = null;
+                      TextLinkRenderer.field_e = null;
                     }
                   }
                 }
@@ -435,12 +435,12 @@ class UiWidget extends IntrusiveNode {
                       break regionExit1;
                     }
                     this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
-                    var12 = ok.field_e;
+                    var12 = TextLinkRenderer.field_e;
                     if (var12 != null) {
                       if (var12.field_l instanceof WidgetDropListener) {
                         ((WidgetDropListener) (var12.field_l)).widgetDropped((DropTargetWidgetContainer) null, -27167, var12);
                       }
-                      ok.field_e = null;
+                      TextLinkRenderer.field_e = null;
                     }
                     if (var7 != 0) {
                       if (WallTile.field_v == 0) {
@@ -456,12 +456,12 @@ class UiWidget extends IntrusiveNode {
             if ((gg.field_c == 0) &&
               (DisplayNameSelectionPanel.field_D != 0)) {
               this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
-              var13 = ok.field_e;
+              var13 = TextLinkRenderer.field_e;
               if (var13 != null) {
                 if (var13.field_l instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var13.field_l)).widgetDropped((DropTargetWidgetContainer) null, -27167, var13);
                 }
-                ok.field_e = null;
+                TextLinkRenderer.field_e = null;
               }
               if ((var7 != 0) &&
                 (var5 != 0 &&

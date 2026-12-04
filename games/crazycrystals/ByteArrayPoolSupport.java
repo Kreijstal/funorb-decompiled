@@ -7,7 +7,7 @@ final class ByteArrayPoolSupport {
     static int field_c;
     static RgbSprite[] field_d;
 
-    final static void a(byte[] param0, boolean param1) {
+    final static void decodeIndexedSpriteSheet(byte[] param0, boolean param1) {
         byte dupTemp$0 = 0;
         byte dupTemp$1 = 0;
         int stackIn_36_0 = 0;

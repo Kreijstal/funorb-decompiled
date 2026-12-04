@@ -41,7 +41,7 @@ final class CheckboxWidget extends InteractiveWidget {
         int var3_intLifetime1;
         var4 = CrazyCrystals.field_B;
         try {
-          wc.field_q = VorbisSample.loadByName(param2, "initialset", "level-complete").decodeAllToPcm();
+          BorderedTextFieldRenderer.field_q = VorbisSample.loadByName(param2, "initialset", "level-complete").decodeAllToPcm();
           MainMenu.field_h = VorbisSample.loadByName(param2, "initialset", "crystal1-appear").decodeAllToPcm();
           jj.field_a = VorbisSample.loadByName(param2, "initialset", "crystal2-appear").decodeAllToPcm();
           TeleportTile.field_p = VorbisSample.loadByName(param2, "initialset", "bomb-appear").decodeAllToPcm();

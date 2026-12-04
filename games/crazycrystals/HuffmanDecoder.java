@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ra {
+final class HuffmanDecoder {
     private int[] field_b;
     static CursorNodeHashTable field_d;
     static String field_a;
@@ -16,7 +16,7 @@ final class ra {
         }
     }
 
-    final int a(byte[] param0, int param1, int param2, int param3, int param4, byte[] param5) {
+    final int decodeHuffmanBytes(byte[] param0, int param1, int param2, int param3, int param4, byte[] param5) {
         int dupTemp$0 = 0;
         int incrementValue$1 = 0;
         int dupTemp$2 = 0;
@@ -219,7 +219,7 @@ final class ra {
         }
     }
 
-    private ra() throws Throwable {
+    private HuffmanDecoder() throws Throwable {
         throw new Error();
     }
 

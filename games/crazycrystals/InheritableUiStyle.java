@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class dj extends bd {
+class InheritableUiStyle extends bd {
     private RgbSprite[] field_T;
     private boolean field_X;
     private int field_N;
@@ -47,7 +47,7 @@ class dj extends bd {
         int var1 = -13 % ((-22 - param0) / 36);
     }
 
-    private final void a(dj param0, int param1) {
+    private final void mergeDefinedPropertiesFrom(InheritableUiStyle param0, int param1) {
         RuntimeException stackIn_102_0 = null;
         StringBuilder stackIn_102_1 = null;
         String stackIn_103_2 = null;
@@ -168,7 +168,7 @@ class dj extends bd {
             }
           }
           if (param1 != 2147483647) {
-            dj.clearStaticReferences((byte) 15);
+            InheritableUiStyle.clearStaticReferences((byte) 15);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -185,11 +185,11 @@ class dj extends bd {
         }
     }
 
-    dj(long param0, dj param1) {
+    InheritableUiStyle(long param0, InheritableUiStyle param1) {
         this(param0, param1, 0, 0, 0, 0, (String) null);
     }
 
-    private dj(long param0, dj param1, int param2, int param3, int param4, int param5, String param6) {
+    private InheritableUiStyle(long param0, InheritableUiStyle param1, int param2, int param3, int param4, int param5, String param6) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -212,7 +212,7 @@ class dj extends bd {
         this.field_Q = -1;
         try {
           this.field_e = param0;
-          this.a(param1, 2147483647);
+          this.mergeDefinedPropertiesFrom(param1, 2147483647);
           if (param6 != null) {
             this.field_v = param6;
           }

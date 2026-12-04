@@ -20,7 +20,7 @@ final class NanoFrameTimer extends FrameTimer {
         int var5;
         var5 = CrazyCrystals.field_B;
         if (param1 != -19) {
-          NanoFrameTimer.a(69, -78, -40, (byte) 66);
+          NanoFrameTimer.createSolidPanelFrame(69, -78, -40, (byte) 66);
         }
         if (this.field_e > this.field_i) {
           this.field_m = this.field_m + (-this.field_i + this.field_e);
@@ -40,11 +40,11 @@ final class NanoFrameTimer extends FrameTimer {
         return var4;
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, byte param3) {
+    final static RgbSprite[] createSolidPanelFrame(int param0, int param1, int param2, byte param3) {
         if (param3 < 126) {
           return (RgbSprite[]) null;
         }
-        return FrontendMenu.a(9, param0, 1, param2, param1);
+        return FrontendMenu.createSolidNineSliceFrame(9, param0, 1, param2, param1);
     }
 
     public static void clearTimerSharedReferences(byte param0) {
@@ -55,7 +55,7 @@ final class NanoFrameTimer extends FrameTimer {
           field_o = null;
           return;
         }
-        NanoFrameTimer.a(-125, -56, 33, (byte) -7);
+        NanoFrameTimer.createSolidPanelFrame(-125, -56, 33, (byte) -7);
         field_f = null;
         field_o = null;
     }
@@ -92,7 +92,7 @@ final class NanoFrameTimer extends FrameTimer {
               var3_int = param2;
             }
             var5 = new byte[var3_int];
-            param0.position = param0.position + MidiNoteMask.field_f.a(param0.payload, 0, -1, var3_int, param0.position, var5);
+            param0.position = param0.position + MidiNoteMask.field_f.decodeHuffmanBytes(param0.payload, 0, -1, var3_int, param0.position, var5);
             var6 = BombCountStep.decodeCp1252String((byte) 61, var5, 0, var3_int);
             stackIn_3_0 = var6;
             return stackIn_3_0;

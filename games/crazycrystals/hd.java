@@ -7,7 +7,7 @@ final class hd {
     static String field_a;
     static IntrusiveDeque field_c;
 
-    final static void a(boolean param0) {
+    final static void pushRasterState(boolean param0) {
         RasterStateSnapshot var1 = null;
         RasterStateSnapshot var1Lifetime1;
         if (!param0) {
@@ -16,7 +16,7 @@ final class hd {
             var1 = new RasterStateSnapshot();
           }
           var1.captureRasterState(SoftwareRasterizer.field_l, SoftwareRasterizer.field_i, SoftwareRasterizer.field_d, -26690, SoftwareRasterizer.field_g, SoftwareRasterizer.field_j, SoftwareRasterizer.field_c, SoftwareRasterizer.field_b);
-          ok.field_a.addLast(0, var1);
+          TextLinkRenderer.field_a.addLast(0, var1);
           return;
         }
         field_b = (String) null;
@@ -25,7 +25,7 @@ final class hd {
           var1Lifetime1 = new RasterStateSnapshot();
         }
         var1Lifetime1.captureRasterState(SoftwareRasterizer.field_l, SoftwareRasterizer.field_i, SoftwareRasterizer.field_d, -26690, SoftwareRasterizer.field_g, SoftwareRasterizer.field_j, SoftwareRasterizer.field_c, SoftwareRasterizer.field_b);
-        ok.field_a.addLast(0, var1Lifetime1);
+        TextLinkRenderer.field_a.addLast(0, var1Lifetime1);
     }
 
     public static void clearStaticReferences(int param0) {

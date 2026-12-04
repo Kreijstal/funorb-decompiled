@@ -214,7 +214,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, this.field_K);
             }
             var21.drawRotatedAbout(112, 144, var21.field_n << 4, var21.field_o << 4, -this.field_E << 10, 4096);
-            QuickChatPhraseRepository.a(1);
+            QuickChatPhraseRepository.popRasterState(1);
             this.field_K.drawAdditive(var9 - (var21.field_n >> 1), var10 - var21.field_o, 256);
             return;
           }
@@ -258,7 +258,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var25.drawRotatedAbout(112, 144, var25.field_n << 4, var25.field_o << 4, -this.field_E << 10, 4096);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           this.field_K.drawAdditive(var9Lifetime5 - (var25.field_n >> 1), var10Lifetime5 - var25.field_o, 256);
           return;
         }
@@ -302,7 +302,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, this.field_K);
             }
             var30.drawRotatedAbout(112, 144, var30.field_n << 4, var30.field_o << 4, -this.field_E << 10, 4096);
-            QuickChatPhraseRepository.a(1);
+            QuickChatPhraseRepository.popRasterState(1);
             this.field_K.drawAdditive(var9Lifetime1 - (var30.field_n >> 1), var10Lifetime1 - var30.field_o, 256);
             return;
           }
@@ -346,7 +346,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var34.drawRotatedAbout(112, 144, var34.field_n << 4, var34.field_o << 4, -this.field_E << 10, 4096);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           this.field_K.drawAdditive(var9Lifetime1Lifetime1 - (var34.field_n >> 1), var10Lifetime1Lifetime1 - var34.field_o, 256);
           return;
         }
@@ -388,7 +388,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, this.field_K);
             }
             var50.drawRotatedAbout(112, 144, var50.field_n << 4, var50.field_o << 4, -this.field_E << 10, 4096);
-            QuickChatPhraseRepository.a(1);
+            QuickChatPhraseRepository.popRasterState(1);
             this.field_K.drawAdditive(var9Lifetime2 - (var50.field_n >> 1), var10Lifetime2 - var50.field_o, 256);
             return;
           }
@@ -425,7 +425,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, this.field_K);
           }
           var46.drawRotatedAbout(112, 144, var46.field_n << 4, var46.field_o << 4, -this.field_E << 10, 4096);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           this.field_K.drawAdditive(var9Lifetime2Lifetime1 - (var46.field_n >> 1), var10Lifetime2Lifetime1 - var46.field_o, 256);
           return;
         }
@@ -465,7 +465,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, this.field_K);
           }
           var38.drawRotatedAbout(112, 144, var38.field_n << 4, var38.field_o << 4, -this.field_E << 10, 4096);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           this.field_K.drawAdditive(var9Lifetime3 - (var38.field_n >> 1), var10Lifetime3 - var38.field_o, 256);
           return;
         }
@@ -509,7 +509,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
         }
         var42.drawRotatedAbout(112, 144, var42.field_n << 4, var42.field_o << 4, -this.field_E << 10, 4096);
-        QuickChatPhraseRepository.a(1);
+        QuickChatPhraseRepository.popRasterState(1);
         this.field_K.drawAdditive(var9Lifetime4 - (var42.field_n >> 1), var10Lifetime4 - var42.field_o, 256);
         return;
     }

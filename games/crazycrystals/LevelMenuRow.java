@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class an extends nk {
+final class LevelMenuRow extends TextMenuLabel {
     String field_p;
     static Calendar field_t;
     static BinaryBitmapFont field_q;
@@ -21,13 +21,13 @@ final class an extends nk {
           field_q = null;
           return;
         }
-        an.clearStaticReferences((byte) 58);
+        LevelMenuRow.clearStaticReferences((byte) 58);
         field_u = null;
         field_s = null;
         field_q = null;
     }
 
-    an(int param0, int param1, String param2, int param3, String param4) {
+    LevelMenuRow(int param0, int param1, String param2, int param3, String param4) {
         super(param0, param1, param2, param3);
         try {
           this.field_p = param4;
@@ -38,9 +38,9 @@ final class an extends nk {
 
     final void drawMenuControl(boolean param0, int param1, int param2) {
         if (param2 == 1) {
-          wn.a(param2 ^ -2, param1, this.field_a, this.field_i, this.field_d, this.field_c);
+          CheckboxIconRenderer.drawMenuLabelWithHighlights(param2 ^ -2, param1, this.field_a, this.field_i, this.field_d, this.field_c);
           if (this.field_p != null) {
-            wn.a(-1, 16777215, 377, this.field_p, -20 + this.field_d, this.field_c);
+            CheckboxIconRenderer.drawMenuLabelWithHighlights(-1, 16777215, 377, this.field_p, -20 + this.field_d, this.field_c);
           }
           return;
         }

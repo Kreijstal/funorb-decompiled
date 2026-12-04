@@ -19,18 +19,18 @@ final class AdvanceLevelAfterTallyPhase extends ResultScenePhase {
     }
 
     final static String formatCookieExpiryDate(long param0, byte param1) {
-        an.field_t.setTime(new Date(param0));
-        int var3 = an.field_t.get(7);
+        LevelMenuRow.field_t.setTime(new Date(param0));
+        int var3 = LevelMenuRow.field_t.get(7);
         if (param1 <= 120) {
           byte[] var10 = (byte[]) null;
           AdvanceLevelAfterTallyPhase.copyBytes(-128, (byte[]) null);
         }
-        int var4 = an.field_t.get(5);
-        int var5 = an.field_t.get(2);
-        int var6 = an.field_t.get(1);
-        int var7 = an.field_t.get(11);
-        int var8 = an.field_t.get(12);
-        int var9 = an.field_t.get(13);
+        int var4 = LevelMenuRow.field_t.get(5);
+        int var5 = LevelMenuRow.field_t.get(2);
+        int var6 = LevelMenuRow.field_t.get(1);
+        int var7 = LevelMenuRow.field_t.get(11);
+        int var8 = LevelMenuRow.field_t.get(12);
+        int var9 = LevelMenuRow.field_t.get(13);
         return DropTargetWidgetContainer.field_y[-1 + var3] + ", " + var4 / 10 + var4 % 10 + "-" + KeyCountStep.field_l[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 

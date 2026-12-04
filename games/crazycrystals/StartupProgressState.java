@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class td {
+final class StartupProgressState {
     static double[] field_c;
     static SpatialSoundEffect field_e;
     static String field_a;
     static ProgressDialog field_b;
     static int field_d;
 
-    final static void a(float param0, String param1, boolean param2) {
+    final static void setStartupLoadingStatus(float param0, String param1, boolean param2) {
         try {
           AnimatedScoreTallyPhase.field_i = param1;
           WallTile.field_p = param0;

@@ -8,7 +8,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
     private String field_l;
     private long field_j;
 
-    final static void a(BitmapFont param0, BitmapFont param1, boolean param2, boolean param3, int param4, int param5, int param6, int param7, int param8, int param9, RgbSprite[] param10, RgbSprite[] param11, int param12, int param13, int param14, int param15, int param16) {
+    final static void configureMenuThemeFromSprites(BitmapFont param0, BitmapFont param1, boolean param2, boolean param3, int param4, int param5, int param6, int param7, int param8, int param9, RgbSprite[] param10, RgbSprite[] param11, int param12, int param13, int param14, int param15, int param16) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -26,7 +26,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
           MouseInputHandler.a(126, param13, param3);
           if (!param2) {
             var18 = (RgbSprite[]) null;
-            EncodedNameLoginCredentials.a((BitmapFont) null, (BitmapFont) null, true, false, 27, -22, 78, -62, -125, 77, (RgbSprite[]) null, (RgbSprite[]) null, -82, -3, -91, -105, 37);
+            EncodedNameLoginCredentials.configureMenuThemeFromSprites((BitmapFont) null, (BitmapFont) null, true, false, 27, -22, 78, -62, -125, 77, (RgbSprite[]) null, (RgbSprite[]) null, -82, -3, -91, -105, 37);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -68,7 +68,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         return PlayerExplosionAnimation.field_n;
     }
 
-    final static String a(byte param0, byte[] param1) {
+    final static String decodeCp1252Text(byte param0, byte[] param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -116,11 +116,11 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static void a(boolean param0, boolean param1, String param2, boolean param3) {
+    final static void rebuildAccountLoginDialog(boolean param0, boolean param1, String param2, boolean param3) {
         try {
           if (!param3) {
             RgbSprite[] var5 = (RgbSprite[]) null;
-            EncodedNameLoginCredentials.a((BitmapFont) null, (BitmapFont) null, true, false, 27, -113, -121, 67, 2, -38, (RgbSprite[]) null, (RgbSprite[]) null, 66, -114, 40, 57, 65);
+            EncodedNameLoginCredentials.configureMenuThemeFromSprites((BitmapFont) null, (BitmapFont) null, true, false, 27, -113, -121, 67, 2, -38, (RgbSprite[]) null, (RgbSprite[]) null, 66, -114, 40, 57, 65);
           }
           MusicPatchNode.e(-125);
           LastCrystalBonus.field_g.closeAllDialogs((byte) -100);

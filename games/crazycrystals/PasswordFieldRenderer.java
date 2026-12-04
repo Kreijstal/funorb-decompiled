@@ -1,23 +1,23 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aq extends wc {
+final class PasswordFieldRenderer extends BorderedTextFieldRenderer {
     static boolean field_r;
     static volatile int field_s;
     static PcmSample field_t;
 
-    private aq(BitmapFont param0, int param1) {
+    private PasswordFieldRenderer(BitmapFont param0, int param1) {
         super(param0, param1);
     }
 
-    aq(int param0) {
+    PasswordFieldRenderer(int param0) {
         this(AsyncUrlDownload.field_h, param0);
     }
 
     public static void clearStaticReferences(int param0) {
         field_t = null;
         if (param0 >= -23) {
-          aq.clearStaticReferences(51);
+          PasswordFieldRenderer.clearStaticReferences(51);
         }
     }
 
@@ -57,7 +57,7 @@ final class aq extends wc {
           param1.addFocusListener(IntrusiveDequeIterator.field_b);
           if (param0 < 36) {
             java.awt.Component var3 = (java.awt.Component) null;
-            aq.attachMouseListeners((byte) -118, (java.awt.Component) null);
+            PasswordFieldRenderer.attachMouseListeners((byte) -118, (java.awt.Component) null);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "aq.W(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

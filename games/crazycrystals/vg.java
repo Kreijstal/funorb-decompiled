@@ -36,7 +36,7 @@ final class vg {
           if (ResultScenePhase.field_b == sg.field_b) {
             return ne.field_h;
           }
-          if (!gk.field_e.isComplete(-82)) {
+          if (!RadialSelectorRenderer.field_e.isComplete(-82)) {
             return ne.field_h;
           }
           return DialogMessagePane.field_G;
@@ -47,7 +47,7 @@ final class vg {
         if (ResultScenePhase.field_b == sg.field_b) {
           return ne.field_h;
         }
-        if (!gk.field_e.isComplete(-82)) {
+        if (!RadialSelectorRenderer.field_e.isComplete(-82)) {
           return ne.field_h;
         }
         return DialogMessagePane.field_G;

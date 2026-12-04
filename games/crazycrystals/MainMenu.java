@@ -107,7 +107,7 @@ final class MainMenu extends FrontendMenu {
             if (!sg.field_a) {
               return;
             }
-            an.field_q.drawRightAligned(ll.field_a, 635, 476, 16711680, 0);
+            LevelMenuRow.field_q.drawRightAligned(ll.field_a, 635, 476, 16711680, 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -639,7 +639,7 @@ final class MainMenu extends FrontendMenu {
           var2 += 10;
           incrementValue$19 = var1_int;
           var1_int++;
-          this.field_d[incrementValue$19] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, nk.field_n, 2));
+          this.field_d[incrementValue$19] = (MenuControl) ((Object) new TextMenuButton(690, var2, 180, TextMenuLabel.field_n, 2));
           var2 += 26;
           var2 += 10;
           incrementValue$20 = var1_int;

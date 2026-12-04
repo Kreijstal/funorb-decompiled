@@ -78,8 +78,8 @@ final class la {
             SingleSequencePlayerAnimation.field_g = ArchiveRequest.loadNamedRgbSprite("menu_text", DraggableWidgetContainer.field_H, 10, "benefits");
             CheckboxRenderer.field_a = ArchiveRequest.loadNamedRgbSprite("button_frame", DraggableWidgetContainer.field_H, 10, "benefits");
             DisplayNameSelectionPanel.field_H = ArchiveRequest.loadNamedRgbSprite("arrow", DraggableWidgetContainer.field_H, 10, "benefits");
-            ra.field_c = (BitmapFont) ((Object) hp.a(MusicPatchPcmStream.field_m, 0, "large_font", DraggableWidgetContainer.field_H, "benefits"));
-            SpiderRevealStep.field_k = (BitmapFont) ((Object) hp.a(MusicPatchPcmStream.field_m, 0, "small_font", DraggableWidgetContainer.field_H, "benefits"));
+            HuffmanDecoder.field_c = (BitmapFont) ((Object) hp.loadNamedAlphaBitmapFont(MusicPatchPcmStream.field_m, 0, "large_font", DraggableWidgetContainer.field_H, "benefits"));
+            SpiderRevealStep.field_k = (BitmapFont) ((Object) hp.loadNamedAlphaBitmapFont(MusicPatchPcmStream.field_m, 0, "small_font", DraggableWidgetContainer.field_H, "benefits"));
             var28 = SoftwareRasterizer.field_i;
             var2 = SoftwareRasterizer.field_l;
             var3 = SoftwareRasterizer.field_d;
@@ -93,11 +93,11 @@ final class la {
             var12 = new RgbSprite(195, 221);
             var6 = var12.field_l / 2;
             var12.bindAsRenderTarget();
-            ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{ScoreTallyStep.field_b}, SpiderAttackPlayerAnimation.field_i, 3), var6, 40, 16777215, -1);
+            HuffmanDecoder.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{ScoreTallyStep.field_b}, SpiderAttackPlayerAnimation.field_i, 3), var6, 40, 16777215, -1);
             SpiderRevealStep.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{ScoreTallyStep.field_b}, fj.field_a, 3), var6, 60, 16777215, -1);
-            ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, PlayerTileEntity.field_z, 3), var6, 110, 16777215, -1);
+            HuffmanDecoder.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, PlayerTileEntity.field_z, 3), var6, 110, 16777215, -1);
             SpiderRevealStep.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, MirrorTile.field_s, 3), var6, 130, 16777215, -1);
-            ra.field_c.drawCentred(NanoFrameTimer.field_f, var6, 180, 16777215, -1);
+            HuffmanDecoder.field_c.drawCentred(NanoFrameTimer.field_f, var6, 180, 16777215, -1);
             SpiderRevealStep.field_k.drawCentred(IntrusiveNode.field_c, var6, 200, 16777215, -1);
             hb.a(3, var12.field_u, 0, var12.field_l, var12, -35, 1, 0);
             uh.field_q.bindAsRenderTarget();
@@ -123,15 +123,15 @@ final class la {
             return;
           }
           if (MouseInputHandler.field_c != null &&
-            null != ra.field_c) {
+            null != HuffmanDecoder.field_c) {
             var29 = SoftwareRasterizer.field_i;
             var2Lifetime1 = SoftwareRasterizer.field_l;
             var3Lifetime1 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
             var14 = AgeValidator.substituteIndexedPlaceholders(new String[]{FallingTileEntity.field_t[IntHashTable.field_d]}, Bzip2State.field_C, 3);
-            var5 = ra.field_c.maxLineWidth(var14, wn.field_c);
-            var6Lifetime1 = ra.field_c.textHeight(var14, wn.field_c, ra.field_c.field_u + ra.field_c.field_o);
-            var7Lifetime1 = (wn.field_c - var5) / 2 + SecondaryIntrusiveDeque.field_e;
+            var5 = HuffmanDecoder.field_c.maxLineWidth(var14, CheckboxIconRenderer.field_c);
+            var6Lifetime1 = HuffmanDecoder.field_c.textHeight(var14, CheckboxIconRenderer.field_c, HuffmanDecoder.field_c.field_u + HuffmanDecoder.field_c.field_o);
+            var7Lifetime1 = (CheckboxIconRenderer.field_c - var5) / 2 + SecondaryIntrusiveDeque.field_e;
             var8 = StyledWidgetRenderer.field_u + (-var6Lifetime1 + CampaignKeyRequest.field_h) / 2;
             var5 += 6;
             var7Lifetime1 -= 3;
@@ -176,7 +176,7 @@ final class la {
             MouseInputHandler.field_c.normalizeCanvas();
             var9 = new RgbSprite(MouseInputHandler.field_c.field_n, MouseInputHandler.field_c.field_o);
             var9.bindAsRenderTarget();
-            ra.field_c.drawParagraph(var14, SecondaryIntrusiveDeque.field_e, StyledWidgetRenderer.field_u, wn.field_c, CampaignKeyRequest.field_h, 16777215, -1, 1, 1, ra.field_c.field_u + ra.field_c.field_o);
+            HuffmanDecoder.field_c.drawParagraph(var14, SecondaryIntrusiveDeque.field_e, StyledWidgetRenderer.field_u, CheckboxIconRenderer.field_c, CampaignKeyRequest.field_h, 16777215, -1, 1, 1, HuffmanDecoder.field_c.field_u + HuffmanDecoder.field_c.field_o);
             hb.a(3, var9.field_o, 0, var9.field_n, var9, -42, 1, 0);
             MouseInputHandler.field_c.bindAsRenderTarget();
             var9.draw(0, 0);
@@ -195,7 +195,7 @@ final class la {
             var3Lifetime2 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
             var16 = new RgbSprite(412, 43);
-            var17 = AgeValidator.substituteIndexedPlaceholders(new String[]{BouncyBall.field_A}, nk.field_l, 3);
+            var17 = AgeValidator.substituteIndexedPlaceholders(new String[]{BouncyBall.field_A}, TextMenuLabel.field_l, 3);
             BouncyBall.field_A = null;
             var16.bindAsRenderTarget();
             SpiderRevealStep.field_k.drawParagraph(var17, 3, 3, var16.field_l - 6, var16.field_u - 6, 16777215, -1, 0, 1, SpiderRevealStep.field_k.field_o + SpiderRevealStep.field_k.field_u);

@@ -66,7 +66,7 @@ final class KeyCountStep extends KeyTallyStep {
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], var17));
           }
         }
-        ok.a(param0 ^ 2188450);
+        TextLinkRenderer.clearDecodedSpriteData(param0 ^ 2188450);
         return var1;
     }
 

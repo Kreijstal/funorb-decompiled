@@ -163,16 +163,16 @@ abstract class FallingTileEntity extends PositionedTileEntity {
         }
     }
 
-    final static void a(String param0, int param1) {
+    final static void printClientError(String param0, int param1) {
         System.out.println("Error: " + AchievementSubmission.replaceLiteralText("\n", 0, param0, "%0a"));
         if (param1 != 1) {
-          FallingTileEntity.h(77);
+          FallingTileEntity.compactMeshDepthBuckets(77);
         }
     }
 
     final int getEntitySupportFlags(boolean param0, int param1) {
         if (param1 != 0) {
-          FallingTileEntity.h(24);
+          FallingTileEntity.compactMeshDepthBuckets(24);
           if (this.field_s == 0) {
             return 12;
           }
@@ -244,7 +244,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
           }
           if (param1 != -1) {
             var9 = (String) null;
-            FallingTileEntity.a((String) null, 3);
+            FallingTileEntity.printClientError((String) null, 3);
           }
           stackIn_9_0 = ((1 & param3[param2][2 * param4 + param6].getTileSupportFlags(true, false)) != 0);
           return stackIn_9_0;
@@ -268,7 +268,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
         }
     }
 
-    final static void h(int param0) {
+    final static void compactMeshDepthBuckets(int param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -532,7 +532,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
             LoginMethodToken.field_g = LoginMethodToken.field_g + 12;
             BallClearingBonus.field_j = BallClearingBonus.field_j + 12;
             if (!(this instanceof Bomb)) {
-              stackIn_6_0 = td.field_e;
+              stackIn_6_0 = StartupProgressState.field_e;
             } else {
               stackIn_6_0 = dn.field_d;
             }

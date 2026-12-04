@@ -18,7 +18,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -122) {
-            MatchingFieldValidator.e((byte) 2);
+            MatchingFieldValidator.getCommonUiLoadProgress((byte) 2);
           }
           if (this.field_j instanceof FieldValidatorProvider) {
             var3 = ((FieldValidatorProvider) ((Object) this.field_j)).getFieldValidator(-117);
@@ -103,7 +103,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
 
     final static boolean b(boolean param0) {
         if (param0) {
-          MatchingFieldValidator.e((byte) 86);
+          MatchingFieldValidator.getCommonUiLoadProgress((byte) 86);
           return ne.field_d;
         }
         return ne.field_d;
@@ -199,7 +199,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         return var2Lifetime2;
     }
 
-    final static int e(byte param0) {
+    final static int getCommonUiLoadProgress(byte param0) {
         if (2 > FirstCrystalCountStep.field_j) {
           return 0;
         }
@@ -210,10 +210,10 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (!MembershipBenefitsMenu.field_k.tryLoadGroupByName(-20402, "commonui")) {
             return 40;
           }
-          if (!ok.field_c.ensureIndexLoaded((byte) 102)) {
+          if (!TextLinkRenderer.field_c.ensureIndexLoaded((byte) 102)) {
             return 50;
           }
-          if (!ok.field_c.tryLoadGroupByName(-20402, "commonui")) {
+          if (!TextLinkRenderer.field_c.tryLoadGroupByName(-20402, "commonui")) {
             return 60;
           }
           if (!FullscreenFocusCanvas.field_a.ensureIndexLoaded((byte) 102)) {
@@ -240,10 +240,10 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (!MembershipBenefitsMenu.field_k.tryLoadGroupByName(-20402, "commonui")) {
             return 57;
           }
-          if (!ok.field_c.ensureIndexLoaded((byte) 102)) {
+          if (!TextLinkRenderer.field_c.ensureIndexLoaded((byte) 102)) {
             return 71;
           }
-          if (!ok.field_c.tryLoadGroupByName(-20402, "commonui")) {
+          if (!TextLinkRenderer.field_c.tryLoadGroupByName(-20402, "commonui")) {
             return 80;
           }
           if (!FullscreenFocusCanvas.field_a.ensureIndexLoaded((byte) 102)) {
@@ -256,7 +256,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         if (param0 <= -6) {
           return 100;
         }
-        MatchingFieldValidator.e((byte) 119);
+        MatchingFieldValidator.getCommonUiLoadProgress((byte) 119);
         return 100;
     }
 

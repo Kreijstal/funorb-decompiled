@@ -117,7 +117,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           field_N = (SpatialSoundEffect) null;
         }
         String var4 = (String) null;
-        EncodedNameLoginCredentials.a(param1, param2, (String) null, true);
+        EncodedNameLoginCredentials.rebuildAccountLoginDialog(param1, param2, (String) null, true);
     }
 
     final String getAccountIdentifier(int param0) {
@@ -160,8 +160,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         IntrusiveDequeIterator.field_d = (PuzzleTile[][]) null;
         EmailLoginCredentials.field_i = null;
         LevelLostScene.field_m = false;
-        gm.field_c = null;
-        td.field_c = null;
+        ArchivedSpriteDecoder.field_c = null;
+        StartupProgressState.field_c = null;
         ScoreModifierCountStep.field_o = null;
         var2 = new MainMenu();
         if (FriendlyFirePenalty.field_i) {
@@ -230,7 +230,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ve var6 = null;
+        TintedFrameButtonRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -273,9 +273,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               this.field_H = new InteractiveWidget(LaserTraceCursor.field_d, (WidgetEventListener) (this));
             }
           }
-          this.field_J.field_i = (WidgetRenderer) ((Object) new wc(10000536));
-          this.field_z.field_i = (WidgetRenderer) ((Object) new aq(10000536));
-          var6 = new ve();
+          this.field_J.field_i = (WidgetRenderer) ((Object) new BorderedTextFieldRenderer(10000536));
+          this.field_z.field_i = (WidgetRenderer) ((Object) new PasswordFieldRenderer(10000536));
+          var6 = new TintedFrameButtonRenderer();
           this.field_M.field_i = (WidgetRenderer) ((Object) var6);
           if (this.field_G != null) {
             this.field_G.field_i = (WidgetRenderer) ((Object) var6);
@@ -289,10 +289,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           if (!this.field_E) {
             if (!this.field_A) {
-              this.field_G.field_i = (WidgetRenderer) ((Object) new ok());
+              this.field_G.field_i = (WidgetRenderer) ((Object) new TextLinkRenderer());
             } else {
               this.field_G.field_t = CipherPacketBuffer.field_o;
-              this.field_G.field_i = (WidgetRenderer) ((Object) new ok());
+              this.field_G.field_i = (WidgetRenderer) ((Object) new TextLinkRenderer());
             }
           } else {
             this.field_G.field_t = OffsetEntityTile.field_n;

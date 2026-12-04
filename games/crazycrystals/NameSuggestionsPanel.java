@@ -81,7 +81,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
     }
 
-    final static ModelMesh a(int param0, CipherPacketBuffer param1) {
+    final static ModelMesh decodePackedLogoMesh(int param0, CipherPacketBuffer param1) {
         int var7 = 0;
         ModelMesh stackIn_25_0 = null;
         RuntimeException stackIn_28_0 = null;
@@ -296,7 +296,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        ok var4 = null;
+        TextLinkRenderer var4 = null;
         int var6 = 0;
         var6 = CrazyCrystals.field_B;
         try {
@@ -308,7 +308,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (var4_int = 0; var4_int < var3_int; var4_int++) {
               this.field_B[var4_int] = BombCountStep.a((byte) 127, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
-            var4 = new ok(AsyncUrlDownload.field_h, 0, 1);
+            var4 = new TextLinkRenderer(AsyncUrlDownload.field_h, 0, 1);
             this.field_D = new InteractiveWidget[var3_int + 1];
             for (var5 = param1; var3_int > var5; var5++) {
               this.field_D[var5] = new InteractiveWidget(this.field_B[var5], (WidgetEventListener) (this));

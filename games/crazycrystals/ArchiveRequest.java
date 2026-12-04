@@ -196,7 +196,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             } while (var30 == 0);
             break;
           }
-          ok.a(param1, var7_int, (byte) -119, param4, var8);
+          TextLinkRenderer.a(param1, var7_int, (byte) -119, param4, var8);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -240,8 +240,8 @@ abstract class ArchiveRequest extends DualLinkNode {
           if (param3 <= 53) {
             ArchiveRequest.a((byte) 54);
           }
-          if (gm.decodeArchivedSpriteSheet(param2, param0, true, param1)) {
-            stackIn_7_0 = mm.a(71);
+          if (ArchivedSpriteDecoder.decodeArchivedSpriteSheet(param2, param0, true, param1)) {
+            stackIn_7_0 = mm.createDecodedRgbSprites(71);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;

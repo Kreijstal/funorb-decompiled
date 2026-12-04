@@ -20,7 +20,7 @@ final class RasterClipSnapshot {
         if (param0 >= -44) {
           RasterClipSnapshot.clearStaticReferences(97);
         }
-        ok.a(2188450);
+        TextLinkRenderer.clearDecodedSpriteData(2188450);
         return var1;
     }
 

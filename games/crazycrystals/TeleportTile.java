@@ -162,7 +162,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
           ((RgbSprite) (Object) stackIn_3_0[stackIn_4_1]).drawScaledAdditive(param4, param5, 2 * param1, 2 * param2, 128);
           var7 = -115 % ((param0 - 74) / 41);
           if (param3) {
-            stackIn_10_0 = an.field_q;
+            stackIn_10_0 = LevelMenuRow.field_q;
             if (this.field_o != 0) {
               stackIn_11_1 = Integer.toString(this.field_o);
             } else {
@@ -182,7 +182,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
           ((RgbSprite) (Object) stackIn_26_0[stackIn_27_1]).drawScaledAdditive(param4, param5, 2 * param1, 2 * param2, 128);
           var7Lifetime1 = -115 % ((param0 - 74) / 41);
           if (param3) {
-            stackIn_31_0 = an.field_q;
+            stackIn_31_0 = LevelMenuRow.field_q;
             if (this.field_o != 0) {
               stackIn_32_1 = Integer.toString(this.field_o);
             } else {
@@ -201,7 +201,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         ((RgbSprite) (Object) stackIn_16_0[stackIn_17_1]).drawAdditive(param4, param5, 128);
         var7Lifetime2 = -115 % ((param0 - 74) / 41);
         if (param3) {
-          stackIn_21_0 = an.field_q;
+          stackIn_21_0 = LevelMenuRow.field_q;
           if (this.field_o != 0) {
             stackIn_22_1 = Integer.toString(this.field_o);
           } else {

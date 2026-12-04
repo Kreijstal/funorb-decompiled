@@ -8,8 +8,8 @@ final class QuickChatPhraseRepository {
     private WeightedLruCache field_d;
     static int field_b;
 
-    final static void a(int param0) {
-        RasterStateSnapshot var1 = (RasterStateSnapshot) (ok.field_a.removeLast(-125));
+    final static void popRasterState(int param0) {
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (TextLinkRenderer.field_a.removeLast(-125));
         if (var1 == null) {
           throw new IllegalStateException();
         }

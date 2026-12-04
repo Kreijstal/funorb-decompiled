@@ -310,7 +310,7 @@ final class StyledWidgetRenderer extends DefaultTextWidgetRenderer {
             }
           }
           this.field_w.drawWidgetAppearance(this, param2, param3, param0, 36);
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

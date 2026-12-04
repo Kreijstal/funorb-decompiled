@@ -64,7 +64,7 @@ final class MarkedValueWidget extends InteractiveWidget {
     }
 
     final static void drawGameBoardWithOverlay(int param0) {
-        DraggableWidgetContainer.a(true, IntrusiveDequeIterator.field_d, 480, 480, EmailLoginCredentials.field_i[1], 0, EmailLoginCredentials.field_i[2], 0, (byte) -32, EmailLoginCredentials.field_i[0]);
+        DraggableWidgetContainer.drawBoardTiles(true, IntrusiveDequeIterator.field_d, 480, 480, EmailLoginCredentials.field_i[1], 0, EmailLoginCredentials.field_i[2], 0, (byte) -32, EmailLoginCredentials.field_i[0]);
         if (param0 != -26477) {
           byte[] var2 = (byte[]) null;
           MarkedValueWidget.createDecodedCoverageFont(44, (byte[]) null);
@@ -148,7 +148,7 @@ final class MarkedValueWidget extends InteractiveWidget {
             return (CoverageBitmapFont) (stackIn_2_0);
           }
           var2 = new CoverageBitmapFont(param1, PlayerExplosionAnimation.field_k, MouseWheelInput.field_a, PlayerExplosionAnimation.field_l, je.field_c, BouncyBall.field_z, ui.field_c);
-          ok.a(2188450);
+          TextLinkRenderer.clearDecodedSpriteData(2188450);
           if (param0 != -18289) {
             MarkedValueWidget.clearStaticReferences((byte) -96);
           }

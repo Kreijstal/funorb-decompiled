@@ -88,7 +88,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(boolean param0, PuzzleTile[][] param1, int param2, int param3, double param4, int param5, double param6, int param7, byte param8, double param9) {
+    final static void drawBoardTiles(boolean param0, PuzzleTile[][] param1, int param2, int param3, double param4, int param5, double param6, int param7, byte param8, double param9) {
         int var23 = 0;
         int var26 = 0;
         RuntimeException stackIn_24_0 = null;
@@ -110,7 +110,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         RasterClipSnapshot var29 = null;
         var28 = CrazyCrystals.field_B;
         try {
-          var29 = jf.a(param7 + param3, param5, 0, param5 + param2, param7);
+          var29 = RasterClipManager.a(param7 + param3, param5, 0, param5 + param2, param7);
           if (var29 == null) {
             return;
           }
@@ -238,7 +238,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static AwtRasterBuffer a(int param0, int param1, java.awt.Component param2, int param3) {
+    final static AwtRasterBuffer createComponentRasterBuffer(int param0, int param1, java.awt.Component param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;
@@ -335,7 +335,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           }
           if (param5 == 1) {
             this.field_G = -param4 + (param1 - this.field_j);
-            ok.field_e = this;
+            TextLinkRenderer.field_e = this;
             this.field_z = -this.field_r + (param6 - param0);
           }
           this.field_s = param5;

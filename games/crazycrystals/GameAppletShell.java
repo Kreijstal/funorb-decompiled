@@ -90,7 +90,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (StickyBall.isDecimalInteger((CharSequence) ((Object) var4), (byte) -123) &&
-                        !(SpiderCountStep.a(100, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(SpiderCountStep.parseDecimalInteger(100, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(0, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -148,7 +148,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 lc.recordMaximumHeapMegabytes(24536);
                 this.b(-42);
-                MusicPatch.field_o = DraggableWidgetContainer.a(SocketArchiveNetworkClient.field_r, 6641, (java.awt.Component) ((Object) DialogMessagePane.field_D), AccountFormValue.field_f);
+                MusicPatch.field_o = DraggableWidgetContainer.createComponentRasterBuffer(SocketArchiveNetworkClient.field_r, 6641, (java.awt.Component) ((Object) DialogMessagePane.field_D), AccountFormValue.field_f);
                 this.initializeClient((byte) -82);
                 MouseWheelInput.field_h = sn.createNanoFrameTimer(27801);
                 do {

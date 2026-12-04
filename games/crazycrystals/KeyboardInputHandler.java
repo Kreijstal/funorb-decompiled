@@ -18,7 +18,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
               65535 != var2_int &&
               TileOverlay.isSupportedCp1252KeyCharacter(true, (char) var2_int)) {
               var3 = 127 & LabeledWidgetContainer.field_A + 1;
-              if (var3 != td.field_d) {
+              if (var3 != StartupProgressState.field_d) {
                 MainMenu.field_o[LabeledWidgetContainer.field_A] = -1;
                 tp.field_i[LabeledWidgetContainer.field_A] = (char)var2_int;
                 LabeledWidgetContainer.field_A = var3;
@@ -50,7 +50,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         RuntimeException var2 = null;
         try {
           if (null != uf.field_c) {
-            jf.field_a = 0;
+            RasterClipManager.field_a = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               rg.field_a.length > var2_int) {
@@ -111,7 +111,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           if (uf.field_c == null) {
             return;
           }
-          jf.field_a = 0;
+          RasterClipManager.field_a = 0;
           var2_int = param0.getKeyCode();
           if (var2_int >= 0 &&
             rg.field_a.length > var2_int) {
@@ -132,7 +132,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
           if (var2_int >= 0) {
             var3 = LabeledWidgetContainer.field_A + 1 & 127;
-            if (var3 != td.field_d) {
+            if (var3 != StartupProgressState.field_d) {
               MainMenu.field_o[LabeledWidgetContainer.field_A] = var2_int;
               tp.field_i[LabeledWidgetContainer.field_A] = (char)0;
               LabeledWidgetContainer.field_A = var3;
@@ -160,7 +160,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3) {
+    final static void setOverlayTextColors(int param0, byte param1, int param2, int param3) {
         SpriteGeometry.field_s = param3;
         if (param1 <= 113) {
           return;

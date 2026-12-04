@@ -157,7 +157,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
           var2 = new RgbSprite(param1.getFileByName(7693, "", "final_frame.jpg"), (java.awt.Component) ((Object) DialogMessagePane.field_D));
           var3 = var2.field_l;
           var4 = var2.field_u;
-          hd.a(false);
+          hd.pushRasterState(false);
           if (param0 >= -58) {
             field_l = (PcmSample) null;
           }
@@ -168,7 +168,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
           ne.field_e.bindAsRenderTarget();
           var2.drawOpaque(0, -EarthTile.field_p.field_u);
           ne.field_e.field_t = EarthTile.field_p.field_u;
-          QuickChatPhraseRepository.a(1);
+          QuickChatPhraseRepository.popRasterState(1);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "de.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

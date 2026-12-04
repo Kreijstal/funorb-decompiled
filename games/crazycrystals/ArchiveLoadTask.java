@@ -20,7 +20,7 @@ final class ArchiveLoadTask {
         var1 = IntrusiveDequeIterator.field_b;
         synchronized (var1) {
           gg.field_c = MenuOverlay.field_b;
-          aq.field_s = aq.field_s + 1;
+          PasswordFieldRenderer.field_s = PasswordFieldRenderer.field_s + 1;
           ScoreModifierCountStep.field_i = PlayerTileEntity.field_C;
           IsaacRandom.field_h = OffsetSparkBurstOverlay.field_s;
           DualLinkNode.field_h = ArchiveRequest.field_m;

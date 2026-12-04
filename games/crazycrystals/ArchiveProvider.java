@@ -16,7 +16,7 @@ abstract class ArchiveProvider {
         field_b = null;
     }
 
-    final static void a(ResourceArchive param0, byte param1) {
+    final static void loadStartupLogoMeshes(ResourceArchive param0, byte param1) {
         int var3 = 0;
         int var4 = 0;
         ModelMesh var5 = null;
@@ -44,7 +44,7 @@ abstract class ArchiveProvider {
           je.field_d = new int[var3][];
           SpiderRevealStep.field_o = new ModelMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {
-            SpiderRevealStep.field_o[var4] = NameSuggestionsPanel.a(-31741, var8);
+            SpiderRevealStep.field_o[var4] = NameSuggestionsPanel.decodePackedLogoMesh(-31741, var8);
           }
           var10.endBitAccess(-2321);
           var9 = 0;

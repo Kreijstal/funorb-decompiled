@@ -125,7 +125,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         int var3 = -18 % ((param0 + 26) / 60);
         RgbSprite[] var4 = new RgbSprite[9];
         RgbSprite[] var2 = var4;
-        var4[4] = SpriteGeometry.a(64, -64, param1);
+        var4[4] = SpriteGeometry.createSolidSquareSprite(64, -64, param1);
         return var2;
     }
 
@@ -186,9 +186,9 @@ final class Spider extends PositionedTileEntity implements Cloneable {
     final static int e(byte param0) {
         if (param0 != 125) {
           Spider.clearDeclaredStaticReferences(-58);
-          return jf.field_a;
+          return RasterClipManager.field_a;
         }
-        return jf.field_a;
+        return RasterClipManager.field_a;
     }
 
     final PuzzleTile finishEntityMove(OffsetEntityTile param0, PuzzleTile[][] param1, int param2, int param3, int param4, int param5, int param6) {
@@ -513,9 +513,9 @@ final class Spider extends PositionedTileEntity implements Cloneable {
 
     final static void i(int param0) {
         double var7 = 0.0;
-        double var1 = td.field_c[0] / td.field_c[2] - cn.field_d[0] / cn.field_d[2];
-        double var3 = -(cn.field_d[1] / cn.field_d[2]) + td.field_c[1] / td.field_c[2];
-        double var5 = Math.log(td.field_c[2] / cn.field_d[2]) * 24.0;
+        double var1 = StartupProgressState.field_c[0] / StartupProgressState.field_c[2] - cn.field_d[0] / cn.field_d[2];
+        double var3 = -(cn.field_d[1] / cn.field_d[2]) + StartupProgressState.field_c[1] / StartupProgressState.field_c[2];
+        double var5 = Math.log(StartupProgressState.field_c[2] / cn.field_d[2]) * 24.0;
         double var7Lifetime1;
         if (param0 == 22075) {
           var7 = Math.sqrt(var5 * var5 + (var3 * var3 + var1 * var1));

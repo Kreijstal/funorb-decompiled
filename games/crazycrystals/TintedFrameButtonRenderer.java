@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ve extends DefaultTextWidgetRenderer {
+final class TintedFrameButtonRenderer extends DefaultTextWidgetRenderer {
     private int field_r;
     static boolean field_t;
     private int field_s;
     private int field_q;
     private RgbSprite[] field_u;
 
-    final static CoverageBitmapFont a(int param0, ResourceArchive param1, int param2, ResourceArchive param3, int param4) {
+    final static CoverageBitmapFont loadBinaryBitmapFontById(int param0, ResourceArchive param1, int param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         CoverageBitmapFont stackIn_5_0 = null;
         CoverageBitmapFont stackIn_7_0 = null;
@@ -19,7 +19,7 @@ final class ve extends DefaultTextWidgetRenderer {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!gm.decodeArchivedSpriteSheet(param1, param2, true, param4)) {
+          if (!ArchivedSpriteDecoder.decodeArchivedSpriteSheet(param1, param2, true, param4)) {
             return null;
           }
           if (param0 >= 53) {
@@ -103,11 +103,11 @@ final class ve extends DefaultTextWidgetRenderer {
         }
     }
 
-    public ve() {
+    public TintedFrameButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 
-    private ve(int param0, int param1, int param2) {
+    private TintedFrameButtonRenderer(int param0, int param1, int param2) {
         this.field_s = param0;
         this.field_u = ValidationStatusIcon.field_B;
         this.field_r = param1;

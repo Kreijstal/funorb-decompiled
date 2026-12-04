@@ -11,7 +11,7 @@ final class IntrusiveNodeHashTable implements Iterable {
     static String field_d;
     IntrusiveNode[] field_c;
 
-    final static void a(byte param0) {
+    final static void closeArchiveAndCacheServices(byte param0) {
         try {
           int var1_int = 0;
           IOException iOException = null;
@@ -36,7 +36,7 @@ final class IntrusiveNodeHashTable implements Iterable {
               }
             }
             if (param0 != -127) {
-              IntrusiveNodeHashTable.a((byte) 124);
+              IntrusiveNodeHashTable.closeArchiveAndCacheServices((byte) 124);
             }
             if (DebouncedFieldValidator.field_d != null) {
               for (var1_int = 0; var1_int < DebouncedFieldValidator.field_d.length; var1_int++) {

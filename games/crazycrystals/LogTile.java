@@ -32,7 +32,7 @@ final class LogTile extends TileOverlay implements Cloneable {
           if (param0 != 23525) {
             this.drawTileForeground(-84, -83, 69, false, 69, 108);
           }
-          stackIn_3_0 = PacketBuffer.a(MarkedValueWidget.field_F, param1, new LogTile(new FloorTile(-1)), (byte) -83, nk.field_m);
+          stackIn_3_0 = PacketBuffer.a(MarkedValueWidget.field_F, param1, new LogTile(new FloorTile(-1)), (byte) -83, TextMenuLabel.field_m);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
