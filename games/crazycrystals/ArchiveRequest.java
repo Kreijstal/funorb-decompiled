@@ -98,7 +98,7 @@ abstract class ArchiveRequest extends DualLinkNode {
                   var21 = param1.field_u[var18];
                   cf.field_b[var18] = var15 * var21 + var12 * var20 + var9 * var19 >> 16;
                   EmailValidationError.field_a[var18] = var21 * var16 + var13 * var20 + var19 * var10 >> 16;
-                  vm.field_d[var18] = var19 * var11 - (-(var14 * var20) - var21 * var17) >> 16;
+                  ArchiveLoadingProgress.field_d[var18] = var19 * var11 - (-(var14 * var20) - var21 * var17) >> 16;
                   var18++;
                   break scanLoop1;
                 }
@@ -191,7 +191,7 @@ abstract class ArchiveRequest extends DualLinkNode {
               var21 = param1.field_u[var18];
               cf.field_b[var18] = var15 * var21 + var12 * var20 + var9 * var19 >> 16;
               EmailValidationError.field_a[var18] = var21 * var16 + var13 * var20 + var19 * var10 >> 16;
-              vm.field_d[var18] = var19 * var11 - (-(var14 * var20) - var21 * var17) >> 16;
+              ArchiveLoadingProgress.field_d[var18] = var19 * var11 - (-(var14 * var20) - var21 * var17) >> 16;
               var18++;
             } while (var30 == 0);
             break;
@@ -304,7 +304,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         }
     }
 
-    public static void c(byte param0) {
+    public static void clearSharedSpriteReferences(byte param0) {
         try {
           field_p = (RgbSprite[][]) null;
           field_o = null;
@@ -339,7 +339,7 @@ abstract class ArchiveRequest extends DualLinkNode {
             return stackIn_2_0;
           }
           var5 = param1.getFileIdByName(-2862, param0, var4_int);
-          stackIn_4_0 = sj.loadFirstRgbSpriteById(var5, var4_int, param1, 28);
+          stackIn_4_0 = QuickChatParameterType.loadFirstRgbSpriteById(var5, var4_int, param1, 28);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

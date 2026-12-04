@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class CrystalTile extends TileOverlay implements Cloneable {
-    static am field_p;
+    static SpatialSoundEffect field_p;
     private int field_n;
     private int field_m;
     static int field_o;
@@ -111,7 +111,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
 
     final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
-          field_p = (am) null;
+          field_p = (SpatialSoundEffect) null;
           return 12;
         }
         return 12;
@@ -163,8 +163,8 @@ final class CrystalTile extends TileOverlay implements Cloneable {
         var9 = CrazyCrystals.field_B;
         try {
           wd.field_j = wd.field_j - 1;
-          mb.field_g = mb.field_g - ArchiveNetworkClient.field_l;
-          if (vh.field_a &&
+          LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
+          if (PlayerLevelStatistics.field_a &&
             1 == uo.field_o &&
             param5 + param2 == 6 + w.field_f &&
             9 + ia.field_i == param3 + param0) {
@@ -179,28 +179,28 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           je.field_j = je.field_j - 8;
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
           fn.field_j = fn.field_j + wd.field_j;
-          sc.field_i[this.field_n].a(128, 12 * (param5 + param2), 12 * (param3 + param0), 0, (byte) -111);
+          sc.field_i[this.field_n].accumulateSpatialSound(128, 12 * (param5 + param2), 12 * (param3 + param0), 0, (byte) -111);
           gm.field_c[this.field_n] = gm.field_c[this.field_n] - 1;
           var10 = (PlayerTileEntity) (param1);
           var11 = var10;
           if (null == ModalDialog.field_D) {
             dupTemp$0 = q.field_a[var10.field_u].field_e;
             dupTemp$0[this.field_n] = dupTemp$0[this.field_n] + 1;
-            if (tm.field_e > MouseWheelInput.field_b) {
+            if (IntrusiveDequeIterator.field_e > MouseWheelInput.field_b) {
               rl.field_h = 1 << var11.field_u;
-              MouseWheelInput.field_b = tm.field_e;
+              MouseWheelInput.field_b = IntrusiveDequeIterator.field_e;
             } else {
               rl.field_h = rl.field_h | 1 << var11.field_u;
             }
             if (this.field_n == 0) {
               fn.field_j = fn.field_j + 60;
-              mb.field_g = mb.field_g + 50;
+              LoginMethodToken.field_g = LoginMethodToken.field_g + 50;
             } else {
               fn.field_j = fn.field_j + 800;
-              mb.field_g = mb.field_g + 700;
+              LoginMethodToken.field_g = LoginMethodToken.field_g + 700;
             }
           }
-          this.field_l.recordTileAttribution(1 << var11.field_u, true, tm.field_e);
+          this.field_l.recordTileAttribution(1 << var11.field_u, true, IntrusiveDequeIterator.field_e);
           stackIn_16_0 = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -92, param5, param6);
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -226,7 +226,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
     public static void clearStaticReferences(int param0) {
         field_p = null;
         if (param0 != 6) {
-          field_p = (am) null;
+          field_p = (SpatialSoundEffect) null;
         }
     }
 

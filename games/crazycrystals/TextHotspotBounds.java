@@ -41,7 +41,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_i = null;
         field_g = null;
         if (param0 != -56) {
@@ -192,7 +192,7 @@ final class TextHotspotBounds extends IntrusiveNode {
 
     final static void a(int param0, RgbSprite param1) {
         try {
-          mb.field_b = param1;
+          LoginMethodToken.field_b = param1;
           int var2_int = 84 / ((-64 - param0) / 41);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "fo.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

@@ -18,7 +18,7 @@ final class nl extends PlayerTileAnimation {
         int var11;
         int var12;
         int var13;
-        wm var14;
+        RasterClipSnapshot var14;
         int var16;
         var16 = CrazyCrystals.field_B;
         if (24 <= this.field_i) {
@@ -55,7 +55,7 @@ final class nl extends PlayerTileAnimation {
               return;
             }
             vj.field_a[(1 ^ this.field_j) + 4][this.field_i % 12].drawGrayModulatedScaled(var9, var11, var8 * 2, 3 * var10, LevelCompleteEntrancePhase.field_f[this.field_a.field_u]);
-            var14.a((byte) -99);
+            var14.restoreClip((byte) -99);
             if (param4) {
               for (var15 = param2 + param6; var15 < param6 + 2 * param2; var15++) {
                 SoftwareRasterizer.drawHorizontalLineAlpha(var9, var15, 2 * var8, 0, (-param2 + var15 - param6) * 256 / param2);
@@ -86,7 +86,7 @@ final class nl extends PlayerTileAnimation {
     final PlayerTileAnimation advancePlayerAnimation(int param0) {
         this.field_i = this.field_i + 1;
         if (this.field_i == 24) {
-          SecondaryNodeDeque.field_d.a(96, 12 * this.field_a.field_A, this.field_a.field_t * 12, 0, (byte) -111);
+          SecondaryNodeDeque.field_d.accumulateSpatialSound(96, 12 * this.field_a.field_A, this.field_a.field_t * 12, 0, (byte) -111);
         }
         if (this.field_i == 48) {
           this.field_h.field_j = (PositionedTileEntity) ((Object) this.field_a);

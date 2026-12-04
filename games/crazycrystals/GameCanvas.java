@@ -8,7 +8,7 @@ final class GameCanvas extends java.awt.Canvas {
     static String field_c;
     static String field_b;
 
-    public static void a(byte param0) {
+    public static void clearCanvasSharedReferences(byte param0) {
         field_c = null;
         field_a = null;
         field_b = null;

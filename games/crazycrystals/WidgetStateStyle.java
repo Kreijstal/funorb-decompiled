@@ -6,7 +6,7 @@ final class WidgetStateStyle {
     static IntrusiveDeque field_c;
     RgbSprite[] field_k;
     private int field_e;
-    static am field_b;
+    static SpatialSoundEffect field_b;
     static int field_d;
     private int field_j;
     private int field_i;
@@ -49,7 +49,7 @@ final class WidgetStateStyle {
 
     final WidgetStateStyle setTextShadowColor(int param0, int param1) {
         if (param1 != 0) {
-          field_b = (am) null;
+          field_b = (SpatialSoundEffect) null;
           this.field_f = param0;
           return this;
         }

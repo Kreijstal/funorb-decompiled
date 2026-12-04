@@ -103,11 +103,11 @@ abstract class rl extends TileScoreTallyStep {
         rc.field_a = ModalDialogHost.field_z[param1];
         CrystalTile.field_o = param1;
         if (param1 == 0) {
-          vh.field_a = true;
+          PlayerLevelStatistics.field_a = true;
         }
         uo.field_o = param2;
         MusicPatch.field_h = param2;
-        mb.field_g = 25;
+        LoginMethodToken.field_g = 25;
         ArchiveNetworkClient.field_l = 10;
         wd.field_j = 60;
         fn.field_j = 8;
@@ -117,7 +117,7 @@ abstract class rl extends TileScoreTallyStep {
           WeightedLruCache.field_a = MusicPatchPcmStream.field_n;
           fp.field_a = LabeledWidgetContainer.field_F;
           var3 = param2;
-          mb.field_g = mb.field_g + var3;
+          LoginMethodToken.field_g = LoginMethodToken.field_g + var3;
           AccountCreationResultPanel.n(-26);
           MouseInputHandler.field_b = null;
           Bzip2State.field_n = 0;

@@ -81,7 +81,7 @@ final class MainMenu extends FrontendMenu {
           vp.field_i[0][this.field_m].drawScaled(-46 + (kf.field_c + 20), var5, 42, 63);
           vp.field_i[0][this.field_m].drawScaled(me.field_b + 20 + 4, var5, 42, 63);
           if (param1) {
-            MainMenu.d((byte) 114);
+            MainMenu.clearMainMenuSharedResources((byte) 114);
           }
           for (var6 = 0; var6 < this.field_d.length; var6++) {
             if (~param0 != ~var6) {
@@ -251,7 +251,7 @@ final class MainMenu extends FrontendMenu {
     final void drawMenu(int param0) {
         try {
           if (param0 != 8) {
-            MainMenu.d((byte) 102);
+            MainMenu.clearMainMenuSharedResources((byte) 102);
           }
           this.e(79);
           this.a(-1, false);
@@ -438,7 +438,7 @@ final class MainMenu extends FrontendMenu {
               }
             }
             if (param0) {
-              MainMenu.d((byte) -80);
+              MainMenu.clearMainMenuSharedResources((byte) -80);
             }
             Runtime.getRuntime().exec("cmd /c start \"j\" \"" + param1 + "\"");
             return true;
@@ -461,7 +461,7 @@ final class MainMenu extends FrontendMenu {
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearMainMenuSharedResources(byte param0) {
         try {
           field_k = null;
           field_p = null;

@@ -54,7 +54,7 @@ class bd extends DualLinkNode {
         uo.field_o = uo.field_o - 1;
     }
 
-    public static void e(int param0) {
+    public static void clearBombSharedResources(int param0) {
         if (param0 != 7279) {
           bd.a(102, (byte) -53);
           field_n = null;

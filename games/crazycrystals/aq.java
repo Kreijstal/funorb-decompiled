@@ -52,9 +52,9 @@ final class aq extends wc {
 
     final static void attachMouseListeners(byte param0, java.awt.Component param1) {
         try {
-          param1.addMouseListener(tm.field_b);
-          param1.addMouseMotionListener(tm.field_b);
-          param1.addFocusListener(tm.field_b);
+          param1.addMouseListener(IntrusiveDequeIterator.field_b);
+          param1.addMouseMotionListener(IntrusiveDequeIterator.field_b);
+          param1.addFocusListener(IntrusiveDequeIterator.field_b);
           if (param0 < 36) {
             java.awt.Component var3 = (java.awt.Component) null;
             aq.attachMouseListeners((byte) -118, (java.awt.Component) null);

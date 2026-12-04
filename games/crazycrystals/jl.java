@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class jl {
-    static sj field_g;
+    static QuickChatParameterType field_g;
     static String[] field_a;
     static String field_f;
     static RgbSprite field_b;
@@ -23,7 +23,7 @@ final class jl {
         return true;
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_e = null;
         field_b = null;
         field_f = null;
@@ -160,7 +160,7 @@ final class jl {
     }
 
     static {
-        field_g = new sj(6, 0, 4, 2);
+        field_g = new QuickChatParameterType(6, 0, 4, 2);
         field_f = "Waiting for music";
         field_c = new int[]{5, 70, 12, 5, 25};
     }

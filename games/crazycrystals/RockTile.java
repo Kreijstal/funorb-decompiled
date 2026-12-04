@@ -55,7 +55,7 @@ final class RockTile extends FallingTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (0 < param3) {
-            fp.field_c.a(64, param4 * 12, 12 * param1, 0, (byte) -111);
+            fp.field_c.accumulateSpatialSound(64, param4 * 12, 12 * param1, 0, (byte) -111);
           }
           if (!param2) {
             stackIn_6_0 = super.beginEntityMove(param0, param1, false, param3, param4, param5);
@@ -117,12 +117,12 @@ final class RockTile extends FallingTileEntity implements Cloneable {
             RockTile.clearStaticReferences(false);
           }
           fn.field_j = fn.field_j - 5;
-          mb.field_g = mb.field_g - 5;
+          LoginMethodToken.field_g = LoginMethodToken.field_g - 5;
           fp.field_a = fp.field_a + 10;
           je.field_j = je.field_j + 5;
           WeightedLruCache.field_a = WeightedLruCache.field_a + 5;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 10;
-          AwtRasterBuffer.field_a.a(64, 12 * param3, param1 * 12, 0, (byte) -111);
+          AwtRasterBuffer.field_a.accumulateSpatialSound(64, 12 * param3, param1 * 12, 0, (byte) -111);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -148,7 +148,7 @@ final class RockTile extends FallingTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_s > 0) {
-            fp.field_c.a(64, this.field_o * this.field_m + param3 * 12, this.field_m * this.field_s + param1 * 12, 0, (byte) -111);
+            fp.field_c.accumulateSpatialSound(64, this.field_o * this.field_m + param3 * 12, this.field_m * this.field_s + param1 * 12, 0, (byte) -111);
           }
           var5_int = -102 % ((-43 - param2) / 51);
           stackIn_4_0 = super.updateTileOverlay(param0, param1, (byte) -105, param3);

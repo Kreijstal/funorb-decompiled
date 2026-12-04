@@ -150,7 +150,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.b(-42);
                 MusicPatch.field_o = DraggableWidgetContainer.a(SocketArchiveNetworkClient.field_r, 6641, (java.awt.Component) ((Object) DialogMessagePane.field_D), rh.field_f);
                 this.initializeClient((byte) -82);
-                MouseWheelInput.field_h = sn.a(27801);
+                MouseWheelInput.field_h = sn.createNanoFrameTimer(27801);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != FirstCrystalRevealStep.field_j) {
@@ -257,7 +257,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           var6 = this;
           synchronized (var6) {
-            mb.field_d = OffsetEntityTile.field_t;
+            LoginMethodToken.field_d = OffsetEntityTile.field_t;
           }
           this.updateClient(true);
           return;
@@ -296,12 +296,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             if (MenuOverlay.field_d != null &&
               null == LoginPanel.field_F) {
               var6 = MenuOverlay.field_d.getInsets();
-              DialogMessagePane.field_D.setLocation(ui.field_a + var6.left, wm.field_e + var6.top);
+              DialogMessagePane.field_D.setLocation(ui.field_a + var6.left, RasterClipSnapshot.field_e + var6.top);
               if (CrazyCrystals.field_B != 0) {
-                DialogMessagePane.field_D.setLocation(ui.field_a, wm.field_e);
+                DialogMessagePane.field_D.setLocation(ui.field_a, RasterClipSnapshot.field_e);
               }
             } else {
-              DialogMessagePane.field_D.setLocation(ui.field_a, wm.field_e);
+              DialogMessagePane.field_D.setLocation(ui.field_a, RasterClipSnapshot.field_e);
             }
           }
           if (param0 != 122) {
@@ -491,16 +491,16 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           DialogMessagePane.field_D.setVisible(true);
           if (var2 == MenuOverlay.field_d) {
             var3 = MenuOverlay.field_d.getInsets();
-            DialogMessagePane.field_D.setLocation(var3.left + ui.field_a, wm.field_e + var3.top);
+            DialogMessagePane.field_D.setLocation(var3.left + ui.field_a, RasterClipSnapshot.field_e + var3.top);
             if (var4 != 0) {
-              DialogMessagePane.field_D.setLocation(ui.field_a, wm.field_e);
+              DialogMessagePane.field_D.setLocation(ui.field_a, RasterClipSnapshot.field_e);
             }
           } else {
-            DialogMessagePane.field_D.setLocation(ui.field_a, wm.field_e);
+            DialogMessagePane.field_D.setLocation(ui.field_a, RasterClipSnapshot.field_e);
           }
           DialogMessagePane.field_D.addFocusListener((java.awt.event.FocusListener) (this));
           DialogMessagePane.field_D.requestFocus();
-          mb.field_d = true;
+          LoginMethodToken.field_d = true;
           OffsetEntityTile.field_t = true;
           DisplayMode.field_f = true;
           em.field_f = false;
@@ -661,7 +661,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 return;
               }
               me.field_e = param4;
-              wm.field_e = 0;
+              RasterClipSnapshot.field_e = 0;
               ui.field_a = 0;
               BoundedRandomAccessFile.field_h = this;
               if (param0 != 118) {
@@ -720,7 +720,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     abstract void updateClient(boolean param0);
 
-    public static void e(int param0) {
+    public static void clearAppletShellSharedReferences(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

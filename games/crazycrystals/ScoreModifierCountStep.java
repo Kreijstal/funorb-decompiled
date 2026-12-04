@@ -99,7 +99,7 @@ final class ScoreModifierCountStep extends hk {
         AnimatedScoreTallyPhase var8 = null;
         ScoreModifier var9 = null;
         try {
-          var9 = (ScoreModifier) (vm.field_j[param0].elementAt(WeightedCacheEntry.field_l[param0]));
+          var9 = (ScoreModifier) (ArchiveLoadingProgress.field_j[param0].elementAt(WeightedCacheEntry.field_l[param0]));
           var5 = (18 + (16384 * HighscoreCategoryMenu.field_l[param0] + 73728)) / 37;
           if (var9.field_e < 0) {
             this.field_l = this.field_l + 1;
@@ -119,7 +119,7 @@ final class ScoreModifierCountStep extends hk {
             this.tallyPlayerItem(32, -26, (AnimatedScoreTallyPhase) null);
           }
           var7 = var6;
-          mb.field_g = mb.field_g - var7;
+          LoginMethodToken.field_g = LoginMethodToken.field_g - var7;
           pd.field_g[param0] = pd.field_g[param0] + var6;
           WeightedCacheEntry.field_l[param0] = WeightedCacheEntry.field_l[param0] + 1;
           return;

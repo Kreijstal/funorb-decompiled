@@ -8,7 +8,7 @@ final class lc {
     static int field_d;
     static int field_a;
 
-    public static void c(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_c = null;
         field_b = null;
         if (param0 >= -10) {

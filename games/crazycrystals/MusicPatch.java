@@ -89,7 +89,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static String a(CharSequence[] param0, byte param1) {
+    final static String joinText(CharSequence[] param0, byte param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -116,11 +116,11 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_l = null;
         if (param0 != 55) {
           CharSequence[] var2 = (CharSequence[]) null;
-          MusicPatch.a((CharSequence[]) null, (byte) 19);
+          MusicPatch.joinText((CharSequence[]) null, (byte) 19);
         }
         field_o = null;
     }

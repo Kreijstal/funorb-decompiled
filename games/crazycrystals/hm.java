@@ -10,7 +10,7 @@ final class hm {
         return param0 | param1;
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != -2) {
           hm.a(102);
           field_c = null;
@@ -29,7 +29,7 @@ final class hm {
           return;
         }
         PacketBuffer var2 = (PacketBuffer) null;
-        hm.a((PacketBuffer) null, -93);
+        hm.readBooleanByte((PacketBuffer) null, -93);
         qe.field_g = new ModalDialogHost();
         LoginPanel.a(param0 ^ 3095, true, true);
     }
@@ -42,12 +42,12 @@ final class hm {
           return -var3 + (param2 + var3) / param0;
         }
         PacketBuffer var4 = (PacketBuffer) null;
-        hm.a((PacketBuffer) null, 46);
+        hm.readBooleanByte((PacketBuffer) null, 46);
         var3Lifetime1 = param2 >>> 31;
         return -var3Lifetime1 + (param2 + var3Lifetime1) / param0;
     }
 
-    final static boolean a(PacketBuffer param0, int param1) {
+    final static boolean readBooleanByte(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

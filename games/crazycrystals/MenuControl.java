@@ -30,7 +30,7 @@ abstract class MenuControl {
         var9 = CrazyCrystals.field_B;
         try {
           var11 = (CharSequence) ((Object) param0);
-          var3_int = lp.a(var11, (byte) -40, param2);
+          var3_int = lp.countCharacterOccurrences(var11, (byte) -40, param2);
           var4 = new String[var3_int + 1];
           var5 = 0;
           var6 = 0;

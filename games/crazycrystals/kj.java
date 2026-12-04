@@ -27,7 +27,7 @@ final class kj {
           return;
         }
         LaserBeamTile.field_n = null;
-        vm.field_j = null;
+        ArchiveLoadingProgress.field_j = null;
     }
 
     final static void a(uf param0, byte param1) {

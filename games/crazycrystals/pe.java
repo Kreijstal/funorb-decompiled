@@ -56,10 +56,10 @@ final class pe extends IntrusiveNode {
         try {
           var14 = ConfirmedEmailAvailabilityValidator.field_n;
           var2 = var14.readUnsignedByte(255);
-          var3 = (hb) (vm.field_g.beginForward(32073));
+          var3 = (hb) (ArchiveLoadingProgress.field_g.beginForward(32073));
           while (var3 != null) {
             if (var3.field_f != var2) {
-              var3 = (hb) (vm.field_g.nextForward(false));
+              var3 = (hb) (ArchiveLoadingProgress.field_g.nextForward(false));
               continue;
             }
             break;

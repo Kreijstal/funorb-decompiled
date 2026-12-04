@@ -21,7 +21,7 @@ final class tf {
             field_a = (String) null;
           }
           param2 = qe.replaceCharacter((byte) 36, '_', param2, "");
-          var3 = InteractiveWidget.a(param2, 0);
+          var3 = InteractiveWidget.reverseString(param2, 0);
           stackIn_7_0 = (param1.indexOf(param2) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -101,7 +101,7 @@ final class tf {
           if (null != NetworkArchiveRequest.field_r) {
             tp.field_f.writePrefixedString(NetworkArchiveRequest.field_r, (byte) -117);
           }
-          tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, tp.field_f, FullscreenStatusDialog.field_S, -107, lm.field_j);
+          tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, tp.field_f, FullscreenStatusDialog.field_S, -107, ArchiveLoadTask.field_j);
           tp.field_f.backpatchShortLength(977272835, -var5_int + tp.field_f.position);
           ak.a(-1, (byte) -48);
           return;

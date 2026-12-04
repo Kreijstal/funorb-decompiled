@@ -80,14 +80,14 @@ final class fe extends ResultScenePhase {
           var2_int = 0;
           var3 = param1.length();
           while (var3 > var2_int) {
-            if (am.a(param1.charAt(var2_int), (byte) 71)) {
+            if (SpatialSoundEffect.isNameSeparator(param1.charAt(var2_int), (byte) 71)) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var3 > var2_int) {
-            if (am.a(param1.charAt(var3 - 1), (byte) 103)) {
+            if (SpatialSoundEffect.isNameSeparator(param1.charAt(var3 - 1), (byte) 103)) {
               var3--;
               continue;
             }
@@ -144,37 +144,37 @@ final class fe extends ResultScenePhase {
     final static void b(int param0) {
         int var1_int = 0;
         int var2 = CrazyCrystals.field_B;
-        sc.field_i[0] = new am(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[0], 100, 0));
-        sc.field_i[1] = new am(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[1], 100, 0));
-        EditableTextField.field_B = new am(RawPcmStream.createForPlaybackRate(nk.field_j, 100, 0));
-        ua.field_a = new am(RawPcmStream.createForPlaybackRate(BallCountStep.field_i, 100, 0));
-        TeleportTile.field_n = new am(RawPcmStream.createForPlaybackRate(aq.field_t, 100, 0));
-        tm.field_f = new am(RawPcmStream.createForPlaybackRate(FallingTileEntity.field_w, 100, 0));
+        sc.field_i[0] = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[0], 100, 0));
+        sc.field_i[1] = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(StyledWidgetRenderer.field_x[1], 100, 0));
+        EditableTextField.field_B = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(nk.field_j, 100, 0));
+        ua.field_a = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(BallCountStep.field_i, 100, 0));
+        TeleportTile.field_n = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(aq.field_t, 100, 0));
+        IntrusiveDequeIterator.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(FallingTileEntity.field_w, 100, 0));
         for (var1_int = 0; var1_int < 4; var1_int++) {
-          il.field_h[var1_int] = new am(RawPcmStream.createForPlaybackRate(TextHotspotBounds.field_i[var1_int], 100, 0));
+          il.field_h[var1_int] = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(TextHotspotBounds.field_i[var1_int], 100, 0));
         }
         if (param0 != 42806) {
           return;
         }
         try {
-          AccountServiceResult.field_e = new am(RawPcmStream.createForPlaybackRate(SpiderRevealStep.field_p, 100, 0));
-          td.field_e = new am(RawPcmStream.createForPlaybackRate(SpiderCountStep.field_l, 100, 0));
-          AwtRasterBuffer.field_a = new am(RawPcmStream.createForPlaybackRate(LoginCredentials.field_d, 100, 0));
-          dn.field_d = new am(RawPcmStream.createForPlaybackRate(ValidationStatusWidget.field_H, 100, 0));
-          wp.field_b = new am(RawPcmStream.createForPlaybackRate(cf.field_f, 100, 0));
-          SoundCache.field_h = new am(RawPcmStream.createForPlaybackRate(lm.field_a, 100, 0));
-          WidgetStateStyle.field_b = new am(RawPcmStream.createForPlaybackRate(jc.field_a, 100, 0));
-          so.field_g = new am(RawPcmStream.createForPlaybackRate(ViewportSizingController.field_e, 100, 0));
-          fn.field_h = new am(RawPcmStream.createForPlaybackRate(gk.field_j, 100, 0));
-          FullscreenFocusCanvas.field_c = new am(RawPcmStream.createForPlaybackRate(MouseWheelInput.field_k, (int)(Math.random() * 11.0) + 95, 0));
-          cn.field_e = new am(RawPcmStream.createForPlaybackRate(DefaultTextWidgetRenderer.field_d, 95 + (int)(Math.random() * 11.0), 0));
-          jj.field_c = new am(RawPcmStream.createForPlaybackRate(an.field_s, 100, 0));
-          HighscoreCategoryMenu.field_n = new am(RawPcmStream.createForPlaybackRate(ScoreModifierRevealStep.field_m, 100, 0));
-          MouseInputHandler.field_d = new am(RawPcmStream.createForPlaybackRate(ModalDialog.field_z, 100, 0));
-          MembershipBenefitsMenu.field_g = new am(RawPcmStream.createForPlaybackRate(AccountCreationResultPanel.field_nb, 100, 0));
-          ScoreModifier.field_f = new am(RawPcmStream.createForPlaybackRate(tg.field_c, 100, 0));
-          DraggableWidgetContainer.field_E = new am(RawPcmStream.createForPlaybackRate(ProxyAuthenticationRequiredException.field_b, 100, 0));
-          LaserHubTile.field_q = new am(RawPcmStream.createForPlaybackRate(EditableTextField.field_H, 100, 0));
+          AccountServiceResult.field_e = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(SpiderRevealStep.field_p, 100, 0));
+          td.field_e = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(SpiderCountStep.field_l, 100, 0));
+          AwtRasterBuffer.field_a = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(LoginCredentials.field_d, 100, 0));
+          dn.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ValidationStatusWidget.field_H, 100, 0));
+          wp.field_b = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(cf.field_f, 100, 0));
+          SoundCache.field_h = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ArchiveLoadTask.field_a, 100, 0));
+          WidgetStateStyle.field_b = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(jc.field_a, 100, 0));
+          so.field_g = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ViewportSizingController.field_e, 100, 0));
+          fn.field_h = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(gk.field_j, 100, 0));
+          FullscreenFocusCanvas.field_c = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(MouseWheelInput.field_k, (int)(Math.random() * 11.0) + 95, 0));
+          cn.field_e = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(DefaultTextWidgetRenderer.field_d, 95 + (int)(Math.random() * 11.0), 0));
+          jj.field_c = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(an.field_s, 100, 0));
+          HighscoreCategoryMenu.field_n = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ScoreModifierRevealStep.field_m, 100, 0));
+          MouseInputHandler.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ModalDialog.field_z, 100, 0));
+          MembershipBenefitsMenu.field_g = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(AccountCreationResultPanel.field_nb, 100, 0));
+          ScoreModifier.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(tg.field_c, 100, 0));
+          DraggableWidgetContainer.field_E = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ProxyAuthenticationRequiredException.field_b, 100, 0));
+          LaserHubTile.field_q = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(EditableTextField.field_H, 100, 0));
           NameAvailabilityCheck.b((byte) -122);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "fe.G(" + param0 + ')');

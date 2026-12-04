@@ -5,7 +5,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
     static PcmSample field_cb;
     static String[] field_fb;
     static String field_eb;
-    static am field_db;
+    static SpatialSoundEffect field_db;
 
     public static void discardDeclaredStaticReferences(int param0) {
         if (param0 >= 14) {

@@ -43,7 +43,7 @@ final class ScoreModifierRevealStep extends hk {
         ScoreModifier var4 = null;
         int var5 = 0;
         try {
-          var4 = (ScoreModifier) (vm.field_j[param0].elementAt(LevelLostScene.field_i[param0]));
+          var4 = (ScoreModifier) (ArchiveLoadingProgress.field_j[param0].elementAt(LevelLostScene.field_i[param0]));
           if (param1 != 23041505) {
             field_m = (PcmSample) null;
           }

@@ -17,7 +17,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
     static String field_G;
     private BitmapFont field_C;
 
-    public static void e(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         if (param0 >= 20) {
           field_G = null;
           field_A = null;
@@ -39,7 +39,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           throw new IllegalStateException();
         }
         if (param0 != 93) {
-          DialogMessagePane.e((byte) -51);
+          DialogMessagePane.clearStaticReferences((byte) -51);
           if (lc.field_c == ValidationStatusWidget.field_P) {
             lc.field_c = SocketConnector.field_e;
             return qc.field_i;

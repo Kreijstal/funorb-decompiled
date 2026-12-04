@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mp extends DualLinkNode {
+final class QuickChatPhrase extends DualLinkNode {
     private String[] field_l;
     private int[] field_m;
     private int[][] field_n;
     static long field_p;
     int[] field_o;
 
-    final void a(byte param0) {
+    final void markResponseIdsAsGlobal(byte param0) {
         int var2 = 0;
         int var3 = CrazyCrystals.field_B;
         if (this.field_o != null) {
@@ -21,7 +21,7 @@ final class mp extends DualLinkNode {
         }
     }
 
-    final static boolean a(int param0, String param1, AccountRegistrationPanel param2, String param3, String param4, boolean param5, int param6) {
+    final static boolean beginAccountCreation(int param0, String param1, AccountRegistrationPanel param2, String param3, String param4, boolean param5, int param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_15_0 = null;
@@ -88,7 +88,7 @@ final class mp extends DualLinkNode {
         }
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void decodePhrase(PacketBuffer param0, byte param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_8_0 = null;
@@ -106,7 +106,7 @@ final class mp extends DualLinkNode {
             if (var3_int == 0) {
               return;
             }
-            this.a(var3_int, param0, -3);
+            this.decodePhraseField(var3_int, param0, -3);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -122,7 +122,7 @@ final class mp extends DualLinkNode {
         }
     }
 
-    final String e(int param0) {
+    final String formatPhrasePreview(int param0) {
         int var3 = 0;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -133,7 +133,7 @@ final class mp extends DualLinkNode {
           return "";
         }
         if (param0 != 60) {
-          this.a((byte) 25);
+          this.markResponseIdsAsGlobal((byte) 25);
         }
         StringBuilder discarded$0 = var5.append(this.field_l[0]);
         for (var3 = 1; var3 < this.field_l.length; var3++) {
@@ -143,10 +143,10 @@ final class mp extends DualLinkNode {
         return var2.toString();
     }
 
-    mp() {
+    QuickChatPhrase() {
     }
 
-    private final void a(int param0, PacketBuffer param1, int param2) {
+    private final void decodePhraseField(int param0, PacketBuffer param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_22_0 = null;
@@ -157,7 +157,7 @@ final class mp extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        sj var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         var9 = CrazyCrystals.field_B;
         try {

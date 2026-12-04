@@ -22,19 +22,19 @@ final class NameAvailabilityCheck {
     }
 
     final static void b(byte param0) {
-        vl.field_f = new am(RawPcmStream.createForPlaybackRate(hk.field_e, 100, 0));
-        SecondaryNodeDeque.field_d = new am(RawPcmStream.createForPlaybackRate(rh.field_g, 100, 0));
+        vl.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(hk.field_e, 100, 0));
+        SecondaryNodeDeque.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(rh.field_g, 100, 0));
         if (param0 >= -95) {
           field_a = (String) null;
         }
-        SocketConnector.field_a = new am(RawPcmStream.createForPlaybackRate(mo.field_i, 100, 0));
-        CrystalTile.field_p = new am(RawPcmStream.createForPlaybackRate(MusicPatchNode.field_h, 100, 0));
-        AccountCreationResultPanel.field_mb = new am(RawPcmStream.createForPlaybackRate(sj.field_d, 100, 0));
-        ValidationStatusWidget.field_M = new am(RawPcmStream.createForPlaybackRate(PasswordValidator.field_m, 100, 0));
-        ec.field_k = new am(RawPcmStream.createForPlaybackRate(RockTile.field_x, 100, 0));
+        SocketConnector.field_a = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(mo.field_i, 100, 0));
+        CrystalTile.field_p = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(MusicPatchNode.field_h, 100, 0));
+        AccountCreationResultPanel.field_mb = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(QuickChatParameterType.field_d, 100, 0));
+        ValidationStatusWidget.field_M = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(PasswordValidator.field_m, 100, 0));
+        ec.field_k = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(RockTile.field_x, 100, 0));
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_a = null;
         field_b = null;
         if (param0) {
@@ -52,7 +52,7 @@ final class NameAvailabilityCheck {
           rh.field_g = SynthesizedSoundEffect.loadByName(param1, "initialset", "fall-into-hole").toPcmSample();
           mo.field_i = VorbisSample.loadByName(param2, "initialset", "got-by-spider").decodeAllToPcm();
           MusicPatchNode.field_h = VorbisSample.loadByName(param2, "initialset", "blown-up").decodeAllToPcm();
-          sj.field_d = VorbisSample.loadByName(param2, "initialset", "electrocuted-buzz").decodeAllToPcm();
+          QuickChatParameterType.field_d = VorbisSample.loadByName(param2, "initialset", "electrocuted-buzz").decodeAllToPcm();
           PasswordValidator.field_m = SynthesizedSoundEffect.loadByName(param1, "initialset", "electrocuted-end").toPcmSample();
           RockTile.field_x = VorbisSample.loadByName(param2, "initialset", "explode-into-sparks").decodeAllToPcm();
         } catch (RuntimeException runtimeException) {
@@ -87,7 +87,7 @@ final class NameAvailabilityCheck {
         int var9Lifetime1;
         try {
           gk.field_d = FullscreenNoticeType.loadNamedRgbSprites(param0 - 5, "frame_top", "commonui", param2);
-          lm.field_g = FullscreenNoticeType.loadNamedRgbSprites(-1, "frame_bottom", "commonui", param2);
+          ArchiveLoadTask.field_g = FullscreenNoticeType.loadNamedRgbSprites(-1, "frame_bottom", "commonui", param2);
           PauseMenu.field_f = ArchiveRequest.loadNamedRgbSprite("jagex_logo_grey", param2, 10, "commonui");
           ValidationStatusIcon.field_B = FullscreenNoticeType.loadNamedRgbSprites(-1, "button", "commonui", param2);
           ao.field_b = LevelProgressUpdate.loadNamedSpriteSet("validation", "commonui", param2, false);

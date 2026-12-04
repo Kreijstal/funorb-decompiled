@@ -5,7 +5,7 @@ final class NineSliceFrame {
     static RgbSprite[] field_b;
     private RgbSprite[] field_a;
 
-    public static void a(int param0) {
+    public static void clearSharedFrameSprites(int param0) {
         if (param0 != 0) {
           NineSliceFrame.getLoginRequiredPromptLine(false, 74, true, true);
           field_b = null;

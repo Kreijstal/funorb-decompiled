@@ -152,7 +152,7 @@ final class SpiderRevealStep extends rd {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearClientSharedResources(int param0) {
         field_r = null;
         field_j = null;
         field_o = null;

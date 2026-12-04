@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class am {
+final class SpatialSoundEffect {
     static String field_f;
     static String field_a;
     static PcmStreamMixer field_e;
@@ -12,7 +12,7 @@ final class am {
     private double field_i;
     private int field_c;
 
-    final void b(byte param0) {
+    final void stopPlayback(byte param0) {
         if (this.field_h) {
           TextLayout.field_d.removeChildStream(this.field_d);
           this.field_h = false;
@@ -84,7 +84,7 @@ final class am {
         this.field_i = this.field_i + var11 * (1.0 + var13) * 0.5;
     }
 
-    final void a(byte param0) {
+    final void applySpatialMix(byte param0) {
         double var2;
         int var4;
         int var5;
@@ -126,7 +126,7 @@ final class am {
         this.field_b = 0.0;
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isNameSeparator(char param0, byte param1) {
         boolean stackIn_9_0 = false;
         if (param1 < 18) {
           field_a = (String) null;
@@ -244,7 +244,7 @@ final class am {
         }
     }
 
-    final static void a(PcmStreamMixer param0, int param1, ResourceArchive param2, int param3) {
+    final static void initializeStartupLogoAnimation(PcmStreamMixer param0, int param1, ResourceArchive param2, int param3) {
         try {
           lc.field_a = param3 * sm.d((byte) -104) / 1000;
           nl.a(param2, 640);
@@ -267,7 +267,7 @@ final class am {
         field_e = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3, byte param4) {
+    final void accumulateSpatialSound(int param0, int param1, int param2, int param3, byte param4) {
         double var6;
         int var6_int;
         int var7;
@@ -318,7 +318,7 @@ final class am {
         }
     }
 
-    am(RawPcmStream param0) {
+    SpatialSoundEffect(RawPcmStream param0) {
         this.field_b = 0.0;
         this.field_h = false;
         this.field_i = 0.0;

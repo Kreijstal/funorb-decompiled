@@ -64,7 +64,7 @@ final class dq extends InteractiveWidget {
     }
 
     final static void a(int param0) {
-        DraggableWidgetContainer.a(true, tm.field_d, 480, 480, EmailLoginCredentials.field_i[1], 0, EmailLoginCredentials.field_i[2], 0, (byte) -32, EmailLoginCredentials.field_i[0]);
+        DraggableWidgetContainer.a(true, IntrusiveDequeIterator.field_d, 480, 480, EmailLoginCredentials.field_i[1], 0, EmailLoginCredentials.field_i[2], 0, (byte) -32, EmailLoginCredentials.field_i[0]);
         if (param0 != -26477) {
           byte[] var2 = (byte[]) null;
           dq.createDecodedCoverageFont(44, (byte[]) null);
@@ -103,7 +103,7 @@ final class dq extends InteractiveWidget {
           if (param1 >= -53) {
             field_C = (String) null;
           }
-          var3 = InteractiveWidget.a(param0, 0);
+          var3 = InteractiveWidget.reverseString(param0, 0);
           stackIn_7_0 = (param2.indexOf(param0) != -1) || (param2.indexOf(var3) != -1);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

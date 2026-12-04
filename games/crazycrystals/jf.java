@@ -12,10 +12,10 @@ final class jf {
         }
     }
 
-    final static wm a(int param0, int param1, int param2, int param3, int param4) {
+    final static RasterClipSnapshot a(int param0, int param1, int param2, int param3, int param4) {
         int var5 = SoftwareRasterizer.field_c;
         if (param2 != 0) {
-          return (wm) null;
+          return (RasterClipSnapshot) null;
         }
         int var6 = SoftwareRasterizer.field_b;
         int var7 = SoftwareRasterizer.field_g;
@@ -37,7 +37,7 @@ final class jf {
         }
         if (param0 > param4) {
           SoftwareRasterizer.setClip(param1, param4, param3, param0);
-          return new wm(var5, var6, var7, var8);
+          return new RasterClipSnapshot(var5, var6, var7, var8);
         }
         return null;
     }

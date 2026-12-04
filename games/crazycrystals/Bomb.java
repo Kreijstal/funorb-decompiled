@@ -104,7 +104,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
     }
 
     private final PuzzleTile g(int param0, int param1, PuzzleTile[][] param2, int param3) {
-        vh dupTemp$1 = null;
+        PlayerLevelStatistics dupTemp$1 = null;
         ExplosionTileOverlay stackIn_14_0 = null;
         PuzzleTile[] stackIn_18_0 = null;
         int stackIn_18_1 = 0;
@@ -278,7 +278,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
                             {
                                 to.field_c = to.field_c - 1;
                                 var5_int = this.getAttributedPlayerMask(false);
-                                mb.field_g = mb.field_g + 5;
+                                LoginMethodToken.field_g = LoginMethodToken.field_g + 5;
                                 fn.field_j = fn.field_j + 5;
                                 var6 = 0;
                                 statePc = 3;
@@ -307,7 +307,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
                                     {
                                         dupTemp$1 = q.field_a[var6];
                                         dupTemp$1.field_g = dupTemp$1.field_g + 1;
-                                        mb.field_g = mb.field_g + 3;
+                                        LoginMethodToken.field_g = LoginMethodToken.field_g + 3;
                                         fn.field_j = fn.field_j + 4;
                                         if (to.field_c == 0) {
                                             statePc = 9;
@@ -381,7 +381,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
                         if (~this.field_D == param3) {
                             /* Inlined CFG state: 13. */
                             {
-                                FullscreenFocusCanvas.field_c.a(64, param1 * 12, param0 * 12, 0, (byte) -111);
+                                FullscreenFocusCanvas.field_c.accumulateSpatialSound(64, param1 * 12, param0 * 12, 0, (byte) -111);
                                 stackIn_14_0 = new ExplosionTileOverlay((PuzzleTile) (this), bd.field_n, this.field_l, false);
                                 statePc = 14;
                                 continue scanLoop1;
@@ -1267,7 +1267,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
           }
           this.field_B = true;
           wd.field_j = wd.field_j + 1;
-          mb.field_g = mb.field_g + ArchiveNetworkClient.field_l;
+          LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1285,9 +1285,9 @@ final class Bomb extends FallingTileEntity implements Cloneable {
 
     final static int[] d(int param0, int param1, int param2) {
         int var3 = rl.sampleFixedPointSine(param1, (byte) -23);
-        int var4 = tm.a(param1, 500);
+        int var4 = IntrusiveDequeIterator.sampleFixedPointCosine(param1, 500);
         int var5 = rl.sampleFixedPointSine(param2, (byte) -23);
-        int var6 = tm.a(param2, 500);
+        int var6 = IntrusiveDequeIterator.sampleFixedPointCosine(param2, 500);
         if (param0 > -64) {
           field_y = (String) null;
         }

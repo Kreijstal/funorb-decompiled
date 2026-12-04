@@ -3,7 +3,7 @@
  */
 final class td {
     static double[] field_c;
-    static am field_e;
+    static SpatialSoundEffect field_e;
     static String field_a;
     static ProgressDialog field_b;
     static int field_d;

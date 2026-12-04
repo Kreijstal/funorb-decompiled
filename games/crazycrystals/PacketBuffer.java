@@ -8,7 +8,7 @@ class PacketBuffer extends IntrusiveNode {
     static String field_i;
     byte[] payload;
 
-    public static void e(byte param0) {
+    public static void clearBufferSharedReferences(byte param0) {
         field_i = null;
         if (param0 > -54) {
           String var2 = (String) null;
@@ -151,7 +151,7 @@ class PacketBuffer extends IntrusiveNode {
     final static void a(String param0, int param1) {
         try {
           if (param1 != 21815) {
-            PacketBuffer.e((byte) 24);
+            PacketBuffer.clearBufferSharedReferences((byte) 24);
           }
           NetworkArchiveRequest.field_r = param0;
         } catch (RuntimeException runtimeException) {

@@ -73,7 +73,7 @@ final class aj extends ExplosionTileOverlay {
         }
     }
 
-    public static void g(int param0) {
+    public static void clearSharedTileReference(int param0) {
         if (param0 <= 6) {
           String var2 = (String) null;
           aj.pollAccountNameCheck(-69, (String) null);

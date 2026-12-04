@@ -93,7 +93,7 @@ abstract class PositionedTileEntity extends TileOverlay {
           if (this.handleDestructiveTileHit((byte) 42, param3, param0)) {
             return (PuzzleTile) (this);
           }
-          cn.field_e.a(64, param2 * 12, param1 * 12, 0, (byte) -111);
+          cn.field_e.accumulateSpatialSound(64, param2 * 12, param1 * 12, 0, (byte) -111);
           var8 = new ExplosionTileOverlay(param0, bd.field_n, (PuzzleTile) null, true);
           var8.field_l = this.a(param1, param2, var8, -122, param3);
           stackIn_14_0 = var8;
@@ -560,7 +560,7 @@ abstract class PositionedTileEntity extends TileOverlay {
             param0[this.field_s + param1][this.field_o + param3] = this.finishEntityMove(var7, param0, this.field_o, param1 + this.field_s, 17512, this.field_s, param3 + this.field_o);
             this.field_m = 0;
             wd.field_j = wd.field_j - 1;
-            mb.field_g = mb.field_g - ArchiveNetworkClient.field_l;
+            LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
             this.field_o = 0;
             this.field_s = 0;
             fn.field_j = fn.field_j - ArchiveNetworkClient.field_l;
@@ -591,14 +591,14 @@ abstract class PositionedTileEntity extends TileOverlay {
                 var9 >= 0 &&
                 var9 < param0.length) {
                 if (param0[var9][var8].canReceiveTeleport(-4128)) {
-                  mb.field_g = mb.field_g + 10;
+                  LoginMethodToken.field_g = LoginMethodToken.field_g + 10;
                   fn.field_j = fn.field_j + 10;
                   fp.field_a = fp.field_a + 20;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 20;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 10;
                   je.field_j = je.field_j + 10;
-                  MouseInputHandler.field_d.a(96, 12 * param3, param1 * 12, 60, (byte) -111);
-                  MouseInputHandler.field_d.a(96, var8 * 12, var9 * 12, 60, (byte) -111);
+                  MouseInputHandler.field_d.accumulateSpatialSound(96, 12 * param3, param1 * 12, 60, (byte) -111);
+                  MouseInputHandler.field_d.accumulateSpatialSound(96, var8 * 12, var9 * 12, 60, (byte) -111);
                   if (var13.field_o > 0) {
                     var13.field_o = var13.field_o - 1;
                     if (var13.field_o == 0) {
@@ -816,16 +816,16 @@ abstract class PositionedTileEntity extends TileOverlay {
                 break;
               }
               if (!this.handleDestructiveTileHit((byte) 42, param0, var5)) {
-                cn.field_e.a(64, param1 * 12, 12 * param2, 0, (byte) -111);
+                cn.field_e.accumulateSpatialSound(64, param1 * 12, 12 * param2, 0, (byte) -111);
                 param0[param2][param1] = (PuzzleTile) ((Object) new ExplosionTileOverlay(var5, bd.field_n, this.a(param2, param1, var5, 103, param0), true));
                 ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
-                mb.field_g = mb.field_g - wd.field_j;
+                LoginMethodToken.field_g = LoginMethodToken.field_g - wd.field_j;
                 fp.field_a = fp.field_a - 4;
                 je.field_j = je.field_j - 2;
                 WeightedLruCache.field_a = WeightedLruCache.field_a - 2;
                 LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 4;
                 wd.field_j = wd.field_j + 1;
-                mb.field_g = mb.field_g + ArchiveNetworkClient.field_l;
+                LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
                 return;
               }
               break;
@@ -842,12 +842,12 @@ abstract class PositionedTileEntity extends TileOverlay {
               if (this.handleDestructiveTileHit((byte) 42, param0, var5)) {
                 return;
               }
-              cn.field_e.a(64, param1 * 12, 12 * param2, 0, (byte) -111);
+              cn.field_e.accumulateSpatialSound(64, param1 * 12, 12 * param2, 0, (byte) -111);
               param0[param2][param1] = this.a(param2, param1, var5, -119, param0);
               param0[this.field_s + param2][this.field_o + param1] = (PuzzleTile) ((Object) new ExplosionTileOverlay(var5, bd.field_n, param0[this.field_s + param2][this.field_o + param1], true));
-              mb.field_g = mb.field_g - wd.field_j;
+              LoginMethodToken.field_g = LoginMethodToken.field_g - wd.field_j;
               ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
-              mb.field_g = mb.field_g + ArchiveNetworkClient.field_l;
+              LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
               wd.field_j = wd.field_j + 1;
               je.field_j = je.field_j - 2;
               fp.field_a = fp.field_a - 4;
@@ -998,12 +998,12 @@ abstract class PositionedTileEntity extends TileOverlay {
         if (this.field_s > 0) {
           return;
         }
-        wm var8 = jf.a(SoftwareRasterizer.field_j, param4, 0, param4 + 2 * param1, SoftwareRasterizer.field_b);
+        RasterClipSnapshot var8 = jf.a(SoftwareRasterizer.field_j, param4, 0, param4 + 2 * param1, SoftwareRasterizer.field_b);
         if (var8 != null) {
           var9 = 2 * this.field_m * param1 / this.field_p;
           var10 = param2 * (this.field_m * 2) / this.field_p;
           this.drawPositionedEntity(param3, var9 * this.field_o + param4, param1, param2, param5 + this.field_s * var10, 4261);
-          var8.a((byte) -35);
+          var8.restoreClip((byte) -35);
           return;
         }
     }

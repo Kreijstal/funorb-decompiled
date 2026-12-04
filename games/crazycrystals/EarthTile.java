@@ -69,12 +69,12 @@ final class EarthTile extends bo implements Cloneable {
           if (param4 > -87) {
             this.onEntityEnteringTile(-12, (PositionedTileEntity) null, -116, -77, (byte) 28, -29, (PuzzleTile[][]) null);
           }
-          mb.field_g = mb.field_g - 3;
+          LoginMethodToken.field_g = LoginMethodToken.field_g - 3;
           wd.field_j = wd.field_j - 1;
-          mb.field_g = mb.field_g - ArchiveNetworkClient.field_l;
-          tm.field_f.a(32, (param5 + param2) * 12, (param3 + param0) * 12, 60, (byte) -111);
+          LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
+          IntrusiveDequeIterator.field_f.accumulateSpatialSound(32, (param5 + param2) * 12, (param3 + param0) * 12, 60, (byte) -111);
           var9 = (PlayerTileEntity) (param1);
-          this.field_l.recordTileAttribution(1 << var9.field_u, true, tm.field_e);
+          this.field_l.recordTileAttribution(1 << var9.field_u, true, IntrusiveDequeIterator.field_e);
           stackIn_3_0 = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -98, param5, param6);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -175,7 +175,7 @@ final class EarthTile extends bo implements Cloneable {
           WeightedLruCache.field_a = WeightedLruCache.field_a + 64;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 128;
           fp.field_a = fp.field_a + 128;
-          cn.field_e.a(64, param2 * 12, 12 * param1, 0, (byte) -111);
+          cn.field_e.accumulateSpatialSound(64, param2 * 12, 12 * param1, 0, (byte) -111);
           this.field_l.copyTileAttribution((byte) 108, param0);
           stackIn_3_0 = new ExplosionTileOverlay(param0, bd.field_n, this.field_l, true);
           return (PuzzleTile) ((Object) stackIn_3_0);

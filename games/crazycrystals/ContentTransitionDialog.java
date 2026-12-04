@@ -144,7 +144,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    public static void h(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         if (param0 <= -6) {
           field_bb = null;
           field_S = null;

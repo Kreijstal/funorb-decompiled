@@ -8,7 +8,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     private FieldValidator field_L;
     private String field_N;
     static PcmSample field_H;
-    static am field_M;
+    static SpatialSoundEffect field_M;
     static String field_J;
     static int field_O;
     static String[] field_I;
@@ -57,7 +57,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    public static void h(int param0) {
+    public static void clearValidationWidgetSharedReferences(int param0) {
         field_H = null;
         field_P = null;
         field_M = null;
@@ -534,7 +534,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           var7 = new FullscreenFocusCanvas();
           if (param2 != 1038170945) {
-            field_M = (am) null;
+            field_M = (SpatialSoundEffect) null;
           }
           var7.fullscreenFrame = var8;
           var7.fullscreenFrame.add((java.awt.Component) ((Object) var7));

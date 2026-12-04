@@ -79,7 +79,7 @@ final class ll {
               return;
             }
             TextLineMetrics.field_c = fn.field_j;
-            LoginPanel.field_I = mb.field_g;
+            LoginPanel.field_I = LoginMethodToken.field_g;
             if (param2) {
               DebouncedFieldValidator.field_a = null;
             } else {
@@ -97,10 +97,10 @@ final class ll {
             ModalDialogHost.field_B = 0;
             rl.field_h = 0;
             ScoreModifierCountStep.field_o = new Vector();
-            tm.field_e = 0;
+            IntrusiveDequeIterator.field_e = 0;
             SecondaryIntrusiveDeque.field_d = 0;
             for (var5 = 0; var5 < 3; var5++) {
-              q.field_a[var5].a((byte) 118);
+              q.field_a[var5].resetLevelStatistics((byte) 118);
             }
             var5Lifetime1 = -3 + var4[0].length;
             var6 = -3 + var4.length;
@@ -112,8 +112,8 @@ final class ll {
             to.field_c = 0;
             BoundedRandomAccessFile.field_e = 0;
             gm.field_c = new int[2];
-            tm.field_d = CipherPacketBuffer.copyPuzzleTilesWithBorder(var8, false, var7, -93, var4);
-            AccountNameAvailabilityValidator.a(var8, -8383, var7, tm.field_d);
+            IntrusiveDequeIterator.field_d = CipherPacketBuffer.copyPuzzleTilesWithBorder(var8, false, var7, -93, var4);
+            AccountNameAvailabilityValidator.a(var8, -8383, var7, IntrusiveDequeIterator.field_d);
             if (null == SpiderRevealStep.field_q ||
               !SpiderRevealStep.field_q.equals(hf.field_b[var10.field_d])) {
               um.a(FloatingScoreLabel.field_j[var10.field_d], hf.field_b[var10.field_d], (byte) 80);

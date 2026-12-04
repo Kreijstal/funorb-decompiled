@@ -322,9 +322,9 @@ final class CachedArchiveSource extends ArchiveProvider {
           try {
             if (var5 != null &&
               2 < var18.length) {
-              sj.field_b.reset();
-              sj.field_b.update(var5, 0, -2 + var18.length);
-              var6_int = (int)sj.field_b.getValue();
+              QuickChatParameterType.field_b.reset();
+              QuickChatParameterType.field_b.update(var5, 0, -2 + var18.length);
+              var6_int = (int)QuickChatParameterType.field_b.getValue();
               if (this.field_p.field_n[param2] != var6_int) {
                 throw new RuntimeException();
               }
@@ -372,9 +372,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         try {
           if (var5 != null &&
             var18.length > 2) {
-            sj.field_b.reset();
-            sj.field_b.update(var5, 0, -2 + var18.length);
-            var6_int = (int)sj.field_b.getValue();
+            QuickChatParameterType.field_b.reset();
+            QuickChatParameterType.field_b.update(var5, 0, -2 + var18.length);
+            var6_int = (int)QuickChatParameterType.field_b.getValue();
             if (var6_int != this.field_p.field_n[param2]) {
               throw new RuntimeException();
             }

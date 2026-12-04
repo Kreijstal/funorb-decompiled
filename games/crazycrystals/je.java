@@ -9,7 +9,7 @@ final class je {
     static int field_e;
     static String field_g;
     static PcmSample field_f;
-    static mb field_b;
+    static LoginMethodToken field_b;
     static int[][] field_d;
     static int[] field_c;
     private static String field_z;
@@ -39,6 +39,6 @@ final class je {
         field_e = 0;
         field_h = "Last Ball";
         field_a = new IntrusiveDeque();
-        field_b = new mb("");
+        field_b = new LoginMethodToken("");
     }
 }

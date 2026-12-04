@@ -11,16 +11,16 @@ final class cf {
     static java.awt.Color field_e;
     static PcmSample field_d;
 
-    final static sj a(int param0, int param1) {
+    final static QuickChatParameterType a(int param0, int param1) {
         int var3 = 0;
-        sj[] var2;
+        QuickChatParameterType[] var2;
         int var4;
-        sj[] var5;
+        QuickChatParameterType[] var5;
         var4 = CrazyCrystals.field_B;
         var5 = PcmOutputWorker.a(58);
         var2 = var5;
         if (param1 <= 117) {
-          return (sj) null;
+          return (QuickChatParameterType) null;
         }
         for (var3 = 0; var5.length > var3; var3++) {
           if (param0 == var5[var3].field_e) {
@@ -30,7 +30,7 @@ final class cf {
         return null;
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_d = null;
         field_g = null;
         field_e = null;

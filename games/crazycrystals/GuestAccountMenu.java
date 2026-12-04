@@ -168,7 +168,7 @@ final class GuestAccountMenu extends FrontendMenu {
           }
           var12 = stackIn_74_0;
           if (var12 != 0) {
-            stackIn_77_0 = vh.field_n;
+            stackIn_77_0 = PlayerLevelStatistics.field_n;
           } else {
             stackIn_77_0 = an.field_o[var5];
           }
@@ -193,7 +193,7 @@ final class GuestAccountMenu extends FrontendMenu {
           go.field_l.drawRightAligned(GzipDecompressor.field_d, 510, -5 + (64 + this.field_h), 8438015, -1);
           stackIn_85_0 = go.field_l;
           if (var12 == 0) {
-            stackIn_86_1 = Integer.toString(tm.field_a[var5]);
+            stackIn_86_1 = Integer.toString(IntrusiveDequeIterator.field_a[var5]);
           } else {
             stackIn_86_1 = "?";
           }

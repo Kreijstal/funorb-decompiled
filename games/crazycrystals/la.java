@@ -4,7 +4,7 @@
 final class la {
     static NineSliceFrame field_a;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 16777215) {
           la.b(122);
@@ -139,7 +139,7 @@ final class la {
             if (0 > var7Lifetime1) {
               var9_int = -var7Lifetime1;
               SecondaryIntrusiveDeque.field_e = SecondaryIntrusiveDeque.field_e + var9_int;
-              sj.field_f = sj.field_f - var9_int;
+              QuickChatParameterType.field_f = QuickChatParameterType.field_f - var9_int;
               MouseInputHandler.field_c.field_v = MouseInputHandler.field_c.field_v + var9_int;
               var7Lifetime1 = var7Lifetime1 + var9_int;
               var5 = var5 + 2 * var9_int;
@@ -152,7 +152,7 @@ final class la {
               MouseInputHandler.field_c.field_v = MouseInputHandler.field_c.field_v + var9_intLifetime1;
               var5 = var5 + var9_intLifetime1 * 2;
               MouseInputHandler.field_c.field_n = MouseInputHandler.field_c.field_n + var9_intLifetime1 * 2;
-              sj.field_f = sj.field_f - var9_intLifetime1;
+              QuickChatParameterType.field_f = QuickChatParameterType.field_f - var9_intLifetime1;
               SecondaryIntrusiveDeque.field_e = SecondaryIntrusiveDeque.field_e + var9_intLifetime1;
             }
             if (var8 < 0) {
@@ -182,7 +182,7 @@ final class la {
             var9.draw(0, 0);
             em.field_m = new RgbSprite(640, 480);
             em.field_m.bindAsRenderTarget();
-            MouseInputHandler.field_c.drawRotated((MouseInputHandler.field_c.field_n >> 1) + sj.field_f, (MouseInputHandler.field_c.field_o >> 1) + ProgressDialog.field_U, o.field_f, 4096);
+            MouseInputHandler.field_c.drawRotated((MouseInputHandler.field_c.field_n >> 1) + QuickChatParameterType.field_f, (MouseInputHandler.field_c.field_o >> 1) + ProgressDialog.field_U, o.field_f, 4096);
             MouseInputHandler.field_c = null;
             em.field_m.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime1, var3Lifetime1);
@@ -205,24 +205,24 @@ final class la {
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime2, var3Lifetime2);
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
           }
-          if (null != mb.field_b &&
+          if (null != LoginMethodToken.field_b &&
             null != SpiderRevealStep.field_k) {
             var31 = SoftwareRasterizer.field_i;
             var2Lifetime3 = SoftwareRasterizer.field_l;
             var3Lifetime3 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
             var4 = 6 + SpiderRevealStep.field_k.maxLineWidth(fp.field_d, 640);
-            var5Lifetime1 = var4 + (mb.field_b.field_n + 20);
+            var5Lifetime1 = var4 + (LoginMethodToken.field_b.field_n + 20);
             var6Lifetime2 = -(var5Lifetime1 / 2) + 427;
-            var7Lifetime2 = 20 + (var6Lifetime2 + mb.field_b.field_n);
+            var7Lifetime2 = 20 + (var6Lifetime2 + LoginMethodToken.field_b.field_n);
             ArchiveRequest.field_o.bindAsRenderTarget();
             SpiderRevealStep.field_k.drawString(fp.field_d, var7Lifetime2 - ArchiveRequest.field_o.field_v, -ArchiveRequest.field_o.field_t + 155 + SpiderRevealStep.field_k.field_o + SpiderRevealStep.field_k.field_u, 16777215, -1);
             hb.a(3, 50, 155 - ArchiveRequest.field_o.field_t, var4, ArchiveRequest.field_o, -91, 1, -ArchiveRequest.field_o.field_v + var7Lifetime2 - 4);
-            var8Lifetime1 = 155 - ArchiveRequest.field_o.field_t - (-SpiderRevealStep.field_k.field_o + (mb.field_b.field_o - 3 - SpiderRevealStep.field_k.field_u)) / 2;
-            mb.field_b.draw(var6Lifetime2 - ArchiveRequest.field_o.field_v, var8Lifetime1);
+            var8Lifetime1 = 155 - ArchiveRequest.field_o.field_t - (-SpiderRevealStep.field_k.field_o + (LoginMethodToken.field_b.field_o - 3 - SpiderRevealStep.field_k.field_u)) / 2;
+            LoginMethodToken.field_b.draw(var6Lifetime2 - ArchiveRequest.field_o.field_v, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var31, var2Lifetime3, var3Lifetime3);
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
-            mb.field_b = null;
+            LoginMethodToken.field_b = null;
           }
           SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ScoreTallyStep.field_a, LoginCredentials.field_e);

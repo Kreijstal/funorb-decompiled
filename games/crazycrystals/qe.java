@@ -7,7 +7,7 @@ final class qe extends ScoreModifier {
     static String field_h;
     static ModalDialogHost field_g;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 == 17659) {
           field_h = null;
           field_g = null;
@@ -47,7 +47,7 @@ final class qe extends ScoreModifier {
         var11 = CrazyCrystals.field_B;
         try {
           if (param0 != 36) {
-            qe.a(10);
+            qe.clearStaticReferences(10);
           }
           var4_int = param2.length();
           var5 = param3.length();

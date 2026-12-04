@@ -190,7 +190,7 @@ final class OffsetEntityTile extends TileOverlay {
           if (this.field_o.handleDestructiveTileHit((byte) 42, param3, param0)) {
             return (PuzzleTile) (this);
           }
-          cn.field_e.a(64, param2 * 12, 12 * param1, 0, (byte) -111);
+          cn.field_e.accumulateSpatialSound(64, param2 * 12, 12 * param1, 0, (byte) -111);
           var8 = new ExplosionTileOverlay(param0, bd.field_n, this.field_l, true);
           var9 = this.field_o.removeEntityFromTile(param3, -this.field_o.field_s + param1, var8, 11460, param2 - this.field_o.field_o);
           this.field_l = (PuzzleTile) ((Object) var8);
@@ -304,12 +304,12 @@ final class OffsetEntityTile extends TileOverlay {
           var4 = fe.a(60136, param1);
           if (var4 != null &&
             1 <= var4.length()) {
-            if (!am.a(var4.charAt(0), (byte) 34) &&
-              !am.a(var4.charAt(-1 + var4.length()), (byte) 72)) {
+            if (!SpatialSoundEffect.isNameSeparator(var4.charAt(0), (byte) 34) &&
+              !SpatialSoundEffect.isNameSeparator(var4.charAt(-1 + var4.length()), (byte) 72)) {
               var5 = 0;
               for (var6 = 0; var6 < param1.length(); var6++) {
                 var7 = param1.charAt(var6);
-                if (am.a((char) var7, (byte) 93)) {
+                if (SpatialSoundEffect.isNameSeparator((char) var7, (byte) 93)) {
                   var5++;
                 } else {
                   var5 = 0;
@@ -371,7 +371,7 @@ final class OffsetEntityTile extends TileOverlay {
     }
 
     final void drawTileForeground(int param0, int param1, int param2, boolean param3, int param4, int param5) {
-        wm var10 = null;
+        RasterClipSnapshot var10 = null;
         int var8 = 0;
         int var9 = 0;
         if (this.field_p &&
@@ -383,7 +383,7 @@ final class OffsetEntityTile extends TileOverlay {
           var8 = (this.field_o.field_m - this.field_o.field_p) * param1 * 2 / this.field_o.field_p;
           var9 = param2 * (this.field_o.field_m - this.field_o.field_p) * 2 / this.field_o.field_p;
           this.field_o.drawPositionedEntity(param3, param4 + var8 * this.field_o.field_o, param1, param2, param5 + var9 * this.field_o.field_s, 4261);
-          var10.a((byte) -4);
+          var10.restoreClip((byte) -4);
         }
         int var7 = 68 % ((74 - param0) / 41);
     }

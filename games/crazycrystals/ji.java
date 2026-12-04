@@ -169,9 +169,9 @@ final class ji extends TileOverlay {
     final static void detachMouseListeners(int param0, java.awt.Component param1) {
         try {
           int var2_int = -94 / ((param0 - 43) / 35);
-          param1.removeMouseListener(tm.field_b);
-          param1.removeMouseMotionListener(tm.field_b);
-          param1.removeFocusListener(tm.field_b);
+          param1.removeMouseListener(IntrusiveDequeIterator.field_b);
+          param1.removeMouseMotionListener(IntrusiveDequeIterator.field_b);
+          param1.removeFocusListener(IntrusiveDequeIterator.field_b);
           MenuOverlay.field_b = 0;
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ji.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -303,7 +303,7 @@ final class ji extends TileOverlay {
         int var10 = 0;
         int var9;
         int var16;
-        wm var17;
+        RasterClipSnapshot var17;
         int var11;
         int var12;
         int var13;
@@ -334,7 +334,7 @@ final class ji extends TileOverlay {
         if (param5 != 5461) {
           this.field_n = (int[]) null;
         }
-        var17.a((byte) -79);
+        var17.restoreClip((byte) -79);
     }
 
     final void drawTileForeground(int param0, int param1, int param2, boolean param3, int param4, int param5) {

@@ -9,7 +9,7 @@ abstract class AnimatedScoreTallyPhase extends ResultScenePhase {
     int field_j;
     static String field_i;
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         field_i = null;
         field_h = null;
         if (!param0) {
@@ -128,7 +128,7 @@ abstract class AnimatedScoreTallyPhase extends ResultScenePhase {
           try {
             try {
               if (param1 != 19) {
-                AnimatedScoreTallyPhase.a(true);
+                AnimatedScoreTallyPhase.clearStaticReferences(true);
               }
               var2 = new java.net.URL(param0.getCodeBase(), "quit.ws");
               param0.getAppletContext().showDocument(BouncyBall.a(param0, var2, (byte) 67), "_top");

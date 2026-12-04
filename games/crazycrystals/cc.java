@@ -4,12 +4,12 @@
 final class cc {
     static PlatformTaskDispatcher field_a;
     static String field_d;
-    static sj field_c;
+    static QuickChatParameterType field_c;
     static String field_b;
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -18277) {
-          field_c = (sj) null;
+          field_c = (QuickChatParameterType) null;
         }
         field_c = null;
         field_d = null;
@@ -78,7 +78,7 @@ final class cc {
 
     static {
         field_d = "As you are under 13, we won't save your email address on our systems. Your email address will still be used to log in, but you won't recieve any emails from Jagex. For more information, please check the relevant parts of our <%0><hotspot=0>Terms and Conditions</hotspot><%1> and <%0><hotspot=1>Privacy Policy</hotspot><%1>.";
-        field_c = new sj(2, 4, 4, 0);
+        field_c = new QuickChatParameterType(2, 4, 4, 0);
         field_b = "Music: ";
     }
 }

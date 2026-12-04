@@ -5,7 +5,7 @@ abstract class AwtRasterBuffer {
     int[] field_c;
     int field_e;
     java.awt.Image field_b;
-    static am field_a;
+    static SpatialSoundEffect field_a;
     static MenuSelectionInput field_f;
     int field_d;
 

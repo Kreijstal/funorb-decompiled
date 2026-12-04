@@ -22,7 +22,7 @@ final class BallRevealStep extends nf {
             return stackIn_2_0;
           }
           this.field_h = this.field_h + 1;
-          if (q.field_a[LaserBeamTile.field_n[param1]].a((byte) 105, param2)) {
+          if (q.field_a[LaserBeamTile.field_n[param1]].getResultFlag((byte) 105, param2)) {
             stackIn_6_0 = new StickyBall(IsaacRandom.field_g, 0, 0, 0, 0);
           } else {
             stackIn_6_0 = new BouncyBall(IsaacRandom.field_g, 0, 0);

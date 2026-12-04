@@ -55,7 +55,7 @@ final class GzipDecompressor {
     private GzipDecompressor(int param0, int param1, int param2) {
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 <= 39) {
           GzipDecompressor.a((byte) -111);
           field_b = null;

@@ -8,7 +8,7 @@ final class SecondCrystalRevealStep extends um {
     private int field_i;
     static mk field_j;
     static int field_g;
-    static vm field_k;
+    static ArchiveLoadingProgress field_k;
 
     final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
@@ -134,7 +134,7 @@ final class SecondCrystalRevealStep extends um {
 
     public static void clearStaticReferences(boolean param0) {
         if (!param0) {
-          field_k = (vm) null;
+          field_k = (ArchiveLoadingProgress) null;
           field_j = null;
           field_k = null;
           return;

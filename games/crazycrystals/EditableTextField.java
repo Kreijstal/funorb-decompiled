@@ -13,7 +13,7 @@ class EditableTextField extends InteractiveWidget {
     private boolean field_M;
     private long field_K;
     static mk field_F;
-    static am field_B;
+    static SpatialSoundEffect field_B;
     static int[] field_J;
     static RgbSprite field_E;
     static PcmSample field_H;
@@ -434,7 +434,7 @@ class EditableTextField extends InteractiveWidget {
           }
           return;
         }
-        field_B = (am) null;
+        field_B = (SpatialSoundEffect) null;
         if (this.field_l instanceof TextFieldListener) {
           ((TextFieldListener) (this.field_l)).onTextChanged(this, -29513);
         }

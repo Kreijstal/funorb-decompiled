@@ -6,17 +6,17 @@ final class lp {
     static PcmSample field_b;
     static String field_c;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_b = null;
         field_a = (byte[][][]) null;
         if (param0 != 0) {
           CharSequence var2 = (CharSequence) null;
-          lp.a((CharSequence) null, (byte) 7, 'D');
+          lp.countCharacterOccurrences((CharSequence) null, (byte) 7, 'D');
         }
         field_c = null;
     }
 
-    final static int a(CharSequence param0, byte param1, char param2) {
+    final static int countCharacterOccurrences(CharSequence param0, byte param1, char param2) {
         int var5 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;

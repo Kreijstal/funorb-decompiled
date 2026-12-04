@@ -4,7 +4,7 @@
 abstract class ScoreModifier {
     int field_b;
     static RgbSprite field_d;
-    static am field_f;
+    static SpatialSoundEffect field_f;
     int field_c;
     int field_e;
     String field_a;
@@ -77,7 +77,7 @@ abstract class ScoreModifier {
     public static void clearStaticReferences(byte param0) {
         field_f = null;
         if (param0 >= -127) {
-          field_f = (am) null;
+          field_f = (SpatialSoundEffect) null;
           field_d = null;
           return;
         }

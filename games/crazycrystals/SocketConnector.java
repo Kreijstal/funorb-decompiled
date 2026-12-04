@@ -8,9 +8,9 @@ abstract class SocketConnector {
     int field_d;
     static RgbSprite field_b;
     static AccountRequestState field_e;
-    static am field_a;
+    static SpatialSoundEffect field_a;
 
-    public static void b(int param0) {
+    public static void clearSocketConnectorSharedReferences(int param0) {
         try {
           field_e = null;
           field_a = null;
@@ -853,7 +853,7 @@ abstract class SocketConnector {
           }
           var2Lifetime133 = LevelProgressUpdate.loadRootArchiveFile("unreachedlevels_cannotplayreason_shorter", 1);
           if (var2Lifetime133 != null) {
-            mb.field_a = EncodedNameLoginCredentials.a((byte) -68, var2Lifetime133);
+            LoginMethodToken.field_a = EncodedNameLoginCredentials.a((byte) -68, var2Lifetime133);
           }
           var2Lifetime134 = LevelProgressUpdate.loadRootArchiveFile("tasterlevel_suffix", 1);
           if (var2Lifetime134 != null) {
@@ -1377,7 +1377,7 @@ abstract class SocketConnector {
           }
           var2Lifetime264 = LevelProgressUpdate.loadRootArchiveFile("tutorial_5_13", 1);
           if (var2Lifetime264 != null) {
-            am.field_f = EncodedNameLoginCredentials.a((byte) -87, var2Lifetime264);
+            SpatialSoundEffect.field_f = EncodedNameLoginCredentials.a((byte) -87, var2Lifetime264);
           }
           var2Lifetime265 = LevelProgressUpdate.loadRootArchiveFile("tutorial_5_25", 1);
           if (var2Lifetime265 != null) {

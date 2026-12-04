@@ -74,7 +74,7 @@ final class lj {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 30447) {
           LevelProgressUpdate var2 = (LevelProgressUpdate) null;

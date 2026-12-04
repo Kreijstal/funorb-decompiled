@@ -14,16 +14,16 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void snapAndPruneDialogs(int param0) {
         int var4 = CrazyCrystals.field_B;
-        tm var2 = new tm(this.field_A);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_A);
         if (param0 != 0) {
           ModalDialogHost.f((byte) 68);
         }
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) 97));
+        ModalDialog var3 = (ModalDialog) (var2.beginForward((byte) 97));
         while (var3 != null) {
           if (var3.snapDialogAnimation((byte) 79)) {
             var3.unlink(false);
           }
-          var3 = (ModalDialog) (var2.b(-6));
+          var3 = (ModalDialog) (var2.nextForward(-6));
         }
     }
 
@@ -34,35 +34,35 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void advanceDialogs(boolean param0) {
         int var4 = CrazyCrystals.field_B;
-        tm var2 = new tm(this.field_A);
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_A);
         if (param0) {
           this.field_A = (IntrusiveDeque) null;
         }
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) 124));
+        ModalDialog var3 = (ModalDialog) (var2.beginForward((byte) 124));
         while (var3 != null) {
           if (var3.advanceDialogAnimation((byte) 8)) {
             var3.unlink(false);
           }
-          var3 = (ModalDialog) (var2.b(-27));
+          var3 = (ModalDialog) (var2.nextForward(-27));
         }
         this.field_w = (UiWidget) ((Object) this.getTopOpenDialog(0));
     }
 
     final UiWidget getFocusedChild(byte param0) {
-        tm var2;
+        IntrusiveDequeIterator var2;
         ModalDialog var3;
         int var4;
         var4 = CrazyCrystals.field_B;
-        var2 = new tm(this.field_A);
+        var2 = new IntrusiveDequeIterator(this.field_A);
         if (param0 < 39) {
           return (UiWidget) null;
         }
-        var3 = (ModalDialog) (var2.a((byte) 95));
+        var3 = (ModalDialog) (var2.beginForward((byte) 95));
         while (var3 != null) {
           if (var3.field_C) {
             return var3.getFocusedChild(false);
           }
-          var3 = (ModalDialog) (var2.b(122));
+          var3 = (ModalDialog) (var2.nextForward(122));
         }
         return null;
     }
@@ -79,12 +79,12 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final ModalDialog getTopOpenDialog(int param0) {
-        tm var2;
+        IntrusiveDequeIterator var2;
         ModalDialog var3;
         int var4;
         var4 = CrazyCrystals.field_B;
-        var2 = new tm(this.field_A);
-        var3 = (ModalDialog) (var2.a((byte) 39));
+        var2 = new IntrusiveDequeIterator(this.field_A);
+        var3 = (ModalDialog) (var2.beginForward((byte) 39));
         if (param0 != 0) {
           field_C = (int[]) null;
         }
@@ -92,7 +92,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           if (var3.field_C) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.b(104));
+          var3 = (ModalDialog) (var2.nextForward(104));
         }
         return null;
     }
@@ -102,11 +102,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 >= -13) {
           this.getFocusedChild((byte) -34);
         }
-        tm var2 = new tm(this.field_A);
-        ModalDialog var3 = (ModalDialog) (var2.a((byte) 114));
+        IntrusiveDequeIterator var2 = new IntrusiveDequeIterator(this.field_A);
+        ModalDialog var3 = (ModalDialog) (var2.beginForward((byte) 114));
         while (var3 != null) {
           var3.field_C = false;
-          var3 = (ModalDialog) (var2.b(-60));
+          var3 = (ModalDialog) (var2.nextForward(-60));
         }
         this.field_w = null;
     }
@@ -173,11 +173,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param1 > -12) {
           field_D = (uf[]) null;
         }
-        tm var5 = new tm(this.field_A);
-        UiWidget var6 = (UiWidget) (var5.d(107));
+        IntrusiveDequeIterator var5 = new IntrusiveDequeIterator(this.field_A);
+        UiWidget var6 = (UiWidget) (var5.beginBackward(107));
         while (var6 != null) {
           var6.drawWidget(this.field_j + param0, (byte) -74, param2 + this.field_r, param3);
-          var6 = (UiWidget) (var5.c(-50));
+          var6 = (UiWidget) (var5.nextBackward(-50));
         }
     }
 

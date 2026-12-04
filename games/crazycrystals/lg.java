@@ -33,9 +33,9 @@ final class lg {
         throw new Error();
     }
 
-    final mp a(int param0, int param1) {
+    final QuickChatPhrase a(int param0, int param1) {
         byte[] var4 = null;
-        mp var3 = (mp) (this.field_d.a(101, (long)param1));
+        QuickChatPhrase var3 = (QuickChatPhrase) (this.field_d.a(101, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -44,21 +44,21 @@ final class lg {
         } else {
           var4 = this.field_a.getFile(32767 & param1, 0, 1);
         }
-        mp var5 = new mp();
+        QuickChatPhrase var5 = new QuickChatPhrase();
         if (var4 != null) {
-          var5.a(new PacketBuffer(var4), (byte) 48);
+          var5.decodePhrase(new PacketBuffer(var4), (byte) 48);
           if (param0 > 21) {
             if (param1 < 32768) {
               this.field_d.a(var5, 1, (long)param1);
               return var5;
             }
-            var5.a((byte) -90);
+            var5.markResponseIdsAsGlobal((byte) -90);
             this.field_d.a(var5, 1, (long)param1);
             return var5;
           }
           this.field_d = (WeightedLruCache) null;
           if (param1 >= 32768) {
-            var5.a((byte) -90);
+            var5.markResponseIdsAsGlobal((byte) -90);
             this.field_d.a(var5, 1, (long)param1);
             return var5;
           }
@@ -71,7 +71,7 @@ final class lg {
             this.field_d.a(var5, 1, (long)param1);
             return var5;
           }
-          var5.a((byte) -90);
+          var5.markResponseIdsAsGlobal((byte) -90);
           this.field_d.a(var5, 1, (long)param1);
           return var5;
         }
@@ -79,7 +79,7 @@ final class lg {
           this.field_d.a(var5, 1, (long)param1);
           return var5;
         }
-        var5.a((byte) -90);
+        var5.markResponseIdsAsGlobal((byte) -90);
         this.field_d.a(var5, 1, (long)param1);
         return var5;
     }

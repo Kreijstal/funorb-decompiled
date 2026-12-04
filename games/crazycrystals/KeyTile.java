@@ -190,7 +190,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
 
     final PuzzleTile onEntityEnteringTile(int param0, PositionedTileEntity param1, int param2, int param3, byte param4, int param5, PuzzleTile[][] param6) {
         int var11_int = 0;
-        vh dupTemp$0 = null;
+        PlayerLevelStatistics dupTemp$0 = null;
         int fieldTemp$1 = 0;
         PuzzleTile stackIn_20_0 = null;
         RuntimeException stackIn_23_0 = null;
@@ -202,7 +202,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
         RuntimeException var8 = null;
         int var9 = 0;
         int var10 = 0;
-        vh var11 = null;
+        PlayerLevelStatistics var11 = null;
         int var12 = 0;
         int[] var13 = null;
         int var14 = 0;
@@ -224,9 +224,9 @@ final class KeyTile extends TileOverlay implements Cloneable {
           }
           var10Lifetime1 = this.field_p;
           if (var9 <= 0) {
-            so.field_g.a(128, 12 * (param5 + param2), (param0 + param3) * 12, 0, (byte) -111);
+            so.field_g.accumulateSpatialSound(128, 12 * (param5 + param2), (param0 + param3) * 12, 0, (byte) -111);
           } else {
-            WidgetStateStyle.field_b.a(128, 12 * (param2 + param5), (param3 + param0) * 12, 0, (byte) -111);
+            WidgetStateStyle.field_b.accumulateSpatialSound(128, 12 * (param2 + param5), (param3 + param0) * 12, 0, (byte) -111);
             var10Lifetime1 += 4;
           }
           if (ModalDialog.field_D == null) {
@@ -244,19 +244,19 @@ final class KeyTile extends TileOverlay implements Cloneable {
             }
             var11.field_c[var12] = var10Lifetime1;
             if (var9 <= 0) {
-              mb.field_g = mb.field_g + 300;
+              LoginMethodToken.field_g = LoginMethodToken.field_g + 300;
               fn.field_j = fn.field_j + 350;
               LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 20;
               WeightedLruCache.field_a = WeightedLruCache.field_a + 10;
               je.field_j = je.field_j + 10;
               fp.field_a = fp.field_a + 20;
-              mb.field_g = mb.field_g + 10;
+              LoginMethodToken.field_g = LoginMethodToken.field_g + 10;
               fn.field_j = fn.field_j + 10;
             } else {
               fn.field_j = fn.field_j + 500;
-              mb.field_g = mb.field_g + 400;
+              LoginMethodToken.field_g = LoginMethodToken.field_g + 400;
               fn.field_j = fn.field_j + 20;
-              mb.field_g = mb.field_g + 20;
+              LoginMethodToken.field_g = LoginMethodToken.field_g + 20;
               fn.field_j = fn.field_j - wd.field_j;
               ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l + 1;
               ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
@@ -267,7 +267,7 @@ final class KeyTile extends TileOverlay implements Cloneable {
               je.field_j = je.field_j + 20;
             }
           }
-          this.field_l.recordTileAttribution(1 << var15.field_u, true, tm.field_e);
+          this.field_l.recordTileAttribution(1 << var15.field_u, true, IntrusiveDequeIterator.field_e);
           stackIn_20_0 = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -93, param5, param6);
           return stackIn_20_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

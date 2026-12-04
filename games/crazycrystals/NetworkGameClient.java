@@ -259,7 +259,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
     }
 
-    public static void f(byte param0) {
+    public static void clearNetworkClientSharedReferences(byte param0) {
         if (param0 < 3) {
           NetworkGameClient.a((byte) -108, 100);
         }
@@ -477,7 +477,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           ne.field_f.updateViewport(true);
         }
         ao.a((byte) -124);
-        lm.a((byte) 64);
+        ArchiveLoadTask.a((byte) 64);
         if (!aj.e((byte) -14) &&
           hp.field_s != 11) {
           ConfirmedEmailAvailabilityValidator.d(3);
@@ -623,11 +623,11 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (PacketBuffer.field_j) {
             hf.a(4);
           }
-          if (am.field_e == null) {
-            am.field_e = ba.a(-29513);
+          if (SpatialSoundEffect.field_e == null) {
+            SpatialSoundEffect.field_e = ba.getSharedPcmMixer(-29513);
             TextLayout.field_a = SafeTile.c((byte) 112);
           }
-          am.a(am.field_e, 0, FullscreenFocusCanvas.field_a, TextLayout.field_a);
+          SpatialSoundEffect.initializeStartupLogoAnimation(SpatialSoundEffect.field_e, 0, FullscreenFocusCanvas.field_a, TextLayout.field_a);
           MembershipBenefitsMenu.field_k = null;
           FullscreenFocusCanvas.field_a = null;
           ok.field_c = null;
@@ -664,7 +664,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (FirstCrystalCountStep.field_j == 13) {
           var3Lifetime2 = 1;
           if (SecondCrystalRevealStep.field_k != null) {
-            stackIn_138_0 = (!SecondCrystalRevealStep.field_k.a(param1 ^ 15000)) ? 0 : 1;
+            stackIn_138_0 = (!SecondCrystalRevealStep.field_k.pollArchiveLoads(param1 ^ 15000)) ? 0 : 1;
             var3Lifetime2 = stackIn_138_0;
             td.a(SecondCrystalRevealStep.field_k.field_b, SecondCrystalRevealStep.field_k.field_l, false);
           }

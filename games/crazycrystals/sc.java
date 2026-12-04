@@ -7,9 +7,9 @@ final class sc extends IntrusiveNode {
     static int field_g;
     int[] field_j;
     int field_f;
-    static am[] field_i;
+    static SpatialSoundEffect[] field_i;
 
-    public static void b(byte param0) {
+    public static void clearCrystalSoundPlayers(byte param0) {
         field_i = null;
         if (param0 != -34) {
           sc.a((byte) -64);
@@ -37,6 +37,6 @@ final class sc extends IntrusiveNode {
     }
 
     static {
-        field_i = new am[2];
+        field_i = new SpatialSoundEffect[2];
     }
 }

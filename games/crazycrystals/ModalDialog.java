@@ -89,7 +89,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    public static void c(boolean param0) {
+    public static void clearDialogSharedReferences(boolean param0) {
         field_D = null;
         if (!param0) {
           field_z = null;
@@ -226,7 +226,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         if (param0 < -100) {
           return this.field_C ? this.field_E.getTopOpenDialog(0) != this ? 0 : 256 : 0;
         }
-        ModalDialog.c(false);
+        ModalDialog.clearDialogSharedReferences(false);
         return this.field_C ? this.field_E.getTopOpenDialog(0) != this ? 0 : 256 : 0;
     }
 

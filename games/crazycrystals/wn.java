@@ -77,7 +77,7 @@ final class wn implements WidgetRenderer {
         return false;
     }
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 <= 48) {
           wn.a(-68, 71, -50, 47, (byte) 118, 122, -66);

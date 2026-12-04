@@ -26,7 +26,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
               var4 = fl.field_a.field_l - 40;
             }
           }
-          wm.a(var4, param0, fl.field_a, param3, 480, 0, 30, 80, 0);
+          RasterClipSnapshot.a(var4, param0, fl.field_a, param3, 480, 0, 30, 80, 0);
           return;
         }
         field_t = (String[]) null;
@@ -44,7 +44,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
             var4Lifetime1 = fl.field_a.field_l - 40;
           }
         }
-        wm.a(var4Lifetime1, param0, fl.field_a, param3, 480, 0, 30, 80, 0);
+        RasterClipSnapshot.a(var4Lifetime1, param0, fl.field_a, param3, 480, 0, 30, 80, 0);
     }
 
     boolean continueAfterLandingImpact(PuzzleTile[][] param0, int param1, byte param2, int param3) {
@@ -121,7 +121,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 2;
             fp.field_a = fp.field_a - 2;
             WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
-            mb.field_g = mb.field_g - ArchiveNetworkClient.field_l;
+            LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
             wd.field_j = wd.field_j - 1;
             if (var6 != 0) {
               return;
@@ -164,7 +164,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
     }
 
     final static void a(String param0, int param1) {
-        System.out.println("Error: " + ca.a("\n", 0, param0, "%0a"));
+        System.out.println("Error: " + ca.replaceLiteralText("\n", 0, param0, "%0a"));
         if (param1 != 1) {
           FallingTileEntity.h(77);
         }
@@ -369,7 +369,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          mb.field_g = mb.field_g + ArchiveNetworkClient.field_l;
+          LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
           wd.field_j = wd.field_j + 1;
           WeightedLruCache.field_a = WeightedLruCache.field_a - 2;
           je.field_j = je.field_j - 2;
@@ -513,7 +513,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
 
     final PuzzleTile onMovingEntityCollision(int param0, int param1, PuzzleTile[][] param2, int param3, int param4, int param5, PositionedTileEntity param6) {
         RuntimeException var8 = null;
-        am stackIn_6_0 = null;
+        SpatialSoundEffect stackIn_6_0 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -529,14 +529,14 @@ abstract class FallingTileEntity extends PositionedTileEntity {
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 10;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 5;
             je.field_j = je.field_j + 5;
-            mb.field_g = mb.field_g + 12;
+            LoginMethodToken.field_g = LoginMethodToken.field_g + 12;
             fn.field_j = fn.field_j + 12;
             if (!(this instanceof Bomb)) {
               stackIn_6_0 = td.field_e;
             } else {
               stackIn_6_0 = dn.field_d;
             }
-            ((am) (Object) stackIn_6_0).a(128, 12 * param1, param4 * 12, 60, (byte) -111);
+            ((SpatialSoundEffect) (Object) stackIn_6_0).accumulateSpatialSound(128, 12 * param1, param4 * 12, 60, (byte) -111);
             this.copyTileAttribution((byte) 111, param6);
             this.field_l.copyTileAttribution((byte) 83, param6);
             this.beginEntityMove(param2, param4, false, param0, param1, param5);

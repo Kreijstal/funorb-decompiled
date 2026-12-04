@@ -21,7 +21,7 @@ abstract class ResultScene {
               field_a = (PlatformTaskDispatcher) null;
             }
             long dupTemp$1 = lo.correctedCurrentTimeMillis((byte) -29);
-            mp.field_p = dupTemp$1;
+            QuickChatPhrase.field_p = dupTemp$1;
             MidiPcmStream.field_y = dupTemp$1;
             if (vj.field_b.status == 1) {
               try {

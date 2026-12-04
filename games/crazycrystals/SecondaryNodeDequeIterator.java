@@ -14,7 +14,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
         return this.nextNode != this.deque.sentinel;
     }
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         if (param0) {
           String var2 = (String) null;
           SecondaryNodeDequeIterator.a((String) null, true, (String) null, false);

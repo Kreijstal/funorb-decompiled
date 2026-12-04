@@ -118,7 +118,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (param0 >= 117) {
           this.field_cb.setColours((byte) 0, 4210752, 2121792);
           var2 = new DialogMessagePane(this, this.field_jb, kj.field_c);
-          var2.addActionButton(vm.field_e, (byte) -124, 15);
+          var2.addActionButton(ArchiveLoadingProgress.field_e, (byte) -124, 15);
           this.replaceContent((UiWidget) (var2), (byte) -50);
           return;
         }
@@ -126,7 +126,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.onWidgetActivated((byte) -113, -16, -83, 107, (InteractiveWidget) null);
         this.field_cb.setColours((byte) 0, 4210752, 2121792);
         var2Lifetime1 = new DialogMessagePane(this, this.field_jb, kj.field_c);
-        var2Lifetime1.addActionButton(vm.field_e, (byte) -124, 15);
+        var2Lifetime1.addActionButton(ArchiveLoadingProgress.field_e, (byte) -124, 15);
         this.replaceContent((UiWidget) (var2Lifetime1), (byte) -50);
     }
 
@@ -236,7 +236,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_C = false;
         if (this.field_ib) {
-          wm.b((byte) -12);
+          RasterClipSnapshot.b((byte) -12);
         } else {
           if (this.field_db) {
             mo.a((byte) -103);

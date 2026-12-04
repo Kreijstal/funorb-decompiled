@@ -127,7 +127,7 @@ abstract class rd extends TileScoreTallyStep {
           var3 = param0.readBits((byte) -62, 12);
           var4 = new hm[var3];
           for (var5 = 0; var3 > var5; var5++) {
-            if (fn.a(1, param0)) {
+            if (fn.readBooleanBit(1, param0)) {
               var6 = new hm();
               param0.readBits((byte) -56, 24);
               param0.readBits((byte) -103, 24);

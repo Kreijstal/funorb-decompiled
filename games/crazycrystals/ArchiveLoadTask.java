@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lm {
+final class ArchiveLoadTask {
     static java.math.BigInteger field_j;
     ResourceArchive field_h;
     int field_i;
@@ -10,14 +10,14 @@ final class lm {
     String field_f;
     static RgbSprite[] field_g;
     static PcmSample field_a;
-    static sj field_e;
+    static QuickChatParameterType field_e;
     static PuzzleTile[] field_d;
 
     final static void a(byte param0) {
         int var2 = 0;
         Throwable decompiledCaughtException = null;
         Object var1 = null;
-        var1 = tm.field_b;
+        var1 = IntrusiveDequeIterator.field_b;
         synchronized (var1) {
           gg.field_c = MenuOverlay.field_b;
           aq.field_s = aq.field_s + 1;
@@ -33,7 +33,7 @@ final class lm {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearArchiveTaskSharedReferences(int param0) {
         field_j = null;
         field_g = null;
         field_a = null;
@@ -42,16 +42,16 @@ final class lm {
           field_d = null;
           return;
         }
-        lm.a((byte) -120);
+        ArchiveLoadTask.a((byte) -120);
         field_d = null;
     }
 
-    private lm() throws Throwable {
+    private ArchiveLoadTask() throws Throwable {
         throw new Error();
     }
 
     static {
         field_j = new java.math.BigInteger("6757747274818513864204534133465045479284128469717186816691454417744823753827902036844748836683348383638677747113757906301249837209713747402067689777172847");
-        field_e = new sj(4, 1, 1, 1);
+        field_e = new QuickChatParameterType(4, 1, 1, 1);
     }
 }

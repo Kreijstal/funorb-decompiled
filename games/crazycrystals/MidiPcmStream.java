@@ -80,7 +80,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearStickyBallDescription(int param0) {
         if (param0 < 12) {
           MidiPcmStream.f(72);
         }
@@ -314,7 +314,7 @@ final class MidiPcmStream extends PcmStream {
 
     final static void f(int param0) {
         if (param0 != -11142) {
-          MidiPcmStream.e(18);
+          MidiPcmStream.clearStickyBallDescription(18);
         }
         rc.a(-25537, 4);
     }

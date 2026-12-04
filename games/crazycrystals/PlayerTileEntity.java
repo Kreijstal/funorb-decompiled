@@ -46,7 +46,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!vh.field_a ||
+          if (!PlayerLevelStatistics.field_a ||
             2 == this.field_u) {
             qp.field_f = false;
           }
@@ -118,7 +118,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
               var6 = (HoleTile) (var5);
               if (var6.field_j == null) {
                 fn.field_j = fn.field_j + 20;
-                mb.field_g = mb.field_g + 20;
+                LoginMethodToken.field_g = LoginMethodToken.field_g + 20;
                 var7 = new HoleTile();
                 var7.copyTileAttribution((byte) 72, (PuzzleTile) (this));
                 stackIn_12_0 = this.removeEntityFromTile(param2, param0, var7, 11460, param1);
@@ -207,7 +207,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             this.field_y = true;
           }
           if (this.i(12555)) {
-            this.d(mb.field_c[this.field_w], 0, -9634);
+            this.d(LoginMethodToken.field_c[this.field_w], 0, -9634);
           }
           boolean decompiledFrameRemainder0 = true;
           if (this.field_w < 4) {
@@ -325,7 +325,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
     }
 
     final PuzzleTile removeEntityFromTile(PuzzleTile[][] param0, int param1, PuzzleTile param2, int param3, int param4) {
-        vh dupTemp$0 = null;
+        PlayerLevelStatistics dupTemp$0 = null;
         PuzzleTile stackIn_3_0 = null;
         RuntimeException stackIn_31_0 = null;
         StringBuilder stackIn_31_1 = null;
@@ -347,10 +347,10 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             return stackIn_3_0;
           }
           if (this.field_I == null) {
-            mb.field_g = mb.field_g + 11;
+            LoginMethodToken.field_g = LoginMethodToken.field_g + 11;
             fn.field_j = fn.field_j + 11;
             wd.field_j = wd.field_j - 1;
-            mb.field_g = mb.field_g - ArchiveNetworkClient.field_l;
+            LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 28;
             fp.field_a = fp.field_a + 28;
             je.field_j = je.field_j + 14;
@@ -467,7 +467,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         if (param0 > -40) {
           return 72;
         }
-        if (vh.field_a &&
+        if (PlayerLevelStatistics.field_a &&
           this.field_u != 2) {
           return -1;
         }
@@ -508,7 +508,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           }
           var5_int = 0;
           var6 = 0;
-          if (vh.field_a &&
+          if (PlayerLevelStatistics.field_a &&
             this.field_u != 2) {
             if (this.field_v == 24) {
               var6++;
@@ -672,7 +672,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           if (param0 != 23525) {
             field_z = (String) null;
           }
-          if (!vh.field_a) {
+          if (!PlayerLevelStatistics.field_a) {
             var6 = BufferedRandomAccessFile.field_h;
             var5 = var6;
             var5 = var6;
@@ -875,7 +875,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         if (param1) {
           return;
         }
-        if (vh.field_a &&
+        if (PlayerLevelStatistics.field_a &&
           2 != this.field_u) {
           return;
         }
@@ -938,7 +938,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           je.field_j = je.field_j + 10;
           fp.field_a = fp.field_a + 20;
           WeightedLruCache.field_a = WeightedLruCache.field_a + 10;
-          mb.field_g = mb.field_g - 10;
+          LoginMethodToken.field_g = LoginMethodToken.field_g - 10;
           fn.field_j = fn.field_j - 10;
           stackIn_1_0 = this.a(param0, param1, param3, 6, param2);
           return stackIn_1_0;
@@ -1108,7 +1108,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
         if (param0 != -3445) {
           field_G = (String) null;
         }
-        return tm.field_e;
+        return IntrusiveDequeIterator.field_e;
     }
 
     final PuzzleTile applyLaserBeam(LaserTraceCursor param0, byte param1, boolean param2, PuzzleTile[][] param3) {
@@ -1224,9 +1224,9 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
     }
 
     private final void a(byte param0, PuzzleTile[][] param1) {
-        am stackIn_38_0 = null;
+        SpatialSoundEffect stackIn_38_0 = null;
         int stackIn_39_1 = 0;
-        am stackIn_45_0 = null;
+        SpatialSoundEffect stackIn_45_0 = null;
         int stackIn_46_1 = 0;
         RuntimeException stackIn_65_0 = null;
         StringBuilder stackIn_65_1 = null;
@@ -1254,7 +1254,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
                 if (this.field_E != 2) {
                   return;
                 }
-                MembershipBenefitsMenu.field_g.a(128, this.field_A * 12, -6 + 12 * this.field_t, 60, (byte) -111);
+                MembershipBenefitsMenu.field_g.accumulateSpatialSound(128, this.field_A * 12, -6 + 12 * this.field_t, 60, (byte) -111);
                 return;
               }
               if (var3_int == 13) {
@@ -1268,7 +1268,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
                 } else {
                   stackIn_39_1 = 96;
                 }
-                ((am) (Object) stackIn_38_0).a(stackIn_39_1, 6 + this.field_A * 12, 12 * this.field_t, 60, (byte) -111);
+                ((SpatialSoundEffect) (Object) stackIn_38_0).accumulateSpatialSound(stackIn_39_1, 6 + this.field_A * 12, 12 * this.field_t, 60, (byte) -111);
                 return;
               }
               if (var3_int == 14) {
@@ -1282,7 +1282,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
                 } else {
                   stackIn_46_1 = 128;
                 }
-                ((am) (Object) stackIn_45_0).a(stackIn_46_1, 12 * this.field_A - 6, this.field_t * 12, 60, (byte) -111);
+                ((SpatialSoundEffect) (Object) stackIn_45_0).accumulateSpatialSound(stackIn_46_1, 12 * this.field_A - 6, this.field_t * 12, 60, (byte) -111);
                 return;
               }
               if (15 == var3_int) {
@@ -1290,12 +1290,12 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
                   this.field_B != 48) {
                   return;
                 }
-                ScoreModifier.field_f.a(48, this.field_A * 12, 12 * this.field_t, 60, (byte) -111);
+                ScoreModifier.field_f.accumulateSpatialSound(48, this.field_A * 12, 12 * this.field_t, 60, (byte) -111);
                 return;
               }
               if (var3_int == 16) {
                 if (this.field_B == 30) {
-                  DraggableWidgetContainer.field_E.a(128, 12 * this.field_A + 9, 12 * this.field_t, 60, (byte) -111);
+                  DraggableWidgetContainer.field_E.accumulateSpatialSound(128, 12 * this.field_A + 9, 12 * this.field_t, 60, (byte) -111);
                   return;
                 }
                 if (this.field_B != 36) {
@@ -1304,14 +1304,14 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
                 if (this.field_E != 97) {
                   return;
                 }
-                LaserHubTile.field_q.a(128, this.field_A * 12 + 3, this.field_t * 12, 60, (byte) -111);
+                LaserHubTile.field_q.accumulateSpatialSound(128, this.field_A * 12 + 3, this.field_t * 12, 60, (byte) -111);
                 return;
               }
               if (var3_int != 17) {
                 return;
               }
               if (this.field_B == 30) {
-                DraggableWidgetContainer.field_E.a(128, this.field_A * 12 - 9, 12 * this.field_t, 60, (byte) -111);
+                DraggableWidgetContainer.field_E.accumulateSpatialSound(128, this.field_A * 12 - 9, 12 * this.field_t, 60, (byte) -111);
                 return;
               }
               if (36 != this.field_B) {
@@ -1320,7 +1320,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
               if (this.field_E != 97) {
                 return;
               }
-              LaserHubTile.field_q.a(128, -3 + this.field_A * 12, this.field_t * 12, 60, (byte) -111);
+              LaserHubTile.field_q.accumulateSpatialSound(128, -3 + this.field_A * 12, this.field_t * 12, 60, (byte) -111);
               return;
             }
             if (this.field_B == 10) {

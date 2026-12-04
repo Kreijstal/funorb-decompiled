@@ -94,7 +94,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           while (true) {
             var3 = (ca) (so.field_h.removeFirst(0));
             if (var3 != null) {
-              mb.a(var3, 4, 0);
+              LoginMethodToken.a(var3, 4, 0);
               continue;
             }
             break;

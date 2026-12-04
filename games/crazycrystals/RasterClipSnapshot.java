@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wm {
+final class RasterClipSnapshot {
     static PcmSample field_a;
     private int field_g;
     private int field_f;
@@ -10,7 +10,7 @@ final class wm {
     static long field_d;
     static int field_e;
 
-    final static IndexedSprite[] a(int param0) {
+    final static IndexedSprite[] createDecodedIndexedSpriteFrames(int param0) {
         int var2 = 0;
         int var3 = CrazyCrystals.field_B;
         IndexedSprite[] var1 = new IndexedSprite[LoginCredentials.field_a];
@@ -18,7 +18,7 @@ final class wm {
           var1[var2] = new IndexedSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[var2], MouseWheelInput.field_a[var2], uo.field_l[var2], je.field_c[var2], ui.field_c[var2], BouncyBall.field_z);
         }
         if (param0 >= -44) {
-          wm.clearStaticReferences(97);
+          RasterClipSnapshot.clearStaticReferences(97);
         }
         ok.a(2188450);
         return var1;
@@ -41,10 +41,10 @@ final class wm {
         MouseWheelInput.field_d.finishResize(param0 + 11);
     }
 
-    final void a(byte param0) {
+    final void restoreClip(byte param0) {
         SoftwareRasterizer.setClip(this.field_c, this.field_g, this.field_f, this.field_b);
         if (param0 >= -2) {
-          wm.b((byte) -27);
+          RasterClipSnapshot.b((byte) -27);
         }
     }
 
@@ -81,7 +81,7 @@ final class wm {
         }
     }
 
-    wm(int param0, int param1, int param2, int param3) {
+    RasterClipSnapshot(int param0, int param1, int param2, int param3) {
         this.field_g = param1;
         this.field_f = param2;
         this.field_c = param0;
@@ -91,7 +91,7 @@ final class wm {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != -1) {
-          wm.clearStaticReferences(-12);
+          RasterClipSnapshot.clearStaticReferences(-12);
         }
     }
 

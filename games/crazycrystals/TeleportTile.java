@@ -10,7 +10,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
     static int field_w;
     transient boolean field_t;
     static String field_r;
-    static am field_n;
+    static SpatialSoundEffect field_n;
     private transient int field_s;
     static String field_q;
     static int field_m;
@@ -400,7 +400,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
             stackIn_6_0 = (PuzzleTile) null;
             return stackIn_6_0;
           }
-          FullscreenFocusCanvas.field_c.a(32, param2 * 12, 12 * param1, 0, (byte) -111);
+          FullscreenFocusCanvas.field_c.accumulateSpatialSound(32, param2 * 12, 12 * param1, 0, (byte) -111);
           stackIn_8_0 = new ExplosionTileOverlay(param0, param4, (PuzzleTile) (this), false);
           return (PuzzleTile) ((Object) stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

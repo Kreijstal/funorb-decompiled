@@ -269,7 +269,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
           if (param4 == null) {
             return (PuzzleTile) (this);
           }
-          FullscreenFocusCanvas.field_c.a(32, 12 * param2, 12 * param1, 0, (byte) -111);
+          FullscreenFocusCanvas.field_c.accumulateSpatialSound(32, 12 * param2, 12 * param1, 0, (byte) -111);
           stackIn_8_0 = new ExplosionTileOverlay(param0, param4, (PuzzleTile) (this), false);
           return (PuzzleTile) ((Object) stackIn_8_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -300,7 +300,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
 
     final void playTileFootstepSound(int param0, int param1, int param2) {
         if (null != this.field_j) {
-          AccountServiceResult.field_e.a(128, param2, param1, 60, (byte) -111);
+          AccountServiceResult.field_e.accumulateSpatialSound(128, param2, param1, 60, (byte) -111);
         }
         if (param0 == -29660) {
           return;

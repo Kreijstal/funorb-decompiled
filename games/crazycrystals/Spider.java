@@ -60,7 +60,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           this.field_l.propagateSpiderWebMaturity(param0, param3, (byte) 40, param1);
           var5_int = 67 / ((param2 + 43) / 51);
           if ((this.field_s | this.field_o) != 0) {
-            aa.field_a.a(128, 12 * param3 + this.field_m * this.field_o, this.field_m * this.field_s + 12 * param1, 0, (byte) -111);
+            aa.field_a.accumulateSpatialSound(128, 12 * param3 + this.field_m * this.field_o, this.field_m * this.field_s + 12 * param1, 0, (byte) -111);
           }
           stackIn_4_0 = super.updateTileOverlay(param0, param1, (byte) -110, param3);
           return stackIn_4_0;
@@ -209,7 +209,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           if (param4 != 17512) {
             Spider.e((byte) -65);
           }
-          mb.field_g = mb.field_g - 10;
+          LoginMethodToken.field_g = LoginMethodToken.field_g - 10;
           fn.field_j = fn.field_j - 10;
           this.field_u = param3;
           stackIn_3_0 = super.finishEntityMove(param0, param1, param2, param3, 17512, param5, param6);
@@ -329,7 +329,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         RuntimeException var7 = null;
         var8 = CrazyCrystals.field_B;
         try {
-          aa.field_a.a(128, param4 * 12, param1 * 12, 0, (byte) -111);
+          aa.field_a.accumulateSpatialSound(128, param4 * 12, param1 * 12, 0, (byte) -111);
           if (0 >= param3) {
             if (param3 < 0) {
               this.field_y = DisplayMode.field_h;
@@ -555,7 +555,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
 
     final PuzzleTile removeEntityFromTile(PuzzleTile[][] param0, int param1, PuzzleTile param2, int param3, int param4) {
         int var7_int = 0;
-        vh dupTemp$0 = null;
+        PlayerLevelStatistics dupTemp$0 = null;
         PuzzleTile stackIn_16_0 = null;
         PuzzleTile stackIn_19_0 = null;
         PuzzleTile stackIn_23_0 = null;
@@ -590,10 +590,10 @@ final class Spider extends PositionedTileEntity implements Cloneable {
                   fp.field_a = fp.field_a + 4;
                   je.field_j = je.field_j + 2;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 2;
-                  mb.field_g = mb.field_g + 400;
+                  LoginMethodToken.field_g = LoginMethodToken.field_g + 400;
                   fn.field_j = fn.field_j + 500;
                   fn.field_j = fn.field_j + 20;
-                  mb.field_g = mb.field_g + 20;
+                  LoginMethodToken.field_g = LoginMethodToken.field_g + 20;
                   if (WidgetStateStyle.field_d == 0) {
                     ModalDialogHost.field_B = ModalDialogHost.field_B | 1 << var7_int;
                   }
@@ -610,7 +610,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
               stackIn_19_0 = (PuzzleTile) null;
               return stackIn_19_0;
             }
-            SoundCache.field_h.a(192, this.field_o * this.field_m + 12 * param4, 12 * param1 + this.field_s * this.field_m, 0, (byte) -111);
+            SoundCache.field_h.accumulateSpatialSound(192, this.field_o * this.field_m + 12 * param4, 12 * param1 + this.field_s * this.field_m, 0, (byte) -111);
             if ((this.field_s | this.field_o) == 0) {
               stackIn_29_0 = new ji(this.field_l, 0, 0);
               return (PuzzleTile) ((Object) stackIn_29_0);
@@ -622,7 +622,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
               return stackIn_23_0;
             }
             ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l + 1;
-            mb.field_g = mb.field_g + wd.field_j;
+            LoginMethodToken.field_g = LoginMethodToken.field_g + wd.field_j;
             var7 = new ji(this.field_l, this.field_m * this.field_o, this.field_s * this.field_m);
             if (this.field_s == 0) {
               var9.field_l = (PuzzleTile) ((Object) new tn(var9.field_l, var7, this.field_o, 0));
@@ -630,7 +630,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
             stackIn_27_0 = var7;
             return (PuzzleTile) ((Object) stackIn_27_0);
           }
-          wp.field_b.a(256, this.field_o * this.field_m + 12 * param4, this.field_m * this.field_s + param1 * 12, 0, (byte) -111);
+          wp.field_b.accumulateSpatialSound(256, this.field_o * this.field_m + 12 * param4, this.field_m * this.field_s + param1 * 12, 0, (byte) -111);
           stackIn_16_0 = this.field_l;
           return stackIn_16_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -691,7 +691,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           if (decompiledNaturalLoopExit0) {
             var6 = (SpiderWebTile) (var5);
             if (var6.field_r) {
-              mb.field_g = mb.field_g - wd.field_j;
+              LoginMethodToken.field_g = LoginMethodToken.field_g - wd.field_j;
               ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
               var7 = var6.field_u;
               var8 = var6.field_v;

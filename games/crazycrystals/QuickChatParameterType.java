@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class sj {
+final class QuickChatParameterType {
     static int field_c;
     static PcmSample field_d;
     int field_e;
@@ -11,7 +11,7 @@ final class sj {
     static java.util.zip.CRC32 field_b;
     static int field_f;
 
-    final static SocketConnector a(int param0, String param1, byte param2) {
+    final static SocketConnector createProxySocketConnector(int param0, String param1, byte param2) {
         ProxySocketConnector var3 = null;
         RuntimeException var3_ref = null;
         ResourceArchive var4 = null;
@@ -23,7 +23,7 @@ final class sj {
         try {
           if (param2 <= 101) {
             var4 = (ResourceArchive) null;
-            sj.loadFirstRgbSpriteById(42, -122, (ResourceArchive) null, 40);
+            QuickChatParameterType.loadFirstRgbSpriteById(42, -122, (ResourceArchive) null, 40);
           }
           var3 = new ProxySocketConnector();
           ((SocketConnector) ((Object) var3)).field_d = param0;
@@ -44,12 +44,12 @@ final class sj {
         }
     }
 
-    final static void a(RgbSprite param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8) {
+    final static void configureMembershipPreviewLayout(RgbSprite param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, byte param8) {
         try {
           wn.field_c = param4;
           MouseInputHandler.field_c = param0;
           if (param8 < 108) {
-            sj.a(5);
+            QuickChatParameterType.clearSharedSoundAndChecksumReferences(5);
           }
           o.field_f = param7;
           field_f = param3;
@@ -97,17 +97,17 @@ final class sj {
         throw new IllegalStateException();
     }
 
-    sj(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_a = param3;
         this.field_e = param0;
     }
 
-    public static void a(int param0) {
+    public static void clearSharedSoundAndChecksumReferences(int param0) {
         field_d = null;
         field_b = null;
         if (param0 != 21732) {
           ResourceArchive var2 = (ResourceArchive) null;
-          sj.loadFirstRgbSpriteById(-71, -36, (ResourceArchive) null, -87);
+          QuickChatParameterType.loadFirstRgbSpriteById(-71, -36, (ResourceArchive) null, -87);
         }
     }
 

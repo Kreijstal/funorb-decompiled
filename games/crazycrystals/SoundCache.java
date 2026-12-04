@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class SoundCache {
-    static am field_h;
+    static SpatialSoundEffect field_h;
     private ResourceArchive field_d;
     private ResourceArchive field_e;
     static String field_f;

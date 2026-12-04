@@ -3,7 +3,7 @@
  */
 final class gg {
     static String field_e;
-    static mb field_d;
+    static LoginMethodToken field_d;
     static int field_c;
     static String field_a;
     static String field_b;
@@ -45,7 +45,7 @@ final class gg {
             return stackIn_2_0;
           }
           if (param2 instanceof FallingTileEntity) {
-            vl.field_f.a(128, 12 * param0.field_A + param0.field_o * param0.field_m, 12 * param0.field_t + param0.field_s * param0.field_m, 0, (byte) -111);
+            vl.field_f.accumulateSpatialSound(128, 12 * param0.field_A + param0.field_o * param0.field_m, 12 * param0.field_t + param0.field_s * param0.field_m, 0, (byte) -111);
             stackIn_20_0 = new el(param0, 20);
             return (PlayerTileAnimation) ((Object) stackIn_20_0);
           }
@@ -54,22 +54,22 @@ final class gg {
             return (PlayerTileAnimation) ((Object) stackIn_6_0);
           }
           if (param2 instanceof Spider) {
-            SocketConnector.field_a.a(128, param0.field_m * param0.field_o + 12 * param0.field_A, param0.field_m * param0.field_s + param0.field_t * 12, 0, (byte) -111);
+            SocketConnector.field_a.accumulateSpatialSound(128, param0.field_m * param0.field_o + 12 * param0.field_A, param0.field_m * param0.field_s + param0.field_t * 12, 0, (byte) -111);
             stackIn_9_0 = new qo(param0, (Spider) (param2));
             return (PlayerTileAnimation) ((Object) stackIn_9_0);
           }
           if (param2 instanceof ExplosionTileOverlay) {
-            CrystalTile.field_p.a(128, 12 * param0.field_A + param0.field_m * param0.field_o, param0.field_t * 12 + param0.field_m * param0.field_s, 0, (byte) -111);
+            CrystalTile.field_p.accumulateSpatialSound(128, 12 * param0.field_A + param0.field_m * param0.field_o, param0.field_t * 12 + param0.field_m * param0.field_s, 0, (byte) -111);
             stackIn_12_0 = new uo(param0);
             return (PlayerTileAnimation) ((Object) stackIn_12_0);
           }
           if (!(param2 instanceof StickyBall) &&
             !(param2 instanceof BouncyBall)) {
-            ec.field_k.a(128, param0.field_m * param0.field_o + param0.field_A * 12, param0.field_s * param0.field_m + 12 * param0.field_t, 0, (byte) -111);
+            ec.field_k.accumulateSpatialSound(128, param0.field_m * param0.field_o + param0.field_A * 12, param0.field_s * param0.field_m + 12 * param0.field_t, 0, (byte) -111);
             stackIn_16_0 = new jk(param0);
             return (PlayerTileAnimation) ((Object) stackIn_16_0);
           }
-          AccountCreationResultPanel.field_mb.a(128, param0.field_o * param0.field_m + param0.field_A * 12, param0.field_s * param0.field_m + param0.field_t * 12, 0, (byte) -111);
+          AccountCreationResultPanel.field_mb.accumulateSpatialSound(128, param0.field_o * param0.field_m + param0.field_A * 12, param0.field_s * param0.field_m + param0.field_t * 12, 0, (byte) -111);
           stackIn_18_0 = new em(param0);
           return (PlayerTileAnimation) ((Object) stackIn_18_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -147,7 +147,7 @@ final class gg {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_b = null;
         field_a = null;
         field_e = null;
@@ -161,7 +161,7 @@ final class gg {
         field_e = "This is a laser beam.<br>Do you wish to pass?<br>You may be able to block<br>it with something.";
         field_c = 0;
         field_a = "You need to choose a name before you can log in. This is the name that will be displayed to other players.";
-        field_d = new mb("email");
+        field_d = new LoginMethodToken("email");
         field_b = "Connection lost - attempting to reconnect";
     }
 }

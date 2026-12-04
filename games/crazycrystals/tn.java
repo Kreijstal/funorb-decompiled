@@ -4,7 +4,7 @@
 final class tn extends TileOverlay {
     private ji field_p;
     private int field_n;
-    static sj field_q;
+    static QuickChatParameterType field_q;
     static String field_o;
     private int field_r;
     static volatile int field_s;
@@ -195,7 +195,7 @@ final class tn extends TileOverlay {
           field_q = null;
           return;
         }
-        field_q = (sj) null;
+        field_q = (QuickChatParameterType) null;
         field_o = null;
         field_m = null;
         field_q = null;
@@ -362,7 +362,7 @@ final class tn extends TileOverlay {
     static {
         field_o = "This ball is disoriented. Remember, you can always click for a hint or a reminder!";
         field_s = -1;
-        field_q = new sj(10, 2, 2, 0);
+        field_q = new QuickChatParameterType(10, 2, 2, 0);
         field_m = "Spider Web";
     }
 }

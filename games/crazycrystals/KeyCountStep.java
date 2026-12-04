@@ -6,7 +6,7 @@ final class KeyCountStep extends pd {
     static String[] field_l;
     private int field_k;
     static byte[][] field_i;
-    static sj field_j;
+    static QuickChatParameterType field_j;
     static String field_m;
 
     final void playQueuedTallySounds(byte param0) {
@@ -71,22 +71,22 @@ final class KeyCountStep extends pd {
     }
 
     final static void b(boolean param0) {
-        vl.field_f.a((byte) -116);
+        vl.field_f.applySpatialMix((byte) -116);
         vl.field_f = null;
         if (param0) {
           field_l = (String[]) null;
         }
-        SecondaryNodeDeque.field_d.a((byte) -21);
+        SecondaryNodeDeque.field_d.applySpatialMix((byte) -21);
         SecondaryNodeDeque.field_d = null;
-        SocketConnector.field_a.a((byte) -87);
+        SocketConnector.field_a.applySpatialMix((byte) -87);
         SocketConnector.field_a = null;
-        CrystalTile.field_p.a((byte) -96);
+        CrystalTile.field_p.applySpatialMix((byte) -96);
         CrystalTile.field_p = null;
-        AccountCreationResultPanel.field_mb.a((byte) -54);
+        AccountCreationResultPanel.field_mb.applySpatialMix((byte) -54);
         AccountCreationResultPanel.field_mb = null;
-        ValidationStatusWidget.field_M.a((byte) -98);
+        ValidationStatusWidget.field_M.applySpatialMix((byte) -98);
         ValidationStatusWidget.field_M = null;
-        ec.field_k.a((byte) -43);
+        ec.field_k.applySpatialMix((byte) -43);
         ec.field_k = null;
     }
 
@@ -96,14 +96,14 @@ final class KeyCountStep extends pd {
         field_m = null;
         field_j = null;
         if (param0 != 19) {
-          field_j = (sj) null;
+          field_j = (QuickChatParameterType) null;
         }
     }
 
     final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
         int var6 = CrazyCrystals.field_B;
         if (!param0) {
-          field_j = (sj) null;
+          field_j = (QuickChatParameterType) null;
         }
         param2 = param2 + param3;
         while (param2 > param3) {
@@ -154,7 +154,7 @@ final class KeyCountStep extends pd {
     static {
         field_l = new String[]{"Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
         field_i = new byte[1000][];
-        field_j = new sj(0, 2, 2, 1);
+        field_j = new QuickChatParameterType(0, 2, 2, 1);
         field_m = "All Spiders";
     }
 }

@@ -101,8 +101,8 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = fn.a(1, param1) ? 1 : 0;
-          var4 = fn.a(param0 ^ -31742, param1) ? 1 : 0;
+          var3 = fn.readBooleanBit(1, param1) ? 1 : 0;
+          var4 = fn.readBooleanBit(param0 ^ -31742, param1) ? 1 : 0;
           var5 = new ModelMesh();
           var5.field_n = (short)param1.readBits((byte) -87, 16);
           var5.field_L = TextMenuButton.a((byte) -2, param1, 16, var5.field_L);
@@ -132,10 +132,10 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var5.field_k = TextMenuButton.a((byte) -2, param1, 16, var5.field_k);
             var5.field_w = TextMenuButton.a((byte) -2, param1, 16, var5.field_w);
           }
-          if (fn.a(1, param1)) {
+          if (fn.readBooleanBit(1, param1)) {
             var5.field_B = TextMenuButton.a((byte) -2, param1, 16, var5.field_B);
           }
-          if (fn.a(param0 ^ -31742, param1)) {
+          if (fn.readBooleanBit(param0 ^ -31742, param1)) {
             var5.field_o = Bomb.a(16, 2048, param1, var5.field_o);
             var6 = 0;
             for (var7 = 0; var5.field_o.length > var7; var7++) {

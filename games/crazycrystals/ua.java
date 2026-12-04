@@ -2,19 +2,19 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ua {
-    static am field_a;
+    static SpatialSoundEffect field_a;
 
-    final static mb readRememberedLoginMethod(int param0, java.applet.Applet param1) {
+    final static LoginMethodToken readRememberedLoginMethod(int param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
-        mb[] var3 = null;
+        LoginMethodToken[] var3 = null;
         int var4 = 0;
-        mb var5 = null;
+        LoginMethodToken var5 = null;
         int var6 = 0;
-        mb stackIn_3_0 = null;
-        mb stackIn_6_0 = null;
-        mb stackIn_11_0 = null;
-        mb stackIn_14_0 = null;
+        LoginMethodToken stackIn_3_0 = null;
+        LoginMethodToken stackIn_6_0 = null;
+        LoginMethodToken stackIn_11_0 = null;
+        LoginMethodToken stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -27,10 +27,10 @@ final class ua {
             return stackIn_3_0;
           }
           if (param0 != -11662) {
-            stackIn_6_0 = (mb) null;
+            stackIn_6_0 = (LoginMethodToken) null;
             return stackIn_6_0;
           }
-          var3 = vm.a((byte) 120);
+          var3 = ArchiveLoadingProgress.getLoginMethodTokens((byte) 120);
           var4 = 0;
           while (true) {
             if (var4 >= var3.length) {
@@ -38,7 +38,7 @@ final class ua {
               return stackIn_14_0;
             }
             var5 = var3[var4];
-            if (!var5.a(1, var2)) {
+            if (!var5.matchesLoginMethodToken(1, var2)) {
               var4++;
               continue;
             }
@@ -63,7 +63,7 @@ final class ua {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 0) {
-          field_a = (am) null;
+          field_a = (SpatialSoundEffect) null;
         }
     }
 

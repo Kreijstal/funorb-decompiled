@@ -7,9 +7,9 @@ final class fp {
     static String field_b;
     static String field_f;
     static int field_a;
-    static am field_c;
+    static SpatialSoundEffect field_c;
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_d = null;
         field_f = null;
         field_c = null;
@@ -33,7 +33,7 @@ final class fp {
           var4 += 4;
         }
         if (param3 != -69) {
-          fp.a((byte) -43);
+          fp.clearStaticReferences((byte) -43);
           if (param1) {
             var4 += 2;
             if (param2) {

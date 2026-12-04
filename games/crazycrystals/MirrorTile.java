@@ -50,7 +50,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
     }
 
     private final void a(int param0, byte param1, int param2, int param3, boolean param4, int param5) {
-        wm var10 = jf.a(SoftwareRasterizer.field_j, param2, 0, param0 * 2 + param2, SoftwareRasterizer.field_b);
+        RasterClipSnapshot var10 = jf.a(SoftwareRasterizer.field_j, param2, 0, param0 * 2 + param2, SoftwareRasterizer.field_b);
         if (var10 == null) {
           return;
         }
@@ -58,12 +58,12 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         int var9 = 2 * this.field_o.field_m * param5 / this.field_o.field_p;
         if (param1 < -38) {
           this.field_o.drawPositionedEntity(param4, this.field_o.field_o * var8 + param2, param0, param5, param3 + this.field_o.field_s * var9, 4261);
-          var10.a((byte) -84);
+          var10.restoreClip((byte) -84);
           return;
         }
         this.field_o = (BouncyBall) null;
         this.field_o.drawPositionedEntity(param4, this.field_o.field_o * var8 + param2, param0, param5, param3 + this.field_o.field_s * var9, 4261);
-        var10.a((byte) -84);
+        var10.restoreClip((byte) -84);
     }
 
     final boolean canReceiveLaserBeam(boolean param0, PuzzleTile[][] param1, LaserTraceCursor param2) {
@@ -594,12 +594,12 @@ final class MirrorTile extends TileOverlay implements Cloneable {
     private final void a(boolean param0, int param1, int param2, int param3, int param4, int param5) {
         int var8 = 0;
         int var9 = 0;
-        wm var10 = jf.a(SoftwareRasterizer.field_j, param5, param2 - 2, param5 + param1 * 2, SoftwareRasterizer.field_b);
+        RasterClipSnapshot var10 = jf.a(SoftwareRasterizer.field_j, param5, param2 - 2, param5 + param1 * 2, SoftwareRasterizer.field_b);
         if (var10 != null) {
           var8 = param2 * ((-this.field_p.field_p + this.field_p.field_m) * param1) / this.field_p.field_p;
           var9 = param4 * ((-this.field_p.field_p + this.field_p.field_m) * 2) / this.field_p.field_p;
           this.field_p.drawPositionedEntity(param0, this.field_p.field_o * var8 + param5, param1, param4, param3 + var9 * this.field_p.field_s, param2 + 4259);
-          var10.a((byte) -16);
+          var10.restoreClip((byte) -16);
           return;
         }
     }

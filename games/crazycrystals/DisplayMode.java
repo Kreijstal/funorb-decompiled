@@ -14,13 +14,13 @@ final class DisplayMode {
 
     final static boolean a(byte param0) {
         if (param0 != 2) {
-          DisplayMode.a(-100);
-          return RegistrationAgreementPane.field_E == null ? mb.field_d : true;
+          DisplayMode.clearDisplayModeSharedReferences(-100);
+          return RegistrationAgreementPane.field_E == null ? LoginMethodToken.field_d : true;
         }
-        return RegistrationAgreementPane.field_E == null ? mb.field_d : true;
+        return RegistrationAgreementPane.field_E == null ? LoginMethodToken.field_d : true;
     }
 
-    public static void a(int param0) {
+    public static void clearDisplayModeSharedReferences(int param0) {
         field_d = null;
         field_h = null;
         field_a = null;

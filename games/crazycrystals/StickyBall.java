@@ -61,7 +61,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
             }
             var6 = (HoleTile) (var5);
             if (var6.field_j == null) {
-              if (vh.field_a &&
+              if (PlayerLevelStatistics.field_a &&
                 uo.field_o == 4) {
                 if (w.field_f + 2 == param1 &&
                   12 + ia.field_i == param0) {
@@ -73,12 +73,12 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                 }
               }
               wd.field_j = wd.field_j + 1;
-              mb.field_g = mb.field_g + ArchiveNetworkClient.field_l;
+              LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
               fp.field_a = fp.field_a + 256;
               je.field_j = je.field_j + 128;
               LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 256;
               WeightedLruCache.field_a = WeightedLruCache.field_a + 128;
-              ua.field_a.a(256, param1 * 12, 12 * param0, 0, (byte) -111);
+              ua.field_a.accumulateSpatialSound(256, param1 * 12, 12 * param0, 0, (byte) -111);
               this.field_B = false;
               var6.field_j = (PositionedTileEntity) (this);
               stackIn_16_0 = this.removeEntityFromTile(param2, param0, (PuzzleTile) (this), 11460, param1);
@@ -563,12 +563,12 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
               var6_int = param2.getAttributedPlayerMask(false);
               for (var7 = 0; 3 > var7; var7++) {
                 if (0 != (1 << var7 & var6_int)) {
-                  q.field_a[var7].a(true, (byte) -125);
-                  mb.field_g = mb.field_g + 250;
+                  q.field_a[var7].appendResultFlag(true, (byte) -125);
+                  LoginMethodToken.field_g = LoginMethodToken.field_g + 250;
                   fn.field_j = fn.field_j + 300;
                   fn.field_j = fn.field_j - 50;
-                  mb.field_g = mb.field_g - 50;
-                  mb.field_g = mb.field_g - ArchiveNetworkClient.field_l;
+                  LoginMethodToken.field_g = LoginMethodToken.field_g - 50;
+                  LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
                   wd.field_j = wd.field_j - 1;
                   WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
                   je.field_j = je.field_j - 1;
@@ -729,7 +729,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          StandardContentDialog.field_db.a(64, param4 * 12, param1 * 12, 60, (byte) -111);
+          StandardContentDialog.field_db.accumulateSpatialSound(64, param4 * 12, param1 * 12, 60, (byte) -111);
           if (param2) {
             this.resolveEntityTileHazard(22, 29, (PuzzleTile[][]) null, 20);
           }
@@ -815,7 +815,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         try {
           var5_int = 117 % ((-43 - param2) / 51);
           if ((this.field_o | this.field_s) != 0) {
-            StandardContentDialog.field_db.a(64, 12 * param3 + this.field_m * this.field_o, 12 * param1 + this.field_s * this.field_m, 60, (byte) -111);
+            StandardContentDialog.field_db.accumulateSpatialSound(64, 12 * param3 + this.field_m * this.field_o, 12 * param1 + this.field_s * this.field_m, 60, (byte) -111);
           }
           stackIn_4_0 = super.updateTileOverlay(param0, param1, (byte) -109, param3);
           return stackIn_4_0;

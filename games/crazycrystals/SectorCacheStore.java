@@ -10,7 +10,7 @@ final class SectorCacheStore {
     private BufferedRandomAccessFile field_b;
     private int field_g;
     static ProgressMessageDialog field_a;
-    static sj field_f;
+    static QuickChatParameterType field_f;
 
     private final boolean writeSectorChain(int param0, int param1, byte[] param2, int param3, boolean param4) {
         try {
@@ -228,7 +228,7 @@ final class SectorCacheStore {
             if (param0 >= 0 &&
               param0 <= this.field_g) {
               if (param2 != 101) {
-                field_f = (sj) null;
+                field_f = (QuickChatParameterType) null;
               }
               var6 = this.writeSectorChain(param0, param3, param1, 112, true) ? 1 : 0;
               if (var6 == 0) {
@@ -304,7 +304,7 @@ final class SectorCacheStore {
                 return null;
               }
               if (param0) {
-                field_f = (sj) null;
+                field_f = (QuickChatParameterType) null;
               }
               var6 = new byte[var4_int];
               var7 = 0;
@@ -396,6 +396,6 @@ final class SectorCacheStore {
 
     static {
         field_c = new PacketBuffer(256);
-        field_f = new sj(15, 0, 1, 0);
+        field_f = new QuickChatParameterType(15, 0, 1, 0);
     }
 }

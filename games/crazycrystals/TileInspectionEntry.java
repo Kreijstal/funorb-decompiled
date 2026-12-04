@@ -43,7 +43,7 @@ final class TileInspectionEntry {
         int var10;
         int var11;
         int var12;
-        wm var13;
+        RasterClipSnapshot var13;
         String var14;
         String var15;
         String var16;
@@ -67,7 +67,7 @@ final class TileInspectionEntry {
           param1 -= 2;
           this.field_l.draw(486, 12 + (param1 + 4));
         }
-        var13.a((byte) -85);
+        var13.restoreClip((byte) -85);
         if (this.field_i) {
           var5 = go.field_l.stringWidth(this.field_b);
           var6 = this.field_b.lastIndexOf(' ');
@@ -175,8 +175,8 @@ final class TileInspectionEntry {
         if (param0 < 39) {
           field_e = -61;
         }
-        int var3 = (tm.field_d[0].length - 2 * param2) * 48;
-        int var4 = 48 * (tm.field_d.length - 2 * param1);
+        int var3 = (IntrusiveDequeIterator.field_d[0].length - 2 * param2) * 48;
+        int var4 = 48 * (IntrusiveDequeIterator.field_d.length - 2 * param1);
         int var5 = var3 >= var4 ? var3 : var4;
         double var6 = (double)(param2 * 48) + (double)var3 * 0.5;
         double var8 = (double)(48 * param1) + (double)var4 * 0.5;

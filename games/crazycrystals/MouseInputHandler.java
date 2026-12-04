@@ -5,11 +5,11 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     static int field_a;
     static FrontendMenu field_b;
     static RgbSprite field_c;
-    static am field_d;
+    static SpatialSoundEffect field_d;
 
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
-          if (null != tm.field_b) {
+          if (null != IntrusiveDequeIterator.field_b) {
             aq.field_s = 0;
             PlayerTileEntity.field_C = param0.getX();
             tn.field_s = param0.getY();
@@ -28,7 +28,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != tm.field_b) {
+          if (null != IntrusiveDequeIterator.field_b) {
             aq.field_s = 0;
             FloatingScoreLabel.field_g = param0.getX();
             ValidationStatusIcon.field_I = param0.getY();
@@ -74,7 +74,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (tm.field_b != null) {
+          if (IntrusiveDequeIterator.field_b != null) {
             aq.field_s = 0;
             PlayerTileEntity.field_C = -1;
             tn.field_s = -1;
@@ -97,7 +97,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         try {
-          if (tm.field_b != null) {
+          if (IntrusiveDequeIterator.field_b != null) {
             aq.field_s = 0;
             PlayerTileEntity.field_C = param0.getX();
             tn.field_s = param0.getY();
@@ -110,7 +110,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
-          if (tm.field_b != null) {
+          if (IntrusiveDequeIterator.field_b != null) {
             aq.field_s = 0;
             PlayerTileEntity.field_C = param0.getX();
             tn.field_s = param0.getY();
@@ -129,7 +129,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (null != tm.field_b) {
+          if (null != IntrusiveDequeIterator.field_b) {
             aq.field_s = 0;
             MenuOverlay.field_b = 0;
             ArchiveRequest.field_m = true;
@@ -225,7 +225,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    public static void a(boolean param0) {
+    public static void clearMouseInputSharedReferences(boolean param0) {
         field_b = null;
         field_d = null;
         field_c = null;
@@ -242,7 +242,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (tm.field_b != null) {
+          if (IntrusiveDequeIterator.field_b != null) {
             MenuOverlay.field_b = 0;
           }
           return;
@@ -281,7 +281,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             } else {
               ValidatedTextField.field_T = ProxyAuthenticationRequiredException.field_a;
             }
-            ValidatedTextField.field_T = MusicPatch.a(new CharSequence[]{(CharSequence) ((Object) ValidatedTextField.field_T), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) qe.field_h)}, (byte) -55);
+            ValidatedTextField.field_T = MusicPatch.joinText(new CharSequence[]{(CharSequence) ((Object) ValidatedTextField.field_T), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) qe.field_h)}, (byte) -55);
           }
           SectorCacheStore.field_a.closeDialog((byte) -78);
           RichTextWidget.a(param0 - 60);
@@ -361,8 +361,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         var9 = CrazyCrystals.field_B;
         try {
           rd.field_h = true;
-          am.field_g = param1;
-          if (am.field_g == 0) {
+          SpatialSoundEffect.field_g = param1;
+          if (SpatialSoundEffect.field_g == 0) {
             var3_int = IntHashTable.a(ec.field_m, IntrusiveNodeHashTable.field_a, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = 3 + var3_int;
             ub.field_b = new int[var4];
@@ -381,7 +381,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             je.field_i[var4 - 1] = qo.field_o;
             ub.field_b[-1 + var4] = 1;
             sn.field_a[1] = 5;
-          } else if (am.field_g == 1) {
+          } else if (SpatialSoundEffect.field_g == 1) {
             var3_int = IntHashTable.a(ec.field_m, IntrusiveNodeHashTable.field_a, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
             var4 = var3_int + 2;
             ub.field_b = new int[var4];
@@ -397,8 +397,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             je.field_i[var4 - 1] = qo.field_o;
             ub.field_b[var4 - 1] = 0;
             sn.field_a[0] = 5;
-          } else if (am.field_g != 2) {
-            if (3 == am.field_g) {
+          } else if (SpatialSoundEffect.field_g != 2) {
+            if (3 == SpatialSoundEffect.field_g) {
               if (ResultScene.field_a.privilegedTasksEnabled) {
                 var3_int = IntHashTable.a(ec.field_m, WeightedCacheEntry.field_m, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               } else {
@@ -418,7 +418,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               je.field_i[-1 + var4] = qo.field_o;
               ub.field_b[-1 + var4] = 0;
               sn.field_a[0] = 5;
-            } else if (am.field_g == 4) {
+            } else if (SpatialSoundEffect.field_g == 4) {
               var3_int = IntHashTable.a(ec.field_m, NameSuggestionsPanel.field_C, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
               var4 = var3_int + 2;
               ub.field_b = new int[var4];
@@ -435,7 +435,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               ub.field_b[var4 - 1] = 0;
               sn.field_a[0] = 5;
             } else {
-              if (am.field_g != 5) {
+              if (SpatialSoundEffect.field_g != 5) {
                 throw new IllegalArgumentException();
               }
               var3_int = IntHashTable.a(ec.field_m, fn.field_i, -27815, LoginPanel.field_L, NetworkGameClient.field_y);
@@ -543,24 +543,24 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               }
               stackIn_74_0[stackIn_74_1] = stackIn_77_2;
             }
-            wm.field_d = lo.correctedCurrentTimeMillis((byte) -60);
+            RasterClipSnapshot.field_d = lo.correctedCurrentTimeMillis((byte) -60);
           }
           DefaultTextWidgetRenderer.field_l.field_b = sn.field_a.length;
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; var4Lifetime1 < je.field_i.length; var4Lifetime1++) {
             stackIn_90_0 = 90;
             stackIn_91_1 = !(ub.field_b[var4Lifetime1] < 0);
-            var5Lifetime1 = vm.measureSelectedFontTextWidthWithIntGuard(stackIn_90_0, stackIn_91_1, je.field_i[var4Lifetime1]);
+            var5Lifetime1 = ArchiveLoadingProgress.measureSelectedFontTextWidthWithIntGuard(stackIn_90_0, stackIn_91_1, je.field_i[var4Lifetime1]);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
           }
-          if (am.field_g == 2) {
+          if (SpatialSoundEffect.field_g == 2) {
             var10 = jl.field_a;
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = vm.measureSelectedFontTextWidthWithIntGuard(98, false, var11);
+              var7Lifetime1 = ArchiveLoadingProgress.measureSelectedFontTextWidthWithIntGuard(98, false, var11);
               if (var7Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -568,7 +568,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             var4_ref_String__Lifetime1 = lo.field_c;
             for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < var4_ref_String__Lifetime1.length; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = vm.measureSelectedFontTextWidthWithIntGuard(-113, false, var12);
+              var7Lifetime1Lifetime1 = ArchiveLoadingProgress.measureSelectedFontTextWidthWithIntGuard(-113, false, var12);
               if (var3_intLifetime1 < var7Lifetime1Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
@@ -596,7 +596,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           while (je.field_i.length > var4Lifetime3) {
             var6Lifetime1 = ub.field_b[var4Lifetime3];
             if (var6Lifetime1 >= 0) {
-              var7Lifetime2 = vm.measureSelectedFontTextWidthWithIntGuard(-112, true, je.field_i[var4Lifetime3]);
+              var7Lifetime2 = ArchiveLoadingProgress.measureSelectedFontTextWidthWithIntGuard(-112, true, je.field_i[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + field_a;
               var8Lifetime1 = -(var7Lifetime2 >> 1) + ViewportSizingController.field_b;
               StickyBall.field_z[var4Lifetime3] = new int[4];
@@ -610,7 +610,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             }
             var4Lifetime3++;
           }
-          if (2 == am.field_g) {
+          if (2 == SpatialSoundEffect.field_g) {
             DefaultTextWidgetRenderer.field_l.initializeSelection((byte) 41, param2, -1, -1);
           } else {
             DefaultTextWidgetRenderer.field_l.initializeSelection((byte) 41, param2, SecondaryNodeDeque.a(-1013410975, ScoreModifierCountStep.field_i, IsaacRandom.field_h), 0);

@@ -175,7 +175,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
         try {
           if (this.field_k == param4 &&
             0 == this.field_i) {
-            mb.field_g = mb.field_g - 128;
+            LoginMethodToken.field_g = LoginMethodToken.field_g - 128;
             fn.field_j = fn.field_j - 128;
             fp.field_a = fp.field_a + 2;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 2;
@@ -183,7 +183,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
             WeightedLruCache.field_a = WeightedLruCache.field_a + 1;
             fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
             wd.field_j = wd.field_j - 1;
-            WidgetStateStyle.field_b.a(128, param1 * 12, 12 * param2, 0, (byte) -111);
+            WidgetStateStyle.field_b.accumulateSpatialSound(128, param1 * 12, 12 * param2, 0, (byte) -111);
             this.field_i = 1;
             this.copyTileAttribution((byte) 74, param3);
             this.field_j.copyTileAttribution((byte) 87, param3);

@@ -3,7 +3,7 @@
  */
 final class AccountServiceResult {
     static String field_c;
-    static am field_e;
+    static SpatialSoundEffect field_e;
     int statusCode;
     String message;
     boolean field_f;
@@ -11,7 +11,7 @@ final class AccountServiceResult {
     static String field_a;
     boolean success;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_a = null;
         field_e = null;
         field_c = null;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class vg {
-    static sj field_a;
+    static QuickChatParameterType field_a;
     static int[] field_b;
     static String field_c;
 
@@ -71,7 +71,7 @@ final class vg {
     public static void clearStaticReferences(int param0) {
         field_a = null;
         if (param0 != 8877) {
-          field_a = (sj) null;
+          field_a = (QuickChatParameterType) null;
           field_b = null;
           field_c = null;
           return;
@@ -82,7 +82,7 @@ final class vg {
 
     static {
         field_b = new int[8192];
-        field_a = new sj(12, 0, 1, 0);
+        field_a = new QuickChatParameterType(12, 0, 1, 0);
         field_c = "Names can only contain letters, numbers, spaces and underscores";
     }
 }

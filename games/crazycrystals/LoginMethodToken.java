@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mb {
+final class LoginMethodToken {
     static int field_g;
     private String field_e;
     static int[] field_c;
@@ -33,7 +33,7 @@ final class mb {
         }
     }
 
-    final boolean a(int param0, String param1) {
+    final boolean matchesLoginMethodToken(int param0, String param1) {
         RuntimeException var3 = null;
         String var4 = null;
         boolean stackIn_3_0 = false;
@@ -44,7 +44,7 @@ final class mb {
         try {
           if (param0 != 1) {
             var4 = (String) null;
-            this.a(-109, (String) null);
+            this.matchesLoginMethodToken(-109, (String) null);
           }
           stackIn_3_0 = this.field_e.equals(param1);
           return stackIn_3_0;
@@ -62,7 +62,7 @@ final class mb {
         }
     }
 
-    mb(String param0) {
+    LoginMethodToken(String param0) {
         try {
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {
@@ -70,13 +70,13 @@ final class mb {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearLoginTokenSharedReferences(int param0) {
         field_b = null;
         field_c = null;
         field_a = null;
         if (param0 != 11458) {
           java.awt.Component var2 = (java.awt.Component) null;
-          mb.attachKeyboardListeners(false, (java.awt.Component) null);
+          LoginMethodToken.attachKeyboardListeners(false, (java.awt.Component) null);
         }
     }
 

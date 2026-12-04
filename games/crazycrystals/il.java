@@ -5,12 +5,12 @@ final class il extends ResultScenePhase {
     private int field_f;
     private RawPcmStream field_g;
     static RgbSprite field_e;
-    static am[] field_h;
+    static SpatialSoundEffect[] field_h;
 
     final ResultScenePhase updatePhase(int param0) {
-        vh dupTemp$0 = null;
-        vh dupTemp$1 = null;
-        vh dupTemp$2 = null;
+        PlayerLevelStatistics dupTemp$0 = null;
+        PlayerLevelStatistics dupTemp$1 = null;
+        PlayerLevelStatistics dupTemp$2 = null;
         int var2;
         int var3;
         int var4;
@@ -135,16 +135,16 @@ final class il extends ResultScenePhase {
           !(CrystalTile.field_o < 1)) {
           var3 = q.field_a[LaserBeamTile.field_n[param1]].field_i;
           if (1000 <= var3) {
-            rc.a(1, fn.field_j, mb.field_g, 247, wd.field_j, 8, ArchiveNetworkClient.field_l);
+            rc.a(1, fn.field_j, LoginMethodToken.field_g, 247, wd.field_j, 8, ArchiveNetworkClient.field_l);
           }
           if (5000 <= var3) {
-            rc.a(1, fn.field_j, mb.field_g, 246, wd.field_j, 9, ArchiveNetworkClient.field_l);
+            rc.a(1, fn.field_j, LoginMethodToken.field_g, 246, wd.field_j, 9, ArchiveNetworkClient.field_l);
           }
           if (var3 >= 20000) {
-            rc.a(1, fn.field_j, mb.field_g, 245, wd.field_j, 10, ArchiveNetworkClient.field_l);
+            rc.a(1, fn.field_j, LoginMethodToken.field_g, 245, wd.field_j, 10, ArchiveNetworkClient.field_l);
           }
           if (50000 <= var3) {
-            rc.a(1, fn.field_j, mb.field_g, 244, wd.field_j, 11, ArchiveNetworkClient.field_l);
+            rc.a(1, fn.field_j, LoginMethodToken.field_g, 244, wd.field_j, 11, ArchiveNetworkClient.field_l);
           }
           BouncyBall.j(-10935);
         }
@@ -160,7 +160,7 @@ final class il extends ResultScenePhase {
 
     final void disposePhase(byte param0) {
         if (param0 < 123) {
-          field_h = (am[]) null;
+          field_h = (SpatialSoundEffect[]) null;
         }
         if (null != this.field_g) {
           TextLayout.field_d.removeChildStream(this.field_g);
@@ -168,7 +168,7 @@ final class il extends ResultScenePhase {
     }
 
     final ResultScenePhase fastForwardPhase(byte param0) {
-        vh dupTemp$0 = null;
+        PlayerLevelStatistics dupTemp$0 = null;
         int var3 = CrazyCrystals.field_B;
         if (null != this.field_g) {
           TextLayout.field_d.removeChildStream(this.field_g);
@@ -201,7 +201,7 @@ final class il extends ResultScenePhase {
 
     final static void a(int param0, boolean param1, int param2, int param3, int param4, boolean param5) {
         if (param5) {
-          field_h = (am[]) null;
+          field_h = (SpatialSoundEffect[]) null;
         }
         RgbSprite[] var6 = ByteArrayPoolSupport.field_d;
         if (param1) {
@@ -211,6 +211,6 @@ final class il extends ResultScenePhase {
     }
 
     static {
-        field_h = new am[4];
+        field_h = new SpatialSoundEffect[4];
     }
 }

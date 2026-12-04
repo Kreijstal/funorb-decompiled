@@ -4,7 +4,7 @@
 final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.event.FocusListener {
     volatile boolean focusLost;
     java.awt.Frame fullscreenFrame;
-    static am field_c;
+    static SpatialSoundEffect field_c;
     static int field_b;
     static ResourceArchive field_a;
 

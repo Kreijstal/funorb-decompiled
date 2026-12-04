@@ -61,9 +61,9 @@ final class LogTile extends TileOverlay implements Cloneable {
           if (param4 >= -87) {
             field_m = 115L;
           }
-          mb.field_g = mb.field_g - ArchiveNetworkClient.field_l;
+          LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
           wd.field_j = wd.field_j - 1;
-          fn.field_h.a(256, 12 * (param5 + param2), (param0 + param3) * 12, 0, (byte) -111);
+          fn.field_h.accumulateSpatialSound(256, 12 * (param5 + param2), (param0 + param3) * 12, 0, (byte) -111);
           this.field_l.copyTileAttribution((byte) 92, param1);
           stackIn_3_0 = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -109, param5, param6);
           return stackIn_3_0;
@@ -110,7 +110,7 @@ final class LogTile extends TileOverlay implements Cloneable {
           if (param5 != -87) {
             field_m = -6L;
           }
-          cn.field_e.a(64, 12 * param2, 12 * param1, 0, (byte) -111);
+          cn.field_e.accumulateSpatialSound(64, 12 * param2, 12 * param1, 0, (byte) -111);
           stackIn_3_0 = new ExplosionTileOverlay(param0, bd.field_n, this.field_l, true);
           return (PuzzleTile) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

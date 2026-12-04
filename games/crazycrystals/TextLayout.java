@@ -313,13 +313,13 @@ abstract class TextLayout {
             }
           } else {
             if (var2 != 0 &&
-              am.field_g != 2) {
+              SpatialSoundEffect.field_g != 2) {
               FullscreenStatusDialog.f(false);
             }
           }
           if (0 == var3 &&
-            am.field_g == 2) {
-            var4 = lo.correctedCurrentTimeMillis((byte) -67) - wm.field_d;
+            SpatialSoundEffect.field_g == 2) {
+            var4 = lo.correctedCurrentTimeMillis((byte) -67) - RasterClipSnapshot.field_d;
             var6 = (int)((10999L - var4) / 1000L);
             if (0 >= var6) {
               var3 = 2;

@@ -20,7 +20,7 @@ final class rc {
         }
         ca var7 = new ca(param5, param3, param1, param2, param4, param6);
         if (!rc.a(-126)) {
-          mb.a(var7, 4, 0);
+          LoginMethodToken.a(var7, 4, 0);
         } else {
           so.field_h.addLast(0, var7);
         }

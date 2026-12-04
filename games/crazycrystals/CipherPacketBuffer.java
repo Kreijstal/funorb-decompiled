@@ -3,7 +3,7 @@
  */
 final class CipherPacketBuffer extends PacketBuffer {
     static int field_q;
-    static sj field_u;
+    static QuickChatParameterType field_u;
     private int field_l;
     static ResourceArchive field_p;
     static int[] field_k;
@@ -262,7 +262,7 @@ final class CipherPacketBuffer extends PacketBuffer {
     }
 
     static {
-        field_u = new sj(11, 0, 1, 2);
+        field_u = new QuickChatParameterType(11, 0, 1, 2);
         field_k = new int[3];
         field_t = new String[]{"Doable", "Insane", "Theoretically Possible", "Bonus Levels"};
         field_o = "Play the game without logging in just yet";

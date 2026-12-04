@@ -3,7 +3,7 @@
  */
 final class fn extends ScoreModifier {
     static String field_g;
-    static am field_h;
+    static SpatialSoundEffect field_h;
     static int field_j;
     static String field_i;
 
@@ -23,7 +23,7 @@ final class fn extends ScoreModifier {
         super(param0, param1, param2, param3);
     }
 
-    final static boolean a(int param0, CipherPacketBuffer param1) {
+    final static boolean readBooleanBit(int param0, CipherPacketBuffer param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;

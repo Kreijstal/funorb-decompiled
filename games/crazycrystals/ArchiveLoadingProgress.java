@@ -3,12 +3,12 @@
  */
 import java.util.*;
 
-final class vm {
+final class ArchiveLoadingProgress {
     String field_l;
     private int field_c;
     static String field_e;
     static String field_h;
-    private lm[] field_f;
+    private ArchiveLoadTask[] field_f;
     static IntrusiveDeque field_g;
     private int field_a;
     float field_b;
@@ -17,7 +17,7 @@ final class vm {
     static ResourceArchive field_k;
     static Vector[] field_j;
 
-    public static void b(byte param0) {
+    public static void clearArchiveProgressSharedReferences(byte param0) {
         field_h = null;
         if (param0 > 111) {
           field_d = null;
@@ -27,7 +27,7 @@ final class vm {
           field_j = null;
           return;
         }
-        vm.a((byte) 36);
+        ArchiveLoadingProgress.getLoginMethodTokens((byte) 36);
         field_d = null;
         field_g = null;
         field_e = null;
@@ -35,10 +35,10 @@ final class vm {
         field_j = null;
     }
 
-    final boolean a(int param0) {
-        lm var2;
+    final boolean pollArchiveLoads(int param0) {
+        ArchiveLoadTask var2;
         int var3;
-        lm var4;
+        ArchiveLoadTask var4;
         var3 = CrazyCrystals.field_B;
         if (param0 != 0) {
           field_d = (int[]) null;
@@ -47,24 +47,24 @@ final class vm {
           var4 = this.field_f[this.field_i];
           var2 = var4;
           if (!var4.field_h.ensureIndexLoaded((byte) 102)) {
-            this.a(var4, 1, 0);
+            this.updateDisplayedLoadProgress(var4, 1, 0);
             return false;
           }
           if (var4.field_i >= 0 &&
             !var4.field_h.tryLoadGroup(var4.field_i, 75)) {
-            this.a(var2, 1, var4.field_h.getGroupLoadPercent(25030, var4.field_i));
+            this.updateDisplayedLoadProgress(var2, 1, var4.field_h.getGroupLoadPercent(25030, var4.field_i));
             return false;
           }
           if (var4.field_b != null &&
             !var4.field_h.tryLoadGroupByName(-20402, var4.field_b)) {
-            this.a(var2, 1, var4.field_h.getGroupLoadPercentByName(var4.field_b, param0 ^ -75));
+            this.updateDisplayedLoadProgress(var2, 1, var4.field_h.getGroupLoadPercentByName(var4.field_b, param0 ^ -75));
             return false;
           }
           if (var4.field_i < 0 &&
             null == var4.field_b &&
             null != var4.field_f &&
             !var4.field_h.tryLoadAllGroups(false)) {
-            this.a(var2, param0 ^ 1, var4.field_h.getArchiveLoadPercent(param0 + 3492));
+            this.updateDisplayedLoadProgress(var2, param0 ^ 1, var4.field_h.getArchiveLoadPercent(param0 + 3492));
             return false;
           }
           this.field_i = this.field_i + 1;
@@ -103,15 +103,15 @@ final class vm {
         }
     }
 
-    final static mb[] a(byte param0) {
+    final static LoginMethodToken[] getLoginMethodTokens(byte param0) {
         if (param0 > 51) {
-          return new mb[]{gg.field_d, wp.field_c, je.field_b};
+          return new LoginMethodToken[]{gg.field_d, wp.field_c, je.field_b};
         }
-        vm.b((byte) -80);
-        return new mb[]{gg.field_d, wp.field_c, je.field_b};
+        ArchiveLoadingProgress.clearArchiveProgressSharedReferences((byte) -80);
+        return new LoginMethodToken[]{gg.field_d, wp.field_c, je.field_b};
     }
 
-    private final void a(lm param0, int param1, int param2) {
+    private final void updateDisplayedLoadProgress(ArchiveLoadTask param0, int param1, int param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
@@ -141,7 +141,7 @@ final class vm {
         }
     }
 
-    private vm() throws Throwable {
+    private ArchiveLoadingProgress() throws Throwable {
         throw new Error();
     }
 

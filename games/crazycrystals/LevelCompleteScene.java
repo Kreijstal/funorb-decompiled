@@ -54,7 +54,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_jg = SpiderRevealStep.field_o[var3];
             var4_ref_jg.computeMeshBounds(32767);
-            vh.a(var3, 10718);
+            PlayerLevelStatistics.a(var3, 10718);
             var5 = var4_ref_jg.field_j + var4_ref_jg.field_x >> 1;
             var6 = var4_ref_jg.field_E + var4_ref_jg.field_C >> 1;
             var7 = var4_ref_jg.field_p + var4_ref_jg.field_e >> 1;
@@ -72,7 +72,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
           var6Lifetime1 = sn.field_c << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = rl.sampleFixedPointSine(var6Lifetime1, (byte) -23) >> 8;
-          var9Lifetime1 = tm.a(var6Lifetime1, 500) >> 8;
+          var9Lifetime1 = IntrusiveDequeIterator.sampleFixedPointCosine(var6Lifetime1, 500) >> 8;
           if (ScoreModifierCountStep.field_i != -1 &&
             IsaacRandom.field_h != -1) {
             var7Lifetime1 = ScoreModifierCountStep.field_i - 320;
@@ -102,7 +102,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
             }
             var21[var16] = -2147483648;
             var17 = SpiderRevealStep.field_o[var16];
-            vh.a(var16, 10718);
+            PlayerLevelStatistics.a(var16, 10718);
             for (var18 = 0; var18 < 3; var18++) {
               kf.field_a[var18] = kf.field_a[var18] + je.field_d[var15][var18];
             }
@@ -178,9 +178,9 @@ final class LevelCompleteScene extends AnimatedResultScene {
             if (0 != pd.field_g[var2]) {
               go.field_l.drawRightAligned(Integer.toString(pd.field_g[var2]), -37 + (HighscoreCategoryMenu.field_l[var2] + 9) * 15, -255 + (0 + jj.field_b) + 480, 16760896, -1);
             }
-            if (!vh.field_a) {
+            if (!PlayerLevelStatistics.field_a) {
               for (var5 = WeightedCacheEntry.field_l[var2]; LevelLostScene.field_i[var2] > var5; var5++) {
-                var6 = (ScoreModifier) (vm.field_j[var2].elementAt(var5));
+                var6 = (ScoreModifier) (ArchiveLoadingProgress.field_j[var2].elementAt(var5));
                 an.field_q.drawString(var6.field_a, -37 + HighscoreCategoryMenu.field_l[var2] * 15, 252 + (jj.field_b - 255) + 15 * (var5 + TextHotspotBounds.field_m[var2]), var4, -1);
                 stackIn_20_0 = an.field_q;
                 if (var6.field_e == 0) {
@@ -300,7 +300,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         for (var6 = 0; var4Lifetime1 > var6; var6++) {
           HighscoreCategoryMenu.field_l[var6] = var5Lifetime2 + var6 * 11;
         }
-        if (!vh.field_a) {
+        if (!PlayerLevelStatistics.field_a) {
           this.buildPlayerBonusBreakdowns(15);
         }
         var8 = 0;
@@ -424,16 +424,16 @@ final class LevelCompleteScene extends AnimatedResultScene {
         stackIn_17_0[6] = (ScoreModifier) ((Object) new le(PasswordValidator.field_l, 0, var2, var3));
         stackIn_17_0[7] = (ScoreModifier) ((Object) new go(FloorTile.field_l, -100, var2, var3));
         var4 = stackIn_17_0;
-        vm.field_j = new Vector[LaserBeamTile.field_n.length];
+        ArchiveLoadingProgress.field_j = new Vector[LaserBeamTile.field_n.length];
         TextHotspotBounds.field_m = new int[LaserBeamTile.field_n.length];
         WeightedCacheEntry.field_l = new int[LaserBeamTile.field_n.length];
         LevelLostScene.field_i = new int[LaserBeamTile.field_n.length];
-        for (var5Lifetime1 = 0; var5Lifetime1 < vm.field_j.length; var5Lifetime1++) {
-          vm.field_j[var5Lifetime1] = new Vector();
+        for (var5Lifetime1 = 0; var5Lifetime1 < ArchiveLoadingProgress.field_j.length; var5Lifetime1++) {
+          ArchiveLoadingProgress.field_j[var5Lifetime1] = new Vector();
           for (var6Lifetime1 = 0; var4.length > var6Lifetime1; var6Lifetime1++) {
             var7 = var4[var6Lifetime1].countPlayerApplications(LaserBeamTile.field_n[var5Lifetime1], (byte) -18);
             for (var8 = 0; var7 > var8; var8++) {
-              vm.field_j[var5Lifetime1].addElement(var4[var6Lifetime1]);
+              ArchiveLoadingProgress.field_j[var5Lifetime1].addElement(var4[var6Lifetime1]);
             }
           }
         }

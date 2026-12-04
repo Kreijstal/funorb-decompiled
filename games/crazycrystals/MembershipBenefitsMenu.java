@@ -6,7 +6,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
     static String field_e;
     private MainMenu field_f;
     static String field_i;
-    static am field_g;
+    static SpatialSoundEffect field_g;
     static int field_h;
     static String field_j;
 
@@ -19,7 +19,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
           field_g = null;
           return;
         }
-        field_g = (am) null;
+        field_g = (SpatialSoundEffect) null;
         field_i = null;
         field_g = null;
     }
@@ -84,7 +84,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
             }
             else {
               IntrusiveDeque.a(0, ArchiveRequest.loadNamedRgbSprite("main", EditableTextField.field_L, param0 + 2, "benefits"), LabeledWidgetContainer.field_G);
-              sj.a(ArchiveRequest.loadNamedRgbSprite("crystal", EditableTextField.field_L, 10, "benefits"), -2, 17, 10, 107, 71, 40, 2500, (byte) 113);
+              QuickChatParameterType.configureMembershipPreviewLayout(ArchiveRequest.loadNamedRgbSprite("crystal", EditableTextField.field_L, 10, "benefits"), -2, 17, 10, 107, 71, 40, 2500, (byte) 113);
               var3 = new RgbSprite(CachedArchiveSource.field_m.field_n / 3 + 6, 6 + CachedArchiveSource.field_m.field_o / 3);
               var3.bindAsRenderTarget();
               CachedArchiveSource.field_m.drawDownscaledAreaAveraged(3, 3, CachedArchiveSource.field_m.field_n / 3, CachedArchiveSource.field_m.field_o / 3);

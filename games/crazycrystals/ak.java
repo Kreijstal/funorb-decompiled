@@ -28,13 +28,13 @@ final class ak extends IntrusiveNode {
           if (null != oi.field_c && (param0 < 0 ||
             LevelCompleteEntrancePhase.field_h == ScoreTallyRevealPhase.field_k)) {
             if (tp.field_f.position == 0 &&
-              (10000L + mp.field_p) < lo.correctedCurrentTimeMillis((byte) -118)) {
+              (10000L + QuickChatPhrase.field_p) < lo.correctedCurrentTimeMillis((byte) -118)) {
               tp.field_f.writeCipheredByte(8, param0);
             }
             if (tp.field_f.position > 0) {
               try {
                 oi.field_c.queueWrite(0, param1 ^ -116, tp.field_f.payload, tp.field_f.position);
-                mp.field_p = lo.correctedCurrentTimeMillis((byte) 90);
+                QuickChatPhrase.field_p = lo.correctedCurrentTimeMillis((byte) 90);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;

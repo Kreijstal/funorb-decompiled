@@ -92,7 +92,7 @@ final class PauseMenu extends MenuOverlay {
                       }
                       ((PalettedBitmapFont) (Object) stackIn_34_0).drawString(stackIn_35_1, var13, param1 + 17, var9, -1);
                     } else {
-                      if (sj.field_c == param2) {
+                      if (QuickChatParameterType.field_c == param2) {
                         ScoreTallyRevealPhase.field_m.drawCentred(TooltipRenderer.field_k, 240, 17 + param1, var9, -1);
                       }
                     }
@@ -230,7 +230,7 @@ final class PauseMenu extends MenuOverlay {
             stackIn_87_0 = !(MouseWheelInput.field_j);
             MouseWheelInput.field_j = stackIn_87_0;
           }
-          if (sj.field_c != this.field_e.field_c) {
+          if (QuickChatParameterType.field_c != this.field_e.field_c) {
             return false;
           }
           if (!this.field_e.isClickOrConfirmRequested(true)) {
@@ -290,7 +290,7 @@ final class PauseMenu extends MenuOverlay {
           rk.field_g = fieldTemp$6;
           fieldTemp$7 = PasswordValidator.field_p;
           PasswordValidator.field_p = PasswordValidator.field_p + 1;
-          sj.field_c = fieldTemp$7;
+          QuickChatParameterType.field_c = fieldTemp$7;
           ScoreTallyRevealPhase.field_n = -(PasswordValidator.field_p * 26 / 2) + 241;
           this.field_e = new MenuSelectionInput(PasswordValidator.field_p);
           this.field_e.resetPointerSelection(-1, param0, this.field_e.findOptionAt((byte) -24, 26, ScoreModifierCountStep.field_i, 325, ScoreTallyRevealPhase.field_n, 157, IsaacRandom.field_h));

@@ -533,7 +533,7 @@ final class LaserBeamTile extends TileOverlay {
 
     final void advanceOverlayAnimation(int param0, int param1, PuzzleTile[][] param2, int param3) {
         try {
-          LoginPanel.field_N.a(16, param3 * 12, 12 * param0, 60, (byte) -111);
+          LoginPanel.field_N.accumulateSpatialSound(16, param3 * 12, 12 * param0, 60, (byte) -111);
           if (param1 != 0) {
             RgbSprite[] var6 = (RgbSprite[]) null;
             this.applyBombBlast((PuzzleTile) null, 106, -41, (PuzzleTile[][]) null, (RgbSprite[]) null, (byte) -23);

@@ -197,7 +197,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param0) {
             field_F = 85;
           }
-          stackIn_6_0 = wm.a(-119);
+          stackIn_6_0 = RasterClipSnapshot.createDecodedIndexedSpriteFrames(-119);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

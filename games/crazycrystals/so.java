@@ -5,13 +5,13 @@ final class so {
     static long[][] field_b;
     static long[] field_a;
     static RgbSprite field_d;
-    static am field_g;
+    static SpatialSoundEffect field_g;
     static IntrusiveDeque field_h;
     static int[] field_f;
     static BufferedSocket field_c;
     static int field_e;
 
-    public static void a(int param0) {
+    public static void clearStaticReferences(int param0) {
         if (param0 != -11774) {
           PlatformTaskDispatcher var2 = (PlatformTaskDispatcher) null;
           so.postAwtWakeupEvent((Object) null, (PlatformTaskDispatcher) null, false);

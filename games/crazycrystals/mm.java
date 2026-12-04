@@ -9,7 +9,7 @@ final class mm {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          mb.attachKeyboardListeners(!param1, (java.awt.Component) ((Object) param0));
+          LoginMethodToken.attachKeyboardListeners(!param1, (java.awt.Component) ((Object) param0));
           if (!param1) {
             mm.countSetBits(-16, (byte) -13);
           }

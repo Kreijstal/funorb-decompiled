@@ -6,7 +6,7 @@ import java.io.*;
 final class ValidationStatusIcon extends InteractiveWidget {
     private int field_D;
     private FieldValidator field_H;
-    static sj field_E;
+    static QuickChatParameterType field_E;
     static String field_C;
     static RgbSprite[] field_B;
     static volatile int field_I;
@@ -252,7 +252,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
     }
 
     static {
-        field_E = new sj(8, 0, 4, 1);
+        field_E = new QuickChatParameterType(8, 0, 4, 1);
         field_C = "To Customer Support";
         field_I = 0;
     }

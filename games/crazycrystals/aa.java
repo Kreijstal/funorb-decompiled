@@ -3,14 +3,14 @@
  */
 final class aa {
     static SoundCache field_b;
-    static am field_a;
+    static SpatialSoundEffect field_a;
     private static String field_z;
 
     public static void clearStaticReferences(int param0) {
         field_b = null;
         field_a = null;
         if (param0 != 20293) {
-          field_a = (am) null;
+          field_a = (SpatialSoundEffect) null;
         }
     }
 

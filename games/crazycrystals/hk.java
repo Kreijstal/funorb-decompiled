@@ -68,11 +68,11 @@ abstract class hk extends ScoreTallyStep {
 
     final int getPlayerTallyItemCount(int param0, int param1) {
         if (param0 == 1843275042) {
-          return vm.field_j[param1].size();
+          return ArchiveLoadingProgress.field_j[param1].size();
         }
         AnimatedScoreTallyPhase var4 = (AnimatedScoreTallyPhase) null;
         this.advanceTallyBoardCursor(true, (AnimatedScoreTallyPhase) null, false);
-        return vm.field_j[param1].size();
+        return ArchiveLoadingProgress.field_j[param1].size();
     }
 
     final static void a(int param0, java.applet.Applet param1) {

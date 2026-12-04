@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class cm {
-    static sj field_a;
+    static QuickChatParameterType field_a;
     static String[] field_b;
     static String field_c;
 
@@ -28,7 +28,7 @@ final class cm {
     }
 
     static {
-        field_a = new sj(9, 0, 4, 1);
+        field_a = new QuickChatParameterType(9, 0, 4, 1);
         field_b = new String[]{"All other member expansions", "Loads more Achievements", "Full community features"};
         field_c = "Once you have collected all the crystals, the level will be complete.";
     }

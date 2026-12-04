@@ -316,7 +316,7 @@ class UiWidget extends IntrusiveNode {
         return false;
     }
 
-    public static void g(int param0) {
+    public static void clearSharedIntegerTable(int param0) {
         if (param0 != 1) {
           UiWidget.createMouseWheelInput(38);
           field_q = null;
@@ -709,7 +709,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= 84) {
-            UiWidget.g(-54);
+            UiWidget.clearSharedIntegerTable(-54);
           }
           stackIn_3_0 = AsyncUrlDownload.a(param2, false, (String) null, 0, param0, (byte) 84, 0);
           return stackIn_3_0;

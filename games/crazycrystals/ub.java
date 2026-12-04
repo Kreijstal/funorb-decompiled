@@ -31,10 +31,10 @@ final class ub extends RuntimeException {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
-        if (tm.field_b != null) {
-          var1 = tm.field_b;
+        if (IntrusiveDequeIterator.field_b != null) {
+          var1 = IntrusiveDequeIterator.field_b;
           synchronized (var1) {
-            tm.field_b = null;
+            IntrusiveDequeIterator.field_b = null;
           }
         }
         if (param0 != 0) {

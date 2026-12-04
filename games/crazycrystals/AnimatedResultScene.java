@@ -60,7 +60,7 @@ abstract class AnimatedResultScene extends ResultScene {
               var7 = kf.field_d[var8_int];
             }
           }
-          var8 = (PuzzleTile) (lm.field_d[var6].clone());
+          var8 = (PuzzleTile) (ArchiveLoadTask.field_d[var6].clone());
           var8.setTileVariant(var5_int - var7, 89);
           var8.readTileData(param0, param1, param3, param4, (byte) -35);
           var10 = (PuzzleTile[][]) null;

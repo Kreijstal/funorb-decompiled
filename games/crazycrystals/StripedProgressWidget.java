@@ -315,7 +315,7 @@ final class StripedProgressWidget extends UiWidget {
                 WhirlpoolHasher.a(g.field_a, var4, 3, (byte) 119, 3);
                 WhirlpoolHasher.a(hc.field_c, var4, 3, (byte) -71, 6);
                 aj.a(32293, CipherPacketBuffer.field_k[0], var4, 9, 9, DraggableWidgetContainer.field_M);
-                aj.a(32293, CipherPacketBuffer.field_k[1], var4, 13, 12, am.field_f);
+                aj.a(32293, CipherPacketBuffer.field_k[1], var4, 13, 12, SpatialSoundEffect.field_f);
                 aj.a(32293, CipherPacketBuffer.field_k[1], var4, 25, 25, tn.field_o);
                 aj.a(32293, CipherPacketBuffer.field_k[2], var4, 28, 27, GameAppletShell.field_f);
               }

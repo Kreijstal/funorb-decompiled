@@ -13,7 +13,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     static String field_M;
     private boolean field_I;
     private int field_F;
-    static am field_E;
+    static SpatialSoundEffect field_E;
     static RgbSprite field_B;
     private boolean field_J;
     static ResourceArchive field_H;
@@ -107,7 +107,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         int var25 = 0;
         int var27 = 0;
         int var28 = 0;
-        wm var29 = null;
+        RasterClipSnapshot var29 = null;
         var28 = CrazyCrystals.field_B;
         try {
           var29 = jf.a(param7 + param3, param5, 0, param5 + param2, param7);
@@ -142,7 +142,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
               }
             }
           }
-          var29.a((byte) -6);
+          var29.restoreClip((byte) -6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

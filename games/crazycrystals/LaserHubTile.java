@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LaserHubTile extends bo implements Cloneable {
-    static am field_q;
+    static SpatialSoundEffect field_q;
     static char field_p;
 
     final TileInspectionEntry showTileTooltip(int param0, TileInspectionEntry param1) {
@@ -49,7 +49,7 @@ final class LaserHubTile extends bo implements Cloneable {
 
     final int getTileSupportFlags(boolean param0, boolean param1) {
         if (!param0) {
-          field_q = (am) null;
+          field_q = (SpatialSoundEffect) null;
           return 0;
         }
         return 0;

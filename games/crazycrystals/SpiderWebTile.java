@@ -159,11 +159,11 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           je.field_j = je.field_j + 16;
           WeightedLruCache.field_a = WeightedLruCache.field_a + 16;
           fn.field_j = fn.field_j + 16;
-          mb.field_g = mb.field_g + 16;
+          LoginMethodToken.field_g = LoginMethodToken.field_g + 16;
           if (param5 != -87) {
             this.field_x = -110;
           }
-          FullscreenFocusCanvas.field_c.a(32, param2 * 12, 12 * param1, 0, (byte) -111);
+          FullscreenFocusCanvas.field_c.accumulateSpatialSound(32, param2 * 12, 12 * param1, 0, (byte) -111);
           stackIn_7_0 = new ExplosionTileOverlay(param0, param4, (PuzzleTile) (this), false);
           return (PuzzleTile) ((Object) stackIn_7_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -284,7 +284,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
             this.field_v = 0;
             this.field_u = 0;
             this.field_t = true;
-            this.field_x = tm.field_e;
+            this.field_x = IntrusiveDequeIterator.field_e;
             this.field_w = param0.field_u;
           }
           if (param1 <= 126) {

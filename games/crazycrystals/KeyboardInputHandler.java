@@ -94,7 +94,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
           }
         }
         if (param0 != -1) {
-          KeyboardInputHandler.a((byte) -2);
+          KeyboardInputHandler.clearKeyboardSupportReferences((byte) -2);
         }
     }
 
@@ -169,7 +169,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         ao.field_e = param0;
     }
 
-    public static void a(byte param0) {
+    public static void clearKeyboardSupportReferences(byte param0) {
         field_e = null;
         if (param0 != -117) {
           KeyboardInputHandler.a(-34);

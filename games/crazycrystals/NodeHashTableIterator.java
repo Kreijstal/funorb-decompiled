@@ -52,8 +52,8 @@ final class NodeHashTableIterator implements Iterator {
         try {
           var3_int = 48 * param1.field_m / param1.field_p;
           var4 = param1.field_o * var3_int + 48 * param1.field_A + 24;
-          if (vh.field_a) {
-            var4 = tm.field_d[0].length * 24;
+          if (PlayerLevelStatistics.field_a) {
+            var4 = IntrusiveDequeIterator.field_d[0].length * 24;
           }
           var5 = 24 + param1.field_t * 48 + var3_int * param1.field_s;
           if (var4 < param0[0]) {

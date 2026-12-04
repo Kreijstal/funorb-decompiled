@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tm {
+final class IntrusiveDequeIterator {
     static MouseInputHandler field_b;
     private IntrusiveNode field_h;
     private IntrusiveDeque field_g;
-    static am field_f;
+    static SpatialSoundEffect field_f;
     static String field_c;
     static int field_e;
     static PuzzleTile[][] field_d;
     static int[] field_a;
 
-    final IntrusiveNode a(byte param0) {
+    final IntrusiveNode beginForward(byte param0) {
         IntrusiveNode var2 = this.field_g.sentinel.field_b;
         if (param0 <= 27) {
           IntrusiveNode var3 = (IntrusiveNode) null;
-          this.a((byte) 51, (IntrusiveNode) null);
+          this.beginForwardAt((byte) 51, (IntrusiveNode) null);
           if (this.field_g.sentinel == var2) {
             this.field_h = null;
             return null;
@@ -31,7 +31,7 @@ final class tm {
         return var2;
     }
 
-    final IntrusiveNode a(byte param0, IntrusiveNode param1) {
+    final IntrusiveNode beginForwardAt(byte param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_8_0 = null;
@@ -47,7 +47,7 @@ final class tm {
             var3 = param1;
           }
           if (param0 <= 36) {
-            tm.clearStaticReferences(-1);
+            IntrusiveDequeIterator.clearStaticReferences(-1);
           }
           if (this.field_g.sentinel == var3) {
             this.field_h = null;
@@ -71,7 +71,7 @@ final class tm {
         }
     }
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode nextBackward(int param0) {
         IntrusiveNode var2 = this.field_h;
         if (var2 == this.field_g.sentinel) {
           this.field_h = null;
@@ -82,7 +82,7 @@ final class tm {
         return var2;
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, int param1) {
+    final IntrusiveNode beginBackwardAt(IntrusiveNode param0, int param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_5_0 = null;
@@ -135,7 +135,7 @@ final class tm {
         field_b = null;
     }
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointCosine(int param0, int param1) {
         int stackIn_5_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_15_0 = 0;
@@ -175,7 +175,7 @@ final class tm {
         return stackIn_5_0;
     }
 
-    final IntrusiveNode d(int param0) {
+    final IntrusiveNode beginBackward(int param0) {
         IntrusiveNode var2 = this.field_g.sentinel.field_d;
         if (param0 <= 8) {
           field_a = (int[]) null;
@@ -209,7 +209,7 @@ final class tm {
         var11 = CrazyCrystals.field_B;
         try {
           if (param5 != 89) {
-            tm.clearStaticReferences(-52);
+            IntrusiveDequeIterator.clearStaticReferences(-52);
           }
           if (param3 != null &&
             param4 > 0) {
@@ -243,7 +243,7 @@ final class tm {
         }
     }
 
-    final IntrusiveNode b(int param0) {
+    final IntrusiveNode nextForward(int param0) {
         int var3 = 109 / ((52 - param0) / 43);
         IntrusiveNode var2 = this.field_h;
         if (var2 == this.field_g.sentinel) {
@@ -254,7 +254,7 @@ final class tm {
         return var2;
     }
 
-    tm(IntrusiveDeque param0) {
+    IntrusiveDequeIterator(IntrusiveDeque param0) {
         try {
           this.field_g = param0;
         } catch (RuntimeException runtimeException) {

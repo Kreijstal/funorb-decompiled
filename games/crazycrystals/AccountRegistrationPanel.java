@@ -97,7 +97,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_M.field_i = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = AgeValidator.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) -102), this.getLinkCloseMarkup(true)}, el.field_h, 3);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(var3, 170, vm.field_h, this.field_A, 25406);
+        var3 = var3 + this.addLabeledField(var3, 170, ArchiveLoadingProgress.field_h, this.field_A, 25406);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(170, 20, var3, 0, BombRevealStep.field_m, "", this.field_K) + 5);
         var3 = var3 + this.addLabeledField(var3, 170, fh.field_h, this.field_M, 25406);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(ArchiveSourceManager.field_f, var3, this.field_I, true, AccountServiceResult.field_c, 170) + 5);
@@ -202,10 +202,10 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         } catch (NumberFormatException numberFormatException) {
         }
         if (param0 >= 87) {
-          return mp.a(0, this.field_N.field_o, this, this.field_A.field_o, this.field_M.field_o, this.field_F.field_A, var2);
+          return QuickChatPhrase.beginAccountCreation(0, this.field_N.field_o, this, this.field_A.field_o, this.field_M.field_o, this.field_F.field_A, var2);
         }
         this.field_E = (InteractiveWidget) null;
-        return mp.a(0, this.field_N.field_o, this, this.field_A.field_o, this.field_M.field_o, this.field_F.field_A, var2);
+        return QuickChatPhrase.beginAccountCreation(0, this.field_N.field_o, this, this.field_A.field_o, this.field_M.field_o, this.field_F.field_A, var2);
     }
 
     private final String getLinkOpenMarkup(byte param0) {

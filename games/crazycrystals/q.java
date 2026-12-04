@@ -3,7 +3,7 @@
  */
 final class q {
     static String field_d;
-    static vh[] field_a;
+    static PlayerLevelStatistics[] field_a;
     static RgbSprite[] field_b;
     static String[] field_c;
 

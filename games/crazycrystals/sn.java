@@ -149,7 +149,7 @@ final class sn {
         field_b = null;
     }
 
-    final static FrameTimer a(int param0) {
+    final static FrameTimer createNanoFrameTimer(int param0) {
         if (param0 != 27801) {
           sn.clearStaticReferences((byte) 15);
           return (FrameTimer) ((Object) new NanoFrameTimer());

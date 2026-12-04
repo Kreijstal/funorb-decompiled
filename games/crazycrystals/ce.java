@@ -26,7 +26,7 @@ final class ce extends dj {
         int var3Lifetime1;
         var14 = CrazyCrystals.field_B;
         var1 = 0;
-        var2 = new int[]{tm.field_d[0].length * 48, 0, 48 * tm.field_d.length, 0};
+        var2 = new int[]{IntrusiveDequeIterator.field_d[0].length * 48, 0, 48 * IntrusiveDequeIterator.field_d.length, 0};
         if (!ScoreModifierCountStep.field_o.isEmpty()) {
           var1 = ScoreModifierCountStep.field_o.size();
           for (var3 = 0; var3 < var1; var3++) {

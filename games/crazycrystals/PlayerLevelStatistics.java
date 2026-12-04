@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vh {
+final class PlayerLevelStatistics {
     static int field_f;
     int[] field_c;
     boolean field_b;
@@ -17,14 +17,14 @@ final class vh {
     int field_g;
     boolean field_h;
 
-    public static void b(byte param0) {
+    public static void clearSharedSecretAchievementText(byte param0) {
         if (param0 != -114) {
-          vh.a(67, -67);
+          PlayerLevelStatistics.a(67, -67);
         }
         field_n = null;
     }
 
-    final void a(boolean param0, byte param1) {
+    final void appendResultFlag(boolean param0, byte param1) {
         int[] var6 = null;
         int var4 = 0;
         int var5 = CrazyCrystals.field_B;
@@ -44,7 +44,7 @@ final class vh {
         this.field_j = this.field_j + 1;
     }
 
-    final boolean a(byte param0, int param1) {
+    final boolean getResultFlag(byte param0, int param1) {
         if (param0 <= 26) {
           return true;
         }
@@ -122,7 +122,7 @@ final class vh {
         kf.field_a = Bomb.d(param1 ^ -10660, var4 * var2, var2 * var5);
     }
 
-    final void a(byte param0) {
+    final void resetLevelStatistics(byte param0) {
         this.field_m = 0;
         this.field_c = new int[4];
         this.field_l = 0;
@@ -132,7 +132,7 @@ final class vh {
         this.field_k = new int[4];
         this.field_g = 0;
         if (param0 <= 104) {
-          vh.b((byte) 20);
+          PlayerLevelStatistics.clearSharedSecretAchievementText((byte) 20);
         }
         this.field_j = 0;
         this.field_b = false;

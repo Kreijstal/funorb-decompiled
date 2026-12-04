@@ -17,7 +17,7 @@ final class AccountRequestState {
             NineSliceFrame var5 = (NineSliceFrame) null;
             AccountRequestState.a(-59, (NineSliceFrame) null, -43, 103);
           }
-          vh.field_f = param0;
+          PlayerLevelStatistics.field_f = param0;
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "u.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

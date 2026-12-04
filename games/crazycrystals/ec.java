@@ -6,7 +6,7 @@ final class ec extends ScoreModifier {
     static IntrusiveDeque field_l;
     static int[] field_i;
     static boolean field_g;
-    static am field_k;
+    static SpatialSoundEffect field_k;
     static oi field_h;
     static BitmapFont field_m;
     static RgbSprite[] field_j;

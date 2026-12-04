@@ -27,7 +27,7 @@ final class Bzip2State {
     boolean[] field_y;
     int field_I;
     static int field_n;
-    static sj field_g;
+    static QuickChatParameterType field_g;
     boolean[] field_p;
     int field_m;
     byte[] field_H;
@@ -116,7 +116,7 @@ final class Bzip2State {
     }
 
     static {
-        field_g = new sj(7, 0, 1, 1);
+        field_g = new QuickChatParameterType(7, 0, 1, 1);
         field_C = "From only <%0>/month";
         field_u = -1;
         field_z = null;

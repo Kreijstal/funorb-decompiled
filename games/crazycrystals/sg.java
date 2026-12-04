@@ -5,7 +5,7 @@ final class sg {
     static boolean field_a;
     static AccountRequestState field_b;
 
-    public static void a(boolean param0) {
+    public static void clearStaticReferences(boolean param0) {
         if (!param0) {
           sg.a(120);
           field_b = null;
@@ -18,7 +18,7 @@ final class sg {
         KeyRevealStep.field_i = null;
         ba.field_h = null;
         if (param0 <= 79) {
-          sg.a(true);
+          sg.clearStaticReferences(true);
         }
     }
 

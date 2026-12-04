@@ -5,7 +5,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     static RgbSprite[] field_qb;
     static DefaultTextWidgetRenderer field_lb;
     private boolean field_ob;
-    static am field_mb;
+    static SpatialSoundEffect field_mb;
     private AccountRegistrationPanel field_pb;
     static String field_rb;
     static PcmSample field_nb;
@@ -41,7 +41,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         field_rb = null;
         field_lb = null;
         if (param0) {
-          field_mb = (am) null;
+          field_mb = (SpatialSoundEffect) null;
         }
         field_mb = null;
     }
@@ -57,22 +57,22 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           uh.field_n = false;
           LevelLostScene.field_m = true;
           go.field_i = false;
-          q.field_a = new vh[3];
+          q.field_a = new PlayerLevelStatistics[3];
           for (var1_int = 0; var1_int < 3; var1_int++) {
-            q.field_a[var1_int] = new vh();
+            q.field_a[var1_int] = new PlayerLevelStatistics();
           }
-          var4 = RawPcmStream.createForPlaybackRate(wm.field_a, 100, 0);
+          var4 = RawPcmStream.createForPlaybackRate(RasterClipSnapshot.field_a, 100, 0);
           var4.setLoopCount(-1);
-          StandardContentDialog.field_db = new am(var4);
+          StandardContentDialog.field_db = new SpatialSoundEffect(var4);
           var5 = RawPcmStream.createForPlaybackRate(PlayerTileAnimation.field_c, 100, 0);
           var5.setLoopCount(-1);
-          LoginPanel.field_N = new am(var5);
+          LoginPanel.field_N = new SpatialSoundEffect(var5);
           var6 = RawPcmStream.createForPlaybackRate(pe.field_h, 100, 0);
           var6.setLoopCount(-1);
-          fp.field_c = new am(var6);
+          fp.field_c = new SpatialSoundEffect(var6);
           var7 = RawPcmStream.createForPlaybackRate(TileInspectionEntry.field_c, 100, 0);
           var7.setLoopCount(-1);
-          aa.field_a = new am(var7);
+          aa.field_a = new SpatialSoundEffect(var7);
           NameSuggestionsPanel.field_F = je.field_j;
           ValidationStatusIcon.field_F = WeightedLruCache.field_a;
           fl.field_g = fp.field_a;

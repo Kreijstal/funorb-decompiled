@@ -98,7 +98,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
         int var7 = 0;
         java.applet.Applet var8 = null;
         CipherPacketBuffer var9 = null;
-        mp var10 = null;
+        QuickChatPhrase var10 = null;
         var7 = CrazyCrystals.field_B;
         var9 = ConfirmedEmailAvailabilityValidator.field_n;
         var2 = var9;
@@ -143,7 +143,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
           var5 = var9.readUnsignedShort((byte) -7);
           try {
             var10 = SoundCache.field_g.a(127, var5);
-            PlayerTileAnimation.field_b = var10.e(60);
+            PlayerTileAnimation.field_b = var10.formatPhrasePreview(60);
             if (CipherPacketBuffer.field_s.equals(je.field_g)) {
               stackIn_24_0 = null;
             } else {

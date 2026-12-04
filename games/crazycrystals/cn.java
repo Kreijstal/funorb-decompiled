@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class cn {
-    static sj field_b;
+    static QuickChatParameterType field_b;
     static int field_a;
     static RgbSprite[] field_c;
-    static am field_e;
+    static SpatialSoundEffect field_e;
     static double[] field_d;
 
     final static boolean b(int param0) {
@@ -55,6 +55,6 @@ final class cn {
     }
 
     static {
-        field_b = new sj(14, 0, 4, 1);
+        field_b = new QuickChatParameterType(14, 0, 4, 1);
     }
 }

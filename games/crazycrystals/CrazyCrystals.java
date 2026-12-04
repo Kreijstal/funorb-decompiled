@@ -156,7 +156,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           }
           boolean decompiledFrameRemainder2 = true;
           SecondaryIntrusiveDeque.field_d = SecondaryIntrusiveDeque.field_d + 1;
-          RadialSelectorWidget.a(tm.field_d, w.field_f, ia.field_i, (byte) -26);
+          RadialSelectorWidget.a(IntrusiveDequeIterator.field_d, w.field_f, ia.field_i, (byte) -26);
           if (!uh.field_n) {
             boolean decompiledFrameRemainder1 = true;
             if (ScoreModifierCountStep.field_o.isEmpty() ||
@@ -224,8 +224,8 @@ public final class CrazyCrystals extends NetworkGameClient {
             }
             if ((decompiledFrameRemainder2) &&
               (ScoreModifierCountStep.field_o.isEmpty())) {
-              tm.field_e = tm.field_e + 1;
-              DualLinkNode.a(w.field_f, -2, ia.field_i, tm.field_d);
+              IntrusiveDequeIterator.field_e = IntrusiveDequeIterator.field_e + 1;
+              DualLinkNode.a(w.field_f, -2, ia.field_i, IntrusiveDequeIterator.field_d);
               if (0 == ResizableModalDialog.field_O) {
                 EmailLoginCredentials.field_i = ce.b((byte) -125);
                 if (EmailLoginCredentials.field_i == null) {
@@ -261,14 +261,14 @@ public final class CrazyCrystals extends NetworkGameClient {
             var2_int = 3;
             var3 = 1 + ia.field_i;
             scanLoop2: while (true) {
-              if (-1 + (-ia.field_i + tm.field_d.length) > var3) {
+              if (-1 + (-ia.field_i + IntrusiveDequeIterator.field_d.length) > var3) {
                 stackIn_191_0 = 1 + w.field_f;
                 if (var20 != 0) {
                   break scanLoop2;
                 }
                 var4 = stackIn_191_0;
-                while ((-w.field_f + tm.field_d[0].length - 1) > var4) {
-                  var2_int = var2_int & tm.field_d[var3][var4].getBoardCompletionMask(-92);
+                while ((-w.field_f + IntrusiveDequeIterator.field_d[0].length - 1) > var4) {
+                  var2_int = var2_int & IntrusiveDequeIterator.field_d[var3][var4].getBoardCompletionMask(-92);
                   var4++;
                 }
                 var3++;
@@ -341,7 +341,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                     rc.a(1, LevelProgressUpdate.field_h, WeightedLruCache.field_a, 242, je.field_j, 13, fp.field_a);
                   }
                   if (uo.field_o == 15 &&
-                    3000 > tm.field_e) {
+                    3000 > IntrusiveDequeIterator.field_e) {
                     rc.a(1, LevelProgressUpdate.field_h, WeightedLruCache.field_a, 241, je.field_j, 14, fp.field_a);
                   }
                   if (uo.field_o == 9 &&
@@ -364,7 +364,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             DebouncedFieldValidator.field_a = DebouncedFieldValidator.field_a.updateInspectionPanel(-28530);
             decompiledSharedTail0 = (var20 != 0);
           }
-          if ((decompiledSharedTail0) && (vh.field_a &&
+          if ((decompiledSharedTail0) && (PlayerLevelStatistics.field_a &&
             ScoreModifierCountStep.field_o.isEmpty() &&
             0 == ResizableModalDialog.field_O &&
             null == cn.field_d &&
@@ -386,10 +386,10 @@ public final class CrazyCrystals extends NetworkGameClient {
               var12 = (int)Math.floor(((double)to.field_a - var8) / (var6 * 2.0));
               var13 = (int)Math.floor(((double)ProfileDataRequest.field_h - var10) / (var6 * 2.0));
               if (var12 >= 0 &&
-                var12 < tm.field_d[0].length &&
+                var12 < IntrusiveDequeIterator.field_d[0].length &&
                 var13 >= 0 &&
-                var13 < tm.field_d.length) {
-                var14 = tm.field_d[var13][var12].showTileTooltip(23525, DebouncedFieldValidator.field_a);
+                var13 < IntrusiveDequeIterator.field_d.length) {
+                var14 = IntrusiveDequeIterator.field_d[var13][var12].showTileTooltip(23525, DebouncedFieldValidator.field_a);
                 if (null != var14) {
                   DebouncedFieldValidator.field_a = var14;
                 }
@@ -400,7 +400,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             }
             boolean decompiledFrameCompleted1 = true;
             if (null == ModalDialog.field_D &&
-              !vh.field_a &&
+              !PlayerLevelStatistics.field_a &&
               ProfileDataRequest.field_h >= 48 &&
               158 > ProfileDataRequest.field_h) {
               var2_int = 0;
@@ -451,7 +451,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               null == DebouncedFieldValidator.field_a) {
               boolean decompiledFrameRemainder0 = true;
               boolean decompiledFrameCompleted0 = true;
-              if (!vh.field_a &&
+              if (!PlayerLevelStatistics.field_a &&
                 null == ModalDialog.field_D) {
                 if (to.field_a >= 506 &&
                   614 > to.field_a) {
@@ -467,7 +467,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                     if (stackIn_456_0 < stackIn_456_1 &&
                       ProfileDataRequest.field_h >= 12 + var2_int &&
                       ProfileDataRequest.field_h < var2_int + 60) {
-                      stackIn_411_0 = lm.field_d;
+                      stackIn_411_0 = ArchiveLoadTask.field_d;
                       if (var3 == 0) {
                         stackIn_412_1 = 15;
                       } else {
@@ -541,30 +541,30 @@ public final class CrazyCrystals extends NetworkGameClient {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          CrazyCrystals.m(param0 + 30555);
+          CrazyCrystals.clearNoHighscoresMessage(param0 + 30555);
           ne.clearStaticReferences(-1);
-          bd.e(7279);
-          KeyboardInputHandler.a((byte) -117);
+          bd.clearBombSharedResources(7279);
+          KeyboardInputHandler.clearKeyboardSupportReferences((byte) -117);
           jf.resetStaticState(0);
           cn.clearStaticReferences(127);
-          NetworkGameClient.f((byte) 78);
+          NetworkGameClient.clearNetworkClientSharedReferences((byte) 78);
           ub.clearStaticReferences(true);
-          GameAppletShell.e(5);
+          GameAppletShell.clearAppletShellSharedReferences(5);
           AsyncUrlDownload.clearStaticReferences(8076);
-          MouseInputHandler.a(true);
+          MouseInputHandler.clearMouseInputSharedReferences(true);
           MouseWheelInput.clearStaticReferences(-122);
           SoftwareRasterizer.clearStaticReferences();
           ResourceArchive.clearStaticReferences((byte) 127);
           dg.clearStaticReferences((byte) 64);
           hf.clearStaticReferences(4);
-          PacketBuffer.e((byte) -125);
+          PacketBuffer.clearBufferSharedReferences((byte) -125);
           lo.clearStaticReferences(param0 - 183);
           ll.clearStaticReferences((byte) -85);
           oe.clearStaticReferences(-106);
           vl.clearStaticReferences((byte) -85);
-          lp.a(0);
+          lp.clearStaticReferences(0);
           qi.clearStaticReferences(true);
-          ui.a((byte) 110);
+          ui.clearSpriteDecoderSharedReferences((byte) 110);
           q.clearStaticReferences(param0 - 3680);
           uf.clearStaticReferences(0);
           sn.clearStaticReferences((byte) -123);
@@ -572,24 +572,24 @@ public final class CrazyCrystals extends NetworkGameClient {
           gm.clearStaticReferences(true);
           FrameTimer.clearStaticReferences((byte) 127);
           AwtRasterBuffer.clearStaticReferences(-26389);
-          vm.b((byte) 119);
+          ArchiveLoadingProgress.clearArchiveProgressSharedReferences((byte) 119);
           FullscreenFocusCanvas.clearStaticReferences(param0 ^ -45);
           ViewportSizingController.clearStaticReferences(-98);
           PuzzleTile.clearPuzzleTileGlobals(100);
           AudioOutput.clearStaticReferences();
-          MidiPcmStream.e(64);
-          am.clearStaticReferences(117);
+          MidiPcmStream.clearStickyBallDescription(64);
+          SpatialSoundEffect.clearStaticReferences(117);
           me.resetStaticState((byte) 127);
           IntrusiveDeque.clearStaticReferences(118);
-          sg.a(true);
+          sg.clearStaticReferences(true);
           PlayerTileEntity.clearPlayerSharedReferences(true);
-          vh.b((byte) -114);
+          PlayerLevelStatistics.clearSharedSecretAchievementText((byte) -114);
           TileInspectionEntry.clearStaticReferences(12);
           ResultScene.clearPlatformServicesReference((byte) -77);
           MenuOverlay.clearStaticReferences(0);
           ArchiveNetworkClient.resetStaticState(12554);
           ArchiveSourceManager.clearStaticReferences(120);
-          BufferedRandomAccessFile.a(param0 - 6231);
+          BufferedRandomAccessFile.clearStaticReferences(param0 - 6231);
           BufferedSocket.clearStaticReferences((byte) 45);
           SoundCache.clearStaticReferences((byte) -3);
           FloorTile.resetStaticState(false);
@@ -607,16 +607,16 @@ public final class CrazyCrystals extends NetworkGameClient {
           DualLinkNode.clearDeclaredStaticReferences(1);
           IndexedSpriteState.clearStaticReferences(0);
           MenuSelectionInput.clearStaticReferences(18744);
-          MainMenu.d((byte) -97);
+          MainMenu.clearMainMenuSharedResources((byte) -97);
           ge.clearStaticReferences(-113);
-          NineSliceFrame.a(0);
+          NineSliceFrame.clearSharedFrameSprites(0);
           NineSliceRenderer.clearStaticReferences((byte) -121);
-          lc.c(-102);
+          lc.clearStaticReferences(-102);
           g.clearStaticReferences((byte) 122);
           hc.clearStaticReferences(-21017);
           vj.clearStaticReferences(26988);
           ArchiveIndex.clearStaticReferences((byte) 51);
-          GzipDecompressor.a(param0 + 13);
+          GzipDecompressor.clearStaticReferences(param0 + 13);
           ArchiveProvider.clearStaticReferences((byte) -29);
           TileOverlay.clearStaticReferences((byte) 119);
           if (param0 != 89) {
@@ -625,7 +625,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           OffsetEntityTile.clearOffsetTileSharedReferences(true);
           Spider.clearDeclaredStaticReferences(-20188);
           PlayerTileAnimation.clearStaticReferences((byte) -50);
-          gg.b(-123);
+          gg.clearStaticReferences(-123);
           td.clearStaticReferences(0);
           ag.resetStaticState(19266);
           bp.clearStaticReferences((byte) 76);
@@ -641,7 +641,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           rh.clearStaticReferences(15157);
           TooltipRenderer.clearStaticReferences(32);
           ao.clearStaticReferences((byte) -72);
-          lj.a(30447);
+          lj.clearStaticReferences(30447);
           MembershipBenefitsMenu.clearStaticReferences((byte) 100);
           rg.clearStaticReferences(-1);
           HoleTile.clearStaticReferences(3);
@@ -669,18 +669,18 @@ public final class CrazyCrystals extends NetworkGameClient {
           Bomb.releaseDeclaredStaticReferences((byte) -21);
           TeleportTile.clearStaticReferences(996201186);
           aa.clearStaticReferences(param0 + 20204);
-          jl.a((byte) -105);
+          jl.clearStaticReferences((byte) -105);
           hd.clearStaticReferences(-1246);
           wh.clearStaticReferences((byte) 19);
           LoginCredentials.resetStaticState(-111);
           CipherPacketBuffer.clearDeclaredStaticReferences(0);
           vg.clearStaticReferences(8877);
           ua.clearStaticReferences(0);
-          d.a(-8130);
+          d.clearStaticReferences(-8130);
           ResumeLoginMenu.clearStaticReferences(false);
           PauseMenu.clearPauseMenuAssets(-1);
           nn.clearStaticReferences(-127);
-          wm.clearStaticReferences(-1);
+          RasterClipSnapshot.clearStaticReferences(-1);
           IsaacRandom.clearStaticReferences((byte) -66);
           SecondaryIntrusiveDeque.clearStaticReferences(0);
           NetworkArchiveRequest.releaseDeclaredStaticReferences(100);
@@ -689,26 +689,26 @@ public final class CrazyCrystals extends NetworkGameClient {
           CachedArchiveSource.clearStaticReferences(0);
           BoundedRandomAccessFile.resetStaticState((byte) -117);
           rk.clearStaticReferences((byte) 54);
-          ArchiveRequest.c((byte) -89);
+          ArchiveRequest.clearSharedSpriteReferences((byte) -89);
           cm.clearStaticReferences(-121);
           FullscreenStatusDialog.clearStaticReferences(false);
           rc.clearStaticReferences(false);
           DefaultTextWidgetRenderer.clearDeclaredStaticReferences((byte) -114);
           RasterViewport.clearStaticReferences();
           qj.clearStaticReferences(param0 ^ 84);
-          hm.b(-2);
+          hm.clearStaticReferences(-2);
           ModelMesh.clearStaticReferences(32767);
           cc.clearStaticReferences(-18277);
-          so.a(-11774);
+          so.clearStaticReferences(-11774);
           on.clearStaticReferences((byte) -128);
           vo.clearStaticReferences(true);
           je.clearStaticReferences(0);
           dj.clearStaticReferences((byte) 46);
           vp.clearStaticReferences((byte) -14);
-          GameCanvas.a((byte) -126);
+          GameCanvas.clearCanvasSharedReferences((byte) -126);
           tf.clearStaticReferences(param0 - 215);
           IntHashTable.clearStaticReferences(114);
-          ByteStorage.a((byte) 100);
+          ByteStorage.clearStaticReferences((byte) 100);
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(param0 + 169);
           pi.resetStaticState(102);
@@ -719,14 +719,14 @@ public final class CrazyCrystals extends NetworkGameClient {
           gk.clearStaticReferences(-125);
           ip.clearStaticReferences((byte) -103);
           TextLayout.clearStaticReferences(param0 ^ -2180);
-          UiWidget.g(1);
+          UiWidget.clearSharedIntegerTable(1);
           InteractiveWidget.clearDeclaredStaticReferences((byte) -58);
           SingleChildWidgetContainer.clearDeclaredStaticReferences((byte) 122);
           ResizableModalDialog.releaseDeclaredStaticReferences(0);
-          ModalDialog.c(false);
+          ModalDialog.clearDialogSharedReferences(false);
           DequeWidgetContainer.clearDeclaredStaticReferences(param0 ^ 736);
-          tm.clearStaticReferences(-11909);
-          cf.a(0);
+          IntrusiveDequeIterator.clearStaticReferences(-11909);
+          cf.clearStaticReferences(0);
           jc.resetStaticState(param0 + 33469896);
           tg.clearStaticReferences((byte) -100);
           lg.clearStaticReferences(31039);
@@ -734,15 +734,15 @@ public final class CrazyCrystals extends NetworkGameClient {
           ra.clearStaticReferences(true);
           jj.clearStaticReferences((byte) 65);
           wp.clearStaticReferences((byte) -98);
-          SocketConnector.b(2);
+          SocketConnector.clearSocketConnectorSharedReferences(2);
           ProxyAuthenticationRequiredException.clearStaticReferences(true);
-          NanoFrameTimer.b((byte) 118);
+          NanoFrameTimer.clearTimerSharedReferences((byte) 118);
           ImageProducerRasterBuffer.clearStaticReferences((byte) -125);
           df.clearStaticReferences(-20012);
-          DisplayMode.a(param0 + 31664);
+          DisplayMode.clearDisplayModeSharedReferences(param0 + 31664);
           LaserBeamTile.clearStaticReferences(125);
           MidiNoteMask.clearDeclaredStaticReferences(param0 + 14137);
-          MusicPatch.a((byte) 55);
+          MusicPatch.clearStaticReferences((byte) 55);
           MusicPatchEnvelope.clearStaticReferences(112);
           SpiderWebTile.clearDeclaredStaticReferences((byte) 33);
           ExplosionTileOverlay.clearStaticReferences(24);
@@ -758,12 +758,12 @@ public final class CrazyCrystals extends NetworkGameClient {
           LabeledWidgetContainer.clearStaticReferences((byte) -46);
           ValidatedTextField.clearStaticReferences((byte) 54);
           EditableTextField.clearDeclaredStaticReferences(0);
-          ContentTransitionDialog.h((byte) -124);
+          ContentTransitionDialog.clearStaticReferences((byte) -124);
           StripedProgressWidget.clearDeclaredStaticReferences(2);
           NameSuggestionsPanel.releaseDeclaredStaticReferences(-7397);
           RichTextWidget.clearStaticReferences((byte) -98);
           ValidationStatusIcon.clearStaticReferences((byte) 2);
-          ValidationStatusWidget.h(param0 - 211);
+          ValidationStatusWidget.clearValidationWidgetSharedReferences(param0 - 211);
           of.clearDeclaredStaticReferences(3);
           TextFieldValidator.clearStaticReferences((byte) -96);
           fj.clearStaticReferences(param0 ^ 45);
@@ -776,27 +776,27 @@ public final class CrazyCrystals extends NetworkGameClient {
           GrowableIntArray.clearStaticReferences(855);
           DraggableWidgetContainer.clearStaticReferences((byte) 0);
           DropTargetWidgetContainer.clearStaticReferences((byte) 87);
-          sj.a(21732);
+          QuickChatParameterType.clearSharedSoundAndChecksumReferences(21732);
           IntrusiveNodeHashTable.clearStaticReferences(32);
           SecondaryNodeDeque.clearStaticReferences((byte) -48);
           WeightedCacheEntry.releaseDeclaredStaticReferences(31438);
           StrongCacheEntry.resetStaticState(400);
           ProxySocketConnector.clearStaticReferences(0);
-          la.a(16777215);
+          la.clearStaticReferences(16777215);
           NodeHashTableIterator.clearStaticReferences(param0 - 179);
-          SecondaryNodeDequeIterator.a(false);
+          SecondaryNodeDequeIterator.clearStaticReferences(false);
           ak.clearDeclaredStaticReferences(77);
           hp.clearDeclaredStaticReferences(20974);
           tp.clearStaticReferences(7566);
-          sc.b((byte) -34);
-          ok.a(false);
+          sc.clearCrystalSoundPlayers((byte) -34);
+          ok.clearStaticReferences(false);
           wc.clearStaticReferences((byte) -107);
           aq.clearStaticReferences(param0 - 201);
-          wn.a(108);
+          wn.clearStaticReferences(108);
           AlphaWidgetContainer.resetStaticState(param0 ^ -13158);
           ce.clearStaticReferences(false);
           hb.clearStaticReferences(true);
-          lm.a(-26377);
+          ArchiveLoadTask.clearArchiveTaskSharedReferences(-26377);
           pp.clearStaticReferences((byte) 2);
           LevelProgressUpdate.resetStaticState(-22523);
           ProfileDataRequest.clearDeclaredStaticReferences(-127);
@@ -804,19 +804,19 @@ public final class CrazyCrystals extends NetworkGameClient {
           MenuControl.resetStaticState((byte) 105);
           nk.clearStaticReferences(-2);
           TextMenuButton.resetStaticState(-70);
-          AccountServiceResult.a(param0 ^ 14362);
-          NameAvailabilityCheck.a(false);
+          AccountServiceResult.clearStaticReferences(param0 ^ 14362);
+          NameAvailabilityCheck.clearStaticReferences(false);
           mk.clearStaticReferences(-27838);
           mo.clearDeclaredStaticReferences(-60);
-          DialogMessagePane.e((byte) 54);
+          DialogMessagePane.clearStaticReferences((byte) 54);
           LevelLostEntrancePhase.clearHoleTutorialText(param0 + 25559);
           fe.clearDeclaredStaticReferences((byte) -118);
           ResultScenePhase.clearStaticReferences((byte) -101);
           o.clearStaticReferences(58);
           ec.clearStaticReferences(param0 - 85);
-          ia.a(true);
-          qe.a(17659);
-          ba.b(48);
+          ia.clearStaticReferences(true);
+          qe.clearStaticReferences(17659);
+          ba.clearStaticReferences(48);
           fn.clearStaticReferences(true);
           fh.clearStaticReferences(124);
           le.clearStaticReferences(-1);
@@ -831,31 +831,31 @@ public final class CrazyCrystals extends NetworkGameClient {
           nf.resetStaticState((byte) 39);
           pd.clearStaticReferences(true);
           rd.resetStaticState(true);
-          AnimatedScoreTallyPhase.a(true);
+          AnimatedScoreTallyPhase.clearStaticReferences(true);
           ScoreTallyRevealPhase.clearStaticReferences(19);
           LevelCompleteEntrancePhase.clearStaticReferences(16);
           SecondCrystalRevealStep.clearStaticReferences(true);
           SecondCrystalCountStep.releaseDeclaredStaticReferences(0);
-          FirstCrystalCountStep.f(1);
+          FirstCrystalCountStep.clearSharedSpriteAndLookup(1);
           BombRevealStep.releaseDeclaredStaticReferences(126);
-          aj.g(35);
+          aj.clearSharedTileReference(35);
           BallRevealStep.clearStaticReferences((byte) 23);
           BallCountStep.releaseDeclaredStaticReferences(89);
           KeyRevealStep.releaseDeclaredStaticReferences(121);
           KeyCountStep.clearStaticReferences((byte) 19);
-          SpiderRevealStep.c(-128);
+          SpiderRevealStep.clearClientSharedResources(-128);
           SpiderCountStep.releaseDeclaredStaticReferences(92);
           ScoreModifierRevealStep.releaseDeclaredStaticReferences(param0 - 45);
           ScoreModifierCountStep.clearStaticReferences((byte) 88);
           il.clearStaticReferences(false);
           sm.resetStaticState(10);
-          mb.a(11458);
+          LoginMethodToken.clearLoginTokenSharedReferences(11458);
           EncodedNameLoginCredentials.clearStaticReferences(true);
           uh.clearStaticReferences(param0 ^ 217);
           EmailLoginCredentials.clearStaticReferences(true);
           an.clearStaticReferences((byte) 118);
           wd.resetStaticState(param0 ^ 31368);
-          FullscreenNoticeType.a((byte) -125);
+          FullscreenNoticeType.clearStaticReferences((byte) -125);
           pe.clearDeclaredStaticReferences(1);
           qp.clearDeclaredStaticReferences(param0 + 1095153591);
           WidgetStateStyle.clearStaticReferences((byte) 35);
@@ -864,8 +864,8 @@ public final class CrazyCrystals extends NetworkGameClient {
           PasswordValidator.clearDeclaredStaticReferences(-31737);
           ConfirmedEmailAvailabilityValidator.clearDeclaredStaticReferences((byte) -33);
           AgeValidator.clearDeclaredStaticReferences(70);
-          fp.a((byte) 125);
-          TextHotspotBounds.a((byte) -56);
+          fp.clearStaticReferences((byte) 125);
+          TextHotspotBounds.clearStaticReferences((byte) -56);
           oi.clearStaticReferences((byte) 118);
           DebouncedFieldValidator.clearStaticReferences(param0 + 261);
           EmailValidationError.clearStaticReferences((byte) 120);
@@ -974,7 +974,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               decompiledFrameRemainder0 = !(!FullscreenStatusDialog.d(false));
               if (decompiledFrameRemainder0) {
                 if (RegistrationAgreementPane.field_E == null) {
-                  stackIn_43_0 = mb.field_d;
+                  stackIn_43_0 = LoginMethodToken.field_d;
                 } else {
                   stackIn_43_0 = true;
                 }
@@ -996,7 +996,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               TeleportTile.field_w <= 0) &&
               (decompiledFrameRemainder0 = !(!BufferedSocket.c((byte) -23)))) {
               if (RegistrationAgreementPane.field_E == null) {
-                stackIn_60_0 = mb.field_d;
+                stackIn_60_0 = LoginMethodToken.field_d;
               } else {
                 stackIn_60_0 = true;
               }
@@ -1047,7 +1047,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           ResultScenePhase.field_d = Spider.openDiscardingResourceArchive(1, -115);
           uf.field_e = Spider.openDiscardingResourceArchive(7, -123);
           CipherPacketBuffer.field_p = Spider.openDiscardingResourceArchive(9, -97);
-          vm.field_k = LevelProgressUpdate.openAssetArchive(true, (byte) -127, true, true, 2);
+          ArchiveLoadingProgress.field_k = LevelProgressUpdate.openAssetArchive(true, (byte) -127, true, true, 2);
           LaserBeamTile.field_p = LevelProgressUpdate.openAssetArchive(true, (byte) -111, true, true, 4);
           rl.field_i = LevelProgressUpdate.openAssetArchive(true, (byte) -51, true, param0, 8);
           LoginCredentials.field_c = LevelProgressUpdate.openAssetArchive(true, (byte) -70, true, true, 3);
@@ -1133,8 +1133,8 @@ public final class CrazyCrystals extends NetworkGameClient {
                   uf.field_e.tryLoadAllGroups(false)) {
                   if (CipherPacketBuffer.field_p.ensureIndexLoaded((byte) 102) &&
                     CipherPacketBuffer.field_p.tryLoadAllGroups(false)) {
-                    if (vm.field_k.ensureIndexLoaded((byte) 102) &&
-                      vm.field_k.tryLoadGroupByName(-20402, "initialset")) {
+                    if (ArchiveLoadingProgress.field_k.ensureIndexLoaded((byte) 102) &&
+                      ArchiveLoadingProgress.field_k.tryLoadGroupByName(-20402, "initialset")) {
                       if (LaserBeamTile.field_p.ensureIndexLoaded((byte) 102) &&
                         LaserBeamTile.field_p.tryLoadGroup(0, 81) &&
                         LaserBeamTile.field_p.tryLoadGroupByName(-20402, "initialset")) {
@@ -1157,7 +1157,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                             PlayerTileEntity.field_x = new MidiPcmStream();
                             PlayerTileEntity.field_x.setChannelProgram(128, 9, (byte) -103);
                             gf.field_c.setRootStream(PlayerTileEntity.field_x);
-                            aa.field_b = new SoundCache(vm.field_k, LaserBeamTile.field_p);
+                            aa.field_b = new SoundCache(ArchiveLoadingProgress.field_k, LaserBeamTile.field_p);
                             decompiledFrameRemainder0 = false;
                           }
                           else {
@@ -1176,7 +1176,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                       }
                     }
                     if (decompiledFrameRemainder0) {
-                      td.a(16.0f, FloorTile.formatArchiveLoadProgress(rk.field_e, MenuOverlay.field_a, "initialset", 3, vm.field_k), false);
+                      td.a(16.0f, FloorTile.formatArchiveLoadProgress(rk.field_e, MenuOverlay.field_a, "initialset", 3, ArchiveLoadingProgress.field_k), false);
                       return;
                     }
                   }
@@ -1518,7 +1518,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             td.a(68.0f, oi.field_b, false);
             this.renderClientFrame(-126);
             ScoreModifier.loadElectrocutionSprites(0, ResultScenePhase.field_d);
-            am.a(ResultScenePhase.field_d, uf.field_e, -88);
+            SpatialSoundEffect.a(ResultScenePhase.field_d, uf.field_e, -88);
             d.field_c = FullscreenNoticeType.loadNamedRgbSprites(-1, "achievements", "", ResultScenePhase.field_d);
             MirrorTile.field_q = ArchiveRequest.loadNamedRgbSprite("unachieved", dj.field_ab, 10, "basic");
             WhirlpoolHasher.field_b = ArchiveRequest.loadNamedRgbSprite("locked", dj.field_ab, 10, "basic");
@@ -1560,16 +1560,16 @@ public final class CrazyCrystals extends NetworkGameClient {
             StyledWidgetRenderer.field_x = new PcmSample[2];
             StyledWidgetRenderer.field_x[0] = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "crystal1").decodeAllToPcm();
             StyledWidgetRenderer.field_x[1] = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "crystal2").decodeAllToPcm();
-            nk.field_j = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "ball-bounce").toPcmSample();
-            wm.field_a = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "ball-rolling").toPcmSample();
+            nk.field_j = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "ball-bounce").toPcmSample();
+            RasterClipSnapshot.field_a = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "ball-rolling").toPcmSample();
             BallCountStep.field_i = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "ball-into-hole").decodeAllToPcm();
             aq.field_t = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "ball-punch").decodeAllToPcm();
-            FallingTileEntity.field_w = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "dig-through-earth").toPcmSample();
+            FallingTileEntity.field_w = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "dig-through-earth").toPcmSample();
             PlayerTileAnimation.field_c = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "laser-humming").decodeAllToPcm();
             SpiderCountStep.field_l = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "rock-push").decodeAllToPcm();
             pe.field_h = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "rock-falling").decodeAllToPcm();
-            LoginCredentials.field_d = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "rock_land").toPcmSample();
-            ValidationStatusWidget.field_H = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "bomb-push").toPcmSample();
+            LoginCredentials.field_d = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "rock_land").toPcmSample();
+            ValidationStatusWidget.field_H = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "bomb-push").toPcmSample();
             vp.a(103);
             return;
           }
@@ -1577,19 +1577,19 @@ public final class CrazyCrystals extends NetworkGameClient {
             td.a(76.0f, BoundedRandomAccessFile.field_l, false);
             this.renderClientFrame(-124);
             TextHotspotBounds.field_i = new PcmSample[4];
-            TextHotspotBounds.field_i[0] = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "footstep-rocky").toPcmSample();
-            TextHotspotBounds.field_i[1] = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "footstep-grass").toPcmSample();
-            TextHotspotBounds.field_i[2] = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "footstep-metal").toPcmSample();
-            TextHotspotBounds.field_i[3] = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "footstep-tiles").toPcmSample();
-            SpiderRevealStep.field_p = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "footstep-ball").toPcmSample();
+            TextHotspotBounds.field_i[0] = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "footstep-rocky").toPcmSample();
+            TextHotspotBounds.field_i[1] = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "footstep-grass").toPcmSample();
+            TextHotspotBounds.field_i[2] = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "footstep-metal").toPcmSample();
+            TextHotspotBounds.field_i[3] = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "footstep-tiles").toPcmSample();
+            SpiderRevealStep.field_p = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "footstep-ball").toPcmSample();
             TileInspectionEntry.field_c = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "spider-advancing").decodeAllToPcm();
             cf.field_f = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "spider-crushed").decodeAllToPcm();
-            lm.field_a = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "spider-explode-into-sparks").decodeAllToPcm();
+            ArchiveLoadTask.field_a = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "spider-explode-into-sparks").decodeAllToPcm();
             jc.field_a = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "safes-open").decodeAllToPcm();
             ViewportSizingController.field_e = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "key").decodeAllToPcm();
             gk.field_j = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "break-ledge").decodeAllToPcm();
-            MouseWheelInput.field_k = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "bomb-explode").toPcmSample();
-            DefaultTextWidgetRenderer.field_d = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "tile-explode").toPcmSample();
+            MouseWheelInput.field_k = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "bomb-explode").toPcmSample();
+            DefaultTextWidgetRenderer.field_d = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "tile-explode").toPcmSample();
             vp.a(119);
             return;
           }
@@ -1598,16 +1598,16 @@ public final class CrazyCrystals extends NetworkGameClient {
             this.renderClientFrame(-120);
             an.field_s = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "mirror-start-bending").decodeAllToPcm();
             ScoreModifierRevealStep.field_m = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "mirror-ping").decodeAllToPcm();
-            ModalDialog.field_z = SynthesizedSoundEffect.loadByName(vm.field_k, "initialset", "teleport").toPcmSample();
+            ModalDialog.field_z = SynthesizedSoundEffect.loadByName(ArchiveLoadingProgress.field_k, "initialset", "teleport").toPcmSample();
             AccountCreationResultPanel.field_nb = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "player-push-upwards").decodeAllToPcm();
             tg.field_c = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "player-sticky-feet").decodeAllToPcm();
             ProxyAuthenticationRequiredException.field_b = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "player-prod-spider").decodeAllToPcm();
             EditableTextField.field_H = VorbisSample.loadByName(LaserBeamTile.field_p, "initialset", "player-taunt-spider").decodeAllToPcm();
-            NameAvailabilityCheck.a(0, vm.field_k, LaserBeamTile.field_p);
+            NameAvailabilityCheck.a(0, ArchiveLoadingProgress.field_k, LaserBeamTile.field_p);
             ValidationStatusIcon.a(LaserBeamTile.field_p, 18180);
-            of.a(vm.field_k, 23, LaserBeamTile.field_p);
+            of.a(ArchiveLoadingProgress.field_k, 23, LaserBeamTile.field_p);
             LaserBeamTile.field_p = null;
-            vm.field_k = null;
+            ArchiveLoadingProgress.field_k = null;
             vp.a(118);
             return;
           }
@@ -1620,68 +1620,68 @@ public final class CrazyCrystals extends NetworkGameClient {
           td.a(88.0f, GuestPlayConfirmationForm.field_D, false);
           this.renderClientFrame(-126);
           kf.field_d = new int[30];
-          lm.field_d = new PuzzleTile[30];
+          ArchiveLoadTask.field_d = new PuzzleTile[30];
           kf.field_d[0] = 0;
-          lm.field_d[0] = (PuzzleTile) ((Object) new FloorTile());
+          ArchiveLoadTask.field_d[0] = (PuzzleTile) ((Object) new FloorTile());
           kf.field_d[1] = 8;
-          lm.field_d[1] = (PuzzleTile) ((Object) new WallTile(0));
+          ArchiveLoadTask.field_d[1] = (PuzzleTile) ((Object) new WallTile(0));
           kf.field_d[2] = 16;
-          lm.field_d[2] = (PuzzleTile) ((Object) new WallTile(1));
+          ArchiveLoadTask.field_d[2] = (PuzzleTile) ((Object) new WallTile(1));
           kf.field_d[3] = 24;
-          lm.field_d[3] = (PuzzleTile) ((Object) new WallTile(2));
+          ArchiveLoadTask.field_d[3] = (PuzzleTile) ((Object) new WallTile(2));
           kf.field_d[4] = 32;
-          lm.field_d[4] = (PuzzleTile) ((Object) new WallTile(3));
+          ArchiveLoadTask.field_d[4] = (PuzzleTile) ((Object) new WallTile(3));
           kf.field_d[5] = 40;
-          lm.field_d[5] = (PuzzleTile) ((Object) new WallTile(4));
+          ArchiveLoadTask.field_d[5] = (PuzzleTile) ((Object) new WallTile(4));
           kf.field_d[6] = 48;
-          lm.field_d[6] = (PuzzleTile) ((Object) new WallTile(5));
+          ArchiveLoadTask.field_d[6] = (PuzzleTile) ((Object) new WallTile(5));
           kf.field_d[7] = 56;
-          lm.field_d[7] = (PuzzleTile) ((Object) new WallTile(6));
+          ArchiveLoadTask.field_d[7] = (PuzzleTile) ((Object) new WallTile(6));
           kf.field_d[8] = 64;
-          lm.field_d[8] = (PuzzleTile) ((Object) new WallTile(7));
+          ArchiveLoadTask.field_d[8] = (PuzzleTile) ((Object) new WallTile(7));
           kf.field_d[9] = 72;
-          lm.field_d[9] = (PuzzleTile) ((Object) new WallTile(8));
+          ArchiveLoadTask.field_d[9] = (PuzzleTile) ((Object) new WallTile(8));
           kf.field_d[10] = 80;
-          lm.field_d[10] = (PuzzleTile) ((Object) new WallTile(9));
+          ArchiveLoadTask.field_d[10] = (PuzzleTile) ((Object) new WallTile(9));
           kf.field_d[11] = 88;
-          lm.field_d[11] = (PuzzleTile) ((Object) new HoleTile());
+          ArchiveLoadTask.field_d[11] = (PuzzleTile) ((Object) new HoleTile());
           kf.field_d[12] = 112;
-          lm.field_d[12] = (PuzzleTile) ((Object) new EarthTile(new FloorTile()));
+          ArchiveLoadTask.field_d[12] = (PuzzleTile) ((Object) new EarthTile(new FloorTile()));
           kf.field_d[13] = 120;
-          lm.field_d[13] = (PuzzleTile) ((Object) new LaserHubTile(new FloorTile()));
+          ArchiveLoadTask.field_d[13] = (PuzzleTile) ((Object) new LaserHubTile(new FloorTile()));
           kf.field_d[14] = 96;
-          lm.field_d[14] = (PuzzleTile) ((Object) new RockTile(new FloorTile()));
+          ArchiveLoadTask.field_d[14] = (PuzzleTile) ((Object) new RockTile(new FloorTile()));
           kf.field_d[15] = 104;
-          lm.field_d[15] = (PuzzleTile) ((Object) new CrystalTile(new FloorTile(), 0));
+          ArchiveLoadTask.field_d[15] = (PuzzleTile) ((Object) new CrystalTile(new FloorTile(), 0));
           kf.field_d[16] = 128;
-          lm.field_d[16] = (PuzzleTile) ((Object) new MirrorTile(0, new FloorTile()));
+          ArchiveLoadTask.field_d[16] = (PuzzleTile) ((Object) new MirrorTile(0, new FloorTile()));
           kf.field_d[17] = 129;
-          lm.field_d[17] = (PuzzleTile) ((Object) new MirrorTile(1, new FloorTile()));
+          ArchiveLoadTask.field_d[17] = (PuzzleTile) ((Object) new MirrorTile(1, new FloorTile()));
           kf.field_d[18] = 136;
-          lm.field_d[18] = (PuzzleTile) ((Object) new LogTile(new FloorTile()));
+          ArchiveLoadTask.field_d[18] = (PuzzleTile) ((Object) new LogTile(new FloorTile()));
           kf.field_d[19] = 144;
-          lm.field_d[19] = (PuzzleTile) ((Object) new StickyBall(new FloorTile(), 1, 0, 0, 1));
+          ArchiveLoadTask.field_d[19] = (PuzzleTile) ((Object) new StickyBall(new FloorTile(), 1, 0, 0, 1));
           kf.field_d[20] = 145;
-          lm.field_d[20] = (PuzzleTile) ((Object) new BouncyBall(new FloorTile(), 1, 0));
+          ArchiveLoadTask.field_d[20] = (PuzzleTile) ((Object) new BouncyBall(new FloorTile(), 1, 0));
           var3_int = 116 / ((param1 - 34) / 63);
           kf.field_d[21] = 146;
-          lm.field_d[21] = (PuzzleTile) ((Object) new Spider(new FloorTile()));
+          ArchiveLoadTask.field_d[21] = (PuzzleTile) ((Object) new Spider(new FloorTile()));
           kf.field_d[22] = 152;
-          lm.field_d[22] = (PuzzleTile) ((Object) new KeyTile(0, new FloorTile()));
+          ArchiveLoadTask.field_d[22] = (PuzzleTile) ((Object) new KeyTile(0, new FloorTile()));
           kf.field_d[23] = 160;
-          lm.field_d[23] = (PuzzleTile) ((Object) new SafeTile(new CrystalTile(new FloorTile(), 0), 0));
+          ArchiveLoadTask.field_d[23] = (PuzzleTile) ((Object) new SafeTile(new CrystalTile(new FloorTile(), 0), 0));
           kf.field_d[24] = 168;
-          lm.field_d[24] = (PuzzleTile) ((Object) new Bomb(new FloorTile(), 2, 0, 0));
+          ArchiveLoadTask.field_d[24] = (PuzzleTile) ((Object) new Bomb(new FloorTile(), 2, 0, 0));
           kf.field_d[25] = 105;
-          lm.field_d[25] = (PuzzleTile) ((Object) new CrystalTile(new FloorTile(), 1));
+          ArchiveLoadTask.field_d[25] = (PuzzleTile) ((Object) new CrystalTile(new FloorTile(), 1));
           kf.field_d[26] = 200;
-          lm.field_d[26] = (PuzzleTile) ((Object) new TeleportTile(new FloorTile(), 0, 0));
+          ArchiveLoadTask.field_d[26] = (PuzzleTile) ((Object) new TeleportTile(new FloorTile(), 0, 0));
           kf.field_d[27] = 248;
-          lm.field_d[27] = (PuzzleTile) ((Object) new PlayerTileEntity(new FloorTile(), 0, 0, 0));
+          ArchiveLoadTask.field_d[27] = (PuzzleTile) ((Object) new PlayerTileEntity(new FloorTile(), 0, 0, 0));
           kf.field_d[28] = 249;
-          lm.field_d[28] = (PuzzleTile) ((Object) new PlayerTileEntity(new FloorTile(), 1, 0, 0));
+          ArchiveLoadTask.field_d[28] = (PuzzleTile) ((Object) new PlayerTileEntity(new FloorTile(), 1, 0, 0));
           kf.field_d[29] = 250;
-          lm.field_d[29] = (PuzzleTile) ((Object) new PlayerTileEntity(new FloorTile(), 2, 0, 0));
+          ArchiveLoadTask.field_d[29] = (PuzzleTile) ((Object) new PlayerTileEntity(new FloorTile(), 2, 0, 0));
           MouseInputHandler.field_b = (FrontendMenu) ((Object) new MainMenu());
           vp.a(103);
           DualLinkNode.field_i = true;
@@ -1693,11 +1693,11 @@ public final class CrazyCrystals extends NetworkGameClient {
         }
     }
 
-    public static void m(int param0) {
+    public static void clearNoHighscoresMessage(int param0) {
         try {
           field_C = null;
           if (param0 != 30644) {
-            CrazyCrystals.m(-45);
+            CrazyCrystals.clearNoHighscoresMessage(-45);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "CrazyCrystals.O(" + param0 + ')');

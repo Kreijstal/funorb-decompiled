@@ -259,7 +259,7 @@ class InteractiveWidget extends UiWidget {
         try {
           if (param1 != 19279) {
             var6 = (String) null;
-            InteractiveWidget.a((String) null, 77);
+            InteractiveWidget.reverseString((String) null, 77);
           }
           if (this.isFocused(param1 ^ -19249) && (param0 == 84 ||
             param0 == 83)) {
@@ -335,7 +335,7 @@ class InteractiveWidget extends UiWidget {
         this.field_v = false;
     }
 
-    final static String a(String param0, int param1) {
+    final static String reverseString(String param0, int param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;

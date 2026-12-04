@@ -43,11 +43,11 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
               }
               break;
             }
-            jj.field_c.a(128, (param5 + param4) * 12, (param3 + param1) * 12, 60, (byte) -111);
+            jj.field_c.accumulateSpatialSound(128, (param5 + param4) * 12, (param3 + param1) * 12, 60, (byte) -111);
             ((MirrorTile) (var8)).field_p = this;
             var10.field_p = false;
             fn.field_j = fn.field_j - 5;
-            mb.field_g = mb.field_g - 5;
+            LoginMethodToken.field_g = LoginMethodToken.field_g - 5;
             break;
           }
           var8 = param0[param1][param4];
@@ -60,11 +60,11 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            HighscoreCategoryMenu.field_n.a(256, 12 * param4, 12 * param1, 60, (byte) -111);
+            HighscoreCategoryMenu.field_n.accumulateSpatialSound(256, 12 * param4, 12 * param1, 60, (byte) -111);
             this.field_D = false;
             ((MirrorTile) (var8)).field_p = null;
             fn.field_j = fn.field_j + 1;
-            mb.field_g = mb.field_g + 1;
+            LoginMethodToken.field_g = LoginMethodToken.field_g + 1;
             ((MirrorTile) (var8)).field_o = this;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
             je.field_j = je.field_j + 20;
@@ -128,23 +128,23 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
               var6_int = param2.getAttributedPlayerMask(false);
               for (var7 = 0; var7 < 3; var7++) {
                 if ((1 << var7 & var6_int) != 0) {
-                  q.field_a[var7].a(false, (byte) -128);
+                  q.field_a[var7].appendResultFlag(false, (byte) -128);
                   WeightedLruCache.field_a = WeightedLruCache.field_a - 1;
                   je.field_j = je.field_j - 1;
                   fp.field_a = fp.field_a - 2;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 1;
-                  mb.field_g = mb.field_g - 5;
+                  LoginMethodToken.field_g = LoginMethodToken.field_g - 5;
                   fn.field_j = fn.field_j - 5;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 6;
                   fp.field_a = fp.field_a + 6;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 3;
                   je.field_j = je.field_j + 3;
-                  mb.field_g = mb.field_g + wd.field_j;
+                  LoginMethodToken.field_g = LoginMethodToken.field_g + wd.field_j;
                   ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l + 1;
                   if (BoundedRandomAccessFile.field_e == 0) {
                     ProxyAuthenticationRequiredException.field_d = ProxyAuthenticationRequiredException.field_d | 1 << var7;
                   }
-                  mb.field_g = mb.field_g + 50;
+                  LoginMethodToken.field_g = LoginMethodToken.field_g + 50;
                   fn.field_j = fn.field_j + 75;
                 }
               }
@@ -254,7 +254,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
               var6_ref_ro.copyTileAttribution((byte) 127, (PuzzleTile) (this));
               this.field_v = true;
               this.beginEntityMove(param2, param1, false, this.field_x, param3, this.field_G);
-              mb.field_g = mb.field_g + ArchiveNetworkClient.field_l;
+              LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
               wd.field_j = wd.field_j + 1;
               return;
             }
@@ -285,9 +285,9 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             break;
           }
           if (var6 != 0) {
-            EditableTextField.field_B.a(64, param3 * 12, 12 * param1, 60, (byte) -111);
+            EditableTextField.field_B.accumulateSpatialSound(64, param3 * 12, 12 * param1, 60, (byte) -111);
           }
-          mb.field_g = mb.field_g + ArchiveNetworkClient.field_l;
+          LoginMethodToken.field_g = LoginMethodToken.field_g + ArchiveNetworkClient.field_l;
           wd.field_j = wd.field_j + 1;
           this.field_v = true;
           this.beginEntityMove(param2, param1, false, this.field_x, param3, this.field_G);
@@ -758,7 +758,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           if (decompiledNaturalLoopExit0) {
             var6 = (HoleTile) (var5);
             if (null == var6.field_j) {
-              ua.field_a.a(256, param1 * 12, param0 * 12, 0, (byte) -111);
+              ua.field_a.accumulateSpatialSound(256, param1 * 12, param0 * 12, 0, (byte) -111);
               var6.field_j = (PositionedTileEntity) (this);
               this.field_v = false;
               stackIn_5_0 = this.removeEntityFromTile(param2, param0, (PuzzleTile) (this), 11460, param1);
@@ -820,66 +820,66 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
     final static void i(int param0) {
         int var1_int = 0;
         int var2 = CrazyCrystals.field_B;
-        sc.field_i[0].a((byte) -123);
+        sc.field_i[0].applySpatialMix((byte) -123);
         sc.field_i[0] = null;
-        sc.field_i[1].a((byte) -65);
+        sc.field_i[1].applySpatialMix((byte) -65);
         sc.field_i[1] = null;
-        EditableTextField.field_B.a((byte) -127);
+        EditableTextField.field_B.applySpatialMix((byte) -127);
         EditableTextField.field_B = null;
-        ua.field_a.a((byte) -113);
+        ua.field_a.applySpatialMix((byte) -113);
         ua.field_a = null;
-        TeleportTile.field_n.a((byte) -84);
+        TeleportTile.field_n.applySpatialMix((byte) -84);
         TeleportTile.field_n = null;
-        tm.field_f.a((byte) -74);
-        tm.field_f = null;
+        IntrusiveDequeIterator.field_f.applySpatialMix((byte) -74);
+        IntrusiveDequeIterator.field_f = null;
         for (var1_int = 0; var1_int < 4; var1_int++) {
-          il.field_h[var1_int].a((byte) -112);
+          il.field_h[var1_int].applySpatialMix((byte) -112);
           il.field_h[var1_int] = null;
         }
         if (param0 < 126) {
           return;
         }
         try {
-          AccountServiceResult.field_e.a((byte) -93);
+          AccountServiceResult.field_e.applySpatialMix((byte) -93);
           AccountServiceResult.field_e = null;
-          td.field_e.a((byte) -87);
+          td.field_e.applySpatialMix((byte) -87);
           td.field_e = null;
-          AwtRasterBuffer.field_a.a((byte) -82);
+          AwtRasterBuffer.field_a.applySpatialMix((byte) -82);
           AwtRasterBuffer.field_a = null;
-          dn.field_d.a((byte) -87);
+          dn.field_d.applySpatialMix((byte) -87);
           dn.field_d = null;
-          wp.field_b.a((byte) -91);
+          wp.field_b.applySpatialMix((byte) -91);
           wp.field_b = null;
-          SoundCache.field_h.a((byte) -91);
+          SoundCache.field_h.applySpatialMix((byte) -91);
           SoundCache.field_h = null;
-          WidgetStateStyle.field_b.a((byte) -87);
+          WidgetStateStyle.field_b.applySpatialMix((byte) -87);
           WidgetStateStyle.field_b = null;
-          so.field_g.a((byte) -118);
+          so.field_g.applySpatialMix((byte) -118);
           so.field_g = null;
-          fn.field_h.a((byte) -75);
+          fn.field_h.applySpatialMix((byte) -75);
           fn.field_h = null;
-          FullscreenFocusCanvas.field_c.a((byte) -17);
+          FullscreenFocusCanvas.field_c.applySpatialMix((byte) -17);
           FullscreenFocusCanvas.field_c = null;
-          cn.field_e.a((byte) -64);
+          cn.field_e.applySpatialMix((byte) -64);
           cn.field_e = null;
-          jj.field_c.a((byte) -30);
+          jj.field_c.applySpatialMix((byte) -30);
           jj.field_c = null;
-          HighscoreCategoryMenu.field_n.a((byte) -32);
+          HighscoreCategoryMenu.field_n.applySpatialMix((byte) -32);
           HighscoreCategoryMenu.field_n = null;
-          MouseInputHandler.field_d.a((byte) -14);
+          MouseInputHandler.field_d.applySpatialMix((byte) -14);
           MouseInputHandler.field_d = null;
-          MembershipBenefitsMenu.field_g.a((byte) -75);
+          MembershipBenefitsMenu.field_g.applySpatialMix((byte) -75);
           MembershipBenefitsMenu.field_g = null;
-          ScoreModifier.field_f.a((byte) -29);
+          ScoreModifier.field_f.applySpatialMix((byte) -29);
           ScoreModifier.field_f = null;
-          DraggableWidgetContainer.field_E.a((byte) -42);
+          DraggableWidgetContainer.field_E.applySpatialMix((byte) -42);
           DraggableWidgetContainer.field_E = null;
-          LaserHubTile.field_q.a((byte) -68);
+          LaserHubTile.field_q.applySpatialMix((byte) -68);
           LaserHubTile.field_q = null;
-          StandardContentDialog.field_db.a((byte) -86);
-          LoginPanel.field_N.a((byte) -16);
-          fp.field_c.a((byte) -84);
-          aa.field_a.a((byte) -94);
+          StandardContentDialog.field_db.applySpatialMix((byte) -86);
+          LoginPanel.field_N.applySpatialMix((byte) -16);
+          fp.field_c.applySpatialMix((byte) -84);
+          aa.field_a.applySpatialMix((byte) -94);
           KeyCountStep.b(false);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "gh.GC(" + param0 + ')');

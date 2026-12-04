@@ -8,9 +8,9 @@ final class PcmOutputWorker implements Runnable {
     static String field_a;
     volatile boolean field_d;
 
-    final static sj[] a(int param0) {
+    final static QuickChatParameterType[] a(int param0) {
         int var1 = -121 % ((param0 + 40) / 41);
-        return new sj[]{KeyCountStep.field_j, DequeWidgetContainer.field_x, cc.field_c, lm.field_e, jl.field_g, Bzip2State.field_g, ValidationStatusIcon.field_E, cm.field_a, tn.field_q, CipherPacketBuffer.field_u, vg.field_a, qj.field_a, cn.field_b, SectorCacheStore.field_f};
+        return new QuickChatParameterType[]{KeyCountStep.field_j, DequeWidgetContainer.field_x, cc.field_c, ArchiveLoadTask.field_e, jl.field_g, Bzip2State.field_g, ValidationStatusIcon.field_E, cm.field_a, tn.field_q, CipherPacketBuffer.field_u, vg.field_a, qj.field_a, cn.field_b, SectorCacheStore.field_f};
     }
 
     PcmOutputWorker() {

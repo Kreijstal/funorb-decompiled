@@ -12,7 +12,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     private boolean field_E;
     private boolean field_A;
     private InteractiveWidget field_M;
-    static am field_N;
+    static SpatialSoundEffect field_N;
     private boolean field_C;
     private InteractiveWidget field_H;
     static int field_I;
@@ -114,7 +114,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     final static void a(int param0, boolean param1, boolean param2) {
         if (param0 != -40) {
-          field_N = (am) null;
+          field_N = (SpatialSoundEffect) null;
         }
         String var4 = (String) null;
         EncodedNameLoginCredentials.a(param1, param2, (String) null, true);
@@ -144,10 +144,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         var1 = q.field_a[2].field_i;
         var6 = (String) null;
         um.a(0, (String) null, (byte) 118);
-        StandardContentDialog.field_db.b((byte) -107);
-        field_N.b((byte) 64);
-        fp.field_c.b((byte) 111);
-        aa.field_a.b((byte) -126);
+        StandardContentDialog.field_db.stopPlayback((byte) -107);
+        field_N.stopPlayback((byte) 64);
+        fp.field_c.stopPlayback((byte) 111);
+        aa.field_a.stopPlayback((byte) -126);
         oe.field_a = null;
         q.field_a = null;
         if (ModalDialog.field_D != null) {
@@ -156,8 +156,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
         cn.field_d = null;
         ConfirmedEmailAvailabilityValidator.field_l = null;
-        vh.field_a = false;
-        tm.field_d = (PuzzleTile[][]) null;
+        PlayerLevelStatistics.field_a = false;
+        IntrusiveDequeIterator.field_d = (PuzzleTile[][]) null;
         EmailLoginCredentials.field_i = null;
         LevelLostScene.field_m = false;
         gm.field_c = null;
@@ -169,7 +169,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         } else {
           fn.field_j = TextLineMetrics.field_c;
           wd.field_j = df.field_c;
-          mb.field_g = field_I;
+          LoginMethodToken.field_g = field_I;
           ArchiveNetworkClient.field_l = AccountNameAvailabilityValidator.field_k;
         }
         MouseInputHandler.field_b = (FrontendMenu) ((Object) var2);
@@ -234,7 +234,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        mb var9 = null;
+        LoginMethodToken var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -283,7 +283,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_H != null) {
             this.field_H.field_i = (WidgetRenderer) ((Object) var6);
           }
-          this.field_J.field_t = tm.field_c;
+          this.field_J.field_t = IntrusiveDequeIterator.field_c;
           if (this.field_H != null) {
             this.field_H.field_t = GameCanvas.field_c;
           }

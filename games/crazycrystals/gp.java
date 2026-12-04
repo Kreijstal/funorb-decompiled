@@ -4,7 +4,7 @@
 final class gp {
     static int field_a;
 
-    final static int a(CharSequence param0, byte param1, int param2) {
+    final static int parseIntInRadix(CharSequence param0, byte param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;

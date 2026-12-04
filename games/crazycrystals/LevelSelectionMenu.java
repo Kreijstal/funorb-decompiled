@@ -323,7 +323,7 @@ final class LevelSelectionMenu extends FrontendMenu {
             } else {
               var5 = 8438015;
               if (this.e(118, this.field_e) != this.field_e) {
-                var3_ref = mb.field_a;
+                var3_ref = LoginMethodToken.field_a;
               } else {
                 var3_ref = go.field_k;
               }
@@ -593,21 +593,21 @@ final class LevelSelectionMenu extends FrontendMenu {
           }
           if (var2_int != -1) {
             boolean decompiledFrameRemainder0 = true;
-            if (ByteArrayPoolSupport.field_c > mb.field_f) {
-              mb.field_f = mb.field_f + 1;
-              if (mb.field_f > ByteArrayPoolSupport.field_b && (null == nl.field_f ||
+            if (ByteArrayPoolSupport.field_c > LoginMethodToken.field_f) {
+              LoginMethodToken.field_f = LoginMethodToken.field_f + 1;
+              if (LoginMethodToken.field_f > ByteArrayPoolSupport.field_b && (null == nl.field_f ||
                 null == nl.field_f[FrontendMenu.field_a])) {
-                mb.field_f = mb.field_f - 1;
+                LoginMethodToken.field_f = LoginMethodToken.field_f - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (ByteArrayPoolSupport.field_c <= mb.field_f &&
+                if (ByteArrayPoolSupport.field_c <= LoginMethodToken.field_f &&
                   null == nl.field_f[(1 + FrontendMenu.field_a) % var2_int]) {
-                  mb.field_f = mb.field_f - 1;
+                  LoginMethodToken.field_f = LoginMethodToken.field_f - 1;
                 }
               }
             }
-            if (mb.field_f >= ByteArrayPoolSupport.field_c) {
+            if (LoginMethodToken.field_f >= ByteArrayPoolSupport.field_c) {
               rd.field_f = FrontendMenu.field_a;
               if (!ve.field_t) {
                 FrontendMenu.field_a = FrontendMenu.field_a - 1;
@@ -620,9 +620,9 @@ final class LevelSelectionMenu extends FrontendMenu {
                   FrontendMenu.field_a = FrontendMenu.field_a - var2_int;
                 }
               }
-              mb.field_f = mb.field_f - ByteArrayPoolSupport.field_c;
+              LoginMethodToken.field_f = LoginMethodToken.field_f - ByteArrayPoolSupport.field_c;
             }
-            if (mb.field_f > ByteArrayPoolSupport.field_b) {
+            if (LoginMethodToken.field_f > ByteArrayPoolSupport.field_b) {
               ve.field_t = true;
             }
           }
@@ -636,26 +636,26 @@ final class LevelSelectionMenu extends FrontendMenu {
                 269 > to.field_a) {
                 var4 = 1;
                 ve.field_t = false;
-                mb.field_f = ByteArrayPoolSupport.field_c;
+                LoginMethodToken.field_f = ByteArrayPoolSupport.field_c;
               }
               if (to.field_a > 586 &&
                 DisplayNameSelectionPanel.field_H.field_l + 586 > to.field_a) {
                 var4 = 1;
                 ve.field_t = true;
-                mb.field_f = ByteArrayPoolSupport.field_c;
+                LoginMethodToken.field_f = ByteArrayPoolSupport.field_c;
               }
             }
             if (var4 == 0 &&
-              ByteArrayPoolSupport.field_b < mb.field_f &&
+              ByteArrayPoolSupport.field_b < LoginMethodToken.field_f &&
               var3 < IsaacRandom.field_h &&
               IsaacRandom.field_h < DisplayNameSelectionPanel.field_H.field_u + var3) {
               if (-DisplayNameSelectionPanel.field_H.field_l + 269 < ScoreModifierCountStep.field_i &&
                 ScoreModifierCountStep.field_i < 269) {
-                mb.field_f = ByteArrayPoolSupport.field_b;
+                LoginMethodToken.field_f = ByteArrayPoolSupport.field_b;
               }
               if (ScoreModifierCountStep.field_i > 586 &&
                 ScoreModifierCountStep.field_i < 586 + DisplayNameSelectionPanel.field_H.field_l) {
-                mb.field_f = ByteArrayPoolSupport.field_b;
+                LoginMethodToken.field_f = ByteArrayPoolSupport.field_b;
               }
             }
           }

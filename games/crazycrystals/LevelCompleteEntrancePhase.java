@@ -13,13 +13,13 @@ final class LevelCompleteEntrancePhase extends ResultScenePhase {
           this.updatePhase(-85);
           if (jj.field_b >= 0) {
             jj.field_b = 0;
-            return (ResultScenePhase) ((Object) new o(60, !vh.field_a ? new ScoreTallyRevealPhase() : new sm()));
+            return (ResultScenePhase) ((Object) new o(60, !PlayerLevelStatistics.field_a ? new ScoreTallyRevealPhase() : new sm()));
           }
           return (ResultScenePhase) (this);
         }
         if (jj.field_b >= 0) {
           jj.field_b = 0;
-          return (ResultScenePhase) ((Object) new o(60, !vh.field_a ? new ScoreTallyRevealPhase() : new sm()));
+          return (ResultScenePhase) ((Object) new o(60, !PlayerLevelStatistics.field_a ? new ScoreTallyRevealPhase() : new sm()));
         }
         return (ResultScenePhase) (this);
     }

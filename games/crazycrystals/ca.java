@@ -12,7 +12,7 @@ final class ca extends IntrusiveNode {
     static int field_j;
     static int field_m;
 
-    final static String a(String param0, int param1, String param2, String param3) {
+    final static String replaceLiteralText(String param0, int param1, String param2, String param3) {
         int var4 = 0;
         int var5 = 0;
         String stackIn_6_0 = null;

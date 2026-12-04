@@ -48,7 +48,7 @@ final class ui {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearSpriteDecoderSharedReferences(byte param0) {
         if (param0 > 109) {
           field_c = (byte[][]) null;
           field_b = null;
@@ -62,7 +62,7 @@ final class ui {
 
     final static int b(byte param0) {
         if (param0 > -62) {
-          ui.a((byte) -27);
+          ui.clearSpriteDecoderSharedReferences((byte) -27);
           return 1;
         }
         return 1;

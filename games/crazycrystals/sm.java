@@ -65,12 +65,12 @@ final class sm extends ResultScenePhase {
             var4 = fe.a(60136, param2);
             if (var4 != null &&
               var4.length() >= 1) {
-              if (!am.a(var4.charAt(0), (byte) 100) &&
-                !am.a(var4.charAt(var4.length() - 1), (byte) 26)) {
+              if (!SpatialSoundEffect.isNameSeparator(var4.charAt(0), (byte) 100) &&
+                !SpatialSoundEffect.isNameSeparator(var4.charAt(var4.length() - 1), (byte) 26)) {
                 var5 = 0;
                 for (var6 = 0; var6 < param2.length(); var6++) {
                   var7 = param2.charAt(var6);
-                  if (am.a((char) var7, (byte) 125)) {
+                  if (SpatialSoundEffect.isNameSeparator((char) var7, (byte) 125)) {
                     var5++;
                   } else {
                     var5 = 0;

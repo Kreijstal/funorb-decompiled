@@ -84,7 +84,7 @@ final class FullscreenNoticeType {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearStaticReferences(byte param0) {
         field_a = null;
         if (param0 != -125) {
           String var2 = (String) null;

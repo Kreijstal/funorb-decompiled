@@ -14,7 +14,7 @@ final class FirstCrystalCountStep extends rl {
         return (ScoreTallyStep) ((Object) new BombCountStep());
     }
 
-    public static void f(int param0) {
+    public static void clearSharedSpriteAndLookup(int param0) {
         field_k = null;
         if (param0 != 1) {
           FirstCrystalCountStep.bitLength(-34, (byte) 28);
@@ -41,7 +41,7 @@ final class FirstCrystalCountStep extends rl {
           param0 = param0 >>> 8;
         }
         if (param1 != 100) {
-          FirstCrystalCountStep.f(80);
+          FirstCrystalCountStep.clearSharedSpriteAndLookup(80);
         }
         if (param0 >= 16) {
           param0 = param0 >>> 4;

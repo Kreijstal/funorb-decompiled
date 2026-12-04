@@ -299,7 +299,7 @@ final class AsyncUrlDownload implements Runnable {
                 var11_ref_String = "";
               }
               tp.field_f.writeString(var11_ref_String, (byte) -23);
-              tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, tp.field_f, FullscreenStatusDialog.field_S, -105, lm.field_j);
+              tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, tp.field_f, FullscreenStatusDialog.field_S, -105, ArchiveLoadTask.field_j);
               tp.field_f.backpatchShortLength(977272835, -var10 + tp.field_f.position);
             } else {
               SectorCacheStore.field_c.position = 0;
@@ -322,7 +322,7 @@ final class AsyncUrlDownload implements Runnable {
               tp.field_f.writeByte(true, 16);
               tp.field_f.position = tp.field_f.position + 1;
               var9 = tp.field_f.position;
-              tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, tp.field_f, FullscreenStatusDialog.field_S, -122, lm.field_j);
+              tg.appendEncryptedLoginPayload(SectorCacheStore.field_c, tp.field_f, FullscreenStatusDialog.field_S, -122, ArchiveLoadTask.field_j);
               tp.field_f.backpatchByteLength((byte) 46, tp.field_f.position - var9);
             }
             ak.a(-1, (byte) -48);
@@ -351,7 +351,7 @@ final class AsyncUrlDownload implements Runnable {
                 ScoreTallyRevealPhase.field_k = kf.field_b;
               } else {
                 PlayerTileEntity.a(ui.b((byte) -123), (byte) 75);
-                LevelCompleteScene.field_f = new Boolean(hm.a(ConfirmedEmailAvailabilityValidator.field_n, -2));
+                LevelCompleteScene.field_f = new Boolean(hm.readBooleanByte(ConfirmedEmailAvailabilityValidator.field_n, -2));
                 ConfirmedEmailAvailabilityValidator.field_n.position = 0;
               }
             }

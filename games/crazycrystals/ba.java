@@ -97,14 +97,14 @@ final class ba extends ScoreModifier {
         field_h = (java.awt.Image) null;
     }
 
-    final static PcmStreamMixer a(int param0) {
+    final static PcmStreamMixer getSharedPcmMixer(int param0) {
         if (param0 != -29513) {
           return (PcmStreamMixer) null;
         }
         return hb.field_l;
     }
 
-    public static void b(int param0) {
+    public static void clearStaticReferences(int param0) {
         field_i = null;
         field_g = null;
         field_l = null;

@@ -11,7 +11,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
     private boolean field_p;
     private boolean field_s;
     private MainMenu field_g;
-    static am field_n;
+    static SpatialSoundEffect field_n;
     private int field_i;
     static String field_m;
     private String field_j;

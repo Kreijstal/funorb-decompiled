@@ -6,7 +6,7 @@ final class vl {
     static vp field_d;
     static String field_b;
     static String field_e;
-    static am field_f;
+    static SpatialSoundEffect field_f;
     static String field_c;
 
     public static void clearStaticReferences(byte param0) {

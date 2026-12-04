@@ -5,8 +5,8 @@ import java.io.*;
 
 final class wp {
     static String field_a;
-    static mb field_c;
-    static am field_b;
+    static LoginMethodToken field_c;
+    static SpatialSoundEffect field_b;
     static int[] field_d;
 
     final static void a(Throwable param0, String param1, int param2) {
@@ -43,10 +43,10 @@ final class wp {
               var3 = var3 + param1;
             }
             FallingTileEntity.a(var3, param2 - 21861);
-            var7 = ca.a("%3a", param2 - 21862, var3, ":");
-            var8 = ca.a("%40", 0, var7, "@");
-            var9 = ca.a("%26", 0, var8, "&");
-            var10 = ca.a("%23", 0, var9, "#");
+            var7 = ca.replaceLiteralText("%3a", param2 - 21862, var3, ":");
+            var8 = ca.replaceLiteralText("%40", 0, var7, "@");
+            var9 = ca.replaceLiteralText("%26", 0, var8, "&");
+            var10 = ca.replaceLiteralText("%23", 0, var9, "#");
             if (WallTile.field_w == null) {
               return;
             }
@@ -115,8 +115,8 @@ final class wp {
         try {
           var1_int = SpiderWebTile.field_n;
           var2 = 0;
-          if (2 == am.field_g) {
-            var3_long = -wm.field_d + lo.correctedCurrentTimeMillis((byte) 122);
+          if (2 == SpatialSoundEffect.field_g) {
+            var3_long = -RasterClipSnapshot.field_d + lo.correctedCurrentTimeMillis((byte) 122);
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -137,7 +137,7 @@ final class wp {
               }
             }
             var6 = je.field_i[var3];
-            if (am.field_g == 2 &&
+            if (SpatialSoundEffect.field_g == 2 &&
               var2 == 1) {
               if (OffsetEntityTile.field_r.length <= jl.field_a.length) {
                 stackIn_18_0 = jl.field_a.length;
@@ -175,7 +175,7 @@ final class wp {
             }
             stackIn_38_0 = 102;
             stackIn_39_1 = !(var4 < 0);
-            var7Lifetime1 = vm.measureSelectedFontTextWidthWithIntGuard(stackIn_38_0, stackIn_39_1, var6);
+            var7Lifetime1 = ArchiveLoadingProgress.measureSelectedFontTextWidthWithIntGuard(stackIn_38_0, stackIn_39_1, var6);
             var8Lifetime1 = ViewportSizingController.field_b - (var7Lifetime1 >> 1);
             if (var4 >= 0) {
               if (DefaultTextWidgetRenderer.field_l.field_c == var4) {
@@ -217,7 +217,7 @@ final class wp {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          var3 = InteractiveWidget.a(param2, 0);
+          var3 = InteractiveWidget.reverseString(param2, 0);
           if (param0.indexOf(param2) != param1) {
             return true;
           }
@@ -263,6 +263,6 @@ final class wp {
 
     static {
         field_a = "Please wait...";
-        field_c = new mb("usename");
+        field_c = new LoginMethodToken("usename");
     }
 }

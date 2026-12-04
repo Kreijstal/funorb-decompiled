@@ -75,7 +75,7 @@ final class ip implements WidgetRenderer {
 
     final static void a(int param0, boolean param1) {
         LevelLostEntrancePhase.field_g = 0;
-        mb.field_f = ByteArrayPoolSupport.field_b;
+        LoginMethodToken.field_f = ByteArrayPoolSupport.field_b;
         FrontendMenu.field_a = 0;
         wn.field_b = 0;
         AwtRasterBuffer.field_f = new MenuSelectionInput(2);

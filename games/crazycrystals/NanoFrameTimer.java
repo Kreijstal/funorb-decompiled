@@ -47,7 +47,7 @@ final class NanoFrameTimer extends FrameTimer {
         return FrontendMenu.a(9, param0, 1, param2, param1);
     }
 
-    public static void b(byte param0) {
+    public static void clearTimerSharedReferences(byte param0) {
         field_d = null;
         field_h = null;
         if (param0 == 118) {

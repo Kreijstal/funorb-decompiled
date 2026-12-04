@@ -3,7 +3,7 @@
  */
 final class jj {
     static int field_b;
-    static am field_c;
+    static SpatialSoundEffect field_c;
     static PcmSample field_a;
 
     final static void a(int param0) {
