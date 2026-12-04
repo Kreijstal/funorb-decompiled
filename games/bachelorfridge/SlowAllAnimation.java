@@ -16,7 +16,7 @@ final class SlowAllAnimation extends EventAnimation {
     }
 
     final static void a(byte param0, boolean param1) {
-        ut.field_m.setValidationResponse(param1, param0 + 1537025669);
+        DirectionalCreatureParticleSweep.field_m.setValidationResponse(param1, param0 + 1537025669);
         if (param0 != -64) {
           SlowAllAnimation.e((byte) -127);
         }
@@ -107,7 +107,7 @@ final class SlowAllAnimation extends EventAnimation {
             var3_ref.apply(var9, this.screen.field_h, 12);
             var10 = var3_ref.target.resolveCreatureView(-27449, this.screen);
             this.addChild(27799, new ActorAnimation(this.screen, var10));
-            this.addChild(27799, new cb(var10, 6));
+            this.addChild(27799, new TimedCreaturePoseAnimation(var10, 6));
             this.addChild(27799, new wn(var10, kna.field_g[5], 24831));
             var3_ref = (DamageEffect) (this.field_x.effects.nextForward(0));
           }
@@ -124,7 +124,7 @@ final class SlowAllAnimation extends EventAnimation {
           var3_refLifetime1.apply(var7, this.screen.field_h, 12);
           var8 = var3_refLifetime1.target.resolveCreatureView(-27449, this.screen);
           this.addChild(27799, new ActorAnimation(this.screen, var8));
-          this.addChild(27799, new cb(var8, 6));
+          this.addChild(27799, new TimedCreaturePoseAnimation(var8, 6));
           this.addChild(27799, new wn(var8, kna.field_g[5], 24831));
           var3_refLifetime1 = (DamageEffect) (this.field_x.effects.nextForward(0));
         }

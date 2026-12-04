@@ -28,7 +28,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_3_0 = FoodShopPanel.field_f;
             return stackIn_3_0;
           }
-          if (!bq.a(var4, 20133, var3)) {
+          if (!BoardEdgeTile.a(var4, 20133, var3)) {
             stackIn_6_0 = FoodShopPanel.field_f;
             return stackIn_6_0;
           }
@@ -65,7 +65,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
         ChangeHealthAndStatusEffect.field_i = true;
         OneAnimation.a(true, 19626);
-        jv.field_j = 0;
+        DirectionalCreatureParticleBurst.field_j = 0;
     }
 
     public static void releaseStatics(int param0) {
@@ -129,7 +129,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_21_0;
           }
           if (VerticalScrollbar.containsNameVariant(var5, var7, true)) {
-            stackIn_25_0 = pka.field_a;
+            stackIn_25_0 = LinkWidgetRenderer.field_a;
             return stackIn_25_0;
           }
           if (!db.a(var7, var5, false)) {

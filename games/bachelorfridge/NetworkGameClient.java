@@ -71,7 +71,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (var9 != null) {
               this.field_p = Integer.parseInt(var9);
             }
-            vla.field_s = Boolean.valueOf(this.getParameter("simplemode")).booleanValue();
+            TimedAreaAttackAnimation.field_s = Boolean.valueOf(this.getParameter("simplemode")).booleanValue();
             this.startApplet(param4, this.field_t, 32, (byte) -119, param0, param1, param2);
           } catch (java.lang.Exception decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -111,18 +111,18 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (ViewportSizingController.field_l) {
           return -1;
         }
-        var2 = mma.a(this.field_o, wk.a(true), 28, true, waa.a(true), this.field_p);
+        var2 = mma.a(this.field_o, QuickChatPhraseArchive.a(true), 28, true, waa.a(true), this.field_p);
         if (var2 == -1) {
           return -1;
         }
         if (var2 == 0) {
-          if (11 == jv.field_j &&
+          if (11 == DirectionalCreatureParticleBurst.field_j &&
             AttackUpAllAnimation.field_x == 0) {
             BacteriumVerticalStepAnimation.b(118);
           }
         } else {
           if (1 == var2) {
-            if (11 == jv.field_j &&
+            if (11 == DirectionalCreatureParticleBurst.field_j &&
               AttackUpAllAnimation.field_x == 0) {
               BacteriumVerticalStepAnimation.b(118);
             }
@@ -170,7 +170,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         hi.a(116);
         WidgetTheme.snapshotPointerInput((byte) 117);
         if (!sn.c(94) &&
-          11 != jv.field_j) {
+          11 != DirectionalCreatureParticleBurst.field_j) {
           SpiltMilkEvent.d(-1);
         }
         if (null != ByteArrayPoolSupport.field_c) {
@@ -197,7 +197,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           AttackUpAllAnimation.field_x = dba.b((byte) 72);
           if (var3Lifetime1 != 0 &&
             AttackUpAllAnimation.field_x == 0 &&
-            jv.field_j == 11 &&
+            DirectionalCreatureParticleBurst.field_j == 11 &&
             !FlirtAnimation.canPollAccountLoginFlow(11154)) {
             BacteriumVerticalStepAnimation.b(121);
           }
@@ -227,7 +227,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               }
             }
           } else {
-            if (10 <= jv.field_j) {
+            if (10 <= DirectionalCreatureParticleBurst.field_j) {
               FirstBattleTutorialLesson.e(10);
               if (3 != AttackUpAllAnimation.field_x) {
                 if (AttackUpAllAnimation.field_x == 4) {
@@ -263,7 +263,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (AttackUpAllAnimation.field_x == 0 &&
           !FlirtAnimation.canPollAccountLoginFlow(11154)) {
-          wk.field_b = false;
+          QuickChatPhraseArchive.field_b = false;
         }
         if (SuperSpeedAllEvent.field_r == 0 &&
           uf.a(109)) {
@@ -301,7 +301,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           us.areStartupUiAssetsReady(fi.field_n, Bzip2State.field_B, FullscreenStatusDialog.field_T, 76) &&
           WidgetContainer.a((byte) 89, FullscreenStatusDialog.field_T)) {
           sr.a(48);
-          ut.d(-124);
+          DirectionalCreatureParticleSweep.d(-124);
           ChangeHealthAndStatusEffect.field_i = false;
           MassPoisonSpecial.field_p = LobbyPlayerEntry.field_Ab;
           SauceOfFlameAnimation.a(vs.field_c, -12472, FullscreenStatusDialog.field_T, Bzip2State.field_B, fi.field_n);
@@ -312,14 +312,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             stackIn_107_2 = !(FloodSpecial.field_p);
             BacteriumFoodContactAnimation.showLoginDialogWithIntGuard(stackIn_103_0, stackIn_104_1, stackIn_107_2, RisingTileIconEffect.field_i);
           }
-          if (vla.field_s) {
+          if (TimedAreaAttackAnimation.field_s) {
             SuperSpeedAllAnimation.e((byte) 88);
           }
-          if (null == dla.field_l) {
-            dla.field_l = CreaturePartKeyframe.a(0);
+          if (null == DefeatedCreatureEntry.field_l) {
+            DefeatedCreatureEntry.field_l = CreaturePartKeyframe.a(0);
             StripedProgressWidget.field_E = SocketConnector.getEffectsBufferDurationMillis(1);
           }
-          DropTargetWidgetContainer.a(StripedProgressWidget.field_E, dla.field_l, FullscreenStatusDialog.field_T, false);
+          DropTargetWidgetContainer.a(StripedProgressWidget.field_E, DefeatedCreatureEntry.field_l, FullscreenStatusDialog.field_T, false);
           FullscreenStatusDialog.field_T = null;
           Bzip2State.field_B = null;
           fi.field_n = null;
@@ -537,7 +537,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5Lifetime1 = dha.pollAccountCreation(lha.a((byte) -89), (byte) 53, waa.a(true), QuickChatCategoryDefinition.getAccountCreationCheckboxValue(-24457), AccountNameAvailabilityValidator.getLoginIdentifierForCurrentFlow(21240), this.field_p, wk.a(true));
+            var5Lifetime1 = CurvePoint.pollAccountCreation(lha.a((byte) -89), (byte) 53, waa.a(true), QuickChatCategoryDefinition.getAccountCreationCheckboxValue(-24457), AccountNameAvailabilityValidator.getLoginIdentifierForCurrentFlow(21240), this.field_p, QuickChatPhraseArchive.a(true));
             if (var5Lifetime1 != -1) {
               PetAttackAnimation.a(true, var5Lifetime1, CreatureSpriteParticleEmitter.field_m, WidgetContainer.field_B);
               CreatureSpriteParticleEmitter.field_m = null;
@@ -551,7 +551,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               waa.b(false);
             }
             if (!param2) {
-              var5Lifetime2 = mma.a(this.field_o, wk.a(true), 5, false, waa.a(true), this.field_p);
+              var5Lifetime2 = mma.a(this.field_o, QuickChatPhraseArchive.a(true), 5, false, waa.a(true), this.field_p);
               if (var5Lifetime2 != -1) {
                 if (var5Lifetime2 != 0) {
                   ns.showAccountDialogResult(CreatureSpriteParticleEmitter.field_m, -11, var5Lifetime2);
@@ -560,7 +560,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   ShuffleAnimation.field_v = DefaultWidgetRenderer.field_a;
                   BacteriumVerticalStepAnimation.b(-122);
                   qo.field_c = false;
-                  jv.field_j = 10;
+                  DirectionalCreatureParticleBurst.field_j = 10;
                 }
               }
             } else {
@@ -571,7 +571,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (vs.field_c) {
               ShoppingBagTutorialLesson.a(CreatureFeedingTutorialLesson.d(-31768), -99);
             } else {
-              jv.field_j = 10;
+              DirectionalCreatureParticleBurst.field_j = 10;
               qo.field_c = true;
             }
           }
@@ -580,7 +580,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (var4 == 6 &&
             ChangeHealthAndStatusEffect.field_i) {
-            jv.field_j = 10;
+            DirectionalCreatureParticleBurst.field_j = 10;
           }
           if (var4 == 7) {
             ProceduralTextureMetadata.openServerListPage(CreatureFeedingTutorialLesson.d(-31768), false);
@@ -627,7 +627,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 15) {
-            jv.field_j = 10;
+            DirectionalCreatureParticleBurst.field_j = 10;
           }
           if (16 == var4) {
             return 1;
@@ -779,13 +779,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var3;
         boolean stackIn_10_1 = false;
         var3 = BachelorFridge.field_y;
-        if (gw.a((byte) 110)) {
+        if (CubicBezierCurve.a((byte) 110)) {
           stackIn_10_1 = (kga.field_c != null);
           discarded$7 = this.processAccountUiActions(stackIn_10_1, -89, false);
         } else {
           if (SuperSpeedAllEvent.field_r >= 10) {
             if (CreatureActor.d((byte) 38)) {
-              if (jv.field_j != 0) {
+              if (DirectionalCreatureParticleBurst.field_j != 0) {
                 aca.a((byte) -118, vc.field_a);
               } else {
                 discarded$8 = this.processAccountUiActions(false, 113, false);

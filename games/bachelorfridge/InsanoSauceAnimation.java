@@ -25,18 +25,18 @@ final class InsanoSauceAnimation extends EventAnimation {
           var8 = param0 - param4;
           var7_int = param4 + param6;
           for (var11 = param6; var11 < var7_int; var11++) {
-            hba.a(param1, param2, tj.field_b[var11], 7, param3);
+            TargetedAttackEvent.a(param1, param2, tj.field_b[var11], 7, param3);
           }
           var12 = -103 % ((param5 - 16) / 45);
           for (var11Lifetime1 = param0; var8 < var11Lifetime1; var11Lifetime1--) {
-            hba.a(param1, param2, tj.field_b[var11Lifetime1], 7, param3);
+            TargetedAttackEvent.a(param1, param2, tj.field_b[var11Lifetime1], 7, param3);
           }
           var10 = param3 - param4;
           var9 = param4 + param2;
           for (var11Lifetime2 = var7_int; var8 >= var11Lifetime2; var11Lifetime2++) {
             var17 = tj.field_b[var11Lifetime2];
-            hba.a(param1, param2, var17, 7, var9);
-            hba.a(param1, var10, var17, 7, param3);
+            TargetedAttackEvent.a(param1, param2, var17, 7, var9);
+            TargetedAttackEvent.a(param1, var10, var17, 7, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

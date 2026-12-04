@@ -125,13 +125,13 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (dma.field_b != null && (param0 < 0 ||
             ColorRowCache.field_a == Crc32Table.field_a)) {
             if (0 == StandardContentDialog.field_fb.position &&
-              f.correctedCurrentTimeMillis((byte) 73) > (vla.field_v + 10000L)) {
+              f.correctedCurrentTimeMillis((byte) 73) > (TimedAreaAttackAnimation.field_v + 10000L)) {
               StandardContentDialog.field_fb.writeCipheredByte(param0, (byte) 99);
             }
             if (StandardContentDialog.field_fb.position > 0) {
               try {
                 dma.field_b.enqueueWrite(0, StandardContentDialog.field_fb.payload, false, StandardContentDialog.field_fb.position);
-                vla.field_v = f.correctedCurrentTimeMillis((byte) 73);
+                TimedAreaAttackAnimation.field_v = f.correctedCurrentTimeMillis((byte) 73);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;

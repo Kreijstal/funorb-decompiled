@@ -36,7 +36,7 @@ final class pi extends TileEffect {
               }
               var3 = var9 + "settings";
               var4 = (String) (JavaScriptBridge.callWithoutArguments(param1, "getcookies", (byte) 64));
-              var5 = RemoveDefeatedCreatureEffect.a(-1, ';', var4);
+              var5 = RemoveDefeatedCreatureEffect.splitOnCharacter(-1, ';', var4);
               for (var6 = 0; var6 < var5.length; var6++) {
                 var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&
@@ -148,7 +148,7 @@ final class pi extends TileEffect {
         return false;
     }
 
-    final static Sprite[] a(ResourceArchive param0, int param1, String param2, String param3) {
+    final static Sprite[] loadColorSpriteFramesByName(ResourceArchive param0, int param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -167,7 +167,7 @@ final class pi extends TileEffect {
           }
           var4_int = param0.getGroupId(param2, false);
           var5 = param0.getFileId((byte) 6, var4_int, param3);
-          stackIn_3_0 = ImageProducerRasterBuffer.a(var5, param1 ^ -8947, param0, var4_int);
+          stackIn_3_0 = ImageProducerRasterBuffer.loadColorSpriteGroup(var5, param1 ^ -8947, param0, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

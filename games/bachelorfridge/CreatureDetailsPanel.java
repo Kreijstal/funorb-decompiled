@@ -284,7 +284,7 @@ final class CreatureDetailsPanel {
         this.drawClippedStatBar(DualLinkDeque.field_b, var10.field_k[3], -128, 400, 204, 3);
         this.drawClippedStatBar(HomingMissileEvent.field_s, var10.field_k[0], -128, 400, 236, 0);
         this.drawClippedStatBar(GzipDecompressor.field_b, var10.field_k[1], -128, 400, 263, 1);
-        ce.a(true, 16776960, 155, var13.field_n, 320, true);
+        ChargeAttackEvent.a(true, 16776960, 155, var13.field_n, 320, true);
         TileCaptureFlash.field_g.drawCentred(DelegatingCanvas.field_a, 390, 368, 16776960, -1);
         WidgetWrapper.field_z.drawCentred(DelegatingCanvas.field_a, 390, 368, 65793, -1);
         for (var3_int = 0; var3_int < this.field_e.length; var3_int++) {

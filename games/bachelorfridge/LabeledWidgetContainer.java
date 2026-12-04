@@ -97,7 +97,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
             return false;
           }
           dupTemp$1 = f.correctedCurrentTimeMillis((byte) 73);
-          vla.field_v = dupTemp$1;
+          TimedAreaAttackAnimation.field_v = dupTemp$1;
           DebouncedFieldValidator.field_c = dupTemp$1;
           if (param0 != -29510) {
             field_K = (IndexedSprite) null;

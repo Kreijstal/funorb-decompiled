@@ -22,7 +22,7 @@ final class RageAnimation extends EventAnimation {
         return false;
     }
 
-    final static void a(int param0, cfa param1, byte param2) {
+    final static void a(int param0, CircleSectorRasterizer param1, byte param2) {
         BitPacketBuffer var6 = null;
         int var4 = 0;
         try {

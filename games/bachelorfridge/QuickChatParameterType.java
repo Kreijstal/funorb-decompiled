@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class du {
+final class QuickChatParameterType {
     int field_c;
     static IntrusiveNodeHashTable field_a;
     int field_d;
@@ -21,7 +21,7 @@ final class du {
         try {
           if (param1 != -43) {
             var3 = (String) null;
-            du.pollAccountNameCheck((String) null, (byte) -83);
+            QuickChatParameterType.pollAccountNameCheck((String) null, (byte) -83);
           }
           if (ReportAbusePanel.field_G == StopFloodEffect.field_j) {
             stackIn_4_0 = null;
@@ -52,7 +52,7 @@ final class du {
         }
     }
 
-    du(int param0, int param1, int param2, int param3) {
+    QuickChatParameterType(int param0, int param1, int param2, int param3) {
         this.field_d = param3;
         this.field_c = param0;
     }

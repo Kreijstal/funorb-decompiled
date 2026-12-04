@@ -160,7 +160,7 @@ final class GzipDecompressor {
           SleepSpecial.resizeBuilderWithPadding(BoardChange.field_g, param1 ^ 5, BoardChange.field_g.length() - 1, ' ');
           return true;
         }
-        var4 = dla.field_j;
+        var4 = DefeatedCreatureEntry.field_j;
         if (!CreaturePartAnimationSequence.isAcceptedTextInputCharacter((char) var4, 376)) {
           return false;
         }
@@ -395,7 +395,7 @@ final class GzipDecompressor {
             return stackIn_13_0;
           }
           if (param1 == 5) {
-            stackIn_16_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, gw.field_c);
+            stackIn_16_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, CubicBezierCurve.field_c);
             return stackIn_16_0;
           }
           if (param2 != -1) {

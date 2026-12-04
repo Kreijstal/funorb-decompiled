@@ -43,7 +43,7 @@ final class uc extends BacteriumAnimation {
           return false;
         }
         this.field_f.field_v.setCreatureAnimationState((byte) 107, this.field_f.field_g.field_o.field_b, 2);
-        c.a(1220394217, this.field_f.field_g.field_o.field_e);
+        HoveringStatusVisual.a(1220394217, this.field_f.field_g.field_o.field_e);
         return false;
     }
 

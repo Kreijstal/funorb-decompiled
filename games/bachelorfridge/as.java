@@ -13,7 +13,7 @@ final class as {
         }
     }
 
-    final static short[] a(short[] param0, int param1, BitPacketBuffer param2, int param3) {
+    final static short[] readPackedShortArray(short[] param0, int param1, BitPacketBuffer param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

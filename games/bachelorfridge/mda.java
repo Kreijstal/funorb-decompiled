@@ -3,7 +3,7 @@
  */
 final class mda {
     static UiComponent field_b;
-    static du field_a;
+    static QuickChatParameterType field_a;
     static UiComponent field_c;
 
     final static int bitLength(int param0, int param1) {
@@ -47,6 +47,6 @@ final class mda {
     }
 
     static {
-        field_a = new du(15, 0, 1, 0);
+        field_a = new QuickChatParameterType(15, 0, 1, 0);
     }
 }

@@ -24,7 +24,7 @@ final class ShieldSpecial extends SpecialOrder {
           return;
         }
         BattleCreature.initializeTutorialPanels(false);
-        bf.field_h[CreatureType.field_n].resetLessonProgress(-123);
+        MatchResultCreatureEntry.field_h[CreatureType.field_n].resetLessonProgress(-123);
     }
 
     public static void releaseStatics(int param0) {

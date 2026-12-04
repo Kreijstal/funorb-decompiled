@@ -21,10 +21,10 @@ final class sn extends pu {
           if (20 > SuperSpeedAllEvent.field_r) {
             return true;
           }
-          if (!gw.a((byte) 110)) {
+          if (!CubicBezierCurve.a((byte) 110)) {
             return true;
           }
-          if (rja.field_o <= 0) {
+          if (ChargeAttackAnimation.field_o <= 0) {
             return false;
           }
           if (!FullHealAnimation.e(37)) {
@@ -35,10 +35,10 @@ final class sn extends pu {
         if (20 > SuperSpeedAllEvent.field_r) {
           return true;
         }
-        if (!gw.a((byte) 110)) {
+        if (!CubicBezierCurve.a((byte) 110)) {
           return true;
         }
-        if (rja.field_o <= 0) {
+        if (ChargeAttackAnimation.field_o <= 0) {
           return false;
         }
         if (!FullHealAnimation.e(37)) {

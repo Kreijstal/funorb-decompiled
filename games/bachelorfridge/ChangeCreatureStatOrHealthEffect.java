@@ -238,7 +238,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
           ResetAnimation.field_w.addChildComponent(-1, DisableSpecial.field_r);
           r.field_l = new UiComponent[5];
           ArenaIntroductionTutorialLesson.field_m = new UiComponent[5];
-          cb.field_o = new UiComponent[5];
+          TimedCreaturePoseAnimation.field_o = new UiComponent[5];
           PasswordValidator.field_i = new UiComponent[5];
           var18 = 0;
           boolean decompiledNaturalLoopExit0 = false;
@@ -253,7 +253,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
                 } else {
                   decompiledFrameRemainder0 = (var18 == 2);
                   if (decompiledFrameRemainder0) {
-                    var19 = dha.field_d;
+                    var19 = CurvePoint.field_d;
                   }
                 }
               } else {
@@ -266,12 +266,12 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
               }
               if (decompiledFrameRemainder0) {
                 r.field_l[var18] = new UiComponent(0L, param0);
-                cb.field_o[var18] = new UiComponent(0L, uc.field_l, var19);
+                TimedCreaturePoseAnimation.field_o[var18] = new UiComponent(0L, uc.field_l, var19);
                 PasswordValidator.field_i[var18] = new UiComponent(0L, (UiComponent) null);
                 PasswordValidator.field_i[var18].field_Y = 1;
                 ArenaIntroductionTutorialLesson.field_m[var18] = new UiComponent(0L, uc.field_l);
                 ArenaIntroductionTutorialLesson.field_m[var18].field_Y = 1;
-                r.field_l[var18].addChildComponent(param9 + 30802, cb.field_o[var18]);
+                r.field_l[var18].addChildComponent(param9 + 30802, TimedCreaturePoseAnimation.field_o[var18]);
                 r.field_l[var18].addChildComponent(-1, PasswordValidator.field_i[var18]);
                 r.field_l[var18].addChildComponent(-1, ArenaIntroductionTutorialLesson.field_m[var18]);
                 r.field_l[var18].markChildComponentsDirty((byte) 126);
@@ -372,7 +372,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          fw.field_h[param5] = new pd(param5, param2, param1, param4, ProceduralTextureMetadata.field_e[param3], param6, param0);
+          fw.field_h[param5] = new CreatureTableEntry(param5, param2, param1, param4, ProceduralTextureMetadata.field_e[param3], param6, param0);
           if (param7 != 29052) {
             ChangeCreatureStatOrHealthEffect.a((byte[]) null, false);
           }

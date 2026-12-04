@@ -74,16 +74,16 @@ final class bs extends IntrusiveNode {
             return;
           }
           if (!dma.field_a &&
-            null == vla.field_x) {
-            vla.field_x = PlaceCreatureEffect.a((byte) -68, 4);
+            null == TimedAreaAttackAnimation.field_x) {
+            TimedAreaAttackAnimation.field_x = PlaceCreatureEffect.a((byte) -68, 4);
           }
           if (!dma.field_a &&
-            vla.field_x.field_j) {
+            TimedAreaAttackAnimation.field_x.field_j) {
             var13 = ZombiesSpecial.field_q;
             var11 = var13;
             var6 = var11;
             var1 = var6;
-            var17 = vla.field_x.field_m;
+            var17 = TimedAreaAttackAnimation.field_x.field_m;
             for (var3 = 0; var3 < 8; var3++) {
               var6[var3] = MassPoisonSpecial.bitwiseOr(var13[var3], var17[var3]);
             }
@@ -91,7 +91,7 @@ final class bs extends IntrusiveNode {
             var12 = var14;
             var8 = var12;
             var1Lifetime1 = var8;
-            var18 = vla.field_x.field_m;
+            var18 = TimedAreaAttackAnimation.field_x.field_m;
             var10 = 0;
             var3Lifetime1 = var10;
             while (var10 < 8) {
@@ -99,7 +99,7 @@ final class bs extends IntrusiveNode {
               var10++;
             }
             dma.field_a = true;
-            vla.field_x = null;
+            TimedAreaAttackAnimation.field_x = null;
           }
           if (param0 > -106) {
             var5 = (Sprite) null;

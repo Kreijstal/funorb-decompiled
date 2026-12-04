@@ -316,7 +316,7 @@ final class QuickChatMenu extends UiComponent {
           OhNoAnimation.g(-26);
           return true;
         }
-        var5 = dla.field_j;
+        var5 = DefeatedCreatureEntry.field_j;
         if (param1 != -19044) {
           this.field_zb = -75;
         }

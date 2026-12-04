@@ -457,7 +457,7 @@ final class CreaturePoseEffect extends EventEffect {
           BitPacketBuffer.field_n.field_a.f(18632);
           if (null != SnowAnimation.field_w) {
             if (0 != jj.field_wb.field_R) {
-              rja.a(param3, SnowAnimation.field_w.f((byte) -62), 1);
+              ChargeAttackAnimation.a(param3, SnowAnimation.field_w.f((byte) -62), 1);
             }
             if (PlayerContextMenu.field_i.field_R != 0) {
               ArchiveProceduralTextureProvider.field_e = true;

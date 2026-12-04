@@ -43,7 +43,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           }
           return super.advanceDialogAnimation(-118);
         }
-        if (this.field_Y != dha.field_b) {
+        if (this.field_Y != CurvePoint.field_b) {
           if (param0 >= -32) {
             return false;
           }
@@ -133,7 +133,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         if (BufferedSocket.field_n == this.field_Y) {
           return;
         }
-        this.field_Y = dha.field_b;
+        this.field_Y = CurvePoint.field_b;
         this.field_Z = 0;
         if (!param0) {
           this.installContent(this.field_T, -15084);
@@ -220,7 +220,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
 
     final void finishResize(int param0) {
         if (null != this.field_Y) {
-          if (this.field_Y != dha.field_b) {
+          if (this.field_Y != CurvePoint.field_b) {
             this.setCenteredSize(-41, 12 + this.field_bb + this.field_T.height, 12 + this.field_T.width);
             this.installContent(this.field_T, -15084);
           }

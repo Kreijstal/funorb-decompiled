@@ -41,15 +41,15 @@ final class ByteArrayPoolSupport {
           ok.field_zb[MouseWheelInput.field_d] = null;
           return var2_ref_byte__Lifetime2;
         }
-        if (vla.field_o != null) {
+        if (TimedAreaAttackAnimation.field_o != null) {
           for (var2 = 0; var2 < hw.field_xb.length; var2++) {
             if (hw.field_xb[var2] == param0 &&
               TextureLine.field_g[var2] > 0) {
               dupTemp$6 = TextureLine.field_g[var2] - 1;
-              arrayValue$7 = vla.field_o[var2];
+              arrayValue$7 = TimedAreaAttackAnimation.field_o[var2];
               TextureLine.field_g[var2] = dupTemp$6;
               var3 = arrayValue$7[dupTemp$6];
-              vla.field_o[var2][TextureLine.field_g[var2]] = null;
+              TimedAreaAttackAnimation.field_o[var2][TextureLine.field_g[var2]] = null;
               return var3;
             }
           }
@@ -88,7 +88,7 @@ final class ByteArrayPoolSupport {
           }
           param1.writeShort(param2.moveId, -112);
           FlirtAnimation.a(param2.creature, 110, param1);
-          param2.a(param0 ^ 14, param1);
+          param2.writeOrderPayload(param0 ^ 14, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class gca extends IntrusiveNode {
+abstract class CreatureStatusVisual extends IntrusiveNode {
     static GameConnectionPhase field_f;
     int field_h;
     static Sprite field_g;
 
-    void a(int param0, int param1, byte param2) {
+    void drawStatusGroundLayer(int param0, int param1, byte param2) {
         if (param2 != -34) {
-          gca.clearStaticReferences((byte) -81);
+          CreatureStatusVisual.clearStaticReferences((byte) -81);
         }
     }
 
@@ -22,7 +22,7 @@ abstract class gca extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 0) {
-            gca.clearStaticReferences((byte) -1);
+            CreatureStatusVisual.clearStaticReferences((byte) -1);
           }
           var2 = new FridgeScreen();
           var2.decodeSavedFridge((byte) -118, param1);
@@ -48,16 +48,16 @@ abstract class gca extends IntrusiveNode {
           MatchingFieldValidator.a(ClientException.field_b[0].field_n, AxisScrollbar.field_Bb, he.field_l, rg.field_h, -103, TextureCubicCurve.field_j);
           return;
         }
-        gca.clearStaticReferences((byte) -33);
+        CreatureStatusVisual.clearStaticReferences((byte) -33);
         DamageEffect.b(false);
         MatchingFieldValidator.a(ClientException.field_b[0].field_n, AxisScrollbar.field_Bb, he.field_l, rg.field_h, -103, TextureCubicCurve.field_j);
     }
 
-    gca(int param0) {
+    CreatureStatusVisual(int param0) {
         this.field_h = param0;
     }
 
-    void a(int param0, byte param1, int param2) {
+    void drawStatusOverheadLayer(int param0, byte param1, int param2) {
         if (param1 <= 7) {
           field_f = (GameConnectionPhase) null;
         }
@@ -67,11 +67,11 @@ abstract class gca extends IntrusiveNode {
         field_g = null;
         field_f = null;
         if (param0 <= 102) {
-          gca.clearStaticReferences((byte) 111);
+          CreatureStatusVisual.clearStaticReferences((byte) 111);
         }
     }
 
-    abstract boolean a(boolean param0, boolean param1);
+    abstract boolean advanceStatusVisual(boolean param0, boolean param1);
 
     static {
         field_f = new GameConnectionPhase();

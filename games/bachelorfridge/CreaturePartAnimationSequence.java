@@ -23,8 +23,8 @@ final class CreaturePartAnimationSequence {
         int var6 = 0;
         double var7 = 0.0;
         double var9 = 0.0;
-        dha var16 = null;
-        dha var17 = null;
+        CurvePoint var16 = null;
+        CurvePoint var17 = null;
         int var12 = 0;
         int var13 = BachelorFridge.field_y;
         CreaturePartAnimationPose var14 = new CreaturePartAnimationPose();
@@ -37,10 +37,10 @@ final class CreaturePartAnimationSequence {
           for (var6 = 0; var6 < 11; var6++) {
             var7 = (double)this.getKeyframeIntervalDuration((byte) -95, param0);
             var9 = (double)(param0 - this.field_a[var5].field_a);
-            var16 = this.field_e.field_f[var6][var5].a(var9 / var7, 81);
+            var16 = this.field_e.field_f[var6][var5].sampleCurvePoint(var9 / var7, 81);
             var15.field_g[var6].field_h = var16.field_c;
             var15.field_g[var6].field_l = var16.field_a;
-            var17 = this.field_e.field_d[var6][var5].a(var9 / var7, 72);
+            var17 = this.field_e.field_d[var6][var5].sampleCurvePoint(var9 / var7, 72);
             var15.field_g[var6].field_d = var17.field_c;
             var15.field_g[var6].field_e = var17.field_a;
             var12 = this.field_e.field_b[var6][var5].sampleAngle((int)var9, (byte) -52);

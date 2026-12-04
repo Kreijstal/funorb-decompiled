@@ -7,7 +7,7 @@ final class WrappedAngleInterpolator {
     private int field_e;
     static byte[][] field_d;
     private double field_g;
-    static wk field_h;
+    static QuickChatPhraseArchive field_h;
     static DraggableWidgetContainer field_b;
     static Sprite field_i;
     static String field_a;

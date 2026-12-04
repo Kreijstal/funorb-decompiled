@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class Crc32Table {
-    static du field_b;
+    static QuickChatParameterType field_b;
     static int[] lookupTable;
     static String field_c;
     static GameConnectionPhase field_a;
@@ -11,7 +11,7 @@ final class Crc32Table {
         if (!AccountRequestState.field_a) {
           return;
         }
-        bf.field_h[CreatureType.field_n].handleTutorialEvent(param0, (byte) 73);
+        MatchResultCreatureEntry.field_h[CreatureType.field_n].handleTutorialEvent(param0, (byte) 73);
         int var2 = 56 / ((param1 - 49) / 47);
     }
 
@@ -29,7 +29,7 @@ final class Crc32Table {
         int var1 = 0;
         int var2 = 0;
         int var0;
-        field_b = new du(6, 0, 4, 2);
+        field_b = new QuickChatParameterType(6, 0, 4, 2);
         field_c = "From only <%0>/month";
         lookupTable = new int[256];
         for (var1 = 0; var1 < 256; var1++) {

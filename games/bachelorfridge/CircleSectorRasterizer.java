@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cfa extends IntrusiveNode {
+final class CircleSectorRasterizer extends IntrusiveNode {
     int field_j;
     int field_i;
     int field_g;
@@ -9,7 +9,7 @@ final class cfa extends IntrusiveNode {
     int field_h;
     int field_f;
 
-    final static void a(int param0, int param1, float param2, int param3, int param4, int param5) {
+    final static void fillCircularSector(int param0, int param1, float param2, int param3, int param4, int param5) {
         int var14 = BachelorFridge.field_y;
         int var6_int = 100;
         if (var6_int < param0) {
@@ -45,7 +45,7 @@ final class cfa extends IntrusiveNode {
         }
     }
 
-    private cfa() throws Throwable {
+    private CircleSectorRasterizer() throws Throwable {
         throw new Error();
     }
 

@@ -4,7 +4,7 @@
 final class PetAttackEvent extends SpecialEvent {
     static String field_q;
     int field_t;
-    static du field_r;
+    static QuickChatParameterType field_r;
     int field_u;
     static Sprite field_s;
 
@@ -97,6 +97,6 @@ final class PetAttackEvent extends SpecialEvent {
 
     static {
         field_q = "Seriously offensive language";
-        field_r = new du(10, 2, 2, 0);
+        field_r = new QuickChatParameterType(10, 2, 2, 0);
     }
 }

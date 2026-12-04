@@ -129,7 +129,7 @@ final class QuickChatCategoryDefinition extends DualLinkNode {
         }
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, int param1, boolean param2, ResourceArchive param3, int param4) {
+    final static BinaryBitmapFont loadCoverageBitmapFontById(ResourceArchive param0, int param1, boolean param2, ResourceArchive param3, int param4) {
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
         BinaryBitmapFont stackIn_5_0 = null;
@@ -141,12 +141,12 @@ final class QuickChatCategoryDefinition extends DualLinkNode {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!MidiNoteMask.a(param4, param1, -30744, param3)) {
+          if (!MidiNoteMask.decodeArchivedSpriteSheet(param4, param1, -30744, param3)) {
             stackIn_2_0 = null;
             return (BinaryBitmapFont) (stackIn_2_0);
           }
           if (!param2) {
-            stackIn_7_0 = AirstrikeSpecial.a((byte) -3, param0.getFile(-26, param4, param1));
+            stackIn_7_0 = AirstrikeSpecial.buildCoverageFontFromDecodedGlyphs((byte) -3, param0.getFile(-26, param4, param1));
             return stackIn_7_0;
           }
           stackIn_5_0 = (BinaryBitmapFont) null;

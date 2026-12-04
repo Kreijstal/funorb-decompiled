@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class mv extends AnimationNode {
+class CreatureAttackAnimation extends AnimationNode {
     BattleScreen field_l;
     static String field_m;
     AttackEvent field_k;
     static int field_n;
     int field_j;
 
-    final void d(byte param0) {
+    final void applyAttackVisualEffects(byte param0) {
         int var7 = 0;
         int stackIn_97_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -29,7 +29,7 @@ class mv extends AnimationNode {
         RisingStatusIconEffect var11_ref2 = null;
         int var11_int = 0;
         CreatureActor var12 = null;
-        bn var13 = null;
+        GreenTileParticleEffect var13 = null;
         int var14 = 0;
         DamageTileEffect var15 = null;
         BattleCreature var16 = null;
@@ -102,7 +102,7 @@ class mv extends AnimationNode {
                   this.addChild(27799, new DamagePopupAnimation(this.field_l, this.field_k.creature.resolveCreatureView(-27449, this.field_l), 5));
                 }
                 var8_int = this.field_k.field_q;
-                if (this instanceof ba) {
+                if (this instanceof TargetedAttackAnimation) {
                   var8_int = MouseInputHandler.a(var16, var3, (byte) 104);
                 }
                 var17 = ((DamageEffect) (var4_ref)).a(this.field_k.creature.resolveCreatureView(-27449, this.field_l), this.field_l, false, var8_int);
@@ -160,7 +160,7 @@ class mv extends AnimationNode {
                   }
                 }
                 var6Lifetime1 = var4_ref.field_f;
-                c.a(1220394217, var16.field_o.field_e);
+                HoveringStatusVisual.a(1220394217, var16.field_o.field_e);
                 var11_int = ((BasicMoveDefinition) (al.a(112, this.field_k.moveId))).field_s;
                 if (this.field_k.field_p == 31) {
                   var11_int = 0;
@@ -185,7 +185,7 @@ class mv extends AnimationNode {
                     var6Lifetime1 != 0) {
                     var12 = this.field_k.creature.resolveCreatureView(-27449, this.field_l);
                     this.field_k.creature.resolveCreatureView(-27449, this.field_l).queueFloatingCreatureText(65280, 9, Integer.toString(var6Lifetime1));
-                    var13 = new bn(this.field_l, var12.field_s.tileX, var12.field_s.tileY);
+                    var13 = new GreenTileParticleEffect(this.field_l, var12.field_s.tileX, var12.field_s.tileY);
                     ((TileEffect) ((Object) var13)).attachTileEffect(0);
                   }
                 }
@@ -202,7 +202,7 @@ class mv extends AnimationNode {
         }
     }
 
-    void d(int param0) {
+    void finishAttackAnimation(int param0) {
         if (param0 <= 16) {
           return;
         }
@@ -211,7 +211,7 @@ class mv extends AnimationNode {
           return;
         }
         try {
-          this.field_k.creature.resolveCreatureView(-27449, this.field_l).b(false);
+          this.field_k.creature.resolveCreatureView(-27449, this.field_l).restoreCreatureRestingPose(false);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mv.B(" + param0 + ')');
         }
@@ -243,7 +243,7 @@ class mv extends AnimationNode {
           fieldTemp$0 = this.field_j - 1;
           this.field_j = this.field_j - 1;
           if (fieldTemp$0 < 0) {
-            this.d(30);
+            this.finishAttackAnimation(30);
             return true;
           }
           if (var6 == this.field_j) {
@@ -251,11 +251,11 @@ class mv extends AnimationNode {
           }
           if (this.field_j == 25 &&
             !this.field_k.d((byte) -70)) {
-            this.d((byte) -111);
+            this.applyAttackVisualEffects((byte) -111);
           }
           if (this.field_j == 25 &&
             !this.field_k.d((byte) -73)) {
-            this.f(87);
+            this.highlightAttackArea(87);
           }
           if (15 == this.field_j &&
             !this.field_k.d((byte) -112) &&
@@ -269,7 +269,7 @@ class mv extends AnimationNode {
               this.field_k.moveId != 32 &&
               this.field_k.moveId != 33) {
               if (var8_ref.field_r == 6) {
-                this.field_l.field_fb.addLast(new jv(this.field_l, var5, this.field_k.field_q), true);
+                this.field_l.field_fb.addLast(new DirectionalCreatureParticleBurst(this.field_l, var5, this.field_k.field_q), true);
               } else {
                 if (var8_ref.field_r == 8) {
                   this.field_l.field_fb.addLast(new DirectionalCreatureParticleTrail(this.field_l, var5, this.field_k.field_q, 2), true);
@@ -282,12 +282,12 @@ class mv extends AnimationNode {
               decompiledFrameRemainder0 = false;
             }
             else {
-              this.field_l.field_fb.addLast(new ut(this.field_l, var5, this.field_k.field_q, this.field_k.field_p), true);
+              this.field_l.field_fb.addLast(new DirectionalCreatureParticleSweep(this.field_l, var5, this.field_k.field_q, this.field_k.field_p), true);
             }
           }
           if (this.field_j < 25 &&
             !this.field_k.d((byte) -53)) {
-            this.e(-32);
+            this.restoreTargetRestingPoses(-32);
           }
           if (50 == this.field_j) {
             if (this.field_k.d((byte) -120)) {
@@ -304,7 +304,7 @@ class mv extends AnimationNode {
         }
     }
 
-    void e(int param0) {
+    void restoreTargetRestingPoses(int param0) {
         EventEffect var2 = null;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -320,7 +320,7 @@ class mv extends AnimationNode {
             if (var2 instanceof DamageEffect) {
               var3 = var2.target.resolveCreatureView(-27449, this.field_l);
               if (var3.field_f.field_u.field_e) {
-                var3.b(false);
+                var3.restoreCreatureRestingPose(false);
               }
             }
             var2 = (EventEffect) (this.field_k.field_o.nextForward(0));
@@ -333,7 +333,7 @@ class mv extends AnimationNode {
         }
     }
 
-    final void f(int param0) {
+    final void highlightAttackArea(int param0) {
         int var12 = 0;
         int var13 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -407,7 +407,7 @@ class mv extends AnimationNode {
                       var16 = null;
                     }
                   } else {
-                    var16 = new bn(this.field_l, var14, var15);
+                    var16 = new GreenTileParticleEffect(this.field_l, var14, var15);
                   }
                   if (var16 != null) {
                     ((TileEffect) (var16)).attachTileEffect(0);
@@ -435,7 +435,7 @@ class mv extends AnimationNode {
         }
     }
 
-    mv(BattleScreen param0, AttackEvent param1) {
+    CreatureAttackAnimation(BattleScreen param0, AttackEvent param1) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;

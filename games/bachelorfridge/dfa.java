@@ -28,7 +28,7 @@ class dfa {
           ArchiveSourceManager.field_j = param5;
           ld.field_q = param4.length;
           LevitateEvent.field_r = new byte[(7 + ArchiveSourceManager.field_j) / 8];
-          ce.field_y = false;
+          ChargeAttackEvent.field_y = false;
           EffectBatch.field_n = null;
           SnowAnimation.field_w = null;
           var10_int = 0;
@@ -43,7 +43,7 @@ class dfa {
           aa.field_l = param9.children;
           aa.field_l.clear(99);
           LoginCredentials.field_c = new DualLinkNodeHashTable(param2);
-          wk.field_a = -1;
+          QuickChatPhraseArchive.field_a = -1;
           FullHealSpecial.field_q = -1;
           hja.field_i = 0;
           DialogMessagePane.field_J = 0;

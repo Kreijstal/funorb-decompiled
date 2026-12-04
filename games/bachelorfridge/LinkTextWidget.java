@@ -865,7 +865,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("price", (byte) 81);
                 if (var2 != null) {
-                  vla.field_u = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  TimedAreaAttackAnimation.field_u = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("shop_back", (byte) 113);
                 if (var2 != null) {
@@ -999,7 +999,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("xturnsremaining", (byte) 88);
                 if (null != var2) {
-                  vla.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  TimedAreaAttackAnimation.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("xunreadmessages", (byte) 76);
                 if (null != var2) {
@@ -1507,226 +1507,226 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,0", (byte) 95);
                 if (null != var2) {
-                  c.field_k[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,1", (byte) 80);
                 if (null != var2) {
-                  c.field_k[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,2", (byte) 111);
                 if (var2 != null) {
-                  c.field_k[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,3", (byte) 96);
                 if (null != var2) {
-                  c.field_k[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,4", (byte) 121);
                 if (null != var2) {
-                  c.field_k[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,5", (byte) 107);
                 if (null != var2) {
-                  c.field_k[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,6", (byte) 78);
                 if (null != var2) {
-                  c.field_k[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,7", (byte) 87);
                 if (null != var2) {
-                  c.field_k[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,8", (byte) 93);
                 if (var2 != null) {
-                  c.field_k[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,9", (byte) 102);
                 if (var2 != null) {
-                  c.field_k[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 if (param0 < 15) {
                   LinkTextWidget.loadGameInterfaceText((byte) 51, (ResourceArchive) null);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,10", (byte) 82);
                 if (null != var2) {
-                  c.field_k[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,11", (byte) 77);
                 if (null != var2) {
-                  c.field_k[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,12", (byte) 75);
                 if (var2 != null) {
-                  c.field_k[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,13", (byte) 122);
                 if (var2 != null) {
-                  c.field_k[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,14", (byte) 119);
                 if (var2 != null) {
-                  c.field_k[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,15", (byte) 83);
                 if (var2 != null) {
-                  c.field_k[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,16", (byte) 114);
                 if (null != var2) {
-                  c.field_k[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,17", (byte) 127);
                 if (var2 != null) {
-                  c.field_k[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,18", (byte) 74);
                 if (var2 != null) {
-                  c.field_k[18] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[18] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,19", (byte) 123);
                 if (null != var2) {
-                  c.field_k[19] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[19] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,20", (byte) 108);
                 if (null != var2) {
-                  c.field_k[20] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[20] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,21", (byte) 95);
                 if (var2 != null) {
-                  c.field_k[21] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[21] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,22", (byte) 91);
                 if (var2 != null) {
-                  c.field_k[22] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[22] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,23", (byte) 102);
                 if (var2 != null) {
-                  c.field_k[23] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[23] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,24", (byte) 122);
                 if (null != var2) {
-                  c.field_k[24] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[24] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,25", (byte) 82);
                 if (null != var2) {
-                  c.field_k[25] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[25] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,26", (byte) 83);
                 if (null != var2) {
-                  c.field_k[26] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[26] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,27", (byte) 74);
                 if (var2 != null) {
-                  c.field_k[27] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[27] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,28", (byte) 98);
                 if (null != var2) {
-                  c.field_k[28] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[28] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,29", (byte) 127);
                 if (null != var2) {
-                  c.field_k[29] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[29] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,30", (byte) 115);
                 if (var2 != null) {
-                  c.field_k[30] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[30] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,31", (byte) 83);
                 if (null != var2) {
-                  c.field_k[31] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[31] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,32", (byte) 117);
                 if (null != var2) {
-                  c.field_k[32] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[32] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,33", (byte) 91);
                 if (null != var2) {
-                  c.field_k[33] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[33] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,34", (byte) 106);
                 if (var2 != null) {
-                  c.field_k[34] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[34] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,35", (byte) 104);
                 if (var2 != null) {
-                  c.field_k[35] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[35] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,36", (byte) 85);
                 if (null != var2) {
-                  c.field_k[36] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[36] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,37", (byte) 76);
                 if (var2 != null) {
-                  c.field_k[37] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[37] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,38", (byte) 93);
                 if (var2 != null) {
-                  c.field_k[38] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[38] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,39", (byte) 88);
                 if (null != var2) {
-                  c.field_k[39] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[39] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,40", (byte) 95);
                 if (null != var2) {
-                  c.field_k[40] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[40] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,41", (byte) 73);
                 if (var2 != null) {
-                  c.field_k[41] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[41] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,42", (byte) 78);
                 if (var2 != null) {
-                  c.field_k[42] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[42] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,43", (byte) 107);
                 if (null != var2) {
-                  c.field_k[43] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[43] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,44", (byte) 106);
                 if (var2 != null) {
-                  c.field_k[44] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[44] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,45", (byte) 125);
                 if (null != var2) {
-                  c.field_k[45] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[45] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,46", (byte) 103);
                 if (var2 != null) {
-                  c.field_k[46] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[46] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,47", (byte) 110);
                 if (var2 != null) {
-                  c.field_k[47] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[47] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,48", (byte) 110);
                 if (null != var2) {
-                  c.field_k[48] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[48] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,49", (byte) 85);
                 if (null != var2) {
-                  c.field_k[49] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[49] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,50", (byte) 109);
                 if (var2 != null) {
-                  c.field_k[50] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[50] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,51", (byte) 75);
                 if (var2 != null) {
-                  c.field_k[51] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[51] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,52", (byte) 100);
                 if (var2 != null) {
-                  c.field_k[52] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[52] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,53", (byte) 98);
                 if (var2 != null) {
-                  c.field_k[53] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[53] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("STATUS_EFFECTS_DESC,54", (byte) 93);
                 if (var2 != null) {
-                  c.field_k[54] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  HoveringStatusVisual.field_k[54] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("TILE_NAMES,0", (byte) 108);
                 if (null != var2) {

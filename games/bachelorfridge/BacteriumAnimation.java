@@ -96,7 +96,7 @@ class BacteriumAnimation extends IntrusiveNode {
             stackIn_12_3 = 4 + TextureCubicCurve.field_j + 40;
           }
           ((UiComponent) (Object) stackIn_11_0).setBounds(stackIn_11_1, stackIn_11_2, -stackIn_12_3 + ByteStorage.field_f.field_sb, 0, rg.field_h + 2);
-          ut.field_q.setBounds(18, 31407, 42 + TextureCubicCurve.field_j, -40 + (ByteStorage.field_f.field_sb - TextureCubicCurve.field_j - 2), rg.field_h + 2);
+          DirectionalCreatureParticleSweep.field_q.setBounds(18, 31407, 42 + TextureCubicCurve.field_j, -40 + (ByteStorage.field_f.field_sb - TextureCubicCurve.field_j - 2), rg.field_h + 2);
           SnowEvent.field_q.layoutVerticalScrollPane((byte) -58, -2 + (ByteStorage.field_f.field_p - (rg.field_h + 20)), 0, 22 + rg.field_h, ByteStorage.field_f.field_sb, TextureCubicCurve.field_j, 2);
           jj.field_wb.setBounds(40, 31407, DisableMoveSlotEffect.field_i.field_sb, 0, -40 + DisableMoveSlotEffect.field_i.field_p);
           GzipDecompressor.field_a.setBounds(30, 31407, ho.field_g.field_sb, 0, 0);
@@ -124,9 +124,9 @@ class BacteriumAnimation extends IntrusiveNode {
               !(bma.field_u <= 1))) {
               if (!param0 &&
                 3 == var6) {
-                var14 = pka.field_b[var6];
+                var14 = LinkWidgetRenderer.field_b[var6];
                 var7_ref_sna = var14;
-                pka.field_b[var6].field_p = 0;
+                LinkWidgetRenderer.field_b[var6].field_p = 0;
                 var14.field_sb = 0;
                 for (var8_int = 0; gd.field_n[var6].length > var8_int; var8_int++) {
                   stackIn_33_0 = null;
@@ -139,8 +139,8 @@ class BacteriumAnimation extends IntrusiveNode {
                 }
               } else if (param0 &&
                 var6 == 0) {
-                var7_ref_sna = pka.field_b[var6];
-                pka.field_b[var6].field_p = 0;
+                var7_ref_sna = LinkWidgetRenderer.field_b[var6];
+                LinkWidgetRenderer.field_b[var6].field_p = 0;
                 var7_ref_sna.field_sb = 0;
                 for (var8_int = 0; var8_int < gd.field_n[var6].length; var8_int++) {
                   if (null != gd.field_n[var6][var8_int]) {
@@ -165,8 +165,8 @@ class BacteriumAnimation extends IntrusiveNode {
                 }
                 var7 = stackIn_57_0;
                 if (var7 != 0) {
-                  var8 = pka.field_b[var6];
-                  pka.field_b[var6].field_p = 0;
+                  var8 = LinkWidgetRenderer.field_b[var6];
+                  LinkWidgetRenderer.field_b[var6].field_p = 0;
                   var8.field_sb = 0;
                   var15 = 0;
                   var9 = var15;
@@ -179,7 +179,7 @@ class BacteriumAnimation extends IntrusiveNode {
                     var15++;
                   }
                 } else {
-                  pka.field_b[var6].setBounds(var3, 31407, 103, 5, var5);
+                  LinkWidgetRenderer.field_b[var6].setBounds(var3, 31407, 103, 5, var5);
                   var8_int = 110;
                   if (!param0) {
                     if (null != gd.field_n[var6][0]) {

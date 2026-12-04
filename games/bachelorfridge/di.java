@@ -89,10 +89,10 @@ final class di extends pu {
           return true;
         }
         if (TextureRectangle.field_j.tryLoadGroupByName("benefits", 20637)) {
-          ChangeCreatureStatOrHealthEffect.field_l = hca.a("benefits", TextureRectangle.field_j, param0 ^ -90, "members_benefits_borders");
-          st.field_c = hca.a("benefits", TextureRectangle.field_j, 101, "members_benefits_price");
-          f.field_c = hca.a("benefits", TextureRectangle.field_j, param0 - 167, "members_benefits_logo");
-          PlayerContextMenu.field_l = gw.a("benefits", "members_benefits_screenshots", TextureRectangle.field_j, param0 - 143);
+          ChangeCreatureStatOrHealthEffect.field_l = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", TextureRectangle.field_j, param0 ^ -90, "members_benefits_borders");
+          st.field_c = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", TextureRectangle.field_j, 101, "members_benefits_price");
+          f.field_c = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", TextureRectangle.field_j, param0 - 167, "members_benefits_logo");
+          PlayerContextMenu.field_l = CubicBezierCurve.loadRgbSpriteFramesByName("benefits", "members_benefits_screenshots", TextureRectangle.field_j, param0 - 143);
           EventEffect.a(EdgeDetectOperator.field_k, -84, ChangeCreatureStatOrHealthEffect.field_l);
           gd.a(param0, -2400, 40, (byte) -85, st.field_c, 16744576, 80, 2, LinkTextWidget.field_D, 80, 15);
           ResetAnimation.a(3, PlayerContextMenu.field_l);

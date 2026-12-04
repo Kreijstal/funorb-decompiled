@@ -51,7 +51,7 @@ abstract class CreatureOrder extends IntrusiveNode {
         return var1.name;
     }
 
-    void a(int param0, PacketBuffer param1) {
+    void writeOrderPayload(int param0, PacketBuffer param1) {
         try {
           int var3_int = 34 % ((param0 - 61) / 53);
         } catch (RuntimeException runtimeException) {

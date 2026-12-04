@@ -27,7 +27,7 @@ final class BananarangAnimation extends EventAnimation {
     static byte[][] field_P;
 
     final static void e(int param0) {
-        bn.field_h = null;
+        GreenTileParticleEffect.field_h = null;
         FlySpecial.field_p = null;
         GameMenuScreen.field_d = null;
         a.field_n = null;
@@ -68,7 +68,7 @@ final class BananarangAnimation extends EventAnimation {
           InvincibleSpecial.field_p = null;
           TeleportAnimation.field_v = null;
           DisableAnimation.field_v = null;
-          bn.field_i = null;
+          GreenTileParticleEffect.field_i = null;
           RefreshingAnimation.field_v = null;
           mq.field_b = null;
           wja.field_l = null;
@@ -101,7 +101,7 @@ final class BananarangAnimation extends EventAnimation {
         InvincibleSpecial.field_p = null;
         TeleportAnimation.field_v = null;
         DisableAnimation.field_v = null;
-        bn.field_i = null;
+        GreenTileParticleEffect.field_i = null;
         RefreshingAnimation.field_v = null;
         mq.field_b = null;
         wja.field_l = null;

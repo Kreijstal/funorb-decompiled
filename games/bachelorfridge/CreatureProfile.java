@@ -412,7 +412,7 @@ class CreatureProfile extends IntrusiveNode {
         return new CreatureSpriteRenderer(var7[var3[0]], var7[var3[1]], var7[var3[2]], var7[var3[3]], var7[var3[4]], var7[var3[5]], var7[var3[6]], var7[var3[7]], var7[var3[8]], var7[var3[9]], var7[var3[10]]);
     }
 
-    final boolean tryUnlockAbilityWithFood(byte param0, pd param1, int param2) {
+    final boolean tryUnlockAbilityWithFood(byte param0, CreatureTableEntry param1, int param2) {
         RuntimeException stackIn_30_0 = null;
         StringBuilder stackIn_30_1 = null;
         String stackIn_31_2 = null;

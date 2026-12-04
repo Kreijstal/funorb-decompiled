@@ -46,7 +46,7 @@ final class FlirtAnimation extends EventAnimation {
     final static boolean canPollAccountLoginFlow(int param0) {
         if (param0 != 11154) {
           FlirtAnimation.canPollAccountLoginFlow(122);
-          if (jv.field_j < 10) {
+          if (DirectionalCreatureParticleBurst.field_j < 10) {
             return false;
           }
           if (!qo.field_c) {
@@ -54,7 +54,7 @@ final class FlirtAnimation extends EventAnimation {
           }
           return false;
         }
-        if (jv.field_j < 10) {
+        if (DirectionalCreatureParticleBurst.field_j < 10) {
           return false;
         }
         if (!qo.field_c) {
@@ -108,7 +108,7 @@ final class FlirtAnimation extends EventAnimation {
         UiComponent.field_fb = null;
         OhNoEvent.d(34);
         au.field_b = true;
-        bf.field_f = false;
+        MatchResultCreatureEntry.field_f = false;
         sia.field_h = true;
         kaa.field_m = -3;
         if (param0 < -64) {

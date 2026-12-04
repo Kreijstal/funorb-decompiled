@@ -10,11 +10,11 @@ final class SauceOfFlameAnimation extends EventAnimation {
 
     final static void a(boolean param0, int param1, ResourceArchive param2, ResourceArchive param3, ResourceArchive param4) {
         try {
-          ut.field_m = MovementAnimation.createAccountNameValidation("", -203);
+          DirectionalCreatureParticleSweep.field_m = MovementAnimation.createAccountNameValidation("", -203);
           if (param1 != -12472) {
             SauceOfFlameAnimation.releaseStatics((byte) -127);
           }
-          ut.field_m.setValidationResponse(false, param1 ^ -1537021683);
+          DirectionalCreatureParticleSweep.field_m.setValidationResponse(false, param1 ^ -1537021683);
           StampedeAnimation.a(param2, param3, 111, param4);
           TextureLine.b((byte) 113);
           FridgeScreen.field_p = GameClock.field_a;
@@ -111,7 +111,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
         while (var3 != null) {
           var4 = var3.target.resolveCreatureView(-27449, this.screen);
           this.addChild(27799, new ActorAnimation(this.screen, var4));
-          this.addChild(27799, new cb(var4, 6));
+          this.addChild(27799, new TimedCreaturePoseAnimation(var4, 6));
           this.addChild(27799, new TileEffectAnimation(new ip(this.screen, var4.field_s.tileX, var4.field_s.tileY)));
           this.addChild(27799, new TileEffectAnimation(new oia(this.screen, var4.field_s.tileX, var4.field_s.tileY)));
           var3.apply(var6, this.screen.field_h, 12);

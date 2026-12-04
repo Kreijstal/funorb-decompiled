@@ -19,7 +19,7 @@ final class CreatureType {
     int[] field_l;
     si field_k;
 
-    final int findAbilitySlotForFood(pd param0, int param1, boolean[] param2) {
+    final int findAbilitySlotForFood(CreatureTableEntry param0, int param1, boolean[] param2) {
         int var4_int = 0;
         int stackIn_12_0 = 0;
         int stackIn_15_0 = 0;
@@ -75,7 +75,7 @@ final class CreatureType {
         }
     }
 
-    final int findUnlockBranchForFood(int param0, pd param1, boolean[] param2) {
+    final int findUnlockBranchForFood(int param0, CreatureTableEntry param1, boolean[] param2) {
         int stackIn_4_0 = 0;
         int stackIn_8_0 = 0;
         int stackIn_17_0 = 0;
@@ -142,7 +142,7 @@ final class CreatureType {
           }
           if (param0 < 2) {
             var5 = (boolean[]) null;
-            this.findUnlockBranchForFood(-53, (pd) null, (boolean[]) null);
+            this.findUnlockBranchForFood(-53, (CreatureTableEntry) null, (boolean[]) null);
           }
           stackIn_41_0 = -1;
           return stackIn_41_0;

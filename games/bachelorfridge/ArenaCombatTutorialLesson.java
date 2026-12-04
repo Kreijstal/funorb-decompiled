@@ -31,7 +31,7 @@ final class ArenaCombatTutorialLesson extends TutorialLesson {
         RuntimeException decompiledCaughtException = null;
         try {
           if (2 == this.field_e) {
-            vg.a(sia.field_j, 8640, 22997, 48000, 4096, 1120, 4096, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
+            MatchResultBattleUpdate.a(sia.field_j, 8640, 22997, 48000, 4096, 1120, 4096, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
           }
           if (param0 > 103) {
             return;

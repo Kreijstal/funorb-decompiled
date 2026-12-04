@@ -4,17 +4,17 @@
 final class SuperSpeedAllSpecial extends SpecialOrder {
     static String field_p;
 
-    final static hba a(PacketBuffer param0, int param1, byte param2) {
+    final static TargetedAttackEvent a(PacketBuffer param0, int param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
-        hba stackIn_1_0 = null;
+        TargetedAttackEvent stackIn_1_0 = null;
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 116 % ((param2 - 31) / 60);
-          stackIn_1_0 = new hba(param1, param0);
+          stackIn_1_0 = new TargetedAttackEvent(param1, param0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

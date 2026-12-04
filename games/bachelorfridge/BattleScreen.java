@@ -184,7 +184,7 @@ final class BattleScreen extends dfa {
                   if (!var10.field_f.field_u.field_e) {
                     continue;
                   }
-                  var10.b(false);
+                  var10.restoreCreatureRestingPose(false);
                 }
               }
             }
@@ -1381,7 +1381,7 @@ final class BattleScreen extends dfa {
           param0.field_s.applyTerrainEffects(var15, -122);
           if (var5 != 0) {
             if (var6 != 0) {
-              var7 = new bn(this, param0.field_s.tileX, param0.field_s.tileY);
+              var7 = new GreenTileParticleEffect(this, param0.field_s.tileX, param0.field_s.tileY);
               var8_ref_ek = new DamagePopupAnimation(this, param0, -30);
               this.field_j.addLast(var8_ref_ek, true);
             } else {
@@ -2604,7 +2604,7 @@ final class BattleScreen extends dfa {
               if (var7 != null) {
                 var7.field_l = false;
                 if (var7.field_s.hp > 0) {
-                  var7.b(false);
+                  var7.restoreCreatureRestingPose(false);
                 }
               }
             }

@@ -20,7 +20,7 @@ abstract class IndexedSpriteState {
         }
         lr.field_k = new String[35];
         lr.field_k[23] = SuperSpeedAnimation.field_x;
-        lr.field_k[2] = wk.field_i;
+        lr.field_k[2] = QuickChatPhraseArchive.field_i;
         lr.field_k[21] = BananarangSpecial.field_t;
         lr.field_k[5] = ll.field_l;
         lr.field_k[6] = GasCloudEvent.field_t;

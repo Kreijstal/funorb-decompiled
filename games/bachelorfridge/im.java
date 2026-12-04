@@ -20,16 +20,16 @@ final class im {
         int var7;
         int var6Lifetime1;
         int var7Lifetime1;
-        MusicPatchEnvelope.field_a[ut.field_l] = param0;
-        EmbossOperator.field_k[ut.field_l] = ut.field_l;
-        gk.field_a[ut.field_l] = param1;
+        MusicPatchEnvelope.field_a[DirectionalCreatureParticleSweep.field_l] = param0;
+        EmbossOperator.field_k[DirectionalCreatureParticleSweep.field_l] = DirectionalCreatureParticleSweep.field_l;
+        gk.field_a[DirectionalCreatureParticleSweep.field_l] = param1;
         if (param1 >= waa.field_a) {
           if (HslAdjustOperator.field_u < param1) {
             AccountRequestState.field_c = param1;
           }
-          mba.field_a[ut.field_l] = param5;
-          BattleResultsTutorialLesson.field_o[ut.field_l] = param4;
-          ContentTransitionDialog.field_X[ut.field_l] = param2;
+          mba.field_a[DirectionalCreatureParticleSweep.field_l] = param5;
+          BattleResultsTutorialLesson.field_o[DirectionalCreatureParticleSweep.field_l] = param4;
+          ContentTransitionDialog.field_X[DirectionalCreatureParticleSweep.field_l] = param2;
           var6 = param4 + param5 + param2;
           if (var6 != 0) {
             stackIn_34_0 = 1000 * param5 / var6;
@@ -37,14 +37,14 @@ final class im {
             stackIn_34_0 = 0;
           }
           var7 = stackIn_34_0;
-          uc.field_k[ut.field_l] = var7;
+          uc.field_k[DirectionalCreatureParticleSweep.field_l] = var7;
           if (var7 < ScavengerSpecial.field_r) {
             ScavengerSpecial.field_r = var7;
           }
           if (param3) {
             im.a(-109, 3, 88, true, 30, 109);
           }
-          ut.field_l = ut.field_l + 1;
+          DirectionalCreatureParticleSweep.field_l = DirectionalCreatureParticleSweep.field_l + 1;
           if (var7 > AccountRequestState.field_c) {
             AccountRequestState.field_c = var7;
           }
@@ -54,9 +54,9 @@ final class im {
         if (HslAdjustOperator.field_u < param1) {
           AccountRequestState.field_c = param1;
         }
-        mba.field_a[ut.field_l] = param5;
-        BattleResultsTutorialLesson.field_o[ut.field_l] = param4;
-        ContentTransitionDialog.field_X[ut.field_l] = param2;
+        mba.field_a[DirectionalCreatureParticleSweep.field_l] = param5;
+        BattleResultsTutorialLesson.field_o[DirectionalCreatureParticleSweep.field_l] = param4;
+        ContentTransitionDialog.field_X[DirectionalCreatureParticleSweep.field_l] = param2;
         var6Lifetime1 = param4 + param5 + param2;
         if (var6Lifetime1 != 0) {
           stackIn_7_0 = 1000 * param5 / var6Lifetime1;
@@ -64,14 +64,14 @@ final class im {
           stackIn_7_0 = 0;
         }
         var7Lifetime1 = stackIn_7_0;
-        uc.field_k[ut.field_l] = var7Lifetime1;
+        uc.field_k[DirectionalCreatureParticleSweep.field_l] = var7Lifetime1;
         if (var7Lifetime1 < ScavengerSpecial.field_r) {
           ScavengerSpecial.field_r = var7Lifetime1;
         }
         if (param3) {
           im.a(-109, 3, 88, true, 30, 109);
         }
-        ut.field_l = ut.field_l + 1;
+        DirectionalCreatureParticleSweep.field_l = DirectionalCreatureParticleSweep.field_l + 1;
         if (var7Lifetime1 > AccountRequestState.field_c) {
           AccountRequestState.field_c = var7Lifetime1;
         }

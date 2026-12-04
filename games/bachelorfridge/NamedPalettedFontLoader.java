@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jr {
+final class NamedPalettedFontLoader {
     static String field_a;
 
     public static void releaseStatics(int param0) {
@@ -9,7 +9,7 @@ final class jr {
         int var1 = 33 % ((-32 - param0) / 54);
     }
 
-    final static PalettedBitmapFont a(String param0, byte param1, ResourceArchive param2, String param3, ResourceArchive param4) {
+    final static PalettedBitmapFont loadNamedPalettedBitmapFont(String param0, byte param1, ResourceArchive param2, String param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -32,7 +32,7 @@ final class jr {
             return stackIn_2_0;
           }
           var6 = param2.getFileId((byte) 6, var5_int, param3);
-          stackIn_4_0 = AirstrikeAnimation.a((byte) -105, var6, var5_int, param4, param2);
+          stackIn_4_0 = AirstrikeAnimation.loadPalettedFontById((byte) -105, var6, var5_int, param4, param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -16,7 +16,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
         }
     }
 
-    final static String[] a(int param0, char param1, String param2) {
+    final static String[] splitOnCharacter(int param0, char param1, String param2) {
         int var7 = 0;
         int incrementValue$1 = 0;
         int var3_int = 0;
@@ -91,7 +91,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
           DirectionalCreatureSpriteReveal.field_m.processInput(true, LoginIdentifierType.field_e, RichTextLayout.field_q, param0 ^ 6380);
           DirectionalCreatureSpriteReveal.field_m.advanceDialogs(0);
           while (kaa.b(127)) {
-            DirectionalCreatureSpriteReveal.field_m.processKeyInput(dla.field_j, (byte) 7, gf.field_k);
+            DirectionalCreatureSpriteReveal.field_m.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, gf.field_k);
           }
           if (TBomberEvent.field_r != -1) {
             var1_int = TBomberEvent.field_r;
@@ -107,7 +107,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
-          if (!ut.field_m.hasValidationResponse(false)) {
+          if (!DirectionalCreatureParticleSweep.field_m.hasValidationResponse(false)) {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }

@@ -113,22 +113,22 @@ final class DiveBomberAnimation extends EventAnimation {
 
     final static void b(boolean param0) {
         if (!ChangeAllCreaturesHealthEffect.d((byte) 54) &&
-          bf.field_h[CreatureType.field_n] != null) {
-          bf.field_h[CreatureType.field_n].drawTutorialHighlights((byte) 106);
+          MatchResultCreatureEntry.field_h[CreatureType.field_n] != null) {
+          MatchResultCreatureEntry.field_h[CreatureType.field_n].drawTutorialHighlights((byte) 106);
         }
         if (!param0) {
           field_x = 109;
         }
         if (null != mn.field_l &&
           ua.field_b) {
-          mn.field_l.a((byte) 19);
+          mn.field_l.drawBoardMessagePanel((byte) 19);
         }
         if (!ChangeAllCreaturesHealthEffect.d((byte) 81)) {
-          if (!bf.field_h[CreatureType.field_n].field_i) {
-            ImageProducerRasterBuffer.field_h.a((byte) 19);
+          if (!MatchResultCreatureEntry.field_h[CreatureType.field_n].field_i) {
+            ImageProducerRasterBuffer.field_h.drawBoardMessagePanel((byte) 19);
           }
-          if (bf.field_h[CreatureType.field_n] != null) {
-            bf.field_h[CreatureType.field_n].drawTutorialHighlights((byte) 113);
+          if (MatchResultCreatureEntry.field_h[CreatureType.field_n] != null) {
+            MatchResultCreatureEntry.field_h[CreatureType.field_n].drawTutorialHighlights((byte) 113);
           }
         }
     }

@@ -17,7 +17,7 @@ final class ala {
 
     final static void a(int param0, MusicTrack param1) {
         try {
-          pka.a(param1, true, (byte) 73);
+          LinkWidgetRenderer.a(param1, true, (byte) 73);
           if (param0 != 26219) {
             ala.releaseStatics(101);
           }

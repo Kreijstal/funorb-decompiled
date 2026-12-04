@@ -190,7 +190,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         this.field_D.setFieldValidator(7, new AgeValidator(this.field_D));
         this.field_L.field_z = false;
         this.field_L.renderer = (WidgetRenderer) ((Object) new ff());
-        this.field_M.renderer = (WidgetRenderer) ((Object) new pka());
+        this.field_M.renderer = (WidgetRenderer) ((Object) new LinkWidgetRenderer());
         this.field_C.renderer = (WidgetRenderer) ((Object) new oka(10000536));
         oka dupTemp$0 = new oka(10000536);
         this.field_K.renderer = (WidgetRenderer) ((Object) dupTemp$0);

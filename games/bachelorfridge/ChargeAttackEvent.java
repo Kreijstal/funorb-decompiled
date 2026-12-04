@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ce extends AttackEvent {
+final class ChargeAttackEvent extends AttackEvent {
     static int field_t;
     static int[][] field_w;
     int field_v;
@@ -11,7 +11,7 @@ final class ce extends AttackEvent {
     static boolean field_y;
     static int[] field_u;
 
-    ce(int param0, CreatureRef param1, int param2, boolean param3, boolean param4, boolean param5, int param6) {
+    ChargeAttackEvent(int param0, CreatureRef param1, int param2, boolean param3, boolean param4, boolean param5, int param6) {
         super(param0, param1, param2, param6, param3, param4, param5);
         try {
           this.field_v = param6;
@@ -20,7 +20,7 @@ final class ce extends AttackEvent {
         }
     }
 
-    ce(int param0, PacketBuffer param1) {
+    ChargeAttackEvent(int param0, PacketBuffer param1) {
         super(param0, param1);
         RuntimeException var3 = null;
         RuntimeException stackIn_7_0 = null;
@@ -58,14 +58,14 @@ final class ce extends AttackEvent {
     final AnimationNode createAnimation(int param0, BattleScreen param1) {
         RuntimeException var3 = null;
         AnimationNode stackIn_2_0 = null;
-        rja stackIn_4_0 = null;
+        ChargeAttackAnimation stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 5) {
-            stackIn_4_0 = new rja(param1, this);
+            stackIn_4_0 = new ChargeAttackAnimation(param1, this);
             return (AnimationNode) ((Object) stackIn_4_0);
           }
           stackIn_2_0 = (AnimationNode) null;
@@ -164,7 +164,7 @@ final class ce extends AttackEvent {
               var4.field_u == 46) {
               var5 = 1;
             }
-            var6 = ShuffleAnimation.a(this.field_q, (byte) 25, var3.tileY, var5 != 0, this.field_v, var3, var3.tileX, param0);
+            var6 = ShuffleAnimation.findValidChargeDistance(this.field_q, (byte) 25, var3.tileY, var5 != 0, this.field_v, var3, var3.tileX, param0);
             this.field_v = var6;
             var3.moveInDirection(param1, this.field_v, this.field_q);
             super.apply(param0, false);
@@ -209,7 +209,7 @@ final class ce extends AttackEvent {
           var2_int = param0.getGroupId("", false);
           if (param1 != 15) {
             var10 = (String) null;
-            ce.a(false, -81, -123, (String) null, 28, false);
+            ChargeAttackEvent.a(false, -81, -123, (String) null, 28, false);
           }
           var3 = new ika(param0.getFileByName((byte) 123, "", "manifest"));
           BananarangEvent.field_u = var3.field_c;
@@ -258,7 +258,7 @@ final class ce extends AttackEvent {
         try {
           if (param0 >= -12) {
             var4 = (String) null;
-            ce.a(false, -33, 20, (String) null, -110, true);
+            ChargeAttackEvent.a(false, -33, 20, (String) null, -110, true);
           }
           super.writeEventData((byte) -95, param1);
           if (this.field_n) {

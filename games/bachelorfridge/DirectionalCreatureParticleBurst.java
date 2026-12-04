@@ -3,14 +3,14 @@
  */
 import java.util.*;
 
-final class jv extends CreatureOverlayEffect {
+final class DirectionalCreatureParticleBurst extends CreatureOverlayEffect {
     static String field_m;
     static UiComponent field_i;
     private int field_k;
     static int field_j;
     private IntrusiveDeque field_l;
 
-    jv(BattleScreen param0, CreatureActor param1, int param2) {
+    DirectionalCreatureParticleBurst(BattleScreen param0, CreatureActor param1, int param2) {
         super(param0, param1);
         try {
           this.field_k = param2;

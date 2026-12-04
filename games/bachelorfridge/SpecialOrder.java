@@ -19,7 +19,7 @@ class SpecialOrder extends CreatureOrder {
         }
     }
 
-    final void a(int param0, PacketBuffer param1) {
+    final void writeOrderPayload(int param0, PacketBuffer param1) {
         try {
           if (this.a(-4)) {
             FlirtAnimation.a(this.field_j, 111, param1);

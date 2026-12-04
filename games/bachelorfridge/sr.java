@@ -113,7 +113,7 @@ final class sr {
               }
             }
             PlaceCreatureEffect.field_j.field_u = true;
-            if (!ce.field_y) {
+            if (!ChargeAttackEvent.field_y) {
               stackIn_40_0 = PlaceCreatureEffect.field_j;
               if (var8 != 0) {
                 stackIn_41_1 = bg.field_m;
@@ -182,7 +182,7 @@ final class sr {
               jj.field_wb.field_u = false;
               field_b.field_Z = ShieldEvent.field_q;
               if (var8 != 0) {
-                stackIn_30_0 = wk.field_e;
+                stackIn_30_0 = QuickChatPhraseArchive.field_e;
               } else {
                 stackIn_30_0 = WeaveOperator.field_p;
               }
@@ -224,7 +224,7 @@ final class sr {
               HslAdjustOperator.b(-22908, param2);
             }
             if (PlaceCreatureEffect.field_j.field_R != 0) {
-              if (ce.field_y) {
+              if (ChargeAttackEvent.field_y) {
                 TBomberSpecial.a(54, param2);
               } else {
                 HomingMissileSpecial.a(param2, (byte) -124);

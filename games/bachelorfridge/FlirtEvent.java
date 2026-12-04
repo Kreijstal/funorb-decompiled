@@ -28,7 +28,7 @@ final class FlirtEvent extends SpecialEvent {
         try {
           EffectBatch.field_n = null;
           SnowAnimation.field_w = null;
-          ce.field_y = false;
+          ChargeAttackEvent.field_y = false;
           if (null != aa.field_l) {
             aa.field_l.clear(116);
             aa.field_l = null;

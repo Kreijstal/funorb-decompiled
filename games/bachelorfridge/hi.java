@@ -15,7 +15,7 @@ final class hi {
         try {
           var1 = TextLayout.field_e;
           synchronized (var1) {
-            ce.field_x = ce.field_x + 1;
+            ChargeAttackEvent.field_x = ChargeAttackEvent.field_x + 1;
             DefaultWidgetRenderer.field_q = HazmatEvent.field_s;
             if (param0 < 82) {
               return;

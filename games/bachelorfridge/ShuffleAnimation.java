@@ -199,7 +199,7 @@ final class ShuffleAnimation extends EventAnimation {
           var14.field_a.a(0, false, var3, 0, var4);
           if (param1 > -43) {
             var5 = (BattleState) null;
-            ShuffleAnimation.a(45, (byte) 61, 72, false, 85, (BattleCreature) null, 59, (BattleState) null);
+            ShuffleAnimation.findValidChargeDistance(45, (byte) 61, 72, false, 85, (BattleCreature) null, 59, (BattleState) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -248,7 +248,7 @@ final class ShuffleAnimation extends EventAnimation {
         return gk.field_e;
     }
 
-    final static int a(int param0, byte param1, int param2, boolean param3, int param4, BattleCreature param5, int param6, BattleState param7) {
+    final static int findValidChargeDistance(int param0, byte param1, int param2, boolean param3, int param4, BattleCreature param5, int param6, BattleState param7) {
         int stackIn_32_0 = 0;
         RuntimeException stackIn_35_0 = null;
         StringBuilder stackIn_35_1 = null;

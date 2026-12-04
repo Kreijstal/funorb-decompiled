@@ -17,7 +17,7 @@ final class WidgetRenderStyle {
           WidgetRenderStyle.getChatMessageColor(false, (gs) null);
         }
         if (AlphaWidgetContainer.field_I) {
-          return ao.field_d.processKeyInput(dla.field_j, (byte) 7, gf.field_k);
+          return ao.field_d.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, gf.field_k);
         }
         if (MoveOrder.field_k) {
           return CachedRasterTextureProvider.a(93, param1, param0);
@@ -230,7 +230,7 @@ final class WidgetRenderStyle {
               }
               var2 = "tuhstatbut";
               var3 = (String) (JavaScriptBridge.callWithoutArguments(param1, "getcookies", (byte) 64));
-              var4 = RemoveDefeatedCreatureEffect.a(-1, ';', var3);
+              var4 = RemoveDefeatedCreatureEffect.splitOnCharacter(-1, ';', var3);
               for (var5 = 0; var4.length > var5; var5++) {
                 var6 = var4[var5].indexOf('=');
                 if (0 <= var6 &&

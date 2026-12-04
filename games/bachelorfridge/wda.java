@@ -79,7 +79,7 @@ final class wda {
             dupTemp$1 = new int[2][var5 * 4];
             var3.field_g = dupTemp$1;
             var7 = dupTemp$1;
-            var8 = ut.field_l;
+            var8 = DirectionalCreatureParticleSweep.field_l;
             var9 = 0;
             var10 = 0;
             while (var8 > var9) {

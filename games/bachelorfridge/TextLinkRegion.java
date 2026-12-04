@@ -77,13 +77,13 @@ final class TextLinkRegion extends IntrusiveNode {
             null != TBomberEvent.field_s &&
             TBomberEvent.field_s.ensureIndexLoaded(0) &&
             TBomberEvent.field_s.tryLoadGroupByName("benefits", 20637)) {
-            lm.field_b = hca.a("benefits", sha.field_l, 72, "headline");
-            ColoredTilePulseEffect.field_j = hca.a("benefits", sha.field_l, -71, "blurbpane");
-            HomingMissileAnimation.field_E = hca.a("benefits", sha.field_l, 126, "button");
-            ai.field_a = hca.a("benefits", sha.field_l, 87, "signup_text");
-            DisableAnimation.field_y = hca.a("benefits", sha.field_l, 106, "menu_text");
-            BacteriumHorizontalSlideAnimation.field_o = hca.a("benefits", sha.field_l, -115, "button_frame");
-            PizzaArenaTheme.field_h = hca.a("benefits", sha.field_l, 113, "arrow");
+            lm.field_b = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, 72, "headline");
+            ColoredTilePulseEffect.field_j = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, -71, "blurbpane");
+            HomingMissileAnimation.field_E = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, 126, "button");
+            ai.field_a = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, 87, "signup_text");
+            DisableAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, 106, "menu_text");
+            BacteriumHorizontalSlideAnimation.field_o = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, -115, "button_frame");
+            PizzaArenaTheme.field_h = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, 113, "arrow");
             ShuffleEvent.field_q = (BitmapFont) ((Object) ClamsSpecial.a("large_font", sha.field_l, -58, "benefits", TBomberEvent.field_s));
             MidiNoteMask.field_f = (BitmapFont) ((Object) ClamsSpecial.a("small_font", sha.field_l, 117, "benefits", TBomberEvent.field_s));
             var27 = SoftwareRasterizer.field_e;

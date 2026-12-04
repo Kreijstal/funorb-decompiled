@@ -69,15 +69,15 @@ final class rg extends IntrusiveNode {
         IntrusiveNode var2 = null;
         int var3 = 0;
         int var4 = 0;
-        cfa var5 = null;
+        CircleSectorRasterizer var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var4 = BachelorFridge.field_y;
         try {
-          var5 = (cfa) (IntrusiveDeque.field_d.beginForward((byte) 90));
+          var5 = (CircleSectorRasterizer) (IntrusiveDeque.field_d.beginForward((byte) 90));
           while (var5 != null) {
             RageAnimation.a(param1, var5, (byte) 102);
-            var5 = (cfa) (IntrusiveDeque.field_d.nextForward(0));
+            var5 = (CircleSectorRasterizer) (IntrusiveDeque.field_d.nextForward(0));
           }
           var2 = gs.field_l.beginForward((byte) 90);
           var3 = 17 / ((-41 - param0) / 59);

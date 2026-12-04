@@ -83,7 +83,7 @@ final class BrickPatternOperator extends TextureOperator {
         field_m = null;
     }
 
-    final static TextureRectangle a(int param0, PacketBuffer param1) {
+    final static TextureRectangle decodeTextureRectangle(int param0, PacketBuffer param1) {
         RuntimeException var2 = null;
         TextureRectangle stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -174,8 +174,8 @@ final class BrickPatternOperator extends TextureOperator {
         int var2_int = 0;
         RuntimeException var2 = null;
         BattleUpdate stackIn_2_0 = null;
-        ce stackIn_6_0 = null;
-        hba stackIn_10_0 = null;
+        ChargeAttackEvent stackIn_6_0 = null;
+        TargetedAttackEvent stackIn_10_0 = null;
         AttackEvent stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;

@@ -3,7 +3,7 @@
  */
 final class MoveCreatureEffect extends EventEffect {
     int field_i;
-    static du field_k;
+    static QuickChatParameterType field_k;
     static String field_j;
     int field_l;
 
@@ -23,7 +23,7 @@ final class MoveCreatureEffect extends EventEffect {
           TextInputWidget.field_E = qs.a(false, new PacketBuffer(param0));
           NumericDateInputWidget.field_P = new kga[TextInputWidget.field_E.length - 1];
           if (param1 != 22) {
-            field_k = (du) null;
+            field_k = (QuickChatParameterType) null;
           }
           for (var2_int = 1; TextInputWidget.field_E.length > var2_int; var2_int++) {
             var3 = vc.a(var2_int, 0, -16306);
@@ -52,7 +52,7 @@ final class MoveCreatureEffect extends EventEffect {
         field_k = null;
         field_j = null;
         if (param0 != -13) {
-          field_k = (du) null;
+          field_k = (QuickChatParameterType) null;
         }
     }
 
@@ -70,7 +70,7 @@ final class MoveCreatureEffect extends EventEffect {
 
     final void apply(BattleCreature param0, BattleState param1, int param2) {
         if (param2 != 12) {
-          field_k = (du) null;
+          field_k = (QuickChatParameterType) null;
         }
         BattleCreature var5 = this.target.resolveCreature(param2 ^ 30, param1);
         BattleCreature var4 = var5;
@@ -99,7 +99,7 @@ final class MoveCreatureEffect extends EventEffect {
     }
 
     static {
-        field_k = new du(2, 4, 4, 0);
+        field_k = new QuickChatParameterType(2, 4, 4, 0);
         field_j = "***Target blocked!***";
     }
 }

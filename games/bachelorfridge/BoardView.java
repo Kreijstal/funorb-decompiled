@@ -10,7 +10,7 @@ final class BoardView {
     private Sprite field_c;
     private Sprite field_E;
     private Sprite field_g;
-    bq[][] field_j;
+    BoardEdgeTile[][] field_j;
     private Sprite field_x;
     private Sprite field_n;
     private Sprite field_C;
@@ -691,7 +691,7 @@ final class BoardView {
                 var9 = var19.field_a - 14;
                 var10 = (int)((double)var5.field_j / (double)var6.field_t * 100.0);
                 SoftwareRasterizer.fillCircle(-14 + var8, var9, 13, 65793);
-                cfa.a(var10, 13574, 14.199999809265137f, var8 - 14, this.field_i.getTeamColor(var6.ownerIndex, 2271), var9);
+                CircleSectorRasterizer.fillCircularSector(var10, 13574, 14.199999809265137f, var8 - 14, this.field_i.getTeamColor(var6.ownerIndex, 2271), var9);
                 var11 = var6.field_t / 10;
                 var12 = 6.283185307179586 / (double)var11;
                 var14_double = 0.0;
@@ -993,8 +993,8 @@ final class BoardView {
         int var16 = 0;
         Sprite var17 = null;
         Object var18 = null;
-        gca var19 = null;
-        gca var19Lifetime1;
+        CreatureStatusVisual var19 = null;
+        CreatureStatusVisual var19Lifetime1;
         int var11Lifetime1;
         var18 = null;
         var16 = BachelorFridge.field_y;
@@ -1017,7 +1017,7 @@ final class BoardView {
           var7 = 32;
           var8 = param1.field_s;
           var9 = param1.field_f;
-          var10 = param1.e((byte) -121);
+          var10 = param1.getHoverBlend((byte) -121);
           if (0.0f != var10) {
             var11 = (int)((float)(via.sampleFixedPointSine(50 * ResourceArchive.field_b, (byte) 104) + 65536) * var10);
             var5 = var5 - (int)(var10 * 30.0f);
@@ -1038,10 +1038,10 @@ final class BoardView {
           if (param0 != 16429) {
             return;
           }
-          var19 = (gca) (param1.field_n.beginForward((byte) 90));
+          var19 = (CreatureStatusVisual) (param1.field_n.beginForward((byte) 90));
           while (var19 != null) {
-            var19.a(120 + var5, 76 + var4_int, (byte) -34);
-            var19 = (gca) (param1.field_n.nextForward(0));
+            var19.drawStatusGroundLayer(120 + var5, 76 + var4_int, (byte) -34);
+            var19 = (CreatureStatusVisual) (param1.field_n.nextForward(0));
           }
           if (0 < var6 &&
             var7 > 0) {
@@ -1071,10 +1071,10 @@ final class BoardView {
             var9.drawCreatureSpriteForTransform(0, 2048, 2048, (byte) 123, false, 255, var5, var4_int);
             AlternateUsernameCredentials.field_i = var15;
           }
-          var19Lifetime1 = (gca) (param1.field_n.beginForward((byte) 90));
+          var19Lifetime1 = (CreatureStatusVisual) (param1.field_n.beginForward((byte) 90));
           while (var19Lifetime1 != null) {
-            var19Lifetime1.a(120 + var5, (byte) 72, 76 + var4_int);
-            var19Lifetime1 = (gca) (param1.field_n.nextForward(0));
+            var19Lifetime1.drawStatusOverheadLayer(120 + var5, (byte) 72, 76 + var4_int);
+            var19Lifetime1 = (CreatureStatusVisual) (param1.field_n.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1864,7 +1864,7 @@ final class BoardView {
         if (this.field_d > 0) {
           var28 = this.getTileScreenPosition(-3, (byte) -97, (this.field_i.field_h.width >> 1) - 1);
           var6 = var28;
-          du.field_b.draw(-42 + var28.field_c, -this.field_d + 106 + var28.field_a);
+          QuickChatParameterType.field_b.draw(-42 + var28.field_c, -this.field_d + 106 + var28.field_a);
           var7Lifetime1 = var3;
           if (CreatureProfileDialog.field_p != -1) {
             var7Lifetime1 = -6 + (6 * CreatureProfileDialog.field_p / 640 + 6 * gd.field_m / 480);
@@ -2597,10 +2597,10 @@ final class BoardView {
           ProgressDialog.field_U.setAsRasterTarget((byte) 127);
           this.field_z = this.field_i.field_h.height;
           this.field_a = this.field_i.field_h.width;
-          this.field_j = new bq[this.field_a + 2][2 + this.field_z];
+          this.field_j = new BoardEdgeTile[this.field_a + 2][2 + this.field_z];
           for (var2_int = 0; this.field_a + 2 > var2_int; var2_int++) {
             for (var3 = 0; var3 < 2 + this.field_z; var3++) {
-              this.field_j[var2_int][var3] = new bq(0);
+              this.field_j[var2_int][var3] = new BoardEdgeTile(0);
             }
           }
           this.rebuildInitialTerrainCornerMasks(true);

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rja extends mv {
+final class ChargeAttackAnimation extends CreatureAttackAnimation {
     private BattleScreen field_p;
-    private ce field_q;
+    private ChargeAttackEvent field_q;
     static int field_o;
 
-    final void d(int param0) {
+    final void finishAttackAnimation(int param0) {
         if (param0 < 16) {
-          rja.a(-101, 125, -52);
+          ChargeAttackAnimation.a(-101, 125, -52);
         }
     }
 
@@ -24,7 +24,7 @@ final class rja extends mv {
         }
     }
 
-    rja(BattleScreen param0, ce param1) {
+    ChargeAttackAnimation(BattleScreen param0, ChargeAttackEvent param1) {
         super(param0, param1);
         CreatureActor var3 = null;
         CreatureActor var5 = null;
@@ -50,7 +50,7 @@ final class rja extends mv {
           } else {
             if (!this.field_q.field_n) {
               al.a(109, this.field_q.moveId);
-              this.f(-120);
+              this.highlightAttackArea(-120);
             } else {
               var5.queueFloatingCreatureText(16761024, 110, PerlinNoiseOperator.field_o);
             }

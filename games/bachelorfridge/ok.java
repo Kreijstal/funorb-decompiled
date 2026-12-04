@@ -87,11 +87,11 @@ final class ok extends UiComponent {
           return 0;
         }
         if (param1 == -26684) {
-          return vla.a(-64, var2);
+          return TimedAreaAttackAnimation.a(-64, var2);
         }
         CharSequence var3 = (CharSequence) null;
         ok.a((CharSequence) null, 'H', (byte) -6);
-        return vla.a(-64, var2);
+        return TimedAreaAttackAnimation.a(-64, var2);
     }
 
     final void a(byte param0, int param1, int param2, int param3) {

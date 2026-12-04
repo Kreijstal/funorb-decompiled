@@ -177,10 +177,10 @@ abstract class ArchiveNetworkClient {
             stackIn_13_0 = stackOut_12_0;
             if (var19 == 0) {
               if (stackIn_13_0) {
-                var12 = du.field_e[var9];
+                var12 = QuickChatParameterType.field_e[var9];
                 var13 = NoEffectSpecialEvent.field_s[var9];
-                var14 = -var12 + du.field_e[var10];
-                var15 = -var12 + du.field_e[var11];
+                var14 = -var12 + QuickChatParameterType.field_e[var10];
+                var15 = -var12 + QuickChatParameterType.field_e[var11];
                 var16 = -var13 + NoEffectSpecialEvent.field_s[var10];
                 var17 = -var13 + NoEffectSpecialEvent.field_s[var11];
               }

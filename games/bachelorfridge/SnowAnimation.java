@@ -103,9 +103,9 @@ final class SnowAnimation extends EventAnimation {
           var49 = tj.field_b[param4];
           var48 = var49;
           var39 = var48;
-          hba.a(param2, -param1 + param7, var39, 7, param7 - var11);
-          hba.a(param3, param7 - var11, var49, 7, param7 + var11);
-          hba.a(param2, param7 + var11, var49, 7, param1 + param7);
+          TargetedAttackEvent.a(param2, -param1 + param7, var39, 7, param7 - var11);
+          TargetedAttackEvent.a(param3, param7 - var11, var49, 7, param7 + var11);
+          TargetedAttackEvent.a(param2, param7 + var11, var49, 7, param1 + param7);
           while (true) {
             if (0 >= var9) {
               return;
@@ -160,18 +160,18 @@ final class SnowAnimation extends EventAnimation {
             var43 = var8_int + param7;
             var44 = param7 - var8_int;
             if (var40 == 0) {
-              hba.a(param2, var44, tj.field_b[var41], 7, var43);
-              hba.a(param2, var44, tj.field_b[var42], 7, var43);
+              TargetedAttackEvent.a(param2, var44, tj.field_b[var41], 7, var43);
+              TargetedAttackEvent.a(param2, var44, tj.field_b[var42], 7, var43);
               continue;
             }
             var45 = param7 + var10;
             var46 = -var10 + param7;
-            hba.a(param2, var44, tj.field_b[var41], 7, var46);
-            hba.a(param3, var46, tj.field_b[var41], 7, var45);
-            hba.a(param2, var45, tj.field_b[var41], 7, var43);
-            hba.a(param2, var44, tj.field_b[var42], 7, var46);
-            hba.a(param3, var46, tj.field_b[var42], 7, var45);
-            hba.a(param2, var45, tj.field_b[var42], 7, var43);
+            TargetedAttackEvent.a(param2, var44, tj.field_b[var41], 7, var46);
+            TargetedAttackEvent.a(param3, var46, tj.field_b[var41], 7, var45);
+            TargetedAttackEvent.a(param2, var45, tj.field_b[var41], 7, var43);
+            TargetedAttackEvent.a(param2, var44, tj.field_b[var42], 7, var46);
+            TargetedAttackEvent.a(param3, var46, tj.field_b[var42], 7, var45);
+            TargetedAttackEvent.a(param2, var45, tj.field_b[var42], 7, var43);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

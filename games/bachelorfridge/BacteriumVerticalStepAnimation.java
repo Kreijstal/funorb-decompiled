@@ -152,7 +152,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
         if (CreaturePartTransform.field_i) {
           oq.field_b.showConnectionFailure(2113632);
         } else {
-          var2 = rja.field_o;
+          var2 = ChargeAttackAnimation.field_o;
           if (0 < var2) {
             if (var2 != 1) {
               AnimationNode.field_i = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var2)}, ra.field_j);

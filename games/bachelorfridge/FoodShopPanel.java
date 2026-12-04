@@ -81,7 +81,7 @@ final class FoodShopPanel {
             if (var11 != 0) {
               if (!this.field_s.field_T ||
                 QuickChatCategoryArchive.field_b.children == null) {
-                gca.field_g.draw(410 + param0, 148);
+                CreatureStatusVisual.field_g.draw(410 + param0, 148);
                 kga.field_d.draw(param0 + 410, 138);
               } else {
                 kga.field_d.draw(param0 + 410, 138);
@@ -90,7 +90,7 @@ final class FoodShopPanel {
           } else {
             if (!this.field_s.field_T ||
               QuickChatCategoryArchive.field_b.children == null) {
-              gca.field_g.draw(410 + param0, 148);
+              CreatureStatusVisual.field_g.draw(410 + param0, 148);
               if (var11 != 0) {
                 kga.field_d.draw(param0 + 410, 138);
               }

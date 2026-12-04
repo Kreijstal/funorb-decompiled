@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pka implements WidgetRenderer {
+final class LinkWidgetRenderer implements WidgetRenderer {
     static UiComponent[] field_b;
     private int field_d;
     static boolean field_f;
@@ -58,7 +58,7 @@ final class pka implements WidgetRenderer {
             return;
           }
           var12 = (PacketBuffer) null;
-          pka.a((PacketBuffer) null, true);
+          LinkWidgetRenderer.decodeTextureLine((PacketBuffer) null, true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -74,7 +74,7 @@ final class pka implements WidgetRenderer {
         }
     }
 
-    final static TextureLine a(PacketBuffer param0, boolean param1) {
+    final static TextureLine decodeTextureLine(PacketBuffer param0, boolean param1) {
         RuntimeException var2 = null;
         TextureLine stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -106,7 +106,7 @@ final class pka implements WidgetRenderer {
           StripeOperator.a(-1, param0, param1, 256);
           if (param2 != 73) {
             PacketBuffer var4 = (PacketBuffer) null;
-            pka.a((PacketBuffer) null, false);
+            LinkWidgetRenderer.decodeTextureLine((PacketBuffer) null, false);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pka.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
@@ -137,13 +137,13 @@ final class pka implements WidgetRenderer {
         }
     }
 
-    public pka() {
+    public LinkWidgetRenderer() {
         this.field_d = 1;
         this.field_c = jca.field_a;
         this.field_e = 1;
     }
 
-    pka(BitmapFont param0, int param1, int param2) {
+    LinkWidgetRenderer(BitmapFont param0, int param1, int param2) {
         try {
           this.field_c = param0;
           this.field_e = param2;

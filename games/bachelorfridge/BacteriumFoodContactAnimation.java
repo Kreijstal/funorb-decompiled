@@ -143,7 +143,7 @@ final class BacteriumFoodContactAnimation extends BacteriumAnimation {
         }
     }
 
-    final static Sprite[] c(int param0) {
+    final static Sprite[] buildDecodedRgbSprites(int param0) {
         int var2 = 0;
         byte[] var4 = null;
         int[] var5 = null;

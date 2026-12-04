@@ -144,7 +144,7 @@ class SpriteSampleOperator extends TextureOperator {
           }
           var6 = stackIn_4_0;
           if (~PetAttackAnimation.field_w == param3) {
-            var7 = ut.a(db.field_b, 480, var11, RasterBuffer.field_a, 127);
+            var7 = DirectionalCreatureParticleSweep.a(db.field_b, 480, var11, RasterBuffer.field_a, 127);
             var8 = var7 + 3;
             gn.field_l = new int[var8];
             pt.field_a = new String[var8];
@@ -166,7 +166,7 @@ class SpriteSampleOperator extends TextureOperator {
             if (1 != PetAttackAnimation.field_w) {
               throw new IllegalArgumentException();
             }
-            var7 = ut.a(db.field_b, 480, var11, RasterBuffer.field_a, -118);
+            var7 = DirectionalCreatureParticleSweep.a(db.field_b, 480, var11, RasterBuffer.field_a, -118);
             var8 = var7 + 2;
             gn.field_l = new int[var8];
             pt.field_a = new String[var8];

@@ -10,7 +10,7 @@ abstract class RasterBuffer {
     static TwoAxisScrollPane field_d;
     static BitmapFont field_a;
 
-    final static BinaryBitmapFont a(IndexedSprite[] param0, byte[] param1, int param2) {
+    final static BinaryBitmapFont buildCoverageFontFromIndexedGlyphs(IndexedSprite[] param0, byte[] param1, int param2) {
         int var8 = 0;
         BinaryBitmapFont stackIn_8_0 = null;
         RuntimeException stackIn_11_0 = null;
@@ -87,7 +87,7 @@ abstract class RasterBuffer {
         }
     }
 
-    final static String a(String param0, String param1, String param2, int param3) {
+    final static String replaceAllLiteral(String param0, String param1, String param2, int param3) {
         StringBuilder discarded$2 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;

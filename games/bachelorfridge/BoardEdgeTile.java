@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bq extends BoardTile {
+final class BoardEdgeTile extends BoardTile {
     boolean field_o;
 
-    bq(int param0) {
+    BoardEdgeTile(int param0) {
         super(param0);
     }
 

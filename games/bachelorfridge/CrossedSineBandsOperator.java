@@ -206,7 +206,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             return true;
           }
           BananarangAnimation.e(17035);
-          hba.a(true, IterableNodeHashTable.field_a);
+          TargetedAttackEvent.a(true, IterableNodeHashTable.field_a);
           gs.field_f = null;
           var1_int = BrickPatternOperator.field_m.readUnsignedByte(16711935);
           var2Lifetime1 = BrickPatternOperator.field_m.readUnsignedByte(16711935);

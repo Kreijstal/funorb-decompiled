@@ -29,14 +29,14 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         if (FridgeScreen.field_p == StopFloodEffect.field_j) {
           return BattleResultsTutorialLesson.field_n;
         }
-        if (!ut.field_m.hasValidationResponse(false)) {
-          return ut.field_m.getAccountName(25477);
+        if (!DirectionalCreatureParticleSweep.field_m.hasValidationResponse(false)) {
+          return DirectionalCreatureParticleSweep.field_m.getAccountName(25477);
         }
         if (param0 != 21240) {
           return (String) null;
         }
         if (StopFloodEffect.field_j == ReportAbusePanel.field_G) {
-          return ut.field_m.getAccountName(25477);
+          return DirectionalCreatureParticleSweep.field_m.getAccountName(25477);
         }
         return IncomingSpecial.field_p;
     }
@@ -59,7 +59,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_3_0;
           }
           if (!param0.equals(this.checkedName)) {
-            var3 = du.pollAccountNameCheck(param0, (byte) -43);
+            var3 = QuickChatParameterType.pollAccountNameCheck(param0, (byte) -43);
             if (var3 != null &&
               var3.message == null) {
               this.checkedName = param0;
@@ -113,7 +113,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param1.equals(this.checkedName)) {
-            var4_ref_eq = du.pollAccountNameCheck(param1, (byte) -43);
+            var4_ref_eq = QuickChatParameterType.pollAccountNameCheck(param1, (byte) -43);
             if (var4_ref_eq == null) {
               return null;
             }

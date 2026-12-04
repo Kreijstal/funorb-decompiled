@@ -33,10 +33,10 @@ final class ProceduralTextureMetadata {
         try {
           Exception var1 = null;
           Throwable decompiledCaughtException = null;
-          if (null != vg.field_n) {
+          if (null != MatchResultBattleUpdate.field_n) {
             try {
-              vg.field_n.seek(0L, (byte) -108);
-              vg.field_n.write(-96, BrickPatternOperator.field_m.position, BrickPatternOperator.field_m.payload, 24);
+              MatchResultBattleUpdate.field_n.seek(0L, (byte) -108);
+              MatchResultBattleUpdate.field_n.write(-96, BrickPatternOperator.field_m.position, BrickPatternOperator.field_m.payload, 24);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var1 = (Exception) (Object) decompiledCaughtException;

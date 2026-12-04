@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wk {
+final class QuickChatPhraseArchive {
     private pha field_d;
     static int field_g;
     private ResourceArchive field_c;
@@ -28,17 +28,17 @@ final class wk {
           return UiWidget.field_i;
         }
         if (!param0) {
-          wk.resetStaticState(44);
+          QuickChatPhraseArchive.resetStaticState(44);
           return InvincibleAnimation.field_w;
         }
         return InvincibleAnimation.field_w;
     }
 
-    final pda a(int param0, int param1) {
-        pda var3;
+    final QuickChatPhraseDefinition getQuickChatPhrase(int param0, int param1) {
+        QuickChatPhraseDefinition var3;
         byte[] var4;
-        pda var3Lifetime1;
-        var3 = (pda) (this.field_d.a(122, (long)param1));
+        QuickChatPhraseDefinition var3Lifetime1;
+        var3 = (QuickChatPhraseDefinition) (this.field_d.a(122, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -48,20 +48,20 @@ final class wk {
           var4 = this.field_c.getFile(-110, 1, param1);
         }
         if (param0 != -22834) {
-          return (pda) null;
+          return (QuickChatPhraseDefinition) null;
         }
-        var3Lifetime1 = new pda();
+        var3Lifetime1 = new QuickChatPhraseDefinition();
         if (var4 != null) {
-          var3Lifetime1.a(new PacketBuffer(var4), (byte) 109);
+          var3Lifetime1.decodeQuickChatPhrase(new PacketBuffer(var4), (byte) 109);
         }
         if (32768 <= param1) {
-          var3Lifetime1.b(true);
+          var3Lifetime1.markGlobalResponseIds(true);
         }
         this.field_d.a((long)param1, 1, var3Lifetime1);
         return var3Lifetime1;
     }
 
-    wk(int param0, ResourceArchive param1, ResourceArchive param2, so param3) {
+    QuickChatPhraseArchive(int param0, ResourceArchive param1, ResourceArchive param2, so param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hba extends AttackEvent {
+final class TargetedAttackEvent extends AttackEvent {
     static ws field_x;
     boolean field_t;
     static String field_v;
     static String field_u;
     int field_w;
 
-    hba(int param0, CreatureRef param1, int param2, int param3, boolean param4, boolean param5, boolean param6, boolean param7) {
+    TargetedAttackEvent(int param0, CreatureRef param1, int param2, int param3, boolean param4, boolean param5, boolean param6, boolean param7) {
         super(param0, param1, param2, param3, param4, param5, param6);
         try {
           this.field_w = param3;
@@ -18,7 +18,7 @@ final class hba extends AttackEvent {
         }
     }
 
-    hba(int param0, PacketBuffer param1) {
+    TargetedAttackEvent(int param0, PacketBuffer param1) {
         super(param0, param1);
         try {
           if (!this.field_n) {
@@ -68,38 +68,38 @@ final class hba extends AttackEvent {
         int var6_intLifetime6;
         try {
           System.gc();
-          ula.field_h = FullHealEvent.a("mini_stat_bg", param1, "basic", (byte) -35);
-          MassPoisonSpecial.field_s = hca.a("basic", param1, -93, "stats_tabs");
-          FullHealEvent.a("splat_stat", param1, "basic", (byte) 105);
-          DreamsEvent.field_r = pi.a(param1, -8845, "basic", "stars");
+          ula.field_h = FullHealEvent.loadFirstColorSpriteByName("mini_stat_bg", param1, "basic", (byte) -35);
+          MassPoisonSpecial.field_s = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -93, "stats_tabs");
+          FullHealEvent.loadFirstColorSpriteByName("splat_stat", param1, "basic", (byte) 105);
+          DreamsEvent.field_r = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "stars");
           DiveBomberAnimation.a(DreamsEvent.field_r, 122);
-          GasCloudEvent.field_q = FullHealEvent.a("options_slime_b", param1, "basic", (byte) -15);
-          ShieldAnimation.field_w = FullHealEvent.a("chat_splat", param1, "basic", (byte) -75);
-          qn.field_g = FullHealEvent.a("clock_splat", param1, "basic", (byte) 121);
-          ShuffleSpecial.field_r = FullHealEvent.a("top_bar", param1, "basic", (byte) 70);
-          ScavengerAnimation.field_w = FullHealEvent.a("bottom_bar", param1, "basic", (byte) 86);
-          FullHealAnimation.field_C = FullHealEvent.a("bubble_number", param1, "basic", (byte) 100);
-          SauceOfFlameEvent.field_t = FullHealEvent.a("end_button", param1, "basic", (byte) 87);
-          ShieldSpecial.field_s = FullHealEvent.a("end_button_held", param1, "basic", (byte) -122);
+          GasCloudEvent.field_q = FullHealEvent.loadFirstColorSpriteByName("options_slime_b", param1, "basic", (byte) -15);
+          ShieldAnimation.field_w = FullHealEvent.loadFirstColorSpriteByName("chat_splat", param1, "basic", (byte) -75);
+          qn.field_g = FullHealEvent.loadFirstColorSpriteByName("clock_splat", param1, "basic", (byte) 121);
+          ShuffleSpecial.field_r = FullHealEvent.loadFirstColorSpriteByName("top_bar", param1, "basic", (byte) 70);
+          ScavengerAnimation.field_w = FullHealEvent.loadFirstColorSpriteByName("bottom_bar", param1, "basic", (byte) 86);
+          FullHealAnimation.field_C = FullHealEvent.loadFirstColorSpriteByName("bubble_number", param1, "basic", (byte) 100);
+          SauceOfFlameEvent.field_t = FullHealEvent.loadFirstColorSpriteByName("end_button", param1, "basic", (byte) 87);
+          ShieldSpecial.field_s = FullHealEvent.loadFirstColorSpriteByName("end_button_held", param1, "basic", (byte) -122);
           LoginIdentifierType.loadNineSliceTilesWithFullEdges("basic_frame", param1, -84, "basic");
           WidgetStyle.field_w = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame", param1, 87, "basic");
           RageSpecial.field_p = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame_hover", param1, -115, "basic");
           BattleState.field_I = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame_pressed", param1, 74, "basic");
-          AccountRequestField.field_b = pi.a(param1, -8845, "basic", "move_icons");
-          CreatureFeedingTutorialLesson.field_l = pi.a(param1, -8845, "basic", "icon_frames");
+          AccountRequestField.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "move_icons");
+          CreatureFeedingTutorialLesson.field_l = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "icon_frames");
           AlphaWidgetContainer.field_D = AccountRequestField.field_b;
           TextureEllipse.field_j = new Sprite(16, 16);
           TextureEllipse.field_j.bindAsRenderTarget();
           AccountRequestField.field_b[2].drawHalfSize(0, 0);
           ProgressDialog.field_U.setAsRasterTarget((byte) -45);
           ve.field_m = new Sprite[4][];
-          ve.field_m[0] = pi.a(param1, -8845, "basic", "powerup_hp");
-          ve.field_m[1] = pi.a(param1, -8845, "basic", "powerup_speed");
-          ve.field_m[2] = pi.a(param1, -8845, "basic", "powerup_attack");
-          ve.field_m[3] = pi.a(param1, -8845, "basic", "powerup_special");
-          ResizableModalDialog.field_M = pi.a(param1, -8845, "basic", "status_icons");
-          DefaultWidgetRenderer.field_h = RageSpecial.a(29611, "basic", "doughnut", param1)[0];
-          var10 = RageSpecial.a(29611, "basic", "special_tiles_ones", param1);
+          ve.field_m[0] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_hp");
+          ve.field_m[1] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_speed");
+          ve.field_m[2] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_attack");
+          ve.field_m[3] = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "powerup_special");
+          ResizableModalDialog.field_M = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "status_icons");
+          DefaultWidgetRenderer.field_h = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "doughnut", param1)[0];
+          var10 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "special_tiles_ones", param1);
           ChangeCreatureStatOrHealthEffect.field_i = new IndexedSprite[3];
           dupTemp$0 = var10[6];
           HuffmanCodec.field_b = dupTemp$0;
@@ -122,7 +122,7 @@ final class hba extends AttackEvent {
           ena.field_l = var10[33];
           rw.field_a = var10[31];
           Object var2 = null;
-          var11 = RageSpecial.a(29611, "basic", "special_tiles_twos", param1);
+          var11 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "special_tiles_twos", param1);
           kka.field_f = var11[0];
           ConfirmedEmailAvailabilityValidator.field_h = var11[1];
           StripedProgressWidget.field_F = var11[2];
@@ -147,12 +147,12 @@ final class hba extends AttackEvent {
           lf.field_b[1] = var11[15];
           lf.field_b[0] = var11[14];
           Object var3 = null;
-          TextLineMetrics.field_b = pi.a(param1, -8845, "basic", "snowflakes");
-          du.field_b = BagpipeSpecial.a(param1, -1, "basic", "cat_head");
-          PacketBuffer.field_f = BagpipeSpecial.a(param1, -1, "basic", "cat_eyes");
-          IterableDualLinkDeque.field_d = RageSpecial.a(29611, "basic", "cat_paw", param1);
-          vi.field_f = BagpipeSpecial.a(param1, -1, "basic", "cat_leg");
-          var4 = RageSpecial.a(29611, "basic", "fish", param1);
+          TextLineMetrics.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "snowflakes");
+          QuickChatParameterType.field_b = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "cat_head");
+          PacketBuffer.field_f = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "cat_eyes");
+          IterableDualLinkDeque.field_d = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "cat_paw", param1);
+          vi.field_f = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "cat_leg");
+          var4 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "fish", param1);
           SauceOfFlameAnimation.field_v = new IndexedSprite[3][3];
           if (!param0) {
             field_u = (String) null;
@@ -162,8 +162,8 @@ final class hba extends AttackEvent {
               SauceOfFlameAnimation.field_v[var5_int][var6_int] = var4[3 * var5_int + var6_int];
             }
           }
-          ala.field_a = pi.a(param1, -8845, "basic", "spinners");
-          var12 = RageSpecial.a(29611, "basic", "milk_jam", param1);
+          ala.field_a = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "spinners");
+          var12 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "milk_jam", param1);
           var5 = var12;
           ld.field_l = new IndexedSprite[7];
           for (var6_intLifetime1 = 0; var6_intLifetime1 < 7; var6_intLifetime1++) {
@@ -173,51 +173,51 @@ final class hba extends AttackEvent {
           for (var6_intLifetime2 = 0; var6_intLifetime2 < 7; var6_intLifetime2++) {
             DebouncedFieldValidator.field_b[var6_intLifetime2] = var5[7 + var6_intLifetime2];
           }
-          ls.field_a = gw.a("basic", "box_shadows", param1, -42);
+          ls.field_a = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "box_shadows", param1, -42);
           var5Lifetime1 = null;
           as.field_a = new Sprite[ls.field_a.length];
           for (var6_intLifetime3 = 0; var6_intLifetime3 < ls.field_a.length; var6_intLifetime3++) {
             as.field_a[var6_intLifetime3] = ls.field_a[var6_intLifetime3].copyFlippedHorizontal();
           }
-          GrayscaleOperator.field_k = RageSpecial.a(29611, "basic", "win_takenhold", param1);
-          DisableMoveSlotEffect.field_j = RageSpecial.a(29611, "basic", "win_ctf", param1);
-          IncomingAnimation.field_v = RageSpecial.a(29611, "basic", "fly_small", param1);
+          GrayscaleOperator.field_k = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "win_takenhold", param1);
+          DisableMoveSlotEffect.field_j = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "win_ctf", param1);
+          IncomingAnimation.field_v = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "fly_small", param1);
           MatchingFieldValidator.field_k = new IndexedSprite[2];
           for (var6_intLifetime4 = 0; var6_intLifetime4 < IncomingAnimation.field_v.length; var6_intLifetime4++) {
             MatchingFieldValidator.field_k[var6_intLifetime4] = IncomingAnimation.field_v[var6_intLifetime4].copyFlippedHorizontal();
           }
-          SleepAnimation.field_y = RageSpecial.a(29611, "basic", "maggot_small", param1);
+          SleepAnimation.field_y = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "maggot_small", param1);
           PlayerContextMenu.field_h = new IndexedSprite[SleepAnimation.field_y.length];
           for (var6_intLifetime5 = 0; var6_intLifetime5 < SleepAnimation.field_y.length; var6_intLifetime5++) {
             PlayerContextMenu.field_h[var6_intLifetime5] = SleepAnimation.field_y[var6_intLifetime5].copyFlippedHorizontal();
           }
-          SetFriendlyEffect.field_k = FullHealEvent.a("target", param1, "basic", (byte) -124);
-          bfa.field_b = pi.a(param1, -8845, "basic", "select_drop");
+          SetFriendlyEffect.field_k = FullHealEvent.loadFirstColorSpriteByName("target", param1, "basic", (byte) -124);
+          bfa.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "select_drop");
           BacteriumFoodContactAnimation.field_j = new Sprite[bfa.field_b.length];
           for (var6_intLifetime6 = 0; bfa.field_b.length > var6_intLifetime6; var6_intLifetime6++) {
             BacteriumFoodContactAnimation.field_j[var6_intLifetime6] = (Sprite) ((Object) ((ArgbSprite) (bfa.field_b[var6_intLifetime6])).copyArgb());
             BacteriumFoodContactAnimation.field_j[var6_intLifetime6].flipHorizontal();
             GasCloudEvent.a((byte) -92, BacteriumFoodContactAnimation.field_j[var6_intLifetime6]);
           }
-          sia.field_g = FullHealEvent.a("hp_meter", param1, "basic", (byte) -11);
-          lga.field_k = FullHealEvent.a("status_frame", param1, "basic", (byte) 64);
-          ShieldAnimation.field_v = hca.a("basic", param1, -64, "char_select_bg");
-          StickyAnimation.field_x = FullHealEvent.a("selected_dot", param1, "basic", (byte) 110);
-          SnowAnimation.field_y = FullHealEvent.a("creatureviewer_button", param1, "basic", (byte) 103);
-          HomingMissileEvent.field_s = FullHealEvent.a("stamina", param1, "basic", (byte) 66);
-          GzipDecompressor.field_b = FullHealEvent.a("speed", param1, "basic", (byte) 81);
-          dt.field_a = FullHealEvent.a("fisticuffs", param1, "basic", (byte) 67);
-          DualLinkDeque.field_b = FullHealEvent.a("flingstuff", param1, "basic", (byte) 69);
-          OneAnimation.field_E = FullHealEvent.a("action_bg", param1, "basic", (byte) 117);
-          LoginPanel.field_C = hca.a("basic", param1, 76, "move_phase");
-          PetAttackAnimation.field_y = hca.a("basic", param1, 103, "action_phase");
-          InvincibleEvent.field_r = hca.a("basic", param1, -85, "suddendeath");
-          nca.field_a = RageSpecial.a(29611, "basic", "tiles_shadows", param1);
-          CurryArenaTheme.field_g = FullHealEvent.a("skull", param1, "basic", (byte) 117);
+          sia.field_g = FullHealEvent.loadFirstColorSpriteByName("hp_meter", param1, "basic", (byte) -11);
+          lga.field_k = FullHealEvent.loadFirstColorSpriteByName("status_frame", param1, "basic", (byte) 64);
+          ShieldAnimation.field_v = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -64, "char_select_bg");
+          StickyAnimation.field_x = FullHealEvent.loadFirstColorSpriteByName("selected_dot", param1, "basic", (byte) 110);
+          SnowAnimation.field_y = FullHealEvent.loadFirstColorSpriteByName("creatureviewer_button", param1, "basic", (byte) 103);
+          HomingMissileEvent.field_s = FullHealEvent.loadFirstColorSpriteByName("stamina", param1, "basic", (byte) 66);
+          GzipDecompressor.field_b = FullHealEvent.loadFirstColorSpriteByName("speed", param1, "basic", (byte) 81);
+          dt.field_a = FullHealEvent.loadFirstColorSpriteByName("fisticuffs", param1, "basic", (byte) 67);
+          DualLinkDeque.field_b = FullHealEvent.loadFirstColorSpriteByName("flingstuff", param1, "basic", (byte) 69);
+          OneAnimation.field_E = FullHealEvent.loadFirstColorSpriteByName("action_bg", param1, "basic", (byte) 117);
+          LoginPanel.field_C = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 76, "move_phase");
+          PetAttackAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 103, "action_phase");
+          InvincibleEvent.field_r = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -85, "suddendeath");
+          nca.field_a = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "tiles_shadows", param1);
+          CurryArenaTheme.field_g = FullHealEvent.loadFirstColorSpriteByName("skull", param1, "basic", (byte) 117);
           vc.field_d = new Sprite[9];
-          var6 = pi.a(param1, -8845, "basic", "arena_objects_1");
-          var7 = pi.a(param1, -8845, "basic", "arena_objects_2");
-          var8 = pi.a(param1, -8845, "basic", "arena_objects_3");
+          var6 = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "arena_objects_1");
+          var7 = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "arena_objects_2");
+          var8 = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "arena_objects_3");
           vc.field_d[0] = (Sprite) ((Object) ((ArgbSprite) (var6[0])).copyArgb());
           vc.field_d[1] = (Sprite) ((Object) ((ArgbSprite) (var6[1])).copyArgb());
           vc.field_d[2] = (Sprite) ((Object) ((ArgbSprite) (var6[2])).copyArgb());
@@ -227,16 +227,16 @@ final class hba extends AttackEvent {
           vc.field_d[6] = (Sprite) ((Object) ((ArgbSprite) (var7[0])).copyArgb());
           vc.field_d[7] = (Sprite) ((Object) ((ArgbSprite) (var7[1])).copyArgb());
           vc.field_d[8] = (Sprite) ((Object) ((ArgbSprite) (var8[0])).copyArgb());
-          ip.field_f = pi.a(param1, -8845, "basic", "combat_dummy");
-          mba.field_d = pi.a(param1, -8845, "basic", "toonsplosion");
-          ed.field_f = pi.a(param1, -8845, "basic", "v_particles");
-          LoginCredentials.field_a = pi.a(param1, -8845, "basic", "p_particles");
-          TutorialLesson.field_b = pi.a(param1, -8845, "basic", "goo_particles");
-          NormalMapOperator.field_l = pi.a(param1, -8845, "basic", "heal_particles");
-          MusicPatchEnvelope.field_m = FullHealEvent.a("swipe", param1, "basic", (byte) 78);
+          ip.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "combat_dummy");
+          mba.field_d = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "toonsplosion");
+          ed.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "v_particles");
+          LoginCredentials.field_a = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "p_particles");
+          TutorialLesson.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "goo_particles");
+          NormalMapOperator.field_l = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "heal_particles");
+          MusicPatchEnvelope.field_m = FullHealEvent.loadFirstColorSpriteByName("swipe", param1, "basic", (byte) 78);
           OneSpecial.field_r = (Sprite) ((Object) ((ArgbSprite) (MusicPatchEnvelope.field_m)).copyArgb());
           OneSpecial.field_r.flipHorizontal();
-          FullHealEvent.a("hit_star", param1, "basic", (byte) -23);
+          FullHealEvent.loadFirstColorSpriteByName("hit_star", param1, "basic", (byte) -23);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hba.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -262,7 +262,7 @@ final class hba extends AttackEvent {
         field_u = null;
         field_v = null;
         if (param0 != 92) {
-          hba.clearStaticReferences((byte) -83);
+          TargetedAttackEvent.clearStaticReferences((byte) -83);
         }
     }
 
@@ -319,14 +319,14 @@ final class hba extends AttackEvent {
     final AnimationNode createAnimation(int param0, BattleScreen param1) {
         RuntimeException var3 = null;
         AnimationNode stackIn_2_0 = null;
-        ba stackIn_4_0 = null;
+        TargetedAttackAnimation stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 5) {
-            stackIn_4_0 = new ba(param1, this);
+            stackIn_4_0 = new TargetedAttackAnimation(param1, this);
             return (AnimationNode) ((Object) stackIn_4_0);
           }
           stackIn_2_0 = (AnimationNode) null;

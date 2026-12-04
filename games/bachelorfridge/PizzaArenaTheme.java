@@ -11,7 +11,7 @@ final class PizzaArenaTheme extends ArenaTheme {
 
     PizzaArenaTheme(ResourceArchive param0) {
         try {
-          this.field_b = RageSpecial.a(29611, "basic", "tiles_pizza", param0);
+          this.field_b = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "tiles_pizza", param0);
           this.buildArenaCornerSprites(128);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "id.<init>(" + (param0 != null ? "{...}" : "null") + ')');

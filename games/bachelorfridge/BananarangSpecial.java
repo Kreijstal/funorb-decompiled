@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class BananarangSpecial extends SpecialOrder {
-    static du field_p;
+    static QuickChatParameterType field_p;
     static String field_s;
     static int field_r;
     static String field_t;
@@ -136,7 +136,7 @@ final class BananarangSpecial extends SpecialOrder {
         }
     }
 
-    final static IndexedSprite a(IndexedSprite param0, int[] param1, byte param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(IndexedSprite param0, int[] param1, byte param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_3_0 = null;
@@ -232,14 +232,14 @@ final class BananarangSpecial extends SpecialOrder {
         field_s = null;
         field_t = null;
         if (param0 >= -86) {
-          field_p = (du) null;
+          field_p = (QuickChatParameterType) null;
         }
     }
 
     static {
         field_s = "Cancel";
         field_t = "Music: ";
-        field_p = new du(12, 0, 1, 0);
+        field_p = new QuickChatParameterType(12, 0, 1, 0);
         field_q = "Rating";
     }
 }

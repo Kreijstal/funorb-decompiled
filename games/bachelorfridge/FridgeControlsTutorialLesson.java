@@ -322,7 +322,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           CrossedSineBandsOperator.field_s.drawWithOpacity(419, 149, var2);
         }
         if ((this.field_e & 8) == 0) {
-          bn.field_i.drawWithOpacity(419, 42, var2);
+          GreenTileParticleEffect.field_i.drawWithOpacity(419, 42, var2);
         }
         if ((this.field_e & 16) == 0) {
           TextureCubicCurve.field_l.drawWithOpacity(522, 318, var2);

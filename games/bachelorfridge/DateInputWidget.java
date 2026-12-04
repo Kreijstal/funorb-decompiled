@@ -38,7 +38,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
         int var9 = 0;
         int[] var11 = null;
         int[] var12 = null;
-        cfa var13 = null;
+        CircleSectorRasterizer var13 = null;
         kka var14 = null;
         kka var15 = null;
         var9 = BachelorFridge.field_y;
@@ -67,7 +67,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
             return;
           }
           if (var3 == 1) {
-            var13 = (cfa) (IntrusiveDeque.field_d.beginForward((byte) 90));
+            var13 = (CircleSectorRasterizer) (IntrusiveDeque.field_d.beginForward((byte) 90));
             if (var13 != null) {
               var13.unlink(false);
               return;

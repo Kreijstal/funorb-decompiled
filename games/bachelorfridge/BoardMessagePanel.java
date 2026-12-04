@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hca {
+final class BoardMessagePanel {
     private int field_d;
     private String field_a;
     UiComponent field_c;
     private int field_b;
 
-    final static Sprite a(String param0, ResourceArchive param1, int param2, String param3) {
+    final static Sprite loadFirstRgbSpriteByName(String param0, ResourceArchive param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -25,7 +25,7 @@ final class hca {
           var5 = 18 % ((param2 - 27) / 43);
           var4_int = param1.getGroupId(param0, false);
           var6 = param1.getFileId((byte) 6, var4_int, param3);
-          stackIn_1_0 = TileCaptureFlash.a(param1, (byte) 4, var4_int, var6);
+          stackIn_1_0 = TileCaptureFlash.loadFirstRgbSprite(param1, (byte) 4, var4_int, var6);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -53,7 +53,7 @@ final class hca {
         }
     }
 
-    final void a(byte param0) {
+    final void drawBoardMessagePanel(byte param0) {
         if (param0 == 19) {
           hp.a(this.field_c.field_sb, this.field_c.field_kb, (byte) 102, this.field_c.field_p, uq.field_zb, this.field_c.field_rb);
           MidiNoteMask.field_g.drawParagraph(this.field_a, this.field_d, this.field_b, 300, 200, 16777215, -1, 0, 0, 14);
@@ -61,7 +61,7 @@ final class hca {
         }
     }
 
-    final void a(int param0) {
+    final void updateBoardMessageInput(int param0) {
         this.field_c.updateComponentTreeInput(19842, true);
         if (this.field_c.field_R == 1) {
           Crc32Table.a(34, (byte) -46);
@@ -69,7 +69,7 @@ final class hca {
         int var2 = 74 % ((82 - param0) / 32);
     }
 
-    final static IndexedSprite[] b(int param0) {
+    final static IndexedSprite[] buildDecodedIndexedSprites(int param0) {
         int var2 = 0;
         int var3 = BachelorFridge.field_y;
         IndexedSprite[] var1 = new IndexedSprite[ok.field_vb];
@@ -83,7 +83,7 @@ final class hca {
         return (IndexedSprite[]) null;
     }
 
-    hca(int param0, int param1, String param2) {
+    BoardMessagePanel(int param0, int param1, String param2) {
         try {
           this.field_a = param2;
           this.field_d = param0;

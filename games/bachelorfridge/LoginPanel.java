@@ -255,7 +255,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (this.field_K != null) {
             this.field_K.renderer = (WidgetRenderer) ((Object) var6);
           }
-          this.field_Q.tooltip = ba.field_r;
+          this.field_Q.tooltip = TargetedAttackAnimation.field_r;
           if (null != this.field_O) {
             this.field_O.renderer = (WidgetRenderer) ((Object) var6);
           }
@@ -265,9 +265,9 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (!this.field_J) {
             if (this.field_F) {
               this.field_K.tooltip = CreatureSpriteRenderer.field_h;
-              this.field_K.renderer = (WidgetRenderer) ((Object) new pka());
+              this.field_K.renderer = (WidgetRenderer) ((Object) new LinkWidgetRenderer());
             } else {
-              this.field_K.renderer = (WidgetRenderer) ((Object) new pka());
+              this.field_K.renderer = (WidgetRenderer) ((Object) new LinkWidgetRenderer());
             }
           } else {
             this.field_K.tooltip = IterableNodeHashTable.field_e;

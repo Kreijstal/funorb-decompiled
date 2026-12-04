@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class pd {
+final class CreatureTableEntry {
     si field_g;
     String field_c;
     String field_h;
@@ -13,7 +13,7 @@ final class pd {
     int field_f;
     static int field_d;
 
-    final static int a(byte param0, CharSequence param1) {
+    final static int parseDecimalInt(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         int stackIn_3_0 = 0;
@@ -24,7 +24,7 @@ final class pd {
         try {
           if (param0 != 47) {
             var3 = (CharSequence) null;
-            pd.a((byte) 78, (CharSequence) null);
+            CreatureTableEntry.parseDecimalInt((byte) 78, (CharSequence) null);
           }
           stackIn_3_0 = kna.parseIntInRadix(10, param1, true, 24808);
           return stackIn_3_0;
@@ -42,7 +42,7 @@ final class pd {
         }
     }
 
-    pd(int param0, String param1, String param2, int param3, si param4, int param5, boolean param6) {
+    CreatureTableEntry(int param0, String param1, String param2, int param3, si param4, int param5, boolean param6) {
         Random var8 = null;
         try {
           this.field_h = param1;

@@ -63,7 +63,7 @@ final class via implements WidgetRenderer {
         Exception var6 = null;
         int var7 = 0;
         BitPacketBuffer var8 = null;
-        pda var9 = null;
+        QuickChatPhraseDefinition var9 = null;
         var7 = BachelorFridge.field_y;
         var8 = BrickPatternOperator.field_m;
         if (param0 != -10183) {
@@ -109,8 +109,8 @@ final class via implements WidgetRenderer {
         }
         var5 = var8.readUnsignedShort((byte) 123);
         try {
-          var9 = WrappedAngleInterpolator.field_h.a(-22834, var5);
-          EdgeDetectOperator.field_n = var9.d((byte) 117);
+          var9 = WrappedAngleInterpolator.field_h.getQuickChatPhrase(-22834, var5);
+          EdgeDetectOperator.field_n = var9.getPhrasePreviewText((byte) 117);
           if (!GameConnectionPhase.field_b.equals(CreatureViewerTutorialLesson.field_l)) {
             stackIn_25_0 = var9.field_s;
           } else {

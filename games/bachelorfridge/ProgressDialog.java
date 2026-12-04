@@ -143,7 +143,7 @@ final class ProgressDialog extends ResizableModalDialog {
             var5 = TextInputWidget.field_E[var2_int][2];
             var6 = SetTileTerrainEffect.a(80, var2_int);
             var7 = vc.a(var2_int, 3, -16306);
-            var8 = dha.a((byte) -38, var2_int);
+            var8 = CurvePoint.a((byte) -38, var2_int);
             var9 = FridgeCreature.readStatModifierIndex(false, var2_int);
             var10 = vc.a(var2_int, 15, -16306);
             if (1 != var6) {
@@ -155,7 +155,7 @@ final class ProgressDialog extends ResizableModalDialog {
                   var14 = vc.a(var2_int, 9, -16306);
                   var15 = vc.a(var2_int, 10, -16306);
                   var16 = mq.a(13, 207, var2_int);
-                  var8 = dha.a((byte) -113, var2_int);
+                  var8 = CurvePoint.a((byte) -113, var2_int);
                   ClamsEvent.a(var15, var10, var12, var16, var11, var3, -52, var14, var13, var8, var9, var4, var5);
                 } else {
                   if (var6 == 3) {

@@ -19,7 +19,7 @@ final class AttackOrder extends CreatureOrder {
         super(1, param0, new CreatureRef(param1));
     }
 
-    final static void a(int param0, byte[] param1) {
+    final static void decodeSpriteSheetBuffers(int param0, byte[] param1) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_29_0 = 0;
@@ -169,13 +169,13 @@ final class AttackOrder extends CreatureOrder {
 
     private final AttackEvent a(boolean param0, boolean param1, boolean param2, int param3) {
         if (((BasicMoveDefinition) (al.a(param3 ^ -366, this.moveId))).field_p == 3) {
-          return (AttackEvent) ((Object) new ce(this.moveId, this.creature, this.field_j, param0, param2, param1, 0));
+          return (AttackEvent) ((Object) new ChargeAttackEvent(this.moveId, this.creature, this.field_j, param0, param2, param1, 0));
         }
         if (param3 != -279) {
           this.field_j = -73;
         }
         if (((BasicMoveDefinition) (al.a(param3 + 240, this.moveId))).field_p == 2) {
-          return (AttackEvent) ((Object) new hba(this.moveId, this.creature, this.field_j, this.field_k, param0, param2, param1, false));
+          return (AttackEvent) ((Object) new TargetedAttackEvent(this.moveId, this.creature, this.field_j, this.field_k, param0, param2, param1, false));
         }
         return new AttackEvent(this.moveId, this.creature, this.field_j, this.field_k, param0, param2, param1);
     }
@@ -184,7 +184,7 @@ final class AttackOrder extends CreatureOrder {
         AttackEvent stackIn_4_0 = null;
         AttackEvent stackIn_10_0 = null;
         AttackEvent stackIn_15_0 = null;
-        hba stackIn_31_0 = null;
+        TargetedAttackEvent stackIn_31_0 = null;
         Object stackIn_36_0 = null;
         RuntimeException stackIn_39_0 = null;
         StringBuilder stackIn_39_1 = null;
@@ -208,7 +208,7 @@ final class AttackOrder extends CreatureOrder {
           }
           if (param1 != 3) {
             var9 = (PacketBuffer) null;
-            this.a(-51, (PacketBuffer) null);
+            this.writeOrderPayload(-51, (PacketBuffer) null);
           }
           if (2 == var10.statusId) {
             stackIn_10_0 = this.a(true, false, true, param1 - 282);
@@ -233,8 +233,8 @@ final class AttackOrder extends CreatureOrder {
               var4.field_u == 46) {
               var7 = 1;
             }
-            var6 = ShuffleAnimation.a(this.field_j, (byte) 118, var10.tileY, var7 != 0, var6, var10, var10.tileX, param0);
-            var5 = new ce(this.moveId, this.creature, this.field_j, false, false, false, var6);
+            var6 = ShuffleAnimation.findValidChargeDistance(this.field_j, (byte) 118, var10.tileY, var7 != 0, var6, var10, var10.tileX, param0);
+            var5 = new ChargeAttackEvent(this.moveId, this.creature, this.field_j, false, false, false, var6);
             while (var6 > this.field_k) {
               this.a(104, ((AttackEvent) (var5)).field_o, param0);
               this.field_k = this.field_k + 1;
@@ -243,10 +243,10 @@ final class AttackOrder extends CreatureOrder {
           if (2 == var4.field_p) {
             var6Lifetime1 = this.field_k;
             if (!param0.canCreatureLandInDirection(-9, var6Lifetime1, this.field_j, var10)) {
-              stackIn_31_0 = new hba(this.moveId, this.creature, this.field_j, var6Lifetime1, false, false, false, true);
+              stackIn_31_0 = new TargetedAttackEvent(this.moveId, this.creature, this.field_j, var6Lifetime1, false, false, false, true);
               return (CreatureEvent) ((Object) stackIn_31_0);
             }
-            var5 = new hba(this.moveId, this.creature, this.field_j, var6Lifetime1, false, false, false, false);
+            var5 = new TargetedAttackEvent(this.moveId, this.creature, this.field_j, var6Lifetime1, false, false, false, false);
           }
           if (var5 == null) {
             var5 = this.a(false, false, false, -279);
@@ -528,7 +528,7 @@ final class AttackOrder extends CreatureOrder {
         }
     }
 
-    final void a(int param0, PacketBuffer param1) {
+    final void writeOrderPayload(int param0, PacketBuffer param1) {
         try {
           int var3_int = 84 / ((61 - param0) / 53);
           param1.writeByte(this.field_j | this.field_k << 3, 0);
@@ -572,7 +572,7 @@ final class AttackOrder extends CreatureOrder {
         }
         if (param0 > -99) {
           var3 = (byte[]) null;
-          AttackOrder.a(101, (byte[]) null);
+          AttackOrder.decodeSpriteSheetBuffers(101, (byte[]) null);
         }
     }
 

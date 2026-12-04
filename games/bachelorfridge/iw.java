@@ -324,7 +324,7 @@ final class iw {
             }
           }
         }
-        ut.field_l = 0;
+        DirectionalCreatureParticleSweep.field_l = 0;
         HslAdjustOperator.field_u = -2147483648;
         AccountRequestState.field_c = -2147483648;
         waa.field_a = 2147483647;

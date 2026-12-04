@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class SpiltMilkSpecial extends SpecialOrder {
-    static du field_p;
+    static QuickChatParameterType field_p;
 
     final static void c(byte param0) {
         StandardContentDialog.field_fb.writeCipheredByte(95, (byte) 104);
@@ -167,6 +167,6 @@ final class SpiltMilkSpecial extends SpecialOrder {
     }
 
     static {
-        field_p = new du(11, 0, 1, 2);
+        field_p = new QuickChatParameterType(11, 0, 1, 2);
     }
 }

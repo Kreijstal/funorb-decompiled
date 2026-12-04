@@ -1,32 +1,32 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gw {
+final class CubicBezierCurve {
     static String field_c;
-    private dha field_a;
+    private CurvePoint field_a;
     private boolean field_e;
-    private dha field_f;
-    private dha field_d;
-    private dha field_b;
+    private CurvePoint field_f;
+    private CurvePoint field_d;
+    private CurvePoint field_b;
 
-    final dha a(double param0, int param1) {
+    final CurvePoint sampleCurvePoint(double param0, int param1) {
         if (param1 <= 57) {
-          gw.a(69);
+          CubicBezierCurve.a(69);
         }
         double var4 = 1.0 - param0;
         double var6 = Math.pow(var4, 3.0) * (double)this.field_f.field_c + param0 * (3.0 * Math.pow(var4, 2.0)) * (double)this.field_b.field_c + var4 * (Math.pow(param0, 2.0) * 3.0) * (double)this.field_a.field_c + Math.pow(param0, 3.0) * (double)this.field_d.field_c;
         double var8 = Math.pow(var4, 3.0) * (double)this.field_f.field_a + param0 * (3.0 * Math.pow(var4, 2.0)) * (double)this.field_b.field_a + Math.pow(param0, 2.0) * 3.0 * var4 * (double)this.field_a.field_a + Math.pow(param0, 3.0) * (double)this.field_d.field_a;
         if (this.field_e) {
-          return new dha((-(int)Math.round(var6) + 65536) % 65536, (int)Math.round(var8));
+          return new CurvePoint((-(int)Math.round(var6) + 65536) % 65536, (int)Math.round(var8));
         }
-        return new dha((int)Math.round(var6), (int)Math.round(var8));
+        return new CurvePoint((int)Math.round(var6), (int)Math.round(var8));
     }
 
     final static boolean a(byte param0) {
         if (param0 != 110) {
           return true;
         }
-        if (jv.field_j < 10) {
+        if (DirectionalCreatureParticleBurst.field_j < 10) {
           return false;
         }
         if (13 > SuperSpeedAllEvent.field_r) {
@@ -35,7 +35,7 @@ final class gw {
         return true;
     }
 
-    final static Sprite[] a(String param0, String param1, ResourceArchive param2, int param3) {
+    final static Sprite[] loadRgbSpriteFramesByName(String param0, String param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -53,10 +53,10 @@ final class gw {
           var4_int = param2.getGroupId(param0, false);
           if (param3 > -31) {
             var6 = (ResourceArchive) null;
-            gw.a((String) null, (String) null, (ResourceArchive) null, 110);
+            CubicBezierCurve.loadRgbSpriteFramesByName((String) null, (String) null, (ResourceArchive) null, 110);
           }
           var5 = param2.getFileId((byte) 6, var4_int, param1);
-          stackIn_3_0 = DisableAnimation.a(var4_int, param2, -116, var5);
+          stackIn_3_0 = DisableAnimation.loadRgbSpriteGroup(var4_int, param2, -116, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -87,11 +87,11 @@ final class gw {
     public static void a(int param0) {
         field_c = null;
         if (param0 != 25354) {
-          gw.a((byte) 11);
+          CubicBezierCurve.a((byte) 11);
         }
     }
 
-    gw(dha param0, dha param1, dha param2, dha param3, int param4) {
+    CubicBezierCurve(CurvePoint param0, CurvePoint param1, CurvePoint param2, CurvePoint param3, int param4) {
         try {
           this.field_b = param1;
           this.field_a = param2;

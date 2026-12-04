@@ -53,16 +53,16 @@ final class nba extends ao {
         return CreaturePartAnimationPose.field_f;
     }
 
-    final static gca a(int param0, boolean param1) {
+    final static CreatureStatusVisual a(int param0, boolean param1) {
         if (param1) {
-          return (gca) null;
+          return (CreatureStatusVisual) null;
         }
         int var2 = param0;
         if (var2 == 32) {
-          return (gca) ((Object) new c());
+          return (CreatureStatusVisual) ((Object) new HoveringStatusVisual());
         }
         if (var2 == 29) {
-          return (gca) ((Object) new ria());
+          return (CreatureStatusVisual) ((Object) new SleepingStatusVisual());
         }
         return null;
     }

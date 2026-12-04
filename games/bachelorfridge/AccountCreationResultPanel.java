@@ -66,7 +66,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           } else {
-            var4 = dla.field_m;
+            var4 = DefeatedCreatureEntry.field_m;
           }
           var5 = new DialogMessagePane((ProgressMessageDialog) (this), GameConnectionPhase.field_a, var4);
           if (param2.success) {

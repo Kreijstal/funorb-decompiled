@@ -64,12 +64,12 @@ final class PlayerRoster {
             var3 = mu.field_l[ShoppingBagTutorialLesson.field_o.field_g];
             if (var3 == 2 ||
               var3 == 5) {
-              qja.a(0);
+              WinningCreatureEntry.a(0);
             }
           } else {
             if (var2 != 0 &&
               BoardChangeAnimation.field_j != 2) {
-              qja.a(0);
+              WinningCreatureEntry.a(0);
             }
           }
           if (0 == var3 &&

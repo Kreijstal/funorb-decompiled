@@ -126,7 +126,7 @@ final class InsanoSauceEvent extends SpecialEvent {
         RuntimeException decompiledCaughtException = null;
         try {
           param4 = param4 - (FullscreenNoticeType.field_b.stringWidth(param0) >> 1);
-          ce.a(!param5, param2, param1, param0, param4, param3);
+          ChargeAttackEvent.a(!param5, param2, param1, param0, param4, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -50,7 +50,7 @@ final class FloatingNotice extends IntrusiveNode {
           var7 = 8 + (param4.field_B + param4.field_u + 2);
           this.field_g = new Sprite(var6_int, var7);
           ScoringTileFlash.a(0, this.field_g);
-          ce.a(true, param0, 1 + param4.field_u, param3, 1, true);
+          ChargeAttackEvent.a(true, param0, 1 + param4.field_u, param3, 1, true);
           db.b(119);
           this.field_g.addOutline((param0 & 16579836) >> 2);
           if (~param1 != param2) {

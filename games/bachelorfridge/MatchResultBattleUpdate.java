@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vg extends BattleUpdate {
+final class MatchResultBattleUpdate extends BattleUpdate {
     IntrusiveDeque field_m;
     static UiComponent field_k;
     static BufferedCacheFile field_n;
@@ -10,7 +10,7 @@ final class vg extends BattleUpdate {
     final void apply(BattleState param0, boolean param1) {
         int var4 = 0;
         BattleScreen var5 = null;
-        bf var6 = null;
+        MatchResultCreatureEntry var6 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -18,14 +18,14 @@ final class vg extends BattleUpdate {
         RuntimeException var3 = null;
         var4 = BachelorFridge.field_y;
         try {
-          var6 = (bf) (this.field_m.beginForward((byte) 90));
+          var6 = (MatchResultCreatureEntry) (this.field_m.beginForward((byte) 90));
           if (param1) {
             var5 = (BattleScreen) null;
             this.createAnimation(-71, (BattleScreen) null);
           }
           while (var6 != null) {
-            var6.a(param0, -26281);
-            var6 = (bf) (this.field_m.nextForward(0));
+            var6.applyMatchResultEntry(param0, -26281);
+            var6 = (MatchResultCreatureEntry) (this.field_m.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -42,7 +42,7 @@ final class vg extends BattleUpdate {
         }
     }
 
-    final void a(byte param0, bf param1) {
+    final void appendMatchResultCreature(byte param0, MatchResultCreatureEntry param1) {
         try {
           if (param0 != -28) {
             field_l = (Boolean) null;
@@ -53,7 +53,7 @@ final class vg extends BattleUpdate {
         }
     }
 
-    vg(PacketBuffer param0) {
+    MatchResultBattleUpdate(PacketBuffer param0) {
         super(6);
         int var2_int = 0;
         int var3 = 0;
@@ -72,13 +72,13 @@ final class vg extends BattleUpdate {
             }
             var3 = param0.readUnsignedByte(16711935);
             if (var3 == 0) {
-              this.field_m.addLast(new qja(param0), true);
+              this.field_m.addLast(new WinningCreatureEntry(param0), true);
               continue;
             }
             if (var3 != 1) {
               throw new IllegalStateException();
             }
-            this.field_m.addLast(new dla(param0), true);
+            this.field_m.addLast(new DefeatedCreatureEntry(param0), true);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -108,18 +108,18 @@ final class vg extends BattleUpdate {
 
     final AnimationNode createAnimation(int param0, BattleScreen param1) {
         RuntimeException var3 = null;
-        bf var4 = null;
-        wea stackIn_3_0 = null;
+        MatchResultCreatureEntry var4 = null;
+        MatchResultAnimation stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 5) {
-            var4 = (bf) null;
-            this.a((byte) -84, (bf) null);
+            var4 = (MatchResultCreatureEntry) null;
+            this.appendMatchResultCreature((byte) -84, (MatchResultCreatureEntry) null);
           }
-          stackIn_3_0 = new wea(param1, this);
+          stackIn_3_0 = new MatchResultAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -136,7 +136,7 @@ final class vg extends BattleUpdate {
     }
 
     final void write(PacketBuffer param0, int param1) {
-        bf var3 = null;
+        MatchResultCreatureEntry var3 = null;
         int var4 = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -146,18 +146,18 @@ final class vg extends BattleUpdate {
         var4 = BachelorFridge.field_y;
         try {
           param0.writeByte(this.field_m.countWithOffset(param1 ^ param1), param1 ^ -9);
-          var3 = (bf) (this.field_m.beginForward((byte) 90));
+          var3 = (MatchResultCreatureEntry) (this.field_m.beginForward((byte) 90));
           while (var3 != null) {
-            if (var3 instanceof qja) {
+            if (var3 instanceof WinningCreatureEntry) {
               param0.writeByte(0, 0);
             } else {
-              if (!(var3 instanceof dla)) {
+              if (!(var3 instanceof DefeatedCreatureEntry)) {
                 throw new IllegalStateException();
               }
               param0.writeByte(1, 0);
             }
-            var3.a(41, param0);
-            var3 = (bf) (this.field_m.nextForward(0));
+            var3.writeMatchResultCreature(41, param0);
+            var3 = (MatchResultCreatureEntry) (this.field_m.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -177,7 +177,7 @@ final class vg extends BattleUpdate {
     final static void a(Sprite param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         try {
           if (param2 != 22997) {
-            vg.releaseStatics((byte) -13);
+            MatchResultBattleUpdate.releaseStatics((byte) -13);
           }
           qg.a(param0.field_v, param4, param0, param1, 0, 0, 0, 0, SoftwareRasterizer.field_e, 0, param3, param7, param6, 0, 0, param5, param8);
         } catch (RuntimeException runtimeException) {
@@ -185,7 +185,7 @@ final class vg extends BattleUpdate {
         }
     }
 
-    public vg() {
+    public MatchResultBattleUpdate() {
         super(7);
         this.field_m = new IntrusiveDeque();
     }

@@ -95,10 +95,10 @@ final class SpiltMilkEvent extends SpecialEvent {
           }
           incrementValue$0 = param5;
           param5++;
-          hba.a(param0, param3, tj.field_b[incrementValue$0], param1 ^ 28853, param4);
+          TargetedAttackEvent.a(param0, param3, tj.field_b[incrementValue$0], param1 ^ 28853, param4);
           incrementValue$1 = param2;
           param2--;
-          hba.a(param0, param3, tj.field_b[incrementValue$1], param1 - 28843, param4);
+          TargetedAttackEvent.a(param0, param3, tj.field_b[incrementValue$1], param1 - 28843, param4);
           for (var6_int = param5; param2 >= var6_int; var6_int++) {
             var7 = tj.field_b[var6_int];
             var7[param4] = param0;
@@ -170,7 +170,7 @@ final class SpiltMilkEvent extends SpecialEvent {
           }
           pja.field_e.advanceDialogs(0);
           while (kaa.b(127)) {
-            pja.field_e.processKeyInput(dla.field_j, (byte) 7, gf.field_k);
+            pja.field_e.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, gf.field_k);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

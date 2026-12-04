@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MaskBlendOperator extends TextureOperator {
-    static du field_l;
+    static QuickChatParameterType field_l;
     static int[] field_k;
 
     final void decodeParameter(byte param0, PacketBuffer param1, int param2) {
@@ -37,10 +37,10 @@ final class MaskBlendOperator extends TextureOperator {
 
     final static void a(java.awt.Canvas param0, int param1) {
         try {
-          if (jv.field_j == 11) {
+          if (DirectionalCreatureParticleBurst.field_j == 11) {
             dja.b(false);
           }
-          nl.a(BacteriumVerticalSlideAnimation.field_q, MassPoisonSpecial.field_p, wk.field_b, -36);
+          nl.a(BacteriumVerticalSlideAnimation.field_q, MassPoisonSpecial.field_p, QuickChatPhraseArchive.field_b, -36);
           if (param1 > -122) {
             field_k = (int[]) null;
           }
@@ -78,7 +78,7 @@ final class MaskBlendOperator extends TextureOperator {
           }
         }
         if (param1 != 0) {
-          field_l = (du) null;
+          field_l = (QuickChatParameterType) null;
         }
         return var3;
     }
@@ -188,7 +188,7 @@ final class MaskBlendOperator extends TextureOperator {
             stackIn_7_0 = rm.field_c;
             return stackIn_7_0;
           }
-          var3 = RemoveDefeatedCreatureEffect.a(-1, '.', param1);
+          var3 = RemoveDefeatedCreatureEffect.splitOnCharacter(-1, '.', param1);
           if (var3.length < 2) {
             stackIn_10_0 = uc.field_j;
             return stackIn_10_0;
@@ -226,6 +226,6 @@ final class MaskBlendOperator extends TextureOperator {
     }
 
     static {
-        field_l = new du(14, 0, 4, 1);
+        field_l = new QuickChatParameterType(14, 0, 4, 1);
     }
 }

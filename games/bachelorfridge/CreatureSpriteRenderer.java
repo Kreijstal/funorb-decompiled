@@ -73,7 +73,7 @@ final class CreatureSpriteRenderer {
               3 != CreatureSpriteParticleEmitter.field_l[var13]) {
               gna.a(var7, -101, var9 << 4, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_o << 3, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_n << 3, var10 << 4, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]], var11, var8);
             } else {
-              vg.a(this.field_D[CreatureSpriteParticleEmitter.field_l[var13]], var9 << 4, 22997, var11, var7, var10 << 4, var8, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_o << 3, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_n << 3);
+              MatchResultBattleUpdate.a(this.field_D[CreatureSpriteParticleEmitter.field_l[var13]], var9 << 4, 22997, var11, var7, var10 << 4, var8, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_o << 3, this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_n << 3);
             }
           } else {
             var8 = (int)((double)var12.field_g[8].field_e * (4096.0 / (double)this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_o));
@@ -198,7 +198,7 @@ final class CreatureSpriteRenderer {
               CreatureSpriteParticleEmitter.field_l[var12] != 3) {
               gna.a(var7, param3 ^ -107, var9 << 4, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_o << 3, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_n << 3, var10 << 4, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]], var11, var8);
             } else {
-              vg.a(this.field_D[CreatureSpriteParticleEmitter.field_l[var12]], var9 << 4, param3 ^ 23005, var11, var7, var10 << 4, var8, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_o << 3, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_n << 3);
+              MatchResultBattleUpdate.a(this.field_D[CreatureSpriteParticleEmitter.field_l[var12]], var9 << 4, param3 ^ 23005, var11, var7, var10 << 4, var8, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_o << 3, this.field_D[CreatureSpriteParticleEmitter.field_l[var12]].field_n << 3);
             }
           }
         }
@@ -383,7 +383,7 @@ final class CreatureSpriteRenderer {
                   InsanoSauceAnimation.field_v[var8] != 3) {
                   gna.a(var3Lifetime1, param0 - 103, var5Lifetime1 << 4, this.field_D[InsanoSauceAnimation.field_v[var8]].field_o << 3, this.field_D[InsanoSauceAnimation.field_v[var8]].field_n << 3, var6Lifetime1 << 4, this.field_D[InsanoSauceAnimation.field_v[var8]], var7Lifetime1, var4Lifetime1);
                 } else {
-                  vg.a(this.field_D[InsanoSauceAnimation.field_v[var8]], var5Lifetime1 << 4, param0 + 22988, var7Lifetime1, var3Lifetime1, var6Lifetime1 << 4, var4Lifetime1, this.field_D[InsanoSauceAnimation.field_v[var8]].field_o << 3, this.field_D[InsanoSauceAnimation.field_v[var8]].field_n << 3);
+                  MatchResultBattleUpdate.a(this.field_D[InsanoSauceAnimation.field_v[var8]], var5Lifetime1 << 4, param0 + 22988, var7Lifetime1, var3Lifetime1, var6Lifetime1 << 4, var4Lifetime1, this.field_D[InsanoSauceAnimation.field_v[var8]].field_o << 3, this.field_D[InsanoSauceAnimation.field_v[var8]].field_n << 3);
                 }
               } else {
                 var3Lifetime1 = (int)((double)var10.field_g[8].field_d * (4096.0 / (double)this.field_D[InsanoSauceAnimation.field_v[var8]].field_n));
@@ -603,7 +603,7 @@ final class CreatureSpriteRenderer {
     }
 
     private final void drawCreatureSpriteDoubleSize(int param0, byte param1, int param2) {
-        vg.a(AlternateUsernameCredentials.field_i, param0 << 4, 22997, 0, 8192, param2 << 4, 8192, AlternateUsernameCredentials.field_i.field_o << 3, AlternateUsernameCredentials.field_i.field_n << 3);
+        MatchResultBattleUpdate.a(AlternateUsernameCredentials.field_i, param0 << 4, 22997, 0, 8192, param2 << 4, 8192, AlternateUsernameCredentials.field_i.field_o << 3, AlternateUsernameCredentials.field_i.field_n << 3);
         if (param1 != -23) {
           this.field_v = false;
         }
@@ -667,7 +667,7 @@ final class CreatureSpriteRenderer {
                     InsanoSauceAnimation.field_v[var10] != 3) {
                     gna.a(var11Lifetime1, param3 - 94, var13Lifetime1 << 4, this.field_D[InsanoSauceAnimation.field_v[var10]].field_o << 3, this.field_D[InsanoSauceAnimation.field_v[var10]].field_n << 3, var14Lifetime1 << 4, this.field_D[InsanoSauceAnimation.field_v[var10]], var15, var12Lifetime1);
                   } else {
-                    vg.a(this.field_D[InsanoSauceAnimation.field_v[var10]], var13Lifetime1 << 4, 22997, var15, var11Lifetime1, var14Lifetime1 << 4, var12Lifetime1, this.field_D[InsanoSauceAnimation.field_v[var10]].field_o << 3, this.field_D[InsanoSauceAnimation.field_v[var10]].field_n << 3);
+                    MatchResultBattleUpdate.a(this.field_D[InsanoSauceAnimation.field_v[var10]], var13Lifetime1 << 4, 22997, var15, var11Lifetime1, var14Lifetime1 << 4, var12Lifetime1, this.field_D[InsanoSauceAnimation.field_v[var10]].field_o << 3, this.field_D[InsanoSauceAnimation.field_v[var10]].field_n << 3);
                   }
                 } else {
                   var12Lifetime1 = this.field_j[InsanoSauceAnimation.field_v[var10]].field_d * (int)(4096.0 / (double)this.field_D[InsanoSauceAnimation.field_v[var10]].field_p);

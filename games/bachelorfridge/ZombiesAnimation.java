@@ -25,7 +25,7 @@ final class ZombiesAnimation extends EventAnimation {
               var7 = var3_ref.target.resolveCreatureView(-27449, this.screen);
               this.addChild(27799, new ActorAnimation(this.screen, var7));
               this.addChild(27799, new iu(67, 256));
-              this.addChild(27799, new cb(var7, 19));
+              this.addChild(27799, new TimedCreaturePoseAnimation(var7, 19));
               this.addChild(27799, new wn(var7, kna.field_g[35], 24831));
             }
             var3_ref = (EventEffect) (this.field_v.effects.nextForward(0));

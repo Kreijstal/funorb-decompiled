@@ -172,7 +172,7 @@ final class CurveOperator extends TextureOperator {
         return var8;
     }
 
-    final static TextureEllipse a(PacketBuffer param0, int param1) {
+    final static TextureEllipse decodeTextureEllipse(PacketBuffer param0, int param1) {
         RuntimeException var2 = null;
         TextureEllipse stackIn_2_0 = null;
         TextureEllipse stackIn_4_0 = null;

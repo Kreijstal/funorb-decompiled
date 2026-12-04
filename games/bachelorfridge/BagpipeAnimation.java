@@ -235,10 +235,10 @@ final class BagpipeAnimation extends EventAnimation {
           if (var6 == null) {
             SuperSpeedAllEvent.field_q = 2;
           } else {
-            if (!ValidatedTextField.a((byte) 127, (CharSequence) ((Object) var6))) {
+            if (!ValidatedTextField.canParseDecimalInt((byte) 127, (CharSequence) ((Object) var6))) {
               SuperSpeedAllEvent.field_q = 2;
             } else {
-              SuperSpeedAllEvent.field_q = pd.a((byte) 47, (CharSequence) ((Object) var6));
+              SuperSpeedAllEvent.field_q = CreatureTableEntry.parseDecimalInt((byte) 47, (CharSequence) ((Object) var6));
             }
           }
           bha.field_o = param3;

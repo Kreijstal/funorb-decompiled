@@ -104,12 +104,12 @@ final class FlySpecial extends SpecialOrder {
           CreatureType.initializeAttackShapeNameIndex((byte) -121);
           vi.b(16);
           TeleportAnimation.f(-93);
-          hba.c(7);
+          TargetedAttackEvent.c(7);
           TextureSampleOperator.d(param1 - 109);
           lg.c(8);
           FridgeFoodTutorialLesson.e(-117);
           CreatureProfileDialog.buildAnimationNameLookup((byte) -43);
-          ut.c(-22021);
+          DirectionalCreatureParticleSweep.c(-22021);
           DualLinkDequeIterator.a((byte) 80);
           if (param1 != 2) {
             field_t = (String) null;
@@ -138,7 +138,7 @@ final class FlySpecial extends SpecialOrder {
           wv.a((byte) -73, var16);
           fi.field_m = null;
           BuffVendorEvent.field_t = null;
-          du.field_a = null;
+          QuickChatParameterType.field_a = null;
           ResetAnimation.field_v = null;
           BattleResultsMenu.field_h = null;
           InsanoSauceAnimation.field_x = null;

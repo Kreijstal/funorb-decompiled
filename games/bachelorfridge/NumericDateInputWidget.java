@@ -119,14 +119,14 @@ final class NumericDateInputWidget extends DateInputWidget {
           if (param0 != 1) {
             field_O = (String) null;
           }
-          for (var1_int = 0; var1_int < bf.field_g.length; var1_int++) {
-            bf.field_g[var1_int] = new hw(IsaacRandom.field_f.field_b[var1_int]);
+          for (var1_int = 0; var1_int < MatchResultCreatureEntry.field_g.length; var1_int++) {
+            MatchResultCreatureEntry.field_g[var1_int] = new hw(IsaacRandom.field_f.field_b[var1_int]);
             var2 = SauceOfFlameEvent.field_r[var1_int][0];
             var3 = SauceOfFlameEvent.field_r[var1_int][1];
-            bf.field_g[var1_int].field_kb = -16 + var2;
-            bf.field_g[var1_int].field_rb = -16 + var3;
-            bf.field_g[var1_int].field_sb = 32;
-            bf.field_g[var1_int].field_p = 32;
+            MatchResultCreatureEntry.field_g[var1_int].field_kb = -16 + var2;
+            MatchResultCreatureEntry.field_g[var1_int].field_rb = -16 + var3;
+            MatchResultCreatureEntry.field_g[var1_int].field_sb = 32;
+            MatchResultCreatureEntry.field_g[var1_int].field_p = 32;
           }
           var6 = 0;
           var1_intLifetime1 = var6;

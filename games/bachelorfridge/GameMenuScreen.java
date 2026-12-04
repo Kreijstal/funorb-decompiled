@@ -26,18 +26,18 @@ class GameMenuScreen {
         var11 = BachelorFridge.field_y;
         if (SuperSpeedAllAnimation.field_z == null) {
           if (null == IncomingAnimation.field_v) {
-            SuperSpeedAllAnimation.field_z = RageSpecial.a(29611, "basic", "fly_small", IterableNodeHashTable.field_a);
-            vla.field_r = new IndexedSprite[2];
+            SuperSpeedAllAnimation.field_z = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "fly_small", IterableNodeHashTable.field_a);
+            TimedAreaAttackAnimation.field_r = new IndexedSprite[2];
             var2 = 0;
             while (true) {
               if (SuperSpeedAllAnimation.field_z.length > var2) {
-                vla.field_r[var2] = SuperSpeedAllAnimation.field_z[var2].copyFlippedHorizontal();
+                TimedAreaAttackAnimation.field_r[var2] = SuperSpeedAllAnimation.field_z[var2].copyFlippedHorizontal();
                 var2++;
                 if (var11 == 0) {
                   continue;
                 }
               } else {
-                AttackUpAllAnimation.field_y = RageSpecial.a(29611, "basic", "maggot_small", IterableNodeHashTable.field_a);
+                AttackUpAllAnimation.field_y = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "maggot_small", IterableNodeHashTable.field_a);
                 BacteriumBubbleAnimation.field_k = new IndexedSprite[AttackUpAllAnimation.field_y.length];
               }
               break;
@@ -54,13 +54,13 @@ class GameMenuScreen {
             if ((decompiledFrameCompleted0) &&
               (var11 != 0)) {
               AttackUpAllAnimation.field_y = SleepAnimation.field_y;
-              vla.field_r = MatchingFieldValidator.field_k;
+              TimedAreaAttackAnimation.field_r = MatchingFieldValidator.field_k;
               BacteriumBubbleAnimation.field_k = PlayerContextMenu.field_h;
               SuperSpeedAllAnimation.field_z = IncomingAnimation.field_v;
             }
           } else {
             AttackUpAllAnimation.field_y = SleepAnimation.field_y;
-            vla.field_r = MatchingFieldValidator.field_k;
+            TimedAreaAttackAnimation.field_r = MatchingFieldValidator.field_k;
             BacteriumBubbleAnimation.field_k = PlayerContextMenu.field_h;
             SuperSpeedAllAnimation.field_z = IncomingAnimation.field_v;
           }
@@ -96,7 +96,7 @@ class GameMenuScreen {
         }
         if (var8 >= 0 ||
           var11 != 0) {
-          vla.field_r[(var6 >> 2) % 2].drawTinted(-7 + var4 + var7, var5 + var8, 16711680);
+          TimedAreaAttackAnimation.field_r[(var6 >> 2) % 2].drawTinted(-7 + var4 + var7, var5 + var8, 16711680);
         }
         boolean decompiledFrameRemainder1 = true;
         boolean decompiledFrameRemainder0 = true;
@@ -177,9 +177,9 @@ class GameMenuScreen {
             return StripedProgressWidget.field_I;
           }
           if (param0 == 2) {
-            return pd.field_d;
+            return CreatureTableEntry.field_d;
           }
-          if (ut.field_o == 0 ||
+          if (DirectionalCreatureParticleSweep.field_o == 0 ||
             kaa.field_m == 0) {
             return DefaultWidgetRenderer.field_e;
           }
@@ -272,7 +272,7 @@ class GameMenuScreen {
               }
               if (decompiledSharedTail0) {
                 gs.field_f.applyLocalFoodPurchase(iea.field_d, 50);
-                pka.a((byte) -107, true);
+                LinkWidgetRenderer.a((byte) -107, true);
               }
               Crc32Table.a(33, (byte) 98);
             }
@@ -381,7 +381,7 @@ class GameMenuScreen {
         VoronoiNoiseOperator.field_r.draw(418 + var2, 41);
         if (FloodEvent.field_q &&
           GasCloudEvent.field_u) {
-          gca.field_g.draw(var2 + 410, 148);
+          CreatureStatusVisual.field_g.draw(var2 + 410, 148);
           if (BachelorFridge.field_y != 0) {
             cba.field_a.draw(var2 + 410, 148);
           }
@@ -416,10 +416,10 @@ class GameMenuScreen {
           }
           if (decompiledSharedTail0) {
             TwoAxisScrollPane.field_yb = new Sprite[4][];
-            TwoAxisScrollPane.field_yb[0] = pi.a(IterableNodeHashTable.field_a, -8845, "basic", "powerup_hp");
-            TwoAxisScrollPane.field_yb[1] = pi.a(IterableNodeHashTable.field_a, -8845, "basic", "powerup_speed");
-            TwoAxisScrollPane.field_yb[2] = pi.a(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_attack");
-            TwoAxisScrollPane.field_yb[3] = pi.a(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_special");
+            TwoAxisScrollPane.field_yb[0] = pi.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, -8845, "basic", "powerup_hp");
+            TwoAxisScrollPane.field_yb[1] = pi.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, -8845, "basic", "powerup_speed");
+            TwoAxisScrollPane.field_yb[2] = pi.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_attack");
+            TwoAxisScrollPane.field_yb[3] = pi.loadColorSpriteFramesByName(IterableNodeHashTable.field_a, param0 - 9140, "basic", "powerup_special");
           }
         }
         var2 = 590;
@@ -896,7 +896,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              lg.a(true, ut.field_o, param2);
+              lg.a(true, DirectionalCreatureParticleSweep.field_o, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -952,7 +952,7 @@ class GameMenuScreen {
                 var5 = 1;
               }
               if (this.field_e.isPointerPressed(0)) {
-                var6Lifetime2 = this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40) - (-mv.field_n + 89) >> 1;
+                var6Lifetime2 = this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40) - (-CreatureAttackAnimation.field_n + 89) >> 1;
                 var7 = CreatureProfileDialog.field_p - var6Lifetime2;
                 var8 = 256 * var7 / 89;
                 if (0 >= var8) {
@@ -1021,7 +1021,7 @@ class GameMenuScreen {
                 gka.a(-52, 230);
               }
               if (this.field_e.isPointerPressed(param0 ^ -38)) {
-                var6Lifetime1 = -89 + (this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40)) + mv.field_n >> 1;
+                var6Lifetime1 = -89 + (this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40)) + CreatureAttackAnimation.field_n >> 1;
                 var7Lifetime1 = -var6Lifetime1 + CreatureProfileDialog.field_p;
                 var8Lifetime1 = var7Lifetime1 * 230 / 89;
                 if (var8Lifetime1 > 0) {
@@ -1365,23 +1365,23 @@ class GameMenuScreen {
         }
         boolean decompiledFrameRemainder0 = true;
         if (param1 == 8) {
-          if (ut.field_o == 0 ||
+          if (DirectionalCreatureParticleSweep.field_o == 0 ||
             kaa.field_m == 0 ||
-            11 == ut.field_o ||
+            11 == DirectionalCreatureParticleSweep.field_o ||
             kaa.field_m == 11) {
             var3 = lr.field_k[7];
             decompiledFrameRemainder0 = (var4 != 0);
           }
           if (decompiledFrameRemainder0) {
-            if (1 != ut.field_o &&
+            if (1 != DirectionalCreatureParticleSweep.field_o &&
               kaa.field_m != 1) {
-              if (2 != ut.field_o &&
+              if (2 != DirectionalCreatureParticleSweep.field_o &&
                 kaa.field_m != 2 &&
-                ut.field_o != 3 &&
+                DirectionalCreatureParticleSweep.field_o != 3 &&
                 kaa.field_m != 3 &&
-                4 != ut.field_o &&
+                4 != DirectionalCreatureParticleSweep.field_o &&
                 kaa.field_m != 4) {
-                if (~kaa.field_m == ~ut.field_o) {
+                if (~kaa.field_m == ~DirectionalCreatureParticleSweep.field_o) {
                   var3 = lr.field_k[7];
                   if (var4 != 0) {
                     var3 = MassPoisonSpecial.field_t;
@@ -1415,7 +1415,7 @@ class GameMenuScreen {
             decompiledSharedTail0 = (BachelorFridge.field_y != 0);
           }
           if (decompiledSharedTail0) {
-            dupTemp$1 = FullHealEvent.a("creatureviewer_bg", IterableNodeHashTable.field_a, "basic", (byte) 58);
+            dupTemp$1 = FullHealEvent.loadFirstColorSpriteByName("creatureviewer_bg", IterableNodeHashTable.field_a, "basic", (byte) 58);
             ColorizeOperator.field_k = dupTemp$1;
             eea.field_a = dupTemp$1;
           }
@@ -1581,7 +1581,7 @@ class GameMenuScreen {
         if (this.field_b == 6) {
           if (param0 != 0 &&
             param0 != 2) {
-            if (ut.field_o != 0 &&
+            if (DirectionalCreatureParticleSweep.field_o != 0 &&
               kaa.field_m != 0) {
               return this.getButtonLeft(param0, true) + 150;
             }
@@ -1725,7 +1725,7 @@ class GameMenuScreen {
                   if (OhNoEvent.field_s == 0) {
                     continue;
                   }
-                  MatchingFieldValidator.a(2, ut.field_o, ut.field_o, false);
+                  MatchingFieldValidator.a(2, DirectionalCreatureParticleSweep.field_o, DirectionalCreatureParticleSweep.field_o, false);
                   if (var3 == 0) {
                     continue;
                   }
@@ -1739,7 +1739,7 @@ class GameMenuScreen {
                       continue;
                     }
                   }
-                  MatchingFieldValidator.a(2, ut.field_o, ut.field_o, false);
+                  MatchingFieldValidator.a(2, DirectionalCreatureParticleSweep.field_o, DirectionalCreatureParticleSweep.field_o, false);
                   if (var3 == 0) {
                     continue;
                   }
@@ -1886,7 +1886,7 @@ class GameMenuScreen {
         var9 = this.getButtonTop(param1, (byte) -121);
         if (var4Lifetime1 == 20 ||
           var4Lifetime1 == 21) {
-          var6Lifetime1 = mv.field_n + 103;
+          var6Lifetime1 = CreatureAttackAnimation.field_n + 103;
         }
         boolean decompiledFrameRemainder0 = true;
         var10 = -var6Lifetime1 + (var7 + var8) >> 1;
@@ -1944,7 +1944,7 @@ class GameMenuScreen {
         gna.a(true, var20, var5, var10, false, var9 + LinkTextWidget.field_D.field_u);
         if (20 == var4Lifetime1 ||
           var4Lifetime1 == 21) {
-          var10 = var10 + mv.field_n;
+          var10 = var10 + CreatureAttackAnimation.field_n;
           ls.field_c.drawOpaque(var10, var9);
           SoftwareRasterizer.saveClip(dfa.field_c);
           if (var4Lifetime1 != 20) {
@@ -2147,7 +2147,7 @@ class GameMenuScreen {
         if (param0 != 2) {
           this.field_e = (MenuSelectionState) null;
         }
-        vla.field_r = null;
+        TimedAreaAttackAnimation.field_r = null;
         BacteriumBubbleAnimation.field_k = null;
         BoardChange.field_i = null;
         SoundCache.field_d = null;

@@ -32,21 +32,21 @@ final class SuperSpeedEvent extends SpecialEvent {
           var9 = param3 - param0;
           var8_int = param5 + param0;
           for (var12 = param5; var8_int > var12; var12++) {
-            hba.a(param7, param1, tj.field_b[var12], 7, param6);
+            TargetedAttackEvent.a(param7, param1, tj.field_b[var12], 7, param6);
           }
           if (param4 != -1) {
             SuperSpeedEvent.resetStaticState(62);
           }
           var10 = param1 + param0;
           for (var12Lifetime1 = param3; var12Lifetime1 > var9; var12Lifetime1--) {
-            hba.a(param7, param1, tj.field_b[var12Lifetime1], 7, param6);
+            TargetedAttackEvent.a(param7, param1, tj.field_b[var12Lifetime1], 7, param6);
           }
           var11 = param6 - param0;
           for (var12Lifetime2 = var8_int; var9 >= var12Lifetime2; var12Lifetime2++) {
             var18 = tj.field_b[var12Lifetime2];
-            hba.a(param7, param1, var18, param4 + 8, var10);
-            hba.a(param2, var10, var18, 7, var11);
-            hba.a(param7, var11, var18, param4 ^ -8, param6);
+            TargetedAttackEvent.a(param7, param1, var18, param4 + 8, var10);
+            TargetedAttackEvent.a(param2, var10, var18, 7, var11);
+            TargetedAttackEvent.a(param7, var11, var18, param4 ^ -8, param6);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

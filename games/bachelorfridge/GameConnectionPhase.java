@@ -12,7 +12,7 @@ final class GameConnectionPhase {
         if (DisplayMode.field_c == this) {
           return true;
         }
-        if (this == gca.field_f) {
+        if (this == CreatureStatusVisual.field_f) {
           return true;
         }
         if (this != Crc32Table.field_a) {

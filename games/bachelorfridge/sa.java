@@ -33,35 +33,35 @@ final class sa extends pu {
             sa.decodePackedCreatureMesh(true, (BitPacketBuffer) null);
           }
           var5.field_g = (short)param1.readBits(16, (byte) 121);
-          var5.field_x = as.a(var5.field_x, 127, param1, 16);
-          var5.field_O = as.a(var5.field_O, 99, param1, 16);
-          var5.field_r = as.a(var5.field_r, 102, param1, 16);
+          var5.field_x = as.readPackedShortArray(var5.field_x, 127, param1, 16);
+          var5.field_O = as.readPackedShortArray(var5.field_O, 99, param1, 16);
+          var5.field_r = as.readPackedShortArray(var5.field_r, 102, param1, 16);
           var5.field_K = (short)param1.readBits(16, (byte) -64);
-          var5.field_C = as.a(var5.field_C, 82, param1, 16);
-          var5.field_h = as.a(var5.field_h, 123, param1, 16);
-          var5.field_t = as.a(var5.field_t, 88, param1, 16);
+          var5.field_C = as.readPackedShortArray(var5.field_C, 82, param1, 16);
+          var5.field_h = as.readPackedShortArray(var5.field_h, 123, param1, 16);
+          var5.field_t = as.readPackedShortArray(var5.field_t, 88, param1, 16);
           if (var3 != 0) {
             var5.field_i = (short)param1.readBits(16, (byte) 51);
-            var5.field_f = as.a(var5.field_f, 122, param1, 16);
-            var5.field_N = as.a(var5.field_N, 75, param1, 16);
-            var5.field_b = as.a(var5.field_b, 93, param1, 16);
-            var5.field_F = as.a(var5.field_F, 96, param1, 16);
-            var5.field_c = as.a(var5.field_c, 60, param1, 16);
-            var5.field_e = as.a(var5.field_e, 83, param1, 16);
+            var5.field_f = as.readPackedShortArray(var5.field_f, 122, param1, 16);
+            var5.field_N = as.readPackedShortArray(var5.field_N, 75, param1, 16);
+            var5.field_b = as.readPackedShortArray(var5.field_b, 93, param1, 16);
+            var5.field_F = as.readPackedShortArray(var5.field_F, 96, param1, 16);
+            var5.field_c = as.readPackedShortArray(var5.field_c, 60, param1, 16);
+            var5.field_e = as.readPackedShortArray(var5.field_e, 83, param1, 16);
           }
           if (var4 != 0) {
             param1.readBits(16, (byte) -85);
-            var5.field_y = as.a(var5.field_y, 90, param1, 16);
-            var5.field_m = as.a(var5.field_m, 59, param1, 16);
-            var5.field_l = as.a(var5.field_l, 97, param1, 16);
-            var5.field_H = as.a(var5.field_H, 96, param1, 16);
-            var5.field_v = as.a(var5.field_v, 75, param1, 16);
+            var5.field_y = as.readPackedShortArray(var5.field_y, 90, param1, 16);
+            var5.field_m = as.readPackedShortArray(var5.field_m, 59, param1, 16);
+            var5.field_l = as.readPackedShortArray(var5.field_l, 97, param1, 16);
+            var5.field_H = as.readPackedShortArray(var5.field_H, 96, param1, 16);
+            var5.field_v = as.readPackedShortArray(var5.field_v, 75, param1, 16);
           }
           if (fa.readBooleanBit((byte) -75, param1)) {
-            var5.field_w = as.a(var5.field_w, 81, param1, 16);
+            var5.field_w = as.readPackedShortArray(var5.field_w, 81, param1, 16);
           }
           if (fa.readBooleanBit((byte) -75, param1)) {
-            var5.field_d = SpecialMoveDefinition.a(var5.field_d, param1, (byte) 103, 16);
+            var5.field_d = SpecialMoveDefinition.readPackedByteArray(var5.field_d, param1, (byte) 103, 16);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_d.length; var7++) {
               if (var6 < (var5.field_d[var7] & 255)) {
@@ -343,7 +343,7 @@ final class sa extends pu {
                     return;
                   }
                   if (var2 == 22) {
-                    wk.field_a = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 48);
+                    QuickChatPhraseArchive.field_a = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 48);
                     FullHealSpecial.field_q = ((PacketBuffer) ((Object) var1)).readVarInt(-1);
                     return;
                   }
@@ -445,10 +445,10 @@ final class sa extends pu {
             }
           }
           if (var2 != 3) {
-            ce.field_y = false;
+            ChargeAttackEvent.field_y = false;
             return;
           }
-          ce.field_y = true;
+          ChargeAttackEvent.field_y = true;
           for (var3Lifetime2 = 0; LevitateEvent.field_r.length > var3Lifetime2; var3Lifetime2++) {
             LevitateEvent.field_r[var3Lifetime2] = ((PacketBuffer) ((Object) var1)).readByte(true);
           }

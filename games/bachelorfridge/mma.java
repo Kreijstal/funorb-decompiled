@@ -95,10 +95,10 @@ final class mma {
               }
               if (decompiledFrameRemainder0) {
                 dw.field_f = -1;
-                ColorRowCache.field_a = gca.field_f;
+                ColorRowCache.field_a = CreatureStatusVisual.field_f;
               }
             }
-            if (ColorRowCache.field_a == gca.field_f &&
+            if (ColorRowCache.field_a == CreatureStatusVisual.field_f &&
               StickyEvent.d((byte) -67)) {
               DefaultWidgetRenderer.field_a = BrickPatternOperator.field_m.readLong(-108);
               kda.field_b = param1;
@@ -136,7 +136,7 @@ final class mma {
               CreatureViewerTutorialLesson.field_l = BrickPatternOperator.field_m.readString(-107);
               var12 = (CharSequence) ((Object) CreatureViewerTutorialLesson.field_l);
               JaggrabDownloader.field_a = HomingMissileSpecial.a(0, var12);
-              rja.field_o = BrickPatternOperator.field_m.readUnsignedByte(16711935);
+              ChargeAttackAnimation.field_o = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               ColorRowCache.field_a = Crc32Table.field_a;
               if (uaa.field_f.getLoginPacketKind((byte) -106) == bs.field_g) {
                 DiskCacheRequest.field_u.rememberLoginMethod(94, CreatureFeedingTutorialLesson.d(-31768));

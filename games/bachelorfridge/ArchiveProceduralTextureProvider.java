@@ -70,7 +70,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
                 var5 = NanoGameClock.field_c;
               }
             } else {
-              var5 = wk.field_f;
+              var5 = QuickChatPhraseArchive.field_f;
             }
             var6 = pt.field_a[var3];
             stackIn_12_0 = true;

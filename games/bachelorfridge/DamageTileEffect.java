@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DamageTileEffect extends EventEffect {
-    static du field_j;
+    static QuickChatParameterType field_j;
     static Sprite[] field_k;
     int field_i;
     int field_l;
@@ -160,6 +160,6 @@ final class DamageTileEffect extends EventEffect {
     }
 
     static {
-        field_j = new du(1, 2, 2, 0);
+        field_j = new QuickChatParameterType(1, 2, 2, 0);
     }
 }

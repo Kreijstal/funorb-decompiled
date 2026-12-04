@@ -8,7 +8,7 @@ final class fw extends IntrusiveNode {
     static MenuSelectionState field_i;
     static ResourceArchive field_j;
     static long field_l;
-    static pd[] field_h;
+    static CreatureTableEntry[] field_h;
 
     final static void a(int param0, Sprite param1, int param2, int param3, boolean param4, Sprite param5, int param6) {
         int incrementValue$0 = 0;
@@ -131,7 +131,7 @@ final class fw extends IntrusiveNode {
           var5[3] = param2;
           var5[5] = param3;
           if (param0 > -112) {
-            field_h = (pd[]) null;
+            field_h = (CreatureTableEntry[]) null;
           }
           var5[4] = param1;
           stackIn_3_0 = var4;
@@ -193,6 +193,6 @@ final class fw extends IntrusiveNode {
 
     static {
         field_i = new MenuSelectionState(1);
-        field_h = new pd[50];
+        field_h = new CreatureTableEntry[50];
     }
 }

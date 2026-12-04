@@ -3,11 +3,11 @@
  */
 import java.util.*;
 
-final class ut extends CreatureOverlayEffect {
+final class DirectionalCreatureParticleSweep extends CreatureOverlayEffect {
     private int field_k;
     static int field_o;
-    private dha field_i;
-    private gw field_j;
+    private CurvePoint field_i;
+    private CubicBezierCurve field_j;
     static Sprite[] field_r;
     static UiComponent field_q;
     private IntrusiveDeque field_n;
@@ -19,7 +19,7 @@ final class ut extends CreatureOverlayEffect {
         int var1 = 117 / ((param0 + 74) / 48);
     }
 
-    ut(BattleScreen param0, CreatureActor param1, int param2, int param3) {
+    DirectionalCreatureParticleSweep(BattleScreen param0, CreatureActor param1, int param2, int param3) {
         super(param0, param1);
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
@@ -31,10 +31,10 @@ final class ut extends CreatureOverlayEffect {
         RuntimeException var5 = null;
         int var6 = 0;
         int var7 = 0;
-        dha var8 = null;
-        dha var9 = null;
-        dha var10 = null;
-        dha var11 = null;
+        CurvePoint var8 = null;
+        CurvePoint var9 = null;
+        CurvePoint var10 = null;
+        CurvePoint var11 = null;
         try {
           this.field_k = param2;
           this.field_p = 1 + param3;
@@ -54,11 +54,11 @@ final class ut extends CreatureOverlayEffect {
           } else {
             var6 = var6 * -1;
           }
-          var8 = new dha(0, 0);
-          var9 = new dha(var5_int, var6);
-          var10 = new dha(0, -var7);
-          var11 = new dha(var5_int, var6 - var7);
-          this.field_j = new gw(var8, var10, var11, var9, 65793);
+          var8 = new CurvePoint(0, 0);
+          var9 = new CurvePoint(var5_int, var6);
+          var10 = new CurvePoint(0, -var7);
+          var11 = new CurvePoint(var5_int, var6 - var7);
+          this.field_j = new CubicBezierCurve(var8, var10, var11, var9, 65793);
           this.field_g = 64;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -94,7 +94,7 @@ final class ut extends CreatureOverlayEffect {
         ChangeCreatureStatOrHealthEffect.a(this.field_n, param2, param0, param1 ^ -28638);
         if (param1 != 25415) {
           BitmapFont var5 = (BitmapFont) null;
-          ut.a((String[]) null, 124, (String) null, (BitmapFont) null, 98);
+          DirectionalCreatureParticleSweep.a((String[]) null, 124, (String) null, (BitmapFont) null, 98);
         }
     }
 
@@ -206,7 +206,7 @@ final class ut extends CreatureOverlayEffect {
         if (this.field_g > 0 &&
           this.field_g < 64) {
           for (var2 = 0; var2 < (120 - this.field_g) / 32; var2++) {
-            this.field_i = this.field_j.a((double)(64 - this.field_g) / 64.0, 68);
+            this.field_i = this.field_j.sampleCurvePoint((double)(64 - this.field_g) / 64.0, 68);
             var3 = -15 + (this.field_i.field_c << 4) + DiveBomberAnimation.a(30, this.field_f, -2147483648);
             var4 = -15 + (this.field_i.field_a << 4) + DiveBomberAnimation.a(30, this.field_f, -2147483648);
             var5 = 0;
@@ -241,7 +241,7 @@ final class ut extends CreatureOverlayEffect {
             eu.field_b.put((long)ra.field_k[var1_int].toLowerCase().hashCode(), (byte) -81, new ji(var1_int));
           }
           if (param0 != -22021) {
-            ut.resetStaticState(11);
+            DirectionalCreatureParticleSweep.resetStaticState(11);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

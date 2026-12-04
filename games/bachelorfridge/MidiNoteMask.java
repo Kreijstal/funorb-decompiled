@@ -23,7 +23,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static boolean decodeArchivedSpriteSheet(int param0, int param1, int param2, ResourceArchive param3) {
         byte[] var4 = null;
         RuntimeException var4_ref = null;
         byte[] var5 = null;
@@ -40,7 +40,7 @@ final class MidiNoteMask extends IntrusiveNode {
           if (var5 == null) {
             return false;
           }
-          AttackOrder.a(-42, var5);
+          AttackOrder.decodeSpriteSheetBuffers(-42, var5);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

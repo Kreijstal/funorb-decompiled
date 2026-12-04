@@ -22,7 +22,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           return;
         }
         kaa.field_m = param1;
-        ut.field_o = param2;
+        DirectionalCreatureParticleSweep.field_o = param2;
         SplitAnimation.field_v = 0;
         if (!GameClock.isNonnegativeScreenId(kaa.field_m, 120)) {
           boolean decompiledFrameRemainder0 = true;
@@ -30,10 +30,10 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (kaa.field_m != -3) {
               if (kaa.field_m != 7) {
                 if (kaa.field_m == 8) {
-                  ut.field_o = 0;
+                  DirectionalCreatureParticleSweep.field_o = 0;
                 }
               } else {
-                ut.field_o = 0;
+                DirectionalCreatureParticleSweep.field_o = 0;
               }
               if ((~OhNoEvent.field_s == param0 ||
                 OhNoEvent.field_s == 1) &&
@@ -43,13 +43,13 @@ final class MatchingFieldValidator extends TextFieldValidator {
               decompiledFrameRemainder0 = false;
             }
             else {
-              bf.field_f = false;
+              MatchResultCreatureEntry.field_f = false;
               au.field_b = true;
             }
           }
           if (decompiledFrameRemainder0) {
             if (kaa.field_m == 7) {
-              ut.field_o = 0;
+              DirectionalCreatureParticleSweep.field_o = 0;
               if ((~OhNoEvent.field_s == param0 ||
                 OhNoEvent.field_s == 1) && kaa.field_m == 0) {
                 au.field_b = false;
@@ -62,7 +62,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
                   au.field_b = false;
                 }
               } else {
-                ut.field_o = 0;
+                DirectionalCreatureParticleSweep.field_o = 0;
                 if ((~OhNoEvent.field_s == param0 ||
                   OhNoEvent.field_s == 1) && kaa.field_m == 0) {
                   au.field_b = false;
@@ -79,10 +79,10 @@ final class MatchingFieldValidator extends TextFieldValidator {
             if (kaa.field_m != -3) {
               if (kaa.field_m != 7) {
                 if (kaa.field_m == 8) {
-                  ut.field_o = 0;
+                  DirectionalCreatureParticleSweep.field_o = 0;
                 }
               } else {
-                ut.field_o = 0;
+                DirectionalCreatureParticleSweep.field_o = 0;
               }
               if (~OhNoEvent.field_s == param0) {
                 if (kaa.field_m == 0) {
@@ -99,14 +99,14 @@ final class MatchingFieldValidator extends TextFieldValidator {
               }
               return;
             }
-            bf.field_f = false;
+            MatchResultCreatureEntry.field_f = false;
             au.field_b = true;
           }
           if (kaa.field_m == 7) {
-            ut.field_o = 0;
+            DirectionalCreatureParticleSweep.field_o = 0;
           } else {
             if (kaa.field_m == 8) {
-              ut.field_o = 0;
+              DirectionalCreatureParticleSweep.field_o = 0;
             }
           }
           if (~OhNoEvent.field_s == param0) {
@@ -163,7 +163,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
               var7Lifetime1 = -var13 + (3 + ((2 + (-6 + SoundCache.field_a.field_p)) * var11 / (ArchiveIndex.field_k + 1) - 2));
               if (var12 < 5) {
                 r.field_l[var12].setBounds(var7Lifetime1, 31407, var8, var6_int, var13);
-                cb.field_o[var12].setBounds(var7Lifetime1, 31407, var9 - param1, param1, 0);
+                TimedCreaturePoseAnimation.field_o[var12].setBounds(var7Lifetime1, 31407, var9 - param1, param1, 0);
                 PasswordValidator.field_i[var12].setBounds(-param2 + var7Lifetime1 - param2, 31407, param0, var9, param2);
                 ArenaIntroductionTutorialLesson.field_m[var12].setBounds(var7Lifetime1 + (-param2 - param2), 31407, var8 - param1 - var10, var10, param2);
               } else {

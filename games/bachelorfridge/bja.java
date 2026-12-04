@@ -96,16 +96,16 @@ final class bja extends BoardChange {
         int[] var16 = null;
         var11 = BachelorFridge.field_y;
         try {
-          var12 = BagpipeSpecial.a(IterableNodeHashTable.field_a, param1 ^ -7, "basic", "fridge_rust");
-          var4 = FullHealEvent.a("fridge_drips", IterableNodeHashTable.field_a, "basic", (byte) -107);
-          var5 = FullHealEvent.a("fridge_muck", IterableNodeHashTable.field_a, "basic", (byte) -107);
+          var12 = BagpipeSpecial.loadFirstIndexedSpriteByName(IterableNodeHashTable.field_a, param1 ^ -7, "basic", "fridge_rust");
+          var4 = FullHealEvent.loadFirstColorSpriteByName("fridge_drips", IterableNodeHashTable.field_a, "basic", (byte) -107);
+          var5 = FullHealEvent.loadFirstColorSpriteByName("fridge_muck", IterableNodeHashTable.field_a, "basic", (byte) -107);
           ld.a(DirectByteStorage.field_j, var4, var5, var12, param2, param0, (byte) 27);
           if (param1 != 6) {
             return;
           }
           if (300 > ep.field_m) {
-            kaa.field_l = gw.a("basic", "freezer_clean", IterableNodeHashTable.field_a, param1 ^ -108);
-            var6 = gw.a("basic", "freezer_dirty", IterableNodeHashTable.field_a, param1 - 68);
+            kaa.field_l = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "freezer_clean", IterableNodeHashTable.field_a, param1 ^ -108);
+            var6 = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "freezer_dirty", IterableNodeHashTable.field_a, param1 - 68);
             var7 = SoftwareRasterizer.field_i;
             var8 = SoftwareRasterizer.field_c;
             var16 = SoftwareRasterizer.field_e;
@@ -118,7 +118,7 @@ final class bja extends BoardChange {
             SoftwareRasterizer.setTarget(var16, var7, var8);
             return;
           }
-          kaa.field_l = gw.a("basic", "freezer_dirty", IterableNodeHashTable.field_a, -49);
+          kaa.field_l = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "freezer_dirty", IterableNodeHashTable.field_a, -49);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

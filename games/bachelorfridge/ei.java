@@ -66,7 +66,7 @@ final class ei {
           RefreshingAnimation.a(param10, true, param6, param16);
           RageSpecial.c((byte) 13);
           ft.a(2048);
-          gca.d((byte) 124);
+          CreatureStatusVisual.d((byte) 124);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

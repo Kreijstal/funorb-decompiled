@@ -49,7 +49,7 @@ final class SuperSpeedAllEvent extends SpecialEvent {
                   }
                   if (var6 >= 2 &&
                     !param1) {
-                    stackIn_29_0 = jr.field_a;
+                    stackIn_29_0 = NamedPalettedFontLoader.field_a;
                     return stackIn_29_0;
                   }
                 }

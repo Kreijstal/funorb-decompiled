@@ -304,9 +304,9 @@ final class BufferedSocket implements Runnable {
             var17 = IntHashTable.a(DualLinkNode.field_l, param3 + param4, SnowAnimation.field_x, param2 - 170);
             var18 = IntHashTable.a(DualLinkNode.field_l, -var8 + param3, SnowAnimation.field_x, param2 ^ 170);
             var19 = IntHashTable.a(DualLinkNode.field_l, var8 + param3, SnowAnimation.field_x, param2 - 170);
-            hba.a(param5, var16, var39, 7, var18);
-            hba.a(param6, var18, var39, param2 - 163, var19);
-            hba.a(param5, var19, var39, 7, var17);
+            TargetedAttackEvent.a(param5, var16, var39, 7, var18);
+            TargetedAttackEvent.a(param6, var18, var39, param2 - 163, var19);
+            TargetedAttackEvent.a(param5, var19, var39, 7, var17);
           }
           while (true) {
             if (var7_int >= var9) {
@@ -338,24 +338,24 @@ final class BufferedSocket implements Runnable {
                   var21 = IntHashTable.a(DualLinkNode.field_l, -var17Lifetime1 + param3, SnowAnimation.field_x, 0);
                   if (GreenCreatureParticleBurst.field_n >= var16Lifetime1) {
                     var40 = tj.field_b[var16Lifetime1];
-                    hba.a(param5, var19Lifetime1, var40, 7, var21);
-                    hba.a(param6, var21, var40, 7, var20);
-                    hba.a(param5, var20, var40, 7, var18Lifetime1);
+                    TargetedAttackEvent.a(param5, var19Lifetime1, var40, 7, var21);
+                    TargetedAttackEvent.a(param6, var21, var40, 7, var20);
+                    TargetedAttackEvent.a(param5, var20, var40, 7, var18Lifetime1);
                   }
                   if (SpriteTileOperator.field_q <= var15) {
                     var41 = tj.field_b[var15];
-                    hba.a(param5, var19Lifetime1, var41, 7, var21);
-                    hba.a(param6, var21, var41, param2 ^ 173, var20);
-                    hba.a(param5, var20, var41, 7, var18Lifetime1);
+                    TargetedAttackEvent.a(param5, var19Lifetime1, var41, 7, var21);
+                    TargetedAttackEvent.a(param6, var21, var41, param2 ^ 173, var20);
+                    TargetedAttackEvent.a(param5, var20, var41, 7, var18Lifetime1);
                   }
                 } else {
                   var17Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var7_int + param3, SnowAnimation.field_x, 0);
                   var18Lifetime1 = IntHashTable.a(DualLinkNode.field_l, -var7_int + param3, SnowAnimation.field_x, 0);
                   if (GreenCreatureParticleBurst.field_n >= var16Lifetime1) {
-                    hba.a(param5, var18Lifetime1, tj.field_b[var16Lifetime1], 7, var17Lifetime1);
+                    TargetedAttackEvent.a(param5, var18Lifetime1, tj.field_b[var16Lifetime1], 7, var17Lifetime1);
                   }
                   if (SpriteTileOperator.field_q <= var15) {
-                    hba.a(param5, var18Lifetime1, tj.field_b[var15], 7, var17Lifetime1);
+                    TargetedAttackEvent.a(param5, var18Lifetime1, tj.field_b[var15], 7, var17Lifetime1);
                   }
                 }
               }
@@ -380,12 +380,12 @@ final class BufferedSocket implements Runnable {
             var18Lifetime1Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var18Lifetime1Lifetime1, SnowAnimation.field_x, 0);
             if (var7_int >= var8) {
               if (var16Lifetime1Lifetime1 <= GreenCreatureParticleBurst.field_n) {
-                hba.a(param5, var18Lifetime1Lifetime1, tj.field_b[var16Lifetime1Lifetime1], 7, var17Lifetime1Lifetime1);
+                TargetedAttackEvent.a(param5, var18Lifetime1Lifetime1, tj.field_b[var16Lifetime1Lifetime1], 7, var17Lifetime1Lifetime1);
               }
               if (var15Lifetime1 < SpriteTileOperator.field_q) {
                 continue;
               }
-              hba.a(param5, var18Lifetime1Lifetime1, tj.field_b[var15Lifetime1], param2 - 163, var17Lifetime1Lifetime1);
+              TargetedAttackEvent.a(param5, var18Lifetime1Lifetime1, tj.field_b[var15Lifetime1], param2 - 163, var17Lifetime1Lifetime1);
               continue;
             }
             if (var11 < var7_int) {
@@ -398,17 +398,17 @@ final class BufferedSocket implements Runnable {
             var21Lifetime1 = IntHashTable.a(DualLinkNode.field_l, -var19Lifetime1Lifetime1 + param3, SnowAnimation.field_x, 0);
             if (GreenCreatureParticleBurst.field_n >= var16Lifetime1Lifetime1) {
               var42 = tj.field_b[var16Lifetime1Lifetime1];
-              hba.a(param5, var18Lifetime1Lifetime1, var42, 7, var21Lifetime1);
-              hba.a(param6, var21Lifetime1, var42, 7, var20Lifetime1);
-              hba.a(param5, var20Lifetime1, var42, 7, var17Lifetime1Lifetime1);
+              TargetedAttackEvent.a(param5, var18Lifetime1Lifetime1, var42, 7, var21Lifetime1);
+              TargetedAttackEvent.a(param6, var21Lifetime1, var42, 7, var20Lifetime1);
+              TargetedAttackEvent.a(param5, var20Lifetime1, var42, 7, var17Lifetime1Lifetime1);
             }
             if (SpriteTileOperator.field_q > var15Lifetime1) {
               continue;
             }
             var43 = tj.field_b[var15Lifetime1];
-            hba.a(param5, var18Lifetime1Lifetime1, var43, 7, var21Lifetime1);
-            hba.a(param6, var21Lifetime1, var43, param2 ^ 173, var20Lifetime1);
-            hba.a(param5, var20Lifetime1, var43, 7, var17Lifetime1Lifetime1);
+            TargetedAttackEvent.a(param5, var18Lifetime1Lifetime1, var43, 7, var21Lifetime1);
+            TargetedAttackEvent.a(param6, var21Lifetime1, var43, param2 ^ 173, var20Lifetime1);
+            TargetedAttackEvent.a(param5, var20Lifetime1, var43, 7, var17Lifetime1Lifetime1);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

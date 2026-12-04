@@ -2,14 +2,14 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class tj {
-    static du field_d;
+    static QuickChatParameterType field_d;
     static int[] field_e;
     static int[] field_f;
     static int[][] field_b;
     static String field_a;
     static byte[] field_c;
 
-    final static Sprite[] a(Sprite[] param0, byte param1) {
+    final static Sprite[] resetSpriteOffsetsAndCanvasSizes(Sprite[] param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         Sprite var3_ref_kv = null;
@@ -99,7 +99,7 @@ final class tj {
 
     static {
         field_e = new int[]{31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
-        field_d = new du(8, 0, 4, 1);
+        field_d = new QuickChatParameterType(8, 0, 4, 1);
         field_c = new byte[]{(byte) 1, (byte) 0, (byte)3, (byte) 0, (byte) 1};
         field_a = "Continue";
     }

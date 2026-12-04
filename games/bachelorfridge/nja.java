@@ -82,7 +82,7 @@ final class nja {
         }
     }
 
-    final static Sprite a(boolean param0) {
+    final static Sprite buildFirstDecodedColorSprite(boolean param0) {
         int var5_int = 0;
         int var6 = 0;
         int var1;

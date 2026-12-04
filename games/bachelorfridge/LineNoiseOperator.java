@@ -149,7 +149,7 @@ final class LineNoiseOperator extends TextureOperator {
         }
     }
 
-    final static PalettedBitmapFont a(byte[] param0, int param1, boolean param2, IndexedSprite[] param3, int param4, int param5) {
+    final static PalettedBitmapFont buildRoundedOutlinePalettedFont(byte[] param0, int param1, boolean param2, IndexedSprite[] param3, int param4, int param5) {
         int var16_int = 0;
         byte[] array$0 = null;
         int var26 = 0;

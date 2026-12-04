@@ -114,18 +114,18 @@ final class ColorFillOperator extends TextureOperator {
     }
 
     final static void b(int param0, int param1) {
-        bf.field_h = new TutorialLesson[11];
-        bf.field_h[0] = (TutorialLesson) ((Object) new WelcomeTutorialLesson());
-        bf.field_h[1] = (TutorialLesson) ((Object) new FridgeControlsTutorialLesson());
-        bf.field_h[2] = (TutorialLesson) ((Object) new FridgeFoodTutorialLesson());
-        bf.field_h[3] = (TutorialLesson) ((Object) new ShoppingBagTutorialLesson());
-        bf.field_h[4] = (TutorialLesson) ((Object) new CreatureFeedingTutorialLesson());
-        bf.field_h[5] = (TutorialLesson) ((Object) new CreatureViewerTutorialLesson());
-        bf.field_h[6] = (TutorialLesson) ((Object) new ArenaIntroductionTutorialLesson());
-        bf.field_h[7] = (TutorialLesson) ((Object) new ArenaBasicsTutorialLesson());
-        bf.field_h[8] = (TutorialLesson) ((Object) new ArenaCombatTutorialLesson());
-        bf.field_h[9] = (TutorialLesson) ((Object) new FirstBattleTutorialLesson());
-        bf.field_h[10] = (TutorialLesson) ((Object) new BattleResultsTutorialLesson());
+        MatchResultCreatureEntry.field_h = new TutorialLesson[11];
+        MatchResultCreatureEntry.field_h[0] = (TutorialLesson) ((Object) new WelcomeTutorialLesson());
+        MatchResultCreatureEntry.field_h[1] = (TutorialLesson) ((Object) new FridgeControlsTutorialLesson());
+        MatchResultCreatureEntry.field_h[2] = (TutorialLesson) ((Object) new FridgeFoodTutorialLesson());
+        MatchResultCreatureEntry.field_h[3] = (TutorialLesson) ((Object) new ShoppingBagTutorialLesson());
+        MatchResultCreatureEntry.field_h[4] = (TutorialLesson) ((Object) new CreatureFeedingTutorialLesson());
+        MatchResultCreatureEntry.field_h[5] = (TutorialLesson) ((Object) new CreatureViewerTutorialLesson());
+        MatchResultCreatureEntry.field_h[6] = (TutorialLesson) ((Object) new ArenaIntroductionTutorialLesson());
+        MatchResultCreatureEntry.field_h[7] = (TutorialLesson) ((Object) new ArenaBasicsTutorialLesson());
+        MatchResultCreatureEntry.field_h[8] = (TutorialLesson) ((Object) new ArenaCombatTutorialLesson());
+        MatchResultCreatureEntry.field_h[9] = (TutorialLesson) ((Object) new FirstBattleTutorialLesson());
+        MatchResultCreatureEntry.field_h[10] = (TutorialLesson) ((Object) new BattleResultsTutorialLesson());
         if (param1 != 20208) {
           ColorFillOperator.b(121, -115);
         }
@@ -137,7 +137,7 @@ final class ColorFillOperator extends TextureOperator {
           DateInputWidget.field_I = false;
         }
         if (8 > CreatureType.field_n) {
-          pka.field_f = false;
+          LinkWidgetRenderer.field_f = false;
         }
         if (CreatureType.field_n <= 3) {
           FloodEvent.field_q = false;
@@ -166,7 +166,7 @@ final class ColorFillOperator extends TextureOperator {
         if (ChangeAllCreaturesHealthEffect.d((byte) 54)) {
           AccountRequestState.field_a = false;
         } else {
-          bf.field_h[CreatureType.field_n].resetLessonProgress(108);
+          MatchResultCreatureEntry.field_h[CreatureType.field_n].resetLessonProgress(108);
           ua.field_b = true;
           AccountRequestState.field_a = true;
           BattleCreature.initializeTutorialPanels(false);

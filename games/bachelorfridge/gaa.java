@@ -39,7 +39,7 @@ final class gaa extends lg {
           param1.field_g = false;
           param1.field_e = 0;
           bga.field_l = new QuickChatCategoryArchive(var3_int, param1, param1);
-          WrappedAngleInterpolator.field_h = new wk(var3_int, param1, param1, new oe());
+          WrappedAngleInterpolator.field_h = new QuickChatPhraseArchive(var3_int, param1, param1, new oe());
           var4 = CurryArenaTheme.findDefaultQuickChatCategory(128);
           if (var4 == null) {
             var12 = (Throwable) null;
@@ -50,7 +50,7 @@ final class gaa extends lg {
           var13 = (BitmapFont) null;
           mj.field_k = RisingStatusIconEffect.a(1513239, 1513239, 0, 1127256, 65793, 8947848, -24, (BitmapFont) null, 4020342, 2245737, 5138823, 65793, 65793);
           tga.field_p = RisingStatusIconEffect.a(0, 0, 16764006, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
-          jv.field_i = RisingStatusIconEffect.a(0, 0, 16777215, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
+          DirectionalCreatureParticleBurst.field_i = RisingStatusIconEffect.a(0, 0, 16777215, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
           var5 = SoftwareRasterizer.field_i;
           var6 = SoftwareRasterizer.field_c;
           var17 = SoftwareRasterizer.field_e;
@@ -64,7 +64,7 @@ final class gaa extends lg {
             SoftwareRasterizer.drawVerticalLine(var8, var8 + 1, 14 - (var8 << 1), 16777215);
           }
           SoftwareRasterizer.setTarget(var17, var5, var6);
-          BattleResultsTutorialLesson.field_m = CreatureActor.buildQuickChatCategoryMenu(mj.field_k, var4, tga.field_p, jv.field_i, false);
+          BattleResultsTutorialLesson.field_m = CreatureActor.buildQuickChatCategoryMenu(mj.field_k, var4, tga.field_p, DirectionalCreatureParticleBurst.field_i, false);
           fo.field_a.children = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

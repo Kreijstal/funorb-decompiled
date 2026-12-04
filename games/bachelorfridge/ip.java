@@ -60,7 +60,7 @@ final class ip extends TileEffect {
             return stackIn_12_0;
           }
           if (100 <= ArenaIntroductionTutorialLesson.field_l) {
-            stackIn_15_0 = c.field_i;
+            stackIn_15_0 = HoveringStatusVisual.field_i;
             return stackIn_15_0;
           }
           if (BirthDateValidator.a(3, param0)) {

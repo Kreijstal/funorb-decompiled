@@ -53,7 +53,7 @@ final class SpecialMoveDefinition extends MoveDefinition {
         return 2;
     }
 
-    final static byte[] a(byte[] param0, BitPacketBuffer param1, byte param2, int param3) {
+    final static byte[] readPackedByteArray(byte[] param0, BitPacketBuffer param1, byte param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;

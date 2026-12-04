@@ -64,7 +64,7 @@ final class ll extends pu {
         }
     }
 
-    final static BinaryBitmapFont a(byte[] param0, int param1, IndexedSprite[] param2) {
+    final static BinaryBitmapFont buildOutlinedCoverageFont(byte[] param0, int param1, IndexedSprite[] param2) {
         int var8_int = 0;
         byte[] array$0 = null;
         int incrementValue$3 = 0;

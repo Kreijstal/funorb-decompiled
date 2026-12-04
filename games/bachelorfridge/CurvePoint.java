@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class dha {
+final class CurvePoint {
     int field_a;
     static kf field_b;
     static String field_d;
@@ -123,7 +123,7 @@ final class dha {
         field_d = null;
         field_b = null;
         if (!param0) {
-          dha.a((byte) 25, 125);
+          CurvePoint.a((byte) 25, 125);
         }
     }
 
@@ -175,7 +175,7 @@ final class dha {
         }
     }
 
-    dha(int param0, int param1) {
+    CurvePoint(int param0, int param1) {
         this.field_a = param1;
         this.field_c = param0;
     }

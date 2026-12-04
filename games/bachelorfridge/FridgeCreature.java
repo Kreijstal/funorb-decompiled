@@ -43,7 +43,7 @@ final class FridgeCreature extends IntrusiveNode {
         int var4;
         int var5;
         int var6;
-        pd var7;
+        CreatureTableEntry var7;
         int var7_int;
         int var8;
         int var9;
@@ -152,9 +152,9 @@ final class FridgeCreature extends IntrusiveNode {
             if (!param2.equals("left_eye") &&
               !param2.equals("right_eye") &&
               !param2.equals("mouth")) {
-              var5_array = gw.a("bacteria_components", param2 + "_0" + var4, param0, param1 - 51);
+              var5_array = CubicBezierCurve.loadRgbSpriteFramesByName("bacteria_components", param2 + "_0" + var4, param0, param1 - 51);
             } else {
-              var5_array = pi.a(param0, -8845, "bacteria_components", param2 + "_0" + var4);
+              var5_array = pi.loadColorSpriteFramesByName(param0, -8845, "bacteria_components", param2 + "_0" + var4);
             }
             for (var6 = 0; var6 < var5_array.length; var6++) {
               var3[10 * var4 + var6] = var5_array[var6];

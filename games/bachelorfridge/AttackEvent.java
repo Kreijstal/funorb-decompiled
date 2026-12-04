@@ -103,8 +103,8 @@ class AttackEvent extends CreatureEvent {
     AnimationNode createAnimation(int param0, BattleScreen param1) {
         RuntimeException var3 = null;
         AnimationNode stackIn_2_0 = null;
-        vla stackIn_5_0 = null;
-        mv stackIn_7_0 = null;
+        TimedAreaAttackAnimation stackIn_5_0 = null;
+        CreatureAttackAnimation stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -115,10 +115,10 @@ class AttackEvent extends CreatureEvent {
             return stackIn_2_0;
           }
           if (4 != ((BasicMoveDefinition) (al.a(-121, this.moveId))).field_p) {
-            stackIn_7_0 = new mv(param1, this);
+            stackIn_7_0 = new CreatureAttackAnimation(param1, this);
             return (AnimationNode) ((Object) stackIn_7_0);
           }
-          stackIn_5_0 = new vla(param1, this);
+          stackIn_5_0 = new TimedAreaAttackAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_5_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -255,7 +255,7 @@ class AttackEvent extends CreatureEvent {
                   var5 = 0;
                 }
               }
-              if (!(this instanceof hba)) {
+              if (!(this instanceof TargetedAttackEvent)) {
                 ((DamageEffect) (var4)).a((byte) -66, var10, param0, this.field_q);
                 var4 = (EventEffect) (this.field_o.nextForward(0));
                 continue;

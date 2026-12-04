@@ -150,7 +150,7 @@ final class pt implements WidgetRenderer {
                 if (stackIn_68_0 > stackIn_68_1) {
                   BattleResultsMenu.field_i[var23Lifetime2] = -2147483648;
                 } else {
-                  du.field_e[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
+                  QuickChatParameterType.field_e[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
                   NoEffectSpecialEvent.field_s[var23Lifetime2] = var22Lifetime2 + var28Lifetime1 / var29Lifetime1;
                   if (var29Lifetime1 > var8) {
                     var8 = var29Lifetime1;

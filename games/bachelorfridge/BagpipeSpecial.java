@@ -5,7 +5,7 @@ final class BagpipeSpecial extends SpecialOrder {
     static PlatformTask field_p;
     static String field_q;
 
-    final static IndexedSprite a(ResourceArchive param0, int param1, String param2, String param3) {
+    final static IndexedSprite loadFirstIndexedSpriteByName(ResourceArchive param0, int param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -22,7 +22,7 @@ final class BagpipeSpecial extends SpecialOrder {
         try {
           if (param1 != -1) {
             var6 = (String) null;
-            BagpipeSpecial.a((ResourceArchive) null, -47, (String) null, (String) null);
+            BagpipeSpecial.loadFirstIndexedSpriteByName((ResourceArchive) null, -47, (String) null, (String) null);
           }
           var4_int = param0.getGroupId(param2, false);
           var5 = param0.getFileId((byte) 6, var4_int, param3);
@@ -155,7 +155,7 @@ final class BagpipeSpecial extends SpecialOrder {
         return CreaturePartTransform.field_i;
     }
 
-    final static TextureCubicCurve a(boolean param0, PacketBuffer param1) {
+    final static TextureCubicCurve decodeTextureCubicCurve(boolean param0, PacketBuffer param1) {
         RuntimeException var2 = null;
         PacketBuffer var3 = null;
         TextureCubicCurve stackIn_3_0 = null;
@@ -166,7 +166,7 @@ final class BagpipeSpecial extends SpecialOrder {
         try {
           if (param0) {
             var3 = (PacketBuffer) null;
-            BagpipeSpecial.a(false, (PacketBuffer) null);
+            BagpipeSpecial.decodeTextureCubicCurve(false, (PacketBuffer) null);
           }
           stackIn_3_0 = new TextureCubicCurve(param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readUnsignedMedium(3), param1.readUnsignedByte(16711935));
           return stackIn_3_0;

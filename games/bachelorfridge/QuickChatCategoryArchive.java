@@ -150,7 +150,7 @@ final class QuickChatCategoryArchive {
           if (var44.field_d != null &&
             var44.field_n > 1) {
             var60 = var44.field_d;
-            dla.a(0, fg.field_a, 72, var60, 0);
+            DefeatedCreatureEntry.groupMeshFacesByRenderPriority(0, fg.field_a, 72, var60, 0);
           } else {
             FloodEvent.d(-372);
           }
@@ -222,11 +222,11 @@ final class QuickChatCategoryArchive {
               stackIn_41_0 = null;
             }
             var21 = stackIn_41_0;
-            var22 = du.field_e[var15Lifetime1];
+            var22 = QuickChatParameterType.field_e[var15Lifetime1];
             var23 = NoEffectSpecialEvent.field_s[var15Lifetime1];
-            var24 = du.field_e[var16];
+            var24 = QuickChatParameterType.field_e[var16];
             var25 = NoEffectSpecialEvent.field_s[var16];
-            var26 = du.field_e[var17];
+            var26 = QuickChatParameterType.field_e[var17];
             var27 = NoEffectSpecialEvent.field_s[var17];
             if (var18 == var19 &&
               var19 == var20) {
@@ -264,7 +264,7 @@ final class QuickChatCategoryArchive {
               var38 = var38 + 65793 * var32;
               var37 = var37 + 65793 * var31;
               var39 = var39 + 65793 * var33;
-              ba.a(var26, var23, var39 >> 16, var38 >> 16, var37 >> 16, var38 & 255, (var38 & 65511) >> 8, var25, var37 >> 8 & 255, var39 & 255, var37 & 255, var27, var24, var22, (byte) 50, (65416 & var39) >> 8);
+              TargetedAttackAnimation.drawGouraudRgbTriangle(var26, var23, var39 >> 16, var38 >> 16, var37 >> 16, var38 & 255, (var38 & 65511) >> 8, var25, var37 >> 8 & 255, var39 & 255, var37 & 255, var27, var24, var22, (byte) 50, (65416 & var39) >> 8);
             }
           }
           return;

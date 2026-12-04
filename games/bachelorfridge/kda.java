@@ -47,17 +47,17 @@ class kda {
         if (param0 <= 92) {
           kda.a(-99, -54);
         }
-        if (bf.field_h[CreatureType.field_n].isLessonComplete((byte) 95)) {
-          if (!bf.field_h[CreatureType.field_n].field_i) {
-            return bf.field_h[CreatureType.field_n].field_h[-1 + bf.field_h[CreatureType.field_n].field_a];
+        if (MatchResultCreatureEntry.field_h[CreatureType.field_n].isLessonComplete((byte) 95)) {
+          if (!MatchResultCreatureEntry.field_h[CreatureType.field_n].field_i) {
+            return MatchResultCreatureEntry.field_h[CreatureType.field_n].field_h[-1 + MatchResultCreatureEntry.field_h[CreatureType.field_n].field_a];
           }
           return null;
         }
-        if (bf.field_h[CreatureType.field_n].field_i) {
-          return bf.field_h[CreatureType.field_n].field_h[bf.field_h[CreatureType.field_n].field_e];
+        if (MatchResultCreatureEntry.field_h[CreatureType.field_n].field_i) {
+          return MatchResultCreatureEntry.field_h[CreatureType.field_n].field_h[MatchResultCreatureEntry.field_h[CreatureType.field_n].field_e];
         }
-        if (!bf.field_h[CreatureType.field_n].field_i) {
-          return bf.field_h[CreatureType.field_n].field_h[-1 + bf.field_h[CreatureType.field_n].field_a];
+        if (!MatchResultCreatureEntry.field_h[CreatureType.field_n].field_i) {
+          return MatchResultCreatureEntry.field_h[CreatureType.field_n].field_h[-1 + MatchResultCreatureEntry.field_h[CreatureType.field_n].field_a];
         }
         return null;
     }

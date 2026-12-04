@@ -33,7 +33,7 @@ final class ft extends IntrusiveNode {
           ChangeHealthAndStatusEffect.field_i = true;
           int var1 = -76 % ((param0 - 32) / 42);
           OneAnimation.a(false, 19626);
-          jv.field_j = 0;
+          DirectionalCreatureParticleBurst.field_j = 0;
           return;
         }
         throw new IllegalStateException();

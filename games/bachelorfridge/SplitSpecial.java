@@ -184,7 +184,7 @@ final class SplitSpecial extends SpecialOrder {
                     !AlphaWidgetContainer.field_I) {
                     if (!sea.field_j) {
                       var17 = NetworkGameClient.field_u;
-                      var18 = lga.substituteIndexedPlaceholders(true, new String[]{var16}, jv.field_m);
+                      var18 = lga.substituteIndexedPlaceholders(true, new String[]{var16}, DirectionalCreatureParticleBurst.field_m);
                       var17.field_a.a(var18, true, 8);
                     }
                     var17Lifetime1 = NetworkGameClient.field_u;

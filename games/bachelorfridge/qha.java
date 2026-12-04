@@ -52,14 +52,14 @@ final class qha {
     final static void a(int param0, ResourceArchive param1) {
         try {
           IterableNodeHashTable.field_a = param1;
-          vj.field_p = FullHealEvent.a("logo", param1, "minimal", (byte) -86);
+          vj.field_p = FullHealEvent.loadFirstColorSpriteByName("logo", param1, "minimal", (byte) -86);
           if (param0 < 114) {
             ResourceArchive var3 = (ResourceArchive) null;
             qha.a(-41, (ResourceArchive) null);
           }
-          FullscreenStatusDialog.field_S = FullHealEvent.a("loading", param1, "minimal", (byte) -74);
-          ml.field_a = BagpipeSpecial.a(param1, -1, "minimal", "fridgedoor2d");
-          ColorGradientOperator.field_p = BagpipeSpecial.a(param1, -1, "minimal", "fridge_left");
+          FullscreenStatusDialog.field_S = FullHealEvent.loadFirstColorSpriteByName("loading", param1, "minimal", (byte) -74);
+          ml.field_a = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "minimal", "fridgedoor2d");
+          ColorGradientOperator.field_p = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "minimal", "fridge_left");
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qha.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -180,10 +180,10 @@ final class pna extends UiComponent {
           uha.field_Xb = param12;
           co.field_a = param14;
           gk.field_c = param7;
-          ut.field_r = gw.a("lobby", "gameprivacy", param2, -89);
-          AxisScrollbar.field_Db = gw.a("lobby", "ratedgame", param2, -81);
-          GasCloudAnimation.field_H = gw.a("lobby", "opentome", param2, -78);
-          EffectBatch.field_k = gw.a("lobby", "allowspectators", param2, -72);
+          DirectionalCreatureParticleSweep.field_r = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "gameprivacy", param2, -89);
+          AxisScrollbar.field_Db = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "ratedgame", param2, -81);
+          GasCloudAnimation.field_H = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "opentome", param2, -78);
+          EffectBatch.field_k = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "allowspectators", param2, -72);
           QuickChatCategoryArchive.field_d = new String[5];
           QuickChatCategoryArchive.field_d[0] = ClampOperator.field_m;
           QuickChatCategoryArchive.field_d[4] = OneEvent.field_s;
@@ -193,7 +193,7 @@ final class pna extends UiComponent {
           tv.field_o = new UiComponent(0L, (UiComponent) null);
           fja.field_a = new UiComponent(0L, iia.field_m, bs.field_j);
           oca.field_n = new UiComponent(0L, vda.field_a, tv.field_m);
-          LocalizedTextResources.field_m = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
+          LocalizedTextResources.field_m = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), MatchResultBattleUpdate.field_k, MoveEventAnimation.field_y);
           tv.field_o.addChildComponent(-1, fja.field_a);
           if (IntrusiveDeque.field_c) {
             tv.field_o.addChildComponent(-1, oca.field_n);
@@ -215,7 +215,7 @@ final class pna extends UiComponent {
           SplitSpecial.field_p = new UiComponent(0L, DisableAnimation.field_z, oda.field_a);
           ModalDialog.field_F = new UiComponent(0L, DisableAnimation.field_z, LoginCredentials.field_b);
           TextLinkRegion.field_l = new UiComponent(0L, vda.field_a, fu.field_s);
-          p.field_n = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
+          p.field_n = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), MatchResultBattleUpdate.field_k, MoveEventAnimation.field_y);
           ae.field_a = new UiComponent(0L, TextureShape.field_b, si.field_d.toUpperCase());
           ae.field_a.field_u = IntrusiveDeque.field_c;
           stackIn_8_0 = null;
@@ -229,7 +229,7 @@ final class pna extends UiComponent {
           } else {
             stackIn_9_0 = null;
             stackIn_9_1 = null;
-            stackIn_9_4 = mv.field_m;
+            stackIn_9_4 = CreatureAttackAnimation.field_m;
           }
           BagpipeAnimation.field_y = new UiComponent(stackIn_8_2, stackIn_8_3, ((String) (Object) stackIn_9_4).toUpperCase());
           FullHealSpecial.field_r = new UiComponent(0L, (UiComponent) null);
@@ -255,7 +255,7 @@ final class pna extends UiComponent {
           sb.field_n = new UiComponent(0L, BoundedRandomAccessFile.field_d);
           sb.field_n.addChildComponent(-1, RaiseSpecial.field_q);
           sb.field_n.addChildComponent(-1, BacteriumHorizontalStepAnimation.field_l);
-          sr.field_b = new UiComponent(0L, vg.field_k);
+          sr.field_b = new UiComponent(0L, MatchResultBattleUpdate.field_k);
           sr.field_b.inheritComponentStyle(qs.field_m, 58);
           var16 = sr.field_b;
           sr.field_b.field_Y = 1;
@@ -264,50 +264,50 @@ final class pna extends UiComponent {
           StampedeSpecial.field_t = new UiComponent(0L, qs.field_m);
           StampedeSpecial.field_t.field_N = 1;
           FlirtEvent.field_t = new UiComponent(0L, iia.field_m, bs.field_j);
-          ut.field_q = new UiComponent(0L, vda.field_a, tv.field_m);
-          SnowEvent.field_q = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
+          DirectionalCreatureParticleSweep.field_q = new UiComponent(0L, vda.field_a, tv.field_m);
+          SnowEvent.field_q = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), MatchResultBattleUpdate.field_k, MoveEventAnimation.field_y);
           ByteStorage.field_f.addChildComponent(-1, StampedeSpecial.field_t);
           ByteStorage.field_f.addChildComponent(-1, FlirtEvent.field_t);
           if (IntrusiveDeque.field_c) {
-            ByteStorage.field_f.addChildComponent(-1, ut.field_q);
+            ByteStorage.field_f.addChildComponent(-1, DirectionalCreatureParticleSweep.field_q);
           }
           ByteStorage.field_f.addChildComponent(-1, SnowEvent.field_q);
           jj.field_wb = new UiComponent(0L, iw.field_a, ArmPetAttackEffect.field_i.toUpperCase());
           GzipDecompressor.field_a = new UiComponent(0L, p.field_o);
           ArchiveNetworkClient.field_i = new UiComponent(0L, SlowAllAnimation.field_v);
           CreaturePoseEffect.field_j = new UiComponent(0L, rda.field_a, IterableDualLinkDeque.field_c.toUpperCase());
-          pka.field_b = new UiComponent[param3 + 4];
+          LinkWidgetRenderer.field_b = new UiComponent[param3 + 4];
           gd.field_n = new gna[4 + param3][];
-          pka.field_b[0] = new UiComponent(0L, AchievementsMenu.field_n, BitPacketBuffer.field_k);
+          LinkWidgetRenderer.field_b[0] = new UiComponent(0L, AchievementsMenu.field_n, BitPacketBuffer.field_k);
           gd.field_n[0] = new gna[6];
           for (var17_int = 0; var17_int < 5; var17_int++) {
-            gd.field_n[0][var17_int + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, ut.field_r[var17_int], QuickChatCategoryArchive.field_d[var17_int]);
+            gd.field_n[0][var17_int + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, DirectionalCreatureParticleSweep.field_r[var17_int], QuickChatCategoryArchive.field_d[var17_int]);
           }
           if (qha.field_c.length >= 2) {
-            pka.field_b[1] = new UiComponent(0L, AchievementsMenu.field_n, gb.field_j);
+            LinkWidgetRenderer.field_b[1] = new UiComponent(0L, AchievementsMenu.field_n, gb.field_j);
             array$0 = new gna[qha.field_c.length + 1];
             gd.field_n[1] = array$0;
-            gd.field_n[1][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, WhirlpoolDigest.field_j);
+            gd.field_n[1][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
             for (var17_intLifetime1 = 0; qha.field_c.length > var17_intLifetime1; var17_intLifetime1++) {
-              gd.field_n[1][1 + var17_intLifetime1] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, Integer.toString(qha.field_c[var17_intLifetime1]));
+              gd.field_n[1][1 + var17_intLifetime1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, Integer.toString(qha.field_c[var17_intLifetime1]));
             }
           }
-          pka.field_b[2] = new UiComponent(0L, AchievementsMenu.field_n, SauceOfFlameSpecial.field_q);
-          gd.field_n[2] = new gna[]{new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, WhirlpoolDigest.field_j), new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, EffectBatch.field_k[0], fl.field_l), new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, EffectBatch.field_k[1], vj.field_l)};
+          LinkWidgetRenderer.field_b[2] = new UiComponent(0L, AchievementsMenu.field_n, SauceOfFlameSpecial.field_q);
+          gd.field_n[2] = new gna[]{new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j), new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[0], fl.field_l), new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[1], vj.field_l)};
           if (bma.field_u > 1) {
-            pka.field_b[3] = new UiComponent(0L, AchievementsMenu.field_n, MassPoisonAnimation.field_w);
+            LinkWidgetRenderer.field_b[3] = new UiComponent(0L, AchievementsMenu.field_n, MassPoisonAnimation.field_w);
             array$1 = new gna[1 + bma.field_u];
             gd.field_n[3] = array$1;
-            gd.field_n[3][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, WhirlpoolDigest.field_j);
+            gd.field_n[3][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
             for (var17_intLifetime2 = 0; var17_intLifetime2 < bma.field_u; var17_intLifetime2++) {
-              gd.field_n[3][var17_intLifetime2 + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, BattleParticle.field_f[var17_intLifetime2]);
+              gd.field_n[3][var17_intLifetime2 + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, BattleParticle.field_f[var17_intLifetime2]);
             }
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param3; var17_intLifetime3++) {
-            pka.field_b[4 + var17_intLifetime3] = new UiComponent(0L, AchievementsMenu.field_n, kka.field_k[var17_intLifetime3]);
+            LinkWidgetRenderer.field_b[4 + var17_intLifetime3] = new UiComponent(0L, AchievementsMenu.field_n, kka.field_k[var17_intLifetime3]);
             array$2 = new gna[1 + dda.bitwiseAnd(255, (int) dw.field_g[var17_intLifetime3])];
             gd.field_n[var17_intLifetime3 + 4] = array$2;
-            gd.field_n[4 + var17_intLifetime3][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) null, WhirlpoolDigest.field_j);
+            gd.field_n[4 + var17_intLifetime3][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
             for (var18 = 0; var18 < (dw.field_g[var17_intLifetime3] & 255); var18++) {
               if (rha.field_e == null) {
                 var19_ref = null;
@@ -327,12 +327,12 @@ final class pna extends UiComponent {
                   var20 = co.field_a[var17_intLifetime3][var18];
                 }
               }
-              gd.field_n[var17_intLifetime3 + 4][var18 + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, (Sprite) (var19_ref), (String) (var20));
+              gd.field_n[var17_intLifetime3 + 4][var18 + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) (var19_ref), (String) (var20));
             }
           }
           for (var17_intLifetime4 = 0; var17_intLifetime4 < param3 + 4; var17_intLifetime4++) {
-            if (pka.field_b[var17_intLifetime4] != null) {
-              pka.field_b[var17_intLifetime4].field_B = 11;
+            if (LinkWidgetRenderer.field_b[var17_intLifetime4] != null) {
+              LinkWidgetRenderer.field_b[var17_intLifetime4].field_B = 11;
             }
             if (gd.field_n[var17_intLifetime4] != null) {
               for (var18Lifetime1 = 0; gd.field_n[var17_intLifetime4].length > var18Lifetime1; var18Lifetime1++) {
@@ -358,7 +358,7 @@ final class pna extends UiComponent {
             if ((var18Lifetime2 != 1 ||
               !(qha.field_c.length < 2)) && (var18Lifetime2 != 3 ||
               !(bma.field_u <= 1))) {
-              ArchiveNetworkClient.field_i.addChildComponent(-1, pka.field_b[var18Lifetime2]);
+              ArchiveNetworkClient.field_i.addChildComponent(-1, LinkWidgetRenderer.field_b[var18Lifetime2]);
               for (var19 = 0; gd.field_n[var18Lifetime2].length > var19; var19++) {
                 if (null != gd.field_n[var18Lifetime2][var19]) {
                   ArchiveNetworkClient.field_i.addChildComponent(-1, gd.field_n[var18Lifetime2][var19]);
@@ -480,7 +480,7 @@ final class pna extends UiComponent {
         int var8Lifetime1;
         var11 = BachelorFridge.field_y;
         if (this.field_yb == 0) {
-          this.field_Gb[this.field_yb] = new gna(0L, (UiComponent) null, (UiComponent) null, this.field_Fb, (Sprite) null, hba.field_u);
+          this.field_Gb[this.field_yb] = new gna(0L, (UiComponent) null, (UiComponent) null, this.field_Fb, (Sprite) null, TargetedAttackEvent.field_u);
           this.field_Gb[this.field_yb].field_Y = 1;
           this.addChildComponent(-1, this.field_Gb[this.field_yb]);
           this.field_Hb[this.field_yb] = -1;

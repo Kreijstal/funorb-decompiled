@@ -15,7 +15,7 @@ final class oma {
         field_a = null;
     }
 
-    final static void a(int param0, Random param1, IntrusiveDeque param2, gw param3, int param4, dha param5) {
+    final static void a(int param0, Random param1, IntrusiveDeque param2, CubicBezierCurve param3, int param4, CurvePoint param5) {
         BattleParticle var9 = null;
         int var8 = BachelorFridge.field_y;
         try {

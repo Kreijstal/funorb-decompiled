@@ -14,7 +14,7 @@ final class IntPoint {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!MidiNoteMask.a(param1, param0, -30744, param3)) {
+          if (!MidiNoteMask.decodeArchivedSpriteSheet(param1, param0, -30744, param3)) {
             return null;
           }
           if (param2 != 0) {
@@ -102,7 +102,7 @@ final class IntPoint {
 
     final static boolean isAccountNameCheckPending(byte param0) {
         int var1 = 74 / ((11 - param0) / 63);
-        return !ut.field_m.hasValidationResponse(false) ? true : false;
+        return !DirectionalCreatureParticleSweep.field_m.hasValidationResponse(false) ? true : false;
     }
 
     static {

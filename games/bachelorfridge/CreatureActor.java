@@ -18,18 +18,18 @@ final class CreatureActor extends IntrusiveNode {
     int field_r;
     CreatureSpriteRenderer field_f;
 
-    final float e(byte param0) {
+    final float getHoverBlend(byte param0) {
         int var3 = BachelorFridge.field_y;
-        gca var2 = (gca) (this.field_n.beginForward((byte) 90));
+        CreatureStatusVisual var2 = (CreatureStatusVisual) (this.field_n.beginForward((byte) 90));
         if (param0 != -121) {
           UiComponent var4 = (UiComponent) null;
           CreatureActor.buildQuickChatCategoryMenu((UiComponent) null, (QuickChatCategoryDefinition) null, (UiComponent) null, (UiComponent) null, false);
         }
         while (var2 != null) {
-          if (var2 instanceof c) {
-            return ((c) (var2)).field_j;
+          if (var2 instanceof HoveringStatusVisual) {
+            return ((HoveringStatusVisual) (var2)).field_j;
           }
-          var2 = (gca) (this.field_n.nextForward(0));
+          var2 = (CreatureStatusVisual) (this.field_n.nextForward(0));
         }
         return 0.0f;
     }
@@ -112,7 +112,7 @@ final class CreatureActor extends IntrusiveNode {
         QuickChatCategoryDefinition var13_ref_jc = null;
         int var13 = 0;
         int var15 = 0;
-        pda var16 = null;
+        QuickChatPhraseDefinition var16 = null;
         int var17 = 0;
         int[] var18 = null;
         char[] var19 = null;
@@ -163,8 +163,8 @@ final class CreatureActor extends IntrusiveNode {
             for (var14 = 0; param1.field_q.length > var14; var14++) {
               var15 = param1.field_q[var14];
               if (var15 != -1) {
-                var16 = WrappedAngleInterpolator.field_h.a(-22834, var15);
-                var8[var14 + var12Lifetime1] = var16.d((byte) 74);
+                var16 = WrappedAngleInterpolator.field_h.getQuickChatPhrase(-22834, var15);
+                var8[var14 + var12Lifetime1] = var16.getPhrasePreviewText((byte) 74);
                 var9[var14 + var12Lifetime1] = param1.field_o[var14];
                 if (var9[var12Lifetime1 + var14] <= 0) {
                   var13 = (char)(var13 + 1);
@@ -228,10 +228,10 @@ final class CreatureActor extends IntrusiveNode {
         if (param0 >= -53) {
           this.advanceCreatureVisualState(124);
         }
-        this.b(false);
+        this.restoreCreatureRestingPose(false);
     }
 
-    final void b(boolean param0) {
+    final void restoreCreatureRestingPose(boolean param0) {
         this.field_f.field_v = param0 ? true : false;
         this.field_f.field_i = false;
         if (this.field_s.statusId == 29 ||
@@ -256,12 +256,12 @@ final class CreatureActor extends IntrusiveNode {
     final void advanceCreatureVisualState(int param0) {
         int stackIn_20_0 = 0;
         int var3;
-        gca var4;
+        CreatureStatusVisual var4;
         int var5;
         int var6;
         int var7;
         FloatingNotice var8;
-        gca var4Lifetime1;
+        CreatureStatusVisual var4Lifetime1;
         var7 = BachelorFridge.field_y;
         var8 = (FloatingNotice) (this.field_t.beginForward((byte) 90));
         scanLoop1: while (true) {
@@ -289,16 +289,16 @@ final class CreatureActor extends IntrusiveNode {
           CreatureActor.releaseStatics(true);
         }
         var3 = 0;
-        var4 = (gca) (this.field_n.beginForward((byte) 90));
+        var4 = (CreatureStatusVisual) (this.field_n.beginForward((byte) 90));
         while (var4 != null) {
           stackIn_20_0 = (~this.field_s.statusId == ~var4.field_h) ? 1 : 0;
           var5 = stackIn_20_0;
-          var6 = var4.a(false, var5 != 0) ? 1 : 0;
+          var6 = var4.advanceStatusVisual(false, var5 != 0) ? 1 : 0;
           if (var5 == 0 &&
             var6 == 0) {
             var4.unlink(false);
           }
-          var4 = (gca) (this.field_n.nextForward(0));
+          var4 = (CreatureStatusVisual) (this.field_n.nextForward(0));
           var3 = var3 | var5;
         }
         if (var3 == 0 &&

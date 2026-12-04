@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vla extends mv {
+final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
     private int field_q;
     static kka field_x;
     static byte[][][] field_o;
@@ -23,12 +23,12 @@ final class vla extends mv {
           field_x = null;
           return;
         }
-        vla.a(117, -79, -10, false);
+        TimedAreaAttackAnimation.a(117, -79, -10, false);
         field_u = null;
         field_x = null;
     }
 
-    final void e(int param0) {
+    final void restoreTargetRestingPoses(int param0) {
         EventEffect var2 = null;
         CreatureActor var3 = null;
         int var4 = BachelorFridge.field_y;
@@ -38,7 +38,7 @@ final class vla extends mv {
             if (var2.target != null) {
               var3 = var2.target.resolveCreatureView(-27449, this.field_l);
               if (var3.field_f.field_u.field_e) {
-                var3.b(false);
+                var3.restoreCreatureRestingPose(false);
               }
             }
             var2 = (EventEffect) (this.field_k.field_o.nextForward(0));
@@ -47,7 +47,7 @@ final class vla extends mv {
         }
     }
 
-    vla(BattleScreen param0, AttackEvent param1) {
+    TimedAreaAttackAnimation(BattleScreen param0, AttackEvent param1) {
         super(param0, param1);
         try {
           this.field_q = 64;
@@ -70,11 +70,11 @@ final class vla extends mv {
         this.field_q = this.field_q - 1;
         if (0 <= fieldTemp$0) {
           if (this.field_q == 25) {
-            this.d((byte) -86);
+            this.applyAttackVisualEffects((byte) -86);
             CreatureProfileDialog.playMoveSound(var6_ref.field_n, -114);
             if (15 != this.field_q) {
               if (this.field_q < 25) {
-                this.e(-32);
+                this.restoreTargetRestingPoses(-32);
               }
               if (this.field_q != 63) {
                 return false;
@@ -86,10 +86,10 @@ final class vla extends mv {
               return false;
             }
             if (!this.field_k.d((byte) -75)) {
-              this.f(-76);
+              this.highlightAttackArea(-76);
             }
             if (this.field_q < 25) {
-              this.e(-32);
+              this.restoreTargetRestingPoses(-32);
             }
             if (this.field_q != 63) {
               return false;
@@ -103,7 +103,7 @@ final class vla extends mv {
           if (15 == this.field_q) {
             if (this.field_k.d((byte) -75)) {
               if (this.field_q < 25) {
-                this.e(-32);
+                this.restoreTargetRestingPoses(-32);
               }
               if (this.field_q == 63 &&
                 !this.field_k.d((byte) -90)) {
@@ -112,10 +112,10 @@ final class vla extends mv {
               }
               return false;
             }
-            this.f(-76);
+            this.highlightAttackArea(-76);
           }
           if (this.field_q < 25) {
-            this.e(-32);
+            this.restoreTargetRestingPoses(-32);
           }
           if (this.field_q == 63 &&
             !this.field_k.d((byte) -90)) {
@@ -124,7 +124,7 @@ final class vla extends mv {
           }
           return false;
         }
-        this.d(88);
+        this.finishAttackAnimation(88);
         return true;
     }
 
@@ -197,7 +197,7 @@ final class vla extends mv {
           }
           return;
         }
-        vla.releaseStatics((byte) -87);
+        TimedAreaAttackAnimation.releaseStatics((byte) -87);
         if (!MoveOrder.field_k) {
           return;
         }

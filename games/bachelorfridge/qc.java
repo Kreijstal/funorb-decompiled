@@ -6,10 +6,10 @@ final class qc {
     int field_d;
     private int field_f;
     private int field_c;
-    pd[] field_a;
+    CreatureTableEntry[] field_a;
     static String field_e;
 
-    final void a(byte param0, pd param1) {
+    final void a(byte param0, CreatureTableEntry param1) {
         if (this.field_f >= OneSpecial.field_p[this.field_c]) {
           return;
         }
@@ -38,7 +38,7 @@ final class qc {
     qc(int param0) {
         this.field_c = param0;
         this.field_d = OneSpecial.field_p[this.field_c];
-        this.field_a = new pd[this.field_d];
+        this.field_a = new CreatureTableEntry[this.field_d];
     }
 
     public static void releaseStatics(byte param0) {

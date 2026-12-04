@@ -73,7 +73,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 }
                               } else {
                                 var7 = (CharSequence) ((Object) param0.substring(5));
-                                field_D = ProxyAuthenticationRequiredException.a(16, var7, -63);
+                                field_D = ProxyAuthenticationRequiredException.parseSignedIntInRadix(16, var7, -63);
                               }
                             } else {
                               field_H = -1;
@@ -83,7 +83,7 @@ abstract class BitmapFont extends DualLinkNode {
                           }
                         } else {
                           var6 = (CharSequence) ((Object) param0.substring(2));
-                          field_H = ProxyAuthenticationRequiredException.a(16, var6, 98);
+                          field_H = ProxyAuthenticationRequiredException.parseSignedIntInRadix(16, var6, 98);
                         }
                       } else {
                         field_J = -1;
@@ -93,21 +93,21 @@ abstract class BitmapFont extends DualLinkNode {
                     }
                   } else {
                     var5 = (CharSequence) ((Object) param0.substring(4));
-                    field_J = ProxyAuthenticationRequiredException.a(16, var5, 121);
+                    field_J = ProxyAuthenticationRequiredException.parseSignedIntInRadix(16, var5, 121);
                   }
                 } else {
                   field_G = field_w;
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_G = pd.a((byte) 47, var4);
+                field_G = CreatureTableEntry.parseDecimalInt((byte) 47, var4);
               }
             } else {
               field_I = field_t;
             }
           } else {
             var3 = (CharSequence) ((Object) param0.substring(4));
-            field_I = ProxyAuthenticationRequiredException.a(16, var3, -8);
+            field_I = ProxyAuthenticationRequiredException.parseSignedIntInRadix(16, var3, -8);
           }
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -175,7 +175,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = pd.a((byte) 47, var13);
+                                  var10 = CreatureTableEntry.parseDecimalInt((byte) 47, var13);
                                   var11_ref_th = this.field_K[var10];
                                   if (this.field_n == null) {
                                     stackIn_27_0 = var11_ref_th.field_b;
@@ -598,7 +598,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = pd.a((byte) 47, var18);
+                                    var16_int = CreatureTableEntry.parseDecimalInt((byte) 47, var18);
                                     var4 = var4 + this.field_K[var16_int].field_a;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -846,7 +846,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = pd.a((byte) 47, var10);
+                                  var9_int = CreatureTableEntry.parseDecimalInt((byte) 47, var10);
                                   var4 = var4 + this.field_K[var9_int].field_a;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {

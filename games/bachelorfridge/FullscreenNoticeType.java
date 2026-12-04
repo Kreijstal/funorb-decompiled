@@ -105,7 +105,7 @@ final class FullscreenNoticeType {
               if (!mg.field_m.a((byte) 127)) {
                 ColorFillOperator.b(0, 20208);
               }
-              var9 = gca.a(0, BrickPatternOperator.field_m);
+              var9 = CreatureStatusVisual.a(0, BrickPatternOperator.field_m);
               var1 = var9;
               var2_ref_int__ = SnowSpecial.a(true, BrickPatternOperator.field_m);
               var3_ref_rk__ = tj.a((byte) 124, BrickPatternOperator.field_m);
@@ -127,7 +127,7 @@ final class FullscreenNoticeType {
               var6[BrickPatternOperator.field_m.readUnsignedByte(16711935)] = BrickPatternOperator.field_m.readUnsignedByte(16711935);
             }
             mg.field_m.field_f = var2_ref_int__Lifetime1;
-            pka.a((byte) -111, var1_int != 0);
+            LinkWidgetRenderer.a((byte) -111, var1_int != 0);
             if (var1_int != 0) {
               gs.field_f.refreshFoodStockFromSave(11);
             }

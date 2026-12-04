@@ -202,7 +202,7 @@ final class PlayerContextMenu {
                   }
                 }
               } else {
-                rja.a(param2, this.field_k, param1 - 10959);
+                ChargeAttackAnimation.a(param2, this.field_k, param1 - 10959);
               }
             } else {
               ep.a(false, param2, this.field_k);
@@ -245,7 +245,7 @@ final class PlayerContextMenu {
             if (var5 == null &&
               var6 == 0) {
               this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, faa.field_a), true, 4);
-              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, hba.field_v), true, 6);
+              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, TargetedAttackEvent.field_v), true, 6);
               if (param0 != null &&
                 2 != param2 &&
                 !AlphaWidgetContainer.field_I) {
@@ -257,7 +257,7 @@ final class PlayerContextMenu {
               if (!sha.isActivePrivateChatRecipient((byte) -24, this.field_j) &&
                 !AlphaWidgetContainer.field_I) {
                 if (!sea.field_j) {
-                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, jv.field_m), true, 8);
+                  this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, DirectionalCreatureParticleBurst.field_m), true, 8);
                 }
                 this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, lga.field_i), true, 18);
                 if (param0 != null) {
@@ -389,7 +389,7 @@ final class PlayerContextMenu {
 
     private final boolean openPlayerReportDialog(int param0, int param1, int param2) {
         if (param0 == 17) {
-          HslAdjustOperator.field_n = new uq(this.field_g.field_D, this.field_g.field_M, this.field_g.field_sb, this.field_g.field_p, param1, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, dla.field_k, this.field_j, this.field_e);
+          HslAdjustOperator.field_n = new uq(this.field_g.field_D, this.field_g.field_M, this.field_g.field_sb, this.field_g.field_p, param1, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, this.field_j, this.field_e);
           return true;
         }
         if (param2 != -12211) {

@@ -68,7 +68,7 @@ final class AccountServiceResult {
             for (var5 = 0; var4_ref_ad__.length > var5; var5++) {
               var6 = var4_ref_ad__[var5];
               if (var6 != null) {
-                var6.b(false);
+                var6.restoreCreatureRestingPose(false);
               }
             }
             DraggableWidgetContainer.field_F = 0;
@@ -89,9 +89,9 @@ final class AccountServiceResult {
           }
           hi.a(stackIn_27_0, stackIn_28_1);
           if (FridgeFoodTutorialLesson.field_m) {
-            pka.a(mu.field_d, false, (byte) 73);
+            LinkWidgetRenderer.a(mu.field_d, false, (byte) 73);
           } else {
-            pka.a(ByteStorage.field_h, false, (byte) 73);
+            LinkWidgetRenderer.a(ByteStorage.field_h, false, (byte) 73);
           }
           UiWidget.field_g = false;
           return;

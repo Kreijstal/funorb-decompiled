@@ -13,7 +13,7 @@ final class MoveEventAnimation extends MovementAnimation {
     private boolean field_B;
     private int field_t;
 
-    private final void a(int param0, BattleCreature param1, int param2, boolean param3, int param4) {
+    private final void initializeMovementAnimation(int param0, BattleCreature param1, int param2, boolean param3, int param4) {
         CreatureActor var6 = null;
         try {
           var6 = this.field_s.getCreatureActor(param1, -23990);
@@ -23,13 +23,13 @@ final class MoveEventAnimation extends MovementAnimation {
           if (param0 != 0) {
             this.isFinished((byte) -81);
           }
-          this.a(param1, param3, -3670);
+          this.calculateMovementDuration(param1, param3, -3670);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qf.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
-    private final void a(BattleCreature param0, boolean param1, int param2) {
+    private final void calculateMovementDuration(BattleCreature param0, boolean param1, int param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_15_0 = null;
@@ -105,7 +105,7 @@ final class MoveEventAnimation extends MovementAnimation {
         if (0 != this.field_n) {
           this.field_s.field_s.centerBoardOnCreature(var7, 107);
           if (this.field_q < this.field_n) {
-            this.c(true);
+            this.finishMovementAnimation(true);
             return true;
           }
           if (this.field_z < this.field_n) {
@@ -129,7 +129,7 @@ final class MoveEventAnimation extends MovementAnimation {
         if (this.field_B) {
           this.field_s.field_s.centerBoardOnCreature(var7, 107);
           if (this.field_q < this.field_n) {
-            this.c(true);
+            this.finishMovementAnimation(true);
             return true;
           }
           if (this.field_z < this.field_n) {
@@ -155,7 +155,7 @@ final class MoveEventAnimation extends MovementAnimation {
         }
         this.field_s.field_s.centerBoardOnCreature(var7, 107);
         if (this.field_q < this.field_n) {
-          this.c(true);
+          this.finishMovementAnimation(true);
           return true;
         }
         if (this.field_z < this.field_n) {
@@ -177,12 +177,12 @@ final class MoveEventAnimation extends MovementAnimation {
         return false;
     }
 
-    private final void c(boolean param0) {
+    private final void finishMovementAnimation(boolean param0) {
         CreatureActor var2;
         CreatureActor var3;
         var3 = this.field_p.resolveCreatureView(-27449, this.field_s);
         var2 = var3;
-        var3.b(false);
+        var3.restoreCreatureRestingPose(false);
         var3.field_r = 0;
         var3.field_o = 0;
         var3.field_k = 0;
@@ -251,7 +251,7 @@ final class MoveEventAnimation extends MovementAnimation {
             }
           }
           this.addChild(27799, new ActorAnimation(this.field_s, var8));
-          this.a(0, var10, this.field_k, param5, this.field_r);
+          this.initializeMovementAnimation(0, var10, this.field_k, param5, this.field_r);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -8,7 +8,7 @@ final class MidiNote extends IntrusiveNode {
     int field_m;
     int field_q;
     static int field_v;
-    static du field_i;
+    static QuickChatParameterType field_i;
     int field_A;
     int field_x;
     int field_n;
@@ -43,7 +43,7 @@ final class MidiNote extends IntrusiveNode {
         this.field_z = null;
     }
 
-    final static Sprite[] a(String param0, ResourceArchive param1, String param2, int param3) {
+    final static Sprite[] loadNineSliceSpritesByName(String param0, ResourceArchive param1, String param2, int param3) {
         Sprite[] var4 = null;
         RuntimeException var4_ref = null;
         Sprite[] var5 = null;
@@ -57,7 +57,7 @@ final class MidiNote extends IntrusiveNode {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var5 = pi.a(param1, -8845, param2, param0);
+          var5 = pi.loadColorSpriteFramesByName(param1, -8845, param2, param0);
           var4 = var5;
           var5[1].field_n = var5[1].field_q;
           var5[3].field_o = var5[3].field_p;
@@ -95,7 +95,7 @@ final class MidiNote extends IntrusiveNode {
     }
 
     static {
-        field_i = new du(0, 2, 2, 1);
+        field_i = new QuickChatParameterType(0, 2, 2, 1);
         field_s = "Withdraw request to join <%0>'s game";
     }
 }

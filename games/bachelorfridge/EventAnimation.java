@@ -194,7 +194,7 @@ abstract class EventAnimation extends AnimationNode {
           var6 = param3;
           var7 = -param3;
           var8 = -1;
-          hba.a(param1, param2 - param3, tj.field_b[param4], 7, param2 + param3);
+          TargetedAttackEvent.a(param1, param2 - param3, tj.field_b[param4], 7, param2 + param3);
           while (var6 > var5_int) {
             var8 += 2;
             var5_int++;
@@ -206,15 +206,15 @@ abstract class EventAnimation extends AnimationNode {
               var10_ref_int__ = tj.field_b[param4 - var6];
               var11_int = var5_int + param2;
               var12_int = param2 - var5_int;
-              hba.a(param1, var12_int, var9_ref_int__, 7, var11_int);
-              hba.a(param1, var12_int, var10_ref_int__, 7, var11_int);
+              TargetedAttackEvent.a(param1, var12_int, var9_ref_int__, 7, var11_int);
+              TargetedAttackEvent.a(param1, var12_int, var10_ref_int__, 7, var11_int);
             }
             var9 = var6 + param2;
             var10 = param2 - var6;
             var11 = tj.field_b[param4 + var5_int];
             var12 = tj.field_b[-var5_int + param4];
-            hba.a(param1, var10, var11, 7, var9);
-            hba.a(param1, var10, var12, 7, var9);
+            TargetedAttackEvent.a(param1, var10, var11, 7, var9);
+            TargetedAttackEvent.a(param1, var10, var12, 7, var9);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

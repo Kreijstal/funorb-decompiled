@@ -3,7 +3,7 @@
  */
 final class mn extends pu {
     static GameConnectionPhase field_m;
-    static hca field_l;
+    static BoardMessagePanel field_l;
     static String field_n;
     private static String field_z;
 

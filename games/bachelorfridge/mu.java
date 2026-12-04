@@ -120,7 +120,7 @@ final class mu {
           param0.readInt(-90);
           param0.readInt(-53);
           this.field_c = param0.readUnsignedByte(16711935);
-          this.field_e = gca.a(0, param0);
+          this.field_e = CreatureStatusVisual.a(0, param0);
           this.field_i = new CreatureProfile[50];
           for (var4_int = 0; var4_int < 50; var4_int++) {
             this.field_i[var4_int] = gka.a(param0, 255);

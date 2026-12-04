@@ -105,11 +105,11 @@ final class IncomingAnimation extends EventAnimation {
           this.field_y = new ActorAnimation(this.screen, this.field_B, this.field_C);
           this.field_y.field_p = false;
           this.addChild(27799, this.field_y);
-          this.field_w = hba.field_x;
+          this.field_w = TargetedAttackEvent.field_x;
           return false;
         }
         if (this.field_l == 65 &&
-          hba.field_x == this.field_w) {
+          TargetedAttackEvent.field_x == this.field_w) {
           MartyrAnimation.a(30, (byte) 127);
         }
         fieldTemp$0 = this.field_l - 1;
@@ -117,7 +117,7 @@ final class IncomingAnimation extends EventAnimation {
         if (0 <= fieldTemp$0) {
           return false;
         }
-        if (hba.field_x == this.field_w) {
+        if (TargetedAttackEvent.field_x == this.field_w) {
           this.field_y = new ActorAnimation(this.screen, this.field_E.field_s, this.field_E.field_r);
           this.addChild(27799, this.field_y);
           this.field_l = 30;
@@ -227,7 +227,7 @@ final class IncomingAnimation extends EventAnimation {
           var5 = this.screen.field_s.getTileScreenPosition(this.field_C, (byte) -117, this.field_B);
           this.field_D.drawVerticalFlip(var5.field_c, var5.field_a);
         } else {
-          if (hba.field_x == this.field_w) {
+          if (TargetedAttackEvent.field_x == this.field_w) {
             var6 = this.screen.field_s.getTileScreenPosition(this.field_C, (byte) 80, this.field_B);
             var2 = (-this.field_l + 75) * (-this.field_l + 75) * 400 / 5625;
             this.field_D.drawVerticalFlip(var6.field_c, var6.field_a - var2);

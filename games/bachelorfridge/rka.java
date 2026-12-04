@@ -25,7 +25,7 @@ final class rka extends MovementAnimation {
     private final void e(byte param0) {
         CreatureActor var2 = this.field_p.resolveCreatureView(-27449, this.field_s);
         this.field_s.moveCreatureInDirection(132, this.field_t.resolveCreatureView(-27449, this.field_s), this.field_r, this.field_k, var2);
-        var2.b(false);
+        var2.restoreCreatureRestingPose(false);
         var2.field_r = 0;
         int var3 = 54 % ((param0 - 23) / 63);
         var2.field_k = 0;

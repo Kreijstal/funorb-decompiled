@@ -66,7 +66,7 @@ final class lga {
                 break;
               }
               var7_ref_String = param2.substring(2 + var6_int, var5);
-              if (!ValidatedTextField.a((byte) 107, (CharSequence) ((Object) var7_ref_String))) {
+              if (!ValidatedTextField.canParseDecimalInt((byte) 107, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var3_int <= var5) {
@@ -76,7 +76,7 @@ final class lga {
                 continue;
               }
               var5++;
-              var8 = pd.a((byte) 47, (CharSequence) ((Object) var7_ref_String));
+              var8 = CreatureTableEntry.parseDecimalInt((byte) 47, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (param1[var8].length() + var6_int - var5);
               continue;
             }
@@ -99,7 +99,7 @@ final class lga {
               break;
             }
             var9 = param2.substring(2 + var8Lifetime1, var5Lifetime1);
-            if (!ValidatedTextField.a((byte) 113, (CharSequence) ((Object) var9))) {
+            if (!ValidatedTextField.canParseDecimalInt((byte) 113, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var3_int <= var5Lifetime1) {
@@ -109,7 +109,7 @@ final class lga {
               continue;
             }
             var5Lifetime1++;
-            var10 = pd.a((byte) 47, (CharSequence) ((Object) var9));
+            var10 = CreatureTableEntry.parseDecimalInt((byte) 47, (CharSequence) ((Object) var9));
             discarded$1 = var6.append(param2.substring(var7, var8Lifetime1));
             discarded$2 = var6.append(param1[var10]);
             var7 = var5Lifetime1;

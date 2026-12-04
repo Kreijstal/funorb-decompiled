@@ -23,7 +23,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         var5 = BachelorFridge.field_y;
         try {
           ArenaTheme.field_f = ArenaTheme.field_f + 65536;
-          while (c.a(LoginPanel.field_D, ArenaTheme.field_f, false) >= 65536) {
+          while (HoveringStatusVisual.multiplyFixedPoint16(LoginPanel.field_D, ArenaTheme.field_f, false) >= 65536) {
             InvincibleEvent.field_s = InvincibleEvent.field_s + 1;
             ArenaTheme.field_f = ArenaTheme.field_f - LoginPanel.field_D;
           }

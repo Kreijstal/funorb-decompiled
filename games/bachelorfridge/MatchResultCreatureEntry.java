@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class bf extends IntrusiveNode {
+abstract class MatchResultCreatureEntry extends IntrusiveNode {
     static TutorialLesson[] field_h;
     static hw[] field_g;
     static boolean field_f;
 
-    abstract void a(BattleState param0, int param1);
+    abstract void applyMatchResultEntry(BattleState param0, int param1);
 
-    bf() {
+    MatchResultCreatureEntry() {
     }
 
     final static boolean canParseIntInRadix(int param0, int param1, boolean param2, CharSequence param3) {
@@ -31,7 +31,7 @@ abstract class bf extends IntrusiveNode {
         try {
           if (param1 != -44) {
             var12 = (CharSequence) null;
-            bf.canParseIntInRadix(118, -16, false, (CharSequence) null);
+            MatchResultCreatureEntry.canParseIntInRadix(118, -16, false, (CharSequence) null);
           }
           if (param0 >= 2 &&
             36 >= param0) {
@@ -120,7 +120,7 @@ abstract class bf extends IntrusiveNode {
         field_h = null;
     }
 
-    abstract void a(int param0, PacketBuffer param1);
+    abstract void writeMatchResultCreature(int param0, PacketBuffer param1);
 
     static {
     }

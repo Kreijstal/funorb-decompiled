@@ -16,7 +16,7 @@ final class DirectByteStorage extends ByteStorage {
 
     final static BattleUpdate a(PacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
-        vg stackIn_3_0 = null;
+        MatchResultBattleUpdate stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -25,7 +25,7 @@ final class DirectByteStorage extends ByteStorage {
           if (param1 != -19) {
             field_j = (Sprite) null;
           }
-          stackIn_3_0 = new vg(param0);
+          stackIn_3_0 = new MatchResultBattleUpdate(param0);
           return (BattleUpdate) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

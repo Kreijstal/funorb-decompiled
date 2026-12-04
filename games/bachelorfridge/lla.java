@@ -16,8 +16,8 @@ final class lla extends pu {
     final static void a(boolean param0, byte param1, int param2) {
         int var4 = BachelorFridge.field_y;
         iea.field_d = new IntrusiveDeque();
-        cb.field_m = mka.a(8698113, 8698113, 8698113, (byte) -125, TileCaptureFlash.field_g, 8698113, 10724259, 8698113);
-        cb.field_m.field_N = 1;
+        TimedCreaturePoseAnimation.field_m = mka.a(8698113, 8698113, 8698113, (byte) -125, TileCaptureFlash.field_g, 8698113, 10724259, 8698113);
+        TimedCreaturePoseAnimation.field_m.field_N = 1;
         ScoringTileFlash.field_j = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16777215, 16700762);
         if (param2 == 0) {
           BacteriumBubbleAnimation.field_p = mka.a(8698113, 8698113, 8698113, (byte) -119, TileCaptureFlash.field_g, 8698113, 8698113, 8698113);
@@ -33,7 +33,7 @@ final class lla extends pu {
           }
           CreaturePartAnimationPose.field_b.field_db = RichTextLayout.field_g;
           CreaturePartAnimationPose.field_b.field_N = 1;
-          nha.field_e = new AxisScrollbar("scrollbar", BacteriumBubbleAnimation.field_p, new Sprite(8, 8), new Sprite(8, 8), cb.field_m, BacteriumBubbleAnimation.field_p, true);
+          nha.field_e = new AxisScrollbar("scrollbar", BacteriumBubbleAnimation.field_p, new Sprite(8, 8), new Sprite(8, 8), TimedCreaturePoseAnimation.field_m, BacteriumBubbleAnimation.field_p, true);
           ika.field_a = new AxisScrollbar("scrollbar", CreaturePartAnimationPose.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, CreaturePartAnimationPose.field_b, true);
           mda.field_b = new UiComponent();
           qg.field_b = new UiComponent();
@@ -84,7 +84,7 @@ final class lla extends pu {
           }
           CreaturePartAnimationPose.field_b.field_db = RichTextLayout.field_g;
           CreaturePartAnimationPose.field_b.field_N = 1;
-          nha.field_e = new AxisScrollbar("scrollbar", BacteriumBubbleAnimation.field_p, new Sprite(8, 8), new Sprite(8, 8), cb.field_m, BacteriumBubbleAnimation.field_p, true);
+          nha.field_e = new AxisScrollbar("scrollbar", BacteriumBubbleAnimation.field_p, new Sprite(8, 8), new Sprite(8, 8), TimedCreaturePoseAnimation.field_m, BacteriumBubbleAnimation.field_p, true);
           ika.field_a = new AxisScrollbar("scrollbar", CreaturePartAnimationPose.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, CreaturePartAnimationPose.field_b, true);
           mda.field_b = new UiComponent();
           qg.field_b = new UiComponent();
@@ -133,7 +133,7 @@ final class lla extends pu {
         }
         CreaturePartAnimationPose.field_b.field_db = RichTextLayout.field_g;
         CreaturePartAnimationPose.field_b.field_N = 1;
-        nha.field_e = new AxisScrollbar("scrollbar", BacteriumBubbleAnimation.field_p, new Sprite(8, 8), new Sprite(8, 8), cb.field_m, BacteriumBubbleAnimation.field_p, true);
+        nha.field_e = new AxisScrollbar("scrollbar", BacteriumBubbleAnimation.field_p, new Sprite(8, 8), new Sprite(8, 8), TimedCreaturePoseAnimation.field_m, BacteriumBubbleAnimation.field_p, true);
         ika.field_a = new AxisScrollbar("scrollbar", CreaturePartAnimationPose.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, CreaturePartAnimationPose.field_b, true);
         mda.field_b = new UiComponent();
         qg.field_b = new UiComponent();

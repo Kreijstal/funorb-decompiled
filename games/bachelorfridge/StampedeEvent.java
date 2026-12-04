@@ -54,7 +54,7 @@ final class StampedeEvent extends SpecialEvent {
         }
     }
 
-    final static CreaturePartAnimationSequence a(int param0, byte param1, byte[] param2, int param3) {
+    final static CreaturePartAnimationSequence decodeCreatureAnimationSequence(int param0, byte param1, byte[] param2, int param3) {
         int var7 = 0;
         int var9 = 0;
         CreaturePartAnimationSequence stackIn_10_0 = null;

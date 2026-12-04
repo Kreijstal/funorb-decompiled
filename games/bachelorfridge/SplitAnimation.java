@@ -106,7 +106,7 @@ final class SplitAnimation extends EventAnimation {
             return stackIn_10_0;
           }
           if (var2_int == 4) {
-            stackIn_14_0 = ba.a(param0, (byte) 119);
+            stackIn_14_0 = TargetedAttackAnimation.a(param0, (byte) 119);
             return stackIn_14_0;
           }
           if (param1 != -50) {

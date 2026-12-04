@@ -10,11 +10,11 @@ final class BattleResultsTutorialLesson extends TutorialLesson {
     final void drawTutorialHighlights(byte param0) {
         int var2 = (int)((1.0 - Math.cos((double)(ResourceArchive.field_b * 4) * 3.141592653589793 / 100.0)) * 256.0);
         if (param0 > 103) {
-          vg.a(sia.field_j, 8640, 22997, 32000, var2 + 4096, 6400, var2 + 4096, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
+          MatchResultBattleUpdate.a(sia.field_j, 8640, 22997, 32000, var2 + 4096, 6400, var2 + 4096, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
           return;
         }
         this.handleTutorialEvent(48, (byte) -20);
-        vg.a(sia.field_j, 8640, 22997, 32000, var2 + 4096, 6400, var2 + 4096, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
+        MatchResultBattleUpdate.a(sia.field_j, 8640, 22997, 32000, var2 + 4096, 6400, var2 + 4096, sia.field_j.field_o << 3, sia.field_j.field_n << 3);
     }
 
     final void resetLessonProgress(int param0) {
@@ -27,7 +27,7 @@ final class BattleResultsTutorialLesson extends TutorialLesson {
           this.recordTutorialStep(1);
           ShieldSpecial.b(23621);
           mka.field_j = true;
-          pka.field_f = true;
+          LinkWidgetRenderer.field_f = true;
           MeshObject.field_a = true;
         }
         if (param1 == 73) {

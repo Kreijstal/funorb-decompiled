@@ -226,7 +226,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                     var12.field_Db.field_Z = im.field_b;
                   }
                 } else {
-                  var12.field_Ib.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var20}, vla.field_t);
+                  var12.field_Ib.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{var20}, TimedAreaAttackAnimation.field_t);
                   var12.field_Db.field_Z = bga.field_f;
                 }
               }
@@ -351,7 +351,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                 } else {
                   if (var7 <= var12.field_Gb) {
                     if (var12.field_Jb < var6) {
-                      var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{null, Integer.toString(var6)}, pda.field_q);
+                      var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{null, Integer.toString(var6)}, QuickChatPhraseDefinition.field_q);
                     } else {
                       if ((~var12.field_xb & var8) != 0) {
                         var25_int = ho.a(86, ~var12.field_xb & var8);
@@ -440,7 +440,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   if (var26Lifetime1 != 0) {
                     var24Lifetime2 = var34 + "<br>" + qn.field_h + (String) (var25);
                   } else {
-                    var24Lifetime2 = var34 + "<br>" + lga.substituteIndexedPlaceholders(true, new String[]{(String) (var25)}, cb.field_n);
+                    var24Lifetime2 = var34 + "<br>" + lga.substituteIndexedPlaceholders(true, new String[]{(String) (var25)}, TimedCreaturePoseAnimation.field_n);
                   }
                 } else {
                   if (var26Lifetime1 == 0) {

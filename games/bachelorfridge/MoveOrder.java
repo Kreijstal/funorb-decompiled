@@ -9,7 +9,7 @@ final class MoveOrder extends CreatureOrder {
     static int[] field_j;
     int field_i;
 
-    final void a(int param0, PacketBuffer param1) {
+    final void writeOrderPayload(int param0, PacketBuffer param1) {
         try {
           int var3_int = -113 / ((61 - param0) / 53);
           param1.writeByte(this.field_i | this.field_l << 3, 0);

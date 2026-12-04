@@ -48,7 +48,7 @@ final class BattleState {
     int[][] field_i;
     int field_o;
     int field_K;
-    vg field_p;
+    MatchResultBattleUpdate field_p;
     int playerCount;
     int field_M;
 
@@ -1782,9 +1782,9 @@ final class BattleState {
             var8 = this.rosters[var3].field_b[var4];
             if (var8 != null) {
               if (var3 != this.field_b) {
-                this.field_p.a((byte) -28, new dla(new CreatureRef(var8.ownerIndex, var8.rosterSlot)));
+                this.field_p.appendMatchResultCreature((byte) -28, new DefeatedCreatureEntry(new CreatureRef(var8.ownerIndex, var8.rosterSlot)));
               } else {
-                this.field_p.a((byte) -28, new qja(new CreatureRef(var8.ownerIndex, var8.rosterSlot)));
+                this.field_p.appendMatchResultCreature((byte) -28, new WinningCreatureEntry(new CreatureRef(var8.ownerIndex, var8.rosterSlot)));
               }
             }
           }
@@ -3332,7 +3332,7 @@ final class BattleState {
           this.field_t = new IntrusiveDeque[7];
           this.field_n = new CreatureRef[7 * this.playerCount];
           this.field_g = new int[this.playerCount];
-          this.field_p = new vg();
+          this.field_p = new MatchResultBattleUpdate();
           this.field_T = new paa(this);
           if (AccountRequestState.field_a) {
             this.tiles[3][6].terrain = 39;

@@ -97,7 +97,7 @@ final class StartFloodEffect extends EventEffect {
           }
           fr.field_n = true;
           if (BoardChangeAnimation.field_j == 0) {
-            var3_int = ut.a(ec.field_a, FullHealEvent.field_s, oa.field_wb, CreaturePoseAnimation.field_o, -125);
+            var3_int = DirectionalCreatureParticleSweep.a(ec.field_a, FullHealEvent.field_s, oa.field_wb, CreaturePoseAnimation.field_o, -125);
             var4 = var3_int + 3;
             fr.field_l = new int[var4];
             mj.field_h = new String[var4];
@@ -116,7 +116,7 @@ final class StartFloodEffect extends EventEffect {
             fr.field_l[-1 + var4] = 1;
             mu.field_l[1] = 5;
           } else if (BoardChangeAnimation.field_j == 1) {
-            var3_int = ut.a(ec.field_a, FullHealEvent.field_s, oa.field_wb, CreaturePoseAnimation.field_o, 125);
+            var3_int = DirectionalCreatureParticleSweep.a(ec.field_a, FullHealEvent.field_s, oa.field_wb, CreaturePoseAnimation.field_o, 125);
             var4 = var3_int + 2;
             fr.field_l = new int[var4];
             mj.field_h = new String[var4];
@@ -134,9 +134,9 @@ final class StartFloodEffect extends EventEffect {
           } else if (2 != BoardChangeAnimation.field_j) {
             if (BoardChangeAnimation.field_j == 3) {
               if (!DiveBomberEvent.field_r.privilegedTasksEnabled) {
-                var3_int = ut.a(ec.field_a, FullHealEvent.field_s, LineNoiseOperator.field_l, CreaturePoseAnimation.field_o, -10);
+                var3_int = DirectionalCreatureParticleSweep.a(ec.field_a, FullHealEvent.field_s, LineNoiseOperator.field_l, CreaturePoseAnimation.field_o, -10);
               } else {
-                var3_int = ut.a(ec.field_a, FullHealEvent.field_s, ej.field_o, CreaturePoseAnimation.field_o, -5);
+                var3_int = DirectionalCreatureParticleSweep.a(ec.field_a, FullHealEvent.field_s, ej.field_o, CreaturePoseAnimation.field_o, -5);
               }
               var4 = var3_int + 2;
               fr.field_l = new int[var4];
@@ -153,7 +153,7 @@ final class StartFloodEffect extends EventEffect {
               fr.field_l[var4 - 1] = 0;
               mu.field_l[0] = 5;
             } else if (BoardChangeAnimation.field_j == 4) {
-              var3_int = ut.a(ec.field_a, FullHealEvent.field_s, PlaceCreatureEffect.field_k, CreaturePoseAnimation.field_o, 2);
+              var3_int = DirectionalCreatureParticleSweep.a(ec.field_a, FullHealEvent.field_s, PlaceCreatureEffect.field_k, CreaturePoseAnimation.field_o, 2);
               var4 = var3_int + 2;
               mj.field_h = new String[var4];
               fr.field_l = new int[var4];
@@ -172,7 +172,7 @@ final class StartFloodEffect extends EventEffect {
               if (BoardChangeAnimation.field_j != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = ut.a(ec.field_a, FullHealEvent.field_s, BoxBlurOperator.field_l, CreaturePoseAnimation.field_o, -126);
+              var3_int = DirectionalCreatureParticleSweep.a(ec.field_a, FullHealEvent.field_s, BoxBlurOperator.field_l, CreaturePoseAnimation.field_o, -126);
               var4 = var3_int + 3;
               fr.field_l = new int[var4];
               mj.field_h = new String[var4];
@@ -192,7 +192,7 @@ final class StartFloodEffect extends EventEffect {
               mu.field_l[1] = 5;
             }
           } else {
-            var3_int = ut.a(ec.field_a, FullHealEvent.field_s, lga.substituteIndexedPlaceholders(true, new String[]{"<br><%0><br>"}, TextLayout.field_b), CreaturePoseAnimation.field_o, param1 ^ 126);
+            var3_int = DirectionalCreatureParticleSweep.a(ec.field_a, FullHealEvent.field_s, lga.substituteIndexedPlaceholders(true, new String[]{"<br><%0><br>"}, TextLayout.field_b), CreaturePoseAnimation.field_o, param1 ^ 126);
             var4 = -1;
             for (var5 = 0; var5 < var3_int; var5++) {
               if (!"<%0>".equals(ec.field_a[var5])) {
@@ -208,7 +208,7 @@ final class StartFloodEffect extends EventEffect {
             ArrayOperations.copy(ec.field_a, 0, GasCloudSpecial.field_p, 0, var4);
             LoginPacketKind.field_a = new String[var3_int - var4 - 1];
             ArrayOperations.copy(ec.field_a, var4 + 1, LoginPacketKind.field_a, 0, var3_int - var4 - 1);
-            var3_int = ut.a(ec.field_a, FullHealEvent.field_s, lga.substituteIndexedPlaceholders(true, new String[]{"<br><%0><br>"}, BattleResultsTutorialLesson.field_l), CreaturePoseAnimation.field_o, -54);
+            var3_int = DirectionalCreatureParticleSweep.a(ec.field_a, FullHealEvent.field_s, lga.substituteIndexedPlaceholders(true, new String[]{"<br><%0><br>"}, BattleResultsTutorialLesson.field_l), CreaturePoseAnimation.field_o, -54);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(ec.field_a[var5])) {

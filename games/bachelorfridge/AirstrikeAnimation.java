@@ -14,7 +14,7 @@ final class AirstrikeAnimation extends EventAnimation {
     static String field_E;
     static int[] field_D;
 
-    final static PalettedBitmapFont a(byte param0, int param1, int param2, ResourceArchive param3, ResourceArchive param4) {
+    final static PalettedBitmapFont loadPalettedFontById(byte param0, int param1, int param2, ResourceArchive param3, ResourceArchive param4) {
         RuntimeException var5 = null;
         PalettedBitmapFont stackIn_2_0 = null;
         PalettedBitmapFont stackIn_7_0 = null;
@@ -29,7 +29,7 @@ final class AirstrikeAnimation extends EventAnimation {
             stackIn_2_0 = (PalettedBitmapFont) null;
             return stackIn_2_0;
           }
-          if (!MidiNoteMask.a(param2, param1, param0 ^ 30847, param4)) {
+          if (!MidiNoteMask.decodeArchivedSpriteSheet(param2, param1, param0 ^ 30847, param4)) {
             return null;
           }
           stackIn_7_0 = WrappedAngleInterpolator.buildFontFromDecodedGlyphs(param3.getFile(-56, param2, param1), 28450);
@@ -164,7 +164,7 @@ final class AirstrikeAnimation extends EventAnimation {
           BagpipeAnimation.a(param4, param8, param13, param10, 1, param0, param6, param5, param12, param14, param9, param16, param2, param1, (String[]) null, param11, param7, param15, 22914);
           if (param3 != 0) {
             var18 = (ResourceArchive) null;
-            AirstrikeAnimation.a((byte) 115, 95, 37, (ResourceArchive) null, (ResourceArchive) null);
+            AirstrikeAnimation.loadPalettedFontById((byte) 115, 95, 37, (ResourceArchive) null, (ResourceArchive) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -13,11 +13,11 @@ final class kja {
     final static void a(int param0, int param1, byte param2, boolean param3) {
         PasswordValidator.a(param3, -90);
         if (param2 <= -9) {
-          vla.a(5, param1, param0, param3);
+          TimedAreaAttackAnimation.a(5, param1, param0, param3);
           return;
         }
         field_e = (Sprite) null;
-        vla.a(5, param1, param0, param3);
+        TimedAreaAttackAnimation.a(5, param1, param0, param3);
     }
 
     final static UiComponent a(byte param0) {

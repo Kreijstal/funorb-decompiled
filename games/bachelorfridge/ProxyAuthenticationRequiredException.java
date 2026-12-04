@@ -17,7 +17,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static int a(int param0, CharSequence param1, int param2) {
+    final static int parseSignedIntInRadix(int param0, CharSequence param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_1_0 = 0;

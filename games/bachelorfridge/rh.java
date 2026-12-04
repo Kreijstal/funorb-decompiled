@@ -103,9 +103,9 @@ final class rh {
           if (FridgeInterface.field_b > FishRainSpecial.field_t) {
             FishRainSpecial.field_t = FishRainSpecial.field_t + 1;
           }
-          if (ProgressDialog.field_U.field_f != pda.field_p) {
-            BattleSessionController.field_f = BattleSessionController.field_f + (ProgressDialog.field_U.field_f - pda.field_p);
-            pda.field_p = ProgressDialog.field_U.field_f;
+          if (ProgressDialog.field_U.field_f != QuickChatPhraseDefinition.field_p) {
+            BattleSessionController.field_f = BattleSessionController.field_f + (ProgressDialog.field_U.field_f - QuickChatPhraseDefinition.field_p);
+            QuickChatPhraseDefinition.field_p = ProgressDialog.field_U.field_f;
           }
           if (FishRainSpecial.field_t <= 0) {
             return;
@@ -135,7 +135,7 @@ final class rh {
             }
           }
           if (FullscreenFocusCanvas.field_a.field_R != 0) {
-            HslAdjustOperator.field_n = new uq(FullscreenFocusCanvas.field_a.field_D, FullscreenFocusCanvas.field_a.field_M, FullscreenFocusCanvas.field_a.field_sb, FullscreenFocusCanvas.field_a.field_p, param3, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, dla.field_k, (String) null, 0L);
+            HslAdjustOperator.field_n = new uq(FullscreenFocusCanvas.field_a.field_D, FullscreenFocusCanvas.field_a.field_M, FullscreenFocusCanvas.field_a.field_sb, FullscreenFocusCanvas.field_a.field_p, param3, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, (String) null, 0L);
           }
           var10 = iu.a(param0, (byte) 114, AxisScrollbar.field_Bb, rg.field_h);
           if (var10 != null) {

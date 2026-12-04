@@ -3,20 +3,20 @@
  */
 import java.util.*;
 
-final class ria extends gca {
+final class SleepingStatusVisual extends CreatureStatusVisual {
     private IntrusiveDeque field_j;
     private Sprite field_l;
     static ResourceArchive field_i;
     static UiComponent field_k;
 
-    final boolean a(boolean param0, boolean param1) {
+    final boolean advanceStatusVisual(boolean param0, boolean param1) {
         BattleParticle var3 = null;
         int var4 = 0;
         int var5 = BachelorFridge.field_y;
         BattleParticle var3Lifetime1;
         int var4Lifetime1;
         if (param0) {
-          this.a(true, false);
+          this.advanceStatusVisual(true, false);
           var3 = (BattleParticle) (this.field_j.beginForward((byte) 90));
           while (var3 != null) {
             var3.update(!param0 ? true : false);
@@ -29,7 +29,7 @@ final class ria extends gca {
           if (0 != (var4 & 15)) {
             return !this.field_j.isEmpty(12917) ? true : false;
           }
-          this.e((byte) -104);
+          this.spawnSleepParticle((byte) -104);
           return !this.field_j.isEmpty(12917) ? true : false;
         }
         var3Lifetime1 = (BattleParticle) (this.field_j.beginForward((byte) 90));
@@ -40,13 +40,13 @@ final class ria extends gca {
         var4Lifetime1 = ResourceArchive.field_b & 127;
         if (var4Lifetime1 <= 32 &&
           0 == (var4Lifetime1 & 15)) {
-          this.e((byte) -104);
+          this.spawnSleepParticle((byte) -104);
           return !this.field_j.isEmpty(12917) ? true : false;
         }
         return !this.field_j.isEmpty(12917) ? true : false;
     }
 
-    public ria() {
+    public SleepingStatusVisual() {
         super(29);
         this.field_j = new IntrusiveDeque();
         this.field_l = ff.field_u.toRgbSprite();
@@ -60,7 +60,7 @@ final class ria extends gca {
         field_k = null;
     }
 
-    private final void e(byte param0) {
+    private final void spawnSleepParticle(byte param0) {
         int var3 = 0;
         BattleParticle var4 = null;
         int var2 = DiveBomberAnimation.a(256, WidgetContainer.field_z, -2147483648);
@@ -75,7 +75,7 @@ final class ria extends gca {
         }
     }
 
-    final void a(int param0, byte param1, int param2) {
+    final void drawStatusOverheadLayer(int param0, byte param1, int param2) {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -93,7 +93,7 @@ final class ria extends gca {
         if (param1 > 7) {
           return;
         }
-        this.e((byte) -11);
+        this.spawnSleepParticle((byte) -11);
     }
 
     static {

@@ -8,7 +8,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
     static LoginIdentifierType field_k;
     private java.awt.image.ColorModel field_m;
     static int[] field_i;
-    static hca field_h;
+    static BoardMessagePanel field_h;
     static boolean field_j;
 
     public final synchronized void removeConsumer(java.awt.image.ImageConsumer param0) {
@@ -203,7 +203,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         }
     }
 
-    final static Sprite[] a(int param0, int param1, ResourceArchive param2, int param3) {
+    final static Sprite[] loadColorSpriteGroup(int param0, int param1, ResourceArchive param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
@@ -212,8 +212,8 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         RuntimeException decompiledCaughtException = null;
         try {
           var4_int = 17 % ((70 - param1) / 38);
-          if (MidiNoteMask.a(param3, param0, -30744, param2)) {
-            return GameKeyHandler.a(10583);
+          if (MidiNoteMask.decodeArchivedSpriteSheet(param3, param0, -30744, param2)) {
+            return GameKeyHandler.buildDecodedRgbOrArgbSprites(10583);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

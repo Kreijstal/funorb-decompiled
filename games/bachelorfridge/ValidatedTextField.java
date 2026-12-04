@@ -57,11 +57,11 @@ final class ValidatedTextField extends TextInputWidget implements FieldValidator
         field_M = null;
         if (param0 != -9063) {
           CharSequence var2 = (CharSequence) null;
-          ValidatedTextField.a((byte) -1, (CharSequence) null);
+          ValidatedTextField.canParseDecimalInt((byte) -1, (CharSequence) null);
         }
     }
 
-    final static boolean a(byte param0, CharSequence param1) {
+    final static boolean canParseDecimalInt(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;
@@ -72,7 +72,7 @@ final class ValidatedTextField extends TextInputWidget implements FieldValidator
           if (param0 < 106) {
             ValidatedTextField.k(-80);
           }
-          stackIn_3_0 = bf.canParseIntInRadix(10, -44, true, param1);
+          stackIn_3_0 = MatchResultCreatureEntry.canParseIntInRadix(10, -44, true, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

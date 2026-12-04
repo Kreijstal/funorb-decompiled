@@ -21,7 +21,7 @@ final class SpriteTileOperator extends SpriteSampleOperator {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var5 = pi.a(param1, -8845, param2, param3);
+          var5 = pi.loadColorSpriteFramesByName(param1, -8845, param2, param3);
           var4 = var5;
           var5[1].field_n = var5[1].field_q;
           var5[3].field_o = var5[3].field_p;
@@ -112,7 +112,7 @@ final class SpriteTileOperator extends SpriteSampleOperator {
           if (param1 > -40) {
             SpriteTileOperator.f((byte) 123);
           }
-          fw.field_h = new pd[-1 + TextInputWidget.field_E.length];
+          fw.field_h = new CreatureTableEntry[-1 + TextInputWidget.field_E.length];
           for (var2_int = 1; var2_int < TextInputWidget.field_E.length; var2_int++) {
             vc.a(var2_int, 0, -16306);
             var3 = TextInputWidget.field_E[var2_int][3];

@@ -681,7 +681,7 @@ final class CreatureSelectPanel {
               if (var7 != null) {
                 var8 = new BattleCreature(var7, this.field_f.field_h, this.field_f.field_n, -1);
                 var9 = new CreatureActor(var8);
-                var9.b(false);
+                var9.restoreCreatureRestingPose(false);
                 incrementValue$0 = var4_int;
                 var4_int++;
                 this.field_b[incrementValue$0] = var9;

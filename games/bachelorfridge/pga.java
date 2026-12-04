@@ -5,16 +5,16 @@ final class pga {
     static int field_a;
     static IntrusiveNodeHashTable field_b;
 
-    final static du a(boolean param0, int param1) {
+    final static QuickChatParameterType a(boolean param0, int param1) {
         int var3 = 0;
-        du[] var2;
+        QuickChatParameterType[] var2;
         int var4;
-        du[] var5;
+        QuickChatParameterType[] var5;
         var4 = BachelorFridge.field_y;
         var5 = InvincibleEvent.d(0);
         var2 = var5;
         if (param0) {
-          return (du) null;
+          return (QuickChatParameterType) null;
         }
         for (var3 = 0; var5.length > var3; var3++) {
           if (var5[var3].field_c == param1) {

@@ -12,7 +12,7 @@ final class fu extends AnimationNode {
     private int field_p;
     static String[] field_l;
     private int field_r;
-    private gw field_t;
+    private CubicBezierCurve field_t;
     private int field_n;
     private int field_j;
 
@@ -48,7 +48,7 @@ final class fu extends AnimationNode {
     }
 
     final boolean isFinished(byte param0) {
-        dha var2 = this.field_t.a((double)this.field_o / 25.0, 82);
+        CurvePoint var2 = this.field_t.sampleCurvePoint((double)this.field_o / 25.0, 82);
         int var4 = 75 / ((71 - param0) / 47);
         int var3 = var2.field_c;
         int var5 = var2.field_a;
@@ -145,40 +145,40 @@ final class fu extends AnimationNode {
           ShapeRasterizerOperator.field_o = dupTemp$13;
           qs.field_l[13] = dupTemp$13;
           wo.field_k[13] = SocketArchiveNetworkClient.a(ShapeRasterizerOperator.field_o, false);
-          ClamsAnimation.field_y = BagpipeSpecial.a(param0, -1, "basic", "uparrow");
+          ClamsAnimation.field_y = BagpipeSpecial.loadFirstIndexedSpriteByName(param0, -1, "basic", "uparrow");
           DefaultWidgetRenderer.field_b = ClamsAnimation.field_y.copy();
           DefaultWidgetRenderer.field_b.flipVertically();
-          ColorGradientOperator.field_l = BagpipeSpecial.a(param0, -1, "basic", "scrollarrow_hover");
+          ColorGradientOperator.field_l = BagpipeSpecial.loadFirstIndexedSpriteByName(param0, -1, "basic", "scrollarrow_hover");
           oaa.field_a = ColorGradientOperator.field_l.copy();
           oaa.field_a.flipVertically();
-          RemoveDefeatedCreatureEffect.field_m = FullHealEvent.a("stain", param0, "basic", (byte) -64);
-          MonochromeRowCache.field_h = pi.a(param0, -8845, "basic", "stains");
-          TextLayout.field_c = pi.a(param0, -8845, "basic", "cursors");
+          RemoveDefeatedCreatureEffect.field_m = FullHealEvent.loadFirstColorSpriteByName("stain", param0, "basic", (byte) -64);
+          MonochromeRowCache.field_h = pi.loadColorSpriteFramesByName(param0, -8845, "basic", "stains");
+          TextLayout.field_c = pi.loadColorSpriteFramesByName(param0, -8845, "basic", "cursors");
           var6 = TextLayout.field_c;
           Sprite[] var2 = var6;
           for (var3 = 0; var6.length > var3; var3++) {
             var4 = var6[var3];
             GasCloudEvent.a((byte) -62, var4);
           }
-          us.field_c = BagpipeSpecial.a(param0, -1, "basic", "rank_star");
-          ByteStorage.field_e = FullHealEvent.a("generic_slime_bg", param0, "basic", (byte) -26);
-          NoEffectSpecialEvent.field_r = FullHealEvent.a("small_bg", param0, "basic", (byte) 70);
-          FoodShopPanel.field_g = FullHealEvent.a("lrg_button", param0, "basic", (byte) 126);
-          BattleScreen.field_F = FullHealEvent.a("med_button", param0, "basic", (byte) -68);
-          EventAnimation.field_r = FullHealEvent.a("small_button", param0, "basic", (byte) -17);
-          StripedProgressWidget.field_A = MidiNote.a("frame_tape", param0, "basic", 7);
-          VoronoiNoiseOperator.field_r = FullHealEvent.a("mag", param0, "basic", (byte) 62);
-          cba.field_a = FullHealEvent.a("bag", param0, "basic", (byte) -105);
-          gca.field_g = FullHealEvent.a("bag_full", param0, "basic", (byte) 106);
-          ls.field_c = hca.a("basic", param0, 94, "sound_bar_empty");
-          ni.field_j = hca.a("basic", param0, -42, "sound_bar_full");
-          qw.field_c = FullHealEvent.a("sound_button", param0, "basic", (byte) 123);
-          HslAdjustOperator.field_q = FullHealEvent.a("options_slime_a", param0, "basic", (byte) 57);
-          pi.a(param0, -8845, "basic", "frank");
-          sia.field_j = FullHealEvent.a("tutorial_arrow_black", param0, "basic", (byte) -96);
-          WaveformOperator.field_p = FullHealEvent.a("tutorial_arrow_green", param0, "basic", (byte) 59);
-          qt.field_m = hca.a("basic", param0, -80, "close_cross");
-          mr.field_f = hca.a("basic", param0, 109, "instructions_back_tile");
+          us.field_c = BagpipeSpecial.loadFirstIndexedSpriteByName(param0, -1, "basic", "rank_star");
+          ByteStorage.field_e = FullHealEvent.loadFirstColorSpriteByName("generic_slime_bg", param0, "basic", (byte) -26);
+          NoEffectSpecialEvent.field_r = FullHealEvent.loadFirstColorSpriteByName("small_bg", param0, "basic", (byte) 70);
+          FoodShopPanel.field_g = FullHealEvent.loadFirstColorSpriteByName("lrg_button", param0, "basic", (byte) 126);
+          BattleScreen.field_F = FullHealEvent.loadFirstColorSpriteByName("med_button", param0, "basic", (byte) -68);
+          EventAnimation.field_r = FullHealEvent.loadFirstColorSpriteByName("small_button", param0, "basic", (byte) -17);
+          StripedProgressWidget.field_A = MidiNote.loadNineSliceSpritesByName("frame_tape", param0, "basic", 7);
+          VoronoiNoiseOperator.field_r = FullHealEvent.loadFirstColorSpriteByName("mag", param0, "basic", (byte) 62);
+          cba.field_a = FullHealEvent.loadFirstColorSpriteByName("bag", param0, "basic", (byte) -105);
+          CreatureStatusVisual.field_g = FullHealEvent.loadFirstColorSpriteByName("bag_full", param0, "basic", (byte) 106);
+          ls.field_c = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, 94, "sound_bar_empty");
+          ni.field_j = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, -42, "sound_bar_full");
+          qw.field_c = FullHealEvent.loadFirstColorSpriteByName("sound_button", param0, "basic", (byte) 123);
+          HslAdjustOperator.field_q = FullHealEvent.loadFirstColorSpriteByName("options_slime_a", param0, "basic", (byte) 57);
+          pi.loadColorSpriteFramesByName(param0, -8845, "basic", "frank");
+          sia.field_j = FullHealEvent.loadFirstColorSpriteByName("tutorial_arrow_black", param0, "basic", (byte) -96);
+          WaveformOperator.field_p = FullHealEvent.loadFirstColorSpriteByName("tutorial_arrow_green", param0, "basic", (byte) 59);
+          qt.field_m = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, -80, "close_cross");
+          mr.field_f = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, 109, "instructions_back_tile");
           BasicMoveDefinition.a(0, param0);
           param0 = null;
         } catch (RuntimeException runtimeException) {
@@ -188,10 +188,10 @@ final class fu extends AnimationNode {
 
     fu(BattleScreen param0, int param1, int param2, int param3, int param4) {
         int var6_int = 0;
-        dha var7 = null;
-        dha var8 = null;
-        dha var9 = null;
-        dha var10 = null;
+        CurvePoint var7 = null;
+        CurvePoint var8 = null;
+        CurvePoint var9 = null;
+        CurvePoint var10 = null;
         try {
           this.field_r = param3;
           this.field_j = param4;
@@ -201,11 +201,11 @@ final class fu extends AnimationNode {
           this.field_q = -this.field_k + this.field_j;
           this.field_n = -this.field_p + this.field_r;
           var6_int = DiveBomberAnimation.a(2, this.field_m.field_h.field_w, -2147483648) == 1 ? -1 : 1;
-          var7 = new dha(this.field_p, this.field_k);
-          var8 = new dha(this.field_r, this.field_j);
-          var9 = new dha((int)((double)this.field_p + (double)var6_int * ((double)this.field_q * 0.2)), (int)((double)this.field_k - 0.2 * (double)this.field_n * (double)var6_int));
-          var10 = new dha((int)((double)var6_int * (0.2 * (double)this.field_q) + (double)this.field_r), (int)(-(0.2 * (double)this.field_n * (double)var6_int) + (double)this.field_j));
-          this.field_t = new gw(var7, var9, var10, var8, 0);
+          var7 = new CurvePoint(this.field_p, this.field_k);
+          var8 = new CurvePoint(this.field_r, this.field_j);
+          var9 = new CurvePoint((int)((double)this.field_p + (double)var6_int * ((double)this.field_q * 0.2)), (int)((double)this.field_k - 0.2 * (double)this.field_n * (double)var6_int));
+          var10 = new CurvePoint((int)((double)var6_int * (0.2 * (double)this.field_q) + (double)this.field_r), (int)(-(0.2 * (double)this.field_n * (double)var6_int) + (double)this.field_j));
+          this.field_t = new CubicBezierCurve(var7, var9, var10, var8, 0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fu.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }

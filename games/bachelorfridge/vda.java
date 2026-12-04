@@ -37,7 +37,7 @@ final class vda {
               return;
             }
             try {
-              vg.field_n = new BufferedCacheFile(QuickChatCategoryArchive.field_e.field_a, 64, 0);
+              MatchResultBattleUpdate.field_n = new BufferedCacheFile(QuickChatCategoryArchive.field_e.field_a, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -121,7 +121,7 @@ final class vda {
             GreenCreatureParticleBurst.field_n >= param2) {
             var22 = IntHashTable.a(DualLinkNode.field_l, param3 + param5, SnowAnimation.field_x, 0);
             var23 = IntHashTable.a(DualLinkNode.field_l, param5 - param3, SnowAnimation.field_x, 0);
-            hba.a(param1, var23, tj.field_b[param2], 7, var22);
+            TargetedAttackEvent.a(param1, var23, tj.field_b[param2], 7, var22);
           }
           var21 = (-1 + var7) * var16;
           while (true) {
@@ -160,12 +160,12 @@ final class vda {
             var24 = IntHashTable.a(DualLinkNode.field_l, var6_int + param5, SnowAnimation.field_x, 0);
             var25 = IntHashTable.a(DualLinkNode.field_l, -var6_int + param5, SnowAnimation.field_x, 0);
             if (var22Lifetime1 >= SpriteTileOperator.field_q) {
-              hba.a(param1, var25, tj.field_b[var22Lifetime1], 7, var24);
+              TargetedAttackEvent.a(param1, var25, tj.field_b[var22Lifetime1], 7, var24);
             }
             if (var23Lifetime1 > GreenCreatureParticleBurst.field_n) {
               continue;
             }
-            hba.a(param1, var25, tj.field_b[var23Lifetime1], 7, var24);
+            TargetedAttackEvent.a(param1, var25, tj.field_b[var23Lifetime1], 7, var24);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

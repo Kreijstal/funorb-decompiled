@@ -71,7 +71,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetAction
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        pka var4 = null;
+        LinkWidgetRenderer var4 = null;
         int var6 = 0;
         UiWidget var7 = null;
         var6 = BachelorFridge.field_y;
@@ -84,7 +84,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetAction
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_F[var4_int] = PacketBuffer.a((CharSequence) ((Object) param0[var4_int]), 7995).replace(' ', ' ');
             }
-            var4 = new pka(jca.field_a, 0, 1);
+            var4 = new LinkWidgetRenderer(jca.field_a, 0, 1);
             this.field_E = new InteractiveWidget[1 + var3_int];
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_E[var5] = new InteractiveWidget(this.field_F[var5], (WidgetListener) (this));

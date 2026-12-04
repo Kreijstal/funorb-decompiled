@@ -5,7 +5,7 @@ final class RageSpecial extends SpecialOrder {
     static Sprite[] field_p;
     static String field_q;
 
-    final static IndexedSprite[] a(int param0, String param1, String param2, ResourceArchive param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesByName(int param0, String param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -24,7 +24,7 @@ final class RageSpecial extends SpecialOrder {
           var5 = param3.getFileId((byte) 6, var4_int, param2);
           if (param0 != 29611) {
             var6 = (ResourceArchive) null;
-            RageSpecial.a(39, (String) null, (String) null, (ResourceArchive) null);
+            RageSpecial.loadIndexedSpriteFramesByName(39, (String) null, (String) null, (ResourceArchive) null);
           }
           stackIn_3_0 = CurryArenaTheme.loadIndexedSpriteGroup(-7726, param3, var5, var4_int);
           return stackIn_3_0;
@@ -126,7 +126,7 @@ final class RageSpecial extends SpecialOrder {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        RageSpecial.a(30, (String) null, (String) null, (ResourceArchive) null);
+        RageSpecial.loadIndexedSpriteFramesByName(30, (String) null, (String) null, (ResourceArchive) null);
         field_q = null;
     }
 

@@ -10,7 +10,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
     static boolean field_I;
     int field_F;
 
-    final static PalettedBitmapFont a(int param0, byte param1, IndexedSprite[] param2, int param3, byte[] param4) {
+    final static PalettedBitmapFont buildOutlinedPalettedFont(int param0, byte param1, IndexedSprite[] param2, int param3, byte[] param4) {
         int var11_int = 0;
         byte[] array$0 = null;
         int incrementValue$2 = 0;
@@ -65,7 +65,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         try {
           if (param1 != 107) {
             var29 = (byte[]) null;
-            AlphaWidgetContainer.a(120, (byte) -3, (IndexedSprite[]) null, 68, (byte[]) null);
+            AlphaWidgetContainer.buildOutlinedPalettedFont(120, (byte) -3, (IndexedSprite[]) null, 68, (byte[]) null);
           }
           if (param2.length != 256) {
             throw new IllegalArgumentException();

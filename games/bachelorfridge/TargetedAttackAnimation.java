@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ba extends mv {
+final class TargetedAttackAnimation extends CreatureAttackAnimation {
     private MoveEventAnimation field_q;
     static String field_r;
     private BattleScreen field_p;
-    private hba field_o;
+    private TargetedAttackEvent field_o;
 
     final static BattleUpdate a(PacketBuffer param0, byte param1) {
         SnowEvent stackIn_79_0 = null;
@@ -292,7 +292,7 @@ final class ba extends mv {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, byte param14, int param15) {
+    final static void drawGouraudRgbTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, byte param14, int param15) {
         int var16;
         int var17;
         var17 = BachelorFridge.field_y;
@@ -327,7 +327,7 @@ final class ba extends mv {
         }
     }
 
-    ba(BattleScreen param0, hba param1) {
+    TargetedAttackAnimation(BattleScreen param0, TargetedAttackEvent param1) {
         super(param0, param1);
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -354,7 +354,7 @@ final class ba extends mv {
             } else {
               if (!this.field_o.field_t) {
                 al.a(-115, this.field_o.moveId);
-                this.f(-109);
+                this.highlightAttackArea(-109);
                 this.field_j = 50;
                 this.field_q = new MoveEventAnimation(this.field_p, this.field_o.creature, this.field_o.moveId, this.field_o.field_q, this.field_o.field_w, false);
                 this.addChild(27799, this.field_q);
@@ -384,7 +384,7 @@ final class ba extends mv {
         }
     }
 
-    final void d(int param0) {
+    final void finishAttackAnimation(int param0) {
         if (param0 <= 16) {
           this.isFinished((byte) -100);
         }
@@ -411,7 +411,7 @@ final class ba extends mv {
         int fieldTemp$0 = this.field_j - 1;
         this.field_j = this.field_j - 1;
         if (fieldTemp$0 < 0) {
-          this.d(114);
+          this.finishAttackAnimation(114);
           return true;
         }
         boolean decompiledFrameRemainder0 = true;
@@ -420,7 +420,7 @@ final class ba extends mv {
             !this.field_q.d((byte) -128)) {
             this.field_j = 2;
           } else {
-            this.d((byte) -124);
+            this.applyAttackVisualEffects((byte) -124);
             CreatureProfileDialog.playMoveSound(var4.field_n, -88);
             if (41 != this.field_o.moveId &&
               42 != this.field_o.moveId &&
@@ -438,7 +438,7 @@ final class ba extends mv {
           }
         }
         if (this.field_j < 1) {
-          this.e(-32);
+          this.restoreTargetRestingPoses(-32);
         }
         return false;
     }

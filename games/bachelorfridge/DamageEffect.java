@@ -186,7 +186,7 @@ final class DamageEffect extends EventEffect {
             return stackIn_8_0;
           }
           if (ColorRowCache.field_a == EmailValidationError.field_c) {
-            vg.field_l = null;
+            MatchResultBattleUpdate.field_l = null;
             StandardContentDialog.field_fb.position = 0;
             if (param4 != null) {
               var9 = 0;
@@ -259,7 +259,7 @@ final class DamageEffect extends EventEffect {
               }
               if (var9Lifetime1 == 99) {
                 CreatureEvent.pollIncomingBytes(md.d((byte) -125), param0 ^ -15);
-                vg.field_l = new Boolean(RisingStatusIconEffect.a((byte) 112, BrickPatternOperator.field_m));
+                MatchResultBattleUpdate.field_l = new Boolean(RisingStatusIconEffect.readBooleanByte((byte) 112, BrickPatternOperator.field_m));
                 BrickPatternOperator.field_m.position = 0;
               } else {
                 ColorRowCache.field_a = mba.field_b;
@@ -508,9 +508,9 @@ final class DamageEffect extends EventEffect {
         }
         int var1 = FridgeInterface.field_b * FridgeInterface.field_b;
         int var2 = -(FishRainSpecial.field_t * FishRainSpecial.field_t) + var1;
-        int var3 = BattleSessionController.field_f + (pda.field_p - BattleSessionController.field_f) * var2 / var1;
-        SoundCache.field_a.setBounds(120, 31407, 640, ce.field_t, var3);
-        ActorAnimation.a(5, AxisScrollbar.field_Bb, 91, -24 + pda.field_p, lm.field_d, 0, 640);
+        int var3 = BattleSessionController.field_f + (QuickChatPhraseDefinition.field_p - BattleSessionController.field_f) * var2 / var1;
+        SoundCache.field_a.setBounds(120, 31407, 640, ChargeAttackEvent.field_t, var3);
+        ActorAnimation.a(5, AxisScrollbar.field_Bb, 91, -24 + QuickChatPhraseDefinition.field_p, lm.field_d, 0, 640);
     }
 
     private final AnimationNode a(int param0, byte param1, CreatureActor param2, int param3, BattleScreen param4) {

@@ -9,7 +9,7 @@ final class AirstrikeSpecial extends SpecialOrder {
     static int[] field_s;
     static String field_p;
 
-    final static BinaryBitmapFont a(byte param0, byte[] param1) {
+    final static BinaryBitmapFont buildCoverageFontFromDecodedGlyphs(byte param0, byte[] param1) {
         BinaryBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         BinaryBitmapFont stackIn_6_0 = null;
@@ -47,7 +47,7 @@ final class AirstrikeSpecial extends SpecialOrder {
         UiComponent var6 = null;
         UiComponent var3 = null;
         try {
-          TeleportAnimation.field_x = hca.a("basic", param1, param0 + 12213, "display_name_changed");
+          TeleportAnimation.field_x = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, param0 + 12213, "display_name_changed");
           rba.field_a = new ok(0L, ob.field_g, BananarangAnimation.field_A, ClampOperator.field_p);
           RageAnimation.field_w = new ok(0L, ob.field_g, ClamsAnimation.field_z, SleepEvent.field_r);
           ov.field_d = new UiComponent(0L, (UiComponent) null);
@@ -58,7 +58,7 @@ final class AirstrikeSpecial extends SpecialOrder {
           if (param0 != -12238) {
             field_s = (int[]) null;
           }
-          fa.field_k = new UiComponent(0L, dla.field_k);
+          fa.field_k = new UiComponent(0L, DefeatedCreatureEntry.field_k);
           ov.field_d.addChildComponent(param0 ^ 12237, FullscreenFocusCanvas.field_d);
           ov.field_d.addChildComponent(-1, TileSpriteRevealEffect.field_k);
           ov.field_d.addChildComponent(-1, vl.field_d);

@@ -21,7 +21,7 @@ final class ffa extends TileEffect {
               return false;
             }
             MusicPatchPcmStream.a(256, -1, 19);
-            dha.a(-120, this.field_f, this.field_e);
+            CurvePoint.a(-120, this.field_f, this.field_e);
             return true;
           }
           field_j = (String[][]) null;
@@ -31,7 +31,7 @@ final class ffa extends TileEffect {
             return false;
           }
           MusicPatchPcmStream.a(256, -1, 19);
-          dha.a(-120, this.field_f, this.field_e);
+          CurvePoint.a(-120, this.field_f, this.field_e);
           return true;
         }
         if (param0 <= 21) {
@@ -42,7 +42,7 @@ final class ffa extends TileEffect {
             return false;
           }
           MusicPatchPcmStream.a(256, -1, 19);
-          dha.a(-120, this.field_f, this.field_e);
+          CurvePoint.a(-120, this.field_f, this.field_e);
           return true;
         }
         int fieldTemp$3 = this.field_g - 1;
@@ -51,7 +51,7 @@ final class ffa extends TileEffect {
           return false;
         }
         MusicPatchPcmStream.a(256, -1, 19);
-        dha.a(-120, this.field_f, this.field_e);
+        CurvePoint.a(-120, this.field_f, this.field_e);
         return true;
     }
 

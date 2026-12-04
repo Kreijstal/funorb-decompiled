@@ -7,7 +7,7 @@ final class wn extends AnimationNode {
     static String field_l;
     private int field_n;
     private CreatureActor field_o;
-    static du field_j;
+    static QuickChatParameterType field_j;
     private int field_m;
 
     private final void f(int param0) {
@@ -58,6 +58,6 @@ final class wn extends AnimationNode {
 
     static {
         field_l = "Asking to join <%0>'s game...";
-        field_j = new du(7, 0, 1, 1);
+        field_j = new QuickChatParameterType(7, 0, 1, 1);
     }
 }

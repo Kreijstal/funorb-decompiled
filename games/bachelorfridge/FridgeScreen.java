@@ -582,7 +582,7 @@ final class FridgeScreen {
           au.field_c = 2;
         }
         if (this.field_s.field_R == 1 &&
-          this.field_k.field_a == 2 && pka.field_f) {
+          this.field_k.field_a == 2 && LinkWidgetRenderer.field_f) {
           Crc32Table.a(30, (byte) -35);
           lla.a(true, (byte) 99, 0);
           iu.d(37);

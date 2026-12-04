@@ -13,12 +13,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.field_kb.setColours(1705304705, 2121792, 4210752);
         DialogMessagePane var2 = new DialogMessagePane(this, this.field_hb, fr.field_r);
         if (param0 == 2113632) {
-          var2.addActionButton(7, wk.field_i, 15);
+          var2.addActionButton(7, QuickChatPhraseArchive.field_i, 15);
           this.replaceContent(var2, 33);
           return;
         }
         this.field_jb = true;
-        var2.addActionButton(7, wk.field_i, 15);
+        var2.addActionButton(7, QuickChatPhraseArchive.field_i, 15);
         this.replaceContent(var2, 33);
     }
 
@@ -172,7 +172,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (this.field_fb) {
-            dla.b(0);
+            DefeatedCreatureEntry.b(0);
             return;
           }
           return;
@@ -186,7 +186,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           return;
         }
         if (this.field_fb) {
-          dla.b(0);
+          DefeatedCreatureEntry.b(0);
           return;
         }
     }

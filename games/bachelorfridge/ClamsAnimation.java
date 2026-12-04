@@ -99,7 +99,7 @@ final class ClamsAnimation extends EventAnimation {
         char[] var7 = null;
         QuickChatMenu[] var8 = null;
         int var9 = 0;
-        pda var11 = null;
+        QuickChatPhraseDefinition var11 = null;
         int var12 = 0;
         char[] var13 = null;
         char[] var14 = null;
@@ -128,8 +128,8 @@ final class ClamsAnimation extends EventAnimation {
           var9 = 49;
           try {
             for (var10_int = param3; var5_int > var10_int; var10_int++) {
-              var11 = WrappedAngleInterpolator.field_h.a(param3 ^ -22834, param1[var10_int]);
-              var6[var10_int] = var11.d((byte) 80);
+              var11 = WrappedAngleInterpolator.field_h.getQuickChatPhrase(param3 ^ -22834, param1[var10_int]);
+              var6[var10_int] = var11.getPhrasePreviewText((byte) 80);
               var9 = (char)(var9 + 1);
               var7[var10_int] = (char)var9;
               var8[var10_int] = null;

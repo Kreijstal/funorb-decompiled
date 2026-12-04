@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class qja extends bf {
+final class WinningCreatureEntry extends MatchResultCreatureEntry {
     CreatureRef field_i;
 
     final static void a(int param0) {
@@ -17,7 +17,7 @@ final class qja extends bf {
         mq.field_a = null;
     }
 
-    final static void b(int param0, PacketBuffer param1) {
+    final static void appendRandomSeedFileBytes(int param0, PacketBuffer param1) {
         try {
           int var4 = 0;
           byte[] var2 = null;
@@ -34,10 +34,10 @@ final class qja extends bf {
           try {
             var6 = new byte[param0];
             var2 = var6;
-            if (vg.field_n != null) {
+            if (MatchResultBattleUpdate.field_n != null) {
               try {
-                vg.field_n.seek(0L, (byte) -114);
-                vg.field_n.readFully((byte) -102, var6);
+                MatchResultBattleUpdate.field_n.seek(0L, (byte) -114);
+                MatchResultBattleUpdate.field_n.readFully((byte) -102, var6);
                 for (var3_int = 0; var3_int < 24; var3_int++) {
                   if (0 == var6[var3_int]) {
                     continue;
@@ -78,7 +78,7 @@ final class qja extends bf {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applyMatchResultEntry(BattleState param0, int param1) {
         try {
           if (param1 != -26281) {
             this.field_i = (CreatureRef) null;
@@ -88,7 +88,7 @@ final class qja extends bf {
         }
     }
 
-    qja(CreatureRef param0) {
+    WinningCreatureEntry(CreatureRef param0) {
         try {
           this.field_i = param0;
         } catch (RuntimeException runtimeException) {
@@ -96,7 +96,7 @@ final class qja extends bf {
         }
     }
 
-    final void a(int param0, PacketBuffer param1) {
+    final void writeMatchResultCreature(int param0, PacketBuffer param1) {
         try {
           FlirtAnimation.a(this.field_i, 123, param1);
           int var3_int = -82 / ((param0 + 53) / 50);
@@ -105,7 +105,7 @@ final class qja extends bf {
         }
     }
 
-    qja(PacketBuffer param0) {
+    WinningCreatureEntry(PacketBuffer param0) {
         try {
           this.field_i = qi.a(param0, (byte) 19);
         } catch (RuntimeException runtimeException) {

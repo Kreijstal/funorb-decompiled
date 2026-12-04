@@ -86,17 +86,17 @@ final class ShapeRasterizerOperator extends TextureOperator {
               if (0 != var6) {
                 if (var6 != 1) {
                   if (var6 == 2) {
-                    this.field_n[var4_int] = (TextureShape) ((Object) BrickPatternOperator.a(0, param1));
+                    this.field_n[var4_int] = (TextureShape) ((Object) BrickPatternOperator.decodeTextureRectangle(0, param1));
                   } else {
                     if (var6 == 3) {
-                      this.field_n[var4_int] = (TextureShape) ((Object) CurveOperator.a(param1, -128));
+                      this.field_n[var4_int] = (TextureShape) ((Object) CurveOperator.decodeTextureEllipse(param1, -128));
                     }
                   }
                 } else {
-                  this.field_n[var4_int] = (TextureShape) ((Object) BagpipeSpecial.a(false, param1));
+                  this.field_n[var4_int] = (TextureShape) ((Object) BagpipeSpecial.decodeTextureCubicCurve(false, param1));
                 }
               } else {
-                this.field_n[var4_int] = (TextureShape) ((Object) pka.a(param1, false));
+                this.field_n[var4_int] = (TextureShape) ((Object) LinkWidgetRenderer.decodeTextureLine(param1, false));
               }
             }
           } else {

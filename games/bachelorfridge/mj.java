@@ -3,7 +3,7 @@
  */
 final class mj extends lg {
     static int field_i;
-    static du field_l;
+    static QuickChatParameterType field_l;
     static UiComponent field_k;
     static String[] field_h;
     static int field_j;
@@ -20,7 +20,7 @@ final class mj extends lg {
         field_l = null;
         field_h = null;
         if (param0 <= 29) {
-          field_l = (du) null;
+          field_l = (QuickChatParameterType) null;
           field_k = null;
           return;
         }
@@ -47,6 +47,6 @@ final class mj extends lg {
 
     static {
         field_i = 3;
-        field_l = new du(9, 0, 4, 1);
+        field_l = new QuickChatParameterType(9, 0, 4, 1);
     }
 }

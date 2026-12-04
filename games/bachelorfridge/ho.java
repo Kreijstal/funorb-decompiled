@@ -5,7 +5,7 @@ final class ho extends IntrusiveNode {
     static UiComponent field_g;
     static String field_f;
     int field_i;
-    pd field_h;
+    CreatureTableEntry field_h;
     static IndexedSprite[] field_j;
 
     public static void releaseStatics(int param0) {
@@ -39,7 +39,7 @@ final class ho extends IntrusiveNode {
         return -114;
     }
 
-    ho(pd param0, int param1) {
+    ho(CreatureTableEntry param0, int param1) {
         try {
           this.field_i = param1;
           this.field_h = param0;

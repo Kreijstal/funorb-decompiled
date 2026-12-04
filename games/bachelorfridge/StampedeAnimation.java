@@ -15,7 +15,7 @@ final class StampedeAnimation extends EventAnimation {
 
     private final void d(int param0) {
         this.screen.moveCreatureByTiles(-124, this.field_x, this.field_B, this.field_z.field_r);
-        this.field_B.b(false);
+        this.field_B.restoreCreatureRestingPose(false);
         this.field_B.field_k = 0;
         this.field_B.field_o = 0;
         this.field_B.field_s.field_s = this.field_z.field_r;
@@ -49,17 +49,17 @@ final class StampedeAnimation extends EventAnimation {
         int var9Lifetime1;
         int var8Lifetime1;
         try {
-          oea.field_s = gw.a("commonui", "frame_top", param1, -107);
-          LevitateAnimation.field_v = gw.a("commonui", "frame_bottom", param1, -84);
-          RandomBrickOperator.field_s = hca.a("commonui", param1, -59, "jagex_logo_grey");
-          DamageTileEffect.field_k = gw.a("commonui", "button", param1, -61);
-          fr.field_q = pi.a(param1, -8845, "commonui", "validation");
-          oc.field_l = (BitmapFont) ((Object) InvertOperator.a(param3, (byte) 113, param1, "arezzo12", "commonui"));
-          jca.field_a = (BitmapFont) ((Object) InvertOperator.a(param3, (byte) 113, param1, "arezzo14", "commonui"));
-          GameConnectionPhase.field_a = (BitmapFont) ((Object) InvertOperator.a(param3, (byte) 113, param1, "arezzo14bold", "commonui"));
+          oea.field_s = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "frame_top", param1, -107);
+          LevitateAnimation.field_v = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "frame_bottom", param1, -84);
+          RandomBrickOperator.field_s = BoardMessagePanel.loadFirstRgbSpriteByName("commonui", param1, -59, "jagex_logo_grey");
+          DamageTileEffect.field_k = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "button", param1, -61);
+          fr.field_q = pi.loadColorSpriteFramesByName(param1, -8845, "commonui", "validation");
+          oc.field_l = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo12", "commonui"));
+          jca.field_a = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo14", "commonui"));
+          GameConnectionPhase.field_a = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo14bold", "commonui"));
           var17 = new Sprite(param0.getFileByName((byte) 123, "", "button.gif"), (java.awt.Component) ((Object) TBomberAnimation.field_y));
-          BagpipeSpecial.a(param1, -1, "commonui", "dropdown");
-          var5 = RageSpecial.a(29611, "commonui", "screen_options", param1);
+          BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "commonui", "dropdown");
+          var5 = RageSpecial.loadIndexedSpriteFramesByName(29611, "commonui", "screen_options", param1);
           DateInputWidget.field_G = new IndexedSprite[4];
           sb.field_l = new IndexedSprite[4];
           nea.field_Bb = new IndexedSprite[4];
@@ -80,7 +80,7 @@ final class StampedeAnimation extends EventAnimation {
             var14 = var6[var10_int];
             IndexedSprite[] var11 = var14;
             for (var12_int = 0; var12_int < var14.length; var12_int++) {
-              var14[var12_int] = BananarangSpecial.a(var5[var10_int], var19[var12_int], (byte) 117);
+              var14[var12_int] = BananarangSpecial.copyIndexedSpriteWithPalette(var5[var10_int], var19[var12_int], (byte) 117);
             }
           }
           var9Lifetime1 = var17.field_p;

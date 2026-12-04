@@ -39,19 +39,19 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
     }
 
     final static void e(int param0) {
-        if (param0 == jv.field_j) {
+        if (param0 == DirectionalCreatureParticleBurst.field_j) {
           ProceduralTextureMetadata.openAccountLoginDialog(true);
-          jv.field_j = 11;
-          wk.field_b = true;
+          DirectionalCreatureParticleBurst.field_j = 11;
+          QuickChatPhraseArchive.field_b = true;
           return;
         }
         if (!FullHealAnimation.e(37)) {
           ProceduralTextureMetadata.openAccountLoginDialog(true);
-          jv.field_j = 11;
-          wk.field_b = true;
+          DirectionalCreatureParticleBurst.field_j = 11;
+          QuickChatPhraseArchive.field_b = true;
           return;
         }
-        wk.field_b = true;
+        QuickChatPhraseArchive.field_b = true;
     }
 
     final void handleTutorialEvent(int param0, byte param1) {
@@ -92,7 +92,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
 
     final static void d(byte param0) {
         di.c(67);
-        c.f((byte) 48);
+        HoveringStatusVisual.f((byte) 48);
         HslAdjustOperator.field_n = null;
         int var1 = 62 % ((58 - param0) / 40);
         OhNoAnimation.g(-26);

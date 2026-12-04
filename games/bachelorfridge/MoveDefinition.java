@@ -52,7 +52,7 @@ class MoveDefinition {
             var7 = var2.field_a[var3].field_f;
             var8 = new uu(var5, var4, var6, var7);
             var8.field_rb = var1_int * var3;
-            var8.inheritComponentStyle(cb.field_m, param0 ^ -127);
+            var8.inheritComponentStyle(TimedCreaturePoseAnimation.field_m, param0 ^ -127);
             mda.field_b.addChildComponent(param0 ^ 33, var8);
           }
           if (param0 == -34) {

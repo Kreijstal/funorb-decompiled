@@ -17,7 +17,7 @@ final class kaa extends pu {
             return false;
           }
           gf.field_k = aq.field_a[DefaultWidgetRenderer.field_q];
-          dla.field_j = dla.field_i[DefaultWidgetRenderer.field_q];
+          DefeatedCreatureEntry.field_j = DefeatedCreatureEntry.field_i[DefaultWidgetRenderer.field_q];
           DefaultWidgetRenderer.field_q = param0 & 1 + DefaultWidgetRenderer.field_q;
           stackIn_5_0 = true;
         }

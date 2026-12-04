@@ -48,21 +48,21 @@ final class cm extends oka {
         if (FridgeInterface.field_b != FishRainSpecial.field_t) {
           var2 = FridgeInterface.field_b * FridgeInterface.field_b;
           var3 = var2 - FishRainSpecial.field_t * FishRainSpecial.field_t;
-          param0 = param0 + (pda.field_p - param0) * var3 / var2;
+          param0 = param0 + (QuickChatPhraseDefinition.field_p - param0) * var3 / var2;
         }
-        SoundCache.field_a.setBounds(120, 31407, 640, ce.field_t, param0);
+        SoundCache.field_a.setBounds(120, 31407, 640, ChargeAttackEvent.field_t, param0);
         if (param1 == -111) {
-          ActorAnimation.a(5, AxisScrollbar.field_Bb, 115, -24 + pda.field_p, lm.field_d, 0, 640);
+          ActorAnimation.a(5, AxisScrollbar.field_Bb, 115, -24 + QuickChatPhraseDefinition.field_p, lm.field_d, 0, 640);
           return;
         }
         cm.releaseStatics(27);
-        ActorAnimation.a(5, AxisScrollbar.field_Bb, 115, -24 + pda.field_p, lm.field_d, 0, 640);
+        ActorAnimation.a(5, AxisScrollbar.field_Bb, 115, -24 + QuickChatPhraseDefinition.field_p, lm.field_d, 0, 640);
     }
 
     final static void a(int param0, int param1, int param2, int param3) {
         int var4 = 103 % ((45 - param3) / 59);
         ScavengerSpecial.field_v = param2;
-        wk.field_f = param0;
+        QuickChatPhraseArchive.field_f = param0;
         NanoGameClock.field_c = param1;
     }
 

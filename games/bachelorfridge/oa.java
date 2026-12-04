@@ -121,19 +121,19 @@ final class oa extends UiComponent {
             this.field_Ab.length() > 0) {
             SleepSpecial.resizeBuilderWithPadding(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
           }
-          if (ok.a((CharSequence) ((Object) this.field_Ab), dla.field_j, (byte) -19)) {
-            discarded$0 = this.field_Ab.append(dla.field_j);
+          if (ok.a((CharSequence) ((Object) this.field_Ab), DefeatedCreatureEntry.field_j, (byte) -19)) {
+            discarded$0 = this.field_Ab.append(DefeatedCreatureEntry.field_j);
           } else {
             if (this.field_Ab.length() == 0 &&
-              dla.field_j == 91) {
-              discarded$1 = this.field_Ab.append(dla.field_j);
+              DefeatedCreatureEntry.field_j == 91) {
+              discarded$1 = this.field_Ab.append(DefeatedCreatureEntry.field_j);
             } else {
               if (this.field_Ab.length() == 1 &&
-                dla.field_j == 35) {
-                discarded$2 = this.field_Ab.append(dla.field_j);
+                DefeatedCreatureEntry.field_j == 35) {
+                discarded$2 = this.field_Ab.append(DefeatedCreatureEntry.field_j);
               } else {
-                if (dla.field_j == 93) {
-                  discarded$3 = this.field_Ab.append(dla.field_j);
+                if (DefeatedCreatureEntry.field_j == 93) {
+                  discarded$3 = this.field_Ab.append(DefeatedCreatureEntry.field_j);
                 }
               }
             }
@@ -166,7 +166,7 @@ final class oa extends UiComponent {
         FlirtAnimation.e(9941);
         param1 = EncodedUsernameCredentials.a(param8, param11, param1, param3, param2, param6, (byte) 92);
         lr.a(param7, param5, param0, param9, param2, 1, param4, param13, param10, param1);
-        bf.a(param5, param10, (byte) -88);
+        MatchResultCreatureEntry.a(param5, param10, (byte) -88);
         rh.a(param5, 67, param1, param8);
         if (!param12) {
           return;
@@ -204,7 +204,7 @@ final class oa extends UiComponent {
             SleepSpecial.resizeBuilderWithPadding(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
           }
           if (this.field_Ab.length() < 12) {
-            var2 = Character.toLowerCase(dla.field_j);
+            var2 = Character.toLowerCase(DefeatedCreatureEntry.field_j);
             if (var2 == 32) {
               var2 = 95;
             }
@@ -284,7 +284,7 @@ final class oa extends UiComponent {
         this.b(true, -4);
         if (85 != gf.field_k) {
           if (this.field_Ab.length() < 12) {
-            var2Lifetime1 = Character.toLowerCase(dla.field_j);
+            var2Lifetime1 = Character.toLowerCase(DefeatedCreatureEntry.field_j);
             if (var2Lifetime1 == 32) {
               var2Lifetime1 = 95;
             }
@@ -378,7 +378,7 @@ final class oa extends UiComponent {
           this.field_zb = 1;
           return true;
         }
-        var2Lifetime2 = Character.toLowerCase(dla.field_j);
+        var2Lifetime2 = Character.toLowerCase(DefeatedCreatureEntry.field_j);
         if (var2Lifetime2 == 32) {
           var2Lifetime2 = 95;
         }

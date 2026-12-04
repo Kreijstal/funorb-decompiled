@@ -93,8 +93,8 @@ final class BattleCreature extends CreatureProfile {
           return;
         }
         try {
-          mn.field_l = new hca(var1[0], var1[1], kda.b(97));
-          ImageProducerRasterBuffer.field_h = new hca(320, 400, bf.field_h[CreatureType.field_n].field_j);
+          mn.field_l = new BoardMessagePanel(var1[0], var1[1], kda.b(97));
+          ImageProducerRasterBuffer.field_h = new BoardMessagePanel(320, 400, MatchResultCreatureEntry.field_h[CreatureType.field_n].field_j);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aga.GA(" + param0 + ')');
         }

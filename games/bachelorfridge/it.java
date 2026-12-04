@@ -10,7 +10,7 @@ final class it {
     boolean field_f;
     int field_m;
     int field_h;
-    pd field_d;
+    CreatureTableEntry field_d;
     int field_b;
     boolean field_a;
     static int[] field_l;
@@ -118,16 +118,16 @@ final class it {
         RuntimeException var2 = null;
         var3 = BachelorFridge.field_y;
         try {
-          BacteriumVerticalStepAnimation.a(param1, HslAdjustOperator.field_u, ut.field_l, true, waa.field_a, param0 - 2392, 0);
+          BacteriumVerticalStepAnimation.a(param1, HslAdjustOperator.field_u, DirectionalCreatureParticleSweep.field_l, true, waa.field_a, param0 - 2392, 0);
           if (param0 != 8766) {
             it.a(127, 20);
           }
-          for (var2_int = 0; var2_int < ut.field_l; var2_int++) {
+          for (var2_int = 0; var2_int < DirectionalCreatureParticleSweep.field_l; var2_int++) {
             EmbossOperator.field_k[var2_int + param1] = var2_int;
           }
-          BacteriumVerticalStepAnimation.a(param1 + param1, AccountRequestState.field_c, param1 + ut.field_l, false, ScavengerSpecial.field_r, 6374, param1);
-          if (param1 < ut.field_l) {
-            ut.field_l = param1;
+          BacteriumVerticalStepAnimation.a(param1 + param1, AccountRequestState.field_c, param1 + DirectionalCreatureParticleSweep.field_l, false, ScavengerSpecial.field_r, 6374, param1);
+          if (param1 < DirectionalCreatureParticleSweep.field_l) {
+            DirectionalCreatureParticleSweep.field_l = param1;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

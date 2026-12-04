@@ -149,9 +149,9 @@ final class ColorRowCache {
             var41 = IntHashTable.a(DualLinkNode.field_l, param6 + param7, SnowAnimation.field_x, 0);
             var42 = IntHashTable.a(DualLinkNode.field_l, param6 - var11, SnowAnimation.field_x, 0);
             var43 = IntHashTable.a(DualLinkNode.field_l, param6 + var11, SnowAnimation.field_x, 0);
-            hba.a(param1, var40, var57, 7, var42);
-            hba.a(param4, var42, var57, 7, var43);
-            hba.a(param1, var43, var57, 7, var41);
+            TargetedAttackEvent.a(param1, var40, var57, 7, var42);
+            TargetedAttackEvent.a(param4, var42, var57, 7, var43);
+            TargetedAttackEvent.a(param1, var43, var57, 7, var41);
           }
           while (true) {
             if (0 >= var9) {
@@ -214,29 +214,29 @@ final class ColorRowCache {
             var43Lifetime1 = IntHashTable.a(DualLinkNode.field_l, -var8_int + param6, SnowAnimation.field_x, 0);
             if (var39 == 0) {
               if (var40Lifetime1 >= SpriteTileOperator.field_q) {
-                hba.a(param1, var43Lifetime1, tj.field_b[var40Lifetime1], 7, var42Lifetime1);
+                TargetedAttackEvent.a(param1, var43Lifetime1, tj.field_b[var40Lifetime1], 7, var42Lifetime1);
               }
               if (GreenCreatureParticleBurst.field_n < var41Lifetime1) {
                 continue;
               }
-              hba.a(param1, var43Lifetime1, tj.field_b[var41Lifetime1], 7, var42Lifetime1);
+              TargetedAttackEvent.a(param1, var43Lifetime1, tj.field_b[var41Lifetime1], 7, var42Lifetime1);
               continue;
             }
             var44 = IntHashTable.a(DualLinkNode.field_l, var10 + param6, SnowAnimation.field_x, 0);
             var45 = IntHashTable.a(DualLinkNode.field_l, param6 - var10, SnowAnimation.field_x, 0);
             if (SpriteTileOperator.field_q <= var40Lifetime1) {
               var58 = tj.field_b[var40Lifetime1];
-              hba.a(param1, var43Lifetime1, var58, 7, var45);
-              hba.a(param4, var45, var58, 7, var44);
-              hba.a(param1, var44, var58, 7, var42Lifetime1);
+              TargetedAttackEvent.a(param1, var43Lifetime1, var58, 7, var45);
+              TargetedAttackEvent.a(param4, var45, var58, 7, var44);
+              TargetedAttackEvent.a(param1, var44, var58, 7, var42Lifetime1);
             }
             if (GreenCreatureParticleBurst.field_n < var41Lifetime1) {
               continue;
             }
             var59 = tj.field_b[var41Lifetime1];
-            hba.a(param1, var43Lifetime1, var59, 7, var45);
-            hba.a(param4, var45, var59, 7, var44);
-            hba.a(param1, var44, var59, 7, var42Lifetime1);
+            TargetedAttackEvent.a(param1, var43Lifetime1, var59, 7, var45);
+            TargetedAttackEvent.a(param4, var45, var59, 7, var44);
+            TargetedAttackEvent.a(param1, var44, var59, 7, var42Lifetime1);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -16,7 +16,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         int var3Lifetime1;
         try {
           if (TextLayout.field_e != null) {
-            ce.field_x = 0;
+            ChargeAttackEvent.field_x = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               NanoGameClock.field_d.length > var2_int) {
@@ -39,7 +39,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var3 = ClamsAnimation.field_x + 1 & 127;
               if (DefaultWidgetRenderer.field_q != var3) {
                 aq.field_a[ClamsAnimation.field_x] = var2_int;
-                dla.field_i[ClamsAnimation.field_x] = (char)0;
+                DefeatedCreatureEntry.field_i[ClamsAnimation.field_x] = (char)0;
                 ClamsAnimation.field_x = var3;
               }
             }
@@ -75,7 +75,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         RuntimeException var2 = null;
         try {
           if (null != TextLayout.field_e) {
-            ce.field_x = 0;
+            ChargeAttackEvent.field_x = 0;
             var2_int = param0.getKeyCode();
             if (0 <= var2_int &&
               var2_int < NanoGameClock.field_d.length) {
@@ -111,7 +111,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static Sprite[] a(int param0) {
+    final static Sprite[] buildDecodedRgbOrArgbSprites(int param0) {
         int var2 = 0;
         int var6_int = 0;
         int var7 = 0;
@@ -228,7 +228,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               var3 = ClamsAnimation.field_x + 1 & 127;
               if (var3 != DefaultWidgetRenderer.field_q) {
                 aq.field_a[ClamsAnimation.field_x] = -1;
-                dla.field_i[ClamsAnimation.field_x] = (char)var2_int;
+                DefeatedCreatureEntry.field_i[ClamsAnimation.field_x] = (char)var2_int;
                 ClamsAnimation.field_x = var3;
               }
             }

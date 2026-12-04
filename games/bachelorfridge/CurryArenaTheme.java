@@ -14,14 +14,14 @@ final class CurryArenaTheme extends ArenaTheme {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!MidiNoteMask.a(param3, param2, param0 - 23018, param1)) {
+          if (!MidiNoteMask.decodeArchivedSpriteSheet(param3, param2, param0 - 23018, param1)) {
             stackIn_2_0 = null;
             return (IndexedSprite[]) (stackIn_2_0);
           }
           if (param0 != -7726) {
             CurryArenaTheme.findDefaultQuickChatCategory(-95);
           }
-          stackIn_6_0 = hca.b(200);
+          stackIn_6_0 = BoardMessagePanel.buildDecodedIndexedSprites(200);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -173,7 +173,7 @@ final class CurryArenaTheme extends ArenaTheme {
 
     CurryArenaTheme(ResourceArchive param0) {
         try {
-          this.field_b = RageSpecial.a(29611, "basic", "tiles_curry", param0);
+          this.field_b = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "tiles_curry", param0);
           this.buildArenaCornerSprites((byte) -5);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "kn.<init>(" + (param0 != null ? "{...}" : "null") + ')');

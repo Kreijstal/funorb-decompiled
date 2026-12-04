@@ -17,7 +17,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
         }
     }
 
-    final static AntialiasedBitmapFont a(int param0, byte[] param1) {
+    final static AntialiasedBitmapFont buildAntialiasedFontFromDecodedGlyphs(int param0, byte[] param1) {
         AntialiasedBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         byte[] var3 = null;
@@ -30,7 +30,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
         try {
           if (param0 != -21231) {
             var3 = (byte[]) null;
-            WelcomeTutorialLesson.a(-91, (byte[]) null);
+            WelcomeTutorialLesson.buildAntialiasedFontFromDecodedGlyphs(-91, (byte[]) null);
           }
           if (param1 == null) {
             stackIn_4_0 = null;

@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class bn extends TileEffect {
+final class GreenTileParticleEffect extends TileEffect {
     private IntrusiveDeque field_g;
     static IndexedSprite field_h;
     private int field_f;
@@ -40,7 +40,7 @@ final class bn extends TileEffect {
               rha.a(240, false, 320);
               IncomingEvent.drawRasterToCanvas(0, -83, param1, 0);
             } else {
-              if (0 == jv.field_j) {
+              if (0 == DirectionalCreatureParticleBurst.field_j) {
                 rda.a(0, param2, false);
                 IncomingEvent.drawRasterToCanvas(0, -76, param1, 0);
               } else {
@@ -53,11 +53,11 @@ final class bn extends TileEffect {
               ValidationStatusWidget.field_K = false;
               var3_int = 1;
             }
-            lha.drawStartupProgressBar(DiveBomberAnimation.f(param0 - 10284), ArenaBasicsTutorialLesson.field_o, wea.b(false), var3_int != 0, 3);
+            lha.drawStartupProgressBar(DiveBomberAnimation.f(param0 - 10284), ArenaBasicsTutorialLesson.field_o, MatchResultAnimation.getAccountAssetsLoadingPercent(false), var3_int != 0, 3);
           }
           if (param0 != 0) {
             var5 = (java.awt.Canvas) null;
-            bn.a(-46, (java.awt.Canvas) null, false);
+            GreenTileParticleEffect.a(-46, (java.awt.Canvas) null, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -74,7 +74,7 @@ final class bn extends TileEffect {
         }
     }
 
-    bn(BattleScreen param0, int param1, int param2) {
+    GreenTileParticleEffect(BattleScreen param0, int param1, int param2) {
         super(param0, param1, param2);
         try {
           this.field_f = 128;
@@ -91,7 +91,7 @@ final class bn extends TileEffect {
         rea.a(this.field_g, 65280, param2, (byte) 118, 10, param0);
     }
 
-    final static Sprite a(ResourceArchive param0, byte param1, int param2, int param3) {
+    final static Sprite loadFirstColorSprite(ResourceArchive param0, byte param1, int param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         Object stackIn_2_0 = null;
@@ -101,12 +101,12 @@ final class bn extends TileEffect {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!MidiNoteMask.a(param3, param2, -30744, param0)) {
+          if (!MidiNoteMask.decodeArchivedSpriteSheet(param3, param2, -30744, param0)) {
             stackIn_2_0 = null;
             return (Sprite) (stackIn_2_0);
           }
           var4_int = -101 / ((-66 - param1) / 41);
-          stackIn_4_0 = nja.a(true);
+          stackIn_4_0 = nja.buildFirstDecodedColorSprite(true);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -159,10 +159,10 @@ final class bn extends TileEffect {
             this.field_g.addLast(var9, true);
           }
         }
-        dha.a(this.field_g, this.field_f, this.field_e.field_h.field_w, 75);
+        CurvePoint.a(this.field_g, this.field_f, this.field_e.field_h.field_w, 75);
         if (param0 < 21) {
           var11 = (java.awt.Canvas) null;
-          bn.a(101, (java.awt.Canvas) null, false);
+          GreenTileParticleEffect.a(101, (java.awt.Canvas) null, false);
         }
         return false;
     }

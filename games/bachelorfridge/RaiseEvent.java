@@ -97,7 +97,7 @@ final class RaiseEvent extends SpecialEvent {
         }
     }
 
-    final static AntialiasedBitmapFont a(int param0, IndexedSprite[] param1, byte[] param2) {
+    final static AntialiasedBitmapFont buildAntialiasedFontFromIndexedGlyphs(int param0, IndexedSprite[] param1, byte[] param2) {
         int var8 = 0;
         AntialiasedBitmapFont stackIn_5_0 = null;
         AntialiasedBitmapFont stackIn_10_0 = null;

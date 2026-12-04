@@ -40,7 +40,7 @@ final class TileCaptureFlash extends TileEffect {
         }
     }
 
-    final static Sprite a(ResourceArchive param0, byte param1, int param2, int param3) {
+    final static Sprite loadFirstRgbSprite(ResourceArchive param0, byte param1, int param2, int param3) {
         RuntimeException var4 = null;
         Sprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -48,7 +48,7 @@ final class TileCaptureFlash extends TileEffect {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!MidiNoteMask.a(param2, param3, param1 ^ -30740, param0)) {
+          if (!MidiNoteMask.decodeArchivedSpriteSheet(param2, param3, param1 ^ -30740, param0)) {
             return null;
           }
           if (param1 != 4) {

@@ -40,7 +40,7 @@ final class LoginIdentifierType {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = 119 / ((-3 - param2) / 39);
-          var6 = gw.a(param3, param0, param1, -43);
+          var6 = CubicBezierCurve.loadRgbSpriteFramesByName(param3, param0, param1, -43);
           var4 = var6;
           var6[3].field_o = var6[3].field_p;
           var6[1].field_n = var6[1].field_q;

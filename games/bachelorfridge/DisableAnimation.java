@@ -106,18 +106,18 @@ final class DisableAnimation extends EventAnimation {
 
     private final void e(byte param0) {
         if (param0 < -69) {
-          dha.a(-108, this.field_A, this.screen);
+          CurvePoint.a(-108, this.field_A, this.screen);
           return;
         }
         field_v = (Sprite) null;
-        dha.a(-108, this.field_A, this.screen);
+        CurvePoint.a(-108, this.field_A, this.screen);
     }
 
     private final void f(byte param0) {
         int var2 = -50 / ((13 - param0) / 40);
     }
 
-    final static Sprite[] a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static Sprite[] loadRgbSpriteGroup(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         Sprite[] stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
@@ -125,13 +125,13 @@ final class DisableAnimation extends EventAnimation {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!MidiNoteMask.a(param0, param3, -30744, param1)) {
+          if (!MidiNoteMask.decodeArchivedSpriteSheet(param0, param3, -30744, param1)) {
             return null;
           }
           if (param2 >= -20) {
             field_x = (LoginPacketKind) null;
           }
-          stackIn_6_0 = BacteriumFoodContactAnimation.c(22);
+          stackIn_6_0 = BacteriumFoodContactAnimation.buildDecodedRgbSprites(22);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

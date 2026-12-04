@@ -189,7 +189,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
           var7 = (CharSequence) ((Object) param4);
           MoveEvent.field_s = HomingMissileSpecial.a(0, var7);
           IntrusiveDeque.field_a = param1;
-          var6 = ClamsAnimation.buildQuickChatPhraseMenu(jv.field_i, param0, tga.field_p, 0, mj.field_k);
+          var6 = ClamsAnimation.buildQuickChatPhraseMenu(DirectionalCreatureParticleBurst.field_i, param0, tga.field_p, 0, mj.field_k);
           if (param3) {
             return true;
           }
@@ -248,11 +248,11 @@ final class NoEffectSpecialEvent extends SpecialEvent {
         int var5 = 0;
         int var5Lifetime1;
         if (param0 <= param4) {
-          hba.a(param3, param0, tj.field_b[param1], 7, param4);
+          TargetedAttackEvent.a(param3, param0, tj.field_b[param1], 7, param4);
           var5 = 13 % ((param2 + 26) / 40);
           return;
         }
-        hba.a(param3, param4, tj.field_b[param1], 7, param0);
+        TargetedAttackEvent.a(param3, param4, tj.field_b[param1], 7, param0);
         var5Lifetime1 = 13 % ((param2 + 26) / 40);
     }
 

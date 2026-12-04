@@ -38,7 +38,7 @@ final class InvertOperator extends TextureOperator {
         super(1, false);
     }
 
-    final static AntialiasedBitmapFont a(ResourceArchive param0, byte param1, ResourceArchive param2, String param3, String param4) {
+    final static AntialiasedBitmapFont loadNamedAntialiasedBitmapFont(ResourceArchive param0, byte param1, ResourceArchive param2, String param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -61,7 +61,7 @@ final class InvertOperator extends TextureOperator {
           }
           var5_int = param2.getGroupId(param4, false);
           var6 = param2.getFileId((byte) 6, var5_int, param3);
-          stackIn_4_0 = DualLinkDequeIterator.a(128, var6, param2, param0, var5_int);
+          stackIn_4_0 = DualLinkDequeIterator.loadAntialiasedBitmapFontById(128, var6, param2, param0, var5_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

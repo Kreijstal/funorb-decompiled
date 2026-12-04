@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pda extends DualLinkNode {
+final class QuickChatPhraseDefinition extends DualLinkNode {
     private String[] field_r;
     int[] field_s;
     private int[] field_o;
@@ -9,7 +9,7 @@ final class pda extends DualLinkNode {
     private int[][] field_n;
     static int field_p;
 
-    private final void a(PacketBuffer param0, int param1, int param2) {
+    private final void decodePhraseField(PacketBuffer param0, int param1, int param2) {
         int[] array$0 = null;
         int var8 = 0;
         RuntimeException stackIn_23_0 = null;
@@ -20,7 +20,7 @@ final class pda extends DualLinkNode {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
-        du var7 = null;
+        QuickChatParameterType var7 = null;
         int var9 = 0;
         var9 = BachelorFridge.field_y;
         try {
@@ -56,7 +56,7 @@ final class pda extends DualLinkNode {
               }
             }
           } else {
-            this.field_r = RemoveDefeatedCreatureEffect.a(~param1, '<', param0.readString(-125));
+            this.field_r = RemoveDefeatedCreatureEffect.splitOnCharacter(~param1, '<', param0.readString(-125));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -73,7 +73,7 @@ final class pda extends DualLinkNode {
         }
     }
 
-    final void b(boolean param0) {
+    final void markGlobalResponseIds(boolean param0) {
         int var2 = 0;
         int var3 = BachelorFridge.field_y;
         if (!param0) {
@@ -93,7 +93,7 @@ final class pda extends DualLinkNode {
         }
     }
 
-    final void a(PacketBuffer param0, byte param1) {
+    final void decodeQuickChatPhrase(PacketBuffer param0, byte param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -111,7 +111,7 @@ final class pda extends DualLinkNode {
             if (var3_int == 0) {
               return;
             }
-            this.a(param0, 0, var3_int);
+            this.decodePhraseField(param0, 0, var3_int);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -127,10 +127,10 @@ final class pda extends DualLinkNode {
         }
     }
 
-    pda() {
+    QuickChatPhraseDefinition() {
     }
 
-    final String d(byte param0) {
+    final String getPhrasePreviewText(byte param0) {
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
         int var4 = BachelorFridge.field_y;
@@ -142,7 +142,7 @@ final class pda extends DualLinkNode {
         StringBuilder discarded$0 = var6.append(this.field_r[0]);
         int var3 = 1;
         if (param0 <= 61) {
-          this.d((byte) 118);
+          this.getPhrasePreviewText((byte) 118);
         }
         while (var3 < this.field_r.length) {
           discarded$1 = var6.append("...");

@@ -3,13 +3,13 @@
  */
 import java.util.*;
 
-final class c extends gca {
+final class HoveringStatusVisual extends CreatureStatusVisual {
     float field_j;
     static String field_i;
     static String[] field_k;
     private IntrusiveDeque field_l;
 
-    private final void e(byte param0) {
+    private final void spawnHoverParticle(byte param0) {
         int var5 = 0;
         BattleParticle var6 = null;
         int var2 = BananarangAnimation.field_v.nextInt() & 8191;
@@ -32,7 +32,7 @@ final class c extends gca {
         RefreshingSpecial.field_p = null;
     }
 
-    final static int a(int param0, int param1, boolean param2) {
+    final static int multiplyFixedPoint16(int param0, int param1, boolean param2) {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -47,7 +47,7 @@ final class c extends gca {
         return -114;
     }
 
-    final void a(int param0, int param1, byte param2) {
+    final void drawStatusGroundLayer(int param0, int param1, byte param2) {
         BattleParticle var4_ref = null;
         Object var4 = null;
         int var5 = BachelorFridge.field_y;
@@ -71,7 +71,7 @@ final class c extends gca {
 
     public static void a(int param0) {
         if (param0 != -20330) {
-          c.f((byte) -87);
+          HoveringStatusVisual.f((byte) -87);
           field_k = null;
           field_i = null;
           return;
@@ -89,19 +89,19 @@ final class c extends gca {
           ol.a(pja.field_a[param1][6 + DiveBomberAnimation.a(var2, m.field_a, -2147483648)], true);
           return;
         }
-        c.a(88, 16);
+        HoveringStatusVisual.a(88, 16);
         if (param1 == 6) {
           var2 = 2;
         }
         ol.a(pja.field_a[param1][6 + DiveBomberAnimation.a(var2, m.field_a, -2147483648)], true);
     }
 
-    public c() {
+    public HoveringStatusVisual() {
         super(32);
         this.field_l = new IntrusiveDeque();
     }
 
-    final boolean a(boolean param0, boolean param1) {
+    final boolean advanceStatusVisual(boolean param0, boolean param1) {
         BattleParticle stackIn_9_0 = null;
         boolean stackIn_10_1 = false;
         boolean stackIn_16_0 = false;
@@ -111,7 +111,7 @@ final class c extends gca {
         var5 = BachelorFridge.field_y;
         this.field_j = this.field_j * 0.9800000190734863f;
         if (param0) {
-          c.a(-87, -87);
+          HoveringStatusVisual.a(-87, -87);
         }
         if (param1) {
           this.field_j = this.field_j + 0.019999980926513672f;
@@ -125,7 +125,7 @@ final class c extends gca {
         }
         var4 = this.field_j * 3.0f;
         while (BananarangAnimation.field_v.nextFloat() * (var4 + 1.0f) < var4) {
-          this.e((byte) 99);
+          this.spawnHoverParticle((byte) 99);
         }
         stackIn_16_0 = !(this.field_l.isEmpty(12917));
         return stackIn_16_0;

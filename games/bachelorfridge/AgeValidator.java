@@ -14,7 +14,7 @@ final class AgeValidator extends TextFieldValidator {
         var7 = BachelorFridge.field_y;
         try {
           for (var6_int = param3; var6_int <= param2; var6_int++) {
-            hba.a(param5, param0, tj.field_b[var6_int], param1 + 8, param4);
+            TargetedAttackEvent.a(param5, param0, tj.field_b[var6_int], param1 + 8, param4);
           }
           if (param1 != -1) {
             field_h = -122;
@@ -41,12 +41,12 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!ValidatedTextField.a((byte) 119, var4)) {
+          if (!ValidatedTextField.canParseDecimalInt((byte) 119, var4)) {
             stackIn_3_0 = FoodShopPanel.field_f;
             return stackIn_3_0;
           }
           var5 = (CharSequence) ((Object) param0);
-          var3_int = pd.a((byte) 47, var5);
+          var3_int = CreatureTableEntry.parseDecimalInt((byte) 47, var5);
           if (param1) {
             AgeValidator.a(-79, 12, 84, 122, 69, -84);
           }

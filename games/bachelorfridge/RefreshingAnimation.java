@@ -24,8 +24,8 @@ final class RefreshingAnimation extends EventAnimation {
           if (!param1) {
             RefreshingAnimation.d(126);
           }
-          ChangeCreatureStatOrHealthEffect.a(uaa.field_i, CreaturePartTransform.field_f, MoveEventAnimation.field_y, rea.field_g, AlphaWidgetContainer.field_H, AchievementsMenu.field_n, qs.field_m, oe.field_c, dla.field_k, -30803, ByteStorage.field_c, param2);
-          ClientException.field_b = gw.a("lobby", "chatfilter", param3, -112);
+          ChangeCreatureStatOrHealthEffect.a(uaa.field_i, CreaturePartTransform.field_f, MoveEventAnimation.field_y, rea.field_g, AlphaWidgetContainer.field_H, AchievementsMenu.field_n, qs.field_m, oe.field_c, DefeatedCreatureEntry.field_k, -30803, ByteStorage.field_c, param2);
+          ClientException.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "chatfilter", param3, -112);
           qo.field_a[0] = UiWidget.field_x;
           qo.field_a[2] = PlaceCreatureEffect.field_i;
           qo.field_a[1] = StripedProgressWidget.field_K;
@@ -55,12 +55,12 @@ final class RefreshingAnimation extends EventAnimation {
         Boolean var1Lifetime1;
         if (!param0) {
           field_v = (Sprite) null;
-          var1 = vg.field_l;
-          vg.field_l = null;
+          var1 = MatchResultBattleUpdate.field_l;
+          MatchResultBattleUpdate.field_l = null;
           return var1;
         }
-        var1Lifetime1 = vg.field_l;
-        vg.field_l = null;
+        var1Lifetime1 = MatchResultBattleUpdate.field_l;
+        MatchResultBattleUpdate.field_l = null;
         return var1Lifetime1;
     }
 

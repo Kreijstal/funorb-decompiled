@@ -91,12 +91,12 @@ final class nha {
             } else {
               incrementValue$0 = param2;
               param2++;
-              hba.a(param0, param4, tj.field_b[incrementValue$0], 7, param5);
+              TargetedAttackEvent.a(param0, param4, tj.field_b[incrementValue$0], 7, param5);
             }
             if (GreenCreatureParticleBurst.field_n >= param1) {
               incrementValue$1 = param1;
               param1--;
-              hba.a(param0, param4, tj.field_b[incrementValue$1], 7, param5);
+              TargetedAttackEvent.a(param0, param4, tj.field_b[incrementValue$1], 7, param5);
             } else {
               param1 = GreenCreatureParticleBurst.field_n;
             }

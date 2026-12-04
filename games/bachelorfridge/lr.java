@@ -39,9 +39,9 @@ final class lr extends IntrusiveNode {
           }
         }
         if (!param6) {
-          ce.field_t = (-640 + FullscreenFocusCanvas.field_b) / 2;
+          ChargeAttackEvent.field_t = (-640 + FullscreenFocusCanvas.field_b) / 2;
         } else {
-          ce.field_t = ColorizeOperator.field_n;
+          ChargeAttackEvent.field_t = ColorizeOperator.field_n;
         }
         nja.a(param6, (byte) 81);
         if (CrossedSineBandsOperator.field_q > 0) {

@@ -37,7 +37,7 @@ final class StatusEffectInfo {
           }
           ip.a((byte) 22, kaa.field_m);
           OhNoEvent.field_s = kaa.field_m;
-          vla.field_w = sia.field_h;
+          TimedAreaAttackAnimation.field_w = sia.field_h;
           SplitAnimation.field_v = 0;
           if (kaa.field_m != 1 &&
             kaa.field_m != -3) {
@@ -99,7 +99,7 @@ final class StatusEffectInfo {
             return;
           }
           if (kaa.field_m == -1) {
-            hba.a(true, IterableNodeHashTable.field_a);
+            TargetedAttackEvent.a(true, IterableNodeHashTable.field_a);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -138,7 +138,7 @@ final class StatusEffectInfo {
         this.field_i = param1;
         this.field_b = param0;
         this.name = kna.field_g[this.field_b];
-        this.description = c.field_k[this.field_b];
+        this.description = HoveringStatusVisual.field_k[this.field_b];
     }
 
     static {

@@ -46,11 +46,11 @@ final class HazmatAnimation extends EventAnimation {
             var3 = (String) null;
             HazmatAnimation.b(84, (String) null);
           }
-          if (ut.field_m.hasValidationResponse(false) &&
-            !param1.equals(ut.field_m.getAccountName(param0 ^ -2930))) {
-            ut.field_m = MovementAnimation.createAccountNameValidation(param1, param0 ^ 26686);
+          if (DirectionalCreatureParticleSweep.field_m.hasValidationResponse(false) &&
+            !param1.equals(DirectionalCreatureParticleSweep.field_m.getAccountName(param0 ^ -2930))) {
+            DirectionalCreatureParticleSweep.field_m = MovementAnimation.createAccountNameValidation(param1, param0 ^ 26686);
           }
-          stackIn_6_0 = ut.field_m;
+          stackIn_6_0 = DirectionalCreatureParticleSweep.field_m;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

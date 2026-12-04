@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dla extends bf {
+final class DefeatedCreatureEntry extends MatchResultCreatureEntry {
     static char field_j;
     CreatureRef field_n;
     static char[] field_i;
@@ -9,7 +9,7 @@ final class dla extends bf {
     static String field_m;
     static PcmStreamMixer field_l;
 
-    final void a(int param0, PacketBuffer param1) {
+    final void writeMatchResultCreature(int param0, PacketBuffer param1) {
         try {
           FlirtAnimation.a(this.field_n, 122, param1);
           int var3_int = 126 % ((param0 + 53) / 50);
@@ -18,11 +18,11 @@ final class dla extends bf {
         }
     }
 
-    final void a(BattleState param0, int param1) {
+    final void applyMatchResultEntry(BattleState param0, int param1) {
         try {
           if (param1 != -26281) {
             PacketBuffer var4 = (PacketBuffer) null;
-            this.a(-110, (PacketBuffer) null);
+            this.writeMatchResultCreature(-110, (PacketBuffer) null);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "dla.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -46,7 +46,7 @@ final class dla extends bf {
         field_k = null;
     }
 
-    final static void a(int param0, int[] param1, int param2, byte[] param3, int param4) {
+    final static void groupMeshFacesByRenderPriority(int param0, int[] param1, int param2, byte[] param3, int param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -108,7 +108,7 @@ final class dla extends bf {
         }
     }
 
-    dla(CreatureRef param0) {
+    DefeatedCreatureEntry(CreatureRef param0) {
         try {
           this.field_n = param0;
         } catch (RuntimeException runtimeException) {
@@ -116,7 +116,7 @@ final class dla extends bf {
         }
     }
 
-    dla(PacketBuffer param0) {
+    DefeatedCreatureEntry(PacketBuffer param0) {
         try {
           this.field_n = qi.a(param0, (byte) 81);
         } catch (RuntimeException runtimeException) {

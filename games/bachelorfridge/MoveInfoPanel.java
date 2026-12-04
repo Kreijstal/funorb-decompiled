@@ -276,10 +276,10 @@ final class MoveInfoPanel {
               var9 = 12;
               if (var25.field_s.statusId != 31 &&
                 !var25.field_s.isCarryingFlag((byte) 85)) {
-                CreatureActor.field_h.drawCentred(lga.substituteIndexedPlaceholders(true, new String[]{"" + var25.field_s.statusTurns}, vla.field_p), var8_int + this.field_d.field_kb, var9 + this.field_d.field_rb, 2, -1);
+                CreatureActor.field_h.drawCentred(lga.substituteIndexedPlaceholders(true, new String[]{"" + var25.field_s.statusTurns}, TimedAreaAttackAnimation.field_p), var8_int + this.field_d.field_kb, var9 + this.field_d.field_rb, 2, -1);
                 var9 -= 15;
               }
-              CreatureActor.field_h.drawCentred(c.field_k[var25.field_s.statusId], this.field_d.field_kb + var8_int, var9 + this.field_d.field_rb, 2, -1);
+              CreatureActor.field_h.drawCentred(HoveringStatusVisual.field_k[var25.field_s.statusId], this.field_d.field_kb + var8_int, var9 + this.field_d.field_rb, 2, -1);
             }
             var8 = (jj) (this.field_d.children.beginForward((byte) 90));
             var9 = 0;

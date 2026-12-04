@@ -24,7 +24,7 @@ final class OhNoEvent extends SpecialEvent {
         TextLineMetrics.field_b = null;
         SetFriendlyEffect.field_k = null;
         ls.field_a = null;
-        du.field_b = null;
+        QuickChatParameterType.field_b = null;
         GrayscaleOperator.field_k = null;
         LabeledWidgetContainer.field_K = null;
         LoginCredentials.field_a = null;

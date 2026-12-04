@@ -204,7 +204,7 @@ final class wp extends tga {
         var26 = BachelorFridge.field_y;
         try {
           if (param3) {
-            stackIn_12_0 = (ce.field_y) ? 0 : 1;
+            stackIn_12_0 = (ChargeAttackEvent.field_y) ? 0 : 1;
             var4_int = stackIn_12_0;
           } else {
             if (ZombiesEvent.d(-122)) {
@@ -438,7 +438,7 @@ final class wp extends tga {
                     var10 = 1;
                   }
                   if (var16 > 0 &&
-                    wk.field_a < var16) {
+                    QuickChatPhraseArchive.field_a < var16) {
                     var12 = 1;
                   }
                 }
@@ -492,7 +492,7 @@ final class wp extends tga {
               if (var16Lifetime1 == 0 &&
                 var9 >= 0 &&
                 pha.field_h != null && (!param3 ||
-                !ce.field_y)) {
+                !ChargeAttackEvent.field_y)) {
                 if (null == bja.field_o) {
                   ala.field_b = new boolean[ld.field_q];
                   bja.field_o = new byte[ld.field_q];
@@ -575,7 +575,7 @@ final class wp extends tga {
                       }
                     }
                     if (var12 != 0) {
-                      var31_ref = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(wk.field_a), Integer.toString(DropTargetWidgetContainer.field_F[var7][var9])}, oca.field_o);
+                      var31_ref = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(QuickChatPhraseArchive.field_a), Integer.toString(DropTargetWidgetContainer.field_F[var7][var9])}, oca.field_o);
                       var21 = var31_ref;
                       var21 = var31_ref;
                       if (var21 != null) {
@@ -640,7 +640,7 @@ final class wp extends tga {
                 }
                 if (var21 != null) {
                   var32 = "<col=A00000>" + (String) (var21);
-                  var33 = RasterBuffer.a("<br><col=A00000>", "<br>", var32, -1);
+                  var33 = RasterBuffer.replaceAllLiteral("<br><col=A00000>", "<br>", var32, -1);
                   if (var20 == null) {
                     var20 = var33;
                   } else {
