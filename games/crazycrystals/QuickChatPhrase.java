@@ -13,7 +13,7 @@ final class QuickChatPhrase extends DualLinkNode {
         int var3 = CrazyCrystals.field_B;
         if (this.field_o != null) {
           for (var2 = 0; this.field_o.length > var2; var2++) {
-            this.field_o[var2] = hm.bitwiseOr(this.field_o[var2], 32768);
+            this.field_o[var2] = MeshMaterial.bitwiseOr(this.field_o[var2], 32768);
           }
         }
         if (param0 != -90) {
@@ -38,16 +38,16 @@ final class QuickChatPhrase extends DualLinkNode {
           if (lc.field_c != SocketConnector.field_e) {
             return false;
           }
-          var8 = new AccountCreationResultPanel(qe.field_g, param2);
-          qe.field_g.showDialog(-3264, var8);
+          var8 = new AccountCreationResultPanel(LastCrystalBonus.field_g, param2);
+          LastCrystalBonus.field_g.showDialog(-3264, var8);
           if (!ScoreTransferStep.b(-120)) {
             MirrorTile.field_n = param6;
-            qc.field_i = null;
+            BombTallyStep.field_i = null;
             ScoreModifierCountStep.field_f = param5;
-            ji.field_x = param1;
+            SparkBurstTileOverlay.field_x = param1;
             dg.field_a = param3;
             lc.field_c = ResultScenePhase.field_b;
-            fh.field_i = param4;
+            SpiderClearingBonus.field_i = param4;
           } else {
             var8.showAccountCreationConnectionFailure(106);
           }

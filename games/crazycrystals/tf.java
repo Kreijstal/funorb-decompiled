@@ -20,7 +20,7 @@ final class tf {
           if (param0 < 14) {
             field_a = (String) null;
           }
-          param2 = qe.replaceCharacter((byte) 36, '_', param2, "");
+          param2 = LastCrystalBonus.replaceCharacter((byte) 36, '_', param2, "");
           var3 = InteractiveWidget.reverseString(param2, 0);
           stackIn_7_0 = (param1.indexOf(param2) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;
@@ -90,7 +90,7 @@ final class tf {
             var6 = var6 | 16;
           }
           tp.field_f.writeByte(true, var6);
-          var7 = DiskArchiveRequest.readSavedAppletSettings(le.b((byte) -20), -28697);
+          var7 = DiskArchiveRequest.readSavedAppletSettings(FirstTryBonus.getActiveApplet((byte) -20), -28697);
           if (param1 != 75) {
             field_a = (String) null;
           }

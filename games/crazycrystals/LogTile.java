@@ -63,7 +63,7 @@ final class LogTile extends TileOverlay implements Cloneable {
           }
           LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
           ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
-          fn.field_h.accumulateSpatialSound(256, 12 * (param5 + param2), (param0 + param3) * 12, 0, (byte) -111);
+          BallClearingBonus.field_h.accumulateSpatialSound(256, 12 * (param5 + param2), (param0 + param3) * 12, 0, (byte) -111);
           this.field_l.copyTileAttribution((byte) 92, param1);
           stackIn_3_0 = this.field_l.onEntityEnteringTile(param0, param1, param2, param3, (byte) -109, param5, param6);
           return stackIn_3_0;

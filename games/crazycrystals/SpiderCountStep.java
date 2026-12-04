@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SpiderCountStep extends rd {
+final class SpiderCountStep extends SpiderTallyStep {
     static PcmSample field_l;
     static boolean field_o;
     private int field_n;
@@ -70,13 +70,13 @@ final class SpiderCountStep extends rd {
 
     final void playQueuedTallySounds(byte param0) {
         int var2 = -79 / ((param0 - 29) / 42);
-        TextLayout.field_d.playSampleWithPan(rd.field_i, 100, 48 * (KeyTile.field_m * this.field_k), this.field_n / this.field_k);
+        TextLayout.field_d.playSampleWithPan(SpiderTallyStep.field_i, 100, 48 * (KeyTile.field_m * this.field_k), this.field_n / this.field_k);
         this.field_k = 0;
         this.field_n = 0;
     }
 
     final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
-        pd.field_g[param1] = pd.field_g[param1] + 100 * param2;
+        KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + 100 * param2;
         if (!param0) {
           this.playQueuedTallySounds((byte) -20);
         }

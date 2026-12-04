@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class KeyRevealStep extends pd {
+final class KeyRevealStep extends KeyTallyStep {
     static int[] field_j;
     static String field_l;
     static java.awt.Font field_i;

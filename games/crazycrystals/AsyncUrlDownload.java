@@ -211,7 +211,7 @@ final class AsyncUrlDownload implements Runnable {
             AsyncUrlDownload.a((byte) -21, (String) null);
           }
           var4 = (CharSequence) ((Object) param1);
-          stackIn_3_0 = ArchiveProvider.field_b.equals(fe.normalizeDisplayName(60136, var4));
+          stackIn_3_0 = ArchiveProvider.field_b.equals(FadeOutTallyBoardPhase.normalizeDisplayName(60136, var4));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -294,7 +294,7 @@ final class AsyncUrlDownload implements Runnable {
               tp.field_f.writeByte(true, 18);
               tp.field_f.position = tp.field_f.position + 2;
               var10 = tp.field_f.position;
-              var11_ref_String = DiskArchiveRequest.readSavedAppletSettings(le.b((byte) -20), -28697);
+              var11_ref_String = DiskArchiveRequest.readSavedAppletSettings(FirstTryBonus.getActiveApplet((byte) -20), -28697);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -338,10 +338,10 @@ final class AsyncUrlDownload implements Runnable {
               ScoreTallyRevealPhase.field_o = new String[-100 + var9Lifetime1];
             } else {
               if (248 == var9Lifetime1) {
-                TeleportTile.setAppletStartupMarker(1148, le.b((byte) -20));
+                TeleportTile.setAppletStartupMarker(1148, FirstTryBonus.getActiveApplet((byte) -20));
                 MainMenu.field_j = bo.field_m;
                 jj.a(4);
-                ec.field_g = false;
+                SurvivalBonus.field_g = false;
                 stackIn_33_0 = var9Lifetime1;
                 return stackIn_33_0;
               }
@@ -351,7 +351,7 @@ final class AsyncUrlDownload implements Runnable {
                 ScoreTallyRevealPhase.field_k = kf.field_b;
               } else {
                 PlayerTileEntity.tryReadGameConnectionBytes(ui.b((byte) -123), (byte) 75);
-                LevelCompleteScene.field_f = new Boolean(hm.readBooleanByte(ConfirmedEmailAvailabilityValidator.field_n, -2));
+                LevelCompleteScene.field_f = new Boolean(MeshMaterial.readBooleanByte(ConfirmedEmailAvailabilityValidator.field_n, -2));
                 ConfirmedEmailAvailabilityValidator.field_n.position = 0;
               }
             }
@@ -367,7 +367,7 @@ final class AsyncUrlDownload implements Runnable {
                   ScoreTallyRevealPhase.field_o[var12] = ConfirmedEmailAvailabilityValidator.field_n.readPrefixedString(93);
                 }
                 jj.a(4);
-                ec.field_g = false;
+                SurvivalBonus.field_g = false;
                 stackIn_46_0 = 100 + var11;
                 return stackIn_46_0;
               }
@@ -380,28 +380,28 @@ final class AsyncUrlDownload implements Runnable {
             } else {
               var9_ref_String = ConfirmedEmailAvailabilityValidator.field_n.readNullableString(0);
               if (var9_ref_String != null) {
-                WhirlpoolHasher.writeAppletSettingsCookie(-72, var9_ref_String, le.b((byte) -20));
+                WhirlpoolHasher.writeAppletSettingsCookie(-72, var9_ref_String, FirstTryBonus.getActiveApplet((byte) -20));
               }
             }
             jj.a(4);
-            ec.field_g = false;
+            SurvivalBonus.field_g = false;
             stackIn_56_0 = FullscreenNoticeType.field_b;
             return stackIn_56_0;
           }
           if (null == oi.field_c) {
-            if (ec.field_g) {
+            if (SurvivalBonus.field_g) {
               if (30000L >= ScrollArrowButton.getMillisSinceGameSocketRead(-1322)) {
                 MainMenu.field_j = MainMenu.field_k;
               } else {
                 MainMenu.field_j = MouseWheelInput.field_f;
               }
-              ec.field_g = false;
+              SurvivalBonus.field_g = false;
               stackIn_64_0 = 249;
               return stackIn_64_0;
             }
-            var9Lifetime3 = fe.field_j;
-            fe.field_j = ScoreTallyRevealPhase.field_l;
-            ec.field_g = true;
+            var9Lifetime3 = FadeOutTallyBoardPhase.field_j;
+            FadeOutTallyBoardPhase.field_j = ScoreTallyRevealPhase.field_l;
+            SurvivalBonus.field_g = true;
             ScoreTallyRevealPhase.field_l = var9Lifetime3;
           }
           stackIn_67_0 = -1;

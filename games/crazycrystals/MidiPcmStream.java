@@ -242,14 +242,14 @@ final class MidiPcmStream extends PcmStream {
           }
           if (var5Lifetime1 == 64) {
             if (var6Lifetime1 >= 64) {
-              this.field_E[var4Lifetime1] = hm.bitwiseOr(this.field_E[var4Lifetime1], 1);
+              this.field_E[var4Lifetime1] = MeshMaterial.bitwiseOr(this.field_E[var4Lifetime1], 1);
             } else {
               this.field_E[var4Lifetime1] = SpiderWebTile.bitwiseAnd(this.field_E[var4Lifetime1], -2);
             }
           }
           if (65 == var5Lifetime1) {
             if (var6Lifetime1 >= 64) {
-              this.field_E[var4Lifetime1] = hm.bitwiseOr(this.field_E[var4Lifetime1], 2);
+              this.field_E[var4Lifetime1] = MeshMaterial.bitwiseOr(this.field_E[var4Lifetime1], 2);
             } else {
               this.releaseUnmappedVoices(98, var4Lifetime1);
               this.field_E[var4Lifetime1] = SpiderWebTile.bitwiseAnd(this.field_E[var4Lifetime1], -3);
@@ -299,7 +299,7 @@ final class MidiPcmStream extends PcmStream {
               this.resetChannelVoicePhases(110, var4Lifetime1);
               this.field_E[var4Lifetime1] = SpiderWebTile.bitwiseAnd(this.field_E[var4Lifetime1], -5);
             } else {
-              this.field_E[var4Lifetime1] = hm.bitwiseOr(this.field_E[var4Lifetime1], 4);
+              this.field_E[var4Lifetime1] = MeshMaterial.bitwiseOr(this.field_E[var4Lifetime1], 4);
             }
           }
           if (var5Lifetime1 == 17) {

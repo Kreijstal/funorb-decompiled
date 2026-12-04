@@ -42,13 +42,13 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
           DialogMessagePane.clearStaticReferences((byte) -51);
           if (lc.field_c == ValidationStatusWidget.field_P) {
             lc.field_c = SocketConnector.field_e;
-            return qc.field_i;
+            return BombTallyStep.field_i;
           }
           return null;
         }
         if (lc.field_c == ValidationStatusWidget.field_P) {
           lc.field_c = SocketConnector.field_e;
-          return qc.field_i;
+          return BombTallyStep.field_i;
         }
         return null;
     }

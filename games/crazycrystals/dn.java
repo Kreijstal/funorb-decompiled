@@ -18,12 +18,12 @@ final class dn {
         field_c = null;
     }
 
-    final static ub wrapClientException(Throwable param0, String param1) {
-        ub var2 = null;
-        if (!(param0 instanceof ub)) {
-          var2 = new ub(param0, param1);
+    final static ClientContextException wrapClientException(Throwable param0, String param1) {
+        ClientContextException var2 = null;
+        if (!(param0 instanceof ClientContextException)) {
+          var2 = new ClientContextException(param0, param1);
         } else {
-          var2 = (ub) ((Object) param0);
+          var2 = (ClientContextException) ((Object) param0);
           var2.field_a = var2.field_a + ' ' + param1;
         }
         return var2;

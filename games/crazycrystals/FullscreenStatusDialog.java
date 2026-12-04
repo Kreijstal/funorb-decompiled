@@ -21,7 +21,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
     final static void f(boolean param0) {
         jl.field_a = null;
         OffsetEntityTile.field_r = null;
-        rd.field_h = param0 ? true : false;
+        SpiderTallyStep.field_h = param0 ? true : false;
         ne.field_a = null;
         lo.field_c = null;
     }
@@ -118,7 +118,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
               }
             } else {
               if (param1 == SpiderRevealStep.field_r) {
-                var3 = fn.field_i;
+                var3 = BallClearingBonus.field_i;
                 this.field_f = this.field_f + 30;
               }
             }
@@ -130,7 +130,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_j = 50;
           var4.field_i = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(BombClearingBonus.field_i, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild(var4, 125);
-          this.field_V = this.createCloseButton((WidgetEventListener) (this), qo.field_o, (byte) 118);
+          this.field_V = this.createCloseButton((WidgetEventListener) (this), SpiderAttackPlayerAnimation.field_o, (byte) 118);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

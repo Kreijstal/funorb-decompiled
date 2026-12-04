@@ -46,7 +46,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             jj.field_c.accumulateSpatialSound(128, (param5 + param4) * 12, (param3 + param1) * 12, 60, (byte) -111);
             ((MirrorTile) (var8)).field_p = this;
             var10.field_p = false;
-            fn.field_j = fn.field_j - 5;
+            BallClearingBonus.field_j = BallClearingBonus.field_j - 5;
             LoginMethodToken.field_g = LoginMethodToken.field_g - 5;
             break;
           }
@@ -63,7 +63,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             HighscoreCategoryMenu.field_n.accumulateSpatialSound(256, 12 * param4, 12 * param1, 60, (byte) -111);
             this.field_D = false;
             ((MirrorTile) (var8)).field_p = null;
-            fn.field_j = fn.field_j + 1;
+            BallClearingBonus.field_j = BallClearingBonus.field_j + 1;
             LoginMethodToken.field_g = LoginMethodToken.field_g + 1;
             ((MirrorTile) (var8)).field_o = this;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
@@ -134,7 +134,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
                   fp.field_a = fp.field_a - 2;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 1;
                   LoginMethodToken.field_g = LoginMethodToken.field_g - 5;
-                  fn.field_j = fn.field_j - 5;
+                  BallClearingBonus.field_j = BallClearingBonus.field_j - 5;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 6;
                   fp.field_a = fp.field_a + 6;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 3;
@@ -145,7 +145,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
                     ProxyAuthenticationRequiredException.field_d = ProxyAuthenticationRequiredException.field_d | 1 << var7;
                   }
                   LoginMethodToken.field_g = LoginMethodToken.field_g + 50;
-                  fn.field_j = fn.field_j + 75;
+                  BallClearingBonus.field_j = BallClearingBonus.field_j + 75;
                 }
               }
             }
@@ -397,7 +397,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           return ProgressMessageDialog.field_eb;
         }
         if (this.field_x < 0) {
-          return mk.field_a;
+          return GameConnectionStage.field_a;
         }
         if (param0 != 79) {
           return (RgbSprite) null;
@@ -493,9 +493,9 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           if (param2 != 67) {
             field_y = true;
           }
-          if (hm.field_c != null &&
-            !hm.field_c.equals(param0.getParameter("session"))) {
-            var4 = hm.field_c;
+          if (MeshMaterial.field_c != null &&
+            !MeshMaterial.field_c.equals(param0.getParameter("session"))) {
+            var4 = MeshMaterial.field_c;
           }
           stackIn_11_0 = RichTextWidget.rewriteAppletUrlContext(-1, (String) (var4), true, (String) (var3), param1);
           return stackIn_11_0;
@@ -543,7 +543,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final static void a(String param0, int param1, int param2, int param3) {
+    final static void queueMusicTrack(String param0, int param1, int param2, int param3) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -592,7 +592,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         field_A = null;
     }
 
-    final static int a(String param0, int param1) {
+    final static int measureSmallFontTextWidth(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int stackIn_1_0 = 0;
@@ -660,7 +660,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             field_F = (BitmapFont) null;
           }
           var6_int = param1.readUnsignedByte();
-          this.field_G = mo.field_h[var6_int];
+          this.field_G = DelayedIncomingPacket.field_h[var6_int];
           this.field_x = ProgressDialog.field_S[var6_int];
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "gh.JC(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
@@ -856,8 +856,8 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           WidgetStateStyle.field_b = null;
           so.field_g.applySpatialMix((byte) -118);
           so.field_g = null;
-          fn.field_h.applySpatialMix((byte) -75);
-          fn.field_h = null;
+          BallClearingBonus.field_h.applySpatialMix((byte) -75);
+          BallClearingBonus.field_h = null;
           FullscreenFocusCanvas.field_c.applySpatialMix((byte) -17);
           FullscreenFocusCanvas.field_c = null;
           cn.field_e.applySpatialMix((byte) -64);

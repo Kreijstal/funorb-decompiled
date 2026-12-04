@@ -16,14 +16,14 @@ final class FriendlyFirePenalty extends ScoreModifier {
         RuntimeException var2 = null;
         var3 = CrazyCrystals.field_B;
         try {
-          WallTile.a(GuestPlayConfirmationForm.field_F, param0, SecondaryNodeDeque.field_c, true, uo.field_m, (byte) 119, 0);
+          WallTile.a(GuestPlayConfirmationForm.field_F, param0, SecondaryNodeDeque.field_c, true, PlayerExplosionAnimation.field_m, (byte) 119, 0);
           for (var2_int = 0; SecondaryNodeDeque.field_c > var2_int; var2_int++) {
             wp.field_d[var2_int + param0] = var2_int;
           }
           if (param1 != 240) {
             return;
           }
-          WallTile.a(ResourceArchive.field_i, param0 + param0, SecondaryNodeDeque.field_c + param0, false, em.field_i, (byte) 119, param0);
+          WallTile.a(ResourceArchive.field_i, param0 + param0, SecondaryNodeDeque.field_c + param0, false, PlayerElectrocutionAnimation.field_i, (byte) 119, param0);
           if (param0 < SecondaryNodeDeque.field_c) {
             SecondaryNodeDeque.field_c = param0;
           }
@@ -122,7 +122,7 @@ final class FriendlyFirePenalty extends ScoreModifier {
           SoftwareRasterizer.fillRectangleAlpha(var4, var5, 480 - var4, var6 - var5, 0, 64);
           SoftwareRasterizer.fillRectangleAlpha(0, var6, 480, 480 - var6, 0, 64);
           var7 = IntrusiveDequeIterator.field_d[0][0].getTileTerrainTheme((byte) -46);
-          var8 = le.field_g[var7][0];
+          var8 = FirstTryBonus.field_g[var7][0];
           for (var9 = -1; param1 >= var9; var9++) {
             var8.drawScaled(-(param1 * 12) + (240 + 24 * var9), 234 - param0 * 12 - 24, 24, 36);
           }

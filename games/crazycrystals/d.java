@@ -15,7 +15,7 @@ final class d {
           String var5Lifetime2;
           String var5Lifetime3;
           String var5Lifetime4;
-          hm.field_c = param2;
+          MeshMaterial.field_c = param2;
           try {
             var3 = param0.getParameter("cookieprefix");
             var5 = var3;
@@ -34,7 +34,7 @@ final class d {
             return;
           }
           try {
-            hk.a(1, param0);
+            ScoreModifierTallyStep.updateBrowserNavigationLinks(1, param0);
           } catch (RuntimeException runtimeException) {
             throw dn.wrapClientException((Throwable) ((Object) runtimeException), "d.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }
@@ -46,7 +46,7 @@ final class d {
     }
 
     final static void a(byte param0, boolean param1) {
-        qe.field_g.drawAllLayers((byte) -80, 0, 0);
+        LastCrystalBonus.field_g.drawAllLayers((byte) -80, 0, 0);
         int var2 = 51 % ((param0 - 10) / 47);
     }
 

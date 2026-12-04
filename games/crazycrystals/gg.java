@@ -8,11 +8,11 @@ final class gg {
     static String field_a;
     static String field_b;
 
-    final static Boolean a(int param0) {
+    final static Boolean takeAccountLookupResult(int param0) {
         Boolean var1 = null;
         Boolean var1Lifetime1;
         if (param0 != -23387) {
-          gg.a(73);
+          gg.takeAccountLookupResult(73);
           var1 = LevelCompleteScene.field_f;
           LevelCompleteScene.field_f = null;
           return var1;
@@ -22,14 +22,14 @@ final class gg {
         return var1Lifetime1;
     }
 
-    final static PlayerTileAnimation a(PlayerTileEntity param0, byte param1, PuzzleTile param2, PuzzleTile[][] param3) {
+    final static PlayerTileAnimation createPlayerDeathAnimation(PlayerTileEntity param0, byte param1, PuzzleTile param2, PuzzleTile[][] param3) {
         PlayerTileAnimation stackIn_2_0 = null;
-        nl stackIn_6_0 = null;
-        qo stackIn_9_0 = null;
-        uo stackIn_12_0 = null;
-        jk stackIn_16_0 = null;
-        em stackIn_18_0 = null;
-        el stackIn_20_0 = null;
+        PlayerFallIntoHoleAnimation stackIn_6_0 = null;
+        SpiderAttackPlayerAnimation stackIn_9_0 = null;
+        PlayerExplosionAnimation stackIn_12_0 = null;
+        PlayerSparkBurstAnimation stackIn_16_0 = null;
+        PlayerElectrocutionAnimation stackIn_18_0 = null;
+        SingleSequencePlayerAnimation stackIn_20_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -46,31 +46,31 @@ final class gg {
           }
           if (param2 instanceof FallingTileEntity) {
             vl.field_f.accumulateSpatialSound(128, 12 * param0.field_A + param0.field_o * param0.field_m, 12 * param0.field_t + param0.field_s * param0.field_m, 0, (byte) -111);
-            stackIn_20_0 = new el(param0, 20);
+            stackIn_20_0 = new SingleSequencePlayerAnimation(param0, 20);
             return (PlayerTileAnimation) ((Object) stackIn_20_0);
           }
           if (param2 instanceof HoleTile) {
-            stackIn_6_0 = new nl(param0, param3);
+            stackIn_6_0 = new PlayerFallIntoHoleAnimation(param0, param3);
             return (PlayerTileAnimation) ((Object) stackIn_6_0);
           }
           if (param2 instanceof Spider) {
             SocketConnector.field_a.accumulateSpatialSound(128, param0.field_m * param0.field_o + 12 * param0.field_A, param0.field_m * param0.field_s + param0.field_t * 12, 0, (byte) -111);
-            stackIn_9_0 = new qo(param0, (Spider) (param2));
+            stackIn_9_0 = new SpiderAttackPlayerAnimation(param0, (Spider) (param2));
             return (PlayerTileAnimation) ((Object) stackIn_9_0);
           }
           if (param2 instanceof ExplosionTileOverlay) {
             CrystalTile.field_p.accumulateSpatialSound(128, 12 * param0.field_A + param0.field_m * param0.field_o, param0.field_t * 12 + param0.field_m * param0.field_s, 0, (byte) -111);
-            stackIn_12_0 = new uo(param0);
+            stackIn_12_0 = new PlayerExplosionAnimation(param0);
             return (PlayerTileAnimation) ((Object) stackIn_12_0);
           }
           if (!(param2 instanceof StickyBall) &&
             !(param2 instanceof BouncyBall)) {
-            ec.field_k.accumulateSpatialSound(128, param0.field_m * param0.field_o + param0.field_A * 12, param0.field_s * param0.field_m + 12 * param0.field_t, 0, (byte) -111);
-            stackIn_16_0 = new jk(param0);
+            SurvivalBonus.field_k.accumulateSpatialSound(128, param0.field_m * param0.field_o + param0.field_A * 12, param0.field_s * param0.field_m + 12 * param0.field_t, 0, (byte) -111);
+            stackIn_16_0 = new PlayerSparkBurstAnimation(param0);
             return (PlayerTileAnimation) ((Object) stackIn_16_0);
           }
           AccountCreationResultPanel.field_mb.accumulateSpatialSound(128, param0.field_o * param0.field_m + param0.field_A * 12, param0.field_s * param0.field_m + param0.field_t * 12, 0, (byte) -111);
-          stackIn_18_0 = new em(param0);
+          stackIn_18_0 = new PlayerElectrocutionAnimation(param0);
           return (PlayerTileAnimation) ((Object) stackIn_18_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -98,7 +98,7 @@ final class gg {
         }
     }
 
-    final static int a(boolean param0, byte param1, int param2, String param3, int param4, String param5, String param6) {
+    final static int pollAccountCreation(boolean param0, byte param1, int param2, String param3, int param4, String param5, String param6) {
         AccountFormValue var7 = null;
         RuntimeException var7_ref = null;
         AccountFormValue var8 = null;
@@ -153,7 +153,7 @@ final class gg {
         field_e = null;
         field_d = null;
         if (param0 > -104) {
-          gg.a((PlayerTileEntity) null, (byte) -7, (PuzzleTile) null, (PuzzleTile[][]) null);
+          gg.createPlayerDeathAnimation((PlayerTileEntity) null, (byte) -7, (PuzzleTile) null, (PuzzleTile[][]) null);
         }
     }
 

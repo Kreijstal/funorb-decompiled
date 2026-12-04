@@ -25,9 +25,9 @@ final class aj extends ExplosionTileOverlay {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          param3 = param3 + ia.field_i;
+          param3 = param3 + MostCrystalsBonus.field_i;
           var6 = FriendlyFirePenalty.field_l;
-          param4 = param4 + ia.field_i;
+          param4 = param4 + MostCrystalsBonus.field_i;
           var7 = param2 + 48 * param3;
           var8 = FriendlyFirePenalty.field_l.lineCount(param5, 148);
           if (param0 != 32293) {

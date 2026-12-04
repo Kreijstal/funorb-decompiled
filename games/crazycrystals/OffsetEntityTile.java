@@ -71,11 +71,11 @@ final class OffsetEntityTile extends TileOverlay {
     final static void a(BitmapFont param0, BitmapFont param1, int param2, int param3) {
         try {
           LoginPanel.field_L = param3;
-          ec.field_m = param0;
+          SurvivalBonus.field_m = param0;
           int var4_int = 37 / ((param2 - 58) / 47);
           BouncyBall.field_F = param1;
           TextMenuButton.a(SoftwareRasterizer.field_l / 2, -20, SoftwareRasterizer.field_d / 2);
-          mo.a(param0.field_u + param0.field_A, param1.field_A, param0.field_A, param1.field_A + param1.field_u, (byte) -16);
+          DelayedIncomingPacket.a(param0.field_u + param0.field_A, param1.field_A, param0.field_A, param1.field_A + param1.field_u, (byte) -16);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sl.BA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
@@ -301,7 +301,7 @@ final class OffsetEntityTile extends TileOverlay {
           if (var3_int > 12) {
             return false;
           }
-          var4 = fe.normalizeDisplayName(60136, param1);
+          var4 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, param1);
           if (var4 != null &&
             1 <= var4.length()) {
             if (!SpatialSoundEffect.isNameSeparator(var4.charAt(0), (byte) 34) &&

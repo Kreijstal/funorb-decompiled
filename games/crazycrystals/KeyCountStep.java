@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class KeyCountStep extends pd {
+final class KeyCountStep extends KeyTallyStep {
     private int field_h;
     static String[] field_l;
     private int field_k;
@@ -43,7 +43,7 @@ final class KeyCountStep extends pd {
         var8 = CrazyCrystals.field_B;
         var1 = new RgbSprite[LoginCredentials.field_a];
         for (var2 = param0; var2 < LoginCredentials.field_a; var2++) {
-          var3 = je.field_c[var2] * uo.field_l[var2];
+          var3 = je.field_c[var2] * PlayerExplosionAnimation.field_l[var2];
           var21 = ui.field_c[var2];
           if (!AccountFormValue.field_a[var2]) {
             var10 = new int[var3];
@@ -51,7 +51,7 @@ final class KeyCountStep extends pd {
             for (var6 = 0; var6 < var3; var6++) {
               var10[var6] = BouncyBall.field_z[SpiderWebTile.bitwiseAnd((int) var21[var6], 255)];
             }
-            var1[var2] = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[var2], MouseWheelInput.field_a[var2], uo.field_l[var2], je.field_c[var2], var22);
+            var1[var2] = new RgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], var22);
           } else {
             var16 = PacketBuffer.field_g[var2];
             var12 = var16;
@@ -61,9 +61,9 @@ final class KeyCountStep extends pd {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var7 < var3; var7++) {
-              var6_ref_int__[var7] = hm.bitwiseOr(BouncyBall.field_z[SpiderWebTile.bitwiseAnd((int) var21[var7], 255)], SpiderWebTile.bitwiseAnd((int) var16[var7], 255) << 24);
+              var6_ref_int__[var7] = MeshMaterial.bitwiseOr(BouncyBall.field_z[SpiderWebTile.bitwiseAnd((int) var21[var7], 255)], SpiderWebTile.bitwiseAnd((int) var16[var7], 255) << 24);
             }
-            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[var2], MouseWheelInput.field_a[var2], uo.field_l[var2], je.field_c[var2], var17));
+            var1[var2] = (RgbSprite) ((Object) new ArgbSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], var17));
           }
         }
         ok.a(param0 ^ 2188450);
@@ -86,8 +86,8 @@ final class KeyCountStep extends pd {
         AccountCreationResultPanel.field_mb = null;
         ValidationStatusWidget.field_M.applySpatialMix((byte) -98);
         ValidationStatusWidget.field_M = null;
-        ec.field_k.applySpatialMix((byte) -43);
-        ec.field_k = null;
+        SurvivalBonus.field_k.applySpatialMix((byte) -43);
+        SurvivalBonus.field_k = null;
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -107,7 +107,7 @@ final class KeyCountStep extends pd {
         }
         param2 = param2 + param3;
         while (param2 > param3) {
-          pd.field_g[param1] = pd.field_g[param1] + (4 > q.field_a[LaserBeamTile.field_n[param1]].field_c[param3] ? 50 : 100);
+          KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + (4 > q.field_a[LaserBeamTile.field_n[param1]].field_c[param3] ? 50 : 100);
           param3++;
         }
     }

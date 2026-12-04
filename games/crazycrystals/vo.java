@@ -28,7 +28,7 @@ final class vo {
             try {
               var3 = new java.net.URL(param2.getCodeBase(), param1);
               var3 = BouncyBall.buildAppletNavigationUrl(param2, var3, (byte) 67);
-              ec.a(true, var3.toString(), param2, (byte) -17);
+              SurvivalBonus.openExternalUrl(true, var3.toString(), param2, (byte) -17);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref2 = (Exception) (Object) decompiledCaughtException;

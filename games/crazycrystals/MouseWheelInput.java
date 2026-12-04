@@ -43,7 +43,7 @@ abstract class MouseWheelInput {
             return stackIn_3_0;
           }
           if (64 < var2_int) {
-            stackIn_7_0 = hk.field_d;
+            stackIn_7_0 = ScoreModifierTallyStep.field_d;
             return stackIn_7_0;
           }
           if (param0.charAt(0) == 34) {
@@ -88,7 +88,7 @@ abstract class MouseWheelInput {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (fm.field_r.indexOf(var5Lifetime1) == -1) {
+              if (TeleportParticleOverlay.field_r.indexOf(var5Lifetime1) == -1) {
                 stackIn_45_0 = OffsetEntityTile.field_m;
                 return stackIn_45_0;
               }

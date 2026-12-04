@@ -98,7 +98,7 @@ final class AchievementSubmission extends IntrusiveNode {
         wp.field_d[SecondaryNodeDeque.field_c] = SecondaryNodeDeque.field_c;
         TextMenuButton.field_l[SecondaryNodeDeque.field_c] = param2;
         if (param2 >= GuestPlayConfirmationForm.field_F) {
-          if (param2 <= uo.field_m) {
+          if (param2 <= PlayerExplosionAnimation.field_m) {
             MusicPatch.field_l[SecondaryNodeDeque.field_c] = param0;
             BufferedSocket.field_i[SecondaryNodeDeque.field_c] = param1;
             StickyBall.field_u[SecondaryNodeDeque.field_c] = param5;
@@ -109,13 +109,13 @@ final class AchievementSubmission extends IntrusiveNode {
               stackIn_45_0 = 1000 * param0 / var6;
             }
             var7 = stackIn_45_0;
-            jk.field_g[SecondaryNodeDeque.field_c] = var7;
+            PlayerSparkBurstAnimation.field_g[SecondaryNodeDeque.field_c] = var7;
             SecondaryNodeDeque.field_c = SecondaryNodeDeque.field_c + 1;
             if (ResourceArchive.field_i > var7) {
               ResourceArchive.field_i = var7;
             }
-            if (em.field_i < var7) {
-              em.field_i = var7;
+            if (PlayerElectrocutionAnimation.field_i < var7) {
+              PlayerElectrocutionAnimation.field_i = var7;
             }
             if (param4) {
               return;
@@ -123,7 +123,7 @@ final class AchievementSubmission extends IntrusiveNode {
             AchievementSubmission.drawVerticalGradientBorder((byte) 11, -117, 22, 53, 16);
             return;
           }
-          em.field_i = param2;
+          PlayerElectrocutionAnimation.field_i = param2;
           MusicPatch.field_l[SecondaryNodeDeque.field_c] = param0;
           BufferedSocket.field_i[SecondaryNodeDeque.field_c] = param1;
           StickyBall.field_u[SecondaryNodeDeque.field_c] = param5;
@@ -136,7 +136,7 @@ final class AchievementSubmission extends IntrusiveNode {
           var7 = stackIn_32_0;
         } else {
           ResourceArchive.field_i = param2;
-          if (param2 <= uo.field_m) {
+          if (param2 <= PlayerExplosionAnimation.field_m) {
             MusicPatch.field_l[SecondaryNodeDeque.field_c] = param0;
             BufferedSocket.field_i[SecondaryNodeDeque.field_c] = param1;
             StickyBall.field_u[SecondaryNodeDeque.field_c] = param5;
@@ -148,7 +148,7 @@ final class AchievementSubmission extends IntrusiveNode {
             }
             var7 = stackIn_5_0;
           } else {
-            em.field_i = param2;
+            PlayerElectrocutionAnimation.field_i = param2;
             MusicPatch.field_l[SecondaryNodeDeque.field_c] = param0;
             BufferedSocket.field_i[SecondaryNodeDeque.field_c] = param1;
             StickyBall.field_u[SecondaryNodeDeque.field_c] = param5;
@@ -161,13 +161,13 @@ final class AchievementSubmission extends IntrusiveNode {
             var7 = stackIn_18_0;
           }
         }
-        jk.field_g[SecondaryNodeDeque.field_c] = var7;
+        PlayerSparkBurstAnimation.field_g[SecondaryNodeDeque.field_c] = var7;
         SecondaryNodeDeque.field_c = SecondaryNodeDeque.field_c + 1;
         if (ResourceArchive.field_i > var7) {
           ResourceArchive.field_i = var7;
         }
-        if (em.field_i < var7) {
-          em.field_i = var7;
+        if (PlayerElectrocutionAnimation.field_i < var7) {
+          PlayerElectrocutionAnimation.field_i = var7;
         }
         if (param4) {
           return;

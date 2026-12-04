@@ -153,7 +153,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         int var7Lifetime1;
         int var7Lifetime2;
         if (param1 != 24) {
-          stackIn_3_0 = ec.field_j;
+          stackIn_3_0 = SurvivalBonus.field_j;
           if (param3) {
             stackIn_4_1 = 0;
           } else {
@@ -173,7 +173,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
           return;
         }
         if (param2 != 24) {
-          stackIn_26_0 = ec.field_j;
+          stackIn_26_0 = SurvivalBonus.field_j;
           if (param3) {
             stackIn_27_1 = 0;
           } else {
@@ -192,7 +192,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
           }
           return;
         }
-        stackIn_16_0 = ec.field_j;
+        stackIn_16_0 = SurvivalBonus.field_j;
         if (!param3) {
           stackIn_17_1 = this.field_s >> 2;
         } else {
@@ -253,7 +253,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         this.field_t = false;
         this.field_o = 0;
         try {
-          this.field_s = FrontendMenu.a(48, -(param2 * param2) + param1 * param1, 126);
+          this.field_s = FrontendMenu.positiveRemainder(48, -(param2 * param2) + param1 * param1, 126);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "cb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -343,7 +343,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
 
     final void initializeOverlayPosition(int param0, PuzzleTile[][] param1, int param2, int param3) {
         try {
-          this.field_s = FrontendMenu.a(48, -(param3 * param3) + param2 * param2, 119);
+          this.field_s = FrontendMenu.positiveRemainder(48, -(param3 * param3) + param2 * param2, 119);
           if (param0 != -35) {
             this.field_u = 24;
           }

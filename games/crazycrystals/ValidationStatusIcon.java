@@ -162,7 +162,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (param1 < -12) {
           var8 = this.field_H.getValidationStatus((byte) 45);
           if (var8 != AnimatedScoreTallyPhase.field_h &&
-            var8 != ec.field_h) {
+            var8 != SurvivalBonus.field_h) {
             if (var8 == rk.field_c) {
               var20 = ao.field_b[2];
               var20.drawAdditive(-(var20.field_l >> 1) + var5, -(var20.field_u >> 1) + var6, 256);
@@ -180,23 +180,23 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var10 = var22.field_o << 1;
           if (null == ImageProducerRasterBuffer.field_l) {
             ImageProducerRasterBuffer.field_l = new RgbSprite(var9, var10);
-            em.a((byte) 38, ImageProducerRasterBuffer.field_l);
+            PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, ImageProducerRasterBuffer.field_l);
           } else {
             if (var9 > ImageProducerRasterBuffer.field_l.field_l) {
               ImageProducerRasterBuffer.field_l = new RgbSprite(var9, var10);
-              em.a((byte) 38, ImageProducerRasterBuffer.field_l);
+              PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, ImageProducerRasterBuffer.field_l);
             } else {
               if (ImageProducerRasterBuffer.field_l.field_u < var10) {
                 ImageProducerRasterBuffer.field_l = new RgbSprite(var9, var10);
-                em.a((byte) 38, ImageProducerRasterBuffer.field_l);
+                PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, ImageProducerRasterBuffer.field_l);
               } else {
-                em.a((byte) 38, ImageProducerRasterBuffer.field_l);
+                PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, ImageProducerRasterBuffer.field_l);
                 SoftwareRasterizer.clearRaster();
               }
             }
           }
           var22.drawRotatedAbout(112, 144, var22.field_n << 4, var22.field_o << 4, -this.field_D << 10, 4096);
-          lg.a(1);
+          QuickChatPhraseRepository.a(1);
           ImageProducerRasterBuffer.field_l.drawAdditive(-var22.field_n + var5, -var22.field_o + var6, 256);
           return;
         }
@@ -209,18 +209,18 @@ final class ValidationStatusIcon extends InteractiveWidget {
           if (null != ImageProducerRasterBuffer.field_l &&
             var9Lifetime1 <= ImageProducerRasterBuffer.field_l.field_l &&
             ImageProducerRasterBuffer.field_l.field_u >= var10Lifetime1) {
-            em.a((byte) 38, ImageProducerRasterBuffer.field_l);
+            PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, ImageProducerRasterBuffer.field_l);
             SoftwareRasterizer.clearRaster();
           } else {
             ImageProducerRasterBuffer.field_l = new RgbSprite(var9Lifetime1, var10Lifetime1);
-            em.a((byte) 38, ImageProducerRasterBuffer.field_l);
+            PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, ImageProducerRasterBuffer.field_l);
           }
           var15.drawRotatedAbout(112, 144, var15.field_n << 4, var15.field_o << 4, -this.field_D << 10, 4096);
-          lg.a(1);
+          QuickChatPhraseRepository.a(1);
           ImageProducerRasterBuffer.field_l.drawAdditive(-var15.field_n + var5, -var15.field_o + var6, 256);
           return;
         }
-        if (var8Lifetime1 != ec.field_h) {
+        if (var8Lifetime1 != SurvivalBonus.field_h) {
           if (var8Lifetime1 == rk.field_c) {
             var17 = ao.field_b[2];
             var17.drawAdditive(-(var17.field_l >> 1) + var5, -(var17.field_u >> 1) + var6, 256);
@@ -240,14 +240,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
         if (null != ImageProducerRasterBuffer.field_l &&
           var9Lifetime2 <= ImageProducerRasterBuffer.field_l.field_l &&
           ImageProducerRasterBuffer.field_l.field_u >= var10Lifetime2) {
-          em.a((byte) 38, ImageProducerRasterBuffer.field_l);
+          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, ImageProducerRasterBuffer.field_l);
           SoftwareRasterizer.clearRaster();
         } else {
           ImageProducerRasterBuffer.field_l = new RgbSprite(var9Lifetime2, var10Lifetime2);
-          em.a((byte) 38, ImageProducerRasterBuffer.field_l);
+          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, ImageProducerRasterBuffer.field_l);
         }
         var16.drawRotatedAbout(112, 144, var16.field_n << 4, var16.field_o << 4, -this.field_D << 10, 4096);
-        lg.a(1);
+        QuickChatPhraseRepository.a(1);
         ImageProducerRasterBuffer.field_l.drawAdditive(-var16.field_n + var5, -var16.field_o + var6, 256);
     }
 

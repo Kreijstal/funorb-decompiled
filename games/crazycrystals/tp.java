@@ -10,7 +10,7 @@ final class tp {
     static CipherPacketBuffer field_f;
     String field_g;
     static String field_d;
-    static mk field_c;
+    static GameConnectionStage field_c;
     static String field_h;
     private static String field_z;
 
@@ -29,6 +29,6 @@ final class tp {
         field_z = "tp.A(";
         field_d = "This password contains your Player Name, and would be easy to guess";
         field_i = new char[128];
-        field_c = new mk();
+        field_c = new GameConnectionStage();
     }
 }

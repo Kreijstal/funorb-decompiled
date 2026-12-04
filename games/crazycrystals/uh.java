@@ -157,7 +157,7 @@ final class uh extends EncodedNameLoginCredentials {
         }
     }
 
-    final wh getLoginRequestType(int param0) {
+    final LoginRequestType getLoginRequestType(int param0) {
         if (param0 != 0) {
           this.getLoginRequestType(106);
           return PositionedTileEntity.field_q;

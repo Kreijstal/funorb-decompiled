@@ -9,7 +9,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static boolean field_U;
     static int[] field_bb;
     static int field_Z;
-    static hm[] field_S;
+    static MeshMaterial[] field_S;
     private UiWidget field_X;
     private int field_R;
     private fp field_Q;

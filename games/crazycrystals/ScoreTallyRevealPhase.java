@@ -4,7 +4,7 @@
 final class ScoreTallyRevealPhase extends AnimatedScoreTallyPhase {
     static int field_l;
     static String[] field_o;
-    static mk field_k;
+    static GameConnectionStage field_k;
     static int field_n;
     static PalettedBitmapFont field_m;
     private AnimatedScoreTallyPhase field_p;
@@ -18,7 +18,7 @@ final class ScoreTallyRevealPhase extends AnimatedScoreTallyPhase {
         if (param0) {
           return (ResultScenePhase) null;
         }
-        return (ResultScenePhase) ((Object) new o(60, this.field_p));
+        return (ResultScenePhase) ((Object) new DelayedGamePhase(60, this.field_p));
     }
 
     public static void clearStaticReferences(int param0) {
@@ -36,7 +36,7 @@ final class ScoreTallyRevealPhase extends AnimatedScoreTallyPhase {
         if (param0 != -1) {
           field_o = (String[]) null;
           if (19 == this.field_p.field_g) {
-            this.field_p = this.field_p.d((byte) -120);
+            this.field_p = this.field_p.advanceToActiveTallyStep((byte) -120);
             return this.field_p.field_e.getTallyStepDelay((byte) -102, false);
           }
           lc.a(-1);
@@ -45,7 +45,7 @@ final class ScoreTallyRevealPhase extends AnimatedScoreTallyPhase {
           return 4;
         }
         if (19 == this.field_p.field_g) {
-          this.field_p = this.field_p.d((byte) -120);
+          this.field_p = this.field_p.advanceToActiveTallyStep((byte) -120);
           return this.field_p.field_e.getTallyStepDelay((byte) -102, false);
         }
         lc.a(-1);

@@ -31,7 +31,7 @@ final class vg {
         if (param0 != -29) {
           vg.b((byte) 15);
           if (lc.field_c == ResultScenePhase.field_b) {
-            return ji.field_x;
+            return SparkBurstTileOverlay.field_x;
           }
           if (ResultScenePhase.field_b == sg.field_b) {
             return ne.field_h;
@@ -42,7 +42,7 @@ final class vg {
           return DialogMessagePane.field_G;
         }
         if (lc.field_c == ResultScenePhase.field_b) {
-          return ji.field_x;
+          return SparkBurstTileOverlay.field_x;
         }
         if (ResultScenePhase.field_b == sg.field_b) {
           return ne.field_h;
@@ -56,8 +56,8 @@ final class vg {
     final static String c(byte param0) {
         int var2 = -3 / ((param0 - 52) / 52);
         String var1 = "";
-        if (null != mk.field_b) {
-          var1 = mk.field_b.getAccountIdentifier(-1);
+        if (null != GameConnectionStage.field_b) {
+          var1 = GameConnectionStage.field_b.getAccountIdentifier(-1);
         }
         if (0 == var1.length()) {
           var1 = IsaacRandom.b((byte) 89);

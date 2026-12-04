@@ -31,15 +31,15 @@ final class StyledWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static ce findContactByDisplayName(boolean param0, String param1) {
+    final static ContactListEntry findContactByDisplayName(boolean param0, String param1) {
         String var2 = null;
-        ce var3 = null;
+        ContactListEntry var3 = null;
         String var4 = null;
         int var5 = 0;
         CharSequence var6 = null;
         CharSequence var7 = null;
         Object stackIn_3_0 = null;
-        ce stackIn_16_0 = null;
+        ContactListEntry stackIn_16_0 = null;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
         String stackIn_22_2 = null;
@@ -49,17 +49,17 @@ final class StyledWidgetRenderer extends DefaultTextWidgetRenderer {
         try {
           if (vl.field_d == null) {
             stackIn_3_0 = null;
-            return (ce) (stackIn_3_0);
+            return (ContactListEntry) (stackIn_3_0);
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = fe.normalizeDisplayName(60136, var6);
+          var2 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var6);
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (ce) (vl.field_d.findFirstByKey((long)var2.hashCode(), param0));
+          var3 = (ContactListEntry) (vl.field_d.findFirstByKey((long)var2.hashCode(), param0));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_fb);
-            var4 = fe.normalizeDisplayName(60136, var7);
+            var4 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var7);
             if (var4 == null) {
               var4 = var3.field_fb;
             }
@@ -67,7 +67,7 @@ final class StyledWidgetRenderer extends DefaultTextWidgetRenderer {
               stackIn_16_0 = var3;
               return stackIn_16_0;
             }
-            var3 = (ce) (vl.field_d.findNextByKey(50));
+            var3 = (ContactListEntry) (vl.field_d.findNextByKey(50));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -310,7 +310,7 @@ final class StyledWidgetRenderer extends DefaultTextWidgetRenderer {
             }
           }
           this.field_w.drawWidgetAppearance(this, param2, param3, param0, 36);
-          lg.a(1);
+          QuickChatPhraseRepository.a(1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

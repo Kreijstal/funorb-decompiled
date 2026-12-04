@@ -142,7 +142,7 @@ class AudioOutput {
           if (var1 != 0) {
             field_q.field_d = true;
             while (field_q.field_b) {
-              fh.sleepMillis(true, 50L);
+              SpiderClearingBonus.sleepMillis(true, 50L);
             }
             field_q = null;
           }

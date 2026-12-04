@@ -6,16 +6,16 @@ final class rg {
     static String field_c;
     static int[] field_a;
 
-    final static ce a(String param0, byte param1) {
+    final static ContactListEntry a(String param0, byte param1) {
         String var2 = null;
-        ce var3 = null;
+        ContactListEntry var3 = null;
         int var4 = 0;
         String var5 = null;
         int var6 = 0;
         CharSequence var7 = null;
         CharSequence var8 = null;
         Object stackIn_7_0 = null;
-        ce stackIn_17_0 = null;
+        ContactListEntry stackIn_17_0 = null;
         RuntimeException stackIn_22_0 = null;
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
@@ -31,23 +31,23 @@ final class rg {
           }
           if (param0.length() == 0) {
             stackIn_7_0 = null;
-            return (ce) (stackIn_7_0);
+            return (ContactListEntry) (stackIn_7_0);
           }
           var7 = (CharSequence) ((Object) param0);
-          var2 = fe.normalizeDisplayName(60136, var7);
+          var2 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var7);
           if (var2 == null) {
             return null;
           }
-          var3 = (ce) (me.field_f.findFirstByKey((long)var2.hashCode(), true));
+          var3 = (ContactListEntry) (me.field_f.findFirstByKey((long)var2.hashCode(), true));
           var4 = -77 % ((-63 - param1) / 52);
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_fb);
-            var5 = fe.normalizeDisplayName(60136, var8);
+            var5 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var8);
             if (var5.equals(var2)) {
               stackIn_17_0 = var3;
               return stackIn_17_0;
             }
-            var3 = (ce) (me.field_f.findNextByKey(50));
+            var3 = (ContactListEntry) (me.field_f.findNextByKey(50));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -91,7 +91,7 @@ final class rg {
               } else {
                 param0 = DisplayMode.field_d;
               }
-              mk.field_b.setAccountAndClearPassword(DialogMessagePane.field_G, (byte) 61);
+              GameConnectionStage.field_b.setAccountAndClearPassword(DialogMessagePane.field_G, (byte) 61);
             }
             var3_int = 1;
             if (param1 == 10) {
@@ -112,7 +112,7 @@ final class rg {
               if (ne.field_d) {
                 return;
               }
-              mk.field_b.clearCredentials((byte) 86);
+              GameConnectionStage.field_b.clearCredentials((byte) 86);
             }
           }
         } catch (RuntimeException runtimeException) {

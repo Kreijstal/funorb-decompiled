@@ -39,7 +39,7 @@ class UiWidget extends IntrusiveNode {
         }
         var5 = SpriteGeometry.a((byte) 6);
         if (var5 != null) {
-          pi.field_j.drawTooltip(var5, 3370, DiskCacheWorker.field_b, RichTextWidget.field_G);
+          ReflectionCheckRequest.field_j.drawTooltip(var5, 3370, DiskCacheWorker.field_b, RichTextWidget.field_G);
         }
         var6 = 8 % ((param0 - 66) / 48);
     }
@@ -480,7 +480,7 @@ class UiWidget extends IntrusiveNode {
         if (param1) {
           return true;
         }
-        ia.updateTooltipState((byte) -47, this.getTooltipText((byte) -54));
+        MostCrystalsBonus.updateTooltipState((byte) -47, this.getTooltipText((byte) -54));
         return param2;
     }
 
@@ -583,7 +583,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     UiWidget(String param0, WidgetEventListener param1) {
-        this(param0, pi.field_j.field_n, param1);
+        this(param0, ReflectionCheckRequest.field_j.field_n, param1);
     }
 
     final boolean containsPointer(int param0, int param1, boolean param2, int param3, int param4) {

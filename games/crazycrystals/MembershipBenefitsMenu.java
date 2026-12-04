@@ -133,7 +133,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
         var2 = LevelSelectionMenu.updateMembershipSlides(true, true);
         if (3 == var2) {
           q.a(param0);
-          on.openSubscriptionPage(95, le.b((byte) -20));
+          on.openSubscriptionPage(95, FirstTryBonus.getActiveApplet((byte) -20));
         }
         if (var2 == 1) {
           MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_f);

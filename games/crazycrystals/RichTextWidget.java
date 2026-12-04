@@ -122,11 +122,11 @@ class RichTextWidget extends InteractiveWidget {
         if (param0 != 3) {
           RichTextWidget.clearStaticReferences((byte) 124);
         }
-        qe.field_g.closeAllDialogs((byte) -119);
+        LastCrystalBonus.field_g.closeAllDialogs((byte) -119);
         if (null == td.field_b) {
-          td.field_b = new ProgressDialog(qe.field_g, ValidatedTextField.field_T);
+          td.field_b = new ProgressDialog(LastCrystalBonus.field_g, ValidatedTextField.field_T);
         }
-        qe.field_g.showDialog(param0 ^ -3261, td.field_b);
+        LastCrystalBonus.field_g.showDialog(param0 ^ -3261, td.field_b);
     }
 
     final static void a(IntrusiveNode param0, IntrusiveNode param1, int param2) {

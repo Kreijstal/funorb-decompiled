@@ -92,7 +92,7 @@ abstract class ScoreModifier {
             ResourceArchive var3 = (ResourceArchive) null;
             ScoreModifier.loadElectrocutionSprites(46, (ResourceArchive) null);
           }
-          fm.field_s = FullscreenNoticeType.loadNamedRgbSprites(-1, "sprites_player_death_electrocution_player", "", param1);
+          TeleportParticleOverlay.field_s = FullscreenNoticeType.loadNamedRgbSprites(-1, "sprites_player_death_electrocution_player", "", param1);
           LaserTraceCursor.field_f = FullscreenNoticeType.loadNamedRgbSprites(-1, "sprites_player_death_electrocution_skeleton", "", param1);
           MirrorTile.field_u = FullscreenNoticeType.loadNamedRgbSprites(~param0, "sprites_player_death_electrocution_halo", "", param1);
         } catch (RuntimeException runtimeException) {

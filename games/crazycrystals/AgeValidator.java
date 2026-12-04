@@ -25,7 +25,7 @@ final class AgeValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = (CharSequence) ((Object) param0);
-          if (!StickyBall.a(var4, (byte) -117)) {
+          if (!StickyBall.isDecimalInteger(var4, (byte) -117)) {
             stackIn_2_0 = rk.field_c;
             return stackIn_2_0;
           }
@@ -106,7 +106,7 @@ final class AgeValidator extends TextFieldValidator {
                 break;
               }
               var7_ref_String = param1.substring(2 + var6_int, var5);
-              if (!StickyBall.a((CharSequence) ((Object) var7_ref_String), (byte) -109)) {
+              if (!StickyBall.isDecimalInteger((CharSequence) ((Object) var7_ref_String), (byte) -109)) {
                 continue;
               }
               if (var5 >= var3_int) {
@@ -144,7 +144,7 @@ final class AgeValidator extends TextFieldValidator {
               break;
             }
             var9 = param1.substring(var8Lifetime1 + 2, var5Lifetime1);
-            if (!StickyBall.a((CharSequence) ((Object) var9), (byte) -112)) {
+            if (!StickyBall.isDecimalInteger((CharSequence) ((Object) var9), (byte) -112)) {
               continue;
             }
             if (var3_int <= var5Lifetime1) {

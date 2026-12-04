@@ -13,7 +13,7 @@ abstract class LoginCredentials {
 
     abstract void writeLoginCredentials(PacketBuffer param0, byte param1);
 
-    abstract wh getLoginRequestType(int param0);
+    abstract LoginRequestType getLoginRequestType(int param0);
 
     public static void resetStaticState(int param0) {
         if (param0 < -86) {
@@ -44,8 +44,8 @@ abstract class LoginCredentials {
         RuntimeException var2 = null;
         var3 = CrazyCrystals.field_B;
         try {
-          if (le.field_g == null) {
-            le.field_g = new RgbSprite[4][];
+          if (FirstTryBonus.field_g == null) {
+            FirstTryBonus.field_g = new RgbSprite[4][];
             StickyBall.field_v = new int[10];
             StickyBall.field_v[2] = 8;
             StickyBall.field_v[7] = 12;
@@ -58,8 +58,8 @@ abstract class LoginCredentials {
             LoginCredentials.resetStaticState(-23);
           }
           for (var2_int = 0; var2_int < 4; var2_int++) {
-            if (null == le.field_g[var2_int]) {
-              le.field_g[var2_int] = FullscreenNoticeType.loadNamedRgbSprites(-1, oe.field_d[var2_int], "", param1);
+            if (null == FirstTryBonus.field_g[var2_int]) {
+              FirstTryBonus.field_g[var2_int] = FullscreenNoticeType.loadNamedRgbSprites(-1, oe.field_d[var2_int], "", param1);
             }
           }
           return;

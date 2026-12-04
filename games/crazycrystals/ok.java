@@ -19,10 +19,10 @@ final class ok implements WidgetRenderer {
           return;
         }
         try {
-          uo.field_l = null;
+          PlayerExplosionAnimation.field_l = null;
           je.field_c = null;
           BouncyBall.field_z = null;
-          uo.field_k = null;
+          PlayerExplosionAnimation.field_k = null;
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ok.A(" + param0 + ')');
         }
@@ -75,7 +75,7 @@ final class ok implements WidgetRenderer {
             null != param0.field_o) {
             StandardContentDialog.n(48);
           }
-          pi.field_o = 0;
+          ReflectionCheckRequest.field_o = 0;
           var9 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(param0.field_I > var9)))) {
@@ -132,7 +132,7 @@ final class ok implements WidgetRenderer {
                           dupTemp$0 = param0.field_o[var9];
                           to.field_b[dupTemp$0] = to.field_b[dupTemp$0] + 1;
                         }
-                        pi.field_o = pi.field_o + 1;
+                        ReflectionCheckRequest.field_o = ReflectionCheckRequest.field_o + 1;
                         break;
                       }
                     }

@@ -18,7 +18,7 @@ abstract class AnimatedScoreTallyPhase extends ResultScenePhase {
         }
     }
 
-    private final int b(int param0) {
+    private final int applyNextTallyItems(int param0) {
         int var5 = 0;
         int var2;
         int var3;
@@ -72,7 +72,7 @@ abstract class AnimatedScoreTallyPhase extends ResultScenePhase {
             this.field_e.applyRemainingTallyPoints(true, var2_int, var3, this.field_f);
           }
         }
-        var2 = this.e((byte) -102);
+        var2 = this.enterNextTallyStep((byte) -102);
         if (var2 == null) {
           var2 = this.createPostTallyPhase(false);
         }
@@ -83,7 +83,7 @@ abstract class AnimatedScoreTallyPhase extends ResultScenePhase {
 
     abstract int handleTallyBoardFull(int param0);
 
-    private final AnimatedScoreTallyPhase e(byte param0) {
+    private final AnimatedScoreTallyPhase enterNextTallyStep(byte param0) {
         this.field_f = 0;
         this.field_e = this.field_e.nextTallyStep((byte) -128);
         if (this.field_e == null) {
@@ -94,22 +94,22 @@ abstract class AnimatedScoreTallyPhase extends ResultScenePhase {
         return this;
     }
 
-    final AnimatedScoreTallyPhase d(byte param0) {
+    final AnimatedScoreTallyPhase advanceToActiveTallyStep(byte param0) {
         if (param0 > -119) {
           this.field_j = -76;
         }
-        return this.b(-126) > 0 ? this : this.e((byte) -56).d((byte) -123);
+        return this.applyNextTallyItems(-126) > 0 ? this : this.enterNextTallyStep((byte) -56).advanceToActiveTallyStep((byte) -123);
     }
 
     final ResultScenePhase updatePhase(int param0) {
-        int var2 = this.b(-115);
+        int var2 = this.applyNextTallyItems(-115);
         if (var2 > 0) {
-          return new o(var2, (ResultScenePhase) (this)).updatePhase(param0 ^ 0);
+          return new DelayedGamePhase(var2, (ResultScenePhase) (this)).updatePhase(param0 ^ 0);
         }
         if (param0 != -2) {
           this.field_e = (ScoreTallyStep) null;
         }
-        Object var3 = this.e((byte) -40);
+        Object var3 = this.enterNextTallyStep((byte) -40);
         if (var3 == null) {
           var3 = this.createPostTallyPhase(false);
         }

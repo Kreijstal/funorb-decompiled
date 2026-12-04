@@ -191,19 +191,19 @@ final class PauseMenu extends MenuOverlay {
           if (3 == this.field_e.field_c) {
             if (this.field_e.isLeftPressed(96) &&
               StrongCacheEntry.field_r > 0) {
-              ia.a(-658435066, -8 + StrongCacheEntry.field_r);
+              MostCrystalsBonus.setMusicVolume(-658435066, -8 + StrongCacheEntry.field_r);
             }
             if (this.field_e.isRightPressed(107) &&
               StrongCacheEntry.field_r < 64) {
-              ia.a(-658435066, 8 + StrongCacheEntry.field_r);
+              MostCrystalsBonus.setMusicVolume(-658435066, 8 + StrongCacheEntry.field_r);
             }
             if (this.field_e.isHomePressed(true) &&
               0 < StrongCacheEntry.field_r) {
-              ia.a(-658435066, 0);
+              MostCrystalsBonus.setMusicVolume(-658435066, 0);
             }
             if (this.field_e.isEndPressed(-19741) &&
               StrongCacheEntry.field_r < 64) {
-              ia.a(-658435066, 64);
+              MostCrystalsBonus.setMusicVolume(-658435066, 64);
             }
             if (this.field_e.isPointerHeld(-1)) {
               var2_intLifetime1 = ScoreModifierCountStep.field_i + (-6 - this.field_g);
@@ -215,13 +215,13 @@ final class PauseMenu extends MenuOverlay {
                 var2_intLifetime1 = 0;
               }
               if (StrongCacheEntry.field_r != var2_intLifetime1) {
-                ia.a(-658435066, var2_intLifetime1);
+                MostCrystalsBonus.setMusicVolume(-658435066, var2_intLifetime1);
               }
             }
           }
           if (ScoreModifierCountStep.field_k == this.field_e.field_c &&
             this.field_e.isClickOrConfirmRequested(true)) {
-            qc.a(this.field_e.field_i, 0);
+            BombTallyStep.a(this.field_e.field_i, 0);
             this.field_e.resetPointerSelection(param0 ^ -70, true, -1);
             return true;
           }
@@ -278,7 +278,7 @@ final class PauseMenu extends MenuOverlay {
         RuntimeException var2 = null;
         try {
           PasswordValidator.field_p = 4;
-          if (0 < mo.field_l) {
+          if (0 < DelayedIncomingPacket.field_l) {
             fieldTemp$5 = PasswordValidator.field_p;
             PasswordValidator.field_p = PasswordValidator.field_p + 1;
             ScoreModifierCountStep.field_k = fieldTemp$5;

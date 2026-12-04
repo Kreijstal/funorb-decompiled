@@ -67,7 +67,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           var5 = RawPcmStream.createForPlaybackRate(PlayerTileAnimation.field_c, 100, 0);
           var5.setLoopCount(-1);
           LoginPanel.field_N = new SpatialSoundEffect(var5);
-          var6 = RawPcmStream.createForPlaybackRate(pe.field_h, 100, 0);
+          var6 = RawPcmStream.createForPlaybackRate(RasterStateSnapshot.field_h, 100, 0);
           var6.setLoopCount(-1);
           fp.field_c = new SpatialSoundEffect(var6);
           var7 = RawPcmStream.createForPlaybackRate(TileInspectionEntry.field_c, 100, 0);
@@ -77,7 +77,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           ValidationStatusIcon.field_F = WeightedLruCache.field_a;
           CheckboxRenderer.field_g = fp.field_a;
           int var2 = 110 % ((param0 - 27) / 50);
-          sm.field_e = LevelProgressUpdate.field_h;
+          AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
           ll.a(-84, true, true);
           NetworkArchiveRequest.field_y = 0;
           FrontendMenu.field_c = true;
@@ -87,7 +87,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, mo.field_m, GuestAccountMenu.field_i, false, false);
+        super(param0, DelayedIncomingPacket.field_m, GuestAccountMenu.field_i, false, false);
         try {
           this.field_pb = param1;
         } catch (RuntimeException runtimeException) {
@@ -126,7 +126,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), mo.field_m, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), DelayedIncomingPacket.field_m, var4);
           if (param0 != -1) {
             return;
           }

@@ -23,7 +23,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
 
     final static void detachCanvasInputListeners(int param0, java.awt.Canvas param1) {
         AccountFormValue.detachKeyboardListeners(-1, (java.awt.Component) ((Object) param1));
-        ji.detachMouseListeners(-110, (java.awt.Component) ((Object) param1));
+        SparkBurstTileOverlay.detachMouseListeners(-110, (java.awt.Component) ((Object) param1));
         if (param0 >= -29) {
           return;
         }
@@ -117,7 +117,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             } else {
               var6 = (HoleTile) (var5);
               if (var6.field_j == null) {
-                fn.field_j = fn.field_j + 20;
+                BallClearingBonus.field_j = BallClearingBonus.field_j + 20;
                 LoginMethodToken.field_g = LoginMethodToken.field_g + 20;
                 var7 = new HoleTile();
                 var7.copyTileAttribution((byte) 72, (PuzzleTile) (this));
@@ -348,7 +348,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           }
           if (this.field_I == null) {
             LoginMethodToken.field_g = LoginMethodToken.field_g + 11;
-            fn.field_j = fn.field_j + 11;
+            BallClearingBonus.field_j = BallClearingBonus.field_j + 11;
             ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
             LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 28;
@@ -382,9 +382,9 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             }
             if (var6_intLifetime1 != 0) {
               var9 = (String) null;
-              um.a(0, (String) null, (byte) 124);
+              SecondCrystalTallyStep.setBoardMusicTrack(0, (String) null, (byte) 124);
             }
-            this.field_I = gg.a(this, (byte) 119, param2, param0);
+            this.field_I = gg.createPlayerDeathAnimation(this, (byte) 119, param2, param0);
           }
           return (PuzzleTile) (this);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -681,7 +681,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
               var5 = PauseMenu.field_h;
             } else {
               var4 = q.field_c[this.field_u];
-              var5 = fh.field_j;
+              var5 = SpiderClearingBonus.field_j;
             }
           } else {
             if (2 != this.field_u) {
@@ -726,10 +726,10 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             stackIn_2_0 = (PuzzleTile) null;
             return stackIn_2_0;
           }
-          fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
+          BallClearingBonus.field_j = BallClearingBonus.field_j + ArchiveNetworkClient.field_l;
           this.field_A = param6;
           this.field_t = param3;
-          fn.field_j = fn.field_j + ScrollArrowButton.field_j;
+          BallClearingBonus.field_j = BallClearingBonus.field_j + ScrollArrowButton.field_j;
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
           stackIn_4_0 = super.finishEntityMove(param0, param1, param2, param3, 17512, param5, param6);
           return stackIn_4_0;
@@ -939,7 +939,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           fp.field_a = fp.field_a + 20;
           WeightedLruCache.field_a = WeightedLruCache.field_a + 10;
           LoginMethodToken.field_g = LoginMethodToken.field_g - 10;
-          fn.field_j = fn.field_j - 10;
+          BallClearingBonus.field_j = BallClearingBonus.field_j - 10;
           stackIn_1_0 = this.a(param0, param1, param3, 6, param2);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

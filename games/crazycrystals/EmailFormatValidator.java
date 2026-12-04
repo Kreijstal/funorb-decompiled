@@ -30,7 +30,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         try {
           var3_int = -118 / ((41 - param1) / 49);
           if (this.getValidationStatus(param0, (byte) -122) != rk.field_c) {
-            stackIn_4_0 = rl.field_f;
+            stackIn_4_0 = FirstCrystalTallyStep.field_f;
             return stackIn_4_0;
           }
           stackIn_2_0 = LoginCredentials.field_f;

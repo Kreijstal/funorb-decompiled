@@ -18,7 +18,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           this.field_Q = param1;
           if (this.field_Q != null) {
-            var3_int = mo.field_m.textHeight(this.field_Q, 260, mo.field_m.field_o);
+            var3_int = DelayedIncomingPacket.field_m.textHeight(this.field_Q, 260, DelayedIncomingPacket.field_m.field_o);
             this.setCenteredSize(var3_int + 150, (byte) 119, 300);
           }
           this.field_X = new StripedProgressWidget(13, 50, 274, 30, 15, 2113632, 4210752);
@@ -44,7 +44,7 @@ final class ProgressDialog extends ResizableModalDialog {
           if (param0 != -1) {
             ProgressDialog.resetStaticState((byte) -111);
           }
-          qe.reloadAppletPage(0, param1);
+          LastCrystalBonus.reloadAppletPage(0, param1);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "kl.T(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -52,18 +52,18 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final void drawDialogBackground(int param0, int param1, int param2) {
         super.drawDialogBackground(param0 + 0, param1, param2);
-        mo.field_m.drawCentred(this.field_Y, (this.field_g >> 1) + param1, param2 + 103, 16777215, -1);
+        DelayedIncomingPacket.field_m.drawCentred(this.field_Y, (this.field_g >> 1) + param1, param2 + 103, 16777215, -1);
         if (param0 == 30) {
           if (null != this.field_Q) {
             SoftwareRasterizer.drawHorizontalLine(param1 + 20, -7 + (120 + param2), 260, 8421504);
-            mo.field_m.drawParagraph(this.field_Q, param1 + 20, 120 + (param2 + 8), 260, 100, 16777215, -1, 1, 0, mo.field_m.field_o);
+            DelayedIncomingPacket.field_m.drawParagraph(this.field_Q, param1 + 20, 120 + (param2 + 8), 260, 100, 16777215, -1, 1, 0, DelayedIncomingPacket.field_m.field_o);
           }
           return;
         }
         this.field_Y = (String) null;
         if (null != this.field_Q) {
           SoftwareRasterizer.drawHorizontalLine(param1 + 20, -7 + (120 + param2), 260, 8421504);
-          mo.field_m.drawParagraph(this.field_Q, param1 + 20, 120 + (param2 + 8), 260, 100, 16777215, -1, 1, 0, mo.field_m.field_o);
+          DelayedIncomingPacket.field_m.drawParagraph(this.field_Q, param1 + 20, 120 + (param2 + 8), 260, 100, 16777215, -1, 1, 0, DelayedIncomingPacket.field_m.field_o);
         }
     }
 

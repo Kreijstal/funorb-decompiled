@@ -31,18 +31,18 @@ final class LevelLostScene extends AnimatedResultScene {
           lc.field_c = ValidationStatusWidget.field_P;
           if (param2 == 255) {
             stackIn_13_0 = !(MirrorTile.field_n >= 13);
-            qc.field_i = oe.createAccountSuccessResult(stackIn_13_0, (byte) 119);
+            BombTallyStep.field_i = oe.createAccountSuccessResult(stackIn_13_0, (byte) 119);
             return;
           }
           if (param2 < 100) {
-            qc.field_i = me.createAccountErrorResult(param3, 20, param2);
+            BombTallyStep.field_i = me.createAccountErrorResult(param3, 20, param2);
             return;
           }
           if (param2 <= 105) {
-            qc.field_i = ResizableModalDialog.createAccountSuggestionsResult(param1, 169);
+            BombTallyStep.field_i = ResizableModalDialog.createAccountSuggestionsResult(param1, 169);
             return;
           }
-          qc.field_i = me.createAccountErrorResult(param3, 20, param2);
+          BombTallyStep.field_i = me.createAccountErrorResult(param3, 20, param2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

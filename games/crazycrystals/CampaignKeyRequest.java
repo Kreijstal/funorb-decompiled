@@ -29,8 +29,8 @@ final class CampaignKeyRequest extends IntrusiveNode {
 
     final static void a(int param0, int param1, int param2) {
         int var3 = -60 % ((59 - param1) / 58);
-        ce.field_gb = param2;
-        pe.field_i = param0;
+        ContactListEntry.field_gb = param2;
+        RasterStateSnapshot.field_i = param0;
     }
 
     CampaignKeyRequest() {

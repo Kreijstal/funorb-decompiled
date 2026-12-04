@@ -50,7 +50,7 @@ final class wp {
             if (WallTile.field_w == null) {
               return;
             }
-            stackIn_11_0 = rd.field_g;
+            stackIn_11_0 = SpiderTallyStep.field_g;
             stackIn_11_1 = param2 ^ 21859;
             stackIn_11_2 = null;
             stackIn_11_3 = null;
@@ -67,7 +67,7 @@ final class wp {
             }
             var4 = ((PlatformTaskDispatcher) (Object) stackIn_11_0).requestUrlStream(stackIn_11_1, new java.net.URL(stackIn_11_4, ((StringBuilder) (Object) stackIn_11_5).append(stackIn_12_6).append("&v1=").append(PlatformTaskDispatcher.field_e).append("&v2=").append(PlatformTaskDispatcher.field_m).append("&e=").append(var10).toString()));
             while (var4.status == 0) {
-              fh.sleepMillis(true, 1L);
+              SpiderClearingBonus.sleepMillis(true, 1L);
             }
             if (param2 != 21862) {
               return;
@@ -126,7 +126,7 @@ final class wp {
             return;
           }
           for (var3 = 0; je.field_i.length > var3; var3++) {
-            var4 = ub.field_b[var3];
+            var4 = ClientContextException.field_b[var3];
             if (0 > var4) {
               var5 = ao.field_e;
             } else {
@@ -179,7 +179,7 @@ final class wp {
             var8Lifetime1 = ViewportSizingController.field_b - (var7Lifetime1 >> 1);
             if (var4 >= 0) {
               if (DefaultTextWidgetRenderer.field_l.field_c == var4) {
-                stackIn_44_0 = qo.field_k;
+                stackIn_44_0 = SpiderAttackPlayerAnimation.field_k;
               } else {
                 stackIn_44_0 = ScoreModifierCountStep.field_h;
               }
@@ -191,10 +191,10 @@ final class wp {
               var1_int = var1_int + SoundCache.field_c;
             }
             if (var4 < 0) {
-              ec.field_m.drawString(var6, var8Lifetime1, CampaignKeyRequest.field_g + var1_int, var5, -1);
+              SurvivalBonus.field_m.drawString(var6, var8Lifetime1, CampaignKeyRequest.field_g + var1_int, var5, -1);
               var1_int = var1_int + ValidationStatusWidget.field_O;
             } else {
-              BouncyBall.field_F.drawString(var6, var8Lifetime1, var1_int + kb.field_h, var5, -1);
+              BouncyBall.field_F.drawString(var6, var8Lifetime1, var1_int + CampaignLevel.field_h, var5, -1);
               var1_int = var1_int + (MouseInputHandler.field_a + SoundCache.field_c + BouncyBall.field_w);
             }
           }

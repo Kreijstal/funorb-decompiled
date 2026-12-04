@@ -154,7 +154,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var6_int = -78 / ((param0 - 83) / 36);
           if (!this.field_gb) {
-            vo.a(31251, "tochangedisplayname.ws", le.b((byte) -20));
+            vo.a(31251, "tochangedisplayname.ws", FirstTryBonus.getActiveApplet((byte) -20));
             return;
           }
           rc.setPendingAccountMenuAction(-25537, 3);
@@ -239,7 +239,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           RasterClipSnapshot.showLoginFormInAccountDialog((byte) -12);
         } else {
           if (this.field_db) {
-            mo.a((byte) -103);
+            DelayedIncomingPacket.a((byte) -103);
           }
         }
         if (param0 <= -9) {

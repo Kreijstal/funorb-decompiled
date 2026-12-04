@@ -15,7 +15,7 @@ final class MarkedValueWidget extends InteractiveWidget {
         int var3 = CrazyCrystals.field_B;
         if (param0 != -32056) {
           MarkedValueWidget.a(-128, true);
-          if (mo.field_l <= 0) {
+          if (DelayedIncomingPacket.field_l <= 0) {
             if (!rc.isOfflinePlayActive(param0 ^ 32034)) {
               TextFieldValidator.a((byte) -64, param1, 1);
               return;
@@ -32,7 +32,7 @@ final class MarkedValueWidget extends InteractiveWidget {
           TextFieldValidator.a((byte) -108, param1, 3);
           return;
         }
-        if (mo.field_l <= 0) {
+        if (DelayedIncomingPacket.field_l <= 0) {
           if (!rc.isOfflinePlayActive(param0 ^ 32034)) {
             TextFieldValidator.a((byte) -64, param1, 1);
             return;
@@ -99,7 +99,7 @@ final class MarkedValueWidget extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var3_ref = null;
         try {
-          param2 = qe.replaceCharacter((byte) 36, '_', param2, "");
+          param2 = LastCrystalBonus.replaceCharacter((byte) 36, '_', param2, "");
           if (param1 >= -53) {
             field_C = (String) null;
           }
@@ -147,7 +147,7 @@ final class MarkedValueWidget extends InteractiveWidget {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
-          var2 = new CoverageBitmapFont(param1, uo.field_k, MouseWheelInput.field_a, uo.field_l, je.field_c, BouncyBall.field_z, ui.field_c);
+          var2 = new CoverageBitmapFont(param1, PlayerExplosionAnimation.field_k, MouseWheelInput.field_a, PlayerExplosionAnimation.field_l, je.field_c, BouncyBall.field_z, ui.field_c);
           ok.a(2188450);
           if (param0 != -18289) {
             MarkedValueWidget.clearStaticReferences((byte) -96);

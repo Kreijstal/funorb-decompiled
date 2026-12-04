@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class FirstCrystalRevealStep extends rl {
+final class FirstCrystalRevealStep extends FirstCrystalTallyStep {
     private int field_l;
     static long field_j;
     private int field_k;

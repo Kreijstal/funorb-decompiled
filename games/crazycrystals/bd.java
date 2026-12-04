@@ -9,18 +9,18 @@ class bd extends DualLinkNode {
     final static void advanceToNextLevel(byte param0, boolean param1) {
         int var2;
         int var3;
-        uo.field_o = uo.field_o + 1;
+        PlayerExplosionAnimation.field_o = PlayerExplosionAnimation.field_o + 1;
         var2 = rc.field_a.size();
         if (CrystalTile.field_o == 1) {
-          if (mo.field_l == 0) {
+          if (DelayedIncomingPacket.field_l == 0) {
             var2 = 15;
           } else {
             var3 = FrameTimer.field_b[CrystalTile.field_o] + 1;
             if (var2 <= var3) {
-              if (var2 > uo.field_o) {
+              if (var2 > PlayerExplosionAnimation.field_o) {
                 CheckboxRenderer.field_g = fp.field_a;
                 ValidationStatusIcon.field_F = WeightedLruCache.field_a;
-                sm.field_e = LevelProgressUpdate.field_h;
+                AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
                 NameSuggestionsPanel.field_F = je.field_j;
                 ll.a(-105, true, param1);
                 FrontendMenu.field_c = true;
@@ -31,16 +31,16 @@ class bd extends DualLinkNode {
                 return;
               }
               FriendlyFirePenalty.field_i = true;
-              uo.field_o = uo.field_o - 1;
+              PlayerExplosionAnimation.field_o = PlayerExplosionAnimation.field_o - 1;
               return;
             }
             var2 = var3;
           }
         }
-        if (var2 > uo.field_o) {
+        if (var2 > PlayerExplosionAnimation.field_o) {
           CheckboxRenderer.field_g = fp.field_a;
           ValidationStatusIcon.field_F = WeightedLruCache.field_a;
-          sm.field_e = LevelProgressUpdate.field_h;
+          AdvanceLevelAfterTallyPhase.field_e = LevelProgressUpdate.field_h;
           NameSuggestionsPanel.field_F = je.field_j;
           ll.a(-105, true, param1);
           FrontendMenu.field_c = true;
@@ -51,7 +51,7 @@ class bd extends DualLinkNode {
           return;
         }
         FriendlyFirePenalty.field_i = true;
-        uo.field_o = uo.field_o - 1;
+        PlayerExplosionAnimation.field_o = PlayerExplosionAnimation.field_o - 1;
     }
 
     public static void clearBombSharedResources(int param0) {
@@ -73,7 +73,7 @@ class bd extends DualLinkNode {
             bd.advanceToNextLevel((byte) -64, false);
           }
           ValidationStatusWidget.field_I[17] = SpiderCountStep.field_j;
-          cc.a(8438015, fe.field_g, (byte) -121, 2121856, ValidationStatusWidget.field_I, 192);
+          cc.a(8438015, FadeOutTallyBoardPhase.field_g, (byte) -121, 2121856, ValidationStatusWidget.field_I, 192);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

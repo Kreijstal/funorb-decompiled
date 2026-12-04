@@ -39,24 +39,24 @@ final class fp {
             if (param2) {
               var4++;
             }
-            return wh.field_a[var4];
+            return LoginRequestType.field_a[var4];
           }
           if (param2) {
             var4++;
           }
-          return wh.field_a[var4];
+          return LoginRequestType.field_a[var4];
         }
         if (!param1) {
           if (param2) {
             var4++;
           }
-          return wh.field_a[var4];
+          return LoginRequestType.field_a[var4];
         }
         var4 += 2;
         if (param2) {
           var4++;
         }
-        return wh.field_a[var4];
+        return LoginRequestType.field_a[var4];
     }
 
     static {

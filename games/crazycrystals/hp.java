@@ -86,7 +86,7 @@ final class hp extends IntrusiveNode {
 
     final static String d(int param0) {
         if (ResultScenePhase.field_b == lc.field_c) {
-          return fh.field_i;
+          return SpiderClearingBonus.field_i;
         }
         if (param0 != 5) {
           field_m = (int[]) null;

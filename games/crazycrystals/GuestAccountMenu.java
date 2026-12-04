@@ -105,7 +105,7 @@ final class GuestAccountMenu extends FrontendMenu {
                 !(IsaacRandom.field_h >= var9) ||
                 !(IsaacRandom.field_h < var9 + 32))) {
                 var11 = DraggableWidgetContainer.field_B;
-                if (mo.field_l <= 0 &&
+                if (DelayedIncomingPacket.field_l <= 0 &&
                   (1 << var10 & 769) == 0) {
                   var11 = PauseMenu.field_k;
                 }
@@ -116,7 +116,7 @@ final class GuestAccountMenu extends FrontendMenu {
                 break regionExit1;
               }
               var11Lifetime2 = MirrorTile.field_q;
-              if (mo.field_l <= 0 &&
+              if (DelayedIncomingPacket.field_l <= 0 &&
                 (1 << var10 & 769) == 0) {
                 var11Lifetime2 = WhirlpoolHasher.field_b;
               }
@@ -151,7 +151,7 @@ final class GuestAccountMenu extends FrontendMenu {
           var10Lifetime1 = stackIn_63_0;
           FriendlyFirePenalty.field_l.drawCentred(MouseWheelInput.field_e[var5], 320, -5 + this.field_h, 16760896, -1);
           var11Lifetime1 = MirrorTile.field_q;
-          if (mo.field_l <= 0 &&
+          if (DelayedIncomingPacket.field_l <= 0 &&
             (1 << var5 & 769) == 0) {
             var11Lifetime1 = WhirlpoolHasher.field_b;
           }
@@ -208,10 +208,10 @@ final class GuestAccountMenu extends FrontendMenu {
           }
         }
         if ((var6 & 4096) != 0) {
-          an.field_q.drawCentred(pp.field_i, 320, this.field_j, 8438015, -1);
+          an.field_q.drawCentred(CampaignProgressRequest.field_i, 320, this.field_j, 8438015, -1);
         }
         if (rc.isOfflinePlayActive(param0 - 110)) {
-          FriendlyFirePenalty.field_l.drawCentred(el.field_f, 320, this.field_e, 16760896, -1);
+          FriendlyFirePenalty.field_l.drawCentred(SingleSequencePlayerAnimation.field_f, 320, this.field_e, 16760896, -1);
         }
         for (var10Lifetime2 = 0; var10Lifetime2 < this.field_d.length; var10Lifetime2++) {
           if (null != this.field_d[var10Lifetime2]) {
@@ -259,8 +259,8 @@ final class GuestAccountMenu extends FrontendMenu {
           return false;
         }
         if (this.field_n &&
-          mo.field_l == 0 &&
-          MusicPatch.field_h < uo.field_o) {
+          DelayedIncomingPacket.field_l == 0 &&
+          MusicPatch.field_h < PlayerExplosionAnimation.field_o) {
           this.field_r = true;
         } else {
           this.field_u = true;
@@ -491,8 +491,8 @@ final class GuestAccountMenu extends FrontendMenu {
           }
           else {
             if (this.field_n &&
-              mo.field_l == 0 &&
-              MusicPatch.field_h < uo.field_o) {
+              DelayedIncomingPacket.field_l == 0 &&
+              MusicPatch.field_h < PlayerExplosionAnimation.field_o) {
               this.field_r = true;
               return;
             }

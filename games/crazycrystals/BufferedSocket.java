@@ -139,7 +139,7 @@ final class BufferedSocket implements Runnable {
           }
           if (null != this.field_l) {
             while (this.field_l.status == 0) {
-              fh.sleepMillis(true, 1L);
+              SpiderClearingBonus.sleepMillis(true, 1L);
             }
             if (this.field_l.status == 1) {
               try {

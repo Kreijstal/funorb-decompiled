@@ -10,15 +10,15 @@ final class cn {
 
     final static boolean b(int param0) {
         int var3 = 0;
-        pi var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var2 = 0;
         int var4 = 0;
-        pi var5 = null;
+        ReflectionCheckRequest var5 = null;
         RuntimeException decompiledCaughtException = null;
         var4 = CrazyCrystals.field_B;
         try {
-          var5 = (pi) (hc.field_b.beginForward(32073));
+          var5 = (ReflectionCheckRequest) (hc.field_b.beginForward(32073));
           var1 = var5;
           if (var1 == null) {
             return false;

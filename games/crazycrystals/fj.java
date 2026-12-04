@@ -33,7 +33,7 @@ final class fj {
             return stackIn_9_0;
           }
           if (param0) {
-            stackIn_14_0 = sm.copyBytes(-128, param2);
+            stackIn_14_0 = AdvanceLevelAfterTallyPhase.copyBytes(-128, param2);
             return stackIn_14_0;
           }
           stackIn_12_0 = (byte[]) (param2);
@@ -55,9 +55,9 @@ final class fj {
     final static boolean a(int param0) {
         if (param0 != 136) {
           field_d = false;
-          return rd.field_h;
+          return SpiderTallyStep.field_h;
         }
-        return rd.field_h;
+        return SpiderTallyStep.field_h;
     }
 
     public static void clearStaticReferences(int param0) {

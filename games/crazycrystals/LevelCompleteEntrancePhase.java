@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LevelCompleteEntrancePhase extends ResultScenePhase {
-    static mk field_h;
+    static GameConnectionStage field_h;
     static PacketBuffer field_g;
     static int[] field_f;
     static PacketBuffer field_e;
@@ -13,13 +13,13 @@ final class LevelCompleteEntrancePhase extends ResultScenePhase {
           this.updatePhase(-85);
           if (jj.field_b >= 0) {
             jj.field_b = 0;
-            return (ResultScenePhase) ((Object) new o(60, !PlayerLevelStatistics.field_a ? new ScoreTallyRevealPhase() : new sm()));
+            return (ResultScenePhase) ((Object) new DelayedGamePhase(60, !PlayerLevelStatistics.field_a ? new ScoreTallyRevealPhase() : new AdvanceLevelAfterTallyPhase()));
           }
           return (ResultScenePhase) (this);
         }
         if (jj.field_b >= 0) {
           jj.field_b = 0;
-          return (ResultScenePhase) ((Object) new o(60, !PlayerLevelStatistics.field_a ? new ScoreTallyRevealPhase() : new sm()));
+          return (ResultScenePhase) ((Object) new DelayedGamePhase(60, !PlayerLevelStatistics.field_a ? new ScoreTallyRevealPhase() : new AdvanceLevelAfterTallyPhase()));
         }
         return (ResultScenePhase) (this);
     }
@@ -47,6 +47,6 @@ final class LevelCompleteEntrancePhase extends ResultScenePhase {
 
     static {
         field_f = new int[]{65344, 16744640, 4227327};
-        field_h = new mk();
+        field_h = new GameConnectionStage();
     }
 }

@@ -106,7 +106,7 @@ final class ArchiveSourceManager {
         this(param0, param1, (java.math.BigInteger) null, (java.math.BigInteger) null);
     }
 
-    final static void a(int param0, pp param1, byte param2) {
+    final static void writeCampaignProgressRequest(int param0, CampaignProgressRequest param1, byte param2) {
         CipherPacketBuffer var3 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;

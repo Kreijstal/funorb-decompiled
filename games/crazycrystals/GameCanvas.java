@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class GameCanvas extends java.awt.Canvas {
-    static mk field_a;
+    static GameConnectionStage field_a;
     private java.awt.Component field_d;
     static String[] field_e;
     static String field_c;
@@ -29,7 +29,7 @@ final class GameCanvas extends java.awt.Canvas {
         var4 = CrazyCrystals.field_B;
         try {
           if (param2 != -2) {
-            field_a = (mk) null;
+            field_a = (GameConnectionStage) null;
           }
           var3_int = 1;
           while (param1 > 1) {
@@ -61,7 +61,7 @@ final class GameCanvas extends java.awt.Canvas {
           gk.field_e = lc.createNameAvailabilityCheck("", (byte) 51);
           gk.field_e.completeNameAvailabilityCheck(106, false);
           NameAvailabilityCheck.a(4, param1, param4, param3);
-          hm.a(-3121);
+          MeshMaterial.a(-3121);
           sg.field_b = SocketConnector.field_e;
           lc.field_c = SocketConnector.field_e;
         } catch (RuntimeException runtimeException) {
@@ -118,7 +118,7 @@ final class GameCanvas extends java.awt.Canvas {
           }
           var11 = param4.requestFullscreenEnter(param2, param1, param5, param3, (byte) 4);
           while (0 == var11.status) {
-            fh.sleepMillis(true, 10L);
+            SpiderClearingBonus.sleepMillis(true, 10L);
           }
           var7 = (java.awt.Frame) (var11.result);
           if (var7 == null) {
@@ -175,6 +175,6 @@ final class GameCanvas extends java.awt.Canvas {
         field_e = new String[]{"Teleroom", "Sacrifice", "Crystal Beyond", "Shufflesworth", "City", "Double Trouble", "Mining", "Bomb Tower", "The Pit", "Come Again Rock", "Which Way?", "Stop Pushing!"};
         field_c = "Create your own free Jagex account";
         field_b = "Play free version";
-        field_a = new mk();
+        field_a = new GameConnectionStage();
     }
 }

@@ -104,7 +104,7 @@ abstract class ByteStorage {
           if (!PlayerLevelStatistics.field_a ||
             DebouncedFieldValidator.field_a != null) {
             SoftwareRasterizer.setClip(480, 54, 640, 168);
-            qc.a(160, 54, 116, LoginCredentials.field_b, 480, 160, 2);
+            BombTallyStep.a(160, 54, 116, LoginCredentials.field_b, 480, 160, 2);
             SoftwareRasterizer.resetClip();
           }
           boolean decompiledFrameCompleted0 = true;
@@ -112,7 +112,7 @@ abstract class ByteStorage {
           if (null == DebouncedFieldValidator.field_a) {
             if (!PlayerLevelStatistics.field_a) {
               SoftwareRasterizer.setClip(480, 168, 640, 270);
-              qc.a(160, 166, 106, LoginCredentials.field_b, 480, 160, 2);
+              BombTallyStep.a(160, 166, 106, LoginCredentials.field_b, 480, 160, 2);
               SoftwareRasterizer.resetClip();
               var2 = 480;
               if (!uh.field_n &&
@@ -128,7 +128,7 @@ abstract class ByteStorage {
                 }
               }
               SoftwareRasterizer.setClip(480, 270, 640, var2);
-              qc.a(160, 268, -268 + var2, LoginCredentials.field_b, 480, 160, 2);
+              BombTallyStep.a(160, 268, -268 + var2, LoginCredentials.field_b, 480, 160, 2);
               SoftwareRasterizer.resetClip();
               var3_int = 182;
               var4_int = 0;
@@ -176,7 +176,7 @@ abstract class ByteStorage {
             }
             if ((decompiledFrameRemainder1) &&
               (decompiledFrameCompleted0)) {
-              qc.a(160, 54, var1_int - 54, LoginCredentials.field_b, 480, 160, param0 ^ 482);
+              BombTallyStep.a(160, 54, var1_int - 54, LoginCredentials.field_b, 480, 160, param0 ^ 482);
               if ((ScoreModifierCountStep.field_o.isEmpty()) &&
                 (ResizableModalDialog.field_O == 0) &&
                 (cn.field_d == null) &&
@@ -187,7 +187,7 @@ abstract class ByteStorage {
                 SoftwareRasterizer.resetClip();
                 if (var11 != 0) {
                   SoftwareRasterizer.setClip(480, 168, 640, var1_int);
-                  qc.a(160, 166, -166 + var1_int, LoginCredentials.field_b, 480, 160, param0 - 478);
+                  BombTallyStep.a(160, 166, -166 + var1_int, LoginCredentials.field_b, 480, 160, param0 - 478);
                   SoftwareRasterizer.resetClip();
                   DebouncedFieldValidator.field_a.drawTileInspectionPanel(-51);
                 }
@@ -195,7 +195,7 @@ abstract class ByteStorage {
             }
           } else {
             SoftwareRasterizer.setClip(480, 168, 640, var1_int);
-            qc.a(160, 166, -166 + var1_int, LoginCredentials.field_b, 480, 160, param0 - 478);
+            BombTallyStep.a(160, 166, -166 + var1_int, LoginCredentials.field_b, 480, 160, param0 - 478);
             SoftwareRasterizer.resetClip();
             DebouncedFieldValidator.field_a.drawTileInspectionPanel(-51);
           }
@@ -282,7 +282,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_188_2 = 16760896;
                   }
-                  TextLayout.a(stackIn_187_0, stackIn_187_1, stackIn_188_2, 488, ji.field_u);
+                  TextLayout.a(stackIn_187_0, stackIn_187_1, stackIn_188_2, 488, SparkBurstTileOverlay.field_u);
                   stackIn_191_0 = nn.field_b;
                   stackIn_191_1 = var2;
                   if (var3_intLifetime1Lifetime1 != 0) {
@@ -317,7 +317,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_216_2 = 16760896;
                   }
-                  TextLayout.a(stackIn_215_0, stackIn_215_1, stackIn_216_2, 488, ji.field_u);
+                  TextLayout.a(stackIn_215_0, stackIn_215_1, stackIn_216_2, 488, SparkBurstTileOverlay.field_u);
                   stackIn_219_0 = ResizableModalDialog.field_I;
                   stackIn_219_1 = var2;
                   if (var3_intLifetime1Lifetime2 == 0) {
@@ -375,13 +375,13 @@ abstract class ByteStorage {
               var2 = 60;
             }
           }
-          var3 = AgeValidator.substituteIndexedPlaceholders(new String[]{Integer.toString(uo.field_o + 1), Integer.toString(var2)}, lg.field_e, 3);
+          var3 = AgeValidator.substituteIndexedPlaceholders(new String[]{Integer.toString(PlayerExplosionAnimation.field_o + 1), Integer.toString(var2)}, QuickChatPhraseRepository.field_e, 3);
           FriendlyFirePenalty.field_l.drawCentred(var3, 559, 22, 0, -1);
           FriendlyFirePenalty.field_l.drawCentred(var3, 561, 22, 0, -1);
           FriendlyFirePenalty.field_l.drawCentred(var3, 560, 21, 0, -1);
           FriendlyFirePenalty.field_l.drawCentred(var3, 560, 23, 0, -1);
           FriendlyFirePenalty.field_l.drawCentred(var3, 560, 22, 16760896, -1);
-          var4Lifetime1 = ((kb) (rc.field_a.elementAt(uo.field_o))).field_e;
+          var4Lifetime1 = ((CampaignLevel) (rc.field_a.elementAt(PlayerExplosionAnimation.field_o))).field_e;
           FriendlyFirePenalty.field_l.drawCentred(var4Lifetime1, 559, 42, 0, -1);
           FriendlyFirePenalty.field_l.drawCentred(var4Lifetime1, 561, 42, 0, -1);
           FriendlyFirePenalty.field_l.drawCentred(var4Lifetime1, 560, 41, 0, -1);
@@ -456,16 +456,16 @@ abstract class ByteStorage {
             }
             if (CrystalTile.field_o == 1) {
               var5Lifetime1 = null;
-              if (uo.field_o == 19) {
+              if (PlayerExplosionAnimation.field_o == 19) {
                 var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[0], CipherPacketBuffer.field_t[1]}, PlayerTileAnimation.field_e, 3);
               }
-              if (39 == uo.field_o) {
+              if (39 == PlayerExplosionAnimation.field_o) {
                 var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[1], CipherPacketBuffer.field_t[2]}, PlayerTileAnimation.field_e, 3);
               }
-              if (uo.field_o == 59) {
+              if (PlayerExplosionAnimation.field_o == 59) {
                 var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[2]}, CheckboxWidget.field_G, 3);
               }
-              if (69 == uo.field_o) {
+              if (69 == PlayerExplosionAnimation.field_o) {
                 var5Lifetime1 = PasswordValidator.field_n;
               }
               if (var5Lifetime1 != null) {
@@ -555,7 +555,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("login_gameupdated", 5236);
                 if (var2 != null) {
-                  fm.field_o = EncodedNameLoginCredentials.a((byte) -128, var2);
+                  TeleportParticleOverlay.field_o = EncodedNameLoginCredentials.a((byte) -128, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_unable", 5236);
                 if (null != var2) {
@@ -595,7 +595,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("ticketing_gotowebsite", 5236);
                 if (null != var2) {
-                  qe.field_h = EncodedNameLoginCredentials.a((byte) -78, var2);
+                  LastCrystalBonus.field_h = EncodedNameLoginCredentials.a((byte) -78, var2);
                 }
                 var2 = WhirlpoolHasher.a("ticketing_waitingformessages", 5236);
                 if (null != var2) {
@@ -1885,7 +1885,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_password", 5236);
                 if (var2 != null) {
-                  fh.field_h = EncodedNameLoginCredentials.a((byte) -71, var2);
+                  SpiderClearingBonus.field_h = EncodedNameLoginCredentials.a((byte) -71, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_password_confirm", 5236);
                 if (null != var2) {
@@ -1933,7 +1933,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_more_suggestions", 5236);
                 if (null != var2) {
-                  qo.field_p = EncodedNameLoginCredentials.a((byte) -115, var2);
+                  SpiderAttackPlayerAnimation.field_p = EncodedNameLoginCredentials.a((byte) -115, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_select_alternative", 5236);
                 if (null != var2) {
@@ -1945,7 +1945,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_agreeterms", 5236);
                 if (var2 != null) {
-                  el.field_h = EncodedNameLoginCredentials.a((byte) -73, var2);
+                  SingleSequencePlayerAnimation.field_h = EncodedNameLoginCredentials.a((byte) -73, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_u13terms", 5236);
                 if (null != var2) {
@@ -1961,7 +1961,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("login_email", 5236);
                 if (null != var2) {
-                  ce.field_bb = EncodedNameLoginCredentials.a((byte) -74, var2);
+                  ContactListEntry.field_bb = EncodedNameLoginCredentials.a((byte) -74, var2);
                 }
                 var2 = WhirlpoolHasher.a("login_username_tooltip", 5236);
                 if (null != var2) {
@@ -2005,7 +2005,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_displayname_hint", 5236);
                 if (var2 != null) {
-                  fh.field_g = EncodedNameLoginCredentials.a((byte) -66, var2);
+                  SpiderClearingBonus.field_g = EncodedNameLoginCredentials.a((byte) -66, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_password_tooltip", 5236);
                 if (null != var2) {
@@ -2081,7 +2081,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_alert_doublespace", 5236);
                 if (null != var2) {
-                  fe.field_e = EncodedNameLoginCredentials.a((byte) -102, var2);
+                  FadeOutTallyBoardPhase.field_e = EncodedNameLoginCredentials.a((byte) -102, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_alert_passchars", 5236);
                 if (var2 != null) {
@@ -2141,7 +2141,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_emailvalid", 5236);
                 if (null != var2) {
-                  rl.field_f = EncodedNameLoginCredentials.a((byte) -94, var2);
+                  FirstCrystalTallyStep.field_f = EncodedNameLoginCredentials.a((byte) -94, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_account_success", 5236);
                 if (null != var2) {
@@ -2671,7 +2671,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("unreachedlevel_name", 5236);
                 if (var2 != null) {
-                  sm.field_h = EncodedNameLoginCredentials.a((byte) -81, var2);
+                  AdvanceLevelAfterTallyPhase.field_h = EncodedNameLoginCredentials.a((byte) -81, var2);
                 }
                 var2 = WhirlpoolHasher.a("unreachedlevel_cannotplayreason", 5236);
                 if (null != var2) {
@@ -2731,7 +2731,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("levelxofy", 5236);
                 if (var2 != null) {
-                  lg.field_e = EncodedNameLoginCredentials.a((byte) -119, var2);
+                  QuickChatPhraseRepository.field_e = EncodedNameLoginCredentials.a((byte) -119, var2);
                 }
                 var2 = WhirlpoolHasher.a("ingame_level", 5236);
                 if (var2 != null) {
@@ -2979,27 +2979,27 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,0", 5236);
                 if (null != var2) {
-                  kb.field_c[0] = EncodedNameLoginCredentials.a((byte) -64, var2);
+                  CampaignLevel.field_c[0] = EncodedNameLoginCredentials.a((byte) -64, var2);
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,1", 5236);
                 if (null != var2) {
-                  kb.field_c[1] = EncodedNameLoginCredentials.a((byte) -88, var2);
+                  CampaignLevel.field_c[1] = EncodedNameLoginCredentials.a((byte) -88, var2);
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,2", 5236);
                 if (null != var2) {
-                  kb.field_c[2] = EncodedNameLoginCredentials.a((byte) -63, var2);
+                  CampaignLevel.field_c[2] = EncodedNameLoginCredentials.a((byte) -63, var2);
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,3", 5236);
                 if (null != var2) {
-                  kb.field_c[3] = EncodedNameLoginCredentials.a((byte) -117, var2);
+                  CampaignLevel.field_c[3] = EncodedNameLoginCredentials.a((byte) -117, var2);
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,4", 5236);
                 if (null != var2) {
-                  kb.field_c[4] = EncodedNameLoginCredentials.a((byte) -65, var2);
+                  CampaignLevel.field_c[4] = EncodedNameLoginCredentials.a((byte) -65, var2);
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,5", 5236);
                 if (null != var2) {
-                  kb.field_c[5] = EncodedNameLoginCredentials.a((byte) -90, var2);
+                  CampaignLevel.field_c[5] = EncodedNameLoginCredentials.a((byte) -90, var2);
                 }
                 var2 = WhirlpoolHasher.a("keychar_the_character_under_questionmark", 5236);
                 if (null != var2) {
@@ -3131,11 +3131,11 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("fs_button_accept", 5236);
                 if (var2 != null) {
-                  qc.field_h = EncodedNameLoginCredentials.a((byte) -121, var2);
+                  BombTallyStep.field_h = EncodedNameLoginCredentials.a((byte) -121, var2);
                 }
                 var2 = WhirlpoolHasher.a("fs_accept_afteraccept", 5236);
                 if (null != var2) {
-                  jk.field_h = EncodedNameLoginCredentials.a((byte) -104, var2);
+                  PlayerSparkBurstAnimation.field_h = EncodedNameLoginCredentials.a((byte) -104, var2);
                 }
                 var2 = WhirlpoolHasher.a("fs_button_cancel", 5236);
                 if (null != var2) {
@@ -3159,7 +3159,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("fs_button_close", 5236);
                 if (var2 != null) {
-                  qo.field_o = EncodedNameLoginCredentials.a((byte) -116, var2);
+                  SpiderAttackPlayerAnimation.field_o = EncodedNameLoginCredentials.a((byte) -116, var2);
                 }
                 var2 = WhirlpoolHasher.a("fs_button_members", 5236);
                 if (var2 != null) {
@@ -3186,11 +3186,11 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("fs_timeout", 5236);
                 if (null != var2) {
-                  fn.field_i = EncodedNameLoginCredentials.a((byte) -106, var2);
+                  BallClearingBonus.field_i = EncodedNameLoginCredentials.a((byte) -106, var2);
                 }
                 var2 = WhirlpoolHasher.a("fs_button_tryagain", 5236);
                 if (var2 != null) {
-                  ia.field_h = EncodedNameLoginCredentials.a((byte) -101, var2);
+                  MostCrystalsBonus.field_h = EncodedNameLoginCredentials.a((byte) -101, var2);
                 }
                 var2 = WhirlpoolHasher.a("graphics_ui_fs_countdown", 5236);
                 if (null != var2) {
@@ -3206,7 +3206,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("mb_full_access_1", 5236);
                 if (var2 != null) {
-                  qo.field_i = EncodedNameLoginCredentials.a((byte) -118, var2);
+                  SpiderAttackPlayerAnimation.field_i = EncodedNameLoginCredentials.a((byte) -118, var2);
                 }
                 var2 = WhirlpoolHasher.a("mb_full_access_2", 5236);
                 if (var2 != null) {
@@ -3234,7 +3234,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("hs_friend_tip", 5236);
                 if (null != var2) {
-                  nl.field_g = EncodedNameLoginCredentials.a((byte) -104, var2);
+                  PlayerFallIntoHoleAnimation.field_g = EncodedNameLoginCredentials.a((byte) -104, var2);
                 }
                 var2 = WhirlpoolHasher.a("hs_friend_tip_multi", 5236);
                 if (var2 != null) {
@@ -3310,7 +3310,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("createtouse", 5236);
                 if (null != var2) {
-                  el.field_f = EncodedNameLoginCredentials.a((byte) -90, var2);
+                  SingleSequencePlayerAnimation.field_f = EncodedNameLoginCredentials.a((byte) -90, var2);
                 }
                 var2 = WhirlpoolHasher.a("achievementsoffline", 5236);
                 if (var2 != null) {
@@ -3358,33 +3358,33 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("mustlogin3,1", 5236);
                 if (null != var2) {
-                  wh.field_a[1] = EncodedNameLoginCredentials.a((byte) -98, var2);
+                  LoginRequestType.field_a[1] = EncodedNameLoginCredentials.a((byte) -98, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin3,2", 5236);
                 if (var2 != null) {
-                  wh.field_a[2] = EncodedNameLoginCredentials.a((byte) -122, var2);
+                  LoginRequestType.field_a[2] = EncodedNameLoginCredentials.a((byte) -122, var2);
                 }
             }
             void loadLoginPromptsAndSubscriptionText() throws java.lang.RuntimeException {
                 var2 = WhirlpoolHasher.a("mustlogin3,3", 5236);
                 if (var2 != null) {
-                  wh.field_a[3] = EncodedNameLoginCredentials.a((byte) -90, var2);
+                  LoginRequestType.field_a[3] = EncodedNameLoginCredentials.a((byte) -90, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin3,4", 5236);
                 if (var2 != null) {
-                  wh.field_a[4] = EncodedNameLoginCredentials.a((byte) -116, var2);
+                  LoginRequestType.field_a[4] = EncodedNameLoginCredentials.a((byte) -116, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin3,5", 5236);
                 if (var2 != null) {
-                  wh.field_a[5] = EncodedNameLoginCredentials.a((byte) -105, var2);
+                  LoginRequestType.field_a[5] = EncodedNameLoginCredentials.a((byte) -105, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin3,6", 5236);
                 if (var2 != null) {
-                  wh.field_a[6] = EncodedNameLoginCredentials.a((byte) -89, var2);
+                  LoginRequestType.field_a[6] = EncodedNameLoginCredentials.a((byte) -89, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin3,7", 5236);
                 if (var2 != null) {
-                  wh.field_a[7] = EncodedNameLoginCredentials.a((byte) -90, var2);
+                  LoginRequestType.field_a[7] = EncodedNameLoginCredentials.a((byte) -90, var2);
                 }
                 var2 = WhirlpoolHasher.a("discard", 5236);
                 if (null != var2) {
@@ -3424,31 +3424,31 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("mustlogin_alternate,1", 5236);
                 if (var2 != null) {
-                  qc.field_g[1] = EncodedNameLoginCredentials.a((byte) -84, var2);
+                  BombTallyStep.field_g[1] = EncodedNameLoginCredentials.a((byte) -84, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin_alternate,2", 5236);
                 if (var2 != null) {
-                  qc.field_g[2] = EncodedNameLoginCredentials.a((byte) -73, var2);
+                  BombTallyStep.field_g[2] = EncodedNameLoginCredentials.a((byte) -73, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin_alternate,3", 5236);
                 if (var2 != null) {
-                  qc.field_g[3] = EncodedNameLoginCredentials.a((byte) -83, var2);
+                  BombTallyStep.field_g[3] = EncodedNameLoginCredentials.a((byte) -83, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin_alternate,4", 5236);
                 if (null != var2) {
-                  qc.field_g[4] = EncodedNameLoginCredentials.a((byte) -102, var2);
+                  BombTallyStep.field_g[4] = EncodedNameLoginCredentials.a((byte) -102, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin_alternate,5", 5236);
                 if (var2 != null) {
-                  qc.field_g[5] = EncodedNameLoginCredentials.a((byte) -100, var2);
+                  BombTallyStep.field_g[5] = EncodedNameLoginCredentials.a((byte) -100, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin_alternate,6", 5236);
                 if (null != var2) {
-                  qc.field_g[6] = EncodedNameLoginCredentials.a((byte) -83, var2);
+                  BombTallyStep.field_g[6] = EncodedNameLoginCredentials.a((byte) -83, var2);
                 }
                 var2 = WhirlpoolHasher.a("mustlogin_alternate,7", 5236);
                 if (null != var2) {
-                  qc.field_g[7] = EncodedNameLoginCredentials.a((byte) -77, var2);
+                  BombTallyStep.field_g[7] = EncodedNameLoginCredentials.a((byte) -77, var2);
                 }
                 var2 = WhirlpoolHasher.a("subscription_cost_monthly,0", 5236);
                 if (var2 != null) {

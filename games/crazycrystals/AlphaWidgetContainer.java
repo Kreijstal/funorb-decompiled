@@ -27,21 +27,21 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
         RgbSprite var6 = new RgbSprite(this.field_w.field_g, this.field_w.field_f);
         if (param1 <= -12) {
-          em.a((byte) 38, var6);
+          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, var6);
           this.field_w.drawWidget(0, (byte) -121, 0, param3);
-          lg.a(1);
+          QuickChatPhraseRepository.a(1);
           var6.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_z);
           return;
         }
         this.drawWidget(75, (byte) 112, 48, 106);
-        em.a((byte) 38, var6);
+        PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, var6);
         this.field_w.drawWidget(0, (byte) -121, 0, param3);
-        lg.a(1);
+        QuickChatPhraseRepository.a(1);
         var6.drawWithOpacity(this.field_r + param2, param0 + this.field_j, this.field_z);
     }
 
     final static void a(int param0, int param1) {
-        hd.field_b = kb.field_f[param0];
+        hd.field_b = CampaignLevel.field_f[param0];
         ModelMesh.field_h = StandardContentDialog.field_fb[param0];
         if (param1 > -24) {
           return;

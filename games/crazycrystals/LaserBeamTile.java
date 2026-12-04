@@ -246,16 +246,16 @@ final class LaserBeamTile extends TileOverlay {
             if (var5 != 0) {
               var6 = var4.field_h;
               var7 = var4.field_j;
-              ub.field_d[0].field_j = false;
-              ub.field_d[0].field_g = je.field_g;
-              ub.field_d[0].field_a = null;
+              ClientContextException.field_d[0].field_j = false;
+              ClientContextException.field_d[0].field_g = je.field_g;
+              ClientContextException.field_d[0].field_a = null;
               for (var8_int = 1; var5 > var8_int; var8_int++) {
-                ub.field_d[var8_int].field_g = var27.readString(123);
-                ub.field_d[var8_int].field_j = false;
+                ClientContextException.field_d[var8_int].field_g = var27.readString(123);
+                ClientContextException.field_d[var8_int].field_j = false;
                 if (var27.readUnsignedByte(255) == 1) {
-                  ub.field_d[var8_int].field_a = var27.readString(109);
+                  ClientContextException.field_d[var8_int].field_a = var27.readString(109);
                 } else {
-                  ub.field_d[var8_int].field_a = null;
+                  ClientContextException.field_d[var8_int].field_a = null;
                 }
               }
               dupTemp$0 = new String[3][var6];
@@ -278,12 +278,12 @@ final class LaserBeamTile extends TileOverlay {
               if (var18 > 0) {
                 for (var19 = 0; var19 < var18; var19++) {
                   var20 = var27.readUnsignedByte(255);
-                  var21 = ub.field_d[var20].field_g;
+                  var21 = ClientContextException.field_d[var20].field_g;
                   var22 = var27.readLong(true);
                   var24 = var27.position;
                   if (var19 < var6) {
                     var8[0][var12] = var21;
-                    var9[0][var12] = ub.field_d[var20].field_a;
+                    var9[0][var12] = ClientContextException.field_d[var20].field_a;
                     var10[0][var12] = var22;
                     var12++;
                     for (var25 = 0; var7 > var25; var25++) {
@@ -306,10 +306,10 @@ final class LaserBeamTile extends TileOverlay {
                     }
                   }
                   if (var6 > var14 &&
-                    !ub.field_d[var20].field_j) {
-                    ub.field_d[var20].field_j = true;
+                    !ClientContextException.field_d[var20].field_j) {
+                    ClientContextException.field_d[var20].field_j = true;
                     var8[2][var14] = var21;
-                    var9[2][var14] = ub.field_d[var20].field_a;
+                    var9[2][var14] = ClientContextException.field_d[var20].field_a;
                     var10[2][var14] = var22;
                     var14++;
                     var27.position = var24;

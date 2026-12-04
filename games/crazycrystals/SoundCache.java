@@ -9,7 +9,7 @@ final class SoundCache {
     private CursorNodeHashTable field_b;
     static IntrusiveDeque field_i;
     static int field_c;
-    static lg field_g;
+    static QuickChatPhraseRepository field_g;
     private CursorNodeHashTable field_a;
 
     private final PcmSample loadSoundEffect(int param0, int param1, int[] param2, boolean param3) {

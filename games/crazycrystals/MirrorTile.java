@@ -101,7 +101,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
 
     final static void g(int param0) {
         int var1 = -38 % ((18 - param0) / 61);
-        SecondaryNodeDequeIterator.a(dg.field_a, true, fh.field_i, false);
+        SecondaryNodeDequeIterator.a(dg.field_a, true, SpiderClearingBonus.field_i, false);
         ContentTransitionDialog.field_U = true;
     }
 
@@ -169,7 +169,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         if (this.field_m != 1) {
           var11 = ExplosionTileOverlay.field_q;
         } else {
-          var11 = nf.field_g;
+          var11 = BallTallyStep.field_g;
         }
         if (this.field_p == null) {
           if (null == this.field_o) {

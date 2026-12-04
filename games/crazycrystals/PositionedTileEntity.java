@@ -4,7 +4,7 @@
 abstract class PositionedTileEntity extends TileOverlay {
     static int field_r;
     transient int field_s;
-    static wh field_q;
+    static LoginRequestType field_q;
     transient int field_p;
     static int field_n;
     transient int field_o;
@@ -517,7 +517,7 @@ abstract class PositionedTileEntity extends TileOverlay {
     PuzzleTile updateTileOverlay(PuzzleTile[][] param0, int param1, byte param2, int param3) {
         Object stackIn_4_0 = null;
         PuzzleTile stackIn_9_0 = null;
-        fm stackIn_32_0 = null;
+        TeleportParticleOverlay stackIn_32_0 = null;
         PuzzleTile stackIn_37_0 = null;
         RuntimeException stackIn_40_0 = null;
         StringBuilder stackIn_40_1 = null;
@@ -563,7 +563,7 @@ abstract class PositionedTileEntity extends TileOverlay {
             LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
             this.field_o = 0;
             this.field_s = 0;
-            fn.field_j = fn.field_j - ArchiveNetworkClient.field_l;
+            BallClearingBonus.field_j = BallClearingBonus.field_j - ArchiveNetworkClient.field_l;
             ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
             je.field_j = je.field_j + 15;
             fp.field_a = fp.field_a + 30;
@@ -592,7 +592,7 @@ abstract class PositionedTileEntity extends TileOverlay {
                 var9 < param0.length) {
                 if (param0[var9][var8].canReceiveTeleport(-4128)) {
                   LoginMethodToken.field_g = LoginMethodToken.field_g + 10;
-                  fn.field_j = fn.field_j + 10;
+                  BallClearingBonus.field_j = BallClearingBonus.field_j + 10;
                   fp.field_a = fp.field_a + 20;
                   LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 20;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 10;
@@ -616,7 +616,7 @@ abstract class PositionedTileEntity extends TileOverlay {
                   }
                   param0[var9][var8] = var11;
                   var13.field_t = true;
-                  stackIn_32_0 = new fm(var10);
+                  stackIn_32_0 = new TeleportParticleOverlay(var10);
                   return (PuzzleTile) ((Object) stackIn_32_0);
                 }
                 WeightedLruCache.field_a = WeightedLruCache.field_a + 1;
@@ -710,15 +710,15 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    final static pp a(int param0, int param1, byte param2, int param3) {
+    final static CampaignProgressRequest queueCampaignProgressRequest(int param0, int param1, byte param2, int param3) {
         if (param2 < 59) {
           field_r = 106;
         }
-        pp var4 = new pp();
+        CampaignProgressRequest var4 = new CampaignProgressRequest();
         var4.field_g = new int[param1];
         var4.field_f = param0;
         NameSuggestionsPanel.field_A.addLast(0, var4);
-        ArchiveSourceManager.a(param3, var4, (byte) 113);
+        ArchiveSourceManager.writeCampaignProgressRequest(param3, var4, (byte) 113);
         return var4;
     }
 
@@ -884,7 +884,7 @@ abstract class PositionedTileEntity extends TileOverlay {
           if (!param5) {
             return false;
           }
-          field_q = (wh) null;
+          field_q = (LoginRequestType) null;
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1050,7 +1050,7 @@ abstract class PositionedTileEntity extends TileOverlay {
     void drawEntityInHole(int param0, int param1, int param2, int param3, boolean param4) {
         this.drawPositionedEntity(false, param1, param2, param0, param0 + param3, 4261);
         if (!param4) {
-          field_q = (wh) null;
+          field_q = (LoginRequestType) null;
         }
     }
 
@@ -1260,7 +1260,7 @@ abstract class PositionedTileEntity extends TileOverlay {
     }
 
     static {
-        field_q = new wh(0);
+        field_q = new LoginRequestType(0);
         field_n = -1;
     }
 }

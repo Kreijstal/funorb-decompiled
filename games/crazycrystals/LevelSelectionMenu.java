@@ -27,7 +27,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           return;
         }
         var2 = this.field_s + 1;
-        if (mo.field_l == 0) {
+        if (DelayedIncomingPacket.field_l == 0) {
           if (this.field_e >= var2 &&
             this.field_g > this.field_e) {
             this.field_e = var2 - 1;
@@ -123,7 +123,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         }
         int var3 = param1;
         int var4 = 1 + this.field_s;
-        if (0 == mo.field_l) {
+        if (0 == DelayedIncomingPacket.field_l) {
           if (var4 - 1 == param1) {
             var3 = -1 + this.field_g;
           }
@@ -199,10 +199,10 @@ final class LevelSelectionMenu extends FrontendMenu {
         int var5;
         int var6;
         if (!param2) {
-          if (jk.field_g[param3] > jk.field_g[param0]) {
+          if (PlayerSparkBurstAnimation.field_g[param3] > PlayerSparkBurstAnimation.field_g[param0]) {
             return true;
           }
-          if (jk.field_g[param3] < jk.field_g[param0]) {
+          if (PlayerSparkBurstAnimation.field_g[param3] < PlayerSparkBurstAnimation.field_g[param0]) {
             return false;
           }
           if (TextMenuButton.field_l[param0] < TextMenuButton.field_l[param3]) {
@@ -218,10 +218,10 @@ final class LevelSelectionMenu extends FrontendMenu {
           if (TextMenuButton.field_l[param3] < TextMenuButton.field_l[param0]) {
             return false;
           }
-          if (jk.field_g[param0] < jk.field_g[param3]) {
+          if (PlayerSparkBurstAnimation.field_g[param0] < PlayerSparkBurstAnimation.field_g[param3]) {
             return true;
           }
-          if (jk.field_g[param3] < jk.field_g[param0]) {
+          if (PlayerSparkBurstAnimation.field_g[param3] < PlayerSparkBurstAnimation.field_g[param0]) {
             return false;
           }
         }
@@ -347,7 +347,7 @@ final class LevelSelectionMenu extends FrontendMenu {
 
     private final void updateLevelPreview(boolean param0) {
         int var10;
-        kb var3;
+        CampaignLevel var3;
         PuzzleTile[][] var4;
         int var5;
         double var6;
@@ -359,7 +359,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           if (0 <= this.field_e &&
             this.canStartLevel(this.field_e, 56)) {
             var11 = ModalDialogHost.field_z[this.field_r];
-            var3 = (kb) (var11.elementAt(this.field_e));
+            var3 = (CampaignLevel) (var11.elementAt(this.field_e));
             var4 = var3.field_b;
             var5 = var4[0].length;
             if (var4.length > var5) {
@@ -483,7 +483,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           var3 += 2;
         }
         var4 = this.field_s + 1;
-        if (mo.field_l == 0) {
+        if (DelayedIncomingPacket.field_l == 0) {
           var5 = this.field_g - var4;
           if (var5 >= 0) {
             if (this.field_g > param0) {
@@ -584,8 +584,8 @@ final class LevelSelectionMenu extends FrontendMenu {
           if (!param1) {
             LevelSelectionMenu.updateMembershipSlides(false, true);
           }
-          if (nl.field_f != null) {
-            var2_int = nl.field_f.length;
+          if (PlayerFallIntoHoleAnimation.field_f != null) {
+            var2_int = PlayerFallIntoHoleAnimation.field_f.length;
           } else {
             if (NetworkArchiveRequest.field_v != null) {
               var2_int = NetworkArchiveRequest.field_v.length;
@@ -595,20 +595,20 @@ final class LevelSelectionMenu extends FrontendMenu {
             boolean decompiledFrameRemainder0 = true;
             if (ByteArrayPoolSupport.field_c > LoginMethodToken.field_f) {
               LoginMethodToken.field_f = LoginMethodToken.field_f + 1;
-              if (LoginMethodToken.field_f > ByteArrayPoolSupport.field_b && (null == nl.field_f ||
-                null == nl.field_f[FrontendMenu.field_a])) {
+              if (LoginMethodToken.field_f > ByteArrayPoolSupport.field_b && (null == PlayerFallIntoHoleAnimation.field_f ||
+                null == PlayerFallIntoHoleAnimation.field_f[FrontendMenu.field_a])) {
                 LoginMethodToken.field_f = LoginMethodToken.field_f - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (ByteArrayPoolSupport.field_c <= LoginMethodToken.field_f &&
-                  null == nl.field_f[(1 + FrontendMenu.field_a) % var2_int]) {
+                  null == PlayerFallIntoHoleAnimation.field_f[(1 + FrontendMenu.field_a) % var2_int]) {
                   LoginMethodToken.field_f = LoginMethodToken.field_f - 1;
                 }
               }
             }
             if (LoginMethodToken.field_f >= ByteArrayPoolSupport.field_c) {
-              rd.field_f = FrontendMenu.field_a;
+              SpiderTallyStep.field_f = FrontendMenu.field_a;
               if (!ve.field_t) {
                 FrontendMenu.field_a = FrontendMenu.field_a - 1;
                 if (0 > FrontendMenu.field_a) {
@@ -732,7 +732,7 @@ final class LevelSelectionMenu extends FrontendMenu {
             StripedProgressWidget.field_x = StripedProgressWidget.field_x - 1;
           }
           if (0 == StripedProgressWidget.field_x) {
-            rl.startSelectedLevel((byte) 26, this.field_r, this.field_e);
+            FirstCrystalTallyStep.startSelectedLevel((byte) 26, this.field_r, this.field_e);
           }
           return;
         }
@@ -1045,12 +1045,12 @@ final class LevelSelectionMenu extends FrontendMenu {
         if (SectorCacheStore.field_a != null) {
           SectorCacheStore.field_a.closeDialog((byte) -18);
         }
-        mk.field_b = new LoginPanel(param0, param2, false, true, true);
+        GameConnectionStage.field_b = new LoginPanel(param0, param2, false, true, true);
         if (param1 <= 57) {
           return;
         }
         try {
-          MouseWheelInput.field_d.replaceContent((UiWidget) (mk.field_b), (byte) -50);
+          MouseWheelInput.field_d.replaceContent((UiWidget) (GameConnectionStage.field_b), (byte) -50);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "da.L(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -1064,7 +1064,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           this.field_g = 94;
         }
         int var3 = 1 + this.field_s;
-        if (mo.field_l == 0) {
+        if (DelayedIncomingPacket.field_l == 0) {
           if (param0 >= var3 &&
             this.field_g > param0) {
             return true;
@@ -1108,7 +1108,7 @@ final class LevelSelectionMenu extends FrontendMenu {
           return;
         }
         var2 = 1 + this.field_s;
-        if (mo.field_l == 0) {
+        if (DelayedIncomingPacket.field_l == 0) {
           if (var2 <= this.field_e &&
             this.field_e < this.field_g) {
             this.field_e = this.field_g;
@@ -1158,7 +1158,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         Object var7;
         int var8;
         Vector var9;
-        kb var10;
+        CampaignLevel var10;
         String var11;
         String var12;
         Object var7Lifetime1;
@@ -1176,7 +1176,7 @@ final class LevelSelectionMenu extends FrontendMenu {
         }
         this.field_i = FrameTimer.field_b[this.field_r];
         if (this.field_r == 1 &&
-          mo.field_l == 0) {
+          DelayedIncomingPacket.field_l == 0) {
           this.field_g = 15;
         }
         this.field_s = 1 + this.field_i;
@@ -1194,9 +1194,9 @@ final class LevelSelectionMenu extends FrontendMenu {
         var9 = ModalDialogHost.field_z[this.field_r];
         this.field_d = new MenuControl[5 + this.field_m];
         for (var3 = 0; this.field_m > var3; var3++) {
-          var4 = sm.field_h;
+          var4 = AdvanceLevelAfterTallyPhase.field_h;
           if (this.canStartLevel(var3, 4)) {
-            var10 = (kb) (var9.elementAt(var3));
+            var10 = (CampaignLevel) (var9.elementAt(var3));
             var11 = var10.field_e;
             var4 = var11;
             var4 = var11;
@@ -1205,7 +1205,7 @@ final class LevelSelectionMenu extends FrontendMenu {
               var4 = var11 + DiskArchiveRequest.field_r;
             }
             if (this.field_i < var3) {
-              var4 = var4 + pe.field_n;
+              var4 = var4 + RasterStateSnapshot.field_n;
             }
           }
           if (var3 >= this.field_g && (1 != this.field_r ||

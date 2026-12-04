@@ -68,12 +68,12 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         je.field_g = ConfirmedEmailAvailabilityValidator.field_n.readString(111);
         if (param0 == -1266) {
           var3 = (CharSequence) ((Object) je.field_g);
-          ArchiveProvider.field_b = fe.normalizeDisplayName(60136, var3);
+          ArchiveProvider.field_b = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var3);
           return;
         }
         field_r = (String) null;
         CharSequence var2 = (CharSequence) ((Object) je.field_g);
-        ArchiveProvider.field_b = fe.normalizeDisplayName(60136, var2);
+        ArchiveProvider.field_b = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var2);
     }
 
     final byte[] getData(int param0) {

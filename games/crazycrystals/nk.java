@@ -48,7 +48,7 @@ class nk extends MenuControl {
         RuntimeException var3_ref = null;
         var5 = CrazyCrystals.field_B;
         try {
-          var3 = sm.a((byte) 127, param0, param2);
+          var3 = AdvanceLevelAfterTallyPhase.a((byte) 127, param0, param2);
           if (var3 != null) {
             stackIn_4_0 = var3;
             return stackIn_4_0;

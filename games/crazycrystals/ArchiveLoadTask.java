@@ -22,7 +22,7 @@ final class ArchiveLoadTask {
           gg.field_c = MenuOverlay.field_b;
           aq.field_s = aq.field_s + 1;
           ScoreModifierCountStep.field_i = PlayerTileEntity.field_C;
-          IsaacRandom.field_h = tn.field_s;
+          IsaacRandom.field_h = OffsetSparkBurstOverlay.field_s;
           DualLinkNode.field_h = ArchiveRequest.field_m;
           ArchiveRequest.field_m = false;
           WallTile.field_v = AlphaWidgetContainer.field_y;

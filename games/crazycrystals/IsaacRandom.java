@@ -28,8 +28,8 @@ final class IsaacRandom {
           if (param0 != 6437) {
             field_h = -125;
           }
-          nl.field_f = param1;
-          if (null != nl.field_f &&
+          PlayerFallIntoHoleAnimation.field_f = param1;
+          if (null != PlayerFallIntoHoleAnimation.field_f &&
             3 > param1.length) {
             throw new IllegalArgumentException("");
           }

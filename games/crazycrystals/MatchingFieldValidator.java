@@ -118,7 +118,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         String var19 = null;
         String var20 = null;
         int var13 = 0;
-        ub var15 = null;
+        ClientContextException var15 = null;
         String var2 = null;
         String var12 = null;
         int var14 = CrazyCrystals.field_B;
@@ -132,8 +132,8 @@ final class MatchingFieldValidator extends TextFieldValidator {
         String var12Lifetime6;
         String var12Lifetime5Lifetime1;
         String var12Lifetime5Lifetime2;
-        if (param1 instanceof ub) {
-          var15 = (ub) ((Object) param1);
+        if (param1 instanceof ClientContextException) {
+          var15 = (ClientContextException) ((Object) param1);
           var2 = var15.field_a + " | ";
           param1 = var15.field_c;
         } else {

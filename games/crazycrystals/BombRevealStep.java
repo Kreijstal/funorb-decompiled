@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class BombRevealStep extends qc {
+final class BombRevealStep extends BombTallyStep {
     private int field_k;
     static String field_l;
     static String field_m;

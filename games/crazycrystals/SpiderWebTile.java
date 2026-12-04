@@ -152,13 +152,13 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           if (param4 == null) {
             return (PuzzleTile) (this);
           }
-          fn.field_j = fn.field_j + ScrollArrowButton.field_j;
+          BallClearingBonus.field_j = BallClearingBonus.field_j + ScrollArrowButton.field_j;
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
           fp.field_a = fp.field_a + 32;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 32;
           je.field_j = je.field_j + 16;
           WeightedLruCache.field_a = WeightedLruCache.field_a + 16;
-          fn.field_j = fn.field_j + 16;
+          BallClearingBonus.field_j = BallClearingBonus.field_j + 16;
           LoginMethodToken.field_g = LoginMethodToken.field_g + 16;
           if (param5 != -87) {
             this.field_x = -110;
@@ -468,7 +468,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        pp var4 = null;
+        CampaignProgressRequest var4 = null;
         int var4_int = 0;
         int var5 = 0;
         LevelProgressUpdate var5_ref_we = null;
@@ -486,7 +486,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           }
           var3 = var9.readUnsignedByte(255);
           if (0 == var2) {
-            var4 = (pp) (NameSuggestionsPanel.field_A.beginForward(32073));
+            var4 = (CampaignProgressRequest) (NameSuggestionsPanel.field_A.beginForward(32073));
             if (var4 == null) {
               jj.a(4);
               return;
@@ -604,7 +604,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
           }
           var4 = new SpiderWebTile(this.field_o, this.field_s, new FloorTile(-1));
           var4.field_q = 1024;
-          stackIn_5_0 = PacketBuffer.a(tn.field_m, param1, var4, (byte) -83, GuestPlayConfirmationForm.field_C);
+          stackIn_5_0 = PacketBuffer.a(OffsetSparkBurstOverlay.field_m, param1, var4, (byte) -83, GuestPlayConfirmationForm.field_C);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -630,7 +630,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         try {
           var5_int = 76 % ((param2 + 43) / 51);
           if (this.field_r) {
-            fn.field_j = fn.field_j + ScrollArrowButton.field_j;
+            BallClearingBonus.field_j = BallClearingBonus.field_j + ScrollArrowButton.field_j;
             ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
             fp.field_a = fp.field_a + 2;
             je.field_j = je.field_j + 1;

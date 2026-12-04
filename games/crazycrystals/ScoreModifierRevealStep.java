@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ScoreModifierRevealStep extends hk {
+final class ScoreModifierRevealStep extends ScoreModifierTallyStep {
     private int field_h;
     static int field_o;
     private int field_f;

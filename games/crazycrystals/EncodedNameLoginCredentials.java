@@ -61,11 +61,11 @@ class EncodedNameLoginCredentials extends LoginCredentials {
         }
     }
 
-    wh getLoginRequestType(int param0) {
+    LoginRequestType getLoginRequestType(int param0) {
         if (param0 != 0) {
-          return (wh) null;
+          return (LoginRequestType) null;
         }
-        return uo.field_n;
+        return PlayerExplosionAnimation.field_n;
     }
 
     final static String a(byte param0, byte[] param1) {
@@ -123,10 +123,10 @@ class EncodedNameLoginCredentials extends LoginCredentials {
             EncodedNameLoginCredentials.a((BitmapFont) null, (BitmapFont) null, true, false, 27, -113, -121, 67, 2, -38, (RgbSprite[]) null, (RgbSprite[]) null, 66, -114, 40, 57, 65);
           }
           MusicPatchNode.e(-125);
-          qe.field_g.closeAllDialogs((byte) -100);
-          mk.field_b = new LoginPanel(DialogMessagePane.field_G, (String) null, ne.field_d, param1, param0);
-          MouseWheelInput.field_d = new StandardContentDialog(qe.field_g, mk.field_b);
-          qe.field_g.showDialog(-3264, MouseWheelInput.field_d);
+          LastCrystalBonus.field_g.closeAllDialogs((byte) -100);
+          GameConnectionStage.field_b = new LoginPanel(DialogMessagePane.field_G, (String) null, ne.field_d, param1, param0);
+          MouseWheelInput.field_d = new StandardContentDialog(LastCrystalBonus.field_g, GameConnectionStage.field_b);
+          LastCrystalBonus.field_g.showDialog(-3264, MouseWheelInput.field_d);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "fa.J(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

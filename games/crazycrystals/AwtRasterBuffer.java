@@ -50,14 +50,14 @@ abstract class AwtRasterBuffer {
           if (sn.field_c > 200) {
             var5 = (-sn.field_c + 250 << 8) / 50;
           }
-          em.a((byte) 38, rk.field_a);
+          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, rk.field_a);
           RasterViewport.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           LevelCompleteScene.drawModelsInDepthOrder((byte) -67);
           if (var5 < 256) {
             SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, 0, 256 - var5);
           }
-          lg.a(1);
+          QuickChatPhraseRepository.a(1);
           if (sn.field_c < 150) {
             rk.field_a.drawHalfSize(var3, var4);
           } else {
@@ -110,14 +110,14 @@ abstract class AwtRasterBuffer {
         if (sn.field_c > 200) {
           var5Lifetime1 = (-sn.field_c + 250 << 8) / 50;
         }
-        em.a((byte) 38, rk.field_a);
+        PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, rk.field_a);
         RasterViewport.syncRasterClip();
         SoftwareRasterizer.clearRaster();
         LevelCompleteScene.drawModelsInDepthOrder((byte) -67);
         if (var5Lifetime1 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_l, SoftwareRasterizer.field_d, 0, 256 - var5Lifetime1);
         }
-        lg.a(1);
+        QuickChatPhraseRepository.a(1);
         if (sn.field_c >= 150) {
           EarthTile.field_p.drawWithOpacity(15 + var3Lifetime1, 10 + var4Lifetime1, var5Lifetime1);
           var6Lifetime1 = sn.field_c - 125;

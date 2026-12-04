@@ -51,7 +51,7 @@ final class QuickChatParameterType {
           if (param8 < 108) {
             QuickChatParameterType.clearSharedSoundAndChecksumReferences(5);
           }
-          o.field_f = param7;
+          DelayedGamePhase.field_f = param7;
           field_f = param3;
           ProgressDialog.field_U = param1;
           CampaignKeyRequest.field_h = param5;
@@ -74,7 +74,7 @@ final class QuickChatParameterType {
         try {
           var4_int = 13 % ((-38 - param3) / 55);
           if (gm.decodeArchivedSpriteSheet(param2, param0, true, param1)) {
-            stackIn_4_0 = tn.createFirstRgbSprite(true);
+            stackIn_4_0 = OffsetSparkBurstOverlay.createFirstRgbSprite(true);
             return stackIn_4_0;
           }
           stackIn_2_0 = null;

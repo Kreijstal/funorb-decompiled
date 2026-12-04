@@ -638,7 +638,7 @@ abstract class PuzzleTile {
         try {
           int var6_int = -80 % ((param5 - 59) / 44);
           SoundCache.field_c = param4;
-          qo.field_k = param3;
+          SpiderAttackPlayerAnimation.field_k = param3;
           ScoreModifierCountStep.field_h = param1;
           MouseInputHandler.field_a = param2;
           to.field_d = param0;

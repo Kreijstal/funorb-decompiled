@@ -188,8 +188,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         if (CheckboxRenderer.field_a == null) {
           return -1;
         }
-        if (RadialSelectorWidget.field_F <= param2 && RadialSelectorWidget.field_F + CheckboxRenderer.field_a.field_l > param2 && kb.field_a <= param1 &&
-          !(CheckboxRenderer.field_a.field_u + kb.field_a <= param1)) {
+        if (RadialSelectorWidget.field_F <= param2 && RadialSelectorWidget.field_F + CheckboxRenderer.field_a.field_l > param2 && CampaignLevel.field_a <= param1 &&
+          !(CheckboxRenderer.field_a.field_u + CampaignLevel.field_a <= param1)) {
           return 0;
         }
         if (param0 != 0) {

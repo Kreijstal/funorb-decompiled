@@ -8,23 +8,23 @@ final class hd {
     static IntrusiveDeque field_c;
 
     final static void a(boolean param0) {
-        pe var1 = null;
-        pe var1Lifetime1;
+        RasterStateSnapshot var1 = null;
+        RasterStateSnapshot var1Lifetime1;
         if (!param0) {
-          var1 = (pe) (IntrusiveDeque.field_e.removeLast(-126));
+          var1 = (RasterStateSnapshot) (IntrusiveDeque.field_e.removeLast(-126));
           if (var1 == null) {
-            var1 = new pe();
+            var1 = new RasterStateSnapshot();
           }
-          var1.a(SoftwareRasterizer.field_l, SoftwareRasterizer.field_i, SoftwareRasterizer.field_d, -26690, SoftwareRasterizer.field_g, SoftwareRasterizer.field_j, SoftwareRasterizer.field_c, SoftwareRasterizer.field_b);
+          var1.captureRasterState(SoftwareRasterizer.field_l, SoftwareRasterizer.field_i, SoftwareRasterizer.field_d, -26690, SoftwareRasterizer.field_g, SoftwareRasterizer.field_j, SoftwareRasterizer.field_c, SoftwareRasterizer.field_b);
           ok.field_a.addLast(0, var1);
           return;
         }
         field_b = (String) null;
-        var1Lifetime1 = (pe) (IntrusiveDeque.field_e.removeLast(-126));
+        var1Lifetime1 = (RasterStateSnapshot) (IntrusiveDeque.field_e.removeLast(-126));
         if (var1Lifetime1 == null) {
-          var1Lifetime1 = new pe();
+          var1Lifetime1 = new RasterStateSnapshot();
         }
-        var1Lifetime1.a(SoftwareRasterizer.field_l, SoftwareRasterizer.field_i, SoftwareRasterizer.field_d, -26690, SoftwareRasterizer.field_g, SoftwareRasterizer.field_j, SoftwareRasterizer.field_c, SoftwareRasterizer.field_b);
+        var1Lifetime1.captureRasterState(SoftwareRasterizer.field_l, SoftwareRasterizer.field_i, SoftwareRasterizer.field_d, -26690, SoftwareRasterizer.field_g, SoftwareRasterizer.field_j, SoftwareRasterizer.field_c, SoftwareRasterizer.field_b);
         ok.field_a.addLast(0, var1Lifetime1);
     }
 

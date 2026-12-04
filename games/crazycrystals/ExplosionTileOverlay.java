@@ -98,13 +98,13 @@ class ExplosionTileOverlay extends TileOverlay {
         try {
           var5_int = -128 / ((-43 - param2) / 51);
           ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
-          fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
+          BallClearingBonus.field_j = BallClearingBonus.field_j + ArchiveNetworkClient.field_l;
           this.field_n = this.field_n + 1;
           if (this.field_n < 24) {
             return (PuzzleTile) (this);
           }
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l + 1;
-          fn.field_j = fn.field_j - ScrollArrowButton.field_j;
+          BallClearingBonus.field_j = BallClearingBonus.field_j - ScrollArrowButton.field_j;
           if (this.field_r) {
             this.field_l.copyTileAttribution((byte) 81, (PuzzleTile) (this));
           }

@@ -242,7 +242,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         int fieldTemp$1 = 0;
         int stackIn_14_0 = 0;
         boolean stackIn_22_0 = false;
-        ce stackIn_67_0 = null;
+        ContactListEntry stackIn_67_0 = null;
         RuntimeException decompiledCaughtException = null;
         CipherPacketBuffer var1 = null;
         RuntimeException var1_ref = null;
@@ -251,12 +251,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         Object var3 = null;
         String var4_ref_String = null;
         int var4 = 0;
-        ce var5 = null;
+        ContactListEntry var5 = null;
         String var5_ref = null;
         String var6 = null;
-        ce var6_ref = null;
+        ContactListEntry var6_ref = null;
         String var7 = null;
-        ce var7_ref = null;
+        ContactListEntry var7_ref = null;
         int var8 = 0;
         Object var3Lifetime1;
         String var4_ref_StringLifetime1;
@@ -281,7 +281,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             stackIn_22_0 = !param0;
             var5 = StyledWidgetRenderer.findContactByDisplayName(stackIn_22_0, var4_ref_String);
             var6 = var1.readString(122);
-            var7 = fe.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_String));
+            var7 = FadeOutTallyBoardPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_String));
             if (var7 == null) {
               var7 = var4_ref_String;
             }
@@ -292,7 +292,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             if (var5 == null) {
-              var5 = new ce();
+              var5 = new ContactListEntry();
               vl.field_d.put(var5, (long)var7.hashCode(), (byte) 104);
               fieldTemp$0 = LevelLostEntrancePhase.field_h;
               LevelLostEntrancePhase.field_h = LevelLostEntrancePhase.field_h + 1;
@@ -341,12 +341,12 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           if (null == var6_ref) {
             var6_ref = rg.a(var5_ref, (byte) -1);
             if (var6_ref != null) {
-              me.field_f.put(var6_ref, (long)fe.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 92);
+              me.field_f.put(var6_ref, (long)FadeOutTallyBoardPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 92);
             }
           }
           if (var6_ref == null) {
-            var6_ref = new ce();
-            me.field_f.put(var6_ref, (long)fe.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 85);
+            var6_ref = new ContactListEntry();
+            me.field_f.put(var6_ref, (long)FadeOutTallyBoardPhase.normalizeDisplayName(60136, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 85);
             fieldTemp$1 = ArchiveNetworkClient.field_g;
             ArchiveNetworkClient.field_g = ArchiveNetworkClient.field_g + 1;
             var6_ref.field_db = fieldTemp$1;
@@ -358,7 +358,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           var6_ref.field_cb = (String) (var3Lifetime1);
           var6_ref.field_fb = var4_ref_StringLifetime1;
           var6_ref.unlink(param0);
-          var7_ref = (ce) (df.field_b.beginForward(32073));
+          var7_ref = (ContactListEntry) (df.field_b.beginForward(32073));
           scanLoop1: while (true) {
             boolean decompiledFrameRemainder0 = true;
             if (var7_ref != null) {
@@ -366,7 +366,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               decompiledFrameRemainder0 = (var8 == 0);
               if ((decompiledFrameRemainder0) &&
                 (ll.a(stackIn_67_0, 0, var7_ref))) {
-                var7_ref = (ce) (df.field_b.nextForward(false));
+                var7_ref = (ContactListEntry) (df.field_b.nextForward(false));
                 continue;
               }
             }

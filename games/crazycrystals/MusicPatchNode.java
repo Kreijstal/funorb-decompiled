@@ -64,7 +64,7 @@ final class MusicPatchNode extends IntrusiveNode {
             ContentTransitionDialog.drawStartupProgressBar(SpiderRevealStep.d(-3), param2 + 60, MatchingFieldValidator.e((byte) -110), cf.field_e, var3_int != 0);
             return;
           }
-          if (!ji.f(250)) {
+          if (!SparkBurstTileOverlay.hasStartupLogoIntroElapsed(250)) {
             SoftwareRasterizer.clearRaster();
             AwtRasterBuffer.a(240, param2 ^ -72, 320);
             EmailLoginCredentials.drawRasterToCanvas(param1, 0, 0, 4);
@@ -127,7 +127,7 @@ final class MusicPatchNode extends IntrusiveNode {
             return null;
           }
           if (param2 == -11) {
-            stackIn_7_0 = tn.createBinaryBitmapFont(param4.getFile(param1, 0, param0), 0);
+            stackIn_7_0 = OffsetSparkBurstOverlay.createBinaryBitmapFont(param4.getFile(param1, 0, param0), 0);
             return stackIn_7_0;
           }
           stackIn_5_0 = (BinaryBitmapFont) null;

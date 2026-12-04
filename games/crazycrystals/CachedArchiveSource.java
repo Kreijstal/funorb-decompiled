@@ -563,9 +563,9 @@ final class CachedArchiveSource extends ArchiveProvider {
         RuntimeException decompiledCaughtException = null;
         long var2_long = 0L;
         RuntimeException var2 = null;
-        mo var4_ref_mo = null;
+        DelayedIncomingPacket var4_ref_mo = null;
         int var4 = 0;
-        mo var5 = null;
+        DelayedIncomingPacket var5 = null;
         int var7 = 0;
         var7 = CrazyCrystals.field_B;
         try {
@@ -577,8 +577,8 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
           var2_long = lo.correctedCurrentTimeMillis((byte) -98);
           if (0 != IntrusiveDeque.field_d &&
-            sm.field_i < 0) {
-            var4_ref_mo = (mo) (SoundCache.field_i.beginForward(32073));
+            AdvanceLevelAfterTallyPhase.field_i < 0) {
+            var4_ref_mo = (DelayedIncomingPacket) (SoundCache.field_i.beginForward(32073));
             if (var4_ref_mo != null &&
               var4_ref_mo.field_k < var2_long) {
               var4_ref_mo.unlink(false);
@@ -606,7 +606,7 @@ final class CachedArchiveSource extends ArchiveProvider {
           }
           throw dn.wrapClientException((Throwable) ((Object) stackIn_43_0), ((StringBuilder) (Object) stackIn_43_1).append(stackIn_44_2).append(',').append(param1).append(')').toString());
         }
-        stackIn_21_0 = sm.field_i;
+        stackIn_21_0 = AdvanceLevelAfterTallyPhase.field_i;
         try {
           while (true) {
             if (stackIn_21_0 < 0) {
@@ -614,9 +614,9 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (!PlayerTileEntity.tryReadGameConnectionBytes(1, (byte) 104)) {
                 return false;
               }
-              sm.field_i = ConfirmedEmailAvailabilityValidator.field_n.readCipheredByte(true);
+              AdvanceLevelAfterTallyPhase.field_i = ConfirmedEmailAvailabilityValidator.field_n.readCipheredByte(true);
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
-              rk.field_b = param0[sm.field_i];
+              rk.field_b = param0[AdvanceLevelAfterTallyPhase.field_i];
             }
             if (!ModalDialogHost.f((byte) 60)) {
               return false;
@@ -625,8 +625,8 @@ final class CachedArchiveSource extends ArchiveProvider {
               CheckboxRenderer.field_m = PositionedTileEntity.field_n;
               PositionedTileEntity.field_n = Bzip2State.field_u;
               Bzip2State.field_u = FullscreenNoticeType.field_b;
-              FullscreenNoticeType.field_b = sm.field_i;
-              sm.field_i = -1;
+              FullscreenNoticeType.field_b = AdvanceLevelAfterTallyPhase.field_i;
+              AdvanceLevelAfterTallyPhase.field_i = -1;
               return true;
             }
             var4 = IntrusiveDeque.field_d;
@@ -636,13 +636,13 @@ final class CachedArchiveSource extends ArchiveProvider {
                 var4 = 0;
               }
             }
-            var5 = new mo((long)var4 + var2_long, sm.field_i, new byte[rk.field_b]);
+            var5 = new DelayedIncomingPacket((long)var4 + var2_long, AdvanceLevelAfterTallyPhase.field_i, new byte[rk.field_b]);
             for (var6 = 0; var6 < rk.field_b; var6++) {
               var5.field_g[var6] = ConfirmedEmailAvailabilityValidator.field_n.payload[var6];
             }
             SoundCache.field_i.addLast(param1 ^ 64, var5);
-            sm.field_i = -1;
-            stackIn_21_0 = sm.field_i;
+            AdvanceLevelAfterTallyPhase.field_i = -1;
+            stackIn_21_0 = AdvanceLevelAfterTallyPhase.field_i;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
           decompiledCaughtException = decompiledCaughtParameter1;

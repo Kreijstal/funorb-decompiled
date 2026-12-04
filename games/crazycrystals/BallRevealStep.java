@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class BallRevealStep extends nf {
+final class BallRevealStep extends BallTallyStep {
     private int field_h;
     static RgbSprite field_j;
     private int field_i;

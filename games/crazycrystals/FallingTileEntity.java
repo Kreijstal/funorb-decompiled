@@ -530,7 +530,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
             WeightedLruCache.field_a = WeightedLruCache.field_a + 5;
             je.field_j = je.field_j + 5;
             LoginMethodToken.field_g = LoginMethodToken.field_g + 12;
-            fn.field_j = fn.field_j + 12;
+            BallClearingBonus.field_j = BallClearingBonus.field_j + 12;
             if (!(this instanceof Bomb)) {
               stackIn_6_0 = td.field_e;
             } else {

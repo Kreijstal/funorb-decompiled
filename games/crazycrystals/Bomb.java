@@ -279,7 +279,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
                                 to.field_c = to.field_c - 1;
                                 var5_int = this.getAttributedPlayerMask(false);
                                 LoginMethodToken.field_g = LoginMethodToken.field_g + 5;
-                                fn.field_j = fn.field_j + 5;
+                                BallClearingBonus.field_j = BallClearingBonus.field_j + 5;
                                 var6 = 0;
                                 statePc = 3;
                                 continue scanLoop1;
@@ -308,7 +308,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
                                         dupTemp$1 = q.field_a[var6];
                                         dupTemp$1.field_g = dupTemp$1.field_g + 1;
                                         LoginMethodToken.field_g = LoginMethodToken.field_g + 3;
-                                        fn.field_j = fn.field_j + 4;
+                                        BallClearingBonus.field_j = BallClearingBonus.field_j + 4;
                                         if (to.field_c == 0) {
                                             statePc = 9;
                                         } else {
@@ -1215,7 +1215,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 8;
           fp.field_a = fp.field_a - 8;
           je.field_j = je.field_j - 4;
-          fn.field_j = fn.field_j - ArchiveNetworkClient.field_l;
+          BallClearingBonus.field_j = BallClearingBonus.field_j - ArchiveNetworkClient.field_l;
           ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1256,7 +1256,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
+          BallClearingBonus.field_j = BallClearingBonus.field_j + ArchiveNetworkClient.field_l;
           ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 20;
           fp.field_a = fp.field_a + 20;
@@ -1284,9 +1284,9 @@ final class Bomb extends FallingTileEntity implements Cloneable {
     }
 
     final static int[] d(int param0, int param1, int param2) {
-        int var3 = rl.sampleFixedPointSine(param1, (byte) -23);
+        int var3 = FirstCrystalTallyStep.sampleFixedPointSine(param1, (byte) -23);
         int var4 = IntrusiveDequeIterator.sampleFixedPointCosine(param1, 500);
-        int var5 = rl.sampleFixedPointSine(param2, (byte) -23);
+        int var5 = FirstCrystalTallyStep.sampleFixedPointSine(param2, (byte) -23);
         int var6 = IntrusiveDequeIterator.sampleFixedPointCosine(param2, 500);
         if (param0 > -64) {
           field_y = (String) null;
@@ -1359,7 +1359,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
         try {
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l + 1;
           var6_int = -110 / ((73 - param4) / 42);
-          fn.field_j = fn.field_j - ScrollArrowButton.field_j;
+          BallClearingBonus.field_j = BallClearingBonus.field_j - ScrollArrowButton.field_j;
           this.field_B = true;
           this.copyTileAttribution((byte) 123, param3);
           return (PuzzleTile) (this);

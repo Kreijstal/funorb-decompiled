@@ -47,11 +47,11 @@ abstract class FrameTimer {
         try {
           ContentTransitionDialog.field_U = param1;
           dj.field_t = true;
-          SectorCacheStore.field_a = new ProgressMessageDialog(qe.field_g, mo.field_m, param0, ne.field_d, ContentTransitionDialog.field_U);
+          SectorCacheStore.field_a = new ProgressMessageDialog(LastCrystalBonus.field_g, DelayedIncomingPacket.field_m, param0, ne.field_d, ContentTransitionDialog.field_U);
           if (param2 != -13) {
             field_a = (String) null;
           }
-          qe.field_g.showDialog(-3264, SectorCacheStore.field_a);
+          LastCrystalBonus.field_g.showDialog(-3264, SectorCacheStore.field_a);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ke.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
@@ -74,7 +74,7 @@ abstract class FrameTimer {
           return -69;
         }
         if (0L < var4) {
-          fh.sleepMillis(true, var4);
+          SpiderClearingBonus.sleepMillis(true, var4);
         }
         return this.advanceTicks(param0, param1 ^ 18);
     }
@@ -108,10 +108,10 @@ abstract class FrameTimer {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          pi var13 = null;
+          ReflectionCheckRequest var13 = null;
           Object var16 = null;
           java.lang.reflect.Field var16_ref = null;
-          pi var17 = null;
+          ReflectionCheckRequest var17 = null;
           Object var18 = null;
           Object var19 = null;
           java.lang.reflect.Field var20 = null;
@@ -130,7 +130,7 @@ abstract class FrameTimer {
           var23 = null;
           var12 = CrazyCrystals.field_B;
           try {
-            var13 = (pi) (hc.field_b.beginForward(param1 + 41202));
+            var13 = (ReflectionCheckRequest) (hc.field_b.beginForward(param1 + 41202));
             var17 = var13;
             if (var17 == null) {
               return;

@@ -12,7 +12,7 @@ class EditableTextField extends InteractiveWidget {
     private int field_I;
     private boolean field_M;
     private long field_K;
-    static mk field_F;
+    static GameConnectionStage field_F;
     static SpatialSoundEffect field_B;
     static int[] field_J;
     static RgbSprite field_E;
@@ -80,7 +80,7 @@ class EditableTextField extends InteractiveWidget {
           Exception var2_ref = null;
           try {
             if (param0 < 59) {
-              field_F = (mk) null;
+              field_F = (GameConnectionStage) null;
             }
             var2 = (String) (java.awt.Toolkit.getDefaultToolkit().getSystemClipboard().getContents((Object) null).getTransferData(java.awt.datatransfer.DataFlavor.stringFlavor));
             this.deleteSelection(0);
@@ -514,10 +514,10 @@ class EditableTextField extends InteractiveWidget {
         RuntimeException decompiledCaughtException = null;
         var2 = CrazyCrystals.field_B;
         try {
-          qe.field_g.processPointerInput(PositionedTileEntity.field_r, false, true, cn.field_a);
-          qe.field_g.advanceDialogs(false);
+          LastCrystalBonus.field_g.processPointerInput(PositionedTileEntity.field_r, false, true, cn.field_a);
+          LastCrystalBonus.field_g.advanceDialogs(false);
           while (ge.b(-31)) {
-            qe.field_g.processKeyInput(WallTile.field_q, false, LaserHubTile.field_p);
+            LastCrystalBonus.field_g.processKeyInput(WallTile.field_q, false, LaserHubTile.field_p);
           }
           if (MusicPatchNode.field_g != -1) {
             var1_int = MusicPatchNode.field_g;
@@ -710,7 +710,7 @@ class EditableTextField extends InteractiveWidget {
         this.field_O = -1;
         this.field_M = false;
         try {
-          this.field_i = pi.field_j.field_q;
+          this.field_i = ReflectionCheckRequest.field_j.field_q;
           this.field_I = param2;
           this.setText(true, -115, param0);
           this.field_G = true;
@@ -722,7 +722,7 @@ class EditableTextField extends InteractiveWidget {
 
     static {
         field_Q = new String[]{"All scores", "My scores", "Best each"};
-        field_F = new mk();
+        field_F = new GameConnectionStage();
         field_J = new int[1024];
     }
 }

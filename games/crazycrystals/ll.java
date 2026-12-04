@@ -6,11 +6,11 @@ import java.util.*;
 final class ll {
     static String field_a;
 
-    final static boolean a(ce param0, int param1, ce param2) {
+    final static boolean a(ContactListEntry param0, int param1, ContactListEntry param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
-        ce var5 = null;
+        ContactListEntry var5 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -20,8 +20,8 @@ final class ll {
         var4 = CrazyCrystals.field_B;
         try {
           if (param1 != 0) {
-            var5 = (ce) null;
-            ll.a((ce) null, -78, (ce) null);
+            var5 = (ContactListEntry) null;
+            ll.a((ContactListEntry) null, -78, (ContactListEntry) null);
           }
           var3_int = -param2.field_db + param0.field_db;
           if (NameSuggestionsPanel.field_z != param0.field_cb) {
@@ -69,7 +69,7 @@ final class ll {
           int var7 = 0;
           int var8 = 0;
           int var9 = 0;
-          kb var10 = null;
+          CampaignLevel var10 = null;
           int var5Lifetime1;
           var9 = CrazyCrystals.field_B;
           try {
@@ -78,7 +78,7 @@ final class ll {
             if (param0 >= -80) {
               return;
             }
-            TextLineMetrics.field_c = fn.field_j;
+            TextLineMetrics.field_c = BallClearingBonus.field_j;
             LoginPanel.field_I = LoginMethodToken.field_g;
             if (param2) {
               DebouncedFieldValidator.field_a = null;
@@ -88,14 +88,14 @@ final class ll {
                 DebouncedFieldValidator.field_a = null;
               }
             }
-            var10 = (kb) (rc.field_a.elementAt(uo.field_o));
+            var10 = (CampaignLevel) (rc.field_a.elementAt(PlayerExplosionAnimation.field_o));
             ArchiveIndex.field_q = 0;
             ProxyAuthenticationRequiredException.field_d = 0;
             MouseWheelInput.field_b = 0;
             var4 = var10.field_b;
             oe.field_a = new PlayerTileEntity[3];
             ModalDialogHost.field_B = 0;
-            rl.field_h = 0;
+            FirstCrystalTallyStep.field_h = 0;
             ScoreModifierCountStep.field_o = new Vector();
             IntrusiveDequeIterator.field_e = 0;
             SecondaryIntrusiveDeque.field_d = 0;
@@ -107,7 +107,7 @@ final class ll {
             var7 = (var6 - 2) / 2 + 4;
             w.field_f = var7;
             var8 = 4 + (var5Lifetime1 - 2) / 2;
-            ia.field_i = var8;
+            MostCrystalsBonus.field_i = var8;
             WidgetStateStyle.field_d = 0;
             to.field_c = 0;
             BoundedRandomAccessFile.field_e = 0;
@@ -116,21 +116,21 @@ final class ll {
             AccountNameAvailabilityValidator.a(var8, -8383, var7, IntrusiveDequeIterator.field_d);
             if (null == SpiderRevealStep.field_q ||
               !SpiderRevealStep.field_q.equals(hf.field_b[var10.field_d])) {
-              um.a(FloatingScoreLabel.field_j[var10.field_d], hf.field_b[var10.field_d], (byte) 80);
+              SecondCrystalTallyStep.setBoardMusicTrack(FloatingScoreLabel.field_j[var10.field_d], hf.field_b[var10.field_d], (byte) 80);
             }
             ResizableModalDialog.field_O = 0;
             ConfirmedEmailAvailabilityValidator.field_l = TileInspectionEntry.calculateBoardOverviewCamera(45, var8, var7);
             if (!param1) {
               cn.field_d = null;
               td.field_c = null;
-              EmailLoginCredentials.field_i = ce.b((byte) -126);
+              EmailLoginCredentials.field_i = ContactListEntry.computePlayerCameraTarget((byte) -126);
               if (EmailLoginCredentials.field_i == null) {
                 EmailLoginCredentials.field_i = ConfirmedEmailAvailabilityValidator.field_l;
               }
             } else {
               cn.field_d = ConfirmedEmailAvailabilityValidator.field_l;
               EmailLoginCredentials.field_i = ConfirmedEmailAvailabilityValidator.field_l;
-              td.field_c = ce.b((byte) -125);
+              td.field_c = ContactListEntry.computePlayerCameraTarget((byte) -125);
               if (null != td.field_c) {
                 AchievementSubmission.field_j = -60;
                 Spider.i(22075);
@@ -143,7 +143,7 @@ final class ll {
             CipherPacketBuffer.field_k[2] = 0;
             CipherPacketBuffer.field_k[1] = 0;
             qp.field_f = false;
-            mo.field_f = 0;
+            DelayedIncomingPacket.field_f = 0;
             ProxyAuthenticationRequiredException.field_c = 0;
             CipherPacketBuffer.field_k[0] = 32;
             return;

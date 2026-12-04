@@ -57,7 +57,7 @@ final class WallTile extends bo implements Cloneable {
             for (var11 = param6; var11 < param2; var11++) {
               var12 = wp.field_d[var11];
               if (!param3) {
-                stackIn_23_0 = jk.field_g[var12];
+                stackIn_23_0 = PlayerSparkBurstAnimation.field_g[var12];
               } else {
                 stackIn_23_0 = TextMenuButton.field_l[var12];
               }
@@ -109,9 +109,9 @@ final class WallTile extends bo implements Cloneable {
           }
           if (24 == param1 &&
             param2 == 24) {
-            le.field_g[this.field_u][var7].draw(param4, param5 - param2);
+            FirstTryBonus.field_g[this.field_u][var7].draw(param4, param5 - param2);
           } else {
-            le.field_g[this.field_u][var7].drawScaled(param4, param5 - param2, param1 * 2, 3 * param2);
+            FirstTryBonus.field_g[this.field_u][var7].drawScaled(param4, param5 - param2, param1 * 2, 3 * param2);
           }
         }
         var7Lifetime1 = 74 / ((param0 - 74) / 41);
@@ -162,7 +162,7 @@ final class WallTile extends bo implements Cloneable {
         }
         if (this.field_u >= 0 && this.field_u < 4 &&
           this.field_s == 0) {
-          var3 = le.field_g[this.field_u].length - 10;
+          var3 = FirstTryBonus.field_g[this.field_u].length - 10;
           var4 = (int)(3.0 * ((double)var3 * Math.random()));
           if (var4 >= 0 &&
             var4 < var3) {

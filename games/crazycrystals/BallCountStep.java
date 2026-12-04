@@ -4,7 +4,7 @@
 import java.io.*;
 import java.util.*;
 
-final class BallCountStep extends nf {
+final class BallCountStep extends BallTallyStep {
     private int field_h;
     private int field_k;
     static PcmSample field_i;
@@ -80,12 +80,12 @@ final class BallCountStep extends nf {
                 ModalDialogHost.field_z[0] = WeightedLruCache.readCampaignLevels(0, (InputStream) ((Object) new ByteArrayInputStream(BombClearingBonus.field_k.getFileByName(7693, "tutorial.ccl", ""))), qp.field_g);
                 SecondaryIntrusiveHashTable.resetFrameTimingHistory(125);
               }
-              if (mo.field_l > 0) {
+              if (DelayedIncomingPacket.field_l > 0) {
                 if (null == ModalDialogHost.field_z[2]) {
-                  if (pd.field_f == null) {
-                    pd.field_f = w.queueCampaignKeyRequest(param0 + 9762, 0, 2, 5);
+                  if (KeyTallyStep.field_f == null) {
+                    KeyTallyStep.field_f = w.queueCampaignKeyRequest(param0 + 9762, 0, 2, 5);
                   }
-                  var7 = pd.field_f.field_j;
+                  var7 = KeyTallyStep.field_f.field_j;
                   var6 = var7;
                   var5 = var6;
                   var1 = var5;
@@ -96,7 +96,7 @@ final class BallCountStep extends nf {
                   ModalDialogHost.field_z[2] = WeightedLruCache.readCampaignLevels(0, (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "puzzle2p.ccl", ""))), GameCanvas.field_e);
                   ModalDialogHost.field_z[3] = WeightedLruCache.readCampaignLevels(param0 + 9762, (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "puzzle3p.ccl", ""))), ArchiveIndex.field_c);
                   ModalDialogHost.field_z[4] = WeightedLruCache.readCampaignLevels(0, (InputStream) ((Object) new ByteArrayInputStream(LoginCredentials.field_g.getFileByNameWithKeys(false, var7, "arcade1p.ccl", ""))), FloatingScoreLabel.field_k);
-                  pd.field_f = null;
+                  KeyTallyStep.field_f = null;
                   LoginCredentials.field_g = null;
                   SecondaryIntrusiveHashTable.resetFrameTimingHistory(105);
                 }
@@ -115,9 +115,9 @@ final class BallCountStep extends nf {
             if (!jc.field_b &&
               !rc.isOfflinePlayActive(-39)) {
               if (null == InteractiveWidget.field_u) {
-                InteractiveWidget.field_u = new pp[5];
+                InteractiveWidget.field_u = new CampaignProgressRequest[5];
                 for (var1_int = 0; var1_int < 5; var1_int++) {
-                  InteractiveWidget.field_u[var1_int] = PositionedTileEntity.a(var1_int, 1, (byte) 65, 5);
+                  InteractiveWidget.field_u[var1_int] = PositionedTileEntity.queueCampaignProgressRequest(var1_int, 1, (byte) 65, 5);
                 }
               }
               var1_intLifetime1 = 1;
@@ -128,7 +128,7 @@ final class BallCountStep extends nf {
                     var3 = InteractiveWidget.field_u[var2].field_g[0] - FrameTimer.field_b[var2];
                     MusicPatchPcmStream.field_n = MusicPatchPcmStream.field_n - var3;
                     LabeledWidgetContainer.field_F = LabeledWidgetContainer.field_F - 2 * var3;
-                    sm.field_f = sm.field_f - var3 * 2;
+                    AdvanceLevelAfterTallyPhase.field_f = AdvanceLevelAfterTallyPhase.field_f - var3 * 2;
                     FrameTimer.field_b[var2] = InteractiveWidget.field_u[var2].field_g[0];
                   }
                   InteractiveWidget.field_u[var2] = null;
@@ -190,7 +190,7 @@ final class BallCountStep extends nf {
           field_j = false;
         }
         while (param2 > param3) {
-          pd.field_g[param1] = pd.field_g[param1] + (q.field_a[LaserBeamTile.field_n[param1]].getResultFlag((byte) 92, param3) ? 50 : 25);
+          KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + (q.field_a[LaserBeamTile.field_n[param1]].getResultFlag((byte) 92, param3) ? 50 : 25);
           param3++;
         }
     }

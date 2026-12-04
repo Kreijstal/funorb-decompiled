@@ -11,7 +11,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
         if (param0 != -90) {
           return (ResultScenePhase) null;
         }
-        return (ResultScenePhase) ((Object) new fe(this.field_f));
+        return (ResultScenePhase) ((Object) new FadeOutTallyBoardPhase(this.field_f));
     }
 
     final static boolean hasStatsButtonMarker(java.applet.Applet param0, int param1) {
@@ -82,7 +82,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
           this.field_f = (LevelLostScene) null;
         }
         jj.field_b = 0;
-        return (ResultScenePhase) ((Object) new o(30, new fe(this.field_f)));
+        return (ResultScenePhase) ((Object) new DelayedGamePhase(30, new FadeOutTallyBoardPhase(this.field_f)));
     }
 
     final static uf decodePuzzleLaunch(int param0, boolean param1) {

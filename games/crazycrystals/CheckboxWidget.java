@@ -2,9 +2,9 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class CheckboxWidget extends InteractiveWidget {
-    static mk field_F;
+    static GameConnectionStage field_F;
     static int field_H;
-    static wh field_C;
+    static LoginRequestType field_C;
     static int field_D;
     static String field_G;
 
@@ -15,7 +15,7 @@ final class CheckboxWidget extends InteractiveWidget {
         DialogMessagePane.field_z = true;
         CheckboxRenderer.a(false, 1);
         if (param0 >= -36) {
-          field_C = (wh) null;
+          field_C = (LoginRequestType) null;
         }
         hp.field_s = 0;
     }
@@ -56,7 +56,7 @@ final class CheckboxWidget extends InteractiveWidget {
           StandardContentDialog.field_cb = VorbisSample.loadByName(param2, "initialset", "crystal2-disappear").decodeAllToPcm();
           cf.field_d = VorbisSample.loadByName(param2, "initialset", "ball-disappear").decodeAllToPcm();
           HoleTile.field_l = VorbisSample.loadByName(param2, "initialset", "key-disappear").decodeAllToPcm();
-          rd.field_i = VorbisSample.loadByName(param2, "initialset", "spider-disappear").decodeAllToPcm();
+          SpiderTallyStep.field_i = VorbisSample.loadByName(param2, "initialset", "spider-disappear").decodeAllToPcm();
           if (param1 < 22) {
             field_D = -59;
           }
@@ -97,9 +97,9 @@ final class CheckboxWidget extends InteractiveWidget {
     }
 
     private CheckboxWidget(String param0, WidgetEventListener param1) {
-        this(param0, pi.field_j.field_p, param1);
+        this(param0, ReflectionCheckRequest.field_j.field_p, param1);
         try {
-          this.field_i = pi.field_j.field_i;
+          this.field_i = ReflectionCheckRequest.field_j.field_i;
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "of.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -126,15 +126,15 @@ final class CheckboxWidget extends InteractiveWidget {
     private CheckboxWidget(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
-          this.field_i = pi.field_j.field_i;
+          this.field_i = ReflectionCheckRequest.field_j.field_i;
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "of.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
     static {
-        field_F = new mk();
+        field_F = new GameConnectionStage();
         field_G = "'<%1>' levels complete<br><col=<%0>>Proceeding to Bonus Levels";
-        field_C = new wh(3);
+        field_C = new LoginRequestType(3);
     }
 }

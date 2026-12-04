@@ -42,7 +42,7 @@ final class ge {
     }
 
     final static void a(byte param0) {
-        TeleportTile.setAppletStartupMarker(1148, le.b((byte) -20));
+        TeleportTile.setAppletStartupMarker(1148, FirstTryBonus.getActiveApplet((byte) -20));
         if (param0 > -3) {
           ge.a((byte) -27);
         }

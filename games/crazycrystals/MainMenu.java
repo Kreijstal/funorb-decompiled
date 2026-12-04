@@ -75,7 +75,7 @@ final class MainMenu extends FrontendMenu {
           var3.draw(20, var4 + this.field_q);
           var5 = 56 + this.field_q;
           if (0 != SecondCrystalRevealStep.field_g &&
-            o.field_h.equals("top")) {
+            DelayedGamePhase.field_h.equals("top")) {
             var5 = -8 + this.field_q;
           }
           SecondaryIntrusiveHashTable.field_i[0][this.field_m].drawScaled(-46 + (kf.field_c + 20), var5, 42, 63);
@@ -184,7 +184,7 @@ final class MainMenu extends FrontendMenu {
             }
             if (var2_int == 6 &&
               var3Lifetime1 != StrongCacheEntry.field_r) {
-              ia.a(-658435066, var3Lifetime1);
+              MostCrystalsBonus.setMusicVolume(-658435066, var3Lifetime1);
             }
           } else {
             if (5 == var2_int &&
@@ -195,26 +195,26 @@ final class MainMenu extends FrontendMenu {
           if (var2_int == 6 &&
             this.field_b.isLeftPressed(96) &&
             0 < StrongCacheEntry.field_r) {
-            ia.a(-658435066, -8 + StrongCacheEntry.field_r);
+            MostCrystalsBonus.setMusicVolume(-658435066, -8 + StrongCacheEntry.field_r);
           }
           if (var2_int == 6 &&
             this.field_b.isRightPressed(77) &&
             StrongCacheEntry.field_r < 64) {
-            ia.a(-658435066, 8 + StrongCacheEntry.field_r);
+            MostCrystalsBonus.setMusicVolume(-658435066, 8 + StrongCacheEntry.field_r);
           }
           if (var2_int == 6 &&
             this.field_b.isHomePressed(true) &&
             StrongCacheEntry.field_r > 0) {
-            ia.a(-658435066, 0);
+            MostCrystalsBonus.setMusicVolume(-658435066, 0);
           }
           if (var2_int == 6 &&
             this.field_b.isEndPressed(-19741) &&
             StrongCacheEntry.field_r < 64) {
-            ia.a(-658435066, 64);
+            MostCrystalsBonus.setMusicVolume(-658435066, 64);
           }
           if (var2_int == 7 &&
             this.field_b.isClickOrConfirmRequested(true)) {
-            qc.a(this.field_b.field_i, 0);
+            BombTallyStep.a(this.field_b.field_i, 0);
             this.field_b.resetPointerSelection(-1, true, -1);
             return true;
           }
@@ -238,7 +238,7 @@ final class MainMenu extends FrontendMenu {
               return false;
             }
             q.a(false);
-            AnimatedScoreTallyPhase.openQuitPage(le.b((byte) -20), 19);
+            AnimatedScoreTallyPhase.openQuitPage(FirstTryBonus.getActiveApplet((byte) -20), 19);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -657,7 +657,7 @@ final class MainMenu extends FrontendMenu {
           this.field_e[10] = 78;
           var15[9] = 78;
           var16[8] = 78;
-          um.a(128, "menu", (byte) 77);
+          SecondCrystalTallyStep.setBoardMusicTrack(128, "menu", (byte) 77);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

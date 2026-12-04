@@ -58,20 +58,20 @@ final class HoleTile extends PuzzleTile implements Cloneable {
           kj.field_a[this.field_i].drawScaled(param5, param4, 2 * param2, param0 * 2);
           if (null != this.field_j) {
             this.field_j.drawEntityInHole(param0, param5, param2, param4, true);
-            qc.field_f[this.field_i].drawScaled(param5, param4, 2 * param2, 2 * param0);
+            BombTallyStep.field_f[this.field_i].drawScaled(param5, param4, 2 * param2, 2 * param0);
           }
         } else {
           if (param0 == 24) {
             kj.field_a[this.field_i].drawOpaque(param5, param4);
             if (null != this.field_j) {
               this.field_j.drawEntityInHole(param0, param5, param2, param4, true);
-              qc.field_f[this.field_i].draw(param5, param4);
+              BombTallyStep.field_f[this.field_i].draw(param5, param4);
             }
           } else {
             kj.field_a[this.field_i].drawScaled(param5, param4, 2 * param2, param0 * 2);
             if (null != this.field_j) {
               this.field_j.drawEntityInHole(param0, param5, param2, param4, true);
-              qc.field_f[this.field_i].drawScaled(param5, param4, 2 * param2, 2 * param0);
+              BombTallyStep.field_f[this.field_i].drawScaled(param5, param4, 2 * param2, 2 * param0);
             }
           }
         }
@@ -168,7 +168,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
           ne.field_e.bindAsRenderTarget();
           var2.drawOpaque(0, -EarthTile.field_p.field_u);
           ne.field_e.field_t = EarthTile.field_p.field_u;
-          lg.a(1);
+          QuickChatPhraseRepository.a(1);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "de.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

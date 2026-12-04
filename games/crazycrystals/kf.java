@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class kf {
-    static mk field_b;
+    static GameConnectionStage field_b;
     static int field_c;
     static int[] field_d;
     static int[] field_a;
@@ -33,7 +33,7 @@ final class kf {
 
     static {
         int var0 = 0;
-        field_b = new mk();
+        field_b = new GameConnectionStage();
         field_g = false;
         field_e = new int[17];
         for (var0 = 0; var0 < 17; var0++) {

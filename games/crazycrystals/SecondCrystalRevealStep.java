@@ -3,10 +3,10 @@
  */
 import java.util.*;
 
-final class SecondCrystalRevealStep extends um {
+final class SecondCrystalRevealStep extends SecondCrystalTallyStep {
     private int field_h;
     private int field_i;
-    static mk field_j;
+    static GameConnectionStage field_j;
     static int field_g;
     static ArchiveLoadingProgress field_k;
 
@@ -93,7 +93,7 @@ final class SecondCrystalRevealStep extends um {
     final static boolean a(boolean param0) {
         if (!param0) {
           SecondCrystalRevealStep.clearStaticReferences(false);
-          if (ModalDialogHost.field_z[0 >= mo.field_l ? 1 : 2] == null) {
+          if (ModalDialogHost.field_z[0 >= DelayedIncomingPacket.field_l ? 1 : 2] == null) {
             return false;
           }
           if (!jc.field_b) {
@@ -104,7 +104,7 @@ final class SecondCrystalRevealStep extends um {
           }
           return true;
         }
-        if (ModalDialogHost.field_z[0 >= mo.field_l ? 1 : 2] == null) {
+        if (ModalDialogHost.field_z[0 >= DelayedIncomingPacket.field_l ? 1 : 2] == null) {
           return false;
         }
         if (jc.field_b) {
@@ -144,6 +144,6 @@ final class SecondCrystalRevealStep extends um {
     }
 
     static {
-        field_j = new mk();
+        field_j = new GameConnectionStage();
     }
 }

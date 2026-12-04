@@ -65,7 +65,7 @@ final class EarthTile extends bo implements Cloneable {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          fn.field_j = fn.field_j - 3;
+          BallClearingBonus.field_j = BallClearingBonus.field_j - 3;
           if (param4 > -87) {
             this.onEntityEnteringTile(-12, (PositionedTileEntity) null, -116, -77, (byte) 28, -29, (PuzzleTile[][]) null);
           }

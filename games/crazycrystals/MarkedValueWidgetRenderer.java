@@ -84,7 +84,7 @@ final class MarkedValueWidgetRenderer implements WidgetRenderer {
 
     final static void a(int param0, RgbSprite[] param1, int param2, int param3, int param4, int param5, int param6) {
         try {
-          qc.a(param0, param6, param3, param1, param5, param2, param4);
+          BombTallyStep.a(param0, param6, param3, param1, param5, param2, param4);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "ip.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }

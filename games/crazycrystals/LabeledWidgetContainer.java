@@ -48,9 +48,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
           }
           if (null == StickyBall.field_u) {
             StickyBall.field_u = new int[2 * param0];
-            if (jk.field_g == null ||
-              !(param0 <= jk.field_g.length)) {
-              jk.field_g = new int[2 * param0];
+            if (PlayerSparkBurstAnimation.field_g == null ||
+              !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
+              PlayerSparkBurstAnimation.field_g = new int[2 * param0];
             }
             if (wp.field_d == null ||
               !(wp.field_d.length >= param1 + param0)) {
@@ -62,9 +62,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
           } else {
             if (StickyBall.field_u.length >= param0) {
-              if (jk.field_g == null ||
-                !(param0 <= jk.field_g.length)) {
-                jk.field_g = new int[2 * param0];
+              if (PlayerSparkBurstAnimation.field_g == null ||
+                !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
+                PlayerSparkBurstAnimation.field_g = new int[2 * param0];
               }
               if (wp.field_d == null ||
                 !(wp.field_d.length >= param1 + param0)) {
@@ -76,9 +76,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               }
             } else {
               StickyBall.field_u = new int[2 * param0];
-              if (jk.field_g == null ||
-                !(param0 <= jk.field_g.length)) {
-                jk.field_g = new int[2 * param0];
+              if (PlayerSparkBurstAnimation.field_g == null ||
+                !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
+                PlayerSparkBurstAnimation.field_g = new int[2 * param0];
               }
               if (wp.field_d == null ||
                 !(wp.field_d.length >= param1 + param0)) {
@@ -109,9 +109,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
             if (null == StickyBall.field_u) {
               StickyBall.field_u = new int[2 * param0];
-              if (jk.field_g == null ||
-                !(param0 <= jk.field_g.length)) {
-                jk.field_g = new int[2 * param0];
+              if (PlayerSparkBurstAnimation.field_g == null ||
+                !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
+                PlayerSparkBurstAnimation.field_g = new int[2 * param0];
               }
               if (wp.field_d == null ||
                 !(wp.field_d.length >= param1 + param0)) {
@@ -123,9 +123,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               }
             } else {
               if (StickyBall.field_u.length >= param0) {
-                if (jk.field_g == null ||
-                  !(param0 <= jk.field_g.length)) {
-                  jk.field_g = new int[2 * param0];
+                if (PlayerSparkBurstAnimation.field_g == null ||
+                  !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
+                  PlayerSparkBurstAnimation.field_g = new int[2 * param0];
                 }
                 if (wp.field_d == null ||
                   !(wp.field_d.length >= param1 + param0)) {
@@ -137,9 +137,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 }
               } else {
                 StickyBall.field_u = new int[2 * param0];
-                if (jk.field_g == null ||
-                  !(param0 <= jk.field_g.length)) {
-                  jk.field_g = new int[2 * param0];
+                if (PlayerSparkBurstAnimation.field_g == null ||
+                  !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
+                  PlayerSparkBurstAnimation.field_g = new int[2 * param0];
                 }
                 if (wp.field_d == null ||
                   !(wp.field_d.length >= param1 + param0)) {
@@ -170,9 +170,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             }
             if (null == StickyBall.field_u) {
               StickyBall.field_u = new int[2 * param0];
-              if (jk.field_g == null ||
-                !(param0 <= jk.field_g.length)) {
-                jk.field_g = new int[2 * param0];
+              if (PlayerSparkBurstAnimation.field_g == null ||
+                !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
+                PlayerSparkBurstAnimation.field_g = new int[2 * param0];
               }
               if (wp.field_d == null ||
                 !(wp.field_d.length >= param1 + param0)) {
@@ -187,9 +187,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               }
             } else {
               if (StickyBall.field_u.length >= param0) {
-                if (jk.field_g == null ||
-                  !(param0 <= jk.field_g.length)) {
-                  jk.field_g = new int[2 * param0];
+                if (PlayerSparkBurstAnimation.field_g == null ||
+                  !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
+                  PlayerSparkBurstAnimation.field_g = new int[2 * param0];
                 }
                 if (wp.field_d == null ||
                   !(wp.field_d.length >= param1 + param0)) {
@@ -201,9 +201,9 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
                 }
               } else {
                 StickyBall.field_u = new int[2 * param0];
-                if (jk.field_g == null ||
-                  !(param0 <= jk.field_g.length)) {
-                  jk.field_g = new int[2 * param0];
+                if (PlayerSparkBurstAnimation.field_g == null ||
+                  !(param0 <= PlayerSparkBurstAnimation.field_g.length)) {
+                  PlayerSparkBurstAnimation.field_g = new int[2 * param0];
                 }
                 if (wp.field_d == null) {
                   wp.field_d = new int[(param0 + param1) * 2];
@@ -234,8 +234,8 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
         }
         GuestPlayConfirmationForm.field_F = 2147483647;
         SecondaryNodeDeque.field_c = 0;
-        em.field_i = -2147483648;
-        uo.field_m = -2147483648;
+        PlayerElectrocutionAnimation.field_i = -2147483648;
+        PlayerExplosionAnimation.field_m = -2147483648;
         ResourceArchive.field_i = 2147483647;
     }
 

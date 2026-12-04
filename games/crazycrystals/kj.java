@@ -19,7 +19,7 @@ final class kj {
     final static void a(byte param0) {
         bp.field_b = null;
         HighscoreCategoryMenu.field_l = null;
-        pd.field_g = null;
+        KeyTallyStep.field_g = null;
         LevelLostScene.field_i = null;
         WeightedCacheEntry.field_l = null;
         TextHotspotBounds.field_m = null;

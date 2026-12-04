@@ -35,7 +35,7 @@ abstract class FrontendMenu {
         this.field_b = new MenuSelectionInput(param0);
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendCampaignKeyRequests(int param0, int param1) {
         int var3 = 0;
         CampaignKeyRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
@@ -44,7 +44,7 @@ abstract class FrontendMenu {
         try {
           var4 = (CampaignKeyRequest) (hd.field_c.beginForward(32073));
           if (param1 > -81) {
-            FrontendMenu.a(106, 48);
+            FrontendMenu.resendCampaignKeyRequests(106, 48);
           }
           while (var4 != null) {
             DropTargetWidgetContainer.writeCampaignKeyRequest((byte) 105, param0, var4);
@@ -76,7 +76,7 @@ abstract class FrontendMenu {
           PlayerTileEntity.detachCanvasInputListeners(-65, DialogMessagePane.field_D);
         }
         KeyboardInputHandler.a(-1);
-        ub.b(0);
+        ClientContextException.b(0);
         IntrusiveNodeHashTable.a((byte) -127);
         if (WeightedLruCache.hasReadyGameConnection(0)) {
           tp.field_f.writeCipheredByte(8, 1);
@@ -92,7 +92,7 @@ abstract class FrontendMenu {
         var5 = CrazyCrystals.field_B;
         var3 = -1;
         if (param1 != -13880) {
-          FrontendMenu.a(-19, 34, 105);
+          FrontendMenu.positiveRemainder(-19, 34, 105);
         }
         for (var4 = 0; this.field_d.length > var4; var4++) {
           if (null != this.field_d[var4] &&
@@ -103,7 +103,7 @@ abstract class FrontendMenu {
         this.field_b.resetPointerSelection(param1 ^ 13879, param0, var3);
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int positiveRemainder(int param0, int param1, int param2) {
         int var3 = -1 + param0 & param1 >> 31;
         int var4 = 54 / ((param2 - 42) / 39);
         return ((param1 >>> 31) + param1) % param0 + var3;

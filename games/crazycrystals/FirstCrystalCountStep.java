@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class FirstCrystalCountStep extends rl {
+final class FirstCrystalCountStep extends FirstCrystalTallyStep {
     static int[] field_l;
     static RgbSprite field_k;
     static int field_j;
@@ -59,7 +59,7 @@ final class FirstCrystalCountStep extends rl {
     }
 
     final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
-        pd.field_g[param1] = pd.field_g[param1] + 10 * param2;
+        KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + 10 * param2;
         if (!param0) {
           FirstCrystalCountStep.b(43, -88);
         }

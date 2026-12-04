@@ -12,7 +12,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           ResourceArchive var4 = (ResourceArchive) null;
           CrystalTile.loadArchiveSpriteArray(false, -77, (ResourceArchive) null, -90);
           if (!param1) {
-            fn.field_j = fn.field_j - ArchiveNetworkClient.field_l;
+            BallClearingBonus.field_j = BallClearingBonus.field_j - ArchiveNetworkClient.field_l;
             ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
             gm.field_c[this.field_n] = gm.field_c[this.field_n] + 1;
             return;
@@ -20,7 +20,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           return;
         }
         if (!param1) {
-          fn.field_j = fn.field_j - ArchiveNetworkClient.field_l;
+          BallClearingBonus.field_j = BallClearingBonus.field_j - ArchiveNetworkClient.field_l;
           ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
           gm.field_c[this.field_n] = gm.field_c[this.field_n] + 1;
           return;
@@ -165,9 +165,9 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
           LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
           if (PlayerLevelStatistics.field_a &&
-            1 == uo.field_o &&
+            1 == PlayerExplosionAnimation.field_o &&
             param5 + param2 == 6 + w.field_f &&
-            9 + ia.field_i == param3 + param0) {
+            9 + MostCrystalsBonus.field_i == param3 + param0) {
             ProxyAuthenticationRequiredException.field_c = 1;
           }
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 16;
@@ -178,7 +178,7 @@ final class CrystalTile extends TileOverlay implements Cloneable {
           fp.field_a = fp.field_a - 16;
           je.field_j = je.field_j - 8;
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
-          fn.field_j = fn.field_j + ScrollArrowButton.field_j;
+          BallClearingBonus.field_j = BallClearingBonus.field_j + ScrollArrowButton.field_j;
           CampaignKeyRequest.field_i[this.field_n].accumulateSpatialSound(128, 12 * (param5 + param2), 12 * (param3 + param0), 0, (byte) -111);
           gm.field_c[this.field_n] = gm.field_c[this.field_n] - 1;
           var10 = (PlayerTileEntity) (param1);
@@ -187,16 +187,16 @@ final class CrystalTile extends TileOverlay implements Cloneable {
             dupTemp$0 = q.field_a[var10.field_u].field_e;
             dupTemp$0[this.field_n] = dupTemp$0[this.field_n] + 1;
             if (IntrusiveDequeIterator.field_e > MouseWheelInput.field_b) {
-              rl.field_h = 1 << var11.field_u;
+              FirstCrystalTallyStep.field_h = 1 << var11.field_u;
               MouseWheelInput.field_b = IntrusiveDequeIterator.field_e;
             } else {
-              rl.field_h = rl.field_h | 1 << var11.field_u;
+              FirstCrystalTallyStep.field_h = FirstCrystalTallyStep.field_h | 1 << var11.field_u;
             }
             if (this.field_n == 0) {
-              fn.field_j = fn.field_j + 60;
+              BallClearingBonus.field_j = BallClearingBonus.field_j + 60;
               LoginMethodToken.field_g = LoginMethodToken.field_g + 50;
             } else {
-              fn.field_j = fn.field_j + 800;
+              BallClearingBonus.field_j = BallClearingBonus.field_j + 800;
               LoginMethodToken.field_g = LoginMethodToken.field_g + 700;
             }
           }

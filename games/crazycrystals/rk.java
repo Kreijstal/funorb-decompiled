@@ -20,8 +20,8 @@ final class rk {
           if (param1 != 3928) {
             field_b = -46;
           }
-          if (uo.field_i != null) {
-            uo.field_i.field_L.setNameSuggestions(args, 0);
+          if (PlayerExplosionAnimation.field_i != null) {
+            PlayerExplosionAnimation.field_i.field_L.setNameSuggestions(args, 0);
           }
           if (TileScoreTallyStep.field_d == null) {
             return;

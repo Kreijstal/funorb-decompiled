@@ -11,11 +11,11 @@ final class hc {
           ModalDialog.field_D.disposeResultScene(-1);
           ModalDialog.field_D = null;
         }
-        fn.field_j = TextLineMetrics.field_c;
+        BallClearingBonus.field_j = TextLineMetrics.field_c;
         ScrollArrowButton.field_j = df.field_c;
         ArchiveNetworkClient.field_l = AccountNameAvailabilityValidator.field_k;
         LoginMethodToken.field_g = LoginPanel.field_I;
-        LevelProgressUpdate.field_h = sm.field_e;
+        LevelProgressUpdate.field_h = AdvanceLevelAfterTallyPhase.field_e;
         WeightedLruCache.field_a = ValidationStatusIcon.field_F;
         fp.field_a = CheckboxRenderer.field_g;
         je.field_j = NameSuggestionsPanel.field_F;

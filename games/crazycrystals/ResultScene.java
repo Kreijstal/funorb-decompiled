@@ -12,7 +12,7 @@ abstract class ResultScene {
           Throwable decompiledCaughtException = null;
           try {
             if (vj.field_b == null) {
-              vj.field_b = gf.field_b.requestDirectSocket(fe.field_j, false, df.field_a);
+              vj.field_b = gf.field_b.requestDirectSocket(FadeOutTallyBoardPhase.field_j, false, df.field_a);
             }
             if (vj.field_b.status == 0) {
               return false;
@@ -69,7 +69,7 @@ abstract class ResultScene {
 
     ResultScene() {
         try {
-          um.a(0, (String) null, (byte) 120);
+          SecondCrystalTallyStep.setBoardMusicTrack(0, (String) null, (byte) 120);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "te.<init>()");
         }

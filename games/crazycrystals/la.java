@@ -75,7 +75,7 @@ final class la {
             uh.field_q = ArchiveRequest.loadNamedRgbSprite("blurbpane", DraggableWidgetContainer.field_H, 10, "benefits");
             SecondCrystalCountStep.field_h = ArchiveRequest.loadNamedRgbSprite("button", DraggableWidgetContainer.field_H, 10, "benefits");
             EditableTextField.field_E = ArchiveRequest.loadNamedRgbSprite("signup_text", DraggableWidgetContainer.field_H, 10, "benefits");
-            el.field_g = ArchiveRequest.loadNamedRgbSprite("menu_text", DraggableWidgetContainer.field_H, 10, "benefits");
+            SingleSequencePlayerAnimation.field_g = ArchiveRequest.loadNamedRgbSprite("menu_text", DraggableWidgetContainer.field_H, 10, "benefits");
             CheckboxRenderer.field_a = ArchiveRequest.loadNamedRgbSprite("button_frame", DraggableWidgetContainer.field_H, 10, "benefits");
             DisplayNameSelectionPanel.field_H = ArchiveRequest.loadNamedRgbSprite("arrow", DraggableWidgetContainer.field_H, 10, "benefits");
             ra.field_c = (BitmapFont) ((Object) hp.a(MusicPatchPcmStream.field_m, 0, "large_font", DraggableWidgetContainer.field_H, "benefits"));
@@ -93,7 +93,7 @@ final class la {
             var12 = new RgbSprite(195, 221);
             var6 = var12.field_l / 2;
             var12.bindAsRenderTarget();
-            ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{ScoreTallyStep.field_b}, qo.field_i, 3), var6, 40, 16777215, -1);
+            ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{ScoreTallyStep.field_b}, SpiderAttackPlayerAnimation.field_i, 3), var6, 40, 16777215, -1);
             SpiderRevealStep.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{ScoreTallyStep.field_b}, fj.field_a, 3), var6, 60, 16777215, -1);
             ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, PlayerTileEntity.field_z, 3), var6, 110, 16777215, -1);
             SpiderRevealStep.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, MirrorTile.field_s, 3), var6, 130, 16777215, -1);
@@ -114,7 +114,7 @@ final class la {
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
             DraggableWidgetContainer.field_H = null;
-            kb.field_a = (SecondCrystalCountStep.field_h.field_u - CheckboxRenderer.field_a.field_u) / 2 + 390;
+            CampaignLevel.field_a = (SecondCrystalCountStep.field_h.field_u - CheckboxRenderer.field_a.field_u) / 2 + 390;
             RadialSelectorWidget.field_F = 231 + (SecondCrystalCountStep.field_h.field_l - CheckboxRenderer.field_a.field_l) / 2;
             CipherPacketBuffer.field_q = 434 + (-CheckboxRenderer.field_a.field_l + SecondCrystalCountStep.field_h.field_l) / 2;
             gf.field_a = (-CheckboxRenderer.field_a.field_u + SecondCrystalCountStep.field_h.field_u) / 2 + 390;
@@ -180,11 +180,11 @@ final class la {
             hb.a(3, var9.field_o, 0, var9.field_n, var9, -42, 1, 0);
             MouseInputHandler.field_c.bindAsRenderTarget();
             var9.draw(0, 0);
-            em.field_m = new RgbSprite(640, 480);
-            em.field_m.bindAsRenderTarget();
-            MouseInputHandler.field_c.drawRotated((MouseInputHandler.field_c.field_n >> 1) + QuickChatParameterType.field_f, (MouseInputHandler.field_c.field_o >> 1) + ProgressDialog.field_U, o.field_f, 4096);
+            PlayerElectrocutionAnimation.field_m = new RgbSprite(640, 480);
+            PlayerElectrocutionAnimation.field_m.bindAsRenderTarget();
+            MouseInputHandler.field_c.drawRotated((MouseInputHandler.field_c.field_n >> 1) + QuickChatParameterType.field_f, (MouseInputHandler.field_c.field_o >> 1) + ProgressDialog.field_U, DelayedGamePhase.field_f, 4096);
             MouseInputHandler.field_c = null;
-            em.field_m.trimTransparentBorders();
+            PlayerElectrocutionAnimation.field_m.trimTransparentBorders();
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
           }
@@ -237,8 +237,8 @@ final class la {
             field_a = (NineSliceFrame) null;
           }
           ArchiveRequest.field_o.draw(0, 0);
-          if (null != em.field_m) {
-            em.field_m.draw(0, 0);
+          if (null != PlayerElectrocutionAnimation.field_m) {
+            PlayerElectrocutionAnimation.field_m.draw(0, 0);
           }
           if (SecondCrystalCountStep.field_h != null &&
             CheckboxRenderer.field_a != null) {
@@ -268,7 +268,7 @@ final class la {
               var1.drawAdditive(1, -1, var2Lifetime4);
               var1.drawAdditive(-1, -1, var2Lifetime4);
             }
-            stackIn_56_0 = kb.field_a;
+            stackIn_56_0 = CampaignLevel.field_a;
             stackIn_56_1 = -1;
             stackIn_57_2 = (AwtRasterBuffer.field_f.field_c == 0);
             FallingTileEntity.a(stackIn_56_0, stackIn_56_1, stackIn_57_2, RadialSelectorWidget.field_F);
@@ -276,7 +276,7 @@ final class la {
           if (null != SecondCrystalCountStep.field_h &&
             null != CheckboxRenderer.field_a) {
             SecondCrystalCountStep.field_h.draw(434, 390);
-            el.field_g.draw(0, 0);
+            SingleSequencePlayerAnimation.field_g.draw(0, 0);
             if (1 == AwtRasterBuffer.field_f.field_c) {
               ne.a(392, SecondCrystalCountStep.field_h.field_l - 4, -122, 64, 436, 7 * SecondCrystalCountStep.field_h.field_u / 12);
             }

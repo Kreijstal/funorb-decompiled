@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SpiderRevealStep extends rd {
+final class SpiderRevealStep extends SpiderTallyStep {
     static int field_n;
     private int field_l;
     static int[] field_j;

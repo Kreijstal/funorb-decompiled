@@ -143,7 +143,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         DebouncedFieldValidator.field_a = null;
         var1 = q.field_a[2].field_i;
         var6 = (String) null;
-        um.a(0, (String) null, (byte) 118);
+        SecondCrystalTallyStep.setBoardMusicTrack(0, (String) null, (byte) 118);
         StandardContentDialog.field_db.stopPlayback((byte) -107);
         field_N.stopPlayback((byte) 64);
         fp.field_c.stopPlayback((byte) 111);
@@ -165,46 +165,46 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         ScoreModifierCountStep.field_o = null;
         var2 = new MainMenu();
         if (FriendlyFirePenalty.field_i) {
-          uo.field_o = uo.field_o + 1;
+          PlayerExplosionAnimation.field_o = PlayerExplosionAnimation.field_o + 1;
         } else {
-          fn.field_j = TextLineMetrics.field_c;
+          BallClearingBonus.field_j = TextLineMetrics.field_c;
           ScrollArrowButton.field_j = df.field_c;
           LoginMethodToken.field_g = field_I;
           ArchiveNetworkClient.field_l = AccountNameAvailabilityValidator.field_k;
         }
         MouseInputHandler.field_b = (FrontendMenu) ((Object) var2);
         var3 = null;
-        var4 = uo.field_o;
-        fn.field_j = fn.field_j + var4;
+        var4 = PlayerExplosionAnimation.field_o;
+        BallClearingBonus.field_j = BallClearingBonus.field_j + var4;
         if (param0 <= 4) {
           LoginPanel.j(-59);
         }
-        if (FrameTimer.field_b[CrystalTile.field_o] >= uo.field_o) {
+        if (FrameTimer.field_b[CrystalTile.field_o] >= PlayerExplosionAnimation.field_o) {
           if (var1 > 0 &&
             CrystalTile.field_o == 1) {
-            ScrollArrowButton.a(-111, 65535, uo.field_o - 1, MusicPatch.field_h, var1, 70, 0);
+            ScrollArrowButton.a(-111, 65535, PlayerExplosionAnimation.field_o - 1, MusicPatch.field_h, var1, 70, 0);
             dupTemp$0 = new HighscoreCategoryMenu(var2, 8, MusicPatchEnvelope.field_h, 0, 70, true);
             var3 = dupTemp$0;
             MouseInputHandler.field_b = (FrontendMenu) ((Object) dupTemp$0);
           }
           if (0 < var1 &&
             4 == CrystalTile.field_o) {
-            ScrollArrowButton.a(-77, 65534, -1 + uo.field_o, MusicPatch.field_h, var1, 25, 1);
+            ScrollArrowButton.a(-77, 65534, -1 + PlayerExplosionAnimation.field_o, MusicPatch.field_h, var1, 25, 1);
             dupTemp$1 = new HighscoreCategoryMenu(var2, 9, PlayerTileEntity.field_G, 1, 25, true);
             var3 = dupTemp$1;
             MouseInputHandler.field_b = (FrontendMenu) ((Object) dupTemp$1);
           }
         }
         if (rc.isOfflinePlayActive(-116) &&
-          uo.field_o > 0 &&
-          uo.field_o <= FrameTimer.field_b[CrystalTile.field_o]) {
+          PlayerExplosionAnimation.field_o > 0 &&
+          PlayerExplosionAnimation.field_o <= FrameTimer.field_b[CrystalTile.field_o]) {
           MouseInputHandler.field_b = (FrontendMenu) ((Object) new ResumeLoginMenu((HighscoreCategoryMenu) (var3), var2));
         } else {
           if (0 != InteractiveWidget.field_y) {
             MouseInputHandler.field_b = (FrontendMenu) ((Object) new GuestAccountMenu((HighscoreCategoryMenu) (var3), var2, true));
           } else {
-            if (mo.field_l == 0 &&
-              uo.field_o > MusicPatch.field_h) {
+            if (DelayedIncomingPacket.field_l == 0 &&
+              PlayerExplosionAnimation.field_o > MusicPatch.field_h) {
               MouseInputHandler.field_b = (FrontendMenu) ((Object) new MembershipBenefitsMenu(var2, true));
             }
           }
@@ -303,19 +303,19 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_j = this.field_j + (5 + var7.textHeight(this.field_B, -40 + this.field_g, var7.field_o));
           }
           var8 = CachedArchiveSource.field_q;
-          var9 = ua.readRememberedLoginMethod(-11662, le.b((byte) -20));
+          var9 = ua.readRememberedLoginMethod(-11662, FirstTryBonus.getActiveApplet((byte) -20));
           if (var9 != gg.field_d) {
             if (var9 == wp.field_c) {
               var8 = to.field_e;
             }
           } else {
-            var8 = ce.field_bb;
+            var8 = ContactListEntry.field_bb;
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.field_j, -20 + this.field_g, 25, this.field_J, false, 80, 3, var7, 16777215, var8);
           var12 = dupTemp$0;
           this.addChild(dupTemp$0, 16);
           this.field_j = this.field_j + (((UiWidget) ((Object) var12)).field_f + 5);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.field_j, -20 + this.field_g, 25, this.field_z, false, 80, 3, var7, 16777215, fh.field_h);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.field_j, -20 + this.field_g, 25, this.field_z, false, 80, 3, var7, 16777215, SpiderClearingBonus.field_h);
           var13 = dupTemp$1;
           this.addChild(dupTemp$1, -127);
           this.field_M.field_l = (WidgetEventListener) (this);

@@ -50,10 +50,10 @@ abstract class bo extends TileOverlay {
           while (true) {
             var3 = param0.requestFullscreenExit(param1, (byte) -116);
             while (0 == var3.status) {
-              fh.sleepMillis(true, 10L);
+              SpiderClearingBonus.sleepMillis(true, 10L);
             }
             if (var3.status != 1) {
-              fh.sleepMillis(true, 100L);
+              SpiderClearingBonus.sleepMillis(true, 100L);
               continue;
             }
             break;

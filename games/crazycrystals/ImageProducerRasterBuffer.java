@@ -8,7 +8,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     private java.awt.image.ImageConsumer field_g;
     private java.awt.image.ColorModel field_j;
     static RgbSprite field_l;
-    static mk field_k;
+    static GameConnectionStage field_k;
     static java.applet.Applet field_i;
 
     final void drawImage(java.awt.Graphics param0, int param1, byte param2, int param3) {
@@ -342,7 +342,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         field_i = null;
         field_l = null;
         if (param0 > -123) {
-          field_k = (mk) null;
+          field_k = (GameConnectionStage) null;
           field_h = null;
           return;
         }
@@ -372,6 +372,6 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
     }
 
     static {
-        field_k = new mk();
+        field_k = new GameConnectionStage();
     }
 }

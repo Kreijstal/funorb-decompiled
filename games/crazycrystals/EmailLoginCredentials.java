@@ -6,7 +6,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     static double[] field_i;
     private String field_j;
 
-    final wh getLoginRequestType(int param0) {
+    final LoginRequestType getLoginRequestType(int param0) {
         if (param0 != 0) {
           this.field_j = (String) null;
           return CheckboxWidget.field_C;
@@ -100,7 +100,7 @@ final class EmailLoginCredentials extends LoginCredentials {
             break;
           }
           while (true) {
-            var1 = (LevelProgressUpdate) (ec.field_l.removeFirst(0));
+            var1 = (LevelProgressUpdate) (SurvivalBonus.field_l.removeFirst(0));
             if (var1 != null) {
               lj.a(5, var1, param0 ^ 120);
               continue;

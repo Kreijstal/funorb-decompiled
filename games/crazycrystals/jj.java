@@ -60,13 +60,13 @@ final class jj {
             if (ScoreTallyRevealPhase.field_k == cf.field_a) {
               if (param4) {
                 var10 = (String) null;
-                mk.field_c = SpiderRevealStep.a(0, false, FriendlyFirePenalty.field_h, param0, (String) null);
+                GameConnectionStage.field_c = SpiderRevealStep.a(0, false, FriendlyFirePenalty.field_h, param0, (String) null);
               } else {
-                mk.field_c = TileScoreTallyStep.a(false, param0, param1, param2);
+                GameConnectionStage.field_c = TileScoreTallyStep.a(false, param0, param1, param2);
               }
               tp.field_f.position = 0;
               tp.field_f.writeByte(true, 14);
-              tp.field_f.writeByte(true, mk.field_c.getLoginRequestType(0).field_b);
+              tp.field_f.writeByte(true, GameConnectionStage.field_c.getLoginRequestType(0).field_b);
               HighScoreTableRequest.flushGameConnectionOutput(-1, (byte) -48);
               ScoreTallyRevealPhase.field_k = CheckboxWidget.field_F;
             }
@@ -88,7 +88,7 @@ final class jj {
               stackIn_25_1 = !(param1);
               CipherPacketBuffer.field_m = ((CipherPacketBuffer) (Object) stackIn_24_0).readLong(stackIn_25_1);
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
-              tf.a(param4, (byte) 75, mk.field_c, param3, param5);
+              tf.a(param4, (byte) 75, GameConnectionStage.field_c, param3, param5);
               ScoreTallyRevealPhase.field_k = ImageProducerRasterBuffer.field_k;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -107,22 +107,22 @@ final class jj {
                 }
                 else {
                   jj.a(4);
-                  ec.field_g = false;
+                  SurvivalBonus.field_g = false;
                   stackIn_34_0 = var6_intLifetime1;
                   return stackIn_34_0;
                 }
               }
               if (decompiledFrameRemainder0) {
-                ScoreTallyRevealPhase.field_k = fm.field_y;
+                ScoreTallyRevealPhase.field_k = TeleportParticleOverlay.field_y;
                 rk.field_b = -1;
               }
             }
-            if (fm.field_y == ScoreTallyRevealPhase.field_k &&
+            if (TeleportParticleOverlay.field_y == ScoreTallyRevealPhase.field_k &&
               ModalDialogHost.f((byte) 60)) {
               FriendlyFirePenalty.field_h = ConfirmedEmailAvailabilityValidator.field_n.readLong(true);
               MembershipBenefitsMenu.field_h = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
-              mo.field_l = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedShort((byte) -7);
+              DelayedIncomingPacket.field_l = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedShort((byte) -7);
               var6 = ConfirmedEmailAvailabilityValidator.field_n.readNullableString(0);
               var7 = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               if ((var7 & 1) != 0) {
@@ -140,45 +140,45 @@ final class jj {
                 ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
                 ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
                 ConfirmedEmailAvailabilityValidator.field_n.readInt((byte) -29);
-                um.field_f = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedShort((byte) -7);
-                SecondaryIntrusiveDeque.field_f = new byte[um.field_f];
-                for (var8 = 0; var8 < um.field_f; var8++) {
+                SecondCrystalTallyStep.field_f = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedShort((byte) -7);
+                SecondaryIntrusiveDeque.field_f = new byte[SecondCrystalTallyStep.field_f];
+                for (var8 = 0; var8 < SecondCrystalTallyStep.field_f; var8++) {
                   SecondaryIntrusiveDeque.field_f[var8] = ConfirmedEmailAvailabilityValidator.field_n.readByte((byte) 113);
                 }
               }
               je.field_g = ConfirmedEmailAvailabilityValidator.field_n.readString(119);
               var11 = (CharSequence) ((Object) je.field_g);
-              ArchiveProvider.field_b = fe.normalizeDisplayName(60136, var11);
+              ArchiveProvider.field_b = FadeOutTallyBoardPhase.normalizeDisplayName(60136, var11);
               ProgressDialog.field_V = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
               ScoreTallyRevealPhase.field_k = LevelCompleteEntrancePhase.field_h;
-              if (mk.field_c.getLoginRequestType(0) == CheckboxWidget.field_C) {
-                gg.field_d.rememberLoginMethod(1, le.b((byte) -20));
+              if (GameConnectionStage.field_c.getLoginRequestType(0) == CheckboxWidget.field_C) {
+                gg.field_d.rememberLoginMethod(1, FirstTryBonus.getActiveApplet((byte) -20));
               } else {
-                if (mk.field_c.getLoginRequestType(0) == uo.field_n) {
-                  wp.field_c.rememberLoginMethod(1, le.b((byte) -20));
+                if (GameConnectionStage.field_c.getLoginRequestType(0) == PlayerExplosionAnimation.field_n) {
+                  wp.field_c.rememberLoginMethod(1, FirstTryBonus.getActiveApplet((byte) -20));
                 }
               }
-              ec.field_g = false;
+              SurvivalBonus.field_g = false;
               if (var6 != null) {
-                WhirlpoolHasher.writeAppletSettingsCookie(-77, var6, le.b((byte) -20));
+                WhirlpoolHasher.writeAppletSettingsCookie(-77, var6, FirstTryBonus.getActiveApplet((byte) -20));
               }
-              if (mo.field_l <= 0 &&
+              if (DelayedIncomingPacket.field_l <= 0 &&
                 !BufferedRandomAccessFile.field_j) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(le.b((byte) -20), "unzap", -115);
+                  JavaScriptBridge.callWithoutArguments(FirstTryBonus.getActiveApplet((byte) -20), "unzap", -115);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(-3729, "zap", le.b((byte) -20), new Object[]{DiskCacheWorker.decodeBase37DisplayName(37, FriendlyFirePenalty.field_h)});
+                  JavaScriptBridge.callWithArguments(-3729, "zap", FirstTryBonus.getActiveApplet((byte) -20), new Object[]{DiskCacheWorker.decodeBase37DisplayName(37, FriendlyFirePenalty.field_h)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (mo.field_l > 0) {
+              if (DelayedIncomingPacket.field_l > 0) {
                 fj.field_d = true;
               }
               tp.field_f.setCipherSeed(WallTile.field_r, true);
@@ -193,8 +193,8 @@ final class jj {
               ModalDialogHost.f((byte) 60)) {
               jj.a(4);
               if (FullscreenNoticeType.field_b == 7 &&
-                !ec.field_g) {
-                ec.field_g = true;
+                !SurvivalBonus.field_g) {
+                SurvivalBonus.field_g = true;
                 stackIn_87_0 = -1;
                 return stackIn_87_0;
               }
@@ -202,25 +202,25 @@ final class jj {
                 FullscreenNoticeType.field_b = 3;
               }
               MainMenu.field_j = ConfirmedEmailAvailabilityValidator.field_n.readString(123);
-              ec.field_g = false;
+              SurvivalBonus.field_g = false;
               stackIn_85_0 = FullscreenNoticeType.field_b;
               return stackIn_85_0;
             }
             if (oi.field_c == null) {
-              if (ec.field_g) {
+              if (SurvivalBonus.field_g) {
                 if (30000L < ScrollArrowButton.getMillisSinceGameSocketRead(-1322)) {
                   MainMenu.field_j = MouseWheelInput.field_f;
                 } else {
                   MainMenu.field_j = MainMenu.field_k;
                 }
-                ec.field_g = false;
+                SurvivalBonus.field_g = false;
                 stackIn_94_0 = 3;
                 return stackIn_94_0;
               }
-              var6_intLifetime2 = fe.field_j;
-              fe.field_j = ScoreTallyRevealPhase.field_l;
+              var6_intLifetime2 = FadeOutTallyBoardPhase.field_j;
+              FadeOutTallyBoardPhase.field_j = ScoreTallyRevealPhase.field_l;
               ScoreTallyRevealPhase.field_l = var6_intLifetime2;
-              ec.field_g = true;
+              SurvivalBonus.field_g = true;
             }
             stackIn_97_0 = -1;
             return stackIn_97_0;

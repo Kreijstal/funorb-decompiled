@@ -14,8 +14,8 @@ final class tg {
             field_a = (String) null;
           }
           if (td.field_b == null) {
-            td.field_b = new ProgressDialog(qe.field_g, ValidatedTextField.field_T);
-            qe.field_g.showDialog(param2 ^ 3223, td.field_b);
+            td.field_b = new ProgressDialog(LastCrystalBonus.field_g, ValidatedTextField.field_T);
+            LastCrystalBonus.field_g.showDialog(param2 ^ 3223, td.field_b);
           }
           td.field_b.setProgress(8405024, param3, param0, param1);
           SoftwareRasterizer.clearRaster();
@@ -32,7 +32,7 @@ final class tg {
         int stackIn_26_0 = 0;
         int stackIn_29_0 = 0;
         int stackIn_32_0 = 0;
-        hm stackIn_40_0 = null;
+        MeshMaterial stackIn_40_0 = null;
         int stackIn_46_0 = 0;
         int stackIn_50_0 = 0;
         RuntimeException stackIn_55_0 = null;
@@ -49,7 +49,7 @@ final class tg {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        hm var21 = null;
+        MeshMaterial var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -134,7 +134,7 @@ final class tg {
           }
           var44 = 0;
           var13Lifetime1 = var44;
-          while (var44 < pi.field_o) {
+          while (var44 < ReflectionCheckRequest.field_o) {
             var14Lifetime1 = BouncyBall.field_E[var44];
             var15Lifetime1 = param6.field_K[var14Lifetime1];
             var16 = param6.field_g[var14Lifetime1];
@@ -187,7 +187,7 @@ final class tg {
               var32 = var30 & 65280;
               var33 = (var28 * var31 & -16711763) >>> 8 | (var32 * var28 & 16711882) >>> 8;
               var33 = var33 + 65793 * var29;
-              pp.a(var27, var25, var23, param3 + 9206, var26, var24, (var33 & 16711422) >> 1, var22);
+              CampaignProgressRequest.a(var27, var25, var23, param3 + 9206, var26, var24, (var33 & 16711422) >> 1, var22);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];

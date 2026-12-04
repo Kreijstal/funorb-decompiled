@@ -65,13 +65,13 @@ final class AccountFormValue {
         try {
           SoftwareRasterizer.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
-          if (null == nl.field_f) {
+          if (null == PlayerFallIntoHoleAnimation.field_f) {
             if (null != SpiderRevealStep.field_k) {
               SpiderRevealStep.field_k.drawParagraph(vl.field_b, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
-          var6 = nl.field_f[FrontendMenu.field_a];
+          var6 = PlayerFallIntoHoleAnimation.field_f[FrontendMenu.field_a];
           var1 = var6;
           if (var6 != null) {
             var6.draw(245, 199);
@@ -84,7 +84,7 @@ final class AccountFormValue {
             field_f = -64;
           }
           if (ByteArrayPoolSupport.field_b > LoginMethodToken.field_f) {
-            var7 = nl.field_f[rd.field_f];
+            var7 = PlayerFallIntoHoleAnimation.field_f[SpiderTallyStep.field_f];
             if (var7 != null) {
               var2_int = LoginMethodToken.field_f * (var7.field_n + 60) / ByteArrayPoolSupport.field_b;
               var3 = var2_int - 30;
@@ -99,8 +99,8 @@ final class AccountFormValue {
             var2 = null;
             var5 = 0;
             var3Lifetime1 = var5;
-            while (var5 < nl.field_f.length) {
-              var8 = nl.field_f[var5];
+            while (var5 < PlayerFallIntoHoleAnimation.field_f.length) {
+              var8 = PlayerFallIntoHoleAnimation.field_f[var5];
               if (var8 != null && (var8.field_n != 365 ||
                 var8.field_o != 139)) {
                 if (var2 != null) {

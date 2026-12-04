@@ -150,8 +150,8 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         } while (WallTile.field_q != 13 &&
           !this.field_b.isClickOrConfirmRequested(true));
         if (this.field_q &&
-          mo.field_l == 0 &&
-          MusicPatch.field_h < uo.field_o) {
+          DelayedIncomingPacket.field_l == 0 &&
+          MusicPatch.field_h < PlayerExplosionAnimation.field_o) {
           this.field_p = true;
         } else {
           this.field_s = true;
@@ -193,8 +193,8 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         if (4 == this.field_b.field_c &&
           this.field_b.isClickOrConfirmRequested(true)) {
           if (!this.field_q ||
-            mo.field_l != 0 ||
-            MusicPatch.field_h >= uo.field_o) {
+            DelayedIncomingPacket.field_l != 0 ||
+            MusicPatch.field_h >= PlayerExplosionAnimation.field_o) {
             this.field_s = true;
             return true;
           }
@@ -398,7 +398,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           HighscoreCategoryMenu.clearStaticReferences((byte) -42);
         }
         if (!rc.isOfflinePlayActive(param0 ^ -163)) {
-          this.field_r = nl.field_g;
+          this.field_r = PlayerFallIntoHoleAnimation.field_g;
           var2 = FriendlyFirePenalty.field_l.stringWidth(EditableTextField.field_Q[0]);
           var3 = FriendlyFirePenalty.field_l.stringWidth(EditableTextField.field_Q[1]);
           var4 = FriendlyFirePenalty.field_l.stringWidth(EditableTextField.field_Q[2]);
@@ -410,7 +410,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
           var6 = var6 + (var3 + 60);
           this.field_d[2] = (MenuControl) ((Object) new TextMenuButton(var6, 417, EditableTextField.field_Q[2], 0));
         } else {
-          this.field_r = el.field_f;
+          this.field_r = SingleSequencePlayerAnimation.field_f;
           this.field_d[3] = (MenuControl) ((Object) new TextMenuButton(200, 417, 240, AccountServiceResult.field_a, 2));
         }
         this.field_d[4] = (MenuControl) ((Object) new TextMenuButton(200, 450, 240, ag.field_a, 2));

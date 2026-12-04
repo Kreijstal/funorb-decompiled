@@ -41,7 +41,7 @@ final class cc {
           }
           var6 = param1.getParameter("currency");
           if (var6 != null &&
-            StickyBall.a((CharSequence) ((Object) var6), (byte) -98)) {
+            StickyBall.isDecimalInteger((CharSequence) ((Object) var6), (byte) -98)) {
             IntHashTable.field_d = SpiderCountStep.a(100, (CharSequence) ((Object) var6));
           } else {
             IntHashTable.field_d = 2;

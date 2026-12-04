@@ -31,7 +31,7 @@ final class StripedProgressWidget extends UiWidget {
         }
         int var2 = this.field_f >> 1;
         RgbSprite var3 = new RgbSprite(var2, this.field_f);
-        em.a((byte) 38, var3);
+        PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, var3);
         for (var4 = 0; this.field_f > var4; var4++) {
           for (var5 = 0; var5 < var2; var5++) {
             var6 = (double)var5 * (double)var5 / (double)((-var4 + this.field_f) * var4);
@@ -43,7 +43,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 16 | (var8 | var8 << 8));
           }
         }
-        lg.a(1);
+        QuickChatPhraseRepository.a(1);
         return var3;
     }
 
@@ -86,7 +86,7 @@ final class StripedProgressWidget extends UiWidget {
           }
           try {
             if (MenuSelectionInput.field_e == 0) {
-              AgeValidator.field_k = cc.field_a.requestDirectSocket(TeleportTile.field_m, false, em.field_g);
+              AgeValidator.field_k = cc.field_a.requestDirectSocket(TeleportTile.field_m, false, PlayerElectrocutionAnimation.field_g);
               MenuSelectionInput.field_e = MenuSelectionInput.field_e + 1;
             }
             if (MenuSelectionInput.field_e == 1) {
@@ -175,7 +175,7 @@ final class StripedProgressWidget extends UiWidget {
         int var8Lifetime1;
         int var9Lifetime1;
         int var12Lifetime1;
-        em.a((byte) 38, var14);
+        PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, var14);
         int var5 = this.field_f >> 1;
         for (var6 = 0; var6 < this.field_f; var6++) {
           var7 = (var6 >> 1) * (-1 + 2 * this.field_v) % (this.field_v * 2);
@@ -192,7 +192,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(this.field_v + var7, var6, this.field_v, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(-this.field_v + var7, var6, this.field_v, var12Lifetime1);
         }
-        lg.a(1);
+        QuickChatPhraseRepository.a(1);
         return var14;
     }
 
@@ -216,23 +216,23 @@ final class StripedProgressWidget extends UiWidget {
           for (var6 = -this.field_I + param3; var6 < var5_int; var6 = var6 + param1.field_l) {
             param1.draw(var6, param2);
           }
-          lg.a(1);
+          QuickChatPhraseRepository.a(1);
           if (this.field_z.field_l + param3 >= SoftwareRasterizer.field_c) {
-            em.a((byte) 38, this.field_D);
+            PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, this.field_D);
             param1.draw(-this.field_I, 0);
             param1.draw(2 * this.field_v - this.field_I, 0);
             this.field_B.drawMultiply(0, 0);
-            lg.a(1);
+            QuickChatPhraseRepository.a(1);
             this.field_D.draw(param3, param2);
           }
           if (SoftwareRasterizer.field_g >= var5_int - this.field_z.field_l) {
-            em.a((byte) 38, this.field_D);
+            PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, this.field_D);
             for (var7 = this.field_I + (-this.field_z.field_l + this.field_g); var7 > 2 * this.field_v; var7 = var7 - this.field_v * 2) {
             }
             param1.draw(-var7, 0);
             param1.draw(-var7 + 2 * this.field_v, 0);
             this.field_z.drawMultiply(0, 0);
-            lg.a(1);
+            QuickChatPhraseRepository.a(1);
             this.field_D.draw(-this.field_z.field_l + var5_int, param2);
             return;
           }
@@ -264,7 +264,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_A < 65536) {
           qp.a((this.field_A * this.field_g >> 16) + var5, this.field_f + var6, var5 + this.field_g, (byte) 73, var6);
           this.drawStripeTexture((byte) 119, this.field_y[1], var6, var5);
-          lg.a(1);
+          QuickChatPhraseRepository.a(1);
         }
     }
 
@@ -298,25 +298,25 @@ final class StripedProgressWidget extends UiWidget {
         var2 = 48 * var6.field_m / var6.field_p;
         var3 = var6.field_s * var2 + 24 + 48 * var6.field_t;
         var4 = -var3 + 264;
-        if (uo.field_o != 0) {
-          if (uo.field_o == 1) {
+        if (PlayerExplosionAnimation.field_o != 0) {
+          if (PlayerExplosionAnimation.field_o == 1) {
             WhirlpoolHasher.a(LaserBeamTile.field_o, var4, 1, (byte) -53, 1);
             WhirlpoolHasher.a(dn.field_b, var4, 9, (byte) 89, 9);
             aj.a(32293, CipherPacketBuffer.field_k[1], var4, 12, 9, ProxySocketConnector.field_f);
-            WhirlpoolHasher.a(fn.field_g, var4, 14, (byte) 116, 14);
+            WhirlpoolHasher.a(BallClearingBonus.field_g, var4, 14, (byte) 116, 14);
           } else {
-            if (uo.field_o != 2) {
-              if (uo.field_o == 3) {
+            if (PlayerExplosionAnimation.field_o != 2) {
+              if (PlayerExplosionAnimation.field_o == 3) {
                 WhirlpoolHasher.a(lp.field_c, var4, 5, (byte) 102, 5);
                 WhirlpoolHasher.a(ScoreModifierRevealStep.field_i, var4, 10, (byte) -67, 10);
                 WhirlpoolHasher.a(EmailValidationError.field_b, var4, 13, (byte) 101, 13);
-                WhirlpoolHasher.a(hm.field_a, var4, 19, (byte) -57, 19);
+                WhirlpoolHasher.a(MeshMaterial.field_a, var4, 19, (byte) -57, 19);
               } else {
                 WhirlpoolHasher.a(g.field_a, var4, 3, (byte) 119, 3);
                 WhirlpoolHasher.a(hc.field_c, var4, 3, (byte) -71, 6);
                 aj.a(32293, CipherPacketBuffer.field_k[0], var4, 9, 9, DraggableWidgetContainer.field_M);
                 aj.a(32293, CipherPacketBuffer.field_k[1], var4, 13, 12, SpatialSoundEffect.field_f);
-                aj.a(32293, CipherPacketBuffer.field_k[1], var4, 25, 25, tn.field_o);
+                aj.a(32293, CipherPacketBuffer.field_k[1], var4, 25, 25, OffsetSparkBurstOverlay.field_o);
                 aj.a(32293, CipherPacketBuffer.field_k[2], var4, 28, 27, GameAppletShell.field_f);
               }
             } else {

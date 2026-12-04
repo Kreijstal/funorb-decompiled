@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class BombCountStep extends qc {
+final class BombCountStep extends BombTallyStep {
     private int field_j;
     private int field_k;
 
@@ -44,7 +44,7 @@ final class BombCountStep extends qc {
     }
 
     final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
-        pd.field_g[param1] = pd.field_g[param1] + param2 * 1;
+        KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + param2 * 1;
         if (!param0) {
           AnimatedScoreTallyPhase var6 = (AnimatedScoreTallyPhase) null;
           this.createTallyDisplayTile(false, -91, -128, -80, (AnimatedScoreTallyPhase) null);

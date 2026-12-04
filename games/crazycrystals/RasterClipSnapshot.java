@@ -15,7 +15,7 @@ final class RasterClipSnapshot {
         int var3 = CrazyCrystals.field_B;
         IndexedSprite[] var1 = new IndexedSprite[LoginCredentials.field_a];
         for (var2 = 0; var2 < LoginCredentials.field_a; var2++) {
-          var1[var2] = new IndexedSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, uo.field_k[var2], MouseWheelInput.field_a[var2], uo.field_l[var2], je.field_c[var2], ui.field_c[var2], BouncyBall.field_z);
+          var1[var2] = new IndexedSprite(SecondaryIntrusiveDeque.field_c, bo.field_o, PlayerExplosionAnimation.field_k[var2], MouseWheelInput.field_a[var2], PlayerExplosionAnimation.field_l[var2], je.field_c[var2], ui.field_c[var2], BouncyBall.field_z);
         }
         if (param0 >= -44) {
           RasterClipSnapshot.clearStaticReferences(97);
@@ -32,12 +32,12 @@ final class RasterClipSnapshot {
           SectorCacheStore.field_a.closeDialog((byte) -99);
         }
         String var1 = vg.c((byte) 104);
-        mk.field_b = new LoginPanel(var1, (String) null, true, false, false);
-        qe.field_g.showDialog(-3264, MouseWheelInput.field_d);
+        GameConnectionStage.field_b = new LoginPanel(var1, (String) null, true, false, false);
+        LastCrystalBonus.field_g.showDialog(-3264, MouseWheelInput.field_d);
         if (param0 != -12) {
           field_d = -98L;
         }
-        MouseWheelInput.field_d.replaceContent((UiWidget) (mk.field_b), (byte) -50);
+        MouseWheelInput.field_d.replaceContent((UiWidget) (GameConnectionStage.field_b), (byte) -50);
         MouseWheelInput.field_d.finishResize(param0 + 11);
     }
 

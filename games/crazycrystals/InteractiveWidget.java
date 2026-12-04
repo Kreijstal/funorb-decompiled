@@ -7,7 +7,7 @@ class InteractiveWidget extends UiWidget {
     static String field_w;
     static int field_y;
     boolean field_A;
-    static pp[] field_u;
+    static CampaignProgressRequest[] field_u;
     private boolean field_v;
     boolean field_x;
     private boolean field_z;
@@ -61,7 +61,7 @@ class InteractiveWidget extends UiWidget {
 
     final boolean isFocused(int param0) {
         if (param0 >= -107) {
-          field_u = (pp[]) null;
+          field_u = (CampaignProgressRequest[]) null;
           return this.field_z;
         }
         return this.field_z;
@@ -108,7 +108,7 @@ class InteractiveWidget extends UiWidget {
             }
           }
           if (param1 > -85) {
-            field_u = (pp[]) null;
+            field_u = (CampaignProgressRequest[]) null;
           }
           stackIn_10_0 = (StringBuilder) (param3);
           return stackIn_10_0;
@@ -292,7 +292,7 @@ class InteractiveWidget extends UiWidget {
         if (this.field_l != null) {
           if (!(this.field_l instanceof WidgetActivationListener)) {
             if (param2 > -75) {
-              field_u = (pp[]) null;
+              field_u = (CampaignProgressRequest[]) null;
               return;
             }
             return;
@@ -302,7 +302,7 @@ class InteractiveWidget extends UiWidget {
         if (param2 <= -75) {
           return;
         }
-        field_u = (pp[]) null;
+        field_u = (CampaignProgressRequest[]) null;
     }
 
     final void blur(byte param0) {
@@ -412,14 +412,14 @@ class InteractiveWidget extends UiWidget {
     }
 
     InteractiveWidget(String param0, WidgetEventListener param1) {
-        this(param0, pi.field_j.field_p, param1);
+        this(param0, ReflectionCheckRequest.field_j.field_p, param1);
     }
 
     protected InteractiveWidget() {
         this.field_x = true;
         this.field_v = true;
         this.field_z = false;
-        this.field_i = pi.field_j.field_e;
+        this.field_i = ReflectionCheckRequest.field_j.field_e;
     }
 
     static {

@@ -15,7 +15,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
     private int field_x;
     static int[] field_u;
 
-    private final RgbSprite h(int param0) {
+    private final RgbSprite getVerticalStickyBallSprite(int param0) {
         if (0 < this.field_t) {
           return RichTextWidget.field_C;
         }
@@ -62,13 +62,13 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
             var6 = (HoleTile) (var5);
             if (var6.field_j == null) {
               if (PlayerLevelStatistics.field_a &&
-                uo.field_o == 4) {
+                PlayerExplosionAnimation.field_o == 4) {
                 if (w.field_f + 2 == param1 &&
-                  12 + ia.field_i == param0) {
+                  12 + MostCrystalsBonus.field_i == param0) {
                   ProxyAuthenticationRequiredException.field_c = 1;
                 }
                 if (w.field_f + 2 == param1 &&
-                  ia.field_i + 27 == param0) {
+                  MostCrystalsBonus.field_i + 27 == param0) {
                   ProxyAuthenticationRequiredException.field_c = 2;
                 }
               }
@@ -112,7 +112,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           if (param3 >= -69) {
             this.field_w = 52;
           }
-          this.field_t = mo.field_h[3 & var6_int];
+          this.field_t = DelayedIncomingPacket.field_h[3 & var6_int];
           this.field_C = ProgressDialog.field_S[3 & var6_int];
           var7 = (var6_int >> 1 & 2) - 1;
           this.field_y = var7 * -this.field_t;
@@ -130,14 +130,14 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           param3 == 24) {
           qj.field_b.draw(param1, -param3 + param4);
           if (param0) {
-            this.i(param5 - 4261).draw(param1, param4 - param3);
-            this.h(0).draw(param1, param4 - param3);
+            this.getHorizontalStickyBallSprite(param5 - 4261).draw(param1, param4 - param3);
+            this.getVerticalStickyBallSprite(0).draw(param1, param4 - param3);
           }
         } else {
           qj.field_b.drawScaled(param1, param4 - param3, param2 * 2, 3 * param3);
           if (param0) {
-            this.i(0).drawScaled(param1, -param3 + param4, 2 * param2, 3 * param3);
-            this.h(param5 ^ 4261).drawScaled(param1, param4 - param3, 2 * param2, 3 * param3);
+            this.getHorizontalStickyBallSprite(0).drawScaled(param1, -param3 + param4, 2 * param2, 3 * param3);
+            this.getVerticalStickyBallSprite(param5 ^ 4261).drawScaled(param1, param4 - param3, 2 * param2, 3 * param3);
           }
         }
         if (param5 != 4261) {
@@ -207,7 +207,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
               return;
             }
             if (param14 != 2) {
-              StickyBall.e((byte) -92);
+              StickyBall.resetArchiveConnectionRetryCounters((byte) -92);
             }
             var34 = param4 - param2;
             if (param2 == param8) {
@@ -492,7 +492,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final static boolean a(CharSequence param0, byte param1) {
+    final static boolean isDecimalInteger(CharSequence param0, byte param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         boolean stackIn_3_0 = false;
@@ -503,7 +503,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         try {
           if (param1 > -92) {
             var3 = (CharSequence) null;
-            StickyBall.a((CharSequence) null, (byte) 47);
+            StickyBall.isDecimalInteger((CharSequence) null, (byte) 47);
           }
           stackIn_3_0 = IndexedSpriteState.canParseIntInRadix(48, 10, param0, true);
           return stackIn_3_0;
@@ -524,7 +524,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
     final boolean passesWebUpdatesToUnderlyingTile(int param0) {
         if (param0 != 0) {
           CharSequence var3 = (CharSequence) null;
-          StickyBall.a((CharSequence) null, (byte) 26);
+          StickyBall.isDecimalInteger((CharSequence) null, (byte) 26);
           return false;
         }
         return false;
@@ -565,8 +565,8 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                 if (0 != (1 << var7 & var6_int)) {
                   q.field_a[var7].appendResultFlag(true, (byte) -125);
                   LoginMethodToken.field_g = LoginMethodToken.field_g + 250;
-                  fn.field_j = fn.field_j + 300;
-                  fn.field_j = fn.field_j - 50;
+                  BallClearingBonus.field_j = BallClearingBonus.field_j + 300;
+                  BallClearingBonus.field_j = BallClearingBonus.field_j - 50;
                   LoginMethodToken.field_g = LoginMethodToken.field_g - 50;
                   LoginMethodToken.field_g = LoginMethodToken.field_g - ArchiveNetworkClient.field_l;
                   ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
@@ -640,7 +640,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    private final RgbSprite i(int param0) {
+    private final RgbSprite getHorizontalStickyBallSprite(int param0) {
         if (this.field_x < 0) {
           return SecondaryIntrusiveHashTable.field_d;
         }
@@ -650,13 +650,13 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         if (param0 <= this.field_y) {
           return SocketConnector.field_b;
         }
-        return mk.field_a;
+        return GameConnectionStage.field_a;
     }
 
     final void initializeOverlayForBoard(boolean param0, boolean param1) {
         RgbSprite discarded$0 = null;
         if (!param0) {
-          discarded$0 = this.i(-72);
+          discarded$0 = this.getHorizontalStickyBallSprite(-72);
         }
         if (param1) {
           return;
@@ -712,12 +712,12 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final static void e(byte param0) {
+    final static void resetArchiveConnectionRetryCounters(byte param0) {
         oi.field_d.field_j = 0;
         oi.field_d.field_p = 0;
         if (param0 > -29) {
           CharSequence var2 = (CharSequence) null;
-          StickyBall.a((CharSequence) null, (byte) 43);
+          StickyBall.isDecimalInteger((CharSequence) null, (byte) 43);
         }
     }
 
@@ -779,7 +779,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
               this.beginEntityMove(param2, param1, false, this.field_C, param3, this.field_t);
               return;
             }
-            fn.field_j = fn.field_j - ArchiveNetworkClient.field_l;
+            BallClearingBonus.field_j = BallClearingBonus.field_j - ArchiveNetworkClient.field_l;
             ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
             this.copyTileAttribution((byte) 104, param2[this.field_C + param1][param3 + this.field_t]);
             var5_intLifetime1 = -this.field_x;

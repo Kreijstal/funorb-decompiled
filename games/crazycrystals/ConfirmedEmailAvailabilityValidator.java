@@ -83,7 +83,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!param0.equals(this.field_p)) {
             var3 = FrameTimer.getOrReplaceNameAvailabilityCheck(param0, 28515);
             if (!var3.isComplete(param1 ^ 82)) {
-              stackIn_7_0 = ec.field_h;
+              stackIn_7_0 = SurvivalBonus.field_h;
               return stackIn_7_0;
             }
             this.field_p = param0;
@@ -129,7 +129,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_6_0;
           }
           var3_int = -117 / ((41 - param1) / 49);
-          stackIn_8_0 = rl.field_f;
+          stackIn_8_0 = FirstCrystalTallyStep.field_f;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

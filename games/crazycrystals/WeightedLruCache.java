@@ -123,7 +123,7 @@ final class WeightedLruCache {
               }
             }
             if (decompiledFrameRemainder0) {
-              var6.addElement(new kb(var12, var8, var9));
+              var6.addElement(new CampaignLevel(var12, var8, var9));
             }
           }
           stackIn_27_0 = var6;
@@ -238,7 +238,7 @@ final class WeightedLruCache {
         if (param0 != 0) {
           field_a = -27;
         }
-        stackIn_6_0 = (null != oi.field_c) && (ScoreTallyRevealPhase.field_k.a(-2));
+        stackIn_6_0 = (null != oi.field_c) && (ScoreTallyRevealPhase.field_k.allowsGameServiceRequests(-2));
         return stackIn_6_0;
     }
 

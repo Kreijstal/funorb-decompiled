@@ -38,7 +38,7 @@ final class SecondaryNodeDeque implements Iterable {
           var3_int = 0;
           var4 = SpiderWebTile.field_n;
           while (je.field_i.length > var3_int) {
-            var5 = ub.field_b[var3_int];
+            var5 = ClientContextException.field_b[var3_int];
             if (var5 >= 0) {
               var6 = ArchiveLoadingProgress.measureSelectedFontTextWidthWithIntGuard(96, true, je.field_i[var3_int]);
               var4 = var4 + MouseInputHandler.field_a;

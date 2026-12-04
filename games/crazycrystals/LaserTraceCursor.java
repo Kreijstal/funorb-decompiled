@@ -78,7 +78,7 @@ final class LaserTraceCursor {
             return var5;
           }
           if ((var3 | -this.field_g) < 0) {
-            var5Lifetime4 = ce.field_eb;
+            var5Lifetime4 = ContactListEntry.field_eb;
             this.field_g = var3;
             this.field_e = var4;
             return var5Lifetime4;
@@ -101,7 +101,7 @@ final class LaserTraceCursor {
           return var5Lifetime1Lifetime1;
         }
         if ((var3 | -this.field_g) < 0) {
-          var5Lifetime2 = ce.field_eb;
+          var5Lifetime2 = ContactListEntry.field_eb;
           this.field_g = var3;
           this.field_e = var4;
           return var5Lifetime2;

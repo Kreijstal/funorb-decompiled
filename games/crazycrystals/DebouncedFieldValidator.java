@@ -27,7 +27,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           return (oi) null;
         }
         if (this.hasMissingInput((byte) -41)) {
-          return pe.field_p;
+          return RasterStateSnapshot.field_p;
         }
         if ((this.field_b + 350L) <= lo.correctedCurrentTimeMillis((byte) 84)) {
           return this.evaluateValidationStatus(51);

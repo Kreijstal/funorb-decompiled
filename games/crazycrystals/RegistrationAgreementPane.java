@@ -154,7 +154,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
 
     final static void a(int param0, byte param1, int param2, AnimatedScoreTallyPhase param3) {
         try {
-          pd.field_g[param2] = pd.field_g[param2] + param0;
+          KeyTallyStep.field_g[param2] = KeyTallyStep.field_g[param2] + param0;
           bp.field_b.addElement(new FloatingScoreLabel(param3.field_j * 15 + (-30 + HighscoreCategoryMenu.field_l[param2] * 15), -15 + 15 * param3.field_g, Integer.toString(param0)));
           if (param1 != 107) {
             AnimatedScoreTallyPhase var5 = (AnimatedScoreTallyPhase) null;

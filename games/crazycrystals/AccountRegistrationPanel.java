@@ -95,13 +95,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         aq dupTemp$1 = new aq(10000536);
         this.field_I.field_i = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_M.field_i = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = AgeValidator.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) -102), this.getLinkCloseMarkup(true)}, el.field_h, 3);
+        String var2 = AgeValidator.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) -102), this.getLinkCloseMarkup(true)}, SingleSequencePlayerAnimation.field_h, 3);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(var3, 170, ArchiveLoadingProgress.field_h, this.field_A, 25406);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(170, 20, var3, 0, BombRevealStep.field_m, "", this.field_K) + 5);
-        var3 = var3 + this.addLabeledField(var3, 170, fh.field_h, this.field_M, 25406);
+        var3 = var3 + this.addLabeledField(var3, 170, SpiderClearingBonus.field_h, this.field_M, 25406);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(ArchiveSourceManager.field_f, var3, this.field_I, true, AccountServiceResult.field_c, 170) + 5);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(fh.field_g, var3, this.field_N, true, TextLayout.field_c, 170));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(SpiderClearingBonus.field_g, var3, this.field_N, true, TextLayout.field_c, 170));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(170, -81, ui.field_b, var3, this.field_z);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_g, 25, this.field_F, true, -120 + this.field_g, 5, BombClearingBonus.field_i, 11579568, Bzip2State.field_j);
         this.addChild(var4, -123);
@@ -364,7 +364,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
               return (MusicTrack) (stackIn_6_0);
             }
             stackIn_9_0 = PlayerTileEntity.field_x;
-            stackIn_9_1 = rl.field_i;
+            stackIn_9_1 = FirstCrystalTallyStep.field_i;
             stackIn_9_2 = aa.field_b;
             stackIn_9_3 = var5;
             stackIn_9_4 = -128;
@@ -517,7 +517,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var4 == AnimatedScoreTallyPhase.field_h) {
             return false;
           }
-          if (pe.field_p != var4) {
+          if (RasterStateSnapshot.field_p != var4) {
             return true;
           }
           return false;

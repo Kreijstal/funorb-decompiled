@@ -149,7 +149,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
         if (param0 != 112) {
           return -103;
         }
-        return lg.field_b;
+        return QuickChatPhraseRepository.field_b;
     }
 
     final void initializeBoardTile(boolean param0, boolean param1) {
@@ -176,12 +176,12 @@ final class SafeTile extends PuzzleTile implements Cloneable {
           if (this.field_k == param4 &&
             0 == this.field_i) {
             LoginMethodToken.field_g = LoginMethodToken.field_g - 128;
-            fn.field_j = fn.field_j - 128;
+            BallClearingBonus.field_j = BallClearingBonus.field_j - 128;
             fp.field_a = fp.field_a + 2;
             LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 2;
             je.field_j = je.field_j + 1;
             WeightedLruCache.field_a = WeightedLruCache.field_a + 1;
-            fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
+            BallClearingBonus.field_j = BallClearingBonus.field_j + ArchiveNetworkClient.field_l;
             ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
             WidgetStateStyle.field_b.accumulateSpatialSound(128, param1 * 12, 12 * param2, 0, (byte) -111);
             this.field_i = 1;

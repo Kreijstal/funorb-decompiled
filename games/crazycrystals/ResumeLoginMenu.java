@@ -152,7 +152,7 @@ final class ResumeLoginMenu extends FrontendMenu {
                 this.field_i.d(136);
                 MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_i);
               } else {
-                if (0 == mo.field_l) {
+                if (0 == DelayedIncomingPacket.field_l) {
                   MouseInputHandler.field_b = (FrontendMenu) ((Object) new MembershipBenefitsMenu(this.field_f, true));
                 } else {
                   MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_f);

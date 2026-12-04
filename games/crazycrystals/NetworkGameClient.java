@@ -98,14 +98,14 @@ abstract class NetworkGameClient extends GameAppletShell {
                         }
                       }
                     } else {
-                      pe.a(-1);
+                      RasterStateSnapshot.readRankingResponse(-1);
                     }
                   }
                 } else {
                   SpiderWebTile.e((byte) 52);
                 }
               } else {
-                le.a(15295);
+                FirstTryBonus.a(15295);
               }
             } else {
               LaserBeamTile.e((byte) 109);
@@ -148,13 +148,13 @@ abstract class NetworkGameClient extends GameAppletShell {
               ScoreTallyRevealPhase.field_o = null;
               MainMenu.field_j = null;
             }
-            var11 = gg.a(-23387);
+            var11 = gg.takeAccountLookupResult(-23387);
             if (var11 != null) {
               LaserTraceCursor.publishAccountValidationResult((byte) -34, var11.booleanValue());
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = gg.a(TextLineMetrics.a((byte) 78), (byte) 126, this.field_x, BallRevealStep.c(70), bp.a(6), vg.b((byte) -29), hp.d(5));
+            var5_intLifetime1 = gg.pollAccountCreation(TextLineMetrics.a((byte) 78), (byte) 126, this.field_x, BallRevealStep.c(70), bp.a(6), vg.b((byte) -29), hp.d(5));
             if (var5_intLifetime1 != -1) {
               LevelLostScene.setLoginResponseMessage(-13405, ScoreTallyRevealPhase.field_o, var5_intLifetime1, MainMenu.field_j);
               MainMenu.field_j = null;
@@ -165,7 +165,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (-1 != LabeledWidgetContainer.field_E &&
               LabeledWidgetContainer.field_E != 0) {
               LabeledWidgetContainer.field_E = -1;
-              StickyBall.e((byte) -70);
+              StickyBall.resetArchiveConnectionRetryCounters((byte) -70);
             }
             if (param0) {
               an.field_r = false;
@@ -189,33 +189,33 @@ abstract class NetworkGameClient extends GameAppletShell {
               BoundedRandomAccessFile.field_c = true;
               hp.field_s = 10;
             } else {
-              ProgressDialog.a((byte) -1, le.b((byte) -20));
+              ProgressDialog.a((byte) -1, FirstTryBonus.getActiveApplet((byte) -20));
             }
           }
           if (var4 == 5) {
-            AnimatedScoreTallyPhase.openQuitPage(le.b((byte) -20), 19);
+            AnimatedScoreTallyPhase.openQuitPage(FirstTryBonus.getActiveApplet((byte) -20), 19);
           }
           if (var4 == 6 &&
             DialogMessagePane.field_z) {
             hp.field_s = 10;
           }
           if (var4 == 7) {
-            gm.openServerListPage(le.b((byte) -20), 2);
+            gm.openServerListPage(FirstTryBonus.getActiveApplet((byte) -20), 2);
           }
           if (var4 == 8) {
-            ProgressDialog.a((byte) -1, le.b((byte) -20));
+            ProgressDialog.a((byte) -1, FirstTryBonus.getActiveApplet((byte) -20));
           }
           if (var4 == 9) {
-            GuestAccountMenu.openSupportPage(le.b((byte) -20), (byte) 87);
+            GuestAccountMenu.openSupportPage(FirstTryBonus.getActiveApplet((byte) -20), (byte) 87);
           }
           if (10 == var4) {
             tp.field_f.writeCipheredByte(param1 + 102, 17);
           }
           if (var4 == 11) {
-            qe.reloadAppletPage(param1 ^ -94, le.b((byte) -20));
+            LastCrystalBonus.reloadAppletPage(param1 ^ -94, FirstTryBonus.getActiveApplet((byte) -20));
           }
           if (12 == var4) {
-            vo.a(31251, Bzip2State.a((byte) -114), le.b((byte) -20));
+            vo.a(31251, Bzip2State.a((byte) -114), FirstTryBonus.getActiveApplet((byte) -20));
           }
           if (var4 == 13) {
             try {
@@ -276,9 +276,9 @@ abstract class NetworkGameClient extends GameAppletShell {
         this.setBackground(java.awt.Color.black);
         SecondCrystalRevealStep.field_g = this.field_o;
         AlphaWidgetContainer.a(SecondCrystalRevealStep.field_g, -127);
-        qe.a((byte) -106, param3, this.field_A, ResultScene.field_a, 5000, param7, 5000, this.field_n, this.field_v, SecondCrystalRevealStep.field_g, this.field_u, this.field_r, this.field_z, this.field_s);
+        LastCrystalBonus.a((byte) -106, param3, this.field_A, ResultScene.field_a, 5000, param7, 5000, this.field_n, this.field_v, SecondCrystalRevealStep.field_g, this.field_u, this.field_r, this.field_z, this.field_s);
         ScoreTallyStep.a(this.field_A, ResultScene.field_a, param7, this.field_s, 1843275042, this.field_v, this.field_u, this.field_z, SecondCrystalRevealStep.field_g);
-        o.initializePunctuationKeyMappings(-25281);
+        DelayedGamePhase.initializePunctuationKeyMappings(-25281);
         ok.field_g = UiWidget.createMouseWheelInput(1);
         mm.a(DialogMessagePane.field_D, true);
         OffsetEntityTile.field_q = param1;
@@ -287,7 +287,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         TileScoreTallyStep.field_e = param0;
         MenuControl.field_e = param4;
         this.initializePacketLengths(false);
-        qo.c((byte) 107);
+        SpiderAttackPlayerAnimation.c((byte) 107);
         int var10 = -98 % ((-48 - param2) / 38);
     }
 
@@ -300,7 +300,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = -1 + rk.field_b;
         byte[] var5 = new byte[var4];
         ConfirmedEmailAvailabilityValidator.field_n.readCipheredBytes(var4, 0, 29712, var5);
-        ec.a(var3 != 0, EncodedNameLoginCredentials.a((byte) -70, var5), le.b((byte) -20), (byte) -17);
+        SurvivalBonus.openExternalUrl(var3 != 0, EncodedNameLoginCredentials.a((byte) -70, var5), FirstTryBonus.getActiveApplet((byte) -20), (byte) -17);
     }
 
     private final void readAppletParameters(int param0, int param1, String param2, int param3, byte param4) {
@@ -422,7 +422,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (!MusicPatchPcmStream.field_j) {
           this.showErrorPage(0, "reconnect");
         }
-        tn.e((byte) -127);
+        OffsetSparkBurstOverlay.e((byte) -127);
         rg.a(MainMenu.field_j, var2, -257);
         an.field_r = true;
         CachedArchiveSource.field_e = lo.correctedCurrentTimeMillis((byte) 88) + 15000L;
@@ -470,7 +470,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         var5 = CrazyCrystals.field_B;
         if (ne.field_f != null) {
           if (RegistrationAgreementPane.field_E == null) {
-            var7 = pi.d(0);
+            var7 = ReflectionCheckRequest.getAppletContainer(0);
             var4 = var7.getSize();
             ne.field_f.setRequestedSize(var4.height, (byte) 56, var4.width);
           }
@@ -486,13 +486,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           CheckboxWidget.field_H = ok.field_g.pollRotation(false);
         }
         if (CheckboxWidget.a(param1 - 15000)) {
-          var3 = sm.d((byte) 24) * 1200;
+          var3 = AdvanceLevelAfterTallyPhase.d((byte) 24) * 1200;
           if (this.field_q ||
             !(var3 >= Spider.e((byte) 125)) &&
             !(var3 >= DisplayMode.a(false))) {
             this.field_q = false;
             jj.a(4);
-            tn.e((byte) -128);
+            OffsetSparkBurstOverlay.e((byte) -128);
             rg.a(hd.field_a, 2, -257);
             me.clearStaticReferences(20);
             an.field_r = true;
@@ -537,14 +537,14 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           } else {
             if (hp.field_s >= 10) {
-              tn.e((byte) -127);
+              OffsetSparkBurstOverlay.e((byte) -127);
               if (LabeledWidgetContainer.field_E == 3) {
                 rg.a(gm.field_a, 256, -257);
               } else {
                 if (LabeledWidgetContainer.field_E != 4) {
                   if (LabeledWidgetContainer.field_E != 2) {
                     if (LabeledWidgetContainer.field_E == 5) {
-                      rg.a(fm.field_o, 5, param1 - 15257);
+                      rg.a(TeleportParticleOverlay.field_o, 5, param1 - 15257);
                     } else {
                       rg.a(AgeValidator.field_j, 256, -257);
                     }
@@ -567,12 +567,12 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (LabeledWidgetContainer.field_E != -1 &&
             LabeledWidgetContainer.field_E != 0) {
             LabeledWidgetContainer.field_E = -1;
-            StickyBall.e((byte) -60);
+            StickyBall.resetArchiveConnectionRetryCounters((byte) -60);
           }
         }
         if (LabeledWidgetContainer.field_E == 0 &&
           !BoundedRandomAccessFile.c(param1 - 15011)) {
-          nf.field_f = false;
+          BallTallyStep.field_f = false;
         }
         if (FirstCrystalCountStep.field_j == 0 &&
           ArchiveSourceManager.a((byte) -56)) {
@@ -673,13 +673,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (!param0 &&
-          em.field_f) {
+          PlayerElectrocutionAnimation.field_f) {
           PlayerTileEntity.detachCanvasInputListeners(-101, DialogMessagePane.field_D);
           this.b(-109);
           mm.a(DialogMessagePane.field_D, true);
         }
         if (uf.field_i[8]) {
-          rl.queueReflectionCheckReplies(0);
+          FirstCrystalTallyStep.queueReflectionCheckReplies(0);
         }
     }
 
@@ -717,11 +717,11 @@ abstract class NetworkGameClient extends GameAppletShell {
         var3 = CrazyCrystals.field_B;
         if (!kf.b(param0 ^ 6572)) {
           if (FirstCrystalCountStep.field_j >= 10) {
-            if (!ji.f(250)) {
+            if (!SparkBurstTileOverlay.hasStartupLogoIntroElapsed(250)) {
               vg.a((byte) -82);
             } else {
               if (hp.field_s != 0) {
-                pi.a(CheckboxWidget.field_H, -109);
+                ReflectionCheckRequest.a(CheckboxWidget.field_H, -109);
               } else {
                 discarded$21 = this.processAccountUiActions(false, (byte) -94, false);
               }
@@ -749,7 +749,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != -8) {
           field_m = (String) null;
         }
-        d.writeAppletSessionCookie(le.b((byte) -20), (byte) 125, var2);
+        d.writeAppletSessionCookie(FirstTryBonus.getActiveApplet((byte) -20), (byte) 125, var2);
     }
 
     final int pollAccountUiActions(int param0, boolean param1) {

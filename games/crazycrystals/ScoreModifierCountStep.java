@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class ScoreModifierCountStep extends hk {
+final class ScoreModifierCountStep extends ScoreModifierTallyStep {
     private int field_m;
     static NineSliceFrame field_h;
     static boolean field_f;
@@ -46,7 +46,7 @@ final class ScoreModifierCountStep extends hk {
             return false;
           }
           td.a((float)param1, oi.field_b, false);
-          fe.field_g.renderClientFrame(param0 - 9384);
+          FadeOutTallyBoardPhase.field_g.renderClientFrame(param0 - 9384);
           while (var4_int < 23 * (1 + param2) >> 2) {
             array$0 = new RgbSprite[bp.field_c[var4_int]];
             vj.field_a[var4_int] = array$0;
@@ -109,7 +109,7 @@ final class ScoreModifierCountStep extends hk {
             this.field_n = this.field_n + 1;
           }
           if (var9.field_e == 0) {
-            stackIn_6_0 = pd.field_g[param0];
+            stackIn_6_0 = KeyTallyStep.field_g[param0];
           } else {
             stackIn_6_0 = var9.field_e;
           }
@@ -120,7 +120,7 @@ final class ScoreModifierCountStep extends hk {
           }
           var7 = var6;
           LoginMethodToken.field_g = LoginMethodToken.field_g - var7;
-          pd.field_g[param0] = pd.field_g[param0] + var6;
+          KeyTallyStep.field_g[param0] = KeyTallyStep.field_g[param0] + var6;
           WeightedCacheEntry.field_l[param0] = WeightedCacheEntry.field_l[param0] + 1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

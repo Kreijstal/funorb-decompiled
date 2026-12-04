@@ -14,7 +14,7 @@ final class to {
           if (11 == hp.field_s) {
             KeyRevealStep.c((byte) 95);
           }
-          tg.a(WallTile.field_p, AnimatedScoreTallyPhase.field_i, (byte) -41, nf.field_f);
+          tg.a(WallTile.field_p, AnimatedScoreTallyPhase.field_i, (byte) -41, BallTallyStep.field_f);
           EmailLoginCredentials.drawRasterToCanvas(param1, param0, 0, 4);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "to.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

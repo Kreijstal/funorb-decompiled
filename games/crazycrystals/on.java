@@ -13,7 +13,7 @@ final class on {
         int var4 = CrazyCrystals.field_B;
         try {
           var1 = new RgbSprite(540, 140);
-          em.a((byte) 38, var1);
+          PlayerElectrocutionAnimation.pushSpriteRasterTarget((byte) 38, var1);
           RasterViewport.syncRasterClip();
           SoftwareRasterizer.clearRaster();
           sn.field_c = 0;
@@ -30,7 +30,7 @@ final class on {
           }
           FirstCrystalCountStep.field_k.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          lg.a(1);
+          QuickChatPhraseRepository.a(1);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "on.A(" + param0 + ')');
         }

@@ -152,18 +152,18 @@ final class ViewportSizingController {
     final boolean canUseAdaptiveSize(boolean param0) {
         if (!param0) {
           this.updateViewport(true);
-          if (this.field_l > jk.field_f) {
+          if (this.field_l > PlayerSparkBurstAnimation.field_f) {
             return false;
           }
-          if (mo.field_l > 0) {
+          if (DelayedIncomingPacket.field_l > 0) {
             return true;
           }
           return false;
         }
-        if (this.field_l > jk.field_f) {
+        if (this.field_l > PlayerSparkBurstAnimation.field_f) {
           return false;
         }
-        if (mo.field_l > 0) {
+        if (DelayedIncomingPacket.field_l > 0) {
           return true;
         }
         return false;
@@ -178,7 +178,7 @@ final class ViewportSizingController {
         if (!param0) {
           return;
         }
-        if (mo.field_l <= 0) {
+        if (DelayedIncomingPacket.field_l <= 0) {
           this.field_c = false;
           if (this.field_c) {
             fieldTemp$1 = this.field_i - 1;
@@ -187,7 +187,7 @@ final class ViewportSizingController {
               return;
             }
             this.field_i = this.field_o;
-            if (jk.field_f < this.field_l) {
+            if (PlayerSparkBurstAnimation.field_f < this.field_l) {
               this.field_c = false;
             } else {
               this.applyAdaptiveSize(2);
@@ -202,7 +202,7 @@ final class ViewportSizingController {
               return;
             }
             this.field_i = this.field_o;
-            if (jk.field_f < this.field_l) {
+            if (PlayerSparkBurstAnimation.field_f < this.field_l) {
               this.field_c = false;
             } else {
               this.applyAdaptiveSize(2);

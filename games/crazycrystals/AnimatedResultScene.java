@@ -13,7 +13,7 @@ abstract class AnimatedResultScene extends ResultScene {
         if (!param1) {
           this.updateResultScene((byte) 13);
         }
-        SoftwareRasterizer.fillRectangleAlpha(0, 0, 480, 480, 0, kb.field_g);
+        SoftwareRasterizer.fillRectangleAlpha(0, 0, 480, 480, 0, CampaignLevel.field_g);
         DraggableWidgetContainer.a(false, FloatingScoreLabel.field_a, 480, 480, (double)(-jj.field_b) + (double)FloatingScoreLabel.field_a.length * param0, 0, param0, 0, (byte) -32, param0 * (double)FloatingScoreLabel.field_a[0].length);
     }
 
@@ -83,15 +83,15 @@ abstract class AnimatedResultScene extends ResultScene {
 
     AnimatedResultScene() {
         jj.field_b = 0;
-        kb.field_g = 0;
+        CampaignLevel.field_g = 0;
     }
 
     ResultScene updateResultScene(byte param0) {
         if (param0 != -39) {
           return (ResultScene) null;
         }
-        if (kb.field_g < 192) {
-          kb.field_g = kb.field_g + 12;
+        if (CampaignLevel.field_g < 192) {
+          CampaignLevel.field_g = CampaignLevel.field_g + 12;
         }
         TileInspectionEntry.field_k = FloatingScoreLabel.field_a[0].length;
         RadialSelectorWidget.a(FloatingScoreLabel.field_a, 0, 0, (byte) -45);

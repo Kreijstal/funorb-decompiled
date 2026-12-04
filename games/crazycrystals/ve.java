@@ -111,7 +111,7 @@ final class ve extends DefaultTextWidgetRenderer {
         this.field_s = param0;
         this.field_u = ValidationStatusIcon.field_B;
         this.field_r = param1;
-        this.field_p = mo.field_m;
+        this.field_p = DelayedIncomingPacket.field_m;
         this.field_q = param2;
     }
 

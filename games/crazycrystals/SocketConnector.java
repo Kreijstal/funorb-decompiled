@@ -322,7 +322,7 @@ abstract class SocketConnector {
           }
           var2Lifetime1 = LevelProgressUpdate.loadRootArchiveFile("crystalplacement", 1);
           if (var2Lifetime1 != null) {
-            o.field_h = EncodedNameLoginCredentials.a((byte) -72, var2Lifetime1);
+            DelayedGamePhase.field_h = EncodedNameLoginCredentials.a((byte) -72, var2Lifetime1);
           }
           var2Lifetime2 = LevelProgressUpdate.loadRootArchiveFile("keycode_map", 1);
           if (var2Lifetime2 != null) {
@@ -358,11 +358,11 @@ abstract class SocketConnector {
           }
           var2Lifetime10 = LevelProgressUpdate.loadRootArchiveFile("keycode_p2down", 1);
           if (null != var2Lifetime10) {
-            ji.field_t = var2Lifetime10[0] & 255;
+            SparkBurstTileOverlay.field_t = var2Lifetime10[0] & 255;
           }
           var2Lifetime11 = LevelProgressUpdate.loadRootArchiveFile("esc", 1);
           if (var2Lifetime11 != null) {
-            ji.field_u = EncodedNameLoginCredentials.a((byte) -112, var2Lifetime11);
+            SparkBurstTileOverlay.field_u = EncodedNameLoginCredentials.a((byte) -112, var2Lifetime11);
           }
           var2Lifetime12 = LevelProgressUpdate.loadRootArchiveFile("enter", 1);
           if (null != var2Lifetime12) {
@@ -857,7 +857,7 @@ abstract class SocketConnector {
           }
           var2Lifetime134 = LevelProgressUpdate.loadRootArchiveFile("tasterlevel_suffix", 1);
           if (var2Lifetime134 != null) {
-            pe.field_n = EncodedNameLoginCredentials.a((byte) -128, var2Lifetime134);
+            RasterStateSnapshot.field_n = EncodedNameLoginCredentials.a((byte) -128, var2Lifetime134);
           }
           var2Lifetime135 = LevelProgressUpdate.loadRootArchiveFile("tasterlevel_topmessage", 1);
           if (null != var2Lifetime135) {
@@ -1173,7 +1173,7 @@ abstract class SocketConnector {
           }
           var2Lifetime213 = LevelProgressUpdate.loadRootArchiveFile("player_whomessage_multi", 1);
           if (null != var2Lifetime213) {
-            fh.field_j = EncodedNameLoginCredentials.a((byte) -79, var2Lifetime213);
+            SpiderClearingBonus.field_j = EncodedNameLoginCredentials.a((byte) -79, var2Lifetime213);
           }
           var2Lifetime214 = LevelProgressUpdate.loadRootArchiveFile("player_whomessage_helper", 1);
           if (null != var2Lifetime214) {
@@ -1197,7 +1197,7 @@ abstract class SocketConnector {
           }
           var2Lifetime219 = LevelProgressUpdate.loadRootArchiveFile("rock_information", 1);
           if (null != var2Lifetime219) {
-            rl.field_g = EncodedNameLoginCredentials.a((byte) -120, var2Lifetime219);
+            FirstCrystalTallyStep.field_g = EncodedNameLoginCredentials.a((byte) -120, var2Lifetime219);
           }
           var2Lifetime220 = LevelProgressUpdate.loadRootArchiveFile("safe_name", 1);
           if (null != var2Lifetime220) {
@@ -1209,7 +1209,7 @@ abstract class SocketConnector {
           }
           var2Lifetime222 = LevelProgressUpdate.loadRootArchiveFile("spider_name", 1);
           if (null != var2Lifetime222) {
-            ec.field_n = EncodedNameLoginCredentials.a((byte) -110, var2Lifetime222);
+            SurvivalBonus.field_n = EncodedNameLoginCredentials.a((byte) -110, var2Lifetime222);
           }
           var2Lifetime223 = LevelProgressUpdate.loadRootArchiveFile("spider_information", 1);
           if (var2Lifetime223 != null) {
@@ -1217,7 +1217,7 @@ abstract class SocketConnector {
           }
           var2Lifetime224 = LevelProgressUpdate.loadRootArchiveFile("spiderweb_name", 1);
           if (null != var2Lifetime224) {
-            tn.field_m = EncodedNameLoginCredentials.a((byte) -127, var2Lifetime224);
+            OffsetSparkBurstOverlay.field_m = EncodedNameLoginCredentials.a((byte) -127, var2Lifetime224);
           }
           var2Lifetime225 = LevelProgressUpdate.loadRootArchiveFile("spiderweb_information", 1);
           if (null != var2Lifetime225) {
@@ -1321,7 +1321,7 @@ abstract class SocketConnector {
           }
           var2Lifetime250 = LevelProgressUpdate.loadRootArchiveFile("tutorial_2_14", 1);
           if (null != var2Lifetime250) {
-            fn.field_g = EncodedNameLoginCredentials.a((byte) -108, var2Lifetime250);
+            BallClearingBonus.field_g = EncodedNameLoginCredentials.a((byte) -108, var2Lifetime250);
           }
           var2Lifetime251 = LevelProgressUpdate.loadRootArchiveFile("tutorial_3_1", 1);
           if (null != var2Lifetime251) {
@@ -1361,7 +1361,7 @@ abstract class SocketConnector {
           }
           var2Lifetime260 = LevelProgressUpdate.loadRootArchiveFile("tutorial_4_19", 1);
           if (var2Lifetime260 != null) {
-            hm.field_a = EncodedNameLoginCredentials.a((byte) -128, var2Lifetime260);
+            MeshMaterial.field_a = EncodedNameLoginCredentials.a((byte) -128, var2Lifetime260);
           }
           var2Lifetime261 = LevelProgressUpdate.loadRootArchiveFile("tutorial_5_3", 1);
           if (null != var2Lifetime261) {
@@ -1381,7 +1381,7 @@ abstract class SocketConnector {
           }
           var2Lifetime265 = LevelProgressUpdate.loadRootArchiveFile("tutorial_5_25", 1);
           if (var2Lifetime265 != null) {
-            tn.field_o = EncodedNameLoginCredentials.a((byte) -101, var2Lifetime265);
+            OffsetSparkBurstOverlay.field_o = EncodedNameLoginCredentials.a((byte) -101, var2Lifetime265);
           }
           var2Lifetime266 = LevelProgressUpdate.loadRootArchiveFile("tutorial_5_28", 1);
           if (var2Lifetime266 != null) {
@@ -1389,7 +1389,7 @@ abstract class SocketConnector {
           }
           var2Lifetime267 = LevelProgressUpdate.loadRootArchiveFile("developerquote", 1);
           if (null != var2Lifetime267) {
-            pp.field_i = EncodedNameLoginCredentials.a((byte) -106, var2Lifetime267);
+            CampaignProgressRequest.field_i = EncodedNameLoginCredentials.a((byte) -106, var2Lifetime267);
           }
           var2Lifetime268 = LevelProgressUpdate.loadRootArchiveFile("mb_screenshot_captions,0", 1);
           if (var2Lifetime268 != null) {

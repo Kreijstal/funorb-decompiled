@@ -89,7 +89,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (StickyBall.a((CharSequence) ((Object) var4), (byte) -123) &&
+                      if (StickyBall.isDecimalInteger((CharSequence) ((Object) var4), (byte) -123) &&
                         !(SpiderCountStep.a(100, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(0, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -334,7 +334,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             this.field_b = true;
             System.out.println("error_game_" + param1);
             try {
-              JavaScriptBridge.callWithoutArguments(le.b((byte) -20), "loggedout", 28);
+              JavaScriptBridge.callWithoutArguments(FirstTryBonus.getActiveApplet((byte) -20), "loggedout", 28);
               if (param0 != 0) {
                 this.field_b = false;
               }
@@ -503,7 +503,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           LoginMethodToken.field_d = true;
           OffsetEntityTile.field_t = true;
           DisplayMode.field_f = true;
-          em.field_f = false;
+          PlayerElectrocutionAnimation.field_f = false;
           bd.field_m = lo.correctedCurrentTimeMillis((byte) 95);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -520,8 +520,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
         try {
           FirstCrystalRevealStep.field_j = lo.correctedCurrentTimeMillis((byte) 119);
-          fh.sleepMillis(true, 5000L);
-          rd.field_g = null;
+          SpiderClearingBonus.sleepMillis(true, 5000L);
+          SpiderTallyStep.field_g = null;
           this.shutdownApplet(false, false);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "wa.destroy()");
@@ -553,7 +553,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   return;
                 }
               }
-              em.field_f = true;
+              PlayerElectrocutionAnimation.field_f = true;
             }
             return;
           }
@@ -671,14 +671,14 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               SecondaryNodeDequeIterator.field_b = param5;
               SocketArchiveNetworkClient.field_r = param6;
               MouseWheelInput.field_c = param6;
-              WallTile.field_w = le.b((byte) -20);
+              WallTile.field_w = FirstTryBonus.getActiveApplet((byte) -20);
               dupTemp$0 = new PlatformTaskDispatcher(param1, param3, param2, true);
               ResultScene.field_a = dupTemp$0;
-              rd.field_g = dupTemp$0;
+              SpiderTallyStep.field_g = dupTemp$0;
               var8 = ResultScene.field_a.requestThreadStart((Runnable) (this), 2, 1);
               while (true) {
                 if (0 == var8.status) {
-                  fh.sleepMillis(true, 10L);
+                  SpiderClearingBonus.sleepMillis(true, 10L);
                   if (var9 == 0) {
                     continue;
                   }

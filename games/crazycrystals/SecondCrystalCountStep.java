@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class SecondCrystalCountStep extends um {
+final class SecondCrystalCountStep extends SecondCrystalTallyStep {
     static RgbSprite field_h;
     static String field_j;
     private int field_g;
@@ -34,11 +34,11 @@ final class SecondCrystalCountStep extends um {
 
     final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
         if (param0) {
-          pd.field_g[param1] = pd.field_g[param1] + param2 * 100;
+          KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + param2 * 100;
           return;
         }
         this.applyRemainingTallyPoints(true, 97, 64, -58);
-        pd.field_g[param1] = pd.field_g[param1] + param2 * 100;
+        KeyTallyStep.field_g[param1] = KeyTallyStep.field_g[param1] + param2 * 100;
     }
 
     final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {

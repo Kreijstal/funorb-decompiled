@@ -96,7 +96,7 @@ final class w extends IntrusiveNode {
             return stackIn_4_0;
           }
           if (var2_int > 63) {
-            stackIn_8_0 = hk.field_d;
+            stackIn_8_0 = ScoreModifierTallyStep.field_d;
             return stackIn_8_0;
           }
           for (var3 = 0; var3 < var2_int; var3++) {

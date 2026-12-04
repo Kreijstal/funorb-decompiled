@@ -22,16 +22,16 @@ final class NameAvailabilityCheck {
     }
 
     final static void initializePlayerDeathSoundPlayers(byte param0) {
-        vl.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(hk.field_e, 100, 0));
+        vl.field_f = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(ScoreModifierTallyStep.field_e, 100, 0));
         SecondaryNodeDeque.field_d = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(AccountFormValue.field_g, 100, 0));
         if (param0 >= -95) {
           field_a = (String) null;
         }
-        SocketConnector.field_a = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(mo.field_i, 100, 0));
+        SocketConnector.field_a = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(DelayedIncomingPacket.field_i, 100, 0));
         CrystalTile.field_p = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(MusicPatchNode.field_h, 100, 0));
         AccountCreationResultPanel.field_mb = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(QuickChatParameterType.field_d, 100, 0));
         ValidationStatusWidget.field_M = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(PasswordValidator.field_m, 100, 0));
-        ec.field_k = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(RockTile.field_x, 100, 0));
+        SurvivalBonus.field_k = new SpatialSoundEffect(RawPcmStream.createForPlaybackRate(RockTile.field_x, 100, 0));
     }
 
     public static void clearStaticReferences(boolean param0) {
@@ -44,13 +44,13 @@ final class NameAvailabilityCheck {
     }
 
     final static void loadPlayerDeathSounds(int param0, ResourceArchive param1, ResourceArchive param2) {
-        hk.field_e = VorbisSample.loadByName(param2, "initialset", "crushed").decodeAllToPcm();
+        ScoreModifierTallyStep.field_e = VorbisSample.loadByName(param2, "initialset", "crushed").decodeAllToPcm();
         if (param0 != 0) {
           return;
         }
         try {
           AccountFormValue.field_g = SynthesizedSoundEffect.loadByName(param1, "initialset", "fall-into-hole").toPcmSample();
-          mo.field_i = VorbisSample.loadByName(param2, "initialset", "got-by-spider").decodeAllToPcm();
+          DelayedIncomingPacket.field_i = VorbisSample.loadByName(param2, "initialset", "got-by-spider").decodeAllToPcm();
           MusicPatchNode.field_h = VorbisSample.loadByName(param2, "initialset", "blown-up").decodeAllToPcm();
           QuickChatParameterType.field_d = VorbisSample.loadByName(param2, "initialset", "electrocuted-buzz").decodeAllToPcm();
           PasswordValidator.field_m = SynthesizedSoundEffect.loadByName(param1, "initialset", "electrocuted-end").toPcmSample();
@@ -93,7 +93,7 @@ final class NameAvailabilityCheck {
           ao.field_b = LevelProgressUpdate.loadNamedSpriteSet("validation", "commonui", param2, false);
           BombClearingBonus.field_i = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo12", 17153));
           AsyncUrlDownload.field_h = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14", 17153));
-          mo.field_m = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14bold", 17153));
+          DelayedIncomingPacket.field_m = (BitmapFont) ((Object) lj.a(param2, "commonui", param3, "arezzo14bold", 17153));
           var17 = new RgbSprite(param1.getFileByName(7693, "", "button.gif"), (java.awt.Component) ((Object) DialogMessagePane.field_D));
           CachedArchiveSource.loadNamedIndexedSprite(param2, "commonui", (byte) -92, "dropdown");
           var5 = SafeTile.loadNamedIndexedSprites(param2, "screen_options", "commonui", false);
@@ -133,7 +133,7 @@ final class NameAvailabilityCheck {
           var12 = new RgbSprite(var17.field_l - 2 * var9Lifetime1, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          lg.a(1);
+          QuickChatPhraseRepository.a(1);
           ValidationStatusIcon.field_B = new RgbSprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "e.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');

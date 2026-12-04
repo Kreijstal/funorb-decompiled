@@ -121,7 +121,7 @@ final class WhirlpoolHasher {
           String var16 = null;
           String var17 = null;
           int var18 = 0;
-          pi var19 = null;
+          ReflectionCheckRequest var19 = null;
           byte[][] var20 = null;
           String var21 = null;
           String var22 = null;
@@ -129,7 +129,7 @@ final class WhirlpoolHasher {
           int var14Lifetime1;
           var15 = CrazyCrystals.field_B;
           try {
-            var19 = new pi();
+            var19 = new ReflectionCheckRequest();
             var19.field_i = param0.readUnsignedByte(255);
             var19.field_l = param0.readInt((byte) -61);
             var19.field_g = new int[var19.field_i];
@@ -275,7 +275,7 @@ final class WhirlpoolHasher {
             var8 = 255 & param2[var5_int] << var6 | (param2[var5_int + 1] & 255) >>> -var6 + 8;
             if (0 <= var8 &&
               var8 < 256) {
-              this.field_c[this.field_j] = (byte)hm.bitwiseOr((int) this.field_c[this.field_j], var8 >>> var7);
+              this.field_c[this.field_j] = (byte)MeshMaterial.bitwiseOr((int) this.field_c[this.field_j], var8 >>> var7);
               this.field_i = this.field_i + (8 - var7);
               this.field_j = this.field_j + 1;
               if (this.field_i == 512) {
@@ -295,7 +295,7 @@ final class WhirlpoolHasher {
             var8Lifetime1 = 0;
           } else {
             var8Lifetime1 = param2[var5_int] << var6 & 255;
-            this.field_c[this.field_j] = (byte)hm.bitwiseOr((int) this.field_c[this.field_j], var8Lifetime1 >>> var7);
+            this.field_c[this.field_j] = (byte)MeshMaterial.bitwiseOr((int) this.field_c[this.field_j], var8Lifetime1 >>> var7);
           }
           if (param1 + (long)var7 < 8L) {
             this.field_i = (int)((long)this.field_i + param1);
@@ -452,7 +452,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = CrazyCrystals.field_B;
         try {
-          this.field_c[this.field_j] = (byte)hm.bitwiseOr((int) this.field_c[this.field_j], 128 >>> SpiderWebTile.bitwiseAnd(7, this.field_i));
+          this.field_c[this.field_j] = (byte)MeshMaterial.bitwiseOr((int) this.field_c[this.field_j], 128 >>> SpiderWebTile.bitwiseAnd(7, this.field_i));
           this.field_j = this.field_j + 1;
           if (!param1) {
             WhirlpoolHasher.clearStaticReferences((byte) -28);
@@ -541,7 +541,7 @@ final class WhirlpoolHasher {
               var5Lifetime4 = var8;
               var5Lifetime5 = var8;
               if (0 != param1.length()) {
-                var5Lifetime6 = var8 + "; Expires=" + sm.formatCookieExpiryDate(lo.correctedCurrentTimeMillis((byte) -101) + 94608000000L, (byte) 126) + "; Max-Age=" + 94608000L;
+                var5Lifetime6 = var8 + "; Expires=" + AdvanceLevelAfterTallyPhase.formatCookieExpiryDate(lo.correctedCurrentTimeMillis((byte) -101) + 94608000000L, (byte) 126) + "; Max-Age=" + 94608000L;
               } else {
                 var5Lifetime6 = var8 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
               }
@@ -550,7 +550,7 @@ final class WhirlpoolHasher {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;
             }
-            hk.a(112, param2);
+            ScoreModifierTallyStep.updateBrowserNavigationLinks(112, param2);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

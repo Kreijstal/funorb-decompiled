@@ -87,7 +87,7 @@ final class ArchiveLoadingProgress {
             stackIn_4_0 = BouncyBall.field_F.stringWidth(param2);
             return stackIn_4_0;
           }
-          stackIn_2_0 = ec.field_m.stringWidth(param2);
+          stackIn_2_0 = SurvivalBonus.field_m.stringWidth(param2);
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -168,7 +168,7 @@ final class ArchiveLoadingProgress {
             stackIn_4_0 = BouncyBall.field_F.stringWidth(param2);
             return stackIn_4_0;
           }
-          stackIn_2_0 = ec.field_m.stringWidth(param2);
+          stackIn_2_0 = SurvivalBonus.field_m.stringWidth(param2);
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

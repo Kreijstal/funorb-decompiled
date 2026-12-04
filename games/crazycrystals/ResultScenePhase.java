@@ -47,7 +47,7 @@ abstract class ResultScenePhase {
           }
           var3 = (byte[]) (param2);
           if (param1) {
-            stackIn_11_0 = sm.copyBytes(30, var3);
+            stackIn_11_0 = AdvanceLevelAfterTallyPhase.copyBytes(30, var3);
             return stackIn_11_0;
           }
           stackIn_9_0 = var3;

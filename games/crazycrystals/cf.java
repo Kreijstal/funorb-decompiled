@@ -4,7 +4,7 @@
 final class cf {
     static IntrusiveDeque field_c;
     static int[] field_b;
-    static mk field_a;
+    static GameConnectionStage field_a;
     static int[] field_g;
     static PcmSample field_f;
     static String field_h;
@@ -48,7 +48,7 @@ final class cf {
         field_c = new IntrusiveDeque();
         field_b = new int[8192];
         field_g = new int[8192];
-        field_a = new mk();
+        field_a = new GameConnectionStage();
         field_h = "Back";
         field_e = new java.awt.Color(10040319);
     }

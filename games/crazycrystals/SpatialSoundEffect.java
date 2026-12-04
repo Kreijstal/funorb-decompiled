@@ -160,11 +160,11 @@ final class SpatialSoundEffect {
           var3_int = -30 + CachedArchiveSource.field_m.field_o;
           var4 = CachedArchiveSource.field_m.field_o;
           if (SecondCrystalRevealStep.field_g != 0) {
-            if (o.field_h.equals("top")) {
+            if (DelayedGamePhase.field_h.equals("top")) {
               var3_int = 0;
               var4 = 30;
             } else {
-              if (!o.field_h.equals("bottom")) {
+              if (!DelayedGamePhase.field_h.equals("bottom")) {
                 throw new IllegalStateException();
               }
             }
@@ -246,11 +246,11 @@ final class SpatialSoundEffect {
 
     final static void initializeStartupLogoAnimation(PcmStreamMixer param0, int param1, ResourceArchive param2, int param3) {
         try {
-          lc.field_a = param3 * sm.d((byte) -104) / 1000;
-          nl.predecodeStartupLogoSound(param2, 640);
+          lc.field_a = param3 * AdvanceLevelAfterTallyPhase.d((byte) -104) / 1000;
+          PlayerFallIntoHoleAnimation.predecodeStartupLogoSound(param2, 640);
           ArchiveProvider.a(param2, (byte) 65);
           HoleTile.loadFinalFrameLayers((byte) -67, param2);
-          fh.a(true);
+          SpiderClearingBonus.a(true);
           on.buildStartupLogoGlowSprite(-85);
           sn.field_c = param1 - lc.field_a;
         } catch (RuntimeException runtimeException) {

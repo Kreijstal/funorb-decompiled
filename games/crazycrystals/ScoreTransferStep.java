@@ -40,9 +40,9 @@ final class ScoreTransferStep extends ResultScenePhase {
         if (param0 != -2) {
           ScoreTransferStep.clearStaticReferences(true);
         }
-        while (var5_int < pd.field_g.length) {
+        while (var5_int < KeyTallyStep.field_g.length) {
           var6 = 10;
-          var7 = pd.field_g[var5_int];
+          var7 = KeyTallyStep.field_g[var5_int];
           if (var7 < 0) {
             var7 = -var7;
           }
@@ -57,7 +57,7 @@ final class ScoreTransferStep extends ResultScenePhase {
           } else {
             var6 = var6 * 5;
           }
-          var7Lifetime2 = pd.field_g[var5_int];
+          var7Lifetime2 = KeyTallyStep.field_g[var5_int];
           var8 = (131072 + (HighscoreCategoryMenu.field_l[var5_int] * 16384 + 18)) / 37;
           if (var6 >= var7Lifetime2) {
             if (-var6 <= var7Lifetime2) {
@@ -86,7 +86,7 @@ final class ScoreTransferStep extends ResultScenePhase {
               var2 = var9;
             }
           }
-          pd.field_g[var5_int] = var7Lifetime2;
+          KeyTallyStep.field_g[var5_int] = var7Lifetime2;
           this.checkPlayerScoreAchievements((byte) -95, var5_int);
           var5_int++;
         }
@@ -108,7 +108,7 @@ final class ScoreTransferStep extends ResultScenePhase {
         TextLayout.field_d.removeChildStream(this.field_g);
         TextLayout.field_d.playSampleWithPan(dn.field_e, 100, 128 * KeyTile.field_m, 8192);
         var5 = new WallTile(-1, 1);
-        for (var6Lifetime2 = 0; var6Lifetime2 < pd.field_g.length; var6Lifetime2++) {
+        for (var6Lifetime2 = 0; var6Lifetime2 < KeyTallyStep.field_g.length; var6Lifetime2++) {
           var7Lifetime1 = q.field_a[LaserBeamTile.field_n[var6Lifetime2]].field_i;
           var8Lifetime1 = 0;
           while (var7Lifetime1 > 0) {
@@ -125,26 +125,26 @@ final class ScoreTransferStep extends ResultScenePhase {
             FloatingScoreLabel.field_a[14][var9Lifetime1] = (PuzzleTile) ((Object) var5);
           }
         }
-        return (ResultScenePhase) ((Object) new o(60, new sm()));
+        return (ResultScenePhase) ((Object) new DelayedGamePhase(60, new AdvanceLevelAfterTallyPhase()));
     }
 
     private final void checkPlayerScoreAchievements(byte param0, int param1) {
         int var3 = 0;
         int var3Lifetime1;
-        if (uo.field_o <= FrameTimer.field_b[CrystalTile.field_o] &&
+        if (PlayerExplosionAnimation.field_o <= FrameTimer.field_b[CrystalTile.field_o] &&
           !(CrystalTile.field_o < 1)) {
           var3 = q.field_a[LaserBeamTile.field_n[param1]].field_i;
           if (1000 <= var3) {
-            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 247, ScrollArrowButton.field_j, 8, ArchiveNetworkClient.field_l);
+            rc.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 247, ScrollArrowButton.field_j, 8, ArchiveNetworkClient.field_l);
           }
           if (5000 <= var3) {
-            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 246, ScrollArrowButton.field_j, 9, ArchiveNetworkClient.field_l);
+            rc.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 246, ScrollArrowButton.field_j, 9, ArchiveNetworkClient.field_l);
           }
           if (var3 >= 20000) {
-            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 245, ScrollArrowButton.field_j, 10, ArchiveNetworkClient.field_l);
+            rc.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 245, ScrollArrowButton.field_j, 10, ArchiveNetworkClient.field_l);
           }
           if (50000 <= var3) {
-            rc.recordAchievementUnlock(1, fn.field_j, LoginMethodToken.field_g, 244, ScrollArrowButton.field_j, 11, ArchiveNetworkClient.field_l);
+            rc.recordAchievementUnlock(1, BallClearingBonus.field_j, LoginMethodToken.field_g, 244, ScrollArrowButton.field_j, 11, ArchiveNetworkClient.field_l);
           }
           BouncyBall.queueAchievementNotices(-10935);
         }
@@ -155,7 +155,7 @@ final class ScoreTransferStep extends ResultScenePhase {
         if (param0 >= -108) {
           return false;
         }
-        return LevelLostEntrancePhase.hasStatsButtonMarker(le.b((byte) -20), -94);
+        return LevelLostEntrancePhase.hasStatsButtonMarker(FirstTryBonus.getActiveApplet((byte) -20), -94);
     }
 
     final void disposePhase(byte param0) {
@@ -177,13 +177,13 @@ final class ScoreTransferStep extends ResultScenePhase {
         if (param0 != -90) {
           ScoreTransferStep.drawMenuButtonFrame(44, true, -68, -50, 65, false);
         }
-        while (pd.field_g.length > var2) {
+        while (KeyTallyStep.field_g.length > var2) {
           dupTemp$0 = q.field_a[LaserBeamTile.field_n[var2]];
-          dupTemp$0.field_i = dupTemp$0.field_i + pd.field_g[var2];
+          dupTemp$0.field_i = dupTemp$0.field_i + KeyTallyStep.field_g[var2];
           this.checkPlayerScoreAchievements((byte) -94, var2);
           var2++;
         }
-        return (ResultScenePhase) ((Object) new sm());
+        return (ResultScenePhase) ((Object) new AdvanceLevelAfterTallyPhase());
     }
 
     public static void clearStaticReferences(boolean param0) {

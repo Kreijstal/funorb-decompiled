@@ -71,7 +71,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
           var5Lifetime1 = AsyncUrlDownload.field_j[11] >> 8;
           var6Lifetime1 = sn.field_c << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = rl.sampleFixedPointSine(var6Lifetime1, (byte) -23) >> 8;
+          var8Lifetime1 = FirstCrystalTallyStep.sampleFixedPointSine(var6Lifetime1, (byte) -23) >> 8;
           var9Lifetime1 = IntrusiveDequeIterator.sampleFixedPointCosine(var6Lifetime1, 500) >> 8;
           if (ScoreModifierCountStep.field_i != -1 &&
             IsaacRandom.field_h != -1) {
@@ -137,7 +137,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
 
     final static void requestReconnect(BitmapFont param0, int param1, int param2, int param3, int param4, int param5) {
         try {
-          tn.e((byte) -128);
+          OffsetSparkBurstOverlay.e((byte) -128);
           if (param5 != -17213) {
             field_h = (RgbSprite[]) null;
           }
@@ -175,8 +175,8 @@ final class LevelCompleteScene extends AnimatedResultScene {
             if (q.field_a[LaserBeamTile.field_n[var2]].field_i != 0) {
               FriendlyFirePenalty.field_l.drawRightAligned(Integer.toString(q.field_a[LaserBeamTile.field_n[var2]].field_i), 15 * (HighscoreCategoryMenu.field_l[var2] + 9) - 37, 460 + (0 + jj.field_b - 255), var4, -1);
             }
-            if (0 != pd.field_g[var2]) {
-              FriendlyFirePenalty.field_l.drawRightAligned(Integer.toString(pd.field_g[var2]), -37 + (HighscoreCategoryMenu.field_l[var2] + 9) * 15, -255 + (0 + jj.field_b) + 480, 16760896, -1);
+            if (0 != KeyTallyStep.field_g[var2]) {
+              FriendlyFirePenalty.field_l.drawRightAligned(Integer.toString(KeyTallyStep.field_g[var2]), -37 + (HighscoreCategoryMenu.field_l[var2] + 9) * 15, -255 + (0 + jj.field_b) + 480, 16760896, -1);
             }
             if (!PlayerLevelStatistics.field_a) {
               for (var5 = WeightedCacheEntry.field_l[var2]; LevelLostScene.field_i[var2] > var5; var5++) {
@@ -286,7 +286,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
           }
         }
         HighscoreCategoryMenu.field_l = new int[var4];
-        pd.field_g = new int[var4];
+        KeyTallyStep.field_g = new int[var4];
         LaserBeamTile.field_n = new int[var4];
         var4Lifetime1 = 0;
         for (var5Lifetime1 = 0; var5Lifetime1 < 3; var5Lifetime1++) {
@@ -341,16 +341,16 @@ final class LevelCompleteScene extends AnimatedResultScene {
         BombClearingBonus stackIn_18_4 = null;
         String stackIn_18_5 = null;
         int stackIn_20_2;
-        fn stackIn_20_3;
-        fn stackIn_20_4;
-        fn stackIn_21_3 = null;
-        fn stackIn_21_4 = null;
+        BallClearingBonus stackIn_20_3;
+        BallClearingBonus stackIn_20_4;
+        BallClearingBonus stackIn_21_3 = null;
+        BallClearingBonus stackIn_21_4 = null;
         String stackIn_21_5 = null;
         int stackIn_23_2;
-        fh stackIn_23_3;
-        fh stackIn_23_4;
-        fh stackIn_24_3;
-        fh stackIn_24_4;
+        SpiderClearingBonus stackIn_23_3;
+        SpiderClearingBonus stackIn_23_4;
+        SpiderClearingBonus stackIn_24_3;
+        SpiderClearingBonus stackIn_24_4;
         String stackIn_24_5;
         int var2;
         int var3;
@@ -407,7 +407,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
           stackIn_21_4 = null;
           stackIn_21_5 = DequeWidgetContainer.field_u;
         }
-        stackIn_17_0[stackIn_20_2] = (ScoreModifier) ((Object) new fn(stackIn_21_5, 50, var2, var3));
+        stackIn_17_0[stackIn_20_2] = (ScoreModifier) ((Object) new BallClearingBonus(stackIn_21_5, 50, var2, var3));
         stackIn_23_2 = 5;
         stackIn_23_3 = null;
         stackIn_23_4 = null;
@@ -420,8 +420,8 @@ final class LevelCompleteScene extends AnimatedResultScene {
           stackIn_24_4 = null;
           stackIn_24_5 = KeyCountStep.field_m;
         }
-        stackIn_17_0[stackIn_23_2] = (ScoreModifier) ((Object) new fh(stackIn_24_5, 50, var2, var3));
-        stackIn_17_0[6] = (ScoreModifier) ((Object) new le(PasswordValidator.field_l, 0, var2, var3));
+        stackIn_17_0[stackIn_23_2] = (ScoreModifier) ((Object) new SpiderClearingBonus(stackIn_24_5, 50, var2, var3));
+        stackIn_17_0[6] = (ScoreModifier) ((Object) new FirstTryBonus(PasswordValidator.field_l, 0, var2, var3));
         stackIn_17_0[7] = (ScoreModifier) ((Object) new FriendlyFirePenalty(FloorTile.field_l, -100, var2, var3));
         var4 = stackIn_17_0;
         ArchiveLoadingProgress.field_j = new Vector[LaserBeamTile.field_n.length];

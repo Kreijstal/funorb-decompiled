@@ -4,7 +4,7 @@
 final class FloorTile extends PuzzleTile implements Cloneable {
     private int field_o;
     private int field_i;
-    static mk field_k;
+    static GameConnectionStage field_k;
     static int field_j;
     static RgbSprite field_n;
     static int field_m;
@@ -150,7 +150,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
 
     final PuzzleTile receiveSpiderWebSpread(int param0, byte param1, int param2) {
         ScrollArrowButton.field_j = ScrollArrowButton.field_j - 1;
-        fn.field_j = fn.field_j + ArchiveNetworkClient.field_l;
+        BallClearingBonus.field_j = BallClearingBonus.field_j + ArchiveNetworkClient.field_l;
         if (param1 == -110) {
           return new SpiderWebTile(param2, param0, (PuzzleTile) (this)).receiveSpiderWebSpread(param0, (byte) -110, param2);
         }
@@ -172,7 +172,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
         try {
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
           LoginMethodToken.field_g = LoginMethodToken.field_g - ScrollArrowButton.field_j;
-          fn.field_j = fn.field_j + ScrollArrowButton.field_j;
+          BallClearingBonus.field_j = BallClearingBonus.field_j + ScrollArrowButton.field_j;
           ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
           if (param5 != -87) {
             field_l = (String) null;
@@ -341,7 +341,7 @@ final class FloorTile extends PuzzleTile implements Cloneable {
     }
 
     static {
-        field_k = new mk();
+        field_k = new GameConnectionStage();
         field_j = 33;
         field_l = "Killed a Friend";
     }

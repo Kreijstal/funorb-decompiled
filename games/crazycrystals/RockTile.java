@@ -87,7 +87,7 @@ final class RockTile extends FallingTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 23525) {
-            stackIn_4_0 = PacketBuffer.a(NodeHashTableIterator.field_e, param1, new RockTile(new FloorTile(-1)), (byte) -83, rl.field_g);
+            stackIn_4_0 = PacketBuffer.a(NodeHashTableIterator.field_e, param1, new RockTile(new FloorTile(-1)), (byte) -83, FirstCrystalTallyStep.field_g);
             return stackIn_4_0;
           }
           stackIn_2_0 = (TileInspectionEntry) null;
@@ -116,7 +116,7 @@ final class RockTile extends FallingTileEntity implements Cloneable {
           if (param2 >= 0) {
             RockTile.clearStaticReferences(false);
           }
-          fn.field_j = fn.field_j - 5;
+          BallClearingBonus.field_j = BallClearingBonus.field_j - 5;
           LoginMethodToken.field_g = LoginMethodToken.field_g - 5;
           fp.field_a = fp.field_a + 10;
           je.field_j = je.field_j + 5;

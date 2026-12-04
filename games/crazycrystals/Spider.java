@@ -105,7 +105,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           if (param0 != 23525) {
             this.resolveEntityTileHazard(115, 40, (PuzzleTile[][]) null, -25);
           }
-          stackIn_3_0 = PacketBuffer.a(ec.field_n, param1, new Spider(new FloorTile(-1), true), (byte) -83, GrowableIntArray.field_c);
+          stackIn_3_0 = PacketBuffer.a(SurvivalBonus.field_n, param1, new Spider(new FloorTile(-1), true), (byte) -83, GrowableIntArray.field_c);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -210,7 +210,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
             Spider.e((byte) -65);
           }
           LoginMethodToken.field_g = LoginMethodToken.field_g - 10;
-          fn.field_j = fn.field_j - 10;
+          BallClearingBonus.field_j = BallClearingBonus.field_j - 10;
           this.field_u = param3;
           stackIn_3_0 = super.finishEntityMove(param0, param1, param2, param3, 17512, param5, param6);
           return stackIn_3_0;
@@ -519,12 +519,12 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         double var7Lifetime1;
         if (param0 == 22075) {
           var7 = Math.sqrt(var5 * var5 + (var3 * var3 + var1 * var1));
-          ia.field_g = (int)(Math.sqrt(var7) * 12.0);
+          MostCrystalsBonus.field_g = (int)(Math.sqrt(var7) * 12.0);
           return;
         }
         field_A = (int[]) null;
         var7Lifetime1 = Math.sqrt(var5 * var5 + (var3 * var3 + var1 * var1));
-        ia.field_g = (int)(Math.sqrt(var7Lifetime1) * 12.0);
+        MostCrystalsBonus.field_g = (int)(Math.sqrt(var7Lifetime1) * 12.0);
     }
 
     final void initializeOverlayForBoard(boolean param0, boolean param1) {
@@ -559,8 +559,8 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         PuzzleTile stackIn_16_0 = null;
         PuzzleTile stackIn_19_0 = null;
         PuzzleTile stackIn_23_0 = null;
-        ji stackIn_27_0 = null;
-        ji stackIn_29_0 = null;
+        SparkBurstTileOverlay stackIn_27_0 = null;
+        SparkBurstTileOverlay stackIn_29_0 = null;
         RuntimeException stackIn_32_0 = null;
         StringBuilder stackIn_32_1 = null;
         String stackIn_33_2 = null;
@@ -569,7 +569,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;
-        ji var7 = null;
+        SparkBurstTileOverlay var7 = null;
         int var8 = 0;
         OffsetEntityTile var9 = null;
         var8 = CrazyCrystals.field_B;
@@ -591,14 +591,14 @@ final class Spider extends PositionedTileEntity implements Cloneable {
                   je.field_j = je.field_j + 2;
                   WeightedLruCache.field_a = WeightedLruCache.field_a + 2;
                   LoginMethodToken.field_g = LoginMethodToken.field_g + 400;
-                  fn.field_j = fn.field_j + 500;
-                  fn.field_j = fn.field_j + 20;
+                  BallClearingBonus.field_j = BallClearingBonus.field_j + 500;
+                  BallClearingBonus.field_j = BallClearingBonus.field_j + 20;
                   LoginMethodToken.field_g = LoginMethodToken.field_g + 20;
                   if (WidgetStateStyle.field_d == 0) {
                     ModalDialogHost.field_B = ModalDialogHost.field_B | 1 << var7_int;
                   }
                   ScrollArrowButton.field_j = ScrollArrowButton.field_j + 1;
-                  fn.field_j = fn.field_j - ArchiveNetworkClient.field_l;
+                  BallClearingBonus.field_j = BallClearingBonus.field_j - ArchiveNetworkClient.field_l;
                 }
               }
               ModalDialogHost.field_B = ModalDialogHost.field_B | 8;
@@ -612,20 +612,20 @@ final class Spider extends PositionedTileEntity implements Cloneable {
             }
             SoundCache.field_h.accumulateSpatialSound(192, this.field_o * this.field_m + 12 * param4, 12 * param1 + this.field_s * this.field_m, 0, (byte) -111);
             if ((this.field_s | this.field_o) == 0) {
-              stackIn_29_0 = new ji(this.field_l, 0, 0);
+              stackIn_29_0 = new SparkBurstTileOverlay(this.field_l, 0, 0);
               return (PuzzleTile) ((Object) stackIn_29_0);
             }
             var9 = this.d(param1, param4, param0, 85);
             if (this.field_s > 0) {
-              var9.field_l = (PuzzleTile) ((Object) new ji(var9.field_l, 0, -12 + this.field_m * this.field_s));
+              var9.field_l = (PuzzleTile) ((Object) new SparkBurstTileOverlay(var9.field_l, 0, -12 + this.field_m * this.field_s));
               stackIn_23_0 = this.field_l;
               return stackIn_23_0;
             }
             ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l + 1;
             LoginMethodToken.field_g = LoginMethodToken.field_g + ScrollArrowButton.field_j;
-            var7 = new ji(this.field_l, this.field_m * this.field_o, this.field_s * this.field_m);
+            var7 = new SparkBurstTileOverlay(this.field_l, this.field_m * this.field_o, this.field_s * this.field_m);
             if (this.field_s == 0) {
-              var9.field_l = (PuzzleTile) ((Object) new tn(var9.field_l, var7, this.field_o, 0));
+              var9.field_l = (PuzzleTile) ((Object) new OffsetSparkBurstOverlay(var9.field_l, var7, this.field_o, 0));
             }
             stackIn_27_0 = var7;
             return (PuzzleTile) ((Object) stackIn_27_0);
