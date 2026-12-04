@@ -83,7 +83,7 @@ final class MenuScreen extends DungeonAssaultScreen {
     }
 
     private final void c(int param0, int param1) {
-        sf.d(-101, param0);
+        OverheadDungeonViewport.d(-101, param0);
         DungeonRaidScreen var3 = ik.field_e;
         if (var3 == null) {
           return;
@@ -943,7 +943,7 @@ final class MenuScreen extends DungeonAssaultScreen {
             if (null != RegistrationAgreementPane.field_R) {
               ib.a(930);
             }
-            sf.openSubscriptionPage(false, DebouncedFieldValidator.c(true));
+            OverheadDungeonViewport.openSubscriptionPage(false, DebouncedFieldValidator.c(true));
           }
           if (var2 == 1) {
             gd.a(Bzip2State.field_z, 0, 0, false);

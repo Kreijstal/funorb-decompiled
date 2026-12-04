@@ -818,8 +818,8 @@ public final class DungeonAssault extends NetworkGameClient {
           ImageProducerRasterBuffer.clearStaticReferences(false);
           ag.clearStaticReferences(16760896);
           DisplayMode.clearStaticReferences((byte) -35);
-          sf.c((byte) 114);
-          lj.d(77);
+          OverheadDungeonViewport.c((byte) 114);
+          IsometricDungeonViewport.d(77);
           ro.f((byte) -88);
           oj.clearStaticReferences((byte) -29);
           uo.clearStaticReferences(-90);
@@ -914,12 +914,12 @@ public final class DungeonAssault extends NetworkGameClient {
           ef.clearStaticReferences((byte) 111);
           ao.clearDeclaredStaticReferences(10625);
           ba.clearStaticReferences((byte) 117);
-          ch.clearStaticReferences(0);
-          sc.clearStaticReferences((byte) -94);
+          UsernameLoginCredentials.clearStaticReferences(0);
+          AlternateUsernameLoginCredentials.clearStaticReferences((byte) -94);
           vl.a((byte) -115);
           e.clearStaticReferences((byte) 29);
-          qf.b(-21);
-          jf.a(!param0);
+          TextTooltip.b(-21);
+          IconLabelTooltip.a(!param0);
           fc.clearDeclaredStaticReferences(18677);
           bd.clearDeclaredStaticReferences(76);
           cp.resetStaticState((byte) -66);

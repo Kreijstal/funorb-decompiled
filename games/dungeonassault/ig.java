@@ -71,13 +71,13 @@ final class ig {
         int var1 = 0;
         if (param0 <= -25) {
           if (oo.field_d <= 32) {
-            sf.d(-110, 0);
+            OverheadDungeonViewport.d(-110, 0);
           } else {
             var1 = oo.field_d % 32;
             if (var1 == 0) {
               var1 = 32;
             }
-            sf.d(62, -var1 + oo.field_d);
+            OverheadDungeonViewport.d(62, -var1 + oo.field_d);
           }
           return;
         }

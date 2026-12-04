@@ -7,10 +7,10 @@ final class ReverbPcmStream extends PcmStream {
     private float field_r;
     private we[] field_s;
     private float field_p;
-    private el[] field_y;
+    private ReverbDelayBuffer[] field_y;
     private float field_n;
     private we[] field_x;
-    private el[] field_u;
+    private ReverbDelayBuffer[] field_u;
     private float field_v;
     private float field_m;
     private PcmStream field_t;
@@ -84,11 +84,11 @@ final class ReverbPcmStream extends PcmStream {
         int var21;
         int var22;
         we var23;
-        el var24;
+        ReverbDelayBuffer var24;
         we var25;
-        el var26;
+        ReverbDelayBuffer var26;
         we var27;
-        el var28;
+        ReverbDelayBuffer var28;
         int var6Lifetime1;
         int var6Lifetime2;
         int var6Lifetime3;
@@ -297,7 +297,7 @@ final class ReverbPcmStream extends PcmStream {
               this.field_x[var1].a();
             }
             for (var1 = 0; var1 < 4; var1++) {
-              this.field_y[var1].a();
+              this.field_y[var1].clearSamples();
             }
             this.field_s = null;
             this.field_u = null;
@@ -309,7 +309,7 @@ final class ReverbPcmStream extends PcmStream {
               this.field_x[var1].a();
             }
             for (var1 = 0; var1 < 4; var1++) {
-              this.field_y[var1].a();
+              this.field_y[var1].clearSamples();
             }
             this.field_s = new we[8];
             this.field_s[0] = new we(1139 * AudioOutput.field_t / 44100);
@@ -320,11 +320,11 @@ final class ReverbPcmStream extends PcmStream {
             this.field_s[5] = new we(1514 * AudioOutput.field_t / 44100);
             this.field_s[6] = new we(1580 * AudioOutput.field_t / 44100);
             this.field_s[7] = new we(1640 * AudioOutput.field_t / 44100);
-            this.field_u = new el[4];
-            this.field_u[0] = new el(579 * AudioOutput.field_t / 44100);
-            this.field_u[1] = new el(464 * AudioOutput.field_t / 44100);
-            this.field_u[2] = new el(364 * AudioOutput.field_t / 44100);
-            this.field_u[3] = new el(248 * AudioOutput.field_t / 44100);
+            this.field_u = new ReverbDelayBuffer[4];
+            this.field_u[0] = new ReverbDelayBuffer(579 * AudioOutput.field_t / 44100);
+            this.field_u[1] = new ReverbDelayBuffer(464 * AudioOutput.field_t / 44100);
+            this.field_u[2] = new ReverbDelayBuffer(364 * AudioOutput.field_t / 44100);
+            this.field_u[3] = new ReverbDelayBuffer(248 * AudioOutput.field_t / 44100);
             this.field_z = new int[512];
           }
         }
@@ -362,11 +362,11 @@ final class ReverbPcmStream extends PcmStream {
         this.field_x[5] = new we(1491 * AudioOutput.field_t / 44100);
         this.field_x[6] = new we(1557 * AudioOutput.field_t / 44100);
         this.field_x[7] = new we(1617 * AudioOutput.field_t / 44100);
-        this.field_y = new el[4];
-        this.field_y[0] = new el(556 * AudioOutput.field_t / 44100);
-        this.field_y[1] = new el(441 * AudioOutput.field_t / 44100);
-        this.field_y[2] = new el(341 * AudioOutput.field_t / 44100);
-        this.field_y[3] = new el(225 * AudioOutput.field_t / 44100);
+        this.field_y = new ReverbDelayBuffer[4];
+        this.field_y[0] = new ReverbDelayBuffer(556 * AudioOutput.field_t / 44100);
+        this.field_y[1] = new ReverbDelayBuffer(441 * AudioOutput.field_t / 44100);
+        this.field_y[2] = new ReverbDelayBuffer(341 * AudioOutput.field_t / 44100);
+        this.field_y[3] = new ReverbDelayBuffer(225 * AudioOutput.field_t / 44100);
         if (!AudioOutput.field_g) {
           this.field_z = new int[256];
         }

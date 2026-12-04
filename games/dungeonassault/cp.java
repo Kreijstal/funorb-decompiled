@@ -198,7 +198,7 @@ final class cp extends gd {
             }
           }
           uj.field_d = param5;
-          lj.field_u = param3;
+          IsometricDungeonViewport.field_u = param3;
           ld.field_c = param0;
           en.field_b = new RgbSprite[param4.length];
           var7 = 0;

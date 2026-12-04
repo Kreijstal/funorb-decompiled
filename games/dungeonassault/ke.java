@@ -28,8 +28,8 @@ final class ke {
           fc.field_m = fc.field_m + 1;
           hj.field_S = ProgressDialog.field_tb;
           eh.field_h = dj.field_d;
-          cp.field_U = lj.field_g;
-          lj.field_g = false;
+          cp.field_U = IsometricDungeonViewport.field_g;
+          IsometricDungeonViewport.field_g = false;
           no.field_d = PackedBitSet.field_g;
           SoundCache.field_c = ak.field_k;
           AchievementIconEntry.field_k = NetworkArchiveRequest.field_C;

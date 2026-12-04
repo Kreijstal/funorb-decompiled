@@ -71,7 +71,7 @@ final class pk extends kl {
             for (var8 = 0; var7 > var8; var8++) {
               var10[var8] = ((PacketBuffer) ((Object) var6)).readInt(-111);
             }
-            var13 = (pe) (sf.field_c.beginBackward(-24172));
+            var13 = (pe) (OverheadDungeonViewport.field_c.beginBackward(-24172));
             if (var13 != null) {
               var13.unlink(false);
               return;
@@ -93,7 +93,7 @@ final class pk extends kl {
             AsyncUrlDownload.a(-16);
             return;
           }
-          var14 = (pe) (sf.field_c.beginBackward(-24172));
+          var14 = (pe) (OverheadDungeonViewport.field_c.beginBackward(-24172));
           if (var14 == null) {
             AsyncUrlDownload.a(-43);
             return;

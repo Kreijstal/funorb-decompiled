@@ -32,7 +32,7 @@ final class fm {
           return hl.field_h;
         }
         if (param1 == 4) {
-          return lj.field_o;
+          return IsometricDungeonViewport.field_o;
         }
         if (param1 == 5) {
           return NetworkGameClient.field_D;

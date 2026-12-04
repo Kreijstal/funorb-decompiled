@@ -90,19 +90,19 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 < 34) {
           field_c = (RgbSprite) null;
           if (oo.field_d >= 224) {
-            sf.d(-93, 256);
+            OverheadDungeonViewport.d(-93, 256);
             return;
           }
           var1 = oo.field_d % 32;
-          sf.d(-105, -var1 + (32 + oo.field_d));
+          OverheadDungeonViewport.d(-105, -var1 + (32 + oo.field_d));
           return;
         }
         if (oo.field_d >= 224) {
-          sf.d(-93, 256);
+          OverheadDungeonViewport.d(-93, 256);
           return;
         }
         var1Lifetime1 = oo.field_d % 32;
-        sf.d(-105, -var1Lifetime1 + (32 + oo.field_d));
+        OverheadDungeonViewport.d(-105, -var1Lifetime1 + (32 + oo.field_d));
     }
 
     abstract String evaluateValidationMessage(int param0);

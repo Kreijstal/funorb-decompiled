@@ -834,7 +834,7 @@ final class db extends DungeonAssaultScreen {
         SpriteAnimationPlayer.field_l = new bf[6];
         var3 = 0;
         while (var3 < 6) {
-          SpriteAnimationPlayer.field_l[var3] = new bf(sf.field_b[var3]);
+          SpriteAnimationPlayer.field_l[var3] = new bf(OverheadDungeonViewport.field_b[var3]);
           var3++;
           if (var4 != 0) {
             return;

@@ -85,7 +85,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         }
         BitmapFont var5 = MusicPatchNode.field_C;
         if (null != this.field_M) {
-          var5.drawParagraph(sc.field_p, param1 + this.field_q, param3 + this.field_v, this.field_x, 20, 16777215, -1, 0, 0, var5.field_E + var5.field_H);
+          var5.drawParagraph(AlternateUsernameLoginCredentials.field_p, param1 + this.field_q, param3 + this.field_v, this.field_x, 20, 16777215, -1, 0, 0, var5.field_E + var5.field_H);
         }
     }
 

@@ -67,7 +67,7 @@ final class am {
     }
 
     static {
-        mc.b(50, 150);
+        mc.setScaledAnimationTiming(50, 150);
         field_b = new ad(1, 2, 2, 0);
     }
 }

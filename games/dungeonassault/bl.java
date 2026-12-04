@@ -133,7 +133,7 @@ final class bl {
           ml.field_a = qh.field_q.copy();
           ml.field_a.rotateCounterclockwise();
           AchievementIconEntry.field_q = dd.a((byte) -112, 4, bo.field_Kb);
-          qf.field_f = dd.a((byte) -112, 4, IntroSequenceScreen.field_y);
+          TextTooltip.field_f = dd.a((byte) -112, 4, IntroSequenceScreen.field_y);
           ModalDialogHost.field_G = dd.a((byte) -112, 4, qh.field_q);
           field_o = dd.a((byte) -112, 4, ValidationStatusWidget.field_W);
           DungeonRaidScreen.field_S = dd.a((byte) -112, 4, Bzip2State.field_x);
@@ -292,7 +292,7 @@ final class bl {
           df.field_e = oh.a(hj.field_Z, "pieces", 11091, "piece_northman");
           ef.field_e = oh.a(hj.field_Z, "pieces", 11091, "piece_ogre");
           ImageProducerRasterBuffer.field_k = oh.a(hj.field_Z, "pieces", 11091, "piece_ork_blademaster");
-          lj.field_o = oh.a(hj.field_Z, "pieces", 11091, "piece_ork_mace");
+          IsometricDungeonViewport.field_o = oh.a(hj.field_Z, "pieces", 11091, "piece_ork_mace");
           le.field_d = oh.a(hj.field_Z, "pieces", 11091, "piece_ork_shaman");
           oo.field_c = oh.a(hj.field_Z, "pieces", 11091, "piece_pitdemon");
           cg.field_b = oh.a(hj.field_Z, "pieces", 11091, "piece_priest");
@@ -304,7 +304,7 @@ final class bl {
           dk.field_b = oh.a(hj.field_Z, "pieces", 11091, "piece_skeleton");
           n.field_b = oh.a(hj.field_Z, "pieces", 11091, "piece_snake");
           DefaultTextWidgetRenderer.field_o = oh.a(hj.field_Z, "pieces", 11091, "piece_spectre");
-          jf.field_f = oh.a(hj.field_Z, "pieces", 11091, "piece_spider");
+          IconLabelTooltip.field_f = oh.a(hj.field_Z, "pieces", 11091, "piece_spider");
           DungeonAssault.field_I = oh.a(hj.field_Z, "pieces", 11091, "piece_spy");
           DebouncedFieldValidator.field_c = oh.a(hj.field_Z, "pieces", 11091, "piece_thief");
           sp.field_d = oh.a(hj.field_Z, "pieces", 11091, "piece_troglodyte");

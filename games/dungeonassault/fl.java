@@ -59,7 +59,7 @@ final class fl extends IntrusiveNode {
             field_i = (RgbSprite) null;
           }
           while (var5 != null) {
-            ch.a((byte) -16, var5, param1);
+            UsernameLoginCredentials.writeProgressUpdatePacket((byte) -16, var5, param1);
             var5 = (fn) (cb.field_a.nextBackward(4));
           }
           var4 = (al) (MusicPatchPcmStream.field_n.beginBackward(-24172));

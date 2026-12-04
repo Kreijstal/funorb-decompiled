@@ -117,7 +117,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, hn.field_t, ArchiveRequest.field_x, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, DungeonStatAllocationDialog.field_t, ArchiveRequest.field_x, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_I = new IntrusiveDeque();
     }
 

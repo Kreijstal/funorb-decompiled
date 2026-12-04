@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ch extends hl {
+class UsernameLoginCredentials extends hl {
     private long field_m;
     static sm[] field_n;
     static String field_l;
@@ -36,7 +36,7 @@ class ch extends hl {
         int var1 = -28 % ((param0 - 28) / 55);
     }
 
-    final static void a(byte param0, fn param1, int param2) {
+    final static void writeProgressUpdatePacket(byte param0, fn param1, int param2) {
         CipherPacketBuffer var7 = null;
         CipherPacketBuffer var8 = null;
         int var4 = 0;
@@ -70,7 +70,7 @@ class ch extends hl {
         }
     }
 
-    ch(long param0, String param1) {
+    UsernameLoginCredentials(long param0, String param1) {
         try {
           this.field_o = param1;
           this.field_m = param0;

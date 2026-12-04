@@ -1805,7 +1805,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("vampire_bats", false);
                 if (var2 != null) {
-                  sf.field_i = dj.a(var2, false);
+                  OverheadDungeonViewport.field_i = dj.a(var2, false);
                 }
                 var2 = gm.a("imp", param1);
                 if (var2 != null) {
@@ -2563,11 +2563,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("ability_immortal_brief,0", false);
                 if (var2 != null) {
-                  jf.field_e[0] = dj.a(var2, false);
+                  IconLabelTooltip.field_e[0] = dj.a(var2, false);
                 }
                 var2 = gm.a("ability_immortal_brief,1", false);
                 if (null != var2) {
-                  jf.field_e[1] = dj.a(var2, false);
+                  IconLabelTooltip.field_e[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("ability_chaos_champion_brief,0", param1);
                 if (var2 != null) {
@@ -2643,7 +2643,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("orb_majesty_desc", false);
                 if (var2 != null) {
-                  lj.field_j = dj.a(var2, false);
+                  IsometricDungeonViewport.field_j = dj.a(var2, false);
                 }
                 var2 = gm.a("orb_brilliance_desc", false);
                 if (null != var2) {
@@ -3521,7 +3521,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_raider_wins", param1);
                 if (null != var2) {
-                  lj.field_p = dj.a(var2, false);
+                  IsometricDungeonViewport.field_p = dj.a(var2, false);
                 }
                 var2 = gm.a("text_raider_escapes", param1);
                 if (null != var2) {
@@ -3577,7 +3577,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_raider_disarmed_trap", param1);
                 if (null != var2) {
-                  ch.field_l = dj.a(var2, param1);
+                  UsernameLoginCredentials.field_l = dj.a(var2, param1);
                 }
                 var2 = gm.a("text_status_precombat", param1);
                 if (var2 != null) {

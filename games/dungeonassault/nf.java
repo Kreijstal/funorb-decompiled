@@ -33,7 +33,7 @@ final class nf extends DualLinkNode {
             SecondaryNodeDequeIterator.field_b[var1_int] = 0L;
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
-            jf.field_g[var1_intLifetime1] = 0L;
+            IconLabelTooltip.field_g[var1_intLifetime1] = 0L;
           }
           ProgressMessageDialog.field_Kb = param0;
         } catch (RuntimeException runtimeException) {

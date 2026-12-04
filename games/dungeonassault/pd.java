@@ -142,7 +142,7 @@ final class pd extends rj {
         var4 = param0 + this.field_t;
         var5 = this.field_i + param2;
         GrowableIntArray.a(var5, AchievementIconEntry.field_q, var4, (byte) 99);
-        GrowableIntArray.a(this.field_F + var5 + 10, qf.field_f, var4, (byte) 99);
+        GrowableIntArray.a(this.field_F + var5 + 10, TextTooltip.field_f, var4, (byte) 99);
         for (var6 = 0; var6 < 7; var6++) {
           te.b(var6 + (6 + var4), var5 + 11, this.field_F - 2, DialogMessagePane.field_M);
         }

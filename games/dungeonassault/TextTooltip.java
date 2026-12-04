@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qf extends en {
+final class TextTooltip extends en {
     private String field_d;
     private String field_g;
     static RgbSprite field_f;
@@ -116,7 +116,7 @@ final class qf extends en {
     public static void b(int param0) {
         if (param0 != -21) {
           String var2 = (String) null;
-          qf.a(94, true, (String) null, (String) null);
+          TextTooltip.a(94, true, (String) null, (String) null);
         }
         field_f = null;
     }
@@ -147,7 +147,7 @@ final class qf extends en {
         return var6;
     }
 
-    qf(String param0, String param1, String param2) {
+    TextTooltip(String param0, String param1, String param2) {
         try {
           this.field_g = param1;
           this.field_d = param2;
@@ -189,7 +189,7 @@ final class qf extends en {
         return var7;
     }
 
-    qf(String param0, String param1) {
+    TextTooltip(String param0, String param1) {
         this(param0, param1, param0);
     }
 

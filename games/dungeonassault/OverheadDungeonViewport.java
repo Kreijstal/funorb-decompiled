@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sf implements cl {
+final class OverheadDungeonViewport implements DungeonViewport {
     static int field_h;
     static String field_e;
     static int[] field_b;
@@ -44,7 +44,7 @@ final class sf implements cl {
         }
     }
 
-    public final int b(int param0, int param1, int param2) {
+    public final int getTileIndexAtPosition(int param0, int param1, int param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -79,27 +79,27 @@ final class sf implements cl {
         }
     }
 
-    public final void a(int param0, int param1) {
+    public final void prepareTileEffectSprites(int param0, int param1) {
         try {
           if (param0 != 15122) {
-            this.a(-109, -25);
+            this.prepareTileEffectSprites(-109, -25);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "sf.K(" + param0 + ',' + param1 + ')');
         }
     }
 
-    public final void a(int param0) {
+    public final void clearTileHighlight(int param0) {
         try {
           if (param0 != 2985) {
-            this.a(true);
+            this.drawTileHighlight(true);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "sf.D(" + param0 + ')');
         }
     }
 
-    public final gg b(int param0, int param1) {
+    public final gg getTileScreenPosition(int param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -165,7 +165,7 @@ final class sf implements cl {
         }
     }
 
-    public final void a(byte param0) {
+    public final void startRoomTransition(byte param0) {
         try {
           int var2_int = 27 / ((param0 - 4) / 45);
         } catch (RuntimeException runtimeException) {
@@ -173,10 +173,10 @@ final class sf implements cl {
         }
     }
 
-    public final void a(boolean param0) {
+    public final void drawTileHighlight(boolean param0) {
         try {
           if (!param0) {
-            this.b((byte) -123);
+            this.drawDungeon((byte) -123);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "sf.C(" + param0 + ')');
@@ -202,7 +202,7 @@ final class sf implements cl {
         }
     }
 
-    public final void b(byte param0) {
+    public final void drawDungeon(byte param0) {
         PackedBitSet stackIn_5_0 = null;
         int stackIn_40_0 = 0;
         int stackIn_44_0 = 0;
@@ -259,7 +259,7 @@ final class sf implements cl {
           var5 = stackIn_5_0;
           var6 = 0;
           if (param0 != -55) {
-            this.b((byte) 36);
+            this.drawDungeon((byte) 36);
           }
           var7 = this.field_a;
           var8 = this.field_d;
@@ -459,17 +459,17 @@ final class sf implements cl {
         }
     }
 
-    public final void c(int param0) {
+    public final void advanceTileAnimations(int param0) {
         try {
           if (param0 != -30876) {
-            sf.d(27, 16);
+            OverheadDungeonViewport.d(27, 16);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "sf.E(" + param0 + ')');
         }
     }
 
-    public final void a(int param0, int param1, int param2) {
+    public final void startTileHighlight(int param0, int param1, int param2) {
         try {
           if (param0 != -9398) {
             field_g = -19;
@@ -479,17 +479,17 @@ final class sf implements cl {
         }
     }
 
-    public final void b(int param0) {
+    public final void rebuildDungeonRaster(int param0) {
         try {
           if (param0 != -20827) {
-            this.a(true);
+            this.drawTileHighlight(true);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "sf.J(" + param0 + ')');
         }
     }
 
-    public final void a(boolean param0, int param1, int param2) {
+    public final void drawDungeonActionOverlay(boolean param0, int param1, int param2) {
         int stackIn_33_0 = 0;
         int stackIn_40_0 = 0;
         int stackIn_77_0 = 0;
@@ -666,7 +666,7 @@ final class sf implements cl {
         }
     }
 
-    sf(DungeonRaidScreen param0, int param1, int param2) {
+    OverheadDungeonViewport(DungeonRaidScreen param0, int param1, int param2) {
         int stackIn_9_0 = 0;
         int stackIn_9_1 = 0;
         RuntimeException stackIn_35_0 = null;
@@ -702,11 +702,11 @@ final class sf implements cl {
           }
           this.field_a = param1 - (var6 >> 1);
           this.field_d = param2 - (var6 >> 1);
-          this.a(15122, 0);
-          this.a(15122, 6);
-          this.a(15122, 42);
-          this.a(15122, 48);
-          this.b(-20827);
+          this.prepareTileEffectSprites(15122, 0);
+          this.prepareTileEffectSprites(15122, 6);
+          this.prepareTileEffectSprites(15122, 42);
+          this.prepareTileEffectSprites(15122, 48);
+          this.rebuildDungeonRaster(-20827);
           jh.c();
           DungeonBuilderScreen.field_G = new RgbSprite[16];
           var7 = 0;

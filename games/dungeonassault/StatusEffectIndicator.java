@@ -9,7 +9,7 @@ final class StatusEffectIndicator {
 
     final en getTooltip() {
         if (this.field_d == null) {
-          this.field_d = (en) ((Object) new jf(this));
+          this.field_d = (en) ((Object) new IconLabelTooltip(this));
         }
         return this.field_d;
     }

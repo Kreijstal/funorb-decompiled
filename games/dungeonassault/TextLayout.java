@@ -243,9 +243,9 @@ abstract class TextLayout {
 
     final static hl a(String param0, boolean param1, long param2, boolean param3, String param4) {
         RuntimeException var6 = null;
-        sc stackIn_5_0 = null;
+        AlternateUsernameLoginCredentials stackIn_5_0 = null;
         vl stackIn_7_0 = null;
-        ch stackIn_11_0 = null;
+        UsernameLoginCredentials stackIn_11_0 = null;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -259,13 +259,13 @@ abstract class TextLayout {
             return (hl) ((Object) stackIn_7_0);
           }
           if (param3) {
-            stackIn_5_0 = new sc(param2, param0);
+            stackIn_5_0 = new AlternateUsernameLoginCredentials(param2, param0);
             return (hl) ((Object) stackIn_5_0);
           }
           if (param1) {
             field_a = (Calendar) null;
           }
-          stackIn_11_0 = new ch(param2, param0);
+          stackIn_11_0 = new UsernameLoginCredentials(param2, param0);
           return (hl) ((Object) stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

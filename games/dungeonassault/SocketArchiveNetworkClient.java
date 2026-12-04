@@ -318,7 +318,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
 
     final static void a(int param0, float param1, String param2) {
         try {
-          lj.field_e = param2;
+          IsometricDungeonViewport.field_e = param2;
           if (param0 != 10) {
             SocketArchiveNetworkClient.clearStaticReferences(-5);
           }

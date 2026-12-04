@@ -38,7 +38,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             }
             if ((var2_int & 4) != 0) {
             }
-            lj.field_g = true;
+            IsometricDungeonViewport.field_g = true;
             if (0 == (16 & var2_int)) {
             }
           }
@@ -74,7 +74,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           fc.field_m = 0;
           ProgressDialog.field_tb = param0.getX();
           dj.field_d = param0.getY();
-          lj.field_g = true;
+          IsometricDungeonViewport.field_g = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -106,7 +106,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             fc.field_m = 0;
             ProgressDialog.field_tb = param0.getX();
             dj.field_d = param0.getY();
-            lj.field_g = true;
+            IsometricDungeonViewport.field_g = true;
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "mh.mouseDragged(" + (param0 != null ? "{...}" : "null") + ')');
@@ -134,7 +134,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             fc.field_m = 0;
             ProgressDialog.field_tb = -1;
             dj.field_d = -1;
-            lj.field_g = true;
+            IsometricDungeonViewport.field_g = true;
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "mh.mouseExited(" + (param0 != null ? "{...}" : "null") + ')');
@@ -206,7 +206,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           fc.field_m = 0;
           ProgressDialog.field_tb = param0.getX();
           dj.field_d = param0.getY();
-          lj.field_g = true;
+          IsometricDungeonViewport.field_g = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -259,7 +259,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (ib.field_f != null) {
             fc.field_m = 0;
             ua.field_a = 0;
-            lj.field_g = true;
+            IsometricDungeonViewport.field_g = true;
             var2_int = param0.getModifiers();
             if (0 != (16 & var2_int)) {
             }

@@ -69,7 +69,7 @@ final class kd {
           var10 = var8;
           var3 = var10.readUnsignedByte(true);
           var10.beginBitAccess(false);
-          ch.field_n = IndexedSpriteState.a(var10, (byte) -128);
+          UsernameLoginCredentials.field_n = IndexedSpriteState.a(var10, (byte) -128);
           RaiderRecruitmentScreen.field_w = new qh[var3];
           lk.field_R = new int[var3][];
           for (var4 = 0; var3 > var4; var4++) {

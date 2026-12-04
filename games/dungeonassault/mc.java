@@ -30,7 +30,7 @@ class mc extends DefaultTextWidgetRenderer {
         this(MusicPatchNode.field_C, param0);
     }
 
-    final static void b(int param0, int param1) {
+    final static void setScaledAnimationTiming(int param0, int param1) {
         am.field_d = (param0 << 16) / param1;
         am.field_g = 100 * param0 / 150;
         am.field_c = param0 * 400 / 150;

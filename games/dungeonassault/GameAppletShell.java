@@ -519,7 +519,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               -CombatState.field_z + kd.correctedCurrentTimeMillis(-2456) > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
-                if (var2.width < sf.field_h) {
+                if (var2.width < OverheadDungeonViewport.field_h) {
                   return;
                 }
                 if (var2.height < sl.field_d) {
@@ -556,8 +556,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             this.renderFrame((byte) -82);
           }
           var2_long = kd.correctedCurrentTimeMillis(param0 - 2455);
-          var4 = jf.field_g[jl.field_d];
-          jf.field_g[jl.field_d] = var2_long;
+          var4 = IconLabelTooltip.field_g[jl.field_d];
+          IconLabelTooltip.field_g[jl.field_d] = var2_long;
           if (var4 != 0L &&
             var4 >= var2_long) {
           }
@@ -832,7 +832,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               sl.field_d = param3;
               rb.field_L = 0;
               up.field_d = param4;
-              sf.field_h = param4;
+              OverheadDungeonViewport.field_h = param4;
               CipherPacketBuffer.field_s = param6;
               ba.field_c = this;
               aj.field_Gb = 0;

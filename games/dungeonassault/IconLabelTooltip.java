@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jf extends en {
+final class IconLabelTooltip extends en {
     static String[] field_e;
     static RgbSprite field_f;
     static long[] field_g;
@@ -13,11 +13,11 @@ final class jf extends en {
         field_g = null;
         if (!param0) {
           ResourceArchive var2 = (ResourceArchive) null;
-          jf.a(18, (ResourceArchive) null, -123, (byte) -39);
+          IconLabelTooltip.a(18, (ResourceArchive) null, -123, (byte) -39);
         }
     }
 
-    private final RgbSprite c(byte param0) {
+    private final RgbSprite renderIconLabelTooltip(byte param0) {
         RgbSprite var5 = null;
         int var2 = 0;
         int var3 = 0;
@@ -90,7 +90,7 @@ final class jf extends en {
     final void a(int param0, sa param1) {
         RgbSprite var3 = null;
         try {
-          var3 = this.c((byte) 44);
+          var3 = this.renderIconLabelTooltip((byte) 44);
           param1.a(var3, param0, false, -5, param1.field_y - var3.field_v >> 1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "jf.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -99,10 +99,10 @@ final class jf extends en {
 
     final RgbSprite b(byte param0) {
         int var2 = -24 / ((-58 - param0) / 35);
-        return this.c((byte) 25);
+        return this.renderIconLabelTooltip((byte) 25);
     }
 
-    jf(StatusEffectIndicator param0) {
+    IconLabelTooltip(StatusEffectIndicator param0) {
         try {
           this.field_d = param0;
         } catch (RuntimeException runtimeException) {

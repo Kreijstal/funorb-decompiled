@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lj implements cl {
+final class IsometricDungeonViewport implements DungeonViewport {
     static String field_e;
     private int field_s;
     private int field_t;
@@ -26,7 +26,7 @@ final class lj implements cl {
     private int[] field_n;
     private RgbSprite field_d;
 
-    public final void a(boolean param0) {
+    public final void drawTileHighlight(boolean param0) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
@@ -110,7 +110,7 @@ final class lj implements cl {
         }
     }
 
-    public final void c(int param0) {
+    public final void advanceTileAnimations(int param0) {
         int discarded$0 = 0;
         int stackIn_5_0 = 0;
         int stackIn_5_1 = 0;
@@ -272,7 +272,7 @@ final class lj implements cl {
         }
     }
 
-    public final void a(boolean param0, int param1, int param2) {
+    public final void drawDungeonActionOverlay(boolean param0, int param1, int param2) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
@@ -314,7 +314,7 @@ final class lj implements cl {
             var3_int = var3_int | 2;
           }
           if (param0) {
-            this.b(-31);
+            this.rebuildDungeonRaster(-31);
           }
           if (param1 > 6 &&
             this.field_i.isBitSet(param1 + 35, (byte) 122)) {
@@ -410,7 +410,7 @@ final class lj implements cl {
         }
     }
 
-    public final void b(int param0) {
+    public final void rebuildDungeonRaster(int param0) {
         int stackIn_6_0 = 0;
         boolean stackIn_11_0 = false;
         int stackIn_33_0 = 0;
@@ -543,7 +543,7 @@ final class lj implements cl {
         }
     }
 
-    public final void a(byte param0) {
+    public final void startRoomTransition(byte param0) {
         try {
           int var2_int = -126 / ((4 - param0) / 45);
           this.field_s = mo.field_a;
@@ -552,7 +552,7 @@ final class lj implements cl {
         }
     }
 
-    public final int b(int param0, int param1, int param2) {
+    public final int getTileIndexAtPosition(int param0, int param1, int param2) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -583,7 +583,7 @@ final class lj implements cl {
         }
     }
 
-    public final gg b(int param0, int param1) {
+    public final gg getTileScreenPosition(int param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -788,7 +788,7 @@ final class lj implements cl {
         }
     }
 
-    public final void a(int param0, int param1, int param2) {
+    public final void startTileHighlight(int param0, int param1, int param2) {
         int var4_int = 0;
         int var5 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -1098,7 +1098,7 @@ final class lj implements cl {
         }
     }
 
-    lj(DungeonRaidScreen param0, int param1, int param2) {
+    IsometricDungeonViewport(DungeonRaidScreen param0, int param1, int param2) {
         this(param1, param2);
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
@@ -1114,12 +1114,12 @@ final class lj implements cl {
           this.field_v = new rh[49][];
           this.field_k = new PackedBitSet(84);
           this.field_s = -1;
-          this.a(15122, 0);
-          this.a(15122, 6);
-          this.a(15122, 42);
-          this.a(15122, 48);
+          this.prepareTileEffectSprites(15122, 0);
+          this.prepareTileEffectSprites(15122, 6);
+          this.prepareTileEffectSprites(15122, 42);
+          this.prepareTileEffectSprites(15122, 48);
           this.c((byte) 125);
-          this.b(-20827);
+          this.rebuildDungeonRaster(-20827);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1135,7 +1135,7 @@ final class lj implements cl {
         }
     }
 
-    public final void a(int param0) {
+    public final void clearTileHighlight(int param0) {
         if (param0 != 2985) {
           return;
         }
@@ -1161,7 +1161,7 @@ final class lj implements cl {
         }
     }
 
-    public final void b(byte param0) {
+    public final void drawDungeon(byte param0) {
         int stackIn_25_0 = 0;
         int stackIn_42_0 = 0;
         int stackIn_64_0 = 0;
@@ -1428,7 +1428,7 @@ final class lj implements cl {
         }
     }
 
-    public final void a(int param0, int param1) {
+    public final void prepareTileEffectSprites(int param0, int param1) {
         rh[] array$0 = null;
         int[] array$1 = null;
         int incrementValue$2 = 0;
@@ -1554,7 +1554,7 @@ final class lj implements cl {
                 42 != var2_int &&
                 var2_int != 48 &&
                 this.field_h.field_p.isBitSet(var2_int, (byte) 73)) {
-                this.a(15122, var2_int);
+                this.prepareTileEffectSprites(15122, var2_int);
               }
               var2_int++;
               continue;
@@ -1612,7 +1612,7 @@ final class lj implements cl {
         }
     }
 
-    private lj(int param0, int param1) {
+    private IsometricDungeonViewport(int param0, int param1) {
         this.field_c = null;
         this.field_d = null;
         try {
@@ -1624,7 +1624,7 @@ final class lj implements cl {
         }
     }
 
-    lj(DungeonRaidScreen param0, lj param1) {
+    IsometricDungeonViewport(DungeonRaidScreen param0, IsometricDungeonViewport param1) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -1646,7 +1646,7 @@ final class lj implements cl {
           this.field_s = -1;
           this.field_i = this.field_h.field_v;
           this.c((byte) 126);
-          this.b(-20827);
+          this.rebuildDungeonRaster(-20827);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

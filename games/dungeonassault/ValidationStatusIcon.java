@@ -124,7 +124,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("error_js5io", 116);
                 if (var2 != null) {
-                  sf.field_e = dj.a(var2, false);
+                  OverheadDungeonViewport.field_e = dj.a(var2, false);
                 }
                 var2 = rp.a("error_js5connect_full", 111);
                 if (var2 != null) {
@@ -1513,7 +1513,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("create_suggestions", param0 + 27155);
                 if (var2 != null) {
-                  sc.field_p = dj.a(var2, false);
+                  AlternateUsernameLoginCredentials.field_p = dj.a(var2, false);
                 }
                 var2 = rp.a("create_more_suggestions", 98);
                 if (null != var2) {

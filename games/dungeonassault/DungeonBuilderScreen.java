@@ -11,7 +11,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
     private gd field_w;
     static String field_K;
     private int field_F;
-    private cl field_u;
+    private DungeonViewport field_u;
     private gd field_P;
     private boolean field_s;
     static int[] field_x;
@@ -410,7 +410,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           var4 = (rj) (this.field_p.nextBackward(4));
         } while (var15 == 0);
         if (gl.field_Lb) {
-          this.field_u.b((byte) -55);
+          this.field_u.drawDungeon((byte) -55);
           if (var15 != 0) {
             this.a(8, 80, 394);
           }
@@ -468,7 +468,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
                 var8 = 421 - (189 - (var7 + var6) * 27);
                 var9 = 80 + 20 * (-var7 + (var6 + 7));
                 if (gl.field_Lb) {
-                  var16 = this.field_u.b(this.field_F, -15390);
+                  var16 = this.field_u.getTileScreenPosition(this.field_F, -15390);
                   var8 = -1 + var16.field_f;
                   var9 = 7 + var16.field_b;
                 }
@@ -1181,7 +1181,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
 
     private final int findDungeonTileAt(int param0, int param1, int param2) {
         if (this.field_u != null) {
-          return this.field_u.b(param0, 19091, param1);
+          return this.field_u.getTileIndexAtPosition(param0, 19091, param1);
         }
         param1 -= 98;
         param0 -= 394;
@@ -1348,7 +1348,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           WhirlpoolHasher.field_a = DungeonBuilderScreen.a(wk.a(WhirlpoolHasher.field_a, param0 - 14), 400);
         }
         if (gl.field_Lb) {
-          this.field_u = (cl) ((Object) new sf((DungeonRaidScreen) null, 350, 261));
+          this.field_u = (DungeonViewport) ((Object) new OverheadDungeonViewport((DungeonRaidScreen) null, 350, 261));
           if (DungeonAssault.field_K != 0) {
             this.field_u = null;
           }

@@ -149,7 +149,7 @@ final class ad {
             var61 = var45.field_y;
             DualLinkNode.a(0, var61, true, 0, hk.field_b);
           } else {
-            sf.d(3);
+            OverheadDungeonViewport.d(3);
           }
           var55 = new int[param7.field_c];
           var50 = var55;
@@ -211,12 +211,12 @@ final class ad {
               stackIn_30_0 = -1;
             }
             var20 = stackIn_30_0;
-            if (ch.field_n != null &&
+            if (UsernameLoginCredentials.field_n != null &&
               null != param7.field_o &&
               param7.field_o.length > var14Lifetime1 &&
               -1 != param7.field_o[var14Lifetime1] &&
-              ch.field_n.length > param7.field_o[var14Lifetime1]) {
-              stackIn_38_0 = ch.field_n[param7.field_o[var14Lifetime1]];
+              UsernameLoginCredentials.field_n.length > param7.field_o[var14Lifetime1]) {
+              stackIn_38_0 = UsernameLoginCredentials.field_n[param7.field_o[var14Lifetime1]];
             } else {
               stackIn_38_0 = null;
             }

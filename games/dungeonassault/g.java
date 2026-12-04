@@ -157,7 +157,7 @@ final class g extends ok {
           if (param1 != 18131) {
             field_Hb = -115;
           }
-          kj.a(lj.field_e, u.field_O, -2958, SoundCache.field_e);
+          kj.a(IsometricDungeonViewport.field_e, u.field_O, -2958, SoundCache.field_e);
           ob.drawRasterToCanvas(0, -102, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "g.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

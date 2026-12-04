@@ -60,13 +60,13 @@ final class dj {
             TextLayout.field_b = param7;
             DequeWidgetContainer.field_D = param4;
             la.field_c = param5;
-            sc.field_q = param13;
+            AlternateUsernameLoginCredentials.field_q = param13;
             SpriteGeometry.field_D = param6;
-            if (null == sc.field_q.field_h) {
+            if (null == AlternateUsernameLoginCredentials.field_q.field_h) {
               return;
             }
             try {
-              PcmOutputWorker.field_b = new BufferedRandomAccessFile(sc.field_q.field_h, 64, 0);
+              PcmOutputWorker.field_b = new BufferedRandomAccessFile(AlternateUsernameLoginCredentials.field_q.field_h, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

@@ -327,7 +327,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return n.field_b;
         }
         if (param1 == 19) {
-          return jf.field_f;
+          return IconLabelTooltip.field_f;
         }
         if (20 == param1) {
           return dk.field_b;

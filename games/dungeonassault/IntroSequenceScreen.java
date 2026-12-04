@@ -117,7 +117,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
     final void initializeScreen(boolean param0) {
         wh var3 = (wh) null;
         fk.a((byte) 121, (wh) null);
-        sf.field_g = 256;
+        OverheadDungeonViewport.field_g = 256;
         ub.field_p = 0;
     }
 
@@ -149,8 +149,8 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
             var2 = -sg.field_b.field_y + 640 >> 1;
             var3 = -sg.field_b.field_v + 480 >> 1;
             sg.field_b.draw(var2, var3);
-            if (sf.field_g != 0) {
-              SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, sf.field_g);
+            if (OverheadDungeonViewport.field_g != 0) {
+              SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, OverheadDungeonViewport.field_g);
             }
             ModalDialog.field_O.b(false, 84);
             (ModalDialog.field_O.field_hb ? ok.field_Y : ub.field_i).b(ModalDialog.field_O.field_D, 32, ModalDialog.field_O.field_gb + ModalDialog.field_O.field_ob / 2 - ok.field_Y.field_i / 2);
@@ -201,16 +201,16 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         fieldTemp$0 = ub.field_p + 1;
         ub.field_p = ub.field_p + 1;
         if (fieldTemp$0 >= 150) {
-          sf.field_g = sf.field_g + 8;
-          if (sf.field_g >= 256) {
+          OverheadDungeonViewport.field_g = OverheadDungeonViewport.field_g + 8;
+          if (OverheadDungeonViewport.field_g >= 256) {
             RegistrationAgreementPane.a(0.0f, 0.0f, -7788, 0.10000000149011612f, 0.0f);
             this.finishIntroSequence(false, 4096);
             return;
           }
         } else {
-          sf.field_g = sf.field_g - 8;
-          if (sf.field_g < 0) {
-            sf.field_g = 0;
+          OverheadDungeonViewport.field_g = OverheadDungeonViewport.field_g - 8;
+          if (OverheadDungeonViewport.field_g < 0) {
+            OverheadDungeonViewport.field_g = 0;
             return;
           }
         }

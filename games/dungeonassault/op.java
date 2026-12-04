@@ -110,7 +110,7 @@ final class op {
               ta.field_c.writePrefixedString(2, var14);
               ta.field_c.writePrefixedString(2, var8);
               var15 = (CharSequence) ((Object) param4);
-              ta.field_c.writePrefixedString(2, qf.a(var15, -1));
+              ta.field_c.writePrefixedString(2, TextTooltip.a(var15, -1));
               ta.field_c.writeShort(param1, -86);
               ta.field_c.writeByte(6, param2);
               ta.field_c.writeByte(6, var9);

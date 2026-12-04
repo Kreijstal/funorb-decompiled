@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sc extends ch {
+final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     static PlatformTaskDispatcher field_q;
     static String field_p;
 
@@ -9,7 +9,7 @@ final class sc extends ch {
         field_q = null;
         field_p = null;
         if (param0 != -94) {
-          sc.clearStaticReferences((byte) -6);
+          AlternateUsernameLoginCredentials.clearStaticReferences((byte) -6);
         }
     }
 
@@ -63,7 +63,7 @@ final class sc extends ch {
         }
     }
 
-    sc(long param0, String param1) {
+    AlternateUsernameLoginCredentials(long param0, String param1) {
         super(param0, param1);
     }
 

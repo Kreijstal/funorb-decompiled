@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hn extends kl {
+final class DungeonStatAllocationDialog extends kl {
     private pp field_m;
     private String field_p;
     private pp field_r;
@@ -11,7 +11,7 @@ final class hn extends kl {
     int field_o;
     int field_n;
 
-    hn(String param0, int param1, int param2, int param3) {
+    DungeonStatAllocationDialog(String param0, int param1, int param2, int param3) {
         super(300, 174);
         try {
           this.field_o = param3;
@@ -27,7 +27,7 @@ final class hn extends kl {
         }
     }
 
-    final static void d(byte param0) {
+    final static void buildStartupLogoGlow(byte param0) {
         RgbSprite var1 = null;
         RgbSprite var2 = null;
         int var3 = 0;
@@ -55,7 +55,7 @@ final class hn extends kl {
         }
     }
 
-    private final int a(byte param0, int param1, int param2) {
+    private final int hitTestAllocationSlider(byte param0, int param1, int param2) {
         int var7 = 0;
         int var4 = this.field_j + 50;
         int var5 = this.field_k + 32;
@@ -84,7 +84,7 @@ final class hn extends kl {
           this.field_d = true;
         }
         if (no.field_d == 1) {
-          var2 = this.a((byte) 113, SoundCache.field_c, AchievementIconEntry.field_k);
+          var2 = this.hitTestAllocationSlider((byte) 113, SoundCache.field_c, AchievementIconEntry.field_k);
           if (var2 != -1) {
             this.field_o = var2;
           }
@@ -132,7 +132,7 @@ final class hn extends kl {
           SoftwareRasterizer.drawHorizontalLine(var6Lifetime2 - var7Lifetime2, -var7Lifetime2 + (9 + var4), 2, 16744576);
           SoftwareRasterizer.drawHorizontalLine(var7Lifetime2 + var6Lifetime2, -var7Lifetime2 + var4 + 9, 2, 16711680);
         }
-        var7Lifetime3 = this.a((byte) 55, hj.field_S, eh.field_h);
+        var7Lifetime3 = this.hitTestAllocationSlider((byte) 55, hj.field_S, eh.field_h);
         if (var7Lifetime3 != -1 + this.field_o &&
           var7Lifetime3 != -1) {
           var6Lifetime3 = 32 + (this.field_k + (this.field_a - 64) * (var7Lifetime3 - 1) / (-2 + this.field_n));

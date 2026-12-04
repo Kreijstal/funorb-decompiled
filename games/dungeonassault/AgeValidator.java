@@ -279,7 +279,7 @@ final class AgeValidator extends TextFieldValidator {
           var2[ob.field_Lb] = RichTextLayout.field_n;
           var2[ob.field_mc] = rj.field_j;
           var2[ob.field_dc] = NameSuggestionsPanel.field_K;
-          var2[ob.field_Vb] = jf.field_e;
+          var2[ob.field_Vb] = IconLabelTooltip.field_e;
           var2[ob.field_Zb] = RichTextWidget.field_N;
           var2[ob.field_Jb] = rp.field_b;
           var2[ob.field_Sb] = BufferedSocket.field_f;
@@ -706,7 +706,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[23].field_z = var3_ref_StringLifetime57;
             gh.field_i[23].field_o = var5Lifetime23;
           }
-          var3_ref_StringLifetime58 = sf.field_i;
+          var3_ref_StringLifetime58 = OverheadDungeonViewport.field_i;
           var4Lifetime58 = ed.field_R;
           var5Lifetime24 = df.field_b;
           if (gh.field_i[24] != null) {
@@ -822,7 +822,7 @@ final class AgeValidator extends TextFieldValidator {
           li.field_b[0] = FullscreenFocusCanvas.field_d;
           li.field_b[2] = df.field_d;
           li.field_b[1] = SocketArchiveNetworkClient.field_z;
-          ByteStorage.field_a[1] = lj.field_j;
+          ByteStorage.field_a[1] = IsometricDungeonViewport.field_j;
           ByteStorage.field_a[0] = SingleChildWidgetContainer.field_E;
           ByteStorage.field_a[3] = DropTargetWidgetContainer.field_J;
           ByteStorage.field_a[2] = an.field_C;
@@ -1096,7 +1096,7 @@ final class AgeValidator extends TextFieldValidator {
             var14 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{kl.field_c[wo.field_g]}, rn.field_e, 30496);
             var5 = Bzip2State.field_e.maxLineWidth(var14, PackedBitSet.field_b);
             var6Lifetime1 = Bzip2State.field_e.textHeight(var14, PackedBitSet.field_b, Bzip2State.field_e.field_E + Bzip2State.field_e.field_H);
-            var7Lifetime1 = (-var5 + PackedBitSet.field_b) / 2 + lj.field_m;
+            var7Lifetime1 = (-var5 + PackedBitSet.field_b) / 2 + IsometricDungeonViewport.field_m;
             var8 = (-var6Lifetime1 + e.field_d) / 2 + cb.field_b;
             var5 += 6;
             var7Lifetime1 -= 3;
@@ -1105,7 +1105,7 @@ final class AgeValidator extends TextFieldValidator {
               var9_int = -var7Lifetime1;
               var5 = var5 + 2 * var9_int;
               MenuScreen.field_z.field_E = MenuScreen.field_z.field_E + 2 * var9_int;
-              lj.field_m = lj.field_m + var9_int;
+              IsometricDungeonViewport.field_m = IsometricDungeonViewport.field_m + var9_int;
               MenuScreen.field_z.field_w = MenuScreen.field_z.field_w + var9_int;
               var7Lifetime1 = var7Lifetime1 + var9_int;
               ArchiveSourceManager.field_b = ArchiveSourceManager.field_b - var9_int;
@@ -1116,7 +1116,7 @@ final class AgeValidator extends TextFieldValidator {
               ArchiveSourceManager.field_b = ArchiveSourceManager.field_b - var9_intLifetime1;
               var5 = var5 + var9_intLifetime1 * 2;
               MenuScreen.field_z.field_w = MenuScreen.field_z.field_w + var9_intLifetime1;
-              lj.field_m = lj.field_m + var9_intLifetime1;
+              IsometricDungeonViewport.field_m = IsometricDungeonViewport.field_m + var9_intLifetime1;
               MenuScreen.field_z.field_E = MenuScreen.field_z.field_E + var9_intLifetime1 * 2;
               var7Lifetime1 = var7Lifetime1 + var9_intLifetime1;
             }
@@ -1141,7 +1141,7 @@ final class AgeValidator extends TextFieldValidator {
             MenuScreen.field_z.normalizeCanvas();
             var9 = new RgbSprite(MenuScreen.field_z.field_E, MenuScreen.field_z.field_G);
             var9.bindAsRenderTarget();
-            Bzip2State.field_e.drawParagraph(var14, lj.field_m, cb.field_b, PackedBitSet.field_b, e.field_d, 16777215, -1, 1, 1, Bzip2State.field_e.field_H + Bzip2State.field_e.field_E);
+            Bzip2State.field_e.drawParagraph(var14, IsometricDungeonViewport.field_m, cb.field_b, PackedBitSet.field_b, e.field_d, 16777215, -1, 1, 1, Bzip2State.field_e.field_H + Bzip2State.field_e.field_E);
             StripedProgressWidget.a(1, 3, var9.field_E, var9, 0, var9.field_G, 0, false);
             MenuScreen.field_z.bindAsRenderTarget();
             var9.draw(0, 0);
@@ -1191,8 +1191,8 @@ final class AgeValidator extends TextFieldValidator {
           }
           SoftwareRasterizer.saveClip(rp.field_e);
           var1_int = -53 / ((param0 + 30) / 57);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ld.field_c, lj.field_u);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ld.field_c, lj.field_u);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ld.field_c, IsometricDungeonViewport.field_u);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ld.field_c, IsometricDungeonViewport.field_u);
           if (null != GuestPlayConfirmationForm.field_Q) {
             GuestPlayConfirmationForm.field_Q.draw(0, 0);
           }

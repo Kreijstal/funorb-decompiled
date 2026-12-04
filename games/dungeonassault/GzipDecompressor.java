@@ -178,7 +178,7 @@ final class GzipDecompressor {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          lj.attachKeyboardListeners((java.awt.Component) ((Object) param0), (byte) 70);
+          IsometricDungeonViewport.attachKeyboardListeners((java.awt.Component) ((Object) param0), (byte) 70);
           if (param1 >= -119) {
             field_c = 72;
           }

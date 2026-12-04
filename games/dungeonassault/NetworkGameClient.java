@@ -167,7 +167,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         pm.field_m = param3;
         sp.field_h = param4;
         this.initializePacketLengths((byte) 68);
-        ch.a((byte) -110);
+        UsernameLoginCredentials.a((byte) -110);
     }
 
     final int reconnectAndResendRequests(byte param0) {
@@ -672,7 +672,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               TextLayout.a(param1 + 73);
               if (3 != gm.field_c) {
                 if (gm.field_c == 4) {
-                  nf.a(256, true, sf.field_e);
+                  nf.a(256, true, OverheadDungeonViewport.field_e);
                 } else {
                   if (gm.field_c == 2) {
                     nf.a(256, true, ul.field_b);
@@ -761,7 +761,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           fl.a(-43, ib.field_b)) {
           jm.a(false);
           am.b(112);
-          lj.field_e = bg.field_t;
+          IsometricDungeonViewport.field_e = bg.field_t;
           oj.field_b = false;
           RaiderDefinition.initializeGameUiAssets(param1 ^ -8099, InstructionsScreen.field_u, ib.field_b, ld.field_g, GameAppletShell.field_b);
           if (np.field_D ||

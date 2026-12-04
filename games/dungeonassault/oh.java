@@ -220,7 +220,7 @@ final class oh implements WidgetRenderer {
           }
           var4_int = param0.getGroupIdByName(param1, 1000);
           var5 = param0.getFileIdByName(0, param3, var4_int);
-          stackIn_3_0 = jf.a(var5, param0, var4_int, (byte) 41);
+          stackIn_3_0 = IconLabelTooltip.a(var5, param0, var4_int, (byte) 41);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
