@@ -47,7 +47,7 @@ final class ParticleRandomAndLobbyLayoutState {
         field_a = null;
     }
 
-    final static boolean a(int param0, byte param1, int param2) {
+    final static boolean submitChatComposerMessage(int param0, byte param1, int param2) {
         String var5 = null;
         int var3 = null != EffectBatch.field_n ? 1 : 0;
         int var4 = -114 % ((20 - param1) / 63);
@@ -103,11 +103,11 @@ final class ParticleRandomAndLobbyLayoutState {
           }
           if (BattleStatisticsColumnLabels.field_d != 2) {
             if (var3 == 0) {
-              return NoEffectSpecialEvent.a(MartyrDefeatAnimation.field_p, ArchiveProceduralTextureProvider.field_g, BattleStatisticsColumnLabels.field_d, false, MissileLaunchTileReveal.field_l);
+              return NoEffectSpecialEvent.openQuickChatOptions(MartyrDefeatAnimation.field_p, ArchiveProceduralTextureProvider.field_g, BattleStatisticsColumnLabels.field_d, false, MissileLaunchTileReveal.field_l);
             }
             return false;
           }
-          return NoEffectSpecialEvent.a(MartyrDefeatAnimation.field_p, ArchiveProceduralTextureProvider.field_g, BattleStatisticsColumnLabels.field_d, false, MissileLaunchTileReveal.field_l);
+          return NoEffectSpecialEvent.openQuickChatOptions(MartyrDefeatAnimation.field_p, ArchiveProceduralTextureProvider.field_g, BattleStatisticsColumnLabels.field_d, false, MissileLaunchTileReveal.field_l);
         }
         if (TileSpriteParticleAnimation.field_k == 10) {
           if (var3 != 0) {

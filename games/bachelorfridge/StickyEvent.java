@@ -75,7 +75,7 @@ final class StickyEvent extends SpecialEvent {
           var2[8][9] = 1;
           var2[8][8] = 1;
           if (param0 != -18) {
-            StickyEvent.d((byte) -106);
+            StickyEvent.pollLengthPrefixedAccountPacket((byte) -106);
           }
           var2[9][7] = 1;
           var2[8][10] = 1;
@@ -3170,13 +3170,13 @@ final class StickyEvent extends SpecialEvent {
         decompiledBody.run();
     }
 
-    final static boolean d(byte param0) {
+    final static boolean pollLengthPrefixedAccountPacket(byte param0) {
         RuntimeException var1 = null;
         boolean stackIn_20_0 = false;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -67) {
-            StickyEvent.d((byte) 53);
+            StickyEvent.pollLengthPrefixedAccountPacket((byte) 53);
           }
           if (-1 == CartoonExplosionAnimation.field_f) {
             if (!CreatureEvent.pollIncomingBytes(1, 0)) {

@@ -36,7 +36,7 @@ final class RaiseSpecial extends SpecialOrder {
         }
     }
 
-    final static boolean a(boolean param0, char param1) {
+    final static boolean isPermittedDisplayNameCharacter(boolean param0, char param1) {
         char[] var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -70,7 +70,7 @@ final class RaiseSpecial extends SpecialOrder {
           }
           var2Lifetime1 = NoEffectSpecialAnimation.field_r;
           if (!param0) {
-            RaiseSpecial.a(false, '5');
+            RaiseSpecial.isPermittedDisplayNameCharacter(false, '5');
           }
           var7 = 0;
           var3Lifetime1 = var7;
@@ -91,7 +91,7 @@ final class RaiseSpecial extends SpecialOrder {
 
     public static void releaseStatics(int param0) {
         if (param0 >= -114) {
-          RaiseSpecial.a(false, 'Z');
+          RaiseSpecial.isPermittedDisplayNameCharacter(false, 'Z');
         }
         field_q = null;
         field_r = null;

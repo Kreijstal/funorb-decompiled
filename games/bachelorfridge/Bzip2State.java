@@ -39,7 +39,7 @@ final class Bzip2State {
     int field_l;
     int[][] field_A;
 
-    final static int a(byte param0) {
+    final static int getMessagePanelHeight(byte param0) {
         if (param0 >= -6) {
           return 31;
         }

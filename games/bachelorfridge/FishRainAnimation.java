@@ -97,7 +97,7 @@ final class FishRainAnimation extends EventAnimation {
         var7 = BachelorFridge.field_y;
         var8 = this.screen.field_h;
         if (param0 == -1) {
-          this.field_x.e(param0 ^ -7);
+          this.field_x.createFishRainAreaPattern(param0 ^ -7);
           for (var3 = 0; this.field_x.field_t.length > var3; var3++) {
             var4 = this.field_x.field_t[var3][0];
             var5 = this.field_x.field_t[var3][1];
@@ -112,7 +112,7 @@ final class FishRainAnimation extends EventAnimation {
           return;
         }
         this.field_v = false;
-        this.field_x.e(param0 ^ -7);
+        this.field_x.createFishRainAreaPattern(param0 ^ -7);
         for (var3Lifetime1 = 0; this.field_x.field_t.length > var3Lifetime1; var3Lifetime1++) {
           var4Lifetime1 = this.field_x.field_t[var3Lifetime1][0];
           var5Lifetime1 = this.field_x.field_t[var3Lifetime1][1];

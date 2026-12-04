@@ -24,7 +24,7 @@ final class DamagePopupAnimation extends AnimationNode {
         var2Lifetime1 = -65 % ((param0 - 41) / 42);
     }
 
-    final static void a(int param0, int[] param1, int param2, byte param3, int param4) {
+    final static void blendHalfRgbSpan(int param0, int[] param1, int param2, byte param3, int param4) {
         int var5_int = 0;
         int[] var6 = null;
         int var7 = 0;

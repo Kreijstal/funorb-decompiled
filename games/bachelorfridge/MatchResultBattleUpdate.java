@@ -174,7 +174,7 @@ final class MatchResultBattleUpdate extends BattleUpdate {
         }
     }
 
-    final static void a(Sprite param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void drawTransformedSpriteToRaster(Sprite param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         try {
           if (param2 != 22997) {
             MatchResultBattleUpdate.releaseStatics((byte) -13);

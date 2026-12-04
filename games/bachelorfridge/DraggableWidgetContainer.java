@@ -78,11 +78,11 @@ final class DraggableWidgetContainer extends WidgetWrapper {
         }
     }
 
-    final static void e(byte param0) {
+    final static void showProgressStatusCaption(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (param0 != 31) {
-          DraggableWidgetContainer.e((byte) 61);
+          DraggableWidgetContainer.showProgressStatusCaption((byte) 61);
           var1 = BoundedRandomAccessFile.field_e[LobbyPlayerPanelAndNoiseState.field_b];
           if (var1 != -1) {
             PizzaPartyAnimation.field_v = BoardChange.field_k[var1] + "...";

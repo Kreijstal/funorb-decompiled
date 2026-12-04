@@ -154,7 +154,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(byte param0, boolean param1, int param2) {
+    final static void updateReportAbuseDialog(byte param0, boolean param1, int param2) {
         int var3 = 0;
         int var4 = 0;
         if (null != HslAdjustOperator.field_n) {
@@ -169,7 +169,7 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           }
         }
         if (param0 != -35) {
-          WidgetContainer.a((byte) 62, true, 65);
+          WidgetContainer.updateReportAbuseDialog((byte) 62, true, 65);
         }
     }
 

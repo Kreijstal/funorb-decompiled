@@ -20,7 +20,7 @@ final class EllipseOutlineRasterizer extends LobbySpectateAndArchiveState {
             return;
           }
           if (GreenCreatureParticleBurst.field_n >= param4) {
-            SuperSpeedEvent.a(param2, param1, param3, param4, -1, param6, param0, param7);
+            SuperSpeedEvent.fillBorderedRectangleRows(param2, param1, param3, param4, -1, param6, param0, param7);
             return;
           }
           TileEffectAnimation.fillClippedBorderedRectangle(param0, 127, param4, param7, param1, param3, param2, param6);
@@ -39,7 +39,7 @@ final class EllipseOutlineRasterizer extends LobbySpectateAndArchiveState {
           return;
         }
         if (GreenCreatureParticleBurst.field_n >= param4) {
-          SuperSpeedEvent.a(param2, param1, param3, param4, -1, param6, param0, param7);
+          SuperSpeedEvent.fillBorderedRectangleRows(param2, param1, param3, param4, -1, param6, param0, param7);
           return;
         }
         TileEffectAnimation.fillClippedBorderedRectangle(param0, 127, param4, param7, param1, param3, param2, param6);

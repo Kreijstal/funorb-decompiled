@@ -15,7 +15,7 @@ final class CreaturePartTransform {
     static UiComponent field_f;
     static String field_b;
 
-    final static void a(boolean param0, int param1, int param2, int param3, boolean param4, int param5, boolean param6, boolean param7, int param8, boolean param9, int param10, int param11) {
+    final static void updateLobbyFrameWithDefaultColors(boolean param0, int param1, int param2, int param3, boolean param4, int param5, boolean param6, boolean param7, int param8, boolean param9, int param10, int param11) {
         if (param10 >= 107) {
           ChatInputPrompt.updateLobbyInterfaceFrame(16777215, param7, param11, param3, param0, param5, param1, param4, param8, 16777215, param6, param2, false, param9);
           return;
@@ -36,7 +36,7 @@ final class CreaturePartTransform {
         field_g = null;
         field_b = null;
         if (param0 != 17733) {
-          CreaturePartTransform.a(false, -37, 15, -89, true, 19, true, true, 68, false, -72, 72);
+          CreaturePartTransform.updateLobbyFrameWithDefaultColors(false, -37, 15, -89, true, 19, true, true, 68, false, -72, 72);
         }
     }
 

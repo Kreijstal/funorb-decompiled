@@ -60,7 +60,7 @@ final class FlyEvent extends SpecialEvent {
         try {
           if (param0 != 5) {
             var4 = (PacketBuffer) null;
-            FlyEvent.a((LobbyGameRosterEntry) null, (PacketBuffer) null, 81, true);
+            FlyEvent.readLobbyRoomDetails((LobbyGameRosterEntry) null, (PacketBuffer) null, 81, true);
           }
           stackIn_3_0 = new FlyAnimation(param1, this);
           return (AnimationNode) ((Object) stackIn_3_0);
@@ -82,7 +82,7 @@ final class FlyEvent extends SpecialEvent {
         super(param0, param1);
     }
 
-    final static void a(int param0, Sprite param1, byte param2, int param3, int param4) {
+    final static void drawClippedDarkeningMask(int param0, Sprite param1, byte param2, int param3, int param4) {
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -154,7 +154,7 @@ final class FlyEvent extends SpecialEvent {
         }
     }
 
-    final static void a(LobbyGameRosterEntry param0, PacketBuffer param1, int param2, boolean param3) {
+    final static void readLobbyRoomDetails(LobbyGameRosterEntry param0, PacketBuffer param1, int param2, boolean param3) {
         int var8 = 0;
         LobbyGameRosterEntry stackIn_6_0 = null;
         boolean stackIn_7_1 = false;

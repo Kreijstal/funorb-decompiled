@@ -68,13 +68,13 @@ abstract class CreatureEvent extends BattleUpdate {
             var2_int = GameSocketState.field_b.availableBytes(-42);
             if (var2_int <= param1) {
               if (var2_int < 0) {
-                GameStartedAndIgnoreListState.a((byte) -106);
+                GameStartedAndIgnoreListState.closeAccountTransport((byte) -106);
                 return false;
               }
               if (30000L >= TileOperator.getConnectionElapsedMillis(param1 ^ -9109)) {
                 return false;
               }
-              GameStartedAndIgnoreListState.a((byte) -106);
+              GameStartedAndIgnoreListState.closeAccountTransport((byte) -106);
               return false;
             }
             if (-BrickPatternOperator.field_m.position + param0 < var2_int) {
@@ -91,7 +91,7 @@ abstract class CreatureEvent extends BattleUpdate {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            GameStartedAndIgnoreListState.a((byte) -79);
+            GameStartedAndIgnoreListState.closeAccountTransport((byte) -79);
             return false;
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {

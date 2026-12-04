@@ -293,7 +293,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
 
     final void drawMenu(int param0) {
         this.drawMenuBackground(-12988);
-        InsanoSauceEvent.a(WelcomeTutorialLesson.field_l, 40, 16760896, true, 320, false);
+        InsanoSauceEvent.drawCenteredBoardCaption(WelcomeTutorialLesson.field_l, 40, 16760896, true, 320, false);
         SoftwareRasterizer.fillRoundedRectangleAlpha(40, 60, 560, 335, 20, 0, 80);
         if (param0 != 9) {
           this.field_k = (BitmapFont) null;

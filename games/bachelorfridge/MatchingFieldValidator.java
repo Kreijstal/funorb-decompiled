@@ -17,7 +17,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         field_i = null;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3) {
+    final static void selectClientScreen(int param0, int param1, int param2, boolean param3) {
         if (ClientModeAndKeyboardState.field_m == param1) {
           return;
         }
@@ -125,7 +125,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void layoutSharedChatPanel(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var12 = 0;
         int var6_int = 0;
         int var7 = 0;

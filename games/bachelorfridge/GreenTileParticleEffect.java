@@ -23,7 +23,7 @@ final class GreenTileParticleEffect extends TileEffect {
         }
     }
 
-    final static void a(int param0, java.awt.Canvas param1, boolean param2) {
+    final static void drawClientStartupFrame(int param0, java.awt.Canvas param1, boolean param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_16_0 = null;
@@ -57,7 +57,7 @@ final class GreenTileParticleEffect extends TileEffect {
           }
           if (param0 != 0) {
             var5 = (java.awt.Canvas) null;
-            GreenTileParticleEffect.a(-46, (java.awt.Canvas) null, false);
+            GreenTileParticleEffect.drawClientStartupFrame(-46, (java.awt.Canvas) null, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -162,7 +162,7 @@ final class GreenTileParticleEffect extends TileEffect {
         CurvePoint.advanceFoodParticleMotion(this.field_g, this.field_f, this.field_e.field_h.field_w, 75);
         if (param0 < 21) {
           var11 = (java.awt.Canvas) null;
-          GreenTileParticleEffect.a(101, (java.awt.Canvas) null, false);
+          GreenTileParticleEffect.drawClientStartupFrame(101, (java.awt.Canvas) null, false);
         }
         return false;
     }

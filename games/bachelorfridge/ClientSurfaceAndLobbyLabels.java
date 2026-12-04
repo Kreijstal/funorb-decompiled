@@ -11,7 +11,7 @@ final class ClientSurfaceAndLobbyLabels extends IntrusiveNode {
     boolean field_j;
     static Sprite field_h;
 
-    final static int a(int param0, int param1, int param2) {
+    final static int lookupCatalogTextIndex(int param0, int param1, int param2) {
         String var3 = TextInputWidget.field_E[param0][param2];
         var3 = var3.trim();
         var3 = var3.toLowerCase();

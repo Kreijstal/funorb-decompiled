@@ -12,7 +12,7 @@ abstract class CreatureStatusVisual extends IntrusiveNode {
         }
     }
 
-    final static FridgeScreen a(int param0, PacketBuffer param1) {
+    final static FridgeScreen decodeSavedFridgeScreen(int param0, PacketBuffer param1) {
         FridgeScreen var2 = null;
         RuntimeException var2_ref = null;
         FridgeScreen stackIn_3_0 = null;
@@ -45,12 +45,12 @@ abstract class CreatureStatusVisual extends IntrusiveNode {
     final static void updateChatPanelTransition(byte param0) {
         if (param0 == 124) {
           DamageEffect.layoutChatPanelTransition(false);
-          MatchingFieldValidator.a(ClientException.field_b[0].field_n, AxisScrollbar.field_Bb, MultiplayerAccessMessages.field_l, LeaderboardRequestAndNoticeState.field_h, -103, TextureCubicCurve.field_j);
+          MatchingFieldValidator.layoutSharedChatPanel(ClientException.field_b[0].field_n, AxisScrollbar.field_Bb, MultiplayerAccessMessages.field_l, LeaderboardRequestAndNoticeState.field_h, -103, TextureCubicCurve.field_j);
           return;
         }
         CreatureStatusVisual.clearStaticReferences((byte) -33);
         DamageEffect.layoutChatPanelTransition(false);
-        MatchingFieldValidator.a(ClientException.field_b[0].field_n, AxisScrollbar.field_Bb, MultiplayerAccessMessages.field_l, LeaderboardRequestAndNoticeState.field_h, -103, TextureCubicCurve.field_j);
+        MatchingFieldValidator.layoutSharedChatPanel(ClientException.field_b[0].field_n, AxisScrollbar.field_Bb, MultiplayerAccessMessages.field_l, LeaderboardRequestAndNoticeState.field_h, -103, TextureCubicCurve.field_j);
     }
 
     CreatureStatusVisual(int param0) {

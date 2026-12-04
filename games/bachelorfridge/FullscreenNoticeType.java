@@ -57,7 +57,7 @@ final class FullscreenNoticeType {
             }
             stackIn_21_0 = (BoundedRandomAccessFile.field_e[0] == -1) ? 1 : 0;
             LobbyPlayerPanelAndNoiseState.field_b = stackIn_21_0;
-            DraggableWidgetContainer.e((byte) 31);
+            DraggableWidgetContainer.showProgressStatusCaption((byte) 31);
           }
           if (MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) > (3500L + IntHashTable.field_a)) {
             fieldTemp$0 = LobbyPlayerPanelAndNoiseState.field_b + 1;
@@ -65,7 +65,7 @@ final class FullscreenNoticeType {
             if (fieldTemp$0 == BoundedRandomAccessFile.field_e.length) {
               LobbyPlayerPanelAndNoiseState.field_b = 0;
             }
-            DraggableWidgetContainer.e((byte) 31);
+            DraggableWidgetContainer.showProgressStatusCaption((byte) 31);
           }
           if (param0 <= 73) {
             field_b = (PalettedBitmapFont) null;
@@ -78,7 +78,7 @@ final class FullscreenNoticeType {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean handleFridgeStatePackets(byte param0) {
         int stackIn_16_0 = 0;
         RuntimeException decompiledCaughtException = null;
         FridgeScreen var1 = null;
@@ -105,14 +105,14 @@ final class FullscreenNoticeType {
               if (!CreatureBounceAnimation.field_m.hasCompletedFridgeTutorial((byte) 127)) {
                 ColorFillOperator.initializeFridgeTutorialStages(0, 20208);
               }
-              var9 = CreatureStatusVisual.a(0, BrickPatternOperator.field_m);
+              var9 = CreatureStatusVisual.decodeSavedFridgeScreen(0, BrickPatternOperator.field_m);
               var1 = var9;
               var2_ref_int__ = SnowSpecial.readFoodInventoryCounts(true, BrickPatternOperator.field_m);
               var3_ref_rk__ = ShapeRasterState.a((byte) 124, BrickPatternOperator.field_m);
               CreatureBounceAnimation.field_m.field_e = var9;
               CreatureBounceAnimation.field_m.field_f = var2_ref_int__;
               CreatureBounceAnimation.field_m.field_i = var3_ref_rk__;
-              FlirtAnimation.e((byte) -66);
+              FlirtAnimation.leaveBattleForLobby((byte) -66);
             }
             MatchingFieldValidator.field_j = false;
             return true;

@@ -37,10 +37,10 @@ final class TileFlameBorderAnimation extends TileEffect {
 
     final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         super.drawTileEffectUnderlay(param0, param1 ^ param1, param2);
-        this.a(param0 + 32, param1 + 8192, param2 + 64, param2 + 128, 64 + param0);
-        this.a(param0, 8192, param2 + 128, param2 + 64, 32 + param0);
-        this.a(param0 + 32, 8192, 64 + param2, param2, 0 + param0);
-        this.a(64 + param0, 8192, param2, 64 + param2, 32 + param0);
+        this.drawFlameBorder(param0 + 32, param1 + 8192, param2 + 64, param2 + 128, 64 + param0);
+        this.drawFlameBorder(param0, 8192, param2 + 128, param2 + 64, 32 + param0);
+        this.drawFlameBorder(param0 + 32, 8192, 64 + param2, param2, 0 + param0);
+        this.drawFlameBorder(64 + param0, 8192, param2, 64 + param2, 32 + param0);
     }
 
     final static boolean containsCurrentPasswordIgnoringCase(String param0, int param1) {
@@ -86,7 +86,7 @@ final class TileFlameBorderAnimation extends TileEffect {
           TileFlameAndSharedArtwork.drawFadingFlameColumn(param0, (byte) -113, this.advanceFlameHeight(param3 - 83), var5);
         }
         if (param3 != 128) {
-          this.a(93, -70, 105, 70, 45);
+          this.drawFlameBorder(93, -70, 105, 70, 45);
         }
     }
 
@@ -98,7 +98,7 @@ final class TileFlameBorderAnimation extends TileEffect {
           this.field_h = this.field_f;
         }
         if (param0 < 21) {
-          this.a(59, -57, -3, -24, 64);
+          this.drawFlameBorder(59, -57, -3, -24, 64);
         }
         this.field_j = this.field_j + 1;
         if (!((double)this.field_j > 62.83185307179586)) {
@@ -107,7 +107,7 @@ final class TileFlameBorderAnimation extends TileEffect {
         return true;
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4) {
+    private final void drawFlameBorder(int param0, int param1, int param2, int param3, int param4) {
         int var6;
         int var7;
         int var8;

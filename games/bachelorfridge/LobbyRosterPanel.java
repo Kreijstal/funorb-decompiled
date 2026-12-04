@@ -19,7 +19,7 @@ final class LobbyRosterPanel extends UiComponent {
         String stackIn_23_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!RaiseSpecial.a(true, param1)) {
+          if (!RaiseSpecial.isPermittedDisplayNameCharacter(true, param1)) {
             return false;
           }
           if (param0 == null) {

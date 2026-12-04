@@ -17,7 +17,7 @@ final class GameStartedAndIgnoreListState {
         field_d = null;
     }
 
-    final static void a(byte param0) {
+    final static void closeAccountTransport(byte param0) {
         if (GameSocketState.field_b != null) {
           GameSocketState.field_b.close((byte) 45);
           GameSocketState.field_b = null;
@@ -38,7 +38,7 @@ final class GameStartedAndIgnoreListState {
         int stackIn_3_0 = 0;
         Throwable decompiledCaughtException = null;
         if (param2 != -16306) {
-          GameStartedAndIgnoreListState.a((byte) 16);
+          GameStartedAndIgnoreListState.closeAccountTransport((byte) 16);
         }
         try {
           stackIn_3_0 = Integer.parseInt(TextInputWidget.field_E[param0][param1]);

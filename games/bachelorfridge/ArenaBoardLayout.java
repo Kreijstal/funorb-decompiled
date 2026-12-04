@@ -70,7 +70,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
         MoveEventAnimation.field_v = MoveEventAnimation.field_v + 1;
     }
 
-    final static void a(int param0, int param1, int param2, IntrusiveDeque param3, int param4, byte param5) {
+    final static void drawDirectionalParticles(int param0, int param1, int param2, IntrusiveDeque param3, int param4, byte param5) {
         DirectionalBattleParticle var6 = null;
         int var7 = 0;
         int var8 = 0;
@@ -275,7 +275,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
         }
         if (param4 != -2581) {
           IntrusiveDeque var7 = (IntrusiveDeque) null;
-          ArenaBoardLayout.a(-128, -48, 46, (IntrusiveDeque) null, -89, (byte) 122);
+          ArenaBoardLayout.drawDirectionalParticles(-128, -48, 46, (IntrusiveDeque) null, -89, (byte) 122);
         }
         if (param3 > this.field_n) {
           return false;

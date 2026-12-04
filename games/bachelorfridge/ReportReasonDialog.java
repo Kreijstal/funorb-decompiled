@@ -161,7 +161,7 @@ final class ReportReasonDialog extends UiComponent {
 
     final static void h(int param0) {
         BananarangAnimation.releaseBattleSpriteBanks(17035);
-        TargetedAttackEvent.a(true, IterableNodeHashTable.field_a);
+        TargetedAttackEvent.loadSharedStatisticsPanelAssets(true, IterableNodeHashTable.field_a);
         LobbyChatEntry.field_f = null;
         int var1 = 3;
         int var2 = 0;

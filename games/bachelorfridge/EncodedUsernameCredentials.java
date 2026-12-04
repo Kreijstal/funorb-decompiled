@@ -22,8 +22,8 @@ class EncodedUsernameCredentials extends LoginCredentials {
               param2 = false;
               MembershipBenefitsAssets.dismissActiveChatContextMenu(55);
             }
-            AirstrikeAnimation.a(true, param1, param2);
-            WidgetContainer.a((byte) -35, param2, param5);
+            AirstrikeAnimation.updateContactNamePrompt(true, param1, param2);
+            WidgetContainer.updateReportAbuseDialog((byte) -35, param2, param5);
             param2 = false;
           }
           return param2;
@@ -36,8 +36,8 @@ class EncodedUsernameCredentials extends LoginCredentials {
             param2 = false;
             MembershipBenefitsAssets.dismissActiveChatContextMenu(55);
           }
-          AirstrikeAnimation.a(true, param1, param2);
-          WidgetContainer.a((byte) -35, param2, param5);
+          AirstrikeAnimation.updateContactNamePrompt(true, param1, param2);
+          WidgetContainer.updateReportAbuseDialog((byte) -35, param2, param5);
           param2 = false;
         }
         return param2;

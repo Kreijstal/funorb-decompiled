@@ -82,7 +82,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetAction
             var3_int = param0.length;
             this.field_F = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_F[var4_int] = PacketBuffer.a((CharSequence) ((Object) param0[var4_int]), 7995).replace(' ', ' ');
+              this.field_F[var4_int] = PacketBuffer.formatBase37DisplayName((CharSequence) ((Object) param0[var4_int]), 7995).replace(' ', ' ');
             }
             var4 = new LinkWidgetRenderer(InterfaceFontState.field_a, 0, 1);
             this.field_E = new InteractiveWidget[1 + var3_int];

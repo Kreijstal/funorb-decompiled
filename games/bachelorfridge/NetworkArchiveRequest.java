@@ -265,7 +265,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (0 == var2) {
             var9 = (MeshProjectionScratch) (StartupUiAndReportTextState.field_e.beginForward((byte) 90));
             if (var9 == null) {
-              GameStartedAndIgnoreListState.a((byte) -118);
+              GameStartedAndIgnoreListState.closeAccountTransport((byte) -118);
               return;
             }
             var4 = var10.readUnsignedByte(16711935);
@@ -280,12 +280,12 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               var9.unlink(false);
               return;
             }
-            GameStartedAndIgnoreListState.a((byte) -124);
+            GameStartedAndIgnoreListState.closeAccountTransport((byte) -124);
             return;
           }
           if (var2 != 1) {
             SpiltMilkEvent.reportClientError(1, "A1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -108), (Throwable) null);
-            GameStartedAndIgnoreListState.a((byte) -115);
+            GameStartedAndIgnoreListState.closeAccountTransport((byte) -115);
             return;
           }
           var3 = var10.readInt(-108);
@@ -298,7 +298,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             break;
           }
           if (var4_ref_bga == null) {
-            GameStartedAndIgnoreListState.a((byte) -80);
+            GameStartedAndIgnoreListState.closeAccountTransport((byte) -80);
             return;
           }
           var4_ref_bga.unlink(false);

@@ -26,7 +26,7 @@ final class ProceduralTextureMetadata {
         ImageProducerRasterBuffer.field_j = param0 ? true : false;
         CreaturePartTransform.field_i = true;
         DirectionalCreatureSpriteReveal.field_m.closeAllDialogs((byte) -66);
-        HorizontalGradientOperator.a(false, RaiseEvent.field_r, false);
+        HorizontalGradientOperator.showAccountPrompt(false, RaiseEvent.field_r, false);
     }
 
     final static void storeLoginRandomData(int param0) {

@@ -88,7 +88,7 @@ final class FridgeFoodItem {
           this.field_b = 0;
         }
         if (this.field_b == 512) {
-          Crc32Table.a(8, (byte) -44);
+          Crc32Table.handleCurrentTutorialEvent(8, (byte) -44);
         }
         if (this.field_f) {
           if (this.field_n > 0) {
@@ -118,14 +118,14 @@ final class FridgeFoodItem {
         RuntimeException var2 = null;
         var3 = BachelorFridge.field_y;
         try {
-          BacteriumVerticalStepAnimation.a(param1, HslAdjustOperator.field_u, DirectionalCreatureParticleSweep.field_l, true, StatisticsBoundsAndArchiveErrors.field_a, param0 - 2392, 0);
+          BacteriumVerticalStepAnimation.sortRankingRowRange(param1, HslAdjustOperator.field_u, DirectionalCreatureParticleSweep.field_l, true, StatisticsBoundsAndArchiveErrors.field_a, param0 - 2392, 0);
           if (param0 != 8766) {
             FridgeFoodItem.sortAndLimitRankingRows(127, 20);
           }
           for (var2_int = 0; var2_int < DirectionalCreatureParticleSweep.field_l; var2_int++) {
             EmbossOperator.field_k[var2_int + param1] = var2_int;
           }
-          BacteriumVerticalStepAnimation.a(param1 + param1, AccountRequestState.field_c, param1 + DirectionalCreatureParticleSweep.field_l, false, ScavengerSpecial.field_r, 6374, param1);
+          BacteriumVerticalStepAnimation.sortRankingRowRange(param1 + param1, AccountRequestState.field_c, param1 + DirectionalCreatureParticleSweep.field_l, false, ScavengerSpecial.field_r, 6374, param1);
           if (param1 < DirectionalCreatureParticleSweep.field_l) {
             DirectionalCreatureParticleSweep.field_l = param1;
           }

@@ -290,7 +290,7 @@ final class BufferedCacheFile {
             var5_long = this.field_g;
             if (param2 != -1) {
               var15 = (InterfaceFrameSprites) null;
-              BufferedCacheFile.a(-89, (byte) -81, -71, (InterfaceFrameSprites) null, (InterfaceFrameSprites) null, 78);
+              BufferedCacheFile.configurePopupStyle(-89, (byte) -81, -71, (InterfaceFrameSprites) null, (InterfaceFrameSprites) null, 78);
             }
             var7 = param1;
             var8 = param0;
@@ -405,7 +405,7 @@ final class BufferedCacheFile {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, InterfaceFrameSprites param3, InterfaceFrameSprites param4, int param5) {
+    final static void configurePopupStyle(int param0, byte param1, int param2, InterfaceFrameSprites param3, InterfaceFrameSprites param4, int param5) {
         try {
           ConfirmedEmailAvailabilityValidator.field_k = param2;
           ShieldEvent.field_r = param5;

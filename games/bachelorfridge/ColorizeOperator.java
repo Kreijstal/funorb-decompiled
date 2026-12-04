@@ -49,7 +49,7 @@ final class ColorizeOperator extends TextureOperator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7, String param8, int param9, int param10) {
+    final static void drawOffsetParagraphLayers(int param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7, String param8, int param9, int param10) {
         try {
           if (!param7) {
             ColorizeOperator.releaseStatics(51);

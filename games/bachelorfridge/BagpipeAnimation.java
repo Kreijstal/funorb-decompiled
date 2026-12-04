@@ -7,7 +7,7 @@ final class BagpipeAnimation extends EventAnimation {
     static UiComponent field_y;
     static String field_w;
 
-    private final void d(int param0) {
+    private final void checkSharedInterfaceSetupGuard(int param0) {
         if (param0 < 75) {
           BagpipeAnimation.configureSharedInterfaceResources((byte[]) null, (int[]) null, (byte[]) null, (IndexedSprite[]) null, 91, (int[]) null, true, (ResourceArchive) null, (Sprite[][]) null, (String[][]) null, 21, (String[]) null, 37, (ResourceArchive) null, (String[]) null, (Sprite[][]) null, (ResourceArchive) null, (String[][]) null, 2);
         }
@@ -199,7 +199,7 @@ final class BagpipeAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 < 0) {
           int var2 = 59 / ((param0 - 71) / 47);
-          this.d(93);
+          this.checkSharedInterfaceSetupGuard(93);
           return true;
         }
         if (25 == this.field_l) {

@@ -86,7 +86,7 @@ final class TileEffectAnimation extends AnimationNode {
           }
           WidgetStyle.writeEncryptedAccountRequest(SlowAllEvent.field_q, (byte) -126, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var5_int);
-          ConfirmedEmailAvailabilityValidator.a(-1, 85);
+          ConfirmedEmailAvailabilityValidator.flushOutgoingAccountPackets(-1, 85);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

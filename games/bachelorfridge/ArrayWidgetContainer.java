@@ -194,7 +194,7 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         }
     }
 
-    final static void g(int param0) {
+    final static void serviceAudioAndPruneEffects(int param0) {
         ActiveSoundEffect var1 = null;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;

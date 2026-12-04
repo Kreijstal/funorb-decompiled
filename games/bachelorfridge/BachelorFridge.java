@@ -119,7 +119,7 @@ public final class BachelorFridge extends NetworkGameClient {
               while (ClientModeAndKeyboardState.pollKeyboardSnapshotEvent(127)) {
                 if (UiWidget.field_g) {
                   if (!PasswordSubstringAndLoginState.field_d) {
-                    FridgeControlsTutorialLesson.a(13, 15, false, 12);
+                    FridgeControlsTutorialLesson.handleInterfaceKeyPress(13, 15, false, 12);
                   } else {
                     if (HomingMissileAnimation.a(12, 13, 15, (byte) -125)) {
                       continue;
@@ -197,7 +197,7 @@ public final class BachelorFridge extends NetworkGameClient {
                     AccountDialogAndTextJoinState.a(false, false);
                   }
                   if (SuperSpeedEvent.field_r) {
-                    FramedMessageDialog.a(true, -4, false);
+                    FramedMessageDialog.switchClientScreenMode(true, -4, false);
                   }
                   if (GameClock.isNonnegativeScreenId(ClientModeAndKeyboardState.field_m, 127)) {
                     StatusEffectInfo.a(true);
@@ -307,7 +307,7 @@ public final class BachelorFridge extends NetworkGameClient {
         try {
           var2 = WeightedObjectCache.getActiveGameCanvas(109);
           if (LoginRetryGate.isLoginRetryDeferred(83)) {
-            GreenTileParticleEffect.a(0, var2, DirectionalCreatureSpriteReveal.isGameCanvasFocusedOrFullscreen(-16103));
+            GreenTileParticleEffect.drawClientStartupFrame(0, var2, DirectionalCreatureSpriteReveal.isGameCanvasFocusedOrFullscreen(-16103));
             return;
           }
           if (!ZombiesSpecial.field_r) {
@@ -1347,74 +1347,74 @@ public final class BachelorFridge extends NetworkGameClient {
           if (HomingMissileAnimation.field_w != null) {
             if (ScavengerSpecial.field_p.ensureIndexLoaded(0) &&
               ScavengerSpecial.field_p.tryLoadGroupByName("basic", 20637)) {
-              StatisticsBoundsAndArchiveErrors.a(0, 0);
+              StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 0);
               if (ScavengerSpecial.field_p.ensureIndexLoaded(0) &&
                 ScavengerSpecial.field_p.tryLoadGroupByName("lobby", 20637)) {
-                StatisticsBoundsAndArchiveErrors.a(0, 1);
+                StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 1);
                 if (ClamsSpecial.field_p.ensureIndexLoaded(0) &&
                   ClamsSpecial.field_p.tryLoadGroupByName("lobby", 20637)) {
-                  StatisticsBoundsAndArchiveErrors.a(0, 2);
+                  StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 2);
                   if (HomingMissileAnimation.field_w.ensureIndexLoaded(0) &&
                     HomingMissileAnimation.field_w.tryLoadAllGroups((byte) 120)) {
-                    StatisticsBoundsAndArchiveErrors.a(0, 3);
+                    StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 3);
                     if (FullHealAnimation.field_B.ensureIndexLoaded(0) &&
                       FullHealAnimation.field_B.tryLoadAllGroups((byte) 105)) {
-                      StatisticsBoundsAndArchiveErrors.a(0, 4);
+                      StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 4);
                       if (RemoveDefeatedCreatureEffect.field_l.ensureIndexLoaded(0) &&
                         RemoveDefeatedCreatureEffect.field_l.tryLoadAllGroups((byte) 113)) {
-                        StatisticsBoundsAndArchiveErrors.a(0, 5);
+                        StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 5);
                         if (JaggrabDownloader.field_m.ensureIndexLoaded(0) &&
                           JaggrabDownloader.field_m.tryLoadAllGroups((byte) 120)) {
-                          StatisticsBoundsAndArchiveErrors.a(0, 6);
+                          StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 6);
                           if (TextureRectangle.field_j.ensureIndexLoaded(0) &&
                             TextureRectangle.field_j.tryLoadGroupByName("basic", 20637)) {
-                            StatisticsBoundsAndArchiveErrors.a(0, 7);
+                            StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 7);
                             if (TextureRectangle.field_j.ensureIndexLoaded(0) &&
                               TextureRectangle.field_j.tryLoadGroupByName("bacteria_components", 20637)) {
-                              StatisticsBoundsAndArchiveErrors.a(0, 8);
+                              StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 8);
                               if (BoardTile.field_b.ensureIndexLoaded(0) &&
                                 BoardTile.field_b.tryLoadGroupByName("basic", 20637)) {
-                                StatisticsBoundsAndArchiveErrors.a(0, 9);
+                                StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 9);
                                 if (SleepingStatusVisual.field_i.ensureIndexLoaded(0) &&
                                   SleepingStatusVisual.field_i.tryLoadAllGroups((byte) 123)) {
-                                  StatisticsBoundsAndArchiveErrors.a(0, 10);
+                                  StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 10);
                                   if (ContentTransitionDialog.field_U.ensureIndexLoaded(0) &&
                                     ContentTransitionDialog.field_U.tryLoadAllGroups((byte) 106)) {
-                                    StatisticsBoundsAndArchiveErrors.a(0, 11);
+                                    StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 11);
                                     if (WidgetContainer.field_y.ensureIndexLoaded(0) &&
                                       WidgetContainer.field_y.tryLoadAllGroups((byte) 115)) {
-                                      StatisticsBoundsAndArchiveErrors.a(0, 12);
+                                      StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 12);
                                       if (FoodDefinitionTableState.field_j.ensureIndexLoaded(0) &&
                                         FoodDefinitionTableState.field_j.tryLoadAllGroups((byte) 118)) {
-                                        StatisticsBoundsAndArchiveErrors.a(0, 13);
+                                        StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 13);
                                         if (MonochromeRowCache.field_j.ensureIndexLoaded(0) &&
                                           MonochromeRowCache.field_j.tryLoadAllGroups((byte) 104)) {
-                                          StatisticsBoundsAndArchiveErrors.a(0, 14);
+                                          StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 14);
                                           if (FloatingTileNumberEffect.field_h.ensureIndexLoaded(0) &&
                                             FloatingTileNumberEffect.field_h.tryLoadAllGroups((byte) 120)) {
-                                            StatisticsBoundsAndArchiveErrors.a(0, 15);
+                                            StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 15);
                                             if (LoginCredentials.field_d.ensureIndexLoaded(0) &&
                                               LoginCredentials.field_d.tryLoadAllGroups((byte) 113)) {
-                                              StatisticsBoundsAndArchiveErrors.a(0, 16);
+                                              StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 16);
                                               if (LoginPacketKind.field_f.ensureIndexLoaded(0) &&
                                                 LoginPacketKind.field_f.tryLoadAllGroups((byte) 100)) {
-                                                StatisticsBoundsAndArchiveErrors.a(0, 17);
+                                                StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 17);
                                                 if (FridgeControlsTutorialLesson.field_l.ensureIndexLoaded(0) &&
                                                   FridgeControlsTutorialLesson.field_l.tryLoadAllGroups((byte) 99)) {
-                                                  StatisticsBoundsAndArchiveErrors.a(0, 18);
+                                                  StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 18);
                                                   if (RemoveDefeatedCreatureEffect.field_k.ensureIndexLoaded(0) &&
                                                     RemoveDefeatedCreatureEffect.field_k.tryLoadAllGroups((byte) 101)) {
-                                                    StatisticsBoundsAndArchiveErrors.a(0, 19);
+                                                    StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 19);
                                                     SlowAllSpecial.b(108);
                                                     this.setLoadingProgress(78.5999984741211f, true);
                                                     this.draw((byte) 50);
-                                                    StatisticsBoundsAndArchiveErrors.a(0, 20);
+                                                    StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 20);
                                                     LobbySpectateAndArchiveState.initializeArchiveServices(JaggrabDownloader.field_m, RemoveDefeatedCreatureEffect.field_l, -21201, HomingMissileAnimation.field_w, FullHealAnimation.field_B);
                                                     FoodItemPacketAndAudioSupport.setClampedAudioVolume(230, (byte) 108);
                                                     BattleSoundLoader.loadBattleSoundSamples(34);
                                                     HomingMissileAnimation.field_w = null;
                                                     this.setLoadingProgress(81.0999984741211f, true);
-                                                    StatisticsBoundsAndArchiveErrors.a(0, 21);
+                                                    StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 21);
                                                     return false;
                                                   }
                                                   this.setArchiveLoadingProgress(RemoveDefeatedCreatureEffect.field_k, (byte) -6, 78.5f, 78.5999984741211f);
@@ -1478,14 +1478,14 @@ public final class BachelorFridge extends NetworkGameClient {
             return false;
           }
           this.setLoadingProgress(84.5999984741211f, true);
-          StatisticsBoundsAndArchiveErrors.a(0, 22);
+          StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 22);
           if (null != LoginPacketKind.field_f) {
             ChargeAttackEvent.a(LoginPacketKind.field_f, 15);
             LoginPacketKind.field_f = null;
             return false;
           }
           this.setLoadingProgress(84.9000015258789f, true);
-          StatisticsBoundsAndArchiveErrors.a(0, 23);
+          StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 23);
           if (FridgeControlsTutorialLesson.field_l != null) {
             RisingStatusIconEffect.initializeChatInterfaceAssets(-64);
             FlySpecial.a(FridgeControlsTutorialLesson.field_l, (byte) 2);
@@ -1493,7 +1493,7 @@ public final class BachelorFridge extends NetworkGameClient {
             FridgeControlsTutorialLesson.field_l = null;
           }
           this.setLoadingProgress(85.30000305175781f, true);
-          StatisticsBoundsAndArchiveErrors.a(0, 24);
+          StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 24);
           if (null != FullHealAnimation.field_B) {
             this.draw((byte) 100);
             FullHealAnimation.field_B = null;
@@ -1501,7 +1501,7 @@ public final class BachelorFridge extends NetworkGameClient {
             return false;
           }
           this.setLoadingProgress(85.9000015258789f, true);
-          StatisticsBoundsAndArchiveErrors.a(0, 25);
+          StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 25);
           if (null != JaggrabDownloader.field_m) {
             this.draw((byte) 125);
             if (SlidingFoodIcon.loadStartupMusicTracks(18)) {
@@ -1511,31 +1511,31 @@ public final class BachelorFridge extends NetworkGameClient {
             return false;
           }
           this.setLoadingProgress(94.0999984741211f, true);
-          StatisticsBoundsAndArchiveErrors.a(0, 26);
+          StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 26);
           if (LoginCredentials.field_d != null) {
             BufferedSocket.allocateFridgeModelCache(true, LoginCredentials.field_d);
             LoginCredentials.field_d = null;
             return false;
           }
           this.setLoadingProgress(94.30000305175781f, true);
-          StatisticsBoundsAndArchiveErrors.a(0, 27);
+          StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 27);
           if (null == BoardTile.field_b) {
             this.setLoadingProgress(99.0f, true);
-            StatisticsBoundsAndArchiveErrors.a(0, 30);
+            StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 30);
             if (null != SleepingStatusVisual.field_i) {
               SliderTickRenderer.loadFridgeInstructionArtwork(SleepingStatusVisual.field_i, true);
               SleepingStatusVisual.field_i = null;
               return false;
             }
             this.setLoadingProgress(99.30000305175781f, true);
-            StatisticsBoundsAndArchiveErrors.a(0, 31);
+            StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 31);
             if (MonochromeRowCache.field_j != null) {
               EliminateBattleTeamChange.loadFridgeModel(-167571320, MonochromeRowCache.field_j);
               MonochromeRowCache.field_j = null;
               return false;
             }
             this.setLoadingProgress(99.5999984741211f, true);
-            StatisticsBoundsAndArchiveErrors.a(0, 32);
+            StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 32);
             if (FloatingTileNumberEffect.field_h != null) {
               FridgeLevelManifest.setChatHuffmanCodec((byte) 18, new HuffmanCodec(FloatingTileNumberEffect.field_h.getFileByName((byte) 123, "huffman", "")));
               FloatingTileNumberEffect.field_h = null;
@@ -1543,7 +1543,7 @@ public final class BachelorFridge extends NetworkGameClient {
               return false;
             }
             this.setLoadingProgress(99.69999694824219f, true);
-            StatisticsBoundsAndArchiveErrors.a(0, 33);
+            StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 33);
             DamagePopupAnimation.measureAudioOptionLabelWidth((byte) -19);
             NoisePermutationCacheEntry.g(-128);
             DiveBomberEvent.field_r.requestCursorVisibility((java.awt.Component) ((Object) TBomberAnimation.field_y), false, 123);
@@ -1558,7 +1558,7 @@ public final class BachelorFridge extends NetworkGameClient {
                 InterfaceFontState.setTargetFrameRate(50, -14350);
                 EmailUpdateMessages.playClientMusicTrack(26219, HazmatSpecial.field_p);
                 TimedSpriteParticle.resetFrameTimingAndHistory(32);
-                StatisticsBoundsAndArchiveErrors.a(0, 34);
+                StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(0, 34);
                 CreatureOverlayEffect.checkCreatureOverlaySetupGuard(false);
                 break;
               }
@@ -1575,7 +1575,7 @@ public final class BachelorFridge extends NetworkGameClient {
           SmallInterfaceFontState.field_c = LineNoiseOperator.buildRoundedOutlinePalettedFont(var2, 2, false, var3, 0, 0);
           SmallInterfaceFontState.field_c.field_M = FontColorPalette.field_c;
           FridgeFontState.field_l = NamedPalettedFontLoader.loadNamedPalettedBitmapFont("basic", (byte) 110, TextureRectangle.field_j, "fridgefont", BoardTile.field_b);
-          TBomberEvent.a(3, FridgeFontState.field_l);
+          TBomberEvent.installClientFont(3, FridgeFontState.field_l);
           DiveBomberAnimation.field_w = NamedPalettedFontLoader.loadNamedPalettedBitmapFont("basic", (byte) 124, TextureRectangle.field_j, "smallfridgefont", BoardTile.field_b);
           EliminateBattleTeamChange.allocateCaptionScratchSprites(DiveBomberAnimation.field_w, 1);
           TileEffectAnimation.field_j = new String[2][2];
@@ -1752,7 +1752,7 @@ public final class BachelorFridge extends NetworkGameClient {
                 if (decompiledFrameRemainder0) {
                   if (LobbyFrameSpriteFactory.b((byte) -99)) {
                     if (GreenCreatureParticleBurst.field_l == GreenCreatureParticleBurst.field_k) {
-                      var3 = CreaturePoseAnimation.d(2);
+                      var3 = CreaturePoseAnimation.pollMenuSelection(2);
                       if (var3 == 1) {
                         SuperSpeedEvent.field_r = true;
                         LeaderboardAndTutorialState.setClientTransitionTarget(0, AxisScrollbar.field_Ib, false);
@@ -1826,7 +1826,7 @@ public final class BachelorFridge extends NetworkGameClient {
                       SliderTickRenderer.field_h = false;
                       ClientModeAndKeyboardState.field_m = -2;
                       RisingBeamAnimation.selectMusicForClientState((byte) 22, ClientModeAndKeyboardState.field_m);
-                      AirstrikeEvent.d(-91);
+                      AirstrikeEvent.stopActiveMenuSounds(-91);
                       continue;
                     }
                     if (IncomingGamePacketState.field_a == 15) {
@@ -1937,10 +1937,10 @@ public final class BachelorFridge extends NetworkGameClient {
                       WeightedObjectCache.field_a = false;
                       continue;
                     }
-                    if (FullscreenNoticeType.b((byte) -102)) {
+                    if (FullscreenNoticeType.handleFridgeStatePackets((byte) -102)) {
                       continue;
                     }
-                    if (CrossedSineBandsOperator.d(-124)) {
+                    if (CrossedSineBandsOperator.handleBattleStatePacket(-124)) {
                       continue;
                     }
                     this.dispatchCommonPacket(true);
@@ -1950,7 +1950,7 @@ public final class BachelorFridge extends NetworkGameClient {
                   stackIn_223_0 = 0;
                   stackIn_223_1 = 96;
                 }
-                ConfirmedEmailAvailabilityValidator.a(stackIn_223_0, stackIn_223_1);
+                ConfirmedEmailAvailabilityValidator.flushOutgoingAccountPackets(stackIn_223_0, stackIn_223_1);
                 break;
               }
             }
@@ -1975,14 +1975,14 @@ public final class BachelorFridge extends NetworkGameClient {
                     LabeledWidgetContainer.field_D = true;
                     OrbitingCreatureHighlight.field_h = false;
                     if (!PasswordSubstringAndLoginState.field_d) {
-                      FramedMessageDialog.a(true, 0, false);
+                      FramedMessageDialog.switchClientScreenMode(true, 0, false);
                       if (var8 != 0) {
                         LevitateEvent.field_s = GameAppletShell.field_f;
-                        MatchingFieldValidator.a(2, 10, 0, false);
+                        MatchingFieldValidator.selectClientScreen(2, 10, 0, false);
                       }
                     } else {
                       LevitateEvent.field_s = GameAppletShell.field_f;
-                      MatchingFieldValidator.a(2, 10, 0, false);
+                      MatchingFieldValidator.selectClientScreen(2, 10, 0, false);
                     }
                     StatusEffectInfo.a(true);
                     LevitateSpecial.field_p[OhNoEvent.field_s].onMenuEnter(false, 32);
@@ -1993,13 +1993,13 @@ public final class BachelorFridge extends NetworkGameClient {
                     if (var8 != 0) {
                       ByteStorage.field_b = true;
                       OrbitingCreatureHighlight.field_h = false;
-                      FramedMessageDialog.a(true, 0, false);
+                      FramedMessageDialog.switchClientScreenMode(true, 0, false);
                     }
                   }
                 } else {
                   ByteStorage.field_b = true;
                   OrbitingCreatureHighlight.field_h = false;
-                  FramedMessageDialog.a(true, 0, false);
+                  FramedMessageDialog.switchClientScreenMode(true, 0, false);
                 }
                 SliderTickRenderer.field_h = false;
                 WeightedObjectCache.field_a = false;

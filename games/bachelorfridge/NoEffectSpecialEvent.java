@@ -167,7 +167,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
         super(param0);
     }
 
-    final static boolean a(int[] param0, long param1, int param2, boolean param3, String param4) {
+    final static boolean openQuickChatOptions(int[] param0, long param1, int param2, boolean param3, String param4) {
         QuickChatMenu var6 = null;
         RuntimeException var6_ref = null;
         CharSequence var7 = null;

@@ -31,7 +31,7 @@ final class ArenaCombatTutorialLesson extends TutorialLesson {
         RuntimeException decompiledCaughtException = null;
         try {
           if (2 == this.field_e) {
-            MatchResultBattleUpdate.a(OrbitingCreatureHighlight.field_j, 8640, 22997, 48000, 4096, 1120, 4096, OrbitingCreatureHighlight.field_j.field_o << 3, OrbitingCreatureHighlight.field_j.field_n << 3);
+            MatchResultBattleUpdate.drawTransformedSpriteToRaster(OrbitingCreatureHighlight.field_j, 8640, 22997, 48000, 4096, 1120, 4096, OrbitingCreatureHighlight.field_j.field_o << 3, OrbitingCreatureHighlight.field_j.field_n << 3);
           }
           if (param0 > 103) {
             return;

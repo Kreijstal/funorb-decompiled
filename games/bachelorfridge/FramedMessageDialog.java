@@ -64,8 +64,8 @@ class FramedMessageDialog {
         }
     }
 
-    final static void a(boolean param0, int param1, boolean param2) {
-        MatchingFieldValidator.a(2, param1, ClientModeAndKeyboardState.field_m, param2);
+    final static void switchClientScreenMode(boolean param0, int param1, boolean param2) {
+        MatchingFieldValidator.selectClientScreen(2, param1, ClientModeAndKeyboardState.field_m, param2);
         if (!param0) {
           return;
         }

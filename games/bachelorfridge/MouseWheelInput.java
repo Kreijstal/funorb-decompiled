@@ -36,7 +36,7 @@ abstract class MouseWheelInput {
             }
             if (ArchiveSocketHandshakeState.field_m == 1) {
               if (BagpipeSpecial.field_p.status == 2) {
-                stackIn_13_0 = BattleUpdate.a(-1, 1);
+                stackIn_13_0 = BattleUpdate.recordArchiveConnectionFailure(-1, 1);
                 return stackIn_13_0;
               }
               if (BagpipeSpecial.field_p.status == 1) {
@@ -57,13 +57,13 @@ abstract class MouseWheelInput {
               if (0 < RaiseEvent.field_s.availableBytes(125)) {
                 var1_int = RaiseEvent.field_s.readByteOrEof((byte) -47);
                 if (var1_int != 0) {
-                  stackIn_26_0 = BattleUpdate.a(var1_int, 1);
+                  stackIn_26_0 = BattleUpdate.recordArchiveConnectionFailure(var1_int, 1);
                   return stackIn_26_0;
                 }
                 ArchiveSocketHandshakeState.field_m = ArchiveSocketHandshakeState.field_m + 1;
               } else {
                 if (RefreshingSpecial.field_q < MonotonicClientClock.correctedCurrentTimeMillis((byte) 73)) {
-                  stackIn_23_0 = BattleUpdate.a(-2, 1);
+                  stackIn_23_0 = BattleUpdate.recordArchiveConnectionFailure(-2, 1);
                   return stackIn_23_0;
                 }
               }
@@ -81,7 +81,7 @@ abstract class MouseWheelInput {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return BattleUpdate.a(-3, 1);
+            return BattleUpdate.recordArchiveConnectionFailure(-3, 1);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

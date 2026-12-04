@@ -9,7 +9,7 @@ final class TeleportAnimation extends EventAnimation {
     private boolean field_z;
     private boolean field_y;
 
-    private final void h(int param0) {
+    private final void resetTeleportAnimationProgress(int param0) {
         if (param0 != -11007) {
           return;
         }
@@ -61,13 +61,13 @@ final class TeleportAnimation extends EventAnimation {
         }
     }
 
-    private final void g(int param0) {
+    private final void applyTeleportMovement(int param0) {
         CreatureActor var4 = null;
         CreatureActor var6 = null;
         MoveCreatureEffect var5 = null;
         int var7 = BachelorFridge.field_y;
         if (param0 != 0) {
-          this.g(2);
+          this.applyTeleportMovement(2);
         }
         BattleCreature var8 = this.field_n.field_s;
         if (var8.isDown(-118)) {
@@ -123,7 +123,7 @@ final class TeleportAnimation extends EventAnimation {
           if (this.field_n.field_p < 0) {
             return false;
           }
-          this.g(0);
+          this.applyTeleportMovement(0);
           this.field_m = new ActorAnimation(this.screen, this.field_n);
           this.addChild(27799, this.field_m);
           this.field_n.field_p = 1;
@@ -138,7 +138,7 @@ final class TeleportAnimation extends EventAnimation {
         if (!(this.field_n.field_p >= 256)) {
           return false;
         }
-        this.h(-11007);
+        this.resetTeleportAnimationProgress(-11007);
         return true;
     }
 

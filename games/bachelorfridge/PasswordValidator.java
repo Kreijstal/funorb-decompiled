@@ -200,7 +200,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static int a(int param0, byte param1) {
+    final static int lookupCreatureCatalogColumn19(int param0, byte param1) {
         String var2 = null;
         String var2Lifetime1;
         if (param1 != 83) {

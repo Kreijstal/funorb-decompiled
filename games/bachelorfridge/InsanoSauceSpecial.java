@@ -34,7 +34,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
           if (var2 == 0) {
             var5 = (LeaderboardRequestAndNoticeState) (ModalDialogHost.field_C.beginForward((byte) 90));
             if (var5 == null) {
-              GameStartedAndIgnoreListState.a((byte) -124);
+              GameStartedAndIgnoreListState.closeAccountTransport((byte) -124);
               return;
             }
             var6 = CartoonExplosionAnimation.field_f - var11.position;
@@ -62,14 +62,14 @@ final class InsanoSauceSpecial extends SpecialOrder {
               break;
             }
             if (var6_ref_gea == null) {
-              GameStartedAndIgnoreListState.a((byte) -109);
+              GameStartedAndIgnoreListState.closeAccountTransport((byte) -109);
               return;
             }
             var6_ref_gea.unlink(false);
             return;
           }
           SpiltMilkEvent.reportClientError(1, "LR1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -116), (Throwable) null);
-          GameStartedAndIgnoreListState.a((byte) -71);
+          GameStartedAndIgnoreListState.closeAccountTransport((byte) -71);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

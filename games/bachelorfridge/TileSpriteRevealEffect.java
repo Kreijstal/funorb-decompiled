@@ -79,7 +79,7 @@ final class TileSpriteRevealEffect extends TileEffect {
           ValidationStatusIcon.a(param4, param0, param2, param1, (byte) -23);
           return;
         }
-        EventAnimation.a(true, param4, param1, param2, param0);
+        EventAnimation.fillUnclippedCircle(true, param4, param1, param2, param0);
     }
 
     static {

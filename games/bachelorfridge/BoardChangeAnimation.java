@@ -16,7 +16,7 @@ final class BoardChangeAnimation extends AnimationNode {
         field_k = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedHighscoreSubmissions(int param0, int param1) {
         int var3 = 0;
         QueuedHighscoreSubmission var4 = null;
         QueuedHighscoreQuery var5 = null;
@@ -34,7 +34,7 @@ final class BoardChangeAnimation extends AnimationNode {
           }
           var5 = (QueuedHighscoreQuery) (LoginPacketKind.field_g.beginForward((byte) 90));
           while (var5 != null) {
-            StandardContentDialog.a(param0, var5, true);
+            StandardContentDialog.writeHighscoreQueryPacket(param0, var5, true);
             var5 = (QueuedHighscoreQuery) (LoginPacketKind.field_g.nextForward(param1 - 1));
           }
           return;
@@ -246,7 +246,7 @@ final class BoardChangeAnimation extends AnimationNode {
             }
           }
           if (param2 >= -64) {
-            BoardChangeAnimation.a(25, 91);
+            BoardChangeAnimation.resendQueuedHighscoreSubmissions(25, 91);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

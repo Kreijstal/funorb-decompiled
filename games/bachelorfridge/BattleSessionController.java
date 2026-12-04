@@ -153,8 +153,8 @@ final class BattleSessionController {
             var3.writeInt(this.field_b.field_g, -1615464796);
             this.field_b.field_h.write((PacketBuffer) (var3), (byte) 127);
             var3.writeLengthShort((byte) -88, var3.position - var4);
-            ConfirmedEmailAvailabilityValidator.a(0, param0 ^ -100);
-            GameStartedAndIgnoreListState.a((byte) -99);
+            ConfirmedEmailAvailabilityValidator.flushOutgoingAccountPackets(0, param0 ^ -100);
+            GameStartedAndIgnoreListState.closeAccountTransport((byte) -99);
           }
         } else {
           if (0 == this.field_b.field_M) {

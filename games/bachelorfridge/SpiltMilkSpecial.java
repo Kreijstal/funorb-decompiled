@@ -8,7 +8,7 @@ final class SpiltMilkSpecial extends SpecialOrder {
         StandardContentDialog.field_fb.writeCipheredByte(95, (byte) 104);
         if (param0 != -69) {
           LobbyGameRosterEntry var2 = (LobbyGameRosterEntry) null;
-          SpiltMilkSpecial.a((LobbyGameRosterEntry) null, -126);
+          SpiltMilkSpecial.insertSortedLobbyRoom((LobbyGameRosterEntry) null, -126);
         }
     }
 
@@ -53,7 +53,7 @@ final class SpiltMilkSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(LobbyGameRosterEntry param0, int param1) {
+    final static void insertSortedLobbyRoom(LobbyGameRosterEntry param0, int param1) {
         LobbyGameRosterEntry var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -101,7 +101,7 @@ final class SpiltMilkSpecial extends SpecialOrder {
         super(param0, param1);
     }
 
-    final static boolean a(int param0, boolean param1, AccountCreationPanel param2, int param3, String param4, String param5, String param6) {
+    final static boolean beginAccountCreation(int param0, boolean param1, AccountCreationPanel param2, int param3, String param4, String param5, String param6) {
         RuntimeException var7 = null;
         int var8 = 0;
         AccountCreationResultPanel var9 = null;

@@ -140,7 +140,7 @@ final class RisingBeamAnimation extends TileEffect {
           return;
         }
         EmailUpdateMessages.playClientMusicTrack(26219, IncomingAnimation.field_z);
-        AirstrikeEvent.d(-80);
+        AirstrikeEvent.stopActiveMenuSounds(-80);
     }
 
     static {

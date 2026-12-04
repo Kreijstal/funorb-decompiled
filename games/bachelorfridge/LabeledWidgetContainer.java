@@ -117,7 +117,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               ColorRowCache.field_a = EmailValidationError.field_c;
               var5.position = 0;
               HazmatAnimation.writeServiceProbeHeader(StandardContentDialog.field_fb, MartyrDefeatAnimation.field_q, (byte) -106, GameKeyHandler.field_a, PendingFoodItemCount.field_k);
-              ConfirmedEmailAvailabilityValidator.a(-1, 117);
+              ConfirmedEmailAvailabilityValidator.flushOutgoingAccountPackets(-1, 117);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2 = (IOException) (Object) decompiledCaughtException;

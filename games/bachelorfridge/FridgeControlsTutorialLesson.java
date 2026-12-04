@@ -4,7 +4,7 @@
 final class FridgeControlsTutorialLesson extends TutorialLesson {
     static ResourceArchive field_l;
 
-    final static boolean a(int param0, int param1, boolean param2, int param3) {
+    final static boolean handleInterfaceKeyPress(int param0, int param1, boolean param2, int param3) {
         if (null != NetworkGameClient.field_u &&
           NetworkGameClient.field_u.isPlayerContextMenuOpen(true)) {
           MembershipBenefitsAssets.dismissActiveChatContextMenu(-87);
@@ -328,7 +328,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           TextureCubicCurve.field_l.drawWithOpacity(522, 318, var2);
         }
         if (param0 <= 103) {
-          FridgeControlsTutorialLesson.a(-31, 72, false, 62);
+          FridgeControlsTutorialLesson.handleInterfaceKeyPress(-31, 72, false, 62);
         }
         if ((this.field_e & 32) == 0) {
           ColorGradientOperator.field_m.drawWithOpacity(10, 7, var2);

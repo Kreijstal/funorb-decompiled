@@ -5,7 +5,7 @@ final class FridgeFoodTutorialLesson extends TutorialLesson {
     static HomingMissilePhase field_l;
     static boolean field_m;
 
-    final static void e(int param0) {
+    final static void initializeCatalogIdentifierIndex(int param0) {
         int var2 = 0;
         int var1_int = 0;
         int var3 = 0;
@@ -84,7 +84,7 @@ final class FridgeFoodTutorialLesson extends TutorialLesson {
         int var2 = (int)((-Math.cos((double)(ResourceArchive.field_b * 4) * 3.141592653589793 / 100.0) + 1.0) * 256.0);
         if (param0 > 103) {
           if (this.field_e == 0) {
-            MatchResultBattleUpdate.a(OrbitingCreatureHighlight.field_j, 3360, 22997, 16000, 4096 + var2, 3520, 4096 + var2, OrbitingCreatureHighlight.field_j.field_o << 3, OrbitingCreatureHighlight.field_j.field_n << 3);
+            MatchResultBattleUpdate.drawTransformedSpriteToRaster(OrbitingCreatureHighlight.field_j, 3360, 22997, 16000, 4096 + var2, 3520, 4096 + var2, OrbitingCreatureHighlight.field_j.field_o << 3, OrbitingCreatureHighlight.field_j.field_n << 3);
           }
           return;
         }

@@ -37,7 +37,7 @@ final class ClientModeAndKeyboardState extends LobbySpectateAndArchiveState {
           var1 = FridgeScreen.field_e.getAccountIdentifier(1);
         }
         if (var1.length() == 0) {
-          var1 = TileDamageParticleCloud.d((byte) -82);
+          var1 = TileDamageParticleCloud.getLocalPlayerDisplayNameOrEmpty((byte) -82);
         }
         if (param0 > 14) {
           if (var1.length() == 0) {

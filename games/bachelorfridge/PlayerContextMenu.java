@@ -240,7 +240,7 @@ final class PlayerContextMenu {
             }
             var7 = this.getTargetDisplayName(8510);
             var4 = var7;
-            var5 = DisableAnimation.b(-100, this.field_j);
+            var5 = DisableAnimation.findFriendByName(-100, this.field_j);
             var6 = DisableAnimation.isPlayerIgnored((byte) 5, this.field_j) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
@@ -306,7 +306,7 @@ final class PlayerContextMenu {
                       if (19 != param2) {
                         return false;
                       }
-                      NoEffectSpecialEvent.a(this.field_c, this.field_e, this.field_b, false, this.field_j);
+                      NoEffectSpecialEvent.openQuickChatOptions(this.field_c, this.field_e, this.field_b, false, this.field_j);
                       return true;
                     }
                     HomingMissileEvent.resetChatComposer(param0 + 14);
@@ -314,13 +314,13 @@ final class PlayerContextMenu {
                     LobbyChatHistoryState.setChatComposerActive(true);
                   }
                 } else {
-                  HomingMissileEvent.a(param0 ^ -108, this.field_b, param1, 2);
+                  HomingMissileEvent.updateChatFilterSetting(param0 ^ -108, this.field_b, param1, 2);
                 }
               } else {
-                HomingMissileEvent.a(123, this.field_b, param1, 1);
+                HomingMissileEvent.updateChatFilterSetting(123, this.field_b, param1, 1);
               }
             } else {
-              HomingMissileEvent.a(param0 ^ -117, this.field_b, param1, 0);
+              HomingMissileEvent.updateChatFilterSetting(param0 ^ -117, this.field_b, param1, 0);
             }
           } else {
             BufferedSocket.openPrivateMessageComposer(this.field_j, (byte) 89, this.field_e);

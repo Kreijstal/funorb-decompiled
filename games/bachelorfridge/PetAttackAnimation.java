@@ -49,7 +49,7 @@ final class PetAttackAnimation extends EventAnimation {
         }
     }
 
-    final static void a(boolean param0, int param1, String param2, String[] param3) {
+    final static void publishAccountCreationResult(boolean param0, int param1, String param2, String[] param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         int stackIn_11_0 = 0;

@@ -40,7 +40,7 @@ final class TextLineMetrics {
         return stackIn_6_0;
     }
 
-    final static void b(byte param0) {
+    final static void tickLobbyListEntries(byte param0) {
         RuntimeException decompiledCaughtException = null;
         LobbyPlayerEntry var1 = null;
         LobbyGameRosterEntry var1_ref = null;

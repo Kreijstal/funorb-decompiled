@@ -40,7 +40,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
         return stackIn_6_0;
     }
 
-    final static boolean d(int param0) {
+    final static boolean handleBattleStatePacket(int param0) {
         int var8_int = 0;
         int var12 = 0;
         int stackIn_45_0 = 0;
@@ -170,7 +170,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
                 var14 = (Sprite) null;
                 AccountServiceResult.a((Sprite) null, (BattleScreen) (var1), (byte) -111);
                 OrbitingCreatureHighlight.field_h = false;
-                FramedMessageDialog.a(true, 3, false);
+                FramedMessageDialog.switchClientScreenMode(true, 3, false);
               }
               return true;
             }
@@ -206,7 +206,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             return true;
           }
           BananarangAnimation.releaseBattleSpriteBanks(17035);
-          TargetedAttackEvent.a(true, IterableNodeHashTable.field_a);
+          TargetedAttackEvent.loadSharedStatisticsPanelAssets(true, IterableNodeHashTable.field_a);
           LobbyChatEntry.field_f = null;
           var1_int = BrickPatternOperator.field_m.readUnsignedByte(16711935);
           var2Lifetime1 = BrickPatternOperator.field_m.readUnsignedByte(16711935);

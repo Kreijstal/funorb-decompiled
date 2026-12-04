@@ -59,7 +59,7 @@ final class FishRainEvent extends SpecialEvent {
         }
     }
 
-    final static void a(byte param0, int param1, int param2, int param3) {
+    final static void sendDateOfBirthVerification(byte param0, int param1, int param2, int param3) {
         if (param0 < 84) {
           return;
         }
@@ -115,7 +115,7 @@ final class FishRainEvent extends SpecialEvent {
         }
     }
 
-    final int[][] e(int param0) {
+    final int[][] createFishRainAreaPattern(int param0) {
         int[][] var5 = new int[17][17];
         int[][] var4 = var5;
         int[][] var3 = var4;

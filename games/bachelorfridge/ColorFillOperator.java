@@ -85,7 +85,7 @@ final class ColorFillOperator extends TextureOperator {
         int stackIn_15_4;
         int stackIn_15_5;
         boolean stackIn_16_6 = false;
-        TextLineMetrics.b((byte) 5);
+        TextLineMetrics.tickLobbyListEntries((byte) 5);
         if (param0 != 122) {
           ColorFillOperator.a((byte) 49, false);
         }
@@ -102,7 +102,7 @@ final class ColorFillOperator extends TextureOperator {
         stackIn_15_4 = var2;
         stackIn_15_5 = GameStartedAndIgnoreListState.field_a;
         stackIn_16_6 = (FridgeFoodInstructionText.field_l <= 50) ? false : true;
-        CreaturePartTransform.a(stackIn_13_0, stackIn_15_1, stackIn_15_2, stackIn_15_3, stackIn_15_4 != 0, stackIn_15_5, stackIn_16_6, param1, 0, true, 109, 11);
+        CreaturePartTransform.updateLobbyFrameWithDefaultColors(stackIn_13_0, stackIn_15_1, stackIn_15_2, stackIn_15_3, stackIn_15_4 != 0, stackIn_15_5, stackIn_16_6, param1, 0, true, 109, 11);
         if (TextFieldValidator.field_f) {
           StandardContentDialog.field_fb.writeCipheredByte(57, (byte) 100);
           TextFieldValidator.field_f = false;

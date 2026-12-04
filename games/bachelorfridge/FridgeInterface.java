@@ -70,7 +70,7 @@ final class FridgeInterface {
             ClientModeAndKeyboardState.field_m != 0 &&
             0 != OhNoEvent.field_s) {
             var2_int = 1;
-            FramedMessageDialog.a(true, var2_int, false);
+            FramedMessageDialog.switchClientScreenMode(true, var2_int, false);
             return;
           }
           var2_intLifetime1 = 52 % ((param0 + 13) / 62);
@@ -170,7 +170,7 @@ final class FridgeInterface {
           if (this.field_d.field_c.field_k.field_a == 2) {
             if (LoginRetryGate.field_m.field_T &&
               AccountRequestState.field_a) {
-              Crc32Table.a(3, (byte) 124);
+              Crc32Table.handleCurrentTutorialEvent(3, (byte) 124);
             }
             if (LoginRetryGate.field_m.field_T) {
               LeaderboardAndTutorialState.field_c = 1;
@@ -187,7 +187,7 @@ final class FridgeInterface {
             }
             if (BirthDateChatEnableForm.field_H.field_T &&
               AccountRequestState.field_a) {
-              Crc32Table.a(4, (byte) -41);
+              Crc32Table.handleCurrentTutorialEvent(4, (byte) -41);
             }
           }
           if (null != this.field_s) {
@@ -739,15 +739,15 @@ final class FridgeInterface {
           CranberryAnimation.playFridgeSaveSound((byte) 90);
           if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
             if (!CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
-              FramedMessageDialog.a(true, 0, param0);
+              FramedMessageDialog.switchClientScreenMode(true, 0, param0);
             } else {
-              FramedMessageDialog.a(!param1, 9, param0);
+              FramedMessageDialog.switchClientScreenMode(!param1, 9, param0);
             }
           } else {
             if (CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
-              FramedMessageDialog.a(!param1, 8, param0);
+              FramedMessageDialog.switchClientScreenMode(!param1, 8, param0);
             } else {
-              FramedMessageDialog.a(!param1, 0, param0);
+              FramedMessageDialog.switchClientScreenMode(!param1, 0, param0);
             }
           }
           return;

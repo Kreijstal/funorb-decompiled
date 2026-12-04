@@ -34,11 +34,11 @@ final class StatisticsBoundsAndArchiveErrors {
         HomingMissileAnimation.field_G.field_e = 0;
         HomingMissileAnimation.field_G.field_k = 0;
         if (param0) {
-          StatisticsBoundsAndArchiveErrors.a(-59, 44);
+          StatisticsBoundsAndArchiveErrors.checkArchiveServiceSetupGuard(-59, 44);
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void checkArchiveServiceSetupGuard(int param0, int param1) {
         if (param0 != 0) {
           field_a = -53;
         }

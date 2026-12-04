@@ -228,7 +228,7 @@ final class RadialSelectorPainter implements WidgetRenderer {
             stackIn_8_0 = MenuAndFriendRemovalState.field_d;
             return stackIn_8_0;
           }
-          var8 = DisableAnimation.b(-50, param1);
+          var8 = DisableAnimation.findFriendByName(-50, param1);
           if (var8 == null) {
             stackIn_11_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param1}, OneSpecial.field_q);
             return stackIn_11_0;

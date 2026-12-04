@@ -237,7 +237,7 @@ final class DamageEffect extends EventEffect {
               WidgetStyle.writeEncryptedAccountRequest(SlowAllEvent.field_q, (byte) -89, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
               StandardContentDialog.field_fb.writeLengthByte((byte) -97, StandardContentDialog.field_fb.position - var9);
             }
-            ConfirmedEmailAvailabilityValidator.a(-1, 116);
+            ConfirmedEmailAvailabilityValidator.flushOutgoingAccountPackets(-1, 116);
             ColorRowCache.field_a = PerlinNoiseOperator.field_k;
           }
           if (ColorRowCache.field_a == PerlinNoiseOperator.field_k &&
@@ -252,7 +252,7 @@ final class DamageEffect extends EventEffect {
               if (var9Lifetime1 == 248) {
                 SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), (byte) 87);
                 CreatureSpriteParticleEmitter.field_m = AccountNameSuggestionsAndClanText.field_e;
-                GameStartedAndIgnoreListState.a((byte) -77);
+                GameStartedAndIgnoreListState.closeAccountTransport((byte) -77);
                 DiskCacheRequest.field_x = false;
                 stackIn_33_0 = var9Lifetime1;
                 return stackIn_33_0;
@@ -278,7 +278,7 @@ final class DamageEffect extends EventEffect {
                 for (var12 = 0; var12 < var11; var12++) {
                   WidgetContainer.field_B[var12] = BrickPatternOperator.field_m.readPrefixedString(0);
                 }
-                GameStartedAndIgnoreListState.a((byte) -91);
+                GameStartedAndIgnoreListState.closeAccountTransport((byte) -91);
                 DiskCacheRequest.field_x = false;
                 stackIn_45_0 = var11 + 100;
                 return stackIn_45_0;
@@ -286,7 +286,7 @@ final class DamageEffect extends EventEffect {
             }
           }
           if (CartoonExplosionSprites.field_b == ColorRowCache.field_a &&
-            StickyEvent.d((byte) -67)) {
+            StickyEvent.pollLengthPrefixedAccountPacket((byte) -67)) {
             if (IncomingGamePacketState.field_a != 255) {
               CreatureSpriteParticleEmitter.field_m = BrickPatternOperator.field_m.readString(125);
             } else {
@@ -295,7 +295,7 @@ final class DamageEffect extends EventEffect {
                 FridgeViewProgressState.writeAppletSettingsCookie(CreatureFeedingTutorialLesson.getActiveClientApplet(param0 - 31753), var9_ref_String, 3);
               }
             }
-            GameStartedAndIgnoreListState.a((byte) -121);
+            GameStartedAndIgnoreListState.closeAccountTransport((byte) -121);
             DiskCacheRequest.field_x = false;
             stackIn_55_0 = IncomingGamePacketState.field_a;
             return stackIn_55_0;
@@ -510,7 +510,7 @@ final class DamageEffect extends EventEffect {
         int var2 = -(FishRainSpecial.field_t * FishRainSpecial.field_t) + var1;
         int var3 = BattleSessionController.field_f + (QuickChatPhraseDefinition.field_p - BattleSessionController.field_f) * var2 / var1;
         SoundCache.field_a.setBounds(120, 31407, 640, ChargeAttackEvent.field_t, var3);
-        ActorAnimation.a(5, AxisScrollbar.field_Bb, 91, -24 + QuickChatPhraseDefinition.field_p, LobbyTabPanel.field_d, 0, 640);
+        ActorAnimation.layoutQuickChatOverlay(5, AxisScrollbar.field_Bb, 91, -24 + QuickChatPhraseDefinition.field_p, LobbyTabPanel.field_d, 0, 640);
     }
 
     private final AnimationNode a(int param0, byte param1, CreatureActor param2, int param3, BattleScreen param4) {

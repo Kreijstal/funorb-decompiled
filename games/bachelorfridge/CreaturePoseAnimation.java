@@ -11,7 +11,7 @@ final class CreaturePoseAnimation extends AnimationNode {
     private CreaturePoseEffect field_n;
     private CreatureActor field_q;
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4) {
+    final static void setBoardTooltipBounds(int param0, int param1, int param2, byte param3, int param4) {
         MusicPatchEnvelope.field_i = param0;
         QueuedHighscoreQuery.field_g = param2;
         BoardView.field_t = param1;
@@ -23,7 +23,7 @@ final class CreaturePoseAnimation extends AnimationNode {
         DirectionalCreatureParticleTrail.field_l = param4;
     }
 
-    final static int d(int param0) {
+    final static int pollMenuSelection(int param0) {
         int var1_int = 0;
         int var3 = 0;
         int stackIn_17_0 = 0;
@@ -53,7 +53,7 @@ final class CreaturePoseAnimation extends AnimationNode {
             }
           }
           if (param0 != 2) {
-            CreaturePoseAnimation.a(-119, 95, 106, (byte) -117, -51);
+            CreaturePoseAnimation.setBoardTooltipBounds(-119, 95, 106, (byte) -117, -51);
           }
           stackIn_17_0 = var2;
           return stackIn_17_0;
@@ -71,7 +71,7 @@ final class CreaturePoseAnimation extends AnimationNode {
         field_l = null;
         field_o = null;
         if (param0 >= -77) {
-          CreaturePoseAnimation.d(-67);
+          CreaturePoseAnimation.pollMenuSelection(-67);
         }
     }
 

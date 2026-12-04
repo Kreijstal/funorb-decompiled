@@ -23,7 +23,7 @@ final class LoginBufferAndProfileNoticeState {
           return;
         }
         try {
-          LobbyGameLogoState.a(param0, new InterfaceFrameSprites(param12), LabeledWidgetContainer.field_I, param6, QuickChatPhraseArchive.field_f, param3, param3, new InterfaceFrameSprites(param8), param14, false, DraggableWidgetContainer.field_I, NanoGameClock.field_c, param10, param6, TransformedCreatureSpriteBank.field_j, param4, param11, param4, ScavengerSpecial.field_v, param9);
+          LobbyGameLogoState.configureLobbyDialogTheme(param0, new InterfaceFrameSprites(param12), LabeledWidgetContainer.field_I, param6, QuickChatPhraseArchive.field_f, param3, param3, new InterfaceFrameSprites(param8), param14, false, DraggableWidgetContainer.field_I, NanoGameClock.field_c, param10, param6, TransformedCreatureSpriteBank.field_j, param4, param11, param4, ScavengerSpecial.field_v, param9);
           SpriteSampleOperator.a(param13, param7, param5, param2 ^ -6107, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gu.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ',' + param9 + ',' + param10 + ',' + param11 + ',' + (param12 != null ? "{...}" : "null") + ',' + param13 + ',' + param14 + ')');

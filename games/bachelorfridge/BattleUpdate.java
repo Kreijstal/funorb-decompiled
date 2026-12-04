@@ -12,7 +12,7 @@ abstract class BattleUpdate extends IntrusiveNode {
 
     final static boolean b(boolean param0) {
         if (!param0) {
-          BattleUpdate.a(47, 23);
+          BattleUpdate.recordArchiveConnectionFailure(47, 23);
           if (!GameSocketState.field_a) {
             return AttackUpAllAnimation.isAccountBackActionPending(-29919) ? true : false;
           }
@@ -29,7 +29,7 @@ abstract class BattleUpdate extends IntrusiveNode {
 
     abstract AnimationNode createAnimation(int param0, BattleScreen param1);
 
-    final static int a(int param0, int param1) {
+    final static int recordArchiveConnectionFailure(int param0, int param1) {
         int var2;
         int var3;
         var3 = BachelorFridge.field_y;

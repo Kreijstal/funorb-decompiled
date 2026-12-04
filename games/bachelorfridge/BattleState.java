@@ -295,7 +295,7 @@ final class BattleState {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 < 0) {
-            param2 = LoginCredentialsAndAppletState.b(param2, 60);
+            param2 = LoginCredentialsAndAppletState.getSpriteScalingPreset(param2, 60);
             param3 = -param3;
           }
           if (param1 >= 68) {
@@ -857,7 +857,7 @@ final class BattleState {
         try {
           if (~param2 > param4) {
             param2 = -param2;
-            param0 = LoginCredentialsAndAppletState.b(param0, 60);
+            param0 = LoginCredentialsAndAppletState.getSpriteScalingPreset(param0, 60);
           }
           var6_int = this.getUnblockedDisplacement(param0, param2, param1, (byte) -44);
           param1.moveInDirection(false, var6_int, param0);

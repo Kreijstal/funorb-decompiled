@@ -47,7 +47,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
           return;
         }
         try {
-          FishRainEvent.a((byte) 103, this.field_G.getYear(-1), this.field_G.getMonthIndex((byte) 31), this.field_G.getDay((byte) 47));
+          FishRainEvent.sendDateOfBirthVerification((byte) 103, this.field_G.getYear(-1), this.field_G.getMonthIndex((byte) 31), this.field_G.getDay((byte) 47));
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "d.AA(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }

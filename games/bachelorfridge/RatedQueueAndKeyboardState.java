@@ -24,7 +24,7 @@ final class RatedQueueAndKeyboardState {
 
     final static void switchBattleMusic(int param0, int param1) {
         int var3 = BachelorFridge.field_y;
-        AirstrikeEvent.d(param1 ^ 92);
+        AirstrikeEvent.stopActiveMenuSounds(param1 ^ 92);
         if (0 != param0) {
           if (param0 == 1) {
             IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[1], 256, 96);

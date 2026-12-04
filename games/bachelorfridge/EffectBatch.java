@@ -47,7 +47,7 @@ final class EffectBatch extends BattleUpdate {
     final static void fillAndOutlineClippedEllipse(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var8 = 15 % ((-53 - param3) / 36);
         if (param2 == param4) {
-          WhirlpoolDigest.a(param4, param7, param5, param0, param1, param6, 512);
+          WhirlpoolDigest.fillBorderedCircle(param4, param7, param5, param0, param1, param6, 512);
           return;
         }
         if (param7 - param4 < DualLinkNode.field_l) {

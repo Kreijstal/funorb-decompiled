@@ -180,7 +180,7 @@ final class SlidingFoodIcon {
         return 2.0f > Math.abs(-param1 + param0) ? true : false;
     }
 
-    final static int a(byte param0) {
+    final static int getPendingRegistrationAge(byte param0) {
         if (param0 >= -47) {
           SlidingFoodIcon.releaseStatics(-54);
         }

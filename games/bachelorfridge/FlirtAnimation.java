@@ -103,10 +103,10 @@ final class FlirtAnimation extends EventAnimation {
         field_y = true;
     }
 
-    final static void e(byte param0) {
+    final static void leaveBattleForLobby(byte param0) {
         ActiveBattleScreenState.field_c = null;
         UiComponent.field_fb = null;
-        OhNoEvent.d(34);
+        OhNoEvent.clearBattleDialogResources(34);
         LeaderboardAndTutorialState.field_b = true;
         MatchResultCreatureEntry.field_f = false;
         OrbitingCreatureHighlight.field_h = true;

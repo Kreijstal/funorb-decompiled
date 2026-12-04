@@ -15,7 +15,7 @@ final class HighlightedFoodIcons {
         }
     }
 
-    final static String a(int param0) {
+    final static String updateChatComposition(int param0) {
         String stackIn_58_0 = null;
         Object stackIn_100_0 = null;
         RuntimeException decompiledCaughtException = null;

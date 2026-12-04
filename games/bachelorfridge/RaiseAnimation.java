@@ -46,10 +46,10 @@ final class RaiseAnimation extends EventAnimation {
 
     final static int a(int param0, int param1, int param2, boolean param3) {
         if (param0 == 8192) {
-          return RemoveDefeatedCreatureEffect.b(param0 ^ 8193);
+          return RemoveDefeatedCreatureEffect.pollAccountUiActions(param0 ^ 8193);
         }
         RaiseAnimation.a(-21, 118, 114, true);
-        return RemoveDefeatedCreatureEffect.b(param0 ^ 8193);
+        return RemoveDefeatedCreatureEffect.pollAccountUiActions(param0 ^ 8193);
     }
 
     final boolean isFinished(byte param0) {

@@ -20,9 +20,9 @@ final class WidgetRenderStyle {
           return BirthMonthSelector.field_d.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, TileSpriteParticleAnimation.field_k);
         }
         if (MoveOrder.field_k) {
-          return CachedRasterTextureProvider.a(93, param1, param0);
+          return CachedRasterTextureProvider.handleQuickChatKey(93, param1, param0);
         }
-        if (ParticleRandomAndLobbyLayoutState.a(param1, (byte) -89, param0)) {
+        if (ParticleRandomAndLobbyLayoutState.submitChatComposerMessage(param1, (byte) -89, param0)) {
           return true;
         }
         if (ToggleBoxPainter.field_j) {
@@ -535,7 +535,7 @@ final class WidgetRenderStyle {
         try {
           var4 = (QuickChatLobbyMessages) (WidgetStyle.field_t.beginForward((byte) 90));
           while (var4 != null) {
-            JaggrabDownloader.a(var4, 5, param0);
+            JaggrabDownloader.writeAchievementSubmissionPacket(var4, 5, param0);
             var4 = (QuickChatLobbyMessages) (WidgetStyle.field_t.nextForward(0));
           }
           if (param1 != -16482) {

@@ -197,7 +197,7 @@ final class MusicPatchPcmStream extends PcmStream {
     }
 
     final static void readLocalDisplayNameUpdate(int param0) {
-        ArrayWidgetContainer.g(param0 - 20756);
+        ArrayWidgetContainer.serviceAudioAndPruneEffects(param0 - 20756);
         if (param0 != 20757) {
           MusicPatchPcmStream.readLocalDisplayName(81);
         }

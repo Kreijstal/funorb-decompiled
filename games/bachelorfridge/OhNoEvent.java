@@ -12,13 +12,13 @@ final class OhNoEvent extends SpecialEvent {
 
     final int[][] getEmptyOhNoAreaPattern(byte param0) {
         if (param0 != 2) {
-          OhNoEvent.d(-82);
+          OhNoEvent.clearBattleDialogResources(-82);
           return (int[][]) null;
         }
         return (int[][]) null;
     }
 
-    final static void d(int param0) {
+    final static void clearBattleDialogResources(int param0) {
         CreatureFoodSlotEntry.field_j = null;
         ConfirmedEmailAvailabilityValidator.field_h = null;
         TextLineMetrics.field_b = null;
@@ -151,7 +151,7 @@ final class OhNoEvent extends SpecialEvent {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 > -101) {
-            OhNoEvent.d(107);
+            OhNoEvent.clearBattleDialogResources(107);
           }
           var2_int = param1.readUnsignedByte(16711935);
           var3 = param1.readUnsignedByte(16711935);

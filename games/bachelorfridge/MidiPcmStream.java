@@ -439,7 +439,7 @@ final class MidiPcmStream extends PcmStream {
           if (param3 < 1) {
             return false;
           }
-          if (param3 <= ReportRulesAndMenuArtworkState.a(param1, param0, (byte) 126)) {
+          if (param3 <= ReportRulesAndMenuArtworkState.getCalendarMonthLength(param1, param0, (byte) 126)) {
             return true;
           }
           return false;
@@ -1052,7 +1052,7 @@ final class MidiPcmStream extends PcmStream {
         return null;
     }
 
-    final synchronized void c(int param0, int param1) {
+    final synchronized void setMidiTempoScale(int param0, int param1) {
         this.field_L = param1;
         if (param0 != 224) {
           this.field_o = -86;

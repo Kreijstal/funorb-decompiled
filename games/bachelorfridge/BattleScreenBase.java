@@ -98,14 +98,14 @@ class BattleScreenBase {
         int var4 = BachelorFridge.field_y;
         if (0 == FridgeViewProgressState.field_c) {
           if (CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
-            FramedMessageDialog.a(true, 8, param1);
+            FramedMessageDialog.switchClientScreenMode(true, 8, param1);
             if (param0 != 8) {
               this.field_a = true;
               return;
             }
             return;
           }
-          FramedMessageDialog.a(true, 0, param1);
+          FramedMessageDialog.switchClientScreenMode(true, 0, param1);
           if (param0 != 8) {
             this.field_a = true;
             return;

@@ -74,7 +74,7 @@ final class FreezerAssetLoader extends LobbySpectateAndArchiveState {
         for (var2_intLifetime2 = 0; var2_intLifetime2 < CreatureFeedingTutorialLesson.field_l.length; var2_intLifetime2++) {
           FridgeViewProgressState.field_b[var2_intLifetime2] = new Sprite(CreatureFeedingTutorialLesson.field_l[var2_intLifetime2].field_q, CreatureFeedingTutorialLesson.field_l[var2_intLifetime2].field_p);
           FridgeViewProgressState.field_b[var2_intLifetime2].bindAsRenderTarget();
-          FlyEvent.a(5587456, CreatureFeedingTutorialLesson.field_l[var2_intLifetime2], (byte) -116, 0, 0);
+          FlyEvent.drawClippedDarkeningMask(5587456, CreatureFeedingTutorialLesson.field_l[var2_intLifetime2], (byte) -116, 0, 0);
           ProgressDialog.field_U.setAsRasterTarget((byte) -41);
         }
         ZombiesAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -79, "shop_cost_left");

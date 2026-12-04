@@ -83,7 +83,7 @@ final class QuickChatMenu extends UiComponent {
                 var6 = 1;
               }
               if (AccountRequestState.getChatFilterForChannel(var6, 26291) == 2) {
-                HomingMissileEvent.a(113, var6, param0, 1);
+                HomingMissileEvent.updateChatFilterSetting(113, var6, param0, 1);
               }
               var8 = (String) null;
               PetAttackSpecial.writeChatMessageRequest(var5, ChatComposerState.field_d, 110, (String) null, AlternateUsernameCredentials.field_k, param2);
@@ -155,7 +155,7 @@ final class QuickChatMenu extends UiComponent {
             TileSpriteParticleAnimation.field_k == 9 ||
             TileSpriteParticleAnimation.field_k == 10 ||
             11 == TileSpriteParticleAnimation.field_k) {
-            return CachedRasterTextureProvider.a(103, param0, param1);
+            return CachedRasterTextureProvider.handleQuickChatKey(103, param0, param1);
           }
           if (TileSpriteParticleAnimation.field_k == 80) {
             if (!PlaceCreatureEffect.d((byte) 23)) {

@@ -8,7 +8,7 @@ final class LoginCredentialsAndAppletState extends LoginSupportBase {
     static int[] field_e;
     static java.applet.Applet field_f;
 
-    final static int b(int param0, int param1) {
+    final static int getSpriteScalingPreset(int param0, int param1) {
         if (param1 != 60) {
           return 32;
         }

@@ -18,7 +18,7 @@ final class FoodListSelectionState {
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void initializeFridgeFoodList(int param0) {
         int var1;
         int var2;
         int var1Lifetime1;

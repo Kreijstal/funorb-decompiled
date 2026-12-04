@@ -308,7 +308,7 @@ final class BananarangAnimation extends EventAnimation {
           if (this.field_x != this.field_G) {
             return true;
           }
-          this.field_F = LoginCredentialsAndAppletState.b(this.field_B.field_r, 60);
+          this.field_F = LoginCredentialsAndAppletState.getSpriteScalingPreset(this.field_B.field_r, 60);
           return true;
         }
         if (this.field_O != this.field_R.field_s.tileX) {
@@ -369,7 +369,7 @@ final class BananarangAnimation extends EventAnimation {
           if (this.field_x != this.field_G) {
             return true;
           }
-          this.field_F = LoginCredentialsAndAppletState.b(this.field_B.field_r, 60);
+          this.field_F = LoginCredentialsAndAppletState.getSpriteScalingPreset(this.field_B.field_r, 60);
           return true;
         }
         if (this.field_I == this.field_R.field_s.tileY) {
@@ -426,7 +426,7 @@ final class BananarangAnimation extends EventAnimation {
         if (this.field_w &&
           this.field_D == this.field_K &&
           this.field_x == this.field_G) {
-          this.field_F = LoginCredentialsAndAppletState.b(this.field_B.field_r, 60);
+          this.field_F = LoginCredentialsAndAppletState.getSpriteScalingPreset(this.field_B.field_r, 60);
           return true;
         }
         return true;

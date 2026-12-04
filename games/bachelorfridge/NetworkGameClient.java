@@ -182,10 +182,10 @@ abstract class NetworkGameClient extends GameAppletShell {
             !(GasCloudAnimation.getClientInputTick(30) <= var3) &&
             !(var3 >= FridgeCreature.getInputTickCount(-124))) {
             this.field_s = false;
-            GameStartedAndIgnoreListState.a((byte) -65);
+            GameStartedAndIgnoreListState.closeAccountTransport((byte) -65);
             FirstBattleTutorialLesson.beginSessionRecovery(10);
             EdgeCreatureDefeatChange.showAccountDialogResult(RestoreBaseTileFlags.field_m, -11, 2);
-            MusicPatch.c((byte) -69);
+            MusicPatch.checkStartupProgressGuard((byte) -69);
             ViewportSizingController.field_l = true;
             StandardContentDialog.field_hb = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + 15000L;
           }
@@ -301,7 +301,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           StartupUiAndReportTextState.areStartupUiAssetsReady(AdvanceTimedTileStage.field_n, Bzip2State.field_B, FullscreenStatusDialog.field_T, 76) &&
           WidgetContainer.tryLoadAllArchiveGroups((byte) 89, FullscreenStatusDialog.field_T)) {
           MusicVolumeAndLocalizedStartupState.clearStartupTextReferences(48);
-          DirectionalCreatureParticleSweep.d(-124);
+          DirectionalCreatureParticleSweep.checkClientStartupGuard(-124);
           ChangeHealthAndStatusEffect.field_i = false;
           MassPoisonSpecial.field_p = LobbyPlayerEntry.field_Ab;
           SauceOfFlameAnimation.initializeLobbyClientResources(PasswordSubstringAndLoginState.field_c, -12472, FullscreenStatusDialog.field_T, Bzip2State.field_B, AdvanceTimedTileStage.field_n);
@@ -428,14 +428,14 @@ abstract class NetworkGameClient extends GameAppletShell {
                       break regionExit1;
                     default:
                       SpiltMilkEvent.reportClientError(1, "MGS1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -113), (Throwable) null);
-                      GameStartedAndIgnoreListState.a((byte) -72);
+                      GameStartedAndIgnoreListState.closeAccountTransport((byte) -72);
                       break regionExit1;
                   }
                 }
                 stackIn_31_0 = -10183;
                 stackIn_32_1 = (var2 == 12);
                 var3 = RadialSelectorPainter.readIncomingChatRecord(stackIn_31_0, stackIn_32_1);
-                RemoveDefeatedCreatureEffect.a(var3, 3100);
+                RemoveDefeatedCreatureEffect.appendUniqueChatMessage(var3, 3100);
                 break;
               case 6:
                 FridgeGridCell.readLeaderboardResponse((byte) 116);
@@ -453,7 +453,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 FridgeScreen.handleHighScoreResponse((byte) -60);
                 break;
               case 1:
-                LobbyJoinActionState.c(-84);
+                LobbyJoinActionState.readQueuedLookupResponse(-84);
                 break;
             }
           }
@@ -463,7 +463,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           return;
         }
         SpiltMilkEvent.reportClientError(1, "MGS2: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -96), (Throwable) null);
-        GameStartedAndIgnoreListState.a((byte) -70);
+        GameStartedAndIgnoreListState.closeAccountTransport((byte) -70);
     }
 
     final void configureOptionalPacketHandlers(boolean param0, byte param1, boolean param2, boolean param3, boolean param4, boolean param5, boolean param6) {
@@ -537,9 +537,9 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5Lifetime1 = CurvePoint.pollAccountCreation(SlidingFoodIcon.a((byte) -89), (byte) 53, StatisticsBoundsAndArchiveErrors.a(true), QuickChatCategoryDefinition.getAccountCreationCheckboxValue(-24457), AccountNameAvailabilityValidator.getLoginIdentifierForCurrentFlow(21240), this.field_p, QuickChatPhraseArchive.getLoginPassword(true));
+            var5Lifetime1 = CurvePoint.pollAccountCreation(SlidingFoodIcon.getPendingRegistrationAge((byte) -89), (byte) 53, StatisticsBoundsAndArchiveErrors.a(true), QuickChatCategoryDefinition.getAccountCreationCheckboxValue(-24457), AccountNameAvailabilityValidator.getLoginIdentifierForCurrentFlow(21240), this.field_p, QuickChatPhraseArchive.getLoginPassword(true));
             if (var5Lifetime1 != -1) {
-              PetAttackAnimation.a(true, var5Lifetime1, CreatureSpriteParticleEmitter.field_m, WidgetContainer.field_B);
+              PetAttackAnimation.publishAccountCreationResult(true, var5Lifetime1, CreatureSpriteParticleEmitter.field_m, WidgetContainer.field_B);
               CreatureSpriteParticleEmitter.field_m = null;
               WidgetContainer.field_B = null;
             }
@@ -658,7 +658,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             RetryMessageAndSearchFilterState.sendQueuedByteAndShortPackets(-85, 2);
           }
           if (SocketArchiveNetworkClient.field_p[2]) {
-            BoardChangeAnimation.a(3, 1);
+            BoardChangeAnimation.resendQueuedHighscoreSubmissions(3, 1);
           }
           if (SocketArchiveNetworkClient.field_p[3]) {
             LeaderboardRequestAndNoticeState.resendQueuedResultAndChatRequests(35, 4);

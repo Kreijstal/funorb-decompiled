@@ -42,7 +42,7 @@ final class AirstrikeSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void initializeLobbyRosterWidgets(int param0, ResourceArchive param1) {
         UiComponent var5 = null;
         UiComponent var6 = null;
         UiComponent var3 = null;
@@ -130,7 +130,7 @@ final class AirstrikeSpecial extends SpecialOrder {
           var4 = new AirstrikeEvent(this.moveId, new CreatureRef(var19));
           var4.field_v = this.field_k;
           var4.field_r = this.field_n;
-          var23 = var4.d(false);
+          var23 = var4.createAirstrikeAreaPattern(false);
           var6 = 17;
           var7 = 17;
           var8 = -1 + var6 >> 1;
@@ -211,7 +211,7 @@ final class AirstrikeSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void recolorClippedGreenPixels(int param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;

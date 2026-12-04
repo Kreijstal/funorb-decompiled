@@ -106,7 +106,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
             }
           }
           MoveEventAnimation.e(20434);
-          MeshObject.a(-119);
+          MeshObject.resetPendingFoodItemCounts(-119);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wa.F(" + param0 + ')');
         }

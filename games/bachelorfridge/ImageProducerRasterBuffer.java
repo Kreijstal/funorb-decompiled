@@ -108,7 +108,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
             FoodBasketItemList.field_d.addLast(new PendingFoodItemCount(param1, param2), true);
             FoodBasketWidgetState.field_b.addChildComponent(-1, new FoodBasketIconWidget(param1, HighlightedFoodIcons.field_a[param1], (PendingFoodItemCount) (FoodBasketItemList.field_d.beginBackward(6))));
           }
-          MeshObject.a(-110);
+          MeshObject.resetPendingFoodItemCounts(-110);
           LoginBufferAndProfileNoticeState.field_d = LoginBufferAndProfileNoticeState.field_d + 1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -194,7 +194,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
     public final void requestTopDownLeftRightResend(java.awt.image.ImageConsumer param0) {
     }
 
-    final static void a(int param0, MusicTrack param1, int param2, boolean param3, byte param4) {
+    final static void switchMidiTrack(int param0, MusicTrack param1, int param2, boolean param3, byte param4) {
         try {
           int var5_int = -93 % ((param4 + 9) / 42);
           LobbyChatHistoryState.field_j.switchTrack(param1, !param3 ? true : false, 1000000, param2, param0, true);

@@ -44,7 +44,7 @@ final class NormalMapOperator extends TextureOperator {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void writeInitialGameServiceRequest(int param0, int param1) {
         BitPacketBuffer var2 = StandardContentDialog.field_fb;
         var2.writeCipheredByte(param0, (byte) 124);
         var2.writeByte(1, param1 ^ param1);
@@ -53,7 +53,7 @@ final class NormalMapOperator extends TextureOperator {
 
     public static void releaseStatics(byte param0) {
         if (param0 != -106) {
-          NormalMapOperator.b(18, -38);
+          NormalMapOperator.writeInitialGameServiceRequest(18, -38);
           field_l = null;
           return;
         }

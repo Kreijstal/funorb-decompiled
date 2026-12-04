@@ -48,7 +48,7 @@ final class LobbyInterfaceBootstrap {
         RuntimeException var20 = null;
         try {
           GasCloudAnimation.a(30869, param0, param16, param2, param14);
-          AirstrikeSpecial.a(-12238, param16);
+          AirstrikeSpecial.initializeLobbyRosterWidgets(-12238, param16);
           if (param9) {
             return;
           }

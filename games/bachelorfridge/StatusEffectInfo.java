@@ -52,7 +52,7 @@ final class StatusEffectInfo {
             ActiveBattleScreenState.field_c = null;
             UiComponent.field_fb = null;
             BananarangAnimation.releaseBattleSpriteBanks(17035);
-            OhNoEvent.d(34);
+            OhNoEvent.clearBattleDialogResources(34);
           }
           if (BattleSoundAndArtworkState.field_c) {
             AirstrikeEvent.field_q = new IntrusiveDeque();
@@ -82,13 +82,13 @@ final class StatusEffectInfo {
             LabeledWidgetContainer.field_D = false;
           }
           if (OhNoEvent.field_s == 12) {
-            AirstrikeEvent.d(-89);
+            AirstrikeEvent.stopActiveMenuSounds(-89);
           } else {
             if (OhNoEvent.field_s == 0) {
-              AirstrikeEvent.d(-89);
+              AirstrikeEvent.stopActiveMenuSounds(-89);
             } else {
               if (OhNoEvent.field_s == -2) {
-                AirstrikeEvent.d(-89);
+                AirstrikeEvent.stopActiveMenuSounds(-89);
               }
             }
           }
@@ -99,7 +99,7 @@ final class StatusEffectInfo {
             return;
           }
           if (ClientModeAndKeyboardState.field_m == -1) {
-            TargetedAttackEvent.a(true, IterableNodeHashTable.field_a);
+            TargetedAttackEvent.loadSharedStatisticsPanelAssets(true, IterableNodeHashTable.field_a);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

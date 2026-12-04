@@ -45,7 +45,7 @@ final class CreatureTypeCatalogAndRowStyle extends LobbySpectateAndArchiveState 
             var4 = TextInputWidget.field_E[var2_int][3];
             var5 = TextInputWidget.field_E[var2_int][4];
             var6 = BattleSoundAndDisarmState.a(var2_int, (byte) 98, 1);
-            var7 = ClientSurfaceAndLobbyLabels.a(var2_int, -55, 2);
+            var7 = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, -55, 2);
             var8 = new int[13];
             var13 = ArchiveProceduralTextureProvider.field_h[var2_int - 1];
             var15 = var13;
@@ -54,20 +54,20 @@ final class CreatureTypeCatalogAndRowStyle extends LobbySpectateAndArchiveState 
             if (7 != var6) {
               if (var6 == 6) {
                 var8Lifetime1[1] = BattleSoundAndDisarmState.a(var2_int, (byte) 105, 5);
-                var8Lifetime1[4] = ClientSurfaceAndLobbyLabels.a(var2_int, -67, 6);
-                var8Lifetime1[7] = ClientSurfaceAndLobbyLabels.a(var2_int, -72, 7);
-                var8Lifetime1[10] = ClientSurfaceAndLobbyLabels.a(var2_int, -124, 8);
+                var8Lifetime1[4] = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, -67, 6);
+                var8Lifetime1[7] = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, -72, 7);
+                var8Lifetime1[10] = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, -124, 8);
               } else {
                 var8Lifetime1[1] = BattleSoundAndDisarmState.a(var2_int, (byte) 30, 5);
                 var8Lifetime1[4] = BattleSoundAndDisarmState.a(var2_int, (byte) 99, 6);
-                var8Lifetime1[7] = ClientSurfaceAndLobbyLabels.a(var2_int, 68, 7);
-                var8Lifetime1[10] = ClientSurfaceAndLobbyLabels.a(var2_int, 61, 8);
+                var8Lifetime1[7] = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, 68, 7);
+                var8Lifetime1[10] = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, 61, 8);
               }
             } else {
-              var13[1] = ClientSurfaceAndLobbyLabels.a(var2_int, 95, 5);
-              var13[4] = ClientSurfaceAndLobbyLabels.a(var2_int, 85, 6);
-              var13[7] = ClientSurfaceAndLobbyLabels.a(var2_int, -41, 7);
-              var13[10] = ClientSurfaceAndLobbyLabels.a(var2_int, -75, 8);
+              var13[1] = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, 95, 5);
+              var13[4] = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, 85, 6);
+              var13[7] = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, -41, 7);
+              var13[10] = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, -75, 8);
             }
             var10 = BagpipeSpecial.lookupCatalogColumnFourteenIndex((byte) 91, var2_int);
             var16 = new int[4];

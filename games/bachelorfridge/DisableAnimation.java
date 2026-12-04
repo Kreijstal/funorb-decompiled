@@ -41,7 +41,7 @@ final class DisableAnimation extends EventAnimation {
         }
     }
 
-    final static SocialContactListRow b(int param0, String param1) {
+    final static SocialContactListRow findFriendByName(int param0, String param1) {
         String var2 = null;
         SocialContactListRow var3 = null;
         String var4 = null;
@@ -158,7 +158,7 @@ final class DisableAnimation extends EventAnimation {
         try {
           if (param0 != 5) {
             var3 = (String) null;
-            DisableAnimation.b(65, (String) null);
+            DisableAnimation.findFriendByName(65, (String) null);
           }
           stackIn_5_0 = (null != MembershipBenefitsAssets.findIgnoredPlayerByName(param1, -125));
           return stackIn_5_0;

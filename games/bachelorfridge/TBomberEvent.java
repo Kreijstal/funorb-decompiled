@@ -7,7 +7,7 @@ final class TBomberEvent extends SpecialEvent {
     int field_t;
     int field_q;
 
-    final static void a(int param0, PalettedBitmapFont param1) {
+    final static void installClientFont(int param0, PalettedBitmapFont param1) {
         int var2_int = 0;
         int var3 = 0;
         try {
@@ -31,7 +31,7 @@ final class TBomberEvent extends SpecialEvent {
         field_s = null;
         if (param0 != 2) {
           PalettedBitmapFont var2 = (PalettedBitmapFont) null;
-          TBomberEvent.a(109, (PalettedBitmapFont) null);
+          TBomberEvent.installClientFont(109, (PalettedBitmapFont) null);
         }
     }
 
@@ -71,7 +71,7 @@ final class TBomberEvent extends SpecialEvent {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void updateFullscreenDisplayMode(boolean param0, int param1) {
         int var2;
         int var3;
         var3 = BachelorFridge.field_y;

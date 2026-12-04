@@ -38,7 +38,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawClippedLobbyPanel(boolean param0, int param1) {
         UiComponent stackIn_7_0 = null;
         boolean stackIn_8_1 = false;
         UiComponent stackIn_11_0 = null;

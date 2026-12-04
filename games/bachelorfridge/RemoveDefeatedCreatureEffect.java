@@ -35,7 +35,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
         var9 = BachelorFridge.field_y;
         try {
           if (param0 != -1) {
-            RemoveDefeatedCreatureEffect.b(-55);
+            RemoveDefeatedCreatureEffect.pollAccountUiActions(-55);
           }
           var10 = (CharSequence) ((Object) param2);
           var3_int = AccountCreationResultPanel.countCharacterOccurrences(var10, param1, 50);
@@ -70,12 +70,12 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
     final static int getTargetFrameRate(int param0) {
         if (param0 != 0) {
           LobbyChatEntry var2 = (LobbyChatEntry) null;
-          RemoveDefeatedCreatureEffect.a((LobbyChatEntry) null, 109);
+          RemoveDefeatedCreatureEffect.appendUniqueChatMessage((LobbyChatEntry) null, 109);
         }
         return (int)(1000000000L / TextureEllipse.field_h);
     }
 
-    final static int b(int param0) {
+    final static int pollAccountUiActions(int param0) {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -163,7 +163,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
         }
     }
 
-    final static void a(LobbyChatEntry param0, int param1) {
+    final static void appendUniqueChatMessage(LobbyChatEntry param0, int param1) {
         int var2_int = 0;
         LobbyChatEntry var3 = null;
         int var4 = 0;

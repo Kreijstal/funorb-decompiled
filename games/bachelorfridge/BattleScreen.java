@@ -211,7 +211,7 @@ final class BattleScreen extends BattleScreenBase {
             this.field_W.positionAndRebuildMovePanel(-80 + var5.field_a, -40 + var5.field_c, -40);
             this.field_J = true;
             this.field_f = 5;
-            Crc32Table.a(20, (byte) -63);
+            Crc32Table.handleCurrentTutorialEvent(20, (byte) -63);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -470,9 +470,9 @@ final class BattleScreen extends BattleScreenBase {
 
     final void beginOrderEntryPhase(boolean param0) {
         this.field_M = !this.field_h.field_N ? 1 : 2;
-        Crc32Table.a(23, (byte) -54);
+        Crc32Table.handleCurrentTutorialEvent(23, (byte) -54);
         if (!(this.field_h.field_e > 0)) {
-          Crc32Table.a(29, (byte) 111);
+          Crc32Table.handleCurrentTutorialEvent(29, (byte) 111);
         }
         this.prepareBattleOrders((byte) 52);
         if (param0) {
@@ -581,7 +581,7 @@ final class BattleScreen extends BattleScreenBase {
               ((AttackOrder) (this.field_Z)).field_k = var7Lifetime1 - 1;
               this.queueSelectedOrder(-1);
               this.field_ab = false;
-              Crc32Table.a(25, (byte) 114);
+              Crc32Table.handleCurrentTutorialEvent(25, (byte) 114);
             }
           } else {
             this.clearCreatureSelection(10);
@@ -747,7 +747,7 @@ final class BattleScreen extends BattleScreenBase {
           this.field_P.field_s.field_s = param2.field_i;
           this.queueSelectedOrder(-1);
           this.field_l = false;
-          Crc32Table.a(21, (byte) 122);
+          Crc32Table.handleCurrentTutorialEvent(21, (byte) 122);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.TA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -884,7 +884,7 @@ final class BattleScreen extends BattleScreenBase {
               this.field_R = CreatureProfileDialog.field_p;
             }
             if (var4 != 0) {
-              Crc32Table.a(40, (byte) -126);
+              Crc32Table.handleCurrentTutorialEvent(40, (byte) -126);
             }
           }
           if (this.field_f > 0) {
@@ -1523,7 +1523,7 @@ final class BattleScreen extends BattleScreenBase {
         OhNoSpecial.copyRasterPixelsToSprite(480, 640, var2, 0, (byte) 124, 0);
         AccountServiceResult.a(var2, this, (byte) -111);
         OrbitingCreatureHighlight.field_h = false;
-        FramedMessageDialog.a(true, 3, false);
+        FramedMessageDialog.switchClientScreenMode(true, 3, false);
     }
 
     final void beginAttackOrder(int param0, int param1) {
@@ -2173,7 +2173,7 @@ final class BattleScreen extends BattleScreenBase {
             this.field_cb = true;
             this.field_J = false;
             this.field_e.submitBattleOrders(false, this.field_Y, this.field_h.field_A);
-            Crc32Table.a(22, (byte) 103);
+            Crc32Table.handleCurrentTutorialEvent(22, (byte) 103);
             RasterBuffer.playBattleSound(35, 7758);
           }
           this.field_k = this.field_k - 1;
@@ -2547,7 +2547,7 @@ final class BattleScreen extends BattleScreenBase {
             var2 = 4;
           }
         }
-        FramedMessageDialog.a(true, var2, false);
+        FramedMessageDialog.switchClientScreenMode(true, var2, false);
     }
 
     final CreatureActor getCreatureActorAtTile(int param0, boolean param1, int param2) {

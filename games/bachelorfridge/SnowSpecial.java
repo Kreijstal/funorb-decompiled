@@ -194,7 +194,7 @@ final class SnowSpecial extends SpecialOrder {
             }
             if (var2 != 4) {
               SpiltMilkEvent.reportClientError(1, "F1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -89), (Throwable) null);
-              GameStartedAndIgnoreListState.a((byte) -122);
+              GameStartedAndIgnoreListState.closeAccountTransport((byte) -122);
               return;
             }
             PasswordEmailWarningState.field_c = 1;
@@ -214,9 +214,9 @@ final class SnowSpecial extends SpecialOrder {
           }
           var4_ref_StringLifetime1 = var1.readString(param0 ^ -40);
           var5Lifetime1 = var1.readString(-94);
-          var6Lifetime1 = DisableAnimation.b(-51, var4_ref_StringLifetime1);
+          var6Lifetime1 = DisableAnimation.findFriendByName(-51, var4_ref_StringLifetime1);
           if (var6Lifetime1 == null) {
-            var6Lifetime1 = DisableAnimation.b(-102, var5Lifetime1);
+            var6Lifetime1 = DisableAnimation.findFriendByName(-102, var5Lifetime1);
             if (var6Lifetime1 != null) {
               EquipmentRequirementAndFriendIndexState.field_m.put(var6Lifetime1, 91, (long)HomingMissileSpecial.normalizePlayerName(0, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode());
             }

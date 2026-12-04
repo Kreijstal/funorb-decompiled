@@ -136,7 +136,7 @@ final class CreatureProfileDialog {
           BananarangEvent.field_s.field_g.field_i = 0;
           LobbyChatEntry.field_f.field_i = false;
           LobbyChatEntry.field_f.field_p = false;
-          Crc32Table.a(18, (byte) -19);
+          Crc32Table.handleCurrentTutorialEvent(18, (byte) -19);
         }
         if (this.field_m != null) {
           if (this.field_m.pollDialogButtonIndex(0) == 0) {
@@ -176,7 +176,7 @@ final class CreatureProfileDialog {
                 }
                 if (decompiledFrameCompleted0) {
                   RasterBuffer.playBattleSound(8, 7758);
-                  Crc32Table.a(17, (byte) 105);
+                  Crc32Table.handleCurrentTutorialEvent(17, (byte) 105);
                   BananarangEvent.field_s.field_g.field_m[var6] = this.field_x;
                   decompiledFrameRemainder0 = false;
                 }
@@ -299,7 +299,7 @@ final class CreatureProfileDialog {
         int var7Lifetime1;
         var11 = BachelorFridge.field_y;
         ColorizeOperator.field_k.draw(0, 0);
-        InsanoSauceEvent.a(this.field_v, 34, 16762880, true, 444, false);
+        InsanoSauceEvent.drawCenteredBoardCaption(this.field_v, 34, 16762880, true, 444, false);
         HslAdjustOperator.field_k.drawParagraph(BananarangEvent.field_s.field_g.field_o.field_a, 350, 40, 240, 100, 16777215, -1, 0, 1, 14);
         TileCaptureFlash.field_g.drawCentred(AlphaWidgetContainer.field_G[2], 414, 178, 15204352, -1);
         WidgetWrapper.field_z.drawCentred(AlphaWidgetContainer.field_G[2], 414, 178, 65793, -1);
@@ -788,7 +788,7 @@ final class CreatureProfileDialog {
           RasterBuffer.playBattleSound(13, 7758);
           OneEvent.setHoveredFoodIconIndex(0, -121);
           PassiveMoveDefinition.interpolateRgbGradient(15843842, 32, 16763049, 16435458);
-          Crc32Table.a(16, (byte) -61);
+          Crc32Table.handleCurrentTutorialEvent(16, (byte) -61);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

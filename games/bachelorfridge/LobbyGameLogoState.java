@@ -4,7 +4,7 @@
 final class LobbyGameLogoState extends LobbySpectateAndArchiveState {
     static Sprite field_l;
 
-    final static void a(int param0, InterfaceFrameSprites param1, int param2, int param3, int param4, BitmapFont param5, BitmapFont param6, InterfaceFrameSprites param7, int param8, boolean param9, InterfaceFrameSprites param10, int param11, int param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19) {
+    final static void configureLobbyDialogTheme(int param0, InterfaceFrameSprites param1, int param2, int param3, int param4, BitmapFont param5, BitmapFont param6, InterfaceFrameSprites param7, int param8, boolean param9, InterfaceFrameSprites param10, int param11, int param12, int param13, int param14, int param15, int param16, int param17, int param18, int param19) {
         int stackIn_4_0 = 0;
         boolean stackIn_5_1 = false;
         RuntimeException stackIn_9_0 = null;
@@ -23,12 +23,12 @@ final class LobbyGameLogoState extends LobbySpectateAndArchiveState {
         try {
           RasterBuffer.field_a = param6;
           SlidingFoodIcon.field_b = param5;
-          CreaturePoseAnimation.a(param15, param17, param13, (byte) -64, param3);
+          CreaturePoseAnimation.setBoardTooltipBounds(param15, param17, param13, (byte) -64, param3);
           LobbyDialogFrameState.configureLobbyDialogFrame(param2, param10, param14, param9);
           if (param9) {
             return;
           }
-          BufferedCacheFile.a(param8, (byte) 124, param0, param1, param7, param19);
+          BufferedCacheFile.configurePopupStyle(param8, (byte) 124, param0, param1, param7, param19);
           stackIn_4_0 = param12;
           stackIn_5_1 = !(param9);
           MeshFacePriorityScratch.setMenuAnchorCoordinates(stackIn_4_0, stackIn_5_1, param16);

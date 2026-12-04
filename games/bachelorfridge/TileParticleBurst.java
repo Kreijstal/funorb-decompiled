@@ -760,7 +760,7 @@ final class TileParticleBurst extends TileEffect {
     }
 
     final static void a(byte param0, int param1) {
-        RemoveDefeatedCreatureEffect.b(param0 ^ -117);
+        RemoveDefeatedCreatureEffect.pollAccountUiActions(param0 ^ -117);
         if (param0 == -118) {
           return;
         }

@@ -7,11 +7,11 @@ final class LobbyJoinActionState extends LobbySpectateAndArchiveState {
     static String field_m;
     static UiComponent field_o;
 
-    final static void c(int param0) {
+    final static void readQueuedLookupResponse(int param0) {
         int var2 = -3 / ((param0 - 19) / 61);
         QueuedByteAndShortPacket var1 = (QueuedByteAndShortPacket) (ResetSpecial.field_s.beginForward((byte) 90));
         if (var1 == null) {
-          GameStartedAndIgnoreListState.a((byte) -72);
+          GameStartedAndIgnoreListState.closeAccountTransport((byte) -72);
           return;
         }
         BitPacketBuffer var3 = BrickPatternOperator.field_m;

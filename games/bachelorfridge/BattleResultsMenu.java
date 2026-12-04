@@ -222,7 +222,7 @@ final class BattleResultsMenu extends GameMenuScreen {
             var2 = LobbyChatHistoryState.field_n;
           }
         }
-        InsanoSauceEvent.a(var2, 40, 16760896, true, 320, false);
+        InsanoSauceEvent.drawCenteredBoardCaption(var2, 40, 16760896, true, 320, false);
         this.drawMatchAwardColumns(1);
         if (null != EmailValidationError.field_a) {
           this.drawResultCreaturePortraits(0);

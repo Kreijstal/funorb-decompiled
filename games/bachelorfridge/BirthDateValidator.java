@@ -17,7 +17,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           if (param0 != 3) {
             BirthDateValidator.releaseStatics(0);
           }
-          stackIn_5_0 = (null != DisableAnimation.b(-56, param1));
+          stackIn_5_0 = (null != DisableAnimation.findFriendByName(-56, param1));
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -19,7 +19,7 @@ final class ShapeRasterizerOperator extends TextureOperator {
           ShapeRasterizerOperator.releaseStatics((byte) 27);
         }
         if (this.field_j.field_m) {
-          this.a((byte) 126, this.field_j.getAllMonochromeRows(false));
+          this.rasterizeTextureShapes((byte) 126, this.field_j.getAllMonochromeRows(false));
         }
         return var4;
     }
@@ -47,7 +47,7 @@ final class ShapeRasterizerOperator extends TextureOperator {
           var5 = IconButtonMenuScreen.field_g;
           var29 = new int[var5][var4];
           var30 = this.field_h.getAllColorRows(-108);
-          this.a((byte) 106, var29);
+          this.rasterizeTextureShapes((byte) 106, var29);
           for (var8 = 0; var8 < IconButtonMenuScreen.field_g; var8++) {
             var32 = var29[var8];
             var31 = var30[var8];
@@ -133,7 +133,7 @@ final class ShapeRasterizerOperator extends TextureOperator {
         field_k = null;
     }
 
-    private final void a(byte param0, int[][] param1) {
+    private final void rasterizeTextureShapes(byte param0, int[][] param1) {
         int var5 = 0;
         int var3_int = 0;
         int var4 = 0;

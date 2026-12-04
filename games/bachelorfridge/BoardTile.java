@@ -113,7 +113,7 @@ class BoardTile {
         if (InvincibleAnimation.hasActiveChatOverlay((byte) -52)) {
           param0 = false;
         }
-        CreatureHitFlashAnimation.a(param0, param1 + 26412);
+        CreatureHitFlashAnimation.drawClippedLobbyPanel(param0, param1 + 26412);
         if (param1 == 31) {
           if (CreatureActor.field_i) {
             SoftwareRasterizer.darkenRectangle(BitPacketBuffer.field_n.field_a.field_kb, BitPacketBuffer.field_n.field_a.field_rb, BitPacketBuffer.field_n.field_a.field_sb, BitPacketBuffer.field_n.field_a.field_p);

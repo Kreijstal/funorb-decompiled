@@ -120,7 +120,7 @@ final class BananarangSpecial extends SpecialOrder {
             if (var8 != var13) {
               continue;
             }
-            var9 = LoginCredentialsAndAppletState.b(this.field_i, 60);
+            var9 = LoginCredentialsAndAppletState.getSpriteScalingPreset(this.field_i, 60);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -70,7 +70,7 @@ final class ScavengerSpecial extends SpecialOrder {
         }
     }
 
-    final static UiComponent c(int param0) {
+    final static UiComponent getFriendsListContentWidget(int param0) {
         if (param0 != 0) {
           ScavengerSpecial.releaseStatics(24);
         }

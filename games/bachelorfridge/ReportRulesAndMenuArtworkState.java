@@ -12,7 +12,7 @@ final class ReportRulesAndMenuArtworkState extends LobbySpectateAndArchiveState 
     static String field_l;
     static Sprite field_m;
 
-    final static int a(int param0, int param1, byte param2) {
+    final static int getCalendarMonthLength(int param0, int param1, byte param2) {
         int var3 = 0;
         int var3Lifetime1;
         if (param0 != 1) {

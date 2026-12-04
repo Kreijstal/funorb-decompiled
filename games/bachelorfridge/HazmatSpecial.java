@@ -91,7 +91,7 @@ final class HazmatSpecial extends SpecialOrder {
             return false;
           }
           for (var2_int = param0; var2_int < param1.length(); var2_int++) {
-            if (!RaiseSpecial.a(true, param1.charAt(var2_int))) {
+            if (!RaiseSpecial.isPermittedDisplayNameCharacter(true, param1.charAt(var2_int))) {
               return false;
             }
           }

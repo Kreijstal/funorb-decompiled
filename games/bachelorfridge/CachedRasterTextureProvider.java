@@ -69,7 +69,7 @@ final class CachedRasterTextureProvider extends ArchiveProceduralTextureProvider
         }
         try {
           IncomingSpecial.field_p = param1;
-          HorizontalGradientOperator.a(false, LoginBrowserState.field_m, param0);
+          HorizontalGradientOperator.showAccountPrompt(false, LoginBrowserState.field_m, param0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wi.G(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -105,7 +105,7 @@ final class CachedRasterTextureProvider extends ArchiveProceduralTextureProvider
         return this.getTextureMetadata(param1, param0 ^ 6).field_b;
     }
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean handleQuickChatKey(int param0, int param1, int param2) {
         if (TileSpriteParticleAnimation.field_k == 13) {
           BoardChangeBatch.closeQuickChatIfOpen(-1);
           return true;

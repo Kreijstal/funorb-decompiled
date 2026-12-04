@@ -241,8 +241,8 @@ final class LobbyRosterPacketHandler extends LobbySpectateAndArchiveState {
                 var4_ref_uha = new LobbyGameRosterEntry(CreatureActionPanelState.field_q);
                 FridgeScreen.field_g.put(var4_ref_uha, 91, (long)var3);
               }
-              FlyEvent.a(var4_ref_uha, var1, 80, true);
-              SpiltMilkSpecial.a(var4_ref_uha, 0);
+              FlyEvent.readLobbyRoomDetails(var4_ref_uha, var1, 80, true);
+              SpiltMilkSpecial.insertSortedLobbyRoom(var4_ref_uha, 0);
               return;
             }
             if (var2 == 9) {
@@ -285,7 +285,7 @@ final class LobbyRosterPacketHandler extends LobbySpectateAndArchiveState {
                   var27_ref.field_Mb = DiveBomberAnimation.field_x;
                   var27_ref.field_ec = var4Lifetime1;
                 }
-                SpiltMilkSpecial.a(var27_ref, 0);
+                SpiltMilkSpecial.insertSortedLobbyRoom(var27_ref, 0);
                 return;
               }
               if (var2 != 14 &&
@@ -330,7 +330,7 @@ final class LobbyRosterPacketHandler extends LobbySpectateAndArchiveState {
                     return;
                   }
                   if (var2 == 20) {
-                    FlyEvent.a(SnowAnimation.field_w, var1, 125, false);
+                    FlyEvent.readLobbyRoomDetails(SnowAnimation.field_w, var1, 125, false);
                     return;
                   }
                   if (var2 == 21) {
@@ -352,7 +352,7 @@ final class LobbyRosterPacketHandler extends LobbySpectateAndArchiveState {
                     return;
                   }
                   SpiltMilkEvent.reportClientError(1, "L1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -106), (Throwable) null);
-                  GameStartedAndIgnoreListState.a((byte) -78);
+                  GameStartedAndIgnoreListState.closeAccountTransport((byte) -78);
                   return;
                 }
                 var3_longLifetime2 = ((PacketBuffer) ((Object) var1)).readLong(param0 - 103);
@@ -401,7 +401,7 @@ final class LobbyRosterPacketHandler extends LobbySpectateAndArchiveState {
             } else {
               var14.field_Wb = true;
             }
-            SpiltMilkSpecial.a(var28, 0);
+            SpiltMilkSpecial.insertSortedLobbyRoom(var28, 0);
             return;
           }
           var3_ref_emaLifetime1 = (LobbyPlayerEntry) (LobbyListAndActionState.field_g.beginForward((byte) 90));
@@ -431,7 +431,7 @@ final class LobbyRosterPacketHandler extends LobbySpectateAndArchiveState {
             var3Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 45);
             SnowAnimation.field_w = new LobbyGameRosterEntry(CreatureActionPanelState.field_q);
             SnowAnimation.field_w.setSecondaryKey(true, (long)var3Lifetime1);
-            FlyEvent.a(SnowAnimation.field_w, var1, 54, false);
+            FlyEvent.readLobbyRoomDetails(SnowAnimation.field_w, var1, 54, false);
             FridgeGridCell.field_a = 0L;
           } else {
             SnowAnimation.field_w = null;

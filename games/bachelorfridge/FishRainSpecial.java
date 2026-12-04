@@ -50,7 +50,7 @@ final class FishRainSpecial extends SpecialOrder {
           var4 = new FishRainEvent(this.moveId, new CreatureRef(var19));
           var4.field_q = this.field_k;
           var4.field_s = this.field_n;
-          var23 = var4.e(6);
+          var23 = var4.createFishRainAreaPattern(6);
           var6 = 17;
           var7 = 17;
           var8 = var6 - 1 >> 1;

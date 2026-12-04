@@ -23,7 +23,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
 
     public static void releaseStatics(int param0) {
         if (param0 <= 28) {
-          ConfirmedEmailAvailabilityValidator.a(-7, 97);
+          ConfirmedEmailAvailabilityValidator.flushOutgoingAccountPackets(-7, 97);
           field_h = null;
           return;
         }
@@ -51,7 +51,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.getValidationStatus((String) null, false);
           }
           if (!param0.equals(this.field_g)) {
-            var3 = HazmatAnimation.b(-26869, param0);
+            var3 = HazmatAnimation.getOrRefreshAccountNameValidation(-26869, param0);
             if (!var3.hasValidationResponse(false)) {
               stackIn_10_0 = IntegerValueNode.field_f;
               return stackIn_10_0;
@@ -115,7 +115,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void flushOutgoingAccountPackets(int param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
@@ -135,7 +135,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                GameStartedAndIgnoreListState.a((byte) -118);
+                GameStartedAndIgnoreListState.closeAccountTransport((byte) -118);
               }
               StandardContentDialog.field_fb.position = 0;
             }

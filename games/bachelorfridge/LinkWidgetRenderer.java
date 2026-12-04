@@ -103,7 +103,7 @@ final class LinkWidgetRenderer implements WidgetRenderer {
 
     final static void a(MusicTrack param0, boolean param1, byte param2) {
         try {
-          StripeOperator.a(-1, param0, param1, 256);
+          StripeOperator.changeClientMusicTrack(-1, param0, param1, 256);
           if (param2 != 73) {
             PacketBuffer var4 = (PacketBuffer) null;
             LinkWidgetRenderer.decodeTextureLine((PacketBuffer) null, false);
@@ -132,7 +132,7 @@ final class LinkWidgetRenderer implements WidgetRenderer {
           ArenaBasicsTutorialLesson.field_n = 0;
           LoginBufferAndProfileNoticeState.field_d = 0;
           StatusEffectInfo.a(true);
-          FramedMessageDialog.a(true, -3, true);
+          FramedMessageDialog.switchClientScreenMode(true, -3, true);
           LobbyChatEntry.field_f.copyFridgeIdToSaveState(-65);
         }
     }

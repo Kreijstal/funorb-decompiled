@@ -216,7 +216,7 @@ class GameMenuScreen {
                   var2 = (FridgeFoodListTile) (FridgeFoodListState.field_b.children.nextForward(0));
                   continue;
                 }
-                Crc32Table.a(32, (byte) 121);
+                Crc32Table.handleCurrentTutorialEvent(32, (byte) 121);
                 RasterBuffer.playBattleSound(7, param1 ^ 29576);
                 ImageProducerRasterBuffer.a(param1 - 28204, var2.field_Cb, 1);
               }
@@ -274,14 +274,14 @@ class GameMenuScreen {
                 LobbyChatEntry.field_f.applyLocalFoodPurchase(FoodBasketItemList.field_d, 50);
                 LinkWidgetRenderer.a((byte) -107, true);
               }
-              Crc32Table.a(33, (byte) 98);
+              Crc32Table.handleCurrentTutorialEvent(33, (byte) 98);
             }
           }
           CrossedSineBandsOperator.field_l.updateComponentTreeInput(19842, true);
           if (CrossedSineBandsOperator.field_l.field_R == 1) {
             StatusEffectInfo.a(true);
             OrbitingCreatureHighlight.field_h = true;
-            FramedMessageDialog.a(true, -3, true);
+            FramedMessageDialog.switchClientScreenMode(true, -3, true);
           }
           EffectBatch.field_l.updateComponentTreeInput(19842, true);
           if (1 == EffectBatch.field_l.field_R) {
@@ -301,59 +301,59 @@ class GameMenuScreen {
           }
           CreatureBounceAnimation.field_l.updateComponentTreeInput(param1 - 8260, true);
           if (CreatureBounceAnimation.field_l.field_R == 1) {
-            Crc32Table.a(31, (byte) -127);
+            Crc32Table.handleCurrentTutorialEvent(31, (byte) -127);
             RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 1;
-            FoodListSelectionState.a(param1 ^ 28154);
+            FoodListSelectionState.initializeFridgeFoodList(param1 ^ 28154);
           }
           LocalizedTextResources.field_l.updateComponentTreeInput(19842, true);
           if (LocalizedTextResources.field_l.field_R == 1) {
-            Crc32Table.a(31, (byte) -87);
+            Crc32Table.handleCurrentTutorialEvent(31, (byte) -87);
             RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 2;
-            FoodListSelectionState.a(106);
+            FoodListSelectionState.initializeFridgeFoodList(106);
           }
           FisticuffsModeAssets.field_b.updateComponentTreeInput(19842, true);
           if (FisticuffsModeAssets.field_b.field_R == 1) {
-            Crc32Table.a(31, (byte) -10);
+            Crc32Table.handleCurrentTutorialEvent(31, (byte) -10);
             RasterBuffer.playBattleSound(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 3;
-            FoodListSelectionState.a(82);
+            FoodListSelectionState.initializeFridgeFoodList(82);
           }
           ClamsEvent.field_u.updateComponentTreeInput(19842, true);
           if (ClamsEvent.field_u.field_R == 1) {
-            Crc32Table.a(31, (byte) 105);
+            Crc32Table.handleCurrentTutorialEvent(31, (byte) 105);
             RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 4;
-            FoodListSelectionState.a(97);
+            FoodListSelectionState.initializeFridgeFoodList(97);
           }
           ToggleBoxPainter.field_k.updateComponentTreeInput(19842, true);
           if (ToggleBoxPainter.field_k.field_R == 1) {
-            Crc32Table.a(31, (byte) -91);
+            Crc32Table.handleCurrentTutorialEvent(31, (byte) -91);
             RasterBuffer.playBattleSound(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 5;
-            FoodListSelectionState.a(76);
+            FoodListSelectionState.initializeFridgeFoodList(76);
           }
           CreatureProfileDialog.field_h.updateComponentTreeInput(param1 ^ 8260, true);
           if (1 == CreatureProfileDialog.field_h.field_R) {
-            Crc32Table.a(31, (byte) -62);
+            Crc32Table.handleCurrentTutorialEvent(31, (byte) -62);
             RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 6;
-            FoodListSelectionState.a(114);
+            FoodListSelectionState.initializeFridgeFoodList(114);
           }
           StampedeSpecial.field_q.updateComponentTreeInput(param1 ^ 8260, true);
           if (StampedeSpecial.field_q.field_R == 1) {
-            Crc32Table.a(31, (byte) -65);
+            Crc32Table.handleCurrentTutorialEvent(31, (byte) -65);
             RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 7;
-            FoodListSelectionState.a(param1 ^ 28154);
+            FoodListSelectionState.initializeFridgeFoodList(param1 ^ 28154);
           }
           MagnifierHoverSpriteState.field_b.updateComponentTreeInput(19842, true);
           if (1 == MagnifierHoverSpriteState.field_b.field_R) {
-            Crc32Table.a(31, (byte) 120);
+            Crc32Table.handleCurrentTutorialEvent(31, (byte) 120);
             RasterBuffer.playBattleSound(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 8;
-            FoodListSelectionState.a(103);
+            FoodListSelectionState.initializeFridgeFoodList(103);
           }
           WelcomeTutorialLesson.e((byte) -87);
           return;
@@ -646,7 +646,7 @@ class GameMenuScreen {
                 if (!this.field_e.isSelectionActivated(0)) {
                   break regionExit1;
                 }
-                FramedMessageDialog.a(true, 14, param2);
+                FramedMessageDialog.switchClientScreenMode(true, 14, param2);
                 break regionExit2;
               }
             }
@@ -675,7 +675,7 @@ class GameMenuScreen {
               (decompiledFrameRemainder1) &&
               (decompiledFrameRemainder0)) {
               if (!(!this.field_e.isSelectionActivated(0))) {
-                FramedMessageDialog.a(true, 15, param2);
+                FramedMessageDialog.switchClientScreenMode(true, 15, param2);
               }
               break regionExit2;
             }
@@ -722,7 +722,7 @@ class GameMenuScreen {
                   break regionExit2;
                 }
               }
-              FramedMessageDialog.a(true, -4, param2);
+              FramedMessageDialog.switchClientScreenMode(true, -4, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -754,12 +754,12 @@ class GameMenuScreen {
               }
               if (ActiveBattleScreenState.field_c == null &&
                 UiComponent.field_fb == null) {
-                FramedMessageDialog.a(true, -3, param2);
+                FramedMessageDialog.switchClientScreenMode(true, -3, param2);
                 if (var9 == 0) {
                   break regionExit2;
                 }
               }
-              FramedMessageDialog.a(true, -1, param2);
+              FramedMessageDialog.switchClientScreenMode(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -788,7 +788,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              FramedMessageDialog.a(true, 0, param2);
+              FramedMessageDialog.switchClientScreenMode(true, 0, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -816,7 +816,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              FramedMessageDialog.a(true, 11, param2);
+              FramedMessageDialog.switchClientScreenMode(true, 11, param2);
               BattleSoundAndArtworkState.field_c = true;
               if (var9 == 0) {
                 break regionExit2;
@@ -844,7 +844,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit1;
               }
-              FramedMessageDialog.a(true, 7, param2);
+              FramedMessageDialog.switchClientScreenMode(true, 7, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -871,7 +871,7 @@ class GameMenuScreen {
                 break regionExit2;
               }
               RasterClipScratch.field_a = 0;
-              FramedMessageDialog.a(true, 6, param2);
+              FramedMessageDialog.switchClientScreenMode(true, 6, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -896,7 +896,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              FramedMessageDialog.a(true, DirectionalCreatureParticleSweep.field_o, param2);
+              FramedMessageDialog.switchClientScreenMode(true, DirectionalCreatureParticleSweep.field_o, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -920,7 +920,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(param0 ^ -38)) {
                 break regionExit2;
               }
-              FramedMessageDialog.a(true, 5, param2);
+              FramedMessageDialog.switchClientScreenMode(true, 5, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1129,7 +1129,7 @@ class GameMenuScreen {
                 break regionExit1;
               }
               ActiveBattleScreenState.field_c.field_e.sendOnlineBattleCommand(param0 + 97);
-              FramedMessageDialog.a(true, -1, param2);
+              FramedMessageDialog.switchClientScreenMode(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1148,7 +1148,7 @@ class GameMenuScreen {
                 break regionExit1;
               }
               ActiveBattleScreenState.field_c.field_e.markPlayerExitedBattle(-111);
-              FramedMessageDialog.a(true, -1, param2);
+              FramedMessageDialog.switchClientScreenMode(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1169,7 +1169,7 @@ class GameMenuScreen {
                 break regionExit2;
               }
               ActiveBattleScreenState.field_c.field_e.sendBattleExitCommand((byte) 27);
-              FramedMessageDialog.a(true, -1, param2);
+              FramedMessageDialog.switchClientScreenMode(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1213,7 +1213,7 @@ class GameMenuScreen {
                 FridgeViewProgressState.field_c = -3;
                 ((BattleScreenBase) ((Object) ActiveBattleScreenState.field_c)).leaveBattleView(8, param2);
                 PasswordSubstringAndLoginState.field_d = false;
-                Crc32Table.a(39, (byte) -97);
+                Crc32Table.handleCurrentTutorialEvent(39, (byte) -97);
                 if (var9 == 0) {
                   break regionExit2;
                 }
@@ -1323,7 +1323,7 @@ class GameMenuScreen {
 
     private final void openAccountScreenFromMenu(boolean param0, int param1) {
         if (PasswordSubstringAndLoginState.field_d) {
-          FramedMessageDialog.a(true, -5, param0);
+          FramedMessageDialog.switchClientScreenMode(true, -5, param0);
         }
         if (param1 != -17807) {
           field_d = (IndexedSprite) null;
@@ -1690,10 +1690,10 @@ class GameMenuScreen {
             TextureCubicCurve.openSubscriptionPage(param0 - 38592, CreatureFeedingTutorialLesson.getActiveClientApplet(-31768));
           }
           if (1 == var2) {
-            FramedMessageDialog.a(true, 0, false);
+            FramedMessageDialog.switchClientScreenMode(true, 0, false);
           }
           if (var2 == 2) {
-            FramedMessageDialog.a(true, 0, true);
+            FramedMessageDialog.switchClientScreenMode(true, 0, true);
           }
           return;
         }
@@ -1725,7 +1725,7 @@ class GameMenuScreen {
                   if (OhNoEvent.field_s == 0) {
                     continue;
                   }
-                  MatchingFieldValidator.a(2, DirectionalCreatureParticleSweep.field_o, DirectionalCreatureParticleSweep.field_o, false);
+                  MatchingFieldValidator.selectClientScreen(2, DirectionalCreatureParticleSweep.field_o, DirectionalCreatureParticleSweep.field_o, false);
                   if (var3 == 0) {
                     continue;
                   }
@@ -1734,17 +1734,17 @@ class GameMenuScreen {
                   UiComponent.field_fb == null) {
                   if (this.field_b != 13 ||
                     LobbyChatEntry.field_f != null) {
-                    FramedMessageDialog.a(true, -3, false);
+                    FramedMessageDialog.switchClientScreenMode(true, -3, false);
                     if (var3 == 0) {
                       continue;
                     }
                   }
-                  MatchingFieldValidator.a(2, DirectionalCreatureParticleSweep.field_o, DirectionalCreatureParticleSweep.field_o, false);
+                  MatchingFieldValidator.selectClientScreen(2, DirectionalCreatureParticleSweep.field_o, DirectionalCreatureParticleSweep.field_o, false);
                   if (var3 == 0) {
                     continue;
                   }
                 }
-                FramedMessageDialog.a(true, -1, false);
+                FramedMessageDialog.switchClientScreenMode(true, -1, false);
                 if (var3 == 0) {
                   continue;
                 }

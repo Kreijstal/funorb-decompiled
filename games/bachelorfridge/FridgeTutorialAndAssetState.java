@@ -35,7 +35,7 @@ final class FridgeTutorialAndAssetState extends LobbySpectateAndArchiveState {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var15 = null;
         try {
-          AirstrikeAnimation.a(param0, param8, param14, param1 + 1, param5, param9, param12, param2, (int[]) null, param7, (IndexedSprite[]) null, param11, param13, param4, param3, param10, param6);
+          AirstrikeAnimation.initializeSharedLobbyInterface(param0, param8, param14, param1 + 1, param5, param9, param12, param2, (int[]) null, param7, (IndexedSprite[]) null, param11, param13, param4, param3, param10, param6);
           if (param1 != -1) {
             field_m = (FullscreenNoticeType) null;
           }

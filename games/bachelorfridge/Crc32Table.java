@@ -7,7 +7,7 @@ final class Crc32Table {
     static String field_c;
     static GameConnectionPhase field_a;
 
-    final static void a(int param0, byte param1) {
+    final static void handleCurrentTutorialEvent(int param0, byte param1) {
         if (!AccountRequestState.field_a) {
           return;
         }

@@ -13,7 +13,7 @@ final class MusicPatch extends IntrusiveNode {
     byte[] field_j;
     private int[] field_k;
 
-    final static void c(byte param0) {
+    final static void checkStartupProgressGuard(byte param0) {
         if (param0 != -69) {
           MusicPatch.lookupCatalogEffectIndex((byte) 30, 108);
         }
@@ -21,7 +21,7 @@ final class MusicPatch extends IntrusiveNode {
 
     public static void clearMusicPatchSharedAssets(int param0) {
         if (param0 <= 116) {
-          MusicPatch.c((byte) 21);
+          MusicPatch.checkStartupProgressGuard((byte) 21);
         }
         field_g = (IndexedSprite[][]) null;
         field_o = null;

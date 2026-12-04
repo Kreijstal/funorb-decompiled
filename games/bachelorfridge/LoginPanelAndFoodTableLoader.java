@@ -110,7 +110,7 @@ final class LoginPanelAndFoodTableLoader extends LobbySpectateAndArchiveState {
                 var3 != 6 &&
                 var3 != 9 &&
                 var3 != 12) {
-                ArchiveProceduralTextureProvider.field_h[-1 + var2_int][-2 + var3] = ClientSurfaceAndLobbyLabels.a(var2_int, 63, var3);
+                ArchiveProceduralTextureProvider.field_h[-1 + var2_int][-2 + var3] = ClientSurfaceAndLobbyLabels.lookupCatalogTextIndex(var2_int, 63, var3);
               }
             }
           }

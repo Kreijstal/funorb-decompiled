@@ -108,7 +108,7 @@ final class DiveBomberAnimation extends EventAnimation {
           !(var1.indexOf('@') < 0)) {
           var1 = "";
         }
-        return new AccountRequestField(StatisticsBoundsAndArchiveErrors.a(true), SleepAnimation.e(1071140296));
+        return new AccountRequestField(StatisticsBoundsAndArchiveErrors.a(true), SleepAnimation.isGuestMode(1071140296));
     }
 
     final static void drawCurrentTutorialHighlights(boolean param0) {

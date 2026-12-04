@@ -118,7 +118,7 @@ final class InsanoSauceEvent extends SpecialEvent {
         }
     }
 
-    final static void a(String param0, int param1, int param2, boolean param3, int param4, boolean param5) {
+    final static void drawCenteredBoardCaption(String param0, int param1, int param2, boolean param3, int param4, boolean param5) {
         RuntimeException var6 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;

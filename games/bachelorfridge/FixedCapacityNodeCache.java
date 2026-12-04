@@ -14,7 +14,7 @@ final class FixedCapacityNodeCache {
         DualLinkNode var5 = null;
         try {
           if (param2 <= 64) {
-            FixedCapacityNodeCache.b(13);
+            FixedCapacityNodeCache.initializeCatalogNameIndex(13);
           }
           if (0 != this.field_b) {
             this.field_b = this.field_b - 1;
@@ -35,7 +35,7 @@ final class FixedCapacityNodeCache {
         }
     }
 
-    final static void b(int param0) {
+    final static void initializeCatalogNameIndex(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;

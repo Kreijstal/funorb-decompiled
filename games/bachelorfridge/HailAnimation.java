@@ -24,23 +24,23 @@ final class HailAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$1 <= 0) {
           var2 = 92 % ((param0 - 71) / 47);
-          this.b(true);
+          this.finishHailAnimation(true);
           return true;
         }
         if (!this.field_v) {
-          this.e((byte) 47);
+          this.placeHailTileEffects((byte) 47);
         }
         return false;
     }
 
-    private final void b(boolean param0) {
+    private final void finishHailAnimation(boolean param0) {
         this.f((byte) -125);
         if (!param0) {
           field_A = (UiComponent) null;
         }
     }
 
-    private final void e(byte param0) {
+    private final void placeHailTileEffects(byte param0) {
         int var11 = 0;
         int var12 = 0;
         int stackIn_15_0 = 0;

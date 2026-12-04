@@ -104,7 +104,7 @@ final class HomingMissileEvent extends SpecialEvent {
             HomingMissileEvent.restoreSavedRasterClipBounds((byte) -20);
           }
           while (var2 != null) {
-            NormalMapOperator.b(param1, 0);
+            NormalMapOperator.writeInitialGameServiceRequest(param1, 0);
             var2 = StartupUiAndReportTextState.field_e.nextForward(0);
           }
           return;
@@ -134,7 +134,7 @@ final class HomingMissileEvent extends SpecialEvent {
         field_s = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void updateChatFilterSetting(int param0, int param1, int param2, int param3) {
         if (param0 <= 76) {
           HomingMissileEvent.restoreSavedRasterClipBounds((byte) 22);
           if (param1 != 0) {

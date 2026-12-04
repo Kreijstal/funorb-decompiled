@@ -87,7 +87,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
         }
     }
 
-    final static void a(UiComponent param0, UiComponent param1, byte param2, UiComponent param3, UiComponent param4) {
+    final static void initializeChatComposerWidgets(UiComponent param0, UiComponent param1, byte param2, UiComponent param3, UiComponent param4) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;
@@ -179,7 +179,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
     final static void applyRequestedDisplayName(String param0, int param1) {
         try {
           DirectionalCreatureSpriteReveal.setPendingDisplayName(param0, (byte) 92);
-          HorizontalGradientOperator.a(false, LoginBrowserState.field_m, false);
+          HorizontalGradientOperator.showAccountPrompt(false, LoginBrowserState.field_m, false);
           if (param1 > -81) {
             String var3 = (String) null;
             CreatureRemovalConfirmationDialog.applyRequestedDisplayName((String) null, -56);
@@ -221,7 +221,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
         SoftwareRasterizer.fillRoundedRectangleAlpha(this.field_g + 40, this.field_f + 20, this.field_d - 110, this.field_c - 30, 20, 65793, 64);
         this.field_h.field_v.drawCreature(false, false, 2048, 2048, param0, -28, 256, 230, 150);
         if (this.field_j) {
-          ColorizeOperator.a(1, 14, 300, 16777215, this.field_f + 10, 300, 65793, true, CreatureReferenceAndRemovalState.field_a, 0, this.field_g + 54);
+          ColorizeOperator.drawOffsetParagraphLayers(1, 14, 300, 16777215, this.field_f + 10, 300, 65793, true, CreatureReferenceAndRemovalState.field_a, 0, this.field_g + 54);
           BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(284, (byte) -56, 310, 16777215, FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_g.field_o.field_h}, MultiplayerAccessMessages.field_o), 65793);
           EventAnimation.field_r.draw(244, 330);
           BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);
@@ -229,7 +229,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
           BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(356, (byte) -65, 402, 16777215, BananarangSpecial.field_s, 65793);
           return;
         }
-        ColorizeOperator.a(1, 14, 300, 16777215, this.field_f + 16, 300, 65793, true, FishRainEvent.field_r, 0, this.field_g + 54);
+        ColorizeOperator.drawOffsetParagraphLayers(1, 14, 300, 16777215, this.field_f + 16, 300, 65793, true, FishRainEvent.field_r, 0, this.field_g + 54);
         BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(284, (byte) -95, 310, 16777215, StartupUiAndReportTextState.field_a, 65793);
         EventAnimation.field_r.draw(244, 330);
         BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);

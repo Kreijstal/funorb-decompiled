@@ -57,7 +57,7 @@ final class ColorGradientOperator extends TextureOperator {
         }
     }
 
-    private final void e(int param0) {
+    private final void buildGradientPalette(int param0) {
         int var6 = 0;
         int var9 = 0;
         int var2;
@@ -191,7 +191,7 @@ final class ColorGradientOperator extends TextureOperator {
         if (null == this.field_n) {
           this.loadColorGradientPreset(1, (byte) 33);
         }
-        this.e(param0 ^ -514);
+        this.buildGradientPalette(param0 ^ -514);
         if (param0 != -68) {
           this.finishDecoding((byte) 96);
         }

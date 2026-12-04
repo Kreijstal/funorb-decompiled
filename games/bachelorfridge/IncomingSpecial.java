@@ -506,7 +506,7 @@ final class IncomingSpecial extends SpecialOrder {
           if (param1 <= 85) {
             field_q = (String) null;
           }
-          DiskCacheWorker.a(-1 + param2.length, 0, (byte) 27, param2, param0);
+          DiskCacheWorker.quicksortPairedIntRangeDescending(-1 + param2.length, 0, (byte) 27, param2, param0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "dk.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -531,7 +531,7 @@ final class IncomingSpecial extends SpecialOrder {
           if (param1 <= 85) {
             field_q = (String) null;
           }
-          DiskCacheWorker.a(-1 + param2.length, 0, (byte) 27, param2, param0);
+          DiskCacheWorker.quicksortPairedIntRangeDescending(-1 + param2.length, 0, (byte) 27, param2, param0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "dk.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

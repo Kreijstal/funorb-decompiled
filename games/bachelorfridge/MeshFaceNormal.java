@@ -21,9 +21,9 @@ final class MeshFaceNormal {
         BomberTileDropAnimation.closeArchiveAndCacheServices((byte) 94);
         if (ClanLabelAndArtworkState.hasActiveLoginSocket((byte) 99)) {
           StandardContentDialog.field_fb.writeCipheredByte(1, (byte) 125);
-          ConfirmedEmailAvailabilityValidator.a(0, 68);
+          ConfirmedEmailAvailabilityValidator.flushOutgoingAccountPackets(0, 68);
         }
-        GameStartedAndIgnoreListState.a((byte) -96);
+        GameStartedAndIgnoreListState.closeAccountTransport((byte) -96);
     }
 
     public static void releaseStatics(int param0) {

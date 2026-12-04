@@ -141,7 +141,7 @@ final class CreatureReadyMessageState {
           if (var10 != null) {
             ShuffleAnimation.openChatMessageContextMenu(var10, (byte) -111);
           }
-          var9 = HighlightedFoodIcons.a(2);
+          var9 = HighlightedFoodIcons.updateChatComposition(2);
           if (var9 != null) {
             MusicPatchPcmStream.field_m = var9;
           }

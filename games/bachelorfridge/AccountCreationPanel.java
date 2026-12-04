@@ -430,7 +430,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
           var2 = Integer.parseInt(this.field_D.text);
         } catch (NumberFormatException numberFormatException) {
         }
-        return SpiltMilkSpecial.a(var2, this.field_H.field_B, this, 114, this.field_G.text, this.field_I.text, this.field_C.text);
+        return SpiltMilkSpecial.beginAccountCreation(var2, this.field_H.field_B, this, 114, this.field_G.text, this.field_I.text, this.field_C.text);
     }
 
     private final boolean isFieldReadyForRegistration(int param0, FieldValidatorProvider param1) {

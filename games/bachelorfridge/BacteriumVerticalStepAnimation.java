@@ -18,7 +18,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
         field_n = null;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
+    final static void sortRankingRowRange(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_23_0 = 0;
@@ -71,8 +71,8 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
                 }
               }
             }
-            BacteriumVerticalStepAnimation.a(param0, param1, var8, param3, var9, 6374, param6);
-            BacteriumVerticalStepAnimation.a(param0, var10, param2, param3, param4, param5, var8);
+            BacteriumVerticalStepAnimation.sortRankingRowRange(param0, param1, var8, param3, var9, 6374, param6);
+            BacteriumVerticalStepAnimation.sortRankingRowRange(param0, var10, param2, param3, param4, param5, var8);
             return;
           }
           for (var7_intLifetime1 = param2 - 1; param6 < var7_intLifetime1; var7_intLifetime1--) {
@@ -132,7 +132,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
         try {
           param2 = param2 - (WidgetWrapper.field_z.stringWidth(param4) >> 1);
           if (param1 > -44) {
-            BacteriumVerticalStepAnimation.a(123, -54, -39, true, -63, -89, -61);
+            BacteriumVerticalStepAnimation.sortRankingRowRange(123, -54, -39, true, -63, -89, -61);
           }
           WidgetWrapper.field_z.drawText(param4, param2, param0, param5, -1);
           TileCaptureFlash.field_g.drawText(param4, param2, param0, param3, -1);

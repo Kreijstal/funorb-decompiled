@@ -20,7 +20,7 @@ final class BrickPatternOperator extends TextureOperator {
     private int[] field_u;
     private int field_n;
 
-    private final void b(boolean param0) {
+    private final void generateBrickLayoutTables(boolean param0) {
         int var5 = 0;
         int var8 = 0;
         int var6 = 0;
@@ -303,7 +303,7 @@ final class BrickPatternOperator extends TextureOperator {
         if (param0 != -68) {
           return;
         }
-        this.b(true);
+        this.generateBrickLayoutTables(true);
     }
 
     final static String replaceSubstringOccurrences(int param0, String param1, String param2, String param3) {

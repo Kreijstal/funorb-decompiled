@@ -15,7 +15,7 @@ final class DirectionalCreatureParticleSweep extends CreatureOverlayEffect {
     static AccountNameValidation field_m;
     private int field_p;
 
-    final static void d(int param0) {
+    final static void checkClientStartupGuard(int param0) {
         int var1 = 117 / ((param0 + 74) / 48);
     }
 
@@ -229,7 +229,7 @@ final class DirectionalCreatureParticleSweep extends CreatureOverlayEffect {
         return stackIn_13_0;
     }
 
-    final static void c(int param0) {
+    final static void initializeLowercaseLabelIndex(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;

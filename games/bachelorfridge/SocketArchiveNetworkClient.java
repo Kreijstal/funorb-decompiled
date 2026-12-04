@@ -443,7 +443,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static Sprite[] a(Sprite[] param0, boolean param1) {
+    final static Sprite[] buildHalfSizeEffectFrames(Sprite[] param0, boolean param1) {
         int var3 = 0;
         Sprite[] var2 = null;
         RuntimeException var2_ref = null;

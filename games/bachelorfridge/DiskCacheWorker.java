@@ -124,7 +124,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int[] param3, Object[] param4) {
+    final static void quicksortPairedIntRangeDescending(int param0, int param1, byte param2, int[] param3, Object[] param4) {
         int var10 = 0;
         int incrementValue$0 = 0;
         int stackIn_8_0 = 0;
@@ -177,8 +177,8 @@ final class DiskCacheWorker implements Runnable {
           param3[var6] = var7;
           param4[param0] = param4[var6];
           param4[var6] = var8;
-          DiskCacheWorker.a(var6 - 1, param1, (byte) 112, param3, param4);
-          DiskCacheWorker.a(param0, var6 + 1, (byte) 74, param3, param4);
+          DiskCacheWorker.quicksortPairedIntRangeDescending(var6 - 1, param1, (byte) 112, param3, param4);
+          DiskCacheWorker.quicksortPairedIntRangeDescending(param0, var6 + 1, (byte) 74, param3, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

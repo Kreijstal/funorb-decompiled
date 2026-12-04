@@ -49,7 +49,7 @@ final class FridgeGridCell {
             break;
           }
           if (var3 == null) {
-            GameStartedAndIgnoreListState.a((byte) -113);
+            GameStartedAndIgnoreListState.closeAccountTransport((byte) -113);
             return;
           }
           var4 = var14.readUnsignedByte(16711935);
@@ -67,9 +67,9 @@ final class FridgeGridCell {
                 var3.field_f = ChatComposerState.field_b;
                 var3.field_l = TextureEllipse.field_k;
                 var3.field_j = ClientSurfaceAndLobbyLabels.field_g;
-                MemberAccessMessages.a(var6_intLifetime1, ClientSurfaceAndLobbyLabels.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, ChatComposerState.field_b);
+                MemberAccessMessages.appendRankingRecord(var6_intLifetime1, ClientSurfaceAndLobbyLabels.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, ChatComposerState.field_b);
               } else {
-                MemberAccessMessages.a(var6_intLifetime1, ClientSurfaceAndLobbyLabels.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, ChatComposerState.field_b);
+                MemberAccessMessages.appendRankingRecord(var6_intLifetime1, ClientSurfaceAndLobbyLabels.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, ChatComposerState.field_b);
               }
             }
             FridgeFoodItem.sortAndLimitRankingRows(8766, var5);

@@ -81,7 +81,7 @@ final class MoveInfoPanel {
                 if (this.field_m.field_M == 1 &&
                   var7 == 2) {
                   this.field_m.beginMoveOrder((byte) -30, var10.field_s.findMoveSlot(var3.field_zb, (byte) -116));
-                  Crc32Table.a(38, (byte) 108);
+                  Crc32Table.handleCurrentTutorialEvent(38, (byte) 108);
                   return;
                 }
                 if (this.field_m.field_M == 2 &&

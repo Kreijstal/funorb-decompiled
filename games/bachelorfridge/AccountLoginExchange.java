@@ -50,7 +50,7 @@ final class AccountLoginExchange {
               StandardContentDialog.field_fb.position = 0;
               StandardContentDialog.field_fb.writeByte(14, 0);
               StandardContentDialog.field_fb.writeByte(TileDamageParticleCloud.field_f.getLoginPacketKind((byte) -106).field_b, 0);
-              ConfirmedEmailAvailabilityValidator.a(-1, 71);
+              ConfirmedEmailAvailabilityValidator.flushOutgoingAccountPackets(-1, 71);
               ColorRowCache.field_a = ArchiveSourceManager.field_e;
             }
             if (ArchiveSourceManager.field_e == ColorRowCache.field_a &&
@@ -87,7 +87,7 @@ final class AccountLoginExchange {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  GameStartedAndIgnoreListState.a((byte) -93);
+                  GameStartedAndIgnoreListState.closeAccountTransport((byte) -93);
                   DiskCacheRequest.field_x = false;
                   stackIn_31_0 = var6_intLifetime1;
                   return stackIn_31_0;
@@ -99,7 +99,7 @@ final class AccountLoginExchange {
               }
             }
             if (ColorRowCache.field_a == CreatureStatusVisual.field_f &&
-              StickyEvent.d((byte) -67)) {
+              StickyEvent.pollLengthPrefixedAccountPacket((byte) -67)) {
               DefaultWidgetRenderer.field_a = BrickPatternOperator.field_m.readLong(-108);
               RetryMessageAndSearchFilterState.field_b = param1;
               BananarangSpecial.field_r = BrickPatternOperator.field_m.readUnsignedByte(16711935);
@@ -177,8 +177,8 @@ final class AccountLoginExchange {
               return stackIn_83_0;
             }
             if (FoodListSelectionState.field_a == ColorRowCache.field_a &&
-              StickyEvent.d((byte) -67)) {
-              GameStartedAndIgnoreListState.a((byte) -128);
+              StickyEvent.pollLengthPrefixedAccountPacket((byte) -67)) {
+              GameStartedAndIgnoreListState.closeAccountTransport((byte) -128);
               if (IncomingGamePacketState.field_a == 7 &&
                 !DiskCacheRequest.field_x) {
                 DiskCacheRequest.field_x = true;

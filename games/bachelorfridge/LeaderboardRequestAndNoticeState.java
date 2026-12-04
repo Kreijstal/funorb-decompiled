@@ -27,7 +27,7 @@ final class LeaderboardRequestAndNoticeState extends IntrusiveNode {
             var5 = BacteriumHorizontalSlideAnimation.field_o.field_q - 40;
           }
         }
-        MeshObject.a(param1, 80, var5, 0, param0, 0, BacteriumHorizontalSlideAnimation.field_o, -3702, 30);
+        MeshObject.drawClippedSpriteShadow(param1, 80, var5, 0, param0, 0, BacteriumHorizontalSlideAnimation.field_o, -3702, 30);
     }
 
     public static void clearLeaderboardQueueAndAssets(int param0) {
@@ -118,6 +118,6 @@ final class LeaderboardRequestAndNoticeState extends IntrusiveNode {
             var5 = BacteriumHorizontalSlideAnimation.field_o.field_q - 40;
           }
         }
-        MeshObject.a(param1, 80, var5, 0, param0, 0, BacteriumHorizontalSlideAnimation.field_o, -3702, 30);
+        MeshObject.drawClippedSpriteShadow(param1, 80, var5, 0, param0, 0, BacteriumHorizontalSlideAnimation.field_o, -3702, 30);
     }
 }

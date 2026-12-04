@@ -468,7 +468,7 @@ class CreatureProfile extends IntrusiveNode {
           var6[var11.length - 1] = this.field_o.field_g.field_b[var5Lifetime1 + 2];
           this.field_j = var6;
           this.field_f = param1.field_b;
-          Crc32Table.a(35, (byte) -106);
+          Crc32Table.handleCurrentTutorialEvent(35, (byte) -106);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

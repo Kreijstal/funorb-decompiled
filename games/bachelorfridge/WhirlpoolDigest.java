@@ -289,7 +289,7 @@ final class WhirlpoolDigest {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void fillBorderedCircle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param6 != 512) {
           field_d = -72;
         }
@@ -297,7 +297,7 @@ final class WhirlpoolDigest {
           SnowAnimation.field_x >= param0 + param1 &&
           SpriteTileOperator.field_q <= -param0 + param2 &&
           param2 + param0 <= GreenCreatureParticleBurst.field_n) {
-          ScavengerAnimation.a((byte) -60, param0, param3, param2, param4, param5, param1);
+          ScavengerAnimation.fillUnclippedCircleWithBorder((byte) -60, param0, param3, param2, param4, param5, param1);
         } else {
           BufferedSocket.a(param2, param3, 170, param1, param0, param4, param5);
         }

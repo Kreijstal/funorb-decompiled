@@ -21,7 +21,7 @@ final class CreatureBounceAnimation extends AnimationNode {
         int fieldTemp$0 = this.field_n - 1;
         this.field_n = this.field_n - 1;
         if (fieldTemp$0 <= 0) {
-          this.d((byte) -56);
+          this.resetCreatureBounceOffset((byte) -56);
           return true;
         }
         int var2 = this.field_n * (320 * (50 - this.field_n)) / 2500;
@@ -30,7 +30,7 @@ final class CreatureBounceAnimation extends AnimationNode {
         return false;
     }
 
-    private final void d(byte param0) {
+    private final void resetCreatureBounceOffset(byte param0) {
         if (param0 != -56) {
           field_o = (String) null;
           this.field_j.field_k = 0;

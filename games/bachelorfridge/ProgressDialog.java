@@ -180,7 +180,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var18 = GameStartedAndIgnoreListState.readCatalogIntegerOrMissing(var2_int, 12, -16306);
               var19 = SmallFoodCategoryIcons.a(13, 207, var2_int);
               var20 = TileFlameAndSharedArtwork.lookupCatalogNameIndex(-74, var2_int);
-              var21 = PasswordValidator.a(var2_int, (byte) 83);
+              var21 = PasswordValidator.lookupCreatureCatalogColumn19(var2_int, (byte) 83);
               TileOperator.registerTimedMoveDefinition(var7, var4, var16, var15, var5, var19, var10, var13, var20, var21, var14, var12, var6, var8, var11, var9, var17, var3, var18, -4313);
             }
             var2_int++;

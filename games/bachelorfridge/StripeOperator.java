@@ -189,7 +189,7 @@ final class StripeOperator extends TextureOperator {
         this.field_p[this.field_k] = this.field_p[0] + 4096;
     }
 
-    final static void a(int param0, MusicTrack param1, boolean param2, int param3) {
+    final static void changeClientMusicTrack(int param0, MusicTrack param1, boolean param2, int param3) {
         Object var4 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
@@ -202,7 +202,7 @@ final class StripeOperator extends TextureOperator {
             field_l = (String) null;
           }
           if (LobbyChatHistoryState.field_j != null) {
-            ImageProducerRasterBuffer.a(1048576, param1, param3, param2, (byte) -112);
+            ImageProducerRasterBuffer.switchMidiTrack(1048576, param1, param3, param2, (byte) -112);
           }
           if (null != UnratedGameLabelState.field_c) {
             var4_ref = BoardChangeBatch.field_l;

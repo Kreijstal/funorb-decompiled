@@ -180,7 +180,7 @@ final class HorizontalGradientOperator extends TextureOperator {
               BrickPatternOperator.field_m.position = 0;
               CartoonExplosionAnimation.field_f = param1[SpecialMoveDefinition.field_m];
             }
-            if (!StickyEvent.d((byte) -67)) {
+            if (!StickyEvent.pollLengthPrefixedAccountPacket((byte) -67)) {
               return false;
             }
             if (0 == DisableEvent.field_s) {
@@ -219,7 +219,7 @@ final class HorizontalGradientOperator extends TextureOperator {
         }
     }
 
-    final static void a(boolean param0, String param1, boolean param2) {
+    final static void showAccountPrompt(boolean param0, String param1, boolean param2) {
         try {
           UiComponent.field_s = param2;
           ChatVisibilityState.field_b = true;

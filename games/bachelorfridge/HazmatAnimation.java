@@ -33,7 +33,7 @@ final class HazmatAnimation extends EventAnimation {
         this.field_x.apply(this.screen.field_h, false);
     }
 
-    final static AccountNameValidation b(int param0, String param1) {
+    final static AccountNameValidation getOrRefreshAccountNameValidation(int param0, String param1) {
         RuntimeException var2 = null;
         String var3 = null;
         AccountNameValidation stackIn_6_0 = null;
@@ -44,7 +44,7 @@ final class HazmatAnimation extends EventAnimation {
         try {
           if (param0 != -26869) {
             var3 = (String) null;
-            HazmatAnimation.b(84, (String) null);
+            HazmatAnimation.getOrRefreshAccountNameValidation(84, (String) null);
           }
           if (DirectionalCreatureParticleSweep.field_m.hasValidationResponse(false) &&
             !param1.equals(DirectionalCreatureParticleSweep.field_m.getAccountName(param0 ^ -2930))) {

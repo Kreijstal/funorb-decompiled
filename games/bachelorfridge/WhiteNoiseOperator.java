@@ -13,16 +13,16 @@ final class WhiteNoiseOperator extends TextureOperator {
         if (!AccountRequestState.field_a) {
           StatusEffectInfo.a(true);
           OrbitingCreatureHighlight.field_h = false;
-          FramedMessageDialog.a(true, -4, true);
+          FramedMessageDialog.switchClientScreenMode(true, -4, true);
           if (param0 >= 115) {
-            Crc32Table.a(18, (byte) 117);
+            Crc32Table.handleCurrentTutorialEvent(18, (byte) 117);
             return;
           }
           return;
         }
         ReportReasonDialog.h(-28716);
         if (param0 >= 115) {
-          Crc32Table.a(18, (byte) 117);
+          Crc32Table.handleCurrentTutorialEvent(18, (byte) 117);
           return;
         }
     }

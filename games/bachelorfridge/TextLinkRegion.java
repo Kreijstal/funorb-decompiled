@@ -116,7 +116,7 @@ final class TextLinkRegion extends IntrusiveNode {
             MeshObject.field_b = null;
             BananarangAnimation.field_y = BattleSoundAndArtworkState.field_a.copy();
             BananarangAnimation.field_y.bindAsRenderTarget();
-            AirstrikeSpecial.a(SoftwareRasterizer.field_i, SoftwareRasterizer.field_c * 2 / 3, 16711680, 64, 0, 0);
+            AirstrikeSpecial.recolorClippedGreenPixels(SoftwareRasterizer.field_i, SoftwareRasterizer.field_c * 2 / 3, 16711680, 64, 0, 0);
             SoftwareRasterizer.setTarget(var27, var2, var3);
             SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
             WaveformOperator.field_l = 390 + (HomingMissileAnimation.field_E.field_p - BacteriumHorizontalSlideAnimation.field_o.field_p) / 2;
@@ -283,7 +283,7 @@ final class TextLinkRegion extends IntrusiveNode {
             HomingMissileAnimation.field_E.draw(434, 390);
             DisableAnimation.field_y.draw(0, 0);
             if (1 == ClearPendingPetAttackEffect.field_i.field_g) {
-              AirstrikeSpecial.a(-4 + HomingMissileAnimation.field_E.field_q, 7 * HomingMissileAnimation.field_E.field_p / 12, 16711680, 64, 392, 436);
+              AirstrikeSpecial.recolorClippedGreenPixels(-4 + HomingMissileAnimation.field_E.field_q, 7 * HomingMissileAnimation.field_E.field_p / 12, 16711680, 64, 392, 436);
             }
             stackIn_66_0 = SnowEvent.field_u;
             stackIn_66_1 = AgeValidator.field_h;

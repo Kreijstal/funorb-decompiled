@@ -54,7 +54,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
 
     final void drawMenu(int param0) {
         this.drawMenuBackground(-12988);
-        InsanoSauceEvent.a(InvertOperator.field_k, 40, 16760896, true, 320, false);
+        InsanoSauceEvent.drawCenteredBoardCaption(InvertOperator.field_k, 40, 16760896, true, 320, false);
         SoftwareRasterizer.fillRoundedRectangleAlpha(40, 60, 342, 335, 20, 0, 80);
         SoftwareRasterizer.fillRoundedRectangleAlpha(390, 60, 210, 335, 20, 0, 80);
         SoftwareRasterizer.fillRoundedRectangleAlpha(399, 69, 192, 136, 11, 0, 80);

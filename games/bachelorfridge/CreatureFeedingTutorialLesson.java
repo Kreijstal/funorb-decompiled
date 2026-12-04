@@ -99,7 +99,7 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
     final void drawTutorialHighlights(byte param0) {
         int var2 = (int)((1.0 - Math.cos((double)(4 * ResourceArchive.field_b) * 3.141592653589793 / 100.0)) * 256.0);
         if (this.field_e == 1) {
-          MatchResultBattleUpdate.a(OrbitingCreatureHighlight.field_j, 9280, 22997, 37000, var2 + 4096, 1760, var2 + 4096, OrbitingCreatureHighlight.field_j.field_o << 3, OrbitingCreatureHighlight.field_j.field_n << 3);
+          MatchResultBattleUpdate.drawTransformedSpriteToRaster(OrbitingCreatureHighlight.field_j, 9280, 22997, 37000, var2 + 4096, 1760, var2 + 4096, OrbitingCreatureHighlight.field_j.field_o << 3, OrbitingCreatureHighlight.field_j.field_n << 3);
         }
         if (param0 < 103) {
           this.resetLessonProgress(8);

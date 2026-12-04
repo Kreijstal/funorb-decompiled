@@ -5,7 +5,7 @@ final class NoisePermutationCacheEntry extends DualLinkNode {
     static MusicTrack field_o;
     byte[] field_n;
 
-    final static void e(int param0) {
+    final static void buildStartupLogoGlowSprite(int param0) {
         Sprite var1 = null;
         Sprite var2 = null;
         int var3 = 0;

@@ -9,9 +9,9 @@ final class SleepAnimation extends EventAnimation {
     static IndexedSprite[] field_y;
     static long[][] field_v;
 
-    final static boolean e(int param0) {
+    final static boolean isGuestMode(int param0) {
         if (param0 != 1071140296) {
-          SleepAnimation.e(-20);
+          SleepAnimation.isGuestMode(-20);
         }
         return ReportAbusePanel.field_G == StopFloodEffect.field_j ? true : false;
     }
@@ -48,7 +48,7 @@ final class SleepAnimation extends EventAnimation {
 
     private final void checkSleepAnimationGuard(int param0) {
         if (param0 != 1532) {
-          SleepAnimation.e(4);
+          SleepAnimation.isGuestMode(4);
         }
     }
 
@@ -128,7 +128,7 @@ final class SleepAnimation extends EventAnimation {
         field_z = null;
         field_v = (long[][]) null;
         if (param0 != 0) {
-          SleepAnimation.e(-114);
+          SleepAnimation.isGuestMode(-114);
         }
         field_w = null;
         field_y = null;

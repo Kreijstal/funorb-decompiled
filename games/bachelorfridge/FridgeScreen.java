@@ -104,7 +104,7 @@ final class FridgeScreen {
           for (var3 = 0; var3 < this.field_i.length; var3++) {
             if (null != this.field_i[var2Lifetime1][var3].field_f &&
               PerlinNoiseOperator.field_y[this.field_i[var2Lifetime1][var3].field_e].isOpaqueAt(this.field_i[var2Lifetime1][var3].field_f.field_p, this.field_i[var2Lifetime1][var3].field_f.field_j, CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m)) {
-              Crc32Table.a(7, (byte) 119);
+              Crc32Table.handleCurrentTutorialEvent(7, (byte) 119);
             }
           }
           var2Lifetime1++;
@@ -339,7 +339,7 @@ final class FridgeScreen {
               break;
             }
             if (var4_ref == null) {
-              GameStartedAndIgnoreListState.a((byte) -73);
+              GameStartedAndIgnoreListState.closeAccountTransport((byte) -73);
               return;
             }
             var5 = var28.readUnsignedByte(16711935);
@@ -438,11 +438,11 @@ final class FridgeScreen {
               var4.unlink(false);
               return;
             }
-            GameStartedAndIgnoreListState.a((byte) -99);
+            GameStartedAndIgnoreListState.closeAccountTransport((byte) -99);
             return;
           }
           SpiltMilkEvent.reportClientError(1, "HS1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -108), (Throwable) null);
-          GameStartedAndIgnoreListState.a((byte) -76);
+          GameStartedAndIgnoreListState.closeAccountTransport((byte) -76);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -514,7 +514,7 @@ final class FridgeScreen {
                   RasterBuffer.playBattleSound(0, 7758);
                   this.field_m.addLast(new FridgeCreature(new CreatureProfile(CreaturePartTransform.field_a[this.field_i[var3][var4].field_f.field_e]), var3, var4, this.field_i), true);
                   MartyrAnimation.a(3909, var3, this.field_i[var3][var4].field_f.field_e, (FridgeCreature) (this.field_m.beginBackward(6)), var4);
-                  Crc32Table.a(9, (byte) 99);
+                  Crc32Table.handleCurrentTutorialEvent(9, (byte) 99);
                   this.field_q.addLast(new FridgeStainPlacement(this.field_i[var3][var4].field_f.field_p, this.field_i[var3][var4].field_f.field_j, DiveBomberAnimation.nextIntBelowBound(6, BattleSoundAndDisarmState.field_a, -2147483648)), true);
                   this.field_i[var3][var4].field_f.field_a = false;
                 }
@@ -553,7 +553,7 @@ final class FridgeScreen {
         this.field_a.updateComponentTreeInput(19842, true);
         if (this.field_a.field_T) {
           if (AccountRequestState.field_a) {
-            Crc32Table.a(6, (byte) -35);
+            Crc32Table.handleCurrentTutorialEvent(6, (byte) -35);
           }
           LeaderboardAndTutorialState.field_c = 5;
         }
@@ -573,22 +573,22 @@ final class FridgeScreen {
               this.field_f = new SingleButtonNoticeDialog(100, 150, 440, 160, BacteriumBubbleAnimation.field_o);
             }
           }
-          Crc32Table.a(37, (byte) -115);
+          Crc32Table.handleCurrentTutorialEvent(37, (byte) -115);
         }
         if (this.field_s.field_T) {
           if (AccountRequestState.field_a) {
-            Crc32Table.a(1, (byte) 127);
+            Crc32Table.handleCurrentTutorialEvent(1, (byte) 127);
           }
           LeaderboardAndTutorialState.field_c = 2;
         }
         if (this.field_s.field_R == 1 &&
           this.field_k.field_a == 2 && LinkWidgetRenderer.field_f) {
-          Crc32Table.a(30, (byte) -35);
+          Crc32Table.handleCurrentTutorialEvent(30, (byte) -35);
           FoodBasketInterface.initializeFoodBasketInterface(true, (byte) 99, 0);
           IndexedBattleSoundAction.createFoodListViewport(37);
           StatusEffectInfo.a(true);
           OrbitingCreatureHighlight.field_h = false;
-          FramedMessageDialog.a(true, 12, true);
+          FramedMessageDialog.switchClientScreenMode(true, 12, true);
         }
     }
 

@@ -13,7 +13,7 @@ final class MemberAccessMessages {
         field_b = null;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5) {
+    final static void appendRankingRecord(int param0, int param1, int param2, boolean param3, int param4, int param5) {
         int stackIn_7_0 = 0;
         int stackIn_34_0 = 0;
         int var6;
@@ -42,7 +42,7 @@ final class MemberAccessMessages {
             ScavengerSpecial.field_r = var7;
           }
           if (param3) {
-            MemberAccessMessages.a(-109, 3, 88, true, 30, 109);
+            MemberAccessMessages.appendRankingRecord(-109, 3, 88, true, 30, 109);
           }
           DirectionalCreatureParticleSweep.field_l = DirectionalCreatureParticleSweep.field_l + 1;
           if (var7 > AccountRequestState.field_c) {
@@ -69,7 +69,7 @@ final class MemberAccessMessages {
           ScavengerSpecial.field_r = var7Lifetime1;
         }
         if (param3) {
-          MemberAccessMessages.a(-109, 3, 88, true, 30, 109);
+          MemberAccessMessages.appendRankingRecord(-109, 3, 88, true, 30, 109);
         }
         DirectionalCreatureParticleSweep.field_l = DirectionalCreatureParticleSweep.field_l + 1;
         if (var7Lifetime1 > AccountRequestState.field_c) {

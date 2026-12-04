@@ -33,7 +33,7 @@ final class DirectionalCreatureParticleBurst extends CreatureOverlayEffect {
         if (param1 != 25415) {
           this.drawCreatureOverlay(45, -62, -59);
         }
-        ArenaBoardLayout.a(65280, param0, 10, this.field_l, param2, (byte) -4);
+        ArenaBoardLayout.drawDirectionalParticles(65280, param0, 10, this.field_l, param2, (byte) -4);
     }
 
     final boolean advanceCreatureOverlay(int param0) {

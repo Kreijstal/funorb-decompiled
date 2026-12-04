@@ -20,7 +20,7 @@ final class TileDamageParticleCloud extends TileEffect {
         int var5Lifetime1;
         int var6Lifetime1;
         if (!param1) {
-          TileDamageParticleCloud.d((byte) -65);
+          TileDamageParticleCloud.getLocalPlayerDisplayNameOrEmpty((byte) -65);
         } else {
           var4_ref = (BattleSpriteParticle) (this.field_h.beginForward((byte) 90));
           while (var4_ref != null) {
@@ -103,7 +103,7 @@ final class TileDamageParticleCloud extends TileEffect {
         this.field_h.addLast(var7, true);
     }
 
-    final static String d(byte param0) {
+    final static String getLocalPlayerDisplayNameOrEmpty(byte param0) {
         if (CreatureViewerTutorialLesson.field_l == null) {
           return "";
         }
@@ -169,7 +169,7 @@ final class TileDamageParticleCloud extends TileEffect {
         var4.field_N = 1;
         var4.field_eb = QuickChatAndRetryState.field_j;
         if (param0) {
-          TileDamageParticleCloud.d((byte) -72);
+          TileDamageParticleCloud.getLocalPlayerDisplayNameOrEmpty((byte) -72);
         }
         BacteriumBubbleAnimation.field_p.field_Y = 1;
         IntrusiveNode.field_a = new UiComponent("checkout", BacteriumBubbleAnimation.field_p, 444, 324, 167, 38, "");

@@ -102,14 +102,14 @@ final class FlySpecial extends SpecialOrder {
           var2 = var4;
           var9 = new PacketBuffer(var13);
           CreatureType.initializeAttackShapeNameIndex((byte) -121);
-          FixedCapacityNodeCache.b(16);
+          FixedCapacityNodeCache.initializeCatalogNameIndex(16);
           TeleportAnimation.initializeLabelIndex(-93);
           TargetedAttackEvent.initializeMoveTypeNameIndex(7);
           TextureSampleOperator.indexFoodCatalogLabels(param1 - 109);
           FramedMessageDialog.initializeLowercaseCatalogLookup(8);
-          FridgeFoodTutorialLesson.e(-117);
+          FridgeFoodTutorialLesson.initializeCatalogIdentifierIndex(-117);
           CreatureProfileDialog.buildAnimationNameLookup((byte) -43);
-          DirectionalCreatureParticleSweep.c(-22021);
+          DirectionalCreatureParticleSweep.initializeLowercaseLabelIndex(-22021);
           DualLinkDequeIterator.initializeSoundNameIndex((byte) 80);
           if (param1 != 2) {
             field_t = (String) null;

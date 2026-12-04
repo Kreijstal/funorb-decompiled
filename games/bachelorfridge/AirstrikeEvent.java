@@ -9,7 +9,7 @@ final class AirstrikeEvent extends SpecialEvent {
     static String field_s;
     int field_u;
 
-    final static void d(int param0) {
+    final static void stopActiveMenuSounds(int param0) {
         int var1;
         int var1Lifetime1;
         int var1Lifetime2;
@@ -188,7 +188,7 @@ final class AirstrikeEvent extends SpecialEvent {
         }
     }
 
-    final int[][] d(boolean param0) {
+    final int[][] createAirstrikeAreaPattern(boolean param0) {
         int[][] var5 = new int[17][17];
         int[][] var4 = var5;
         int[][] var3 = var4;

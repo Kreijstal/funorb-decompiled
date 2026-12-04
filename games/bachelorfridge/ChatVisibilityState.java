@@ -78,7 +78,7 @@ final class ChatVisibilityState {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = 39 / ((-47 - param2) / 49);
-          var4 = DisableAnimation.b(-116, param0);
+          var4 = DisableAnimation.findFriendByName(-116, param0);
           if (var4 != null &&
             var4.field_vb != null) {
             return true;

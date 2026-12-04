@@ -110,7 +110,7 @@ final class DelayedGamePacket extends IntrusiveNode {
             TBomberAnimation.registerMultiplayerClientScreens(-122);
             if (OhNoEvent.field_s == 8 &&
               !CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
-              FramedMessageDialog.a(true, 0, false);
+              FramedMessageDialog.switchClientScreenMode(true, 0, false);
               return;
             }
           }

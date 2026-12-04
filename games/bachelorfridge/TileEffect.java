@@ -22,15 +22,15 @@ abstract class TileEffect {
           StandardContentDialog.field_fb.writeCipheredByte(78, (byte) 109);
           MatchingFieldValidator.field_j = true;
           if (param0 == -88) {
-            Crc32Table.a(0, (byte) 101);
+            Crc32Table.handleCurrentTutorialEvent(0, (byte) 101);
             return;
           }
           return;
         }
         ColorFillOperator.initializeFridgeTutorialStages(CreatureBounceAnimation.field_m.field_g, 20208);
-        FlirtAnimation.e((byte) -93);
+        FlirtAnimation.leaveBattleForLobby((byte) -93);
         if (param0 == -88) {
-          Crc32Table.a(0, (byte) 101);
+          Crc32Table.handleCurrentTutorialEvent(0, (byte) 101);
           return;
         }
     }

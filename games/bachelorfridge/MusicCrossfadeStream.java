@@ -423,7 +423,7 @@ final class MusicCrossfadeStream extends PcmStream {
             this.getSchedulingCost();
           }
           param2.setChannelGain(-1, param0, (byte) -107);
-          param2.c(224, param1);
+          param2.setMidiTempoScale(224, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hq.J(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

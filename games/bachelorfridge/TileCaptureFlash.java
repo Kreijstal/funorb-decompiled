@@ -74,7 +74,7 @@ final class TileCaptureFlash extends TileEffect {
         if (param0 != -31068) {
           return (UiComponent) null;
         }
-        return ScavengerSpecial.c(0);
+        return ScavengerSpecial.getFriendsListContentWidget(0);
     }
 
     final void drawTileEffectOverlay(int param0, boolean param1, int param2) {

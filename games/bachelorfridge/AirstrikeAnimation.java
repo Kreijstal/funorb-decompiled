@@ -60,7 +60,7 @@ final class AirstrikeAnimation extends EventAnimation {
         field_D = null;
         if (param0 != 0) {
           String[] var2 = (String[]) null;
-          AirstrikeAnimation.a((int[]) null, (ResourceArchive) null, -57, 54, (byte[]) null, (ResourceArchive) null, true, (ResourceArchive) null, (int[]) null, 67, (IndexedSprite[]) null, (Sprite[][]) null, (Sprite[][]) null, (byte[]) null, (String[][]) null, (String[][]) null, (String[]) null);
+          AirstrikeAnimation.initializeSharedLobbyInterface((int[]) null, (ResourceArchive) null, -57, 54, (byte[]) null, (ResourceArchive) null, true, (ResourceArchive) null, (int[]) null, 67, (IndexedSprite[]) null, (Sprite[][]) null, (Sprite[][]) null, (byte[]) null, (String[][]) null, (String[][]) null, (String[]) null);
         }
     }
 
@@ -127,7 +127,7 @@ final class AirstrikeAnimation extends EventAnimation {
         int var2 = -114 % ((param0 + 7) / 34);
     }
 
-    final static void a(int[] param0, ResourceArchive param1, int param2, int param3, byte[] param4, ResourceArchive param5, boolean param6, ResourceArchive param7, int[] param8, int param9, IndexedSprite[] param10, Sprite[][] param11, Sprite[][] param12, byte[] param13, String[][] param14, String[][] param15, String[] param16) {
+    final static void initializeSharedLobbyInterface(int[] param0, ResourceArchive param1, int param2, int param3, byte[] param4, ResourceArchive param5, boolean param6, ResourceArchive param7, int[] param8, int param9, IndexedSprite[] param10, Sprite[][] param11, Sprite[][] param12, byte[] param13, String[][] param14, String[][] param15, String[] param16) {
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -273,7 +273,7 @@ final class AirstrikeAnimation extends EventAnimation {
         }
     }
 
-    final static void a(boolean param0, int param1, boolean param2) {
+    final static void updateContactNamePrompt(boolean param0, int param1, boolean param2) {
         int var3 = 0;
         CharSequence var7 = null;
         String var4 = null;
