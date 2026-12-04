@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class he extends pu {
+final class MultiplayerAccessMessages extends pu {
     static String field_n;
     static int field_l;
     static String field_m;
@@ -9,7 +9,7 @@ final class he extends pu {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 < 81) {
-          he.clearStaticReferences((byte) 27);
+          MultiplayerAccessMessages.clearStaticReferences((byte) 27);
         }
         field_m = null;
         field_n = null;

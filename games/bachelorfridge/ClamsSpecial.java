@@ -17,7 +17,7 @@ final class ClamsSpecial extends SpecialOrder {
         field_q = null;
     }
 
-    final static GameMenuScreen a(int param0, int param1) {
+    final static GameMenuScreen createClientScreenController(int param0, int param1) {
         if (param1 == 5) {
           return (GameMenuScreen) ((Object) new RankingsMenu());
         }
@@ -133,7 +133,7 @@ final class ClamsSpecial extends SpecialOrder {
         }
     }
 
-    final static BinaryBitmapFont a(String param0, ResourceArchive param1, int param2, String param3, ResourceArchive param4) {
+    final static BinaryBitmapFont loadNamedArchiveResource(String param0, ResourceArchive param1, int param2, String param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;

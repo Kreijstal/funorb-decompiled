@@ -169,8 +169,8 @@ final class SpiltMilkEvent extends SpecialEvent {
             return;
           }
           pja.field_e.advanceDialogs(0);
-          while (kaa.pollKeyboardSnapshotEvent(127)) {
-            pja.field_e.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, gf.field_k);
+          while (ClientModeAndKeyboardState.pollKeyboardSnapshotEvent(127)) {
+            pja.field_e.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, TileSpriteParticleAnimation.field_k);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

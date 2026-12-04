@@ -55,7 +55,7 @@ final class StampedeAnimation extends EventAnimation {
           DamageTileEffect.field_k = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "button", param1, -61);
           LobbyConnectionMessages.field_q = pi.loadColorSpriteFramesByName(param1, -8845, "commonui", "validation");
           LoginBrowserState.field_l = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo12", "commonui"));
-          jca.field_a = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo14", "commonui"));
+          InterfaceFontState.field_a = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo14", "commonui"));
           GameConnectionPhase.field_a = (BitmapFont) ((Object) InvertOperator.loadNamedAntialiasedBitmapFont(param3, (byte) 113, param1, "arezzo14bold", "commonui"));
           var17 = new Sprite(param0.getFileByName((byte) 123, "", "button.gif"), (java.awt.Component) ((Object) TBomberAnimation.field_y));
           BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "commonui", "dropdown");

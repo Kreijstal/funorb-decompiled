@@ -632,11 +632,11 @@ final class BattleScreen extends BattleScreenBase {
             }
             var4 = CreaturePartAnimationReference.findMoveDefinitionById(-110, var3.moveId);
             AccountRequestField.field_b[var4.field_h].draw(var3.creature.field_f * 39 + 16, 28);
-            if (AccountRequestField.field_b[var4.field_h].isOpaqueAt(39 * var3.creature.field_f + 16, 28, CreatureProfileDialog.field_p, gd.field_m)) {
+            if (AccountRequestField.field_b[var4.field_h].isOpaqueAt(39 * var3.creature.field_f + 16, 28, CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m)) {
               var5 = 640;
               var6 = 480;
               var7 = 4 + CreatureProfileDialog.field_p;
-              var8 = gd.field_m + 4;
+              var8 = PointerYAndBoardTileState.field_m + 4;
               ByteArrayPoolSupport.a(this.field_G[var3.creature.field_f].field_s.getAttackDamageMultiplier(var4, -5313), var7, var4, (byte) 74, var8, var5, var6);
             }
           }
@@ -765,10 +765,10 @@ final class BattleScreen extends BattleScreenBase {
         int var5;
         BattleUpdate var6;
         var5 = BachelorFridge.field_y;
-        if (3 == kaa.field_m) {
+        if (3 == ClientModeAndKeyboardState.field_m) {
           return;
         }
-        if (kaa.field_m == -5) {
+        if (ClientModeAndKeyboardState.field_m == -5) {
           return;
         }
         if (AccountRequestState.field_a) {
@@ -829,8 +829,8 @@ final class BattleScreen extends BattleScreenBase {
               !InvincibleAnimation.hasActiveChatOverlay((byte) -59)) {
               if (!(CreatureProfileDialog.field_p <= 0) &&
                 !(CreatureProfileDialog.field_p >= ShieldAnimation.field_w.field_q) &&
-                !(SoundCache.field_a.field_rb - ShieldAnimation.field_w.field_p >= gd.field_m) &&
-                !(SoundCache.field_a.field_rb <= gd.field_m) &&
+                !(SoundCache.field_a.field_rb - ShieldAnimation.field_w.field_p >= PointerYAndBoardTileState.field_m) &&
+                !(SoundCache.field_a.field_rb <= PointerYAndBoardTileState.field_m) &&
                 lf.field_c == 1) {
                 stackIn_51_0 = !(UiWidget.field_g);
                 UiWidget.field_g = stackIn_51_0;
@@ -878,8 +878,8 @@ final class BattleScreen extends BattleScreenBase {
               }
             }
             if (nd.field_h == 4) {
-              this.field_s.panBoardBy(CreatureProfileDialog.field_p - this.field_R, gd.field_m - this.field_t, 2962);
-              this.field_t = gd.field_m;
+              this.field_s.panBoardBy(CreatureProfileDialog.field_p - this.field_R, PointerYAndBoardTileState.field_m - this.field_t, 2962);
+              this.field_t = PointerYAndBoardTileState.field_m;
               var4 = 1;
               this.field_R = CreatureProfileDialog.field_p;
             }
@@ -1140,7 +1140,7 @@ final class BattleScreen extends BattleScreenBase {
         if (this.field_s != null && this.field_s.field_q >= 0 && this.field_s.field_q < this.field_h.width && this.field_s.field_r >= 0 &&
           !(this.field_h.height <= this.field_s.field_r)) {
           var2 = CreatureProfileDialog.field_p;
-          var3 = gd.field_m;
+          var3 = PointerYAndBoardTileState.field_m;
           var4 = this.getTerrainAt(-18254, this.field_s.field_r, this.field_s.field_q);
           var5 = CreatureActor.field_h.maxLineWidth(BuffVendorAnimation.field_w[this.getTerrainAt(-18254, this.field_s.field_r, this.field_s.field_q)].field_d, 100) + 20;
           var6 = 20 + CreatureActor.field_h.maxLineWidth(BuffVendorAnimation.field_w[this.getTerrainAt(-18254, this.field_s.field_r, this.field_s.field_q)].field_a, 100);
@@ -2005,7 +2005,7 @@ final class BattleScreen extends BattleScreenBase {
           CreatureActor var4 = (CreatureActor) null;
           this.splitCreatureActor(117, (CreatureActor) null);
         }
-        int var3 = -gd.field_m + this.field_I;
+        int var3 = -PointerYAndBoardTileState.field_m + this.field_I;
         return var2 * var2 + var3 * var3 > 64 ? true : false;
     }
 
@@ -2082,8 +2082,8 @@ final class BattleScreen extends BattleScreenBase {
         if (lf.field_c == 2) {
           this.field_R = CreatureProfileDialog.field_p;
           this.field_B = CreatureProfileDialog.field_p;
-          this.field_t = gd.field_m;
-          this.field_I = gd.field_m;
+          this.field_t = PointerYAndBoardTileState.field_m;
+          this.field_I = PointerYAndBoardTileState.field_m;
         }
         if (!this.field_cb &&
           null == this.field_A &&
@@ -2096,7 +2096,7 @@ final class BattleScreen extends BattleScreenBase {
           -1 != this.field_B &&
           !this.field_J) {
           if (!this.hasPointerMovedPastClickThreshold(-3985)) {
-            var5 = this.field_s.findTileAtScreenPoint(CreatureProfileDialog.field_p, 9, gd.field_m);
+            var5 = this.field_s.findTileAtScreenPoint(CreatureProfileDialog.field_p, 9, PointerYAndBoardTileState.field_m);
             if (var5 != null) {
               this.field_q = var5.field_c;
               this.field_E = var5.field_a;
@@ -2507,16 +2507,16 @@ final class BattleScreen extends BattleScreenBase {
         int var4;
         CreatureActor var5;
         var4 = BachelorFridge.field_y;
-        if (13 != gf.field_k) {
+        if (13 != TileSpriteParticleAnimation.field_k) {
           if (param0 != 480) {
             var5 = (CreatureActor) null;
             this.applyCreatureStatusWithNotice(96, (CreatureActor) null, -66);
           }
-          if (gf.field_k == 102) {
+          if (TileSpriteParticleAnimation.field_k == 102) {
             this.field_s.centerBoardOnTile((byte) -57, this.field_E, this.field_q);
           }
           if (BananarangSpecial.field_r >= 2 &&
-            gf.field_k == 50 &&
+            TileSpriteParticleAnimation.field_k == 50 &&
             InvincibleEvent.field_q[82]) {
             StandardContentDialog.field_fb.writeCipheredByte(93, (byte) 113);
             System.out.println("--- STATE DUMP REQUESTED ---");

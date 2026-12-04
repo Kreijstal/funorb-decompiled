@@ -88,7 +88,7 @@ final class FreezerAssetLoader extends pu {
         AccountServiceResult.field_b = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_green", param1, -76, "basic");
         RichTextLayout.field_g = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_yellow", param1, -94, "basic");
         og.field_b = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_brown", param1, 43, "basic");
-        jf.field_l = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "tab_shop");
+        RasterClipAndTileIconState.field_l = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "tab_shop");
         InvincibleSpecial.field_p = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, param0 ^ 43, "basic", "tab_shop_active");
         int[] var7 = new int[256];
         int[] var6 = var7;

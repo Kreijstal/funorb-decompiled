@@ -9,10 +9,10 @@ final class ml {
         int var2_intLifetime1;
         int var2_intLifetime2;
         try {
-          gk.field_b = param0.readUnsignedShort((byte) 93) << 5;
+          ChatComposerState.field_b = param0.readUnsignedShort((byte) 93) << 5;
           var2_int = param0.readUnsignedByte(param1 + 14647551);
           TextureEllipse.field_k = var2_int << 18 & 1835008;
-          gk.field_b = gk.field_b + (var2_int >> 3);
+          ChatComposerState.field_b = ChatComposerState.field_b + (var2_int >> 3);
           TextureEllipse.field_k = TextureEllipse.field_k + (param0.readUnsignedShort((byte) 117) << 2);
           var2_intLifetime1 = param0.readUnsignedByte(param1 + 14647551);
           CreaturePartAnimationReference.field_a = var2_intLifetime1 << 15 & param1;

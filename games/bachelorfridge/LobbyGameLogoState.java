@@ -24,7 +24,7 @@ final class LobbyGameLogoState extends pu {
           RasterBuffer.field_a = param6;
           lha.field_b = param5;
           CreaturePoseAnimation.a(param15, param17, param13, (byte) -64, param3);
-          jn.a(param2, param10, param14, param9);
+          LobbyDialogFrameState.configureLobbyDialogFrame(param2, param10, param14, param9);
           if (param9) {
             return;
           }

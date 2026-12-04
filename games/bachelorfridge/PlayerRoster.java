@@ -44,17 +44,17 @@ final class PlayerRoster {
           if (!param0) {
             field_d = (PcmSample[]) null;
           }
-          while (kaa.pollKeyboardSnapshotEvent(127)) {
+          while (ClientModeAndKeyboardState.pollKeyboardSnapshotEvent(127)) {
             ShoppingBagTutorialLesson.field_o.handleVerticalMenuKeys(true);
             if (ShoppingBagTutorialLesson.field_o.isSelectionActivated(0)) {
               var1_int = 1;
             }
-            if (gf.field_k != 13) {
+            if (TileSpriteParticleAnimation.field_k != 13) {
               continue;
             }
             var2 = 1;
           }
-          ShoppingBagTutorialLesson.field_o.updatePointerSelection(SetFriendlyEffect.a(PointerXState.field_a, QuickChatCategoryDefinition.field_r, -126), -122, SetFriendlyEffect.a(CreatureProfileDialog.field_p, gd.field_m, -125));
+          ShoppingBagTutorialLesson.field_o.updatePointerSelection(SetFriendlyEffect.a(PointerXState.field_a, QuickChatCategoryDefinition.field_r, -126), -122, SetFriendlyEffect.a(CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m, -125));
           if (ShoppingBagTutorialLesson.field_o.isSelectionActivated(0)) {
             var1_int = 1;
           }

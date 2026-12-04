@@ -58,11 +58,11 @@ final class CranberryAnimation extends EventAnimation {
         AttackUpAllEvent.e((byte) 113);
         if (param0 != 0) {
           field_v = (Sprite[]) null;
-          DefaultWidgetRenderer.b(16);
+          DefaultWidgetRenderer.registerBoardTileDefinitions(16);
           og.a(12);
           return;
         }
-        DefaultWidgetRenderer.b(16);
+        DefaultWidgetRenderer.registerBoardTileDefinitions(16);
         og.a(12);
     }
 

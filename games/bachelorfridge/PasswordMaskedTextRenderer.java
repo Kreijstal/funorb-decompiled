@@ -11,7 +11,7 @@ final class PasswordMaskedTextRenderer extends oka {
     }
 
     PasswordMaskedTextRenderer(int param0) {
-        this(jca.field_a, param0);
+        this(InterfaceFontState.field_a, param0);
     }
 
     final String resolveDisplayText(UiWidget param0, int param1) {

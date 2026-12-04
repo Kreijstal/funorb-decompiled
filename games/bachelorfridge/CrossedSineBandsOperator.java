@@ -254,7 +254,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
           }
           WeightedObjectCache.field_a = false;
           sia.field_h = true;
-          kaa.field_m = -1;
+          ClientModeAndKeyboardState.field_m = -1;
           ArmPetAttackEffect.a((byte) 58, var2Lifetime1);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

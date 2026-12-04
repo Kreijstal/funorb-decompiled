@@ -13,7 +13,7 @@ final class CreaturePartAnimationSequence {
           return false;
         }
         int var1 = 114 % ((param0 - 0) / 55);
-        if (gk.field_d == 0) {
+        if (ChatComposerState.field_d == 0) {
           return true;
         }
         return false;

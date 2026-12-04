@@ -389,7 +389,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         if (var3.equals("random")) {
           return -1;
         }
-        return ((ji) (QuickChatParameterType.field_a.get(true, (long)var3.hashCode()))).field_h;
+        return ((IntegerValueNode) (QuickChatParameterType.field_a.get(true, (long)var3.hashCode()))).field_h;
     }
 
     public static void releaseStatics(boolean param0) {

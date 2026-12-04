@@ -47,7 +47,7 @@ final class HomingMissileEvent extends SpecialEvent {
     }
 
     final static void resetChatComposer(int param0) {
-        gk.field_d = 0;
+        ChatComposerState.field_d = 0;
         int var1 = -62 / ((58 - param0) / 51);
         DiscreteSliderWidget.restoreChatInputFocus(0);
     }
@@ -283,7 +283,7 @@ final class HomingMissileEvent extends SpecialEvent {
         SoftwareRasterizer.field_k = ColorRowCache.field_d;
         int var1 = -34 % ((-63 - param0) / 42);
         SoftwareRasterizer.field_h = RichTextLayout.field_r;
-        SoftwareRasterizer.field_f = jf.field_m;
+        SoftwareRasterizer.field_f = RasterClipAndTileIconState.field_m;
     }
 
     static {

@@ -47,7 +47,7 @@ abstract class BoardChange extends IntrusiveNode {
           }
           var2 = stackIn_19_0;
           stackIn_24_0 = (param0) && (BacteriumHorizontalStepAnimation.e(11)) && (var2 == 0);
-          ji.a(stackIn_24_0, 76);
+          IntegerValueNode.refreshLobbyInputWidgets(stackIn_24_0, 76);
           if (var2 != 0) {
             stackIn_28_0 = 0;
             stackIn_29_1 = (param0) && (BacteriumHorizontalStepAnimation.e(11));

@@ -20,7 +20,7 @@ final class BufferedSocket implements Runnable {
     private int field_e;
     private OutputStream field_p;
     private java.net.Socket field_k;
-    static kf field_n;
+    static ParticleRandomAndLobbyLayoutState field_n;
     static String field_a;
 
     final int availableBytes(int param0) throws IOException {
@@ -126,7 +126,7 @@ final class BufferedSocket implements Runnable {
     final static void a(String param0, byte param1, long param2) {
         CharSequence var6 = null;
         try {
-          gk.field_d = 2;
+          ChatComposerState.field_d = 2;
           AlternateUsernameCredentials.field_k = param0;
           var6 = (CharSequence) ((Object) param0);
           MoveEvent.field_s = HomingMissileSpecial.a(0, var6);
@@ -613,6 +613,6 @@ final class BufferedSocket implements Runnable {
         FloodEvent.registerTutorialInstructionLayout(-101, 460, new int[]{20, 21, 6, 7}, 200, 170, 36, 14);
         FloodEvent.registerTutorialInstructionLayout(-97, 460, new int[]{20, 21, 6, 8}, 237, 170, 36, 15);
         field_a = "Spectating...";
-        field_n = new kf();
+        field_n = new ParticleRandomAndLobbyLayoutState();
     }
 }

@@ -25,7 +25,7 @@ final class TextureRectangle extends TextureShape {
         int var6 = param0 * this.field_i >> 12;
         int var7 = param2 * this.field_k >> 12;
         int var8 = param2 * this.field_l >> 12;
-        gb.a(0, var6, this.field_a, var7, var5, var8);
+        QueuedByteAndShortPacket.handlePointerOutsideInteractionBounds(0, var6, this.field_a, var7, var5, var8);
     }
 
     public static void releaseStatics(int param0) {

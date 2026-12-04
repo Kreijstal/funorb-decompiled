@@ -283,7 +283,7 @@ final class FridgeCreature extends IntrusiveNode {
           return false;
         }
         if (var2 < 1000) {
-          this.field_i.addLast(new ia(this), true);
+          this.field_i.addLast(new TimedCreatureActionAnimation(this), true);
         } else {
           this.field_i.addLast(new uc(this), true);
         }
@@ -385,7 +385,7 @@ final class FridgeCreature extends IntrusiveNode {
         if (var2.equals("")) {
           return -1;
         }
-        return ((ji) (eu.field_b.get(true, (long)var2.hashCode()))).field_h;
+        return ((IntegerValueNode) (eu.field_b.get(true, (long)var2.hashCode()))).field_h;
     }
 
     final void drawCreature(byte param0, int param1) {

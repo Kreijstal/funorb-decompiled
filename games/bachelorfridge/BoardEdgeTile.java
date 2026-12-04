@@ -17,7 +17,7 @@ final class BoardEdgeTile extends BoardTile {
         String stackIn_38_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (kaa.a(param0, (byte) 63)) {
+          if (ClientModeAndKeyboardState.containsNonAlphanumericCharacters(param0, (byte) 63)) {
             return false;
           }
           if (StartFloodEffect.a(41, param0)) {

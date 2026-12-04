@@ -5,22 +5,22 @@ class kda {
     static String field_a;
     static String field_b;
 
-    final static void a(int param0, int param1) {
+    final static void sendQueuedByteAndShortPackets(int param0, int param1) {
         RuntimeException var2 = null;
         int var3 = 0;
-        gb var4 = null;
+        QueuedByteAndShortPacket var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = BachelorFridge.field_y;
         try {
-          var4 = (gb) (ResetSpecial.field_s.beginForward((byte) 90));
+          var4 = (QueuedByteAndShortPacket) (ResetSpecial.field_s.beginForward((byte) 90));
           while (var4 != null) {
             RaiseSpecial.a(var4, true, param1);
-            var4 = (gb) (ResetSpecial.field_s.nextForward(0));
+            var4 = (QueuedByteAndShortPacket) (ResetSpecial.field_s.nextForward(0));
           }
           if (param0 < -16) {
             return;
           }
-          kda.b(5);
+          kda.getCurrentTutorialInstruction(5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -40,12 +40,12 @@ class kda {
         field_b = null;
     }
 
-    final static String b(int param0) {
+    final static String getCurrentTutorialInstruction(int param0) {
         if (ChangeAllCreaturesHealthEffect.d((byte) 116)) {
           return null;
         }
         if (param0 <= 92) {
-          kda.a(-99, -54);
+          kda.sendQueuedByteAndShortPackets(-99, -54);
         }
         if (MatchResultCreatureEntry.field_h[CreatureType.field_n].isLessonComplete((byte) 95)) {
           if (!MatchResultCreatureEntry.field_h[CreatureType.field_n].field_i) {

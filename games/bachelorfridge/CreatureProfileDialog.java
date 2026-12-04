@@ -279,7 +279,7 @@ final class CreatureProfileDialog {
 
     final void drawCreatureProfile(boolean param0, int param1) {
         int var3;
-        ho var4;
+        CreatureFoodSlotEntry var4;
         int var5;
         int var11;
         BinaryBitmapFont stackIn_7_0;
@@ -318,9 +318,9 @@ final class CreatureProfileDialog {
           this.field_s.loadCreaturePartSprites(8);
         }
         this.field_s.drawCreature(false, false, 2048, 2048, 0, -60, 256, 110, 100);
-        var4 = (ho) (BananarangEvent.field_s.field_g.field_h.beginForward((byte) 90));
+        var4 = (CreatureFoodSlotEntry) (BananarangEvent.field_s.field_g.field_h.beginForward((byte) 90));
         while (var4 != null) {
-          var4 = (ho) (BananarangEvent.field_s.field_g.field_h.nextForward(0));
+          var4 = (CreatureFoodSlotEntry) (BananarangEvent.field_s.field_g.field_h.nextForward(0));
         }
         this.drawCreatureStatBar((byte) 21, this.field_d[2], FisticuffsModeAssets.field_a, 154, 472, 2);
         this.drawCreatureStatBar((byte) 21, this.field_d[3], DualLinkDeque.field_b, 184, 472, 3);
@@ -401,7 +401,7 @@ final class CreatureProfileDialog {
           var7Lifetime1 = 640;
           var8 = 480;
           var9 = field_p + 4;
-          var10 = 4 + gd.field_m;
+          var10 = 4 + PointerYAndBoardTileState.field_m;
           if (param0) {
             ByteArrayPoolSupport.a(BananarangEvent.field_s.field_g.getAttackDamageMultiplier(var6, -5313), var9, var6, (byte) 74, var10, var7Lifetime1, var8);
           }
@@ -568,8 +568,8 @@ final class CreatureProfileDialog {
         var2 = BachelorFridge.field_y;
         try {
           BuffVendorEvent.field_t = new IntrusiveNodeHashTable(16);
-          for (var1_int = 0; var1_int < gb.field_f.length; var1_int++) {
-            BuffVendorEvent.field_t.put((long)gb.field_f[var1_int].toLowerCase().hashCode(), (byte) 78, new ji(var1_int));
+          for (var1_int = 0; var1_int < QueuedByteAndShortPacket.field_f.length; var1_int++) {
+            BuffVendorEvent.field_t.put((long)QueuedByteAndShortPacket.field_f[var1_int].toLowerCase().hashCode(), (byte) 78, new IntegerValueNode(var1_int));
           }
           if (param0 != -43) {
             field_f = (String) null;
@@ -725,8 +725,8 @@ final class CreatureProfileDialog {
           BananarangEvent.field_v.field_db = BattleState.field_I;
           BananarangEvent.field_v.field_N = 1;
           this.field_u = new UiComponent("confirm", BananarangEvent.field_v, 470, 320, TileCaptureFlash.field_g.stringWidth(MembershipBenefitsAssets.field_l) + 40, 40, MembershipBenefitsAssets.field_l);
-          SleepAnimation.field_w = new hw[5];
-          MatchResultCreatureEntry.field_g = new hw[15];
+          SleepAnimation.field_w = new GameOptionButton[5];
+          MatchResultCreatureEntry.field_g = new GameOptionButton[15];
           NumericDateInputWidget.n(1);
           var8 = new Sprite(350, 80);
           var8.bindAsRenderTarget();

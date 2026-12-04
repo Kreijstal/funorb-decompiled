@@ -108,7 +108,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        hw var4 = null;
+        GameOptionButton var4 = null;
         int var5 = 0;
         int var6 = 0;
         int var1_intLifetime1;
@@ -120,7 +120,7 @@ final class NumericDateInputWidget extends DateInputWidget {
             field_O = (String) null;
           }
           for (var1_int = 0; var1_int < MatchResultCreatureEntry.field_g.length; var1_int++) {
-            MatchResultCreatureEntry.field_g[var1_int] = new hw(IsaacRandom.field_f.field_b[var1_int]);
+            MatchResultCreatureEntry.field_g[var1_int] = new GameOptionButton(IsaacRandom.field_f.field_b[var1_int]);
             var2 = SauceOfFlameEvent.field_r[var1_int][0];
             var3 = SauceOfFlameEvent.field_r[var1_int][1];
             MatchResultCreatureEntry.field_g[var1_int].field_kb = -16 + var2;
@@ -131,7 +131,7 @@ final class NumericDateInputWidget extends DateInputWidget {
           var6 = 0;
           var1_intLifetime1 = var6;
           while (SleepAnimation.field_w.length > var6) {
-            SleepAnimation.field_w[var6] = new hw(-1);
+            SleepAnimation.field_w[var6] = new GameOptionButton(-1);
             if (-1 != BananarangEvent.field_s.field_g.field_m[var6]) {
               SleepAnimation.field_w[var6].field_vb = BananarangEvent.field_s.field_g.field_m[var6];
             }

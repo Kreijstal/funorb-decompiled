@@ -4,7 +4,7 @@
 final class jna extends IntrusiveNode {
     static int[] field_f;
 
-    final static void a(int param0, int param1, int param2, boolean param3, String param4, int param5, int param6, int param7) {
+    final static void updateChatComposerPanel(int param0, int param1, int param2, boolean param3, String param4, int param5, int param6, int param7) {
         RuntimeException var8 = null;
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
@@ -35,7 +35,7 @@ final class jna extends IntrusiveNode {
           if (param2 == -1) {
             return;
           }
-          jna.a(20);
+          jna.clearSharedChatComposerScratch(20);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -63,7 +63,7 @@ final class jna extends IntrusiveNode {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, byte param2, int param3) {
+    final static Sprite[] createUniformNineSliceFrame(int param0, int param1, byte param2, int param3) {
         int var6 = BachelorFridge.field_y;
         Sprite[] var7 = new Sprite[9];
         Sprite[] var4 = var7;
@@ -83,13 +83,13 @@ final class jna extends IntrusiveNode {
     jna() {
     }
 
-    public static void a(int param0) {
+    public static void clearSharedChatComposerScratch(int param0) {
         if (param0 == 30862) {
           field_f = null;
           return;
         }
         String var2 = (String) null;
-        jna.a(-29, 74, 14, false, (String) null, -5, 108, 69);
+        jna.updateChatComposerPanel(-29, 74, 14, false, (String) null, -5, 108, 69);
         field_f = null;
     }
 

@@ -179,7 +179,7 @@ final class VerticalScrollbar extends UiComponent {
         if (this.field_Cb != 0) {
           return false;
         }
-        if (this.field_Bb.field_hb + this.field_Bb.field_p + (this.field_Bb.field_I + this.field_Bb.field_M) <= gd.field_m) {
+        if (this.field_Bb.field_hb + this.field_Bb.field_p + (this.field_Bb.field_I + this.field_Bb.field_M) <= PointerYAndBoardTileState.field_m) {
           this.field_Cb = 3;
           return true;
         }
@@ -208,7 +208,7 @@ final class VerticalScrollbar extends UiComponent {
           this.field_xb = (UiComponent) null;
           return false;
         }
-        if (this.field_Bb.field_I + this.field_Bb.field_M > gd.field_m) {
+        if (this.field_Bb.field_I + this.field_Bb.field_M > PointerYAndBoardTileState.field_m) {
           this.field_Cb = 3;
           return true;
         }

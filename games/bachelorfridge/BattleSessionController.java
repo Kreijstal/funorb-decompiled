@@ -252,14 +252,14 @@ final class BattleSessionController {
         for (var2 = 0; 6 > var2; var2++) {
           for (var3 = 0; var3 < 10; var3++) {
             var4 = 0;
-            if (jf.field_n[var3][var2] != 1) {
-              if (2 == jf.field_n[var3][var2]) {
+            if (RasterClipAndTileIconState.field_n[var3][var2] != 1) {
+              if (2 == RasterClipAndTileIconState.field_n[var3][var2]) {
                 var4 = (byte)(var4 | 2);
                 var4 = (byte)(var4 | 8);
                 var4 = (byte)(var4 | 4);
                 var6[var2][var3] = new FridgeGridCell((byte) var4, 2);
               } else {
-                if (jf.field_n[var3][var2] != 3) {
+                if (RasterClipAndTileIconState.field_n[var3][var2] != 3) {
                   var4 = 4;
                   var6[var2][var3] = new FridgeGridCell((byte) var4, 0);
                 } else {

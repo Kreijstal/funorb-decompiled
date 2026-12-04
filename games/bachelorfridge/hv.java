@@ -4,7 +4,7 @@
 final class hv {
     static int[] field_a;
 
-    final static boolean a(int param0) {
+    final static boolean canUsePrivateChat(int param0) {
         if (param0 != -19229) {
           return false;
         }

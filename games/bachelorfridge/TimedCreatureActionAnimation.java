@@ -3,13 +3,13 @@
  */
 import java.util.*;
 
-final class ia extends BacteriumAnimation {
+final class TimedCreatureActionAnimation extends BacteriumAnimation {
     static String[] field_j;
     static Random field_k;
 
     public static void releaseStatics(int param0) {
         if (param0 != 300) {
-          ia.releaseStatics(-106);
+          TimedCreatureActionAnimation.releaseStatics(-106);
           field_j = null;
           field_k = null;
           return;
@@ -21,8 +21,8 @@ final class ia extends BacteriumAnimation {
     final boolean advanceBacteriumAnimation(boolean param0) {
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
-        if (!(fieldTemp$0 <= this.d(300))) {
-          this.b(-1);
+        if (!(fieldTemp$0 <= this.getCreatureActionDuration(300))) {
+          this.setCreatureActionState(-1);
           return true;
         }
         if (1 == this.field_g) {
@@ -45,12 +45,12 @@ final class ia extends BacteriumAnimation {
           DreamsAnimation.b(-25942, MusicPatchPcmStream.field_m);
         }
         if (param1 > -72) {
-          ia.a(false, -79);
+          TimedCreatureActionAnimation.a(false, -79);
           return;
         }
     }
 
-    private final int d(int param0) {
+    private final int getCreatureActionDuration(int param0) {
         if (param0 != 300) {
           field_k = (Random) null;
           return 300;
@@ -58,11 +58,11 @@ final class ia extends BacteriumAnimation {
         return 300;
     }
 
-    private final void b(int param0) {
+    private final void setCreatureActionState(int param0) {
         this.field_f.field_y = param0;
     }
 
-    ia(FridgeCreature param0) {
+    TimedCreatureActionAnimation(FridgeCreature param0) {
         try {
           this.field_f = param0;
         } catch (RuntimeException runtimeException) {

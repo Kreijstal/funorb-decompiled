@@ -180,7 +180,7 @@ final class sa extends pu {
               var18 = ((PacketBuffer) ((Object) var1)).readString(113);
               var16 = ((PacketBuffer) ((Object) var1)).readString(65);
               var19 = ((PacketBuffer) ((Object) var1)).readString(-70);
-              var17 = gf.a(var3_long, false);
+              var17 = TileSpriteParticleAnimation.lookupLobbyProfileById(var3_long, false);
               var8_ref_ema = var17;
               stackIn_12_0 = (var16.equals("")) ? 0 : 1;
               var9 = stackIn_12_0;
@@ -207,7 +207,7 @@ final class sa extends pu {
             if (var2 == 6) {
               var3_longLifetime1 = ((PacketBuffer) ((Object) var1)).readLong(param0 ^ 106);
               var5 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(param0 ^ -16711930);
-              var20 = gf.a(var3_longLifetime1, false);
+              var20 = TileSpriteParticleAnimation.lookupLobbyProfileById(var3_longLifetime1, false);
               if (var20 == null) {
                 return;
               }
@@ -357,7 +357,7 @@ final class sa extends pu {
                 }
                 var3_longLifetime2 = ((PacketBuffer) ((Object) var1)).readLong(param0 - 103);
                 var5Lifetime1Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
-                var23 = gf.a(var3_longLifetime2, false);
+                var23 = TileSpriteParticleAnimation.lookupLobbyProfileById(var3_longLifetime2, false);
                 if (var23 != null) {
                   if (15 == var2) {
                     var23.field_wb = false;
@@ -376,7 +376,7 @@ final class sa extends pu {
                 return;
               }
               var3_longLifetime2Lifetime1 = ((PacketBuffer) ((Object) var1)).readLong(param0 - 95);
-              var22 = gf.a(var3_longLifetime2Lifetime1, false);
+              var22 = TileSpriteParticleAnimation.lookupLobbyProfileById(var3_longLifetime2Lifetime1, false);
               if (var22 != null) {
                 if (var2 != 14) {
                   if (!var22.field_Ob) {

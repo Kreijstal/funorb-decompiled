@@ -139,7 +139,7 @@ final class LinkWidgetRenderer implements WidgetRenderer {
 
     public LinkWidgetRenderer() {
         this.field_d = 1;
-        this.field_c = jca.field_a;
+        this.field_c = InterfaceFontState.field_a;
         this.field_e = 1;
     }
 

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jn {
+final class LobbyDialogFrameState {
     static String field_a;
 
     public static void releaseStatics(int param0) {
@@ -11,7 +11,7 @@ final class jn {
         }
     }
 
-    final static void a(int param0, InterfaceFrameSprites param1, int param2, boolean param3) {
+    final static void configureLobbyDialogFrame(int param0, InterfaceFrameSprites param1, int param2, boolean param3) {
         try {
           LabeledWidgetContainer.field_I = param0;
           DraggableWidgetContainer.field_I = param1;
@@ -24,7 +24,7 @@ final class jn {
         }
     }
 
-    final static void b(int param0) {
+    final static void playLobbyInterfaceSound(int param0) {
         ol.playSoundEffect(IconButtonMenuScreen.field_i[param0], true);
     }
 

@@ -56,7 +56,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
         try {
           if (this.field_C != param1) {
             if (this.field_E == param1) {
-              NetworkArchiveRequest.f(114);
+              NetworkArchiveRequest.openAccountCreationPanel(114);
             } else {
               if (this.field_F == param1) {
                 SuperSpeedAllAnimation.e((byte) 123);
@@ -88,7 +88,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
     final void draw(byte param0, int param1, int param2, int param3) {
         int var5 = param3 + this.x;
         int var6 = param1 + this.y;
-        jca.field_a.drawParagraph(FullHealEvent.field_q, var5 + 20, 20 + var6, this.width - 40, this.height - 50, 16777215, -1, 1, 0, jca.field_a.field_u);
+        InterfaceFontState.field_a.drawParagraph(FullHealEvent.field_q, var5 + 20, 20 + var6, this.width - 40, this.height - 50, 16777215, -1, 1, 0, InterfaceFontState.field_a.field_u);
         super.draw((byte) 74, param1, param2, param3);
         int var7 = -39 / ((param0 + 20) / 54);
     }

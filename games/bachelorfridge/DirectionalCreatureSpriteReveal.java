@@ -107,7 +107,7 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
           return;
         }
         try {
-          ij.field_m = param0;
+          LoginExtraTextState.field_m = param0;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gja.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

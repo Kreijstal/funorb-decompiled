@@ -148,7 +148,7 @@ final class FridgeRoutePlanner {
         field_k = null;
     }
 
-    final static void a(QuickChatMenu param0, boolean param1) {
+    final static void setFocusedChatInput(QuickChatMenu param0, boolean param1) {
         if (param0 == null) {
           return;
         }

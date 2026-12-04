@@ -184,7 +184,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
           if (param2 == 1) {
             param2 = 0;
           }
-          gk.field_d = param2;
+          ChatComposerState.field_d = param2;
           AlternateUsernameCredentials.field_k = param4;
           var7 = (CharSequence) ((Object) param4);
           MoveEvent.field_s = HomingMissileSpecial.a(0, var7);
@@ -193,7 +193,7 @@ final class NoEffectSpecialEvent extends SpecialEvent {
           if (param3) {
             return true;
           }
-          FridgeRoutePlanner.a(var6, true);
+          FridgeRoutePlanner.setFocusedChatInput(var6, true);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

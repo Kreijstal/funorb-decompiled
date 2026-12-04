@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ij extends pu {
+final class LoginExtraTextState extends pu {
     static String[] field_l;
     static String field_m;
     private static String field_z;

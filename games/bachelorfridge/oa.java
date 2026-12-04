@@ -103,7 +103,7 @@ final class oa extends UiComponent {
           return this.field_zb;
         }
         while (true) {
-          if (!kaa.pollKeyboardSnapshotEvent(127)) {
+          if (!ClientModeAndKeyboardState.pollKeyboardSnapshotEvent(127)) {
             this.field_yb.field_Z = this.field_Ab.toString();
             if (!param0) {
               return this.field_zb;
@@ -117,7 +117,7 @@ final class oa extends UiComponent {
             this.field_zb = 1;
             return this.field_zb;
           }
-          if (gf.field_k == 85 &&
+          if (TileSpriteParticleAnimation.field_k == 85 &&
             this.field_Ab.length() > 0) {
             SleepSpecial.resizeBuilderWithPadding(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
           }
@@ -138,8 +138,8 @@ final class oa extends UiComponent {
               }
             }
           }
-          if (84 != gf.field_k) {
-            if (gf.field_k != 13) {
+          if (84 != TileSpriteParticleAnimation.field_k) {
+            if (TileSpriteParticleAnimation.field_k != 13) {
               continue;
             }
             return 1;
@@ -199,7 +199,7 @@ final class oa extends UiComponent {
           return false;
         }
         if (param0) {
-          if (85 == gf.field_k &&
+          if (85 == TileSpriteParticleAnimation.field_k &&
             this.field_Ab.length() > 0) {
             SleepSpecial.resizeBuilderWithPadding(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
           }
@@ -218,7 +218,7 @@ final class oa extends UiComponent {
                   discarded$14 = this.field_Ab.append((char) var2);
                 }
               }
-              if (gf.field_k == 84) {
+              if (TileSpriteParticleAnimation.field_k == 84) {
                 if (this.field_Ab.length() > 0) {
                   this.field_Z = this.field_Ab.toString();
                   this.field_zb = 2;
@@ -226,7 +226,7 @@ final class oa extends UiComponent {
                   this.field_zb = 1;
                 }
               }
-              if (13 != gf.field_k) {
+              if (13 != TileSpriteParticleAnimation.field_k) {
                 return true;
               }
               this.field_zb = 1;
@@ -234,7 +234,7 @@ final class oa extends UiComponent {
             }
             if (ml.a(-130697146, (char) var2)) {
               discarded$15 = this.field_Ab.append((char) var2);
-              if (gf.field_k == 84) {
+              if (TileSpriteParticleAnimation.field_k == 84) {
                 if (this.field_Ab.length() > 0) {
                   this.field_Z = this.field_Ab.toString();
                   this.field_zb = 2;
@@ -242,14 +242,14 @@ final class oa extends UiComponent {
                   this.field_zb = 1;
                 }
               }
-              if (13 == gf.field_k) {
+              if (13 == TileSpriteParticleAnimation.field_k) {
                 this.field_zb = 1;
               }
               return true;
             }
             if (MiniCreatureStatsPanel.isAsciiDigit((char) var2, 48)) {
               discarded$16 = this.field_Ab.append((char) var2);
-              if (gf.field_k == 84) {
+              if (TileSpriteParticleAnimation.field_k == 84) {
                 if (this.field_Ab.length() > 0) {
                   this.field_Z = this.field_Ab.toString();
                   this.field_zb = 2;
@@ -257,14 +257,14 @@ final class oa extends UiComponent {
                   this.field_zb = 1;
                 }
               }
-              if (13 == gf.field_k) {
+              if (13 == TileSpriteParticleAnimation.field_k) {
                 this.field_zb = 1;
               }
               return true;
             }
           }
-          if (gf.field_k != 84) {
-            if (13 != gf.field_k) {
+          if (TileSpriteParticleAnimation.field_k != 84) {
+            if (13 != TileSpriteParticleAnimation.field_k) {
               return true;
             }
             this.field_zb = 1;
@@ -276,13 +276,13 @@ final class oa extends UiComponent {
             this.field_Z = this.field_Ab.toString();
             this.field_zb = 2;
           }
-          if (13 == gf.field_k) {
+          if (13 == TileSpriteParticleAnimation.field_k) {
             this.field_zb = 1;
           }
           return true;
         }
         this.b(true, -4);
-        if (85 != gf.field_k) {
+        if (85 != TileSpriteParticleAnimation.field_k) {
           if (this.field_Ab.length() < 12) {
             var2Lifetime1 = Character.toLowerCase(DefeatedCreatureEntry.field_j);
             if (var2Lifetime1 == 32) {
@@ -298,7 +298,7 @@ final class oa extends UiComponent {
                   discarded$9 = this.field_Ab.append((char) var2Lifetime1);
                 }
               }
-              if (gf.field_k == 84) {
+              if (TileSpriteParticleAnimation.field_k == 84) {
                 if (this.field_Ab.length() > 0) {
                   this.field_Z = this.field_Ab.toString();
                   this.field_zb = 2;
@@ -306,14 +306,14 @@ final class oa extends UiComponent {
                   this.field_zb = 1;
                 }
               }
-              if (13 == gf.field_k) {
+              if (13 == TileSpriteParticleAnimation.field_k) {
                 this.field_zb = 1;
               }
               return true;
             }
             if (ml.a(-130697146, (char) var2Lifetime1)) {
               discarded$10 = this.field_Ab.append((char) var2Lifetime1);
-              if (gf.field_k == 84) {
+              if (TileSpriteParticleAnimation.field_k == 84) {
                 if (this.field_Ab.length() > 0) {
                   this.field_Z = this.field_Ab.toString();
                   this.field_zb = 2;
@@ -321,14 +321,14 @@ final class oa extends UiComponent {
                   this.field_zb = 1;
                 }
               }
-              if (13 == gf.field_k) {
+              if (13 == TileSpriteParticleAnimation.field_k) {
                 this.field_zb = 1;
               }
               return true;
             }
             if (MiniCreatureStatsPanel.isAsciiDigit((char) var2Lifetime1, 48)) {
               discarded$11 = this.field_Ab.append((char) var2Lifetime1);
-              if (gf.field_k == 84) {
+              if (TileSpriteParticleAnimation.field_k == 84) {
                 if (this.field_Ab.length() > 0) {
                   this.field_Z = this.field_Ab.toString();
                   this.field_zb = 2;
@@ -336,14 +336,14 @@ final class oa extends UiComponent {
                   this.field_zb = 1;
                 }
               }
-              if (13 == gf.field_k) {
+              if (13 == TileSpriteParticleAnimation.field_k) {
                 this.field_zb = 1;
               }
               return true;
             }
           }
-          if (gf.field_k != 84) {
-            if (13 != gf.field_k) {
+          if (TileSpriteParticleAnimation.field_k != 84) {
+            if (13 != TileSpriteParticleAnimation.field_k) {
               return true;
             }
             this.field_zb = 1;
@@ -355,7 +355,7 @@ final class oa extends UiComponent {
             this.field_Z = this.field_Ab.toString();
             this.field_zb = 2;
           }
-          if (13 == gf.field_k) {
+          if (13 == TileSpriteParticleAnimation.field_k) {
             this.field_zb = 1;
           }
           return true;
@@ -364,7 +364,7 @@ final class oa extends UiComponent {
           SleepSpecial.resizeBuilderWithPadding(this.field_Ab, 4, this.field_Ab.length() - 1, ' ');
         }
         if (this.field_Ab.length() >= 12) {
-          if (gf.field_k == 84) {
+          if (TileSpriteParticleAnimation.field_k == 84) {
             if (this.field_Ab.length() <= 0) {
               this.field_zb = 1;
             } else {
@@ -372,7 +372,7 @@ final class oa extends UiComponent {
               this.field_zb = 2;
             }
           }
-          if (13 != gf.field_k) {
+          if (13 != TileSpriteParticleAnimation.field_k) {
             return true;
           }
           this.field_zb = 1;
@@ -385,7 +385,7 @@ final class oa extends UiComponent {
         if (var2Lifetime2 != 95) {
           if (ml.a(-130697146, (char) var2Lifetime2)) {
             discarded$5 = this.field_Ab.append((char) var2Lifetime2);
-            if (gf.field_k == 84) {
+            if (TileSpriteParticleAnimation.field_k == 84) {
               if (this.field_Ab.length() > 0) {
                 this.field_Z = this.field_Ab.toString();
                 this.field_zb = 2;
@@ -393,7 +393,7 @@ final class oa extends UiComponent {
                 this.field_zb = 1;
               }
             }
-            if (13 != gf.field_k) {
+            if (13 != TileSpriteParticleAnimation.field_k) {
               return true;
             }
             this.field_zb = 1;
@@ -401,8 +401,8 @@ final class oa extends UiComponent {
           }
           if (MiniCreatureStatsPanel.isAsciiDigit((char) var2Lifetime2, 48)) {
             discarded$6 = this.field_Ab.append((char) var2Lifetime2);
-            if (gf.field_k != 84) {
-              if (13 != gf.field_k) {
+            if (TileSpriteParticleAnimation.field_k != 84) {
+              if (13 != TileSpriteParticleAnimation.field_k) {
                 return true;
               }
               this.field_zb = 1;
@@ -414,7 +414,7 @@ final class oa extends UiComponent {
               this.field_Z = this.field_Ab.toString();
               this.field_zb = 2;
             }
-            if (13 == gf.field_k) {
+            if (13 == TileSpriteParticleAnimation.field_k) {
               this.field_zb = 1;
             }
             return true;
@@ -429,7 +429,7 @@ final class oa extends UiComponent {
                 discarded$2 = this.field_Ab.append((char) var2Lifetime2);
               }
             }
-            if (gf.field_k == 84) {
+            if (TileSpriteParticleAnimation.field_k == 84) {
               if (this.field_Ab.length() > 0) {
                 this.field_Z = this.field_Ab.toString();
                 this.field_zb = 2;
@@ -437,14 +437,14 @@ final class oa extends UiComponent {
                 this.field_zb = 1;
               }
             }
-            if (13 == gf.field_k) {
+            if (13 == TileSpriteParticleAnimation.field_k) {
               this.field_zb = 1;
             }
             return true;
           }
           if (ml.a(-130697146, (char) var2Lifetime2)) {
             discarded$3 = this.field_Ab.append((char) var2Lifetime2);
-            if (gf.field_k == 84) {
+            if (TileSpriteParticleAnimation.field_k == 84) {
               if (this.field_Ab.length() > 0) {
                 this.field_Z = this.field_Ab.toString();
                 this.field_zb = 2;
@@ -452,7 +452,7 @@ final class oa extends UiComponent {
                 this.field_zb = 1;
               }
             }
-            if (13 != gf.field_k) {
+            if (13 != TileSpriteParticleAnimation.field_k) {
               return true;
             }
             this.field_zb = 1;
@@ -460,8 +460,8 @@ final class oa extends UiComponent {
           }
           if (MiniCreatureStatsPanel.isAsciiDigit((char) var2Lifetime2, 48)) {
             discarded$4 = this.field_Ab.append((char) var2Lifetime2);
-            if (gf.field_k != 84) {
-              if (13 != gf.field_k) {
+            if (TileSpriteParticleAnimation.field_k != 84) {
+              if (13 != TileSpriteParticleAnimation.field_k) {
                 return true;
               }
               this.field_zb = 1;
@@ -473,13 +473,13 @@ final class oa extends UiComponent {
               this.field_Z = this.field_Ab.toString();
               this.field_zb = 2;
             }
-            if (13 == gf.field_k) {
+            if (13 == TileSpriteParticleAnimation.field_k) {
               this.field_zb = 1;
             }
             return true;
           }
         }
-        if (gf.field_k == 84) {
+        if (TileSpriteParticleAnimation.field_k == 84) {
           if (this.field_Ab.length() <= 0) {
             this.field_zb = 1;
           } else {
@@ -487,7 +487,7 @@ final class oa extends UiComponent {
             this.field_zb = 2;
           }
         }
-        if (13 != gf.field_k) {
+        if (13 != TileSpriteParticleAnimation.field_k) {
           return true;
         }
         this.field_zb = 1;

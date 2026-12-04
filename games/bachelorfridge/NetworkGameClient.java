@@ -304,7 +304,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           DirectionalCreatureParticleSweep.d(-124);
           ChangeHealthAndStatusEffect.field_i = false;
           MassPoisonSpecial.field_p = LobbyPlayerEntry.field_Ab;
-          SauceOfFlameAnimation.a(vs.field_c, -12472, FullscreenStatusDialog.field_T, Bzip2State.field_B, AdvanceTimedTileStage.field_n);
+          SauceOfFlameAnimation.initializeLobbyClientResources(vs.field_c, -12472, FullscreenStatusDialog.field_T, Bzip2State.field_B, AdvanceTimedTileStage.field_n);
           if (FloodSpecial.field_p ||
             RisingTileIconEffect.field_i != null) {
             stackIn_103_0 = -6;
@@ -438,7 +438,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 RemoveDefeatedCreatureEffect.a(var3, 3100);
                 break;
               case 6:
-                FridgeGridCell.a((byte) 116);
+                FridgeGridCell.readLeaderboardResponse((byte) 116);
                 break;
               case 5:
                 NetworkArchiveRequest.h(-63);
@@ -655,7 +655,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (var2 == 0 ||
           var2 == 1) {
           if (SocketArchiveNetworkClient.field_p[1]) {
-            kda.a(-85, 2);
+            kda.sendQueuedByteAndShortPackets(-85, 2);
           }
           if (SocketArchiveNetworkClient.field_p[2]) {
             BoardChangeAnimation.a(3, 1);

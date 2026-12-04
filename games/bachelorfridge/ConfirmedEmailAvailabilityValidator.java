@@ -53,7 +53,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (!param0.equals(this.field_g)) {
             var3 = HazmatAnimation.b(-26869, param0);
             if (!var3.hasValidationResponse(false)) {
-              stackIn_10_0 = ji.field_f;
+              stackIn_10_0 = IntegerValueNode.field_f;
               return stackIn_10_0;
             }
             this.field_g = param0;

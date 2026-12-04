@@ -203,7 +203,7 @@ class TextInputWidget extends InteractiveWidget {
           if (!(this.renderer instanceof WidgetMetrics)) {
             return false;
           }
-          var8_int = ((WidgetMetrics) ((Object) this.renderer)).findTextOffsetAtScreenPosition((UiWidget) (this), gd.field_m, param2, param4, CreatureProfileDialog.field_p, (byte) -86);
+          var8_int = ((WidgetMetrics) ((Object) this.renderer)).findTextOffsetAtScreenPosition((UiWidget) (this), PointerYAndBoardTileState.field_m, param2, param4, CreatureProfileDialog.field_p, (byte) -86);
           stackIn_5_1 = true;
           if (-1 != var8_int) {
             stackIn_6_2 = var8_int;
@@ -401,7 +401,7 @@ class TextInputWidget extends InteractiveWidget {
           }
           if (this.renderer instanceof WidgetMetrics) {
             var7 = (WidgetMetrics) ((Object) this.renderer);
-            var6 = var7.findTextOffsetAtScreenPosition((UiWidget) (this), gd.field_m, param0, param1, CreatureProfileDialog.field_p, (byte) -85);
+            var6 = var7.findTextOffsetAtScreenPosition((UiWidget) (this), PointerYAndBoardTileState.field_m, param0, param1, CreatureProfileDialog.field_p, (byte) -85);
             if (-1 != var6) {
               if (this.field_L &&
                 this.field_J > var6 &&

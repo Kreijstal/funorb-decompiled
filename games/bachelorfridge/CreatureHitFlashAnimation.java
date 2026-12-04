@@ -72,7 +72,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
           stackIn_36_0 = DisableMoveSlotEffect.field_i;
           stackIn_37_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_36_0).drawComponentTree(stackIn_37_1, 7802);
-          stackIn_40_0 = ho.field_g;
+          stackIn_40_0 = CreatureFoodSlotEntry.field_g;
           stackIn_41_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_40_0).drawComponentTree(stackIn_41_1, 7802);
         } else {
@@ -83,7 +83,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
             stackIn_21_0 = DisableMoveSlotEffect.field_i;
             stackIn_22_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
             ((UiComponent) (Object) stackIn_21_0).drawComponentTree(stackIn_22_1, 7802);
-            stackIn_25_0 = ho.field_g;
+            stackIn_25_0 = CreatureFoodSlotEntry.field_g;
             stackIn_26_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
             ((UiComponent) (Object) stackIn_25_0).drawComponentTree(stackIn_26_1, 7802);
             db.restoreRasterState(122);

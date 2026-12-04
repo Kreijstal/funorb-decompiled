@@ -89,7 +89,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(gd.field_m, CreatureProfileDialog.field_p, 0, param0, param1) ? 1 : 0;
+          var5_int = this.containsPointer(PointerYAndBoardTileState.field_m, CreatureProfileDialog.field_p, 0, param0, param1) ? 1 : 0;
           if ((this.mouseOver ? 1 : 0) != var5_int) {
             stackIn_4_1 = (var5_int != 0);
             this.mouseOver = stackIn_4_1;
@@ -136,7 +136,7 @@ class UiWidget extends IntrusiveNode {
             if (param3 != 6381) {
               this.draw((byte) -90, -84, 109, 31);
             }
-            ji.a(param3 - 6496, this.getTooltip((byte) 16));
+            IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
             return param0;
           }
           if (lf.field_c == 0) {
@@ -144,7 +144,7 @@ class UiWidget extends IntrusiveNode {
             if (param3 != 6381) {
               this.draw((byte) -90, -84, 109, 31);
             }
-            ji.a(param3 - 6496, this.getTooltip((byte) 16));
+            IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
             return param0;
           }
           this.blur(31);
@@ -153,18 +153,18 @@ class UiWidget extends IntrusiveNode {
             if (param3 != 6381) {
               this.draw((byte) -90, -84, 109, 31);
             }
-            ji.a(param3 - 6496, this.getTooltip((byte) 16));
+            IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
             return param0;
           }
         }
         if (0 != vc.field_a &&
           var5 != 0) {
-          this.handleWheel(gd.field_m, 13, CreatureProfileDialog.field_p, vc.field_a, param2, this, param1);
+          this.handleWheel(PointerYAndBoardTileState.field_m, 13, CreatureProfileDialog.field_p, vc.field_a, param2, this, param1);
         }
         if (0 == lf.field_c) {
           if (LevitateEvent.field_t == 0 &&
             FullHealAnimation.field_y != 0) {
-            this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
+            this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, PointerYAndBoardTileState.field_m, param2);
             var8 = WrappedAngleInterpolator.field_b;
             if (var8 != null) {
               if (var8.listener instanceof WidgetDropListener) {
@@ -179,7 +179,7 @@ class UiWidget extends IntrusiveNode {
             if (var7 == 0) {
               if (LevitateEvent.field_t == 0 &&
                 FullHealAnimation.field_y != 0) {
-                this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
+                this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, PointerYAndBoardTileState.field_m, param2);
                 var9 = WrappedAngleInterpolator.field_b;
                 if (var9 != null) {
                   if (var9.listener instanceof WidgetDropListener) {
@@ -190,7 +190,7 @@ class UiWidget extends IntrusiveNode {
                   if (param3 != 6381) {
                     this.draw((byte) -90, -84, 109, 31);
                   }
-                  ji.a(param3 - 6496, this.getTooltip((byte) 16));
+                  IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
                   return param0;
                 }
               }
@@ -198,7 +198,7 @@ class UiWidget extends IntrusiveNode {
               if (param3 != 6381) {
                 this.draw((byte) -90, -84, 109, 31);
               }
-              ji.a(param3 - 6496, this.getTooltip((byte) 16));
+              IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
               return param0;
             }
           }
@@ -206,7 +206,7 @@ class UiWidget extends IntrusiveNode {
             this.blur(param3 - 6350);
             if (LevitateEvent.field_t == 0 &&
               FullHealAnimation.field_y != 0) {
-              this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
+              this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, PointerYAndBoardTileState.field_m, param2);
               var11 = WrappedAngleInterpolator.field_b;
               if (var11 != null) {
                 if (var11.listener instanceof WidgetDropListener) {
@@ -217,14 +217,14 @@ class UiWidget extends IntrusiveNode {
                 if (param3 != 6381) {
                   this.draw((byte) -90, -84, 109, 31);
                 }
-                ji.a(param3 - 6496, this.getTooltip((byte) 16));
+                IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
                 return param0;
               }
             }
           } else {
             if (LevitateEvent.field_t == 0 &&
               FullHealAnimation.field_y != 0) {
-              this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
+              this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, PointerYAndBoardTileState.field_m, param2);
               var10 = WrappedAngleInterpolator.field_b;
               if (var10 != null) {
                 if (var10.listener instanceof WidgetDropListener) {
@@ -235,7 +235,7 @@ class UiWidget extends IntrusiveNode {
                 if (param3 != 6381) {
                   this.draw((byte) -90, -84, 109, 31);
                 }
-                ji.a(param3 - 6496, this.getTooltip((byte) 16));
+                IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
                 return param0;
               }
             }
@@ -245,7 +245,7 @@ class UiWidget extends IntrusiveNode {
         if (param3 != 6381) {
           this.draw((byte) -90, -84, 109, 31);
         }
-        ji.a(param3 - 6496, this.getTooltip((byte) 16));
+        IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
         return param0;
     }
 

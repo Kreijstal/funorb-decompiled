@@ -87,13 +87,13 @@ final class FishRainAnimation extends EventAnimation {
         int var3;
         int var4;
         int var5;
-        gf var6;
+        TileSpriteParticleAnimation var6;
         int var7;
         BattleState var8;
         int var3Lifetime1;
         int var4Lifetime1;
         int var5Lifetime1;
-        gf var6Lifetime1;
+        TileSpriteParticleAnimation var6Lifetime1;
         var7 = BachelorFridge.field_y;
         var8 = this.screen.field_h;
         if (param0 == -1) {
@@ -105,7 +105,7 @@ final class FishRainAnimation extends EventAnimation {
               var4 < var8.width &&
               var5 >= 0 &&
               var8.height > var5) {
-              var6 = new gf(this.screen, var4, var5);
+              var6 = new TileSpriteParticleAnimation(this.screen, var4, var5);
               ((TileEffect) ((Object) var6)).attachTileEffect(0);
             }
           }
@@ -120,7 +120,7 @@ final class FishRainAnimation extends EventAnimation {
             var4Lifetime1 < var8.width &&
             var5Lifetime1 >= 0 &&
             var8.height > var5Lifetime1) {
-            var6Lifetime1 = new gf(this.screen, var4Lifetime1, var5Lifetime1);
+            var6Lifetime1 = new TileSpriteParticleAnimation(this.screen, var4Lifetime1, var5Lifetime1);
             ((TileEffect) ((Object) var6Lifetime1)).attachTileEffect(0);
           }
         }

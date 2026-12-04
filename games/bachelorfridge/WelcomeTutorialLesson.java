@@ -7,7 +7,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
     static int[] field_m;
     static IndexedSprite field_n;
 
-    public static void d(byte param0) {
+    public static void clearWelcomeLessonResources(byte param0) {
         field_l = null;
         field_o = null;
         field_m = null;
@@ -88,7 +88,7 @@ final class WelcomeTutorialLesson extends TutorialLesson {
         int var2 = BachelorFridge.field_y;
         try {
           if (param0 > -85) {
-            WelcomeTutorialLesson.d((byte) -63);
+            WelcomeTutorialLesson.clearWelcomeLessonResources((byte) -63);
           }
           if (FoodBasketWidgetState.field_b.children != null) {
             var1 = (FoodBasketIconWidget) (FoodBasketWidgetState.field_b.children.beginForward((byte) 90));

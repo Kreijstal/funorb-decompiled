@@ -84,7 +84,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetAction
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_F[var4_int] = PacketBuffer.a((CharSequence) ((Object) param0[var4_int]), 7995).replace(' ', ' ');
             }
-            var4 = new LinkWidgetRenderer(jca.field_a, 0, 1);
+            var4 = new LinkWidgetRenderer(InterfaceFontState.field_a, 0, 1);
             this.field_E = new InteractiveWidget[1 + var3_int];
             for (var5 = 0; var3_int > var5; var5++) {
               this.field_E[var5] = new InteractiveWidget(this.field_F[var5], (WidgetListener) (this));
@@ -132,7 +132,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetAction
           return;
         }
         int var6 = -102 / ((-20 - param0) / 54);
-        BitmapFont var5 = jca.field_a;
+        BitmapFont var5 = InterfaceFontState.field_a;
         if (this.field_F == null) {
           return;
         }

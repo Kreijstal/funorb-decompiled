@@ -40,8 +40,8 @@ final class TileEffectAnimation extends AnimationNode {
         int var6 = 0;
         String var7 = null;
         try {
-          ImageProducerRasterBuffer.field_i[0] = ia.field_k.nextInt();
-          ImageProducerRasterBuffer.field_i[1] = ia.field_k.nextInt();
+          ImageProducerRasterBuffer.field_i[0] = TimedCreatureActionAnimation.field_k.nextInt();
+          ImageProducerRasterBuffer.field_i[1] = TimedCreatureActionAnimation.field_k.nextInt();
           ProxySocketConnector.field_g.position = param1;
           ImageProducerRasterBuffer.field_i[3] = (int)IconButtonMenuScreen.field_j;
           ImageProducerRasterBuffer.field_i[2] = (int)(IconButtonMenuScreen.field_j >> 32);
@@ -72,7 +72,7 @@ final class TileEffectAnimation extends AnimationNode {
           if (param3) {
             var6 = var6 | 8;
           }
-          if (ij.field_m != null) {
+          if (LoginExtraTextState.field_m != null) {
             var6 = var6 | 16;
           }
           StandardContentDialog.field_fb.writeByte(var6, 0);
@@ -81,8 +81,8 @@ final class TileEffectAnimation extends AnimationNode {
             var7 = "";
           }
           StandardContentDialog.field_fb.writeString((byte) -50, var7);
-          if (null != ij.field_m) {
-            StandardContentDialog.field_fb.writePrefixedString(ij.field_m, 86);
+          if (null != LoginExtraTextState.field_m) {
+            StandardContentDialog.field_fb.writePrefixedString(LoginExtraTextState.field_m, 86);
           }
           WidgetStyle.writeEncryptedAccountRequest(SlowAllEvent.field_q, (byte) -126, StandardContentDialog.field_fb, ProxySocketConnector.field_g, SuperSpeedSpecial.field_p);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var5_int);

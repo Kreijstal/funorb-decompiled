@@ -14,7 +14,7 @@ final class ShieldSpecial extends SpecialOrder {
 
     final static void b(int param0) {
         CreatureType.field_n = CreatureType.field_n + 1;
-        DefaultWidgetRenderer.a(8, CreatureType.field_n);
+        DefaultWidgetRenderer.setFridgeTutorialProgress(8, CreatureType.field_n);
         if (param0 != 23621) {
           return;
         }

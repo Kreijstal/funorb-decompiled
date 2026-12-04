@@ -84,8 +84,8 @@ final class TextLinkRegion extends IntrusiveNode {
             DisableAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 106, "menu_text");
             BacteriumHorizontalSlideAnimation.field_o = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, -115, "button_frame");
             PizzaArenaTheme.field_h = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 113, "arrow");
-            ShuffleEvent.field_q = (BitmapFont) ((Object) ClamsSpecial.a("large_font", MembershipBenefitsArchiveState.field_l, -58, "benefits", TBomberEvent.field_s));
-            MidiNoteMask.field_f = (BitmapFont) ((Object) ClamsSpecial.a("small_font", MembershipBenefitsArchiveState.field_l, 117, "benefits", TBomberEvent.field_s));
+            ShuffleEvent.field_q = (BitmapFont) ((Object) ClamsSpecial.loadNamedArchiveResource("large_font", MembershipBenefitsArchiveState.field_l, -58, "benefits", TBomberEvent.field_s));
+            MidiNoteMask.field_f = (BitmapFont) ((Object) ClamsSpecial.loadNamedArchiveResource("small_font", MembershipBenefitsArchiveState.field_l, 117, "benefits", TBomberEvent.field_s));
             var27 = SoftwareRasterizer.field_e;
             var2 = SoftwareRasterizer.field_i;
             var3 = SoftwareRasterizer.field_c;
@@ -186,11 +186,11 @@ final class TextLinkRegion extends IntrusiveNode {
             sb.a(0, 3, var9, var9.field_o, 0, var9.field_n, 1, 89);
             BuffVendorAnimation.field_B.bindAsRenderTarget();
             var9.draw(0, 0);
-            is.field_c = new Sprite(640, 480);
-            is.field_c.bindAsRenderTarget();
+            LoadingBackdropAndFoodLabels.field_c = new Sprite(640, 480);
+            LoadingBackdropAndFoodLabels.field_c.bindAsRenderTarget();
             BuffVendorAnimation.field_B.drawRotated(MembershipBenefitsArchiveState.field_m + (BuffVendorAnimation.field_B.field_n >> 1), ArchiveRequest.field_p + (BuffVendorAnimation.field_B.field_o >> 1), IterableDualLinkDeque.field_b, 4096);
             BuffVendorAnimation.field_B = null;
-            is.field_c.trimTransparentBorders();
+            LoadingBackdropAndFoodLabels.field_c.trimTransparentBorders();
             SoftwareRasterizer.setTarget(var28, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
           }
@@ -243,8 +243,8 @@ final class TextLinkRegion extends IntrusiveNode {
             ColoredTilePulseEffect.field_j.draw(0, 0);
           }
           BagpipeAnimation.field_x.draw(0, 0);
-          if (is.field_c != null) {
-            is.field_c.draw(0, 0);
+          if (LoadingBackdropAndFoodLabels.field_c != null) {
+            LoadingBackdropAndFoodLabels.field_c.draw(0, 0);
           }
           if (HomingMissileAnimation.field_E != null &&
             null != BacteriumHorizontalSlideAnimation.field_o) {
@@ -261,7 +261,7 @@ final class TextLinkRegion extends IntrusiveNode {
             } else {
               stackIn_51_2 = 3;
             }
-            var2Lifetime4 = (stackIn_50_0 * iw.a(stackIn_50_1 << stackIn_51_2, 2047) >> 16) + 40;
+            var2Lifetime4 = (stackIn_50_0 * iw.lookupWrappedSine(stackIn_50_1 << stackIn_51_2, 2047) >> 16) + 40;
             if (0 < var2Lifetime4) {
               HomingMissileAnimation.field_E.drawAdditive(230, 389, var2Lifetime4);
               HomingMissileAnimation.field_E.drawAdditive(232, 389, var2Lifetime4);
@@ -295,9 +295,9 @@ final class TextLinkRegion extends IntrusiveNode {
             var1_int = -(PizzaArenaTheme.field_h.field_o / 2) + 357;
             PizzaArenaTheme.field_h.draw(-PizzaArenaTheme.field_h.field_n + 269, var1_int);
             vs.field_b.draw(586, var1_int);
-            if (gd.field_m > var1_int &&
-              gd.field_m < var1_int + PizzaArenaTheme.field_h.field_p) {
-              var2Lifetime5 = (iw.a(InvincibleEvent.field_s << 4, 2047) * 40 >> 16) + 40;
+            if (PointerYAndBoardTileState.field_m > var1_int &&
+              PointerYAndBoardTileState.field_m < var1_int + PizzaArenaTheme.field_h.field_p) {
+              var2Lifetime5 = (iw.lookupWrappedSine(InvincibleEvent.field_s << 4, 2047) * 40 >> 16) + 40;
               if (var2Lifetime5 > 0) {
                 if (-PizzaArenaTheme.field_h.field_q + 269 < CreatureProfileDialog.field_p &&
                   CreatureProfileDialog.field_p < 269) {

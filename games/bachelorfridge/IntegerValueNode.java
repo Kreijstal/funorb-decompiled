@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ji extends IntrusiveNode {
+final class IntegerValueNode extends IntrusiveNode {
     int field_h;
     static int[] field_i;
     static String field_g;
@@ -19,12 +19,12 @@ final class ji extends IntrusiveNode {
         var3 = BachelorFridge.field_y;
         try {
           if (param0 >= -87) {
-            ji.releaseStatics(-69);
+            IntegerValueNode.releaseStatics(-69);
           }
           if (ld.field_n == -1 &&
             StripeOperator.field_o == -1) {
             ld.field_n = CreatureProfileDialog.field_p;
-            StripeOperator.field_o = gd.field_m;
+            StripeOperator.field_o = PointerYAndBoardTileState.field_m;
           }
           boolean decompiledFrameRemainder0 = true;
           MoveEvent.field_o = MoveEvent.field_o + 1;
@@ -98,11 +98,11 @@ final class ji extends IntrusiveNode {
         }
     }
 
-    ji(int param0) {
+    IntegerValueNode(int param0) {
         this.field_h = param0;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void refreshLobbyInputWidgets(boolean param0, int param1) {
         if (param1 >= 40) {
           jna.a(true, param0);
           StripeOperator.a((byte) -91, param0);
@@ -117,7 +117,7 @@ final class ji extends IntrusiveNode {
         field_f = null;
         field_g = null;
         if (param0 < 10) {
-          ji.releaseStatics(111);
+          IntegerValueNode.releaseStatics(111);
           field_i = null;
           return;
         }

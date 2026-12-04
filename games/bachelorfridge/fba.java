@@ -18,12 +18,12 @@ final class fba {
         InvincibleEvent.field_s = 0;
         if (param1 < -41) {
           ClearPendingPetAttackEffect.field_i = new MenuSelectionState(2);
-          ClearPendingPetAttackEffect.field_i.initializeMenuSelection(param0, 91, wja.a(gd.field_m, CreatureProfileDialog.field_p, false), -1);
+          ClearPendingPetAttackEffect.field_i.initializeMenuSelection(param0, 91, wja.a(PointerYAndBoardTileState.field_m, CreatureProfileDialog.field_p, false), -1);
           return;
         }
         field_a = (IndexedSprite) null;
         ClearPendingPetAttackEffect.field_i = new MenuSelectionState(2);
-        ClearPendingPetAttackEffect.field_i.initializeMenuSelection(param0, 91, wja.a(gd.field_m, CreatureProfileDialog.field_p, false), -1);
+        ClearPendingPetAttackEffect.field_i.initializeMenuSelection(param0, 91, wja.a(PointerYAndBoardTileState.field_m, CreatureProfileDialog.field_p, false), -1);
     }
 
     static {

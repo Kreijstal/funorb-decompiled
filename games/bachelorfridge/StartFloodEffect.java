@@ -341,7 +341,7 @@ final class StartFloodEffect extends EventEffect {
           if (2 == BoardChangeAnimation.field_j) {
             ShoppingBagTutorialLesson.field_o.initializeMenuSelection(param2, 46, -1, -1);
           } else {
-            ShoppingBagTutorialLesson.field_o.initializeMenuSelection(param2, 90, SetFriendlyEffect.a(CreatureProfileDialog.field_p, gd.field_m, param1 ^ -128), 0);
+            ShoppingBagTutorialLesson.field_o.initializeMenuSelection(param2, 90, SetFriendlyEffect.a(CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m, param1 ^ -128), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -159,7 +159,7 @@ final class GreenTileParticleEffect extends TileEffect {
             this.field_g.addLast(var9, true);
           }
         }
-        CurvePoint.a(this.field_g, this.field_f, this.field_e.field_h.field_w, 75);
+        CurvePoint.advanceFoodParticleMotion(this.field_g, this.field_f, this.field_e.field_h.field_w, 75);
         if (param0 < 21) {
           var11 = (java.awt.Canvas) null;
           GreenTileParticleEffect.a(101, (java.awt.Canvas) null, false);

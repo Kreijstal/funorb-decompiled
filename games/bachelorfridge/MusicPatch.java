@@ -111,7 +111,7 @@ final class MusicPatch extends IntrusiveNode {
         String var2 = TextInputWidget.field_E[param1][6];
         var2 = var2.toLowerCase();
         var2 = var2.trim();
-        ji var3 = (ji) (PizzaArenaTheme.field_i.get(true, (long)var2.hashCode()));
+        IntegerValueNode var3 = (IntegerValueNode) (PizzaArenaTheme.field_i.get(true, (long)var2.hashCode()));
         return var3.field_h;
     }
 
@@ -514,7 +514,7 @@ final class MusicPatch extends IntrusiveNode {
               var31 = var15[var29Lifetime3Lifetime1 + 1];
               var32 = (var30 - var27Lifetime6Lifetime1) / 2 + var28 * (var30 - var27Lifetime6Lifetime1);
               for (var33 = var27Lifetime6Lifetime1; var33 < var30; var33++) {
-                var34 = gd.floorDivide(var30 - var27Lifetime6Lifetime1, false, var32);
+                var34 = PointerYAndBoardTileState.floorDivide(var30 - var27Lifetime6Lifetime1, false, var32);
                 this.field_i[var33] = (byte)(var34 * this.field_i[var33] + 32 >> 6);
                 var32 = var32 + (var31 - var28);
               }
@@ -554,7 +554,7 @@ final class MusicPatch extends IntrusiveNode {
               var37 = var27Lifetime7Lifetime1;
               var33Lifetime1 = var37;
               while (var30Lifetime1Lifetime1 > var37) {
-                var34Lifetime1 = gd.floorDivide(-var27Lifetime7Lifetime1 + var30Lifetime1Lifetime1, false, var32Lifetime1);
+                var34Lifetime1 = PointerYAndBoardTileState.floorDivide(-var27Lifetime7Lifetime1 + var30Lifetime1Lifetime1, false, var32Lifetime1);
                 var35 = (255 & this.field_f[var37]) + var34Lifetime1;
                 if (var35 < 0) {
                   var35 = 0;

@@ -33,15 +33,15 @@ final class HighlightedFoodIcons {
         try {
           var1 = null;
           var2 = null;
-          if (gk.field_d == 0 &&
+          if (ChatComposerState.field_d == 0 &&
             null != EffectBatch.field_n) {
-            var2 = iu.field_l;
+            var2 = IndexedBattleSoundAction.field_l;
           }
           if (param0 != 2) {
             field_a = (Sprite[]) null;
           }
-          if (gk.field_d == 2 &&
-            !hv.a(-19229)) {
+          if (ChatComposerState.field_d == 2 &&
+            !hv.canUsePrivateChat(-19229)) {
             if (!BirthDateValidator.a(3, MoveEvent.field_s)) {
               var2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, ResetSpecial.field_r);
               if (var10 != 0) {
@@ -67,7 +67,7 @@ final class HighlightedFoodIcons {
             var3 = DisplacementOperator.prefixChatRankIcon(-123, var3);
             var4 = "";
             var5 = "|";
-            var6 = gk.field_d;
+            var6 = ChatComposerState.field_d;
             var7 = 0;
             if (var6 == 2) {
               var4 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, iia.field_q);

@@ -180,7 +180,7 @@ class GameMenuScreen {
             return CreatureTableEntry.field_d;
           }
           if (DirectionalCreatureParticleSweep.field_o == 0 ||
-            kaa.field_m == 0) {
+            ClientModeAndKeyboardState.field_m == 0) {
             return DefaultWidgetRenderer.field_e;
           }
           return pga.field_a;
@@ -462,9 +462,9 @@ class GameMenuScreen {
           this.field_b == 2 ||
           this.field_b == 4) {
           var2 = 255;
-          if (~OhNoEvent.field_s != ~kaa.field_m) {
+          if (~OhNoEvent.field_s != ~ClientModeAndKeyboardState.field_m) {
             var2 = SplitAnimation.field_v * 255 / 32;
-            if (~this.field_b != ~kaa.field_m) {
+            if (~this.field_b != ~ClientModeAndKeyboardState.field_m) {
               var2 = -var2 + 255;
             }
           }
@@ -717,7 +717,7 @@ class GameMenuScreen {
               if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
                 stackIn_95_0 = (!AttackUpAllAnimation.isAccountBackActionPending(param0 - 29881)) ? 1 : 0;
                 var6Lifetime3 = stackIn_95_0;
-                LoginBufferAndProfileNoticeState.configureProfileSignInNotice(8, param2, 6106, LinkTextWidget.field_D, LinkTextWidget.field_D.field_B + LinkTextWidget.field_D.field_v, he.field_n, LinkTextWidget.field_D.field_v, true, (Sprite[]) null, 8, 240, 320, (Sprite[]) null, var6Lifetime3, 2);
+                LoginBufferAndProfileNoticeState.configureProfileSignInNotice(8, param2, 6106, LinkTextWidget.field_D, LinkTextWidget.field_D.field_B + LinkTextWidget.field_D.field_v, MultiplayerAccessMessages.field_n, LinkTextWidget.field_D.field_v, true, (Sprite[]) null, 8, 240, 320, (Sprite[]) null, var6Lifetime3, 2);
                 if (var9 == 0) {
                   break regionExit2;
                 }
@@ -980,7 +980,7 @@ class GameMenuScreen {
               if (this.field_e.isLeftKey(-27) &&
                 AnimatedSpriteParticle.field_u > 0) {
                 var5 = 1;
-                gb.a(-9372);
+                QueuedByteAndShortPacket.decreaseSoundEffectVolume(-9372);
               }
               if (this.field_e.isRightKey((byte) -73) &&
                 256 > AnimatedSpriteParticle.field_u) {
@@ -1366,22 +1366,22 @@ class GameMenuScreen {
         boolean decompiledFrameRemainder0 = true;
         if (param1 == 8) {
           if (DirectionalCreatureParticleSweep.field_o == 0 ||
-            kaa.field_m == 0 ||
+            ClientModeAndKeyboardState.field_m == 0 ||
             11 == DirectionalCreatureParticleSweep.field_o ||
-            kaa.field_m == 11) {
+            ClientModeAndKeyboardState.field_m == 11) {
             var3 = ArenaBoardLayout.field_k[7];
             decompiledFrameRemainder0 = (var4 != 0);
           }
           if (decompiledFrameRemainder0) {
             if (1 != DirectionalCreatureParticleSweep.field_o &&
-              kaa.field_m != 1) {
+              ClientModeAndKeyboardState.field_m != 1) {
               if (2 != DirectionalCreatureParticleSweep.field_o &&
-                kaa.field_m != 2 &&
+                ClientModeAndKeyboardState.field_m != 2 &&
                 DirectionalCreatureParticleSweep.field_o != 3 &&
-                kaa.field_m != 3 &&
+                ClientModeAndKeyboardState.field_m != 3 &&
                 4 != DirectionalCreatureParticleSweep.field_o &&
-                kaa.field_m != 4) {
-                if (~kaa.field_m == ~DirectionalCreatureParticleSweep.field_o) {
+                ClientModeAndKeyboardState.field_m != 4) {
+                if (~ClientModeAndKeyboardState.field_m == ~DirectionalCreatureParticleSweep.field_o) {
                   var3 = ArenaBoardLayout.field_k[7];
                   if (var4 != 0) {
                     var3 = MassPoisonSpecial.field_t;
@@ -1463,7 +1463,7 @@ class GameMenuScreen {
         boolean decompiledFrameRemainder0 = true;
         var3 = stackIn_8_0;
         if (!this.field_e.isPointerPressed(0)) {
-          if (gf.field_k == 96) {
+          if (TileSpriteParticleAnimation.field_k == 96) {
             if (this.field_e.field_g <= var2) {
               this.field_e.setKeyboardSelection(114, var3);
               if (var4 != 0) {
@@ -1473,7 +1473,7 @@ class GameMenuScreen {
               this.field_e.setKeyboardSelection(param0 ^ 56, -1 + this.field_e.field_g);
             }
           }
-          if (97 != gf.field_k) {
+          if (97 != TileSpriteParticleAnimation.field_k) {
             this.field_e.resetSelectionEvents(true);
             decompiledFrameRemainder0 = false;
           }
@@ -1582,7 +1582,7 @@ class GameMenuScreen {
           if (param0 != 0 &&
             param0 != 2) {
             if (DirectionalCreatureParticleSweep.field_o != 0 &&
-              kaa.field_m != 0) {
+              ClientModeAndKeyboardState.field_m != 0) {
               return this.getButtonLeft(param0, true) + 150;
             }
             return 60 + this.getButtonLeft(param0, true);
@@ -1702,10 +1702,10 @@ class GameMenuScreen {
         }
         if (!SliderTickRenderer.field_h &&
           !WeightedObjectCache.field_a &&
-          ~this.field_b == ~kaa.field_m) {
+          ~this.field_b == ~ClientModeAndKeyboardState.field_m) {
           while (true) {
-            if (kaa.pollKeyboardSnapshotEvent(127)) {
-              if (13 == gf.field_k) {
+            if (ClientModeAndKeyboardState.pollKeyboardSnapshotEvent(127)) {
+              if (13 == TileSpriteParticleAnimation.field_k) {
                 if (this.field_b == 3) {
                   continue;
                 }
@@ -1713,7 +1713,7 @@ class GameMenuScreen {
                   2 != this.field_b &&
                   this.field_b != 4 &&
                   this.field_b != 13 ||
-                  (kaa.field_m == 0 ||
+                  (ClientModeAndKeyboardState.field_m == 0 ||
                   OhNoEvent.field_s == 0 ||
                   OhNoEvent.field_s == 7 ||
                   OhNoEvent.field_s == 8 ||
@@ -1758,7 +1758,7 @@ class GameMenuScreen {
                 continue;
               }
             } else {
-              this.field_e.updatePointerSelection(this.findMenuButtonAtPoint(false, PointerXState.field_a, QuickChatCategoryDefinition.field_r), -128, this.findMenuButtonAtPoint(false, CreatureProfileDialog.field_p, gd.field_m));
+              this.field_e.updatePointerSelection(this.findMenuButtonAtPoint(false, PointerXState.field_a, QuickChatCategoryDefinition.field_r), -128, this.findMenuButtonAtPoint(false, CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m));
             }
             if (-1 == this.field_e.field_g) {
               break;
@@ -1964,7 +1964,7 @@ class GameMenuScreen {
     private final void handleHelpPageSelectionKeys(boolean param0) {
         int var3;
         var3 = BachelorFridge.field_y;
-        if (gf.field_k == 96) {
+        if (TileSpriteParticleAnimation.field_k == 96) {
           if (this.field_e.field_g <= 0) {
             this.field_e.setKeyboardSelection(105, 1);
             if ((var3 != 0) &&
@@ -1977,7 +1977,7 @@ class GameMenuScreen {
             }
           }
         }
-        if (97 == gf.field_k) {
+        if (97 == TileSpriteParticleAnimation.field_k) {
           if (this.field_e.field_g != 1) {
             if (this.field_e.field_g != 2) {
               this.field_e.setKeyboardSelection(109, 1);
@@ -1989,7 +1989,7 @@ class GameMenuScreen {
             this.field_e.setKeyboardSelection(106, 0);
           }
         }
-        if (gf.field_k == 99) {
+        if (TileSpriteParticleAnimation.field_k == 99) {
           if (this.field_e.field_g >= 0 &&
             this.field_e.field_g <= 1) {
             this.field_e.setKeyboardSelection(89, 2);
@@ -2000,7 +2000,7 @@ class GameMenuScreen {
             this.field_e.setKeyboardSelection(108, ClearCreatureStatusEffect.field_i);
           }
         }
-        if (98 == gf.field_k) {
+        if (98 == TileSpriteParticleAnimation.field_k) {
           if (this.field_e.field_g != 2) {
             this.field_e.setKeyboardSelection(91, 2);
             if (var3 != 0) {
@@ -2021,7 +2021,7 @@ class GameMenuScreen {
         if (this.field_e.field_g != -1) {
           var3 = this.field_e.field_g;
         }
-        this.field_e.initializeMenuSelection(param0, 115, this.findMenuButtonAtPoint(false, CreatureProfileDialog.field_p, gd.field_m), var3);
+        this.field_e.initializeMenuSelection(param0, 115, this.findMenuButtonAtPoint(false, CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m), var3);
         LevitateEvent.field_q = ResourceArchive.field_b;
         if (param1 != 32) {
           this.drawCreatureSkillsHelp((byte) -76);
@@ -2099,9 +2099,9 @@ class GameMenuScreen {
         }
         if (OhNoEvent.field_s == 0 ||
           OhNoEvent.field_s == 15 ||
-          kaa.field_m == 0 ||
-          kaa.field_m == 15 ||
-          kaa.field_m == 10) {
+          ClientModeAndKeyboardState.field_m == 0 ||
+          ClientModeAndKeyboardState.field_m == 15 ||
+          ClientModeAndKeyboardState.field_m == 10) {
           this.drawMenuBackground(-12988);
         }
         this.drawMenuTransitionHeader(25428);

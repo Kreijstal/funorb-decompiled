@@ -2,8 +2,8 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class CreatureDetailsPanel {
-    private jj field_a;
-    private jj[] field_e;
+    private IndexedGameOptionWidget field_a;
+    private IndexedGameOptionWidget[] field_e;
     private CreatureActor field_f;
     static IndexedSprite field_g;
     private BattleScreen field_c;
@@ -113,7 +113,7 @@ final class CreatureDetailsPanel {
               var1_int = var1_int + um.field_d;
             }
             if (var4 < 0) {
-              CreaturePoseAnimation.field_o.drawText(var6, var8Lifetime1, gaa.field_k + var1_int, var5, -1);
+              CreaturePoseAnimation.field_o.drawText(var6, var8Lifetime1, CreatureRemovalConfirmationDialog.field_k + var1_int, var5, -1);
               var1_int = var1_int + FlyAnimation.field_z;
             } else {
               CachedArchiveSource.field_f.drawText(var6, var8Lifetime1, var1_int + JaggrabDownloader.field_f, var5, -1);
@@ -135,7 +135,7 @@ final class CreatureDetailsPanel {
         try {
           this.field_f = param1;
           if (param0 != 0) {
-            this.field_a = (jj) null;
+            this.field_a = (IndexedGameOptionWidget) null;
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pfa.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -146,14 +146,14 @@ final class CreatureDetailsPanel {
         int var3_int = 0;
         int var2;
         int var5;
-        jj var3;
+        IndexedGameOptionWidget var3;
         UiComponent var4;
         var5 = BachelorFridge.field_y;
-        this.field_e = new jj[this.field_f.field_s.field_m.length];
+        this.field_e = new IndexedGameOptionWidget[this.field_f.field_s.field_m.length];
         var2 = 0;
         for (var3_int = 0; this.field_e.length > var3_int; var3_int++) {
           if (this.field_f.field_s.field_m[var3_int] != -1) {
-            this.field_e[var2] = new jj(this.field_f.field_s.field_o.field_g.field_b[this.field_f.field_s.field_m[var3_int]]);
+            this.field_e[var2] = new IndexedGameOptionWidget(this.field_f.field_s.field_o.field_g.field_b[this.field_f.field_s.field_m[var3_int]]);
             this.field_e[var2].field_kb = var3_int * 46 + 287;
             this.field_e[var2].field_rb = 306;
             this.field_e[var2].field_sb = 32;
@@ -161,7 +161,7 @@ final class CreatureDetailsPanel {
             var2++;
           }
         }
-        this.field_a = new jj(-1);
+        this.field_a = new IndexedGameOptionWidget(-1);
         this.field_a.field_rb = 254;
         this.field_a.field_kb = 220;
         var3 = this.field_a;
@@ -355,7 +355,7 @@ final class CreatureDetailsPanel {
             var5 = 640;
             var6 = 480;
             var7 = 4 + CreatureProfileDialog.field_p;
-            var8 = gd.field_m + 4;
+            var8 = PointerYAndBoardTileState.field_m + 4;
             ByteArrayPoolSupport.a(this.field_f.field_s.getAttackDamageMultiplier(var15, -5313), var7, var15, (byte) 74, var8, var5, var6);
           }
           var12++;
@@ -366,9 +366,9 @@ final class CreatureDetailsPanel {
           var16 = LobbyActionMenu.field_zb[this.field_f.field_s.statusId].description;
           var5Lifetime1 = CreatureActor.field_h.maxLineWidth(var16, 200) + 10;
           var6Lifetime1 = CreatureActor.field_h.measureWrappedHeight(var16, 200, 0) + (CreatureActor.field_h.field_F << 1);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(CreatureProfileDialog.field_p + 17, 4 + gd.field_m, var5Lifetime1 + 6, var6Lifetime1, 10, 65793, 128);
-          CreatureActor.field_h.drawText(var3, 20 + (CreatureProfileDialog.field_p + 4), 20 + gd.field_m, 0, -1);
-          CreatureActor.field_h.drawParagraph(var16, 4 + (CreatureProfileDialog.field_p + 20), gd.field_m + 24, 200, 200, 0, -1, 0, 0, 0);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(CreatureProfileDialog.field_p + 17, 4 + PointerYAndBoardTileState.field_m, var5Lifetime1 + 6, var6Lifetime1, 10, 65793, 128);
+          CreatureActor.field_h.drawText(var3, 20 + (CreatureProfileDialog.field_p + 4), 20 + PointerYAndBoardTileState.field_m, 0, -1);
+          CreatureActor.field_h.drawParagraph(var16, 4 + (CreatureProfileDialog.field_p + 20), PointerYAndBoardTileState.field_m + 24, 200, 200, 0, -1, 0, 0, 0);
         }
         return;
     }

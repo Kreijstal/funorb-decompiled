@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class iu extends AnimationNode {
+final class IndexedBattleSoundAction extends AnimationNode {
     private int field_k;
     static String field_l;
     private int field_j;
 
-    final static LobbyChatEntry a(int param0, byte param1, int param2, int param3) {
+    final static LobbyChatEntry rebuildChatHistoryRows(int param0, byte param1, int param2, int param3) {
         boolean stackIn_46_0 = false;
         boolean stackIn_68_0 = false;
         boolean stackIn_75_0 = false;
@@ -85,7 +85,7 @@ final class iu extends AnimationNode {
         }
         if (param1 != 114) {
           var14 = (ResourceArchive) null;
-          iu.a(-40, (ResourceArchive) null);
+          IndexedBattleSoundAction.loadFridgeViewBackdrop(-40, (ResourceArchive) null);
           var7Lifetime1 = 0;
           for (var8 = 0; qs.field_n > var8; var8++) {
             var15 = kw.field_k[var8];
@@ -261,15 +261,15 @@ final class iu extends AnimationNode {
         return true;
     }
 
-    public static void e(int param0) {
+    public static void clearRatedMatchChatNotice(int param0) {
         field_l = null;
         if (param0 != -15434) {
           ResourceArchive var2 = (ResourceArchive) null;
-          iu.a(-126, (ResourceArchive) null);
+          IndexedBattleSoundAction.loadFridgeViewBackdrop(-126, (ResourceArchive) null);
         }
     }
 
-    final static void d(int param0) {
+    final static void createFoodListViewport(int param0) {
         mda.field_b.setBounds(100 * FridgeCreature.field_q[BananarangAnimation.field_Q].field_d, 31407, 400, 105, 350);
         if (param0 > 6) {
           RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
@@ -281,24 +281,24 @@ final class iu extends AnimationNode {
         RasterBuffer.field_d.layoutTwoAxisScrollPane(0, 155, false, 19, 298, 20, 406);
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadFridgeViewBackdrop(int param0, ResourceArchive param1) {
         try {
           AdvanceTimedTileStage.field_p = param1.getFileByName((byte) 123, "minimal/fridge-view-bg.jpg", "");
           DirectByteStorage.field_j = new Sprite(AdvanceTimedTileStage.field_p, (java.awt.Component) ((Object) TBomberAnimation.field_y));
           if (param0 != -1638641311) {
-            iu.d(-98);
+            IndexedBattleSoundAction.createFoodListViewport(-98);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iu.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    iu(int param0) {
+    IndexedBattleSoundAction(int param0) {
         this.field_j = 96;
         this.field_k = param0;
     }
 
-    iu(int param0, int param1) {
+    IndexedBattleSoundAction(int param0, int param1) {
         this.field_j = param1;
         this.field_k = param0;
     }

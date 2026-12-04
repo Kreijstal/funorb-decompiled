@@ -161,7 +161,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            DefaultWidgetRenderer.a(109, -23);
+            DefaultWidgetRenderer.setFridgeTutorialProgress(109, -23);
           }
           if (param0.field_j == null) {
             param0.field_j = (TextLayout) ((Object) new RichTextLayout());
@@ -412,7 +412,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
         }
     }
 
-    final static void b(int param0) {
+    final static void registerBoardTileDefinitions(int param0) {
         NanoGameClock.registerBoardTileType(0, (byte) -101, -1, false, false, 0);
         NanoGameClock.registerBoardTileType(0, (byte) 113, 2, true, true, 6);
         NanoGameClock.registerBoardTileType(0, (byte) 126, 3, true, true, 7);
@@ -450,7 +450,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
         NanoGameClock.registerBoardTileType(20, (byte) -55, -1, false, false, 39);
     }
 
-    final static void a(int param0, int param1) {
+    final static void setFridgeTutorialProgress(int param0, int param1) {
         mg.field_m.field_g = param1;
         if (param0 != 8) {
           return;

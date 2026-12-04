@@ -194,8 +194,8 @@ final class DamageEffect extends EventEffect {
               if (param5) {
                 var9 = var9 | 1;
               }
-              ProxySocketConnector.field_g.writeInt(ia.field_k.nextInt(), -1615464796);
-              ProxySocketConnector.field_g.writeInt(ia.field_k.nextInt(), -1615464796);
+              ProxySocketConnector.field_g.writeInt(TimedCreatureActionAnimation.field_k.nextInt(), -1615464796);
+              ProxySocketConnector.field_g.writeInt(TimedCreatureActionAnimation.field_k.nextInt(), -1615464796);
               ProxySocketConnector.field_g.writePrefixedString(var14, param0 ^ -73);
               ProxySocketConnector.field_g.writePrefixedString(var8, 104);
               var15 = (CharSequence) ((Object) param4);
@@ -215,8 +215,8 @@ final class DamageEffect extends EventEffect {
               StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var10);
             } else {
               ProxySocketConnector.field_g.position = 0;
-              ProxySocketConnector.field_g.writeInt(ia.field_k.nextInt(), -1615464796);
-              ProxySocketConnector.field_g.writeInt(ia.field_k.nextInt(), -1615464796);
+              ProxySocketConnector.field_g.writeInt(TimedCreatureActionAnimation.field_k.nextInt(), -1615464796);
+              ProxySocketConnector.field_g.writeInt(TimedCreatureActionAnimation.field_k.nextInt(), -1615464796);
               stackIn_14_0 = ProxySocketConnector.field_g;
               if (param3.isIncludedInAccountRequest(true)) {
                 stackIn_15_1 = var14;

@@ -3,14 +3,14 @@
  */
 import java.util.*;
 
-final class gb extends IntrusiveNode {
+final class QueuedByteAndShortPacket extends IntrusiveNode {
     static String field_i;
     int field_g;
     int field_h;
     static String[] field_f;
     static String field_j;
 
-    final static void a(int param0, int param1, int param2, int param3, boolean param4, String param5) {
+    final static void drawStyledInterfaceCaption(int param0, int param1, int param2, int param3, boolean param4, String param5) {
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
         String stackIn_13_2 = null;
@@ -66,7 +66,7 @@ final class gb extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void layoutSlidingLobbyOverlay(int param0, int param1) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -108,11 +108,11 @@ final class gb extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void decreaseSoundEffectVolume(int param0) {
         int var1 = 0;
         if (param0 != -9372) {
           String var2 = (String) null;
-          gb.a(47, -38, 38, -128, true, (String) null);
+          QueuedByteAndShortPacket.drawStyledInterfaceCaption(47, -38, 38, -128, true, (String) null);
         }
         if (AnimatedSpriteParticle.field_u > 32) {
           var1 = AnimatedSpriteParticle.field_u % 32;
@@ -125,7 +125,7 @@ final class gb extends IntrusiveNode {
         }
     }
 
-    private gb() throws Throwable {
+    private QueuedByteAndShortPacket() throws Throwable {
         throw new Error();
     }
 
@@ -138,11 +138,11 @@ final class gb extends IntrusiveNode {
         field_i = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void handlePointerOutsideInteractionBounds(int param0, int param1, int param2, int param3, int param4, int param5) {
         String var7;
         if (param0 != 0) {
           var7 = (String) null;
-          gb.a(-60, 62, -68, 126, true, (String) null);
+          QueuedByteAndShortPacket.drawStyledInterfaceCaption(-60, 62, -68, 126, true, (String) null);
         }
         if (DualLinkNode.field_l > param4) {
           qn.a(param4, param1, param3, param2, 69, param5);

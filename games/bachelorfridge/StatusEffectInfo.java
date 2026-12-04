@@ -29,18 +29,18 @@ final class StatusEffectInfo {
         int var2Lifetime1;
         var3 = BachelorFridge.field_y;
         try {
-          if (OhNoEvent.field_s == kaa.field_m) {
+          if (OhNoEvent.field_s == ClientModeAndKeyboardState.field_m) {
             return;
           }
           if (GameClock.isNonnegativeScreenId(OhNoEvent.field_s, 124)) {
             LevitateSpecial.field_p[OhNoEvent.field_s].onMenuExit(-5);
           }
-          ip.selectMusicForClientState((byte) 22, kaa.field_m);
-          OhNoEvent.field_s = kaa.field_m;
+          ip.selectMusicForClientState((byte) 22, ClientModeAndKeyboardState.field_m);
+          OhNoEvent.field_s = ClientModeAndKeyboardState.field_m;
           TimedAreaAttackAnimation.field_w = sia.field_h;
           SplitAnimation.field_v = 0;
-          if (kaa.field_m != 1 &&
-            kaa.field_m != -3) {
+          if (ClientModeAndKeyboardState.field_m != 1 &&
+            ClientModeAndKeyboardState.field_m != -3) {
             OneEvent.setHoveredFoodIconIndex(0, -114);
           }
           if (!param0) {
@@ -93,12 +93,12 @@ final class StatusEffectInfo {
             }
           }
           if (OhNoEvent.field_s != 0 &&
-            kaa.field_m == -3 &&
+            ClientModeAndKeyboardState.field_m == -3 &&
             OhNoEvent.field_s != 12) {
             FreezerAssetLoader.loadFreezerAssets((byte) -44, IterableNodeHashTable.field_a);
             return;
           }
-          if (kaa.field_m == -1) {
+          if (ClientModeAndKeyboardState.field_m == -1) {
             TargetedAttackEvent.a(true, IterableNodeHashTable.field_a);
           }
           return;

@@ -174,7 +174,7 @@ abstract class RasterBuffer {
     abstract void initialize(int param0, java.awt.Component param1, int param2, int param3);
 
     final static void a(boolean param0, boolean param1, int param2, int param3) {
-        FullscreenFocusCanvas.a(param3, he.field_l, AxisScrollbar.field_Bb, param1, -3, param2, rg.field_h);
+        FullscreenFocusCanvas.a(param3, MultiplayerAccessMessages.field_l, AxisScrollbar.field_Bb, param1, -3, param2, rg.field_h);
         if (param0) {
           field_d = (TwoAxisScrollPane) null;
         }

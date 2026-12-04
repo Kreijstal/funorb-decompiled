@@ -68,7 +68,7 @@ final class GasCloudAnimation extends EventAnimation {
 
     final static Sprite[] a(byte param0, int param1, int param2) {
         int var3 = -126 % ((param0 - 14) / 52);
-        return jna.a(param2, 1, (byte) 106, param1);
+        return jna.createUniformNineSliceFrame(param2, 1, (byte) 106, param1);
     }
 
     final static String formatCompactExceptionTrace(int param0, Throwable param1) throws IOException {
@@ -340,11 +340,11 @@ final class GasCloudAnimation extends EventAnimation {
                 var13.field_Db.addChildComponent(-1, var13.field_xb);
               }
               var13.field_wb = new UiComponent(0L, (UiComponent) null);
-              if ((var15 & 1 << kf.field_b) != 0) {
+              if ((var15 & 1 << ParticleRandomAndLobbyLayoutState.field_b) != 0) {
                 var13.field_Db.addChildComponent(-1, var13.field_wb);
               }
               var13.field_Qb = new UiComponent(0L, (UiComponent) null);
-              if ((var15 & 1 << gf.field_l) != 0) {
+              if ((var15 & 1 << TileSpriteParticleAnimation.field_l) != 0) {
                 var13.field_Db.addChildComponent(-1, var13.field_Qb);
               }
               var13.field_fc = new UiComponent(0L, (UiComponent) null);
@@ -473,7 +473,7 @@ final class GasCloudAnimation extends EventAnimation {
               boolean decompiledFrameRemainder1 = true;
               if (var13.field_Zb) {
                 if (var13.field_Nb >= 0) {
-                  var13.field_hc.field_Z = jca.field_b;
+                  var13.field_hc.field_Z = InterfaceFontState.field_b;
                 } else {
                   if (var13.field_Fb && (var13.field_zb ||
                     var13.field_Wb)) {
@@ -482,7 +482,7 @@ final class GasCloudAnimation extends EventAnimation {
                   }
                   else {
                     if (2 != var13.field_Lb) {
-                      var13.field_hc.field_Z = gf.field_h;
+                      var13.field_hc.field_Z = TileSpriteParticleAnimation.field_h;
                     } else {
                       var13.field_Ub.field_Z = pu.field_k;
                     }
@@ -536,7 +536,7 @@ final class GasCloudAnimation extends EventAnimation {
                 var13.field_xb.setBounds(var13.field_Db.field_p, 31407, var51_ref.field_n, var35_int, 0);
                 var35_int = var35_int + (var51_ref.field_n + LobbyTabPanel.field_d);
               }
-              if ((var15Lifetime1 & 1 << kf.field_b) != 0) {
+              if ((var15Lifetime1 & 1 << ParticleRandomAndLobbyLayoutState.field_b) != 0) {
                 if (!var13.field_zb) {
                   stackIn_79_0 = (var13.field_Wb) ? 1 : 0;
                 } else {
@@ -554,7 +554,7 @@ final class GasCloudAnimation extends EventAnimation {
                 var13.field_wb.setBounds(var13.field_Db.field_p, 31407, var52_ref.field_n, var35_int, 0);
                 var35_int = var35_int + (LobbyTabPanel.field_d + var52_ref.field_n);
               }
-              if (0 != (var15Lifetime1 & 1 << gf.field_l)) {
+              if (0 != (var15Lifetime1 & 1 << TileSpriteParticleAnimation.field_l)) {
                 var53_ref = EffectBatch.field_k[var13.field_Lb - 1];
                 var13.field_Qb.field_v = var53_ref;
                 var13.field_Qb.setBounds(var13.field_Db.field_p, 31407, var53_ref.field_n, var35_int, 0);
@@ -655,11 +655,11 @@ final class GasCloudAnimation extends EventAnimation {
             }
             for (var35_intLifetime2 = 0; var35_intLifetime2 < ld.field_q; var35_intLifetime2++) {
               if (var13.field_Ab[var35_intLifetime2].field_T) {
-                if (gk.field_c == null) {
+                if (ChatComposerState.field_c == null) {
                   var36 = null;
                 } else {
-                  if (null != gk.field_c[var35_intLifetime2]) {
-                    var36 = gk.field_c[var35_intLifetime2][var13.field_Eb[var35_intLifetime2] & 255];
+                  if (null != ChatComposerState.field_c[var35_intLifetime2]) {
+                    var36 = ChatComposerState.field_c[var35_intLifetime2][var13.field_Eb[var35_intLifetime2] & 255];
                   } else {
                     var36 = null;
                   }
@@ -842,13 +842,13 @@ final class GasCloudAnimation extends EventAnimation {
             }
           }
           LobbyTabPanel.field_d = 2;
-          he.field_l = 2;
+          MultiplayerAccessMessages.field_l = 2;
           rg.field_h = 15;
           AxisScrollbar.field_Bb = 4;
           MoveEvent.field_r = 11;
-          var7 = ClamsSpecial.a("largefont", param2, 76, "lobby", param3);
-          ArchiveSocketHandshakeState.field_l = ClamsSpecial.a("generalfont", param2, -15, "lobby", param3);
-          AlphaWidgetContainer.field_H = ClamsSpecial.a("chatfont", param2, -62, "lobby", param3);
+          var7 = ClamsSpecial.loadNamedArchiveResource("largefont", param2, 76, "lobby", param3);
+          ArchiveSocketHandshakeState.field_l = ClamsSpecial.loadNamedArchiveResource("generalfont", param2, -15, "lobby", param3);
+          AlphaWidgetContainer.field_H = ClamsSpecial.loadNamedArchiveResource("chatfont", param2, -62, "lobby", param3);
           var7.setInlineSprites(var5, var25);
           ArchiveSocketHandshakeState.field_l.setInlineSprites(var5, var25);
           AlphaWidgetContainer.field_H.setInlineSprites(var5, var25);

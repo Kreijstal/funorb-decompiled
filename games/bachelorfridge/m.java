@@ -16,7 +16,7 @@ final class m {
         if (var3.equals("anything")) {
           return -1;
         }
-        return ((ji) (VerticalScrollbar.field_zb.get(true, (long)var3.hashCode()))).field_h;
+        return ((IntegerValueNode) (VerticalScrollbar.field_zb.get(true, (long)var3.hashCode()))).field_h;
     }
 
     public static void a(byte param0) {

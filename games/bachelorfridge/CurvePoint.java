@@ -5,7 +5,7 @@ import java.util.*;
 
 final class CurvePoint {
     int field_a;
-    static kf field_b;
+    static ParticleRandomAndLobbyLayoutState field_b;
     static String field_d;
     int field_c;
 
@@ -58,7 +58,7 @@ final class CurvePoint {
         }
     }
 
-    final static boolean a(int param0, SpecialEvent param1, BattleScreen param2) {
+    final static boolean prepareCreatureEffectApplications(int param0, SpecialEvent param1, BattleScreen param2) {
         BattleCreature var3 = null;
         RuntimeException var3_ref = null;
         EventEffect var4 = null;
@@ -108,26 +108,26 @@ final class CurvePoint {
         }
     }
 
-    final static int a(byte param0, int param1) {
+    final static int lookupFoodCatalogColumn16(byte param0, int param1) {
         int var3 = 51 % ((param0 + 73) / 34);
         String var2 = TextInputWidget.field_E[param1][16];
         var2 = var2.trim();
         var2 = var2.toLowerCase();
         if (!var2.equals("")) {
-          return ((ji) (InsanoSauceAnimation.field_x.get(true, (long)var2.hashCode()))).field_h;
+          return ((IntegerValueNode) (InsanoSauceAnimation.field_x.get(true, (long)var2.hashCode()))).field_h;
         }
         return -1;
     }
 
-    public static void a(boolean param0) {
+    public static void clearCurvePointSharedResources(boolean param0) {
         field_d = null;
         field_b = null;
         if (!param0) {
-          CurvePoint.a((byte) 25, 125);
+          CurvePoint.lookupFoodCatalogColumn16((byte) 25, 125);
         }
     }
 
-    final static void a(IntrusiveDeque param0, int param1, Random param2, int param3) {
+    final static void advanceFoodParticleMotion(IntrusiveDeque param0, int param1, Random param2, int param3) {
         int fieldTemp$0 = 0;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
@@ -182,6 +182,6 @@ final class CurvePoint {
 
     static {
         field_d = "Private";
-        field_b = new kf();
+        field_b = new ParticleRandomAndLobbyLayoutState();
     }
 }

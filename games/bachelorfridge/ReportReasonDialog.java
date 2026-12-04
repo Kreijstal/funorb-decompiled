@@ -168,7 +168,7 @@ final class ReportReasonDialog extends UiComponent {
         int var3 = 2;
         int var4 = 1;
         int var5 = 3;
-        String[] var6 = new String[]{gaa.field_l};
+        String[] var6 = new String[]{CreatureRemovalConfirmationDialog.field_l};
         if (param0 != -28716) {
           ReportReasonDialog.h(-43);
         }
@@ -182,7 +182,7 @@ final class ReportReasonDialog extends UiComponent {
         ActiveBattleScreenState.field_c = var11;
         AttackOrder.c((byte) -124);
         qi.a((byte) 78);
-        kaa.field_m = -1;
+        ClientModeAndKeyboardState.field_m = -1;
         sia.field_h = true;
         ArmPetAttackEffect.a((byte) 58, var2);
     }
@@ -198,7 +198,7 @@ final class ReportReasonDialog extends UiComponent {
         if (this.field_vb != -2) {
           return false;
         }
-        if (gf.field_k == 13) {
+        if (TileSpriteParticleAnimation.field_k == 13) {
           this.field_vb = -1;
         }
         if (param0 >= -101) {

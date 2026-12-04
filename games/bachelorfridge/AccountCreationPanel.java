@@ -37,7 +37,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var9 = new LabeledWidgetContainer(20, param1, param2 + 120, 25, param4, false, 120, 3, jca.field_a, 16777215, param0);
+          var9 = new LabeledWidgetContainer(20, param1, param2 + 120, 25, param4, false, 120, 3, InterfaceFontState.field_a, 16777215, param0);
           var7 = -49 % ((55 - param3) / 43);
           this.addChild(var9, 107);
           var8 = new ValidationStatusIcon(((FieldValidatorProvider) ((Object) param4)).getFieldValidator(16728128));
@@ -82,7 +82,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
           if (param5 != -14) {
             this.field_F = (ValidatedTextField) null;
           }
-          var10 = new LabeledWidgetContainer(20, param2, param4 + 120, 25, param0, false, 120, 3, jca.field_a, 16777215, param6);
+          var10 = new LabeledWidgetContainer(20, param2, param4 + 120, 25, param0, false, 120, 3, InterfaceFontState.field_a, 16777215, param6);
           this.addChild(var10, 120);
           var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param0)).getFieldValidator(16728128), param1, 126, var10.height + param2, param4 + 50, param3);
           var9.listener = (WidgetListener) (this);
@@ -205,13 +205,13 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         var3 = var3 + this.addLabeledField(var3, 170, ua.field_a, this.field_I, 120);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(this.field_K, "", var3, 20, 170, (byte) -14, rm.field_b));
         var3 = var3 + this.addLabeledField(var3, 170, MassPoisonSpecial.field_r, this.field_G, 120);
-        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(-20199, var3, this.field_F, BacteriumHorizontalSlideAnimation.field_m, hm.field_a, 170) + 5);
+        var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(-20199, var3, this.field_F, BacteriumHorizontalSlideAnimation.field_m, AccountConfirmationAndInputState.field_a, 170) + 5);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(-20199, var3, this.field_C, FridgeInterface.field_u, DreamsAnimation.field_v, 170) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(ResourceArchive.field_h, var3, 170, (byte) -32, this.field_D);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.width, 25, this.field_H, true, this.width - 120, 5, LoginBrowserState.field_l, 11579568, ona.field_vb);
         this.addChild(var4, 38);
         var3 = var3 + var4.height;
-        DefaultWidgetRenderer var5 = new DefaultWidgetRenderer(jca.field_a, 0, 0, 0, 0, 16777215, -1, 0, 0, jca.field_a.field_u, -1, 2147483647, true);
+        DefaultWidgetRenderer var5 = new DefaultWidgetRenderer(InterfaceFontState.field_a, 0, 0, 0, 0, 16777215, -1, 0, 0, InterfaceFontState.field_a.field_u, -1, 2147483647, true);
         this.field_E = new LinkTextWidget(var2, var5);
         this.field_E.tooltip = "";
         this.field_E.setHotspotTooltip(1, 0, rt.field_b);
@@ -392,7 +392,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var6 = new LabeledWidgetContainer(20, param0, 120 + param1, 25, param3, false, param4, 3, jca.field_a, 16777215, param2);
+          var6 = new LabeledWidgetContainer(20, param0, 120 + param1, 25, param3, false, param4, 3, InterfaceFontState.field_a, 16777215, param2);
           this.addChild(var6, 63);
           stackIn_1_0 = var6.height;
           return stackIn_1_0;

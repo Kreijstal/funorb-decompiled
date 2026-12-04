@@ -3,11 +3,11 @@
  */
 import java.util.*;
 
-final class kf {
+final class ParticleRandomAndLobbyLayoutState {
     static int field_b;
     static Random field_a;
 
-    final static void a(byte param0) {
+    final static void layoutLobbyMainPanel(byte param0) {
         int var2 = 0;
         int var3 = 0;
         StopFloodEffect.field_i = SoftwareRasterizer.field_c;
@@ -53,16 +53,16 @@ final class kf {
         int var4 = -114 % ((20 - param1) / 63);
         String var5Lifetime1;
         String var5Lifetime2;
-        if (gf.field_k == 9) {
+        if (TileSpriteParticleAnimation.field_k == 9) {
           if (!eu.canOpenQuickChatOptions(MissileLaunchTileReveal.field_l, (byte) -126, ArchiveProceduralTextureProvider.field_g, cp.field_d, MartyrDefeatAnimation.field_p)) {
-            if (gf.field_k == 10) {
+            if (TileSpriteParticleAnimation.field_k == 10) {
               if (var3 == 0) {
                 HomingMissileEvent.resetChatComposer(116);
                 return true;
               }
               return false;
             }
-            if (11 != gf.field_k) {
+            if (11 != TileSpriteParticleAnimation.field_k) {
               return false;
             }
             if (!PasswordValidator.field_g) {
@@ -109,14 +109,14 @@ final class kf {
           }
           return NoEffectSpecialEvent.a(MartyrDefeatAnimation.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, MissileLaunchTileReveal.field_l);
         }
-        if (gf.field_k == 10) {
+        if (TileSpriteParticleAnimation.field_k == 10) {
           if (var3 != 0) {
             return false;
           }
           HomingMissileEvent.resetChatComposer(116);
           return true;
         }
-        if (11 == gf.field_k &&
+        if (11 == TileSpriteParticleAnimation.field_k &&
           PasswordValidator.field_g) {
           if (EmailFormatValidator.field_h == 2 &&
             !ChatVisibilityState.isAvailableChatContact(StripeOperator.field_l, we.field_b, 83)) {

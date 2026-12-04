@@ -19,7 +19,7 @@ final class OhNoEvent extends SpecialEvent {
     }
 
     final static void d(int param0) {
-        ho.field_j = null;
+        CreatureFoodSlotEntry.field_j = null;
         ConfirmedEmailAvailabilityValidator.field_h = null;
         TextLineMetrics.field_b = null;
         SetFriendlyEffect.field_k = null;

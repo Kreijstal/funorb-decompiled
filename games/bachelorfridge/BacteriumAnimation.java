@@ -98,9 +98,9 @@ class BacteriumAnimation extends IntrusiveNode {
           ((UiComponent) (Object) stackIn_11_0).setBounds(stackIn_11_1, stackIn_11_2, -stackIn_12_3 + ByteStorage.field_f.field_sb, 0, rg.field_h + 2);
           DirectionalCreatureParticleSweep.field_q.setBounds(18, 31407, 42 + TextureCubicCurve.field_j, -40 + (ByteStorage.field_f.field_sb - TextureCubicCurve.field_j - 2), rg.field_h + 2);
           SnowEvent.field_q.layoutVerticalScrollPane((byte) -58, -2 + (ByteStorage.field_f.field_p - (rg.field_h + 20)), 0, 22 + rg.field_h, ByteStorage.field_f.field_sb, TextureCubicCurve.field_j, 2);
-          jj.field_wb.setBounds(40, 31407, DisableMoveSlotEffect.field_i.field_sb, 0, -40 + DisableMoveSlotEffect.field_i.field_p);
-          GzipDecompressor.field_a.setBounds(30, 31407, ho.field_g.field_sb, 0, 0);
-          ArchiveNetworkClient.field_i.setBounds(-40 + (ho.field_g.field_p - 32), 31407, ho.field_g.field_sb, 0, 30);
+          IndexedGameOptionWidget.field_wb.setBounds(40, 31407, DisableMoveSlotEffect.field_i.field_sb, 0, -40 + DisableMoveSlotEffect.field_i.field_p);
+          GzipDecompressor.field_a.setBounds(30, 31407, CreatureFoodSlotEntry.field_g.field_sb, 0, 0);
+          ArchiveNetworkClient.field_i.setBounds(-40 + (CreatureFoodSlotEntry.field_g.field_p - 32), 31407, CreatureFoodSlotEntry.field_g.field_sb, 0, 30);
           var2_int = 3 + ld.field_q;
           if (ArchiveLoadingProgress.field_c.length < 2) {
             var2_int--;
@@ -128,12 +128,12 @@ class BacteriumAnimation extends IntrusiveNode {
                 var7_ref_sna = var14;
                 LinkWidgetRenderer.field_b[var6].field_p = 0;
                 var14.field_sb = 0;
-                for (var8_int = 0; gd.field_n[var6].length > var8_int; var8_int++) {
+                for (var8_int = 0; PointerYAndBoardTileState.field_n[var6].length > var8_int; var8_int++) {
                   stackIn_33_0 = null;
-                  stackIn_33_1 = gd.field_n[var6][var8_int];
+                  stackIn_33_1 = PointerYAndBoardTileState.field_n[var6][var8_int];
                   if (stackIn_33_0 != stackIn_33_1) {
-                    var9_ref_gna = gd.field_n[var6][var8_int];
-                    gd.field_n[var6][var8_int].field_p = 0;
+                    var9_ref_gna = PointerYAndBoardTileState.field_n[var6][var8_int];
+                    PointerYAndBoardTileState.field_n[var6][var8_int].field_p = 0;
                     var9_ref_gna.field_sb = 0;
                   }
                 }
@@ -142,10 +142,10 @@ class BacteriumAnimation extends IntrusiveNode {
                 var7_ref_sna = LinkWidgetRenderer.field_b[var6];
                 LinkWidgetRenderer.field_b[var6].field_p = 0;
                 var7_ref_sna.field_sb = 0;
-                for (var8_int = 0; var8_int < gd.field_n[var6].length; var8_int++) {
-                  if (null != gd.field_n[var6][var8_int]) {
-                    var9_ref_gna = gd.field_n[var6][var8_int];
-                    gd.field_n[var6][var8_int].field_p = 0;
+                for (var8_int = 0; var8_int < PointerYAndBoardTileState.field_n[var6].length; var8_int++) {
+                  if (null != PointerYAndBoardTileState.field_n[var6][var8_int]) {
+                    var9_ref_gna = PointerYAndBoardTileState.field_n[var6][var8_int];
+                    PointerYAndBoardTileState.field_n[var6][var8_int].field_p = 0;
                     var9_ref_gna.field_sb = 0;
                   }
                 }
@@ -170,10 +170,10 @@ class BacteriumAnimation extends IntrusiveNode {
                   var8.field_sb = 0;
                   var15 = 0;
                   var9 = var15;
-                  while (gd.field_n[var6].length > var15) {
-                    if (null != gd.field_n[var6][var15]) {
-                      var10 = gd.field_n[var6][var15];
-                      gd.field_n[var6][var15].field_p = 0;
+                  while (PointerYAndBoardTileState.field_n[var6].length > var15) {
+                    if (null != PointerYAndBoardTileState.field_n[var6][var15]) {
+                      var10 = PointerYAndBoardTileState.field_n[var6][var15];
+                      PointerYAndBoardTileState.field_n[var6][var15].field_p = 0;
                       var10.field_sb = 0;
                     }
                     var15++;
@@ -182,20 +182,20 @@ class BacteriumAnimation extends IntrusiveNode {
                   LinkWidgetRenderer.field_b[var6].setBounds(var3, 31407, 103, 5, var5);
                   var8_int = 110;
                   if (!param0) {
-                    if (null != gd.field_n[var6][0]) {
-                      var9_ref_gna = gd.field_n[var6][0];
-                      gd.field_n[var6][0].field_p = 0;
+                    if (null != PointerYAndBoardTileState.field_n[var6][0]) {
+                      var9_ref_gna = PointerYAndBoardTileState.field_n[var6][0];
+                      PointerYAndBoardTileState.field_n[var6][0].field_p = 0;
                       var9_ref_gna.field_sb = 0;
                     }
                   } else {
-                    gd.field_n[var6][0].layoutOptionRow(38, 2, var3, var8_int, LobbyTabPanel.field_d, (byte) -113, var5);
+                    PointerYAndBoardTileState.field_n[var6][0].layoutOptionRow(38, 2, var3, var8_int, LobbyTabPanel.field_d, (byte) -113, var5);
                     var8_int += 40;
                   }
-                  var9 = ho.field_g.field_sb + (-5 - var8_int + 2);
-                  var10_int = -1 + gd.field_n[var6].length;
+                  var9 = CreatureFoodSlotEntry.field_g.field_sb + (-5 - var8_int + 2);
+                  var10_int = -1 + PointerYAndBoardTileState.field_n[var6].length;
                   for (var11 = 0; var10_int > var11; var11++) {
                     var12 = var11 * var9 / var10_int;
-                    gd.field_n[var6][var11 + 1].layoutOptionRow(-var12 + (var9 * (1 + var11) / var10_int - 2), 2, var3, var12 + var8_int, LobbyTabPanel.field_d, (byte) -9, var5);
+                    PointerYAndBoardTileState.field_n[var6][var11 + 1].layoutOptionRow(-var12 + (var9 * (1 + var11) / var10_int - 2), 2, var3, var12 + var8_int, LobbyTabPanel.field_d, (byte) -9, var5);
                   }
                   var5 = var5 + (2 + var3);
                 }

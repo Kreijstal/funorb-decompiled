@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class is {
+final class LoadingBackdropAndFoodLabels {
     static int[] field_b;
     static String field_d;
     static Sprite field_c;

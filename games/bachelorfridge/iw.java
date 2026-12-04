@@ -28,8 +28,8 @@ final class iw {
           !(param2 <= MusicPatchEnvelope.field_a.length)) {
           MusicPatchEnvelope.field_a = new int[2 * param2];
         }
-        if (gk.field_a == null) {
-          gk.field_a = new int[2 * param2];
+        if (ChatComposerState.field_a == null) {
+          ChatComposerState.field_a = new int[2 * param2];
           if (CartoonExplosionSprites.field_a == null ||
             !(param2 <= CartoonExplosionSprites.field_a.length)) {
             CartoonExplosionSprites.field_a = new int[param2 * 2];
@@ -115,7 +115,7 @@ final class iw {
             }
           }
         } else {
-          if (gk.field_a.length >= param2) {
+          if (ChatComposerState.field_a.length >= param2) {
             if (CartoonExplosionSprites.field_a == null ||
               !(param2 <= CartoonExplosionSprites.field_a.length)) {
               CartoonExplosionSprites.field_a = new int[param2 * 2];
@@ -201,7 +201,7 @@ final class iw {
               }
             }
           } else {
-            gk.field_a = new int[2 * param2];
+            ChatComposerState.field_a = new int[2 * param2];
             if (CartoonExplosionSprites.field_a == null ||
               !(param2 <= CartoonExplosionSprites.field_a.length)) {
               CartoonExplosionSprites.field_a = new int[param2 * 2];
@@ -354,7 +354,7 @@ final class iw {
         field_b = null;
     }
 
-    final static int a(int param0, int param1) {
+    final static int lookupWrappedSine(int param0, int param1) {
         if (param1 != 2047) {
           field_b = (IndexedSprite[]) null;
           return TriangleRasterizer.field_p[2047 & param0];

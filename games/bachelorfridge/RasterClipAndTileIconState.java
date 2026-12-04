@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jf extends pu {
+final class RasterClipAndTileIconState extends pu {
     static int field_m;
     static int[][] field_n;
     static IndexedSprite field_l;

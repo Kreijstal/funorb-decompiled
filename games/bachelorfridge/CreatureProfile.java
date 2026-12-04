@@ -79,12 +79,12 @@ class CreatureProfile extends IntrusiveNode {
 
     final boolean hasUnlockedAbilityBranch(int param0, int param1) {
         int var4 = BachelorFridge.field_y;
-        ho var3 = (ho) (this.field_h.beginForward((byte) 90));
+        CreatureFoodSlotEntry var3 = (CreatureFoodSlotEntry) (this.field_h.beginForward((byte) 90));
         while (var3 != null) {
           if (~param1 == ~var3.field_i) {
             return true;
           }
-          var3 = (ho) (this.field_h.nextForward(0));
+          var3 = (CreatureFoodSlotEntry) (this.field_h.nextForward(0));
         }
         if (param0 != 8) {
           this.field_p = (Random) null;
@@ -134,7 +134,7 @@ class CreatureProfile extends IntrusiveNode {
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ho var3 = null;
+        CreatureFoodSlotEntry var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
         int var5 = 0;
@@ -147,7 +147,7 @@ class CreatureProfile extends IntrusiveNode {
           param1.writeByte(this.field_o.field_b, 0);
           param1.writeInt((int)this.key, -1615464796);
           param1.writeByte(0, 0);
-          var3 = (ho) (this.field_h.beginForward((byte) 90));
+          var3 = (CreatureFoodSlotEntry) (this.field_h.beginForward((byte) 90));
           if (param0 >= -21) {
             var7 = (MoveDefinition) null;
             this.getAttackDamageMultiplier((MoveDefinition) null, -19);
@@ -156,7 +156,7 @@ class CreatureProfile extends IntrusiveNode {
           while (var3 != null) {
             param1.writeByte(var3.field_h.field_b, 0);
             param1.writeByte(var3.field_i, 0);
-            var3 = (ho) (this.field_h.nextForward(0));
+            var3 = (CreatureFoodSlotEntry) (this.field_h.nextForward(0));
           }
           var4 = 1;
           for (var5 = 0; var5 < 13; var5++) {
@@ -262,7 +262,7 @@ class CreatureProfile extends IntrusiveNode {
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ho var2 = null;
+        CreatureFoodSlotEntry var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
         int var5 = 0;
@@ -271,11 +271,11 @@ class CreatureProfile extends IntrusiveNode {
           this.field_n = param0.field_n;
           this.field_q = param0.field_q;
           this.field_h = new IntrusiveDeque();
-          var2 = (ho) (param0.field_h.beginForward((byte) 90));
+          var2 = (CreatureFoodSlotEntry) (param0.field_h.beginForward((byte) 90));
           while (var2 != null) {
             this.field_h.addLast(var2.copyOptionSelection((byte) 68), true);
             this.field_g[var2.field_i * 3 - 2] = true;
-            var2 = (ho) (param0.field_h.nextForward(0));
+            var2 = (CreatureFoodSlotEntry) (param0.field_h.nextForward(0));
           }
           ArrayOperations.copy(param0.field_g, 0, this.field_g, 0, this.field_g.length);
           this.field_j = new int[param0.field_j.length];
@@ -355,7 +355,7 @@ class CreatureProfile extends IntrusiveNode {
           var3_int = param0.readUnsignedByte(16711935);
           this.field_h = new IntrusiveDeque();
           for (var4 = 0; var4 < var3_int; var4++) {
-            this.field_h.addLast(new ho(fw.field_h[param0.readUnsignedByte(16711935)], param0.readUnsignedByte(16711935)), true);
+            this.field_h.addLast(new CreatureFoodSlotEntry(fw.field_h[param0.readUnsignedByte(16711935)], param0.readUnsignedByte(16711935)), true);
           }
           var4Lifetime1 = param0.readUnsignedMedium(3);
           this.field_j = new int[MagnifierHoverSpriteState.countSetBits(param1, var4Lifetime1) + 1];
@@ -402,12 +402,12 @@ class CreatureProfile extends IntrusiveNode {
         if (param0 >= -8) {
           field_r = (String) null;
         }
-        ho var4 = (ho) (this.field_h.beginForward((byte) 90));
+        CreatureFoodSlotEntry var4 = (CreatureFoodSlotEntry) (this.field_h.beginForward((byte) 90));
         int var5 = 1;
         while (var4 != null) {
           var7[var5] = var4.field_h.field_b;
           var5++;
-          var4 = (ho) (this.field_h.nextForward(0));
+          var4 = (CreatureFoodSlotEntry) (this.field_h.nextForward(0));
         }
         return new CreatureSpriteRenderer(var7[var3[0]], var7[var3[1]], var7[var3[2]], var7[var3[3]], var7[var3[4]], var7[var3[5]], var7[var3[6]], var7[var3[7]], var7[var3[8]], var7[var3[9]], var7[var3[10]]);
     }
@@ -445,7 +445,7 @@ class CreatureProfile extends IntrusiveNode {
               return false;
             }
             this.field_g[-2 + 3 * var4_int] = true;
-            this.field_h.addLast(new ho(param1, var4_int), true);
+            this.field_h.addLast(new CreatureFoodSlotEntry(param1, var4_int), true);
             var5Lifetime1 = 3 * var4_int;
             this.field_i = var5Lifetime1;
           } else {

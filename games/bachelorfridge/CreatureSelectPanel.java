@@ -34,7 +34,7 @@ final class CreatureSelectPanel {
           if (var5 != null ||
             var4 != 0) {
             if (0 != (1 << var2 & this.field_e)) {
-              StickyAnimation.field_x.draw(ka.field_a[var2][0] + 2, ka.field_a[var2][1] + 2);
+              StickyAnimation.field_x.draw(FridgeItemGridPositions.field_a[var2][0] + 2, FridgeItemGridPositions.field_a[var2][1] + 2);
             }
             if (4 > var2) {
               if (var5 != null) {
@@ -700,7 +700,7 @@ final class CreatureSelectPanel {
             if (var5 >= 8) {
               return;
             }
-            this.field_a[var5] = new UiComponent("" + var5, param1, ka.field_a[var5][0], ka.field_a[var5][1], 100, 100, "");
+            this.field_a[var5] = new UiComponent("" + var5, param1, FridgeItemGridPositions.field_a[var5][0], FridgeItemGridPositions.field_a[var5][1], 100, 100, "");
             var5++;
             if (var10 != 0) {
               return;

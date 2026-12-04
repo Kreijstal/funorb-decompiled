@@ -214,7 +214,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   do {
                     if (!(DiskCacheWorker.field_f > var3)) {
                       this.renderFrame(-2100834399);
-                      he.postAwtWakeupEvent(DiveBomberEvent.field_r, false, TBomberAnimation.field_y);
+                      MultiplayerAccessMessages.postAwtWakeupEvent(DiveBomberEvent.field_r, false, TBomberAnimation.field_y);
                       break;
                     }
                     this.tickOnce(-84);
@@ -474,7 +474,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !NameSuggestionsPanel.field_H) {
             ValidationStatusWidget.field_K = true;
             if (MembershipAccentColorState.field_n &&
-              -gd.field_l + MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) > 1000L) {
+              -PointerYAndBoardTileState.field_l + MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
                 if (var2.width < ArchiveSourceManager.field_h) {
@@ -616,7 +616,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           SetMoveSlotCooldownEffect.field_i = true;
           ValidationStatusWidget.field_K = true;
           StackedReportNoticeWidget.field_vb = false;
-          gd.field_l = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
+          PointerYAndBoardTileState.field_l = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

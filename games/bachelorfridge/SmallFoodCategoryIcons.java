@@ -253,7 +253,7 @@ final class SmallFoodCategoryIcons {
             return 0;
           }
           if (MoveInfoPanel.field_f.get(true, (long)var3.hashCode()) != null) {
-            return ((ji) (MoveInfoPanel.field_f.get(true, (long)var3.hashCode()))).field_h;
+            return ((IntegerValueNode) (MoveInfoPanel.field_f.get(true, (long)var3.hashCode()))).field_h;
           }
           return Integer.parseInt(var3);
         }
@@ -261,7 +261,7 @@ final class SmallFoodCategoryIcons {
           return 0;
         }
         if (MoveInfoPanel.field_f.get(true, (long)var3.hashCode()) != null) {
-          return ((ji) (MoveInfoPanel.field_f.get(true, (long)var3.hashCode()))).field_h;
+          return ((IntegerValueNode) (MoveInfoPanel.field_f.get(true, (long)var3.hashCode()))).field_h;
         }
         return Integer.parseInt(var3);
     }

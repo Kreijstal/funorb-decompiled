@@ -325,7 +325,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
 
     final void updateMenu(int param0) {
         int var2;
-        this.field_p = this.findAchievementAtPoint((byte) -117, CreatureProfileDialog.field_p, gd.field_m);
+        this.field_p = this.findAchievementAtPoint((byte) -117, CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m);
         if (1 == lf.field_c) {
           ol.playSoundEffect(AirstrikeSpecial.field_r[0], true);
           var2 = this.findAchievementAtPoint((byte) -123, PointerXState.field_a, QuickChatCategoryDefinition.field_r);

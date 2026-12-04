@@ -144,7 +144,7 @@ final class BoardChangeAnimation extends AnimationNode {
           }
           if ((decompiledFrameCompleted2) &&
             (decompiledFrameCompleted1)) {
-            stackIn_36_0 = gd.field_n;
+            stackIn_36_0 = PointerYAndBoardTileState.field_n;
             if (param4 == -1) {
               stackIn_37_1 = 1;
             } else {

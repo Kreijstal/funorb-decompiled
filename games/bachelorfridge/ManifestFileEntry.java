@@ -17,7 +17,7 @@ final class ManifestFileEntry extends IntrusiveNode {
           MoveInfoPanel.field_e = new UiComponent(0L, (UiComponent) null);
           MoveInfoPanel.field_e.addChildComponent(-1, ChangeHealthAndStatusEffect.field_j.field_a);
           MoveInfoPanel.field_e.addChildComponent(-1, mc.field_g);
-          kf.a((byte) -6);
+          ParticleRandomAndLobbyLayoutState.layoutLobbyMainPanel((byte) -6);
           return;
         }
         ManifestFileEntry.initializeLobbyTabContents(93);
@@ -25,7 +25,7 @@ final class ManifestFileEntry extends IntrusiveNode {
         MoveInfoPanel.field_e = new UiComponent(0L, (UiComponent) null);
         MoveInfoPanel.field_e.addChildComponent(-1, ChangeHealthAndStatusEffect.field_j.field_a);
         MoveInfoPanel.field_e.addChildComponent(-1, mc.field_g);
-        kf.a((byte) -6);
+        ParticleRandomAndLobbyLayoutState.layoutLobbyMainPanel((byte) -6);
     }
 
     final static void reopenLoginAfterBackAction(byte param0) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gaa extends lg {
+final class CreatureRemovalConfirmationDialog extends lg {
     static String field_l;
     static PackedCreatureMesh[] field_i;
     static int field_k;
@@ -56,7 +56,7 @@ final class gaa extends lg {
           var17 = SoftwareRasterizer.field_e;
           if (param2 > -53) {
             var10 = (String) null;
-            gaa.a((String) null, -16);
+            CreatureRemovalConfirmationDialog.a((String) null, -16);
           }
           kga.field_a = new Sprite(10, 14);
           kga.field_a.bindAsRenderTarget();
@@ -182,7 +182,7 @@ final class gaa extends lg {
           HorizontalGradientOperator.a(false, LoginBrowserState.field_m, false);
           if (param1 > -81) {
             String var3 = (String) null;
-            gaa.a((String) null, -56);
+            CreatureRemovalConfirmationDialog.a((String) null, -56);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gaa.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -201,11 +201,11 @@ final class gaa extends lg {
         field_i = null;
         if (param0 != 350) {
           String var2 = (String) null;
-          gaa.a((String) null, -96);
+          CreatureRemovalConfirmationDialog.a((String) null, -96);
         }
     }
 
-    gaa(int param0, int param1, int param2, int param3, boolean param4, FridgeCreature param5) {
+    CreatureRemovalConfirmationDialog(int param0, int param1, int param2, int param3, boolean param4, FridgeCreature param5) {
         super(param0, param1, param2, param3, 0, (String) null);
         try {
           this.field_j = param4 ? true : false;
@@ -222,7 +222,7 @@ final class gaa extends lg {
         this.field_h.field_v.drawCreature(false, false, 2048, 2048, param0, -28, 256, 230, 150);
         if (this.field_j) {
           ColorizeOperator.a(1, 14, 300, 16777215, this.field_f + 10, 300, 65793, true, qi.field_a, 0, this.field_g + 54);
-          BacteriumVerticalStepAnimation.a(284, (byte) -56, 310, 16777215, FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_g.field_o.field_h}, he.field_o), 65793);
+          BacteriumVerticalStepAnimation.a(284, (byte) -56, 310, 16777215, FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_g.field_o.field_h}, MultiplayerAccessMessages.field_o), 65793);
           EventAnimation.field_r.draw(244, 330);
           BacteriumVerticalStepAnimation.a(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);
           EventAnimation.field_r.draw(350, 330);

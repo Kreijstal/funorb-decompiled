@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hm {
+final class AccountConfirmationAndInputState {
     static String field_a;
     static boolean field_b;
 
     public static void releaseStatics(int param0) {
         if (param0 != -123) {
-          hm.releaseStatics(-6);
+          AccountConfirmationAndInputState.releaseStatics(-6);
           field_a = null;
           return;
         }

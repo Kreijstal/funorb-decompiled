@@ -19,7 +19,7 @@ final class LeaderboardAndTutorialState {
         var4.field_o = param2;
         var4.field_i = param3;
         rg.field_f.addLast(var4, true);
-        kja.a(param0, (byte) 21, var4);
+        kja.sendLeaderboardRequest(param0, (byte) 21, var4);
         if (param1 == 16757) {
           return var4;
         }

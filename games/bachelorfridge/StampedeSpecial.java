@@ -74,7 +74,7 @@ final class StampedeSpecial extends SpecialOrder {
           field_r = (String) null;
         }
         JaggrabDownloader.field_f = param1;
-        gaa.field_k = param0;
+        CreatureRemovalConfirmationDialog.field_k = param0;
         FlyAnimation.field_z = param3;
         DialogMessagePane.field_D = param4;
     }

@@ -133,7 +133,7 @@ final class IncomingEvent extends SpecialEvent {
     }
 
     final static void a(int param0, boolean param1) {
-        ia.a(param1, -84);
+        TimedCreatureActionAnimation.a(param1, -84);
         if (param0 != 0) {
           return;
         }

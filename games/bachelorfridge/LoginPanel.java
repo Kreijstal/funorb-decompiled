@@ -79,7 +79,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
     final void draw(byte param0, int param1, int param2, int param3) {
         int var5 = -90 % ((param0 + 20) / 54);
         if (this.field_L != null) {
-          jca.field_a.drawParagraph(this.field_L, this.x + param3 + 20, 15 + (param1 + this.y), this.width - 40, this.height, 16777215, -1, 1, 0, jca.field_a.field_u);
+          InterfaceFontState.field_a.drawParagraph(this.field_L, this.x + param3 + 20, 15 + (param1 + this.y), this.width - 40, this.height, 16777215, -1, 1, 0, InterfaceFontState.field_a.field_u);
         }
         if (null != this.field_O) {
           SoftwareRasterizer.drawHorizontalLine(param3 + 10, param1 + 134, this.width - 20, 4210752);
@@ -117,7 +117,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         try {
           if (this.field_M != param1) {
             if (param1 == this.field_O) {
-              NetworkArchiveRequest.f(-27);
+              NetworkArchiveRequest.openAccountCreationPanel(-27);
             } else {
               if (param1 == this.field_K) {
                 if (!this.field_J) {
@@ -273,7 +273,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_K.tooltip = IterableNodeHashTable.field_e;
           }
           this.y = 15;
-          var7 = jca.field_a;
+          var7 = InterfaceFontState.field_a;
           if (null != this.field_L) {
             this.y = this.y + (5 + var7.measureWrappedHeight(this.field_L, -40 + this.width, var7.field_u));
           }
@@ -283,7 +283,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             var8 = FoodBasketIconWidget.field_zb;
           } else {
             if (FlirtAnimation.field_x == var9) {
-              var8 = ji.field_g;
+              var8 = IntegerValueNode.field_g;
             }
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.y, -20 + this.width, 25, this.field_Q, false, 80, 3, var7, 16777215, var8);

@@ -19,7 +19,7 @@ class lg {
         try {
           VerticalScrollbar.field_zb = new IntrusiveNodeHashTable(param0);
           for (var1_int = 0; var1_int < FloatingNotice.field_f.length; var1_int++) {
-            VerticalScrollbar.field_zb.put((long)FloatingNotice.field_f[var1_int].toLowerCase().hashCode(), (byte) 104, new ji(var1_int));
+            VerticalScrollbar.field_zb.put((long)FloatingNotice.field_f[var1_int].toLowerCase().hashCode(), (byte) 104, new IntegerValueNode(var1_int));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -54,7 +54,7 @@ class lg {
             lg.c(56);
           }
           for (var1_int = 0; FridgeRouteNode.field_i.length > var1_int; var1_int++) {
-            DualLinkNode.field_f.put((long)FridgeRouteNode.field_i[var1_int].toLowerCase().hashCode(), (byte) -102, new ji(var1_int));
+            DualLinkNode.field_f.put((long)FridgeRouteNode.field_i[var1_int].toLowerCase().hashCode(), (byte) -102, new IntegerValueNode(var1_int));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -65,7 +65,7 @@ class lg {
     }
 
     final static void a(boolean param0, int param1, boolean param2) {
-        MatchingFieldValidator.a(2, param1, kaa.field_m, param2);
+        MatchingFieldValidator.a(2, param1, ClientModeAndKeyboardState.field_m, param2);
         if (!param0) {
           return;
         }

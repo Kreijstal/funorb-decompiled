@@ -79,7 +79,7 @@ final class AttackUpAllAnimation extends EventAnimation {
               var8 = var3_ref.target.resolveCreatureView(param0 ^ 24849, this.screen);
               if (var8 != null) {
                 this.addChild(27799, new ActorAnimation(this.screen, var8));
-                this.addChild(27799, new iu(3));
+                this.addChild(27799, new IndexedBattleSoundAction(3));
                 this.addChild(27799, new TimedCreaturePoseAnimation(var8, 7));
                 this.addChild(27799, new CreatureStatusCallout(var8, kna.field_g[18], 24831));
               }
@@ -98,7 +98,7 @@ final class AttackUpAllAnimation extends EventAnimation {
             var10 = var3_refLifetime1.target.resolveCreatureView(param0 ^ 24849, this.screen);
             if (var10 != null) {
               this.addChild(27799, new ActorAnimation(this.screen, var10));
-              this.addChild(27799, new iu(3));
+              this.addChild(27799, new IndexedBattleSoundAction(3));
               this.addChild(27799, new TimedCreaturePoseAnimation(var10, 7));
               this.addChild(27799, new CreatureStatusCallout(var10, kna.field_g[18], 24831));
             }

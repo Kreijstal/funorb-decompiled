@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ke extends pu {
-    final static void b(int param0) {
+final class BattleSoundLoader extends pu {
+    final static void loadBattleSoundSamples(int param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = 0;
@@ -85,7 +85,7 @@ final class ke extends pu {
           PizzaPartyAnimation.field_y[50] = ai.field_d.getSoundEffectByName("", "bf_push", -28494);
           PizzaPartyAnimation.field_y[51] = ai.field_d.getMusicSampleByName("bf_really_poo", "", (byte) 66);
           if (param0 <= 27) {
-            ke.b(-72);
+            BattleSoundLoader.loadBattleSoundSamples(-72);
           }
           PizzaPartyAnimation.field_y[52] = ai.field_d.getSoundEffectByName("", "bf_shoulder_barge", -28494);
           PizzaPartyAnimation.field_y[53] = ai.field_d.getSoundEffectByName("", "bf_shoulder_charge", -28494);

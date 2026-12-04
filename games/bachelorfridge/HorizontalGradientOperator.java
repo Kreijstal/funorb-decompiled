@@ -193,7 +193,7 @@ final class HorizontalGradientOperator extends TextureOperator {
             }
             var4 = DisableEvent.field_s;
             if (0.0 != CreaturePartAnimationPose.field_d) {
-              var4 = (int)((double)var4 + ia.field_k.nextGaussian() * CreaturePartAnimationPose.field_d);
+              var4 = (int)((double)var4 + TimedCreatureActionAnimation.field_k.nextGaussian() * CreaturePartAnimationPose.field_d);
               if (var4 < 0) {
                 var4 = 0;
               }

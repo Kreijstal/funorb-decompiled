@@ -20,7 +20,7 @@ final class SetTileTerrainEffect extends EventEffect {
         String var2 = TextInputWidget.field_E[param1][5];
         var2 = var2.toLowerCase();
         var2 = var2.trim();
-        ji var3 = (ji) (AdvanceTimedTileStage.field_m.get(true, (long)var2.hashCode()));
+        IntegerValueNode var3 = (IntegerValueNode) (AdvanceTimedTileStage.field_m.get(true, (long)var2.hashCode()));
         if (param0 > 58) {
           return var3.field_h;
         }

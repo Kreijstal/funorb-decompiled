@@ -16,7 +16,7 @@ final class kw extends TileEffect {
     static String field_n;
 
     final static void a(boolean param0) {
-        gk.field_d = 0;
+        ChatComposerState.field_d = 0;
         CreatureSpriteRenderer.field_q = param0 ? true : false;
     }
 

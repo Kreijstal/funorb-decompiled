@@ -37,7 +37,7 @@ final class kja {
         field_e = null;
     }
 
-    final static int a(int param0) {
+    final static int getCurrentCalendarYear(int param0) {
         if (param0 == 27168) {
           return new Date().getYear() + 1900;
         }
@@ -45,12 +45,12 @@ final class kja {
         return new Date().getYear() + 1900;
     }
 
-    final static void a(int param0, byte param1, LeaderboardQueryResult param2) {
+    final static void sendLeaderboardRequest(int param0, byte param1, LeaderboardQueryResult param2) {
         BitPacketBuffer var3 = null;
         try {
           if (param1 < 1) {
             LeaderboardQueryResult var4 = (LeaderboardQueryResult) null;
-            kja.a(80, (byte) 81, (LeaderboardQueryResult) null);
+            kja.sendLeaderboardRequest(80, (byte) 81, (LeaderboardQueryResult) null);
           }
           var3 = StandardContentDialog.field_fb;
           var3.writeCipheredByte(param0, (byte) 108);

@@ -114,13 +114,13 @@ final class MenuSelectionState {
         this.field_h = 0;
         this.field_a = 0;
         if (0 == this.field_f) {
-          if (96 != gf.field_k) {
+          if (96 != TileSpriteParticleAnimation.field_k) {
             if (this.field_f == 0) {
-              this.field_h = gf.field_k;
+              this.field_h = TileSpriteParticleAnimation.field_k;
             }
             if (this.field_f != 0) {
-              if (this.field_f == 0 && (gf.field_k == 98 ||
-                gf.field_k == 99)) {
+              if (this.field_f == 0 && (TileSpriteParticleAnimation.field_k == 98 ||
+                TileSpriteParticleAnimation.field_k == 99)) {
                 this.field_b = true;
                 if (this.field_g >= 0) {
                   this.field_c = false;
@@ -130,7 +130,7 @@ final class MenuSelectionState {
                 }
               }
             } else {
-              if (gf.field_k == 97) {
+              if (TileSpriteParticleAnimation.field_k == 97) {
                 this.field_g = this.field_g + 1;
                 if (this.field_g >= this.field_e) {
                   this.field_g = 0;
@@ -139,8 +139,8 @@ final class MenuSelectionState {
                 this.field_c = false;
               }
               if (this.field_f == 0 &&
-                (gf.field_k == 98 ||
-                gf.field_k == 99)) {
+                (TileSpriteParticleAnimation.field_k == 98 ||
+                TileSpriteParticleAnimation.field_k == 99)) {
                 this.field_b = true;
                 if (this.field_g >= 0) {
                   this.field_c = false;
@@ -163,14 +163,14 @@ final class MenuSelectionState {
           this.field_g = this.field_g - 1;
         }
         if (this.field_f == 0) {
-          this.field_h = gf.field_k;
+          this.field_h = TileSpriteParticleAnimation.field_k;
         }
         boolean decompiledFrameRemainder0 = true;
         if (this.field_f == 0) {
-          if ((gf.field_k != 97) &&
+          if ((TileSpriteParticleAnimation.field_k != 97) &&
             (decompiledFrameRemainder0 = (this.field_f == 0)) &&
-            (decompiledFrameRemainder0 = (gf.field_k == 98 ||
-            gf.field_k == 99))) {
+            (decompiledFrameRemainder0 = (TileSpriteParticleAnimation.field_k == 98 ||
+            TileSpriteParticleAnimation.field_k == 99))) {
             this.field_b = true;
             if (this.field_g < 0) {
               this.field_g = param0;
@@ -191,8 +191,8 @@ final class MenuSelectionState {
           }
         }
         if ((decompiledFrameRemainder0) && (this.field_f == 0 &&
-          (gf.field_k == 98 ||
-          gf.field_k == 99))) {
+          (TileSpriteParticleAnimation.field_k == 98 ||
+          TileSpriteParticleAnimation.field_k == 99))) {
           this.field_b = true;
           if (this.field_g < 0) {
             this.field_g = param0;
@@ -226,14 +226,14 @@ final class MenuSelectionState {
         if (param0) {
           this.field_h = 0;
           if (this.field_f == 0) {
-            this.field_h = gf.field_k;
+            this.field_h = TileSpriteParticleAnimation.field_k;
           }
           return;
         }
         this.field_f = 60;
         this.field_h = 0;
         if (this.field_f == 0) {
-          this.field_h = gf.field_k;
+          this.field_h = TileSpriteParticleAnimation.field_k;
         }
     }
 
@@ -250,13 +250,13 @@ final class MenuSelectionState {
         this.field_b = false;
         this.field_h = 0;
         if (0 == this.field_f) {
-          this.field_h = gf.field_k;
+          this.field_h = TileSpriteParticleAnimation.field_k;
           if (this.field_f != 0) {
             if (!param0) {
               this.handleVerticalMenuKeys(true);
             }
           } else {
-            if (98 == gf.field_k) {
+            if (98 == TileSpriteParticleAnimation.field_k) {
               if (this.field_g <= 0) {
                 this.field_g = this.field_e;
               }
@@ -270,7 +270,7 @@ final class MenuSelectionState {
           }
         } else {
           if (this.field_f == 0 &&
-            98 == gf.field_k) {
+            98 == TileSpriteParticleAnimation.field_k) {
             if (this.field_g <= 0) {
               this.field_g = this.field_e;
             }
@@ -285,7 +285,7 @@ final class MenuSelectionState {
         if (0 != this.field_f) {
           return;
         }
-        if (gf.field_k != 99) {
+        if (TileSpriteParticleAnimation.field_k != 99) {
           return;
         }
         this.field_g = this.field_g + 1;

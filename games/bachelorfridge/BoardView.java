@@ -1867,7 +1867,7 @@ final class BoardView {
           QuickChatParameterType.field_b.draw(-42 + var28.field_c, -this.field_d + 106 + var28.field_a);
           var7Lifetime1 = var3;
           if (CreatureProfileDialog.field_p != -1) {
-            var7Lifetime1 = -6 + (6 * CreatureProfileDialog.field_p / 640 + 6 * gd.field_m / 480);
+            var7Lifetime1 = -6 + (6 * CreatureProfileDialog.field_p / 640 + 6 * PointerYAndBoardTileState.field_m / 480);
           }
           PacketBuffer.field_f.draw(-16 + (var28.field_c + var7Lifetime1), var28.field_a - (-106 + this.field_d) + (var7Lifetime1 >> 1));
         }
@@ -2324,7 +2324,7 @@ final class BoardView {
               this.field_s = var3;
               this.field_h = var4;
             }
-            if (this.field_p.isOpaqueAt(var7.field_c, var7.field_a, CreatureProfileDialog.field_p, gd.field_m)) {
+            if (this.field_p.isOpaqueAt(var7.field_c, var7.field_a, CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m)) {
               this.field_q = var3;
               this.field_r = var4;
             }

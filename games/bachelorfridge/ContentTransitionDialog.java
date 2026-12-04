@@ -12,7 +12,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static ResourceArchive field_U;
     private AlphaWidgetContainer field_S;
     private int field_bb;
-    private kf field_Y;
+    private ParticleRandomAndLobbyLayoutState field_Y;
     private UiWidget field_T;
     static String field_eb;
 

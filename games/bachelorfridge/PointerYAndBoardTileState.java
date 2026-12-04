@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class gd extends pu {
+final class PointerYAndBoardTileState extends pu {
     static Calendar field_o;
     static int field_m;
     static LobbyOptionWidget[][] field_n;
@@ -17,7 +17,7 @@ final class gd extends pu {
         return -var3 + (param2 + var3) / param0;
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, Sprite param4, int param5, int param6, int param7, BitmapFont param8, int param9, int param10) {
+    final static void configureMembershipPriceBadge(int param0, int param1, int param2, byte param3, Sprite param4, int param5, int param6, int param7, BitmapFont param8, int param9, int param10) {
         try {
           IterableDualLinkDeque.field_b = param1;
           ArchiveRequest.field_p = param7;

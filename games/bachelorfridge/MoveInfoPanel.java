@@ -2,18 +2,18 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class MoveInfoPanel {
-    private jj[] field_g;
+    private IndexedGameOptionWidget[] field_g;
     private BattleScreen field_m;
     static IntrusiveNodeHashTable field_f;
     private UiComponent field_j;
     static UiComponent field_e;
     private Sprite field_k;
-    private jj field_i;
+    private IndexedGameOptionWidget field_i;
     UiComponent field_l;
     static String field_n;
     private int field_c;
     static Sprite field_a;
-    private jj field_h;
+    private IndexedGameOptionWidget field_h;
     private int[] field_b;
     private UiComponent field_d;
     private int[] field_o;
@@ -30,7 +30,7 @@ final class MoveInfoPanel {
 
     final void handleMoveButtonInput(byte param0) {
         int stackIn_13_0 = 0;
-        jj var3;
+        IndexedGameOptionWidget var3;
         int var4;
         int var5;
         int var6;
@@ -44,7 +44,7 @@ final class MoveInfoPanel {
         if (!this.field_m.isLocalPlayerCreature(var10.field_s, 2)) {
           return;
         }
-        var3 = (jj) (this.field_d.children.beginForward((byte) 90));
+        var3 = (IndexedGameOptionWidget) (this.field_d.children.beginForward((byte) 90));
         var4 = 0;
         if (param0 <= 31) {
           field_n = (String) null;
@@ -105,7 +105,7 @@ final class MoveInfoPanel {
           } else {
             var3.field_vb = 0;
           }
-          var3 = (jj) (this.field_d.children.nextForward(0));
+          var3 = (IndexedGameOptionWidget) (this.field_d.children.nextForward(0));
         }
         if (this.field_m.field_n != var10.field_s.ownerIndex) {
           this.field_l.field_kb = this.field_d.field_kb + 30;
@@ -131,7 +131,7 @@ final class MoveInfoPanel {
         try {
           var3_int = 0;
           if (param0 >= -121) {
-            this.field_i = (jj) null;
+            this.field_i = (IndexedGameOptionWidget) null;
           }
           var4 = param1;
           for (var5 = 0; var4.length > var5; var5++) {
@@ -214,7 +214,7 @@ final class MoveInfoPanel {
         int var6;
         int var7;
         int var8_int;
-        jj var8;
+        IndexedGameOptionWidget var8;
         int var9;
         CreatureOrder var10;
         int var11;
@@ -281,7 +281,7 @@ final class MoveInfoPanel {
               }
               CreatureActor.field_h.drawCentred(HoveringStatusVisual.field_k[var25.field_s.statusId], this.field_d.field_kb + var8_int, var9 + this.field_d.field_rb, 2, -1);
             }
-            var8 = (jj) (this.field_d.children.beginForward((byte) 90));
+            var8 = (IndexedGameOptionWidget) (this.field_d.children.beginForward((byte) 90));
             var9 = 0;
             var10 = this.field_m.findQueuedCreatureOrder(var25, true);
             while (var8 != null) {
@@ -295,7 +295,7 @@ final class MoveInfoPanel {
                   if (CreaturePartAnimationReference.findMoveDefinitionById(-125, var8.field_zb).kind == 3) {
                     continue;
                   }
-                  var8 = (jj) (this.field_d.children.nextForward(0));
+                  var8 = (IndexedGameOptionWidget) (this.field_d.children.nextForward(0));
                   continue;
                 }
                 var26 = CreaturePartAnimationReference.findMoveDefinitionById(116, var8.field_zb);
@@ -354,12 +354,12 @@ final class MoveInfoPanel {
                 if (CreaturePartAnimationReference.findMoveDefinitionById(-125, var8.field_zb).kind == 3) {
                   continue;
                 }
-                var8 = (jj) (this.field_d.children.nextForward(0));
+                var8 = (IndexedGameOptionWidget) (this.field_d.children.nextForward(0));
                 continue;
               }
               break;
             }
-            var8 = (jj) (this.field_d.children.beginForward((byte) 90));
+            var8 = (IndexedGameOptionWidget) (this.field_d.children.beginForward((byte) 90));
             while (var8 != null) {
               boolean decompiledFrameRemainder0 = true;
               var24 = CreaturePartAnimationReference.findMoveDefinitionById(-95, var8.field_zb);
@@ -496,10 +496,10 @@ final class MoveInfoPanel {
                 SoftwareRasterizer.drawThickLine(this.field_d.field_kb + var8.field_kb, this.field_d.field_rb + var8.field_rb, (var8.field_sb >> 1) + var8.field_kb + this.field_d.field_kb + 6, 6 + (var8.field_rb + this.field_d.field_rb) + (var8.field_p >> 1), 65793, 4);
                 SoftwareRasterizer.drawThickLine(this.field_d.field_kb + var8.field_kb + 1, 1 + (this.field_d.field_rb + var8.field_rb), 5 + ((var8.field_sb >> 1) + var8.field_kb + this.field_d.field_kb), 5 + (var8.field_p >> 1) + (var8.field_rb + this.field_d.field_rb), 16711680, 2);
               }
-              var8 = (jj) (this.field_d.children.nextForward(0));
+              var8 = (IndexedGameOptionWidget) (this.field_d.children.nextForward(0));
             }
             if (this.field_m.field_r) {
-              var8 = (jj) (this.field_d.children.beginForward((byte) 90));
+              var8 = (IndexedGameOptionWidget) (this.field_d.children.beginForward((byte) 90));
               while (var8 != null) {
                 if (var8.field_T &&
                   50 < var8.field_vb) {
@@ -507,7 +507,7 @@ final class MoveInfoPanel {
                   var12 = 620;
                   var13 = SoundCache.field_a.field_rb;
                   var14_int = 4 + CreatureProfileDialog.field_p;
-                  var15_int = gd.field_m + 4;
+                  var15_int = PointerYAndBoardTileState.field_m + 4;
                   if (!var8.field_yb) {
                     stackIn_175_0 = (var25.field_s.isMoveCoolingDown(0, var8.field_zb)) ? 1 : 0;
                   } else {
@@ -526,7 +526,7 @@ final class MoveInfoPanel {
                   }
                   IconButtonMenuScreen.drawMoveTooltip(var13, var17 != 0, 20, var28, var14_int, var12, var15_int, var16 != 0, var25.field_s.getAttackDamageMultiplier(var28, -5313));
                 }
-                var8 = (jj) (this.field_d.children.nextForward(0));
+                var8 = (IndexedGameOptionWidget) (this.field_d.children.nextForward(0));
               }
               if (this.field_i.field_vb > 50 &&
                 this.field_i.field_T &&
@@ -534,7 +534,7 @@ final class MoveInfoPanel {
                 var30 = LobbyActionMenu.field_zb[var25.field_s.statusId].name;
                 var29 = LobbyActionMenu.field_zb[var25.field_s.statusId].description;
                 var13 = CreatureProfileDialog.field_p + 4;
-                var14_int = gd.field_m + 4;
+                var14_int = PointerYAndBoardTileState.field_m + 4;
                 var15_int = CreatureActor.field_h.maxLineWidth(var29, 200) + 10;
                 if (var15_int + var13 > 620) {
                   var13 = var13 + (-20 - var15_int - (var13 - 640));
@@ -552,7 +552,7 @@ final class MoveInfoPanel {
                 var10 != null) {
                 var31 = CreaturePartAnimationReference.findMoveDefinitionById(-128, var10.moveId);
                 var12 = CreatureProfileDialog.field_p + 4;
-                var13 = gd.field_m + 4;
+                var13 = PointerYAndBoardTileState.field_m + 4;
                 var14 = var31.a((byte) 37);
                 var15 = var31.description;
                 stackIn_199_0 = (var31.kind != 1) ? 0 : 1;
@@ -613,13 +613,13 @@ final class MoveInfoPanel {
         int var3;
         int var4;
         int var5;
-        jj var6;
-        jj var7;
+        IndexedGameOptionWidget var6;
+        IndexedGameOptionWidget var7;
         int var7_int;
-        jj[] var8;
+        IndexedGameOptionWidget[] var8;
         int var8_int;
         int var9;
-        jj var10;
+        IndexedGameOptionWidget var10;
         int var11;
         CreatureActor var12;
         MoveDefinition var13;
@@ -635,7 +635,7 @@ final class MoveInfoPanel {
         } else {
           var4Lifetime1 = this.countAttackAndSpecialMoves((byte) -127, var12.field_s.field_m);
         }
-        this.field_g = new jj[var4Lifetime1];
+        this.field_g = new IndexedGameOptionWidget[var4Lifetime1];
         var5 = -1;
         for (var6_int = 0; var6_int < var12.field_s.field_m.length; var6_int++) {
           if (var12.field_s.field_m[var6_int] != -1) {
@@ -819,16 +819,16 @@ final class MoveInfoPanel {
     private final void createMoveButton(byte param0, int param1, int param2, boolean param3, int param4, int param5) {
         int stackIn_39_0 = 0;
         int stackIn_44_0 = 0;
-        jj stackIn_52_0 = null;
+        IndexedGameOptionWidget stackIn_52_0 = null;
         Sprite stackIn_53_1 = null;
-        jj stackIn_55_0 = null;
+        IndexedGameOptionWidget stackIn_55_0 = null;
         boolean stackIn_56_1 = false;
         double var7;
         int var9;
         int var10;
         int var11;
         var11 = BachelorFridge.field_y;
-        this.field_g[param5] = new jj(param4);
+        this.field_g[param5] = new IndexedGameOptionWidget(param4);
         this.field_g[param5].field_sb = 32;
         this.field_g[param5].field_p = 32;
         var7 = (double)(-(2 * param2) + 2 * param5 + 1) * 3.141592653589793 / (double)(2 * param2);
@@ -952,8 +952,8 @@ final class MoveInfoPanel {
           this.field_j.field_gb = 16777215;
           this.field_d = new UiComponent("moveselect", this.field_j, -15, 162, 192, 170, "");
           this.field_l = new UiComponent("stats", param1, 0, 360, 60, 20, tv.field_n);
-          this.field_i = new jj(0);
-          this.field_h = new jj(0);
+          this.field_i = new IndexedGameOptionWidget(0);
+          this.field_h = new IndexedGameOptionWidget(0);
           this.field_d.addChildComponent(-1, this.field_i);
           this.field_o = new int[256];
           for (var3_int = 0; var3_int < 256; var3_int++) {

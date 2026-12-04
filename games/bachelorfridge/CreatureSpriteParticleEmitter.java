@@ -223,7 +223,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   } else {
                     var12.field_Ib.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, HailSpecial.field_p);
                     var12.field_Fb.field_Z = mc.field_i;
-                    var12.field_Db.field_Z = im.field_b;
+                    var12.field_Db.field_Z = MemberAccessMessages.field_b;
                   }
                 } else {
                   var12.field_Ib.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, TimedAreaAttackAnimation.field_t);
@@ -330,7 +330,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   } else {
                     if (var6 <= var12.field_Jb) {
                       if (0 != (var8 & ~var12.field_xb)) {
-                        var25_int = ho.highestSetBitMask(91, ~var12.field_xb & var8);
+                        var25_int = CreatureFoodSlotEntry.highestSetBitMask(91, ~var12.field_xb & var8);
                         var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, VoronoiNoiseOperator.field_s);
                         if (0 < var25_int &&
                           null != RatedMatchSetupPanel.field_j &&
@@ -354,7 +354,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                       var24Lifetime2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{null, Integer.toString(var6)}, QuickChatPhraseDefinition.field_q);
                     } else {
                       if ((~var12.field_xb & var8) != 0) {
-                        var25_int = ho.highestSetBitMask(86, ~var12.field_xb & var8);
+                        var25_int = CreatureFoodSlotEntry.highestSetBitMask(86, ~var12.field_xb & var8);
                         var24Lifetime2 = BirthDateValidator.field_f;
                         if (var25_int > 0 &&
                           RatedMatchSetupPanel.field_j != null &&
@@ -444,7 +444,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   }
                 } else {
                   if (var26Lifetime1 == 0) {
-                    var24Lifetime2 = var34 + "<br>" + FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var25)}, jn.field_a);
+                    var24Lifetime2 = var34 + "<br>" + FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var25)}, LobbyDialogFrameState.field_a);
                   } else {
                     var24Lifetime2 = var34 + "<br>" + ra.field_l + (String) (var25);
                   }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ho extends IntrusiveNode {
+final class CreatureFoodSlotEntry extends IntrusiveNode {
     static UiComponent field_g;
     static String field_f;
     int field_i;
@@ -17,12 +17,12 @@ final class ho extends IntrusiveNode {
         field_f = null;
     }
 
-    final ho copyOptionSelection(byte param0) {
+    final CreatureFoodSlotEntry copyOptionSelection(byte param0) {
         if (param0 > 45) {
-          return new ho(this.field_h, this.field_i);
+          return new CreatureFoodSlotEntry(this.field_h, this.field_i);
         }
         field_j = (IndexedSprite[]) null;
-        return new ho(this.field_h, this.field_i);
+        return new CreatureFoodSlotEntry(this.field_h, this.field_i);
     }
 
     final static int highestSetBitMask(int param0, int param1) {
@@ -39,7 +39,7 @@ final class ho extends IntrusiveNode {
         return -114;
     }
 
-    ho(CreatureTableEntry param0, int param1) {
+    CreatureFoodSlotEntry(CreatureTableEntry param0, int param1) {
         try {
           this.field_i = param1;
           this.field_h = param0;

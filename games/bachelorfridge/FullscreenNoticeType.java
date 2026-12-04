@@ -103,7 +103,7 @@ final class FullscreenNoticeType {
           if (78 == IncomingGamePacketState.field_a) {
             if (null != mg.field_m) {
               if (!mg.field_m.hasCompletedFridgeTutorial((byte) 127)) {
-                ColorFillOperator.b(0, 20208);
+                ColorFillOperator.initializeFridgeTutorialStages(0, 20208);
               }
               var9 = CreatureStatusVisual.a(0, BrickPatternOperator.field_m);
               var1 = var9;

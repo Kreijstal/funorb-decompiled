@@ -78,7 +78,7 @@ final class ChangeHealthAndStatusEffect extends EventEffect {
         }
         if (null == SpriteState.field_s) {
           SpriteState.field_s = new WidgetTheme();
-          SpriteState.field_s.initializeWidgetStyles(jca.field_a, true);
+          SpriteState.field_s.initializeWidgetStyles(InterfaceFontState.field_a, true);
           SpriteState.field_s.field_k = 0;
           SpriteState.field_s.field_f = 2763306;
           SpriteState.field_s.field_n = 14;

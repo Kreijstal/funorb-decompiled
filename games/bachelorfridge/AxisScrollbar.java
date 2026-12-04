@@ -27,7 +27,7 @@ final class AxisScrollbar extends UiComponent {
             this.field_Ab = this.field_Ab - 1;
           }
           if (this.field_Ab == 0) {
-            if (gd.field_m >= this.field_wb.field_M + this.field_wb.field_I) {
+            if (PointerYAndBoardTileState.field_m >= this.field_wb.field_M + this.field_wb.field_I) {
               return false;
             }
             this.field_Ab = 3;
@@ -217,7 +217,7 @@ final class AxisScrollbar extends UiComponent {
             this.field_Ab = this.field_Ab - 1;
           }
           if (this.field_Ab == 0) {
-            if (gd.field_m < this.field_wb.field_p + (this.field_wb.field_M + this.field_wb.field_I) + this.field_wb.field_hb) {
+            if (PointerYAndBoardTileState.field_m < this.field_wb.field_p + (this.field_wb.field_M + this.field_wb.field_I) + this.field_wb.field_hb) {
               return false;
             }
             this.field_Ab = 3;

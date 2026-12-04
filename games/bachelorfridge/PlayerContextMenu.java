@@ -78,7 +78,7 @@ final class PlayerContextMenu {
             if (0 == SavedRasterState.field_g) {
               this.field_a.addTextAction(FoodBasketItemList.field_c, true, 12);
             }
-            this.field_a.addTextAction(ho.field_f, true, 13);
+            this.field_a.addTextAction(CreatureFoodSlotEntry.field_f, true, 13);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -121,7 +121,7 @@ final class PlayerContextMenu {
           this.field_e != LabeledWidgetContainer.field_F &&
           SnowAnimation.field_w != null &&
           ZombiesEvent.d(-117)) {
-          var7 = gf.a(this.field_e, false);
+          var7 = TileSpriteParticleAnimation.lookupLobbyProfileById(this.field_e, false);
           var4 = ImageProducerRasterBuffer.findLobbyPlayerById(this.field_e, 28791);
           var5 = this.getTargetDisplayName(8510);
           if (var4 != null) {

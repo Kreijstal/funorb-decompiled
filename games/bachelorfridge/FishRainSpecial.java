@@ -120,7 +120,7 @@ final class FishRainSpecial extends SpecialOrder {
         try {
           ZombiesEvent.field_q.drawOpaque(0, 0);
           for (var2_int = 0; 8 > var2_int; var2_int++) {
-            jf.field_l.draw(14 + var2_int * 77, 89);
+            RasterClipAndTileIconState.field_l.draw(14 + var2_int * 77, 89);
             if (DiskCacheRequest.field_s[var2_int].field_T ||
               BananarangAnimation.field_Q - 1 == var2_int) {
               InvincibleSpecial.field_p.draw(77 * var2_int + 14, 89);

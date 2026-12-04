@@ -65,8 +65,8 @@ final class FishRainEvent extends SpecialEvent {
         }
         ProxySocketConnector.field_g.position = 0;
         ProxySocketConnector.field_g.writeByte(12, 0);
-        ProxySocketConnector.field_g.writeInt(ia.field_k.nextInt(), -1615464796);
-        ProxySocketConnector.field_g.writeInt(ia.field_k.nextInt(), -1615464796);
+        ProxySocketConnector.field_g.writeInt(TimedCreatureActionAnimation.field_k.nextInt(), -1615464796);
+        ProxySocketConnector.field_g.writeInt(TimedCreatureActionAnimation.field_k.nextInt(), -1615464796);
         ProxySocketConnector.field_g.writeByte(param3, 0);
         ProxySocketConnector.field_g.writeByte(param2, 0);
         ProxySocketConnector.field_g.writeShort(param1, -113);

@@ -35,13 +35,13 @@ final class FridgeScreen {
         if (1 == lf.field_c &&
           !this.field_h &&
           !this.hasReturningDrag((byte) -77)) {
-          if (this.isInsideFridgeDragArea(CreatureProfileDialog.field_p, gd.field_m, false)) {
-            var5 = this.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m);
+          if (this.isInsideFridgeDragArea(CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m, false)) {
+            var5 = this.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, PointerYAndBoardTileState.field_m);
             if (var5 != null) {
-              discarded$0 = this.getFridgeBandAtY(-1, gd.field_m);
+              discarded$0 = this.getFridgeBandAtY(-1, PointerYAndBoardTileState.field_m);
               var5.unlink(false);
               var5.resetCreatureActions(0);
-              this.field_j = new MiniCreatureStatsPanel(CreatureProfileDialog.field_p, gd.field_m, var5, var5.field_u, var5.field_l);
+              this.field_j = new MiniCreatureStatsPanel(CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m, var5, var5.field_u, var5.field_l);
               this.field_h = true;
             }
           }
@@ -59,7 +59,7 @@ final class FridgeScreen {
               this.field_j.field_c.field_v.setAnimationSequence(false, 0, 0, true, -1);
               this.field_j = null;
             } else {
-              if (this.tryPositionCreatureInFridge(this.field_j.field_c, gd.field_m, -19906, CreatureProfileDialog.field_p)) {
+              if (this.tryPositionCreatureInFridge(this.field_j.field_c, PointerYAndBoardTileState.field_m, -19906, CreatureProfileDialog.field_p)) {
                 RasterBuffer.playBattleSound(2, 7758);
                 this.field_m.addLast(this.field_j.field_c, param0);
                 this.field_j = null;
@@ -68,7 +68,7 @@ final class FridgeScreen {
                   if (this.field_c.field_s == null &&
                     this.field_c.field_o <= 0) {
                     this.field_c.field_k = this.field_j.field_c;
-                    this.field_c.field_s = new gaa(100, 150, 440, 160, this.hasEnoughCreaturesToDeleteOne(83), this.field_c.field_k);
+                    this.field_c.field_s = new CreatureRemovalConfirmationDialog(100, 150, 440, 160, this.hasEnoughCreaturesToDeleteOne(83), this.field_c.field_k);
                   }
                 } else {
                   if (null == this.field_c.field_s) {
@@ -83,7 +83,7 @@ final class FridgeScreen {
         if (this.field_j != null) {
           this.field_j.a((byte) 125);
           if (this.field_h) {
-            this.field_j.field_a = (float)gd.field_m;
+            this.field_j.field_a = (float)PointerYAndBoardTileState.field_m;
             this.field_j.field_i = (float)CreatureProfileDialog.field_p;
           } else {
             if (!this.field_j.field_d) {
@@ -103,7 +103,7 @@ final class FridgeScreen {
         while (var2Lifetime1 < this.field_i.length) {
           for (var3 = 0; var3 < this.field_i.length; var3++) {
             if (null != this.field_i[var2Lifetime1][var3].field_f &&
-              PerlinNoiseOperator.field_y[this.field_i[var2Lifetime1][var3].field_e].isOpaqueAt(this.field_i[var2Lifetime1][var3].field_f.field_p, this.field_i[var2Lifetime1][var3].field_f.field_j, CreatureProfileDialog.field_p, gd.field_m)) {
+              PerlinNoiseOperator.field_y[this.field_i[var2Lifetime1][var3].field_e].isOpaqueAt(this.field_i[var2Lifetime1][var3].field_f.field_p, this.field_i[var2Lifetime1][var3].field_f.field_j, CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m)) {
               Crc32Table.a(7, (byte) 119);
             }
           }
@@ -131,8 +131,8 @@ final class FridgeScreen {
         var2 = 30 % ((param0 - 6) / 58);
         if (!(CreatureProfileDialog.field_p >= this.field_k.field_l.field_kb) ||
           !(this.field_k.field_l.field_kb + this.field_k.field_l.field_sb >= CreatureProfileDialog.field_p) ||
-          !(gd.field_m >= this.field_k.field_l.field_rb) ||
-          !(this.field_k.field_l.field_p + this.field_k.field_l.field_rb >= gd.field_m)) {
+          !(PointerYAndBoardTileState.field_m >= this.field_k.field_l.field_rb) ||
+          !(this.field_k.field_l.field_p + this.field_k.field_l.field_rb >= PointerYAndBoardTileState.field_m)) {
           if (CreatureProfileDialog.field_p <= 376) {
             return false;
           }
@@ -252,22 +252,22 @@ final class FridgeScreen {
         this.field_k.drawFoodShopAndFreezer(param1, 8687);
         if (this.field_j != null) {
           if (this.isPointerOverFreezerDropTarget(-122)) {
-            kaa.field_l[0].draw(param1 + 0, 6);
+            ClientModeAndKeyboardState.field_l[0].draw(param1 + 0, 6);
             if (this.field_l < 2) {
-              kaa.field_l[1].draw(0 + param1, 72);
+              ClientModeAndKeyboardState.field_l[1].draw(0 + param1, 72);
             } else {
               if (this.field_l >= 4) {
                 if (this.field_l < 6) {
-                  kaa.field_l[2].draw(0 + param1, 72);
+                  ClientModeAndKeyboardState.field_l[2].draw(0 + param1, 72);
                 } else {
                   if (8 <= this.field_l) {
-                    kaa.field_l[1].draw(0 + param1, 72);
+                    ClientModeAndKeyboardState.field_l[1].draw(0 + param1, 72);
                   } else {
-                    kaa.field_l[3].draw(param1 + 0, 72);
+                    ClientModeAndKeyboardState.field_l[3].draw(param1 + 0, 72);
                   }
                 }
               } else {
-                kaa.field_l[3].draw(param1 + 0, 72);
+                ClientModeAndKeyboardState.field_l[3].draw(param1 + 0, 72);
               }
             }
             this.field_l = this.field_l + 1;
@@ -536,8 +536,8 @@ final class FridgeScreen {
         int var2 = -24 / ((param0 + 54) / 43);
         if (BirthDateChatEnableForm.field_H.field_kb <= CreatureProfileDialog.field_p &&
           BirthDateChatEnableForm.field_H.field_sb + BirthDateChatEnableForm.field_H.field_kb >= CreatureProfileDialog.field_p &&
-          BirthDateChatEnableForm.field_H.field_rb <= gd.field_m &&
-          gd.field_m <= BirthDateChatEnableForm.field_H.field_p + BirthDateChatEnableForm.field_H.field_rb) {
+          BirthDateChatEnableForm.field_H.field_rb <= PointerYAndBoardTileState.field_m &&
+          PointerYAndBoardTileState.field_m <= BirthDateChatEnableForm.field_H.field_p + BirthDateChatEnableForm.field_H.field_rb) {
           return true;
         }
         return false;
@@ -585,7 +585,7 @@ final class FridgeScreen {
           this.field_k.field_a == 2 && LinkWidgetRenderer.field_f) {
           Crc32Table.a(30, (byte) -35);
           FoodBasketInterface.initializeFoodBasketInterface(true, (byte) 99, 0);
-          iu.d(37);
+          IndexedBattleSoundAction.createFoodListViewport(37);
           StatusEffectInfo.a(true);
           sia.field_h = false;
           lg.a(true, 12, true);

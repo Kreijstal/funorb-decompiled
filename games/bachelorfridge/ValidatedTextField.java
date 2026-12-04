@@ -14,11 +14,11 @@ final class ValidatedTextField extends TextInputWidget implements FieldValidator
           return null;
         }
         if (param0 == 16) {
-          GreenCreatureParticleBurst.a(gd.field_m, CreatureProfileDialog.field_p - (this.field_P - this.width), false);
+          GreenCreatureParticleBurst.a(PointerYAndBoardTileState.field_m, CreatureProfileDialog.field_p - (this.field_P - this.width), false);
           return this.tooltip;
         }
         this.field_P = 104;
-        GreenCreatureParticleBurst.a(gd.field_m, CreatureProfileDialog.field_p - (this.field_P - this.width), false);
+        GreenCreatureParticleBurst.a(PointerYAndBoardTileState.field_m, CreatureProfileDialog.field_p - (this.field_P - this.width), false);
         return this.tooltip;
     }
 

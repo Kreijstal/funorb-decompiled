@@ -54,7 +54,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
               if (!param3) {
                 stackIn_23_0 = uc.field_k[var12];
               } else {
-                stackIn_23_0 = gk.field_a[var12];
+                stackIn_23_0 = ChatComposerState.field_a[var12];
               }
               var13 = stackIn_23_0;
               if (var7_int >= var13) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kaa extends pu {
+final class ClientModeAndKeyboardState extends pu {
     static Sprite[] field_l;
     static int field_m;
 
@@ -16,7 +16,7 @@ final class kaa extends pu {
           if (DefaultWidgetRenderer.field_q == HazmatEvent.field_s) {
             return false;
           }
-          gf.field_k = RatedQueueAndKeyboardState.field_a[DefaultWidgetRenderer.field_q];
+          TileSpriteParticleAnimation.field_k = RatedQueueAndKeyboardState.field_a[DefaultWidgetRenderer.field_q];
           DefeatedCreatureEntry.field_j = DefeatedCreatureEntry.field_i[DefaultWidgetRenderer.field_q];
           DefaultWidgetRenderer.field_q = param0 & 1 + DefaultWidgetRenderer.field_q;
           stackIn_5_0 = true;
@@ -46,14 +46,14 @@ final class kaa extends pu {
           return var1;
         }
         String var2 = (String) null;
-        kaa.a((String) null, (byte) -3);
+        ClientModeAndKeyboardState.containsNonAlphanumericCharacters((String) null, (byte) -3);
         if (var1.length() == 0) {
           var1 = NetworkArchiveRequest.field_t;
         }
         return var1;
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean containsNonAlphanumericCharacters(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -65,7 +65,7 @@ final class kaa extends pu {
         var4 = BachelorFridge.field_y;
         try {
           if (param1 != 63) {
-            kaa.releaseStatics((byte) -125);
+            ClientModeAndKeyboardState.releaseStatics((byte) -125);
           }
           for (var2_int = 0; param0.length() > var2_int; var2_int++) {
             var3 = param0.charAt(var2_int);

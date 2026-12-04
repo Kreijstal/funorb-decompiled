@@ -78,7 +78,7 @@ final class BacteriumBubbleAnimation extends BacteriumAnimation {
         if (Character.isISOControl(param1)) {
           return false;
         }
-        if (hm.isAsciiLetterOrDigit((byte) 121, param1)) {
+        if (AccountConfirmationAndInputState.isAsciiLetterOrDigit((byte) 121, param1)) {
           return true;
         }
         if (45 == param1) {

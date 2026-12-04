@@ -3,7 +3,7 @@
  */
 final class SleepAnimation extends EventAnimation {
     static long[] field_z;
-    static hw[] field_w;
+    static GameOptionButton[] field_w;
     static int[] field_A;
     private SleepEvent field_x;
     static IndexedSprite[] field_y;

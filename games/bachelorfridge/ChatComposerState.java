@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gk {
+final class ChatComposerState {
     static DefaultWidgetRenderer field_e;
     static int[] field_a;
     static String[][] field_c;

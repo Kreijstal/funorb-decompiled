@@ -191,7 +191,7 @@ final class BacteriumFoodContactAnimation extends BacteriumAnimation {
           if (param0 != -6) {
             field_j = (Sprite[]) null;
           }
-          InsanoSauceSpecial.c(false);
+          InsanoSauceSpecial.resetLobbyChatFilters(false);
           DirectionalCreatureSpriteReveal.field_m.closeAllDialogs((byte) -66);
           FridgeScreen.field_e = new LoginPanel(IncomingSpecial.field_p, (String) null, CreaturePartTransform.field_i, param2, param1);
           kka.field_l = new StandardContentDialog(DirectionalCreatureSpriteReveal.field_m, FridgeScreen.field_e);
@@ -218,7 +218,7 @@ final class BacteriumFoodContactAnimation extends BacteriumAnimation {
           if (param0 != -6) {
             field_j = (Sprite[]) null;
           }
-          InsanoSauceSpecial.c(false);
+          InsanoSauceSpecial.resetLobbyChatFilters(false);
           DirectionalCreatureSpriteReveal.field_m.closeAllDialogs((byte) -66);
           FridgeScreen.field_e = new LoginPanel(IncomingSpecial.field_p, (String) null, CreaturePartTransform.field_i, param2, param1);
           kka.field_l = new StandardContentDialog(DirectionalCreatureSpriteReveal.field_m, FridgeScreen.field_e);

@@ -257,7 +257,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
         }
     }
 
-    final static void c(boolean param0) {
+    final static void resetLobbyChatFilters(boolean param0) {
         CreaturePartTransform.field_i = false;
         ChatVisibilityState.field_b = param0 ? true : false;
         FridgeDirtLevelState.queueAccountUiAction(-1, 8192);

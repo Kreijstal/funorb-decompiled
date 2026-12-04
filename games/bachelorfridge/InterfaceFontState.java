@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jca {
+final class InterfaceFontState {
     static String field_b;
     static BitmapFont field_a;
 
@@ -9,7 +9,7 @@ final class jca {
         field_a = null;
         field_b = null;
         if (param0 != -8270) {
-          jca.releaseStatics(-125);
+          InterfaceFontState.releaseStatics(-125);
         }
     }
 

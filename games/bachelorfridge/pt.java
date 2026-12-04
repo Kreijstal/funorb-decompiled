@@ -163,7 +163,7 @@ final class pt implements WidgetRenderer {
                 if (param5) {
                   ProceduralTextureGraph.field_w[var23Lifetime2] = var27Lifetime1 >> TeleportEvent.field_s;
                   ra.field_s[var23Lifetime2] = var28Lifetime1 >> TeleportEvent.field_s;
-                  ji.field_i[var23Lifetime2] = var29Lifetime1;
+                  IntegerValueNode.field_i[var23Lifetime2] = var29Lifetime1;
                 }
                 var23Lifetime2++;
                 continue;

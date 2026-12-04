@@ -178,7 +178,7 @@ final class DraggableWidgetContainer extends WidgetWrapper {
             ((InteractiveWidget) (this.child)).field_z) &&
             this.field_u == 1) {
             var5_int = CreatureProfileDialog.field_p - (this.field_C + param0);
-            var6 = -param1 + (gd.field_m - this.field_L);
+            var6 = -param1 + (PointerYAndBoardTileState.field_m - this.field_L);
             if (var5_int != this.x ||
               this.y != var6) {
               this.y = var6;

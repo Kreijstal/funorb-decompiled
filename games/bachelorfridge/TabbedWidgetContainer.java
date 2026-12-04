@@ -107,7 +107,7 @@ final class TabbedWidgetContainer extends UiComponent {
         if (param1) {
           TabbedWidgetContainer.f((byte) 74);
         }
-        ho.field_g.setBounds(-4 + SoftwareRasterizer.field_c - 120, 31407, 438, var4 * 438 / var3 + (var2 + 202), 0);
+        CreatureFoodSlotEntry.field_g.setBounds(-4 + SoftwareRasterizer.field_c - 120, 31407, 438, var4 * 438 / var3 + (var2 + 202), 0);
     }
 
     final void layoutTabbedContainer(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
@@ -135,7 +135,7 @@ final class TabbedWidgetContainer extends UiComponent {
           return 84;
         }
         var2 = var2.toLowerCase();
-        return ((ji) (VerticalScrollbar.field_zb.get(!param1 ? true : false, (long)var2.hashCode()))).field_h;
+        return ((IntegerValueNode) (VerticalScrollbar.field_zb.get(!param1 ? true : false, (long)var2.hashCode()))).field_h;
     }
 
     private final void layoutTabsAndContentPanes(boolean param0, int param1, int param2) {

@@ -28,7 +28,7 @@ final class lf {
           MoveDefinition.b((byte) -34);
           mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, 31407, 400, 105, 350);
           RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, TimedCreaturePoseAnimation.field_m, nha.field_e);
-          iu.d(118);
+          IndexedBattleSoundAction.createFoodListViewport(118);
           SnowEvent.field_t = "";
           var1 = BananarangAnimation.field_Q;
           if (var1 == 0) {
@@ -60,7 +60,7 @@ final class lf {
             return;
           }
           if (7 == var1) {
-            SnowEvent.field_t = is.field_a;
+            SnowEvent.field_t = LoadingBackdropAndFoodLabels.field_a;
             return;
           }
           if (var1 != 8) {
@@ -73,7 +73,7 @@ final class lf {
         MoveDefinition.b((byte) -34);
         mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, 31407, 400, 105, 350);
         RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, TimedCreaturePoseAnimation.field_m, nha.field_e);
-        iu.d(118);
+        IndexedBattleSoundAction.createFoodListViewport(118);
         SnowEvent.field_t = "";
         var1Lifetime1 = BananarangAnimation.field_Q;
         if (var1Lifetime1 == 0) {
@@ -105,7 +105,7 @@ final class lf {
           return;
         }
         if (7 == var1Lifetime1) {
-          SnowEvent.field_t = is.field_a;
+          SnowEvent.field_t = LoadingBackdropAndFoodLabels.field_a;
           return;
         }
         if (var1Lifetime1 != 8) {

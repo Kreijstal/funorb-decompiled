@@ -86,7 +86,7 @@ class oka extends DefaultWidgetRenderer {
     }
 
     oka(int param0) {
-        this(jca.field_a, param0);
+        this(InterfaceFontState.field_a, param0);
     }
 
     final static String readHuffmanCompressedText(PacketBuffer param0, int param1, byte param2) {

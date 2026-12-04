@@ -77,7 +77,7 @@ final class QuickChatMenu extends UiComponent {
               OhNoAnimation.g(-26);
             } else {
               var5 = 32768 | this.field_yb[param1];
-              var6 = gk.field_d;
+              var6 = ChatComposerState.field_d;
               if (0 == var6 &&
                 null != SnowAnimation.field_w) {
                 var6 = 1;
@@ -86,8 +86,8 @@ final class QuickChatMenu extends UiComponent {
                 HomingMissileEvent.a(113, var6, param0, 1);
               }
               var8 = (String) null;
-              PetAttackSpecial.a(var5, gk.field_d, 110, (String) null, AlternateUsernameCredentials.field_k, param2);
-              ob.recordPendingQuickChatSelection(IntrusiveDeque.field_a, (byte) -47, gk.field_d, var5, AlternateUsernameCredentials.field_k);
+              PetAttackSpecial.a(var5, ChatComposerState.field_d, 110, (String) null, AlternateUsernameCredentials.field_k, param2);
+              ob.recordPendingQuickChatSelection(IntrusiveDeque.field_a, (byte) -47, ChatComposerState.field_d, var5, AlternateUsernameCredentials.field_k);
               OhNoAnimation.g(-26);
               FloatingNotice.resetLobbyRequestThrottle(true);
             }
@@ -146,18 +146,18 @@ final class QuickChatMenu extends UiComponent {
           field_wb = (IndexedSprite) null;
         }
         if (MeshFaceNormal.field_c != null &&
-          13 == gf.field_k) {
+          13 == TileSpriteParticleAnimation.field_k) {
           MeshFaceNormal.field_c = null;
           return true;
         }
         if (!CreatureSpriteRenderer.field_q) {
           if (MoveOrder.field_k ||
-            gf.field_k == 9 ||
-            gf.field_k == 10 ||
-            11 == gf.field_k) {
+            TileSpriteParticleAnimation.field_k == 9 ||
+            TileSpriteParticleAnimation.field_k == 10 ||
+            11 == TileSpriteParticleAnimation.field_k) {
             return CachedRasterTextureProvider.a(103, param0, param1);
           }
-          if (gf.field_k == 80) {
+          if (TileSpriteParticleAnimation.field_k == 80) {
             if (!PlaceCreatureEffect.d((byte) 23)) {
               return false;
             }
@@ -170,12 +170,12 @@ final class QuickChatMenu extends UiComponent {
           return false;
         }
         int var4 = GzipDecompressor.a(param3, 1, param0) ? 1 : 0;
-        if (gf.field_k == 80 ||
-          gf.field_k == 84) {
+        if (TileSpriteParticleAnimation.field_k == 80 ||
+          TileSpriteParticleAnimation.field_k == 84) {
           var4 = 1;
           CreatureSpriteRenderer.field_q = false;
         }
-        if (gf.field_k == 13) {
+        if (TileSpriteParticleAnimation.field_k == 13) {
           ClamsEvent.resetChatInputMode(-125);
           var4 = 1;
           CreatureSpriteRenderer.field_q = false;
@@ -299,7 +299,7 @@ final class QuickChatMenu extends UiComponent {
         int var7;
         int stackIn_3_0 = 0;
         var7 = BachelorFridge.field_y;
-        stackIn_3_0 = (gf.field_k != 85) ? 0 : 1;
+        stackIn_3_0 = (TileSpriteParticleAnimation.field_k != 85) ? 0 : 1;
         var4 = stackIn_3_0;
         if (null != this.field_Eb) {
           if (var4 != 0 &&

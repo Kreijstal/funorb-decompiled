@@ -107,7 +107,7 @@ final class TargetedAttackEvent extends AttackEvent {
           nha.field_a = var10[4];
           HuffmanCodec.field_a = var10[15];
           ProxyAuthenticationRequiredException.field_a = var10[3];
-          ho.field_j = new IndexedSprite[]{var10[13], var10[14]};
+          CreatureFoodSlotEntry.field_j = new IndexedSprite[]{var10[13], var10[14]};
           fw.field_f = var10[5];
           ThreePieceButtonRenderer.field_u = var10[0];
           uu.field_vb = var10[1];
@@ -386,7 +386,7 @@ final class TargetedAttackEvent extends AttackEvent {
         try {
           PizzaArenaTheme.field_i = new IntrusiveNodeHashTable(4);
           for (var1_int = 0; CreaturePoseAnimation.field_k.length > var1_int; var1_int++) {
-            PizzaArenaTheme.field_i.put((long)CreaturePoseAnimation.field_k[var1_int].toLowerCase().hashCode(), (byte) 69, new ji(var1_int));
+            PizzaArenaTheme.field_i.put((long)CreaturePoseAnimation.field_k[var1_int].toLowerCase().hashCode(), (byte) 69, new IntegerValueNode(var1_int));
           }
           if (param0 != 7) {
             field_v = (String) null;

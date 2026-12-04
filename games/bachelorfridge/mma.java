@@ -76,7 +76,7 @@ final class mma {
             if (ColorRowCache.field_a == DisplayMode.field_c &&
               CreatureEvent.pollIncomingBytes(1, 0)) {
               var6_intLifetime1 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
-              ij.field_m = null;
+              LoginExtraTextState.field_m = null;
               BrickPatternOperator.field_m.position = 0;
               IncomingGamePacketState.field_a = var6_intLifetime1;
               if (var6_intLifetime1 != 0 &&

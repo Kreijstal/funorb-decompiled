@@ -17,7 +17,7 @@ final class ColorFillOperator extends TextureOperator {
         try {
           var4_int = param2;
           if (0 == var4_int) {
-            this.a(param1.readUnsignedMedium(3), true);
+            this.unpackFixedPointRgb(param1.readUnsignedMedium(3), true);
           }
           if (param0 != -71) {
             this.field_n = 29;
@@ -37,9 +37,9 @@ final class ColorFillOperator extends TextureOperator {
         }
     }
 
-    private final void a(int param0, boolean param1) {
+    private final void unpackFixedPointRgb(int param0, boolean param1) {
         if (!param1) {
-          ColorFillOperator.b(-29, -88);
+          ColorFillOperator.initializeFridgeTutorialStages(-29, -88);
         }
         this.field_n = 4080 & param0 >> 4;
         this.field_l = 4080 & param0 >> 12;
@@ -48,7 +48,7 @@ final class ColorFillOperator extends TextureOperator {
 
     private ColorFillOperator(int param0) {
         super(0, false);
-        this.a(param0, true);
+        this.unpackFixedPointRgb(param0, true);
     }
 
     final int[][] getColorRow(boolean param0, int param1) {
@@ -113,7 +113,7 @@ final class ColorFillOperator extends TextureOperator {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void initializeFridgeTutorialStages(int param0, int param1) {
         MatchResultCreatureEntry.field_h = new TutorialLesson[11];
         MatchResultCreatureEntry.field_h[0] = (TutorialLesson) ((Object) new WelcomeTutorialLesson());
         MatchResultCreatureEntry.field_h[1] = (TutorialLesson) ((Object) new FridgeControlsTutorialLesson());
@@ -127,7 +127,7 @@ final class ColorFillOperator extends TextureOperator {
         MatchResultCreatureEntry.field_h[9] = (TutorialLesson) ((Object) new FirstBattleTutorialLesson());
         MatchResultCreatureEntry.field_h[10] = (TutorialLesson) ((Object) new BattleResultsTutorialLesson());
         if (param1 != 20208) {
-          ColorFillOperator.b(121, -115);
+          ColorFillOperator.initializeFridgeTutorialStages(121, -115);
         }
         CreatureType.field_n = param0;
         if (8 >= CreatureType.field_n) {

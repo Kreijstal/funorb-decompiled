@@ -6,7 +6,7 @@ final class RaiseSpecial extends SpecialOrder {
     static int field_p;
     static String field_r;
 
-    final static void a(gb param0, boolean param1, int param2) {
+    final static void a(QueuedByteAndShortPacket param0, boolean param1, int param2) {
         BitPacketBuffer var3 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
@@ -55,7 +55,7 @@ final class RaiseSpecial extends SpecialOrder {
           if (Character.isISOControl(param1)) {
             return false;
           }
-          if (hm.isAsciiLetterOrDigit((byte) 110, param1)) {
+          if (AccountConfirmationAndInputState.isAsciiLetterOrDigit((byte) 110, param1)) {
             return true;
           }
           var9 = HailEvent.field_s;

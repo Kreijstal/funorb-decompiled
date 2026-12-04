@@ -132,7 +132,7 @@ final class WidgetTheme {
           QuickChatParameterType.field_a = new IntrusiveNodeHashTable(256);
           var1_int = 35 % ((param0 + 49) / 38);
           for (var2 = 0; var2 < ArchiveIndex.field_h.length; var2++) {
-            QuickChatParameterType.field_a.put((long)ArchiveIndex.field_h[var2].toLowerCase().hashCode(), (byte) -34, new ji(var2));
+            QuickChatParameterType.field_a.put((long)ArchiveIndex.field_h[var2].toLowerCase().hashCode(), (byte) -34, new IntegerValueNode(var2));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -391,7 +391,7 @@ final class WidgetTheme {
           UiNode.field_n = UiNode.field_n + 1;
           LevitateEvent.field_t = FlirtEvent.field_q;
           CreatureProfileDialog.field_p = AccountCreationPanel.field_N;
-          gd.field_m = ReportTextField.field_A;
+          PointerYAndBoardTileState.field_m = ReportTextField.field_A;
           MissileLaunchTileReveal.field_f = DirectionalCreatureSpriteReveal.field_j;
           DirectionalCreatureSpriteReveal.field_j = false;
           lf.field_c = BevelOperator.field_l;

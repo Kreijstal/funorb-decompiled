@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class im {
+final class MemberAccessMessages {
     static boolean[][] field_c;
     static String field_a;
     static String field_b;
@@ -22,7 +22,7 @@ final class im {
         int var7Lifetime1;
         MusicPatchEnvelope.field_a[DirectionalCreatureParticleSweep.field_l] = param0;
         EmbossOperator.field_k[DirectionalCreatureParticleSweep.field_l] = DirectionalCreatureParticleSweep.field_l;
-        gk.field_a[DirectionalCreatureParticleSweep.field_l] = param1;
+        ChatComposerState.field_a[DirectionalCreatureParticleSweep.field_l] = param1;
         if (param1 >= waa.field_a) {
           if (HslAdjustOperator.field_u < param1) {
             AccountRequestState.field_c = param1;
@@ -42,7 +42,7 @@ final class im {
             ScavengerSpecial.field_r = var7;
           }
           if (param3) {
-            im.a(-109, 3, 88, true, 30, 109);
+            MemberAccessMessages.a(-109, 3, 88, true, 30, 109);
           }
           DirectionalCreatureParticleSweep.field_l = DirectionalCreatureParticleSweep.field_l + 1;
           if (var7 > AccountRequestState.field_c) {
@@ -69,7 +69,7 @@ final class im {
           ScavengerSpecial.field_r = var7Lifetime1;
         }
         if (param3) {
-          im.a(-109, 3, 88, true, 30, 109);
+          MemberAccessMessages.a(-109, 3, 88, true, 30, 109);
         }
         DirectionalCreatureParticleSweep.field_l = DirectionalCreatureParticleSweep.field_l + 1;
         if (var7Lifetime1 > AccountRequestState.field_c) {
@@ -92,7 +92,7 @@ final class im {
           var2_int = param1.readUnsignedShort((byte) 73);
           if (param0 != -22833) {
             var5 = (PacketBuffer) null;
-            im.decodeTileDamageEffect(9, (PacketBuffer) null);
+            MemberAccessMessages.decodeTileDamageEffect(9, (PacketBuffer) null);
           }
           var3 = param1.readUnsignedByte(param0 ^ -16734672);
           var4 = param1.readUnsignedByte(16711935);

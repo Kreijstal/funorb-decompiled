@@ -666,7 +666,7 @@ class UiComponent extends UiNode {
             this.field_ib = 0;
           }
         }
-        stackIn_30_1 = (!ProceduralTextureGraph.field_x) && (SoftwareRasterizer.field_f <= CreatureProfileDialog.field_p) && (SoftwareRasterizer.field_h > CreatureProfileDialog.field_p) && (SoftwareRasterizer.field_j <= gd.field_m) && (gd.field_m < SoftwareRasterizer.field_k);
+        stackIn_30_1 = (!ProceduralTextureGraph.field_x) && (SoftwareRasterizer.field_f <= CreatureProfileDialog.field_p) && (SoftwareRasterizer.field_h > CreatureProfileDialog.field_p) && (SoftwareRasterizer.field_j <= PointerYAndBoardTileState.field_m) && (PointerYAndBoardTileState.field_m < SoftwareRasterizer.field_k);
         this.field_E = stackIn_30_1;
         if (LevitateEvent.field_t == 0) {
           this.field_ib = 0;
@@ -689,7 +689,7 @@ class UiComponent extends UiNode {
         SoftwareRasterizer.setClip(var8, var9, var10, var11);
         if (this.field_ib != 0 &&
           this.field_ub) {
-          this.field_rb = -param5 + (-this.field_S + gd.field_m);
+          this.field_rb = -param5 + (-this.field_S + PointerYAndBoardTileState.field_m);
           this.field_kb = -param1 + CreatureProfileDialog.field_p - this.field_nb;
           if (this.field_kb < 0) {
             this.field_kb = 0;

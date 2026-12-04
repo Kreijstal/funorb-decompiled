@@ -67,7 +67,7 @@ final class ofa extends UiComponent {
           var10 = 50;
           var11 = 0;
           for (var12 = 0; MenuSelectionState.field_d.length > var12; var12++) {
-            var13 = new UiComponent(0L, param3, ij.field_l[var12]);
+            var13 = new UiComponent(0L, param3, LoginExtraTextState.field_l[var12]);
             var14 = new UiComponent(0L, param3, MenuSelectionState.field_d[var12]);
             var15 = param3.field_jb.stringWidth(MenuSelectionState.field_d[var12]);
             if (var15 > var11) {

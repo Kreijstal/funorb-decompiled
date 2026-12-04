@@ -208,7 +208,7 @@ class SpriteSampleOperator extends TextureOperator {
             MiniCreatureStatsPanel.field_f = stackIn_37_0 + stackIn_38_1;
           }
           GasCloudSpecial.field_q = FridgeCreature.field_w - (MiniCreatureStatsPanel.field_f >> 1);
-          fw.field_i.initializeMenuSelection(param4, param3 ^ -86, rh.findMenuItemAtPoint(CreatureProfileDialog.field_p, (byte) -126, gd.field_m), 0);
+          fw.field_i.initializeMenuSelection(param4, param3 ^ -86, rh.findMenuItemAtPoint(CreatureProfileDialog.field_p, (byte) -126, PointerYAndBoardTileState.field_m), 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

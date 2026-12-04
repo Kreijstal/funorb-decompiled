@@ -14,7 +14,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         if (!this.canSubmitDisplayName(-111)) {
           return;
         }
-        gaa.a(this.field_G.text, -123);
+        CreatureRemovalConfirmationDialog.a(this.field_G.text, -123);
     }
 
     private final boolean canSubmitDisplayName(int param0) {
@@ -31,7 +31,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_G = new ValidatedTextField("", (WidgetListener) null, 12);
-        DefaultWidgetRenderer var1 = new DefaultWidgetRenderer(LoginBrowserState.field_l, 0, 0, 0, 0, 16777215, -1, 3, 0, jca.field_a.field_u, -1, 2147483647, true);
+        DefaultWidgetRenderer var1 = new DefaultWidgetRenderer(LoginBrowserState.field_l, 0, 0, 0, 0, 16777215, -1, 3, 0, InterfaceFontState.field_a.field_u, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(AccountServiceResult.field_f, var1, (WidgetListener) null);
         this.field_F = new InteractiveWidget(LeaderboardQueryResult.field_m, (WidgetListener) null);
         this.field_C = new InteractiveWidget(QuickChatAndRetryState.field_f, (WidgetListener) null);
@@ -210,7 +210,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var11 = new LabeledWidgetContainer(20, param5, param2 + 120, 25, param4, false, 120, 3, jca.field_a, 16777215, param0);
+          var11 = new LabeledWidgetContainer(20, param5, param2 + 120, 25, param4, false, 120, 3, InterfaceFontState.field_a, 16777215, param0);
           this.addChild(var11, 111);
           var9 = -90 / ((param3 - 25) / 34);
           var10 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param4)).getFieldValidator(16728128), param1, 126, param5 + var11.height, 25 + param2, param6);

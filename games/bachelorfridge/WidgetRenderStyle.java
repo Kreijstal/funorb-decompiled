@@ -17,12 +17,12 @@ final class WidgetRenderStyle {
           WidgetRenderStyle.getChatMessageColor(false, (LobbyChatEntry) null);
         }
         if (AlphaWidgetContainer.field_I) {
-          return BirthMonthSelector.field_d.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, gf.field_k);
+          return BirthMonthSelector.field_d.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, TileSpriteParticleAnimation.field_k);
         }
         if (MoveOrder.field_k) {
           return CachedRasterTextureProvider.a(93, param1, param0);
         }
-        if (kf.a(param1, (byte) -89, param0)) {
+        if (ParticleRandomAndLobbyLayoutState.a(param1, (byte) -89, param0)) {
           return true;
         }
         if (sea.field_j) {
@@ -122,12 +122,12 @@ final class WidgetRenderStyle {
         var19 = BachelorFridge.field_y;
         try {
           TileParticleBurst.field_g = new int[]{0, 0, param0, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
-          var1_int = gaa.field_i.length;
+          var1_int = CreatureRemovalConfirmationDialog.field_i.length;
           var21 = new int[var1_int];
           var20 = var21;
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
-            var4_ref_ma = gaa.field_i[var3];
+            var4_ref_ma = CreatureRemovalConfirmationDialog.field_i[var3];
             var4_ref_ma.computeBoundsIfNeeded(108);
             rda.a(var3, 11259);
             var5 = var4_ref_ma.field_u + var4_ref_ma.field_A >> 1;
@@ -149,10 +149,10 @@ final class WidgetRenderStyle {
           var8Lifetime1 = via.sampleFixedPointSine(var6Lifetime1, (byte) 59) >> 8;
           var9Lifetime1 = ManifestFileEntry.lookupFixedPointCosine(var6Lifetime1, (byte) -128) >> 8;
           if (-1 != CreatureProfileDialog.field_p &&
-            gd.field_m != -1) {
+            PointerYAndBoardTileState.field_m != -1) {
             var9Lifetime1 = -128;
             var7Lifetime1 = CreatureProfileDialog.field_p - 320;
-            var8Lifetime1 = -gd.field_m + 240;
+            var8Lifetime1 = -PointerYAndBoardTileState.field_m + 240;
           }
           var10 = 256.0 / Math.sqrt((double)(var9Lifetime1 * var9Lifetime1 + var8Lifetime1 * var8Lifetime1 + var7Lifetime1 * var7Lifetime1));
           var7Lifetime1 = (int)((double)var7Lifetime1 * var10);
@@ -165,15 +165,15 @@ final class WidgetRenderStyle {
           var14 = (int)((double)var14 * var10Lifetime1);
           var13Lifetime1 = (int)((double)var13Lifetime1 * var10Lifetime1);
           var12Lifetime1 = (int)((double)var12Lifetime1 * var10Lifetime1);
-          for (var15 = 0; gaa.field_i.length > var15; var15++) {
+          for (var15 = 0; CreatureRemovalConfirmationDialog.field_i.length > var15; var15++) {
             var16 = 0;
-            for (var17_int = 1; var17_int < gaa.field_i.length; var17_int++) {
+            for (var17_int = 1; var17_int < CreatureRemovalConfirmationDialog.field_i.length; var17_int++) {
               if (var21[var17_int] > var21[var16]) {
                 var16 = var17_int;
               }
             }
             var21[var16] = -2147483648;
-            var17 = gaa.field_i[var16];
+            var17 = CreatureRemovalConfirmationDialog.field_i[var16];
             rda.a(var16, 11259);
             for (var18 = 0; 3 > var18; var18++) {
               BattleResultsMenu.field_j[var18] = BattleResultsMenu.field_j[var18] + AlternateUsernameCredentials.field_l[var15][var18];

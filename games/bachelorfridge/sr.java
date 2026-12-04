@@ -80,9 +80,9 @@ final class sr {
             var6 = VerticalScrollbar.field_yb;
             var6.field_sb = 0;
             GzipDecompressor.field_a.field_Z = tw.field_d.toUpperCase();
-            var7 = (2 + ho.field_g.field_sb) / 2;
-            VerticalScrollbar.field_yb.setBounds(40, 31407, var7 - 2, 0, ho.field_g.field_p - 40);
-            PlaceCreatureEffect.field_j.setBounds(40, 31407, -var7 + ho.field_g.field_sb, var7, ho.field_g.field_p - 40);
+            var7 = (2 + CreatureFoodSlotEntry.field_g.field_sb) / 2;
+            VerticalScrollbar.field_yb.setBounds(40, 31407, var7 - 2, 0, CreatureFoodSlotEntry.field_g.field_p - 40);
+            PlaceCreatureEffect.field_j.setBounds(40, 31407, -var7 + CreatureFoodSlotEntry.field_g.field_sb, var7, CreatureFoodSlotEntry.field_g.field_p - 40);
             if (1 == ArchiveLoadingProgress.field_c.length &&
               ArchiveLoadingProgress.field_c[0] == 2) {
               var8 = 0;
@@ -132,7 +132,7 @@ final class sr {
               stackIn_43_0.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(stackIn_43_1, stackIn_43_2, stackIn_44_3);
               VerticalScrollbar.field_yb.field_Z = FullscreenNoticeType.field_a;
               ShieldSpecial.field_q = true;
-              jj.field_wb.field_u = true;
+              IndexedGameOptionWidget.field_wb.field_u = true;
               if (null != WeightedObjectCache.field_h) {
                 uu.field_yb = false;
                 ShieldSpecial.field_q = false;
@@ -157,7 +157,7 @@ final class sr {
                 if (PlaceCreatureEffect.field_j.field_E) {
                   var9 = null;
                   if (uu.field_yb) {
-                    var9 = "<col=A00000>" + gb.field_j + "</col>";
+                    var9 = "<col=A00000>" + QueuedByteAndShortPacket.field_j + "</col>";
                     var11 = var9;
                     var9 = var11;
                     var11Lifetime1 = var9;
@@ -179,7 +179,7 @@ final class sr {
                 }
               }
             } else {
-              jj.field_wb.field_u = false;
+              IndexedGameOptionWidget.field_wb.field_u = false;
               field_b.field_Z = ShieldEvent.field_q;
               if (var8 != 0) {
                 stackIn_30_0 = QuickChatPhraseArchive.field_e;
@@ -210,7 +210,7 @@ final class sr {
           stackIn_73_1 = 19842;
           stackIn_74_2 = (param3) && (!param1) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_73_0).updateComponentTreeInput(stackIn_73_1, stackIn_74_2);
-          stackIn_78_0 = ho.field_g;
+          stackIn_78_0 = CreatureFoodSlotEntry.field_g;
           stackIn_78_1 = 19842;
           stackIn_79_2 = (param3) && (!param1) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_78_0).updateComponentTreeInput(stackIn_78_1, stackIn_79_2);
@@ -220,7 +220,7 @@ final class sr {
           ((UiComponent) (Object) stackIn_83_0).updateComponentTreeInput(stackIn_83_1, stackIn_84_2);
           BitPacketBuffer.field_n.field_a.updateSelectedTab(18632);
           if (null != EffectBatch.field_n) {
-            if (jj.field_wb.field_R != 0) {
+            if (IndexedGameOptionWidget.field_wb.field_R != 0) {
               HslAdjustOperator.b(-22908, param2);
             }
             if (PlaceCreatureEffect.field_j.field_R != 0) {

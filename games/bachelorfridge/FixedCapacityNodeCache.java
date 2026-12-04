@@ -43,8 +43,8 @@ final class FixedCapacityNodeCache {
         var2 = BachelorFridge.field_y;
         try {
           ResetAnimation.field_v = new IntrusiveNodeHashTable(param0);
-          for (var1_int = 0; var1_int < ia.field_j.length; var1_int++) {
-            ResetAnimation.field_v.put((long)ia.field_j[var1_int].toLowerCase().hashCode(), (byte) 102, new ji(var1_int));
+          for (var1_int = 0; var1_int < TimedCreatureActionAnimation.field_j.length; var1_int++) {
+            ResetAnimation.field_v.put((long)TimedCreatureActionAnimation.field_j[var1_int].toLowerCase().hashCode(), (byte) 102, new IntegerValueNode(var1_int));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

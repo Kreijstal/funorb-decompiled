@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hw extends UiComponent {
+final class GameOptionButton extends UiComponent {
     static int[] field_xb;
     int field_vb;
     static String field_wb;
@@ -14,7 +14,7 @@ final class hw extends UiComponent {
         field_xb = null;
     }
 
-    hw(int param0) {
+    GameOptionButton(int param0) {
         this.field_vb = param0;
     }
 

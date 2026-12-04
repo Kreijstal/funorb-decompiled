@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class cp {
-    static kf field_b;
+    static ParticleRandomAndLobbyLayoutState field_b;
     static int field_c;
     static String[] field_a;
     static int field_d;
@@ -16,7 +16,7 @@ final class cp {
 
     static {
         field_z = "cp.A(";
-        field_b = new kf();
+        field_b = new ParticleRandomAndLobbyLayoutState();
         field_a = new String[]{"Name", "Kills", "Damage Done", "Healing Done", "Flies Taken", "Pit Pushes", "Status Changes"};
     }
 }

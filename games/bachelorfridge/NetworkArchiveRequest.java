@@ -82,7 +82,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         int var12 = 0;
         try {
           qc.field_b.field_Z = param5;
-          if (2 == gk.field_d) {
+          if (2 == ChatComposerState.field_d) {
             ChangeCreatureStatOrHealthEffect.field_k.field_Z = NanoGameClock.field_l;
           } else {
             ChangeCreatureStatOrHealthEffect.field_k.field_Z = ClearTileFlagEffect.field_k;
@@ -339,7 +339,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static void f(int param0) {
+    final static void openAccountCreationPanel(int param0) {
         qi.field_b = new AccountCreationPanel();
         kka.field_l.replaceContent(qi.field_b, 33);
         int var1 = -78 / ((param0 - 45) / 53);

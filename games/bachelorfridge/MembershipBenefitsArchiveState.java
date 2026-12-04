@@ -41,7 +41,7 @@ final class MembershipBenefitsArchiveState extends pu {
           if (param0 != -24) {
             field_l = (ResourceArchive) null;
           }
-          if (gk.field_d == 2 &&
+          if (ChatComposerState.field_d == 2 &&
             MoveEvent.field_s != null) {
             var3 = (CharSequence) ((Object) param1);
             if (MoveEvent.field_s.equals(HomingMissileSpecial.a(param0 + 24, var3))) {

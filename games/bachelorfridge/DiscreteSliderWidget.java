@@ -78,7 +78,7 @@ final class DiscreteSliderWidget extends InteractiveWidget {
     }
 
     final static void restoreChatInputFocus(int param0) {
-        FridgeRoutePlanner.a(BattleResultsTutorialLesson.field_m, true);
+        FridgeRoutePlanner.setFocusedChatInput(BattleResultsTutorialLesson.field_m, true);
         if (param0 != 0) {
           DiscreteSliderWidget.restoreChatInputFocus(-125);
         }

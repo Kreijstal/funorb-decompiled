@@ -45,7 +45,7 @@ final class BuffVendorAnimation extends EventAnimation {
     final static void a(long param0, String param1, boolean param2) {
         CharSequence var5 = null;
         try {
-          gk.field_d = 2;
+          ChatComposerState.field_d = 2;
           AlternateUsernameCredentials.field_k = param1;
           var5 = (CharSequence) ((Object) param1);
           MoveEvent.field_s = HomingMissileSpecial.a(0, var5);

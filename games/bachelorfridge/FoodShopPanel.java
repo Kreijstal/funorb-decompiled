@@ -122,37 +122,37 @@ final class FoodShopPanel {
         if (this.field_a == 1 ||
           this.field_b > 0) {
           boolean decompiledFrameRemainder1 = true;
-          kaa.field_l[0].draw(param0 + 0, 6);
+          ClientModeAndKeyboardState.field_l[0].draw(param0 + 0, 6);
           if (2 <= this.field_d) {
             if (this.field_d < 4) {
-              kaa.field_l[3].draw(param0, 72);
+              ClientModeAndKeyboardState.field_l[3].draw(param0, 72);
               decompiledFrameRemainder1 = (var11 != 0);
             }
             if (decompiledFrameRemainder1) {
               if (this.field_d >= 6) {
                 if (this.field_d < 8) {
-                  kaa.field_l[3].draw(param0, 72);
+                  ClientModeAndKeyboardState.field_l[3].draw(param0, 72);
                   if (var11 != 0) {
-                    kaa.field_l[1].draw(param0, 72);
-                    kaa.field_l[2].draw(param0, 72);
-                    kaa.field_l[1].draw(param0, 72);
+                    ClientModeAndKeyboardState.field_l[1].draw(param0, 72);
+                    ClientModeAndKeyboardState.field_l[2].draw(param0, 72);
+                    ClientModeAndKeyboardState.field_l[1].draw(param0, 72);
                   }
                 } else {
-                  kaa.field_l[1].draw(param0, 72);
+                  ClientModeAndKeyboardState.field_l[1].draw(param0, 72);
                   if (var11 != 0) {
-                    kaa.field_l[2].draw(param0, 72);
-                    kaa.field_l[1].draw(param0, 72);
+                    ClientModeAndKeyboardState.field_l[2].draw(param0, 72);
+                    ClientModeAndKeyboardState.field_l[1].draw(param0, 72);
                   }
                 }
               } else {
-                kaa.field_l[2].draw(param0, 72);
+                ClientModeAndKeyboardState.field_l[2].draw(param0, 72);
                 if (var11 != 0) {
-                  kaa.field_l[1].draw(param0, 72);
+                  ClientModeAndKeyboardState.field_l[1].draw(param0, 72);
                 }
               }
             }
           } else {
-            kaa.field_l[1].draw(param0, 72);
+            ClientModeAndKeyboardState.field_l[1].draw(param0, 72);
           }
           this.field_d = this.field_d + 1;
           ArchiveRequest.field_r.draw(param0 + (640 - this.field_b), 0);
@@ -284,7 +284,7 @@ final class FoodShopPanel {
                 !this.field_c.field_h &&
                 !this.field_c.hasReturningDrag((byte) -121)) {
                 var3_int = (CreatureProfileDialog.field_p - 385) / 47;
-                var4_int = (gd.field_m - 85) / 35;
+                var4_int = (PointerYAndBoardTileState.field_m - 85) / 35;
                 var5 = var3_int + var4_int * 5;
                 var6 = 0;
                 var7 = 0;
@@ -299,7 +299,7 @@ final class FoodShopPanel {
                     this.field_c.field_r[var7] != null) {
                     if (var5 == var6) {
                       this.field_c.field_h = true;
-                      this.field_h = new MiniCreatureStatsPanel(CreatureProfileDialog.field_p, gd.field_m, this.field_c.field_r[var7], var7, 0);
+                      this.field_h = new MiniCreatureStatsPanel(CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m, this.field_c.field_r[var7], var7, 0);
                       this.field_c.field_r[var7] = null;
                       break;
                     }
@@ -341,7 +341,7 @@ final class FoodShopPanel {
                   this.field_c.field_h = false;
                   if (var8 != 0) {
                     var3_intLifetime1Lifetime1 = (CreatureProfileDialog.field_p - 385) / 47;
-                    var4_intLifetime1 = (gd.field_m - 85) / 35;
+                    var4_intLifetime1 = (PointerYAndBoardTileState.field_m - 85) / 35;
                     var5Lifetime1 = var3_intLifetime1Lifetime1 + var4_intLifetime1 * 5;
                     var6Lifetime1 = 0;
                     var7Lifetime1 = 0;
@@ -356,7 +356,7 @@ final class FoodShopPanel {
                         this.field_c.field_r[var7Lifetime1] != null) {
                         if (var5Lifetime1 == var6Lifetime1) {
                           this.field_c.field_h = true;
-                          this.field_h = new MiniCreatureStatsPanel(CreatureProfileDialog.field_p, gd.field_m, this.field_c.field_r[var7Lifetime1], var7Lifetime1, 0);
+                          this.field_h = new MiniCreatureStatsPanel(CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m, this.field_c.field_r[var7Lifetime1], var7Lifetime1, 0);
                           this.field_c.field_r[var7Lifetime1] = null;
                           break;
                         }
@@ -383,7 +383,7 @@ final class FoodShopPanel {
               }
               if (decompiledFrameRemainder0) {
                 this.field_h.field_i = (float)CreatureProfileDialog.field_p;
-                this.field_h.field_a = (float)gd.field_m;
+                this.field_h.field_a = (float)PointerYAndBoardTileState.field_m;
                 decompiledFrameRemainder0 = (var8 != 0);
               }
             }
@@ -469,12 +469,12 @@ final class FoodShopPanel {
                   this.field_p = null;
                   this.rebuildFoodStockWidgets(-1);
                   if (var8 != 0) {
-                    this.field_p.field_d = (float)gd.field_m;
+                    this.field_p.field_d = (float)PointerYAndBoardTileState.field_m;
                     this.field_p.field_f = (float)CreatureProfileDialog.field_p;
                   }
                 }
               } else {
-                this.field_p.field_d = (float)gd.field_m;
+                this.field_p.field_d = (float)PointerYAndBoardTileState.field_m;
                 this.field_p.field_f = (float)CreatureProfileDialog.field_p;
               }
             }
@@ -605,7 +605,7 @@ final class FoodShopPanel {
           return 7;
         }
         var3 = (CreatureProfileDialog.field_p - 385) / 48;
-        var4 = (gd.field_m - 85) / 36;
+        var4 = (PointerYAndBoardTileState.field_m - 85) / 36;
         if (var3 >= 0 &&
           var3 < 5 &&
           0 <= var4 &&
@@ -960,7 +960,7 @@ final class FoodShopPanel {
         int var8 = BachelorFridge.field_y;
         int var2 = -1;
         int var3 = (-385 + CreatureProfileDialog.field_p) / 46;
-        int var4 = (gd.field_m - 85) / 36;
+        int var4 = (PointerYAndBoardTileState.field_m - 85) / 36;
         if (var3 < 0) {
           return null;
         }

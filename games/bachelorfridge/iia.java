@@ -39,7 +39,7 @@ final class iia extends BoardChange {
         this.field_r = param0;
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadFridgeModel(int param0, ResourceArchive param1) {
         MeshData var2 = MeshData.load(param1, "", "fridge4");
         if (param0 != -167571320) {
           return;
@@ -52,7 +52,7 @@ final class iia extends BoardChange {
         }
     }
 
-    final static void a(byte param0, int param1, int param2, Sprite param3, int param4, int param5) {
+    final static void drawSpriteWithHorizontalOpacityGradient(byte param0, int param1, int param2, Sprite param3, int param4, int param5) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_32_0 = null;
         StringBuilder stackIn_32_1 = null;
@@ -164,7 +164,7 @@ final class iia extends BoardChange {
         }
     }
 
-    final static void a(PalettedBitmapFont param0, int param1) {
+    final static void allocateCaptionScratchSprites(PalettedBitmapFont param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         try {

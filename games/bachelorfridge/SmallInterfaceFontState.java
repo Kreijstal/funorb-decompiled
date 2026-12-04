@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kca {
+final class SmallInterfaceFontState {
     static PalettedBitmapFont field_c;
     static int field_a;
     static GzipDecompressor field_b;
@@ -11,7 +11,7 @@ final class kca {
         field_c = null;
         field_b = null;
         if (param0 != 32) {
-          kca.clearStaticReferences((byte) -1);
+          SmallInterfaceFontState.clearStaticReferences((byte) -1);
         }
     }
 

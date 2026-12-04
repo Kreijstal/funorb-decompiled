@@ -81,7 +81,7 @@ final class LineNoiseOperator extends TextureOperator {
             var22Lifetime3 = var16;
             var31Lifetime3 = var22Lifetime3;
             var22Lifetime4 = var16;
-            var15 = hw.field_wb;
+            var15 = GameOptionButton.field_wb;
             var14.field_a.addIconAction((byte) 119, var15, var16, 12);
             var17 = NetworkGameClient.field_u;
             var19 = ClientException.field_b[2];
@@ -122,7 +122,7 @@ final class LineNoiseOperator extends TextureOperator {
             var32.field_a.addIconAction((byte) 59, var33, var34, 12);
             var35 = NetworkGameClient.field_u;
             var37 = ClientException.field_b[2];
-            var36 = ho.field_f;
+            var36 = CreatureFoodSlotEntry.field_f;
             var35.field_a.addIconAction((byte) 122, var36, var37, 13);
           }
           var38 = NetworkGameClient.field_u;

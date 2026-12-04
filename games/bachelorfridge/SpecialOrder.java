@@ -86,9 +86,9 @@ class SpecialOrder extends CreatureOrder {
               if (1 == var3) {
                 Bzip2Decoder.decompress(var13, var5, param1, var4, 9);
               } else {
-                var7 = kca.field_b;
+                var7 = SmallInterfaceFontState.field_b;
                 synchronized (var7) {
-                  kca.field_b.decompress(var9, var13, -10);
+                  SmallInterfaceFontState.field_b.decompress(var9, var13, -10);
                 }
               }
               stackIn_24_0 = var6;

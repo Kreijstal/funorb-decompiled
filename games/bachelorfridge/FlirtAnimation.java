@@ -110,12 +110,12 @@ final class FlirtAnimation extends EventAnimation {
         LeaderboardAndTutorialState.field_b = true;
         MatchResultCreatureEntry.field_f = false;
         sia.field_h = true;
-        kaa.field_m = -3;
+        ClientModeAndKeyboardState.field_m = -3;
         if (param0 < -64) {
           FreezerAssetLoader.loadFreezerAssets((byte) -44, IterableNodeHashTable.field_a);
           LobbyChatEntry.field_f = new FridgeInterface(CreatureViewerTutorialLesson.field_l);
           RatedQueueAndKeyboardState.switchBattleMusic(0, -1);
-          jn.b(0);
+          LobbyDialogFrameState.playLobbyInterfaceSound(0);
           return;
         }
     }

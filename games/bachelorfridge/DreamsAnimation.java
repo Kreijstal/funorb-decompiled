@@ -68,7 +68,7 @@ final class DreamsAnimation extends EventAnimation {
         int var8 = 0;
         try {
           var2_int = CreatureProfileDialog.field_p;
-          var3 = gd.field_m;
+          var3 = PointerYAndBoardTileState.field_m;
           var4 = qs.field_m.field_jb.lineCount(param1, 500);
           var5 = 6 + qs.field_m.field_jb.maxLineWidth(param1, 500);
           var6 = 2 + rg.field_h * var4;

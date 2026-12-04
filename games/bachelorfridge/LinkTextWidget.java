@@ -853,7 +853,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("readymeal", (byte) 96);
                 if (var2 != null) {
-                  is.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LoadingBackdropAndFoodLabels.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("misc", (byte) 94);
                 if (var2 != null) {
@@ -1027,7 +1027,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("you", (byte) 94);
                 if (var2 != null) {
-                  gaa.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureRemovalConfirmationDialog.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("you_win", (byte) 110);
                 if (var2 != null) {
@@ -1199,7 +1199,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("your_x_will_be_lost", (byte) 88);
                 if (var2 != null) {
-                  he.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MultiplayerAccessMessages.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("delete", (byte) 87);
                 if (null != var2) {
@@ -1503,7 +1503,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("raised", (byte) 94);
                 if (null != var2) {
-                  gb.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  QueuedByteAndShortPacket.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_DESC,0", (byte) 95);
                 if (null != var2) {
@@ -2752,7 +2752,7 @@ class LinkTextWidget extends InteractiveWidget {
           this.field_E = null;
           if (this.mouseOver) {
             var5_int = -this.x + (-param0 + CreatureProfileDialog.field_p);
-            var6 = -this.y - param1 + gd.field_m;
+            var6 = -this.y - param1 + PointerYAndBoardTileState.field_m;
             this.field_E = this.findHotspotAt(var6, param3 ^ 55, var5_int);
           }
           return;

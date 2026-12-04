@@ -106,11 +106,11 @@ final class DisableAnimation extends EventAnimation {
 
     private final void e(byte param0) {
         if (param0 < -69) {
-          CurvePoint.a(-108, this.field_A, this.screen);
+          CurvePoint.prepareCreatureEffectApplications(-108, this.field_A, this.screen);
           return;
         }
         field_v = (Sprite) null;
-        CurvePoint.a(-108, this.field_A, this.screen);
+        CurvePoint.prepareCreatureEffectApplications(-108, this.field_A, this.screen);
     }
 
     private final void f(byte param0) {

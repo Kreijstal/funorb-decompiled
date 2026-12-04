@@ -90,18 +90,18 @@ final class GzipDecompressor {
           IconButtonMenuScreen.field_h == null) {
           var3 = 0;
         }
-        if (0 == gk.field_d &&
+        if (0 == ChatComposerState.field_d &&
           null != EffectBatch.field_n) {
           var3 = 0;
         }
-        if (gk.field_d == 2 &&
-          !hv.a(-19229)) {
+        if (ChatComposerState.field_d == 2 &&
+          !hv.canUsePrivateChat(-19229)) {
           var3 = 0;
         }
         if (param1 != 1) {
           return false;
         }
-        if (84 == gf.field_k) {
+        if (84 == TileSpriteParticleAnimation.field_k) {
           if (var3 != 0) {
             if (BoardChange.field_g.length() > 0) {
               var4_ref_String = BoardChange.field_g.toString();
@@ -113,29 +113,29 @@ final class GzipDecompressor {
                 ModalDialog.a((String) null, 0, 125, (String) null, qo.field_b, 2);
                 ModalDialog.a((String) null, 0, param1 + 124, (String) null, mi.field_n, 2);
                 if (var11 != 0) {
-                  var5 = gk.field_d;
+                  var5 = ChatComposerState.field_d;
                   if (var5 == 0 &&
                     SnowAnimation.field_w != null) {
                     var5 = 1;
                   }
                   if (AccountRequestState.a(var5, 26291) != 2) {
-                    PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
+                    PetAttackSpecial.a(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                   } else {
                     HomingMissileEvent.a(116, var5, param2, 1);
-                    PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
+                    PetAttackSpecial.a(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                   }
                 }
               } else {
-                var5 = gk.field_d;
+                var5 = ChatComposerState.field_d;
                 if (var5 == 0 &&
                   SnowAnimation.field_w != null) {
                   var5 = 1;
                 }
                 if (AccountRequestState.a(var5, 26291) != 2) {
-                  PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
+                  PetAttackSpecial.a(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                 } else {
                   HomingMissileEvent.a(116, var5, param2, 1);
-                  PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
+                  PetAttackSpecial.a(-1, ChatComposerState.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                 }
               }
             }
@@ -144,13 +144,13 @@ final class GzipDecompressor {
               return true;
             }
           }
-          if (gk.field_d == 0) {
+          if (ChatComposerState.field_d == 0) {
             return true;
           }
           ClamsEvent.resetChatInputMode(-111);
           return true;
         }
-        if (85 == gf.field_k) {
+        if (85 == TileSpriteParticleAnimation.field_k) {
           if (var3 == 0) {
             return true;
           }
@@ -191,7 +191,7 @@ final class GzipDecompressor {
           var7Lifetime1Lifetime4 = var26Lifetime4;
           var26Lifetime5 = var17;
           var7Lifetime1Lifetime5 = var26Lifetime5;
-          if (gk.field_d != 2) {
+          if (ChatComposerState.field_d != 2) {
             var7Lifetime1Lifetime6 = "";
             var26Lifetime6 = var7Lifetime1Lifetime6;
             var23Lifetime3 = var26Lifetime6;
@@ -201,7 +201,7 @@ final class GzipDecompressor {
             var23Lifetime3Lifetime1 = var7Lifetime1Lifetime6;
             var26Lifetime6Lifetime2 = var23Lifetime3Lifetime1;
             var7Lifetime1Lifetime6 = var26Lifetime6Lifetime2;
-            if (gk.field_d != 0) {
+            if (ChatComposerState.field_d != 0) {
               var23Lifetime3Lifetime2 = var7Lifetime1Lifetime6 + var17 + ": ";
               var26Lifetime6Lifetime3 = var23Lifetime3Lifetime2;
               var7Lifetime1Lifetime6 = var26Lifetime6Lifetime3;

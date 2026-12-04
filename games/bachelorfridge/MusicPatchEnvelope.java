@@ -53,10 +53,10 @@ final class MusicPatchEnvelope {
         int var4Lifetime1;
         int var5Lifetime1;
         if (param0) {
-          if (gk.field_a[param1] > gk.field_a[param3]) {
+          if (ChatComposerState.field_a[param1] > ChatComposerState.field_a[param3]) {
             return true;
           }
-          if (gk.field_a[param1] < gk.field_a[param3]) {
+          if (ChatComposerState.field_a[param1] < ChatComposerState.field_a[param3]) {
             return false;
           }
           if (uc.field_k[param3] < uc.field_k[param1]) {
@@ -84,10 +84,10 @@ final class MusicPatchEnvelope {
         if (uc.field_k[param1] < uc.field_k[param3]) {
           return false;
         }
-        if (gk.field_a[param3] < gk.field_a[param1]) {
+        if (ChatComposerState.field_a[param3] < ChatComposerState.field_a[param1]) {
           return true;
         }
-        if (gk.field_a[param1] < gk.field_a[param3]) {
+        if (ChatComposerState.field_a[param1] < ChatComposerState.field_a[param3]) {
           return false;
         }
         if (param2 != -17596) {

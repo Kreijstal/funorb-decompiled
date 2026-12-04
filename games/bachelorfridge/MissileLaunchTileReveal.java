@@ -87,11 +87,11 @@ final class MissileLaunchTileReveal extends TileEffect {
 
     final static void initializeChatComposerWidgets(int param0) {
         if (param0 == -31033) {
-          gaa.a(qs.field_m, MatchResultBattleUpdate.field_k, (byte) 55, mda.field_c, BoundedRandomAccessFile.field_d);
+          CreatureRemovalConfirmationDialog.a(qs.field_m, MatchResultBattleUpdate.field_k, (byte) 55, mda.field_c, BoundedRandomAccessFile.field_d);
           return;
         }
         MissileLaunchTileReveal.initializeChatComposerWidgets(-99);
-        gaa.a(qs.field_m, MatchResultBattleUpdate.field_k, (byte) 55, mda.field_c, BoundedRandomAccessFile.field_d);
+        CreatureRemovalConfirmationDialog.a(qs.field_m, MatchResultBattleUpdate.field_k, (byte) 55, mda.field_c, BoundedRandomAccessFile.field_d);
     }
 
     final void startMissileTileFadeOut(byte param0) {

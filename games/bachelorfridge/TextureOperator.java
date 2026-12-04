@@ -159,7 +159,7 @@ abstract class TextureOperator extends IntrusiveNode {
 
     final static void c(int param0) {
         ColorRowCache.field_d = SoftwareRasterizer.field_k;
-        jf.field_m = SoftwareRasterizer.field_f;
+        RasterClipAndTileIconState.field_m = SoftwareRasterizer.field_f;
         RichTextLayout.field_r = SoftwareRasterizer.field_h;
         if (param0 != 3685) {
           return;

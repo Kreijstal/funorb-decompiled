@@ -227,7 +227,7 @@ final class ClamsEvent extends SpecialEvent {
 
     final static void resetChatInputMode(int param0) {
         BoardChange.field_g.setLength(0);
-        gk.field_d = 0;
+        ChatComposerState.field_d = 0;
         if (param0 > -100) {
           ClamsEvent.e(110);
         }

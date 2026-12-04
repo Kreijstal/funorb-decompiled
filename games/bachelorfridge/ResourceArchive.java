@@ -661,7 +661,7 @@ final class ResourceArchive {
           }
           var4 = (LeaderboardQueryResult) (rg.field_f.beginForward((byte) 90));
           while (var4 != null) {
-            kja.a(param1, (byte) 58, var4);
+            kja.sendLeaderboardRequest(param1, (byte) 58, var4);
             var4 = (LeaderboardQueryResult) (rg.field_f.nextForward(0));
           }
           return;

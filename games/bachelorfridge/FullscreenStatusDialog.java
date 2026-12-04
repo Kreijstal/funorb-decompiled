@@ -94,8 +94,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
             if (var4 == 0 &&
               LoginPanel.field_E < DreamsAnimation.field_A &&
-              gd.field_m > var3 &&
-              PizzaArenaTheme.field_h.field_p + var3 > gd.field_m) {
+              PointerYAndBoardTileState.field_m > var3 &&
+              PizzaArenaTheme.field_h.field_p + var3 > PointerYAndBoardTileState.field_m) {
               if (-PizzaArenaTheme.field_h.field_q + 269 < CreatureProfileDialog.field_p &&
                 CreatureProfileDialog.field_p < 269) {
                 DreamsAnimation.field_A = LoginPanel.field_E;
@@ -107,7 +107,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
           }
           if (param0) {
-            ClearPendingPetAttackEffect.field_i.updatePointerSelection(wja.a(QuickChatCategoryDefinition.field_r, PointerXState.field_a, false), -121, wja.a(gd.field_m, CreatureProfileDialog.field_p, false));
+            ClearPendingPetAttackEffect.field_i.updatePointerSelection(wja.a(QuickChatCategoryDefinition.field_r, PointerXState.field_a, false), -121, wja.a(PointerYAndBoardTileState.field_m, CreatureProfileDialog.field_p, false));
             if (ClearPendingPetAttackEffect.field_i.isSelectionActivated(0)) {
               if (ClearPendingPetAttackEffect.field_i.field_g == 0) {
                 stackIn_61_0 = 3;
@@ -118,7 +118,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 return stackIn_64_0;
               }
             }
-            while (kaa.pollKeyboardSnapshotEvent(param1 + 127)) {
+            while (ClientModeAndKeyboardState.pollKeyboardSnapshotEvent(param1 + 127)) {
               ClearPendingPetAttackEffect.field_i.handleHorizontalMenuKeys(0, -128);
               if (ClearPendingPetAttackEffect.field_i.isSelectionActivated(0)) {
                 if (ClearPendingPetAttackEffect.field_i.field_g == 0) {
@@ -130,7 +130,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                   return stackIn_74_0;
                 }
               }
-              if (gf.field_k != 13) {
+              if (TileSpriteParticleAnimation.field_k != 13) {
                 continue;
               }
               stackIn_78_0 = 1;

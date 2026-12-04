@@ -18,18 +18,18 @@ final class MatchingFieldValidator extends TextFieldValidator {
     }
 
     final static void a(int param0, int param1, int param2, boolean param3) {
-        if (kaa.field_m == param1) {
+        if (ClientModeAndKeyboardState.field_m == param1) {
           return;
         }
-        kaa.field_m = param1;
+        ClientModeAndKeyboardState.field_m = param1;
         DirectionalCreatureParticleSweep.field_o = param2;
         SplitAnimation.field_v = 0;
-        if (!GameClock.isNonnegativeScreenId(kaa.field_m, 120)) {
+        if (!GameClock.isNonnegativeScreenId(ClientModeAndKeyboardState.field_m, 120)) {
           boolean decompiledFrameRemainder0 = true;
           if (OhNoEvent.field_s == 0) {
-            if (kaa.field_m != -3) {
-              if (kaa.field_m != 7) {
-                if (kaa.field_m == 8) {
+            if (ClientModeAndKeyboardState.field_m != -3) {
+              if (ClientModeAndKeyboardState.field_m != 7) {
+                if (ClientModeAndKeyboardState.field_m == 8) {
                   DirectionalCreatureParticleSweep.field_o = 0;
                 }
               } else {
@@ -37,7 +37,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
               }
               if ((~OhNoEvent.field_s == param0 ||
                 OhNoEvent.field_s == 1) &&
-                kaa.field_m == 0) {
+                ClientModeAndKeyboardState.field_m == 0) {
                 LeaderboardAndTutorialState.field_b = false;
               }
               decompiledFrameRemainder0 = false;
@@ -48,53 +48,53 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (decompiledFrameRemainder0) {
-            if (kaa.field_m == 7) {
+            if (ClientModeAndKeyboardState.field_m == 7) {
               DirectionalCreatureParticleSweep.field_o = 0;
               if ((~OhNoEvent.field_s == param0 ||
-                OhNoEvent.field_s == 1) && kaa.field_m == 0) {
+                OhNoEvent.field_s == 1) && ClientModeAndKeyboardState.field_m == 0) {
                 LeaderboardAndTutorialState.field_b = false;
               }
             } else {
-              if (kaa.field_m != 8) {
+              if (ClientModeAndKeyboardState.field_m != 8) {
                 if ((~OhNoEvent.field_s == param0 ||
                   OhNoEvent.field_s == 1) &&
-                  kaa.field_m == 0) {
+                  ClientModeAndKeyboardState.field_m == 0) {
                   LeaderboardAndTutorialState.field_b = false;
                 }
               } else {
                 DirectionalCreatureParticleSweep.field_o = 0;
                 if ((~OhNoEvent.field_s == param0 ||
-                  OhNoEvent.field_s == 1) && kaa.field_m == 0) {
+                  OhNoEvent.field_s == 1) && ClientModeAndKeyboardState.field_m == 0) {
                   LeaderboardAndTutorialState.field_b = false;
                 }
               }
             }
           }
         } else {
-          LevitateSpecial.field_p[kaa.field_m].onMenuEnter(param3, 32);
-          if (kaa.field_m == 11) {
+          LevitateSpecial.field_p[ClientModeAndKeyboardState.field_m].onMenuEnter(param3, 32);
+          if (ClientModeAndKeyboardState.field_m == 11) {
             fba.resetPointerInteraction(param3, (byte) -77);
           }
           if (OhNoEvent.field_s == 0) {
-            if (kaa.field_m != -3) {
-              if (kaa.field_m != 7) {
-                if (kaa.field_m == 8) {
+            if (ClientModeAndKeyboardState.field_m != -3) {
+              if (ClientModeAndKeyboardState.field_m != 7) {
+                if (ClientModeAndKeyboardState.field_m == 8) {
                   DirectionalCreatureParticleSweep.field_o = 0;
                 }
               } else {
                 DirectionalCreatureParticleSweep.field_o = 0;
               }
               if (~OhNoEvent.field_s == param0) {
-                if (kaa.field_m == 0) {
+                if (ClientModeAndKeyboardState.field_m == 0) {
                   LeaderboardAndTutorialState.field_b = false;
                 }
               } else {
                 if (OhNoEvent.field_s == 1 &&
-                  kaa.field_m == 0) {
+                  ClientModeAndKeyboardState.field_m == 0) {
                   LeaderboardAndTutorialState.field_b = false;
                 }
               }
-              if (1 == kaa.field_m) {
+              if (1 == ClientModeAndKeyboardState.field_m) {
                 sia.field_h = true;
               }
               return;
@@ -102,25 +102,25 @@ final class MatchingFieldValidator extends TextFieldValidator {
             MatchResultCreatureEntry.field_f = false;
             LeaderboardAndTutorialState.field_b = true;
           }
-          if (kaa.field_m == 7) {
+          if (ClientModeAndKeyboardState.field_m == 7) {
             DirectionalCreatureParticleSweep.field_o = 0;
           } else {
-            if (kaa.field_m == 8) {
+            if (ClientModeAndKeyboardState.field_m == 8) {
               DirectionalCreatureParticleSweep.field_o = 0;
             }
           }
           if (~OhNoEvent.field_s == param0) {
-            if (kaa.field_m == 0) {
+            if (ClientModeAndKeyboardState.field_m == 0) {
               LeaderboardAndTutorialState.field_b = false;
             }
           } else {
             if (OhNoEvent.field_s == 1 &&
-              kaa.field_m == 0) {
+              ClientModeAndKeyboardState.field_m == 0) {
               LeaderboardAndTutorialState.field_b = false;
             }
           }
         }
-        if (1 == kaa.field_m) {
+        if (1 == ClientModeAndKeyboardState.field_m) {
           sia.field_h = true;
         }
     }

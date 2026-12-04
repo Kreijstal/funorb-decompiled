@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ka {
+final class FridgeItemGridPositions {
     static int[][] field_a;
     private static String field_z;
 
     public static void clearStaticReferences(byte param0) {
         if (param0 <= 0) {
-          ka.clearStaticReferences((byte) -17);
+          FridgeItemGridPositions.clearStaticReferences((byte) -17);
           field_a = (int[][]) null;
           return;
         }

@@ -8,7 +8,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
     static Sprite[] field_w;
     private SauceOfFlameEvent field_z;
 
-    final static void a(boolean param0, int param1, ResourceArchive param2, ResourceArchive param3, ResourceArchive param4) {
+    final static void initializeLobbyClientResources(boolean param0, int param1, ResourceArchive param2, ResourceArchive param3, ResourceArchive param4) {
         try {
           DirectionalCreatureParticleSweep.field_m = MovementAnimation.createAccountNameValidation("", -203);
           if (param1 != -12472) {

@@ -64,14 +64,14 @@ final class RadialSelectorWidget extends InteractiveWidget {
         if (param1 != -1) {
           RadialSelectorWidget.formatCookieExpiryDate(-37L, 30);
         }
-        gd.field_o.setTime(new Date(param0));
-        int var3 = gd.field_o.get(7);
-        int var4 = gd.field_o.get(5);
-        int var5 = gd.field_o.get(2);
-        int var6 = gd.field_o.get(1);
-        int var7 = gd.field_o.get(11);
-        int var8 = gd.field_o.get(12);
-        int var9 = gd.field_o.get(13);
+        PointerYAndBoardTileState.field_o.setTime(new Date(param0));
+        int var3 = PointerYAndBoardTileState.field_o.get(7);
+        int var4 = PointerYAndBoardTileState.field_o.get(5);
+        int var5 = PointerYAndBoardTileState.field_o.get(2);
+        int var6 = PointerYAndBoardTileState.field_o.get(1);
+        int var7 = PointerYAndBoardTileState.field_o.get(11);
+        int var8 = PointerYAndBoardTileState.field_o.get(12);
+        int var9 = PointerYAndBoardTileState.field_o.get(13);
         return DreamsAnimation.field_B[var3 - 1] + ", " + var4 / 10 + var4 % 10 + "-" + DateInputWidget.field_E[var5] + "-" + var6 + " " + var7 / 10 + var7 % 10 + ":" + var8 / 10 + var8 % 10 + ":" + var9 / 10 + var9 % 10 + " GMT";
     }
 

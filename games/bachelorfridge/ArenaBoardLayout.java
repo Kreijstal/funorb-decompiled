@@ -32,7 +32,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
             BacteriumAnimation.a(false, true);
           } else {
             if (null == EffectBatch.field_n) {
-              kf.a((byte) -6);
+              ParticleRandomAndLobbyLayoutState.layoutLobbyMainPanel((byte) -6);
             } else {
               BacteriumAnimation.a(true, true);
             }

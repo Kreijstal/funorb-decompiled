@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class gf extends TileEffect {
+final class TileSpriteParticleAnimation extends TileEffect {
     static String field_h;
     private IntrusiveDeque field_j;
     static String field_i;
@@ -12,7 +12,7 @@ final class gf extends TileEffect {
     private Sprite[][] field_g;
     static int field_k;
 
-    gf(BattleScreen param0, int param1, int param2) {
+    TileSpriteParticleAnimation(BattleScreen param0, int param1, int param2) {
         super(param0, param1, param2);
         int var5 = 0;
         Sprite[] array$2 = null;
@@ -167,7 +167,7 @@ final class gf extends TileEffect {
         }
     }
 
-    final static LobbyPlayerEntry a(long param0, boolean param1) {
+    final static LobbyPlayerEntry lookupLobbyProfileById(long param0, boolean param1) {
         if (param1) {
           field_k = 23;
         }

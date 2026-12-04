@@ -93,7 +93,7 @@ final class BattleCreature extends CreatureProfile {
           return;
         }
         try {
-          mn.field_l = new BoardMessagePanel(var1[0], var1[1], kda.b(97));
+          mn.field_l = new BoardMessagePanel(var1[0], var1[1], kda.getCurrentTutorialInstruction(97));
           ImageProducerRasterBuffer.field_h = new BoardMessagePanel(320, 400, MatchResultCreatureEntry.field_h[CreatureType.field_n].field_j);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aga.GA(" + param0 + ')');
@@ -1177,7 +1177,7 @@ final class BattleCreature extends CreatureProfile {
             return false;
           }
           this.statusId = param1;
-          this.statusTurns = 1 + is.field_b[this.statusId];
+          this.statusTurns = 1 + LoadingBackdropAndFoodLabels.field_b[this.statusId];
           if (16 == param1) {
             var3_double = 100.0 * ((double)this.hp / FridgeFoodItem.field_c[this.field_k[0]]);
             var5 = this.field_k[0] + 1;

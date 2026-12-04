@@ -99,7 +99,7 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_8_0;
           }
           if (4 == var2_int) {
-            stackIn_11_0 = im.decodeTileDamageEffect(-22833, param1);
+            stackIn_11_0 = MemberAccessMessages.decodeTileDamageEffect(-22833, param1);
             return stackIn_11_0;
           }
           if (5 == var2_int) {

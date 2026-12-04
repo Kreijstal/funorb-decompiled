@@ -49,8 +49,8 @@ final class BananarangAnimation extends EventAnimation {
           MouldyFoodIconState.field_c = null;
           OneAnimation.field_E = null;
           WelcomeTutorialLesson.field_n = null;
-          kaa.field_l = null;
-          jf.field_l = null;
+          ClientModeAndKeyboardState.field_l = null;
+          RasterClipAndTileIconState.field_l = null;
           AccountRequestField.field_b = null;
           CrossedSineBandsOperator.field_s = null;
           BlendModeOperator.field_k = null;
@@ -82,8 +82,8 @@ final class BananarangAnimation extends EventAnimation {
         MouldyFoodIconState.field_c = null;
         OneAnimation.field_E = null;
         WelcomeTutorialLesson.field_n = null;
-        kaa.field_l = null;
-        jf.field_l = null;
+        ClientModeAndKeyboardState.field_l = null;
+        RasterClipAndTileIconState.field_l = null;
         AccountRequestField.field_b = null;
         CrossedSineBandsOperator.field_s = null;
         BlendModeOperator.field_k = null;

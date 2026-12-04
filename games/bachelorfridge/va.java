@@ -43,9 +43,9 @@ final class va {
               var2_int = (60 + var7.field_n) * DreamsAnimation.field_A / LoginPanel.field_E;
               var3 = var2_int - 30;
               if (!ResetSpecial.field_p) {
-                iia.a((byte) 123, 199, -256 * var3 / 30, var7, (-var3 + var7.field_n) * 256 / 30, 245);
+                iia.drawSpriteWithHorizontalOpacityGradient((byte) 123, 199, -256 * var3 / 30, var7, (-var3 + var7.field_n) * 256 / 30, 245);
               } else {
-                iia.a((byte) -57, 199, 256 * (var7.field_n - var3) / 30, var7, -256 * var3 / 30, 245);
+                iia.drawSpriteWithHorizontalOpacityGradient((byte) -57, 199, 256 * (var7.field_n - var3) / 30, var7, -256 * var3 / 30, 245);
               }
             }
           }

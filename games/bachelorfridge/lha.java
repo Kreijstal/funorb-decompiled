@@ -38,7 +38,7 @@ final class lha {
         int var1Lifetime1;
         var3 = BachelorFridge.field_y;
         var1 = 1;
-        var2 = kca.field_a;
+        var2 = SmallInterfaceFontState.field_a;
         if (0 == var2) {
           HazmatSpecial.field_p = MusicTrack.load(oaa.field_b, "", "bf_titlescreen_version2");
           stackIn_32_0 = (HazmatSpecial.field_p == null) ? 0 : 1;
@@ -162,7 +162,7 @@ final class lha {
         if (var1Lifetime1 == 0) {
           return false;
         }
-        kca.field_a = kca.field_a + 1;
+        SmallInterfaceFontState.field_a = SmallInterfaceFontState.field_a + 1;
         return false;
     }
 

@@ -179,7 +179,7 @@ final class LobbyActionMenu extends UiComponent {
           }
           uha.field_Xb = param12;
           co.field_a = param14;
-          gk.field_c = param7;
+          ChatComposerState.field_c = param7;
           DirectionalCreatureParticleSweep.field_r = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "gameprivacy", param2, -89);
           AxisScrollbar.field_Db = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "ratedgame", param2, -81);
           GasCloudAnimation.field_H = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "opentome", param2, -78);
@@ -272,42 +272,42 @@ final class LobbyActionMenu extends UiComponent {
             ByteStorage.field_f.addChildComponent(-1, DirectionalCreatureParticleSweep.field_q);
           }
           ByteStorage.field_f.addChildComponent(-1, SnowEvent.field_q);
-          jj.field_wb = new UiComponent(0L, iw.field_a, ArmPetAttackEffect.field_i.toUpperCase());
+          IndexedGameOptionWidget.field_wb = new UiComponent(0L, iw.field_a, ArmPetAttackEffect.field_i.toUpperCase());
           GzipDecompressor.field_a = new UiComponent(0L, p.field_o);
           ArchiveNetworkClient.field_i = new UiComponent(0L, SlowAllAnimation.field_v);
           CreaturePoseEffect.field_j = new UiComponent(0L, rda.field_a, IterableDualLinkDeque.field_c.toUpperCase());
           LinkWidgetRenderer.field_b = new UiComponent[param3 + 4];
-          gd.field_n = new LobbyOptionWidget[4 + param3][];
+          PointerYAndBoardTileState.field_n = new LobbyOptionWidget[4 + param3][];
           LinkWidgetRenderer.field_b[0] = new UiComponent(0L, AchievementsMenu.field_n, BitPacketBuffer.field_k);
-          gd.field_n[0] = new LobbyOptionWidget[6];
+          PointerYAndBoardTileState.field_n[0] = new LobbyOptionWidget[6];
           for (var17_int = 0; var17_int < 5; var17_int++) {
-            gd.field_n[0][var17_int + 1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, DirectionalCreatureParticleSweep.field_r[var17_int], QuickChatCategoryArchive.field_d[var17_int]);
+            PointerYAndBoardTileState.field_n[0][var17_int + 1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, DirectionalCreatureParticleSweep.field_r[var17_int], QuickChatCategoryArchive.field_d[var17_int]);
           }
           if (ArchiveLoadingProgress.field_c.length >= 2) {
-            LinkWidgetRenderer.field_b[1] = new UiComponent(0L, AchievementsMenu.field_n, gb.field_j);
+            LinkWidgetRenderer.field_b[1] = new UiComponent(0L, AchievementsMenu.field_n, QueuedByteAndShortPacket.field_j);
             array$0 = new LobbyOptionWidget[ArchiveLoadingProgress.field_c.length + 1];
-            gd.field_n[1] = array$0;
-            gd.field_n[1][0] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
+            PointerYAndBoardTileState.field_n[1] = array$0;
+            PointerYAndBoardTileState.field_n[1][0] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
             for (var17_intLifetime1 = 0; ArchiveLoadingProgress.field_c.length > var17_intLifetime1; var17_intLifetime1++) {
-              gd.field_n[1][1 + var17_intLifetime1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, Integer.toString(ArchiveLoadingProgress.field_c[var17_intLifetime1]));
+              PointerYAndBoardTileState.field_n[1][1 + var17_intLifetime1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, Integer.toString(ArchiveLoadingProgress.field_c[var17_intLifetime1]));
             }
           }
           LinkWidgetRenderer.field_b[2] = new UiComponent(0L, AchievementsMenu.field_n, SauceOfFlameSpecial.field_q);
-          gd.field_n[2] = new LobbyOptionWidget[]{new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j), new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[0], MartyrDefeatAnimation.field_l), new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[1], vj.field_l)};
+          PointerYAndBoardTileState.field_n[2] = new LobbyOptionWidget[]{new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j), new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[0], MartyrDefeatAnimation.field_l), new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[1], vj.field_l)};
           if (BattleSpriteParticle.field_u > 1) {
             LinkWidgetRenderer.field_b[3] = new UiComponent(0L, AchievementsMenu.field_n, MassPoisonAnimation.field_w);
             array$1 = new LobbyOptionWidget[1 + BattleSpriteParticle.field_u];
-            gd.field_n[3] = array$1;
-            gd.field_n[3][0] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
+            PointerYAndBoardTileState.field_n[3] = array$1;
+            PointerYAndBoardTileState.field_n[3][0] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
             for (var17_intLifetime2 = 0; var17_intLifetime2 < BattleSpriteParticle.field_u; var17_intLifetime2++) {
-              gd.field_n[3][var17_intLifetime2 + 1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, BattleParticle.field_f[var17_intLifetime2]);
+              PointerYAndBoardTileState.field_n[3][var17_intLifetime2 + 1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, BattleParticle.field_f[var17_intLifetime2]);
             }
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param3; var17_intLifetime3++) {
             LinkWidgetRenderer.field_b[4 + var17_intLifetime3] = new UiComponent(0L, AchievementsMenu.field_n, kka.field_k[var17_intLifetime3]);
             array$2 = new LobbyOptionWidget[1 + MissileLaunchTileReveal.bitwiseAnd(255, (int) CartoonExplosionAnimation.field_g[var17_intLifetime3])];
-            gd.field_n[var17_intLifetime3 + 4] = array$2;
-            gd.field_n[4 + var17_intLifetime3][0] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
+            PointerYAndBoardTileState.field_n[var17_intLifetime3 + 4] = array$2;
+            PointerYAndBoardTileState.field_n[4 + var17_intLifetime3][0] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
             for (var18 = 0; var18 < (CartoonExplosionAnimation.field_g[var17_intLifetime3] & 255); var18++) {
               if (IndentedTextBuilder.field_e == null) {
                 var19_ref = null;
@@ -327,18 +327,18 @@ final class LobbyActionMenu extends UiComponent {
                   var20 = co.field_a[var17_intLifetime3][var18];
                 }
               }
-              gd.field_n[var17_intLifetime3 + 4][var18 + 1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) (var19_ref), (String) (var20));
+              PointerYAndBoardTileState.field_n[var17_intLifetime3 + 4][var18 + 1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) (var19_ref), (String) (var20));
             }
           }
           for (var17_intLifetime4 = 0; var17_intLifetime4 < param3 + 4; var17_intLifetime4++) {
             if (LinkWidgetRenderer.field_b[var17_intLifetime4] != null) {
               LinkWidgetRenderer.field_b[var17_intLifetime4].field_B = 11;
             }
-            if (gd.field_n[var17_intLifetime4] != null) {
-              for (var18Lifetime1 = 0; gd.field_n[var17_intLifetime4].length > var18Lifetime1; var18Lifetime1++) {
-                if (null != gd.field_n[var17_intLifetime4][var18Lifetime1] &&
-                  null != gd.field_n[var17_intLifetime4][var18Lifetime1].field_vb) {
-                  gd.field_n[var17_intLifetime4][var18Lifetime1].field_vb.field_B = 11;
+            if (PointerYAndBoardTileState.field_n[var17_intLifetime4] != null) {
+              for (var18Lifetime1 = 0; PointerYAndBoardTileState.field_n[var17_intLifetime4].length > var18Lifetime1; var18Lifetime1++) {
+                if (null != PointerYAndBoardTileState.field_n[var17_intLifetime4][var18Lifetime1] &&
+                  null != PointerYAndBoardTileState.field_n[var17_intLifetime4][var18Lifetime1].field_vb) {
+                  PointerYAndBoardTileState.field_n[var17_intLifetime4][var18Lifetime1].field_vb.field_B = 11;
                 }
               }
             }
@@ -350,25 +350,25 @@ final class LobbyActionMenu extends UiComponent {
           var17 = VerticalScrollbar.field_yb;
           VerticalScrollbar.field_yb.field_Y = 1;
           var17.field_N = 1;
-          ho.field_g = new UiComponent(0L, (UiComponent) null);
-          ho.field_g.addChildComponent(-1, GzipDecompressor.field_a);
-          ho.field_g.addChildComponent(-1, ArchiveNetworkClient.field_i);
+          CreatureFoodSlotEntry.field_g = new UiComponent(0L, (UiComponent) null);
+          CreatureFoodSlotEntry.field_g.addChildComponent(-1, GzipDecompressor.field_a);
+          CreatureFoodSlotEntry.field_g.addChildComponent(-1, ArchiveNetworkClient.field_i);
           ArchiveNetworkClient.field_i.addChildComponent(-1, CreaturePoseEffect.field_j);
           for (var18Lifetime2 = 0; var18Lifetime2 < 4 + param3; var18Lifetime2++) {
             if ((var18Lifetime2 != 1 ||
               !(ArchiveLoadingProgress.field_c.length < 2)) && (var18Lifetime2 != 3 ||
               !(BattleSpriteParticle.field_u <= 1))) {
               ArchiveNetworkClient.field_i.addChildComponent(-1, LinkWidgetRenderer.field_b[var18Lifetime2]);
-              for (var19 = 0; gd.field_n[var18Lifetime2].length > var19; var19++) {
-                if (null != gd.field_n[var18Lifetime2][var19]) {
-                  ArchiveNetworkClient.field_i.addChildComponent(-1, gd.field_n[var18Lifetime2][var19]);
+              for (var19 = 0; PointerYAndBoardTileState.field_n[var18Lifetime2].length > var19; var19++) {
+                if (null != PointerYAndBoardTileState.field_n[var18Lifetime2][var19]) {
+                  ArchiveNetworkClient.field_i.addChildComponent(-1, PointerYAndBoardTileState.field_n[var18Lifetime2][var19]);
                 }
               }
             }
           }
-          ho.field_g.addChildComponent(-1, PlayerContextMenu.field_i);
-          ho.field_g.addChildComponent(-1, PlaceCreatureEffect.field_j);
-          ho.field_g.addChildComponent(-1, VerticalScrollbar.field_yb);
+          CreatureFoodSlotEntry.field_g.addChildComponent(-1, PlayerContextMenu.field_i);
+          CreatureFoodSlotEntry.field_g.addChildComponent(-1, PlaceCreatureEffect.field_j);
+          CreatureFoodSlotEntry.field_g.addChildComponent(-1, VerticalScrollbar.field_yb);
           FridgeInterface.field_f = new UiComponent(0L, mda.field_c, VerticalGradientOperator.field_l.toUpperCase());
           FloatingNotice.field_h = new UiComponent(0L, sn.field_l, HomingMissileEvent.field_t.toUpperCase());
           return;
@@ -548,7 +548,7 @@ final class LobbyActionMenu extends UiComponent {
         if (this.field_Ab != -2) {
           return false;
         }
-        if (13 == gf.field_k) {
+        if (13 == TileSpriteParticleAnimation.field_k) {
           this.field_Ab = -1;
         }
         if (param0 != 0) {

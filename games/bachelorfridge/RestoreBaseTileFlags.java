@@ -104,21 +104,21 @@ final class RestoreBaseTileFlags extends BoardChange {
             return;
           }
           if (300 > FridgeDirtLevelState.field_m) {
-            kaa.field_l = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "freezer_clean", IterableNodeHashTable.field_a, param1 ^ -108);
+            ClientModeAndKeyboardState.field_l = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "freezer_clean", IterableNodeHashTable.field_a, param1 ^ -108);
             var6 = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "freezer_dirty", IterableNodeHashTable.field_a, param1 - 68);
             var7 = SoftwareRasterizer.field_i;
             var8 = SoftwareRasterizer.field_c;
             var16 = SoftwareRasterizer.field_e;
-            for (var10 = 0; kaa.field_l.length > var10; var10++) {
-              kaa.field_l[var10].normalizeCanvas();
-              kaa.field_l[var10].bindAsRenderTarget();
+            for (var10 = 0; ClientModeAndKeyboardState.field_l.length > var10; var10++) {
+              ClientModeAndKeyboardState.field_l[var10].normalizeCanvas();
+              ClientModeAndKeyboardState.field_l[var10].bindAsRenderTarget();
               var6[var10].drawWithOpacity(0, 0, FridgeDirtLevelState.field_m * 255 / 300);
-              kaa.field_l[var10].trimTransparentBorders();
+              ClientModeAndKeyboardState.field_l[var10].trimTransparentBorders();
             }
             SoftwareRasterizer.setTarget(var16, var7, var8);
             return;
           }
-          kaa.field_l = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "freezer_dirty", IterableNodeHashTable.field_a, -49);
+          ClientModeAndKeyboardState.field_l = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "freezer_dirty", IterableNodeHashTable.field_a, -49);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

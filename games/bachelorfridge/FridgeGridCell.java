@@ -10,7 +10,7 @@ final class FridgeGridCell {
     static String field_g;
     FridgeFoodItem field_f;
 
-    final static void a(byte param0) {
+    final static void readLeaderboardResponse(byte param0) {
         String[][] dupTemp$0 = null;
         int[][] dupTemp$1 = null;
         RuntimeException decompiledCaughtException = null;
@@ -64,12 +64,12 @@ final class FridgeGridCell {
               ml.a(var14, 2064384);
               if (var6_intLifetime1 == 0) {
                 var3.field_h = CreaturePartAnimationReference.field_a;
-                var3.field_f = gk.field_b;
+                var3.field_f = ChatComposerState.field_b;
                 var3.field_l = TextureEllipse.field_k;
                 var3.field_j = kka.field_g;
-                im.a(var6_intLifetime1, kka.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, gk.field_b);
+                MemberAccessMessages.a(var6_intLifetime1, kka.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, ChatComposerState.field_b);
               } else {
-                im.a(var6_intLifetime1, kka.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, gk.field_b);
+                MemberAccessMessages.a(var6_intLifetime1, kka.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, ChatComposerState.field_b);
               }
             }
             FridgeFoodItem.a(8766, var5);
@@ -85,7 +85,7 @@ final class FridgeGridCell {
             while (var8 > var9) {
               var11 = EmbossOperator.field_k[var9];
               var6[0][var10] = vs.field_a[var11];
-              var7[0][4 * var10] = gk.field_a[var11];
+              var7[0][4 * var10] = ChatComposerState.field_a[var11];
               var7[0][1 + var10 * 4] = CartoonExplosionSprites.field_a[var11];
               var7[0][2 + var10 * 4] = BattleResultsTutorialLesson.field_o[var11];
               var7[0][3 + var10 * 4] = ContentTransitionDialog.field_X[var11];
@@ -103,7 +103,7 @@ final class FridgeGridCell {
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = EmbossOperator.field_k[var5 + var9Lifetime1];
               var6[1][var13] = vs.field_a[var11Lifetime1];
-              var7[1][4 * var13] = gk.field_a[var11Lifetime1];
+              var7[1][4 * var13] = ChatComposerState.field_a[var11Lifetime1];
               var7[1][4 * var13 + 1] = CartoonExplosionSprites.field_a[var11Lifetime1];
               var7[1][4 * var13 + 2] = BattleResultsTutorialLesson.field_o[var11Lifetime1];
               var7[1][4 * var13 + 3] = ContentTransitionDialog.field_X[var11Lifetime1];

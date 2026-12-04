@@ -56,7 +56,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void requestLobbyLoginScreen(boolean param0) {
         if (!qo.field_c) {
           throw new IllegalStateException();
         }
@@ -107,7 +107,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_6_0 = AirstrikeAnimation.field_E;
             return stackIn_6_0;
           }
-          if (kaa.a(var5, (byte) 63)) {
+          if (ClientModeAndKeyboardState.containsNonAlphanumericCharacters(var5, (byte) 63)) {
             stackIn_10_0 = DateInputWidget.field_D;
             return stackIn_10_0;
           }
@@ -164,7 +164,7 @@ final class PasswordValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            PasswordValidator.a(true);
+            PasswordValidator.requestLobbyLoginScreen(true);
           }
           var3 = this.field_k.text.toLowerCase();
           var4 = param1.toLowerCase();
@@ -210,14 +210,14 @@ final class PasswordValidator extends TextFieldValidator {
           if (var2.equals("")) {
             return -1;
           }
-          return ((ji) (pga.field_b.get(true, (long)var2.hashCode()))).field_h;
+          return ((IntegerValueNode) (pga.field_b.get(true, (long)var2.hashCode()))).field_h;
         }
         var2Lifetime1 = TextInputWidget.field_E[param0][19];
         var2Lifetime1 = var2Lifetime1.trim();
         if (var2Lifetime1.equals("")) {
           return -1;
         }
-        return ((ji) (pga.field_b.get(true, (long)var2Lifetime1.hashCode()))).field_h;
+        return ((IntegerValueNode) (pga.field_b.get(true, (long)var2Lifetime1.hashCode()))).field_h;
     }
 
     PasswordValidator(TextInputWidget param0, TextInputWidget param1, TextInputWidget param2) {

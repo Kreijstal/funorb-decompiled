@@ -58,7 +58,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           StatusEffectInfo.field_f.drawAdditive(var5 - var16.field_n, var6 - var16.field_o, 256);
           return;
         }
-        if (var8 == ji.field_f) {
+        if (var8 == IntegerValueNode.field_f) {
           var17 = LobbyConnectionMessages.field_q[0];
           var10Lifetime1 = var17.field_n << 1;
           var11Lifetime1 = var17.field_o << 1;

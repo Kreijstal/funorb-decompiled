@@ -92,14 +92,14 @@ final class InterfaceFrameSprites {
           }
           if (SuperSpeedAnimation.field_v >= 100 &&
             0 >= ProxySocketConnector.field_f) {
-            stackIn_16_0 = he.field_m;
+            stackIn_16_0 = MultiplayerAccessMessages.field_m;
             return stackIn_16_0;
           }
           if (param0 != -26181) {
             field_d = (String) null;
           }
           if (SuperSpeedAnimation.field_v >= 200) {
-            stackIn_22_0 = he.field_m;
+            stackIn_22_0 = MultiplayerAccessMessages.field_m;
             return stackIn_22_0;
           }
           if (DisableAnimation.a((byte) 5, param2)) {

@@ -3,7 +3,7 @@
  */
 abstract class MatchResultCreatureEntry extends IntrusiveNode {
     static TutorialLesson[] field_h;
-    static hw[] field_g;
+    static GameOptionButton[] field_g;
     static boolean field_f;
 
     abstract void applyMatchResultEntry(BattleState param0, int param1);

@@ -80,7 +80,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
               var14 = BachelorFridge.field_y;
               var6 = this.field_L.getValidationStatus(-19704);
               if (ActiveSoundEffect.field_g != var6 &&
-                var6 != ji.field_f) {
+                var6 != IntegerValueNode.field_f) {
                 var5 = this.field_L.getValidationMessage((byte) 110);
                 if (var5 == null) {
                   var5 = this.field_O;
@@ -132,7 +132,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
           this.field_N.drawAdditive(-(var19.field_n >> 1) + var10, -var19.field_o + var11, 256);
           return;
         }
-        if (var6Lifetime1 != ji.field_f) {
+        if (var6Lifetime1 != IntegerValueNode.field_f) {
           if (FoodShopPanel.field_f == var6Lifetime1) {
             var16 = LobbyConnectionMessages.field_q[2];
             var16.drawAdditive(var10, var11 - (var16.field_p >> 1), 256);

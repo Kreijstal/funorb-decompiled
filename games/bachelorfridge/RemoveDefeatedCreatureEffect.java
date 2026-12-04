@@ -90,8 +90,8 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
         try {
           DirectionalCreatureSpriteReveal.field_m.processInput(true, LoginIdentifierType.field_e, RichTextLayout.field_q, param0 ^ 6380);
           DirectionalCreatureSpriteReveal.field_m.advanceDialogs(0);
-          while (kaa.pollKeyboardSnapshotEvent(127)) {
-            DirectionalCreatureSpriteReveal.field_m.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, gf.field_k);
+          while (ClientModeAndKeyboardState.pollKeyboardSnapshotEvent(127)) {
+            DirectionalCreatureSpriteReveal.field_m.processKeyInput(DefeatedCreatureEntry.field_j, (byte) 7, TileSpriteParticleAnimation.field_k);
           }
           if (TBomberEvent.field_r != -1) {
             var1_int = TBomberEvent.field_r;

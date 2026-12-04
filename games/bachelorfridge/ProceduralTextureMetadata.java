@@ -22,7 +22,7 @@ final class ProceduralTextureMetadata {
     }
 
     final static void openAccountLoginDialog(boolean param0) {
-        InsanoSauceSpecial.c(false);
+        InsanoSauceSpecial.resetLobbyChatFilters(false);
         ImageProducerRasterBuffer.field_j = param0 ? true : false;
         CreaturePartTransform.field_i = true;
         DirectionalCreatureSpriteReveal.field_m.closeAllDialogs((byte) -66);

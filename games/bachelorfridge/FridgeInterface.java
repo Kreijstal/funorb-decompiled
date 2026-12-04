@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class FridgeInterface {
-    gaa field_s;
+    CreatureRemovalConfirmationDialog field_s;
     private CreatureProfileDialog field_q;
     boolean field_p;
     private boolean field_c;
@@ -66,8 +66,8 @@ final class FridgeInterface {
         RuntimeException decompiledCaughtException = null;
         int var2_intLifetime1;
         try {
-          if (gf.field_k == 13 &&
-            kaa.field_m != 0 &&
+          if (TileSpriteParticleAnimation.field_k == 13 &&
+            ClientModeAndKeyboardState.field_m != 0 &&
             0 != OhNoEvent.field_s) {
             var2_int = 1;
             lg.a(true, var2_int, false);
@@ -217,7 +217,7 @@ final class FridgeInterface {
           }
           if (this.field_j &&
             lf.field_c == 1) {
-            var5 = this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m);
+            var5 = this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, PointerYAndBoardTileState.field_m);
             var6 = var5;
             if (var6 != null) {
               var3 = this.field_d.field_c.field_k.findFirstEmptyFreezerSlot(50);
@@ -247,14 +247,14 @@ final class FridgeInterface {
           }
           boolean decompiledFrameRemainder0 = true;
           if (!this.field_h) {
-            if (null != this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m) &&
+            if (null != this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, PointerYAndBoardTileState.field_m) &&
               CreatureProfileDialog.field_p != -1 &&
-              -1 != gd.field_m) {
+              -1 != PointerYAndBoardTileState.field_m) {
               this.field_t = false;
             }
             if (FontColorPalette.field_a) {
               if (null == this.field_q &&
-                null != this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m)) {
+                null != this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, PointerYAndBoardTileState.field_m)) {
                 stackIn_119_0 = this.field_p;
                 if (lf.field_c != 1) {
                   stackIn_120_0 = stackIn_119_0;
@@ -270,12 +270,12 @@ final class FridgeInterface {
                   this.field_t = false;
                   lf.field_c = 0;
                   this.field_c = true;
-                  if ((this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m) != null)) {
+                  if ((this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, PointerYAndBoardTileState.field_m) != null)) {
                     this.field_i = true;
                     stackIn_169_0 = this;
                     stackIn_169_1 = null;
                     stackIn_169_2 = null;
-                    stackIn_169_3 = this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, gd.field_m);
+                    stackIn_169_3 = this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, PointerYAndBoardTileState.field_m);
                     stackIn_169_4 = this.field_t;
                     if (this.field_t) {
                       stackIn_170_0 = this;
@@ -401,7 +401,7 @@ final class FridgeInterface {
           if (!param0) {
             return false;
           }
-          stackIn_10_0 = (CreatureProfileDialog.field_p > BirthDateChatEnableForm.field_H.field_kb) && (gd.field_m > BirthDateChatEnableForm.field_H.field_rb) && (BirthDateChatEnableForm.field_H.field_kb + BirthDateChatEnableForm.field_H.field_sb > CreatureProfileDialog.field_p) && (gd.field_m < BirthDateChatEnableForm.field_H.field_p + BirthDateChatEnableForm.field_H.field_rb);
+          stackIn_10_0 = (CreatureProfileDialog.field_p > BirthDateChatEnableForm.field_H.field_kb) && (PointerYAndBoardTileState.field_m > BirthDateChatEnableForm.field_H.field_rb) && (BirthDateChatEnableForm.field_H.field_kb + BirthDateChatEnableForm.field_H.field_sb > CreatureProfileDialog.field_p) && (PointerYAndBoardTileState.field_m < BirthDateChatEnableForm.field_H.field_p + BirthDateChatEnableForm.field_H.field_rb);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -524,7 +524,7 @@ final class FridgeInterface {
               var3_int = 0;
               var4 = (FridgeCreature) (this.field_d.field_c.field_m.beginForward((byte) 90));
               while (var4 != null) {
-                if (var4.containsScreenPoint(gd.field_m, (byte) 116, CreatureProfileDialog.field_p)) {
+                if (var4.containsScreenPoint(PointerYAndBoardTileState.field_m, (byte) 116, CreatureProfileDialog.field_p)) {
                   var3_int = 1;
                   if (FoodBasketIconWidget.field_vb <= 3) {
                     OneEvent.setHoveredFoodIconIndex(4 + FoodBasketIconWidget.field_vb, -113);

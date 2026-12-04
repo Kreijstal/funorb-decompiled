@@ -40,12 +40,12 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
 
     final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6) {
         String var7 = null;
-        if (~gk.field_d != param4) {
+        if (~ChatComposerState.field_d != param4) {
           var7 = ShapeRasterizerOperator.field_k;
         } else {
           var7 = oka.field_t;
         }
-        jna.a(param1, param2, -1, param3, var7, param5, param6, param0);
+        jna.updateChatComposerPanel(param1, param2, -1, param3, var7, param5, param6, param0);
     }
 
     final void a(int param0, PlatformTaskDispatcher param1) {
@@ -83,18 +83,18 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           var10.startBitAccess(1);
           ld.field_o = ni.a((byte) 41, var10);
           AlternateUsernameCredentials.field_l = new int[var3][];
-          gaa.field_i = new PackedCreatureMesh[var3];
+          CreatureRemovalConfirmationDialog.field_i = new PackedCreatureMesh[var3];
           if (param1 < 110) {
             return;
           }
           for (var4 = 0; var4 < var3; var4++) {
-            gaa.field_i[var4] = sa.decodePackedCreatureMesh(false, var8);
+            CreatureRemovalConfirmationDialog.field_i[var4] = sa.decodePackedCreatureMesh(false, var8);
           }
           var10.endBitAccess((byte) -86);
           var9 = 0;
           var4Lifetime1 = var9;
           while (var3 > var9) {
-            var5 = gaa.field_i[var9];
+            var5 = CreatureRemovalConfirmationDialog.field_i[var9];
             var5.scaleVerticesFromIndex(0, 6, 6, 6, 1);
             var5.computeBoundsIfNeeded(117);
             var6 = new int[]{var5.field_u + var5.field_A >> 1, var5.field_G + var5.field_B >> 1, var5.field_q + var5.field_I >> 1};

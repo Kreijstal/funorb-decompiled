@@ -237,23 +237,23 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
           } else {
             for (var6 = 0; var6 < 5; var6++) {
               if (var4_int != 0 &&
-                gd.field_n[0][1 + var6].field_R != 0 &&
+                PointerYAndBoardTileState.field_n[0][1 + var6].field_R != 0 &&
                 param1.field_Kb != var6) {
                 param1.field_Kb = var6;
                 var5 = 1;
               }
-              stackIn_34_0 = gd.field_n[0][1 + var6];
+              stackIn_34_0 = PointerYAndBoardTileState.field_n[0][1 + var6];
               stackIn_35_1 = (var4_int != 0);
               stackIn_34_0.field_u = stackIn_35_1;
               if (!IntrusiveDeque.field_c &&
                 var6 == 3) {
-                gd.field_n[0][1 + var6].field_u = false;
+                PointerYAndBoardTileState.field_n[0][1 + var6].field_u = false;
               }
-              stackIn_41_0 = gd.field_n[0][var6 + 1];
+              stackIn_41_0 = PointerYAndBoardTileState.field_n[0][var6 + 1];
               stackIn_42_1 = (var6 == param1.field_Kb);
               stackIn_41_0.field_t = stackIn_42_1;
             }
-            if (gd.field_n[0][2].field_E) {
+            if (PointerYAndBoardTileState.field_n[0][2].field_E) {
               if (!ZombiesEvent.d(-117)) {
                 MusicPatchPcmStream.field_m = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, WelcomeTutorialLesson.field_o);
               } else {
@@ -291,7 +291,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
               }
               var8_intLifetime1 = stackIn_71_0;
               if (var4_int != 0 &&
-                gd.field_n[1][1 + var7].field_R != 0) {
+                PointerYAndBoardTileState.field_n[1][1 + var7].field_R != 0) {
                 if (!param3) {
                   var9 = ArchiveLoadingProgress.field_c[var7];
                   if (param1.field_Pb != var9) {
@@ -312,16 +312,16 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
               }
               if (param3) {
                 if (var7 == -1) {
-                  gd.field_n[1][var7 + 1].field_t = true;
+                  PointerYAndBoardTileState.field_n[1][var7 + 1].field_t = true;
                   for (var9 = 0; ArchiveLoadingProgress.field_c.length > var9; var9++) {
-                    dupTemp$0 = gd.field_n[1][var7 + 1];
+                    dupTemp$0 = PointerYAndBoardTileState.field_n[1][var7 + 1];
                     stackIn_94_0 = dupTemp$0;
                     stackIn_94_1 = dupTemp$0.field_t;
                     stackIn_95_2 = ((LevitateEvent.field_r[var9 / 8] & 1 << (var9 & 7)) == 0);
                     stackIn_94_0.field_t = stackIn_94_1 & stackIn_95_2;
                   }
                 } else {
-                  stackIn_97_0 = gd.field_n[1][var7 + 1];
+                  stackIn_97_0 = PointerYAndBoardTileState.field_n[1][var7 + 1];
                   stackIn_97_1 = ~(LevitateEvent.field_r[var7 / 8] & 1 << (var7 & 7));
                   stackIn_97_2 = -1;
                   stackIn_100_1 = (stackIn_97_1 != stackIn_97_2);
@@ -329,18 +329,18 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                 }
               } else {
                 var9 = ArchiveLoadingProgress.field_c[var7];
-                stackIn_87_0 = gd.field_n[1][var7 + 1];
+                stackIn_87_0 = PointerYAndBoardTileState.field_n[1][var7 + 1];
                 stackIn_88_1 = (var9 == param1.field_Pb);
                 stackIn_87_0.field_t = stackIn_88_1;
               }
-              stackIn_104_0 = gd.field_n[1][var7 + 1];
+              stackIn_104_0 = PointerYAndBoardTileState.field_n[1][var7 + 1];
               stackIn_105_1 = (var4_int != 0) && (var8_intLifetime1 == 0);
               stackIn_104_0.field_u = stackIn_105_1;
             }
           }
           stackIn_109_0 = (!param3) ? 1 : 0;
           for (var6Lifetime1 = stackIn_109_0; var6Lifetime1 < 3; var6Lifetime1++) {
-            var28 = gd.field_n[2][var6Lifetime1];
+            var28 = PointerYAndBoardTileState.field_n[2][var6Lifetime1];
             if (var4_int != 0 &&
               var28.field_R != 0) {
               if (param3) {
@@ -378,7 +378,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
           if (param3 &&
             BattleSpriteParticle.field_u > 1) {
             for (var6Lifetime2 = 0; var6Lifetime2 < BattleSpriteParticle.field_u + 1; var6Lifetime2++) {
-              var29 = gd.field_n[3][var6Lifetime2];
+              var29 = PointerYAndBoardTileState.field_n[3][var6Lifetime2];
               if (var4_int != 0 &&
                 0 != var29.field_R) {
                 RichTextLayout.field_h = var6Lifetime2;
@@ -405,7 +405,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
           }
           var6Lifetime3 = 0;
           for (var7 = 0; var7 < ld.field_q; var7++) {
-            var30 = gd.field_n[var7 + 4];
+            var30 = PointerYAndBoardTileState.field_n[var7 + 4];
             var8_array = var30;
             stackIn_168_0 = (param3) ? -1 : 0;
             for (var9 = stackIn_168_0; var9 < var30.length - 1; var9++) {
@@ -421,7 +421,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                   FridgeGridCell.field_c[var7] != null &&
                   (FridgeGridCell.field_c[var7][var9] & ~ArenaTheme.field_d) > 0) {
                   var14 = 1;
-                  var15 = ho.highestSetBitMask(62, FridgeGridCell.field_c[var7][var9] & ~ArenaTheme.field_d);
+                  var15 = CreatureFoodSlotEntry.highestSetBitMask(62, FridgeGridCell.field_c[var7][var9] & ~ArenaTheme.field_d);
                 }
                 if (DelegatingCanvas.field_b != null &&
                   DelegatingCanvas.field_b[var7] != null &&
@@ -456,9 +456,9 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                   }
                 }
                 if (param3) {
-                  if (null != im.field_c) {
-                    if (null != im.field_c[var7]) {
-                      stackIn_212_0 = (im.field_c[var7][var9]) ? 1 : 0;
+                  if (null != MemberAccessMessages.field_c) {
+                    if (null != MemberAccessMessages.field_c[var7]) {
+                      stackIn_212_0 = (MemberAccessMessages.field_c[var7][var9]) ? 1 : 0;
                     } else {
                       stackIn_212_0 = 0;
                     }
@@ -545,9 +545,9 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                 } else {
                   var18_ref = null;
                 }
-                if (null != gk.field_c) {
-                  if (gk.field_c[var7] != null) {
-                    var19 = gk.field_c[var7][var9];
+                if (null != ChatComposerState.field_c) {
+                  if (ChatComposerState.field_c[var7] != null) {
+                    var19 = ChatComposerState.field_c[var7][var9];
                   } else {
                     var19 = null;
                   }
@@ -609,7 +609,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                   var22 = null;
                   var23 = 0;
                   if (uu.field_yb) {
-                    var22 = "</col>" + gb.field_j + "<col=A00000>";
+                    var22 = "</col>" + QueuedByteAndShortPacket.field_j + "<col=A00000>";
                     var25 = var22;
                     var22 = var25;
                     var25Lifetime1 = var22;
@@ -635,7 +635,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                   if (var23 == 0) {
                     var21 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var22)}, SplitEvent.field_s);
                   } else {
-                    var21 = gf.field_i + (String) (var22);
+                    var21 = TileSpriteParticleAnimation.field_i + (String) (var22);
                   }
                 }
                 if (var21 != null) {
@@ -727,9 +727,9 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
           var4 = param0.field_o;
           var5 = var4;
           if (var4.field_h.tiles[this.field_n][this.field_o].terrain == 37) {
-            param0.addChild(27799, new iu(8, 128));
+            param0.addChild(27799, new IndexedBattleSoundAction(8, 128));
           } else {
-            param0.addChild(27799, new iu(60, 128));
+            param0.addChild(27799, new IndexedBattleSoundAction(60, 128));
           }
           param0.addChild(27799, new TileEffectAnimation(new CartoonExplosionAnimation(var5, this.field_n, this.field_o)));
           this.a(param0, this.field_o, this.field_n, (byte) 83);
