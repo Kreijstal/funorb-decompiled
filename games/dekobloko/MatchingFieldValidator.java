@@ -473,7 +473,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           NetworkArchiveRequestManager.sceneWidgetState0098 = new SceneWidget(0L, sceneWidgetArgument10);
           NetworkArchiveRequestManager.sceneWidgetState0098.stringState0598 = BoundedRandomAccessFile.stringState0231;
           RichTextLayout.sceneWidgetState0021.addChild(NetworkArchiveRequestManager.sceneWidgetState0098, -16834);
-          if (NodeHashTable.computeBoolean1506(-12851) &&
+          if (NodeHashTable.isGameSessionConnected(-12851) &&
             !RasterStateSnapshot.booleanState0221) {
             return;
           }

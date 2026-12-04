@@ -60,7 +60,7 @@ final class NodeHashTable implements Iterable {
         }
     }
 
-    final static int computeInteger1504(boolean booleanArgument1, String stringArgument2, boolean booleanArgument3) {
+    final static int measureNoticeTextWidth(boolean booleanArgument1, String stringArgument2, boolean booleanArgument3) {
         RuntimeException runtimeExceptionLocal1 = null;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -100,7 +100,7 @@ final class NodeHashTable implements Iterable {
           WidgetStateStyle.uiComponentPart005State0001 = new DisplayNameSelectionPanel();
           if (integerArgument1 != -31842) {
             stringLocal1 = (String) null;
-            NodeHashTable.computeInteger1504(true, (String) null, true);
+            NodeHashTable.measureNoticeTextWidth(true, (String) null, true);
             LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(WidgetStateStyle.uiComponentPart005State0001, (byte) 87);
             return;
           }
@@ -113,7 +113,7 @@ final class NodeHashTable implements Iterable {
           return;
         }
         stringLocal2 = (String) null;
-        NodeHashTable.computeInteger1504(true, (String) null, true);
+        NodeHashTable.measureNoticeTextWidth(true, (String) null, true);
         LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(WidgetStateStyle.uiComponentPart005State0001, (byte) 87);
     }
 
@@ -126,7 +126,7 @@ final class NodeHashTable implements Iterable {
           return;
         }
         String stringLocal1 = (String) null;
-        NodeHashTable.computeInteger1504(true, (String) null, true);
+        NodeHashTable.measureNoticeTextWidth(true, (String) null, true);
     }
 
     final static RgbSprite[] loadSpriteFramesById(int integerArgument1, int integerArgument2, ResourceArchive resourceArchiveArgument3, byte byteArgument4) {
@@ -200,7 +200,7 @@ final class NodeHashTable implements Iterable {
         }
     }
 
-    final static boolean computeBoolean1506(int integerArgument1) {
+    final static boolean isGameSessionConnected(int integerArgument1) {
         if (integerArgument1 != -12851) {
           stringState0506 = (String) null;
           if (null == GameSession.bufferedSocketState0002) {

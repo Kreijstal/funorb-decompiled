@@ -27,7 +27,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         CharSequence charSequenceLocal1 = (CharSequence) ((Object) AppletSessionCookie.stringState0372);
         LocalPlayerAndMenuState.stringState0212 = ComponentContainer.normalizeAccountName(charSequenceLocal1, (byte) 2);
         if (integerArgument1 != 140) {
-          TextFieldValidator.computeContainer1829((byte) 98);
+          TextFieldValidator.getActiveCanvasContainer((byte) 98);
         }
     }
 
@@ -52,7 +52,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    final static java.awt.Container computeContainer1829(byte byteArgument1) {
+    final static java.awt.Container getActiveCanvasContainer(byte byteArgument1) {
         if (LobbyPanelTransitions.frameState0001 != null) {
           return (java.awt.Container) ((Object) LobbyPanelTransitions.frameState0001);
         }
@@ -103,7 +103,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
           stringState0634 = null;
           return;
         }
-        TextFieldValidator.computeContainer1829((byte) 42);
+        TextFieldValidator.getActiveCanvasContainer((byte) 42);
         rgbSpriteState0076 = null;
         rgbSpriteState0077 = null;
         stringState0635 = null;

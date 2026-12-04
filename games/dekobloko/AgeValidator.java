@@ -63,7 +63,7 @@ final class AgeValidator extends TextFieldValidator {
             rgbSpriteState0026 = (RgbSprite) null;
           }
           charSequenceLocal4 = (CharSequence) ((Object) stringArgument1);
-          integerLocal1 = StartupArchiveLoadQueue.computeInteger0191((byte) -106, charSequenceLocal4);
+          integerLocal1 = StartupArchiveLoadQueue.parseDecimalInteger((byte) -106, charSequenceLocal4);
           if (integerLocal1 > 0 &&
             integerLocal1 <= 130) {
             return DisplayMode.validationStatusState0001;

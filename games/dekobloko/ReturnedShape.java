@@ -121,7 +121,7 @@ final class ReturnedShape {
         mixedSupport106State0009 = null;
     }
 
-    final static void performAction1428(byte byteArgument1) {
+    final static void releaseMouseInputHandler(byte byteArgument1) {
         Throwable caughtExceptionLocal1 = null;
         Object objectLocal2 = null;
         if (byteArgument1 != 0) {
@@ -194,7 +194,7 @@ final class ReturnedShape {
             if (!DualNode.isValidDecimalInteger((byte) 98, (CharSequence) ((Object) stringLocal2))) {
               AccountDialogAndChatSupport.integerState0683 = 2;
             } else {
-              AccountDialogAndChatSupport.integerState0683 = StartupArchiveLoadQueue.computeInteger0191((byte) -33, (CharSequence) ((Object) stringLocal2));
+              AccountDialogAndChatSupport.integerState0683 = StartupArchiveLoadQueue.parseDecimalInteger((byte) -33, (CharSequence) ((Object) stringLocal2));
             }
           }
           SceneWidget.integerState0909 = integerArgument3;

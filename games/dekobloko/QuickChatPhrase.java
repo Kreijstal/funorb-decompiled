@@ -164,7 +164,7 @@ final class QuickChatPhrase extends DualNode {
         }
     }
 
-    final static void performAction1037(byte byteArgument1, java.applet.Applet appletArgument2) {
+    final static void updateBrowserNavigationLinks(byte byteArgument1, java.applet.Applet appletArgument2) {
         try {
           RuntimeException stackRuntimeExceptionLocal1 = null;
           StringBuilder stackStringBuilderLocal2 = null;

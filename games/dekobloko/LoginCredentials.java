@@ -44,7 +44,7 @@ final class LoginCredentials {
         }
     }
 
-    final boolean computeBoolean0791(boolean booleanArgument1) {
+    final boolean isAccountFieldIncluded(boolean booleanArgument1) {
         if (!booleanArgument1) {
           LoginCredentials.performAction0788(-65);
           return this.booleanState0084;
@@ -64,7 +64,7 @@ final class LoginCredentials {
         }
     }
 
-    final static MusicTrack computeMusicTrack0793(boolean booleanArgument1, SoundCache networkSupport011Argument2, int integerArgument3, int integerArgument4, ResourceArchive resourceArchiveArgument5) {
+    final static MusicTrack loadMusicPatchById(boolean booleanArgument1, SoundCache networkSupport011Argument2, int integerArgument3, int integerArgument4, ResourceArchive resourceArchiveArgument5) {
         byte[] byteArrayLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         String stringLocal3 = null;
@@ -113,7 +113,7 @@ final class LoginCredentials {
           return AccountFormSupport.sceneWidgetPart008State0003.sceneWidgetState0090;
         }
         ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;
-        LoginCredentials.computeMusicTrack0793(true, (SoundCache) null, 58, 53, (ResourceArchive) null);
+        LoginCredentials.loadMusicPatchById(true, (SoundCache) null, 58, 53, (ResourceArchive) null);
         return AccountFormSupport.sceneWidgetPart008State0003.sceneWidgetState0090;
     }
 
@@ -154,12 +154,12 @@ final class LoginCredentials {
         }
     }
 
-    final String computeString0787(byte byteArgument1) {
+    final String getAccountFieldText(byte byteArgument1) {
         if (byteArgument1 == 56) {
           return this.stringState0281;
         }
         ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;
-        LoginCredentials.computeMusicTrack0793(true, (SoundCache) null, -94, -75, (ResourceArchive) null);
+        LoginCredentials.loadMusicPatchById(true, (SoundCache) null, -94, -75, (ResourceArchive) null);
         return this.stringState0281;
     }
 

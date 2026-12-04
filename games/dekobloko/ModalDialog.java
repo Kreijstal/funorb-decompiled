@@ -310,7 +310,7 @@ abstract class ModalDialog extends ComponentContainer {
             stackBooleanLocal9 = false;
             stackStringLocal10 = EditableTextField.stringArrayState0039[integerLocal34];
             stackBooleanLocal11 = !(LocalIdentityAndFriendsPanel.integerArrayState0119[integerLocal34] < 0);
-            integerLocal28 = NodeHashTable.computeInteger1504(stackBooleanLocal9, stackStringLocal10, stackBooleanLocal11);
+            integerLocal28 = NodeHashTable.measureNoticeTextWidth(stackBooleanLocal9, stackStringLocal10, stackBooleanLocal11);
             if (integerLocal28 > integerLocal33) {
               integerLocal33 = integerLocal28;
             }
@@ -320,7 +320,7 @@ abstract class ModalDialog extends ComponentContainer {
             stringArrayLocal18 = stringArrayLocal24;
             for (integerLocal29 = 0; stringArrayLocal24.length > integerLocal29; integerLocal29++) {
               stringLocal25 = stringArrayLocal24[integerLocal29];
-              integerLocal37 = NodeHashTable.computeInteger1504(false, stringLocal25, false);
+              integerLocal37 = NodeHashTable.measureNoticeTextWidth(false, stringLocal25, false);
               if (integerLocal37 > integerLocal33) {
                 integerLocal33 = integerLocal37;
               }
@@ -328,7 +328,7 @@ abstract class ModalDialog extends ComponentContainer {
             stringArrayLocal27 = ClientException.stringArrayState0006;
             for (integerLocal41 = 0; integerLocal41 < stringArrayLocal27.length; integerLocal41++) {
               stringLocal26 = stringArrayLocal27[integerLocal41];
-              integerLocal42 = NodeHashTable.computeInteger1504(false, stringLocal26, false);
+              integerLocal42 = NodeHashTable.measureNoticeTextWidth(false, stringLocal26, false);
               if (integerLocal33 < integerLocal42) {
                 integerLocal33 = integerLocal42;
               }
@@ -353,7 +353,7 @@ abstract class ModalDialog extends ComponentContainer {
           while (EditableTextField.stringArrayState0039.length > integerLocal36) {
             integerLocal31 = LocalIdentityAndFriendsPanel.integerArrayState0119[integerLocal36];
             if (integerLocal31 >= 0) {
-              integerLocal38 = NodeHashTable.computeInteger1504(false, EditableTextField.stringArrayState0039[integerLocal36], true);
+              integerLocal38 = NodeHashTable.measureNoticeTextWidth(false, EditableTextField.stringArrayState0039[integerLocal36], true);
               integerLocal30 = integerLocal30 + BufferedSocket.integerState0665;
               integerLocal32 = BufferedSocket.integerState0661 - (integerLocal38 >> 1);
               LobbyPlayerRow.integerArrayArrayState0020[integerLocal36] = new int[4];

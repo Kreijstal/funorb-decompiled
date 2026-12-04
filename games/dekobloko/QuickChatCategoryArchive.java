@@ -7,12 +7,12 @@ final class QuickChatCategoryArchive {
     private ResourceArchive resourceArchiveState0006;
     private ResourceArchive resourceArchiveState0007;
 
-    public static void performAction0470(byte byteArgument1) {
+    public static void clearProgressPanelSprite(byte byteArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         try {
           if (byteArgument1 != 82) {
-            QuickChatCategoryArchive.performAction0470((byte) 15);
+            QuickChatCategoryArchive.clearProgressPanelSprite((byte) 15);
           }
           stringState0157 = null;
           return;

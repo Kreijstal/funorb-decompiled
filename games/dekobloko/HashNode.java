@@ -140,7 +140,7 @@ class HashNode {
         stringState0053 = null;
     }
 
-    final static int computeInteger0148(int integerArgument1, boolean booleanArgument2, CharSequence charSequenceArgument3) {
+    final static int parseIntegerInRadix(int integerArgument1, boolean booleanArgument2, CharSequence charSequenceArgument3) {
         RuntimeException runtimeExceptionLocal1 = null;
         int stackIntegerLocal2 = 0;
         RuntimeException stackRuntimeExceptionLocal3 = null;

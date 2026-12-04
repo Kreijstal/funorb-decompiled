@@ -88,7 +88,7 @@ final class NodeDequeCursor {
         return hashNodeLocal1;
     }
 
-    final static int computeInteger1419(String stringArgument1, int integerArgument2, String stringArgument3, String stringArgument4, int integerArgument5, int integerArgument6, boolean booleanArgument7) {
+    final static int pollAccountCreation(String stringArgument1, int integerArgument2, String stringArgument3, String stringArgument4, int integerArgument5, int integerArgument6, boolean booleanArgument7) {
         LoginCredentials loginCredentialsLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         LoginCredentials loginCredentialsLocal3 = null;
@@ -141,7 +141,7 @@ final class NodeDequeCursor {
         HashNode hashNodeLocal1 = this.nodeDequeState0029.hashNodeState0009.next;
         if (!booleanArgument1) {
           String stringLocal2 = (String) null;
-          NodeDequeCursor.computeInteger1419((String) null, 14, (String) null, (String) null, -52, 96, false);
+          NodeDequeCursor.pollAccountCreation((String) null, 14, (String) null, (String) null, -52, 96, false);
           if (hashNodeLocal1 == this.nodeDequeState0029.hashNodeState0009) {
             this.hashNodeState0007 = null;
             return null;
@@ -226,7 +226,7 @@ final class NodeDequeCursor {
         HashNode hashNodeLocal1 = this.nodeDequeState0029.hashNodeState0009.previous;
         if (byteArgument1 != 71) {
           String stringLocal2 = (String) null;
-          NodeDequeCursor.computeInteger1419((String) null, -87, (String) null, (String) null, -5, -114, false);
+          NodeDequeCursor.pollAccountCreation((String) null, -87, (String) null, (String) null, -5, -114, false);
           if (hashNodeLocal1 != this.nodeDequeState0029.hashNodeState0009) {
             this.hashNodeState0007 = hashNodeLocal1.previous;
             return hashNodeLocal1;
@@ -242,7 +242,7 @@ final class NodeDequeCursor {
         return null;
     }
 
-    final static void performAction1417(java.applet.Applet appletArgument1, boolean booleanArgument2) {
+    final static void checkAppletUsernameParameter(java.applet.Applet appletArgument1, boolean booleanArgument2) {
         String stringLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         CharSequence charSequenceLocal3 = null;

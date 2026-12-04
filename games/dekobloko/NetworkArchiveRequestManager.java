@@ -202,11 +202,11 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
         objectLocal32 = null;
         integerLocal30 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          stringLocal31 = loginCredentialsArgument3.computeString0787((byte) 56);
+          stringLocal31 = loginCredentialsArgument3.getAccountFieldText((byte) 56);
           stringLocal28 = stringLocal31;
           stringLocal34 = stringLocal31;
           integerLocal23 = -65 / ((-58 - integerArgument4) / 43);
-          stringLocal24 = loginCredentialsArgument6.computeString0787((byte) 56);
+          stringLocal24 = loginCredentialsArgument6.getAccountFieldText((byte) 56);
           stringLocal35 = stringLocal24;
           stringLocal36 = stringLocal24;
           if (null == GameSession.bufferedSocketState0002 &&
@@ -223,7 +223,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               ObjectCacheEntry.packetBufferState0008.writeInt(AbstractSprite.randomState0002.nextInt(), false);
               stackPacketBufferLocal3 = ObjectCacheEntry.packetBufferState0008;
               stackIntegerLocal4 = 8;
-              if (!loginCredentialsArgument3.computeBoolean0791(true)) {
+              if (!loginCredentialsArgument3.isAccountFieldIncluded(true)) {
                 stackStringLocal5 = "";
               } else {
                 stackStringLocal5 = stringLocal31;
@@ -231,7 +231,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               ((PacketBuffer) (Object) stackPacketBufferLocal3).writeNullCircumfixedString(stackIntegerLocal4, stackStringLocal5);
               stackPacketBufferLocal6 = ObjectCacheEntry.packetBufferState0008;
               stackIntegerLocal7 = 8;
-              if (loginCredentialsArgument6.computeBoolean0791(true)) {
+              if (loginCredentialsArgument6.isAccountFieldIncluded(true)) {
                 stackStringLocal8 = stringLocal24;
               } else {
                 stackStringLocal8 = "";
@@ -618,7 +618,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
         cacheWorkQueueState0003 = null;
     }
 
-    final static int computeInteger1288(int integerArgument1, String stringArgument2, boolean booleanArgument3) {
+    final static int measureDialogTextWidth(int integerArgument1, String stringArgument2, boolean booleanArgument3) {
         RuntimeException runtimeExceptionLocal1 = null;
         int stackIntegerLocal2 = 0;
         int stackIntegerLocal3 = 0;

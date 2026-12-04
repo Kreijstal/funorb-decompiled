@@ -257,7 +257,7 @@ abstract class BitmapFont extends DualNode {
                                 if (stringLocal20.startsWith("img=")) {
                                   try {
                                     charSequenceLocal24 = (CharSequence) ((Object) stringLocal20.substring(4));
-                                    integerLocal21 = StartupArchiveLoadQueue.computeInteger0191((byte) -77, charSequenceLocal24);
+                                    integerLocal21 = StartupArchiveLoadQueue.parseDecimalInteger((byte) -77, charSequenceLocal24);
                                     integerLocal10 = integerLocal10 + this.spriteArrayState0001[integerLocal21].integerState0422;
                                     integerLocal16 = 0;
                                   } catch (java.lang.Exception caughtParameterLocal25) {
@@ -431,7 +431,7 @@ abstract class BitmapFont extends DualNode {
                               } else {
                                 try {
                                   charSequenceLocal15 = (CharSequence) ((Object) stringLocal8.substring(4));
-                                  integerLocal10 = StartupArchiveLoadQueue.computeInteger0191((byte) 40, charSequenceLocal15);
+                                  integerLocal10 = StartupArchiveLoadQueue.parseDecimalInteger((byte) 40, charSequenceLocal15);
                                   spriteLocal12 = this.spriteArrayState0001[integerLocal10];
                                   if (this.integerArrayState0162 == null) {
                                     stackIntegerLocal2 = spriteLocal12.integerState0423;
@@ -564,7 +564,7 @@ abstract class BitmapFont extends DualNode {
                               if (!(!stringLocal8.startsWith("img="))) {
                                 try {
                                   charSequenceLocal11 = (CharSequence) ((Object) stringLocal8.substring(4));
-                                  integerLocal9 = StartupArchiveLoadQueue.computeInteger0191((byte) 91, charSequenceLocal11);
+                                  integerLocal9 = StartupArchiveLoadQueue.parseDecimalInteger((byte) 91, charSequenceLocal11);
                                   integerLocal5 = integerLocal5 + this.spriteArrayState0001[integerLocal9].integerState0422;
                                   integerLocal4 = 0;
                                 } catch (java.lang.Exception caughtParameterLocal13) {
@@ -658,7 +658,7 @@ abstract class BitmapFont extends DualNode {
                                 }
                               } else {
                                 charSequenceLocal7 = (CharSequence) ((Object) stringArgument1.substring(5));
-                                integerState0519 = HashNode.computeInteger0148(16, false, charSequenceLocal7);
+                                integerState0519 = HashNode.parseIntegerInRadix(16, false, charSequenceLocal7);
                               }
                             } else {
                               integerState0520 = -1;
@@ -668,7 +668,7 @@ abstract class BitmapFont extends DualNode {
                           }
                         } else {
                           charSequenceLocal6 = (CharSequence) ((Object) stringArgument1.substring(2));
-                          integerState0520 = HashNode.computeInteger0148(16, false, charSequenceLocal6);
+                          integerState0520 = HashNode.parseIntegerInRadix(16, false, charSequenceLocal6);
                         }
                       } else {
                         integerState0525 = -1;
@@ -678,21 +678,21 @@ abstract class BitmapFont extends DualNode {
                     }
                   } else {
                     charSequenceLocal5 = (CharSequence) ((Object) stringArgument1.substring(4));
-                    integerState0525 = HashNode.computeInteger0148(16, false, charSequenceLocal5);
+                    integerState0525 = HashNode.parseIntegerInRadix(16, false, charSequenceLocal5);
                   }
                 } else {
                   integerState0527 = integerState0524;
                 }
               } else {
                 charSequenceLocal4 = (CharSequence) ((Object) stringArgument1.substring(6));
-                integerState0527 = StartupArchiveLoadQueue.computeInteger0191((byte) 46, charSequenceLocal4);
+                integerState0527 = StartupArchiveLoadQueue.parseDecimalInteger((byte) 46, charSequenceLocal4);
               }
             } else {
               integerState0526 = integerState0529;
             }
           } else {
             charSequenceLocal3 = (CharSequence) ((Object) stringArgument1.substring(4));
-            integerState0526 = HashNode.computeInteger0148(16, false, charSequenceLocal3);
+            integerState0526 = HashNode.parseIntegerInRadix(16, false, charSequenceLocal3);
           }
         } catch (java.lang.Exception caughtParameterLocal8) {
           caughtExceptionLocal1 = caughtParameterLocal8;

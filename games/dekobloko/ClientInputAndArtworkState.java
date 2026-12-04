@@ -26,10 +26,10 @@ final class ClientInputAndArtworkState {
     final static void playMenuSelectionSound(int integerArgument1) {
         if (integerArgument1 < 34) {
           integerArrayArrayState0012 = (int[][]) null;
-          DialogMessagePane.performAction0372(TooltipAndAccountSupport.rawSoundState0023, 22);
+          DialogMessagePane.playCenteredSoundAtFullVolume(TooltipAndAccountSupport.rawSoundState0023, 22);
           return;
         }
-        DialogMessagePane.performAction0372(TooltipAndAccountSupport.rawSoundState0023, 22);
+        DialogMessagePane.playCenteredSoundAtFullVolume(TooltipAndAccountSupport.rawSoundState0023, 22);
     }
 
     public static void clearStaticReferences(int integerArgument1) {

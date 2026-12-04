@@ -197,7 +197,7 @@ final class GameMenuPanel {
             mixedSupport072Local19.unlink((byte) 101);
             return;
           }
-          NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "HS1: " + BufferedSocket.computeString1379((byte) 30));
+          NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "HS1: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 30));
           NodeHashTable.performAction1498(122);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal42) {
@@ -1389,7 +1389,7 @@ final class GameMenuPanel {
                     LobbyOptionAndOverlaySupport.longState0050 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readLong((byte) -108);
                     return;
                   }
-                  NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "L1: " + BufferedSocket.computeString1379((byte) 49));
+                  NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "L1: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 49));
                   NodeHashTable.performAction1498(117);
                   return;
                 }

@@ -97,7 +97,7 @@ final class StartupArchiveLoadQueue {
     final static boolean computeBoolean0190(byte byteArgument1) {
         if (byteArgument1 != -128) {
           CharSequence charSequenceLocal1 = (CharSequence) null;
-          StartupArchiveLoadQueue.computeInteger0191((byte) 49, (CharSequence) null);
+          StartupArchiveLoadQueue.parseDecimalInteger((byte) 49, (CharSequence) null);
           if (!AccountValidationResult.computeBoolean0203(8192)) {
             return false;
           }
@@ -423,7 +423,7 @@ final class StartupArchiveLoadQueue {
         return;
     }
 
-    final static int computeInteger0191(byte byteArgument1, CharSequence charSequenceArgument2) {
+    final static int parseDecimalInteger(byte byteArgument1, CharSequence charSequenceArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int stackIntegerLocal3 = 0;

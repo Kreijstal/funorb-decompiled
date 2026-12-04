@@ -96,11 +96,11 @@ final class DropTargetWidgetContainer extends ComponentDecorator {
           return;
         }
         RgbSprite rgbSpriteLocal1 = (RgbSprite) null;
-        DropTargetWidgetContainer.performAction0703(99, 26, 67, 28, -65, -116, 74, (RgbSprite) null, 106);
+        DropTargetWidgetContainer.configureMembershipPriceBadge(99, 26, 67, 28, -65, -116, 74, (RgbSprite) null, 106);
         stringState0252 = null;
     }
 
-    final static void performAction0703(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, RgbSprite rgbSpriteArgument8, int integerArgument9) {
+    final static void configureMembershipPriceBadge(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, RgbSprite rgbSpriteArgument8, int integerArgument9) {
         try {
           BufferedSocket.integerState0668 = integerArgument9;
           PointerAndDialogLayoutState.integerState0591 = integerArgument6;

@@ -12,7 +12,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
     private InteractiveComponent interactiveComponentState0002;
     NameSuggestionsPanel uiComponentPart007State0001;
 
-    final static boolean computeBoolean0321(byte byteArgument1) {
+    final static boolean isClientDialogOpen(byte byteArgument1) {
         if (byteArgument1 < 69) {
           return false;
         }
@@ -372,7 +372,7 @@ final class DisplayNameSelectionPanel extends ComponentContainer implements Name
     final void updatePointer(UiComponent uiComponentArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         try {
           if (integerArgument2 <= 38) {
-            DisplayNameSelectionPanel.computeBoolean0321((byte) 40);
+            DisplayNameSelectionPanel.isClientDialogOpen((byte) 40);
           }
           super.updatePointer(uiComponentArgument1, 45, integerArgument3, integerArgument4);
           this.interactiveComponentState0002.booleanState0035 = this.canSubmitDisplayName((byte) -29);

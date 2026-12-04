@@ -119,7 +119,7 @@ final class LobbyListPane extends SceneWidget {
           LobbyPlayerRow.performAction1609(false, AchievementsAndQuickChatState.canvasState0001);
         }
         SoftwareFramebuffer.clearKeyboardHandlerReference(90);
-        ReturnedShape.performAction1428((byte) 0);
+        ReturnedShape.releaseMouseInputHandler((byte) 0);
         ClientPlatformUtilities.closeArchiveAndCacheServices((byte) 67);
         if (FramedAccountTextStyle.hasActiveGameSocket(false)) {
           SocketFactory.cipherPacketBufferState0002.writeCipheredByte(1, -4);

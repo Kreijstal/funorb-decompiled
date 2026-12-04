@@ -77,7 +77,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static boolean computeBoolean0398(byte byteArgument1) {
+    final static boolean canAttemptAccountReconnect(byte byteArgument1) {
         if (byteArgument1 >= -23) {
           return false;
         }
@@ -85,7 +85,7 @@ final class RichTextLayout extends TextLayout {
           return false;
         }
         if (!ClientTextAndPackedDataSupport.booleanState0194) {
-          return !NodeHashTable.computeBoolean1506(-12851) ? true : false;
+          return !NodeHashTable.isGameSessionConnected(-12851) ? true : false;
         }
         return false;
     }

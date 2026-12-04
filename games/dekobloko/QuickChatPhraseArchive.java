@@ -123,7 +123,7 @@ final class QuickChatPhraseArchive {
         return HuffmanCodec.integerState0352;
     }
 
-    final static boolean computeBoolean1537(int integerArgument1) {
+    final static boolean shouldSendAccountNewsUpdates(int integerArgument1) {
         if (integerArgument1 != 1) {
           return false;
         }

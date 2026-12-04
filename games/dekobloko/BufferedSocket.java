@@ -85,7 +85,7 @@ final class BufferedSocket implements Runnable {
         return this.inputStreamState0001.read();
     }
 
-    final static String computeString1379(byte byteArgument1) {
+    final static String formatInboundPacketDiagnostic(byte byteArgument1) {
         int integerLocal1 = 0;
         String stringLocal2;
         int integerLocal3;
@@ -256,7 +256,7 @@ final class BufferedSocket implements Runnable {
         this.close(0);
     }
 
-    final static Object computeObject1375(byte[] byteArrayArgument1, int integerArgument2, boolean booleanArgument3) {
+    final static Object storeArchiveBytes(byte[] byteArrayArgument1, int integerArgument2, boolean booleanArgument3) {
         DirectByteStorage mixedSupport044Local1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         DirectByteStorage stackMixedSupport044Local3 = null;

@@ -323,7 +323,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final synchronized void performAction0680(byte byteArgument1) {
+    final synchronized void recreateAppletCanvas(byte byteArgument1) {
         int integerLocal1 = 0;
         Object objectLocal2 = null;
         java.awt.Insets insetsLocal3 = null;
@@ -628,7 +628,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     if (frameCompletedLocal17) {
                       stringLocal13 = stringLocal8.substring(6, integerLocal11);
                       if (DualNode.isValidDecimalInteger((byte) 98, (CharSequence) ((Object) stringLocal13)) &&
-                        !(StartupArchiveLoadQueue.computeInteger0191((byte) 51, (CharSequence) ((Object) stringLocal13)) >= 10)) {
+                        !(StartupArchiveLoadQueue.parseDecimalInteger((byte) 51, (CharSequence) ((Object) stringLocal13)) >= 10)) {
                         this.showErrorPage(true, "wrongjava");
                         frameRemainderLocal15 = (integerLocal14 != 0);
                       }
@@ -685,7 +685,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 NodeHashTable.recordMaximumHeapMegabytes(1);
-                this.performAction0680((byte) 125);
+                this.recreateAppletCanvas((byte) 125);
                 CachedArchiveSource.framebufferState0001 = ArchiveRequestManager.createComponentFramebuffer(EmailLoginCredentials.integerState0548, (byte) 120, LabeledWidgetContainer.integerState0133, (java.awt.Component) ((Object) AchievementsAndQuickChatState.canvasState0001));
                 this.initializeGame(false);
                 NodeHashTableIterator.mixedSupport059State0001 = ChatVisibilityAndOptionSupport.createNanoFrameTimer((byte) 63);

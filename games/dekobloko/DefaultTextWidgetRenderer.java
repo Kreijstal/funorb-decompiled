@@ -323,7 +323,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               caughtExceptionLocal10 = caughtParameterLocal19;
               throwableLocal11 = caughtExceptionLocal10;
             }
-            QuickChatPhrase.performAction1037((byte) 127, appletArgument3);
+            QuickChatPhrase.updateBrowserNavigationLinks((byte) 127, appletArgument3);
             return;
           } catch (java.lang.RuntimeException caughtParameterLocal20) {
             caughtExceptionLocal10 = caughtParameterLocal20;

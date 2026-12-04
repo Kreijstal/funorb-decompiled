@@ -38,7 +38,7 @@ final class AppletSessionCookie {
               JavaScriptBridge.evaluate((byte) -51, appletArgument1, "document.cookie=\"" + stringLocal3 + "\"");
             } catch (Throwable throwable) {
             }
-            QuickChatPhrase.performAction1037((byte) 121, appletArgument1);
+            QuickChatPhrase.updateBrowserNavigationLinks((byte) 121, appletArgument1);
           } catch (RuntimeException runtimeException) {
             throw ClientException.wrapClientException((Throwable) ((Object) runtimeException), "oa.A(" + (appletArgument1 != null ? "{...}" : "null") + ',' + integerArgument2 + ',' + (stringArgument3 != null ? "{...}" : "null") + ')');
           }

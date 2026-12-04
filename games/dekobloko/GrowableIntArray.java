@@ -68,7 +68,7 @@ final class GrowableIntArray {
         return this.integerState0498 + 1;
     }
 
-    final static String computeString1023(int integerArgument1, ChatMessage mixedSupport056Argument2) {
+    final static String formatChatMessageLine(int integerArgument1, ChatMessage mixedSupport056Argument2) {
         String stackStringLocal1 = null;
         Object stackObjectLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;

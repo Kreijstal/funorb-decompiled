@@ -180,7 +180,7 @@ final class LabeledWidgetContainer extends ComponentDecorator {
             stackIntegerLocal2 = 0;
             stackStringLocal3 = AlphaWidgetContainer.stringArrayState0012[integerLocal20];
             stackBooleanLocal4 = !(0 > DisplayNameAndMeshSupport.integerArrayState0211[integerLocal20]);
-            integerLocal19 = NetworkArchiveRequestManager.computeInteger1288(stackIntegerLocal2, stackStringLocal3, stackBooleanLocal4);
+            integerLocal19 = NetworkArchiveRequestManager.measureDialogTextWidth(stackIntegerLocal2, stackStringLocal3, stackBooleanLocal4);
             if (DisplayNameAndMeshSupport.integerArrayState0211[integerLocal20] != -1) {
               integerLocal19 = integerLocal19 + DebouncedFieldValidator.integerState0050 * 2;
             }

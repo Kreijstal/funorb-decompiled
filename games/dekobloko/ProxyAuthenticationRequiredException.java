@@ -67,7 +67,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static String computeString0336(CharSequence[] charSequenceArrayArgument1, int integerArgument2) {
+    final static String joinCharSequences(CharSequence[] charSequenceArrayArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         String stackStringLocal3 = null;
@@ -122,7 +122,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
           }
           try {
             if (integerArgument1 >= -33) {
-              ProxyAuthenticationRequiredException.computeString0336((CharSequence[]) null, -126);
+              ProxyAuthenticationRequiredException.joinCharSequences((CharSequence[]) null, -126);
             }
             if (objectArgument2 == null) {
               return;

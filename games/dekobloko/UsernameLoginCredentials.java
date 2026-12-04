@@ -56,7 +56,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
         }
     }
 
-    final static int computeInteger1825(int integerArgument1) {
+    final static int getDialogContentWidth(int integerArgument1) {
         if (integerArgument1 != 3) {
           stringState0624 = (String) null;
           return -ArchiveIndex.integerState0021 + TileSpriteAssets.integerState0219;

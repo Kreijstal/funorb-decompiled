@@ -586,7 +586,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
               return;
             }
             if (4 != integerLocal10) {
-              NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "F1: " + BufferedSocket.computeString1379((byte) 17));
+              NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "F1: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 17));
               NodeHashTable.performAction1498(100);
               return;
             }

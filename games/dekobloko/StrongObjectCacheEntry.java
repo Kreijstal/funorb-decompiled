@@ -10,7 +10,7 @@ final class StrongObjectCacheEntry extends ObjectCacheEntry {
     static String stringState0548;
     private Object objectState0005;
 
-    final static String computeString1621(CharSequence charSequenceArgument1, boolean booleanArgument2) {
+    final static String normalizeBase37DisplayName(CharSequence charSequenceArgument1, boolean booleanArgument2) {
         String stringLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         String stackStringLocal3 = null;

@@ -25,7 +25,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static int computeInteger1805(boolean booleanArgument1, CharSequence charSequenceArgument2, char characterArgument3) {
+    final static int countCharacterOccurrences(boolean booleanArgument1, CharSequence charSequenceArgument2, char characterArgument3) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;

@@ -254,7 +254,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
             } else {
               ChatAndAccountState.stringState0148 = NodeHashTableIterator.substituteIndexedPlaceholders(87, EmailValidationError.stringState0274, new String[]{Integer.toString(integerLocal1)});
             }
-            ChatAndAccountState.stringState0148 = ProxyAuthenticationRequiredException.computeString0336(new CharSequence[]{(CharSequence) ((Object) ChatAndAccountState.stringState0148), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) BoundedRandomAccessFile.stringState0228)}, -62);
+            ChatAndAccountState.stringState0148 = ProxyAuthenticationRequiredException.joinCharSequences(new CharSequence[]{(CharSequence) ((Object) ChatAndAccountState.stringState0148), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) BoundedRandomAccessFile.stringState0228)}, -62);
           }
           MultiplayerRankingTable.uiComponentPart012State0001.closeDialog(-127);
           QuickChatCategoryArchive.performAction0472(-1199770620);

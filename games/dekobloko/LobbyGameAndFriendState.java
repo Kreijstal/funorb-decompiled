@@ -662,7 +662,7 @@ final class LobbyGameAndFriendState {
         }
     }
 
-    final static boolean computeBoolean1029(String stringArgument1, byte byteArgument2) {
+    final static boolean hasUniformCharacters(String stringArgument1, byte byteArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;

@@ -77,7 +77,7 @@ final class LobbyPacketAndAccountSupport {
               NodeHashTable.performAction1498(60);
               return;
             }
-            NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "A1: " + BufferedSocket.computeString1379((byte) 47));
+            NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "A1: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 47));
             NodeHashTable.performAction1498(78);
           }
           return;

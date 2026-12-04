@@ -168,7 +168,7 @@ final class IterableNodeCollection implements Iterable {
             stackIntegerLocal2 = 0;
             stackStringLocal3 = stringLocal12;
             stackBooleanLocal4 = !(integerLocal10 < 0);
-            integerLocal13 = NetworkArchiveRequestManager.computeInteger1288(stackIntegerLocal2, stackStringLocal3, stackBooleanLocal4);
+            integerLocal13 = NetworkArchiveRequestManager.measureDialogTextWidth(stackIntegerLocal2, stackStringLocal3, stackBooleanLocal4);
             integerLocal14 = -(integerLocal13 >> 1) + AccountFlowStage.integerState0029;
             if (integerLocal10 >= 0) {
               integerLocal9 = integerLocal9 + PcmResampler.integerState0344;

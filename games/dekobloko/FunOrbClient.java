@@ -75,7 +75,7 @@ abstract class FunOrbClient extends GameApplet {
               }
             }
             if (integerLocal7 == 2) {
-              integerLocal16 = NodeDequeCursor.computeInteger1419(AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), QuickChatPhraseArchive.computeInteger1531((byte) -97), GameMenuAndAccountSupport.getEmailForAccountRequest(116), AccountNameState.getDisplayNameForAccountRequest(-48), 0, this.integerState0056, QuickChatPhraseArchive.computeBoolean1537(1));
+              integerLocal16 = NodeDequeCursor.pollAccountCreation(AccountRequestAndQuickChatSupport.getPasswordForAccountRequest(2), QuickChatPhraseArchive.computeInteger1531((byte) -97), GameMenuAndAccountSupport.getEmailForAccountRequest(116), AccountNameState.getDisplayNameForAccountRequest(-48), 0, this.integerState0056, QuickChatPhraseArchive.shouldSendAccountNewsUpdates(1));
               if (integerLocal16 != -1) {
                 EmailValidationError.performAction0770(StandardContentDialog.stringArrayState0030, integerLocal16, EditableTextField.stringState0483, 0);
                 EditableTextField.stringState0483 = null;
@@ -277,7 +277,7 @@ abstract class FunOrbClient extends GameApplet {
         try {
           if (AccountAndLobbyLabels.displayModeControllerState0001 != null) {
             if (null == MultiplayerRankingTable.fullscreenCanvasState0001) {
-              containerLocal14 = TextFieldValidator.computeContainer1829((byte) 126);
+              containerLocal14 = TextFieldValidator.getActiveCanvasContainer((byte) 126);
               dimensionLocal12 = containerLocal14.getSize();
               AccountAndLobbyLabels.displayModeControllerState0001.setRequestedSize(dimensionLocal12.width, false, dimensionLocal12.height);
             }
@@ -292,7 +292,7 @@ abstract class FunOrbClient extends GameApplet {
           if (null != LobbyOptionAndOverlaySupport.mouseWheelInputState0001) {
             HuffmanCodec.integerState0353 = LobbyOptionAndOverlaySupport.mouseWheelInputState0001.pollWheelRotation(60);
           }
-          if (NodeHashTable.computeBoolean1506(-12851)) {
+          if (NodeHashTable.isGameSessionConnected(-12851)) {
             integerLocal10 = KeyboardInputHandler.getTickRate((byte) -74) * 1200;
             if (this.booleanState0009 ||
               !(integerLocal10 >= UiTextAndColourSupport.computeInteger0533((byte) -108)) &&
@@ -314,7 +314,7 @@ abstract class FunOrbClient extends GameApplet {
             if (integerLocal15 != 0 &&
               LobbyListPane.integerState0722 == 0 &&
               StartupScreenshotAndLobbySupport.integerState0269 == 11 &&
-              !RichTextLayout.computeBoolean0398((byte) -57)) {
+              !RichTextLayout.canAttemptAccountReconnect((byte) -57)) {
               KeyboardInputHandler.performAction1090(1);
             }
             if (-1 != LobbyListPane.integerState0722 &&
@@ -368,7 +368,7 @@ abstract class FunOrbClient extends GameApplet {
           }
           if ((LobbyListPane.integerState0722 != -1 &&
             LobbyListPane.integerState0722 != 0 ||
-            RichTextLayout.computeBoolean0398((byte) -112)) &&
+            RichTextLayout.canAttemptAccountReconnect((byte) -112)) &&
             ClientInputAndArtworkState.correctedCurrentTimeMillis(4) >= PlayerBoardUpdateQueue.longState0026) {
             ArchiveProvider.booleanState0126 = false;
             if (LobbyListPane.integerState0722 != -1 &&
@@ -378,7 +378,7 @@ abstract class FunOrbClient extends GameApplet {
             }
           }
           if (LobbyListPane.integerState0722 == 0 &&
-            !RichTextLayout.computeBoolean0398((byte) -112)) {
+            !RichTextLayout.canAttemptAccountReconnect((byte) -112)) {
             AccountRegistrationPanel.booleanState0185 = false;
           }
           if (ContentTransitionDialog.integerState0091 == 0 &&
@@ -447,7 +447,7 @@ abstract class FunOrbClient extends GameApplet {
             MenuSelectionInput.resourceArchiveState0021 = null;
             PcmPlayerService.resourceArchiveState0020 = null;
             StandardContentDialog.resourceArchiveState0016 = null;
-            NodeDequeCursor.performAction1417((java.applet.Applet) (this), false);
+            NodeDequeCursor.checkAppletUsernameParameter((java.applet.Applet) (this), false);
             NodeDeque.performAction1737(true);
             ContentTransitionDialog.integerState0091 = 10;
           }
@@ -487,7 +487,7 @@ abstract class FunOrbClient extends GameApplet {
           if (!booleanArgument1 &&
             LoginCredentials.booleanState0086) {
             LobbyPlayerRow.performAction1609(false, AchievementsAndQuickChatState.canvasState0001);
-            this.performAction0680((byte) -91);
+            this.recreateAppletCanvas((byte) -91);
             ChatMessage.performAction0668(AchievementsAndQuickChatState.canvasState0001, (byte) -97);
           }
           if (PasswordValidator.booleanArrayState0010[8]) {
@@ -568,7 +568,7 @@ abstract class FunOrbClient extends GameApplet {
                                   Js5ArchiveManager.performAction1101(27721);
                                   return;
                                 }
-                                NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "MGS1: " + BufferedSocket.computeString1379((byte) 52));
+                                NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "MGS1: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 52));
                                 NodeHashTable.performAction1498(65);
                                 return;
                               }
@@ -597,7 +597,7 @@ abstract class FunOrbClient extends GameApplet {
             }
             return;
           }
-          NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "MGS2: " + BufferedSocket.computeString1379((byte) 127));
+          NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "MGS2: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 127));
           NodeHashTable.performAction1498(119);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
@@ -676,7 +676,7 @@ abstract class FunOrbClient extends GameApplet {
             stackIntegerLocal1 = -1;
             return stackIntegerLocal1;
           }
-          if (!RichTextLayout.computeBoolean0398((byte) -38)) {
+          if (!RichTextLayout.canAttemptAccountReconnect((byte) -38)) {
             stackIntegerLocal2 = -1;
             return stackIntegerLocal2;
           }
@@ -739,7 +739,7 @@ abstract class FunOrbClient extends GameApplet {
           LobbyConnectionAndDisplaySupport.initializeGameConnectionState(integerArgument3, this.integerState0055, GzipDecompressor.platformServiceState0003, 5000, 5000, this.longState0002, AgeValidator.integerState0360, booleanArgument8, this.integerState0059, this.integerState0058, this.booleanState0007, true, this.integerState0057, this.stringState0042);
           UiComponent.initializeArchiveNetwork(this.integerState0058, this.integerState0055, AgeValidator.integerState0360, integerArgument3, this.integerState0057, this.stringState0042, GzipDecompressor.platformServiceState0003, 0, this.integerState0059);
           GameBoardSet.initializePunctuationKeyMappings(120);
-          LobbyOptionAndOverlaySupport.mouseWheelInputState0001 = ResizableModalDialog.computeMouseWheelInput1558(-22);
+          LobbyOptionAndOverlaySupport.mouseWheelInputState0001 = ResizableModalDialog.createMouseWheelInput(-22);
           ChatMessage.performAction0668(AchievementsAndQuickChatState.canvasState0001, (byte) -71);
           InterfaceGeometryAndChatSupport.integerState0262 = integerArgument1;
           DefaultTextWidgetRenderer.integerState0014 = integerArgument7;

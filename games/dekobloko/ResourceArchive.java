@@ -15,7 +15,7 @@ final class ResourceArchive {
         if (this.booleanState0088) {
           this.objectArrayState0001[integerArgument2] = this.resourceSupport003State0001.takeGroupData(integerArgument2, (byte) 91);
         } else {
-          this.objectArrayState0001[integerArgument2] = BufferedSocket.computeObject1375(this.resourceSupport003State0001.takeGroupData(integerArgument2, (byte) 91), -1389597532, false);
+          this.objectArrayState0001[integerArgument2] = BufferedSocket.storeArchiveBytes(this.resourceSupport003State0001.takeGroupData(integerArgument2, (byte) 91), -1389597532, false);
         }
         if (integerArgument1 != 20351) {
           stringState0287 = (String) null;
@@ -440,7 +440,7 @@ final class ResourceArchive {
                 integerLocal55 = integerLocal53;
               }
               if (this.integerState0350 == 0) {
-                objectArrayLocal16[integerLocal55] = BufferedSocket.computeObject1375(byteArrayArrayLocal46[integerLocal53], -1389597532, false);
+                objectArrayLocal16[integerLocal55] = BufferedSocket.storeArchiveBytes(byteArrayArrayLocal46[integerLocal53], -1389597532, false);
               } else {
                 objectArrayLocal16[integerLocal55] = byteArrayArrayLocal46[integerLocal53];
               }
@@ -454,7 +454,7 @@ final class ResourceArchive {
             if (this.integerState0350 != 0) {
               objectArrayLocal16[integerLocal21] = byteArrayLocal47;
             } else {
-              objectArrayLocal16[integerLocal21] = BufferedSocket.computeObject1375(byteArrayLocal44, -1389597532, false);
+              objectArrayLocal16[integerLocal21] = BufferedSocket.storeArchiveBytes(byteArrayLocal44, -1389597532, false);
             }
           }
           return true;
@@ -618,7 +618,7 @@ final class ResourceArchive {
             return stackStringArrayLocal11;
           }
           charSequenceLocal10 = (CharSequence) ((Object) stringArgument3);
-          integerLocal3 = MouseInput.computeInteger1805(true, charSequenceLocal10, characterArgument1);
+          integerLocal3 = MouseInput.countCharacterOccurrences(true, charSequenceLocal10, characterArgument1);
           stringArrayLocal5 = new String[1 + integerLocal3];
           integerLocal6 = 0;
           integerLocal7 = 0;

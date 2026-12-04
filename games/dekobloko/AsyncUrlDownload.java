@@ -250,7 +250,7 @@ final class AsyncUrlDownload implements Runnable {
           }
           integerLocal1 = resourceArchiveArgument1.getGroupIdByName(integerArgument2 - 92, stringArgument3);
           integerLocal3 = resourceArchiveArgument1.getFileIdByName(integerLocal1, integerArgument2 + 12939, stringArgument5);
-          stackMusicTrackLocal5 = LoginCredentials.computeMusicTrack0793(true, networkSupport011Argument4, integerLocal3, integerLocal1, resourceArchiveArgument1);
+          stackMusicTrackLocal5 = LoginCredentials.loadMusicPatchById(true, networkSupport011Argument4, integerLocal3, integerLocal1, resourceArchiveArgument1);
           return stackMusicTrackLocal5;
         } catch (java.lang.RuntimeException caughtParameterLocal16) {
           caughtExceptionLocal15 = caughtParameterLocal16;

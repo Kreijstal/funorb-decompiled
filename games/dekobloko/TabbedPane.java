@@ -148,7 +148,7 @@ final class TabbedPane extends SceneWidget {
         }
     }
 
-    final static SceneWidget computeSceneWidget1575(byte byteArgument1) {
+    final static SceneWidget getLobbyIgnoreListContent(byte byteArgument1) {
         if (byteArgument1 != 98) {
           return (SceneWidget) null;
         }
@@ -166,7 +166,7 @@ final class TabbedPane extends SceneWidget {
         this.layoutTabButtonsAndPanes(integerArgument4, true, integerArgument5);
     }
 
-    final static int computeInteger1572(int integerArgument1, ChatMessage mixedSupport056Argument2) {
+    final static int getChatMessageColor(int integerArgument1, ChatMessage mixedSupport056Argument2) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int stackIntegerLocal3 = 0;
@@ -202,7 +202,7 @@ final class TabbedPane extends SceneWidget {
             }
           }
           if (integerArgument1 != 4636) {
-            TabbedPane.computeSceneWidget1575((byte) 85);
+            TabbedPane.getLobbyIgnoreListContent((byte) 85);
           }
           stackIntegerLocal3 = integerLocal9;
           return stackIntegerLocal3;

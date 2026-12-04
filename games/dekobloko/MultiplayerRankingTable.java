@@ -597,7 +597,7 @@ final class MultiplayerRankingTable extends HashNode {
             stackBooleanLocal5 = false;
             stackStringLocal6 = stringLocal17;
             stackBooleanLocal7 = !(integerLocal15 < 0);
-            integerLocal22 = NodeHashTable.computeInteger1504(stackBooleanLocal5, stackStringLocal6, stackBooleanLocal7);
+            integerLocal22 = NodeHashTable.measureNoticeTextWidth(stackBooleanLocal5, stackStringLocal6, stackBooleanLocal7);
             integerLocal23 = -(integerLocal22 >> 1) + BufferedSocket.integerState0661;
             if (integerLocal15 >= 0) {
               integerLocal10 = integerLocal10 + BufferedSocket.integerState0665;

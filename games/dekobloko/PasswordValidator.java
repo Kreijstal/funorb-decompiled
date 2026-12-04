@@ -47,7 +47,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackStringLocal8 = AnimatedTileRegion.stringState0566;
             return stackStringLocal8;
           }
-          if (LobbyGameAndFriendState.computeBoolean1029(stringLocal3, (byte) -121)) {
+          if (LobbyGameAndFriendState.hasUniformCharacters(stringLocal3, (byte) -121)) {
             stackStringLocal9 = GzipDecompressor.stringState0328;
             return stackStringLocal9;
           }

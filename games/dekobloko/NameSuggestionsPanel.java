@@ -158,7 +158,7 @@ final class NameSuggestionsPanel extends ComponentContainer implements WidgetAct
             integerLocal7 = stringArrayArgument2.length;
             this.stringArrayState0005 = new String[integerLocal7];
             for (integerLocal1 = 0; integerLocal7 > integerLocal1; integerLocal1++) {
-              this.stringArrayState0005[integerLocal1] = StrongObjectCacheEntry.computeString1621((CharSequence) ((Object) stringArrayArgument2[integerLocal1]), true).replace(' ', ' ');
+              this.stringArrayState0005[integerLocal1] = StrongObjectCacheEntry.normalizeBase37DisplayName((CharSequence) ((Object) stringArrayArgument2[integerLocal1]), true).replace(' ', ' ');
             }
             mixedSupport094Local9 = new LinkWidgetPainter(MenuBackgroundState.bitmapFontState0015, 0, 1);
             this.interactiveComponentArrayState0001 = new InteractiveComponent[1 + integerLocal7];
