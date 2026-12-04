@@ -28,7 +28,7 @@ final class on {
             SoftwareRasterizer.blurRectangle(4, 4, 0, 0, 540, 140);
             var3++;
           }
-          eq.field_k.bindAsRenderTarget();
+          FirstCrystalCountStep.field_k.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
           lg.a(1);
         } catch (RuntimeException runtimeException) {

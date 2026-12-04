@@ -174,7 +174,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var47 = null;
         var13 = CrazyCrystals.field_B;
         var6 = this.field_L.getValidationStatus((byte) 45);
-        if (ta.field_h == var6) {
+        if (AnimatedScoreTallyPhase.field_h == var6) {
           var17 = vo.field_b;
           if (!var17.equals(this.field_o)) {
             this.field_o = var17;
@@ -187,7 +187,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var51 = (TextWidgetRenderer) ((Object) this.field_i);
             var9 = param2 + this.field_r;
             var10 = var51.getTextOriginY(param0, (byte) 50, (UiWidget) (this)) + (var51.getTextLayout((UiWidget) (this), 1).getLayoutHeight((byte) -90) >> 1);
-            if (var6 != ta.field_h &&
+            if (var6 != AnimatedScoreTallyPhase.field_h &&
               ec.field_h != var6) {
               if (var6 == rk.field_c) {
                 var20 = ao.field_b[2];
@@ -223,7 +223,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var52 = (TextWidgetRenderer) ((Object) this.field_i);
           var9Lifetime5 = param2 + this.field_r;
           var10Lifetime5 = var52.getTextOriginY(param0, (byte) 50, (UiWidget) (this)) + (var52.getTextLayout((UiWidget) (this), 1).getLayoutHeight((byte) -90) >> 1);
-          if (var6 != ta.field_h &&
+          if (var6 != AnimatedScoreTallyPhase.field_h &&
             ec.field_h != var6) {
             if (var6 == rk.field_c) {
               var24 = ao.field_b[2];
@@ -275,7 +275,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var53 = (TextWidgetRenderer) ((Object) this.field_i);
             var9Lifetime1 = param2 + this.field_r;
             var10Lifetime1 = var53.getTextOriginY(param0, (byte) 50, (UiWidget) (this)) + (var53.getTextLayout((UiWidget) (this), 1).getLayoutHeight((byte) -90) >> 1);
-            if (var6 != ta.field_h &&
+            if (var6 != AnimatedScoreTallyPhase.field_h &&
               ec.field_h != var6) {
               if (var6 == rk.field_c) {
                 var29 = ao.field_b[2];
@@ -311,7 +311,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var54 = (TextWidgetRenderer) ((Object) this.field_i);
           var9Lifetime1Lifetime1 = param2 + this.field_r;
           var10Lifetime1Lifetime1 = var54.getTextOriginY(param0, (byte) 50, (UiWidget) (this)) + (var54.getTextLayout((UiWidget) (this), 1).getLayoutHeight((byte) -90) >> 1);
-          if (var6 != ta.field_h &&
+          if (var6 != AnimatedScoreTallyPhase.field_h &&
             ec.field_h != var6) {
             if (var6 == rk.field_c) {
               var33 = ao.field_b[2];
@@ -361,7 +361,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var58 = (TextWidgetRenderer) ((Object) this.field_i);
             var9Lifetime2 = param2 + this.field_r;
             var10Lifetime2 = var58.getTextOriginY(param0, (byte) 50, (UiWidget) (this)) + (var58.getTextLayout((UiWidget) (this), 1).getLayoutHeight((byte) -90) >> 1);
-            if (var6Lifetime1 != ta.field_h &&
+            if (var6Lifetime1 != AnimatedScoreTallyPhase.field_h &&
               ec.field_h != var6Lifetime1) {
               if (var6Lifetime1 == rk.field_c) {
                 var49 = ao.field_b[2];
@@ -398,7 +398,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var57 = (TextWidgetRenderer) ((Object) this.field_i);
           var9Lifetime2Lifetime1 = param2 + this.field_r;
           var10Lifetime2Lifetime1 = var57.getTextOriginY(param0, (byte) 50, (UiWidget) (this)) + (var57.getTextLayout((UiWidget) (this), 1).getLayoutHeight((byte) -90) >> 1);
-          if (var6Lifetime1Lifetime1 != ta.field_h &&
+          if (var6Lifetime1Lifetime1 != AnimatedScoreTallyPhase.field_h &&
             ec.field_h != var6Lifetime1Lifetime1) {
             if (var6Lifetime1Lifetime1 == rk.field_c) {
               var45 = ao.field_b[2];
@@ -438,7 +438,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var55 = (TextWidgetRenderer) ((Object) this.field_i);
           var9Lifetime3 = param2 + this.field_r;
           var10Lifetime3 = var55.getTextOriginY(param0, (byte) 50, (UiWidget) (this)) + (var55.getTextLayout((UiWidget) (this), 1).getLayoutHeight((byte) -90) >> 1);
-          if (var6Lifetime2 != ta.field_h &&
+          if (var6Lifetime2 != AnimatedScoreTallyPhase.field_h &&
             ec.field_h != var6Lifetime2) {
             if (var6Lifetime2 == rk.field_c) {
               var37 = ao.field_b[2];
@@ -474,7 +474,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var56 = (TextWidgetRenderer) ((Object) this.field_i);
         var9Lifetime4 = param2 + this.field_r;
         var10Lifetime4 = var56.getTextOriginY(param0, (byte) 50, (UiWidget) (this)) + (var56.getTextLayout((UiWidget) (this), 1).getLayoutHeight((byte) -90) >> 1);
-        if (var6Lifetime3 != ta.field_h &&
+        if (var6Lifetime3 != AnimatedScoreTallyPhase.field_h &&
           ec.field_h != var6Lifetime3) {
           if (var6Lifetime3 == rk.field_c) {
             var41 = ao.field_b[2];

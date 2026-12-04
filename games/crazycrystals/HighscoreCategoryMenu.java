@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class m extends ue {
+final class HighscoreCategoryMenu extends FrontendMenu {
     static String[] field_e;
     private boolean field_o;
     private int field_h;
@@ -10,7 +10,7 @@ final class m extends ue {
     static int[] field_l;
     private boolean field_p;
     private boolean field_s;
-    private re field_g;
+    private MainMenu field_g;
     static am field_n;
     private int field_i;
     static String field_m;
@@ -19,10 +19,10 @@ final class m extends ue {
     private ak field_k;
     private boolean field_f;
 
-    m(re param0, int param1, String param2, int param3, int param4, boolean param5) {
+    HighscoreCategoryMenu(MainMenu param0, int param1, String param2, int param3, int param4, boolean param5) {
         super(5);
         try {
-          if (!(MouseInputHandler.field_b instanceof m)) {
+          if (!(MouseInputHandler.field_b instanceof HighscoreCategoryMenu)) {
             BouncyBall.field_B = 0;
           }
           this.field_t = param4;
@@ -38,7 +38,7 @@ final class m extends ue {
         }
     }
 
-    final void a(boolean param0) {
+    final void updateMenu(boolean param0) {
         int var3;
         var3 = CrazyCrystals.field_B;
         if (this.field_s) {
@@ -46,10 +46,10 @@ final class m extends ue {
             BouncyBall.field_B = BouncyBall.field_B - 1;
           }
           if (0 == BouncyBall.field_B) {
-            MouseInputHandler.field_b = (ue) ((Object) this.field_g);
+            MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_g);
             this.field_g.a(this.field_b.field_i, -13880);
           }
-          this.field_g.a(false);
+          this.field_g.updateMenu(false);
           return;
         }
         if (!this.field_q) {
@@ -62,7 +62,7 @@ final class m extends ue {
             BouncyBall.field_B = BouncyBall.field_B - 1;
           }
           if (0 == BouncyBall.field_B) {
-            MouseInputHandler.field_b = (ue) ((Object) new rb(this.field_g, this.field_b.field_i));
+            MouseInputHandler.field_b = (FrontendMenu) ((Object) new MembershipBenefitsMenu(this.field_g, this.field_b.field_i));
           }
           return;
         }
@@ -144,7 +144,7 @@ final class m extends ue {
             }
           }
           this.field_b.captureCurrentKey((byte) 57);
-          if (this.a(106)) {
+          if (this.handleMenuAction(106)) {
             return;
           }
         } while (WallTile.field_q != 13 &&
@@ -173,11 +173,11 @@ final class m extends ue {
     final static void c(int param0) {
         if (param0 != 29537) {
           String var2 = (String) null;
-          m.a((byte) 17, (String) null);
+          HighscoreCategoryMenu.a((byte) 17, (String) null);
         }
     }
 
-    final boolean a(int param0) {
+    final boolean handleMenuAction(int param0) {
         if (this.field_b.field_c >= 0 &&
           this.field_b.field_c <= 2 &&
           this.field_b.isClickOrConfirmRequested(true)) {
@@ -234,10 +234,10 @@ final class m extends ue {
         }
     }
 
-    final void b(int param0) {
+    final void drawMenu(int param0) {
         int var8 = 0;
         int stackIn_6_0 = 0;
-        re stackIn_10_0 = null;
+        MainMenu stackIn_10_0 = null;
         int stackIn_11_1 = 0;
         BinaryBitmapFont stackIn_37_0 = null;
         String stackIn_38_1 = null;
@@ -284,7 +284,7 @@ final class m extends ue {
         } else {
           stackIn_11_1 = this.field_h;
         }
-        ((re) (Object) stackIn_10_0).a(stackIn_11_1, false);
+        ((MainMenu) (Object) stackIn_10_0).a(stackIn_11_1, false);
         if (BouncyBall.field_B != 20) {
           return;
         }
@@ -294,7 +294,7 @@ final class m extends ue {
         var4 = CrazyCrystals.field_C;
         var5 = DisplayNameSelectionPanel.a(DisplayMode.field_c, param0 ^ 119, this.field_k, lo.field_b);
         go.field_l.drawString(GuestPlayConfirmationForm.field_G, 100, 136, 16760896, -1);
-        go.field_l.drawRightAligned(vn.field_m, 340, 136, 16760896, -1);
+        go.field_l.drawRightAligned(GuestAccountMenu.field_m, 340, 136, 16760896, -1);
         go.field_l.drawRightAligned(tg.field_a, 440, 136, 16760896, -1);
         go.field_l.drawRightAligned(AnimatedResultScene.field_d, 560, 136, 16760896, -1);
         for (var6 = 0; var6 < 10; var6++) {
@@ -395,7 +395,7 @@ final class m extends ue {
         int var6 = 0;
         this.field_d = new ik[5];
         if (param0 != 136) {
-          m.clearStaticReferences((byte) -42);
+          HighscoreCategoryMenu.clearStaticReferences((byte) -42);
         }
         if (!rc.a(param0 ^ -163)) {
           this.field_r = nl.field_g;

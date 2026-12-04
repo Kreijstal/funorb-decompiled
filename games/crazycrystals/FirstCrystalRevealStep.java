@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tc extends rl {
+final class FirstCrystalRevealStep extends rl {
     private int field_l;
     static long field_j;
     private int field_k;
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
         CrystalTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -35,22 +35,22 @@ final class tc extends rl {
         }
     }
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 >= -127) {
           this.field_l = 101;
-          return (pb) ((Object) new sh());
+          return (ScoreTallyStep) ((Object) new BombRevealStep());
         }
-        return (pb) ((Object) new sh());
+        return (ScoreTallyStep) ((Object) new BombRevealStep());
     }
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         int var2 = -78 / ((29 - param0) / 42);
-        TextLayout.field_d.playSampleWithPan(re.field_h, 100, this.field_l * (48 * KeyTile.field_m), this.field_k / this.field_l);
+        TextLayout.field_d.playSampleWithPan(MainMenu.field_h, 100, this.field_l * (48 * KeyTile.field_m), this.field_k / this.field_l);
         this.field_k = 0;
         this.field_l = 0;
     }
 
-    tc() {
+    FirstCrystalRevealStep() {
         this.field_k = 0;
         this.field_l = 0;
     }

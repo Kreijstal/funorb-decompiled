@@ -23,7 +23,7 @@ class bd extends DualLinkNode {
                 sm.field_e = LevelProgressUpdate.field_h;
                 NameSuggestionsPanel.field_F = je.field_j;
                 ll.a(-105, true, param1);
-                ue.field_c = true;
+                FrontendMenu.field_c = true;
                 return;
               }
               uh.field_n = true;
@@ -43,7 +43,7 @@ class bd extends DualLinkNode {
           sm.field_e = LevelProgressUpdate.field_h;
           NameSuggestionsPanel.field_F = je.field_j;
           ll.a(-105, true, param1);
-          ue.field_c = true;
+          FrontendMenu.field_c = true;
           return;
         }
         uh.field_n = true;
@@ -72,7 +72,7 @@ class bd extends DualLinkNode {
           if (param3 != 8) {
             bd.a((byte) -64, false);
           }
-          ValidationStatusWidget.field_I[17] = ti.field_j;
+          ValidationStatusWidget.field_I[17] = SpiderCountStep.field_j;
           cc.a(8438015, fe.field_g, (byte) -121, 2121856, ValidationStatusWidget.field_I, 192);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');

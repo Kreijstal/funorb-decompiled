@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ue {
+abstract class FrontendMenu {
     MenuSelectionInput field_b;
     ik[] field_d;
     static int field_a;
     static boolean field_c;
 
-    abstract boolean a(int param0);
+    abstract boolean handleMenuAction(int param0);
 
     final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
         if (param0 != 9) {
@@ -31,7 +31,7 @@ abstract class ue {
         return var5;
     }
 
-    ue(int param0) {
+    FrontendMenu(int param0) {
         this.field_b = new MenuSelectionInput(param0);
     }
 
@@ -44,7 +44,7 @@ abstract class ue {
         try {
           var4 = (sc) (hd.field_c.beginForward(32073));
           if (param1 > -81) {
-            ue.a(106, 48);
+            FrontendMenu.a(106, 48);
           }
           while (var4 != null) {
             DropTargetWidgetContainer.a((byte) 105, param0, var4);
@@ -58,7 +58,7 @@ abstract class ue {
         }
     }
 
-    void b(int param0) {
+    void drawMenu(int param0) {
         int var2 = 0;
         int var3 = CrazyCrystals.field_B;
         if (param0 != 8) {
@@ -92,7 +92,7 @@ abstract class ue {
         var5 = CrazyCrystals.field_B;
         var3 = -1;
         if (param1 != -13880) {
-          ue.a(-19, 34, 105);
+          FrontendMenu.a(-19, 34, 105);
         }
         for (var4 = 0; this.field_d.length > var4; var4++) {
           if (null != this.field_d[var4] &&
@@ -130,11 +130,11 @@ abstract class ue {
           }
         }
         this.field_b.updatePointerSelection(0, var3, var2);
-        if (!this.a(121)) {
+        if (!this.handleMenuAction(121)) {
         }
     }
 
-    void a(boolean param0) {
+    void updateMenu(boolean param0) {
         int var3;
         var3 = CrazyCrystals.field_B;
         do {
@@ -146,7 +146,7 @@ abstract class ue {
             return;
           }
           this.field_b.handleVerticalNavigation(0);
-        } while (!this.a(107));
+        } while (!this.handleMenuAction(107));
         return;
     }
 

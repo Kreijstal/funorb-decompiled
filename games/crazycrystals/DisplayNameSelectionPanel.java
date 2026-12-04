@@ -31,7 +31,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         UiWidget var2 = new UiWidget(gg.field_a, var1, (WidgetEventListener) null);
         this.field_B = new InteractiveWidget(hb.field_i, (WidgetEventListener) null);
         this.field_C = new InteractiveWidget(GameAppletShell.field_k, (WidgetEventListener) null);
-        this.field_G.field_t = ac.field_k;
+        this.field_G.field_t = BallRevealStep.field_k;
         this.field_G.setFieldValidator(true, new AccountNameAvailabilityValidator(this.field_G));
         this.field_B.field_x = false;
         this.field_B.field_i = (WidgetRenderer) ((Object) new ve());

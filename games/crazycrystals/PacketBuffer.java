@@ -184,7 +184,7 @@ class PacketBuffer extends IntrusiveNode {
         }
         var3 = this.position - var2 - 1;
         if (var3 != 0) {
-          return gd.decodeCp1252String((byte) 5, this.payload, var2, var3);
+          return BombCountStep.decodeCp1252String((byte) 5, this.payload, var2, var3);
         }
         return "";
     }
@@ -560,7 +560,7 @@ class PacketBuffer extends IntrusiveNode {
         RuntimeException var5 = null;
         var7 = CrazyCrystals.field_B;
         try {
-          var8 = rn.a(param4, (byte) -53);
+          var8 = SpiderRevealStep.a(param4, (byte) -53);
           var9 = var8;
           if (param3 != -83) {
             stackIn_3_0 = (TileInspectionEntry) null;
@@ -731,7 +731,7 @@ class PacketBuffer extends IntrusiveNode {
         if (var4 == 0) {
           return "";
         }
-        return gd.decodeCp1252String((byte) 71, this.payload, var3, var4);
+        return BombCountStep.decodeCp1252String((byte) 71, this.payload, var3, var4);
     }
 
     final byte readByte(byte param0) {

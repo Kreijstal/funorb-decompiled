@@ -21,7 +21,7 @@ final class mh extends ik {
         if (param2 != 1) {
           return;
         }
-        gj.field_m.drawString(this.field_i, this.field_k + this.field_a, 17 + this.field_d, var4, -1);
+        ScoreTallyRevealPhase.field_m.drawString(this.field_i, this.field_k + this.field_a, 17 + this.field_d, var4, -1);
     }
 
     final static void a(byte param0, String param1, String param2) {
@@ -182,7 +182,7 @@ final class mh extends ik {
           mh.a((byte) -79, (CipherPacketBuffer) null, 13, (short[]) null);
         }
         ViewportSizingController.field_b = param0;
-        rn.field_n = param2;
+        SpiderRevealStep.field_n = param2;
     }
 
     static {

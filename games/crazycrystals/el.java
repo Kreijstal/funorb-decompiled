@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class el extends fb {
+class el extends PlayerTileAnimation {
     static RgbSprite field_g;
     static String field_h;
     static String field_f;
 
-    void a(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
+    void drawPlayerAnimation(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
         if (param3 > -59) {
           el.clearStaticReferences(126);
         }
@@ -39,9 +39,9 @@ class el extends fb {
         field_g = null;
     }
 
-    fb a(int param0) {
+    PlayerTileAnimation advancePlayerAnimation(int param0) {
         int var2 = 98 % ((36 - param0) / 62);
-        return this.field_a.i(12555) ? null : (fb) (this);
+        return this.field_a.i(12555) ? null : (PlayerTileAnimation) (this);
     }
 
     static {

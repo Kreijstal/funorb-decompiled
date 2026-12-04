@@ -31,9 +31,9 @@ final class cc {
         int var7Lifetime1;
         var8 = CrazyCrystals.field_B;
         try {
-          pb.field_b = param1.getParameter("overxgames");
-          if (pb.field_b == null) {
-            pb.field_b = "0";
+          ScoreTallyStep.field_b = param1.getParameter("overxgames");
+          if (ScoreTallyStep.field_b == null) {
+            ScoreTallyStep.field_b = "0";
           }
           fp.field_b = param1.getParameter("overxachievements");
           if (null == fp.field_b) {
@@ -42,11 +42,11 @@ final class cc {
           var6 = param1.getParameter("currency");
           if (var6 != null &&
             StickyBall.a((CharSequence) ((Object) var6), (byte) -98)) {
-            IntHashTable.field_d = ti.a(100, (CharSequence) ((Object) var6));
+            IntHashTable.field_d = SpiderCountStep.a(100, (CharSequence) ((Object) var6));
           } else {
             IntHashTable.field_d = 2;
           }
-          pb.field_a = param3;
+          ScoreTallyStep.field_a = param3;
           UiWidget.field_n = param0;
           mg.field_e = param5;
           NetworkArchiveRequest.field_v = new RgbSprite[param4.length];

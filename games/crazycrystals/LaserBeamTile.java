@@ -373,7 +373,7 @@ final class LaserBeamTile extends TileOverlay {
             return stackIn_4_0;
           }
           var4 = (LaserBeamTile) null;
-          stackIn_6_0 = PacketBuffer.a(WhirlpoolHasher.field_f, param1, new LaserBeamTile(ac.field_j, new FloorTile(-1), (LaserBeamTile) null), (byte) -83, gg.field_e);
+          stackIn_6_0 = PacketBuffer.a(WhirlpoolHasher.field_f, param1, new LaserBeamTile(BallRevealStep.field_j, new FloorTile(-1), (LaserBeamTile) null), (byte) -83, gg.field_e);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ti extends rd {
+final class SpiderCountStep extends rd {
     static PcmSample field_l;
     static boolean field_o;
     private int field_n;
@@ -20,7 +20,7 @@ final class ti extends rd {
         try {
           if (param0 != 100) {
             var3 = (CharSequence) null;
-            ti.a(92, (CharSequence) null);
+            SpiderCountStep.a(92, (CharSequence) null);
           }
           stackIn_3_0 = ContentTransitionDialog.parseIntInRadix(param1, 10, (byte) -76, true);
           return stackIn_3_0;
@@ -38,7 +38,7 @@ final class ti extends rd {
         }
     }
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
         PuzzleTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -68,25 +68,25 @@ final class ti extends rd {
         }
     }
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         int var2 = -79 / ((param0 - 29) / 42);
         TextLayout.field_d.playSampleWithPan(rd.field_i, 100, 48 * (KeyTile.field_m * this.field_k), this.field_n / this.field_k);
         this.field_k = 0;
         this.field_n = 0;
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
         pd.field_g[param1] = pd.field_g[param1] + 100 * param2;
         if (!param0) {
-          this.a((byte) -20);
+          this.playQueuedTallySounds((byte) -20);
         }
     }
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 > -127) {
-          return (pb) null;
+          return (ScoreTallyStep) null;
         }
-        return (pb) ((Object) new qh());
+        return (ScoreTallyStep) ((Object) new ScoreModifierCountStep());
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {
@@ -96,7 +96,7 @@ final class ti extends rd {
         int var1 = 124 % ((52 - param0) / 38);
     }
 
-    ti() {
+    SpiderCountStep() {
         this.field_n = 0;
         this.field_k = 0;
     }

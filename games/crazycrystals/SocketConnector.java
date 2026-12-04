@@ -366,7 +366,7 @@ abstract class SocketConnector {
           }
           var2Lifetime12 = LevelProgressUpdate.loadRootArchiveFile("enter", 1);
           if (null != var2Lifetime12) {
-            sh.field_l = fa.a((byte) -112, var2Lifetime12);
+            BombRevealStep.field_l = fa.a((byte) -112, var2Lifetime12);
           }
           var2Lifetime13 = LevelProgressUpdate.loadRootArchiveFile("backspace", 1);
           if (null != var2Lifetime13) {
@@ -913,7 +913,7 @@ abstract class SocketConnector {
           }
           var2Lifetime148 = LevelProgressUpdate.loadRootArchiveFile("levelscomplete_proceeding", 1);
           if (null != var2Lifetime148) {
-            fb.field_e = fa.a((byte) -92, var2Lifetime148);
+            PlayerTileAnimation.field_e = fa.a((byte) -92, var2Lifetime148);
           }
           var2Lifetime149 = LevelProgressUpdate.loadRootArchiveFile("levelscomplete_proceeding_bonus", 1);
           if (null != var2Lifetime149) {
@@ -1145,7 +1145,7 @@ abstract class SocketConnector {
           }
           var2Lifetime206 = LevelProgressUpdate.loadRootArchiveFile("bouncyball_name", 1);
           if (var2Lifetime206 != null) {
-            rb.field_e = fa.a((byte) -127, var2Lifetime206);
+            MembershipBenefitsMenu.field_e = fa.a((byte) -127, var2Lifetime206);
           }
           var2Lifetime207 = LevelProgressUpdate.loadRootArchiveFile("bouncyball_information", 1);
           if (var2Lifetime207 != null) {
@@ -1201,11 +1201,11 @@ abstract class SocketConnector {
           }
           var2Lifetime220 = LevelProgressUpdate.loadRootArchiveFile("safe_name", 1);
           if (null != var2Lifetime220) {
-            qh.field_g = fa.a((byte) -98, var2Lifetime220);
+            ScoreModifierCountStep.field_g = fa.a((byte) -98, var2Lifetime220);
           }
           var2Lifetime221 = LevelProgressUpdate.loadRootArchiveFile("safe_information", 1);
           if (null != var2Lifetime221) {
-            rb.field_j = fa.a((byte) -107, var2Lifetime221);
+            MembershipBenefitsMenu.field_j = fa.a((byte) -107, var2Lifetime221);
           }
           var2Lifetime222 = LevelProgressUpdate.loadRootArchiveFile("spider_name", 1);
           if (null != var2Lifetime222) {
@@ -1249,7 +1249,7 @@ abstract class SocketConnector {
           }
           var2Lifetime232 = LevelProgressUpdate.loadRootArchiveFile("bonus_stillalive", 1);
           if (var2Lifetime232 != null) {
-            fb.field_d = fa.a((byte) -104, var2Lifetime232);
+            PlayerTileAnimation.field_d = fa.a((byte) -104, var2Lifetime232);
           }
           var2Lifetime233 = LevelProgressUpdate.loadRootArchiveFile("bonus_mostcrystals", 1);
           if (var2Lifetime233 != null) {
@@ -1257,7 +1257,7 @@ abstract class SocketConnector {
           }
           var2Lifetime234 = LevelProgressUpdate.loadRootArchiveFile("bonus_lastcrystal", 1);
           if (null != var2Lifetime234) {
-            re.field_p = fa.a((byte) -66, var2Lifetime234);
+            MainMenu.field_p = fa.a((byte) -66, var2Lifetime234);
           }
           var2Lifetime235 = LevelProgressUpdate.loadRootArchiveFile("bonus_allbombs", 1);
           if (null != var2Lifetime235) {
@@ -1277,7 +1277,7 @@ abstract class SocketConnector {
           }
           var2Lifetime239 = LevelProgressUpdate.loadRootArchiveFile("bonus_allspiders", 1);
           if (var2Lifetime239 != null) {
-            mn.field_m = fa.a((byte) -111, var2Lifetime239);
+            KeyCountStep.field_m = fa.a((byte) -111, var2Lifetime239);
           }
           var2Lifetime240 = LevelProgressUpdate.loadRootArchiveFile("bonus_lastspider", 1);
           if (null != var2Lifetime240) {
@@ -1297,7 +1297,7 @@ abstract class SocketConnector {
           }
           var2Lifetime244 = LevelProgressUpdate.loadRootArchiveFile("tutorial_1_6", 1);
           if (var2Lifetime244 != null) {
-            m.field_m = fa.a((byte) -73, var2Lifetime244);
+            HighscoreCategoryMenu.field_m = fa.a((byte) -73, var2Lifetime244);
           }
           var2Lifetime245 = LevelProgressUpdate.loadRootArchiveFile("tutorial_1_9", 1);
           if (null != var2Lifetime245) {
@@ -1329,7 +1329,7 @@ abstract class SocketConnector {
           }
           var2Lifetime252 = LevelProgressUpdate.loadRootArchiveFile("tutorial_3_5", 1);
           if (var2Lifetime252 != null) {
-            rb.field_i = fa.a((byte) -64, var2Lifetime252);
+            MembershipBenefitsMenu.field_i = fa.a((byte) -64, var2Lifetime252);
           }
           var2Lifetime253 = LevelProgressUpdate.loadRootArchiveFile("tutorial_3_12", 1);
           if (var2Lifetime253 != null) {
@@ -1353,7 +1353,7 @@ abstract class SocketConnector {
           }
           var2Lifetime258 = LevelProgressUpdate.loadRootArchiveFile("tutorial_4_10", 1);
           if (null != var2Lifetime258) {
-            cl.field_i = fa.a((byte) -93, var2Lifetime258);
+            ScoreModifierRevealStep.field_i = fa.a((byte) -93, var2Lifetime258);
           }
           var2Lifetime259 = LevelProgressUpdate.loadRootArchiveFile("tutorial_4_13", 1);
           if (var2Lifetime259 != null) {

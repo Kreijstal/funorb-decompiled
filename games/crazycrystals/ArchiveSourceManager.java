@@ -251,7 +251,7 @@ final class ArchiveSourceManager {
         if (!param0) {
           return false;
         }
-        var15 = ac.whirlpoolDigest(var10.payload, 5, -5 + (-var13.length + var10.position), (byte) -127);
+        var15 = BallRevealStep.whirlpoolDigest(var10.payload, 5, -5 + (-var13.length + var10.position), (byte) -127);
         for (var7 = 0; var7 < 64; var7++) {
           if (var15[var7] != var5[var7 + 1]) {
             throw new RuntimeException();

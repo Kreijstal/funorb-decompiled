@@ -181,7 +181,7 @@ final class wp {
               if (DefaultTextWidgetRenderer.field_l.field_c == var4) {
                 stackIn_44_0 = qo.field_k;
               } else {
-                stackIn_44_0 = qh.field_h;
+                stackIn_44_0 = ScoreModifierCountStep.field_h;
               }
               var9 = stackIn_44_0;
               var1_int = var1_int + MouseInputHandler.field_a;

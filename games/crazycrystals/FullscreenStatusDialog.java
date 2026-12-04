@@ -117,7 +117,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
                 this.field_f = this.field_f + 20;
               }
             } else {
-              if (param1 == rn.field_r) {
+              if (param1 == SpiderRevealStep.field_r) {
                 var3 = fn.field_i;
                 this.field_f = this.field_f + 30;
               }

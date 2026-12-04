@@ -222,8 +222,8 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         try {
           try {
             var9 = DialogMessagePane.field_D.getGraphics();
-            if (null == fg.field_i) {
-              fg.field_i = new java.awt.Font("Helvetica", 1, 13);
+            if (null == KeyRevealStep.field_i) {
+              KeyRevealStep.field_i = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param4) {
               var9.setColor(java.awt.Color.black);
@@ -243,7 +243,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(param1, 1, 301, 31);
               var10.fillRect(2 + param2 * 3, 2, -(param2 * 3) + 300, 30);
-              var10.setFont(fg.field_i);
+              var10.setFont(KeyRevealStep.field_i);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (304 - param0.length() * 6) / 2, 22);
               var9.drawImage(ba.field_h, SocketArchiveNetworkClient.field_r / 2 - 152, -18 + rh.field_f / 2, (java.awt.image.ImageObserver) null);
@@ -258,14 +258,14 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(var7 + 1, 1 + var8, 301, 31);
               var9.fillRect(3 * param2 + var7 + 2, var8 + 2, 300 - param2 * 3, 30);
-              var9.setFont(fg.field_i);
+              var9.setFont(KeyRevealStep.field_i);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param0, var7 + (304 - 6 * param0.length()) / 2, 22 + var8);
             }
             if (nd.field_o == null) {
               return;
             }
-            var9.setFont(fg.field_i);
+            var9.setFont(KeyRevealStep.field_i);
             var9.setColor(java.awt.Color.white);
             var9.drawString(nd.field_o, SocketArchiveNetworkClient.field_r / 2 - 6 * nd.field_o.length() / 2, rh.field_f / 2 - 26);
             return;

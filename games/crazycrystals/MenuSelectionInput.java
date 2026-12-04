@@ -246,7 +246,7 @@ final class MenuSelectionInput {
     }
 
     final void updatePointerSelectionFromBounds(int param0, int param1, int param2, byte param3, int param4) {
-        int var6 = this.findOptionAt((byte) -24, param2, qh.field_i, param4, param1, param0, IsaacRandom.field_h);
+        int var6 = this.findOptionAt((byte) -24, param2, ScoreModifierCountStep.field_i, param4, param1, param0, IsaacRandom.field_h);
         int var7 = this.findOptionAt((byte) -24, param2, to.field_a, param4, param1, param0, ProfileDataRequest.field_h);
         this.updatePointerSelection(0, var7, var6);
         if (param3 == 76) {

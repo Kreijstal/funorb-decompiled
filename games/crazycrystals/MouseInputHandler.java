@@ -3,7 +3,7 @@
  */
 final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.event.MouseMotionListener, java.awt.event.FocusListener {
     static int field_a;
-    static ue field_b;
+    static FrontendMenu field_b;
     static RgbSprite field_c;
     static am field_d;
 
@@ -586,7 +586,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             }
             gp.field_a = stackIn_115_0 + stackIn_116_1;
           }
-          SpiderWebTile.field_n = -(gp.field_a >> 1) + rn.field_n;
+          SpiderWebTile.field_n = -(gp.field_a >> 1) + SpiderRevealStep.field_n;
           StickyBall.field_z = new int[je.field_i.length][];
           if (param0 <= 103) {
             return;
@@ -613,7 +613,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (2 == am.field_g) {
             DefaultTextWidgetRenderer.field_l.initializeSelection((byte) 41, param2, -1, -1);
           } else {
-            DefaultTextWidgetRenderer.field_l.initializeSelection((byte) 41, param2, SecondaryNodeDeque.a(-1013410975, qh.field_i, IsaacRandom.field_h), 0);
+            DefaultTextWidgetRenderer.field_l.initializeSelection((byte) 41, param2, SecondaryNodeDeque.a(-1013410975, ScoreModifierCountStep.field_i, IsaacRandom.field_h), 0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -152,7 +152,7 @@ abstract class ByteStorage {
                   null == ModalDialog.field_D &&
                   !FullscreenStatusDialog.d(false)) {
                   go.field_l.drawParagraph(fa.field_i, 484, -go.field_l.field_o + 15 + 4 + var3_int, 152, 1000, 16760896, -1, 1, 0, 20);
-                  if (qh.field_o.isEmpty() &&
+                  if (ScoreModifierCountStep.field_o.isEmpty() &&
                     ResizableModalDialog.field_O == 0 &&
                     cn.field_d == null) {
                     var4_intLifetime1 = 16760896;
@@ -162,8 +162,8 @@ abstract class ByteStorage {
                       var6 += 10;
                     }
                     var7 = 20 * var5_int + var6;
-                    if (qh.field_i >= 480 &&
-                      qh.field_i < 640 &&
+                    if (ScoreModifierCountStep.field_i >= 480 &&
+                      ScoreModifierCountStep.field_i < 640 &&
                       IsaacRandom.field_h >= (4 + var3_int + var6) &&
                       var7 + 4 + var3_int > IsaacRandom.field_h) {
                       var4_intLifetime1 = 16777215;
@@ -177,7 +177,7 @@ abstract class ByteStorage {
             if ((decompiledFrameRemainder1) &&
               (decompiledFrameCompleted0)) {
               qc.a(160, 54, var1_int - 54, mg.field_b, 480, 160, param0 ^ 482);
-              if ((qh.field_o.isEmpty()) &&
+              if ((ScoreModifierCountStep.field_o.isEmpty()) &&
                 (ResizableModalDialog.field_O == 0) &&
                 (cn.field_d == null) &&
                 (!(ModalDialog.field_D instanceof LevelCompleteScene)) &&
@@ -206,8 +206,8 @@ abstract class ByteStorage {
               !FullscreenStatusDialog.d(false)) {
               var2 = 476;
               if (null != DebouncedFieldValidator.field_a) {
-                if (qh.field_i >= 480 &&
-                  640 > qh.field_i &&
+                if (ScoreModifierCountStep.field_i >= 480 &&
+                  640 > ScoreModifierCountStep.field_i &&
                   (var2 - 16) <= IsaacRandom.field_h &&
                   (4 + var2) > IsaacRandom.field_h) {
                   stackIn_138_0 = 1;
@@ -229,7 +229,7 @@ abstract class ByteStorage {
                 } else {
                   stackIn_146_2 = 16777215;
                 }
-                TextLayout.a(stackIn_145_0, stackIn_145_1, stackIn_146_2, 488, sh.field_l);
+                TextLayout.a(stackIn_145_0, stackIn_145_1, stackIn_146_2, 488, BombRevealStep.field_l);
                 var4 = uh.field_o;
                 var5 = DebouncedFieldValidator.field_a;
                 scanLoop1: while (true) {
@@ -259,8 +259,8 @@ abstract class ByteStorage {
               }
               if (decompiledFrameRemainder0) {
                 if (ModalDialog.field_D instanceof LevelCompleteScene) {
-                  if (qh.field_i >= 480 &&
-                    qh.field_i < 640 &&
+                  if (ScoreModifierCountStep.field_i >= 480 &&
+                    ScoreModifierCountStep.field_i < 640 &&
                     IsaacRandom.field_h >= var2 - 16 &&
                     IsaacRandom.field_h < 4 + var2) {
                     stackIn_180_0 = 1;
@@ -294,8 +294,8 @@ abstract class ByteStorage {
                   decompiledFrameRemainder0 = (var11 != 0);
                 }
                 if (decompiledFrameRemainder0) {
-                  if (qh.field_i >= 480 &&
-                    qh.field_i < 640 &&
+                  if (ScoreModifierCountStep.field_i >= 480 &&
+                    ScoreModifierCountStep.field_i < 640 &&
                     -16 + var2 <= IsaacRandom.field_h &&
                     (4 + var2) > IsaacRandom.field_h) {
                     stackIn_208_0 = 1;
@@ -327,8 +327,8 @@ abstract class ByteStorage {
                   }
                   DefaultTextWidgetRenderer.a(stackIn_219_0, stackIn_219_1, stackIn_220_2, 632, param0 ^ 414);
                   var2 -= 20;
-                  if (qh.field_i >= 480 &&
-                    qh.field_i < 640 &&
+                  if (ScoreModifierCountStep.field_i >= 480 &&
+                    ScoreModifierCountStep.field_i < 640 &&
                     IsaacRandom.field_h >= (-16 + var2) &&
                     IsaacRandom.field_h < (4 + var2)) {
                     stackIn_233_0 = 1;
@@ -418,15 +418,15 @@ abstract class ByteStorage {
                 if (q.field_a[var7Lifetime1].field_b) {
                   boolean decompiledFrameRemainder2 = true;
                   if (null == oe.field_a[var7Lifetime1]) {
-                    var8 = qh.field_o.size();
+                    var8 = ScoreModifierCountStep.field_o.size();
                     var9 = 0;
                     scanLoop2: while (true) {
                       if (var9 < var8) {
-                        var10 = (PlayerTileEntity) (qh.field_o.elementAt(var9));
+                        var10 = (PlayerTileEntity) (ScoreModifierCountStep.field_o.elementAt(var9));
                         stackIn_293_0 = ~var10.field_u;
                         stackIn_293_1 = ~var7Lifetime1;
                         if (stackIn_293_0 == stackIn_293_1) {
-                          var10.field_I.a(false, 24, 24, (byte) -97, true, var6Lifetime1, 72);
+                          var10.field_I.drawPlayerAnimation(false, 24, 24, (byte) -97, true, var6Lifetime1, 72);
                           break scanLoop2;
                         }
                         var9++;
@@ -457,10 +457,10 @@ abstract class ByteStorage {
             if (CrystalTile.field_o == 1) {
               var5Lifetime1 = null;
               if (uo.field_o == 19) {
-                var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[0], CipherPacketBuffer.field_t[1]}, fb.field_e, 3);
+                var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[0], CipherPacketBuffer.field_t[1]}, PlayerTileAnimation.field_e, 3);
               }
               if (39 == uo.field_o) {
-                var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[1], CipherPacketBuffer.field_t[2]}, fb.field_e, 3);
+                var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[1], CipherPacketBuffer.field_t[2]}, PlayerTileAnimation.field_e, 3);
               }
               if (uo.field_o == 59) {
                 var5Lifetime1 = AgeValidator.substituteIndexedPlaceholders(new String[]{"80C0FF", CipherPacketBuffer.field_t[2]}, of.field_G, 3);
@@ -527,7 +527,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("loginm2", 5236);
                 if (null != var2) {
-                  re.field_k = fa.a((byte) -77, var2);
+                  MainMenu.field_k = fa.a((byte) -77, var2);
                 }
                 var2 = WhirlpoolHasher.a("loginm1", 5236);
                 if (null != var2) {
@@ -1789,7 +1789,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("creatingyouraccount", 5236);
                 if (null != var2) {
-                  vn.field_i = fa.a((byte) -73, var2);
+                  GuestAccountMenu.field_i = fa.a((byte) -73, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_youmustaccept", 5236);
                 if (var2 != null) {
@@ -1897,7 +1897,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_email_confirm", 5236);
                 if (var2 != null) {
-                  sh.field_m = fa.a((byte) -96, var2);
+                  BombRevealStep.field_m = fa.a((byte) -96, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_age", 5236);
                 if (null != var2) {
@@ -1937,7 +1937,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_select_alternative", 5236);
                 if (null != var2) {
-                  fg.field_l = fa.a((byte) -68, var2);
+                  KeyRevealStep.field_l = fa.a((byte) -68, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_optin_news", 5236);
                 if (var2 != null) {
@@ -2001,7 +2001,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_displayname_tooltip", 5236);
                 if (null != var2) {
-                  ac.field_k = fa.a((byte) -78, var2);
+                  BallRevealStep.field_k = fa.a((byte) -78, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_displayname_hint", 5236);
                 if (var2 != null) {
@@ -2017,7 +2017,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_password_confirm_tooltip", 5236);
                 if (var2 != null) {
-                  ad.field_j = fa.a((byte) -71, var2);
+                  SecondCrystalCountStep.field_j = fa.a((byte) -71, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_email_tooltip", 5236);
                 if (var2 != null) {
@@ -2085,7 +2085,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("create_alert_passchars", 5236);
                 if (var2 != null) {
-                  pb.field_c = fa.a((byte) -95, var2);
+                  ScoreTallyStep.field_c = fa.a((byte) -95, var2);
                 }
                 var2 = WhirlpoolHasher.a("create_alert_passrepeated", 5236);
                 if (null != var2) {
@@ -2241,7 +2241,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("waitingfor_graphics", 5236);
                 if (var2 != null) {
-                  re.field_n = fa.a((byte) -90, var2);
+                  MainMenu.field_n = fa.a((byte) -90, var2);
                 }
                 var2 = WhirlpoolHasher.a("waitingfor_models", 5236);
                 if (var2 != null) {
@@ -2471,7 +2471,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("resumegame", 5236);
                 if (var2 != null) {
-                  nc.field_k = fa.a((byte) -86, var2);
+                  ResumeLoginMenu.field_k = fa.a((byte) -86, var2);
                 }
                 var2 = WhirlpoolHasher.a("resumetutorial", 5236);
                 if (var2 != null) {
@@ -2787,7 +2787,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("hs_fromlevel", 5236);
                 if (null != var2) {
-                  vn.field_m = fa.a((byte) -86, var2);
+                  GuestAccountMenu.field_m = fa.a((byte) -86, var2);
                 }
                 var2 = WhirlpoolHasher.a("hs_tolevel", 5236);
                 if (var2 != null) {
@@ -2955,27 +2955,27 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_help,0", 5236);
                 if (var2 != null) {
-                  m.field_e[0] = fa.a((byte) -77, var2);
+                  HighscoreCategoryMenu.field_e[0] = fa.a((byte) -77, var2);
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_help,1", 5236);
                 if (var2 != null) {
-                  m.field_e[1] = fa.a((byte) -84, var2);
+                  HighscoreCategoryMenu.field_e[1] = fa.a((byte) -84, var2);
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_help,2", 5236);
                 if (var2 != null) {
-                  m.field_e[2] = fa.a((byte) -99, var2);
+                  HighscoreCategoryMenu.field_e[2] = fa.a((byte) -99, var2);
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_help,3", 5236);
                 if (var2 != null) {
-                  m.field_e[3] = fa.a((byte) -116, var2);
+                  HighscoreCategoryMenu.field_e[3] = fa.a((byte) -116, var2);
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_help,4", 5236);
                 if (var2 != null) {
-                  m.field_e[4] = fa.a((byte) -119, var2);
+                  HighscoreCategoryMenu.field_e[4] = fa.a((byte) -119, var2);
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_help,5", 5236);
                 if (var2 != null) {
-                  m.field_e[5] = fa.a((byte) -65, var2);
+                  HighscoreCategoryMenu.field_e[5] = fa.a((byte) -65, var2);
                 }
                 var2 = WhirlpoolHasher.a("quickchat_shortcut_keys,0", 5236);
                 if (null != var2) {
@@ -3035,7 +3035,7 @@ abstract class ByteStorage {
                 }
                 var2 = WhirlpoolHasher.a("benefits_noadverts", 5236);
                 if (null != var2) {
-                  ti.field_j = fa.a((byte) -97, var2);
+                  SpiderCountStep.field_j = fa.a((byte) -97, var2);
                 }
                 var2 = WhirlpoolHasher.a("benefits_price", 5236);
                 if (var2 != null) {

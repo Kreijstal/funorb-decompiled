@@ -1,23 +1,23 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eq extends rl {
+final class FirstCrystalCountStep extends rl {
     static int[] field_l;
     static RgbSprite field_k;
     static int field_j;
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 > -127) {
-          eq.b(68, -24);
-          return (pb) ((Object) new gd());
+          FirstCrystalCountStep.b(68, -24);
+          return (ScoreTallyStep) ((Object) new BombCountStep());
         }
-        return (pb) ((Object) new gd());
+        return (ScoreTallyStep) ((Object) new BombCountStep());
     }
 
     public static void f(int param0) {
         field_k = null;
         if (param0 != 1) {
-          eq.bitLength(-34, (byte) 28);
+          FirstCrystalCountStep.bitLength(-34, (byte) 28);
           field_l = null;
           return;
         }
@@ -41,7 +41,7 @@ final class eq extends rl {
           param0 = param0 >>> 8;
         }
         if (param1 != 100) {
-          eq.f(80);
+          FirstCrystalCountStep.f(80);
         }
         if (param0 >= 16) {
           param0 = param0 >>> 4;
@@ -58,10 +58,10 @@ final class eq extends rl {
         return param0 + var2;
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
         pd.field_g[param1] = pd.field_g[param1] + 10 * param2;
         if (!param0) {
-          eq.b(43, -88);
+          FirstCrystalCountStep.b(43, -88);
         }
     }
 
@@ -72,7 +72,7 @@ final class eq extends rl {
         var2.writeByte(true, param0);
     }
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         int var7 = 0;
@@ -107,7 +107,7 @@ final class eq extends rl {
         }
     }
 
-    eq() {
+    FirstCrystalCountStep() {
     }
 
     static {

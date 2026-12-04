@@ -106,7 +106,7 @@ final class le extends ScoreModifier {
 
     final int countPlayerApplications(int param0, byte param1) {
         int var3 = 27 % ((param1 - 55) / 50);
-        return ue.field_c ? 1 : 0;
+        return FrontendMenu.field_c ? 1 : 0;
     }
 
     static {

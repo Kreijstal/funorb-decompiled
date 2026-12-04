@@ -286,7 +286,7 @@ final class BufferedRandomAccessFile {
           field_h = (String) null;
         }
         pm.field_c.addLast(0, var2);
-        eq.b(param0 ^ 123, param1);
+        FirstCrystalCountStep.b(param0 ^ 123, param1);
         return var2;
     }
 

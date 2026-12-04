@@ -36,7 +36,7 @@ final class AccountServiceResult {
           }
           var2 = pm.field_c.beginForward(32073);
           while (var2 != null) {
-            eq.b(2, param0);
+            FirstCrystalCountStep.b(2, param0);
             var2 = pm.field_c.nextForward(param1);
           }
           if (!param1) {

@@ -178,7 +178,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           var5_int = -59 / ((param1 + 50) / 59);
           if ((!(this.field_w instanceof InteractiveWidget) ||
             ((InteractiveWidget) (this.field_w)).field_x) && this.field_s == 1) {
-            var6 = qh.field_i + (-this.field_z - param3);
+            var6 = ScoreModifierCountStep.field_i + (-this.field_z - param3);
             var7 = IsaacRandom.field_h - this.field_G - param2;
             if ((var6 != this.field_r ||
               this.field_j != var7)) {

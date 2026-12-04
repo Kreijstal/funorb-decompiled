@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class qc extends oh {
+abstract class qc extends TileScoreTallyStep {
     static AccountServiceResult field_i;
     static String[] field_g;
     static String field_h;
@@ -67,14 +67,14 @@ abstract class qc extends oh {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getPlayerTallyItemCount(int param0, int param1) {
         if (param0 != 1843275042) {
           field_g = (String[]) null;
         }
         return q.field_a[LaserBeamTile.field_n[param1]].field_g;
     }
 
-    int a(byte param0, boolean param1) {
+    int getTallyStepDelay(byte param0, boolean param1) {
         if (param0 > -53) {
           field_i = (AccountServiceResult) null;
         }

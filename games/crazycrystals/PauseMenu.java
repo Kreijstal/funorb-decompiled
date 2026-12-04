@@ -30,7 +30,7 @@ final class PauseMenu extends MenuOverlay {
           return;
         }
         try {
-          this.field_e.updatePointerSelectionFromBounds(157, gj.field_n, 26, (byte) 76, 325);
+          this.field_e.updatePointerSelectionFromBounds(157, ScoreTallyRevealPhase.field_n, 26, (byte) 76, 325);
           discarded$0 = this.applyPauseMenuSelection((byte) 69);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "p.C(" + param0 + ')');
@@ -71,20 +71,20 @@ final class PauseMenu extends MenuOverlay {
             if (1 != param2) {
               if (param2 != 2) {
                 if (param2 == 3) {
-                  gj.field_m.drawRightAligned(cc.field_b, this.field_g, param1 + 17, var9, -1);
+                  ScoreTallyRevealPhase.field_m.drawRightAligned(cc.field_b, this.field_g, param1 + 17, var9, -1);
                   ak.a((byte) 61, this.field_g, param1, qd.field_r, var5_int);
                 } else {
-                  if (qh.field_k != param2) {
+                  if (ScoreModifierCountStep.field_k != param2) {
                     if (param2 == rk.field_g) {
-                      var10 = gj.field_m.stringWidth(q.field_d);
-                      var11 = gj.field_m.stringWidth(fk.field_t);
-                      var12 = gj.field_m.stringWidth(LoginPanel.field_D);
+                      var10 = ScoreTallyRevealPhase.field_m.stringWidth(q.field_d);
+                      var11 = ScoreTallyRevealPhase.field_m.stringWidth(fk.field_t);
+                      var12 = ScoreTallyRevealPhase.field_m.stringWidth(LoginPanel.field_D);
                       if (var12 > var11) {
                         var11 = var12;
                       }
                       var13 = 240 + (var10 - var11) / 2;
-                      gj.field_m.drawRightAligned(q.field_d, var13, 17 + param1, var9, -1);
-                      stackIn_34_0 = gj.field_m;
+                      ScoreTallyRevealPhase.field_m.drawRightAligned(q.field_d, var13, 17 + param1, var9, -1);
+                      stackIn_34_0 = ScoreTallyRevealPhase.field_m;
                       if (MouseWheelInput.field_j) {
                         stackIn_35_1 = fk.field_t;
                       } else {
@@ -93,22 +93,22 @@ final class PauseMenu extends MenuOverlay {
                       ((PalettedBitmapFont) (Object) stackIn_34_0).drawString(stackIn_35_1, var13, param1 + 17, var9, -1);
                     } else {
                       if (sj.field_c == param2) {
-                        gj.field_m.drawCentred(nd.field_k, 240, 17 + param1, var9, -1);
+                        ScoreTallyRevealPhase.field_m.drawCentred(nd.field_k, 240, 17 + param1, var9, -1);
                       }
                     }
                   } else {
-                    gj.field_m.drawCentred(vl.field_e, 240, param1 + 17, var9, -1);
+                    ScoreTallyRevealPhase.field_m.drawCentred(vl.field_e, 240, param1 + 17, var9, -1);
                   }
                 }
               } else {
-                gj.field_m.drawRightAligned(fa.field_m, this.field_g, param1 + 17, var9, -1);
+                ScoreTallyRevealPhase.field_m.drawRightAligned(fa.field_m, this.field_g, param1 + 17, var9, -1);
                 ak.a((byte) 61, this.field_g, param1, KeyTile.field_m, var5_int);
               }
             } else {
-              gj.field_m.drawCentred(DialogMessagePane.field_J, 240, 17 + param1, var9, -1);
+              ScoreTallyRevealPhase.field_m.drawCentred(DialogMessagePane.field_J, 240, 17 + param1, var9, -1);
             }
           } else {
-            gj.field_m.drawCentred(nc.field_k, 240, 17 + param1, var9, -1);
+            ScoreTallyRevealPhase.field_m.drawCentred(ResumeLoginMenu.field_k, 240, 17 + param1, var9, -1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -169,7 +169,7 @@ final class PauseMenu extends MenuOverlay {
               TextLayout.field_d.playSampleWithPan(fk.field_x[0], 100, 96 * KeyTile.field_m, 8192);
             }
             if (this.field_e.isPointerHeld(param0 ^ -70)) {
-              var2_int = -6 - this.field_g + qh.field_i;
+              var2_int = -6 - this.field_g + ScoreModifierCountStep.field_i;
               if (var2_int >= 0) {
                 if (var2_int > 64) {
                   var2_int = 64;
@@ -206,7 +206,7 @@ final class PauseMenu extends MenuOverlay {
               ia.a(-658435066, 64);
             }
             if (this.field_e.isPointerHeld(-1)) {
-              var2_intLifetime1 = qh.field_i + (-6 - this.field_g);
+              var2_intLifetime1 = ScoreModifierCountStep.field_i + (-6 - this.field_g);
               if (var2_intLifetime1 >= 0) {
                 if (var2_intLifetime1 > 64) {
                   var2_intLifetime1 = 64;
@@ -219,7 +219,7 @@ final class PauseMenu extends MenuOverlay {
               }
             }
           }
-          if (qh.field_k == this.field_e.field_c &&
+          if (ScoreModifierCountStep.field_k == this.field_e.field_c &&
             this.field_e.isClickOrConfirmRequested(true)) {
             qc.a(this.field_e.field_i, 0);
             this.field_e.resetPointerSelection(param0 ^ -70, true, -1);
@@ -281,9 +281,9 @@ final class PauseMenu extends MenuOverlay {
           if (0 < mo.field_l) {
             fieldTemp$5 = PasswordValidator.field_p;
             PasswordValidator.field_p = PasswordValidator.field_p + 1;
-            qh.field_k = fieldTemp$5;
+            ScoreModifierCountStep.field_k = fieldTemp$5;
           } else {
-            qh.field_k = -2;
+            ScoreModifierCountStep.field_k = -2;
           }
           fieldTemp$6 = PasswordValidator.field_p;
           PasswordValidator.field_p = PasswordValidator.field_p + 1;
@@ -291,9 +291,9 @@ final class PauseMenu extends MenuOverlay {
           fieldTemp$7 = PasswordValidator.field_p;
           PasswordValidator.field_p = PasswordValidator.field_p + 1;
           sj.field_c = fieldTemp$7;
-          gj.field_n = -(PasswordValidator.field_p * 26 / 2) + 241;
+          ScoreTallyRevealPhase.field_n = -(PasswordValidator.field_p * 26 / 2) + 241;
           this.field_e = new MenuSelectionInput(PasswordValidator.field_p);
-          this.field_e.resetPointerSelection(-1, param0, this.field_e.findOptionAt((byte) -24, 26, qh.field_i, 325, gj.field_n, 157, IsaacRandom.field_h));
+          this.field_e.resetPointerSelection(-1, param0, this.field_e.findOptionAt((byte) -24, 26, ScoreModifierCountStep.field_i, 325, ScoreTallyRevealPhase.field_n, 157, IsaacRandom.field_h));
           var2_int = go.field_l.stringWidth(fa.field_m);
           var3 = go.field_l.stringWidth(cc.field_b);
           if (var3 > var2_int) {
@@ -325,7 +325,7 @@ final class PauseMenu extends MenuOverlay {
           for (var2_int = 0; var2_int < PasswordValidator.field_p; var2_int++) {
             stackIn_6_0 = this;
             stackIn_6_1 = -17;
-            stackIn_6_2 = gj.field_n + 26 * var2_int;
+            stackIn_6_2 = ScoreTallyRevealPhase.field_n + 26 * var2_int;
             stackIn_6_3 = var2_int;
             if (var2_int != this.field_e.field_c) {
               stackIn_7_0 = this;

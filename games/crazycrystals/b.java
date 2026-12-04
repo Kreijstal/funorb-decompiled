@@ -112,7 +112,7 @@ final class b {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (ul.field_g == 0 &&
+                if (SecondCrystalRevealStep.field_g == 0 &&
                   !param2[var7].equals(var18)) {
                   throw new IllegalStateException(Integer.toString(var7));
                 }
@@ -238,7 +238,7 @@ final class b {
         if (param0 != 0) {
           field_a = -27;
         }
-        stackIn_6_0 = (null != oi.field_c) && (gj.field_k.a(-2));
+        stackIn_6_0 = (null != oi.field_c) && (ScoreTallyRevealPhase.field_k.a(-2));
         return stackIn_6_0;
     }
 

@@ -124,7 +124,7 @@ final class aj extends ig {
 
     final static boolean e(byte param0) {
         int var1 = 31 / ((72 - param0) / 39);
-        if (eq.field_j < 20) {
+        if (FirstCrystalCountStep.field_j < 20) {
           return true;
         }
         if (!kf.b(47)) {

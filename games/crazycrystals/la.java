@@ -73,13 +73,13 @@ final class la {
             MusicPatchPcmStream.field_m.tryLoadGroupByName(-20402, "benefits")) {
             so.field_d = ArchiveRequest.a("headline", DraggableWidgetContainer.field_H, 10, "benefits");
             uh.field_q = ArchiveRequest.a("blurbpane", DraggableWidgetContainer.field_H, 10, "benefits");
-            ad.field_h = ArchiveRequest.a("button", DraggableWidgetContainer.field_H, 10, "benefits");
+            SecondCrystalCountStep.field_h = ArchiveRequest.a("button", DraggableWidgetContainer.field_H, 10, "benefits");
             EditableTextField.field_E = ArchiveRequest.a("signup_text", DraggableWidgetContainer.field_H, 10, "benefits");
             el.field_g = ArchiveRequest.a("menu_text", DraggableWidgetContainer.field_H, 10, "benefits");
             fl.field_a = ArchiveRequest.a("button_frame", DraggableWidgetContainer.field_H, 10, "benefits");
             DisplayNameSelectionPanel.field_H = ArchiveRequest.a("arrow", DraggableWidgetContainer.field_H, 10, "benefits");
             ra.field_c = (BitmapFont) ((Object) hp.a(MusicPatchPcmStream.field_m, 0, "large_font", DraggableWidgetContainer.field_H, "benefits"));
-            rn.field_k = (BitmapFont) ((Object) hp.a(MusicPatchPcmStream.field_m, 0, "small_font", DraggableWidgetContainer.field_H, "benefits"));
+            SpiderRevealStep.field_k = (BitmapFont) ((Object) hp.a(MusicPatchPcmStream.field_m, 0, "small_font", DraggableWidgetContainer.field_H, "benefits"));
             var28 = SoftwareRasterizer.field_i;
             var2 = SoftwareRasterizer.field_l;
             var3 = SoftwareRasterizer.field_d;
@@ -93,18 +93,18 @@ final class la {
             var12 = new RgbSprite(195, 221);
             var6 = var12.field_l / 2;
             var12.bindAsRenderTarget();
-            ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{pb.field_b}, qo.field_i, 3), var6, 40, 16777215, -1);
-            rn.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{pb.field_b}, fj.field_a, 3), var6, 60, 16777215, -1);
+            ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{ScoreTallyStep.field_b}, qo.field_i, 3), var6, 40, 16777215, -1);
+            SpiderRevealStep.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{ScoreTallyStep.field_b}, fj.field_a, 3), var6, 60, 16777215, -1);
             ra.field_c.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, PlayerTileEntity.field_z, 3), var6, 110, 16777215, -1);
-            rn.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, MirrorTile.field_s, 3), var6, 130, 16777215, -1);
+            SpiderRevealStep.field_k.drawCentred(AgeValidator.substituteIndexedPlaceholders(new String[]{fp.field_b}, MirrorTile.field_s, 3), var6, 130, 16777215, -1);
             ra.field_c.drawCentred(NanoFrameTimer.field_f, var6, 180, 16777215, -1);
-            rn.field_k.drawCentred(IntrusiveNode.field_c, var6, 200, 16777215, -1);
+            SpiderRevealStep.field_k.drawCentred(IntrusiveNode.field_c, var6, 200, 16777215, -1);
             hb.a(3, var12.field_u, 0, var12.field_l, var12, -35, 1, 0);
             uh.field_q.bindAsRenderTarget();
             var12.draw(-uh.field_q.field_v + 18, -uh.field_q.field_t + 241);
             for (var7 = 0; var7 < hf.field_c.length; var7++) {
               NetworkArchiveRequest.field_v[var7].bindAsRenderTarget();
-              rn.field_k.drawParagraph(hf.field_c[var7], 3, 3, NetworkArchiveRequest.field_v[var7].field_l - 6, -6 + NetworkArchiveRequest.field_v[var7].field_u, UiWidget.field_n, -1, 1, 1, rn.field_k.field_u + rn.field_k.field_o);
+              SpiderRevealStep.field_k.drawParagraph(hf.field_c[var7], 3, 3, NetworkArchiveRequest.field_v[var7].field_l - 6, -6 + NetworkArchiveRequest.field_v[var7].field_u, UiWidget.field_n, -1, 1, 1, SpiderRevealStep.field_k.field_u + SpiderRevealStep.field_k.field_o);
               hb.a(3, NetworkArchiveRequest.field_v[var7].field_u, 0, NetworkArchiveRequest.field_v[var7].field_l, NetworkArchiveRequest.field_v[var7], -76, 1, 0);
             }
             hf.field_c = null;
@@ -114,10 +114,10 @@ final class la {
             SoftwareRasterizer.setRasterBuffer(var28, var2, var3);
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
             DraggableWidgetContainer.field_H = null;
-            kb.field_a = (ad.field_h.field_u - fl.field_a.field_u) / 2 + 390;
-            RadialSelectorWidget.field_F = 231 + (ad.field_h.field_l - fl.field_a.field_l) / 2;
-            CipherPacketBuffer.field_q = 434 + (-fl.field_a.field_l + ad.field_h.field_l) / 2;
-            gf.field_a = (-fl.field_a.field_u + ad.field_h.field_u) / 2 + 390;
+            kb.field_a = (SecondCrystalCountStep.field_h.field_u - fl.field_a.field_u) / 2 + 390;
+            RadialSelectorWidget.field_F = 231 + (SecondCrystalCountStep.field_h.field_l - fl.field_a.field_l) / 2;
+            CipherPacketBuffer.field_q = 434 + (-fl.field_a.field_l + SecondCrystalCountStep.field_h.field_l) / 2;
+            gf.field_a = (-fl.field_a.field_u + SecondCrystalCountStep.field_h.field_u) / 2 + 390;
           }
           if (ArchiveRequest.field_o == null) {
             return;
@@ -189,7 +189,7 @@ final class la {
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
           }
           if (null != BouncyBall.field_A &&
-            rn.field_k != null) {
+            SpiderRevealStep.field_k != null) {
             var30 = SoftwareRasterizer.field_i;
             var2Lifetime2 = SoftwareRasterizer.field_l;
             var3Lifetime2 = SoftwareRasterizer.field_d;
@@ -198,7 +198,7 @@ final class la {
             var17 = AgeValidator.substituteIndexedPlaceholders(new String[]{BouncyBall.field_A}, nk.field_l, 3);
             BouncyBall.field_A = null;
             var16.bindAsRenderTarget();
-            rn.field_k.drawParagraph(var17, 3, 3, var16.field_l - 6, var16.field_u - 6, 16777215, -1, 0, 1, rn.field_k.field_o + rn.field_k.field_u);
+            SpiderRevealStep.field_k.drawParagraph(var17, 3, 3, var16.field_l - 6, var16.field_u - 6, 16777215, -1, 0, 1, SpiderRevealStep.field_k.field_o + SpiderRevealStep.field_k.field_u);
             hb.a(3, var16.field_u, 0, var16.field_l, var16, -38, 1, 0);
             ArchiveRequest.field_o.bindAsRenderTarget();
             var16.draw(-ArchiveRequest.field_o.field_v + 199, -ArchiveRequest.field_o.field_t + 83);
@@ -206,27 +206,27 @@ final class la {
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
           }
           if (null != mb.field_b &&
-            null != rn.field_k) {
+            null != SpiderRevealStep.field_k) {
             var31 = SoftwareRasterizer.field_i;
             var2Lifetime3 = SoftwareRasterizer.field_l;
             var3Lifetime3 = SoftwareRasterizer.field_d;
             SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
-            var4 = 6 + rn.field_k.maxLineWidth(fp.field_d, 640);
+            var4 = 6 + SpiderRevealStep.field_k.maxLineWidth(fp.field_d, 640);
             var5Lifetime1 = var4 + (mb.field_b.field_n + 20);
             var6Lifetime2 = -(var5Lifetime1 / 2) + 427;
             var7Lifetime2 = 20 + (var6Lifetime2 + mb.field_b.field_n);
             ArchiveRequest.field_o.bindAsRenderTarget();
-            rn.field_k.drawString(fp.field_d, var7Lifetime2 - ArchiveRequest.field_o.field_v, -ArchiveRequest.field_o.field_t + 155 + rn.field_k.field_o + rn.field_k.field_u, 16777215, -1);
+            SpiderRevealStep.field_k.drawString(fp.field_d, var7Lifetime2 - ArchiveRequest.field_o.field_v, -ArchiveRequest.field_o.field_t + 155 + SpiderRevealStep.field_k.field_o + SpiderRevealStep.field_k.field_u, 16777215, -1);
             hb.a(3, 50, 155 - ArchiveRequest.field_o.field_t, var4, ArchiveRequest.field_o, -91, 1, -ArchiveRequest.field_o.field_v + var7Lifetime2 - 4);
-            var8Lifetime1 = 155 - ArchiveRequest.field_o.field_t - (-rn.field_k.field_o + (mb.field_b.field_o - 3 - rn.field_k.field_u)) / 2;
+            var8Lifetime1 = 155 - ArchiveRequest.field_o.field_t - (-SpiderRevealStep.field_k.field_o + (mb.field_b.field_o - 3 - SpiderRevealStep.field_k.field_u)) / 2;
             mb.field_b.draw(var6Lifetime2 - ArchiveRequest.field_o.field_v, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var31, var2Lifetime3, var3Lifetime3);
             SoftwareRasterizer.restoreClip(SpriteGeometry.field_m);
             mb.field_b = null;
           }
           SoftwareRasterizer.saveClip(SpriteGeometry.field_m);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, pb.field_a, mg.field_e);
-          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, pb.field_a, mg.field_e);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ScoreTallyStep.field_a, mg.field_e);
+          SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ScoreTallyStep.field_a, mg.field_e);
           if (null != so.field_d) {
             so.field_d.draw(0, 0);
           }
@@ -240,9 +240,9 @@ final class la {
           if (null != em.field_m) {
             em.field_m.draw(0, 0);
           }
-          if (ad.field_h != null &&
+          if (SecondCrystalCountStep.field_h != null &&
             fl.field_a != null) {
-            ad.field_h.draw(231, 390);
+            SecondCrystalCountStep.field_h.draw(231, 390);
             var1 = EditableTextField.field_E;
             if (AwtRasterBuffer.field_f.field_c == 0) {
               var1 = FloorTile.field_n;
@@ -259,10 +259,10 @@ final class la {
             }
             var2Lifetime4 = stackIn_51_0 + (stackIn_51_1 * ProxyAuthenticationRequiredException.a(stackIn_51_2, stackIn_51_3 << stackIn_52_4) >> 16);
             if (var2Lifetime4 > 0) {
-              ad.field_h.drawAdditive(230, 389, var2Lifetime4);
-              ad.field_h.drawAdditive(232, 389, var2Lifetime4);
-              ad.field_h.drawAdditive(232, 391, var2Lifetime4);
-              ad.field_h.drawAdditive(230, 391, var2Lifetime4);
+              SecondCrystalCountStep.field_h.drawAdditive(230, 389, var2Lifetime4);
+              SecondCrystalCountStep.field_h.drawAdditive(232, 389, var2Lifetime4);
+              SecondCrystalCountStep.field_h.drawAdditive(232, 391, var2Lifetime4);
+              SecondCrystalCountStep.field_h.drawAdditive(230, 391, var2Lifetime4);
               var1.drawAdditive(1, 1, var2Lifetime4);
               var1.drawAdditive(-1, 1, var2Lifetime4);
               var1.drawAdditive(1, -1, var2Lifetime4);
@@ -273,12 +273,12 @@ final class la {
             stackIn_57_2 = (AwtRasterBuffer.field_f.field_c == 0);
             qf.a(stackIn_56_0, stackIn_56_1, stackIn_57_2, RadialSelectorWidget.field_F);
           }
-          if (null != ad.field_h &&
+          if (null != SecondCrystalCountStep.field_h &&
             null != fl.field_a) {
-            ad.field_h.draw(434, 390);
+            SecondCrystalCountStep.field_h.draw(434, 390);
             el.field_g.draw(0, 0);
             if (1 == AwtRasterBuffer.field_f.field_c) {
-              ne.a(392, ad.field_h.field_l - 4, -122, 64, 436, 7 * ad.field_h.field_u / 12);
+              ne.a(392, SecondCrystalCountStep.field_h.field_l - 4, -122, 64, 436, 7 * SecondCrystalCountStep.field_h.field_u / 12);
             }
             stackIn_65_0 = gf.field_a;
             stackIn_65_1 = -1;
@@ -294,18 +294,18 @@ final class la {
               var2Lifetime5 = 40 + (40 * ProxyAuthenticationRequiredException.a(2047, LevelLostEntrancePhase.field_g << 4) >> 16);
               if (var2Lifetime5 <= 0) {
                 rh.a(false);
-                NetworkArchiveRequest.field_v[ue.field_a].draw(269, 340);
+                NetworkArchiveRequest.field_v[FrontendMenu.field_a].draw(269, 340);
                 return;
               }
-              if (qh.field_i > 269 - DisplayNameSelectionPanel.field_H.field_l &&
-                qh.field_i < 269) {
+              if (ScoreModifierCountStep.field_i > 269 - DisplayNameSelectionPanel.field_H.field_l &&
+                ScoreModifierCountStep.field_i < 269) {
                 DisplayNameSelectionPanel.field_H.drawAdditive(269 - (DisplayNameSelectionPanel.field_H.field_n + 1), var1_int - 1, var2Lifetime5);
                 DisplayNameSelectionPanel.field_H.drawAdditive(-DisplayNameSelectionPanel.field_H.field_n + 270, var1_int - 1, var2Lifetime5);
                 DisplayNameSelectionPanel.field_H.drawAdditive(-1 + (269 - DisplayNameSelectionPanel.field_H.field_n), var1_int + 1, var2Lifetime5);
                 DisplayNameSelectionPanel.field_H.drawAdditive(-DisplayNameSelectionPanel.field_H.field_n + 269 + 1, 1 + var1_int, var2Lifetime5);
               } else {
-                if (586 < qh.field_i &&
-                  DisplayNameSelectionPanel.field_H.field_l + 586 > qh.field_i) {
+                if (586 < ScoreModifierCountStep.field_i &&
+                  DisplayNameSelectionPanel.field_H.field_l + 586 > ScoreModifierCountStep.field_i) {
                   FullscreenNoticeType.field_a.drawAdditive(585, -1 + var1_int, var2Lifetime5);
                   FullscreenNoticeType.field_a.drawAdditive(587, -1 + var1_int, var2Lifetime5);
                   FullscreenNoticeType.field_a.drawAdditive(585, 1 + var1_int, var2Lifetime5);
@@ -315,7 +315,7 @@ final class la {
             }
           }
           rh.a(false);
-          NetworkArchiveRequest.field_v[ue.field_a].draw(269, 340);
+          NetworkArchiveRequest.field_v[FrontendMenu.field_a].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

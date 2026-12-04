@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class cl extends hk {
+final class ScoreModifierRevealStep extends hk {
     private int field_h;
     static int field_o;
     private int field_f;
@@ -15,7 +15,7 @@ final class cl extends hk {
     static RgbSprite[] field_n;
     private int field_g;
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         int var2 = 0;
         int var2Lifetime1;
         if (this.field_h <= 0) {
@@ -39,7 +39,7 @@ final class cl extends hk {
         var2Lifetime1 = 63 / ((29 - param0) / 42);
     }
 
-    final void a(int param0, int param1, ta param2) {
+    final void tallyPlayerItem(int param0, int param1, AnimatedScoreTallyPhase param2) {
         ScoreModifier var4 = null;
         int var5 = 0;
         try {
@@ -47,7 +47,7 @@ final class cl extends hk {
           if (param1 != 23041505) {
             field_m = (PcmSample) null;
           }
-          var5 = (18 + (m.field_l[param0] * 16384 + 73728)) / 37;
+          var5 = (18 + (HighscoreCategoryMenu.field_l[param0] * 16384 + 73728)) / 37;
           if (var4.field_e < 0) {
             this.field_g = this.field_g + var5;
             this.field_f = this.field_f + 1;
@@ -61,7 +61,7 @@ final class cl extends hk {
         }
     }
 
-    final void a(byte param0, ta param1) {
+    final void startTallyStep(byte param0, AnimatedScoreTallyPhase param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -93,11 +93,11 @@ final class cl extends hk {
         }
     }
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 <= -127) {
           return null;
         }
-        return (pb) null;
+        return (ScoreTallyStep) null;
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {
@@ -108,7 +108,7 @@ final class cl extends hk {
         field_i = null;
     }
 
-    cl() {
+    ScoreModifierRevealStep() {
         this.field_h = 0;
         this.field_f = 0;
         this.field_l = 0;

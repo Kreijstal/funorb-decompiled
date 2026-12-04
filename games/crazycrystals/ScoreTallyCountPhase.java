@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ql extends ta {
-    final int c(int param0) {
+final class ScoreTallyCountPhase extends AnimatedScoreTallyPhase {
+    final int handleTallyBoardFull(int param0) {
         if (param0 != -1) {
-          this.b(true);
+          this.createPostTallyPhase(true);
           return 0;
         }
         return 0;
@@ -20,16 +20,16 @@ final class ql extends ta {
         return (IndexedSprite) null;
     }
 
-    final ResultScenePhase b(boolean param0) {
+    final ResultScenePhase createPostTallyPhase(boolean param0) {
         if (!param0) {
           return (ResultScenePhase) ((Object) new o(60, new il()));
         }
-        this.b(true);
+        this.createPostTallyPhase(true);
         return (ResultScenePhase) ((Object) new o(60, new il()));
     }
 
-    ql() {
-        super(new ad());
+    ScoreTallyCountPhase() {
+        super(new SecondCrystalCountStep());
     }
 
     static {

@@ -61,7 +61,7 @@ class nk extends ik {
             if (param2.length() <= var4) {
               return null;
             }
-            if (oh.a(param2.charAt(var4), (byte) 108)) {
+            if (TileScoreTallyStep.a(param2.charAt(var4), (byte) 108)) {
               var4++;
               continue;
             }

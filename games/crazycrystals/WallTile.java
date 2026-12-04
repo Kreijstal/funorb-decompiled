@@ -84,7 +84,7 @@ final class WallTile extends bo implements Cloneable {
             for (var8Lifetime1 = param6; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
               var9Lifetime1 = wp.field_d[var8Lifetime1];
               var10Lifetime1 = wp.field_d[var8Lifetime1 + 1];
-              if (da.a(var9Lifetime1, (byte) 52, param3, var10Lifetime1)) {
+              if (LevelSelectionMenu.a(var9Lifetime1, (byte) 52, param3, var10Lifetime1)) {
                 wp.field_d[var8Lifetime1] = var10Lifetime1;
                 wp.field_d[var8Lifetime1 + 1] = var9Lifetime1;
               }

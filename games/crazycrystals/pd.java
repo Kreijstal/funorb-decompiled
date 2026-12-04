@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class pd extends oh {
+abstract class pd extends TileScoreTallyStep {
     static sc field_f;
     static int[] field_g;
 
-    final int a(byte param0, boolean param1) {
+    final int getTallyStepDelay(byte param0, boolean param1) {
         if (param0 >= -53) {
           field_g = (int[]) null;
           return 16;
@@ -24,7 +24,7 @@ abstract class pd extends oh {
     pd() {
     }
 
-    final int a(int param0, int param1) {
+    final int getPlayerTallyItemCount(int param0, int param1) {
         if (param0 != 1843275042) {
           return 68;
         }

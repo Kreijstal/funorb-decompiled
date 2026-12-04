@@ -64,7 +64,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           var4 = RawPcmStream.createForPlaybackRate(wm.field_a, 100, 0);
           var4.setLoopCount(-1);
           StandardContentDialog.field_db = new am(var4);
-          var5 = RawPcmStream.createForPlaybackRate(fb.field_c, 100, 0);
+          var5 = RawPcmStream.createForPlaybackRate(PlayerTileAnimation.field_c, 100, 0);
           var5.setLoopCount(-1);
           LoginPanel.field_N = new am(var5);
           var6 = RawPcmStream.createForPlaybackRate(pe.field_h, 100, 0);
@@ -80,14 +80,14 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           sm.field_e = LevelProgressUpdate.field_h;
           ll.a(-84, true, true);
           NetworkArchiveRequest.field_y = 0;
-          ue.field_c = true;
+          FrontendMenu.field_c = true;
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sa.T(" + param0 + ')');
         }
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, mo.field_m, vn.field_i, false, false);
+        super(param0, mo.field_m, GuestAccountMenu.field_i, false, false);
         try {
           this.field_pb = param1;
         } catch (RuntimeException runtimeException) {

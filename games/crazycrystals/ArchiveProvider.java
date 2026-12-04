@@ -42,15 +42,15 @@ abstract class ArchiveProvider {
           var10.beginBitAccess((byte) 50);
           ContentTransitionDialog.field_S = rd.a(var10, -95);
           je.field_d = new int[var3][];
-          rn.field_o = new ModelMesh[var3];
+          SpiderRevealStep.field_o = new ModelMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {
-            rn.field_o[var4] = NameSuggestionsPanel.a(-31741, var8);
+            SpiderRevealStep.field_o[var4] = NameSuggestionsPanel.a(-31741, var8);
           }
           var10.endBitAccess(-2321);
           var9 = 0;
           var4Lifetime1 = var9;
           while (var3 > var9) {
-            var5 = rn.field_o[var9];
+            var5 = SpiderRevealStep.field_o[var9];
             var5.scaleVertices(-30866, 6, 6, 1, 6);
             var5.computeMeshBounds(32767);
             var6 = new int[]{var5.field_j + var5.field_x >> 1, var5.field_C + var5.field_E >> 1, var5.field_p + var5.field_e >> 1};

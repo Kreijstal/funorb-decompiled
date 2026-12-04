@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rb extends ue {
+final class MembershipBenefitsMenu extends FrontendMenu {
     static ResourceArchive field_k;
     static String field_e;
-    private re field_f;
+    private MainMenu field_f;
     static String field_i;
     static am field_g;
     static int field_h;
@@ -34,7 +34,7 @@ final class rb extends ue {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != 126) {
-            rb.clearStaticReferences((byte) -62);
+            MembershipBenefitsMenu.clearStaticReferences((byte) -62);
           }
           var2 = param0.getParameter("username");
           if (var2 != null) {
@@ -58,7 +58,7 @@ final class rb extends ue {
         }
     }
 
-    rb(re param0, boolean param1) {
+    MembershipBenefitsMenu(MainMenu param0, boolean param1) {
         super(0);
         try {
           this.field_f = param0;
@@ -68,7 +68,7 @@ final class rb extends ue {
         }
     }
 
-    final void b(int param0) {
+    final void drawMenu(int param0) {
         RgbSprite var3;
         if (null != EditableTextField.field_L) {
           boolean decompiledFrameRemainder0 = true;
@@ -106,47 +106,47 @@ final class rb extends ue {
             EditableTextField.field_L = null;
           }
         }
-        this.field_f.b(param0);
+        this.field_f.drawMenu(param0);
         if (this.field_f.field_f != 0) {
           return;
         }
         la.b(-79);
     }
 
-    final boolean a(int param0) {
+    final boolean handleMenuAction(int param0) {
         if (param0 < 99) {
           return true;
         }
         return false;
     }
 
-    final void a(boolean param0) {
+    final void updateMenu(boolean param0) {
         int var2;
         this.field_f.c(-1);
         if (0 != this.field_f.field_f) {
           if (!param0) {
             return;
           }
-          this.a(96);
+          this.handleMenuAction(96);
           return;
         }
-        var2 = da.updateMembershipSlides(true, true);
+        var2 = LevelSelectionMenu.updateMembershipSlides(true, true);
         if (3 == var2) {
           q.a(param0);
           on.openSubscriptionPage(95, le.b((byte) -20));
         }
         if (var2 == 1) {
-          MouseInputHandler.field_b = (ue) ((Object) this.field_f);
+          MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_f);
           this.field_f.a(false, -13880);
         }
         if (var2 == 2) {
-          MouseInputHandler.field_b = (ue) ((Object) this.field_f);
+          MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_f);
           this.field_f.a(true, -13880);
         }
         if (!param0) {
           return;
         }
-        this.a(96);
+        this.handleMenuAction(96);
         return;
     }
 

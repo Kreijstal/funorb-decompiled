@@ -15,7 +15,7 @@ final class sg {
     }
 
     final static void a(int param0) {
-        fg.field_i = null;
+        KeyRevealStep.field_i = null;
         ba.field_h = null;
         if (param0 <= 79) {
           sg.a(true);

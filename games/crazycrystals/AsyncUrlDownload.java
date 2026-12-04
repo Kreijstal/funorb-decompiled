@@ -273,7 +273,7 @@ final class AsyncUrlDownload implements Runnable {
             stackIn_7_0 = -1;
             return stackIn_7_0;
           }
-          if (gj.field_k == cf.field_a) {
+          if (ScoreTallyRevealPhase.field_k == cf.field_a) {
             tp.field_f.position = 0;
             LevelCompleteScene.field_f = null;
             if (param2 != null) {
@@ -326,20 +326,20 @@ final class AsyncUrlDownload implements Runnable {
               tp.field_f.backpatchByteLength((byte) 46, tp.field_f.position - var9);
             }
             ak.a(-1, (byte) -48);
-            gj.field_k = FloorTile.field_k;
+            ScoreTallyRevealPhase.field_k = FloorTile.field_k;
           }
-          if (gj.field_k == FloorTile.field_k &&
+          if (ScoreTallyRevealPhase.field_k == FloorTile.field_k &&
             PlayerTileEntity.a(1, (byte) -125)) {
             var9Lifetime1 = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(255);
             ConfirmedEmailAvailabilityValidator.field_n.position = 0;
             if (var9Lifetime1 >= 100 &&
               var9Lifetime1 <= 105) {
-              gj.field_k = EditableTextField.field_F;
-              gj.field_o = new String[-100 + var9Lifetime1];
+              ScoreTallyRevealPhase.field_k = EditableTextField.field_F;
+              ScoreTallyRevealPhase.field_o = new String[-100 + var9Lifetime1];
             } else {
               if (248 == var9Lifetime1) {
                 TeleportTile.setAppletStartupMarker(1148, le.b((byte) -20));
-                re.field_j = bo.field_m;
+                MainMenu.field_j = bo.field_m;
                 jj.a(4);
                 ec.field_g = false;
                 stackIn_33_0 = var9Lifetime1;
@@ -348,7 +348,7 @@ final class AsyncUrlDownload implements Runnable {
               if (var9Lifetime1 != 99) {
                 FullscreenNoticeType.field_b = var9Lifetime1;
                 rk.field_b = -1;
-                gj.field_k = kf.field_b;
+                ScoreTallyRevealPhase.field_k = kf.field_b;
               } else {
                 PlayerTileEntity.a(ui.b((byte) -123), (byte) 75);
                 LevelCompleteScene.field_f = new Boolean(hm.a(ConfirmedEmailAvailabilityValidator.field_n, -2));
@@ -356,15 +356,15 @@ final class AsyncUrlDownload implements Runnable {
               }
             }
           }
-          if (gj.field_k == EditableTextField.field_F) {
+          if (ScoreTallyRevealPhase.field_k == EditableTextField.field_F) {
             var9Lifetime2 = 2;
             if (PlayerTileEntity.a(var9Lifetime2, (byte) -50)) {
               var10Lifetime1 = ConfirmedEmailAvailabilityValidator.field_n.readUnsignedShort((byte) -7);
               ConfirmedEmailAvailabilityValidator.field_n.position = 0;
               if (PlayerTileEntity.a(var10Lifetime1, (byte) -40)) {
-                var11 = gj.field_o.length;
+                var11 = ScoreTallyRevealPhase.field_o.length;
                 for (var12 = 0; var12 < var11; var12++) {
-                  gj.field_o[var12] = ConfirmedEmailAvailabilityValidator.field_n.readPrefixedString(93);
+                  ScoreTallyRevealPhase.field_o[var12] = ConfirmedEmailAvailabilityValidator.field_n.readPrefixedString(93);
                 }
                 jj.a(4);
                 ec.field_g = false;
@@ -373,10 +373,10 @@ final class AsyncUrlDownload implements Runnable {
               }
             }
           }
-          if (gj.field_k == kf.field_b &&
+          if (ScoreTallyRevealPhase.field_k == kf.field_b &&
             ModalDialogHost.f((byte) 60)) {
             if (FullscreenNoticeType.field_b != 255) {
-              re.field_j = ConfirmedEmailAvailabilityValidator.field_n.readString(122);
+              MainMenu.field_j = ConfirmedEmailAvailabilityValidator.field_n.readString(122);
             } else {
               var9_ref_String = ConfirmedEmailAvailabilityValidator.field_n.readNullableString(0);
               if (var9_ref_String != null) {
@@ -391,18 +391,18 @@ final class AsyncUrlDownload implements Runnable {
           if (null == oi.field_c) {
             if (ec.field_g) {
               if (30000L >= wd.d(-1322)) {
-                re.field_j = re.field_k;
+                MainMenu.field_j = MainMenu.field_k;
               } else {
-                re.field_j = MouseWheelInput.field_f;
+                MainMenu.field_j = MouseWheelInput.field_f;
               }
               ec.field_g = false;
               stackIn_64_0 = 249;
               return stackIn_64_0;
             }
             var9Lifetime3 = fe.field_j;
-            fe.field_j = gj.field_l;
+            fe.field_j = ScoreTallyRevealPhase.field_l;
             ec.field_g = true;
-            gj.field_l = var9Lifetime3;
+            ScoreTallyRevealPhase.field_l = var9Lifetime3;
           }
           stackIn_67_0 = -1;
           return stackIn_67_0;

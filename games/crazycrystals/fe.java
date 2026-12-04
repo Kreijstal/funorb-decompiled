@@ -147,7 +147,7 @@ final class fe extends ResultScenePhase {
         sc.field_i[0] = new am(RawPcmStream.createForPlaybackRate(fk.field_x[0], 100, 0));
         sc.field_i[1] = new am(RawPcmStream.createForPlaybackRate(fk.field_x[1], 100, 0));
         EditableTextField.field_B = new am(RawPcmStream.createForPlaybackRate(nk.field_j, 100, 0));
-        ua.field_a = new am(RawPcmStream.createForPlaybackRate(uk.field_i, 100, 0));
+        ua.field_a = new am(RawPcmStream.createForPlaybackRate(BallCountStep.field_i, 100, 0));
         TeleportTile.field_n = new am(RawPcmStream.createForPlaybackRate(aq.field_t, 100, 0));
         tm.field_f = new am(RawPcmStream.createForPlaybackRate(qf.field_w, 100, 0));
         for (var1_int = 0; var1_int < 4; var1_int++) {
@@ -157,8 +157,8 @@ final class fe extends ResultScenePhase {
           return;
         }
         try {
-          AccountServiceResult.field_e = new am(RawPcmStream.createForPlaybackRate(rn.field_p, 100, 0));
-          td.field_e = new am(RawPcmStream.createForPlaybackRate(ti.field_l, 100, 0));
+          AccountServiceResult.field_e = new am(RawPcmStream.createForPlaybackRate(SpiderRevealStep.field_p, 100, 0));
+          td.field_e = new am(RawPcmStream.createForPlaybackRate(SpiderCountStep.field_l, 100, 0));
           AwtRasterBuffer.field_a = new am(RawPcmStream.createForPlaybackRate(mg.field_d, 100, 0));
           dn.field_d = new am(RawPcmStream.createForPlaybackRate(ValidationStatusWidget.field_H, 100, 0));
           wp.field_b = new am(RawPcmStream.createForPlaybackRate(cf.field_f, 100, 0));
@@ -169,9 +169,9 @@ final class fe extends ResultScenePhase {
           FullscreenFocusCanvas.field_c = new am(RawPcmStream.createForPlaybackRate(MouseWheelInput.field_k, (int)(Math.random() * 11.0) + 95, 0));
           cn.field_e = new am(RawPcmStream.createForPlaybackRate(DefaultTextWidgetRenderer.field_d, 95 + (int)(Math.random() * 11.0), 0));
           jj.field_c = new am(RawPcmStream.createForPlaybackRate(an.field_s, 100, 0));
-          m.field_n = new am(RawPcmStream.createForPlaybackRate(cl.field_m, 100, 0));
+          HighscoreCategoryMenu.field_n = new am(RawPcmStream.createForPlaybackRate(ScoreModifierRevealStep.field_m, 100, 0));
           MouseInputHandler.field_d = new am(RawPcmStream.createForPlaybackRate(ModalDialog.field_z, 100, 0));
-          rb.field_g = new am(RawPcmStream.createForPlaybackRate(AccountCreationResultPanel.field_nb, 100, 0));
+          MembershipBenefitsMenu.field_g = new am(RawPcmStream.createForPlaybackRate(AccountCreationResultPanel.field_nb, 100, 0));
           ScoreModifier.field_f = new am(RawPcmStream.createForPlaybackRate(tg.field_c, 100, 0));
           DraggableWidgetContainer.field_E = new am(RawPcmStream.createForPlaybackRate(ProxyAuthenticationRequiredException.field_b, 100, 0));
           LaserHubTile.field_q = new am(RawPcmStream.createForPlaybackRate(EditableTextField.field_H, 100, 0));

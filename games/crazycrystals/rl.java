@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-abstract class rl extends oh {
+abstract class rl extends TileScoreTallyStep {
     static String field_f;
     static ResourceArchive field_i;
     static String field_g;
@@ -42,11 +42,11 @@ abstract class rl extends oh {
         }
     }
 
-    final int a(byte param0, boolean param1) {
+    final int getTallyStepDelay(byte param0, boolean param1) {
         if (param0 < -53) {
           return param1 ? 16 : 4;
         }
-        this.a((byte) 90, false);
+        this.getTallyStepDelay((byte) 90, false);
         return param1 ? 16 : 4;
     }
 
@@ -88,7 +88,7 @@ abstract class rl extends oh {
         return gp.field_a;
     }
 
-    final int a(int param0, int param1) {
+    final int getPlayerTallyItemCount(int param0, int param1) {
         if (param0 == 1843275042) {
           return q.field_a[LaserBeamTile.field_n[param1]].field_e[0];
         }

@@ -13,13 +13,13 @@ final class LevelCompleteEntrancePhase extends ResultScenePhase {
           this.updatePhase(-85);
           if (jj.field_b >= 0) {
             jj.field_b = 0;
-            return (ResultScenePhase) ((Object) new o(60, !vh.field_a ? new gj() : new sm()));
+            return (ResultScenePhase) ((Object) new o(60, !vh.field_a ? new ScoreTallyRevealPhase() : new sm()));
           }
           return (ResultScenePhase) (this);
         }
         if (jj.field_b >= 0) {
           jj.field_b = 0;
-          return (ResultScenePhase) ((Object) new o(60, !vh.field_a ? new gj() : new sm()));
+          return (ResultScenePhase) ((Object) new o(60, !vh.field_a ? new ScoreTallyRevealPhase() : new sm()));
         }
         return (ResultScenePhase) (this);
     }
@@ -30,9 +30,9 @@ final class LevelCompleteEntrancePhase extends ResultScenePhase {
     final ResultScenePhase fastForwardPhase(byte param0) {
         if (param0 != -90) {
           this.fastForwardPhase((byte) 103);
-          return (ResultScenePhase) ((Object) new gj());
+          return (ResultScenePhase) ((Object) new ScoreTallyRevealPhase());
         }
-        return (ResultScenePhase) ((Object) new gj());
+        return (ResultScenePhase) ((Object) new ScoreTallyRevealPhase());
     }
 
     public static void clearStaticReferences(int param0) {

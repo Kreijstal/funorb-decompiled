@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class um extends oh {
+abstract class um extends TileScoreTallyStep {
     static int field_f;
 
     um() {
     }
 
-    final int a(byte param0, boolean param1) {
+    final int getTallyStepDelay(byte param0, boolean param1) {
         if (param0 >= -53) {
-          this.a((byte) -63, true);
+          this.getTallyStepDelay((byte) -63, true);
           return 16;
         }
         return 16;
     }
 
-    final int a(int param0, int param1) {
+    final int getPlayerTallyItemCount(int param0, int param1) {
         if (param0 != 1843275042) {
           return -115;
         }

@@ -102,7 +102,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(IsaacRandom.field_h, param3, false, param2, qh.field_i) ? 1 : 0;
+          var5_int = this.containsPointer(IsaacRandom.field_h, param3, false, param2, ScoreModifierCountStep.field_i) ? 1 : 0;
           var6 = 125 % ((-50 - param1) / 59);
           if ((this.field_m ? 1 : 0) != var5_int) {
             stackIn_5_1 = (var5_int != 0);
@@ -364,7 +364,7 @@ class UiWidget extends IntrusiveNode {
                 if (WallTile.field_v == 0) {
                   if (gg.field_c == 0 &&
                     DisplayNameSelectionPanel.field_D != 0) {
-                    this.pointerReleased(IsaacRandom.field_h, param0, param3, qh.field_i, this, 0);
+                    this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
                     var8 = ok.field_e;
                     var6 = var8;
                     if (var8 != null) {
@@ -385,7 +385,7 @@ class UiWidget extends IntrusiveNode {
                     if (var7 == 0) {
                       if (gg.field_c == 0 &&
                         DisplayNameSelectionPanel.field_D != 0) {
-                        this.pointerReleased(IsaacRandom.field_h, param0, param3, qh.field_i, this, 0);
+                        this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
                         var9 = ok.field_e;
                         var6Lifetime1 = var9;
                         if (var9 != null) {
@@ -405,7 +405,7 @@ class UiWidget extends IntrusiveNode {
                   }
                   if (((gg.field_c == 0)) &&
                     ((DisplayNameSelectionPanel.field_D != 0))) {
-                    this.pointerReleased(IsaacRandom.field_h, param0, param3, qh.field_i, this, 0);
+                    this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
                     var11 = ok.field_e;
                     var6Lifetime2 = var11;
                     if (var11 != null) {
@@ -418,7 +418,7 @@ class UiWidget extends IntrusiveNode {
                 }
                 break regionExit1;
               }
-              this.handleWheel(1, IsaacRandom.field_h, this, qh.field_i, param0, param3, of.field_H);
+              this.handleWheel(1, IsaacRandom.field_h, this, ScoreModifierCountStep.field_i, param0, param3, of.field_H);
             }
             regionExit2: {
               if (WallTile.field_v != 0) {
@@ -434,7 +434,7 @@ class UiWidget extends IntrusiveNode {
                     if (DisplayNameSelectionPanel.field_D == 0) {
                       break regionExit1;
                     }
-                    this.pointerReleased(IsaacRandom.field_h, param0, param3, qh.field_i, this, 0);
+                    this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
                     var12 = ok.field_e;
                     if (var12 != null) {
                       if (var12.field_l instanceof WidgetDropListener) {
@@ -455,7 +455,7 @@ class UiWidget extends IntrusiveNode {
             }
             if ((gg.field_c == 0) &&
               (DisplayNameSelectionPanel.field_D != 0)) {
-              this.pointerReleased(IsaacRandom.field_h, param0, param3, qh.field_i, this, 0);
+              this.pointerReleased(IsaacRandom.field_h, param0, param3, ScoreModifierCountStep.field_i, this, 0);
               var13 = ok.field_e;
               if (var13 != null) {
                 if (var13.field_l instanceof WidgetDropListener) {

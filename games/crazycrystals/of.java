@@ -42,12 +42,12 @@ final class of extends InteractiveWidget {
         var4 = CrazyCrystals.field_B;
         try {
           wc.field_q = VorbisSample.loadByName(param2, "initialset", "level-complete").decodeAllToPcm();
-          re.field_h = VorbisSample.loadByName(param2, "initialset", "crystal1-appear").decodeAllToPcm();
+          MainMenu.field_h = VorbisSample.loadByName(param2, "initialset", "crystal1-appear").decodeAllToPcm();
           jj.field_a = VorbisSample.loadByName(param2, "initialset", "crystal2-appear").decodeAllToPcm();
           TeleportTile.field_p = VorbisSample.loadByName(param2, "initialset", "bomb-appear").decodeAllToPcm();
           lp.field_b = VorbisSample.loadByName(param2, "initialset", "ball-appear").decodeAllToPcm();
-          ti.field_m = VorbisSample.loadByName(param2, "initialset", "key-appear").decodeAllToPcm();
-          ad.field_k = VorbisSample.loadByName(param2, "initialset", "spider-appear").decodeAllToPcm();
+          SpiderCountStep.field_m = VorbisSample.loadByName(param2, "initialset", "key-appear").decodeAllToPcm();
+          SecondCrystalCountStep.field_k = VorbisSample.loadByName(param2, "initialset", "spider-appear").decodeAllToPcm();
           for (var3_int = 0; var3_int < 7; var3_int++) {
             d.field_b[var3_int] = VorbisSample.loadByName(param2, "initialset", "bonus" + var3_int + "-appear").decodeAllToPcm();
           }
@@ -110,7 +110,7 @@ final class of extends InteractiveWidget {
         if (param0 != 0) {
           return true;
         }
-        stackIn_6_0 = (oi.field_c != null) && (gj.field_k == LevelCompleteEntrancePhase.field_h);
+        stackIn_6_0 = (oi.field_c != null) && (ScoreTallyRevealPhase.field_k == LevelCompleteEntrancePhase.field_h);
         return stackIn_6_0;
     }
 

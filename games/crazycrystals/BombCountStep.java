@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gd extends qc {
+final class BombCountStep extends qc {
     private int field_j;
     private int field_k;
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
         aj stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -35,19 +35,19 @@ final class gd extends qc {
         }
     }
 
-    final int a(byte param0, boolean param1) {
+    final int getTallyStepDelay(byte param0, boolean param1) {
         if (param0 <= -53) {
-          return !param1 ? super.a((byte) -105, param1) : 24;
+          return !param1 ? super.getTallyStepDelay((byte) -105, param1) : 24;
         }
         this.field_k = -26;
-        return !param1 ? super.a((byte) -105, param1) : 24;
+        return !param1 ? super.getTallyStepDelay((byte) -105, param1) : 24;
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
         pd.field_g[param1] = pd.field_g[param1] + param2 * 1;
         if (!param0) {
-          ta var6 = (ta) null;
-          this.a(false, -91, -128, -80, (ta) null);
+          AnimatedScoreTallyPhase var6 = (AnimatedScoreTallyPhase) null;
+          this.createTallyDisplayTile(false, -91, -128, -80, (AnimatedScoreTallyPhase) null);
         }
     }
 
@@ -63,7 +63,7 @@ final class gd extends qc {
         try {
           if (param0 != 127) {
             var3 = (CharSequence) null;
-            gd.a((byte) 51, (CharSequence) null);
+            BombCountStep.a((byte) 51, (CharSequence) null);
           }
           var2 = DiskCacheWorker.decodeBase37DisplayName(37, StandardContentDialog.encodeBase37AccountName((byte) 95, param1));
           if (var2 == null) {
@@ -144,7 +144,7 @@ final class gd extends qc {
         }
     }
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         TextLayout.field_d.playSampleWithPan(MouseWheelInput.field_k, (int)(Math.random() * 11.0) + 95, 12 * (KeyTile.field_m * this.field_j), this.field_k / this.field_j);
         int var2 = 14 / ((param0 - 29) / 42);
         this.field_j = 0;
@@ -158,14 +158,14 @@ final class gd extends qc {
         return RegistrationAgreementPane.field_E == null ? DialogMessagePane.field_D : (java.awt.Canvas) ((Object) RegistrationAgreementPane.field_E);
     }
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 >= -127) {
-          return (pb) null;
+          return (ScoreTallyStep) null;
         }
-        return (pb) ((Object) new uk());
+        return (ScoreTallyStep) ((Object) new BallCountStep());
     }
 
-    gd() {
+    BombCountStep() {
         this.field_k = 0;
         this.field_j = 0;
     }

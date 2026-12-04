@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class fb {
+abstract class PlayerTileAnimation {
     static String field_e;
     static String field_b;
     static String field_d;
@@ -16,7 +16,7 @@ abstract class fb {
           field_c = null;
           return;
         }
-        fb.clearStaticReferences((byte) -54);
+        PlayerTileAnimation.clearStaticReferences((byte) -54);
         field_d = null;
         field_e = null;
         field_c = null;
@@ -68,11 +68,11 @@ abstract class fb {
         }
     }
 
-    abstract void a(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6);
+    abstract void drawPlayerAnimation(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6);
 
-    abstract fb a(int param0);
+    abstract PlayerTileAnimation advancePlayerAnimation(int param0);
 
-    fb(PlayerTileEntity param0) {
+    PlayerTileAnimation(PlayerTileEntity param0) {
         try {
           this.field_a = param0;
         } catch (RuntimeException runtimeException) {

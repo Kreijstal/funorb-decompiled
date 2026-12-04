@@ -161,7 +161,7 @@ class RichTextWidget extends InteractiveWidget {
           this.field_D = null;
           int var5_int = 37 / ((param1 + 50) / 59);
           if (this.field_m) {
-            var6 = -this.field_r - param3 + qh.field_i;
+            var6 = -this.field_r - param3 + ScoreModifierCountStep.field_i;
             var7 = -param2 + (IsaacRandom.field_h - this.field_j);
             this.field_D = this.findHotspotAt(var7, var6, 3);
           }

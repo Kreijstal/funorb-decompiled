@@ -20,7 +20,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (BoundedRandomAccessFile.field_h == this &&
             !kf.field_g) {
-            tc.field_j = 0L;
+            FirstCrystalRevealStep.field_j = 0L;
             return;
           }
           return;
@@ -90,7 +90,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (StickyBall.a((CharSequence) ((Object) var4), (byte) -123) &&
-                        !(ti.a(100, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(SpiderCountStep.a(100, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage(0, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -153,8 +153,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 MouseWheelInput.field_h = sn.a(27801);
                 do {
                   boolean decompiledFrameRemainder0 = true;
-                  if (0L != tc.field_j) {
-                    stackIn_100_0 = compareLongs(tc.field_j, lo.correctedCurrentTimeMillis((byte) -120));
+                  if (0L != FirstCrystalRevealStep.field_j) {
+                    stackIn_100_0 = compareLongs(FirstCrystalRevealStep.field_j, lo.correctedCurrentTimeMillis((byte) -120));
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_100_0 <= 0)) {
@@ -519,7 +519,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           return;
         }
         try {
-          tc.field_j = lo.correctedCurrentTimeMillis((byte) 119);
+          FirstCrystalRevealStep.field_j = lo.correctedCurrentTimeMillis((byte) 119);
           fh.sleepMillis(true, 5000L);
           rd.field_g = null;
           this.shutdownApplet(false, false);
@@ -603,7 +603,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (this == BoundedRandomAccessFile.field_h &&
             !kf.field_g) {
-            tc.field_j = lo.correctedCurrentTimeMillis((byte) -9) + 4000L;
+            FirstCrystalRevealStep.field_j = lo.correctedCurrentTimeMillis((byte) -9) + 4000L;
             return;
           }
           return;

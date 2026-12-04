@@ -18,7 +18,7 @@ final class qo extends el {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
+    final void drawPlayerAnimation(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
         param5 = param5 + param1;
         param6 = param6 + param2;
         if (!param4) {
@@ -28,7 +28,7 @@ final class qo extends el {
         param2 = param2 * this.field_n / 48;
         if (param3 < -59) {
           param1 = param1 * this.field_n / 48;
-          super.a(param0, param1, param2, (byte) -84, param4, param5 - param1, param6 - param2);
+          super.drawPlayerAnimation(param0, param1, param2, (byte) -84, param4, param5 - param1, param6 - param2);
           return;
         }
     }
@@ -41,12 +41,12 @@ final class qo extends el {
         field_o = null;
     }
 
-    final fb a(int param0) {
-        fb discarded$0 = super.a(-103);
+    final PlayerTileAnimation advancePlayerAnimation(int param0) {
+        PlayerTileAnimation discarded$0 = super.advancePlayerAnimation(-103);
         int var2 = 14 % ((param0 - 36) / 62);
-        if (this.field_a.field_B < fg.field_j[this.field_a.field_w] << MenuOverlay.field_c[this.field_a.field_w]) {
+        if (this.field_a.field_B < KeyRevealStep.field_j[this.field_a.field_w] << MenuOverlay.field_c[this.field_a.field_w]) {
           this.field_j.field_E = this.field_j.field_E + 1;
-          return (fb) (this);
+          return (PlayerTileAnimation) (this);
         }
         this.field_n = this.field_n - 1;
         if (this.field_n == 0) {
@@ -54,7 +54,7 @@ final class qo extends el {
           return null;
         }
         this.field_j.field_E = this.field_j.field_E + 1;
-        return (fb) (this);
+        return (PlayerTileAnimation) (this);
     }
 
     qo(PlayerTileEntity param0, Spider param1) {

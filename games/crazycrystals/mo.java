@@ -13,7 +13,7 @@ final class mo extends IntrusiveNode {
 
     final static void a(byte param0) {
         String var2 = (String) null;
-        da.a(dg.field_a, 114, (String) null);
+        LevelSelectionMenu.a(dg.field_a, 114, (String) null);
         if (param0 >= -53) {
           field_l = 108;
         }

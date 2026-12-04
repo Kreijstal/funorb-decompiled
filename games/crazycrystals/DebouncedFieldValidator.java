@@ -32,7 +32,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if ((this.field_b + 350L) <= lo.correctedCurrentTimeMillis((byte) 84)) {
           return this.evaluateValidationStatus(51);
         }
-        return ta.field_h;
+        return AnimatedScoreTallyPhase.field_h;
     }
 
     public final void recordInputChange(byte param0) {

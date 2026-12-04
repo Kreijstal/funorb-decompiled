@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class em extends fb {
+final class em extends PlayerTileAnimation {
     static String field_g;
     private int[] field_o;
     private int field_j;
@@ -33,7 +33,7 @@ final class em extends fb {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
+    final void drawPlayerAnimation(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
         int var8;
         int var9;
         var9 = CrazyCrystals.field_B;
@@ -125,7 +125,7 @@ final class em extends fb {
         field_m = (RgbSprite) null;
     }
 
-    final fb a(int param0) {
+    final PlayerTileAnimation advancePlayerAnimation(int param0) {
         int var2 = 0;
         int var2Lifetime1;
         this.field_h = this.field_h - 1;
@@ -133,18 +133,18 @@ final class em extends fb {
           var2 = 18 / ((param0 - 36) / 62);
           this.field_l = 0.5 <= Math.random() ? true : false;
           this.field_n = 0.5 <= Math.random() ? true : false;
-          return (fb) (this);
+          return (PlayerTileAnimation) (this);
         }
         this.field_j = this.field_j + 1;
         if (this.field_j >= 3) {
           ValidationStatusWidget.field_M.a(128, this.field_a.field_o * this.field_a.field_m + 12 * this.field_a.field_A, this.field_a.field_s * this.field_a.field_m + this.field_a.field_t * 12, 0, (byte) -111);
-          return (fb) ((Object) new jk(this.field_a));
+          return (PlayerTileAnimation) ((Object) new jk(this.field_a));
         }
         this.field_h = this.field_o[this.field_j];
         var2Lifetime1 = 18 / ((param0 - 36) / 62);
         this.field_l = 0.5 <= Math.random() ? true : false;
         this.field_n = 0.5 <= Math.random() ? true : false;
-        return (fb) (this);
+        return (PlayerTileAnimation) (this);
     }
 
     em(PlayerTileEntity param0) {

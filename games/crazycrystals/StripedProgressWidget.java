@@ -308,7 +308,7 @@ final class StripedProgressWidget extends UiWidget {
             if (uo.field_o != 2) {
               if (uo.field_o == 3) {
                 WhirlpoolHasher.a(lp.field_c, var4, 5, (byte) 102, 5);
-                WhirlpoolHasher.a(cl.field_i, var4, 10, (byte) -67, 10);
+                WhirlpoolHasher.a(ScoreModifierRevealStep.field_i, var4, 10, (byte) -67, 10);
                 WhirlpoolHasher.a(EmailValidationError.field_b, var4, 13, (byte) 101, 13);
                 WhirlpoolHasher.a(hm.field_a, var4, 19, (byte) -57, 19);
               } else {
@@ -321,7 +321,7 @@ final class StripedProgressWidget extends UiWidget {
               }
             } else {
               WhirlpoolHasher.a(vp.field_g, var4, 2, (byte) -94, 1);
-              WhirlpoolHasher.a(rb.field_i, var4, 2, (byte) -67, 5);
+              WhirlpoolHasher.a(MembershipBenefitsMenu.field_i, var4, 2, (byte) -67, 5);
               WhirlpoolHasher.a(FrameTimer.field_c, var4, 12, (byte) 97, 12);
               WhirlpoolHasher.a(fp.field_f, var4, 19, (byte) -38, 19);
               WhirlpoolHasher.a(TeleportTile.field_q, var4, 24, (byte) 122, 24);
@@ -330,7 +330,7 @@ final class StripedProgressWidget extends UiWidget {
           }
         } else {
           WhirlpoolHasher.a(ao.field_d, var4, 3, (byte) -115, 3);
-          WhirlpoolHasher.a(m.field_m, var4, 6, (byte) -38, 6);
+          WhirlpoolHasher.a(HighscoreCategoryMenu.field_m, var4, 6, (byte) -38, 6);
           WhirlpoolHasher.a(TextLayout.field_f, var4, 9, (byte) -63, 9);
           WhirlpoolHasher.a(cm.field_c, var4, 14, (byte) 86, 14);
         }

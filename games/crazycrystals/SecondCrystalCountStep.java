@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ad extends um {
+final class SecondCrystalCountStep extends um {
     static RgbSprite field_h;
     static String field_j;
     private int field_g;
     static PcmSample field_k;
     private int field_i;
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         int var2 = 57 / ((29 - param0) / 42);
         TextLayout.field_d.playSampleWithPan(StandardContentDialog.field_cb, 100, 48 * (KeyTile.field_m * this.field_i), this.field_g / this.field_i);
         this.field_i = 0;
@@ -24,24 +24,24 @@ final class ad extends um {
         }
     }
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 >= -127) {
-          this.b((byte) 105);
-          return (pb) ((Object) new eq());
+          this.nextTallyStep((byte) 105);
+          return (ScoreTallyStep) ((Object) new FirstCrystalCountStep());
         }
-        return (pb) ((Object) new eq());
+        return (ScoreTallyStep) ((Object) new FirstCrystalCountStep());
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
         if (param0) {
           pd.field_g[param1] = pd.field_g[param1] + param2 * 100;
           return;
         }
-        this.a(true, 97, 64, -58);
+        this.applyRemainingTallyPoints(true, 97, 64, -58);
         pd.field_g[param1] = pd.field_g[param1] + param2 * 100;
     }
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
         PuzzleTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -71,7 +71,7 @@ final class ad extends um {
         }
     }
 
-    ad() {
+    SecondCrystalCountStep() {
         this.field_g = 0;
         this.field_i = 0;
     }

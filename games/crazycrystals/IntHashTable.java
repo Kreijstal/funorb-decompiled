@@ -183,7 +183,7 @@ final class IntHashTable {
             field_d = -9;
           }
           if (gm.a(param3, param2, true, param1)) {
-            return ql.d(-128);
+            return ScoreTallyCountPhase.d(-128);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

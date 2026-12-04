@@ -3,14 +3,14 @@
  */
 import java.util.*;
 
-final class ul extends um {
+final class SecondCrystalRevealStep extends um {
     private int field_h;
     private int field_i;
     static mk field_j;
     static int field_g;
     static vm field_k;
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
         CrystalTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -19,7 +19,7 @@ final class ul extends um {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0) {
-            ul.clearStaticReferences(true);
+            SecondCrystalRevealStep.clearStaticReferences(true);
           }
           this.field_i = this.field_i + 1;
           this.field_h = this.field_h + param3;
@@ -61,7 +61,7 @@ final class ul extends um {
           if (param3 >= 18) {
             return;
           }
-          ul.a((LaserTraceCursor) null, true, (PuzzleTile[][]) null, (byte) 24);
+          SecondCrystalRevealStep.a((LaserTraceCursor) null, true, (PuzzleTile[][]) null, (byte) 24);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -83,7 +83,7 @@ final class ul extends um {
         }
     }
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         TextLayout.field_d.playSampleWithPan(jj.field_a, 100, this.field_i * (48 * KeyTile.field_m), this.field_h / this.field_i);
         int var2 = -101 % ((29 - param0) / 42);
         this.field_i = 0;
@@ -92,7 +92,7 @@ final class ul extends um {
 
     final static boolean a(boolean param0) {
         if (!param0) {
-          ul.clearStaticReferences(false);
+          SecondCrystalRevealStep.clearStaticReferences(false);
           if (ModalDialogHost.field_z[0 >= mo.field_l ? 1 : 2] == null) {
             return false;
           }
@@ -119,17 +119,17 @@ final class ul extends um {
         return false;
     }
 
-    ul() {
+    SecondCrystalRevealStep() {
         this.field_h = 0;
         this.field_i = 0;
     }
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 > -127) {
           this.field_h = 60;
-          return (pb) ((Object) new tc());
+          return (ScoreTallyStep) ((Object) new FirstCrystalRevealStep());
         }
-        return (pb) ((Object) new tc());
+        return (ScoreTallyStep) ((Object) new FirstCrystalRevealStep());
     }
 
     public static void clearStaticReferences(boolean param0) {

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nl extends fb {
+final class nl extends PlayerTileAnimation {
     static String field_g;
     private int field_j;
     private int field_i;
     static RgbSprite[] field_f;
     private HoleTile field_h;
 
-    final void a(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
+    final void drawPlayerAnimation(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
         int var15 = 0;
         int stackIn_9_0 = 0;
         int stackIn_12_0 = 0;
@@ -83,7 +83,7 @@ final class nl extends fb {
         field_g = null;
     }
 
-    final fb a(int param0) {
+    final PlayerTileAnimation advancePlayerAnimation(int param0) {
         this.field_i = this.field_i + 1;
         if (this.field_i == 24) {
           SecondaryNodeDeque.field_d.a(96, 12 * this.field_a.field_A, this.field_a.field_t * 12, 0, (byte) -111);
@@ -92,7 +92,7 @@ final class nl extends fb {
           this.field_h.field_j = (PositionedTileEntity) ((Object) this.field_a);
         }
         if (this.field_i < 72) {
-          return (fb) (this);
+          return (PlayerTileAnimation) (this);
         }
         int var2 = 116 / ((param0 - 36) / 62);
         this.field_h.field_j = null;

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class rd extends oh {
+abstract class rd extends TileScoreTallyStep {
     static boolean field_h;
     static PcmSample field_i;
     static PlatformTaskDispatcher field_g;
     static int field_f;
 
-    final int a(int param0, int param1) {
+    final int getPlayerTallyItemCount(int param0, int param1) {
         if (param0 == 1843275042) {
           return q.field_a[LaserBeamTile.field_n[param1]].field_d;
         }
@@ -57,7 +57,7 @@ abstract class rd extends oh {
           var5 = 0;
           while (true) {
             if (var4.length <= var5) {
-              stackIn_20_0 = uk.a((byte) 46, var3[var3.length - 1]);
+              stackIn_20_0 = BallCountStep.a((byte) 46, var3[var3.length - 1]);
               return stackIn_20_0;
             }
             var6 = var4[var5];
@@ -94,7 +94,7 @@ abstract class rd extends oh {
         field_g = null;
     }
 
-    final int a(byte param0, boolean param1) {
+    final int getTallyStepDelay(byte param0, boolean param1) {
         if (param0 > -53) {
           return 1;
         }

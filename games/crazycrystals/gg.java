@@ -22,8 +22,8 @@ final class gg {
         return var1Lifetime1;
     }
 
-    final static fb a(PlayerTileEntity param0, byte param1, PuzzleTile param2, PuzzleTile[][] param3) {
-        fb stackIn_2_0 = null;
+    final static PlayerTileAnimation a(PlayerTileEntity param0, byte param1, PuzzleTile param2, PuzzleTile[][] param3) {
+        PlayerTileAnimation stackIn_2_0 = null;
         nl stackIn_6_0 = null;
         qo stackIn_9_0 = null;
         uo stackIn_12_0 = null;
@@ -41,37 +41,37 @@ final class gg {
         RuntimeException var4 = null;
         try {
           if (param1 <= 115) {
-            stackIn_2_0 = (fb) null;
+            stackIn_2_0 = (PlayerTileAnimation) null;
             return stackIn_2_0;
           }
           if (param2 instanceof qf) {
             vl.field_f.a(128, 12 * param0.field_A + param0.field_o * param0.field_m, 12 * param0.field_t + param0.field_s * param0.field_m, 0, (byte) -111);
             stackIn_20_0 = new el(param0, 20);
-            return (fb) ((Object) stackIn_20_0);
+            return (PlayerTileAnimation) ((Object) stackIn_20_0);
           }
           if (param2 instanceof HoleTile) {
             stackIn_6_0 = new nl(param0, param3);
-            return (fb) ((Object) stackIn_6_0);
+            return (PlayerTileAnimation) ((Object) stackIn_6_0);
           }
           if (param2 instanceof Spider) {
             SocketConnector.field_a.a(128, param0.field_m * param0.field_o + 12 * param0.field_A, param0.field_m * param0.field_s + param0.field_t * 12, 0, (byte) -111);
             stackIn_9_0 = new qo(param0, (Spider) (param2));
-            return (fb) ((Object) stackIn_9_0);
+            return (PlayerTileAnimation) ((Object) stackIn_9_0);
           }
           if (param2 instanceof ig) {
             CrystalTile.field_p.a(128, 12 * param0.field_A + param0.field_m * param0.field_o, param0.field_t * 12 + param0.field_m * param0.field_s, 0, (byte) -111);
             stackIn_12_0 = new uo(param0);
-            return (fb) ((Object) stackIn_12_0);
+            return (PlayerTileAnimation) ((Object) stackIn_12_0);
           }
           if (!(param2 instanceof StickyBall) &&
             !(param2 instanceof BouncyBall)) {
             ec.field_k.a(128, param0.field_m * param0.field_o + param0.field_A * 12, param0.field_s * param0.field_m + 12 * param0.field_t, 0, (byte) -111);
             stackIn_16_0 = new jk(param0);
-            return (fb) ((Object) stackIn_16_0);
+            return (PlayerTileAnimation) ((Object) stackIn_16_0);
           }
           AccountCreationResultPanel.field_mb.a(128, param0.field_o * param0.field_m + param0.field_A * 12, param0.field_s * param0.field_m + param0.field_t * 12, 0, (byte) -111);
           stackIn_18_0 = new em(param0);
-          return (fb) ((Object) stackIn_18_0);
+          return (PlayerTileAnimation) ((Object) stackIn_18_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var4 = decompiledCaughtException;

@@ -72,7 +72,7 @@ final class Bzip2State {
             return false;
           }
           for (var3_int = 0; param2.length() > var3_int; var3_int++) {
-            if (!oh.a(param2.charAt(var3_int), (byte) 108)) {
+            if (!TileScoreTallyStep.a(param2.charAt(var3_int), (byte) 108)) {
               return false;
             }
           }

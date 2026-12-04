@@ -23,10 +23,10 @@ final class rk {
           if (uo.field_i != null) {
             uo.field_i.field_L.setNameSuggestions(args, 0);
           }
-          if (oh.field_d == null) {
+          if (TileScoreTallyStep.field_d == null) {
             return;
           }
-          oh.field_d.field_A.setNameSuggestions(args, 0);
+          TileScoreTallyStep.field_d.field_A.setNameSuggestions(args, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

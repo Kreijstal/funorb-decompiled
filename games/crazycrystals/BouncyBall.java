@@ -60,7 +60,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            m.field_n.a(256, 12 * param4, 12 * param1, 60, (byte) -111);
+            HighscoreCategoryMenu.field_n.a(256, 12 * param4, 12 * param1, 60, (byte) -111);
             this.field_D = false;
             ((MirrorTile) (var8)).field_p = null;
             fn.field_j = fn.field_j + 1;
@@ -91,7 +91,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         if (param0 != 26500) {
           field_F = (BitmapFont) null;
         }
-        return new rh(ac.c(61), SecondaryIntrusiveDeque.a((byte) -102));
+        return new rh(BallRevealStep.c(61), SecondaryIntrusiveDeque.a((byte) -102));
     }
 
     private final void b(int param0, boolean param1, int param2, int param3, int param4, int param5) {
@@ -416,7 +416,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           if (param0 != 23525) {
             BouncyBall.j(58);
           }
-          stackIn_3_0 = PacketBuffer.a(rb.field_e, param1, new BouncyBall(new FloorTile(-1), 0, 0), (byte) -83, fl.field_f);
+          stackIn_3_0 = PacketBuffer.a(MembershipBenefitsMenu.field_e, param1, new BouncyBall(new FloorTile(-1), 0, 0), (byte) -83, fl.field_f);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -551,7 +551,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         Object var4 = null;
         RuntimeException var4_ref = null;
         try {
-          rn.field_q = param0;
+          SpiderRevealStep.field_q = param0;
           if (param1 != 12) {
             field_B = -26;
           }
@@ -643,12 +643,12 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         stackIn_4_0 = param0;
         stackIn_5_1 = (!(0.0 < 4.0 * (double)var14 - var15 * 13.856406460551018)) ? 0 : 1;
         if ((stackIn_4_0 ? 1 : 0) == stackIn_5_1) {
-          SoftwareRasterizer.addRadialGlow(var10 - var17, var18 + (var11 + param5 * (int)((double)param7 * 8.0)), param4 << 1, 15, rn.field_j);
+          SoftwareRasterizer.addRadialGlow(var10 - var17, var18 + (var11 + param5 * (int)((double)param7 * 8.0)), param4 << 1, 15, SpiderRevealStep.field_j);
         }
         stackIn_11_0 = (var15 * 13.856406460551018 + 4.0 * (double)var14 > 0.0) ? 0 : 1;
         stackIn_14_1 = (param0) ? 0 : 1;
         if (stackIn_11_0 == stackIn_14_1) {
-          SoftwareRasterizer.addRadialGlow(var10 + var17, var11 - var18 + (int)((double)param7 * 8.0) * param5, param4 << 1, 15, rn.field_j);
+          SoftwareRasterizer.addRadialGlow(var10 + var17, var11 - var18 + (int)((double)param7 * 8.0) * param5, param4 << 1, 15, SpiderRevealStep.field_j);
         }
         return;
     }
@@ -808,12 +808,12 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         stackIn_5_0 = (!(0.0 < -(var16 * 11.313708498984761) + 5.656854249492381 * var14)) ? 0 : 1;
         stackIn_8_1 = (param0) ? 0 : 1;
         if (stackIn_5_0 != stackIn_8_1) {
-          SoftwareRasterizer.addRadialGlow(param3 * var18 + var10, var11 - var19, param1 << 1, 15, rn.field_j);
+          SoftwareRasterizer.addRadialGlow(param3 * var18 + var10, var11 - var19, param1 << 1, 15, SpiderRevealStep.field_j);
         }
         stackIn_13_0 = (!(5.656854249492381 * var14 - 11.313708498984761 * var16 < 0.0)) ? 0 : 1;
         stackIn_16_1 = (param0) ? 0 : 1;
         if (stackIn_13_0 != stackIn_16_1) {
-          SoftwareRasterizer.addRadialGlow(var10 + param3 * var18, var11 + var19, param1 << 1, 15, rn.field_j);
+          SoftwareRasterizer.addRadialGlow(var10 + param3 * var18, var11 + var19, param1 << 1, 15, SpiderRevealStep.field_j);
         }
     }
 
@@ -864,12 +864,12 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           cn.field_e = null;
           jj.field_c.a((byte) -30);
           jj.field_c = null;
-          m.field_n.a((byte) -32);
-          m.field_n = null;
+          HighscoreCategoryMenu.field_n.a((byte) -32);
+          HighscoreCategoryMenu.field_n = null;
           MouseInputHandler.field_d.a((byte) -14);
           MouseInputHandler.field_d = null;
-          rb.field_g.a((byte) -75);
-          rb.field_g = null;
+          MembershipBenefitsMenu.field_g.a((byte) -75);
+          MembershipBenefitsMenu.field_g = null;
           ScoreModifier.field_f.a((byte) -29);
           ScoreModifier.field_f = null;
           DraggableWidgetContainer.field_E.a((byte) -42);
@@ -880,7 +880,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           LoginPanel.field_N.a((byte) -16);
           fp.field_c.a((byte) -84);
           aa.field_a.a((byte) -94);
-          mn.b(false);
+          KeyCountStep.b(false);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "gh.GC(" + param0 + ')');
         }
@@ -890,8 +890,8 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         if (null != SectorCacheStore.field_a) {
           SectorCacheStore.field_a.closeDialog((byte) -45);
         }
-        oh.field_d = new DisplayNameSelectionPanel();
-        MouseWheelInput.field_d.replaceContent((UiWidget) (oh.field_d), (byte) -50);
+        TileScoreTallyStep.field_d = new DisplayNameSelectionPanel();
+        MouseWheelInput.field_d.replaceContent((UiWidget) (TileScoreTallyStep.field_d), (byte) -50);
         if (param0 != -10) {
           field_F = (BitmapFont) null;
         }

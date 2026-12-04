@@ -32,7 +32,7 @@ final class TextLineMetrics {
         if (param0 != 78) {
           return false;
         }
-        return qh.field_f;
+        return ScoreModifierCountStep.field_f;
     }
 
     public static void resetStaticState(int param0) {

@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ac extends nf {
+final class BallRevealStep extends nf {
     private int field_h;
     static RgbSprite field_j;
     private int field_i;
     static String field_k;
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
         PuzzleTile stackIn_2_0 = null;
         Object stackIn_6_0 = null;
@@ -92,11 +92,11 @@ final class ac extends nf {
         }
     }
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 >= -127) {
-          return (pb) null;
+          return (ScoreTallyStep) null;
         }
-        return (pb) ((Object) new fg());
+        return (ScoreTallyStep) ((Object) new KeyRevealStep());
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -121,14 +121,14 @@ final class ac extends nf {
         return DialogMessagePane.field_G;
     }
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         TextLayout.field_d.playSampleWithPan(lp.field_b, 100, this.field_h * 48 * KeyTile.field_m, this.field_i / this.field_h);
         this.field_i = 0;
         this.field_h = 0;
         int var2 = -33 % ((29 - param0) / 42);
     }
 
-    ac() {
+    BallRevealStep() {
         this.field_i = 0;
         this.field_h = 0;
     }

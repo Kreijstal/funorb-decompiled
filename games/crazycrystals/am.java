@@ -159,7 +159,7 @@ final class am {
           kf.field_c = CachedArchiveSource.field_m.field_n / 2 - CachedArchiveSource.field_m.field_v;
           var3_int = -30 + CachedArchiveSource.field_m.field_o;
           var4 = CachedArchiveSource.field_m.field_o;
-          if (ul.field_g != 0) {
+          if (SecondCrystalRevealStep.field_g != 0) {
             if (o.field_h.equals("top")) {
               var3_int = 0;
               var4 = 30;
@@ -295,9 +295,9 @@ final class am {
               var6_int = 1;
             }
           }
-          var7Lifetime1 = qh.field_o.size();
+          var7Lifetime1 = ScoreModifierCountStep.field_o.size();
           for (var8Lifetime1 = 0; var7Lifetime1 > var8Lifetime1; var8Lifetime1++) {
-            var9_ref_fq = (PlayerTileEntity) (qh.field_o.elementAt(var8Lifetime1));
+            var9_ref_fq = (PlayerTileEntity) (ScoreModifierCountStep.field_o.elementAt(var8Lifetime1));
             var10 = 12 * var9_ref_fq.field_A + var9_ref_fq.field_o * var9_ref_fq.field_m;
             var11 = var9_ref_fq.field_m * var9_ref_fq.field_s + 12 * var9_ref_fq.field_t;
             this.a(param3, param1, var10, param0, param2, param4 ^ 17, var11);

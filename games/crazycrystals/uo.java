@@ -11,7 +11,7 @@ final class uo extends el {
     private boolean field_p;
     static AccountRegistrationPanel field_i;
 
-    final void a(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
+    final void drawPlayerAnimation(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
         int var8;
         int var9;
         int var10;
@@ -62,7 +62,7 @@ final class uo extends el {
           SoftwareRasterizer.setClip(0, 0, 480, 480);
           this.field_p = true;
           if (param3 > -59) {
-            this.a(true, -118, 73, (byte) -80, true, 50, -86);
+            this.drawPlayerAnimation(true, -118, 73, (byte) -80, true, 50, -86);
           }
           for (var12 = 0; var12 < 8; var12++) {
             var13 = -var12 + (-1 + (this.field_j >> 1)) << 1;
@@ -95,7 +95,7 @@ final class uo extends el {
         if (!param4) {
           this.field_p = true;
           if (param3 > -59) {
-            this.a(true, -118, 73, (byte) -80, true, 50, -86);
+            this.drawPlayerAnimation(true, -118, 73, (byte) -80, true, 50, -86);
           }
           for (var12Lifetime1 = 0; var12Lifetime1 < 8; var12Lifetime1++) {
             var13Lifetime1 = -var12Lifetime1 + (-1 + (this.field_j >> 1)) << 1;
@@ -176,7 +176,7 @@ final class uo extends el {
           SoftwareRasterizer.setClip(var8, var9, var10, var11);
           return;
         }
-        this.a(true, -118, 73, (byte) -80, true, 50, -86);
+        this.drawPlayerAnimation(true, -118, 73, (byte) -80, true, 50, -86);
         var12Lifetime3 = 0;
         while (true) {
           if (var12Lifetime3 >= 8) {
@@ -228,12 +228,12 @@ final class uo extends el {
         return;
     }
 
-    final fb a(int param0) {
+    final PlayerTileAnimation advancePlayerAnimation(int param0) {
         int var2 = -48 / ((36 - param0) / 62);
-        fb discarded$0 = super.a(99);
+        PlayerTileAnimation discarded$0 = super.advancePlayerAnimation(99);
         this.field_j = this.field_j + 1;
         if (!this.field_p) {
-          return (fb) (this);
+          return (PlayerTileAnimation) (this);
         }
         return null;
     }

@@ -251,7 +251,7 @@ class EditableTextField extends InteractiveWidget {
           if (!(this.field_i instanceof TextWidgetRenderer)) {
             return false;
           }
-          var8_int = ((TextWidgetRenderer) ((Object) this.field_i)).findTextOffsetAtScreenPosition(qh.field_i, 58, IsaacRandom.field_h, param4, param0, (UiWidget) (this));
+          var8_int = ((TextWidgetRenderer) ((Object) this.field_i)).findTextOffsetAtScreenPosition(ScoreModifierCountStep.field_i, 58, IsaacRandom.field_h, param4, param0, (UiWidget) (this));
           if (-1 == var8_int) {
             stackIn_6_1 = 0;
           } else {
@@ -484,7 +484,7 @@ class EditableTextField extends InteractiveWidget {
           if (this.field_s == 1) {
             if (this.field_i instanceof TextWidgetRenderer) {
               var7 = (TextWidgetRenderer) ((Object) this.field_i);
-              var6 = var7.findTextOffsetAtScreenPosition(qh.field_i, 108, IsaacRandom.field_h, param2, param3, (UiWidget) (this));
+              var6 = var7.findTextOffsetAtScreenPosition(ScoreModifierCountStep.field_i, 108, IsaacRandom.field_h, param2, param3, (UiWidget) (this));
               if (var6 != -1) {
                 if (this.field_M && this.field_O > var6 &&
                   var6 > this.field_D) {

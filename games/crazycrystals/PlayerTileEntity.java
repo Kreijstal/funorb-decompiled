@@ -4,7 +4,7 @@
 import java.io.*;
 
 final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
-    fb field_I;
+    PlayerTileAnimation field_I;
     private int field_v;
     private transient int field_E;
     int field_u;
@@ -371,7 +371,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             if (null == ModalDialog.field_D) {
               q.field_a[this.field_u].field_h = true;
             }
-            qh.field_o.addElement(this);
+            ScoreModifierCountStep.field_o.addElement(this);
             var6_intLifetime1 = 1;
             for (var7Lifetime1 = 0; var7Lifetime1 < 3; var7Lifetime1++) {
               if (oe.field_a[var7Lifetime1] == null) {
@@ -418,7 +418,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             this.h(-62).drawGrayModulatedScaled(param1, -param3 + param4, param2 * 2, param3 * 3, LevelCompleteEntrancePhase.field_f[this.field_u]);
           }
         } else {
-          this.field_I.a(false, param2, param3, (byte) -107, false, param1, param4);
+          this.field_I.drawPlayerAnimation(false, param2, param3, (byte) -107, false, param1, param4);
         }
         if (param5 != 4261) {
           this.drawPositionedEntity(false, -26, -116, 104, 89, -124);
@@ -813,7 +813,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             return;
           }
           if (this.field_I != null) {
-            this.field_I = this.field_I.a(124);
+            this.field_I = this.field_I.advancePlayerAnimation(124);
             if (this.field_I != null) {
               return;
             }
@@ -829,7 +829,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
             } else {
               param2[param0][param3] = this.field_l;
             }
-            qh.field_o.removeElement(this);
+            ScoreModifierCountStep.field_o.removeElement(this);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1061,7 +1061,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
     }
 
     final void a(int param0, int param1, int param2, int param3, boolean param4) {
-        this.field_I.a(param4, param2, param0, (byte) -126, false, param1, param3);
+        this.field_I.drawPlayerAnimation(param4, param2, param0, (byte) -126, false, param1, param3);
     }
 
     final boolean i(int param0) {
@@ -1071,7 +1071,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
           }
           this.field_B = this.field_B + 1;
           if (this.field_B >= bp.field_c[this.field_w] << MenuOverlay.field_c[this.field_w]) {
-            this.field_B = fg.field_j[this.field_w] << MenuOverlay.field_c[this.field_w];
+            this.field_B = KeyRevealStep.field_j[this.field_w] << MenuOverlay.field_c[this.field_w];
             if (this.field_B < 0) {
               return true;
             }
@@ -1254,7 +1254,7 @@ final class PlayerTileEntity extends PositionedTileEntity implements Cloneable {
                 if (this.field_E != 2) {
                   return;
                 }
-                rb.field_g.a(128, this.field_A * 12, -6 + 12 * this.field_t, 60, (byte) -111);
+                MembershipBenefitsMenu.field_g.a(128, this.field_A * 12, -6 + 12 * this.field_t, 60, (byte) -111);
                 return;
               }
               if (var3_int == 13) {

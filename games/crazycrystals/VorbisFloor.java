@@ -187,7 +187,7 @@ final class VorbisFloor {
         var2 = this.field_c.length;
         System.arraycopy(this.field_c, 0, field_k, 0, var2);
         var3 = field_g[this.field_d - 1];
-        var4 = eq.bitLength(var3 - 1, (byte) 100);
+        var4 = FirstCrystalCountStep.bitLength(var3 - 1, (byte) 100);
         field_i[0] = VorbisSample.readBits(var4);
         field_i[1] = VorbisSample.readBits(var4);
         var5 = 2;

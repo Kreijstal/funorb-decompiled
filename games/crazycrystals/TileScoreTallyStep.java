@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class oh extends pb {
+abstract class TileScoreTallyStep extends ScoreTallyStep {
     static DisplayNameSelectionPanel field_d;
     static int field_e;
 
-    abstract PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4);
+    abstract PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4);
 
-    oh() {
+    TileScoreTallyStep() {
     }
 
-    final void a(boolean param0, ta param1, boolean param2) {
+    final void advanceTallyBoardCursor(boolean param0, AnimatedScoreTallyPhase param1, boolean param2) {
         RuntimeException var4 = null;
-        ta var5 = null;
+        AnimatedScoreTallyPhase var5 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -27,8 +27,8 @@ abstract class oh extends pb {
           if (!param0) {
             return;
           }
-          var5 = (ta) null;
-          this.a(false, (ta) null, false);
+          var5 = (AnimatedScoreTallyPhase) null;
+          this.advanceTallyBoardCursor(false, (AnimatedScoreTallyPhase) null, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -73,7 +73,7 @@ abstract class oh extends pb {
         if (param1 == 108) {
           return false;
         }
-        oh.clearDeclaredStaticReferences(102);
+        TileScoreTallyStep.clearDeclaredStaticReferences(102);
         return false;
     }
 
@@ -101,7 +101,7 @@ abstract class oh extends pb {
           if (param2) {
             field_e = -111;
           }
-          stackIn_6_0 = rn.a(0, param0, var4_long, param1, (String) (var6));
+          stackIn_6_0 = SpiderRevealStep.a(0, param0, var4_long, param1, (String) (var6));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -123,14 +123,14 @@ abstract class oh extends pb {
         }
     }
 
-    final void a(int param0, int param1, ta param2) {
+    final void tallyPlayerItem(int param0, int param1, AnimatedScoreTallyPhase param2) {
         int var4_int = 0;
         try {
-          var4_int = m.field_l[param0] + param2.field_j;
+          var4_int = HighscoreCategoryMenu.field_l[param0] + param2.field_j;
           if (param1 != 23041505) {
             field_d = (DisplayNameSelectionPanel) null;
           }
-          FloatingScoreLabel.field_a[param2.field_g][var4_int] = this.a(false, param0, param2.field_f, (18 + var4_int * 16384) / 37, param2);
+          FloatingScoreLabel.field_a[param2.field_g][var4_int] = this.createTallyDisplayTile(false, param0, param2.field_f, (18 + var4_int * 16384) / 37, param2);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "oh.M(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

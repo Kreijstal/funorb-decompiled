@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jk extends fb {
+final class jk extends PlayerTileAnimation {
     static String field_h;
     static int field_f;
     static int[] field_g;
     private ji field_i;
 
-    final fb a(int param0) {
+    final PlayerTileAnimation advancePlayerAnimation(int param0) {
         int var2 = 81 / ((param0 - 36) / 62);
         PuzzleTile[][] var3 = (PuzzleTile[][]) null;
         if (null != this.field_i.updateTileOverlay((PuzzleTile[][]) null, 0, (byte) 28, 0)) {
-          return (fb) (this);
+          return (PlayerTileAnimation) (this);
         }
         return null;
     }
@@ -35,12 +35,12 @@ final class jk extends fb {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
+    final void drawPlayerAnimation(boolean param0, int param1, int param2, byte param3, boolean param4, int param5, int param6) {
         if (param3 <= -59) {
           this.field_i.drawTileForeground(118, param1, param2, false, param5, param6);
           return;
         }
-        this.a(true, -19, 116, (byte) 114, true, -79, 54);
+        this.drawPlayerAnimation(true, -19, 116, (byte) 114, true, -79, 54);
         this.field_i.drawTileForeground(118, param1, param2, false, param5, param6);
     }
 

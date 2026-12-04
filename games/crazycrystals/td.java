@@ -10,7 +10,7 @@ final class td {
 
     final static void a(float param0, String param1, boolean param2) {
         try {
-          ta.field_i = param1;
+          AnimatedScoreTallyPhase.field_i = param1;
           WallTile.field_p = param0;
           if (param2) {
             field_d = 90;

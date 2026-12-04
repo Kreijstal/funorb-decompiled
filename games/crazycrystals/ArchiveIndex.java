@@ -260,7 +260,7 @@ final class ArchiveIndex {
             if (param2.length != 64) {
               throw new RuntimeException();
             }
-            this.field_j = ac.whirlpoolDigest(param0, 0, param0.length, (byte) -127);
+            this.field_j = BallRevealStep.whirlpoolDigest(param0, 0, param0.length, (byte) -127);
             for (var4_int = 0; var4_int < 64; var4_int++) {
               if (this.field_j[var4_int] != param2[var4_int]) {
                 throw new RuntimeException();

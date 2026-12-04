@@ -47,7 +47,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         try {
           int var5_int = -123 / ((param1 + 50) / 59);
           super.updatePointer(param0, -115, param2, param3);
-          this.field_P = -param3 - this.field_r + qh.field_i;
+          this.field_P = -param3 - this.field_r + ScoreModifierCountStep.field_i;
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "sd.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
@@ -71,7 +71,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return null;
           }
           if (null != this.field_t) {
-            sc.a(qh.field_i + this.field_g - this.field_P, 125, IsaacRandom.field_h);
+            sc.a(ScoreModifierCountStep.field_i + this.field_g - this.field_P, 125, IsaacRandom.field_h);
             return this.field_t;
           }
           return null;
@@ -80,7 +80,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (null != this.field_t) {
-          sc.a(qh.field_i + this.field_g - this.field_P, 125, IsaacRandom.field_h);
+          sc.a(ScoreModifierCountStep.field_i + this.field_g - this.field_P, 125, IsaacRandom.field_h);
           return this.field_t;
         }
         return null;

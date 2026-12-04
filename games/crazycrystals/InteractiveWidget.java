@@ -75,11 +75,11 @@ class InteractiveWidget extends UiWidget {
             if (this.field_s == gg.field_c) {
               return;
             }
-            if (this.containsPointer(IsaacRandom.field_h, param3, false, param2, qh.field_i) &&
+            if (this.containsPointer(IsaacRandom.field_h, param3, false, param2, ScoreModifierCountStep.field_i) &&
               gg.field_c == 0) {
-              this.activateFromInput(IsaacRandom.field_h - param2, qh.field_i - param3, -100, this.field_s);
+              this.activateFromInput(IsaacRandom.field_h - param2, ScoreModifierCountStep.field_i - param3, -100, this.field_s);
             }
-            this.pointerReleased(IsaacRandom.field_h, param2, param3, qh.field_i, param0, 0);
+            this.pointerReleased(IsaacRandom.field_h, param2, param3, ScoreModifierCountStep.field_i, param0, 0);
           }
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "pc.N(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');

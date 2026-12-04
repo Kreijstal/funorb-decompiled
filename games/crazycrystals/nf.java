@@ -1,19 +1,19 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class nf extends oh {
+abstract class nf extends TileScoreTallyStep {
     static boolean field_f;
     static RgbSprite field_g;
 
-    final int a(byte param0, boolean param1) {
+    final int getTallyStepDelay(byte param0, boolean param1) {
         if (param0 <= -53) {
           return !param1 ? 8 : 16;
         }
-        this.a((byte) -2, false);
+        this.getTallyStepDelay((byte) -2, false);
         return !param1 ? 8 : 16;
     }
 
-    final int a(int param0, int param1) {
+    final int getPlayerTallyItemCount(int param0, int param1) {
         if (param0 == 1843275042) {
           return q.field_a[LaserBeamTile.field_n[param1]].field_j;
         }

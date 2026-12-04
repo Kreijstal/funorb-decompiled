@@ -173,10 +173,10 @@ final class qe extends ScoreModifier {
           try {
             ConfirmedEmailAvailabilityValidator.field_n = new CipherPacketBuffer(param6);
             tp.field_f = new CipherPacketBuffer(param4);
-            gj.field_l = param13;
+            ScoreTallyRevealPhase.field_l = param13;
             gf.field_b = param3;
             ProgressDialog.field_T = param8;
-            vn.field_f = param9;
+            GuestAccountMenu.field_f = param9;
             if (param0 > -70) {
               return;
             }

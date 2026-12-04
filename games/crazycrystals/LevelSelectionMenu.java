@@ -3,10 +3,10 @@
  */
 import java.util.*;
 
-final class da extends ue {
+final class LevelSelectionMenu extends FrontendMenu {
     private double field_h;
     private boolean field_f;
-    private re field_n;
+    private MainMenu field_n;
     private int field_o;
     private int field_m;
     private boolean field_l;
@@ -100,11 +100,11 @@ final class da extends ue {
         return false;
     }
 
-    da(re param0, int param1, int param2, int param3) {
+    LevelSelectionMenu(MainMenu param0, int param1, int param2, int param3) {
         super(param3 + 5);
         this.field_o = -1;
         try {
-          if (!(MouseInputHandler.field_b instanceof da)) {
+          if (!(MouseInputHandler.field_b instanceof LevelSelectionMenu)) {
             StripedProgressWidget.field_x = 0;
           }
           this.field_m = param3;
@@ -167,7 +167,7 @@ final class da extends ue {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != 20) {
-            this.field_n = (re) null;
+            this.field_n = (MainMenu) null;
           }
           if (this.field_r != 1) {
             stackIn_5_0 = (String) (param0);
@@ -237,8 +237,8 @@ final class da extends ue {
         return !(param3 <= param0);
     }
 
-    final void b(int param0) {
-        re stackIn_6_0 = null;
+    final void drawMenu(int param0) {
+        MainMenu stackIn_6_0 = null;
         int stackIn_7_1 = 0;
         int var2;
         PuzzleTile[][] var3;
@@ -270,7 +270,7 @@ final class da extends ue {
             } else {
               stackIn_7_1 = this.field_r;
             }
-            ((re) (Object) stackIn_6_0).a(stackIn_7_1, false);
+            ((MainMenu) (Object) stackIn_6_0).a(stackIn_7_1, false);
           }
         }
         var2 = StripedProgressWidget.field_x * (336 * StripedProgressWidget.field_x) / 400 - 16;
@@ -415,7 +415,7 @@ final class da extends ue {
         var2Lifetime1 = -56 / ((32 - param0) / 59);
     }
 
-    final boolean a(int param0) {
+    final boolean handleMenuAction(int param0) {
         if (param0 <= 99) {
           this.field_f = false;
         }
@@ -582,7 +582,7 @@ final class da extends ue {
           }
           var2_int = -1;
           if (!param1) {
-            da.updateMembershipSlides(false, true);
+            LevelSelectionMenu.updateMembershipSlides(false, true);
           }
           if (nl.field_f != null) {
             var2_int = nl.field_f.length;
@@ -596,28 +596,28 @@ final class da extends ue {
             if (ByteArrayPoolSupport.field_c > mb.field_f) {
               mb.field_f = mb.field_f + 1;
               if (mb.field_f > ByteArrayPoolSupport.field_b && (null == nl.field_f ||
-                null == nl.field_f[ue.field_a])) {
+                null == nl.field_f[FrontendMenu.field_a])) {
                 mb.field_f = mb.field_f - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (ByteArrayPoolSupport.field_c <= mb.field_f &&
-                  null == nl.field_f[(1 + ue.field_a) % var2_int]) {
+                  null == nl.field_f[(1 + FrontendMenu.field_a) % var2_int]) {
                   mb.field_f = mb.field_f - 1;
                 }
               }
             }
             if (mb.field_f >= ByteArrayPoolSupport.field_c) {
-              rd.field_f = ue.field_a;
+              rd.field_f = FrontendMenu.field_a;
               if (!ve.field_t) {
-                ue.field_a = ue.field_a - 1;
-                if (0 > ue.field_a) {
-                  ue.field_a = ue.field_a + var2_int;
+                FrontendMenu.field_a = FrontendMenu.field_a - 1;
+                if (0 > FrontendMenu.field_a) {
+                  FrontendMenu.field_a = FrontendMenu.field_a + var2_int;
                 }
               } else {
-                ue.field_a = ue.field_a + 1;
-                if (ue.field_a >= var2_int) {
-                  ue.field_a = ue.field_a - var2_int;
+                FrontendMenu.field_a = FrontendMenu.field_a + 1;
+                if (FrontendMenu.field_a >= var2_int) {
+                  FrontendMenu.field_a = FrontendMenu.field_a - var2_int;
                 }
               }
               mb.field_f = mb.field_f - ByteArrayPoolSupport.field_c;
@@ -649,18 +649,18 @@ final class da extends ue {
               ByteArrayPoolSupport.field_b < mb.field_f &&
               var3 < IsaacRandom.field_h &&
               IsaacRandom.field_h < DisplayNameSelectionPanel.field_H.field_u + var3) {
-              if (-DisplayNameSelectionPanel.field_H.field_l + 269 < qh.field_i &&
-                qh.field_i < 269) {
+              if (-DisplayNameSelectionPanel.field_H.field_l + 269 < ScoreModifierCountStep.field_i &&
+                ScoreModifierCountStep.field_i < 269) {
                 mb.field_f = ByteArrayPoolSupport.field_b;
               }
-              if (qh.field_i > 586 &&
-                qh.field_i < 586 + DisplayNameSelectionPanel.field_H.field_l) {
+              if (ScoreModifierCountStep.field_i > 586 &&
+                ScoreModifierCountStep.field_i < 586 + DisplayNameSelectionPanel.field_H.field_l) {
                 mb.field_f = ByteArrayPoolSupport.field_b;
               }
             }
           }
           if (param0) {
-            AwtRasterBuffer.field_f.updatePointerSelection(0, DequeWidgetContainer.a(0, ProfileDataRequest.field_h, to.field_a), DequeWidgetContainer.a(0, IsaacRandom.field_h, qh.field_i));
+            AwtRasterBuffer.field_f.updatePointerSelection(0, DequeWidgetContainer.a(0, ProfileDataRequest.field_h, to.field_a), DequeWidgetContainer.a(0, IsaacRandom.field_h, ScoreModifierCountStep.field_i));
             if (AwtRasterBuffer.field_f.isClickOrConfirmRequested(true)) {
               if (0 == AwtRasterBuffer.field_f.field_c) {
                 stackIn_59_0 = 3;
@@ -699,7 +699,7 @@ final class da extends ue {
         }
     }
 
-    final void a(boolean param0) {
+    final void updateMenu(boolean param0) {
         int discarded$0 = 0;
         ik dupTemp$1 = null;
         ik dupTemp$2 = null;
@@ -718,10 +718,10 @@ final class da extends ue {
             StripedProgressWidget.field_x = StripedProgressWidget.field_x - 1;
           }
           if (StripedProgressWidget.field_x == 0) {
-            MouseInputHandler.field_b = (ue) ((Object) this.field_n);
+            MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_n);
             this.field_n.a(this.field_b.field_i, -13880);
           }
-          this.field_n.a(param0);
+          this.field_n.updateMenu(param0);
           return;
         }
         this.field_n.f(-116);
@@ -1019,7 +1019,7 @@ final class da extends ue {
           }
         }
         this.field_b.updatePointerSelection(0, var3, var2);
-        if (this.a(117)) {
+        if (this.handleMenuAction(117)) {
           return;
         }
         var7 = 0;
@@ -1301,7 +1301,7 @@ final class da extends ue {
           }
         }
         if (param0 != 17832) {
-          this.a(true);
+          this.updateMenu(true);
         }
     }
 

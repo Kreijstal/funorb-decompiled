@@ -20,7 +20,7 @@ final class hc {
         fp.field_a = fl.field_g;
         je.field_j = NameSuggestionsPanel.field_F;
         ll.a(-94, param0, false);
-        ue.field_c = param1 ? true : false;
+        FrontendMenu.field_c = param1 ? true : false;
     }
 
     public static void clearStaticReferences(int param0) {

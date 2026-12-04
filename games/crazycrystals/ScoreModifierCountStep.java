@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class qh extends hk {
+final class ScoreModifierCountStep extends hk {
     private int field_m;
     static hj field_h;
     static boolean field_f;
@@ -16,11 +16,11 @@ final class qh extends hk {
     static int field_k;
     static int field_i;
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 <= -127) {
           return null;
         }
-        return (pb) null;
+        return (ScoreTallyStep) null;
     }
 
     final static boolean a(int param0, int param1, int param2, ResourceArchive param3) {
@@ -58,7 +58,7 @@ final class qh extends hk {
               if (SecondaryNodeDequeIterator.field_c[var4_int] != "") {
                 ValidatedTextField.field_R = FullscreenNoticeType.a(-1, "sprites_player_" + SecondaryNodeDequeIterator.field_c[var4_int], "", param3);
               }
-              for (var5 = 0; var5 < fg.field_j[var4_int]; var5++) {
+              for (var5 = 0; var5 < KeyRevealStep.field_j[var4_int]; var5++) {
                 vj.field_a[var4_int][var5] = ValidatedTextField.field_R[KeyboardInputHandler.field_a[var4_int] + var5];
               }
               while (bp.field_c[var4_int] > var5) {
@@ -69,7 +69,7 @@ final class qh extends hk {
             var4_int++;
           }
           if (param0 != 9260) {
-            qh.clearStaticReferences((byte) 33);
+            ScoreModifierCountStep.clearStaticReferences((byte) 33);
           }
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -86,7 +86,7 @@ final class qh extends hk {
         }
     }
 
-    final void a(int param0, int param1, ta param2) {
+    final void tallyPlayerItem(int param0, int param1, AnimatedScoreTallyPhase param2) {
         int stackIn_6_0 = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -96,11 +96,11 @@ final class qh extends hk {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
-        ta var8 = null;
+        AnimatedScoreTallyPhase var8 = null;
         ScoreModifier var9 = null;
         try {
           var9 = (ScoreModifier) (vm.field_j[param0].elementAt(ib.field_l[param0]));
-          var5 = (18 + (16384 * m.field_l[param0] + 73728)) / 37;
+          var5 = (18 + (16384 * HighscoreCategoryMenu.field_l[param0] + 73728)) / 37;
           if (var9.field_e < 0) {
             this.field_l = this.field_l + 1;
             this.field_j = this.field_j + var5;
@@ -115,8 +115,8 @@ final class qh extends hk {
           }
           var6 = stackIn_6_0;
           if (param1 != 23041505) {
-            var8 = (ta) null;
-            this.a(32, -26, (ta) null);
+            var8 = (AnimatedScoreTallyPhase) null;
+            this.tallyPlayerItem(32, -26, (AnimatedScoreTallyPhase) null);
           }
           var7 = var6;
           mb.field_g = mb.field_g - var7;
@@ -137,7 +137,7 @@ final class qh extends hk {
         }
     }
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         if (this.field_n > 0) {
           TextLayout.field_d.playSampleWithPan(DraggableWidgetContainer.field_L[this.field_p], 100, KeyTile.field_m * 128, this.field_m / this.field_n);
           this.field_m = 0;
@@ -161,18 +161,18 @@ final class qh extends hk {
         field_h = null;
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = CrazyCrystals.field_B;
         for (var5 = 0; param2 > var5; var5++) {
-          this.a(param1, 23041505, (ta) null);
+          this.tallyPlayerItem(param1, 23041505, (AnimatedScoreTallyPhase) null);
         }
         if (!param0) {
-          this.a(true, -42, 29, 122);
+          this.applyRemainingTallyPoints(true, -42, 29, 122);
         }
     }
 
-    qh() {
+    ScoreModifierCountStep() {
         this.field_n = 0;
         this.field_m = 0;
         this.field_j = 0;

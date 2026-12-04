@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rn extends rd {
+final class SpiderRevealStep extends rd {
     static int field_n;
     private int field_l;
     static int[] field_j;
@@ -12,7 +12,7 @@ final class rn extends rd {
     static String field_q;
     static BitmapFont field_k;
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
         String var7 = null;
         Spider stackIn_3_0 = null;
@@ -23,7 +23,7 @@ final class rn extends rd {
         try {
           if (param0) {
             var7 = (String) null;
-            rn.a(-72, true, 42L, (String) null, (String) null);
+            SpiderRevealStep.a(-72, true, 42L, (String) null, (String) null);
           }
           this.field_l = this.field_l + param3;
           this.field_m = this.field_m + 1;
@@ -91,19 +91,19 @@ final class rn extends rd {
         }
     }
 
-    final void a(byte param0) {
-        TextLayout.field_d.playSampleWithPan(ad.field_k, 100, 48 * KeyTile.field_m * this.field_m, this.field_l / this.field_m);
+    final void playQueuedTallySounds(byte param0) {
+        TextLayout.field_d.playSampleWithPan(SecondCrystalCountStep.field_k, 100, 48 * KeyTile.field_m * this.field_m, this.field_l / this.field_m);
         this.field_m = 0;
         int var2 = -42 / ((29 - param0) / 42);
         this.field_l = 0;
     }
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 >= -127) {
-          ta var3 = (ta) null;
-          this.a(true, 103, 109, -114, (ta) null);
+          AnimatedScoreTallyPhase var3 = (AnimatedScoreTallyPhase) null;
+          this.createTallyDisplayTile(true, 103, 109, -114, (AnimatedScoreTallyPhase) null);
         }
-        return (pb) ((Object) new cl());
+        return (ScoreTallyStep) ((Object) new ScoreModifierRevealStep());
     }
 
     final static mg a(int param0, boolean param1, long param2, String param3, String param4) {
@@ -158,19 +158,19 @@ final class rn extends rd {
         field_o = null;
         field_p = null;
         if (param0 >= -72) {
-          rn.d(-52);
+          SpiderRevealStep.d(-52);
         }
         field_q = null;
         field_k = null;
     }
 
-    rn() {
+    SpiderRevealStep() {
         this.field_l = 0;
         this.field_m = 0;
     }
 
     final static String d(int param0) {
-        if (param0 < ~eq.field_j) {
+        if (param0 < ~FirstCrystalCountStep.field_j) {
           return hd.field_b;
         }
         if (null != SecondaryNodeDeque.field_e) {
@@ -179,11 +179,11 @@ final class rn extends rd {
           }
           return ge.field_a;
         }
-        if (!rb.field_k.ensureIndexLoaded((byte) 102)) {
-          return re.field_n;
+        if (!MembershipBenefitsMenu.field_k.ensureIndexLoaded((byte) 102)) {
+          return MainMenu.field_n;
         }
-        if (!rb.field_k.tryLoadGroupByName(-20402, "commonui")) {
-          return ProfileDataRequest.field_j + " - " + rb.field_k.getGroupLoadPercentByName("commonui", -38) + "%";
+        if (!MembershipBenefitsMenu.field_k.tryLoadGroupByName(-20402, "commonui")) {
+          return ProfileDataRequest.field_j + " - " + MembershipBenefitsMenu.field_k.getGroupLoadPercentByName("commonui", -38) + "%";
         }
         if (!ok.field_c.ensureIndexLoaded((byte) 102)) {
           return NetworkArchiveRequest.field_w;

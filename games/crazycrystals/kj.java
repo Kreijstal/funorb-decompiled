@@ -18,7 +18,7 @@ final class kj {
 
     final static void a(byte param0) {
         bp.field_b = null;
-        m.field_l = null;
+        HighscoreCategoryMenu.field_l = null;
         pd.field_g = null;
         LevelLostScene.field_i = null;
         ib.field_l = null;
@@ -52,23 +52,23 @@ final class kj {
             return;
           }
           for (var2_int = 0; var2_int < 3; var2_int++) {
-            cl.field_j[var2_int] = 0;
+            ScoreModifierRevealStep.field_j[var2_int] = 0;
           }
           for (var2_intLifetime1 = 0; jl.field_d > var2_intLifetime1; var2_intLifetime1++) {
             if (ModalDialogHost.field_D[var2_intLifetime1].field_f == param0.field_f) {
               dupTemp$3 = ModalDialogHost.field_D[var2_intLifetime1].a(true);
-              cl.field_j[dupTemp$3] = cl.field_j[dupTemp$3] + 1;
+              ScoreModifierRevealStep.field_j[dupTemp$3] = ScoreModifierRevealStep.field_j[dupTemp$3] + 1;
             }
           }
           dupTemp$0 = param0.a(true);
-          cl.field_j[dupTemp$0] = cl.field_j[dupTemp$0] + 1;
+          ScoreModifierRevealStep.field_j[dupTemp$0] = ScoreModifierRevealStep.field_j[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; jl.field_d > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (param0.field_f == ModalDialogHost.field_D[var3].field_f) {
               var4 = ModalDialogHost.field_D[var3].a(true);
-              if (Bomb.field_A < cl.field_j[var4]) {
-                cl.field_j[var4] = cl.field_j[var4] - 1;
+              if (Bomb.field_A < ScoreModifierRevealStep.field_j[var4]) {
+                ScoreModifierRevealStep.field_j[var4] = ScoreModifierRevealStep.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
               }
             }

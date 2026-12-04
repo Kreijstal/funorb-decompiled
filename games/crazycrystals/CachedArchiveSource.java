@@ -331,7 +331,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (null != this.field_p.field_m &&
                 null != this.field_p.field_m[param2]) {
                 var27 = this.field_p.field_m[param2];
-                var28 = ac.whirlpoolDigest(var5, 0, -2 + var18.length, (byte) -127);
+                var28 = BallRevealStep.whirlpoolDigest(var5, 0, -2 + var18.length, (byte) -127);
                 for (var9 = 0; 64 > var9; var9++) {
                   if (~var27[var9] != ~var28[var9]) {
                     throw new RuntimeException();
@@ -381,7 +381,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (this.field_p.field_m != null &&
               this.field_p.field_m[param2] != null) {
               var29 = this.field_p.field_m[param2];
-              var30 = ac.whirlpoolDigest(var5, 0, -2 + var18.length, (byte) -127);
+              var30 = BallRevealStep.whirlpoolDigest(var5, 0, -2 + var18.length, (byte) -127);
               var11 = 0;
               var9 = var11;
               while (var11 < 64) {
@@ -569,7 +569,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         int var7 = 0;
         var7 = CrazyCrystals.field_B;
         try {
-          if (LevelCompleteEntrancePhase.field_h != gj.field_k) {
+          if (LevelCompleteEntrancePhase.field_h != ScoreTallyRevealPhase.field_k) {
             return false;
           }
           if (param1 != 64) {

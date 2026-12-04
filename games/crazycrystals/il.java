@@ -58,7 +58,7 @@ final class il extends ResultScenePhase {
             var6 = var6 * 5;
           }
           var7Lifetime2 = pd.field_g[var5_int];
-          var8 = (131072 + (m.field_l[var5_int] * 16384 + 18)) / 37;
+          var8 = (131072 + (HighscoreCategoryMenu.field_l[var5_int] * 16384 + 18)) / 37;
           if (var6 >= var7Lifetime2) {
             if (-var6 <= var7Lifetime2) {
               dupTemp$0 = q.field_a[LaserBeamTile.field_n[var5_int]];
@@ -115,7 +115,7 @@ final class il extends ResultScenePhase {
             var7Lifetime1 = var7Lifetime1 / 10;
             var8Lifetime1 += 9;
           }
-          var9Lifetime1 = 9 + (m.field_l[var6Lifetime2] - 1);
+          var9Lifetime1 = 9 + (HighscoreCategoryMenu.field_l[var6Lifetime2] - 1);
           while (var8Lifetime1 >= 8) {
             FloatingScoreLabel.field_a[14][var9Lifetime1] = aj.field_s;
             var8Lifetime1 -= 15;

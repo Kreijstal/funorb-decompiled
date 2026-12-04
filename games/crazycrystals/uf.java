@@ -24,7 +24,7 @@ final class uf {
             return 1;
           }
           if (mh.field_h == 2 &&
-            m.a((byte) -126, this.field_b)) {
+            HighscoreCategoryMenu.a((byte) -126, this.field_b)) {
             return 1;
           }
           if (param0) {
@@ -39,7 +39,7 @@ final class uf {
           return 1;
         }
         if (mh.field_h == 2 &&
-          m.a((byte) -126, this.field_b)) {
+          HighscoreCategoryMenu.a((byte) -126, this.field_b)) {
           return 1;
         }
         if (!param0) {
@@ -66,7 +66,7 @@ final class uf {
           this.field_k = so.field_f;
         }
         this.field_j = SingleChildWidgetContainer.field_u;
-        this.field_h = fb.field_b;
+        this.field_h = PlayerTileAnimation.field_b;
         this.field_d = ProgressMessageDialog.field_kb;
         this.field_f = lj.field_b;
         this.field_b = CipherPacketBuffer.field_s;

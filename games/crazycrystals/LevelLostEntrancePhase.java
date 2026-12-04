@@ -137,13 +137,13 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
           }
         }
         if (!param1) {
-          fb.field_b = NanoFrameTimer.readHuffmanCompressedText(var9, 116, 80);
+          PlayerTileAnimation.field_b = NanoFrameTimer.readHuffmanCompressedText(var9, 116, 80);
           so.field_f = null;
         } else {
           var5 = var9.readUnsignedShort((byte) -7);
           try {
             var10 = SoundCache.field_g.a(127, var5);
-            fb.field_b = var10.e(60);
+            PlayerTileAnimation.field_b = var10.e(60);
             if (CipherPacketBuffer.field_s.equals(je.field_g)) {
               stackIn_24_0 = null;
             } else {
@@ -154,7 +154,7 @@ final class LevelLostEntrancePhase extends ResultScenePhase {
             decompiledCaughtException = decompiledCaughtParameter0;
             var6 = (Exception) (Object) decompiledCaughtException;
             wp.a((Throwable) ((Object) var6), "CC1", 21862);
-            fb.field_b = null;
+            PlayerTileAnimation.field_b = null;
             so.field_f = null;
           }
         }

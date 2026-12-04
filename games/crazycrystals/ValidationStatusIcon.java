@@ -161,7 +161,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         var6 = (this.field_f >> 1) + (param0 + this.field_j);
         if (param1 < -12) {
           var8 = this.field_H.getValidationStatus((byte) 45);
-          if (var8 != ta.field_h &&
+          if (var8 != AnimatedScoreTallyPhase.field_h &&
             var8 != ec.field_h) {
             if (var8 == rk.field_c) {
               var20 = ao.field_b[2];
@@ -202,7 +202,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         field_C = (String) null;
         var8Lifetime1 = this.field_H.getValidationStatus((byte) 45);
-        if (var8Lifetime1 == ta.field_h) {
+        if (var8Lifetime1 == AnimatedScoreTallyPhase.field_h) {
           var15 = ao.field_b[0];
           var9Lifetime1 = var15.field_n << 1;
           var10Lifetime1 = var15.field_o << 1;

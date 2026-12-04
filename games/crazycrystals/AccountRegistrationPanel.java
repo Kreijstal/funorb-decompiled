@@ -70,11 +70,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_F = new of("", (WidgetEventListener) null, var1 != 0);
         this.field_G = new InteractiveWidget(ok.field_i, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(ProfileDataRequest.field_i, (WidgetEventListener) null);
-        this.field_N.field_t = ac.field_k;
+        this.field_N.field_t = BallRevealStep.field_k;
         this.field_A.field_t = go.field_g;
         this.field_K.field_t = dq.field_C;
         this.field_M.field_t = LevelProgressUpdate.field_l;
-        this.field_I.field_t = ad.field_j;
+        this.field_I.field_t = SecondCrystalCountStep.field_j;
         this.field_z.field_t = tf.field_a;
         this.field_F.field_t = ProgressMessageDialog.field_fb;
         this.field_N.setFieldValidator(true, new AccountNameAvailabilityValidator(this.field_N));
@@ -98,7 +98,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String var2 = AgeValidator.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) -102), this.getLinkCloseMarkup(true)}, el.field_h, 3);
         int var3 = 20;
         var3 = var3 + this.addLabeledField(var3, 170, vm.field_h, this.field_A, 25406);
-        var3 = var3 + (this.addLabeledFieldWithValidationMessage(170, 20, var3, 0, sh.field_m, "", this.field_K) + 5);
+        var3 = var3 + (this.addLabeledFieldWithValidationMessage(170, 20, var3, 0, BombRevealStep.field_m, "", this.field_K) + 5);
         var3 = var3 + this.addLabeledField(var3, 170, fh.field_h, this.field_M, 25406);
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(ArchiveSourceManager.field_f, var3, this.field_I, true, AccountServiceResult.field_c, 170) + 5);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(fh.field_g, var3, this.field_N, true, TextLayout.field_c, 170));
@@ -514,7 +514,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var4 == rk.field_c) {
             return false;
           }
-          if (var4 == ta.field_h) {
+          if (var4 == AnimatedScoreTallyPhase.field_h) {
             return false;
           }
           if (pe.field_p != var4) {

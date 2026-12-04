@@ -27,10 +27,10 @@ final class ce extends dj {
         var14 = CrazyCrystals.field_B;
         var1 = 0;
         var2 = new int[]{tm.field_d[0].length * 48, 0, 48 * tm.field_d.length, 0};
-        if (!qh.field_o.isEmpty()) {
-          var1 = qh.field_o.size();
+        if (!ScoreModifierCountStep.field_o.isEmpty()) {
+          var1 = ScoreModifierCountStep.field_o.size();
           for (var3 = 0; var3 < var1; var3++) {
-            var15 = (PlayerTileEntity) (qh.field_o.elementAt(var3));
+            var15 = (PlayerTileEntity) (ScoreModifierCountStep.field_o.elementAt(var3));
             NodeHashTableIterator.a(var2, var15, (byte) 118);
           }
         } else {

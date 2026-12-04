@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-abstract class hk extends pb {
+abstract class hk extends ScoreTallyStep {
     static EmailValidationError field_d;
     static PcmSample field_e;
 
@@ -39,7 +39,7 @@ abstract class hk extends pb {
         }
     }
 
-    final int a(byte param0, boolean param1) {
+    final int getTallyStepDelay(byte param0, boolean param1) {
         if (param0 >= -53) {
           field_e = (PcmSample) null;
           return 30;
@@ -47,10 +47,10 @@ abstract class hk extends pb {
         return 30;
     }
 
-    final void a(boolean param0, ta param1, boolean param2) {
+    final void advanceTallyBoardCursor(boolean param0, AnimatedScoreTallyPhase param1, boolean param2) {
         try {
           if (param0) {
-            this.a(-126, -48);
+            this.getPlayerTallyItemCount(-126, -48);
           }
           param1.field_g = param1.field_g + 1;
         } catch (RuntimeException runtimeException) {
@@ -66,12 +66,12 @@ abstract class hk extends pb {
         }
     }
 
-    final int a(int param0, int param1) {
+    final int getPlayerTallyItemCount(int param0, int param1) {
         if (param0 == 1843275042) {
           return vm.field_j[param1].size();
         }
-        ta var4 = (ta) null;
-        this.a(true, (ta) null, false);
+        AnimatedScoreTallyPhase var4 = (AnimatedScoreTallyPhase) null;
+        this.advanceTallyBoardCursor(true, (AnimatedScoreTallyPhase) null, false);
         return vm.field_j[param1].size();
     }
 

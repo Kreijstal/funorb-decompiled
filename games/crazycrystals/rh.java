@@ -66,18 +66,18 @@ final class rh {
           SoftwareRasterizer.drawRectangleOutline(243, 197, 369, 143, 16777215);
           SoftwareRasterizer.fillRectangle(244, 198, 367, 141, 0);
           if (null == nl.field_f) {
-            if (null != rn.field_k) {
-              rn.field_k.drawParagraph(vl.field_b, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+            if (null != SpiderRevealStep.field_k) {
+              SpiderRevealStep.field_k.drawParagraph(vl.field_b, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
             return;
           }
-          var6 = nl.field_f[ue.field_a];
+          var6 = nl.field_f[FrontendMenu.field_a];
           var1 = var6;
           if (var6 != null) {
             var6.draw(245, 199);
           } else {
-            if (null != rn.field_k) {
-              rn.field_k.drawParagraph(vl.field_b, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
+            if (null != SpiderRevealStep.field_k) {
+              SpiderRevealStep.field_k.drawParagraph(vl.field_b, 245, 199, 365, 139, 16777215, -1, 1, 1, 0);
             }
           }
           if (param0) {
@@ -95,7 +95,7 @@ final class rh {
               }
             }
           }
-          if (rn.field_k != null) {
+          if (SpiderRevealStep.field_k != null) {
             var2 = null;
             var5 = 0;
             var3Lifetime1 = var5;
@@ -114,7 +114,7 @@ final class rh {
             if (var2 == null) {
               return;
             }
-            rn.field_k.drawParagraph("Screenshot(s) " + (String) (var2) + " is/are the wrong size! Should be " + 365 + "<times>" + 139, 245, 199, 365, 139, 16737843, 0, 1, 1, 0);
+            SpiderRevealStep.field_k.drawParagraph("Screenshot(s) " + (String) (var2) + " is/are the wrong size! Should be " + 365 + "<times>" + 139, 245, 199, 365, 139, 16737843, 0, 1, 1, 0);
             return;
           }
           return;

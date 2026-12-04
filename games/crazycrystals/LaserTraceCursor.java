@@ -31,12 +31,12 @@ final class LaserTraceCursor {
           if (this.field_e != 0) {
             return Bzip2State.field_e;
           }
-          return ac.field_j;
+          return BallRevealStep.field_j;
         }
         if (this.field_e != 0) {
           return Bzip2State.field_e;
         }
-        return ac.field_j;
+        return BallRevealStep.field_j;
     }
 
     final void advanceOneTile(int param0) {

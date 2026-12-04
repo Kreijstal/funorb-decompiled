@@ -131,10 +131,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     final static void j(int param0) {
-        m dupTemp$0 = null;
-        m dupTemp$1 = null;
+        HighscoreCategoryMenu dupTemp$0 = null;
+        HighscoreCategoryMenu dupTemp$1 = null;
         int var1;
-        re var2;
+        MainMenu var2;
         Object var3;
         int var4;
         int var5;
@@ -162,8 +162,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         LevelLostScene.field_m = false;
         gm.field_c = null;
         td.field_c = null;
-        qh.field_o = null;
-        var2 = new re();
+        ScoreModifierCountStep.field_o = null;
+        var2 = new MainMenu();
         if (go.field_i) {
           uo.field_o = uo.field_o + 1;
         } else {
@@ -172,7 +172,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           mb.field_g = field_I;
           ArchiveNetworkClient.field_l = AccountNameAvailabilityValidator.field_k;
         }
-        MouseInputHandler.field_b = (ue) ((Object) var2);
+        MouseInputHandler.field_b = (FrontendMenu) ((Object) var2);
         var3 = null;
         var4 = uo.field_o;
         fn.field_j = fn.field_j + var4;
@@ -183,29 +183,29 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (var1 > 0 &&
             CrystalTile.field_o == 1) {
             wd.a(-111, 65535, uo.field_o - 1, MusicPatch.field_h, var1, 70, 0);
-            dupTemp$0 = new m(var2, 8, MusicPatchEnvelope.field_h, 0, 70, true);
+            dupTemp$0 = new HighscoreCategoryMenu(var2, 8, MusicPatchEnvelope.field_h, 0, 70, true);
             var3 = dupTemp$0;
-            MouseInputHandler.field_b = (ue) ((Object) dupTemp$0);
+            MouseInputHandler.field_b = (FrontendMenu) ((Object) dupTemp$0);
           }
           if (0 < var1 &&
             4 == CrystalTile.field_o) {
             wd.a(-77, 65534, -1 + uo.field_o, MusicPatch.field_h, var1, 25, 1);
-            dupTemp$1 = new m(var2, 9, PlayerTileEntity.field_G, 1, 25, true);
+            dupTemp$1 = new HighscoreCategoryMenu(var2, 9, PlayerTileEntity.field_G, 1, 25, true);
             var3 = dupTemp$1;
-            MouseInputHandler.field_b = (ue) ((Object) dupTemp$1);
+            MouseInputHandler.field_b = (FrontendMenu) ((Object) dupTemp$1);
           }
         }
         if (rc.a(-116) &&
           uo.field_o > 0 &&
           uo.field_o <= FrameTimer.field_b[CrystalTile.field_o]) {
-          MouseInputHandler.field_b = (ue) ((Object) new nc((m) (var3), var2));
+          MouseInputHandler.field_b = (FrontendMenu) ((Object) new ResumeLoginMenu((HighscoreCategoryMenu) (var3), var2));
         } else {
           if (0 != InteractiveWidget.field_y) {
-            MouseInputHandler.field_b = (ue) ((Object) new vn((m) (var3), var2, true));
+            MouseInputHandler.field_b = (FrontendMenu) ((Object) new GuestAccountMenu((HighscoreCategoryMenu) (var3), var2, true));
           } else {
             if (mo.field_l == 0 &&
               uo.field_o > MusicPatch.field_h) {
-              MouseInputHandler.field_b = (ue) ((Object) new rb(var2, true));
+              MouseInputHandler.field_b = (FrontendMenu) ((Object) new MembershipBenefitsMenu(var2, true));
             }
           }
         }

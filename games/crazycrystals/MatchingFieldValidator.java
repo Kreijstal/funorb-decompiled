@@ -200,14 +200,14 @@ final class MatchingFieldValidator extends TextFieldValidator {
     }
 
     final static int e(byte param0) {
-        if (2 > eq.field_j) {
+        if (2 > FirstCrystalCountStep.field_j) {
           return 0;
         }
-        if (ul.field_g == 0) {
-          if (!rb.field_k.ensureIndexLoaded((byte) 102)) {
+        if (SecondCrystalRevealStep.field_g == 0) {
+          if (!MembershipBenefitsMenu.field_k.ensureIndexLoaded((byte) 102)) {
             return 20;
           }
-          if (!rb.field_k.tryLoadGroupByName(-20402, "commonui")) {
+          if (!MembershipBenefitsMenu.field_k.tryLoadGroupByName(-20402, "commonui")) {
             return 40;
           }
           if (!ok.field_c.ensureIndexLoaded((byte) 102)) {
@@ -234,10 +234,10 @@ final class MatchingFieldValidator extends TextFieldValidator {
               return 29;
             }
           }
-          if (!rb.field_k.ensureIndexLoaded((byte) 102)) {
+          if (!MembershipBenefitsMenu.field_k.ensureIndexLoaded((byte) 102)) {
             return 43;
           }
-          if (!rb.field_k.tryLoadGroupByName(-20402, "commonui")) {
+          if (!MembershipBenefitsMenu.field_k.tryLoadGroupByName(-20402, "commonui")) {
             return 57;
           }
           if (!ok.field_c.ensureIndexLoaded((byte) 102)) {

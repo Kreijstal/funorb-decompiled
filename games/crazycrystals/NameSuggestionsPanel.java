@@ -306,14 +306,14 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var3_int = param0.length;
             this.field_B = new String[var3_int];
             for (var4_int = 0; var4_int < var3_int; var4_int++) {
-              this.field_B[var4_int] = gd.a((byte) 127, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
+              this.field_B[var4_int] = BombCountStep.a((byte) 127, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
             var4 = new ok(AsyncUrlDownload.field_h, 0, 1);
             this.field_D = new InteractiveWidget[var3_int + 1];
             for (var5 = param1; var3_int > var5; var5++) {
               this.field_D[var5] = new InteractiveWidget(this.field_B[var5], (WidgetEventListener) (this));
               this.field_D[var5].field_i = (WidgetRenderer) ((Object) var4);
-              this.field_D[var5].field_t = fg.field_l;
+              this.field_D[var5].field_t = KeyRevealStep.field_l;
               this.field_D[var5].setBounds(15, 0, 16 * var5 + 20, 80, (byte) -52);
               this.addChild(this.field_D[var5], param1 + 60);
             }

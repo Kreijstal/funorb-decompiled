@@ -102,7 +102,7 @@ final class LevelLostScene extends AnimatedResultScene {
         String[] var5 = null;
         dg.setTargetFrameRate(false, 60);
         TextLayout.field_d.playSampleWithPan(hb.field_k, 100, 128 * qd.field_r, 8192);
-        if (ul.field_g == 1) {
+        if (SecondCrystalRevealStep.field_g == 1) {
           var3 = new String[]{"     @   @@@ @ @ @@@ @       ", "     @   @   @ @ @   @       ", "     @   @   @ @ @   @       ", "     @   @@  @ @ @@  @       ", "     @   @    @  @   @       ", "     @   @    @  @   @       ", "     @@@ @@@  @  @@@ @@@     ", "                             ", "@ @ @@ @@@ @  @@@ @@@ @@ @  @", "@ @ @  @ @ @  @ @ @ @ @  @@ @", "@ @ @  @ @ @  @ @ @ @ @  @@ @", "@ @ @@ @@  @  @ @ @@  @@ @ @@", " @  @  @ @ @  @ @ @ @ @  @ @@", " @  @  @ @ @  @ @ @ @ @  @  @", " @  @@ @ @ @@ @@@ @ @ @@ @  @"};
           this.field_g = 35;
           this.field_l = 7.8;
@@ -116,8 +116,8 @@ final class LevelLostScene extends AnimatedResultScene {
           this.field_c = (ResultScenePhase) ((Object) new LevelLostEntrancePhase(this));
           return;
         }
-        if (ul.field_g != 2) {
-          if (ul.field_g == 3) {
+        if (SecondCrystalRevealStep.field_g != 2) {
+          if (SecondCrystalRevealStep.field_g == 3) {
             var4 = new String[]{"        @@@ @@@ @  @ @@@ @@@         ", "         @  @   @@ @  @  @           ", "         @  @@@ @ @@  @  @@@         ", "         @  @   @  @  @  @           ", "         @  @@@ @  @  @  @@@         ", "                                     ", "@  @ @@@ @ @  @  @ @ @@@ @  @ @@@ @@@", "@@ @ @ @ @ @ @ @ @@@ @   @@ @  @  @  ", "@ @@ @ @ @ @ @ @ @ @ @@@ @ @@  @  @@@", "@  @ @ @  @  @@@ @ @ @   @  @  @  @  ", "@  @ @@@  @  @ @ @ @ @@@ @  @  @  @@@"};
             this.field_j = 3;
             this.field_l = 6.0;

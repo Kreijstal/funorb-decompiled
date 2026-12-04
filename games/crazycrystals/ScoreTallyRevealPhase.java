@@ -1,20 +1,20 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gj extends ta {
+final class ScoreTallyRevealPhase extends AnimatedScoreTallyPhase {
     static int field_l;
     static String[] field_o;
     static mk field_k;
     static int field_n;
     static PalettedBitmapFont field_m;
-    private ta field_p;
+    private AnimatedScoreTallyPhase field_p;
 
-    gj() {
-        super(new ul());
-        this.field_p = (ta) ((Object) new ql());
+    ScoreTallyRevealPhase() {
+        super(new SecondCrystalRevealStep());
+        this.field_p = (AnimatedScoreTallyPhase) ((Object) new ScoreTallyCountPhase());
     }
 
-    final ResultScenePhase b(boolean param0) {
+    final ResultScenePhase createPostTallyPhase(boolean param0) {
         if (param0) {
           return (ResultScenePhase) null;
         }
@@ -25,19 +25,19 @@ final class gj extends ta {
         field_k = null;
         field_o = null;
         if (param0 != 19) {
-          gj.clearStaticReferences(-48);
+          ScoreTallyRevealPhase.clearStaticReferences(-48);
           field_m = null;
           return;
         }
         field_m = null;
     }
 
-    final int c(int param0) {
+    final int handleTallyBoardFull(int param0) {
         if (param0 != -1) {
           field_o = (String[]) null;
           if (19 == this.field_p.field_g) {
             this.field_p = this.field_p.d((byte) -120);
-            return this.field_p.field_e.a((byte) -102, false);
+            return this.field_p.field_e.getTallyStepDelay((byte) -102, false);
           }
           lc.a(-1);
           this.field_g = this.field_g - 1;
@@ -46,7 +46,7 @@ final class gj extends ta {
         }
         if (19 == this.field_p.field_g) {
           this.field_p = this.field_p.d((byte) -120);
-          return this.field_p.field_e.a((byte) -102, false);
+          return this.field_p.field_e.getTallyStepDelay((byte) -102, false);
         }
         lc.a(-1);
         this.field_g = this.field_g - 1;

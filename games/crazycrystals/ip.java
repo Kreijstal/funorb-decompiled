@@ -76,10 +76,10 @@ final class ip implements WidgetRenderer {
     final static void a(int param0, boolean param1) {
         LevelLostEntrancePhase.field_g = 0;
         mb.field_f = ByteArrayPoolSupport.field_b;
-        ue.field_a = 0;
+        FrontendMenu.field_a = 0;
         wn.field_b = 0;
         AwtRasterBuffer.field_f = new MenuSelectionInput(2);
-        AwtRasterBuffer.field_f.initializeSelection((byte) 41, param1, DequeWidgetContainer.a(param0, IsaacRandom.field_h, qh.field_i), -1);
+        AwtRasterBuffer.field_f.initializeSelection((byte) 41, param1, DequeWidgetContainer.a(param0, IsaacRandom.field_h, ScoreModifierCountStep.field_i), -1);
     }
 
     final static void a(int param0, RgbSprite[] param1, int param2, int param3, int param4, int param5, int param6) {

@@ -4,7 +4,7 @@
 import java.io.*;
 import java.util.*;
 
-final class uk extends nf {
+final class BallCountStep extends nf {
     private int field_h;
     private int field_k;
     static PcmSample field_i;
@@ -15,14 +15,14 @@ final class uk extends nf {
         int var1 = -52 / ((param0 + 61) / 60);
     }
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 >= -127) {
           this.field_h = 65;
         }
-        return (pb) ((Object) new mn());
+        return (ScoreTallyStep) ((Object) new KeyCountStep());
     }
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
         PuzzleTile stackIn_2_0 = null;
         int stackIn_6_0 = 0;
@@ -74,7 +74,7 @@ final class uk extends nf {
           try {
             try {
               if (param0 != -9762) {
-                uk.releaseDeclaredStaticReferences(-48);
+                BallCountStep.releaseDeclaredStaticReferences(-48);
               }
               if (null == ModalDialogHost.field_z[0]) {
                 ModalDialogHost.field_z[0] = b.a(0, (InputStream) ((Object) new ByteArrayInputStream(ba.field_k.getFileByName(7693, "tutorial.ccl", ""))), qp.field_g);
@@ -171,19 +171,19 @@ final class uk extends nf {
         }
     }
 
-    uk() {
+    BallCountStep() {
         this.field_h = 0;
         this.field_k = 0;
     }
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         int var2 = -37 % ((param0 - 29) / 42);
         TextLayout.field_d.playSampleWithPan(cf.field_d, 100, 48 * (KeyTile.field_m * this.field_h), this.field_k / this.field_h);
         this.field_h = 0;
         this.field_k = 0;
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
         int var6 = CrazyCrystals.field_B;
         param2 = param2 + param3;
         if (!param0) {
@@ -211,7 +211,7 @@ final class uk extends nf {
         try {
           var2_int = param1.length();
           if (param0 < 43) {
-            uk.d(38);
+            BallCountStep.d(38);
           }
           var3 = 0;
           while (true) {

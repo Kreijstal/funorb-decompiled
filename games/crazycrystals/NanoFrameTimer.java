@@ -44,7 +44,7 @@ final class NanoFrameTimer extends FrameTimer {
         if (param3 < 126) {
           return (RgbSprite[]) null;
         }
-        return ue.a(9, param0, 1, param2, param1);
+        return FrontendMenu.a(9, param0, 1, param2, param1);
     }
 
     public static void b(byte param0) {
@@ -93,7 +93,7 @@ final class NanoFrameTimer extends FrameTimer {
             }
             var5 = new byte[var3_int];
             param0.position = param0.position + MidiNoteMask.field_f.a(param0.payload, 0, -1, var3_int, param0.position, var5);
-            var6 = gd.decodeCp1252String((byte) 61, var5, 0, var3_int);
+            var6 = BombCountStep.decodeCp1252String((byte) 61, var5, 0, var3_int);
             stackIn_3_0 = var6;
             return stackIn_3_0;
           } catch (java.lang.Exception decompiledCaughtParameter0) {

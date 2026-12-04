@@ -1,27 +1,27 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sh extends qc {
+final class BombRevealStep extends qc {
     private int field_k;
     static String field_l;
     static String field_m;
     private int field_j;
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 > -127) {
-          return (pb) null;
+          return (ScoreTallyStep) null;
         }
-        return (pb) ((Object) new ac());
+        return (ScoreTallyStep) ((Object) new BallRevealStep());
     }
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         int var2 = -16 / ((param0 - 29) / 42);
         TextLayout.field_d.playSampleWithPan(TeleportTile.field_p, 100, this.field_k * (KeyTile.field_m * 48), this.field_j / this.field_k);
         this.field_j = 0;
         this.field_k = 0;
     }
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
         Bomb stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -53,14 +53,14 @@ final class sh extends qc {
     public static void releaseDeclaredStaticReferences(int param0) {
         field_l = null;
         if (param0 <= 83) {
-          sh.releaseDeclaredStaticReferences(100);
+          BombRevealStep.releaseDeclaredStaticReferences(100);
           field_m = null;
           return;
         }
         field_m = null;
     }
 
-    sh() {
+    BombRevealStep() {
         this.field_k = 0;
         this.field_j = 0;
     }

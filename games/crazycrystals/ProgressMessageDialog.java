@@ -132,13 +132,13 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final static void a(int param0, boolean param1, PuzzleTile[][] param2, int param3, int param4) {
         try {
-          ul.a(new LaserTraceCursor(param0, param3, -1, 0), param1, param2, (byte) 102);
-          ul.a(new LaserTraceCursor(param0, param3, 1, 0), param1, param2, (byte) 48);
-          ul.a(new LaserTraceCursor(param0, param3, 0, -1), param1, param2, (byte) 92);
+          SecondCrystalRevealStep.a(new LaserTraceCursor(param0, param3, -1, 0), param1, param2, (byte) 102);
+          SecondCrystalRevealStep.a(new LaserTraceCursor(param0, param3, 1, 0), param1, param2, (byte) 48);
+          SecondCrystalRevealStep.a(new LaserTraceCursor(param0, param3, 0, -1), param1, param2, (byte) 92);
           if (param4 != 77) {
             ProgressMessageDialog.a(-116, false, (PuzzleTile[][]) null, -41, 3);
           }
-          ul.a(new LaserTraceCursor(param0, param3, 0, 1), param1, param2, (byte) 113);
+          SecondCrystalRevealStep.a(new LaserTraceCursor(param0, param3, 0, 1), param1, param2, (byte) 113);
         } catch (RuntimeException runtimeException) {
           throw dn.wrapClientException((Throwable) ((Object) runtimeException), "na.JA(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ')');
         }

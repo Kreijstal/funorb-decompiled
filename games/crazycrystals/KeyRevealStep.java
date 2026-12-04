@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fg extends pd {
+final class KeyRevealStep extends pd {
     static int[] field_j;
     static String field_l;
     static java.awt.Font field_i;
     private int field_h;
     private int field_k;
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
         KeyTile stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -19,7 +19,7 @@ final class fg extends pd {
           this.field_k = this.field_k + 1;
           this.field_h = this.field_h + param3;
           if (param0) {
-            this.a((byte) 104);
+            this.playQueuedTallySounds((byte) 104);
           }
           stackIn_3_0 = new KeyTile(3 & q.field_a[LaserBeamTile.field_n[param1]].field_c[param2], IsaacRandom.field_g);
           return (PuzzleTile) ((Object) stackIn_3_0);
@@ -37,22 +37,22 @@ final class fg extends pd {
         }
     }
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 >= -127) {
-          return (pb) null;
+          return (ScoreTallyStep) null;
         }
-        return (pb) ((Object) new rn());
+        return (ScoreTallyStep) ((Object) new SpiderRevealStep());
     }
 
     final static void c(byte param0) {
         if (param0 != 95) {
-          fg.releaseDeclaredStaticReferences(-20);
+          KeyRevealStep.releaseDeclaredStaticReferences(-20);
         }
     }
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         int var2 = -55 / ((29 - param0) / 42);
-        TextLayout.field_d.playSampleWithPan(ti.field_m, 100, this.field_k * (KeyTile.field_m * 48), this.field_h / this.field_k);
+        TextLayout.field_d.playSampleWithPan(SpiderCountStep.field_m, 100, this.field_k * (KeyTile.field_m * 48), this.field_h / this.field_k);
         this.field_h = 0;
         this.field_k = 0;
     }
@@ -64,7 +64,7 @@ final class fg extends pd {
         int var1 = -114 % ((param0 + 30) / 53);
     }
 
-    fg() {
+    KeyRevealStep() {
         this.field_h = 0;
         this.field_k = 0;
     }

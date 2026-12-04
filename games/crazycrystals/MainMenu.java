@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class re extends ue {
+final class MainMenu extends FrontendMenu {
     int field_f;
     private int field_l;
     private int[] field_t;
@@ -74,14 +74,14 @@ final class re extends ue {
           var4 = 106 - CachedArchiveSource.field_m.field_o;
           var3.draw(20, var4 + this.field_q);
           var5 = 56 + this.field_q;
-          if (0 != ul.field_g &&
+          if (0 != SecondCrystalRevealStep.field_g &&
             o.field_h.equals("top")) {
             var5 = -8 + this.field_q;
           }
           vp.field_i[0][this.field_m].drawScaled(-46 + (kf.field_c + 20), var5, 42, 63);
           vp.field_i[0][this.field_m].drawScaled(me.field_b + 20 + 4, var5, 42, 63);
           if (param1) {
-            re.d((byte) 114);
+            MainMenu.d((byte) 114);
           }
           for (var6 = 0; var6 < this.field_d.length; var6++) {
             if (~param0 != ~var6) {
@@ -102,7 +102,7 @@ final class re extends ue {
           this.a(this.field_d[6], var6Lifetime2, qd.field_r, true);
           stackIn_34_0 = (this.field_b.field_c == 7) ? 16777215 : 12640511;
           var6Lifetime3 = stackIn_34_0;
-          if (rb.field_h >= 2 &&
+          if (MembershipBenefitsMenu.field_h >= 2 &&
             MouseInputHandler.field_b == this) {
             if (!sg.field_a) {
               return;
@@ -117,7 +117,7 @@ final class re extends ue {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean handleMenuAction(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -131,7 +131,7 @@ final class re extends ue {
             var2_int <= 4 &&
             this.field_b.isClickOrConfirmRequested(true)) {
             var3 = jl.field_c[var2_int];
-            MouseInputHandler.field_b = (ue) ((Object) new da(this, var2_int, this.field_d[var2_int].field_d, var3));
+            MouseInputHandler.field_b = (FrontendMenu) ((Object) new LevelSelectionMenu(this, var2_int, this.field_d[var2_int].field_d, var3));
             return true;
           }
           if (var2_int == 5 &&
@@ -169,7 +169,7 @@ final class re extends ue {
           if ((var2_int == 5 ||
             var2_int == 6) &&
             this.field_b.isPointerHeld(-1)) {
-            var3Lifetime1 = qh.field_i - 6 + (-this.field_d[var2_int].field_a + (-9 - this.field_r));
+            var3Lifetime1 = ScoreModifierCountStep.field_i - 6 + (-this.field_d[var2_int].field_a + (-9 - this.field_r));
             if (var3Lifetime1 >= 0) {
               if (64 < var3Lifetime1) {
                 var3Lifetime1 = 64;
@@ -220,17 +220,17 @@ final class re extends ue {
           }
           if (var2_int == 8 &&
             this.field_b.isClickOrConfirmRequested(true)) {
-            MouseInputHandler.field_b = (ue) ((Object) new m(this, 8, MusicPatchEnvelope.field_h, 0, 70, false));
+            MouseInputHandler.field_b = (FrontendMenu) ((Object) new HighscoreCategoryMenu(this, 8, MusicPatchEnvelope.field_h, 0, 70, false));
             return true;
           }
           if (var2_int == 9 &&
             this.field_b.isClickOrConfirmRequested(true)) {
-            MouseInputHandler.field_b = (ue) ((Object) new m(this, 9, PlayerTileEntity.field_G, 1, 25, false));
+            MouseInputHandler.field_b = (FrontendMenu) ((Object) new HighscoreCategoryMenu(this, 9, PlayerTileEntity.field_G, 1, 25, false));
             return true;
           }
           if (10 == var2_int &&
             this.field_b.isClickOrConfirmRequested(true)) {
-            MouseInputHandler.field_b = (ue) ((Object) new vn((m) null, this, false));
+            MouseInputHandler.field_b = (FrontendMenu) ((Object) new GuestAccountMenu((HighscoreCategoryMenu) null, this, false));
             return true;
           }
           if (var2_int == 11) {
@@ -238,7 +238,7 @@ final class re extends ue {
               return false;
             }
             q.a(false);
-            ta.openQuitPage(le.b((byte) -20), 19);
+            AnimatedScoreTallyPhase.openQuitPage(le.b((byte) -20), 19);
           }
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -248,10 +248,10 @@ final class re extends ue {
         }
     }
 
-    final void b(int param0) {
+    final void drawMenu(int param0) {
         try {
           if (param0 != 8) {
-            re.d((byte) 102);
+            MainMenu.d((byte) 102);
           }
           this.e(79);
           this.a(-1, false);
@@ -334,7 +334,7 @@ final class re extends ue {
           }
           this.a(param1, (byte) -18);
           if (param0 != 20) {
-            this.a(-34);
+            this.handleMenuAction(-34);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -370,7 +370,7 @@ final class re extends ue {
           }
           this.field_q = this.field_q + this.field_g;
           if (param0 < 46) {
-            this.b(-112);
+            this.drawMenu(-112);
           }
           if (this.field_q >= 0) {
             this.field_q = 0;
@@ -438,7 +438,7 @@ final class re extends ue {
               }
             }
             if (param0) {
-              re.d((byte) -80);
+              MainMenu.d((byte) -80);
             }
             Runtime.getRuntime().exec("cmd /c start \"j\" \"" + param1 + "\"");
             return true;
@@ -504,7 +504,7 @@ final class re extends ue {
         }
     }
 
-    final void a(boolean param0) {
+    final void updateMenu(boolean param0) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -513,14 +513,14 @@ final class re extends ue {
         try {
           this.f(-114);
           this.d(14);
-          if (rb.field_h >= 2 &&
+          if (MembershipBenefitsMenu.field_h >= 2 &&
             MusicPatchEnvelope.field_k[12]) {
             for (var2_int = 0; var2_int < 5; var2_int++) {
               FrameTimer.field_b[var2_int] = jl.field_c[var2_int];
             }
             ll.field_a = "All levels considered reached - free player restrictions may apply";
           }
-          super.a(param0);
+          super.updateMenu(param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -549,7 +549,7 @@ final class re extends ue {
         }
     }
 
-    re() {
+    MainMenu() {
         super(12);
         int incrementValue$10 = 0;
         int incrementValue$11 = 0;
@@ -679,7 +679,7 @@ final class re extends ue {
           }
           if (param0 != -1) {
             var3 = (String) null;
-            re.openHttpUrlOnWindows(true, (String) null);
+            MainMenu.openHttpUrlOnWindows(true, (String) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

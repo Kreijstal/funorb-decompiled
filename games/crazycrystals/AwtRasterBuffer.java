@@ -78,14 +78,14 @@ abstract class AwtRasterBuffer {
             }
             if (20 <= var6) {
               if (var6 < 30) {
-                eq.field_k.drawAdditive(var3, var4, 256);
+                FirstCrystalCountStep.field_k.drawAdditive(var3, var4, 256);
               } else {
                 var7Lifetime9 = 256 * (-var6 + 50) / 20;
-                eq.field_k.drawAdditive(var3, var4, var7Lifetime9);
+                FirstCrystalCountStep.field_k.drawAdditive(var3, var4, var7Lifetime9);
               }
             } else {
               var7Lifetime9 = 256 * var6 / 20;
-              eq.field_k.drawAdditive(var3, var4, var7Lifetime9);
+              FirstCrystalCountStep.field_k.drawAdditive(var3, var4, var7Lifetime9);
             }
           }
           var6Lifetime4 = sn.field_c - 140;
@@ -125,14 +125,14 @@ abstract class AwtRasterBuffer {
             var6Lifetime1 < 50) {
             if (20 <= var6Lifetime1) {
               if (var6Lifetime1 < 30) {
-                eq.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, 256);
+                FirstCrystalCountStep.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, 256);
               } else {
                 var7Lifetime1 = 256 * (-var6Lifetime1 + 50) / 20;
-                eq.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, var7Lifetime1);
+                FirstCrystalCountStep.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, var7Lifetime1);
               }
             } else {
               var7Lifetime1 = 256 * var6Lifetime1 / 20;
-              eq.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, var7Lifetime1);
+              FirstCrystalCountStep.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, var7Lifetime1);
             }
           }
           var6Lifetime1Lifetime1 = sn.field_c - 140;
@@ -171,7 +171,7 @@ abstract class AwtRasterBuffer {
         }
         if (20 > var6Lifetime2) {
           var7Lifetime4 = 256 * var6Lifetime2 / 20;
-          eq.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, var7Lifetime4);
+          FirstCrystalCountStep.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, var7Lifetime4);
           var6Lifetime2 = sn.field_c - 140;
           if (0 < var6Lifetime2) {
             var7Lifetime4Lifetime1 = 256;
@@ -183,7 +183,7 @@ abstract class AwtRasterBuffer {
           return;
         }
         if (var6Lifetime2 < 30) {
-          eq.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, 256);
+          FirstCrystalCountStep.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, 256);
           var6Lifetime2 = sn.field_c - 140;
           if (0 < var6Lifetime2) {
             var7Lifetime5 = 256;
@@ -195,7 +195,7 @@ abstract class AwtRasterBuffer {
           return;
         }
         var7Lifetime6 = 256 * (-var6Lifetime2 + 50) / 20;
-        eq.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, var7Lifetime6);
+        FirstCrystalCountStep.field_k.drawAdditive(var3Lifetime1, var4Lifetime1, var7Lifetime6);
         var6Lifetime3 = sn.field_c - 140;
         if (0 < var6Lifetime3) {
           var7Lifetime7 = 256;

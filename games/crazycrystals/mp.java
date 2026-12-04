@@ -43,7 +43,7 @@ final class mp extends DualLinkNode {
           if (!il.b(-120)) {
             MirrorTile.field_n = param6;
             qc.field_i = null;
-            qh.field_f = param5;
+            ScoreModifierCountStep.field_f = param5;
             ji.field_x = param1;
             dg.field_a = param3;
             lc.field_c = ResultScenePhase.field_b;

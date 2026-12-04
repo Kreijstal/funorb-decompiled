@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class pb {
+abstract class ScoreTallyStep {
     static String field_c;
     static String field_b;
     static int field_a;
 
-    abstract pb b(byte param0);
+    abstract ScoreTallyStep nextTallyStep(byte param0);
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -31237) {
@@ -16,17 +16,17 @@ abstract class pb {
         field_c = null;
     }
 
-    abstract int a(int param0, int param1);
+    abstract int getPlayerTallyItemCount(int param0, int param1);
 
-    abstract void a(boolean param0, ta param1, boolean param2);
+    abstract void advanceTallyBoardCursor(boolean param0, AnimatedScoreTallyPhase param1, boolean param2);
 
-    void a(boolean param0, int param1, int param2, int param3) {
+    void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
         if (!param0) {
           field_c = (String) null;
         }
     }
 
-    void a(byte param0, ta param1) {
+    void startTallyStep(byte param0, AnimatedScoreTallyPhase param1) {
         try {
           if (param0 != 19) {
             field_a = 19;
@@ -36,11 +36,11 @@ abstract class pb {
         }
     }
 
-    void a(byte param0) {
+    void playQueuedTallySounds(byte param0) {
         int var2 = -66 % ((29 - param0) / 42);
     }
 
-    abstract int a(byte param0, boolean param1);
+    abstract int getTallyStepDelay(byte param0, boolean param1);
 
     final static void a(int param0, PlatformTaskDispatcher param1, int param2, int param3, int param4, int param5, String param6, int param7, int param8) {
         try {
@@ -63,7 +63,7 @@ abstract class pb {
         }
     }
 
-    abstract void a(int param0, int param1, ta param2);
+    abstract void tallyPlayerItem(int param0, int param1, AnimatedScoreTallyPhase param2);
 
     final static int roundUpPowerOfTwo(int param0, byte param1) {
         param0--;
@@ -75,7 +75,7 @@ abstract class pb {
           param0 = param0 | param0 >>> 16;
           return 1 + param0;
         }
-        pb.clearStaticReferences(73);
+        ScoreTallyStep.clearStaticReferences(73);
         param0 = param0 | param0 >>> 16;
         return 1 + param0;
     }

@@ -47,12 +47,12 @@ final class LevelCompleteScene extends AnimatedResultScene {
         var19 = CrazyCrystals.field_B;
         try {
           AsyncUrlDownload.field_j = new int[]{0, 0, -8144, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
-          var1_int = rn.field_o.length;
+          var1_int = SpiderRevealStep.field_o.length;
           var21 = new int[var1_int];
           var20 = var21;
           var2 = var20;
           for (var3 = 0; var1_int > var3; var3++) {
-            var4_ref_jg = rn.field_o[var3];
+            var4_ref_jg = SpiderRevealStep.field_o[var3];
             var4_ref_jg.computeMeshBounds(32767);
             vh.a(var3, 10718);
             var5 = var4_ref_jg.field_j + var4_ref_jg.field_x >> 1;
@@ -73,9 +73,9 @@ final class LevelCompleteScene extends AnimatedResultScene {
           var7Lifetime1 = 0;
           var8Lifetime1 = rl.sampleFixedPointSine(var6Lifetime1, (byte) -23) >> 8;
           var9Lifetime1 = tm.a(var6Lifetime1, 500) >> 8;
-          if (qh.field_i != -1 &&
+          if (ScoreModifierCountStep.field_i != -1 &&
             IsaacRandom.field_h != -1) {
-            var7Lifetime1 = qh.field_i - 320;
+            var7Lifetime1 = ScoreModifierCountStep.field_i - 320;
             var9Lifetime1 = -128;
             var8Lifetime1 = -IsaacRandom.field_h + 240;
           }
@@ -93,15 +93,15 @@ final class LevelCompleteScene extends AnimatedResultScene {
           if (param0 != -67) {
             return;
           }
-          for (var15 = 0; var15 < rn.field_o.length; var15++) {
+          for (var15 = 0; var15 < SpiderRevealStep.field_o.length; var15++) {
             var16 = 0;
-            for (var17_int = 1; rn.field_o.length > var17_int; var17_int++) {
+            for (var17_int = 1; SpiderRevealStep.field_o.length > var17_int; var17_int++) {
               if (var21[var17_int] > var21[var16]) {
                 var16 = var17_int;
               }
             }
             var21[var16] = -2147483648;
-            var17 = rn.field_o[var16];
+            var17 = SpiderRevealStep.field_o[var16];
             vh.a(var16, 10718);
             for (var18 = 0; var18 < 3; var18++) {
               kf.field_a[var18] = kf.field_a[var18] + je.field_d[var15][var18];
@@ -171,24 +171,24 @@ final class LevelCompleteScene extends AnimatedResultScene {
             var8 = stackIn_7_0;
             var3 = var8;
             var4 = LevelCompleteEntrancePhase.field_f[LaserBeamTile.field_n[var2]];
-            var8.drawGrayModulated(-37 + 15 * m.field_l[var2], -37 + (240 + jj.field_b) + 0 - 24, var4);
+            var8.drawGrayModulated(-37 + 15 * HighscoreCategoryMenu.field_l[var2], -37 + (240 + jj.field_b) + 0 - 24, var4);
             if (q.field_a[LaserBeamTile.field_n[var2]].field_i != 0) {
-              go.field_l.drawRightAligned(Integer.toString(q.field_a[LaserBeamTile.field_n[var2]].field_i), 15 * (m.field_l[var2] + 9) - 37, 460 + (0 + jj.field_b - 255), var4, -1);
+              go.field_l.drawRightAligned(Integer.toString(q.field_a[LaserBeamTile.field_n[var2]].field_i), 15 * (HighscoreCategoryMenu.field_l[var2] + 9) - 37, 460 + (0 + jj.field_b - 255), var4, -1);
             }
             if (0 != pd.field_g[var2]) {
-              go.field_l.drawRightAligned(Integer.toString(pd.field_g[var2]), -37 + (m.field_l[var2] + 9) * 15, -255 + (0 + jj.field_b) + 480, 16760896, -1);
+              go.field_l.drawRightAligned(Integer.toString(pd.field_g[var2]), -37 + (HighscoreCategoryMenu.field_l[var2] + 9) * 15, -255 + (0 + jj.field_b) + 480, 16760896, -1);
             }
             if (!vh.field_a) {
               for (var5 = ib.field_l[var2]; LevelLostScene.field_i[var2] > var5; var5++) {
                 var6 = (ScoreModifier) (vm.field_j[var2].elementAt(var5));
-                an.field_q.drawString(var6.field_a, -37 + m.field_l[var2] * 15, 252 + (jj.field_b - 255) + 15 * (var5 + TextHotspotBounds.field_m[var2]), var4, -1);
+                an.field_q.drawString(var6.field_a, -37 + HighscoreCategoryMenu.field_l[var2] * 15, 252 + (jj.field_b - 255) + 15 * (var5 + TextHotspotBounds.field_m[var2]), var4, -1);
                 stackIn_20_0 = an.field_q;
                 if (var6.field_e == 0) {
                   stackIn_21_1 = "<times>2";
                 } else {
                   stackIn_21_1 = Integer.toString(var6.field_e);
                 }
-                ((BinaryBitmapFont) (Object) stackIn_20_0).drawRightAligned(stackIn_21_1, 135 + (15 * m.field_l[var2] - 37), -15 + (jj.field_b + (TextHotspotBounds.field_m[var2] + var5) * 15 + 12), 16760896, -1);
+                ((BinaryBitmapFont) (Object) stackIn_20_0).drawRightAligned(stackIn_21_1, 135 + (15 * HighscoreCategoryMenu.field_l[var2] - 37), -15 + (jj.field_b + (TextHotspotBounds.field_m[var2] + var5) * 15 + 12), 16760896, -1);
               }
             }
           }
@@ -264,9 +264,9 @@ final class LevelCompleteScene extends AnimatedResultScene {
         TextLayout.field_d.playSampleWithPan(wc.field_q, 100, 128 * qd.field_r, 8192);
         var2 = 31;
         var3 = 11;
-        if (ul.field_g != 1) {
-          if (ul.field_g != 2) {
-            if (ul.field_g != 3) {
+        if (SecondCrystalRevealStep.field_g != 1) {
+          if (SecondCrystalRevealStep.field_g != 2) {
+            if (SecondCrystalRevealStep.field_g != 3) {
               var1 = new String[]{"      @   @@@ @ @ @@@ @        ", "      @   @   @ @ @   @        ", "      @   @@  @ @ @@  @        ", "      @   @    @  @   @        ", "      @@@ @@@  @  @@@ @@@      ", "                               ", "@@@ @@@ @ @ @@@ @   @@@ @@@ @@@", "@   @ @ @@@ @ @ @   @    @  @  ", "@   @ @ @ @ @@@ @   @@   @  @@ ", "@   @ @ @ @ @   @   @    @  @  ", "@@@ @@@ @ @ @   @@@ @@@  @  @@@"};
             } else {
               var1 = new String[]{"     @@@ @@@ @ @    @@  @@@    ", "     @    @  @@@    @ @ @ @    ", "     @@@  @  @ @    @ @ @ @    ", "     @    @  @ @    @ @ @ @    ", "     @   @@@ @ @    @@  @@@    ", "                               ", "             @                 ", "            @                  ", "      @  @ @@@ @ @ @@@ @       ", "      @@ @  @  @ @ @   @       ", "      @ @@  @  @ @ @@@ @       ", "      @  @  @  @ @ @   @       ", "      @  @ @@@  @  @@@ @@@     "};
@@ -285,7 +285,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
             var4++;
           }
         }
-        m.field_l = new int[var4];
+        HighscoreCategoryMenu.field_l = new int[var4];
         pd.field_g = new int[var4];
         LaserBeamTile.field_n = new int[var4];
         var4Lifetime1 = 0;
@@ -298,7 +298,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         }
         var5Lifetime2 = (-(11 * var4Lifetime1) + 39) / 2;
         for (var6 = 0; var4Lifetime1 > var6; var6++) {
-          m.field_l[var6] = var5Lifetime2 + var6 * 11;
+          HighscoreCategoryMenu.field_l[var6] = var5Lifetime2 + var6 * 11;
         }
         if (!vh.field_a) {
           this.buildPlayerBonusBreakdowns(15);
@@ -306,15 +306,15 @@ final class LevelCompleteScene extends AnimatedResultScene {
         var8 = 0;
         var6Lifetime1 = var8;
         while (var8 < var4Lifetime1) {
-          FloatingScoreLabel.field_a[15][m.field_l[var8]] = aj.field_s;
-          FloatingScoreLabel.field_a[15][m.field_l[var8] + 1] = aj.field_s;
-          FloatingScoreLabel.field_a[15][2 + m.field_l[var8]] = aj.field_s;
-          FloatingScoreLabel.field_a[16][m.field_l[var8]] = aj.field_s;
-          FloatingScoreLabel.field_a[16][m.field_l[var8] + 1] = aj.field_s;
-          FloatingScoreLabel.field_a[16][m.field_l[var8] + 2] = aj.field_s;
-          FloatingScoreLabel.field_a[17][m.field_l[var8]] = aj.field_s;
-          FloatingScoreLabel.field_a[17][1 + m.field_l[var8]] = aj.field_s;
-          FloatingScoreLabel.field_a[17][2 + m.field_l[var8]] = aj.field_s;
+          FloatingScoreLabel.field_a[15][HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
+          FloatingScoreLabel.field_a[15][HighscoreCategoryMenu.field_l[var8] + 1] = aj.field_s;
+          FloatingScoreLabel.field_a[15][2 + HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
+          FloatingScoreLabel.field_a[16][HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
+          FloatingScoreLabel.field_a[16][HighscoreCategoryMenu.field_l[var8] + 1] = aj.field_s;
+          FloatingScoreLabel.field_a[16][HighscoreCategoryMenu.field_l[var8] + 2] = aj.field_s;
+          FloatingScoreLabel.field_a[17][HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
+          FloatingScoreLabel.field_a[17][1 + HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
+          FloatingScoreLabel.field_a[17][2 + HighscoreCategoryMenu.field_l[var8]] = aj.field_s;
           var8++;
         }
         jj.field_b = (int)Math.floor(-172.5);
@@ -418,7 +418,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         } else {
           stackIn_24_3 = null;
           stackIn_24_4 = null;
-          stackIn_24_5 = mn.field_m;
+          stackIn_24_5 = KeyCountStep.field_m;
         }
         stackIn_17_0[stackIn_23_2] = (ScoreModifier) ((Object) new fh(stackIn_24_5, 50, var2, var3));
         stackIn_17_0[6] = (ScoreModifier) ((Object) new le(PasswordValidator.field_l, 0, var2, var3));
@@ -450,7 +450,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
         if (jj.field_b >= 0) {
           this.field_g = this.field_g + 1;
           if (bp.field_c[11] << 2 <= this.field_g) {
-            this.field_g = fg.field_j[11] << 2;
+            this.field_g = KeyRevealStep.field_j[11] << 2;
           }
         }
         var2 = 0;

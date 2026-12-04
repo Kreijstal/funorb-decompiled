@@ -1,9 +1,9 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vn extends ue {
+final class GuestAccountMenu extends FrontendMenu {
     static int field_f;
-    private m field_t;
+    private HighscoreCategoryMenu field_t;
     private int field_j;
     private boolean field_r;
     private boolean field_p;
@@ -11,7 +11,7 @@ final class vn extends ue {
     private boolean field_k;
     private boolean field_n;
     private int field_l;
-    private re field_g;
+    private MainMenu field_g;
     private int field_q;
     private int field_v;
     private int field_e;
@@ -21,10 +21,10 @@ final class vn extends ue {
     static String field_i;
     static String field_m;
 
-    final void b(int param0) {
+    final void drawMenu(int param0) {
         int var15 = 0;
         int stackIn_5_0 = 0;
-        re stackIn_9_0 = null;
+        MainMenu stackIn_9_0 = null;
         int stackIn_10_1 = 0;
         int stackIn_63_0 = 0;
         int stackIn_74_0 = 0;
@@ -63,7 +63,7 @@ final class vn extends ue {
         var16 = CrazyCrystals.field_B;
         this.field_g.e(41);
         if (param0 != 8) {
-          this.b(-19);
+          this.drawMenu(-19);
         }
         var2 = 580 * ByteStorage.field_a * ByteStorage.field_a / 400 + 30;
         if (!this.field_n) {
@@ -80,7 +80,7 @@ final class vn extends ue {
         }
         stackIn_9_0 = this.field_g;
         stackIn_10_1 = (this.field_u) ? -1 : 10;
-        ((re) (Object) stackIn_9_0).a(stackIn_10_1, false);
+        ((MainMenu) (Object) stackIn_9_0).a(stackIn_10_1, false);
         if (ByteStorage.field_a != 20) {
           return;
         }
@@ -100,8 +100,8 @@ final class vn extends ue {
           if (this.a(var10, (byte) -92) && (!this.field_n ||
             0 != (var6 & 1 << var10))) {
             regionExit1: {
-              if (this.field_o != var10 && (!(var8 <= qh.field_i) ||
-                !(32 + var8 > qh.field_i) ||
+              if (this.field_o != var10 && (!(var8 <= ScoreModifierCountStep.field_i) ||
+                !(32 + var8 > ScoreModifierCountStep.field_i) ||
                 !(IsaacRandom.field_h >= var9) ||
                 !(IsaacRandom.field_h < var9 + 32))) {
                 var11 = DraggableWidgetContainer.field_B;
@@ -200,7 +200,7 @@ final class vn extends ue {
           ((BinaryBitmapFont) (Object) stackIn_85_0).drawString(stackIn_86_1, 510, -5 + (64 + this.field_h), 16760896, -1);
           go.field_l.drawRightAligned(lc.field_b, 510, this.field_h + 64 + 15, 8438015, -1);
           if (var12 == 0) {
-            for (var15 = 0; var15 < eq.field_l[var5]; var15++) {
+            for (var15 = 0; var15 < FirstCrystalCountStep.field_l[var5]; var15++) {
               ne.field_i.draw(5 * var15 + 510, this.field_h + 64);
             }
           } else {
@@ -236,7 +236,7 @@ final class vn extends ue {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean handleMenuAction(int param0) {
         if (this.field_b.field_c == 0 &&
           this.field_b.isClickOrConfirmRequested(true) &&
           rc.a(-70)) {
@@ -275,7 +275,7 @@ final class vn extends ue {
         var4 = CrazyCrystals.field_B;
         var2 = 0;
         if (param0 > -32) {
-          this.a(10);
+          this.handleMenuAction(10);
         }
         for (var3 = 0; var3 < 17; var3++) {
           if (this.a(var3, (byte) -92)) {
@@ -358,7 +358,7 @@ final class vn extends ue {
         return;
     }
 
-    final void a(boolean param0) {
+    final void updateMenu(boolean param0) {
         int var6 = 0;
         int var2;
         int var3;
@@ -371,10 +371,10 @@ final class vn extends ue {
             ByteStorage.field_a = ByteStorage.field_a - 1;
           }
           if (0 == ByteStorage.field_a) {
-            MouseInputHandler.field_b = (ue) ((Object) this.field_g);
+            MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_g);
             this.field_g.a(this.field_b.field_i, -13880);
           }
-          this.field_g.a(param0);
+          this.field_g.updateMenu(param0);
           return;
         }
         if (!this.field_n) {
@@ -479,7 +479,7 @@ final class vn extends ue {
               this.field_b.field_i = false;
             }
             this.field_b.captureCurrentKey((byte) -124);
-            if (this.a(112)) {
+            if (this.handleMenuAction(112)) {
               return;
             }
           } while (WallTile.field_q != 13 &&
@@ -506,12 +506,12 @@ final class vn extends ue {
           }
           if (ByteStorage.field_a == 0) {
             if (!this.field_r) {
-              MouseInputHandler.field_b = (ue) ((Object) this.field_t);
+              MouseInputHandler.field_b = (FrontendMenu) ((Object) this.field_t);
               this.field_t.a(this.field_b.field_i, -13880);
               decompiledFrameRemainder0 = false;
             }
             else {
-              MouseInputHandler.field_b = (ue) ((Object) new rb(this.field_g, this.field_b.field_i));
+              MouseInputHandler.field_b = (FrontendMenu) ((Object) new MembershipBenefitsMenu(this.field_g, this.field_b.field_i));
             }
           }
           if (decompiledFrameRemainder0) {
@@ -521,11 +521,11 @@ final class vn extends ue {
 
     }
 
-    vn(m param0, re param1, boolean param2) {
+    GuestAccountMenu(HighscoreCategoryMenu param0, MainMenu param1, boolean param2) {
         super(3);
         this.field_o = -1;
         try {
-          if (!(MouseInputHandler.field_b instanceof vn)) {
+          if (!(MouseInputHandler.field_b instanceof GuestAccountMenu)) {
             ByteStorage.field_a = 0;
           }
           this.field_g = param1;

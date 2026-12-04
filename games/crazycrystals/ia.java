@@ -41,10 +41,10 @@ final class ia extends ScoreModifier {
           if (pe.field_i == -1 &&
             ce.field_gb == -1) {
             ce.field_gb = IsaacRandom.field_h;
-            pe.field_i = qh.field_i;
+            pe.field_i = ScoreModifierCountStep.field_i;
           }
           boolean decompiledFrameRemainder0 = true;
-          cl.field_o = cl.field_o + 1;
+          ScoreModifierRevealStep.field_o = ScoreModifierRevealStep.field_o + 1;
           if (param1 != null) {
             decompiledFrameRemainder0 = !(param1.equals(kf.field_f));
           } else {
@@ -52,8 +52,8 @@ final class ia extends ScoreModifier {
           }
           if (decompiledFrameRemainder0) {
             if (!StripedProgressWidget.field_F) {
-              if (cl.field_o >= GzipDecompressor.field_a) {
-                stackIn_20_0 = (cl.field_o < GzipDecompressor.field_a + AccountRequestState.field_a) ? 1 : 0;
+              if (ScoreModifierRevealStep.field_o >= GzipDecompressor.field_a) {
+                stackIn_20_0 = (ScoreModifierRevealStep.field_o < GzipDecompressor.field_a + AccountRequestState.field_a) ? 1 : 0;
               } else {
                 stackIn_20_0 = 0;
               }
@@ -62,15 +62,15 @@ final class ia extends ScoreModifier {
             }
             var2_int = stackIn_20_0;
             if (param1 == null) {
-              cl.field_o = 0;
+              ScoreModifierRevealStep.field_o = 0;
             } else {
               if (StripedProgressWidget.field_F) {
-                cl.field_o = GzipDecompressor.field_a;
+                ScoreModifierRevealStep.field_o = GzipDecompressor.field_a;
               } else {
                 if (var2_int != 0) {
-                  cl.field_o = GzipDecompressor.field_a;
+                  ScoreModifierRevealStep.field_o = GzipDecompressor.field_a;
                 } else {
-                  cl.field_o = 0;
+                  ScoreModifierRevealStep.field_o = 0;
                 }
               }
             }
@@ -86,16 +86,16 @@ final class ia extends ScoreModifier {
           }
           kf.field_f = param1;
           if (!StripedProgressWidget.field_F &&
-            cl.field_o < GzipDecompressor.field_a &&
+            ScoreModifierRevealStep.field_o < GzipDecompressor.field_a &&
             DualLinkNode.field_h) {
             RichTextWidget.field_G = ce.field_gb;
             DiskCacheWorker.field_b = pe.field_i;
-            cl.field_o = 0;
+            ScoreModifierRevealStep.field_o = 0;
           }
           pe.field_i = -1;
           if (StripedProgressWidget.field_F &&
-            cl.field_o == lc.field_e) {
-            cl.field_o = 0;
+            ScoreModifierRevealStep.field_o == lc.field_e) {
+            ScoreModifierRevealStep.field_o = 0;
             StripedProgressWidget.field_F = false;
           }
           ce.field_gb = -1;

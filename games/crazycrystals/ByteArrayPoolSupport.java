@@ -179,8 +179,8 @@ final class ByteArrayPoolSupport {
           so.field_e > 0) {
           fieldTemp$0 = so.field_e - 1;
           so.field_e = so.field_e - 1;
-          var2_ref_byte__ = mn.field_i[fieldTemp$0];
-          mn.field_i[so.field_e] = null;
+          var2_ref_byte__ = KeyCountStep.field_i[fieldTemp$0];
+          KeyCountStep.field_i[so.field_e] = null;
           return var2_ref_byte__;
         }
         if (param1 == 5000 &&

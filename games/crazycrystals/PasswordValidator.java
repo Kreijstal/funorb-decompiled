@@ -176,7 +176,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           if (lo.a(var5, 52)) {
-            stackIn_8_0 = pb.field_c;
+            stackIn_8_0 = ScoreTallyStep.field_c;
             return stackIn_8_0;
           }
           var6 = -39 % ((41 - param1) / 49);

@@ -32,13 +32,13 @@ abstract class SpriteGeometry extends DualLinkNode {
           }
           return null;
         }
-        if (cl.field_o < GzipDecompressor.field_a) {
+        if (ScoreModifierRevealStep.field_o < GzipDecompressor.field_a) {
           if (param0 != 6) {
             return (String) null;
           }
           return null;
         }
-        if (cl.field_o < GzipDecompressor.field_a + AccountRequestState.field_a) {
+        if (ScoreModifierRevealStep.field_o < GzipDecompressor.field_a + AccountRequestState.field_a) {
           return kf.field_f;
         }
         if (param0 != 6) {

@@ -904,7 +904,7 @@ final class Bomb extends qf implements Cloneable {
                         stackIn_49_4 = stackIn_48_4;
                         stackIn_49_5 = stackIn_48_5;
                         stackIn_49_6 = stackIn_48_6;
-                        stackIn_49_7 = cl.field_n;
+                        stackIn_49_7 = ScoreModifierRevealStep.field_n;
                         statePc = 49;
                         continue scanLoop1;
                     } catch (Throwable stateCaught_48) {

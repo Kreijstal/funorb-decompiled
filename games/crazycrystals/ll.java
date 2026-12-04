@@ -96,7 +96,7 @@ final class ll {
             oe.field_a = new PlayerTileEntity[3];
             ModalDialogHost.field_B = 0;
             rl.field_h = 0;
-            qh.field_o = new Vector();
+            ScoreModifierCountStep.field_o = new Vector();
             tm.field_e = 0;
             SecondaryIntrusiveDeque.field_d = 0;
             for (var5 = 0; var5 < 3; var5++) {
@@ -114,8 +114,8 @@ final class ll {
             gm.field_c = new int[2];
             tm.field_d = CipherPacketBuffer.copyPuzzleTilesWithBorder(var8, false, var7, -93, var4);
             AccountNameAvailabilityValidator.a(var8, -8383, var7, tm.field_d);
-            if (null == rn.field_q ||
-              !rn.field_q.equals(hf.field_b[var10.field_d])) {
+            if (null == SpiderRevealStep.field_q ||
+              !SpiderRevealStep.field_q.equals(hf.field_b[var10.field_d])) {
               um.a(FloatingScoreLabel.field_j[var10.field_d], hf.field_b[var10.field_d], (byte) 80);
             }
             ResizableModalDialog.field_O = 0;

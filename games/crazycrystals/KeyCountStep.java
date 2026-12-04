@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mn extends pd {
+final class KeyCountStep extends pd {
     private int field_h;
     static String[] field_l;
     private int field_k;
@@ -9,18 +9,18 @@ final class mn extends pd {
     static sj field_j;
     static String field_m;
 
-    final void a(byte param0) {
+    final void playQueuedTallySounds(byte param0) {
         TextLayout.field_d.playSampleWithPan(HoleTile.field_l, 100, this.field_h * KeyTile.field_m * 48, this.field_k / this.field_h);
         this.field_h = 0;
         this.field_k = 0;
         int var2 = 123 % ((param0 - 29) / 42);
     }
 
-    final pb b(byte param0) {
+    final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 >= -127) {
-          mn.b(true);
+          KeyCountStep.b(true);
         }
-        return (pb) ((Object) new ti());
+        return (ScoreTallyStep) ((Object) new SpiderCountStep());
     }
 
     final static RgbSprite[] c(int param0) {
@@ -100,7 +100,7 @@ final class mn extends pd {
         }
     }
 
-    final void a(boolean param0, int param1, int param2, int param3) {
+    final void applyRemainingTallyPoints(boolean param0, int param1, int param2, int param3) {
         int var6 = CrazyCrystals.field_B;
         if (!param0) {
           field_j = (sj) null;
@@ -112,12 +112,12 @@ final class mn extends pd {
         }
     }
 
-    mn() {
+    KeyCountStep() {
         this.field_h = 0;
         this.field_k = 0;
     }
 
-    final PuzzleTile a(boolean param0, int param1, int param2, int param3, ta param4) {
+    final PuzzleTile createTallyDisplayTile(boolean param0, int param1, int param2, int param3, AnimatedScoreTallyPhase param4) {
         RuntimeException var6 = null;
         PuzzleTile stackIn_2_0 = null;
         int stackIn_6_0 = 0;

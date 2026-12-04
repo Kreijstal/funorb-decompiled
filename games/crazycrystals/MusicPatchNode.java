@@ -55,13 +55,13 @@ final class MusicPatchNode extends IntrusiveNode {
           if (param2 != -59) {
             return;
           }
-          if (eq.field_j < 10) {
+          if (FirstCrystalCountStep.field_j < 10) {
             var3_int = 0;
             if (DisplayMode.field_f) {
               var3_int = 1;
               DisplayMode.field_f = false;
             }
-            ContentTransitionDialog.drawStartupProgressBar(rn.d(-3), param2 + 60, MatchingFieldValidator.e((byte) -110), cf.field_e, var3_int != 0);
+            ContentTransitionDialog.drawStartupProgressBar(SpiderRevealStep.d(-3), param2 + 60, MatchingFieldValidator.e((byte) -110), cf.field_e, var3_int != 0);
             return;
           }
           if (!ji.f(250)) {
