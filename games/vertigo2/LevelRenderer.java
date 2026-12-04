@@ -275,7 +275,7 @@ final class LevelRenderer {
           }
           var5 = stackIn_7_0;
           if (var5 == 0) {
-            hn.a(false, 380, -420, this.field_s.field_e, -390, 0, -140, 180, 0, 0, -1);
+            PendingConnectionRequest.a(false, 380, -420, this.field_s.field_e, -390, 0, -140, 180, 0, 0, -1);
           } else {
             if (!param2.isLevelOverviewActive(-2)) {
               if (this.field_s.field_o) {
@@ -303,7 +303,7 @@ final class LevelRenderer {
           for (var6 = 0; var6 < this.field_c.length; var6++) {
             this.field_c[var6].syncPlayerPosition(false, var22[var6]);
           }
-          if (!hn.field_t) {
+          if (!PendingConnectionRequest.field_t) {
             RegistrationAgreementPane.field_N.drawOpaque(0, 0);
           } else {
             RectangleTexturePrimitive.field_l.a(this.field_s.field_e, 28580);
@@ -328,9 +328,9 @@ final class LevelRenderer {
           }
           var10Lifetime1 = stackIn_35_0;
           if (LevelCamera.field_r) {
-            var11_ref_fe = sf.field_b;
-            var12_int = sf.field_b.field_y << 5;
-            var13_int = sf.field_b.field_t << 5;
+            var11_ref_fe = MedalTimeAndNameStatus.field_b;
+            var12_int = MedalTimeAndNameStatus.field_b.field_y << 5;
+            var13_int = MedalTimeAndNameStatus.field_b.field_t << 5;
             var14 = Vertigo2.field_C.field_y << 4;
             var15 = Vertigo2.field_C.field_t << 4;
             var16 = TextureOperator.field_p.field_y << 4;
@@ -348,12 +348,12 @@ final class LevelRenderer {
               var18 = var18 / 2;
               var17_int = var17_int / 2;
             }
-            gb.a(this.field_r[0][1], TickMarkSlider.field_M, var19_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var18, -98);
+            MenuProjectionAndPointerState.a(this.field_r[0][1], TickMarkSlider.field_M, var19_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var18, -98);
             for (var20 = 0; 1000 > var20; var20++) {
-              gb.a(this.field_u[var20][1], var11_ref_fe, var13_int, this.field_u[var20][0], this.field_s.field_e, this.field_u[var20][2], var12_int, -118);
+              MenuProjectionAndPointerState.a(this.field_u[var20][1], var11_ref_fe, var13_int, this.field_u[var20][0], this.field_s.field_e, this.field_u[var20][2], var12_int, -118);
             }
-            gb.a(this.field_v[0][1], Vertigo2.field_C, var15, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var14, -124);
-            gb.a(this.field_v[1][1], TextureOperator.field_p, var17_int, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var16, -114);
+            MenuProjectionAndPointerState.a(this.field_v[0][1], Vertigo2.field_C, var15, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var14, -124);
+            MenuProjectionAndPointerState.a(this.field_v[1][1], TextureOperator.field_p, var17_int, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var16, -114);
           }
           var11 = 0;
           var12 = param2.getLevelTiles(126);
@@ -741,9 +741,9 @@ final class LevelRenderer {
           } else {
             if (param4.field_w != 0 &&
               3 != param4.field_w) {
-              hn.a(!param3, 180, -120, this.field_s.field_e, -270, -80, -140, 180, 0, 0, -1);
+              PendingConnectionRequest.a(!param3, 180, -120, this.field_s.field_e, -270, -80, -140, 180, 0, 0, -1);
             } else {
-              hn.a(false, param4.field_f[0].field_E, -420, this.field_s.field_e, -270, -64, -140, param4.field_f[0].field_y, 0, 0, -1);
+              PendingConnectionRequest.a(false, param4.field_f[0].field_E, -420, this.field_s.field_e, -270, -64, -140, param4.field_f[0].field_y, 0, 0, -1);
             }
           }
           for (var13 = 0; this.field_c.length > var13; var13++) {
@@ -751,7 +751,7 @@ final class LevelRenderer {
             stackIn_35_1 = !(param3);
             ((PlayerAvatarRenderer) (Object) stackIn_34_0).syncPlayerPosition(stackIn_35_1, var33[var13]);
           }
-          if (hn.field_t) {
+          if (PendingConnectionRequest.field_t) {
             RectangleTexturePrimitive.field_l.a(this.field_s.field_e, 28580);
           } else {
             RegistrationAgreementPane.field_N.drawOpaque(0, 0);
@@ -785,9 +785,9 @@ final class LevelRenderer {
           }
           var17Lifetime1 = stackIn_56_0;
           if (LevelCamera.field_r) {
-            var18_ref_fe = sf.field_b;
-            var19 = sf.field_b.field_y << 3;
-            var20_int = sf.field_b.field_t << 3;
+            var18_ref_fe = MedalTimeAndNameStatus.field_b;
+            var19 = MedalTimeAndNameStatus.field_b.field_y << 3;
+            var20_int = MedalTimeAndNameStatus.field_b.field_t << 3;
             var21_int = Vertigo2.field_C.field_y << 3;
             var22 = Vertigo2.field_C.field_t << 3;
             var23 = TextureOperator.field_p.field_y << 3;
@@ -795,11 +795,11 @@ final class LevelRenderer {
             var25 = TickMarkSlider.field_M.field_y << 3;
             var26 = TickMarkSlider.field_M.field_t << 3;
             if (var13Lifetime1 != 4) {
-              gb.a(this.field_r[0][1], TickMarkSlider.field_M, var26, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var25, -86);
+              MenuProjectionAndPointerState.a(this.field_r[0][1], TickMarkSlider.field_M, var26, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var25, -86);
             }
             if (var13Lifetime1 != 4) {
               for (var27_int = 0; var27_int < 1000; var27_int++) {
-                gb.a(this.field_u[var27_int][1], var18_ref_fe, var20_int, this.field_u[var27_int][0], this.field_s.field_e, this.field_u[var27_int][2], var19, -95);
+                MenuProjectionAndPointerState.a(this.field_u[var27_int][1], var18_ref_fe, var20_int, this.field_u[var27_int][0], this.field_s.field_e, this.field_u[var27_int][2], var19, -95);
               }
             } else {
               if (200 > param4.field_n) {
@@ -810,11 +810,11 @@ final class LevelRenderer {
               }
             }
             if (var13Lifetime1 != 4) {
-              gb.a(this.field_v[0][1], Vertigo2.field_C, var22, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var21_int, -128);
-              gb.a(this.field_v[1][1], TextureOperator.field_p, var24, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var23, -128);
+              MenuProjectionAndPointerState.a(this.field_v[0][1], Vertigo2.field_C, var22, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var21_int, -128);
+              MenuProjectionAndPointerState.a(this.field_v[1][1], TextureOperator.field_p, var24, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var23, -128);
             }
           }
-          if (gi.field_r) {
+          if (ClientRuntimeState.field_r) {
             SoftwareRasterizer.grayscaleRectangle(0, 0, 640, 480);
           }
           var18 = var16Lifetime1 - 240;
@@ -918,7 +918,7 @@ final class LevelRenderer {
                 if (var26Lifetime1 > 0 &&
                   !this.field_s.field_o) {
                   if (var26Lifetime1 < 720) {
-                    var27_int = var26Lifetime1 / hn.field_v;
+                    var27_int = var26Lifetime1 / PendingConnectionRequest.field_v;
                   } else {
                     var27_int = 15;
                   }
@@ -1242,8 +1242,8 @@ final class LevelRenderer {
               if (param4.field_w == 0 &&
                 param7 == 0) {
                 MusicPatchPcmStream.a(190, 210, 282, 20, 64, 150);
-                ArchiveNetworkClient.field_c.drawParagraph(tq.field_c, 40, 292, 200, 160, 16777215, -1, 0, 0, DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_j);
-                ArchiveNetworkClient.field_c.drawParagraph(vl.field_g, 50, 294, 160, 160, 16777215, -1, 2, 0, DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_j);
+                ArchiveNetworkClient.field_c.drawParagraph(LoginMethodPreference.field_c, 40, 292, 200, 160, 16777215, -1, 0, 0, DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_j);
+                ArchiveNetworkClient.field_c.drawParagraph(HighscoreSummaryRow.field_g, 50, 294, 160, 160, 16777215, -1, 2, 0, DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_j);
               }
               if (param4.field_w != 2 &&
                 1 != param4.field_w) {
@@ -1439,7 +1439,7 @@ final class LevelRenderer {
           }
           var6 = stackIn_7_0;
           if (var6 == 0) {
-            hn.a(false, 380, -420, this.field_s.field_e, -390, 0, -140, 180, 0, 0, -1);
+            PendingConnectionRequest.a(false, 380, -420, this.field_s.field_e, -390, 0, -140, 180, 0, 0, -1);
           } else {
             if (!param2.isLevelOverviewActive(-2)) {
               if (this.field_s.field_o) {
@@ -1468,7 +1468,7 @@ final class LevelRenderer {
             this.field_c[var7].syncPlayerPosition(false, var24[var7]);
           }
           if (param0) {
-            if (!hn.field_t) {
+            if (!PendingConnectionRequest.field_t) {
               RegistrationAgreementPane.field_N.drawOpaque(0, 0);
             } else {
               RectangleTexturePrimitive.field_l.a(this.field_s.field_e, 28580);
@@ -1496,9 +1496,9 @@ final class LevelRenderer {
           var12 = stackIn_38_0;
           if (LevelCamera.field_r &&
             param0) {
-            var13_ref_fe = sf.field_b;
-            var14_int = sf.field_b.field_y << 5;
-            var15_int = sf.field_b.field_t << 5;
+            var13_ref_fe = MedalTimeAndNameStatus.field_b;
+            var14_int = MedalTimeAndNameStatus.field_b.field_y << 5;
+            var15_int = MedalTimeAndNameStatus.field_b.field_t << 5;
             var16 = Vertigo2.field_C.field_y << 4;
             var17 = Vertigo2.field_C.field_t << 4;
             var18 = TextureOperator.field_p.field_y << 4;
@@ -1516,12 +1516,12 @@ final class LevelRenderer {
               var14_int = var14_int / 2;
               var20 = var20 / 2;
             }
-            gb.a(this.field_r[0][1], TickMarkSlider.field_M, var21_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var20, -123);
+            MenuProjectionAndPointerState.a(this.field_r[0][1], TickMarkSlider.field_M, var21_int, this.field_r[0][0], this.field_s.field_e, this.field_r[0][2], var20, -123);
             for (var22 = 0; var22 < 1000; var22++) {
-              gb.a(this.field_u[var22][1], var13_ref_fe, var15_int, this.field_u[var22][0], this.field_s.field_e, this.field_u[var22][2], var14_int, -105);
+              MenuProjectionAndPointerState.a(this.field_u[var22][1], var13_ref_fe, var15_int, this.field_u[var22][0], this.field_s.field_e, this.field_u[var22][2], var14_int, -105);
             }
-            gb.a(this.field_v[0][1], Vertigo2.field_C, var17, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var16, -96);
-            gb.a(this.field_v[1][1], TextureOperator.field_p, var19_int, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var18, -89);
+            MenuProjectionAndPointerState.a(this.field_v[0][1], Vertigo2.field_C, var17, this.field_v[0][0], this.field_s.field_e, this.field_v[0][2], var16, -96);
+            MenuProjectionAndPointerState.a(this.field_v[1][1], TextureOperator.field_p, var19_int, this.field_v[1][0], this.field_s.field_e, this.field_v[1][2], var18, -89);
           }
           var13 = 0;
           var14 = param2.getLevelTiles(121);
@@ -1679,14 +1679,14 @@ final class LevelRenderer {
           }
           this.field_u = new int[1000][3];
           for (var4_intLifetime1 = 0; var4_intLifetime1 < 900; var4_intLifetime1++) {
-            var5 = 3920 + be.nextClientRandomInt(1920, (byte) 83);
+            var5 = 3920 + PendingIntegerArrayRequest.nextClientRandomInt(1920, (byte) 83);
             var6 = 2.0 * (Math.random() * 3.141592653589793);
             this.field_u[var4_intLifetime1][0] = (int)(320.0 + (double)var5 * Math.cos(var6));
             this.field_u[var4_intLifetime1][2] = (int)(Math.sin(var6) * (double)var5 + 320.0);
-            this.field_u[var4_intLifetime1][1] = be.nextClientRandomInt(14400, (byte) 83) - 1800;
+            this.field_u[var4_intLifetime1][1] = PendingIntegerArrayRequest.nextClientRandomInt(14400, (byte) 83) - 1800;
           }
           for (var4_intLifetime2 = 900; 1000 > var4_intLifetime2; var4_intLifetime2++) {
-            var5Lifetime1 = be.nextClientRandomInt(5840, (byte) 83);
+            var5Lifetime1 = PendingIntegerArrayRequest.nextClientRandomInt(5840, (byte) 83);
             var6Lifetime1 = Math.random() * 3.141592653589793 * 2.0;
             this.field_u[var4_intLifetime2][0] = (int)(320.0 + Math.cos(var6Lifetime1) * (double)var5Lifetime1);
             this.field_u[var4_intLifetime2][2] = (int)(320.0 + (double)var5Lifetime1 * Math.sin(var6Lifetime1));
@@ -1694,19 +1694,19 @@ final class LevelRenderer {
           }
           this.field_v = new int[2][3];
           for (var4_intLifetime3 = 0; var4_intLifetime3 < 2; var4_intLifetime3++) {
-            var5Lifetime2 = 2560 + be.nextClientRandomInt(2000, (byte) 83);
+            var5Lifetime2 = 2560 + PendingIntegerArrayRequest.nextClientRandomInt(2000, (byte) 83);
             var6Lifetime2 = Math.random() * 3.141592653589793 * 2.0;
             this.field_v[var4_intLifetime3][0] = (int)(Math.cos(var6Lifetime2) * (double)var5Lifetime2 + 320.0);
             this.field_v[var4_intLifetime3][2] = (int)(320.0 + Math.sin(var6Lifetime2) * (double)var5Lifetime2);
-            this.field_v[var4_intLifetime3][1] = be.nextClientRandomInt(7200, (byte) 83) + 1800;
+            this.field_v[var4_intLifetime3][1] = PendingIntegerArrayRequest.nextClientRandomInt(7200, (byte) 83) + 1800;
           }
           this.field_r = new int[1][3];
           for (var4_intLifetime4 = 0; var4_intLifetime4 < 1; var4_intLifetime4++) {
-            var5Lifetime3 = be.nextClientRandomInt(1920, (byte) 83) + 3920;
+            var5Lifetime3 = PendingIntegerArrayRequest.nextClientRandomInt(1920, (byte) 83) + 3920;
             var6Lifetime3 = 3.141592653589793 * Math.random() * 2.0;
             this.field_r[var4_intLifetime4][0] = (int)(320.0 + Math.cos(var6Lifetime3) * (double)var5Lifetime3);
             this.field_r[var4_intLifetime4][2] = (int)(320.0 + (double)var5Lifetime3 * Math.sin(var6Lifetime3));
-            this.field_r[var4_intLifetime4][1] = 1800 + be.nextClientRandomInt(7200, (byte) 83);
+            this.field_r[var4_intLifetime4][1] = 1800 + PendingIntegerArrayRequest.nextClientRandomInt(7200, (byte) 83);
           }
           this.field_g = new BlastEffectRenderer[param1 + 1];
           for (var4_intLifetime5 = 0; var4_intLifetime5 < this.field_g.length; var4_intLifetime5++) {

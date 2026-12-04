@@ -52,7 +52,7 @@ final class IntrusiveNodeHashTable {
           var10 = var8;
           var3 = var10.readUnsignedByte(-11);
           var10.beginBitAccess(0);
-          PasswordValidator.field_o = ng.decodePackedMeshMaterials((byte) -108, var10);
+          PasswordValidator.field_o = MeshMaterialDecoder.decodePackedMeshMaterials((byte) -108, var10);
           LevelTile.field_j = new int[var3][];
           GameKeyHandler.field_b = new SoftwareMesh[var3];
           for (var4 = 0; var3 > var4; var4++) {

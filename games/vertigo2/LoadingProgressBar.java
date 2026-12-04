@@ -9,9 +9,9 @@ final class LoadingProgressBar {
     static UiPanel field_a;
 
     final static void initializeLobbyGamePanels(int param0, Sprite[][] param1, int param2, String[][] param3, Sprite[][] param4, String[] param5, String[] param6, int param7, String[][] param8, int param9, int[] param10, String[] param11, byte[] param12, byte[] param13, Archive param14) {
-        nk[] array$0 = null;
-        nk[] array$1 = null;
-        nk[] array$2 = null;
+        IconLabelWidget[] array$0 = null;
+        IconLabelWidget[] array$1 = null;
+        IconLabelWidget[] array$2 = null;
         int var19 = 0;
         UiPanel stackIn_6_0;
         UiPanel stackIn_6_1;
@@ -71,13 +71,13 @@ final class LoadingProgressBar {
           MatchingFieldValidator.field_m = param3;
           LobbyPreviewResources.field_d = param1;
           AnimatedMenuBackdrop.field_f = param8;
-          rc.field_a = param10;
+          PlayerNameAndMenuSupport.field_a = param10;
           SecondaryNodeHashTable.field_c = param13;
           ResizableModalDialog.field_O = param0;
           SocketArchiveNetworkClient.field_r = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "gameprivacy", true);
           DisplayNameSelectionPanel.field_I = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "ratedgame", true);
-          mj.field_c = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "opentome", true);
-          sf.field_a = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "allowspectators", true);
+          LobbyInitializationAndMath.field_c = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "opentome", true);
+          MedalTimeAndNameStatus.field_a = SpriteArchiveAndClientClock.loadRgbSpriteFramesByName(param14, "lobby", "allowspectators", true);
           AccountNameAndModeSupport.field_c = new String[5];
           AccountNameAndModeSupport.field_c[1] = DiskCacheWorker.field_k;
           AccountNameAndModeSupport.field_c[0] = StatusMessageDialogSupport.field_x;
@@ -87,30 +87,30 @@ final class LoadingProgressBar {
           BufferedRandomAccessFile.field_j = new UiPanel(0L, (UiPanel) null);
           CurveTextureFilter.field_C = new UiPanel((long)param9, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
           ArchiveRequest.field_v = new UiPanel(0L, MouseInputHandler.field_a, RangeMaskTextureFilter.field_D);
-          ja.field_f = new ScrollableWidgetPane(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
+          LobbyTabAndPlayerListState.field_f = new ScrollableWidgetPane(0L, new UiPanel(0L, (UiPanel) null), LobbyStyleAndMessageResources.field_c, BrickPatternTextureFilter.field_H);
           BufferedRandomAccessFile.field_j.addChildWidget(CurveTextureFilter.field_C, 118);
           if (MidiPcmStream.field_S) {
             BufferedRandomAccessFile.field_j.addChildWidget(ArchiveRequest.field_v, 121);
           }
-          BufferedRandomAccessFile.field_j.addChildWidget(ja.field_f, 123);
-          ja.field_f.field_Lb.inheritDefinedStyleProperties(AccountRequestState.field_b, param9 - 27);
-          ja.field_f.field_Lb.field_ab = 1;
-          var23 = ja.field_f.field_Lb;
+          BufferedRandomAccessFile.field_j.addChildWidget(LobbyTabAndPlayerListState.field_f, 123);
+          LobbyTabAndPlayerListState.field_f.field_Lb.inheritDefinedStyleProperties(AccountRequestState.field_b, param9 - 27);
+          LobbyTabAndPlayerListState.field_f.field_Lb.field_ab = 1;
+          var23 = LobbyTabAndPlayerListState.field_f.field_Lb;
           var24 = var23;
           var24.field_O = 1;
           LoginFlowResources.field_c = new UiPanel(0L, AccountRequestState.field_b);
           LoginFlowResources.field_c.field_O = 1;
           DirectByteStorage.field_j = new UiPanel(0L, ByteArrayPoolSupport.field_b, RichTextLayout.field_x.toUpperCase());
           EmailLocalPartValidation.field_s = new UiPanel(0L, IncomingGamePacketReader.field_q, MouseWheelInput.field_j.toUpperCase());
-          ja.field_b = new UiPanel(0L, SharedPanelAndClientSettingsResources.field_b);
+          LobbyTabAndPlayerListState.field_b = new UiPanel(0L, SharedPanelAndClientSettingsResources.field_b);
           PauseMenuResources.field_a = new UiPanel(0L, MidiPcmStream.field_t, MusicPatchNode.field_u);
           ColorImageRowEntry.field_n = new UiPanel(0L, TabbedWidgetPane.field_Ib, ProceduralTextureGraph.field_B);
           QuickChatParameterType.field_f = new UiPanel(0L, TabbedWidgetPane.field_Ib, MenuSelectionCursor.field_h);
           GamePanelPresentation.field_b = new UiPanel(0L, TabbedWidgetPane.field_Ib, SecondaryNodeHashTable.field_j);
           SocialListPlayerRow.field_Nb = new UiPanel(0L, TabbedWidgetPane.field_Ib, ClampTextureFilter.field_C);
           MouseInputHandler.field_b = new UiPanel(0L, MouseInputHandler.field_a, ChatPanelSetup.field_a);
-          CachedArchiveSource.field_v = new ScrollableWidgetPane(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
-          PlayerContextMenu.field_h = new UiPanel(0L, SpriteState.field_u, ja.field_c.toUpperCase());
+          CachedArchiveSource.field_v = new ScrollableWidgetPane(0L, new UiPanel(0L, (UiPanel) null), LobbyStyleAndMessageResources.field_c, BrickPatternTextureFilter.field_H);
+          PlayerContextMenu.field_h = new UiPanel(0L, SpriteState.field_u, LobbyTabAndPlayerListState.field_c.toUpperCase());
           PlayerContextMenu.field_h.field_lb = MidiPcmStream.field_S;
           stackIn_6_0 = null;
           stackIn_6_1 = null;
@@ -119,7 +119,7 @@ final class LoadingProgressBar {
           if (MidiPcmStream.field_S) {
             stackIn_7_0 = null;
             stackIn_7_1 = null;
-            stackIn_7_4 = vl.field_d;
+            stackIn_7_4 = HighscoreSummaryRow.field_d;
           } else {
             stackIn_7_0 = null;
             stackIn_7_1 = null;
@@ -128,16 +128,16 @@ final class LoadingProgressBar {
           FixedCapacityNodeCache.field_f = new UiPanel(stackIn_6_2, stackIn_6_3, ((String) (Object) stackIn_7_4).toUpperCase());
           QuickChatCategoryDefinition.field_A = new UiPanel(0L, (UiPanel) null);
           QuickChatCategoryDefinition.field_A.addChildWidget(EmailLocalPartValidation.field_s, 123);
-          QuickChatCategoryDefinition.field_A.addChildWidget(ja.field_b, 125);
-          ja.field_b.addChildWidget(PauseMenuResources.field_a, param9 + 124);
-          ja.field_b.addChildWidget(ColorImageRowEntry.field_n, 120);
-          ja.field_b.addChildWidget(QuickChatParameterType.field_f, param9 ^ 121);
+          QuickChatCategoryDefinition.field_A.addChildWidget(LobbyTabAndPlayerListState.field_b, 125);
+          LobbyTabAndPlayerListState.field_b.addChildWidget(PauseMenuResources.field_a, param9 + 124);
+          LobbyTabAndPlayerListState.field_b.addChildWidget(ColorImageRowEntry.field_n, 120);
+          LobbyTabAndPlayerListState.field_b.addChildWidget(QuickChatParameterType.field_f, param9 ^ 121);
           if (MidiPcmStream.field_S) {
-            ja.field_b.addChildWidget(GamePanelPresentation.field_b, 125);
+            LobbyTabAndPlayerListState.field_b.addChildWidget(GamePanelPresentation.field_b, 125);
           }
-          ja.field_b.addChildWidget(SocialListPlayerRow.field_Nb, 122);
-          ja.field_b.addChildWidget(MouseInputHandler.field_b, 120);
-          ja.field_b.addChildWidget(CachedArchiveSource.field_v, 123);
+          LobbyTabAndPlayerListState.field_b.addChildWidget(SocialListPlayerRow.field_Nb, 122);
+          LobbyTabAndPlayerListState.field_b.addChildWidget(MouseInputHandler.field_b, 120);
+          LobbyTabAndPlayerListState.field_b.addChildWidget(CachedArchiveSource.field_v, 123);
           if (MidiPcmStream.field_S) {
             QuickChatCategoryDefinition.field_A.addChildWidget(PlayerContextMenu.field_h, 118);
           }
@@ -145,11 +145,11 @@ final class LoadingProgressBar {
           DialogMessagePane.field_I = new UiPanel(0L, AccountRequestState.field_b);
           DialogMessagePane.field_I.field_ab = 0;
           DialogMessagePane.field_I.field_O = 1;
-          gb.field_c = new UiPanel(0L, LevelScoreSubmission.field_t, LinearRemapTextureFilter.field_y.toUpperCase());
+          MenuProjectionAndPointerState.field_c = new UiPanel(0L, LevelScoreSubmission.field_t, LinearRemapTextureFilter.field_y.toUpperCase());
           ReflectionCheckRequest.field_v = new UiPanel(0L, PlayerAvatarRenderer.field_D);
           ReflectionCheckRequest.field_v.addChildWidget(DialogMessagePane.field_I, 118);
-          ReflectionCheckRequest.field_v.addChildWidget(gb.field_c, 119);
-          ViewportAndTextDrawing.field_a = new UiPanel(0L, ua.field_c);
+          ReflectionCheckRequest.field_v.addChildWidget(MenuProjectionAndPointerState.field_c, 119);
+          ViewportAndTextDrawing.field_a = new UiPanel(0L, LobbyStyleAndMessageResources.field_c);
           ViewportAndTextDrawing.field_a.inheritDefinedStyleProperties(AccountRequestState.field_b, -83);
           var16 = ViewportAndTextDrawing.field_a;
           ViewportAndTextDrawing.field_a.field_ab = 1;
@@ -157,51 +157,51 @@ final class LoadingProgressBar {
           DebouncedFieldValidator.field_g = new UiPanel(0L, (UiPanel) null);
           CrossPatternTextureFilter.field_D = new UiPanel(0L, AccountRequestState.field_b);
           CrossPatternTextureFilter.field_D.field_O = 1;
-          uc.field_a = new UiPanel(0L, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
+          StartupLogoLightingResources.field_a = new UiPanel(0L, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
           ClampTextureFilter.field_z = new UiPanel(0L, MouseInputHandler.field_a, RangeMaskTextureFilter.field_D);
-          vd.field_d = new ScrollableWidgetPane(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
+          RoomPlayerListAndSpriteSupport.field_d = new ScrollableWidgetPane(0L, new UiPanel(0L, (UiPanel) null), LobbyStyleAndMessageResources.field_c, BrickPatternTextureFilter.field_H);
           DebouncedFieldValidator.field_g.addChildWidget(CrossPatternTextureFilter.field_D, 118);
-          DebouncedFieldValidator.field_g.addChildWidget(uc.field_a, param9 + 125);
+          DebouncedFieldValidator.field_g.addChildWidget(StartupLogoLightingResources.field_a, param9 + 125);
           if (MidiPcmStream.field_S) {
             DebouncedFieldValidator.field_g.addChildWidget(ClampTextureFilter.field_z, 119);
           }
-          DebouncedFieldValidator.field_g.addChildWidget(vd.field_d, 124);
-          DisplayNameSelectionPanel.field_G = new UiPanel(0L, ByteArrayPoolSupport.field_b, pb.field_a.toUpperCase());
+          DebouncedFieldValidator.field_g.addChildWidget(RoomPlayerListAndSpriteSupport.field_d, 124);
+          DisplayNameSelectionPanel.field_G = new UiPanel(0L, ByteArrayPoolSupport.field_b, MeshRasterAndLobbyResources.field_a.toUpperCase());
           QuickChatCategoryDefinition.field_x = new UiPanel(0L, IncomingGamePacketReader.field_q);
           PixelCacheSlot.field_s = new UiPanel(0L, SharedPanelAndClientSettingsResources.field_b);
-          pc.field_b = new UiPanel(0L, LobbyAndLoginResources.field_f, GameOptionsAndLoadingMessages.field_c.toUpperCase());
+          SpriteOffsetsAndLobbyNotice.field_b = new UiPanel(0L, LobbyAndLoginResources.field_f, GameOptionsAndLoadingMessages.field_c.toUpperCase());
           IterableNodeHashTable.field_h = new UiPanel[4 + param7];
-          LabeledWidgetContainer.field_S = new nk[param7 + 4][];
+          LabeledWidgetContainer.field_S = new IconLabelWidget[param7 + 4][];
           IterableNodeHashTable.field_h[0] = new UiPanel(0L, ChatPanelSetup.field_e, PlayerState.field_b);
-          LabeledWidgetContainer.field_S[0] = new nk[6];
+          LabeledWidgetContainer.field_S[0] = new IconLabelWidget[6];
           for (var17_int = 0; var17_int < 5; var17_int++) {
-            LabeledWidgetContainer.field_S[0][1 + var17_int] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, SocketArchiveNetworkClient.field_r[var17_int], AccountNameAndModeSupport.field_c[var17_int]);
+            LabeledWidgetContainer.field_S[0][1 + var17_int] = new IconLabelWidget(0L, GameplayScreen.field_l, (UiPanel) null, LobbyTabAndPlayerListState.field_e, SocketArchiveNetworkClient.field_r[var17_int], AccountNameAndModeSupport.field_c[var17_int]);
           }
-          if (rc.field_a.length >= 2) {
+          if (PlayerNameAndMenuSupport.field_a.length >= 2) {
             IterableNodeHashTable.field_h[1] = new UiPanel(0L, ChatPanelSetup.field_e, MusicPatchPcmStream.field_v);
-            array$0 = new nk[rc.field_a.length + 1];
+            array$0 = new IconLabelWidget[PlayerNameAndMenuSupport.field_a.length + 1];
             LabeledWidgetContainer.field_S[1] = array$0;
-            LabeledWidgetContainer.field_S[1][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
-            for (var17_intLifetime1 = 0; var17_intLifetime1 < rc.field_a.length; var17_intLifetime1++) {
-              LabeledWidgetContainer.field_S[1][var17_intLifetime1 + 1] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, Integer.toString(rc.field_a[var17_intLifetime1]));
+            LabeledWidgetContainer.field_S[1][0] = new IconLabelWidget(0L, GameplayScreen.field_l, (UiPanel) null, LobbyTabAndPlayerListState.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
+            for (var17_intLifetime1 = 0; var17_intLifetime1 < PlayerNameAndMenuSupport.field_a.length; var17_intLifetime1++) {
+              LabeledWidgetContainer.field_S[1][var17_intLifetime1 + 1] = new IconLabelWidget(0L, GameplayScreen.field_l, (UiPanel) null, LobbyTabAndPlayerListState.field_e, (Sprite) null, Integer.toString(PlayerNameAndMenuSupport.field_a[var17_intLifetime1]));
             }
           }
           IterableNodeHashTable.field_h[2] = new UiPanel(0L, ChatPanelSetup.field_e, ChatHistoryAndClientUi.field_f);
-          LabeledWidgetContainer.field_S[2] = new nk[]{new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[0], CampaignProgressUpdate.field_w), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[1], ProxyAuthenticationRequiredException.field_h)};
+          LabeledWidgetContainer.field_S[2] = new IconLabelWidget[]{new IconLabelWidget(0L, GameplayScreen.field_l, (UiPanel) null, LobbyTabAndPlayerListState.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r), new IconLabelWidget(0L, GameplayScreen.field_l, (UiPanel) null, LobbyTabAndPlayerListState.field_e, MedalTimeAndNameStatus.field_a[0], CampaignProgressUpdate.field_w), new IconLabelWidget(0L, GameplayScreen.field_l, (UiPanel) null, LobbyTabAndPlayerListState.field_e, MedalTimeAndNameStatus.field_a[1], ProxyAuthenticationRequiredException.field_h)};
           if (ResizableModalDialog.field_O > 1) {
             IterableNodeHashTable.field_h[3] = new UiPanel(0L, ChatPanelSetup.field_e, ArrayWidgetContainer.field_H);
-            array$1 = new nk[1 + ResizableModalDialog.field_O];
+            array$1 = new IconLabelWidget[1 + ResizableModalDialog.field_O];
             LabeledWidgetContainer.field_S[3] = array$1;
-            LabeledWidgetContainer.field_S[3][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
+            LabeledWidgetContainer.field_S[3][0] = new IconLabelWidget(0L, GameplayScreen.field_l, (UiPanel) null, LobbyTabAndPlayerListState.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
             for (var17_intLifetime2 = 0; var17_intLifetime2 < ResizableModalDialog.field_O; var17_intLifetime2++) {
-              LabeledWidgetContainer.field_S[3][var17_intLifetime2 + 1] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, MusicPatchEnvelope.field_p[var17_intLifetime2]);
+              LabeledWidgetContainer.field_S[3][var17_intLifetime2 + 1] = new IconLabelWidget(0L, GameplayScreen.field_l, (UiPanel) null, LobbyTabAndPlayerListState.field_e, (Sprite) null, MusicPatchEnvelope.field_p[var17_intLifetime2]);
             }
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param7; var17_intLifetime3++) {
             IterableNodeHashTable.field_h[var17_intLifetime3 + 4] = new UiPanel(0L, ChatPanelSetup.field_e, RandomLineTextureFilter.field_C[var17_intLifetime3]);
-            array$2 = new nk[PlayerContextMenu.bitwiseAnd((int) StrongCacheEntry.field_G[var17_intLifetime3], 255) + 1];
+            array$2 = new IconLabelWidget[PlayerContextMenu.bitwiseAnd((int) StrongCacheEntry.field_G[var17_intLifetime3], 255) + 1];
             LabeledWidgetContainer.field_S[var17_intLifetime3 + 4] = array$2;
-            LabeledWidgetContainer.field_S[4 + var17_intLifetime3][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
+            LabeledWidgetContainer.field_S[4 + var17_intLifetime3][0] = new IconLabelWidget(0L, GameplayScreen.field_l, (UiPanel) null, LobbyTabAndPlayerListState.field_e, (Sprite) null, IncomingPlayerInputBatch.field_r);
             for (var18 = 0; (255 & StrongCacheEntry.field_G[var17_intLifetime3]) > var18; var18++) {
               if (LobbyPreviewResources.field_d != null) {
                 if (LobbyPreviewResources.field_d[var17_intLifetime3] == null) {
@@ -221,7 +221,7 @@ final class LoadingProgressBar {
               } else {
                 var20 = null;
               }
-              LabeledWidgetContainer.field_S[4 + var17_intLifetime3][1 + var18] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) (var19_ref), (String) (var20));
+              LabeledWidgetContainer.field_S[4 + var17_intLifetime3][1 + var18] = new IconLabelWidget(0L, GameplayScreen.field_l, (UiPanel) null, LobbyTabAndPlayerListState.field_e, (Sprite) (var19_ref), (String) (var20));
             }
           }
           for (var17_intLifetime4 = 0; var17_intLifetime4 < param7 + 4; var17_intLifetime4++) {
@@ -247,10 +247,10 @@ final class LoadingProgressBar {
           LobbyTabLayout.field_c = new UiPanel(0L, (UiPanel) null);
           LobbyTabLayout.field_c.addChildWidget(QuickChatCategoryDefinition.field_x, 120);
           LobbyTabLayout.field_c.addChildWidget(PixelCacheSlot.field_s, 118);
-          PixelCacheSlot.field_s.addChildWidget(pc.field_b, 121);
+          PixelCacheSlot.field_s.addChildWidget(SpriteOffsetsAndLobbyNotice.field_b, 121);
           for (var18Lifetime2 = 0; 4 + param7 > var18Lifetime2; var18Lifetime2++) {
             if ((1 != var18Lifetime2 ||
-              !(rc.field_a.length < 2)) && (var18Lifetime2 != 3 ||
+              !(PlayerNameAndMenuSupport.field_a.length < 2)) && (var18Lifetime2 != 3 ||
               !(ResizableModalDialog.field_O <= 1))) {
               PixelCacheSlot.field_s.addChildWidget(IterableNodeHashTable.field_h[var18Lifetime2], param9 + 121);
               for (var19 = 0; LabeledWidgetContainer.field_S[var18Lifetime2].length > var19; var19++) {
@@ -263,7 +263,7 @@ final class LoadingProgressBar {
           LobbyTabLayout.field_c.addChildWidget(GameMenuScreen.field_f, 119);
           LobbyTabLayout.field_c.addChildWidget(OutgoingPlayerInputQueue.field_g, 123);
           LobbyTabLayout.field_c.addChildWidget(ColorImageRowCache.field_f, 118);
-          ProceduralTextureGraph.field_x = new UiPanel(0L, TextureOperator.field_s, eh.field_g.toUpperCase());
+          ProceduralTextureGraph.field_x = new UiPanel(0L, TextureOperator.field_s, FixedPointTrigAndRasterSupport.field_g.toUpperCase());
           Vertigo2.field_M = new UiPanel(0L, LevelScoreSubmission.field_t, DateInputWidget.field_I.toUpperCase());
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

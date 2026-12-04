@@ -51,7 +51,7 @@ final class DisplayMode {
         int var24Lifetime1;
         var25 = Vertigo2.field_L ? 1 : 0;
         try {
-          jk.ensureRasterScratchCapacity(2, param5);
+          ChatRankAndRasterSupport.ensureRasterScratchCapacity(2, param5);
           var7_int = 0;
           var8 = param5 - param6;
           if (var8 < 0) {
@@ -63,7 +63,7 @@ final class DisplayMode {
           var12 = -var8;
           var13 = -1;
           var14 = -1;
-          var35 = vl.field_e[param3];
+          var35 = HighscoreSummaryRow.field_e[param3];
           var16 = param1 - var8;
           RasterSpanAndClientResources.fillRasterSpan(-90, -param5 + param1, var35, var16, param2);
           if (param4 != -40) {
@@ -87,8 +87,8 @@ final class DisplayMode {
             if (var10 >= 0) {
               var9--;
               if (var8 > var9) {
-                var29 = vl.field_e[var9 + param3];
-                var30 = vl.field_e[-var9 + param3];
+                var29 = HighscoreSummaryRow.field_e[var9 + param3];
+                var30 = HighscoreSummaryRow.field_e[-var9 + param3];
                 var20 = TickMarkSliderStyle.field_h[var9];
                 var21 = var7_int + param1;
                 var22 = param1 - var7_int;
@@ -101,8 +101,8 @@ final class DisplayMode {
                 RasterSpanAndClientResources.fillRasterSpan(-114, var24, var30, var23, param0);
                 RasterSpanAndClientResources.fillRasterSpan(-103, var23, var30, var21, param2);
               } else {
-                var27 = vl.field_e[var9 + param3];
-                var28 = vl.field_e[-var9 + param3];
+                var27 = HighscoreSummaryRow.field_e[var9 + param3];
+                var28 = HighscoreSummaryRow.field_e[-var9 + param3];
                 var20 = param1 + var7_int;
                 var21 = param1 - var7_int;
                 RasterSpanAndClientResources.fillRasterSpan(-81, var21, var27, var20, param2);
@@ -110,8 +110,8 @@ final class DisplayMode {
               }
               var10 = var10 - (var9 << 1);
             }
-            var31 = vl.field_e[param3 + var7_int];
-            var32 = vl.field_e[-var7_int + param3];
+            var31 = HighscoreSummaryRow.field_e[param3 + var7_int];
+            var32 = HighscoreSummaryRow.field_e[-var7_int + param3];
             var20Lifetime1 = param1 + var9;
             var21Lifetime1 = -var9 + param1;
             if (var8 <= var7_int) {

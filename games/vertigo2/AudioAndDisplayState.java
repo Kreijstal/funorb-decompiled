@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class AudioAndDisplayState {
-    static tq field_a;
+    static LoginMethodPreference field_a;
     static ConnectionPhase field_f;
     static int field_c;
     static boolean field_g;
@@ -146,7 +146,7 @@ final class AudioAndDisplayState {
     }
 
     static {
-        field_a = new tq(0);
+        field_a = new LoginMethodPreference(0);
         field_f = new ConnectionPhase();
     }
 }

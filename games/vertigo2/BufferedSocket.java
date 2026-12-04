@@ -287,7 +287,7 @@ final class BufferedSocket implements Runnable {
         if (param1 <= 122) {
           field_d = true;
         }
-        return vo.createCachedResourceArchive(false, 126, 1, param0, false, true);
+        return ThreeSliceButtonStyle.createCachedResourceArchive(false, 126, 1, param0, false, true);
     }
 
     private BufferedSocket(java.net.Socket param0, PlatformTaskDispatcher param1, int param2) throws IOException {

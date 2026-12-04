@@ -92,9 +92,9 @@ final class ChatPanelSetup {
             ChatPanelSetup.initializeChatWidgets((UiPanel) null, (UiPanel) null, (UiPanel) null, (VerticalScrollbar) null, -50, (BitmapFont) null, (UiPanel) null, false, (UiPanel) null, (UiPanel) null, (UiPanel) null, (UiPanel) null);
           }
           var16[4] = var12;
-          td.field_c = new UiPanel(0L, param6);
+          DialWidgetStyle.field_c = new UiPanel(0L, param6);
           MultiplayerStatusMessages.field_f = new UiPanel(0L, param0);
-          td.field_c.addChildWidget(MultiplayerStatusMessages.field_f, param4 - 12771);
+          DialWidgetStyle.field_c.addChildWidget(MultiplayerStatusMessages.field_f, param4 - 12771);
           var17 = new UiPanel(0L, (UiPanel) null);
           var17.field_M = new IntrusiveDeque();
           LabeledWidgetContainer.field_R = new ScrollableWidgetPane(0L, var17, param1, param3);
@@ -110,7 +110,7 @@ final class ChatPanelSetup {
           DisplacementTextureFilter.field_C.addChildWidget(TextureMaterialProperties.field_b, 121);
           DelayedIncomingPacket.field_q = new UiPanel[5];
           VerticalGradientTextureFilter.field_C = new UiPanel[5];
-          gh.field_d = new UiPanel[5];
+          ChatMenuActions.field_d = new UiPanel[5];
           LabeledWidgetContainer.field_M = new UiPanel[5];
           var18 = 0;
           boolean decompiledNaturalLoopExit0 = false;
@@ -120,7 +120,7 @@ final class ChatPanelSetup {
               boolean decompiledFrameRemainder0 = true;
               if (stackIn_34_0 == -1) {
                 if (!IndexedSpriteState.field_i) {
-                  stackIn_16_0 = ua.field_f;
+                  stackIn_16_0 = LobbyStyleAndMessageResources.field_f;
                 } else {
                   stackIn_16_0 = SpriteState.field_A;
                 }
@@ -136,16 +136,16 @@ final class ChatPanelSetup {
               }
               if (decompiledFrameRemainder0) {
                 DelayedIncomingPacket.field_q[var18] = new UiPanel(0L, param2);
-                gh.field_d[var18] = new UiPanel(0L, QuickChatHelpPanel.field_Ib, var19);
+                ChatMenuActions.field_d[var18] = new UiPanel(0L, QuickChatHelpPanel.field_Ib, var19);
                 VerticalGradientTextureFilter.field_C[var18] = new UiPanel(0L, (UiPanel) null);
                 VerticalGradientTextureFilter.field_C[var18].field_ab = 1;
                 LabeledWidgetContainer.field_M[var18] = new UiPanel(0L, QuickChatHelpPanel.field_Ib);
                 LabeledWidgetContainer.field_M[var18].field_ab = 1;
-                DelayedIncomingPacket.field_q[var18].addChildWidget(gh.field_d[var18], 125);
+                DelayedIncomingPacket.field_q[var18].addChildWidget(ChatMenuActions.field_d[var18], 125);
                 DelayedIncomingPacket.field_q[var18].addChildWidget(VerticalGradientTextureFilter.field_C[var18], param4 ^ 12837);
                 DelayedIncomingPacket.field_q[var18].addChildWidget(LabeledWidgetContainer.field_M[var18], 120);
                 DelayedIncomingPacket.field_q[var18].inheritParentDrawStateInChildren(-2147483648);
-                td.field_c.addChildWidget(DelayedIncomingPacket.field_q[var18], param4 ^ 12834);
+                DialWidgetStyle.field_c.addChildWidget(DelayedIncomingPacket.field_q[var18], param4 ^ 12834);
                 ModalDialogHost.field_L = ModalDialogHost.field_L + 1;
               }
               var18++;
@@ -156,7 +156,7 @@ final class ChatPanelSetup {
           if (decompiledNaturalLoopExit0) {
             GameOverlayResources.field_c = new UiPanel(0L, param10);
             GameOverlayResources.field_c.field_S = MultiplayerStatusMessages.field_c;
-            td.field_c.addChildWidget(GameOverlayResources.field_c, param4 - 12774);
+            DialWidgetStyle.field_c.addChildWidget(GameOverlayResources.field_c, param4 - 12774);
             stackIn_34_0 = AccountCreationResultPanel.isGameConnectionInActiveState(76) ? 1 : 0;
           }
           if (stackIn_34_0 != 0 &&

@@ -736,7 +736,7 @@ final class MenuSelectionCursor {
           var7 = param1 - param0;
           if (var7 == 0) {
             if (var6_int != 0) {
-              ce.a(param0, (byte) -86, param4, param5, param2);
+              DisplayNameAndLobbySupport.a(param0, (byte) -86, param4, param5, param2);
             }
             return;
           }
@@ -779,7 +779,7 @@ final class MenuSelectionCursor {
           }
           if (var8 == 0) {
             for (var14 = param0; param1 >= var14; var14++) {
-              vl.field_e[var9Lifetime2][var14] = param5;
+              HighscoreSummaryRow.field_e[var9Lifetime2][var14] = param5;
               var12 = var12 + var11;
               if (var12 > 0) {
                 var9Lifetime2 = var9Lifetime2 + var13;
@@ -791,7 +791,7 @@ final class MenuSelectionCursor {
             var14 = var16;
             while (param1 >= var16) {
               var12 = var12 + var11;
-              vl.field_e[var16][var9Lifetime2] = param5;
+              HighscoreSummaryRow.field_e[var16][var9Lifetime2] = param5;
               if (var12 > 0) {
                 var12 = var12 - var10Lifetime2;
                 var9Lifetime2 = var9Lifetime2 + var13;

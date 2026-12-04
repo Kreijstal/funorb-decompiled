@@ -45,16 +45,16 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               ValidationStatusWidget.field_T = this;
               ServerReplyDispatcher.field_e = 0;
               AccountTextValidationRequest.field_f = 0;
-              gh.field_a = param4;
+              ChatMenuActions.field_a = param4;
               AccountNameAvailabilityValidator.field_m = param4;
               LineTexturePrimitive.field_h = LoginPanel.getActiveApplet((byte) -106);
               if (param1 < 8) {
                 return;
               }
               dupTemp$0 = new PlatformTaskDispatcher(param0, param6, param2, true);
-              gi.field_s = dupTemp$0;
+              ClientRuntimeState.field_s = dupTemp$0;
               MouseSnapshotSupport.field_b = dupTemp$0;
-              var8 = gi.field_s.startThread(1, (Runnable) (this), 0);
+              var8 = ClientRuntimeState.field_s.startThread(1, (Runnable) (this), 0);
               while (true) {
                 if (0 == var8.status) {
                   ArrayWidgetContainer.sleepMillis(true, 10L);
@@ -392,7 +392,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           DisplayNameSelectionPanel.field_F = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
-          DisplayNameSelectionPanel.field_F.setSize(ControlGuideIconResources.field_c, gh.field_a);
+          DisplayNameSelectionPanel.field_F.setSize(ControlGuideIconResources.field_c, ChatMenuActions.field_a);
           DisplayNameSelectionPanel.field_F.setVisible(true);
           if (var2 == RetryAndFullscreenState.field_k) {
             var3 = RetryAndFullscreenState.field_k.getInsets();
@@ -530,7 +530,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         int var19Lifetime1Lifetime1;
         var23 = Vertigo2.field_L ? 1 : 0;
         try {
-          jk.ensureRasterScratchCapacity(2, param4);
+          ChatRankAndRasterSupport.ensureRasterScratchCapacity(2, param4);
           var7_int = 0;
           var8 = -param6 + param4;
           if (0 > var8) {
@@ -542,9 +542,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           var12 = -var8;
           var13 = param2;
           var14 = -1;
-          if (param5 >= ua.field_e &&
+          if (param5 >= LobbyStyleAndMessageResources.field_e &&
             WidgetContainer.field_D >= param5) {
-            var15_ref_int__ = vl.field_e[param5];
+            var15_ref_int__ = HighscoreSummaryRow.field_e[param5];
             var16 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param4 + param3, CanvasInputAndMusicPatchSupport.field_e);
             var17 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 + param3, CanvasInputAndMusicPatchSupport.field_e);
             var18 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 - var8, CanvasInputAndMusicPatchSupport.field_e);
@@ -573,7 +573,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var10 = var10 - (var9 << 1);
               var15 = -var9 + param5;
               var16Lifetime1 = var9 + param5;
-              if (var16Lifetime1 >= ua.field_e &&
+              if (var16Lifetime1 >= LobbyStyleAndMessageResources.field_e &&
                 var15 <= WidgetContainer.field_D) {
                 if (var8 > var9) {
                   var17Lifetime1 = TickMarkSliderStyle.field_h[var9];
@@ -582,13 +582,13 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   var20 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var17Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
                   var21 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var17Lifetime1 + param3, CanvasInputAndMusicPatchSupport.field_e);
                   if (WidgetContainer.field_D >= var16Lifetime1) {
-                    var22 = vl.field_e[var16Lifetime1];
+                    var22 = HighscoreSummaryRow.field_e[var16Lifetime1];
                     RasterSpanAndClientResources.fillRasterSpan(-102, var19Lifetime1, var22, var21, param0);
                     RasterSpanAndClientResources.fillRasterSpan(-98, var21, var22, var20, param1);
                     RasterSpanAndClientResources.fillRasterSpan(-106, var20, var22, var18Lifetime1, param0);
                   }
-                  if (var15 >= ua.field_e) {
-                    var22Lifetime2 = vl.field_e[var15];
+                  if (var15 >= LobbyStyleAndMessageResources.field_e) {
+                    var22Lifetime2 = HighscoreSummaryRow.field_e[var15];
                     RasterSpanAndClientResources.fillRasterSpan(-75, var19Lifetime1, var22Lifetime2, var21, param0);
                     RasterSpanAndClientResources.fillRasterSpan(-104, var21, var22Lifetime2, var20, param1);
                     RasterSpanAndClientResources.fillRasterSpan(-79, var20, var22Lifetime2, var18Lifetime1, param0);
@@ -597,10 +597,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   var17Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var7_int + param3, CanvasInputAndMusicPatchSupport.field_e);
                   var18Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var7_int + param3, CanvasInputAndMusicPatchSupport.field_e);
                   if (var16Lifetime1 <= WidgetContainer.field_D) {
-                    RasterSpanAndClientResources.fillRasterSpan(param2 ^ 87, var18Lifetime1, vl.field_e[var16Lifetime1], var17Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(param2 ^ 87, var18Lifetime1, HighscoreSummaryRow.field_e[var16Lifetime1], var17Lifetime1, param0);
                   }
-                  if (var15 >= ua.field_e) {
-                    RasterSpanAndClientResources.fillRasterSpan(-83, var18Lifetime1, vl.field_e[var15], var17Lifetime1, param0);
+                  if (var15 >= LobbyStyleAndMessageResources.field_e) {
+                    RasterSpanAndClientResources.fillRasterSpan(-83, var18Lifetime1, HighscoreSummaryRow.field_e[var15], var17Lifetime1, param0);
                   }
                 }
               }
@@ -608,7 +608,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             boolean decompiledFrameRemainder0 = true;
             var15Lifetime1 = -var7_int + param5;
             var16Lifetime1Lifetime1 = param5 + var7_int;
-            if (var16Lifetime1Lifetime1 >= ua.field_e &&
+            if (var16Lifetime1Lifetime1 >= LobbyStyleAndMessageResources.field_e &&
               var15Lifetime1 <= WidgetContainer.field_D) {
               var17Lifetime1Lifetime1 = param3 + var9;
               var18Lifetime1Lifetime1 = -var9 + param3;
@@ -618,10 +618,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 var18Lifetime1Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var18Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
                 if (var8 <= var7_int) {
                   if (WidgetContainer.field_D >= var16Lifetime1Lifetime1) {
-                    RasterSpanAndClientResources.fillRasterSpan(-91, var18Lifetime1Lifetime1, vl.field_e[var16Lifetime1Lifetime1], var17Lifetime1Lifetime1, param0);
+                    RasterSpanAndClientResources.fillRasterSpan(-91, var18Lifetime1Lifetime1, HighscoreSummaryRow.field_e[var16Lifetime1Lifetime1], var17Lifetime1Lifetime1, param0);
                   }
-                  if (!(var15Lifetime1 < ua.field_e)) {
-                    RasterSpanAndClientResources.fillRasterSpan(-96, var18Lifetime1Lifetime1, vl.field_e[var15Lifetime1], var17Lifetime1Lifetime1, param0);
+                  if (!(var15Lifetime1 < LobbyStyleAndMessageResources.field_e)) {
+                    RasterSpanAndClientResources.fillRasterSpan(-96, var18Lifetime1Lifetime1, HighscoreSummaryRow.field_e[var15Lifetime1], var17Lifetime1Lifetime1, param0);
                   }
                   decompiledFrameRemainder0 = false;
                 }
@@ -635,13 +635,13 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   var20Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var19Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
                   var21Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 - var19Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
                   if (var16Lifetime1Lifetime1 <= WidgetContainer.field_D) {
-                    var22Lifetime1 = vl.field_e[var16Lifetime1Lifetime1];
+                    var22Lifetime1 = HighscoreSummaryRow.field_e[var16Lifetime1Lifetime1];
                     RasterSpanAndClientResources.fillRasterSpan(-95, var18Lifetime1Lifetime1, var22Lifetime1, var21Lifetime1, param0);
                     RasterSpanAndClientResources.fillRasterSpan(param2 - 98, var21Lifetime1, var22Lifetime1, var20Lifetime1, param1);
                     RasterSpanAndClientResources.fillRasterSpan(-80, var20Lifetime1, var22Lifetime1, var17Lifetime1Lifetime1, param0);
                   }
-                  if (ua.field_e <= var15Lifetime1) {
-                    var22Lifetime1Lifetime1 = vl.field_e[var15Lifetime1];
+                  if (LobbyStyleAndMessageResources.field_e <= var15Lifetime1) {
+                    var22Lifetime1Lifetime1 = HighscoreSummaryRow.field_e[var15Lifetime1];
                     RasterSpanAndClientResources.fillRasterSpan(-82, var18Lifetime1Lifetime1, var22Lifetime1Lifetime1, var21Lifetime1, param0);
                     RasterSpanAndClientResources.fillRasterSpan(param2 ^ 125, var21Lifetime1, var22Lifetime1Lifetime1, var20Lifetime1, param1);
                     RasterSpanAndClientResources.fillRasterSpan(-97, var20Lifetime1, var22Lifetime1Lifetime1, var17Lifetime1Lifetime1, param0);
@@ -784,9 +784,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (param0 != -53) {
             field_i = (String) null;
           }
-          if (null != gi.field_s) {
+          if (null != ClientRuntimeState.field_s) {
             try {
-              gi.field_s.shutdown(false);
+              ClientRuntimeState.field_s.shutdown(false);
             } catch (java.lang.Exception decompiledCaughtParameter2) {
               decompiledCaughtException = decompiledCaughtParameter2;
               exception = (Exception) (Object) decompiledCaughtException;
@@ -864,9 +864,9 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         java.awt.Insets var6 = null;
         try {
           var2_long = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(param0 ^ 91);
-          var4 = l.field_b[eb.field_e];
-          l.field_b[eb.field_e] = var2_long;
-          eb.field_e = param0 & eb.field_e + 1;
+          var4 = ScrollableListLayout.field_b[LoginDialogState.field_e];
+          ScrollableListLayout.field_b[LoginDialogState.field_e] = var2_long;
+          LoginDialogState.field_e = param0 & LoginDialogState.field_e + 1;
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(var2_long - var4);
@@ -877,7 +877,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (fieldTemp$1 > 50) {
             CachedNoisePermutation.field_x = CachedNoisePermutation.field_x - 50;
             LobbyRoom.field_sc = true;
-            DisplayNameSelectionPanel.field_F.setSize(ControlGuideIconResources.field_c, gh.field_a);
+            DisplayNameSelectionPanel.field_F.setSize(ControlGuideIconResources.field_c, ChatMenuActions.field_a);
             DisplayNameSelectionPanel.field_F.setVisible(true);
             if (RetryAndFullscreenState.field_k != null &&
               null == WeightedObjectCache.field_j) {
@@ -1016,7 +1016,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 }
                 CampaignProgressUpdate.recordMaximumHeapMegabytes(true);
                 this.recreateGameCanvas((byte) -57);
-                TextLayout.field_g = RasterStateSnapshot.createComponentRasterBuffer(gh.field_a, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F), true, ControlGuideIconResources.field_c);
+                TextLayout.field_g = RasterStateSnapshot.createComponentRasterBuffer(ChatMenuActions.field_a, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F), true, ControlGuideIconResources.field_c);
                 this.initializeClient(255);
                 IsaacCipher.field_i = LevelSelectionList.createGameClock(true);
                 do {
@@ -1037,7 +1037,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   do {
                     if (!(var3 < ChatPacketAndOverlaySupport.field_n)) {
                       this.renderAppletFrame(31);
-                      WidgetAppearance.postAwtWakeupEvent(gi.field_s, DisplayNameSelectionPanel.field_F, -29785);
+                      WidgetAppearance.postAwtWakeupEvent(ClientRuntimeState.field_s, DisplayNameSelectionPanel.field_F, -29785);
                       break;
                     }
                     this.processClientTick(11);

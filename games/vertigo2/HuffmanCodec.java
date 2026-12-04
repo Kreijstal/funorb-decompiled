@@ -536,7 +536,7 @@ final class HuffmanCodec {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = gb.formatCompactExceptionTrace(param0, false);
+              var3 = MenuProjectionAndPointerState.formatCompactExceptionTrace(param0, false);
             }
             if (param1 != null) {
               if (param0 != null) {
@@ -544,7 +544,7 @@ final class HuffmanCodec {
               }
               var3 = var3 + param1;
             }
-            ir.a(-8957, var3);
+            PacketDelayAndLobbyResources.a(-8957, var3);
             var7 = MouseSnapshotSupport.replaceAllOccurrences(":", (byte) -48, "%3a", var3);
             var8 = MouseSnapshotSupport.replaceAllOccurrences("@", (byte) -48, "%40", var7);
             if (param2 != 0) {

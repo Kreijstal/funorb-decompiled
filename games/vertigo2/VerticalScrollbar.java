@@ -353,10 +353,10 @@ final class VerticalScrollbar extends UiPanel {
 
     final static AccountFormValue createCurrentLoginIdentifier(int param0) {
         if (param0 == 20) {
-          return new AccountFormValue(eb.a(-1), LobbyAndRasterUtilities.isAccountTextValidationPending(132199140));
+          return new AccountFormValue(LoginDialogState.a(-1), LobbyAndRasterUtilities.isAccountTextValidationPending(132199140));
         }
         VerticalScrollbar.clearStaticReferences(-87);
-        return new AccountFormValue(eb.a(-1), LobbyAndRasterUtilities.isAccountTextValidationPending(132199140));
+        return new AccountFormValue(LoginDialogState.a(-1), LobbyAndRasterUtilities.isAccountTextValidationPending(132199140));
     }
 
     final static void b(int param0, boolean param1) {
@@ -487,7 +487,7 @@ final class VerticalScrollbar extends UiPanel {
         if (0 != this.field_Jb) {
           return false;
         }
-        if (gb.field_d < this.field_Pb.field_kb + (this.field_Pb.field_db + this.field_Pb.field_L + this.field_Pb.field_C)) {
+        if (MenuProjectionAndPointerState.field_d < this.field_Pb.field_kb + (this.field_Pb.field_db + this.field_Pb.field_L + this.field_Pb.field_C)) {
           return false;
         }
         this.field_Jb = 3;
@@ -510,7 +510,7 @@ final class VerticalScrollbar extends UiPanel {
           if (this.field_Jb != 0) {
             return false;
           }
-          if (this.field_Pb.field_L + this.field_Pb.field_C > gb.field_d) {
+          if (this.field_Pb.field_L + this.field_Pb.field_C > MenuProjectionAndPointerState.field_d) {
             this.field_Jb = 3;
             return true;
           }
@@ -519,7 +519,7 @@ final class VerticalScrollbar extends UiPanel {
         if (this.field_Jb != 0) {
           return false;
         }
-        if (this.field_Pb.field_L + this.field_Pb.field_C > gb.field_d) {
+        if (this.field_Pb.field_L + this.field_Pb.field_C > MenuProjectionAndPointerState.field_d) {
           this.field_Jb = 3;
           return true;
         }

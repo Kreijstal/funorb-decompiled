@@ -37,7 +37,7 @@ class TextFieldStyle extends DefaultTextWidgetRenderer {
         var6 = 44 / ((param5 + 43) / 56);
         if (param1 >= CanvasInputAndMusicPatchSupport.field_e &&
           BitAndTextureDimensions.field_a >= param4 &&
-          param3 >= ua.field_e &&
+          param3 >= LobbyStyleAndMessageResources.field_e &&
           WidgetContainer.field_D >= param2) {
           LevelRenderable.fillUnclippedRasterRectangle(param0, 61, param4, param3, param1, param2);
         } else {
@@ -97,7 +97,7 @@ class TextFieldStyle extends DefaultTextWidgetRenderer {
         return new Sprite[]{null, null, null, (Sprite) (var10), var9, (Sprite) (var11), null, null, null};
     }
 
-    final static void a(BitPacketBuffer param0, byte param1) {
+    final static void writeReflectionCheckResults(BitPacketBuffer param0, byte param1) {
         try {
           int var5 = 0;
           int var10_int = 0;

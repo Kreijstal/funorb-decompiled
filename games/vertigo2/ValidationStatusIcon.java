@@ -88,7 +88,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           TextureMaterialProperties.field_g = 2;
           GameOverlayResources.field_b = param1;
           var5 = (CharSequence) ((Object) param1);
-          ToggleOptionWidget.field_Kb = rc.a(var5, 320);
+          ToggleOptionWidget.field_Kb = PlayerNameAndMenuSupport.normalizePlayerName(var5, 320);
           VerticalScrollbar.field_Nb = param2;
           CrossPatternTextureFilter.h(-14829);
         } catch (RuntimeException runtimeException) {
@@ -182,7 +182,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           UiPanel.field_E.drawAdditive(var5 - var16.field_x, var6 - var16.field_B, 256);
           return;
         }
-        if (ir.field_a == var8) {
+        if (PacketDelayAndLobbyResources.field_a == var8) {
           var13 = QuickChatPhraseArchive.field_b[2];
           var13.drawAdditive(var5 - (var13.field_y >> 1), var6 - (var13.field_t >> 1), 256);
           return;
@@ -307,7 +307,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             param5 == param6 &&
             param0 == param9 &&
             param7 == param3) {
-            eh.a(param7, param9, (byte) -4, param5, param8, param1);
+            FixedPointTrigAndRasterSupport.a(param7, param9, (byte) -4, param5, param8, param1);
           } else {
             var10_int = param1;
             var11 = param5;
@@ -334,7 +334,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               var32 = var23 * var24;
               var33 = (var31 + var29 + var27 >> 12) + param1;
               var34 = (var28 + (var30 + var32) >> 12) + param5;
-              eh.a(var34, var33, (byte) -4, var11, param8, var10_int);
+              FixedPointTrigAndRasterSupport.a(var34, var33, (byte) -4, var11, param8, var10_int);
               var11 = var34;
               var10_int = var33;
             }
@@ -376,14 +376,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             var2 = 1;
           }
-          QuickChatParameterType.field_d.updatePointerSelection((byte) -29, CrossfadingMidiPcmStream.b(gb.field_d, 1282642017, PacketBuffer.field_n), CrossfadingMidiPcmStream.b(MultiplayerLobbyState.field_e, 1282642017, ModalDialogHost.field_N));
+          QuickChatParameterType.field_d.updatePointerSelection((byte) -29, CrossfadingMidiPcmStream.b(MenuProjectionAndPointerState.field_d, 1282642017, PacketBuffer.field_n), CrossfadingMidiPcmStream.b(MultiplayerLobbyState.field_e, 1282642017, ModalDialogHost.field_N));
           if (QuickChatParameterType.field_d.isActivationRequested(84)) {
             var1_int = 1;
           }
           var3 = 0;
           if (var1_int != 0 &&
             0 <= QuickChatParameterType.field_d.selectedIndex) {
-            var3 = gi.field_n[QuickChatParameterType.field_d.selectedIndex];
+            var3 = ClientRuntimeState.field_n[QuickChatParameterType.field_d.selectedIndex];
             if (var3 == 2) {
               OutgoingPlayerInputQueue.resetAccountPromptState((byte) 47);
             } else if (var3 == 5) {

@@ -22,7 +22,7 @@ final class MusicPatch extends IntrusiveNode {
         if (param0 != -41) {
           field_A = (String[]) null;
         }
-        rc.field_d = null;
+        PlayerNameAndMenuSupport.field_d = null;
     }
 
     final static boolean hasSelectedMenuIndex(int param0, byte param1) {

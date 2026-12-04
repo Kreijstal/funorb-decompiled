@@ -122,8 +122,8 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_2_0 = (String) null;
             return stackIn_2_0;
           }
-          if (this.getValidationStatus(-1, param1) != ir.field_a) {
-            return mh.field_b;
+          if (this.getValidationStatus(-1, param1) != PacketDelayAndLobbyResources.field_a) {
+            return SpriteWidthsAndLobbySetup.field_b;
           }
           stackIn_6_0 = SecondaryNodeDeque.field_d;
           return stackIn_6_0;
@@ -167,7 +167,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_10_0 = GuestPlayConfirmationForm.field_G;
             return stackIn_10_0;
           }
-          stackIn_8_0 = ir.field_a;
+          stackIn_8_0 = PacketDelayAndLobbyResources.field_a;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

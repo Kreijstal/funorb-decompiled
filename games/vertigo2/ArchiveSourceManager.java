@@ -119,7 +119,7 @@ final class ArchiveSourceManager {
         int var3 = Vertigo2.field_L ? 1 : 0;
         IndexedSprite[] var1 = new IndexedSprite[RetryAndFullscreenState.field_m];
         for (var2 = 0; RetryAndFullscreenState.field_m > var2; var2++) {
-          var1[var2] = new IndexedSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[var2], pc.field_a[var2], mh.field_c[var2], CampaignScoreSubmission.field_w[var2], SlopeMagnitudeTextureFilter.field_y[var2], ChatHistoryAndClientUi.field_c);
+          var1[var2] = new IndexedSprite(BirthDateChatEnableForm.field_M, DisplayNameSuggestionSupport.field_c, LobbyLayoutAndPacketState.field_a[var2], SpriteOffsetsAndLobbyNotice.field_a[var2], SpriteWidthsAndLobbySetup.field_c[var2], CampaignScoreSubmission.field_w[var2], SlopeMagnitudeTextureFilter.field_y[var2], ChatHistoryAndClientUi.field_c);
         }
         FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 17);
         if (param0 >= -19) {

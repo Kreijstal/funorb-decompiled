@@ -426,7 +426,7 @@ final class IntHashTable {
         }
         MusicPatchEnvelope.field_k = true;
         ProxySocketConnector.field_j = 15000L + SpriteArchiveAndClientClock.correctedCurrentTimeMillis(56);
-        return hn.field_w == 11 ? true : false;
+        return PendingConnectionRequest.field_w == 11 ? true : false;
     }
 
     final static void a(byte param0) {

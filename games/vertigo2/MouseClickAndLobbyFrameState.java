@@ -7,7 +7,7 @@ final class MouseClickAndLobbyFrameState {
     static int field_b;
     static String field_a;
 
-    final static void a(int param0, boolean param1) {
+    final static void drawLobbyFrameAndPanels(int param0, boolean param1) {
         UiPanel stackIn_6_0 = null;
         boolean stackIn_7_1 = false;
         UiPanel stackIn_10_0 = null;
@@ -81,13 +81,13 @@ final class MouseClickAndLobbyFrameState {
             }
           } else {
             if (IntrusiveNodeHashTable.field_g != null) {
-              IntrusiveNodeHashTable.field_g.drawOpaque(ca.field_h.field_wb, 0);
+              IntrusiveNodeHashTable.field_g.drawOpaque(LobbyLayoutAndPacketState.field_h.field_wb, 0);
             }
-            stackIn_85_0 = ca.field_h;
-            stackIn_86_1 = (param1) && (!ce.field_c);
+            stackIn_85_0 = LobbyLayoutAndPacketState.field_h;
+            stackIn_86_1 = (param1) && (!DisplayNameAndLobbySupport.field_c);
             ((UiPanel) (Object) stackIn_85_0).drawWidgetAtYOffset(stackIn_86_1, 0);
             stackIn_89_0 = QuickChatCategoryDefinition.field_A;
-            stackIn_90_1 = (param1) && (!ce.field_c);
+            stackIn_90_1 = (param1) && (!DisplayNameAndLobbySupport.field_c);
             ((UiPanel) (Object) stackIn_89_0).drawWidgetAtYOffset(stackIn_90_1, 0);
             if (0 >= NumericDateInputWidget.field_P &&
               0 >= NineSliceFrame.field_b) {
@@ -118,11 +118,11 @@ final class MouseClickAndLobbyFrameState {
         MouseClickAndLobbyFrameState.readRememberedLoginMethod((byte) -91, (java.applet.Applet) null);
         if (ArchiveRequest.field_y > 0) {
           if (IntrusiveNodeHashTable.field_g == null) {
-            stackIn_6_0 = ca.field_h;
-            stackIn_7_1 = (param1) && (!ce.field_c);
+            stackIn_6_0 = LobbyLayoutAndPacketState.field_h;
+            stackIn_7_1 = (param1) && (!DisplayNameAndLobbySupport.field_c);
             ((UiPanel) (Object) stackIn_6_0).drawWidgetAtYOffset(stackIn_7_1, 0);
             stackIn_10_0 = QuickChatCategoryDefinition.field_A;
-            stackIn_11_1 = (param1) && (!ce.field_c);
+            stackIn_11_1 = (param1) && (!DisplayNameAndLobbySupport.field_c);
             ((UiPanel) (Object) stackIn_10_0).drawWidgetAtYOffset(stackIn_11_1, 0);
             if (!(0 >= NumericDateInputWidget.field_P) ||
               !(0 >= NineSliceFrame.field_b)) {
@@ -139,12 +139,12 @@ final class MouseClickAndLobbyFrameState {
             LobbyAndRasterUtilities.restoreRasterState(-28558);
             return;
           }
-          IntrusiveNodeHashTable.field_g.drawOpaque(ca.field_h.field_wb, 0);
-          stackIn_29_0 = ca.field_h;
-          stackIn_30_1 = (param1) && (!ce.field_c);
+          IntrusiveNodeHashTable.field_g.drawOpaque(LobbyLayoutAndPacketState.field_h.field_wb, 0);
+          stackIn_29_0 = LobbyLayoutAndPacketState.field_h;
+          stackIn_30_1 = (param1) && (!DisplayNameAndLobbySupport.field_c);
           ((UiPanel) (Object) stackIn_29_0).drawWidgetAtYOffset(stackIn_30_1, 0);
           stackIn_33_0 = QuickChatCategoryDefinition.field_A;
-          stackIn_34_1 = (param1) && (!ce.field_c);
+          stackIn_34_1 = (param1) && (!DisplayNameAndLobbySupport.field_c);
           ((UiPanel) (Object) stackIn_33_0).drawWidgetAtYOffset(stackIn_34_1, 0);
         }
         if (0 < NumericDateInputWidget.field_P) {

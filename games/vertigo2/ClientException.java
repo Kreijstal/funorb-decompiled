@@ -20,22 +20,22 @@ final class ClientException extends RuntimeException {
         int stackIn_21_1 = 0;
         boolean stackIn_22_2 = false;
         CachedNoisePermutation.layoutSlidingLobbyPanels(202);
-        if (rp.field_a >= 0) {
-          LoginFlowResources.field_c.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(rp.field_a)}, IntrusiveNode.field_b, 126);
+        if (SpriteTextureMeshRenderer.field_a >= 0) {
+          LoginFlowResources.field_c.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(SpriteTextureMeshRenderer.field_a)}, IntrusiveNode.field_b, 126);
         } else {
           LoginFlowResources.field_c.field_S = null;
         }
-        stackIn_9_0 = ca.field_h;
+        stackIn_9_0 = LobbyLayoutAndPacketState.field_h;
         stackIn_9_1 = param0 ^ 0;
-        stackIn_10_2 = (param3) && (!param2) && (!ce.field_c) && (null == BezierTexturePrimitive.field_j) && (MultiplayerRejectionOverlayState.field_d == null);
+        stackIn_10_2 = (param3) && (!param2) && (!DisplayNameAndLobbySupport.field_c) && (null == BezierTexturePrimitive.field_j) && (MultiplayerRejectionOverlayState.field_d == null);
         ((UiPanel) (Object) stackIn_9_0).layoutWidgetInRaster(stackIn_9_1, stackIn_10_2);
         stackIn_16_0 = QuickChatCategoryDefinition.field_A;
         stackIn_16_1 = 0;
-        stackIn_17_2 = (param3) && (!param2) && (!ce.field_c) && (BezierTexturePrimitive.field_j == null) && (null == MultiplayerRejectionOverlayState.field_d);
+        stackIn_17_2 = (param3) && (!param2) && (!DisplayNameAndLobbySupport.field_c) && (BezierTexturePrimitive.field_j == null) && (null == MultiplayerRejectionOverlayState.field_d);
         ((UiPanel) (Object) stackIn_16_0).layoutWidgetInRaster(stackIn_16_1, stackIn_17_2);
         stackIn_21_0 = ReflectionCheckRequest.field_v;
         stackIn_21_1 = 0;
-        stackIn_22_2 = (param3) && (!param2) && (ce.field_c);
+        stackIn_22_2 = (param3) && (!param2) && (DisplayNameAndLobbySupport.field_c);
         ((UiPanel) (Object) stackIn_21_0).layoutWidgetInRaster(stackIn_21_1, stackIn_22_2);
         ShapeDrawingTextureFilter.field_D.field_b.updateTabSelection(0);
         if (0 != DirectByteStorage.field_j.field_tb) {
@@ -45,17 +45,17 @@ final class ClientException extends RuntimeException {
           !(QuickChatPhraseDefinition.field_y <= 0) ||
           !(HashNoiseTextureFilter.field_z < 2) &&
           UiPanel.field_eb[12])) {
-          ah.a((byte) -50, param1);
+          LocalizedGameText.a((byte) -50, param1);
         }
         if (FixedCapacityNodeCache.field_f.field_tb != 0) {
-          if (rc.field_a.length == 1 &&
-            VerticalGradientTextureFilter.field_z != rc.field_a[0]) {
-            VerticalGradientTextureFilter.field_z = rc.field_a[0];
+          if (PlayerNameAndMenuSupport.field_a.length == 1 &&
+            VerticalGradientTextureFilter.field_z != PlayerNameAndMenuSupport.field_a[0]) {
+            VerticalGradientTextureFilter.field_z = PlayerNameAndMenuSupport.field_a[0];
           }
           PasswordValidator.a(SecondaryNodeHashTable.field_c, VerticalGradientTextureFilter.field_z, param1, param0 - 101, true, 0);
         }
-        if (param0 != gb.field_c.field_tb) {
-          ce.field_c = false;
+        if (param0 != MenuProjectionAndPointerState.field_c.field_tb) {
+          DisplayNameAndLobbySupport.field_c = false;
         }
     }
 
@@ -147,15 +147,15 @@ final class ClientException extends RuntimeException {
           var6 = 0;
           var7 = 0;
           var8 = 0;
-          if (BezierTexturePrimitive.field_j != null && (null != sf.field_f ||
+          if (BezierTexturePrimitive.field_j != null && (null != MedalTimeAndNameStatus.field_f ||
             ConstantColorTextureFilter.field_D != null ||
             null != SectorCacheStore.field_e ||
             MouseWheelInput.field_b != null)) {
             for (var9 = 0; BrickPatternTextureFilter.field_A > var9; var9++) {
               var10_int = BezierTexturePrimitive.field_j.field_fc[var9] & 255;
-              if (sf.field_f != null &&
-                sf.field_f[var9] != null &&
-                sf.field_f[var9][var10_int]) {
+              if (MedalTimeAndNameStatus.field_f != null &&
+                MedalTimeAndNameStatus.field_f[var9] != null &&
+                MedalTimeAndNameStatus.field_f[var9][var10_int]) {
                 var5_int = 1;
               }
               if (ConstantColorTextureFilter.field_D != null &&
@@ -212,7 +212,7 @@ final class ClientException extends RuntimeException {
               var13.inheritParentDrawStateInChildren(-2147483648);
               var13.field_Tb = new UiPanel(0L, YawTransformConfiguration.field_c);
               var13.addChildWidget(var13.field_Tb, 123);
-              var13.field_Lb = new UiPanel(0L, gh.field_b);
+              var13.field_Lb = new UiPanel(0L, ChatMenuActions.field_b);
               var13.addChildWidget(var13.field_Lb, 122);
               var14 = 1;
             }
@@ -240,7 +240,7 @@ final class ClientException extends RuntimeException {
             var20 = 0;
             var33 = var13.field_Wb;
             var22 = 72;
-            if (ja.field_f == param1) {
+            if (LobbyTabAndPlayerListState.field_f == param1) {
               var22 += 42;
             }
             var34 = BitmapFont.truncateWithEllipsis(var13.field_Sb.field_z, var33, var22);
@@ -248,7 +248,7 @@ final class ClientException extends RuntimeException {
             stackIn_57_0 = (var34.equals(var13.field_Wb)) ? 0 : 1;
             var23 = stackIn_57_0;
             if (var13.field_Ib >= 4) {
-              var21 = "<img=" + (-4 + (var13.field_Ib + eh.field_e)) + ">" + var34;
+              var21 = "<img=" + (-4 + (var13.field_Ib + FixedPointTrigAndRasterSupport.field_e)) + ">" + var34;
             } else {
               if (var13.field_Ib > 0) {
                 var21 = "<img=" + (-1 + var13.field_Ib) + ">" + var34;
@@ -279,7 +279,7 @@ final class ClientException extends RuntimeException {
               var13.field_Tb.field_K = var25_int;
               var13.field_Tb.field_H = var25_int;
               var13.field_Tb.field_B = var25_int;
-              if (vd.field_d == param1) {
+              if (RoomPlayerListAndSpriteSupport.field_d == param1) {
                 if (!BezierTexturePrimitive.field_j.field_kc) {
                   var13.field_Lb.field_S = LevelSimulation.field_F;
                 }
@@ -290,7 +290,7 @@ final class ClientException extends RuntimeException {
                     var13.field_Tb.field_S = ImageProducerRasterBuffer.field_k;
                     var13.field_Lb.field_S = LobbyPlayerRow.field_ac;
                   } else {
-                    var13.field_Tb.field_S = ti.field_a;
+                    var13.field_Tb.field_S = MeshProjectionAndLobbyResources.field_a;
                   }
                 } else {
                   var13.field_Sb.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, SpriteArchiveAndClientClock.field_b, 112);
@@ -307,7 +307,7 @@ final class ClientException extends RuntimeException {
                   var26_int = var26_int + var27;
                 }
                 if (var13.field_Lb.field_S != null) {
-                  if (param1 != vd.field_d) {
+                  if (param1 != RoomPlayerListAndSpriteSupport.field_d) {
                     var27Lifetime2 = var13.field_Lb.measurePreferredWidth(-21391) + NetworkArchiveRequest.field_G * 2;
                   } else {
                     var27Lifetime2 = 40;
@@ -384,7 +384,7 @@ final class ClientException extends RuntimeException {
               if (var13.field_Pb != RadialSelectorWidget.field_N) {
                 if (var5_int != 0 &&
                   !var13.field_Zb) {
-                  var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, rp.field_b, 49);
+                  var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, SpriteTextureMeshRenderer.field_b, 49);
                   var31Lifetime1 = var25Lifetime2;
                   var26 = var31Lifetime1;
                   var25Lifetime2 = var26;
@@ -455,9 +455,9 @@ final class ClientException extends RuntimeException {
                 for (var28_int = 0; BrickPatternTextureFilter.field_A > var28_int; var28_int++) {
                   var29 = BezierTexturePrimitive.field_j.field_fc[var28_int] & 255;
                   var30 = 0;
-                  if (sf.field_f != null &&
-                    sf.field_f[var28_int] != null &&
-                    sf.field_f[var28_int][var29] &&
+                  if (MedalTimeAndNameStatus.field_f != null &&
+                    MedalTimeAndNameStatus.field_f[var28_int] != null &&
+                    MedalTimeAndNameStatus.field_f[var28_int][var29] &&
                     !var13.field_Zb) {
                     var30 = 1;
                   }
@@ -505,7 +505,7 @@ final class ClientException extends RuntimeException {
                     }
                   }
                 }
-                if (vd.field_d == param1 &&
+                if (RoomPlayerListAndSpriteSupport.field_d == param1 &&
                   LevelCamera.isLocalPlayerLobbyHost(false)) {
                   if (var27Lifetime1 == 0) {
                     var25Lifetime2 = var35 + "<br>" + Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var26)}, StatefulWidgetRenderer.field_u, 38);
@@ -519,7 +519,7 @@ final class ClientException extends RuntimeException {
                     var25Lifetime2 = var35 + "<br>" + Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var26)}, ChatHistoryAndClientUi.field_d, -114);
                   }
                 }
-                if (vd.field_d == param1 &&
+                if (RoomPlayerListAndSpriteSupport.field_d == param1 &&
                   !LevelCamera.isLocalPlayerLobbyHost(false)) {
                   var28 = BezierTexturePrimitive.field_j.field_Nb;
                   var25Lifetime2 = (String) (var25Lifetime2) + "<br>" + Vertigo2.substituteIndexedPlaceholders(new String[]{var28}, DropTargetWidgetContainer.field_J, -119);

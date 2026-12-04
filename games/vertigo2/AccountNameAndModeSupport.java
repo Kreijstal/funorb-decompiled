@@ -19,7 +19,7 @@ final class AccountNameAndModeSupport {
             var3 = (String) null;
             AccountNameAndModeSupport.containsNameOrReverseIgnoringUnderscores(112, (String) null, (String) null);
           }
-          stackIn_3_0 = ce.getDisplayNameCharacterError((byte) -119, false, param1);
+          stackIn_3_0 = DisplayNameAndLobbySupport.getDisplayNameCharacterError((byte) -119, false, param1);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -79,22 +79,22 @@ final class AccountNameAndModeSupport {
         PcmSample[] var2Lifetime1;
         if (param1 != -55) {
           AccountNameAndModeSupport.a(58, (byte) -65);
-          var3 = on.field_b[param0];
+          var3 = LobbyThemeAndLeaderboardSupport.field_b[param0];
           var2 = var3;
           if (1 == var3.length) {
-            WidgetAppearance.playSoundEffect(on.field_b[param0][0], false);
+            WidgetAppearance.playSoundEffect(LobbyThemeAndLeaderboardSupport.field_b[param0][0], false);
             return;
           }
-          WidgetAppearance.playSoundEffect(var3[be.nextClientRandomInt(var3.length, (byte) 83)], false);
+          WidgetAppearance.playSoundEffect(var3[PendingIntegerArrayRequest.nextClientRandomInt(var3.length, (byte) 83)], false);
           return;
         }
-        var3Lifetime1 = on.field_b[param0];
+        var3Lifetime1 = LobbyThemeAndLeaderboardSupport.field_b[param0];
         var2Lifetime1 = var3Lifetime1;
         if (1 == var3Lifetime1.length) {
-          WidgetAppearance.playSoundEffect(on.field_b[param0][0], false);
+          WidgetAppearance.playSoundEffect(LobbyThemeAndLeaderboardSupport.field_b[param0][0], false);
           return;
         }
-        WidgetAppearance.playSoundEffect(var3Lifetime1[be.nextClientRandomInt(var3Lifetime1.length, (byte) 83)], false);
+        WidgetAppearance.playSoundEffect(var3Lifetime1[PendingIntegerArrayRequest.nextClientRandomInt(var3Lifetime1.length, (byte) 83)], false);
     }
 
     final static SavedLoginMethod[] getSupportedLoginMethods(int param0) {

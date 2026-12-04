@@ -15,7 +15,7 @@ final class LobbyPlayerRow extends UiPanel {
     int field_Ub;
     static String field_Vb;
     long field_Jb;
-    static be field_Xb;
+    static PendingIntegerArrayRequest field_Xb;
     UiPanel field_Qb;
     boolean field_Zb;
     UiPanel field_Tb;
@@ -39,7 +39,7 @@ final class LobbyPlayerRow extends UiPanel {
           this.field_Pb = param2;
           this.field_bc = param0;
           var6 = (CharSequence) ((Object) this.field_bc);
-          rc.a(var6, 320);
+          PlayerNameAndMenuSupport.normalizePlayerName(var6, 320);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "bs.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -63,25 +63,25 @@ final class LobbyPlayerRow extends UiPanel {
         int var15Lifetime2;
         var17 = Vertigo2.field_L ? 1 : 0;
         try {
-          var11 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param5, ua.field_e);
-          var12 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param3, ua.field_e);
+          var11 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param5, LobbyStyleAndMessageResources.field_e);
+          var12 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param3, LobbyStyleAndMessageResources.field_e);
           var13 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4, CanvasInputAndMusicPatchSupport.field_e);
           var14 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param1, CanvasInputAndMusicPatchSupport.field_e);
           if (param6 != 0) {
             return;
           }
-          var7_int = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param5 + param0, ua.field_e);
-          var8 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param3 - param0, ua.field_e);
+          var7_int = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param5 + param0, LobbyStyleAndMessageResources.field_e);
+          var8 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param3 - param0, LobbyStyleAndMessageResources.field_e);
           for (var15 = var11; var15 < var7_int; var15++) {
-            RasterSpanAndClientResources.fillRasterSpan(-121, var13, vl.field_e[var15], var14, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-121, var13, HighscoreSummaryRow.field_e[var15], var14, param2);
           }
           for (var15Lifetime1 = var12; var8 < var15Lifetime1; var15Lifetime1--) {
-            RasterSpanAndClientResources.fillRasterSpan(param6 - 126, var13, vl.field_e[var15Lifetime1], var14, param2);
+            RasterSpanAndClientResources.fillRasterSpan(param6 - 126, var13, HighscoreSummaryRow.field_e[var15Lifetime1], var14, param2);
           }
           var9 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 + param0, CanvasInputAndMusicPatchSupport.field_e);
           var10 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param0 + param1, CanvasInputAndMusicPatchSupport.field_e);
           for (var15Lifetime2 = var7_int; var15Lifetime2 <= var8; var15Lifetime2++) {
-            var21 = vl.field_e[var15Lifetime2];
+            var21 = HighscoreSummaryRow.field_e[var15Lifetime2];
             RasterSpanAndClientResources.fillRasterSpan(param6 - 105, var13, var21, var9, param2);
             RasterSpanAndClientResources.fillRasterSpan(-84, var10, var21, var14, param2);
           }
@@ -188,15 +188,15 @@ final class LobbyPlayerRow extends UiPanel {
         UiPanel var4 = null;
         try {
           RectangleTexturePrimitive.field_q = ChatMessage.loadFirstRgbSpriteByName("display_name_changed", param0, -99, "basic");
-          ExternalTextureFilter.field_D = new SocialListPane(0L, pb.field_b, StripedProgressWidget.field_J, CampaignProgressUpdate.field_o);
-          RadialSelectorWidget.field_O = new SocialListPane(0L, pb.field_b, RichTextLayout.field_s, ClampTextureFilter.field_B);
+          ExternalTextureFilter.field_D = new SocialListPane(0L, MeshRasterAndLobbyResources.field_b, StripedProgressWidget.field_J, CampaignProgressUpdate.field_o);
+          RadialSelectorWidget.field_O = new SocialListPane(0L, MeshRasterAndLobbyResources.field_b, RichTextLayout.field_s, ClampTextureFilter.field_B);
           EmailAndPasswordLoginRequest.field_g = new UiPanel(0L, (UiPanel) null);
           IterableNodeHashTable.field_a = new UiPanel(0L, AccountRequestState.field_b);
           IterableNodeHashTable.field_a.field_O = 1;
           int var2_int = -113 % ((param1 - 32) / 50);
           LevelTile.field_q = new UiPanel(0L, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
           DefaultTextWidgetRenderer.field_f = new UiPanel(0L, MouseInputHandler.field_a, BlastDebrisBatch.field_i);
-          PlayerAvatarRenderer.field_k = new UiPanel(0L, ja.field_e);
+          PlayerAvatarRenderer.field_k = new UiPanel(0L, LobbyTabAndPlayerListState.field_e);
           EmailAndPasswordLoginRequest.field_g.addChildWidget(IterableNodeHashTable.field_a, 118);
           EmailAndPasswordLoginRequest.field_g.addChildWidget(LevelTile.field_q, 127);
           EmailAndPasswordLoginRequest.field_g.addChildWidget(DefaultTextWidgetRenderer.field_f, 127);
@@ -224,7 +224,7 @@ final class LobbyPlayerRow extends UiPanel {
           this.field_Wb = param1;
           this.field_bc = param2;
           var5 = (CharSequence) ((Object) this.field_bc);
-          rc.a(var5, 320);
+          PlayerNameAndMenuSupport.normalizePlayerName(var5, 320);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "bs.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

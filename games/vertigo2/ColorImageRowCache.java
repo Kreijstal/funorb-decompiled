@@ -84,7 +84,7 @@ final class ColorImageRowCache {
           }
           for (var5Lifetime1 = 0; var5Lifetime1 < 255; var5Lifetime1++) {
             var6 = -var5Lifetime1 + 255;
-            var7 = mj.nextBoundedRandomInt(-116, var4, var6);
+            var7 = LobbyInitializationAndMath.nextBoundedRandomInt(-116, var4, var6);
             var8 = var11[var7];
             var3[var7] = var11[var6];
             var3[511 - var5Lifetime1] = (byte) var8;

@@ -62,7 +62,7 @@ final class CampaignProgressUpdate extends IntrusiveNode {
           if (BitAndTextureDimensions.field_a < param3 + param5) {
             GameApplet.a(param4, param1, -1, param3, param5, param6, param0);
           } else {
-            if (ua.field_e > param6 - param5) {
+            if (LobbyStyleAndMessageResources.field_e > param6 - param5) {
               GameApplet.a(param4, param1, -1, param3, param5, param6, param0);
             } else {
               if (WidgetContainer.field_D >= param6 + param5) {

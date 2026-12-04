@@ -45,9 +45,9 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         MouseWheelInput.field_k.addChildWidget(BufferedRandomAccessFile.field_j, 118);
         if (!param0) {
           ShapeDrawingTextureFilter.field_D = new LobbyTabLayout(SpriteState.field_A, MouseWheelInput.field_k);
-          ca.field_h = new UiPanel(0L, (UiPanel) null);
-          ca.field_h.addChildWidget(ShapeDrawingTextureFilter.field_D.field_b, 123);
-          ca.field_h.addChildWidget(DirectByteStorage.field_j, 123);
+          LobbyLayoutAndPacketState.field_h = new UiPanel(0L, (UiPanel) null);
+          LobbyLayoutAndPacketState.field_h.addChildWidget(ShapeDrawingTextureFilter.field_D.field_b, 123);
+          LobbyLayoutAndPacketState.field_h.addChildWidget(DirectByteStorage.field_j, 123);
           PcmOutputWorker.layoutLobbyAndGamePanels(98);
           return;
         }
@@ -237,7 +237,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         this.field_H.field_q = BlastDebrisBatch.field_d;
         this.field_H.setFieldValidator(true, new AccountNameAvailabilityValidator(this.field_H));
         this.field_L.field_F = false;
-        this.field_L.listener = (WidgetListener) ((Object) new vo());
+        this.field_L.listener = (WidgetListener) ((Object) new ThreeSliceButtonStyle());
         this.field_M.listener = (WidgetListener) ((Object) new UnderlinedLinkStyle());
         this.field_H.listener = (WidgetListener) ((Object) new TextFieldStyle(10000536));
         int var3 = 20;

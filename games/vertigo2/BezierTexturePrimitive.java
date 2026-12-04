@@ -17,8 +17,8 @@ final class BezierTexturePrimitive extends TextureDrawingPrimitive {
     static boolean field_r;
 
     final static void a(int param0, boolean param1) {
-        if (null != rc.field_d) {
-          rc.field_d.drawWidgetAtYOffset(param1, 0);
+        if (null != PlayerNameAndMenuSupport.field_d) {
+          PlayerNameAndMenuSupport.field_d.drawWidgetAtYOffset(param1, 0);
           if (param0 != 3206) {
             BezierTexturePrimitive.resetStaticState(true);
             return;

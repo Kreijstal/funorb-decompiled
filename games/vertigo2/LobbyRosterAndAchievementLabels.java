@@ -24,7 +24,7 @@ final class LobbyRosterAndAchievementLabels {
 
     final static void a(byte param0) {
         AchievementLabelsAndKeyboardState.field_c = new String[ContextMenuWidget.field_Jb];
-        AchievementLabelsAndKeyboardState.field_c[16] = g.field_b;
+        AchievementLabelsAndKeyboardState.field_c[16] = FaceNormal.field_b;
         AchievementLabelsAndKeyboardState.field_c[21] = LabeledWidgetContainer.field_L;
         AchievementLabelsAndKeyboardState.field_c[17] = HighscoreAndChatSupport.field_b;
         AchievementLabelsAndKeyboardState.field_c[4] = GamePanelPresentation.field_a;

@@ -80,12 +80,12 @@ final class StripedProgressWidget extends UiWidget {
     final static void i(int param0) {
         FullscreenAndNameEntrySupport.leaveAlternateDisplayFrame((byte) 126);
         if (null != DisplayNameSelectionPanel.field_F) {
-          Vertigo2.a(DisplayNameSelectionPanel.field_F, (byte) -35);
+          Vertigo2.detachCanvasInputListeners(DisplayNameSelectionPanel.field_F, (byte) -35);
         }
         AchievementLabelsAndKeyboardState.clearKeyboardHandler(76);
         GameOverlayResources.b((byte) 111);
         DirectByteStorage.closeClientServices(65);
-        if (ResignationAndConnectionState.b(-27440)) {
+        if (ResignationAndConnectionState.isGameServiceConnectionReady(-27440)) {
           LobbyRoom.field_Wb.writeCipheredByte(1, param0 ^ -1733144137);
           HorizontalGradientTextureFilter.d(61, 0);
         }
@@ -130,12 +130,12 @@ final class StripedProgressWidget extends UiWidget {
             if (var5 >= 0) {
               var6 = RadialSelectorWidget.measureSelectedFontTextWidth(120, MusicPatch.field_y[var3_int], true);
               var7 = -(var6 >> 1) + QuickChatAndAccountResources.field_a;
-              var4 = var4 + vo.field_y;
-              if (MusicPatchNode.containsPointInRectangle(TextFieldStyle.field_v + (eb.field_h << 1), var4, param0, param2, (byte) 45, -AppletNavigationSupport.field_a + var7, (AppletNavigationSupport.field_a << 1) + var6)) {
+              var4 = var4 + ThreeSliceButtonStyle.field_y;
+              if (MusicPatchNode.containsPointInRectangle(TextFieldStyle.field_v + (LoginDialogState.field_h << 1), var4, param0, param2, (byte) 45, -AppletNavigationSupport.field_a + var7, (AppletNavigationSupport.field_a << 1) + var6)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
-              var4 = var4 + ((eb.field_h << 1) + vo.field_y + TextFieldStyle.field_v);
+              var4 = var4 + ((LoginDialogState.field_h << 1) + ThreeSliceButtonStyle.field_y + TextFieldStyle.field_v);
             } else {
               var4 = var4 + ResignationAndConnectionState.field_a;
             }
@@ -158,9 +158,9 @@ final class StripedProgressWidget extends UiWidget {
         }
         try {
           StripedProgressWidget.a(param4, param3, param0, (byte) -57);
-          tq.b((byte) 44);
-          ContactNamePrompt.field_Hb = l.field_a;
-          ArrayWidgetContainer.field_F = l.field_a;
+          LoginMethodPreference.b((byte) 44);
+          ContactNamePrompt.field_Hb = ScrollableListLayout.field_a;
+          ArrayWidgetContainer.field_F = ScrollableListLayout.field_a;
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "we.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -334,9 +334,9 @@ final class StripedProgressWidget extends UiWidget {
           }
           LevelSelectionList.field_N = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, 12, param0, "commonui", "arezzo12"));
           WeightedCacheEntry.field_x = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14"));
-          sg.field_a = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14bold"));
+          VertexNormalAccumulator.field_a = (BitmapFont) ((Object) ContentTransitionDialog.loadBitmapFontByName(param1, param3 ^ -53, param0, "commonui", "arezzo14bold"));
           var17 = new Sprite(param2.getFileByName("button.gif", "", 0), (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F));
-          vl.loadIndexedSpriteByName(0, "commonui", param1, "dropdown");
+          HighscoreSummaryRow.loadIndexedSpriteByName(0, "commonui", param1, "dropdown");
           var5 = WidgetWrapper.loadIndexedSpriteGroupByName((byte) -39, "screen_options", "commonui", param1);
           ProxyAuthenticationRequiredException.field_e = new IndexedSprite[4];
           SpriteImageTextureFilter.field_F = new IndexedSprite[4];
@@ -357,7 +357,7 @@ final class StripedProgressWidget extends UiWidget {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
-              var14[var11_int] = pc.copyIndexedSpriteWithPalette(var5[var9], var19[var11_int], param3 + 22);
+              var14[var11_int] = SpriteOffsetsAndLobbyNotice.copyIndexedSpriteWithPalette(var5[var9], var19[var11_int], param3 + 22);
             }
           }
           var9Lifetime1 = var17.field_t;

@@ -101,7 +101,7 @@ final class IncomingPlayerInputBatch extends IntrusiveNode {
         if (param0 != 116) {
           return (UiPanel) null;
         }
-        return ja.field_f.field_Nb;
+        return LobbyTabAndPlayerListState.field_f.field_Nb;
     }
 
     final boolean hasPlayerInputAcknowledgment(boolean param0, int param1) {

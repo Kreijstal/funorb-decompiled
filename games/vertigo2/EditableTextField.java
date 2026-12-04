@@ -328,7 +328,7 @@ class EditableTextField extends InteractiveWidget {
           }
           if (super.pointerPressed(param0, param1, param2, param3, param4, (byte) -111, param6) &&
             this.listener instanceof TextWidgetRenderer) {
-            var8_int = ((TextWidgetRenderer) ((Object) this.listener)).findTextOffsetAtScreenPosition(PacketBuffer.field_n, param2, 101, param1, (UiWidget) (this), gb.field_d);
+            var8_int = ((TextWidgetRenderer) ((Object) this.listener)).findTextOffsetAtScreenPosition(PacketBuffer.field_n, param2, 101, param1, (UiWidget) (this), MenuProjectionAndPointerState.field_d);
             if (var8_int == -1) {
               stackIn_7_1 = 0;
             } else {
@@ -384,7 +384,7 @@ class EditableTextField extends InteractiveWidget {
           }
           if (this.listener instanceof TextWidgetRenderer) {
             var5 = (TextWidgetRenderer) ((Object) this.listener);
-            var6 = var5.findTextOffsetAtScreenPosition(PacketBuffer.field_n, param2, 106, param1, (UiWidget) (this), gb.field_d);
+            var6 = var5.findTextOffsetAtScreenPosition(PacketBuffer.field_n, param2, 106, param1, (UiWidget) (this), MenuProjectionAndPointerState.field_d);
             if (var6 != -1) {
               if (this.field_I &&
                 this.field_O > var6 &&
@@ -568,7 +568,7 @@ class EditableTextField extends InteractiveWidget {
         this.field_H = 0L;
         this.field_I = false;
         try {
-          this.listener = eb.field_c.field_c;
+          this.listener = LoginDialogState.field_c.field_c;
           this.field_N = param2;
           this.setText(param0, -103, true);
           this.field_J = true;

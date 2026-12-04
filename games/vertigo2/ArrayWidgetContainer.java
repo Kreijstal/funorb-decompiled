@@ -242,10 +242,10 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
         var2 = Vertigo2.field_L ? 1 : 0;
         try {
           MatchResultsRequest.field_r.serviceOutput();
-          mh.field_d.serviceOutput();
-          eh.field_c = eh.field_c - 1;
-          if (eh.field_c == param0) {
-            eh.field_c = 200;
+          SpriteWidthsAndLobbySetup.field_d.serviceOutput();
+          FixedPointTrigAndRasterSupport.field_c = FixedPointTrigAndRasterSupport.field_c - 1;
+          if (FixedPointTrigAndRasterSupport.field_c == param0) {
+            FixedPointTrigAndRasterSupport.field_c = 200;
             var1 = (SamplePlaybackEntry) (ChatPanelSetup.field_b.beginBackward((byte) 100));
             while (var1 != null) {
               if (!var1.field_q.isLinked(param0 + 91)) {

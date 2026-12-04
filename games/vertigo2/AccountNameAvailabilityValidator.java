@@ -25,7 +25,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var5 = (CharSequence) ((Object) param1);
           if (!UnderlinedLinkStyle.isValidAccountName((byte) 82, var5)) {
-            stackIn_2_0 = ir.field_a;
+            stackIn_2_0 = PacketDelayAndLobbyResources.field_a;
             return stackIn_2_0;
           }
           if (param0 != -1) {
@@ -44,7 +44,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             }
           }
           if (!this.nameAvailable) {
-            stackIn_15_0 = ir.field_a;
+            stackIn_15_0 = PacketDelayAndLobbyResources.field_a;
           } else {
             stackIn_15_0 = GuestPlayConfirmationForm.field_G;
           }
@@ -114,7 +114,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             this.checkedName = param1;
           }
           if (this.nameAvailable) {
-            stackIn_17_0 = sf.field_c;
+            stackIn_17_0 = MedalTimeAndNameStatus.field_c;
             return stackIn_17_0;
           }
           stackIn_15_0 = IsaacCipher.field_g;
@@ -183,13 +183,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         if (param0 == 3) {
           ValidationStatusWidget.field_V = SoundCache.field_f.readString(param0 ^ 131);
           var3 = (CharSequence) ((Object) ValidationStatusWidget.field_V);
-          Vertigo2.field_F = rc.a(var3, param0 + 317);
+          Vertigo2.field_F = PlayerNameAndMenuSupport.normalizePlayerName(var3, param0 + 317);
           return;
         }
         field_m = -23;
         ValidationStatusWidget.field_V = SoundCache.field_f.readString(param0 ^ 131);
         CharSequence var2 = (CharSequence) ((Object) ValidationStatusWidget.field_V);
-        Vertigo2.field_F = rc.a(var2, param0 + 317);
+        Vertigo2.field_F = PlayerNameAndMenuSupport.normalizePlayerName(var2, param0 + 317);
     }
 
     static {

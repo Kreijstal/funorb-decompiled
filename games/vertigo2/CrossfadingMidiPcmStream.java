@@ -390,7 +390,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         if (param0 > -126) {
           return (Sprite[]) null;
         }
-        return ca.a((byte) -123, param1, 1, param2);
+        return LobbyLayoutAndPacketState.a((byte) -123, param1, 1, param2);
     }
 
     final synchronized void skipFrames(int param0) {
@@ -472,13 +472,13 @@ final class CrossfadingMidiPcmStream extends PcmStream {
             return stackIn_3_0;
           }
           var3_int = 0;
-          var4 = be.field_t;
+          var4 = PendingIntegerArrayRequest.field_t;
           while (ColorImageRowEntry.field_q.length > var3_int) {
             var5 = BezierTexturePrimitive.field_s[var3_int];
             if (0 > var5) {
               var4 = var4 + BezierTexturePrimitive.field_k;
             } else {
-              var6 = uc.measureSelectedFontTextWidth(ColorImageRowEntry.field_q[var3_int], true, false);
+              var6 = StartupLogoLightingResources.measureSelectedFontTextWidth(ColorImageRowEntry.field_q[var3_int], true, false);
               var7 = -(var6 >> 1) + CanvasInputAndViewportState.field_c;
               var4 = var4 + MusicPatch.field_z;
               if (MusicPatchNode.containsPointInRectangle(GameShell.field_z + (WeightedCacheEntry.field_z << 1), var4, param0, param2, (byte) 17, var7 - MusicPatchEnvelope.field_l, (MusicPatchEnvelope.field_l << 1) + var6)) {

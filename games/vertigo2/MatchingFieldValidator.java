@@ -6,7 +6,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static AccountServiceResult field_p;
     static MusicTrack field_o;
     private EditableTextField field_r;
-    static tq field_n;
+    static LoginMethodPreference field_n;
     static int field_q;
     static int field_s;
     static String[][] field_m;
@@ -84,7 +84,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_r)).getFieldValidator((byte) -5);
             if (var3 != null &&
               var3.getValidationStatus(-23996) != GuestPlayConfirmationForm.field_G) {
-              stackIn_6_0 = ir.field_a;
+              stackIn_6_0 = PacketDelayAndLobbyResources.field_a;
               return stackIn_6_0;
             }
           }
@@ -95,7 +95,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param1.equals(this.field_r.text)) {
             stackIn_13_0 = GuestPlayConfirmationForm.field_G;
           } else {
-            stackIn_13_0 = ir.field_a;
+            stackIn_13_0 = PacketDelayAndLobbyResources.field_a;
           }
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -122,6 +122,6 @@ final class MatchingFieldValidator extends TextFieldValidator {
     }
 
     static {
-        field_n = new tq(2);
+        field_n = new LoginMethodPreference(2);
     }
 }

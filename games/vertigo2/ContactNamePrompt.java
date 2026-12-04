@@ -389,7 +389,7 @@ final class ContactNamePrompt extends UiPanel {
             this.field_Kb.length() > 0) {
             VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', this.field_Kb.length() - 1, this.field_Kb);
           }
-          if (gi.canAppendAccountNameCharacter((CharSequence) ((Object) this.field_Kb), TextureOperator.field_r, (byte) 31)) {
+          if (ClientRuntimeState.canAppendAccountNameCharacter((CharSequence) ((Object) this.field_Kb), TextureOperator.field_r, (byte) 31)) {
             discarded$0 = this.field_Kb.append(TextureOperator.field_r);
           } else {
             if (0 == this.field_Kb.length() &&
@@ -492,18 +492,18 @@ final class ContactNamePrompt extends UiPanel {
     final static boolean handleContactNamePromptInput(byte param0) {
         if (param0 != -67) {
           ContactNamePrompt.handleContactNamePromptInput((byte) -87);
-          if (rc.field_d == null) {
+          if (PlayerNameAndMenuSupport.field_d == null) {
             return false;
           }
-          if (rc.field_d.l(1)) {
+          if (PlayerNameAndMenuSupport.field_d.l(1)) {
             return true;
           }
           return false;
         }
-        if (rc.field_d == null) {
+        if (PlayerNameAndMenuSupport.field_d == null) {
           return false;
         }
-        if (rc.field_d.l(1)) {
+        if (PlayerNameAndMenuSupport.field_d.l(1)) {
           return true;
         }
         return false;

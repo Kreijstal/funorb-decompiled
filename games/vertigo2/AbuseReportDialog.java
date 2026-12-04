@@ -379,7 +379,7 @@ final class AbuseReportDialog extends UiPanel {
               var19 = var20;
             }
             if (this.field_Ob != null) {
-              var20Lifetime2 = this.field_Ob.c(4, 0);
+              var20Lifetime2 = this.field_Ob.measureToggleOptionWidth(4, 0);
               if (var19 < var20Lifetime2) {
                 var19 = var20Lifetime2;
               }
@@ -394,8 +394,8 @@ final class AbuseReportDialog extends UiPanel {
             this.field_Sb.setBoundsAndResetScroll(101, 0, Archive.field_f, var21, 0);
             var21 = var21 + (Archive.field_f + 10);
             if (this.field_Ob != null) {
-              var20Lifetime3 = this.field_Ob.c(4, 0);
-              this.field_Ob.a(var20Lifetime3, var21, Archive.field_f, -36, 4, 13 + (-var20Lifetime3 + var19) / 2);
+              var20Lifetime3 = this.field_Ob.measureToggleOptionWidth(4, 0);
+              this.field_Ob.setToggleOptionBounds(var20Lifetime3, var21, Archive.field_f, -36, 4, 13 + (-var20Lifetime3 + var19) / 2);
               var21 = var21 + (Archive.field_f + 10);
             }
             var28[0].setBoundsAndResetScroll(78, var16Lifetime2, var17Lifetime5, var21, 13);
@@ -403,7 +403,7 @@ final class AbuseReportDialog extends UiPanel {
             var28[2].setBoundsAndResetScroll(94, var16Lifetime2, var17Lifetime5, var21, 39 + 2 * var16Lifetime2);
             var22 = var21;
             this.field_Nb.setBoundsAndResetScroll(87, 13 - (-var19 - 13), 10 + var22 + var17Lifetime5, 24, 0);
-            this.field_Nb.field_Bb = vl.createGradientNineSliceFrame(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
+            this.field_Nb.field_Bb = HighscoreSummaryRow.createGradientNineSliceFrame(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
             var23 = 13 + var19 + 13;
             var24 = var17Lifetime5 + (24 + var22) + 10;
             var25 = TickMarkSlider.fitPopupHorizontalPosition(var23, param2, param0, 1);
@@ -421,7 +421,7 @@ final class AbuseReportDialog extends UiPanel {
           this.field_Lb.setBoundsAndResetScroll(115, var15_int, var17Lifetime1 * Archive.field_f, var16Lifetime1, 13);
           var16Lifetime1 = var16Lifetime1 + Archive.field_f * var17Lifetime1;
           this.field_Nb.setBoundsAndResetScroll(109, 13 + (var15_int + 13), var16Lifetime1 + 10, 24, 0);
-          this.field_Nb.field_Bb = vl.createGradientNineSliceFrame(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
+          this.field_Nb.field_Bb = HighscoreSummaryRow.createGradientNineSliceFrame(this.field_Nb.field_db, 3, 0, 2105376, 11579568, 8421504);
           var18Lifetime1 = 13 + (var15_int + 13);
           var19Lifetime1 = var16Lifetime1 + 34;
           var20Lifetime1 = TickMarkSlider.fitPopupHorizontalPosition(var18Lifetime1, param2, param0, 1);

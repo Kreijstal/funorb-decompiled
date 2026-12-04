@@ -4,11 +4,11 @@
 final class StartupProgressAndChatButton {
     static UiPanel field_a;
 
-    final static void a(byte param0, String param1, int param2) {
+    final static void setStartupProgress(byte param0, String param1, int param2) {
         try {
           if (param0 > -64) {
             String var4 = (String) null;
-            StartupProgressAndChatButton.a((byte) 87, (String) null, -2);
+            StartupProgressAndChatButton.setStartupProgress((byte) 87, (String) null, -2);
           }
           DiskCacheWorker.field_f = MultiplayerLobbyState.field_c;
           ConstantMonochromeTextureFilter.field_C = param2;
@@ -97,7 +97,7 @@ final class StartupProgressAndChatButton {
           var36 = var27 * (param7 - 1);
           var37 = var30;
           var38 = var29 * (var12 - 1);
-          var39 = vl.field_e[param6];
+          var39 = HighscoreSummaryRow.field_e[param6];
           RasterSpanAndClientResources.fillRasterSpan(param3 - 41, -param5 + param1, var39, param1 - var11, param0);
           RasterSpanAndClientResources.fillRasterSpan(-103, -var11 + param1, var39, param1 + var11, param4);
           RasterSpanAndClientResources.fillRasterSpan(-103, param1 + var11, var39, param1 + param5, param0);
@@ -155,18 +155,18 @@ final class StartupProgressAndChatButton {
             var43 = param1 + var8_int;
             var44 = param1 - var8_int;
             if (var40 == 0) {
-              RasterSpanAndClientResources.fillRasterSpan(param3 ^ 88, var44, vl.field_e[var41], var43, param0);
-              RasterSpanAndClientResources.fillRasterSpan(-103, var44, vl.field_e[var42], var43, param0);
+              RasterSpanAndClientResources.fillRasterSpan(param3 ^ 88, var44, HighscoreSummaryRow.field_e[var41], var43, param0);
+              RasterSpanAndClientResources.fillRasterSpan(-103, var44, HighscoreSummaryRow.field_e[var42], var43, param0);
               continue;
             }
             var45 = param1 + var10;
             var46 = -var10 + param1;
-            RasterSpanAndClientResources.fillRasterSpan(-95, var44, vl.field_e[var41], var46, param0);
-            RasterSpanAndClientResources.fillRasterSpan(-118, var46, vl.field_e[var41], var45, param4);
-            RasterSpanAndClientResources.fillRasterSpan(param3 - 60, var45, vl.field_e[var41], var43, param0);
-            RasterSpanAndClientResources.fillRasterSpan(-103, var44, vl.field_e[var42], var46, param0);
-            RasterSpanAndClientResources.fillRasterSpan(-77, var46, vl.field_e[var42], var45, param4);
-            RasterSpanAndClientResources.fillRasterSpan(-79, var45, vl.field_e[var42], var43, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-95, var44, HighscoreSummaryRow.field_e[var41], var46, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-118, var46, HighscoreSummaryRow.field_e[var41], var45, param4);
+            RasterSpanAndClientResources.fillRasterSpan(param3 - 60, var45, HighscoreSummaryRow.field_e[var41], var43, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-103, var44, HighscoreSummaryRow.field_e[var42], var46, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-77, var46, HighscoreSummaryRow.field_e[var42], var45, param4);
+            RasterSpanAndClientResources.fillRasterSpan(-79, var45, HighscoreSummaryRow.field_e[var42], var43, param0);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -208,7 +208,7 @@ final class PlayerState {
             ChatMessage.field_i.draw(10, 10);
             DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 75, -1, ChatMessage.field_i.field_x + 15, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_ab)}, MenuSelectionCursor.field_k, 109), 10 + (DefaultTextWidgetRenderer.field_s.field_k + 10));
           }
-          var8 = td.field_c.field_C;
+          var8 = DialWidgetStyle.field_c.field_C;
           var9 = 0;
           if (param0 == 2 ||
             param0 == 1) {
@@ -231,9 +231,9 @@ final class PlayerState {
           }
           if (this.field_g > 0) {
             var11_int = 25;
-            be.field_n.draw(-5 + var11_int, 5 + (-be.field_n.field_B + (var8 - var9) - 20));
-            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 77, -1, 48, Integer.toString(this.field_g), 5 + (var8 + (-20 - var9) - (be.field_n.field_B - DefaultTextWidgetRenderer.field_s.field_k)));
-            FullscreenFocusCanvas.a(false, var11_int, 25, var8 - 20 - (var9 + be.field_n.field_B));
+            PendingIntegerArrayRequest.field_n.draw(-5 + var11_int, 5 + (-PendingIntegerArrayRequest.field_n.field_B + (var8 - var9) - 20));
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 77, -1, 48, Integer.toString(this.field_g), 5 + (var8 + (-20 - var9) - (PendingIntegerArrayRequest.field_n.field_B - DefaultTextWidgetRenderer.field_s.field_k)));
+            FullscreenFocusCanvas.a(false, var11_int, 25, var8 - 20 - (var9 + PendingIntegerArrayRequest.field_n.field_B));
           }
           if (this.field_U > 0) {
             var11_intLifetime1 = -60 - (var9 - var8) - RandomAccessCacheFile.field_j.field_B;
@@ -253,7 +253,7 @@ final class PlayerState {
             for (var16Lifetime1 = -var13 + var14; var14 > var16Lifetime1; var16Lifetime1++) {
               var15.setCharAt(var16Lifetime1, var20.charAt(var16Lifetime1 - (var14 - var13)));
             }
-            var11 = Vertigo2.substituteIndexedPlaceholders(new String[]{var15.toString()}, mj.field_a, -124);
+            var11 = Vertigo2.substituteIndexedPlaceholders(new String[]{var15.toString()}, LobbyInitializationAndMath.field_a, -124);
           } else {
             var18 = Integer.toString(param2);
             var12_ref_String = var18;
@@ -527,11 +527,11 @@ final class PlayerState {
                                               RichTextWidget.field_R = RichTextWidget.field_R - var8;
                                             } else {
                                               var10 = var8 / 3;
-                                              gi.field_u = gi.field_u + var10;
+                                              ClientRuntimeState.field_u = ClientRuntimeState.field_u + var10;
                                               RichTextWidget.field_R = RichTextWidget.field_R - (-var10 + var8);
                                             }
                                           } else {
-                                            gi.field_u = gi.field_u + var8;
+                                            ClientRuntimeState.field_u = ClientRuntimeState.field_u + var8;
                                           }
                                         }
                                       }
@@ -575,10 +575,10 @@ final class PlayerState {
                                 } else {
                                   var10Lifetime2 = var8Lifetime2 / 3;
                                   RichTextWidget.field_R = RichTextWidget.field_R - (var8Lifetime2 - var10Lifetime2);
-                                  gi.field_u = gi.field_u + var10Lifetime2;
+                                  ClientRuntimeState.field_u = ClientRuntimeState.field_u + var10Lifetime2;
                                 }
                               } else {
-                                gi.field_u = gi.field_u + var8Lifetime2;
+                                ClientRuntimeState.field_u = ClientRuntimeState.field_u + var8Lifetime2;
                               }
                             }
                           }
@@ -616,13 +616,13 @@ final class PlayerState {
                           null == AccountCreationResultPanel.field_pb) {
                           var9Lifetime1 = LobbyAndRasterUtilities.field_d.field_s % 3;
                           if (0 == var9Lifetime1) {
-                            gi.field_u = gi.field_u + var8Lifetime1;
+                            ClientRuntimeState.field_u = ClientRuntimeState.field_u + var8Lifetime1;
                           } else {
                             if (var9Lifetime1 == 1) {
                               RichTextWidget.field_R = RichTextWidget.field_R - var8Lifetime1;
                             } else {
                               var10Lifetime1 = var8Lifetime1 / 3;
-                              gi.field_u = gi.field_u + var10Lifetime1;
+                              ClientRuntimeState.field_u = ClientRuntimeState.field_u + var10Lifetime1;
                               RichTextWidget.field_R = RichTextWidget.field_R - (var8Lifetime1 - var10Lifetime1);
                             }
                           }
@@ -715,7 +715,7 @@ final class PlayerState {
     final static void appendPlayerMatchStats(int param0, int param1, boolean param2, int param3, int param4, int param5) {
         ProxySocketConnector.field_f[BlastEffectRenderer.field_i] = param3;
         DropTargetWidgetContainer.field_I[BlastEffectRenderer.field_i] = BlastEffectRenderer.field_i;
-        on.field_e[BlastEffectRenderer.field_i] = param0;
+        LobbyThemeAndLeaderboardSupport.field_e[BlastEffectRenderer.field_i] = param0;
         if (!(param0 <= FrameTimer.field_b)) {
           SoundCache.field_d = param0;
         }

@@ -108,7 +108,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
         if (this.field_l == 20) {
           return null;
         }
-        if (!be.field_q) {
+        if (!PendingIntegerArrayRequest.field_q) {
           var2 = new Model(SpriteState.field_v, false, false, false, false);
           return var2;
         }
@@ -145,12 +145,12 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           if (param2 <= 88) {
             PlayerAvatarRenderer.clearStaticReferences(105);
           }
-          var6_int = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param4, ua.field_e);
-          var7 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param1, ua.field_e);
+          var6_int = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param4, LobbyStyleAndMessageResources.field_e);
+          var7 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param1, LobbyStyleAndMessageResources.field_e);
           var8 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5, CanvasInputAndMusicPatchSupport.field_e);
           var9 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0, CanvasInputAndMusicPatchSupport.field_e);
           for (var10 = var6_int; var7 >= var10; var10++) {
-            RasterSpanAndClientResources.fillRasterSpan(-112, var8, vl.field_e[var10], var9, param3);
+            RasterSpanAndClientResources.fillRasterSpan(-112, var8, HighscoreSummaryRow.field_e[var10], var9, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -396,7 +396,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                   this.field_l != 20) {
                   var6 = 512;
                   this.field_s = var6 * (this.field_s / var6);
-                  mj.a(this.field_w, this.field_z, this.field_E, this.field_s, CampaignProgressUpdate.field_q, (byte) -63, this.field_x);
+                  LobbyInitializationAndMath.a(this.field_w, this.field_z, this.field_E, this.field_s, CampaignProgressUpdate.field_q, (byte) -63, this.field_x);
                   var7 = (param0.field_O + param0.field_c) / 10 & 1;
                   var5 = 1;
                   if (!param0.field_G &&
@@ -407,23 +407,23 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                     var8_int = param0.getSignedPaintRemaining(-1);
                     if (!param0.hasJetpackCharge(true)) {
                       if (var8_int > 0) {
-                        this.field_i = vl.field_a[7][this.field_m];
+                        this.field_i = HighscoreSummaryRow.field_a[7][this.field_m];
                       } else {
                         if (var8_int < 0) {
-                          this.field_i = vl.field_a[8][this.field_m];
+                          this.field_i = HighscoreSummaryRow.field_a[8][this.field_m];
                         } else {
-                          this.field_i = vl.field_a[6][this.field_m];
+                          this.field_i = HighscoreSummaryRow.field_a[6][this.field_m];
                         }
                       }
                     } else {
                       if (var8_int != 0) {
                         if (var8_int <= 0) {
-                          this.field_i = vl.field_a[9][this.field_m];
+                          this.field_i = HighscoreSummaryRow.field_a[9][this.field_m];
                         } else {
-                          this.field_i = vl.field_a[10][this.field_m];
+                          this.field_i = HighscoreSummaryRow.field_a[10][this.field_m];
                         }
                       } else {
-                        this.field_i = vl.field_a[12][this.field_m];
+                        this.field_i = HighscoreSummaryRow.field_a[12][this.field_m];
                       }
                     }
                     FullscreenNoticeType.field_e[2] = TextureMaterialProperties.field_e;
@@ -478,7 +478,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                   case 8:
                     var5 = 1;
                     this.requestAvatarAnimation(23, (byte) -36);
-                    this.field_h = vl.field_a[11][this.field_m];
+                    this.field_h = HighscoreSummaryRow.field_a[11][this.field_m];
                     break;
                   case 0:
                     if (this.field_v == 1) {
@@ -545,22 +545,22 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                   if (var6 <= 0) {
                     if (0 <= var6) {
                       if (!this.field_y) {
-                        this.field_h = vl.field_a[0][this.field_m];
+                        this.field_h = HighscoreSummaryRow.field_a[0][this.field_m];
                       } else {
-                        this.field_h = vl.field_a[3][this.field_m];
+                        this.field_h = HighscoreSummaryRow.field_a[3][this.field_m];
                       }
                     } else {
                       if (!this.field_y) {
-                        this.field_h = vl.field_a[2][this.field_m];
+                        this.field_h = HighscoreSummaryRow.field_a[2][this.field_m];
                       } else {
-                        this.field_h = vl.field_a[5][this.field_m];
+                        this.field_h = HighscoreSummaryRow.field_a[5][this.field_m];
                       }
                     }
                   } else {
                     if (!this.field_y) {
-                      this.field_h = vl.field_a[1][this.field_m];
+                      this.field_h = HighscoreSummaryRow.field_a[1][this.field_m];
                     } else {
-                      this.field_h = vl.field_a[4][this.field_m];
+                      this.field_h = HighscoreSummaryRow.field_a[4][this.field_m];
                     }
                   }
                 }
@@ -632,7 +632,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
               return;
             }
             this.requestAvatarAnimation(23, (byte) -36);
-            this.field_h = vl.field_a[11][this.field_m];
+            this.field_h = HighscoreSummaryRow.field_a[11][this.field_m];
             return;
           }
           ColorImageRowEntry.b(6, 2);
@@ -681,21 +681,21 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           this.field_n.applyCurrentAnimationFrame(this.field_B, -875079928);
           this.field_B.field_d = var2;
           this.field_B.field_q = var3;
-          mj.a(this.field_w, this.field_z, this.field_E, this.field_s, CampaignProgressUpdate.field_q, (byte) -81, this.field_x);
-          ArrayBlockSupport.copyIntRange(CampaignProgressUpdate.field_q, 3, eb.field_f, 3, 9);
+          LobbyInitializationAndMath.a(this.field_w, this.field_z, this.field_E, this.field_s, CampaignProgressUpdate.field_q, (byte) -81, this.field_x);
+          ArrayBlockSupport.copyIntRange(CampaignProgressUpdate.field_q, 3, LoginDialogState.field_f, 3, 9);
           if (this.field_l == 5 ||
             this.field_l == 13) {
-            eb.field_f[7] = 65535;
-            eb.field_f[5] = 0;
-            eb.field_f[6] = 0;
-            eb.field_f[9] = 0;
-            eb.field_f[11] = 65535;
-            eb.field_f[8] = 0;
-            eb.field_f[10] = 0;
-            eb.field_f[4] = 0;
-            eb.field_f[3] = 65535;
+            LoginDialogState.field_f[7] = 65535;
+            LoginDialogState.field_f[5] = 0;
+            LoginDialogState.field_f[6] = 0;
+            LoginDialogState.field_f[9] = 0;
+            LoginDialogState.field_f[11] = 65535;
+            LoginDialogState.field_f[8] = 0;
+            LoginDialogState.field_f[10] = 0;
+            LoginDialogState.field_f[4] = 0;
+            LoginDialogState.field_f[3] = 65535;
           }
-          this.field_B.transformVertices(eb.field_f);
+          this.field_B.transformVertices(LoginDialogState.field_f);
           this.field_t = new Model(this.field_B, true, true, param0, true);
           return;
         }

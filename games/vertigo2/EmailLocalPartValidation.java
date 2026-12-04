@@ -101,7 +101,7 @@ final class EmailLocalPartValidation extends IntrusiveNode {
               }
             }
             if (decompiledFrameRemainder0) {
-              if (gi.field_q.indexOf(var5Lifetime1) == -1) {
+              if (ClientRuntimeState.field_q.indexOf(var5Lifetime1) == -1) {
                 stackIn_45_0 = DisplacementTextureFilter.field_A;
                 return stackIn_45_0;
               }

@@ -22,10 +22,10 @@ final class CanvasInputAndMusicPatchSupport {
             CanvasInputAndMusicPatchSupport.clearClientArtworkAndText((byte) -14);
           }
           AccountNameAvailabilityValidator.attachMouseListeners(3, (java.awt.Component) ((Object) param0));
-          if (null == th.field_g) {
+          if (null == StartupProgressTracker.field_g) {
             return;
           }
-          th.field_g.attach((java.awt.Component) ((Object) param0), true);
+          StartupProgressTracker.field_g.attach((java.awt.Component) ((Object) param0), true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -213,22 +213,22 @@ final class AnimatedMenuBackdrop {
             var7 = (LobbyTabLayout.field_c.field_Fb + 2) / 2;
             ColorImageRowCache.field_f.setBoundsAndResetScroll(110, var7 - 2, 40, LobbyTabLayout.field_c.field_db - 40, 0);
             OutgoingPlayerInputQueue.field_g.setBoundsAndResetScroll(120, LobbyTabLayout.field_c.field_Fb - var7, 40, -40 + LobbyTabLayout.field_c.field_db, var7);
-            if (rc.field_a.length == 1 &&
-              2 == rc.field_a[0]) {
+            if (PlayerNameAndMenuSupport.field_a.length == 1 &&
+              2 == PlayerNameAndMenuSupport.field_a[0]) {
               var8 = 0;
             } else {
               var8 = 0;
               var9_int = 0;
               var10 = 0;
               while (true) {
-                if (rc.field_a.length > var10) {
+                if (PlayerNameAndMenuSupport.field_a.length > var10) {
                   stackIn_11_0 = ((WeightedCacheEntry.field_w[var10 / 8] & 1 << (7 & var10)) == 0) ? 0 : 1;
                   var11_int = stackIn_11_0;
                   if (var11_int != 0) {
                     var9_int++;
                   }
                   if (var11_int != 0 &&
-                    rc.field_a[var10] != 2) {
+                    PlayerNameAndMenuSupport.field_a[var10] != 2) {
                     var8 = 1;
                   } else {
                     var10++;
@@ -256,7 +256,7 @@ final class AnimatedMenuBackdrop {
               if (var8 == 0) {
                 stackIn_40_2 = ExternalTextureFilter.field_A;
               } else {
-                stackIn_40_2 = gh.field_c;
+                stackIn_40_2 = ChatMenuActions.field_c;
               }
               stackIn_39_0.field_S = Vertigo2.substituteIndexedPlaceholders(stackIn_39_1, stackIn_40_2, -122);
               DisplayNameSelectionPanel.field_G.field_lb = true;
@@ -264,7 +264,7 @@ final class AnimatedMenuBackdrop {
               BezierTexturePrimitive.field_r = true;
               if (null != FullscreenStatusDialog.field_W) {
                 BezierTexturePrimitive.field_r = false;
-                ng.field_a = false;
+                MeshMaterialDecoder.field_a = false;
                 if (WidgetAppearance.field_c == null) {
                   ColorImageRowEntry.field_t = new boolean[BrickPatternTextureFilter.field_A];
                   WidgetAppearance.field_c = new byte[BrickPatternTextureFilter.field_A];
@@ -275,7 +275,7 @@ final class AnimatedMenuBackdrop {
                   ColorImageRowEntry.field_t[var13] = false;
                   var13++;
                 }
-                MeshMaterial.a(MultiplayerRejectionOverlayState.field_d, BrickPatternTextureFilter.field_A, 20473, 0, -1, -1, -1, true);
+                MeshMaterial.searchAllowedGameOptionCombinations(MultiplayerRejectionOverlayState.field_d, BrickPatternTextureFilter.field_A, 20473, 0, -1, -1, -1, true);
                 if (!(HashNoiseTextureFilter.field_z < 2) &&
                   UiPanel.field_eb[12]) {
                   BezierTexturePrimitive.field_r = true;
@@ -285,7 +285,7 @@ final class AnimatedMenuBackdrop {
                 OutgoingPlayerInputQueue.field_g.field_lb = false;
                 if (OutgoingPlayerInputQueue.field_g.field_G) {
                   var9 = null;
-                  if (ng.field_a) {
+                  if (MeshMaterialDecoder.field_a) {
                     var9 = "<col=A00000>" + MusicPatchPcmStream.field_v + "</col>";
                     var11 = var9;
                     var9 = var11;
@@ -304,7 +304,7 @@ final class AnimatedMenuBackdrop {
                       }
                     }
                   }
-                  NumericDateInputWidget.field_S = "<col=A00000>" + ValidationStatusWidget.field_X + "<br>" + ah.field_j + (String) (var9);
+                  NumericDateInputWidget.field_S = "<col=A00000>" + ValidationStatusWidget.field_X + "<br>" + LocalizedGameText.field_j + (String) (var9);
                 }
               }
             } else {
@@ -452,8 +452,8 @@ final class AnimatedMenuBackdrop {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         try {
-          if (hn.field_w == 11) {
-            pc.clearStaticReferences((byte) -111);
+          if (PendingConnectionRequest.field_w == 11) {
+            SpriteOffsetsAndLobbyNotice.clearStaticReferences((byte) -111);
           }
           LabeledWidgetContainer.showClientLoadingProgress(param0 + 1244, DiskArchiveRequest.field_E, InteractiveWidget.field_C, IntrusiveNode.field_h);
           ByteStorage.drawRasterToCanvas(0, (byte) -99, param1, 0);
@@ -516,29 +516,29 @@ final class AnimatedMenuBackdrop {
         this.field_b.setFromAxisAngle((byte) 40, IndexedSpriteState.field_j, (double)param0, 1.0, 0.0);
         this.field_i.multiplyAndNormalizeQuaternion(this.field_b, 55);
         this.field_i.writeFixedPointRotationMatrix(this.field_d, -9);
-        if (hn.field_t) {
+        if (PendingConnectionRequest.field_t) {
           RectangleTexturePrimitive.field_l.a(this.field_d, 28580);
         } else {
           RegistrationAgreementPane.field_N.drawOpaque(0, 0);
         }
         if (LevelCamera.field_r) {
           RasterBuffer.checkOptionArrayGuard(this.field_d, (byte) -48);
-          var13 = sf.field_b;
+          var13 = MedalTimeAndNameStatus.field_b;
           var2 = var13;
-          var3 = sf.field_b.field_y << 4;
-          var4 = sf.field_b.field_t << 4;
+          var3 = MedalTimeAndNameStatus.field_b.field_y << 4;
+          var4 = MedalTimeAndNameStatus.field_b.field_t << 4;
           var5 = Vertigo2.field_C.field_y << 3;
           var6 = Vertigo2.field_C.field_t << 3;
           var7 = TextureOperator.field_p.field_y << 3;
           var8 = TextureOperator.field_p.field_t << 3;
           var9 = TickMarkSlider.field_M.field_y << 3;
           var10 = TickMarkSlider.field_M.field_t << 3;
-          gb.a(this.field_h[0][1], TickMarkSlider.field_M, var10, this.field_h[0][0], this.field_d, this.field_h[0][2], var9, param0 - 128);
+          MenuProjectionAndPointerState.a(this.field_h[0][1], TickMarkSlider.field_M, var10, this.field_h[0][0], this.field_d, this.field_h[0][2], var9, param0 - 128);
           for (var11 = 0; var11 < 1000; var11++) {
-            gb.a(this.field_g[var11][1], var13, var4, this.field_g[var11][0], this.field_d, this.field_g[var11][2], var3, param0 - 96);
+            MenuProjectionAndPointerState.a(this.field_g[var11][1], var13, var4, this.field_g[var11][0], this.field_d, this.field_g[var11][2], var3, param0 - 96);
           }
-          gb.a(this.field_a[0][1], Vertigo2.field_C, var6, this.field_a[0][0], this.field_d, this.field_a[0][2], var5, param0 ^ -116);
-          gb.a(this.field_a[1][1], TextureOperator.field_p, var8, this.field_a[1][0], this.field_d, this.field_a[1][2], var7, -118);
+          MenuProjectionAndPointerState.a(this.field_a[0][1], Vertigo2.field_C, var6, this.field_a[0][0], this.field_d, this.field_a[0][2], var5, param0 ^ -116);
+          MenuProjectionAndPointerState.a(this.field_a[1][1], TextureOperator.field_p, var8, this.field_a[1][0], this.field_d, this.field_a[1][2], var7, -118);
         }
     }
 
@@ -562,7 +562,7 @@ final class AnimatedMenuBackdrop {
         RuntimeException var3 = null;
         try {
           if (1 == param2) {
-            stackIn_2_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, pc.field_d, 6);
+            stackIn_2_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, SpriteOffsetsAndLobbyNotice.field_d, 6);
             return stackIn_2_0;
           }
           if (param2 == 2) {
@@ -590,7 +590,7 @@ final class AnimatedMenuBackdrop {
             return stackIn_24_0;
           }
           if (param2 == 8) {
-            stackIn_27_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, nk.field_Ib, -126);
+            stackIn_27_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, IconLabelWidget.field_Ib, -126);
             return stackIn_27_0;
           }
           if (param2 == 11) {
@@ -672,14 +672,14 @@ final class AnimatedMenuBackdrop {
         double var3Lifetime3;
         this.field_g = new int[1000][3];
         for (var1 = 0; var1 < 900; var1++) {
-          var2 = 3920 + be.nextClientRandomInt(1920, (byte) 83);
+          var2 = 3920 + PendingIntegerArrayRequest.nextClientRandomInt(1920, (byte) 83);
           var3 = 3.141592653589793 * Math.random() * 2.0;
           this.field_g[var1][0] = (int)(320.0 + (double)var2 * Math.cos(var3));
           this.field_g[var1][2] = (int)(320.0 + Math.sin(var3) * (double)var2);
-          this.field_g[var1][1] = -1800 + be.nextClientRandomInt(14400, (byte) 83);
+          this.field_g[var1][1] = -1800 + PendingIntegerArrayRequest.nextClientRandomInt(14400, (byte) 83);
         }
         for (var1Lifetime1 = 900; var1Lifetime1 < 1000; var1Lifetime1++) {
-          var2Lifetime1 = be.nextClientRandomInt(5840, (byte) 83);
+          var2Lifetime1 = PendingIntegerArrayRequest.nextClientRandomInt(5840, (byte) 83);
           var3Lifetime1 = 2.0 * (3.141592653589793 * Math.random());
           this.field_g[var1Lifetime1][0] = (int)(320.0 + (double)var2Lifetime1 * Math.cos(var3Lifetime1));
           this.field_g[var1Lifetime1][2] = (int)((double)var2Lifetime1 * Math.sin(var3Lifetime1) + 320.0);
@@ -687,19 +687,19 @@ final class AnimatedMenuBackdrop {
         }
         this.field_a = new int[2][3];
         for (var1Lifetime2 = 0; var1Lifetime2 < 2; var1Lifetime2++) {
-          var2Lifetime2 = be.nextClientRandomInt(2000, (byte) 83) + 1920;
+          var2Lifetime2 = PendingIntegerArrayRequest.nextClientRandomInt(2000, (byte) 83) + 1920;
           var3Lifetime2 = 2.0 * (3.141592653589793 * Math.random());
           this.field_a[var1Lifetime2][0] = (int)((double)var2Lifetime2 * Math.cos(var3Lifetime2) + 320.0);
           this.field_a[var1Lifetime2][2] = (int)((double)var2Lifetime2 * Math.sin(var3Lifetime2) + 320.0);
-          this.field_a[var1Lifetime2][1] = be.nextClientRandomInt(7200, (byte) 83) + 1800;
+          this.field_a[var1Lifetime2][1] = PendingIntegerArrayRequest.nextClientRandomInt(7200, (byte) 83) + 1800;
         }
         this.field_h = new int[1][3];
         for (var1Lifetime3 = 0; var1Lifetime3 < 1; var1Lifetime3++) {
-          var2Lifetime3 = 3920 + be.nextClientRandomInt(1920, (byte) 83);
+          var2Lifetime3 = 3920 + PendingIntegerArrayRequest.nextClientRandomInt(1920, (byte) 83);
           var3Lifetime3 = 2.0 * (Math.random() * 3.141592653589793);
           this.field_h[var1Lifetime3][0] = (int)(320.0 + Math.cos(var3Lifetime3) * (double)var2Lifetime3);
           this.field_h[var1Lifetime3][2] = (int)((double)var2Lifetime3 * Math.sin(var3Lifetime3) + 320.0);
-          this.field_h[var1Lifetime3][1] = 1800 + be.nextClientRandomInt(7200, (byte) 83);
+          this.field_h[var1Lifetime3][1] = 1800 + PendingIntegerArrayRequest.nextClientRandomInt(7200, (byte) 83);
         }
         this.field_i = new RotationQuaternion();
         this.field_b = new RotationQuaternion();

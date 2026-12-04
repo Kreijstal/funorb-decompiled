@@ -20,7 +20,7 @@ final class ToggleButton extends InteractiveWidget {
     private ToggleButton(String param0, WidgetListener param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
-          this.listener = eb.field_c.field_g;
+          this.listener = LoginDialogState.field_c.field_g;
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ck.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -45,9 +45,9 @@ final class ToggleButton extends InteractiveWidget {
     }
 
     private ToggleButton(String param0, WidgetEventListener param1) {
-        this(param0, eb.field_c.field_p, param1);
+        this(param0, LoginDialogState.field_c.field_p, param1);
         try {
-          this.listener = eb.field_c.field_g;
+          this.listener = LoginDialogState.field_c.field_g;
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "ck.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

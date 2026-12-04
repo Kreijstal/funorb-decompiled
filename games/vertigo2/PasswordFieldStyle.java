@@ -67,7 +67,7 @@ final class PasswordFieldStyle extends TextFieldStyle {
         try {
           var4_int = -1;
           for (var5 = param1; var5 < param0; var5++) {
-            var4_int = var4_int >>> 8 ^ hn.field_r[(param2[var5] ^ var4_int) & 255];
+            var4_int = var4_int >>> 8 ^ PendingConnectionRequest.field_r[(param2[var5] ^ var4_int) & 255];
           }
           if (param3 != 255) {
             PasswordFieldStyle.clearSharedCaption((byte) 93);

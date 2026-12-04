@@ -57,7 +57,7 @@ final class ViewportSizingController {
           }
         }
         if (ControlGuideIconResources.field_c == this.field_j &&
-          gh.field_a == this.field_u) {
+          ChatMenuActions.field_a == this.field_u) {
           return;
         }
         this.field_s.resizeViewport(param0 - 14471, this.field_j, this.field_u);
@@ -115,7 +115,7 @@ final class ViewportSizingController {
             !ToggleOptionWidget.field_Ib.equals(param0.getParameter("session"))) {
             var4 = ToggleOptionWidget.field_Ib;
           }
-          stackIn_11_0 = vj.rewriteAppletUrlContext(-1, (String) (var4), -116, (String) (var3), param1);
+          stackIn_11_0 = DisplayNameSuggestionSupport.rewriteAppletUrlContext(-1, (String) (var4), -116, (String) (var3), param1);
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -155,20 +155,20 @@ final class ViewportSizingController {
     final FullscreenFocusCanvas enterFullscreen(byte param0) {
         FullscreenFocusCanvas var2 = null;
         FullscreenFocusCanvas var2Lifetime1;
-        this.field_i = gh.field_a;
+        this.field_i = ChatMenuActions.field_a;
         this.field_h = ControlGuideIconResources.field_c;
         this.field_s.resizeViewport(param0 ^ 2283, this.field_g, this.field_o);
         WidgetWrapper.field_F = false;
         if (param0 != 115) {
           this.field_k = -0.6264674663543701f;
-          var2 = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, this.field_g, gi.field_s, this.field_o);
+          var2 = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, this.field_g, ClientRuntimeState.field_s, this.field_o);
           if (var2 == null) {
             this.restoreWindowedSize((byte) 118);
             return var2;
           }
           return var2;
         }
-        var2Lifetime1 = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, this.field_g, gi.field_s, this.field_o);
+        var2Lifetime1 = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, this.field_g, ClientRuntimeState.field_s, this.field_o);
         if (var2Lifetime1 != null) {
           return var2Lifetime1;
         }
@@ -230,7 +230,7 @@ final class ViewportSizingController {
                   if (ControlGuideIconResources.field_c != var2) {
                     this.field_s.resizeViewport(2200, var2, var3);
                   } else {
-                    if (var3 != gh.field_a) {
+                    if (var3 != ChatMenuActions.field_a) {
                       this.field_s.resizeViewport(2200, var2, var3);
                     }
                   }
@@ -268,7 +268,7 @@ final class ViewportSizingController {
         if (ControlGuideIconResources.field_c != var2) {
           this.field_s.resizeViewport(2200, var2, var3);
         } else {
-          if (var3 != gh.field_a) {
+          if (var3 != ChatMenuActions.field_a) {
             this.field_s.resizeViewport(2200, var2, var3);
           }
         }
@@ -311,19 +311,19 @@ final class ViewportSizingController {
     }
 
     final static AccountServiceResult pollAccountCreationResult(int param0) {
-        if (ContactNamePrompt.field_Hb == l.field_a) {
+        if (ContactNamePrompt.field_Hb == ScrollableListLayout.field_a) {
           throw new IllegalStateException();
         }
         if (param0 != 0) {
           ViewportSizingController.setSceneViewportBounds(117, (byte) 91, 7, 99, -65);
           if (ContactNamePrompt.field_Hb == AccountCreationResultPanel.field_qb) {
-            ContactNamePrompt.field_Hb = l.field_a;
+            ContactNamePrompt.field_Hb = ScrollableListLayout.field_a;
             return NineSliceFrame.field_f;
           }
           return null;
         }
         if (ContactNamePrompt.field_Hb == AccountCreationResultPanel.field_qb) {
-          ContactNamePrompt.field_Hb = l.field_a;
+          ContactNamePrompt.field_Hb = ScrollableListLayout.field_a;
           return NineSliceFrame.field_f;
         }
         return null;

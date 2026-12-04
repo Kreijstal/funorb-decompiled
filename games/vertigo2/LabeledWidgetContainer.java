@@ -9,7 +9,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
     private int field_I;
     private boolean field_H;
     private BitmapFont field_K;
-    static nk[][] field_S;
+    static IconLabelWidget[][] field_S;
     private int field_Q;
     static boolean field_O;
     static String field_T;
@@ -106,64 +106,64 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         }
         try {
           SoftwareRasterizer.clearRaster();
-          mh.a(true, false);
+          SpriteWidthsAndLobbySetup.a(true, false);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "mg.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
     final static void a(boolean param0, int param1, boolean param2, LobbyRoom param3) {
-        nk dupTemp$0 = null;
+        IconLabelWidget dupTemp$0 = null;
         int var17_int = 0;
         int var24 = 0;
         int stackIn_8_0 = 0;
         int stackIn_12_0 = 0;
-        nk stackIn_23_0 = null;
+        IconLabelWidget stackIn_23_0 = null;
         boolean stackIn_24_1 = false;
-        nk stackIn_30_0 = null;
+        IconLabelWidget stackIn_30_0 = null;
         boolean stackIn_31_1 = false;
         int stackIn_44_0 = 0;
         int stackIn_52_0 = 0;
         int stackIn_60_0 = 0;
-        nk stackIn_76_0 = null;
+        IconLabelWidget stackIn_76_0 = null;
         boolean stackIn_77_1 = false;
-        nk stackIn_80_0 = null;
+        IconLabelWidget stackIn_80_0 = null;
         int stackIn_80_1 = 0;
         int stackIn_80_2 = 0;
         boolean stackIn_83_1 = false;
-        nk stackIn_88_0 = null;
+        IconLabelWidget stackIn_88_0 = null;
         boolean stackIn_88_1 = false;
         boolean stackIn_89_2 = false;
-        nk stackIn_93_0 = null;
+        IconLabelWidget stackIn_93_0 = null;
         boolean stackIn_94_1 = false;
         int stackIn_98_0 = 0;
-        nk stackIn_114_0 = null;
+        IconLabelWidget stackIn_114_0 = null;
         boolean stackIn_115_1 = false;
-        nk stackIn_118_0 = null;
+        IconLabelWidget stackIn_118_0 = null;
         boolean stackIn_119_1 = false;
-        nk stackIn_122_0 = null;
+        IconLabelWidget stackIn_122_0 = null;
         boolean stackIn_123_1 = false;
-        nk stackIn_126_0 = null;
+        IconLabelWidget stackIn_126_0 = null;
         boolean stackIn_127_1 = false;
         String stackIn_142_0 = null;
-        nk stackIn_146_0 = null;
+        IconLabelWidget stackIn_146_0 = null;
         boolean stackIn_147_1 = false;
-        nk stackIn_149_0 = null;
+        IconLabelWidget stackIn_149_0 = null;
         boolean stackIn_150_1 = false;
         int stackIn_156_0 = 0;
         int stackIn_204_0 = 0;
         int stackIn_216_0 = 0;
-        nk stackIn_318_0 = null;
+        IconLabelWidget stackIn_318_0 = null;
         boolean stackIn_318_1 = false;
         boolean stackIn_319_2 = false;
-        nk stackIn_321_0 = null;
+        IconLabelWidget stackIn_321_0 = null;
         byte stackIn_321_1 = 0;
         int stackIn_321_2 = 0;
         int stackIn_321_3 = 0;
         boolean stackIn_324_1 = false;
-        nk stackIn_328_0 = null;
+        IconLabelWidget stackIn_328_0 = null;
         boolean stackIn_329_1 = false;
-        nk stackIn_333_0 = null;
+        IconLabelWidget stackIn_333_0 = null;
         boolean stackIn_334_1 = false;
         RuntimeException stackIn_342_0 = null;
         StringBuilder stackIn_342_1 = null;
@@ -176,7 +176,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         int var7 = 0;
         int var8_int = 0;
         String var8 = null;
-        nk[] var8_array = null;
+        IconLabelWidget[] var8_array = null;
         int var9 = 0;
         int var10 = 0;
         int var11 = 0;
@@ -185,7 +185,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         int var14 = 0;
         int var15 = 0;
         int var16 = 0;
-        nk var17 = null;
+        IconLabelWidget var17 = null;
         int var18 = 0;
         Object var18_ref = null;
         Object var19 = null;
@@ -198,9 +198,9 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         String var25_ref = null;
         int var26 = 0;
         int var27 = 0;
-        nk var28 = null;
-        nk var29 = null;
-        nk[] var30 = null;
+        IconLabelWidget var28 = null;
+        IconLabelWidget var29 = null;
+        IconLabelWidget[] var30 = null;
         String var31 = null;
         String var32 = null;
         String var33 = null;
@@ -254,7 +254,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               }
             }
           }
-          if (2 <= rc.field_a.length) {
+          if (2 <= PlayerNameAndMenuSupport.field_a.length) {
             if (param2) {
               stackIn_44_0 = (-1 != QuickChatHelpPanel.field_Ob) ? 1 : 0;
             } else {
@@ -269,7 +269,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               WeightedCacheEntry.field_w[var7 / 8] = (byte)PasswordFieldStyle.bitwiseOr((int) WeightedCacheEntry.field_w[var7 / 8], 1 << var7 % 8);
             }
             stackIn_52_0 = (!param2) ? 0 : -1;
-            for (var7 = stackIn_52_0; rc.field_a.length > var7; var7++) {
+            for (var7 = stackIn_52_0; PlayerNameAndMenuSupport.field_a.length > var7; var7++) {
               if (var6Lifetime1 != 0) {
                 stackIn_60_0 = (var7 != QuickChatHelpPanel.field_Ob) ? 1 : 0;
               } else {
@@ -289,7 +289,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                     }
                   }
                 } else {
-                  var9 = rc.field_a[var7];
+                  var9 = PlayerNameAndMenuSupport.field_a[var7];
                   if (var9 != param3.field_uc) {
                     param3.field_uc = var9;
                     var5 = 1;
@@ -299,7 +299,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               if (param2) {
                 if (var7 == -1) {
                   field_S[1][var7 + 1].field_V = true;
-                  for (var9 = 0; var9 < rc.field_a.length; var9++) {
+                  for (var9 = 0; var9 < PlayerNameAndMenuSupport.field_a.length; var9++) {
                     dupTemp$0 = field_S[1][1 + var7];
                     stackIn_88_0 = dupTemp$0;
                     stackIn_88_1 = dupTemp$0.field_V;
@@ -314,7 +314,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                   stackIn_80_0.field_V = stackIn_83_1;
                 }
               } else {
-                var9 = rc.field_a[var7];
+                var9 = PlayerNameAndMenuSupport.field_a[var7];
                 stackIn_76_0 = field_S[1][1 + var7];
                 stackIn_77_1 = (param3.field_uc == var9);
                 stackIn_76_0.field_V = stackIn_77_1;
@@ -367,7 +367,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               var29 = field_S[3][var6Lifetime3];
               if (var4_int != 0 &&
                 var29.field_tb != 0) {
-                ua.field_a = var6Lifetime3;
+                LobbyStyleAndMessageResources.field_a = var6Lifetime3;
               }
               if (var29.field_G &&
                 var6Lifetime3 > 0) {
@@ -385,7 +385,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               stackIn_147_1 = (var4_int != 0);
               stackIn_146_0.field_lb = stackIn_147_1;
               stackIn_149_0 = var29;
-              stackIn_150_1 = (var6Lifetime3 == ua.field_a);
+              stackIn_150_1 = (var6Lifetime3 == LobbyStyleAndMessageResources.field_a);
               stackIn_149_0.field_V = stackIn_150_1;
             }
           }
@@ -409,17 +409,17 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                   var15 = BitAndTextureDimensions.highestOneBit(~LoginPanel.field_L & MouseWheelInput.field_b[var7][var9], (byte) 79);
                   var14 = 1;
                 }
-                if (null != sf.field_f &&
-                  sf.field_f[var7] != null &&
+                if (null != MedalTimeAndNameStatus.field_f &&
+                  MedalTimeAndNameStatus.field_f[var7] != null &&
                   QuickChatPhraseDefinition.field_y <= 0 &&
-                  sf.field_f[var7][var9]) {
+                  MedalTimeAndNameStatus.field_f[var7][var9]) {
                   var10 = 1;
                 }
                 if (null != ConstantColorTextureFilter.field_D &&
                   ConstantColorTextureFilter.field_D[var7] != null) {
                   var16 = ConstantColorTextureFilter.field_D[var7][var9];
                   if (var16 > 0 &&
-                    rp.field_a < var16) {
+                    SpriteTextureMeshRenderer.field_a < var16) {
                     var12 = 1;
                   }
                   if (var16 != 0 &&
@@ -442,9 +442,9 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                   }
                 }
                 if (param2) {
-                  if (null != dl.field_b) {
-                    if (dl.field_b[var7] != null) {
-                      stackIn_204_0 = (!dl.field_b[var7][var9]) ? 0 : 1;
+                  if (null != AccountResponseAndPendingRequests.field_b) {
+                    if (AccountResponseAndPendingRequests.field_b[var7] != null) {
+                      stackIn_204_0 = (!AccountResponseAndPendingRequests.field_b[var7][var9]) ? 0 : 1;
                     } else {
                       stackIn_204_0 = 0;
                     }
@@ -482,7 +482,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 var9 >= 0 &&
                 FullscreenStatusDialog.field_W != null && (!param2 ||
                 !EmailLocalPartValidation.field_q)) {
-                ng.field_a = false;
+                MeshMaterialDecoder.field_a = false;
                 if (null == WidgetAppearance.field_c) {
                   ColorImageRowEntry.field_t = new boolean[BrickPatternTextureFilter.field_A];
                   WidgetAppearance.field_c = new byte[BrickPatternTextureFilter.field_A];
@@ -491,7 +491,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 for (var17_int = 0; var17_int < var7; var17_int++) {
                   ColorImageRowEntry.field_t[var17_int] = false;
                 }
-                MeshMaterial.a(param3, var7, 20473, 0, -1, var9, -1, param2);
+                MeshMaterial.searchAllowedGameOptionCombinations(param3, var7, 20473, 0, -1, var9, -1, param2);
                 if (HashNoiseTextureFilter.field_z >= 2 &&
                   UiPanel.field_eb[12]) {
                   BezierTexturePrimitive.field_r = true;
@@ -560,7 +560,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                       }
                     }
                     if (var12 != 0) {
-                      var31 = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(rp.field_a), Integer.toString(ConstantColorTextureFilter.field_D[var7][var9])}, SpriteLookupAndChatRateLimit.field_a, -120);
+                      var31 = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(SpriteTextureMeshRenderer.field_a), Integer.toString(ConstantColorTextureFilter.field_D[var7][var9])}, SpriteLookupAndChatRateLimit.field_a, -120);
                       var21 = var31;
                       var21 = var31;
                       if (var21 == null) {
@@ -587,12 +587,12 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                     var21 = GameplayScreen.field_d;
                   }
                 } else {
-                  var21 = le.field_b;
+                  var21 = GameHelpAndAccountText.field_b;
                 }
                 if (var4_int != 0 &&
                   !BezierTexturePrimitive.field_r) {
                   var22 = null;
-                  if (ng.field_a) {
+                  if (MeshMaterialDecoder.field_a) {
                     var22 = "</col>" + MusicPatchPcmStream.field_v + "<col=A00000>";
                     var25 = var22;
                     var22 = var25;
@@ -620,7 +620,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                   if (var23 != 0) {
                     var21 = WeightedCacheEntry.field_u + (String) (var22);
                   } else {
-                    var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var22)}, ir.field_b, -124);
+                    var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var22)}, PacketDelayAndLobbyResources.field_b, -124);
                   }
                 }
                 if (var21 != null) {
@@ -693,7 +693,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
         field_R = null;
         field_J = null;
         field_M = null;
-        field_S = (nk[][]) null;
+        field_S = (IconLabelWidget[][]) null;
         field_N = null;
         if (param0 != 2) {
           LobbyRoom var2 = (LobbyRoom) null;

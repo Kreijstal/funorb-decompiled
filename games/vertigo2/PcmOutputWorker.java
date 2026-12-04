@@ -29,7 +29,7 @@ final class PcmOutputWorker implements Runnable {
         var9 = Vertigo2.field_L ? 1 : 0;
         try {
           var10 = (CharSequence) ((Object) param2);
-          var3_int = gb.countCharacterOccurrences((byte) -49, param1, var10);
+          var3_int = MenuProjectionAndPointerState.countCharacterOccurrences((byte) -49, param1, var10);
           if (param0 != -9) {
             stackIn_3_0 = (String[]) null;
             return stackIn_3_0;
@@ -129,14 +129,14 @@ final class PcmOutputWorker implements Runnable {
         DraggableWidgetContainer.field_G = SoftwareRasterizer.field_e;
         PasswordFieldStyle.field_D = SoftwareRasterizer.field_j;
         CachedNoisePermutation.layoutSlidingLobbyPanels(202);
-        ShapeDrawingTextureFilter.field_D.layoutLobbyTabsAndLists(0, 14017, ca.field_h.field_Fb, 0, -2 + (-40 + ca.field_h.field_db));
+        ShapeDrawingTextureFilter.field_D.layoutLobbyTabsAndLists(0, 14017, LobbyLayoutAndPacketState.field_h.field_Fb, 0, -2 + (-40 + LobbyLayoutAndPacketState.field_h.field_db));
         LoginFlowResources.field_c.setBoundsAndResetScroll(86, MouseWheelInput.field_k.field_Fb, Archive.field_f, 0, 0);
         int var1 = 2 + Archive.field_f;
         BufferedRandomAccessFile.field_j.setBoundsAndResetScroll(94, MouseWheelInput.field_k.field_Fb, MouseWheelInput.field_k.field_db - (MidiPcmStream.field_S ? var1 : 0), !MidiPcmStream.field_S ? 0 : var1, 0);
         PauseMenuResources.layoutPauseMenuPanels((byte) -52);
-        DirectByteStorage.field_j.setBoundsAndResetScroll(123, ca.field_h.field_Fb, 40, ca.field_h.field_db - 40, 0);
+        DirectByteStorage.field_j.setBoundsAndResetScroll(123, LobbyLayoutAndPacketState.field_h.field_Fb, 40, LobbyLayoutAndPacketState.field_h.field_db - 40, 0);
         EmailLocalPartValidation.field_s.setBoundsAndResetScroll(121, QuickChatCategoryDefinition.field_A.field_Fb, 30, 0, 0);
-        ja.field_b.setBoundsAndResetScroll(115, QuickChatCategoryDefinition.field_A.field_Fb, -30 + (-2 + QuickChatCategoryDefinition.field_A.field_db - 40), 30, 0);
+        LobbyTabAndPlayerListState.field_b.setBoundsAndResetScroll(115, QuickChatCategoryDefinition.field_A.field_Fb, -30 + (-2 + QuickChatCategoryDefinition.field_A.field_db - 40), 30, 0);
         PauseMenuResources.field_a.setBoundsAndResetScroll(72, 68, 30, 5, 5);
         ColorImageRowEntry.field_n.setBoundsAndResetScroll(82, 78, 30, 5, 75);
         QuickChatParameterType.field_f.setBoundsAndResetScroll(73, 48, 30, 5, 155);
@@ -145,7 +145,7 @@ final class PcmOutputWorker implements Runnable {
         int var3 = !MidiPcmStream.field_S ? 200 : 250;
         SocialListPlayerRow.field_Nb.setBoundsAndResetScroll(98, 363 - var3, 30, 5, var3 + 5);
         MouseInputHandler.field_b.setBoundsAndResetScroll(72, -365 + (-5 + (QuickChatCategoryDefinition.field_A.field_Fb - 5)), 30, 5, 370);
-        CachedArchiveSource.field_v.setScrollPaneBounds(37, 2, GrowableIntArray.field_k, -5 + (ja.field_b.field_db - 5 - 32), 5, ja.field_b.field_Fb - 10, 3124);
+        CachedArchiveSource.field_v.setScrollPaneBounds(37, 2, GrowableIntArray.field_k, -5 + (LobbyTabAndPlayerListState.field_b.field_db - 5 - 32), 5, LobbyTabAndPlayerListState.field_b.field_Fb - 10, 3124);
         int var4 = (QuickChatCategoryDefinition.field_A.field_Fb + 2) / 2;
         PlayerContextMenu.field_h.setBoundsAndResetScroll(125, -2 + var4, 40, -40 + QuickChatCategoryDefinition.field_A.field_db, 0);
         if (!MidiPcmStream.field_S) {

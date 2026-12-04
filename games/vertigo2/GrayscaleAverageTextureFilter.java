@@ -28,7 +28,7 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
           var5_int = 0;
           var6 = param1;
           var7 = -param1;
-          RasterSpanAndClientResources.fillRasterSpan(-126, -param1 + param4, vl.field_e[param0], param1 + param4, param3);
+          RasterSpanAndClientResources.fillRasterSpan(-126, -param1 + param4, HighscoreSummaryRow.field_e[param0], param1 + param4, param3);
           if (param2 != -78) {
             GrayscaleAverageTextureFilter.h(-101);
           }
@@ -40,8 +40,8 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
             if (0 <= var7) {
               var6--;
               var7 = var7 - (var6 << 1);
-              var9_ref_int__ = vl.field_e[var6 + param0];
-              var10_ref_int__ = vl.field_e[param0 - var6];
+              var9_ref_int__ = HighscoreSummaryRow.field_e[var6 + param0];
+              var10_ref_int__ = HighscoreSummaryRow.field_e[param0 - var6];
               var11_int = param4 + var5_int;
               var12_int = -var5_int + param4;
               RasterSpanAndClientResources.fillRasterSpan(-107, var12_int, var9_ref_int__, var11_int, param3);
@@ -49,8 +49,8 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
             }
             var9 = var6 + param4;
             var10 = param4 - var6;
-            var11 = vl.field_e[param0 + var5_int];
-            var12 = vl.field_e[param0 - var5_int];
+            var11 = HighscoreSummaryRow.field_e[param0 + var5_int];
+            var12 = HighscoreSummaryRow.field_e[param0 - var5_int];
             RasterSpanAndClientResources.fillRasterSpan(-85, var10, var11, var9, param3);
             RasterSpanAndClientResources.fillRasterSpan(-100, var10, var12, var9, param3);
           }
@@ -122,7 +122,7 @@ final class GrayscaleAverageTextureFilter extends TextureOperator {
           if (param1 != 0) {
             field_B = -85;
           }
-          var2 = new BinaryBitmapFont(param0, ca.field_a, pc.field_a, mh.field_c, CampaignScoreSubmission.field_w, SlopeMagnitudeTextureFilter.field_y);
+          var2 = new BinaryBitmapFont(param0, LobbyLayoutAndPacketState.field_a, SpriteOffsetsAndLobbyNotice.field_a, SpriteWidthsAndLobbySetup.field_c, CampaignScoreSubmission.field_w, SlopeMagnitudeTextureFilter.field_y);
           FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 113);
           stackIn_6_0 = var2;
           return stackIn_6_0;

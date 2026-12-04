@@ -167,7 +167,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
     final static boolean canAttemptLogin(byte param0) {
         if (param0 != -81) {
           field_s = (RasterTextOverlay) null;
-          if (hn.field_w < 10) {
+          if (PendingConnectionRequest.field_w < 10) {
             return false;
           }
           if (!LobbyRosterAndAchievementLabels.field_c) {
@@ -175,7 +175,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
           }
           return false;
         }
-        if (hn.field_w < 10) {
+        if (PendingConnectionRequest.field_w < 10) {
           return false;
         }
         if (!LobbyRosterAndAchievementLabels.field_c) {
@@ -488,7 +488,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
             var11 = this.getTextOriginY(param3, 1, param4) + Math.max(0, var8.field_f);
             var12 = this.getTextOriginY(param3, 1, param4) + Math.min(this.getTextAreaHeight(param3, 0), Math.min(var8.field_d, var14.field_c.length > 1 + var7 ? var13.field_c[1 + var7].field_f : var8.field_d));
             HslAdjustmentTextureFilter.a(param3.y + param4, param3.x + param2 + param3.width, param2 + param3.x, -30486, param4 + (param3.y + param3.height));
-            eb.field_c.drawSolidLine(var10, var12, this.field_p, var10, var11, 105);
+            LoginDialogState.field_c.drawSolidLine(var10, var12, this.field_p, var10, var11, 105);
             LobbyAndRasterUtilities.restoreRasterState(-28558);
           }
         } catch (RuntimeException runtimeException) {
@@ -723,7 +723,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
                 stackIn_19_0 = var18.getXForTextOffset(var9, 126);
               }
               var15 = stackIn_19_0;
-              eb.field_c.fillTranslucentRectangle(var13.field_d, (byte) -101, param4 + param0.y + (this.field_k + param0.field_y) + var13.field_f, this.field_a, this.field_a >>> 24, this.getUnalignedTextOriginX(param5, (byte) -94, param0, var14), var15 - var14);
+              LoginDialogState.field_c.fillTranslucentRectangle(var13.field_d, (byte) -101, param4 + param0.y + (this.field_k + param0.field_y) + var13.field_f, this.field_a, this.field_a >>> 24, this.getUnalignedTextOriginX(param5, (byte) -94, param0, var14), var15 - var14);
             }
             LobbyAndRasterUtilities.restoreRasterState(-28558);
           }

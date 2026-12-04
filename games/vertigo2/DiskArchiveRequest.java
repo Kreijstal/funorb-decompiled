@@ -188,7 +188,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           MultiplayerLobbyState.field_b = 0;
           RegistrationAndRespawnUi.field_d = 0;
           TileTextureFilter.field_y = 0;
-          eb.field_b = 0;
+          LoginDialogState.field_b = 0;
           var28 = FixedCapacityNodeCache.field_d;
           if (null == LobbyPreviewResources.field_c ||
             !(param14 <= LobbyPreviewResources.field_c.length)) {
@@ -217,7 +217,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
           }
           if (null == PlayerContextMenu.field_m ||
             !(PlayerContextMenu.field_m.length >= param0)) {
-            vj.field_f = new int[param0 + 100];
+            DisplayNameSuggestionSupport.field_f = new int[param0 + 100];
             PlayerContextMenu.field_m = new int[100 + param0];
             ChatPacketAndOverlaySupport.field_p = new int[100 + param0];
           }
@@ -225,7 +225,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             !(param0 <= ArithmeticCombineTextureFilter.field_y.length))) {
             ArithmeticCombineTextureFilter.field_y = new int[100 + param0];
             PcmOutputWorker.field_f = new int[param0 + 100];
-            hn.field_s = new int[100 + param0];
+            PendingConnectionRequest.field_s = new int[100 + param0];
           }
           var30 = 0;
           var31 = 0;
@@ -272,8 +272,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
             stackIn_259_0 = var54 | (var52 | var53);
             if (var66 == 0) {
               if (stackIn_259_0 >= 0) {
-                fieldTemp$0 = eb.field_b;
-                eb.field_b = eb.field_b + 1;
+                fieldTemp$0 = LoginDialogState.field_b;
+                LoginDialogState.field_b = LoginDialogState.field_b + 1;
                 var34 = fieldTemp$0;
                 var35 = var24[var40];
                 if (var35 < 0) {
@@ -540,7 +540,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 }
                 var30 = var30 + (var56 - RegistrationAndRespawnUi.field_d);
                 RegistrationAndRespawnUi.field_d = var56;
-                var34 = eb.field_b;
+                var34 = LoginDialogState.field_b;
                 if ((param0 + (var31 + var58) - 2) > CanvasInputAndViewportState.field_a.length) {
                   var55Lifetime2 = new int[var58 + var31 + (param0 + 98)];
                   ArrayBlockSupport.copyIntRange(CanvasInputAndViewportState.field_a, 0, var55Lifetime2, 0, var34);
@@ -595,7 +595,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   var31++;
                 }
                 var32 = var32 + (var57 - MultiplayerLobbyState.field_b);
-                eb.field_b = var34;
+                LoginDialogState.field_b = var34;
                 var34 = TileTextureFilter.field_y;
                 MultiplayerLobbyState.field_b = var57;
                 if ((var59 + (param0 + var33 - 2)) > PlayerContextMenu.field_m.length) {
@@ -606,15 +606,15 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   ArrayBlockSupport.copyIntRange(ChatPacketAndOverlaySupport.field_p, 0, var55Lifetime3Lifetime1, 0, var34);
                   ChatPacketAndOverlaySupport.field_p = var55Lifetime3Lifetime1;
                   var55Lifetime3Lifetime2 = new int[var59 + param0 + (var33 + 98)];
-                  ArrayBlockSupport.copyIntRange(vj.field_f, 0, var55Lifetime3Lifetime2, 0, var34);
-                  vj.field_f = var55Lifetime3Lifetime2;
+                  ArrayBlockSupport.copyIntRange(DisplayNameSuggestionSupport.field_f, 0, var55Lifetime3Lifetime2, 0, var34);
+                  DisplayNameSuggestionSupport.field_f = var55Lifetime3Lifetime2;
                   if (param9 != null) {
                     var55Lifetime3Lifetime3 = new int[98 + var59 + (var33 + param0)];
                     ArrayBlockSupport.copyIntRange(ArithmeticCombineTextureFilter.field_y, 0, var55Lifetime3Lifetime3, 0, var34);
                     ArithmeticCombineTextureFilter.field_y = var55Lifetime3Lifetime3;
                     var55Lifetime3Lifetime3 = new int[98 + param0 + (var33 + var59)];
-                    ArrayBlockSupport.copyIntRange(hn.field_s, 0, var55Lifetime3Lifetime3, 0, var34);
-                    hn.field_s = var55Lifetime3Lifetime3;
+                    ArrayBlockSupport.copyIntRange(PendingConnectionRequest.field_s, 0, var55Lifetime3Lifetime3, 0, var34);
+                    PendingConnectionRequest.field_s = var55Lifetime3Lifetime3;
                     var55Lifetime3Lifetime3 = new int[98 + (param0 + var33) + var59];
                     ArrayBlockSupport.copyIntRange(PcmOutputWorker.field_f, 0, var55Lifetime3Lifetime3, 0, var34);
                     PcmOutputWorker.field_f = var55Lifetime3Lifetime3;
@@ -622,11 +622,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 }
                 PlayerContextMenu.field_m[var34] = var26[4];
                 ChatPacketAndOverlaySupport.field_p[var34] = var26[5];
-                vj.field_f[var34] = var26[6];
+                DisplayNameSuggestionSupport.field_f[var34] = var26[6];
                 if (param9 != null) {
                   if (var65 != 0) {
                     ArithmeticCombineTextureFilter.field_y[var34] = var26[12];
-                    hn.field_s[var34] = var26[13];
+                    PendingConnectionRequest.field_s[var34] = var26[13];
                     PcmOutputWorker.field_f[var34] = var26[14];
                   } else {
                     ArithmeticCombineTextureFilter.field_y[var34] = var36;
@@ -637,14 +637,14 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 if (var59 == 4) {
                   PlayerContextMenu.field_m[var34] = var26[6];
                   ChatPacketAndOverlaySupport.field_p[var34] = var26[7];
-                  vj.field_f[var34] = var26[4];
+                  DisplayNameSuggestionSupport.field_f[var34] = var26[4];
                   if (param9 != null) {
                     if (var65 == 0) {
                       ArithmeticCombineTextureFilter.field_y[var34] = var36;
                       PcmOutputWorker.field_f[var34] = var38;
                     } else {
                       ArithmeticCombineTextureFilter.field_y[var34] = var26[14];
-                      hn.field_s[var34] = var26[15];
+                      PendingConnectionRequest.field_s[var34] = var26[15];
                       PcmOutputWorker.field_f[var34] = var26[12];
                     }
                   }
@@ -688,10 +688,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   StandardContentDialog.field_hb[var35] = var50;
                   MovingLevelTile.field_z[var35] = var51;
                 }
-                vj.field_f[var34] = var35;
+                DisplayNameSuggestionSupport.field_f[var34] = var35;
                 if (null != param9) {
                   ArithmeticCombineTextureFilter.field_y[var34] = param9[var39];
-                  hn.field_s[var34] = param10[var39];
+                  PendingConnectionRequest.field_s[var34] = param10[var39];
                   PcmOutputWorker.field_f[var34] = param7[var39];
                 }
                 var28[var34] = var39;
@@ -705,7 +705,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
             PasswordValidator.field_n = RegistrationAndRespawnUi.field_d;
             EmailLocalPartValidation.field_u = param11;
             ValidatedTextField.field_T = param11;
-            vo.field_x = MultiplayerLobbyState.field_b;
+            ThreeSliceButtonStyle.field_x = MultiplayerLobbyState.field_b;
             stackIn_259_0 = -1;
           }
           if (stackIn_259_0 > ~param11) {
@@ -847,11 +847,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 return;
               }
             }
-            if (qp.field_g == null ||
-              !(param11 <= qp.field_g.length)) {
-              pd.field_a = new int[param11];
+            if (AccountPacketAndNumericSupport.field_g == null ||
+              !(param11 <= AccountPacketAndNumericSupport.field_g.length)) {
+              MusicTransitionSupport.field_a = new int[param11];
               TextFieldValidator.field_k = new int[param11];
-              qp.field_g = new int[param11];
+              AccountPacketAndNumericSupport.field_g = new int[param11];
             }
             if (null == StandardContentDialog.field_jb ||
               !(StandardContentDialog.field_jb.length >= param11)) {
@@ -875,7 +875,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 AccountNameAvailabilityValidator.field_q[var35Lifetime1Lifetime1] = param1[var34];
                 MouseInputHandler.field_c[var35Lifetime1Lifetime1] = param6[var34];
               }
-              qp.field_g[var39Lifetime1Lifetime1] = var35Lifetime1Lifetime1;
+              AccountPacketAndNumericSupport.field_g[var39Lifetime1Lifetime1] = var35Lifetime1Lifetime1;
               var35Lifetime1Lifetime1 = var25[var34];
               if (0 > var35Lifetime1Lifetime1) {
                 fieldTemp$43 = MultiplayerLobbyState.field_b;
@@ -898,7 +898,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 AccountNameAvailabilityValidator.field_q[var35Lifetime1Lifetime1] = param1[var34];
                 MouseInputHandler.field_c[var35Lifetime1Lifetime1] = param6[var34];
               }
-              pd.field_a[var39Lifetime1Lifetime1] = var35Lifetime1Lifetime1;
+              MusicTransitionSupport.field_a[var39Lifetime1Lifetime1] = var35Lifetime1Lifetime1;
               var35Lifetime1Lifetime1 = var25[var34];
               if (var35Lifetime1Lifetime1 < 0) {
                 fieldTemp$45 = MultiplayerLobbyState.field_b;

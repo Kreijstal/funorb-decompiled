@@ -34,7 +34,7 @@ final class RotationQuaternion {
     }
 
     final static void openQuickChatHelp(byte param0) {
-        IntrusiveDeque.field_b = new QuickChatHelpPanel(PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e);
+        IntrusiveDeque.field_b = new QuickChatHelpPanel(PlayerAvatarRenderer.field_D, TextureOperator.field_s, FixedPointTrigAndRasterSupport.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, LobbyTabAndPlayerListState.field_e);
         if (param0 <= 76) {
           RotationQuaternion.showConnectionRecoveryNotice(-8);
         }
@@ -77,11 +77,11 @@ final class RotationQuaternion {
         if (param0 >= 112) {
           var15 = "(" + NodeHashTableIterator.field_d + " " + HslAdjustmentTextureFilter.field_G + " " + FullscreenAndNameEntrySupport.field_c + ") " + SpriteSheetDecoder.field_f;
           var1 = var15;
-          if (ca.field_b <= 0) {
+          if (LobbyLayoutAndPacketState.field_b <= 0) {
             return var1;
           }
           var1Lifetime3 = var15 + ":";
-          for (var2 = 0; ca.field_b > var2; var2++) {
+          for (var2 = 0; LobbyLayoutAndPacketState.field_b > var2; var2++) {
             var16 = var1Lifetime3 + ' ';
             var3 = 255 & SoundCache.field_f.payload[var2];
             var4 = var3 >> 4;
@@ -104,11 +104,11 @@ final class RotationQuaternion {
         field_n = (String[]) null;
         var9 = "(" + NodeHashTableIterator.field_d + " " + HslAdjustmentTextureFilter.field_G + " " + FullscreenAndNameEntrySupport.field_c + ") " + SpriteSheetDecoder.field_f;
         var1Lifetime1 = var9;
-        if (ca.field_b <= 0) {
+        if (LobbyLayoutAndPacketState.field_b <= 0) {
           return var1Lifetime1;
         }
         var1Lifetime2 = var9 + ":";
-        for (var2Lifetime1 = 0; ca.field_b > var2Lifetime1; var2Lifetime1++) {
+        for (var2Lifetime1 = 0; LobbyLayoutAndPacketState.field_b > var2Lifetime1; var2Lifetime1++) {
           var13 = var1Lifetime2 + ' ';
           var3Lifetime1 = 255 & SoundCache.field_f.payload[var2Lifetime1];
           var4Lifetime1 = var3Lifetime1 >> 4;
@@ -174,8 +174,8 @@ final class RotationQuaternion {
           }
           LobbyPreviewResources.a((byte) -32);
           AccountServiceResult.field_e.closeAllDialogs(param2 - 65536);
-          eb.field_d = new LoginPanel(ArchiveIndex.field_u, (String) null, ArchiveNetworkClient.field_e, param3, param1);
-          SpectatorOverlayResources.field_b = new StandardContentDialog(AccountServiceResult.field_e, eb.field_d);
+          LoginDialogState.field_d = new LoginPanel(ArchiveIndex.field_u, (String) null, ArchiveNetworkClient.field_e, param3, param1);
+          SpectatorOverlayResources.field_b = new StandardContentDialog(AccountServiceResult.field_e, LoginDialogState.field_d);
           AccountServiceResult.field_e.showDialog(SpectatorOverlayResources.field_b, 0);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "or.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
@@ -273,14 +273,14 @@ final class RotationQuaternion {
             return stackIn_6_0;
           }
           var6 = (CharSequence) ((Object) param1);
-          var2 = rc.a(var6, 320);
+          var2 = PlayerNameAndMenuSupport.normalizePlayerName(var6, 320);
           if (var2 == null) {
             var2 = param1;
           }
           var3 = (SocialListPlayerRow) (QuickChatPhraseArchive.field_g.get(3661, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Mb);
-            var4 = rc.a(var7, 320);
+            var4 = PlayerNameAndMenuSupport.normalizePlayerName(var7, 320);
             if (var4 == null) {
               var4 = var3.field_Mb;
             }

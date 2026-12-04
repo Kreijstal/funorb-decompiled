@@ -42,9 +42,9 @@ abstract class RasterBuffer {
             stackIn_7_0 = ConfirmedEmailAvailabilityValidator.field_o;
             return stackIn_7_0;
           }
-          var8 = vo.findFriendByName(param2, 0);
+          var8 = ThreeSliceButtonStyle.findFriendByName(param2, 0);
           if (var8 == null) {
-            stackIn_10_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, tq.field_a, 26);
+            stackIn_10_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, LoginMethodPreference.field_a, 26);
             return stackIn_10_0;
           }
           PlayerListAndMusicLoadingResources.field_a.beginBackwardFrom(var8, (byte) -50);

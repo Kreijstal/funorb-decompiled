@@ -920,7 +920,7 @@ final class LevelSimulation {
                           if (this.field_w != 2) {
                             return true;
                           }
-                          if (on.a((byte) -90, 0)) {
+                          if (LobbyThemeAndLeaderboardSupport.a((byte) -90, 0)) {
                             this.placeSkullOnPaintedTile(true, (byte) 79);
                           }
                         }
@@ -1005,7 +1005,7 @@ final class LevelSimulation {
               param3[0] = 0;
               this.field_e = 1;
               if (param0 &&
-                on.a((byte) -105, 0) &&
+                LobbyThemeAndLeaderboardSupport.a((byte) -105, 0) &&
                 this.field_w == 2) {
                 if (null != this.field_r) {
                   this.field_r.clear(0);
@@ -1166,7 +1166,7 @@ final class LevelSimulation {
                   this.field_e = 5;
                 } else {
                   if (param0 &&
-                    on.a((byte) -110, 0) &&
+                    LobbyThemeAndLeaderboardSupport.a((byte) -110, 0) &&
                     var10_ref_wo.hasSkullMarker((byte) 102)) {
                     var10_ref_wo.clearSkullMarker(param2 - 133);
                     this.placeSkullOnPaintedTile(true, (byte) 76);
@@ -1297,7 +1297,7 @@ final class LevelSimulation {
             RichTextLayout.field_l = 1954;
             ChatPanelTransitionState.field_b = 1982;
             var4Lifetime1 = this.field_f[var3_int].field_W;
-            gi.field_u = var4Lifetime1 + 8768;
+            ClientRuntimeState.field_u = var4Lifetime1 + 8768;
             ProxySocketConnector.field_e = 5180;
             RichTextWidget.field_R = 617;
             AccountNameLoginRequest.field_h = 9170;
@@ -2302,10 +2302,10 @@ final class LevelSimulation {
     }
 
     private final BlastDebrisBatch beginParticleEffect(boolean param0) {
-        if (AccountCreationSupport.field_e == th.field_e.length - 1) {
-          return th.field_e[0];
+        if (AccountCreationSupport.field_e == StartupProgressTracker.field_e.length - 1) {
+          return StartupProgressTracker.field_e[0];
         }
-        BlastDebrisBatch[] fieldTemp$0 = th.field_e;
+        BlastDebrisBatch[] fieldTemp$0 = StartupProgressTracker.field_e;
         int fieldTemp$1 = AccountCreationSupport.field_e + 1;
         AccountCreationSupport.field_e = AccountCreationSupport.field_e + 1;
         BlastDebrisBatch var2 = fieldTemp$0[fieldTemp$1];
@@ -2565,7 +2565,7 @@ final class LevelSimulation {
         if (AccountCreationSupport.field_e == -1) {
           return null;
         }
-        BlastDebrisBatch var3 = th.field_e[AccountCreationSupport.field_e];
+        BlastDebrisBatch var3 = StartupProgressTracker.field_e[AccountCreationSupport.field_e];
         AccountCreationSupport.field_e = AccountCreationSupport.field_e - 1;
         return var3;
     }
@@ -2670,9 +2670,9 @@ final class LevelSimulation {
           this.field_n = 0;
           this.field_f = param1;
           this.field_w = param0;
-          th.field_e = new BlastDebrisBatch[4];
-          for (var5_int = 0; th.field_e.length > var5_int; var5_int++) {
-            th.field_e[var5_int] = new BlastDebrisBatch();
+          StartupProgressTracker.field_e = new BlastDebrisBatch[4];
+          for (var5_int = 0; StartupProgressTracker.field_e.length > var5_int; var5_int++) {
+            StartupProgressTracker.field_e[var5_int] = new BlastDebrisBatch();
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

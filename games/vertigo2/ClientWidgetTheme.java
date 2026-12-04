@@ -57,8 +57,8 @@ final class ClientWidgetTheme {
           var12 = 1;
           if (var9 > var8 ||
             param0.indexOf("<br>") != -1) {
-            if (null == vo.field_u) {
-              vo.field_u = new String[16];
+            if (null == ThreeSliceButtonStyle.field_u) {
+              ThreeSliceButtonStyle.field_u = new String[16];
             }
             if (var9 > var8) {
               var14 = var9 / var8;
@@ -66,11 +66,11 @@ final class ClientWidgetTheme {
             } else {
               var13 = var8;
             }
-            var12Lifetime1 = this.field_n.wrapText(param0, new int[]{var13}, vo.field_u);
+            var12Lifetime1 = this.field_n.wrapText(param0, new int[]{var13}, ThreeSliceButtonStyle.field_u);
             var11 = var11 + var7 * (-1 + var12Lifetime1);
             var9 = 0;
             for (var14Lifetime2 = 0; var14Lifetime2 < var12Lifetime1; var14Lifetime2++) {
-              var15 = this.field_n.stringWidth(vo.field_u[var14Lifetime2]);
+              var15 = this.field_n.stringWidth(ThreeSliceButtonStyle.field_u[var14Lifetime2]);
               if (var9 < var15) {
                 var9 = var15;
               }
@@ -161,7 +161,7 @@ final class ClientWidgetTheme {
         int var7_int = 0;
         StatefulWidgetRenderer var6 = null;
         StatefulWidgetRenderer var7 = null;
-        td discarded$0 = null;
+        DialWidgetStyle discarded$0 = null;
         TickMarkSliderStyle discarded$1 = null;
         StatefulWidgetRenderer var8 = null;
         Sprite[] var9 = null;
@@ -206,7 +206,7 @@ final class ClientWidgetTheme {
           }
           var5[4] = (Sprite) ((Object) var18);
           var4.createWidgetStateAppearance(4, 6216).a(true, -107).setFrameSprites(param1 ^ 127, var5);
-          var4.createWidgetStateAppearance(5, 6216).setFrameSprites(-114, gb.a(0, 65793, 0, param1 ^ -28292, 0)).a(true, param1 ^ 90).setTextColor((byte) -68, -1);
+          var4.createWidgetStateAppearance(5, 6216).setFrameSprites(-114, MenuProjectionAndPointerState.a(0, 65793, 0, param1 ^ -28292, 0)).a(true, param1 ^ 90).setTextColor((byte) -68, -1);
           this.field_p = (WidgetListener) ((Object) var4);
           var6 = new StatefulWidgetRenderer(var4, true);
           var6.field_m = 0;
@@ -215,7 +215,7 @@ final class ClientWidgetTheme {
           var7.setFrameSpritesForAllStates(AnimatedMenuBackdrop.createSolidCenterNineSlice(-105, 8947848), (byte) 62);
           var7.createWidgetStateAppearance(1, 6216).setFrameSprites(-124, AnimatedMenuBackdrop.createSolidCenterNineSlice(-115, 11184810)).setTextColor((byte) -105, 2236962);
           this.field_g = (WidgetListener) ((Object) new CheckboxLabelStyle(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          discarded$0 = new td(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          discarded$0 = new DialWidgetStyle(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new TickMarkSliderStyle(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
           var8 = new StatefulWidgetRenderer();
           var17.copyStyleTo(16777215, var8);
@@ -266,7 +266,7 @@ final class ClientWidgetTheme {
     }
 
     final static IndexedSprite createFirstDecodedIndexedSprite(byte param0) {
-        IndexedSprite var1 = new IndexedSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[0], pc.field_a[0], mh.field_c[0], CampaignScoreSubmission.field_w[0], SlopeMagnitudeTextureFilter.field_y[0], ChatHistoryAndClientUi.field_c);
+        IndexedSprite var1 = new IndexedSprite(BirthDateChatEnableForm.field_M, DisplayNameSuggestionSupport.field_c, LobbyLayoutAndPacketState.field_a[0], SpriteOffsetsAndLobbyNotice.field_a[0], SpriteWidthsAndLobbySetup.field_c[0], CampaignScoreSubmission.field_w[0], SlopeMagnitudeTextureFilter.field_y[0], ChatHistoryAndClientUi.field_c);
         if (param0 != 9) {
           return (IndexedSprite) null;
         }

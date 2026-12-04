@@ -43,7 +43,7 @@ final class MusicPatchPcmStream extends PcmStream {
           param2.field_b = false;
           param2.field_d = 0;
           QuickChatAndAccountResources.field_d = new QuickChatCategoryArchive(var3_int, param2, param2);
-          wm.field_k = new QuickChatPhraseArchive(var3_int, param2, param2, new TextureFilterFactory());
+          KeyboardAndQuickChatResources.field_k = new QuickChatPhraseArchive(var3_int, param2, param2, new TextureFilterFactory());
           var4 = ResizableModalDialog.e((byte) -113);
           if (var4 == null) {
             var11 = (Throwable) null;
@@ -63,7 +63,7 @@ final class MusicPatchPcmStream extends PcmStream {
             SoftwareRasterizer.drawVerticalLine(var8, 1 + var8, -(var8 << 1) + 14, 16777215);
           }
           SoftwareRasterizer.setRasterBuffer(var15, var5, var6);
-          ValidationStatusIcon.field_H = ProgressMessageDialog.a(DefaultTextWidgetRenderer.field_h, GameMenuScreen.field_c, var4, 10, NineSliceFrame.field_g);
+          ValidationStatusIcon.field_H = ProgressMessageDialog.buildQuickChatCategoryMenu(DefaultTextWidgetRenderer.field_h, GameMenuScreen.field_c, var4, 10, NineSliceFrame.field_g);
           BirthDateChatEnableForm.field_L.field_M = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -352,17 +352,17 @@ final class MusicPatchPcmStream extends PcmStream {
             for (var10 = 0; var9 > var10; var10++) {
               ClientException.field_f[var10] = -1;
             }
-            rc.field_c = new int[2];
+            PlayerNameAndMenuSupport.field_c = new int[2];
             for (var10 = 0; var8 > var10; var10++) {
               MusicPatch.field_y[var10] = RotationQuaternion.field_n[var10];
             }
             MusicPatch.field_y[var9 - 3] = "";
             MusicPatch.field_y[var9 - 2] = var6;
             ClientException.field_f[-2 + var9] = 0;
-            rc.field_c[0] = 1;
+            PlayerNameAndMenuSupport.field_c[0] = 1;
             MusicPatch.field_y[-1 + var9] = ValidationStatusIcon.field_N;
             ClientException.field_f[-1 + var9] = 1;
-            rc.field_c[1] = 2;
+            PlayerNameAndMenuSupport.field_c[1] = 2;
           } else {
             if (CurveTextureFilter.field_D != 1) {
               throw new IllegalArgumentException();
@@ -374,16 +374,16 @@ final class MusicPatchPcmStream extends PcmStream {
             for (var10 = 0; var10 < var9; var10++) {
               ClientException.field_f[var10] = -1;
             }
-            rc.field_c = new int[1];
+            PlayerNameAndMenuSupport.field_c = new int[1];
             for (var10 = 0; var8 > var10; var10++) {
               MusicPatch.field_y[var10] = RotationQuaternion.field_n[var10];
             }
             MusicPatch.field_y[-2 + var9] = "";
             MusicPatch.field_y[-1 + var9] = ValidationStatusIcon.field_N;
             ClientException.field_f[var9 - 1] = 0;
-            rc.field_c[0] = 2;
+            PlayerNameAndMenuSupport.field_c[0] = 2;
           }
-          FractalNoiseTextureFilter.field_G.itemCount = rc.field_c.length;
+          FractalNoiseTextureFilter.field_G.itemCount = PlayerNameAndMenuSupport.field_c.length;
           var8Lifetime1 = 0;
           for (var9Lifetime1 = 0; MusicPatch.field_y.length > var9Lifetime1; var9Lifetime1++) {
             stackIn_25_0 = 121;
@@ -397,20 +397,20 @@ final class MusicPatchPcmStream extends PcmStream {
               var8Lifetime1 = var10Lifetime1;
             }
           }
-          qp.field_d = -(var8Lifetime1 >> 1) + var8Lifetime1 + QuickChatAndAccountResources.field_a;
+          AccountPacketAndNumericSupport.field_d = -(var8Lifetime1 >> 1) + var8Lifetime1 + QuickChatAndAccountResources.field_a;
           TextHotspotBounds.field_o = -(var8Lifetime1 >> 1) + QuickChatAndAccountResources.field_a;
-          sf.field_d = FractalNoiseTextureFilter.field_G.itemCount * (vo.field_y + eb.field_h << 1);
+          MedalTimeAndNameStatus.field_d = FractalNoiseTextureFilter.field_G.itemCount * (ThreeSliceButtonStyle.field_y + LoginDialogState.field_h << 1);
           for (var9Lifetime2 = 0; var9Lifetime2 < MusicPatch.field_y.length; var9Lifetime2++) {
-            stackIn_36_0 = sf.field_d;
+            stackIn_36_0 = MedalTimeAndNameStatus.field_d;
             if (ClientException.field_f[var9Lifetime2] >= 0) {
               stackIn_37_1 = TextFieldStyle.field_v;
             } else {
               stackIn_37_1 = ResignationAndConnectionState.field_a;
             }
-            sf.field_d = stackIn_36_0 + stackIn_37_1;
+            MedalTimeAndNameStatus.field_d = stackIn_36_0 + stackIn_37_1;
           }
-          TextureMaterialProperties.field_d = -(sf.field_d >> 1) + MouseClickAndLobbyFrameState.field_b;
-          FractalNoiseTextureFilter.field_G.initializeSelection(param3, StripedProgressWidget.a(gb.field_d, true, PacketBuffer.field_n), 0, (byte) 80);
+          TextureMaterialProperties.field_d = -(MedalTimeAndNameStatus.field_d >> 1) + MouseClickAndLobbyFrameState.field_b;
+          FractalNoiseTextureFilter.field_G.initializeSelection(param3, StripedProgressWidget.a(MenuProjectionAndPointerState.field_d, true, PacketBuffer.field_n), 0, (byte) 80);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

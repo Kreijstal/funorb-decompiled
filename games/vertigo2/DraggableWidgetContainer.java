@@ -24,7 +24,7 @@ final class DraggableWidgetContainer extends WidgetWrapper {
     }
 
     final static void playIndexedGameSample(int param0, int param1, int param2, int param3) {
-        pf.playSoundEffectAtRate((byte) -88, on.field_b[param2][param3], param1);
+        ContactListInput.playSoundEffectAtRate((byte) -88, LobbyThemeAndLeaderboardSupport.field_b[param2][param3], param1);
         if (param0 != 1) {
           DraggableWidgetContainer.a(105, 55, -99, true, (String) null, 34L);
         }
@@ -139,7 +139,7 @@ final class DraggableWidgetContainer extends WidgetWrapper {
             ((InteractiveWidget) (this.field_C)).field_F) &&
             this.field_A == 1) {
             var5_int = -this.field_H + (PacketBuffer.field_n - param1);
-            var6 = -this.field_J + (gb.field_d - param2);
+            var6 = -this.field_J + (MenuProjectionAndPointerState.field_d - param2);
             if (var5_int != this.x ||
               var6 != this.y) {
               this.x = var5_int;

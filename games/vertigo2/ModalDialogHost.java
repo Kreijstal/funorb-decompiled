@@ -28,7 +28,7 @@ final class ModalDialogHost extends WidgetWrapper {
     }
 
     public ModalDialogHost() {
-        super(0, 0, gi.field_m, BufferedRandomAccessFile.field_h, (WidgetListener) null, (WidgetEventListener) null);
+        super(0, 0, ClientRuntimeState.field_m, BufferedRandomAccessFile.field_h, (WidgetListener) null, (WidgetEventListener) null);
         this.field_J = new IntrusiveDeque();
     }
 

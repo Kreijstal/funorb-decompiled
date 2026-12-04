@@ -217,7 +217,7 @@ final class OutgoingPlayerInputQueue {
 
     final static void resetAccountPromptState(byte param0) {
         ModalDialog.field_J = false;
-        rp.field_e = null;
+        SpriteTextureMeshRenderer.field_e = null;
         LevelSelectionList.field_z = null;
         TickMarkSliderStyle.field_g = null;
         BirthDateValidationStatus.field_b = null;

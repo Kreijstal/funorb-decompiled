@@ -44,7 +44,7 @@ final class CachedNoisePermutation extends DualLinkNode {
         int var1 = (DraggableWidgetContainer.field_G - 640) / 2;
         int var2 = GameOptionUnlockResources.field_b * GameOptionUnlockResources.field_b;
         int var3 = var2 - ArchiveRequest.field_y * ArchiveRequest.field_y;
-        ca.field_h.setBoundsAndResetScroll(param0 - 100, 199, SoftwareRasterizer.field_j - 214, 90, -(var3 * 199 / var2) + var1);
+        LobbyLayoutAndPacketState.field_h.setBoundsAndResetScroll(param0 - 100, 199, SoftwareRasterizer.field_j - 214, 90, -(var3 * 199 / var2) + var1);
         QuickChatCategoryDefinition.field_A.setBoundsAndResetScroll(80, 438, -124 + SoftwareRasterizer.field_j, 0, 438 * var3 / var2 + (var1 + param0));
     }
 

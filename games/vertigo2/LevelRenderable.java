@@ -73,7 +73,7 @@ abstract class LevelRenderable {
         String stackIn_22_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (l.field_a != ContactNamePrompt.field_Hb) {
+          if (ScrollableListLayout.field_a != ContactNamePrompt.field_Hb) {
             return false;
           }
           var8 = -4 % ((3 - param5) / 42);
@@ -136,7 +136,7 @@ abstract class LevelRenderable {
         try {
           var6_int = 39 % ((param1 + 35) / 40);
           for (var7 = param3; param5 >= var7; var7++) {
-            RasterSpanAndClientResources.fillRasterSpan(-123, param4, vl.field_e[var7], param2, param0);
+            RasterSpanAndClientResources.fillRasterSpan(-123, param4, HighscoreSummaryRow.field_e[var7], param2, param0);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

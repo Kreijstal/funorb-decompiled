@@ -85,7 +85,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               FullscreenStatusDialog.isSupportedCp1252KeyCharacter(0, (char) var2_int)) {
               var3 = 127 & TextLayout.field_e + 1;
               if (var3 != MusicPatchPcmStream.field_B) {
-                wm.field_j[TextLayout.field_e] = -1;
+                KeyboardAndQuickChatResources.field_j[TextLayout.field_e] = -1;
                 DateInputWidget.field_F[TextLayout.field_e] = (char)var2_int;
                 TextLayout.field_e = var3;
               }
@@ -132,7 +132,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           if (var2_int >= 0) {
             var3 = 1 + TextLayout.field_e & 127;
             if (var3 != MusicPatchPcmStream.field_B) {
-              wm.field_j[TextLayout.field_e] = var2_int;
+              KeyboardAndQuickChatResources.field_j[TextLayout.field_e] = var2_int;
               DateInputWidget.field_F[TextLayout.field_e] = (char)0;
               TextLayout.field_e = var3;
             }

@@ -73,11 +73,11 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           var18 = (-3 + (var7 << 1)) * var11;
           var19 = var16 * (1 + var6_int);
           var20 = var15 * (-1 + var7);
-          if (ua.field_e <= param4 &&
+          if (LobbyStyleAndMessageResources.field_e <= param4 &&
             WidgetContainer.field_D >= param4) {
             var21 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5 + param3, CanvasInputAndMusicPatchSupport.field_e);
             var22 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param3 + param5, CanvasInputAndMusicPatchSupport.field_e);
-            RasterSpanAndClientResources.fillRasterSpan(-86, var22, vl.field_e[param4], var21, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-86, var22, HighscoreSummaryRow.field_e[param4], var21, param2);
           }
           while (true) {
             if (var7 <= 0) {
@@ -106,7 +106,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             var7--;
             var21Lifetime1 = param4 - var7;
             var22Lifetime1 = param4 + var7;
-            if (var22Lifetime1 < ua.field_e) {
+            if (var22Lifetime1 < LobbyStyleAndMessageResources.field_e) {
               continue;
             }
             if (var21Lifetime1 > WidgetContainer.field_D) {
@@ -114,13 +114,13 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             }
             var23 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5 + var6_int, CanvasInputAndMusicPatchSupport.field_e);
             var24 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5 - var6_int, CanvasInputAndMusicPatchSupport.field_e);
-            if (ua.field_e <= var21Lifetime1) {
-              RasterSpanAndClientResources.fillRasterSpan(-85, var24, vl.field_e[var21Lifetime1], var23, param2);
+            if (LobbyStyleAndMessageResources.field_e <= var21Lifetime1) {
+              RasterSpanAndClientResources.fillRasterSpan(-85, var24, HighscoreSummaryRow.field_e[var21Lifetime1], var23, param2);
             }
             if (WidgetContainer.field_D < var22Lifetime1) {
               continue;
             }
-            RasterSpanAndClientResources.fillRasterSpan(-76, var24, vl.field_e[var22Lifetime1], var23, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-76, var24, HighscoreSummaryRow.field_e[var22Lifetime1], var23, param2);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -138,7 +138,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         if (!LobbyAndRasterUtilities.field_d.field_i) {
           if ((LobbyAndRasterUtilities.field_d.field_D.field_t & 1 << LobbyAndRasterUtilities.field_d.field_B) == 0) {
             if (LobbyAndRasterUtilities.field_d.field_D.field_t != 0) {
-              RichTextLayout.field_q[12] = en.field_c;
+              RichTextLayout.field_q[12] = GameTextAndContactActions.field_c;
             } else {
               if ((1 << LobbyAndRasterUtilities.field_d.field_B | LobbyAndRasterUtilities.field_d.field_h) != -1 + (1 << LobbyAndRasterUtilities.field_d.field_D.field_z)) {
                 RichTextLayout.field_q[12] = IndexedSpriteState.field_f;
@@ -166,7 +166,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    private final void a(byte param0, boolean param1, StatefulWidgetRenderer param2) {
+    private final void copyStateStylesTo(byte param0, boolean param1, StatefulWidgetRenderer param2) {
         int var4_int = 0;
         WidgetAppearance dupTemp$0 = null;
         WidgetAppearance stackIn_9_0 = null;
@@ -245,7 +245,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
             PacketBuffer var6 = (PacketBuffer) null;
             StatefulWidgetRenderer.a((java.math.BigInteger) null, (PacketBuffer) null, (java.math.BigInteger) null, 66, (PacketBuffer) null);
           }
-          qp.a(param2, param0, param4.payload, 0, param4.position, (byte) 63, param1);
+          AccountPacketAndNumericSupport.a(param2, param0, param4.payload, 0, param4.position, (byte) 63, param1);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "mq.MA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
@@ -309,7 +309,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
     StatefulWidgetRenderer(StatefulWidgetRenderer param0, boolean param1) {
         this();
         try {
-          param0.a((byte) 77, param1, this);
+          param0.copyStateStylesTo((byte) 77, param1, this);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "mq.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -342,23 +342,23 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           }
           var7 = this.field_w[0];
           this.field_x.resetWidgetAppearance(-21151);
-          var7.a(this, param1, param3, -123, param4, this.field_x);
+          var7.applyAppearanceOverrides(this, param1, param3, -123, param4, this.field_x);
           if (var10 != null) {
             if (var10.field_G) {
               var11 = this.field_w[1];
               if (var11 != null) {
-                var11.a(this, param1, param3, -73, param4, this.field_x);
+                var11.applyAppearanceOverrides(this, param1, param3, -73, param4, this.field_x);
               }
             }
             if (var10.field_p) {
               var12 = this.field_w[3];
               if (var10.field_A != 0 &&
                 var12 != null) {
-                var12.a(this, param1, param3, -116, param4, this.field_x);
+                var12.applyAppearanceOverrides(this, param1, param3, -116, param4, this.field_x);
               } else {
                 var9 = this.field_w[2];
                 if (var9 != null) {
-                  var9.a(this, param1, param3, -77, param4, this.field_x);
+                  var9.applyAppearanceOverrides(this, param1, param3, -77, param4, this.field_x);
                 }
               }
             }
@@ -366,7 +366,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           if (param3.isFocused(125)) {
             var13 = this.field_w[5];
             if (var13 != null) {
-              var13.a(this, param1, param3, -93, param4, this.field_x);
+              var13.applyAppearanceOverrides(this, param1, param3, -93, param4, this.field_x);
             }
           }
           if (!param2) {
@@ -375,7 +375,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           if (!param0) {
             var14 = this.field_w[4];
             if (var14 != null) {
-              var14.a(this, param1, param3, -113, param4, this.field_x);
+              var14.applyAppearanceOverrides(this, param1, param3, -113, param4, this.field_x);
             }
           }
           this.field_x.drawWidgetAppearance(param3, param1, 1, param4, this);
@@ -395,7 +395,7 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, NineSliceFrame param1, int param2, BitmapFont param3, int param4, int param5, int param6, int param7, int param8, NineSliceFrame param9, byte param10, int param11, int param12, int param13, int param14, BitmapFont param15, int param16, int param17, int param18, NineSliceFrame param19, int param20) {
+    final static void configureClientNoticeTheme(int param0, NineSliceFrame param1, int param2, BitmapFont param3, int param4, int param5, int param6, int param7, int param8, NineSliceFrame param9, byte param10, int param11, int param12, int param13, int param14, BitmapFont param15, int param16, int param17, int param18, NineSliceFrame param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -416,9 +416,9 @@ final class StatefulWidgetRenderer extends DefaultTextWidgetRenderer {
           CrossPatternTextureFilter.a(param11, param3, param15, (byte) -99);
           ViewportSizingController.setSceneViewportBounds(param13, (byte) 77, param14, param5, param18);
           ChatMessage.setMenuTextAnchor(param20, param8, 55);
-          vd.a(param4, param9, 1516482162, param17, param12, param1);
+          RoomPlayerListAndSpriteSupport.configureNoticeFrameStyles(param4, param9, 1516482162, param17, param12, param1);
           GameplayScreen.a(param2, param0, param19, -25220);
-          pb.a((byte) -26, param7, param16, param6);
+          MeshRasterAndLobbyResources.configureNoticeTextColors((byte) -26, param7, param16, param6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

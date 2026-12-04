@@ -71,7 +71,7 @@ final class GzipDecompressor {
         if (param0 != -15922) {
           return (QuickChatParameterType[]) null;
         }
-        return new QuickChatParameterType[]{g.field_f, EmailFormatValidator.field_o, gi.field_t, ti.field_b, RangeMaskTextureFilter.field_H, ColorImageRowCache.field_e, ValidatedTextField.field_Y, WhirlpoolHasher.field_e, RandomAccessCacheFile.field_g, DelegatingCanvas.field_c, DisplacementTextureFilter.field_y, ContextMenuWidget.field_Lb, rp.field_f, CrossPatternTextureFilter.field_B};
+        return new QuickChatParameterType[]{FaceNormal.field_f, EmailFormatValidator.field_o, ClientRuntimeState.field_t, MeshProjectionAndLobbyResources.field_b, RangeMaskTextureFilter.field_H, ColorImageRowCache.field_e, ValidatedTextField.field_Y, WhirlpoolHasher.field_e, RandomAccessCacheFile.field_g, DelegatingCanvas.field_c, DisplacementTextureFilter.field_y, ContextMenuWidget.field_Lb, SpriteTextureMeshRenderer.field_f, CrossPatternTextureFilter.field_B};
     }
 
     final void decompress(PacketBuffer param0, byte param1, byte[] param2) {

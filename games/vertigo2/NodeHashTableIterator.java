@@ -32,10 +32,10 @@ final class NodeHashTableIterator implements Iterator {
         }
         var1 = CheckboxSpriteStyle.field_a;
         synchronized (var1) {
-          if (ah.field_l == MusicPatchPcmStream.field_B) {
+          if (LocalizedGameText.field_l == MusicPatchPcmStream.field_B) {
             return false;
           }
-          DebouncedFieldValidator.field_f = wm.field_j[MusicPatchPcmStream.field_B];
+          DebouncedFieldValidator.field_f = KeyboardAndQuickChatResources.field_j[MusicPatchPcmStream.field_B];
           TextureOperator.field_r = DateInputWidget.field_F[MusicPatchPcmStream.field_B];
           MusicPatchPcmStream.field_B = 127 & MusicPatchPcmStream.field_B + 1;
           stackIn_8_0 = true;
@@ -102,7 +102,7 @@ final class NodeHashTableIterator implements Iterator {
         if (param0 != 1) {
           return QuickChatAndAccountResources.field_b[param0];
         }
-        if (ti.a(param1, false)) {
+        if (MeshProjectionAndLobbyResources.a(param1, false)) {
           return 29;
         }
         return QuickChatAndAccountResources.field_b[param0];
@@ -204,7 +204,7 @@ final class NodeHashTableIterator implements Iterator {
               } else {
                 var13 = (String) null;
                 var12 = (String) null;
-                ByteStorage.a((byte) -123, pd.field_b, 2, (String) null, 0, (String) null);
+                ByteStorage.a((byte) -123, MusicTransitionSupport.field_b, 2, (String) null, 0, (String) null);
                 var15 = (String) null;
                 var14 = (String) null;
                 ByteStorage.a((byte) -7, AccountServiceResult.field_f, 2, (String) null, 0, (String) null);
@@ -229,7 +229,7 @@ final class NodeHashTableIterator implements Iterator {
           return true;
         }
         var4 = TextureOperator.field_r;
-        if (!p.isAcceptedTextInputCharacter(376, (char) var4)) {
+        if (!ChatInputAndLoginNotice.isAcceptedTextInputCharacter(376, (char) var4)) {
           return false;
         }
         if (var3 == 0) {
@@ -241,7 +241,7 @@ final class NodeHashTableIterator implements Iterator {
         discarded$0 = SpriteState.field_D.append((char) var4);
         var5Lifetime1 = 485;
         var17 = ValidationStatusWidget.field_V;
-        var16 = jk.prefixChatRankIcon(15709, var17);
+        var16 = ChatRankAndRasterSupport.prefixChatRankIcon(15709, var17);
         var19 = var16;
         if (TextureMaterialProperties.field_g != 2) {
           var7 = "";
@@ -316,7 +316,7 @@ final class NodeHashTableIterator implements Iterator {
           var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var38);
         } else {
           var40 = (CharSequence) ((Object) GameOverlayResources.field_b);
-          var18 = Vertigo2.substituteIndexedPlaceholders(new String[]{vj.canonicalizeDisplayName(var40, (byte) 8)}, BoxBlurTextureFilter.field_B, -117);
+          var18 = Vertigo2.substituteIndexedPlaceholders(new String[]{DisplayNameSuggestionSupport.canonicalizeDisplayName(var40, (byte) 8)}, BoxBlurTextureFilter.field_B, -117);
           var8 = Vertigo2.substituteIndexedPlaceholders(new String[]{var16}, DateInputWidget.field_L, 15);
           var9 = GameKeyHandler.field_f.stringWidth(var18);
           var10 = GameKeyHandler.field_f.stringWidth(var8);

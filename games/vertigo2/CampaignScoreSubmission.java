@@ -48,7 +48,7 @@ final class CampaignScoreSubmission extends IntrusiveNode {
           ScrollableWidgetPane.field_Kb = param4;
           CheckboxSpriteStyle.field_e = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           CanvasInputAndMusicPatchSupport.field_a = new DiskCacheWorker(param6);
-          pd.field_c = new ArchiveSourceManager(CheckboxSpriteStyle.field_e, CanvasInputAndMusicPatchSupport.field_a);
+          MusicTransitionSupport.field_c = new ArchiveSourceManager(CheckboxSpriteStyle.field_e, CanvasInputAndMusicPatchSupport.field_a);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "vi.C(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ',' + param8 + ')');
         }
@@ -68,7 +68,7 @@ final class CampaignScoreSubmission extends IntrusiveNode {
         if (param3) {
           var4++;
         }
-        return eh.field_d[var4];
+        return FixedPointTrigAndRasterSupport.field_d[var4];
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -140,6 +140,6 @@ final class CampaignScoreSubmission extends IntrusiveNode {
         if (param3) {
           var4++;
         }
-        return eh.field_d[var4];
+        return FixedPointTrigAndRasterSupport.field_d[var4];
     }
 }

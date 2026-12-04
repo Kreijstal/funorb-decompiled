@@ -23,14 +23,14 @@ final class LinearRemapTextureFilter extends TextureOperator {
 
     final static void a(int param0, int param1, int param2, byte param3, int param4, int param5) {
         if (param0 == param4) {
-          gh.a(param5, param1, param2, 11, param4);
+          ChatMenuActions.a(param5, param1, param2, 11, param4);
           return;
         }
         if (-param4 + param5 >= CanvasInputAndMusicPatchSupport.field_e &&
           BitAndTextureDimensions.field_a >= param5 + param4 &&
-          ua.field_e <= param1 - param0 &&
+          LobbyStyleAndMessageResources.field_e <= param1 - param0 &&
           param1 + param0 <= WidgetContainer.field_D) {
-          rc.a(param4, param2, param0, param1, param5, (byte) -126);
+          PlayerNameAndMenuSupport.a(param4, param2, param0, param1, param5, (byte) -126);
         } else {
           StatefulWidgetRenderer.a(false, param0, param2, param4, param1, param5);
         }
@@ -153,7 +153,7 @@ final class LinearRemapTextureFilter extends TextureOperator {
 
     final static void a(MusicTrack param0, boolean param1, int param2) {
         try {
-          gh.a(param0, (byte) -123, param1, 256);
+          ChatMenuActions.a(param0, (byte) -123, param1, 256);
           if (param2 != 4) {
             field_B = (String) null;
           }

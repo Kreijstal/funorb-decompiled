@@ -4,7 +4,7 @@
 final class LobbyTabLayout {
     static String field_f;
     static String field_a;
-    static tq field_e;
+    static LoginMethodPreference field_e;
     TabbedWidgetPane field_b;
     static UiPanel field_c;
     static double field_g;
@@ -80,8 +80,8 @@ final class LobbyTabLayout {
           return;
         }
         try {
-          rp.writeAppletSessionCookie(param0, param1 ^ -2160, "");
-          pd.reloadAppletPage(param0, param1 + 999920);
+          SpriteTextureMeshRenderer.writeAppletSessionCookie(param0, param1 ^ -2160, "");
+          MusicTransitionSupport.reloadAppletPage(param0, param1 + 999920);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "lb.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -102,7 +102,7 @@ final class LobbyTabLayout {
     static {
         field_a = "Invalid date";
         field_f = "Try changing the following settings:  ";
-        field_e = new tq(3);
+        field_e = new LoginMethodPreference(3);
         field_g = Math.atan2(1.0, 0.0);
         field_d = null;
     }

@@ -149,7 +149,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             var4 = ByteStorage.field_c;
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), sg.field_a, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), VertexNormalAccumulator.field_a, var4);
           if (!param0.success) {
             if (!this.field_ub) {
               if (param0.statusCode != 5) {
@@ -194,7 +194,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, sg.field_a, DropTargetWidgetContainer.field_L, false, false);
+        super(param0, VertexNormalAccumulator.field_a, DropTargetWidgetContainer.field_L, false, false);
         try {
           this.field_tb = param1;
         } catch (RuntimeException runtimeException) {

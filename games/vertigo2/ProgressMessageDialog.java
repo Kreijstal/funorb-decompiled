@@ -11,7 +11,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     static String field_hb;
     private boolean field_ib;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, boolean param6) {
+    final static void sortRankingRowIndices(int param0, int param1, int param2, int param3, int param4, int param5, boolean param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_24_0 = 0;
@@ -45,7 +45,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             for (var11 = param5; var11 < param0; var11++) {
               var12 = DropTargetWidgetContainer.field_I[var11];
               if (param6) {
-                stackIn_24_0 = on.field_e[var12];
+                stackIn_24_0 = LobbyThemeAndLeaderboardSupport.field_e[var12];
               } else {
                 stackIn_24_0 = BumpLightingTextureFilter.field_A[var12];
               }
@@ -64,8 +64,8 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 }
               }
             }
-            ProgressMessageDialog.a(var8, param1 + 0, param2, var9, param4, param5, param6);
-            ProgressMessageDialog.a(param0, param1, param2, param3, var10, var8, param6);
+            ProgressMessageDialog.sortRankingRowIndices(var8, param1 + 0, param2, var9, param4, param5, param6);
+            ProgressMessageDialog.sortRankingRowIndices(param0, param1, param2, param3, var10, var8, param6);
             return;
           }
           for (var7_intLifetime1 = param0 - 1; param5 < var7_intLifetime1; var7_intLifetime1--) {
@@ -130,7 +130,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static QuickChatMenu a(UiPanel param0, UiPanel param1, QuickChatCategoryDefinition param2, int param3, UiPanel param4) {
+    final static QuickChatMenu buildQuickChatCategoryMenu(UiPanel param0, UiPanel param1, QuickChatCategoryDefinition param2, int param3, UiPanel param4) {
         int var14 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
@@ -195,11 +195,11 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               var13_ref_ud = QuickChatAndAccountResources.field_d.getQuickChatCategory(param2.field_C[var12], true);
               var8[var12] = var13_ref_ud.field_D;
               var9[var12] = param2.field_v[var12];
-              var11[var12] = ProgressMessageDialog.a(param0, param1, var13_ref_ud, 10, param4);
+              var11[var12] = ProgressMessageDialog.buildQuickChatCategoryMenu(param0, param1, var13_ref_ud, 10, param4);
             }
           }
           if (param3 != 10) {
-            ProgressMessageDialog.a(118, 81, -122, 27, -116, -20, false);
+            ProgressMessageDialog.sortRankingRowIndices(118, 81, -122, 27, -116, -20, false);
           }
           if (null != param2.field_z) {
             var12Lifetime1 = var5_int;
@@ -211,7 +211,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 var9[var12Lifetime1 + var14] = param2.field_u[var14];
                 var10[var12Lifetime1 + var14] = param2.field_z[var14];
               } else {
-                var16 = wm.field_k.getQuickChatPhrase(1, var15);
+                var16 = KeyboardAndQuickChatResources.field_k.getQuickChatPhrase(1, var15);
                 var8[var14 + var12Lifetime1] = var16.formatPhraseTemplate(ArchiveNetworkClient.bitwiseXor(param3, 43));
                 var9[var12Lifetime1 + var14] = param2.field_u[var14];
                 if (var9[var12Lifetime1 + var14] <= 0) {
@@ -268,7 +268,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           ToggleOptionWidget.k(-14284);
         } else {
           if (this.field_jb) {
-            sg.a(3);
+            VertexNormalAccumulator.reopenLoginWithSavedIdentifier(3);
           }
         }
     }
@@ -276,7 +276,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     final void showConnectionFailure(int param0) {
         this.field_fb.setColours(param0, -113, 4210752);
         DialogMessagePane var2 = new DialogMessagePane(this, this.field_mb, TiledSpriteTextureFilter.field_H);
-        var2.addActionButton(gb.field_a, 15, -102);
+        var2.addActionButton(MenuProjectionAndPointerState.field_a, 15, -102);
         this.replaceContent(false, var2);
     }
 

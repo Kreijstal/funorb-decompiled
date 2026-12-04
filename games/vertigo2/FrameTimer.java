@@ -110,11 +110,11 @@ abstract class FrameTimer {
 
     final static Archive a(int param0, boolean param1, boolean param2, boolean param3, int param4) {
         if (!param3) {
-          return vo.createCachedResourceArchive(false, 124, param4, param0, param1, param2);
+          return ThreeSliceButtonStyle.createCachedResourceArchive(false, 124, param4, param0, param1, param2);
         }
         String var6 = (String) null;
         FrameTimer.recordPendingQuickChatSelection(66, -15, -123, 95L, (String) null);
-        return vo.createCachedResourceArchive(false, 124, param4, param0, param1, param2);
+        return ThreeSliceButtonStyle.createCachedResourceArchive(false, 124, param4, param0, param1, param2);
     }
 
     public static void clearStaticReferences(int param0) {

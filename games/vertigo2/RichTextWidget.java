@@ -92,7 +92,7 @@ class RichTextWidget extends InteractiveWidget {
           }
           if (this.field_p) {
             var5_int = -param1 + (PacketBuffer.field_n - this.x);
-            var6 = gb.field_d - (param2 + this.y);
+            var6 = MenuProjectionAndPointerState.field_d - (param2 + this.y);
             this.field_I = this.findHotspotAt(var6, var5_int, 498);
           }
           return;
@@ -266,7 +266,7 @@ class RichTextWidget extends InteractiveWidget {
         field_K = null;
         if (param0 != -53) {
           AnimationFrameSet var2 = (AnimationFrameSet) null;
-          RichTextWidget.a((byte) 22, (AnimationFrameSet) null);
+          RichTextWidget.setSharedAnimationFrames((byte) 22, (AnimationFrameSet) null);
         }
         field_Q = null;
         field_N = null;
@@ -312,7 +312,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static void a(byte param0, AnimationFrameSet param1) {
+    final static void setSharedAnimationFrames(byte param0, AnimationFrameSet param1) {
         try {
           if (param0 <= 51) {
             field_H = (String) null;

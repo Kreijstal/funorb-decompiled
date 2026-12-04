@@ -299,7 +299,7 @@ final class CellularNoiseTextureFilter extends TextureOperator {
         this.field_D = new short[512];
         if (this.field_H > 0) {
           for (var3 = 0; 512 > var3; var3++) {
-            this.field_D[var3] = (short)mj.nextBoundedRandomInt(-118, var5, this.field_H);
+            this.field_D[var3] = (short)LobbyInitializationAndMath.nextBoundedRandomInt(-118, var5, this.field_H);
           }
         }
         var3Lifetime1 = -101 / ((83 - param0) / 42);

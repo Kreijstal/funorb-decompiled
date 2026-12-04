@@ -174,10 +174,10 @@ final class NormalMapTextureFilter extends TextureOperator {
           var8Lifetime1 = CampaignProgressUpdate.sampleFixedPointSine((byte) -28, var6Lifetime1) >> 8;
           var9Lifetime1 = CrossfadingMidiPcmStream.a((byte) -118, var6Lifetime1) >> 8;
           if (PacketBuffer.field_n != -1 &&
-            -1 != gb.field_d) {
+            -1 != MenuProjectionAndPointerState.field_d) {
             var9Lifetime1 = -128;
             var7Lifetime1 = -320 + PacketBuffer.field_n;
-            var8Lifetime1 = 240 - gb.field_d;
+            var8Lifetime1 = 240 - MenuProjectionAndPointerState.field_d;
           }
           var10 = 256.0 / Math.sqrt((double)(var9Lifetime1 * var9Lifetime1 + (var8Lifetime1 * var8Lifetime1 + var7Lifetime1 * var7Lifetime1)));
           var8Lifetime1 = (int)((double)var8Lifetime1 * var10);
@@ -206,8 +206,8 @@ final class NormalMapTextureFilter extends TextureOperator {
             for (var18 = 0; var18 < 3; var18++) {
               BirthDateValidationStatus.field_g[var18] = BirthDateValidationStatus.field_g[var18] + LevelTile.field_j[var15][var18];
             }
-            ti.a(BirthDateValidationStatus.field_g, (byte) -53, false, false, true, ChatPacketAndOverlaySupport.field_o, var17);
-            pb.a(var12Lifetime1, var8Lifetime1, var13Lifetime1, var17, var7Lifetime1, var14, var9Lifetime1, 73);
+            MeshProjectionAndLobbyResources.projectMeshVerticesForDrawing(BirthDateValidationStatus.field_g, (byte) -53, false, false, true, ChatPacketAndOverlaySupport.field_o, var17);
+            MeshRasterAndLobbyResources.a(var12Lifetime1, var8Lifetime1, var13Lifetime1, var17, var7Lifetime1, var14, var9Lifetime1, 73);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

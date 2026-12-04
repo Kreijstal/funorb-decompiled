@@ -192,9 +192,9 @@ final class SectorCacheStore {
 
     final static void a(int param0) {
         if (param0 == -32739) {
-          if (ce.field_b != TextLayout.field_g.field_d) {
-            ChatPanelAndBackButtonResources.field_b = ChatPanelAndBackButtonResources.field_b + (TextLayout.field_g.field_d - ce.field_b);
-            ce.field_b = TextLayout.field_g.field_d;
+          if (DisplayNameAndLobbySupport.field_b != TextLayout.field_g.field_d) {
+            ChatPanelAndBackButtonResources.field_b = ChatPanelAndBackButtonResources.field_b + (TextLayout.field_g.field_d - DisplayNameAndLobbySupport.field_b);
+            DisplayNameAndLobbySupport.field_b = TextLayout.field_g.field_d;
           }
           if (!(TextFieldValidator.field_i <= 0)) {
             TextFieldValidator.field_i = TextFieldValidator.field_i - 1;
@@ -208,7 +208,7 @@ final class SectorCacheStore {
 
     final static int pollClientStartupServices(int param0) {
         int var1 = 15 / ((-32 - param0) / 63);
-        pd.field_c.pollArchiveSources(115);
+        MusicTransitionSupport.field_c.pollArchiveSources(115);
         if (CheckboxSpriteStyle.field_e.pollNetwork(-3599)) {
           return 0;
         }

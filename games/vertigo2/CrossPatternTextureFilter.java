@@ -15,7 +15,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         try {
           NineSliceRenderer.field_c = param0;
           SpriteLookupAndChatRateLimit.field_c = param2;
-          gb.field_b = param1;
+          MenuProjectionAndPointerState.field_b = param1;
           if (param3 >= -56) {
             field_A = (String) null;
           }
@@ -171,12 +171,12 @@ final class CrossPatternTextureFilter extends TextureOperator {
           }
         }
         if (!param0) {
-          ConnectionPhase.field_a = hh.readHuffmanCompressedText((byte) -123, 80, var8);
+          ConnectionPhase.field_a = QuickChatAndRotationSupport.readHuffmanCompressedText((byte) -123, 80, var8);
           ModalDialogHost.field_P = null;
         } else {
           var5 = var8.readUnsignedShort((byte) -11);
           try {
-            var9 = wm.field_k.getQuickChatPhrase(1, var5);
+            var9 = KeyboardAndQuickChatResources.field_k.getQuickChatPhrase(1, var5);
             ConnectionPhase.field_a = var9.formatPhraseTemplate(33);
             if (PixelCacheSlot.field_p.equals(ValidationStatusWidget.field_V)) {
               stackIn_24_0 = null;
@@ -199,7 +199,7 @@ final class CrossPatternTextureFilter extends TextureOperator {
         if (param0 != -14829) {
           CrossPatternTextureFilter.createMouseWheelInput(-116);
         }
-        hh.showQuickChatMenu(-20, ValidationStatusIcon.field_H);
+        QuickChatAndRotationSupport.showQuickChatMenu(-20, ValidationStatusIcon.field_H);
     }
 
     final static MouseWheelInput createMouseWheelInput(int param0) {
@@ -333,15 +333,15 @@ final class CrossPatternTextureFilter extends TextureOperator {
     final static void d(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
-        hn var4 = null;
+        PendingConnectionRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         var3 = Vertigo2.field_L ? 1 : 0;
         try {
-          var4 = (hn) (ShapeDrawingTextureFilter.field_B.beginBackward((byte) 100));
+          var4 = (PendingConnectionRequest) (ShapeDrawingTextureFilter.field_B.beginBackward((byte) 100));
           while (var4 != null) {
             LobbyConnectionState.writePendingConnectionRequest(param0, var4, (byte) 81);
-            var4 = (hn) (ShapeDrawingTextureFilter.field_B.nextBackward(45));
+            var4 = (PendingConnectionRequest) (ShapeDrawingTextureFilter.field_B.nextBackward(45));
           }
           var2 = ArithmeticCombineTextureFilter.field_C.beginBackward((byte) 100);
           while (var2 != null) {
@@ -379,15 +379,15 @@ final class CrossPatternTextureFilter extends TextureOperator {
           }
           var8 = param5 - param4;
           for (var11 = param0; var7_int > var11; var11++) {
-            RasterSpanAndClientResources.fillRasterSpan(-101, param6, vl.field_e[var11], param1, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-101, param6, HighscoreSummaryRow.field_e[var11], param1, param2);
           }
           var9 = param4 + param6;
           var10 = -param4 + param1;
           for (var11Lifetime1 = param5; var8 < var11Lifetime1; var11Lifetime1--) {
-            RasterSpanAndClientResources.fillRasterSpan(-81, param6, vl.field_e[var11Lifetime1], param1, param2);
+            RasterSpanAndClientResources.fillRasterSpan(-81, param6, HighscoreSummaryRow.field_e[var11Lifetime1], param1, param2);
           }
           for (var11Lifetime2 = var7_int; var8 >= var11Lifetime2; var11Lifetime2++) {
-            var17 = vl.field_e[var11Lifetime2];
+            var17 = HighscoreSummaryRow.field_e[var11Lifetime2];
             RasterSpanAndClientResources.fillRasterSpan(-106, param6, var17, var9, param2);
             RasterSpanAndClientResources.fillRasterSpan(-128, var10, var17, param1, param2);
           }

@@ -466,7 +466,7 @@ final class MidiPcmStream extends PcmStream {
         }
         if (null != WeightedCacheEntry.field_B) {
           if (!WeightedCacheEntry.field_B.ensureIndexLoaded(0)) {
-            return eb.field_a;
+            return LoginDialogState.field_a;
           }
           return NormalMapTextureFilter.field_A;
         }
@@ -480,10 +480,10 @@ final class MidiPcmStream extends PcmStream {
           return ByteArrayPoolSupport.field_a;
         }
         if (!FixedCapacityNodeCache.field_e.tryLoadGroupByName("commonui", param0 - 2)) {
-          return vd.field_c + " - " + FixedCapacityNodeCache.field_e.getGroupLoadPercentByName("commonui", 0) + "%";
+          return RoomPlayerListAndSpriteSupport.field_c + " - " + FixedCapacityNodeCache.field_e.getGroupLoadPercentByName("commonui", 0) + "%";
         }
         if (!CheckboxSpriteStyle.field_b.ensureIndexLoaded(0)) {
-          return vj.field_a;
+          return DisplayNameSuggestionSupport.field_a;
         }
         if (!CheckboxSpriteStyle.field_b.tryLoadAllGroups((byte) -112)) {
           return EmailFormatValidator.field_n + " - " + CheckboxSpriteStyle.field_b.getArchiveLoadPercent(-1) + "%";

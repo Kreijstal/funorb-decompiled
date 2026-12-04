@@ -426,7 +426,7 @@ final class Archive {
             param3[1] != 0 ||
             param3[2] != 0 ||
             param3[3] != 0)) {
-            var35 = pc.extractBytes((byte) 6, true, this.field_e[param1]);
+            var35 = SpriteOffsetsAndLobbyNotice.extractBytes((byte) 6, true, this.field_e[param1]);
             var25 = var35;
             var9 = var25;
             var26 = new PacketBuffer(var35);
@@ -434,7 +434,7 @@ final class Archive {
             decompiledFrameRemainder0 = false;
           }
           else {
-            var9 = pc.extractBytes((byte) 6, false, this.field_e[param1]);
+            var9 = SpriteOffsetsAndLobbyNotice.extractBytes((byte) 6, false, this.field_e[param1]);
           }
           try {
             var36 = BumpLightingTextureFilter.decompressArchiveContainer(-20595, var9);
@@ -674,7 +674,7 @@ final class Archive {
             throw new RuntimeException("");
           }
           if (null != this.field_i[param0][param1]) {
-            var7 = pc.extractBytes((byte) 6, false, this.field_i[param0][param1]);
+            var7 = SpriteOffsetsAndLobbyNotice.extractBytes((byte) 6, false, this.field_i[param0][param1]);
             var5 = var7;
             if (var7 == null) {
               throw new RuntimeException("");

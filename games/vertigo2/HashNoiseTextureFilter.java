@@ -114,15 +114,15 @@ final class HashNoiseTextureFilter extends TextureOperator {
           var9 = param3 - param4;
           var8_int = param2 + param4;
           for (var12 = param2; var8_int > var12; var12++) {
-            RasterSpanAndClientResources.fillRasterSpan(-75, param1, vl.field_e[var12], param0, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-75, param1, HighscoreSummaryRow.field_e[var12], param0, param7);
           }
           var11 = param0 - param4;
           var10 = param1 + param4;
           for (var12Lifetime1 = param3; var12Lifetime1 > var9; var12Lifetime1--) {
-            RasterSpanAndClientResources.fillRasterSpan(-83, param1, vl.field_e[var12Lifetime1], param0, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-83, param1, HighscoreSummaryRow.field_e[var12Lifetime1], param0, param7);
           }
           for (var12Lifetime2 = var8_int; var9 >= var12Lifetime2; var12Lifetime2++) {
-            var18 = vl.field_e[var12Lifetime2];
+            var18 = HighscoreSummaryRow.field_e[var12Lifetime2];
             RasterSpanAndClientResources.fillRasterSpan(-87, param1, var18, var10, param7);
             RasterSpanAndClientResources.fillRasterSpan(-90, var10, var18, var11, param6);
             RasterSpanAndClientResources.fillRasterSpan(-83, var11, var18, param0, param7);

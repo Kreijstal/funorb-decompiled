@@ -36,7 +36,7 @@ final class RangeMaskTextureFilter extends TextureOperator {
             }
             CrossPatternTextureFilter.field_y = param11;
             IntrusiveDeque.field_e = param4;
-            ng.field_c = param1;
+            MeshMaterialDecoder.field_c = param1;
             LevelSelectionList.field_C = param9;
             DisplayNameSelectionPanel.field_P = param5;
             FlipTextureFilter.field_B = param7;
@@ -103,13 +103,13 @@ final class RangeMaskTextureFilter extends TextureOperator {
           if (DisplacementTextureFilter.field_C.field_tb != 0 &&
             !MusicPatchNode.field_r) {
             if (AudioAndDisplayState.field_b) {
-              g.a((byte) -10);
+              FaceNormal.a((byte) -10);
             } else {
               MouseWheelInput.field_a = true;
             }
           }
           if (MouseWheelInput.field_a) {
-            ca.a(param1, param4, param6, param4, 20, param0, param5, 126, param3);
+            LobbyLayoutAndPacketState.a(param1, param4, param6, param4, 20, param0, param5, 126, param3);
             SpriteArchiveAndClientClock.field_c.layoutWidgetInRaster(0, param7);
             if (param7) {
               if (0 != ColorImageRowCache.field_a.field_tb) {
@@ -140,9 +140,9 @@ final class RangeMaskTextureFilter extends TextureOperator {
     final static int getAccountNoticeHeight(boolean param0) {
         if (param0) {
           RangeMaskTextureFilter.g(-57);
-          return sf.field_d;
+          return MedalTimeAndNameStatus.field_d;
         }
-        return sf.field_d;
+        return MedalTimeAndNameStatus.field_d;
     }
 
     final static int g(int param0) {
@@ -236,15 +236,15 @@ final class RangeMaskTextureFilter extends TextureOperator {
         try {
           incrementValue$0 = param3;
           param3++;
-          RasterSpanAndClientResources.fillRasterSpan(-118, param1, vl.field_e[incrementValue$0], param0, param2);
+          RasterSpanAndClientResources.fillRasterSpan(-118, param1, HighscoreSummaryRow.field_e[incrementValue$0], param0, param2);
           incrementValue$1 = param5;
           param5--;
-          RasterSpanAndClientResources.fillRasterSpan(param4 - 84, param1, vl.field_e[incrementValue$1], param0, param2);
+          RasterSpanAndClientResources.fillRasterSpan(param4 - 84, param1, HighscoreSummaryRow.field_e[incrementValue$1], param0, param2);
           if (param4 != -8) {
             return;
           }
           for (var6_int = param3; var6_int <= param5; var6_int++) {
-            var7 = vl.field_e[var6_int];
+            var7 = HighscoreSummaryRow.field_e[var6_int];
             var7[param0] = param2;
             var7[param1] = param2;
           }

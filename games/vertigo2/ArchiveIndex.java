@@ -26,8 +26,8 @@ final class ArchiveIndex {
     int field_o;
 
     final static void showRegistrationPanel(byte param0) {
-        vd.field_b = new AccountRegistrationPanel();
-        SpectatorOverlayResources.field_b.replaceContent(false, vd.field_b);
+        RoomPlayerListAndSpriteSupport.field_b = new AccountRegistrationPanel();
+        SpectatorOverlayResources.field_b.replaceContent(false, RoomPlayerListAndSpriteSupport.field_b);
         if (param0 != -104) {
           field_b = 45;
         }

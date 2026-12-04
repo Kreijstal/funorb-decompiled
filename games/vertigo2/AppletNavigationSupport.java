@@ -31,7 +31,7 @@ final class AppletNavigationSupport {
           Throwable decompiledCaughtException = null;
           try {
             if (PlatformTaskDispatcher.field_v.startsWith("win") &&
-              eb.openHttpUrlOnWindows(param0, true)) {
+              LoginDialogState.openHttpUrlOnWindows(param0, true)) {
               return;
             }
             try {

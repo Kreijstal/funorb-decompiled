@@ -126,8 +126,8 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             stackIn_13_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param0}, RasterBuffer.field_f, 55);
             return stackIn_13_0;
           }
-          if (vd.field_a >= param2) {
-            stackIn_17_0 = eb.field_i;
+          if (RoomPlayerListAndSpriteSupport.field_a >= param2) {
+            stackIn_17_0 = LoginDialogState.field_i;
             return stackIn_17_0;
           }
           if (AccountNameLoginRequest.hasFriendWithName(param0, (byte) -116)) {
@@ -187,11 +187,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (!param0) {
-          QuickChatPhraseArchive.setMenuTextOffsets(gb.field_d, -4765, PacketBuffer.field_n - (-this.width + this.field_V));
+          QuickChatPhraseArchive.setMenuTextOffsets(MenuProjectionAndPointerState.field_d, -4765, PacketBuffer.field_n - (-this.width + this.field_V));
           return this.field_q;
         }
         ValidatedTextField.b(-110, (byte) -108);
-        QuickChatPhraseArchive.setMenuTextOffsets(gb.field_d, -4765, PacketBuffer.field_n - (-this.width + this.field_V));
+        QuickChatPhraseArchive.setMenuTextOffsets(MenuProjectionAndPointerState.field_d, -4765, PacketBuffer.field_n - (-this.width + this.field_V));
         return this.field_q;
     }
 

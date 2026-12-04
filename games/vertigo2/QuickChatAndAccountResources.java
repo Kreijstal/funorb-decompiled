@@ -12,13 +12,13 @@ final class QuickChatAndAccountResources {
     static boolean field_f;
 
     final static void configureMenuFrameLayout(byte param0, int param1, int param2, int param3, NineSliceFrame param4, NineSliceFrame param5) {
-        eb.field_h = param1;
+        LoginDialogState.field_h = param1;
         if (param0 <= 105) {
           return;
         }
         try {
-          td.field_a = param5;
-          vo.field_y = param2;
+          DialWidgetStyle.field_a = param5;
+          ThreeSliceButtonStyle.field_y = param2;
           AppletNavigationSupport.field_a = param3;
           ScrollableWidgetPane.field_Jb = param4;
         } catch (RuntimeException runtimeException) {

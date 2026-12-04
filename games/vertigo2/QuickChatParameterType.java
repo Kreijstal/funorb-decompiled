@@ -85,7 +85,7 @@ final class QuickChatParameterType {
           if (param3) {
             if (ValidatedTextField.field_Q == ContactNamePrompt.field_Lb.field_j) {
               var12 = ContactNamePrompt.field_Lb;
-              var13 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, be.field_s, param0 ^ 60);
+              var13 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, PendingIntegerArrayRequest.field_s, param0 ^ 60);
               var12.field_n.addTextMenuAction(var13, 16, 0);
             } else {
               var10 = ContactNamePrompt.field_Lb;
@@ -129,7 +129,7 @@ final class QuickChatParameterType {
             param4 = false;
             BirthDateChatEnableForm.i(113);
           }
-          mh.a(param4, (byte) -73, param6);
+          SpriteWidthsAndLobbySetup.a(param4, (byte) -73, param6);
           IncomingPlayerInputBatch.processAbuseReportDialogResult(param3 ^ -21953, param4, param0);
           param4 = false;
         }

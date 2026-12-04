@@ -116,7 +116,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             return;
           }
           if (SharedPanelAndClientSettingsResources.field_c != var6) {
-            if (ir.field_a == var6) {
+            if (PacketDelayAndLobbyResources.field_a == var6) {
               var22 = QuickChatPhraseArchive.field_b[2];
               var22.drawAdditive(var9, var10 - (var22.field_t >> 1), 256);
               return;
@@ -183,7 +183,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             return;
           }
           if (SharedPanelAndClientSettingsResources.field_c != var6) {
-            if (ir.field_a == var6) {
+            if (PacketDelayAndLobbyResources.field_a == var6) {
               var28 = QuickChatPhraseArchive.field_b[2];
               var28.drawAdditive(var9Lifetime1, var10Lifetime1 - (var28.field_t >> 1), 256);
               return;
@@ -252,7 +252,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           return;
         }
         if (SharedPanelAndClientSettingsResources.field_c != var6Lifetime1) {
-          if (ir.field_a == var6Lifetime1) {
+          if (PacketDelayAndLobbyResources.field_a == var6Lifetime1) {
             var33 = QuickChatPhraseArchive.field_b[2];
             var33.drawAdditive(var9Lifetime2, var10Lifetime2 - (var33.field_t >> 1), 256);
             return;
@@ -349,7 +349,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           if (AccountCreationResultPanel.field_qb == ArrayWidgetContainer.field_F &&
             param0.equals(CachedArchiveSource.field_u)) {
-            ArrayWidgetContainer.field_F = l.field_a;
+            ArrayWidgetContainer.field_F = ScrollableListLayout.field_a;
             stackIn_11_0 = MatchingFieldValidator.field_p;
             return stackIn_11_0;
           }

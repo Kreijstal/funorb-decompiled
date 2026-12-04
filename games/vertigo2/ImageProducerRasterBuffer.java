@@ -64,12 +64,12 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         if (param1 < 53) {
           return;
         }
-        td.field_c.drawWidgetAtYOffset(param0, 0);
+        DialWidgetStyle.field_c.drawWidgetAtYOffset(param0, 0);
         BirthDateChatEnableForm var2 = TextLineMetrics.field_a;
         if (var2 == null) {
           return;
         }
-        var2.drawAllLayers(td.field_c.field_ob, 54, td.field_c.field_C);
+        var2.drawAllLayers(DialWidgetStyle.field_c.field_ob, 54, DialWidgetStyle.field_c.field_C);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

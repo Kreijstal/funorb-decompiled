@@ -157,7 +157,7 @@ class IntrusiveNode {
 
     final static void selectLocalizedLoadingMessages(boolean param0, int param1) {
         CanvasInputAndMusicPatchSupport.field_g = RichTextWidget.field_Q[param1];
-        eb.field_a = RangeMaskTextureFilter.field_I[param1];
+        LoginDialogState.field_a = RangeMaskTextureFilter.field_I[param1];
         NormalMapTextureFilter.field_A = Vertigo2.field_H[param1];
         if (!param0) {
           field_d = 61;

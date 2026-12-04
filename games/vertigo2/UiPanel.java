@@ -498,9 +498,9 @@ class UiPanel extends StatusMessageDialogSupport {
         }
         if (param3 >= CanvasInputAndMusicPatchSupport.field_e &&
           BitAndTextureDimensions.field_a >= param3) {
-          param0 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param0, ua.field_e);
-          param1 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param1, ua.field_e);
-          ce.a(param3, (byte) -76, param0, param4, param1);
+          param0 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param0, LobbyStyleAndMessageResources.field_e);
+          param1 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param1, LobbyStyleAndMessageResources.field_e);
+          DisplayNameAndLobbySupport.a(param3, (byte) -76, param0, param4, param1);
         }
     }
 
@@ -515,7 +515,7 @@ class UiPanel extends StatusMessageDialogSupport {
     }
 
     final void layoutWidgetInRaster(int param0, boolean param1) {
-        gi.field_o = !param1 ? true : false;
+        ClientRuntimeState.field_o = !param1 ? true : false;
         MultiplayerRejectionOverlayState.field_e = !param1 ? true : false;
         this.layoutWidgetTree(param0 ^ 1074455266, param0, 0, SoftwareRasterizer.field_j, true, SoftwareRasterizer.field_e);
     }
@@ -702,7 +702,7 @@ class UiPanel extends StatusMessageDialogSupport {
         if (QuickChatPhraseDefinition.field_v == 0) {
           this.field_xb = 0;
         }
-        stackIn_35_1 = (!gi.field_o) && (SoftwareRasterizer.field_d <= PacketBuffer.field_n) && (PacketBuffer.field_n < SoftwareRasterizer.field_i) && (gb.field_d >= SoftwareRasterizer.field_f) && (SoftwareRasterizer.field_c > gb.field_d);
+        stackIn_35_1 = (!ClientRuntimeState.field_o) && (SoftwareRasterizer.field_d <= PacketBuffer.field_n) && (PacketBuffer.field_n < SoftwareRasterizer.field_i) && (MenuProjectionAndPointerState.field_d >= SoftwareRasterizer.field_f) && (SoftwareRasterizer.field_c > MenuProjectionAndPointerState.field_d);
         this.field_G = stackIn_35_1;
         stackIn_40_1 = (this.field_G) && (QuickChatPhraseDefinition.field_v == this.field_xb) && (param4);
         this.field_pb = stackIn_40_1;
@@ -717,12 +717,12 @@ class UiPanel extends StatusMessageDialogSupport {
           MultiplayerRejectionOverlayState.field_e = true;
         }
         if (this.field_G) {
-          gi.field_o = true;
+          ClientRuntimeState.field_o = true;
         }
         SoftwareRasterizer.setClip(var8, var9, var10, var11);
         if (this.field_xb != 0 &&
           this.field_X) {
-          this.field_N = gb.field_d - this.field_fb - param1;
+          this.field_N = MenuProjectionAndPointerState.field_d - this.field_fb - param1;
           this.field_wb = -this.field_ub + (PacketBuffer.field_n - param2);
           if (this.field_wb < 0) {
             this.field_wb = 0;

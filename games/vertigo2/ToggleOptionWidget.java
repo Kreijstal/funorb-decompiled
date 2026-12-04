@@ -11,7 +11,7 @@ final class ToggleOptionWidget extends UiPanel {
         this(param0, param1.field_Hb, param1.field_Jb, param2);
     }
 
-    final int c(int param0, int param1) {
+    final int measureToggleOptionWidth(int param0, int param1) {
         if (param1 == 0) {
           return param0 + this.field_Hb.measurePreferredWidth(-21391) + this.field_Jb.measurePreferredWidth(-21391);
         }
@@ -47,7 +47,7 @@ final class ToggleOptionWidget extends UiPanel {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void setToggleOptionBounds(int param0, int param1, int param2, int param3, int param4, int param5) {
         if (param3 > -6) {
           return;
         }
@@ -74,15 +74,15 @@ final class ToggleOptionWidget extends UiPanel {
           BirthDateValidator.field_l.closeDialog((byte) 93);
         }
         String var1 = AnimationSkeleton.getSuggestedLoginName(0);
-        eb.field_d = new LoginPanel(var1, (String) null, true, false, false);
+        LoginDialogState.field_d = new LoginPanel(var1, (String) null, true, false, false);
         AccountServiceResult.field_e.showDialog(SpectatorOverlayResources.field_b, 0);
         if (param0 == -14284) {
-          SpectatorOverlayResources.field_b.replaceContent(false, eb.field_d);
+          SpectatorOverlayResources.field_b.replaceContent(false, LoginDialogState.field_d);
           SpectatorOverlayResources.field_b.finishResize((byte) -23);
           return;
         }
         ToggleOptionWidget.k(8);
-        SpectatorOverlayResources.field_b.replaceContent(false, eb.field_d);
+        SpectatorOverlayResources.field_b.replaceContent(false, LoginDialogState.field_d);
         SpectatorOverlayResources.field_b.finishResize((byte) -23);
     }
 

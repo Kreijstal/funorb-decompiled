@@ -63,7 +63,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
         return var11;
     }
 
-    private final void a(int param0, byte param1) {
+    private final void loadGradientPreset(int param0, byte param1) {
         int var3;
         int var4;
         var4 = Vertigo2.field_L ? 1 : 0;
@@ -274,7 +274,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
 
     final void finishTextureConfiguration(int param0) {
         if (this.field_A == null) {
-          this.a(1, (byte) 59);
+          this.loadGradientPreset(1, (byte) 59);
           if (param0 > -98) {
             field_E = (PlayerState[]) null;
             this.g(2);
@@ -329,7 +329,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
                 this.field_A[var5][3] = param2.readUnsignedByte(-11) << 4;
               }
             } else {
-              this.a(var4_int, (byte) 59);
+              this.loadGradientPreset(var4_int, (byte) 59);
             }
           }
           if (param0 == 110) {
@@ -535,7 +535,7 @@ final class ColorGradientTextureFilter extends TextureOperator {
           if (var3_int > 12) {
             return false;
           }
-          var4 = rc.a(param0, 320);
+          var4 = PlayerNameAndMenuSupport.normalizePlayerName(param0, 320);
           if (var4 != null &&
             var4.length() >= 1) {
             if (!TextureDrawingPrimitive.isAccountNameSeparator(var4.charAt(param1), -96) &&

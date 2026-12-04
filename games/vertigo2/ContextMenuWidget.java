@@ -19,7 +19,7 @@ final class ContextMenuWidget extends UiPanel {
     static QuickChatParameterType field_Lb;
     static IntrusiveDeque field_Rb;
     private int field_Hb;
-    private nk[] field_Wb;
+    private IconLabelWidget[] field_Wb;
 
     final static void a(byte param0) {
         if (BrickPatternTextureFilter.field_B != 0) {
@@ -34,7 +34,7 @@ final class ContextMenuWidget extends UiPanel {
         super(0L, param0);
         this.field_Mb = new int[256];
         this.field_Ib = -2;
-        this.field_Wb = new nk[256];
+        this.field_Wb = new IconLabelWidget[256];
         try {
           this.field_Qb = param6;
           this.field_Xb = param4;
@@ -60,7 +60,7 @@ final class ContextMenuWidget extends UiPanel {
         int var8Lifetime1;
         var11 = Vertigo2.field_L ? 1 : 0;
         if (this.field_Tb == 0) {
-          this.field_Wb[this.field_Tb] = new nk(0L, (UiPanel) null, (UiPanel) null, this.field_Nb, (Sprite) null, CachedArchiveSource.field_y);
+          this.field_Wb[this.field_Tb] = new IconLabelWidget(0L, (UiPanel) null, (UiPanel) null, this.field_Nb, (Sprite) null, CachedArchiveSource.field_y);
           this.field_Wb[this.field_Tb].field_ab = 1;
           this.addChildWidget(this.field_Wb[this.field_Tb], 125);
           this.field_Mb[this.field_Tb] = -1;
@@ -179,7 +179,7 @@ final class ContextMenuWidget extends UiPanel {
 
     final void addMenuActionWithIcon(String param0, Sprite param1, int param2, int param3) {
         try {
-          this.field_Wb[this.field_Tb] = new nk(0L, (UiPanel) null, (UiPanel) null, this.field_Sb, param1, param0);
+          this.field_Wb[this.field_Tb] = new IconLabelWidget(0L, (UiPanel) null, (UiPanel) null, this.field_Sb, param1, param0);
           if (param3 >= -48) {
             field_Vb = (String) null;
           }
@@ -268,7 +268,7 @@ final class ContextMenuWidget extends UiPanel {
 
     final void addTextMenuAction(String param0, int param1, int param2) {
         try {
-          this.field_Wb[this.field_Tb] = new nk((long)param2, (UiPanel) null, (UiPanel) null, this.field_Sb, (Sprite) null, param0);
+          this.field_Wb[this.field_Tb] = new IconLabelWidget((long)param2, (UiPanel) null, (UiPanel) null, this.field_Sb, (Sprite) null, param0);
           this.field_Wb[this.field_Tb].field_Q = this.field_Pb;
           this.field_Wb[this.field_Tb].field_jb = true;
           this.field_Wb[this.field_Tb].field_ab = 1;

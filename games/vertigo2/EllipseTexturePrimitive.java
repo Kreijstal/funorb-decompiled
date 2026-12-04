@@ -32,7 +32,7 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
           var5 = param0 * this.field_l >> 12;
           var6 = param2 * this.field_m >> 12;
           var7 = param2 * this.field_o >> 12;
-          eh.a(var4, var7, var6, this.field_a, 16711680, this.field_f, this.field_g, var5);
+          FixedPointTrigAndRasterSupport.a(var4, var7, var6, this.field_a, 16711680, this.field_f, this.field_g, var5);
           return;
         }
     }

@@ -179,7 +179,7 @@ final class StripePatternTextureFilter extends TextureOperator {
           var3_int = param0.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = rc.a(param0, 320);
+            var4 = PlayerNameAndMenuSupport.normalizePlayerName(param0, 320);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!TextureDrawingPrimitive.isAccountNameSeparator(var4.charAt(0), -96) &&
@@ -273,7 +273,7 @@ final class StripePatternTextureFilter extends TextureOperator {
           var1 = CheckboxSpriteStyle.field_a;
           synchronized (var1) {
             HighscoreAndChatSupport.field_a = HighscoreAndChatSupport.field_a + 1;
-            MusicPatchPcmStream.field_B = ah.field_l;
+            MusicPatchPcmStream.field_B = LocalizedGameText.field_l;
             if (StatusMessageDialogSupport.field_w < 0) {
               var5 = 0;
               var2 = var5;
@@ -293,7 +293,7 @@ final class StripePatternTextureFilter extends TextureOperator {
                 UiPanel.field_eb[~var2] = false;
               }
             }
-            ah.field_l = TextLayout.field_e;
+            LocalizedGameText.field_l = TextLayout.field_e;
           }
           if (param0 <= 97) {
             field_F = (String[]) null;

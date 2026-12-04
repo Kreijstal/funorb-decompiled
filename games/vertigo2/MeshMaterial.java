@@ -17,8 +17,8 @@ final class MeshMaterial {
         field_b = null;
     }
 
-    final static void a(LobbyRoom param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7) {
-        nk[][] stackIn_32_0 = null;
+    final static void searchAllowedGameOptionCombinations(LobbyRoom param0, int param1, int param2, int param3, int param4, int param5, int param6, boolean param7) {
+        IconLabelWidget[][] stackIn_32_0 = null;
         int stackIn_33_1 = 0;
         int stackIn_52_0 = 0;
         int stackIn_67_0 = 0;
@@ -27,7 +27,7 @@ final class MeshMaterial {
         StringBuilder stackIn_98_1 = null;
         String stackIn_99_2 = null;
         RuntimeException decompiledCaughtException = null;
-        nk[] var8 = null;
+        IconLabelWidget[] var8 = null;
         int var8_int = 0;
         RuntimeException var8_ref = null;
         int var9 = 0;
@@ -35,13 +35,13 @@ final class MeshMaterial {
         int[] var10_ref_int__ = null;
         int var11 = 0;
         int var12 = 0;
-        nk var13 = null;
+        IconLabelWidget var13 = null;
         int var13_int = 0;
         int var14 = 0;
         int var15 = 0;
-        nk[] var16 = null;
+        IconLabelWidget[] var16 = null;
         int[] var17 = null;
-        nk[] var18 = null;
+        IconLabelWidget[] var18 = null;
         int[] var19 = null;
         int var10Lifetime1;
         int var13_intLifetime1;
@@ -82,7 +82,7 @@ final class MeshMaterial {
                         ColorImageRowEntry.field_t[var13_int] = true;
                       }
                     } else {
-                      ng.field_a = true;
+                      MeshMaterialDecoder.field_a = true;
                     }
                   }
                   break scanLoop1;
@@ -90,7 +90,7 @@ final class MeshMaterial {
                 var13_intLifetime1 = var19[var12];
                 var14 = var10_ref_int__[var12 + 1];
                 if (var13_intLifetime1 == -1) {
-                  if (rc.field_a[param6] != var14) {
+                  if (PlayerNameAndMenuSupport.field_a[param6] != var14) {
                     break scanLoop1;
                   }
                 } else {
@@ -129,7 +129,7 @@ final class MeshMaterial {
             var9 = 1;
             if (param7) {
               if (param4 == -1) {
-                for (var10 = 0; var10 < rc.field_a.length; var10++) {
+                for (var10 = 0; var10 < PlayerNameAndMenuSupport.field_a.length; var10++) {
                   if ((WeightedCacheEntry.field_w[var10 / 8] & 1 << (var10 & 7)) != 0) {
                     var9 = 0;
                     decompiledFrameCompleted0 = false;
@@ -156,7 +156,7 @@ final class MeshMaterial {
               if (-1 != param4) {
                 stackIn_52_0 = -1 + var18.length;
               } else {
-                stackIn_52_0 = rc.field_a.length;
+                stackIn_52_0 = PlayerNameAndMenuSupport.field_a.length;
               }
               if (stackIn_52_0 <= var11) {
                 if (var10Lifetime1 != 0) {
@@ -168,7 +168,7 @@ final class MeshMaterial {
                   } else {
                     param6 = var11;
                   }
-                  MeshMaterial.a(param0, param1, 20473, param3, param4 + 1, param5, param6, param7);
+                  MeshMaterial.searchAllowedGameOptionCombinations(param0, param1, 20473, param3, param4 + 1, param5, param6, param7);
                   if (BezierTexturePrimitive.field_r) {
                     return;
                   }
@@ -181,7 +181,7 @@ final class MeshMaterial {
                 param6 = var11;
               }
               if (param4 == -1 &&
-                rc.field_a.length == 1) {
+                PlayerNameAndMenuSupport.field_a.length == 1) {
                 var12 = 1;
               } else {
                 var13 = var8[var11 + 1];
@@ -198,7 +198,7 @@ final class MeshMaterial {
                   var12 = stackIn_76_0;
                 } else {
                   if (param4 == -1) {
-                    stackIn_67_0 = (rc.field_a[var11] != BezierTexturePrimitive.field_j.field_uc) ? 0 : 1;
+                    stackIn_67_0 = (PlayerNameAndMenuSupport.field_a[var11] != BezierTexturePrimitive.field_j.field_uc) ? 0 : 1;
                   } else {
                     stackIn_67_0 = (var11 != (255 & BezierTexturePrimitive.field_j.field_fc[param4])) ? 0 : 1;
                   }
@@ -206,7 +206,7 @@ final class MeshMaterial {
                 }
               }
               if (var12 != 0) {
-                MeshMaterial.a(param0, param1, param2 ^ 0, param3, 1 + param4, param5, param6, param7);
+                MeshMaterial.searchAllowedGameOptionCombinations(param0, param1, param2 ^ 0, param3, 1 + param4, param5, param6, param7);
                 var10Lifetime1 = 1;
               }
               if (BezierTexturePrimitive.field_r) {

@@ -51,7 +51,7 @@ final class InvertTextureFilter extends TextureOperator {
           AccountRegistrationPanel.field_J.clear(0);
           GameShell.field_l = new SecondaryNodeHashTable(param7);
           ValidatedTextField.field_Q = 0;
-          rp.field_a = -1;
+          SpriteTextureMeshRenderer.field_a = -1;
           ColorImageRowCache.field_j = 0;
           EmailLocalPartValidation.field_w = -1;
           if (param4.field_M == null) {

@@ -31,21 +31,21 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           var4 = this.field_h.getYear(false);
           var5 = OutgoingPlayerInputQueue.getCurrentYear(false);
           if (var4 < 1890) {
-            stackIn_6_0 = ir.field_a;
+            stackIn_6_0 = PacketDelayAndLobbyResources.field_a;
             return stackIn_6_0;
           }
           if (var5 - 3 < var4) {
-            stackIn_10_0 = ir.field_a;
+            stackIn_10_0 = PacketDelayAndLobbyResources.field_a;
             return stackIn_10_0;
           }
           if (!BitmapFontAndDateSupport.isValidDayOfMonth(-4151, var3, var2_int, var4)) {
-            stackIn_13_0 = ir.field_a;
+            stackIn_13_0 = PacketDelayAndLobbyResources.field_a;
             return stackIn_13_0;
           }
         } catch (java.lang.NumberFormatException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = (NumberFormatException) (Object) decompiledCaughtException;
-          return ir.field_a;
+          return PacketDelayAndLobbyResources.field_a;
         }
         return GuestPlayConfirmationForm.field_G;
     }

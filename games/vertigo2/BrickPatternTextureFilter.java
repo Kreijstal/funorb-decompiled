@@ -128,7 +128,7 @@ final class BrickPatternTextureFilter extends TextureOperator {
         for (var5 = 0; var5 < this.field_R; var5++) {
           if (var5 > 0) {
             var6 = this.field_F;
-            var7 = (-2048 + mj.nextBoundedRandomInt(-119, var11, 4096)) * this.field_y >> 12;
+            var7 = (-2048 + LobbyInitializationAndMath.nextBoundedRandomInt(-119, var11, 4096)) * this.field_y >> 12;
             var6 = var6 + (var7 * var4 >> 12);
             this.field_M[var5] = this.field_M[-1 + var5] + var6;
           }
@@ -136,11 +136,11 @@ final class BrickPatternTextureFilter extends TextureOperator {
           for (var6Lifetime1 = 0; this.field_C > var6Lifetime1; var6Lifetime1++) {
             if (var6Lifetime1 > 0) {
               var7Lifetime1 = this.field_G;
-              var8 = (-2048 + mj.nextBoundedRandomInt(-104, var11, 4096)) * this.field_N >> 12;
+              var8 = (-2048 + LobbyInitializationAndMath.nextBoundedRandomInt(-104, var11, 4096)) * this.field_N >> 12;
               var7Lifetime1 = var7Lifetime1 + (var3 * var8 >> 12);
               this.field_O[var5][var6Lifetime1] = this.field_O[var5][-1 + var6Lifetime1] + var7Lifetime1;
             }
-            this.field_P[var5][var6Lifetime1] = this.field_Q <= 0 ? 4096 : -mj.nextBoundedRandomInt(-105, var10, this.field_Q) + 4096;
+            this.field_P[var5][var6Lifetime1] = this.field_Q <= 0 ? 4096 : -LobbyInitializationAndMath.nextBoundedRandomInt(-105, var10, this.field_Q) + 4096;
           }
           this.field_O[var5][this.field_C] = 4096;
         }
@@ -295,8 +295,8 @@ final class BrickPatternTextureFilter extends TextureOperator {
         return var3;
     }
 
-    final static be a(int param0, int param1, int param2, int param3) {
-        be var4 = new be();
+    final static PendingIntegerArrayRequest a(int param0, int param1, int param2, int param3) {
+        PendingIntegerArrayRequest var4 = new PendingIntegerArrayRequest();
         int var5 = 59 / ((param0 - 51) / 44);
         var4.field_o = new int[param3];
         var4.field_r = param2;

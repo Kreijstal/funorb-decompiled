@@ -29,7 +29,7 @@ abstract class SpriteState extends DualLinkNode {
           return false;
         }
         if (ResizableModalDialog.field_V) {
-          if (vj.field_h) {
+          if (DisplayNameSuggestionSupport.field_h) {
             return true;
           }
           return QuickChatMenuBuilder.isGuestMode(49) ? true : false;

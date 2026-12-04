@@ -11,9 +11,9 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
     private FixedCapacityNodeCache field_n;
     static IntrusiveDeque field_p;
 
-    final static void a(boolean param0, MidiPcmStream param1, int param2, PlatformTaskDispatcher param3, int param4, java.awt.Component param5) {
+    final static void initializeGameAudio(boolean param0, MidiPcmStream param1, int param2, PlatformTaskDispatcher param3, int param4, java.awt.Component param5) {
         try {
-          QuickChatPhraseArchive.a(param2, param4, param5, param2, param0, param4 + 17222, param1, param3);
+          QuickChatPhraseArchive.initializeGameAudioOutputs(param2, param4, param5, param2, param0, param4 + 17222, param1, param3);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "nr.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }

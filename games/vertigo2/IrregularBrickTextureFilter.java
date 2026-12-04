@@ -333,8 +333,8 @@ final class IrregularBrickTextureFilter extends TextureOperator {
           var20 = var47;
           var21 = new Random((long)this.field_E);
           while (true) {
-            var23 = mj.nextBoundedRandomInt(-128, var21, var15 - var14) + var14;
-            var24 = var16 + mj.nextBoundedRandomInt(-103, var21, -var16 + var17);
+            var23 = LobbyInitializationAndMath.nextBoundedRandomInt(-128, var21, var15 - var14) + var14;
+            var24 = var16 + LobbyInitializationAndMath.nextBoundedRandomInt(-103, var21, -var16 + var17);
             var25 = var23 + var8;
             if (var25 > StripedProgressWidget.field_M) {
               var23 = StripedProgressWidget.field_M - var8;
@@ -440,7 +440,7 @@ final class IrregularBrickTextureFilter extends TextureOperator {
             var12 = var13;
             var13 = 0;
             var7 = var6;
-            var6 = mj.nextBoundedRandomInt(-102, var21, StripedProgressWidget.field_M);
+            var6 = LobbyInitializationAndMath.nextBoundedRandomInt(-102, var21, StripedProgressWidget.field_M);
             var5 = -var7 + var6;
             var8 = 0;
             var28Lifetime1 = var5;
@@ -530,7 +530,7 @@ final class IrregularBrickTextureFilter extends TextureOperator {
             return;
           }
           if (this.field_J > 0) {
-            stackIn_6_0 = -mj.nextBoundedRandomInt(-121, param2, this.field_J) + 4096;
+            stackIn_6_0 = -LobbyInitializationAndMath.nextBoundedRandomInt(-121, param2, this.field_J) + 4096;
           } else {
             stackIn_6_0 = 4096;
           }
@@ -540,7 +540,7 @@ final class IrregularBrickTextureFilter extends TextureOperator {
           if (0 >= var9) {
             stackIn_9_1 = 0;
           } else {
-            stackIn_9_1 = mj.nextBoundedRandomInt(-104, param2, var9);
+            stackIn_9_1 = LobbyInitializationAndMath.nextBoundedRandomInt(-104, param2, var9);
           }
           var10 = stackIn_8_0 - stackIn_9_1;
           if (param6 >= StripedProgressWidget.field_M) {

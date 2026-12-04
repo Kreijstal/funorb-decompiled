@@ -45,7 +45,7 @@ final class QuickChatMenuBuilder {
           var9 = 49;
           try {
             for (var10_int = 0; var10_int < var5_int; var10_int++) {
-              var11 = wm.field_k.getQuickChatPhrase(1, param3[var10_int]);
+              var11 = KeyboardAndQuickChatResources.field_k.getQuickChatPhrase(1, param3[var10_int]);
               var6[var10_int] = var11.formatPhraseTemplate(33);
               var9 = (char)(var9 + 1);
               var7[var10_int] = (char)var9;

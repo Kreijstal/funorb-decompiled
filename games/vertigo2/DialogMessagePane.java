@@ -209,7 +209,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
             this.field_N = 47;
           }
           var4 = new InteractiveWidget(param0, param1);
-          var4.listener = (WidgetListener) ((Object) new vo());
+          var4.listener = (WidgetListener) ((Object) new ThreeSliceButtonStyle());
           var5 = -2 + this.height;
           this.setBounds(false, 0, 0, this.height + 34, this.width);
           var4.setBounds(false, 7, var5, 30, -14 + this.width);

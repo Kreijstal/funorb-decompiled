@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ChatPacketAndOverlaySupport extends wm {
+final class ChatPacketAndOverlaySupport extends KeyboardAndQuickChatResources {
     static LevelRenderer field_l;
     static int[] field_o;
     static int field_n;

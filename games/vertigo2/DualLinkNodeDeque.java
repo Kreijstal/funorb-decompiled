@@ -117,7 +117,7 @@ final class DualLinkNodeDeque {
           if (TextureMaterialProperties.field_g == 2 &&
             ToggleOptionWidget.field_Kb != null) {
             var3 = (CharSequence) ((Object) param1);
-            if (!ToggleOptionWidget.field_Kb.equals(rc.a(var3, 320))) {
+            if (!ToggleOptionWidget.field_Kb.equals(PlayerNameAndMenuSupport.normalizePlayerName(var3, 320))) {
               return false;
             }
             return true;

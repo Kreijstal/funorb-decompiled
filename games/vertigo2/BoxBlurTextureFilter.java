@@ -210,7 +210,7 @@ final class BoxBlurTextureFilter extends TextureOperator {
         try {
           IsaacCipher.field_i.resetTiming(-1);
           for (var1_int = 0; var1_int < 32; var1_int++) {
-            l.field_b[var1_int] = 0L;
+            ScrollableListLayout.field_b[var1_int] = 0L;
           }
           var1_intLifetime1 = -12 % ((28 - param0) / 55);
           for (var2 = 0; 32 > var2; var2++) {
@@ -234,7 +234,7 @@ final class BoxBlurTextureFilter extends TextureOperator {
         GameOverlayResources.field_b = param2;
         TextureMaterialProperties.field_g = 2;
         CharSequence var5 = (CharSequence) ((Object) param2);
-        ToggleOptionWidget.field_Kb = rc.a(var5, 320);
+        ToggleOptionWidget.field_Kb = PlayerNameAndMenuSupport.normalizePlayerName(var5, 320);
         MouseWheelInput.field_a = true;
         if (param0 <= 14) {
           return;

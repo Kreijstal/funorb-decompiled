@@ -147,7 +147,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
         int var4;
         int var4Lifetime1;
         LevelRenderer.field_n = param3;
-        vl.field_c = 0;
+        HighscoreSummaryRow.field_c = 0;
         RegistrationAgreementPane.field_O = param2;
         if (MusicPatch.hasSelectedMenuIndex(LevelRenderer.field_n, (byte) -94)) {
           var4 = 0;
@@ -267,7 +267,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
               var9 = (2 + LobbyTabLayout.field_c.field_Fb) / 2;
               GameMenuScreen.field_f.setBoundsAndResetScroll(93, var9 - 2, 40, LobbyTabLayout.field_c.field_db - 40, 0);
               if (BezierTexturePrimitive.field_j.field_uc > BezierTexturePrimitive.field_j.field_Qb) {
-                GameMenuScreen.field_f.field_S = eh.field_g.toUpperCase();
+                GameMenuScreen.field_f.field_S = FixedPointTrigAndRasterSupport.field_g.toUpperCase();
                 GameMenuScreen.field_f.field_lb = true;
                 if (var19 != 0) {
                   GameMenuScreen.field_f.field_S = ProgressDialog.field_db.toUpperCase();
@@ -401,7 +401,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
               boolean decompiledFrameCompleted0 = true;
               boolean decompiledFrameRemainder2 = true;
               if ((var10 >= 2) &&
-                (decompiledFrameRemainder3 = (sf.field_f != null ||
+                (decompiledFrameRemainder3 = (MedalTimeAndNameStatus.field_f != null ||
                 ConstantColorTextureFilter.field_D != null ||
                 SectorCacheStore.field_e != null ||
                 null != MouseWheelInput.field_b))) {
@@ -415,9 +415,9 @@ final class MaskBlendTextureFilter extends TextureOperator {
                 while (!(decompiledNaturalLoopExit0 = (!(var16 < BrickPatternTextureFilter.field_A)))) {
                   var17_int = 255 & BezierTexturePrimitive.field_j.field_fc[var16];
                   if (var19 == 0) {
-                    if (sf.field_f != null &&
-                      sf.field_f[var16] != null &&
-                      sf.field_f[var16][var17_int]) {
+                    if (MedalTimeAndNameStatus.field_f != null &&
+                      MedalTimeAndNameStatus.field_f[var16] != null &&
+                      MedalTimeAndNameStatus.field_f[var16][var17_int]) {
                       var11_int = 1;
                     }
                     if (null != ConstantColorTextureFilter.field_D &&
@@ -454,7 +454,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
                 if (decompiledNaturalLoopExit0) {
                   var16 = 0;
                 }
-                var17 = vd.field_d.field_Nb.field_M;
+                var17 = RoomPlayerListAndSpriteSupport.field_d.field_Nb.field_M;
                 var18_ref = (LobbyPlayerRow) (var17.beginBackward((byte) 100));
                 scanLoop3: while (true) {
                   boolean decompiledFrameRemainder0 = true;
@@ -532,7 +532,7 @@ final class MaskBlendTextureFilter extends TextureOperator {
                   OutgoingPlayerInputQueue.field_g.field_lb = false;
                   if (OutgoingPlayerInputQueue.field_g.field_G) {
                     if (IterableNodeHashTable.field_e.field_b.field_Kb != 0) {
-                      NumericDateInputWidget.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{RotationQuaternion.field_k}, pb.field_e, param3 ^ -117);
+                      NumericDateInputWidget.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{RotationQuaternion.field_k}, MeshRasterAndLobbyResources.field_e, param3 ^ -117);
                       if (var19 != 0) {
                         NumericDateInputWidget.field_S = BoxBlurTextureFilter.field_y;
                       }

@@ -23,7 +23,7 @@ final class NanoFrameTimer extends FrameTimer {
             field_k = -9;
           }
           if (SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param1, param0, param2)) {
-            return vd.createRgbSpritesFromDecodedSheet((byte) 76);
+            return RoomPlayerListAndSpriteSupport.createRgbSpritesFromDecodedSheet((byte) 76);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

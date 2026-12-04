@@ -26,7 +26,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         if (param0 != 2) {
           return (UiPanel) null;
         }
-        return vd.field_d.field_Nb;
+        return RoomPlayerListAndSpriteSupport.field_d.field_Nb;
     }
 
     final static int a(byte param0, int param1, int param2, int param3) {

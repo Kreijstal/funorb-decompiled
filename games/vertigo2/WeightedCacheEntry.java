@@ -75,7 +75,7 @@ abstract class WeightedCacheEntry extends DualLinkNode {
           if (GrayscaleTintTextureFilter.field_E == -1 &&
             RotationQuaternion.field_c == -1) {
             GrayscaleTintTextureFilter.field_E = PacketBuffer.field_n;
-            RotationQuaternion.field_c = gb.field_d;
+            RotationQuaternion.field_c = MenuProjectionAndPointerState.field_d;
           }
           boolean decompiledFrameRemainder0 = true;
           if (param0 != null) {
@@ -114,19 +114,19 @@ abstract class WeightedCacheEntry extends DualLinkNode {
             } else {
               MusicPatchEnvelope.field_o = false;
             }
-            hn.field_n = GrayscaleTintTextureFilter.field_E;
+            PendingConnectionRequest.field_n = GrayscaleTintTextureFilter.field_E;
             ContentTransitionDialog.field_db = RotationQuaternion.field_c;
           }
           PlayerContextMenuResources.field_a = param0;
           if (!MusicPatchEnvelope.field_o &&
             TextureFilterFactory.field_b < ProxySocketConnector.field_h &&
             PlayerState.field_s) {
-            hn.field_n = GrayscaleTintTextureFilter.field_E;
+            PendingConnectionRequest.field_n = GrayscaleTintTextureFilter.field_E;
             TextureFilterFactory.field_b = 0;
             ContentTransitionDialog.field_db = RotationQuaternion.field_c;
           }
           if (MusicPatchEnvelope.field_o &&
-            TextureFilterFactory.field_b == td.field_g) {
+            TextureFilterFactory.field_b == DialWidgetStyle.field_g) {
             MusicPatchEnvelope.field_o = false;
             TextureFilterFactory.field_b = 0;
           }

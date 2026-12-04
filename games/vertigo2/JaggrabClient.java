@@ -186,21 +186,21 @@ final class JaggrabClient implements Runnable {
         field_f = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void sortMatchResultBreakdowns(int param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
         var3 = Vertigo2.field_L ? 1 : 0;
         try {
-          ProgressMessageDialog.a(BlastEffectRenderer.field_i, 811497217, param0, QuickChatPhraseDefinition.field_x, FrameTimer.field_b, 0, true);
+          ProgressMessageDialog.sortRankingRowIndices(BlastEffectRenderer.field_i, 811497217, param0, QuickChatPhraseDefinition.field_x, FrameTimer.field_b, 0, true);
           if (param1 != 2) {
             field_f = (Model[]) null;
           }
           for (var2_int = 0; BlastEffectRenderer.field_i > var2_int; var2_int++) {
             DropTargetWidgetContainer.field_I[var2_int + param0] = var2_int;
           }
-          ProgressMessageDialog.a(BlastEffectRenderer.field_i + param0, 811497217, param0 + param0, RangeMaskTextureFilter.field_y, SoundCache.field_d, param0, false);
+          ProgressMessageDialog.sortRankingRowIndices(BlastEffectRenderer.field_i + param0, 811497217, param0 + param0, RangeMaskTextureFilter.field_y, SoundCache.field_d, param0, false);
           if (BlastEffectRenderer.field_i <= param0) {
             return;
           }

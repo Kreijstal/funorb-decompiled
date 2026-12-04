@@ -52,14 +52,14 @@ final class ChatHistoryAndClientUi {
         if (!param9) {
           TextFieldStyle.field_w = (DraggableWidgetContainer.field_G - 640) / 2;
         } else {
-          TextFieldStyle.field_w = on.field_c;
+          TextFieldStyle.field_w = LobbyThemeAndLeaderboardSupport.field_c;
         }
         ColorImageRowEntry.b(param9, -127);
         if (ArchiveRequest.field_y > 0) {
           ClientException.a(0, param5, param9, param3);
         }
         if (param8 != -66) {
-          ChatHistoryAndClientUi.a((byte) -46, -104);
+          ChatHistoryAndClientUi.resendPendingValueRequests((byte) -46, -104);
         }
         ColorImageRowCache.field_f.field_R = RichTextWidget.field_N.field_R;
         ColorImageRowCache.field_f.field_O = 1;
@@ -72,23 +72,23 @@ final class ChatHistoryAndClientUi {
         if (BufferedRandomAccessFile.field_g &&
           BezierTexturePrimitive.field_j.field_Qb >= BezierTexturePrimitive.field_j.field_uc) {
           BufferedRandomAccessFile.field_j.field_lb = false;
-          ja.field_f.field_Lb.field_S = ProgressDialog.field_db;
-          DelegatingCanvas.a(0, ja.field_f.field_Nb);
+          LobbyTabAndPlayerListState.field_f.field_Lb.field_S = ProgressDialog.field_db;
+          DelegatingCanvas.a(0, LobbyTabAndPlayerListState.field_f.field_Nb);
         } else {
           BufferedRandomAccessFile.field_j.field_lb = true;
-          ja.field_f.field_Lb.field_S = null;
-          ClientException.a((byte) -86, ja.field_f, param1, param6, param5);
+          LobbyTabAndPlayerListState.field_f.field_Lb.field_S = null;
+          ClientException.a((byte) -86, LobbyTabAndPlayerListState.field_f, param1, param6, param5);
         }
         QuickChatCategoryArchive.a(param7, param2, param5, param1, param4, param6, 0);
-        ClientException.a((byte) -121, vd.field_d, param1, param6, param5);
+        ClientException.a((byte) -121, RoomPlayerListAndSpriteSupport.field_d, param1, param6, param5);
         WeightedObjectCache.field_d = WeightedObjectCache.field_d + 1;
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendPendingValueRequests(byte param0, int param1) {
         int var3 = 0;
         int var4 = 0;
         LevelScoreSubmission var5 = null;
-        be var6 = null;
+        PendingIntegerArrayRequest var6 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = Vertigo2.field_L ? 1 : 0;
@@ -99,10 +99,10 @@ final class ChatHistoryAndClientUi {
             var5 = (LevelScoreSubmission) (LoginPanel.field_Q.nextBackward(113));
           }
           var3 = 52 % ((-5 - param0) / 37);
-          var6 = (be) (AnimationSkeleton.field_v.beginBackward((byte) 100));
+          var6 = (PendingIntegerArrayRequest) (AnimationSkeleton.field_v.beginBackward((byte) 100));
           while (var6 != null) {
             WavePatternTextureFilter.a(param1, (byte) 122, var6);
-            var6 = (be) (AnimationSkeleton.field_v.nextBackward(45));
+            var6 = (PendingIntegerArrayRequest) (AnimationSkeleton.field_v.nextBackward(45));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -190,7 +190,7 @@ final class ChatHistoryAndClientUi {
           if (param0 != 0) {
             field_d = (String) null;
           }
-          stackIn_3_0 = mj.decodeCp1252String(-106, param1, 0, param1.length);
+          stackIn_3_0 = LobbyInitializationAndMath.decodeCp1252String(-106, param1, 0, param1.length);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -55,7 +55,7 @@ final class Bzip2State {
             var5 = (java.applet.Applet) null;
             Bzip2State.readSavedAppletSettings((java.applet.Applet) null, (byte) 54);
           }
-          var6 = eb.field_g;
+          var6 = LoginDialogState.field_g;
           var1 = var6;
           var2 = 0;
           var3 = var6.length;

@@ -29,10 +29,10 @@ final class ControlGuideIconResources {
           }
           var5_int = 0;
           while (true) {
-            if (var5_int >= eb.field_g.length) {
+            if (var5_int >= LoginDialogState.field_g.length) {
               return;
             }
-            param2 = eb.field_g[var5_int];
+            param2 = LoginDialogState.field_g[var5_int];
             var6 = var5_int << 4;
             while (true) {
               incrementValue$0 = param2;

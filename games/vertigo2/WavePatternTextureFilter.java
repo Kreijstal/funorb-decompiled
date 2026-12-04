@@ -64,7 +64,7 @@ final class WavePatternTextureFilter extends TextureOperator {
               var7 = -var7 + 2048 << 1;
             }
           } else {
-            var7 = 4096 + eh.field_b[255 & var7 >> 4] >> 1;
+            var7 = 4096 + FixedPointTrigAndRasterSupport.field_b[255 & var7 >> 4] >> 1;
           }
           var15Lifetime1Lifetime1 = var14;
           var15Lifetime1Lifetime1[var6] = var7;
@@ -77,7 +77,7 @@ final class WavePatternTextureFilter extends TextureOperator {
         return var13;
     }
 
-    final static void a(int param0, byte param1, be param2) {
+    final static void a(int param0, byte param1, PendingIntegerArrayRequest param2) {
         BitPacketBuffer var3 = LobbyRoom.field_Wb;
         var3.writeCipheredByte(param0, 118);
         if (param1 < 116) {
@@ -96,7 +96,7 @@ final class WavePatternTextureFilter extends TextureOperator {
         int var5 = 38 % ((27 - param4) / 37);
         CanvasInputAndMusicPatchSupport.field_e = param1;
         WidgetContainer.field_D = param0;
-        ua.field_e = param3;
+        LobbyStyleAndMessageResources.field_e = param3;
         BitAndTextureDimensions.field_a = param2;
     }
 

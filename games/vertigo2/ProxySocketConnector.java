@@ -124,8 +124,8 @@ final class ProxySocketConnector extends SocketConnector {
           if (BirthDateValidator.field_l != null) {
             BirthDateValidator.field_l.closeDialog((byte) 64);
           }
-          eb.field_d = new LoginPanel(param1, param0, false, true, true);
-          SpectatorOverlayResources.field_b.replaceContent(false, eb.field_d);
+          LoginDialogState.field_d = new LoginPanel(param1, param0, false, true, true);
+          SpectatorOverlayResources.field_b.replaceContent(false, LoginDialogState.field_d);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "aj.I(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

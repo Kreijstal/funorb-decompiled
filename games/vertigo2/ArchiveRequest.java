@@ -5,7 +5,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     boolean field_u;
     boolean field_t;
     volatile boolean field_z;
-    static vl[] field_w;
+    static HighscoreSummaryRow[] field_w;
     static String field_x;
     static int field_y;
     static UiPanel field_v;
@@ -103,9 +103,9 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     static {
         int var0 = 0;
-        field_w = new vl[255];
+        field_w = new HighscoreSummaryRow[255];
         for (var0 = 0; field_w.length > var0; var0++) {
-          field_w[var0] = new vl();
+          field_w[var0] = new HighscoreSummaryRow();
         }
         field_x = "Main Menu";
     }

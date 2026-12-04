@@ -33,13 +33,13 @@ final class CachedArchiveSource extends ArchiveProvider {
         int var4 = Vertigo2.field_L ? 1 : 0;
         int var1_intLifetime1;
         try {
-          if (null == eh.field_b ||
+          if (null == FixedPointTrigAndRasterSupport.field_b ||
             null == JaggrabClient.field_b) {
             JaggrabClient.field_b = new int[256];
-            eh.field_b = new int[256];
+            FixedPointTrigAndRasterSupport.field_b = new int[256];
             for (var1_int = 0; 256 > var1_int; var1_int++) {
               var2 = 6.283185307179586 * ((double)var1_int / 255.0);
-              eh.field_b[var1_int] = (int)(4096.0 * Math.sin(var2));
+              FixedPointTrigAndRasterSupport.field_b[var1_int] = (int)(4096.0 * Math.sin(var2));
               JaggrabClient.field_b[var1_int] = (int)(Math.cos(var2) * 4096.0);
             }
           }
@@ -530,7 +530,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         return (ArchiveRequest) (var5);
     }
 
-    final static void a(Archive param0, Archive param1, int param2) {
+    final static void setSharedResourceArchives(Archive param0, Archive param1, int param2) {
         try {
           if (param2 < 115) {
             field_u = (String) null;

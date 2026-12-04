@@ -12,8 +12,8 @@ abstract class ModalDialog extends WidgetContainer {
     final static void disposeAudioOutputs(int param0) {
         if (null != MatchResultsRequest.field_r) {
           MatchResultsRequest.field_r.dispose();
-          if (null != mh.field_d) {
-            mh.field_d.dispose();
+          if (null != SpriteWidthsAndLobbySetup.field_d) {
+            SpriteWidthsAndLobbySetup.field_d.dispose();
           }
           if (param0 != 8) {
             ModalDialog.notifyAppletResize(false, 116);
@@ -21,8 +21,8 @@ abstract class ModalDialog extends WidgetContainer {
           }
           return;
         }
-        if (null != mh.field_d) {
-          mh.field_d.dispose();
+        if (null != SpriteWidthsAndLobbySetup.field_d) {
+          SpriteWidthsAndLobbySetup.field_d.dispose();
         }
         if (param0 == 8) {
           return;
@@ -163,15 +163,15 @@ abstract class ModalDialog extends WidgetContainer {
 
     final void setCenteredSize(int param0, int param1, int param2) {
         if (param0 == -1535749535) {
-          this.setBounds(false, gi.field_m - param1 >> 1, BufferedRandomAccessFile.field_h - param2 >> 1, param2, param1);
+          this.setBounds(false, ClientRuntimeState.field_m - param1 >> 1, BufferedRandomAccessFile.field_h - param2 >> 1, param2, param1);
           return;
         }
         ModalDialog.disposeAudioOutputs(-40);
-        this.setBounds(false, gi.field_m - param1 >> 1, BufferedRandomAccessFile.field_h - param2 >> 1, param2, param1);
+        this.setBounds(false, ClientRuntimeState.field_m - param1 >> 1, BufferedRandomAccessFile.field_h - param2 >> 1, param2, param1);
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + gi.field_m >> 1, -param2 + BufferedRandomAccessFile.field_h >> 1, param1, param2, (WidgetListener) null);
+        super(-param1 + ClientRuntimeState.field_m >> 1, -param2 + BufferedRandomAccessFile.field_h >> 1, param1, param2, (WidgetListener) null);
         try {
           this.field_I = false;
           this.field_H = param0;

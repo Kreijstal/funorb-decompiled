@@ -34,8 +34,8 @@ class InteractiveWidget extends UiWidget {
         RuntimeException var2 = null;
         try {
           if (0 < ArchiveRequest.field_y &&
-            ce.field_c) {
-            SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_e, td.field_c.field_C);
+            DisplayNameAndLobbySupport.field_c) {
+            SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_e, DialWidgetStyle.field_c.field_C);
             ReflectionCheckRequest.field_v.drawWidgetAtYOffset(param1, 0);
           }
           if (param0 < 47) {
@@ -46,7 +46,7 @@ class InteractiveWidget extends UiWidget {
             return;
           }
           if (BufferedRandomAccessFile.field_g) {
-            SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_e, td.field_c.field_C);
+            SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_e, DialWidgetStyle.field_c.field_C);
             PasswordValidator.field_m.drawWidgetAtYOffset(param1, 0);
           }
           return;
@@ -266,7 +266,7 @@ class InteractiveWidget extends UiWidget {
           if (var2 == 0) {
             if (null == QuickChatPhraseArchive.field_g) {
               QuickChatPhraseArchive.field_g = new SecondaryNodeHashTable(128);
-              vd.field_a = 0;
+              RoomPlayerListAndSpriteSupport.field_a = 0;
             }
             stackIn_14_0 = (1 != var1.readUnsignedByte(-11)) ? 0 : 1;
             var3_int = stackIn_14_0;
@@ -280,7 +280,7 @@ class InteractiveWidget extends UiWidget {
             }
             var6 = RotationQuaternion.findIgnoredPlayerByName(56, var4_ref_String);
             var7_ref = var1.readString(128);
-            var8 = rc.a((CharSequence) ((Object) var4_ref_String), 320);
+            var8 = PlayerNameAndMenuSupport.normalizePlayerName((CharSequence) ((Object) var4_ref_String), 320);
             if (null == var8) {
               var8 = var4_ref_String;
             }
@@ -293,10 +293,10 @@ class InteractiveWidget extends UiWidget {
             if (null == var6) {
               var6 = new SocialListPlayerRow();
               QuickChatPhraseArchive.field_g.put(var6, (long)var8.hashCode(), 98);
-              fieldTemp$1 = vd.field_a;
-              vd.field_a = vd.field_a + 1;
+              fieldTemp$1 = RoomPlayerListAndSpriteSupport.field_a;
+              RoomPlayerListAndSpriteSupport.field_a = RoomPlayerListAndSpriteSupport.field_a + 1;
               var6.field_Pb = fieldTemp$1;
-              vj.field_d.addFirst(var6, false);
+              DisplayNameSuggestionSupport.field_d.addFirst(var6, false);
             }
             var6.field_Mb = var4_ref_String;
             var6.field_Ib = var7_ref;
@@ -325,7 +325,7 @@ class InteractiveWidget extends UiWidget {
             var3 = var1.readString(128);
             ClientException.field_d = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(-11);
-            ir.a(var4, (byte) -65);
+            PacketDelayAndLobbyResources.a(var4, (byte) -65);
             return;
           }
           if (SlopeMagnitudeTextureFilter.field_A == null) {
@@ -338,16 +338,16 @@ class InteractiveWidget extends UiWidget {
           }
           var4_ref_StringLifetime1 = var1.readString(128);
           var5Lifetime1 = var1.readString(128);
-          var6Lifetime1 = vo.findFriendByName(var4_ref_StringLifetime1, 0);
+          var6Lifetime1 = ThreeSliceButtonStyle.findFriendByName(var4_ref_StringLifetime1, 0);
           if (var6Lifetime1 == null) {
-            var6Lifetime1 = vo.findFriendByName(var5Lifetime1, 0);
+            var6Lifetime1 = ThreeSliceButtonStyle.findFriendByName(var5Lifetime1, 0);
             if (null != var6Lifetime1) {
-              SlopeMagnitudeTextureFilter.field_A.put(var6Lifetime1, (long)rc.a((CharSequence) ((Object) var4_ref_StringLifetime1), 320).hashCode(), -107);
+              SlopeMagnitudeTextureFilter.field_A.put(var6Lifetime1, (long)PlayerNameAndMenuSupport.normalizePlayerName((CharSequence) ((Object) var4_ref_StringLifetime1), 320).hashCode(), -107);
             }
           }
           if (var6Lifetime1 == null) {
             var6Lifetime1 = new SocialListPlayerRow();
-            SlopeMagnitudeTextureFilter.field_A.put(var6Lifetime1, (long)rc.a((CharSequence) ((Object) var4_ref_StringLifetime1), 320).hashCode(), -111);
+            SlopeMagnitudeTextureFilter.field_A.put(var6Lifetime1, (long)PlayerNameAndMenuSupport.normalizePlayerName((CharSequence) ((Object) var4_ref_StringLifetime1), 320).hashCode(), -111);
             fieldTemp$0 = LobbyRosterAndAchievementLabels.field_b;
             LobbyRosterAndAchievementLabels.field_b = LobbyRosterAndAchievementLabels.field_b + 1;
             var6Lifetime1.field_Pb = fieldTemp$0;
@@ -492,7 +492,7 @@ class InteractiveWidget extends UiWidget {
     }
 
     InteractiveWidget(String param0, WidgetEventListener param1) {
-        this(param0, eb.field_c.field_p, param1);
+        this(param0, LoginDialogState.field_c.field_p, param1);
     }
 
     void updatePointer(byte param0, int param1, int param2, UiWidget param3) {
@@ -505,11 +505,11 @@ class InteractiveWidget extends UiWidget {
           super.updatePointer((byte) 34, param1, param2, param3);
           if (this.field_A != 0 &&
             ~QuickChatPhraseDefinition.field_v != ~this.field_A) {
-            if (this.containsPointer(0, param2, param1, PacketBuffer.field_n, gb.field_d) &&
+            if (this.containsPointer(0, param2, param1, PacketBuffer.field_n, MenuProjectionAndPointerState.field_d) &&
               QuickChatPhraseDefinition.field_v == 0) {
-              this.activateFromInput(PacketBuffer.field_n - param1, this.field_A, (byte) 117, gb.field_d - param2);
+              this.activateFromInput(PacketBuffer.field_n - param1, this.field_A, (byte) 117, MenuProjectionAndPointerState.field_d - param2);
             }
-            this.pointerReleased(param3, (byte) 46, param1, param2, PacketBuffer.field_n, gb.field_d);
+            this.pointerReleased(param3, (byte) 46, param1, param2, PacketBuffer.field_n, MenuProjectionAndPointerState.field_d);
           }
           if (param0 < 6) {
             InteractiveWidget.isAsciiAlphanumeric('ﾬ', -84);
@@ -534,7 +534,7 @@ class InteractiveWidget extends UiWidget {
         this.field_F = true;
         this.field_E = true;
         try {
-          this.listener = eb.field_c.field_q;
+          this.listener = LoginDialogState.field_c.field_q;
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "d.<init>()");
         }

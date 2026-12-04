@@ -244,7 +244,7 @@ final class ClampTextureFilter extends TextureOperator {
             if (100 <= param2 &&
               param2 <= 105) {
               var4 = args;
-              vj.updateDisplayNameSuggestions((byte) -76, var4);
+              DisplayNameSuggestionSupport.updateDisplayNameSuggestions((byte) -76, var4);
               MatchingFieldValidator.field_p = StrongCacheEntry.createAccountSuggestionsResult(param3 - 11, args);
             } else {
               MatchingFieldValidator.field_p = HashNoiseTextureFilter.createAccountErrorResult(param2, true, param1);
@@ -252,9 +252,9 @@ final class ClampTextureFilter extends TextureOperator {
           } else {
             stackIn_4_0 = -2956;
             stackIn_5_1 = !(GameOverlayResources.field_e >= 13);
-            MatchingFieldValidator.field_p = gi.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
+            MatchingFieldValidator.field_p = ClientRuntimeState.createAccountSuccessResult(stackIn_4_0, stackIn_5_1);
             var6 = (String[]) null;
-            vj.updateDisplayNameSuggestions((byte) -107, (String[]) null);
+            DisplayNameSuggestionSupport.updateDisplayNameSuggestions((byte) -107, (String[]) null);
           }
           if (param3 != 0) {
             field_B = (String) null;

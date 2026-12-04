@@ -54,7 +54,7 @@ final class WidgetAppearance {
         if (param0 != 31) {
           field_l = (String) null;
         }
-        if (ua.field_e <= param3 &&
+        if (LobbyStyleAndMessageResources.field_e <= param3 &&
           WidgetContainer.field_D >= param3) {
           param4 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4, CanvasInputAndMusicPatchSupport.field_e);
           param1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param1, CanvasInputAndMusicPatchSupport.field_e);
@@ -101,7 +101,7 @@ final class WidgetAppearance {
           }
           MouseWheelInput.field_a = false;
           if (MusicPatchNode.field_r) {
-            var5 = ah.field_k;
+            var5 = LocalizedGameText.field_k;
           } else {
             if (AudioAndDisplayState.field_b) {
               var5 = EmailLocalPartValidation.field_v;
@@ -110,7 +110,7 @@ final class WidgetAppearance {
             }
           }
           var8 = (String) null;
-          ir.setChatHeaderText((String) null, MatchSession.field_p, var5, 0, 0);
+          PacketDelayAndLobbyResources.setChatHeaderText((String) null, MatchSession.field_p, var5, 0, 0);
           LoadingProgressBar.field_a = SharedPanelAndClientSettingsResources.field_d;
           MaskBlendTextureFilter.field_z = TextureMaterialProperties.field_b;
           SharedPanelAndClientSettingsResources.field_d.field_B = ((QuickChatHelpPanel.field_Ib.field_B & 16711422) >> 1) + MatchSession.field_p - (8355711 & MatchSession.field_p >> 1);
@@ -378,7 +378,7 @@ final class WidgetAppearance {
         }
     }
 
-    final void a(StatefulWidgetRenderer param0, int param1, UiWidget param2, int param3, int param4, WidgetAppearance param5) {
+    final void applyAppearanceOverrides(StatefulWidgetRenderer param0, int param1, UiWidget param2, int param3, int param4, WidgetAppearance param5) {
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;

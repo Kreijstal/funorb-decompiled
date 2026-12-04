@@ -50,7 +50,7 @@ final class NineSliceFrame {
               if (var3 != 0) {
                 return false;
               }
-              g.a((byte) -10);
+              FaceNormal.a((byte) -10);
               return true;
             }
             if (DebouncedFieldValidator.field_f != 11) {
@@ -93,7 +93,7 @@ final class NineSliceFrame {
           if (var3 != 0) {
             return false;
           }
-          g.a((byte) -10);
+          FaceNormal.a((byte) -10);
           return true;
         }
         if (DebouncedFieldValidator.field_f == 11 &&

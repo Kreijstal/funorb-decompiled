@@ -171,7 +171,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        vo var6 = null;
+        ThreeSliceButtonStyle var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -216,7 +216,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           }
           this.field_H.listener = (WidgetListener) ((Object) new TextFieldStyle(10000536));
           this.field_O.listener = (WidgetListener) ((Object) new PasswordFieldStyle(10000536));
-          var6 = new vo();
+          var6 = new ThreeSliceButtonStyle();
           this.field_J.listener = (WidgetListener) ((Object) var6);
           if (this.field_G != null) {
             this.field_G.listener = (WidgetListener) ((Object) var6);
@@ -256,7 +256,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           var12 = dupTemp$0;
           this.addChild((byte) -107, dupTemp$0);
           this.y = this.y + (5 + ((UiWidget) ((Object) var12)).height);
-          dupTemp$1 = new LabeledWidgetContainer(10, this.y, -20 + this.width, 25, this.field_O, false, 80, 3, var7, 16777215, uc.field_c);
+          dupTemp$1 = new LabeledWidgetContainer(10, this.y, -20 + this.width, 25, this.field_O, false, 80, 3, var7, 16777215, StartupLogoLightingResources.field_c);
           var13 = dupTemp$1;
           this.addChild((byte) 83, dupTemp$1);
           this.field_J.field_v = (WidgetEventListener) (this);
@@ -347,7 +347,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
                   ArchiveRequest.h(-128);
                 } else {
                   if (this.field_R) {
-                    sg.b((byte) 81);
+                    VertexNormalAccumulator.b((byte) 81);
                   } else {
                     StrongCacheEntry.a(true);
                   }

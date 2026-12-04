@@ -59,7 +59,7 @@ final class ByteArrayPoolSupport {
         field_a = null;
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean containsNonAsciiAlphanumeric(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

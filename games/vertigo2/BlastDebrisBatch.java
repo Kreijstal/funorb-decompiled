@@ -20,7 +20,7 @@ final class BlastDebrisBatch {
         LabeledWidgetContainer.field_O = true;
         int var1 = 47 / ((3 - param0) / 46);
         BufferedSocket.showLoginPanelForSession((byte) 52, false);
-        hn.field_w = 0;
+        PendingConnectionRequest.field_w = 0;
     }
 
     final static void refreshSocialListPanels(int param0, boolean param1, int param2) {
@@ -28,7 +28,7 @@ final class BlastDebrisBatch {
         String var5_ref_String = null;
         int var5 = 0;
         int var6 = 0;
-        SocialListPlayerRow var3 = pf.a(false, param1, param2);
+        SocialListPlayerRow var3 = ContactListInput.a(false, param1, param2);
         PlayerContextMenu var4Lifetime1;
         if (var3 != null) {
           ContactNamePrompt.field_Lb.addPlayerRoomActions(0, false);
@@ -78,10 +78,10 @@ final class BlastDebrisBatch {
         int var7_int = 0;
         int var8 = 0;
         UiPanel var8_ref_cr = null;
-        nk var9 = null;
+        IconLabelWidget var9 = null;
         int var9_int = 0;
         int var10 = 0;
-        nk var10_ref_nk = null;
+        IconLabelWidget var10_ref_nk = null;
         int var12 = 0;
         int var13 = 0;
         UiPanel var14 = null;
@@ -97,7 +97,7 @@ final class BlastDebrisBatch {
           SpriteSheetLoader.b(stackIn_4_0, -127);
           IterableNodeHashTable.field_e.layoutLobbyTabsAndLists(0, 14017, AccountNameAvailabilityValidator.field_o.field_Fb, 0, -2 + (-40 + AccountNameAvailabilityValidator.field_o.field_db));
           CrossPatternTextureFilter.field_D.setBoundsAndResetScroll(param0 ^ 108, DebouncedFieldValidator.field_g.field_Fb, Archive.field_f, 0, 0);
-          stackIn_6_0 = uc.field_a;
+          stackIn_6_0 = StartupLogoLightingResources.field_a;
           stackIn_6_1 = param0 + 83;
           if (MidiPcmStream.field_S) {
             stackIn_7_2 = 40 + GrowableIntArray.field_k + 4;
@@ -106,12 +106,12 @@ final class BlastDebrisBatch {
           }
           ((UiPanel) (Object) stackIn_6_0).setBoundsAndResetScroll(stackIn_6_1, -stackIn_7_2 + DebouncedFieldValidator.field_g.field_Fb, 18, 2 + Archive.field_f, 0);
           ClampTextureFilter.field_z.setBoundsAndResetScroll(param0 + 95, GrowableIntArray.field_k + 42, 18, 2 + Archive.field_f, -40 + (-GrowableIntArray.field_k + (DebouncedFieldValidator.field_g.field_Fb - 2)));
-          vd.field_d.setScrollPaneBounds(2 + Archive.field_f + 20, 2, GrowableIntArray.field_k, -22 + (DebouncedFieldValidator.field_g.field_db - Archive.field_f), 0, DebouncedFieldValidator.field_g.field_Fb, 3124);
+          RoomPlayerListAndSpriteSupport.field_d.setScrollPaneBounds(2 + Archive.field_f + 20, 2, GrowableIntArray.field_k, -22 + (DebouncedFieldValidator.field_g.field_db - Archive.field_f), 0, DebouncedFieldValidator.field_g.field_Fb, 3124);
           DisplayNameSelectionPanel.field_G.setBoundsAndResetScroll(76, AccountNameAvailabilityValidator.field_o.field_Fb, 40, -40 + AccountNameAvailabilityValidator.field_o.field_db, param0);
           QuickChatCategoryDefinition.field_x.setBoundsAndResetScroll(76, LobbyTabLayout.field_c.field_Fb, 30, 0, 0);
           PixelCacheSlot.field_s.setBoundsAndResetScroll(108, LobbyTabLayout.field_c.field_Fb, -2 + (LobbyTabLayout.field_c.field_db - 70), 30, 0);
           var2_int = 3 + BrickPatternTextureFilter.field_A;
-          if (rc.field_a.length < 2) {
+          if (PlayerNameAndMenuSupport.field_a.length < 2) {
             var2_int--;
           }
           if (param1) {
@@ -125,11 +125,11 @@ final class BlastDebrisBatch {
           if (40 < var4) {
             var4 = 40;
           }
-          pc.field_b.setBoundsAndResetScroll(84, -5 + (-5 + PixelCacheSlot.field_s.field_Fb), var4, 5, 5);
+          SpriteOffsetsAndLobbyNotice.field_b.setBoundsAndResetScroll(84, -5 + (-5 + PixelCacheSlot.field_s.field_Fb), var4, 5, 5);
           var5 = 7 + var4;
           for (var6 = 0; 4 + BrickPatternTextureFilter.field_A > var6; var6++) {
             if ((1 != var6 ||
-              !(rc.field_a.length < 2)) && (var6 != 3 ||
+              !(PlayerNameAndMenuSupport.field_a.length < 2)) && (var6 != 3 ||
               !(ResizableModalDialog.field_O <= 1))) {
               if (!param1 &&
                 var6 == 3) {
@@ -210,7 +210,7 @@ final class BlastDebrisBatch {
           PasswordValidator.field_m.setBoundsAndResetScroll(param0 ^ 81, 360, -20 + (-124 + SoftwareRasterizer.field_j), 10, SoftwareRasterizer.field_e - 360 >> 1);
           ProceduralTextureGraph.field_x.setBoundsAndResetScroll(77, PasswordValidator.field_m.field_Fb, 24, 0, 0);
           ValidationStatusIcon.field_P.setBoundsAndResetScroll(116, PasswordValidator.field_m.field_Fb, -24 + PasswordValidator.field_m.field_db, 24, 0);
-          ValidationStatusIcon.field_P.field_Bb = vl.createGradientNineSliceFrame(ValidationStatusIcon.field_P.field_db, 3, 0, 1, 11579568, 8421504);
+          ValidationStatusIcon.field_P.field_Bb = HighscoreSummaryRow.createGradientNineSliceFrame(ValidationStatusIcon.field_P.field_db, 3, 0, 1, 11579568, 8421504);
           BufferedRandomAccessFile.field_j.setBoundsAndResetScroll(99, ValidationStatusIcon.field_P.field_Fb - 10, -2 + (ValidationStatusIcon.field_P.field_db - 34), 5, 5);
           Vertigo2.field_M.setBoundsAndResetScroll(74, 80, 24, -5 + (ValidationStatusIcon.field_P.field_db - 24), (-80 + ValidationStatusIcon.field_P.field_Fb) / 2);
           PauseMenuResources.layoutPauseMenuPanels((byte) -52);

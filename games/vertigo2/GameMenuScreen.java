@@ -40,7 +40,7 @@ final class GameMenuScreen {
               if (var5 == param0) {
                 var4 = ResignationAndConnectionState.field_c;
               } else {
-                var4 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1.field_w[var5]}, ca.field_e, param2 - 27609);
+                var4 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1.field_w[var5]}, LobbyLayoutAndPacketState.field_e, param2 - 27609);
               }
             }
           }
@@ -143,7 +143,7 @@ final class GameMenuScreen {
             }
             MaskBlendTextureFilter.requestGameMenuTransition((byte) 116, false, LevelRenderer.field_n, -1);
           }
-          this.field_a.updatePointerSelection((byte) -29, this.findMenuOptionAtPointer(31, PacketBuffer.field_n, gb.field_d), this.findMenuOptionAtPointer(121, ModalDialogHost.field_N, MultiplayerLobbyState.field_e));
+          this.field_a.updatePointerSelection((byte) -29, this.findMenuOptionAtPointer(31, PacketBuffer.field_n, MenuProjectionAndPointerState.field_d), this.findMenuOptionAtPointer(121, ModalDialogHost.field_N, MultiplayerLobbyState.field_e));
           if (this.field_a.selectedIndex != -1) {
             this.dispatchMenuOptionInput(this.field_a.selectedIndex, true, 404);
           }
@@ -184,11 +184,11 @@ final class GameMenuScreen {
               }
             } else {
               if ((this.field_b == 19)) {
-                if (!mh.field_a) {
+                if (!SpriteWidthsAndLobbySetup.field_a) {
                   LobbyRoom.field_Wb.writeCipheredByte(64, 123);
                   LobbyRoom.field_Wb.writeByte(1, 107);
                   LobbyRoom.field_Wb.writeByte(0, 101);
-                  mh.field_a = true;
+                  SpriteWidthsAndLobbySetup.field_a = true;
                 }
                 var2Lifetime1 = DiskCacheWorker.field_l;
                 for (var3 = 0; var3 < CanvasInputAndMusicPatchSupport.field_d.field_k.length; var3++) {
@@ -281,7 +281,7 @@ final class GameMenuScreen {
     private final void updateAchievementSelection(boolean param0, byte param1) {
         int var4 = 0;
         int var3 = 54 % ((param1 + 46) / 59);
-        ConfirmedEmailAvailabilityValidator.field_q = this.findAchievementAtPointer(param0, PacketBuffer.field_n, (byte) 121, gb.field_d);
+        ConfirmedEmailAvailabilityValidator.field_q = this.findAchievementAtPointer(param0, PacketBuffer.field_n, (byte) 121, MenuProjectionAndPointerState.field_d);
         if (MouseClickAndLobbyFrameState.field_c == 1) {
           var4 = this.findAchievementAtPointer(param0, ModalDialogHost.field_N, (byte) 119, MultiplayerLobbyState.field_e);
           if (WeightedCacheEntry.field_t == var4) {
@@ -327,8 +327,8 @@ final class GameMenuScreen {
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-99, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, RotationQuaternion.field_g, -20), 460, 260, 16777215, -1);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-65, true, false, -ChatPanelSetup.field_d + SocketConnector.field_c[GameKeyHandler.field_d])}, ServerReplyDispatcher.field_f, -120), 460, 280, 65280, -1);
           if (ConstantColorTextureFilter.field_B[GameKeyHandler.field_d] < ChatPanelSetup.field_d) {
-            if (ChatPanelSetup.field_d <= sf.field_e[GameKeyHandler.field_d]) {
-              if (SocketConnector.field_c[GameKeyHandler.field_d] > sf.field_e[GameKeyHandler.field_d]) {
+            if (ChatPanelSetup.field_d <= MedalTimeAndNameStatus.field_e[GameKeyHandler.field_d]) {
+              if (SocketConnector.field_c[GameKeyHandler.field_d] > MedalTimeAndNameStatus.field_e[GameKeyHandler.field_d]) {
                 ArchiveNetworkClient.field_c.drawString(OutgoingPlayerInputQueue.field_h, 180, 240, 16777215, -1);
                 ContextMenuWidget.field_Kb.drawOpaque(208, 256);
                 var2 = -24 % ((33 - param0) / 60);
@@ -347,10 +347,10 @@ final class GameMenuScreen {
               else {
                 if (SocketConnector.field_c[GameKeyHandler.field_d] <= DisplacementTextureFilter.field_E[GameKeyHandler.field_d]) {
                   ArchiveNetworkClient.field_c.drawString(HuffmanCodec.field_c, 180, 240, 16777215, -1);
-                  hh.field_a.drawOpaque(208, 256);
+                  QuickChatAndRotationSupport.field_a.drawOpaque(208, 256);
                 } else {
                   ArchiveNetworkClient.field_c.drawString(OutgoingPlayerInputQueue.field_h, 180, 240, 16777215, -1);
-                  hh.field_a.drawOpaque(208, 256);
+                  QuickChatAndRotationSupport.field_a.drawOpaque(208, 256);
                 }
               }
             }
@@ -372,9 +372,9 @@ final class GameMenuScreen {
           if (SocketConnector.field_c[GameKeyHandler.field_d] <= ConstantColorTextureFilter.field_B[GameKeyHandler.field_d]) {
             MouseWheelInput.field_c.drawOpaque(208, 256);
           } else {
-            if (sf.field_e[GameKeyHandler.field_d] < SocketConnector.field_c[GameKeyHandler.field_d]) {
+            if (MedalTimeAndNameStatus.field_e[GameKeyHandler.field_d] < SocketConnector.field_c[GameKeyHandler.field_d]) {
               if (SocketConnector.field_c[GameKeyHandler.field_d] <= DisplacementTextureFilter.field_E[GameKeyHandler.field_d]) {
-                hh.field_a.drawOpaque(208, 256);
+                QuickChatAndRotationSupport.field_a.drawOpaque(208, 256);
               }
             } else {
               ContextMenuWidget.field_Kb.drawOpaque(208, 256);
@@ -423,7 +423,7 @@ final class GameMenuScreen {
         }
         var5 = stackIn_3_0;
         if (param0 != ~(4096 & var5) ||
-          on.a((byte) -85, 0)) {
+          LobbyThemeAndLeaderboardSupport.a((byte) -85, 0)) {
           var3 -= 20;
         }
         var6 = 0;
@@ -436,12 +436,12 @@ final class GameMenuScreen {
                 break regionExit1;
               }
               if (var7 == 12 &&
-                !on.a((byte) -104, 0)) {
+                !LobbyThemeAndLeaderboardSupport.a((byte) -104, 0)) {
                 break regionExit1;
               }
               var8_ref_er = IntrusiveDequeCursor.field_b;
             } else {
-              var8_ref_er = vj.field_b[var7];
+              var8_ref_er = DisplayNameSuggestionSupport.field_b[var7];
             }
             if (WeightedCacheEntry.field_t == var7) {
               var8_ref_er.drawQuarterSizeAveraged(var3 + 4, -4 + var4);
@@ -487,7 +487,7 @@ final class GameMenuScreen {
             if (var9 == 0) {
               IntrusiveDequeCursor.field_b.draw(80, var10);
             } else {
-              ((ArgbSprite) (vj.field_b[var7Lifetime1])).draw(80, var10);
+              ((ArgbSprite) (DisplayNameSuggestionSupport.field_b[var7Lifetime1])).draw(80, var10);
             }
             var10 = var10 + (DefaultTextWidgetRenderer.field_s.field_j + var8Lifetime1);
             var11 = var10;
@@ -505,8 +505,8 @@ final class GameMenuScreen {
               var10 = var10 + var8Lifetime1;
             }
             ArchiveNetworkClient.field_c.drawString(EllipseTexturePrimitive.field_j + MonochromeImageRowCache.field_d[var7Lifetime1], 250, -(GzipDecompressor.field_c.field_t * 2) + var12 - ArchiveNetworkClient.field_c.field_M, 16777215, -1);
-            ArchiveNetworkClient.field_c.drawString(vl.field_f, 250, -ArchiveNetworkClient.field_c.field_M + var12, 16777215, -1);
-            var16Lifetime1 = ArchiveNetworkClient.field_c.stringWidth(vl.field_f) + 250;
+            ArchiveNetworkClient.field_c.drawString(HighscoreSummaryRow.field_f, 250, -ArchiveNetworkClient.field_c.field_M + var12, 16777215, -1);
+            var16Lifetime1 = ArchiveNetworkClient.field_c.stringWidth(HighscoreSummaryRow.field_f) + 250;
             var17 = -((GzipDecompressor.field_c.field_t + DefaultTextWidgetRenderer.field_s.field_j) / 2) + (var12 - ArchiveNetworkClient.field_c.field_M);
             for (var18 = 0; var18 < MouseInputHandler.field_d[var7Lifetime1]; var18++) {
               GzipDecompressor.field_c.draw(var16Lifetime1, var17);
@@ -573,7 +573,7 @@ final class GameMenuScreen {
           DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 64, -1, var4, CrossfadingMidiPcmStream.field_G, var6);
           DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var4 + var5, -43, 16777215, var6, -1, Integer.toString(1 + param1.field_e));
           var6 += 20;
-          DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 62, -1, var4, le.field_a, var6);
+          DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 62, -1, var4, GameHelpAndAccountText.field_a, var6);
           DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, -40, 16777215, var6, -1, Integer.toString(CheckboxLabelStyle.field_h[param1.field_j].length > param1.field_e + param1.field_c ? param1.field_c + param1.field_e : CheckboxLabelStyle.field_h[param1.field_j].length));
           var6 += 20;
           DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 103, -1, var4, StripedProgressWidget.field_H, var6);
@@ -583,7 +583,7 @@ final class GameMenuScreen {
             DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 103, -1, var4, VerticalGradientTextureFilter.field_B, var6);
             DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var5 + var4, param0 - 25, 16777215, var6, -1, Integer.toString(param1.field_h));
             var6 += 20;
-            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 74, -1, var4, sg.field_c, var6);
+            DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 74, -1, var4, VertexNormalAccumulator.field_c, var6);
             DefaultTextWidgetRenderer.field_s.renderRightAlignedText(var4 + var5, -32, 16777215, var6, -1, Integer.toString(param1.getLocalTilesPainted(-89)));
             var6 += 20;
             DefaultTextWidgetRenderer.field_s.renderTextToOverlay(16777215, (byte) 90, -1, var4, CachedNoisePermutation.field_u, var6);
@@ -800,9 +800,9 @@ final class GameMenuScreen {
           var4 == 36 &&
           CampaignProgressUpdate.field_v == 4 ||
           var4 == 17 &&
-          vl.field_k == 0) ||
+          HighscoreSummaryRow.field_k == 0) ||
           18 == var4 &&
-          vl.field_k == 1) {
+          HighscoreSummaryRow.field_k == 1) {
           var12 = LobbyRosterAndAchievementLabels.field_a;
         }
         var13 = var12[2].field_y + var12[0].field_y;
@@ -889,7 +889,7 @@ final class GameMenuScreen {
         String var4Lifetime1;
         var11 = Vertigo2.field_L ? 1 : 0;
         if (null == RegistrationAgreementPane.field_J) {
-          RegistrationAgreementPane.field_J = on.a(1, 3, 10, (byte) 71, 2);
+          RegistrationAgreementPane.field_J = LobbyThemeAndLeaderboardSupport.a(1, 3, 10, (byte) 71, 2);
         }
         var2 = 2;
         var4 = MusicPatchEnvelope.formatElapsedGameTime(-120, false, true, 1500000);
@@ -1056,7 +1056,7 @@ final class GameMenuScreen {
           return 107;
         }
         if (0 != (4096 & var7) ||
-          on.a((byte) -69, 0)) {
+          LobbyThemeAndLeaderboardSupport.a((byte) -69, 0)) {
           var5 -= 20;
         }
         var8 = 0;
@@ -1064,7 +1064,7 @@ final class GameMenuScreen {
           if (0 != (var7 & 1 << var9) ||
             !param0 &&
             (var9 != 12 ||
-            on.a((byte) -71, 0))) {
+            LobbyThemeAndLeaderboardSupport.a((byte) -71, 0))) {
             if (param1 >= var5 &&
               param1 <= 32 + var5 &&
               var6 <= param3 &&
@@ -1121,15 +1121,15 @@ final class GameMenuScreen {
         var3 = stackIn_3_0;
         if (var3 == 0) {
           if (PlayerContextMenuResources.field_e == null) {
-            PlayerContextMenuResources.field_e = on.a(1, 3, 10, (byte) 109, 0);
+            PlayerContextMenuResources.field_e = LobbyThemeAndLeaderboardSupport.a(1, 3, 10, (byte) 109, 0);
           }
           if (var3 != 0 &&
             null == RegistrationAgreementPane.field_J) {
-            RegistrationAgreementPane.field_J = on.a(1, 3, 10, (byte) 120, 2);
+            RegistrationAgreementPane.field_J = LobbyThemeAndLeaderboardSupport.a(1, 3, 10, (byte) 120, 2);
           }
         } else {
           if (null == RegistrationAgreementPane.field_J) {
-            RegistrationAgreementPane.field_J = on.a(1, 3, 10, (byte) 120, 2);
+            RegistrationAgreementPane.field_J = LobbyThemeAndLeaderboardSupport.a(1, 3, 10, (byte) 120, 2);
           }
         }
         if (var3 == 0) {
@@ -1157,7 +1157,7 @@ final class GameMenuScreen {
               if (var3 != 0) {
                 stackIn_23_6 = LobbyAndChatMessages.field_f;
               } else {
-                stackIn_23_6 = dl.field_a;
+                stackIn_23_6 = AccountResponseAndPendingRequests.field_a;
               }
               ((RasterTextOverlay) (Object) stackIn_22_0).renderRightAlignedText(stackIn_22_1, stackIn_22_2, stackIn_22_3, stackIn_22_4, stackIn_22_5, stackIn_23_6);
               var2 = SavedLoginMethod.field_b;
@@ -1263,7 +1263,7 @@ final class GameMenuScreen {
         if (var5 != 21 &&
           var5 != 20 &&
           this.field_a.isActivationRequested(84)) {
-          WidgetAppearance.playSoundEffect(on.field_b[0][0], false);
+          WidgetAppearance.playSoundEffect(LobbyThemeAndLeaderboardSupport.field_b[0][0], false);
         }
         if (FullscreenFocusCanvas.field_d.field_t >= 0) {
           stackIn_11_0 = FullscreenFocusCanvas.field_d.field_t;
@@ -1309,7 +1309,7 @@ final class GameMenuScreen {
                         var9_ref_String = PacketBuffer.field_o;
                       }
                       ChatPacketAndOverlaySupport.field_l = new LevelRenderer(0, 1, new String[]{var9_ref_String});
-                      mh.field_a = false;
+                      SpriteWidthsAndLobbySetup.field_a = false;
                       var10 = param2 ? 1 : 0;
                       MaskBlendTextureFilter.requestGameMenuTransition((byte) 55, var10 != 0, LevelRenderer.field_n, 19);
                     }
@@ -1453,14 +1453,14 @@ final class GameMenuScreen {
                         if (this.field_a.isRightPressed(-98) &&
                           DelegatingCanvas.field_e < 256) {
                           var7 = 1;
-                          ti.b(10);
+                          MeshProjectionAndLobbyResources.b(10);
                         }
                         if ((var7 != 0)) {
                           if (this.field_a.isPointerHeld((byte) 85) &&
                             ProxyAuthenticationRequiredException.field_f <= CellularNoiseTextureFilter.field_O) {
                             break regionExit2;
                           }
-                          WidgetAppearance.playSoundEffect(on.field_b[0][0], false);
+                          WidgetAppearance.playSoundEffect(LobbyThemeAndLeaderboardSupport.field_b[0][0], false);
                           CellularNoiseTextureFilter.field_O = ProxyAuthenticationRequiredException.field_f + 20;
                         }
                         break regionExit1;
@@ -1517,7 +1517,7 @@ final class GameMenuScreen {
                           if (ConstantColorTextureFilter.field_H.length <= var8) {
                             var8 = 0;
                           }
-                          BitPacketBuffer.k(-32460, var8);
+                          BitPacketBuffer.selectGraphicsQualityPreset(-32460, var8);
                         }
                         break regionExit1;
                       }
@@ -1549,7 +1549,7 @@ final class GameMenuScreen {
                                   break regionExit1;
                                 }
                                 if (var13.field_D.field_j == 3) {
-                                  mh.field_a = false;
+                                  SpriteWidthsAndLobbySetup.field_a = false;
                                   var13.a(2, param2);
                                   SpriteSheetDecoder.field_d = false;
                                   AnimatedMenuBackdrop.field_c = true;
@@ -1589,7 +1589,7 @@ final class GameMenuScreen {
                                 }
                                 if (var8 == 17) {
                                   if (!(!this.field_a.isActivationRequested(84))) {
-                                    vl.field_k = 0;
+                                    HighscoreSummaryRow.field_k = 0;
                                   }
                                   break regionExit1;
                                 }
@@ -1597,14 +1597,14 @@ final class GameMenuScreen {
                                   if (!this.field_a.isActivationRequested(84)) {
                                     break regionExit2;
                                   }
-                                  vl.field_k = 1;
+                                  HighscoreSummaryRow.field_k = 1;
                                   break regionExit1;
                                 }
                                 if (var8 == 23) {
                                   if (!(!this.field_a.isActivationRequested(84))) {
                                     if (this.field_b == 10) {
                                       var12 = (String) null;
-                                      StartupProgressAndChatButton.a((byte) -91, (String) null, 9);
+                                      StartupProgressAndChatButton.setStartupProgress((byte) -91, (String) null, 9);
                                     } else {
                                       if (this.field_b != 8 &&
                                         5 != this.field_b &&
@@ -1613,7 +1613,7 @@ final class GameMenuScreen {
                                         this.field_b != 19) {
                                         break regionExit2;
                                       }
-                                      StartupProgressAndChatButton.a((byte) -99, ReflectionCheckRequest.field_x, this.field_b);
+                                      StartupProgressAndChatButton.setStartupProgress((byte) -99, ReflectionCheckRequest.field_x, this.field_b);
                                     }
                                   }
                                   break regionExit1;
@@ -1640,7 +1640,7 @@ final class GameMenuScreen {
                                 }
                                 if (var8 == 19) {
                                   if (!(!this.field_a.isActivationRequested(84))) {
-                                    sf.openQuitPage(LoginPanel.getActiveApplet((byte) -95), -115);
+                                    MedalTimeAndNameStatus.openQuitPage(LoginPanel.getActiveApplet((byte) -95), -115);
                                   }
                                   break regionExit1;
                                 }
@@ -1724,7 +1724,7 @@ final class GameMenuScreen {
         if (0 < this.field_a.selectedIndex) {
           param2 = this.field_a.selectedIndex;
         }
-        this.field_a.initializeSelection(param1, this.findMenuOptionAtPointer(110, PacketBuffer.field_n, gb.field_d), param2, (byte) 80);
+        this.field_a.initializeSelection(param1, this.findMenuOptionAtPointer(110, PacketBuffer.field_n, MenuProjectionAndPointerState.field_d), param2, (byte) 80);
         WeightedCacheEntry.field_t = -1;
         CellularNoiseTextureFilter.field_O = ProxyAuthenticationRequiredException.field_f;
         ConfirmedEmailAvailabilityValidator.field_q = -1;
@@ -1795,8 +1795,8 @@ final class GameMenuScreen {
                       MouseWheelInput.field_c.drawScaled(350, 140, 28, 26);
                       ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(-42, false, false, ConstantColorTextureFilter.field_B[CanvasInputAndMusicPatchSupport.field_d.field_t]), 390, 160, 16777215, -1);
                       ContextMenuWidget.field_Kb.drawScaled(350, 175, 28, 26);
-                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(param0 + 1, false, false, sf.field_e[CanvasInputAndMusicPatchSupport.field_d.field_t]), 390, 195, 16777215, -1);
-                      hh.field_a.drawScaled(350, 210, 28, 26);
+                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(param0 + 1, false, false, MedalTimeAndNameStatus.field_e[CanvasInputAndMusicPatchSupport.field_d.field_t]), 390, 195, 16777215, -1);
+                      QuickChatAndRotationSupport.field_a.drawScaled(350, 210, 28, 26);
                       ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(-88, false, false, DisplacementTextureFilter.field_E[CanvasInputAndMusicPatchSupport.field_d.field_t]), 390, 230, 16777215, -1);
                     }
                     this.drawLevelPreviewHighscores(-14189);
@@ -1806,7 +1806,7 @@ final class GameMenuScreen {
                         this.drawHighscoresScreen(11059);
                       } else {
                         if (this.field_b == 7) {
-                          rc.a(-32163);
+                          PlayerNameAndMenuSupport.a(-32163);
                         } else {
                           if (this.field_b == 8) {
                             this.drawAchievementGrid(-1, false);
@@ -1850,7 +1850,7 @@ final class GameMenuScreen {
                       stackIn_32_0 = DefaultTextWidgetRenderer.field_s;
                       stackIn_32_1 = true;
                       stackIn_33_2 = (TextureDrawingPrimitive.field_e != 0);
-                      ((RasterTextOverlay) (Object) stackIn_32_0).renderTextAlignedByWidthDivisor(eb.a(stackIn_32_1, stackIn_33_2, 6337, true), 16777215, -1, 320, var2, 2);
+                      ((RasterTextOverlay) (Object) stackIn_32_0).renderTextAlignedByWidthDivisor(LoginDialogState.getResultSavingPromptPrefix(stackIn_32_1, stackIn_33_2, 6337, true), 16777215, -1, 320, var2, 2);
                       var2 += 100;
                       stackIn_35_0 = DefaultTextWidgetRenderer.field_s;
                       stackIn_35_1 = 116;
@@ -1872,8 +1872,8 @@ final class GameMenuScreen {
           }
         }
         if (0 <= this.field_b &&
-          th.field_f[this.field_b] != null) {
-          var4 = th.field_f[this.field_b];
+          StartupProgressTracker.field_f[this.field_b] != null) {
+          var4 = StartupProgressTracker.field_f[this.field_b];
           var2_ref_er = var4;
           var2_ref_er.draw(-(var4.field_y / 2) + 320, 50 - var4.field_t / 2);
         }
@@ -1938,8 +1938,8 @@ final class GameMenuScreen {
           } else {
             if (SpriteImageTextureFilter.field_D.field_t != null) {
               var4 = LobbyRosterAndAchievementLabels.field_d;
-              var5 = SpriteImageTextureFilter.field_D.field_t[vl.field_k];
-              var6 = SpriteImageTextureFilter.field_D.field_q[vl.field_k];
+              var5 = SpriteImageTextureFilter.field_D.field_t[HighscoreSummaryRow.field_k];
+              var6 = SpriteImageTextureFilter.field_D.field_q[HighscoreSummaryRow.field_k];
               var7 = 0;
               for (var8 = 0; var8 < 10; var8++) {
                 if (null != var5[var8]) {

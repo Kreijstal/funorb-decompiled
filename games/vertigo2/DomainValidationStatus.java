@@ -66,15 +66,15 @@ final class DomainValidationStatus {
     }
 
     final static void beginConnectionRecovery(int param0) {
-        if (param0 == hn.field_w) {
+        if (param0 == PendingConnectionRequest.field_w) {
           RotationQuaternion.showConnectionRecoveryNotice(4);
-          hn.field_w = 11;
+          PendingConnectionRequest.field_w = 11;
           DiskArchiveRequest.field_E = true;
           return;
         }
         if (!DisplayNameSelectionPanel.j(param0 - 10)) {
           RotationQuaternion.showConnectionRecoveryNotice(4);
-          hn.field_w = 11;
+          PendingConnectionRequest.field_w = 11;
           DiskArchiveRequest.field_E = true;
           return;
         }

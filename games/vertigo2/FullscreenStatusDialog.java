@@ -145,7 +145,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param2, param1);
-          var4.listener = (WidgetListener) ((Object) new vo());
+          var4.listener = (WidgetListener) ((Object) new ThreeSliceButtonStyle());
           var5 = param0 + this.height;
           this.height = this.height + 38;
           var4.setBounds(false, 15, var5, 30, -16 + (this.width - 14));

@@ -14,7 +14,7 @@ final class FullscreenAndNameEntrySupport {
         if (!ArchiveNetworkClient.isClientStartupReady((byte) -38)) {
           return true;
         }
-        if (0 >= rc.field_b) {
+        if (0 >= PlayerNameAndMenuSupport.field_b) {
           return false;
         }
         if (!DisplayNameSelectionPanel.j(0)) {
@@ -59,7 +59,7 @@ final class FullscreenAndNameEntrySupport {
               return true;
             }
           }
-          var2Lifetime1 = uc.field_b;
+          var2Lifetime1 = StartupLogoLightingResources.field_b;
           var3Lifetime1 = 0;
           while (true) {
             if (var2Lifetime1.length <= var3Lifetime1) {
@@ -84,8 +84,8 @@ final class FullscreenAndNameEntrySupport {
         if (CellularNoiseTextureFilter.field_L == null) {
           return;
         }
-        Vertigo2.a(CellularNoiseTextureFilter.field_L, (byte) -35);
-        CellularNoiseTextureFilter.field_L.leaveFullscreen(gi.field_s, 30210);
+        Vertigo2.detachCanvasInputListeners(CellularNoiseTextureFilter.field_L, (byte) -35);
+        CellularNoiseTextureFilter.field_L.leaveFullscreen(ClientRuntimeState.field_s, 30210);
         CellularNoiseTextureFilter.field_L = null;
         if (param0 <= 122) {
           field_a = (String) null;

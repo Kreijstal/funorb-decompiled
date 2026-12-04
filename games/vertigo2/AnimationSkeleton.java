@@ -50,7 +50,7 @@ final class AnimationSkeleton extends IntrusiveNode {
         if (param0 >= -88) {
           AnimationSkeleton.getSuggestedLoginName(-100);
         }
-        return null != rc.field_d ? true : false;
+        return null != PlayerNameAndMenuSupport.field_d ? true : false;
     }
 
     final static void initializeClientOverlay(byte param0) {
@@ -62,8 +62,8 @@ final class AnimationSkeleton extends IntrusiveNode {
 
     final static String getSuggestedLoginName(int param0) {
         String var1 = "";
-        if (eb.field_d != null) {
-          var1 = eb.field_d.getAccountIdentifier(param0 ^ 5607);
+        if (LoginDialogState.field_d != null) {
+          var1 = LoginDialogState.field_d.getAccountIdentifier(param0 ^ 5607);
         }
         if (var1.length() == 0) {
           var1 = DirectByteStorage.getCurrentPlayerNameOrEmpty(-15381);

@@ -4,7 +4,7 @@
 final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
     private int field_i;
     private int field_s;
-    static rp field_l;
+    static SpriteTextureMeshRenderer field_l;
     static int field_n;
     static String field_o;
     static Sprite field_q;
@@ -133,7 +133,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         if (param2 != 45) {
           this.field_p = 90;
         }
-        ng.a(this.field_a, var4, var7, var5, this.field_f, param2 - 131, var6);
+        MeshMaterialDecoder.drawClippedRectangleBorder(this.field_a, var4, var7, var5, this.field_f, param2 - 131, var6);
     }
 
     public static void clearStaticReferences(boolean param0) {

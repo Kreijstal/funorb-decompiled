@@ -8,7 +8,7 @@ final class LobbyConnectionState {
     static String field_a;
     static String[] field_c;
 
-    final static void writePendingConnectionRequest(int param0, hn param1, byte param2) {
+    final static void writePendingConnectionRequest(int param0, PendingConnectionRequest param1, byte param2) {
         int var4 = 0;
         BitPacketBuffer var5 = LobbyRoom.field_Wb;
         var5.writeCipheredByte(param0, 120);
@@ -44,9 +44,9 @@ final class LobbyConnectionState {
             field_a = (String) null;
           }
           LobbyRosterAndAchievementLabels.field_b = 0;
-          vd.field_a = 0;
+          RoomPlayerListAndSpriteSupport.field_a = 0;
           PlayerListAndMusicLoadingResources.field_a.clear(0);
-          vj.field_d.clear(0);
+          DisplayNameSuggestionSupport.field_d.clear(0);
           var1 = SlopeMagnitudeTextureFilter.field_A.first(-125);
           while (var1 != null) {
             var1.unlinkSecondary(-111);

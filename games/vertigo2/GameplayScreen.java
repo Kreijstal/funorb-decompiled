@@ -186,14 +186,14 @@ final class GameplayScreen {
               switch (var5) {
                 case 0:
                   AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h - 1;
-                  gi.field_u = gi.field_u + ProxySocketConnector.field_e;
+                  ClientRuntimeState.field_u = ClientRuntimeState.field_u + ProxySocketConnector.field_e;
                   break;
                 case 1:
-                  gi.field_u = gi.field_u + AccountNameLoginRequest.field_h;
+                  ClientRuntimeState.field_u = ClientRuntimeState.field_u + AccountNameLoginRequest.field_h;
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e - 1;
                   break;
                 case 3:
-                  gi.field_u = gi.field_u - AccountNameLoginRequest.field_h;
+                  ClientRuntimeState.field_u = ClientRuntimeState.field_u - AccountNameLoginRequest.field_h;
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e + 1;
                   break;
                 case 6:
@@ -220,7 +220,7 @@ final class GameplayScreen {
                     break;
                   }
                 case 2:
-                  gi.field_u = gi.field_u - ProxySocketConnector.field_e;
+                  ClientRuntimeState.field_u = ClientRuntimeState.field_u - ProxySocketConnector.field_e;
                   AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h + 1;
                   break;
               }
@@ -256,48 +256,48 @@ final class GameplayScreen {
                   RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | RasterSpanAndClientResources.field_c + AccountCreationSupport.field_b << 17;
                   break;
               }
-              var5 = (gi.field_u + DebouncedFieldValidator.field_f * ProxySocketConnector.field_e) % 8;
+              var5 = (ClientRuntimeState.field_u + DebouncedFieldValidator.field_f * ProxySocketConnector.field_e) % 8;
               switch (var5) {
                 case 2:
-                  RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + ca.field_g;
+                  RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + LobbyLayoutAndPacketState.field_g;
                   BirthDateValidator.field_k = BirthDateValidator.field_k + 1;
                   break;
                 case 3:
-                  ca.field_g = ca.field_g + 1;
+                  LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g + 1;
                   RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + BirthDateValidator.field_k;
                   break;
                 case 4:
                   BirthDateValidator.field_k = BirthDateValidator.field_k + 1;
-                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + ca.field_g;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + LobbyLayoutAndPacketState.field_g;
                 default:
                   break;
                 case 7:
-                  ca.field_g = ca.field_g - 1;
+                  LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g - 1;
                   AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - BirthDateValidator.field_k;
                   if (var12 == 0) {
                     break;
                   }
                 case 6:
                   BirthDateValidator.field_k = BirthDateValidator.field_k - 1;
-                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - ca.field_g;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - LobbyLayoutAndPacketState.field_g;
                   if (var12 == 0) {
                     break;
                   }
                 case 5:
                   AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + BirthDateValidator.field_k;
-                  ca.field_g = ca.field_g + 1;
+                  LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g + 1;
                   if (var12 == 0) {
                     break;
                   }
                 case 1:
                   RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B - BirthDateValidator.field_k;
-                  ca.field_g = ca.field_g - 1;
+                  LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g - 1;
                   if (var12 == 0) {
                     break;
                   }
                 case 0:
                   BirthDateValidator.field_k = BirthDateValidator.field_k - 1;
-                  RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B - ca.field_g;
+                  RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B - LobbyLayoutAndPacketState.field_g;
                   break;
               }
               switch (var5) {
@@ -457,7 +457,7 @@ final class GameplayScreen {
                 var7 = (LobbyAndRasterUtilities.field_d.field_s ^ DebouncedFieldValidator.field_f) % 8;
                 switch (var7) {
                   case 3:
-                    gi.field_u = gi.field_u - AccountNameLoginRequest.field_h;
+                    ClientRuntimeState.field_u = ClientRuntimeState.field_u - AccountNameLoginRequest.field_h;
                     ProxySocketConnector.field_e = ProxySocketConnector.field_e + 1;
                     break;
                   case 4:
@@ -483,19 +483,19 @@ final class GameplayScreen {
                     }
                   case 2:
                     AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h + 1;
-                    gi.field_u = gi.field_u - ProxySocketConnector.field_e;
+                    ClientRuntimeState.field_u = ClientRuntimeState.field_u - ProxySocketConnector.field_e;
                     if (var12 == 0) {
                       break;
                     }
                   case 1:
-                    gi.field_u = gi.field_u + AccountNameLoginRequest.field_h;
+                    ClientRuntimeState.field_u = ClientRuntimeState.field_u + AccountNameLoginRequest.field_h;
                     ProxySocketConnector.field_e = ProxySocketConnector.field_e - 1;
                     if (var12 == 0) {
                       break;
                     }
                   case 0:
                     AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h - 1;
-                    gi.field_u = gi.field_u + ProxySocketConnector.field_e;
+                    ClientRuntimeState.field_u = ClientRuntimeState.field_u + ProxySocketConnector.field_e;
                     break;
                 }
                 var7 = (LobbyAndRasterUtilities.field_d.field_s ^ var6 + DebouncedFieldValidator.field_f) % 5;
@@ -523,45 +523,45 @@ final class GameplayScreen {
                     AccountCreationSupport.field_b = AccountCreationSupport.field_b + GrowableIntArray.field_j;
                     break;
                 }
-                var7 = (gi.field_u + DebouncedFieldValidator.field_f * ProxySocketConnector.field_e) % 8;
+                var7 = (ClientRuntimeState.field_u + DebouncedFieldValidator.field_f * ProxySocketConnector.field_e) % 8;
                 switch (var7) {
                   case 2:
                     BirthDateValidator.field_k = BirthDateValidator.field_k + 1;
-                    RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + ca.field_g;
+                    RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + LobbyLayoutAndPacketState.field_g;
                     break;
                   case 3:
-                    ca.field_g = ca.field_g + 1;
+                    LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g + 1;
                     RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + BirthDateValidator.field_k;
                     break;
                   case 5:
-                    ca.field_g = ca.field_g + 1;
+                    LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g + 1;
                     AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + BirthDateValidator.field_k;
                     break;
                   case 6:
                     BirthDateValidator.field_k = BirthDateValidator.field_k - 1;
-                    AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - ca.field_g;
+                    AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - LobbyLayoutAndPacketState.field_g;
                   default:
                     break;
                   case 7:
-                    ca.field_g = ca.field_g - 1;
+                    LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g - 1;
                     AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - BirthDateValidator.field_k;
                     if (var12 == 0) {
                       break;
                     }
                   case 4:
                     BirthDateValidator.field_k = BirthDateValidator.field_k + 1;
-                    AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + ca.field_g;
+                    AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + LobbyLayoutAndPacketState.field_g;
                     if (var12 == 0) {
                       break;
                     }
                   case 1:
-                    ca.field_g = ca.field_g - 1;
+                    LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g - 1;
                     RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B - BirthDateValidator.field_k;
                     if (var12 == 0) {
                       break;
                     }
                   case 0:
-                    RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B - ca.field_g;
+                    RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B - LobbyLayoutAndPacketState.field_g;
                     BirthDateValidator.field_k = BirthDateValidator.field_k - 1;
                     break;
                 }
@@ -795,8 +795,8 @@ final class GameplayScreen {
           var5 = ValidationStatusWidget.field_W.field_t;
           if (PacketBuffer.field_n >= 0 &&
             (float)PacketBuffer.field_n < QuickChatHelpPanel.field_Nb * 2.0f &&
-            gb.field_d >= (-4 - var5 + td.field_c.field_C) &&
-            gb.field_d < -4 + td.field_c.field_C) {
+            MenuProjectionAndPointerState.field_d >= (-4 - var5 + DialWidgetStyle.field_c.field_C) &&
+            MenuProjectionAndPointerState.field_d < -4 + DialWidgetStyle.field_c.field_C) {
             AudioAndDisplayState.field_g = true;
           }
           if (1 == MouseClickAndLobbyFrameState.field_c &&
@@ -899,7 +899,7 @@ final class GameplayScreen {
           if (LobbyRoom.field_Xb == null &&
             this.field_D.field_l[this.field_B].field_W > 0 &&
             !this.field_c) {
-            LobbyRoom.field_Xb = new CampaignScoreSubmission(0, 65535, gi.field_u, RichTextWidget.field_R, ProxySocketConnector.field_e, AccountNameLoginRequest.field_h, new int[]{this.field_D.field_l[this.field_B].field_W});
+            LobbyRoom.field_Xb = new CampaignScoreSubmission(0, 65535, ClientRuntimeState.field_u, RichTextWidget.field_R, ProxySocketConnector.field_e, AccountNameLoginRequest.field_h, new int[]{this.field_D.field_l[this.field_B].field_W});
             if (!QuickChatMenuBuilder.isGuestMode(49)) {
               CachedMaterialTextureSource.a(3, -22754, LobbyRoom.field_Xb);
             }
@@ -1142,7 +1142,7 @@ final class GameplayScreen {
               var4 = (LobbyAndRasterUtilities.field_d.field_s ^ DebouncedFieldValidator.field_f) % 8;
               switch (var4) {
                 case 2:
-                  gi.field_u = gi.field_u - ProxySocketConnector.field_e;
+                  ClientRuntimeState.field_u = ClientRuntimeState.field_u - ProxySocketConnector.field_e;
                   AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h + 1;
                 default:
                   break;
@@ -1172,19 +1172,19 @@ final class GameplayScreen {
                   }
                 case 3:
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e + 1;
-                  gi.field_u = gi.field_u - AccountNameLoginRequest.field_h;
+                  ClientRuntimeState.field_u = ClientRuntimeState.field_u - AccountNameLoginRequest.field_h;
                   if (var8 == 0) {
                     break;
                   }
                 case 1:
-                  gi.field_u = gi.field_u + AccountNameLoginRequest.field_h;
+                  ClientRuntimeState.field_u = ClientRuntimeState.field_u + AccountNameLoginRequest.field_h;
                   ProxySocketConnector.field_e = ProxySocketConnector.field_e - 1;
                   if (var8 == 0) {
                     break;
                   }
                 case 0:
                   AccountNameLoginRequest.field_h = AccountNameLoginRequest.field_h - 1;
-                  gi.field_u = gi.field_u + ProxySocketConnector.field_e;
+                  ClientRuntimeState.field_u = ClientRuntimeState.field_u + ProxySocketConnector.field_e;
                   break;
               }
               var4 = (LobbyAndRasterUtilities.field_d.field_s ^ DebouncedFieldValidator.field_f + var3) % 5;
@@ -1212,50 +1212,50 @@ final class GameplayScreen {
                   RectangleTexturePrimitive.field_j = RectangleTexturePrimitive.field_j | RasterSpanAndClientResources.field_c + AccountCreationSupport.field_b << 17;
                   break;
               }
-              var4 = (gi.field_u + ProxySocketConnector.field_e * DebouncedFieldValidator.field_f) % 8;
+              var4 = (ClientRuntimeState.field_u + ProxySocketConnector.field_e * DebouncedFieldValidator.field_f) % 8;
               switch (var4) {
                 case 2:
                   BirthDateValidator.field_k = BirthDateValidator.field_k + 1;
-                  RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + ca.field_g;
+                  RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + LobbyLayoutAndPacketState.field_g;
                   break;
                 case 6:
                   BirthDateValidator.field_k = BirthDateValidator.field_k - 1;
-                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - ca.field_g;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - LobbyLayoutAndPacketState.field_g;
                 default:
                   break;
                 case 7:
-                  ca.field_g = ca.field_g - 1;
+                  LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g - 1;
                   AudioAndDisplayState.field_c = AudioAndDisplayState.field_c - BirthDateValidator.field_k;
                   if (var8 == 0) {
                     break;
                   }
                 case 5:
-                  ca.field_g = ca.field_g + 1;
+                  LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g + 1;
                   AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + BirthDateValidator.field_k;
                   if (var8 == 0) {
                     break;
                   }
                 case 4:
                   BirthDateValidator.field_k = BirthDateValidator.field_k + 1;
-                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + ca.field_g;
+                  AudioAndDisplayState.field_c = AudioAndDisplayState.field_c + LobbyLayoutAndPacketState.field_g;
                   if (var8 == 0) {
                     break;
                   }
                 case 3:
                   RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + BirthDateValidator.field_k;
-                  ca.field_g = ca.field_g + 1;
+                  LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g + 1;
                   if (var8 == 0) {
                     break;
                   }
                 case 1:
                   RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B - BirthDateValidator.field_k;
-                  ca.field_g = ca.field_g - 1;
+                  LobbyLayoutAndPacketState.field_g = LobbyLayoutAndPacketState.field_g - 1;
                   if (var8 == 0) {
                     break;
                   }
                 case 0:
                   BirthDateValidator.field_k = BirthDateValidator.field_k - 1;
-                  RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B - ca.field_g;
+                  RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B - LobbyLayoutAndPacketState.field_g;
                   break;
               }
               switch (var4) {
@@ -1361,11 +1361,11 @@ final class GameplayScreen {
               TextureOperator.field_r > 0) {
               FullscreenAndNameEntrySupport.field_b = FullscreenAndNameEntrySupport.field_b.substring(1) + TextureOperator.field_r;
               if (FullscreenAndNameEntrySupport.field_b.equalsIgnoreCase("noir")) {
-                stackIn_214_0 = !(gi.field_r);
-                gi.field_r = stackIn_214_0;
+                stackIn_214_0 = !(ClientRuntimeState.field_r);
+                ClientRuntimeState.field_r = stackIn_214_0;
                 var2_float = 1.399999976158142f;
                 TriangleRasterizer.rebuildPaletteWithGamma(var2_float);
-                if (gi.field_r) {
+                if (ClientRuntimeState.field_r) {
                   var3 = 0;
                   scanLoop2: while (true) {
                     if (TriangleRasterizer.field_c.length > var3) {
@@ -1854,7 +1854,7 @@ final class GameplayScreen {
                     }
                   } else if (0 == (1 << var7_intLifetime1 & this.field_D.field_t)) {
                     if ((1 << var7_intLifetime1 & this.field_D.field_u) != 0) {
-                      var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, ca.field_e, param1 ^ -109);
+                      var8_ref_String = Vertigo2.substituteIndexedPlaceholders(new String[]{var8_ref_String}, LobbyLayoutAndPacketState.field_e, param1 ^ -109);
                     } else {
                       decompiledFrameRemainder4 = !(this.field_D.field_a);
                       if ((decompiledFrameRemainder4) &&
@@ -1923,10 +1923,10 @@ final class GameplayScreen {
               var9 = var8Lifetime1 * 2 + (int)QuickChatHelpPanel.field_Nb;
               var10 = var8Lifetime1 * 2 + ArchiveNetworkClient.field_c.field_z;
               DefaultTextWidgetRenderer.field_s.compositePendingTextOverlay(93);
-              FullscreenFocusCanvas.a(false, 25, var9, 3 + td.field_c.field_C - var10);
+              FullscreenFocusCanvas.a(false, 25, var9, 3 + DialWidgetStyle.field_c.field_C - var10);
               stackIn_171_0 = (var7_intLifetime1Lifetime1 != 0) ? 14586368 : 16777215;
               var11_intLifetime1 = stackIn_171_0;
-              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(IncomingGamePacketReader.field_p, var11_intLifetime1, -1, var8Lifetime1 + ((int)QuickChatHelpPanel.field_Nb / 2 + 25), td.field_c.field_C - var8Lifetime1, 2);
+              DefaultTextWidgetRenderer.field_s.renderTextAlignedByWidthDivisor(IncomingGamePacketReader.field_p, var11_intLifetime1, -1, var8Lifetime1 + ((int)QuickChatHelpPanel.field_Nb / 2 + 25), DialWidgetStyle.field_c.field_C - var8Lifetime1, 2);
             }
             var7 = this.field_D.field_l[this.field_n];
             if (null != DefaultTextWidgetRenderer.field_s &&
@@ -2070,9 +2070,9 @@ final class GameplayScreen {
           ProxySocketConnector.field_e = 5180;
           RichTextWidget.field_R = 617;
           AccountNameLoginRequest.field_h = 9170;
-          gi.field_u = 8768;
+          ClientRuntimeState.field_u = 8768;
           BirthDateValidator.field_k = 2127;
-          ca.field_g = 1220;
+          LobbyLayoutAndPacketState.field_g = 1220;
           var9_int = DiskCacheWorker.field_l;
           DiskCacheWorker.field_l = 0;
           var10 = var9_int;

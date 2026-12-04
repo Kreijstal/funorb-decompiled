@@ -21,7 +21,7 @@ final class MonochromeImageRowCache {
           if (BitAndTextureDimensions.field_a < param0) {
             IterableNodeHashTable.a(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
           } else {
-            if (param7 < ua.field_e) {
+            if (param7 < LobbyStyleAndMessageResources.field_e) {
               IterableNodeHashTable.a(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
             } else {
               if (WidgetContainer.field_D < param4) {

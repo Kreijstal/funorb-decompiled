@@ -238,7 +238,7 @@ final class SocialListPane extends UiPanel {
         var10 = Vertigo2.field_L ? 1 : 0;
         try {
           if (param2 <= WidgetContainer.field_D &&
-            param5 >= ua.field_e) {
+            param5 >= LobbyStyleAndMessageResources.field_e) {
             if (param1 < CanvasInputAndMusicPatchSupport.field_e) {
               var6_int = 0;
               param1 = CanvasInputAndMusicPatchSupport.field_e;
@@ -261,24 +261,24 @@ final class SocialListPane extends UiPanel {
               var7 = 0;
               param3 = CanvasInputAndMusicPatchSupport.field_e;
             }
-            if (ua.field_e <= param2) {
+            if (LobbyStyleAndMessageResources.field_e <= param2) {
               incrementValue$0 = param2;
               param2++;
-              RasterSpanAndClientResources.fillRasterSpan(-93, param1, vl.field_e[incrementValue$0], param3, param4);
+              RasterSpanAndClientResources.fillRasterSpan(-93, param1, HighscoreSummaryRow.field_e[incrementValue$0], param3, param4);
             } else {
-              param2 = ua.field_e;
+              param2 = LobbyStyleAndMessageResources.field_e;
             }
             if (param5 <= WidgetContainer.field_D) {
               incrementValue$1 = param5;
               param5--;
-              RasterSpanAndClientResources.fillRasterSpan(-116, param1, vl.field_e[incrementValue$1], param3, param4);
+              RasterSpanAndClientResources.fillRasterSpan(-116, param1, HighscoreSummaryRow.field_e[incrementValue$1], param3, param4);
             } else {
               param5 = WidgetContainer.field_D;
             }
             if (var6_int != 0 &&
               var7 != 0) {
               for (var8 = param2; var8 <= param5; var8++) {
-                var12 = vl.field_e[var8];
+                var12 = HighscoreSummaryRow.field_e[var8];
                 var11 = var12;
                 var9 = var11;
                 var12[param3] = param4;
@@ -287,12 +287,12 @@ final class SocialListPane extends UiPanel {
             } else {
               if (var6_int != 0) {
                 for (var8 = param2; var8 <= param5; var8++) {
-                  vl.field_e[var8][param1] = param4;
+                  HighscoreSummaryRow.field_e[var8][param1] = param4;
                 }
               } else {
                 if (var7 != 0) {
                   for (var8 = param2; var8 <= param5; var8++) {
-                    vl.field_e[var8][param3] = param4;
+                    HighscoreSummaryRow.field_e[var8][param3] = param4;
                   }
                 }
               }

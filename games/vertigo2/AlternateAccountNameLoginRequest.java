@@ -48,7 +48,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
           }
           StrongCacheEntry.a((ScrollableWidgetPane) (stackIn_2_0), stackIn_2_1, stackIn_2_2, stackIn_3_3, param0.field_l, (int[]) null, param0.field_e, param0.field_b, param0.field_a);
           if (param0.field_s == 0 &&
-            !ja.a(param1 ^ -32193) &&
+            !LobbyTabAndPlayerListState.a(param1 ^ -32193) &&
             BezierTexturePrimitive.field_j == null &&
             MultiplayerRejectionOverlayState.field_d == null) {
             if (!AudioAndDisplayState.field_b) {
@@ -61,7 +61,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
             var7.field_n.addTextMenuAction(var8, 20, 0);
           }
           if (param0.field_s == 1 &&
-            !ja.a(-1) &&
+            !LobbyTabAndPlayerListState.a(-1) &&
             null != BezierTexturePrimitive.field_j &&
             param0.field_q == BezierTexturePrimitive.field_j.getLobbyRoomId((byte) -38)) {
             if (!AudioAndDisplayState.field_b) {
@@ -70,7 +70,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
               var9.field_n.addTextMenuAction(var10, 14, 0);
             }
             var11 = ContactNamePrompt.field_Lb;
-            var12 = ja.field_g;
+            var12 = LobbyTabAndPlayerListState.field_g;
             var11.field_n.addTextMenuAction(var12, 20, 0);
           }
           if (param1 != 32192) {
@@ -104,7 +104,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
         super(param0, param1);
     }
 
-    final tq getLoginRequestType(byte param0) {
+    final LoginMethodPreference getLoginRequestType(byte param0) {
         if (param0 != -83) {
           field_k = 28;
           return AudioAndDisplayState.field_a;

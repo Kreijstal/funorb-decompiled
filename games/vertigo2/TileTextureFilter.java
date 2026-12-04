@@ -58,7 +58,7 @@ final class TileTextureFilter extends TextureOperator {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var4 = vo.findFriendByName(param2, 0);
+          var4 = ThreeSliceButtonStyle.findFriendByName(param2, 0);
           if (var4 != null &&
             null != var4.field_Lb) {
             return true;

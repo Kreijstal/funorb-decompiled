@@ -55,24 +55,24 @@ final class SpriteSheetDecoder {
           var17.position = -2 + param1.length;
           RetryAndFullscreenState.field_m = var17.readUnsignedShort((byte) -11);
           CampaignScoreSubmission.field_w = new int[RetryAndFullscreenState.field_m];
-          vl.field_j = new boolean[RetryAndFullscreenState.field_m];
-          pc.field_a = new int[RetryAndFullscreenState.field_m];
-          mh.field_c = new int[RetryAndFullscreenState.field_m];
-          ca.field_a = new int[RetryAndFullscreenState.field_m];
+          HighscoreSummaryRow.field_j = new boolean[RetryAndFullscreenState.field_m];
+          SpriteOffsetsAndLobbyNotice.field_a = new int[RetryAndFullscreenState.field_m];
+          SpriteWidthsAndLobbySetup.field_c = new int[RetryAndFullscreenState.field_m];
+          LobbyLayoutAndPacketState.field_a = new int[RetryAndFullscreenState.field_m];
           SavedLoginMethod.field_c = new byte[RetryAndFullscreenState.field_m][];
           SlopeMagnitudeTextureFilter.field_y = new byte[RetryAndFullscreenState.field_m][];
           var17.position = param1.length - 7 - RetryAndFullscreenState.field_m * 8;
           BirthDateChatEnableForm.field_M = var17.readUnsignedShort((byte) -11);
-          vj.field_c = var17.readUnsignedShort((byte) -11);
+          DisplayNameSuggestionSupport.field_c = var17.readUnsignedShort((byte) -11);
           var3 = (var17.readUnsignedByte(-11) & 255) + 1;
           for (var4 = 0; RetryAndFullscreenState.field_m > var4; var4++) {
-            ca.field_a[var4] = var16.readUnsignedShort((byte) -11);
+            LobbyLayoutAndPacketState.field_a[var4] = var16.readUnsignedShort((byte) -11);
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < RetryAndFullscreenState.field_m; var4Lifetime1++) {
-            pc.field_a[var4Lifetime1] = var17.readUnsignedShort((byte) -11);
+            SpriteOffsetsAndLobbyNotice.field_a[var4Lifetime1] = var17.readUnsignedShort((byte) -11);
           }
           for (var4Lifetime2 = 0; RetryAndFullscreenState.field_m > var4Lifetime2; var4Lifetime2++) {
-            mh.field_c[var4Lifetime2] = var17.readUnsignedShort((byte) -11);
+            SpriteWidthsAndLobbySetup.field_c[var4Lifetime2] = var17.readUnsignedShort((byte) -11);
           }
           for (var4Lifetime3 = 0; RetryAndFullscreenState.field_m > var4Lifetime3; var4Lifetime3++) {
             CampaignScoreSubmission.field_w[var4Lifetime3] = var17.readUnsignedShort((byte) -11);
@@ -90,7 +90,7 @@ final class SpriteSheetDecoder {
           }
           var17.position = 0;
           for (var4Lifetime5 = 0; var4Lifetime5 < RetryAndFullscreenState.field_m; var4Lifetime5++) {
-            var5 = mh.field_c[var4Lifetime5];
+            var5 = SpriteWidthsAndLobbySetup.field_c[var4Lifetime5];
             var6 = CampaignScoreSubmission.field_w[var4Lifetime5];
             var7 = var6 * var5;
             var20 = new byte[var7];
@@ -146,7 +146,7 @@ final class SpriteSheetDecoder {
                 }
               }
             }
-            vl.field_j[var4Lifetime5] = var10 != 0;
+            HighscoreSummaryRow.field_j[var4Lifetime5] = var10 != 0;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

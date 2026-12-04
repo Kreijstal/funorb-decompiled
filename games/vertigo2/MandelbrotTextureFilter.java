@@ -187,7 +187,7 @@ final class MandelbrotTextureFilter extends TextureOperator {
           MusicPatchEnvelope.field_o = false;
           ContentTransitionDialog.field_db = -1;
           PlayerContextMenuResources.field_a = null;
-          hn.field_n = -1;
+          PendingConnectionRequest.field_n = -1;
           return;
         }
         MandelbrotTextureFilter.b((byte) 1);
@@ -195,7 +195,7 @@ final class MandelbrotTextureFilter extends TextureOperator {
         MusicPatchEnvelope.field_o = false;
         ContentTransitionDialog.field_db = -1;
         PlayerContextMenuResources.field_a = null;
-        hn.field_n = -1;
+        PendingConnectionRequest.field_n = -1;
     }
 
     static {

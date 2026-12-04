@@ -71,14 +71,14 @@ final class StrongCacheEntry extends WeightedCacheEntry {
 
     final static void a(int param0, int param1, byte param2, int param3, int param4) {
         if (param0 >= param1) {
-          RasterSpanAndClientResources.fillRasterSpan(-82, param1, vl.field_e[param3], param0, param4);
+          RasterSpanAndClientResources.fillRasterSpan(-82, param1, HighscoreSummaryRow.field_e[param3], param0, param4);
           if (param2 >= -40) {
             field_H = (String) null;
             return;
           }
           return;
         }
-        RasterSpanAndClientResources.fillRasterSpan(-110, param0, vl.field_e[param3], param1, param4);
+        RasterSpanAndClientResources.fillRasterSpan(-110, param0, HighscoreSummaryRow.field_e[param3], param1, param4);
         if (param2 >= -40) {
           field_H = (String) null;
           return;
@@ -140,11 +140,11 @@ final class StrongCacheEntry extends WeightedCacheEntry {
               } else {
                 param1 = ValidationStatusIcon.field_M;
               }
-              eb.field_d.setAccountAndClearPassword((byte) -79, ArchiveIndex.field_u);
+              LoginDialogState.field_d.setAccountAndClearPassword((byte) -79, ArchiveIndex.field_u);
             }
             var3_int = 1;
             if (param2 == 10) {
-              pc.a((byte) 83);
+              SpriteOffsetsAndLobbyNotice.a((byte) 83);
               var3_int = 0;
             }
             if (var3_int != 0) {
@@ -159,7 +159,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             if (param2 != 256 &&
               param2 != 10 &&
               !ArchiveNetworkClient.field_e) {
-              eb.field_d.clearCredentials(15);
+              LoginDialogState.field_d.clearCredentials(15);
               return;
             }
           }

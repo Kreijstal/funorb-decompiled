@@ -125,7 +125,7 @@ abstract class ByteStorage {
           var9 = Vertigo2.field_L ? 1 : 0;
           try {
             if (null == WeightedObjectCache.field_k &&
-              !ce.a((byte) 13, param5)) {
+              !DisplayNameAndLobbySupport.a((byte) 13, param5)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
@@ -148,7 +148,7 @@ abstract class ByteStorage {
               SoundCache.field_f.position = 0;
               if (var6_int != 0) {
                 SpriteSheetDecoder.field_f = var6_int;
-                ca.field_b = -1;
+                LobbyLayoutAndPacketState.field_b = -1;
                 ProxyAuthenticationRequiredException.field_d = AudioAndDisplayState.field_f;
               } else {
                 ProxyAuthenticationRequiredException.field_d = BezierTexturePrimitive.field_l;
@@ -158,11 +158,11 @@ abstract class ByteStorage {
               AccountNameLoginRequest.a(8, (byte) -104)) {
               CellularNoiseTextureFilter.field_F = SoundCache.field_f.readLong(-31016);
               SoundCache.field_f.position = 0;
-              wl.a(param5, param1, (byte) 101, param4, EmailLocalPartValidation.field_y);
-              ProxyAuthenticationRequiredException.field_d = ir.field_c;
+              LoginPacketAndMeshSupport.a(param5, param1, (byte) 101, param4, EmailLocalPartValidation.field_y);
+              ProxyAuthenticationRequiredException.field_d = PacketDelayAndLobbyResources.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (ir.field_c == ProxyAuthenticationRequiredException.field_d &&
+            if (PacketDelayAndLobbyResources.field_c == ProxyAuthenticationRequiredException.field_d &&
               AccountNameLoginRequest.a(1, (byte) -104)) {
               var6_intLifetime1 = SoundCache.field_f.readUnsignedByte(-11);
               SpriteSheetDecoder.field_f = var6_intLifetime1;
@@ -171,7 +171,7 @@ abstract class ByteStorage {
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
-                  ca.field_b = -1;
+                  LobbyLayoutAndPacketState.field_b = -1;
                   ProxyAuthenticationRequiredException.field_d = AudioAndDisplayState.field_f;
                   decompiledFrameRemainder0 = false;
                 }
@@ -184,11 +184,11 @@ abstract class ByteStorage {
               }
               if (decompiledFrameRemainder0) {
                 ProxyAuthenticationRequiredException.field_d = Vertigo2.field_E;
-                ca.field_b = -1;
+                LobbyLayoutAndPacketState.field_b = -1;
               }
             }
             if (ProxyAuthenticationRequiredException.field_d == Vertigo2.field_E &&
-              dl.b((byte) -126)) {
+              AccountResponseAndPendingRequests.b((byte) -126)) {
               ChatMessage.field_p = SoundCache.field_f.readLong(-31016);
               CrossPatternTextureFilter.field_A = param2;
               HashNoiseTextureFilter.field_z = SoundCache.field_f.readUnsignedByte(-11);
@@ -197,7 +197,7 @@ abstract class ByteStorage {
               var6 = SoundCache.field_f.readNullableString(param0 - 24553);
               var7 = SoundCache.field_f.readUnsignedByte(-11);
               if (0 != (var7 & 1)) {
-                g.a(param0 ^ 24429);
+                FaceNormal.a(param0 ^ 24429);
               }
               stackIn_41_0 = ((var7 & 16) != 0);
               WeightedObjectCache.field_i = stackIn_41_0;
@@ -224,8 +224,8 @@ abstract class ByteStorage {
               }
               ValidationStatusWidget.field_V = SoundCache.field_f.readString(128);
               var12 = (CharSequence) ((Object) ValidationStatusWidget.field_V);
-              Vertigo2.field_F = rc.a(var12, 320);
-              rc.field_b = SoundCache.field_f.readUnsignedByte(-11);
+              Vertigo2.field_F = PlayerNameAndMenuSupport.normalizePlayerName(var12, 320);
+              PlayerNameAndMenuSupport.field_b = SoundCache.field_f.readUnsignedByte(-11);
               ProxyAuthenticationRequiredException.field_d = LinearRemapTextureFilter.field_I;
               if (EmailLocalPartValidation.field_y.getLoginRequestType((byte) -83) == LobbyTabLayout.field_e) {
                 IntrusiveNode.field_j.rememberLoginMethod(LoginPanel.getActiveApplet((byte) -93), (byte) -121);
@@ -236,7 +236,7 @@ abstract class ByteStorage {
               }
               LobbyAndLoginResources.field_d = false;
               if (var6 != null) {
-                be.writeAppletSettingsCookie(var6, -1, LoginPanel.getActiveApplet((byte) -67));
+                PendingIntegerArrayRequest.writeAppletSettingsCookie(var6, -1, LoginPanel.getActiveApplet((byte) -67));
               }
               if (QuickChatPhraseDefinition.field_y <= 0 &&
                 !BirthDateValidator.field_m) {
@@ -270,7 +270,7 @@ abstract class ByteStorage {
               ByteStorage.drawRasterToCanvas(-113, (byte) 112, (java.awt.Canvas) null, 37);
             }
             if (ProxyAuthenticationRequiredException.field_d == AudioAndDisplayState.field_f &&
-              dl.b((byte) 103)) {
+              AccountResponseAndPendingRequests.b((byte) 103)) {
               TileTextureFilter.b((byte) 119);
               if (7 == SpriteSheetDecoder.field_f &&
                 !LobbyAndLoginResources.field_d) {
@@ -281,7 +281,7 @@ abstract class ByteStorage {
               if (7 == SpriteSheetDecoder.field_f) {
                 SpriteSheetDecoder.field_f = 3;
               }
-              nk.field_Kb = SoundCache.field_f.readString(128);
+              IconLabelWidget.field_Kb = SoundCache.field_f.readString(128);
               LobbyAndLoginResources.field_d = false;
               stackIn_93_0 = SpriteSheetDecoder.field_f;
               return stackIn_93_0;
@@ -289,9 +289,9 @@ abstract class ByteStorage {
             if (WeightedObjectCache.field_k == null) {
               if (LobbyAndLoginResources.field_d) {
                 if (30000L < DraggableWidgetContainer.getElapsedConnectionMillis(false)) {
-                  nk.field_Kb = ChatPacketAndOverlaySupport.field_m;
+                  IconLabelWidget.field_Kb = ChatPacketAndOverlaySupport.field_m;
                 } else {
-                  nk.field_Kb = BirthDateValidationStatus.field_c;
+                  IconLabelWidget.field_Kb = BirthDateValidationStatus.field_c;
                 }
                 LobbyAndLoginResources.field_d = false;
                 stackIn_104_0 = 3;

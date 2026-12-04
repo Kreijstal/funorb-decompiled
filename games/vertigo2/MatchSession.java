@@ -99,7 +99,7 @@ final class MatchSession {
           DiskCacheWorker.field_l = var8;
           var5 = RangeMaskTextureFilter.field_B;
           var6 = AudioAndDisplayState.field_c;
-          var7 = ca.field_g;
+          var7 = LobbyLayoutAndPacketState.field_g;
           WidgetWrapper.field_D.addFirst(new LevelScoreSubmission(this.field_j, var3, var4Lifetime1, var5, var6, var7), false);
         }
         this.field_r.loadLevel((byte) -31, var3, CheckboxLabelStyle.field_h[this.field_j][var3]);
@@ -156,7 +156,7 @@ final class MatchSession {
     }
 
     final static void openChatPanel(byte param0) {
-        WidgetAppearance.initializeChatComposer(12899, PlayerAvatarRenderer.field_D, TextureOperator.field_s, AccountRequestState.field_b, ua.field_c);
+        WidgetAppearance.initializeChatComposer(12899, PlayerAvatarRenderer.field_D, TextureOperator.field_s, AccountRequestState.field_b, LobbyStyleAndMessageResources.field_c);
         if (param0 >= -114) {
           MatchSession.clearStaticReferences(80);
         }
@@ -293,7 +293,7 @@ final class MatchSession {
             if (-1 != var5Lifetime3 &&
               this.field_j == 2 &&
               this.field_B &&
-              on.a((byte) -121, 0) &&
+              LobbyThemeAndLeaderboardSupport.a((byte) -121, 0) &&
               this.field_l[var5Lifetime3].hasSkullMarker((byte) 72)) {
             }
             if (this.hasReachedLevelLimit(-3317)) {

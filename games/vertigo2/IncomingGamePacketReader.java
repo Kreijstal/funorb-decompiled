@@ -50,15 +50,15 @@ final class IncomingGamePacketReader extends IntrusiveNode {
             return true;
           }
           var2_long = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(109);
-          if (ir.field_d != 0 &&
+          if (PacketDelayAndLobbyResources.field_d != 0 &&
             GrayscaleAverageTextureFilter.field_A < 0) {
             var4_ref_hl = (DelayedIncomingPacket) (LeaderboardRequest.field_t.beginBackward((byte) 100));
             if (var4_ref_hl != null &&
               var2_long > var4_ref_hl.field_p) {
               var4_ref_hl.unlink(2);
-              ca.field_b = var4_ref_hl.field_n.length;
+              LobbyLayoutAndPacketState.field_b = var4_ref_hl.field_n.length;
               SoundCache.field_f.position = 0;
-              for (var5_int = 0; ca.field_b > var5_int; var5_int++) {
+              for (var5_int = 0; LobbyLayoutAndPacketState.field_b > var5_int; var5_int++) {
                 SoundCache.field_f.payload[var5_int] = var4_ref_hl.field_n[var5_int];
               }
               NodeHashTableIterator.field_d = HslAdjustmentTextureFilter.field_G;
@@ -76,12 +76,12 @@ final class IncomingGamePacketReader extends IntrusiveNode {
               }
               GrayscaleAverageTextureFilter.field_A = SoundCache.field_f.readCipheredByte((byte) 35);
               SoundCache.field_f.position = 0;
-              ca.field_b = param1[GrayscaleAverageTextureFilter.field_A];
+              LobbyLayoutAndPacketState.field_b = param1[GrayscaleAverageTextureFilter.field_A];
             }
-            if (!dl.b((byte) 113)) {
+            if (!AccountResponseAndPendingRequests.b((byte) 113)) {
               return false;
             }
-            if (ir.field_d == 0) {
+            if (PacketDelayAndLobbyResources.field_d == 0) {
               NodeHashTableIterator.field_d = HslAdjustmentTextureFilter.field_G;
               HslAdjustmentTextureFilter.field_G = FullscreenAndNameEntrySupport.field_c;
               FullscreenAndNameEntrySupport.field_c = SpriteSheetDecoder.field_f;
@@ -89,15 +89,15 @@ final class IncomingGamePacketReader extends IntrusiveNode {
               GrayscaleAverageTextureFilter.field_A = -1;
               return true;
             }
-            var4 = ir.field_d;
+            var4 = PacketDelayAndLobbyResources.field_d;
             if (0.0 != MouseWheelInput.field_e) {
               var4 = (int)((double)var4 + field_r.nextGaussian() * MouseWheelInput.field_e);
               if (var4 < 0) {
                 var4 = 0;
               }
             }
-            var5 = new DelayedIncomingPacket((long)var4 + var2_long, GrayscaleAverageTextureFilter.field_A, new byte[ca.field_b]);
-            for (var6 = 0; ca.field_b > var6; var6++) {
+            var5 = new DelayedIncomingPacket((long)var4 + var2_long, GrayscaleAverageTextureFilter.field_A, new byte[LobbyLayoutAndPacketState.field_b]);
+            for (var6 = 0; LobbyLayoutAndPacketState.field_b > var6; var6++) {
               var5.field_n[var6] = SoundCache.field_f.payload[var6];
             }
             LeaderboardRequest.field_t.addFirst(var5, false);

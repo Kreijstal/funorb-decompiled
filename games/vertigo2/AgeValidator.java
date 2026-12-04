@@ -35,7 +35,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param1);
           if (!JaggrabClient.canParseDecimalInt(var4, -51)) {
-            stackIn_3_0 = ir.field_a;
+            stackIn_3_0 = PacketDelayAndLobbyResources.field_a;
             return stackIn_3_0;
           }
           var5 = (CharSequence) ((Object) param1);
@@ -44,7 +44,7 @@ final class AgeValidator extends TextFieldValidator {
             var3_int <= 130) {
             return GuestPlayConfirmationForm.field_G;
           }
-          stackIn_8_0 = ir.field_a;
+          stackIn_8_0 = PacketDelayAndLobbyResources.field_a;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -75,7 +75,7 @@ final class AgeValidator extends TextFieldValidator {
           if (param0 != 3614) {
             AgeValidator.clearDeclaredStaticReferences(-83);
           }
-          if (this.getValidationStatus(-1, param1) != ir.field_a) {
+          if (this.getValidationStatus(-1, param1) != PacketDelayAndLobbyResources.field_a) {
             return null;
           }
           stackIn_5_0 = ValidatedTextField.field_S;

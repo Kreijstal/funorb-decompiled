@@ -15,7 +15,7 @@ final class ServerReplyDispatcher {
         IncomingGamePacketReader var3_ref_j = null;
         int var3 = 0;
         int var4_int = 0;
-        hn var4 = null;
+        PendingConnectionRequest var4 = null;
         Object var5 = null;
         int var6 = 0;
         BitPacketBuffer var8 = null;
@@ -55,10 +55,10 @@ final class ServerReplyDispatcher {
             return;
           }
           var3 = var8.readInt(true);
-          var4 = (hn) (ShapeDrawingTextureFilter.field_B.beginBackward((byte) 100));
+          var4 = (PendingConnectionRequest) (ShapeDrawingTextureFilter.field_B.beginBackward((byte) 100));
           while (var4 != null) {
             if (var3 != var4.field_q) {
-              var4 = (hn) (ShapeDrawingTextureFilter.field_B.nextBackward(29));
+              var4 = (PendingConnectionRequest) (ShapeDrawingTextureFilter.field_B.nextBackward(29));
               continue;
             }
             break;

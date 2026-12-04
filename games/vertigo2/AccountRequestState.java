@@ -11,7 +11,7 @@ final class AccountRequestState {
         if (param1 > -25) {
           return;
         }
-        WidgetAppearance.playSoundEffect(on.field_b[param2][param0], false);
+        WidgetAppearance.playSoundEffect(LobbyThemeAndLeaderboardSupport.field_b[param2][param0], false);
     }
 
     final static void a(int param0, Archive param1) {
@@ -235,7 +235,7 @@ final class AccountRequestState {
         if (ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 112)) {
           param1 = false;
         }
-        MouseClickAndLobbyFrameState.a(-7393, param1);
+        MouseClickAndLobbyFrameState.drawLobbyFrameAndPanels(-7393, param1);
         if (LevelRenderable.field_c) {
           SoftwareRasterizer.darkenRectangleHalf(IterableNodeHashTable.field_e.field_b.field_wb, IterableNodeHashTable.field_e.field_b.field_N, IterableNodeHashTable.field_e.field_b.field_Fb, IterableNodeHashTable.field_e.field_b.field_db);
           IterableNodeHashTable.field_e.field_b.drawWidgetAtYOffset(param1, param0 ^ 8);

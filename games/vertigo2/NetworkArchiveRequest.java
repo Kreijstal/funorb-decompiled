@@ -58,7 +58,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return stackIn_2_0;
           }
           if (BirthDateValidationStatus.field_d != 2) {
-            stackIn_6_0 = ce.field_d;
+            stackIn_6_0 = DisplayNameAndLobbySupport.field_d;
             return stackIn_6_0;
           }
           if (PasswordValidator.isCurrentPlayerName(param2, true)) {
@@ -79,7 +79,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return stackIn_20_0;
           }
           if (UiWidget.hasIgnoredPlayerWithName(param2, 101)) {
-            stackIn_24_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, p.field_a, 6);
+            stackIn_24_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, ChatInputAndLoginNotice.field_a, 6);
             return stackIn_24_0;
           }
           var5 = LobbyRoom.field_Wb;
@@ -183,13 +183,13 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           TextFieldValidator.field_k = param0.field_E;
           BumpLightingTextureFilter.field_C = param0.field_u;
           RotationQuaternion.field_e = param0.field_i;
-          pd.field_a = param0.field_D;
+          MusicTransitionSupport.field_a = param0.field_D;
           LevelCompletionAndScoreResources.field_e = param0.field_X;
           StandardContentDialog.field_hb = param9.field_C;
-          qp.field_g = param0.field_N;
+          AccountPacketAndNumericSupport.field_g = param0.field_N;
           CanvasInputAndViewportState.field_a = param0.field_o;
           MouseInputHandler.field_c = param0.field_A;
-          hn.field_s = param9.field_X;
+          PendingConnectionRequest.field_s = param9.field_X;
           ArithmeticCombineTextureFilter.field_y = param9.field_i;
           PcmOutputWorker.field_f = param9.field_bb;
           MovingLevelTile.field_z = param9.field_A;
@@ -198,7 +198,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           IntrusiveDequeCursor.field_d = param0.field_bb;
           ChatPacketAndOverlaySupport.field_p = param9.field_a;
           LobbyPreviewResources.field_c = param0.field_k;
-          vj.field_f = param9.field_u;
+          DisplayNameSuggestionSupport.field_f = param9.field_u;
           PlayerContextMenu.field_m = param9.field_o;
           HorizontalGradientTextureFilter.field_z = param9.field_k;
           AccountNameAvailabilityValidator.field_q = param0.field_C;
@@ -209,34 +209,34 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           param0.field_X = LevelCompletionAndScoreResources.field_e;
           param0.field_E = TextFieldValidator.field_k;
           param0.field_L = ValidatedTextField.field_T;
-          param0.field_N = qp.field_g;
-          param0.field_w = eb.field_b;
+          param0.field_N = AccountPacketAndNumericSupport.field_g;
+          param0.field_w = LoginDialogState.field_b;
           param0.field_T = RegistrationAndRespawnUi.field_d;
           param0.field_C = AccountNameAvailabilityValidator.field_q;
           param0.field_W = PasswordValidator.field_n;
           param0.field_i = RotationQuaternion.field_e;
           param0.field_A = MouseInputHandler.field_c;
           param0.field_bb = IntrusiveDequeCursor.field_d;
-          param0.field_D = pd.field_a;
+          param0.field_D = MusicTransitionSupport.field_a;
           param0.field_a = MusicPatch.field_s;
           param0.field_o = CanvasInputAndViewportState.field_a;
           param0.field_k = LobbyPreviewResources.field_c;
           if (param1 >= -19) {
             return;
           }
-          param9.field_X = hn.field_s;
+          param9.field_X = PendingConnectionRequest.field_s;
           param9.field_C = StandardContentDialog.field_hb;
           param9.field_bb = PcmOutputWorker.field_f;
           param9.field_A = MovingLevelTile.field_z;
           param9.field_o = PlayerContextMenu.field_m;
-          param9.field_u = vj.field_f;
+          param9.field_u = DisplayNameSuggestionSupport.field_f;
           param9.field_D = LobbyAndRasterUtilities.field_g;
           param9.field_N = StandardContentDialog.field_jb;
           param9.field_k = HorizontalGradientTextureFilter.field_z;
           param9.field_i = ArithmeticCombineTextureFilter.field_y;
           param9.field_L = EmailLocalPartValidation.field_u;
           param9.field_T = MultiplayerLobbyState.field_b;
-          param9.field_W = vo.field_x;
+          param9.field_W = ThreeSliceButtonStyle.field_x;
           param9.field_w = TileTextureFilter.field_y;
           param9.field_E = GameKeyHandler.field_e;
           param9.field_a = ChatPacketAndOverlaySupport.field_p;

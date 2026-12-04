@@ -138,7 +138,7 @@ final class RasterTextOverlay {
         String[] var19 = null;
         try {
           var19 = (String[]) null;
-          nk.a(param14, param9, param5, (byte) 58, param11, param1, param13, param3, args, param12, (String[]) null, param8, param10, param6, param2, 1, param16, param4, param15);
+          IconLabelWidget.configureLobbyInterfaceResources(param14, param9, param5, (byte) 58, param11, param1, param13, param3, args, param12, (String[]) null, param8, param10, param6, param2, 1, param16, param4, param15);
           if (param7 != -42) {
             var18 = (int[]) null;
             RasterTextOverlay.initializeLobbyInterface((String[]) null, (byte[]) null, (int[]) null, (String[][]) null, (IndexedSprite[]) null, (Archive) null, (Archive) null, (byte) -38, (Sprite[][]) null, (String[][]) null, (Archive) null, 49, (byte[]) null, (Sprite[][]) null, 77, (int[]) null, true);
@@ -288,7 +288,7 @@ final class RasterTextOverlay {
           if (QuickChatPhraseArchive.field_g == null) {
             QuickChatPhraseArchive.field_g = new SecondaryNodeHashTable(64);
           }
-          vj.field_d = param2.field_M;
+          DisplayNameSuggestionSupport.field_d = param2.field_M;
           PlayerListAndMusicLoadingResources.field_a = param1.field_M;
           LobbyConnectionState.clearLobbySessionState((byte) -22);
         } catch (RuntimeException runtimeException) {
@@ -429,7 +429,7 @@ final class RasterTextOverlay {
           var14 = param2.getSubmittedText(param0);
           var8 = param6.getSubmittedText(param0);
           if (WeightedObjectCache.field_k == null &&
-            !ce.a((byte) 116, false)) {
+            !DisplayNameAndLobbySupport.a((byte) 116, false)) {
             stackIn_5_0 = -1;
             return stackIn_5_0;
           }
@@ -501,7 +501,7 @@ final class RasterTextOverlay {
             } else {
               if (248 == var9Lifetime1) {
                 CrossfadingMidiPcmStream.setAppletStartupMarker(LoginPanel.getActiveApplet((byte) -77), 11514);
-                nk.field_Kb = BirthDateChatEnableForm.field_K;
+                IconLabelWidget.field_Kb = BirthDateChatEnableForm.field_K;
                 TileTextureFilter.b((byte) 117);
                 LobbyAndLoginResources.field_d = false;
                 stackIn_30_0 = var9Lifetime1;
@@ -510,7 +510,7 @@ final class RasterTextOverlay {
               if (99 != var9Lifetime1) {
                 SpriteSheetDecoder.field_f = var9Lifetime1;
                 ProxyAuthenticationRequiredException.field_d = NumericDateInputWidget.field_O;
-                ca.field_b = -1;
+                LobbyLayoutAndPacketState.field_b = -1;
               } else {
                 AccountNameLoginRequest.a(ArchiveNetworkClient.c(1), (byte) -104);
                 MouseSnapshotSupport.field_a = new Boolean(CachedMaterialTextureSource.readAccountResponseFlag(SoundCache.field_f, 67));
@@ -536,13 +536,13 @@ final class RasterTextOverlay {
             }
           }
           if (ProxyAuthenticationRequiredException.field_d == NumericDateInputWidget.field_O &&
-            dl.b((byte) -72)) {
+            AccountResponseAndPendingRequests.b((byte) -72)) {
             if (255 != SpriteSheetDecoder.field_f) {
-              nk.field_Kb = SoundCache.field_f.readString(128);
+              IconLabelWidget.field_Kb = SoundCache.field_f.readString(128);
             } else {
               var9_ref_String = SoundCache.field_f.readNullableString(-116);
               if (var9_ref_String != null) {
-                be.writeAppletSettingsCookie(var9_ref_String, -1, LoginPanel.getActiveApplet((byte) 106));
+                PendingIntegerArrayRequest.writeAppletSettingsCookie(var9_ref_String, -1, LoginPanel.getActiveApplet((byte) 106));
               }
             }
             TileTextureFilter.b((byte) 95);
@@ -553,9 +553,9 @@ final class RasterTextOverlay {
           if (null == WeightedObjectCache.field_k) {
             if (LobbyAndLoginResources.field_d) {
               if (DraggableWidgetContainer.getElapsedConnectionMillis(false) <= 30000L) {
-                nk.field_Kb = BirthDateValidationStatus.field_c;
+                IconLabelWidget.field_Kb = BirthDateValidationStatus.field_c;
               } else {
-                nk.field_Kb = ChatPacketAndOverlaySupport.field_m;
+                IconLabelWidget.field_Kb = ChatPacketAndOverlaySupport.field_m;
               }
               LobbyAndLoginResources.field_d = false;
               stackIn_63_0 = 249;

@@ -83,7 +83,7 @@ final class BlastDebrisModel extends LevelRenderable {
           var10Lifetime7 = 14 / ((param1 - 11) / 40);
           return;
         }
-        if (param6 < ua.field_e) {
+        if (param6 < LobbyStyleAndMessageResources.field_e) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime8 = 14 / ((param1 - 11) / 40);
           return;
@@ -93,7 +93,7 @@ final class BlastDebrisModel extends LevelRenderable {
           var10Lifetime9 = 14 / ((param1 - 11) / 40);
           return;
         }
-        if (param5 < ua.field_e) {
+        if (param5 < LobbyStyleAndMessageResources.field_e) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime10 = 14 / ((param1 - 11) / 40);
           return;
@@ -103,7 +103,7 @@ final class BlastDebrisModel extends LevelRenderable {
           var10Lifetime11 = 14 / ((param1 - 11) / 40);
           return;
         }
-        if (param0 < ua.field_e) {
+        if (param0 < LobbyStyleAndMessageResources.field_e) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime12 = 14 / ((param1 - 11) / 40);
           return;
@@ -113,7 +113,7 @@ final class BlastDebrisModel extends LevelRenderable {
           var10Lifetime13 = 14 / ((param1 - 11) / 40);
           return;
         }
-        if (param4 < ua.field_e) {
+        if (param4 < LobbyStyleAndMessageResources.field_e) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime14 = 14 / ((param1 - 11) / 40);
           return;
@@ -280,14 +280,14 @@ final class BlastDebrisModel extends LevelRenderable {
           var8 = this.field_g;
           if (var8 != 0) {
             if (var8 != 1) {
-              var6 = th.field_a[var7];
+              var6 = StartupProgressTracker.field_a[var7];
             } else {
               var6 = JaggrabClient.field_f[var7];
             }
           } else {
             var6 = PlayerState.field_q[var7];
           }
-          mj.a(this.field_l, this.field_k, 0, 0, this.field_m, (byte) -103, this.field_h);
+          LobbyInitializationAndMath.a(this.field_l, this.field_k, 0, 0, this.field_m, (byte) -103, this.field_h);
           var10 = (SoftwareModelMesh) (this.field_f.createAnimatedModelCopy(false, false, false, var6.createModelMesh(110, 1560, 10, -10, -5)));
           if (param0 != -30) {
             return;

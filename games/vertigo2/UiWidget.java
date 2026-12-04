@@ -137,7 +137,7 @@ class UiWidget extends IntrusiveNode {
             var7 != 0) {
             if (QuickChatCategoryArchive.field_h != 0 &&
               var5 != 0) {
-              this.handleWheel(PacketBuffer.field_n, QuickChatCategoryArchive.field_h, param3, param0, gb.field_d, (byte) -122, this);
+              this.handleWheel(PacketBuffer.field_n, QuickChatCategoryArchive.field_h, param3, param0, MenuProjectionAndPointerState.field_d, (byte) -122, this);
               if (MouseClickAndLobbyFrameState.field_c != 0) {
                 if (!this.pointerPressed(ModalDialogHost.field_N, param3, param0, this, MouseClickAndLobbyFrameState.field_c, (byte) -125, MultiplayerLobbyState.field_e)) {
                   this.blur((byte) 2);
@@ -164,7 +164,7 @@ class UiWidget extends IntrusiveNode {
             }
             if (QuickChatPhraseDefinition.field_v == 0 &&
               ProxyAuthenticationRequiredException.field_c != 0) {
-              this.pointerReleased(this, (byte) 46, param3, param0, PacketBuffer.field_n, gb.field_d);
+              this.pointerReleased(this, (byte) 46, param3, param0, PacketBuffer.field_n, MenuProjectionAndPointerState.field_d);
               var6_ref_qg = ArrayWidgetContainer.field_E;
               if (var6_ref_qg != null) {
                 if (var6_ref_qg.field_v instanceof WidgetDropListener) {
@@ -190,7 +190,7 @@ class UiWidget extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var5 = null;
         try {
-          var5_int = this.containsPointer(0, param2, param1, PacketBuffer.field_n, gb.field_d) ? 1 : 0;
+          var5_int = this.containsPointer(0, param2, param1, PacketBuffer.field_n, MenuProjectionAndPointerState.field_d) ? 1 : 0;
           if (param0 < 6) {
             return;
           }
@@ -290,7 +290,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     UiWidget(String param0, WidgetEventListener param1) {
-        this(param0, eb.field_c.field_h, param1);
+        this(param0, LoginDialogState.field_c.field_h, param1);
     }
 
     boolean takeFocus(byte param0, UiWidget param1) {
@@ -346,9 +346,9 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        var6 = ti.a((byte) -52);
+        var6 = MeshProjectionAndLobbyResources.a((byte) -52);
         if (var6 != null) {
-          eb.field_c.drawTooltip(var6, -48, hn.field_n, ContentTransitionDialog.field_db);
+          LoginDialogState.field_c.drawTooltip(var6, -48, PendingConnectionRequest.field_n, ContentTransitionDialog.field_db);
         }
     }
 

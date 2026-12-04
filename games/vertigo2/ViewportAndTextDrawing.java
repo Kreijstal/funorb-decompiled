@@ -8,9 +8,9 @@ final class ViewportAndTextDrawing {
     final static int getViewportWidth(int param0) {
         if (param0 > -89) {
           ViewportAndTextDrawing.clearStaticReferences((byte) -32);
-          return -sg.field_d + AccountNameLoginRequest.field_e;
+          return -VertexNormalAccumulator.field_d + AccountNameLoginRequest.field_e;
         }
-        return -sg.field_d + AccountNameLoginRequest.field_e;
+        return -VertexNormalAccumulator.field_d + AccountNameLoginRequest.field_e;
     }
 
     public static void clearStaticReferences(byte param0) {

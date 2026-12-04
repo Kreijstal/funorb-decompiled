@@ -161,7 +161,7 @@ final class CurveTextureFilter extends TextureOperator {
     }
 
     final static void drawAccountOverlay(boolean param0, boolean param1) {
-        td.drawAccountOverlayBackdrop(param0, param1, (byte) -77);
+        DialWidgetStyle.drawAccountOverlayBackdrop(param0, param1, (byte) -77);
     }
 
     public CurveTextureFilter() {

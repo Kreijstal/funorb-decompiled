@@ -368,7 +368,7 @@ final class BumpLightingTextureFilter extends TextureOperator {
         if (null != CachedMaterialTextureSource.field_q) {
           var3 = CachedMaterialTextureSource.field_q;
           String var1 = var3;
-          StatusMessageDialogSupport.showStatusMessageDialog(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, ua.field_b, 92), -19615);
+          StatusMessageDialogSupport.showStatusMessageDialog(Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, LobbyStyleAndMessageResources.field_b, 92), -19615);
           CachedMaterialTextureSource.field_q = null;
         }
     }

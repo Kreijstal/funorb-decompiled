@@ -16,7 +16,7 @@ final class LobbyPreviewResources {
     }
 
     final static void selectLevelHintText(int param0, byte param1) {
-        ArchiveRequest.field_A = hn.field_u[param0];
+        ArchiveRequest.field_A = PendingConnectionRequest.field_u[param0];
         if (param1 != -84) {
           LobbyPreviewResources.a((byte) 115);
         }
@@ -29,8 +29,8 @@ final class LobbyPreviewResources {
         if (param0 != -32) {
           return;
         }
-        ContactNamePrompt.field_Hb = l.field_a;
-        ArrayWidgetContainer.field_F = l.field_a;
+        ContactNamePrompt.field_Hb = ScrollableListLayout.field_a;
+        ArrayWidgetContainer.field_F = ScrollableListLayout.field_a;
     }
 
     public static void clearStaticReferences(boolean param0) {

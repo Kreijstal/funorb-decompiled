@@ -249,7 +249,7 @@ final class TextureMaterialProperties {
             }
             if (BufferedSocket.field_a) {
               ByteStorage.a((byte) -114, (String) (var2), 2, (String) null, 0, (String) null);
-              on.a(9110);
+              LobbyThemeAndLeaderboardSupport.a(9110);
             }
           }
           if (null == var2 &&
@@ -261,10 +261,10 @@ final class TextureMaterialProperties {
             field_b = (UiPanel) null;
           }
           if (null != var2) {
-            ir.setChatHeaderText((String) null, MatchSession.field_p, (String) (var2), 0, 0);
+            PacketDelayAndLobbyResources.setChatHeaderText((String) null, MatchSession.field_p, (String) (var2), 0, 0);
           } else {
             var3 = ValidationStatusWidget.field_V;
-            var3 = jk.prefixChatRankIcon(15709, var3);
+            var3 = ChatRankAndRasterSupport.prefixChatRankIcon(15709, var3);
             var4 = "";
             var5 = "|";
             var6 = field_g;
@@ -304,23 +304,23 @@ final class TextureMaterialProperties {
               var4 = var4 + var3 + var8;
               if (!MusicPatchNode.field_r) {
                 if (AudioAndDisplayState.field_b) {
-                  var4 = "<col=999999>" + var4 + pb.field_c + "</col>";
+                  var4 = "<col=999999>" + var4 + MeshRasterAndLobbyResources.field_c + "</col>";
                   var5 = "";
                   if (var10 != 0) {
                     var5 = "";
-                    var4 = "<col=999999>" + var4 + ah.field_k + "</col>";
+                    var4 = "<col=999999>" + var4 + LocalizedGameText.field_k + "</col>";
                   }
                 }
               } else {
                 var5 = "";
-                var4 = "<col=999999>" + var4 + ah.field_k + "</col>";
+                var4 = "<col=999999>" + var4 + LocalizedGameText.field_k + "</col>";
               }
               var9 = GameKeyHandler.field_f.stringWidth(var4);
               if (!ArchiveTextureSource.a((byte) 122)) {
                 if (SharedPanelAndClientSettingsResources.field_d.field_pb &&
                   var9 > (-SharedPanelAndClientSettingsResources.field_d.field_ob + PacketBuffer.field_n)) {
                   if (!MusicPatchNode.field_r) {
-                    var1 = pb.field_c;
+                    var1 = MeshRasterAndLobbyResources.field_c;
                   } else {
                     var1 = "Broken!";
                   }
@@ -328,11 +328,11 @@ final class TextureMaterialProperties {
                 if (SharedPanelAndClientSettingsResources.field_d.field_tb != 0 &&
                   SharedPanelAndClientSettingsResources.field_d.field_ub < var9 &&
                   !MusicPatchNode.field_r) {
-                  g.a((byte) -10);
+                  FaceNormal.a((byte) -10);
                 }
               }
             }
-            ir.setChatHeaderText(var5, SamplePlaybackEntry.field_n[var6], var4 + BitmapFont.escapeMarkup(SpriteState.field_D.toString()), var7, 0);
+            PacketDelayAndLobbyResources.setChatHeaderText(var5, SamplePlaybackEntry.field_n[var6], var4 + BitmapFont.escapeMarkup(SpriteState.field_D.toString()), var7, 0);
             if (!MouseWheelInput.field_a) {
               field_b.field_pb = false;
             }

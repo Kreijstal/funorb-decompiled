@@ -158,7 +158,7 @@ class SpriteImageTextureFilter extends TextureOperator {
           field_D = (MatchResultsRequest) null;
         }
         if (this.field_E >= 0) {
-          var2 = 0 > PlayerContextMenu.field_i ? AlphaIndexedSprite.loadFirstAlphaIndexedSprite(nk.field_Hb, this.field_E) : AlphaIndexedSprite.loadFirstAlphaIndexedSpriteByIds(nk.field_Hb, PlayerContextMenu.field_i, this.field_E);
+          var2 = 0 > PlayerContextMenu.field_i ? AlphaIndexedSprite.loadFirstAlphaIndexedSprite(IconLabelWidget.field_Hb, this.field_E) : AlphaIndexedSprite.loadFirstAlphaIndexedSpriteByIds(IconLabelWidget.field_Hb, PlayerContextMenu.field_i, this.field_E);
           var2.expandToCanvas();
           this.field_y = var2.toArgbPixels();
           this.field_z = var2.field_h;

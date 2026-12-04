@@ -38,9 +38,9 @@ final class LobbyAndRasterUtilities {
         RuntimeException var1 = null;
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
-          var1_int = eb.field_g[param0];
-          for (var2 = 1; eb.field_g.length > var2; var2++) {
-            var3 = eb.field_g[var2];
+          var1_int = LoginDialogState.field_g[param0];
+          for (var2 = 1; LoginDialogState.field_g.length > var2; var2++) {
+            var3 = LoginDialogState.field_g[var2];
             ArrayBlockSupport.copyIntRange(DropTargetWidgetContainer.field_K, var2 << 4, DropTargetWidgetContainer.field_K, var1_int, var3);
             var1_int = var1_int + var3;
           }
@@ -61,7 +61,7 @@ final class LobbyAndRasterUtilities {
     }
 
     final static void restoreRasterState(int param0) {
-        RasterStateSnapshot var1 = (RasterStateSnapshot) (gi.field_v.removeFirst((byte) 92));
+        RasterStateSnapshot var1 = (RasterStateSnapshot) (ClientRuntimeState.field_v.removeFirst((byte) 92));
         if (param0 != -28558) {
           LobbyAndRasterUtilities.findLobbyGameById(101, 106);
           if (var1 == null) {

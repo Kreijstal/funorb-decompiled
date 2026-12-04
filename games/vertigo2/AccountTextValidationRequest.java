@@ -36,13 +36,13 @@ final class AccountTextValidationRequest {
         int var10 = 0;
         var10 = Vertigo2.field_L ? 1 : 0;
         try {
-          var1_int = qp.field_d - TextHotspotBounds.field_o;
+          var1_int = AccountPacketAndNumericSupport.field_d - TextHotspotBounds.field_o;
           TextHotspotBounds.field_o = QuickChatAndAccountResources.field_a - (var1_int >> 1);
-          qp.field_d = var1_int + TextHotspotBounds.field_o;
+          AccountPacketAndNumericSupport.field_d = var1_int + TextHotspotBounds.field_o;
           if (param0 >= -90) {
             return;
           }
-          TextureMaterialProperties.field_d = -(sf.field_d >> 1) + MouseClickAndLobbyFrameState.field_b;
+          TextureMaterialProperties.field_d = -(MedalTimeAndNameStatus.field_d >> 1) + MouseClickAndLobbyFrameState.field_b;
           var2 = TextureMaterialProperties.field_d;
           for (var3 = 0; MusicPatch.field_y.length > var3; var3++) {
             var4 = ClientException.field_f[var3];
@@ -62,21 +62,21 @@ final class AccountTextValidationRequest {
             var7 = RadialSelectorWidget.measureSelectedFontTextWidth(stackIn_12_0, stackIn_12_1, stackIn_13_2);
             var8 = -(var7 >> 1) + QuickChatAndAccountResources.field_a;
             if (0 <= var4) {
-              var2 = var2 + vo.field_y;
+              var2 = var2 + ThreeSliceButtonStyle.field_y;
               if (FractalNoiseTextureFilter.field_G.selectedIndex != var4) {
                 stackIn_18_0 = ScrollableWidgetPane.field_Jb;
               } else {
-                stackIn_18_0 = td.field_a;
+                stackIn_18_0 = DialWidgetStyle.field_a;
               }
               var9 = stackIn_18_0;
               if (var9 != null) {
-                var9.drawFrame(TextFieldStyle.field_v + (eb.field_h << 1), -AppletNavigationSupport.field_a + var8, var2, (AppletNavigationSupport.field_a << 1) + var7, -59);
+                var9.drawFrame(TextFieldStyle.field_v + (LoginDialogState.field_h << 1), -AppletNavigationSupport.field_a + var8, var2, (AppletNavigationSupport.field_a << 1) + var7, -59);
               }
-              var2 = var2 + eb.field_h;
+              var2 = var2 + LoginDialogState.field_h;
             }
             if (var4 >= 0) {
               OutgoingPlayerInputQueue.field_f.drawString(var6, var8, SpriteSheetLoader.field_r + var2, var5, -1);
-              var2 = var2 + (TextFieldStyle.field_v + vo.field_y + eb.field_h);
+              var2 = var2 + (TextFieldStyle.field_v + ThreeSliceButtonStyle.field_y + LoginDialogState.field_h);
             } else {
               ReflectionCheckRequest.field_s.drawString(var6, var8, ColorGradientTextureFilter.field_G + var2, var5, -1);
               var2 = var2 + ResignationAndConnectionState.field_a;

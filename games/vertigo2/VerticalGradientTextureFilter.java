@@ -25,7 +25,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
-          var2 = new CoverageBitmapFont(param0, ca.field_a, pc.field_a, mh.field_c, CampaignScoreSubmission.field_w, ChatHistoryAndClientUi.field_c, SlopeMagnitudeTextureFilter.field_y);
+          var2 = new CoverageBitmapFont(param0, LobbyLayoutAndPacketState.field_a, SpriteOffsetsAndLobbyNotice.field_a, SpriteWidthsAndLobbySetup.field_c, CampaignScoreSubmission.field_w, ChatHistoryAndClientUi.field_c, SlopeMagnitudeTextureFilter.field_y);
           if (!param1) {
             stackIn_5_0 = (CoverageBitmapFont) null;
             return stackIn_5_0;
@@ -171,11 +171,11 @@ final class VerticalGradientTextureFilter extends TextureOperator {
         var6 = Vertigo2.field_L ? 1 : 0;
         try {
           ConnectionPhase.field_c = false;
-          CachedArchiveSource.a(param2, param1, 121);
+          CachedArchiveSource.setSharedResourceArchives(param2, param1, 121);
           var8 = new AnimationFrameSet(0);
           while (!var8.loadAnimationFrames((byte) 70)) {
           }
-          RichTextWidget.a((byte) 71, var8);
+          RichTextWidget.setSharedAnimationFrames((byte) 71, var8);
           CanvasInputAndMusicPatchSupport.field_b[2] = new CharacterAnimationSequence(param0, "character", "vertigo_death");
           CanvasInputAndMusicPatchSupport.field_b[3] = new CharacterAnimationSequence(param0, "character", "fall_fan_jump");
           CanvasInputAndMusicPatchSupport.field_b[0] = new CharacterAnimationSequence(param0, "character", "vertigo_idle");
@@ -255,7 +255,7 @@ final class VerticalGradientTextureFilter extends TextureOperator {
         String stackIn_32_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ByteArrayPoolSupport.a(-121, param0)) {
+          if (ByteArrayPoolSupport.containsNonAsciiAlphanumeric(-121, param0)) {
             return false;
           }
           if (DialogMessagePane.hasUniformCharacters(param2 ^ 288, param0)) {

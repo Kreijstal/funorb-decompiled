@@ -48,11 +48,11 @@ final class ProceduralTextureGraph extends DualLinkNode {
         var24 = Vertigo2.field_L ? 1 : 0;
         try {
           AccountRegistrationPanel.field_P = param7;
-          nk.field_Hb = param0;
+          IconLabelWidget.field_Hb = param0;
           for (var10_int = 0; var10_int < this.field_v.length; var10_int++) {
             this.field_v[var10_int].initializeTextureRowCaches(param4, param6, 255);
           }
-          dl.a(param1, (byte) -107);
+          AccountResponseAndPendingRequests.a(param1, (byte) -107);
           BitAndTextureDimensions.initializeTextureCoordinates((byte) -122, param4, param6);
           var26 = new int[param6 * param4];
           var10 = var26;

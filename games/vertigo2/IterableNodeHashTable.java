@@ -53,25 +53,25 @@ final class IterableNodeHashTable implements Iterable {
         int var16Lifetime2;
         var18 = Vertigo2.field_L ? 1 : 0;
         try {
-          var12 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param6, ua.field_e);
-          var13 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param5, ua.field_e);
+          var12 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param6, LobbyStyleAndMessageResources.field_e);
+          var13 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param5, LobbyStyleAndMessageResources.field_e);
           var14 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3, CanvasInputAndMusicPatchSupport.field_e);
           var15 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4, CanvasInputAndMusicPatchSupport.field_e);
           if (param1 >= -122) {
             field_h = (UiPanel[]) null;
           }
-          var8_int = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param0 + param6, ua.field_e);
-          var9 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, -param0 + param5, ua.field_e);
+          var8_int = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param0 + param6, LobbyStyleAndMessageResources.field_e);
+          var9 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, -param0 + param5, LobbyStyleAndMessageResources.field_e);
           for (var16 = var12; var16 < var8_int; var16++) {
-            RasterSpanAndClientResources.fillRasterSpan(-111, var14, vl.field_e[var16], var15, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-111, var14, HighscoreSummaryRow.field_e[var16], var15, param7);
           }
           for (var16Lifetime1 = var13; var9 < var16Lifetime1; var16Lifetime1--) {
-            RasterSpanAndClientResources.fillRasterSpan(-75, var14, vl.field_e[var16Lifetime1], var15, param7);
+            RasterSpanAndClientResources.fillRasterSpan(-75, var14, HighscoreSummaryRow.field_e[var16Lifetime1], var15, param7);
           }
           var10 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 + param3, CanvasInputAndMusicPatchSupport.field_e);
           var11 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param0 + param4, CanvasInputAndMusicPatchSupport.field_e);
           for (var16Lifetime2 = var8_int; var9 >= var16Lifetime2; var16Lifetime2++) {
-            var22 = vl.field_e[var16Lifetime2];
+            var22 = HighscoreSummaryRow.field_e[var16Lifetime2];
             RasterSpanAndClientResources.fillRasterSpan(-107, var14, var22, var10, param7);
             RasterSpanAndClientResources.fillRasterSpan(-81, var10, var22, var11, param2);
             RasterSpanAndClientResources.fillRasterSpan(-123, var11, var22, var15, param7);
@@ -126,7 +126,7 @@ final class IterableNodeHashTable implements Iterable {
 
     final static int getAccountNoticeWidth(byte param0) {
         int var1 = -92 / ((-8 - param0) / 56);
-        return -TextHotspotBounds.field_o + qp.field_d;
+        return -TextHotspotBounds.field_o + AccountPacketAndNumericSupport.field_d;
     }
 
     IterableNodeHashTable(int param0) {

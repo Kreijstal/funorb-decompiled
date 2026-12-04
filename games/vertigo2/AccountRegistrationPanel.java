@@ -25,7 +25,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         boolean discarded$0 = false;
         try {
           if (this.field_O == param1) {
-            sg.b((byte) 81);
+            VertexNormalAccumulator.b((byte) 81);
           } else {
             if (param1 == this.field_I) {
               discarded$0 = this.submitRegistration((byte) 14);
@@ -53,7 +53,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
           }
           var4 = 71 % ((param1 - 44) / 48);
           var5 = var3.getValidationStatus(-23996);
-          if (var5 == ir.field_a) {
+          if (var5 == PacketDelayAndLobbyResources.field_a) {
             return false;
           }
           if (var5 == ArchiveNetworkClient.field_n) {
@@ -321,8 +321,8 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_H.field_q = BlastDebrisBatch.field_d;
         this.field_F.field_q = DualLinkNodeDeque.field_f;
         this.field_L.field_q = BirthDateValidator.field_i;
-        this.field_U.field_q = dl.field_c;
-        this.field_Q.field_q = jk.field_c;
+        this.field_U.field_q = AccountResponseAndPendingRequests.field_c;
+        this.field_Q.field_q = ChatRankAndRasterSupport.field_c;
         this.field_T.field_q = PacketBuffer.field_s;
         this.field_R.field_q = IntHashTable.field_b;
         this.field_H.setFieldValidator(true, new AccountNameAvailabilityValidator(this.field_H));
@@ -332,7 +332,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_Q.setFieldValidator(true, new MatchingFieldValidator(this.field_Q, this.field_U));
         this.field_T.setFieldValidator(true, new AgeValidator(this.field_T));
         this.field_I.field_F = false;
-        this.field_I.listener = (WidgetListener) ((Object) new vo());
+        this.field_I.listener = (WidgetListener) ((Object) new ThreeSliceButtonStyle());
         this.field_O.listener = (WidgetListener) ((Object) new UnderlinedLinkStyle());
         this.field_H.listener = (WidgetListener) ((Object) new TextFieldStyle(10000536));
         TextFieldStyle dupTemp$0 = new TextFieldStyle(10000536);
@@ -345,9 +345,9 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         this.field_U.listener = (WidgetListener) ((Object) dupTemp$1);
         String var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup(23559), this.getLinkCloseMarkup(10000536)}, GzipDecompressor.field_b, -125);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(le.field_c, 48, this.field_F, 170, var3);
+        var3 = var3 + this.addLabeledField(GameHelpAndAccountText.field_c, 48, this.field_F, 170, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(27557, var3, 20, this.field_L, "", 170, GrowableIntArray.field_f));
-        var3 = var3 + this.addLabeledField(uc.field_c, 125, this.field_U, 170, var3);
+        var3 = var3 + this.addLabeledField(StartupLogoLightingResources.field_c, 125, this.field_U, 170, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(QuickChatMenuBuilder.field_c, this.field_Q, var3, LobbyAndRasterUtilities.field_a, 0, 170));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(LevelTile.field_m, this.field_H, var3, GameShell.field_q, 0, 170) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(PauseMenuResources.field_b, 170, this.field_T, var3, 268);
@@ -384,7 +384,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         int var3 = var2.position;
         var2.writeByte(2, 87);
         var2.writeBytes(0, -10140, WeightedCacheEntry.field_w, WeightedCacheEntry.field_w.length);
-        var2.writeByte(ua.field_a, 103);
+        var2.writeByte(LobbyStyleAndMessageResources.field_a, 103);
         if (param0 < -76) {
           var2.writeByte(FractalNoiseTextureFilter.field_y, 106);
           var2.writeBytes(0, -10140, SharedPanelAndClientSettingsResources.field_a, SharedPanelAndClientSettingsResources.field_a.length);

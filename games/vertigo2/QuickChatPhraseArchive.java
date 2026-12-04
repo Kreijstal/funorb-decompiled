@@ -57,7 +57,7 @@ final class QuickChatPhraseArchive {
     final static void a(int param0) {
         StandardContentDialog.createGameMenuScreens(NanoFrameTimer.field_e, param0, param0 ^ 82);
         StandardContentDialog.createGameMenuScreens(DiskArchiveRequest.field_G, 6, 86);
-        StandardContentDialog.createGameMenuScreens(ir.field_e, 8, param0 ^ 126);
+        StandardContentDialog.createGameMenuScreens(PacketDelayAndLobbyResources.field_e, 8, param0 ^ 126);
         StandardContentDialog.createGameMenuScreens(QuickChatMenu.field_Jb, 13, 80);
         if (!HighscoreAndChatSupport.b(-12942)) {
           StandardContentDialog.createGameMenuScreens(PauseMenuResources.field_c, 18, 127);
@@ -121,14 +121,14 @@ final class QuickChatPhraseArchive {
         }
     }
 
-    final static void a(int param0, int param1, java.awt.Component param2, int param3, boolean param4, int param5, MidiPcmStream param6, PlatformTaskDispatcher param7) {
+    final static void initializeGameAudioOutputs(int param0, int param1, java.awt.Component param2, int param3, boolean param4, int param5, MidiPcmStream param6, PlatformTaskDispatcher param7) {
         try {
           AudioOutput.configureAudio(param0, param4, 10);
           MatchResultsRequest.field_r = AudioOutput.createOutput(param7, param2, 0, param3);
-          mh.field_d = AudioOutput.createOutput(param7, param2, 1, param1);
+          SpriteWidthsAndLobbySetup.field_d = AudioOutput.createOutput(param7, param2, 1, param1);
           MouseWheelInput.field_g = new PcmStreamMixer();
           DomainValidationStatus.field_a = param1 * 1000 / param0;
-          mh.field_d.setRootStream(MouseWheelInput.field_g);
+          SpriteWidthsAndLobbySetup.field_d.setRootStream(MouseWheelInput.field_g);
           WeightedCacheEntry.field_v = param6;
           WeightedCacheEntry.field_v.setMasterVolume(-82, AlternateAccountNameLoginRequest.field_k);
           if (param5 != 18246) {

@@ -88,7 +88,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
                   this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) FrameTimer.a(param2, 46));
                 } else {
                   if (var6 == 2) {
-                    this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) td.decodeRectanglePrimitive(false, param2));
+                    this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) DialWidgetStyle.decodeRectanglePrimitive(false, param2));
                   } else {
                     if (var6 == 3) {
                       this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) EllipsePrimitiveDecoder.decodeEllipsePrimitive((byte) 104, param2));

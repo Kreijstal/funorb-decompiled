@@ -35,7 +35,7 @@ final class PlayerContextMenu {
             2 == BirthDateValidationStatus.field_d)) {
             var7 = this.getTargetDisplayName(true);
             var4 = var7;
-            var5 = vo.findFriendByName(this.field_k, 0);
+            var5 = ThreeSliceButtonStyle.findFriendByName(this.field_k, 0);
             var6 = UiWidget.hasIgnoredPlayerWithName(this.field_k, 100) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
@@ -54,7 +54,7 @@ final class PlayerContextMenu {
                 if (!AudioAndDisplayState.field_b) {
                   this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, YawTransformConfiguration.field_b, -116), 8, 0);
                 }
-                this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, hh.field_d, 76), 18, 0);
+                this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, QuickChatAndRotationSupport.field_d, 76), 18, 0);
                 if (param0 != null) {
                   this.field_g = param0;
                   this.field_n.addTextMenuAction(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, DomainValidationStatus.field_b, -128), 19, 0);
@@ -229,13 +229,13 @@ final class PlayerContextMenu {
           this.field_c = param1.field_s;
           if (param1.field_s == 0) {
             if (TileTextureFilter.field_B == 0) {
-              this.field_n.addTextMenuAction(jk.field_a, 12, 0);
+              this.field_n.addTextMenuAction(ChatRankAndRasterSupport.field_a, 12, 0);
             }
-            this.field_n.addTextMenuAction(on.field_d, 13, 0);
+            this.field_n.addTextMenuAction(LobbyThemeAndLeaderboardSupport.field_d, 13, 0);
           }
           if (param1.field_s == 1) {
             if (ConfirmedEmailAvailabilityValidator.field_p == 0) {
-              this.field_n.addTextMenuAction(ng.field_b, 12, 0);
+              this.field_n.addTextMenuAction(MeshMaterialDecoder.field_b, 12, 0);
             }
             this.field_n.addTextMenuAction(ResizableModalDialog.field_P, 13, 0);
           }
@@ -269,7 +269,7 @@ final class PlayerContextMenu {
         if (param1 != 17) {
           return false;
         }
-        WeaveTextureFilter.field_z = new AbuseReportDialog(this.field_l.field_ob, this.field_l.field_C, this.field_l.field_Fb, this.field_l.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, this.field_k, this.field_o);
+        WeaveTextureFilter.field_z = new AbuseReportDialog(this.field_l.field_ob, this.field_l.field_C, this.field_l.field_Fb, this.field_l.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, FixedPointTrigAndRasterSupport.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, LobbyTabAndPlayerListState.field_e, this.field_k, this.field_o);
         return true;
     }
 
@@ -300,11 +300,11 @@ final class PlayerContextMenu {
           return true;
         }
         if (14 == param1) {
-          mj.a((byte) 4);
+          LobbyInitializationAndMath.a((byte) 4);
           return true;
         }
         if (param1 == 20) {
-          g.a((byte) -10);
+          FaceNormal.a((byte) -10);
           return true;
         }
         if (param1 != 19) {
@@ -449,7 +449,7 @@ final class PlayerContextMenu {
         if (param1 != 7) {
           return false;
         }
-        var14 = en.a(this.field_k, (byte) 67, this.field_e, param0);
+        var14 = GameTextAndContactActions.a(this.field_k, (byte) 67, this.field_e, param0);
         if (var14 == null) {
           if (param2 == 0) {
             return true;

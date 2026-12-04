@@ -145,9 +145,9 @@ final class NumericDateInputWidget extends DateInputWidget {
         ChatMessage var9 = null;
         var7 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (ce.field_b != TextLayout.field_g.field_d) {
-            ChatPanelAndBackButtonResources.field_b = ChatPanelAndBackButtonResources.field_b + (TextLayout.field_g.field_d - ce.field_b);
-            ce.field_b = TextLayout.field_g.field_d;
+          if (DisplayNameAndLobbySupport.field_b != TextLayout.field_g.field_d) {
+            ChatPanelAndBackButtonResources.field_b = ChatPanelAndBackButtonResources.field_b + (TextLayout.field_g.field_d - DisplayNameAndLobbySupport.field_b);
+            DisplayNameAndLobbySupport.field_b = TextLayout.field_g.field_d;
           }
           if (GameOptionUnlockResources.field_b > TextFieldValidator.field_i) {
             TextFieldValidator.field_i = TextFieldValidator.field_i + 1;
@@ -156,10 +156,10 @@ final class NumericDateInputWidget extends DateInputWidget {
             return;
           }
           FractalNoiseTextureFilter.c((byte) 77);
-          td.field_c.layoutWidgetInRaster(0, param0);
+          DialWidgetStyle.field_c.layoutWidgetInRaster(0, param0);
           if (TextLineMetrics.field_a != null) {
             if (MusicPatchNode.field_r) {
-              TextLineMetrics.field_a.processPointerInput(td.field_c.field_C, param0, (byte) 82, td.field_c.field_ob);
+              TextLineMetrics.field_a.processPointerInput(DialWidgetStyle.field_c.field_C, param0, (byte) 82, DialWidgetStyle.field_c.field_ob);
             } else {
               TextLineMetrics.field_a = null;
             }
@@ -168,7 +168,7 @@ final class NumericDateInputWidget extends DateInputWidget {
             var5 = DelayedIncomingPacket.field_q[var4_int];
             if (var5 != null) {
               if (var5.field_tb != 0) {
-                gh.a(var5, (byte) 42, var4_int);
+                ChatMenuActions.a(var5, (byte) 42, var4_int);
               }
               var6 = ArchiveProvider.getChatChannelVisibility(0, var4_int);
               VerticalGradientTextureFilter.field_C[var4_int].field_Db = CheckboxSpriteStyle.field_d[var6];
@@ -176,7 +176,7 @@ final class NumericDateInputWidget extends DateInputWidget {
             }
           }
           if (GameOverlayResources.field_c.field_tb != 0) {
-            WeaveTextureFilter.field_z = new AbuseReportDialog(GameOverlayResources.field_c.field_ob, GameOverlayResources.field_c.field_C, GameOverlayResources.field_c.field_Fb, GameOverlayResources.field_c.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, (String) null, 0L);
+            WeaveTextureFilter.field_z = new AbuseReportDialog(GameOverlayResources.field_c.field_ob, GameOverlayResources.field_c.field_C, GameOverlayResources.field_c.field_Fb, GameOverlayResources.field_c.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, FixedPointTrigAndRasterSupport.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, LobbyTabAndPlayerListState.field_e, (String) null, 0L);
           }
           var9 = RectangleTexturePrimitive.a(NetworkArchiveRequest.field_G, 55, param1, Archive.field_f);
           if (var9 != null) {

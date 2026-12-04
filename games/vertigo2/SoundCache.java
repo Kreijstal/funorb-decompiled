@@ -35,7 +35,7 @@ final class SoundCache {
           LabeledWidgetContainer.field_O = true;
           BufferedSocket.showLoginPanelForSession((byte) 52, true);
           int var1 = 39 % ((param0 - 88) / 32);
-          hn.field_w = 0;
+          PendingConnectionRequest.field_w = 0;
           return;
         }
         throw new IllegalStateException();

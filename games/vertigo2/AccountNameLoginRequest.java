@@ -20,7 +20,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= -43) {
-            stackIn_6_0 = (null != vo.findFriendByName(param0, 0));
+            stackIn_6_0 = (null != ThreeSliceButtonStyle.findFriendByName(param0, 0));
             return stackIn_6_0;
           }
           return true;
@@ -100,9 +100,9 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
         }
     }
 
-    tq getLoginRequestType(byte param0) {
+    LoginMethodPreference getLoginRequestType(byte param0) {
         if (param0 != -83) {
-          return (tq) null;
+          return (LoginMethodPreference) null;
         }
         return MatchingFieldValidator.field_n;
     }
@@ -175,7 +175,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
           var4 = 1;
           var5 = 1;
         }
-        BirthDateValidationStatus.field_g = hh.buildFixedPointRotationMatrix(var5 * var2, var4 * var2, false);
+        BirthDateValidationStatus.field_g = QuickChatAndRotationSupport.buildFixedPointRotationMatrix(var5 * var2, var4 * var2, false);
     }
 
     public static void clearSharedClientText(int param0) {
@@ -204,7 +204,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
           if (param16 != 20412) {
             return;
           }
-          on.configureInterfaceTheme(param6, param3, param9, param18, param1, param7, param12, new NineSliceFrame(param4), new NineSliceFrame(param13), param0, (byte) 24, param19, new NineSliceFrame(param10), param11, param17, param14, param8, param2, param15, param5);
+          LobbyThemeAndLeaderboardSupport.configureInterfaceTheme(param6, param3, param9, param18, param1, param7, param12, new NineSliceFrame(param4), new NineSliceFrame(param13), param0, (byte) 24, param19, new NineSliceFrame(param10), param11, param17, param14, param8, param2, param15, param5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -253,7 +253,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
         }
     }
 
-    final static void c(int param0) {
+    final static void readMatchResultBreakdownReply(int param0) {
         String[][] dupTemp$0 = null;
         int[][] dupTemp$1 = null;
         RuntimeException decompiledCaughtException = null;
@@ -304,9 +304,9 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               Vertigo2.field_I[var6_int] = var13.readString(128);
             }
-            vl.a(var5, var4, -26418);
+            HighscoreSummaryRow.ensureRankingWorkspace(var5, var4, -26418);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
-              vd.a(var15, 11591);
+              RoomPlayerListAndSpriteSupport.a(var15, 11591);
               if (0 == var6_intLifetime1) {
                 var3.field_s = ValidatedTextField.field_U;
                 var3.field_y = EditableTextField.field_P;
@@ -317,7 +317,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
                 PlayerState.appendPlayerMatchStats(EditableTextField.field_P, DateInputWidget.field_E, true, var6_intLifetime1, ValidatedTextField.field_U, DisplacementTextureFilter.field_z);
               }
             }
-            JaggrabClient.a(var5, 2);
+            JaggrabClient.sortMatchResultBreakdowns(var5, 2);
             dupTemp$0 = new String[2][var5];
             var3.field_t = dupTemp$0;
             var6 = dupTemp$0;
@@ -330,7 +330,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
             while (var8 > var9) {
               var11 = DropTargetWidgetContainer.field_I[var9];
               var6[0][var10] = Vertigo2.field_I[var11];
-              var7[0][var10 * 4] = on.field_e[var11];
+              var7[0][var10 * 4] = LobbyThemeAndLeaderboardSupport.field_e[var11];
               var7[0][4 * var10 + 1] = IntrusiveNode.field_g[var11];
               var7[0][2 + 4 * var10] = LevelScoreSubmission.field_p[var11];
               var7[0][4 * var10 + 3] = TickMarkSlider.field_N[var11];
@@ -348,7 +348,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = DropTargetWidgetContainer.field_I[var5 + var9Lifetime1];
               var6[1][var14] = Vertigo2.field_I[var11Lifetime1];
-              var7[1][4 * var14] = on.field_e[var11Lifetime1];
+              var7[1][4 * var14] = LobbyThemeAndLeaderboardSupport.field_e[var11Lifetime1];
               var7[1][1 + var14 * 4] = IntrusiveNode.field_g[var11Lifetime1];
               var7[1][var14 * 4 + 2] = LevelScoreSubmission.field_p[var11Lifetime1];
               var7[1][3 + 4 * var14] = TickMarkSlider.field_N[var11Lifetime1];

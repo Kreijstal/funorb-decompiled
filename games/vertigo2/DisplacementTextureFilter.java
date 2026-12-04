@@ -26,17 +26,17 @@ final class DisplacementTextureFilter extends TextureOperator {
               LobbyRoom.field_sc = false;
               var3_int = 1;
             }
-            tq.drawStartupProgressBar(LevelSimulation.field_M, var3_int != 0, MidiPcmStream.h(2), (byte) -128, ScrollableWidgetPane.getStartupLoadingPercent((byte) -18));
+            LoginMethodPreference.drawStartupProgressBar(LevelSimulation.field_M, var3_int != 0, MidiPcmStream.h(2), (byte) -128, ScrollableWidgetPane.getStartupLoadingPercent((byte) -18));
           } else {
             if (!NanoFrameTimer.isStartupLogoAnimationFinished((byte) 107)) {
               SoftwareRasterizer.clearRaster();
               IrregularBrickTextureFilter.a((byte) 115, 240, 320);
               ByteStorage.drawRasterToCanvas(0, (byte) -97, param2, 0);
             } else {
-              if (hn.field_w != 0) {
+              if (PendingConnectionRequest.field_w != 0) {
                 AnimatedMenuBackdrop.drawLoadingOverlayToCanvas(-1243, param2);
               } else {
-                td.drawAccountOverlayBackdrop(param1, false, (byte) -77);
+                DialWidgetStyle.drawAccountOverlayBackdrop(param1, false, (byte) -77);
                 ByteStorage.drawRasterToCanvas(0, (byte) -11, param2, 0);
               }
             }
@@ -93,7 +93,7 @@ final class DisplacementTextureFilter extends TextureOperator {
             var10 = var30[var9] * 255 >> 12 & 255;
             var11 = this.field_D * var31[var9] >> 12;
             var12 = JaggrabClient.field_b[var10] * var11 >> 12;
-            var13 = eh.field_b[var10] * var11 >> 12;
+            var13 = FixedPointTrigAndRasterSupport.field_b[var10] * var11 >> 12;
             var14 = (var12 >> 12) + var9 & TileTextureFilter.field_z;
             var15 = param1 + (var13 >> 12) & CrossfadingMidiPcmStream.field_x;
             var32 = this.getInputColorRow(0, 3, var15);
@@ -188,7 +188,7 @@ final class DisplacementTextureFilter extends TextureOperator {
           var7 = (4082 & var25[var6]) >> 4;
           var8 = this.field_D * var26[var6] >> 12;
           var9 = var8 * JaggrabClient.field_b[var7] >> 12;
-          var10 = var8 * eh.field_b[var7] >> 12;
+          var10 = var8 * FixedPointTrigAndRasterSupport.field_b[var7] >> 12;
           var11 = var6 + (var9 >> 12) & TileTextureFilter.field_z;
           var12 = (var10 >> 12) + param0 & CrossfadingMidiPcmStream.field_x;
           var27 = this.getInputMonochromeRow(0, -1, var12);

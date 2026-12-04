@@ -107,17 +107,17 @@ final class FixedCapacityNodeCache {
         if (param0 > 14) {
           CampaignScoreSubmission.field_w = null;
           SlopeMagnitudeTextureFilter.field_y = (byte[][]) null;
-          pc.field_a = null;
-          ca.field_a = null;
-          mh.field_c = null;
+          SpriteOffsetsAndLobbyNotice.field_a = null;
+          LobbyLayoutAndPacketState.field_a = null;
+          SpriteWidthsAndLobbySetup.field_c = null;
           return;
         }
         FixedCapacityNodeCache.clearDecodedSpriteScratch((byte) 27);
         CampaignScoreSubmission.field_w = null;
         SlopeMagnitudeTextureFilter.field_y = (byte[][]) null;
-        pc.field_a = null;
-        ca.field_a = null;
-        mh.field_c = null;
+        SpriteOffsetsAndLobbyNotice.field_a = null;
+        LobbyLayoutAndPacketState.field_a = null;
+        SpriteWidthsAndLobbySetup.field_c = null;
     }
 
     FixedCapacityNodeCache(int param0) {

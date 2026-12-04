@@ -62,7 +62,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         this.field_I.setDateValidator(-11808, new BirthDateValidator());
         this.field_J = new InteractiveWidget(CampaignScoreSubmission.field_x, (WidgetEventListener) (this));
         this.field_G = new UiWidget[]{(UiWidget) ((Object) this.field_I), (UiWidget) ((Object) this.field_J)};
-        this.field_J.listener = (WidgetListener) ((Object) new vo());
+        this.field_J.listener = (WidgetListener) ((Object) new ThreeSliceButtonStyle());
         this.refreshLayout(-128);
     }
 
@@ -180,13 +180,13 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             var6 = (SocialListPlayerRow) (var4.nextBackward(75));
           }
           if (RadialSelectorWidget.field_O.field_Hb.field_tb != 0) {
-            rc.field_d = new ContactNamePrompt(RadialSelectorWidget.field_O.field_Hb.field_ob, RadialSelectorWidget.field_O.field_Hb.field_C, RadialSelectorWidget.field_O.field_Hb.field_Fb, RadialSelectorWidget.field_O.field_Hb.field_db, DualLinkNode.field_r, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+            PlayerNameAndMenuSupport.field_d = new ContactNamePrompt(RadialSelectorWidget.field_O.field_Hb.field_ob, RadialSelectorWidget.field_O.field_Hb.field_C, RadialSelectorWidget.field_O.field_Hb.field_Fb, RadialSelectorWidget.field_O.field_Hb.field_db, DualLinkNode.field_r, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
             AccountNameAvailabilityValidator.field_n = 2;
           }
           if (RadialSelectorWidget.field_O.field_Kb.field_tb == 0) {
             return;
           }
-          rc.field_d = new ContactNamePrompt(RadialSelectorWidget.field_O.field_Kb.field_ob, RadialSelectorWidget.field_O.field_Kb.field_C, RadialSelectorWidget.field_O.field_Kb.field_Fb, RadialSelectorWidget.field_O.field_Kb.field_db, WeightedCacheEntry.field_y, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+          PlayerNameAndMenuSupport.field_d = new ContactNamePrompt(RadialSelectorWidget.field_O.field_Kb.field_ob, RadialSelectorWidget.field_O.field_Kb.field_C, RadialSelectorWidget.field_O.field_Kb.field_Fb, RadialSelectorWidget.field_O.field_Kb.field_db, WeightedCacheEntry.field_y, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
           AccountNameAvailabilityValidator.field_n = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -242,7 +242,7 @@ final class BitPacketBuffer extends PacketBuffer {
         super(param0);
     }
 
-    final static void k(int param0, int param1) {
+    final static void selectGraphicsQualityPreset(int param0, int param1) {
         int var2;
         int var3;
         var3 = Vertigo2.field_L ? 1 : 0;
@@ -253,21 +253,21 @@ final class BitPacketBuffer extends PacketBuffer {
         var2 = param1;
         if (var2 == 0) {
           RichTextWidget.field_L = 1;
-          be.field_q = false;
+          PendingIntegerArrayRequest.field_q = false;
           EllipseTexturePrimitive.field_n = 1;
           TriangleRasterizer.field_i = true;
-          hn.field_t = false;
+          PendingConnectionRequest.field_t = false;
           LevelCamera.field_r = false;
           HorizontalGradientTextureFilter.field_C = false;
           return;
         }
         if (var2 == 1) {
           EllipseTexturePrimitive.field_n = 0;
-          be.field_q = false;
+          PendingIntegerArrayRequest.field_q = false;
           TriangleRasterizer.field_i = true;
           HorizontalGradientTextureFilter.field_C = true;
           RichTextWidget.field_L = 1;
-          hn.field_t = true;
+          PendingConnectionRequest.field_t = true;
           LevelCamera.field_r = true;
           return;
         }
@@ -275,9 +275,9 @@ final class BitPacketBuffer extends PacketBuffer {
           return;
         }
         LevelCamera.field_r = true;
-        hn.field_t = true;
+        PendingConnectionRequest.field_t = true;
         EllipseTexturePrimitive.field_n = 0;
-        be.field_q = true;
+        PendingIntegerArrayRequest.field_q = true;
         HorizontalGradientTextureFilter.field_C = true;
         RichTextWidget.field_L = 0;
         TriangleRasterizer.field_i = false;

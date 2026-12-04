@@ -136,7 +136,7 @@ abstract class WidgetWrapper extends UiWidget implements WidgetContainerMarker {
         int var8 = 0;
         try {
           var2_int = PacketBuffer.field_n;
-          var3 = gb.field_d;
+          var3 = MenuProjectionAndPointerState.field_d;
           if (param1) {
             field_D = (IntrusiveDeque) null;
           }

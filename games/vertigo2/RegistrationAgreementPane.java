@@ -59,10 +59,10 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         if (GameOptionUnlockResources.field_b != TextFieldValidator.field_i) {
           var2 = GameOptionUnlockResources.field_b * GameOptionUnlockResources.field_b;
           var3 = var2 - TextFieldValidator.field_i * TextFieldValidator.field_i;
-          param1 = param1 + (-param1 + ce.field_b) * var3 / var2;
+          param1 = param1 + (-param1 + DisplayNameAndLobbySupport.field_b) * var3 / var2;
         }
-        td.field_c.setBoundsAndResetScroll(91, 640, 120, param1, TextFieldStyle.field_w);
-        ProxyAuthenticationRequiredException.a(640, Archive.field_j, 0, -24 + ce.field_b, param0 - 4880, NetworkArchiveRequest.field_G, 5);
+        DialWidgetStyle.field_c.setBoundsAndResetScroll(91, 640, 120, param1, TextFieldStyle.field_w);
+        ProxyAuthenticationRequiredException.a(640, Archive.field_j, 0, -24 + DisplayNameAndLobbySupport.field_b, param0 - 4880, NetworkArchiveRequest.field_G, 5);
     }
 
     RegistrationAgreementPane(AccountCreationResultPanel param0) {
@@ -75,7 +75,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         try {
           this.field_E = param0;
           this.field_P = new InteractiveWidget(CampaignScoreSubmission.field_x, (WidgetEventListener) null);
-          this.field_P.listener = (WidgetListener) ((Object) new vo());
+          this.field_P.listener = (WidgetListener) ((Object) new ThreeSliceButtonStyle());
           var7 = Vertigo2.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(0), this.getAgreementLinkClosingTag((byte) -88)}, BlastDebrisModel.field_n, -127);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(WeightedCacheEntry.field_x, 0, 0, 0, 0, 16777215, -1, 3, 0, WeightedCacheEntry.field_x.field_z, -1, 2147483647, true);

@@ -126,12 +126,12 @@ abstract class TextLayout {
         RichTextLayout.field_q = new String[37];
         RichTextLayout.field_q[8] = null;
         RichTextLayout.field_q[9] = QuickChatHelpPanel.field_Jb;
-        RichTextLayout.field_q[2] = gb.field_a;
+        RichTextLayout.field_q[2] = MenuProjectionAndPointerState.field_a;
         RichTextLayout.field_q[11] = HashNoiseTextureFilter.field_B;
         RichTextLayout.field_q[3] = ClientException.field_c;
         RichTextLayout.field_q[5] = AccountCreationResultPanel.field_vb;
         RichTextLayout.field_q[6] = LobbyAndChatMessages.field_b;
-        RichTextLayout.field_q[13] = pb.field_a;
+        RichTextLayout.field_q[13] = MeshRasterAndLobbyResources.field_a;
         RichTextLayout.field_q[1] = MultiplayerLobbyState.field_a;
         RichTextLayout.field_q[4] = KaleidoscopeTextureFilter.field_A;
         RichTextLayout.field_q[7] = ArchiveRequest.field_x;
@@ -145,14 +145,14 @@ abstract class TextLayout {
         if (param0 != -52) {
           return;
         }
-        RichTextLayout.field_q[31] = vo.field_v;
+        RichTextLayout.field_q[31] = ThreeSliceButtonStyle.field_v;
         RichTextLayout.field_q[19] = GameOptionUnlockResources.field_a;
         RichTextLayout.field_q[24] = AccountRegistrationPanel.field_K;
         RichTextLayout.field_q[26] = RasterStateSnapshot.field_p + RegistrationAgreementPane.field_F[1];
         RichTextLayout.field_q[34] = ByteStorage.field_b;
         RichTextLayout.field_q[35] = ChatHistoryAndClientUi.field_a;
         RichTextLayout.field_q[25] = RegistrationAgreementPane.field_F[0] + SelectiveColorScaleTextureFilter.field_y;
-        RichTextLayout.field_q[29] = vo.field_v;
+        RichTextLayout.field_q[29] = ThreeSliceButtonStyle.field_v;
         RichTextLayout.field_q[14] = NormalMapTextureFilter.field_G[0];
         RichTextLayout.field_q[30] = CampaignScoreSubmission.field_B;
         RichTextLayout.field_q[23] = ResizableModalDialog.field_Q;
@@ -161,7 +161,7 @@ abstract class TextLayout {
         RichTextLayout.field_q[15] = NormalMapTextureFilter.field_G[1];
         RichTextLayout.field_q[18] = BirthDateValidator.field_n[1];
         RichTextLayout.field_q[28] = AccountNameAndModeSupport.field_a;
-        RichTextLayout.field_q[36] = ja.normalizeInitialCapitalization(GrayscaleTintTextureFilter.field_C, (byte) -44);
+        RichTextLayout.field_q[36] = LobbyTabAndPlayerListState.normalizeInitialCapitalization(GrayscaleTintTextureFilter.field_C, (byte) -44);
         AnimationSkeleton.field_q = new String[23];
         AnimationSkeleton.field_q[7] = AccountCreationResultPanel.field_vb.toLowerCase();
         AnimationSkeleton.field_q[17] = RichTextLayout.field_q[29].toLowerCase();
@@ -180,28 +180,28 @@ abstract class TextLayout {
         AnimationSkeleton.field_q[14] = ValidationStatusIcon.field_I.toLowerCase();
         AnimationSkeleton.field_q[19] = GrayscaleTintTextureFilter.field_C.toLowerCase();
         AnimationSkeleton.field_q[21] = CrossPatternTextureFilter.field_E.toLowerCase();
-        td.field_l = new String[11];
-        td.field_l[9] = FullscreenStatusDialog.field_ab;
-        td.field_l[6] = ValidationStatusIcon.field_I;
-        td.field_l[0] = SecondaryNodeDeque.field_c;
-        td.field_l[8] = DialogMessagePane.field_G;
-        td.field_l[4] = MatchResultsRequest.field_z;
-        td.field_l[10] = rp.field_d;
+        DialWidgetStyle.field_l = new String[11];
+        DialWidgetStyle.field_l[9] = FullscreenStatusDialog.field_ab;
+        DialWidgetStyle.field_l[6] = ValidationStatusIcon.field_I;
+        DialWidgetStyle.field_l[0] = SecondaryNodeDeque.field_c;
+        DialWidgetStyle.field_l[8] = DialogMessagePane.field_G;
+        DialWidgetStyle.field_l[4] = MatchResultsRequest.field_z;
+        DialWidgetStyle.field_l[10] = SpriteTextureMeshRenderer.field_d;
         ValidationStatusWidget.field_U = new String[10];
-        td.field_l[2] = RotationQuaternion.field_l;
-        td.field_l[1] = DomainValidationStatus.field_e;
-        td.field_l[5] = MenuSelectionCursor.field_e;
-        td.field_l[3] = ua.field_d;
-        td.field_l[7] = MusicPatchNode.field_t;
+        DialWidgetStyle.field_l[2] = RotationQuaternion.field_l;
+        DialWidgetStyle.field_l[1] = DomainValidationStatus.field_e;
+        DialWidgetStyle.field_l[5] = MenuSelectionCursor.field_e;
+        DialWidgetStyle.field_l[3] = LobbyStyleAndMessageResources.field_d;
+        DialWidgetStyle.field_l[7] = MusicPatchNode.field_t;
         ValidationStatusWidget.field_U[0] = SamplePlaybackEntry.field_s;
         ValidationStatusWidget.field_U[5] = MouseClickAndLobbyFrameState.field_a;
         ValidationStatusWidget.field_U[7] = PlayerContextMenu.field_b;
-        ValidationStatusWidget.field_U[8] = pb.field_d;
+        ValidationStatusWidget.field_U[8] = MeshRasterAndLobbyResources.field_d;
         ValidationStatusWidget.field_U[2] = HslAdjustmentTextureFilter.field_L;
         ValidationStatusWidget.field_U[4] = GameApplet.field_c;
         ValidationStatusWidget.field_U[1] = AnimatedMenuBackdrop.field_e;
         ValidationStatusWidget.field_U[6] = PlayerContextMenu.field_a;
-        ValidationStatusWidget.field_U[3] = le.field_e;
+        ValidationStatusWidget.field_U[3] = GameHelpAndAccountText.field_e;
         ValidationStatusWidget.field_U[9] = ServerReplyDispatcher.field_d;
     }
 

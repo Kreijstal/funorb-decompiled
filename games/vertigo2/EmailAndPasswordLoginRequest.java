@@ -18,9 +18,9 @@ final class EmailAndPasswordLoginRequest extends LoginCredentialRequest {
         field_h = null;
     }
 
-    final tq getLoginRequestType(byte param0) {
+    final LoginMethodPreference getLoginRequestType(byte param0) {
         if (param0 != -83) {
-          return (tq) null;
+          return (LoginMethodPreference) null;
         }
         return LobbyTabLayout.field_e;
     }

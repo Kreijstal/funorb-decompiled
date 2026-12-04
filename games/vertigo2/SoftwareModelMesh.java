@@ -1388,7 +1388,7 @@ final class SoftwareModelMesh extends ModelMesh {
           }
         }
         if (field_B) {
-          sf.a(field_jb, (byte) 17, var7 - 1, 0, field_c);
+          MedalTimeAndNameStatus.sortPairedIntArrays(field_jb, (byte) 17, var7 - 1, 0, field_c);
           if (this.field_H == null) {
             for (var8Lifetime2 = 0; var8Lifetime2 < var7; var8Lifetime2++) {
               this.drawFace(field_c[var8Lifetime2]);
@@ -2024,13 +2024,13 @@ final class SoftwareModelMesh extends ModelMesh {
         int var10;
         int var11;
         int var12;
-        sg var13;
+        VertexNormalAccumulator var13;
         int var14;
         int var15;
         int var16;
         int[] var17;
-        g var18;
-        g var19;
+        FaceNormal var18;
+        FaceNormal var19;
         int[] var20;
         int var9Lifetime1;
         int var10Lifetime1;

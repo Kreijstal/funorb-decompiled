@@ -55,7 +55,7 @@ final class ConnectionPhase {
         if (param0 <= 34) {
           return true;
         }
-        if (ir.field_c == this) {
+        if (PacketDelayAndLobbyResources.field_c == this) {
           return true;
         }
         if (Vertigo2.field_E == this) {

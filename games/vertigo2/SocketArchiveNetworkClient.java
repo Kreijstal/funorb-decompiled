@@ -338,10 +338,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         int var5;
         int var6;
         if (param0) {
-          if (on.field_e[param1] < on.field_e[param3]) {
+          if (LobbyThemeAndLeaderboardSupport.field_e[param1] < LobbyThemeAndLeaderboardSupport.field_e[param3]) {
             return true;
           }
-          if (on.field_e[param1] > on.field_e[param3]) {
+          if (LobbyThemeAndLeaderboardSupport.field_e[param1] > LobbyThemeAndLeaderboardSupport.field_e[param3]) {
             return false;
           }
           if (BumpLightingTextureFilter.field_A[param1] < BumpLightingTextureFilter.field_A[param3]) {
@@ -357,10 +357,10 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           if (BumpLightingTextureFilter.field_A[param1] > BumpLightingTextureFilter.field_A[param3]) {
             return false;
           }
-          if (on.field_e[param1] < on.field_e[param3]) {
+          if (LobbyThemeAndLeaderboardSupport.field_e[param1] < LobbyThemeAndLeaderboardSupport.field_e[param3]) {
             return true;
           }
-          if (on.field_e[param3] < on.field_e[param1]) {
+          if (LobbyThemeAndLeaderboardSupport.field_e[param3] < LobbyThemeAndLeaderboardSupport.field_e[param1]) {
             return false;
           }
         }

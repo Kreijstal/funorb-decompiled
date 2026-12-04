@@ -15,7 +15,7 @@ final class QuickChatMenu extends UiPanel {
     private int field_Ub;
     private int field_Qb;
     static String[] field_Sb;
-    private nk[] field_Lb;
+    private IconLabelWidget[] field_Lb;
     private int field_Kb;
     private int field_Nb;
 
@@ -92,7 +92,7 @@ final class QuickChatMenu extends UiPanel {
           var18 = var17;
           this.field_Mb = 2 + var18.field_z + var18.field_M;
           this.field_Rb = this.field_Mb * this.field_Tb;
-          this.field_Lb = new nk[this.field_Tb];
+          this.field_Lb = new IconLabelWidget[this.field_Tb];
           this.field_Nb = 0;
           var11 = "<col=999999>";
           var12 = "</col>";
@@ -105,7 +105,7 @@ final class QuickChatMenu extends UiPanel {
               -1 == this.field_Ob[var13]) {
               var14 = ChatPanelSetup.field_g;
             }
-            this.field_Lb[var13] = new nk(0L, param2, (UiPanel) null, param3, (Sprite) (var14), param6[var13]);
+            this.field_Lb[var13] = new IconLabelWidget(0L, param2, (UiPanel) null, param3, (Sprite) (var14), param6[var13]);
             this.addChildWidget(this.field_Lb[var13], 118);
             var15 = var17.stringWidth(param6[var13]);
             if (var15 > this.field_Nb) {
@@ -206,10 +206,10 @@ final class QuickChatMenu extends UiPanel {
 
     final void resetMenuSelection(byte param0) {
         int var3 = 0;
-        nk var4 = null;
+        IconLabelWidget var4 = null;
         int var5 = Vertigo2.field_L ? 1 : 0;
-        nk[] var6 = this.field_Lb;
-        nk[] var2 = var6;
+        IconLabelWidget[] var6 = this.field_Lb;
+        IconLabelWidget[] var2 = var6;
         for (var3 = 0; var6.length > var3; var3++) {
           var4 = var6[var3];
           var4.field_tb = 0;
@@ -280,9 +280,9 @@ final class QuickChatMenu extends UiPanel {
 
     final void processPickedMenuOptions(int param0, int param1, int param2) {
         int var4_int = 0;
-        nk var5;
+        IconLabelWidget var5;
         int var6;
-        nk stackIn_7_0 = null;
+        IconLabelWidget stackIn_7_0 = null;
         boolean stackIn_8_1 = false;
         QuickChatMenu var4;
         QuickChatMenu var7;
@@ -321,10 +321,10 @@ final class QuickChatMenu extends UiPanel {
 
     final boolean hasPressedMenuOption(int param0) {
         int var4 = 0;
-        nk var5 = null;
+        IconLabelWidget var5 = null;
         int var6 = Vertigo2.field_L ? 1 : 0;
         int var2 = 0;
-        nk[] var3 = this.field_Lb;
+        IconLabelWidget[] var3 = this.field_Lb;
         for (var4 = param0; var3.length > var4; var4++) {
           var5 = var3[var4];
           var2 = var2 | (0 != var5.field_tb ? 1 : 0);

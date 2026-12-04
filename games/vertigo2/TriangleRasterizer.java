@@ -1732,7 +1732,7 @@ final class TriangleRasterizer {
         field_b = param3 - param1;
         TriangleRasterizer.centerProjection();
         if (field_a.length < field_b) {
-          field_a = new int[qp.roundUpPowerOfTwo(field_b, 65)];
+          field_a = new int[AccountPacketAndNumericSupport.roundUpPowerOfTwo(field_b, 65)];
         }
         int var4 = param1 * SoftwareRasterizer.field_e + param0;
         for (var5 = 0; var5 < field_b; var5++) {

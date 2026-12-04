@@ -24,15 +24,15 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (param0 != 3614) {
             field_o = (String) null;
           }
-          if (this.field_m.getValidationStatus(-1, param1) == ir.field_a) {
+          if (this.field_m.getValidationStatus(-1, param1) == PacketDelayAndLobbyResources.field_a) {
             stackIn_4_0 = this.field_m.getValidationMessage(3614, param1);
             return stackIn_4_0;
           }
-          if (this.getValidationStatus(param0 - 3615, param1) != ir.field_a) {
-            stackIn_9_0 = mh.field_b;
+          if (this.getValidationStatus(param0 - 3615, param1) != PacketDelayAndLobbyResources.field_a) {
+            stackIn_9_0 = SpriteWidthsAndLobbySetup.field_b;
             return stackIn_9_0;
           }
-          stackIn_7_0 = vl.field_b;
+          stackIn_7_0 = HighscoreSummaryRow.field_b;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -69,8 +69,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_m.getValidationStatus(param0, param1) == ir.field_a) {
-            stackIn_2_0 = ir.field_a;
+          if (this.field_m.getValidationStatus(param0, param1) == PacketDelayAndLobbyResources.field_a) {
+            stackIn_2_0 = PacketDelayAndLobbyResources.field_a;
             return stackIn_2_0;
           }
           if (!param1.equals(this.field_n)) {
@@ -83,7 +83,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             this.field_r = var3.isValidationAccepted((byte) -119);
           }
           if (!this.field_r) {
-            stackIn_12_0 = ir.field_a;
+            stackIn_12_0 = PacketDelayAndLobbyResources.field_a;
           } else {
             stackIn_12_0 = GuestPlayConfirmationForm.field_G;
           }

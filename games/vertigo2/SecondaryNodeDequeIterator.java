@@ -22,7 +22,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           return true;
         }
         if (DebouncedFieldValidator.field_f == 13) {
-          on.a(9110);
+          LobbyThemeAndLeaderboardSupport.a(9110);
           return true;
         }
         if (DebouncedFieldValidator.field_f == 102) {

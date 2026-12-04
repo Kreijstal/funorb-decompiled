@@ -12,7 +12,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.field_F = new InteractiveWidget(TextHotspotBounds.field_r, (WidgetEventListener) null);
         this.field_E = new InteractiveWidget(ChatPanelAndBackButtonResources.field_a, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(PixelCacheSlot.field_o, (WidgetEventListener) null);
-        vo var1 = new vo();
+        ThreeSliceButtonStyle var1 = new ThreeSliceButtonStyle();
         this.field_F.listener = (WidgetListener) ((Object) var1);
         this.field_E.listener = (WidgetListener) ((Object) var1);
         this.field_H.listener = (WidgetListener) ((Object) var1);
@@ -137,10 +137,10 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
           TextureMaterialProperties.field_g = param3;
           GameOverlayResources.field_b = param1;
           var7 = (CharSequence) ((Object) param1);
-          ToggleOptionWidget.field_Kb = rc.a(var7, 320);
+          ToggleOptionWidget.field_Kb = PlayerNameAndMenuSupport.normalizePlayerName(var7, 320);
           VerticalScrollbar.field_Nb = param4;
           var6 = QuickChatMenuBuilder.buildQuickChatPhraseMenu(GameMenuScreen.field_c, NineSliceFrame.field_g, 40, param0, DefaultTextWidgetRenderer.field_h);
-          hh.showQuickChatMenu(-42, var6);
+          QuickChatAndRotationSupport.showQuickChatMenu(-42, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -147,9 +147,9 @@ final class MovingLevelTile extends LevelTile {
           Bzip2State.field_q[1] = this.field_s;
           if (this.field_p == 23 &&
             (this.field_s + (this.field_l + this.field_g) & 15) == 0) {
-            Bzip2State.field_q[0] = Bzip2State.field_q[0] + (-4 + be.nextClientRandomInt(9, (byte) 83));
-            Bzip2State.field_q[1] = Bzip2State.field_q[1] + (be.nextClientRandomInt(9, (byte) 83) - 4);
-            Bzip2State.field_q[2] = Bzip2State.field_q[2] + (-4 + be.nextClientRandomInt(9, (byte) 83));
+            Bzip2State.field_q[0] = Bzip2State.field_q[0] + (-4 + PendingIntegerArrayRequest.nextClientRandomInt(9, (byte) 83));
+            Bzip2State.field_q[1] = Bzip2State.field_q[1] + (PendingIntegerArrayRequest.nextClientRandomInt(9, (byte) 83) - 4);
+            Bzip2State.field_q[2] = Bzip2State.field_q[2] + (-4 + PendingIntegerArrayRequest.nextClientRandomInt(9, (byte) 83));
           }
           if (var6_int == 10 ||
             var6_int == 5 ||

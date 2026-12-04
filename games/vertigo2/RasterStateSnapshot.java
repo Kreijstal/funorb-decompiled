@@ -31,7 +31,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
         var14 = Vertigo2.field_L ? 1 : 0;
         try {
           var6_int = param3 + (2 + (485 + (param1 + 8))) + 8;
-          MultiplayerStatusMessages.field_f.setBoundsAndResetScroll(89, var6_int - 6, -6 + td.field_c.field_db, 3, 3);
+          MultiplayerStatusMessages.field_f.setBoundsAndResetScroll(89, var6_int - 6, -6 + DialWidgetStyle.field_c.field_db, 3, 3);
           var7 = -5 + MultiplayerStatusMessages.field_f.field_db;
           DisplacementTextureFilter.field_C.setBoundsAndResetScroll(94, 485 + param1 + (2 + param3), param2, var7 - param2, 5);
           SharedPanelAndClientSettingsResources.field_d.setBoundsAndResetScroll(115, -param1 + DisplacementTextureFilter.field_C.field_Fb - TextureMaterialProperties.field_b.field_Fb, param2, 0, param1);
@@ -41,7 +41,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
           if (null != TextLineMetrics.field_a) {
             TextLineMetrics.field_a.setBounds(false, LabeledWidgetContainer.field_R.field_wb, LabeledWidgetContainer.field_R.field_N, LabeledWidgetContainer.field_R.field_db, LabeledWidgetContainer.field_R.field_Fb);
           }
-          var8 = -param1 + (td.field_c.field_Fb - var6_int);
+          var8 = -param1 + (DialWidgetStyle.field_c.field_Fb - var6_int);
           var9 = var8 / 2;
           var10 = param4 + var9 + param1;
           var11 = 0;
@@ -52,14 +52,14 @@ final class RasterStateSnapshot extends IntrusiveNode {
           while (var12 < 6) {
             if (var12 >= 5 ||
               DelayedIncomingPacket.field_q[var12] != null) {
-              var13 = var11 * (td.field_c.field_db - 6 + 2) / (1 + ModalDialogHost.field_L) + 3;
+              var13 = var11 * (DialWidgetStyle.field_c.field_db - 6 + 2) / (1 + ModalDialogHost.field_L) + 3;
               var11++;
-              var7Lifetime1 = -var13 + (var11 * (td.field_c.field_db - 6 + 2) / (1 + ModalDialogHost.field_L) + 3) - 2;
+              var7Lifetime1 = -var13 + (var11 * (DialWidgetStyle.field_c.field_db - 6 + 2) / (1 + ModalDialogHost.field_L) + 3) - 2;
               if (var12 >= 5) {
                 GameOverlayResources.field_c.setBoundsAndResetScroll(param0 + 95, var8, var7Lifetime1, var13, var6_int);
               } else {
                 DelayedIncomingPacket.field_q[var12].setBoundsAndResetScroll(112, var8, var7Lifetime1, var13, var6_int);
-                gh.field_d[var12].setBoundsAndResetScroll(126, -param1 + var9, var7Lifetime1, 0, param1);
+                ChatMenuActions.field_d[var12].setBoundsAndResetScroll(126, -param1 + var9, var7Lifetime1, 0, param1);
                 VerticalGradientTextureFilter.field_C[var12].setBoundsAndResetScroll(78, param4, -param5 + var7Lifetime1 - param5, param5, var9);
                 LabeledWidgetContainer.field_M[var12].setBoundsAndResetScroll(param0 ^ 91, -param1 + (var8 - var10), -param5 - param5 + var7Lifetime1, param5, var10);
               }

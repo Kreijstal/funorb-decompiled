@@ -32,7 +32,7 @@ final class SpriteLookupAndChatRateLimit {
             return (Sprite) (stackIn_2_0);
           }
           if (param2 <= -72) {
-            stackIn_7_0 = td.createFirstDecodedRgbOrArgbSprite(4205);
+            stackIn_7_0 = DialWidgetStyle.createFirstDecodedRgbOrArgbSprite(4205);
             return stackIn_7_0;
           }
           stackIn_5_0 = (Sprite) null;

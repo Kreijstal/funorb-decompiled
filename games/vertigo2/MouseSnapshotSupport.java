@@ -12,12 +12,12 @@ final class MouseSnapshotSupport {
         synchronized (var1) {
           SecondaryNodeDequeIterator.field_a = SecondaryNodeDequeIterator.field_a + 1;
           QuickChatPhraseDefinition.field_v = DisplayMode.field_f;
-          PacketBuffer.field_n = ja.field_h;
-          gb.field_d = ca.field_c;
+          PacketBuffer.field_n = LobbyTabAndPlayerListState.field_h;
+          MenuProjectionAndPointerState.field_d = LobbyLayoutAndPacketState.field_c;
           PlayerState.field_s = SavedLoginMethod.field_f;
           SavedLoginMethod.field_f = param0;
           MouseClickAndLobbyFrameState.field_c = LevelCompletionAndScoreResources.field_a;
-          ModalDialogHost.field_N = hn.field_o;
+          ModalDialogHost.field_N = PendingConnectionRequest.field_o;
           MultiplayerLobbyState.field_e = NodeHashTableIterator.field_e;
           LevelCompletionAndScoreResources.field_a = 0;
         }

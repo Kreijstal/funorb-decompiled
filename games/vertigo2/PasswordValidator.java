@@ -45,7 +45,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_8_0 = IntrusiveDeque.field_f;
             return stackIn_8_0;
           }
-          if (ByteArrayPoolSupport.a(-111, var5)) {
+          if (ByteArrayPoolSupport.containsNonAsciiAlphanumeric(-111, var5)) {
             stackIn_11_0 = LeaderboardRequest.field_r;
             return stackIn_11_0;
           }
@@ -58,7 +58,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_19_0;
           }
           if (var3.length() <= 0) {
-            stackIn_22_0 = vl.field_h;
+            stackIn_22_0 = HighscoreSummaryRow.field_h;
             return stackIn_22_0;
           }
           if (ConnectionPhase.containsTextOrReverse(param0 - 26311, var5, var3)) {
@@ -105,15 +105,15 @@ final class PasswordValidator extends TextFieldValidator {
           var3 = this.field_p.text.toLowerCase();
           var4 = param1.toLowerCase();
           if (param0 == ~var4.length()) {
-            stackIn_2_0 = ir.field_a;
+            stackIn_2_0 = PacketDelayAndLobbyResources.field_a;
             return stackIn_2_0;
           }
           if (!VerticalGradientTextureFilter.isAcceptableAccountPassword(var4, var3, 0)) {
-            stackIn_7_0 = ir.field_a;
+            stackIn_7_0 = PacketDelayAndLobbyResources.field_a;
             return stackIn_7_0;
           }
           if (this.containsEmailComponent(param1, (byte) -67)) {
-            stackIn_12_0 = ir.field_a;
+            stackIn_12_0 = PacketDelayAndLobbyResources.field_a;
             return stackIn_12_0;
           }
           stackIn_14_0 = GuestPlayConfirmationForm.field_G;
@@ -184,7 +184,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (!param1) {
             field_m = (UiPanel) null;
           }
-          stackIn_4_0 = Vertigo2.field_F.equals(rc.a((CharSequence) ((Object) param0), 320));
+          stackIn_4_0 = Vertigo2.field_F.equals(PlayerNameAndMenuSupport.normalizePlayerName((CharSequence) ((Object) param0), 320));
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -271,7 +271,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("error_js5connect_full", false);
                 if (var2 != null) {
-                  tq.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LoginMethodPreference.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("error_js5connect", false);
                 if (var2 != null) {
@@ -343,7 +343,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_chat_public", false);
                 if (var2 != null) {
-                  ua.field_f = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LobbyStyleAndMessageResources.field_f = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_chat_ignore", false);
                 if (var2 != null) {
@@ -363,7 +363,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_x_entered_game", false);
                 if (null != var2) {
-                  pc.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  SpriteOffsetsAndLobbyNotice.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_x_joined_your_game", false);
                 if (var2 != null) {
@@ -391,7 +391,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_x_declined_invite", false);
                 if (var2 != null) {
-                  nk.field_Ib = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  IconLabelWidget.field_Ib = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_x_withdrew_request", false);
                 if (null != var2) {
@@ -495,11 +495,11 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_play_rated", false);
                 if (var2 != null) {
-                  ja.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LobbyTabAndPlayerListState.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_create_unrated", false);
                 if (var2 != null) {
-                  vl.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  HighscoreSummaryRow.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_options", false);
                 if (null != var2) {
@@ -535,7 +535,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_invite_players", false);
                 if (null != var2) {
-                  eh.field_g = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
+                  FixedPointTrigAndRasterSupport.field_g = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("close", false);
                 if (null != var2) {
@@ -563,11 +563,11 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("send_qc_to_x", false);
                 if (null != var2) {
-                  hh.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  QuickChatAndRotationSupport.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("send_pm", false);
                 if (null != var2) {
-                  vj.field_e = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  DisplayNameSuggestionSupport.field_e = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("invite_accept_xs_game", false);
                 if (null != var2) {
@@ -615,7 +615,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("unable_to_send_message_password_a", false);
                 if (null != var2) {
-                  pd.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
+                  MusicTransitionSupport.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("unable_to_send_message_password_b", false);
                 if (var2 != null) {
@@ -627,7 +627,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_chat_lobby_friends_only", false);
                 if (var2 != null) {
-                  jk.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  ChatRankAndRasterSupport.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_chat_lobby_friends", false);
                 if (var2 != null) {
@@ -635,7 +635,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_chat_lobby_hide", false);
                 if (null != var2) {
-                  on.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LobbyThemeAndLeaderboardSupport.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_chat_game_show_all", false);
                 if (null != var2) {
@@ -643,7 +643,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_chat_game_friends_only", false);
                 if (null != var2) {
-                  ng.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
+                  MeshMaterialDecoder.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mu_chat_game_friends", false);
                 if (var2 != null) {
@@ -671,7 +671,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("you_have_been_removed_from_xs_game", false);
                 if (var2 != null) {
-                  ua.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LobbyStyleAndMessageResources.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("your_rating_is_x", false);
                 if (null != var2) {
@@ -715,7 +715,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("rated_game_tips_setup_plural", false);
                 if (null != var2) {
-                  gh.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  ChatMenuActions.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("waiting_to_start_hint", false);
                 if (null != var2) {
@@ -771,7 +771,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("quickchat_game", false);
                 if (null != var2) {
-                  ja.field_g = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LobbyTabAndPlayerListState.field_g = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("kick", false);
                 if (null != var2) {
@@ -795,7 +795,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("invite", false);
                 if (var2 != null) {
-                  ti.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  MeshProjectionAndLobbyResources.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("status_concluded", false);
                 if (null != var2) {
@@ -803,7 +803,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("status_spectate", false);
                 if (var2 != null) {
-                  vo.field_C = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  ThreeSliceButtonStyle.field_C = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("status_playing", false);
                 if (var2 != null) {
@@ -827,7 +827,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("you_are_invited_to_xs_game", false);
                 if (null != var2) {
-                  g.field_e = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  FaceNormal.field_e = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("asking_to_join_xs_game", false);
                 if (var2 != null) {
@@ -863,7 +863,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("hide_players_in_xs_game", false);
                 if (var2 != null) {
-                  be.field_s = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  PendingIntegerArrayRequest.field_s = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("show_players_in_xs_game", false);
                 if (null != var2) {
@@ -919,7 +919,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("dob_chatdisabled", false);
                 if (null != var2) {
-                  ah.field_k = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LocalizedGameText.field_k = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("dob_enterforchat", false);
                 if (null != var2) {
@@ -999,7 +999,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("gameopt_unratedonly", false);
                 if (null != var2) {
-                  le.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  GameHelpAndAccountText.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("gameopt_notunlocked", false);
                 if (var2 != null) {
@@ -1007,7 +1007,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("gameopt_cannotbecombined1", false);
                 if (null != var2) {
-                  ir.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  PacketDelayAndLobbyResources.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("gameopt_cannotbecombined2", false);
                 if (null != var2) {
@@ -1015,7 +1015,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("gameopt_playernotmember", false);
                 if (null != var2) {
-                  rp.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
+                  SpriteTextureMeshRenderer.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("gameopt_younotmember", false);
                 if (var2 != null) {
@@ -1079,7 +1079,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("gameopt_playersdontqualify_selectgametab", false);
                 if (null != var2) {
-                  pb.field_e = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
+                  MeshRasterAndLobbyResources.field_e = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("gameopt_unselectedoptions", false);
                 if (var2 != null) {
@@ -1111,7 +1111,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("gameopt_pleasetrychanging", false);
                 if (var2 != null) {
-                  ah.field_j = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LocalizedGameText.field_j = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("ra_title", false);
                 if (var2 != null) {
@@ -1173,7 +1173,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("rule_1_0", false);
                 if (null != var2) {
-                  g.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  FaceNormal.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("rule_1_1", false);
                 if (var2 != null) {
@@ -1609,7 +1609,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_password", false);
                 if (var2 != null) {
-                  uc.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
+                  StartupLogoLightingResources.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_password_confirm", false);
                 if (var2 != null) {
@@ -1617,7 +1617,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_email", false);
                 if (var2 != null) {
-                  le.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  GameHelpAndAccountText.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_email_confirm", false);
                 if (null != var2) {
@@ -1733,7 +1733,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_password_tooltip", false);
                 if (null != var2) {
-                  dl.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  AccountResponseAndPendingRequests.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_password_hint", false);
                 if (var2 != null) {
@@ -1741,7 +1741,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_password_confirm_tooltip", false);
                 if (var2 != null) {
-                  jk.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  ChatRankAndRasterSupport.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_email_tooltip", false);
                 if (var2 != null) {
@@ -1789,7 +1789,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_username_available", false);
                 if (var2 != null) {
-                  sf.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
+                  MedalTimeAndNameStatus.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_alert_namelength", false);
                 if (var2 != null) {
@@ -1841,7 +1841,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_alert_email_unavailable", false);
                 if (var2 != null) {
-                  vl.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  HighscoreSummaryRow.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_alert_invaliddate", false);
                 if (null != var2) {
@@ -1861,11 +1861,11 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_passwordvalid", false);
                 if (var2 != null) {
-                  vl.field_h = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  HighscoreSummaryRow.field_h = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_emailvalid", false);
                 if (var2 != null) {
-                  mh.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  SpriteWidthsAndLobbySetup.field_b = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("create_account_success", false);
                 if (null != var2) {
@@ -1881,7 +1881,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("unable_to_add_friend", false);
                 if (null != var2) {
-                  ce.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  DisplayNameAndLobbySupport.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("unable_to_add_ignore", false);
                 if (null != var2) {
@@ -1905,11 +1905,11 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("friendnotfound", false);
                 if (var2 != null) {
-                  tq.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LoginMethodPreference.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("ignorelistfull", false);
                 if (null != var2) {
-                  eb.field_i = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
+                  LoginDialogState.field_i = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("ignorelistdupe", false);
                 if (null != var2) {
@@ -1921,7 +1921,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("removeignorefirst", false);
                 if (var2 != null) {
-                  p.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
+                  ChatInputAndLoginNotice.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 ^ 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("removefriendfirst", false);
                 if (null != var2) {
@@ -1933,7 +1933,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("enterfriend_del", false);
                 if (var2 != null) {
-                  ce.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  DisplayNameAndLobbySupport.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("enterignore_add", false);
                 if (var2 != null) {
@@ -1945,7 +1945,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("text_removed_from_game", false);
                 if (null != var2) {
-                  qp.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  AccountPacketAndNumericSupport.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("text_lobby_pleaselogin_free", false);
                 if (var2 != null) {
@@ -1993,7 +1993,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("waitingfor_extradata", false);
                 if (var2 != null) {
-                  vj.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
+                  DisplayNameSuggestionSupport.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("waitingfor_languages", false);
                 if (var2 != null) {
@@ -2017,7 +2017,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("loading_fonts", false);
                 if (var2 != null) {
-                  vd.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  RoomPlayerListAndSpriteSupport.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("loading_soundeffects", false);
                 if (null != var2) {
@@ -2045,7 +2045,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("loading_textures", false);
                 if (null != var2) {
-                  ua.field_g = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LobbyStyleAndMessageResources.field_g = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("loading_animations", false);
                 if (var2 != null) {
@@ -2271,7 +2271,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("returntogame", false);
                 if (null != var2) {
-                  gb.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  MenuProjectionAndPointerState.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("endgameresign", false);
                 if (var2 != null) {
@@ -2295,7 +2295,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("returntolobby", false);
                 if (null != var2) {
-                  pb.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  MeshRasterAndLobbyResources.field_a = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("cont", false);
                 if (var2 != null) {
@@ -2487,7 +2487,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("orbcoins_colon", false);
                 if (null != var2) {
-                  vl.field_f = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  HighscoreSummaryRow.field_f = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("achieved_colon_description", false);
                 if (var2 != null) {
@@ -2547,7 +2547,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mp_acceptrematch", false);
                 if (var2 != null) {
-                  en.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  GameTextAndContactActions.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mp_acceptrematch_unrated", false);
                 if (null != var2) {
@@ -2614,7 +2614,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mp_x_hasresigned", false);
                 if (null != var2) {
-                  ca.field_e = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  LobbyLayoutAndPacketState.field_e = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mp_x_hasleft", false);
                 if (null != var2) {
@@ -2666,7 +2666,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("click_to_quickchat", false);
                 if (null != var2) {
-                  pb.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  MeshRasterAndLobbyResources.field_c = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("autorespond", false);
                 if (var2 != null) {
@@ -2858,7 +2858,7 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("fs_button_accept", false);
                 if (var2 != null) {
-                  ca.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
+                  LobbyLayoutAndPacketState.field_d = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("fs_accept_afteraccept", false);
                 if (var2 != null) {
@@ -3082,31 +3082,31 @@ final class PasswordValidator extends TextFieldValidator {
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mustlogin3,1", false);
                 if (null != var2) {
-                  eh.field_d[1] = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
+                  FixedPointTrigAndRasterSupport.field_d[1] = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mustlogin3,2", false);
                 if (null != var2) {
-                  eh.field_d[2] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  FixedPointTrigAndRasterSupport.field_d[2] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mustlogin3,3", false);
                 if (var2 != null) {
-                  eh.field_d[3] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  FixedPointTrigAndRasterSupport.field_d[3] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mustlogin3,4", false);
                 if (null != var2) {
-                  eh.field_d[4] = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
+                  FixedPointTrigAndRasterSupport.field_d[4] = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mustlogin3,5", false);
                 if (null != var2) {
-                  eh.field_d[5] = ChatHistoryAndClientUi.decodeCp1252Bytes(ArchiveNetworkClient.bitwiseXor(param0, 0), var2);
+                  FixedPointTrigAndRasterSupport.field_d[5] = ChatHistoryAndClientUi.decodeCp1252Bytes(ArchiveNetworkClient.bitwiseXor(param0, 0), var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mustlogin3,6", false);
                 if (var2 != null) {
-                  eh.field_d[6] = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
+                  FixedPointTrigAndRasterSupport.field_d[6] = ChatHistoryAndClientUi.decodeCp1252Bytes(param0 + 0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("mustlogin3,7", false);
                 if (null != var2) {
-                  eh.field_d[7] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
+                  FixedPointTrigAndRasterSupport.field_d[7] = ChatHistoryAndClientUi.decodeCp1252Bytes(0, var2);
                 }
                 var2 = ArchiveNetworkClient.readLocalizedGameText("discard", false);
                 if (var2 != null) {

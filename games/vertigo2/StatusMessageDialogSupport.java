@@ -19,7 +19,7 @@ class StatusMessageDialogSupport extends DualLinkNode {
         int var5 = 0;
         try {
           DialogMessagePane.field_I.field_S = param0;
-          ce.field_c = true;
+          DisplayNameAndLobbySupport.field_c = true;
           var2_int = TextLayout.field_g.field_i;
           var3 = TextLayout.field_g.field_d;
           var4 = DialogMessagePane.field_I.field_z.textHeight(param0, 272, DialogMessagePane.field_I.field_qb);
@@ -28,9 +28,9 @@ class StatusMessageDialogSupport extends DualLinkNode {
           }
           var5 = -(var4 / 2) + 7 + (-110 + var3 / 2);
           ReflectionCheckRequest.field_v.setBoundsAndResetScroll(77, 320, -120 + var3 - var5 * 2, var5, (-320 + var2_int) / 2);
-          ReflectionCheckRequest.field_v.field_Bb = vl.createGradientNineSliceFrame(ReflectionCheckRequest.field_v.field_db, 3, 0, 2105376, 11579568, 8421504);
+          ReflectionCheckRequest.field_v.field_Bb = HighscoreSummaryRow.createGradientNineSliceFrame(ReflectionCheckRequest.field_v.field_db, 3, 0, 2105376, 11579568, 8421504);
           DialogMessagePane.field_I.setBoundsAndResetScroll(125, -48 + ReflectionCheckRequest.field_v.field_Fb, -20 + (ReflectionCheckRequest.field_v.field_db - 24), 16, 24);
-          gb.field_c.setBoundsAndResetScroll(79, 80, 24, -44 + ReflectionCheckRequest.field_v.field_db, 120);
+          MenuProjectionAndPointerState.field_c.setBoundsAndResetScroll(79, 80, 24, -44 + ReflectionCheckRequest.field_v.field_db, 120);
         } catch (RuntimeException runtimeException) {
           throw RasterTextOverlay.wrapClientException((Throwable) ((Object) runtimeException), "fh.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

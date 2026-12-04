@@ -16,7 +16,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
         if (param0 < -12) {
           var1.captureRasterState(SoftwareRasterizer.field_d, SoftwareRasterizer.field_c, SoftwareRasterizer.field_f, SoftwareRasterizer.field_i, SoftwareRasterizer.field_l, -550, SoftwareRasterizer.field_j, SoftwareRasterizer.field_e);
-          gi.field_v.addFirst(var1, false);
+          ClientRuntimeState.field_v.addFirst(var1, false);
           return;
         }
     }

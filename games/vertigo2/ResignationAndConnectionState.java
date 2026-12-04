@@ -9,14 +9,14 @@ final class ResignationAndConnectionState {
     public static void clearResignationResources(int param0) {
         field_b = null;
         if (param0 <= 63) {
-          ResignationAndConnectionState.b(44);
+          ResignationAndConnectionState.isGameServiceConnectionReady(44);
           field_c = null;
           return;
         }
         field_c = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isGameServiceConnectionReady(int param0) {
         if (param0 != -27440) {
           return true;
         }

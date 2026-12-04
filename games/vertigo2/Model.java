@@ -22,13 +22,13 @@ final class Model extends ModelBase {
     private static int field_u;
     short[] field_N;
     int field_O;
-    sg[] field_B;
+    VertexNormalAccumulator[] field_B;
     byte[] field_I;
     int field_L;
     int[] field_r;
     short[] field_m;
     int field_G;
-    sg[] field_Q;
+    VertexNormalAccumulator[] field_Q;
     byte[] field_g;
     int field_z;
     short[] field_F;
@@ -43,7 +43,7 @@ final class Model extends ModelBase {
     short[] field_M;
     short[] field_f;
     private static int field_v;
-    g[] field_j;
+    FaceNormal[] field_j;
     short[] field_t;
 
     private final void applyGroupTransform(int param0, int[] param1, int param2, int param3, int param4) {
@@ -451,7 +451,7 @@ final class Model extends ModelBase {
     }
 
     final void calculateNormals() {
-        g dupTemp$0 = null;
+        FaceNormal dupTemp$0 = null;
         int var1;
         int var2;
         int var3;
@@ -467,17 +467,17 @@ final class Model extends ModelBase {
         int var13;
         int var14;
         int var15;
-        g var16;
-        sg var17;
-        sg var18;
-        sg var19;
+        FaceNormal var16;
+        VertexNormalAccumulator var17;
+        VertexNormalAccumulator var18;
+        VertexNormalAccumulator var19;
         int var1Lifetime1;
         if (this.field_B != null) {
           return;
         }
-        this.field_B = new sg[this.field_O];
+        this.field_B = new VertexNormalAccumulator[this.field_O];
         for (var1 = 0; var1 < this.field_O; var1++) {
-          this.field_B[var1] = new sg();
+          this.field_B[var1] = new VertexNormalAccumulator();
         }
         var1Lifetime1 = 0;
         while (true) {
@@ -518,9 +518,9 @@ final class Model extends ModelBase {
               if (var15 != 0) {
                 if (var15 == 1) {
                   if (this.field_j == null) {
-                    this.field_j = new g[this.field_z];
+                    this.field_j = new FaceNormal[this.field_z];
                   }
-                  dupTemp$0 = new g();
+                  dupTemp$0 = new FaceNormal();
                   this.field_j[var1Lifetime1] = dupTemp$0;
                   var16 = dupTemp$0;
                   var16.field_a = var11;

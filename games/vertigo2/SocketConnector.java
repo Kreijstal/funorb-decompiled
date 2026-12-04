@@ -36,7 +36,7 @@ abstract class SocketConnector {
             return;
           }
           if (null == DiskCacheWorker.field_m) {
-            CellularNoiseTextureFilter.field_L = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, 640, gi.field_s, 480);
+            CellularNoiseTextureFilter.field_L = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, 640, ClientRuntimeState.field_s, 480);
             if (null == CellularNoiseTextureFilter.field_L) {
               var2 = 3;
             } else {
@@ -74,7 +74,7 @@ abstract class SocketConnector {
             }
           } else {
             if (null == DiskCacheWorker.field_m) {
-              CellularNoiseTextureFilter.field_L = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, 640, gi.field_s, 480);
+              CellularNoiseTextureFilter.field_L = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, 640, ClientRuntimeState.field_s, 480);
               if (null == CellularNoiseTextureFilter.field_L) {
                 var2 = 3;
               } else {
@@ -111,7 +111,7 @@ abstract class SocketConnector {
         if (param2 != TextureMaterialProperties.field_g) {
           var7 = WeaveTextureFilter.field_D;
         } else {
-          var7 = vj.field_e;
+          var7 = DisplayNameSuggestionSupport.field_e;
         }
         RangeMaskTextureFilter.a(param4, param5, 115, param3, param6, var7, param1, param0);
     }

@@ -41,13 +41,13 @@ abstract class ArchiveNetworkClient {
         IntrusiveDeque discarded$15 = null;
         int var8;
         var8 = Vertigo2.field_L ? 1 : 0;
-        if (ir.field_d != 0) {
+        if (PacketDelayAndLobbyResources.field_d != 0) {
           if (param2 == 0) {
             LeaderboardRequest.field_t = null;
             if (param0 != -1) {
               field_p = (String) null;
             }
-            ir.field_d = param2;
+            PacketDelayAndLobbyResources.field_d = param2;
             MouseWheelInput.field_e = param3;
             if (0 == NormalMapTextureFilter.field_E &&
               param1 > 0) {
@@ -59,7 +59,7 @@ abstract class ArchiveNetworkClient {
           } else {
             if (param0 != -1) {
               field_p = (String) null;
-              ir.field_d = param2;
+              PacketDelayAndLobbyResources.field_d = param2;
               MouseWheelInput.field_e = param3;
               if (0 == NormalMapTextureFilter.field_E &&
                 param1 > 0) {
@@ -69,7 +69,7 @@ abstract class ArchiveNetworkClient {
                 }
               }
             } else {
-              ir.field_d = param2;
+              PacketDelayAndLobbyResources.field_d = param2;
               MouseWheelInput.field_e = param3;
               if (0 == NormalMapTextureFilter.field_E &&
                 param1 > 0) {
@@ -86,7 +86,7 @@ abstract class ArchiveNetworkClient {
           if (param2 > 0) {
             LeaderboardRequest.field_t = new IntrusiveDeque();
             if (param0 == -1) {
-              ir.field_d = param2;
+              PacketDelayAndLobbyResources.field_d = param2;
               MouseWheelInput.field_e = param3;
               if (0 == NormalMapTextureFilter.field_E &&
                 param1 > 0) {
@@ -97,7 +97,7 @@ abstract class ArchiveNetworkClient {
               }
             } else {
               field_p = (String) null;
-              ir.field_d = param2;
+              PacketDelayAndLobbyResources.field_d = param2;
               MouseWheelInput.field_e = param3;
               if (0 == NormalMapTextureFilter.field_E &&
                 param1 > 0) {
@@ -114,7 +114,7 @@ abstract class ArchiveNetworkClient {
               LeaderboardRequest.field_t = null;
               if (param0 != -1) {
                 field_p = (String) null;
-                ir.field_d = param2;
+                PacketDelayAndLobbyResources.field_d = param2;
                 MouseWheelInput.field_e = param3;
                 if (0 == NormalMapTextureFilter.field_E &&
                   param1 > 0) {
@@ -124,7 +124,7 @@ abstract class ArchiveNetworkClient {
                   }
                 }
               } else {
-                ir.field_d = param2;
+                PacketDelayAndLobbyResources.field_d = param2;
                 MouseWheelInput.field_e = param3;
                 if (0 == NormalMapTextureFilter.field_E &&
                   param1 > 0) {
@@ -138,7 +138,7 @@ abstract class ArchiveNetworkClient {
               }
             } else {
               if (param0 == -1) {
-                ir.field_d = param2;
+                PacketDelayAndLobbyResources.field_d = param2;
                 MouseWheelInput.field_e = param3;
                 if (0 == NormalMapTextureFilter.field_E &&
                   param1 > 0) {
@@ -149,7 +149,7 @@ abstract class ArchiveNetworkClient {
                 }
               } else {
                 field_p = (String) null;
-                ir.field_d = param2;
+                PacketDelayAndLobbyResources.field_d = param2;
                 MouseWheelInput.field_e = param3;
                 if (0 == NormalMapTextureFilter.field_E &&
                   param1 > 0) {
@@ -172,7 +172,7 @@ abstract class ArchiveNetworkClient {
         if (param0 >= -28) {
           return false;
         }
-        if (hn.field_w < 10) {
+        if (PendingConnectionRequest.field_w < 10) {
           return false;
         }
         if (WeightedCacheEntry.field_A >= 13) {

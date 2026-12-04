@@ -146,7 +146,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetActiva
             var3_int = param0.length;
             this.field_E = new String[var3_int];
             for (var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_E[var4_int] = vj.canonicalizeDisplayName((CharSequence) ((Object) param0[var4_int]), (byte) 8).replace(' ', ' ');
+              this.field_E[var4_int] = DisplayNameSuggestionSupport.canonicalizeDisplayName((CharSequence) ((Object) param0[var4_int]), (byte) 8).replace(' ', ' ');
             }
             var4 = new UnderlinedLinkStyle(WeightedCacheEntry.field_x, 0, 1);
             if (param1 != -1546) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class LevelSelectionList extends l {
+final class LevelSelectionList extends ScrollableListLayout {
     static String field_q;
     int field_F;
     boolean[] field_y;
@@ -109,17 +109,17 @@ final class LevelSelectionList extends l {
             for (var5 = 0; var5 < var4; var5++) {
               BezierTexturePrimitive.field_s[var5] = -1;
             }
-            gi.field_n = new int[2];
+            ClientRuntimeState.field_n = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
               ColorImageRowEntry.field_q[var5] = MovingLevelTile.field_w[var5];
             }
             ColorImageRowEntry.field_q[-3 + var4] = "";
             ColorImageRowEntry.field_q[var4 - 2] = CellularNoiseTextureFilter.field_M;
             BezierTexturePrimitive.field_s[var4 - 2] = 0;
-            gi.field_n[0] = 4;
+            ClientRuntimeState.field_n[0] = 4;
             ColorImageRowEntry.field_q[var4 - 1] = ValidationStatusIcon.field_N;
             BezierTexturePrimitive.field_s[var4 - 1] = 1;
-            gi.field_n[1] = 5;
+            ClientRuntimeState.field_n[1] = 5;
           } else if (TextFieldValidator.field_j == 1) {
             var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, RectangleTexturePrimitive.field_o, (byte) 33, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
             var4 = var3_int + 2;
@@ -128,17 +128,17 @@ final class LevelSelectionList extends l {
             for (var5 = 0; var5 < var4; var5++) {
               BezierTexturePrimitive.field_s[var5] = -1;
             }
-            gi.field_n = new int[1];
+            ClientRuntimeState.field_n = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
               ColorImageRowEntry.field_q[var5] = MovingLevelTile.field_w[var5];
             }
             ColorImageRowEntry.field_q[var4 - 2] = "";
             ColorImageRowEntry.field_q[-1 + var4] = ValidationStatusIcon.field_N;
             BezierTexturePrimitive.field_s[var4 - 1] = 0;
-            gi.field_n[0] = 5;
+            ClientRuntimeState.field_n[0] = 5;
           } else if (2 != TextFieldValidator.field_j) {
             if (TextFieldValidator.field_j == 3) {
-              if (!gi.field_s.privilegedTasksEnabled) {
+              if (!ClientRuntimeState.field_s.privilegedTasksEnabled) {
                 var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, NumericDateInputWidget.field_U, (byte) 110, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
               } else {
                 var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, ArchiveNetworkClient.field_p, (byte) 91, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
@@ -149,14 +149,14 @@ final class LevelSelectionList extends l {
               for (var5 = 0; var4 > var5; var5++) {
                 BezierTexturePrimitive.field_s[var5] = -1;
               }
-              gi.field_n = new int[1];
+              ClientRuntimeState.field_n = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
                 ColorImageRowEntry.field_q[var5] = MovingLevelTile.field_w[var5];
               }
               ColorImageRowEntry.field_q[var4 - 2] = "";
               ColorImageRowEntry.field_q[var4 - 1] = ValidationStatusIcon.field_N;
               BezierTexturePrimitive.field_s[-1 + var4] = 0;
-              gi.field_n[0] = 5;
+              ClientRuntimeState.field_n[0] = 5;
             } else if (TextFieldValidator.field_j == 4) {
               var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, LobbyConnectionState.field_a, (byte) 50, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
               var4 = 2 + var3_int;
@@ -165,14 +165,14 @@ final class LevelSelectionList extends l {
               for (var5 = 0; var4 > var5; var5++) {
                 BezierTexturePrimitive.field_s[var5] = -1;
               }
-              gi.field_n = new int[1];
+              ClientRuntimeState.field_n = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
                 ColorImageRowEntry.field_q[var5] = MovingLevelTile.field_w[var5];
               }
               ColorImageRowEntry.field_q[-2 + var4] = "";
               ColorImageRowEntry.field_q[var4 - 1] = ValidationStatusIcon.field_N;
               BezierTexturePrimitive.field_s[-1 + var4] = 0;
-              gi.field_n[0] = 5;
+              ClientRuntimeState.field_n[0] = 5;
             } else {
               if (TextFieldValidator.field_j != 5) {
                 throw new IllegalArgumentException();
@@ -184,17 +184,17 @@ final class LevelSelectionList extends l {
               for (var5 = 0; var5 < var4; var5++) {
                 BezierTexturePrimitive.field_s[var5] = -1;
               }
-              gi.field_n = new int[2];
+              ClientRuntimeState.field_n = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
                 ColorImageRowEntry.field_q[var5] = MovingLevelTile.field_w[var5];
               }
               ColorImageRowEntry.field_q[var4 - 3] = "";
               ColorImageRowEntry.field_q[var4 - 2] = RetryAndFullscreenState.field_n;
               BezierTexturePrimitive.field_s[-2 + var4] = 0;
-              gi.field_n[0] = 3;
+              ClientRuntimeState.field_n[0] = 3;
               ColorImageRowEntry.field_q[-1 + var4] = ValidationStatusIcon.field_N;
               BezierTexturePrimitive.field_s[var4 - 1] = 1;
-              gi.field_n[1] = 5;
+              ClientRuntimeState.field_n[1] = 5;
             }
           } else {
             var3_int = CellularNoiseTextureFilter.wrapBalancedText(NineSliceRenderer.field_c, Vertigo2.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, NineSliceRenderer.field_a, -112), (byte) 36, MovingLevelTile.field_w, SpriteLookupAndChatRateLimit.field_c);
@@ -225,14 +225,14 @@ final class LevelSelectionList extends l {
             if (-1 == var4) {
               throw new IllegalStateException();
             }
-            rp.field_e = new String[var4];
-            ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, 0, rp.field_e, 0, var4);
+            SpriteTextureMeshRenderer.field_e = new String[var4];
+            ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, 0, SpriteTextureMeshRenderer.field_e, 0, var4);
             BirthDateValidationStatus.field_b = new String[-1 - var4 + var3_int];
             ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, var4 + 1, BirthDateValidationStatus.field_b, 0, -var4 + var3_int - 1);
-            if (TickMarkSliderStyle.field_g.length >= rp.field_e.length) {
+            if (TickMarkSliderStyle.field_g.length >= SpriteTextureMeshRenderer.field_e.length) {
               stackIn_29_0 = TickMarkSliderStyle.field_g.length;
             } else {
-              stackIn_29_0 = rp.field_e.length;
+              stackIn_29_0 = SpriteTextureMeshRenderer.field_e.length;
             }
             var5 = stackIn_29_0;
             if (BirthDateValidationStatus.field_b.length <= field_z.length) {
@@ -248,12 +248,12 @@ final class LevelSelectionList extends l {
               BezierTexturePrimitive.field_s[var8] = -1;
             }
             BezierTexturePrimitive.field_s[1] = 0;
-            gi.field_n = new int[2];
-            ColorImageRowEntry.field_q[1] = ca.field_d;
+            ClientRuntimeState.field_n = new int[2];
+            ColorImageRowEntry.field_q[1] = LobbyLayoutAndPacketState.field_d;
             ColorImageRowEntry.field_q[0] = LevelRenderer.field_e;
             BezierTexturePrimitive.field_s[3] = 1;
-            gi.field_n[1] = 2;
-            gi.field_n[0] = 5;
+            ClientRuntimeState.field_n[1] = 2;
+            ClientRuntimeState.field_n[0] = 5;
             ColorImageRowEntry.field_q[3] = RasterTextOverlay.field_i;
             ColorImageRowEntry.field_q[2] = HorizontalGradientTextureFilter.field_E;
             ColorImageRowEntry.field_q[5] = "";
@@ -261,8 +261,8 @@ final class LevelSelectionList extends l {
             for (var8Lifetime2 = 0; var8Lifetime2 < var5; var8Lifetime2++) {
               stackIn_39_0 = ColorImageRowEntry.field_q;
               stackIn_39_1 = var8Lifetime2 + 6;
-              if (-var5 + (var8Lifetime2 + rp.field_e.length) >= 0) {
-                stackIn_40_2 = rp.field_e[var8Lifetime2 - (-rp.field_e.length + var5)];
+              if (-var5 + (var8Lifetime2 + SpriteTextureMeshRenderer.field_e.length) >= 0) {
+                stackIn_40_2 = SpriteTextureMeshRenderer.field_e[var8Lifetime2 - (-SpriteTextureMeshRenderer.field_e.length + var5)];
               } else {
                 stackIn_40_2 = "";
               }
@@ -284,7 +284,7 @@ final class LevelSelectionList extends l {
             }
             ValidationStatusWidget.field_cb = SpriteArchiveAndClientClock.correctedCurrentTimeMillis(95);
           }
-          QuickChatParameterType.field_d.itemCount = gi.field_n.length;
+          QuickChatParameterType.field_d.itemCount = ClientRuntimeState.field_n.length;
           var3_intLifetime1 = 0;
           if (param2 != -30962) {
             field_r = (int[]) null;
@@ -292,7 +292,7 @@ final class LevelSelectionList extends l {
           for (var4Lifetime1 = 0; var4Lifetime1 < ColorImageRowEntry.field_q.length; var4Lifetime1++) {
             stackIn_90_0 = ColorImageRowEntry.field_q[var4Lifetime1];
             stackIn_91_1 = !(BezierTexturePrimitive.field_s[var4Lifetime1] < 0);
-            var5Lifetime1 = uc.measureSelectedFontTextWidth(stackIn_90_0, stackIn_91_1, false);
+            var5Lifetime1 = StartupLogoLightingResources.measureSelectedFontTextWidth(stackIn_90_0, stackIn_91_1, false);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -302,7 +302,7 @@ final class LevelSelectionList extends l {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = uc.measureSelectedFontTextWidth(var11, false, false);
+              var7Lifetime1 = StartupLogoLightingResources.measureSelectedFontTextWidth(var11, false, false);
               if (var7Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -310,14 +310,14 @@ final class LevelSelectionList extends l {
             var4_ref_String__Lifetime1 = field_z;
             for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < var4_ref_String__Lifetime1.length; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = uc.measureSelectedFontTextWidth(var12, false, false);
+              var7Lifetime1Lifetime1 = StartupLogoLightingResources.measureSelectedFontTextWidth(var12, false, false);
               if (var7Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
             }
           }
           SoftwareMesh.field_o = QuickChatParameterType.field_d.itemCount * (WeightedCacheEntry.field_z + MusicPatch.field_z << 1);
-          sg.field_d = -(var3_intLifetime1 >> 1) + CanvasInputAndViewportState.field_c;
+          VertexNormalAccumulator.field_d = -(var3_intLifetime1 >> 1) + CanvasInputAndViewportState.field_c;
           AccountNameLoginRequest.field_e = -(var3_intLifetime1 >> 1) + var3_intLifetime1 + CanvasInputAndViewportState.field_c;
           for (var4Lifetime2 = 0; var4Lifetime2 < ColorImageRowEntry.field_q.length; var4Lifetime2++) {
             stackIn_115_0 = SoftwareMesh.field_o;
@@ -328,16 +328,16 @@ final class LevelSelectionList extends l {
             }
             SoftwareMesh.field_o = stackIn_115_0 + stackIn_116_1;
           }
-          be.field_t = -(SoftwareMesh.field_o >> 1) + LeaderboardRequest.field_u;
+          PendingIntegerArrayRequest.field_t = -(SoftwareMesh.field_o >> 1) + LeaderboardRequest.field_u;
           CampaignScoreSubmission.field_C = new int[ColorImageRowEntry.field_q.length][];
           var4Lifetime3 = 0;
-          var5Lifetime3 = be.field_t;
+          var5Lifetime3 = PendingIntegerArrayRequest.field_t;
           while (var4Lifetime3 < ColorImageRowEntry.field_q.length) {
             var6Lifetime1 = BezierTexturePrimitive.field_s[var4Lifetime3];
             if (0 > var6Lifetime1) {
               var5Lifetime3 = var5Lifetime3 + BezierTexturePrimitive.field_k;
             } else {
-              var7Lifetime2 = uc.measureSelectedFontTextWidth(ColorImageRowEntry.field_q[var4Lifetime3], true, false);
+              var7Lifetime2 = StartupLogoLightingResources.measureSelectedFontTextWidth(ColorImageRowEntry.field_q[var4Lifetime3], true, false);
               var8Lifetime1 = -(var7Lifetime2 >> 1) + CanvasInputAndViewportState.field_c;
               var5Lifetime3 = var5Lifetime3 + MusicPatch.field_z;
               CampaignScoreSubmission.field_C[var4Lifetime3] = new int[4];
@@ -350,7 +350,7 @@ final class LevelSelectionList extends l {
             var4Lifetime3++;
           }
           if (TextFieldValidator.field_j != 2) {
-            QuickChatParameterType.field_d.initializeSelection(param0, CrossfadingMidiPcmStream.b(gb.field_d, 1282642017, PacketBuffer.field_n), 0, (byte) 80);
+            QuickChatParameterType.field_d.initializeSelection(param0, CrossfadingMidiPcmStream.b(MenuProjectionAndPointerState.field_d, 1282642017, PacketBuffer.field_n), 0, (byte) 80);
           } else {
             QuickChatParameterType.field_d.initializeSelection(param0, -1, -1, (byte) 80);
           }
@@ -404,9 +404,9 @@ final class LevelSelectionList extends l {
             var3 = param0 + (-this.field_E + (this.field_f + this.field_g));
             var4 = this.field_l.field_k + this.field_c;
             if (this.field_n) {
-              SoftwareRasterizer.fillRectangleAlpha(var3, var4, this.field_E, -this.field_l.field_k + this.field_j, ir.field_f & this.field_J, this.field_J >>> MeshMaterial.field_d);
-              SoftwareRasterizer.fillRectangleAlpha(var3, var4, this.field_E, this.field_E, this.field_J & ir.field_f, this.field_J >>> MeshMaterial.field_d);
-              SoftwareRasterizer.fillRectangleAlpha(var3, -this.field_E + (this.field_j + this.field_c), this.field_E, this.field_E, this.field_J & ir.field_f, this.field_J >>> MeshMaterial.field_d);
+              SoftwareRasterizer.fillRectangleAlpha(var3, var4, this.field_E, -this.field_l.field_k + this.field_j, PacketDelayAndLobbyResources.field_f & this.field_J, this.field_J >>> MeshMaterial.field_d);
+              SoftwareRasterizer.fillRectangleAlpha(var3, var4, this.field_E, this.field_E, this.field_J & PacketDelayAndLobbyResources.field_f, this.field_J >>> MeshMaterial.field_d);
+              SoftwareRasterizer.fillRectangleAlpha(var3, -this.field_E + (this.field_j + this.field_c), this.field_E, this.field_E, this.field_J & PacketDelayAndLobbyResources.field_f, this.field_J >>> MeshMaterial.field_d);
               var5 = (float)(this.field_L - 3) / (float)(this.field_k.length - 8);
               var6 = 0;
               if (this.field_A != null) {
@@ -495,11 +495,11 @@ final class LevelSelectionList extends l {
               if (ConstantColorTextureFilter.field_B[var3] >= SocketConnector.field_c[var3]) {
                 MouseWheelInput.field_c.drawOpaque(42, var10_int - 2);
               } else {
-                if (sf.field_e[var3] >= SocketConnector.field_c[var3]) {
+                if (MedalTimeAndNameStatus.field_e[var3] >= SocketConnector.field_c[var3]) {
                   ContextMenuWidget.field_Kb.drawOpaque(42, var10_int - 2);
                 } else {
                   if (!(SocketConnector.field_c[var3] > DisplacementTextureFilter.field_E[var3])) {
-                    hh.field_a.drawOpaque(42, var10_int - 2);
+                    QuickChatAndRotationSupport.field_a.drawOpaque(42, var10_int - 2);
                   }
                 }
               }
@@ -606,21 +606,21 @@ final class LevelSelectionList extends l {
           }
         } else {
           this.field_e = true;
-          if (this.field_c + this.field_l.field_k >= gb.field_d) {
+          if (this.field_c + this.field_l.field_k >= MenuProjectionAndPointerState.field_d) {
             return;
           }
           boolean decompiledFrameRemainder1 = true;
           if (this.field_g + (this.field_f - this.field_E) <= PacketBuffer.field_n &&
             this.field_n &&
             PacketBuffer.field_n < this.field_g + (this.field_f + this.field_E)) {
-            if (gb.field_d <= this.field_l.field_k + (this.field_c + this.field_E)) {
+            if (MenuProjectionAndPointerState.field_d <= this.field_l.field_k + (this.field_c + this.field_E)) {
               if (this.field_s < 0) {
                 this.field_s = AchievementLabelsAndKeyboardState.field_b;
                 this.field_L = this.field_L - 1;
               }
               this.field_v = true;
             } else {
-              if (gb.field_d >= -this.field_E + (this.field_j + this.field_c)) {
+              if (MenuProjectionAndPointerState.field_d >= -this.field_E + (this.field_j + this.field_c)) {
                 this.field_H = true;
                 if (this.field_s < 0) {
                   this.field_L = this.field_L + 1;
@@ -638,7 +638,7 @@ final class LevelSelectionList extends l {
               if ((decompiledFrameRemainder1) &&
                 (decompiledFrameRemainder0)) {
                 this.field_s = -1;
-                var4 = gb.field_d - this.field_c;
+                var4 = MenuProjectionAndPointerState.field_d - this.field_c;
                 var5 = var4 - this.field_l.field_k;
                 var6 = var5 + (-(this.field_A.field_t / 2) - this.field_M.field_t);
                 if (var6 < 0) {
@@ -668,7 +668,7 @@ final class LevelSelectionList extends l {
             }
             else {
               if (PacketBuffer.field_n < this.field_f + (this.field_g + this.field_E)) {
-                var4Lifetime2 = this.field_D - this.field_l.field_k - this.field_c + gb.field_d;
+                var4Lifetime2 = this.field_D - this.field_l.field_k - this.field_c + MenuProjectionAndPointerState.field_d;
                 var5Lifetime2 = this.field_t;
                 this.field_t = var4Lifetime2 / (this.field_l.field_k + this.field_B);
                 if (this.field_t == var5Lifetime2 &&
