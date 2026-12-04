@@ -77,8 +77,8 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             var3 = 357 - PizzaArenaTheme.field_h.field_o / 2;
             var4 = 0;
             if (0 != lf.field_c &&
-              var3 < jc.field_r &&
-              jc.field_r < PizzaArenaTheme.field_h.field_p + var3) {
+              var3 < QuickChatCategoryDefinition.field_r &&
+              QuickChatCategoryDefinition.field_r < PizzaArenaTheme.field_h.field_p + var3) {
               if (269 - PizzaArenaTheme.field_h.field_q < nfa.field_a &&
                 nfa.field_a < 269) {
                 var4 = 1;
@@ -107,7 +107,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
           }
           if (param0) {
-            ClearPendingPetAttackEffect.field_i.updatePointerSelection(wja.a(jc.field_r, nfa.field_a, false), -121, wja.a(gd.field_m, CreatureProfileDialog.field_p, false));
+            ClearPendingPetAttackEffect.field_i.updatePointerSelection(wja.a(QuickChatCategoryDefinition.field_r, nfa.field_a, false), -121, wja.a(gd.field_m, CreatureProfileDialog.field_p, false));
             if (ClearPendingPetAttackEffect.field_i.isSelectionActivated(0)) {
               if (ClearPendingPetAttackEffect.field_i.field_g == 0) {
                 stackIn_61_0 = 3;

@@ -87,7 +87,7 @@ final class WeaveOperator extends TextureOperator {
           this.field_k = -14;
         }
         if (this.field_j.field_m) {
-          for (var4 = 0; var4 < hh.field_d; var4++) {
+          for (var4 = 0; var4 < AccountRequestField.field_d; var4++) {
             boolean decompiledFrameRemainder1 = true;
             boolean decompiledFrameRemainder0 = true;
             var5 = MaskBlendOperator.field_k[var4];

@@ -181,7 +181,7 @@ final class CreatureType {
           var7 = var10.kind;
           var8 = var10.field_l;
           if (param0) {
-            hh.field_b[var6].draw(5 + param2, param1 + 5);
+            AccountRequestField.field_b[var6].draw(5 + param2, param1 + 5);
             if (1 != var8 &&
               2 != var8 &&
               3 == var8) {
@@ -205,7 +205,7 @@ final class CreatureType {
             }
             return;
           }
-          hh.field_b[var6].drawWithOpacity(5 + param2, param1 + 5, 128);
+          AccountRequestField.field_b[var6].drawWithOpacity(5 + param2, param1 + 5, 128);
           if (1 != var8 &&
             2 != var8 &&
             3 == var8) {
@@ -235,7 +235,7 @@ final class CreatureType {
         var7Lifetime1 = var11.kind;
         var8Lifetime1 = var11.field_l;
         if (!param0) {
-          hh.field_b[var6Lifetime1].drawWithOpacity(5 + param2, param1 + 5, 128);
+          AccountRequestField.field_b[var6Lifetime1].drawWithOpacity(5 + param2, param1 + 5, 128);
           if (1 == var8Lifetime1) {
             if (1 != var7Lifetime1) {
               if (var7Lifetime1 != 2) {
@@ -278,7 +278,7 @@ final class CreatureType {
           }
           return;
         }
-        hh.field_b[var6Lifetime1].draw(5 + param2, param1 + 5);
+        AccountRequestField.field_b[var6Lifetime1].draw(5 + param2, param1 + 5);
         if (1 != var8Lifetime1 &&
           2 != var8Lifetime1 &&
           3 != var8Lifetime1) {

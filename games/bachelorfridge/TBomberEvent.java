@@ -76,7 +76,7 @@ final class TBomberEvent extends SpecialEvent {
         int var3;
         var3 = BachelorFridge.field_y;
         if (ProxySocketConnector.field_f <= 0) {
-          if (AttackUpAllAnimation.e(param1 ^ -29917)) {
+          if (AttackUpAllAnimation.isAccountBackActionPending(param1 ^ -29917)) {
             var2 = 0;
             if (qt.field_l == null &&
               ai.field_e) {

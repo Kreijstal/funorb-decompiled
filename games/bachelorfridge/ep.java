@@ -9,7 +9,7 @@ final class ep extends pu {
         int var7 = 0;
         int var8 = 0;
         int var9 = BachelorFridge.field_y;
-        if (AttackUpAllAnimation.e(-29919)) {
+        if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return;
         }
         StandardContentDialog.field_fb.writeCipheredByte(88, (byte) 114);

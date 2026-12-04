@@ -43,7 +43,7 @@ final class ShapeRasterizerOperator extends TextureOperator {
           return (int[][]) null;
         }
         if (this.field_h.field_b) {
-          var4 = hh.field_d;
+          var4 = AccountRequestField.field_d;
           var5 = IconButtonMenuScreen.field_g;
           var29 = new int[var5][var4];
           var30 = this.field_h.getAllColorRows(-108);
@@ -54,7 +54,7 @@ final class ShapeRasterizerOperator extends TextureOperator {
             var11 = var31[0];
             var12 = var31[1];
             var13 = var31[2];
-            for (var14 = 0; hh.field_d > var14; var14++) {
+            for (var14 = 0; AccountRequestField.field_d > var14; var14++) {
               var15 = var32[var14];
               var13[var14] = dda.bitwiseAnd(var15, 255) << 4;
               var12[var14] = dda.bitwiseAnd(65280, var15) >> 4;
@@ -148,7 +148,7 @@ final class ShapeRasterizerOperator extends TextureOperator {
         RuntimeException var3 = null;
         var9 = BachelorFridge.field_y;
         try {
-          var3_int = hh.field_d;
+          var3_int = AccountRequestField.field_d;
           var4 = IconButtonMenuScreen.field_g;
           SplitAnimation.a(param1, -5);
           SetTileTerrainEffect.a(it.field_r, 0, wp.field_r, -14702, 0);

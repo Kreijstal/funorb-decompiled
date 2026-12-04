@@ -102,7 +102,7 @@ final class IntPoint {
 
     final static boolean isAccountNameCheckPending(byte param0) {
         int var1 = 74 / ((11 - param0) / 63);
-        return !ut.field_m.a(false) ? true : false;
+        return !ut.field_m.hasValidationResponse(false) ? true : false;
     }
 
     static {

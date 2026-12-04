@@ -64,7 +64,7 @@ final class MaskBlendOperator extends TextureOperator {
           var15 = this.getInputMonochromeRow(0, param0, (byte) 116);
           var14 = this.getInputMonochromeRow(1, param0, (byte) 115);
           var13 = this.getInputMonochromeRow(2, param0, (byte) 118);
-          for (var7 = 0; var7 < hh.field_d; var7++) {
+          for (var7 = 0; var7 < AccountRequestField.field_d; var7++) {
             var8 = var13[var7];
             if (var8 == 4096) {
               var3[var7] = var15[var7];
@@ -123,7 +123,7 @@ final class MaskBlendOperator extends TextureOperator {
           var56 = var51[0];
           var57 = var51[1];
           var58 = var51[2];
-          for (var16 = 0; hh.field_d > var16; var16++) {
+          for (var16 = 0; AccountRequestField.field_d > var16; var16++) {
             var17 = var52[var16];
             if (4096 != var17) {
               var56Lifetime1 = var51[0];
@@ -159,20 +159,20 @@ final class MaskBlendOperator extends TextureOperator {
         field_l = null;
     }
 
-    final static rga a(byte param0, String param1) {
+    final static EmailValidationError validateEmailDomain(byte param0, String param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         String var6 = null;
-        rga var7 = null;
+        EmailValidationError var7 = null;
         int var8 = 0;
-        rga stackIn_4_0 = null;
-        rga stackIn_7_0 = null;
-        rga stackIn_10_0 = null;
-        rga stackIn_18_0 = null;
-        rga stackIn_21_0 = null;
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_18_0 = null;
+        EmailValidationError stackIn_21_0 = null;
         RuntimeException stackIn_24_0 = null;
         StringBuilder stackIn_24_1 = null;
         String stackIn_25_2 = null;
@@ -199,13 +199,13 @@ final class MaskBlendOperator extends TextureOperator {
           }
           for (var5 = 0; var5 < var4.length; var5++) {
             var6 = var4[var5];
-            var7 = ol.a(var6, 5431);
+            var7 = ol.validateEmailDomainLabel(var6, 5431);
             if (var7 != null) {
               stackIn_18_0 = var7;
               return stackIn_18_0;
             }
           }
-          stackIn_21_0 = ChangeHealthAndStatusEffect.a(-58, var3[var3.length - 1]);
+          stackIn_21_0 = ChangeHealthAndStatusEffect.rejectNumericEmailDomainSuffix(-58, var3[var3.length - 1]);
           return stackIn_21_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

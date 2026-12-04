@@ -55,13 +55,13 @@ final class FlipOperator extends TextureOperator {
           var9 = var20[1];
           var10 = var20[2];
           if (this.field_k) {
-            for (var11 = 0; hh.field_d > var11; var11++) {
+            for (var11 = 0; AccountRequestField.field_d > var11; var11++) {
               var8[var11] = var5[wp.field_r - var11];
               var9[var11] = var6[-var11 + wp.field_r];
               var10[var11] = var7[-var11 + wp.field_r];
             }
           } else {
-            for (var11 = 0; var11 < hh.field_d; var11++) {
+            for (var11 = 0; var11 < AccountRequestField.field_d; var11++) {
               var8[var11] = var21[var11];
               var9[var11] = var22[var11];
               var10[var11] = var23[var11];
@@ -100,9 +100,9 @@ final class FlipOperator extends TextureOperator {
         } else {
           var4 = this.getInputMonochromeRow(0, this.field_l ? -param0 + it.field_r : param0, (byte) 109);
           if (!this.field_k) {
-            ArrayOperations.copy(var4, 0, var7, 0, hh.field_d);
+            ArrayOperations.copy(var4, 0, var7, 0, AccountRequestField.field_d);
           } else {
-            for (var5 = 0; hh.field_d > var5; var5++) {
+            for (var5 = 0; AccountRequestField.field_d > var5; var5++) {
               var3[var5] = var4[wp.field_r - var5];
             }
           }

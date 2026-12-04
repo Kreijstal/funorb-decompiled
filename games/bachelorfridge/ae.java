@@ -7,9 +7,9 @@ final class ae {
     final static UiComponent getLobbyGameListContent(boolean param0) {
         if (!param0) {
           ae.getLobbyGameListContent(false);
-          return qba.field_m.field_vb;
+          return LocalizedTextResources.field_m.field_vb;
         }
-        return qba.field_m.field_vb;
+        return LocalizedTextResources.field_m.field_vb;
     }
 
     public static void releaseStatics(int param0) {

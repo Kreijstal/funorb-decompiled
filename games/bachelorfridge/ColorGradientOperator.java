@@ -214,7 +214,7 @@ final class ColorGradientOperator extends TextureOperator {
           var6 = var14[0];
           var7 = var14[1];
           var8 = var14[2];
-          for (var9 = 0; hh.field_d > var9; var9++) {
+          for (var9 = 0; AccountRequestField.field_d > var9; var9++) {
             var4 = var17[var9] >> 4;
             if (var4 < 0) {
               var4 = 0;

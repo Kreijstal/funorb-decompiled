@@ -40,13 +40,13 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
 
     final static void e(int param0) {
         if (param0 == jv.field_j) {
-          ProceduralTextureMetadata.a(true);
+          ProceduralTextureMetadata.openAccountLoginDialog(true);
           jv.field_j = 11;
           wk.field_b = true;
           return;
         }
         if (!FullHealAnimation.e(37)) {
-          ProceduralTextureMetadata.a(true);
+          ProceduralTextureMetadata.openAccountLoginDialog(true);
           jv.field_j = 11;
           wk.field_b = true;
           return;

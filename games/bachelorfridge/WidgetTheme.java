@@ -399,7 +399,7 @@ final class WidgetTheme {
             WidgetTheme.drawConnectorBrackets(94, -48, 114, -68, -92, -64, 34, 23);
           }
           nfa.field_a = FishRainEvent.field_u;
-          jc.field_r = dma.field_c;
+          QuickChatCategoryDefinition.field_r = dma.field_c;
           BevelOperator.field_l = 0;
           nd.field_h = BattleUpdate.field_f;
         }

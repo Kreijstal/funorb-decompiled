@@ -130,7 +130,7 @@ final class NormalMapOperator extends TextureOperator {
           var47 = var29[0];
           var48 = var29[1];
           var49 = var29[2];
-          for (var10 = 0; hh.field_d > var10; var10++) {
+          for (var10 = 0; AccountRequestField.field_d > var10; var10++) {
             var14 = (var45[var10] - var46[var10]) * this.field_n;
             var15 = (-var5[-1 + var10 & wp.field_r] + var5[var10 + 1 & wp.field_r]) * this.field_n;
             var16 = var15 >> 12;
@@ -177,7 +177,7 @@ final class NormalMapOperator extends TextureOperator {
         var33 = var38;
         var39 = var29Lifetime1[2];
         var34 = var39;
-        for (var10Lifetime1 = 0; hh.field_d > var10Lifetime1; var10Lifetime1++) {
+        for (var10Lifetime1 = 0; AccountRequestField.field_d > var10Lifetime1; var10Lifetime1++) {
           var14Lifetime1 = (var35[var10Lifetime1] - var36[var10Lifetime1]) * this.field_n;
           var15Lifetime1 = (-var5Lifetime1[-1 + var10Lifetime1 & wp.field_r] + var5Lifetime1[var10Lifetime1 + 1 & wp.field_r]) * this.field_n;
           var16Lifetime1 = var15Lifetime1 >> 12;

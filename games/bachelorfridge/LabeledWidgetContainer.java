@@ -113,8 +113,8 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               stackIn_13_0 = (!param1) ? -1 : -2;
               f.field_b = stackIn_13_0;
               RangeOperator.field_l = stackIn_13_0;
-              bd.field_j = stackIn_13_0;
-              ColorRowCache.field_a = rga.field_c;
+              AlternateUsernameCredentials.field_j = stackIn_13_0;
+              ColorRowCache.field_a = EmailValidationError.field_c;
               var5.position = 0;
               HazmatAnimation.a(StandardContentDialog.field_fb, fl.field_q, (byte) -106, GameKeyHandler.field_a, kha.field_k);
               ConfirmedEmailAvailabilityValidator.a(-1, 117);

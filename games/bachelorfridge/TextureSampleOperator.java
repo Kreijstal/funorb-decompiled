@@ -87,16 +87,16 @@ final class TextureSampleOperator extends TextureOperator {
           var5 = var14[0];
           var6 = var14[1];
           var7 = var14[2];
-          if (hh.field_d != this.field_k) {
-            for (var8 = 0; hh.field_d > var8; var8++) {
-              var9 = this.field_k * var8 / hh.field_d;
+          if (AccountRequestField.field_d != this.field_k) {
+            for (var8 = 0; AccountRequestField.field_d > var8; var8++) {
+              var9 = this.field_k * var8 / AccountRequestField.field_d;
               var10 = this.field_n[var4 + var9];
               var7[var8] = dda.bitwiseAnd(4080, var10 << 4);
               var6[var8] = dda.bitwiseAnd(var10, 65280) >> 4;
               var5[var8] = dda.bitwiseAnd(4080, var10 >> 12);
             }
           } else {
-            for (var8 = 0; hh.field_d > var8; var8++) {
+            for (var8 = 0; AccountRequestField.field_d > var8; var8++) {
               incrementValue$1 = var4;
               var4++;
               var9 = this.field_n[incrementValue$1];
@@ -125,16 +125,16 @@ final class TextureSampleOperator extends TextureOperator {
         var5Lifetime1 = var14Lifetime1[0];
         var6Lifetime1 = var14Lifetime1[1];
         var7Lifetime1 = var14Lifetime1[2];
-        if (hh.field_d != this.field_k) {
-          for (var8Lifetime1 = 0; hh.field_d > var8Lifetime1; var8Lifetime1++) {
-            var9Lifetime1 = this.field_k * var8Lifetime1 / hh.field_d;
+        if (AccountRequestField.field_d != this.field_k) {
+          for (var8Lifetime1 = 0; AccountRequestField.field_d > var8Lifetime1; var8Lifetime1++) {
+            var9Lifetime1 = this.field_k * var8Lifetime1 / AccountRequestField.field_d;
             var10Lifetime1 = this.field_n[var4Lifetime1 + var9Lifetime1];
             var7Lifetime1[var8Lifetime1] = dda.bitwiseAnd(4080, var10Lifetime1 << 4);
             var6Lifetime1[var8Lifetime1] = dda.bitwiseAnd(var10Lifetime1, 65280) >> 4;
             var5Lifetime1[var8Lifetime1] = dda.bitwiseAnd(4080, var10Lifetime1 >> 12);
           }
         } else {
-          for (var8Lifetime1 = 0; hh.field_d > var8Lifetime1; var8Lifetime1++) {
+          for (var8Lifetime1 = 0; AccountRequestField.field_d > var8Lifetime1; var8Lifetime1++) {
             incrementValue$2 = var4Lifetime1;
             var4Lifetime1++;
             var9Lifetime1 = this.field_n[incrementValue$2];

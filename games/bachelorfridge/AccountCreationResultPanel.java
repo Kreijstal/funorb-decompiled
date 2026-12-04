@@ -68,7 +68,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           } else {
             var4 = dla.field_m;
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), qia.field_a, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), GameConnectionPhase.field_a, var4);
           if (param2.success) {
             if (param2.field_h) {
               this.replaceContent(new TermsPanel(this), 33);
@@ -127,7 +127,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountCreationPanel param1) {
-        super(param0, qia.field_a, SocketConnector.field_c, false, false);
+        super(param0, GameConnectionPhase.field_a, SocketConnector.field_c, false, false);
         try {
           this.field_ob = param1;
         } catch (RuntimeException runtimeException) {

@@ -33,7 +33,7 @@ final class dla extends bf {
         if (param0 != 0) {
           return;
         }
-        rt.a(BattleResultsTutorialLesson.field_n, (String) null, param0 + 9);
+        rt.replaceLoginPanel(BattleResultsTutorialLesson.field_n, (String) null, param0 + 9);
     }
 
     public static void releaseStatics(int param0) {

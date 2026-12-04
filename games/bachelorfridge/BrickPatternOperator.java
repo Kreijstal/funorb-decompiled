@@ -260,7 +260,7 @@ final class BrickPatternOperator extends TextureOperator {
           var16 = this.field_u[var7 - 1];
           if (var9 > var16 + this.field_n &&
             var9 < -this.field_n + var15) {
-            for (var4 = 0; hh.field_d > var4; var4++) {
+            for (var4 = 0; AccountRequestField.field_d > var4; var4++) {
               if (var12 == 0) {
                 stackIn_22_0 = -this.field_y;
               } else {
@@ -293,7 +293,7 @@ final class BrickPatternOperator extends TextureOperator {
             }
           } else {
             var19Lifetime1 = var18;
-            ArrayOperations.fillInts(var19Lifetime1, 0, hh.field_d, 0);
+            ArrayOperations.fillInts(var19Lifetime1, 0, AccountRequestField.field_d, 0);
           }
         }
         return var3;

@@ -209,7 +209,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        hk var9 = null;
+        LoginIdentifierType var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {

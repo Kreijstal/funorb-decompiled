@@ -30,7 +30,7 @@ final class ClampOperator extends TextureOperator {
             return var3;
           }
           var10 = this.getInputMonochromeRow(0, param0, (byte) 107);
-          for (var5 = 0; hh.field_d > var5; var5++) {
+          for (var5 = 0; AccountRequestField.field_d > var5; var5++) {
             var6 = var10[var5];
             if (var6 >= this.field_q) {
               if (this.field_r < var6) {
@@ -51,7 +51,7 @@ final class ClampOperator extends TextureOperator {
         }
         var8 = this.getInputMonochromeRow(0, param0, (byte) 107);
         var4 = var8;
-        for (var5Lifetime1 = 0; hh.field_d > var5Lifetime1; var5Lifetime1++) {
+        for (var5Lifetime1 = 0; AccountRequestField.field_d > var5Lifetime1; var5Lifetime1++) {
           var8Lifetime1 = var4;
           var6Lifetime1 = var8Lifetime1[var5Lifetime1];
           if (var6Lifetime1 >= this.field_q) {
@@ -150,7 +150,7 @@ final class ClampOperator extends TextureOperator {
           var32 = var26[2];
           var24 = var32;
           var10 = var24;
-          for (var11 = 0; hh.field_d > var11; var11++) {
+          for (var11 = 0; AccountRequestField.field_d > var11; var11++) {
             var12 = var43[var11];
             var13 = var44[var11];
             var14 = var45[var11];
@@ -208,7 +208,7 @@ final class ClampOperator extends TextureOperator {
         var32Lifetime1 = var26Lifetime1[2];
         var24Lifetime1 = var32Lifetime1;
         var10Lifetime1 = var24Lifetime1;
-        for (var11Lifetime1 = 0; hh.field_d > var11Lifetime1; var11Lifetime1++) {
+        for (var11Lifetime1 = 0; AccountRequestField.field_d > var11Lifetime1; var11Lifetime1++) {
           var12Lifetime1 = var34[var11Lifetime1];
           var13Lifetime1 = var35[var11Lifetime1];
           var14Lifetime1 = var36[var11Lifetime1];

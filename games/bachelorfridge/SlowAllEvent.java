@@ -80,7 +80,7 @@ final class SlowAllEvent extends SpecialEvent {
     final static void a(boolean param0, int param1, int param2, int param3) {
         if (param0) {
           SlowAllEvent.e(-51);
-          if (!AttackUpAllAnimation.e(-29919)) {
+          if (!AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
             StandardContentDialog.field_fb.writeCipheredByte(81, (byte) 126);
             StandardContentDialog.field_fb.writeByte(param1, 0);
             StandardContentDialog.field_fb.writeByte(param2, 0);
@@ -89,7 +89,7 @@ final class SlowAllEvent extends SpecialEvent {
           }
           return;
         }
-        if (AttackUpAllAnimation.e(-29919)) {
+        if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return;
         }
         StandardContentDialog.field_fb.writeCipheredByte(81, (byte) 126);

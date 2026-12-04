@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wba {
+final class LoginPacketKind {
     static IntrusiveDeque field_g;
     int field_b;
     static ResourceArchive field_f;
@@ -23,7 +23,7 @@ final class wba {
         throw new IllegalStateException();
     }
 
-    wba(int param0) {
+    LoginPacketKind(int param0) {
         this.field_b = param0;
     }
 

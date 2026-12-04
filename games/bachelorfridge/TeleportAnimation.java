@@ -103,7 +103,7 @@ final class TeleportAnimation extends EventAnimation {
           TeleportAnimation.e(-92);
         }
         gs.field_f.snapshotFridgeForSave((byte) 79);
-        if (!AttackUpAllAnimation.e(-29919)) {
+        if (!AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           StandardContentDialog.field_fb.writeCipheredByte(79, (byte) 103);
         }
     }

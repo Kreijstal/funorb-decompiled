@@ -48,7 +48,7 @@ abstract class MouseWheelInput {
               var2 = new PacketBuffer(13);
               HazmatAnimation.a(var2, ColoredTilePulseEffect.field_i, (byte) -103, PackedCreatureMesh.field_E, ClearTileFlagEffect.field_j);
               var2.writeByte(15, 0);
-              var2.writeInt(bd.field_m, -1615464796);
+              var2.writeInt(AlternateUsernameCredentials.field_m, -1615464796);
               RaiseEvent.field_s.enqueueWrite(0, var2.payload, false, 13);
               ds.field_m = ds.field_m + 1;
               RefreshingSpecial.field_q = f.correctedCurrentTimeMillis((byte) 73) + 30000L;

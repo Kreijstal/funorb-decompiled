@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qia {
+final class GameConnectionPhase {
     static String field_b;
     static BitmapFont field_a;
 
-    final boolean a(int param0) {
+    final boolean hasSentLoginPacket(int param0) {
         if (param0 != 23716) {
           return false;
         }

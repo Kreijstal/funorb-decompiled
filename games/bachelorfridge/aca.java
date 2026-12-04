@@ -784,7 +784,7 @@ final class aca extends TileEffect {
         if (var3 == null) {
           Object var4 = null;
           try {
-            var4_array = SpiltMilkAnimation.field_v.getFileByName((byte) 123, hk.field_h[param2], fl.field_o[param1]);
+            var4_array = SpiltMilkAnimation.field_v.getFileByName((byte) 123, LoginIdentifierType.field_h[param2], fl.field_o[param1]);
           } catch (IllegalArgumentException illegalArgumentException) {
           }
           var3 = StampedeEvent.a(param2, (byte) -77, var4_array, param1);

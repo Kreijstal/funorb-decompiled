@@ -42,7 +42,7 @@ class dfa {
           }
           aa.field_l = param9.children;
           aa.field_l.clear(99);
-          iga.field_c = new DualLinkNodeHashTable(param2);
+          LoginCredentials.field_c = new DualLinkNodeHashTable(param2);
           wk.field_a = -1;
           FullHealSpecial.field_q = -1;
           hja.field_i = 0;

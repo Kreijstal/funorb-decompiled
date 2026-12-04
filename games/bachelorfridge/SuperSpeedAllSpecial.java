@@ -30,7 +30,7 @@ final class SuperSpeedAllSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int param0, jc param1) {
+    final static void makeQuickChatPlaceholder(int param0, QuickChatCategoryDefinition param1) {
         try {
           param1.field_o = new char[]{(char)63};
           if (param0 != 0) {

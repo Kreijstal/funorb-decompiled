@@ -4,7 +4,7 @@
 final class rh {
     static String field_a;
 
-    final static int a(int param0, byte param1, int param2) {
+    final static int findMenuItemAtPoint(int param0, byte param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -47,7 +47,7 @@ final class rh {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void checkAppletUsernameParameter(int param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;
@@ -127,7 +127,7 @@ final class rh {
             var5 = r.field_l[var4_int];
             if (var5 != null) {
               if (0 != var5.field_R) {
-                LineNoiseOperator.a(var4_int, var5, (byte) 124);
+                LineNoiseOperator.openChatFilterMenu(var4_int, var5, (byte) 124);
               }
               var6 = AccountRequestState.a(var4_int, 26291);
               PasswordValidator.field_i[var4_int].field_v = ClientException.field_b[var6];
@@ -160,7 +160,7 @@ final class rh {
         int var5 = 0;
         int var6 = BachelorFridge.field_y;
         try {
-          if (AttackUpAllAnimation.e(-29919)) {
+          if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
             throw new IllegalStateException();
           }
           StandardContentDialog.field_fb.writeCipheredByte(80, (byte) 107);

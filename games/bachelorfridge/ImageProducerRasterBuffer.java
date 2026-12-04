@@ -5,7 +5,7 @@ import java.util.*;
 
 final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.image.ImageProducer, java.awt.image.ImageObserver {
     private java.awt.image.ImageConsumer field_l;
-    static hk field_k;
+    static LoginIdentifierType field_k;
     private java.awt.image.ColorModel field_m;
     static int[] field_i;
     static hca field_h;
@@ -182,7 +182,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
     public static void releaseStatics(byte param0) {
         field_i = null;
         if (param0 != 81) {
-          field_k = (hk) null;
+          field_k = (LoginIdentifierType) null;
           field_h = null;
           field_k = null;
           return;
@@ -231,7 +231,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
     }
 
     static {
-        field_k = new hk("");
+        field_k = new LoginIdentifierType("");
         field_i = new int[4];
     }
 }

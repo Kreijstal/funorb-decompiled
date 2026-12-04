@@ -104,7 +104,7 @@ final class ColorizeOperator extends TextureOperator {
           var8 = var23[0];
           var9 = var23[1];
           var10 = var23[2];
-          for (var11 = 0; var11 < hh.field_d; var11++) {
+          for (var11 = 0; var11 < AccountRequestField.field_d; var11++) {
             var12 = var32[var11];
             var13 = var33[var11];
             var14 = var34[var11];

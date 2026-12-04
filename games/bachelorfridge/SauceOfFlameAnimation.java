@@ -10,11 +10,11 @@ final class SauceOfFlameAnimation extends EventAnimation {
 
     final static void a(boolean param0, int param1, ResourceArchive param2, ResourceArchive param3, ResourceArchive param4) {
         try {
-          ut.field_m = MovementAnimation.a("", -203);
+          ut.field_m = MovementAnimation.createAccountNameValidation("", -203);
           if (param1 != -12472) {
             SauceOfFlameAnimation.releaseStatics((byte) -127);
           }
-          ut.field_m.a(false, param1 ^ -1537021683);
+          ut.field_m.setValidationResponse(false, param1 ^ -1537021683);
           StampedeAnimation.a(param2, param3, 111, param4);
           TextureLine.b((byte) 113);
           FridgeScreen.field_p = GameClock.field_a;

@@ -73,7 +73,7 @@ final class QuickChatMenu extends UiComponent {
         } else {
           if (this.field_Hb[param1] == null) {
             if (this.field_yb[param1] == -1) {
-              IntrusiveNodeHashTable.a(121);
+              IntrusiveNodeHashTable.openQuickChatHelpOverlay(121);
               OhNoAnimation.g(-26);
             } else {
               var5 = 32768 | this.field_yb[param1];
@@ -86,8 +86,8 @@ final class QuickChatMenu extends UiComponent {
                 HomingMissileEvent.a(113, var6, param0, 1);
               }
               var8 = (String) null;
-              PetAttackSpecial.a(var5, gk.field_d, 110, (String) null, bd.field_k, param2);
-              ob.a(IntrusiveDeque.field_a, (byte) -47, gk.field_d, var5, bd.field_k);
+              PetAttackSpecial.a(var5, gk.field_d, 110, (String) null, AlternateUsernameCredentials.field_k, param2);
+              ob.recordPendingQuickChatSelection(IntrusiveDeque.field_a, (byte) -47, gk.field_d, var5, AlternateUsernameCredentials.field_k);
               OhNoAnimation.g(-26);
               FloatingNotice.resetLobbyRequestThrottle(true);
             }

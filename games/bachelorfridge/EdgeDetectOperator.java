@@ -59,7 +59,7 @@ final class EdgeDetectOperator extends TextureOperator {
             var20 = this.getInputMonochromeRow(0, -1 + param0 & it.field_r, (byte) 105);
             var5 = this.getInputMonochromeRow(0, param0, (byte) 116);
             var21 = this.getInputMonochromeRow(0, param0 + 1 & it.field_r, (byte) 109);
-            for (var7 = 0; hh.field_d > var7; var7++) {
+            for (var7 = 0; AccountRequestField.field_d > var7; var7++) {
               var8 = this.field_o * (-var20[var7] + var21[var7]);
               var9 = (-var5[-1 + var7 & wp.field_r] + var5[1 + var7 & wp.field_r]) * this.field_o;
               var10 = var9 >> 12;
@@ -80,7 +80,7 @@ final class EdgeDetectOperator extends TextureOperator {
           var20Lifetime1 = this.getInputMonochromeRow(0, -1 + param0 & it.field_r, (byte) 105);
           var5Lifetime1 = this.getInputMonochromeRow(0, param0, (byte) 116);
           var21Lifetime1 = this.getInputMonochromeRow(0, param0 + 1 & it.field_r, (byte) 109);
-          for (var7Lifetime1 = 0; hh.field_d > var7Lifetime1; var7Lifetime1++) {
+          for (var7Lifetime1 = 0; AccountRequestField.field_d > var7Lifetime1; var7Lifetime1++) {
             var8Lifetime1 = this.field_o * (-var20Lifetime1[var7Lifetime1] + var21Lifetime1[var7Lifetime1]);
             var9Lifetime1 = (-var5Lifetime1[-1 + var7Lifetime1 & wp.field_r] + var5Lifetime1[1 + var7Lifetime1 & wp.field_r]) * this.field_o;
             var10Lifetime1 = var9Lifetime1 >> 12;

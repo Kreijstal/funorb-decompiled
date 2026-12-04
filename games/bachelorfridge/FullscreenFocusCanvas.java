@@ -82,7 +82,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           var3 = var10.readUnsignedByte(16711935);
           var10.startBitAccess(1);
           ld.field_o = ni.a((byte) 41, var10);
-          bd.field_l = new int[var3][];
+          AlternateUsernameCredentials.field_l = new int[var3][];
           gaa.field_i = new PackedCreatureMesh[var3];
           if (param1 < 110) {
             return;
@@ -98,7 +98,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             var5.scaleVerticesFromIndex(0, 6, 6, 6, 1);
             var5.computeBoundsIfNeeded(117);
             var6 = new int[]{var5.field_u + var5.field_A >> 1, var5.field_G + var5.field_B >> 1, var5.field_q + var5.field_I >> 1};
-            bd.field_l[var9] = var6;
+            AlternateUsernameCredentials.field_l[var9] = var6;
             var5.translateVerticesFromIndex(-var6[2], 0, -var6[1], -var6[0]);
             var9++;
           }

@@ -107,7 +107,7 @@ final class fa extends TileEffect {
         super(param0, param1, param2);
         try {
           this.field_i = param3;
-          this.field_m = new Sprite(bd.field_i.field_q, bd.field_i.field_p);
+          this.field_m = new Sprite(AlternateUsernameCredentials.field_i.field_q, AlternateUsernameCredentials.field_i.field_p);
           this.field_j = new Sprite(128, 64);
           ScoringTileFlash.a(0, this.field_j);
           param0.field_s.field_p.drawGrayRampTinted(0, 0, 16711680);
@@ -144,11 +144,11 @@ final class fa extends TileEffect {
     final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         this.field_i.composeAndGetAnimatedSprite(86);
         if (this.field_i.field_x) {
-          bd.field_i.flipHorizontal();
+          AlternateUsernameCredentials.field_i.flipHorizontal();
         }
         this.field_m.bindAsRenderTarget();
         SoftwareRasterizer.clear();
-        bd.field_i.drawSilhouette(0, 0, 16711680);
+        AlternateUsernameCredentials.field_i.drawSilhouette(0, 0, 16711680);
         ProgressDialog.field_U.setAsRasterTarget((byte) 127);
         this.field_m.drawScaledAlpha(param2 + 9, -90 + param0, this.field_m.field_q >> 1, this.field_m.field_p >> 1, (int)((1.0 - Math.cos(3.141592653589793 * (double)(8 * this.field_h) / 50.0)) * 64.0));
         if (param1) {

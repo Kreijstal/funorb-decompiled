@@ -322,7 +322,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
         var3 = var12;
         if (this.field_j.field_m) {
           var4 = tj.field_f[param0] - 2048;
-          for (var5 = 0; hh.field_d > var5; var5++) {
+          for (var5 = 0; AccountRequestField.field_d > var5; var5++) {
             var6 = -2048 + MaskBlendOperator.field_k[var5];
             var7 = var6 + this.field_v;
             if (var7 >= -2048) {

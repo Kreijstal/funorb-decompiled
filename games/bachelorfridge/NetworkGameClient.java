@@ -105,7 +105,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           var3 = (String) null;
           this.readAppletParameters(-35, 117, 41, -64, (String) null);
         }
-        if (!FlirtAnimation.d(11154)) {
+        if (!FlirtAnimation.canPollAccountLoginFlow(11154)) {
           return -1;
         }
         if (ViewportSizingController.field_l) {
@@ -131,7 +131,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               this.showErrorPage("reconnect", (byte) -48);
             }
             FirstBattleTutorialLesson.e(param0 ^ 1);
-            ns.a(CreatureSpriteParticleEmitter.field_m, -11, var2);
+            ns.showAccountDialogResult(CreatureSpriteParticleEmitter.field_m, -11, var2);
             ViewportSizingController.field_l = true;
             StandardContentDialog.field_hb = f.correctedCurrentTimeMillis((byte) 73) + 15000L;
           }
@@ -184,7 +184,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             this.field_s = false;
             vc.a((byte) -65);
             FirstBattleTutorialLesson.e(10);
-            ns.a(bja.field_m, -11, 2);
+            ns.showAccountDialogResult(bja.field_m, -11, 2);
             MusicPatch.c((byte) -69);
             ViewportSizingController.field_l = true;
             StandardContentDialog.field_hb = f.correctedCurrentTimeMillis((byte) 73) + 15000L;
@@ -198,7 +198,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (var3Lifetime1 != 0 &&
             AttackUpAllAnimation.field_x == 0 &&
             jv.field_j == 11 &&
-            !FlirtAnimation.d(11154)) {
+            !FlirtAnimation.canPollAccountLoginFlow(11154)) {
             BacteriumVerticalStepAnimation.b(121);
           }
           if (AttackUpAllAnimation.field_x != -1 &&
@@ -231,20 +231,20 @@ abstract class NetworkGameClient extends GameAppletShell {
               FirstBattleTutorialLesson.e(10);
               if (3 != AttackUpAllAnimation.field_x) {
                 if (AttackUpAllAnimation.field_x == 4) {
-                  ns.a(PerlinNoiseOperator.field_u, -11, 256);
+                  ns.showAccountDialogResult(PerlinNoiseOperator.field_u, -11, 256);
                 } else {
                   if (AttackUpAllAnimation.field_x == 2) {
-                    ns.a(OneEvent.field_r, -11, 256);
+                    ns.showAccountDialogResult(OneEvent.field_r, -11, 256);
                   } else {
                     if (AttackUpAllAnimation.field_x != 5) {
-                      ns.a(CreaturePartTransform.field_g, -11, 256);
+                      ns.showAccountDialogResult(CreaturePartTransform.field_g, -11, 256);
                     } else {
-                      ns.a(SocketArchiveNetworkClient.field_o, -11, 5);
+                      ns.showAccountDialogResult(SocketArchiveNetworkClient.field_o, -11, 5);
                     }
                   }
                 }
               } else {
-                ns.a(mw.field_i, -11, 256);
+                ns.showAccountDialogResult(mw.field_i, -11, 256);
               }
               ViewportSizingController.field_l = true;
             }
@@ -252,7 +252,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if ((AttackUpAllAnimation.field_x != -1 &&
           AttackUpAllAnimation.field_x != 0 ||
-          FlirtAnimation.d(11154)) &&
+          FlirtAnimation.canPollAccountLoginFlow(11154)) &&
           f.correctedCurrentTimeMillis((byte) 73) >= StandardContentDialog.field_hb) {
           ViewportSizingController.field_l = false;
           if (-1 != AttackUpAllAnimation.field_x &&
@@ -262,7 +262,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (AttackUpAllAnimation.field_x == 0 &&
-          !FlirtAnimation.d(11154)) {
+          !FlirtAnimation.canPollAccountLoginFlow(11154)) {
           wk.field_b = false;
         }
         if (SuperSpeedAllEvent.field_r == 0 &&
@@ -317,13 +317,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (null == dla.field_l) {
             dla.field_l = CreaturePartKeyframe.a(0);
-            StripedProgressWidget.field_E = SocketConnector.b(1);
+            StripedProgressWidget.field_E = SocketConnector.getEffectsBufferDurationMillis(1);
           }
           DropTargetWidgetContainer.a(StripedProgressWidget.field_E, dla.field_l, FullscreenStatusDialog.field_T, false);
           FullscreenStatusDialog.field_T = null;
           Bzip2State.field_B = null;
           fi.field_n = null;
-          rh.a(19007, (java.applet.Applet) (this));
+          rh.checkAppletUsernameParameter(19007, (java.applet.Applet) (this));
           mia.b(32);
           SuperSpeedAllEvent.field_r = 10;
         }
@@ -525,19 +525,19 @@ abstract class NetworkGameClient extends GameAppletShell {
             throw new IllegalStateException();
           }
           if (var4 == 1) {
-            var5 = sp.a(DiveBomberAnimation.e(52), false, ti.a(-22));
+            var5 = sp.pollAccountIdentifierValidation(DiveBomberAnimation.e(52), false, ti.captureEmailValidationField(-22));
             if (var5 != -1) {
               MoveDefinition.a(WidgetContainer.field_B, var5, 4, CreatureSpriteParticleEmitter.field_m);
               WidgetContainer.field_B = null;
               CreatureSpriteParticleEmitter.field_m = null;
             }
-            var12 = RefreshingAnimation.b(true);
+            var12 = RefreshingAnimation.takeAccountNameCheckResult(true);
             if (var12 != null) {
               SlowAllAnimation.a((byte) -64, var12.booleanValue());
             }
           }
           if (var4 == 2) {
-            var5Lifetime1 = dha.a(lha.a((byte) -89), (byte) 53, waa.a(true), jc.f(-24457), AccountNameAvailabilityValidator.e(21240), this.field_p, wk.a(true));
+            var5Lifetime1 = dha.pollAccountCreation(lha.a((byte) -89), (byte) 53, waa.a(true), QuickChatCategoryDefinition.getAccountCreationCheckboxValue(-24457), AccountNameAvailabilityValidator.getLoginIdentifierForCurrentFlow(21240), this.field_p, wk.a(true));
             if (var5Lifetime1 != -1) {
               PetAttackAnimation.a(true, var5Lifetime1, CreatureSpriteParticleEmitter.field_m, WidgetContainer.field_B);
               CreatureSpriteParticleEmitter.field_m = null;
@@ -554,7 +554,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               var5Lifetime2 = mma.a(this.field_o, wk.a(true), 5, false, waa.a(true), this.field_p);
               if (var5Lifetime2 != -1) {
                 if (var5Lifetime2 != 0) {
-                  ns.a(CreatureSpriteParticleEmitter.field_m, -11, var5Lifetime2);
+                  ns.showAccountDialogResult(CreatureSpriteParticleEmitter.field_m, -11, var5Lifetime2);
                   CreatureSpriteParticleEmitter.field_m = null;
                 } else {
                   ShuffleAnimation.field_v = DefaultWidgetRenderer.field_a;
@@ -598,7 +598,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             NetworkArchiveRequest.reloadAppletPage(CreatureFeedingTutorialLesson.d(-31768), -61);
           }
           if (var4 == 12) {
-            eea.a((byte) 127, mg.d(320), CreatureFeedingTutorialLesson.d(-31768));
+            eea.a((byte) 127, mg.getPendingAccountPagePath(320), CreatureFeedingTutorialLesson.d(-31768));
           }
           var5Lifetime3 = 110 / ((-1 - param1) / 57);
           if (var4 == 13) {

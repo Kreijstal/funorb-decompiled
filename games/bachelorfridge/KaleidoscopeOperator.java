@@ -26,7 +26,7 @@ final class KaleidoscopeOperator extends TextureOperator {
           ArchiveSourceManager.field_g = param1;
         } else if (-0.7853981633974483 >= (double)var6 &&
           -1.5707963267948966 <= (double)var6) {
-          ArchiveSourceManager.field_g = -param1 + hh.field_d;
+          ArchiveSourceManager.field_g = -param1 + AccountRequestField.field_d;
           AttackUpAllEvent.field_s = param2;
         } else if (var6 <= 0.0f &&
           (double)var6 >= -0.7853981633974483) {
@@ -35,10 +35,10 @@ final class KaleidoscopeOperator extends TextureOperator {
         } else if (0.0f <= var6 &&
           0.7853981633974483 >= (double)var6) {
           AttackUpAllEvent.field_s = IconButtonMenuScreen.field_g - param1;
-          ArchiveSourceManager.field_g = -param2 + hh.field_d;
+          ArchiveSourceManager.field_g = -param2 + AccountRequestField.field_d;
         } else if (0.7853981633974483 <= (double)var6 &&
           (double)var6 <= 1.5707963267948966) {
-          ArchiveSourceManager.field_g = -param1 + hh.field_d;
+          ArchiveSourceManager.field_g = -param1 + AccountRequestField.field_d;
           AttackUpAllEvent.field_s = -param2 + IconButtonMenuScreen.field_g;
         } else if (1.5707963267948966 <= (double)var6 &&
           (double)var6 <= 2.356194490192345) {
@@ -47,7 +47,7 @@ final class KaleidoscopeOperator extends TextureOperator {
         } else {
           if ((double)var6 >= 2.356194490192345 &&
             (double)var6 <= 3.141592653589793) {
-            ArchiveSourceManager.field_g = -param2 + hh.field_d;
+            ArchiveSourceManager.field_g = -param2 + AccountRequestField.field_d;
             AttackUpAllEvent.field_s = param1;
           }
         }
@@ -73,7 +73,7 @@ final class KaleidoscopeOperator extends TextureOperator {
           var4 = var13[0];
           var5 = var13[1];
           var6 = var13[2];
-          for (var7 = 0; var7 < hh.field_d; var7++) {
+          for (var7 = 0; var7 < AccountRequestField.field_d; var7++) {
             this.a(1, param1, var7);
             var14 = this.getInputColorRow((byte) -91, 0, AttackUpAllEvent.field_s);
             var4[var7] = var14[0][ArchiveSourceManager.field_g];
@@ -94,7 +94,7 @@ final class KaleidoscopeOperator extends TextureOperator {
         int[] var7 = this.field_j.getMonochromeRow(param0, -1);
         int[] var3 = var7;
         if (this.field_j.field_m) {
-          for (var4 = 0; hh.field_d > var4; var4++) {
+          for (var4 = 0; AccountRequestField.field_d > var4; var4++) {
             this.a(param1 ^ 1, param0, var4);
             var5 = this.getInputMonochromeRow(0, AttackUpAllEvent.field_s, (byte) 118);
             var7[var4] = var5[ArchiveSourceManager.field_g];

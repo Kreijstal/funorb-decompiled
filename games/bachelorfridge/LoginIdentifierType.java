@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hk {
+final class LoginIdentifierType {
     static int[] field_f;
     static int field_e;
     static boolean field_d;
@@ -24,7 +24,7 @@ final class hk {
         field_b = null;
     }
 
-    final static Sprite[] a(String param0, ResourceArchive param1, int param2, String param3) {
+    final static Sprite[] loadNineSliceTilesWithFullEdges(String param0, ResourceArchive param1, int param2, String param3) {
         Sprite[] var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
@@ -74,7 +74,7 @@ final class hk {
         }
     }
 
-    hk(String param0) {
+    LoginIdentifierType(String param0) {
         try {
           this.field_g = param0;
         } catch (RuntimeException runtimeException) {
@@ -86,7 +86,7 @@ final class hk {
         throw new IllegalStateException();
     }
 
-    final boolean a(String param0, int param1) {
+    final boolean matchesLoginIdentifierType(String param0, int param1) {
         RuntimeException var3 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;

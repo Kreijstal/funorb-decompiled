@@ -31,12 +31,12 @@ final class ov extends uo {
         field_d = null;
     }
 
-    final static iga a(long param0, boolean param1, String param2, String param3, byte param4) {
+    final static LoginCredentials createLoginCredentials(long param0, boolean param1, String param2, String param3, byte param4) {
         RuntimeException var6 = null;
-        bd stackIn_5_0 = null;
-        jda stackIn_7_0 = null;
-        iga stackIn_10_0 = null;
-        ot stackIn_12_0 = null;
+        AlternateUsernameCredentials stackIn_5_0 = null;
+        EmailLoginCredentials stackIn_7_0 = null;
+        LoginCredentials stackIn_10_0 = null;
+        EncodedUsernameCredentials stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
@@ -46,18 +46,18 @@ final class ov extends uo {
         try {
           if (param0 == 0L &&
             param2 != null) {
-            stackIn_7_0 = new jda(param2, param3);
-            return (iga) ((Object) stackIn_7_0);
+            stackIn_7_0 = new EmailLoginCredentials(param2, param3);
+            return (LoginCredentials) ((Object) stackIn_7_0);
           }
           if (param1) {
-            stackIn_5_0 = new bd(param0, param3);
-            return (iga) ((Object) stackIn_5_0);
+            stackIn_5_0 = new AlternateUsernameCredentials(param0, param3);
+            return (LoginCredentials) ((Object) stackIn_5_0);
           }
           if (param4 >= 41) {
-            stackIn_12_0 = new ot(param0, param3);
-            return (iga) ((Object) stackIn_12_0);
+            stackIn_12_0 = new EncodedUsernameCredentials(param0, param3);
+            return (LoginCredentials) ((Object) stackIn_12_0);
           }
-          stackIn_10_0 = (iga) null;
+          stackIn_10_0 = (LoginCredentials) null;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

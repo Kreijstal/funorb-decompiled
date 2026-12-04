@@ -699,17 +699,17 @@ final class MidiPcmStream extends PcmStream {
         var5 = BachelorFridge.field_y;
         try {
           var3_int = 55 / ((param0 - 4) / 50);
-          if (hh.field_d != param1) {
+          if (AccountRequestField.field_d != param1) {
             MaskBlendOperator.field_k = new int[param1];
             for (var4 = 0; param1 > var4; var4++) {
               MaskBlendOperator.field_k[var4] = (var4 << 12) / param1;
             }
             wp.field_r = param1 - 1;
             NormalMapOperator.field_k = 32 * param1;
-            hh.field_d = param1;
+            AccountRequestField.field_d = param1;
           }
           if (param2 != IconButtonMenuScreen.field_g) {
-            if (param2 != hh.field_d) {
+            if (param2 != AccountRequestField.field_d) {
               tj.field_f = new int[param2];
               for (var4Lifetime1 = 0; param2 > var4Lifetime1; var4Lifetime1++) {
                 tj.field_f[var4Lifetime1] = (var4Lifetime1 << 12) / param2;

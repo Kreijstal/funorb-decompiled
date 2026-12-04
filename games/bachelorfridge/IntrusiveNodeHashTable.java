@@ -106,7 +106,7 @@ final class IntrusiveNodeHashTable {
           this.field_c = this.field_c.next;
           return var5;
         }
-        IntrusiveNodeHashTable.a(93);
+        IntrusiveNodeHashTable.openQuickChatHelpOverlay(93);
         var4Lifetime1 = this.field_b[(int)(param1 & (long)(this.field_e - 1))];
         this.field_c = var4Lifetime1.next;
         while (true) {
@@ -134,7 +134,7 @@ final class IntrusiveNodeHashTable {
         return this.next(-21446);
     }
 
-    final static void a(int param0) {
+    final static void openQuickChatHelpOverlay(int param0) {
         jea.field_c = new ofa(BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, dla.field_k);
         int var1 = -49 % ((param0 - 46) / 59);
     }

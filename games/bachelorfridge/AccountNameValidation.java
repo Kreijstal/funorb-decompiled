@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class n {
+final class AccountNameValidation {
     private boolean field_b;
     static String field_d;
     private String field_e;
     private boolean field_a;
     static String field_c;
 
-    final void a(boolean param0, int param1) {
+    final void setValidationResponse(boolean param0, int param1) {
         this.field_a = param0 ? true : false;
         if (param1 != 1537025605) {
           return;
@@ -16,7 +16,7 @@ final class n {
         this.field_b = true;
     }
 
-    final String b(int param0) {
+    final String getAccountName(int param0) {
         if (param0 != 25477) {
           field_c = (String) null;
           return this.field_e;
@@ -43,7 +43,7 @@ final class n {
         try {
           if (param1 > -126) {
             var8 = (PacketBuffer) null;
-            n.a((PacketBuffer) null, -83);
+            AccountNameValidation.a((PacketBuffer) null, -83);
           }
           var2 = qi.a(param0, (byte) 123);
           var3 = param0.readUnsignedShort((byte) 126);
@@ -70,7 +70,7 @@ final class n {
         }
     }
 
-    final boolean a(boolean param0) {
+    final boolean hasValidationResponse(boolean param0) {
         if (param0) {
           return true;
         }
@@ -79,7 +79,7 @@ final class n {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 < 81) {
-          n.clearStaticReferences((byte) 118);
+          AccountNameValidation.clearStaticReferences((byte) 118);
           field_c = null;
           field_d = null;
           return;
@@ -88,16 +88,16 @@ final class n {
         field_d = null;
     }
 
-    final boolean a(int param0) {
+    final boolean isAccountNameAvailable(int param0) {
         if (param0 != -7750) {
           PacketBuffer var3 = (PacketBuffer) null;
-          n.a((PacketBuffer) null, 124);
+          AccountNameValidation.a((PacketBuffer) null, 124);
           return this.field_a;
         }
         return this.field_a;
     }
 
-    n(String param0) {
+    AccountNameValidation(String param0) {
         this.field_a = false;
         this.field_b = false;
         try {

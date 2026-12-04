@@ -141,7 +141,7 @@ final class AttackUpAllAnimation extends EventAnimation {
         field_w = null;
     }
 
-    final static boolean e(int param0) {
+    final static boolean isAccountBackActionPending(int param0) {
         if (param0 != -29919) {
           return false;
         }

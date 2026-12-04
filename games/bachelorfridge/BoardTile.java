@@ -110,7 +110,7 @@ class BoardTile {
     }
 
     final static void renderInterfaceLayers(boolean param0, byte param1) {
-        if (InvincibleAnimation.g((byte) -52)) {
+        if (InvincibleAnimation.hasActiveChatOverlay((byte) -52)) {
           param0 = false;
         }
         fa.a(param0, param1 + 26412);

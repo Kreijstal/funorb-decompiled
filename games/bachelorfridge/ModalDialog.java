@@ -137,7 +137,7 @@ abstract class ModalDialog extends WidgetContainer {
         gs var6 = null;
         try {
           var6 = new gs(param5, param0, param1, param3, param4);
-          CranberrySpecial.a((byte) 105, var6);
+          CranberrySpecial.appendChatHistory((byte) 105, var6);
           int var7 = -6 / ((70 - param2) / 45);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "vf.EA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');

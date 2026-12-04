@@ -33,7 +33,7 @@ final class FlirtEvent extends SpecialEvent {
             aa.field_l.clear(116);
             aa.field_l = null;
           }
-          iga.field_c = null;
+          LoginCredentials.field_c = null;
           if (null != NumericDateInputWidget.field_M) {
             NumericDateInputWidget.field_M.clear(112);
             NumericDateInputWidget.field_M = null;
@@ -44,13 +44,13 @@ final class FlirtEvent extends SpecialEvent {
             bia.field_g = null;
           }
           CachedRasterTextureProvider.field_i = null;
-          if (null != iga.field_c) {
-            var3 = (LobbyPlayerEntry) (iga.field_c.b((byte) -73));
+          if (null != LoginCredentials.field_c) {
+            var3 = (LobbyPlayerEntry) (LoginCredentials.field_c.b((byte) -73));
             while (var3 != null) {
               var3.unlinkSecondary(0);
-              var3 = (LobbyPlayerEntry) (iga.field_c.a(-25177));
+              var3 = (LobbyPlayerEntry) (LoginCredentials.field_c.a(-25177));
             }
-            iga.field_c = null;
+            LoginCredentials.field_c = null;
           }
           if (param0 >= 7) {
             return;

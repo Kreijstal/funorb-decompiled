@@ -32,10 +32,10 @@ final class BoardChangeAnimation extends AnimationNode {
           if (param1 != 1) {
             return;
           }
-          var5 = (mha) (wba.field_g.beginForward((byte) 90));
+          var5 = (mha) (LoginPacketKind.field_g.beginForward((byte) 90));
           while (var5 != null) {
             StandardContentDialog.a(param0, var5, true);
-            var5 = (mha) (wba.field_g.nextForward(param1 - 1));
+            var5 = (mha) (LoginPacketKind.field_g.nextForward(param1 - 1));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

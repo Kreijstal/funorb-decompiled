@@ -46,7 +46,7 @@ final class BuffVendorAnimation extends EventAnimation {
         CharSequence var5 = null;
         try {
           gk.field_d = 2;
-          bd.field_k = param1;
+          AlternateUsernameCredentials.field_k = param1;
           var5 = (CharSequence) ((Object) param1);
           MoveEvent.field_s = HomingMissileSpecial.a(0, var5);
           if (param2) {

@@ -8,7 +8,7 @@ final class qja extends bf {
 
     final static void a(int param0) {
         fr.field_n = false;
-        wba.field_a = null;
+        LoginPacketKind.field_a = null;
         SectorCacheStore.field_b = null;
         if (param0 != 0) {
           return;

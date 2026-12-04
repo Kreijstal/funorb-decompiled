@@ -261,7 +261,7 @@ class GameMenuScreen {
               }
               RasterBuffer.a(6, 7758);
               boolean decompiledSharedTail0 = (AccountRequestState.field_a ||
-                AttackUpAllAnimation.e(-29919));
+                AttackUpAllAnimation.isAccountBackActionPending(-29919));
               if (!decompiledSharedTail0) {
                 gs.field_f.sendFoodPurchaseRequest(false, iea.field_d);
                 iea.field_d = new IntrusiveDeque();
@@ -291,8 +291,8 @@ class GameMenuScreen {
               DreamsSpecial.field_p = 0;
             }
           }
-          hk.field_c.updateComponentTreeInput(param1 - 8260, true);
-          if (hk.field_c.field_R == 1) {
+          LoginIdentifierType.field_c.updateComponentTreeInput(param1 - 8260, true);
+          if (LoginIdentifierType.field_c.field_R == 1) {
             RasterBuffer.a(7, 7758);
             DreamsSpecial.field_p = DreamsSpecial.field_p + 1;
             if (DreamsSpecial.field_p > gu.field_d - 1) {
@@ -306,8 +306,8 @@ class GameMenuScreen {
             BananarangAnimation.field_Q = 1;
             lf.a(param1 ^ 28154);
           }
-          qba.field_l.updateComponentTreeInput(19842, true);
-          if (qba.field_l.field_R == 1) {
+          LocalizedTextResources.field_l.updateComponentTreeInput(19842, true);
+          if (LocalizedTextResources.field_l.field_R == 1) {
             Crc32Table.a(31, (byte) -87);
             RasterBuffer.a(31, 7758);
             BananarangAnimation.field_Q = 2;
@@ -565,7 +565,7 @@ class GameMenuScreen {
               if (!(!this.field_e.isSelectionActivated(0))) {
                 if (mg.field_m != null &&
                   !mg.field_m.a((byte) 118)) {
-                  if (!AttackUpAllAnimation.e(param0 ^ 29947)) {
+                  if (!AttackUpAllAnimation.isAccountBackActionPending(param0 ^ 29947)) {
                     SpiltMilkSpecial.c((byte) -69);
                   }
                   mg.field_m.b(27185);
@@ -714,8 +714,8 @@ class GameMenuScreen {
               if (mg.field_m.field_e.field_m.countWithOffset(0) == 0) {
                 break regionExit2;
               }
-              if (AttackUpAllAnimation.e(-29919)) {
-                stackIn_95_0 = (!AttackUpAllAnimation.e(param0 - 29881)) ? 1 : 0;
+              if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
+                stackIn_95_0 = (!AttackUpAllAnimation.isAccountBackActionPending(param0 - 29881)) ? 1 : 0;
                 var6Lifetime3 = stackIn_95_0;
                 gu.a(8, param2, 6106, LinkTextWidget.field_D, LinkTextWidget.field_D.field_B + LinkTextWidget.field_D.field_v, he.field_n, LinkTextWidget.field_D.field_v, true, (Sprite[]) null, 8, 240, 320, (Sprite[]) null, var6Lifetime3, 2);
                 if (var9 == 0) {
@@ -1106,7 +1106,7 @@ class GameMenuScreen {
               if (mg.field_m.a((byte) 102)) {
                 break regionExit1;
               }
-              if (!AttackUpAllAnimation.e(param0 - 29881)) {
+              if (!AttackUpAllAnimation.isAccountBackActionPending(param0 - 29881)) {
                 SpiltMilkSpecial.c((byte) -69);
               }
               mg.field_m.b(param0 ^ -27157);
@@ -1433,9 +1433,9 @@ class GameMenuScreen {
         VoronoiNoiseOperator.field_r.draw(25, var4 - VoronoiNoiseOperator.field_r.field_p / 2);
         BoardChange.field_i.advanceAnimation(11);
         SoundCache.field_d.advanceAnimation(11);
-        BoardChange.field_i.drawCreature(false, false, 2048, 2048, 0, -121, 256, VoronoiNoiseOperator.field_r.field_q + 45, -(3 * bd.field_i.field_p / 8) + var4);
+        BoardChange.field_i.drawCreature(false, false, 2048, 2048, 0, -121, 256, VoronoiNoiseOperator.field_r.field_q + 45, -(3 * AlternateUsernameCredentials.field_i.field_p / 8) + var4);
         eea.field_a.drawScaled(615 - eea.field_a.field_q / 2, -(eea.field_a.field_p / 4) + var4, eea.field_a.field_q / 2, eea.field_a.field_p / 2);
-        SoundCache.field_d.drawCreature(false, false, 2048, 2048, 0, -46, 256, 615 - eea.field_a.field_q * 15 / 32, var4 - bd.field_i.field_p * 29 / 64);
+        SoundCache.field_d.drawCreature(false, false, 2048, 2048, 0, -46, 256, 615 - eea.field_a.field_q * 15 / 32, var4 - AlternateUsernameCredentials.field_i.field_p * 29 / 64);
         SoftwareRasterizer.fillRectangle(45 + VoronoiNoiseOperator.field_r.field_q, var4 - 5, 20, 4, 3518976);
         SoftwareRasterizer.fillRectangle(53 + VoronoiNoiseOperator.field_r.field_q, var4 - 13, 4, 20, 3518976);
         SoftwareRasterizer.fillRectangle(163 + VoronoiNoiseOperator.field_r.field_q, -8 + var4, 20, 4, 3518976);
@@ -1758,7 +1758,7 @@ class GameMenuScreen {
                 continue;
               }
             } else {
-              this.field_e.updatePointerSelection(this.findMenuButtonAtPoint(false, nfa.field_a, jc.field_r), -128, this.findMenuButtonAtPoint(false, CreatureProfileDialog.field_p, gd.field_m));
+              this.field_e.updatePointerSelection(this.findMenuButtonAtPoint(false, nfa.field_a, QuickChatCategoryDefinition.field_r), -128, this.findMenuButtonAtPoint(false, CreatureProfileDialog.field_p, gd.field_m));
             }
             if (-1 == this.field_e.field_g) {
               break;
@@ -1803,7 +1803,7 @@ class GameMenuScreen {
         var3 = BachelorFridge.field_y;
         if (OhNoEvent.field_s != 6) {
           if (OhNoEvent.field_s == 5 &&
-            !AttackUpAllAnimation.e(-29919)) {
+            !AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
             this.handleHelpPageSelectionKeys(true);
             if (var3 != 0) {
               this.field_e.handleVerticalMenuKeys(true);

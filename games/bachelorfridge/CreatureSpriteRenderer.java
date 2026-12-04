@@ -46,7 +46,7 @@ final class CreatureSpriteRenderer {
         int var14;
         int var15;
         var15 = BachelorFridge.field_y;
-        bd.field_i.bindAsRenderTarget();
+        AlternateUsernameCredentials.field_i.bindAsRenderTarget();
         SoftwareRasterizer.clear();
         var12 = this.field_u.sampleCurrentPose(-113);
         for (var13 = 0; 6 > var13; var13++) {
@@ -134,8 +134,8 @@ final class CreatureSpriteRenderer {
         boolean stackIn_11_1 = false;
         if (param7 <= SoftwareRasterizer.field_h &&
           param8 <= SoftwareRasterizer.field_k &&
-          SoftwareRasterizer.field_f <= bd.field_i.field_q + param7 &&
-          param8 + bd.field_i.field_p >= SoftwareRasterizer.field_j) {
+          SoftwareRasterizer.field_f <= AlternateUsernameCredentials.field_i.field_q + param7 &&
+          param8 + AlternateUsernameCredentials.field_i.field_p >= SoftwareRasterizer.field_j) {
           param4 = param4 & 65535;
           if (null == this.field_u) {
             this.drawRestingCreature(param4, param2, param3, 0, param7, param6, param8, param1, param0);
@@ -145,7 +145,7 @@ final class CreatureSpriteRenderer {
             this.composeAnimatedCreatureSprite(9);
             ProgressDialog.field_U.setAsRasterTarget((byte) -105);
             if (this.field_x) {
-              bd.field_i.flipHorizontal();
+              AlternateUsernameCredentials.field_i.flipHorizontal();
             }
             this.drawCreatureSpriteForTransform(param4, param3, param2, (byte) 110, param1, param6, param8, param7);
             if (param5 >= -8) {
@@ -290,23 +290,23 @@ final class CreatureSpriteRenderer {
     }
 
     private final void drawScaledCreatureSprite(int param0, int param1, int param2, byte param3, int param4, int param5, int param6) {
-        int var8 = param2 * bd.field_i.field_n / 4096;
-        int var9 = bd.field_i.field_o * param5 / 4096;
+        int var8 = param2 * AlternateUsernameCredentials.field_i.field_n / 4096;
+        int var9 = AlternateUsernameCredentials.field_i.field_o * param5 / 4096;
         int var10 = 42 * param2 / 4096;
         int var11 = param5 / 4096;
         if (this.field_i) {
-          bd.field_i.drawScaledSilhouette(var10 + param0, var11 + param1, var8, var9, 7837199);
+          AlternateUsernameCredentials.field_i.drawScaledSilhouette(var10 + param0, var11 + param1, var8, var9, 7837199);
           param4 = 192;
         }
         int var12 = 26 % ((param3 - 35) / 56);
         if (this.field_v) {
-          bd.field_i.drawScaledSilhouette(var10 + param0, var11 + param1, var8, var9, 16736256);
+          AlternateUsernameCredentials.field_i.drawScaledSilhouette(var10 + param0, var11 + param1, var8, var9, 16736256);
           param4 = 192;
         }
         if (param4 < 256) {
-          bd.field_i.drawScaledAlpha(var10 + param0, param1 + var11, var8, var9, param4);
+          AlternateUsernameCredentials.field_i.drawScaledAlpha(var10 + param0, param1 + var11, var8, var9, param4);
         } else {
-          bd.field_i.drawScaled(param0 + var10, var11 + param1, var8, var9);
+          AlternateUsernameCredentials.field_i.drawScaled(param0 + var10, var11 + param1, var8, var9);
         }
     }
 
@@ -325,7 +325,7 @@ final class CreatureSpriteRenderer {
         int var6Lifetime1;
         int var7Lifetime1;
         var9 = BachelorFridge.field_y;
-        bd.field_i.bindAsRenderTarget();
+        AlternateUsernameCredentials.field_i.bindAsRenderTarget();
         SoftwareRasterizer.clear();
         var10 = this.field_u.sampleCurrentPose(param0 ^ -125);
         var3 = 0;
@@ -440,7 +440,7 @@ final class CreatureSpriteRenderer {
           Sprite var6 = (Sprite) null;
           discarded$0 = this.findSpriteAnchorOffset(2, -126, (Sprite) null, -110, false, 51, 115, (Sprite) null);
         }
-        bd.field_i.draw(-50 + param3, param0 - 50);
+        AlternateUsernameCredentials.field_i.draw(-50 + param3, param0 - 50);
     }
 
     private final void initializePartAnchorOffsets(int param0) {
@@ -599,11 +599,11 @@ final class CreatureSpriteRenderer {
     final Sprite composeAndGetAnimatedSprite(int param0) {
         this.composeAnimatedCreatureSprite(9);
         int var2 = 29 % ((-16 - param0) / 42);
-        return bd.field_i;
+        return AlternateUsernameCredentials.field_i;
     }
 
     private final void drawCreatureSpriteDoubleSize(int param0, byte param1, int param2) {
-        vg.a(bd.field_i, param0 << 4, 22997, 0, 8192, param2 << 4, 8192, bd.field_i.field_o << 3, bd.field_i.field_n << 3);
+        vg.a(AlternateUsernameCredentials.field_i, param0 << 4, 22997, 0, 8192, param2 << 4, 8192, AlternateUsernameCredentials.field_i.field_o << 3, AlternateUsernameCredentials.field_i.field_n << 3);
         if (param1 != -23) {
           this.field_v = false;
         }
@@ -625,11 +625,11 @@ final class CreatureSpriteRenderer {
         var16 = BachelorFridge.field_y;
         if (param4 <= SoftwareRasterizer.field_h &&
           SoftwareRasterizer.field_k >= param6 &&
-          bd.field_i.field_q + param4 >= SoftwareRasterizer.field_f &&
-          param6 + bd.field_i.field_p >= SoftwareRasterizer.field_j) {
+          AlternateUsernameCredentials.field_i.field_q + param4 >= SoftwareRasterizer.field_f &&
+          param6 + AlternateUsernameCredentials.field_i.field_p >= SoftwareRasterizer.field_j) {
           stackIn_9_1 = (param8);
           this.field_x = stackIn_9_1;
-          bd.field_i.bindAsRenderTarget();
+          AlternateUsernameCredentials.field_i.bindAsRenderTarget();
           SoftwareRasterizer.clear();
           for (var10 = param3; var10 < 14; var10++) {
             var11 = 0;
@@ -684,7 +684,7 @@ final class CreatureSpriteRenderer {
           }
           ProgressDialog.field_U.setAsRasterTarget((byte) 121);
           if (this.field_x) {
-            bd.field_i.flipHorizontal();
+            AlternateUsernameCredentials.field_i.flipHorizontal();
           }
           if ((param0 == 0 ||
             param0 == 65536) &&
@@ -817,7 +817,7 @@ final class CreatureSpriteRenderer {
         while (!this.field_A) {
           this.loadCreaturePartSprites(8);
         }
-        bd.field_i = new Sprite(220, 300);
+        AlternateUsernameCredentials.field_i = new Sprite(220, 300);
         this.field_s = 0;
         this.initializePartAnchorOffsets(1);
         this.initializePartLayout((byte) -69);

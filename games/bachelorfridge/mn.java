@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class mn extends pu {
-    static qia field_m;
+    static GameConnectionPhase field_m;
     static hca field_l;
     static String field_n;
     private static String field_z;
@@ -16,7 +16,7 @@ final class mn extends pu {
 
     static {
         field_z = "mn.A(";
-        field_m = new qia();
+        field_m = new GameConnectionPhase();
         field_n = "Show game chat from my friends";
     }
 }

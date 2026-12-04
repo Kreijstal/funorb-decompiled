@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qba extends pu {
+final class LocalizedTextResources extends pu {
     static UiComponent field_l;
     static VerticalScrollPane field_m;
 
@@ -9,11 +9,11 @@ final class qba extends pu {
         field_m = null;
         field_l = null;
         if (param0 != 2753) {
-          qba.releaseStatics(-102);
+          LocalizedTextResources.releaseStatics(-102);
         }
     }
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] readNamedClientText(int param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;

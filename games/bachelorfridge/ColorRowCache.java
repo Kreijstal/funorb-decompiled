@@ -7,7 +7,7 @@ final class ColorRowCache {
     private int[][][] field_c;
     private fw[] field_e;
     private int field_h;
-    static qia field_a;
+    static GameConnectionPhase field_a;
     private IntrusiveDeque field_f;
     private int field_g;
     static int field_d;
@@ -41,7 +41,7 @@ final class ColorRowCache {
 
     final static void a(byte param0) {
         if (param0 != -15) {
-          field_a = (qia) null;
+          field_a = (GameConnectionPhase) null;
         }
         if (null != BoardChangeBatch.field_l) {
           BoardChangeBatch.field_l.dispose();

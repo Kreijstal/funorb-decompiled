@@ -27,14 +27,14 @@ final class OhNoEvent extends SpecialEvent {
         du.field_b = null;
         GrayscaleOperator.field_k = null;
         LabeledWidgetContainer.field_K = null;
-        iga.field_a = null;
+        LoginCredentials.field_a = null;
         SnowAnimation.field_y = null;
         RageSpecial.field_p = null;
         uu.field_vb = null;
         iw.field_b = null;
         kka.field_f = null;
         co.field_b = null;
-        hh.field_b = null;
+        AccountRequestField.field_b = null;
         DreamsEvent.field_r = null;
         HuffmanCodec.field_a = null;
         AlphaWidgetContainer.field_D = null;

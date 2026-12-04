@@ -3,7 +3,7 @@
  */
 final class uc extends BacteriumAnimation {
     static UiComponent field_l;
-    static rga field_j;
+    static EmailValidationError field_j;
     static int[] field_k;
     static MouseInputHandler field_m;
 
@@ -49,7 +49,7 @@ final class uc extends BacteriumAnimation {
 
     final static void clearStaticReferences(int param0) {
         if (param0 >= -4) {
-          field_j = (rga) null;
+          field_j = (EmailValidationError) null;
         }
     }
 
@@ -77,7 +77,7 @@ final class uc extends BacteriumAnimation {
     }
 
     static {
-        field_j = new rga();
+        field_j = new EmailValidationError();
         field_m = new MouseInputHandler();
     }
 }

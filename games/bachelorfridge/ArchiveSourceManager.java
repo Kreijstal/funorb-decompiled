@@ -10,7 +10,7 @@ final class ArchiveSourceManager {
     private DiskCacheWorker field_k;
     private java.math.BigInteger field_b;
     private PacketBuffer field_c;
-    static qia field_e;
+    static GameConnectionPhase field_e;
     static int field_g;
     static int field_j;
 
@@ -180,7 +180,7 @@ final class ArchiveSourceManager {
     }
 
     static {
-        field_e = new qia();
+        field_e = new GameConnectionPhase();
         field_g = 0;
     }
 }

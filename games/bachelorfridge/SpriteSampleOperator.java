@@ -77,16 +77,16 @@ class SpriteSampleOperator extends TextureOperator {
             stackIn_9_1 = param1 * this.field_p / IconButtonMenuScreen.field_g;
           }
           var7 = stackIn_8_0 * stackIn_9_1;
-          if (hh.field_d != this.field_o) {
-            for (var8 = 0; hh.field_d > var8; var8++) {
-              var9 = var8 * this.field_o / hh.field_d;
+          if (AccountRequestField.field_d != this.field_o) {
+            for (var8 = 0; AccountRequestField.field_d > var8; var8++) {
+              var9 = var8 * this.field_o / AccountRequestField.field_d;
               var10 = this.field_n[var9 + var7];
               var6[var8] = dda.bitwiseAnd(255, var10) << 4;
               var5[var8] = dda.bitwiseAnd(var10, 65280) >> 4;
               var4[var8] = dda.bitwiseAnd(16711680, var10) >> 12;
             }
           } else {
-            for (var8 = 0; var8 < hh.field_d; var8++) {
+            for (var8 = 0; var8 < AccountRequestField.field_d; var8++) {
               incrementValue$0 = var7;
               var7++;
               var9 = this.field_n[incrementValue$0];
@@ -208,7 +208,7 @@ class SpriteSampleOperator extends TextureOperator {
             ula.field_f = stackIn_37_0 + stackIn_38_1;
           }
           GasCloudSpecial.field_q = FridgeCreature.field_w - (ula.field_f >> 1);
-          fw.field_i.initializeMenuSelection(param4, param3 ^ -86, rh.a(CreatureProfileDialog.field_p, (byte) -126, gd.field_m), 0);
+          fw.field_i.initializeMenuSelection(param4, param3 ^ -86, rh.findMenuItemAtPoint(CreatureProfileDialog.field_p, (byte) -126, gd.field_m), 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

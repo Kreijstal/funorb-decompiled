@@ -86,9 +86,9 @@ final class via implements WidgetRenderer {
         var4 = stackIn_11_0;
         AxisScrollbar.field_yb = var8.readString(88);
         if (var4 == 0) {
-          qia.field_b = AxisScrollbar.field_yb;
+          GameConnectionPhase.field_b = AxisScrollbar.field_yb;
         } else {
-          qia.field_b = var8.readString(48);
+          GameConnectionPhase.field_b = var8.readString(48);
         }
         if (1 == wka.field_a) {
           BacteriumVerticalStepAnimation.field_m = var8.readUnsignedShort((byte) 116);
@@ -111,7 +111,7 @@ final class via implements WidgetRenderer {
         try {
           var9 = WrappedAngleInterpolator.field_h.a(-22834, var5);
           EdgeDetectOperator.field_n = var9.d((byte) 117);
-          if (!qia.field_b.equals(CreatureViewerTutorialLesson.field_l)) {
+          if (!GameConnectionPhase.field_b.equals(CreatureViewerTutorialLesson.field_l)) {
             stackIn_25_0 = var9.field_s;
           } else {
             stackIn_25_0 = null;
@@ -201,7 +201,7 @@ final class via implements WidgetRenderer {
         field_c = null;
     }
 
-    final static String a(int param0, String param1, int param2) {
+    final static String removeFriendByName(int param0, String param1, int param2) {
         String stackIn_4_0 = null;
         String stackIn_8_0 = null;
         String stackIn_11_0 = null;

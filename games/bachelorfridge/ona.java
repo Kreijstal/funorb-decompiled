@@ -8,14 +8,14 @@ final class ona extends UiComponent {
     int field_wb;
     static String field_xb;
 
-    final static rga a(String param0, int param1) {
-        rga stackIn_4_0 = null;
-        rga stackIn_7_0 = null;
-        rga stackIn_13_0 = null;
+    final static EmailValidationError validateEmailLocalPart(String param0, int param1) {
+        EmailValidationError stackIn_4_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_13_0 = null;
         int stackIn_22_0 = 0;
-        rga stackIn_27_0 = null;
-        rga stackIn_42_0 = null;
-        rga stackIn_46_0 = null;
+        EmailValidationError stackIn_27_0 = null;
+        EmailValidationError stackIn_42_0 = null;
+        EmailValidationError stackIn_46_0 = null;
         RuntimeException stackIn_52_0 = null;
         StringBuilder stackIn_52_1 = null;
         String stackIn_53_2 = null;

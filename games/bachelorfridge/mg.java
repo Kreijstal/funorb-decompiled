@@ -10,7 +10,7 @@ final class mg extends AnimationNode {
     static String field_p;
     static String field_o;
 
-    final static String d(int param0) {
+    final static String getPendingAccountPagePath(int param0) {
         if (param0 != 320) {
           return (String) null;
         }

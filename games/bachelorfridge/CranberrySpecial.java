@@ -24,7 +24,7 @@ final class CranberrySpecial extends SpecialOrder {
             var5 = new CranberryEvent(this.moveId, new CreatureRef(var3), this.field_j);
             if (param1 != 3) {
               var6 = (gs) null;
-              CranberrySpecial.a((byte) -120, (gs) null);
+              CranberrySpecial.appendChatHistory((byte) -120, (gs) null);
             }
             var5.effects.addLast(new DamageEffect(new CreatureRef(var4), false, 1, 0, 39), true);
             stackIn_8_0 = var5;
@@ -55,7 +55,7 @@ final class CranberrySpecial extends SpecialOrder {
         }
     }
 
-    final static void a(byte param0, gs param1) {
+    final static void appendChatHistory(byte param0, gs param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int incrementValue$2 = 0;

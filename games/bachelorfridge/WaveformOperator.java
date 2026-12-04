@@ -48,7 +48,7 @@ final class WaveformOperator extends TextureOperator {
         if (this.field_j.field_m) {
           var4 = tj.field_f[param0];
           var5 = -2048 + var4 >> 1;
-          for (var6 = 0; var6 < hh.field_d; var6++) {
+          for (var6 = 0; var6 < AccountRequestField.field_d; var6++) {
             var8 = MaskBlendOperator.field_k[var6];
             var9 = -2048 + var8 >> 1;
             if (this.field_k != 0) {

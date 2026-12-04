@@ -297,7 +297,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         SoftwareRasterizer.fillRoundedRectangleAlpha(40, 60, 560, 335, 20, 0, 80);
         if (param0 != 9) {
           this.field_k = (BitmapFont) null;
-          if (AttackUpAllAnimation.e(param0 - 29928)) {
+          if (AttackUpAllAnimation.isAccountBackActionPending(param0 - 29928)) {
             this.drawRankingsAccountPrompt(-118);
             this.drawEnabledMenuButtons(true);
             return;
@@ -306,7 +306,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
           this.drawEnabledMenuButtons(true);
           return;
         }
-        if (AttackUpAllAnimation.e(param0 - 29928)) {
+        if (AttackUpAllAnimation.isAccountBackActionPending(param0 - 29928)) {
           this.drawRankingsAccountPrompt(-118);
           this.drawEnabledMenuButtons(true);
           return;
@@ -410,7 +410,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         if (param1 != 19950) {
           return false;
         }
-        if (AttackUpAllAnimation.e(param1 ^ -14641)) {
+        if (AttackUpAllAnimation.isAccountBackActionPending(param1 ^ -14641)) {
           return param0 >= 2 ? true : false;
         }
         return param0 != 2 ? true : false;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class mba {
-    static qia field_b;
+    static GameConnectionPhase field_b;
     static int[] field_a;
     static IntrusiveDeque field_c;
     static Sprite[] field_d;
@@ -25,6 +25,6 @@ final class mba {
 
     static {
         field_z = "mba.A(";
-        field_b = new qia();
+        field_b = new GameConnectionPhase();
     }
 }

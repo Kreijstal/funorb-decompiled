@@ -206,8 +206,8 @@ final class StartFloodEffect extends EventEffect {
             }
             GasCloudSpecial.field_p = new String[var4];
             ArrayOperations.copy(ec.field_a, 0, GasCloudSpecial.field_p, 0, var4);
-            wba.field_a = new String[var3_int - var4 - 1];
-            ArrayOperations.copy(ec.field_a, var4 + 1, wba.field_a, 0, var3_int - var4 - 1);
+            LoginPacketKind.field_a = new String[var3_int - var4 - 1];
+            ArrayOperations.copy(ec.field_a, var4 + 1, LoginPacketKind.field_a, 0, var3_int - var4 - 1);
             var3_int = ut.a(ec.field_a, FullHealEvent.field_s, lga.substituteIndexedPlaceholders(true, new String[]{"<br><%0><br>"}, BattleResultsTutorialLesson.field_l), CreaturePoseAnimation.field_o, -54);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
@@ -230,8 +230,8 @@ final class StartFloodEffect extends EventEffect {
               stackIn_53_0 = mq.field_a.length;
             }
             var5 = stackIn_53_0;
-            if (wba.field_a.length >= SectorCacheStore.field_b.length) {
-              stackIn_56_0 = wba.field_a.length;
+            if (LoginPacketKind.field_a.length >= SectorCacheStore.field_b.length) {
+              stackIn_56_0 = LoginPacketKind.field_a.length;
             } else {
               stackIn_56_0 = SectorCacheStore.field_b.length;
             }
@@ -252,7 +252,7 @@ final class StartFloodEffect extends EventEffect {
             fr.field_l[3] = 1;
             mj.field_h[4] = GameAppletShell.field_e;
             mu.field_l[1] = 2;
-            mj.field_h[3] = hk.field_b;
+            mj.field_h[3] = LoginIdentifierType.field_b;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
               stackIn_63_0 = mj.field_h;
               stackIn_63_1 = var8Lifetime2 + 6;
@@ -296,7 +296,7 @@ final class StartFloodEffect extends EventEffect {
                 var3_intLifetime1 = var7Lifetime1;
               }
             }
-            var4_ref_String__Lifetime1 = wba.field_a;
+            var4_ref_String__Lifetime1 = LoginPacketKind.field_a;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
               var7Lifetime1Lifetime1 = gg.a(false, -120, var12);

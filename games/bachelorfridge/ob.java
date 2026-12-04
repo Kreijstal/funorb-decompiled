@@ -19,7 +19,7 @@ final class ob extends TileEffect {
         return false;
     }
 
-    final static void a(long param0, byte param1, int param2, int param3, String param4) {
+    final static void recordPendingQuickChatSelection(long param0, byte param1, int param2, int param3, String param4) {
         try {
           oa.field_vb = param3;
           EmailFormatValidator.field_h = param2;
@@ -63,7 +63,7 @@ final class ob extends TileEffect {
           CreaturePartTransform.field_a[param4] = new CreatureType(param6, param0, param7, param2, param9, param1, param8, param3);
           if (param5 != 22) {
             String var11 = (String) null;
-            ob.a(-114L, (byte) -127, -69, -33, (String) null);
+            ob.recordPendingQuickChatSelection(-114L, (byte) -127, -69, -33, (String) null);
           }
           param4++;
         } catch (RuntimeException runtimeException) {

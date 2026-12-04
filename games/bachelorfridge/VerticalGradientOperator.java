@@ -23,7 +23,7 @@ final class VerticalGradientOperator extends TextureOperator {
         if (param1 != 0) {
           field_n = (String) null;
           if (this.field_j.field_m) {
-            ArrayOperations.fillInts(var4, 0, hh.field_d, tj.field_f[param0]);
+            ArrayOperations.fillInts(var4, 0, AccountRequestField.field_d, tj.field_f[param0]);
             return var4;
           }
           return var4;
@@ -31,7 +31,7 @@ final class VerticalGradientOperator extends TextureOperator {
         if (!this.field_j.field_m) {
           return var4;
         }
-        ArrayOperations.fillInts(var4, 0, hh.field_d, tj.field_f[param0]);
+        ArrayOperations.fillInts(var4, 0, AccountRequestField.field_d, tj.field_f[param0]);
         return var4;
     }
 

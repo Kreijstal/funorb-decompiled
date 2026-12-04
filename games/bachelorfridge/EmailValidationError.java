@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rga {
-    static qia field_c;
+final class EmailValidationError {
+    static GameConnectionPhase field_c;
     static String[] field_b;
     static CreatureActor[] field_a;
 
@@ -25,6 +25,6 @@ final class rga {
 
     static {
         field_b = new String[]{"Bakery", "Dairy", "Drinks", "Fish", "Fruit n Veg", "Meat", "Misc", "Ready Meal"};
-        field_c = new qia();
+        field_c = new GameConnectionPhase();
     }
 }

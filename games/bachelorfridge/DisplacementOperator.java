@@ -101,7 +101,7 @@ final class DisplacementOperator extends TextureOperator {
           var6 = var23[0];
           var7 = var23[1];
           var8 = var23[2];
-          for (var9 = 0; hh.field_d > var9; var9++) {
+          for (var9 = 0; AccountRequestField.field_d > var9; var9++) {
             var10 = 255 * var38[var9] >> 12 & 255;
             var11 = var39[var9] * this.field_k >> 12;
             var12 = var11 * ResizableModalDialog.field_R[var10] >> 12;
@@ -126,7 +126,7 @@ final class DisplacementOperator extends TextureOperator {
         var6Lifetime1 = var23[0];
         var7Lifetime1 = var23[1];
         var8Lifetime1 = var23[2];
-        for (var9Lifetime1 = 0; hh.field_d > var9Lifetime1; var9Lifetime1++) {
+        for (var9Lifetime1 = 0; AccountRequestField.field_d > var9Lifetime1; var9Lifetime1++) {
           var10Lifetime1 = 255 * var29[var9Lifetime1] >> 12 & 255;
           var11Lifetime1 = var30[var9Lifetime1] * this.field_k >> 12;
           var12Lifetime1 = var11Lifetime1 * ResizableModalDialog.field_R[var10Lifetime1] >> 12;
@@ -166,7 +166,7 @@ final class DisplacementOperator extends TextureOperator {
         if (this.field_j.field_m) {
           var25 = this.getInputMonochromeRow(1, param0, (byte) 123);
           var26 = this.getInputMonochromeRow(2, param0, (byte) 108);
-          for (var6 = 0; hh.field_d > var6; var6++) {
+          for (var6 = 0; AccountRequestField.field_d > var6; var6++) {
             var7 = var25[var6] >> 4 & 255;
             var8 = this.field_k * var26[var6] >> 12;
             var9 = var8 * ResizableModalDialog.field_R[var7] >> 12;
@@ -184,7 +184,7 @@ final class DisplacementOperator extends TextureOperator {
         return var3;
     }
 
-    final static String a(int param0, String param1) {
+    final static String prefixChatRankIcon(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -200,7 +200,7 @@ final class DisplacementOperator extends TextureOperator {
           }
           if (param0 > -120) {
             var3 = (String) null;
-            DisplacementOperator.a(-83, (String) null);
+            DisplacementOperator.prefixChatRankIcon(-83, (String) null);
           }
           if (var2_int == 2) {
             param1 = "<img=1>" + param1;

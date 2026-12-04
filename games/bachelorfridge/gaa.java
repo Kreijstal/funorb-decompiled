@@ -18,7 +18,7 @@ final class gaa extends lg {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        jc var4 = null;
+        QuickChatCategoryDefinition var4 = null;
         int var5 = 0;
         int var6 = 0;
         int var9 = 0;
@@ -46,7 +46,7 @@ final class gaa extends lg {
             SpiltMilkEvent.a(1, "QC2", (Throwable) null);
             return;
           }
-          SuperSpeedAllSpecial.a(0, var4);
+          SuperSpeedAllSpecial.makeQuickChatPlaceholder(0, var4);
           var13 = (BitmapFont) null;
           mj.field_k = RisingStatusIconEffect.a(1513239, 1513239, 0, 1127256, 65793, 8947848, -24, (BitmapFont) null, 4020342, 2245737, 5138823, 65793, 65793);
           tga.field_p = RisingStatusIconEffect.a(0, 0, 16764006, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
@@ -64,7 +64,7 @@ final class gaa extends lg {
             SoftwareRasterizer.drawVerticalLine(var8, var8 + 1, 14 - (var8 << 1), 16777215);
           }
           SoftwareRasterizer.setTarget(var17, var5, var6);
-          BattleResultsTutorialLesson.field_m = CreatureActor.a(mj.field_k, var4, tga.field_p, jv.field_i, false);
+          BattleResultsTutorialLesson.field_m = CreatureActor.buildQuickChatCategoryMenu(mj.field_k, var4, tga.field_p, jv.field_i, false);
           fo.field_a.children = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -118,7 +118,7 @@ final class gaa extends lg {
             }
           }
           var7 = (String) null;
-          EventEffect.a(SlowAllAnimation.field_w, 5, var5, 0, (String) null);
+          EventEffect.setChatHeaderText(SlowAllAnimation.field_w, 5, var5, 0, (String) null);
           HailAnimation.field_A.field_G = (8355711 & uc.field_l.field_G >> 1) + SlowAllAnimation.field_w - ((SlowAllAnimation.field_w & 16711422) >> 1);
           HailAnimation.field_A.field_ab = ((uc.field_l.field_ab & 16711423) >> 1) - (8355711 & SlowAllAnimation.field_w >> 1) + SlowAllAnimation.field_w;
           HailAnimation.field_A.field_w = ((uc.field_l.field_w & 16711423) >> 1) + (-((SlowAllAnimation.field_w & 16711423) >> 1) + SlowAllAnimation.field_w);

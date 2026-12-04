@@ -164,8 +164,8 @@ final class HorizontalGradientOperator extends TextureOperator {
                 BrickPatternOperator.field_m.payload[var5_int] = var4_ref_bs.field_h[var5_int];
               }
               f.field_b = RangeOperator.field_l;
-              RangeOperator.field_l = bd.field_j;
-              bd.field_j = ri.field_a;
+              RangeOperator.field_l = AlternateUsernameCredentials.field_j;
+              AlternateUsernameCredentials.field_j = ri.field_a;
               ri.field_a = var4_ref_bs.field_i;
               return true;
             }
@@ -185,8 +185,8 @@ final class HorizontalGradientOperator extends TextureOperator {
             }
             if (0 == DisableEvent.field_s) {
               f.field_b = RangeOperator.field_l;
-              RangeOperator.field_l = bd.field_j;
-              bd.field_j = ri.field_a;
+              RangeOperator.field_l = AlternateUsernameCredentials.field_j;
+              AlternateUsernameCredentials.field_j = ri.field_a;
               ri.field_a = SpecialMoveDefinition.field_m;
               SpecialMoveDefinition.field_m = -1;
               return true;
@@ -226,7 +226,7 @@ final class HorizontalGradientOperator extends TextureOperator {
           if (param0) {
             field_k = (String) null;
           }
-          oq.field_b = new ProgressMessageDialog(DirectionalCreatureSpriteReveal.field_m, qia.field_a, param1, CreaturePartTransform.field_i, UiComponent.field_s);
+          oq.field_b = new ProgressMessageDialog(DirectionalCreatureSpriteReveal.field_m, GameConnectionPhase.field_a, param1, CreaturePartTransform.field_i, UiComponent.field_s);
           DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (oq.field_b), (byte) 73);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uv.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');

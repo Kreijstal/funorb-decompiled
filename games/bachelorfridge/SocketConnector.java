@@ -29,7 +29,7 @@ abstract class SocketConnector {
         field_d = null;
     }
 
-    final static int b(int param0) {
+    final static int getEffectsBufferDurationMillis(int param0) {
         if (param0 != 1) {
           return 75;
         }
@@ -40,7 +40,7 @@ abstract class SocketConnector {
         if (param0 == 3332) {
           return new java.net.Socket(this.host, this.port);
         }
-        SocketConnector.b(-5);
+        SocketConnector.getEffectsBufferDurationMillis(-5);
         return new java.net.Socket(this.host, this.port);
     }
 

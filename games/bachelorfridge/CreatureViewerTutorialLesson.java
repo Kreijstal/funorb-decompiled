@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class CreatureViewerTutorialLesson extends TutorialLesson {
-    static rga field_m;
+    static EmailValidationError field_m;
     static String field_l;
 
     CreatureViewerTutorialLesson() {
@@ -222,6 +222,6 @@ final class CreatureViewerTutorialLesson extends TutorialLesson {
     }
 
     static {
-        field_m = new rga();
+        field_m = new EmailValidationError();
     }
 }

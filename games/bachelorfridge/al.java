@@ -96,7 +96,7 @@ final class al {
         InsanoSauceSpecial.field_s = null;
         BananarangAnimation.field_P = (byte[][]) null;
         AirstrikeAnimation.field_D = null;
-        hk.field_f = null;
+        LoginIdentifierType.field_f = null;
         ArrayWidgetContainer.field_A = null;
         fl.field_j = null;
     }

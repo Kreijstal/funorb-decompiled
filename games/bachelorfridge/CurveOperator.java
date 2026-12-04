@@ -158,7 +158,7 @@ final class CurveOperator extends TextureOperator {
         int[] var3 = var8;
         if (this.field_j.field_m) {
           var5 = this.getInputMonochromeRow(0, param0, (byte) 117);
-          for (var6 = 0; var6 < hh.field_d; var6++) {
+          for (var6 = 0; var6 < AccountRequestField.field_d; var6++) {
             var4 = var5[var6] >> 4;
             if (var4 < 0) {
               var4 = 0;

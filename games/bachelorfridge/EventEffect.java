@@ -6,7 +6,7 @@ abstract class EventEffect extends IntrusiveNode {
     int field_f;
     CreatureRef target;
 
-    final static void a(int param0, int param1, String param2, int param3, String param4) {
+    final static void setChatHeaderText(int param0, int param1, String param2, int param3, String param4) {
         try {
           HailAnimation.field_A.field_sb = HailAnimation.field_A.field_sb + DisableSpecial.field_r.field_sb;
           if (param1 != 5) {
@@ -29,7 +29,7 @@ abstract class EventEffect extends IntrusiveNode {
           rr.field_r = param0;
           if (param1 > -81) {
             String var4 = (String) null;
-            EventEffect.a(-97, -115, (String) null, -107, (String) null);
+            EventEffect.setChatHeaderText(-97, -115, (String) null, -107, (String) null);
           }
           BagpipeAnimation.field_x = param2;
         } catch (RuntimeException runtimeException) {
@@ -136,7 +136,7 @@ abstract class EventEffect extends IntrusiveNode {
         field_g = null;
         if (param0 != -75) {
           String var2 = (String) null;
-          EventEffect.a(-77, 19, (String) null, 41, (String) null);
+          EventEffect.setChatHeaderText(-77, 19, (String) null, 41, (String) null);
         }
     }
 

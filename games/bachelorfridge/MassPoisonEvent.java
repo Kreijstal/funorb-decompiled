@@ -90,7 +90,7 @@ final class MassPoisonEvent extends SpecialEvent {
     }
 
     final static void a(byte param0, boolean param1) {
-        if (InvincibleAnimation.g((byte) 77)) {
+        if (InvincibleAnimation.hasActiveChatOverlay((byte) 77)) {
           param1 = false;
         }
         MenuSelectionState.drawChatOverlayWidgets(param1, (byte) 86);

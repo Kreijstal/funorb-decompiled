@@ -51,10 +51,10 @@ final class ena extends pu {
           nk.a((ArgbSprite) (PerlinNoiseOperator.field_y[var2_intLifetime1])).drawDownscaledAreaAveraged(0, 0, 39, 39);
         }
         ProgressDialog.field_U.setAsRasterTarget((byte) 114);
-        hk.a("basic_frame", param1, param0 + 152, "basic");
-        WidgetStyle.field_w = hk.a("button_frame", param1, -54, "basic");
-        RageSpecial.field_p = hk.a("button_frame_hover", param1, -68, "basic");
-        BattleState.field_I = hk.a("button_frame_pressed", param1, 60, "basic");
+        LoginIdentifierType.loadNineSliceTilesWithFullEdges("basic_frame", param1, param0 + 152, "basic");
+        WidgetStyle.field_w = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame", param1, -54, "basic");
+        RageSpecial.field_p = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame_hover", param1, -68, "basic");
+        BattleState.field_I = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame_pressed", param1, 60, "basic");
         DreamsEvent.field_r = pi.a(param1, -8845, "basic", "stars");
         DiveBomberAnimation.a(DreamsEvent.field_r, 96);
         ColorizeOperator.field_k = FullHealEvent.a("creatureviewer_bg", param1, "basic", (byte) -127);
@@ -68,7 +68,7 @@ final class ena extends pu {
         DualLinkDeque.field_b = FullHealEvent.a("flingstuff", param1, "basic", (byte) 84);
         FlySpecial.field_p = gw.a("basic", "category_icons", param1, -102);
         mq.field_b = gw.a("basic", "category_icons_small", param1, -121);
-        hh.field_b = pi.a(param1, -8845, "basic", "move_icons");
+        AccountRequestField.field_b = pi.a(param1, -8845, "basic", "move_icons");
         CreatureFeedingTutorialLesson.field_l = pi.a(param1, -8845, "basic", "icon_frames");
         hp.field_b = new Sprite[CreatureFeedingTutorialLesson.field_l.length];
         for (var2_intLifetime2 = 0; var2_intLifetime2 < CreatureFeedingTutorialLesson.field_l.length; var2_intLifetime2++) {
@@ -85,9 +85,9 @@ final class ena extends pu {
         BagpipeSpecial.a(param1, -1, "basic", "button_add_to_cart");
         fba.field_a = BagpipeSpecial.a(param1, -1, "basic", "icon_buy");
         bn.field_h = BagpipeSpecial.a(param1, -1, "basic", "icon_buy_hover");
-        AccountServiceResult.field_b = hk.a("scroll_green", param1, -76, "basic");
-        RichTextLayout.field_g = hk.a("scroll_yellow", param1, -94, "basic");
-        og.field_b = hk.a("scroll_brown", param1, 43, "basic");
+        AccountServiceResult.field_b = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_green", param1, -76, "basic");
+        RichTextLayout.field_g = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_yellow", param1, -94, "basic");
+        og.field_b = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_brown", param1, 43, "basic");
         jf.field_l = BagpipeSpecial.a(param1, -1, "basic", "tab_shop");
         InvincibleSpecial.field_p = BagpipeSpecial.a(param1, param0 ^ 43, "basic", "tab_shop_active");
         int[] var7 = new int[256];
@@ -109,7 +109,7 @@ final class ena extends pu {
         kga.field_d = FullHealEvent.a("bag_full_hover", param1, "basic", (byte) -111);
         ve.field_l = pi.a(param1, param0 - 8801, "basic", "arena_entrance_anim");
         rea.field_k = FullHealEvent.a("arena_sign_off", param1, "basic", (byte) -100);
-        ot.field_e = FullHealEvent.a("arena_sign_on", param1, "basic", (byte) 116);
+        EncodedUsernameCredentials.field_e = FullHealEvent.a("arena_sign_on", param1, "basic", (byte) 116);
         ShoppingBagTutorialLesson.field_n = pi.a(param1, -8845, "basic", "bin");
         iea.field_a = FullHealEvent.a("bin_shadow", param1, "basic", (byte) 117);
         BattleState.field_u = FullHealEvent.a("bin_shadow2", param1, "basic", (byte) -117);

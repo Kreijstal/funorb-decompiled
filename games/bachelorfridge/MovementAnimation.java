@@ -225,10 +225,10 @@ abstract class MovementAnimation extends AnimationNode {
         this.field_j = param1;
     }
 
-    final static n a(String param0, int param1) {
+    final static AccountNameValidation createAccountNameValidation(String param0, int param1) {
         RuntimeException var2 = null;
         String var3 = null;
-        n stackIn_3_0 = null;
+        AccountNameValidation stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -236,9 +236,9 @@ abstract class MovementAnimation extends AnimationNode {
         try {
           if (param1 != -203) {
             var3 = (String) null;
-            MovementAnimation.a((String) null, -32);
+            MovementAnimation.createAccountNameValidation((String) null, -32);
           }
-          stackIn_3_0 = new n(param0);
+          stackIn_3_0 = new AccountNameValidation(param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -51,7 +51,7 @@ final class BananarangAnimation extends EventAnimation {
           WelcomeTutorialLesson.field_n = null;
           kaa.field_l = null;
           jf.field_l = null;
-          hh.field_b = null;
+          AccountRequestField.field_b = null;
           CrossedSineBandsOperator.field_s = null;
           BlendModeOperator.field_k = null;
           SnowAnimation.field_y = null;
@@ -84,7 +84,7 @@ final class BananarangAnimation extends EventAnimation {
         WelcomeTutorialLesson.field_n = null;
         kaa.field_l = null;
         jf.field_l = null;
-        hh.field_b = null;
+        AccountRequestField.field_b = null;
         CrossedSineBandsOperator.field_s = null;
         BlendModeOperator.field_k = null;
         SnowAnimation.field_y = null;

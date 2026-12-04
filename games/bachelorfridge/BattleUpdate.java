@@ -14,14 +14,14 @@ abstract class BattleUpdate extends IntrusiveNode {
         if (!param0) {
           BattleUpdate.a(47, 23);
           if (!dma.field_a) {
-            return AttackUpAllAnimation.e(-29919) ? true : false;
+            return AttackUpAllAnimation.isAccountBackActionPending(-29919) ? true : false;
           }
           return true;
         }
         if (dma.field_a) {
           return true;
         }
-        if (!AttackUpAllAnimation.e(-29919)) {
+        if (!AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return false;
         }
         return true;

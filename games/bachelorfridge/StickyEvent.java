@@ -149,2988 +149,2988 @@ final class StickyEvent extends SpecialEvent {
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
                 ft.field_h = param1;
-                var2 = qba.a(17602, "loginm3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loginm3");
                 if (var2 != null) {
                   nca.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "loginm2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loginm2");
                 if (null != var2) {
                   BacteriumVerticalSlideAnimation.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "loginm1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loginm1");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "idlemessage20min");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "idlemessage20min");
                 if (null != var2) {
                   bja.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "error_js5crc");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "error_js5crc");
                 if (null != var2) {
                   mw.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "error_js5io");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "error_js5io");
                 if (null != var2) {
                   PerlinNoiseOperator.field_u = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "error_js5connect_full");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "error_js5connect_full");
                 if (var2 != null) {
                   OneEvent.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "error_js5connect");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "error_js5connect");
                 if (var2 != null) {
                   CreaturePartTransform.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "login_gameupdated");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_gameupdated");
                 if (var2 != null) {
                   SocketArchiveNetworkClient.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_unable");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_unable");
                 if (null != var2) {
                   oja.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_ineligible");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_ineligible");
                 if (var2 != null) {
                   lda.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "usernameprompt");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "usernameprompt");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "passwordprompt");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "passwordprompt");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "andagainprompt");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "andagainprompt");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ticketing_read");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ticketing_read");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ticketing_ignore");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ticketing_ignore");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ticketing_oneunread");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ticketing_oneunread");
                 if (null != var2) {
                   qw.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ticketing_xunread");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ticketing_xunread");
                 if (null != var2) {
                   ra.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ticketing_gotowebsite");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ticketing_gotowebsite");
                 if (null != var2) {
                   DualLinkNode.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ticketing_waitingformessages");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ticketing_waitingformessages");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_on");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_on");
                 if (var2 != null) {
                   UiWidget.field_x = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_friends");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_friends");
                 if (null != var2) {
                   StripedProgressWidget.field_K = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_off");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_off");
                 if (null != var2) {
                   PlaceCreatureEffect.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_lobby");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_lobby");
                 if (null != var2) {
                   FlyEvent.field_r = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_chat_public");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_public");
                 if (var2 != null) {
                   uha.field_Vb = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_ignore");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_ignore");
                 if (null != var2) {
                   HailEvent.field_v = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_tips");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_tips");
                 if (var2 != null) {
                   ArenaBasicsTutorialLesson.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_game");
                 if (null != var2) {
                   WidgetWrapper.field_B = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_private");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_private");
                 if (var2 != null) {
                   dha.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_x_entered_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_entered_game");
                 if (null != var2) {
                   DisableEvent.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_x_joined_your_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_joined_your_game");
                 if (var2 != null) {
                   HuffmanCodec.field_e = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_x_entered_other_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_entered_other_game");
                 if (var2 != null) {
                   BoardTile.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_x_left_lobby");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_left_lobby");
                 if (null != var2) {
                   GameClock.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_x_lost_con");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_lost_con");
                 if (null != var2) {
                   gw.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_x_cannot_join_full");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_cannot_join_full");
                 if (null != var2) {
                   fr.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_x_cannot_join_inprogress");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_cannot_join_inprogress");
                 if (null != var2) {
                   AttackOrder.field_i = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_x_declined_invite");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_declined_invite");
                 if (var2 != null) {
                   NanoGameClock.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_x_withdrew_request");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_withdrew_request");
                 if (var2 != null) {
                   DamagePopupAnimation.field_o = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_x_removed");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_removed");
                 if (null != var2) {
                   rr.field_x = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_x_dropped_out");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_dropped_out");
                 if (null != var2) {
                   PcmOutputWorker.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_entered_other_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_entered_other_game");
                 if (null != var2) {
                   lda.field_d = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_game_is_full");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_game_is_full");
                 if (var2 != null) {
                   ed.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_game_has_started");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_game_has_started");
                 if (null != var2) {
                   vc.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_you_declined_invite");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_you_declined_invite");
                 if (null != var2) {
                   DelegatingCanvas.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_invite_withdrawn");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_invite_withdrawn");
                 if (var2 != null) {
                   SetTileTerrainEffect.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_request_declined");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_request_declined");
                 if (null != var2) {
                   wm.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_request_withdrawn");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_request_withdrawn");
                 if (var2 != null) {
                   CreaturePartAnimationPose.field_e = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_all_players_have_left");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_all_players_have_left");
                 if (null != var2) {
                   ClamsSpecial.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_lobby_name");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_lobby_name");
                 if (var2 != null) {
                   bs.field_j = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_lobby_rating");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_lobby_rating");
                 if (null != var2) {
                   tv.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_lobby_friend_add");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_lobby_friend_add");
                 if (null != var2) {
                   BananarangAnimation.field_A = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_lobby_friend_rm");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_lobby_friend_rm");
                 if (null != var2) {
                   ClampOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_lobby_name_add");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_lobby_name_add");
                 if (var2 != null) {
                   ClamsAnimation.field_z = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_lobby_name_rm");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_lobby_name_rm");
                 if (null != var2) {
                   SleepEvent.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_lobby_location");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_lobby_location");
                 if (null != var2) {
                   te.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_gamelist_all_games");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_all_games");
                 if (null != var2) {
                   vl.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_gamelist_status");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_status");
                 if (var2 != null) {
                   MoveDefinition.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_gamelist_owner");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_owner");
                 if (null != var2) {
                   iia.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_gamelist_players");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_players");
                 if (var2 != null) {
                   DreamsAnimation.field_z = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_gamelist_avg_rating");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_avg_rating");
                 if (null != var2) {
                   oda.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_gamelist_options");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_options");
                 if (var2 != null) {
-                  iga.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  LoginCredentials.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_gamelist_elapsed_time");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_elapsed_time");
                 if (var2 != null) {
                   fu.field_s = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_play_rated");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_play_rated");
                 if (var2 != null) {
                   si.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_create_unrated");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_create_unrated");
                 if (var2 != null) {
                   mv.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_options");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_options");
                 if (var2 != null) {
                   IterableDualLinkDeque.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_options_whocanjoin");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_options_whocanjoin");
                 if (var2 != null) {
                   BitPacketBuffer.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_options_players");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_options_players");
                 if (var2 != null) {
                   gb.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_options_dontmind");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_options_dontmind");
                 if (null != var2) {
                   WhirlpoolDigest.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_options_allow_spectate");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_options_allow_spectate");
                 if (var2 != null) {
                   SauceOfFlameSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_options_ratedgametype");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_options_ratedgametype");
                 if (var2 != null) {
                   MassPoisonAnimation.field_w = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "yes");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "yes");
                 if (null != var2) {
                   vj.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "no");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "no");
                 if (var2 != null) {
                   fl.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_invite_players");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_invite_players");
                 if (null != var2) {
                   VerticalGradientOperator.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "close");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "close");
                 if (null != var2) {
                   HomingMissileEvent.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "add_x_to_friends");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "add_x_to_friends");
                 if (var2 != null) {
                   faa.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "add_x_to_ignore");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "add_x_to_ignore");
                 if (null != var2) {
                   hba.field_v = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "rm_x_from_friends");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rm_x_from_friends");
                 if (null != var2) {
                   BirthDateValidator.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rm_x_from_ignore");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rm_x_from_ignore");
                 if (null != var2) {
                   MandelbrotOperator.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "send_pm_to_x");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "send_pm_to_x");
                 if (null != var2) {
                   jv.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "send_qc_to_x");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "send_qc_to_x");
                 if (var2 != null) {
                   lga.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "send_pm");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "send_pm");
                 if (var2 != null) {
                   oka.field_t = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "invite_accept_xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "invite_accept_xs_game");
                 if (var2 != null) {
                   WidgetTheme.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "invite_decline_xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "invite_decline_xs_game");
                 if (var2 != null) {
                   QuickChatCategoryArchive.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "join_xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "join_xs_game");
                 if (null != var2) {
                   ChangeAllCreaturesHealthEffect.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "join_request_xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "join_request_xs_game");
                 if (null != var2) {
                   p.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "join_withdraw_request_xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "join_withdraw_request_xs_game");
                 if (var2 != null) {
                   MidiNote.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_gameopt_kick_x_from_this_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gameopt_kick_x_from_this_game");
                 if (var2 != null) {
                   gka.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mu_gameopt_withdraw_invite_to_x");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gameopt_withdraw_invite_to_x");
                 if (null != var2) {
                   HailAnimation.field_w = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_gameopt_accept_x_into_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gameopt_accept_x_into_game");
                 if (null != var2) {
                   BattleState.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_gameopt_reject_x_from_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gameopt_reject_x_from_game");
                 if (var2 != null) {
                   CreatureProfile.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_gameopt_invite_x_to_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gameopt_invite_x_to_game");
                 if (null != var2) {
                   FloatingNotice.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "report_x_for_abuse");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "report_x_for_abuse");
                 if (null != var2) {
-                  wba.field_d = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  LoginPacketKind.field_d = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "unable_to_send_message_password_a");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unable_to_send_message_password_a");
                 if (null != var2) {
                   qo.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "unable_to_send_message_password_b");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unable_to_send_message_password_b");
                 if (null != var2) {
                   mi.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_lobby_show_all");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_lobby_show_all");
                 if (var2 != null) {
                   MonochromeRowCache.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_lobby_friends_only");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_lobby_friends_only");
                 if (null != var2) {
                   eea.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_lobby_friends");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_lobby_friends");
                 if (var2 != null) {
                   hw.field_wb = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_lobby_hide");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_lobby_hide");
                 if (null != var2) {
                   BirthDateChatEnableForm.field_D = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_game_show_all");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_game_show_all");
                 if (var2 != null) {
                   IntrusiveDeque.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_game_friends_only");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_game_friends_only");
                 if (null != var2) {
                   ffa.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_game_friends");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_game_friends");
                 if (null != var2) {
                   mn.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_game_hide");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_game_hide");
                 if (null != var2) {
                   GasCloudAnimation.field_B = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_pm_show_all");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_pm_show_all");
                 if (var2 != null) {
                   DateInputWidget.field_H = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_pm_friends_only");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_pm_friends_only");
                 if (var2 != null) {
                   iea.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_pm_friends");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_pm_friends");
                 if (null != var2) {
                   AttackUpAllEvent.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mu_chat_invisible_and_silent_mode");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mu_chat_invisible_and_silent_mode");
                 if (null != var2) {
                   ho.field_f = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "you_have_been_removed_from_xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "you_have_been_removed_from_xs_game");
                 if (var2 != null) {
                   MouseInputHandler.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "your_rating_is_x");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "your_rating_is_x");
                 if (var2 != null) {
                   RageSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "you_are_on_x_server");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "you_are_on_x_server");
                 if (var2 != null) {
                   qg.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rated_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rated_game");
                 if (var2 != null) {
                   tw.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unrated_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unrated_game");
                 if (null != var2) {
                   uf.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rated_game_tips");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rated_game_tips");
                 if (null != var2) {
                   ShieldEvent.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "searching_for_opponent_singular");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "searching_for_opponent_singular");
                 if (null != var2) {
                   WeaveOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "searching_for_opponents_plural");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "searching_for_opponents_plural");
                 if (var2 != null) {
                   wk.field_e = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "find_opponent_singular");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "find_opponent_singular");
                 if (null != var2) {
                   fka.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "find_opponents_plural");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "find_opponents_plural");
                 if (null != var2) {
                   bg.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rated_game_tips_setup_singular");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rated_game_tips_setup_singular");
                 if (var2 != null) {
                   ffa.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rated_game_tips_setup_plural");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rated_game_tips_setup_plural");
                 if (var2 != null) {
                   AttackUpAllEvent.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "waiting_to_start_hint");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waiting_to_start_hint");
                 if (null != var2) {
                   FullscreenNoticeType.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "your_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "your_game");
                 if (var2 != null) {
                   AccountCreationResultPanel.field_lb = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "game_full");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "game_full");
                 if (null != var2) {
                   oia.field_i = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "join_requests_one");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "join_requests_one");
                 if (var2 != null) {
                   mu.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "join_requests_many");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "join_requests_many");
                 if (var2 != null) {
                   CreatureProfileDialog.field_y = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "xs_game");
                 if (var2 != null) {
                   HomingMissileSpecial.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "waiting_for_x_to_start_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waiting_for_x_to_start_game");
                 if (null != var2) {
                   ne.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "game_options_changed");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "game_options_changed");
                 if (var2 != null) {
                   CreaturePoseAnimation.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "players_x_of_y");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "players_x_of_y");
                 if (null != var2) {
                   CreaturePartTransform.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "message_lobby");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "message_lobby");
                 if (var2 != null) {
                   or.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "quickchat_lobby");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_lobby");
                 if (null != var2) {
                   gea.field_f = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "message_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "message_game");
                 if (null != var2) {
                   ShapeRasterizerOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "message_team");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "message_team");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "quickchat_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_game");
                 if (null != var2) {
                   PackedCreatureMesh.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "kick");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "kick");
                 if (null != var2) {
                   FullHealSpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "inviting_x");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "inviting_x");
                 if (null != var2) {
                   vla.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "x_wants_to_join");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "x_wants_to_join");
                 if (null != var2) {
                   HailSpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "accept");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "accept");
                 if (null != var2) {
                   mc.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reject");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reject");
                 if (var2 != null) {
                   im.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "invite");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "invite");
                 if (null != var2) {
                   SpriteState.field_r = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "status_concluded");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "status_concluded");
                 if (null != var2) {
                   jca.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "status_spectate");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "status_spectate");
                 if (null != var2) {
                   pu.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "status_playing");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "status_playing");
                 if (null != var2) {
                   gf.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "status_join");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "status_join");
                 if (null != var2) {
                   rea.field_f = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "status_private");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "status_private");
                 if (null != var2) {
                   SpriteTileOperator.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "status_full");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "status_full");
                 if (var2 != null) {
                   hja.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "players_in_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "players_in_game");
                 if (null != var2) {
                   CreaturePartTransform.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "you_are_invited_to_xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "you_are_invited_to_xs_game");
                 if (null != var2) {
                   MusicPatch.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "asking_to_join_xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "asking_to_join_xs_game");
                 if (var2 != null) {
                   wn.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "who_can_join");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "who_can_join");
                 if (null != var2) {
                   CreaturePoseAnimation.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "you_can_join");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "you_can_join");
                 if (var2 != null) {
                   lm.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "you_can_ask_to_join");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "you_can_ask_to_join");
                 if (null != var2) {
                   ShoppingBagTutorialLesson.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "you_cannot_join_in_progress");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "you_cannot_join_in_progress");
                 if (null != var2) {
                   bja.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "you_can_spectate");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "you_can_spectate");
                 if (var2 != null) {
                   StatusEffectInfo.field_h = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "you_can_not_spectate");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "you_can_not_spectate");
                 if (null != var2) {
                   aa.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "spectate_xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "spectate_xs_game");
                 if (var2 != null) {
                   ClamsEvent.field_s = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "hide_players_in_xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hide_players_in_xs_game");
                 if (var2 != null) {
                   TwoAxisScrollPane.field_wb = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "show_players_in_xs_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "show_players_in_xs_game");
                 if (var2 != null) {
                   BevelOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "connecting_to_friend_server_twoline");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "connecting_to_friend_server_twoline");
                 if (var2 != null) {
                   DamagePopupAnimation.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "loading");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading");
                 if (var2 != null) {
                   LobbyPlayerEntry.field_Ab = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "offline");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "offline");
                 if (null != var2) {
                   HomingMissileAnimation.field_y = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "multiconst_invite_only");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "multiconst_invite_only");
                 if (null != var2) {
                   ClampOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "multiconst_clan");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "multiconst_clan");
                 if (null != var2) {
                   oja.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "multiconst_friends");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "multiconst_friends");
                 if (var2 != null) {
                   FullscreenFocusCanvas.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "multiconst_similar_rating");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "multiconst_similar_rating");
                 if (var2 != null) {
                   BacteriumAnimation.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "multiconst_open");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "multiconst_open");
                 if (null != var2) {
                   OneEvent.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "no_options_available");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "no_options_available");
                 if (var2 != null) {
                   hba.field_u = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "reportabuse");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reportabuse");
                 if (null != var2) {
                   sv.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "presstabtochat");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "presstabtochat");
                 if (null != var2) {
                   qg.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pressf10toquickchat");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pressf10toquickchat");
                 if (var2 != null) {
                   ContentTransitionDialog.field_eb = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "dob_chatdisabled");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "dob_chatdisabled");
                 if (var2 != null) {
                   kna.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "dob_enterforchat");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "dob_enterforchat");
                 if (var2 != null) {
                   DreamsAnimation.field_y = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "tab_hidechattemporarily");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "tab_hidechattemporarily");
                 if (var2 != null) {
                   FlySpecial.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "esc_cancelprivatemessage");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "esc_cancelprivatemessage");
                 if (null != var2) {
                   NanoGameClock.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "esc_cancelthisline");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "esc_cancelthisline");
                 if (var2 != null) {
                   ClearTileFlagEffect.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "privatequickchat_from_x");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "privatequickchat_from_x");
                 if (null != var2) {
                   ColorKeyOperator.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "privatequickchat_to_x");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "privatequickchat_to_x");
                 if (var2 != null) {
                   iia.field_q = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "privatechat_blankarea_explanation");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "privatechat_blankarea_explanation");
                 if (null != var2) {
                   nl.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "publicchat_unavailable_ratedgame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "publicchat_unavailable_ratedgame");
                 if (var2 != null) {
                   iu.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "privatechat_friend_offline");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "privatechat_friend_offline");
                 if (var2 != null) {
                   NumericDateInputWidget.field_O = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "privatechat_friend_notlisted");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "privatechat_friend_notlisted");
                 if (var2 != null) {
                   ResetSpecial.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "chatviewscrolledup");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "chatviewscrolledup");
                 if (null != var2) {
                   ClampOperator.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "thisisrunescapeclan");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "thisisrunescapeclan");
                 if (var2 != null) {
                   BacteriumVerticalSlideAnimation.field_p = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "thisisrunescapeclan_notowner");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "thisisrunescapeclan_notowner");
                 if (var2 != null) {
                   WelcomeTutorialLesson.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "runescapeclan");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "runescapeclan");
                 if (var2 != null) {
                   lt.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rated_membersonly");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rated_membersonly");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_membersonly");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_membersonly");
                 if (null != var2) {
                   LoginPanel.field_N = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_1moreratedgame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_1moreratedgame");
                 if (var2 != null) {
                   CurveOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_moreratedgames");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_moreratedgames");
                 if (null != var2) {
                   tv.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_needrating");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_needrating");
                 if (var2 != null) {
                   oca.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_unratedonly");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_unratedonly");
                 if (var2 != null) {
-                  hk.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LoginIdentifierType.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_notunlocked");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_notunlocked");
                 if (var2 != null) {
                   MoveEvent.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_cannotbecombined1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_cannotbecombined1");
                 if (null != var2) {
                   SplitEvent.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_cannotbecombined2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_cannotbecombined2");
                 if (null != var2) {
                   gf.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_playernotmember");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_playernotmember");
                 if (var2 != null) {
                   DualLinkDeque.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_younotmember");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_younotmember");
                 if (var2 != null) {
                   ShieldSpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_playerneedsrating");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_playerneedsrating");
                 if (var2 != null) {
                   IntrusiveNode.field_d = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "gameopt_youneedrating");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_youneedrating");
                 if (var2 != null) {
                   pda.field_q = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "gameopt_playerneedsratedgames");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_playerneedsratedgames");
                 if (var2 != null) {
                   pi.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_youneedratedgames");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_youneedratedgames");
                 if (null != var2) {
                   TextureCubicCurve.field_o = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "gameopt_playerneeds1ratedgame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_playerneeds1ratedgame");
                 if (null != var2) {
                   UiComponent.field_C = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_youneed1ratedgame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_youneed1ratedgame");
                 if (var2 != null) {
                   SpiltMilkAnimation.field_w = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "gameopt_playerhasntunlocked");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_playerhasntunlocked");
                 if (var2 != null) {
                   VoronoiNoiseOperator.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_youhaventunlocked");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_youhaventunlocked");
                 if (null != var2) {
                   BirthDateValidator.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_trychanging1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_trychanging1");
                 if (var2 != null) {
                   cb.field_n = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "gameopt_trychanging2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_trychanging2");
                 if (var2 != null) {
                   qn.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_needchanging1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_needchanging1");
                 if (null != var2) {
                   jn.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_needchanging2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_needchanging2");
                 if (null != var2) {
                   ra.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_mightchange");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_mightchange");
                 if (var2 != null) {
                   RangeOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_playersdontqualify");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_playersdontqualify");
                 if (null != var2) {
                   bma.field_t = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "gameopt_playersdontqualify_selectgametab");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_playersdontqualify_selectgametab");
                 if (var2 != null) {
-                  n.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  AccountNameValidation.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "gameopt_unselectedoptions");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_unselectedoptions");
                 if (var2 != null) {
                   LinkTextWidget.field_H = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_pleaseselectoption1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_pleaseselectoption1");
                 if (var2 != null) {
                   EdgeDetectOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "gameopt_pleaseselectoption2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_pleaseselectoption2");
                 if (null != var2) {
                   TileOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_badnumplayers");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_badnumplayers");
                 if (var2 != null) {
                   CreatureRef.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_inviteplayers_or_trychanging1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_inviteplayers_or_trychanging1");
                 if (null != var2) {
                   ec.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "gameopt_inviteplayers_or_trychanging2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_inviteplayers_or_trychanging2");
                 if (var2 != null) {
                   oda.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "gameopt_novalidcombos");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_novalidcombos");
                 if (null != var2) {
                   iha.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "gameopt_pleasetrychanging");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_pleasetrychanging");
                 if (null != var2) {
                   BoardChange.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ra_title");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ra_title");
                 if (var2 != null) {
                   ReportAbusePanel.field_D = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ra_mutethisplayer");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ra_mutethisplayer");
                 if (var2 != null) {
                   FlySpecial.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ra_suggestmute");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ra_suggestmute");
                 if (null != var2) {
                   ArrayWidgetContainer.field_z = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ra_intro");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ra_intro");
                 if (var2 != null) {
                   dia.field_D = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ra_intro_no_name");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ra_intro_no_name");
                 if (var2 != null) {
                   InsanoSauceSpecial.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
             }
             void loadAccountFormsAndLoadingText() throws java.lang.RuntimeException {
-                var2 = qba.a(17602, "ra_explanation");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ra_explanation");
                 if (null != var2) {
                   vj.field_q = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "rule_pillar_0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_pillar_0");
                 if (null != var2) {
                   oe.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "rule_0_0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_0_0");
                 if (var2 != null) {
                   ProceduralTextureGraph.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rule_0_1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_0_1");
                 if (var2 != null) {
                   ArenaIntroductionTutorialLesson.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rule_0_2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_0_2");
                 if (null != var2) {
                   CranberryEvent.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rule_0_3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_0_3");
                 if (null != var2) {
                   BuffVendorEvent.field_q = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "rule_0_4");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_0_4");
                 if (var2 != null) {
                   qc.field_e = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "rule_0_5");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_0_5");
                 if (null != var2) {
                   ByteStorage.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rule_pillar_1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_pillar_1");
                 if (var2 != null) {
                   RageAnimation.field_y = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rule_1_0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_1_0");
                 if (null != var2) {
                   PetAttackEvent.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rule_1_1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_1_1");
                 if (var2 != null) {
                   GzipDecompressor.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "rule_1_2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_1_2");
                 if (null != var2) {
                   FridgeInterface.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rule_1_3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_1_3");
                 if (var2 != null) {
                   HailSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rule_1_4");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_1_4");
                 if (null != var2) {
                   DisableSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "rule_pillar_2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_pillar_2");
                 if (null != var2) {
                   WhirlpoolDigest.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rule_2_0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_2_0");
                 if (null != var2) {
                   FloodAnimation.field_y = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rule_2_1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_2_1");
                 if (null != var2) {
                   us.field_d = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "rule_2_2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rule_2_2");
                 if (null != var2) {
                   RaiseSpecial.field_r = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "createafreeaccount");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "createafreeaccount");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "cancel");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "cancel");
                 if (null != var2) {
                   bga.field_f = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "pleaselogintoplay");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pleaselogintoplay");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pleaselogin");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pleaselogin");
                 if (var2 != null) {
                   AxisScrollbar.field_Ib = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pleaselogin_member");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pleaselogin_member");
                 if (null != var2) {
                   im.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "invaliduserorpass");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "invaliduserorpass");
                 if (null != var2) {
                   TeleportSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pleasetryagain");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pleasetryagain");
                 if (var2 != null) {
                   kda.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "pleasereenterpass");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pleasereenterpass");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "playfreeversion");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "playfreeversion");
                 if (null != var2) {
                   SpecialMoveDefinition.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reloadgame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reloadgame");
                 if (null != var2) {
                   AccountNameAvailabilityValidator.field_h = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "toserverlist");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "toserverlist");
                 if (var2 != null) {
                   MonochromeRowCache.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "tocustomersupport");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "tocustomersupport");
                 if (null != var2) {
                   IterableNodeHashTable.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "changedisplayname");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "changedisplayname");
                 if (var2 != null) {
                   AccountServiceResult.field_i = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "returntohomepage");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "returntohomepage");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "justplay");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "justplay");
                 if (var2 != null) {
                   ArchiveProvider.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "justplay_excl");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "justplay_excl");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "login");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login");
                 if (var2 != null) {
                   RichTextLayout.field_n = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "goback");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "goback");
                 if (var2 != null) {
                   SuperSpeedAllAnimation.field_x = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "otheroptions");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "otheroptions");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "proceed");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "proceed");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "connectingtoserver");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "connectingtoserver");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pleasewait");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pleasewait");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "logging_in");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "logging_in");
                 if (null != var2) {
                   oc.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "backtoerror");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "backtoerror");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pleasecheckinternet");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pleasecheckinternet");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "attemptingtoreconnect");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "attemptingtoreconnect");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "connectionlost_reconnecting");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "connectionlost_reconnecting");
                 if (var2 != null) {
                   RaiseEvent.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "connectionlost_withreason");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "connectionlost_withreason");
                 if (var2 != null) {
                   ok.field_Cb = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "passwordverificationrequired");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "passwordverificationrequired");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "invalidpass");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "invalidpass");
                 if (var2 != null) {
                   ClamsSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "retry");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "retry");
                 if (null != var2) {
                   bga.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "back");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "back");
                 if (var2 != null) {
                   AchievementsMenu.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "exitfullscreenmode");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "exitfullscreenmode");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "quittowebsite");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quittowebsite");
                 if (var2 != null) {
                   ContentTransitionDialog.field_ab = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "connectionrestored");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "connectionrestored");
                 if (null != var2) {
                   fr.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "warning_ifyouquit");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "warning_ifyouquit");
                 if (var2 != null) {
                   IterableNodeHashTable.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "warning_ifyouquitorleavepage");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "warning_ifyouquitorleavepage");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "resubscribe_withoutlosing_fs");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "resubscribe_withoutlosing_fs");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "resubscribe_withoutlosing");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "resubscribe_withoutlosing");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "customersupport_withoutlosing_fs");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "customersupport_withoutlosing_fs");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "customersupport_withoutlosing");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "customersupport_withoutlosing");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "js5help_withoutlosing_fs");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "js5help_withoutlosing_fs");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "js5help_withoutlosing");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "js5help_withoutlosing");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "checkinternet_withoutlosing_fs");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "checkinternet_withoutlosing_fs");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "checkinternet_withoutlosing");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "checkinternet_withoutlosing");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_intro");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
-                }
-                var2 = qba.a(17602, "create_sameaccounttip_unnamed");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "dateofbirthprompt");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "fetchingcountrylist");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
-                }
-                var2 = qba.a(17602, "countryprompt");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "countrylisterror");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "theonlypersonalquestions");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_intro");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_submittingdata");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "check");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_sameaccounttip_unnamed");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_pleasechooseausername");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "dateofbirthprompt");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fetchingcountrylist");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "countryprompt");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_usernameblurb");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "countrylisterror");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "checkingavailability");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "theonlypersonalquestions");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_submittingdata");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "checking");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "check");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_pleasechooseausername");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_usernameblurb");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "checkingavailability");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "checking");
                 if (null != var2) {
                   mr.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_namealreadytaken");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_namealreadytaken");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_sameaccounttip_named");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_sameaccounttip_named");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_nosuggestions");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_nosuggestions");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alternativelygoback");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alternativelygoback");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_available");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_available");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_willnowshowtermsandconditions");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_willnowshowtermsandconditions");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fetchingterms");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fetchingterms");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "termserror");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "termserror");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_iagree");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_iagree");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_idisagree");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_idisagree");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_pleasescrolldowntoaccept");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_pleasescrolldowntoaccept");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_linkaddress");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_linkaddress");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "openinpopupwindow");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "openinpopupwindow");
                 if (var2 != null) {
                   rt.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create");
                 if (null != var2) {
                   ShoppingBagTutorialLesson.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_pleasechooseapassword");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_pleasechooseapassword");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_passwordblurb");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_passwordblurb");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_nevergivepassword");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_nevergivepassword");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "creatingyouraccount");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "creatingyouraccount");
                 if (var2 != null) {
                   SocketConnector.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_youmustaccept");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_youmustaccept");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_passwordsdifferent");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_passwordsdifferent");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_success");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_success");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "day");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "day");
                 if (var2 != null) {
                   JaggrabDownloader.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "month");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "month");
                 if (null != var2) {
                   ao.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "year");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "year");
                 if (null != var2) {
                   ca.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,0");
                 if (var2 != null) {
                   ContentTransitionDialog.field_cb[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,1");
                 if (var2 != null) {
                   ContentTransitionDialog.field_cb[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,2");
                 if (null != var2) {
                   ContentTransitionDialog.field_cb[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,3");
                 if (null != var2) {
                   ContentTransitionDialog.field_cb[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,4");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,4");
                 if (null != var2) {
                   ContentTransitionDialog.field_cb[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,5");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,5");
                 if (var2 != null) {
                   ContentTransitionDialog.field_cb[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,6");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,6");
                 if (var2 != null) {
                   ContentTransitionDialog.field_cb[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,7");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,7");
                 if (null != var2) {
                   ContentTransitionDialog.field_cb[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,8");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,8");
                 if (var2 != null) {
                   ContentTransitionDialog.field_cb[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,9");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,9");
                 if (null != var2) {
                   ContentTransitionDialog.field_cb[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,10");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,10");
                 if (var2 != null) {
                   ContentTransitionDialog.field_cb[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "monthnames,11");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,11");
                 if (null != var2) {
                   ContentTransitionDialog.field_cb[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_welcome");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_welcome");
                 if (null != var2) {
                   FullHealEvent.field_q = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_u13_welcome");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_u13_welcome");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_createanaccount");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_createanaccount");
                 if (null != var2) {
                   MouseWheelInput.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_username");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_username");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_displayname");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_displayname");
                 if (null != var2) {
                   DreamsAnimation.field_v = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_password");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_password");
                 if (null != var2) {
                   MassPoisonSpecial.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_password_confirm");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_password_confirm");
                 if (var2 != null) {
                   hm.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_email");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_email");
                 if (var2 != null) {
                   ua.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_email_confirm");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_email_confirm");
                 if (null != var2) {
                   rm.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_age");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_age");
                 if (null != var2) {
                   ResourceArchive.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_u13_email");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_u13_email");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_u13_email_confirm");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_u13_email_confirm");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_dob");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_dob");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_country");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_country");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alternatives_header");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alternatives_header");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alternatives_select");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alternatives_select");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_suggestions");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_suggestions");
                 if (null != var2) {
                   oja.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_more_suggestions");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_more_suggestions");
                 if (null != var2) {
                   ScavengerSpecial.field_t = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_select_alternative");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_select_alternative");
                 if (null != var2) {
                   a.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_optin_news");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_optin_news");
                 if (var2 != null) {
                   ona.field_vb = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_agreeterms");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_agreeterms");
                 if (var2 != null) {
                   ZombiesAnimation.field_x = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_u13terms");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_u13terms");
                 if (null != var2) {
                   BacteriumHorizontalStepAnimation.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "login_username_email");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_username_email");
                 if (var2 != null) {
                   rw.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "login_username");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_username");
                 if (null != var2) {
                   ji.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "login_email");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_email");
                 if (null != var2) {
                   kr.field_zb = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "login_username_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_username_tooltip");
                 if (var2 != null) {
                   ba.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "login_password_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_password_tooltip");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "login_login_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_login_tooltip");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "login_create_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_create_tooltip");
                 if (var2 != null) {
                   qha.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "login_justplay_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_justplay_tooltip");
                 if (null != var2) {
                   CreatureSpriteRenderer.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "login_back_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_back_tooltip");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "login_no_displayname");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_no_displayname");
                 if (var2 != null) {
                   AccountServiceResult.field_f = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_username_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_username_tooltip");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_username_hint");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_username_hint");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_displayname_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_displayname_tooltip");
                 if (var2 != null) {
                   FloodAnimation.field_z = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_displayname_hint");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_displayname_hint");
                 if (null != var2) {
                   FridgeInterface.field_u = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_password_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_password_tooltip");
                 if (var2 != null) {
                   UiWidget.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_password_hint");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_password_hint");
                 if (var2 != null) {
                   BacteriumHorizontalSlideAnimation.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_password_confirm_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_password_confirm_tooltip");
                 if (var2 != null) {
                   eu.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_email_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_email_tooltip");
                 if (var2 != null) {
                   MoveEventAnimation.field_w = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_email_confirm_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_email_confirm_tooltip");
                 if (var2 != null) {
                   Bzip2State.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_age_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_age_tooltip");
                 if (null != var2) {
                   ColorizeOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_optin_news_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_optin_news_tooltip");
                 if (null != var2) {
                   ala.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_u13_email_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_u13_email_tooltip");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_u13_email_confirm_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_u13_email_confirm_tooltip");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_dob_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_dob_tooltip");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_country_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_country_tooltip");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_optin_tooltip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_optin_tooltip");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_continue");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_continue");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_username_unavailable");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_username_unavailable");
                 if (null != var2) {
                   FullHealAnimation.field_A = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_username_available");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_username_available");
                 if (var2 != null) {
                   CreaturePoseInterpolator.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_alert_namelength");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_namelength");
                 if (null != var2) {
                   tb.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_namechars");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_namechars");
                 if (null != var2) {
                   TileEffectAnimation.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_nameleadingspace");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_nameleadingspace");
                 if (var2 != null) {
                   FlirtEvent.field_r = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_alert_doublespace");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_doublespace");
                 if (null != var2) {
                   jr.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_passchars");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_passchars");
                 if (var2 != null) {
                   DateInputWidget.field_D = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_passrepeated");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_passrepeated");
                 if (null != var2) {
                   HorizontalGradientOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_alert_passlength");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_passlength");
                 if (var2 != null) {
                   AirstrikeAnimation.field_E = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_passcontainsname");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_passcontainsname");
                 if (null != var2) {
                   BuffVendorEvent.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_passcontainsemail");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_passcontainsemail");
                 if (var2 != null) {
                   um.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_passcontainsname_partial");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_passcontainsname_partial");
                 if (null != var2) {
                   pka.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_checkname");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_checkname");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_invalidemail");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_invalidemail");
                 if (var2 != null) {
                   ScoringTileFlash.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_email_unavailable");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_email_unavailable");
                 if (var2 != null) {
                   CranberrySpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_invaliddate");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_invaliddate");
                 if (var2 != null) {
                   FishRainSpecial.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_invalidage");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_invalidage");
                 if (null != var2) {
                   BacteriumHorizontalSlideAnimation.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_yearrange");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_yearrange");
                 if (null != var2) {
                   TextureShape.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_alert_mismatch");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_mismatch");
                 if (var2 != null) {
                   sa.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "create_passwordvalid");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_passwordvalid");
                 if (var2 != null) {
                   FlySpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_emailvalid");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_emailvalid");
                 if (var2 != null) {
                   Bzip2State.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "create_account_success");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "create_account_success");
                 if (var2 != null) {
                   dla.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "invalid_name");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "invalid_name");
                 if (var2 != null) {
                   CreatureProfileDialog.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "cannot_add_yourself");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "cannot_add_yourself");
                 if (null != var2) {
                   WrappedAngleInterpolator.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unable_to_add_friend");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unable_to_add_friend");
                 if (null != var2) {
                   ShapeRasterizerOperator.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unable_to_add_ignore");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unable_to_add_ignore");
                 if (var2 != null) {
                   DreamsEvent.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unable_to_delete_friend");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unable_to_delete_friend");
                 if (var2 != null) {
                   nha.field_d = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "unable_to_delete_ignore");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unable_to_delete_ignore");
                 if (var2 != null) {
                   BattleParticle.field_n = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "friendlistfull");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "friendlistfull");
                 if (null != var2) {
                   he.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "friendlistdupe");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "friendlistdupe");
                 if (null != var2) {
                   rt.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "friendnotfound");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "friendnotfound");
                 if (var2 != null) {
                   OneSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ignorelistfull");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ignorelistfull");
                 if (null != var2) {
                   c.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ignorelistdupe");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ignorelistdupe");
                 if (null != var2) {
                   ByteStorage.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ignorenotfound");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ignorenotfound");
                 if (null != var2) {
                   vc.field_e = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "removeignorefirst");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "removeignorefirst");
                 if (null != var2) {
                   ArenaIntroductionTutorialLesson.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "removefriendfirst");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "removefriendfirst");
                 if (null != var2) {
                   fja.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "enterfriend_add");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "enterfriend_add");
                 if (null != var2) {
                   ColoredTilePulseEffect.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "enterfriend_del");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "enterfriend_del");
                 if (var2 != null) {
                   vc.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "enterignore_add");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "enterignore_add");
                 if (null != var2) {
                   SuperSpeedAllSpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "enterignore_del");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "enterignore_del");
                 if (var2 != null) {
                   TextureSampleOperator.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "text_removed_from_game");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "text_removed_from_game");
                 if (null != var2) {
                   GameAppletShell.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "text_lobby_pleaselogin_free");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "text_lobby_pleaselogin_free");
                 if (null != var2) {
                   he.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "opengl");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "opengl");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "sse");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "sse");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "purejava");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "purejava");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "waitingfor_graphics");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waitingfor_graphics");
                 if (null != var2) {
                   TileEffect.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "waitingfor_models");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waitingfor_models");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "waitingfor_fonts");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waitingfor_fonts");
                 if (var2 != null) {
                   is.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "waitingfor_soundeffects");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waitingfor_soundeffects");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "waitingfor_music");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waitingfor_music");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "waitingfor_instruments");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waitingfor_instruments");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "waitingfor_levels");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waitingfor_levels");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "waitingfor_extradata");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waitingfor_extradata");
                 if (var2 != null) {
                   AirstrikeSpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "waitingfor_languages");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waitingfor_languages");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "waitingfor_textures");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waitingfor_textures");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "waitingfor_animations");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "waitingfor_animations");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "loading_graphics");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading_graphics");
                 if (var2 != null) {
                   iea.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "loading_models");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading_models");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "loading_fonts");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading_fonts");
                 if (null != var2) {
                   BevelOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "loading_soundeffects");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading_soundeffects");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "loading_music");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading_music");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "loading_instruments");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading_instruments");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "loading_levels");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading_levels");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "loading_extradata");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading_extradata");
                 if (null != var2) {
                   SetFriendlyEffect.field_i = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "loading_languages");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading_languages");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "loading_textures");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading_textures");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "loading_animations");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "loading_animations");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unpacking_graphics");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unpacking_graphics");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unpacking_models");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unpacking_models");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unpacking_soundeffects");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unpacking_soundeffects");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unpacking_music");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unpacking_music");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unpacking_levels");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unpacking_levels");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unpacking_languages");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unpacking_languages");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unpacking_animations");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unpacking_animations");
             }
             void loadMatchDisplayAndMembershipText() throws java.lang.RuntimeException {
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unpacking_toolkit");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unpacking_toolkit");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "instructions");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "instructions");
                 if (null != var2) {
                   ll.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "tutorial");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "tutorial");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "playtutorial");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "playtutorial");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "sound_colon");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "sound_colon");
                 if (null != var2) {
                   HomingMissileSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "music_colon");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "music_colon");
                 if (var2 != null) {
                   BananarangSpecial.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fullscreen");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fullscreen");
                 if (var2 != null) {
                   GasCloudEvent.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "screensize");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "screensize");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "highscores");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "highscores");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rankings");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rankings");
                 if (null != var2) {
                   WelcomeTutorialLesson.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "achievements");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "achievements");
                 if (var2 != null) {
                   InvertOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "achievementsthisgame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "achievementsthisgame");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "achievementsthissession");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "achievementsthissession");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "watchintroduction");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "watchintroduction");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "quit");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quit");
                 if (var2 != null) {
                   WidgetWrapper.field_y = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "login_createaccount");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "login_createaccount");
                 if (var2 != null) {
                   SuperSpeedAnimation.field_x = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "tohighscores");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "tohighscores");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "returntomainmenu");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "returntomainmenu");
                 if (null != var2) {
                   pja.field_f = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "returntopausemenu");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "returntopausemenu");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "returntooptionsmenu_notpaused");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "returntooptionsmenu_notpaused");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mainmenu");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mainmenu");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pausemenu");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pausemenu");
                 if (null != var2) {
                   BananarangAnimation.field_E = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "optionsmenu_notpaused");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "optionsmenu_notpaused");
                 if (var2 != null) {
                   MassPoisonSpecial.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "menu");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "menu");
                 if (null != var2) {
                   nha.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "selectlevel");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "selectlevel");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "nextlevel");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "nextlevel");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "startgame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "startgame");
                 if (var2 != null) {
                   SplitEvent.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "newgame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "newgame");
                 if (null != var2) {
                   mg.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "resumegame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "resumegame");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "resumetutorial");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "resumetutorial");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "skip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "skip");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "skiptutorial");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "skiptutorial");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "skipending");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "skipending");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "restartlevel");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "restartlevel");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "endtest");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "endtest");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "endgame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "endgame");
                 if (var2 != null) {
                   ul.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "endtutorial");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "endtutorial");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "ok");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ok");
                 if (null != var2) {
                   ne.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "on");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "on");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "off");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "off");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "previous");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "previous");
                 if (var2 != null) {
                   BagpipeSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "prev");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "prev");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "next");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "next");
                 if (null != var2) {
                   si.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "graphics_colon");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_colon");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "hotseatmultiplayer");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hotseatmultiplayer");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "entermultiplayerlobby");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "entermultiplayerlobby");
                 if (null != var2) {
                   BoundedRandomAccessFile.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "singleplayergame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "singleplayergame");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "returntogame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "returntogame");
                 if (var2 != null) {
                   wk.field_i = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "endgameresign");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "endgameresign");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "offerdraw");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "offerdraw");
                 if (var2 != null) {
                   SuperSpeedAllAnimation.field_w = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "canceldraw");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "canceldraw");
                 if (var2 != null) {
                   ClampOperator.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "acceptdraw");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "acceptdraw");
                 if (null != var2) {
                   RandomBrickOperator.field_r = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "resign");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "resign");
                 if (null != var2) {
                   EffectBatchAnimation.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "returntolobby");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "returntolobby");
                 if (var2 != null) {
                   ArmPetAttackEffect.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "cont");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "cont");
                 if (var2 != null) {
                   tj.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "continue_spectating");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "continue_spectating");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "messages");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "messages");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "graphics_fastest");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_fastest");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_medium");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_medium");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_best");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_best");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_directx");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
-                }
-                var2 = qba.a(17602, "graphics_opengl");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "graphics_java");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "graphics_quality_high");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "graphics_quality_low");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "graphics_mode");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "graphics_quality");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mode");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "quality");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_directx");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "keys");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_opengl");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "objective");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_java");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "currentobjective");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_quality_high");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pressescforpausemenu");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_quality_low");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pressescforpausemenuortoskiptutorial");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_mode");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pressescforoptionsmenu_doesntpause");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_quality");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pressescforoptionsmenu_doesntpause_short");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mode");
                 if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
-                }
-                var2 = qba.a(17602, "powerups");
-                if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "latestlevel_suffix");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quality");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "unreachedlevel_name");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "keys");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unreachedlevel_cannotplayreason");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "objective");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unreachedlevel_cannotplayreason_shorter");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "currentobjective");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unreachedworld_cannotplayreason");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
-                }
-                var2 = qba.a(17602, "memberslevel_name");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pressescforpausemenu");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "memberslevel_cannotplayreason");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pressescforpausemenuortoskiptutorial");
                 if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
-                }
-                var2 = qba.a(17602, "membersworld_cannotplayreason");
-                if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unreachedlevel_createtip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pressescforoptionsmenu_doesntpause");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pressescforoptionsmenu_doesntpause_short");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "unreachedlevel_createtip_line1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "powerups");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "unreachedlevel_createtip_line2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "latestlevel_suffix");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unreachedlevel_name");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unreachedlevel_cannotplayreason");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unreachedlevel_cannotplayreason_shorter");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unreachedworld_cannotplayreason");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "memberslevel_name");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "memberslevel_cannotplayreason");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "unreachedlevel_logintip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "membersworld_cannotplayreason");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "memberslevel_logintip");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "displayname_none");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "levelxofy1");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "levelxofy2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unreachedlevel_createtip");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "levelxofy");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unreachedlevel_createtip_line1");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unreachedlevel_createtip_line2");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "unreachedlevel_logintip");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "memberslevel_logintip");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "displayname_none");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "levelxofy1");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ingame_level");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "levelxofy2");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "levelxofy");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mouseoveranicon");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ingame_level");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "notyetachieved");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mouseoveranicon");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "notyetachieved");
                 if (var2 != null) {
                   ed.field_e = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "achieved");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "achieved");
                 if (var2 != null) {
                   DualLinkNode.field_g = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "orbpoints");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "orbpoints");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "orbcoins");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "orbcoins");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "orbpoints_colon");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "orbpoints_colon");
                 if (var2 != null) {
                   vl.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "orbcoins_colon");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "orbcoins_colon");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "achieved_colon_description");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "achieved_colon_description");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "secretachievement");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "secretachievement");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "no_highscores");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "no_highscores");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "hs_name");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hs_name");
                 if (var2 != null) {
                   BuffVendorAnimation.field_z = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "hs_level");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hs_level");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "hs_fromlevel");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hs_fromlevel");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "hs_tolevel");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hs_tolevel");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "hs_score");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hs_score");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "hs_end");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hs_end");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "ingame_score");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "ingame_score");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "score_colon");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "score_colon");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mp_leavegame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_leavegame");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mp_offerrematch");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_offerrematch");
                 if (null != var2) {
                   mw.field_g = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mp_offerrematch_unrated");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_offerrematch_unrated");
                 if (null != var2) {
                   IntrusiveDequeCursor.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mp_acceptrematch");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_acceptrematch");
                 if (null != var2) {
                   iia.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mp_acceptrematch_unrated");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_acceptrematch_unrated");
                 if (var2 != null) {
                   IterableNodeHashTable.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mp_cancelrematch");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_cancelrematch");
                 if (null != var2) {
                   IncomingSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mp_cancelrematch_unrated");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_cancelrematch_unrated");
                 if (null != var2) {
                   as.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mp_rematchnewgame");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_rematchnewgame");
                 if (null != var2) {
                   dda.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mp_rematchnewgame_unrated");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_rematchnewgame_unrated");
                 if (null != var2) {
                   ShapeRasterizerOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mp_x_wantstodraw");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_x_wantstodraw");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mp_x_offersrematch");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_x_offersrematch");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mp_x_offersrematch_unrated");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
-                }
-                var2 = qba.a(17602, "mp_youofferrematch");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_youofferrematch_unrated");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_youofferdraw");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_youresigned");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_youresigned_rematch");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_x_hasresignedandleft");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_x_hasresigned_rematch");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_x_hasresigned");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_x_hasleft");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_x_haswon");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
-                }
-                var2 = qba.a(17602, "mp_youhavewon");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_gamedrawn");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
-                }
-                var2 = qba.a(17602, "mp_timeremaining");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_x_turn");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_yourturn");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "gameover");
-                if (null != var2) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_hidechat");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_x_offersrematch_unrated");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mp_showchat_nounread");
-                if (var2 != null) {
-                  ChangeCreatureStatOrHealthEffect.a(var2, false);
-                }
-                var2 = qba.a(17602, "mp_showchat_unread1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_youofferrematch");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mp_showchat_unread2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_youofferrematch_unrated");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_youofferdraw");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "click_to_quickchat");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_youresigned");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_youresigned_rematch");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_x_hasresignedandleft");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_x_hasresigned_rematch");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_x_hasresigned");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_x_hasleft");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_x_haswon");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_youhavewon");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_gamedrawn");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_timeremaining");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_x_turn");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_yourturn");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "gameover");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_hidechat");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_showchat_nounread");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_showchat_unread1");
+                if (null != var2) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mp_showchat_unread2");
+                if (var2 != null) {
+                  ChangeCreatureStatOrHealthEffect.a(var2, false);
+                }
+                var2 = LocalizedTextResources.readNamedClientText(17602, "click_to_quickchat");
                 if (param0) {
                   StickyEvent.loadSharedInterfaceText(true, (ResourceArchive) null);
                 }
                 if (var2 != null) {
                   LineNoiseOperator.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "autorespond");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "autorespond");
                 if (null != var2) {
                   VerticalGradientOperator.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "quickchat_help");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_help");
                 if (null != var2) {
                   PizzaPartySpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "quickchat_help_title");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_help_title");
                 if (null != var2) {
                   BacteriumVerticalSlideAnimation.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_help,0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_help,0");
                 if (var2 != null) {
                   MenuSelectionState.field_d[0] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_help,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_help,1");
                 if (null != var2) {
                   MenuSelectionState.field_d[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_help,2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_help,2");
                 if (null != var2) {
                   MenuSelectionState.field_d[2] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_help,3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_help,3");
                 if (var2 != null) {
                   MenuSelectionState.field_d[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_help,4");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_help,4");
                 if (null != var2) {
                   MenuSelectionState.field_d[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_help,5");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_help,5");
                 if (null != var2) {
                   MenuSelectionState.field_d[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_keys,0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_keys,0");
                 if (var2 != null) {
                   ij.field_l[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_keys,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_keys,1");
                 if (var2 != null) {
                   ij.field_l[1] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_keys,2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_keys,2");
                 if (var2 != null) {
                   ij.field_l[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_keys,3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_keys,3");
                 if (var2 != null) {
                   ij.field_l[3] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_keys,4");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_keys,4");
                 if (null != var2) {
                   ij.field_l[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "quickchat_shortcut_keys,5");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_shortcut_keys,5");
                 if (var2 != null) {
                   ij.field_l[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "keychar_the_character_under_questionmark");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "keychar_the_character_under_questionmark");
                 if (var2 != null) {
                   DirectionalCreatureSpriteReveal.field_l = AttackEvent.decodeCp1252Byte(var2[0], (byte) -80);
                 }
-                var2 = qba.a(17602, "rating_noratings");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rating_noratings");
                 if (null != var2) {
                   gea.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rating_rating");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rating_rating");
                 if (var2 != null) {
                   BananarangSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rating_played");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rating_played");
                 if (var2 != null) {
                   IntPoint.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rating_won");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rating_won");
                 if (var2 != null) {
                   ej.field_n = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "rating_lost");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rating_lost");
                 if (var2 != null) {
                   es.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rating_drawn");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rating_drawn");
                 if (null != var2) {
                   LevitateSpecial.field_q = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "benefits_fullscreen");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "benefits_fullscreen");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "benefits_noadverts");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "benefits_noadverts");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "benefits_price");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "benefits_price");
                 if (null != var2) {
                   Crc32Table.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "members_expansion_benefits,0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "members_expansion_benefits,0");
                 if (null != var2) {
                   ArenaIntroductionTutorialLesson.field_n[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "members_expansion_benefits,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "members_expansion_benefits,1");
                 if (var2 != null) {
                   ArenaIntroductionTutorialLesson.field_n[1] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "members_expansion_benefits,2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "members_expansion_benefits,2");
                 if (var2 != null) {
                   ArenaIntroductionTutorialLesson.field_n[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "members_expansion_price_top");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "members_expansion_price_top");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "members_expansion_price_bottom");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "members_expansion_price_bottom");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_lost_seq,0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_lost_seq,0");
                 if (null != var2) {
                   SoundCache.field_e[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_lost_seq,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_lost_seq,1");
                 if (var2 != null) {
                   SoundCache.field_e[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_lost_seq,2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_lost_seq,2");
                 if (var2 != null) {
                   SoundCache.field_e[2] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "reconnect_lost_seq,3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_lost_seq,3");
                 if (var2 != null) {
                   SoundCache.field_e[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_lost");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_lost");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_restored");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_restored");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_please_check");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_please_check");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_wait");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_wait");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_retry");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_retry");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_resume");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_resume");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "reconnect_or");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_or");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_exitfs");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_exitfs");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "reconnect_exitfs_quit");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_exitfs_quit");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_quit");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_quit");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "reconnect_check_fs");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_check_fs");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "reconnect_check_nonfs");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "reconnect_check_nonfs");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_accept_beforeaccept");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_accept_beforeaccept");
                 if (var2 != null) {
                   AirstrikeEvent.field_s = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_button_accept");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_button_accept");
                 if (null != var2) {
                   StampedeSpecial.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_accept_afteraccept");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_accept_afteraccept");
                 if (var2 != null) {
                   BattleUpdate.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_button_cancel");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_button_cancel");
                 if (var2 != null) {
-                  hk.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LoginIdentifierType.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_accept_aftercancel");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_accept_aftercancel");
                 if (var2 != null) {
                   GameAppletShell.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_accept_countdown_sing");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_accept_countdown_sing");
                 if (var2 != null) {
                   TextLayout.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_accept_countdown_pl");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_accept_countdown_pl");
                 if (var2 != null) {
                   BattleResultsTutorialLesson.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_nonmember");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_nonmember");
                 if (null != var2) {
                   oa.field_wb = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "fs_button_close");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_button_close");
                 if (null != var2) {
                   ala.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_button_members");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_button_members");
                 if (var2 != null) {
                   IsaacRandom.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_unavailable");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_unavailable");
                 if (null != var2) {
                   ej.field_o = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "fs_unavailable_try_signed_applet");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_unavailable_try_signed_applet");
                 if (null != var2) {
                   LineNoiseOperator.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_focus");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_focus");
                 if (var2 != null) {
                   PlaceCreatureEffect.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "fs_focus_or_resolution");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_focus_or_resolution");
                 if (var2 != null) {
                   ProxySocketConnector.field_e = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "fs_timeout");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_timeout");
                 if (var2 != null) {
                   BoxBlurOperator.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "fs_button_tryagain");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "fs_button_tryagain");
                 if (null != var2) {
                   DiveBomberSpecial.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_ui_fs_countdown");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_ui_fs_countdown");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mb_caption_title");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mb_caption_title");
                 if (null != var2) {
                   fja.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mb_including_gamename");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mb_including_gamename");
                 if (var2 != null) {
                   kr.field_wb = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mb_full_access_1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mb_full_access_1");
                 if (var2 != null) {
                   LevitateAnimation.field_x = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mb_full_access_2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mb_full_access_2");
                 if (null != var2) {
                   ni.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mb_achievement_count_1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mb_achievement_count_1");
                 if (var2 != null) {
                   ra.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mb_achievement_count_2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mb_achievement_count_2");
                 if (var2 != null) {
                   FloatingNotice.field_i = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mb_exclusive_1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mb_exclusive_1");
                 if (var2 != null) {
                   MatchingFieldValidator.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mb_exclusive_2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mb_exclusive_2");
                 if (var2 != null) {
                   LobbyPlayerEntry.field_Lb = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "me_extra_benefits");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "me_extra_benefits");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "hs_friend_tip");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hs_friend_tip");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "hs_friend_tip_multi");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hs_friend_tip_multi");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "hs_mode_name,0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hs_mode_name,0");
                 if (null != var2) {
                   DebouncedFieldValidator.field_a[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "hs_mode_name,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hs_mode_name,1");
                 if (var2 != null) {
                   DebouncedFieldValidator.field_a[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "hs_mode_name,2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "hs_mode_name,2");
                 if (var2 != null) {
                   DebouncedFieldValidator.field_a[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rating_mode_name,0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rating_mode_name,0");
                 if (var2 != null) {
                   oe.field_b[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rating_mode_name,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rating_mode_name,1");
                 if (var2 != null) {
                   oe.field_b[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rating_mode_long_name,0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rating_mode_long_name,0");
                 if (var2 != null) {
                   DirectionalCreatureSpriteReveal.field_i[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "rating_mode_long_name,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "rating_mode_long_name,1");
                 if (null != var2) {
                   DirectionalCreatureSpriteReveal.field_i[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_config_fixed_size");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_config_fixed_size");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_config_resizable");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_config_resizable");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_config_fullscreen");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_config_fullscreen");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_config_done");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_config_done");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_config_apply");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_config_apply");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_config_title");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_config_title");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_config_instruction");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_config_instruction");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "graphics_config_need_memory");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "graphics_config_need_memory");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "pleasewait_dotdotdot");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "pleasewait_dotdotdot");
                 if (null != var2) {
                   fo.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "serviceunavailable");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "serviceunavailable");
                 if (var2 != null) {
                   ViewportSizingController.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "createtouse");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "createtouse");
                 if (var2 != null) {
                   BirthDateChatEnableForm.field_E = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "achievementsoffline");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "achievementsoffline");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "warning");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "warning");
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "DEFAULT_PLAYER_NAME");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "DEFAULT_PLAYER_NAME");
                 if (null != var2) {
                   NetworkArchiveRequest.field_t = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mustlogin1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin1");
             }
             void loadLoginPromptsAndSubscriptionText() throws java.lang.RuntimeException {
                 if (var2 != null) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin2,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin2,1");
                 if (null != var2) {
-                  bd.field_h[1] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  AlternateUsernameCredentials.field_h[1] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mustlogin2,2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin2,2");
                 if (null != var2) {
-                  bd.field_h[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  AlternateUsernameCredentials.field_h[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin2,3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin2,3");
                 if (var2 != null) {
-                  bd.field_h[3] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  AlternateUsernameCredentials.field_h[3] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mustlogin2,4");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin2,4");
                 if (null != var2) {
-                  bd.field_h[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  AlternateUsernameCredentials.field_h[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin2,5");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin2,5");
                 if (null != var2) {
-                  bd.field_h[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  AlternateUsernameCredentials.field_h[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin2,6");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin2,6");
                 if (null != var2) {
-                  bd.field_h[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  AlternateUsernameCredentials.field_h[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin2,7");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin2,7");
                 if (null != var2) {
-                  bd.field_h[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  AlternateUsernameCredentials.field_h[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin3,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin3,1");
                 if (null != var2) {
                   GasCloudAnimation.field_v[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin3,2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin3,2");
                 if (var2 != null) {
                   GasCloudAnimation.field_v[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin3,3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin3,3");
                 if (null != var2) {
                   GasCloudAnimation.field_v[3] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mustlogin3,4");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin3,4");
                 if (null != var2) {
                   GasCloudAnimation.field_v[4] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mustlogin3,5");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin3,5");
                 if (null != var2) {
                   GasCloudAnimation.field_v[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin3,6");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin3,6");
                 if (var2 != null) {
                   GasCloudAnimation.field_v[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin3,7");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin3,7");
                 if (var2 != null) {
                   GasCloudAnimation.field_v[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "discard");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "discard");
                 if (null != var2) {
                   CreaturePartAnimationPose.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mustlogin4,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin4,1");
                 if (null != var2) {
                   AnimationNode.field_g[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin4,2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin4,2");
                 if (null != var2) {
                   AnimationNode.field_g[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin4,3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin4,3");
                 if (var2 != null) {
                   AnimationNode.field_g[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin4,4");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin4,4");
                 if (var2 != null) {
                   AnimationNode.field_g[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin4,5");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin4,5");
                 if (null != var2) {
                   AnimationNode.field_g[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin4,6");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin4,6");
                 if (null != var2) {
                   AnimationNode.field_g[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin4,7");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin4,7");
                 if (var2 != null) {
                   AnimationNode.field_g[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin_notloggedin");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin_notloggedin");
                 if (null != var2) {
                   TextureLine.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin_alternate,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin_alternate,1");
                 if (null != var2) {
                   HailSpecial.field_r[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin_alternate,2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin_alternate,2");
                 if (var2 != null) {
                   HailSpecial.field_r[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin_alternate,3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin_alternate,3");
                 if (null != var2) {
                   HailSpecial.field_r[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin_alternate,4");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin_alternate,4");
                 if (null != var2) {
                   HailSpecial.field_r[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "mustlogin_alternate,5");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin_alternate,5");
                 if (null != var2) {
                   HailSpecial.field_r[5] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mustlogin_alternate,6");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin_alternate,6");
                 if (var2 != null) {
                   HailSpecial.field_r[6] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "mustlogin_alternate,7");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "mustlogin_alternate,7");
                 if (null != var2) {
                   HailSpecial.field_r[7] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,0");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,0");
                 if (null != var2) {
                   aa.field_m[0] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,1");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,1");
                 if (var2 != null) {
                   aa.field_m[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,2");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,2");
                 if (var2 != null) {
                   aa.field_m[2] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,3");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,3");
                 if (var2 != null) {
                   aa.field_m[3] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,4");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,4");
                 if (var2 != null) {
                   aa.field_m[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,5");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,5");
                 if (null != var2) {
                   aa.field_m[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,6");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,6");
                 if (null != var2) {
                   aa.field_m[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,7");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,7");
                 if (null != var2) {
                   aa.field_m[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,8");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,8");
                 if (var2 != null) {
                   aa.field_m[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,9");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,9");
                 if (null != var2) {
                   aa.field_m[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,10");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,10");
                 if (var2 != null) {
                   aa.field_m[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,11");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,11");
                 if (var2 != null) {
                   aa.field_m[11] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
-                var2 = qba.a(17602, "subscription_cost_monthly,12");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,12");
                 if (var2 != null) {
                   aa.field_m[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                var2 = qba.a(17602, "sentence_separator");
+                var2 = LocalizedTextResources.readNamedClientText(17602, "sentence_separator");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }

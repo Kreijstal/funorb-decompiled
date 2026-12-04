@@ -4,7 +4,7 @@
 final class DiskCacheRequest extends ArchiveRequest {
     SectorCacheStore field_w;
     int field_v;
-    static hk field_u;
+    static LoginIdentifierType field_u;
     static UiComponent[] field_s;
     static boolean field_x;
     byte[] field_t;
@@ -40,6 +40,6 @@ final class DiskCacheRequest extends ArchiveRequest {
     }
 
     static {
-        field_u = new hk("email");
+        field_u = new LoginIdentifierType("email");
     }
 }

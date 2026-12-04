@@ -11,7 +11,7 @@ final class CreatureProfileDialog {
     private int[] field_k;
     private int field_t;
     private UiComponent field_u;
-    static qia field_o;
+    static GameConnectionPhase field_o;
     private mj field_m;
     private int field_e;
     private int[] field_d;
@@ -795,7 +795,7 @@ final class CreatureProfileDialog {
     }
 
     static {
-        field_o = new qia();
+        field_o = new GameConnectionPhase();
         field_y = "(<%0> players want to join)";
         field_f = "Invalid name";
         field_p = 0;

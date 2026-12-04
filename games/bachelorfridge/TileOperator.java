@@ -34,7 +34,7 @@ final class TileOperator extends TextureOperator {
         var17 = var18;
         var3 = var17;
         if (this.field_h.field_b) {
-          var5 = hh.field_d / this.field_l;
+          var5 = AccountRequestField.field_d / this.field_l;
           var6 = IconButtonMenuScreen.field_g / this.field_m;
           if (var6 > 0) {
             var7_int = param1 % var6;
@@ -48,12 +48,12 @@ final class TileOperator extends TextureOperator {
           var10 = var19[0];
           var11 = var19[1];
           var12 = var19[2];
-          for (var13 = 0; var13 < hh.field_d; var13++) {
+          for (var13 = 0; var13 < AccountRequestField.field_d; var13++) {
             if (var5 <= 0) {
               var14 = 0;
             } else {
               var15 = var13 % var5;
-              var14 = var15 * hh.field_d / var5;
+              var14 = var15 * AccountRequestField.field_d / var5;
             }
             var10[var13] = var7[var14];
             var11[var13] = var8[var14];
@@ -89,7 +89,7 @@ final class TileOperator extends TextureOperator {
         var10 = this.field_j.getMonochromeRow(param0, param1 - 1);
         var3 = var10;
         if (this.field_j.field_m) {
-          var5 = hh.field_d / this.field_l;
+          var5 = AccountRequestField.field_d / this.field_l;
           var6 = IconButtonMenuScreen.field_g / this.field_m;
           if (var6 > 0) {
             var7 = param0 % var6;
@@ -99,12 +99,12 @@ final class TileOperator extends TextureOperator {
           }
           var11 = 0;
           var7Lifetime1 = var11;
-          while (var11 < hh.field_d) {
+          while (var11 < AccountRequestField.field_d) {
             if (0 >= var5) {
               var10[var11] = var4[0];
             } else {
               var8 = var11 % var5;
-              var10[var11] = var4[var8 * hh.field_d / var5];
+              var10[var11] = var4[var8 * AccountRequestField.field_d / var5];
             }
             var11++;
           }
@@ -120,7 +120,7 @@ final class TileOperator extends TextureOperator {
 
     final static void a(FridgeCreature param0, byte param1) {
         int var2_int = 0;
-        if (AttackUpAllAnimation.e(param1 ^ 29881)) {
+        if (AttackUpAllAnimation.isAccountBackActionPending(param1 ^ 29881)) {
           return;
         }
         try {

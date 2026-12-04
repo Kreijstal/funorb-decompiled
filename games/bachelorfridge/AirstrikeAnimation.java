@@ -302,7 +302,7 @@ final class AirstrikeAnimation extends EventAnimation {
                   var5Lifetime1 = lda.a(-26181, param1, var4);
                 }
                 if (GzipDecompressor.field_f == 1) {
-                  var5Lifetime1 = via.a(param1, var4, -75);
+                  var5Lifetime1 = via.removeFriendByName(param1, var4, -75);
                 }
                 if (GzipDecompressor.field_f == 2) {
                   var5Lifetime1 = ip.a(var4, (byte) -80, param1);

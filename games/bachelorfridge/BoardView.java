@@ -1060,16 +1060,16 @@ final class BoardView {
             if (var13 < 0) {
               var13 = -var13;
             }
-            var13 = bd.field_i.field_p * (var13 - 128) >> 8;
+            var13 = AlternateUsernameCredentials.field_i.field_p * (var13 - 128) >> 8;
             var14 = var9.composeAndGetAnimatedSprite(param0 ^ 16465);
             if (var12 != 0) {
               var14.flipHorizontal();
             }
             var17 = ArrayWidgetContainer.a(this.field_k.field_b[93], 8533, var14, -60 + var13, 0);
-            var15 = bd.field_i;
-            bd.field_i = var17;
+            var15 = AlternateUsernameCredentials.field_i;
+            AlternateUsernameCredentials.field_i = var17;
             var9.drawCreatureSpriteForTransform(0, 2048, 2048, (byte) 123, false, 255, var5, var4_int);
-            bd.field_i = var15;
+            AlternateUsernameCredentials.field_i = var15;
           }
           var19Lifetime1 = (gca) (param1.field_n.beginForward((byte) 90));
           while (var19Lifetime1 != null) {
@@ -2320,7 +2320,7 @@ final class BoardView {
           for (var4 = 0; var4 < this.field_z; var4++) {
             var7 = this.getTileScreenPosition(var4, (byte) 52, var3);
             if (lf.field_c != 0 &&
-              this.field_p.isOpaqueAt(var7.field_c, var7.field_a, nfa.field_a, jc.field_r)) {
+              this.field_p.isOpaqueAt(var7.field_c, var7.field_a, nfa.field_a, QuickChatCategoryDefinition.field_r)) {
               this.field_s = var3;
               this.field_h = var4;
             }

@@ -16,7 +16,7 @@ final class SlowAllAnimation extends EventAnimation {
     }
 
     final static void a(byte param0, boolean param1) {
-        ut.field_m.a(param1, param0 + 1537025669);
+        ut.field_m.setValidationResponse(param1, param0 + 1537025669);
         if (param0 != -64) {
           SlowAllAnimation.e((byte) -127);
         }

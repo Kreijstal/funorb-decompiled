@@ -17,8 +17,8 @@ final class BattleResultsMenu extends GameMenuScreen {
         if (!um.a(true)) {
           ClearPendingPetAttackEffect.a(61);
         }
-        if (rga.field_a != null) {
-          var2 = rga.field_a;
+        if (EmailValidationError.field_a != null) {
+          var2 = EmailValidationError.field_a;
           for (var3 = 0; var2.length > var3; var3++) {
             var4 = var2[var3];
             if (var4 != null) {
@@ -171,9 +171,9 @@ final class BattleResultsMenu extends GameMenuScreen {
         var4 = BachelorFridge.field_y;
         var2 = param0;
         var3 = 0;
-        while (rga.field_a.length > var2) {
-          if (null != rga.field_a[var2]) {
-            rga.field_a[var2].field_f.drawCreature(false, false, 2048, 2048, 0, -115, 256, (640 - DraggableWidgetContainer.field_F * 80 >> 1) + (80 * var3 - 30), 250);
+        while (EmailValidationError.field_a.length > var2) {
+          if (null != EmailValidationError.field_a[var2]) {
+            EmailValidationError.field_a[var2].field_f.drawCreature(false, false, 2048, 2048, 0, -115, 256, (640 - DraggableWidgetContainer.field_F * 80 >> 1) + (80 * var3 - 30), 250);
             var3++;
           }
           var2++;
@@ -224,7 +224,7 @@ final class BattleResultsMenu extends GameMenuScreen {
         }
         InsanoSauceEvent.a(var2, 40, 16760896, true, 320, false);
         this.drawMatchAwardColumns(1);
-        if (null != rga.field_a) {
+        if (null != EmailValidationError.field_a) {
           this.drawResultCreaturePortraits(0);
         }
         this.drawEnabledMenuButtons(true);

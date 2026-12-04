@@ -197,7 +197,7 @@ final class ffa extends TileEffect {
         return null;
     }
 
-    final static void a(String param0, int param1) {
+    final static void queueAccountPageAction(String param0, int param1) {
         try {
           DropTargetWidgetContainer.field_D = param0;
           ep.a(param1, 8192);
@@ -220,7 +220,7 @@ final class ffa extends TileEffect {
         field_i = null;
         if (param0 != 22533) {
           String var2 = (String) null;
-          ffa.a((String) null, -3);
+          ffa.queueAccountPageAction((String) null, -3);
         }
     }
 

@@ -27,7 +27,7 @@ final class sha extends pu {
         }
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean isActivePrivateChatRecipient(byte param0, String param1) {
         RuntimeException var2 = null;
         CharSequence var3 = null;
         RuntimeException stackIn_14_0 = null;

@@ -55,7 +55,7 @@ final class CreatureDetailsPanel {
               var5 = fa.field_f;
             } else {
               if (ShoppingBagTutorialLesson.field_o.field_g != var4) {
-                var5 = jc.field_t;
+                var5 = QuickChatCategoryDefinition.field_t;
               } else {
                 var5 = nja.field_a;
               }
@@ -78,18 +78,18 @@ final class CreatureDetailsPanel {
                 }
                 var6 = stackIn_22_0;
               }
-              if (wba.field_a.length < SectorCacheStore.field_b.length) {
+              if (LoginPacketKind.field_a.length < SectorCacheStore.field_b.length) {
                 stackIn_26_0 = SectorCacheStore.field_b.length;
               } else {
-                stackIn_26_0 = wba.field_a.length;
+                stackIn_26_0 = LoginPacketKind.field_a.length;
               }
               var8 = stackIn_26_0;
               if (var3 >= var7 + 7 &&
                 var3 < var8 + 7 + var7) {
-                if (-var7 - 7 + var3 >= wba.field_a.length) {
+                if (-var7 - 7 + var3 >= LoginPacketKind.field_a.length) {
                   stackIn_32_0 = "";
                 } else {
-                  stackIn_32_0 = wba.field_a[-var7 - 7 + var3];
+                  stackIn_32_0 = LoginPacketKind.field_a[-var7 - 7 + var3];
                 }
                 var6 = stackIn_32_0;
               }

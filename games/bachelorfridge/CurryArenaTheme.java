@@ -180,14 +180,14 @@ final class CurryArenaTheme extends ArenaTheme {
         }
     }
 
-    final static jc findDefaultQuickChatCategory(int param0) {
+    final static QuickChatCategoryDefinition findDefaultQuickChatCategory(int param0) {
         int var1_int = 0;
-        jc var2 = null;
-        jc stackIn_6_0 = null;
+        QuickChatCategoryDefinition var2 = null;
+        QuickChatCategoryDefinition stackIn_6_0 = null;
         Throwable decompiledCaughtException = null;
         IllegalArgumentException var1 = null;
         if (param0 != 128) {
-          return (jc) null;
+          return (QuickChatCategoryDefinition) null;
         }
         try {
           var1_int = 0;

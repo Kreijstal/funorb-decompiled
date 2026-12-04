@@ -186,7 +186,7 @@ final class sa extends pu {
               var9 = stackIn_12_0;
               if (var17 == null) {
                 var8_ref_ema = new LobbyPlayerEntry(var18, var19, var3_long);
-                iga.field_c.a(var8_ref_ema, param0 + 98, var3_long);
+                LoginCredentials.field_c.a(var8_ref_ema, param0 + 98, var3_long);
               } else {
                 if (var9 != 0) {
                   var17.setNames(var18, param0 + 7, var19);
@@ -410,7 +410,7 @@ final class sa extends pu {
             var3_ref_emaLifetime1.unlinkSecondary(0);
             var3_ref_emaLifetime1 = (LobbyPlayerEntry) (bia.field_g.nextForward(0));
           }
-          var3_ref_emaLifetime2 = (LobbyPlayerEntry) (iga.field_c.b((byte) -73));
+          var3_ref_emaLifetime2 = (LobbyPlayerEntry) (LoginCredentials.field_c.b((byte) -73));
           while (var3_ref_emaLifetime2 != null) {
             if (var3_ref_emaLifetime2.field_wb ||
               var3_ref_emaLifetime2.field_Ob) {
@@ -421,7 +421,7 @@ final class sa extends pu {
               var3_ref_emaLifetime2.field_wb = false;
               BattleScreen.insertSortedSocialEntry((byte) 38, var3_ref_emaLifetime2);
             }
-            var3_ref_emaLifetime2 = (LobbyPlayerEntry) (iga.field_c.a(param0 - 25170));
+            var3_ref_emaLifetime2 = (LobbyPlayerEntry) (LoginCredentials.field_c.a(param0 - 25170));
           }
           if (var2 == 1 &&
             null != SnowAnimation.field_w) {

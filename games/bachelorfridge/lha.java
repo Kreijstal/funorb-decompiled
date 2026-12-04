@@ -57,13 +57,13 @@ final class lha {
               } else {
                 if (var2 != 4) {
                   if (5 == var2) {
-                    wba.field_e[1] = MusicTrack.load(oaa.field_b, "", "bf_new_battle3");
-                    stackIn_52_0 = (null == wba.field_e[1]) ? 0 : 1;
+                    LoginPacketKind.field_e[1] = MusicTrack.load(oaa.field_b, "", "bf_new_battle3");
+                    stackIn_52_0 = (null == LoginPacketKind.field_e[1]) ? 0 : 1;
                     var1Lifetime1 = stackIn_52_0;
                   } else {
                     if (var2 == 6) {
-                      wba.field_e[2] = MusicTrack.load(oaa.field_b, "", "bf_new_battle2");
-                      stackIn_56_0 = (wba.field_e[2] == null) ? 0 : 1;
+                      LoginPacketKind.field_e[2] = MusicTrack.load(oaa.field_b, "", "bf_new_battle2");
+                      stackIn_56_0 = (LoginPacketKind.field_e[2] == null) ? 0 : 1;
                       var1Lifetime1 = stackIn_56_0;
                     } else {
                       if (var2 == 7) {
@@ -92,15 +92,15 @@ final class lha {
                                       var1Lifetime1 = stackIn_88_0;
                                     } else {
                                       if (15 == var2) {
-                                        stackIn_92_0 = (!uf.field_c.prepareTrackSamples(db.field_a, wba.field_e[0], ai.field_d, (byte) 107, 22050)) ? 0 : 1;
+                                        stackIn_92_0 = (!uf.field_c.prepareTrackSamples(db.field_a, LoginPacketKind.field_e[0], ai.field_d, (byte) 107, 22050)) ? 0 : 1;
                                         var1Lifetime1 = stackIn_92_0;
                                       } else {
                                         if (var2 == 16) {
-                                          stackIn_96_0 = (!uf.field_c.prepareTrackSamples(db.field_a, wba.field_e[1], ai.field_d, (byte) -91, 22050)) ? 0 : 1;
+                                          stackIn_96_0 = (!uf.field_c.prepareTrackSamples(db.field_a, LoginPacketKind.field_e[1], ai.field_d, (byte) -91, 22050)) ? 0 : 1;
                                           var1Lifetime1 = stackIn_96_0;
                                         } else {
                                           if (17 == var2) {
-                                            stackIn_100_0 = (!uf.field_c.prepareTrackSamples(db.field_a, wba.field_e[2], ai.field_d, (byte) 116, 22050)) ? 0 : 1;
+                                            stackIn_100_0 = (!uf.field_c.prepareTrackSamples(db.field_a, LoginPacketKind.field_e[2], ai.field_d, (byte) 116, 22050)) ? 0 : 1;
                                             var1Lifetime1 = stackIn_100_0;
                                           } else {
                                             if (18 != var2) {
@@ -144,8 +144,8 @@ final class lha {
                     }
                   }
                 } else {
-                  wba.field_e[0] = MusicTrack.load(oaa.field_b, "", "bf_new_battle1");
-                  stackIn_48_0 = (wba.field_e[0] == null) ? 0 : 1;
+                  LoginPacketKind.field_e[0] = MusicTrack.load(oaa.field_b, "", "bf_new_battle1");
+                  stackIn_48_0 = (LoginPacketKind.field_e[0] == null) ? 0 : 1;
                   var1Lifetime1 = stackIn_48_0;
                 }
               }

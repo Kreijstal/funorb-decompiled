@@ -82,7 +82,7 @@ final class SpriteTileOperator extends SpriteSampleOperator {
           var5 = var13[1];
           var6 = var13[2];
           var7 = param1 % this.field_p * this.field_p;
-          for (var8 = 0; var8 < hh.field_d; var8++) {
+          for (var8 = 0; var8 < AccountRequestField.field_d; var8++) {
             var9 = this.field_n[var8 % this.field_o + var7];
             var6[var8] = dda.bitwiseAnd(4080, var9 << 4);
             var5[var8] = dda.bitwiseAnd(65280, var9) >> 4;

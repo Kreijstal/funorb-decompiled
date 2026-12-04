@@ -3,7 +3,7 @@
  */
 final class DisableAnimation extends EventAnimation {
     static Sprite field_v;
-    static wba field_x;
+    static LoginPacketKind field_x;
     private DisableEvent field_A;
     static Sprite field_y;
     static UiComponent field_z;
@@ -129,7 +129,7 @@ final class DisableAnimation extends EventAnimation {
             return null;
           }
           if (param2 >= -20) {
-            field_x = (wba) null;
+            field_x = (LoginPacketKind) null;
           }
           stackIn_6_0 = BacteriumFoodContactAnimation.c(22);
           return stackIn_6_0;
@@ -177,6 +177,6 @@ final class DisableAnimation extends EventAnimation {
     }
 
     static {
-        field_x = new wba(2);
+        field_x = new LoginPacketKind(2);
     }
 }

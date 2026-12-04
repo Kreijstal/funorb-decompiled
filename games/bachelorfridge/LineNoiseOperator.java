@@ -13,7 +13,7 @@ final class LineNoiseOperator extends TextureOperator {
     static String field_m;
     private int field_k;
 
-    final static void a(int param0, UiComponent param1, byte param2) {
+    final static void openChatFilterMenu(int param0, UiComponent param1, byte param2) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -411,7 +411,7 @@ final class LineNoiseOperator extends TextureOperator {
         var27 = BachelorFridge.field_y;
         if (param1 != 0) {
           var28 = (UiComponent) null;
-          LineNoiseOperator.a(90, (UiComponent) null, (byte) -84);
+          LineNoiseOperator.openChatFilterMenu(90, (UiComponent) null, (byte) -84);
         }
         var3 = this.field_j.getMonochromeRow(param0, -1);
         if (this.field_j.field_m) {
@@ -426,7 +426,7 @@ final class LineNoiseOperator extends TextureOperator {
             }
             var8 = stackIn_9_0;
             var8 = var8 >> 4 & 255;
-            var9 = DiveBomberAnimation.a(hh.field_d, var6, -2147483648);
+            var9 = DiveBomberAnimation.a(AccountRequestField.field_d, var6, -2147483648);
             var10 = DiveBomberAnimation.a(IconButtonMenuScreen.field_g, var6, param1 + -2147483648);
             var11 = var9 + (ResizableModalDialog.field_R[var8] * this.field_o >> 12);
             var12 = var10 + (this.field_o * BananarangAnimation.field_z[var8] >> 12);

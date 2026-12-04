@@ -30,7 +30,7 @@ final class TileEffectAnimation extends AnimationNode {
         return true;
     }
 
-    final static void a(int param0, int param1, iga param2, boolean param3, boolean param4) {
+    final static void a(int param0, int param1, LoginCredentials param2, boolean param3, boolean param4) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -51,7 +51,7 @@ final class TileEffectAnimation extends AnimationNode {
           ProxySocketConnector.field_g.writeInt(ImageProducerRasterBuffer.field_i[3], -1615464796);
           qja.b(param1 ^ 24, ProxySocketConnector.field_g);
           ProxySocketConnector.field_g.writeShort(param0, -125);
-          param2.a(ProxySocketConnector.field_g, false);
+          param2.writeCredentials(ProxySocketConnector.field_g, false);
           StandardContentDialog.field_fb.position = 0;
           if (!param4) {
             StandardContentDialog.field_fb.writeByte(16, 0);

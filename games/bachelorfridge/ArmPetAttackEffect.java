@@ -60,7 +60,7 @@ final class ArmPetAttackEffect extends EventEffect {
     }
 
     final static void a(byte param0, int param1) {
-        ala.a(param0 + 26161, wba.field_e[param1]);
+        ala.a(param0 + 26161, LoginPacketKind.field_e[param1]);
         if (param0 != 58) {
           ArmPetAttackEffect.a((byte) 17, -16);
         }

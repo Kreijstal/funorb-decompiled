@@ -5,7 +5,7 @@ import java.util.*;
 
 final class uaa extends TileEffect {
     private BattleCreature field_j;
-    static iga field_f;
+    static LoginCredentials field_f;
     static UiComponent field_i;
     private IntrusiveDeque field_h;
     private DamageTileEffect field_g;
@@ -116,7 +116,7 @@ final class uaa extends TileEffect {
 
     final void drawTileEffectUnderlay(int param0, int param1, int param2) {
         if (param1 != 0) {
-          field_f = (iga) null;
+          field_f = (LoginCredentials) null;
         }
     }
 
@@ -175,10 +175,10 @@ final class uaa extends TileEffect {
         IntrusiveNode.field_a = new UiComponent("checkout", BacteriumBubbleAnimation.field_p, 444, 324, 167, 38, "");
         CrossedSineBandsOperator.field_l = new UiComponent("back", BacteriumBubbleAnimation.field_p, 440, 428, 177, 28, "");
         EffectBatch.field_l = new UiComponent("up", BacteriumBubbleAnimation.field_p, 440, 137, 140, 16, "");
-        hk.field_c = new UiComponent("down", BacteriumBubbleAnimation.field_p, 440, 328, 140, 16, "");
+        LoginIdentifierType.field_c = new UiComponent("down", BacteriumBubbleAnimation.field_p, 440, 328, 140, 16, "");
         DiskCacheRequest.field_s = new UiComponent[8];
         mg.field_l = new UiComponent("bakery", BacteriumBubbleAnimation.field_p, 14, 90, 73, 34, "Bakery");
-        qba.field_l = new UiComponent("meat", BacteriumBubbleAnimation.field_p, 91, 90, 73, 34, "Meat");
+        LocalizedTextResources.field_l = new UiComponent("meat", BacteriumBubbleAnimation.field_p, 91, 90, 73, 34, "Meat");
         dt.field_b = new UiComponent("fish", BacteriumBubbleAnimation.field_p, 168, 90, 73, 34, "Fish");
         ClamsEvent.field_u = new UiComponent("dairy", BacteriumBubbleAnimation.field_p, 245, 90, 73, 34, "Dairy");
         sea.field_k = new UiComponent("fruitnveg", BacteriumBubbleAnimation.field_p, 322, 90, 73, 34, "Fruit & Veg");
@@ -191,7 +191,7 @@ final class uaa extends TileEffect {
         DiskCacheRequest.field_s[6] = StampedeSpecial.field_q;
         DiskCacheRequest.field_s[7] = rfa.field_b;
         DiskCacheRequest.field_s[2] = dt.field_b;
-        DiskCacheRequest.field_s[1] = qba.field_l;
+        DiskCacheRequest.field_s[1] = LocalizedTextResources.field_l;
         DiskCacheRequest.field_s[5] = CreatureProfileDialog.field_h;
     }
 

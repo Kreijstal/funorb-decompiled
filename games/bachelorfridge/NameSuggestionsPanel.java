@@ -56,7 +56,7 @@ final class NameSuggestionsPanel extends WidgetContainer implements WidgetAction
 
     final static void d(byte param0) {
         String var2 = (String) null;
-        rt.a("", (String) null, 9);
+        rt.replaceLoginPanel("", (String) null, 9);
         if (param0 >= -10) {
           field_H = true;
         }

@@ -110,7 +110,7 @@ final class HailAnimation extends EventAnimation {
 
     final static void a(it param0, FridgeCreature param1, int param2) {
         int var3_int = 0;
-        if (AttackUpAllAnimation.e(-29919)) {
+        if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return;
         }
         try {

@@ -108,7 +108,7 @@ abstract class bf extends IntrusiveNode {
           var5.field_a.a(var6_ref_String, true, 5);
           var5Lifetime1 = NetworkGameClient.field_u;
           var6 = nfa.field_a;
-          var7 = jc.field_r;
+          var7 = QuickChatCategoryDefinition.field_r;
           var5Lifetime1.field_a.a(0, false, var6, 0, var7);
         }
         FridgeControlsTutorialLesson.a(param1, param0, -115);

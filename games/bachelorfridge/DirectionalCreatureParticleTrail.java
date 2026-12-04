@@ -160,8 +160,8 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
               var4_ref = "[" + lga.substituteIndexedPlaceholders(true, new String[]{param0.field_k}, HomingMissileSpecial.field_r) + "] ";
             }
             if (4 == param0.field_p &&
-              jc.field_n != null) {
-              var4_ref = "[" + jc.field_n + "] ";
+              QuickChatCategoryDefinition.field_n != null) {
+              var4_ref = "[" + QuickChatCategoryDefinition.field_n + "] ";
             }
             if (param0.field_p == 3) {
               var4_ref = "[#" + param0.field_k + "] ";

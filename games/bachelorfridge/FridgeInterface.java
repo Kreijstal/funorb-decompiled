@@ -737,7 +737,7 @@ final class FridgeInterface {
           this.field_q = null;
           TeleportAnimation.e(-122);
           CranberryAnimation.e((byte) 90);
-          if (AttackUpAllAnimation.e(-29919)) {
+          if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
             if (!CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
               lg.a(true, 0, param0);
             } else {

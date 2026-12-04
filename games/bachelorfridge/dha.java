@@ -9,10 +9,10 @@ final class dha {
     static String field_d;
     int field_c;
 
-    final static int a(int param0, byte param1, String param2, boolean param3, String param4, int param5, String param6) {
-        hh var7 = null;
+    final static int pollAccountCreation(int param0, byte param1, String param2, boolean param3, String param4, int param5, String param6) {
+        AccountRequestField var7 = null;
         RuntimeException var7_ref = null;
-        hh var8 = null;
+        AccountRequestField var8 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
         RuntimeException stackIn_7_0 = null;
@@ -24,8 +24,8 @@ final class dha {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var7 = new hh(param2);
-          var8 = new hh(param4);
+          var7 = new AccountRequestField(param2);
+          var8 = new AccountRequestField(param4);
           if (param1 == 53) {
             stackIn_4_0 = DamageEffect.a(-15, param5, param0, var7, param6, param3, var8);
             return stackIn_4_0;

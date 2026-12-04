@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jc extends DualLinkNode {
+final class QuickChatCategoryDefinition extends DualLinkNode {
     static String field_n;
     boolean field_w;
     String field_s;
@@ -13,7 +13,7 @@ final class jc extends DualLinkNode {
     char[] field_p;
     char[] field_o;
 
-    private final void a(PacketBuffer param0, int param1, int param2) {
+    private final void decodeCategoryField(PacketBuffer param0, int param1, int param2) {
         char[] stackIn_13_0 = null;
         int stackIn_13_1 = 0;
         int stackIn_14_2 = 0;
@@ -93,7 +93,7 @@ final class jc extends DualLinkNode {
         }
     }
 
-    final void a(PacketBuffer param0, boolean param1) {
+    final void decodeQuickChatCategory(PacketBuffer param0, boolean param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_8_0 = null;
@@ -106,13 +106,13 @@ final class jc extends DualLinkNode {
           while (true) {
             var3_int = param0.readUnsignedByte(16711935);
             if (var3_int != 0) {
-              this.a(param0, var3_int, -3);
+              this.decodeCategoryField(param0, var3_int, -3);
               continue;
             }
             break;
           }
           if (param1) {
-            jc.releaseStatics(91);
+            QuickChatCategoryDefinition.releaseStatics(91);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -171,14 +171,14 @@ final class jc extends DualLinkNode {
         }
     }
 
-    final static boolean f(int param0) {
+    final static boolean getAccountCreationCheckboxValue(int param0) {
         if (param0 != -24457) {
           field_n = (String) null;
         }
         return ColorFillOperator.field_k;
     }
 
-    final void d(byte param0) {
+    final void markGlobalCategoryEntries(byte param0) {
         int var4 = 0;
         int var2 = 0;
         int var3 = BachelorFridge.field_y;
@@ -203,12 +203,12 @@ final class jc extends DualLinkNode {
 
     public static void releaseStatics(int param0) {
         if (param0 < 91) {
-          jc.releaseStatics(5);
+          QuickChatCategoryDefinition.releaseStatics(5);
         }
         field_n = null;
     }
 
-    jc() {
+    QuickChatCategoryDefinition() {
         this.field_w = false;
     }
 

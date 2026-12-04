@@ -12,7 +12,7 @@ final class ut extends CreatureOverlayEffect {
     static UiComponent field_q;
     private IntrusiveDeque field_n;
     static int field_l;
-    static n field_m;
+    static AccountNameValidation field_m;
     private int field_p;
 
     final static void d(int param0) {

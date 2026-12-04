@@ -57,13 +57,13 @@ final class lr extends IntrusiveNode {
         }
         if (ArchiveProceduralTextureProvider.field_e &&
           SnowAnimation.field_w.field_Pb <= SnowAnimation.field_w.field_Rb) {
-          qba.field_m.field_wb.field_Z = oia.field_i;
+          LocalizedTextResources.field_m.field_wb.field_Z = oia.field_i;
           tv.field_o.field_u = false;
-          MouseInputHandler.a((byte) -126, qba.field_m.field_vb);
+          MouseInputHandler.a((byte) -126, LocalizedTextResources.field_m.field_vb);
         } else {
-          qba.field_m.field_wb.field_Z = null;
+          LocalizedTextResources.field_m.field_wb.field_Z = null;
           tv.field_o.field_u = true;
-          CreatureSpriteParticleEmitter.a(qba.field_m, param4, 0, param8, param1);
+          CreatureSpriteParticleEmitter.a(LocalizedTextResources.field_m, param4, 0, param8, param1);
         }
         GasCloudAnimation.a(param7, param8, -6, param1, param2, param4, param3);
         CreatureSpriteParticleEmitter.a(SnowEvent.field_q, param4, 0, param8, param1);

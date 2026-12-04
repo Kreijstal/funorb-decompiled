@@ -653,12 +653,12 @@ class UiComponent extends UiNode {
           lf.field_c != 0 &&
           SoftwareRasterizer.field_f <= nfa.field_a &&
           SoftwareRasterizer.field_h > nfa.field_a &&
-          jc.field_r >= SoftwareRasterizer.field_j &&
-          jc.field_r < SoftwareRasterizer.field_k) {
+          QuickChatCategoryDefinition.field_r >= SoftwareRasterizer.field_j &&
+          QuickChatCategoryDefinition.field_r < SoftwareRasterizer.field_k) {
           var12 = 1;
           this.field_ib = lf.field_c;
           this.field_R = lf.field_c;
-          this.field_S = -this.field_M + jc.field_r;
+          this.field_S = -this.field_M + QuickChatCategoryDefinition.field_r;
           this.field_nb = nfa.field_a - this.field_D;
         } else {
           this.field_R = 0;

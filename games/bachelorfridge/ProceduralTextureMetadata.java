@@ -21,7 +21,7 @@ final class ProceduralTextureMetadata {
         field_c = (int[][]) null;
     }
 
-    final static void a(boolean param0) {
+    final static void openAccountLoginDialog(boolean param0) {
         InsanoSauceSpecial.c(false);
         ImageProducerRasterBuffer.field_j = param0 ? true : false;
         CreaturePartTransform.field_i = true;

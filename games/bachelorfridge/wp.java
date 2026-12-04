@@ -602,7 +602,7 @@ final class wp extends tga {
                     var21 = LoginPanel.field_N;
                   }
                 } else {
-                  var21 = hk.field_a;
+                  var21 = LoginIdentifierType.field_a;
                 }
                 if (var4_int != 0 &&
                   !ShieldSpecial.field_q) {

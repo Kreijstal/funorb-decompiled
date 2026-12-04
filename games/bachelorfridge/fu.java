@@ -24,7 +24,7 @@ final class fu extends AnimationNode {
         }
     }
 
-    final static void d(int param0) {
+    final static void clearChatHistory(int param0) {
         int var1_int = 0;
         int var2 = BachelorFridge.field_y;
         try {
@@ -43,7 +43,7 @@ final class fu extends AnimationNode {
 
     private final void e(byte param0) {
         if (param0 != -77) {
-          fu.d(83);
+          fu.clearChatHistory(83);
         }
     }
 

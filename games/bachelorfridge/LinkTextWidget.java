@@ -1239,35 +1239,35 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,0", (byte) 80);
                 if (var2 != null) {
-                  rga.field_b[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  EmailValidationError.field_b[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,1", (byte) 78);
                 if (var2 != null) {
-                  rga.field_b[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  EmailValidationError.field_b[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,2", (byte) 114);
                 if (null != var2) {
-                  rga.field_b[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  EmailValidationError.field_b[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,3", (byte) 88);
                 if (null != var2) {
-                  rga.field_b[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  EmailValidationError.field_b[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,4", (byte) 104);
                 if (var2 != null) {
-                  rga.field_b[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  EmailValidationError.field_b[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,5", (byte) 93);
                 if (null != var2) {
-                  rga.field_b[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  EmailValidationError.field_b[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,6", (byte) 115);
                 if (var2 != null) {
-                  rga.field_b[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  EmailValidationError.field_b[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("FOOD_CATEGORIES,7", (byte) 95);
                 if (var2 != null) {
-                  rga.field_b[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  EmailValidationError.field_b[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("MOVEMENT_TYPES,0", (byte) 121);
                 if (null != var2) {
@@ -2204,7 +2204,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("TUT_MOVEMENT", (byte) 119);
                 if (null != var2) {
-                  n.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  AccountNameValidation.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("TUT_SIMULTANEOUS_TURNS", (byte) 90);
                 if (var2 != null) {

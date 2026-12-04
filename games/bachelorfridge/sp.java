@@ -36,7 +36,7 @@ final class sp extends pu {
         }
     }
 
-    final static int a(hh param0, boolean param1, hh param2) {
+    final static int pollAccountIdentifierValidation(AccountRequestField param0, boolean param1, AccountRequestField param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;
@@ -94,7 +94,7 @@ final class sp extends pu {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
-        hh var5 = null;
+        AccountRequestField var5 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -115,8 +115,8 @@ final class sp extends pu {
             }
           }
           if (param1 != -7) {
-            var5 = (hh) null;
-            sp.a((hh) null, false, (hh) null);
+            var5 = (AccountRequestField) null;
+            sp.pollAccountIdentifierValidation((AccountRequestField) null, false, (AccountRequestField) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

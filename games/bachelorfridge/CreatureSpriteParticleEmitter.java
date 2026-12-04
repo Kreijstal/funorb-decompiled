@@ -174,7 +174,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
             var19 = 0;
             var32 = var12.field_Nb;
             var21 = 72;
-            if (param0 == qba.field_m) {
+            if (param0 == LocalizedTextResources.field_m) {
               var21 += 42;
             }
             var33 = BitmapFont.truncateWithEllipsis(var12.field_Ib.field_jb, var32, var21);
@@ -301,7 +301,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                 if (var12.field_Db.field_R != 0) {
                   BuffVendorAnimation.a(var12.field_Eb, param1, 2);
                 } else {
-                  rda.a((byte) -104, 0, 0, param0, jc.field_r, var12, nfa.field_a);
+                  rda.a((byte) -104, 0, 0, param0, QuickChatCategoryDefinition.field_r, var12, nfa.field_a);
                 }
               } else {
                 bia.a((byte) 90, var12.field_Eb, param1);

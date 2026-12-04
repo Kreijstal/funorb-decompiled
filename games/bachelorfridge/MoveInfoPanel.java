@@ -165,7 +165,7 @@ final class MoveInfoPanel {
           var2 = (PacketBuffer) null;
           MoveInfoPanel.decodeBattleCreature((BattleState) null, 101, (PacketBuffer) null);
         }
-        stackIn_7_0 = (AttackUpAllAnimation.e(-29919)) || !(ProxySocketConnector.field_f > 0);
+        stackIn_7_0 = (AttackUpAllAnimation.isAccountBackActionPending(-29919)) || !(ProxySocketConnector.field_f > 0);
         return stackIn_7_0;
     }
 
@@ -601,7 +601,7 @@ final class MoveInfoPanel {
     final static void setListEntryColors(int param0, int param1, int param2, int param3) {
         nja.field_a = param2;
         fa.field_f = param1;
-        jc.field_t = param0;
+        QuickChatCategoryDefinition.field_t = param0;
         if (param3 < 106) {
           field_e = (UiComponent) null;
         }
@@ -918,7 +918,7 @@ final class MoveInfoPanel {
         if (var10 == 0) {
           stackIn_53_1 = AlphaWidgetContainer.field_D[var9];
         } else {
-          stackIn_53_1 = hh.field_b[var9];
+          stackIn_53_1 = AccountRequestField.field_b[var9];
         }
         stackIn_52_0.field_v = stackIn_53_1;
         this.field_g[param5].field_kb = DirectionalCreatureSpriteReveal.field_k[param2 - 1][param5][0];

@@ -90,8 +90,8 @@ final class FridgeCreature extends IntrusiveNode {
     }
 
     final boolean containsScreenPoint(int param0, byte param1, int param2) {
-        if (param2 > 12 + this.field_n && param2 < this.field_n - (-12 - (bd.field_i.field_q >> 2)) && param0 > 10 + (-38 + this.field_k) &&
-          !(param0 >= -38 + this.field_k - (-10 - (bd.field_i.field_p >> 2)))) {
+        if (param2 > 12 + this.field_n && param2 < this.field_n - (-12 - (AlternateUsernameCredentials.field_i.field_q >> 2)) && param0 > 10 + (-38 + this.field_k) &&
+          !(param0 >= -38 + this.field_k - (-10 - (AlternateUsernameCredentials.field_i.field_p >> 2)))) {
           return true;
         }
         if (param1 <= 115) {

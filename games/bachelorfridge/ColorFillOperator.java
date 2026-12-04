@@ -63,7 +63,7 @@ final class ColorFillOperator extends TextureOperator {
           var4 = var9[0];
           var5 = var9[1];
           var6 = var9[2];
-          for (var7 = 0; var7 < hh.field_d; var7++) {
+          for (var7 = 0; var7 < AccountRequestField.field_d; var7++) {
             var4[var7] = this.field_l;
             var5[var7] = this.field_n;
             var6[var7] = this.field_m;

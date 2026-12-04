@@ -53,7 +53,7 @@ final class InvincibleAnimation extends EventAnimation {
           }
           return;
         }
-        InvincibleAnimation.g((byte) -55);
+        InvincibleAnimation.hasActiveChatOverlay((byte) -55);
         var6 = this.field_x.creature.resolveCreature(79, this.screen.field_h);
         if (var6.isDown(-82)) {
           return;
@@ -70,7 +70,7 @@ final class InvincibleAnimation extends EventAnimation {
         return;
     }
 
-    final static boolean g(byte param0) {
+    final static boolean hasActiveChatOverlay(byte param0) {
         int var1 = -88 % ((0 - param0) / 39);
         if (NetworkGameClient.field_u != null) {
           return true;

@@ -46,7 +46,7 @@ final class WrappedAngleInterpolator {
             stackIn_5_0 = (PalettedBitmapFont) null;
             return stackIn_5_0;
           }
-          var2 = new PalettedBitmapFont(param0, fl.field_j, AirstrikeAnimation.field_D, ArrayWidgetContainer.field_A, InsanoSauceSpecial.field_s, hk.field_f, BananarangAnimation.field_P);
+          var2 = new PalettedBitmapFont(param0, fl.field_j, AirstrikeAnimation.field_D, ArrayWidgetContainer.field_A, InsanoSauceSpecial.field_s, LoginIdentifierType.field_f, BananarangAnimation.field_P);
           al.releaseStatics(-18073);
           stackIn_7_0 = var2;
           return stackIn_7_0;

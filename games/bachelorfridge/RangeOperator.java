@@ -34,7 +34,7 @@ final class RangeOperator extends TextureOperator {
           var8 = var20[0];
           var9 = var20[1];
           var10 = var20[2];
-          for (var11 = 0; hh.field_d > var11; var11++) {
+          for (var11 = 0; AccountRequestField.field_d > var11; var11++) {
             var8[var11] = (this.field_n * var29[var11] >> 12) + this.field_o;
             var9[var11] = this.field_o + (this.field_n * var30[var11] >> 12);
             var10[var11] = this.field_o + (var31[var11] * this.field_n >> 12);
@@ -117,7 +117,7 @@ final class RangeOperator extends TextureOperator {
         int[] var3 = var7;
         if (this.field_j.field_m) {
           var4 = this.getInputMonochromeRow(0, param0, (byte) 122);
-          for (var5 = 0; var5 < hh.field_d; var5++) {
+          for (var5 = 0; var5 < AccountRequestField.field_d; var5++) {
             var7[var5] = (var4[var5] * this.field_n >> 12) + this.field_o;
           }
         }

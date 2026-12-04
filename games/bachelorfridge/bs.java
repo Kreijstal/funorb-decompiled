@@ -5,7 +5,7 @@ final class bs extends IntrusiveNode {
     long field_f;
     int field_i;
     byte[] field_h;
-    static wba field_g;
+    static LoginPacketKind field_g;
     static String field_j;
     static int field_k;
 
@@ -133,7 +133,7 @@ final class bs extends IntrusiveNode {
     }
 
     static {
-        field_g = new wba(3);
+        field_g = new LoginPacketKind(3);
         field_j = "Name";
         field_k = 256;
     }

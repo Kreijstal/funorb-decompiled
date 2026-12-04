@@ -5,7 +5,7 @@ final class Crc32Table {
     static du field_b;
     static int[] lookupTable;
     static String field_c;
-    static qia field_a;
+    static GameConnectionPhase field_a;
 
     final static void a(int param0, byte param1) {
         if (!AccountRequestState.field_a) {
@@ -21,7 +21,7 @@ final class Crc32Table {
         lookupTable = null;
         field_a = null;
         if (param0) {
-          field_a = (qia) null;
+          field_a = (GameConnectionPhase) null;
         }
     }
 
@@ -43,6 +43,6 @@ final class Crc32Table {
           }
           lookupTable[var1] = var0;
         }
-        field_a = new qia();
+        field_a = new GameConnectionPhase();
     }
 }

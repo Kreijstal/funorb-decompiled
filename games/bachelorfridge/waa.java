@@ -13,7 +13,7 @@ final class waa {
           if (StopFloodEffect.field_j == ReportAbusePanel.field_G) {
             return BagpipeAnimation.field_w;
           }
-          if (ut.field_m.a(!param0 ? true : false)) {
+          if (ut.field_m.hasValidationResponse(!param0 ? true : false)) {
             return IncomingSpecial.field_p;
           }
           return BagpipeAnimation.field_w;
@@ -24,7 +24,7 @@ final class waa {
         if (StopFloodEffect.field_j == ReportAbusePanel.field_G) {
           return BagpipeAnimation.field_w;
         }
-        if (ut.field_m.a(!param0 ? true : false)) {
+        if (ut.field_m.hasValidationResponse(!param0 ? true : false)) {
           return IncomingSpecial.field_p;
         }
         return BagpipeAnimation.field_w;

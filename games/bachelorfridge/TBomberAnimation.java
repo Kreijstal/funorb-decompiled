@@ -87,7 +87,7 @@ final class TBomberAnimation extends EventAnimation {
           }
           var2_int = param1.readUnsignedByte(16711935);
           if (1 == var2_int) {
-            stackIn_4_0 = n.a(param1, -127);
+            stackIn_4_0 = AccountNameValidation.a(param1, -127);
             return stackIn_4_0;
           }
           if (var2_int == 2) {

@@ -56,7 +56,7 @@ final class StampedeAnimation extends EventAnimation {
           fr.field_q = pi.a(param1, -8845, "commonui", "validation");
           oc.field_l = (BitmapFont) ((Object) InvertOperator.a(param3, (byte) 113, param1, "arezzo12", "commonui"));
           jca.field_a = (BitmapFont) ((Object) InvertOperator.a(param3, (byte) 113, param1, "arezzo14", "commonui"));
-          qia.field_a = (BitmapFont) ((Object) InvertOperator.a(param3, (byte) 113, param1, "arezzo14bold", "commonui"));
+          GameConnectionPhase.field_a = (BitmapFont) ((Object) InvertOperator.a(param3, (byte) 113, param1, "arezzo14bold", "commonui"));
           var17 = new Sprite(param0.getFileByName((byte) 123, "", "button.gif"), (java.awt.Component) ((Object) TBomberAnimation.field_y));
           BagpipeSpecial.a(param1, -1, "commonui", "dropdown");
           var5 = RageSpecial.a(29611, "commonui", "screen_options", param1);

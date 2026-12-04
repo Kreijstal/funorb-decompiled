@@ -112,12 +112,12 @@ final class StripeOperator extends TextureOperator {
               }
               break;
             }
-            ArrayOperations.fillInts(var13, 0, hh.field_d, var5);
+            ArrayOperations.fillInts(var13, 0, AccountRequestField.field_d, var5);
             decompiledFrameRemainder0 = false;
           }
           else {
             var5Lifetime1 = 0;
-            while (!(var5Lifetime1 >= hh.field_d)) {
+            while (!(var5Lifetime1 >= AccountRequestField.field_d)) {
               var6Lifetime1 = 0;
               var7 = 0;
               var8 = MaskBlendOperator.field_k[var5Lifetime1];

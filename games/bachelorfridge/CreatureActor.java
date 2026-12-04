@@ -23,7 +23,7 @@ final class CreatureActor extends IntrusiveNode {
         gca var2 = (gca) (this.field_n.beginForward((byte) 90));
         if (param0 != -121) {
           UiComponent var4 = (UiComponent) null;
-          CreatureActor.a((UiComponent) null, (jc) null, (UiComponent) null, (UiComponent) null, false);
+          CreatureActor.buildQuickChatCategoryMenu((UiComponent) null, (QuickChatCategoryDefinition) null, (UiComponent) null, (UiComponent) null, false);
         }
         while (var2 != null) {
           if (var2 instanceof c) {
@@ -84,7 +84,7 @@ final class CreatureActor extends IntrusiveNode {
         return false;
     }
 
-    final static QuickChatMenu a(UiComponent param0, jc param1, UiComponent param2, UiComponent param3, boolean param4) {
+    final static QuickChatMenu buildQuickChatCategoryMenu(UiComponent param0, QuickChatCategoryDefinition param1, UiComponent param2, UiComponent param3, boolean param4) {
         int var14 = 0;
         Object stackIn_3_0 = null;
         int stackIn_7_0 = 0;
@@ -109,7 +109,7 @@ final class CreatureActor extends IntrusiveNode {
         int[] var10 = null;
         QuickChatMenu[] var11 = null;
         int var12 = 0;
-        jc var13_ref_jc = null;
+        QuickChatCategoryDefinition var13_ref_jc = null;
         int var13 = 0;
         int var15 = 0;
         pda var16 = null;
@@ -154,7 +154,7 @@ final class CreatureActor extends IntrusiveNode {
               var13_ref_jc = bga.field_l.getQuickChatCategory((byte) 105, param1.field_u[var12]);
               var8[var12] = var13_ref_jc.field_s;
               var9[var12] = param1.field_p[var12];
-              var11[var12] = CreatureActor.a(param0, var13_ref_jc, param2, param3, false);
+              var11[var12] = CreatureActor.buildQuickChatCategoryMenu(param0, var13_ref_jc, param2, param3, false);
             }
           }
           if (null != param1.field_q) {

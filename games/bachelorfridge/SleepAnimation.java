@@ -76,16 +76,16 @@ final class SleepAnimation extends EventAnimation {
         return true;
     }
 
-    final static hk readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
+    final static LoginIdentifierType readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
-        hk[] var3 = null;
-        hk var5 = null;
+        LoginIdentifierType[] var3 = null;
+        LoginIdentifierType var5 = null;
         int var6 = 0;
-        hk stackIn_6_0 = null;
-        hk stackIn_12_0 = null;
-        hk stackIn_15_0 = null;
+        LoginIdentifierType stackIn_6_0 = null;
+        LoginIdentifierType stackIn_12_0 = null;
+        LoginIdentifierType stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -100,10 +100,10 @@ final class SleepAnimation extends EventAnimation {
             stackIn_6_0 = ImageProducerRasterBuffer.field_k;
             return stackIn_6_0;
           }
-          var3 = AttackUpAllSpecial.c((byte) -67);
+          var3 = AttackUpAllSpecial.listLoginIdentifierTypes((byte) -67);
           for (var4 = 0; var4 < var3.length; var4++) {
             var5 = var3[var4];
-            if (var5.a(var2, 91)) {
+            if (var5.matchesLoginIdentifierType(var2, 91)) {
               stackIn_12_0 = var5;
               return stackIn_12_0;
             }

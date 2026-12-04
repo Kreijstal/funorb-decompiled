@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class iga {
+abstract class LoginCredentials {
     static ResourceArchive field_d;
     static DualLinkNodeHashTable field_c;
     static String field_b;
@@ -18,9 +18,9 @@ abstract class iga {
         field_a = null;
     }
 
-    abstract wba a(byte param0);
+    abstract LoginPacketKind getLoginPacketKind(byte param0);
 
-    abstract void a(PacketBuffer param0, boolean param1);
+    abstract void writeCredentials(PacketBuffer param0, boolean param1);
 
     static {
         field_z = "iga.E(";

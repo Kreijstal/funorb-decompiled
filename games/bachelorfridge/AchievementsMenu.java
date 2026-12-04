@@ -328,7 +328,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
         this.field_p = this.findAchievementAtPoint((byte) -117, CreatureProfileDialog.field_p, gd.field_m);
         if (1 == lf.field_c) {
           ol.a(AirstrikeSpecial.field_r[0], true);
-          var2 = this.findAchievementAtPoint((byte) -123, nfa.field_a, jc.field_r);
+          var2 = this.findAchievementAtPoint((byte) -123, nfa.field_a, QuickChatCategoryDefinition.field_r);
           if (this.field_t == var2) {
             this.field_t = -1;
           } else {
@@ -418,7 +418,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
     }
 
     final boolean isMenuButtonEnabled(int param0, int param1) {
-        if (!AttackUpAllAnimation.e(-29919)) {
+        if (!AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return param0 != 0 ? true : false;
         }
         if (param1 != 19950) {

@@ -99,7 +99,7 @@ final class DiveBomberAnimation extends EventAnimation {
         }
     }
 
-    final static hh e(int param0) {
+    final static AccountRequestField e(int param0) {
         if (param0 <= 44) {
           field_x = 70;
         }
@@ -108,7 +108,7 @@ final class DiveBomberAnimation extends EventAnimation {
           !(var1.indexOf('@') < 0)) {
           var1 = "";
         }
-        return new hh(waa.a(true), SleepAnimation.e(1071140296));
+        return new AccountRequestField(waa.a(true), SleepAnimation.e(1071140296));
     }
 
     final static void b(boolean param0) {

@@ -42,7 +42,7 @@ final class BevelOperator extends TextureOperator {
           return var9;
         }
         var4 = tj.field_f[param0];
-        for (var5 = 0; hh.field_d > var5; var5++) {
+        for (var5 = 0; AccountRequestField.field_d > var5; var5++) {
           var6 = MaskBlendOperator.field_k[var5];
           if (this.field_n < var6 &&
             -this.field_n + 4096 > var6 &&

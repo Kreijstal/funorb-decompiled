@@ -68,13 +68,13 @@ final class TermsPanel extends WidgetContainer implements TextHotspotListener, W
         var6 = BachelorFridge.field_y;
         try {
           if (param0 == 0) {
-            ffa.a("terms.ws", 12);
+            ffa.queueAccountPageAction("terms.ws", 12);
           } else {
             if (param0 == 1) {
-              ffa.a("privacy.ws", 12);
+              ffa.queueAccountPageAction("privacy.ws", 12);
             } else {
               if (2 == param0) {
-                ffa.a("conduct.ws", 12);
+                ffa.queueAccountPageAction("conduct.ws", 12);
               }
             }
           }

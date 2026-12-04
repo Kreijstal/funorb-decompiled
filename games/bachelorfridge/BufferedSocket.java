@@ -127,7 +127,7 @@ final class BufferedSocket implements Runnable {
         CharSequence var6 = null;
         try {
           gk.field_d = 2;
-          bd.field_k = param0;
+          AlternateUsernameCredentials.field_k = param0;
           var6 = (CharSequence) ((Object) param0);
           MoveEvent.field_s = HomingMissileSpecial.a(0, var6);
           IntrusiveDeque.field_a = param2;

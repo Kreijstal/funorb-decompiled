@@ -114,15 +114,15 @@ final class RandomBrickOperator extends TextureOperator {
           var11 = 1;
           var12 = 0;
           var13 = 0;
-          var14 = this.field_n * hh.field_d >> 12;
-          var15 = hh.field_d * this.field_p >> 12;
+          var14 = this.field_n * AccountRequestField.field_d >> 12;
+          var15 = AccountRequestField.field_d * this.field_p >> 12;
           var16 = this.field_m * IconButtonMenuScreen.field_g >> 12;
           var17 = this.field_k * IconButtonMenuScreen.field_g >> 12;
           if (var17 <= 1) {
             return var47[param0];
           }
-          this.field_q = hh.field_d / 8 * this.field_t >> 12;
-          var18 = hh.field_d / var14 + 1;
+          this.field_q = AccountRequestField.field_d / 8 * this.field_t >> 12;
+          var18 = AccountRequestField.field_d / var14 + 1;
           var19 = new int[var18][3];
           var48 = new int[var18][3];
           var20 = var48;
@@ -131,9 +131,9 @@ final class RandomBrickOperator extends TextureOperator {
             var23 = DiveBomberAnimation.a(-var14 + var15, var21, -2147483648) + var14;
             var24 = DiveBomberAnimation.a(-var16 + var17, var21, -2147483648) + var16;
             var25 = var8 + var23;
-            if (hh.field_d < var25) {
-              var23 = -var8 + hh.field_d;
-              var25 = hh.field_d;
+            if (AccountRequestField.field_d < var25) {
+              var23 = -var8 + AccountRequestField.field_d;
+              var25 = AccountRequestField.field_d;
             }
             regionExit1: {
               if (var11 == 0) {
@@ -142,10 +142,10 @@ final class RandomBrickOperator extends TextureOperator {
                 var28 = 0;
                 var29_int = var25 + var5;
                 if (var29_int < 0) {
-                  var29_int = var29_int + hh.field_d;
+                  var29_int = var29_int + AccountRequestField.field_d;
                 }
-                if (hh.field_d < var29_int) {
-                  var29_int = var29_int - hh.field_d;
+                if (AccountRequestField.field_d < var29_int) {
+                  var29_int = var29_int - AccountRequestField.field_d;
                 }
                 while (true) {
                   var53 = var48[var26_int];
@@ -155,10 +155,10 @@ final class RandomBrickOperator extends TextureOperator {
                     if (var26_int != var9) {
                       var30 = var8 + var5;
                       if (var30 < 0) {
-                        var30 = var30 + hh.field_d;
+                        var30 = var30 + AccountRequestField.field_d;
                       }
-                      if (hh.field_d < var30) {
-                        var30 = var30 - hh.field_d;
+                      if (AccountRequestField.field_d < var30) {
+                        var30 = var30 - AccountRequestField.field_d;
                       }
                       for (var31 = 1; var31 <= var28; var31++) {
                         var42 = var20[(var9 + var31) % var12];
@@ -178,7 +178,7 @@ final class RandomBrickOperator extends TextureOperator {
                           } else {
                             if (var36 != 0) {
                               var34 = Math.max(var30, var36);
-                              var35 = hh.field_d;
+                              var35 = AccountRequestField.field_d;
                             } else {
                               var34 = 0;
                               var35 = Math.min(var29_int, var37);
@@ -209,7 +209,7 @@ final class RandomBrickOperator extends TextureOperator {
             } else {
               var24 = IconButtonMenuScreen.field_g - var22;
             }
-            if (hh.field_d != var25) {
+            if (AccountRequestField.field_d != var25) {
               incrementValue$1 = var13;
               var13++;
               var44 = var19[incrementValue$1];
@@ -239,15 +239,15 @@ final class RandomBrickOperator extends TextureOperator {
             var12 = var13;
             var13 = 0;
             var7 = var6;
-            var6 = DiveBomberAnimation.a(hh.field_d, var21, param1 + -2147483648);
+            var6 = DiveBomberAnimation.a(AccountRequestField.field_d, var21, param1 + -2147483648);
             var5 = var6 - var7;
             var8 = 0;
             var28Lifetime1 = var5;
             if (var28Lifetime1 < 0) {
-              var28Lifetime1 = var28Lifetime1 + hh.field_d;
+              var28Lifetime1 = var28Lifetime1 + AccountRequestField.field_d;
             }
-            if (hh.field_d < var28Lifetime1) {
-              var28Lifetime1 = var28Lifetime1 - hh.field_d;
+            if (AccountRequestField.field_d < var28Lifetime1) {
+              var28Lifetime1 = var28Lifetime1 - AccountRequestField.field_d;
             }
             var9 = 0;
             var11 = 0;
@@ -336,17 +336,17 @@ final class RandomBrickOperator extends TextureOperator {
             stackIn_7_1 = DiveBomberAnimation.a(var9, param3, -2147483648);
           }
           var10 = stackIn_6_0 - stackIn_7_1;
-          if (hh.field_d <= param1) {
-            param1 = param1 - hh.field_d;
+          if (AccountRequestField.field_d <= param1) {
+            param1 = param1 - AccountRequestField.field_d;
           }
           if (var10 <= 0) {
-            if (hh.field_d >= param1 + param4) {
+            if (AccountRequestField.field_d >= param1 + param4) {
               for (var11 = 0; var11 < param5; var11++) {
                 ArrayOperations.fillInts(param0[param6 + var11], param1, param4, var8_int);
               }
               return;
             }
-            var11Lifetime2 = hh.field_d - param1;
+            var11Lifetime2 = AccountRequestField.field_d - param1;
             for (var12 = 0; var12 < param5; var12++) {
               var13 = param0[param6 + var12];
               ArrayOperations.fillInts(var13, param1, var11Lifetime2, var8_int);
@@ -396,8 +396,8 @@ final class RandomBrickOperator extends TextureOperator {
                     stackIn_29_0[stackIn_29_1] = stackIn_30_4;
                   }
                 }
-                if (var16 + var15 > hh.field_d) {
-                  var20 = -var15 + hh.field_d;
+                if (var16 + var15 > AccountRequestField.field_d) {
+                  var20 = -var15 + AccountRequestField.field_d;
                   ArrayOperations.fillInts(var18, var15, var20, var19);
                   ArrayOperations.fillInts(var18, 0, -var20 + var16, var19);
                 } else {
@@ -411,10 +411,10 @@ final class RandomBrickOperator extends TextureOperator {
                     var18[dupTemp$0] = var8_int * var20 / var13_int;
                     var18[dda.bitwiseAnd(var20 + param1, wp.field_r)] = var8_int * var20 / var13_int;
                   }
-                  if (var16 + var15 <= hh.field_d) {
+                  if (var16 + var15 <= AccountRequestField.field_d) {
                     ArrayOperations.fillInts(var18, var15, var16, var8_int);
                   } else {
-                    var20 = -var15 + hh.field_d;
+                    var20 = -var15 + AccountRequestField.field_d;
                     ArrayOperations.fillInts(var18, var15, var20, var8_int);
                     ArrayOperations.fillInts(var18, 0, -var20 + var16, var8_int);
                   }
@@ -445,10 +445,10 @@ final class RandomBrickOperator extends TextureOperator {
                       stackIn_45_0[stackIn_45_1] = stackIn_46_4;
                     }
                   }
-                  if (hh.field_d >= var15 + var16) {
+                  if (AccountRequestField.field_d >= var15 + var16) {
                     ArrayOperations.fillInts(var18, var15, var16, var20);
                   } else {
-                    var21 = -var15 + hh.field_d;
+                    var21 = -var15 + AccountRequestField.field_d;
                     ArrayOperations.fillInts(var18, var15, var21, var20);
                     ArrayOperations.fillInts(var18, 0, -var21 + var16, var20);
                   }

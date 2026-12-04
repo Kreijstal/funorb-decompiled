@@ -86,7 +86,7 @@ final class MandelbrotOperator extends TextureOperator {
         if (!this.field_j.field_m) {
           return var15;
         }
-        for (var4 = 0; hh.field_d > var4; var4++) {
+        for (var4 = 0; AccountRequestField.field_d > var4; var4++) {
           var5 = (MaskBlendOperator.field_k[var4] << 12) / this.field_l + this.field_p;
           var6 = (tj.field_f[param0] << 12) / this.field_l + this.field_q;
           var7 = var5;

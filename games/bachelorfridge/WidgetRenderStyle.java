@@ -176,7 +176,7 @@ final class WidgetRenderStyle {
             var17 = gaa.field_i[var16];
             rda.a(var16, 11259);
             for (var18 = 0; 3 > var18; var18++) {
-              BattleResultsMenu.field_j[var18] = BattleResultsMenu.field_j[var18] + bd.field_l[var15][var18];
+              BattleResultsMenu.field_j[var18] = BattleResultsMenu.field_j[var18] + AlternateUsernameCredentials.field_l[var15][var18];
             }
             pt.a(true, aca.field_g, var17, false, (byte) -121, false, BattleResultsMenu.field_j);
             QuickChatCategoryArchive.drawLitCreatureMeshFaces(var7Lifetime1, var9Lifetime1, var13Lifetime1, var8Lifetime1, var17, (byte) -98, var14, var12Lifetime1);

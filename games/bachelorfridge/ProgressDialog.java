@@ -15,7 +15,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           this.field_V = param1;
           if (null != this.field_V) {
-            var3_int = qia.field_a.measureWrappedHeight(this.field_V, 260, qia.field_a.field_u);
+            var3_int = GameConnectionPhase.field_a.measureWrappedHeight(this.field_V, 260, GameConnectionPhase.field_a.field_u);
             this.setCenteredSize(-93, var3_int + 150, 300);
           }
           this.field_T = new StripedProgressWidget(13, 50, 274, 30, 15, 2113632, 4210752);
@@ -203,10 +203,10 @@ final class ProgressDialog extends ResizableModalDialog {
     final void drawDialogBackground(int param0, byte param1, int param2) {
         int var4 = 26 % ((param1 + 16) / 56);
         super.drawDialogBackground(param0, (byte) -79, param2);
-        qia.field_a.drawCentred(this.field_S, param2 + (this.width >> 1), param0 + 103, 16777215, -1);
+        GameConnectionPhase.field_a.drawCentred(this.field_S, param2 + (this.width >> 1), param0 + 103, 16777215, -1);
         if (null != this.field_V) {
           SoftwareRasterizer.drawHorizontalLine(param2 + 20, param0 + 120 - 7, 260, 8421504);
-          qia.field_a.drawParagraph(this.field_V, param2 + 20, 120 + param0 + 8, 260, 100, 16777215, -1, 1, 0, qia.field_a.field_u);
+          GameConnectionPhase.field_a.drawParagraph(this.field_V, param2 + 20, 120 + param0 + 8, 260, 100, 16777215, -1, 1, 0, GameConnectionPhase.field_a.field_u);
           return;
         }
     }

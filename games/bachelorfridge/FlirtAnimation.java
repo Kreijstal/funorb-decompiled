@@ -3,7 +3,7 @@
  */
 final class FlirtAnimation extends EventAnimation {
     private ActorAnimation field_v;
-    static hk field_x;
+    static LoginIdentifierType field_x;
     private FlirtEvent field_w;
     static boolean field_y;
 
@@ -43,9 +43,9 @@ final class FlirtAnimation extends EventAnimation {
         return true;
     }
 
-    final static boolean d(int param0) {
+    final static boolean canPollAccountLoginFlow(int param0) {
         if (param0 != 11154) {
-          FlirtAnimation.d(122);
+          FlirtAnimation.canPollAccountLoginFlow(122);
           if (jv.field_j < 10) {
             return false;
           }
@@ -66,14 +66,14 @@ final class FlirtAnimation extends EventAnimation {
     final static String f(int param0) {
         if (b.field_r) {
           if (param0 != 75) {
-            field_x = (hk) null;
+            field_x = (LoginIdentifierType) null;
             return null;
           }
           return null;
         }
         if (BacteriumAnimation.field_i > MoveEvent.field_o) {
           if (param0 != 75) {
-            field_x = (hk) null;
+            field_x = (LoginIdentifierType) null;
             return null;
           }
           return null;
@@ -82,7 +82,7 @@ final class FlirtAnimation extends EventAnimation {
           return ov.field_g;
         }
         if (param0 != 75) {
-          field_x = (hk) null;
+          field_x = (LoginIdentifierType) null;
           return null;
         }
         return null;
@@ -92,7 +92,7 @@ final class FlirtAnimation extends EventAnimation {
         if (param0 >= 7) {
           return;
         }
-        FlirtAnimation.d(-7);
+        FlirtAnimation.canPollAccountLoginFlow(-7);
     }
 
     public static void resetStaticState(byte param0) {
@@ -176,6 +176,6 @@ final class FlirtAnimation extends EventAnimation {
     }
 
     static {
-        field_x = new hk("usename");
+        field_x = new LoginIdentifierType("usename");
     }
 }

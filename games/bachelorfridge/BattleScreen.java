@@ -631,8 +631,8 @@ final class BattleScreen extends dfa {
               break;
             }
             var4 = al.a(-110, var3.moveId);
-            hh.field_b[var4.field_h].draw(var3.creature.field_f * 39 + 16, 28);
-            if (hh.field_b[var4.field_h].isOpaqueAt(39 * var3.creature.field_f + 16, 28, CreatureProfileDialog.field_p, gd.field_m)) {
+            AccountRequestField.field_b[var4.field_h].draw(var3.creature.field_f * 39 + 16, 28);
+            if (AccountRequestField.field_b[var4.field_h].isOpaqueAt(39 * var3.creature.field_f + 16, 28, CreatureProfileDialog.field_p, gd.field_m)) {
               var5 = 640;
               var6 = 480;
               var7 = 4 + CreatureProfileDialog.field_p;
@@ -725,7 +725,7 @@ final class BattleScreen extends dfa {
           }
           this.field_C = new UiComponent("endturn", this.field_z, 574, 64, 50, 24, NetworkGameClient.field_q);
           this.field_O = new UiComponent("cancelorder", (UiComponent) null, 15, 125, 32, 32, "");
-          this.field_O.field_v = hh.field_b[2];
+          this.field_O.field_v = AccountRequestField.field_b[2];
           this.field_bb = new UiComponent("abortorder", (UiComponent) null, 15, 125, 16, 16, "");
           this.field_bb.field_v = TextureEllipse.field_j;
         } catch (RuntimeException runtimeException) {
@@ -826,7 +826,7 @@ final class BattleScreen extends dfa {
           if (this.field_e.field_a) {
             if ((!vs.field_d ||
               !CreatureSpriteRenderer.field_q) &&
-              !InvincibleAnimation.g((byte) -59)) {
+              !InvincibleAnimation.hasActiveChatOverlay((byte) -59)) {
               if (!(CreatureProfileDialog.field_p <= 0) &&
                 !(CreatureProfileDialog.field_p >= ShieldAnimation.field_w.field_q) &&
                 !(SoundCache.field_a.field_rb - ShieldAnimation.field_w.field_p >= gd.field_m) &&
@@ -2019,7 +2019,7 @@ final class BattleScreen extends dfa {
         if (null != this.field_A) {
           return;
         }
-        if (jc.field_r > 3 && jc.field_r < 50 && nfa.field_a > var2 &&
+        if (QuickChatCategoryDefinition.field_r > 3 && QuickChatCategoryDefinition.field_r < 50 && nfa.field_a > var2 &&
           !(8 + this.field_h.field_k * 39 <= nfa.field_a)) {
           var3 = -1;
           var3Lifetime1 = (nfa.field_a - 4) / 39;

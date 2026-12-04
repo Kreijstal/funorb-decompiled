@@ -153,7 +153,7 @@ final class ClamsSpecial extends SpecialOrder {
           var5_int = param1.getGroupId(param3, false);
           var7 = -21 % ((31 - param2) / 43);
           var6 = param1.getFileId((byte) 6, var5_int, param0);
-          stackIn_1_0 = jc.a(param4, var6, false, param1, var5_int);
+          stackIn_1_0 = QuickChatCategoryDefinition.a(param4, var6, false, param1, var5_int);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -3,7 +3,7 @@
  */
 abstract class RasterBuffer {
     int[] field_e;
-    static qia field_g;
+    static GameConnectionPhase field_g;
     int field_b;
     int field_f;
     java.awt.Image field_c;
@@ -204,6 +204,6 @@ abstract class RasterBuffer {
     abstract void drawImage(byte param0, int param1, java.awt.Graphics param2, int param3);
 
     static {
-        field_g = new qia();
+        field_g = new GameConnectionPhase();
     }
 }

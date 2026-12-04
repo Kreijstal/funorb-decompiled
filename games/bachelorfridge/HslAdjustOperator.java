@@ -294,7 +294,7 @@ final class HslAdjustOperator extends TextureOperator {
           var8 = var20[0];
           var9 = var20[1];
           var10 = var20[2];
-          for (var11 = 0; var11 < hh.field_d; var11++) {
+          for (var11 = 0; var11 < AccountRequestField.field_d; var11++) {
             this.a(var29[var11], var30[var11], (byte) 127, var31[var11]);
             this.field_v = this.field_v + this.field_w;
             this.field_o = this.field_o + this.field_x;

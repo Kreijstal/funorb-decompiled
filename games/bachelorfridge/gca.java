@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class gca extends IntrusiveNode {
-    static qia field_f;
+    static GameConnectionPhase field_f;
     int field_h;
     static Sprite field_g;
 
@@ -59,7 +59,7 @@ abstract class gca extends IntrusiveNode {
 
     void a(int param0, byte param1, int param2) {
         if (param1 <= 7) {
-          field_f = (qia) null;
+          field_f = (GameConnectionPhase) null;
         }
     }
 
@@ -74,6 +74,6 @@ abstract class gca extends IntrusiveNode {
     abstract boolean a(boolean param0, boolean param1);
 
     static {
-        field_f = new qia();
+        field_f = new GameConnectionPhase();
     }
 }

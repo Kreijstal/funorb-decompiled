@@ -21,22 +21,22 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     public static void releaseStatics(byte param0) {
         field_h = null;
         if (param0 != 84) {
-          AccountNameAvailabilityValidator.e(110);
+          AccountNameAvailabilityValidator.getLoginIdentifierForCurrentFlow(110);
         }
     }
 
-    final static String e(int param0) {
+    final static String getLoginIdentifierForCurrentFlow(int param0) {
         if (FridgeScreen.field_p == StopFloodEffect.field_j) {
           return BattleResultsTutorialLesson.field_n;
         }
-        if (!ut.field_m.a(false)) {
-          return ut.field_m.b(25477);
+        if (!ut.field_m.hasValidationResponse(false)) {
+          return ut.field_m.getAccountName(25477);
         }
         if (param0 != 21240) {
           return (String) null;
         }
         if (StopFloodEffect.field_j == ReportAbusePanel.field_G) {
-          return ut.field_m.b(25477);
+          return ut.field_m.getAccountName(25477);
         }
         return IncomingSpecial.field_p;
     }

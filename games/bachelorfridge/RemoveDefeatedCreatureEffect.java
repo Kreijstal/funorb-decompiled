@@ -88,7 +88,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
         RuntimeException decompiledCaughtException = null;
         var2 = BachelorFridge.field_y;
         try {
-          DirectionalCreatureSpriteReveal.field_m.processInput(true, hk.field_e, RichTextLayout.field_q, param0 ^ 6380);
+          DirectionalCreatureSpriteReveal.field_m.processInput(true, LoginIdentifierType.field_e, RichTextLayout.field_q, param0 ^ 6380);
           DirectionalCreatureSpriteReveal.field_m.advanceDialogs(0);
           while (kaa.b(127)) {
             DirectionalCreatureSpriteReveal.field_m.processKeyInput(dla.field_j, (byte) 7, gf.field_k);
@@ -107,7 +107,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
             stackIn_14_0 = 1;
             return stackIn_14_0;
           }
-          if (!ut.field_m.a(false)) {
+          if (!ut.field_m.hasValidationResponse(false)) {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }
@@ -197,7 +197,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
             ArchiveProceduralTextureProvider.field_g = param0.field_a;
             fl.field_p = param0.field_o;
           }
-          CranberrySpecial.a((byte) -100, param0);
+          CranberrySpecial.appendChatHistory((byte) -100, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

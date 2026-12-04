@@ -106,17 +106,17 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         }
     }
 
-    final static rga a(int param0, String param1) {
+    final static EmailValidationError validateEmailAddress(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         String var4 = null;
         String var5 = null;
-        rga var6 = null;
-        rga stackIn_5_0 = null;
-        rga stackIn_10_0 = null;
-        rga stackIn_13_0 = null;
-        rga stackIn_15_0 = null;
+        EmailValidationError var6 = null;
+        EmailValidationError stackIn_5_0 = null;
+        EmailValidationError stackIn_10_0 = null;
+        EmailValidationError stackIn_13_0 = null;
+        EmailValidationError stackIn_15_0 = null;
         RuntimeException stackIn_19_0 = null;
         StringBuilder stackIn_19_1 = null;
         String stackIn_20_2 = null;
@@ -132,9 +132,9 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
             }
             var4 = param1.substring(0, var2_int);
             var5 = param1.substring(1 + var2_int);
-            var6 = ona.a(var4, -15679);
+            var6 = ona.validateEmailLocalPart(var4, -15679);
             if (var6 == null) {
-              stackIn_15_0 = MaskBlendOperator.a((byte) 117, var5);
+              stackIn_15_0 = MaskBlendOperator.validateEmailDomain((byte) 117, var5);
               return stackIn_15_0;
             }
             stackIn_13_0 = var6;
@@ -478,7 +478,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         RuntimeException var1 = null;
         try {
           if (param0 != 5) {
-            ChangeCreatureStatOrHealthEffect.a(-19, (String) null);
+            ChangeCreatureStatOrHealthEffect.validateEmailAddress(-19, (String) null);
           }
           field_l = null;
           field_i = null;

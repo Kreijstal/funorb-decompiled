@@ -119,10 +119,10 @@ final class GzipDecompressor {
                     var5 = 1;
                   }
                   if (AccountRequestState.a(var5, 26291) != 2) {
-                    PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, bd.field_k, param0);
+                    PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                   } else {
                     HomingMissileEvent.a(116, var5, param2, 1);
-                    PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, bd.field_k, param0);
+                    PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                   }
                 }
               } else {
@@ -132,10 +132,10 @@ final class GzipDecompressor {
                   var5 = 1;
                 }
                 if (AccountRequestState.a(var5, 26291) != 2) {
-                  PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, bd.field_k, param0);
+                  PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                 } else {
                   HomingMissileEvent.a(116, var5, param2, 1);
-                  PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, bd.field_k, param0);
+                  PetAttackSpecial.a(-1, gk.field_d, param1 + 108, var4_ref_String, AlternateUsernameCredentials.field_k, param0);
                 }
               }
             }
@@ -179,7 +179,7 @@ final class GzipDecompressor {
           var7Lifetime1 = var26;
           var26Lifetime1 = var16;
           var7Lifetime1Lifetime1 = var26Lifetime1;
-          var15 = DisplacementOperator.a(param1 - 128, var16);
+          var15 = DisplacementOperator.prefixChatRankIcon(param1 - 128, var16);
           var23Lifetime1 = var15;
           var26Lifetime2 = var23Lifetime1;
           var7Lifetime1Lifetime2 = var26Lifetime2;
@@ -209,7 +209,7 @@ final class GzipDecompressor {
               var7Lifetime1Lifetime6 = var26Lifetime6Lifetime3;
               var5Lifetime1 = var5Lifetime1 - PerlinNoiseOperator.field_r.stringWidth(var23Lifetime3Lifetime2);
               if (var11 != 0) {
-                var49 = (CharSequence) ((Object) bd.field_k);
+                var49 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
                 var24 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var49, 7995)}, iia.field_q);
                 var26Lifetime6Lifetime3 = var24;
                 var7Lifetime1Lifetime6 = var26Lifetime6Lifetime3;
@@ -239,7 +239,7 @@ final class GzipDecompressor {
                   var7Lifetime1Lifetime6 = var30;
                   var5Lifetime1 = var5Lifetime1 - PerlinNoiseOperator.field_r.stringWidth(var30);
                   if (var11 != 0) {
-                    var50 = (CharSequence) ((Object) bd.field_k);
+                    var50 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
                     var31 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var50, 7995)}, iia.field_q);
                     var7Lifetime1Lifetime6 = var31;
                     var7Lifetime1Lifetime6 = var31;
@@ -259,8 +259,8 @@ final class GzipDecompressor {
                   return true;
                 }
                 if (ColorGradientOperator.field_k &&
-                  null != jc.field_n) {
-                  var7Lifetime1Lifetime6 = "[" + jc.field_n + "] ";
+                  null != QuickChatCategoryDefinition.field_n) {
+                  var7Lifetime1Lifetime6 = "[" + QuickChatCategoryDefinition.field_n + "] ";
                   if (var11 != 0) {
                     var7Lifetime1Lifetime6 = "[" + lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
                   }
@@ -270,7 +270,7 @@ final class GzipDecompressor {
                 var33 = var7Lifetime1Lifetime6 + var17 + ": ";
                 var5Lifetime1 = var5Lifetime1 - PerlinNoiseOperator.field_r.stringWidth(var33);
                 if (var11 != 0) {
-                  var51 = (CharSequence) ((Object) bd.field_k);
+                  var51 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
                   var34 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var51, 7995)}, iia.field_q);
                   var35 = lga.substituteIndexedPlaceholders(true, new String[]{var15}, ColorKeyOperator.field_n);
                   var9 = PerlinNoiseOperator.field_r.stringWidth(var34);
@@ -290,7 +290,7 @@ final class GzipDecompressor {
               var7Lifetime1Lifetime6 = var36;
               var5Lifetime1 = var5Lifetime1 - PerlinNoiseOperator.field_r.stringWidth(var36);
               if (var11 != 0) {
-                var52 = (CharSequence) ((Object) bd.field_k);
+                var52 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
                 var37 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var52, 7995)}, iia.field_q);
                 var7Lifetime1Lifetime6 = var37;
                 var7Lifetime1Lifetime6 = var37;
@@ -307,8 +307,8 @@ final class GzipDecompressor {
               break regionExit1;
             }
             if (ColorGradientOperator.field_k &&
-              null != jc.field_n) {
-              var7Lifetime1Lifetime6 = "[" + jc.field_n + "] ";
+              null != QuickChatCategoryDefinition.field_n) {
+              var7Lifetime1Lifetime6 = "[" + QuickChatCategoryDefinition.field_n + "] ";
               if (var11 != 0) {
                 var7Lifetime1Lifetime6 = "[" + lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
               }
@@ -318,7 +318,7 @@ final class GzipDecompressor {
             var39 = var7Lifetime1Lifetime6 + var17 + ": ";
             var5Lifetime1 = var5Lifetime1 - PerlinNoiseOperator.field_r.stringWidth(var39);
             if (var11 != 0) {
-              var53 = (CharSequence) ((Object) bd.field_k);
+              var53 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
               var40 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var53, 7995)}, iia.field_q);
               var41 = lga.substituteIndexedPlaceholders(true, new String[]{var15}, ColorKeyOperator.field_n);
               var9 = PerlinNoiseOperator.field_r.stringWidth(var40);
@@ -331,7 +331,7 @@ final class GzipDecompressor {
               }
             }
           } else {
-            var53 = (CharSequence) ((Object) bd.field_k);
+            var53 = (CharSequence) ((Object) AlternateUsernameCredentials.field_k);
             var40 = lga.substituteIndexedPlaceholders(true, new String[]{PacketBuffer.a(var53, 7995)}, iia.field_q);
             var41 = lga.substituteIndexedPlaceholders(true, new String[]{var15}, ColorKeyOperator.field_n);
             var9 = PerlinNoiseOperator.field_r.stringWidth(var40);

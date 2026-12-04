@@ -18,7 +18,7 @@ final class rt {
         field_c = null;
     }
 
-    final static void a(String param0, String param1, int param2) {
+    final static void replaceLoginPanel(String param0, String param1, int param2) {
         RuntimeException var3 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;

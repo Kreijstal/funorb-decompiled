@@ -87,11 +87,11 @@ final class AttackOrder extends CreatureOrder {
             InsanoSauceSpecial.field_s[var5] = var18.readUnsignedShort((byte) 105);
           }
           var18.position = param1.length - (7 + 8 * ok.field_vb + (3 * var3 - 3));
-          hk.field_f = new int[var3];
+          LoginIdentifierType.field_f = new int[var3];
           for (var5Lifetime1 = 1; var3 > var5Lifetime1; var5Lifetime1++) {
-            hk.field_f[var5Lifetime1] = var18.readUnsignedMedium(3);
-            if (hk.field_f[var5Lifetime1] == 0) {
-              hk.field_f[var5Lifetime1] = 1;
+            LoginIdentifierType.field_f[var5Lifetime1] = var18.readUnsignedMedium(3);
+            if (LoginIdentifierType.field_f[var5Lifetime1] == 0) {
+              LoginIdentifierType.field_f[var5Lifetime1] = 1;
             }
           }
           var18.position = 0;

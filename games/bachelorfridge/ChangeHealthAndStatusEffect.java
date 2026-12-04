@@ -32,7 +32,7 @@ final class ChangeHealthAndStatusEffect extends EventEffect {
           }
           if (param2 != 12) {
             var5 = (String) null;
-            ChangeHealthAndStatusEffect.a(1, (String) null);
+            ChangeHealthAndStatusEffect.rejectNumericEmailDomainSuffix(1, (String) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -102,13 +102,13 @@ final class ChangeHealthAndStatusEffect extends EventEffect {
         }
     }
 
-    final static rga a(int param0, String param1) {
+    final static EmailValidationError rejectNumericEmailDomainSuffix(int param0, String param1) {
         int var3 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var4 = 0;
         int var5 = 0;
-        rga stackIn_12_0 = null;
+        EmailValidationError stackIn_12_0 = null;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;

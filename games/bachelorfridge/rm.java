@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class rm {
-    static rga field_c;
+    static EmailValidationError field_c;
     static String field_b;
     static int field_a;
 
@@ -27,7 +27,7 @@ final class rm {
     }
 
     static {
-        field_c = new rga();
+        field_c = new EmailValidationError();
         field_b = "Confirm Email:";
         field_a = 50;
     }

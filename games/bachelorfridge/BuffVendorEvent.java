@@ -79,7 +79,7 @@ final class BuffVendorEvent extends SpecialEvent {
     }
 
     final static void d(byte param0) {
-        if (AttackUpAllAnimation.e(-29919)) {
+        if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return;
         }
         if (param0 <= -112) {

@@ -17,7 +17,7 @@ final class InvertOperator extends TextureOperator {
           return (int[]) null;
         }
         int[] var4 = this.getInputMonochromeRow(0, param0, (byte) 120);
-        for (var5 = 0; hh.field_d > var5; var5++) {
+        for (var5 = 0; AccountRequestField.field_d > var5; var5++) {
           var7[var5] = 4096 - var4[var5];
         }
         if (param1 == 0) {
@@ -153,7 +153,7 @@ final class InvertOperator extends TextureOperator {
           var8 = var20[0];
           var9 = var20[1];
           var10 = var20[2];
-          for (var11 = 0; hh.field_d > var11; var11++) {
+          for (var11 = 0; AccountRequestField.field_d > var11; var11++) {
             var8[var11] = -var34[var11] + 4096;
             var9[var11] = -var35[var11] + 4096;
             var10[var11] = -var36[var11] + 4096;
@@ -178,7 +178,7 @@ final class InvertOperator extends TextureOperator {
         var8Lifetime1 = var20Lifetime1[0];
         var9Lifetime1 = var20Lifetime1[1];
         var10Lifetime1 = var20Lifetime1[2];
-        for (var11Lifetime1 = 0; hh.field_d > var11Lifetime1; var11Lifetime1++) {
+        for (var11Lifetime1 = 0; AccountRequestField.field_d > var11Lifetime1; var11Lifetime1++) {
           var8Lifetime1[var11Lifetime1] = -var25[var11Lifetime1] + 4096;
           var9Lifetime1[var11Lifetime1] = -var26[var11Lifetime1] + 4096;
           var10Lifetime1[var11Lifetime1] = -var27[var11Lifetime1] + 4096;

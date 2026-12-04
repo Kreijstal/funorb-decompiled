@@ -336,7 +336,7 @@ final class GasCloudAnimation extends EventAnimation {
               var13.addChildComponent(-1, var13.field_Db);
               var13.field_Ab = new UiComponent[ld.field_q];
               var13.field_xb = new UiComponent(0L, (UiComponent) null);
-              if ((1 << wba.field_c & var15) != 0) {
+              if ((1 << LoginPacketKind.field_c & var15) != 0) {
                 var13.field_Db.addChildComponent(-1, var13.field_xb);
               }
               var13.field_wb = new UiComponent(0L, (UiComponent) null);
@@ -530,7 +530,7 @@ final class GasCloudAnimation extends EventAnimation {
               var34_intLifetime1 = stackIn_70_0;
               var13.field_Db.setBounds(rg.field_h, 31407, -var34_intLifetime1 + 363, var34_intLifetime1, var32);
               var35_int = lm.field_d;
-              if ((1 << wba.field_c & var15Lifetime1) != 0) {
+              if ((1 << LoginPacketKind.field_c & var15Lifetime1) != 0) {
                 var51_ref = ut.field_r[var13.field_Kb];
                 var13.field_xb.field_v = var51_ref;
                 var13.field_xb.setBounds(var13.field_Db.field_p, 31407, var51_ref.field_n, var35_int, 0);

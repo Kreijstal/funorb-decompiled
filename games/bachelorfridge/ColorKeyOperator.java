@@ -126,7 +126,7 @@ final class ColorKeyOperator extends TextureOperator {
           var33 = var27[2];
           var25 = var33;
           var10 = var25;
-          for (var11 = 0; var11 < hh.field_d; var11++) {
+          for (var11 = 0; var11 < AccountRequestField.field_d; var11++) {
             var13 = var39[var11];
             var12 = -this.field_o[0] + var13;
             if (var12 < 0) {

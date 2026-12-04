@@ -5,7 +5,7 @@ final class PerlinNoiseOperator extends TextureOperator {
     private int field_n;
     private short[] field_q;
     static String field_u;
-    static qia field_k;
+    static GameConnectionPhase field_k;
     static Sprite[] field_y;
     private boolean field_l;
     private short[] field_p;
@@ -212,13 +212,13 @@ final class PerlinNoiseOperator extends TextureOperator {
             var14 = pja.field_g[var11];
             var17 = this.field_s[255 & var15] & 255;
             if (!this.field_l) {
-              for (var10 = 0; var10 < hh.field_d; var10++) {
+              for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
                 var4_int = MaskBlendOperator.field_k[var10] * this.field_w;
                 var6 = this.a(var4_int * var8 >> 12, var12, var14, var18, var17, var11, param0 - 257);
                 param1[var10] = var9 * var6 >> 12;
               }
             } else {
-              for (var10 = 0; var10 < hh.field_d; var10++) {
+              for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
                 var4_int = this.field_w * MaskBlendOperator.field_k[var10];
                 var6 = this.a(var8 * var4_int >> 12, var12, var14, var18, var17, var11, -2);
                 var6 = var9 * var6 >> 12;
@@ -242,7 +242,7 @@ final class PerlinNoiseOperator extends TextureOperator {
               var14 = pja.field_g[var11];
               var18 = this.field_s[var16 & 255] & 255;
               var17 = this.field_s[var15 & 255] & 255;
-              for (var10 = 0; var10 < hh.field_d; var10++) {
+              for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
                 var4_int = this.field_w * MaskBlendOperator.field_k[var10];
                 var6 = this.a(var4_int * var8 >> 12, var12, var14, var18, var17, var11, -2);
                 param1[var10] = var9 * var6 >> 12;
@@ -267,14 +267,14 @@ final class PerlinNoiseOperator extends TextureOperator {
                 var14 = pja.field_g[var11];
                 if (this.field_l &&
                   -1 + this.field_n == var7) {
-                  for (var10 = 0; var10 < hh.field_d; var10++) {
+                  for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
                     var4_int = this.field_w * MaskBlendOperator.field_k[var10];
                     var6 = this.a(var4_int * var8 >> 12, var12, var14, var18, var17, var11, -2);
                     var6 = (var9 * var6 >> 12) + param1[var10];
                     param1[var10] = 2048 + (var6 >> 1);
                   }
                 } else {
-                  for (var10 = 0; var10 < hh.field_d; var10++) {
+                  for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
                     var4_int = this.field_w * MaskBlendOperator.field_k[var10];
                     var6 = this.a(var8 * var4_int >> 12, var12, var14, var18, var17, var11, -2);
                     param1[var10] = param1[var10] + (var9 * var6 >> 12);
@@ -405,7 +405,7 @@ final class PerlinNoiseOperator extends TextureOperator {
 
     static {
         field_u = "IO error - unable to communicate reliably with the data server. Please check any firewall/antivirus/filtering software.";
-        field_k = new qia();
+        field_k = new GameConnectionPhase();
         field_o = "***Failed!***";
     }
 }

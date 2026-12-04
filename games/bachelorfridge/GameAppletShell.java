@@ -794,11 +794,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             var6_int = (int)(var2_long - var4);
             MonochromeRowCache.field_i = ((var6_int >> 1) + 32000) / var6_int;
           }
-          fieldTemp$1 = jc.field_v;
-          jc.field_v = jc.field_v + 1;
+          fieldTemp$1 = QuickChatCategoryDefinition.field_v;
+          QuickChatCategoryDefinition.field_v = QuickChatCategoryDefinition.field_v + 1;
           if (fieldTemp$1 > 50) {
             ValidationStatusWidget.field_K = true;
-            jc.field_v = jc.field_v - 50;
+            QuickChatCategoryDefinition.field_v = QuickChatCategoryDefinition.field_v - 50;
             TBomberAnimation.field_y.setSize(dda.field_j, MouseInputHandler.field_b);
             TBomberAnimation.field_y.setVisible(true);
             if (RemoveDefeatedCreatureEffect.field_j != null &&

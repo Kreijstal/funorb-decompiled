@@ -4,15 +4,15 @@
 final class ol extends pu {
     static String[] field_l;
 
-    final static rga a(String param0, int param1) {
+    final static EmailValidationError validateEmailDomainLabel(String param0, int param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        rga stackIn_3_0 = null;
-        rga stackIn_7_0 = null;
-        rga stackIn_18_0 = null;
-        rga stackIn_22_0 = null;
+        EmailValidationError stackIn_3_0 = null;
+        EmailValidationError stackIn_7_0 = null;
+        EmailValidationError stackIn_18_0 = null;
+        EmailValidationError stackIn_22_0 = null;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;
         String stackIn_28_2 = null;

@@ -57,7 +57,7 @@ final class MartyrAnimation extends EventAnimation {
 
     final static void a(int param0, int param1, int param2, FridgeCreature param3, int param4) {
         int var5_int = 0;
-        if (AttackUpAllAnimation.e(param0 - 33828)) {
+        if (AttackUpAllAnimation.isAccountBackActionPending(param0 - 33828)) {
           return;
         }
         try {

@@ -5,7 +5,7 @@ final class gka extends AnimationNode {
     static String field_m;
     private BattleScreen field_p;
     private ns field_o;
-    static rga field_n;
+    static EmailValidationError field_n;
     private boolean field_j;
     private ActorAnimation field_k;
     private mr field_l;
@@ -33,7 +33,7 @@ final class gka extends AnimationNode {
         field_r = null;
         field_m = null;
         if (param0 != -3) {
-          field_n = (rga) null;
+          field_n = (EmailValidationError) null;
           field_n = null;
           return;
         }
@@ -120,7 +120,7 @@ final class gka extends AnimationNode {
 
     static {
         field_m = "Kick <%0> from this game";
-        field_n = new rga();
+        field_n = new EmailValidationError();
         field_r = "Fly captured!";
     }
 }

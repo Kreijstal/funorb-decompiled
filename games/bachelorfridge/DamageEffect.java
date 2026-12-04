@@ -137,7 +137,7 @@ final class DamageEffect extends EventEffect {
         }
     }
 
-    final static int a(int param0, int param1, int param2, hh param3, String param4, boolean param5, hh param6) {
+    final static int a(int param0, int param1, int param2, AccountRequestField param3, String param4, boolean param5, AccountRequestField param6) {
         int var12 = 0;
         int stackIn_3_0 = 0;
         int stackIn_8_0 = 0;
@@ -174,8 +174,8 @@ final class DamageEffect extends EventEffect {
         int var9Lifetime3;
         var13 = BachelorFridge.field_y;
         try {
-          var14 = param3.a(param0 + 14);
-          var8 = param6.a(-1);
+          var14 = param3.getFieldText(param0 + 14);
+          var8 = param6.getFieldText(-1);
           if (param0 != -15) {
             stackIn_3_0 = -75;
             return stackIn_3_0;
@@ -185,7 +185,7 @@ final class DamageEffect extends EventEffect {
             stackIn_8_0 = -1;
             return stackIn_8_0;
           }
-          if (ColorRowCache.field_a == rga.field_c) {
+          if (ColorRowCache.field_a == EmailValidationError.field_c) {
             vg.field_l = null;
             StandardContentDialog.field_fb.position = 0;
             if (param4 != null) {
@@ -218,14 +218,14 @@ final class DamageEffect extends EventEffect {
               ProxySocketConnector.field_g.writeInt(ia.field_k.nextInt(), -1615464796);
               ProxySocketConnector.field_g.writeInt(ia.field_k.nextInt(), -1615464796);
               stackIn_14_0 = ProxySocketConnector.field_g;
-              if (param3.a(true)) {
+              if (param3.isIncludedInAccountRequest(true)) {
                 stackIn_15_1 = var14;
               } else {
                 stackIn_15_1 = "";
               }
               ((PacketBuffer) (Object) stackIn_14_0).writePrefixedString(stackIn_15_1, 90);
               stackIn_17_0 = ProxySocketConnector.field_g;
-              if (param6.a(true)) {
+              if (param6.isIncludedInAccountRequest(true)) {
                 stackIn_18_1 = var8;
               } else {
                 stackIn_18_1 = "";

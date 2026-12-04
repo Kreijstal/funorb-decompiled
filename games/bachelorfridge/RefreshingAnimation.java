@@ -50,7 +50,7 @@ final class RefreshingAnimation extends EventAnimation {
         return false;
     }
 
-    final static Boolean b(boolean param0) {
+    final static Boolean takeAccountNameCheckResult(boolean param0) {
         Boolean var1 = null;
         Boolean var1Lifetime1;
         if (!param0) {

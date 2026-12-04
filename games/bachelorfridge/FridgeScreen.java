@@ -224,7 +224,7 @@ final class FridgeScreen {
         if (ResourceArchive.field_b % 200 != 1 &&
           ResourceArchive.field_b % 200 != 4 &&
           this.field_a.field_T) {
-          ot.field_e.draw(param1 + 48, 330);
+          EncodedUsernameCredentials.field_e.draw(param1 + 48, 330);
         } else {
           rea.field_k.draw(48 + param1, 330);
         }
@@ -330,10 +330,10 @@ final class FridgeScreen {
           var2 = var28.readUnsignedByte(16711935);
           if (var2 == 0) {
             var3 = var28.readUnsignedShort((byte) 70);
-            var4_ref = (mha) (wba.field_g.beginForward((byte) 90));
+            var4_ref = (mha) (LoginPacketKind.field_g.beginForward((byte) 90));
             while (var4_ref != null) {
               if (var4_ref.field_f != var3) {
-                var4_ref = (mha) (wba.field_g.nextForward(0));
+                var4_ref = (mha) (LoginPacketKind.field_g.nextForward(0));
                 continue;
               }
               break;
@@ -560,13 +560,13 @@ final class FridgeScreen {
         if (1 == this.field_a.field_R &&
           DirectByteStorage.field_k) {
           boolean decompiledFrameRemainder0 = true;
-          if (!this.field_m.isEmpty(12917) && (!AttackUpAllAnimation.e(-29919) ||
+          if (!this.field_m.isEmpty(12917) && (!AttackUpAllAnimation.isAccountBackActionPending(-29919) ||
             AccountRequestState.field_a)) {
             WhiteNoiseOperator.d(123);
             decompiledFrameRemainder0 = false;
           }
           else {
-            if (AttackUpAllAnimation.e(param0 - 29908) &&
+            if (AttackUpAllAnimation.isAccountBackActionPending(param0 - 29908) &&
               !AccountRequestState.field_a) {
               this.field_f = new mj(100, 150, 440, 160, DamageEffect.field_i);
             } else {
@@ -871,7 +871,7 @@ final class FridgeScreen {
         int var5 = BachelorFridge.field_y;
         FridgeCreature var4 = (FridgeCreature) (this.field_m.beginForward((byte) 90));
         while (var4 != null) {
-          if (var4.containsScreenPoint(jc.field_r, (byte) 119, nfa.field_a)) {
+          if (var4.containsScreenPoint(QuickChatCategoryDefinition.field_r, (byte) 119, nfa.field_a)) {
             return var4;
           }
           var4 = (FridgeCreature) (this.field_m.nextForward(0));

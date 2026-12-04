@@ -39,7 +39,7 @@ final class ns extends BoardChange {
         }
     }
 
-    final static void a(String param0, int param1, int param2) {
+    final static void showAccountDialogResult(String param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;
@@ -85,7 +85,7 @@ final class ns extends BoardChange {
             return;
           }
           var4 = (String) null;
-          ns.a((String) null, 125, 54);
+          ns.showAccountDialogResult((String) null, 125, 54);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

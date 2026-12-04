@@ -193,15 +193,15 @@ final class pna extends UiComponent {
           tv.field_o = new UiComponent(0L, (UiComponent) null);
           fja.field_a = new UiComponent(0L, iia.field_m, bs.field_j);
           oca.field_n = new UiComponent(0L, vda.field_a, tv.field_m);
-          qba.field_m = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
+          LocalizedTextResources.field_m = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
           tv.field_o.addChildComponent(-1, fja.field_a);
           if (IntrusiveDeque.field_c) {
             tv.field_o.addChildComponent(-1, oca.field_n);
           }
-          tv.field_o.addChildComponent(-1, qba.field_m);
-          qba.field_m.field_wb.inheritComponentStyle(qs.field_m, 11);
-          qba.field_m.field_wb.field_Y = 1;
-          var23 = qba.field_m.field_wb;
+          tv.field_o.addChildComponent(-1, LocalizedTextResources.field_m);
+          LocalizedTextResources.field_m.field_wb.inheritComponentStyle(qs.field_m, 11);
+          LocalizedTextResources.field_m.field_wb.field_Y = 1;
+          var23 = LocalizedTextResources.field_m.field_wb;
           var24 = var23;
           var24.field_N = 1;
           ArenaBasicsTutorialLesson.field_m = new UiComponent(0L, qs.field_m);
@@ -213,7 +213,7 @@ final class pna extends UiComponent {
           nd.field_i = new UiComponent(0L, DisableAnimation.field_z, iia.field_n);
           ScavengerSpecial.field_q = new UiComponent(0L, DisableAnimation.field_z, DreamsAnimation.field_z);
           SplitSpecial.field_p = new UiComponent(0L, DisableAnimation.field_z, oda.field_a);
-          ModalDialog.field_F = new UiComponent(0L, DisableAnimation.field_z, iga.field_b);
+          ModalDialog.field_F = new UiComponent(0L, DisableAnimation.field_z, LoginCredentials.field_b);
           TextLinkRegion.field_l = new UiComponent(0L, vda.field_a, fu.field_s);
           p.field_n = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
           ae.field_a = new UiComponent(0L, TextureShape.field_b, si.field_d.toUpperCase());

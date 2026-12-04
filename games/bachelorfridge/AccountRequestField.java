@@ -1,32 +1,32 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hh {
+final class AccountRequestField {
     static Sprite[] field_b;
     private String field_a;
     static int field_d;
     private boolean field_c;
 
-    final boolean a(boolean param0) {
+    final boolean isIncludedInAccountRequest(boolean param0) {
         if (!param0) {
           return true;
         }
         return this.field_c;
     }
 
-    final String a(int param0) {
+    final String getFieldText(int param0) {
         if (param0 != -1) {
-          this.a(false);
+          this.isIncludedInAccountRequest(false);
           return this.field_a;
         }
         return this.field_a;
     }
 
-    hh(String param0) {
+    AccountRequestField(String param0) {
         this(param0, false);
     }
 
-    hh(String param0, boolean param1) {
+    AccountRequestField(String param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_6_1 = false;
         RuntimeException stackIn_11_0 = null;

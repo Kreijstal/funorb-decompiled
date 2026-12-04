@@ -75,7 +75,7 @@ final class ff extends DefaultWidgetRenderer {
         this.field_w = param2;
         this.field_x = param0;
         this.field_v = param1;
-        this.field_l = qia.field_a;
+        this.field_l = GameConnectionPhase.field_a;
         this.field_t = DamageTileEffect.field_k;
     }
 

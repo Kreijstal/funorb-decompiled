@@ -101,7 +101,7 @@ final class PlayerContextMenu {
           ~this.field_e != ~LabeledWidgetContainer.field_F) {
           var3 = this.getTargetDisplayName(param0 - 13144);
           String var2 = var3;
-          this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, wba.field_d), true, 17);
+          this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, LoginPacketKind.field_d), true, 17);
         }
         if (param0 != 21654) {
           field_l = (Sprite[]) null;
@@ -254,7 +254,7 @@ final class PlayerContextMenu {
               }
             }
             if (var5 != null) {
-              if (!sha.a((byte) -24, this.field_j) &&
+              if (!sha.isActivePrivateChatRecipient((byte) -24, this.field_j) &&
                 !AlphaWidgetContainer.field_I) {
                 if (!sea.field_j) {
                   this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, jv.field_m), true, 8);
@@ -370,7 +370,7 @@ final class PlayerContextMenu {
     final static void sendFreezeCreatureRequest(int param0, FridgeCreature param1, int param2, int param3) {
         BitPacketBuffer var4 = null;
         int var5 = 0;
-        if (AttackUpAllAnimation.e(-29919)) {
+        if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return;
         }
         try {
@@ -420,7 +420,7 @@ final class PlayerContextMenu {
               var4_ref = ip.a(this.field_j, (byte) -80, param0);
             }
           } else {
-            var4_ref = via.a(param0, this.field_j, -100);
+            var4_ref = via.removeFriendByName(param0, this.field_j, -100);
           }
         }
         if (var4_ref == null) {

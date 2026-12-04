@@ -162,7 +162,7 @@ abstract class CreatureEvent extends BattleUpdate {
             field_m = (IntrusiveDeque) null;
           }
           var5 = nfa.field_a;
-          var6 = jc.field_r;
+          var6 = QuickChatCategoryDefinition.field_r;
           var15.field_a.a(0, false, var5, 0, var6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

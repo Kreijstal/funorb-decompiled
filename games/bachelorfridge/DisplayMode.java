@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class DisplayMode {
-    static qia field_c;
+    static GameConnectionPhase field_c;
     int field_a;
     int field_e;
     int field_d;
@@ -20,6 +20,6 @@ final class DisplayMode {
 
     static {
         field_z = "lba.A(";
-        field_c = new qia();
+        field_c = new GameConnectionPhase();
     }
 }

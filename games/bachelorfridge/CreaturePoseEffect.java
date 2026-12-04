@@ -426,7 +426,7 @@ final class CreaturePoseEffect extends EventEffect {
                       decompiledSharedTail0 = (var19 != 0);
                     }
                     if (decompiledSharedTail0) {
-                      MusicPatchPcmStream.field_m = lga.substituteIndexedPlaceholders(true, new String[]{WidgetWrapper.field_B}, n.field_c);
+                      MusicPatchPcmStream.field_m = lga.substituteIndexedPlaceholders(true, new String[]{WidgetWrapper.field_B}, AccountNameValidation.field_c);
                     }
                   }
                 }

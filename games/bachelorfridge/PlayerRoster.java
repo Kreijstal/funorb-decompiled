@@ -54,7 +54,7 @@ final class PlayerRoster {
             }
             var2 = 1;
           }
-          ShoppingBagTutorialLesson.field_o.updatePointerSelection(SetFriendlyEffect.a(nfa.field_a, jc.field_r, -126), -122, SetFriendlyEffect.a(CreatureProfileDialog.field_p, gd.field_m, -125));
+          ShoppingBagTutorialLesson.field_o.updatePointerSelection(SetFriendlyEffect.a(nfa.field_a, QuickChatCategoryDefinition.field_r, -126), -122, SetFriendlyEffect.a(CreatureProfileDialog.field_p, gd.field_m, -125));
           if (ShoppingBagTutorialLesson.field_o.isSelectionActivated(0)) {
             var1_int = 1;
           }

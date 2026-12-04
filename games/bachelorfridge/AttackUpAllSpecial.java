@@ -6,11 +6,11 @@ final class AttackUpAllSpecial extends SpecialOrder {
         super(param0, param1);
     }
 
-    final static hk[] c(byte param0) {
+    final static LoginIdentifierType[] listLoginIdentifierTypes(byte param0) {
         if (param0 != -67) {
-          return (hk[]) null;
+          return (LoginIdentifierType[]) null;
         }
-        return new hk[]{DiskCacheRequest.field_u, FlirtAnimation.field_x, ImageProducerRasterBuffer.field_k};
+        return new LoginIdentifierType[]{DiskCacheRequest.field_u, FlirtAnimation.field_x, ImageProducerRasterBuffer.field_k};
     }
 
     final CreatureEvent createEvent(BattleState param0, int param1) {

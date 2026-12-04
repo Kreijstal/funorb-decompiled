@@ -43,12 +43,12 @@ final class gr {
           if (gk.field_d == 2 &&
             !hv.a(-19229)) {
             if (!BirthDateValidator.a(3, MoveEvent.field_s)) {
-              var2 = lga.substituteIndexedPlaceholders(true, new String[]{bd.field_k}, ResetSpecial.field_r);
+              var2 = lga.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, ResetSpecial.field_r);
               if (var10 != 0) {
-                var2 = lga.substituteIndexedPlaceholders(true, new String[]{bd.field_k}, NumericDateInputWidget.field_O);
+                var2 = lga.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, NumericDateInputWidget.field_O);
               }
             } else {
-              var2 = lga.substituteIndexedPlaceholders(true, new String[]{bd.field_k}, NumericDateInputWidget.field_O);
+              var2 = lga.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, NumericDateInputWidget.field_O);
             }
             if (MoveOrder.field_k) {
               ModalDialog.a((String) null, 0, param0 + 115, (String) null, (String) (var2), 2);
@@ -61,16 +61,16 @@ final class gr {
             var2 = ClampOperator.field_l;
           }
           if (var2 != null) {
-            EventEffect.a(SlowAllAnimation.field_w, param0 + 3, (String) (var2), 0, (String) null);
+            EventEffect.setChatHeaderText(SlowAllAnimation.field_w, param0 + 3, (String) (var2), 0, (String) null);
           } else {
             var3 = CreatureViewerTutorialLesson.field_l;
-            var3 = DisplacementOperator.a(-123, var3);
+            var3 = DisplacementOperator.prefixChatRankIcon(-123, var3);
             var4 = "";
             var5 = "|";
             var6 = gk.field_d;
             var7 = 0;
             if (var6 == 2) {
-              var4 = lga.substituteIndexedPlaceholders(true, new String[]{bd.field_k}, iia.field_q);
+              var4 = lga.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, iia.field_q);
               var8 = lga.substituteIndexedPlaceholders(true, new String[]{var3}, ColorKeyOperator.field_n);
               var7 = -485 + (DisableSpecial.field_r.field_sb + HailAnimation.field_A.field_sb + PerlinNoiseOperator.field_r.stringWidth(var8) - PerlinNoiseOperator.field_r.stringWidth(var4));
               if (var7 < 0) {
@@ -85,13 +85,13 @@ final class gr {
                 if (null != SnowAnimation.field_w) {
                   var6 = 1;
                   if (!ColorGradientOperator.field_k ||
-                    null == jc.field_n) {
+                    null == QuickChatCategoryDefinition.field_n) {
                     var4 = "[" + lga.substituteIndexedPlaceholders(true, new String[]{SnowAnimation.field_w.field_Jb}, HomingMissileSpecial.field_r) + "] ";
                     if (var10 != 0) {
-                      var4 = "[" + jc.field_n + "] ";
+                      var4 = "[" + QuickChatCategoryDefinition.field_n + "] ";
                     }
                   } else {
-                    var4 = "[" + jc.field_n + "] ";
+                    var4 = "[" + QuickChatCategoryDefinition.field_n + "] ";
                   }
                 }
               }
@@ -132,12 +132,12 @@ final class gr {
                 }
               }
             }
-            EventEffect.a(HazmatEvent.field_u[var6], 5, var4 + BitmapFont.escapeMarkup(BoardChange.field_g.toString()), var7, var5);
+            EventEffect.setChatHeaderText(HazmatEvent.field_u[var6], 5, var4 + BitmapFont.escapeMarkup(BoardChange.field_g.toString()), var7, var5);
             if (!CreatureSpriteRenderer.field_q) {
               DisableSpecial.field_r.field_T = false;
             }
             if (DisableSpecial.field_r.field_T) {
-              var1 = lga.substituteIndexedPlaceholders(true, new String[]{var3, bd.field_k}, nl.field_a);
+              var1 = lga.substituteIndexedPlaceholders(true, new String[]{var3, AlternateUsernameCredentials.field_k}, nl.field_a);
             }
           }
           stackIn_100_0 = var1;

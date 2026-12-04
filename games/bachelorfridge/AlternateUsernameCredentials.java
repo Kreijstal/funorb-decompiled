@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bd extends ot {
+final class AlternateUsernameCredentials extends EncodedUsernameCredentials {
     static Sprite field_i;
     static String[] field_h;
     static int[][] field_l;
@@ -9,15 +9,15 @@ final class bd extends ot {
     static int field_m;
     static String field_k;
 
-    final wba a(byte param0) {
+    final LoginPacketKind getLoginPacketKind(byte param0) {
         if (param0 != -106) {
-          this.a((byte) 64);
-          return jda.field_g;
+          this.getLoginPacketKind((byte) 64);
+          return EmailLoginCredentials.field_g;
         }
-        return jda.field_g;
+        return EmailLoginCredentials.field_g;
     }
 
-    bd(long param0, String param1) {
+    AlternateUsernameCredentials(long param0, String param1) {
         super(param0, param1);
     }
 
@@ -26,7 +26,7 @@ final class bd extends ot {
         field_i = null;
         field_k = null;
         if (param0 >= -119) {
-          bd.clearStaticReferences((byte) 21);
+          AlternateUsernameCredentials.clearStaticReferences((byte) 21);
           field_h = null;
           return;
         }

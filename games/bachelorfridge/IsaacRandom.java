@@ -53,7 +53,7 @@ final class IsaacRandom {
     }
 
     final static void a(int param0, byte param1) {
-        if (AttackUpAllAnimation.e(-29919)) {
+        if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return;
         }
         StandardContentDialog.field_fb.writeCipheredByte(94, (byte) 115);

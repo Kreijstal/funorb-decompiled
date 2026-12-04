@@ -18,7 +18,7 @@ abstract class TileEffect {
     }
 
     final static void b(byte param0) {
-        if (!AttackUpAllAnimation.e(-29919)) {
+        if (!AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           StandardContentDialog.field_fb.writeCipheredByte(78, (byte) 109);
           MatchingFieldValidator.field_j = true;
           if (param0 == -88) {

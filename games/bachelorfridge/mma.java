@@ -40,16 +40,16 @@ final class mma {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
-            if (ColorRowCache.field_a == rga.field_c) {
+            if (ColorRowCache.field_a == EmailValidationError.field_c) {
               if (!param3) {
-                uaa.field_f = FridgeFoodTutorialLesson.a(26130, false, param4, param1);
+                uaa.field_f = FridgeFoodTutorialLesson.createCredentialsFromLoginText(26130, false, param4, param1);
               } else {
                 var10 = (String) null;
-                uaa.field_f = ov.a(DefaultWidgetRenderer.field_a, false, (String) null, param1, (byte) 94);
+                uaa.field_f = ov.createLoginCredentials(DefaultWidgetRenderer.field_a, false, (String) null, param1, (byte) 94);
               }
               StandardContentDialog.field_fb.position = 0;
               StandardContentDialog.field_fb.writeByte(14, 0);
-              StandardContentDialog.field_fb.writeByte(uaa.field_f.a((byte) -106).field_b, 0);
+              StandardContentDialog.field_fb.writeByte(uaa.field_f.getLoginPacketKind((byte) -106).field_b, 0);
               ConfirmedEmailAvailabilityValidator.a(-1, 71);
               ColorRowCache.field_a = ArchiveSourceManager.field_e;
             }
@@ -111,7 +111,7 @@ final class mma {
                 ProceduralTextureMetadata.b(99);
               }
               stackIn_44_0 = ((16 & var7) != 0);
-              hk.field_d = stackIn_44_0;
+              LoginIdentifierType.field_d = stackIn_44_0;
               if (!param3) {
                 stackIn_49_0 = ((4 & var7) != 0);
                 FlirtAnimation.field_y = stackIn_49_0;
@@ -138,10 +138,10 @@ final class mma {
               JaggrabDownloader.field_a = HomingMissileSpecial.a(0, var12);
               rja.field_o = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               ColorRowCache.field_a = Crc32Table.field_a;
-              if (uaa.field_f.a((byte) -106) == bs.field_g) {
+              if (uaa.field_f.getLoginPacketKind((byte) -106) == bs.field_g) {
                 DiskCacheRequest.field_u.rememberLoginMethod(94, CreatureFeedingTutorialLesson.d(-31768));
               } else {
-                if (uaa.field_f.a((byte) -106) == DisableAnimation.field_x) {
+                if (uaa.field_f.getLoginPacketKind((byte) -106) == DisableAnimation.field_x) {
                   FlirtAnimation.field_x.rememberLoginMethod(103, CreatureFeedingTutorialLesson.d(-31768));
                 }
               }

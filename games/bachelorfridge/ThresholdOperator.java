@@ -29,7 +29,7 @@ final class ThresholdOperator extends TextureOperator {
             return var8;
           }
           var4 = this.getInputMonochromeRow(0, param0, (byte) 114);
-          for (var5 = 0; hh.field_d > var5; var5++) {
+          for (var5 = 0; AccountRequestField.field_d > var5; var5++) {
             var6 = var4[var5];
             stackIn_19_0 = var8;
             stackIn_19_1 = var5;
@@ -48,7 +48,7 @@ final class ThresholdOperator extends TextureOperator {
           return var8;
         }
         var4Lifetime1 = this.getInputMonochromeRow(0, param0, (byte) 114);
-        for (var5Lifetime1 = 0; hh.field_d > var5Lifetime1; var5Lifetime1++) {
+        for (var5Lifetime1 = 0; AccountRequestField.field_d > var5Lifetime1; var5Lifetime1++) {
           var6Lifetime1 = var4Lifetime1[var5Lifetime1];
           stackIn_7_0 = var8;
           stackIn_7_1 = var5Lifetime1;

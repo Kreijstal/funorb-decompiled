@@ -33,10 +33,10 @@ final class HazmatAnimation extends EventAnimation {
         this.field_x.apply(this.screen.field_h, false);
     }
 
-    final static n b(int param0, String param1) {
+    final static AccountNameValidation b(int param0, String param1) {
         RuntimeException var2 = null;
         String var3 = null;
-        n stackIn_6_0 = null;
+        AccountNameValidation stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -46,9 +46,9 @@ final class HazmatAnimation extends EventAnimation {
             var3 = (String) null;
             HazmatAnimation.b(84, (String) null);
           }
-          if (ut.field_m.a(false) &&
-            !param1.equals(ut.field_m.b(param0 ^ -2930))) {
-            ut.field_m = MovementAnimation.a(param1, param0 ^ 26686);
+          if (ut.field_m.hasValidationResponse(false) &&
+            !param1.equals(ut.field_m.getAccountName(param0 ^ -2930))) {
+            ut.field_m = MovementAnimation.createAccountNameValidation(param1, param0 ^ 26686);
           }
           stackIn_6_0 = ut.field_m;
           return stackIn_6_0;

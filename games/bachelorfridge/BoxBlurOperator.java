@@ -114,7 +114,7 @@ final class BoxBlurOperator extends TextureOperator {
           var8 = var30;
           for (var9_int = param1 - this.field_n; this.field_n + param1 >= var9_int; var9_int++) {
             var46 = this.getInputColorRow((byte) -59, 0, var9_int & it.field_r);
-            var50 = new int[3][hh.field_d];
+            var50 = new int[3][AccountRequestField.field_d];
             var12 = 0;
             var13 = 0;
             var14 = 0;
@@ -131,7 +131,7 @@ final class BoxBlurOperator extends TextureOperator {
             var19 = var50[1];
             var20 = var50[2];
             var21 = 0;
-            while (var21 < hh.field_d) {
+            while (var21 < AccountRequestField.field_d) {
               var18[var21] = var7 * var12 >> 16;
               var19[var21] = var7 * var13 >> 16;
               var20[var21] = var14 * var7 >> 16;
@@ -150,7 +150,7 @@ final class BoxBlurOperator extends TextureOperator {
           var9 = var37[0];
           var10 = var37[1];
           var11 = var37[2];
-          for (var12Lifetime1 = 0; var12Lifetime1 < hh.field_d; var12Lifetime1++) {
+          for (var12Lifetime1 = 0; var12Lifetime1 < AccountRequestField.field_d; var12Lifetime1++) {
             var13Lifetime1 = 0;
             var14Lifetime1 = 0;
             var15 = 0;
@@ -299,7 +299,7 @@ final class BoxBlurOperator extends TextureOperator {
           var8 = var17;
           for (var9 = param0 - this.field_n; var9 <= param0 + this.field_n; var9++) {
             var10_ref_int__ = this.getInputMonochromeRow(0, it.field_r & var9, (byte) 107);
-            var18 = new int[hh.field_d];
+            var18 = new int[AccountRequestField.field_d];
             var16 = var18;
             var11_ref_int__ = var16;
             var12 = 0;
@@ -308,7 +308,7 @@ final class BoxBlurOperator extends TextureOperator {
             }
             var15 = 0;
             var13Lifetime1 = var15;
-            while (var15 < hh.field_d) {
+            while (var15 < AccountRequestField.field_d) {
               var11_ref_int__[var15] = var7 * var12 >> 16;
               var12 = var12 - var10_ref_int__[-this.field_k + var15 & wp.field_r];
               var15++;
@@ -316,7 +316,7 @@ final class BoxBlurOperator extends TextureOperator {
             }
             var8[-param0 + this.field_n + var9] = var18;
           }
-          for (var9Lifetime1 = 0; hh.field_d > var9Lifetime1; var9Lifetime1++) {
+          for (var9Lifetime1 = 0; AccountRequestField.field_d > var9Lifetime1; var9Lifetime1++) {
             var10 = 0;
             for (var11 = 0; var11 < var4; var11++) {
               var10 = var10 + var19[var11][var9Lifetime1];

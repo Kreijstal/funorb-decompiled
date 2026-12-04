@@ -218,7 +218,7 @@ final class EmbossOperator extends TextureOperator {
           var26 = this.getInputMonochromeRow(0, param0 - 1 & it.field_r, (byte) 125);
           var9 = this.getInputMonochromeRow(0, param0, (byte) 120);
           var25 = this.getInputMonochromeRow(0, it.field_r & param0 + 1, (byte) 109);
-          for (var11 = 0; hh.field_d > var11; var11++) {
+          for (var11 = 0; AccountRequestField.field_d > var11; var11++) {
             var12 = var7 * (var25[var11] - var26[var11]) >> 12;
             var13 = var7 * (-var9[1 + var11 & wp.field_r] + var9[wp.field_r & -1 + var11]) >> 12;
             var14 = var13 >> 4;

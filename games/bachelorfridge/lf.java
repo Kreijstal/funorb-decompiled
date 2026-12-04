@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class lf {
-    static qia field_a;
+    static GameConnectionPhase field_a;
     static IndexedSprite[] field_b;
     static int field_c;
     static JaggrabDownloader field_d;
@@ -116,7 +116,7 @@ final class lf {
     }
 
     static {
-        field_a = new qia();
+        field_a = new GameConnectionPhase();
         field_c = 0;
     }
 }

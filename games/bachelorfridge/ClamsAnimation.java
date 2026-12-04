@@ -92,7 +92,7 @@ final class ClamsAnimation extends EventAnimation {
         return true;
     }
 
-    final static QuickChatMenu a(UiComponent param0, int[] param1, UiComponent param2, int param3, UiComponent param4) {
+    final static QuickChatMenu buildQuickChatPhraseMenu(UiComponent param0, int[] param1, UiComponent param2, int param3, UiComponent param4) {
         int var10_int = 0;
         int var5_int = 0;
         String[] var6 = null;

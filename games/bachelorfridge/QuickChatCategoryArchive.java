@@ -10,9 +10,9 @@ final class QuickChatCategoryArchive {
     static UiComponent field_b;
     static PlatformTaskDispatcher field_e;
 
-    final jc getQuickChatCategory(byte param0, int param1) {
+    final QuickChatCategoryDefinition getQuickChatCategory(byte param0, int param1) {
         byte[] var4 = null;
-        jc var3 = (jc) (this.field_g.a(-100, (long)param1));
+        QuickChatCategoryDefinition var3 = (QuickChatCategoryDefinition) (this.field_g.a(-100, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -22,12 +22,12 @@ final class QuickChatCategoryArchive {
         } else {
           var4 = this.field_c.getFile(121, 0, param1);
         }
-        var3 = new jc();
+        var3 = new QuickChatCategoryDefinition();
         if (var4 != null) {
-          var3.a(new PacketBuffer(var4), false);
+          var3.decodeQuickChatCategory(new PacketBuffer(var4), false);
         }
         if (param1 >= 32768) {
-          var3.d((byte) -25);
+          var3.markGlobalCategoryEntries((byte) -25);
         }
         this.field_g.a((long)param1, 1, var3);
         return var3;
@@ -292,7 +292,7 @@ final class QuickChatCategoryArchive {
         try {
           PackedCreatureMesh.field_E = param6;
           CreaturePoseEffect.field_l = param5;
-          bd.field_m = param8;
+          AlternateUsernameCredentials.field_m = param8;
           ColoredTilePulseEffect.field_i = param7;
           DreamsAnimation.field_x = param3;
           HomingMissileAnimation.field_G = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());

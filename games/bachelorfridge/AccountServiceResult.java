@@ -48,7 +48,7 @@ final class AccountServiceResult {
         var7 = BachelorFridge.field_y;
         try {
           pu.field_j = param1;
-          rga.field_a = pu.field_j.field_G;
+          EmailValidationError.field_a = pu.field_j.field_G;
           if (param2 != -111) {
             var8 = (BattleScreen) null;
             AccountServiceResult.a((Sprite) null, (BattleScreen) null, (byte) 68);
@@ -63,8 +63,8 @@ final class AccountServiceResult {
           }
           NameSuggestionsPanel.field_G = stackIn_9_0;
           vj.field_m = param0;
-          if (null != rga.field_a) {
-            var4_ref_ad__ = rga.field_a;
+          if (null != EmailValidationError.field_a) {
+            var4_ref_ad__ = EmailValidationError.field_a;
             for (var5 = 0; var4_ref_ad__.length > var5; var5++) {
               var6 = var4_ref_ad__[var5];
               if (var6 != null) {
@@ -72,8 +72,8 @@ final class AccountServiceResult {
               }
             }
             DraggableWidgetContainer.field_F = 0;
-            for (var4 = 0; rga.field_a.length > var4; var4++) {
-              if (rga.field_a[var4] != null) {
+            for (var4 = 0; EmailValidationError.field_a.length > var4; var4++) {
+              if (EmailValidationError.field_a[var4] != null) {
                 DraggableWidgetContainer.field_F = DraggableWidgetContainer.field_F + 1;
               }
             }

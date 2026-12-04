@@ -137,17 +137,17 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
             return;
           }
           if (param0 == 0) {
-            ffa.a("terms.ws", 12);
+            ffa.queueAccountPageAction("terms.ws", 12);
             return;
           }
           if (param0 == 1) {
-            ffa.a("privacy.ws", 12);
+            ffa.queueAccountPageAction("privacy.ws", 12);
             return;
           }
           if (param0 != 2) {
             return;
           }
-          ffa.a("conduct.ws", 12);
+          ffa.queueAccountPageAction("conduct.ws", 12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
