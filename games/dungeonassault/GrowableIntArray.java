@@ -231,11 +231,11 @@ final class GrowableIntArray {
               for (var2 = 0; var2 < 112; var2++) {
                 SpriteFrameSkin.field_e[var2] = false;
               }
-              GuestPlayConfirmationForm.field_M = dl.field_b;
+              GuestPlayConfirmationForm.field_M = KeyboardQueueState.field_b;
             } else {
-              while (dl.field_b != GuestPlayConfirmationForm.field_M) {
-                var2 = RaiderRecruitmentScreen.field_r[dl.field_b];
-                dl.field_b = 127 & dl.field_b + 1;
+              while (KeyboardQueueState.field_b != GuestPlayConfirmationForm.field_M) {
+                var2 = RaiderRecruitmentScreen.field_r[KeyboardQueueState.field_b];
+                KeyboardQueueState.field_b = 127 & KeyboardQueueState.field_b + 1;
                 if (0 <= var2) {
                   SpriteFrameSkin.field_e[var2] = true;
                   continue;
@@ -246,7 +246,7 @@ final class GrowableIntArray {
             if (param0 <= 28) {
               return;
             }
-            CombatState.field_x = ka.field_c;
+            CombatState.field_x = KeyboardEventState.field_c;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jj {
+final class DungeonConstructionBudget {
     static RgbSprite field_b;
     static String field_d;
     static int field_c;

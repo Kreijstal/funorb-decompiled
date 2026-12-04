@@ -13,16 +13,16 @@ final class HighscoreServiceReplies {
           HighscoreServiceReplies.getMenuChoiceLabel(65, -11);
         }
         var2 = DualLinkNode.field_m[param0];
-        if (param0 == 10 && (g.field_Hb == 0 ||
+        if (param0 == 10 && (RaidPresentationResources.field_Hb == 0 ||
           Bzip2State.field_z == 0 ||
-          g.field_Hb == 12 ||
+          RaidPresentationResources.field_Hb == 12 ||
           12 == Bzip2State.field_z ||
-          g.field_Hb == 1 ||
+          RaidPresentationResources.field_Hb == 1 ||
           Bzip2State.field_z == 1)) {
           var2 = DualLinkNode.field_m[9];
         }
         if (param0 == 28) {
-          if (!gl.field_Lb) {
+          if (!DungeonViewSettings.field_Lb) {
             stackIn_16_0 = DelegatingCanvas.field_g;
           } else {
             stackIn_16_0 = DungeonRaidScreen.field_V;

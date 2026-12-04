@@ -185,7 +185,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           }
           if (1 == param1) {
             this.field_O = param2 + (-this.field_v - param6);
-            ah.field_b = this;
+            StartupRenderingSupport.field_b = this;
             this.field_K = -param3 + param4 - this.field_q;
           }
           this.field_y = param1;
@@ -245,11 +245,11 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     final static void f(byte param0) {
         InsetIconLabelRenderer.field_s = 10;
         DialControlRenderer.field_c = false;
-        ke.field_b = vd.field_a;
+        SocialListConnectionState.field_b = vd.field_a;
         if (param0 != 100) {
           return;
         }
-        jm.sendRaidTargetSearchQuery(param0 ^ -17601);
+        ClientSocialListSupport.sendRaidTargetSearchQuery(param0 ^ -17601);
     }
 
     final static boolean a(int param0, int param1) {

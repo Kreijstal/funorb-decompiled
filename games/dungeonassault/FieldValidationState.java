@@ -77,7 +77,7 @@ final class FieldValidationState {
           if (!VerticalScrollbar.c(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
             return false;
           }
-          if (no.field_d != 0 &&
+          if (ClientTooltipState.field_d != 0 &&
             -1 == DequeWidgetContainer.field_G) {
             DequeWidgetContainer.field_G = SoundCache.field_c;
             IntegerListNode.field_i = AchievementIconEntry.field_k;
@@ -195,7 +195,7 @@ final class FieldValidationState {
           if (!VerticalScrollbar.c(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
             return false;
           }
-          if (no.field_d != 0 &&
+          if (ClientTooltipState.field_d != 0 &&
             -1 == DequeWidgetContainer.field_G) {
             DequeWidgetContainer.field_G = SoundCache.field_c;
             IntegerListNode.field_i = AchievementIconEntry.field_k;
@@ -280,7 +280,7 @@ final class FieldValidationState {
           KeyboardInput.a(true, 0, uo.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
-        if (no.field_d != 0) {
+        if (ClientTooltipState.field_d != 0) {
           if (!VerticalScrollbar.c(AchievementIconEntry.field_k, SoundCache.field_c, (byte) 67)) {
             return false;
           }
@@ -318,7 +318,7 @@ final class FieldValidationState {
         if (!VerticalScrollbar.c(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
           return false;
         }
-        if (no.field_d != 0 &&
+        if (ClientTooltipState.field_d != 0 &&
           -1 == DequeWidgetContainer.field_G) {
           DequeWidgetContainer.field_G = SoundCache.field_c;
           IntegerListNode.field_i = AchievementIconEntry.field_k;

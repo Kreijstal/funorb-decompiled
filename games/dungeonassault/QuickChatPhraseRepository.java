@@ -59,7 +59,7 @@ final class QuickChatPhraseRepository {
             var7 = (java.applet.Applet) null;
             QuickChatPhraseRepository.readRememberedLoginMethod((java.applet.Applet) null, 18);
           }
-          var3 = jg.listRememberedLoginMethods((byte) 24);
+          var3 = FixedPointCosineLookup.listRememberedLoginMethods((byte) 24);
           for (var4 = 0; var4 < var3.length; var4++) {
             var5 = var3[var4];
             if (var5.matchesStoredLoginMethod(var2, 20886)) {

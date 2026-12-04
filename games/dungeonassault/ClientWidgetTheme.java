@@ -63,14 +63,14 @@ final class ClientWidgetTheme {
               var13 = var9 / var8;
               var12 = var8 + (-1 + (var9 % var8 + var13)) / var13 * 2;
             }
-            if (null == pe.field_m) {
-              pe.field_m = new String[16];
+            if (null == QueuedAchievementQuery.field_m) {
+              QueuedAchievementQuery.field_m = new String[16];
             }
-            var11Lifetime1 = this.field_f.wrapText(param2, new int[]{var12}, pe.field_m);
+            var11Lifetime1 = this.field_f.wrapText(param2, new int[]{var12}, QueuedAchievementQuery.field_m);
             var10 = var10 + (-1 + var11Lifetime1) * var7;
             var9 = 0;
             for (var13Lifetime2 = 0; var11Lifetime1 > var13Lifetime2; var13Lifetime2++) {
-              var14 = this.field_f.stringWidth(pe.field_m[var13Lifetime2]);
+              var14 = this.field_f.stringWidth(QueuedAchievementQuery.field_m[var13Lifetime2]);
               if (var14 > var9) {
                 var9 = var14;
               }

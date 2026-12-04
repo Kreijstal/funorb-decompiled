@@ -27,7 +27,7 @@ final class TexturedTitleSprite {
           if (GuestPlayConfirmationForm.field_W != null) {
             InteractiveWidget.h(-116);
             SocketArchiveNetworkClient.setLoadingStatus(10, 75.0f, SavedRasterState.field_s);
-            g.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), param1 - 1041774190);
+            RaidPresentationResources.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), param1 - 1041774190);
             IntHashTable.loadDungeonAudioEffects(9);
             GuestPlayConfirmationForm.field_W = null;
             QuickChatPhraseDefinition.resetFrameTimingHistory(0);
@@ -35,14 +35,14 @@ final class TexturedTitleSprite {
           }
           if (null != DualLinkNode.field_r) {
             SocketArchiveNetworkClient.setLoadingStatus(param1 - 1041792311, 75.0f, SavedRasterState.field_s);
-            g.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), param1 ^ 1041775506);
+            RaidPresentationResources.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), param1 ^ 1041775506);
             DualLinkNode.field_r = null;
             QuickChatPhraseDefinition.resetFrameTimingHistory(0);
             return false;
           }
           if (null != ArchiveLoadStep.field_t) {
             SocketArchiveNetworkClient.setLoadingStatus(10, 80.0f, CurrentRaidView.field_a);
-            g.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), 18131);
+            RaidPresentationResources.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), 18131);
             DungeonMusicAndMenuResources.loadDungeonMusicTracks(-114);
             AsyncUrlDownload.field_k = null;
             ArchiveLoadStep.field_t = null;
@@ -51,7 +51,7 @@ final class TexturedTitleSprite {
           }
           if (null != DungeonWidgetContainer.field_A) {
             SocketArchiveNetworkClient.setLoadingStatus(param1 ^ 1041792331, 84.0f, DungeonGridDimensions.field_i);
-            g.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), 18131);
+            RaidPresentationResources.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), 18131);
             sl.a((byte) -97, param0);
             ArchiveLoadStep.loadMainMenuGraphicsAndFonts((byte) -101);
             DungeonRoomDefinitions.field_c = null;
@@ -61,7 +61,7 @@ final class TexturedTitleSprite {
           }
           if (ImageProducerRasterBuffer.field_p != null) {
             SocketArchiveNetworkClient.setLoadingStatus(param1 ^ 1041792331, 92.0f, AgeValidator.field_n);
-            g.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), param1 ^ 1041775506);
+            RaidPresentationResources.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), param1 ^ 1041775506);
             ArchiveRequest.c((byte) 117);
             ImageProducerRasterBuffer.field_p = null;
             QuickChatPhraseDefinition.resetFrameTimingHistory(0);

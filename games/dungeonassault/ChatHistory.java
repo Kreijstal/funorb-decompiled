@@ -34,8 +34,8 @@ final class ChatHistory {
             var2_int++;
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < IntroSequenceScreen.field_x; var2_intLifetime1++) {
-            if (param0.field_n == nb.field_a[var2_intLifetime1].field_n) {
-              dupTemp$3 = nb.field_a[var2_intLifetime1].b((byte) 115);
+            if (param0.field_n == ChatMessageBuffer.field_a[var2_intLifetime1].field_n) {
+              dupTemp$3 = ChatMessageBuffer.field_a[var2_intLifetime1].b((byte) 115);
               ButtonSelectionGroup.field_j[dupTemp$3] = ButtonSelectionGroup.field_j[dupTemp$3] + 1;
             }
           }
@@ -44,8 +44,8 @@ final class ChatHistory {
           var2_intLifetime2 = 0;
           for (var3 = 0; var3 < IntroSequenceScreen.field_x; var3++) {
             boolean decompiledFrameRemainder0 = true;
-            if (nb.field_a[var3].field_n == param0.field_n) {
-              var4 = nb.field_a[var3].b((byte) 104);
+            if (ChatMessageBuffer.field_a[var3].field_n == param0.field_n) {
+              var4 = ChatMessageBuffer.field_a[var3].b((byte) 104);
               if (ButtonSelectionGroup.field_j[var4] > DiskArchiveRequest.field_H) {
                 ButtonSelectionGroup.field_j[var4] = ButtonSelectionGroup.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -54,13 +54,13 @@ final class ChatHistory {
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              nb.field_a[incrementValue$2] = nb.field_a[var3];
+              ChatMessageBuffer.field_a[incrementValue$2] = ChatMessageBuffer.field_a[var3];
             }
           }
           IntroSequenceScreen.field_x = var2_intLifetime2;
           fieldTemp$1 = IntroSequenceScreen.field_x;
           IntroSequenceScreen.field_x = IntroSequenceScreen.field_x + 1;
-          nb.field_a[fieldTemp$1] = param0;
+          ChatMessageBuffer.field_a[fieldTemp$1] = param0;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

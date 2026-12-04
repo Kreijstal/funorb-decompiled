@@ -1533,7 +1533,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_u13terms", 94);
                 if (var2 != null) {
-                  nj.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  AchievementDisplayState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("login_username_email", 84);
                 if (null != var2) {
@@ -1645,7 +1645,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_username_unavailable", 48);
                 if (null != var2) {
-                  fp.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  MainMenuTitleArtwork.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_username_available", 64);
                 if (var2 != null) {
@@ -1661,7 +1661,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_alert_nameleadingspace", param0 ^ -27136);
                 if (null != var2) {
-                  jm.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ClientSocialListSupport.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_alert_doublespace", 102);
                 if (var2 != null) {
@@ -1721,7 +1721,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_passwordvalid", 84);
                 if (var2 != null) {
-                  dl.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  KeyboardQueueState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_emailvalid", 106);
                 if (var2 != null) {
@@ -1909,7 +1909,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("loading_animations", param0 ^ -27030);
                 if (null != var2) {
-                  nb.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ChatMessageBuffer.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("unpacking_graphics", param0 ^ -27042);
                 if (var2 != null) {
@@ -1945,7 +1945,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("instructions", 108);
                 if (null != var2) {
-                  ue.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  QueuedBinaryServiceSubmission.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("tutorial", param0 ^ -27022);
                 if (var2 != null) {
@@ -2159,7 +2159,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("cont", 106);
                 if (null != var2) {
-                  gl.field_Jb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DungeonViewSettings.field_Jb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("continue_spectating", 60);
                 if (var2 != null) {
@@ -2563,27 +2563,27 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,0", 68);
                 if (var2 != null) {
-                  ke.field_c[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  SocialListConnectionState.field_c[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,1", 100);
                 if (var2 != null) {
-                  ke.field_c[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  SocialListConnectionState.field_c[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,2", 64);
                 if (var2 != null) {
-                  ke.field_c[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  SocialListConnectionState.field_c[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,3", 78);
                 if (var2 != null) {
-                  ke.field_c[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  SocialListConnectionState.field_c[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,4", 106);
                 if (null != var2) {
-                  ke.field_c[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  SocialListConnectionState.field_c[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,5", 118);
                 if (null != var2) {
-                  ke.field_c[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  SocialListConnectionState.field_c[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("keychar_the_character_under_questionmark", 62);
                 if (null != var2) {
@@ -2723,7 +2723,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("fs_button_cancel", 104);
                 if (null != var2) {
-                  jg.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  FixedPointCosineLookup.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("fs_accept_aftercancel", 54);
                 if (var2 != null) {
@@ -2747,7 +2747,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("fs_button_members", 68);
                 if (var2 != null) {
-                  mn.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ClientScreenTransitionState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("fs_unavailable", param0 ^ -27130);
                 if (null != var2) {
@@ -2759,7 +2759,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("fs_focus", 50);
                 if (null != var2) {
-                  jg.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  FixedPointCosineLookup.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("fs_focus_or_resolution", param0 ^ -27020);
                 if (var2 != null) {
@@ -2799,7 +2799,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("mb_achievement_count_2", 52);
                 if (var2 != null) {
-                  jm.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ClientSocialListSupport.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("mb_exclusive_1", 66);
                 if (null != var2) {
@@ -2807,7 +2807,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("mb_exclusive_2", 89);
                 if (null != var2) {
-                  cg.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  AchievementTitleArtwork.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("me_extra_benefits", 49);
                 if (var2 != null) {
@@ -2967,7 +2967,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("discard", 105);
                 if (var2 != null) {
-                  jg.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  FixedPointCosineLookup.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("mustlogin4,1", 83);
                 if (var2 != null) {
@@ -2999,7 +2999,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("mustlogin_notloggedin", 66);
                 if (var2 != null) {
-                  kp.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ClientShutdownSupport.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("mustlogin_alternate,1", 121);
                 if (var2 != null) {

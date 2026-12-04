@@ -6,7 +6,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     static String field_Lb;
     private boolean field_Mb;
     static MenuSelectionInput field_Jb;
-    static g field_Ib;
+    static RaidPresentationResources field_Ib;
     private boolean field_Db;
     private boolean field_Gb;
     static int field_Kb;
@@ -234,7 +234,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             EmailLoginCredentials.field_m = SpriteAnimation.field_h;
           }
           boolean decompiledFrameRemainder0 = true;
-          no.field_a = no.field_a + 1;
+          ClientTooltipState.field_a = ClientTooltipState.field_a + 1;
           if (param0 == null) {
             decompiledFrameRemainder0 = (ScreenWipeTransition.field_c == null);
           } else {
@@ -242,8 +242,8 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           if (decompiledFrameRemainder0) {
             if (!CachedArchiveSource.field_f) {
-              if (no.field_a >= MusicPatchNode.field_z) {
-                stackIn_18_0 = (no.field_a < ConfirmedEmailAvailabilityValidator.field_p + MusicPatchNode.field_z) ? 1 : 0;
+              if (ClientTooltipState.field_a >= MusicPatchNode.field_z) {
+                stackIn_18_0 = (ClientTooltipState.field_a < ConfirmedEmailAvailabilityValidator.field_p + MusicPatchNode.field_z) ? 1 : 0;
               } else {
                 stackIn_18_0 = 0;
               }
@@ -252,15 +252,15 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             }
             var2_int = stackIn_18_0;
             if (param0 == null) {
-              no.field_a = 0;
+              ClientTooltipState.field_a = 0;
             } else {
               if (CachedArchiveSource.field_f) {
-                no.field_a = MusicPatchNode.field_z;
+                ClientTooltipState.field_a = MusicPatchNode.field_z;
               } else {
                 if (var2_int == 0) {
-                  no.field_a = 0;
+                  ClientTooltipState.field_a = 0;
                 } else {
-                  no.field_a = MusicPatchNode.field_z;
+                  ClientTooltipState.field_a = MusicPatchNode.field_z;
                 }
               }
             }
@@ -275,16 +275,16 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             ScaledAnimationFrameCache.field_l = EmailLoginCredentials.field_m;
           }
           if (!CachedArchiveSource.field_f &&
-            no.field_a < MusicPatchNode.field_z &&
+            ClientTooltipState.field_a < MusicPatchNode.field_z &&
             RoomConstructionOptionWidget.field_U) {
             ScaledAnimationFrameCache.field_l = EmailLoginCredentials.field_m;
-            no.field_a = 0;
+            ClientTooltipState.field_a = 0;
             IntrusiveNodeHashTable.field_c = ProgressUpdateRequest.field_q;
           }
           ScreenWipeTransition.field_c = param0;
           if (CachedArchiveSource.field_f &&
-            NanoFrameTimer.field_i == no.field_a) {
-            no.field_a = 0;
+            NanoFrameTimer.field_i == ClientTooltipState.field_a) {
+            ClientTooltipState.field_a = 0;
             CachedArchiveSource.field_f = false;
           }
           EmailLoginCredentials.field_m = -1;

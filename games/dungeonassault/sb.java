@@ -14,7 +14,7 @@ final class sb {
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void clearDecodedSpriteBuffers(int param0) {
         if (param0 == 500) {
           MusicPatchPcmStream.field_t = null;
           uo.field_b = null;

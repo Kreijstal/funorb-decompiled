@@ -37,7 +37,7 @@ final class LogoMeshMaterial {
           try {
             var3 = "";
             if (param0 != null) {
-              var3 = hc.formatCompactExceptionTrace(9, param0);
+              var3 = IncomingGamePacketState.formatCompactExceptionTrace(9, param0);
             }
             if (param2 != null) {
               if (param0 != null) {
@@ -59,10 +59,10 @@ final class LogoMeshMaterial {
             stackIn_14_3 = null;
             stackIn_14_4 = TextHotspotBounds.field_q.getCodeBase();
             stackIn_14_5 = new StringBuilder().append("clienterror.ws?c=").append(CipherPacketBuffer.field_s).append("&u=");
-            if (pe.field_o != null) {
+            if (QueuedAchievementQuery.field_o != null) {
               stackIn_15_2 = null;
               stackIn_15_3 = null;
-              stackIn_15_6 = pe.field_o;
+              stackIn_15_6 = QueuedAchievementQuery.field_o;
             } else {
               stackIn_15_2 = null;
               stackIn_15_3 = null;

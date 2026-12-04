@@ -78,7 +78,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           var3_int = param2.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            var4 = jm.normalizeDisplayName((byte) 59, param2);
+            var4 = ClientSocialListSupport.normalizeDisplayName((byte) 59, param2);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!DecodedSpriteMetrics.isAccountNameSeparator(var4.charAt(0), -128) &&
@@ -103,10 +103,10 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
                 if (0 >= var5) {
                   return null;
                 }
-                stackIn_35_0 = jm.field_e;
+                stackIn_35_0 = ClientSocialListSupport.field_e;
                 return stackIn_35_0;
               }
-              stackIn_18_0 = jm.field_e;
+              stackIn_18_0 = ClientSocialListSupport.field_e;
               return stackIn_18_0;
             }
             stackIn_13_0 = ContentTransitionDialog.field_zb;
@@ -246,9 +246,9 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var6 = 0;
         try {
           this.field_O = param0;
-          this.field_N = new InteractiveWidget(gl.field_Jb, (WidgetEventListener) null);
+          this.field_N = new InteractiveWidget(DungeonViewSettings.field_Jb, (WidgetEventListener) null);
           this.field_N.field_o = (WidgetRenderer) ((Object) new SkinnedButtonRenderer());
-          var7 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(120), this.getAgreementLinkClosingTag(115)}, nj.field_a, 30496);
+          var7 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(120), this.getAgreementLinkClosingTag(115)}, AchievementDisplayState.field_a, 30496);
           var3 = 20;
           var4 = new DefaultTextWidgetRenderer(MusicPatchNode.field_C, 0, 0, 0, 0, 16777215, -1, 3, 0, MusicPatchNode.field_C.field_H, -1, 2147483647, true);
           this.field_L = new RichTextWidget(var7, var4);

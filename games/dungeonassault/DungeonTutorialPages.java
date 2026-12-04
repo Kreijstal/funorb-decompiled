@@ -25,12 +25,12 @@ final class DungeonTutorialPages {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param0);
-          var3 = jm.normalizeDisplayName((byte) 59, var5);
+          var3 = ClientSocialListSupport.normalizeDisplayName((byte) 59, var5);
           if (param2 >= -22) {
             return true;
           }
           var6 = (CharSequence) ((Object) param1);
-          var4 = jm.normalizeDisplayName((byte) 59, var6);
+          var4 = ClientSocialListSupport.normalizeDisplayName((byte) 59, var6);
           if (var3 == null &&
             var4 == null) {
             return true;

@@ -156,7 +156,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           }
           if (var11 != 0) {
             var10 = var10 + DungeonOverviewScreen.field_v.field_H;
-            DungeonOverviewScreen.field_v.drawCentred(g.field_Jb, param1 >> 1, var10, 1543051, -1);
+            DungeonOverviewScreen.field_v.drawCentred(RaidPresentationResources.field_Jb, param1 >> 1, var10, 1543051, -1);
           }
           var10 = var10 + 2 * DungeonOverviewScreen.field_v.field_H;
           var33 = (Object[]) var5;
@@ -305,7 +305,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           if (param14 <= 108) {
             field_l = (String) null;
           }
-          mn.a(param8, param17, param10, -8);
+          ClientScreenTransitionState.a(param8, param17, param10, -8);
           IntroSlideshow.a(param2, -122, param7, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

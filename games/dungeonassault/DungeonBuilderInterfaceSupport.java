@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class f {
+final class DungeonBuilderInterfaceSupport {
     static RgbSprite field_a;
     static String field_c;
     static RgbSprite field_f;
@@ -101,19 +101,19 @@ final class f {
         return 1;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void resendQueuedGameServiceRequests(int param0, byte param1) {
         int var2_int = 0;
-        jd var3 = null;
+        QueuedGameServiceRequest var3 = null;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var4 = DungeonAssault.field_K;
         try {
           var2_int = -12 / ((param1 + 9) / 36);
-          var3 = (jd) (ta.field_f.beginBackward(-24172));
+          var3 = (QueuedGameServiceRequest) (ta.field_f.beginBackward(-24172));
           while (var3 != null) {
-            DungeonSoundEffectPlayback.a(param0, 62, var3);
-            var3 = (jd) (ta.field_f.nextBackward(4));
+            DungeonSoundEffectPlayback.writeGameServiceRequestPacket(param0, 62, var3);
+            var3 = (QueuedGameServiceRequest) (ta.field_f.nextBackward(4));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

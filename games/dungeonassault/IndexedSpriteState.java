@@ -41,7 +41,7 @@ abstract class IndexedSpriteState {
             IndexedSpriteState.transitionToMusicTrack(-66, true, (MusicTrack) null, -109, 2);
           }
           for (var5 = 0; var3 > var5; var5++) {
-            if (jl.readBooleanBit(param0, -125)) {
+            if (ArchiveChecksumSupport.readBooleanBit(param0, -125)) {
               var6 = new LogoMeshMaterial();
               param0.readBits(74, 24);
               param0.readBits(110, 24);
@@ -108,7 +108,7 @@ abstract class IndexedSpriteState {
             var13 = param3;
             var14 = param8;
             var15 = (var18[var11] & 16711422) >> 1;
-            var10[var11] = var15 - (-nb.bitwiseAnd(65280, var13 >> 9) + (-nb.bitwiseAnd(16711680, var12 >> 1) - nb.bitwiseAnd(var14 >> 17, 255)));
+            var10[var11] = var15 - (-ChatMessageBuffer.bitwiseAnd(65280, var13 >> 9) + (-ChatMessageBuffer.bitwiseAnd(16711680, var12 >> 1) - ChatMessageBuffer.bitwiseAnd(var14 >> 17, 255)));
             param1++;
             param8 = param8 + param2;
             param5 = param5 + param7;

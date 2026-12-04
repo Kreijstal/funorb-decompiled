@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fj {
+final class AchievementScreenEffects {
     static int[] field_g;
     static FlickeringFlameEffect field_f;
     static String[] field_a;

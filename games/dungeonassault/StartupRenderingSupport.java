@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ah {
+final class StartupRenderingSupport {
     static String field_a;
     static DraggableWidgetContainer field_b;
     static String[] field_c;
@@ -29,9 +29,9 @@ final class ah {
           var5 = (-MouseWheelInput.field_d + 250 << 8) / 50;
         }
         if (param0) {
-          ah.clearStaticReferences(-19);
+          StartupRenderingSupport.clearStaticReferences(-19);
         }
-        UiWidget.pushSpriteRasterTarget(hc.field_a, (byte) -91);
+        UiWidget.pushSpriteRasterTarget(IncomingGamePacketState.field_a, (byte) -91);
         RasterProjectionViewport.syncRasterClip();
         SoftwareRasterizer.clearRaster();
         SecondaryNodeDequeIterator.drawStartupLogoMeshes(439027688);
@@ -40,7 +40,7 @@ final class ah {
         }
         CachedArchiveSource.c(true);
         if (MouseWheelInput.field_d < 150) {
-          hc.field_a.drawHalfSize(var3, var4);
+          IncomingGamePacketState.field_a.drawHalfSize(var3, var4);
         } else {
           dm.field_g.drawWithOpacity(15 + var3, var4 + 10, var5);
         }
@@ -173,7 +173,7 @@ final class ah {
           var5_int = param4.getGroupIdByName(param3, 1000);
           if (param1 != 200) {
             var7 = (ResourceArchive) null;
-            ah.loadAlphaMaskFontByName((ResourceArchive) null, 14, (String) null, (String) null, (ResourceArchive) null);
+            StartupRenderingSupport.loadAlphaMaskFontByName((ResourceArchive) null, 14, (String) null, (String) null, (ResourceArchive) null);
           }
           var6 = param4.getFileIdByName(0, param2, var5_int);
           stackIn_3_0 = DefaultTextWidgetRenderer.loadAlphaMaskFontById(param0, param4, var5_int, (byte) 124, var6);
@@ -236,7 +236,7 @@ final class ah {
         ri.field_g.drawScaledSilhouette(0, 0, 32, 32, 0);
         IntrusiveNode.field_c.drawString(var5, 40, 32 + IntrusiveNode.field_c.field_H >> 1, 0, -1);
         NormalMappedRenderTargetStack.restoreRenderTarget();
-        ke.field_e = 0;
+        SocialListConnectionState.field_e = 0;
         pa.field_a = var4;
         sl.field_b = new FlickeringFlameEffect(12 + (var3 >> 1), 32, 8 + var3, 32, 16711680, 768, 224);
     }

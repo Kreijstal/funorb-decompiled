@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fp {
+final class MainMenuTitleArtwork {
     static RgbSprite field_b;
     static String field_e;
     static int[] field_c;
@@ -22,7 +22,7 @@ final class fp {
     final static int a(byte param0) {
         ArchiveLoadStep.field_r.pollArchiveSources((byte) 62);
         if (param0 <= 51) {
-          fp.a((byte) 113);
+          MainMenuTitleArtwork.a((byte) 113);
           if (Raider.field_a.pollNetwork((byte) 60)) {
             return 0;
           }

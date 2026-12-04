@@ -60,7 +60,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   ArchiveLoadQueue.a(-1);
                 } else {
                   if (!this.field_M) {
-                    ue.a(param1 - 178);
+                    QueuedBinaryServiceSubmission.a(param1 - 178);
                   } else {
                     li.c(param1 + 218);
                   }
@@ -230,7 +230,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (param0 != -24327) {
           return;
         }
-        if (n.a((byte) 118) ||
+        if (OverlayActionState.a((byte) 118) ||
           !(this.field_O.field_w.length() <= 0) &&
           !(this.field_R.field_w.length() <= 0)) {
           InteractiveWidget.submitLoginFields(this.field_R.field_w, 11, this.field_O.field_w);

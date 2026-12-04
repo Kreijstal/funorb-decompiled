@@ -329,7 +329,7 @@ final class MusicPatchPcmStream extends PcmStream {
           }
         }
         SectorCacheStore.field_d = -2147483648;
-        n.field_d = -2147483648;
+        OverlayActionState.field_d = -2147483648;
         DungeonGridDimensions.field_e = 2147483647;
         SingleChildWidgetContainer.field_B = 2147483647;
         if (param0 != 31751) {

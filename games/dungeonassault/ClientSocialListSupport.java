@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jm {
+final class ClientSocialListSupport {
     static String[] field_a;
     static String field_g;
     static String field_b;
@@ -22,7 +22,7 @@ final class jm {
           WhirlpoolHasher.field_a[2].drawAdditive(param3, param0, 256);
         }
         if (param2 != 3) {
-          jm.drawDungeonPlanDoorMarkers(125, 94, 37, 21);
+          ClientSocialListSupport.drawDungeonPlanDoorMarkers(125, 94, 37, 21);
         }
         if (6 < param1 &&
           DungeonProfileState.field_d.field_k.isBitSet(param1 + 35, (byte) 117)) {
@@ -52,7 +52,7 @@ final class jm {
           if (0 != param0.field_o ||
             0 != param0.field_m) {
             for (var2_int = 0; var2_int < IntroSequenceScreen.field_x; var2_int++) {
-              var3 = nb.field_a[var2_int];
+              var3 = ChatMessageBuffer.field_a[var2_int];
               if (var3.field_n == 2 &&
                 var3.field_o == param0.field_o &&
                 var3.field_m == param0.field_m) {
@@ -62,7 +62,7 @@ final class jm {
           }
           if (param1 != 116) {
             var5 = (ChatMessage) null;
-            jm.a((ChatMessage) null, (byte) 75);
+            ClientSocialListSupport.a((ChatMessage) null, (byte) 75);
           }
           if (null != param0.field_i) {
           }
@@ -133,7 +133,7 @@ final class jm {
         AccountCreationFlow.field_a = null;
         if (param0) {
           ChatMessage var2 = (ChatMessage) null;
-          jm.a((ChatMessage) null, (byte) -11);
+          ClientSocialListSupport.a((ChatMessage) null, (byte) -11);
         }
     }
 
@@ -157,7 +157,7 @@ final class jm {
         DungeonAssaultScreen.drawOuterPanelShadow(param1 - 1, -1 + param4, 2 + param2, param0 + 2, 192, 64, 3, 192);
         if (param3 >= -73) {
           ChatMessage var6 = (ChatMessage) null;
-          jm.a((ChatMessage) null, (byte) 25);
+          ClientSocialListSupport.a((ChatMessage) null, (byte) 25);
         }
     }
 
@@ -208,7 +208,7 @@ final class jm {
           }
           var5 = new StringBuilder(var4);
           if (param0 != 59) {
-            jm.drawDungeonPlanDoorMarkers(52, -105, -111, 63);
+            ClientSocialListSupport.drawDungeonPlanDoorMarkers(52, -105, -111, 63);
           }
           for (var6 = var2_int; var3 > var6; var6++) {
             var7 = param1.charAt(var6);
@@ -246,7 +246,7 @@ final class jm {
         }
         if (!DialControlRenderer.field_c) {
           DungeonRoomType.field_B.writeCipheredByte((byte) -80, 70);
-          DungeonRoomType.field_B.writeMedium((byte) -106, ke.field_b);
+          DungeonRoomType.field_B.writeMedium((byte) -106, SocialListConnectionState.field_b);
           DungeonRoomType.field_B.writeByte(6, InsetIconLabelRenderer.field_s);
         } else {
           DungeonRoomType.field_B.writeCipheredByte((byte) -113, 71);
@@ -257,7 +257,7 @@ final class jm {
           DungeonRoomType.field_B.backpatchByteLength(DungeonRoomType.field_B.position - var1, -1);
         }
         if (param0 != -17573) {
-          jm.a(false);
+          ClientSocialListSupport.a(false);
         }
     }
 

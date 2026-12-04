@@ -24,7 +24,7 @@ final class DungeonRoomPreviewState {
 
     final static void a(byte param0) {
         int var1 = -31 / ((param0 + 45) / 35);
-        LoginCredentials.field_a = ea.getDefaultClientWidgetTheme(120);
+        LoginCredentials.field_a = DefaultWidgetThemeAccess.getDefaultClientWidgetTheme(120);
         IndexedParticleEmitter.field_w = new ModalDialogHost();
         SkinnedButtonRenderer.a(true, 2591221, true);
     }

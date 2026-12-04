@@ -19,8 +19,8 @@ final class WidgetTransitionPhase {
     }
 
     final static Boolean takeAccountEmailValidationResult(byte param0) {
-        Boolean var1 = fj.field_e;
-        fj.field_e = null;
+        Boolean var1 = AchievementScreenEffects.field_e;
+        AchievementScreenEffects.field_e = null;
         if (param0 != 92) {
           WidgetTransitionPhase.getGlobalAudioMixer((byte) 42);
           return var1;

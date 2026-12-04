@@ -23,9 +23,9 @@ final class DeferredGamePacket extends IntrusiveNode {
     final static String a(int param0) {
         if (param0 != -21) {
           DeferredGamePacket.clearDeclaredStaticReferences(85);
-          return jj.field_d;
+          return DungeonConstructionBudget.field_d;
         }
-        return jj.field_d;
+        return DungeonConstructionBudget.field_d;
     }
 
     DeferredGamePacket(long param0, int param1, byte[] param2) {

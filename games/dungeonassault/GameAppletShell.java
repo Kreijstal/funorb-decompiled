@@ -70,7 +70,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (RememberedLoginMethod.field_c == this &&
             !DiskCacheWorker.field_c) {
-            nj.field_e = 4000L + DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
+            AchievementDisplayState.field_e = 4000L + DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
             return;
           }
           return;
@@ -112,7 +112,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           return;
         }
         try {
-          nj.field_e = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
+          AchievementDisplayState.field_e = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
           CombatState.sleepMillis(0, 5000L);
           ImageProducerRasterBuffer.field_o = null;
           this.shutdownApplet((byte) 116, false);
@@ -243,8 +243,8 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 DungeonSoundEffectPlayback.field_o = LoginRequestType.createFrameTimer((byte) 108);
                 do {
                   boolean decompiledFrameRemainder0 = true;
-                  if (nj.field_e != 0L) {
-                    stackIn_100_0 = compareLongs(nj.field_e, DungeonAssetInitialization.correctedCurrentTimeMillis(-2456));
+                  if (AchievementDisplayState.field_e != 0L) {
+                    stackIn_100_0 = compareLongs(AchievementDisplayState.field_e, DungeonAssetInitialization.correctedCurrentTimeMillis(-2456));
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_100_0 <= 0)) {
@@ -460,12 +460,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           AwtRasterBuffer.field_h.setVisible(true);
           if (QuickChatParameterType.field_d == var2) {
             var3 = QuickChatParameterType.field_d.getInsets();
-            AwtRasterBuffer.field_h.setLocation(aj.field_Gb + var3.left, CheckboxWidget.field_L + var3.top);
+            AwtRasterBuffer.field_h.setLocation(MeshCoordinateDecoding.field_Gb + var3.left, CheckboxWidget.field_L + var3.top);
             if (var4 != 0) {
-              AwtRasterBuffer.field_h.setLocation(aj.field_Gb, CheckboxWidget.field_L);
+              AwtRasterBuffer.field_h.setLocation(MeshCoordinateDecoding.field_Gb, CheckboxWidget.field_L);
             }
           } else {
-            AwtRasterBuffer.field_h.setLocation(aj.field_Gb, CheckboxWidget.field_L);
+            AwtRasterBuffer.field_h.setLocation(MeshCoordinateDecoding.field_Gb, CheckboxWidget.field_L);
           }
           AwtRasterBuffer.field_h.addFocusListener((java.awt.event.FocusListener) (this));
           AwtRasterBuffer.field_h.requestFocus();
@@ -493,7 +493,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         try {
           if (this == RememberedLoginMethod.field_c &&
             !DiskCacheWorker.field_c) {
-            nj.field_e = 0L;
+            AchievementDisplayState.field_e = 0L;
             return;
           }
           return;
@@ -556,12 +556,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             this.renderFrame((byte) -82);
           }
           var2_long = DungeonAssetInitialization.correctedCurrentTimeMillis(param0 - 2455);
-          var4 = IconLabelTooltip.field_g[jl.field_d];
-          IconLabelTooltip.field_g[jl.field_d] = var2_long;
+          var4 = IconLabelTooltip.field_g[ArchiveChecksumSupport.field_d];
+          IconLabelTooltip.field_g[ArchiveChecksumSupport.field_d] = var2_long;
           if (var4 != 0L &&
             var4 >= var2_long) {
           }
-          jl.field_d = 1 + jl.field_d & 31;
+          ArchiveChecksumSupport.field_d = 1 + ArchiveChecksumSupport.field_d & 31;
           var6 = this;
           synchronized (var6) {
             DungeonWidget.field_o = rn.field_b;
@@ -660,7 +660,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (var4 != 0L &&
             var2_long > var4) {
             var6_int = (int)(var2_long - var4);
-            bc.field_a = (32000 + (var6_int >> 1)) / var6_int;
+            ClientFrameRateCounter.field_a = (32000 + (var6_int >> 1)) / var6_int;
           }
           DungeonWidgetContainer.field_K = 31 & DungeonWidgetContainer.field_K + 1;
           fieldTemp$1 = sb.field_b;
@@ -673,12 +673,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             if (null != QuickChatParameterType.field_d &&
               null == DefaultTextWidgetRenderer.field_k) {
               var6 = QuickChatParameterType.field_d.getInsets();
-              AwtRasterBuffer.field_h.setLocation(var6.left + aj.field_Gb, CheckboxWidget.field_L + var6.top);
+              AwtRasterBuffer.field_h.setLocation(var6.left + MeshCoordinateDecoding.field_Gb, CheckboxWidget.field_L + var6.top);
               if (DungeonAssault.field_K != 0) {
-                AwtRasterBuffer.field_h.setLocation(aj.field_Gb, CheckboxWidget.field_L);
+                AwtRasterBuffer.field_h.setLocation(MeshCoordinateDecoding.field_Gb, CheckboxWidget.field_L);
               }
             } else {
-              AwtRasterBuffer.field_h.setLocation(aj.field_Gb, CheckboxWidget.field_L);
+              AwtRasterBuffer.field_h.setLocation(MeshCoordinateDecoding.field_Gb, CheckboxWidget.field_L);
             }
           }
           this.renderFrame((byte) 38);
@@ -835,7 +835,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               OverheadDungeonViewport.field_h = param4;
               CipherPacketBuffer.field_s = param6;
               RememberedLoginMethod.field_c = this;
-              aj.field_Gb = 0;
+              MeshCoordinateDecoding.field_Gb = 0;
               TextHotspotBounds.field_q = DebouncedFieldValidator.c(true);
               dupTemp$0 = new PlatformTaskDispatcher(param0, param2, param5, true);
               SavedRasterState.field_A = dupTemp$0;

@@ -98,7 +98,7 @@ final class CheckboxWidget extends InteractiveWidget {
             stackIn_6_0 = mp.field_a.stringWidth(param2);
             return stackIn_6_0;
           }
-          stackIn_4_0 = hc.field_e.stringWidth(param2);
+          stackIn_4_0 = IncomingGamePacketState.field_e.stringWidth(param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -165,7 +165,7 @@ final class CheckboxWidget extends InteractiveWidget {
             stackIn_6_0 = mp.field_a.stringWidth(param2);
             return stackIn_6_0;
           }
-          stackIn_4_0 = hc.field_e.stringWidth(param2);
+          stackIn_4_0 = IncomingGamePacketState.field_e.stringWidth(param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

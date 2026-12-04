@@ -29,11 +29,11 @@ final class DungeonGridAndButtonResources {
           var4 = ub.field_q[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
-            var5[var6] = uo.field_b[nb.bitwiseAnd(255, (int) var4[var6])];
+            var5[var6] = uo.field_b[ChatMessageBuffer.bitwiseAnd(255, (int) var4[var6])];
           }
           var1[var2] = new RgbSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], DecodedSpriteMetrics.field_f[var2], DialControlRenderer.field_k[var2], var5);
         }
-        sb.a(500);
+        sb.clearDecodedSpriteBuffers(500);
         return var1;
     }
 
@@ -50,8 +50,8 @@ final class DungeonGridAndButtonResources {
           var2 = -(DungeonGridDimensions.field_d * (-1 + DungeonGridDimensions.field_j)) + param1;
           var3 = var2 + DungeonGridDimensions.field_j;
         }
-        int var4 = ue.field_j[var2];
-        int var5 = ue.field_j[var3];
+        int var4 = QueuedBinaryServiceSubmission.field_j[var2];
+        int var5 = QueuedBinaryServiceSubmission.field_j[var3];
         if (var5 != var4) {
           SocialContactNode.field_Jb.setBit(param1, -116);
           UiWidget.replaceDungeonRegionLabel(var5, (byte) -113, var4);

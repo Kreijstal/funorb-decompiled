@@ -199,7 +199,7 @@ abstract class TextLayout {
         return this.field_e.length;
     }
 
-    final static void b(boolean param0) {
+    final static void copyCachedRandomSeed(boolean param0) {
         try {
           if (PcmOutputWorker.field_b != null) {
             try {
@@ -344,7 +344,7 @@ abstract class TextLayout {
         return stackIn_7_0;
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int[][] param9, int param10, boolean param11, int param12) {
+    final static void registerDungeonRoomType(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int[][] param9, int param10, boolean param11, int param12) {
         if (param8 != 0) {
           return;
         }
@@ -355,7 +355,7 @@ abstract class TextLayout {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean hasStartupLogoAnimationFinished(boolean param0) {
         if (!param0) {
           return false;
         }

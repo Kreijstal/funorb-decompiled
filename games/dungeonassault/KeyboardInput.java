@@ -27,7 +27,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             stackIn_7_0 = SavedRasterState.field_x.stringWidth(param1);
             return stackIn_7_0;
           }
-          stackIn_5_0 = n.field_c.stringWidth(param1);
+          stackIn_5_0 = OverlayActionState.field_c.stringWidth(param1);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -52,11 +52,11 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
             if (var2_int != 0 &&
               var2_int != 65535 &&
               InsetIconLabelRenderer.isSupportedCp1252KeyCharacter(-161, (char) var2_int)) {
-              var3 = 127 & ka.field_c + 1;
+              var3 = 127 & KeyboardEventState.field_c + 1;
               if (var3 != ArchiveSourceManager.field_i) {
-                StandardContentDialog.field_Db[ka.field_c] = -1;
-                ClientException.field_a[ka.field_c] = (char)var2_int;
-                ka.field_c = var3;
+                StandardContentDialog.field_Db[KeyboardEventState.field_c] = -1;
+                ClientException.field_a[KeyboardEventState.field_c] = (char)var2_int;
+                KeyboardEventState.field_c = var3;
               }
             }
           }
@@ -74,7 +74,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
           FindDragonDialog.field_p = param1;
           DisplayNameSelectionPanel.field_L = param2;
           ArchiveLoadStep.field_k = param0 ? true : false;
-          hc.field_b = param2 != null ? param2.field_a : 0;
+          IncomingGamePacketState.field_b = param2 != null ? param2.field_a : 0;
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "og.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -164,7 +164,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               var2_int >= 0) {
               RaiderRecruitmentScreen.field_r[GuestPlayConfirmationForm.field_M] = ~var2_int;
               GuestPlayConfirmationForm.field_M = 127 & 1 + GuestPlayConfirmationForm.field_M;
-              if (dl.field_b == GuestPlayConfirmationForm.field_M) {
+              if (KeyboardQueueState.field_b == GuestPlayConfirmationForm.field_M) {
                 GuestPlayConfirmationForm.field_M = -1;
               }
             }
@@ -313,16 +313,16 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
               var2_int >= 0) {
               RaiderRecruitmentScreen.field_r[GuestPlayConfirmationForm.field_M] = var2_int;
               GuestPlayConfirmationForm.field_M = 1 + GuestPlayConfirmationForm.field_M & 127;
-              if (dl.field_b == GuestPlayConfirmationForm.field_M) {
+              if (KeyboardQueueState.field_b == GuestPlayConfirmationForm.field_M) {
                 GuestPlayConfirmationForm.field_M = -1;
               }
             }
             if (var2_int >= 0) {
-              var3 = 127 & 1 + ka.field_c;
+              var3 = 127 & 1 + KeyboardEventState.field_c;
               if (var3 != ArchiveSourceManager.field_i) {
-                StandardContentDialog.field_Db[ka.field_c] = var2_int;
-                ClientException.field_a[ka.field_c] = (char)0;
-                ka.field_c = var3;
+                StandardContentDialog.field_Db[KeyboardEventState.field_c] = var2_int;
+                ClientException.field_a[KeyboardEventState.field_c] = (char)0;
+                KeyboardEventState.field_c = var3;
               }
             }
             var3Lifetime1 = param0.getModifiers();

@@ -18,8 +18,8 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
           this.field_p = param0;
           this.field_n = param1;
           this.field_q = param2;
-          this.field_m = ValidationStatusWidget.a((-jm.field_i.field_y + this.field_a >> 1) + this.field_k, -(2 * jm.field_i.field_v) + (this.field_i + this.field_j) - 24, IntrusiveNode.field_c, jm.field_i, -39, "Accept");
-          this.field_r = ValidationStatusWidget.a((this.field_a - jm.field_i.field_y >> 1) + this.field_k, -16 + (this.field_i + (this.field_j - jm.field_i.field_v)), IntrusiveNode.field_c, jm.field_i, -70, "Cancel");
+          this.field_m = ValidationStatusWidget.a((-ClientSocialListSupport.field_i.field_y + this.field_a >> 1) + this.field_k, -(2 * ClientSocialListSupport.field_i.field_v) + (this.field_i + this.field_j) - 24, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -39, "Accept");
+          this.field_r = ValidationStatusWidget.a((this.field_a - ClientSocialListSupport.field_i.field_y >> 1) + this.field_k, -16 + (this.field_i + (this.field_j - ClientSocialListSupport.field_i.field_v)), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -70, "Cancel");
           this.field_f.addFirst(this.field_m, false);
           this.field_f.addFirst(this.field_r, false);
         } catch (RuntimeException runtimeException) {
@@ -83,7 +83,7 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
           this.field_s = DefaultTextWidgetRenderer.field_s == this.field_m ? true : false;
           this.field_d = true;
         }
-        if (no.field_d == 1) {
+        if (ClientTooltipState.field_d == 1) {
           var2 = this.hitTestAllocationSlider((byte) 113, SoundCache.field_c, AchievementIconEntry.field_k);
           if (var2 != -1) {
             this.field_o = var2;
@@ -147,8 +147,8 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
         IntrusiveNode.field_c.drawString(Integer.toString(this.field_o), -30 + var2, var4 + 36, 16711680, -1);
         DungeonAssaultScreen.field_i[1].draw(var2, var4 + 20);
         IntrusiveNode.field_c.drawString(Integer.toString(this.field_n - this.field_o), 20 + var2, 36 + var4, 65280, -1);
-        ue.field_i[1].draw(this.field_k + 20, 24 + this.field_j);
-        ue.field_i[0].draw(-36 + (this.field_a + this.field_k), this.field_j + 24);
+        QueuedBinaryServiceSubmission.field_i[1].draw(this.field_k + 20, 24 + this.field_j);
+        QueuedBinaryServiceSubmission.field_i[0].draw(-36 + (this.field_a + this.field_k), this.field_j + 24);
     }
 
     static {

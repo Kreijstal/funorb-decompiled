@@ -69,41 +69,41 @@ final class LogoMeshDecoder {
           if (0 < var2_int) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = jl.readBooleanBit(param1, -123) ? 1 : 0;
-          var4 = jl.readBooleanBit(param1, 90) ? 1 : 0;
+          var3 = ArchiveChecksumSupport.readBooleanBit(param1, -123) ? 1 : 0;
+          var4 = ArchiveChecksumSupport.readBooleanBit(param1, 90) ? 1 : 0;
           var5 = new TriangleMesh();
           var5.field_B = (short)param1.readBits(-101, 16);
-          var5.field_L = aj.a(param1, var5.field_L, (byte) 31, 16);
-          var5.field_S = aj.a(param1, var5.field_S, (byte) 31, 16);
-          var5.field_z = aj.a(param1, var5.field_z, (byte) 31, 16);
+          var5.field_L = MeshCoordinateDecoding.a(param1, var5.field_L, (byte) 31, 16);
+          var5.field_S = MeshCoordinateDecoding.a(param1, var5.field_S, (byte) 31, 16);
+          var5.field_z = MeshCoordinateDecoding.a(param1, var5.field_z, (byte) 31, 16);
           var5.field_h = (short)param1.readBits(-43, 16);
-          var5.field_A = aj.a(param1, var5.field_A, (byte) 31, 16);
-          var5.field_x = aj.a(param1, var5.field_x, (byte) 31, 16);
-          var5.field_N = aj.a(param1, var5.field_N, (byte) 31, 16);
+          var5.field_A = MeshCoordinateDecoding.a(param1, var5.field_A, (byte) 31, 16);
+          var5.field_x = MeshCoordinateDecoding.a(param1, var5.field_x, (byte) 31, 16);
+          var5.field_N = MeshCoordinateDecoding.a(param1, var5.field_N, (byte) 31, 16);
           if (param0) {
             field_a = (String) null;
           }
           if (var3 != 0) {
             var5.field_c = (short)param1.readBits(-79, 16);
-            var5.field_d = aj.a(param1, var5.field_d, (byte) 31, 16);
-            var5.field_P = aj.a(param1, var5.field_P, (byte) 31, 16);
-            var5.field_v = aj.a(param1, var5.field_v, (byte) 31, 16);
-            var5.field_e = aj.a(param1, var5.field_e, (byte) 31, 16);
-            var5.field_s = aj.a(param1, var5.field_s, (byte) 31, 16);
-            var5.field_F = aj.a(param1, var5.field_F, (byte) 31, 16);
+            var5.field_d = MeshCoordinateDecoding.a(param1, var5.field_d, (byte) 31, 16);
+            var5.field_P = MeshCoordinateDecoding.a(param1, var5.field_P, (byte) 31, 16);
+            var5.field_v = MeshCoordinateDecoding.a(param1, var5.field_v, (byte) 31, 16);
+            var5.field_e = MeshCoordinateDecoding.a(param1, var5.field_e, (byte) 31, 16);
+            var5.field_s = MeshCoordinateDecoding.a(param1, var5.field_s, (byte) 31, 16);
+            var5.field_F = MeshCoordinateDecoding.a(param1, var5.field_F, (byte) 31, 16);
           }
           if (var4 != 0) {
             param1.readBits(-97, 16);
-            var5.field_t = aj.a(param1, var5.field_t, (byte) 31, 16);
-            var5.field_Q = aj.a(param1, var5.field_Q, (byte) 31, 16);
-            var5.field_I = aj.a(param1, var5.field_I, (byte) 31, 16);
-            var5.field_n = aj.a(param1, var5.field_n, (byte) 31, 16);
-            var5.field_C = aj.a(param1, var5.field_C, (byte) 31, 16);
+            var5.field_t = MeshCoordinateDecoding.a(param1, var5.field_t, (byte) 31, 16);
+            var5.field_Q = MeshCoordinateDecoding.a(param1, var5.field_Q, (byte) 31, 16);
+            var5.field_I = MeshCoordinateDecoding.a(param1, var5.field_I, (byte) 31, 16);
+            var5.field_n = MeshCoordinateDecoding.a(param1, var5.field_n, (byte) 31, 16);
+            var5.field_C = MeshCoordinateDecoding.a(param1, var5.field_C, (byte) 31, 16);
           }
-          if (jl.readBooleanBit(param1, -120)) {
-            var5.field_o = aj.a(param1, var5.field_o, (byte) 31, 16);
+          if (ArchiveChecksumSupport.readBooleanBit(param1, -120)) {
+            var5.field_o = MeshCoordinateDecoding.a(param1, var5.field_o, (byte) 31, 16);
           }
-          if (jl.readBooleanBit(param1, 95)) {
+          if (ArchiveChecksumSupport.readBooleanBit(param1, 95)) {
             var5.field_y = DungeonWidget.readPackedByteArray(param1, false, 16, var5.field_y);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_y.length; var7++) {

@@ -174,7 +174,7 @@ final class MidiPcmStream extends PcmStream {
 
     private final void setDefaultProgram(byte param0, int param1, int param2) {
         this.field_J[param2] = param1;
-        this.field_K[param2] = nb.bitwiseAnd(-128, param1);
+        this.field_K[param2] = ChatMessageBuffer.bitwiseAnd(-128, param1);
         if (param0 >= -54) {
           this.field_N = (int[]) null;
         }
@@ -236,7 +236,7 @@ final class MidiPcmStream extends PcmStream {
         var5 = 0;
         var3 = var5;
         while (var5 < 16) {
-          this.field_K[var5] = nb.bitwiseAnd(this.field_J[var5], -128);
+          this.field_K[var5] = ChatMessageBuffer.bitwiseAnd(this.field_J[var5], -128);
           var5++;
           if (var4 == 0) {
             continue;
@@ -1100,49 +1100,49 @@ final class MidiPcmStream extends PcmStream {
         var5Lifetime4 = param0 >> 8 & 127;
         var6Lifetime3 = (param0 & 8364021) >> 16;
         if (0 == var5Lifetime4) {
-          this.field_K[var4Lifetime4] = (var6Lifetime3 << 14) + nb.bitwiseAnd(this.field_K[var4Lifetime4], -2080769);
+          this.field_K[var4Lifetime4] = (var6Lifetime3 << 14) + ChatMessageBuffer.bitwiseAnd(this.field_K[var4Lifetime4], -2080769);
         }
         if (32 == var5Lifetime4) {
-          this.field_K[var4Lifetime4] = (var6Lifetime3 << 7) + nb.bitwiseAnd(this.field_K[var4Lifetime4], -16257);
+          this.field_K[var4Lifetime4] = (var6Lifetime3 << 7) + ChatMessageBuffer.bitwiseAnd(this.field_K[var4Lifetime4], -16257);
         }
         if (1 == var5Lifetime4) {
-          this.field_U[var4Lifetime4] = (var6Lifetime3 << 7) + nb.bitwiseAnd(this.field_U[var4Lifetime4], -16257);
+          this.field_U[var4Lifetime4] = (var6Lifetime3 << 7) + ChatMessageBuffer.bitwiseAnd(this.field_U[var4Lifetime4], -16257);
         }
         if (var5Lifetime4 == 33) {
-          this.field_U[var4Lifetime4] = nb.bitwiseAnd(-128, this.field_U[var4Lifetime4]) + var6Lifetime3;
+          this.field_U[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(-128, this.field_U[var4Lifetime4]) + var6Lifetime3;
         }
         if (var5Lifetime4 == 5) {
-          this.field_s[var4Lifetime4] = (var6Lifetime3 << 7) + nb.bitwiseAnd(this.field_s[var4Lifetime4], -16257);
+          this.field_s[var4Lifetime4] = (var6Lifetime3 << 7) + ChatMessageBuffer.bitwiseAnd(this.field_s[var4Lifetime4], -16257);
         }
         if (37 == var5Lifetime4) {
-          this.field_s[var4Lifetime4] = var6Lifetime3 + nb.bitwiseAnd(-128, this.field_s[var4Lifetime4]);
+          this.field_s[var4Lifetime4] = var6Lifetime3 + ChatMessageBuffer.bitwiseAnd(-128, this.field_s[var4Lifetime4]);
         }
         if (var5Lifetime4 == 7) {
-          this.field_q[var4Lifetime4] = (var6Lifetime3 << 7) + nb.bitwiseAnd(this.field_q[var4Lifetime4], -16257);
+          this.field_q[var4Lifetime4] = (var6Lifetime3 << 7) + ChatMessageBuffer.bitwiseAnd(this.field_q[var4Lifetime4], -16257);
         }
         if (var5Lifetime4 == 39) {
-          this.field_q[var4Lifetime4] = nb.bitwiseAnd(-128, this.field_q[var4Lifetime4]) + var6Lifetime3;
+          this.field_q[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(-128, this.field_q[var4Lifetime4]) + var6Lifetime3;
         }
         if (var5Lifetime4 == 10) {
-          this.field_n[var4Lifetime4] = (var6Lifetime3 << 7) + nb.bitwiseAnd(this.field_n[var4Lifetime4], -16257);
+          this.field_n[var4Lifetime4] = (var6Lifetime3 << 7) + ChatMessageBuffer.bitwiseAnd(this.field_n[var4Lifetime4], -16257);
         }
         if (var5Lifetime4 == 42) {
-          this.field_n[var4Lifetime4] = var6Lifetime3 + nb.bitwiseAnd(-128, this.field_n[var4Lifetime4]);
+          this.field_n[var4Lifetime4] = var6Lifetime3 + ChatMessageBuffer.bitwiseAnd(-128, this.field_n[var4Lifetime4]);
         }
         if (var5Lifetime4 == 11) {
-          this.field_m[var4Lifetime4] = (var6Lifetime3 << 7) + nb.bitwiseAnd(this.field_m[var4Lifetime4], -16257);
+          this.field_m[var4Lifetime4] = (var6Lifetime3 << 7) + ChatMessageBuffer.bitwiseAnd(this.field_m[var4Lifetime4], -16257);
         }
         if (43 == var5Lifetime4) {
-          this.field_m[var4Lifetime4] = var6Lifetime3 + nb.bitwiseAnd(-128, this.field_m[var4Lifetime4]);
+          this.field_m[var4Lifetime4] = var6Lifetime3 + ChatMessageBuffer.bitwiseAnd(-128, this.field_m[var4Lifetime4]);
         }
         if (64 == var5Lifetime4) {
           if (var6Lifetime3 >= 64) {
             this.field_G[var4Lifetime4] = mp.bitwiseOr(this.field_G[var4Lifetime4], 1);
             if (var8 != 0) {
-              this.field_G[var4Lifetime4] = nb.bitwiseAnd(this.field_G[var4Lifetime4], -2);
+              this.field_G[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(this.field_G[var4Lifetime4], -2);
             }
           } else {
-            this.field_G[var4Lifetime4] = nb.bitwiseAnd(this.field_G[var4Lifetime4], -2);
+            this.field_G[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(this.field_G[var4Lifetime4], -2);
           }
         }
         if (var5Lifetime4 == 65) {
@@ -1150,24 +1150,24 @@ final class MidiPcmStream extends PcmStream {
             this.field_G[var4Lifetime4] = mp.bitwiseOr(this.field_G[var4Lifetime4], 2);
             if (var8 != 0) {
               this.releaseUnmappedVoices(var4Lifetime4, -1);
-              this.field_G[var4Lifetime4] = nb.bitwiseAnd(this.field_G[var4Lifetime4], -3);
+              this.field_G[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(this.field_G[var4Lifetime4], -3);
             }
           } else {
             this.releaseUnmappedVoices(var4Lifetime4, -1);
-            this.field_G[var4Lifetime4] = nb.bitwiseAnd(this.field_G[var4Lifetime4], -3);
+            this.field_G[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(this.field_G[var4Lifetime4], -3);
           }
         }
         if (var5Lifetime4 == 99) {
-          this.field_N[var4Lifetime4] = (var6Lifetime3 << 7) + nb.bitwiseAnd(127, this.field_N[var4Lifetime4]);
+          this.field_N[var4Lifetime4] = (var6Lifetime3 << 7) + ChatMessageBuffer.bitwiseAnd(127, this.field_N[var4Lifetime4]);
         }
         if (var5Lifetime4 == 98) {
-          this.field_N[var4Lifetime4] = nb.bitwiseAnd(16256, this.field_N[var4Lifetime4]) + var6Lifetime3;
+          this.field_N[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(16256, this.field_N[var4Lifetime4]) + var6Lifetime3;
         }
         if (var5Lifetime4 == 101) {
-          this.field_N[var4Lifetime4] = (var6Lifetime3 << 7) + 16384 + nb.bitwiseAnd(this.field_N[var4Lifetime4], 127);
+          this.field_N[var4Lifetime4] = (var6Lifetime3 << 7) + 16384 + ChatMessageBuffer.bitwiseAnd(this.field_N[var4Lifetime4], 127);
         }
         if (var5Lifetime4 == 100) {
-          this.field_N[var4Lifetime4] = nb.bitwiseAnd(this.field_N[var4Lifetime4], 16256) + (16384 + var6Lifetime3);
+          this.field_N[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(this.field_N[var4Lifetime4], 16256) + (16384 + var6Lifetime3);
         }
         if (120 == var5Lifetime4) {
           this.removeChannelVoices(var4Lifetime4, false);
@@ -1181,25 +1181,25 @@ final class MidiPcmStream extends PcmStream {
         if (var5Lifetime4 == 6) {
           var7 = this.field_N[var4Lifetime4];
           if (var7 == 16384) {
-            this.field_I[var4Lifetime4] = nb.bitwiseAnd(-16257, this.field_I[var4Lifetime4]) + (var6Lifetime3 << 7);
+            this.field_I[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(-16257, this.field_I[var4Lifetime4]) + (var6Lifetime3 << 7);
           }
         }
         if (38 == var5Lifetime4) {
           var7Lifetime1 = this.field_N[var4Lifetime4];
           if (var7Lifetime1 == 16384) {
-            this.field_I[var4Lifetime4] = nb.bitwiseAnd(-128, this.field_I[var4Lifetime4]) + var6Lifetime3;
+            this.field_I[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(-128, this.field_I[var4Lifetime4]) + var6Lifetime3;
           }
         }
         if (var5Lifetime4 == 16) {
-          this.field_o[var4Lifetime4] = nb.bitwiseAnd(-16257, this.field_o[var4Lifetime4]) + (var6Lifetime3 << 7);
+          this.field_o[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(-16257, this.field_o[var4Lifetime4]) + (var6Lifetime3 << 7);
         }
         if (var5Lifetime4 == 48) {
-          this.field_o[var4Lifetime4] = nb.bitwiseAnd(-128, this.field_o[var4Lifetime4]) + var6Lifetime3;
+          this.field_o[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(-128, this.field_o[var4Lifetime4]) + var6Lifetime3;
         }
         if (81 == var5Lifetime4) {
           if (var6Lifetime3 < 64) {
             this.resetChannelVoicePhases(var4Lifetime4, param1 ^ 16418);
-            this.field_G[var4Lifetime4] = nb.bitwiseAnd(this.field_G[var4Lifetime4], -5);
+            this.field_G[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(this.field_G[var4Lifetime4], -5);
             if (var8 != 0) {
               this.field_G[var4Lifetime4] = mp.bitwiseOr(this.field_G[var4Lifetime4], 4);
             }
@@ -1399,7 +1399,7 @@ final class MidiPcmStream extends PcmStream {
             if (var11 == 0) {
               boolean decompiledFrameRemainder0 = true;
               if (var10 == null) {
-                var10 = dl.loadMusicPatch((byte) 110, var9, param2);
+                var10 = KeyboardQueueState.loadMusicPatch((byte) 110, var9, param2);
                 if (var10 == null) {
                   var6_int = 0;
                   decompiledFrameRemainder0 = false;

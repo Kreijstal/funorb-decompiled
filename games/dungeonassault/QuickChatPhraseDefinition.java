@@ -269,7 +269,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               if (AgeValidator.field_s) {
                 param2 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{param2}, DraggableWidgetContainer.field_G, 30496);
               }
-              if (jd.field_l) {
+              if (QueuedGameServiceRequest.field_l) {
                 param2 = MusicPatch.field_t;
               }
               IntegerListNode.field_n.showResult(26889, param2, param0);

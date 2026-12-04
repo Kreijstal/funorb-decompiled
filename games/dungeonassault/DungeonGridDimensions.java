@@ -175,7 +175,7 @@ final class DungeonGridDimensions {
             var10 = new int[var3];
             var22 = var10;
             for (var6 = 0; var6 < var3; var6++) {
-              var10[var6] = uo.field_b[nb.bitwiseAnd((int) var21[var6], 255)];
+              var10[var6] = uo.field_b[ChatMessageBuffer.bitwiseAnd((int) var21[var6], 255)];
             }
             var1[var2] = new RgbSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], DecodedSpriteMetrics.field_f[var2], DialControlRenderer.field_k[var2], var22);
           } else {
@@ -187,12 +187,12 @@ final class DungeonGridDimensions {
             var13 = var17;
             var6_ref_int__ = var13;
             for (var7 = 0; var7 < var3; var7++) {
-              var6_ref_int__[var7] = mp.bitwiseOr(uo.field_b[nb.bitwiseAnd((int) var21[var7], 255)], nb.bitwiseAnd(var16[var7] << 24, -16777216));
+              var6_ref_int__[var7] = mp.bitwiseOr(uo.field_b[ChatMessageBuffer.bitwiseAnd((int) var21[var7], 255)], ChatMessageBuffer.bitwiseAnd(var16[var7] << 24, -16777216));
             }
             var1[var2] = (RgbSprite) ((Object) new ArgbSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], DecodedSpriteMetrics.field_f[var2], DialControlRenderer.field_k[var2], var17));
           }
         }
-        sb.a(500);
+        sb.clearDecodedSpriteBuffers(500);
         return var1;
     }
 

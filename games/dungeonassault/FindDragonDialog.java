@@ -38,7 +38,7 @@ final class FindDragonDialog extends DungeonModalDialog {
         int var3 = this.field_j + 10;
         IntrusiveNode.field_c.drawCentred(Raider.field_l.toUpperCase(), var2, var3 + IntrusiveNode.field_c.field_H, 16777215, -1);
         var3 = var3 + IntrusiveNode.field_c.field_H;
-        ChatMessage.field_b.drawParagraph(LoginCredentials.field_k, 20 + this.field_k, var3, -40 + this.field_a, this.field_i + this.field_j - var3 - (24 + jm.field_i.field_v * 2), 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
+        ChatMessage.field_b.drawParagraph(LoginCredentials.field_k, 20 + this.field_k, var3, -40 + this.field_a, this.field_i + this.field_j - var3 - (24 + ClientSocialListSupport.field_i.field_v * 2), 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
         int var4 = this.field_k + (this.field_a - 200 >> 1);
         int var5 = 60 + var3;
         int var6 = -121 / ((41 - param0) / 63);
@@ -93,7 +93,7 @@ final class FindDragonDialog extends DungeonModalDialog {
           field_v = (SpriteAnimation) null;
           return;
         }
-        if (!pe.canAppendDisplayNameCharacter((CharSequence) ((Object) this.field_u), ob.field_Yb, (byte) -105)) {
+        if (!QueuedAchievementQuery.canAppendDisplayNameCharacter((CharSequence) ((Object) this.field_u), ob.field_Yb, (byte) -105)) {
           if (!param0) {
             return;
           }
@@ -122,11 +122,11 @@ final class FindDragonDialog extends DungeonModalDialog {
         int var2_int = 0;
         try {
           this.field_u = new StringBuilder(param0);
-          var2_int = 88 + 2 * jm.field_i.field_v + oj.countWrappedTextLines(LoginCredentials.field_k, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H;
+          var2_int = 88 + 2 * ClientSocialListSupport.field_i.field_v + oj.countWrappedTextLines(LoginCredentials.field_k, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H;
           this.centerDialogInGameArea(350, 0, var2_int);
           this.field_d = false;
-          this.field_r = ValidationStatusWidget.a(this.field_k + 10 + (-10 + (this.field_a >> 1) - jm.field_i.field_y >> 1), this.field_i + (this.field_j - 16) - jm.field_i.field_v, IntrusiveNode.field_c, jm.field_i, -85, Raider.field_l);
-          this.field_n = ValidationStatusWidget.a((-jm.field_i.field_y + (this.field_a >> 1) - 10 >> 1) + (this.field_a >> 1) + this.field_k, this.field_i + this.field_j + (-16 - jm.field_i.field_v), IntrusiveNode.field_c, jm.field_i, -125, MatchingFieldValidator.field_r);
+          this.field_r = ValidationStatusWidget.a(this.field_k + 10 + (-10 + (this.field_a >> 1) - ClientSocialListSupport.field_i.field_y >> 1), this.field_i + (this.field_j - 16) - ClientSocialListSupport.field_i.field_v, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -85, Raider.field_l);
+          this.field_n = ValidationStatusWidget.a((-ClientSocialListSupport.field_i.field_y + (this.field_a >> 1) - 10 >> 1) + (this.field_a >> 1) + this.field_k, this.field_i + this.field_j + (-16 - ClientSocialListSupport.field_i.field_v), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -125, MatchingFieldValidator.field_r);
           this.field_f.addFirst(this.field_r, false);
           this.field_f.addFirst(this.field_n, false);
         } catch (RuntimeException runtimeException) {

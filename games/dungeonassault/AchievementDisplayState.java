@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nj {
+final class AchievementDisplayState {
     static String field_d;
     static String field_a;
     static long field_e;
@@ -30,7 +30,7 @@ final class nj {
         try {
           ContentTransitionDialog.field_pb = param0;
           if (param2 != -6332) {
-            nj.resetStaticState((byte) 73);
+            AchievementDisplayState.resetStaticState((byte) 73);
           }
           AccountCreationResultPanel.field_Qb = param1;
         } catch (RuntimeException runtimeException) {

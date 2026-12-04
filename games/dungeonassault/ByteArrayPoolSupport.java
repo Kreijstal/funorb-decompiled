@@ -49,8 +49,8 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__Lifetime2;
         }
         if (IndexedSpriteState.field_c != null) {
-          for (var2 = 0; var2 < fp.field_c.length; var2++) {
-            if (param0 == fp.field_c[var2] &&
+          for (var2 = 0; var2 < MainMenuTitleArtwork.field_c.length; var2++) {
+            if (param0 == MainMenuTitleArtwork.field_c[var2] &&
               0 < vc.field_c[var2]) {
               dupTemp$6 = vc.field_c[var2] - 1;
               arrayValue$7 = IndexedSpriteState.field_c[var2];

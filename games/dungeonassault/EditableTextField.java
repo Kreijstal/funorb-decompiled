@@ -571,7 +571,7 @@ class EditableTextField extends InteractiveWidget {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        ue var4_ref_ue = null;
+        QueuedBinaryServiceSubmission var4_ref_ue = null;
         Object var5 = null;
         int var6 = 0;
         ub var8 = null;
@@ -606,10 +606,10 @@ class EditableTextField extends InteractiveWidget {
           } else {
             if (var2 == 1) {
               var3 = var9.readInt(-107);
-              var4_ref_ue = (ue) (EmailFormatValidator.field_q.beginBackward(-24172));
+              var4_ref_ue = (QueuedBinaryServiceSubmission) (EmailFormatValidator.field_q.beginBackward(-24172));
               while (var4_ref_ue != null) {
                 if (var4_ref_ue.field_k != var3) {
-                  var4_ref_ue = (ue) (EmailFormatValidator.field_q.nextBackward(4));
+                  var4_ref_ue = (QueuedBinaryServiceSubmission) (EmailFormatValidator.field_q.nextBackward(4));
                   continue;
                 }
                 break;
@@ -709,8 +709,8 @@ class EditableTextField extends InteractiveWidget {
         var2 = DungeonAssault.field_K;
         try {
           ConfirmedEmailAvailabilityValidator.field_o = new RgbSprite[9];
-          if (1 != hc.field_d) {
-            if (hc.field_d != 2) {
+          if (1 != IncomingGamePacketState.field_d) {
+            if (IncomingGamePacketState.field_d != 2) {
               ResizableModalDialog.field_db = HorizontalScrollbar.field_C;
             } else {
               ResizableModalDialog.field_db = SkinnedButtonRenderer.field_G;

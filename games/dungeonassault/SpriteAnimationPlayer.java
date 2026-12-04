@@ -108,7 +108,7 @@ final class SpriteAnimationPlayer {
         this.field_g = this.field_i;
     }
 
-    final static void writeQueuedClientPayload(byte param0, int param1, ue param2) {
+    final static void writeQueuedClientPayload(byte param0, int param1, QueuedBinaryServiceSubmission param2) {
         CipherPacketBuffer var6 = null;
         int var4 = 0;
         try {
@@ -127,8 +127,8 @@ final class SpriteAnimationPlayer {
           var6.appendCrc32((byte) -106, var4);
           var6.position = var6.position - 4;
           if (param0 >= -68) {
-            ue var5 = (ue) null;
-            SpriteAnimationPlayer.writeQueuedClientPayload((byte) -67, -90, (ue) null);
+            QueuedBinaryServiceSubmission var5 = (QueuedBinaryServiceSubmission) null;
+            SpriteAnimationPlayer.writeQueuedClientPayload((byte) -67, -90, (QueuedBinaryServiceSubmission) null);
           }
           param2.field_k = var6.readInt(-31);
           var6.backpatchByteLength(var6.position - var4, -1);
@@ -309,8 +309,8 @@ final class SpriteAnimationPlayer {
         field_d = null;
         field_l = null;
         if (param0 < 5) {
-          ue var2 = (ue) null;
-          SpriteAnimationPlayer.writeQueuedClientPayload((byte) -55, -32, (ue) null);
+          QueuedBinaryServiceSubmission var2 = (QueuedBinaryServiceSubmission) null;
+          SpriteAnimationPlayer.writeQueuedClientPayload((byte) -55, -32, (QueuedBinaryServiceSubmission) null);
         }
     }
 

@@ -364,7 +364,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param2 < 94) {
             field_L = (TutorialMessagePage) null;
           }
-          AlphaWidgetContainer.a(40 + param0, jj.field_b, 66, param3, param1.field_r, param4);
+          AlphaWidgetContainer.a(40 + param0, DungeonConstructionBudget.field_b, 66, param3, param1.field_r, param4);
           AlphaWidgetContainer.a(param0, ProxyAuthenticationRequiredException.field_d, 87, param3, param1.field_b, param4 + 18);
           AlphaWidgetContainer.a(param0 + 40, DungeonConfirmationDialog.field_o, 89, param3, param1.field_o, param4 + 18);
         } catch (RuntimeException runtimeException) {

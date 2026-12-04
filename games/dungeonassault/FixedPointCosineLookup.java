@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jg {
+final class FixedPointCosineLookup {
     static ConnectionStage field_a;
     static String field_d;
     static RgbSprite[] field_c;
@@ -80,7 +80,7 @@ final class jg {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        jg.getDisplayNameValidationError(48, (CharSequence) null);
+        FixedPointCosineLookup.getDisplayNameValidationError(48, (CharSequence) null);
         field_e = null;
         field_a = null;
     }

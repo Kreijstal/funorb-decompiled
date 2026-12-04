@@ -63,7 +63,7 @@ final class VolumeAdjustedMusicTrack {
             return (BinaryBitmapFont) (stackIn_4_0);
           }
           var2 = new BinaryBitmapFont(param0, MusicPatchPcmStream.field_t, RichTextLayout.field_g, DecodedSpriteMetrics.field_f, DialControlRenderer.field_k, ub.field_q);
-          sb.a(500);
+          sb.clearDecodedSpriteBuffers(500);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

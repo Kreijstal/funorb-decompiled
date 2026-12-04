@@ -80,7 +80,7 @@ final class TextHotspotBounds extends IntrusiveNode {
           if (param0 != -119) {
             return;
           }
-          var1_int = jm.field_c;
+          var1_int = ClientSocialListSupport.field_c;
           var2 = 0;
           if (AccountNameAvailabilityValidator.field_t == 2) {
             var3_long = -GameAppletShell.field_d + DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
@@ -153,7 +153,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               var1_int = var1_int + RaiderDefinition.field_q;
             }
             if (var4 < 0) {
-              n.field_c.drawString(var6, var8Lifetime1, li.field_g + var1_int, var5, -1);
+              OverlayActionState.field_c.drawString(var6, var8Lifetime1, li.field_g + var1_int, var5, -1);
               var1_int = var1_int + MasteryOrbTheme.field_a;
             } else {
               SavedRasterState.field_x.drawString(var6, var8Lifetime1, SavedRasterState.field_n + var1_int, var5, -1);

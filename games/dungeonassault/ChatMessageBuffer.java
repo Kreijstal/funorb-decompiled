@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nb {
+final class ChatMessageBuffer {
     static ChatMessage[] field_a;
     static String field_c;
     static RgbSprite field_d;
@@ -21,7 +21,7 @@ final class nb {
           field_d = null;
           return;
         }
-        nb.a(1);
+        ChatMessageBuffer.a(1);
         field_b = null;
         field_d = null;
     }

@@ -90,7 +90,7 @@ final class DirectByteStorage extends ByteStorage {
         try {
           var5 = (AchievementSubmission) (InsetIconLabelRenderer.field_j.beginBackward(-24172));
           while (var5 != null) {
-            g.writeAchievementSubmissionPacket(param1, var5, (byte) 50);
+            RaidPresentationResources.writeAchievementSubmissionPacket(param1, var5, (byte) 50);
             var5 = (AchievementSubmission) (InsetIconLabelRenderer.field_j.nextBackward(4));
           }
           var3 = 97 % ((param0 - 67) / 59);

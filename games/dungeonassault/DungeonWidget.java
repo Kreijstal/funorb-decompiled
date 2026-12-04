@@ -170,7 +170,7 @@ abstract class DungeonWidget extends IntrusiveNode {
             stackIn_5_0 = (CoverageBitmapFont) null;
             return stackIn_5_0;
           }
-          sb.a(500);
+          sb.clearDecodedSpriteBuffers(500);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -282,7 +282,7 @@ abstract class DungeonWidget extends IntrusiveNode {
               var5 = IntHashTable.field_c;
               var6 = var5;
               var6.position = 0;
-              VerticalScrollbar.field_A = no.field_c;
+              VerticalScrollbar.field_A = ClientTooltipState.field_c;
               ProxyAuthenticationRequiredException.field_f = !param1 ? -1 : -2;
               RaidEncounterDialog.field_E = !param1 ? -1 : -2;
               SpriteGeometry.field_C = !param1 ? -1 : -2;

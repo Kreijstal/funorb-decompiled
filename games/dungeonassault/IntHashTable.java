@@ -44,20 +44,20 @@ final class IntHashTable {
         int var2;
         int var3;
         var3 = DungeonAssault.field_K;
-        jj.b((byte) -103);
+        DungeonConstructionBudget.b((byte) -103);
         var1 = SoundCache.findAchievementIconAt(RaiderSelectionWidget.field_S, (byte) -98, SpriteAnimation.field_h);
         if (var1 != AchievementSubmission.field_n) {
           AchievementSubmission.field_n = var1;
           if (var1 == -1) {
-            fj.field_f = null;
+            AchievementScreenEffects.field_f = null;
           } else {
-            fj.field_f = new FlickeringFlameEffect(0, 0, 40, 80, 255, 197376, 224);
+            AchievementScreenEffects.field_f = new FlickeringFlameEffect(0, 0, 40, 80, 255, 197376, 224);
           }
         }
         if (param0 != 0) {
           IntHashTable.loadDungeonAudioEffects(-102);
         }
-        if (1 == no.field_d) {
+        if (1 == ClientTooltipState.field_d) {
           var2 = SoundCache.findAchievementIconAt(SoundCache.field_c, (byte) -94, AchievementIconEntry.field_k);
           if (var2 == GameAppletShell.field_f) {
             SocketConnector.field_g = null;
@@ -101,7 +101,7 @@ final class IntHashTable {
             var4 = -var1_int + 6;
             var5 = 0;
             while (var5 < 1 + var1_int) {
-              jm.drawDungeonPlanDoorMarkers(var3, var4, 3, var2);
+              ClientSocialListSupport.drawDungeonPlanDoorMarkers(var3, var4, 3, var2);
               var5++;
               var4 += 8;
               var2 += 54;
@@ -113,7 +113,7 @@ final class IntHashTable {
             var4Lifetime1 = var1_intLifetime1 * 7 - 42;
             var5Lifetime1 = 0;
             while (13 - var1_intLifetime1 > var5Lifetime1) {
-              jm.drawDungeonPlanDoorMarkers(var3Lifetime1, var4Lifetime1, 3, var2Lifetime1);
+              ClientSocialListSupport.drawDungeonPlanDoorMarkers(var3Lifetime1, var4Lifetime1, 3, var2Lifetime1);
               var5Lifetime1++;
               var2Lifetime1 += 54;
               var4Lifetime1 += 8;
@@ -185,7 +185,7 @@ final class IntHashTable {
         MouseInput.field_f = BufferedRandomAccessFile.loadNamedSoundEffect(false, 51, "da_menu_fire");
         EmailFormatValidator.field_n = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_gold_stealing");
         MarkerSliderWidget.field_O = sh.loadNumberedSoundEffects(-62, "da_gold_bar", new int[]{125, 125, 125, 125});
-        bc.field_b = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_dice_roll_dry");
+        ClientFrameRateCounter.field_b = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "da_dice_roll_dry");
         ConnectionStage.field_d = BufferedRandomAccessFile.loadNamedSoundEffect(false, 171, "da_hoardroom_angry_dragon");
         RaiderTypeImageButton.field_T = new SoundEffect[9];
         RaiderTypeImageButton.field_T[0] = BufferedRandomAccessFile.loadNamedSoundEffect(false, 256, "01-the land of dungaria");

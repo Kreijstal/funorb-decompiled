@@ -127,11 +127,11 @@ final class StrongCacheEntry extends WeightedCacheEntry {
               stackIn_62_1 = ~var29Lifetime1;
               if (var30 == 0) {
                 if (stackIn_62_0 < stackIn_62_1) {
-                  ko.field_v[var23Lifetime2] = -2147483648;
+                  ProgressRequestSupport.field_v[var23Lifetime2] = -2147483648;
                 } else {
-                  nj.field_g[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
+                  AchievementDisplayState.field_g[var23Lifetime2] = var21Lifetime2 + var27Lifetime1 / var29Lifetime1;
                   IntHashTable.field_b[var23Lifetime2] = var28Lifetime1 / var29Lifetime1 + var22Lifetime2;
-                  ko.field_v[var23Lifetime2] = var29Lifetime1;
+                  ProgressRequestSupport.field_v[var23Lifetime2] = var29Lifetime1;
                   if (var29Lifetime1 < var7_int) {
                     var7_int = var29Lifetime1;
                   }

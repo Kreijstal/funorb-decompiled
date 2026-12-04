@@ -62,7 +62,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           var6 = 0;
           var3Lifetime1 = var6;
           while (SoftwareRasterizer.field_b.length > var6) {
-            SoftwareRasterizer.field_b[var6] = nb.bitwiseAnd(SoftwareRasterizer.field_b[var6], -50529028) >>> 2;
+            SoftwareRasterizer.field_b[var6] = ChatMessageBuffer.bitwiseAnd(SoftwareRasterizer.field_b[var6], -50529028) >>> 2;
             var6++;
           }
           this.field_b.drawDialog(111);
@@ -89,7 +89,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         }
         while (ProxySocketConnector.b((byte) 47)) {
           if (ProgressUpdateRequest.field_t == 13) {
-            DungeonImageButton.switchDungeonScreen(g.field_Hb, 0, g.field_Hb, false);
+            DungeonImageButton.switchDungeonScreen(RaidPresentationResources.field_Hb, 0, RaidPresentationResources.field_Hb, false);
             continue;
           }
           super.handleScreenKeyPress();
@@ -247,9 +247,9 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
 
     private final void createRankingScreenControls(byte param0) {
         this.resetScreenWidgets();
-        DungeonTutorialPages.field_g = ValidationStatusWidget.a(-jm.field_i.field_y + 164 >> 1, 8 + (32 - jm.field_i.field_v >> 1), IntrusiveNode.field_c, jm.field_i, -62, TextLayout.field_d);
-        WeightedCacheEntry.field_w = ValidationStatusWidget.a(580 - jm.field_i.field_y, (-jm.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, jm.field_i, -52, GuestPlayConfirmationForm.field_Y);
-        PasswordFieldRenderer.field_y = ValidationStatusWidget.a(60, (-jm.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, jm.field_i, -61, Raider.field_l.toUpperCase());
+        DungeonTutorialPages.field_g = ValidationStatusWidget.a(-ClientSocialListSupport.field_i.field_y + 164 >> 1, 8 + (32 - ClientSocialListSupport.field_i.field_v >> 1), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -62, TextLayout.field_d);
+        WeightedCacheEntry.field_w = ValidationStatusWidget.a(580 - ClientSocialListSupport.field_i.field_y, (-ClientSocialListSupport.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -52, GuestPlayConfirmationForm.field_Y);
+        PasswordFieldRenderer.field_y = ValidationStatusWidget.a(60, (-ClientSocialListSupport.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -61, Raider.field_l.toUpperCase());
         WeightedCacheEntry.field_w.field_w = false;
         PasswordFieldRenderer.field_y.field_w = !ScrollableWidgetContainer.c(true) ? true : false;
         int var2 = DeferredGamePacket.field_o - 10;
@@ -291,10 +291,10 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           }
           DungeonOverviewScreen.field_v.drawString(var6, var9, var4, 16629550, -1);
           if (var5 == 1) {
-            ue.field_i[0].draw(-18 + var9, -12 + var4);
+            QueuedBinaryServiceSubmission.field_i[0].draw(-18 + var9, -12 + var4);
           }
           if (var5 == 3) {
-            ue.field_i[1].draw(-18 + var9, -12 + var4);
+            QueuedBinaryServiceSubmission.field_i[1].draw(-18 + var9, -12 + var4);
           }
         }
     }
@@ -422,12 +422,12 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
               var9 = RaiderTypeImageButton.a(ChatMessage.field_b, (byte) -111, param2.field_c, FullscreenFocusCanvas.field_c, 16777215, -s.field_b[3] + (s.field_b[4] - 25));
               var10 = s.field_b[3] + 10;
               if (0 < param2.field_f) {
-                var11 = ue.field_i[0];
+                var11 = QueuedBinaryServiceSubmission.field_i[0];
               } else {
                 if (param2.field_f < 0) {
-                  var11 = ue.field_i[1];
+                  var11 = QueuedBinaryServiceSubmission.field_i[1];
                 } else {
-                  var11 = ue.field_i[8];
+                  var11 = QueuedBinaryServiceSubmission.field_i[8];
                 }
               }
               var11.draw(var10, param0 - ChatMessage.field_b.field_H);
@@ -482,7 +482,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
               }
               var8 = var7_int + "%";
               var9 = StandardContentDialog.a(param2 + 127, param3);
-              this.field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(GuestPlayConfirmationForm.field_Y, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var8, var9}, no.field_e, 30496), 0));
+              this.field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(GuestPlayConfirmationForm.field_Y, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var8, var9}, ClientTooltipState.field_e, 30496), 0));
             }
           }
           return;
@@ -620,12 +620,12 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
             var7 = RaiderTypeImageButton.a(var3, (byte) 124, param0.field_c, FullscreenFocusCanvas.field_c, 12690143, -s.field_b[3] + s.field_b[4] - 25);
             var8 = 10 - s.field_b[0] + s.field_b[3];
             if (param0.field_f > 0) {
-              var9 = ue.field_i[0];
+              var9 = QueuedBinaryServiceSubmission.field_i[0];
             } else {
               if (param0.field_f < 0) {
-                var9 = ue.field_i[1];
+                var9 = QueuedBinaryServiceSubmission.field_i[1];
               } else {
-                var9 = ue.field_i[8];
+                var9 = QueuedBinaryServiceSubmission.field_i[8];
               }
             }
             var9.draw(var8, 0);
@@ -750,12 +750,12 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
               ChatMessage.field_b.stringWidth(var9);
               var10 = s.field_b[3] + 10;
               if (param2.field_f > 0) {
-                var11 = ue.field_i[0];
+                var11 = QueuedBinaryServiceSubmission.field_i[0];
               } else {
                 if (param2.field_f >= 0) {
-                  var11 = ue.field_i[8];
+                  var11 = QueuedBinaryServiceSubmission.field_i[8];
                 } else {
-                  var11 = ue.field_i[1];
+                  var11 = QueuedBinaryServiceSubmission.field_i[1];
                 }
               }
               var11.draw(var10, param3 - ChatMessage.field_b.field_H);
@@ -804,7 +804,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         }
         var2 = this.getRankingIndexAtPointer(-73, SpriteAnimation.field_h, RaiderSelectionWidget.field_S);
         var3 = -1;
-        if (no.field_d == 1) {
+        if (ClientTooltipState.field_d == 1) {
           var3 = this.getRankingIndexAtPointer(-119, AchievementIconEntry.field_k, SoundCache.field_c);
         }
         if (DefaultTextWidgetRenderer.field_s == DungeonTutorialPages.field_g) {

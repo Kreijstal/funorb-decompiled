@@ -224,7 +224,7 @@ final class SoundCache {
         int var3_intLifetime1;
         var4 = DungeonAssault.field_K;
         try {
-          if (nj.field_f != null &&
+          if (AchievementDisplayState.field_f != null &&
             94 < param0 &&
             546 > param0 &&
             param2 >= 90) {
@@ -233,7 +233,7 @@ final class SoundCache {
               return -1;
             }
             param0 = param0 + (ig.b(31131) - 94);
-            var3 = (AchievementIconEntry) (nj.field_f.beginBackward(-24172));
+            var3 = (AchievementIconEntry) (AchievementDisplayState.field_f.beginBackward(-24172));
             while (var3 != null) {
               if (var3.field_o <= param0 &&
                 32 + var3.field_o >= param0 &&
@@ -242,7 +242,7 @@ final class SoundCache {
                 stackIn_14_0 = var3.field_i;
                 return stackIn_14_0;
               }
-              var3 = (AchievementIconEntry) (nj.field_f.nextBackward(4));
+              var3 = (AchievementIconEntry) (AchievementDisplayState.field_f.nextBackward(4));
             }
           }
           var3_intLifetime1 = 65 % ((47 - param1) / 58);

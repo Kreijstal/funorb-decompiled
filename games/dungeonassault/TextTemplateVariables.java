@@ -47,16 +47,16 @@ final class TextTemplateVariables {
           return ub.field_j;
         }
         if (9 == param1) {
-          return cg.field_b;
+          return AchievementTitleArtwork.field_b;
         }
         if (10 == param1) {
           return ImageProducerRasterBuffer.field_k;
         }
         if (11 == param1) {
-          return jl.field_c;
+          return ArchiveChecksumSupport.field_c;
         }
         if (param1 == 12) {
-          return g.field_Ib;
+          return RaidPresentationResources.field_Ib;
         }
         if (param1 == 13) {
           return ConnectionStage.field_e;
@@ -110,7 +110,7 @@ final class TextTemplateVariables {
           return SoundEffectVolumeSettings.field_c;
         }
         if (param1 == 34) {
-          return fp.field_b;
+          return MainMenuTitleArtwork.field_b;
         }
         if (21 != param1) {
           return ValidationStatusWidget.field_I;
@@ -212,7 +212,7 @@ final class TextTemplateVariables {
               }
             }
           }
-          discarded$0 = GlowingOrbAnimation.field_f[mn.field_b];
+          discarded$0 = GlowingOrbAnimation.field_f[ClientScreenTransitionState.field_b];
           DungeonAssaultScreen.applyScreenLighting();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

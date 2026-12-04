@@ -102,7 +102,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
                       var7 = -RoomConstructionOptionWidget.field_R + var6;
                       if (var7 < SecondaryNodeDequeIterator.field_j.length) {
                         var8 = DungeonGridDimensions.applyDefaultTextColor((byte) 115, 16760960, EmailValidationError.field_d[var7]);
-                        var9 = DungeonGridDimensions.applyDefaultTextColor((byte) 115, 16760960, ka.field_b[var7]);
+                        var9 = DungeonGridDimensions.applyDefaultTextColor((byte) 115, 16760960, KeyboardEventState.field_b[var7]);
                         var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
                       }
                     }
@@ -118,7 +118,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
                     var7 = -RoomConstructionOptionWidget.field_R + var6;
                     if (var7 < SecondaryNodeDequeIterator.field_j.length) {
                       var8 = DungeonGridDimensions.applyDefaultTextColor((byte) 115, 16760960, EmailValidationError.field_d[var7]);
-                      var9 = DungeonGridDimensions.applyDefaultTextColor((byte) 115, 16760960, ka.field_b[var7]);
+                      var9 = DungeonGridDimensions.applyDefaultTextColor((byte) 115, 16760960, KeyboardEventState.field_b[var7]);
                       var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
                     }
                   }
@@ -127,7 +127,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
                 var7 = -RoomConstructionOptionWidget.field_R + var6;
                 if (var7 < SecondaryNodeDequeIterator.field_j.length) {
                   var8 = DungeonGridDimensions.applyDefaultTextColor((byte) 115, 16760960, EmailValidationError.field_d[var7]);
-                  var9 = DungeonGridDimensions.applyDefaultTextColor((byte) 115, 16760960, ka.field_b[var7]);
+                  var9 = DungeonGridDimensions.applyDefaultTextColor((byte) 115, 16760960, KeyboardEventState.field_b[var7]);
                   var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var9, var8, var4}, GzipDecompressor.field_b, 30496);
                 }
               }
@@ -177,7 +177,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var8 = RaidPartySelectionState.getMenuChoiceWidth(param1, 380, 3);
         var9 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 101, param1);
         var10 = -var6 + (var7 + var8) >> 1;
-        if (!ke.a(97, var4)) {
+        if (!SocialListConnectionState.a(97, var4)) {
           var9 += 4;
         }
         var11 = rp.a(15204376, var4) ? 1 : 0;
@@ -314,7 +314,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (null != MidiNoteMask.field_j.field_l) {
           var2_intLifetime1 = ((MasteryOrbWidget) (MidiNoteMask.field_j.field_l)).field_O;
           var3Lifetime1 = DungeonProfileState.field_d.field_J[var2_intLifetime1] + DungeonProfileState.field_d.field_F[var2_intLifetime1];
-          var4 = (var3Lifetime1 * 1 + 10) * fj.field_g[var2_intLifetime1] / 10;
+          var4 = (var3Lifetime1 * 1 + 10) * AchievementScreenEffects.field_g[var2_intLifetime1] / 10;
           if (FixedPointVector3.a(false)) {
             if (var3Lifetime1 >= 5) {
               stackIn_35_0 = (AchievementIconEntry.field_m[var2_intLifetime1]) ? 1 : 0;
@@ -370,7 +370,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         }
         var6 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 110, param1);
         var7 = ImageProducerRasterBuffer.a(param1, 3, -114);
-        if (ke.a(76, var3)) {
+        if (SocialListConnectionState.a(76, var3)) {
           SoftwareRasterizer.drawRectangleOutline(-4 + var4, -6 + var6, 8 + var5 - var4, var7 + 8, 0);
           DungeonOverviewScreen.blendFilledRectangleWithStoredAlpha(var4, var6 - 2, var5 - var4, var7, 8421504, 128, 128);
           rp.drawBeveledPanelBorder(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
@@ -648,7 +648,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         DungeonProfileState.field_d.field_e = DungeonProfileState.field_d.field_e + 1;
         int var3 = DungeonProfileState.field_d.field_F[param1] + DungeonProfileState.field_d.field_J[param1];
         if (param0 > 29) {
-          var4 = fj.field_g[param1] * (var3 * 1 + 10) / 10;
+          var4 = AchievementScreenEffects.field_g[param1] * (var3 * 1 + 10) / 10;
           DungeonProfileState.field_d.field_s = DungeonProfileState.field_d.field_s - var4;
           if (DungeonProfileState.field_d.field_A != -1) {
             DungeonProfileState.field_d.field_A = TextTemplateVariables.field_i + (int)(-16912800L + DungeonAssetInitialization.correctedCurrentTimeMillis(-2456) / 60000L);
@@ -815,7 +815,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         int[] var7 = null;
         var4 = DungeonAssault.field_K;
         super.initializeScreen(param0);
-        TextLineMetrics.field_f[3] = nb.field_e;
+        TextLineMetrics.field_f[3] = ChatMessageBuffer.field_e;
         this.field_w = new MenuSelectionInput(TextLineMetrics.field_f[3].length);
         RaidPartySelectionDialog.a((byte) 121, SaveChangesDialog.field_w);
         NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
@@ -1040,7 +1040,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           }
           var6_int = stackIn_11_0;
           if (var6_int == 0) {
-            var7 = (10 + 1 * var5) * fj.field_g[var4_int] / 10;
+            var7 = (10 + 1 * var5) * AchievementScreenEffects.field_g[var4_int] / 10;
             stackIn_15_0 = (var7 <= DungeonProfileState.field_d.field_s) ? 0 : 16711680;
             var8 = stackIn_15_0;
             field_v.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var7 / 10)}, NodeHashTableIterator.field_c, 30496), var2, 105 + var3, var8, -1);

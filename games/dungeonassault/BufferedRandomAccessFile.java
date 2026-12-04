@@ -219,7 +219,7 @@ final class BufferedRandomAccessFile {
               AsyncUrlDownload.a(-21);
               return;
             }
-            var5_int = nj.field_b - var9.position;
+            var5_int = AchievementDisplayState.field_b - var9.position;
             var11 = var4_ref_kj.field_l;
             var10 = var11;
             var6 = var10;
@@ -227,7 +227,7 @@ final class BufferedRandomAccessFile {
               var5_int = var11.length << 2;
             }
             for (var7 = 0; var5_int > var7; var7++) {
-              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(true) << nb.bitwiseAnd(768, var7 << 8));
+              var6[var7 >> 2] = var6[var7 >> 2] + (var9.readUnsignedByte(true) << ChatMessageBuffer.bitwiseAnd(768, var7 << 8));
             }
             var4_ref_kj.unlink(false);
             return;

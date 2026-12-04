@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pe extends IntrusiveNode {
+final class QueuedAchievementQuery extends IntrusiveNode {
     static LoginRequestType field_j;
     static String field_k;
     static String field_n;
@@ -21,7 +21,7 @@ final class pe extends IntrusiveNode {
           field_k = null;
           return;
         }
-        pe.clearDeclaredStaticReferences(39);
+        QueuedAchievementQuery.clearDeclaredStaticReferences(39);
         field_n = null;
         field_i = null;
         field_l = null;
@@ -105,7 +105,7 @@ final class pe extends IntrusiveNode {
         }
     }
 
-    private pe() throws Throwable {
+    private QueuedAchievementQuery() throws Throwable {
         throw new Error();
     }
 

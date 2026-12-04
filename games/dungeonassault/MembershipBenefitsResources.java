@@ -10,10 +10,10 @@ final class MembershipBenefitsResources {
 
     final static LoginIdentifier getAccountEmailIdentifier(boolean param0) {
         if (param0) {
-          return new LoginIdentifier(DiskArchiveRequest.e((byte) 92), f.a((byte) -75));
+          return new LoginIdentifier(DiskArchiveRequest.getAccountEmailInput((byte) 92), DungeonBuilderInterfaceSupport.a((byte) -75));
         }
         MembershipBenefitsResources.loadMembershipBenefitsArtwork(-113);
-        return new LoginIdentifier(DiskArchiveRequest.e((byte) 92), f.a((byte) -75));
+        return new LoginIdentifier(DiskArchiveRequest.getAccountEmailInput((byte) 92), DungeonBuilderInterfaceSupport.a((byte) -75));
     }
 
     final static boolean isAppletStartupMarkerSet(java.applet.Applet param0, int param1) {
@@ -101,17 +101,17 @@ final class MembershipBenefitsResources {
           DungeonWidget.field_s = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_price");
           var1_int = -103 / ((param0 - 15) / 37);
           sh.field_a = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_logo");
-          g.field_Gb = new RgbSprite[4];
-          g.field_Gb[0] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_01.jpg", (byte) 71);
-          g.field_Gb[1] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_02.jpg", (byte) 71);
-          g.field_Gb[2] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_06.jpg", (byte) 71);
-          g.field_Gb[3] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_05.jpg", (byte) 71);
-          for (var2 = g.field_Gb.length - 1; var2 >= 0; var2--) {
-            g.field_Gb[var2].makeTransparentPixelsOpaque();
+          RaidPresentationResources.field_Gb = new RgbSprite[4];
+          RaidPresentationResources.field_Gb[0] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_01.jpg", (byte) 71);
+          RaidPresentationResources.field_Gb[1] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_02.jpg", (byte) 71);
+          RaidPresentationResources.field_Gb[2] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_06.jpg", (byte) 71);
+          RaidPresentationResources.field_Gb[3] = HostedAppletResources.loadArchiveImageAsRgbSprite("", sb.field_a, "mb_da_thumbs_05.jpg", (byte) 71);
+          for (var2 = RaidPresentationResources.field_Gb.length - 1; var2 >= 0; var2--) {
+            RaidPresentationResources.field_Gb[var2].makeTransparentPixelsOpaque();
           }
           GrowableIntArray.a(ArchiveLoadStep.field_j, (byte) 51, RememberedLoginMethod.field_h);
           WeightedLruCache.a(80, 15, 16744576, 40, 5, DungeonWidget.field_s, 2, 40, -2400, IntrusiveNode.field_c, 80);
-          DungeonGridDimensions.setMembershipSlideshowSprites(-4, g.field_Gb);
+          DungeonGridDimensions.setMembershipSlideshowSprites(-4, RaidPresentationResources.field_Gb);
           IntrusiveNodeHashTable.a(123, sh.field_a);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

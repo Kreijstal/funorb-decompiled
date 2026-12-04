@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aj extends WidgetTreeNode {
+final class MeshCoordinateDecoding extends WidgetTreeNode {
     static int field_Gb;
 
-    private aj() throws Throwable {
+    private MeshCoordinateDecoding() throws Throwable {
         super(0L, (WidgetTreeNode) null);
         throw new Error();
     }
@@ -39,7 +39,7 @@ final class aj extends WidgetTreeNode {
           var5 = param0.readBits(84, 4);
           if (param2 != 31) {
             var9 = (short[]) null;
-            aj.a((CipherPacketBuffer) null, (short[]) null, (byte) 18, -27);
+            MeshCoordinateDecoding.a((CipherPacketBuffer) null, (short[]) null, (byte) 18, -27);
           }
           var6 = (short)param0.readBits(-93, 16);
           if (0 >= var5) {

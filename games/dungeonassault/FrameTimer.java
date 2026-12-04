@@ -6,7 +6,7 @@ abstract class FrameTimer {
     static String field_a;
     static String field_b;
 
-    final static int a(int param0, int param1) {
+    final static int lookupFixedPointArctangent(int param0, int param1) {
         if (param1 > -93) {
           field_b = (String) null;
           if (0 > param0) {
@@ -32,7 +32,7 @@ abstract class FrameTimer {
         return -DungeonGridDimensions.field_g[134217728 / param0] + 2048;
     }
 
-    final static void a(int param0, int param1, String[] param2, String param3) {
+    final static void handleAccountCreationResponse(int param0, int param1, String[] param2, String param3) {
         int var5 = 0;
         int stackIn_4_0 = 0;
         boolean stackIn_5_1 = false;
@@ -86,7 +86,7 @@ abstract class FrameTimer {
         }
     }
 
-    final static int a(int param0, RaiderDefinition param1) {
+    final static int getRaiderRecruitmentCost(int param0, RaiderDefinition param1) {
         RuntimeException var2 = null;
         int stackIn_2_0 = 0;
         int stackIn_4_0 = 0;
@@ -117,12 +117,12 @@ abstract class FrameTimer {
 
     abstract void resetTiming(int param0);
 
-    final static void a(int[] param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
+    final static void registerRaiderType(int[] param0, int param1, int param2, byte param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10) {
         try {
           RaiderTypeDefinitions.field_b[param4] = new RaiderDefinition(param4, param1, param7, param5, param2, param6, param9, param8, param10, param0);
           if (param3 != 33) {
             String var12 = (String) null;
-            FrameTimer.a(86, 102, (String[]) null, (String) null);
+            FrameTimer.handleAccountCreationResponse(86, 102, (String[]) null, (String) null);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "gj.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ',' + param10 + ')');
@@ -150,7 +150,7 @@ abstract class FrameTimer {
         field_c = null;
         field_b = null;
         if (param0 != 80) {
-          FrameTimer.a((int[]) null, -19, 16, (byte) 57, -33, -40, 91, 31, 97, -45, -60);
+          FrameTimer.registerRaiderType((int[]) null, -19, 16, (byte) 57, -33, -40, 91, 31, 97, -45, -60);
         }
     }
 

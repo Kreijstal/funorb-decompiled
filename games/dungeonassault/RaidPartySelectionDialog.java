@@ -178,7 +178,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
           this.requestDialogClose(true, (byte) 22);
         } else {
           if (DefaultTextWidgetRenderer.field_s != this.field_o) {
-            if (no.field_d != 0) {
+            if (ClientTooltipState.field_d != 0) {
               var2 = this.findRaiderSlotAt(SoundCache.field_c, 27403, AchievementIconEntry.field_k);
               if (-1 != var2) {
                 var3 = DungeonProfileState.field_d.field_a[var2];
@@ -455,8 +455,8 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         try {
           this.field_t = param1;
           this.field_w = param0;
-          this.field_p = ValidationStatusWidget.a(140, -20 + (-jm.field_i.field_v + this.field_j) + this.field_i, IntrusiveNode.field_c, jm.field_i, -112, MatchingFieldValidator.field_r.toUpperCase());
-          this.field_o = ValidationStatusWidget.a(-jm.field_i.field_y + 500, -jm.field_i.field_v + this.field_j + (this.field_i - 20), IntrusiveNode.field_c, jm.field_i, -73, MasteryOrbWidget.field_P);
+          this.field_p = ValidationStatusWidget.a(140, -20 + (-ClientSocialListSupport.field_i.field_v + this.field_j) + this.field_i, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -112, MatchingFieldValidator.field_r.toUpperCase());
+          this.field_o = ValidationStatusWidget.a(-ClientSocialListSupport.field_i.field_y + 500, -ClientSocialListSupport.field_i.field_v + this.field_j + (this.field_i - 20), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -73, MasteryOrbWidget.field_P);
           this.field_f.addFirst(this.field_p, false);
           this.field_f.addFirst(this.field_o, false);
           this.refreshStableRaiders((PlayerDungeonProfile) null, 83);

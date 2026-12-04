@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class ko extends DualLinkNode {
+class ProgressRequestSupport extends DualLinkNode {
     static int[] field_v;
     static String field_w;
 
@@ -14,7 +14,7 @@ class ko extends DualLinkNode {
         var3 = DungeonAssault.field_K;
         try {
           if (!param0) {
-            ko.resendPendingProgressRequests(true, -24);
+            ProgressRequestSupport.resendPendingProgressRequests(true, -24);
           }
           var4 = (ProgressUpdateRequest) (DebouncedFieldValidator.field_a.beginBackward(-24172));
           while (var4 != null) {
@@ -42,7 +42,7 @@ class ko extends DualLinkNode {
         field_w = null;
     }
 
-    ko() {
+    ProgressRequestSupport() {
     }
 
     static {

@@ -31,8 +31,8 @@ final class DungeonRoomDefinitions {
     final static void showLoginProgressDialog(int param0, String param1, boolean param2) {
         try {
           LoginIdentifier.field_b = true;
-          jd.field_l = param2 ? true : false;
-          IntegerListNode.field_n = new ProgressMessageDialog(IndexedParticleEmitter.field_w, hc.field_f, param1, MenuScreen.field_t, jd.field_l);
+          QueuedGameServiceRequest.field_l = param2 ? true : false;
+          IntegerListNode.field_n = new ProgressMessageDialog(IndexedParticleEmitter.field_w, IncomingGamePacketState.field_f, param1, MenuScreen.field_t, QueuedGameServiceRequest.field_l);
           IndexedParticleEmitter.field_w.showDialog(IntegerListNode.field_n, -1);
           if (param0 != 23321) {
             field_i = (DungeonRoomType[]) null;
@@ -145,7 +145,7 @@ final class DungeonRoomDefinitions {
         field_a[0] = 0L;
         for (var0 = 1; var0 <= 10; var0++) {
             var1 = var0 * 8 - 8;
-            field_a[var0] = mn.bitwiseXor(WeightedLruCache.bitwiseAnd(255L, field_h[7][var1 + 7]), mn.bitwiseXor(mn.bitwiseXor(mn.bitwiseXor(WeightedLruCache.bitwiseAnd(4278190080L, field_h[4][var1 + 4]), mn.bitwiseXor(WeightedLruCache.bitwiseAnd(field_h[3][3 + var1], 1095216660480L), mn.bitwiseXor(mn.bitwiseXor(WeightedLruCache.bitwiseAnd(field_h[1][1 + var1], 71776119061217280L), WeightedLruCache.bitwiseAnd(-72057594037927936L, field_h[0][var1])), WeightedLruCache.bitwiseAnd(field_h[2][var1 + 2], 280375465082880L)))), WeightedLruCache.bitwiseAnd(16711680L, field_h[5][var1 + 5])), WeightedLruCache.bitwiseAnd(field_h[6][var1 + 6], 65280L)));
+            field_a[var0] = ClientScreenTransitionState.bitwiseXor(WeightedLruCache.bitwiseAnd(255L, field_h[7][var1 + 7]), ClientScreenTransitionState.bitwiseXor(ClientScreenTransitionState.bitwiseXor(ClientScreenTransitionState.bitwiseXor(WeightedLruCache.bitwiseAnd(4278190080L, field_h[4][var1 + 4]), ClientScreenTransitionState.bitwiseXor(WeightedLruCache.bitwiseAnd(field_h[3][3 + var1], 1095216660480L), ClientScreenTransitionState.bitwiseXor(ClientScreenTransitionState.bitwiseXor(WeightedLruCache.bitwiseAnd(field_h[1][1 + var1], 71776119061217280L), WeightedLruCache.bitwiseAnd(-72057594037927936L, field_h[0][var1])), WeightedLruCache.bitwiseAnd(field_h[2][var1 + 2], 280375465082880L)))), WeightedLruCache.bitwiseAnd(16711680L, field_h[5][var1 + 5])), WeightedLruCache.bitwiseAnd(field_h[6][var1 + 6], 65280L)));
         }
         field_j = "Horns, claws, hooves, spines and a long tongue; the beastman is formed of many animals and more dangerous than all of them put together.";
     }

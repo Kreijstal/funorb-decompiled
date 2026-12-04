@@ -83,7 +83,7 @@ final class RaiderDefinition {
         if (~CheckboxRenderer.field_c > param0) {
           return 0;
         }
-        if (hc.field_d != 0) {
+        if (IncomingGamePacketState.field_d != 0) {
           if (null != GuestPlayConfirmationForm.field_U) {
             if (!GuestPlayConfirmationForm.field_U.ensureIndexLoaded(-14354)) {
               return 14;

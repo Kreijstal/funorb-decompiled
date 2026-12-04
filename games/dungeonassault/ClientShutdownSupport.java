@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kp {
+final class ClientShutdownSupport {
     static String field_d;
     static ConnectionStage field_b;
     static int field_c;

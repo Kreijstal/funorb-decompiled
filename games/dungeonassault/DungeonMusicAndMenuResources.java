@@ -121,24 +121,24 @@ final class DungeonMusicAndMenuResources {
 
     final static void loadDungeonMusicTracks(int param0) {
         SaveChangesDialog.field_w = CheckboxRenderer.loadMusicTrackWithVolume(120, 1, "da_title3");
-        jd.field_o = CheckboxRenderer.loadMusicTrackWithVolume(170, 1, "da_intro");
+        QueuedGameServiceRequest.field_o = CheckboxRenderer.loadMusicTrackWithVolume(170, 1, "da_intro");
         CipherPacketBuffer.field_u = CheckboxRenderer.loadMusicTrackWithVolume(150, 1, "da_highscores");
         DungeonRoomDefinitions.field_d = CheckboxRenderer.loadMusicTrackWithVolume(110, 1, "da_ingame_battle");
         if (param0 >= -48) {
           field_b = (String) null;
-          g.field_Lb = CheckboxRenderer.loadMusicTrackWithVolume(180, 1, "da_ingame_stealth");
+          RaidPresentationResources.field_Lb = CheckboxRenderer.loadMusicTrackWithVolume(180, 1, "da_ingame_stealth");
           ProgressLookupRequest.field_o = CheckboxRenderer.loadMusicTrackWithVolume(89, 1, "da_raid_win");
           ArchiveIndex.field_b = CheckboxRenderer.loadMusicTrackWithVolume(131, 1, "da_raid_lose");
-          gl.field_Ib = CheckboxRenderer.loadMusicTrackWithVolume(200, 1, "da_stressing_music");
+          DungeonViewSettings.field_Ib = CheckboxRenderer.loadMusicTrackWithVolume(200, 1, "da_stressing_music");
           HorizontalScrollbar.field_B = CheckboxRenderer.loadMusicTrackWithVolume(100, 1, "da_defeat_monster");
           FullscreenFocusCanvas.field_b.field_A.releasePatchSampleIds(-50);
           ProxySocketConnector.field_k = null;
           return;
         }
-        g.field_Lb = CheckboxRenderer.loadMusicTrackWithVolume(180, 1, "da_ingame_stealth");
+        RaidPresentationResources.field_Lb = CheckboxRenderer.loadMusicTrackWithVolume(180, 1, "da_ingame_stealth");
         ProgressLookupRequest.field_o = CheckboxRenderer.loadMusicTrackWithVolume(89, 1, "da_raid_win");
         ArchiveIndex.field_b = CheckboxRenderer.loadMusicTrackWithVolume(131, 1, "da_raid_lose");
-        gl.field_Ib = CheckboxRenderer.loadMusicTrackWithVolume(200, 1, "da_stressing_music");
+        DungeonViewSettings.field_Ib = CheckboxRenderer.loadMusicTrackWithVolume(200, 1, "da_stressing_music");
         HorizontalScrollbar.field_B = CheckboxRenderer.loadMusicTrackWithVolume(100, 1, "da_defeat_monster");
         FullscreenFocusCanvas.field_b.field_A.releasePatchSampleIds(-50);
         ProxySocketConnector.field_k = null;

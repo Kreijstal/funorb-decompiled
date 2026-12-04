@@ -39,14 +39,14 @@ final class ScreenWipeTransition {
             ScreenWipeTransition.findSocialContactByName((String) null, -65);
           }
           var7 = (CharSequence) ((Object) param0);
-          var2 = jm.normalizeDisplayName((byte) 59, var7);
+          var2 = ClientSocialListSupport.normalizeDisplayName((byte) 59, var7);
           if (var2 == null) {
             var2 = param0;
           }
           var3 = (SocialContactNode) (ClientWidgetTheme.field_p.findByKey((byte) 26, (long)var2.hashCode()));
           while (var3 != null) {
             var8 = (CharSequence) ((Object) var3.field_Hb);
-            var4 = jm.normalizeDisplayName((byte) 59, var8);
+            var4 = ClientSocialListSupport.normalizeDisplayName((byte) 59, var8);
             if (var4 == null) {
               var4 = var3.field_Hb;
             }

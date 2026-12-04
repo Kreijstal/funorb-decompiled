@@ -327,12 +327,12 @@ final class WeightedLruCache {
             }
           }
           boolean decompiledFrameRemainder0 = true;
-          boolean decompiledSharedTail0 = (no.field_d == 1);
+          boolean decompiledSharedTail0 = (ClientTooltipState.field_d == 1);
           if (!decompiledSharedTail0) {
             if (ChatMessage.field_g == 1) {
               SocketConnector.field_h = SocketConnector.field_h + 1;
               if (DungeonWidgetContainer.field_M == null) {
-                var3 = (rn.field_a - SpriteAnimation.field_h) * (rn.field_a - SpriteAnimation.field_h) + (-RaiderSelectionWidget.field_S + kp.field_c) * (-RaiderSelectionWidget.field_S + kp.field_c);
+                var3 = (rn.field_a - SpriteAnimation.field_h) * (rn.field_a - SpriteAnimation.field_h) + (-RaiderSelectionWidget.field_S + ClientShutdownSupport.field_c) * (-RaiderSelectionWidget.field_S + ClientShutdownSupport.field_c);
                 if (var3 > 5 &&
                   5 < SocketConnector.field_h) {
                   DungeonWidgetContainer.field_M = pa.field_c;
@@ -365,7 +365,7 @@ final class WeightedLruCache {
           if ((decompiledFrameRemainder0) &&
             (decompiledSharedTail0)) {
             SocketConnector.field_h = 0;
-            kp.field_c = SoundCache.field_c;
+            ClientShutdownSupport.field_c = SoundCache.field_c;
             rn.field_a = AchievementIconEntry.field_k;
             pa.field_c = to.findTopLevelWidgetAt(SoundCache.field_c, AchievementIconEntry.field_k, param0, 0);
           }

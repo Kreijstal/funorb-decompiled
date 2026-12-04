@@ -101,11 +101,11 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         UiWidget var4 = null;
         try {
           var3 = null;
-          if (param1 == gl.field_Gb) {
+          if (param1 == DungeonViewSettings.field_Gb) {
             var3 = InsetIconLabelRenderer.field_a;
           } else {
             if (param1 == MusicPatchEnvelope.field_g) {
-              var3 = jg.field_b;
+              var3 = FixedPointCosineLookup.field_b;
               this.field_s = this.field_s + 10;
               if (SpriteAnimation.b(119)) {
                 this.field_s = this.field_s + 20;

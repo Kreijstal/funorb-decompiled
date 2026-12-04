@@ -79,7 +79,7 @@ final class ta {
         }
     }
 
-    final static void b(int param0) {
+    final static void sendReadyReflectionCheckReplies(int param0) {
         int fieldTemp$0 = 0;
         RuntimeException decompiledCaughtException = null;
         CipherPacketBuffer var1 = null;

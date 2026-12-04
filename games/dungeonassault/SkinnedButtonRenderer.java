@@ -41,7 +41,7 @@ final class SkinnedButtonRenderer extends DefaultTextWidgetRenderer {
         this.field_E = param2;
         this.field_F = param1;
         this.field_z = param0;
-        this.field_u = hc.field_f;
+        this.field_u = IncomingGamePacketState.field_f;
     }
 
     public final void paintWidget(byte param0, UiWidget param1, int param2, int param3, boolean param4) {

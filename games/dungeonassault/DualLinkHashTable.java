@@ -34,7 +34,7 @@ final class DualLinkHashTable {
     final static void a(byte param0) {
         int var1 = -104 / ((-17 - param0) / 53);
         ScreenWipeTransition.field_c = null;
-        no.field_a = 0;
+        ClientTooltipState.field_a = 0;
         CachedArchiveSource.field_f = false;
         ScaledAnimationFrameCache.field_l = -1;
         IntrusiveNodeHashTable.field_c = -1;

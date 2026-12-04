@@ -11,7 +11,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
 
     final static void a(String param0, byte param1) {
         try {
-          jj.field_d = param0;
+          DungeonConstructionBudget.field_d = param0;
           DungeonFrameDrawing.a(93, 12);
           if (param1 != 58) {
             MasteryOrbWidget.f(87);

@@ -50,7 +50,7 @@ final class RaidPartySelectionState {
         if (param1 != 380) {
           RaidPartySelectionState.openStartupResourceArchive(false, false, 41, (byte) -8, 52);
         }
-        if (ke.a(param1 ^ 280, var3)) {
+        if (SocialListConnectionState.a(param1 ^ 280, var3)) {
           return 380;
         }
         return TextLineMetrics.field_j[param2];

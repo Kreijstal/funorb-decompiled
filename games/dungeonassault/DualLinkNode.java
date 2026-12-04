@@ -91,10 +91,10 @@ class DualLinkNode extends IntrusiveNode {
         DungeonTutorialPages.field_b[2] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{DungeonBuilderScreen.field_J, ArchiveSourceManager.field_f, KeyboardInput.field_a, RaiderDefinition.field_y});
         DungeonTutorialPages.field_b[3] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{MultiStateSpriteButton.field_E, DungeonWidgetContainer.field_C});
         DungeonTutorialPages.field_b[4] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{WeightedLruCache.field_b, MusicPatchNode.field_q, PlayerDungeonProfile.field_d, DungeonTutorialPages.field_c});
-        DungeonTutorialPages.field_b[5] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{ViewportSizingController.field_m, MusicPatchNode.field_q, ka.field_d});
+        DungeonTutorialPages.field_b[5] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{ViewportSizingController.field_m, MusicPatchNode.field_q, KeyboardEventState.field_d});
         DungeonTutorialPages.field_b[6] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{rl.field_i, PlayerDungeonProfile.field_d, DungeonTutorialPages.field_c});
         DungeonTutorialPages.field_b[7] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{SocketArchiveNetworkClient.field_C, MusicPatchNode.field_F, MouseWheelInput.field_f, field_j});
-        DungeonTutorialPages.field_b[8] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{ArchiveNetworkClient.field_t, ka.field_d});
+        DungeonTutorialPages.field_b[8] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{ArchiveNetworkClient.field_t, KeyboardEventState.field_d});
         DungeonTutorialPages.field_b[9] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{SpriteAnimation.field_e, PcmOutputWorker.field_f});
         DungeonTutorialPages.field_b[10] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{RaiderSelectionWidget.field_O});
         DungeonTutorialPages.field_b[11] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{FullscreenFocusCanvas.field_j});
@@ -106,7 +106,7 @@ class DualLinkNode extends IntrusiveNode {
         DungeonTutorialPages.field_b[17] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{MidiPcmStream.field_M});
         DungeonTutorialPages.field_b[18] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{TriangleMesh.field_E, LabeledWidgetContainer.field_O});
         DungeonTutorialPages.field_b[19] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{TextLineMetrics.field_e, uo.field_g});
-        DungeonTutorialPages.field_b[20] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{DefaultTextWidgetRenderer.field_n, fj.field_a, TextTemplateBinding.field_a});
+        DungeonTutorialPages.field_b[20] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{DefaultTextWidgetRenderer.field_n, AchievementScreenEffects.field_a, TextTemplateBinding.field_a});
         DungeonTutorialPages.field_b[21] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{rn.field_g});
         DungeonTutorialPages.field_b[22] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{GameAppletShell.field_e});
         DungeonTutorialPages.field_b[23] = SoundCache.buildTutorialMessagePages(-27711, new String[][]{ArchiveRequest.field_A, RaidPartySelectionState.field_e, BufferedSocket.field_k, ByteStorage.field_b});
@@ -268,14 +268,14 @@ class DualLinkNode extends IntrusiveNode {
             return null;
           }
           var6 = (CharSequence) ((Object) param0);
-          var2 = jm.normalizeDisplayName((byte) 59, var6);
+          var2 = ClientSocialListSupport.normalizeDisplayName((byte) 59, var6);
           if (var2 == null) {
             return null;
           }
           var3 = (SocialContactNode) (RaidPartySelectionDialog.field_v.findByKey((byte) 125, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Hb);
-            var4 = jm.normalizeDisplayName((byte) 59, var7);
+            var4 = ClientSocialListSupport.normalizeDisplayName((byte) 59, var7);
             if (var4.equals(var2)) {
               stackIn_16_0 = var3;
               return stackIn_16_0;

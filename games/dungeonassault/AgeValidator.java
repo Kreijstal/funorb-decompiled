@@ -10,7 +10,7 @@ final class AgeValidator extends TextFieldValidator {
     static String field_n;
     static String field_m;
 
-    final static void e(int param0) {
+    final static void initializeMenuChoiceLabels(int param0) {
         int var4_int = 0;
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -221,7 +221,7 @@ final class AgeValidator extends TextFieldValidator {
           DualLinkNode.field_m[4] = ResizableModalDialog.field_W.toUpperCase();
           DualLinkNode.field_m[5] = StripedProgressWidget.field_C.toUpperCase();
           DualLinkNode.field_m[6] = rl.field_a.toUpperCase();
-          DualLinkNode.field_m[7] = ue.field_m.toUpperCase();
+          DualLinkNode.field_m[7] = QueuedBinaryServiceSubmission.field_m.toUpperCase();
           DualLinkNode.field_m[8] = DungeonAssetInitialization.field_a.toUpperCase();
           DualLinkNode.field_m[9] = wo.field_d.toUpperCase();
           DualLinkNode.field_m[10] = null;
@@ -231,7 +231,7 @@ final class AgeValidator extends TextFieldValidator {
           DualLinkNode.field_m[14] = HuffmanDecoder.field_a.toUpperCase();
           DualLinkNode.field_m[15] = ConnectionStage.field_g.toUpperCase();
           DualLinkNode.field_m[16] = uo.field_e.toUpperCase();
-          DualLinkNode.field_m[17] = jg.field_e.toUpperCase();
+          DualLinkNode.field_m[17] = FixedPointCosineLookup.field_e.toUpperCase();
           DualLinkNode.field_m[18] = PlayerDungeonProfile.field_E.toUpperCase();
           DualLinkNode.field_m[19] = ArchiveLoadStep.field_a.toUpperCase();
           DualLinkNode.field_m[20] = ub.field_k.toUpperCase();
@@ -247,7 +247,7 @@ final class AgeValidator extends TextFieldValidator {
           var1[ob.field_hc] = DeferredGamePacket.field_i;
           var1[ob.field_Mb] = DefaultTextWidgetRenderer.field_h;
           var1[ob.field_Wb] = DualLinkDeque.field_c;
-          var1[ob.field_Nb] = jm.field_a;
+          var1[ob.field_Nb] = ClientSocialListSupport.field_a;
           var1[ob.field_jc] = DualLinkNode.field_t;
           var1[ob.field_Hb] = DungeonRoomPreviewState.field_f;
           var1[ob.field_Ob] = StateStyledWidget.field_F;
@@ -264,7 +264,7 @@ final class AgeValidator extends TextFieldValidator {
           var1[ob.field_pc] = RaiderSelectionWidget.field_P;
           var1[ob.field_gc] = ModalDialog.field_N;
           var1[ob.field_bc] = BoundedRandomAccessFile.field_f;
-          var1[ob.field_ec] = pm.field_k;
+          var1[ob.field_ec] = RaidRankingsRequest.field_k;
           var1[ob.field_Ub] = RadialSelectorWidget.field_S;
           var2 = new String[ob.field_ac][];
           var2[ob.field_fc] = ProxySocketConnector.field_l;
@@ -285,7 +285,7 @@ final class AgeValidator extends TextFieldValidator {
           var2[ob.field_Sb] = BufferedSocket.field_f;
           var2[ob.field_Ib] = ArchiveNetworkClient.field_l;
           var2[ob.field_Gb] = SocketConnector.field_b;
-          var2[ob.field_pc] = gl.field_Kb;
+          var2[ob.field_pc] = DungeonViewSettings.field_Kb;
           var2[ob.field_gc] = uf.field_d;
           var2[ob.field_bc] = LoginPanel.field_N;
           var2[ob.field_ec] = ua.field_c;
@@ -332,7 +332,7 @@ final class AgeValidator extends TextFieldValidator {
             RaiderTypeDefinitions.field_b[4].field_F = var3_ref_StringLifetime3;
           }
           var3_ref_StringLifetime4 = ml.field_c;
-          var4Lifetime4 = fj.field_c;
+          var4Lifetime4 = AchievementScreenEffects.field_c;
           if (null != RaiderTypeDefinitions.field_b[5]) {
             RaiderTypeDefinitions.field_b[5].field_F = var3_ref_StringLifetime4;
             RaiderTypeDefinitions.field_b[5].field_G = var4Lifetime4;
@@ -349,7 +349,7 @@ final class AgeValidator extends TextFieldValidator {
             RaiderTypeDefinitions.field_b[7].field_F = var3_ref_StringLifetime6;
             RaiderTypeDefinitions.field_b[7].field_G = var4Lifetime6;
           }
-          var3_ref_StringLifetime7 = jl.field_b;
+          var3_ref_StringLifetime7 = ArchiveChecksumSupport.field_b;
           var4Lifetime7 = RaiderSelectionWidget.field_ab;
           if (null != RaiderTypeDefinitions.field_b[8]) {
             RaiderTypeDefinitions.field_b[8].field_G = var4Lifetime7;
@@ -452,7 +452,7 @@ final class AgeValidator extends TextFieldValidator {
             RaiderTypeDefinitions.field_b[24].field_F = var3_ref_StringLifetime23;
           }
           var3_ref_StringLifetime24 = RaiderTypeDefinitions.field_d;
-          var4Lifetime24 = hc.field_g;
+          var4Lifetime24 = IncomingGamePacketState.field_g;
           if (RaiderTypeDefinitions.field_b[25] != null) {
             RaiderTypeDefinitions.field_b[25].field_G = var4Lifetime24;
             RaiderTypeDefinitions.field_b[25].field_F = var3_ref_StringLifetime24;
@@ -470,7 +470,7 @@ final class AgeValidator extends TextFieldValidator {
             RaiderTypeDefinitions.field_b[27].field_F = var3_ref_StringLifetime26;
           }
           var3_ref_StringLifetime27 = uf.field_c;
-          var4Lifetime27 = jm.field_g;
+          var4Lifetime27 = ClientSocialListSupport.field_g;
           if (null != RaiderTypeDefinitions.field_b[28]) {
             RaiderTypeDefinitions.field_b[28].field_F = var3_ref_StringLifetime27;
             RaiderTypeDefinitions.field_b[28].field_G = var4Lifetime27;
@@ -488,7 +488,7 @@ final class AgeValidator extends TextFieldValidator {
             RaiderTypeDefinitions.field_b[30].field_F = var3_ref_StringLifetime29;
           }
           var3_ref_StringLifetime30 = RaiderRecruitmentScreen.field_v;
-          var4Lifetime30 = no.field_b;
+          var4Lifetime30 = ClientTooltipState.field_b;
           if (null != RaiderTypeDefinitions.field_b[31]) {
             RaiderTypeDefinitions.field_b[31].field_F = var3_ref_StringLifetime30;
             RaiderTypeDefinitions.field_b[31].field_G = var4Lifetime30;
@@ -506,7 +506,7 @@ final class AgeValidator extends TextFieldValidator {
             RaiderTypeDefinitions.field_b[33].field_F = var3_ref_StringLifetime32;
           }
           var3_ref_StringLifetime33 = UiWidget.field_r;
-          var4Lifetime33 = jd.field_n;
+          var4Lifetime33 = QueuedGameServiceRequest.field_n;
           if (RaiderTypeDefinitions.field_b[34] != null) {
             RaiderTypeDefinitions.field_b[34].field_F = var3_ref_StringLifetime33;
             RaiderTypeDefinitions.field_b[34].field_G = var4Lifetime33;
@@ -552,7 +552,7 @@ final class AgeValidator extends TextFieldValidator {
             DungeonRoomDefinitions.field_i[4].field_t = var4Lifetime38;
           }
           var3_ref_StringLifetime39 = FindDragonDialog.field_m;
-          var4Lifetime39 = fj.field_b;
+          var4Lifetime39 = AchievementScreenEffects.field_b;
           var5Lifetime5 = (String) null;
           if (null != DungeonRoomDefinitions.field_i[5]) {
             DungeonRoomDefinitions.field_i[5].field_z = var3_ref_StringLifetime39;
@@ -588,7 +588,7 @@ final class AgeValidator extends TextFieldValidator {
             return;
           }
           var4Lifetime43 = LoginCredentials.field_j;
-          var5Lifetime9 = dl.field_c;
+          var5Lifetime9 = KeyboardQueueState.field_c;
           if (DungeonRoomDefinitions.field_i[9] != null) {
             DungeonRoomDefinitions.field_i[9].field_t = var4Lifetime43;
             DungeonRoomDefinitions.field_i[9].field_z = var3_ref_StringLifetime43;
@@ -619,14 +619,14 @@ final class AgeValidator extends TextFieldValidator {
             DungeonRoomDefinitions.field_i[12].field_o = var5Lifetime12;
           }
           var3_ref_StringLifetime47 = NanoFrameTimer.field_o;
-          var4Lifetime47 = nb.field_c;
+          var4Lifetime47 = ChatMessageBuffer.field_c;
           var5Lifetime13 = NodeHashTableIterator.field_e;
           if (null != DungeonRoomDefinitions.field_i[13]) {
             DungeonRoomDefinitions.field_i[13].field_o = var5Lifetime13;
             DungeonRoomDefinitions.field_i[13].field_z = var3_ref_StringLifetime47;
             DungeonRoomDefinitions.field_i[13].field_t = var4Lifetime47;
           }
-          var3_ref_StringLifetime48 = ea.field_b;
+          var3_ref_StringLifetime48 = DefaultWidgetThemeAccess.field_b;
           var4Lifetime48 = RoomConstructionOptionWidget.field_P;
           var5Lifetime14 = (String) null;
           if (null != DungeonRoomDefinitions.field_i[14]) {
@@ -659,7 +659,7 @@ final class AgeValidator extends TextFieldValidator {
             DungeonRoomDefinitions.field_i[17].field_o = var5Lifetime17;
           }
           var3_ref_StringLifetime52 = ProgressDialog.field_rb;
-          var4Lifetime52 = ke.field_a;
+          var4Lifetime52 = SocialListConnectionState.field_a;
           var5Lifetime18 = (String) null;
           if (DungeonRoomDefinitions.field_i[18] != null) {
             DungeonRoomDefinitions.field_i[18].field_t = var4Lifetime52;
@@ -683,14 +683,14 @@ final class AgeValidator extends TextFieldValidator {
             DungeonRoomDefinitions.field_i[20].field_o = var5Lifetime20;
           }
           var3_ref_StringLifetime55 = NameSuggestionsPanel.field_P;
-          var4Lifetime55 = bc.field_c;
+          var4Lifetime55 = ClientFrameRateCounter.field_c;
           var5Lifetime21 = TextTemplateVariables.field_l;
           if (null != DungeonRoomDefinitions.field_i[21]) {
             DungeonRoomDefinitions.field_i[21].field_z = var3_ref_StringLifetime55;
             DungeonRoomDefinitions.field_i[21].field_t = var4Lifetime55;
             DungeonRoomDefinitions.field_i[21].field_o = var5Lifetime21;
           }
-          var3_ref_StringLifetime56 = jj.field_a;
+          var3_ref_StringLifetime56 = DungeonConstructionBudget.field_a;
           var4Lifetime56 = TriangleMesh.field_D;
           var5Lifetime22 = ub.field_m;
           if (null != DungeonRoomDefinitions.field_i[22]) {
@@ -698,8 +698,8 @@ final class AgeValidator extends TextFieldValidator {
             DungeonRoomDefinitions.field_i[22].field_o = var5Lifetime22;
             DungeonRoomDefinitions.field_i[22].field_t = var4Lifetime56;
           }
-          var3_ref_StringLifetime57 = g.field_Kb;
-          var4Lifetime57 = f.field_e;
+          var3_ref_StringLifetime57 = RaidPresentationResources.field_Kb;
+          var4Lifetime57 = DungeonBuilderInterfaceSupport.field_e;
           var5Lifetime23 = IndexedParticleEmitter.field_e;
           if (null != DungeonRoomDefinitions.field_i[23]) {
             DungeonRoomDefinitions.field_i[23].field_t = var4Lifetime57;
@@ -724,7 +724,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           var3_ref_StringLifetime60 = WeightedCacheEntry.field_v;
           var4Lifetime60 = ProgressDialog.field_lb;
-          var5Lifetime26 = ko.field_w;
+          var5Lifetime26 = ProgressRequestSupport.field_w;
           if (DungeonRoomDefinitions.field_i[26] != null) {
             DungeonRoomDefinitions.field_i[26].field_z = var3_ref_StringLifetime60;
             DungeonRoomDefinitions.field_i[26].field_t = var4Lifetime60;
@@ -747,7 +747,7 @@ final class AgeValidator extends TextFieldValidator {
             DungeonRoomDefinitions.field_i[28].field_o = var5Lifetime28;
           }
           var3_ref_StringLifetime63 = Raider.field_h;
-          var4Lifetime63 = pe.field_k;
+          var4Lifetime63 = QueuedAchievementQuery.field_k;
           var5Lifetime29 = (String) null;
           if (DungeonRoomDefinitions.field_i[29] != null) {
             DungeonRoomDefinitions.field_i[29].field_o = var5Lifetime29;
@@ -755,7 +755,7 @@ final class AgeValidator extends TextFieldValidator {
             DungeonRoomDefinitions.field_i[29].field_t = var4Lifetime63;
           }
           var3_ref_StringLifetime64 = PacketBuffer.field_q;
-          var4Lifetime64 = jm.field_d;
+          var4Lifetime64 = ClientSocialListSupport.field_d;
           var5Lifetime30 = (String) null;
           if (DungeonRoomDefinitions.field_i[30] != null) {
             DungeonRoomDefinitions.field_i[30].field_t = var4Lifetime64;
@@ -770,7 +770,7 @@ final class AgeValidator extends TextFieldValidator {
             DungeonRoomDefinitions.field_i[31].field_z = var3_ref_StringLifetime65;
             DungeonRoomDefinitions.field_i[31].field_t = var4Lifetime65;
           }
-          var3_ref_StringLifetime66 = ea.field_a;
+          var3_ref_StringLifetime66 = DefaultWidgetThemeAccess.field_a;
           var4Lifetime66 = StateStyledWidget.field_x;
           var5Lifetime32 = DungeonTileState.field_b;
           if (null != DungeonRoomDefinitions.field_i[32]) {
@@ -802,7 +802,7 @@ final class AgeValidator extends TextFieldValidator {
             DungeonRoomDefinitions.field_i[35].field_o = var5Lifetime35;
             DungeonRoomDefinitions.field_i[35].field_z = var3_ref_StringLifetime69;
           }
-          var3_ref_StringLifetime70 = nj.field_d;
+          var3_ref_StringLifetime70 = AchievementDisplayState.field_d;
           var4Lifetime70 = TextLineMetrics.field_a;
           var5Lifetime36 = WeightedLruCache.field_g;
           if (DungeonRoomDefinitions.field_i[36] != null) {
@@ -840,7 +840,7 @@ final class AgeValidator extends TextFieldValidator {
             DiskCacheWorker.field_e[var3Lifetime2 + (TutorialMessagePage.field_d + DungeonWidget.field_l)] = DisplayMode.field_h[var3Lifetime2];
           }
           for (var3Lifetime3 = 0; var3Lifetime3 < ArchiveLoadStep.field_n.length; var3Lifetime3++) {
-            DiskCacheWorker.field_e[var3Lifetime3 + WidgetTreeNode.field_z] = nj.field_c[var3Lifetime3];
+            DiskCacheWorker.field_e[var3Lifetime3 + WidgetTreeNode.field_z] = AchievementDisplayState.field_c[var3Lifetime3];
             DiskCacheWorker.field_e[WidgetTreeNode.field_z + (DungeonWidget.field_l + var3Lifetime3)] = ClientWidgetTheme.field_n[var3Lifetime3];
           }
           for (var3Lifetime4 = 0; var3Lifetime4 < SecondaryNodeDequeIterator.field_j.length; var3Lifetime4++) {
@@ -850,7 +850,7 @@ final class AgeValidator extends TextFieldValidator {
           InteractiveWidget.field_H = new TextTemplateVariables();
           InteractiveWidget.field_H.setTemplateVariable("<col=FF0000>" + SpriteFrameSkin.field_d + "</col>", -111, "attack");
           InteractiveWidget.field_H.setTemplateVariable("<col=0A7500>" + IntrusiveDequeCursor.field_c + "</col>", param0 + 23590, "defence");
-          InteractiveWidget.field_H.setTemplateVariable("<col=21634A>" + pm.field_n + "</col>", -114, "dodge");
+          InteractiveWidget.field_H.setTemplateVariable("<col=21634A>" + RaidRankingsRequest.field_n + "</col>", -114, "dodge");
           InteractiveWidget.field_H.setTemplateVariable("<col=00A7D2>" + QuickChatPhraseDefinition.field_x + "</col>", 59, "sneak");
           InteractiveWidget.field_H.setTemplateVariable("<col=9F70CF>" + BufferedSocket.field_a + "</col>", 93, "snare");
           InteractiveWidget.field_H.setTemplateVariable("<col=7B633A>" + WeightedLruCache.field_f + "</col>", 116, "detect");
@@ -893,7 +893,7 @@ final class AgeValidator extends TextFieldValidator {
         field_m = null;
         field_o = null;
         if (param0 < 27) {
-          AgeValidator.e((byte) 107);
+          AgeValidator.loadMembershipInterfaceAssets((byte) 107);
         }
     }
 
@@ -982,7 +982,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static void e(byte param0) {
+    final static void loadMembershipInterfaceAssets(byte param0) {
         int var1_int = 0;
         int var2 = 0;
         RgbSprite var2_ref_cn = null;
@@ -1043,8 +1043,8 @@ final class AgeValidator extends TextFieldValidator {
             IndexedParticleEmitter.field_u = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "menu_text");
             MouseWheelInput.field_g = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button_frame");
             DelegatingCanvas.field_c = InsetIconLabelRenderer.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "arrow");
-            Bzip2State.field_e = (BitmapFont) ((Object) ah.loadAlphaMaskFontByName(ContentTransitionDialog.field_pb, 200, "large_font", "benefits", AccountCreationResultPanel.field_Qb));
-            TextLineMetrics.field_l = (BitmapFont) ((Object) ah.loadAlphaMaskFontByName(ContentTransitionDialog.field_pb, 200, "small_font", "benefits", AccountCreationResultPanel.field_Qb));
+            Bzip2State.field_e = (BitmapFont) ((Object) StartupRenderingSupport.loadAlphaMaskFontByName(ContentTransitionDialog.field_pb, 200, "large_font", "benefits", AccountCreationResultPanel.field_Qb));
+            TextLineMetrics.field_l = (BitmapFont) ((Object) StartupRenderingSupport.loadAlphaMaskFontByName(ContentTransitionDialog.field_pb, 200, "small_font", "benefits", AccountCreationResultPanel.field_Qb));
             var27 = SoftwareRasterizer.field_b;
             var2 = SoftwareRasterizer.field_i;
             var3 = SoftwareRasterizer.field_c;
@@ -1061,9 +1061,9 @@ final class AgeValidator extends TextFieldValidator {
             Bzip2State.field_e.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{HighscorePlayerNameRecord.field_f}, IntrusiveDeque.field_a, 30496), var6, 40, 16777215, -1);
             TextLineMetrics.field_l.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{HighscorePlayerNameRecord.field_f}, AchievementIconEntry.field_t, 30496), var6, 60, 16777215, -1);
             Bzip2State.field_e.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{SecondaryNodeDeque.field_f}, RichTextWidget.field_K, 30496), var6, 110, 16777215, -1);
-            TextLineMetrics.field_l.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{SecondaryNodeDeque.field_f}, jm.field_b, 30496), var6, 130, 16777215, -1);
+            TextLineMetrics.field_l.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{SecondaryNodeDeque.field_f}, ClientSocialListSupport.field_b, 30496), var6, 130, 16777215, -1);
             Bzip2State.field_e.drawCentred(ArchiveSourceManager.field_l, var6, 180, 16777215, -1);
-            TextLineMetrics.field_l.drawCentred(cg.field_c, var6, 200, 16777215, -1);
+            TextLineMetrics.field_l.drawCentred(AchievementTitleArtwork.field_c, var6, 200, 16777215, -1);
             StripedProgressWidget.a(1, 3, var12.field_y, var12, 0, var12.field_v, 0, false);
             TutorialMessagePage.field_c.bindAsRenderTarget();
             var12.draw(18 - TutorialMessagePage.field_c.field_w, -TutorialMessagePage.field_c.field_A + 241);
@@ -1075,7 +1075,7 @@ final class AgeValidator extends TextFieldValidator {
             PacketBuffer.field_l = null;
             IntrusiveNode.field_d = DirectByteStorage.field_g.copy();
             IntrusiveNode.field_d.bindAsRenderTarget();
-            jj.a(64, -971598481, 0, 0, 2 * SoftwareRasterizer.field_c / 3, SoftwareRasterizer.field_i);
+            DungeonConstructionBudget.a(64, -971598481, 0, 0, 2 * SoftwareRasterizer.field_c / 3, SoftwareRasterizer.field_i);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
             SoftwareRasterizer.restoreClip(rp.field_e);
             AccountCreationResultPanel.field_Qb = null;
@@ -1236,7 +1236,7 @@ final class AgeValidator extends TextFieldValidator {
             AsyncUrlDownload.field_i.draw(434, 390);
             IndexedParticleEmitter.field_u.draw(0, 0);
             if (1 == DungeonSoundEffectPlayback.field_i.field_b) {
-              jj.a(64, -971598481, 436, 392, 7 * AsyncUrlDownload.field_i.field_v / 12, -4 + AsyncUrlDownload.field_i.field_y);
+              DungeonConstructionBudget.a(64, -971598481, 436, 392, 7 * AsyncUrlDownload.field_i.field_v / 12, -4 + AsyncUrlDownload.field_i.field_y);
             }
             stackIn_67_0 = (1 == DungeonSoundEffectPlayback.field_i.field_b);
             SoundEffect.a(stackIn_67_0, EditableTextField.field_T, 126, DungeonMusicAndMenuResources.field_f);
@@ -1280,7 +1280,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int[] param0, int param1, boolean param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int[] param14) {
+    final static void drawAdditivelyTintedSpriteMask(int[] param0, int param1, boolean param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int[] param14) {
         int incrementValue$1 = 0;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;
@@ -1317,7 +1317,7 @@ final class AgeValidator extends TextFieldValidator {
             param9 = param9 + param10;
           }
           if (param2) {
-            AgeValidator.e((byte) -34);
+            AgeValidator.loadMembershipInterfaceAssets((byte) -34);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

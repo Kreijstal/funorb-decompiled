@@ -30,10 +30,10 @@ final class PcmOutputWorker implements Runnable {
         if (CachedArchiveSource.field_f) {
           return null;
         }
-        if (no.field_a < MusicPatchNode.field_z) {
+        if (ClientTooltipState.field_a < MusicPatchNode.field_z) {
           return null;
         }
-        if (!(MusicPatchNode.field_z + ConfirmedEmailAvailabilityValidator.field_p <= no.field_a)) {
+        if (!(MusicPatchNode.field_z + ConfirmedEmailAvailabilityValidator.field_p <= ClientTooltipState.field_a)) {
           return ScreenWipeTransition.field_c;
         }
         return null;
@@ -66,7 +66,7 @@ final class PcmOutputWorker implements Runnable {
             }
             if (RememberedLoginMethod.field_f == 1) {
               if (IterableNodeHashTable.field_e.status == 2) {
-                stackIn_14_0 = dl.a(-5, -1);
+                stackIn_14_0 = KeyboardQueueState.a(-5, -1);
                 return stackIn_14_0;
               }
               if (IterableNodeHashTable.field_e.status == 1) {
@@ -74,25 +74,25 @@ final class PcmOutputWorker implements Runnable {
               }
             }
             if (RememberedLoginMethod.field_f == 2) {
-              pe.field_l = new BufferedSocket((java.net.Socket) (IterableNodeHashTable.field_e.result), ByteArrayPoolSupport.field_f);
+              QueuedAchievementQuery.field_l = new BufferedSocket((java.net.Socket) (IterableNodeHashTable.field_e.result), ByteArrayPoolSupport.field_f);
               var2 = new PacketBuffer(13);
               AccountRegistrationPanel.a(ri.field_b, var2, CombatState.field_a, param0 + 127, RadialSelectorWidget.field_J);
               var2.writeByte(6, 15);
               var2.writeInt((byte) 63, ValidationStatusIcon.field_I);
-              pe.field_l.queueWrite(var2.payload, false, 0, 13);
+              QueuedAchievementQuery.field_l.queueWrite(var2.payload, false, 0, 13);
               RememberedLoginMethod.field_f = RememberedLoginMethod.field_f + 1;
               FindDragonDialog.field_s = DungeonAssetInitialization.correctedCurrentTimeMillis(param0 - 2456) + 30000L;
             }
             if (RememberedLoginMethod.field_f == 3) {
-              if (0 >= pe.field_l.availableBytes(0)) {
+              if (0 >= QueuedAchievementQuery.field_l.availableBytes(0)) {
                 if (DungeonAssetInitialization.correctedCurrentTimeMillis(-2456) > FindDragonDialog.field_s) {
-                  stackIn_29_0 = dl.a(param0 - 5, -2);
+                  stackIn_29_0 = KeyboardQueueState.a(param0 - 5, -2);
                   return stackIn_29_0;
                 }
               } else {
-                var1_int = pe.field_l.readSingleByte((byte) -108);
+                var1_int = QueuedAchievementQuery.field_l.readSingleByte((byte) -108);
                 if (0 != var1_int) {
-                  stackIn_24_0 = dl.a(-5, var1_int);
+                  stackIn_24_0 = KeyboardQueueState.a(-5, var1_int);
                   return stackIn_24_0;
                 }
                 RememberedLoginMethod.field_f = RememberedLoginMethod.field_f + 1;
@@ -105,8 +105,8 @@ final class PcmOutputWorker implements Runnable {
               stackIn_36_0 = -1;
               return stackIn_36_0;
             }
-            Raider.field_a.attachSocket(pe.field_l, ByteArrayPoolSupport.field_c, (byte) 118);
-            pe.field_l = null;
+            Raider.field_a.attachSocket(QueuedAchievementQuery.field_l, ByteArrayPoolSupport.field_c, (byte) 118);
+            QueuedAchievementQuery.field_l = null;
             RememberedLoginMethod.field_f = 0;
             IterableNodeHashTable.field_e = null;
             stackIn_34_0 = 0;
@@ -114,7 +114,7 @@ final class PcmOutputWorker implements Runnable {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return dl.a(-5, -3);
+            return KeyboardQueueState.a(-5, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

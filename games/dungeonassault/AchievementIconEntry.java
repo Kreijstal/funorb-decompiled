@@ -57,7 +57,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                     } else {
                       if (7 != var4) {
                         if (var4 == 10) {
-                          var4 = g.field_Hb;
+                          var4 = RaidPresentationResources.field_Hb;
                           var5 = param2 ? 1 : 0;
                           DungeonImageButton.switchDungeonScreen(Bzip2State.field_z, 0, var4, var5 != 0);
                         } else {
@@ -104,13 +104,13 @@ final class AchievementIconEntry extends IntrusiveNode {
                                             } else {
                                               if (var4 == 22) {
                                                 if (AchievementSubmission.field_o[0] <= DungeonProfileState.field_d.field_m) {
-                                                  ka.a(1);
+                                                  KeyboardEventState.a(1);
                                                 }
                                               } else {
                                                 if (var4 != 23) {
                                                   if (28 == var4) {
-                                                    stackIn_75_0 = !(gl.field_Lb);
-                                                    gl.field_Lb = stackIn_75_0;
+                                                    stackIn_75_0 = !(DungeonViewSettings.field_Lb);
+                                                    DungeonViewSettings.field_Lb = stackIn_75_0;
                                                     if (null != CurrentRaidView.field_e) {
                                                       CurrentRaidView.field_e.createRaidBoardView((byte) 113);
                                                     }
@@ -136,12 +136,12 @@ final class AchievementIconEntry extends IntrusiveNode {
                                       }
                                     }
                                   } else {
-                                    if (mn.field_b == 10) {
+                                    if (ClientScreenTransitionState.field_b == 10) {
                                       var9 = (String) null;
                                       CurrentRaidView.a((String) null, 24, 9);
                                     } else {
-                                      if (mn.field_b == 8) {
-                                        CurrentRaidView.a(RichTextWidget.field_Q, 95, mn.field_b);
+                                      if (ClientScreenTransitionState.field_b == 8) {
+                                        CurrentRaidView.a(RichTextWidget.field_Q, 95, ClientScreenTransitionState.field_b);
                                       }
                                     }
                                   }
@@ -170,7 +170,7 @@ final class AchievementIconEntry extends IntrusiveNode {
     public static void clearAchievementIconStatics(int param0) {
         if (param0 != 269) {
           AnimatedTooltipDisplay var2 = (AnimatedTooltipDisplay) null;
-          AchievementIconEntry.a((AnimatedTooltipDisplay) null, 77);
+          AchievementIconEntry.updateHoveredWidgetTooltip((AnimatedTooltipDisplay) null, 77);
         }
         field_m = null;
         field_n = null;
@@ -191,7 +191,7 @@ final class AchievementIconEntry extends IntrusiveNode {
           }
           if (param0 != 0) {
             AnimatedTooltipDisplay var3 = (AnimatedTooltipDisplay) null;
-            AchievementIconEntry.a((AnimatedTooltipDisplay) null, 35);
+            AchievementIconEntry.updateHoveredWidgetTooltip((AnimatedTooltipDisplay) null, 35);
           }
           DropTargetWidgetContainer.field_G = true;
         } catch (RuntimeException runtimeException) {
@@ -275,7 +275,7 @@ final class AchievementIconEntry extends IntrusiveNode {
           if (DelegatingCanvas.field_c != null) {
             var3 = 357 - DelegatingCanvas.field_c.field_G / 2;
             var4 = 0;
-            if (no.field_d != 0 &&
+            if (ClientTooltipState.field_d != 0 &&
               field_k > var3 &&
               field_k < var3 + DelegatingCanvas.field_c.field_v) {
               if (-DelegatingCanvas.field_c.field_y + 269 < SoundCache.field_c &&
@@ -308,7 +308,7 @@ final class AchievementIconEntry extends IntrusiveNode {
           if (!param0) {
             return 0;
           }
-          DungeonSoundEffectPlayback.field_i.updatePointerSelection(param1 ^ 7718, f.a(SoundCache.field_c, field_k, param1 ^ -19), f.a(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, 1));
+          DungeonSoundEffectPlayback.field_i.updatePointerSelection(param1 ^ 7718, DungeonBuilderInterfaceSupport.a(SoundCache.field_c, field_k, param1 ^ -19), DungeonBuilderInterfaceSupport.a(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, 1));
           if (DungeonSoundEffectPlayback.field_i.isActivationRequested(50)) {
             if (DungeonSoundEffectPlayback.field_i.field_b == 0) {
               stackIn_64_0 = 3;
@@ -349,7 +349,7 @@ final class AchievementIconEntry extends IntrusiveNode {
         }
     }
 
-    final static void a(AnimatedTooltipDisplay param0, int param1) {
+    final static void updateHoveredWidgetTooltip(AnimatedTooltipDisplay param0, int param1) {
         DungeonWidget var2 = null;
         try {
           var2 = ProgressDialog.field_ob;

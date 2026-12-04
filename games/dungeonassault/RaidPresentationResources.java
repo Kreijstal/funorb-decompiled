@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class g extends WidgetTreeNode {
+final class RaidPresentationResources extends WidgetTreeNode {
     static int field_Hb;
     static RgbSprite field_Ib;
     static VolumeAdjustedMusicTrack field_Lb;
@@ -144,7 +144,7 @@ final class g extends WidgetTreeNode {
         field_Lb = null;
         if (param0 > -4) {
           java.awt.Canvas var2 = (java.awt.Canvas) null;
-          g.drawStartupLoadingScreen((java.awt.Canvas) null, -103);
+          RaidPresentationResources.drawStartupLoadingScreen((java.awt.Canvas) null, -103);
         }
         field_Ib = null;
     }
@@ -164,7 +164,7 @@ final class g extends WidgetTreeNode {
         }
     }
 
-    private g() throws Throwable {
+    private RaidPresentationResources() throws Throwable {
         super(0L, (WidgetTreeNode) null);
         throw new Error();
     }

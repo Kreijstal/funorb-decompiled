@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class jl {
+final class ArchiveChecksumSupport {
     static java.util.zip.CRC32 field_a;
     static RgbSprite field_c;
     static String field_b;
@@ -30,7 +30,7 @@ final class jl {
             if (!param1) {
               return;
             }
-            jl.clearStaticReferences((byte) 127);
+            ArchiveChecksumSupport.clearStaticReferences((byte) 127);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

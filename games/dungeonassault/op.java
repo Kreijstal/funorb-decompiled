@@ -96,8 +96,8 @@ final class op {
             stackIn_7_0 = -1;
             return stackIn_7_0;
           }
-          if (no.field_c == VerticalScrollbar.field_A) {
-            fj.field_e = null;
+          if (ClientTooltipState.field_c == VerticalScrollbar.field_A) {
+            AchievementScreenEffects.field_e = null;
             DungeonRoomType.field_B.position = 0;
             if (param4 != null) {
               var9 = 0;
@@ -151,15 +151,15 @@ final class op {
               DungeonRoomType.field_B.backpatchByteLength(DungeonRoomType.field_B.position - var9, -1);
             }
             op.a(0, -1);
-            VerticalScrollbar.field_A = kp.field_b;
+            VerticalScrollbar.field_A = ClientShutdownSupport.field_b;
           }
-          if (VerticalScrollbar.field_A == kp.field_b &&
+          if (VerticalScrollbar.field_A == ClientShutdownSupport.field_b &&
             DraggableWidgetContainer.a(-12929, 1)) {
             var9Lifetime1 = IntHashTable.field_c.readUnsignedByte(true);
             IntHashTable.field_c.position = 0;
             if (var9Lifetime1 >= 100 &&
               105 >= var9Lifetime1) {
-              VerticalScrollbar.field_A = jg.field_a;
+              VerticalScrollbar.field_A = FixedPointCosineLookup.field_a;
               mf.field_c = new String[-100 + var9Lifetime1];
             } else {
               if (248 == var9Lifetime1) {
@@ -172,16 +172,16 @@ final class op {
               }
               if (99 == var9Lifetime1) {
                 DraggableWidgetContainer.a(-12929, ChatMessage.a(23940));
-                fj.field_e = new Boolean(TextTemplateVariables.readBooleanByte(IntHashTable.field_c, -127));
+                AchievementScreenEffects.field_e = new Boolean(TextTemplateVariables.readBooleanByte(IntHashTable.field_c, -127));
                 IntHashTable.field_c.position = 0;
               } else {
-                nj.field_b = -1;
-                hc.field_c = var9Lifetime1;
+                AchievementDisplayState.field_b = -1;
+                IncomingGamePacketState.field_c = var9Lifetime1;
                 VerticalScrollbar.field_A = AlphaWidgetContainer.field_G;
               }
             }
           }
-          if (VerticalScrollbar.field_A == jg.field_a) {
+          if (VerticalScrollbar.field_A == FixedPointCosineLookup.field_a) {
             var9Lifetime2 = 2;
             if (DraggableWidgetContainer.a(-12929, var9Lifetime2)) {
               var10Lifetime1 = IntHashTable.field_c.readUnsignedShort(0);
@@ -200,7 +200,7 @@ final class op {
           }
           if (VerticalScrollbar.field_A == AlphaWidgetContainer.field_G &&
             AccountNameAvailabilityValidator.d((byte) -75)) {
-            if (hc.field_c != 255) {
+            if (IncomingGamePacketState.field_c != 255) {
               SocketArchiveNetworkClient.field_v = IntHashTable.field_c.readString(-101);
             } else {
               var9_ref_String = IntHashTable.field_c.readNullableString(true);
@@ -210,7 +210,7 @@ final class op {
             }
             AsyncUrlDownload.a(-59);
             ResourceArchive.field_e = false;
-            stackIn_54_0 = hc.field_c;
+            stackIn_54_0 = IncomingGamePacketState.field_c;
             return stackIn_54_0;
           }
           if (null == GameSocketState.field_c) {

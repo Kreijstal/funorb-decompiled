@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ke {
+final class SocialListConnectionState {
     static String field_a;
     static int field_e;
     static int field_b;
@@ -30,7 +30,7 @@ final class ke {
           SpriteAnimation.field_h = IntrusiveDequeCursor.field_d;
           RoomConstructionOptionWidget.field_U = IsometricDungeonViewport.field_g;
           IsometricDungeonViewport.field_g = false;
-          no.field_d = PackedBitSet.field_g;
+          ClientTooltipState.field_d = PackedBitSet.field_g;
           SoundCache.field_c = AchievementSubmission.field_k;
           AchievementIconEntry.field_k = NetworkArchiveRequest.field_C;
           PackedBitSet.field_g = param0;

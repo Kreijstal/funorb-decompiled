@@ -36,7 +36,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         RuntimeException decompiledCaughtException = null;
         try {
           super.pointerReleased(param0, param1, param2, param3, param4, param5);
-          var8 = ah.field_b;
+          var8 = StartupRenderingSupport.field_b;
           var7 = var8;
           if (var8 != null) {
             if (!this.containsPointer(param5, param4, param0, -1, param2)) {
@@ -44,12 +44,12 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
             if (this.field_n instanceof WidgetDropListener) {
               ((WidgetDropListener) (this.field_n)).widgetDropped(this, var8, false);
-              ah.field_b = null;
+              StartupRenderingSupport.field_b = null;
               return;
             }
             if (var8.field_n instanceof WidgetDropListener) {
               ((WidgetDropListener) (var8.field_n)).widgetDropped(this, var8, false);
-              ah.field_b = null;
+              StartupRenderingSupport.field_b = null;
               return;
             }
           }

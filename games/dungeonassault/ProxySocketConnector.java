@@ -20,7 +20,7 @@ final class ProxySocketConnector extends SocketConnector {
         DisplayNameSelectionPanel.field_L = null;
         ProgressDialog.field_kb = 0;
         DialControlRenderer.field_l = null;
-        hc.field_b = 0;
+        IncomingGamePacketState.field_b = 0;
         RaiderDefinition.field_f = null;
         HighscoreServiceReplies.field_a = 0;
         FindDragonDialog.field_p = -1;

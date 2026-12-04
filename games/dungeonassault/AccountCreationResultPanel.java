@@ -14,7 +14,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     static String field_Ub;
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, hc.field_f, RaidPartySelectionState.field_a, false, false);
+        super(param0, IncomingGamePacketState.field_f, RaidPartySelectionState.field_a, false, false);
         try {
           this.field_Ob = param1;
         } catch (RuntimeException runtimeException) {
@@ -184,7 +184,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             var4 = IntrusiveNodeHashTable.field_e;
           } else {
             if (null != param0.suggestions) {
-              var4 = fp.field_a;
+              var4 = MainMenuTitleArtwork.field_a;
               if (null != this.field_Ob) {
                 this.field_Ob.onNameSuggestionsRefreshRequested(127);
               }
@@ -199,10 +199,10 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               }
             }
           }
-          var5 = new DialogMessagePane((ProgressMessageDialog) (this), hc.field_f, var4);
+          var5 = new DialogMessagePane((ProgressMessageDialog) (this), IncomingGamePacketState.field_f, var4);
           if (!param0.success) {
             if (this.field_Wb) {
-              var5.addListenerButton(gl.field_Jb, (WidgetEventListener) (this), (byte) -83);
+              var5.addListenerButton(DungeonViewSettings.field_Jb, (WidgetEventListener) (this), (byte) -83);
             } else {
               if (param0.statusCode != 5) {
                 var5.addActionButton(-1, 6824, DisplayNameSelectionPanel.field_O);
@@ -223,7 +223,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(1, new RegistrationAgreementPane(this));
               return;
             }
-            var5.addListenerButton(gl.field_Jb, (WidgetEventListener) (this), (byte) -91);
+            var5.addListenerButton(DungeonViewSettings.field_Jb, (WidgetEventListener) (this), (byte) -91);
           }
           this.replaceContent(1, var5);
           return;
@@ -285,7 +285,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return null;
         }
         if (param1 == 5) {
-          return n.field_b;
+          return OverlayActionState.field_b;
         }
         if (param1 == 6) {
           return null;
@@ -324,7 +324,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return GameSocketState.field_d;
         }
         if (param1 == 18) {
-          return n.field_b;
+          return OverlayActionState.field_b;
         }
         if (param1 == 19) {
           return IconLabelTooltip.field_f;
@@ -351,7 +351,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return DefaultTextWidgetRenderer.field_o;
         }
         if (param1 == 28) {
-          return f.field_f;
+          return DungeonBuilderInterfaceSupport.field_f;
         }
         if (param1 == 31) {
           return SoundEffectVolumeSettings.field_c;

@@ -14,9 +14,9 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     final static int[] a(int param0, int param1, byte param2) {
         int var3 = oj.sampleFixedPointSine(param1, (byte) 51);
-        int var4 = jg.cosineWithAngleMask(8191, param1);
+        int var4 = FixedPointCosineLookup.cosineWithAngleMask(8191, param1);
         int var5 = oj.sampleFixedPointSine(param0, (byte) 51);
-        int var6 = jg.cosineWithAngleMask(8191, param0);
+        int var6 = FixedPointCosineLookup.cosineWithAngleMask(8191, param0);
         int var7 = (int)((long)var3 * (long)var5 >> 16);
         int var8 = (int)((long)var6 * (long)var3 >> 16);
         if (param2 < 72) {

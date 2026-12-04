@@ -44,7 +44,7 @@ abstract class ArchiveNetworkClient {
         if (param1) {
           return (RgbSprite[]) null;
         }
-        return pe.createSolidNineSliceSprites(param3, param0, 25, param2, 1);
+        return QueuedAchievementQuery.createSolidNineSliceSprites(param3, param0, 25, param2, 1);
     }
 
     abstract void close(int param0);

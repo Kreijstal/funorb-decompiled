@@ -224,7 +224,7 @@ final class IntroSlideshow {
             var3 = this.field_w - this.field_z[var2];
             var4 = this.field_d[var2] - this.field_z[var2];
             var5 = (double)var3 / (double)var4;
-            if (12 <= bc.field_a) {
+            if (12 <= ClientFrameRateCounter.field_a) {
               this.field_l[var2].drawRotatedAboutBilinear((int)to.interpolateLinearly(this.field_A[var2], this.field_e[var2], var5, -94), (int)to.interpolateLinearly(this.field_y[var2], this.field_m[var2], var5, -92), (int)to.interpolateLinearly(this.field_j[var2], this.field_f[var2], var5, 122), (int)to.interpolateLinearly(this.field_q[var2], this.field_x[var2], var5, -104), (int)to.interpolateLinearly(this.field_c[var2], this.field_h[var2], var5, -82), (int)to.interpolateLinearly(this.field_n[var2], this.field_s[var2], var5, -95));
             } else {
               this.field_l[var2].drawRotatedAboutNearest((int)to.interpolateLinearly(this.field_A[var2], this.field_e[var2], var5, 127), (int)to.interpolateLinearly(this.field_y[var2], this.field_m[var2], var5, -109), (int)to.interpolateLinearly(this.field_j[var2], this.field_f[var2], var5, 76), (int)to.interpolateLinearly(this.field_q[var2], this.field_x[var2], var5, -110), (int)to.interpolateLinearly(this.field_c[var2], this.field_h[var2], var5, -45), (int)to.interpolateLinearly(this.field_n[var2], this.field_s[var2], var5, 77));

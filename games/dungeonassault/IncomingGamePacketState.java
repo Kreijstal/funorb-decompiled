@@ -3,7 +3,7 @@
  */
 import java.io.*;
 
-final class hc {
+final class IncomingGamePacketState {
     static int field_c;
     static BitmapFont field_f;
     static int field_b;
@@ -14,7 +14,7 @@ final class hc {
 
     final static boolean b(int param0) {
         if (param0 != 1) {
-          hc.resetStaticState(-2);
+          IncomingGamePacketState.resetStaticState(-2);
           if (!VolumeAdjustedMusicTrack.field_d) {
             return ScrollableWidgetContainer.c(true) ? true : false;
           }

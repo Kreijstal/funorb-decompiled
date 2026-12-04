@@ -87,7 +87,7 @@ final class SocialContactNode extends WidgetTreeNode {
           MatchingFieldValidator.field_s.queueNamedArchiveGroup(AnimatedTooltipDisplay.field_w, "lobby", SpriteFrameSkin.field_c, DungeonRoomDefinitions.field_c, -83);
           MatchingFieldValidator.field_s.queueWholeArchive(SpriteFrameSkin.field_c, 237, AnimatedTooltipDisplay.field_w, RaiderSelectionWidget.field_Z);
           MatchingFieldValidator.field_s.queueWholeArchive(SpriteFrameSkin.field_c, 237, AnimatedTooltipDisplay.field_w, sb.field_a);
-          MatchingFieldValidator.field_s.queueWholeArchive(StripedProgressWidget.field_L, 237, nb.field_b, ImageProducerRasterBuffer.field_p);
+          MatchingFieldValidator.field_s.queueWholeArchive(StripedProgressWidget.field_L, 237, ChatMessageBuffer.field_b, ImageProducerRasterBuffer.field_p);
           MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman20", ModalDialog.field_L, StripedProgressWidget.field_I, -109);
           MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman20", ModalDialog.field_L, DungeonRoomDefinitions.field_c, -101);
           MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman12", ModalDialog.field_L, StripedProgressWidget.field_I, -93);
@@ -118,7 +118,7 @@ final class SocialContactNode extends WidgetTreeNode {
         MatchingFieldValidator.field_s.queueNamedArchiveGroup(AnimatedTooltipDisplay.field_w, "lobby", SpriteFrameSkin.field_c, DungeonRoomDefinitions.field_c, -83);
         MatchingFieldValidator.field_s.queueWholeArchive(SpriteFrameSkin.field_c, 237, AnimatedTooltipDisplay.field_w, RaiderSelectionWidget.field_Z);
         MatchingFieldValidator.field_s.queueWholeArchive(SpriteFrameSkin.field_c, 237, AnimatedTooltipDisplay.field_w, sb.field_a);
-        MatchingFieldValidator.field_s.queueWholeArchive(StripedProgressWidget.field_L, 237, nb.field_b, ImageProducerRasterBuffer.field_p);
+        MatchingFieldValidator.field_s.queueWholeArchive(StripedProgressWidget.field_L, 237, ChatMessageBuffer.field_b, ImageProducerRasterBuffer.field_p);
         MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman20", ModalDialog.field_L, StripedProgressWidget.field_I, -109);
         MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman20", ModalDialog.field_L, DungeonRoomDefinitions.field_c, -101);
         MatchingFieldValidator.field_s.queueNamedArchiveGroup(mp.field_c, "roman12", ModalDialog.field_L, StripedProgressWidget.field_I, -93);

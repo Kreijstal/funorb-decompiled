@@ -34,7 +34,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           WeightedCacheEntry.field_x = MenuFrameState.field_g;
           DecodedSpriteMetrics.field_e = 0;
           DungeonSoundEffectPlayback.field_i = new MenuSelectionInput(2);
-          DungeonSoundEffectPlayback.field_i.initializeSelection(false, param1, -1, f.a(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, 1));
+          DungeonSoundEffectPlayback.field_i.initializeSelection(false, param1, -1, DungeonBuilderInterfaceSupport.a(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, 1));
           return;
         }
         field_d = (QuickChatParameterType) null;
@@ -42,7 +42,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         WeightedCacheEntry.field_x = MenuFrameState.field_g;
         DecodedSpriteMetrics.field_e = 0;
         DungeonSoundEffectPlayback.field_i = new MenuSelectionInput(2);
-        DungeonSoundEffectPlayback.field_i.initializeSelection(false, param1, -1, f.a(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, 1));
+        DungeonSoundEffectPlayback.field_i.initializeSelection(false, param1, -1, DungeonBuilderInterfaceSupport.a(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, 1));
     }
 
     public final FieldValidationState getValidationStatus(byte param0) {

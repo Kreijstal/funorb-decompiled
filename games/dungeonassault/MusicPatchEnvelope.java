@@ -51,7 +51,7 @@ final class MusicPatchEnvelope {
           var1_int = 0;
           for (var2 = 0; var2 < 7; var2++) {
             for (var3 = 0; var3 < 7; var3++) {
-              jm.drawDungeonPlanDoorMarkers(12 + var2 * 36, var1_int, 3, 36 * var3 + 12);
+              ClientSocialListSupport.drawDungeonPlanDoorMarkers(12 + var2 * 36, var1_int, 3, 36 * var3 + 12);
               var1_int++;
             }
           }

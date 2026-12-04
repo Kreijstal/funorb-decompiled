@@ -415,17 +415,17 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         this.field_x = null;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void resendRaidRankingsLookups(int param0, byte param1) {
         int var3 = 0;
-        pm var4 = null;
+        RaidRankingsRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = DungeonAssault.field_K;
         try {
-          var4 = (pm) (li.field_a.beginBackward(-24172));
+          var4 = (RaidRankingsRequest) (li.field_a.beginBackward(-24172));
           while (var4 != null) {
-            RaidSetupAndResultsDialog.a(var4, param0, param1 + 236);
-            var4 = (pm) (li.field_a.nextBackward(4));
+            RaidSetupAndResultsDialog.writeRaidRankingsLookupPacket(var4, param0, param1 + 236);
+            var4 = (RaidRankingsRequest) (li.field_a.nextBackward(4));
           }
           if (param1 != -112) {
             field_u = (String) null;

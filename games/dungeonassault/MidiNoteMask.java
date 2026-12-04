@@ -106,7 +106,7 @@ final class MidiNoteMask extends IntrusiveNode {
           if (var3_int > 12) {
             return false;
           }
-          var4 = jm.normalizeDisplayName((byte) 59, param1);
+          var4 = ClientSocialListSupport.normalizeDisplayName((byte) 59, param1);
           var5 = -123 / ((param2 - 13) / 43);
           if (var4 != null &&
             var4.length() >= 1) {

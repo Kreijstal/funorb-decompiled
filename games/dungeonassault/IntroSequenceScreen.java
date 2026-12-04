@@ -51,7 +51,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
     IntroSequenceScreen() {
         String var1 = DequeWidgetContainer.field_E.toUpperCase();
         BinaryBitmapFont var2 = IntrusiveNode.field_c;
-        ModalDialog.field_O = new ob(0L, (WidgetTreeNode) null, (WidgetTreeNode) null, (WidgetTreeNode) null, jm.field_i, "");
+        ModalDialog.field_O = new ob(0L, (WidgetTreeNode) null, (WidgetTreeNode) null, (WidgetTreeNode) null, ClientSocialListSupport.field_i, "");
         ModalDialog.field_O.field_D = 10;
         ModalDialog.field_O.field_gb = 630 - ModalDialog.field_O.field_Tb.field_L.field_y;
         ModalDialog.field_O.field_ic.field_fb = 16777215;
@@ -294,7 +294,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         GuestPlayConfirmationForm.field_K.field_w = 0;
         var57[4] = 3840;
         RegistrationAgreementPane.a(0.0f, 0.0f, -7788, 0.10000000149011612f, 0.0f);
-        t.transitionMusicWithVolume(1048576, jd.field_o, false, true);
+        t.transitionMusicWithVolume(1048576, QueuedGameServiceRequest.field_o, false, true);
     }
 
     final static void detachKeyboardInput(java.awt.Component param0, int param1) {

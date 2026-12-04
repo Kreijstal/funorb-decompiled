@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bc {
+final class ClientFrameRateCounter {
     static String field_c;
     static SoundEffect field_b;
     static int field_a;
@@ -10,7 +10,7 @@ final class bc {
     public static void clearStaticReferences(int param0) {
         field_c = null;
         if (param0 != 24740) {
-          bc.clearStaticReferences(32);
+          ClientFrameRateCounter.clearStaticReferences(32);
           field_b = null;
           return;
         }

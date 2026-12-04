@@ -40,7 +40,7 @@ final class SpriteAnimation {
             SpriteAnimation.b(-91);
           }
           var3 = (CharSequence) ((Object) param1);
-          stackIn_3_0 = ButtonSelectionGroup.field_k.equals(jm.normalizeDisplayName((byte) 59, var3));
+          stackIn_3_0 = ButtonSelectionGroup.field_k.equals(ClientSocialListSupport.normalizeDisplayName((byte) 59, var3));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

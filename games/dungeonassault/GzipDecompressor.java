@@ -59,9 +59,9 @@ final class GzipDecompressor {
               ProxyAuthenticationRequiredException.field_e[fieldTemp$0] = var2_int;
             }
           }
-          ue.field_j = new int[DungeonGridDimensions.field_k];
+          QueuedBinaryServiceSubmission.field_j = new int[DungeonGridDimensions.field_k];
           for (var2_intLifetime1 = param0; DungeonGridDimensions.field_k > var2_intLifetime1; var2_intLifetime1++) {
-            ue.field_j[var2_intLifetime1] = var2_intLifetime1;
+            QueuedBinaryServiceSubmission.field_j[var2_intLifetime1] = var2_intLifetime1;
           }
           while (RaiderDefinition.field_j > 0) {
             DungeonGridAndButtonResources.connectAdjacentDungeonRegions(-126, DungeonImageButton.removeRandomCandidate(param1, true));
@@ -117,7 +117,7 @@ final class GzipDecompressor {
                 var10 != 21 &&
                 var10 != 59 &&
                 var10 != 66 &&
-                10 <= MenuScreen.a(var10, 122, var16)) {
+                10 <= MenuScreen.getMinimumAdjacentRoomDistance(var10, 122, var16)) {
                 var11 = sh.measureRoomDistanceDifferenceAcrossEdge(param0 + 123, var10, var16);
                 if (-1 == var9 ||
                   var8 < var11) {
@@ -138,7 +138,7 @@ final class GzipDecompressor {
                 var7 != 21 &&
                 var7 != 59 &&
                 var7 != 66 &&
-                8 <= MenuScreen.a(var7, -127, var4)) {
+                8 <= MenuScreen.getMinimumAdjacentRoomDistance(var7, -127, var4)) {
                 var8Lifetime1 = sh.measureRoomDistanceDifferenceAcrossEdge(120, var7, var4);
                 if (var5Lifetime1 < var8Lifetime1) {
                   var6Lifetime1 = var7;

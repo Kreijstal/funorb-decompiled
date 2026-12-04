@@ -22,7 +22,7 @@ final class vb {
             field_a = (String) null;
           }
           InsetIconLabelRenderer.field_j.addFirst(param2, false);
-          g.writeAchievementSubmissionPacket(param0, param2, (byte) 50);
+          RaidPresentationResources.writeAchievementSubmissionPacket(param0, param2, (byte) 50);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "vb.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

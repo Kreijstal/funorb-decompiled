@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gl extends WidgetTreeNode {
+final class DungeonViewSettings extends WidgetTreeNode {
     static String field_Jb;
     static VolumeAdjustedMusicTrack field_Ib;
     static FullscreenNoticeType field_Gb;
@@ -58,7 +58,7 @@ final class gl extends WidgetTreeNode {
         field_Kb = null;
     }
 
-    private gl() throws Throwable {
+    private DungeonViewSettings() throws Throwable {
         super(0L, (WidgetTreeNode) null);
         throw new Error();
     }

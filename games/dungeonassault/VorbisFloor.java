@@ -85,7 +85,7 @@ final class VorbisFloor {
         var2 = this.field_d.length;
         System.arraycopy(this.field_d, 0, field_a, 0, var2);
         var3 = field_k[this.field_i - 1];
-        var4 = ue.bitLength(var3 - 1, -715);
+        var4 = QueuedBinaryServiceSubmission.bitLength(var3 - 1, -715);
         field_h[0] = VorbisSample.readBits(var4);
         field_h[1] = VorbisSample.readBits(var4);
         var5 = 2;

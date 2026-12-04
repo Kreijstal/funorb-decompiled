@@ -396,7 +396,7 @@ final class AsyncUrlDownload implements Runnable {
               var3 = var4.getOutputStream();
               var3.write(17);
               var5 = (CharSequence) ((Object) ("JAGGRAB " + this.field_h.getFile() + "\n\n"));
-              var3.write(n.encodeCp1252Bytes(var5, -14553));
+              var3.write(OverlayActionState.encodeCp1252Bytes(var5, -14553));
               this.field_o = new DataInputStream(var4.getInputStream());
             }
             this.field_j.position = 0;

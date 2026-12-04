@@ -107,7 +107,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var6Lifetime1 = MouseWheelInput.field_d << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = oj.sampleFixedPointSine(var6Lifetime1, (byte) 51) >> 8;
-          var9Lifetime1 = jg.cosineWithAngleMask(8191, var6Lifetime1) >> 8;
+          var9Lifetime1 = FixedPointCosineLookup.cosineWithAngleMask(8191, var6Lifetime1) >> 8;
           if (param0 != 439027688) {
             var20 = (String) null;
             SecondaryNodeDequeIterator.rejectNumericEmailDomainSuffix(-29, (String) null);
@@ -243,7 +243,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
                 var11 = 255 & param1;
                 incrementValue$1 = param0;
                 param0++;
-                param8[incrementValue$1] = mp.bitwiseOr(nb.bitwiseAnd(nb.bitwiseAnd(65280, var10_int) * var11 >> 8, 65280), mp.bitwiseOr(nb.bitwiseAnd(nb.bitwiseAnd(16711935, var10_int) * var11 >> 8, 16711935), nb.bitwiseAnd(var10_int, -16777216)));
+                param8[incrementValue$1] = mp.bitwiseOr(ChatMessageBuffer.bitwiseAnd(ChatMessageBuffer.bitwiseAnd(65280, var10_int) * var11 >> 8, 65280), mp.bitwiseOr(ChatMessageBuffer.bitwiseAnd(ChatMessageBuffer.bitwiseAnd(16711935, var10_int) * var11 >> 8, 16711935), ChatMessageBuffer.bitwiseAnd(var10_int, -16777216)));
               } else {
                 param0++;
               }

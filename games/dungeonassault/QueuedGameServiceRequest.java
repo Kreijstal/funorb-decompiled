@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jd extends IntrusiveNode {
+final class QueuedGameServiceRequest extends IntrusiveNode {
     static double field_j;
     int field_k;
     int field_m;
@@ -27,7 +27,7 @@ final class jd extends IntrusiveNode {
         field_i = (String) null;
     }
 
-    private jd() throws Throwable {
+    private QueuedGameServiceRequest() throws Throwable {
         throw new Error();
     }
 
@@ -36,7 +36,7 @@ final class jd extends IntrusiveNode {
         field_i = null;
         field_n = null;
         if (param0 != 1) {
-          jd.clearDeclaredStaticReferences(-38);
+          QueuedGameServiceRequest.clearDeclaredStaticReferences(-38);
         }
     }
 

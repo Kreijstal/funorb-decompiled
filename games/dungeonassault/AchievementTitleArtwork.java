@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cg {
+final class AchievementTitleArtwork {
     static RgbSprite field_b;
     static String field_c;
     static TexturedTitleSprite field_a;

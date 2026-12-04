@@ -13,7 +13,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
     static RgbSprite field_F;
     static String[] field_J;
 
-    final static String e(byte param0) {
+    final static String getAccountEmailInput(byte param0) {
         if (param0 <= 13) {
           return (String) null;
         }

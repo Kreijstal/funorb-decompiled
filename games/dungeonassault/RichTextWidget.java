@@ -18,7 +18,7 @@ class RichTextWidget extends InteractiveWidget {
         if (param2) {
           return -123;
         }
-        if (ke.a(71, var3)) {
+        if (SocialListConnectionState.a(71, var3)) {
           return 260;
         }
         return TextLineMetrics.field_b[param1];
@@ -158,7 +158,7 @@ class RichTextWidget extends InteractiveWidget {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
-            if (VerticalScrollbar.field_A == no.field_c) {
+            if (VerticalScrollbar.field_A == ClientTooltipState.field_c) {
               if (!param4) {
                 MatchingFieldValidator.field_n = TextTooltip.createLoginCredentialsFromText(96, false, param1, param5);
               } else {
@@ -175,8 +175,8 @@ class RichTextWidget extends InteractiveWidget {
               DraggableWidgetContainer.a(-12929, 1)) {
               var6_int = IntHashTable.field_c.readUnsignedByte(true);
               if (var6_int != 0) {
-                hc.field_c = var6_int;
-                nj.field_b = -1;
+                IncomingGamePacketState.field_c = var6_int;
+                AchievementDisplayState.field_b = -1;
                 VerticalScrollbar.field_A = DropTargetWidgetContainer.field_K;
               } else {
                 VerticalScrollbar.field_A = MouseInput.field_c;
@@ -195,13 +195,13 @@ class RichTextWidget extends InteractiveWidget {
               DraggableWidgetContainer.a(-12929, 1)) {
               var6_intLifetime1 = IntHashTable.field_c.readUnsignedByte(true);
               IntHashTable.field_c.position = 0;
-              hc.field_c = var6_intLifetime1;
+              IncomingGamePacketState.field_c = var6_intLifetime1;
               VerticalScrollbar.field_E = null;
               if (0 != var6_intLifetime1 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
                   VerticalScrollbar.field_A = DropTargetWidgetContainer.field_K;
-                  nj.field_b = -1;
+                  AchievementDisplayState.field_b = -1;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -212,7 +212,7 @@ class RichTextWidget extends InteractiveWidget {
                 }
               }
               if (decompiledFrameRemainder0) {
-                nj.field_b = -1;
+                AchievementDisplayState.field_b = -1;
                 VerticalScrollbar.field_A = TextTemplateBinding.field_e;
               }
             }
@@ -228,7 +228,7 @@ class RichTextWidget extends InteractiveWidget {
               var6 = IntHashTable.field_c.readNullableString(true);
               var7 = IntHashTable.field_c.readUnsignedByte(true);
               if ((1 & var7) != 0) {
-                TextLayout.b(false);
+                TextLayout.copyCachedRandomSeed(false);
               }
               if (!param4) {
                 stackIn_46_0 = (0 != (8 & var7));
@@ -250,10 +250,10 @@ class RichTextWidget extends InteractiveWidget {
               }
               CrossfadingMidiPcmStream.field_u = IntHashTable.field_c.readString(-98);
               var11 = (CharSequence) ((Object) CrossfadingMidiPcmStream.field_u);
-              ButtonSelectionGroup.field_k = jm.normalizeDisplayName((byte) 59, var11);
+              ButtonSelectionGroup.field_k = ClientSocialListSupport.normalizeDisplayName((byte) 59, var11);
               ContentTransitionDialog.field_sb = IntHashTable.field_c.readUnsignedByte(true);
               VerticalScrollbar.field_A = ArchiveProvider.field_c;
-              if (MatchingFieldValidator.field_n.getLoginRequestType(65) != pe.field_j) {
+              if (MatchingFieldValidator.field_n.getLoginRequestType(65) != QueuedAchievementQuery.field_j) {
                 if (MatchingFieldValidator.field_n.getLoginRequestType(-104) == MidiPcmStream.field_w) {
                   ScreenPoint.field_c.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
                 }
@@ -283,29 +283,29 @@ class RichTextWidget extends InteractiveWidget {
               if (StrongCacheEntry.field_G > 0) {
                 ld.field_g = true;
               }
-              DungeonRoomType.field_B.setCipherSeed(n.field_f, (byte) -86);
+              DungeonRoomType.field_B.setCipherSeed(OverlayActionState.field_f, (byte) -86);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
-                n.field_f[var8Lifetime1] = n.field_f[var8Lifetime1] + 50;
+                OverlayActionState.field_f[var8Lifetime1] = OverlayActionState.field_f[var8Lifetime1] + 50;
               }
-              IntHashTable.field_c.setCipherSeed(n.field_f, (byte) -108);
-              stackIn_77_0 = hc.field_c;
+              IntHashTable.field_c.setCipherSeed(OverlayActionState.field_f, (byte) -108);
+              stackIn_77_0 = IncomingGamePacketState.field_c;
               return stackIn_77_0;
             }
             if (VerticalScrollbar.field_A == DropTargetWidgetContainer.field_K &&
               AccountNameAvailabilityValidator.d((byte) -60)) {
               AsyncUrlDownload.a(-17);
-              if (hc.field_c == 7 &&
+              if (IncomingGamePacketState.field_c == 7 &&
                 !ResourceArchive.field_e) {
                 ResourceArchive.field_e = true;
                 stackIn_89_0 = -1;
                 return stackIn_89_0;
               }
-              if (hc.field_c == 7) {
-                hc.field_c = 3;
+              if (IncomingGamePacketState.field_c == 7) {
+                IncomingGamePacketState.field_c = 3;
               }
               SocketArchiveNetworkClient.field_v = IntHashTable.field_c.readString(-96);
               ResourceArchive.field_e = false;
-              stackIn_87_0 = hc.field_c;
+              stackIn_87_0 = IncomingGamePacketState.field_c;
               return stackIn_87_0;
             }
             if (null == GameSocketState.field_c) {

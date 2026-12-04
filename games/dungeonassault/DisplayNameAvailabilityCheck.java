@@ -78,7 +78,7 @@ final class DisplayNameAvailabilityCheck {
 
     final static RgbSprite a(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite var6 = null;
-        int var5 = !gl.field_Lb ? 32 : 36;
+        int var5 = !DungeonViewSettings.field_Lb ? 32 : 36;
         if (param0 == 32) {
           var6 = new RgbSprite(var5, var5);
           NormalMappedRenderTargetStack.pushColorRenderTarget(var6);

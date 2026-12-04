@@ -60,7 +60,7 @@ final class NodeHashTableIterator implements Iterator {
               SocketConnector.field_i[var1_int] != DungeonProfileState.field_d.field_a[var1_int]) {
               if (DungeonProfileState.field_d.field_a[var1_int] != null &&
                 DungeonProfileState.field_d.field_a[var1_int].field_c == SocketConnector.field_i[var1_int].field_c) {
-                DungeonRoomType.field_s = DungeonRoomType.field_s + FrameTimer.a(-1704798751, SocketConnector.field_i[var1_int].field_n);
+                DungeonRoomType.field_s = DungeonRoomType.field_s + FrameTimer.getRaiderRecruitmentCost(-1704798751, SocketConnector.field_i[var1_int].field_n);
               } else {
                 DungeonRoomType.field_s = DungeonRoomType.field_s + DungeonGridDimensions.getAdjustedRaiderRecruitmentCost(SocketConnector.field_i[var1_int].field_n, 918);
               }

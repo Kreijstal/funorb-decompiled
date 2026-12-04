@@ -12,7 +12,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
     static int field_m;
     static FrameTimer field_o;
 
-    final static void a(int param0, int param1, jd param2) {
+    final static void writeGameServiceRequestPacket(int param0, int param1, QueuedGameServiceRequest param2) {
         CipherPacketBuffer var3 = null;
         try {
           var3 = DungeonRoomType.field_B;
@@ -90,7 +90,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
 
     final static int getMenuOptionTop(int param0, byte param1, int param2) {
         int var3 = TextLineMetrics.field_f[param0][param2];
-        if (ke.a(57, var3)) {
+        if (SocialListConnectionState.a(57, var3)) {
           return 439;
         }
         if (param1 < 93) {
@@ -220,7 +220,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
               var14 = param2[param7];
               incrementValue$1 = param7;
               param7++;
-              param2[incrementValue$1] = mp.bitwiseOr(nb.bitwiseAnd(param6 * nb.bitwiseAnd(65280, param1) + nb.bitwiseAnd(var14, 65280) * var11_int, 16711680), nb.bitwiseAnd(-16711936, nb.bitwiseAnd(16711935, param1) * param6 + nb.bitwiseAnd(16711935, var14) * var11_int)) >>> 8;
+              param2[incrementValue$1] = mp.bitwiseOr(ChatMessageBuffer.bitwiseAnd(param6 * ChatMessageBuffer.bitwiseAnd(65280, param1) + ChatMessageBuffer.bitwiseAnd(var14, 65280) * var11_int, 16711680), ChatMessageBuffer.bitwiseAnd(-16711936, ChatMessageBuffer.bitwiseAnd(16711935, param1) * param6 + ChatMessageBuffer.bitwiseAnd(16711935, var14) * var11_int)) >>> 8;
             }
             param7 = param7 + param9;
             param3 = param3 + param10;

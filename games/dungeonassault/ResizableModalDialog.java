@@ -118,11 +118,11 @@ abstract class ResizableModalDialog extends ModalDialog {
           var6 = (RgbSprite) null;
           ResizableModalDialog.a((RgbSprite) null, -120);
         }
-        var7 = "(" + ProxyAuthenticationRequiredException.field_f + " " + RaidEncounterDialog.field_E + " " + SpriteGeometry.field_C + ") " + hc.field_c;
+        var7 = "(" + ProxyAuthenticationRequiredException.field_f + " " + RaidEncounterDialog.field_E + " " + SpriteGeometry.field_C + ") " + IncomingGamePacketState.field_c;
         var1 = var7;
-        if (0 < nj.field_b) {
+        if (0 < AchievementDisplayState.field_b) {
           var1 = var7 + ":";
-          for (var2 = 0; var2 < nj.field_b; var2++) {
+          for (var2 = 0; var2 < AchievementDisplayState.field_b; var2++) {
             var8 = var1 + ' ';
             var3 = 255 & IntHashTable.field_c.payload[var2];
             var4 = var3 >> 4;
@@ -258,7 +258,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           if (param1 != 10) {
             field_W = (String) null;
           }
-          stackIn_3_0 = ah.canParseIntInRadix(param0, 10, true, (byte) -42);
+          stackIn_3_0 = StartupRenderingSupport.canParseIntInRadix(param0, 10, true, (byte) -42);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -371,8 +371,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         ArchiveLoadStep.field_e.draw(this.field_x + param1 - 90, param0 + 10);
-        jm.drawHorizontalThreeSlice(param1 + 5, this.field_x - 10, TutorialMessagePage.field_i, 0, 35 + param0);
-        jm.drawHorizontalThreeSlice(param1, this.field_x, RenownRankingEntry.field_l, 0, this.field_s + param0 - 22);
+        ClientSocialListSupport.drawHorizontalThreeSlice(param1 + 5, this.field_x - 10, TutorialMessagePage.field_i, 0, 35 + param0);
+        ClientSocialListSupport.drawHorizontalThreeSlice(param1, this.field_x, RenownRankingEntry.field_l, 0, this.field_s + param0 - 22);
         var6Lifetime2 = 127;
         var4Lifetime2 = this.field_s - 79;
         var5Lifetime2 = 169;

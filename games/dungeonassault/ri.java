@@ -106,7 +106,7 @@ final class ri {
             CharSequence var3 = (CharSequence) null;
             ri.parseSignedDecimalInt((byte) -116, (CharSequence) null);
           }
-          jm.sendRaidTargetSearchQuery(-17573);
+          ClientSocialListSupport.sendRaidTargetSearchQuery(-17573);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ri.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

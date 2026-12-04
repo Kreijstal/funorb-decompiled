@@ -132,7 +132,7 @@ final class ArchiveLoadQueue {
           var5 = new RgbSprite[param0.length];
           var2 = var5;
           for (var3 = param1; param0.length > var3; var3++) {
-            var5[var3] = g.projectIsometricSprite(param0[var3], (byte) -105);
+            var5[var3] = RaidPresentationResources.projectIsometricSprite(param0[var3], (byte) -105);
           }
           stackIn_5_0 = var2;
           return stackIn_5_0;

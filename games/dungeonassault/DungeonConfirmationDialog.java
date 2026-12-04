@@ -53,8 +53,8 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         int[] var10 = null;
         int[] var11 = null;
         AchievementSubmission var12 = null;
-        pe var13 = null;
-        pe var14 = null;
+        QueuedAchievementQuery var13 = null;
+        QueuedAchievementQuery var14 = null;
         CipherPacketBuffer var15 = null;
         var9 = DungeonAssault.field_K;
         try {
@@ -71,7 +71,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
             for (var8 = 0; var7 > var8; var8++) {
               var10[var8] = ((PacketBuffer) ((Object) var6)).readInt(-111);
             }
-            var13 = (pe) (OverheadDungeonViewport.field_c.beginBackward(-24172));
+            var13 = (QueuedAchievementQuery) (OverheadDungeonViewport.field_c.beginBackward(-24172));
             if (var13 != null) {
               var13.unlink(false);
               return;
@@ -93,7 +93,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
             AsyncUrlDownload.a(-16);
             return;
           }
-          var14 = (pe) (OverheadDungeonViewport.field_c.beginBackward(-24172));
+          var14 = (QueuedAchievementQuery) (OverheadDungeonViewport.field_c.beginBackward(-24172));
           if (var14 == null) {
             AsyncUrlDownload.a(-43);
             return;
@@ -112,7 +112,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         super.drawDialog(-81);
         int var2 = 78 / ((41 - param0) / 63);
         int var3 = 60 + this.field_j;
-        ChatMessage.field_b.drawParagraph(this.field_m, 40 + this.field_k, var3, -80 + this.field_a, -16 + this.field_i + (this.field_j - var3 - (jm.field_i.field_v >> 1)), 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
+        ChatMessage.field_b.drawParagraph(this.field_m, 40 + this.field_k, var3, -80 + this.field_a, -16 + this.field_i + (this.field_j - var3 - (ClientSocialListSupport.field_i.field_v >> 1)), 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
     }
 
     final void buildDialogBackground(byte param0) {
@@ -202,11 +202,11 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
           this.field_p = param0;
           this.field_u = param4;
           this.field_m = param1;
-          var6_int = 78 + (jm.field_i.field_v + oj.countWrappedTextLines(this.field_m, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
+          var6_int = 78 + (ClientSocialListSupport.field_i.field_v + oj.countWrappedTextLines(this.field_m, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
           this.centerDialogInGameArea(450, 0, var6_int);
           this.field_d = false;
-          this.field_n = ValidationStatusWidget.a(-jm.field_i.field_y + (-10 + (this.field_a >> 1)) + this.field_k, this.field_i + (this.field_j - 16) - (jm.field_i.field_v >> 1), IntrusiveNode.field_c, jm.field_i, -67, param2);
-          this.field_s = ValidationStatusWidget.a(this.field_k - (-(this.field_a >> 1) - 10), -(jm.field_i.field_v >> 1) - 16 + (this.field_j + this.field_i), IntrusiveNode.field_c, jm.field_i, -93, param3);
+          this.field_n = ValidationStatusWidget.a(-ClientSocialListSupport.field_i.field_y + (-10 + (this.field_a >> 1)) + this.field_k, this.field_i + (this.field_j - 16) - (ClientSocialListSupport.field_i.field_v >> 1), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -67, param2);
+          this.field_s = ValidationStatusWidget.a(this.field_k - (-(this.field_a >> 1) - 10), -(ClientSocialListSupport.field_i.field_v >> 1) - 16 + (this.field_j + this.field_i), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -93, param3);
           this.field_f.addFirst(this.field_n, false);
           this.field_f.addFirst(this.field_s, false);
           return;

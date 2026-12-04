@@ -12,7 +12,7 @@ final class SoundEffectHandle extends IntrusiveNode {
 
     final static int a(byte param0, int param1, int param2) {
         if (-1 == FindDragonDialog.field_p) {
-          return hc.field_b;
+          return IncomingGamePacketState.field_b;
         }
         int var5 = 119 / ((-85 - param0) / 41);
         double var3 = (double)FindDragonDialog.field_p / 50.0;

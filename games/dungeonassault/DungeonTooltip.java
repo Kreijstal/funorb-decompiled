@@ -80,7 +80,7 @@ abstract class DungeonTooltip {
         }
     }
 
-    final static void a(byte param0) {
+    final static void resetArchiveConnectionCounters(byte param0) {
         Raider.field_a.field_h = 0;
         Raider.field_a.field_c = 0;
         if (param0 > -42) {

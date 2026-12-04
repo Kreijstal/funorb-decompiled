@@ -79,8 +79,8 @@ class DungeonModalDialog {
           var5.field_y = this.field_a;
           this.field_l = new NormalMappedSprite(var3, var5);
           NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_l);
-          ke.a(-101, 0, this.field_i, 0);
-          ke.a(21, this.field_a - 8, this.field_i, 0);
+          SocialListConnectionState.a(-101, 0, this.field_i, 0);
+          SocialListConnectionState.a(21, this.field_a - 8, this.field_i, 0);
           ByteStorage.a(8, (byte) -127, this.field_a - 16, 0, true);
           ByteStorage.a(8, (byte) 50, this.field_a - 16, this.field_i - 8, true);
           DungeonAssaultScreen.drawInsetPanelShadow(8, 8, -16 + this.field_a, this.field_i - 16, 224, 32, 7, 128);

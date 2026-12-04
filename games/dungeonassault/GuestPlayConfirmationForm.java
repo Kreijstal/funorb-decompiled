@@ -121,7 +121,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           }
           var8 = new RgbSprite(var11, (java.awt.Component) ((Object) InstructionsScreen.getActiveCanvas(false)));
           for (var9 = 0; var8.field_B.length > var9; var9++) {
-            var8.field_B[var9] = nb.bitwiseAnd(var8.field_B[var9], 16777215);
+            var8.field_B[var9] = ChatMessageBuffer.bitwiseAnd(var8.field_B[var9], 16777215);
           }
           stackIn_10_0 = var8;
           return stackIn_10_0;

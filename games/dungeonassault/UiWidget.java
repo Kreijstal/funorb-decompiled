@@ -180,8 +180,8 @@ class UiWidget extends IntrusiveNode {
             if (var4 != 0) {
               return;
             }
-            if (param0 == ue.field_j[var3_int]) {
-              ue.field_j[var3_int] = param2;
+            if (param0 == QueuedBinaryServiceSubmission.field_j[var3_int]) {
+              QueuedBinaryServiceSubmission.field_j[var3_int] = param2;
             }
             var3_int++;
           }
@@ -730,8 +730,8 @@ class UiWidget extends IntrusiveNode {
               var5 != 0) {
               this.handleWheel(param2, param0, RaiderSelectionWidget.field_S, CombatState.field_r, SpriteAnimation.field_h, this, (byte) -84);
             }
-            if (no.field_d != 0) {
-              if (!this.pointerPressed(this, no.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
+            if (ClientTooltipState.field_d != 0) {
+              if (!this.pointerPressed(this, ClientTooltipState.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
                 if (var5 != 0) {
                   this.blur(127);
                   if (var7 != 0) {
@@ -753,13 +753,13 @@ class UiWidget extends IntrusiveNode {
               return param3;
             }
             this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
-            var8 = ah.field_b;
+            var8 = StartupRenderingSupport.field_b;
             var6 = var8;
             if (var8 != null) {
               if (var8.field_n instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var8.field_n)).widgetDropped((DropTargetWidgetContainer) null, var8, false);
               }
-              ah.field_b = null;
+              StartupRenderingSupport.field_b = null;
             }
             ReflectionCheckRequest.field_i = ChatMessage.field_g;
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
@@ -770,7 +770,7 @@ class UiWidget extends IntrusiveNode {
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
-          if (no.field_d == 0) {
+          if (ClientTooltipState.field_d == 0) {
             ReflectionCheckRequest.field_i = ChatMessage.field_g;
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
@@ -784,8 +784,8 @@ class UiWidget extends IntrusiveNode {
           if (0 != CombatState.field_r) {
             if (var5 == 0) {
               boolean decompiledFrameRemainder0 = true;
-              if (no.field_d != 0) {
-                if ((!this.pointerPressed(this, no.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) &&
+              if (ClientTooltipState.field_d != 0) {
+                if ((!this.pointerPressed(this, ClientTooltipState.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) &&
                   (decompiledFrameRemainder0 = (var5 != 0))) {
                   this.blur(127);
                 }
@@ -804,12 +804,12 @@ class UiWidget extends IntrusiveNode {
                 return param3;
               }
               this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
-              var11 = ah.field_b;
+              var11 = StartupRenderingSupport.field_b;
               if (var11 != null) {
                 if (var11.field_n instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var11.field_n)).widgetDropped((DropTargetWidgetContainer) null, var11, false);
                 }
-                ah.field_b = null;
+                StartupRenderingSupport.field_b = null;
               }
               ReflectionCheckRequest.field_i = ChatMessage.field_g;
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
@@ -817,8 +817,8 @@ class UiWidget extends IntrusiveNode {
             }
             this.handleWheel(param2, param0, RaiderSelectionWidget.field_S, CombatState.field_r, SpriteAnimation.field_h, this, (byte) -84);
           }
-          if (no.field_d != 0) {
-            if (this.pointerPressed(this, no.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
+          if (ClientTooltipState.field_d != 0) {
+            if (this.pointerPressed(this, ClientTooltipState.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
               param3 = false;
             } else {
               this.blur(127);
@@ -834,12 +834,12 @@ class UiWidget extends IntrusiveNode {
                 return param3;
               }
               this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
-              var16 = ah.field_b;
+              var16 = StartupRenderingSupport.field_b;
               if (var16 != null) {
                 if (var16.field_n instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var16.field_n)).widgetDropped((DropTargetWidgetContainer) null, var16, false);
                 }
-                ah.field_b = null;
+                StartupRenderingSupport.field_b = null;
               }
               ReflectionCheckRequest.field_i = ChatMessage.field_g;
               ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
@@ -857,12 +857,12 @@ class UiWidget extends IntrusiveNode {
             return param3;
           }
           this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
-          var21 = ah.field_b;
+          var21 = StartupRenderingSupport.field_b;
           if (var21 != null) {
             if (var21.field_n instanceof WidgetDropListener) {
               ((WidgetDropListener) (var21.field_n)).widgetDropped((DropTargetWidgetContainer) null, var21, false);
             }
-            ah.field_b = null;
+            StartupRenderingSupport.field_b = null;
           }
           ReflectionCheckRequest.field_i = ChatMessage.field_g;
           ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
@@ -873,8 +873,8 @@ class UiWidget extends IntrusiveNode {
         if (param3) {
           if (0 != CombatState.field_r) {
             if (var5Lifetime1 == 0) {
-              if (no.field_d != 0) {
-                if (this.pointerPressed(this, no.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
+              if (ClientTooltipState.field_d != 0) {
+                if (this.pointerPressed(this, ClientTooltipState.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
                   param3 = false;
                 } else {
                 }
@@ -882,12 +882,12 @@ class UiWidget extends IntrusiveNode {
               if (0 == ChatMessage.field_g &&
                 ReflectionCheckRequest.field_i != 0) {
                 this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
-                var28 = ah.field_b;
+                var28 = StartupRenderingSupport.field_b;
                 if (var28 != null) {
                   if (var28.field_n instanceof WidgetDropListener) {
                     ((WidgetDropListener) (var28.field_n)).widgetDropped((DropTargetWidgetContainer) null, var28, false);
                   }
-                  ah.field_b = null;
+                  StartupRenderingSupport.field_b = null;
                 }
               }
               ReflectionCheckRequest.field_i = ChatMessage.field_g;
@@ -897,8 +897,8 @@ class UiWidget extends IntrusiveNode {
             this.handleWheel(param2, param0, RaiderSelectionWidget.field_S, CombatState.field_r, SpriteAnimation.field_h, this, (byte) -84);
           }
           regionExit1: {
-            if (no.field_d != 0) {
-              if (this.pointerPressed(this, no.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
+            if (ClientTooltipState.field_d != 0) {
+              if (this.pointerPressed(this, ClientTooltipState.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
                 param3 = false;
               } else {
                 if (var5Lifetime1 != 0) {
@@ -908,12 +908,12 @@ class UiWidget extends IntrusiveNode {
                     if (0 == ChatMessage.field_g &&
                       ReflectionCheckRequest.field_i != 0) {
                       this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
-                      var29 = ah.field_b;
+                      var29 = StartupRenderingSupport.field_b;
                       if (var29 != null) {
                         if (var29.field_n instanceof WidgetDropListener) {
                           ((WidgetDropListener) (var29.field_n)).widgetDropped((DropTargetWidgetContainer) null, var29, false);
                         }
-                        ah.field_b = null;
+                        StartupRenderingSupport.field_b = null;
                       }
                     }
                     break regionExit1;
@@ -924,12 +924,12 @@ class UiWidget extends IntrusiveNode {
             if (0 == ChatMessage.field_g &&
               ReflectionCheckRequest.field_i != 0) {
               this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
-              var30 = ah.field_b;
+              var30 = StartupRenderingSupport.field_b;
               if (var30 != null) {
                 if (var30.field_n instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var30.field_n)).widgetDropped((DropTargetWidgetContainer) null, var30, false);
                 }
-                ah.field_b = null;
+                StartupRenderingSupport.field_b = null;
               }
             }
           }
@@ -942,7 +942,7 @@ class UiWidget extends IntrusiveNode {
           ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
-        if (no.field_d == 0) {
+        if (ClientTooltipState.field_d == 0) {
           ReflectionCheckRequest.field_i = ChatMessage.field_g;
           ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
@@ -956,8 +956,8 @@ class UiWidget extends IntrusiveNode {
         if (0 != CombatState.field_r) {
           this.handleWheel(param2, param0, RaiderSelectionWidget.field_S, CombatState.field_r, SpriteAnimation.field_h, this, (byte) -84);
         }
-        if (no.field_d != 0) {
-          if (this.pointerPressed(this, no.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
+        if (ClientTooltipState.field_d != 0) {
+          if (this.pointerPressed(this, ClientTooltipState.field_d, AchievementIconEntry.field_k, param2, SoundCache.field_c, (byte) 0, param0)) {
             param3 = false;
           } else {
             this.blur(127);
@@ -973,13 +973,13 @@ class UiWidget extends IntrusiveNode {
               return param3;
             }
             this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
-            var24 = ah.field_b;
+            var24 = StartupRenderingSupport.field_b;
             var6Lifetime1 = var24;
             if (var24 != null) {
               if (var24.field_n instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var24.field_n)).widgetDropped((DropTargetWidgetContainer) null, var24, false);
               }
-              ah.field_b = null;
+              StartupRenderingSupport.field_b = null;
             }
             ReflectionCheckRequest.field_i = ChatMessage.field_g;
             ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
@@ -997,12 +997,12 @@ class UiWidget extends IntrusiveNode {
           return param3;
         }
         this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
-        var26 = ah.field_b;
+        var26 = StartupRenderingSupport.field_b;
         if (var26 != null) {
           if (var26.field_n instanceof WidgetDropListener) {
             ((WidgetDropListener) (var26.field_n)).widgetDropped((DropTargetWidgetContainer) null, var26, false);
           }
-          ah.field_b = null;
+          StartupRenderingSupport.field_b = null;
         }
         ReflectionCheckRequest.field_i = ChatMessage.field_g;
         ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);

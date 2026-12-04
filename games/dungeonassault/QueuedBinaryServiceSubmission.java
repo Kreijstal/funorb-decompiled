@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ue extends IntrusiveNode {
+final class QueuedBinaryServiceSubmission extends IntrusiveNode {
     static String field_m;
     byte[] field_l;
     static RgbSprite[] field_i;
     int field_k;
     static int[] field_j;
 
-    final static boolean b(byte param0) {
+    final static boolean isClientMessageDialogOpen(byte param0) {
         if (param0 >= -91) {
-          ue.clearStaticReferences((byte) -63);
+          QueuedBinaryServiceSubmission.clearStaticReferences((byte) -63);
         }
         return DungeonLocalizationResources.field_f;
     }
@@ -57,7 +57,7 @@ final class ue extends IntrusiveNode {
         int var1 = -109 % ((-45 - param0) / 53);
     }
 
-    private ue() throws Throwable {
+    private QueuedBinaryServiceSubmission() throws Throwable {
         throw new Error();
     }
 

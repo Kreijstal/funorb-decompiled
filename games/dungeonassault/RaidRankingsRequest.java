@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pm extends IntrusiveNode {
+final class RaidRankingsRequest extends IntrusiveNode {
     int field_i;
     int field_j;
     static QuickChatParameterType field_l;
@@ -44,7 +44,7 @@ final class pm extends IntrusiveNode {
         }
     }
 
-    private pm() throws Throwable {
+    private RaidRankingsRequest() throws Throwable {
         throw new Error();
     }
 

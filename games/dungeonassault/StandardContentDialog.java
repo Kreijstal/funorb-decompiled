@@ -31,7 +31,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
           }
           PackedBitSet.field_c = null;
           LinearSliderRenderer.field_e = null;
-          if (!gl.field_Lb) {
+          if (!DungeonViewSettings.field_Lb) {
             AccountNameAvailabilityValidator.e(108);
             IntHashTable.c(8);
           } else {

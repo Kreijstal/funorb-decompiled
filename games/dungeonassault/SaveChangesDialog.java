@@ -65,7 +65,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
           var4 = this.field_j + 10;
           IntrusiveNode.field_c.drawCentred(this.field_t, var3, IntrusiveNode.field_c.field_H + var4, 16777215, -1);
           var4 = var4 + IntrusiveNode.field_c.field_H;
-          ChatMessage.field_b.drawParagraph(this.field_r, 20 + this.field_k, var4, this.field_a - 40, -(jm.field_i.field_v * 2) + (-24 - var4) + (this.field_i + this.field_j), 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
+          ChatMessage.field_b.drawParagraph(this.field_r, 20 + this.field_k, var4, this.field_a - 40, -(ClientSocialListSupport.field_i.field_v * 2) + (-24 - var4) + (this.field_i + this.field_j), 16777215, -1, 1, 1, ChatMessage.field_b.field_H);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "lf.F(" + param0 + ')');
         }
@@ -83,11 +83,11 @@ final class SaveChangesDialog extends DungeonModalDialog {
         try {
           this.field_t = param0;
           this.field_r = param1;
-          var4_int = 88 - (-(2 * jm.field_i.field_v) - oj.countWrappedTextLines(this.field_r, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
+          var4_int = 88 - (-(2 * ClientSocialListSupport.field_i.field_v) - oj.countWrappedTextLines(this.field_r, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
           this.centerDialogInGameArea(param2, 0, var4_int);
           this.field_d = false;
-          this.field_o = ValidationStatusWidget.a(this.field_k + (-jm.field_i.field_y + this.field_a >> 1), this.field_i + (this.field_j - 24 - jm.field_i.field_v * 2), IntrusiveNode.field_c, jm.field_i, -81, mp.field_e);
-          this.field_s = ValidationStatusWidget.a(this.field_k + (-jm.field_i.field_y + this.field_a >> 1), -16 + this.field_j - (-this.field_i + jm.field_i.field_v), IntrusiveNode.field_c, jm.field_i, -111, SocketConnector.field_d);
+          this.field_o = ValidationStatusWidget.a(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), this.field_i + (this.field_j - 24 - ClientSocialListSupport.field_i.field_v * 2), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -81, mp.field_e);
+          this.field_s = ValidationStatusWidget.a(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), -16 + this.field_j - (-this.field_i + ClientSocialListSupport.field_i.field_v), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -111, SocketConnector.field_d);
           this.field_f.addFirst(this.field_o, false);
           this.field_f.addFirst(this.field_s, false);
           return;
@@ -142,7 +142,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
           if (var2 == 0) {
             if (null == ClientWidgetTheme.field_p) {
               ClientWidgetTheme.field_p = new DualLinkHashTable(128);
-              kp.field_e = 0;
+              ClientShutdownSupport.field_e = 0;
             }
             stackIn_11_0 = (var1.readUnsignedByte(true) != 1) ? 0 : 1;
             var3_int = stackIn_11_0;
@@ -152,7 +152,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
             }
             var5 = ScreenWipeTransition.findSocialContactByName(var4_ref_String, 49);
             var6 = var1.readString(-99);
-            var7 = jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_String));
+            var7 = ClientSocialListSupport.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_String));
             if (var7 == null) {
               var7 = var4_ref_String;
             }
@@ -165,8 +165,8 @@ final class SaveChangesDialog extends DungeonModalDialog {
             if (var5 == null) {
               var5 = new SocialContactNode();
               ClientWidgetTheme.field_p.put(var5, (long)var7.hashCode(), param0 ^ -59);
-              fieldTemp$0 = kp.field_e;
-              kp.field_e = kp.field_e + 1;
+              fieldTemp$0 = ClientShutdownSupport.field_e;
+              ClientShutdownSupport.field_e = ClientShutdownSupport.field_e + 1;
               var5.field_Ib = fieldTemp$0;
               TextTemplateVariables.field_b.addFirst(var5, false);
             }
@@ -178,14 +178,14 @@ final class SaveChangesDialog extends DungeonModalDialog {
               SaveChangesDialog.d((byte) 37);
             }
             if (var2 == 2) {
-              if (ke.field_d == 1) {
-                ke.field_d = 2;
+              if (SocialListConnectionState.field_d == 1) {
+                SocialListConnectionState.field_d = 2;
               }
               return;
             }
             if (var2 == 3) {
-              if (ke.field_d == 2) {
-                ke.field_d = 1;
+              if (SocialListConnectionState.field_d == 2) {
+                SocialListConnectionState.field_d = 1;
               }
               return;
             }
@@ -194,7 +194,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
               AsyncUrlDownload.a(param0 ^ -61);
               return;
             }
-            ke.field_d = 1;
+            SocialListConnectionState.field_d = 1;
             var3 = var1.readString(param0 - 247);
             DungeonProfileState.field_b = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(true);
@@ -215,16 +215,16 @@ final class SaveChangesDialog extends DungeonModalDialog {
           if (null == var6_ref) {
             var6_ref = DualLinkNode.findFriendByName(var5_ref, (byte) -47);
             if (null != var6_ref) {
-              RaidPartySelectionDialog.field_v.put(var6_ref, (long)jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), -86);
+              RaidPartySelectionDialog.field_v.put(var6_ref, (long)ClientSocialListSupport.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), -86);
             }
           }
           if (null == var6_ref) {
             var6_ref = new SocialContactNode();
-            RaidPartySelectionDialog.field_v.put(var6_ref, (long)jm.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), param0 ^ -69);
+            RaidPartySelectionDialog.field_v.put(var6_ref, (long)ClientSocialListSupport.normalizeDisplayName((byte) 59, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), param0 ^ -69);
             fieldTemp$1 = DungeonSoundEffectPlayback.field_m;
             DungeonSoundEffectPlayback.field_m = DungeonSoundEffectPlayback.field_m + 1;
             var6_ref.field_Ib = fieldTemp$1;
-            jm.field_f.addFirst(var6_ref, false);
+            ClientSocialListSupport.field_f.addFirst(var6_ref, false);
           }
           if (var3Lifetime1 != null) {
             var3Lifetime1 = ((String) (var3Lifetime1)).intern();
@@ -232,7 +232,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
           var6_ref.field_Nb = (String) (var3Lifetime1);
           var6_ref.field_Hb = var4_ref_StringLifetime1;
           var6_ref.unlink(false);
-          var7_ref = (SocialContactNode) (jm.field_f.beginBackward(-24172));
+          var7_ref = (SocialContactNode) (ClientSocialListSupport.field_f.beginBackward(-24172));
           scanLoop1: while (true) {
             if (var7_ref != null) {
               stackOut_56_0 = WeightedLruCache.a(var6_ref, param0 + 77, var7_ref);
@@ -242,12 +242,12 @@ final class SaveChangesDialog extends DungeonModalDialog {
                 break scanLoop1;
               }
               if (stackIn_57_0) {
-                var7_ref = (SocialContactNode) (jm.field_f.nextBackward(param0 - 119));
+                var7_ref = (SocialContactNode) (ClientSocialListSupport.field_f.nextBackward(param0 - 119));
                 continue;
               }
             }
             if (var7_ref == null) {
-              jm.field_f.addFirst(var6_ref, false);
+              ClientSocialListSupport.field_f.addFirst(var6_ref, false);
               if (var8 == 0) {
                 return;
               }

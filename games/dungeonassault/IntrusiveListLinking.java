@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class IntrusiveListLinking {
-    static aj field_b;
+    static MeshCoordinateDecoding field_b;
     static String field_a;
 
     final static void insertAdjacentNode(byte param0, IntrusiveNode param1, IntrusiveNode param2) {

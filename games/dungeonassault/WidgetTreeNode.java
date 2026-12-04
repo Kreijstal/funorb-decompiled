@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class WidgetTreeNode extends ko {
+class WidgetTreeNode extends ProgressRequestSupport {
     int field_G;
     private boolean field_Cb;
     private RgbSprite field_C;
@@ -523,19 +523,19 @@ class WidgetTreeNode extends ko {
         var12 = 0;
         if (!CachedArchiveSource.field_i &&
           param4 &&
-          no.field_d != 0 &&
+          ClientTooltipState.field_d != 0 &&
           SoftwareRasterizer.field_j <= SoundCache.field_c &&
           SoundCache.field_c < SoftwareRasterizer.field_h &&
           AchievementIconEntry.field_k >= SoftwareRasterizer.field_f &&
           SoftwareRasterizer.field_e > AchievementIconEntry.field_k) {
           var12 = 1;
           this.field_db = SoundCache.field_c - this.field_zb;
-          this.field_I = no.field_d;
-          this.field_G = no.field_d;
+          this.field_I = ClientTooltipState.field_d;
+          this.field_G = ClientTooltipState.field_d;
           this.field_N = -this.field_ub + AchievementIconEntry.field_k;
         } else {
           this.field_G = 0;
-          if (0 != no.field_d) {
+          if (0 != ClientTooltipState.field_d) {
             this.field_I = 0;
           }
         }

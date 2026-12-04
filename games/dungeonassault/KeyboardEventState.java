@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ka {
+final class KeyboardEventState {
     private static int[] field_a;
     static int field_c;
     static String[] field_b;
@@ -9,7 +9,7 @@ final class ka {
 
     final static void a(int param0) {
         if (param0 != 1) {
-          ka.resetStaticState((byte) 39);
+          KeyboardEventState.resetStaticState((byte) 39);
         }
         QuickChatPhraseDefinition.field_y = -1;
         MusicPatchEnvelope.field_k = true;

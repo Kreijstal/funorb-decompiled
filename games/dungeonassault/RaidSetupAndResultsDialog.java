@@ -96,8 +96,8 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             return;
           }
           if (4 != this.field_t) {
-            this.a((byte) -111, this.field_k - 18, -60 + this.field_i + this.field_j, this.field_A, false);
-            this.a((byte) -109, this.field_a + this.field_k - 66, -60 + this.field_i + this.field_j, this.field_A - 8, true);
+            this.drawGoldIngotStack((byte) -111, this.field_k - 18, -60 + this.field_i + this.field_j, this.field_A, false);
+            this.drawGoldIngotStack((byte) -109, this.field_a + this.field_k - 66, -60 + this.field_i + this.field_j, this.field_A - 8, true);
           }
           if (null == this.field_v) {
             var4Lifetime8 = -49 % ((param0 - 41) / 63);
@@ -173,8 +173,8 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           var4Lifetime3Lifetime1 = -49 % ((param0 - 41) / 63);
           return;
         }
-        this.a((byte) -111, this.field_k - 18, -60 + this.field_i + this.field_j, this.field_A, false);
-        this.a((byte) -109, this.field_a + this.field_k - 66, -60 + this.field_i + this.field_j, this.field_A - 8, true);
+        this.drawGoldIngotStack((byte) -111, this.field_k - 18, -60 + this.field_i + this.field_j, this.field_A, false);
+        this.drawGoldIngotStack((byte) -109, this.field_a + this.field_k - 66, -60 + this.field_i + this.field_j, this.field_A - 8, true);
         if (null == this.field_v) {
           var4Lifetime4 = -49 % ((param0 - 41) / 63);
           return;
@@ -205,7 +205,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         return (int)((long)this.field_A * (long)this.field_D * (long)(var2 * 2 - this.field_A) / (long)(var2 * var2));
     }
 
-    private final void a(byte param0, int param1, int param2, int param3, boolean param4) {
+    private final void drawGoldIngotStack(byte param0, int param1, int param2, int param3, boolean param4) {
         if (param0 < -32) {
           if (param4) {
             if (param3 <= 0) {
@@ -221,12 +221,12 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             param2 -= 24;
           }
           while (param3 > 0) {
-            this.drawAnimatedTreasureSprite(n.field_e, param2, (byte) 9, param1, param3);
+            this.drawAnimatedTreasureSprite(OverlayActionState.field_e, param2, (byte) 9, param1, param3);
             param3 -= 16;
             if (param3 <= 0) {
               return;
             }
-            this.drawAnimatedTreasureSprite(n.field_e, param2 - 15, (byte) 9, param1 + 20, param3);
+            this.drawAnimatedTreasureSprite(OverlayActionState.field_e, param2 - 15, (byte) 9, param1 + 20, param3);
             param3 -= 16;
             if (param3 <= 0) {
               return;
@@ -257,12 +257,12 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           param2 -= 24;
         }
         while (param3 > 0) {
-          this.drawAnimatedTreasureSprite(n.field_e, param2, (byte) 9, param1, param3);
+          this.drawAnimatedTreasureSprite(OverlayActionState.field_e, param2, (byte) 9, param1, param3);
           param3 -= 16;
           if (param3 <= 0) {
             return;
           }
-          this.drawAnimatedTreasureSprite(n.field_e, param2 - 15, (byte) 9, param1 + 20, param3);
+          this.drawAnimatedTreasureSprite(OverlayActionState.field_e, param2 - 15, (byte) 9, param1 + 20, param3);
           param3 -= 16;
           if (param3 <= 0) {
             return;
@@ -330,7 +330,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         }
         this.field_n = null;
         this.field_s.detachWidget((byte) 30);
-        this.field_s = ValidationStatusWidget.a(this.field_k + (-jm.field_i.field_y + this.field_a >> 1), -jm.field_i.field_v + this.field_i + this.field_j, IntrusiveNode.field_c, jm.field_i, -124, TexturedTitleSprite.field_g);
+        this.field_s = ValidationStatusWidget.a(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), -ClientSocialListSupport.field_i.field_v + this.field_i + this.field_j, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -124, TexturedTitleSprite.field_g);
         this.field_f.addFirst(this.field_s, false);
         this.field_y.clearAnimationFrameCaches((byte) -19);
         System.gc();
@@ -344,8 +344,8 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 >= -79) {
-          pm var2 = (pm) null;
-          RaidSetupAndResultsDialog.a((pm) null, 81, -61);
+          RaidRankingsRequest var2 = (RaidRankingsRequest) null;
+          RaidSetupAndResultsDialog.writeRaidRankingsLookupPacket((RaidRankingsRequest) null, 81, -61);
           field_m = null;
           return;
         }
@@ -480,16 +480,16 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           this.field_D = 0;
           var2_int = this.field_p.field_Y.field_o;
           this.field_n = new HorizontalScrollbar(40 + this.field_k, this.field_i + this.field_j - 118, 0, this.field_a - 80, var2_int, this.field_D);
-          t.transitionMusicWithVolume(64, gl.field_Ib, true, true);
+          t.transitionMusicWithVolume(64, DungeonViewSettings.field_Ib, true, true);
           this.field_y = AccountRegistrationPanel.field_M[0];
           this.field_o = new SpriteAnimationPlayer(this.field_y);
           if (this.field_p.field_Y.field_l <= 0) {
-            this.field_s = ValidationStatusWidget.a((this.field_a - jm.field_i.field_y >> 1) + this.field_k, -jm.field_i.field_v + this.field_j + this.field_i, IntrusiveNode.field_c, jm.field_i, -75, pe.field_n);
+            this.field_s = ValidationStatusWidget.a((this.field_a - ClientSocialListSupport.field_i.field_y >> 1) + this.field_k, -ClientSocialListSupport.field_i.field_v + this.field_j + this.field_i, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -75, QueuedAchievementQuery.field_n);
             this.field_f.addFirst(this.field_s, false);
             this.field_f.addFirst(this.field_n, false);
             this.field_t = 0;
           } else {
-            this.field_s = ValidationStatusWidget.a(this.field_k + (-jm.field_i.field_y + this.field_a >> 1), this.field_j + this.field_i - jm.field_i.field_v, IntrusiveNode.field_c, jm.field_i, -47, RaiderSelectionWidget.field_X);
+            this.field_s = ValidationStatusWidget.a(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), this.field_j + this.field_i - ClientSocialListSupport.field_i.field_v, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -47, RaiderSelectionWidget.field_X);
             this.field_f.addFirst(this.field_s, false);
             this.field_t = 5;
           }
@@ -517,7 +517,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
 
     private final void d(byte param0) {
         this.field_s.detachWidget((byte) 30);
-        this.field_s = ValidationStatusWidget.a((this.field_a - jm.field_i.field_y >> 1) + this.field_k, -jm.field_i.field_v + (this.field_i + this.field_j), IntrusiveNode.field_c, jm.field_i, -64, TexturedTitleSprite.field_g);
+        this.field_s = ValidationStatusWidget.a((this.field_a - ClientSocialListSupport.field_i.field_y >> 1) + this.field_k, -ClientSocialListSupport.field_i.field_v + (this.field_i + this.field_j), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -64, TexturedTitleSprite.field_g);
         if (param0 > -86) {
           this.buildDialogBackground((byte) -86);
           this.field_f.addFirst(this.field_s, false);
@@ -796,7 +796,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         }
         if (this.field_t == 5) {
           this.field_f.addFirst(this.field_n, param0);
-          DungeonMusicAndMenuResources.updateTextButtonArtwork(this.field_s, pe.field_n, IntrusiveNode.field_c, 13195, jm.field_i);
+          DungeonMusicAndMenuResources.updateTextButtonArtwork(this.field_s, QueuedAchievementQuery.field_n, IntrusiveNode.field_c, 13195, ClientSocialListSupport.field_i);
           this.field_t = 0;
           return;
         }
@@ -872,7 +872,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         this.advanceDialogAnimation((byte) 44);
     }
 
-    final static void a(pm param0, int param1, int param2) {
+    final static void writeRaidRankingsLookupPacket(RaidRankingsRequest param0, int param1, int param2) {
         CipherPacketBuffer var3 = null;
         try {
           var3 = DungeonRoomType.field_B;

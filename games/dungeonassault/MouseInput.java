@@ -6,7 +6,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     static ConnectionStage field_c;
     static int field_g;
     static int field_a;
-    static gl field_e;
+    static DungeonViewSettings field_e;
     static char[] field_d;
     static SoundEffect field_f;
 
@@ -189,7 +189,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         field_c = null;
         field_e = null;
         if (param0 != 16) {
-          field_e = (gl) null;
+          field_e = (DungeonViewSettings) null;
         }
     }
 

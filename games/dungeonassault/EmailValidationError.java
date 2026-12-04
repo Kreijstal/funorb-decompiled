@@ -44,12 +44,12 @@ final class EmailValidationError {
               SocialContactNode.drawTutorialMessagePage(5, DialControlRenderer.field_l, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
               SocialContactNode.drawTutorialMessagePage(param0 ^ 5, DisplayNameSelectionPanel.field_L, 20 + (MenuScreen.field_w + var1_intLifetime1 + HighscoreServiceReplies.field_a), ArchiveRequest.field_w);
             } else {
-              var1_intLifetime1 = SoundEffectHandle.a((byte) -37, -(20 + hc.field_b), 0);
+              var1_intLifetime1 = SoundEffectHandle.a((byte) -37, -(20 + IncomingGamePacketState.field_b), 0);
               if (null == DisplayNameSelectionPanel.field_L) {
                 var1_intLifetime1 = 0;
               }
               SocialContactNode.drawTutorialMessagePage(param0 ^ 5, DisplayNameSelectionPanel.field_L, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
-              SocialContactNode.drawTutorialMessagePage(5, DialControlRenderer.field_l, 20 + MenuScreen.field_w - (-var1_intLifetime1 - hc.field_b), ArchiveRequest.field_w);
+              SocialContactNode.drawTutorialMessagePage(5, DialControlRenderer.field_l, 20 + MenuScreen.field_w - (-var1_intLifetime1 - IncomingGamePacketState.field_b), ArchiveRequest.field_w);
             }
           }
           SoftwareRasterizer.restoreClip(DungeonGridDimensions.field_a);
@@ -83,7 +83,7 @@ final class EmailValidationError {
             EmailValidationError.resetStaticState(-127);
           }
           var3_int = 0;
-          var4 = jm.field_c;
+          var4 = ClientSocialListSupport.field_c;
           while (DungeonRaidScreen.field_A.length > var3_int) {
             var5 = to.field_c[var3_int];
             if (var5 >= 0) {

@@ -1,34 +1,34 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ea {
+final class DefaultWidgetThemeAccess {
     static String field_a;
     static String field_b;
 
     final static ClientWidgetTheme getDefaultClientWidgetTheme(int param0) {
         int var1 = 0;
         int var1Lifetime1;
-        if (jm.field_h != null) {
+        if (ClientSocialListSupport.field_h != null) {
           var1 = -32 / ((param0 - 70) / 46);
-          return jm.field_h;
+          return ClientSocialListSupport.field_h;
         }
-        jm.field_h = new ClientWidgetTheme();
-        jm.field_h.initializeDefaultWidgetTheme(-2, MusicPatchNode.field_C);
-        jm.field_h.field_e = 6;
-        jm.field_h.field_i = 14;
-        jm.field_h.field_k = 7697781;
-        jm.field_h.field_j = 2763306;
-        jm.field_h.field_f = ta.field_e;
-        jm.field_h.field_h = 4;
-        jm.field_h.field_l = 0;
-        jm.field_h.field_g = 5;
+        ClientSocialListSupport.field_h = new ClientWidgetTheme();
+        ClientSocialListSupport.field_h.initializeDefaultWidgetTheme(-2, MusicPatchNode.field_C);
+        ClientSocialListSupport.field_h.field_e = 6;
+        ClientSocialListSupport.field_h.field_i = 14;
+        ClientSocialListSupport.field_h.field_k = 7697781;
+        ClientSocialListSupport.field_h.field_j = 2763306;
+        ClientSocialListSupport.field_h.field_f = ta.field_e;
+        ClientSocialListSupport.field_h.field_h = 4;
+        ClientSocialListSupport.field_h.field_l = 0;
+        ClientSocialListSupport.field_h.field_g = 5;
         var1Lifetime1 = -32 / ((param0 - 70) / 46);
-        return jm.field_h;
+        return ClientSocialListSupport.field_h;
     }
 
     final static int[][] a(byte param0) {
         if (param0 != 13) {
-          ea.a((byte) 114);
+          DefaultWidgetThemeAccess.a((byte) 114);
           return LabeledWidgetContainer.field_L;
         }
         return LabeledWidgetContainer.field_L;
@@ -68,7 +68,7 @@ final class ea {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 0) {
-          ea.a((byte) 19);
+          DefaultWidgetThemeAccess.a((byte) 19);
           field_b = null;
           field_a = null;
           return;

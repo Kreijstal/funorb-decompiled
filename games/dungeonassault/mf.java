@@ -139,7 +139,7 @@ final class mf {
           var3 = 0;
           if (var1_int != 0 &&
             DungeonLocalizationResources.field_g.field_b >= 0) {
-            var3 = n.field_g[DungeonLocalizationResources.field_g.field_b];
+            var3 = OverlayActionState.field_g[DungeonLocalizationResources.field_g.field_b];
             if (var3 == 2 ||
               5 == var3) {
               AccountCreationResultPanel.q(61270);
@@ -192,16 +192,16 @@ final class mf {
             return;
           }
           if (10 <= CheckboxRenderer.field_c) {
-            if (TextLayout.a(true)) {
+            if (TextLayout.hasStartupLogoAnimationFinished(true)) {
               if (AccountNameAvailabilityValidator.field_n == 0) {
                 HighscorePlayerNameRecord.a(false, param1, false);
                 ob.drawRasterToCanvas(0, -84, param2, 0);
               } else {
-                g.drawStartupLoadingScreen(param2, 18131);
+                RaidPresentationResources.drawStartupLoadingScreen(param2, 18131);
               }
             } else {
               SoftwareRasterizer.clearRaster();
-              ah.drawAnimatedStartupLogo(false, 320, 240);
+              StartupRenderingSupport.drawAnimatedStartupLogo(false, 320, 240);
               ob.drawRasterToCanvas(0, -97, param2, 0);
             }
           } else {

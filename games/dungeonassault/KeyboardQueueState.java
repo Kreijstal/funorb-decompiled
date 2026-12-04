@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dl {
+final class KeyboardQueueState {
     static String field_c;
     static int field_b;
     static String field_a;
@@ -17,7 +17,7 @@ final class dl {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 71) {
-            dl.a(-15, -114);
+            KeyboardQueueState.a(-15, -114);
           }
           var4 = param2.getFlatFile(-6635, param1);
           var3 = var4;
@@ -47,7 +47,7 @@ final class dl {
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
-        dl.loadMusicPatch((byte) -53, -32, (ResourceArchive) null);
+        KeyboardQueueState.loadMusicPatch((byte) -53, -32, (ResourceArchive) null);
         field_c = null;
     }
 
@@ -57,7 +57,7 @@ final class dl {
         var3 = DungeonAssault.field_K;
         RememberedLoginMethod.field_f = 0;
         IterableNodeHashTable.field_e = null;
-        pe.field_l = null;
+        QueuedAchievementQuery.field_l = null;
         var2 = MasteryOrbWidget.field_T;
         MasteryOrbWidget.field_T = GlowingOrbAnimation.field_k;
         if (param1 == 51) {

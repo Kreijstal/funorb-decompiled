@@ -44,10 +44,10 @@ final class ClientException extends RuntimeException {
         int var13Lifetime1;
         var19 = DungeonAssault.field_K;
         try {
-          var5_int = ue.bitLength((-param0 + param1) * 3, -715);
+          var5_int = QueuedBinaryServiceSubmission.bitLength((-param0 + param1) * 3, -715);
           var6 = 3 * param0;
           var7 = var5_int - 10;
-          ea.clearMeshDepthBucketCounts(0);
+          DefaultWidgetThemeAccess.clearMeshDepthBucketCounts(0);
           if (param4.field_w > 0 &&
             param4.field_y != null) {
             uf.clearMeshPriorityCounts(28);
@@ -64,20 +64,20 @@ final class ClientException extends RuntimeException {
             stackIn_10_0 = stackOut_9_0;
             if (var19 == 0) {
               if (stackIn_10_0) {
-                var12 = nj.field_g[var9];
+                var12 = AchievementDisplayState.field_g[var9];
                 var13 = IntHashTable.field_b[var9];
-                var14 = -var12 + nj.field_g[var10];
-                var15 = nj.field_g[var11] - var12;
+                var14 = -var12 + AchievementDisplayState.field_g[var10];
+                var15 = AchievementDisplayState.field_g[var11] - var12;
                 var16 = -var13 + IntHashTable.field_b[var10];
                 var17 = -var13 + IntHashTable.field_b[var11];
               }
               if (!stackIn_10_0 ||
                 !(-(var15 * var16) + var17 * var14 >= 0)) {
-                var12Lifetime1 = ko.field_v[var9];
+                var12Lifetime1 = ProgressRequestSupport.field_v[var9];
                 if (var12Lifetime1 != -2147483648) {
-                  var13Lifetime1 = ko.field_v[var10];
+                  var13Lifetime1 = ProgressRequestSupport.field_v[var10];
                   if (-2147483648 != var13Lifetime1) {
-                    var14 = ko.field_v[var11];
+                    var14 = ProgressRequestSupport.field_v[var11];
                     if (var14 != -2147483648) {
                       var15 = -var6 + (var14 + var13Lifetime1) + var12Lifetime1;
                       if (var7 >= 0) {
@@ -193,15 +193,15 @@ final class ClientException extends RuntimeException {
         int var6 = 0;
         String var7 = null;
         try {
-          n.field_f[0] = ArchiveLoadStep.field_i.nextInt();
-          n.field_f[1] = ArchiveLoadStep.field_i.nextInt();
+          OverlayActionState.field_f[0] = ArchiveLoadStep.field_i.nextInt();
+          OverlayActionState.field_f[1] = ArchiveLoadStep.field_i.nextInt();
           ta.field_c.position = 0;
-          n.field_f[2] = (int)(DungeonSoundEffectPlayback.field_j >> 32);
-          n.field_f[3] = (int)DungeonSoundEffectPlayback.field_j;
-          ta.field_c.writeInt((byte) 63, n.field_f[0]);
-          ta.field_c.writeInt((byte) 63, n.field_f[1]);
-          ta.field_c.writeInt((byte) 63, n.field_f[2]);
-          ta.field_c.writeInt((byte) 63, n.field_f[3]);
+          OverlayActionState.field_f[2] = (int)(DungeonSoundEffectPlayback.field_j >> 32);
+          OverlayActionState.field_f[3] = (int)DungeonSoundEffectPlayback.field_j;
+          ta.field_c.writeInt((byte) 63, OverlayActionState.field_f[0]);
+          ta.field_c.writeInt((byte) 63, OverlayActionState.field_f[1]);
+          ta.field_c.writeInt((byte) 63, OverlayActionState.field_f[2]);
+          ta.field_c.writeInt((byte) 63, OverlayActionState.field_f[3]);
           mf.appendCachedClientSeed(-30463, ta.field_c);
           ta.field_c.writeShort(param3, -112);
           param0.writeLoginCredentials(ta.field_c, (byte) -79);

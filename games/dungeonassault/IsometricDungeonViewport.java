@@ -1213,7 +1213,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         int var12Lifetime1Lifetime1;
         var13 = DungeonAssault.field_K;
         try {
-          nb.field_d.draw(13 + (-320 + (this.field_q + 79)), this.field_l + 13);
+          ChatMessageBuffer.field_d.draw(13 + (-320 + (this.field_q + 79)), this.field_l + 13);
           var2_int = 0;
           do {
             if (168 < var2_int) {

@@ -72,9 +72,9 @@ final class ViewportSizingController {
               }
               return;
             }
-            aj.field_Gb = 0;
+            MeshCoordinateDecoding.field_Gb = 0;
           } else {
-            aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
+            MeshCoordinateDecoding.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
           }
         } else {
           if (RegistrationAgreementPane.field_R != null) {
@@ -98,10 +98,10 @@ final class ViewportSizingController {
             return;
           }
           if (this.field_x > DualLinkDeque.field_d) {
-            aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
+            MeshCoordinateDecoding.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
           } else {
             if (this.field_x > 0) {
-              aj.field_Gb = 0;
+              MeshCoordinateDecoding.field_Gb = 0;
             }
           }
         }
@@ -242,7 +242,7 @@ final class ViewportSizingController {
               }
             }
             if (0 < this.field_x) {
-              aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
+              MeshCoordinateDecoding.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
             }
             return;
           }
@@ -263,7 +263,7 @@ final class ViewportSizingController {
                 }
               }
               if (0 < this.field_x) {
-                aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
+                MeshCoordinateDecoding.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
               }
               return;
             }
@@ -288,12 +288,12 @@ final class ViewportSizingController {
               if (0 >= this.field_x) {
                 return;
               }
-              aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
+              MeshCoordinateDecoding.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
               return;
             }
             this.field_g.resizeViewport(var3, var2, (byte) -109);
             if (0 < this.field_x) {
-              aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
+              MeshCoordinateDecoding.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
             }
             return;
           }
@@ -311,7 +311,7 @@ final class ViewportSizingController {
         if (0 >= this.field_x) {
           return;
         }
-        aj.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
+        MeshCoordinateDecoding.field_Gb = (-DualLinkDeque.field_d + this.field_x) / 2;
     }
 
     public static void clearViewportStaticReferences(byte param0) {

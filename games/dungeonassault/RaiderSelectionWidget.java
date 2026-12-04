@@ -98,7 +98,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
         field_Q = null;
     }
 
-    final static void g(int param0) {
+    final static void initializeReflectionRequestQueue(int param0) {
         RichTextLayout.field_k = new IntrusiveDeque();
         int var1 = -89 / ((param0 - 62) / 36);
     }
@@ -115,9 +115,9 @@ final class RaiderSelectionWidget extends DungeonImageButton {
           var6 = 2 * var5_int + 40;
           var7 = 40 + var5_int * 2;
           NormalMappedRenderTargetStack.saveRenderTarget();
-          this.field_I = this.a(var6, var5_int, 16777088, 3, var7);
-          this.field_z = this.a(var6, var5_int, 8421631, 3, var7);
-          this.field_H = this.a(var6, var5_int, 16744448, 3, var7);
+          this.field_I = this.createRadialGlowSprite(var6, var5_int, 16777088, 3, var7);
+          this.field_z = this.createRadialGlowSprite(var6, var5_int, 8421631, 3, var7);
+          this.field_H = this.createRadialGlowSprite(var6, var5_int, 16744448, 3, var7);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           this.field_Y = true;
           this.field_n = (DungeonTooltip) ((Object) new RaiderDetailsTooltip(this.field_R, this.field_V));
@@ -145,7 +145,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
         return (param1 + param3 | var4 + var5) >>> 8;
     }
 
-    private final RgbSprite a(int param0, int param1, int param2, int param3, int param4) {
+    private final RgbSprite createRadialGlowSprite(int param0, int param1, int param2, int param3, int param4) {
         int var9 = 0;
         int var10 = 0;
         int var7;

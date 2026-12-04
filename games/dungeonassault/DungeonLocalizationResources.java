@@ -14,14 +14,14 @@ final class DungeonLocalizationResources {
         if (param0 >= -72) {
           DungeonLocalizationResources.measureFirstQuadrantAngle(48, -124, 86);
           if (param1 >= param2) {
-            return FrameTimer.a((param2 << 16) / param1, -106);
+            return FrameTimer.lookupFixedPointArctangent((param2 << 16) / param1, -106);
           }
-          return 2048 - FrameTimer.a((param1 << 16) / param2, -111);
+          return 2048 - FrameTimer.lookupFixedPointArctangent((param1 << 16) / param2, -111);
         }
         if (param1 >= param2) {
-          return FrameTimer.a((param2 << 16) / param1, -106);
+          return FrameTimer.lookupFixedPointArctangent((param2 << 16) / param1, -106);
         }
-        return 2048 - FrameTimer.a((param1 << 16) / param2, -111);
+        return 2048 - FrameTimer.lookupFixedPointArctangent((param1 << 16) / param2, -111);
     }
 
     final static ChatMessage decodeChatMessage(boolean param0, byte param1) {
@@ -73,7 +73,7 @@ final class DungeonLocalizationResources {
         }
         if (!param0) {
           AnimatedTooltipDisplay.field_t = AlternateUsernameLoginCredentials.readHuffmanCompressedText(80, var8, 5);
-          kp.field_a = null;
+          ClientShutdownSupport.field_a = null;
           return new ChatMessage(param0);
         }
         var5 = var8.readUnsignedShort(0);
@@ -85,12 +85,12 @@ final class DungeonLocalizationResources {
           } else {
             stackIn_24_0 = var9.field_D;
           }
-          kp.field_a = stackIn_24_0;
+          ClientShutdownSupport.field_a = stackIn_24_0;
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
           LogoMeshMaterial.reportClientError((Throwable) ((Object) var6), 1, "CC1");
-          kp.field_a = null;
+          ClientShutdownSupport.field_a = null;
           AnimatedTooltipDisplay.field_t = null;
           return new ChatMessage(param0);
         }

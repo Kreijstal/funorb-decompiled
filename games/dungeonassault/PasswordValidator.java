@@ -92,14 +92,14 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_18_0;
           }
           if (var6.length() <= 0) {
-            stackIn_21_0 = dl.field_a;
+            stackIn_21_0 = KeyboardQueueState.field_a;
             return stackIn_21_0;
           }
           if (DisplayNameSelectionPanel.containsNameOrReverse(var6, var5, 16777215)) {
             stackIn_25_0 = RaidPartySelectionState.field_b;
             return stackIn_25_0;
           }
-          if (gl.nameContainsPasswordOrReverse(var6, 0, var5)) {
+          if (DungeonViewSettings.nameContainsPasswordOrReverse(var6, 0, var5)) {
             stackIn_28_0 = mf.field_a;
             return stackIn_28_0;
           }

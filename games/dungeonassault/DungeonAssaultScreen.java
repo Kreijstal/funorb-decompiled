@@ -294,25 +294,25 @@ abstract class DungeonAssaultScreen {
         if (var7 < 0) {
           var7 = 0;
         }
-        var8 = DungeonAssaultScreen.createStatDifferenceIndicator(var4, param0.field_n.field_m, SpriteFrameSkin.field_d, ue.field_i[0]);
+        var8 = DungeonAssaultScreen.createStatDifferenceIndicator(var4, param0.field_n.field_m, SpriteFrameSkin.field_d, QueuedBinaryServiceSubmission.field_i[0]);
         if (var8 != null) {
           incrementValue$0 = var3;
           var3++;
           param2[incrementValue$0] = var8;
         }
-        var8Lifetime1 = DungeonAssaultScreen.createStatDifferenceIndicator(var5, param0.field_n.field_r, IntrusiveDequeCursor.field_c, ue.field_i[1]);
+        var8Lifetime1 = DungeonAssaultScreen.createStatDifferenceIndicator(var5, param0.field_n.field_r, IntrusiveDequeCursor.field_c, QueuedBinaryServiceSubmission.field_i[1]);
         if (var8Lifetime1 != null) {
           incrementValue$1 = var3;
           var3++;
           param2[incrementValue$1] = var8Lifetime1;
         }
-        var8Lifetime2 = DungeonAssaultScreen.createStatDifferenceIndicator(var6, param0.field_n.field_b, pm.field_n, ue.field_i[2]);
+        var8Lifetime2 = DungeonAssaultScreen.createStatDifferenceIndicator(var6, param0.field_n.field_b, RaidRankingsRequest.field_n, QueuedBinaryServiceSubmission.field_i[2]);
         if (var8Lifetime2 != null) {
           incrementValue$2 = var3;
           var3++;
           param2[incrementValue$2] = var8Lifetime2;
         }
-        var8Lifetime3 = DungeonAssaultScreen.createStatDifferenceIndicator(var7, param0.field_n.field_o, QuickChatPhraseDefinition.field_x, ue.field_i[3]);
+        var8Lifetime3 = DungeonAssaultScreen.createStatDifferenceIndicator(var7, param0.field_n.field_o, QuickChatPhraseDefinition.field_x, QueuedBinaryServiceSubmission.field_i[3]);
         if (var8Lifetime3 != null) {
           incrementValue$3 = var3;
           var3++;
@@ -321,22 +321,22 @@ abstract class DungeonAssaultScreen {
         if ((param0.field_d & 4) != 0) {
           incrementValue$4 = var3;
           var3++;
-          param2[incrementValue$4] = new StatusEffectIndicator(DungeonModalDialog.field_b, ue.field_i[6], 16744703);
+          param2[incrementValue$4] = new StatusEffectIndicator(DungeonModalDialog.field_b, QueuedBinaryServiceSubmission.field_i[6], 16744703);
         }
         if ((param0.field_o & 4) != 0) {
           incrementValue$5 = var3;
           var3++;
-          param2[incrementValue$5] = new StatusEffectIndicator(GameAppletShell.field_m, ue.field_i[5], 16711680);
+          param2[incrementValue$5] = new StatusEffectIndicator(GameAppletShell.field_m, QueuedBinaryServiceSubmission.field_i[5], 16711680);
         }
         if ((param0.field_o & 2) != 0) {
           incrementValue$6 = var3;
           var3++;
-          param2[incrementValue$6] = new StatusEffectIndicator(gl.field_Hb, ue.field_i[4], 16776960);
+          param2[incrementValue$6] = new StatusEffectIndicator(DungeonViewSettings.field_Hb, QueuedBinaryServiceSubmission.field_i[4], 16776960);
         }
         if ((param0.field_o & 1) != 0) {
           incrementValue$7 = var3;
           var3++;
-          param2[incrementValue$7] = new StatusEffectIndicator(ProgressDialog.field_nb, ue.field_i[6], 8438015);
+          param2[incrementValue$7] = new StatusEffectIndicator(ProgressDialog.field_nb, QueuedBinaryServiceSubmission.field_i[6], 8438015);
         }
         return var3;
     }
@@ -584,9 +584,9 @@ abstract class DungeonAssaultScreen {
         }
         if (this.field_q == null) {
           var5 = (AnimatedTooltipDisplay) null;
-          AchievementIconEntry.a((AnimatedTooltipDisplay) null, -21);
+          AchievementIconEntry.updateHoveredWidgetTooltip((AnimatedTooltipDisplay) null, -21);
         } else {
-          AchievementIconEntry.a(this.field_q, -21);
+          AchievementIconEntry.updateHoveredWidgetTooltip(this.field_q, -21);
           this.field_q.advanceTooltipAnimation(false);
         }
     }
@@ -715,25 +715,25 @@ abstract class DungeonAssaultScreen {
         if (var6 < 0) {
           var6 = 0;
         }
-        var10 = DungeonAssaultScreen.createStatDifferenceIndicator(var6, param0.field_h.field_A, SpriteFrameSkin.field_d, ue.field_i[0]);
+        var10 = DungeonAssaultScreen.createStatDifferenceIndicator(var6, param0.field_h.field_A, SpriteFrameSkin.field_d, QueuedBinaryServiceSubmission.field_i[0]);
         if (var10 != null) {
           incrementValue$0 = var5;
           var5++;
           param4[incrementValue$0] = var10;
         }
-        var10Lifetime1 = DungeonAssaultScreen.createStatDifferenceIndicator(var7, param0.field_h.field_k, IntrusiveDequeCursor.field_c, ue.field_i[1]);
+        var10Lifetime1 = DungeonAssaultScreen.createStatDifferenceIndicator(var7, param0.field_h.field_k, IntrusiveDequeCursor.field_c, QueuedBinaryServiceSubmission.field_i[1]);
         if (var10Lifetime1 != null) {
           incrementValue$1 = var5;
           var5++;
           param4[incrementValue$1] = var10Lifetime1;
         }
-        var10Lifetime2 = DungeonAssaultScreen.createStatDifferenceIndicator(var8, param0.field_h.field_y, BufferedSocket.field_a, ue.field_i[7]);
+        var10Lifetime2 = DungeonAssaultScreen.createStatDifferenceIndicator(var8, param0.field_h.field_y, BufferedSocket.field_a, QueuedBinaryServiceSubmission.field_i[7]);
         if (var10Lifetime2 != null) {
           incrementValue$2 = var5;
           var5++;
           param4[incrementValue$2] = var10Lifetime2;
         }
-        var10Lifetime3 = DungeonAssaultScreen.createStatDifferenceIndicator(var9, param0.field_h.field_r, WeightedLruCache.field_f, ue.field_i[8]);
+        var10Lifetime3 = DungeonAssaultScreen.createStatDifferenceIndicator(var9, param0.field_h.field_r, WeightedLruCache.field_f, QueuedBinaryServiceSubmission.field_i[8]);
         if (var10Lifetime3 != null) {
           incrementValue$3 = var5;
           var5++;
@@ -742,7 +742,7 @@ abstract class DungeonAssaultScreen {
         if (param2) {
           incrementValue$4 = var5;
           var5++;
-          param4[incrementValue$4] = new StatusEffectIndicator(dm.field_c, ue.field_i[6], 16744703);
+          param4[incrementValue$4] = new StatusEffectIndicator(dm.field_c, QueuedBinaryServiceSubmission.field_i[6], 16744703);
         }
         if (param1) {
           var11 = param0.field_h.field_g;
@@ -751,12 +751,12 @@ abstract class DungeonAssaultScreen {
               var11 == 3) {
               incrementValue$5 = var5;
               var5++;
-              param4[incrementValue$5] = new StatusEffectIndicator(InstructionsScreen.field_t, ue.field_i[4], 16777215);
+              param4[incrementValue$5] = new StatusEffectIndicator(InstructionsScreen.field_t, QueuedBinaryServiceSubmission.field_i[4], 16777215);
             }
           } else {
             incrementValue$6 = var5;
             var5++;
-            param4[incrementValue$6] = new StatusEffectIndicator(DequeWidgetContainer.field_C, ue.field_i[4], 16777215);
+            param4[incrementValue$6] = new StatusEffectIndicator(DequeWidgetContainer.field_C, QueuedBinaryServiceSubmission.field_i[4], 16777215);
           }
         }
         return var5;
@@ -785,7 +785,7 @@ abstract class DungeonAssaultScreen {
           param3 = param4;
         }
         int var8 = 1 + param3 * (param2 - 1) / param4;
-        jm.drawStatBarFrame(4, param0 + 26, param2, -104, param1 + 6);
+        ClientSocialListSupport.drawStatBarFrame(4, param0 + 26, param2, -104, param1 + 6);
         int var9 = param6 & 16711935;
         int var10 = param6 & 65280;
         int var11 = param7 & 16711935;
@@ -816,7 +816,7 @@ abstract class DungeonAssaultScreen {
           param3 = param4;
         }
         int var8 = 1 + param3 * (param2 - 1) / param4;
-        jm.drawStatBarFrame(4, param0 - 26 - param2, param2, -75, param1 + 6);
+        ClientSocialListSupport.drawStatBarFrame(4, param0 - 26 - param2, param2, -75, param1 + 6);
         int var9 = param6 & 16711935;
         int var10 = param6 & 65280;
         int var11 = param7 & 16711935;

@@ -42,7 +42,7 @@ final class ChatMessage {
         if (~this.field_a == ~BufferedSocket.field_l) {
           return 1;
         }
-        if (ke.field_d == 2 &&
+        if (SocialListConnectionState.field_d == 2 &&
           HighscorePlayerNameRecord.isFriendByName(this.field_e, (byte) -17)) {
           return 1;
         }
@@ -74,7 +74,7 @@ final class ChatMessage {
         this.field_o = RenownRankingEntry.field_d;
         this.field_h = SpriteAnimationPlayer.field_j;
         if (param0) {
-          this.field_i = kp.field_a;
+          this.field_i = ClientShutdownSupport.field_a;
         } else {
           this.field_i = null;
         }

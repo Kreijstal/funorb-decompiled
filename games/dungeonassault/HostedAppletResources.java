@@ -41,7 +41,7 @@ final class HostedAppletResources {
             return stackIn_6_0;
           }
           for (var5 = 0; var5 < var8.field_B.length; var5++) {
-            var8.field_B[var5] = nb.bitwiseAnd(var7.field_B[var5], 16777215);
+            var8.field_B[var5] = ChatMessageBuffer.bitwiseAnd(var7.field_B[var5], 16777215);
           }
           stackIn_11_0 = var8;
           return stackIn_11_0;
@@ -141,7 +141,7 @@ final class HostedAppletResources {
               mp.field_a.drawString(var6, var8, AccountServiceResult.field_e + var2, var5, -1);
               var2 = var2 + (LoginIdentifier.field_e + (SavedRasterState.field_o + SoundCache.field_j));
             } else {
-              hc.field_e.drawString(var6, var8, var2 + SingleChildWidgetContainer.field_C, var5, -1);
+              IncomingGamePacketState.field_e.drawString(var6, var8, var2 + SingleChildWidgetContainer.field_C, var5, -1);
               var2 = var2 + QuickChatPhraseRepository.field_a;
             }
           }

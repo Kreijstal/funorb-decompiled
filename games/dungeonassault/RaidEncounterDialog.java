@@ -25,15 +25,15 @@ final class RaidEncounterDialog extends DungeonModalDialog {
     private RgbSprite field_I;
     private boolean field_x;
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, int param5) {
+    final static void recordRankingsRow(int param0, byte param1, int param2, int param3, int param4, int param5) {
         DialogMessagePane.field_Q[SoundCache.field_d] = param0;
         WhirlpoolHasher.field_k[SoundCache.field_d] = SoundCache.field_d;
         SavedRasterState.field_t[SoundCache.field_d] = param5;
         if (!(param5 <= SectorCacheStore.field_d)) {
-          n.field_d = param5;
+          OverlayActionState.field_d = param5;
         }
         if (param1 >= -48) {
-          RaidEncounterDialog.a(113, (byte) -124, -63, 82, 80, 14);
+          RaidEncounterDialog.recordRankingsRow(113, (byte) -124, -63, 82, 80, 14);
         }
         if (!(param5 >= DungeonGridDimensions.field_e)) {
           SingleChildWidgetContainer.field_B = param5;
@@ -48,8 +48,8 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           SingleChildWidgetContainer.field_B = var7;
         }
         SoundCache.field_d = SoundCache.field_d + 1;
-        if (var7 > n.field_d) {
-          n.field_d = var7;
+        if (var7 > OverlayActionState.field_d) {
+          OverlayActionState.field_d = var7;
         }
     }
 
@@ -201,7 +201,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           stackIn_10_1 = (DraggableWidgetContainer.b(0, 2) == 0);
           this.field_u = stackIn_10_1;
           this.field_p = new SpriteAnimationPlayer(this.field_n.field_n.field_e);
-          this.field_z = ValidationStatusWidget.a((this.field_a - jm.field_i.field_y >> 1) + this.field_k, this.field_i + this.field_j - jm.field_i.field_v, IntrusiveNode.field_c, jm.field_i, -75, RaiderSelectionWidget.field_X);
+          this.field_z = ValidationStatusWidget.a((this.field_a - ClientSocialListSupport.field_i.field_y >> 1) + this.field_k, this.field_i + this.field_j - ClientSocialListSupport.field_i.field_v, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -75, RaiderSelectionWidget.field_X);
           this.field_f.addFirst(this.field_z, false);
           var5_int = this.field_a - 64;
           var6 = DialControlRenderer.a(this.field_D, new int[]{var5_int}, -105, ChatMessage.field_b);
@@ -238,7 +238,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           this.field_I = CheckboxWidget.a(16, this.field_y, var10Lifetime1, (byte) 100);
           this.field_y.addOutline(65793);
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          DungeonImageButton.playDungeonSoundEffect(64, bc.field_b);
+          DungeonImageButton.playDungeonSoundEffect(64, ClientFrameRateCounter.field_b);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -39,21 +39,21 @@ final class RenownRankingEntry {
             RenownRankingEntry.pollIncomingGamePacket((int[]) null, -88);
           }
           var2_long = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
-          if (pm.field_p != 0 &&
+          if (RaidRankingsRequest.field_p != 0 &&
             0 > MultiStateSpriteButton.field_J) {
             var4_ref_ao = (DeferredGamePacket) (MouseWheelInput.field_e.beginBackward(-24172));
             if (var4_ref_ao != null &&
               var2_long > var4_ref_ao.field_l) {
               var4_ref_ao.unlink(false);
-              nj.field_b = var4_ref_ao.field_m.length;
+              AchievementDisplayState.field_b = var4_ref_ao.field_m.length;
               IntHashTable.field_c.position = 0;
-              for (var5_int = 0; var5_int < nj.field_b; var5_int++) {
+              for (var5_int = 0; var5_int < AchievementDisplayState.field_b; var5_int++) {
                 IntHashTable.field_c.payload[var5_int] = var4_ref_ao.field_m[var5_int];
               }
               ProxyAuthenticationRequiredException.field_f = RaidEncounterDialog.field_E;
               RaidEncounterDialog.field_E = SpriteGeometry.field_C;
-              SpriteGeometry.field_C = hc.field_c;
-              hc.field_c = var4_ref_ao.field_j;
+              SpriteGeometry.field_C = IncomingGamePacketState.field_c;
+              IncomingGamePacketState.field_c = var4_ref_ao.field_j;
               return true;
             }
           }
@@ -65,28 +65,28 @@ final class RenownRankingEntry {
               }
               MultiStateSpriteButton.field_J = IntHashTable.field_c.readCipheredByte(255);
               IntHashTable.field_c.position = 0;
-              nj.field_b = param0[MultiStateSpriteButton.field_J];
+              AchievementDisplayState.field_b = param0[MultiStateSpriteButton.field_J];
             }
             if (!AccountNameAvailabilityValidator.d((byte) -117)) {
               return false;
             }
-            if (pm.field_p == 0) {
+            if (RaidRankingsRequest.field_p == 0) {
               ProxyAuthenticationRequiredException.field_f = RaidEncounterDialog.field_E;
               RaidEncounterDialog.field_E = SpriteGeometry.field_C;
-              SpriteGeometry.field_C = hc.field_c;
-              hc.field_c = MultiStateSpriteButton.field_J;
+              SpriteGeometry.field_C = IncomingGamePacketState.field_c;
+              IncomingGamePacketState.field_c = MultiStateSpriteButton.field_J;
               MultiStateSpriteButton.field_J = -1;
               return true;
             }
-            var4 = pm.field_p;
+            var4 = RaidRankingsRequest.field_p;
             if (IterableNodeHashTable.field_a != 0.0) {
               var4 = (int)((double)var4 + ArchiveLoadStep.field_i.nextGaussian() * IterableNodeHashTable.field_a);
               if (var4 < 0) {
                 var4 = 0;
               }
             }
-            var5 = new DeferredGamePacket((long)var4 + var2_long, MultiStateSpriteButton.field_J, new byte[nj.field_b]);
-            for (var6 = 0; nj.field_b > var6; var6++) {
+            var5 = new DeferredGamePacket((long)var4 + var2_long, MultiStateSpriteButton.field_J, new byte[AchievementDisplayState.field_b]);
+            for (var6 = 0; AchievementDisplayState.field_b > var6; var6++) {
               var5.field_m[var6] = IntHashTable.field_c.payload[var6];
             }
             MouseWheelInput.field_e.addFirst(var5, false);

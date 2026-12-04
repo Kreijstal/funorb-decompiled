@@ -77,7 +77,7 @@ final class IndexedParticleEmitter {
           var2 = var3;
         }
         if (param1 <= 92) {
-          IndexedParticleEmitter.a(-80);
+          IndexedParticleEmitter.consumeGameServiceReply(-80);
         }
         return (char)var2;
     }
@@ -123,8 +123,8 @@ final class IndexedParticleEmitter {
         }
     }
 
-    final static void a(int param0) {
-        jd var1 = (jd) (ta.field_f.beginBackward(-24172));
+    final static void consumeGameServiceReply(int param0) {
+        QueuedGameServiceRequest var1 = (QueuedGameServiceRequest) (ta.field_f.beginBackward(-24172));
         if (var1 == null) {
           AsyncUrlDownload.a(-63);
           return;
@@ -255,7 +255,7 @@ final class IndexedParticleEmitter {
                     if (var15 <= 255) {
                       var18 = SoftwareRasterizer.field_b[var8];
                       var19 = 16711935 & var15 * (16711935 & var17) + var16 * (var18 & 16711935) >> 8;
-                      SoftwareRasterizer.field_b[var8] = (nb.bitwiseAnd(16711772, nb.bitwiseAnd(var17, 65280) * var15 + nb.bitwiseAnd(65280, var18) * var16) >> 8) + var19;
+                      SoftwareRasterizer.field_b[var8] = (ChatMessageBuffer.bitwiseAnd(16711772, ChatMessageBuffer.bitwiseAnd(var17, 65280) * var15 + ChatMessageBuffer.bitwiseAnd(65280, var18) * var16) >> 8) + var19;
                     } else {
                       SoftwareRasterizer.field_b[var8] = var17;
                     }

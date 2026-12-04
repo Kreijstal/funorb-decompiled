@@ -175,7 +175,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         this.field_D.advanceTorchFlame();
         if (this.field_b != null) {
           for (var5_int = 0; SoftwareRasterizer.field_b.length > var5_int; var5_int++) {
-            SoftwareRasterizer.field_b[var5_int] = nb.bitwiseAnd(-50529028, SoftwareRasterizer.field_b[var5_int]) >>> 2;
+            SoftwareRasterizer.field_b[var5_int] = ChatMessageBuffer.bitwiseAnd(-50529028, SoftwareRasterizer.field_b[var5_int]) >>> 2;
           }
           this.field_b.drawDialog(108);
         }
@@ -316,7 +316,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
             var12 = 0;
             while (var12 < var16.length) {
               var13 = var16[var12];
-              if (jg.isPointerInsideRectangle(false, var10, 12, 12, var11)) {
+              if (FixedPointCosineLookup.isPointerInsideRectangle(false, var10, 12, 12, var11)) {
                 var4 = var13.getTooltip();
               }
               var10 -= 16;
@@ -364,9 +364,9 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
                         if (DefaultTextWidgetRenderer.field_s == MenuFrameState.field_f) {
                           this.a(6, 0);
                         } else {
-                          stackIn_49_0 = no.field_d;
+                          stackIn_49_0 = ClientTooltipState.field_d;
                           if (stackIn_49_0 != 1) {
-                            if (2 == no.field_d) {
+                            if (2 == ClientTooltipState.field_d) {
                               var2 = this.findStableSlotAt(-1, AchievementIconEntry.field_k, SoundCache.field_c);
                               if (var2 != -1) {
                                 SocketConnector.field_i[var2] = DungeonProfileState.field_d.field_a[var2];
@@ -459,10 +459,10 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         RaiderRecruitmentScreen.drawInsetPanelShadow(460, 8, 172, 32, 256, 64, 4, 128);
         this.field_B.drawAt(12, 32, 640 - this.field_B.field_i >> 1);
         RaiderDefinition.drawTiledPanelBorder(false, 425, 618, true, PcmOutputWorker.field_e.field_b + 40);
-        ke.a(55, 180, 480, 0);
-        ke.a(51, 605, 480, PcmOutputWorker.field_e.field_b + 40);
-        ke.a(106, 640 - MatchingFieldValidator.field_o.field_d, 480, 0);
-        ke.a(66, 0, 480, 0);
+        SocialListConnectionState.a(55, 180, 480, 0);
+        SocialListConnectionState.a(51, 605, 480, PcmOutputWorker.field_e.field_b + 40);
+        SocialListConnectionState.a(106, 640 - MatchingFieldValidator.field_o.field_d, 480, 0);
+        SocialListConnectionState.a(66, 0, 480, 0);
         AwtRasterBuffer.a(0, 640, 0, (byte) 30);
         AwtRasterBuffer.a(0, 640, 40, (byte) 55);
         DecodedSpriteMetrics.a(32, 460 - MatchingFieldValidator.field_o.field_d, 8, 1, 2, 1);
@@ -488,7 +488,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
     final static void a(byte param0) {
         CrossfadingMidiPcmStream.field_u = IntHashTable.field_c.readString(param0 ^ -92);
         CharSequence var2 = (CharSequence) ((Object) CrossfadingMidiPcmStream.field_u);
-        ButtonSelectionGroup.field_k = jm.normalizeDisplayName(param0, var2);
+        ButtonSelectionGroup.field_k = ClientSocialListSupport.normalizeDisplayName(param0, var2);
     }
 
     private final void drawRecruitmentCosts(int param0, int param1, int param2) {
@@ -512,12 +512,12 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         op.field_d = new ButtonSelectionGroup(true);
         SpriteAnimationPlayer.field_f = new ButtonSelectionGroup(false);
         IntroSequenceScreen.field_t = new ScrollableWidgetContainer(8, 90, 180, 382);
-        DungeonFrameDrawing.field_b = ValidationStatusWidget.a(16, 12, IntrusiveNode.field_c, jm.field_i, -107, MasteryOrbWidget.field_P);
-        MouseWheelInput.field_a = ValidationStatusWidget.a(472, 12, IntrusiveNode.field_c, jm.field_i, -76, MatchingFieldValidator.field_r.toUpperCase());
-        NetworkGameClient.field_y = ValidationStatusWidget.a((164 - jm.field_i.field_y >> 1) + 340, 376, IntrusiveNode.field_c, jm.field_i, -100, AnimatedTooltipDisplay.field_e);
+        DungeonFrameDrawing.field_b = ValidationStatusWidget.a(16, 12, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -107, MasteryOrbWidget.field_P);
+        MouseWheelInput.field_a = ValidationStatusWidget.a(472, 12, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -76, MatchingFieldValidator.field_r.toUpperCase());
+        NetworkGameClient.field_y = ValidationStatusWidget.a((164 - ClientSocialListSupport.field_i.field_y >> 1) + 340, 376, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -100, AnimatedTooltipDisplay.field_e);
         LoginCredentials.field_b = ResizableModalDialog.a(22, param0 ^ 38, 65, uj.field_c, SpriteAnimationPlayer.field_f);
         DungeonSelectionWidgets.field_a = ResizableModalDialog.a(55, 109, 65, DungeonImageButton.field_E, SpriteAnimationPlayer.field_f);
-        DungeonModalDialog.field_h = ResizableModalDialog.a(86, 104, 65, jj.field_b, SpriteAnimationPlayer.field_f);
+        DungeonModalDialog.field_h = ResizableModalDialog.a(86, 104, 65, DungeonConstructionBudget.field_b, SpriteAnimationPlayer.field_f);
         LoginIdentifier.field_d = ResizableModalDialog.a(117, 87, 65, ProxyAuthenticationRequiredException.field_d, SpriteAnimationPlayer.field_f);
         MenuFrameState.field_f = ResizableModalDialog.a(148, param0 + 54, param0, DungeonConfirmationDialog.field_o, SpriteAnimationPlayer.field_f);
         this.field_p.addFirst(IntroSequenceScreen.field_t, false);
@@ -539,9 +539,9 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         LoginCredentials.field_b.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{ValidationStatusWidget.field_U}, DungeonGridDimensions.field_c, 30496)));
         DungeonSelectionWidgets.field_a.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{SpriteFrameSkin.field_d}, DungeonGridDimensions.field_c, 30496)));
         DungeonModalDialog.field_h.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{IntrusiveDequeCursor.field_c}, DungeonGridDimensions.field_c, param0 ^ 30561)));
-        LoginIdentifier.field_d.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{pm.field_n}, DungeonGridDimensions.field_c, 30496)));
+        LoginIdentifier.field_d.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{RaidRankingsRequest.field_n}, DungeonGridDimensions.field_c, 30496)));
         MenuFrameState.field_f.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{QuickChatPhraseDefinition.field_x}, DungeonGridDimensions.field_c, 30496)));
-        MouseWheelInput.field_a.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, pm.field_o, ProgressMessageDialog.field_Lb));
+        MouseWheelInput.field_a.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, RaidRankingsRequest.field_o, ProgressMessageDialog.field_Lb));
         DungeonFrameDrawing.field_b.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, IntroSequenceScreen.field_u, DraggableWidgetContainer.field_M));
         this.a((byte) -112, -1);
     }
@@ -615,11 +615,11 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
             TextTemplateVariables.showTutorialStep(80, 21);
             return;
           }
-          DungeonImageButton.switchDungeonScreen(g.field_Hb, 0, 2, param1);
+          DungeonImageButton.switchDungeonScreen(RaidPresentationResources.field_Hb, 0, 2, param1);
           return;
         }
         int var4 = -29 / ((3 - param0) / 59);
-        DungeonImageButton.switchDungeonScreen(g.field_Hb, 0, g.field_Hb, param1);
+        DungeonImageButton.switchDungeonScreen(RaidPresentationResources.field_Hb, 0, RaidPresentationResources.field_Hb, param1);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -807,7 +807,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           var3 = SocketConnector.field_i[this.field_C];
         }
         if (var3 == null) {
-          DungeonMusicAndMenuResources.updateTextButtonArtwork(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
+          DungeonMusicAndMenuResources.updateTextButtonArtwork(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, ClientSocialListSupport.field_i);
           NetworkGameClient.field_y.field_w = false;
         } else {
           var4 = ((Raider) (var3)).field_n;
@@ -816,16 +816,16 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
               ((Raider) (var3)).field_g >= var4.field_r &&
               ((Raider) (var3)).field_f >= var4.field_b &&
               ((Raider) (var3)).field_k >= var4.field_o) {
-              DungeonMusicAndMenuResources.updateTextButtonArtwork(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
+              DungeonMusicAndMenuResources.updateTextButtonArtwork(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, ClientSocialListSupport.field_i);
               NetworkGameClient.field_y.field_w = false;
               return;
             }
-            DungeonMusicAndMenuResources.updateTextButtonArtwork(NetworkGameClient.field_y, MenuSelectionInput.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
-            NetworkGameClient.field_y.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), DungeonRoomDefinitions.formatSignedTenths(FrameTimer.a(-1704798751, var4), (byte) -111)}, t.field_c, 30496), (String) null));
+            DungeonMusicAndMenuResources.updateTextButtonArtwork(NetworkGameClient.field_y, MenuSelectionInput.field_e, IntrusiveNode.field_c, 13195, ClientSocialListSupport.field_i);
+            NetworkGameClient.field_y.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), DungeonRoomDefinitions.formatSignedTenths(FrameTimer.getRaiderRecruitmentCost(-1704798751, var4), (byte) -111)}, t.field_c, 30496), (String) null));
             NetworkGameClient.field_y.field_w = true;
           } else {
-            DungeonMusicAndMenuResources.updateTextButtonArtwork(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
-            NetworkGameClient.field_y.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), DungeonRoomDefinitions.formatSignedTenths(FrameTimer.a(-1704798751, var4), (byte) -102)}, PlainTextTooltip.field_g, 30496), (String) null));
+            DungeonMusicAndMenuResources.updateTextButtonArtwork(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, ClientSocialListSupport.field_i);
+            NetworkGameClient.field_y.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), DungeonRoomDefinitions.formatSignedTenths(FrameTimer.getRaiderRecruitmentCost(-1704798751, var4), (byte) -102)}, PlainTextTooltip.field_g, 30496), (String) null));
             NetworkGameClient.field_y.field_w = true;
           }
         }
@@ -892,7 +892,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           }
           this.field_b.disposeDialogWidgets(-127);
           this.field_b = null;
-          DungeonImageButton.switchDungeonScreen(g.field_Hb, 0, g.field_Hb, false);
+          DungeonImageButton.switchDungeonScreen(RaidPresentationResources.field_Hb, 0, RaidPresentationResources.field_Hb, false);
         }
         if (ByteArrayPoolSupport.field_g) {
           ArchiveLoadStep.updateTutorialPanelPositionAndButtons(0);

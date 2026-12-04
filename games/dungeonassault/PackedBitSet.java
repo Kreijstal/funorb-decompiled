@@ -47,7 +47,7 @@ final class PackedBitSet {
           }
           var4 = new PackedBitSet(32 * param1.field_f.length);
           for (var5 = 0; ((PackedBitSet) (var3)).field_f.length > var5; var5++) {
-            var4.field_f[var5] = nb.bitwiseAnd(param1.field_f[var5], ((PackedBitSet) (var3)).field_f[var5]);
+            var4.field_f[var5] = ChatMessageBuffer.bitwiseAnd(param1.field_f[var5], ((PackedBitSet) (var3)).field_f[var5]);
           }
           while (param1.field_f.length > var5) {
             var4.field_f[var5] = param1.field_f[var5];
@@ -93,7 +93,7 @@ final class PackedBitSet {
           if (DisplayNameSelectionPanel.containsNameOrReverse(param0, param1, 16777215)) {
             return false;
           }
-          if (gl.nameContainsPasswordOrReverse(param0, param2 ^ -83, param1)) {
+          if (DungeonViewSettings.nameContainsPasswordOrReverse(param0, param2 ^ -83, param1)) {
             return false;
           }
           if (uo.containsNameOrReverseWithoutUnderscores((byte) -56, param0, param1)) {
@@ -138,7 +138,7 @@ final class PackedBitSet {
     }
 
     final void setBit(int param0, int param1) {
-        this.field_f[param0 >> 5] = mp.bitwiseOr(this.field_f[param0 >> 5], 1 << nb.bitwiseAnd(31, param0));
+        this.field_f[param0 >> 5] = mp.bitwiseOr(this.field_f[param0 >> 5], 1 << ChatMessageBuffer.bitwiseAnd(31, param0));
         if (param1 < -59) {
           return;
         }
@@ -205,10 +205,10 @@ final class PackedBitSet {
     final void clearBit(int param0, int param1) {
         if (param1 != 31) {
           field_j = (String) null;
-          this.field_f[param0 >> 5] = nb.bitwiseAnd(this.field_f[param0 >> 5], ~(1 << nb.bitwiseAnd(31, param0)));
+          this.field_f[param0 >> 5] = ChatMessageBuffer.bitwiseAnd(this.field_f[param0 >> 5], ~(1 << ChatMessageBuffer.bitwiseAnd(31, param0)));
           return;
         }
-        this.field_f[param0 >> 5] = nb.bitwiseAnd(this.field_f[param0 >> 5], ~(1 << nb.bitwiseAnd(31, param0)));
+        this.field_f[param0 >> 5] = ChatMessageBuffer.bitwiseAnd(this.field_f[param0 >> 5], ~(1 << ChatMessageBuffer.bitwiseAnd(31, param0)));
     }
 
     static {

@@ -54,17 +54,17 @@ final class EmailLoginCredentials extends LoginCredentials {
           var1[var2] = new IndexedSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], DecodedSpriteMetrics.field_f[var2], DialControlRenderer.field_k[var2], ub.field_q[var2], uo.field_b);
         }
         if (param0 <= -62) {
-          sb.a(500);
+          sb.clearDecodedSpriteBuffers(500);
           return var1;
         }
         EmailLoginCredentials.c(-93);
-        sb.a(500);
+        sb.clearDecodedSpriteBuffers(500);
         return var1;
     }
 
     final LoginRequestType getLoginRequestType(int param0) {
         int var2 = -64 / ((param0 + 56) / 41);
-        return pe.field_j;
+        return QueuedAchievementQuery.field_j;
     }
 
     final static void a(int param0, byte param1) {

@@ -214,11 +214,11 @@ final class GlowingOrbAnimation {
         field_h = null;
     }
 
-    final static void b(int param0) {
+    final static void handleRaidRankingsLookupReply(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
-        pm var3 = null;
+        RaidRankingsRequest var3 = null;
         int var4 = 0;
         int var5 = 0;
         int var6_int = 0;
@@ -244,10 +244,10 @@ final class GlowingOrbAnimation {
           if (param0 != 19664) {
             field_k = -97;
           }
-          var3 = (pm) (li.field_a.beginBackward(param0 ^ -4796));
+          var3 = (RaidRankingsRequest) (li.field_a.beginBackward(param0 ^ -4796));
           while (var3 != null) {
             if (var3.field_j != var2) {
-              var3 = (pm) (li.field_a.nextBackward(4));
+              var3 = (RaidRankingsRequest) (li.field_a.nextBackward(4));
               continue;
             }
             break;
@@ -258,18 +258,18 @@ final class GlowingOrbAnimation {
           }
           var4 = var15.readUnsignedByte(true);
           if (var4 != 0) {
-            ah.field_c[0] = CrossfadingMidiPcmStream.field_u;
+            StartupRenderingSupport.field_c[0] = CrossfadingMidiPcmStream.field_u;
             var5 = var3.field_i;
             for (var6_int = 1; var4 > var6_int; var6_int++) {
-              ah.field_c[var6_int] = var13.readString(-108);
+              StartupRenderingSupport.field_c[var6_int] = var13.readString(-108);
             }
             MusicPatchPcmStream.a(param0 + 12087, var5, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               IntrusiveDequeCursor.readPackedScoreRow(var15, (byte) 123);
               if (var6_intLifetime1 != 0) {
-                RaidEncounterDialog.a(var6_intLifetime1, (byte) -59, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, TextTemplateVariables.field_g, SectorCacheStore.field_e);
+                RaidEncounterDialog.recordRankingsRow(var6_intLifetime1, (byte) -59, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, TextTemplateVariables.field_g, SectorCacheStore.field_e);
               } else {
-                RaidEncounterDialog.a(var6_intLifetime1, (byte) -66, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, TextTemplateVariables.field_g, SectorCacheStore.field_e);
+                RaidEncounterDialog.recordRankingsRow(var6_intLifetime1, (byte) -66, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, TextTemplateVariables.field_g, SectorCacheStore.field_e);
               }
             }
             ProgressLookupRequest.a(var5, 0);
@@ -280,12 +280,12 @@ final class GlowingOrbAnimation {
             var10 = 0;
             while (var8 > var9) {
               var11 = WhirlpoolHasher.field_k[var9];
-              var6[0][var10] = ah.field_c[var11];
+              var6[0][var10] = StartupRenderingSupport.field_c[var11];
               var19[0][var10 * 4] = SavedRasterState.field_t[var11];
               var19[0][1 + var10 * 4] = mf.field_d[var11];
               var19[0][2 + var10 * 4] = IntrusiveNodeHashTable.field_m[var11];
               var19[0][4 * var10 + 3] = CrossfadingMidiPcmStream.field_w[var11];
-              if (SpriteAnimation.matchesLocalDisplayName(true, ah.field_c[var11]) &&
+              if (SpriteAnimation.matchesLocalDisplayName(true, StartupRenderingSupport.field_c[var11]) &&
                 IntrusiveNodeHashTable.field_m[var11] + mf.field_d[var11] + CrossfadingMidiPcmStream.field_w[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
@@ -298,12 +298,12 @@ final class GlowingOrbAnimation {
             var10Lifetime1 = var14;
             while (var9Lifetime1 < var8) {
               var11Lifetime1 = WhirlpoolHasher.field_k[var9Lifetime1 + var5];
-              var6[1][var14] = ah.field_c[var11Lifetime1];
+              var6[1][var14] = StartupRenderingSupport.field_c[var11Lifetime1];
               var19[1][var14 * 4] = SavedRasterState.field_t[var11Lifetime1];
               var19[1][4 * var14 + 1] = mf.field_d[var11Lifetime1];
               var19[1][4 * var14 + 2] = IntrusiveNodeHashTable.field_m[var11Lifetime1];
               var19[1][var14 * 4 + 3] = CrossfadingMidiPcmStream.field_w[var11Lifetime1];
-              if (SpriteAnimation.matchesLocalDisplayName(true, ah.field_c[var11Lifetime1]) &&
+              if (SpriteAnimation.matchesLocalDisplayName(true, StartupRenderingSupport.field_c[var11Lifetime1]) &&
                 CrossfadingMidiPcmStream.field_w[var11Lifetime1] + IntrusiveNodeHashTable.field_m[var11Lifetime1] + mf.field_d[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
