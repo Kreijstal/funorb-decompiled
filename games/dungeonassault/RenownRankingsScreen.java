@@ -21,7 +21,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         int var3Lifetime1;
         var5 = DungeonAssault.field_K;
         super.renderScreen(param0);
-        this.field_e.b(0, 0);
+        this.field_e.drawOpaque(0, 0);
         SoftwareRasterizer.setClip(41, 48, 599, 416);
         for (var2 = 41; var2 < 599; var2 = var2 + df.field_c.field_E) {
           df.field_c.drawOpaque(var2, 48);
@@ -34,8 +34,8 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           var8.drawWidgetBackgroundAtOrigin(126);
           var8 = (DungeonWidget) (this.field_p.nextBackward(4));
         }
-        oe.field_m.h(24, 383);
-        oe.field_m.j(560, 383);
+        oe.field_m.draw(24, 383);
+        oe.field_m.drawFlippedHorizontal(560, 383);
         if (null != this.field_b) {
           this.field_b.renderDialogBackgroundBuffer((byte) -126);
         }
@@ -127,7 +127,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
     final void initializeScreen(boolean param0) {
         int var3 = DungeonAssault.field_K;
         super.initializeScreen(param0);
-        jh.a(this.field_e);
+        NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
         AwtRasterBuffer.a(0, 640, 0, (byte) 64);
         AwtRasterBuffer.a(0, 640, 40, (byte) 75);
         ArchiveRequest.a(432, true, 33, 114, 48);
@@ -136,7 +136,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         ArchiveRequest.a(32, true, 468, 107, 8);
         ByteStorage.a(41, (byte) 63, 558, 416, true);
         this.a(40, 70, 117);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         DungeonLoginDialog.a((byte) 121, CipherPacketBuffer.field_u);
         ao.field_o = 0;
         if (fb.field_d == null) {
@@ -612,7 +612,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           var4 = -s.field_b[0] + s.field_b[4];
           var5 = ((BitmapFont) ((Object) var3)).field_E + ((BitmapFont) ((Object) var3)).field_H;
           var6 = new RgbSprite(var4, var5);
-          jh.a(var6);
+          NormalMappedRenderTargetStack.pushColorRenderTarget(var6);
           ((BitmapFont) ((Object) var3)).drawCentred(Integer.toString(param0.field_b + 1), -s.field_b[0] + (s.field_b[1] + s.field_b[0] >> 1), la.field_b.field_H, 12690143, -1);
           this.drawRankedPlayerNameWithIndicators(12690143, -s.field_b[0] + (s.field_b[2] + s.field_b[1] >> 1), 120, param0, -5 + s.field_b[2] - s.field_b[1], la.field_b.field_H);
           ((BitmapFont) ((Object) var3)).drawCentred(gh.a(param0.field_a, (byte) -117), -s.field_b[0] + (s.field_b[2] + s.field_b[3] >> 1), la.field_b.field_H, 12690143, -1);
@@ -636,7 +636,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           if (param1 <= 117) {
             return;
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           this.field_u = rb.a(8, var6, 12690143, (byte) -38);
           this.field_v = rb.a(16, var6, 255, (byte) -74);
           return;

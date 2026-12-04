@@ -52,7 +52,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           field_Qb = (ResourceArchive) null;
           return super.advanceDialogAnimation((byte) -90);
         }
-        var2 = pi.pollAccountCreationResult((byte) 80);
+        var2 = WidgetStyle.pollAccountCreationResult((byte) 80);
         if (var2 != null) {
           this.showAccountCreationResult(var2, true, false);
         }

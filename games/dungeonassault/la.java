@@ -20,7 +20,7 @@ final class la {
 
     final static int a(byte param0) {
         int var1 = 66 / ((param0 + 40) / 60);
-        return -bf.field_b + d.field_e;
+        return -GlowingOrbAnimation.field_b + d.field_e;
     }
 
     final static int a(int param0, byte param1) {

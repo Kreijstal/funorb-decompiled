@@ -121,7 +121,7 @@ final class tf {
           this.field_f = param1;
           this.field_a = param0;
           this.field_h = param2;
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           this.field_i = this.field_a.stringWidth(this.field_f);
           this.field_d = this.field_a.field_H + this.field_a.field_E;
           var7 = new RgbSprite(this.field_i, this.field_d);
@@ -139,7 +139,7 @@ final class tf {
             }
           }
           this.field_c = HorizontalScrollbar.a((byte) -112, 4, var8);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

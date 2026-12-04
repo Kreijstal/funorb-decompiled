@@ -87,7 +87,7 @@ final class IntHashTable {
         int var5Lifetime1;
         var6 = DungeonAssault.field_K;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           if (im.field_e == null) {
             im.field_e = new RgbSprite(394, 296);
             im.field_e.field_A = -8;
@@ -123,7 +123,7 @@ final class IntHashTable {
           if (param0 != 8) {
             return;
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -198,37 +198,37 @@ final class IntHashTable {
         u.field_T[7] = BufferedRandomAccessFile.a(false, 256, "08-defend your hoard");
         u.field_T[8] = BufferedRandomAccessFile.a(false, 256, "09-become the dragon king");
         ScrollableWidgetContainer.a("goblin_defeat", 139, 1, 31353, "goblin_runt_reveal", 136);
-        bf.a(256, 2, 256, -18228, "saurus");
+        GlowingOrbAnimation.loadRoomAnimationSet(256, 2, 256, -18228, "saurus");
         ScrollableWidgetContainer.a("goblin_defeat", 139, 3, 31353, "goblin_cleaver_reveal", 125);
-        bf.a(197, 4, 170, -18228, "ork");
+        GlowingOrbAnimation.loadRoomAnimationSet(197, 4, 170, -18228, "ork");
         to.a(119, -116, 136, 140, "witch", 5);
-        bf.a(125, 6, 115, -18228, "beastman");
+        GlowingOrbAnimation.loadRoomAnimationSet(125, 6, 115, -18228, "beastman");
         ByteArrayPoolSupport.a(256, "saurus_defeat", 7, 256, 124, 256, "saurus_reveal", "saurus_reveal");
-        bf.a(146, 8, 197, -18228, "mercenary_knight");
+        GlowingOrbAnimation.loadRoomAnimationSet(146, 8, 197, -18228, "mercenary_knight");
         to.a(150, -78, 150, 146, "priest", param0);
-        bf.a(170, 10, 197, -18228, "ork");
+        GlowingOrbAnimation.loadRoomAnimationSet(170, 10, 197, -18228, "ork");
         ByteArrayPoolSupport.a(140, "goblin_defeat", 11, 139, 126, 138, "goblin_scout_special", "goblin_scout_reveal");
         to.a(120, param0 ^ -117, 120, 159, "necromancer", 12);
-        bf.a(200, 13, 200, -18228, "ogre");
+        GlowingOrbAnimation.loadRoomAnimationSet(200, 13, 200, -18228, "ogre");
         to.a(138, -110, 214, 134, "enchantress", 14);
-        bf.a(256, 15, 256, -18228, "saurus");
+        GlowingOrbAnimation.loadRoomAnimationSet(256, 15, 256, -18228, "saurus");
         ScrollableWidgetContainer.a("ork_defeat", 197, 16, 31353, "ork_reveal", 170);
         ByteArrayPoolSupport.a(165, "troll_defeat", 17, 149, 127, 165, "troll_reveal", "troll_reveal");
         to.a(160, param0 ^ -119, 134, 130, "northman_ranger", 18);
         to.a(100, -120, 146, 134, "dwarf_renegade", 19);
-        bf.a(139, 20, 200, -18228, "thief");
-        bf.a(171, 21, 156, -18228, "zealot");
-        bf.a(156, 22, 125, param0 - 18237, "darkelf_assassin");
-        bf.a(138, 23, 148, -18228, "baerserker");
-        bf.a(200, 24, 200, -18228, "ogre");
-        bf.a(200, 25, 155, -18228, "spy");
+        GlowingOrbAnimation.loadRoomAnimationSet(139, 20, 200, -18228, "thief");
+        GlowingOrbAnimation.loadRoomAnimationSet(171, 21, 156, -18228, "zealot");
+        GlowingOrbAnimation.loadRoomAnimationSet(156, 22, 125, param0 - 18237, "darkelf_assassin");
+        GlowingOrbAnimation.loadRoomAnimationSet(138, 23, 148, -18228, "baerserker");
+        GlowingOrbAnimation.loadRoomAnimationSet(200, 24, 200, -18228, "ogre");
+        GlowingOrbAnimation.loadRoomAnimationSet(200, 25, 155, -18228, "spy");
         to.a(138, -93, 137, 135, "shapeshifter", 26);
-        bf.a(150, 27, 164, param0 - 18237, "black_knight");
-        bf.a(186, 28, 196, param0 ^ -18235, "minotaur");
+        GlowingOrbAnimation.loadRoomAnimationSet(150, 27, 164, param0 - 18237, "black_knight");
+        GlowingOrbAnimation.loadRoomAnimationSet(186, 28, 196, param0 ^ -18235, "minotaur");
         to.a(119, -126, 136, 140, "warlock", 29);
-        bf.a(172, 30, 173, param0 - 18237, "death_knight");
-        bf.a(147, 31, 200, -18228, "chaos_champion");
-        bf.a(74, 33, 73, -18228, "daemonette");
+        GlowingOrbAnimation.loadRoomAnimationSet(172, 30, 173, param0 - 18237, "death_knight");
+        GlowingOrbAnimation.loadRoomAnimationSet(147, 31, 200, -18228, "chaos_champion");
+        GlowingOrbAnimation.loadRoomAnimationSet(74, 33, 73, -18228, "daemonette");
         to.a(190, -99, 198, 197, "dryad", 34);
         DisplayMode.a(90, 15, 100, "giant_rats", -1);
         DisplayMode.a(125, 16, 76, "rot_worms", -1);

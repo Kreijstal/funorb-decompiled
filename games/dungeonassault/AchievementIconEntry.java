@@ -125,7 +125,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                               stackIn_67_0 = (!ve.a(false)) ? 0 : 12;
                                               DungeonImageButton.a(stackIn_67_0, 0, -3, false);
                                             } else {
-                                              bf.field_f[Bzip2State.field_z].field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(ub.field_k.toUpperCase(), ub.field_r, uo.field_e.toUpperCase(), RaiderSelectionWidget.field_X, 0));
+                                              GlowingOrbAnimation.field_f[Bzip2State.field_z].field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(ub.field_k.toUpperCase(), ub.field_r, uo.field_e.toUpperCase(), RaiderSelectionWidget.field_X, 0));
                                             }
                                           }
                                         }

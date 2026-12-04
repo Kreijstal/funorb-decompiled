@@ -10,7 +10,7 @@ final class SpriteAnimationPlayer {
     int field_e;
     private int field_a;
     private int field_b;
-    static bf[] field_l;
+    static GlowingOrbAnimation[] field_l;
     private int field_h;
     private eh field_g;
     eh field_n;

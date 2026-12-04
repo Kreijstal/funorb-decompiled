@@ -83,7 +83,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, NormalMappedSprite param4) {
+    private final void drawLitSpriteAndNormals(int param0, int param1, int param2, int param3, NormalMappedSprite param4) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -93,8 +93,8 @@ final class IsometricDungeonViewport implements DungeonViewport {
           if (param1 <= 2) {
             return;
           }
-          this.a(param4.field_a, -32, param3, param2, param0);
-          param4.d(param2, param0);
+          this.drawRoomSpriteWithLighting(param4.field_a, -32, param3, param2, param0);
+          param4.drawNormalMap(param2, param0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -138,7 +138,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         try {
           var2_int = 0;
           if (param0 != -30876) {
-            discarded$0 = this.a(false, 55);
+            discarded$0 = this.getRoomDoorMask(false, 55);
           }
           while (true) {
             stackIn_5_0 = var2_int;
@@ -298,7 +298,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final int a(boolean param0, int param1) {
+    private final int getRoomDoorMask(boolean param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int stackIn_28_0 = 0;
@@ -333,7 +333,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearViewportStaticReferences(int param0) {
         field_j = null;
         field_p = null;
         if (param0 < 53) {
@@ -347,7 +347,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    private final void drawDungeonEntitySprite(int param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         RgbSprite var7 = null;
         RuntimeException var7_ref = null;
@@ -389,7 +389,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final void b(int param0, int param1, int param2, int param3, int param4) {
+    private final void drawDungeonRoomSilhouette(int param0, int param1, int param2, int param3, int param4) {
         RuntimeException runtimeException = null;
         int var6_int = 0;
         int var7 = 0;
@@ -435,7 +435,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         int var7Lifetime1;
         var8 = DungeonAssault.field_K;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           if (null == this.field_c) {
             this.field_c = new RgbSprite(448, 356);
             this.field_f = new RgbSprite(480, 388);
@@ -471,7 +471,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                     var5 != 48) {
                     ri.field_d[4].drawSilhouette(32 + var3, var4, var7);
                   }
-                  this.b(var4, var5, -75, var7, var3);
+                  this.drawDungeonRoomSilhouette(var4, var5, -75, var7, var3);
                   var5 += 8;
                   var6++;
                   var3 += 64;
@@ -503,7 +503,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                     }
                     ri.field_d[5].drawSilhouette(var3Lifetime1, var4Lifetime1, var7Lifetime1);
                     ri.field_d[4].drawSilhouette(var3Lifetime1 + 32, var4Lifetime1, var7Lifetime1);
-                    this.b(var4Lifetime1, var5Lifetime1, 115, var7Lifetime1, var3Lifetime1);
+                    this.drawDungeonRoomSilhouette(var4Lifetime1, var5Lifetime1, 115, var7Lifetime1, var3Lifetime1);
                     if (var6Lifetime1 == 0 &&
                       var5Lifetime1 != 0 &&
                       var5Lifetime1 != 42) {
@@ -532,7 +532,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
               this.field_c.drawSilhouette(16, 16, 16744448);
               SoftwareRasterizer.blurRectangle(8, 8, 0, 0, this.field_f.field_y, this.field_f.field_v);
               this.field_c.drawSilhouette(16, 16, 0);
-              jh.b();
+              NormalMappedRenderTargetStack.restoreRenderTarget();
               return;
             }
           }
@@ -593,7 +593,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           var3_int = param0 % 7;
           var4 = param0 / 7;
           if (param1 != -15390) {
-            this.a(-20, -18, 83, -99, 20, -65);
+            this.drawDungeonEntitySprite(-20, -18, 83, -99, 20, -65);
           }
           stackIn_4_0 = new ScreenPoint(-192 + (32 * (var3_int + var4) + this.field_q), 168 + (24 * (var4 - var3_int) + this.field_l));
           return stackIn_4_0;
@@ -604,7 +604,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final void a(RgbSprite param0, int param1, int param2, int param3, int param4) {
+    private final void drawRoomSpriteWithLighting(RgbSprite param0, int param1, int param2, int param3, int param4) {
         boolean stackIn_18_0 = false;
         int stackIn_25_0 = 0;
         int stackIn_41_0 = 0;
@@ -649,7 +649,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         var19 = DungeonAssault.field_K;
         try {
           if (param1 != -32) {
-            this.b(-31, -114, 86, -38, -41);
+            this.drawDungeonRoomSilhouette(-31, -114, 86, -38, -41);
           }
           boolean decompiledFrameRemainder0 = true;
           if (null == this.field_h) {
@@ -687,7 +687,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                     stackIn_18_0 = stackOut_17_0;
                     if (var19 == 0) {
                       if (stackIn_18_0) {
-                        var15 = this.a((byte) -103, var14);
+                        var15 = this.getFlickeringRoomLightIntensity((byte) -103, var14);
                         var16 = ArchiveSourceManager.field_d[this.field_a[var14]];
                         var6_int = var6_int + (192 + ((16711680 & var16) >> 18)) * var15 / 255;
                         var7 = var7 + (192 + (var16 >> 10 & 63)) * var15 / 255;
@@ -716,7 +716,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
               }
             }
             if (decompiledFrameRemainder0) {
-              var9Lifetime1 = this.a((byte) -72, param2);
+              var9Lifetime1 = this.getFlickeringRoomLightIntensity((byte) -72, param2);
               var10Lifetime2 = ArchiveSourceManager.field_d[this.field_a[param2]];
               var8 = (192 + ((255 & var10Lifetime2) >> 2)) * var9Lifetime1 / 255;
               var6_int = (192 + ((var10Lifetime2 & 16711680) >> 18)) * var9Lifetime1 / 255;
@@ -794,7 +794,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           if (this.field_d == null) {
             this.field_d = new RgbSprite(64, 68);
             this.field_b = new RgbSprite(96, 100);
@@ -807,16 +807,16 @@ final class IsometricDungeonViewport implements DungeonViewport {
           var5 = 0;
           ri.field_d[5].drawSilhouette(var4_int, var5, 16777215);
           ri.field_d[4].drawSilhouette(var4_int + 32, var5, 16777215);
-          this.b(var5, param2, -127, 16777215, var4_int);
+          this.drawDungeonRoomSilhouette(var5, param2, -127, 16777215, var4_int);
           this.field_b.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           this.field_d.drawSilhouette(16, 16, param1);
           SoftwareRasterizer.blurRectangle(16, 16, 0, 0, this.field_b.field_y, this.field_b.field_v);
           this.field_d.drawSilhouette(16, 16, 0);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           this.field_t = 80;
           if (param0 != -9398) {
-            this.a(-70, -121, 96, 85, 77);
+            this.createRoomLight(-70, -121, 96, 85, 77);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -826,7 +826,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final void a(byte param0, int param1, int param2, int param3) {
+    private final void drawRaidPartyInRoom(byte param0, int param1, int param2, int param3) {
         int incrementValue$0 = 0;
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
@@ -856,23 +856,23 @@ final class IsometricDungeonViewport implements DungeonViewport {
                 case 0:
                   return;
                 case 3:
-                  this.a(param1 + 20, 256, 128, var6[0].field_c, param2, param3 + 37);
-                  this.a(44 + param1, 256, 128, var6[1].field_c, param2, param3 + 37);
-                  this.a(param1 + 32, 256, 128, var6[2].field_c, param2, 48 + param3);
+                  this.drawDungeonEntitySprite(param1 + 20, 256, 128, var6[0].field_c, param2, param3 + 37);
+                  this.drawDungeonEntitySprite(44 + param1, 256, 128, var6[1].field_c, param2, param3 + 37);
+                  this.drawDungeonEntitySprite(param1 + 32, 256, 128, var6[2].field_c, param2, 48 + param3);
                   if (var8 == 0) {
                     break scanLoop1;
                   }
                 default:
-                  this.a(param1 + 32, 256, 96, var6[0].field_c, param2, 31 + param3);
-                  this.a(param1 + 16, 256, 96, var6[1].field_c, param2, param3 + 41);
-                  this.a(48 + param1, 256, 96, var6[2].field_c, param2, 41 + param3);
-                  this.a(32 + param1, 256, 96, var6[3].field_c, param2, 51 + param3);
+                  this.drawDungeonEntitySprite(param1 + 32, 256, 96, var6[0].field_c, param2, 31 + param3);
+                  this.drawDungeonEntitySprite(param1 + 16, 256, 96, var6[1].field_c, param2, param3 + 41);
+                  this.drawDungeonEntitySprite(48 + param1, 256, 96, var6[2].field_c, param2, 41 + param3);
+                  this.drawDungeonEntitySprite(32 + param1, 256, 96, var6[3].field_c, param2, 51 + param3);
                   if (var8 == 0) {
                     break scanLoop1;
                   }
                 case 2:
-                  this.a(22 + param1, 256, 144, var6[0].field_c, param2, 45 + param3);
-                  this.a(42 + param1, 256, 144, var6[1].field_c, param2, param3 + 45);
+                  this.drawDungeonEntitySprite(22 + param1, 256, 144, var6[0].field_c, param2, 45 + param3);
+                  this.drawDungeonEntitySprite(42 + param1, 256, 144, var6[1].field_c, param2, param3 + 45);
                   if (var8 == 0) {
                     break scanLoop1;
                   }
@@ -881,7 +881,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                   break;
               }
             }
-            this.a(param1 + 32, 256, 192, var6[0].field_c, param2, param3 + 45);
+            this.drawDungeonEntitySprite(param1 + 32, 256, 192, var6[0].field_c, param2, param3 + 45);
             break;
           }
           var7 = -60 % ((param0 + 54) / 39);
@@ -893,7 +893,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3) {
+    private final void drawIsometricDungeonRoom(int param0, int param1, int param2, int param3) {
         RuntimeException decompiledCaughtException = null;
         int var5_int = 0;
         RuntimeException var5 = null;
@@ -937,26 +937,26 @@ final class IsometricDungeonViewport implements DungeonViewport {
           }
           if (var6 == 0 &&
             param2 != 24) {
-            this.a(i.field_r[0], -32, param2, param0, param1 + 1);
+            this.drawRoomSpriteWithLighting(i.field_r[0], -32, param2, param0, param1 + 1);
             if (param2 > 6) {
               var7_int = param2 - 7;
               if (this.field_h.field_p.isBitSet(var7_int, (byte) 110) &&
                 this.field_i.isBitSet(var7_int + 42, (byte) 78)) {
-                PacketBuffer.a(18 + param1, param0, (byte) -80, mf.field_b[0], (ArchiveSourceManager.field_d[this.field_a[var7_int]] >> 1 & 8355711) + 8421504, this.a((byte) -11, var7_int) >> 2);
+                PacketBuffer.a(18 + param1, param0, (byte) -80, mf.field_b[0], (ArchiveSourceManager.field_d[this.field_a[var7_int]] >> 1 & 8355711) + 8421504, this.getFlickeringRoomLightIntensity((byte) -11, var7_int) >> 2);
               }
             }
             if (param2 % 7 != 6) {
               var7_intLifetime2 = 1 + param2;
               if (this.field_h.field_p.isBitSet(var7_intLifetime2, (byte) 93) &&
                 this.field_i.isBitSet(param2 - param2 / 7, (byte) 121)) {
-                PacketBuffer.a(param1 + 18, param0, (byte) -90, mf.field_b[1], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime2]] >> 1), this.a((byte) -8, var7_intLifetime2) >> 2);
+                PacketBuffer.a(param1 + 18, param0, (byte) -90, mf.field_b[1], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime2]] >> 1), this.getFlickeringRoomLightIntensity((byte) -8, var7_intLifetime2) >> 2);
               }
             }
             if (param2 < 42) {
               var7_intLifetime3 = 7 + param2;
               if (this.field_h.field_p.isBitSet(var7_intLifetime3, (byte) 104) &&
                 this.field_i.isBitSet(param2 + 42, (byte) 97)) {
-                PacketBuffer.a(param1 + 18, param0, (byte) -128, mf.field_b[2], (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime3]] >> 1) + 8421504, this.a((byte) -67, var7_intLifetime3) >> 2);
+                PacketBuffer.a(param1 + 18, param0, (byte) -128, mf.field_b[2], (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime3]] >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -67, var7_intLifetime3) >> 2);
               }
             }
             if (0 == param2 % 7) {
@@ -965,7 +965,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
             var7_intLifetime4 = -1 + param2;
             if (this.field_h.field_p.isBitSet(var7_intLifetime4, (byte) 114) &&
               this.field_i.isBitSet(var7_intLifetime4 - var7_intLifetime4 / 7, (byte) 101)) {
-              PacketBuffer.a(18 + param1, param0, (byte) -105, mf.field_b[3], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime4]] & 16711422) >> 1) + 8421504, this.a((byte) -36, var7_intLifetime4) >> 2);
+              PacketBuffer.a(18 + param1, param0, (byte) -105, mf.field_b[3], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime4]] & 16711422) >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -36, var7_intLifetime4) >> 2);
             }
             if (var10 == 0) {
               return;
@@ -986,12 +986,12 @@ final class IsometricDungeonViewport implements DungeonViewport {
             (var6 != 0 ||
             var10 != 0)) {
             if (var5_int == 0) {
-              var7_intLifetime1Lifetime1 = this.a(false, param2);
-              this.a(mc.field_w[var7_intLifetime1Lifetime1], -32, param2, param0, param1 - 7);
+              var7_intLifetime1Lifetime1 = this.getRoomDoorMask(false, param2);
+              this.drawRoomSpriteWithLighting(mc.field_w[var7_intLifetime1Lifetime1], -32, param2, param0, param1 - 7);
             }
             if (var5_int != 0 ||
               var10 != 0) {
-              this.a(i.field_r[var5_int], -32, param2, param0, param1 + 1);
+              this.drawRoomSpriteWithLighting(i.field_r[var5_int], -32, param2, param0, param1 + 1);
               if (gh.field_i[var5_int].field_g == 2 && (this.field_h == null ||
                 !this.field_h.field_j.isBitSet(param2, (byte) 101))) {
                 var7_ref = AccountCreationResultPanel.a((byte) -70, var5_int);
@@ -1048,35 +1048,35 @@ final class IsometricDungeonViewport implements DungeonViewport {
                 var7_intLifetime1Lifetime1 = -7 + param2;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 106) &&
                   this.field_i.isBitSet(var7_intLifetime1Lifetime1 + 42, (byte) 86)) {
-                  PacketBuffer.a(18 + param1, param0, (byte) -111, mf.field_b[0], 8421504 + ((16711422 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]]) >> 1), this.a((byte) -39, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.a(18 + param1, param0, (byte) -111, mf.field_b[0], 8421504 + ((16711422 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]]) >> 1), this.getFlickeringRoomLightIntensity((byte) -39, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
               if (param2 % 7 != 6) {
                 var7_intLifetime1Lifetime1 = param2 + 1;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 110) &&
                   this.field_i.isBitSet(-(param2 / 7) + param2, (byte) 92)) {
-                  PacketBuffer.a(param1 + 18, param0, (byte) -82, mf.field_b[1], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1) + 8421504, this.a((byte) -57, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.a(param1 + 18, param0, (byte) -82, mf.field_b[1], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -57, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
               if (param2 < 42) {
                 var7_intLifetime1Lifetime1 = 7 + param2;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 93) &&
                   this.field_i.isBitSet(param2 + 42, (byte) 92)) {
-                  PacketBuffer.a(param1 + 18, param0, (byte) -111, mf.field_b[2], 8421504 + ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1), this.a((byte) -56, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.a(param1 + 18, param0, (byte) -111, mf.field_b[2], 8421504 + ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1), this.getFlickeringRoomLightIntensity((byte) -56, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
               if (param2 % 7 != 0) {
                 var7_intLifetime1Lifetime1 = param2 - 1;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 69) &&
                   this.field_i.isBitSet(var7_intLifetime1Lifetime1 - var7_intLifetime1Lifetime1 / 7, (byte) 67)) {
-                  PacketBuffer.a(18 + param1, param0, (byte) -104, mf.field_b[3], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] >> 1), this.a((byte) -52, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.a(18 + param1, param0, (byte) -104, mf.field_b[3], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] >> 1), this.getFlickeringRoomLightIntensity((byte) -52, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
             }
           }
           if (this.field_h != null) {
             if (this.field_h.field_q == param2) {
-              this.a((byte) 56, param0, 256, param1);
+              this.drawRaidPartyInRoom((byte) 56, param0, 256, param1);
               if (var10 == 0) {
                 return;
               }
@@ -1087,7 +1087,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
               if (null != var7_refLifetime1) {
                 var7_refLifetime1.drawWithOpacity((64 - var7_refLifetime1.field_y >> 1) + param0, -var7_refLifetime1.field_v + param1 + 45, 80);
               }
-              this.a((byte) -107, param0, 80, param1);
+              this.drawRaidPartyInRoom((byte) -107, param0, 80, param1);
             }
           }
           return;
@@ -1118,7 +1118,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           this.prepareTileEffectSprites(15122, 6);
           this.prepareTileEffectSprites(15122, 42);
           this.prepareTileEffectSprites(15122, 48);
-          this.c((byte) 125);
+          this.refreshRevealedRoomLights((byte) 125);
           this.rebuildDungeonRaster(-20827);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -1146,7 +1146,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, int param4) {
+    private final void createRoomLight(int param0, int param1, int param2, int param3, int param4) {
         int var6_int = 0;
         int var7 = 0;
         try {
@@ -1248,7 +1248,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                 if (var6 == 0) {
                   if (var5 != 0 &&
                     var5 != 6) {
-                    this.a(var4, 9, var3, var5, ua.field_b[5]);
+                    this.drawLitSpriteAndNormals(var4, 9, var3, var5, ua.field_b[5]);
                   }
                 } else {
                   var8 = -7 + var5;
@@ -1279,12 +1279,12 @@ final class IsometricDungeonViewport implements DungeonViewport {
                       var10 = stackIn_68_0;
                     }
                   }
-                  this.a(var4, param0 ^ -31, var3, var5, ua.field_b[var10]);
+                  this.drawLitSpriteAndNormals(var4, param0 ^ -31, var3, var5, ua.field_b[var10]);
                 }
                 if (~var2_int == ~var6) {
                   if (var5 != 6 &&
                     var5 != 48) {
-                    this.a(var4, 121, 32 + var3, var5, ua.field_b[4]);
+                    this.drawLitSpriteAndNormals(var4, 121, 32 + var3, var5, ua.field_b[4]);
                   }
                 } else {
                   var8Lifetime2 = var5 + 1;
@@ -1315,9 +1315,9 @@ final class IsometricDungeonViewport implements DungeonViewport {
                       var10Lifetime2 = stackIn_113_0;
                     }
                   }
-                  this.a(var4, param0 + 85, 32 + var3, var5, ua.field_b[var10Lifetime2]);
+                  this.drawLitSpriteAndNormals(var4, param0 + 85, 32 + var3, var5, ua.field_b[var10Lifetime2]);
                 }
-                this.a(var3, var4, var5, -25);
+                this.drawIsometricDungeonRoom(var3, var4, var5, -25);
                 var6++;
                 var3 += 64;
                 var5 += 8;
@@ -1374,7 +1374,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                 }
               }
               var8Lifetime1Lifetime1 = var5Lifetime1 + 1;
-              this.a(var4Lifetime1, 5, var3Lifetime1, var5Lifetime1, ua.field_b[var10Lifetime1]);
+              this.drawLitSpriteAndNormals(var4Lifetime1, 5, var3Lifetime1, var5Lifetime1, ua.field_b[var10Lifetime1]);
               var10Lifetime1Lifetime1 = 4;
               if (var7Lifetime1 == 0 &&
                 !this.field_h.field_p.isBitSet(var8Lifetime1Lifetime1, (byte) 95)) {
@@ -1402,17 +1402,17 @@ final class IsometricDungeonViewport implements DungeonViewport {
                   var10Lifetime1Lifetime1 = stackIn_199_0;
                 }
               }
-              this.a(var4Lifetime1, 115, var3Lifetime1 + 32, var5Lifetime1, ua.field_b[var10Lifetime1Lifetime1]);
-              this.a(var3Lifetime1, var4Lifetime1, var5Lifetime1, -25);
+              this.drawLitSpriteAndNormals(var4Lifetime1, 115, var3Lifetime1 + 32, var5Lifetime1, ua.field_b[var10Lifetime1Lifetime1]);
+              this.drawIsometricDungeonRoom(var3Lifetime1, var4Lifetime1, var5Lifetime1, -25);
               if (var6Lifetime1 == 0 &&
                 var5Lifetime1 != 0 &&
                 42 != var5Lifetime1) {
-                ua.field_b[4].h(var3Lifetime1, var4Lifetime1 + 24);
+                ua.field_b[4].draw(var3Lifetime1, var4Lifetime1 + 24);
               }
               if (~var6Lifetime1 == ~(12 - var2_int) &&
                 var5Lifetime1 != 42 &&
                 var5Lifetime1 != 48) {
-                ua.field_b[5].h(32 + var3Lifetime1, var4Lifetime1 + 24);
+                ua.field_b[5].draw(32 + var3Lifetime1, var4Lifetime1 + 24);
               }
               var3Lifetime1 += 64;
               var6Lifetime1++;
@@ -1506,22 +1506,22 @@ final class IsometricDungeonViewport implements DungeonViewport {
               if (~var9 == ~(-(param1 / 7) + (param1 - 1))) {
                 incrementValue$2 = var6Lifetime1;
                 var6Lifetime1++;
-                this.a(incrementValue$2, param1, param0 - 15007, var5, 6);
+                this.createRoomLight(incrementValue$2, param1, param0 - 15007, var5, 6);
               }
               if (~var9 == ~(param1 - param1 / 7)) {
                 incrementValue$3 = var6Lifetime1;
                 var6Lifetime1++;
-                this.a(incrementValue$3, param1, 98, var5, 3);
+                this.createRoomLight(incrementValue$3, param1, 98, var5, 3);
               }
               if (~(param1 + 35) == ~var9) {
                 incrementValue$4 = var6Lifetime1;
                 var6Lifetime1++;
-                this.a(incrementValue$4, param1, param0 - 15007, var5, 1);
+                this.createRoomLight(incrementValue$4, param1, param0 - 15007, var5, 1);
               }
               if (var9 == param1 + 42) {
                 incrementValue$5 = var6Lifetime1;
                 var6Lifetime1++;
-                this.a(incrementValue$5, param1, 100, var5, 4);
+                this.createRoomLight(incrementValue$5, param1, 100, var5, 4);
               }
             }
             var8++;
@@ -1534,7 +1534,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final void c(byte param0) {
+    private final void refreshRevealedRoomLights(byte param0) {
         RuntimeException runtimeException = null;
         int var2_int = 0;
         int var3 = 0;
@@ -1576,7 +1576,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final int a(byte param0, int param1) {
+    private final int getFlickeringRoomLightIntensity(byte param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -1645,7 +1645,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
           this.field_k = param1.field_k;
           this.field_s = -1;
           this.field_i = this.field_h.field_v;
-          this.c((byte) 126);
+          this.refreshRevealedRoomLights((byte) 126);
           this.rebuildDungeonRaster(-20827);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

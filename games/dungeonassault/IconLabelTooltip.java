@@ -26,7 +26,7 @@ final class IconLabelTooltip extends DungeonTooltip {
         if (param0 < 18) {
           this.field_d = (StatusEffectIndicator) null;
         } else {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var2 = 4 + this.field_d.field_c.field_y + la.field_b.stringWidth(this.field_d.field_b);
           var3 = la.field_b.field_H + la.field_b.field_E;
           if (this.field_d.field_c.field_v > var3) {
@@ -36,10 +36,10 @@ final class IconLabelTooltip extends DungeonTooltip {
           var5.bindAsRenderTarget();
           this.field_d.field_c.drawGrayModulated(0, la.field_b.field_H - this.field_d.field_c.field_v >> 1, this.field_d.field_a);
           la.field_b.drawString(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_d.field_b, (byte) -48), 4 + this.field_d.field_c.field_y, la.field_b.field_H, this.field_d.field_a, -1);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return var5;
         }
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         var2Lifetime1 = 4 + this.field_d.field_c.field_y + la.field_b.stringWidth(this.field_d.field_b);
         var3Lifetime1 = la.field_b.field_H + la.field_b.field_E;
         if (this.field_d.field_c.field_v > var3Lifetime1) {
@@ -49,7 +49,7 @@ final class IconLabelTooltip extends DungeonTooltip {
         var6.bindAsRenderTarget();
         this.field_d.field_c.drawGrayModulated(0, la.field_b.field_H - this.field_d.field_c.field_v >> 1, this.field_d.field_a);
         la.field_b.drawString(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_d.field_b, (byte) -48), 4 + this.field_d.field_c.field_y, la.field_b.field_H, this.field_d.field_a, -1);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         return var6;
     }
 

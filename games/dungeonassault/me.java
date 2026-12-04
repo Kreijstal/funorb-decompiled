@@ -81,9 +81,9 @@ final class me {
         int var5 = !gl.field_Lb ? 32 : 36;
         if (param0 == 32) {
           var6 = new RgbSprite(var5, var5);
-          jh.a(var6);
+          NormalMappedRenderTargetStack.pushColorRenderTarget(var6);
           SoftwareRasterizer.fillRectangle(param3, param2, -param3 - (param1 - var5), -param2 + (-param4 + var5), 16777215);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return var6;
         }
         return (RgbSprite) null;

@@ -62,13 +62,13 @@ final class AccountServiceResult {
             return (AccountServiceResult) (stackIn_5_0);
           }
           if (SpriteAnimationPlayer.field_d == SecondaryNodeDeque.field_b &&
-            param1.equals(bf.field_o)) {
+            param1.equals(GlowingOrbAnimation.field_o)) {
             SpriteAnimationPlayer.field_d = sp.field_e;
             stackIn_9_0 = DualLinkNode.field_p;
             return stackIn_9_0;
           }
           SpriteAnimationPlayer.field_d = DelegatingCanvas.field_f;
-          bf.field_o = param1;
+          GlowingOrbAnimation.field_o = param1;
           DualLinkNode.field_p = null;
           stackIn_11_0 = null;
           return (AccountServiceResult) (stackIn_11_0);

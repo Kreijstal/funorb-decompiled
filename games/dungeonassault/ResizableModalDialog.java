@@ -155,14 +155,14 @@ abstract class ResizableModalDialog extends ModalDialog {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var2 = new RgbSprite(param0.field_y, param0.field_v);
           var3 = new RgbSprite(param0.field_y, param0.field_v);
           var2.bindAsRenderTarget();
           param0.drawSilhouette(0, 0, 16744448);
           var3.bindAsRenderTarget();
           param0.drawSilhouette(0, 0, 8421504);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           var4 = rb.a(8, var2, 255, (byte) -116);
           if (param1 <= 4) {
             field_hb = (ad) null;

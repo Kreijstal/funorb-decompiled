@@ -40,7 +40,7 @@ final class MusicPatchEnvelope {
           if (param0 > -74) {
             field_g = (FullscreenNoticeType) null;
           }
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           if (im.field_e == null) {
             im.field_e = new RgbSprite(268, 268);
             im.field_e.field_w = -8;
@@ -56,7 +56,7 @@ final class MusicPatchEnvelope {
             }
           }
           SoftwareRasterizer.blurRectangle(2, 2, 0, 0, im.field_e.field_y, im.field_e.field_v);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "of.B(" + param0 + ')');
         }

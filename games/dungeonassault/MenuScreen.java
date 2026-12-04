@@ -37,7 +37,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         } else {
           SoftwareRasterizer.drawRectangleOutline(var4 - 4, var6 - 6, var5 + (-var4 + 8), var7 + 8, 0);
           MenuScreen.b(var4, -2 + var6, var5 - var4, var7, 8421504, 128, 128);
-          rp.a(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, -2 + var6);
+          rp.drawBeveledPanelBorder(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, -2 + var6);
           MenuScreen.a(var4, var6 - 2, var5 - var4, var7, 224, 64, 3, 128);
         }
         if (var3 == 13 ||
@@ -157,8 +157,8 @@ final class MenuScreen extends DungeonAssaultScreen {
         if (this.field_b != null) {
           this.field_b.renderDialogBackgroundBuffer((byte) -61);
         }
-        oe.field_m.h(24, 383);
-        oe.field_m.j(560, 383);
+        oe.field_m.draw(24, 383);
+        oe.field_m.drawFlippedHorizontal(560, 383);
         if (!ib.a((byte) 40)) {
           MenuScreen.applyScreenLighting();
         }
@@ -342,7 +342,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         if (param0 > -91) {
           this.a((byte) 26, 60, true);
         }
-        this.field_e.b(0, 0);
+        this.field_e.drawOpaque(0, 0);
     }
 
     private final boolean d(int param0, int param1) {
@@ -358,12 +358,12 @@ final class MenuScreen extends DungeonAssaultScreen {
         int var5 = IntrusiveNode.field_c.stringWidth(var4);
         int var6 = IntrusiveNode.field_c.field_H + IntrusiveNode.field_c.field_E;
         RgbSprite var7 = new RgbSprite(var5, var6);
-        jh.a(var7);
+        NormalMappedRenderTargetStack.pushColorRenderTarget(var7);
         if (param0 != -125) {
           return;
         }
         IntrusiveNode.field_c.drawString(var4, 0, IntrusiveNode.field_c.field_H, 16760960, -1);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         this.field_A[param1] = rb.a(8, var7, 16760960, (byte) 105);
         this.field_s[param1] = rb.a(16, var7, 6307840, (byte) -124);
     }
@@ -407,7 +407,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var4 = new RgbSprite(param0.field_E >> 1, param0.field_G >> 1);
           var4.bindAsRenderTarget();
           param0.drawScaledSilhouette(param0.field_E >> 3, param0.field_G >> 3, param0.field_E >> 2, param0.field_G >> 2, 16777215);
@@ -417,7 +417,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           var4.addOutline(16777215);
           var4.bindAsRenderTarget();
           param0.drawScaledSilhouette(param0.field_E >> 3, param0.field_G >> 3, param0.field_E >> 2, param0.field_G >> 2, 0);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           stackIn_3_0 = var4;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -829,12 +829,12 @@ final class MenuScreen extends DungeonAssaultScreen {
           for (var3_int = 0; var3_int < 46; var3_int++) {
             IntroSequenceScreen.field_s[var3_int] = this.a(120, PacketBuffer.field_j[var3_int]);
           }
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var3 = new RgbSprite(64, 64);
           var3.bindAsRenderTarget();
           SoftwareRasterizer.drawCircleOutline(32, 31, 14, 16777215);
           IntroSequenceScreen.field_s[46] = var3;
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           stackIn_18_0 = (9 != this.field_B) ? 0 : 1;
           var4 = stackIn_18_0;
           if (var4 != 0) {
@@ -913,9 +913,9 @@ final class MenuScreen extends DungeonAssaultScreen {
         this.field_s = new RgbSprite[this.field_x.field_i];
         this.field_u = new tf[this.field_x.field_i];
         this.field_A = new RgbSprite[this.field_x.field_i];
-        jh.a(this.field_e);
+        NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
         stackIn_67_0 = (mn.field_b != 8) && (9 != mn.field_b);
-        bf.a(stackIn_67_0, -128);
+        GlowingOrbAnimation.drawDecoratedInterfaceFrame(stackIn_67_0, -128);
         SoftwareRasterizer.saveClip(kd.field_g);
         SoftwareRasterizer.setClip(41, 48, 599, 416);
         if (mn.field_b != 8 &&
@@ -923,7 +923,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           ArchiveIndex.field_p.draw(640 - ArchiveIndex.field_p.field_y >> 1, 0);
         }
         SoftwareRasterizer.restoreClip(kd.field_g);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
     final void updateScreen(boolean param0) {

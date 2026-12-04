@@ -23,7 +23,7 @@ class DungeonModalDialog {
           this.field_a = 126;
         } else {
           DungeonAssaultScreen.a(this.field_g, this.field_k, this.field_j, this.field_a, this.field_i);
-          this.field_g.h(this.field_k, this.field_j);
+          this.field_g.draw(this.field_k, this.field_j);
           var4 = (DungeonWidget) (this.field_f.beginBackward(-24172));
           while (var4 != null) {
             var4.drawWidgetAtHorizontalOffset(0);
@@ -32,7 +32,7 @@ class DungeonModalDialog {
           return;
         }
         DungeonAssaultScreen.a(this.field_g, this.field_k, this.field_j, this.field_a, this.field_i);
-        this.field_g.h(this.field_k, this.field_j);
+        this.field_g.draw(this.field_k, this.field_j);
         var4Lifetime1 = (DungeonWidget) (this.field_f.beginBackward(-24172));
         while (var4Lifetime1 != null) {
           var4Lifetime1.drawWidgetAtHorizontalOffset(0);
@@ -78,13 +78,13 @@ class DungeonModalDialog {
           var5.field_B = var4;
           var5.field_y = this.field_a;
           this.field_l = new NormalMappedSprite(var3, var5);
-          jh.a(this.field_l);
+          NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_l);
           ke.a(-101, 0, this.field_i, 0);
           ke.a(21, this.field_a - 8, this.field_i, 0);
           ByteStorage.a(8, (byte) -127, this.field_a - 16, 0, true);
           ByteStorage.a(8, (byte) 50, this.field_a - 16, this.field_i - 8, true);
           DungeonAssaultScreen.a(8, 8, -16 + this.field_a, this.field_i - 16, 224, 32, 7, 128);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         }
     }
@@ -148,26 +148,26 @@ class DungeonModalDialog {
         DungeonWidget var2 = null;
         int var3 = DungeonAssault.field_K;
         DungeonWidget var2Lifetime1;
-        jh.a(this.field_g);
+        NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_g);
         if (param0 > -12) {
           this.field_g = (NormalMappedSprite) null;
         } else {
-          this.field_l.b(0, 0);
+          this.field_l.drawOpaque(0, 0);
           var2 = (DungeonWidget) (this.field_f.beginBackward(-24172));
           while (var2 != null) {
             var2.drawWidgetBackground(-this.field_k, -this.field_j, (byte) -96);
             var2 = (DungeonWidget) (this.field_f.nextBackward(4));
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         }
-        this.field_l.b(0, 0);
+        this.field_l.drawOpaque(0, 0);
         var2Lifetime1 = (DungeonWidget) (this.field_f.beginBackward(-24172));
         while (var2Lifetime1 != null) {
           var2Lifetime1.drawWidgetBackground(-this.field_k, -this.field_j, (byte) -96);
           var2Lifetime1 = (DungeonWidget) (this.field_f.nextBackward(4));
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
     void drawDialog(int param0) {

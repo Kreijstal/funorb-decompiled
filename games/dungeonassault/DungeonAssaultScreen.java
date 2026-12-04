@@ -505,10 +505,10 @@ abstract class DungeonAssaultScreen {
           var2[var3_int] = -2147483648 | 65793 * (24 + var3_int);
         }
         RgbSprite var3 = new RgbSprite(640, 480);
-        jh.a(var3);
-        for (var4 = 0; var4 < 480; var4 = var4 + bf.field_d.field_v) {
-          for (var5 = 0; var5 < 640; var5 = var5 + bf.field_d.field_y) {
-            bf.field_d.drawOpaque(var5, var4);
+        NormalMappedRenderTargetStack.pushColorRenderTarget(var3);
+        for (var4 = 0; var4 < 480; var4 = var4 + GlowingOrbAnimation.field_d.field_v) {
+          for (var5 = 0; var5 < 640; var5 = var5 + GlowingOrbAnimation.field_d.field_y) {
+            GlowingOrbAnimation.field_d.drawOpaque(var5, var4);
           }
         }
         var4Lifetime1 = 0;
@@ -520,7 +520,7 @@ abstract class DungeonAssaultScreen {
             var4Lifetime1++;
           }
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         int[] var11 = ProceduralTextureGenerator.buildNoiseNormalMap(640, 480, 0.125);
         this.field_e = new NormalMappedSprite(var3, var11);
         field_m = new int[307200];
@@ -534,7 +534,7 @@ abstract class DungeonAssaultScreen {
 
     final static void drawDungeonTilePreview(int param0, int param1, DungeonTileState param2) {
         SoftwareRasterizer.fillRectangle(param0 - 4, param1 - 4, 120, 120, 0);
-        rp.a(4, 112, (byte) 108, param0, 112, DialogMessagePane.field_V, param1);
+        rp.drawBeveledPanelBorder(4, 112, (byte) 108, param0, 112, DialogMessagePane.field_V, param1);
         if (param2 != null) {
           if (param2.field_c != null) {
             param2.field_c.drawAnimation(108, param1 + 2, (byte) 102, param0 + 2, 108);
@@ -632,12 +632,12 @@ abstract class DungeonAssaultScreen {
         SoftwareRasterizer.fillRectangle(param0 - 1, param1 - 1, param2 + 2, param3 + 2, 0);
         ob.a(param0, param1, (byte) -102, param3, param2);
         DungeonAssaultScreen.a(param0 + 2, param1 + 2, param2 - 4, param3 - 4, 256, 64, 4, 128);
-        rp.a(5, param2 - 4, (byte) 108, param0 + 2, param3 - 4, DialogMessagePane.field_S, param1 + 2);
+        rp.drawBeveledPanelBorder(5, param2 - 4, (byte) 108, param0 + 2, param3 - 4, DialogMessagePane.field_S, param1 + 2);
     }
 
     final static void drawFramedSpriteAnimation(int param0, int param1, SpriteAnimationPlayer param2, int[][] param3) {
         SoftwareRasterizer.fillRectangle(param0 - 4, param1 - 4, 120, 120, 0);
-        rp.a(4, 112, (byte) 108, param0, 112, param3, param1);
+        rp.drawBeveledPanelBorder(4, 112, (byte) 108, param0, 112, param3, param1);
         if (param2 != null) {
           param2.drawAnimation(108, param1 + 2, (byte) 102, param0 + 2, 108);
         }
@@ -764,7 +764,7 @@ abstract class DungeonAssaultScreen {
 
     final static void drawRaiderPreview(int param0, int param1, Raider param2) {
         SoftwareRasterizer.fillRectangle(param0 - 4, param1 - 4, 120, 120, 0);
-        rp.a(4, 112, (byte) 108, param0, 112, DialogMessagePane.field_S, param1);
+        rp.drawBeveledPanelBorder(4, 112, (byte) 108, param0, 112, DialogMessagePane.field_S, param1);
         if (param2 == null) {
           SoftwareRasterizer.fillRectangle(param0 + 2, param1 + 2, 108, 108, 0);
         } else {
@@ -852,7 +852,7 @@ abstract class DungeonAssaultScreen {
         int[] var21;
         int var14Lifetime1;
         var0 = 0;
-        var21 = jh.field_d;
+        var21 = NormalMappedRenderTargetStack.field_d;
         var6 = -(field_c >> 16);
         var2 = -(field_n >> 16);
         var10 = -240;

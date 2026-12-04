@@ -48,7 +48,7 @@ final class BoundedRandomAccessFile {
         int var2Lifetime1;
         var5 = DungeonAssault.field_K;
         var6 = new RgbSprite(20, 20);
-        jh.a(var6);
+        NormalMappedRenderTargetStack.pushColorRenderTarget(var6);
         SoftwareRasterizer.fillRectangle(0, 0, 20, 20, 16711680);
         SoftwareRasterizer.fillCircle(10, 10, 6, 0);
         if (!param0) {
@@ -66,7 +66,7 @@ final class BoundedRandomAccessFile {
             var2Lifetime1++;
           }
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         return var6;
     }
 
@@ -141,7 +141,7 @@ final class BoundedRandomAccessFile {
           field_c = (String) null;
         }
         if (param1 != -1) {
-          bf.field_f[param1].renderScreen(param2);
+          GlowingOrbAnimation.field_f[param1].renderScreen(param2);
         } else {
           tb.a(param2, 1);
         }

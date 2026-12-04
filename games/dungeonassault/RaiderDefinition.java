@@ -40,11 +40,11 @@ final class RaiderDefinition {
         int var7 = 0;
         int var6 = 0;
         int var8 = DungeonAssault.field_K;
-        int var5_int = pi.field_b.field_y;
-        jh.c();
+        int var5_int = WidgetStyle.field_b.field_y;
+        NormalMappedRenderTargetStack.saveRenderTarget();
         SoftwareRasterizer.setClip(param2, param4, var5_int + param2, param4 + param1);
-        for (var6 = 0; var6 < param1; var6 = var6 + pi.field_b.field_v) {
-          pi.field_b.drawOpaque(param2, var6 + param4);
+        for (var6 = 0; var6 < param1; var6 = var6 + WidgetStyle.field_b.field_v) {
+          WidgetStyle.field_b.drawOpaque(param2, var6 + param4);
         }
         if (!param3) {
           return;
@@ -57,7 +57,7 @@ final class RaiderDefinition {
               SoftwareRasterizer.drawHorizontalLineAlpha(param2, param4 + (param1 - 1 - var6), var5_int, 0, var7);
             }
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "h.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }

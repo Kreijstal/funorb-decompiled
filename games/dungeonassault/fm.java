@@ -162,7 +162,7 @@ final class fm {
           }
           var4_int = -(param1 / 2) + 320;
           var5Lifetime1 = -(param2 / 2) + 240;
-          StripedProgressWidget.field_E.b(var4_int, var5Lifetime1);
+          StripedProgressWidget.field_E.drawOpaque(var4_int, var5Lifetime1);
           SoftwareRasterizer.fillRectangle(var4_int, var5Lifetime1, param1, param2, 6637335);
           DungeonAssaultScreen.b(var4_int, var5Lifetime1, param1, param2, 8421504, 128, 128);
           var6 = MatchingFieldValidator.field_o.field_d / 2;
@@ -176,12 +176,12 @@ final class fm {
           var10 = -var9 + var4_int;
           var11 = -var8 + var5Lifetime1;
           var12 = -oe.field_m.field_d + (var9 + param1 + var4_int);
-          oe.field_m.h(var10, var11);
+          oe.field_m.draw(var10, var11);
           var13 = var5Lifetime1 - var8;
           if (param3 > -16) {
             return;
           }
-          oe.field_m.j(var12, var13);
+          oe.field_m.drawFlippedHorizontal(var12, var13);
           jn.field_n.b(486513968);
           var14 = 14;
           var15 = 37;
@@ -208,11 +208,11 @@ final class fm {
                 SoftwareRasterizer.setClip(var20, var21, var22 + var20, var21 + var23);
                 DungeonTooltip.drawTextPanelBackdrop((byte) -1, var20, var22, 4 + var23, var21);
                 SoftwareRasterizer.resetClip();
-                rp.a(4, var22, (byte) 108, var20, var23, DialogMessagePane.field_S, var21);
+                rp.drawBeveledPanelBorder(4, var22, (byte) 108, var20, var23, DialogMessagePane.field_S, var21);
               }
             }
           }
-          discarded$0 = bf.field_f[mn.field_b];
+          discarded$0 = GlowingOrbAnimation.field_f[mn.field_b];
           DungeonAssaultScreen.applyScreenLighting();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -24,19 +24,19 @@ final class EmailLoginCredentials extends LoginCredentials {
           return NodeHashTableIterator.field_i;
         }
         if (DelegatingCanvas.field_f == SpriteAnimationPlayer.field_d) {
-          return bf.field_o;
+          return GlowingOrbAnimation.field_o;
         }
         if (param0 != -29455) {
           EmailLoginCredentials.a(32, (byte) 15);
           if (im.field_b.b(36)) {
             return DiskArchiveRequest.field_C;
           }
-          return bf.field_o;
+          return GlowingOrbAnimation.field_o;
         }
         if (im.field_b.b(36)) {
           return DiskArchiveRequest.field_C;
         }
-        return bf.field_o;
+        return GlowingOrbAnimation.field_o;
     }
 
     public static void a(byte param0) {

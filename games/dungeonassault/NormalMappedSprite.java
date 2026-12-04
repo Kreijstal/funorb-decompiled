@@ -8,7 +8,7 @@ final class NormalMappedSprite {
     int field_b;
     private static String field_z;
 
-    private final void e(int param0, int param1) {
+    private final void drawOpaqueNormalMap(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -49,10 +49,10 @@ final class NormalMappedSprite {
           var5 <= 0) {
           return;
         }
-        NormalMappedSprite.a(jh.field_f, this.field_c, var4, var3, var6, var5, var7, var8);
+        NormalMappedSprite.copyNormalMapPixels(NormalMappedRenderTargetStack.field_f, this.field_c, var4, var3, var6, var5, var7, var8);
     }
 
-    private final void g(int param0, int param1) {
+    private final void drawNormalMapFlippedVertically(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -93,15 +93,15 @@ final class NormalMappedSprite {
           var5 <= 0) {
           return;
         }
-        NormalMappedSprite.a(jh.field_f, this.field_c, 0, var4, var3, 65280, var6, var5, var7, var8);
+        NormalMappedSprite.blitNonzeroNormals(NormalMappedRenderTargetStack.field_f, this.field_c, 0, var4, var3, 65280, var6, var5, var7, var8);
     }
 
-    final void h(int param0, int param1) {
+    final void draw(int param0, int param1) {
         this.field_a.draw(param0, param1);
-        this.d(param0, param1);
+        this.drawNormalMap(param0, param1);
     }
 
-    final static NormalMappedSprite a(ResourceArchive param0, String param1, String param2) {
+    final static NormalMappedSprite loadNormalMappedSprite(ResourceArchive param0, String param1, String param2) {
         RgbSprite var4 = null;
         RgbSprite var3 = oh.a(param0, param1, 11091, param2);
         param2 = param2 + field_z;
@@ -109,15 +109,15 @@ final class NormalMappedSprite {
           var4 = oh.a(param0, param1, 11091, param2);
           return new NormalMappedSprite(var3, var4);
         }
-        return new NormalMappedSprite(var3, NormalMappedSprite.a(var3));
+        return new NormalMappedSprite(var3, NormalMappedSprite.generateNormalsFromSilhouette(var3));
     }
 
-    final void f(int param0, int param1) {
+    final void drawFlippedBothAxes(int param0, int param1) {
         this.field_a.drawFlippedBothAxes(param0, param1);
-        this.c(param0, param1);
+        this.drawNormalMapFlippedBothAxes(param0, param1);
     }
 
-    private final static void a(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    private final static void copyNormalMapPixels(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9 = 0;
         int var10 = 0;
         int var8 = -(param4 >> 2);
@@ -138,12 +138,12 @@ final class NormalMappedSprite {
         }
     }
 
-    final void i(int param0, int param1) {
+    final void drawFlippedVertical(int param0, int param1) {
         this.field_a.drawFlippedVertical(param0, param1);
-        this.g(param0, param1);
+        this.drawNormalMapFlippedVertically(param0, param1);
     }
 
-    private final void c(int param0, int param1) {
+    private final void drawNormalMapFlippedBothAxes(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -184,10 +184,10 @@ final class NormalMappedSprite {
           var5 <= 0) {
           return;
         }
-        NormalMappedSprite.b(jh.field_f, this.field_c, 0, var4, var3, 16776960, var6, var5, var7, var8);
+        NormalMappedSprite.blitNonzeroNormalsReversed(NormalMappedRenderTargetStack.field_f, this.field_c, 0, var4, var3, 16776960, var6, var5, var7, var8);
     }
 
-    final void d(int param0, int param1) {
+    final void drawNormalMap(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -228,10 +228,10 @@ final class NormalMappedSprite {
           var5 <= 0) {
           return;
         }
-        NormalMappedSprite.a(jh.field_f, this.field_c, 0, var4, var3, 0, var6, var5, var7, var8);
+        NormalMappedSprite.blitNonzeroNormals(NormalMappedRenderTargetStack.field_f, this.field_c, 0, var4, var3, 0, var6, var5, var7, var8);
     }
 
-    private final void a(int param0, int param1) {
+    private final void drawNormalMapFlippedHorizontally(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -272,15 +272,15 @@ final class NormalMappedSprite {
           var5 <= 0) {
           return;
         }
-        NormalMappedSprite.b(jh.field_f, this.field_c, 0, var4, var3, 16711680, var6, var5, var7, var8);
+        NormalMappedSprite.blitNonzeroNormalsReversed(NormalMappedRenderTargetStack.field_f, this.field_c, 0, var4, var3, 16711680, var6, var5, var7, var8);
     }
 
-    final void b(int param0, int param1) {
+    final void drawOpaque(int param0, int param1) {
         this.field_a.drawOpaque(param0, param1);
-        this.e(param0, param1);
+        this.drawOpaqueNormalMap(param0, param1);
     }
 
-    private final static int[] a(RgbSprite param0) {
+    private final static int[] generateNormalsFromSilhouette(RgbSprite param0) {
         int[] var1;
         int var2;
         int var3;
@@ -395,7 +395,7 @@ final class NormalMappedSprite {
         this.field_b = param0.field_v;
     }
 
-    private final static void a(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    private final static void blitNonzeroNormals(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int var11 = 0;
         int incrementValue$3 = 0;
         int incrementValue$5 = 0;
@@ -457,12 +457,12 @@ final class NormalMappedSprite {
         }
     }
 
-    final void j(int param0, int param1) {
+    final void drawFlippedHorizontal(int param0, int param1) {
         this.field_a.drawFlippedHorizontal(param0, param1);
-        this.a(param0, param1);
+        this.drawNormalMapFlippedHorizontally(param0, param1);
     }
 
-    private final static void b(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    private final static void blitNonzeroNormalsReversed(int[] param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int var11 = 0;
         int incrementValue$3 = 0;
         int incrementValue$5 = 0;

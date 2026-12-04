@@ -250,7 +250,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
           var3 = var2_int + 32;
           var4 = var2_int + 7 * var3;
           SoftwareRasterizer.fillRectangle(this.field_a - 4, this.field_d - 4, 8 + var4, var4 + 8, 0);
-          rp.a(8, 2 + var4, (byte) 108, -1 + this.field_a, var4 + 2, DialogMessagePane.field_S, this.field_d - 1);
+          rp.drawBeveledPanelBorder(8, 2 + var4, (byte) 108, -1 + this.field_a, var4 + 2, DialogMessagePane.field_S, this.field_d - 1);
           if (this.field_j == null) {
             stackIn_5_0 = this.field_f;
           } else {
@@ -412,7 +412,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
           var9 = stackIn_171_0;
           do {
             if (var9 >= 7) {
-              jh.c();
+              NormalMappedRenderTargetStack.saveRenderTarget();
               SoftwareRasterizer.setClip(this.field_a, this.field_d, this.field_a + var4, this.field_d + var4);
               var7 = this.field_a;
               var8 = this.field_d;
@@ -450,7 +450,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
             stackIn_203_1Lifetime1 = var3;
             var8 = stackIn_203_0Lifetime1 + stackIn_203_1Lifetime1;
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -707,7 +707,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
           this.prepareTileEffectSprites(15122, 42);
           this.prepareTileEffectSprites(15122, 48);
           this.rebuildDungeonRaster(-20827);
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           DungeonBuilderScreen.field_G = new RgbSprite[16];
           var7 = 0;
           scanLoop1: while (true) {
@@ -751,7 +751,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
             }
             break;
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

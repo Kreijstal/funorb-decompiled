@@ -128,7 +128,7 @@ final class TextTooltip extends DungeonTooltip {
         if (this.field_d == null) {
           return null;
         }
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         String[] var12 = jn.a(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_d, (byte) -48), new int[]{200}, -63, DungeonOverviewScreen.field_v);
         String[] var2 = var12;
         int var3 = var12.length;
@@ -143,7 +143,7 @@ final class TextTooltip extends DungeonTooltip {
           DungeonOverviewScreen.field_v.drawCentred(var10, 100, var5, 16777215, -1);
           var5 = var5 + DungeonOverviewScreen.field_v.field_H;
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         return var6;
     }
 
@@ -161,7 +161,7 @@ final class TextTooltip extends DungeonTooltip {
         int var9 = 0;
         String var10 = null;
         int var11 = DungeonAssault.field_K;
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         String[] var12 = jn.a(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_g, (byte) -48), new int[]{param1}, -83, la.field_b);
         String[] var3 = var12;
         int var4 = var12.length;
@@ -185,7 +185,7 @@ final class TextTooltip extends DungeonTooltip {
           la.field_b.drawCentred(var10, param1 >> 1, var6, 16777215, -1);
           var6 = var6 + la.field_b.field_H;
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         return var7;
     }
 

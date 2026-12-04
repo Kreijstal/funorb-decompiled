@@ -31,7 +31,7 @@ final class rp {
         return true;
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, int[][] param5, int param6) {
+    final static void drawBeveledPanelBorder(int param0, int param1, byte param2, int param3, int param4, int[][] param5, int param6) {
         int var7_int = 0;
         int var8 = 0;
         RuntimeException stackIn_12_0 = null;
@@ -42,7 +42,7 @@ final class rp {
         int var7_intLifetime1;
         var8 = DungeonAssault.field_K;
         try {
-          jh.a(jh.field_l);
+          NormalMappedRenderTargetStack.pushColorRenderTarget(NormalMappedRenderTargetStack.field_l);
           if (param2 != 108) {
             return;
           }
@@ -52,7 +52,7 @@ final class rp {
             SoftwareRasterizer.drawHorizontalLine(-1 + (param3 - var7_int), param4 + (param6 + var7_int), 2 + (param1 + var7_int * 2), 6168);
             SoftwareRasterizer.drawVerticalLine(var7_int + param3 + param1, -var7_int + param6, 2 * var7_int + param4, 1572888);
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           var7_intLifetime1 = 0;
           while (var7_intLifetime1 < param5.length) {
             ProceduralTextureGenerator.drawHorizontalNoiseLine(-1 + param3, param6 - 1, 2 + param1, param5[var7_intLifetime1]);
@@ -86,7 +86,7 @@ final class rp {
         }
         if (param0 > -33) {
           String var2 = (String) null;
-          rp.a((String) null, -9);
+          rp.readNamedGameTextBytes((String) null, -9);
         }
         CombatState.field_c = new DisplayNameSelectionPanel();
         ta.field_a.replaceContent(1, CombatState.field_c);
@@ -113,7 +113,7 @@ final class rp {
         return stackIn_9_0;
     }
 
-    final static byte[] a(String param0, int param1) {
+    final static byte[] readNamedGameTextBytes(String param0, int param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -122,7 +122,7 @@ final class rp {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 < 39) {
-            rp.a(-93, 97, (byte) -14, 21, 98, (int[][]) null, 14);
+            rp.drawBeveledPanelBorder(-93, 97, (byte) -14, 21, 98, (int[][]) null, 14);
           }
           stackIn_3_0 = ArchiveNetworkClient.field_b.getFileByName("", param0, (byte) -113);
           return stackIn_3_0;

@@ -57,7 +57,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         int var2 = (this.field_a - 200 >> 1) + this.field_k;
         int var3 = this.field_j + 80;
         SoftwareRasterizer.fillRectangle(var2 - 5, -5 + var3, 210, 210, 0);
-        rp.a(4, 202, (byte) 108, var2 - 1, 202, DialogMessagePane.field_S, -1 + var3);
+        rp.drawBeveledPanelBorder(4, 202, (byte) 108, var2 - 1, 202, DialogMessagePane.field_S, -1 + var3);
         this.field_o.drawAnimation(200, var3, (byte) 102, var2, 200);
         if (this.field_w == null) {
           this.drawRaidTreasureAndRiskSummary(this.field_k, -80 + (this.field_j + this.field_i), this.field_a, (byte) 4, 80);
@@ -404,9 +404,9 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         RgbSprite var7 = new RgbSprite(this.field_a, this.field_i);
         RgbSprite var8 = new RgbSprite(this.field_a, this.field_i);
         this.field_l = new NormalMappedSprite(var7, var8);
-        jh.a(this.field_l);
+        NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_l);
         if (param0 == 37) {
-          var6.b(16, 16);
+          var6.drawOpaque(16, 16);
           DungeonAssaultScreen.a(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
           jc.a(-26 + this.field_i, 16, 14, 1, 2, 1);
           jc.a(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
@@ -417,16 +417,16 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
           jc.a(40, 70, 14, 1, 2, 1);
           jc.a(40, this.field_a - 78, 14, 1, 2, 1);
-          oe.field_m.h(8, 21);
-          oe.field_m.j(-63 + this.field_a, 21);
-          ad.field_e.i(23, -38 + this.field_i);
-          ad.field_e.f(-39 + this.field_a, this.field_i - 38);
+          oe.field_m.draw(8, 21);
+          oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
+          ad.field_e.drawFlippedVertical(23, -38 + this.field_i);
+          ad.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
           SingleChildWidgetContainer.a(ak.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         }
         this.drawRaidTreasureAndRiskSummary(-55, 119, -92, (byte) -82, -62);
-        var6.b(16, 16);
+        var6.drawOpaque(16, 16);
         DungeonAssaultScreen.a(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
         jc.a(-26 + this.field_i, 16, 14, 1, 2, 1);
         jc.a(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
@@ -437,12 +437,12 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
         jc.a(40, 70, 14, 1, 2, 1);
         jc.a(40, this.field_a - 78, 14, 1, 2, 1);
-        oe.field_m.h(8, 21);
-        oe.field_m.j(-63 + this.field_a, 21);
-        ad.field_e.i(23, -38 + this.field_i);
-        ad.field_e.f(-39 + this.field_a, this.field_i - 38);
+        oe.field_m.draw(8, 21);
+        oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
+        ad.field_e.drawFlippedVertical(23, -38 + this.field_i);
+        ad.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
         SingleChildWidgetContainer.a(ak.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
     final void disposeDialogWidgets(int param0) {
@@ -539,9 +539,9 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             this.field_w = new AnimatedTooltipDisplay(60 + this.field_k, (la.field_b.field_H >> 1) - 120 + (this.field_i + this.field_j), this.field_a - 120, 80);
             this.field_w.field_k = 0;
             var5 = new RgbSprite(this.field_a - 120, 80);
-            jh.a(var5);
+            NormalMappedRenderTargetStack.pushColorRenderTarget(var5);
             this.drawRaidTreasureAndRiskSummary(-60, -(la.field_b.field_H >> 1) + 40, this.field_a, (byte) 4, 120);
-            jh.b();
+            NormalMappedRenderTargetStack.restoreRenderTarget();
             this.field_w.a(1929, true, var5);
           }
           this.field_w.a(param0, (String) null, (byte) 91, param2, param1);
@@ -558,11 +558,11 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         }
         try {
           this.field_v = new RgbSprite(var4_int, var5);
-          jh.a(this.field_v);
+          NormalMappedRenderTargetStack.pushColorRenderTarget(this.field_v);
           IntrusiveNode.field_c.drawString(param0, 0, IntrusiveNode.field_c.field_H, param1, -1);
           this.field_q = rb.a(16, this.field_v, param1, (byte) 86);
           this.field_v.addOutline(65793);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ro.P(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

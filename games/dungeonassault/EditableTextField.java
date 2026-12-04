@@ -730,13 +730,13 @@ class EditableTextField extends InteractiveWidget {
           ConfirmedEmailAvailabilityValidator.field_o[6] = rc.a("", sb.field_a, "intro_06.jpg", (byte) 71);
           ConfirmedEmailAvailabilityValidator.field_o[7] = rc.a("", sb.field_a, "intro_07.jpg", (byte) 71);
           ConfirmedEmailAvailabilityValidator.field_o[8] = rc.a("", sb.field_a, "intro_08.jpg", (byte) 71);
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           for (var1_int = 0; var1_int < ConfirmedEmailAvailabilityValidator.field_o.length; var1_int++) {
             ConfirmedEmailAvailabilityValidator.field_o[var1_int].bindAsRenderTarget();
             SoftwareRasterizer.drawRectangleOutline(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0);
             SoftwareRasterizer.drawRectangleOutlineAlpha(1, 1, -2 + SoftwareRasterizer.field_i, -2 + SoftwareRasterizer.field_c, 0, 128);
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           sg.field_b = rc.a("", sb.field_a, "logo.jpg", (byte) 71);
           RaidSetupAndResultsDialog.field_B = true;
           return;

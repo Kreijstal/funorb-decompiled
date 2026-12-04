@@ -47,7 +47,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         int var6Lifetime1;
         var7 = DungeonAssault.field_K;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           if (null == PackedBitSet.field_c) {
             ViewportSizingController.field_f = new RgbSprite(378, 300);
             PackedBitSet.field_c = new RgbSprite(410, 332);
@@ -110,7 +110,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           ViewportSizingController.field_f.drawSilhouette(16, 16, 8454143);
           SoftwareRasterizer.blurRectangle(8, 8, 0, 0, PackedBitSet.field_c.field_y, PackedBitSet.field_c.field_v);
           ViewportSizingController.field_f.drawSilhouette(16, 16, 0);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

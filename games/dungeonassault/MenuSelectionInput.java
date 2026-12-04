@@ -410,7 +410,7 @@ final class MenuSelectionInput {
           }
           d.field_e = PasswordValidator.field_r - (-var3_intLifetime1 + (var3_intLifetime1 >> 1));
           jn.field_d = (TextHotspotBounds.field_j + RaiderDefinition.field_q << 1) * d.field_g.field_i;
-          bf.field_b = -(var3_intLifetime1 >> 1) + PasswordValidator.field_r;
+          GlowingOrbAnimation.field_b = -(var3_intLifetime1 >> 1) + PasswordValidator.field_r;
           for (var4Lifetime2 = 0; DungeonRaidScreen.field_A.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_114_0 = jn.field_d;
             if (to.field_c[var4Lifetime2] < 0) {

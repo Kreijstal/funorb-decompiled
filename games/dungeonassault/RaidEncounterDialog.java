@@ -134,8 +134,8 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         RgbSprite var7 = new RgbSprite(this.field_a, this.field_i);
         RgbSprite var8 = new RgbSprite(this.field_a, this.field_i);
         this.field_l = new NormalMappedSprite(var7, var8);
-        jh.a(this.field_l);
-        var6.b(16, 16);
+        NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_l);
+        var6.drawOpaque(16, 16);
         if (param0 != 37) {
           this.advanceDialogAnimation((byte) -26);
         }
@@ -149,12 +149,12 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         vd.a(this.field_a, 2, param0 ^ -14534, 2, 0, -22 + this.field_i);
         jc.a(40, 80, 14, 1, 2, 1);
         jc.a(40, -88 + this.field_a, 14, 1, 2, 1);
-        oe.field_m.h(8, 21);
-        oe.field_m.j(-63 + this.field_a, 21);
-        ad.field_e.i(23, this.field_i - 38);
-        ad.field_e.f(-39 + this.field_a, -38 + this.field_i);
+        oe.field_m.draw(8, 21);
+        oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
+        ad.field_e.drawFlippedVertical(23, this.field_i - 38);
+        ad.field_e.drawFlippedBothAxes(-39 + this.field_a, -38 + this.field_i);
         SingleChildWidgetContainer.a(ArchiveNetworkClient.field_q, RegistrationAgreementPane.field_M, this.field_a >> 1, param0 + 1917623580, 14 + (IntrusiveNode.field_c.field_H + 36 >> 1), IntrusiveNode.field_c);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
     RaidEncounterDialog(Raider param0, DungeonTileState param1, boolean param2, String param3) {
@@ -206,7 +206,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           var5_int = this.field_a - 64;
           var6 = jn.a(this.field_D, new int[]{var5_int}, -105, la.field_b);
           var7 = var6.length * la.field_b.field_H + la.field_b.field_E;
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           this.field_m = new RgbSprite(var5_int, var7);
           this.field_m.bindAsRenderTarget();
           var8 = la.field_b.field_H;
@@ -237,7 +237,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           IntrusiveNode.field_c.drawString(var14, 0, IntrusiveNode.field_c.field_H, var10Lifetime1, -1);
           this.field_I = rb.a(16, this.field_y, var10Lifetime1, (byte) 100);
           this.field_y.addOutline(65793);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           DungeonImageButton.playDungeonSoundEffect(64, bc.field_b);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -336,7 +336,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         var13 = 79 % ((41 - param0) / 63);
         var14 = 230 + (var11 + (60 - this.field_o.field_v >> 1));
         SoftwareRasterizer.fillRectangle(-8 + var10, var11 - 8, 232, 232, 0);
-        rp.a(4, 224, (byte) 108, var10 - 4, 224, DialogMessagePane.field_S, var11 - 4);
+        rp.drawBeveledPanelBorder(4, 224, (byte) 108, var10 - 4, 224, DialogMessagePane.field_S, var11 - 4);
         if (this.field_C >= 100) {
           this.field_p.drawAnimation(216, var11, (byte) 102, var10, 216);
           if (this.field_C >= 250) {

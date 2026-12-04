@@ -48,7 +48,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         var6 = DungeonAssault.field_K;
         try {
           var2 = new RgbSprite[param0.length];
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var3 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (param0.length <= var3))) {
@@ -74,7 +74,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            jh.b();
+            NormalMappedRenderTargetStack.restoreRenderTarget();
           }
           if (param1 == 400) {
             stackIn_12_0 = var2;
@@ -121,7 +121,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           if (param2 < 109) {
             this.refreshDungeonViewToggles((byte) -82);
           }
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var6_int = 130;
           var7 = DungeonOverviewScreen.field_v.field_H + DungeonOverviewScreen.field_v.field_E;
           var8 = new RgbSprite(var6_int, var7);
@@ -142,7 +142,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           var11.bindAsRenderTarget();
           DungeonOverviewScreen.field_v.drawString(param4, 0, DungeonOverviewScreen.field_v.field_H, 16744448, -1);
           DungeonOverviewScreen.field_v.drawRightAligned(var10, var6_int, DungeonOverviewScreen.field_v.field_H, 16744448, -1);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           var12 = rb.a(8, var9, 255, (byte) -13);
           var13 = rb.a(8, var11, 16711680, (byte) 78);
           param0.setButtonStateSprites(var11, var8, var13, var9, (byte) 126, var12);
@@ -198,7 +198,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var7_int = 130;
           var8 = DungeonOverviewScreen.field_v.field_E + DungeonOverviewScreen.field_v.field_H;
           var9 = new RgbSprite(var7_int, var8);
@@ -213,7 +213,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           var11.bindAsRenderTarget();
           DungeonOverviewScreen.field_v.drawString(param1, 0, DungeonOverviewScreen.field_v.field_H, 16744448, -1);
           DungeonOverviewScreen.field_v.drawRightAligned(param5, var7_int, DungeonOverviewScreen.field_v.field_H, 16744448, -1);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           var12 = rb.a(8, var10, 255, (byte) 92);
           var13 = rb.a(8, var11, 16711680, (byte) -8);
           stackIn_1_0 = new DungeonImageButton(var9, var10, var12, var11, var13, param2, (-var8 + 30 >> 1) + param4);
@@ -370,7 +370,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         int var11Lifetime1;
         var15 = DungeonAssault.field_K;
         super.renderScreen(param0);
-        this.field_e.b(0, 0);
+        this.field_e.drawOpaque(0, 0);
         var2 = null;
         if (-1 != this.field_F) {
           var2 = qj.field_c[this.field_F];
@@ -399,11 +399,11 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         var4 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         do {
           if (var4 == null) {
-            ad.field_e.h(187, 48);
-            ad.field_e.i(187, -ad.field_e.field_b + 40);
-            ad.field_e.f(604 - ad.field_e.field_d, 40 - ad.field_e.field_b);
-            oe.field_m.h(171, 382);
-            oe.field_m.j(580, 99);
+            ad.field_e.draw(187, 48);
+            ad.field_e.drawFlippedVertical(187, -ad.field_e.field_b + 40);
+            ad.field_e.drawFlippedBothAxes(604 - ad.field_e.field_d, 40 - ad.field_e.field_b);
+            oe.field_m.draw(171, 382);
+            oe.field_m.drawFlippedHorizontal(580, 99);
             break;
           }
           var4.drawWidgetBackgroundAtOrigin(68);
@@ -478,9 +478,9 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
                   var11 = DungeonOverviewScreen.field_v.stringWidth(var17);
                   var12 = DungeonOverviewScreen.field_v.field_E + DungeonOverviewScreen.field_v.field_H;
                   jn.field_a = new RgbSprite(var11, var12);
-                  jh.a(jn.field_a);
+                  NormalMappedRenderTargetStack.pushColorRenderTarget(jn.field_a);
                   DungeonOverviewScreen.field_v.drawString(var17, 0, DungeonOverviewScreen.field_v.field_H, 16744512, -1);
-                  jh.b();
+                  NormalMappedRenderTargetStack.restoreRenderTarget();
                   dm.field_f = HorizontalScrollbar.a((byte) -112, 12, jn.field_a);
                   var19 = dm.field_f.field_B;
                   var18 = var19;
@@ -611,7 +611,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
               }
               var11_int = stackIn_18_0;
               while (var11_int < var14.length) {
-                var14[var11_int] = pi.a(1, var5[var9], var19[var11_int]);
+                var14[var11_int] = WidgetStyle.copyIndexedSpriteWithPalette(1, var5[var9], var19[var11_int]);
                 var11_int++;
               }
               var9++;
@@ -1288,9 +1288,9 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         if (param0 != 2798) {
           this.field_N = (rh) null;
         }
-        jh.a(RoomDetailsTooltip.field_g);
+        NormalMappedRenderTargetStack.pushColorRenderTarget(RoomDetailsTooltip.field_g);
         nb.field_d.drawDownscaledAreaAveraged(0, 0, var2, var3);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
     private final void initializeDungeonBuilderControls(int param0) {
@@ -1714,7 +1714,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         super.initializeScreen(param0);
         DungeonLoginDialog.a((byte) 121, SaveChangesDialog.field_w);
         DungeonBuilderScreen.a(this.field_e, 188, 48, 605, 400, 394, 220);
-        jh.a(this.field_e);
+        NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
         DungeonBuilderScreen.b(8, 46, 180, 427, 16777215, 32, 128);
         RaiderDefinition.drawTiledPanelBorder(false, 388, 15, true, 80);
         RaiderDefinition.drawTiledPanelBorder(false, 426, 617, true, 46);
@@ -1744,7 +1744,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         DungeonBuilderScreen.a(484, 364, 144, 30);
         DungeonBuilderScreen.a(484, 401, 144, 30);
         DungeonBuilderScreen.a(484, 438, 144, 30);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         this.buildDungeonBuilderSprites(2798);
         jj.field_c = 0;
         qj.field_c = new DungeonTileState[49];

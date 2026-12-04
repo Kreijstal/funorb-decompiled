@@ -22,14 +22,14 @@ final class fn extends IntrusiveNode {
           return (RgbSprite) null;
         }
         RgbSprite var1 = new RgbSprite(11, 11);
-        jh.a(var1);
+        NormalMappedRenderTargetStack.pushColorRenderTarget(var1);
         for (var2 = 0; var2 < 6; var2++) {
           SoftwareRasterizer.drawVerticalLine(var2, -var2 + 5, 2 * var2 + 1, 65793);
         }
         for (var2Lifetime1 = 6; var2Lifetime1 < 11; var2Lifetime1++) {
           SoftwareRasterizer.drawVerticalLine(var2Lifetime1, 4, 3, 65793);
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         return var1;
     }
 

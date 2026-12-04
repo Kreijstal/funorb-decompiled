@@ -36,9 +36,9 @@ final class PlainTextTooltip extends DungeonTooltip {
           var3 = DungeonOverviewScreen.field_v.field_H + DungeonOverviewScreen.field_v.field_E;
           int var4 = 87 % ((param0 + 58) / 35);
           var5 = new RgbSprite(var2, var3);
-          jh.a(var5);
+          NormalMappedRenderTargetStack.pushColorRenderTarget(var5);
           DungeonOverviewScreen.field_v.drawString(this.field_m, 0, DungeonOverviewScreen.field_v.field_H, 16777215, -1);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return var5;
         }
         return null;

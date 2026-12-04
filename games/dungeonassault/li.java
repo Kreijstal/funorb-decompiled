@@ -86,7 +86,7 @@ final class li {
         int var4 = 0;
         var4 = DungeonAssault.field_K;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           if (param0 > -57) {
             field_e = (String) null;
           }
@@ -113,7 +113,7 @@ final class li {
           SoftwareRasterizer.blurRectangle(8, 8, 0, 0, PackedBitSet.field_c.field_y, PackedBitSet.field_c.field_v);
           ViewportSizingController.field_f.drawSilhouette(16, 16, 0);
           SoftwareRasterizer.blurRectangle(4, 4, 0, 0, PackedBitSet.field_c.field_y, PackedBitSet.field_c.field_v);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

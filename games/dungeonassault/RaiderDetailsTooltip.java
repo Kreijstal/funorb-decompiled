@@ -64,7 +64,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
         int var16Lifetime2Lifetime1;
         String var17_ref_StringLifetime1;
         var19 = DungeonAssault.field_K;
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         var21 = jn.a(this.field_k.field_G, new int[]{param1}, -102, la.field_b);
         var3 = var21;
         var4 = null;
@@ -184,7 +184,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
             var20++;
           }
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         return var26;
     }
 
@@ -224,7 +224,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
         int var10 = 0;
         String var11 = null;
         int var12 = DungeonAssault.field_K;
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         Object var2 = null;
         String[][] var3 = new String[this.field_k.field_A.length][];
         int var4 = DungeonOverviewScreen.field_v.field_E + DungeonOverviewScreen.field_v.field_H;
@@ -268,7 +268,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
             DungeonOverviewScreen.field_v.drawCentred(var11, 100, var5, 16777215, -1);
           }
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         return var20;
     }
 

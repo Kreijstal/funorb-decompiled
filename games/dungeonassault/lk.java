@@ -27,7 +27,7 @@ final class lk extends DungeonImageButton {
         if (param1 == 8187) {
           var4 = param0 + this.field_t;
           var5 = this.field_i + param2;
-          SpriteAnimationPlayer.field_l[this.field_O].a(20 + var5, 30 + var4, true, 30);
+          SpriteAnimationPlayer.field_l[this.field_O].drawGlowingOrb(20 + var5, 30 + var4, true, 30);
           super.drawWidget(param0, param1 ^ 0, param2);
           return;
         }
@@ -98,7 +98,7 @@ final class lk extends DungeonImageButton {
             this.field_K = new RgbSprite(var6, var7);
             this.field_H = new RgbSprite(var6, var7);
             this.field_z = new RgbSprite(var6, var7);
-            jh.c();
+            NormalMappedRenderTargetStack.saveRenderTarget();
             this.field_K.bindAsRenderTarget();
             DungeonOverviewScreen.field_v.drawString(var10, 0, la.field_b.field_H, 12632256, -1);
             if (var4 == null) {
@@ -108,7 +108,7 @@ final class lk extends DungeonImageButton {
               this.field_z.bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
               this.field_K.drawSilhouette(0, 0, 12690143);
-              jh.b();
+              NormalMappedRenderTargetStack.restoreRenderTarget();
               this.field_K.field_A = this.field_x - var7 >> 1;
               this.field_K.field_w = 60;
               this.field_H.field_w = 60;
@@ -126,7 +126,7 @@ final class lk extends DungeonImageButton {
             this.field_z.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             this.field_K.drawSilhouette(0, 0, 12690143);
-            jh.b();
+            NormalMappedRenderTargetStack.restoreRenderTarget();
             this.field_K.field_A = this.field_x - var7 >> 1;
             this.field_K.field_w = 60;
             this.field_H.field_w = 60;
@@ -151,7 +151,7 @@ final class lk extends DungeonImageButton {
             this.field_K = new RgbSprite(var6Lifetime2, var7Lifetime2);
             this.field_H = new RgbSprite(var6Lifetime2, var7Lifetime2);
             this.field_z = new RgbSprite(var6Lifetime2, var7Lifetime2);
-            jh.c();
+            NormalMappedRenderTargetStack.saveRenderTarget();
             this.field_K.bindAsRenderTarget();
             DungeonOverviewScreen.field_v.drawString(var11, 0, la.field_b.field_H, 12632256, -1);
             if (var4 == null) {
@@ -161,7 +161,7 @@ final class lk extends DungeonImageButton {
               this.field_z.bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
               this.field_K.drawSilhouette(0, 0, 12690143);
-              jh.b();
+              NormalMappedRenderTargetStack.restoreRenderTarget();
               this.field_K.field_A = this.field_x - var7Lifetime2 >> 1;
               this.field_K.field_w = 60;
               this.field_H.field_w = 60;
@@ -179,7 +179,7 @@ final class lk extends DungeonImageButton {
             this.field_z.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             this.field_K.drawSilhouette(0, 0, 12690143);
-            jh.b();
+            NormalMappedRenderTargetStack.restoreRenderTarget();
             this.field_K.field_A = this.field_x - var7Lifetime2 >> 1;
             this.field_K.field_w = 60;
             this.field_H.field_w = 60;
@@ -204,7 +204,7 @@ final class lk extends DungeonImageButton {
             this.field_K = new RgbSprite(var6Lifetime3, var7Lifetime3);
             this.field_H = new RgbSprite(var6Lifetime3, var7Lifetime3);
             this.field_z = new RgbSprite(var6Lifetime3, var7Lifetime3);
-            jh.c();
+            NormalMappedRenderTargetStack.saveRenderTarget();
             this.field_K.bindAsRenderTarget();
             DungeonOverviewScreen.field_v.drawString(var12, 0, la.field_b.field_H, 12632256, -1);
             if (var4 == null) {
@@ -214,7 +214,7 @@ final class lk extends DungeonImageButton {
               this.field_z.bindAsRenderTarget();
               SoftwareRasterizer.clearRaster();
               this.field_K.drawSilhouette(0, 0, 12690143);
-              jh.b();
+              NormalMappedRenderTargetStack.restoreRenderTarget();
               this.field_K.field_A = this.field_x - var7Lifetime3 >> 1;
               this.field_K.field_w = 60;
               this.field_H.field_w = 60;
@@ -232,7 +232,7 @@ final class lk extends DungeonImageButton {
             this.field_z.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             this.field_K.drawSilhouette(0, 0, 12690143);
-            jh.b();
+            NormalMappedRenderTargetStack.restoreRenderTarget();
             this.field_K.field_A = this.field_x - var7Lifetime3 >> 1;
             this.field_K.field_w = 60;
             this.field_H.field_w = 60;
@@ -257,7 +257,7 @@ final class lk extends DungeonImageButton {
           this.field_K = new RgbSprite(var6Lifetime4, var7Lifetime4);
           this.field_H = new RgbSprite(var6Lifetime4, var7Lifetime4);
           this.field_z = new RgbSprite(var6Lifetime4, var7Lifetime4);
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           this.field_K.bindAsRenderTarget();
           DungeonOverviewScreen.field_v.drawString(var13, 0, la.field_b.field_H, 12632256, -1);
           if (var14 == null) {
@@ -267,7 +267,7 @@ final class lk extends DungeonImageButton {
             this.field_z.bindAsRenderTarget();
             SoftwareRasterizer.clearRaster();
             this.field_K.drawSilhouette(0, 0, 12690143);
-            jh.b();
+            NormalMappedRenderTargetStack.restoreRenderTarget();
             this.field_K.field_A = this.field_x - var7Lifetime4 >> 1;
             this.field_K.field_w = 60;
             this.field_H.field_w = 60;
@@ -285,7 +285,7 @@ final class lk extends DungeonImageButton {
           this.field_z.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           this.field_K.drawSilhouette(0, 0, 12690143);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           this.field_K.field_A = this.field_x - var7Lifetime4 >> 1;
           this.field_K.field_w = 60;
           this.field_H.field_w = 60;
@@ -312,7 +312,7 @@ final class lk extends DungeonImageButton {
         this.field_K = new RgbSprite(var6Lifetime1, var7Lifetime1);
         this.field_H = new RgbSprite(var6Lifetime1, var7Lifetime1);
         this.field_z = new RgbSprite(var6Lifetime1, var7Lifetime1);
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         this.field_K.bindAsRenderTarget();
         DungeonOverviewScreen.field_v.drawString(var15, 0, la.field_b.field_H, 12632256, -1);
         if (var4 == null) {
@@ -322,7 +322,7 @@ final class lk extends DungeonImageButton {
           this.field_z.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           this.field_K.drawSilhouette(0, 0, 12690143);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           this.field_K.field_A = this.field_x - var7Lifetime1 >> 1;
           this.field_K.field_w = 60;
           this.field_H.field_w = 60;
@@ -340,7 +340,7 @@ final class lk extends DungeonImageButton {
         this.field_z.bindAsRenderTarget();
         SoftwareRasterizer.clearRaster();
         this.field_K.drawSilhouette(0, 0, 12690143);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         this.field_K.field_A = this.field_x - var7Lifetime1 >> 1;
         this.field_K.field_w = 60;
         this.field_H.field_w = 60;

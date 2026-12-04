@@ -245,14 +245,14 @@ abstract class DungeonWidget extends IntrusiveNode {
         int var2 = 0;
         int var3 = DungeonAssault.field_K;
         RgbSprite var1 = new RgbSprite(11, 11);
-        jh.a(var1);
+        NormalMappedRenderTargetStack.pushColorRenderTarget(var1);
         if (param0 <= 105) {
           return (RgbSprite) null;
         }
         for (var2 = 0; var2 < 5; var2++) {
           SoftwareRasterizer.drawHorizontalLine(var2, 3 + var2, 11 - 2 * var2, 65793);
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         return var1;
     }
 

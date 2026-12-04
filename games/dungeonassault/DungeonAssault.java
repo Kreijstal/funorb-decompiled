@@ -60,7 +60,7 @@ public final class DungeonAssault extends NetworkGameClient {
                   }
                 } else {
                   if (RaiderDetailsTooltip.a(mn.field_b, (byte) -120)) {
-                    bf.field_f[mn.field_b].updateScreen(true);
+                    GlowingOrbAnimation.field_f[mn.field_b].updateScreen(true);
                   }
                 }
               } else {
@@ -460,7 +460,7 @@ public final class DungeonAssault extends NetworkGameClient {
                   if (2 != Bzip2State.field_z) {
                     continue scanLoop1;
                   }
-                  ((RenownRankingsScreen) (bf.field_f[2])).a(var6Lifetime1 != 0, var4, 0, var5Lifetime1, var3Lifetime2, var20);
+                  ((RenownRankingsScreen) (GlowingOrbAnimation.field_f[2])).a(var6Lifetime1 != 0, var4, 0, var5Lifetime1, var3Lifetime2, var20);
                   continue scanLoop1;
                 }
                 if (hc.field_c == 62) {
@@ -633,7 +633,7 @@ public final class DungeonAssault extends NetworkGameClient {
           sb.clearStaticReferences((byte) -88);
           fo.clearStaticReferences((byte) -73);
           t.a(-11353);
-          jh.clearStaticReferences();
+          NormalMappedRenderTargetStack.clearStaticReferences();
           NetworkGameClient.clearStaticReferences(-1);
           ClientException.b(-30719);
           GameAppletShell.a(false);
@@ -819,7 +819,7 @@ public final class DungeonAssault extends NetworkGameClient {
           ag.clearStaticReferences(16760896);
           DisplayMode.clearStaticReferences((byte) -35);
           OverheadDungeonViewport.c((byte) 114);
-          IsometricDungeonViewport.d(77);
+          IsometricDungeonViewport.clearViewportStaticReferences(77);
           RaidSetupAndResultsDialog.f((byte) -88);
           oj.clearStaticReferences((byte) -29);
           uo.clearStaticReferences(-90);
@@ -909,7 +909,7 @@ public final class DungeonAssault extends NetworkGameClient {
           SaveChangesDialog.d(-121);
           DungeonConfirmationDialog.clearConfirmationDialogReferences(88);
           FindDragonDialog.resetStaticState((byte) 58);
-          bf.clearStaticReferences((byte) 85);
+          GlowingOrbAnimation.clearStaticReferences((byte) 85);
           me.clearStaticReferences(36);
           ef.clearStaticReferences((byte) 111);
           ao.clearDeclaredStaticReferences(10625);
@@ -935,7 +935,7 @@ public final class DungeonAssault extends NetworkGameClient {
           mm.a(127);
           ub.clearStaticReferences((byte) 123);
           ue.clearStaticReferences((byte) 36);
-          pi.clearStaticReferences(11877);
+          WidgetStyle.clearStaticReferences(11877);
           TextLineMetrics.clearStaticReferences(400);
           AccountNameAvailabilityValidator.clearStaticReferences((byte) 102);
           PasswordValidator.clearDeclaredStaticReferences(1);
@@ -982,26 +982,26 @@ public final class DungeonAssault extends NetworkGameClient {
             stackIn_46_0 = ~var2_int;
             stackIn_46_1 = -5;
             if (stackIn_46_0 == stackIn_46_1) {
-              bf.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new DungeonBuilderScreen());
+              GlowingOrbAnimation.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new DungeonBuilderScreen());
             } else {
               if (var2_int == 5) {
-                bf.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new RaiderRecruitmentScreen());
+                GlowingOrbAnimation.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new RaiderRecruitmentScreen());
               } else {
                 if (var2_int == 2) {
-                  bf.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new RenownRankingsScreen());
+                  GlowingOrbAnimation.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new RenownRankingsScreen());
                 } else {
                   if (var2_int != 3) {
                     if (var2_int == 13) {
-                      bf.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new IntroSequenceScreen());
+                      GlowingOrbAnimation.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new IntroSequenceScreen());
                     } else {
                       if (var2_int == 7) {
-                        bf.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new InstructionsScreen());
+                        GlowingOrbAnimation.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new InstructionsScreen());
                       } else {
-                        bf.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new MenuScreen(var2_int));
+                        GlowingOrbAnimation.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new MenuScreen(var2_int));
                       }
                     }
                   } else {
-                    bf.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new DungeonOverviewScreen());
+                    GlowingOrbAnimation.field_f[var2_int] = (DungeonAssaultScreen) ((Object) new DungeonOverviewScreen());
                   }
                 }
               }
@@ -1010,7 +1010,7 @@ public final class DungeonAssault extends NetworkGameClient {
           }
           mn.field_b = 13;
           Bzip2State.field_z = 13;
-          bf.field_f[13].initializeScreen(false);
+          GlowingOrbAnimation.field_f[13].initializeScreen(false);
           if (ScrollableWidgetContainer.c(true)) {
             gm.field_d = null;
           }

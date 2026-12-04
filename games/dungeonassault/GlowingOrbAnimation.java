@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bf {
+final class GlowingOrbAnimation {
     private int[] field_n;
     static int field_k;
     private int[] field_j;
@@ -18,7 +18,7 @@ final class bf {
     static tf field_m;
     static RgbSprite[] field_e;
 
-    private final void a(int param0, int param1) {
+    private final void initializeOrbParticlesAndPalettes(int param0, int param1) {
         int var3;
         int var4;
         int var5;
@@ -55,7 +55,7 @@ final class bf {
         return;
     }
 
-    final static void a(String param0, TextLineMetrics param1, int param2, BitmapFont param3, int param4) {
+    final static void computeJustifiedCaretPositions(String param0, TextLineMetrics param1, int param2, BitmapFont param3, int param4) {
         int var7 = 0;
         RuntimeException stackIn_21_0 = null;
         StringBuilder stackIn_21_1 = null;
@@ -73,7 +73,7 @@ final class bf {
         var9 = DungeonAssault.field_K;
         try {
           if (param4 != 15553) {
-            bf.clearStaticReferences((byte) -113);
+            GlowingOrbAnimation.clearStaticReferences((byte) -113);
           }
           var5_int = 0;
           var6 = -1;
@@ -121,7 +121,7 @@ final class bf {
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawDecoratedInterfaceFrame(boolean param0, int param1) {
         int var2_int = 0;
         int var4 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -153,12 +153,12 @@ final class bf {
           }
           ArchiveRequest.a(32, true, 468, 108, 8);
           ByteStorage.a(41, (byte) 77, 558, 416, true);
-          ad.field_e.h(41, 48);
-          ad.field_e.j(-ad.field_e.field_d + 599, 48);
-          ad.field_e.f(164 - ad.field_e.field_d, 40 - ad.field_e.field_b);
-          ad.field_e.i(172, -ad.field_e.field_b + 40);
-          ad.field_e.f(-ad.field_e.field_d + 468, -ad.field_e.field_b + 40);
-          ad.field_e.i(476, -ad.field_e.field_b + 40);
+          ad.field_e.draw(41, 48);
+          ad.field_e.drawFlippedHorizontal(-ad.field_e.field_d + 599, 48);
+          ad.field_e.drawFlippedBothAxes(164 - ad.field_e.field_d, 40 - ad.field_e.field_b);
+          ad.field_e.drawFlippedVertical(172, -ad.field_e.field_b + 40);
+          ad.field_e.drawFlippedBothAxes(-ad.field_e.field_d + 468, -ad.field_e.field_b + 40);
+          ad.field_e.drawFlippedVertical(476, -ad.field_e.field_b + 40);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -167,7 +167,7 @@ final class bf {
         }
     }
 
-    final void a(int param0, int param1, boolean param2, int param3) {
+    final void drawGlowingOrb(int param0, int param1, boolean param2, int param3) {
         int var7;
         int var9;
         int var10;
@@ -323,7 +323,7 @@ final class bf {
         }
     }
 
-    final void a(int param0) {
+    final void advanceOrbParticles(int param0) {
         int var2;
         double var3;
         int var5;
@@ -392,22 +392,22 @@ final class bf {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, String param4) {
+    final static void loadRoomAnimationSet(int param0, int param1, int param2, int param3, String param4) {
         try {
           ByteArrayPoolSupport.a(param2, param4 + "_defeat", param1, param0, 125, 96, param4 + "_special", param4 + "_reveal");
           if (param3 != -18228) {
-            bf.clearStaticReferences((byte) -43);
+            GlowingOrbAnimation.clearStaticReferences((byte) -43);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "bf.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
-    bf(int param0) {
+    GlowingOrbAnimation(int param0) {
         int var2 = 0;
-        this.a(param0, 31);
+        this.initializeOrbParticlesAndPalettes(param0, 31);
         for (var2 = 0; var2 < 100; var2++) {
-          this.a(-105);
+          this.advanceOrbParticles(-105);
         }
     }
 

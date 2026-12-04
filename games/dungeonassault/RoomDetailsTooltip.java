@@ -33,7 +33,7 @@ final class RoomDetailsTooltip extends DungeonTooltip {
         int var9Lifetime1;
         int var12Lifetime1;
         var15 = DungeonAssault.field_K;
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         var3 = InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_h.field_t, (byte) -48);
         var4 = jn.a(var3, new int[]{param1}, -98, la.field_b);
         var5 = var4.length;
@@ -109,7 +109,7 @@ final class RoomDetailsTooltip extends DungeonTooltip {
             var17++;
           }
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         return var10;
     }
 
@@ -139,7 +139,7 @@ final class RoomDetailsTooltip extends DungeonTooltip {
         int var10;
         String var11;
         var10 = DungeonAssault.field_K;
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         var2 = this.field_h.field_o;
         if (var2 == null &&
           this.field_h.field_b) {
@@ -172,7 +172,7 @@ final class RoomDetailsTooltip extends DungeonTooltip {
             DungeonOverviewScreen.field_v.drawCentred((String) (var9), 100, var6, 16777215, -1);
           }
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         var7 = 119 % ((param0 + 58) / 35);
         return var5;
     }

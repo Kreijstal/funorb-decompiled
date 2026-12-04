@@ -43,13 +43,13 @@ final class rb extends InteractiveWidget {
         var6 = DungeonAssault.field_K;
         try {
           var7 = new RgbSprite(param1.field_y + param0 * 2, param1.field_v + param0 * 2);
-          jh.a(var7);
+          NormalMappedRenderTargetStack.pushColorRenderTarget(var7);
           for (var5 = 0; var5 < param0; var5++) {
             param1.drawSilhouette(-param1.field_w + param0, param0 - param1.field_A, param2);
             SoftwareRasterizer.blurRectangle(1, 1, 0, 0, var7.field_y, var7.field_v);
           }
           param1.drawSilhouette(param0 - param1.field_w, -param1.field_A + param0, 0);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           var7.field_A = param1.field_A - param0;
           var7.field_w = param1.field_w - param0;
           var5Lifetime1 = 64 / ((34 - param3) / 42);

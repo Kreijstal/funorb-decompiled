@@ -159,7 +159,7 @@ final class HorizontalScrollbar extends DungeonWidget {
         var5 = DungeonAssault.field_K;
         try {
           var6 = new RgbSprite(param1 * 2 + param2.field_y, 2 * param1 + param2.field_v);
-          jh.a(var6);
+          NormalMappedRenderTargetStack.pushColorRenderTarget(var6);
           SoftwareRasterizer.fillRectangle(0, 0, var6.field_y, var6.field_v, 16777215);
           for (var4 = 0; param1 > var4; var4++) {
             param2.drawSilhouette(param1 - param2.field_w, param1 - param2.field_A, 0);
@@ -167,7 +167,7 @@ final class HorizontalScrollbar extends DungeonWidget {
           }
           var6.makeTransparentPixelsOpaque();
           param2.drawSilhouette(param1 - param2.field_w, param1 - param2.field_A, 0);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           if (param0 != -112) {
             stackIn_6_0 = (RgbSprite) null;
             return stackIn_6_0;

@@ -87,7 +87,7 @@ final class mf {
         int var5 = param3 + param2 * 2;
         int var6 = param1 + 2 * param2;
         RgbSprite var7 = new RgbSprite(var5, var6);
-        jh.a(var7);
+        NormalMappedRenderTargetStack.pushColorRenderTarget(var7);
         int var8 = 16711935 & param0;
         int var9 = param0 & 65280;
         int var11 = 72 / ((param4 - 11) / 53);
@@ -97,7 +97,7 @@ final class mf {
           SoftwareRasterizer.fillRoundedRectangle(var10, var10, -(2 * var10) + var5, var6 - 2 * var10, -var10 + param2, var13 >>> 8);
         }
         SoftwareRasterizer.fillRectangle(param2, param2, param3, param1, 0);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         var7.field_A = var7.field_A - param2;
         var7.field_w = var7.field_w - param2;
         return var7;

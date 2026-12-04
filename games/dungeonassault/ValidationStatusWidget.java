@@ -134,7 +134,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         String var18 = null;
         var17 = DungeonAssault.field_K;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var6_int = param2.stringWidth(param5);
           var7 = param2.field_E + param2.field_H;
           var8 = new RgbSprite(var6_int, var7);
@@ -169,7 +169,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var8.draw(var11, var12);
           var10.field_w = var10.field_w + var11;
           var10.field_A = var10.field_A + var12;
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           stackIn_10_0 = new pp(var14, var15, var16, var10, param0, param1);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -36,7 +36,7 @@ final class mi {
         int var16 = 0;
         var16 = DungeonAssault.field_K;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var5_int = param2.stringWidth(param1);
           var6 = param2.field_E + param2.field_H;
           var7 = new RgbSprite(var5_int, var6);
@@ -69,7 +69,7 @@ final class mi {
           var7.draw(var10, var11);
           var9.field_w = var9.field_w + var10;
           var9.field_A = var9.field_A + var11;
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           param0.a(var13, var9, var15, var14, 31);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

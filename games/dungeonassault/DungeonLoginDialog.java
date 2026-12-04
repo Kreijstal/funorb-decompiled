@@ -77,14 +77,14 @@ final class DungeonLoginDialog extends DungeonModalDialog {
             var4 = 199 + 83 * var3;
             var5 = 57 + var2 * 86;
             SoftwareRasterizer.fillRectangle(var4, var5, 72, 72, 65793);
-            rp.a(4, 64, (byte) 108, 4 + var4, 64, DialogMessagePane.field_V, var5 + 4);
+            rp.drawBeveledPanelBorder(4, 64, (byte) 108, 4 + var4, 64, DialogMessagePane.field_V, var5 + 4);
           }
         }
         for (var2Lifetime1 = 0; 4 > var2Lifetime1; var2Lifetime1++) {
           var3Lifetime1 = var2Lifetime1 * 130 + 37;
           var4Lifetime1 = 227;
           SoftwareRasterizer.fillRectangle(var3Lifetime1, var4Lifetime1, 96, 96, 65793);
-          rp.a(4, 88, (byte) 108, 4 + var3Lifetime1, 88, DialogMessagePane.field_S, var4Lifetime1 + 4);
+          rp.drawBeveledPanelBorder(4, 88, (byte) 108, 4 + var3Lifetime1, 88, DialogMessagePane.field_S, var4Lifetime1 + 4);
         }
     }
 
@@ -437,15 +437,15 @@ final class DungeonLoginDialog extends DungeonModalDialog {
         RgbSprite var3 = new RgbSprite(this.field_a, this.field_i);
         RgbSprite var4 = new RgbSprite(this.field_a, this.field_i);
         this.field_l = new NormalMappedSprite(var3, var4);
-        jh.a(this.field_l);
+        NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_l);
         if (param0 != 37) {
           return;
         }
-        SingleChildWidgetContainer.a(pi.field_i, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (IntrusiveNode.field_c.field_H + 36 >> 1) + 7, IntrusiveNode.field_c);
+        SingleChildWidgetContainer.a(WidgetStyle.field_i, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (IntrusiveNode.field_c.field_H + 36 >> 1) + 7, IntrusiveNode.field_c);
         this.d((byte) -123);
         SoftwareRasterizer.fillRectangle(44, 64, 141, 53, 65793);
-        rp.a(4, 133, (byte) 108, 48, 45, DialogMessagePane.field_S, 68);
-        jh.b();
+        rp.drawBeveledPanelBorder(4, 133, (byte) 108, 48, 45, DialogMessagePane.field_S, 68);
+        NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
     DungeonLoginDialog(String param0, int param1) {
@@ -511,9 +511,9 @@ final class DungeonLoginDialog extends DungeonModalDialog {
             }
             var12.field_B[var7] = var10 >>> 8;
           }
-          jh.a(var13);
+          NormalMappedRenderTargetStack.pushColorRenderTarget(var13);
           param1.drawWithOpacity(-param1.field_w, -param1.field_A, -param2 + 256);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           stackIn_11_0 = var13;
           return stackIn_11_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

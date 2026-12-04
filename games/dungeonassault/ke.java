@@ -49,7 +49,7 @@ final class ke {
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var4 = param2;
           var5 = new RgbSprite(param2.field_y, param2.field_v);
           var5.bindAsRenderTarget();
@@ -62,7 +62,7 @@ final class ke {
             field_e = -70;
           }
           var7 = rb.a(32, param2, 8421631, (byte) 117);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           stackIn_3_0 = new pp(var4, var5, var6, var7, param3, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

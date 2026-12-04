@@ -122,7 +122,7 @@ final class bl {
           for (var1_intLifetime2 = 0; AccountNameAvailabilityValidator.field_m.length > var1_intLifetime2; var1_intLifetime2++) {
             jg.field_c[var1_intLifetime2] = rb.a(8, AccountNameAvailabilityValidator.field_m[var1_intLifetime2], 16711680, (byte) 124);
           }
-          bf.field_d = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "smoke");
+          GlowingOrbAnimation.field_d = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "smoke");
           bo.field_Kb = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scrollbar_top");
           IntroSequenceScreen.field_y = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scrollbar_bottom");
           qh.field_q = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "scrollbar_slider");
@@ -144,13 +144,13 @@ final class bl {
           var3 = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "cracked_bar_endcap");
           var4 = var3.copy();
           var4.rotateClockwise();
-          ad.field_e = NormalMappedSprite.a(RaiderSelectionWidget.field_Z, "", "interface_crescent");
-          oe.field_m = NormalMappedSprite.a(RaiderSelectionWidget.field_Z, "", "interface_dragon");
-          pi.field_b = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "interface_lattice");
+          ad.field_e = NormalMappedSprite.loadNormalMappedSprite(RaiderSelectionWidget.field_Z, "", "interface_crescent");
+          oe.field_m = NormalMappedSprite.loadNormalMappedSprite(RaiderSelectionWidget.field_Z, "", "interface_dragon");
+          WidgetStyle.field_b = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "interface_lattice");
           jm.field_i = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "button_152");
           oh.a(RaiderSelectionWidget.field_Z, "", 11091, "button_252");
           gh.field_g = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "strategy_buttons", -98);
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var5 = var19.field_y;
           var6 = var19.field_v;
           for (var7_int = 0; var5 * var6 > var7_int; var7_int++) {
@@ -213,7 +213,7 @@ final class bl {
           cf.field_f = new RgbSprite(32, 32);
           cf.field_f.bindAsRenderTarget();
           PlayerDungeonProfile.field_o.drawDownscaledAreaAveraged(0, 0, 32, 32);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           PlayerDungeonProfile.field_o = null;
           nb.field_d = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "base");
           var11 = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "room_icons", -66);
@@ -252,7 +252,7 @@ final class bl {
           sn.field_c = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "torches", -86);
           AccountRegistrationPanel.i(112);
           mf.field_b = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "doormasks", -49);
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           ua.field_b = new NormalMappedSprite[6];
           for (var13_intLifetime2 = 0; var13_intLifetime2 < 6; var13_intLifetime2++) {
             var22Lifetime1 = ri.field_d[var13_intLifetime2];
@@ -266,7 +266,7 @@ final class bl {
             var22Lifetime1.drawSilhouette(0, 0, (1 & var13_intLifetime2) == 0 ? 3199008 : 13684768);
             ua.field_b[var13_intLifetime2] = new NormalMappedSprite(var22Lifetime1, var15_ref_cn);
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           jc.field_c = oh.a(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_baeserker");
           if (param0 > -21) {
             bl.a(false, -71, -26);
@@ -323,7 +323,7 @@ final class bl {
           oh.a(RaiderSelectionWidget.field_Z, "", 11091, "dead_icon");
           DungeonWidget.field_k = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "youarehere");
           fj.field_d = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "spy_icon", -70);
-          bf.field_e = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "sac_icon", -44);
+          GlowingOrbAnimation.field_e = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "sac_icon", -44);
           AccountNameAvailabilityValidator.field_r = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "revive_icon");
           RaiderSelectionWidget.field_T = oh.a(RaiderSelectionWidget.field_Z, "", 11091, "menu_locked");
           n.field_e = pa.a((byte) -103, RaiderSelectionWidget.field_Z, "", "ingot");
@@ -399,7 +399,7 @@ final class bl {
           na.field_w = new tf(IntrusiveNode.field_c, ViewportSizingController.field_q, RegistrationAgreementPane.field_M);
           cg.field_a = new tf(IntrusiveNode.field_c, vd.field_c, RegistrationAgreementPane.field_M);
           RaiderRecruitmentScreen.field_x = new tf(IntrusiveNode.field_c, AwtRasterBuffer.field_e.toUpperCase(), RegistrationAgreementPane.field_M);
-          bf.field_m = new tf(IntrusiveNode.field_c, DisplayNameSelectionPanel.field_K, RegistrationAgreementPane.field_M);
+          GlowingOrbAnimation.field_m = new tf(IntrusiveNode.field_c, DisplayNameSelectionPanel.field_K, RegistrationAgreementPane.field_M);
           kd.field_e = new tf[ie.field_j.length];
           for (var14Lifetime3 = 0; var14Lifetime3 < ie.field_j.length; var14Lifetime3++) {
             kd.field_e[var14Lifetime3] = new tf(DungeonOverviewScreen.field_v, ie.field_j[var14Lifetime3], RegistrationAgreementPane.field_M);

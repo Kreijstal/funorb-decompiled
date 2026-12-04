@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class jh {
+final class NormalMappedRenderTargetStack {
     static RgbSprite field_l;
     static int[] field_d;
     static int[] field_f;
@@ -29,7 +29,7 @@ final class jh {
         field_k = null;
     }
 
-    final static void b() {
+    final static void restoreRenderTarget() {
         field_b = field_b - 1;
         SoftwareRasterizer.setRasterBuffer(field_e[field_b], field_g[field_b], field_k[field_b]);
         SoftwareRasterizer.field_j = field_j[field_b];
@@ -42,16 +42,16 @@ final class jh {
         field_l.field_v = field_k[field_b];
     }
 
-    final static void a(NormalMappedSprite param0) {
-        jh.c();
-        jh.b(param0);
+    final static void pushNormalMappedRenderTarget(NormalMappedSprite param0) {
+        NormalMappedRenderTargetStack.saveRenderTarget();
+        NormalMappedRenderTargetStack.bindNormalMappedSprite(param0);
     }
 
-    private final static void b(NormalMappedSprite param0) {
-        jh.a(param0.field_a, param0.field_c);
+    private final static void bindNormalMappedSprite(NormalMappedSprite param0) {
+        NormalMappedRenderTargetStack.bindColorAndNormalRasters(param0.field_a, param0.field_c);
     }
 
-    final static void c() {
+    final static void saveRenderTarget() {
         field_e[field_b] = SoftwareRasterizer.field_b;
         field_h[field_b] = field_f;
         field_j[field_b] = SoftwareRasterizer.field_j;
@@ -63,12 +63,12 @@ final class jh {
         field_b = field_b + 1;
     }
 
-    final static void a(RgbSprite param0) {
-        jh.c();
+    final static void pushColorRenderTarget(RgbSprite param0) {
+        NormalMappedRenderTargetStack.saveRenderTarget();
         param0.bindAsRenderTarget();
     }
 
-    private final static void a(RgbSprite param0, int[] param1) {
+    private final static void bindColorAndNormalRasters(RgbSprite param0, int[] param1) {
         param0.bindAsRenderTarget();
         field_f = param1;
         field_l.field_B = param1;

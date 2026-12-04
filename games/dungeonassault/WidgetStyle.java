@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pi {
+final class WidgetStyle {
     private boolean field_a;
     static String field_g;
     static String field_i;
@@ -14,7 +14,7 @@ final class pi {
     RgbSprite[] field_e;
     private int field_f;
 
-    final void a(int param0, UiWidget param1, int param2, int param3, an param4) {
+    final void drawWidgetAppearance(int param0, UiWidget param1, int param2, int param3, an param4) {
         BitmapFont stackIn_18_0;
         String stackIn_18_1;
         int stackIn_18_2;
@@ -38,7 +38,7 @@ final class pi {
         String var6 = null;
         RuntimeException var6_ref = null;
         int var7 = 0;
-        pi var8 = null;
+        WidgetStyle var8 = null;
         try {
           sn.a(param0 ^ 116, param1.field_s, this.field_e, param1.field_q + param3, param1.field_v + param2, param1.field_x);
           if (this.field_d != null) {
@@ -90,8 +90,8 @@ final class pi {
             ((BitmapFont) (Object) stackIn_18_0).drawParagraphAlpha(stackIn_18_1, stackIn_21_2, stackIn_24_3, stackIn_24_4, stackIn_24_5, stackIn_24_6, stackIn_24_7, stackIn_25_8, param4.field_f, param4.field_d, param4.field_a);
           }
           if (param0 != 0) {
-            var8 = (pi) null;
-            this.a(false, (pi) null);
+            var8 = (WidgetStyle) null;
+            this.copyStyleTo(false, (WidgetStyle) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -116,25 +116,25 @@ final class pi {
 
     final static boolean c(int param0) {
         if (param0 != -555) {
-          pi.clearStaticReferences(49);
+          WidgetStyle.clearStaticReferences(49);
         }
         return DelegatingCanvas.field_f == SpriteAnimationPlayer.field_d ? true : false;
     }
 
-    final pi a(int param0, int param1) {
+    final WidgetStyle setTextColor(int param0, int param1) {
         if (param0 != -7695) {
           an var4 = (an) null;
-          this.a((UiWidget) null, (byte) 80, (pi) null, -58, (an) null, -78);
+          this.applyStyleOverrides((UiWidget) null, (byte) 80, (WidgetStyle) null, -58, (an) null, -78);
         }
         this.field_f = param1;
         return this;
     }
 
-    final pi d(int param0, int param1) {
+    final WidgetStyle setTextShadowColor(int param0, int param1) {
         this.field_h = param0;
         if (param1 != 216) {
-          pi var4 = (pi) null;
-          this.a(true, (pi) null);
+          WidgetStyle var4 = (WidgetStyle) null;
+          this.copyStyleTo(true, (WidgetStyle) null);
         }
         return this;
     }
@@ -147,14 +147,14 @@ final class pi {
           TextLineMetrics.field_h[param2] = param5;
           TextLineMetrics.field_d[param2] = param3;
           if (param6 != 0) {
-            pi.clearStaticReferences(-9);
+            WidgetStyle.clearStaticReferences(-9);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "pi.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }
     }
 
-    final pi a(RgbSprite[] param0, boolean param1) {
+    final WidgetStyle setFrameSprites(RgbSprite[] param0, boolean param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -162,7 +162,7 @@ final class pi {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param1) {
-            pi.pollAccountCreationResult((byte) 123);
+            WidgetStyle.pollAccountCreationResult((byte) 123);
           }
           this.field_e = param0;
           return this;
@@ -194,7 +194,7 @@ final class pi {
         return MouseInput.field_b;
     }
 
-    final void a(boolean param0, pi param1) {
+    final void copyStyleTo(boolean param0, WidgetStyle param1) {
         param1.field_e = this.field_e;
         param1.field_d = this.field_d;
         if (!param0) {
@@ -212,7 +212,7 @@ final class pi {
         }
     }
 
-    final static void a(int param0, String param1, int[] param2, int param3, BitmapFont param4, int param5) {
+    final static void drawStyledHeading(int param0, String param1, int[] param2, int param3, BitmapFont param4, int param5) {
         tf var6 = new tf(param4, param1, param2);
         if (param0 != 0) {
           return;
@@ -224,16 +224,16 @@ final class pi {
         }
     }
 
-    final pi c(int param0, int param1) {
+    final WidgetStyle setVerticalContentOffset(int param0, int param1) {
         this.field_k = param0;
         if (param1 != -33) {
-          pi var4 = (pi) null;
-          this.a(true, (pi) null);
+          WidgetStyle var4 = (WidgetStyle) null;
+          this.copyStyleTo(true, (WidgetStyle) null);
         }
         return this;
     }
 
-    final static IndexedSprite a(int param0, IndexedSprite param1, int[] param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(int param0, IndexedSprite param1, int[] param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_3_0 = null;
@@ -245,7 +245,7 @@ final class pi {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 1) {
-            pi.clearStaticReferences(-117);
+            WidgetStyle.clearStaticReferences(-117);
           }
           var3 = new IndexedSprite(0, 0, 0);
           var3.field_d = param1.field_d;
@@ -278,7 +278,7 @@ final class pi {
         }
     }
 
-    final void b(int param0) {
+    final void resetAppearance(int param0) {
         this.field_d = null;
         this.field_k = param0;
         this.field_e = null;
@@ -288,13 +288,13 @@ final class pi {
         this.field_c = 256;
     }
 
-    final pi b(int param0, int param1) {
+    final WidgetStyle setHorizontalContentOffset(int param0, int param1) {
         this.field_j = param0;
         int var3 = 107 % ((param1 + 77) / 34);
         return this;
     }
 
-    final static byte[] a(String param0, int param1, String param2, String param3, int param4, int param5, ResourceArchive param6) {
+    final static byte[] assembleArchivedJpeg(String param0, int param1, String param2, String param3, int param4, int param5, ResourceArchive param6) {
         Object stackIn_3_0 = null;
         byte[] stackIn_40_0 = null;
         RuntimeException stackIn_43_0 = null;
@@ -481,7 +481,7 @@ final class pi {
         }
     }
 
-    final void a(UiWidget param0, byte param1, pi param2, int param3, an param4, int param5) {
+    final void applyStyleOverrides(UiWidget param0, byte param1, WidgetStyle param2, int param3, an param4, int param5) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -494,8 +494,8 @@ final class pi {
         int[] var8 = null;
         try {
           if (this.field_a) {
-            param2.a(0, param0, param3, param5, param4);
-            param2.b(0);
+            param2.drawWidgetAppearance(0, param0, param3, param5, param4);
+            param2.resetAppearance(0);
           }
           if (this.field_e != null) {
             param2.field_e = this.field_e;
@@ -511,7 +511,7 @@ final class pi {
           }
           if (param1 != 100) {
             var8 = (int[]) null;
-            pi.a(-106, (IndexedSprite) null, (int[]) null);
+            WidgetStyle.copyIndexedSpriteWithPalette(-106, (IndexedSprite) null, (int[]) null);
           }
           if (this.field_k != -2147483648) {
             param2.field_k = this.field_k;
@@ -558,15 +558,15 @@ final class pi {
         }
     }
 
-    final pi a(byte param0, boolean param1) {
+    final WidgetStyle setDrawBaseBeforeOverrides(byte param0, boolean param1) {
         this.field_a = param1 ? true : false;
         if (param0 >= -34) {
-          this.a(10, 73);
+          this.setTextColor(10, 73);
         }
         return this;
     }
 
-    pi() {
+    WidgetStyle() {
         this.field_a = false;
         this.field_h = -2;
         this.field_d = null;

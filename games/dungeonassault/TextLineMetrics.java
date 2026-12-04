@@ -158,14 +158,14 @@ final class TextLineMetrics {
         field_h = new int[14];
         field_e = new String[]{null, "Rooms you have just placed are <%highlight>surrounded by a blue glow to show they are not yet fixed</col>. You can <col=FF0000>right-click</col> on a newly placed room to remove it, restoring the tile it replaced."};
         field_n = "Orb of War";
-        pi.a(field_i, 180, 0, 33, 460, 88, 0);
-        pi.a(new int[]{2, 13, 14, 28, 7, 11}, 180, 1, 33, 460, 88, 0);
-        pi.a(new int[]{5, 6, 3, 9}, 82, 3, 33, 336, 88, 0);
-        pi.a(new int[]{10}, 180, 6, 33, 460, 410, 0);
-        pi.a(new int[]{16, 10}, 200, 8, 33, 440, 392, 0);
-        pi.a(new int[]{10}, 200, 9, 33, 440, 392, 0);
-        pi.a(new int[]{16, 17}, 180, 10, 33, 460, 400, 0);
-        pi.a(new int[]{9}, 290, 11, 33, 460, 400, 0);
-        pi.a(new int[]{}, 180, 12, 33, 460, 88, 0);
+        WidgetStyle.a(field_i, 180, 0, 33, 460, 88, 0);
+        WidgetStyle.a(new int[]{2, 13, 14, 28, 7, 11}, 180, 1, 33, 460, 88, 0);
+        WidgetStyle.a(new int[]{5, 6, 3, 9}, 82, 3, 33, 336, 88, 0);
+        WidgetStyle.a(new int[]{10}, 180, 6, 33, 460, 410, 0);
+        WidgetStyle.a(new int[]{16, 10}, 200, 8, 33, 440, 392, 0);
+        WidgetStyle.a(new int[]{10}, 200, 9, 33, 440, 392, 0);
+        WidgetStyle.a(new int[]{16, 17}, 180, 10, 33, 460, 400, 0);
+        WidgetStyle.a(new int[]{9}, 290, 11, 33, 460, 400, 0);
+        WidgetStyle.a(new int[]{}, 180, 12, 33, 460, 88, 0);
     }
 }

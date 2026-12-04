@@ -208,7 +208,7 @@ final class ArchiveSourceManager {
         int var6_int = 0;
         int var7 = 0;
         int var8 = DungeonAssault.field_K;
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         SoftwareRasterizer.setClip(param4, param2, param4 + param5, param1 + param2);
         for (var6_int = param2; var6_int < param1 + param2; var6_int = var6_int + param3.field_v) {
           for (var7 = param4; var7 < param5 + param4; var7 = var7 + param3.field_y) {
@@ -219,7 +219,7 @@ final class ArchiveSourceManager {
           return;
         }
         try {
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "je.E(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
         }

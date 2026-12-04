@@ -224,7 +224,7 @@ class DungeonImageButton extends DungeonWidget {
     final static void a(int param0, int param1, int param2, boolean param3) {
         g.field_Hb = param0;
         if (RaiderDetailsTooltip.a(mn.field_b, (byte) -123)) {
-          bf.field_f[mn.field_b].releaseScreenResources();
+          GlowingOrbAnimation.field_f[mn.field_b].releaseScreenResources();
         }
         DungeonImageButton.playDungeonSoundEffect(64, MouseInput.field_f);
         ProceduralTextureGenerator.initializeNoiseLattice();
@@ -243,7 +243,7 @@ class DungeonImageButton extends DungeonWidget {
           return;
         }
         System.gc();
-        bf.field_f[Bzip2State.field_z].initializeScreen(param3);
+        GlowingOrbAnimation.field_f[Bzip2State.field_z].initializeScreen(param3);
         if (Bzip2State.field_z == 12) {
           DebouncedFieldValidator.a(param1 ^ 115, param3);
           return;

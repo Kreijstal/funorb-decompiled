@@ -98,7 +98,7 @@ final class cp extends DungeonImageButton {
           var11 = new RgbSprite(140, var7);
           var12 = new RgbSprite(140, var7);
           var13 = new RgbSprite(140, var7);
-          jh.a(var11);
+          NormalMappedRenderTargetStack.pushColorRenderTarget(var11);
           SoftwareRasterizer.clearRaster();
           var14 = 0;
           for (var15 = 0; var15 < var6.length; var15++) {
@@ -134,16 +134,16 @@ final class cp extends DungeonImageButton {
           SoftwareRasterizer.clearRaster();
           var11.drawSilhouette(0, 0, 16744448);
           al.a(52, var14, false, this.field_S, 16744448);
-          rp.a(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
+          rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           var13.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           var11.drawSilhouette(0, 0, 12690143);
           al.a(52, var14, false, this.field_S, 10449103);
-          rp.a(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
+          rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           var11.bindAsRenderTarget();
           al.a(52, var14, false, this.field_S, 12632256);
-          rp.a(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
-          jh.b();
+          rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           var16 = rb.a(16, var12, 255, (byte) -95);
           var17 = rb.a(16, var12, 16711680, (byte) -75);
           this.setButtonStateSprites(var12, var11, var17, var13, (byte) 126, var16);

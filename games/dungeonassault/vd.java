@@ -29,7 +29,7 @@ final class vd {
             param0 = param0 - var6_int;
             param4 = param4 + var6_int;
           }
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           if (2 == param1) {
             param0 = param0 - var6_int;
           }
@@ -39,15 +39,15 @@ final class vd {
             vd.a(-78, 112, -21, -44, 75, -60);
           }
           while (param0 > var7) {
-            PcmOutputWorker.field_e.b(var7 + param4, param5);
+            PcmOutputWorker.field_e.drawOpaque(var7 + param4, param5);
             var7 = var7 + PcmOutputWorker.field_e.field_d;
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           if (param3 == 2) {
-            wh.field_g.j(-var6_int + param4, param5);
+            wh.field_g.drawFlippedHorizontal(-var6_int + param4, param5);
           }
           if (param1 == 2) {
-            wh.field_g.h(param0 + param4, param5);
+            wh.field_g.draw(param0 + param4, param5);
           }
           if (param3 == 1) {
             for (var7Lifetime1 = 0; 8 > var7Lifetime1; var7Lifetime1++) {

@@ -361,7 +361,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 if (var2 != 4) {
                   if (var2 != 5) {
                     if (6 == var2) {
-                      bf.b(19664);
+                      GlowingOrbAnimation.b(19664);
                     } else {
                       if (var2 != 7) {
                         if (var2 != 8) {

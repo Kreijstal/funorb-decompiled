@@ -114,7 +114,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (param3 != 2316) {
             field_M = -95;
           }
-          var11 = pi.a(param2, param3 - 2316, param5, param0, param4, param1, param6);
+          var11 = WidgetStyle.assembleArchivedJpeg(param2, param3 - 2316, param5, param0, param4, param1, param6);
           var7 = var11;
           if (var11 == null) {
             return null;

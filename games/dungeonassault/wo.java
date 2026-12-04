@@ -19,7 +19,7 @@ final class wo {
         int var6 = param3 + param2;
         RgbSprite var7 = new RgbSprite(var5, var6);
         int var8Lifetime1;
-        jh.a(var7);
+        NormalMappedRenderTargetStack.pushColorRenderTarget(var7);
         for (var8 = 0; var8 < param3; var8++) {
           SoftwareRasterizer.drawHorizontalLine(-1 + (param3 - var8), var8, 1 + 2 * var8, param4);
         }
@@ -30,7 +30,7 @@ final class wo {
         for (var9 = 0; param2 > var9; var9++) {
           SoftwareRasterizer.drawHorizontalLine(var8Lifetime1, param3 + var9, param0, param4);
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         return var7;
     }
 

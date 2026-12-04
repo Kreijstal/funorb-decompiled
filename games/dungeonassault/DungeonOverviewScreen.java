@@ -145,9 +145,9 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         int var5 = IntrusiveNode.field_c.stringWidth(var4);
         int var6 = IntrusiveNode.field_c.field_E + IntrusiveNode.field_c.field_H;
         RgbSprite var7 = new RgbSprite(var5, var6);
-        jh.a(var7);
+        NormalMappedRenderTargetStack.pushColorRenderTarget(var7);
         IntrusiveNode.field_c.drawString(var4, 0, IntrusiveNode.field_c.field_H, 16760960, -1);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         if (param1 != -121) {
           DungeonOverviewScreen.clearStaticReferences((byte) 98);
         }
@@ -243,16 +243,16 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         int stackIn_35_0 = 0;
         pp stackIn_39_0 = null;
         boolean stackIn_40_1 = false;
-        bf[] var2 = null;
+        GlowingOrbAnimation[] var2 = null;
         int var2_int = 0;
         pp var2_ref = null;
         int var3 = 0;
-        bf var4_ref_bf = null;
+        GlowingOrbAnimation var4_ref_bf = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
         int[] var7 = null;
-        bf[] var8 = null;
+        GlowingOrbAnimation[] var8 = null;
         DungeonConfirmationDialog var9 = null;
         int var2_intLifetime1;
         int var3Lifetime1;
@@ -265,7 +265,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           boolean decompiledFrameRemainder0 = true;
           if (var8.length > var3) {
             var4_ref_bf = var8[var3];
-            var4_ref_bf.a(-87);
+            var4_ref_bf.advanceOrbParticles(-87);
             var3++;
             if (var6 == 0) {
               continue;
@@ -373,7 +373,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (ke.a(76, var3)) {
           SoftwareRasterizer.drawRectangleOutline(-4 + var4, -6 + var6, 8 + var5 - var4, var7 + 8, 0);
           DungeonOverviewScreen.b(var4, var6 - 2, var5 - var4, var7, 8421504, 128, 128);
-          rp.a(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
+          rp.drawBeveledPanelBorder(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
           DungeonOverviewScreen.a(var4, -2 + var6, var5 - var4, var7, 224, 64, 3, 128);
           if (DungeonAssault.field_K != 0) {
             MusicPatchEnvelope.field_j.draw(-MusicPatchEnvelope.field_j.field_y + (var4 + var5) >> 1, var6);
@@ -818,8 +818,8 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         TextLineMetrics.field_f[3] = nb.field_e;
         this.field_w = new MenuSelectionInput(TextLineMetrics.field_f[3].length);
         DungeonLoginDialog.a((byte) 121, SaveChangesDialog.field_w);
-        jh.a(this.field_e);
-        bf.a(false, -128);
+        NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
+        GlowingOrbAnimation.drawDecoratedInterfaceFrame(false, -128);
         var7 = new int[4];
         var6 = var7;
         var5 = var6;
@@ -828,13 +828,13 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         SoftwareRasterizer.setClip(41, 48, 599, 416);
         am.field_a.draw(-(am.field_a.field_E / 2) + 320, 48);
         SoftwareRasterizer.restoreClip(var7);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         this.field_s = new tf[this.field_w.field_i];
         this.a((byte) -127);
-        SpriteAnimationPlayer.field_l = new bf[6];
+        SpriteAnimationPlayer.field_l = new GlowingOrbAnimation[6];
         var3 = 0;
         while (var3 < 6) {
-          SpriteAnimationPlayer.field_l[var3] = new bf(OverheadDungeonViewport.field_b[var3]);
+          SpriteAnimationPlayer.field_l[var3] = new GlowingOrbAnimation(OverheadDungeonViewport.field_b[var3]);
           var3++;
           if (var4 != 0) {
             return;
@@ -875,7 +875,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var11 = new RgbSprite(var9, var10);
         var12 = new RgbSprite(var9, var10);
         var13 = new RgbSprite(var9, var10);
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         var11.bindAsRenderTarget();
         field_v.drawString(var8, 0, la.field_b.field_H, var6, -1);
         var12.bindAsRenderTarget();
@@ -885,7 +885,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         SoftwareRasterizer.clearRaster();
         var11.drawSilhouette(0, 0, var7);
         var14 = -55 % ((-49 - param2) / 36);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         var15 = rb.a(16, var12, 255, (byte) 81);
         var16 = rb.a(16, var12, 16711680, (byte) -44);
         var17 = new DungeonImageButton(var11, var13, var15, var12, var16, 0, param0);
@@ -913,7 +913,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         int[] var11 = null;
         DungeonWidget var5Lifetime1;
         var7 = DungeonAssault.field_K;
-        this.field_e.b(0, 0);
+        this.field_e.drawOpaque(0, 0);
         var2 = 0;
         boolean decompiledNaturalLoopExit1 = false;
         while (!(decompiledNaturalLoopExit1 = (!(this.field_w.field_i > var2)))) {
@@ -958,8 +958,8 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           this.field_b.renderDialogBackgroundBuffer((byte) -118);
           break;
         }
-        oe.field_m.h(24, 383);
-        oe.field_m.j(560, 383);
+        oe.field_m.draw(24, 383);
+        oe.field_m.drawFlippedHorizontal(560, 383);
         DungeonOverviewScreen.applyScreenLighting();
         this.field_r.d();
         this.field_t.d();
@@ -999,7 +999,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (null != this.field_b) {
           this.field_b.drawDialog(117);
         }
-        bf.field_m.a(320, 25, 1699);
+        GlowingOrbAnimation.field_m.a(320, 25, 1699);
         return;
     }
 
@@ -1026,7 +1026,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (null != MidiNoteMask.field_j.field_l) {
           SoftwareRasterizer.fillRectangleAlpha(370, 110, 182, 124, 0, 208);
           var4_int = ((lk) (MidiNoteMask.field_j.field_l)).field_O;
-          SpriteAnimationPlayer.field_l[var4_int].a(var3, var2, true, 100);
+          SpriteAnimationPlayer.field_l[var4_int].drawGlowingOrb(var3, var2, true, 100);
           field_v.drawCentred(li.field_b[var4_int], var2, var3 + 90, 0, -1);
           var5 = gm.field_d.field_J[var4_int] + gm.field_d.field_F[var4_int];
           if (ve.a(false)) {

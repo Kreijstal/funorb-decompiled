@@ -75,7 +75,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
         }
         SoftwareRasterizer.drawRectangleOutline(var4, var5, 40, 40, 0);
         SoftwareRasterizer.drawRectangleOutline(4 + var4, 4 + var5, 32, 32, 0);
-        rp.a(6, 32, (byte) 108, 4 + var4, 32, DialogMessagePane.field_S, 4 + var5);
+        rp.drawBeveledPanelBorder(6, 32, (byte) 108, 4 + var4, 32, DialogMessagePane.field_S, 4 + var5);
     }
 
     final static RgbSprite[] a(int param0, int param1, byte param2, int param3, int param4) {
@@ -114,11 +114,11 @@ final class RaiderSelectionWidget extends DungeonImageButton {
           var5_int = 20;
           var6 = 2 * var5_int + 40;
           var7 = 40 + var5_int * 2;
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           this.field_I = this.a(var6, var5_int, 16777088, 3, var7);
           this.field_z = this.a(var6, var5_int, 8421631, 3, var7);
           this.field_H = this.a(var6, var5_int, 16744448, 3, var7);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           this.field_Y = true;
           this.field_n = (DungeonTooltip) ((Object) new RaiderDetailsTooltip(this.field_R, this.field_V));
         } catch (RuntimeException runtimeException) {
@@ -160,7 +160,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
         var15.field_w = -param1;
         var15.field_A = -param1;
         var7 = param2 & 16711935;
-        jh.a(var15);
+        NormalMappedRenderTargetStack.pushColorRenderTarget(var15);
         var8 = param2 & 65280;
         for (var9 = 0; var9 < param4; var9++) {
           for (var10 = 0; param0 > var10; var10++) {
@@ -175,7 +175,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
             }
           }
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         if (param3 != 3) {
           var14 = (RgbSprite) null;
           this.drawNoiseModulatedAdditiveSprite(38, 87, (RgbSprite) null, (byte) 84);

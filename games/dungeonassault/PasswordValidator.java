@@ -23,7 +23,7 @@ final class PasswordValidator extends TextFieldValidator {
           if (param0 < 44) {
             return;
           }
-          ArchiveSourceManager.a((byte) -96, param1, param2, bf.field_d, param4, param3);
+          ArchiveSourceManager.a((byte) -96, param1, param2, GlowingOrbAnimation.field_d, param4, param3);
           var5_int = param4 + SoftwareRasterizer.field_i * param2;
           var6 = -param3 + SoftwareRasterizer.field_i;
           for (var7 = -param1; var7 < 0; var7++) {

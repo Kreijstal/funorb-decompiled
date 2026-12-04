@@ -224,7 +224,7 @@ final class ah {
         String var5 = FindDragonDialog.field_o[param1];
         int var3 = 40 + IntrusiveNode.field_c.stringWidth(var5);
         RgbSprite var4 = new RgbSprite(var3, 32);
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         if (!param0) {
           field_a = (String) null;
         }
@@ -235,7 +235,7 @@ final class ah {
         var4.bindAsRenderTarget();
         ri.field_g.drawScaledSilhouette(0, 0, 32, 32, 0);
         IntrusiveNode.field_c.drawString(var5, 40, 32 + IntrusiveNode.field_c.field_H >> 1, 0, -1);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         ke.field_e = 0;
         pa.field_a = var4;
         sl.field_b = new rh(12 + (var3 >> 1), 32, 8 + var3, 32, 16711680, 768, 224);

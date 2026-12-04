@@ -6,29 +6,29 @@ final class an extends DefaultTextWidgetRenderer {
     static String field_D;
     static int field_w;
     static String field_y;
-    private pi[] field_B;
+    private WidgetStyle[] field_B;
     static String[] field_F;
     static int field_E;
-    private pi field_A;
+    private WidgetStyle field_A;
     static String field_x;
     static String field_z;
 
-    final pi a(int param0, byte param1) {
+    final WidgetStyle a(int param0, byte param1) {
         if (param1 > -81) {
           RgbSprite[] var4 = (RgbSprite[]) null;
           this.a(65, (RgbSprite[]) null, -101);
         }
-        pi dupTemp$0 = new pi();
+        WidgetStyle dupTemp$0 = new WidgetStyle();
         this.field_B[param0] = dupTemp$0;
         return dupTemp$0;
     }
 
     final void a(byte param0, RgbSprite param1) {
         int var4 = 0;
-        pi[] var3 = null;
-        pi var5 = null;
+        WidgetStyle[] var3 = null;
+        WidgetStyle var5 = null;
         int var6 = 0;
-        pi[] var7 = null;
+        WidgetStyle[] var7 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
@@ -127,7 +127,7 @@ final class an extends DefaultTextWidgetRenderer {
           if (param2 >= -55) {
             field_w = -6;
           }
-          bf.field_k = param1;
+          GlowingOrbAnimation.field_k = param1;
           RadialSelectorWidget.field_J = param5;
           CombatState.field_a = param7;
           Raider.field_a = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
@@ -145,14 +145,14 @@ final class an extends DefaultTextWidgetRenderer {
         String stackIn_31_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var6 = null;
-        pi var7 = null;
-        pi var9 = null;
+        WidgetStyle var7 = null;
+        WidgetStyle var9 = null;
         RgbSprite[] var10 = null;
         InteractiveWidget var11 = null;
-        pi var12 = null;
-        pi var13 = null;
-        pi var14 = null;
-        pi var15 = null;
+        WidgetStyle var12 = null;
+        WidgetStyle var13 = null;
+        WidgetStyle var14 = null;
+        WidgetStyle var15 = null;
         try {
           if (param1 instanceof InteractiveWidget) {
             stackIn_3_0 = (UiWidget) (param1);
@@ -165,24 +165,24 @@ final class an extends DefaultTextWidgetRenderer {
             param4 = param4 & var11.field_B;
           }
           var7 = this.field_B[0];
-          this.field_A.b(0);
-          var7.a(param1, (byte) 100, this.field_A, param3, this, param2);
+          this.field_A.resetAppearance(0);
+          var7.applyStyleOverrides(param1, (byte) 100, this.field_A, param3, this, param2);
           if (var11 != null) {
             if (var11.field_E) {
               var12 = this.field_B[1];
               if (var12 != null) {
-                var12.a(param1, (byte) 100, this.field_A, param3, this, param2);
+                var12.applyStyleOverrides(param1, (byte) 100, this.field_A, param3, this, param2);
               }
             }
             if (var11.field_u) {
               var13 = this.field_B[3];
               if (var11.field_y != 0 &&
                 var13 != null) {
-                var13.a(param1, (byte) 100, this.field_A, param3, this, param2);
+                var13.applyStyleOverrides(param1, (byte) 100, this.field_A, param3, this, param2);
               } else {
                 var9 = this.field_B[2];
                 if (var9 != null) {
-                  var9.a(param1, (byte) 100, this.field_A, param3, this, param2);
+                  var9.applyStyleOverrides(param1, (byte) 100, this.field_A, param3, this, param2);
                 }
               }
             }
@@ -190,16 +190,16 @@ final class an extends DefaultTextWidgetRenderer {
           if (param1.isFocused((byte) 20)) {
             var14 = this.field_B[5];
             if (var14 != null) {
-              var14.a(param1, (byte) 100, this.field_A, param3, this, param2);
+              var14.applyStyleOverrides(param1, (byte) 100, this.field_A, param3, this, param2);
             }
           }
           if (!param4) {
             var15 = this.field_B[4];
             if (var15 != null) {
-              var15.a(param1, (byte) 100, this.field_A, param3, this, param2);
+              var15.applyStyleOverrides(param1, (byte) 100, this.field_A, param3, this, param2);
             }
           }
-          this.field_A.a(0, param1, param3, param2, this);
+          this.field_A.drawWidgetAppearance(0, param1, param3, param2, this);
           CachedArchiveSource.c(true);
           if (param0 != 34) {
             var10 = (RgbSprite[]) null;
@@ -225,7 +225,7 @@ final class an extends DefaultTextWidgetRenderer {
         try {
           var4_int = param0;
           if (this.field_B[var4_int] == null) {
-            this.field_B[var4_int] = new pi();
+            this.field_B[var4_int] = new WidgetStyle();
           }
           int var5 = -96 % ((-66 - param2) / 49);
           this.field_B[param0].field_e = param1;
@@ -236,10 +236,10 @@ final class an extends DefaultTextWidgetRenderer {
 
     final void a(RgbSprite[] param0, int param1) {
         int var4 = 0;
-        pi[] var3 = null;
-        pi var5 = null;
+        WidgetStyle[] var3 = null;
+        WidgetStyle var5 = null;
         int var6 = 0;
-        pi[] var7 = null;
+        WidgetStyle[] var7 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -272,17 +272,17 @@ final class an extends DefaultTextWidgetRenderer {
 
     private final void a(int param0, an param1, boolean param2) {
         int var4_int = 0;
-        pi dupTemp$0 = null;
-        pi stackIn_10_0 = null;
+        WidgetStyle dupTemp$0 = null;
+        WidgetStyle stackIn_10_0 = null;
         boolean stackIn_10_1 = false;
-        pi stackIn_11_2 = null;
+        WidgetStyle stackIn_11_2 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
-        pi var5 = null;
-        pi var6 = null;
+        WidgetStyle var5 = null;
+        WidgetStyle var6 = null;
         int var7 = 0;
         var7 = DungeonAssault.field_K;
         try {
@@ -302,11 +302,11 @@ final class an extends DefaultTextWidgetRenderer {
                 if (var6 != null) {
                   stackIn_11_2 = var6;
                 } else {
-                  dupTemp$0 = new pi();
+                  dupTemp$0 = new WidgetStyle();
                   param1.field_B[var4_int] = dupTemp$0;
                   stackIn_11_2 = dupTemp$0;
                 }
-                ((pi) (Object) stackIn_10_0).a(stackIn_10_1, stackIn_11_2);
+                ((WidgetStyle) (Object) stackIn_10_0).copyStyleTo(stackIn_10_1, stackIn_11_2);
               }
             }
             return;
@@ -328,12 +328,12 @@ final class an extends DefaultTextWidgetRenderer {
     }
 
     public an() {
-        this.field_B = new pi[6];
-        this.field_A = new pi();
-        pi dupTemp$0 = new pi();
+        this.field_B = new WidgetStyle[6];
+        this.field_A = new WidgetStyle();
+        WidgetStyle dupTemp$0 = new WidgetStyle();
         this.field_B[0] = dupTemp$0;
-        pi var1 = dupTemp$0;
-        var1.b(0);
+        WidgetStyle var1 = dupTemp$0;
+        var1.resetAppearance(0);
     }
 
     static {

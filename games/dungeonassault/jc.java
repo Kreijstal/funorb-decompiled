@@ -24,20 +24,20 @@ final class jc {
             param2 = param2 + var6_int;
             param0 = param0 - var6_int;
           }
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           if (2 == param5) {
             param0 = param0 - var6_int;
           }
           SoftwareRasterizer.setClip(param1, param2, 8 + param1, param0 + param2);
           for (var7 = 0; var7 < param0; var7 = var7 + MatchingFieldValidator.field_o.field_b) {
-            MatchingFieldValidator.field_o.b(param1, param2 + var7);
+            MatchingFieldValidator.field_o.drawOpaque(param1, param2 + var7);
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           if (2 == param3) {
-            ac.field_w.j(param1, -var6_int + param2);
+            ac.field_w.drawFlippedHorizontal(param1, -var6_int + param2);
           }
           if (param5 == 2) {
-            ac.field_w.h(param1, param0 + param2);
+            ac.field_w.draw(param1, param0 + param2);
           }
           if (1 == param3) {
             for (var7Lifetime1 = 0; 8 > var7Lifetime1; var7Lifetime1++) {

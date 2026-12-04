@@ -52,7 +52,7 @@ final class sh {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         try {
-          var2 = bf.field_f[2].field_b;
+          var2 = GlowingOrbAnimation.field_f[2].field_b;
           if (var2 instanceof DungeonLoginDialog) {
             ((DungeonLoginDialog) (var2)).a(param1, 83);
           }

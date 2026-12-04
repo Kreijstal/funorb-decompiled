@@ -167,8 +167,8 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         this.field_s = new rh(580, 394, 80, 160, 255, 197376, 240);
         this.field_w = new tf[ProgressMessageDialog.field_Jb.field_i];
         this.field_z = new DungeonModalDialog();
-        jh.a(this.field_e);
-        bf.a(false, -128);
+        NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
+        GlowingOrbAnimation.drawDecoratedInterfaceFrame(false, -128);
         ByteArrayPoolSupport.field_e = false;
         AwtRasterBuffer.a(0, 640, 0, (byte) 44);
         AwtRasterBuffer.a(0, 640, 40, (byte) 44);
@@ -177,13 +177,13 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         ArchiveRequest.a(32, true, 164, -110, 8);
         ArchiveRequest.a(32, true, 468, -2, 8);
         ByteStorage.a(41, (byte) -98, 558, 416, true);
-        ad.field_e.h(41, 48);
-        ad.field_e.j(-ad.field_e.field_d + 599, 48);
-        ad.field_e.f(164 - ad.field_e.field_d, -ad.field_e.field_b + 40);
-        ad.field_e.i(172, 40 - ad.field_e.field_b);
-        ad.field_e.f(468 - ad.field_e.field_d, 40 - ad.field_e.field_b);
-        ad.field_e.i(476, -ad.field_e.field_b + 40);
-        jh.b();
+        ad.field_e.draw(41, 48);
+        ad.field_e.drawFlippedHorizontal(-ad.field_e.field_d + 599, 48);
+        ad.field_e.drawFlippedBothAxes(164 - ad.field_e.field_d, -ad.field_e.field_b + 40);
+        ad.field_e.drawFlippedVertical(172, 40 - ad.field_e.field_b);
+        ad.field_e.drawFlippedBothAxes(468 - ad.field_e.field_d, 40 - ad.field_e.field_b);
+        ad.field_e.drawFlippedVertical(476, -ad.field_e.field_b + 40);
+        NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
     private final int c(int param0, int param1) {
@@ -213,7 +213,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         int var2Lifetime2;
         var10 = DungeonAssault.field_K;
         super.renderScreen(param0);
-        this.field_e.b(0, 0);
+        this.field_e.drawOpaque(0, 0);
         am.field_a.draw(320 - am.field_a.field_E / 2, 48);
         for (var2 = 0; var2 < -1 + ProgressMessageDialog.field_Jb.field_i; var2++) {
           if (MouseWheelInput.a(var2, (byte) -124)) {
@@ -221,8 +221,8 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             this.c(stackIn_9_1, -33, var2);
           }
         }
-        oe.field_m.h(24, 383);
-        oe.field_m.j(560, 383);
+        oe.field_m.draw(24, 383);
+        oe.field_m.drawFlippedHorizontal(560, 383);
         if (!ByteArrayPoolSupport.field_e) {
           InstructionsScreen.applyScreenLighting();
         }
@@ -284,7 +284,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             var6 = 77;
             var8 = 486;
           }
-          pi.a(0, (String) (var4), RegistrationAgreementPane.field_M, 30 + var6, IntrusiveNode.field_c, var5 + var7);
+          WidgetStyle.drawStyledHeading(0, (String) (var4), RegistrationAgreementPane.field_M, 30 + var6, IntrusiveNode.field_c, var5 + var7);
           var7 = var7 + (5 + var5);
           la.field_b.drawParagraph((String) (var3), 30 + var6, var7, var8 - 60, -30 + var9, 16777215, -1, 0, 0, la.field_b.field_H + la.field_b.field_E);
         }
@@ -321,9 +321,9 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         }
         var10 = stackIn_8_0;
         if (var10 != 0) {
-          rp.a(4, -var4 + var5, (byte) 108, var4, var7, DialogMessagePane.field_V, -2 + var6);
+          rp.drawBeveledPanelBorder(4, -var4 + var5, (byte) 108, var4, var7, DialogMessagePane.field_V, -2 + var6);
         } else {
-          rp.a(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
+          rp.drawBeveledPanelBorder(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
         }
         InstructionsScreen.a(var4, var6 - 2, var5 - var4, var7, 224, 64, 3, 128);
     }
@@ -353,9 +353,9 @@ final class InstructionsScreen extends DungeonAssaultScreen {
           return;
         }
         RgbSprite var7 = new RgbSprite(var5, var6);
-        jh.a(var7);
+        NormalMappedRenderTargetStack.pushColorRenderTarget(var7);
         IntrusiveNode.field_c.drawString(var4, 0, IntrusiveNode.field_c.field_H, 16760960, -1);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         this.field_v = rb.a(8, var7, 16760960, (byte) 77);
         this.field_C = rb.a(16, var7, 6307840, (byte) -105);
         this.field_y = param0;

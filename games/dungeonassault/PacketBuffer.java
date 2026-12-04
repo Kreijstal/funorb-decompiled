@@ -3231,7 +3231,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_raider_selection", param1);
                 if (null != var2) {
-                  pi.field_i = dj.a(var2, false);
+                  WidgetStyle.field_i = dj.a(var2, false);
                 }
                 var2 = gm.a("text_inst_trap", param1);
                 if (var2 != null) {
@@ -3585,7 +3585,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_hint_select_room", false);
                 if (null != var2) {
-                  pi.field_g = dj.a(var2, false);
+                  WidgetStyle.field_g = dj.a(var2, false);
                 }
                 var2 = gm.a("text_hint_select_raider", param1);
                 if (var2 != null) {

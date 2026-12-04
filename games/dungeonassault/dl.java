@@ -59,11 +59,11 @@ final class dl {
         IterableNodeHashTable.field_e = null;
         pe.field_l = null;
         var2 = lk.field_T;
-        lk.field_T = bf.field_k;
+        lk.field_T = GlowingOrbAnimation.field_k;
         if (param1 == 51) {
           Raider.field_a.field_c = 2;
           Raider.field_a.field_h = Raider.field_a.field_h + 1;
-          bf.field_k = var2;
+          GlowingOrbAnimation.field_k = var2;
           if (Raider.field_a.field_h >= 2 &&
             51 == param1) {
             return 2;
@@ -76,7 +76,7 @@ final class dl {
           if (param1 != 50) {
             Raider.field_a.field_c = 1;
             Raider.field_a.field_h = Raider.field_a.field_h + 1;
-            bf.field_k = var2;
+            GlowingOrbAnimation.field_k = var2;
             if (Raider.field_a.field_h >= 2 &&
               51 == param1) {
               return 2;
@@ -92,7 +92,7 @@ final class dl {
           }
           Raider.field_a.field_c = 5;
           Raider.field_a.field_h = Raider.field_a.field_h + 1;
-          bf.field_k = var2;
+          GlowingOrbAnimation.field_k = var2;
           if (Raider.field_a.field_h >= 2) {
             if (51 == param1) {
               return 2;

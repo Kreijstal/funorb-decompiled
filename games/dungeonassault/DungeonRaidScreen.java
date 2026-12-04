@@ -329,7 +329,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         for (var2_int = 0; var2_int < 6; var2_int++) {
           DungeonWidgetContainer.field_I[var2_int] = 110 - la.field_b.field_H * (var2_int * 4) / 3;
         }
-        jh.a(this.field_e);
+        NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
         DungeonRaidScreen.a(this.field_e, 0, 0, 640, 480, 320, 240);
         PasswordValidator.a(82, 82, 398, 336, 152);
         PasswordValidator.a(118, 72, 408, 185, 0);
@@ -338,8 +338,8 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         ArchiveRequest.a(32, true, 468, 115, 8);
         ArchiveRequest.a(352, true, 32, -39, 48);
         ArchiveRequest.a(352, true, 600, 103, 48);
-        ArchiveSourceManager.a((byte) -99, 352, 48, pi.field_b, 0, 32);
-        ArchiveSourceManager.a((byte) -113, 352, 48, pi.field_b, 608, 32);
+        ArchiveSourceManager.a((byte) -99, 352, 48, WidgetStyle.field_b, 0, 32);
+        ArchiveSourceManager.a((byte) -113, 352, 48, WidgetStyle.field_b, 608, 32);
         AwtRasterBuffer.a(0, 640, 0, (byte) 118);
         AwtRasterBuffer.a(0, 640, 40, (byte) 65);
         vd.a(200, 2, -14561, 0, 0, 400);
@@ -350,7 +350,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         ke.a(76, 144, 2, 398);
         ke.a(-99, 488, 2, 398);
         DungeonTooltip.drawTextPanelBackdrop((byte) -1, 40, 552, 100, 60);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         rh discarded$2 = new rh(191, 345, 80, 160, 16711680, 768, 249);
         rh discarded$3 = new rh(449, 345, 80, 160, 16711680, 768, 249);
         this.createRaidBoardView((byte) 57);
@@ -653,7 +653,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             }
           } else {
             if (null != this.field_Y.field_u) {
-              this.setRaidMessage(pi.field_g, -8963);
+              this.setRaidMessage(WidgetStyle.field_g, -8963);
             } else {
               this.setRaidMessage(NodeHashTableIterator.field_b, -8963);
             }
@@ -934,7 +934,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               !ByteArrayPoolSupport.field_g) && (var18.field_o & 6) == 0 && (this.field_Y.field_k == 8 ||
               this.field_Y.field_k == 4)) {
               this.selectActiveRaider((byte) 119, var18);
-              this.setRaidMessage(pi.field_g, param0 - 8965);
+              this.setRaidMessage(WidgetStyle.field_g, param0 - 8965);
               this.refreshRaidPresentation(param0 ^ 94);
               gh.a(2, 11);
             }
@@ -1626,7 +1626,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         String var10 = null;
         int var11 = DungeonAssault.field_K;
         this.field_E = this.field_W;
-        jh.c();
+        NormalMappedRenderTargetStack.saveRenderTarget();
         int var2 = -40 + this.field_q.field_b;
         String[] var3 = jn.a(this.field_W, new int[]{var2}, -103, la.field_b);
         int var4 = var3.length;
@@ -1644,7 +1644,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           la.field_b.drawCentred(var10, var2 >> 1, var6, 16777215, -1);
           var6 = var6 + la.field_b.field_H;
         }
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
         this.field_q.showTooltipSprite(var7, 0, true, 116, -var7.field_v + this.field_q.field_y >> 1);
     }
 
@@ -1922,7 +1922,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         DungeonWidget var15Lifetime1;
         var11 = DungeonAssault.field_K;
         super.renderScreen(param0);
-        this.field_e.b(0, 0);
+        this.field_e.drawOpaque(0, 0);
         if (null == this.field_Y) {
           return;
         }
@@ -1994,8 +1994,8 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           var15.drawWidgetBackgroundAtOrigin(65);
           var15 = (DungeonWidget) (this.field_p.nextBackward(4));
         }
-        ad.field_e.i(172, -ad.field_e.field_b + 40);
-        ad.field_e.f(468 - ad.field_e.field_d, 40 - ad.field_e.field_b);
+        ad.field_e.drawFlippedVertical(172, -ad.field_e.field_b + 40);
+        ad.field_e.drawFlippedBothAxes(468 - ad.field_e.field_d, 40 - ad.field_e.field_b);
         if (null != this.field_x) {
           this.field_x.a(320, 24, 1699);
         }
@@ -2335,9 +2335,9 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             }
             var4Lifetime1Lifetime1 = stackIn_64_0 & stackIn_65_1;
             if (var4Lifetime1Lifetime1 == 0) {
-              bf.field_e[1].draw(-16 + RaiderSelectionWidget.field_S, -16 + eh.field_h);
+              GlowingOrbAnimation.field_e[1].draw(-16 + RaiderSelectionWidget.field_S, -16 + eh.field_h);
             } else {
-              bf.field_e[0].draw(-16 + RaiderSelectionWidget.field_S, eh.field_h - 16);
+              GlowingOrbAnimation.field_e[0].draw(-16 + RaiderSelectionWidget.field_S, eh.field_h - 16);
             }
             return true;
           }
@@ -2356,9 +2356,9 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             RaiderSelectionWidget.field_S != -1) {
             if (var2 != this.field_y &&
               (((Raider) (var2)).field_o & 6) == 0) {
-              bf.field_e[0].draw(-16 + RaiderSelectionWidget.field_S, -16 + eh.field_h);
+              GlowingOrbAnimation.field_e[0].draw(-16 + RaiderSelectionWidget.field_S, -16 + eh.field_h);
             } else {
-              bf.field_e[1].draw(RaiderSelectionWidget.field_S - 16, -16 + eh.field_h);
+              GlowingOrbAnimation.field_e[1].draw(RaiderSelectionWidget.field_S - 16, -16 + eh.field_h);
             }
             return true;
           }
@@ -2950,7 +2950,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             }
           } else {
             if (this.field_Y.field_u != null) {
-              this.setRaidMessage(pi.field_g, -8963);
+              this.setRaidMessage(WidgetStyle.field_g, -8963);
             } else {
               this.setRaidMessage(NodeHashTableIterator.field_b, param0 ^ -20056);
             }

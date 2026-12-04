@@ -137,8 +137,8 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
           var14 = new RgbSprite(this.field_a, this.field_i);
           var15 = new RgbSprite(this.field_a, this.field_i);
           this.field_l = new NormalMappedSprite(var14, var15);
-          jh.a(this.field_l);
-          var16.b(16, 16);
+          NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_l);
+          var16.drawOpaque(16, 16);
           DungeonAssaultScreen.a(23, 13, -46 + this.field_a, this.field_i - 34, 256, 32, 8, 128);
           jc.a(-26 + this.field_i, 16, 14, 1, 2, 1);
           jc.a(-26 + this.field_i, this.field_a - 24, 14, 1, 2, 1);
@@ -149,12 +149,12 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
           vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
           jc.a(40, 80, 14, 1, 2, 1);
           jc.a(40, -88 + this.field_a, 14, 1, 2, 1);
-          oe.field_m.h(8, 21);
-          oe.field_m.j(-63 + this.field_a, 21);
-          ad.field_e.i(23, -38 + this.field_i);
-          ad.field_e.f(this.field_a - 39, this.field_i - 38);
+          oe.field_m.draw(8, 21);
+          oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
+          ad.field_e.drawFlippedVertical(23, -38 + this.field_i);
+          ad.field_e.drawFlippedBothAxes(this.field_a - 39, this.field_i - 38);
           SingleChildWidgetContainer.a(this.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         }
         field_q = (String) null;
@@ -165,8 +165,8 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         RgbSprite var11 = new RgbSprite(this.field_a, this.field_i);
         RgbSprite var12 = new RgbSprite(this.field_a, this.field_i);
         this.field_l = new NormalMappedSprite(var11, var12);
-        jh.a(this.field_l);
-        var13.b(16, 16);
+        NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_l);
+        var13.drawOpaque(16, 16);
         DungeonAssaultScreen.a(23, 13, -46 + this.field_a, this.field_i - 34, 256, 32, 8, 128);
         jc.a(-26 + this.field_i, 16, 14, 1, 2, 1);
         jc.a(-26 + this.field_i, this.field_a - 24, 14, 1, 2, 1);
@@ -177,12 +177,12 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
         jc.a(40, 80, 14, 1, 2, 1);
         jc.a(40, -88 + this.field_a, 14, 1, 2, 1);
-        oe.field_m.h(8, 21);
-        oe.field_m.j(-63 + this.field_a, 21);
-        ad.field_e.i(23, -38 + this.field_i);
-        ad.field_e.f(this.field_a - 39, this.field_i - 38);
+        oe.field_m.draw(8, 21);
+        oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
+        ad.field_e.drawFlippedVertical(23, -38 + this.field_i);
+        ad.field_e.drawFlippedBothAxes(this.field_a - 39, this.field_i - 38);
         SingleChildWidgetContainer.a(this.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
-        jh.b();
+        NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
     DungeonConfirmationDialog(String param0, String param1, String param2, String param3, int param4) {

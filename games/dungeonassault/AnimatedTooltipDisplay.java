@@ -47,10 +47,10 @@ final class AnimatedTooltipDisplay {
           }
           this.field_u = param0;
           this.field_r = new RgbSprite(this.field_u.field_y + 4, 4 + this.field_u.field_v);
-          jh.a(this.field_r);
+          NormalMappedRenderTargetStack.pushColorRenderTarget(this.field_r);
           this.field_u.drawSilhouette(2, 2, 12690143);
           SoftwareRasterizer.blurRectangle(2, 2, 0, 0, this.field_r.field_y, this.field_r.field_v);
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           var7 = this.field_r;
           this.field_r.field_A = -2;
           var7.field_w = -2;
@@ -212,7 +212,7 @@ final class AnimatedTooltipDisplay {
         int[] var16 = null;
         var15 = DungeonAssault.field_K;
         try {
-          jh.c();
+          NormalMappedRenderTargetStack.saveRenderTarget();
           var6_int = -40 + this.field_b;
           var7 = jn.a(param3, new int[]{var6_int}, -121, la.field_b);
           var8 = var7.length;
@@ -233,7 +233,7 @@ final class AnimatedTooltipDisplay {
             la.field_b.drawCentred(var14, var6_int >> 1, var10, param4, -1);
             var10 = var10 + la.field_b.field_H;
           }
-          jh.b();
+          NormalMappedRenderTargetStack.restoreRenderTarget();
           this.a(1929, param0, var11);
           if (param2 != 91) {
             var16 = (int[]) null;
