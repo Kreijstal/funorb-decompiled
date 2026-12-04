@@ -488,7 +488,7 @@ abstract class FunOrbClient extends GameApplet {
             LoginCredentials.booleanState0086) {
             LobbyPlayerRow.performAction1609(false, AchievementsAndQuickChatState.canvasState0001);
             this.recreateAppletCanvas((byte) -91);
-            ChatMessage.performAction0668(AchievementsAndQuickChatState.canvasState0001, (byte) -97);
+            ChatMessage.attachCanvasKeyboardMouseAndWheelInput(AchievementsAndQuickChatState.canvasState0001, (byte) -97);
           }
           if (PasswordValidator.booleanArrayState0010[8]) {
             GameMenuOption.performAction0404(integerArgument2 - 82);
@@ -740,7 +740,7 @@ abstract class FunOrbClient extends GameApplet {
           UiComponent.initializeArchiveNetwork(this.integerState0058, this.integerState0055, AgeValidator.integerState0360, integerArgument3, this.integerState0057, this.stringState0042, GzipDecompressor.platformServiceState0003, 0, this.integerState0059);
           GameBoardSet.initializePunctuationKeyMappings(120);
           LobbyOptionAndOverlaySupport.mouseWheelInputState0001 = ResizableModalDialog.createMouseWheelInput(-22);
-          ChatMessage.performAction0668(AchievementsAndQuickChatState.canvasState0001, (byte) -71);
+          ChatMessage.attachCanvasKeyboardMouseAndWheelInput(AchievementsAndQuickChatState.canvasState0001, (byte) -71);
           InterfaceGeometryAndChatSupport.integerState0262 = integerArgument1;
           DefaultTextWidgetRenderer.integerState0014 = integerArgument7;
           PopupLayoutAndChatInputSupport.integerState0856 = integerArgument4;

@@ -24,7 +24,7 @@ final class HuffmanCodec {
           if (null == MultiplayerRankingTable.fullscreenCanvasState0001) {
             integerLocal1 = 3;
           } else {
-            ChatMessage.performAction0668(MultiplayerRankingTable.fullscreenCanvasState0001, (byte) -42);
+            ChatMessage.attachCanvasKeyboardMouseAndWheelInput(MultiplayerRankingTable.fullscreenCanvasState0001, (byte) -42);
             integerLocal1 = 2;
           }
         } else {

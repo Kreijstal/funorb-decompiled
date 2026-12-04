@@ -47,7 +47,7 @@ final class ChatMessage {
         return HighscorePlayerNameEntry.canSendPrivateQuickChatTo(TextLayout.stringState0081, 113, LoginCredentialPayload.longState0017);
     }
 
-    final static void performAction0668(java.awt.Canvas canvasArgument1, byte byteArgument2) {
+    final static void attachCanvasKeyboardMouseAndWheelInput(java.awt.Canvas canvasArgument1, byte byteArgument2) {
         java.awt.Canvas canvasLocal1 = null;
         RuntimeException stackRuntimeExceptionLocal2 = null;
         StringBuilder stackStringBuilderLocal3 = null;
@@ -58,7 +58,7 @@ final class ChatMessage {
           ProxyAuthenticationRequiredException.attachKeyboardListeners((java.awt.Component) ((Object) canvasArgument1), false);
           if (byteArgument2 >= -29) {
             canvasLocal1 = (java.awt.Canvas) null;
-            ChatMessage.performAction0668((java.awt.Canvas) null, (byte) -79);
+            ChatMessage.attachCanvasKeyboardMouseAndWheelInput((java.awt.Canvas) null, (byte) -79);
           }
           DialWidgetPainter.attachMouseListeners(-2204, (java.awt.Component) ((Object) canvasArgument1));
           if (LobbyOptionAndOverlaySupport.mouseWheelInputState0001 != null) {

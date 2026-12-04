@@ -367,7 +367,7 @@ final class BirthDateTextFields extends BirthDateInput {
         int integerLocal4 = 0;
         int integerLocal5 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
-          AccountValidationResult.performAction0205(true);
+          AccountValidationResult.clearMainMenuState(true);
           LoginCredentialKind.mixedSupport072State0001 = null;
           ComponentContainer.gameSessionState0002 = new GameSession(false, 0, false, 0, 0, 3, 0, (String[]) null, 0, false, booleanArgument2, booleanArgument1);
           if (!booleanArgument2) {

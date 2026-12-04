@@ -9,7 +9,7 @@ final class PcmResampler {
     private int integerState0346;
     private int[][] integerArrayArrayState0013;
 
-    final static QuickChatParameterKind computeMixedSupport1060783(int integerArgument1, int integerArgument2) {
+    final static QuickChatParameterKind findQuickChatParameterKindById(int integerArgument1, int integerArgument2) {
         int integerLocal1 = 0;
         QuickChatParameterKind[] mixedSupport106ArrayLocal2;
         int integerLocal3;

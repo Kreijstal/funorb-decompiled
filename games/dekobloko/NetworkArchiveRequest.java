@@ -25,7 +25,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         return longArgument1 ^ longArgument2;
     }
 
-    public static void performAction1251(byte byteArgument1) {
+    public static void clearSocialPromptAndArtworkReferences(byte byteArgument1) {
         stringArrayState0031 = null;
         stringState0427 = null;
         stringState0429 = null;

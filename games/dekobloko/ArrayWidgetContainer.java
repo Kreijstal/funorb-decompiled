@@ -267,7 +267,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
         }
     }
 
-    public static void performAction1162(boolean booleanArgument1) {
+    public static void clearLobbySortAndWidgetReferences(boolean booleanArgument1) {
         stringArrayState0025 = null;
         nodeDequeState0022 = null;
         booleanArrayState0007 = null;
@@ -419,7 +419,7 @@ abstract class ArrayWidgetContainer extends UiComponent implements WidgetContain
         }
     }
 
-    final static EmailValidationError computeEmailValidationError1152(byte byteArgument1, String stringArgument2) {
+    final static EmailValidationError rejectNumericEmailDomainSuffix(byte byteArgument1, String stringArgument2) {
         int integerLocal1 = 0;
         RuntimeException runtimeExceptionLocal2 = null;
         int integerLocal3 = 0;

@@ -60,10 +60,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
         return AppletSessionCookie.stringState0372;
     }
 
-    final static void performAction0335(boolean booleanArgument1) {
+    final static void clearActiveNamePrompt(boolean booleanArgument1) {
         PopupLayoutAndChatInputSupport.sceneWidgetPart004State0001 = null;
         if (!booleanArgument1) {
-          ProxyAuthenticationRequiredException.performAction0335(true);
+          ProxyAuthenticationRequiredException.clearActiveNamePrompt(true);
         }
     }
 

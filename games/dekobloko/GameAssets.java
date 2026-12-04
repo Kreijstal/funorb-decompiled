@@ -13,7 +13,7 @@ final class GameAssets {
     static int integerState0747;
     static AccountFlowStage mixedSupport004State0004;
 
-    public static void performAction1493(byte byteArgument1) {
+    public static void clearAccountAndMatchResultReferences(byte byteArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         try {

@@ -102,7 +102,7 @@ final class AchievementSubmission extends HashNode {
             try {
               uRLLocal1 = new java.net.URL(appletArgument2.getCodeBase(), "toserverlist.ws");
               if (byteArgument1 != 96) {
-                AchievementSubmission.performAction0908((byte) 42);
+                AchievementSubmission.clearAchievementAndNoticeReferences((byte) 42);
               }
               appletArgument2.getAppletContext().showDocument(AppletNavigationContext.applySessionOverridesToUrl(uRLLocal1, byteArgument1 ^ -97, appletArgument2), "_top");
               return;
@@ -131,7 +131,7 @@ final class AchievementSubmission extends HashNode {
         }
     }
 
-    public static void performAction0908(byte byteArgument1) {
+    public static void clearAchievementAndNoticeReferences(byte byteArgument1) {
         validationStatusState0003 = null;
         sceneWidgetPart008State0004 = null;
         stringState0313 = null;

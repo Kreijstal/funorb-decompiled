@@ -413,7 +413,7 @@ final class GameplayControls {
         }
     }
 
-    public static void performAction1747(byte byteArgument1) {
+    public static void clearLobbyBrowserAndChatReferences(byte byteArgument1) {
         sceneWidgetPart005State0003 = null;
         byteArrayArrayState0011 = (byte[][]) null;
         stringState0595 = null;

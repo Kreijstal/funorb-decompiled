@@ -54,7 +54,7 @@ final class AccountTextUtilities {
           if (integerArgument2 != -2734) {
             AccountTextUtilities.clearStaticReferences((byte) 4);
           }
-          stackEmailValidationErrorLocal13 = ArrayWidgetContainer.computeEmailValidationError1152((byte) 86, stringArrayLocal4[stringArrayLocal4.length - 1]);
+          stackEmailValidationErrorLocal13 = ArrayWidgetContainer.rejectNumericEmailDomainSuffix((byte) 86, stringArrayLocal4[stringArrayLocal4.length - 1]);
           return stackEmailValidationErrorLocal13;
         } catch (java.lang.RuntimeException caughtParameterLocal18) {
           caughtExceptionLocal17 = caughtParameterLocal18;

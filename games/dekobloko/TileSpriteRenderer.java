@@ -7,7 +7,7 @@ final class TileSpriteRenderer {
     static float floatState0002;
     static String stringState0086;
 
-    final static void performAction0244(int integerArgument1, SceneWidget sceneWidgetArgument2, int integerArgument3) {
+    final static void openChatVisibilityContextMenu(int integerArgument1, SceneWidget sceneWidgetArgument2, int integerArgument3) {
         PlayerContextMenu mixedSupport099Local1 = null;
         RgbSprite rgbSpriteLocal2 = null;
         String stringLocal3 = null;
@@ -199,7 +199,7 @@ final class TileSpriteRenderer {
         try {
           if (byteArgument1 < 112) {
             sceneWidgetLocal5 = (SceneWidget) null;
-            TileSpriteRenderer.performAction0244(-46, (SceneWidget) null, 53);
+            TileSpriteRenderer.openChatVisibilityContextMenu(-46, (SceneWidget) null, 53);
           }
           for (integerLocal1 = 0; rgbSpriteArrayArgument2.length > integerLocal1; integerLocal1++) {
             rgbSpriteLocal3 = rgbSpriteArrayArgument2[integerLocal1];

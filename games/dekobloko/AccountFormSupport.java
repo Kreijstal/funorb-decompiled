@@ -23,7 +23,7 @@ final class AccountFormSupport {
         RuntimeException caughtExceptionLocal7 = null;
         try {
           if (integerArgument1 > -94) {
-            AccountFormSupport.performAction0575(-99);
+            AccountFormSupport.clearLobbyPanelAndTileAssets(-99);
           }
           if (BirthDateValidator.containsNonAsciiAlphanumeric(stringArgument3, 0)) {
             return false;
@@ -134,7 +134,7 @@ final class AccountFormSupport {
         StartupScreenshotAndLobbySupport.integerState0269 = 0;
     }
 
-    public static void performAction0575(int integerArgument1) {
+    public static void clearLobbyPanelAndTileAssets(int integerArgument1) {
         indexedSpriteArrayState0003 = null;
         stringState0201 = null;
         stringState0200 = null;

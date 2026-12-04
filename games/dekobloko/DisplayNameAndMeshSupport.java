@@ -89,7 +89,7 @@ final class DisplayNameAndMeshSupport extends HashNode {
             byteArrayLocal61 = mixedSupport138Local58.byteArrayState0033;
             GameAssets.groupBucketedFacesByPriority(byteArrayLocal61, -25724, 0, VerticalScrollPane.integerArrayState0170, 0);
           } else {
-            SectorCacheStore.performAction0900(2);
+            SectorCacheStore.compactFaceDepthBuckets(2);
           }
           integerArrayLocal60 = new int[mixedSupport138Argument1.shortState0002];
           integerArrayLocal59 = integerArrayLocal60;
@@ -267,7 +267,7 @@ final class DisplayNameAndMeshSupport extends HashNode {
         }
     }
 
-    public static void performAction1651(int integerArgument1) {
+    public static void clearDialogOptionIndexesAndText(int integerArgument1) {
         integerArrayState0211 = null;
         if (integerArgument1 != -21771) {
           CharSequence charSequenceLocal1 = (CharSequence) null;

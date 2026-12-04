@@ -167,7 +167,7 @@ class HashNode {
         }
     }
 
-    final static String computeString0147(int integerArgument1, String stringArgument2, String stringArgument3, String stringArgument4) {
+    final static String replaceLiteralText(int integerArgument1, String stringArgument2, String stringArgument3, String stringArgument4) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         String stackStringLocal3 = null;

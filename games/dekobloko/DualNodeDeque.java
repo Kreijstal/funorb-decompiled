@@ -182,7 +182,7 @@ final class DualNodeDeque {
         return stackBooleanLocal5;
     }
 
-    public static void performAction0036(int integerArgument1) {
+    public static void clearCrcAndAccountNoticeReferences(int integerArgument1) {
         cRC32State0001 = null;
         stringState0006 = null;
         if (integerArgument1 != 1) {

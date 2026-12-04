@@ -98,7 +98,7 @@ final class StartupArchiveLoadQueue {
         if (byteArgument1 != -128) {
           CharSequence charSequenceLocal1 = (CharSequence) null;
           StartupArchiveLoadQueue.parseDecimalInteger((byte) 49, (CharSequence) null);
-          if (!AccountValidationResult.computeBoolean0203(8192)) {
+          if (!AccountValidationResult.isClientPresentationActive(8192)) {
             return false;
           }
           if ((8 & CipherPacketBuffer.integerState0799) == 0) {
@@ -106,7 +106,7 @@ final class StartupArchiveLoadQueue {
           }
           return false;
         }
-        if (!AccountValidationResult.computeBoolean0203(8192)) {
+        if (!AccountValidationResult.isClientPresentationActive(8192)) {
           return false;
         }
         if ((8 & CipherPacketBuffer.integerState0799) == 0) {

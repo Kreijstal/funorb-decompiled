@@ -110,7 +110,7 @@ final class ReturnedShape {
         }
     }
 
-    public static void performAction1433(boolean booleanArgument1) {
+    public static void clearSoundLoadingAndChatLabels(boolean booleanArgument1) {
         stringState0474 = null;
         stringState0472 = null;
         stringState0473 = null;

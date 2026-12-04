@@ -92,7 +92,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    public static void performAction1827(int integerArgument1) {
+    public static void clearFullscreenAndLobbyDisplayReferences(int integerArgument1) {
         stringState0633 = null;
         sceneWidgetState0151 = null;
         stringState0636 = null;

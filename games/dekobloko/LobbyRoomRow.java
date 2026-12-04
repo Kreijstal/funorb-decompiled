@@ -51,7 +51,7 @@ final class LobbyRoomRow extends SceneWidget {
     SceneWidget sceneWidgetState0145;
     static int integerState0847;
 
-    public static void performAction1712(byte byteArgument1) {
+    public static void clearLobbyRoomAndAccountReferences(byte byteArgument1) {
         rgbSpriteArrayArrayState0013 = (RgbSprite[][]) null;
         if (byteArgument1 == 116) {
           stringState0587 = null;
@@ -110,7 +110,7 @@ final class LobbyRoomRow extends SceneWidget {
         integerLocal12 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (integerArgument7 != 9) {
-            LobbyRoomRow.performAction1712((byte) 90);
+            LobbyRoomRow.clearLobbyRoomAndAccountReferences((byte) 90);
           }
           integerArgument6--;
           while (integerArgument6 >= 0) {

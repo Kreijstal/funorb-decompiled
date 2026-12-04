@@ -34,7 +34,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
             break;
           }
           if (byteArgument1 <= 3) {
-            UsernameLoginCredentials.performAction1826(31);
+            UsernameLoginCredentials.clearStartupArchiveAndLobbyAssets(31);
           }
           if (sceneWidgetPart012Local1 != null) {
             LoginCredentialPayload.insertNodeBeforeWithIntegerArgument(114, sceneWidgetPart012Argument2, sceneWidgetPart012Local1);
@@ -122,7 +122,7 @@ class UsernameLoginCredentials extends LoginCredentialPayload {
         }
     }
 
-    public static void performAction1826(int integerArgument1) {
+    public static void clearStartupArchiveAndLobbyAssets(int integerArgument1) {
         stringState0630 = null;
         stringState0627 = null;
         if (integerArgument1 == 7751) {

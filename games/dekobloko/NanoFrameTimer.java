@@ -52,7 +52,7 @@ final class NanoFrameTimer extends FrameTimer {
         }
     }
 
-    public static void performAction0386(int integerArgument1) {
+    public static void clearTimerSharedLobbyAndGuideReferences(int integerArgument1) {
         stringState0128 = null;
         stringState0129 = null;
         sceneWidgetPart008State0001 = null;

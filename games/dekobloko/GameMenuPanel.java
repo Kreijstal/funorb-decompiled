@@ -365,7 +365,7 @@ final class GameMenuPanel {
             integerLocal4 = integerLocal4 + integerLocal2;
           }
           if ((0 == this.integerState0366 ||
-            !TileSpriteAssets.computeBoolean0502(integerLocal1, 10040319, this.integerArrayState0121)) &&
+            !TileSpriteAssets.isOptionBitClear(integerLocal1, 10040319, this.integerArrayState0121)) &&
             !AccountDialogAndChatSupport.isPackedBitSet(-23, integerLocal1, integerArrayLocal7)) {
             if (booleanArgument1) {
               if (integerLocal4 <= LoginPanel.integerState0276 &&
@@ -828,7 +828,7 @@ final class GameMenuPanel {
           if (13 == KeyboardEventState.integerState0931 &&
             this.booleanState0093) {
             VerticalScrollPane.performAction1129(27);
-            AccountValidationResult.performAction0205(true);
+            AccountValidationResult.clearMainMenuState(true);
             return;
           }
           this.mixedSupport116State0002.handleVerticalNavigation(-127);
@@ -2103,7 +2103,7 @@ final class GameMenuPanel {
         if (integerLocal1 == 5 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.showTutorialHint((byte) -68);
-          AccountValidationResult.performAction0205(true);
+          AccountValidationResult.clearMainMenuState(true);
           VerticalScrollPane.performAction1129(116);
           return true;
         }
@@ -2259,7 +2259,7 @@ final class GameMenuPanel {
         if (integerLocal1 == 13 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           VerticalScrollPane.performAction1129(13);
-          AccountValidationResult.performAction0205(true);
+          AccountValidationResult.clearMainMenuState(true);
           return true;
         }
         if (integerLocal1 == 14 &&
@@ -2275,21 +2275,21 @@ final class GameMenuPanel {
         if (integerLocal1 == 15 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.sendDrawRequest(-62);
-          AccountValidationResult.performAction0205(true);
+          AccountValidationResult.clearMainMenuState(true);
           VerticalScrollPane.performAction1129(124);
           return true;
         }
         if (integerLocal1 == 16 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.sendResignRequest(-49);
-          AccountValidationResult.performAction0205(true);
+          AccountValidationResult.clearMainMenuState(true);
           VerticalScrollPane.performAction1129(-19);
           return true;
         }
         if (integerLocal1 == 17 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.sendRematchRequest(-89);
-          AccountValidationResult.performAction0205(true);
+          AccountValidationResult.clearMainMenuState(true);
           VerticalScrollPane.performAction1129(122);
           return true;
         }
@@ -2301,7 +2301,7 @@ final class GameMenuPanel {
           if (MultiplayerSessionState.booleanState0042) {
             EmailDomainLabelValidator.performAction0554(false, 0, 11);
           }
-          AccountValidationResult.performAction0205(true);
+          AccountValidationResult.clearMainMenuState(true);
           VerticalScrollPane.performAction1129(-42);
           return true;
         }

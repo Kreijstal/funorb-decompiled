@@ -11,7 +11,7 @@ final class NineSliceSprite {
     private RgbSprite[] rgbSpriteArrayState0004;
     static String stringState0074;
 
-    final static GameMenuAndAccountSupport computeMixedSupport0330201(int integerArgument1, byte byteArgument2) {
+    final static GameMenuAndAccountSupport requestAccountUnlockMasks(int integerArgument1, byte byteArgument2) {
         GameMenuAndAccountSupport mixedSupport033Local1 = new GameMenuAndAccountSupport();
         PcmPlayerService.nodeDequeState0028.addFirst(mixedSupport033Local1, 2777);
         ChatHistorySupport.performAction0597(integerArgument1, 65);

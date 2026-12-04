@@ -10,7 +10,7 @@ final class MarkerSliderWidget extends InteractiveComponent {
     int integerState0049;
     static int[] integerArrayState0014;
 
-    public static void performAction0078(int integerArgument1) {
+    public static void clearChallengeAndModeReferences(int integerArgument1) {
         stringState0037 = null;
         integerArrayState0014 = null;
         integerArrayState0013 = null;

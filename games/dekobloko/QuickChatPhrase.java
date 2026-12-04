@@ -133,7 +133,7 @@ final class QuickChatPhrase extends DualNode {
               this.integerArrayState0155 = new int[integerLocal7];
               for (integerLocal9 = 0; integerLocal7 > integerLocal9; integerLocal9++) {
                 integerLocal10 = packetBufferArgument3.readUnsignedShort(3);
-                mixedSupport106Local11 = PcmResampler.computeMixedSupport1060783(-121, integerLocal10);
+                mixedSupport106Local11 = PcmResampler.findQuickChatParameterKindById(-121, integerLocal10);
                 if (mixedSupport106Local11 != null) {
                   this.integerArrayState0155[integerLocal9] = integerLocal10;
                   integerArrayLocal1 = new int[mixedSupport106Local11.integerState0672];

@@ -199,7 +199,7 @@ final class IterableNodeCollection implements Iterable {
         }
     }
 
-    public static void performAction1659(byte byteArgument1) {
+    public static void clearSharedLobbyActionWidget(byte byteArgument1) {
         sceneWidgetState0126 = null;
         if (byteArgument1 <= 44) {
           IterableNodeCollection.performAction1660(-20);

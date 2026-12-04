@@ -13,7 +13,7 @@ final class SectorCacheStore {
     private int integerState0381;
     static String stringState0312;
 
-    final static void performAction0900(int integerArgument1) {
+    final static void compactFaceDepthBuckets(int integerArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         int integerLocal3 = 0;
@@ -334,7 +334,7 @@ final class SectorCacheStore {
         return true;
     }
 
-    final static void performAction0903(boolean booleanArgument1) {
+    final static void clearChatHistoryEntries(boolean booleanArgument1) {
         int integerLocal1 = 0;
         int integerLocal2 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {

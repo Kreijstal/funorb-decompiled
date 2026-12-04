@@ -39,7 +39,7 @@ final class LobbyAssetsAndLogoEffects {
           LobbyAssetsAndLogoEffects.performAction0092((byte) -17);
         }
         AccountRegistrationPanel.closePlayerContextMenu((byte) -121);
-        ProxyAuthenticationRequiredException.performAction0335(booleanArgument1);
+        ProxyAuthenticationRequiredException.clearActiveNamePrompt(booleanArgument1);
         ChatHistoryAndReportState.sceneWidgetPart007State0001 = null;
         PlayerContextMenu.performAction1230(false);
     }

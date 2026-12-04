@@ -15,7 +15,7 @@ final class DraggableWidgetContainer extends ComponentDecorator {
     private int integerState0745;
     private boolean booleanState0171;
 
-    public static void performAction1484(int integerArgument1) {
+    public static void clearAppletLobbyWidgetsAndText(int integerArgument1) {
         if (integerArgument1 == 11344) {
           stringState0497 = null;
           stringState0496 = null;
@@ -169,7 +169,7 @@ final class DraggableWidgetContainer extends ComponentDecorator {
           if (integerArgument2 >= 38) {
             return;
           }
-          DraggableWidgetContainer.performAction1484(86);
+          DraggableWidgetContainer.clearAppletLobbyWidgetsAndText(86);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
           caughtExceptionLocal8 = caughtParameterLocal12;

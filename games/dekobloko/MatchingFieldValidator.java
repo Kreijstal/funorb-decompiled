@@ -158,7 +158,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    public static void performAction1427(byte byteArgument1) {
+    public static void clearFullscreenAndQuickChatResources(byte byteArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         try {
@@ -468,7 +468,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             stackIntegerLocal3 = 103;
           }
           if (stackIntegerLocal2 != stackIntegerLocal3) {
-            MatchingFieldValidator.performAction1427((byte) -47);
+            MatchingFieldValidator.clearFullscreenAndQuickChatResources((byte) -47);
           }
           NetworkArchiveRequestManager.sceneWidgetState0098 = new SceneWidget(0L, sceneWidgetArgument10);
           NetworkArchiveRequestManager.sceneWidgetState0098.stringState0598 = BoundedRandomAccessFile.stringState0231;

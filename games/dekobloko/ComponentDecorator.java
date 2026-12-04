@@ -306,7 +306,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
         integerLocal33 = DekoBlokoClient.obfuscationControl ? 1 : 0;
         try {
           if (byteArgument3 <= 54) {
-            ComponentDecorator.performAction1018((byte) -34);
+            ComponentDecorator.clearLobbyOptionControlsAndArtwork((byte) -34);
           }
           stackSceneWidgetPart008Local1 = LocalIdentityAndFriendsPanel.sceneWidgetPart010State0003.sceneWidgetPart008State0005;
           stackIntegerLocal2 = ComponentContainer.integerState0377 + 2;
@@ -703,7 +703,7 @@ abstract class ComponentDecorator extends UiComponent implements WidgetContainer
         }
     }
 
-    public static void performAction1018(byte byteArgument1) {
+    public static void clearLobbyOptionControlsAndArtwork(byte byteArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         try {

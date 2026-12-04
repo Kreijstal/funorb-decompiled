@@ -223,7 +223,7 @@ final class IsaacRandom {
         this.integerState0185 = 256;
     }
 
-    final static boolean computeBoolean0411(byte byteArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4) {
+    final static boolean rankingRowPrecedes(byte byteArgument1, boolean booleanArgument2, int integerArgument3, int integerArgument4) {
         int integerLocal1;
         int integerLocal2;
         if (booleanArgument2) {

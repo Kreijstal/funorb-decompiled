@@ -72,7 +72,7 @@ final class AccountValidationResult {
         }
     }
 
-    final static boolean computeBoolean0203(int integerArgument1) {
+    final static boolean isClientPresentationActive(int integerArgument1) {
         if (integerArgument1 != 8192) {
           nodeDequeState0003 = (NodeDeque) null;
           return MultiplayerRankingTable.fullscreenCanvasState0001 != null ? true : GameSession.booleanState0141;
@@ -80,7 +80,7 @@ final class AccountValidationResult {
         return MultiplayerRankingTable.fullscreenCanvasState0001 != null ? true : GameSession.booleanState0141;
     }
 
-    final static void performAction0205(boolean booleanArgument1) {
+    final static void clearMainMenuState(boolean booleanArgument1) {
         HighscoreTableRequests.renderingSupport007State0001 = null;
         SecondaryNodeHashTable.booleanState0121 = false;
         LocalPlayerAndMenuState.renderingSupport007State0005 = null;

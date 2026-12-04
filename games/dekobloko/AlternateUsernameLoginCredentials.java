@@ -11,7 +11,7 @@ final class AlternateUsernameLoginCredentials extends UsernameLoginCredentials {
     static volatile int integerState0597;
     static float[] floatArrayState0002;
 
-    final static SceneWidget computeSceneWidget1284(int integerArgument1) {
+    final static SceneWidget getCurrentGamePlayerRowsWidget(int integerArgument1) {
         if (integerArgument1 != 5) {
           return (SceneWidget) null;
         }

@@ -694,10 +694,10 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               stringLocal10 = stringLocal10 + stringArgument3;
             }
             CacheWorkQueue.logClientError(18239, stringLocal10);
-            stringLocal10 = HashNode.computeString0147(0, stringLocal10, "%3a", ":");
-            stringLocal10 = HashNode.computeString0147(integerArgument2 - 16408, stringLocal10, "%40", "@");
-            stringLocal10 = HashNode.computeString0147(integerArgument2 ^ integerArgument2, stringLocal10, "%26", "&");
-            stringLocal15 = HashNode.computeString0147(0, stringLocal10, "%23", "#");
+            stringLocal10 = HashNode.replaceLiteralText(0, stringLocal10, "%3a", ":");
+            stringLocal10 = HashNode.replaceLiteralText(integerArgument2 - 16408, stringLocal10, "%40", "@");
+            stringLocal10 = HashNode.replaceLiteralText(integerArgument2 ^ integerArgument2, stringLocal10, "%26", "&");
+            stringLocal15 = HashNode.replaceLiteralText(0, stringLocal10, "%23", "#");
             if (null == MatchMusicAndLobbyRequests.appletState0002) {
               return;
             }

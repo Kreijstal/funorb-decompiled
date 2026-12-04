@@ -321,7 +321,7 @@ final class ResourceArchive {
             integerArrayArgument1[1] != 0 ||
             integerArrayArgument1[2] != 0 ||
             0 != integerArrayArgument1[3])) {
-            byteArrayLocal43 = TextLayout.computeByteArray0237(true, 78, this.objectArrayState0001[integerArgument2]);
+            byteArrayLocal43 = TextLayout.extractArchiveBytes(true, 78, this.objectArrayState0001[integerArgument2]);
             byteArrayLocal35 = byteArrayLocal43;
             byteArrayLocal18 = byteArrayLocal35;
             packetBufferLocal36 = new PacketBuffer(byteArrayLocal43);
@@ -329,7 +329,7 @@ final class ResourceArchive {
             frameRemainderLocal64 = false;
           }
           else {
-            byteArrayLocal18 = TextLayout.computeByteArray0237(false, integerArgument4 ^ 26717, this.objectArrayState0001[integerArgument2]);
+            byteArrayLocal18 = TextLayout.extractArchiveBytes(false, integerArgument4 ^ 26717, this.objectArrayState0001[integerArgument2]);
           }
           try {
             byteArrayLocal44 = ArchiveContainerDecoder.decompressArchiveContainer(byteArrayLocal18, -120);
@@ -808,7 +808,7 @@ final class ResourceArchive {
             throw new RuntimeException("");
           }
           if (this.objectArrayArrayState0001[integerArgument3][integerArgument1] != null) {
-            byteArrayLocal8 = TextLayout.computeByteArray0237(false, 95, this.objectArrayArrayState0001[integerArgument3][integerArgument1]);
+            byteArrayLocal8 = TextLayout.extractArchiveBytes(false, 95, this.objectArrayArrayState0001[integerArgument3][integerArgument1]);
             objectLocal7 = byteArrayLocal8;
             if (byteArrayLocal8 == null) {
               throw new RuntimeException("");

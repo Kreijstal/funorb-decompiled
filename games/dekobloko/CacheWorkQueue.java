@@ -122,7 +122,7 @@ final class CacheWorkQueue implements Runnable {
     }
 
     final static void logClientError(int integerArgument1, String stringArgument2) {
-        System.out.println("Error: " + HashNode.computeString0147(0, stringArgument2, "\n", "%0a"));
+        System.out.println("Error: " + HashNode.replaceLiteralText(0, stringArgument2, "\n", "%0a"));
         if (integerArgument1 != 18239) {
           CacheWorkQueue.performAction0740(56, -121, true, -33);
         }

@@ -51,7 +51,7 @@ abstract class TextLayout {
         return stringBuilderLocal8.toString();
     }
 
-    final static byte[] computeByteArray0237(boolean booleanArgument1, int integerArgument2, Object objectArgument3) {
+    final static byte[] extractArchiveBytes(boolean booleanArgument1, int integerArgument2, Object objectArgument3) {
         byte[] byteArrayLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         ByteStorage mixedSupport082Local3 = null;

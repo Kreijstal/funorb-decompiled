@@ -90,7 +90,7 @@ final class RememberedLoginMethod {
         }
     }
 
-    public static void performAction0727(int integerArgument1) {
+    public static void clearPlayerLabelAndIcon(int integerArgument1) {
         if (integerArgument1 < -38) {
           rgbSpriteState0021 = null;
           stringState0260 = null;
@@ -187,7 +187,7 @@ final class RememberedLoginMethod {
           InterfaceGeometryAndChatSupport.layoutQuickChatOverlay(-24 + QuickChatCategory.integerState0017, LobbyConnectionAndDisplaySupport.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
           return;
         }
-        RememberedLoginMethod.performAction0727(105);
+        RememberedLoginMethod.clearPlayerLabelAndIcon(105);
         RichTextLayout.sceneWidgetState0021.setBoundsAndResetScroll(640, 0, integerArgument1, 120, PopupLayoutAndChatInputSupport.integerState0857);
         InterfaceGeometryAndChatSupport.layoutQuickChatOverlay(-24 + QuickChatCategory.integerState0017, LobbyConnectionAndDisplaySupport.integerState0335, 640, SecondaryNodeHashTable.integerState0540, 0, 5, (byte) -113);
     }

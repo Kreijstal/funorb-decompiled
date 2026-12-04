@@ -7,7 +7,7 @@ final class TranslatedUiText {
     static String stringState0352;
     static String stringState0353;
 
-    public static void performAction1062(byte byteArgument1) {
+    public static void clearLocalizedLobbyWidgetAndLabels(byte byteArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         try {

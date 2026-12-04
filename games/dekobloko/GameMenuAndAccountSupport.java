@@ -126,7 +126,7 @@ final class GameMenuAndAccountSupport extends HashNode {
         if (booleanArgument8) {
           integerLocal14 = 0;
           integerLocal15 = LoginCredentials.tutorialTips.length;
-          if (TileSpriteAssets.computeBoolean0502(0, 10040319, PopupAndWidgetState.integerArrayState0172)) {
+          if (TileSpriteAssets.isOptionBitClear(0, 10040319, PopupAndWidgetState.integerArrayState0172)) {
             integerLocal14 += 2;
             integerLocal15 -= 2;
           }

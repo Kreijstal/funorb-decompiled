@@ -76,7 +76,7 @@ abstract class LoginCredentialPayload {
 
     abstract void writeLoginCredentials(PacketBuffer packetBufferArgument1, byte byteArgument2);
 
-    public static void performAction0546(boolean booleanArgument1) {
+    public static void clearConnectionStatusLabels(boolean booleanArgument1) {
         stringState0186 = null;
         stringState0185 = null;
         if (!booleanArgument1) {

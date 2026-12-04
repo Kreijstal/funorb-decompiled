@@ -20,12 +20,12 @@ final class TileSpriteAssets {
           return;
         }
         int[] integerArrayLocal1 = (int[]) null;
-        TileSpriteAssets.computeBoolean0502(-7, 19, (int[]) null);
+        TileSpriteAssets.isOptionBitClear(-7, 19, (int[]) null);
         stringState0166 = null;
         rgbSpriteArrayArrayState0006 = (RgbSprite[][]) null;
     }
 
-    final static boolean computeBoolean0502(int integerArgument1, int integerArgument2, int[] integerArrayArgument3) {
+    final static boolean isOptionBitClear(int integerArgument1, int integerArgument2, int[] integerArrayArgument3) {
         RuntimeException runtimeExceptionLocal1 = null;
         int[] integerArrayLocal2 = null;
         boolean stackBooleanLocal3 = false;
@@ -36,7 +36,7 @@ final class TileSpriteAssets {
         try {
           if (integerArgument2 != 10040319) {
             integerArrayLocal2 = (int[]) null;
-            TileSpriteAssets.computeBoolean0502(1, 103, (int[]) null);
+            TileSpriteAssets.isOptionBitClear(1, 103, (int[]) null);
           }
           stackBooleanLocal3 = ((integerArrayArgument3[integerArgument1 >> 5] & 1 << (31 & integerArgument1)) == 0);
           return stackBooleanLocal3;

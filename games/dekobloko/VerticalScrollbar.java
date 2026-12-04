@@ -137,7 +137,7 @@ final class VerticalScrollbar extends SceneWidget {
         this.layoutScrollbar(integerArgument7, integerArgument4, -91, integerArgument6);
     }
 
-    final static void performAction0778(int integerArgument1) {
+    final static void clearLobbyState(int integerArgument1) {
         RuntimeException runtimeExceptionLocal1 = null;
         int integerLocal2 = 0;
         LobbyPlayerRow sceneWidgetPart012Local3 = null;

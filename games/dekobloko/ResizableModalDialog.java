@@ -274,7 +274,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    public static void performAction1559(byte byteArgument1) {
+    public static void clearSharedBoardAndMenuLabels(byte byteArgument1) {
         stringState0519 = null;
         stringState0520 = null;
         if (byteArgument1 != 94) {

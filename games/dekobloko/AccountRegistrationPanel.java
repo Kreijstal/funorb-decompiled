@@ -515,7 +515,7 @@ final class AccountRegistrationPanel extends ComponentContainer implements TextH
             sceneWidgetLocal4 = ClientException.sceneWidgetArrayState0001[integerLocal1];
             if (sceneWidgetLocal4 != null) {
               if (sceneWidgetLocal4.integerState0891 != 0) {
-                TileSpriteRenderer.performAction0244(1, sceneWidgetLocal4, integerLocal1);
+                TileSpriteRenderer.openChatVisibilityContextMenu(1, sceneWidgetLocal4, integerLocal1);
               }
               integerLocal5 = ReturnedShape.getChatChannelVisibility(0, integerLocal1);
               NodeHashTable.sceneWidgetArrayState0004[integerLocal1].rgbSpriteState0070 = AlphaWidgetContainer.rgbSpriteArrayState0010[integerLocal5];

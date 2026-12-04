@@ -413,7 +413,7 @@ final class LinkWidgetPainter implements WidgetRenderer {
         }
     }
 
-    public static void performAction1198(byte byteArgument1) {
+    public static void clearOptionsAndBonusArtworkReferences(byte byteArgument1) {
         stringState0395 = null;
         rgbSpriteArrayState0020 = null;
         stringState0394 = null;

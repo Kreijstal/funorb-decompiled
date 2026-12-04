@@ -147,7 +147,7 @@ final class DisplayMode {
         try {
           if (!VerticalScrollPane.booleanState0123) {
             if (null == LoginAndBoardViewState.mixedSupport033State0001) {
-              LoginAndBoardViewState.mixedSupport033State0001 = NineSliceSprite.computeMixedSupport0330201(4, (byte) -115);
+              LoginAndBoardViewState.mixedSupport033State0001 = NineSliceSprite.requestAccountUnlockMasks(4, (byte) -115);
             }
             if (LoginAndBoardViewState.mixedSupport033State0001.booleanState0041) {
               integerArrayLocal12 = PopupAndWidgetState.integerArrayState0172;

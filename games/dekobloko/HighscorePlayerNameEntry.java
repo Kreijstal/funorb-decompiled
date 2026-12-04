@@ -81,7 +81,7 @@ final class HighscorePlayerNameEntry {
         }
     }
 
-    public static void performAction1489(int integerArgument1) {
+    public static void clearSharedLobbyAndDrawReferences(int integerArgument1) {
         sceneWidgetState0110 = null;
         rgbSpriteState0054 = null;
         if (integerArgument1 == 3) {

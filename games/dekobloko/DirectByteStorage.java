@@ -93,7 +93,7 @@ final class DirectByteStorage extends ByteStorage {
     DirectByteStorage() {
     }
 
-    public static void performAction0550(int integerArgument1) {
+    public static void clearCommonInterfaceWidgetAndText(int integerArgument1) {
         if (integerArgument1 != 0) {
           ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;
           DirectByteStorage.loadCommonInterfaceAssets((ResourceArchive) null, (ResourceArchive) null, (ResourceArchive) null, 51);

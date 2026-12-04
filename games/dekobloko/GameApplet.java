@@ -760,7 +760,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    public static void performAction0681(int integerArgument1) {
+    public static void clearAppletSharedClientReferences(int integerArgument1) {
         secondaryNodeHashTableState0002 = null;
         mixedSupport061State0003 = null;
         if (integerArgument1 != 6) {

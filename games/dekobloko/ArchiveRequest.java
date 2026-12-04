@@ -150,7 +150,7 @@ abstract class ArchiveRequest extends DualNode {
 
     abstract int getProgressPercent(boolean booleanArgument1);
 
-    public static void performAction1488(byte byteArgument1) {
+    public static void clearInputAndSocialMessageReferences(byte byteArgument1) {
         RuntimeException caughtExceptionLocal1 = null;
         RuntimeException runtimeExceptionLocal2 = null;
         try {

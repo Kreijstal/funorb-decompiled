@@ -15,7 +15,7 @@ abstract class SocketFactory {
     final static void performAction1792(byte byteArgument1) {
         if (StartupLogoAndNoticeState.booleanState0053) {
           LobbyAssetsAndLogoEffects.clearChatOverlays(true);
-          VerticalScrollbar.performAction0778(74);
+          VerticalScrollbar.clearLobbyState(74);
           ContactListState.resetContactLists(true);
           StartupLogoAndNoticeState.booleanState0053 = false;
           if (byteArgument1 <= 46) {

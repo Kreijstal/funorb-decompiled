@@ -6,7 +6,7 @@ abstract class ObjectCacheEntry extends DualNode {
     static PacketBuffer packetBufferState0008;
     static RgbSprite[] rgbSpriteArrayState0031;
 
-    public static void performAction1730(byte byteArgument1) {
+    public static void clearLoginBufferAndCaptionSprites(byte byteArgument1) {
         packetBufferState0008 = null;
         rgbSpriteArrayState0031 = null;
         if (byteArgument1 != 46) {
