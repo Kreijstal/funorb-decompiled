@@ -109,7 +109,7 @@ final class via implements WidgetRenderer {
         }
         var5 = var8.readUnsignedShort((byte) 123);
         try {
-          var9 = cea.field_h.a(-22834, var5);
+          var9 = WrappedAngleInterpolator.field_h.a(-22834, var5);
           EdgeDetectOperator.field_n = var9.d((byte) 117);
           if (!qia.field_b.equals(CreatureViewerTutorialLesson.field_l)) {
             stackIn_25_0 = var9.field_s;

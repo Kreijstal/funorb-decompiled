@@ -442,9 +442,9 @@ final class wp extends tga {
                     var12 = 1;
                   }
                 }
-                if (gma.field_c != null &&
-                  gma.field_c[var7] != null) {
-                  var16Lifetime2 = gma.field_c[var7][var9];
+                if (ProceduralTextureMetadata.field_c != null &&
+                  ProceduralTextureMetadata.field_c[var7] != null) {
+                  var16Lifetime2 = ProceduralTextureMetadata.field_c[var7][var9];
                   if (0 < var16Lifetime2 &&
                     FullHealSpecial.field_q < var16Lifetime2) {
                     var11 = 1;
@@ -563,7 +563,7 @@ final class wp extends tga {
                 if (var13 == 0) {
                   if (var10 == 0) {
                     if (var11 != 0) {
-                      var22_int = -FullHealSpecial.field_q + gma.field_c[var7][var9];
+                      var22_int = -FullHealSpecial.field_q + ProceduralTextureMetadata.field_c[var7][var9];
                       if (1 != var22_int) {
                         var21 = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var22_int)}, tv.field_p);
                         var31 = var21;

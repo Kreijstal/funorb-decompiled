@@ -155,7 +155,7 @@ final class DiveBomberAnimation extends EventAnimation {
           if (!lh.field_s.ensureIndexLoaded(0)) {
             return OneAnimation.field_G;
           }
-          return rj.field_q;
+          return TextureCubicCurve.field_q;
         }
         if (!Bzip2State.field_B.ensureIndexLoaded(param0 ^ param0)) {
           return TileEffect.field_a;

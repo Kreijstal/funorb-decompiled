@@ -34,7 +34,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
           }
           return !hp.a(param0, (byte) -99, lv.field_l) ? true : false;
         }
-        return hp.a(param0, (byte) -102, nga.field_i);
+        return hp.a(param0, (byte) -102, TextureLine.field_i);
     }
 
     public static void releaseStatics(byte param0) {

@@ -738,13 +738,13 @@ final class FridgeInterface {
           TeleportAnimation.e(-122);
           CranberryAnimation.e((byte) 90);
           if (AttackUpAllAnimation.e(-29919)) {
-            if (!hs.a(false, nga.field_i)) {
+            if (!CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
               lg.a(true, 0, param0);
             } else {
               lg.a(!param1, 9, param0);
             }
           } else {
-            if (hs.a(false, nga.field_i)) {
+            if (CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
               lg.a(!param1, 8, param0);
             } else {
               lg.a(!param1, 0, param0);
@@ -787,7 +787,7 @@ final class FridgeInterface {
           this.createFridgeControls(false);
           this.field_g = -1;
           this.field_l = -1;
-          var5 = nga.field_i;
+          var5 = TextureLine.field_i;
           var2 = var5;
           for (var3 = 0; var3 < 8; var3++) {
             var5[var3] = 0;

@@ -32,7 +32,7 @@ final class AirstrikeAnimation extends EventAnimation {
           if (!MidiNoteMask.a(param2, param1, param0 ^ 30847, param4)) {
             return null;
           }
-          stackIn_7_0 = cea.a(param3.getFile(-56, param2, param1), 28450);
+          stackIn_7_0 = WrappedAngleInterpolator.buildFontFromDecodedGlyphs(param3.getFile(-56, param2, param1), 28450);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

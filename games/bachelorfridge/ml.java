@@ -11,12 +11,12 @@ final class ml {
         try {
           gk.field_b = param0.readUnsignedShort((byte) 93) << 5;
           var2_int = param0.readUnsignedByte(param1 + 14647551);
-          fe.field_k = var2_int << 18 & 1835008;
+          TextureEllipse.field_k = var2_int << 18 & 1835008;
           gk.field_b = gk.field_b + (var2_int >> 3);
-          fe.field_k = fe.field_k + (param0.readUnsignedShort((byte) 117) << 2);
+          TextureEllipse.field_k = TextureEllipse.field_k + (param0.readUnsignedShort((byte) 117) << 2);
           var2_intLifetime1 = param0.readUnsignedByte(param1 + 14647551);
           al.field_a = var2_intLifetime1 << 15 & param1;
-          fe.field_k = fe.field_k + (var2_intLifetime1 >> 6);
+          TextureEllipse.field_k = TextureEllipse.field_k + (var2_intLifetime1 >> 6);
           al.field_a = al.field_a + (param0.readUnsignedByte(param1 + 14647551) << 7);
           var2_intLifetime2 = param0.readUnsignedByte(16711935);
           al.field_a = al.field_a + (var2_intLifetime2 >> 1);

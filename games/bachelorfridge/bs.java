@@ -87,7 +87,7 @@ final class bs extends IntrusiveNode {
             for (var3 = 0; var3 < 8; var3++) {
               var6[var3] = MassPoisonSpecial.bitwiseOr(var13[var3], var17[var3]);
             }
-            var14 = nga.field_i;
+            var14 = TextureLine.field_i;
             var12 = var14;
             var8 = var12;
             var1Lifetime1 = var8;
@@ -109,7 +109,7 @@ final class bs extends IntrusiveNode {
             SlowAllSpecial.b(115);
             TBomberAnimation.d(-122);
             if (OhNoEvent.field_s == 8 &&
-              !hs.a(false, nga.field_i)) {
+              !CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
               lg.a(true, 0, false);
               return;
             }

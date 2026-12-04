@@ -53,7 +53,7 @@ final class OhNoEvent extends SpecialEvent {
         TutorialLesson.field_b = null;
         MatchingFieldValidator.field_k = null;
         ShieldAnimation.field_v = null;
-        fe.field_j = null;
+        TextureEllipse.field_j = null;
         ResizableModalDialog.field_M = null;
         ve.field_m = (Sprite[][]) null;
         bfa.field_b = null;

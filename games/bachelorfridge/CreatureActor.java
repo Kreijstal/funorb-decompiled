@@ -151,7 +151,7 @@ final class CreatureActor extends IntrusiveNode {
           var11 = new QuickChatMenu[var7];
           if (param1.field_u != null) {
             for (var12 = 0; var12 < param1.field_u.length; var12++) {
-              var13_ref_jc = bga.field_l.a((byte) 105, param1.field_u[var12]);
+              var13_ref_jc = bga.field_l.getQuickChatCategory((byte) 105, param1.field_u[var12]);
               var8[var12] = var13_ref_jc.field_s;
               var9[var12] = param1.field_p[var12];
               var11[var12] = CreatureActor.a(param0, var13_ref_jc, param2, param3, false);
@@ -163,7 +163,7 @@ final class CreatureActor extends IntrusiveNode {
             for (var14 = 0; param1.field_q.length > var14; var14++) {
               var15 = param1.field_q[var14];
               if (var15 != -1) {
-                var16 = cea.field_h.a(-22834, var15);
+                var16 = WrappedAngleInterpolator.field_h.a(-22834, var15);
                 var8[var14 + var12Lifetime1] = var16.d((byte) 74);
                 var9[var14 + var12Lifetime1] = param1.field_o[var14];
                 if (var9[var12Lifetime1 + var14] <= 0) {
@@ -247,7 +247,7 @@ final class CreatureActor extends IntrusiveNode {
         }
         if (this.field_s.hp <= 0) {
           this.field_f.setCreatureAnimationState((byte) 125, this.field_s.field_o.field_b, 6);
-          this.field_f.field_u.a((byte) -69);
+          this.field_f.field_u.seekNearSequenceEnd((byte) -69);
           return;
         }
         this.field_f.setCreatureAnimationState((byte) 90, this.field_s.field_o.field_b, 0);

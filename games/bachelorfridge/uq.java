@@ -437,7 +437,7 @@ final class uq extends UiComponent {
             var23 = var19 + 13 + 13;
             var24 = 10 + (24 + var22 + var17Lifetime5);
             var25 = ResetAnimation.a(param2, var23, param0, -21264);
-            var26 = nga.a(var24, param1, (byte) 127, param3);
+            var26 = TextureLine.a(var24, param1, (byte) 127, param3);
             this.setBounds(var24, 31407, var23, var25, var26);
             return;
           }
@@ -455,7 +455,7 @@ final class uq extends UiComponent {
           var18Lifetime1 = 13 + var15_int + 13;
           var19Lifetime1 = 34 + var16Lifetime1;
           var20Lifetime1 = ResetAnimation.a(param2, var18Lifetime1, param0, -21264);
-          var21Lifetime1 = nga.a(var19Lifetime1, param1, (byte) 124, param3);
+          var21Lifetime1 = TextureLine.a(var19Lifetime1, param1, (byte) 124, param3);
           this.setBounds(var19Lifetime1, 31407, var18Lifetime1, var20Lifetime1, var21Lifetime1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

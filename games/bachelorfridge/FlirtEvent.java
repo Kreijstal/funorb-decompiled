@@ -43,7 +43,7 @@ final class FlirtEvent extends SpecialEvent {
             bia.field_g.clear(79);
             bia.field_g = null;
           }
-          wi.field_i = null;
+          CachedRasterTextureProvider.field_i = null;
           if (null != iga.field_c) {
             var3 = (LobbyPlayerEntry) (iga.field_c.b((byte) -73));
             while (var3 != null) {

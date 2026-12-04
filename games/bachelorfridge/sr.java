@@ -208,15 +208,15 @@ final class sr {
           }
           stackIn_73_0 = DisableMoveSlotEffect.field_i;
           stackIn_73_1 = 19842;
-          stackIn_74_2 = (param3) && (!param1) && (!w.field_e);
+          stackIn_74_2 = (param3) && (!param1) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_73_0).updateComponentTreeInput(stackIn_73_1, stackIn_74_2);
           stackIn_78_0 = ho.field_g;
           stackIn_78_1 = 19842;
-          stackIn_79_2 = (param3) && (!param1) && (!w.field_e);
+          stackIn_79_2 = (param3) && (!param1) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_78_0).updateComponentTreeInput(stackIn_78_1, stackIn_79_2);
           stackIn_83_0 = qw.field_b;
           stackIn_83_1 = 19842;
-          stackIn_84_2 = (param3) && (!param1) && (w.field_e);
+          stackIn_84_2 = (param3) && (!param1) && (ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_83_0).updateComponentTreeInput(stackIn_83_1, stackIn_84_2);
           BitPacketBuffer.field_n.field_a.f(18632);
           if (null != EffectBatch.field_n) {
@@ -266,7 +266,7 @@ final class sr {
         }
         PerlinNoiseOperator.field_m = da.field_a[param0];
         OneAnimation.field_G = sb.field_m[param0];
-        rj.field_q = BattleResultsMenu.field_k[param0];
+        TextureCubicCurve.field_q = BattleResultsMenu.field_k[param0];
     }
 
     final static void a(int param0) {

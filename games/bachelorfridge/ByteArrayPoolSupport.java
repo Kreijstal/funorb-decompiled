@@ -44,12 +44,12 @@ final class ByteArrayPoolSupport {
         if (vla.field_o != null) {
           for (var2 = 0; var2 < hw.field_xb.length; var2++) {
             if (hw.field_xb[var2] == param0 &&
-              nga.field_g[var2] > 0) {
-              dupTemp$6 = nga.field_g[var2] - 1;
+              TextureLine.field_g[var2] > 0) {
+              dupTemp$6 = TextureLine.field_g[var2] - 1;
               arrayValue$7 = vla.field_o[var2];
-              nga.field_g[var2] = dupTemp$6;
+              TextureLine.field_g[var2] = dupTemp$6;
               var3 = arrayValue$7[dupTemp$6];
-              vla.field_o[var2][nga.field_g[var2]] = null;
+              vla.field_o[var2][TextureLine.field_g[var2]] = null;
               return var3;
             }
           }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gfa {
+final class CreaturePartTransform {
     static String field_g;
     static int field_c;
     static boolean field_i;
@@ -24,7 +24,7 @@ final class gfa {
         oa.a(16777215, param7, param11, param3, param0, param5, param1, param4, param8, 16777215, param6, param2, false, param9);
     }
 
-    gfa(int param0, int param1) {
+    CreaturePartTransform(int param0, int param1) {
         this.field_h = param0;
         this.field_l = param1;
     }
@@ -36,7 +36,7 @@ final class gfa {
         field_g = null;
         field_b = null;
         if (param0 != 17733) {
-          gfa.a(false, -37, 15, -89, true, 19, true, true, 68, false, -72, 72);
+          CreaturePartTransform.a(false, -37, 15, -89, true, 19, true, true, 68, false, -72, 72);
         }
     }
 

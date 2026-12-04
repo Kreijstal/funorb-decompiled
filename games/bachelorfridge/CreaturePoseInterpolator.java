@@ -1,36 +1,36 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class su {
-    cea[][] field_b;
+final class CreaturePoseInterpolator {
+    WrappedAngleInterpolator[][] field_b;
     static String field_e;
-    private cda[] field_c;
+    private CreaturePartKeyframe[] field_c;
     gw[][] field_d;
     gw[][] field_f;
     static String field_a;
 
-    private final void b(int param0) {
+    private final void buildAngleInterpolators(int param0) {
         int var2 = 0;
         int var3 = 0;
-        cda var4 = null;
-        cda var5 = null;
+        CreaturePartKeyframe var4 = null;
+        CreaturePartKeyframe var5 = null;
         int var6 = BachelorFridge.field_y;
         if (param0 != -12) {
-          su.releaseStatics(false);
+          CreaturePoseInterpolator.releaseStatics(false);
         }
         for (var2 = 0; var2 < 11; var2++) {
           for (var3 = 0; var3 < -1 + this.field_c.length; var3++) {
             var4 = this.field_c[var3];
             var5 = this.field_c[1 + var3];
-            this.field_b[var2][var3] = new cea(var4.field_b[var2].field_j, var5.field_b[var2].field_j, -var4.field_a + var5.field_a);
+            this.field_b[var2][var3] = new WrappedAngleInterpolator(var4.field_b[var2].field_j, var5.field_b[var2].field_j, -var4.field_a + var5.field_a);
           }
         }
     }
 
-    private final void b(boolean param0) {
+    private final void buildPartSizeCurves(boolean param0) {
         int var3 = 0;
-        cda var4 = null;
-        cda var5 = null;
+        CreaturePartKeyframe var4 = null;
+        CreaturePartKeyframe var5 = null;
         dha var6 = null;
         dha var7 = null;
         int var8 = 0;
@@ -40,7 +40,7 @@ final class su {
         int var12 = BachelorFridge.field_y;
         int var2 = 0;
         if (!param0) {
-          su.releaseStatics(false);
+          CreaturePoseInterpolator.releaseStatics(false);
         }
         while (11 > var2) {
           for (var3 = 0; -1 + this.field_c.length > var3; var3++) {
@@ -66,11 +66,11 @@ final class su {
         }
     }
 
-    private final void a(int param0) {
+    private final void buildPartPositionCurves(int param0) {
         int var2 = 0;
         int var3 = 0;
-        cda var4 = null;
-        cda var5 = null;
+        CreaturePartKeyframe var4 = null;
+        CreaturePartKeyframe var5 = null;
         dha var6 = null;
         dha var7 = null;
         int var8 = 0;
@@ -96,15 +96,15 @@ final class su {
         }
     }
 
-    su(cda[] param0) {
+    CreaturePoseInterpolator(CreaturePartKeyframe[] param0) {
         try {
           this.field_c = param0;
           this.field_f = new gw[11][this.field_c.length - 1];
           this.field_d = new gw[11][-1 + this.field_c.length];
-          this.field_b = new cea[11][this.field_c.length - 1];
-          this.a(123);
-          this.b(true);
-          this.b(-12);
+          this.field_b = new WrappedAngleInterpolator[11][this.field_c.length - 1];
+          this.buildPartPositionCurves(123);
+          this.buildPartSizeCurves(true);
+          this.buildAngleInterpolators(-12);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "su.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

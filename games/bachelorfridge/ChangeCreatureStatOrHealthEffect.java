@@ -372,7 +372,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          fw.field_h[param5] = new pd(param5, param2, param1, param4, gma.field_e[param3], param6, param0);
+          fw.field_h[param5] = new pd(param5, param2, param1, param4, ProceduralTextureMetadata.field_e[param3], param6, param0);
           if (param7 != 29052) {
             ChangeCreatureStatOrHealthEffect.a((byte[]) null, false);
           }

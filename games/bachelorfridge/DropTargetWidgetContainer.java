@@ -36,19 +36,19 @@ final class DropTargetWidgetContainer extends WidgetWrapper {
         DraggableWidgetContainer var7 = null;
         try {
           super.pointerReleased(param0, param1, param2, param3, param4, param5);
-          var7 = cea.field_b;
+          var7 = WrappedAngleInterpolator.field_b;
           if (var7 != null) {
             if (!this.containsPointer(param4, param1, 0, param0, param5)) {
               return;
             }
             if (this.listener instanceof WidgetDropListener) {
               ((WidgetDropListener) (this.listener)).widgetDropped(this, var7, (byte) -128);
-              cea.field_b = null;
+              WrappedAngleInterpolator.field_b = null;
               return;
             }
             if (var7.listener instanceof WidgetDropListener) {
               ((WidgetDropListener) (var7.listener)).widgetDropped(this, var7, (byte) -34);
-              cea.field_b = null;
+              WrappedAngleInterpolator.field_b = null;
               return;
             }
           }

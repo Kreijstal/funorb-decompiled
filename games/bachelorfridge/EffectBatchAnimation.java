@@ -59,7 +59,7 @@ final class EffectBatchAnimation extends AnimationNode {
                 }
               }
             } else {
-              var3_ref_ad.queueFloatingCreatureText(65280, 63, hs.field_c);
+              var3_ref_ad.queueFloatingCreatureText(65280, 63, CreaturePartAnimationSequence.field_c);
             }
           }
           var2 = (EventEffect) (this.field_j.field_m.nextForward(0));

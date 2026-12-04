@@ -258,7 +258,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
     }
 
     final static void c(boolean param0) {
-        gfa.field_i = false;
+        CreaturePartTransform.field_i = false;
         eea.field_b = param0 ? true : false;
         ep.a(-1, 8192);
         FridgeScreen.field_p = GameClock.field_a;

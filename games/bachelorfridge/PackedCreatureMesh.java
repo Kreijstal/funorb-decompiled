@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ma {
+final class PackedCreatureMesh {
     short[] field_v;
     private boolean field_J;
     int[] field_z;
@@ -51,7 +51,7 @@ final class ma {
         field_k = null;
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void translateVerticesFromIndex(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = BachelorFridge.field_y;
         for (var5 = param1; var5 < this.field_g; var5++) {
@@ -59,10 +59,10 @@ final class ma {
           this.field_O[var5] = (short)(this.field_O[var5] + param2);
           this.field_r[var5] = (short)(this.field_r[var5] + param0);
         }
-        this.c(-119);
+        this.invalidateMeshBounds(-119);
     }
 
-    final void b(int param0) {
+    final void computeBoundsIfNeeded(int param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -119,7 +119,7 @@ final class ma {
         this.field_B = var6;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void scaleVerticesFromIndex(int param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var7 = BachelorFridge.field_y;
         for (var6 = param0; this.field_g > var6; var6++) {
@@ -127,17 +127,17 @@ final class ma {
           this.field_O[var6] = (short)(this.field_O[var6] * param1 / param4);
           this.field_r[var6] = (short)(this.field_r[var6] * param3 / param4);
         }
-        this.c(-69);
+        this.invalidateMeshBounds(-69);
     }
 
-    private final void c(int param0) {
+    private final void invalidateMeshBounds(int param0) {
         this.field_J = false;
         if (param0 >= -16) {
-          this.c(83);
+          this.invalidateMeshBounds(83);
         }
     }
 
-    ma() {
+    PackedCreatureMesh() {
         this.field_J = false;
         this.field_n = (byte) 0;
     }

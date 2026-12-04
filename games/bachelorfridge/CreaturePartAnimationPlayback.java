@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bba {
+final class CreaturePartAnimationPlayback {
     int field_d;
     int field_c;
     boolean field_e;
     private boolean field_b;
-    private hs field_a;
+    private CreaturePartAnimationSequence field_a;
 
-    final void a(byte param0) {
+    final void seekNearSequenceEnd(byte param0) {
         this.field_d = this.field_a.field_b - 2;
         if (param0 >= -62) {
           this.field_e = false;
         }
     }
 
-    final void b(int param0) {
+    final void advancePlayback(int param0) {
         int var3;
         var3 = BachelorFridge.field_y;
         if (param0 != 10) {
@@ -74,18 +74,18 @@ final class bba {
         }
     }
 
-    final nla a(int param0) {
+    final CreaturePartAnimationPose sampleCurrentPose(int param0) {
         if (this.field_a == null) {
           return null;
         }
         if (param0 < -94) {
-          return this.field_a.a(this.field_d, (byte) 107);
+          return this.field_a.samplePoseAtTick(this.field_d, (byte) 107);
         }
         this.field_b = true;
-        return this.field_a.a(this.field_d, (byte) 107);
+        return this.field_a.samplePoseAtTick(this.field_d, (byte) 107);
     }
 
-    bba(hs param0, boolean param1) {
+    CreaturePartAnimationPlayback(CreaturePartAnimationSequence param0, boolean param1) {
         RuntimeException var3 = null;
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_10_0 = null;
@@ -100,7 +100,7 @@ final class bba {
           if (!this.field_b) {
             return;
           }
-          this.a((byte) -115);
+          this.seekNearSequenceEnd((byte) -115);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

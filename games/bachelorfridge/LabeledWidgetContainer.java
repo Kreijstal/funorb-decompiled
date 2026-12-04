@@ -91,7 +91,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
           int stackIn_13_0 = 0;
           Throwable decompiledCaughtException = null;
           if (null == SauceOfFlameAnimation.field_x) {
-            SauceOfFlameAnimation.field_x = cc.field_e.requestDirectSocket((byte) 121, oca.field_p, CurryArenaTheme.field_h);
+            SauceOfFlameAnimation.field_x = QuickChatCategoryArchive.field_e.requestDirectSocket((byte) 121, oca.field_p, CurryArenaTheme.field_h);
           }
           if (0 == SauceOfFlameAnimation.field_x.status) {
             return false;
@@ -106,7 +106,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
             ColorRowCache.field_a = CreatureProfileDialog.field_o;
           } else {
             try {
-              dma.field_b = new BufferedSocket((java.net.Socket) (SauceOfFlameAnimation.field_x.result), cc.field_e);
+              dma.field_b = new BufferedSocket((java.net.Socket) (SauceOfFlameAnimation.field_x.result), QuickChatCategoryArchive.field_e);
               var4 = BrickPatternOperator.field_m;
               var5 = var4;
               StandardContentDialog.field_fb.position = 0;

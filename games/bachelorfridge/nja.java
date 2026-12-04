@@ -8,10 +8,10 @@ final class nja {
         int var3;
         var3 = BachelorFridge.field_y;
         if (param0) {
-          w.field_e = false;
+          ArchiveProceduralTextureProvider.field_e = false;
         } else {
           if (null == SnowAnimation.field_w) {
-            w.field_e = false;
+            ArchiveProceduralTextureProvider.field_e = false;
           }
         }
         if (param1 != 81) {
@@ -47,7 +47,7 @@ final class nja {
                 CrossedSineBandsOperator.field_q = CrossedSineBandsOperator.field_q - 1;
               }
             } else {
-              w.field_e = false;
+              ArchiveProceduralTextureProvider.field_e = false;
               if (0 >= ld.field_p) {
                 if (0 < dja.field_m) {
                   dja.field_m = dja.field_m - 1;
@@ -104,7 +104,7 @@ final class nja {
           }
           var3 = new Sprite(ok.field_Bb, MassPoisonEvent.field_r, fl.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], var8);
         } else {
-          var17 = cea.field_d[0];
+          var17 = WrappedAngleInterpolator.field_d[0];
           var13 = new int[var1];
           var11 = var13;
           var5 = var11;

@@ -5,19 +5,19 @@ final class al {
     static int field_a;
     private Object field_b;
 
-    final hs a(int param0) {
+    final CreaturePartAnimationSequence a(int param0) {
         try {
-          hs stackIn_3_0 = null;
+          CreaturePartAnimationSequence stackIn_3_0 = null;
           Throwable decompiledCaughtException = null;
           IllegalAccessException var2 = null;
           java.lang.reflect.InvocationTargetException var2_ref = null;
           Object[] var3 = null;
-          if (this.field_b instanceof hs) {
-            return (hs) (this.field_b);
+          if (this.field_b instanceof CreaturePartAnimationSequence) {
+            return (CreaturePartAnimationSequence) (this.field_b);
           }
           try {
             var3 = (Object[]) null;
-            stackIn_3_0 = (hs) (vb.field_n.invoke(this.field_b, (Object[]) null));
+            stackIn_3_0 = (CreaturePartAnimationSequence) (TextureRectangle.field_n.invoke(this.field_b, (Object[]) null));
             return stackIn_3_0;
           } catch (java.lang.IllegalAccessException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
@@ -38,7 +38,7 @@ final class al {
         }
     }
 
-    al(hs param0) {
+    al(CreaturePartAnimationSequence param0) {
         try {
           RuntimeException stackIn_12_0 = null;
           StringBuilder stackIn_12_1 = null;
@@ -50,12 +50,12 @@ final class al {
           RuntimeException var2_ref3 = null;
           try {
             this.field_b = param0;
-            if (null == vb.field_g) {
+            if (null == TextureRectangle.field_g) {
               return;
             }
             lv.field_m[0] = param0;
             try {
-              this.field_b = vb.field_g.newInstance(lv.field_m);
+              this.field_b = TextureRectangle.field_g.newInstance(lv.field_m);
               return;
             } catch (java.lang.IllegalAccessException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

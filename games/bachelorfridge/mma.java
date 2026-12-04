@@ -108,7 +108,7 @@ final class mma {
               var11 = BrickPatternOperator.field_m.readNullableString((byte) 65);
               var7 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if ((1 & var7) != 0) {
-                gma.b(99);
+                ProceduralTextureMetadata.b(99);
               }
               stackIn_44_0 = ((16 & var7) != 0);
               hk.field_d = stackIn_44_0;

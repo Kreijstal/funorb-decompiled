@@ -51,7 +51,7 @@ final class SuperSpeedAllSpecial extends SpecialOrder {
     }
 
     final static void b(int param0) {
-        nla.field_f = false;
+        CreaturePartAnimationPose.field_f = false;
         int var1 = 50 % ((param0 + 71) / 47);
     }
 

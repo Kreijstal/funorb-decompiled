@@ -96,7 +96,7 @@ final class CreatureType {
         try {
           if (this.field_k.field_b != 7) {
             if (this.field_k.field_b == 6) {
-              if (gma.field_e[this.field_j].field_b == gfa.field_a[param1.field_a].field_k.field_b &&
+              if (ProceduralTextureMetadata.field_e[this.field_j].field_b == CreaturePartTransform.field_a[param1.field_a].field_k.field_b &&
                 !param2[1]) {
                 stackIn_23_0 = 0;
                 return stackIn_23_0;
@@ -107,12 +107,12 @@ final class CreatureType {
                 return stackIn_27_0;
               }
             } else {
-              if (gfa.field_a[param1.field_a].field_k.field_b == gma.field_e[this.field_j].field_b &&
+              if (CreaturePartTransform.field_a[param1.field_a].field_k.field_b == ProceduralTextureMetadata.field_e[this.field_j].field_b &&
                 !param2[1]) {
                 stackIn_19_0 = 0;
                 return stackIn_19_0;
               }
-              if (gfa.field_a[param1.field_a].field_k.field_b == gma.field_e[this.field_m].field_b &&
+              if (CreaturePartTransform.field_a[param1.field_a].field_k.field_b == ProceduralTextureMetadata.field_e[this.field_m].field_b &&
                 !param2[4]) {
                 stackIn_17_0 = 1;
                 return stackIn_17_0;

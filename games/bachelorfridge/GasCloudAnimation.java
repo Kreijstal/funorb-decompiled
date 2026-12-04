@@ -616,7 +616,7 @@ final class GasCloudAnimation extends EventAnimation {
               if (var13.field_Cb != null) {
                 var32 += 2;
                 var38 = new StringBuilder(64);
-                discarded$1 = var38.append(gfa.field_k);
+                discarded$1 = var38.append(CreaturePartTransform.field_k);
                 discarded$2 = var38.append(var13.field_Cb[0]);
                 for (var39_intLifetime1 = 1; var39_intLifetime1 < var13.field_Rb; var39_intLifetime1++) {
                   discarded$3 = var38.append(", ");
@@ -675,7 +675,7 @@ final class GasCloudAnimation extends EventAnimation {
               if (1 == var13.field_Kb) {
                 var35 = lt.field_c;
               } else {
-                var35 = cc.field_d[var13.field_Kb];
+                var35 = QuickChatCategoryArchive.field_d[var13.field_Kb];
               }
               MusicPatchPcmStream.field_m = CreaturePoseAnimation.field_j + " - " + var35;
             }
@@ -940,13 +940,13 @@ final class GasCloudAnimation extends EventAnimation {
           FridgeCreature.field_f.field_eb = mu.a(1856141, 3, 206, 1127256, -1, (byte) 17);
           SlowAllAnimation.field_v = new UiComponent(0L, (UiComponent) null);
           SlowAllAnimation.field_v.field_eb = mu.a(11579568, 3, 290, 6052956, -1, (byte) 17);
-          vo.field_b = new UiComponent(0L, var15);
-          vo.field_b.field_ob = 1;
-          vo.field_b.field_N = 1;
-          vo.field_b.field_r = 1;
-          vo.field_b.field_lb = 1;
-          vo.field_b.field_V = 1;
-          sn.field_l = new UiComponent(0L, vo.field_b);
+          TextureShape.field_b = new UiComponent(0L, var15);
+          TextureShape.field_b.field_ob = 1;
+          TextureShape.field_b.field_N = 1;
+          TextureShape.field_b.field_r = 1;
+          TextureShape.field_b.field_lb = 1;
+          TextureShape.field_b.field_V = 1;
+          sn.field_l = new UiComponent(0L, TextureShape.field_b);
           ria.field_k = new UiComponent(0L, dla.field_k);
           ria.field_k.field_r = 1;
           ria.field_k.field_ob = 1;
@@ -955,12 +955,12 @@ final class GasCloudAnimation extends EventAnimation {
           ria.field_k.field_V = 1;
           CreaturePoseEffect.field_k = new UiComponent(0L, ria.field_k);
           JaggrabDownloader.field_c = new UiComponent(0L, ria.field_k);
-          iw.field_a = new UiComponent(0L, vo.field_b);
+          iw.field_a = new UiComponent(0L, TextureShape.field_b);
           if (param0 != 30869) {
             var19 = (int[]) null;
             GasCloudAnimation.a(93, (IndexedSprite[]) null, (ResourceArchive) null, (ResourceArchive) null, (int[]) null);
           }
-          gfa.field_f = new UiComponent(0L, ria.field_k);
+          CreaturePartTransform.field_f = new UiComponent(0L, ria.field_k);
           uaa.field_i = new UiComponent(0L, ria.field_k);
           HailEvent.field_r = new UiComponent(0L, ria.field_k);
           ria.field_k.field_eb = tj.a(gw.a("lobby", "smallbutton", param2, -111), (byte) -65);
@@ -972,10 +972,10 @@ final class GasCloudAnimation extends EventAnimation {
           sn.field_l.field_eb = tj.a(gw.a("lobby", "mediumbutton", param2, -34), (byte) 107);
           sn.field_l.field_A = tj.a(gw.a("lobby", "mediumbutton_mouseover", param2, param0 ^ -30959), (byte) 126);
           sn.field_l.field_db = tj.a(gw.a("lobby", "mediumbutton_mouseheld", param2, -61), (byte) -90);
-          vo.field_b.field_eb = tj.a(gw.a("lobby", "bigbutton", param2, -125), (byte) -81);
-          vo.field_b.field_A = tj.a(gw.a("lobby", "bigbutton_mouseover", param2, -68), (byte) -32);
-          vo.field_b.field_db = tj.a(gw.a("lobby", "bigbutton_mouseheld", param2, -68), (byte) 114);
-          vo.field_b.field_X = tj.a(gw.a("lobby", "bigbutton_disabled", param2, -128), (byte) -40);
+          TextureShape.field_b.field_eb = tj.a(gw.a("lobby", "bigbutton", param2, -125), (byte) -81);
+          TextureShape.field_b.field_A = tj.a(gw.a("lobby", "bigbutton_mouseover", param2, -68), (byte) -32);
+          TextureShape.field_b.field_db = tj.a(gw.a("lobby", "bigbutton_mouseheld", param2, -68), (byte) 114);
+          TextureShape.field_b.field_X = tj.a(gw.a("lobby", "bigbutton_disabled", param2, -128), (byte) -40);
           CreaturePoseEffect.field_k.field_eb = tj.a(gw.a("lobby", "greenbutton", param2, -118), (byte) 123);
           CreaturePoseEffect.field_k.field_A = tj.a(gw.a("lobby", "greenbutton_mouseover", param2, -53), (byte) 114);
           CreaturePoseEffect.field_k.field_db = tj.a(gw.a("lobby", "greenbutton_mouseheld", param2, param0 - 30984), (byte) 120);
@@ -992,11 +992,11 @@ final class GasCloudAnimation extends EventAnimation {
           HailEvent.field_r.field_K = dupTemp$1;
           HailEvent.field_r.field_db = dupTemp$1;
           HailEvent.field_r.field_X = tj.a(gw.a("lobby", "gameoptionbutton_disabled", param2, -68), (byte) -34);
-          gfa.field_f.field_eb = tj.a(gw.a("lobby", "chatbutton", param2, -83), (byte) 114);
-          gfa.field_f.field_A = tj.a(gw.a("lobby", "chatbutton_mouseover", param2, -107), (byte) 118);
+          CreaturePartTransform.field_f.field_eb = tj.a(gw.a("lobby", "chatbutton", param2, -83), (byte) 114);
+          CreaturePartTransform.field_f.field_A = tj.a(gw.a("lobby", "chatbutton_mouseover", param2, -107), (byte) 118);
           dupTemp$2 = tj.a(gw.a("lobby", "chatbutton_active", param2, -64), (byte) -127);
-          gfa.field_f.field_K = dupTemp$2;
-          gfa.field_f.field_db = dupTemp$2;
+          CreaturePartTransform.field_f.field_K = dupTemp$2;
+          CreaturePartTransform.field_f.field_db = dupTemp$2;
           uaa.field_i.field_eb = tj.a(gw.a("lobby", "chatfilterbutton", param2, -74), (byte) 122);
           uaa.field_i.field_A = tj.a(gw.a("lobby", "chatfilterbutton_mouseover", param2, -69), (byte) -79);
           dupTemp$3 = tj.a(gw.a("lobby", "chatfilterbutton_active", param2, -125), (byte) 107);

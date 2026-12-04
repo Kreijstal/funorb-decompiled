@@ -3,7 +3,7 @@
  */
 final class da {
     static String[] field_a;
-    static q field_c;
+    static ProceduralTextureLookup field_c;
     static QuickChatMenu field_d;
     static String field_b;
 

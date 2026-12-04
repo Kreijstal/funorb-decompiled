@@ -156,8 +156,8 @@ final class TextureSampleOperator extends TextureOperator {
           return;
         }
         if (da.field_c != null) {
-          var4 = !da.field_c.c(this.field_l, 0).field_d ? 128 : 64;
-          this.field_n = da.field_c.a(0, false, var4, 1.0f, this.field_l, var4);
+          var4 = !da.field_c.getTextureMetadata(this.field_l, 0).field_d ? 128 : 64;
+          this.field_n = da.field_c.renderTexturePixels(0, false, var4, 1.0f, this.field_l, var4);
           this.field_q = var4;
           this.field_k = var4;
           return;

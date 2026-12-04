@@ -26,7 +26,7 @@ final class PlayerContextMenu {
             var3 = var5.field_Jb;
             if (var5.field_Wb) {
               this.field_a.a(lga.substituteIndexedPlaceholders(param0, new String[]{var3}, WidgetTheme.field_a), true, 2);
-              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, cc.field_a), true, 3);
+              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, QuickChatCategoryArchive.field_a), true, 3);
             } else {
               if (var5.field_zb) {
                 this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var3}, ChangeAllCreaturesHealthEffect.field_i), true, 2);

@@ -93,19 +93,19 @@ class MoveDefinition {
           if (param1 == 255) {
             stackIn_9_0 = 120;
             stackIn_10_1 = !(13 <= FloatingTileNumberEffect.field_f);
-            vo.field_d = ShieldAnimation.createAccountSuccessResultWithIntGuard(stackIn_9_0, stackIn_10_1);
+            TextureShape.field_d = ShieldAnimation.createAccountSuccessResultWithIntGuard(stackIn_9_0, stackIn_10_1);
             var6 = (String[]) null;
             ThresholdOperator.a((String[]) null, (byte) -38);
           } else {
             if (param1 < 100) {
-              vo.field_d = ValidationStatusIcon.createAccountErrorResult(param1, (byte) -56, param3);
+              TextureShape.field_d = ValidationStatusIcon.createAccountErrorResult(param1, (byte) -56, param3);
             } else {
               if (param1 > 105) {
-                vo.field_d = ValidationStatusIcon.createAccountErrorResult(param1, (byte) -56, param3);
+                TextureShape.field_d = ValidationStatusIcon.createAccountErrorResult(param1, (byte) -56, param3);
               } else {
                 var4 = args;
                 ThresholdOperator.a(var4, (byte) -38);
-                vo.field_d = kw.createAccountSuggestionsResult(false, args);
+                TextureShape.field_d = kw.createAccountSuggestionsResult(false, args);
               }
             }
           }

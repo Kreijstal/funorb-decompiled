@@ -165,12 +165,12 @@ class UiWidget extends IntrusiveNode {
           if (LevitateEvent.field_t == 0 &&
             FullHealAnimation.field_y != 0) {
             this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
-            var8 = cea.field_b;
+            var8 = WrappedAngleInterpolator.field_b;
             if (var8 != null) {
               if (var8.listener instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var8.listener)).widgetDropped((DropTargetWidgetContainer) null, var8, (byte) 88);
               }
-              cea.field_b = null;
+              WrappedAngleInterpolator.field_b = null;
             }
           }
         } else {
@@ -180,12 +180,12 @@ class UiWidget extends IntrusiveNode {
               if (LevitateEvent.field_t == 0 &&
                 FullHealAnimation.field_y != 0) {
                 this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
-                var9 = cea.field_b;
+                var9 = WrappedAngleInterpolator.field_b;
                 if (var9 != null) {
                   if (var9.listener instanceof WidgetDropListener) {
                     ((WidgetDropListener) (var9.listener)).widgetDropped((DropTargetWidgetContainer) null, var9, (byte) 88);
                   }
-                  cea.field_b = null;
+                  WrappedAngleInterpolator.field_b = null;
                   FullHealAnimation.field_y = LevitateEvent.field_t;
                   if (param3 != 6381) {
                     this.draw((byte) -90, -84, 109, 31);
@@ -207,12 +207,12 @@ class UiWidget extends IntrusiveNode {
             if (LevitateEvent.field_t == 0 &&
               FullHealAnimation.field_y != 0) {
               this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
-              var11 = cea.field_b;
+              var11 = WrappedAngleInterpolator.field_b;
               if (var11 != null) {
                 if (var11.listener instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var11.listener)).widgetDropped((DropTargetWidgetContainer) null, var11, (byte) 88);
                 }
-                cea.field_b = null;
+                WrappedAngleInterpolator.field_b = null;
                 FullHealAnimation.field_y = LevitateEvent.field_t;
                 if (param3 != 6381) {
                   this.draw((byte) -90, -84, 109, 31);
@@ -225,12 +225,12 @@ class UiWidget extends IntrusiveNode {
             if (LevitateEvent.field_t == 0 &&
               FullHealAnimation.field_y != 0) {
               this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, gd.field_m, param2);
-              var10 = cea.field_b;
+              var10 = WrappedAngleInterpolator.field_b;
               if (var10 != null) {
                 if (var10.listener instanceof WidgetDropListener) {
                   ((WidgetDropListener) (var10.listener)).widgetDropped((DropTargetWidgetContainer) null, var10, (byte) 88);
                 }
-                cea.field_b = null;
+                WrappedAngleInterpolator.field_b = null;
                 FullHealAnimation.field_y = LevitateEvent.field_t;
                 if (param3 != 6381) {
                   this.draw((byte) -90, -84, 109, 31);

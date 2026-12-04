@@ -31,12 +31,12 @@ final class gb extends IntrusiveNode {
           var6 = var10;
           var7 = SoftwareRasterizer.field_i;
           var8 = SoftwareRasterizer.field_c;
-          if (null != cea.field_i &&
+          if (null != WrappedAngleInterpolator.field_i &&
             null != AlphaWidgetContainer.field_C) {
             param1 = param1 - (-AlphaWidgetContainer.field_C.field_B + AlphaWidgetContainer.field_C.field_u);
             var9 = AlphaWidgetContainer.field_C.stringWidth(param5);
             var9 += 10;
-            cea.field_i.bindAsRenderTarget();
+            WrappedAngleInterpolator.field_i.bindAsRenderTarget();
             if ((var9 & 1) == 1) {
               var9++;
             }
@@ -45,9 +45,9 @@ final class gb extends IntrusiveNode {
             SoftwareRasterizer.setTarget(var12, var7, var8);
             HomingMissileEvent.d((byte) -121);
             if (param4) {
-              fw.a(param0, cea.field_i, var9, param2, true, oa.field_Bb, param1);
+              fw.a(param0, WrappedAngleInterpolator.field_i, var9, param2, true, oa.field_Bb, param1);
             } else {
-              EmbossOperator.a(param2, (byte) 11, var9, param0, param1, cea.field_i);
+              EmbossOperator.a(param2, (byte) 11, var9, param0, param1, WrappedAngleInterpolator.field_i);
             }
             return;
           }
@@ -84,13 +84,13 @@ final class gb extends IntrusiveNode {
             for (var7 = 0; var7 < 24; var7++) {
               var4 = var4 + (var6 + DiveBomberAnimation.a(var5, BacteriumVerticalStepAnimation.field_n, param1 ^ -2130706433));
               gs.field_c[var7] = var4;
-              vb.field_h[var7] = DiveBomberAnimation.a(120, BacteriumVerticalStepAnimation.field_n, param1 + 2130706433) + 70;
+              TextureRectangle.field_h[var7] = DiveBomberAnimation.a(120, BacteriumVerticalStepAnimation.field_n, param1 + 2130706433) + 70;
               wda.field_b[var7] = DiveBomberAnimation.a(120, BacteriumVerticalStepAnimation.field_n, -2147483648) + 70;
             }
             bf.field_f = true;
           }
           for (var4 = 0; var4 < gs.field_c.length; var4++) {
-            SoftwareRasterizer.fillCircleAlpha((wda.field_b[var4] * var3 >> 9) + 362 - var3 + 137, -(param0 * vb.field_h[var4] * param0 >> 17) + gs.field_c[var4], 30 + (param0 * wda.field_b[var4] >> 12), 16777215, 128 <= param0 ? 256 - param0 >> 1 : param0 >> 1);
+            SoftwareRasterizer.fillCircleAlpha((wda.field_b[var4] * var3 >> 9) + 362 - var3 + 137, -(param0 * TextureRectangle.field_h[var4] * param0 >> 17) + gs.field_c[var4], 30 + (param0 * wda.field_b[var4] >> 12), 16777215, 128 <= param0 ? 256 - param0 >> 1 : param0 >> 1);
           }
         }
         var4 = (var2_int * 53 >> 8) + 84;

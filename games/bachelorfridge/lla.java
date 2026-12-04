@@ -25,16 +25,16 @@ final class lla extends pu {
           BacteriumBubbleAnimation.field_p.field_A = AccountServiceResult.field_b;
           BacteriumBubbleAnimation.field_p.field_eb = AccountServiceResult.field_b;
           BacteriumBubbleAnimation.field_p.field_db = AccountServiceResult.field_b;
-          nla.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
-          nla.field_b.field_A = RichTextLayout.field_g;
-          nla.field_b.field_eb = RichTextLayout.field_g;
+          CreaturePartAnimationPose.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
+          CreaturePartAnimationPose.field_b.field_A = RichTextLayout.field_g;
+          CreaturePartAnimationPose.field_b.field_eb = RichTextLayout.field_g;
           if (param1 != 99) {
             return;
           }
-          nla.field_b.field_db = RichTextLayout.field_g;
-          nla.field_b.field_N = 1;
+          CreaturePartAnimationPose.field_b.field_db = RichTextLayout.field_g;
+          CreaturePartAnimationPose.field_b.field_N = 1;
           nha.field_e = new AxisScrollbar("scrollbar", BacteriumBubbleAnimation.field_p, new Sprite(8, 8), new Sprite(8, 8), cb.field_m, BacteriumBubbleAnimation.field_p, true);
-          ika.field_a = new AxisScrollbar("scrollbar", nla.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, nla.field_b, true);
+          ika.field_a = new AxisScrollbar("scrollbar", CreaturePartAnimationPose.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, CreaturePartAnimationPose.field_b, true);
           mda.field_b = new UiComponent();
           qg.field_b = new UiComponent();
           dga.field_a = param2;
@@ -76,16 +76,16 @@ final class lla extends pu {
           BacteriumBubbleAnimation.field_p.field_A = AccountServiceResult.field_b;
           BacteriumBubbleAnimation.field_p.field_eb = AccountServiceResult.field_b;
           BacteriumBubbleAnimation.field_p.field_db = AccountServiceResult.field_b;
-          nla.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
-          nla.field_b.field_A = RichTextLayout.field_g;
-          nla.field_b.field_eb = RichTextLayout.field_g;
+          CreaturePartAnimationPose.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
+          CreaturePartAnimationPose.field_b.field_A = RichTextLayout.field_g;
+          CreaturePartAnimationPose.field_b.field_eb = RichTextLayout.field_g;
           if (param1 != 99) {
             return;
           }
-          nla.field_b.field_db = RichTextLayout.field_g;
-          nla.field_b.field_N = 1;
+          CreaturePartAnimationPose.field_b.field_db = RichTextLayout.field_g;
+          CreaturePartAnimationPose.field_b.field_N = 1;
           nha.field_e = new AxisScrollbar("scrollbar", BacteriumBubbleAnimation.field_p, new Sprite(8, 8), new Sprite(8, 8), cb.field_m, BacteriumBubbleAnimation.field_p, true);
-          ika.field_a = new AxisScrollbar("scrollbar", nla.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, nla.field_b, true);
+          ika.field_a = new AxisScrollbar("scrollbar", CreaturePartAnimationPose.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, CreaturePartAnimationPose.field_b, true);
           mda.field_b = new UiComponent();
           qg.field_b = new UiComponent();
           dga.field_a = param2;
@@ -125,16 +125,16 @@ final class lla extends pu {
         BacteriumBubbleAnimation.field_p.field_A = AccountServiceResult.field_b;
         BacteriumBubbleAnimation.field_p.field_eb = AccountServiceResult.field_b;
         BacteriumBubbleAnimation.field_p.field_db = AccountServiceResult.field_b;
-        nla.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
-        nla.field_b.field_A = RichTextLayout.field_g;
-        nla.field_b.field_eb = RichTextLayout.field_g;
+        CreaturePartAnimationPose.field_b = mka.a(16700762, 16700762, 16700762, (byte) -119, TileCaptureFlash.field_g, 16700762, 16700762, 16700762);
+        CreaturePartAnimationPose.field_b.field_A = RichTextLayout.field_g;
+        CreaturePartAnimationPose.field_b.field_eb = RichTextLayout.field_g;
         if (param1 != 99) {
           return;
         }
-        nla.field_b.field_db = RichTextLayout.field_g;
-        nla.field_b.field_N = 1;
+        CreaturePartAnimationPose.field_b.field_db = RichTextLayout.field_g;
+        CreaturePartAnimationPose.field_b.field_N = 1;
         nha.field_e = new AxisScrollbar("scrollbar", BacteriumBubbleAnimation.field_p, new Sprite(8, 8), new Sprite(8, 8), cb.field_m, BacteriumBubbleAnimation.field_p, true);
-        ika.field_a = new AxisScrollbar("scrollbar", nla.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, nla.field_b, true);
+        ika.field_a = new AxisScrollbar("scrollbar", CreaturePartAnimationPose.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, CreaturePartAnimationPose.field_b, true);
         mda.field_b = new UiComponent();
         qg.field_b = new UiComponent();
         dga.field_a = param2;

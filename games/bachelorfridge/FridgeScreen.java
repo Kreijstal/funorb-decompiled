@@ -512,7 +512,7 @@ final class FridgeScreen {
                   !(this.field_m.countWithOffset(0) >= 8) &&
                   this.field_j == null)) {
                   RasterBuffer.a(0, 7758);
-                  this.field_m.addLast(new FridgeCreature(new CreatureProfile(gfa.field_a[this.field_i[var3][var4].field_f.field_e]), var3, var4, this.field_i), true);
+                  this.field_m.addLast(new FridgeCreature(new CreatureProfile(CreaturePartTransform.field_a[this.field_i[var3][var4].field_f.field_e]), var3, var4, this.field_i), true);
                   MartyrAnimation.a(3909, var3, this.field_i[var3][var4].field_f.field_e, (FridgeCreature) (this.field_m.beginBackward(6)), var4);
                   Crc32Table.a(9, (byte) 99);
                   this.field_q.addLast(new es(this.field_i[var3][var4].field_f.field_p, this.field_i[var3][var4].field_f.field_j, DiveBomberAnimation.a(6, m.field_a, -2147483648)), true);

@@ -128,7 +128,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_12_0;
           }
           var4 = -59 % ((-8 - param0) / 45);
-          stackIn_14_0 = su.field_a;
+          stackIn_14_0 = CreaturePoseInterpolator.field_a;
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -29,7 +29,7 @@ final class kf {
           var2 = IntrusiveDeque.field_c ? 250 : 200;
           ModalDialog.field_F.setBounds(30, param0 + 31413, -var2 + 363, var2 + 5, 5);
           TextLinkRegion.field_l.setBounds(30, 31407, -370 + FullHealSpecial.field_r.field_sb - 5, 370, 5);
-          p.field_n.layoutVerticalScrollPane((byte) -58, -10 + (nea.field_yb.field_p - 32), 5, 37, -5 + (nea.field_yb.field_sb - 5), rj.field_j, 2);
+          p.field_n.layoutVerticalScrollPane((byte) -58, -10 + (nea.field_yb.field_p - 32), 5, 37, -5 + (nea.field_yb.field_sb - 5), TextureCubicCurve.field_j, 2);
           var3 = (FullHealSpecial.field_r.field_sb + 2) / 2;
           ae.field_a.setBounds(40, 31407, -2 + var3, 0, -40 + FullHealSpecial.field_r.field_p);
           if (!IntrusiveDeque.field_c) {
@@ -54,7 +54,7 @@ final class kf {
         String var5Lifetime1;
         String var5Lifetime2;
         if (gf.field_k == 9) {
-          if (!eu.a(dda.field_l, (byte) -126, w.field_g, cp.field_d, fl.field_p)) {
+          if (!eu.a(dda.field_l, (byte) -126, ArchiveProceduralTextureProvider.field_g, cp.field_d, fl.field_p)) {
             if (gf.field_k == 10) {
               if (var3 == 0) {
                 HomingMissileEvent.d(116);
@@ -103,11 +103,11 @@ final class kf {
           }
           if (cp.field_d != 2) {
             if (var3 == 0) {
-              return NoEffectSpecialEvent.a(fl.field_p, w.field_g, cp.field_d, false, dda.field_l);
+              return NoEffectSpecialEvent.a(fl.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, dda.field_l);
             }
             return false;
           }
-          return NoEffectSpecialEvent.a(fl.field_p, w.field_g, cp.field_d, false, dda.field_l);
+          return NoEffectSpecialEvent.a(fl.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, dda.field_l);
         }
         if (gf.field_k == 10) {
           if (var3 != 0) {

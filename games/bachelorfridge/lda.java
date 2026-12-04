@@ -83,7 +83,7 @@ final class lda {
             return stackIn_5_0;
           }
           if (FridgeControlsTutorialLesson.a((byte) 52, param2)) {
-            stackIn_8_0 = cea.field_a;
+            stackIn_8_0 = WrappedAngleInterpolator.field_a;
             return stackIn_8_0;
           }
           if (BirthDateValidator.a(3, param2)) {

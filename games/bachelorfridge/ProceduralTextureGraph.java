@@ -26,7 +26,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
         field_s = null;
     }
 
-    final boolean hasTextureDependencies(q param0, ResourceArchive param1, int param2) {
+    final boolean hasTextureDependencies(ProceduralTextureLookup param0, ResourceArchive param1, int param2) {
         int var4_int = 0;
         int var5 = 0;
         RuntimeException stackIn_27_0 = null;
@@ -63,7 +63,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
               }
               return true;
             }
-            if (param0.c((byte) -98, this.field_q[var4_intLifetime1])) {
+            if (param0.isTextureReady((byte) -98, this.field_q[var4_intLifetime1])) {
               var4_intLifetime1++;
               continue;
             }
@@ -183,7 +183,7 @@ final class ProceduralTextureGraph extends DualLinkNode {
         }
     }
 
-    final int[] renderTexturePixels(double param0, boolean param1, q param2, int param3, int param4, ResourceArchive param5, boolean param6, int param7) {
+    final int[] renderTexturePixels(double param0, boolean param1, ProceduralTextureLookup param2, int param3, int param4, ResourceArchive param5, boolean param6, int param7) {
         int var10_int = 0;
         int var19 = 0;
         int[] stackIn_9_0 = null;

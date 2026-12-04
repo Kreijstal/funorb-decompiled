@@ -30,12 +30,12 @@ final class du {
           if (ReportAbusePanel.field_G == OhNoAnimation.field_w &&
             param0.equals(BagpipeAnimation.field_w)) {
             ReportAbusePanel.field_G = GameClock.field_a;
-            stackIn_8_0 = vo.field_d;
+            stackIn_8_0 = TextureShape.field_d;
             return stackIn_8_0;
           }
           BagpipeAnimation.field_w = param0;
           ReportAbusePanel.field_G = StopFloodEffect.field_j;
-          vo.field_d = null;
+          TextureShape.field_d = null;
           stackIn_10_0 = null;
           return (AccountServiceResult) (stackIn_10_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -14,7 +14,7 @@ final class OhNoSpecial extends SpecialOrder {
         try {
           var3 = this.creature.resolveCreature(79, param0);
           if (param1 != 3) {
-            OhNoSpecial.a(68, -10, (byte) -83, -44, 25, 72);
+            OhNoSpecial.fillClippedEllipse(68, -10, (byte) -83, -44, 25, 72);
           }
           var4 = new OhNoEvent(this.moveId, new CreatureRef(var3));
           var4.field_q = this.field_k;
@@ -35,7 +35,7 @@ final class OhNoSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4, int param5) {
+    final static void fillClippedEllipse(int param0, int param1, byte param2, int param3, int param4, int param5) {
         int var6;
         var6 = 26 % ((param2 - 38) / 47);
         if (param0 == param1) {

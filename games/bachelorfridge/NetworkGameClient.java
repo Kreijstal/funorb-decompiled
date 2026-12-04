@@ -237,7 +237,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                     ns.a(OneEvent.field_r, -11, 256);
                   } else {
                     if (AttackUpAllAnimation.field_x != 5) {
-                      ns.a(gfa.field_g, -11, 256);
+                      ns.a(CreaturePartTransform.field_g, -11, 256);
                     } else {
                       ns.a(SocketArchiveNetworkClient.field_o, -11, 5);
                     }
@@ -316,7 +316,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             SuperSpeedAllAnimation.e((byte) 88);
           }
           if (null == dla.field_l) {
-            dla.field_l = cda.a(0);
+            dla.field_l = CreaturePartKeyframe.a(0);
             StripedProgressWidget.field_E = SocketConnector.b(1);
           }
           DropTargetWidgetContainer.a(StripedProgressWidget.field_E, dla.field_l, FullscreenStatusDialog.field_T, false);
@@ -337,7 +337,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (SuperSpeedAllEvent.field_r == 11) {
           if (nha.field_c != null && (!nha.field_c.ensureIndexLoaded(0) ||
             !nha.field_c.tryLoadAllGroups((byte) 99))) {
-            ArenaBasicsTutorialLesson.a(MassPoisonEvent.a(nha.field_c, (byte) -57, OneAnimation.field_G, rj.field_q), 0.0f, 120);
+            ArenaBasicsTutorialLesson.a(MassPoisonEvent.a(nha.field_c, (byte) -57, OneAnimation.field_G, TextureCubicCurve.field_q), 0.0f, 120);
             decompiledFrameRemainder0 = false;
           }
           else {
@@ -408,7 +408,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 this.readSessionCookieUpdate(-1);
                 break;
               case 8:
-                cda.a(dw.field_f, BrickPatternOperator.field_m, DiveBomberEvent.field_r, true);
+                CreaturePartKeyframe.a(dw.field_f, BrickPatternOperator.field_m, DiveBomberEvent.field_r, true);
                 break;
               case 16:
                 MusicPatchPcmStream.b(-1048576);
@@ -583,7 +583,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             jv.field_j = 10;
           }
           if (var4 == 7) {
-            gma.openServerListPage(CreatureFeedingTutorialLesson.d(-31768), false);
+            ProceduralTextureMetadata.openServerListPage(CreatureFeedingTutorialLesson.d(-31768), false);
           }
           if (var4 == 8) {
             ShoppingBagTutorialLesson.a(CreatureFeedingTutorialLesson.d(-31768), -80);
@@ -745,7 +745,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         SetMoveSlotCooldownEffect.field_k = this.field_m;
         sr.a(SetMoveSlotCooldownEffect.field_k, (byte) 78);
         vda.a(this.field_w, this.field_v, 5000, param0, param5, this.field_n, 5000, 64, DiveBomberEvent.field_r, this.field_k, SetMoveSlotCooldownEffect.field_k, this.field_r, this.field_t, this.field_l);
-        cc.a(param0, this.field_r, -1456477592, this.field_k, this.field_l, DiveBomberEvent.field_r, SetMoveSlotCooldownEffect.field_k, this.field_v, this.field_t);
+        QuickChatCategoryArchive.initializeArchiveNetwork(param0, this.field_r, -1456477592, this.field_k, this.field_l, DiveBomberEvent.field_r, SetMoveSlotCooldownEffect.field_k, this.field_v, this.field_t);
         DualLinkNodeHashTable.initializePunctuationKeyMappings((byte) 69);
         ByteArrayPoolSupport.field_c = ChangeCreatureStatOrHealthEffect.createMouseWheelInput(-5368);
         nl.a(TBomberAnimation.field_y, (byte) 76);

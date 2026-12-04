@@ -48,7 +48,7 @@ final class ip extends TileEffect {
             return stackIn_3_0;
           }
           if (FridgeControlsTutorialLesson.a((byte) 52, param0)) {
-            stackIn_6_0 = cea.field_a;
+            stackIn_6_0 = WrappedAngleInterpolator.field_a;
             return stackIn_6_0;
           }
           if (2 != um.field_c) {

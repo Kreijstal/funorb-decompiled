@@ -50,7 +50,7 @@ final class DraggableWidgetContainer extends WidgetWrapper {
           }
           if (param3 == 1) {
             this.field_L = -param4 + (-this.y + param6);
-            cea.field_b = this;
+            WrappedAngleInterpolator.field_b = this;
             this.field_C = param0 - this.x - param2;
           }
           this.field_u = param3;

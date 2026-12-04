@@ -155,7 +155,7 @@ final class QuickChatMenu extends UiComponent {
             gf.field_k == 9 ||
             gf.field_k == 10 ||
             11 == gf.field_k) {
-            return wi.a(103, param0, param1);
+            return CachedRasterTextureProvider.a(103, param0, param1);
           }
           if (gf.field_k == 80) {
             if (!PlaceCreatureEffect.d((byte) 23)) {

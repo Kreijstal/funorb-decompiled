@@ -179,7 +179,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "error_js5connect");
                 if (var2 != null) {
-                  gfa.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreaturePartTransform.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "login_gameupdated");
                 if (var2 != null) {
@@ -335,7 +335,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "mu_request_withdrawn");
                 if (var2 != null) {
-                  nla.field_e = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  CreaturePartAnimationPose.field_e = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "mu_all_players_have_left");
                 if (null != var2) {
@@ -479,7 +479,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "invite_decline_xs_game");
                 if (var2 != null) {
-                  cc.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  QuickChatCategoryArchive.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "join_xs_game");
                 if (null != var2) {
@@ -655,7 +655,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "players_x_of_y");
                 if (null != var2) {
-                  gfa.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  CreaturePartTransform.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "message_lobby");
                 if (var2 != null) {
@@ -675,7 +675,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "quickchat_game");
                 if (null != var2) {
-                  ma.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  PackedCreatureMesh.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "kick");
                 if (null != var2) {
@@ -727,7 +727,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "players_in_game");
                 if (null != var2) {
-                  gfa.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  CreaturePartTransform.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "you_are_invited_to_xs_game");
                 if (null != var2) {
@@ -939,7 +939,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "gameopt_youneedratedgames");
                 if (null != var2) {
-                  rj.field_o = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  TextureCubicCurve.field_o = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "gameopt_playerneeds1ratedgame");
                 if (null != var2) {
@@ -1693,7 +1693,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "create_username_available");
                 if (var2 != null) {
-                  su.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  CreaturePoseInterpolator.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "create_alert_namelength");
                 if (null != var2) {
@@ -1757,7 +1757,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "create_alert_yearrange");
                 if (null != var2) {
-                  vo.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  TextureShape.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "create_alert_mismatch");
                 if (var2 != null) {
@@ -1781,7 +1781,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "cannot_add_yourself");
                 if (null != var2) {
-                  cea.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  WrappedAngleInterpolator.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "unable_to_add_friend");
                 if (null != var2) {
@@ -3016,7 +3016,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "discard");
                 if (null != var2) {
-                  nla.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  CreaturePartAnimationPose.field_c = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = qba.a(17602, "mustlogin4,1");
                 if (null != var2) {
@@ -3048,7 +3048,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = qba.a(17602, "mustlogin_notloggedin");
                 if (null != var2) {
-                  nga.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  TextureLine.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = qba.a(17602, "mustlogin_alternate,1");
                 if (null != var2) {

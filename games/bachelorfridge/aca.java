@@ -767,7 +767,7 @@ final class aca extends TileEffect {
         aca.encodeCp1252Character('q', -54);
     }
 
-    final static hs a(byte param0, int param1, int param2) {
+    final static CreaturePartAnimationSequence a(byte param0, int param1, int param2) {
         byte[] var4_array = null;
         if (SpecialEvent.field_n[param1][param2] == null) {
         }
@@ -780,7 +780,7 @@ final class aca extends TileEffect {
         if (param2 == 10) {
           param1 = 11;
         }
-        hs var3 = SpecialEvent.field_n[param1][param2].a(0);
+        CreaturePartAnimationSequence var3 = SpecialEvent.field_n[param1][param2].a(0);
         if (var3 == null) {
           Object var4 = null;
           try {

@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hs {
+final class CreaturePartAnimationSequence {
     int field_d;
     int field_b;
-    private cda[] field_a;
+    private CreaturePartKeyframe[] field_a;
     static String field_c;
-    private su field_e;
+    private CreaturePoseInterpolator field_e;
 
     final static boolean a(int param0) {
         if (!CreatureSpriteRenderer.field_q) {
@@ -19,7 +19,7 @@ final class hs {
         return false;
     }
 
-    final nla a(int param0, byte param1) {
+    final CreaturePartAnimationPose samplePoseAtTick(int param0, byte param1) {
         int var6 = 0;
         double var7 = 0.0;
         double var9 = 0.0;
@@ -27,15 +27,15 @@ final class hs {
         dha var17 = null;
         int var12 = 0;
         int var13 = BachelorFridge.field_y;
-        nla var14 = new nla();
-        nla var15 = var14;
+        CreaturePartAnimationPose var14 = new CreaturePartAnimationPose();
+        CreaturePartAnimationPose var15 = var14;
         int var4 = -13 / ((param1 - 34) / 41);
-        int var5 = this.a(param0, 376);
+        int var5 = this.findKeyframeBeforeOrAtTick(param0, 376);
         if (param0 == this.field_a[var5].field_a) {
-          var14.a(this.field_a[var5], true);
+          var14.copyKeyframePose(this.field_a[var5], true);
         } else {
           for (var6 = 0; var6 < 11; var6++) {
-            var7 = (double)this.a((byte) -95, param0);
+            var7 = (double)this.getKeyframeIntervalDuration((byte) -95, param0);
             var9 = (double)(param0 - this.field_a[var5].field_a);
             var16 = this.field_e.field_f[var6][var5].a(var9 / var7, 81);
             var15.field_g[var6].field_h = var16.field_c;
@@ -43,18 +43,18 @@ final class hs {
             var17 = this.field_e.field_d[var6][var5].a(var9 / var7, 72);
             var15.field_g[var6].field_d = var17.field_c;
             var15.field_g[var6].field_e = var17.field_a;
-            var12 = this.field_e.field_b[var6][var5].a((int)var9, (byte) -52);
+            var12 = this.field_e.field_b[var6][var5].sampleAngle((int)var9, (byte) -52);
             var15.field_g[var6].field_j = var12;
           }
         }
         return var15;
     }
 
-    private final int a(byte param0, int param1) {
+    private final int getKeyframeIntervalDuration(byte param0, int param1) {
         if (param0 != -95) {
-          this.a(-51, (byte) 112);
+          this.samplePoseAtTick(-51, (byte) 112);
         }
-        int var3 = this.a(param1, 376);
+        int var3 = this.findKeyframeBeforeOrAtTick(param1, 376);
         if (null == this.field_a[var3] ||
           null == this.field_a[var3 + 1]) {
           return -1;
@@ -62,7 +62,7 @@ final class hs {
         return this.field_a[var3 + 1].field_a - this.field_a[var3].field_a;
     }
 
-    private final int a(int param0, int param1) {
+    private final int findKeyframeBeforeOrAtTick(int param0, int param1) {
         int var3 = 0;
         int var4;
         var4 = BachelorFridge.field_y;
@@ -135,12 +135,12 @@ final class hs {
         }
     }
 
-    hs(int param0, int param1, cda[] param2, int param3) {
+    CreaturePartAnimationSequence(int param0, int param1, CreaturePartKeyframe[] param2, int param3) {
         try {
           this.field_a = param2;
           this.field_b = param3;
           this.field_d = param1;
-          this.field_e = new su(this.field_a);
+          this.field_e = new CreaturePoseInterpolator(this.field_a);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hs.<init>(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cc {
+final class QuickChatCategoryArchive {
     static String field_a;
     private ResourceArchive field_c;
     private ResourceArchive field_f;
@@ -10,7 +10,7 @@ final class cc {
     static UiComponent field_b;
     static PlatformTaskDispatcher field_e;
 
-    final jc a(byte param0, int param1) {
+    final jc getQuickChatCategory(byte param0, int param1) {
         byte[] var4 = null;
         jc var3 = (jc) (this.field_g.a(-100, (long)param1));
         if (var3 != null) {
@@ -33,18 +33,18 @@ final class cc {
         return var3;
     }
 
-    public static void a(byte param0) {
+    public static void clearQuickChatArchiveStatics(byte param0) {
         field_d = null;
         if (param0 != -122) {
           PlatformTaskDispatcher var2 = (PlatformTaskDispatcher) null;
-          cc.a(-37, (String) null, 61, 62, -69, (PlatformTaskDispatcher) null, -47, 27, -18);
+          QuickChatCategoryArchive.initializeArchiveNetwork(-37, (String) null, 61, 62, -69, (PlatformTaskDispatcher) null, -47, 27, -18);
         }
         field_e = null;
         field_b = null;
         field_a = null;
     }
 
-    cc(int param0, ResourceArchive param1, ResourceArchive param2) {
+    QuickChatCategoryArchive(int param0, ResourceArchive param1, ResourceArchive param2) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -83,7 +83,7 @@ final class cc {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, ma param4, byte param5, int param6, int param7) {
+    final static void drawLitCreatureMeshFaces(int param0, int param1, int param2, int param3, PackedCreatureMesh param4, byte param5, int param6, int param7) {
         int stackIn_18_0 = 0;
         int[] stackIn_20_0 = null;
         int stackIn_21_1 = 0;
@@ -128,7 +128,7 @@ final class cc {
         int var39 = 0;
         int var40 = 0;
         int[] var41 = null;
-        ma var44 = null;
+        PackedCreatureMesh var44 = null;
         int[] var49 = null;
         int[] var54 = null;
         byte[] var60 = null;
@@ -282,7 +282,7 @@ final class cc {
         }
     }
 
-    final static void a(int param0, String param1, int param2, int param3, int param4, PlatformTaskDispatcher param5, int param6, int param7, int param8) {
+    final static void initializeArchiveNetwork(int param0, String param1, int param2, int param3, int param4, PlatformTaskDispatcher param5, int param6, int param7, int param8) {
         RisingTileIconEffect.field_f = param4;
         SnowAnimation.field_A = param1;
         ClearTileFlagEffect.field_j = param0;
@@ -290,7 +290,7 @@ final class cc {
           return;
         }
         try {
-          ma.field_E = param6;
+          PackedCreatureMesh.field_E = param6;
           CreaturePoseEffect.field_l = param5;
           bd.field_m = param8;
           ColoredTilePulseEffect.field_i = param7;

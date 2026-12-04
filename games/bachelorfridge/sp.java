@@ -77,7 +77,7 @@ final class sp extends pu {
         if (param0 != 1) {
           field_l = -10;
         }
-        if (!gfa.field_i) {
+        if (!CreaturePartTransform.field_i) {
           throw new IllegalStateException();
         }
         if (oq.field_b != null) {
@@ -103,14 +103,14 @@ final class sp extends pu {
         var4 = BachelorFridge.field_y;
         try {
           TextInputWidget.field_E = qs.a(false, new PacketBuffer(param0));
-          w.field_h = new int[50][13];
+          ArchiveProceduralTextureProvider.field_h = new int[50][13];
           for (var2_int = 1; var2_int < TextInputWidget.field_E.length; var2_int++) {
             for (var3 = 2; 15 > var3; var3++) {
               if (var3 != 3 &&
                 var3 != 6 &&
                 var3 != 9 &&
                 var3 != 12) {
-                w.field_h[-1 + var2_int][-2 + var3] = kka.a(var2_int, 63, var3);
+                ArchiveProceduralTextureProvider.field_h[-1 + var2_int][-2 + var3] = kka.a(var2_int, 63, var3);
               }
             }
           }

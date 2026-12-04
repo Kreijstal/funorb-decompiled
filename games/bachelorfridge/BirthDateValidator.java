@@ -65,7 +65,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
               field_g = (String) null;
             }
           } else {
-            stackIn_4_0 = lga.substituteIndexedPlaceholders(true, new String[]{"1890", Integer.toString(var5 - 3)}, vo.field_c);
+            stackIn_4_0 = lga.substituteIndexedPlaceholders(true, new String[]{"1890", Integer.toString(var5 - 3)}, TextureShape.field_c);
             return stackIn_4_0;
           }
         } catch (java.lang.NumberFormatException decompiledCaughtParameter0) {

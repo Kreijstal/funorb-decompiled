@@ -134,7 +134,7 @@ final class InsanoSauceAnimation extends EventAnimation {
                 var3.width > var14 &&
                 0 <= var15 &&
                 var3.height > var15) {
-                discarded$0 = new ColoredTilePulseEffect(this.screen, var14, var15, gma.field_e[var18_ref.field_q].field_a);
+                discarded$0 = new ColoredTilePulseEffect(this.screen, var14, var15, ProceduralTextureMetadata.field_e[var18_ref.field_q].field_a);
               }
             }
           }

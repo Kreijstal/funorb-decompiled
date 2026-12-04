@@ -123,7 +123,7 @@ final class ena extends pu {
         TeleportAnimation.field_v = hca.a("basic", param1, 125, "counter_icon");
         NoEffectSpecialEvent.field_q = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_arena");
         CrossedSineBandsOperator.field_s = BagpipeSpecial.a(param1, -1, "basic", "tutorial_highlight_bag");
-        rj.field_l = BagpipeSpecial.a(param1, param0 ^ 43, "basic", "tutorial_highlight_bin");
+        TextureCubicCurve.field_l = BagpipeSpecial.a(param1, param0 ^ 43, "basic", "tutorial_highlight_bin");
         if (param0 != -44) {
           return;
         }

@@ -11,7 +11,7 @@ final class fa extends TileEffect {
     private CreatureSpriteRenderer field_i;
     static fw field_g;
 
-    final static boolean a(byte param0, BitPacketBuffer param1) {
+    final static boolean readBooleanBit(byte param0, BitPacketBuffer param1) {
         RuntimeException var2 = null;
         boolean stackIn_6_0 = false;
         RuntimeException stackIn_9_0 = null;
@@ -70,10 +70,10 @@ final class fa extends TileEffect {
             nda.field_l.drawOpaque(DisableMoveSlotEffect.field_i.field_kb, 0);
           }
           stackIn_36_0 = DisableMoveSlotEffect.field_i;
-          stackIn_37_1 = (param0) && (!w.field_e);
+          stackIn_37_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_36_0).drawComponentTree(stackIn_37_1, 7802);
           stackIn_40_0 = ho.field_g;
-          stackIn_41_1 = (param0) && (!w.field_e);
+          stackIn_41_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_40_0).drawComponentTree(stackIn_41_1, 7802);
         } else {
           if (0 < dja.field_m) {
@@ -81,17 +81,17 @@ final class fa extends TileEffect {
               nda.field_l.drawOpaque(DisableMoveSlotEffect.field_i.field_kb, 0);
             }
             stackIn_21_0 = DisableMoveSlotEffect.field_i;
-            stackIn_22_1 = (param0) && (!w.field_e);
+            stackIn_22_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
             ((UiComponent) (Object) stackIn_21_0).drawComponentTree(stackIn_22_1, 7802);
             stackIn_25_0 = ho.field_g;
-            stackIn_26_1 = (param0) && (!w.field_e);
+            stackIn_26_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
             ((UiComponent) (Object) stackIn_25_0).drawComponentTree(stackIn_26_1, 7802);
             db.b(122);
             if (param1 == 26443) {
               return;
             }
             var3 = (BitPacketBuffer) null;
-            fa.a((byte) 74, (BitPacketBuffer) null);
+            fa.readBooleanBit((byte) 74, (BitPacketBuffer) null);
             return;
           }
         }
@@ -100,7 +100,7 @@ final class fa extends TileEffect {
           return;
         }
         var3Lifetime1 = (BitPacketBuffer) null;
-        fa.a((byte) 74, (BitPacketBuffer) null);
+        fa.readBooleanBit((byte) 74, (BitPacketBuffer) null);
     }
 
     fa(BattleScreen param0, int param1, int param2, CreatureSpriteRenderer param3) {

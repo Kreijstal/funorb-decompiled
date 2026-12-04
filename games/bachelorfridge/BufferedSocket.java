@@ -105,7 +105,7 @@ final class BufferedSocket implements Runnable {
           }
           for (var2_int = 0; var2_int < 50; var2_int++) {
             for (var3 = 0; var3 < 12; var3++) {
-              SpecialEvent.field_n[var2_int][var3] = new al((hs) null);
+              SpecialEvent.field_n[var2_int][var3] = new al((CreaturePartAnimationSequence) null);
             }
           }
           return;

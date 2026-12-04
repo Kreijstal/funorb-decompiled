@@ -37,7 +37,7 @@ final class pna extends UiComponent {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawClippedLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var6;
         int var7;
         int var8;
@@ -55,7 +55,7 @@ final class pna extends UiComponent {
         var7 = -param5 + param0;
         if (var6 == 0) {
           if (var7 != 0) {
-            ap.a(param0, param4, param5, param2 + 76, param1);
+            ap.drawClippedHorizontalLine(param0, param4, param5, param2 + 76, param1);
           }
           return;
         }
@@ -184,12 +184,12 @@ final class pna extends UiComponent {
           AxisScrollbar.field_Db = gw.a("lobby", "ratedgame", param2, -81);
           GasCloudAnimation.field_H = gw.a("lobby", "opentome", param2, -78);
           EffectBatch.field_k = gw.a("lobby", "allowspectators", param2, -72);
-          cc.field_d = new String[5];
-          cc.field_d[0] = ClampOperator.field_m;
-          cc.field_d[4] = OneEvent.field_s;
-          cc.field_d[2] = FullscreenFocusCanvas.field_c;
-          cc.field_d[3] = BacteriumAnimation.field_h;
-          cc.field_d[1] = oja.field_d;
+          QuickChatCategoryArchive.field_d = new String[5];
+          QuickChatCategoryArchive.field_d[0] = ClampOperator.field_m;
+          QuickChatCategoryArchive.field_d[4] = OneEvent.field_s;
+          QuickChatCategoryArchive.field_d[2] = FullscreenFocusCanvas.field_c;
+          QuickChatCategoryArchive.field_d[3] = BacteriumAnimation.field_h;
+          QuickChatCategoryArchive.field_d[1] = oja.field_d;
           tv.field_o = new UiComponent(0L, (UiComponent) null);
           fja.field_a = new UiComponent(0L, iia.field_m, bs.field_j);
           oca.field_n = new UiComponent(0L, vda.field_a, tv.field_m);
@@ -216,12 +216,12 @@ final class pna extends UiComponent {
           ModalDialog.field_F = new UiComponent(0L, DisableAnimation.field_z, iga.field_b);
           TextLinkRegion.field_l = new UiComponent(0L, vda.field_a, fu.field_s);
           p.field_n = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), vg.field_k, MoveEventAnimation.field_y);
-          ae.field_a = new UiComponent(0L, vo.field_b, si.field_d.toUpperCase());
+          ae.field_a = new UiComponent(0L, TextureShape.field_b, si.field_d.toUpperCase());
           ae.field_a.field_u = IntrusiveDeque.field_c;
           stackIn_8_0 = null;
           stackIn_8_1 = null;
           stackIn_8_2 = 0L;
-          stackIn_8_3 = vo.field_b;
+          stackIn_8_3 = TextureShape.field_b;
           if (!IntrusiveDeque.field_c) {
             stackIn_9_0 = null;
             stackIn_9_1 = null;
@@ -281,7 +281,7 @@ final class pna extends UiComponent {
           pka.field_b[0] = new UiComponent(0L, AchievementsMenu.field_n, BitPacketBuffer.field_k);
           gd.field_n[0] = new gna[6];
           for (var17_int = 0; var17_int < 5; var17_int++) {
-            gd.field_n[0][var17_int + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, ut.field_r[var17_int], cc.field_d[var17_int]);
+            gd.field_n[0][var17_int + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, dla.field_k, ut.field_r[var17_int], QuickChatCategoryArchive.field_d[var17_int]);
           }
           if (qha.field_c.length >= 2) {
             pka.field_b[1] = new UiComponent(0L, AchievementsMenu.field_n, gb.field_j);
@@ -343,8 +343,8 @@ final class pna extends UiComponent {
               }
             }
           }
-          PlayerContextMenu.field_i = new UiComponent(0L, vo.field_b);
-          PlaceCreatureEffect.field_j = new UiComponent(0L, vo.field_b);
+          PlayerContextMenu.field_i = new UiComponent(0L, TextureShape.field_b);
+          PlaceCreatureEffect.field_j = new UiComponent(0L, TextureShape.field_b);
           VerticalScrollbar.field_yb = new UiComponent(0L, rea.field_g);
           VerticalScrollbar.field_yb.inheritComponentStyle(qs.field_m, 16);
           var17 = VerticalScrollbar.field_yb;
@@ -499,7 +499,7 @@ final class pna extends UiComponent {
         if (param1) {
           this.a(-23, true, -68, 36, -73);
         }
-        var9 = nga.a(var7Lifetime1, param4, (byte) 119, param3);
+        var9 = TextureLine.a(var7Lifetime1, param4, (byte) 119, param3);
         this.setBounds(var7Lifetime1, 31407, var6, var8Lifetime1, var9);
         for (var10 = 0; var10 < this.field_yb; var10++) {
           this.field_Gb[var10].a(var6 - 2 * this.field_Eb, this.field_xb, this.field_wb, this.field_Eb, this.field_vb, (byte) -123, var10 * this.field_wb + this.field_Bb);

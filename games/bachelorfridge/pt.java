@@ -54,7 +54,7 @@ final class pt implements WidgetRenderer {
         }
     }
 
-    final static void a(boolean param0, int[] param1, ma param2, boolean param3, byte param4, boolean param5, int[] param6) {
+    final static void a(boolean param0, int[] param1, PackedCreatureMesh param2, boolean param3, byte param4, boolean param5, int[] param6) {
         int stackIn_68_0 = 0;
         int stackIn_68_1 = 0;
         RuntimeException stackIn_73_0 = null;

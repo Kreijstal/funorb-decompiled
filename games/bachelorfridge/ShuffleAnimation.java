@@ -163,7 +163,7 @@ final class ShuffleAnimation extends EventAnimation {
           }
           SleepEvent.a(stackIn_3_0, (int[]) null, param0.field_a, param0.field_e, param0.field_g, param0.field_p, -113, (VerticalScrollPane) null, param0.field_h);
           if (param0.field_p == 0 &&
-            !hs.a(-75) &&
+            !CreaturePartAnimationSequence.a(-75) &&
             SnowAnimation.field_w == null &&
             EffectBatch.field_n == null) {
             if (!sea.field_j) {
@@ -176,7 +176,7 @@ final class ShuffleAnimation extends EventAnimation {
             var8.field_a.a(var9, true, 20);
           }
           if (param0.field_p == 1 &&
-            !hs.a(125) &&
+            !CreaturePartAnimationSequence.a(125) &&
             null != SnowAnimation.field_w &&
             param0.field_d == SnowAnimation.field_w.f((byte) -106)) {
             if (!sea.field_j) {
@@ -185,7 +185,7 @@ final class ShuffleAnimation extends EventAnimation {
               var10.field_a.a(var11, true, 14);
             }
             var12 = NetworkGameClient.field_u;
-            var13 = ma.field_k;
+            var13 = PackedCreatureMesh.field_k;
             var12.field_a.a(var13, true, 20);
           }
           NetworkGameClient.field_u.addLobbyInvitationActions(true);

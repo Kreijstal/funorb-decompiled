@@ -64,7 +64,7 @@ final class BananarangAnimation extends EventAnimation {
           RichTextLayout.field_g = null;
           ZombiesAnimation.field_y = null;
           AlphaWidgetContainer.field_D = null;
-          rj.field_l = null;
+          TextureCubicCurve.field_l = null;
           InvincibleSpecial.field_p = null;
           TeleportAnimation.field_v = null;
           DisableAnimation.field_v = null;
@@ -97,7 +97,7 @@ final class BananarangAnimation extends EventAnimation {
         RichTextLayout.field_g = null;
         ZombiesAnimation.field_y = null;
         AlphaWidgetContainer.field_D = null;
-        rj.field_l = null;
+        TextureCubicCurve.field_l = null;
         InvincibleSpecial.field_p = null;
         TeleportAnimation.field_v = null;
         DisableAnimation.field_v = null;

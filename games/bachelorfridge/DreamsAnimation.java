@@ -76,7 +76,7 @@ final class DreamsAnimation extends EventAnimation {
           if (param0 != -25942) {
             DreamsAnimation.d(20);
           }
-          var8 = nga.a(var6, var3, (byte) 126, 20);
+          var8 = TextureLine.a(var6, var3, (byte) 126, 20);
           SoftwareRasterizer.drawRectangle(var7, var8, var5, var6, 0);
           SoftwareRasterizer.fillRectangle(1 + var7, 1 + var8, var5 - 2, var6 - 2, 16777088);
           qs.field_m.field_jb.drawParagraph(param1, 3 + var7, -qs.field_m.field_jb.field_u + (MoveEvent.field_r + 1 + var8), 500, 1000, 0, -1, 0, 0, rg.field_h);

@@ -48,9 +48,9 @@ final class nba extends ao {
     final static boolean b(byte param0) {
         if (param0 >= -98) {
           nba.a(-97, false);
-          return nla.field_f;
+          return CreaturePartAnimationPose.field_f;
         }
-        return nla.field_f;
+        return CreaturePartAnimationPose.field_f;
     }
 
     final static gca a(int param0, boolean param1) {

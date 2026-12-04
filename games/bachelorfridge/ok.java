@@ -109,7 +109,7 @@ final class ok extends UiComponent {
           this.field_yb.field_sb = -var5 + this.field_sb;
           return;
         }
-        ok.a(-29, false, 23, -1, 94, -81, 85, -77, -85, -41);
+        ok.drawClippedCubicCurve(-29, false, 23, -1, 94, -81, 85, -77, -85, -41);
         this.field_yb.field_sb = -var5 + this.field_sb;
     }
 
@@ -123,7 +123,7 @@ final class ok extends UiComponent {
         field_zb = (byte[][]) null;
     }
 
-    final static void a(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void drawClippedCubicCurve(int param0, boolean param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         if (param1) {
           return;
         }

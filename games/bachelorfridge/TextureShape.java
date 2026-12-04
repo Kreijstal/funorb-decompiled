@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class vo {
+abstract class TextureShape {
     int field_e;
     static AccountServiceResult field_d;
     int field_f;
@@ -9,9 +9,9 @@ abstract class vo {
     static UiComponent field_b;
     static String field_c;
 
-    abstract void a(int param0, int param1, int param2);
+    abstract void drawStrokeOnly(int param0, int param1, int param2);
 
-    abstract void a(byte param0, int param1, int param2);
+    abstract void drawFillAndStroke(byte param0, int param1, int param2);
 
     public static void a(byte param0) {
         field_d = null;
@@ -21,7 +21,7 @@ abstract class vo {
           return;
         }
         PacketBuffer var2 = (PacketBuffer) null;
-        vo.a(-98, (PacketBuffer) null);
+        TextureShape.a(-98, (PacketBuffer) null);
         field_c = null;
     }
 
@@ -39,7 +39,7 @@ abstract class vo {
           var2 = qi.a(param1, (byte) 96);
           var3 = param1.readSignedShort((byte) -85);
           if (param0 > -37) {
-            vo.a((byte) 104);
+            TextureShape.a((byte) 104);
           }
           var4 = param1.readByte(true);
           stackIn_3_0 = new ChangeHealthAndStatusEffect(var2, var3, var4);
@@ -58,13 +58,13 @@ abstract class vo {
         }
     }
 
-    vo(int param0, int param1, int param2) {
+    TextureShape(int param0, int param1, int param2) {
         this.field_e = param2;
         this.field_f = param1;
         this.field_a = param0;
     }
 
-    abstract void b(int param0, int param1, int param2);
+    abstract void drawFillOnly(int param0, int param1, int param2);
 
     static {
         field_c = "Please enter a year between <%0> and <%1>";

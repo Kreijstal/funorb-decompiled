@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cea {
+final class WrappedAngleInterpolator {
     private int field_f;
     private int field_c;
     private int field_e;
@@ -27,7 +27,7 @@ final class cea {
         field_a = null;
     }
 
-    final static PalettedBitmapFont a(byte[] param0, int param1) {
+    final static PalettedBitmapFont buildFontFromDecodedGlyphs(byte[] param0, int param1) {
         PalettedBitmapFont var2 = null;
         RuntimeException var2_ref = null;
         Object stackIn_2_0 = null;
@@ -64,7 +64,7 @@ final class cea {
         }
     }
 
-    cea(int param0, int param1, int param2) {
+    WrappedAngleInterpolator(int param0, int param1, int param2) {
         this.field_e = param0;
         this.field_c = param2;
         this.field_f = param1;
@@ -77,7 +77,7 @@ final class cea {
         }
     }
 
-    final int a(int param0, byte param1) {
+    final int sampleAngle(int param0, byte param1) {
         double var3 = 0.0;
         double var3Lifetime1;
         if (param1 == -52) {

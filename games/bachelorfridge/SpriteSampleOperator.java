@@ -21,14 +21,14 @@ class SpriteSampleOperator extends TextureOperator {
     }
 
     final boolean ensureSpritePixelsLoaded(byte param0) {
-        uh var2 = null;
+        IndexedSpriteSheetFrame var2 = null;
         if (null != this.field_n) {
           return true;
         }
         if (this.field_k >= 0) {
-          var2 = sp.field_l >= 0 ? uh.a(SplitEvent.field_r, sp.field_l, this.field_k) : uh.a(SplitEvent.field_r, this.field_k);
-          var2.c();
-          this.field_n = var2.a();
+          var2 = sp.field_l >= 0 ? IndexedSpriteSheetFrame.loadFrameByGroupAndFile(SplitEvent.field_r, sp.field_l, this.field_k) : IndexedSpriteSheetFrame.loadFrameByGroup(SplitEvent.field_r, this.field_k);
+          var2.expandToCanvas();
+          this.field_n = var2.toArgbPixels();
           this.field_o = var2.field_i;
           this.field_p = var2.field_a;
           return true;
@@ -135,7 +135,7 @@ class SpriteSampleOperator extends TextureOperator {
         var10 = BachelorFridge.field_y;
         try {
           PetAttackAnimation.field_w = param0;
-          nla.field_f = true;
+          CreaturePartAnimationPose.field_f = true;
           var11 = param2;
           if (!param1) {
             stackIn_4_0 = IsaacRandom.field_h;

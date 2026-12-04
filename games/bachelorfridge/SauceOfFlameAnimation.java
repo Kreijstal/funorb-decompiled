@@ -16,7 +16,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
           }
           ut.field_m.a(false, param1 ^ -1537021683);
           StampedeAnimation.a(param2, param3, 111, param4);
-          nga.b((byte) 113);
+          TextureLine.b((byte) 113);
           FridgeScreen.field_p = GameClock.field_a;
           ReportAbusePanel.field_G = GameClock.field_a;
         } catch (RuntimeException runtimeException) {
@@ -68,7 +68,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
                 var15 >= 0 &&
                 var15 < var3.height) {
                 discarded$0 = new ip(this.screen, var14, var15);
-                discarded$1 = new ColoredTilePulseEffect(this.screen, var14, var15, gma.field_e[var18_ref.field_q].field_a);
+                discarded$1 = new ColoredTilePulseEffect(this.screen, var14, var15, ProceduralTextureMetadata.field_e[var18_ref.field_q].field_a);
               }
             }
           }

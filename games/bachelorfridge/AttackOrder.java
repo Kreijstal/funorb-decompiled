@@ -65,7 +65,7 @@ final class AttackOrder extends CreatureOrder {
           InsanoSauceSpecial.field_s = new int[ok.field_vb];
           AirstrikeAnimation.field_D = new int[ok.field_vb];
           BananarangAnimation.field_P = new byte[ok.field_vb][];
-          cea.field_d = new byte[ok.field_vb][];
+          WrappedAngleInterpolator.field_d = new byte[ok.field_vb][];
           uf.field_b = new boolean[ok.field_vb];
           fl.field_j = new int[ok.field_vb];
           ArrayWidgetContainer.field_A = new int[ok.field_vb];
@@ -106,7 +106,7 @@ final class AttackOrder extends CreatureOrder {
             var22 = new byte[var8];
             var20 = var22;
             var10 = var20;
-            cea.field_d[var5Lifetime2] = var22;
+            WrappedAngleInterpolator.field_d[var5Lifetime2] = var22;
             var11 = 0;
             var12 = var18.readUnsignedByte(16711935);
             if ((1 & var12) == 0) {

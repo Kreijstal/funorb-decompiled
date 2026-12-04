@@ -91,7 +91,7 @@ final class ld extends pu {
         int var26Lifetime1;
         var30 = BachelorFridge.field_y;
         try {
-          var32 = nla.field_a;
+          var32 = CreaturePartAnimationPose.field_a;
           var31 = var32;
           var7 = var31;
           var8 = -6;
@@ -290,7 +290,7 @@ final class ld extends pu {
     }
 
     final static void a(int param0, int param1, int param2, int param3) {
-        gma.field_e[param1] = new si(param1, param0, param0);
+        ProceduralTextureMetadata.field_e[param1] = new si(param1, param0, param0);
         if (param2 != 45) {
           ld.resetStaticState(true);
         }

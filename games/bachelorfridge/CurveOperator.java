@@ -172,20 +172,20 @@ final class CurveOperator extends TextureOperator {
         return var8;
     }
 
-    final static fe a(PacketBuffer param0, int param1) {
+    final static TextureEllipse a(PacketBuffer param0, int param1) {
         RuntimeException var2 = null;
-        fe stackIn_2_0 = null;
-        fe stackIn_4_0 = null;
+        TextureEllipse stackIn_2_0 = null;
+        TextureEllipse stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= -113) {
-            stackIn_4_0 = new fe(param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readUnsignedMedium(3), param0.readUnsignedMedium(3), param0.readUnsignedByte(16711935));
+            stackIn_4_0 = new TextureEllipse(param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readUnsignedMedium(3), param0.readUnsignedMedium(3), param0.readUnsignedByte(16711935));
             return stackIn_4_0;
           }
-          stackIn_2_0 = (fe) null;
+          stackIn_2_0 = (TextureEllipse) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

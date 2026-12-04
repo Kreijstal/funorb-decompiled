@@ -152,13 +152,13 @@ final class BagpipeSpecial extends SpecialOrder {
         if (param0 <= 63) {
           field_q = (String) null;
         }
-        return gfa.field_i;
+        return CreaturePartTransform.field_i;
     }
 
-    final static rj a(boolean param0, PacketBuffer param1) {
+    final static TextureCubicCurve a(boolean param0, PacketBuffer param1) {
         RuntimeException var2 = null;
         PacketBuffer var3 = null;
-        rj stackIn_3_0 = null;
+        TextureCubicCurve stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -168,7 +168,7 @@ final class BagpipeSpecial extends SpecialOrder {
             var3 = (PacketBuffer) null;
             BagpipeSpecial.a(false, (PacketBuffer) null);
           }
-          stackIn_3_0 = new rj(param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readUnsignedMedium(3), param1.readUnsignedByte(16711935));
+          stackIn_3_0 = new TextureCubicCurve(param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readUnsignedMedium(3), param1.readUnsignedByte(16711935));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

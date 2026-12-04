@@ -23,7 +23,7 @@ final class CreatureSpriteRenderer {
     private int field_z;
     private boolean field_o;
     private int field_n;
-    bba field_u;
+    CreaturePartAnimationPlayback field_u;
     private kja[] field_j;
     boolean field_x;
     private int field_w;
@@ -42,13 +42,13 @@ final class CreatureSpriteRenderer {
         int var9;
         int var10;
         int var11;
-        nla var12;
+        CreaturePartAnimationPose var12;
         int var14;
         int var15;
         var15 = BachelorFridge.field_y;
         bd.field_i.bindAsRenderTarget();
         SoftwareRasterizer.clear();
-        var12 = this.field_u.a(-113);
+        var12 = this.field_u.sampleCurrentPose(-113);
         for (var13 = 0; 6 > var13; var13++) {
           if (InsanoSauceAnimation.field_v[var13] != 11) {
             var10 = -this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_o + this.field_D[CreatureSpriteParticleEmitter.field_l[var13]].field_p + var12.field_g[CreatureSpriteParticleEmitter.field_l[var13]].field_l + (this.field_j[CreatureSpriteParticleEmitter.field_l[var13]].field_b + (var12.field_g[CreatureSpriteParticleEmitter.field_l[var13]].field_e >> 1));
@@ -108,7 +108,7 @@ final class CreatureSpriteRenderer {
           this.field_u = null;
           return;
         }
-        this.field_u = new bba(aca.a((byte) -100, param1, param4), param0);
+        this.field_u = new CreaturePartAnimationPlayback(aca.a((byte) -100, param1, param4), param0);
         this.field_u.field_c = param2;
         if (!param3) {
           this.field_l = (int[]) null;
@@ -318,7 +318,7 @@ final class CreatureSpriteRenderer {
         int var6;
         int var7;
         int var9;
-        nla var10;
+        CreaturePartAnimationPose var10;
         int var3Lifetime1;
         int var4Lifetime1;
         int var5Lifetime1;
@@ -327,7 +327,7 @@ final class CreatureSpriteRenderer {
         var9 = BachelorFridge.field_y;
         bd.field_i.bindAsRenderTarget();
         SoftwareRasterizer.clear();
-        var10 = this.field_u.a(param0 ^ -125);
+        var10 = this.field_u.sampleCurrentPose(param0 ^ -125);
         var3 = 0;
         var4 = 0;
         var5 = 0;
@@ -488,7 +488,7 @@ final class CreatureSpriteRenderer {
           this.drawRestingCreature(-127, 96, -98, 71, 60, -114, 102, true, false);
         }
         if (this.field_u != null) {
-          this.field_u.b(param0 ^ 1);
+          this.field_u.advancePlayback(param0 ^ 1);
         }
     }
 

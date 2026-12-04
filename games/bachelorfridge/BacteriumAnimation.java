@@ -93,11 +93,11 @@ class BacteriumAnimation extends IntrusiveNode {
           if (!IntrusiveDeque.field_c) {
             stackIn_12_3 = 0;
           } else {
-            stackIn_12_3 = 4 + rj.field_j + 40;
+            stackIn_12_3 = 4 + TextureCubicCurve.field_j + 40;
           }
           ((UiComponent) (Object) stackIn_11_0).setBounds(stackIn_11_1, stackIn_11_2, -stackIn_12_3 + ByteStorage.field_f.field_sb, 0, rg.field_h + 2);
-          ut.field_q.setBounds(18, 31407, 42 + rj.field_j, -40 + (ByteStorage.field_f.field_sb - rj.field_j - 2), rg.field_h + 2);
-          SnowEvent.field_q.layoutVerticalScrollPane((byte) -58, -2 + (ByteStorage.field_f.field_p - (rg.field_h + 20)), 0, 22 + rg.field_h, ByteStorage.field_f.field_sb, rj.field_j, 2);
+          ut.field_q.setBounds(18, 31407, 42 + TextureCubicCurve.field_j, -40 + (ByteStorage.field_f.field_sb - TextureCubicCurve.field_j - 2), rg.field_h + 2);
+          SnowEvent.field_q.layoutVerticalScrollPane((byte) -58, -2 + (ByteStorage.field_f.field_p - (rg.field_h + 20)), 0, 22 + rg.field_h, ByteStorage.field_f.field_sb, TextureCubicCurve.field_j, 2);
           jj.field_wb.setBounds(40, 31407, DisableMoveSlotEffect.field_i.field_sb, 0, -40 + DisableMoveSlotEffect.field_i.field_p);
           GzipDecompressor.field_a.setBounds(30, 31407, ho.field_g.field_sb, 0, 0);
           ArchiveNetworkClient.field_i.setBounds(-40 + (ho.field_g.field_p - 32), 31407, ho.field_g.field_sb, 0, 30);

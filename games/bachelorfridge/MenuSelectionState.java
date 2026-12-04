@@ -23,7 +23,7 @@ final class MenuSelectionState {
     final static void drawChatOverlayWidgets(boolean param0, byte param1) {
         if (CrossedSineBandsOperator.field_q <= 0) {
           if (ld.field_p > 0) {
-            if (w.field_e) {
+            if (ArchiveProceduralTextureProvider.field_e) {
               SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
               qw.field_b.drawComponentTree(param0, 7802);
             }
@@ -38,20 +38,20 @@ final class MenuSelectionState {
             }
             return;
           }
-          if (w.field_e) {
+          if (ArchiveProceduralTextureProvider.field_e) {
             SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
             qw.field_b.drawComponentTree(param0, 7802);
           }
         } else {
           if (!TileSpriteRevealEffect.field_j) {
             if (ld.field_p > 0) {
-              if (w.field_e) {
+              if (ArchiveProceduralTextureProvider.field_e) {
                 SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
                 qw.field_b.drawComponentTree(param0, 7802);
               }
             } else {
               if (dja.field_m > 0 &&
-                w.field_e) {
+                ArchiveProceduralTextureProvider.field_e) {
                 SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
                 qw.field_b.drawComponentTree(param0, 7802);
               }
@@ -60,13 +60,13 @@ final class MenuSelectionState {
             SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
             sb.field_n.drawComponentTree(param0, 7802);
             if (ld.field_p > 0) {
-              if (w.field_e) {
+              if (ArchiveProceduralTextureProvider.field_e) {
                 SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
                 qw.field_b.drawComponentTree(param0, 7802);
               }
             } else {
               if (dja.field_m > 0) {
-                if (w.field_e) {
+                if (ArchiveProceduralTextureProvider.field_e) {
                   SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
                   qw.field_b.drawComponentTree(param0, 7802);
                 }

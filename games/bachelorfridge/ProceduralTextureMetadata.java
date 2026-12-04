@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gma {
+final class ProceduralTextureMetadata {
     int field_b;
     short field_g;
     boolean field_f;
@@ -12,7 +12,7 @@ final class gma {
 
     public static void releaseStatics(int param0) {
         if (param0 != -5377) {
-          gma.b(117);
+          ProceduralTextureMetadata.b(117);
           field_e = null;
           field_c = (int[][]) null;
           return;
@@ -24,7 +24,7 @@ final class gma {
     final static void a(boolean param0) {
         InsanoSauceSpecial.c(false);
         ImageProducerRasterBuffer.field_j = param0 ? true : false;
-        gfa.field_i = true;
+        CreaturePartTransform.field_i = true;
         DirectionalCreatureSpriteReveal.field_m.closeAllDialogs((byte) -66);
         HorizontalGradientOperator.a(false, RaiseEvent.field_r, false);
     }

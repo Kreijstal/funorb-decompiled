@@ -213,7 +213,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return stackIn_23_0;
           }
           if (param0 == 11) {
-            stackIn_26_0 = nla.field_e;
+            stackIn_26_0 = CreaturePartAnimationPose.field_e;
             return stackIn_26_0;
           }
           if (param0 != 14) {

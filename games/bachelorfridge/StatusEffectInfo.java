@@ -63,7 +63,7 @@ final class StatusEffectInfo {
             for (var2 = 0; var2 < 8; var2++) {
               var9[var2] = 0;
             }
-            var10 = nga.field_i;
+            var10 = TextureLine.field_i;
             var8 = var10;
             var5 = var8;
             var1Lifetime1 = var5;

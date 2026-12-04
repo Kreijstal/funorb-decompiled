@@ -307,7 +307,7 @@ final class StartFloodEffect extends EventEffect {
           }
           RaiseSpecial.field_p = mg.field_k - (var3_intLifetime1 >> 1);
           EdgeDetectOperator.field_l = (um.field_d + cba.field_d << 1) * ShoppingBagTutorialLesson.field_o.field_e;
-          rj.field_i = var3_intLifetime1 + mg.field_k - (var3_intLifetime1 >> 1);
+          TextureCubicCurve.field_i = var3_intLifetime1 + mg.field_k - (var3_intLifetime1 >> 1);
           for (var4Lifetime2 = 0; mj.field_h.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_116_0 = EdgeDetectOperator.field_l;
             if (fr.field_l[var4Lifetime2] < 0) {

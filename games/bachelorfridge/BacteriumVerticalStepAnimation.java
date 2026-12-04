@@ -149,7 +149,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
         eea.field_b = false;
         var1 = 92 / ((0 - param0) / 52);
         AnimationNode.field_i = null;
-        if (gfa.field_i) {
+        if (CreaturePartTransform.field_i) {
           oq.field_b.showConnectionFailure(2113632);
         } else {
           var2 = rja.field_o;

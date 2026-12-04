@@ -4,7 +4,7 @@
 final class ShapeRasterizerOperator extends TextureOperator {
     static String field_m;
     static Sprite[] field_o;
-    private vo[] field_n;
+    private TextureShape[] field_n;
     static String field_l;
     static String field_k;
 
@@ -79,24 +79,24 @@ final class ShapeRasterizerOperator extends TextureOperator {
         var7 = BachelorFridge.field_y;
         try {
           if (param2 == 0) {
-            this.field_n = new vo[param1.readUnsignedByte(param0 + 16712006)];
+            this.field_n = new TextureShape[param1.readUnsignedByte(param0 + 16712006)];
             for (var4_int = 0; var4_int < this.field_n.length; var4_int++) {
               var5 = param1.readUnsignedByte(16711935);
               var6 = var5;
               if (0 != var6) {
                 if (var6 != 1) {
                   if (var6 == 2) {
-                    this.field_n[var4_int] = (vo) ((Object) BrickPatternOperator.a(0, param1));
+                    this.field_n[var4_int] = (TextureShape) ((Object) BrickPatternOperator.a(0, param1));
                   } else {
                     if (var6 == 3) {
-                      this.field_n[var4_int] = (vo) ((Object) CurveOperator.a(param1, -128));
+                      this.field_n[var4_int] = (TextureShape) ((Object) CurveOperator.a(param1, -128));
                     }
                   }
                 } else {
-                  this.field_n[var4_int] = (vo) ((Object) BagpipeSpecial.a(false, param1));
+                  this.field_n[var4_int] = (TextureShape) ((Object) BagpipeSpecial.a(false, param1));
                 }
               } else {
-                this.field_n[var4_int] = (vo) ((Object) pka.a(param1, false));
+                this.field_n[var4_int] = (TextureShape) ((Object) pka.a(param1, false));
               }
             }
           } else {
@@ -137,7 +137,7 @@ final class ShapeRasterizerOperator extends TextureOperator {
         int var5 = 0;
         int var3_int = 0;
         int var4 = 0;
-        vo var6 = null;
+        TextureShape var6 = null;
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
@@ -159,13 +159,13 @@ final class ShapeRasterizerOperator extends TextureOperator {
               var8 = var6.field_f;
               if (var7 < 0) {
                 if (0 <= var8) {
-                  var6.a(var3_int, -25222, var4);
+                  var6.drawStrokeOnly(var3_int, -25222, var4);
                 }
               } else {
                 if (var8 >= 0) {
-                  var6.a((byte) -80, var4, var3_int);
+                  var6.drawFillAndStroke((byte) -80, var4, var3_int);
                 } else {
-                  var6.b(var3_int, 76, var4);
+                  var6.drawFillOnly(var3_int, 76, var4);
                 }
               }
             }

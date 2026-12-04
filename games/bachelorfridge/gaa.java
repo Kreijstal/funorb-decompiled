@@ -3,7 +3,7 @@
  */
 final class gaa extends lg {
     static String field_l;
-    static ma[] field_i;
+    static PackedCreatureMesh[] field_i;
     static int field_k;
     boolean field_j;
     private FridgeCreature field_h;
@@ -38,8 +38,8 @@ final class gaa extends lg {
           }
           param1.field_g = false;
           param1.field_e = 0;
-          bga.field_l = new cc(var3_int, param1, param1);
-          cea.field_h = new wk(var3_int, param1, param1, new oe());
+          bga.field_l = new QuickChatCategoryArchive(var3_int, param1, param1);
+          WrappedAngleInterpolator.field_h = new wk(var3_int, param1, param1, new oe());
           var4 = CurryArenaTheme.findDefaultQuickChatCategory(128);
           if (var4 == null) {
             var12 = (Throwable) null;

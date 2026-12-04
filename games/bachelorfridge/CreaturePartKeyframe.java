@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cda {
-    gfa[] field_b;
+final class CreaturePartKeyframe {
+    CreaturePartTransform[] field_b;
     int field_a;
 
     final static PcmStreamMixer a(int param0) {
@@ -88,10 +88,10 @@ final class cda {
                     var17 = 0;
                     var13Lifetime1 = var17;
                     while (var17 < var9) {
-                      var12[var17] = wi.resolveTypeDescriptor(var10[var17], 81);
+                      var12[var17] = CachedRasterTextureProvider.resolveTypeDescriptor(var10[var17], 81);
                       var17++;
                     }
-                    var18.field_j[var5] = param2.requestDeclaredMethod(31633, wi.resolveTypeDescriptor(var20, -69), var12, var21);
+                    var18.field_j[var5] = param2.requestDeclaredMethod(31633, CachedRasterTextureProvider.resolveTypeDescriptor(var20, -69), var12, var21);
                     var18.field_f[var5] = var22;
                   }
                 } else {
@@ -103,7 +103,7 @@ final class cda {
                   }
                   var18.field_g[var5] = var6_int;
                   var18.field_m[var5] = var9;
-                  var18.field_i[var5] = param2.requestDeclaredField(var15, wi.resolveTypeDescriptor(var16, 88), -128);
+                  var18.field_i[var5] = param2.requestDeclaredField(var15, CachedRasterTextureProvider.resolveTypeDescriptor(var16, 88), -128);
                 }
               } catch (java.lang.ClassNotFoundException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
@@ -154,11 +154,11 @@ final class cda {
         }
     }
 
-    cda() {
+    CreaturePartKeyframe() {
         int var1 = 0;
-        this.field_b = new gfa[11];
+        this.field_b = new CreaturePartTransform[11];
         for (var1 = 0; var1 < this.field_b.length; var1++) {
-          this.field_b[var1] = new gfa(0, 0);
+          this.field_b[var1] = new CreaturePartTransform(0, 0);
         }
     }
 

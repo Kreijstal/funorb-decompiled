@@ -20,7 +20,7 @@ final class WidgetRenderStyle {
           return ao.field_d.processKeyInput(dla.field_j, (byte) 7, gf.field_k);
         }
         if (MoveOrder.field_k) {
-          return wi.a(93, param1, param0);
+          return CachedRasterTextureProvider.a(93, param1, param0);
         }
         if (kf.a(param1, (byte) -89, param0)) {
           return true;
@@ -90,7 +90,7 @@ final class WidgetRenderStyle {
         int var1_int = 0;
         int[] var2 = null;
         int var3 = 0;
-        ma var4_ref_ma = null;
+        PackedCreatureMesh var4_ref_ma = null;
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -109,7 +109,7 @@ final class WidgetRenderStyle {
         int[] var21 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
-        ma var17 = null;
+        PackedCreatureMesh var17 = null;
         int var3Lifetime1;
         int var5Lifetime1;
         int var6Lifetime1;
@@ -128,7 +128,7 @@ final class WidgetRenderStyle {
           var2 = var20;
           for (var3 = 0; var3 < var1_int; var3++) {
             var4_ref_ma = gaa.field_i[var3];
-            var4_ref_ma.b(108);
+            var4_ref_ma.computeBoundsIfNeeded(108);
             rda.a(var3, 11259);
             var5 = var4_ref_ma.field_u + var4_ref_ma.field_A >> 1;
             var6 = var4_ref_ma.field_B + var4_ref_ma.field_G >> 1;
@@ -179,7 +179,7 @@ final class WidgetRenderStyle {
               BattleResultsMenu.field_j[var18] = BattleResultsMenu.field_j[var18] + bd.field_l[var15][var18];
             }
             pt.a(true, aca.field_g, var17, false, (byte) -121, false, BattleResultsMenu.field_j);
-            cc.a(var7Lifetime1, var9Lifetime1, var13Lifetime1, var8Lifetime1, var17, (byte) -98, var14, var12Lifetime1);
+            QuickChatCategoryArchive.drawLitCreatureMeshFaces(var7Lifetime1, var9Lifetime1, var13Lifetime1, var8Lifetime1, var17, (byte) -98, var14, var12Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

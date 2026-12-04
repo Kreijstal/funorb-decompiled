@@ -31,10 +31,10 @@ final class lm {
         if (param4 > 45) {
           this.field_a.a(var7, param2, 0, param1, param3, param0, var6);
           FullscreenFocusCanvas.field_d.setBounds(rg.field_h, 31407, ov.field_d.field_sb, 0, 0);
-          TileSpriteRevealEffect.field_k.setBounds(18, 31407, -82 + ov.field_d.field_sb + (-rj.field_j - 2), 0, 2 + rg.field_h);
-          vl.field_d.setBounds(18, 31407, rj.field_j + 82, -2 + ov.field_d.field_sb + (-rj.field_j - 80), 2 + rg.field_h);
-          rba.field_a.a(ov.field_d.field_sb, 20 + rg.field_h + 2, 107, 2, 0, -22 + (ov.field_d.field_p - rg.field_h), 20, rj.field_j);
-          RageAnimation.field_w.a((byte) -125, rj.field_j, 20, 2);
+          TileSpriteRevealEffect.field_k.setBounds(18, 31407, -82 + ov.field_d.field_sb + (-TextureCubicCurve.field_j - 2), 0, 2 + rg.field_h);
+          vl.field_d.setBounds(18, 31407, TextureCubicCurve.field_j + 82, -2 + ov.field_d.field_sb + (-TextureCubicCurve.field_j - 80), 2 + rg.field_h);
+          rba.field_a.a(ov.field_d.field_sb, 20 + rg.field_h + 2, 107, 2, 0, -22 + (ov.field_d.field_p - rg.field_h), 20, TextureCubicCurve.field_j);
+          RageAnimation.field_w.a((byte) -125, TextureCubicCurve.field_j, 20, 2);
           return;
         }
     }

@@ -727,7 +727,7 @@ final class BattleScreen extends dfa {
           this.field_O = new UiComponent("cancelorder", (UiComponent) null, 15, 125, 32, 32, "");
           this.field_O.field_v = hh.field_b[2];
           this.field_bb = new UiComponent("abortorder", (UiComponent) null, 15, 125, 16, 16, "");
-          this.field_bb.field_v = fe.field_j;
+          this.field_bb.field_v = TextureEllipse.field_j;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gj.JB(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -1786,7 +1786,7 @@ final class BattleScreen extends dfa {
               }
               if (0 >= var4.hp) {
                 this.field_o[var2][var3].playAnimation(-1, 5);
-                this.field_o[var2][var3].field_f.field_u.a((byte) -84);
+                this.field_o[var2][var3].field_f.field_u.seekNearSequenceEnd((byte) -84);
               }
             }
           }
@@ -2467,7 +2467,7 @@ final class BattleScreen extends dfa {
           this.field_x.bindAsRenderTarget();
           SoftwareRasterizer.addRadialGlow(352, 352, 352, 255, var16);
           ProgressDialog.field_U.setAsRasterTarget((byte) 120);
-          var17 = nga.field_i;
+          var17 = TextureLine.field_i;
           for (var7 = 0; var7 < 8; var7++) {
             var17[var7] = 0;
           }

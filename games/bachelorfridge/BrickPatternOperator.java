@@ -83,9 +83,9 @@ final class BrickPatternOperator extends TextureOperator {
         field_m = null;
     }
 
-    final static vb a(int param0, PacketBuffer param1) {
+    final static TextureRectangle a(int param0, PacketBuffer param1) {
         RuntimeException var2 = null;
-        vb stackIn_3_0 = null;
+        TextureRectangle stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -94,7 +94,7 @@ final class BrickPatternOperator extends TextureOperator {
           if (param0 != 0) {
             field_m = (BitPacketBuffer) null;
           }
-          stackIn_3_0 = new vb(param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readUnsignedMedium(3), param1.readUnsignedMedium(param0 ^ 3), param1.readUnsignedByte(16711935));
+          stackIn_3_0 = new TextureRectangle(param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readSignedShort((byte) -85), param1.readUnsignedMedium(3), param1.readUnsignedMedium(param0 ^ 3), param1.readUnsignedByte(16711935));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

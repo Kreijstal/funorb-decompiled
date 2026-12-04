@@ -30,14 +30,14 @@ final class vda {
             vi.field_a = param0;
             IntHashTable.field_b = param4;
             kha.field_k = param3;
-            cc.field_e = param8;
+            QuickChatCategoryArchive.field_e = param8;
             fl.field_q = param1;
             CurryArenaTheme.field_h = param13;
-            if (null == cc.field_e.field_a) {
+            if (null == QuickChatCategoryArchive.field_e.field_a) {
               return;
             }
             try {
-              vg.field_n = new BufferedCacheFile(cc.field_e.field_a, 64, 0);
+              vg.field_n = new BufferedCacheFile(QuickChatCategoryArchive.field_e.field_a, 64, 0);
               return;
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

@@ -44,7 +44,7 @@ final class EffectBatch extends BattleUpdate {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void fillAndOutlineClippedEllipse(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var8 = 15 % ((-53 - param3) / 36);
         if (param2 == param4) {
           WhirlpoolDigest.a(param4, param7, param5, param0, param1, param6, 512);
@@ -80,7 +80,7 @@ final class EffectBatch extends BattleUpdate {
         var4 = BachelorFridge.field_y;
         try {
           if (param1) {
-            EffectBatch.a(120, 93, 90, -30, -60, 118, -97, -20);
+            EffectBatch.fillAndOutlineClippedEllipse(120, 93, 90, -30, -60, 118, -97, -20);
           }
           var5 = (EventEffect) (this.field_m.beginForward((byte) 90));
           while (var5 != null) {
@@ -130,7 +130,7 @@ final class EffectBatch extends BattleUpdate {
             }
             var3 = param0.readUnsignedByte(16711935);
             if (var3 == 1) {
-              this.field_m.addLast(vo.a(-44, param0), true);
+              this.field_m.addLast(TextureShape.a(-44, param0), true);
               continue;
             }
             if (var3 == 2) {

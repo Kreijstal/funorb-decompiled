@@ -179,7 +179,7 @@ final class ModelMesh extends ModelMeshBase {
         field_V = null;
     }
 
-    private final void d(int param0) {
+    private final void drawNearClippedFace(int param0) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;
@@ -414,7 +414,7 @@ final class ModelMesh extends ModelMeshBase {
         }
     }
 
-    private final void a(boolean param0, boolean param1, long param2, int param3, int param4) {
+    private final void drawVisibleFaces(boolean param0, boolean param1, long param2, int param3, int param4) {
         int incrementValue$12 = 0;
         int dupTemp$10 = 0;
         int[] arrayValue$11 = null;
@@ -975,7 +975,7 @@ final class ModelMesh extends ModelMeshBase {
           var27++;
         }
         try {
-          this.a((var20 & var16) != 0, false, 0L, (int) this.field_h, this.field_h << 1);
+          this.drawVisibleFaces((var20 & var16) != 0, false, 0L, (int) this.field_h, this.field_h << 1);
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var21 = (Exception) (Object) decompiledCaughtException;
@@ -1002,7 +1002,7 @@ final class ModelMesh extends ModelMeshBase {
         int var7;
         int var8;
         if (field_z[param0]) {
-          this.d(param0);
+          this.drawNearClippedFace(param0);
           return;
         }
         var2 = this.field_l[param0];

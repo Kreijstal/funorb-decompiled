@@ -207,7 +207,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    DiskCacheWorker.field_f = ena.field_m.waitAndCountTicks((byte) 109, fe.field_h);
+                    DiskCacheWorker.field_f = ena.field_m.waitAndCountTicks((byte) 109, TextureEllipse.field_h);
                     stackIn_98_0 = 0;
                   }
                   var3 = stackIn_98_0;

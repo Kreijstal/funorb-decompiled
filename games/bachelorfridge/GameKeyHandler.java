@@ -27,12 +27,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             } else {
               var2_int = -1;
             }
-            if (gfa.field_c >= 0 &&
+            if (CreaturePartTransform.field_c >= 0 &&
               var2_int >= 0) {
-              WidgetStyle.field_x[gfa.field_c] = var2_int;
-              gfa.field_c = gfa.field_c + 1 & 127;
-              if (BattleUpdate.field_i == gfa.field_c) {
-                gfa.field_c = -1;
+              WidgetStyle.field_x[CreaturePartTransform.field_c] = var2_int;
+              CreaturePartTransform.field_c = CreaturePartTransform.field_c + 1 & 127;
+              if (BattleUpdate.field_i == CreaturePartTransform.field_c) {
+                CreaturePartTransform.field_c = -1;
               }
             }
             if (0 <= var2_int) {
@@ -83,12 +83,12 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             } else {
               var2_int = -1;
             }
-            if (gfa.field_c >= 0 &&
+            if (CreaturePartTransform.field_c >= 0 &&
               0 <= var2_int) {
-              WidgetStyle.field_x[gfa.field_c] = ~var2_int;
-              gfa.field_c = 127 & gfa.field_c + 1;
-              if (gfa.field_c == BattleUpdate.field_i) {
-                gfa.field_c = -1;
+              WidgetStyle.field_x[CreaturePartTransform.field_c] = ~var2_int;
+              CreaturePartTransform.field_c = 127 & CreaturePartTransform.field_c + 1;
+              if (CreaturePartTransform.field_c == BattleUpdate.field_i) {
+                CreaturePartTransform.field_c = -1;
               }
             }
           }
@@ -141,7 +141,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             }
             var1[var2] = new Sprite(ok.field_Bb, MassPoisonEvent.field_r, fl.field_j[var2], AirstrikeAnimation.field_D[var2], ArrayWidgetContainer.field_A[var2], InsanoSauceSpecial.field_s[var2], var21);
           } else {
-            var22 = cea.field_d[var2];
+            var22 = WrappedAngleInterpolator.field_d[var2];
             var16 = new int[var3];
             var13 = var16;
             var6 = var13;
@@ -210,7 +210,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (null != TextLayout.field_e) {
-            gfa.field_c = -1;
+            CreaturePartTransform.field_c = -1;
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mfa.focusLost(" + (param0 != null ? "{...}" : "null") + ')');

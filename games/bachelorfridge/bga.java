@@ -9,7 +9,7 @@ final class bga extends IntrusiveNode {
     static String field_f;
     static String field_k;
     byte[] field_g;
-    static cc field_l;
+    static QuickChatCategoryArchive field_l;
 
     final static void c(byte param0) {
         if (null != oq.field_b) {

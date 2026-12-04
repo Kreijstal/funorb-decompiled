@@ -47,7 +47,7 @@ final class StickyAnimation extends EventAnimation {
                 var3.width > var13 &&
                 var14 >= 0 &&
                 var3.height > var14) {
-                discarded$0 = new ColoredTilePulseEffect(this.screen, var13, var14, gma.field_e[var16_ref.field_q].field_a);
+                discarded$0 = new ColoredTilePulseEffect(this.screen, var13, var14, ProceduralTextureMetadata.field_e[var16_ref.field_q].field_a);
               }
             }
           }

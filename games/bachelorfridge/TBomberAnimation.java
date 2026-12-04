@@ -171,7 +171,7 @@ final class TBomberAnimation extends EventAnimation {
         if (MoveInfoPanel.usesLimitedContent((byte) -24)) {
           return;
         }
-        fma.a(1, true, wi.field_o);
+        fma.a(1, true, CachedRasterTextureProvider.field_o);
         fma.a(2, true, MoveOrder.field_j);
         fma.a(4, true, fm.field_g);
     }

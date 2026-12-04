@@ -62,7 +62,7 @@ final class gka extends AnimationNode {
             stackIn_2_0 = null;
             return (CreatureProfile) (stackIn_2_0);
           }
-          var3 = new CreatureProfile(gfa.field_a[var2_int]);
+          var3 = new CreatureProfile(CreaturePartTransform.field_a[var2_int]);
           var3.readCreatureProfile(param0, false);
           stackIn_4_0 = var3;
           return stackIn_4_0;

@@ -72,7 +72,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         if (param1 != 28791) {
           return (LobbyPlayerEntry) null;
         }
-        return (LobbyPlayerEntry) (wi.field_i.a(param0, (byte) -87));
+        return (LobbyPlayerEntry) (CachedRasterTextureProvider.field_i.a(param0, (byte) -87));
     }
 
     final static void a(int param0, int param1, int param2) {

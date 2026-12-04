@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nga extends vo {
+final class TextureLine extends TextureShape {
     private int field_h;
     static String field_j;
     static int[] field_g;
@@ -10,11 +10,11 @@ final class nga extends vo {
     private int field_m;
     private int field_k;
 
-    final void b(int param0, int param1, int param2) {
+    final void drawFillOnly(int param0, int param1, int param2) {
         int var4 = -54 % ((14 - param1) / 62);
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void drawFillAndStroke(byte param0, int param1, int param2) {
         if (param0 > -70) {
           field_j = (String) null;
         }
@@ -33,12 +33,12 @@ final class nga extends vo {
         return param1 - param0;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawStrokeOnly(int param0, int param1, int param2) {
         int var4 = this.field_k * param0 >> 12;
         int var5 = this.field_l * param0 >> 12;
         int var6 = param2 * this.field_h >> 12;
         int var7 = param2 * this.field_m >> 12;
-        pna.a(var7, this.field_f, param1 ^ param1, var5, var4, var6);
+        pna.drawClippedLine(var7, this.field_f, param1 ^ param1, var5, var4, var6);
     }
 
     public static void a(int param0) {
@@ -48,11 +48,11 @@ final class nga extends vo {
           field_g = null;
           return;
         }
-        nga.a(56, 107, (byte) -3, 87);
+        TextureLine.a(56, 107, (byte) -3, 87);
         field_g = null;
     }
 
-    nga(int param0, int param1, int param2, int param3, int param4, int param5) {
+    TextureLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         super(-1, param4, param5);
         this.field_m = param3;
         this.field_l = param2;

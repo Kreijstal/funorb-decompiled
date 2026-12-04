@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class uh {
+final class IndexedSpriteSheetFrame {
     private int field_c;
     int field_i;
     private byte[] field_d;
@@ -12,15 +12,15 @@ final class uh {
     private int field_h;
     private int[] field_e;
 
-    final static uh a(ResourceArchive param0, int param1, int param2) {
+    final static IndexedSpriteSheetFrame loadFrameByGroupAndFile(ResourceArchive param0, int param1, int param2) {
         byte[] var3 = param0.getFile(57, param1, param2);
         if (var3 == null) {
           return null;
         }
-        return uh.a(var3)[0];
+        return IndexedSpriteSheetFrame.decodeSpriteSheet(var3)[0];
     }
 
-    final int[] a() {
+    final int[] toArgbPixels() {
         int incrementValue$3 = 0;
         int incrementValue$0 = 0;
         int incrementValue$2 = 0;
@@ -31,8 +31,8 @@ final class uh {
         int var5;
         int var6;
         int var7;
-        var1 = this.d();
-        var2 = new int[var1 * this.b()];
+        var1 = this.getCanvasWidth();
+        var2 = new int[var1 * this.getCanvasHeight()];
         if (this.field_g != null) {
           for (var3 = 0; var3 < this.field_a; var3++) {
             var4 = var3 * this.field_i;
@@ -65,7 +65,7 @@ final class uh {
         return var2;
     }
 
-    private final static uh[] a(byte[] param0) {
+    private final static IndexedSpriteSheetFrame[] decodeSpriteSheet(byte[] param0) {
         byte dupTemp$1 = 0;
         byte dupTemp$0 = 0;
         int stackIn_53_0 = 0;
@@ -74,15 +74,15 @@ final class uh {
         int stackIn_68_1 = 0;
         PacketBuffer var1;
         int var2;
-        uh[] var3;
+        IndexedSpriteSheetFrame[] var3;
         int var4;
         int var5;
         int var6;
         int var7_int;
         int[] var7;
         int var8;
-        uh var8_ref_uh;
-        uh var9;
+        IndexedSpriteSheetFrame var8_ref_uh;
+        IndexedSpriteSheetFrame var9;
         int var10;
         int var11;
         int var12;
@@ -101,9 +101,9 @@ final class uh {
         var1 = new PacketBuffer(param0);
         var1.position = param0.length - 2;
         var2 = var1.readUnsignedShort((byte) 99);
-        var3 = new uh[var2];
+        var3 = new IndexedSpriteSheetFrame[var2];
         for (var4 = 0; var4 < var2; var4++) {
-          var3[var4] = new uh();
+          var3[var4] = new IndexedSpriteSheetFrame();
         }
         var1.position = param0.length - 7 - var2 * 8;
         var4Lifetime1 = var1.readUnsignedShort((byte) 91);
@@ -205,11 +205,11 @@ final class uh {
         return var3;
     }
 
-    private final int d() {
+    private final int getCanvasWidth() {
         return this.field_i + this.field_b + this.field_f;
     }
 
-    final void c() {
+    final void expandToCanvas() {
         int var4 = 0;
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
@@ -223,8 +223,8 @@ final class uh {
         int var5;
         int var6;
         int var7;
-        var1 = this.d();
-        var2 = this.b();
+        var1 = this.getCanvasWidth();
+        var2 = this.getCanvasHeight();
         if (this.field_i == var1 &&
           this.field_a == var2) {
           return;
@@ -267,15 +267,15 @@ final class uh {
         this.field_d = var3;
     }
 
-    private final int b() {
+    private final int getCanvasHeight() {
         return this.field_a + this.field_h + this.field_c;
     }
 
-    final static uh a(ResourceArchive param0, int param1) {
+    final static IndexedSpriteSheetFrame loadFrameByGroup(ResourceArchive param0, int param1) {
         byte[] var2 = param0.getSingleFile(param1, 0);
         if (var2 == null) {
           return null;
         }
-        return uh.a(var2)[0];
+        return IndexedSpriteSheetFrame.decodeSpriteSheet(var2)[0];
     }
 }

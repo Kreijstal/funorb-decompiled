@@ -325,7 +325,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
           bn.field_i.drawWithOpacity(419, 42, var2);
         }
         if ((this.field_e & 16) == 0) {
-          rj.field_l.drawWithOpacity(522, 318, var2);
+          TextureCubicCurve.field_l.drawWithOpacity(522, 318, var2);
         }
         if (param0 <= 103) {
           FridgeControlsTutorialLesson.a(-31, 72, false, 62);

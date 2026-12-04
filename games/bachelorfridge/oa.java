@@ -43,7 +43,7 @@ final class oa extends UiComponent {
           var10 = 5 + var9_int + 5;
           var11 = 6 + rg.field_h * 2;
           var12 = ResetAnimation.a(param2, var10, param0, -21264);
-          var13 = nga.a(var11, param1, (byte) 99, param3);
+          var13 = TextureLine.a(var11, param1, (byte) 99, param3);
           this.setBounds(var11, 31407, var10, var12, var13);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

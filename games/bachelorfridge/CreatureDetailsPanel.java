@@ -14,7 +14,7 @@ final class CreatureDetailsPanel {
         if (param0 != 26858) {
           return -90;
         }
-        return rj.field_i - RaiseSpecial.field_p;
+        return TextureCubicCurve.field_i - RaiseSpecial.field_p;
     }
 
     final static void drawMessagePanelRows(int param0) {

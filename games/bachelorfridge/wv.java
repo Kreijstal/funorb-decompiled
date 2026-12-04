@@ -39,7 +39,7 @@ final class wv extends pu {
           if (param0 >= -16) {
             field_l = (UiComponent) null;
           }
-          gfa.field_a = new CreatureType[-1 + TextInputWidget.field_E.length];
+          CreaturePartTransform.field_a = new CreatureType[-1 + TextInputWidget.field_E.length];
           for (var2_int = 1; var2_int < TextInputWidget.field_E.length; var2_int++) {
             var3 = Integer.parseInt(TextInputWidget.field_E[var2_int][0]);
             var4 = TextInputWidget.field_E[var2_int][3];
@@ -47,7 +47,7 @@ final class wv extends pu {
             var6 = m.a(var2_int, (byte) 98, 1);
             var7 = kka.a(var2_int, -55, 2);
             var8 = new int[13];
-            var13 = w.field_h[var2_int - 1];
+            var13 = ArchiveProceduralTextureProvider.field_h[var2_int - 1];
             var15 = var13;
             var8Lifetime1 = var15;
             var9 = TextInputWidget.field_E[var2_int][15];

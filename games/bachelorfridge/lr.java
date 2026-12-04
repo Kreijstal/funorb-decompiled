@@ -55,7 +55,7 @@ final class lr extends IntrusiveNode {
         if (dja.field_m > 0) {
           CreaturePoseEffect.a(param0, param6, param9, param4, (byte) -51);
         }
-        if (w.field_e &&
+        if (ArchiveProceduralTextureProvider.field_e &&
           SnowAnimation.field_w.field_Pb <= SnowAnimation.field_w.field_Rb) {
           qba.field_m.field_wb.field_Z = oia.field_i;
           tv.field_o.field_u = false;

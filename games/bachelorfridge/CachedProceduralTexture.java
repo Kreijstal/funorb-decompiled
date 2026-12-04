@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cg extends DualLinkNode {
+final class CachedProceduralTexture extends DualLinkNode {
     private int[] field_n;
     ProceduralTextureGraph field_q;
     private float field_r;
@@ -9,7 +9,7 @@ final class cg extends DualLinkNode {
     private boolean field_s;
     private int field_o;
 
-    cg(PacketBuffer param0) {
+    CachedProceduralTexture(PacketBuffer param0) {
         this.field_q = new ProceduralTextureGraph(param0);
         this.field_p = param0.readUnsignedByte(16711935) == 1 ? true : false;
         this.field_s = param0.readUnsignedByte(16711935) == 1 ? true : false;
@@ -31,7 +31,7 @@ final class cg extends DualLinkNode {
         }
     }
 
-    final int[] a(q param0, ResourceArchive param1, float param2, boolean param3) {
+    final int[] getOrRenderPixels(ProceduralTextureLookup param0, ResourceArchive param1, float param2, boolean param3) {
         int[] var5;
         int[] var6;
         int[] var7;

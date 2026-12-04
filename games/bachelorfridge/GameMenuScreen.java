@@ -398,9 +398,9 @@ class GameMenuScreen {
         if (param0 != 10) {
           field_f = (String) null;
         }
-        int var2 = hs.a(false, nga.field_i) ? 1 : 0;
-        String var3 = nga.field_j;
-        var3 = var3 + " " + BoardChange.replaceCharacter((byte) 75, lga.substituteIndexedPlaceholders(true, new String[]{nla.field_c}, ResetSpecial.a((byte) -48, false, false, var2 != 0)), '#', "<br><br>");
+        int var2 = CreaturePartAnimationSequence.a(false, TextureLine.field_i) ? 1 : 0;
+        String var3 = TextureLine.field_j;
+        var3 = var3 + " " + BoardChange.replaceCharacter((byte) 75, lga.substituteIndexedPlaceholders(true, new String[]{CreaturePartAnimationPose.field_c}, ResetSpecial.a((byte) -48, false, false, var2 != 0)), '#', "<br><br>");
         LinkTextWidget.field_D.drawParagraph(var3, 80, 200, 480, 300, 3518976, -1, 1, 0, 30);
     }
 
@@ -1687,7 +1687,7 @@ class GameMenuScreen {
             if (null != kga.field_c) {
               lga.c((byte) 119);
             }
-            rj.openSubscriptionPage(param0 - 38592, CreatureFeedingTutorialLesson.d(-31768));
+            TextureCubicCurve.openSubscriptionPage(param0 - 38592, CreatureFeedingTutorialLesson.d(-31768));
           }
           if (1 == var2) {
             lg.a(true, 0, false);

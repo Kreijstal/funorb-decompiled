@@ -58,7 +58,7 @@ class dfa {
           }
           bia.field_g = param6.children;
           bia.field_g.clear(param3 + 92);
-          wi.field_i = new DualLinkNodeHashTable(param1);
+          CachedRasterTextureProvider.field_i = new DualLinkNodeHashTable(param1);
           wda.field_a = 0L;
           DiveBomberAnimation.field_x = param0;
           return;
@@ -97,7 +97,7 @@ class dfa {
     final void a(int param0, boolean param1) {
         int var4 = BachelorFridge.field_y;
         if (0 == hp.field_c) {
-          if (hs.a(false, nga.field_i)) {
+          if (CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
             lg.a(true, 8, param1);
             if (param0 != 8) {
               this.field_a = true;

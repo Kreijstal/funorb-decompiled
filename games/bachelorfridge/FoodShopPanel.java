@@ -27,7 +27,7 @@ final class FoodShopPanel {
         int var2;
         int var3;
         var3 = BachelorFridge.field_y;
-        cc.field_b.children = null;
+        QuickChatCategoryArchive.field_b.children = null;
         var2 = 0;
         if (param0 != -1) {
           return;
@@ -35,7 +35,7 @@ final class FoodShopPanel {
         while (var2 < this.field_o.length) {
           if (var3 == 0) {
             if (this.field_o[var2] != 0) {
-              cc.field_b.addChildComponent(-1, new ona(var2, kka.field_i[var2], new kna(var2, this.field_o[var2])));
+              QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(var2, kka.field_i[var2], new kna(var2, this.field_o[var2])));
             }
             var2++;
             continue;
@@ -70,17 +70,17 @@ final class FoodShopPanel {
         Math.sin((double)ResourceArchive.field_b / 10.0 * 0.5);
         if (FloodEvent.field_q &&
           this.field_s.field_T &&
-          cc.field_b.children == null) {
+          QuickChatCategoryArchive.field_b.children == null) {
           MoveInfoPanel.field_a.draw(param0 + 410, 138);
           decompiledFrameRemainder2 = (var11 != 0);
         }
         if (decompiledFrameRemainder2) {
           if (!FloodEvent.field_q ||
-            null == cc.field_b.children) {
+            null == QuickChatCategoryArchive.field_b.children) {
             cba.field_a.draw(410 + param0, 148);
             if (var11 != 0) {
               if (!this.field_s.field_T ||
-                cc.field_b.children == null) {
+                QuickChatCategoryArchive.field_b.children == null) {
                 gca.field_g.draw(410 + param0, 148);
                 kga.field_d.draw(param0 + 410, 138);
               } else {
@@ -89,7 +89,7 @@ final class FoodShopPanel {
             }
           } else {
             if (!this.field_s.field_T ||
-              cc.field_b.children == null) {
+              QuickChatCategoryArchive.field_b.children == null) {
               gca.field_g.draw(410 + param0, 148);
               if (var11 != 0) {
                 kga.field_d.draw(param0 + 410, 138);
@@ -393,7 +393,7 @@ final class FoodShopPanel {
             if ((LevitateEvent.field_t != 1 ||
               this.field_c.field_h ||
               this.field_c.hasReturningDrag((byte) -96) ||
-              null == cc.field_b.children) &&
+              null == QuickChatCategoryArchive.field_b.children) &&
               (decompiledFrameRemainder1 = !(LevitateEvent.field_t > 0)) &&
               (decompiledFrameRemainder1 = !(!this.field_c.field_h)) &&
               (decompiledFrameRemainder1 = (this.field_p != null))) {
@@ -413,10 +413,10 @@ final class FoodShopPanel {
             }
             if (decompiledFrameRemainder1) {
               if (this.isPointerInShopColumn(-22263)) {
-                var3Lifetime1 = (ona) (cc.field_b.children.beginForward((byte) 90));
+                var3Lifetime1 = (ona) (QuickChatCategoryArchive.field_b.children.beginForward((byte) 90));
                 while (var3Lifetime1 != null) {
                   if (((ona) (var3Lifetime1)).field_R != 1) {
-                    var3Lifetime1 = (ona) (cc.field_b.children.nextForward(0));
+                    var3Lifetime1 = (ona) (QuickChatCategoryArchive.field_b.children.nextForward(0));
                     continue;
                   }
                   if (!fw.field_h[((ona) (var3Lifetime1)).field_wb].field_e &&
@@ -444,8 +444,8 @@ final class FoodShopPanel {
                 if (!this.field_p.field_e) {
                   this.field_o[this.field_p.field_g] = this.field_o[this.field_p.field_g] + 1;
                   var3Lifetime2 = null;
-                  if (cc.field_b.children != null) {
-                    var4 = (ona) (cc.field_b.children.beginForward((byte) 90));
+                  if (QuickChatCategoryArchive.field_b.children != null) {
+                    var4 = (ona) (QuickChatCategoryArchive.field_b.children.beginForward((byte) 90));
                     while (var4 != null) {
                       stackIn_109_0 = var4.field_wb;
                       stackIn_109_1 = this.field_p.field_g;
@@ -455,11 +455,11 @@ final class FoodShopPanel {
                       if (stackIn_109_0 == stackIn_109_1) {
                         var3Lifetime2 = var4;
                       }
-                      var4 = (ona) (cc.field_b.children.nextForward(0));
+                      var4 = (ona) (QuickChatCategoryArchive.field_b.children.nextForward(0));
                     }
                   }
                   if (var3Lifetime2 == null) {
-                    cc.field_b.addChildComponent(-1, new ona(this.field_p.field_g, kka.field_i[this.field_p.field_g], new kna(this.field_p.field_g, this.field_o[this.field_p.field_g])));
+                    QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(this.field_p.field_g, kka.field_i[this.field_p.field_g], new kna(this.field_p.field_g, this.field_o[this.field_p.field_g])));
                     if (var8 != 0) {
                       ((ona) (var3Lifetime2)).field_zb.b(true);
                     }
@@ -532,13 +532,13 @@ final class FoodShopPanel {
             stackIn_15_3 = 16764160;
           }
           ((Sprite) (Object) stackIn_14_0).drawGrayRampTinted(stackIn_14_1, stackIn_14_2, stackIn_15_3);
-          if (cc.field_b.children != null) {
+          if (QuickChatCategoryArchive.field_b.children != null) {
             SoftwareRasterizer.setClip(this.field_q.field_kb, this.field_q.field_rb, this.field_q.field_kb + this.field_q.field_sb, this.field_q.field_rb + this.field_q.field_p);
-            var2 = (ona) (cc.field_b.children.beginForward((byte) 90));
+            var2 = (ona) (QuickChatCategoryArchive.field_b.children.beginForward((byte) 90));
             while (var2 != null) {
-              TileCaptureFlash.field_g.drawText(Integer.toString(var2.field_zb.field_f), this.field_q.field_kb + var2.field_kb + 28, cc.field_b.field_rb + (32 + var2.field_rb + this.field_q.field_rb), 16777215, -1);
-              WidgetWrapper.field_z.drawText(Integer.toString(var2.field_zb.field_f), this.field_q.field_kb + (var2.field_kb + 28), cc.field_b.field_rb + (32 + var2.field_rb + this.field_q.field_rb), 65793, -1);
-              var2 = (ona) (cc.field_b.children.nextForward(0));
+              TileCaptureFlash.field_g.drawText(Integer.toString(var2.field_zb.field_f), this.field_q.field_kb + var2.field_kb + 28, QuickChatCategoryArchive.field_b.field_rb + (32 + var2.field_rb + this.field_q.field_rb), 16777215, -1);
+              WidgetWrapper.field_z.drawText(Integer.toString(var2.field_zb.field_f), this.field_q.field_kb + (var2.field_kb + 28), QuickChatCategoryArchive.field_b.field_rb + (32 + var2.field_rb + this.field_q.field_rb), 65793, -1);
+              var2 = (ona) (QuickChatCategoryArchive.field_b.children.nextForward(0));
               if (var3 != 0) {
                 decompiledFrameCompleted0 = false;
                 break;
@@ -652,9 +652,9 @@ final class FoodShopPanel {
         this.field_e.field_N = 1;
         this.field_e.field_eb = og.field_b;
         this.field_m = new AxisScrollbar("scrollbar", this.field_e, new Sprite(8, 8), new Sprite(8, 8), this.field_n, this.field_e, true);
-        cc.field_b = new UiComponent();
-        cc.field_b.setBounds(506, 31407, 170, 442, 161);
-        this.field_q = new TwoAxisScrollPane("basket", cc.field_b, this.field_n, this.field_m);
+        QuickChatCategoryArchive.field_b = new UiComponent();
+        QuickChatCategoryArchive.field_b.setBounds(506, 31407, 170, 442, 161);
+        this.field_q = new TwoAxisScrollPane("basket", QuickChatCategoryArchive.field_b, this.field_n, this.field_m);
         this.field_q.layoutTwoAxisScrollPane(0, 154, false, 19, 261, 410, 198);
     }
 
@@ -859,7 +859,7 @@ final class FoodShopPanel {
           if (param0) {
             return;
           }
-          cc.field_b.children = null;
+          QuickChatCategoryArchive.field_b.children = null;
           var3_int = 0;
           while (var3_int < this.field_o.length) {
             this.field_o[var3_int] = this.field_o[var3_int] + param1[var3_int];
@@ -868,7 +868,7 @@ final class FoodShopPanel {
             }
             if (this.field_o[var3_int] != 0 &&
               this.field_o[var3_int] != 0) {
-              cc.field_b.addChildComponent(-1, new ona(var3_int, kka.field_i[var3_int], new kna(var3_int, this.field_o[var3_int])));
+              QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(var3_int, kka.field_i[var3_int], new kna(var3_int, this.field_o[var3_int])));
             }
             var3_int++;
           }
@@ -937,9 +937,9 @@ final class FoodShopPanel {
           if (var6 == 0) {
             if (~param1 == ~var3) {
               var4 = var3 % 4;
-              this.field_p.field_c = 46 * var4 + (this.field_q.field_kb + cc.field_b.field_kb);
+              this.field_p.field_c = 46 * var4 + (this.field_q.field_kb + QuickChatCategoryArchive.field_b.field_kb);
               var5 = var3 / 4;
-              this.field_p.field_a = 40 * var5 + (cc.field_b.field_rb + this.field_q.field_rb);
+              this.field_p.field_a = 40 * var5 + (QuickChatCategoryArchive.field_b.field_rb + this.field_q.field_rb);
             }
             var3++;
             continue;

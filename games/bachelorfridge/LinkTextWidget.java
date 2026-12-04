@@ -1087,7 +1087,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("cleared", (byte) 110);
                 if (null != var2) {
-                  hs.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreaturePartAnimationSequence.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("postwin_columns,0", (byte) 84);
                 if (var2 != null) {
@@ -2200,7 +2200,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("TUT_ACTIONS", (byte) 77);
                 if (null != var2) {
-                  su.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreaturePoseInterpolator.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("TUT_MOVEMENT", (byte) 119);
                 if (null != var2) {

@@ -54,7 +54,7 @@ final class ns extends BoardChange {
             oq.field_b.field_C) {
             if (param2 == 8) {
               param2 = 2;
-              if (!gfa.field_i) {
+              if (!CreaturePartTransform.field_i) {
                 param0 = TeleportSpecial.field_q;
               } else {
                 param0 = ClamsSpecial.field_q;
@@ -77,7 +77,7 @@ final class ns extends BoardChange {
             }
             if (param2 != 256 &&
               param2 != 10 &&
-              !gfa.field_i) {
+              !CreaturePartTransform.field_i) {
               FridgeScreen.field_e.clearCredentials(false);
             }
           }

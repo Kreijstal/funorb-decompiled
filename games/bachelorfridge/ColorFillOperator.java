@@ -102,7 +102,7 @@ final class ColorFillOperator extends TextureOperator {
         stackIn_15_4 = var2;
         stackIn_15_5 = vc.field_a;
         stackIn_16_6 = (md.field_l <= 50) ? false : true;
-        gfa.a(stackIn_13_0, stackIn_15_1, stackIn_15_2, stackIn_15_3, stackIn_15_4 != 0, stackIn_15_5, stackIn_16_6, param1, 0, true, 109, 11);
+        CreaturePartTransform.a(stackIn_13_0, stackIn_15_1, stackIn_15_2, stackIn_15_3, stackIn_15_4 != 0, stackIn_15_5, stackIn_16_6, param1, 0, true, 109, 11);
         if (TextFieldValidator.field_f) {
           StandardContentDialog.field_fb.writeCipheredByte(57, (byte) 100);
           TextFieldValidator.field_f = false;

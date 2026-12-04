@@ -84,7 +84,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
           var8 = param2;
           if (SnowAnimation.field_w != null && (null != DelegatingCanvas.field_b ||
             null != DropTargetWidgetContainer.field_F ||
-            null != gma.field_c ||
+            null != ProceduralTextureMetadata.field_c ||
             null != wda.field_c)) {
             for (var9 = 0; var9 < ld.field_q; var9++) {
               var10_int = SnowAnimation.field_w.field_Eb[var9] & 255;
@@ -104,9 +104,9 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   var5_int = 1;
                 }
               }
-              if (null != gma.field_c &&
-                gma.field_c[var9] != null) {
-                var11_intLifetime1 = gma.field_c[var9][var10_int];
+              if (null != ProceduralTextureMetadata.field_c &&
+                ProceduralTextureMetadata.field_c[var9] != null) {
+                var11_intLifetime1 = ProceduralTextureMetadata.field_c[var9][var10_int];
                 if (var11_intLifetime1 != 0 &&
                   !bha.field_l) {
                   var5_int = 1;
@@ -369,7 +369,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                     if (var25_int == 1) {
                       var24Lifetime2 = SpiltMilkAnimation.field_w;
                     }
-                    var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{null, Integer.toString(var25_int)}, rj.field_o);
+                    var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{null, Integer.toString(var25_int)}, TextureCubicCurve.field_o);
                   }
                 }
               }
@@ -403,9 +403,9 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                       var29 = 1;
                     }
                   }
-                  if (gma.field_c != null &&
-                    null != gma.field_c[var27_int]) {
-                    var30_intLifetime1 = gma.field_c[var27_int][var28];
+                  if (ProceduralTextureMetadata.field_c != null &&
+                    null != ProceduralTextureMetadata.field_c[var27_int]) {
+                    var30_intLifetime1 = ProceduralTextureMetadata.field_c[var27_int][var28];
                     if (var30_intLifetime1 != 0 &&
                       !bha.field_l &&
                       !var12.field_zb) {

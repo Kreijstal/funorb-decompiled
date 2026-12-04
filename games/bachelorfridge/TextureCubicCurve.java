@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rj extends vo {
+final class TextureCubicCurve extends TextureShape {
     private int field_s;
     static String field_o;
     static int field_j;
@@ -16,13 +16,13 @@ final class rj extends vo {
     private int field_g;
     static int field_i;
 
-    final void a(byte param0, int param1, int param2) {
+    final void drawFillAndStroke(byte param0, int param1, int param2) {
         if (param0 >= -70) {
           field_j = -32;
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawStrokeOnly(int param0, int param1, int param2) {
         int var7 = 0;
         int var8 = 0;
         int var9 = 0;
@@ -37,7 +37,7 @@ final class rj extends vo {
           var9 = this.field_h * param2 >> 12;
           var10 = this.field_k * param0 >> 12;
           var11 = param2 * this.field_m >> 12;
-          ok.a(var5, false, var11, var7, var4, var6, var8, var9, var10, this.field_f);
+          ok.drawClippedCubicCurve(var5, false, var11, var7, var4, var6, var8, var9, var10, this.field_f);
           return;
         }
     }
@@ -56,7 +56,7 @@ final class rj extends vo {
             try {
               if (param0 != -30136) {
                 var3 = (java.applet.Applet) null;
-                rj.openSubscriptionPage(33, (java.applet.Applet) null);
+                TextureCubicCurve.openSubscriptionPage(33, (java.applet.Applet) null);
               }
               var2 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
               param1.getAppletContext().showDocument(ow.a(var2, (byte) -122, param1), "_top");
@@ -86,11 +86,11 @@ final class rj extends vo {
         }
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void drawFillOnly(int param0, int param1, int param2) {
         int var4 = -3 / ((param1 - 14) / 62);
     }
 
-    rj(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    TextureCubicCurve(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         super(-1, param8, param9);
         this.field_p = param1;
         this.field_h = param5;

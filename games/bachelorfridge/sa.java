@@ -4,9 +4,9 @@
 final class sa extends pu {
     static String field_l;
 
-    final static ma a(boolean param0, BitPacketBuffer param1) {
+    final static PackedCreatureMesh decodePackedCreatureMesh(boolean param0, BitPacketBuffer param1) {
         int var7 = 0;
-        ma stackIn_23_0 = null;
+        PackedCreatureMesh stackIn_23_0 = null;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -15,7 +15,7 @@ final class sa extends pu {
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
-        ma var5 = null;
+        PackedCreatureMesh var5 = null;
         int var6 = 0;
         int var8 = 0;
         BitPacketBuffer var9 = null;
@@ -25,12 +25,12 @@ final class sa extends pu {
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = fa.a((byte) -75, param1) ? 1 : 0;
-          var4 = fa.a((byte) -75, param1) ? 1 : 0;
-          var5 = new ma();
+          var3 = fa.readBooleanBit((byte) -75, param1) ? 1 : 0;
+          var4 = fa.readBooleanBit((byte) -75, param1) ? 1 : 0;
+          var5 = new PackedCreatureMesh();
           if (param0) {
             var9 = (BitPacketBuffer) null;
-            sa.a(true, (BitPacketBuffer) null);
+            sa.decodePackedCreatureMesh(true, (BitPacketBuffer) null);
           }
           var5.field_g = (short)param1.readBits(16, (byte) 121);
           var5.field_x = as.a(var5.field_x, 127, param1, 16);
@@ -57,10 +57,10 @@ final class sa extends pu {
             var5.field_H = as.a(var5.field_H, 96, param1, 16);
             var5.field_v = as.a(var5.field_v, 75, param1, 16);
           }
-          if (fa.a((byte) -75, param1)) {
+          if (fa.readBooleanBit((byte) -75, param1)) {
             var5.field_w = as.a(var5.field_w, 81, param1, 16);
           }
-          if (fa.a((byte) -75, param1)) {
+          if (fa.readBooleanBit((byte) -75, param1)) {
             var5.field_d = SpecialMoveDefinition.a(var5.field_d, param1, (byte) 103, 16);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_d.length; var7++) {
@@ -94,7 +94,7 @@ final class sa extends pu {
         field_l = null;
         if (param0 != 0) {
           BitPacketBuffer var2 = (BitPacketBuffer) null;
-          sa.a(true, (BitPacketBuffer) null);
+          sa.decodePackedCreatureMesh(true, (BitPacketBuffer) null);
         }
     }
 
@@ -299,7 +299,7 @@ final class sa extends pu {
                     var7 = ImageProducerRasterBuffer.a(var3_longLifetime2, 28791);
                     if (var7 == null) {
                       var7 = new LobbyPlayerEntry(var25, var26, var3_longLifetime2);
-                      wi.field_i.a(var7, param0 + 98, var3_longLifetime2);
+                      CachedRasterTextureProvider.field_i.a(var7, param0 + 98, var3_longLifetime2);
                       SnowAnimation.field_w.field_Rb = SnowAnimation.field_w.field_Rb + 1;
                     }
                     var7.field_Jb = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 106);

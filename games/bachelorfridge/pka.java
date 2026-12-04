@@ -74,9 +74,9 @@ final class pka implements WidgetRenderer {
         }
     }
 
-    final static nga a(PacketBuffer param0, boolean param1) {
+    final static TextureLine a(PacketBuffer param0, boolean param1) {
         RuntimeException var2 = null;
-        nga stackIn_3_0 = null;
+        TextureLine stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -85,7 +85,7 @@ final class pka implements WidgetRenderer {
           if (param1) {
             field_a = (String) null;
           }
-          stackIn_3_0 = new nga(param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readUnsignedMedium(3), param0.readUnsignedByte(16711935));
+          stackIn_3_0 = new TextureLine(param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readSignedShort((byte) -85), param0.readUnsignedMedium(3), param0.readUnsignedByte(16711935));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

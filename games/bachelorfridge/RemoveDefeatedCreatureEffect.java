@@ -72,7 +72,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
           gs var2 = (gs) null;
           RemoveDefeatedCreatureEffect.a((gs) null, 109);
         }
-        return (int)(1000000000L / fe.field_h);
+        return (int)(1000000000L / TextureEllipse.field_h);
     }
 
     final static int b(int param0) {
@@ -194,7 +194,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
           if (param0.field_o != null) {
             dda.field_l = param0.field_g;
             cp.field_d = param0.field_p;
-            w.field_g = param0.field_a;
+            ArchiveProceduralTextureProvider.field_g = param0.field_a;
             fl.field_p = param0.field_o;
           }
           CranberrySpecial.a((byte) -100, param0);

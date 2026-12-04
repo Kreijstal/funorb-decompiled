@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vb extends vo {
+final class TextureRectangle extends TextureShape {
     private int field_k;
     private int field_m;
     static int[] field_h;
@@ -11,7 +11,7 @@ final class vb extends vo {
     private int field_i;
     private int field_l;
 
-    vb(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    TextureRectangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         super(param4, param5, param6);
         this.field_k = param1;
         this.field_l = param3;
@@ -19,7 +19,7 @@ final class vb extends vo {
         this.field_i = param2;
     }
 
-    final void b(int param0, int param1, int param2) {
+    final void drawFillOnly(int param0, int param1, int param2) {
         int var4 = 106 % ((14 - param1) / 62);
         int var5 = this.field_m * param0 >> 12;
         int var6 = param0 * this.field_i >> 12;
@@ -40,7 +40,7 @@ final class vb extends vo {
         field_j = null;
     }
 
-    final void a(byte param0, int param1, int param2) {
+    final void drawFillAndStroke(byte param0, int param1, int param2) {
         int var4 = 0;
         int var5 = 0;
         int var6 = 0;
@@ -55,7 +55,7 @@ final class vb extends vo {
         }
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void drawStrokeOnly(int param0, int param1, int param2) {
         int var7 = 0;
         int var4 = param0 * this.field_m >> 12;
         int var5 = this.field_i * param0 >> 12;

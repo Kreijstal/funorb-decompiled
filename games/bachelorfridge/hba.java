@@ -88,8 +88,8 @@ final class hba extends AttackEvent {
           hh.field_b = pi.a(param1, -8845, "basic", "move_icons");
           CreatureFeedingTutorialLesson.field_l = pi.a(param1, -8845, "basic", "icon_frames");
           AlphaWidgetContainer.field_D = hh.field_b;
-          fe.field_j = new Sprite(16, 16);
-          fe.field_j.bindAsRenderTarget();
+          TextureEllipse.field_j = new Sprite(16, 16);
+          TextureEllipse.field_j.bindAsRenderTarget();
           hh.field_b[2].drawHalfSize(0, 0);
           ProgressDialog.field_U.setAsRasterTarget((byte) -45);
           ve.field_m = new Sprite[4][];

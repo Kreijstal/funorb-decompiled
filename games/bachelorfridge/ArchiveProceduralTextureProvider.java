@@ -1,17 +1,17 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class w implements q {
+class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
     private vi field_a;
     private ResourceArchive field_b;
     static long field_g;
     static int[][] field_h;
     static boolean field_e;
-    private gma[] field_c;
+    private ProceduralTextureMetadata[] field_c;
     private ResourceArchive field_d;
     private int field_f;
 
-    ProceduralTextureGraph d(int param0, int param1) {
+    ProceduralTextureGraph loadTextureGraph(int param0, int param1) {
         DualLinkNode var3 = this.field_a.a(param1 ^ -23159, (long)param0);
         if (var3 != null) {
           return (ProceduralTextureGraph) (var3);
@@ -28,9 +28,9 @@ class w implements q {
         return var5;
     }
 
-    public final gma c(int param0, int param1) {
+    public final ProceduralTextureMetadata getTextureMetadata(int param0, int param1) {
         if (param1 != 0) {
-          return (gma) null;
+          return (ProceduralTextureMetadata) null;
         }
         return this.field_c[param0];
     }
@@ -54,7 +54,7 @@ class w implements q {
         var10 = BachelorFridge.field_y;
         try {
           if (!param0) {
-            w.a(true);
+            ArchiveProceduralTextureProvider.a(true);
           }
           var1_int = dfa.field_b - StatusEffectInfo.field_a;
           StatusEffectInfo.field_a = ByteArrayPoolSupport.field_a - (var1_int >> 1);
@@ -109,16 +109,16 @@ class w implements q {
     public static void releaseStatics(int param0) {
         field_h = (int[][]) null;
         if (param0 <= 29) {
-          w.a(true);
+          ArchiveProceduralTextureProvider.a(true);
         }
     }
 
-    w(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2) {
-        gma stackIn_11_0 = null;
+    ArchiveProceduralTextureProvider(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2) {
+        ProceduralTextureMetadata stackIn_11_0 = null;
         boolean stackIn_12_1 = false;
-        gma stackIn_19_0 = null;
+        ProceduralTextureMetadata stackIn_19_0 = null;
         boolean stackIn_20_1 = false;
-        gma stackIn_72_0 = null;
+        ProceduralTextureMetadata stackIn_72_0 = null;
         boolean stackIn_73_1 = false;
         RuntimeException stackIn_113_0 = null;
         StringBuilder stackIn_113_1 = null;
@@ -156,10 +156,10 @@ class w implements q {
           this.field_b = param2;
           var7 = new PacketBuffer(param0.getFile(-38, 0, 0));
           this.field_f = var7.readUnsignedShort((byte) 103);
-          this.field_c = new gma[this.field_f];
+          this.field_c = new ProceduralTextureMetadata[this.field_f];
           for (var5 = 0; this.field_f > var5; var5++) {
             if (var7.readUnsignedByte(16711935) == 1) {
-              this.field_c[var5] = new gma();
+              this.field_c[var5] = new ProceduralTextureMetadata();
             }
           }
           for (var5Lifetime1 = 0; this.field_f > var5Lifetime1; var5Lifetime1++) {
@@ -290,21 +290,21 @@ class w implements q {
         }
     }
 
-    public final int[] a(int param0, boolean param1, int param2, float param3, int param4, int param5) {
+    public final int[] renderTexturePixels(int param0, boolean param1, int param2, float param3, int param4, int param5) {
         if (param0 != 0) {
           return (int[]) null;
         }
-        return this.d(param4, param0 ^ -23060).renderTexturePixels((double)param3, this.field_c[param4].field_a, (q) (this), param5, param2, this.field_b, param1, -1);
+        return this.loadTextureGraph(param4, param0 ^ -23060).renderTexturePixels((double)param3, this.field_c[param4].field_a, (ProceduralTextureLookup) (this), param5, param2, this.field_b, param1, -1);
     }
 
-    public final boolean c(byte param0, int param1) {
+    public final boolean isTextureReady(byte param0, int param1) {
         ProceduralTextureGraph var3;
         boolean stackIn_6_0 = false;
-        var3 = this.d(param1, -23060);
+        var3 = this.loadTextureGraph(param1, -23060);
         if (param0 >= -45) {
-          this.c(-79, 92);
+          this.getTextureMetadata(-79, 92);
         }
-        stackIn_6_0 = (var3 != null) && (var3.hasTextureDependencies((q) (this), this.field_b, -63));
+        stackIn_6_0 = (var3 != null) && (var3.hasTextureDependencies((ProceduralTextureLookup) (this), this.field_b, -63));
         return stackIn_6_0;
     }
 

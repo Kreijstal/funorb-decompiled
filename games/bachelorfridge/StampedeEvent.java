@@ -54,27 +54,27 @@ final class StampedeEvent extends SpecialEvent {
         }
     }
 
-    final static hs a(int param0, byte param1, byte[] param2, int param3) {
+    final static CreaturePartAnimationSequence a(int param0, byte param1, byte[] param2, int param3) {
         int var7 = 0;
         int var9 = 0;
-        hs stackIn_10_0 = null;
+        CreaturePartAnimationSequence stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         int var5 = 0;
-        cda[] var6 = null;
-        cda var8 = null;
+        CreaturePartKeyframe[] var6 = null;
+        CreaturePartKeyframe var8 = null;
         int var10 = 0;
         PacketBuffer var11 = null;
         var10 = BachelorFridge.field_y;
         try {
           var11 = new PacketBuffer(param2);
           var5 = var11.readUnsignedShort((byte) 83);
-          var6 = new cda[var11.readUnsignedShort((byte) 66)];
+          var6 = new CreaturePartKeyframe[var11.readUnsignedShort((byte) 66)];
           for (var7 = 0; var6.length > var7; var7++) {
-            var8 = new cda();
+            var8 = new CreaturePartKeyframe();
             var8.field_a = var11.readUnsignedShort((byte) 66);
             for (var9 = 0; var9 < 11; var9++) {
               var8.field_b[var9].field_h = var11.readSignedShort((byte) -85);
@@ -88,7 +88,7 @@ final class StampedeEvent extends SpecialEvent {
           if (param1 != -77) {
             field_q = (Sprite[]) null;
           }
-          stackIn_10_0 = new hs(param3, param0, var6, var5);
+          stackIn_10_0 = new CreaturePartAnimationSequence(param3, param0, var6, var5);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

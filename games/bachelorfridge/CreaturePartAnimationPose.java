@@ -1,16 +1,16 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nla {
+final class CreaturePartAnimationPose {
     static boolean field_f;
     static UiComponent field_b;
     static String field_e;
     static double field_d;
     static int[] field_a;
-    gfa[] field_g;
+    CreaturePartTransform[] field_g;
     static String field_c;
 
-    final void a(cda param0, boolean param1) {
+    final void copyKeyframePose(CreaturePartKeyframe param0, boolean param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_9_0 = null;
@@ -55,11 +55,11 @@ final class nla {
         field_a = null;
     }
 
-    nla() {
+    CreaturePartAnimationPose() {
         int var1 = 0;
-        this.field_g = new gfa[11];
+        this.field_g = new CreaturePartTransform[11];
         for (var1 = 0; this.field_g.length > var1; var1++) {
-          this.field_g[var1] = new gfa(0, 0);
+          this.field_g[var1] = new CreaturePartTransform(0, 0);
         }
     }
 

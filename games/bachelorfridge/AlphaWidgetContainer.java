@@ -232,7 +232,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         try {
           param1.removeKeyListener(TextLayout.field_e);
           param1.removeFocusListener(TextLayout.field_e);
-          gfa.field_c = -1;
+          CreaturePartTransform.field_c = -1;
           if (param0 > -46) {
             field_D = (Sprite[]) null;
           }

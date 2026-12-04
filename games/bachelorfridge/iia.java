@@ -174,7 +174,7 @@ final class iia extends BoardChange {
           if ((1 & var3) == param1) {
             var3++;
           }
-          cea.field_i = new Sprite(var2_int, var3);
+          WrappedAngleInterpolator.field_i = new Sprite(var2_int, var3);
           oa.field_Bb = new Sprite(var2_int, var3);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "iia.G(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

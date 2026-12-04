@@ -136,7 +136,7 @@ final class CreaturePoseEffect extends EventEffect {
                 PlayerContextMenu.field_i.field_Z = VerticalGradientOperator.field_l.toUpperCase();
                 PlayerContextMenu.field_i.field_u = true;
               }
-              PlayerContextMenu.field_i.field_eb = vo.field_b.field_eb;
+              PlayerContextMenu.field_i.field_eb = TextureShape.field_b.field_eb;
               if (DialogMessagePane.field_J > 0) {
                 if (DialogMessagePane.field_J != 1) {
                   var10_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(DialogMessagePane.field_J)}, CreatureProfileDialog.field_y);
@@ -148,8 +148,8 @@ final class CreaturePoseEffect extends EventEffect {
                 }
                 PlayerContextMenu.field_i.field_Z = PlayerContextMenu.field_i.field_Z + "<br>" + var10_ref_String;
                 if ((16 & MoveEventAnimation.field_v) == 0 &&
-                  !w.field_e) {
-                  PlayerContextMenu.field_i.field_eb = vo.field_b.field_A;
+                  !ArchiveProceduralTextureProvider.field_e) {
+                  PlayerContextMenu.field_i.field_eb = TextureShape.field_b.field_A;
                 }
               }
               PlaceCreatureEffect.field_j.setBounds(40, 31407, -var9 + ho.field_g.field_sb, var9, ho.field_g.field_p - 40);
@@ -312,7 +312,7 @@ final class CreaturePoseEffect extends EventEffect {
               }
               if ((decompiledFrameRemainder1) && (!(var10 < 2) || var19 != 0) && (DelegatingCanvas.field_b != null ||
                 null != DropTargetWidgetContainer.field_F ||
-                null != gma.field_c ||
+                null != ProceduralTextureMetadata.field_c ||
                 null != wda.field_c)) {
                 var11 = 0;
                 var12 = 0;
@@ -344,9 +344,9 @@ final class CreaturePoseEffect extends EventEffect {
                       wda.field_c[var16] != null) {
                       var15 = var15 | wda.field_c[var16][var17_int];
                     }
-                    if (null != gma.field_c &&
-                      null != gma.field_c[var16]) {
-                      var18_intLifetime1 = gma.field_c[var16][var17_int];
+                    if (null != ProceduralTextureMetadata.field_c &&
+                      null != ProceduralTextureMetadata.field_c[var16]) {
+                      var18_intLifetime1 = ProceduralTextureMetadata.field_c[var16][var17_int];
                       if (0 != var18_intLifetime1 &&
                         !bha.field_l) {
                         var11 = 1;
@@ -440,19 +440,19 @@ final class CreaturePoseEffect extends EventEffect {
               }
               var8.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var9)}, CreaturePoseAnimation.field_p);
             }
-            StampedeSpecial.field_t.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(SnowAnimation.field_w.field_Rb), Integer.toString(SnowAnimation.field_w.field_Pb)}, gfa.field_b);
+            StampedeSpecial.field_t.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(SnowAnimation.field_w.field_Rb), Integer.toString(SnowAnimation.field_w.field_Pb)}, CreaturePartTransform.field_b);
           }
           stackIn_167_0 = DisableMoveSlotEffect.field_i;
           stackIn_167_1 = 19842;
-          stackIn_168_2 = (param2) && (!param1) && (!w.field_e);
+          stackIn_168_2 = (param2) && (!param1) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_167_0).updateComponentTreeInput(stackIn_167_1, stackIn_168_2);
           stackIn_172_0 = ho.field_g;
           stackIn_172_1 = 19842;
-          stackIn_173_2 = (param2) && (!param1) && (!w.field_e);
+          stackIn_173_2 = (param2) && (!param1) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_172_0).updateComponentTreeInput(stackIn_172_1, stackIn_173_2);
           stackIn_177_0 = qw.field_b;
           stackIn_177_1 = 19842;
-          stackIn_178_2 = (param2) && (!param1) && (w.field_e);
+          stackIn_178_2 = (param2) && (!param1) && (ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_177_0).updateComponentTreeInput(stackIn_177_1, stackIn_178_2);
           BitPacketBuffer.field_n.field_a.f(18632);
           if (null != SnowAnimation.field_w) {
@@ -460,13 +460,13 @@ final class CreaturePoseEffect extends EventEffect {
               rja.a(param3, SnowAnimation.field_w.f((byte) -62), 1);
             }
             if (PlayerContextMenu.field_i.field_R != 0) {
-              w.field_e = true;
+              ArchiveProceduralTextureProvider.field_e = true;
             }
             if (PlaceCreatureEffect.field_j.field_R != 0) {
               TextFieldValidator.field_f = true;
             }
             if (0 != FloatingNotice.field_h.field_R) {
-              w.field_e = false;
+              ArchiveProceduralTextureProvider.field_e = false;
             }
             wp.a(false, SnowAnimation.field_w, param3, false);
           }

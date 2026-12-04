@@ -9,7 +9,7 @@ final class ap {
     String field_a;
     ResourceArchive field_e;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawClippedHorizontalLine(int param0, int param1, int param2, int param3, int param4) {
         if (param3 > 50) {
           if (DualLinkNode.field_l <= param1 &&
             param1 <= SnowAnimation.field_x) {
@@ -19,7 +19,7 @@ final class ap {
           }
           return;
         }
-        ap.a(57, -68, -47, 62, 23);
+        ap.drawClippedHorizontalLine(57, -68, -47, 62, 23);
         if (DualLinkNode.field_l <= param1 &&
           param1 <= SnowAnimation.field_x) {
           param2 = IntHashTable.a(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);

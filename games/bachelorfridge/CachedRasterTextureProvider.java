@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wi extends w implements TextureProvider {
+final class CachedRasterTextureProvider extends ArchiveProceduralTextureProvider implements TextureProvider {
     static DualLinkNodeHashTable field_i;
     static int[] field_o;
     private boolean field_k;
@@ -10,7 +10,7 @@ final class wi extends w implements TextureProvider {
     private int field_l;
     private ResourceArchive field_m;
 
-    wi(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3, boolean param4) {
+    CachedRasterTextureProvider(ResourceArchive param0, ResourceArchive param1, ResourceArchive param2, int param3, boolean param4) {
         super(param1, param0, param2);
         this.field_k = false;
         this.field_l = 50;
@@ -26,8 +26,8 @@ final class wi extends w implements TextureProvider {
     }
 
     public final int[] getTexturePixels(boolean param0, int param1, float param2) {
-        cg var4;
-        cg stackIn_6_0;
+        CachedProceduralTexture var4;
+        CachedProceduralTexture stackIn_6_0;
         Object stackIn_6_1;
         ResourceArchive stackIn_6_2;
         float stackIn_6_3;
@@ -37,7 +37,7 @@ final class wi extends w implements TextureProvider {
         if (!param0) {
           return (int[]) null;
         }
-        var4 = this.d((byte) 97, param1);
+        var4 = this.loadCachedTextureDefinition((byte) 97, param1);
         if (var4 == null) {
           return null;
         }
@@ -48,7 +48,7 @@ final class wi extends w implements TextureProvider {
         stackIn_6_3 = param2;
         if (!this.field_k) {
           stackIn_7_1 = this;
-          if (!this.c(param1, 0).field_d) {
+          if (!this.getTextureMetadata(param1, 0).field_d) {
             stackIn_8_4 = false;
             decompiledFrameRemainder0 = false;
           }
@@ -59,7 +59,7 @@ final class wi extends w implements TextureProvider {
         if (decompiledFrameRemainder0) {
           stackIn_8_4 = true;
         }
-        return ((cg) (Object) stackIn_6_0).a((q) (this), stackIn_6_2, stackIn_6_3, stackIn_8_4);
+        return ((CachedProceduralTexture) (Object) stackIn_6_0).getOrRenderPixels((ProceduralTextureLookup) (this), stackIn_6_2, stackIn_6_3, stackIn_8_4);
     }
 
     final static void a(boolean param0, String param1, String param2, byte param3) {
@@ -75,14 +75,14 @@ final class wi extends w implements TextureProvider {
         }
     }
 
-    private final cg d(byte param0, int param1) {
-        cg var3 = (cg) (this.field_n.a(126, (long)param1));
+    private final CachedProceduralTexture loadCachedTextureDefinition(byte param0, int param1) {
+        CachedProceduralTexture var3 = (CachedProceduralTexture) (this.field_n.a(126, (long)param1));
         if (var3 != null) {
           return var3;
         }
         byte[] var4 = this.field_j.getFile(-54, param1, 0);
         if (var4 != null) {
-          var3 = new cg(new PacketBuffer(var4));
+          var3 = new CachedProceduralTexture(new PacketBuffer(var4));
           this.field_n.a(var3, (long)param1, 83);
           int var5 = -80 / ((param0 + 37) / 48);
           return var3;
@@ -102,7 +102,7 @@ final class wi extends w implements TextureProvider {
         if (param0 != 6) {
           return 96;
         }
-        return this.c(param1, param0 ^ 6).field_b;
+        return this.getTextureMetadata(param1, param0 ^ 6).field_b;
     }
 
     final static boolean a(int param0, int param1, int param2) {
@@ -128,11 +128,11 @@ final class wi extends w implements TextureProvider {
 
     public final boolean isTextureSize64(byte param0, int param1) {
         if (param0 <= 103) {
-          this.d(80, -10);
+          this.loadTextureGraph(80, -10);
           if (this.field_k) {
             return true;
           }
-          if (!this.c(param1, 0).field_d) {
+          if (!this.getTextureMetadata(param1, 0).field_d) {
             return false;
           }
           return true;
@@ -140,7 +140,7 @@ final class wi extends w implements TextureProvider {
         if (this.field_k) {
           return true;
         }
-        if (!this.c(param1, 0).field_d) {
+        if (!this.getTextureMetadata(param1, 0).field_d) {
           return false;
         }
         return true;
@@ -148,15 +148,15 @@ final class wi extends w implements TextureProvider {
 
     public final int getAverageTextureColor(byte param0, int param1) {
         int var3 = -11 % ((param0 - 45) / 57);
-        return 65535 & this.c(param1, 0).field_g;
+        return 65535 & this.getTextureMetadata(param1, 0).field_g;
     }
 
     public final boolean hasTexture(int param0, int param1) {
         if (param0 == -23316) {
-          return !this.c(param1, 0).field_f ? true : false;
+          return !this.getTextureMetadata(param1, 0).field_f ? true : false;
         }
         field_o = (int[]) null;
-        return !this.c(param1, 0).field_f ? true : false;
+        return !this.getTextureMetadata(param1, 0).field_f ? true : false;
     }
 
     final static Class resolveTypeDescriptor(String param0, int param1) throws ClassNotFoundException {
@@ -225,19 +225,19 @@ final class wi extends w implements TextureProvider {
         }
     }
 
-    final ProceduralTextureGraph d(int param0, int param1) {
-        cg var3 = null;
-        cg var3Lifetime1;
+    final ProceduralTextureGraph loadTextureGraph(int param0, int param1) {
+        CachedProceduralTexture var3 = null;
+        CachedProceduralTexture var3Lifetime1;
         if (param1 != -23060) {
           String var4 = (String) null;
-          wi.a(true, (String) null, (String) null, (byte) 43);
-          var3 = this.d((byte) 28, param0);
+          CachedRasterTextureProvider.a(true, (String) null, (String) null, (byte) 43);
+          var3 = this.loadCachedTextureDefinition((byte) 28, param0);
           if (var3 != null) {
             return var3.field_q;
           }
           return null;
         }
-        var3Lifetime1 = this.d((byte) 28, param0);
+        var3Lifetime1 = this.loadCachedTextureDefinition((byte) 28, param0);
         if (var3Lifetime1 != null) {
           return var3Lifetime1.field_q;
         }

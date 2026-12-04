@@ -55,7 +55,7 @@ final class ClamsAnimation extends EventAnimation {
             var3.width > var5 &&
             var6 >= 0 &&
             var6 < var3.height) {
-            discarded$0 = new ColoredTilePulseEffect(this.screen, var5, var6, gma.field_e[var8.field_q].field_a);
+            discarded$0 = new ColoredTilePulseEffect(this.screen, var5, var6, ProceduralTextureMetadata.field_e[var8.field_q].field_a);
           }
         }
         this.field_w.apply(this.screen.field_h, false);
@@ -128,7 +128,7 @@ final class ClamsAnimation extends EventAnimation {
           var9 = 49;
           try {
             for (var10_int = param3; var5_int > var10_int; var10_int++) {
-              var11 = cea.field_h.a(param3 ^ -22834, param1[var10_int]);
+              var11 = WrappedAngleInterpolator.field_h.a(param3 ^ -22834, param1[var10_int]);
               var6[var10_int] = var11.d((byte) 80);
               var9 = (char)(var9 + 1);
               var7[var10_int] = (char)var9;
