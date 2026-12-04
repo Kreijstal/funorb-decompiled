@@ -6,7 +6,7 @@ final class DungeonFrameDrawing {
     static String[] field_a;
     static MultiStateSpriteButton field_b;
 
-    final static void a(int param0, String param1) {
+    final static void printClientError(int param0, String param1) {
         System.out.println("Error: " + WeightedLruCache.replaceLiteralText(param1, "%0a", "\n", true));
         if (param0 != 11580) {
           field_c = (RgbSprite[]) null;
@@ -187,7 +187,7 @@ final class DungeonFrameDrawing {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setClientOverlayStage(int param0, int param1) {
         if (param0 <= 2) {
           return;
         }

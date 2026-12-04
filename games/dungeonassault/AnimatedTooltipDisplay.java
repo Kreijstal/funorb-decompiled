@@ -72,7 +72,7 @@ final class AnimatedTooltipDisplay {
         field_w = null;
     }
 
-    private final void a(int param0) {
+    private final void drawCurrentTooltipFrame(int param0) {
         if (param0 != 384) {
           RgbSprite var3 = (RgbSprite) null;
           this.displayCenteredTooltipSprite(33, false, (RgbSprite) null);
@@ -275,14 +275,14 @@ final class AnimatedTooltipDisplay {
             if (fieldTemp$4 >= 0) {
               this.field_l = this.field_l - 1;
               if (this.field_p == 16) {
-                this.a(384);
+                this.drawCurrentTooltipFrame(384);
               }
             } else {
               if (this.field_g != this.field_u) {
                 fieldTemp$5 = this.field_s - 1;
                 this.field_s = this.field_s - 1;
                 if (fieldTemp$5 <= 0) {
-                  this.a(384);
+                  this.drawCurrentTooltipFrame(384);
                 }
               }
             }

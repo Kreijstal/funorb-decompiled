@@ -19,7 +19,7 @@ final class MembershipStartupResources {
         field_c = null;
     }
 
-    final static void a(byte param0, java.applet.Applet param1) {
+    final static void initializeMembershipStartupResources(byte param0, java.applet.Applet param1) {
         try {
           IntrusiveNode.field_c = StartupRenderingSupport.loadAlphaMaskFontByName(DungeonRoomDefinitions.field_c, 200, "", "roman20", StripedProgressWidget.field_I);
           ChatMessage.field_b = StartupRenderingSupport.loadAlphaMaskFontByName(DungeonRoomDefinitions.field_c, 200, "", "roman12", StripedProgressWidget.field_I);
@@ -33,13 +33,13 @@ final class MembershipStartupResources {
         }
     }
 
-    final static boolean b(int param0) {
+    final static boolean scheduleLoginRetry(int param0) {
         if (param0 == 15000) {
           EditableTextField.field_P = true;
           EmailValidationError.field_a = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456) + 15000L;
           return 11 == AccountNameAvailabilityValidator.field_n ? true : false;
         }
-        MembershipStartupResources.b(126);
+        MembershipStartupResources.scheduleLoginRetry(126);
         EditableTextField.field_P = true;
         EmailValidationError.field_a = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456) + 15000L;
         return 11 == AccountNameAvailabilityValidator.field_n ? true : false;

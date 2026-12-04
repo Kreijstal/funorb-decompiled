@@ -157,7 +157,7 @@ final class ClientWidgetTheme {
           }
           var5[4] = (RgbSprite) ((Object) var19);
           var4.createStateStyle(4, (byte) -115).setDrawBaseBeforeOverrides((byte) -110, true).setFrameSprites(var5, true);
-          var4.createStateStyle(5, (byte) -86).setFrameSprites(RaiderSelectionWidget.a(0, 65793, (byte) 123, 0, 0), true).setDrawBaseBeforeOverrides((byte) -116, true).setTextColor(-7695, -1);
+          var4.createStateStyle(5, (byte) -86).setFrameSprites(RaiderSelectionWidget.buildSinglePixelFrameSprites(0, 65793, (byte) 123, 0, 0), true).setDrawBaseBeforeOverrides((byte) -116, true).setTextColor(-7695, -1);
           this.field_o = (WidgetRenderer) ((Object) var4);
           var7 = new StateStyledWidget(var4, true);
           var7.field_f = 0;

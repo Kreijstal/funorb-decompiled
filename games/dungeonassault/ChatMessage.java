@@ -31,7 +31,7 @@ final class ChatMessage {
         return RasterProjectionViewport.field_f[param0 & 2047];
     }
 
-    final int b(byte param0) {
+    final int getChatMessageDisplayPriority(byte param0) {
         if (this.field_k) {
           return 2;
         }
@@ -49,7 +49,7 @@ final class ChatMessage {
         if (param0 >= 94) {
           return 0;
         }
-        this.b((byte) -110);
+        this.getChatMessageDisplayPriority((byte) -110);
         return 0;
     }
 

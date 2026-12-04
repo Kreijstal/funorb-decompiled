@@ -143,7 +143,7 @@ final class BoundedRandomAccessFile {
         if (param1 != -1) {
           GlowingOrbAnimation.field_f[param1].renderScreen(param2);
         } else {
-          DualLinkHashTable.a(param2, 1);
+          DualLinkHashTable.updateCurrentRaidView(param2, 1);
         }
     }
 

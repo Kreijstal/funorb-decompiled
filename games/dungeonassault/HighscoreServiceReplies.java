@@ -189,7 +189,7 @@ final class HighscoreServiceReplies {
             AsyncUrlDownload.a(-96);
             return;
           }
-          LogoMeshMaterial.reportClientError((Throwable) null, 1, "HS1: " + ResizableModalDialog.l(192));
+          LogoMeshMaterial.reportClientError((Throwable) null, 1, "HS1: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
           AsyncUrlDownload.a(-33);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

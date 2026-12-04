@@ -192,7 +192,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             ReflectionCheckRequest.openAppletRelativeUrl("tochangedisplayname.ws", DebouncedFieldValidator.getActiveApplet(true), (byte) 96);
             return;
           }
-          DungeonFrameDrawing.a(param1 ^ 60, 3);
+          DungeonFrameDrawing.setClientOverlayStage(param1 ^ 60, 3);
           this.closeDialog((byte) 123);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

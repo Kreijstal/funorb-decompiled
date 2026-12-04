@@ -128,7 +128,7 @@ final class ClientSocialListSupport {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void clearSharedFrameReferences(boolean param0) {
         ArchiveNetworkClient.field_e = null;
         AccountCreationFlow.field_a = null;
         if (param0) {
@@ -241,7 +241,7 @@ final class ClientSocialListSupport {
 
     final static void sendRaidTargetSearchQuery(int param0) {
         int var1 = 0;
-        if (ScrollableWidgetContainer.c(true)) {
+        if (ScrollableWidgetContainer.isOfflineMode(true)) {
           return;
         }
         if (!DialControlRenderer.field_c) {
@@ -257,7 +257,7 @@ final class ClientSocialListSupport {
           DungeonRoomType.field_B.backpatchByteLength(DungeonRoomType.field_B.position - var1, -1);
         }
         if (param0 != -17573) {
-          ClientSocialListSupport.a(false);
+          ClientSocialListSupport.clearSharedFrameReferences(false);
         }
     }
 

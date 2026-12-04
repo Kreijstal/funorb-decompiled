@@ -254,7 +254,7 @@ final class RaiderTypeImageButton extends DungeonImageButton {
         RuntimeException decompiledCaughtException = null;
         try {
           var6_int = 106 % ((-21 - param1) / 43);
-          stackIn_1_0 = GuestPlayConfirmationForm.truncateTextWithEllipsis(param5, param0, StateStyledWidget.a(param4, (byte) -109, param3, param2), 0);
+          stackIn_1_0 = GuestPlayConfirmationForm.truncateTextWithEllipsis(param5, param0, StateStyledWidget.formatColoredPlayerTitle(param4, (byte) -109, param3, param2), 0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -15,7 +15,7 @@ final class AchievementIconEntry extends IntrusiveNode {
     static RgbSprite field_q;
     static int field_s;
 
-    final static void a(int param0, int param1, boolean param2, int param3) {
+    final static void applyMenuChoiceAction(int param0, int param1, boolean param2, int param3) {
         int stackIn_34_0 = 0;
         int stackIn_67_0 = 0;
         boolean stackIn_75_0 = false;
@@ -104,7 +104,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                             } else {
                                               if (var4 == 22) {
                                                 if (AchievementSubmission.field_o[0] <= DungeonProfileState.field_d.field_m) {
-                                                  KeyboardEventState.a(1);
+                                                  KeyboardEventState.showMasteryOrbOverview(1);
                                                 }
                                               } else {
                                                 if (var4 != 23) {
@@ -116,12 +116,12 @@ final class AchievementIconEntry extends IntrusiveNode {
                                                     }
                                                   }
                                                 } else {
-                                                  MouseInput.b(-1);
+                                                  MouseInput.showDungeonTitleOverview(-1);
                                                 }
                                               }
                                             }
                                           } else {
-                                            if (!ScrollableWidgetContainer.c(true)) {
+                                            if (!ScrollableWidgetContainer.isOfflineMode(true)) {
                                               stackIn_67_0 = (!FixedPointVector3.a(false)) ? 0 : 12;
                                               DungeonImageButton.switchDungeonScreen(stackIn_67_0, 0, -3, false);
                                             } else {
@@ -180,7 +180,7 @@ final class AchievementIconEntry extends IntrusiveNode {
         field_t = null;
     }
 
-    final static void a(int param0) {
+    final static void clearRenownRankingRows(int param0) {
         int var1_int = 0;
         int var2 = DungeonAssault.field_K;
         try {

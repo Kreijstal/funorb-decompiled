@@ -16,14 +16,14 @@ final class DungeonConstructionBudget {
         field_b = null;
     }
 
-    final static void b(byte param0) {
+    final static void clearTransientWidgetQueue(byte param0) {
         if (param0 >= -87) {
           field_b = (RgbSprite) null;
         }
         WeightedLruCache.processWidgetPointerInput(StableScreenAssets.field_h, true);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void recolorGreenDominantPixels(int param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;

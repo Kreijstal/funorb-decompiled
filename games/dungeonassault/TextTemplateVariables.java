@@ -118,7 +118,7 @@ final class TextTemplateVariables {
         return DualLinkDeque.field_b;
     }
 
-    final static void a(int[][] param0, int param1, int param2, byte param3) {
+    final static void drawClientMenuOverlay(int[][] param0, int param1, int param2, byte param3) {
         int var19 = 0;
         DungeonAssaultScreen discarded$0 = null;
         int[] var4 = null;

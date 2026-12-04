@@ -68,7 +68,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     }
 
     final static void a(int param0, byte param1) {
-        if (!ScrollableWidgetContainer.c(true)) {
+        if (!ScrollableWidgetContainer.isOfflineMode(true)) {
           if (!(param0 > DungeonProfileState.field_d.field_K)) {
             return;
           }

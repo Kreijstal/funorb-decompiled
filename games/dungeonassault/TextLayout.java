@@ -234,7 +234,7 @@ abstract class TextLayout {
           TextLayout.showLoginAfterConnectionReset(116);
         }
         if (AccountNameAvailabilityValidator.field_n == 10 ||
-          !SecondaryNodeDeque.a(false)) {
+          !SecondaryNodeDeque.isStartupDisplayAllowed(false)) {
           IntroSlideshow.a((byte) -86);
           AccountNameAvailabilityValidator.field_n = 11;
         }

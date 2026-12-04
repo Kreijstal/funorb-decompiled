@@ -15,11 +15,11 @@ final class MusicPatch extends IntrusiveNode {
     static String field_t;
     byte[] field_o;
 
-    final static boolean d(int param0) {
+    final static boolean scheduleReconnectTimeout(int param0) {
         if (param0 != 0) {
           field_l = (BinaryBitmapFont) null;
         }
-        return MembershipStartupResources.b(15000);
+        return MembershipStartupResources.scheduleLoginRetry(15000);
     }
 
     final boolean prepareSamples(byte param0, SoundCache param1, int[] param2, byte[] param3) {

@@ -7,7 +7,7 @@ final class RaiderTypeDefinitions {
     static String field_d;
     static SoundEffect[] field_c;
 
-    final static void a(int param0, byte param1) {
+    final static void writeBinaryServiceLookupPacket(int param0, byte param1) {
         CipherPacketBuffer var2 = DungeonRoomType.field_B;
         var2.writeCipheredByte((byte) -88, param0);
         if (param1 > 66) {

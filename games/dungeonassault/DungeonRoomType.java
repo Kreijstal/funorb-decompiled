@@ -62,7 +62,7 @@ final class DungeonRoomType {
     final static void requestNamedRaidTarget(String param0, int param1) {
         int var2_int = 0;
         try {
-          if (ScrollableWidgetContainer.c(true)) {
+          if (ScrollableWidgetContainer.isOfflineMode(true)) {
             String var3 = (String) null;
             throw new RuntimeException((String) null);
           }

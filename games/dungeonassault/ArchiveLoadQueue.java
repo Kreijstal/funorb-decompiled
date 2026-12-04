@@ -110,10 +110,10 @@ final class ArchiveLoadQueue {
     final static void a(int param0) {
         if (param0 != -1) {
           ArchiveLoadQueue.pollAccountDialogAction(true);
-          DungeonFrameDrawing.a(66, 17);
+          DungeonFrameDrawing.setClientOverlayStage(66, 17);
           return;
         }
-        DungeonFrameDrawing.a(66, 17);
+        DungeonFrameDrawing.setClientOverlayStage(66, 17);
     }
 
     final static RgbSprite[] projectIsometricSpriteFrames(RgbSprite[] param0, int param1) {
@@ -174,7 +174,7 @@ final class ArchiveLoadQueue {
           }
           if (DisplayMode.field_f != -1) {
             var1_int = DisplayMode.field_f;
-            DungeonFrameDrawing.a(16, -1);
+            DungeonFrameDrawing.setClientOverlayStage(16, -1);
             stackIn_10_0 = var1_int;
             return stackIn_10_0;
           }

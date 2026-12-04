@@ -7,7 +7,7 @@ final class KeyboardEventState {
     static String[] field_b;
     static String[] field_d;
 
-    final static void a(int param0) {
+    final static void showMasteryOrbOverview(int param0) {
         if (param0 != 1) {
           KeyboardEventState.resetStaticState((byte) 39);
         }

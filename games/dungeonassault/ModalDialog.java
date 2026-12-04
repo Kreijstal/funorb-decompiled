@@ -87,7 +87,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    final static IndexedSprite a(int param0) {
+    final static IndexedSprite createRightArrowCursorSprite(int param0) {
         int var2 = 0;
         int var3 = DungeonAssault.field_K;
         int var2Lifetime1;
@@ -148,7 +148,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     boolean snapDialogAnimation(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 462) {
-          ModalDialog.a(-12);
+          ModalDialog.createRightArrowCursorSprite(-12);
         }
         this.field_U = this.getTargetAlpha(98);
         stackIn_6_0 = (this.field_U == 0) && (!this.field_T);

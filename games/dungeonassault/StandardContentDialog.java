@@ -32,11 +32,11 @@ final class StandardContentDialog extends ContentTransitionDialog {
           PackedBitSet.field_c = null;
           LinearSliderRenderer.field_e = null;
           if (!DungeonViewSettings.field_Lb) {
-            AccountNameAvailabilityValidator.e(108);
-            IntHashTable.c(8);
+            AccountNameAvailabilityValidator.prepareIsometricDungeonBackdrop(108);
+            IntHashTable.prepareIsometricDungeonShadow(8);
           } else {
-            RaidRankingsQueue.b(-107);
-            MusicPatchEnvelope.a(param0 ^ -98);
+            RaidRankingsQueue.prepareSquareDungeonBackdrop(-107);
+            MusicPatchEnvelope.prepareOrthographicDungeonShadow(param0 ^ -98);
           }
           LogoMeshDecoder.refreshDungeonRoomSprites(16);
         } catch (RuntimeException runtimeException) {

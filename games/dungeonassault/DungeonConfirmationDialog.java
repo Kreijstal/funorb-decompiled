@@ -89,7 +89,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
             return;
           }
           if (var2 != 2) {
-            LogoMeshMaterial.reportClientError((Throwable) null, 1, "A1: " + ResizableModalDialog.l(192));
+            LogoMeshMaterial.reportClientError((Throwable) null, 1, "A1: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
             AsyncUrlDownload.a(-16);
             return;
           }

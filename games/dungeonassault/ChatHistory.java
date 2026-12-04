@@ -35,17 +35,17 @@ final class ChatHistory {
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < IntroSequenceScreen.field_x; var2_intLifetime1++) {
             if (param0.field_n == ChatMessageBuffer.field_a[var2_intLifetime1].field_n) {
-              dupTemp$3 = ChatMessageBuffer.field_a[var2_intLifetime1].b((byte) 115);
+              dupTemp$3 = ChatMessageBuffer.field_a[var2_intLifetime1].getChatMessageDisplayPriority((byte) 115);
               ButtonSelectionGroup.field_j[dupTemp$3] = ButtonSelectionGroup.field_j[dupTemp$3] + 1;
             }
           }
-          dupTemp$0 = param0.b((byte) 107);
+          dupTemp$0 = param0.getChatMessageDisplayPriority((byte) 107);
           ButtonSelectionGroup.field_j[dupTemp$0] = ButtonSelectionGroup.field_j[dupTemp$0] + 1;
           var2_intLifetime2 = 0;
           for (var3 = 0; var3 < IntroSequenceScreen.field_x; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (ChatMessageBuffer.field_a[var3].field_n == param0.field_n) {
-              var4 = ChatMessageBuffer.field_a[var3].b((byte) 104);
+              var4 = ChatMessageBuffer.field_a[var3].getChatMessageDisplayPriority((byte) 104);
               if (ButtonSelectionGroup.field_j[var4] > DiskArchiveRequest.field_H) {
                 ButtonSelectionGroup.field_j[var4] = ButtonSelectionGroup.field_j[var4] - 1;
                 decompiledFrameRemainder0 = false;

@@ -16,7 +16,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private InteractiveWidget field_N;
     private RichTextWidget field_Q;
 
-    final static boolean i(byte param0) {
+    final static boolean hasHostedStatusButtonFlag(byte param0) {
         if (param0 > -107) {
           field_P = (int[]) null;
         }
@@ -148,7 +148,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static void a(int param0, PacketBuffer param1, int param2, int param3, int param4) {
+    final static void writeClientVersionHeader(int param0, PacketBuffer param1, int param2, int param3, int param4) {
         String var6 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -162,7 +162,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           param1.writeShort(param0, -95);
           if (param3 <= 4) {
             var6 = (String) null;
-            AccountRegistrationPanel.a(62, (String) null);
+            AccountRegistrationPanel.handleCountryListDownload(62, (String) null);
             param1.writeByte(6, param4);
           } else {
             param1.writeByte(6, param4);
@@ -342,11 +342,11 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         return AccountCreationFlow.beginAccountCreation(this.field_K.field_w, this.field_T.field_E, true, this.field_R.field_w, this, var2, this.field_O.field_w);
     }
 
-    final static void a(int param0, String param1) {
+    final static void handleCountryListDownload(int param0, String param1) {
         try {
           if (param0 != 15) {
             PacketBuffer var3 = (PacketBuffer) null;
-            AccountRegistrationPanel.a(65, (PacketBuffer) null, -49, -86, -120);
+            AccountRegistrationPanel.writeClientVersionHeader(65, (PacketBuffer) null, -49, -86, -120);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "rg.T(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -356,7 +356,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     private final String getLinkOpenMarkup(byte param0) {
         if (param0 > -17) {
           PacketBuffer var3 = (PacketBuffer) null;
-          AccountRegistrationPanel.a(76, (PacketBuffer) null, -91, 62, -13);
+          AccountRegistrationPanel.writeClientVersionHeader(76, (PacketBuffer) null, -91, 62, -13);
         }
         return "<u=2164A2><col=2164A2>";
     }
@@ -378,7 +378,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    final static void i(int param0) {
+    final static void extractRoomSpriteAnchorMarkers(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;

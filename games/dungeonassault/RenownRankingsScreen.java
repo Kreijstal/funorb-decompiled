@@ -143,7 +143,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           WidgetTransitionPhase.field_d = new RenownRankingEntry[10];
         }
         DropTargetWidgetContainer.field_G = false;
-        if (ScrollableWidgetContainer.c(true)) {
+        if (ScrollableWidgetContainer.isOfflineMode(true)) {
           DraggableWidgetContainer.requestDefaultRaidTargetRankings((byte) 100);
         } else {
           AccountNameResponses.requestDragonSearch(CrossfadingMidiPcmStream.field_u, -113);
@@ -152,7 +152,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         this.field_w = new FlickeringFlameEffect(580, 394, 80, 160, 255, 197376, 240);
         this.createRankingScreenControls((byte) -111);
         this.setRankingScrollOffset((byte) -124, 0);
-        if (!ScrollableWidgetContainer.c(true)) {
+        if (!ScrollableWidgetContainer.isOfflineMode(true)) {
           DungeonRoomDefinitions.setClientOverlayMode(23, 11);
         } else {
           DungeonRoomDefinitions.setClientOverlayMode(22, 11);
@@ -216,7 +216,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           var7_int = this.getRankingIndicatorCount(param3, (byte) -98);
           var8 = var7_int == 0 ? 0 : 10 + var7_int * 5;
           param4 = param4 - var8;
-          var9 = GameRequestBuffers.a(ChatMessage.field_b, param3.field_j, param4, param3.field_g, 115);
+          var9 = GameRequestBuffers.formatPlayerTitleToWidth(ChatMessage.field_b, param3.field_j, param4, param3.field_g, 115);
           var10 = ChatMessage.field_b.stringWidth(var9);
           param1 = param1 - ((var10 >> 1) + 5);
           for (var11 = 0; var11 < var7_int; var11++) {
@@ -251,7 +251,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         WeightedCacheEntry.field_w = ValidationStatusWidget.a(580 - ClientSocialListSupport.field_i.field_y, (-ClientSocialListSupport.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -52, GuestPlayConfirmationForm.field_Y);
         PasswordFieldRenderer.field_y = ValidationStatusWidget.a(60, (-ClientSocialListSupport.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -61, Raider.field_l.toUpperCase());
         WeightedCacheEntry.field_w.field_w = false;
-        PasswordFieldRenderer.field_y.field_w = !ScrollableWidgetContainer.c(true) ? true : false;
+        PasswordFieldRenderer.field_y.field_w = !ScrollableWidgetContainer.isOfflineMode(true) ? true : false;
         int var2 = DeferredGamePacket.field_o - 10;
         if (var2 < 0) {
           var2 = 0;
@@ -561,7 +561,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         var4 = DungeonProfileState.field_d.field_N / 40;
         var6 = 16777215;
         if (var2 != null) {
-          var7 = FullscreenFocusCanvas.a(0, (byte) -127, DungeonProfileState.field_d.field_N, ((RenownRankingEntry) (var2)).field_a);
+          var7 = FullscreenFocusCanvas.calculateRaidRatingAdjustment(0, (byte) -127, DungeonProfileState.field_d.field_N, ((RenownRankingEntry) (var2)).field_a);
           if (((RenownRankingEntry) (var2)).field_h > 0) {
             if (!(var7 > 0.0)) {
               var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{DungeonRoomDefinitions.formatSignedTenths(((RenownRankingEntry) (var2)).field_h, (byte) -114)}, DungeonMusicAndMenuResources.field_c, 30496);
@@ -812,11 +812,11 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         } else {
           if (DefaultTextWidgetRenderer.field_s != WeightedCacheEntry.field_w) {
             if (PasswordFieldRenderer.field_y == DefaultTextWidgetRenderer.field_s &&
-              !ScrollableWidgetContainer.c(true)) {
+              !ScrollableWidgetContainer.isOfflineMode(true)) {
               this.field_b = (DungeonModalDialog) ((Object) new FindDragonDialog(CrossfadingMidiPcmStream.field_u.toLowerCase()));
             }
           } else {
-            if (ScrollableWidgetContainer.c(true)) {
+            if (ScrollableWidgetContainer.isOfflineMode(true)) {
               var5 = (String) null;
               throw new RuntimeException((String) null);
             }

@@ -19,7 +19,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(int param0, RgbSprite param1, int param2, int param3, int param4, int param5) {
+    final static void drawStatIconAndValue(int param0, RgbSprite param1, int param2, int param3, int param4, int param5) {
         try {
           int var6_int = -14 / ((param2 + 15) / 36);
           param1.draw(param0, param5);

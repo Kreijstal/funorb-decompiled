@@ -13,7 +13,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     static String[] field_h;
     static String field_d;
 
-    final static double a(int param0, byte param1, int param2, int param3) {
+    final static double calculateRaidRatingAdjustment(int param0, byte param1, int param2, int param3) {
         double var4 = -((double)param3 / (double)param2) + 0.75;
         int var6 = 81 / ((param1 + 86) / 40);
         if (0.0 > var4) {

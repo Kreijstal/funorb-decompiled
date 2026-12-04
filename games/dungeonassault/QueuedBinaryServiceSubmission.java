@@ -17,7 +17,7 @@ final class QueuedBinaryServiceSubmission extends IntrusiveNode {
 
     final static void a(int param0) {
         int var1 = 95 % ((param0 - 38) / 34);
-        DungeonFrameDrawing.a(97, 4);
+        DungeonFrameDrawing.setClientOverlayStage(97, 4);
     }
 
     final static int bitLength(int param0, int param1) {

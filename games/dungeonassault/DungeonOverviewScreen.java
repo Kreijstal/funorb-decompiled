@@ -9,7 +9,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
     private FlickeringFlameEffect field_t;
     static BinaryBitmapFont field_v;
 
-    private final void b(int param0) {
+    private final void drawProfileTitleSelection(int param0) {
         int var2;
         int var3;
         String var4;
@@ -180,7 +180,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (!SocialListConnectionState.isSpecialMenuOption(97, var4)) {
           var9 += 4;
         }
-        var11 = ClientSecureRandomState.a(15204376, var4) ? 1 : 0;
+        var11 = ClientSecureRandomState.isDungeonOverviewActionEnabled(15204376, var4) ? 1 : 0;
         if (!param0) {
           if (var11 != 0) {
             var12 = MasteryOrbTheme.field_c;
@@ -369,7 +369,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           this.processOverviewPointerInput((byte) -57);
         }
         var6 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 110, param1);
-        var7 = ImageProducerRasterBuffer.a(param1, 3, -114);
+        var7 = ImageProducerRasterBuffer.getMenuOptionWidth(param1, 3, -114);
         if (SocialListConnectionState.isSpecialMenuOption(76, var3)) {
           SoftwareRasterizer.drawRectangleOutline(-4 + var4, -6 + var6, 8 + var5 - var4, var7 + 8, 0);
           DungeonOverviewScreen.blendFilledRectangleWithStoredAlpha(var4, var6 - 2, var5 - var4, var7, 8421504, 128, 128);
@@ -449,7 +449,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         DungeonGridAndButtonResources.field_d = new ButtonSelectionGroup(true);
         SpriteAnimation.field_o = new ScrollableWidgetContainer(90, var2 + 7, 250, -var2 + 328);
         this.field_p.addFirst(SpriteAnimation.field_o, false);
-        var16 = this.a(var3, -1, -111, true);
+        var16 = this.createPlayerTitleOptionButton(var3, -1, -111, true);
         var3 = var3 + (var16.field_x + 3);
         var5_int = 0;
         boolean decompiledNaturalLoopExit1 = false;
@@ -458,14 +458,14 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           var11 = (int[]) null;
           stackIn_5_0 = (!DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var6_int, DungeonProfileState.field_d, true)) ? 0 : 1;
           var7 = stackIn_5_0;
-          var17 = this.a(var3, var6_int, 32, var7 != 0);
+          var17 = this.createPlayerTitleOptionButton(var3, var6_int, 32, var7 != 0);
           var3 = var3 + (3 + var17.field_x);
           stackOut_5_0 = RichTextWidget.getIndexedMenuChoiceText(126, var6_int).equals(RichTextWidget.getIndexedMenuChoiceText(123, var6_int + DungeonWidget.field_l));
           stackIn_10_0 = stackOut_5_0 ? 1 : 0;
           stackIn_6_0 = stackOut_5_0;
           if (var10 == 0) {
             if (!stackIn_6_0) {
-              var18 = this.a(var3, DungeonWidget.field_l + var6_int, -7, var7 != 0);
+              var18 = this.createPlayerTitleOptionButton(var3, DungeonWidget.field_l + var6_int, -7, var7 != 0);
               var3 = var3 + (3 + var18.field_x);
             }
             var5_int++;
@@ -486,7 +486,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             var12 = (int[]) null;
             stackIn_16_0 = (!DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var6_intLifetime1, DungeonProfileState.field_d, true)) ? 0 : 1;
             var7Lifetime1 = stackIn_16_0;
-            var19 = this.a(var3, var6_intLifetime1, 2, var7Lifetime1 != 0);
+            var19 = this.createPlayerTitleOptionButton(var3, var6_intLifetime1, 2, var7Lifetime1 != 0);
             var3 = var3 + (var19.field_x + 3);
             stackOut_16_0 = RichTextWidget.getIndexedMenuChoiceText(117, var6_intLifetime1).equals(RichTextWidget.getIndexedMenuChoiceText(122, DungeonWidget.field_l + var6_intLifetime1));
             stackIn_24_0 = stackOut_16_0 ? 1 : 0;
@@ -495,7 +495,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
               break scanLoop1;
             }
             if (!stackIn_17_0) {
-              var20 = this.a(var3, var6_intLifetime1 + DungeonWidget.field_l, 99, var7Lifetime1 != 0);
+              var20 = this.createPlayerTitleOptionButton(var3, var6_intLifetime1 + DungeonWidget.field_l, 99, var7Lifetime1 != 0);
               var3 = var3 + (3 + var20.field_x);
             }
             if (var7Lifetime1 != 0) {
@@ -513,7 +513,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             var13 = (int[]) null;
             stackIn_29_0 = (!DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var6_intLifetime2, DungeonProfileState.field_d, true)) ? 0 : 1;
             var7Lifetime2 = stackIn_29_0;
-            var21 = this.a(var3, var6_intLifetime2, -117, var7Lifetime2 != 0);
+            var21 = this.createPlayerTitleOptionButton(var3, var6_intLifetime2, -117, var7Lifetime2 != 0);
             var3 = var3 + (var21.field_x + 3);
             stackOut_29_0 = RichTextWidget.getIndexedMenuChoiceText(120, var6_intLifetime2).equals(RichTextWidget.getIndexedMenuChoiceText(120, var6_intLifetime2 + DungeonWidget.field_l));
             stackIn_36_0 = stackOut_29_0 ? 1 : 0;
@@ -522,7 +522,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
               break scanLoop2;
             }
             if (!stackIn_30_0) {
-              var22 = this.a(var3, DungeonWidget.field_l + var6_intLifetime2, 47, var7Lifetime2 != 0);
+              var22 = this.createPlayerTitleOptionButton(var3, DungeonWidget.field_l + var6_intLifetime2, 47, var7Lifetime2 != 0);
               var3 = var3 + (var22.field_x + 3);
             }
             if (var7Lifetime2 != 0) {
@@ -540,7 +540,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             var14 = (int[]) null;
             stackIn_41_0 = (!DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var6_intLifetime3, DungeonProfileState.field_d, true)) ? 0 : 1;
             var7Lifetime3 = stackIn_41_0;
-            var23 = this.a(var3, var6_intLifetime3, -112, var7Lifetime3 != 0);
+            var23 = this.createPlayerTitleOptionButton(var3, var6_intLifetime3, -112, var7Lifetime3 != 0);
             var3 = var3 + (var23.field_x + 3);
             stackOut_41_0 = RichTextWidget.getIndexedMenuChoiceText(120, var6_intLifetime3).equals(RichTextWidget.getIndexedMenuChoiceText(119, DungeonWidget.field_l + var6_intLifetime3));
             stackIn_49_0 = stackOut_41_0 ? 1 : 0;
@@ -549,7 +549,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
               break scanLoop3;
             }
             if (!stackIn_42_0) {
-              var24 = this.a(var3, var6_intLifetime3 + DungeonWidget.field_l, 18, var7Lifetime3 != 0);
+              var24 = this.createPlayerTitleOptionButton(var3, var6_intLifetime3 + DungeonWidget.field_l, 18, var7Lifetime3 != 0);
               var3 = var3 + (var24.field_x + 3);
             }
             if (var7Lifetime3 != 0) {
@@ -567,11 +567,11 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           var15 = (int[]) null;
           stackIn_54_0 = (!DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var6_intLifetime4, DungeonProfileState.field_d, true)) ? 0 : 1;
           var7Lifetime4 = stackIn_54_0;
-          var25 = this.a(var3, var6_intLifetime4, -121, var7Lifetime4 != 0);
+          var25 = this.createPlayerTitleOptionButton(var3, var6_intLifetime4, -121, var7Lifetime4 != 0);
           var3 = var3 + (3 + var25.field_x);
           if (var10 == 0) {
             if (!RichTextWidget.getIndexedMenuChoiceText(122, var6_intLifetime4).equals(RichTextWidget.getIndexedMenuChoiceText(121, DungeonWidget.field_l + var6_intLifetime4))) {
-              var26 = this.a(var3, DungeonWidget.field_l + var6_intLifetime4, -111, var7Lifetime4 != 0);
+              var26 = this.createPlayerTitleOptionButton(var3, DungeonWidget.field_l + var6_intLifetime4, -111, var7Lifetime4 != 0);
               var3 = var3 + (3 + var26.field_x);
             }
             var5_intLifetime3++;
@@ -660,7 +660,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void a(int param0) {
+    private final void drawDungeonProfileStats(int param0) {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
@@ -777,7 +777,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
               break;
             }
             if (var15Lifetime1 == -1L) {
-              this.b(-121);
+              this.drawProfileTitleSelection(-121);
               decompiledFrameCompleted1 = false;
               break;
             }
@@ -786,14 +786,14 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             var4 = var4 + MusicPatch.field_l.field_H;
             if (var4 > 350 &&
               var18 == 0) {
-              this.b(-121);
+              this.drawProfileTitleSelection(-121);
               decompiledFrameCompleted0 = false;
               break;
             }
             var14Lifetime1++;
           }
           if (decompiledNaturalLoopExit0) {
-            this.b(-121);
+            this.drawProfileTitleSelection(-121);
             decompiledFrameCompleted3 = false;
           }
         }
@@ -801,7 +801,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           (decompiledFrameCompleted2) &&
           (decompiledFrameCompleted1) &&
           (decompiledFrameCompleted0)) {
-          this.b(-121);
+          this.drawProfileTitleSelection(-121);
         }
 
     }
@@ -842,11 +842,11 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         }
         this.field_r = new FlickeringFlameEffect(58, 394, 80, 160, 255, 197376, 240);
         this.field_t = new FlickeringFlameEffect(580, 394, 80, 160, 255, 197376, 240);
-        MouseInput.b(-1);
+        MouseInput.showDungeonTitleOverview(-1);
         return;
     }
 
-    private final DungeonImageButton a(int param0, int param1, int param2, boolean param3) {
+    private final DungeonImageButton createPlayerTitleOptionButton(int param0, int param1, int param2, boolean param3) {
         int stackIn_3_0 = 0;
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
@@ -917,7 +917,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var2 = 0;
         boolean decompiledNaturalLoopExit1 = false;
         while (!(decompiledNaturalLoopExit1 = (!(this.field_w.field_i > var2)))) {
-          stackOut_2_0 = GouraudTriangleDrawing.a(3, 3, var2);
+          stackOut_2_0 = GouraudTriangleDrawing.isMenuOptionUnlocked(3, 3, var2);
           stackIn_8_0 = stackOut_2_0 ? 1 : 0;
           stackIn_3_0 = stackOut_2_0;
           if (var7 == 0) {
@@ -966,7 +966,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var6 = 0;
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (!(this.field_w.field_i > var6)))) {
-          stackIn_27_0 = GouraudTriangleDrawing.a(3, 3, var6);
+          stackIn_27_0 = GouraudTriangleDrawing.isMenuOptionUnlocked(3, 3, var6);
           if (var7 == 0) {
             if (stackIn_27_0) {
               stackIn_24_1 = (this.field_w.field_b == var6);
@@ -983,10 +983,10 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (stackIn_27_0) {
           this.drawMasteryOrbDetails(true);
           if (var7 != 0) {
-            this.a(197376);
+            this.drawDungeonProfileStats(197376);
           }
         } else {
-          this.a(197376);
+          this.drawDungeonProfileStats(197376);
         }
         var5Lifetime1 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (var5Lifetime1 != null) {
@@ -1077,8 +1077,8 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           field_u = (String) null;
         }
         if (this.field_w.isActivationRequested(97) &&
-          GouraudTriangleDrawing.a(3, 3, param0) && ClientSecureRandomState.a(param1 ^ -15204377, var4)) {
-          AchievementIconEntry.a(var4, param0, param2, -64);
+          GouraudTriangleDrawing.isMenuOptionUnlocked(3, 3, param0) && ClientSecureRandomState.isDungeonOverviewActionEnabled(param1 ^ -15204377, var4)) {
+          AchievementIconEntry.applyMenuChoiceAction(var4, param0, param2, -64);
         }
     }
 
@@ -1121,7 +1121,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             return -1;
           }
           var5 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 95, var4);
-          stackIn_7_0 = GouraudTriangleDrawing.a(3, 3, var4);
+          stackIn_7_0 = GouraudTriangleDrawing.isMenuOptionUnlocked(3, 3, var4);
           if (var6 != 0) {
             return stackIn_7_0 ? 1 : 0;
           }
@@ -1129,7 +1129,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             param1 >= RichTextWidget.getMenuOptionLeft(var4, 3, false) &&
             RaidPartySelectionState.getMenuChoiceWidth(var4, param2 ^ -265, 3) > param1 &&
             param0 >= var5 &&
-            param0 < var5 + ImageProducerRasterBuffer.a(var4, 3, -100)) {
+            param0 < var5 + ImageProducerRasterBuffer.getMenuOptionWidth(var4, 3, -100)) {
             return var4;
           }
           var4++;

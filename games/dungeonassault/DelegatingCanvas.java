@@ -98,7 +98,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(byte param0) {
+    final static void checkLoginNoticeGuard(byte param0) {
         if (param0 != -105) {
           field_g = (String) (field_e[6]);
         }

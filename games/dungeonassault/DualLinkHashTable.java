@@ -31,7 +31,7 @@ final class DualLinkHashTable {
         return null;
     }
 
-    final static void a(byte param0) {
+    final static void resetTooltipState(byte param0) {
         int var1 = -104 / ((-17 - param0) / 53);
         ScreenWipeTransition.field_c = null;
         ClientTooltipState.field_a = 0;
@@ -88,12 +88,12 @@ final class DualLinkHashTable {
         field_a = null;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void updateCurrentRaidView(boolean param0, int param1) {
         if (null != CurrentRaidView.field_e) {
           CurrentRaidView.field_e.renderScreen(param0);
         }
         if (param1 != 1) {
-          DualLinkHashTable.a((byte) 113);
+          DualLinkHashTable.resetTooltipState((byte) 113);
           return;
         }
     }

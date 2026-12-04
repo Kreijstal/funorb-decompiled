@@ -25,7 +25,7 @@ final class TexturedTitleSprite {
             return false;
           }
           if (GuestPlayConfirmationForm.field_W != null) {
-            InteractiveWidget.h(-116);
+            InteractiveWidget.closeStartupAccountDialogs(-116);
             SocketArchiveNetworkClient.setLoadingStatus(10, 75.0f, SavedRasterState.field_s);
             RaidPresentationResources.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), param1 - 1041774190);
             IntHashTable.loadDungeonAudioEffects(9);
@@ -52,7 +52,7 @@ final class TexturedTitleSprite {
           if (null != DungeonWidgetContainer.field_A) {
             SocketArchiveNetworkClient.setLoadingStatus(param1 ^ 1041792331, 84.0f, DungeonGridDimensions.field_i);
             RaidPresentationResources.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), 18131);
-            MembershipStartupResources.a((byte) -97, param0);
+            MembershipStartupResources.initializeMembershipStartupResources((byte) -97, param0);
             ArchiveLoadStep.loadMainMenuGraphicsAndFonts((byte) -101);
             DungeonRoomDefinitions.field_c = null;
             DungeonWidgetContainer.field_A = null;

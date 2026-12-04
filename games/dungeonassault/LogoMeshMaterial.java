@@ -45,7 +45,7 @@ final class LogoMeshMaterial {
               }
               var3 = var3 + param2;
             }
-            DungeonFrameDrawing.a(11580, var3);
+            DungeonFrameDrawing.printClientError(11580, var3);
             var7 = WeightedLruCache.replaceLiteralText(var3, ":", "%3a", true);
             var8 = WeightedLruCache.replaceLiteralText(var7, "@", "%40", true);
             var9 = WeightedLruCache.replaceLiteralText(var8, "&", "%26", true);

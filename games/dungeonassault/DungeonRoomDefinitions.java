@@ -101,7 +101,7 @@ final class DungeonRoomDefinitions {
           return;
         }
         DungeonWidget var3 = (DungeonWidget) null;
-        TriangleMesh.a(-13716, (DungeonWidget) null, param0);
+        TriangleMesh.advanceTutorialForEvent(-13716, (DungeonWidget) null, param0);
     }
 
     static {

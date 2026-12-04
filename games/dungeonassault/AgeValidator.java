@@ -901,7 +901,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           RgbSprite[] var16 = (RgbSprite[]) null;
           MusicPatchNode.configureAccountThemeFromSprites(param2, param8, param0, 87, param4, param10, MembershipBenefitsResources.field_a, param11, 0, field_p, param1, param5, (RgbSprite[]) null, param13, param6, param3, param7, 480, param12, LogoMeshMaterial.field_c, param9);
-          PasswordFieldRenderer.a(param14, -31425);
+          PasswordFieldRenderer.showStartupNoticeForDisplayMode(param14, -31425);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "he.F(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ',' + param9 + ',' + (param10 != null ? "{...}" : "null") + ',' + (param11 != null ? "{...}" : "null") + ',' + (param12 != null ? "{...}" : "null") + ',' + param13 + ',' + param14 + ')');
         }
@@ -1075,7 +1075,7 @@ final class AgeValidator extends TextFieldValidator {
             PacketBuffer.field_l = null;
             IntrusiveNode.field_d = DirectByteStorage.field_g.copy();
             IntrusiveNode.field_d.bindAsRenderTarget();
-            DungeonConstructionBudget.a(64, -971598481, 0, 0, 2 * SoftwareRasterizer.field_c / 3, SoftwareRasterizer.field_i);
+            DungeonConstructionBudget.recolorGreenDominantPixels(64, -971598481, 0, 0, 2 * SoftwareRasterizer.field_c / 3, SoftwareRasterizer.field_i);
             SoftwareRasterizer.setRasterBuffer(var27, var2, var3);
             SoftwareRasterizer.restoreClip(ClientSecureRandomState.field_e);
             AccountCreationResultPanel.field_Qb = null;
@@ -1236,7 +1236,7 @@ final class AgeValidator extends TextFieldValidator {
             AsyncUrlDownload.field_i.draw(434, 390);
             IndexedParticleEmitter.field_u.draw(0, 0);
             if (1 == DungeonSoundEffectPlayback.field_i.field_b) {
-              DungeonConstructionBudget.a(64, -971598481, 436, 392, 7 * AsyncUrlDownload.field_i.field_v / 12, -4 + AsyncUrlDownload.field_i.field_y);
+              DungeonConstructionBudget.recolorGreenDominantPixels(64, -971598481, 436, 392, 7 * AsyncUrlDownload.field_i.field_v / 12, -4 + AsyncUrlDownload.field_i.field_y);
             }
             stackIn_67_0 = (1 == DungeonSoundEffectPlayback.field_i.field_b);
             SoundEffect.drawMembershipButton(stackIn_67_0, EditableTextField.field_T, 126, DungeonMusicAndMenuResources.field_f);

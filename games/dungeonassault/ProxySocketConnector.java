@@ -26,10 +26,10 @@ final class ProxySocketConnector extends SocketConnector {
         FindDragonDialog.field_p = -1;
         ArchiveLoadStep.field_l = null;
         MultiStateSpriteButton.field_K = new IntrusiveDeque();
-        CachedArchiveSource.field_A = ResizableModalDialog.a(SecondaryNodeDeque.field_a, 37);
+        CachedArchiveSource.field_A = ResizableModalDialog.createTutorialNavigationButton(SecondaryNodeDeque.field_a, 37);
         CachedArchiveSource.field_A.field_v = 1;
-        IntroSlideshow.field_k = ResizableModalDialog.a(ScaledAnimationFrameCache.field_i, 107);
-        PacketBuffer.field_n = ResizableModalDialog.a(PackedBitSet.field_h, 59);
+        IntroSlideshow.field_k = ResizableModalDialog.createTutorialNavigationButton(ScaledAnimationFrameCache.field_i, 107);
+        PacketBuffer.field_n = ResizableModalDialog.createTutorialNavigationButton(PackedBitSet.field_h, 59);
         PacketBuffer.field_n.field_v = param0;
         MultiStateSpriteButton.field_K.addFirst(CachedArchiveSource.field_A, false);
         MultiStateSpriteButton.field_K.addFirst(IntroSlideshow.field_k, false);

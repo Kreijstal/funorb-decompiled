@@ -250,7 +250,7 @@ final class ArchiveLoadStep {
           SavedRasterState.field_r[14] = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "room_gas");
           SavedRasterState.field_r[36] = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "room_hallofglass");
           DungeonFrameDrawing.field_c = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "torches", -86);
-          AccountRegistrationPanel.i(112);
+          AccountRegistrationPanel.extractRoomSpriteAnchorMarkers(112);
           DungeonMaskArtwork.field_b = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "doormasks", -49);
           NormalMappedRenderTargetStack.saveRenderTarget();
           DisplayNameValidationSupport.field_b = new NormalMappedSprite[6];
@@ -353,10 +353,10 @@ final class ArchiveLoadStep {
             WidgetTransitionPhase.field_f.field_a = 0;
             WidgetTransitionPhase.field_f.field_b = 0;
           }
-          ChatMessage.field_b.setInlineSprites(new IndexedSprite[]{WidgetTransitionPhase.field_f, ModalDialog.a(10)}, new int[]{9, 10});
+          ChatMessage.field_b.setInlineSprites(new IndexedSprite[]{WidgetTransitionPhase.field_f, ModalDialog.createRightArrowCursorSprite(10)}, new int[]{9, 10});
           ScaledAnimationFrameCache.field_i = HighscoreSubmission.createLeftArrowSprite(2);
           PackedBitSet.field_h = ScaledAnimationFrameCache.field_i.copyMirroredHorizontally();
-          SecondaryNodeDeque.field_a = DungeonWidget.a((byte) 127);
+          SecondaryNodeDeque.field_a = DungeonWidget.createDownArrowSprite((byte) 127);
           LogoMeshMaterial.field_g = BoundedRandomAccessFile.createProhibitedActionIcon(true);
           DungeonGridAndButtonResources.field_a = LoginDialogState.a(5, 1, 6, 5, 16744448);
           BoundedRandomAccessFile.field_a = DungeonGridAndButtonResources.field_a.copy();

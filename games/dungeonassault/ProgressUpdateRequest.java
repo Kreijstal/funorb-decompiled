@@ -15,7 +15,7 @@ final class ProgressUpdateRequest extends IntrusiveNode {
     static String field_j;
     int field_p;
 
-    final static RenownRankingEntry a(PacketBuffer param0, boolean param1) {
+    final static RenownRankingEntry decodeRenownRankingRecord(PacketBuffer param0, boolean param1) {
         RenownRankingEntry var2 = null;
         RuntimeException var2_ref = null;
         PacketBuffer var3 = null;
@@ -28,7 +28,7 @@ final class ProgressUpdateRequest extends IntrusiveNode {
           var2 = new RenownRankingEntry();
           if (param1) {
             var3 = (PacketBuffer) null;
-            ProgressUpdateRequest.a((PacketBuffer) null, false);
+            ProgressUpdateRequest.decodeRenownRankingRecord((PacketBuffer) null, false);
           }
           var2.readRenownRankingEntry(param0, -1);
           stackIn_3_0 = var2;
@@ -55,7 +55,7 @@ final class ProgressUpdateRequest extends IntrusiveNode {
           return;
         }
         PacketBuffer var2 = (PacketBuffer) null;
-        ProgressUpdateRequest.a((PacketBuffer) null, false);
+        ProgressUpdateRequest.decodeRenownRankingRecord((PacketBuffer) null, false);
         field_m = null;
         field_j = null;
         field_s = null;
@@ -91,7 +91,7 @@ final class ProgressUpdateRequest extends IntrusiveNode {
             var7 = param0.length();
             if (param3 != 3703) {
               var12 = (PacketBuffer) null;
-              ProgressUpdateRequest.a((PacketBuffer) null, false);
+              ProgressUpdateRequest.decodeRenownRankingRecord((PacketBuffer) null, false);
             }
             for (var8 = 0; var7 > var8; var8++) {
               boolean decompiledFrameRemainder0 = true;

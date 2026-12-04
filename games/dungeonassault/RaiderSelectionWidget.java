@@ -78,7 +78,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
         ClientSecureRandomState.drawBeveledPanelBorder(6, 32, (byte) 108, 4 + var4, 32, DialogMessagePane.field_S, 4 + var5);
     }
 
-    final static RgbSprite[] a(int param0, int param1, byte param2, int param3, int param4) {
+    final static RgbSprite[] buildSinglePixelFrameSprites(int param0, int param1, byte param2, int param3, int param4) {
         int var5 = 6 / ((param2 - 62) / 33);
         return RememberedLoginMethod.buildColoredNineSliceSprites(param0, 3, -102, param3, param4, 1, 1, param1, 1);
     }
@@ -138,7 +138,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
         var4 = var4 & -16711936;
         var5 = var5 & -16711936;
         if (param0 < 21) {
-          RaiderSelectionWidget.a(31, 105, (byte) -117, -94, 121);
+          RaiderSelectionWidget.buildSinglePixelFrameSprites(31, 105, (byte) -117, -94, 121);
         }
         param3 = param3 & 16711680;
         param1 = param1 & 16711680;

@@ -62,7 +62,7 @@ final class StateStyledWidget extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static String a(int param0, byte param1, int param2, String param3) {
+    final static String formatColoredPlayerTitle(int param0, byte param1, int param2, String param3) {
         RuntimeException var4 = null;
         String stackIn_5_0 = null;
         String stackIn_6_0 = null;
@@ -80,7 +80,7 @@ final class StateStyledWidget extends DefaultTextWidgetRenderer {
             stackIn_5_0 = (String) (param3);
           }
           param3 = stackIn_5_0;
-          stackIn_6_0 = SectorCacheStore.a(param2, DungeonGridDimensions.applyDefaultTextColor((byte) -126, param0, param3), 255);
+          stackIn_6_0 = SectorCacheStore.applyPlayerTitleTemplate(param2, DungeonGridDimensions.applyDefaultTextColor((byte) -126, param0, param3), 255);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

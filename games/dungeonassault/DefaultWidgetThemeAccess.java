@@ -26,9 +26,9 @@ final class DefaultWidgetThemeAccess {
         return ClientSocialListSupport.field_h;
     }
 
-    final static int[][] a(byte param0) {
+    final static int[][] getMenuOverlayRowLayout(byte param0) {
         if (param0 != 13) {
-          DefaultWidgetThemeAccess.a((byte) 114);
+          DefaultWidgetThemeAccess.getMenuOverlayRowLayout((byte) 114);
           return LabeledWidgetContainer.field_L;
         }
         return LabeledWidgetContainer.field_L;
@@ -68,7 +68,7 @@ final class DefaultWidgetThemeAccess {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 0) {
-          DefaultWidgetThemeAccess.a((byte) 19);
+          DefaultWidgetThemeAccess.getMenuOverlayRowLayout((byte) 19);
           field_b = null;
           field_a = null;
           return;

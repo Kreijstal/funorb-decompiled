@@ -136,7 +136,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
           var4 = (DungeonWidget) (this.field_J.nextBackward(4));
         }
         if (!param0) {
-          ScrollableWidgetContainer.c(true);
+          ScrollableWidgetContainer.isOfflineMode(true);
         }
         return -var2 + var3;
     }
@@ -271,9 +271,9 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         }
     }
 
-    final static boolean c(boolean param0) {
+    final static boolean isOfflineMode(boolean param0) {
         if (!param0) {
-          ScrollableWidgetContainer.a(96, 83, -11, (byte) -90, -63);
+          ScrollableWidgetContainer.drawBuilderRoomPiece(96, 83, -11, (byte) -90, -63);
         }
         return AsyncUrlDownload.field_l;
     }
@@ -504,7 +504,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, byte param3, int param4) {
+    final static void drawBuilderRoomPiece(int param0, int param1, int param2, byte param3, int param4) {
         RgbSprite var6 = null;
         int var7 = 0;
         int var8 = 0;

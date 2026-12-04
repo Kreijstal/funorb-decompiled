@@ -120,7 +120,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
         int[] var8 = null;
         var7 = DungeonAssault.field_K;
         try {
-          if (!MouseInput.a(116, param2)) {
+          if (!MouseInput.isValidPlayerTitleId(116, param2)) {
             return false;
           }
           if (param2 == FullscreenFocusCanvas.field_c) {

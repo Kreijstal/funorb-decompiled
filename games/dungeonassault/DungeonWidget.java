@@ -241,7 +241,7 @@ abstract class DungeonWidget extends IntrusiveNode {
         field_s = null;
     }
 
-    final static RgbSprite a(byte param0) {
+    final static RgbSprite createDownArrowSprite(byte param0) {
         int var2 = 0;
         int var3 = DungeonAssault.field_K;
         RgbSprite var1 = new RgbSprite(11, 11);
@@ -286,7 +286,7 @@ abstract class DungeonWidget extends IntrusiveNode {
               ProxyAuthenticationRequiredException.field_f = !param1 ? -1 : -2;
               RaidEncounterDialog.field_E = !param1 ? -1 : -2;
               SpriteGeometry.field_C = !param1 ? -1 : -2;
-              AccountRegistrationPanel.a(MouseInput.field_g, DungeonRoomType.field_B, ByteArrayPoolSupport.field_b, 119, SpriteGeometry.field_D);
+              AccountRegistrationPanel.writeClientVersionHeader(MouseInput.field_g, DungeonRoomType.field_B, ByteArrayPoolSupport.field_b, 119, SpriteGeometry.field_D);
               AccountCreationService.flushOutgoingGamePackets(0, -1);
             } catch (IOException iOException) {
               VerticalScrollbar.field_A = SocketArchiveNetworkClient.field_B;

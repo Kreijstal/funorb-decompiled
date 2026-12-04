@@ -42,7 +42,7 @@ final class DungeonAssetInitialization {
 
     final static void openLoadingProgressOverlay(int param0) {
         LoginCredentials.showLoginProgressNotice(true);
-        DungeonFrameDrawing.a(param0 ^ 61, param0);
+        DungeonFrameDrawing.setClientOverlayStage(param0 ^ 61, param0);
     }
 
     final static void loadStartupLogoMeshesAndMaterials(int param0, ResourceArchive param1) {

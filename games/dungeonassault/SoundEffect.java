@@ -42,7 +42,7 @@ final class SoundEffect {
         } else {
           var4 = 10;
         }
-        BufferedSocket.a(30, 80, var4, 0, param3, param1, 0, 116, MouseWheelInput.field_g);
+        BufferedSocket.drawClippedSpriteGlow(30, 80, var4, 0, param3, param1, 0, 116, MouseWheelInput.field_g);
     }
 
     SoundEffect(PcmSample param0, int param1) {

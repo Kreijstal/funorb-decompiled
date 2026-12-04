@@ -128,8 +128,8 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         return var2Lifetime1;
     }
 
-    final static void a(byte param0) {
-        if (!DungeonGridDimensions.a((byte) 45)) {
+    final static void openInitialClientNotice(byte param0) {
+        if (!DungeonGridDimensions.isClientNoticeVisible((byte) 45)) {
           return;
         }
         if (param0 >= -91) {

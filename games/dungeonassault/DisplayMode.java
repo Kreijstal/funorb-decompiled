@@ -22,7 +22,7 @@ final class DisplayMode {
 
     final static void loadRoomRevealAndDefeatSounds(int param0, int param1, int param2, String param3, int param4) {
         try {
-          ResizableModalDialog.a(param2, param1, param0, 32, param3 + "_reveal", param3 + "_defeat");
+          ResizableModalDialog.assignMonsterEncounterSounds(param2, param1, param0, 32, param3 + "_reveal", param3 + "_defeat");
           if (param4 != -1) {
             field_f = 66;
           }

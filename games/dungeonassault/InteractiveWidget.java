@@ -65,7 +65,7 @@ class InteractiveWidget extends UiWidget {
         this.field_F = false;
     }
 
-    final static void h(int param0) {
+    final static void closeStartupAccountDialogs(int param0) {
         AccountCreationResultPanel.closeLoginAndProgressDialogs((byte) -82);
         int var1 = 28 / ((param0 + 14) / 61);
     }
@@ -294,7 +294,7 @@ class InteractiveWidget extends UiWidget {
     public static void clearInteractiveWidgetStatics(boolean param0) {
         field_D = null;
         if (!param0) {
-          InteractiveWidget.g(50);
+          InteractiveWidget.hasPendingAccountUiState(50);
         }
         field_G = null;
         field_H = null;
@@ -310,7 +310,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static boolean g(int param0) {
+    final static boolean hasPendingAccountUiState(int param0) {
         boolean stackIn_7_0 = false;
         if (param0 != -1) {
           return true;

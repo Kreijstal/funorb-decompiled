@@ -27,7 +27,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         field_u = null;
     }
 
-    final static void e(int param0) {
+    final static void prepareIsometricDungeonBackdrop(int param0) {
         Object stackIn_25_0 = null;
         DungeonTileState stackIn_25_1 = null;
         RuntimeException decompiledCaughtException = null;
@@ -72,7 +72,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
                   48 != var4) {
                   StableScreenAssets.field_d[4].drawSilhouette(27 + var2, var3, var6);
                 }
-                ScrollableWidgetContainer.a(var3, var2, var4, (byte) -127, var6);
+                ScrollableWidgetContainer.drawBuilderRoomPiece(var3, var2, var4, (byte) -127, var6);
                 StableScreenAssets.field_d[4].drawSilhouette(var2, var3 + 20, var6);
                 StableScreenAssets.field_d[5].drawSilhouette(27 + var2, 20 + var3, var6);
               }
@@ -93,7 +93,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               if (stackIn_25_0 != stackIn_25_1) {
                 StableScreenAssets.field_d[5].drawSilhouette(var2Lifetime1, var3Lifetime1, var6Lifetime1);
                 StableScreenAssets.field_d[4].drawSilhouette(27 + var2Lifetime1, var3Lifetime1, var6Lifetime1);
-                ScrollableWidgetContainer.a(var3Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -93, var6Lifetime1);
+                ScrollableWidgetContainer.drawBuilderRoomPiece(var3Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -93, var6Lifetime1);
                 StableScreenAssets.field_d[5].drawSilhouette(27 + var2Lifetime1, var3Lifetime1 + 20 + 0, var6Lifetime1);
                 StableScreenAssets.field_d[4].drawSilhouette(var2Lifetime1, var3Lifetime1 + 20 - 0, var6Lifetime1);
               }
@@ -140,12 +140,12 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         return DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, AchievementDisplayState.field_b);
     }
 
-    final static boolean d(boolean param0) {
+    final static boolean isAccountOverlayPending(boolean param0) {
         boolean stackIn_9_0 = false;
         if (!param0) {
           field_r = (RgbSprite) null;
         }
-        stackIn_9_0 = (null != NameSuggestionsPanel.field_S) || (StripedProgressWidget.g(127)) || (null != MouseInput.field_e) || (InteractiveWidget.g(-1));
+        stackIn_9_0 = (null != NameSuggestionsPanel.field_S) || (StripedProgressWidget.g(127)) || (null != MouseInput.field_e) || (InteractiveWidget.hasPendingAccountUiState(-1));
         return stackIn_9_0;
     }
 

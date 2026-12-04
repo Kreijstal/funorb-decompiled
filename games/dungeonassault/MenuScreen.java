@@ -29,7 +29,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         var4 = RichTextWidget.getMenuOptionLeft(param1, this.field_B, param0);
         var5 = RaidPartySelectionState.getMenuChoiceWidth(param1, 380, this.field_B);
         var6 = DungeonSoundEffectPlayback.getMenuOptionTop(this.field_B, (byte) 122, param1);
-        var7 = ImageProducerRasterBuffer.a(param1, this.field_B, -96);
+        var7 = ImageProducerRasterBuffer.getMenuOptionWidth(param1, this.field_B, -96);
         if (!SocialListConnectionState.isSpecialMenuOption(105, var3) &&
           this.field_B != 3) {
           MusicPatchEnvelope.field_j.draw(640 - MusicPatchEnvelope.field_j.field_y >> 1, var6);
@@ -115,7 +115,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           AgeValidator.loadMembershipInterfaceAssets((byte) 87);
           return;
         }
-        this.a((byte) -107);
+        this.checkMenuFrameDrawingGuard((byte) -107);
         var2 = TextLineMetrics.field_h[this.field_B];
         var3 = 640 - ArchiveIndex.field_p.field_y >> 1;
         for (var4 = 0; this.field_x.field_i > var4; var4++) {
@@ -159,7 +159,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         }
         ReflectionCheckRequest.field_m.draw(24, 383);
         ReflectionCheckRequest.field_m.drawFlippedHorizontal(560, 383);
-        if (!DungeonGridDimensions.a((byte) 40)) {
+        if (!DungeonGridDimensions.isClientNoticeVisible((byte) 40)) {
           MenuScreen.applyScreenLighting();
         }
         for (var4Lifetime1 = 0; this.field_x.field_i > var4Lifetime1; var4Lifetime1++) {
@@ -209,8 +209,8 @@ final class MenuScreen extends DungeonAssaultScreen {
         }
         if (this.field_x.isActivationRequested(31) &&
           this.isMenuOptionVisible(param1, -7228) &&
-          ClientSecureRandomState.a(15204376, var4)) {
-          AchievementIconEntry.a(var4, param1, param2, -28);
+          ClientSecureRandomState.isDungeonOverviewActionEnabled(15204376, var4)) {
+          AchievementIconEntry.applyMenuChoiceAction(var4, param1, param2, -28);
         }
         var6 = var4;
         if (var6 == 13) {
@@ -338,7 +338,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         return -1;
     }
 
-    private final void a(byte param0) {
+    private final void checkMenuFrameDrawingGuard(byte param0) {
         if (param0 > -91) {
           this.activateMenuOption((byte) 26, 60, true);
         }
@@ -349,7 +349,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         if (param1 != -7228) {
           return false;
         }
-        return GouraudTriangleDrawing.a(3, this.field_B, param0);
+        return GouraudTriangleDrawing.isMenuOptionUnlocked(3, this.field_B, param0);
     }
 
     private final void cacheHighlightedMenuLabel(byte param0, int param1) {
@@ -484,7 +484,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         if (param0 != 394) {
           return 54;
         }
-        return ImageProducerRasterBuffer.a(param1, this.field_B, -116);
+        return ImageProducerRasterBuffer.getMenuOptionWidth(param1, this.field_B, -116);
     }
 
     private final void drawAchievementList(boolean param0, int param1) {
@@ -678,7 +678,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           }
         } else {
           ChatMessage.field_b.drawCentred(DelegatingCanvas.field_h, 392, 260, 16777215, -1);
-          if (ScrollableWidgetContainer.c(true)) {
+          if (ScrollableWidgetContainer.isOfflineMode(true)) {
             var5 = 300;
             DungeonOverviewScreen.field_v.drawParagraph(DungeonPreviewSelection.field_a, 239, var5, 306, 100, 16777215, -1, 1, 0, DungeonOverviewScreen.field_v.field_H);
           }
@@ -712,19 +712,19 @@ final class MenuScreen extends DungeonAssaultScreen {
           var4 == 14) {
           var6 = 120 + IterableNodeHashTable.field_b;
         }
-        ImageProducerRasterBuffer.a(param0, this.field_B, param1 - 46);
+        ImageProducerRasterBuffer.getMenuOptionWidth(param0, this.field_B, param1 - 46);
         var10 = -var6 + var8 + var7 >> 1;
         if (!SocialListConnectionState.isSpecialMenuOption(param1 + 105, var4) &&
           this.field_B != 3) {
           var9 += 4;
         }
-        var11 = ClientSecureRandomState.a(param1 + 15204407, var4) ? 1 : 0;
+        var11 = ClientSecureRandomState.isDungeonOverviewActionEnabled(param1 + 15204407, var4) ? 1 : 0;
         if (20 == var4 &&
           -1 != this.field_x.field_b &&
           TextLineMetrics.field_f[this.field_B].length > this.field_x.field_b) {
           var12_int = TextLineMetrics.field_f[this.field_B][this.field_x.field_b];
           stackIn_16_0 = param2;
-          stackIn_17_1 = (ClientSecureRandomState.a(15204376, var12_int)) ? false : true;
+          stackIn_17_1 = (ClientSecureRandomState.isDungeonOverviewActionEnabled(15204376, var12_int)) ? false : true;
           param2 = stackIn_16_0 | stackIn_17_1;
         }
         if (!param2) {
@@ -806,7 +806,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         super.initializeScreen(param0);
         if (this.field_B == 0) {
           DungeonSoundEffectPlayback.hideTutorialPanel(121);
-          if (ScrollableWidgetContainer.c(true)) {
+          if (ScrollableWidgetContainer.isOfflineMode(true)) {
             DungeonProfileState.field_d = null;
           }
         }
@@ -937,7 +937,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         var4 = DungeonAssault.field_K;
         super.updateScreen(param0);
         if (12 == this.field_B) {
-          stackIn_5_0 = !(MusicPatch.d(0));
+          stackIn_5_0 = !(MusicPatch.scheduleReconnectTimeout(0));
           var2 = AchievementIconEntry.updateMembershipSlides(stackIn_5_0, (byte) -20);
           if (var2 == 3) {
             if (null != RegistrationAgreementPane.field_R) {
@@ -1001,7 +1001,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         if (this.field_B == 8 ||
           this.field_B == 9 ||
           10 == ClientScreenTransitionState.field_b) {
-          IntHashTable.a(0);
+          IntHashTable.updateAchievementHoverEffects(0);
         }
     }
 

@@ -16,7 +16,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     static String field_W;
     static String field_eb;
 
-    final static DungeonImageButton a(int param0, int param1, int param2, RgbSprite param3, ButtonSelectionGroup param4) {
+    final static DungeonImageButton createGroupedImageButton(int param0, int param1, int param2, RgbSprite param3, ButtonSelectionGroup param4) {
         RgbSprite var5 = null;
         RuntimeException var5_ref = null;
         RgbSprite var6 = null;
@@ -87,7 +87,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     void resizeCompleted(int param0) {
         if (param0 != 0) {
           String var3 = (String) null;
-          ResizableModalDialog.a(-37, 39, -112, 81, (String) null, (String) null);
+          ResizableModalDialog.assignMonsterEncounterSounds(-37, 39, -112, 81, (String) null, (String) null);
         }
     }
 
@@ -103,7 +103,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static String l(int param0) {
+    final static String formatGamePacketDiagnostics(int param0) {
         int var2 = 0;
         String var1;
         int var3;
@@ -116,7 +116,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         var5 = DungeonAssault.field_K;
         if (param0 != 192) {
           var6 = (RgbSprite) null;
-          ResizableModalDialog.a((RgbSprite) null, -120);
+          ResizableModalDialog.createTutorialNavigationButton((RgbSprite) null, -120);
         }
         var7 = "(" + ProxyAuthenticationRequiredException.field_f + " " + RaidEncounterDialog.field_E + " " + SpriteGeometry.field_C + ") " + IncomingGamePacketState.field_c;
         var1 = var7;
@@ -144,7 +144,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         return var1;
     }
 
-    final static MultiStateSpriteButton a(RgbSprite param0, int param1) {
+    final static MultiStateSpriteButton createTutorialNavigationButton(RgbSprite param0, int param1) {
         RgbSprite var2 = null;
         RuntimeException var2_ref = null;
         RgbSprite var3 = null;
@@ -230,7 +230,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         return super.advanceDialogAnimation((byte) -90);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, String param4, String param5) {
+    final static void assignMonsterEncounterSounds(int param0, int param1, int param2, int param3, String param4, String param5) {
         DungeonRoomType var6 = DungeonRoomDefinitions.field_i[param1];
         if (var6 == null) {
           return;
@@ -238,7 +238,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         try {
           if (param3 != 32) {
             RgbSprite var7 = (RgbSprite) null;
-            ResizableModalDialog.a((RgbSprite) null, 111);
+            ResizableModalDialog.createTutorialNavigationButton((RgbSprite) null, 111);
           }
           var6.field_a = param4 == null ? null : BufferedRandomAccessFile.loadNamedSoundEffect(false, param2, "da_monster_" + param4);
           var6.field_p = param5 != null ? BufferedRandomAccessFile.loadNamedSoundEffect(false, param0, "da_monster_" + param5) : null;

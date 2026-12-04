@@ -139,7 +139,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         field_T = null;
     }
 
-    final static void a(float param0, float param1, int param2, float param3, float param4) {
+    final static void configureClientAudioReverb(float param0, float param1, int param2, float param3, float param4) {
         if (param2 == -7788) {
           IntrusiveDeque.configureReverbStream(1.0f, param1, 1.0f, param0, param3, 0, param4);
           return;

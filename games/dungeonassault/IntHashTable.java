@@ -34,17 +34,17 @@ final class IntHashTable {
         field_b = null;
         field_a = null;
         if (param0 > -38) {
-          IntHashTable.a(-90);
+          IntHashTable.updateAchievementHoverEffects(-90);
         }
         field_c = null;
     }
 
-    final static void a(int param0) {
+    final static void updateAchievementHoverEffects(int param0) {
         int var1;
         int var2;
         int var3;
         var3 = DungeonAssault.field_K;
-        DungeonConstructionBudget.b((byte) -103);
+        DungeonConstructionBudget.clearTransientWidgetQueue((byte) -103);
         var1 = SoundCache.findAchievementIconAt(RaiderSelectionWidget.field_S, (byte) -98, SpriteAnimation.field_h);
         if (var1 != AchievementSubmission.field_n) {
           AchievementSubmission.field_n = var1;
@@ -71,7 +71,7 @@ final class IntHashTable {
         }
     }
 
-    final static void c(int param0) {
+    final static void prepareIsometricDungeonShadow(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;

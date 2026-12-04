@@ -1516,8 +1516,8 @@ final class CombatState {
             stackIn_5_0 = (String) (param2);
           }
           param2 = stackIn_5_0;
-          if (MouseInput.a(125, param1)) {
-            stackIn_9_0 = SectorCacheStore.a(param1, param2, 255);
+          if (MouseInput.isValidPlayerTitleId(125, param1)) {
+            stackIn_9_0 = SectorCacheStore.applyPlayerTitleTemplate(param1, param2, 255);
             return stackIn_9_0;
           }
           stackIn_7_0 = (String) (param2);
@@ -1917,7 +1917,7 @@ final class CombatState {
         if (param3 != 2) {
           CombatState.sleepMillis(-70, 33L);
         }
-        return EditableTextField.a((byte) 96, var6, param4, FullscreenFocusCanvas.a(this.field_s, (byte) -127, param0, param1), param2);
+        return EditableTextField.calculateRaidSuccessProbability((byte) 96, var6, param4, FullscreenFocusCanvas.calculateRaidRatingAdjustment(this.field_s, (byte) -127, param0, param1), param2);
     }
 
     final RaidActionResult applyRaiderAbility(Raider param0, PacketBuffer param1, int param2) {

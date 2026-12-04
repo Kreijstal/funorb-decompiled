@@ -250,7 +250,7 @@ final class BufferedRandomAccessFile {
             var5.unlink(false);
             return;
           }
-          LogoMeshMaterial.reportClientError((Throwable) null, 1, "LR1: " + ResizableModalDialog.l(192));
+          LogoMeshMaterial.reportClientError((Throwable) null, 1, "LR1: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
           AsyncUrlDownload.a(-51);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

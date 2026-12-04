@@ -140,7 +140,7 @@ final class PlayerDungeonProfile {
           if (param2 < 2) {
             this.field_w = FullscreenFocusCanvas.field_c;
           } else {
-            this.field_w = EditableTextField.a(param0, 6065);
+            this.field_w = EditableTextField.readUnsignedByteWithMissingSentinel(param0, 6065);
           }
           if (param2 >= 4) {
             param0.readUnsignedByte(true);

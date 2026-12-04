@@ -141,7 +141,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static void b(int param0) {
+    final static void showDungeonTitleOverview(int param0) {
         MusicPatchEnvelope.field_k = false;
         QuickChatPhraseDefinition.field_y = param0;
         SpriteAnimation.field_o.field_N = true;
@@ -153,7 +153,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         var2.field_w = false;
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isValidPlayerTitleId(int param0, int param1) {
         if (param1 == FullscreenFocusCanvas.field_c) {
           return true;
         }

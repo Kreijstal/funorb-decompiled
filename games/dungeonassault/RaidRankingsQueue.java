@@ -22,7 +22,7 @@ final class RaidRankingsQueue {
         }
     }
 
-    final static void a(int param0) {
+    final static void openPostRegistrationBrowserPage(int param0) {
         if (param0 != -8) {
           RaidRankingsQueue.resetStaticState(true);
         }
@@ -77,7 +77,7 @@ final class RaidRankingsQueue {
         }
     }
 
-    final static void b(int param0) {
+    final static void prepareSquareDungeonBackdrop(int param0) {
         int var2 = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;

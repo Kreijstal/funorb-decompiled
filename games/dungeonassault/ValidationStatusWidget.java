@@ -102,7 +102,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     final static void a(int param0) {
         LoginIdentifier.field_b = false;
         MenuScreen.field_t = false;
-        DungeonFrameDrawing.a(49, param0);
+        DungeonFrameDrawing.setClientOverlayStage(49, param0);
         SpriteAnimationPlayer.field_d = GameSocketState.field_e;
         WhirlpoolHasher.field_i = GameSocketState.field_e;
     }

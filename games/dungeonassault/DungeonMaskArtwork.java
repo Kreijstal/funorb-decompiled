@@ -142,12 +142,12 @@ final class DungeonMaskArtwork {
             var3 = OverlayActionState.field_g[DungeonLocalizationResources.field_g.field_b];
             if (var3 == 2 ||
               5 == var3) {
-              AccountCreationResultPanel.q(61270);
+              AccountCreationResultPanel.clearStartupNoticeState(61270);
             }
           } else {
             if (var2 != 0 &&
               AccountNameAvailabilityValidator.field_t != 2) {
-              AccountCreationResultPanel.q(61270);
+              AccountCreationResultPanel.clearStartupNoticeState(61270);
             }
           }
           if (0 == var3 &&

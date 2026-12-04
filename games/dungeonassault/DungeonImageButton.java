@@ -223,7 +223,7 @@ class DungeonImageButton extends DungeonWidget {
 
     final static void switchDungeonScreen(int param0, int param1, int param2, boolean param3) {
         RaidPresentationResources.field_Hb = param0;
-        if (RaiderDetailsTooltip.a(ClientScreenTransitionState.field_b, (byte) -123)) {
+        if (RaiderDetailsTooltip.hasSelectedMenuScreen(ClientScreenTransitionState.field_b, (byte) -123)) {
           GlowingOrbAnimation.field_f[ClientScreenTransitionState.field_b].releaseScreenResources();
         }
         DungeonImageButton.playDungeonSoundEffect(64, MouseInput.field_f);
@@ -232,7 +232,7 @@ class DungeonImageButton extends DungeonWidget {
         ClientScreenTransitionState.field_b = param2;
         Bzip2State.field_z = param2;
         RoomDetailsTooltip.field_f = 0;
-        if (!RaiderDetailsTooltip.a(Bzip2State.field_z, (byte) -123)) {
+        if (!RaiderDetailsTooltip.hasSelectedMenuScreen(Bzip2State.field_z, (byte) -123)) {
           if (Bzip2State.field_z != -1) {
             return;
           }

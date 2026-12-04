@@ -16,7 +16,7 @@ final class SectorCacheStore {
         try {
           if (param1 != -28711) {
             String var3 = (String) null;
-            SectorCacheStore.a(-57, (String) null, -45);
+            SectorCacheStore.applyPlayerTitleTemplate(-57, (String) null, -45);
           }
           IntrusiveNodeHashTable.field_j.removeChildStream(param0);
         } catch (RuntimeException runtimeException) {
@@ -24,7 +24,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static String a(int param0, String param1, int param2) {
+    final static String applyPlayerTitleTemplate(int param0, String param1, int param2) {
         String var3 = null;
         RuntimeException var3_ref = null;
         String stackIn_3_0 = null;

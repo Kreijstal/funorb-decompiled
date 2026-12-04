@@ -146,7 +146,7 @@ final class SocialContactNode extends WidgetTreeNode {
         field_Jb = null;
     }
 
-    final static void g(int param0) {
+    final static void initializeAccountMenuScreens(int param0) {
         TextFieldRenderer.defineMenuScreenActions((byte) 86, 8, QuickChatPhraseRepository.field_e);
         if (param0 != 1) {
           field_Gb = (String[]) null;

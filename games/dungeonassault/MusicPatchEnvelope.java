@@ -31,7 +31,7 @@ final class MusicPatchEnvelope {
         }
     }
 
-    final static void a(int param0) {
+    final static void prepareOrthographicDungeonShadow(int param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = 0;

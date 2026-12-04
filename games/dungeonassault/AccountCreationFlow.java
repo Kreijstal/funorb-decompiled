@@ -48,7 +48,7 @@ final class AccountCreationFlow {
           }
           var8 = new AccountCreationResultPanel(IndexedParticleEmitter.field_w, param4);
           IndexedParticleEmitter.field_w.showDialog(var8, -1);
-          if (AccountRegistrationPanel.i((byte) -125)) {
+          if (AccountRegistrationPanel.hasHostedStatusButtonFlag((byte) -125)) {
             var8.showAccountCreationConnectionFailure(102);
             return true;
           }

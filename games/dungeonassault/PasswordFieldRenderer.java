@@ -6,7 +6,7 @@ final class PasswordFieldRenderer extends TextFieldRenderer {
     static String field_z;
     static MultiStateSpriteButton field_y;
 
-    final static void a(boolean param0, int param1) {
+    final static void showStartupNoticeForDisplayMode(boolean param0, int param1) {
         int var2;
         int var3;
         int var2Lifetime1;
@@ -16,7 +16,7 @@ final class PasswordFieldRenderer extends TextFieldRenderer {
           return;
         }
         if (0 >= StrongCacheEntry.field_G) {
-          if (ScrollableWidgetContainer.c(true)) {
+          if (ScrollableWidgetContainer.isOfflineMode(true)) {
             var2 = 0;
             if (CachedSpriteReference.field_c == null &&
               LoginDialogState.field_c) {

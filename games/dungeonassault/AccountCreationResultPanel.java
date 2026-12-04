@@ -22,7 +22,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         }
     }
 
-    final static void q(int param0) {
+    final static void clearStartupNoticeState(int param0) {
         ProgressMessageDialog.field_Hb = false;
         RaidActionResult.field_g = null;
         DungeonFrameDrawing.field_a = null;
@@ -192,7 +192,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param0.message;
               if (param0.statusCode == 248) {
                 if (!param2) {
-                  RaidRankingsQueue.a(-8);
+                  RaidRankingsQueue.openPostRegistrationBrowserPage(-8);
                 }
                 var4 = LinearSliderRenderer.field_l;
                 this.field_Wb = true;
@@ -254,7 +254,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (null != MusicPatchPcmStream.field_r) {
             MusicPatchPcmStream.field_r.freezeNormalProgressAnimation((byte) -115);
           }
-          DualLinkHashTable.a((byte) -81);
+          DualLinkHashTable.resetTooltipState((byte) -81);
           return;
         }
         java.applet.Applet var2 = (java.applet.Applet) null;
@@ -262,7 +262,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (null != MusicPatchPcmStream.field_r) {
           MusicPatchPcmStream.field_r.freezeNormalProgressAnimation((byte) -115);
         }
-        DualLinkHashTable.a((byte) -81);
+        DualLinkHashTable.resetTooltipState((byte) -81);
     }
 
     final static RgbSprite getDungeonPieceSprite(byte param0, int param1) {
@@ -357,7 +357,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return SoundEffectVolumeSettings.field_c;
         }
         if (param0 != -70) {
-          AccountCreationResultPanel.q(-42);
+          AccountCreationResultPanel.clearStartupNoticeState(-42);
         }
         if (param1 == 32) {
           return RaiderDefinition.field_E;

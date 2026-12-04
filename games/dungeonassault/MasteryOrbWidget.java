@@ -12,7 +12,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
     final static void queuePolicyPageNavigation(String param0, byte param1) {
         try {
           DungeonConstructionBudget.field_d = param0;
-          DungeonFrameDrawing.a(93, 12);
+          DungeonFrameDrawing.setClientOverlayStage(93, 12);
           if (param1 != 58) {
             MasteryOrbWidget.releaseIntroSlideshowResources(87);
           }

@@ -11,7 +11,7 @@ final class GameRequestBuffers {
     static StandardContentDialog field_a;
     static IntrusiveDeque field_f;
 
-    final static String a(BitmapFont param0, int param1, int param2, String param3, int param4) {
+    final static String formatPlayerTitleToWidth(BitmapFont param0, int param1, int param2, String param3, int param4) {
         RuntimeException var5 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;
@@ -67,7 +67,7 @@ final class GameRequestBuffers {
         try {
           if (param0 != 11) {
             String var4 = (String) null;
-            GameRequestBuffers.a((BitmapFont) null, -96, -112, (String) null, -121);
+            GameRequestBuffers.formatPlayerTitleToWidth((BitmapFont) null, -96, -112, (String) null, -121);
           }
           var3 = DungeonRoomType.field_B;
           var3.writeCipheredByte((byte) -81, param1);

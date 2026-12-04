@@ -60,7 +60,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         var6 = DungeonAssault.field_K;
         for (var4 = 0; var4 < ProgressMessageDialog.field_Fb.length; var4++) {
           var5 = this.getInstructionOptionTop(false, var4);
-          if (MouseWheelInput.a(var4, (byte) -124) &&
+          if (MouseWheelInput.isInstructionOptionEnabled(var4, (byte) -124) &&
             param2 >= this.getInstructionOptionLeft((byte) -4, var4) &&
             param2 < this.getInstructionOptionRight(var4, (byte) -93) &&
             param0 >= var5 &&
@@ -216,7 +216,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         this.field_e.drawOpaque(0, 0);
         MenuFrameState.field_a.draw(320 - MenuFrameState.field_a.field_E / 2, 48);
         for (var2 = 0; var2 < -1 + ProgressMessageDialog.field_Jb.field_i; var2++) {
-          if (MouseWheelInput.a(var2, (byte) -124)) {
+          if (MouseWheelInput.isInstructionOptionEnabled(var2, (byte) -124)) {
             stackIn_9_1 = (var2 == ProgressMessageDialog.field_Jb.field_b) && (!ByteArrayPoolSupport.field_e);
             this.drawInstructionOptionFrame(stackIn_9_1, -33, var2);
           }
@@ -227,7 +227,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
           InstructionsScreen.applyScreenLighting();
         }
         for (var2Lifetime1 = 0; var2Lifetime1 < -1 + ProgressMessageDialog.field_Jb.field_i; var2Lifetime1++) {
-          if (MouseWheelInput.a(var2Lifetime1, (byte) -124)) {
+          if (MouseWheelInput.isInstructionOptionEnabled(var2Lifetime1, (byte) -124)) {
             stackIn_22_1 = 1;
             stackIn_22_2 = var2Lifetime1;
             if (ProgressMessageDialog.field_Jb.field_b == var2Lifetime1 &&
@@ -238,7 +238,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
               stackIn_23_0 = this;
               stackIn_23_3 = false;
             }
-            this.a(stackIn_22_1, stackIn_22_2, stackIn_23_3);
+            this.drawInstructionMenuOption(stackIn_22_1, stackIn_22_2, stackIn_23_3);
           }
         }
         SkinnedButtonRenderer.field_w.drawCentered(320, 25, 1699);
@@ -393,7 +393,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
               if (var1 < 0) {
                 var1 = ProgressMessageDialog.field_Jb.field_i - 1;
               }
-              if (!MouseWheelInput.a(var1, (byte) -124)) {
+              if (!MouseWheelInput.isInstructionOptionEnabled(var1, (byte) -124)) {
                 continue;
               }
               break;
@@ -407,7 +407,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
               if (ProgressMessageDialog.field_Jb.field_i <= var1Lifetime1) {
                 var1Lifetime1 = 0;
               }
-              if (!MouseWheelInput.a(var1Lifetime1, (byte) -124)) {
+              if (!MouseWheelInput.isInstructionOptionEnabled(var1Lifetime1, (byte) -124)) {
                 continue;
               }
               break;
@@ -422,7 +422,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
                 if (var1Lifetime2 < 0) {
                   var1Lifetime2 = -1 + ProgressMessageDialog.field_Jb.field_i + var1Lifetime2;
                 }
-                if (!MouseWheelInput.a(var1Lifetime2, (byte) -124)) {
+                if (!MouseWheelInput.isInstructionOptionEnabled(var1Lifetime2, (byte) -124)) {
                   continue;
                 }
                 break;
@@ -439,7 +439,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
                 if (var1Lifetime2Lifetime1 >= ProgressMessageDialog.field_Jb.field_i) {
                   var1Lifetime2Lifetime1 = var1Lifetime2Lifetime1 - (-1 + ProgressMessageDialog.field_Jb.field_i);
                 }
-                if (!MouseWheelInput.a(var1Lifetime2Lifetime1, (byte) -124)) {
+                if (!MouseWheelInput.isInstructionOptionEnabled(var1Lifetime2Lifetime1, (byte) -124)) {
                   continue;
                 }
                 break;
@@ -520,7 +520,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         }
         var4 = ProgressMessageDialog.field_Fb[param2];
         if (ProgressMessageDialog.field_Jb.isActivationRequested(param1 ^ 176) &&
-          MouseWheelInput.a(param2, (byte) -124)) {
+          MouseWheelInput.isInstructionOptionEnabled(param2, (byte) -124)) {
           if (var4 == 27) {
             ByteArrayPoolSupport.field_e = false;
           }
@@ -528,7 +528,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             if (var4 != 25 &&
               var4 != 24 &&
               26 != var4) {
-              AchievementIconEntry.a(var4, param2, param0, param1 ^ -221);
+              AchievementIconEntry.applyMenuChoiceAction(var4, param2, param0, param1 ^ -221);
             } else {
               if (var4 != 26) {
                 if (var4 == 25) {
@@ -562,7 +562,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void a(int param0, int param1, boolean param2) {
+    private final void drawInstructionMenuOption(int param0, int param1, boolean param2) {
         int[] stackIn_5_0 = null;
         int var4;
         String var5;

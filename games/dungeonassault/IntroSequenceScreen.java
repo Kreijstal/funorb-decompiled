@@ -72,7 +72,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         GuestPlayConfirmationForm.field_K.field_w = 0;
         MasteryOrbWidget.releaseIntroSlideshowResources(param1 - 4080);
         DungeonImageButton.switchDungeonScreen(0, param1 ^ param1, 0, param0);
-        RegistrationAgreementPane.a(1.600000023841858f, 0.9200000166893005f, param1 - 11884, 0.10000000149011612f, 25.0f);
+        RegistrationAgreementPane.configureClientAudioReverb(1.600000023841858f, 0.9200000166893005f, param1 - 11884, 0.10000000149011612f, 25.0f);
     }
 
     private final int[] projectIntroVerticalKeyframes(boolean param0, int[] param1) {
@@ -183,7 +183,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
           return;
         }
         if (!RaidSetupAndResultsDialog.field_B) {
-          EditableTextField.r(22362);
+          EditableTextField.loadIntroSlideshowArtwork(22362);
           if (RaidSetupAndResultsDialog.field_B) {
             this.buildIntroSequence(true);
           }
@@ -203,7 +203,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         if (fieldTemp$0 >= 150) {
           OverheadDungeonViewport.field_g = OverheadDungeonViewport.field_g + 8;
           if (OverheadDungeonViewport.field_g >= 256) {
-            RegistrationAgreementPane.a(0.0f, 0.0f, -7788, 0.10000000149011612f, 0.0f);
+            RegistrationAgreementPane.configureClientAudioReverb(0.0f, 0.0f, -7788, 0.10000000149011612f, 0.0f);
             this.finishIntroSequence(false, 4096);
             return;
           }
@@ -293,7 +293,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         var56[5] = 3840;
         GuestPlayConfirmationForm.field_K.field_w = 0;
         var57[4] = 3840;
-        RegistrationAgreementPane.a(0.0f, 0.0f, -7788, 0.10000000149011612f, 0.0f);
+        RegistrationAgreementPane.configureClientAudioReverb(0.0f, 0.0f, -7788, 0.10000000149011612f, 0.0f);
         RaidMusicPlayback.transitionMusicWithVolume(1048576, QueuedGameServiceRequest.field_o, false, true);
     }
 

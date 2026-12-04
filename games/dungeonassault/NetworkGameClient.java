@@ -380,7 +380,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 HostedAppletResources.readLoginFlagResetPacket(16777215);
                                 return;
                               }
-                              LogoMeshMaterial.reportClientError((Throwable) null, 1, "MGS1: " + ResizableModalDialog.l(192));
+                              LogoMeshMaterial.reportClientError((Throwable) null, 1, "MGS1: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
                               AsyncUrlDownload.a(124);
                               return;
                             }
@@ -398,7 +398,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                       }
                     }
                   } else {
-                    EditableTextField.q(-5705);
+                    EditableTextField.handleBinaryServiceReply(-5705);
                   }
                 } else {
                   BufferedRandomAccessFile.handleProgressServiceReply(!param0);
@@ -412,7 +412,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           return;
         }
-        LogoMeshMaterial.reportClientError((Throwable) null, 1, "MGS2: " + ResizableModalDialog.l(192));
+        LogoMeshMaterial.reportClientError((Throwable) null, 1, "MGS2: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
         AsyncUrlDownload.a(-48);
     }
 
@@ -546,10 +546,10 @@ abstract class NetworkGameClient extends GameAppletShell {
                 var12 = LoginCredentials.field_i.c(3);
                 if (var12 == null) {
                   var9 = (String) null;
-                  AccountRegistrationPanel.a(15, (String) null);
+                  AccountRegistrationPanel.handleCountryListDownload(15, (String) null);
                 } else {
                   var7 = MidiNoteMask.decodeCp1252String((byte) -24, var12.payload, var12.position, 0);
-                  AccountRegistrationPanel.a(15, var7);
+                  AccountRegistrationPanel.handleCountryListDownload(15, var7);
                 }
                 LoginCredentials.field_i = null;
               }
@@ -558,7 +558,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               var5 = (Exception) (Object) decompiledCaughtException;
               LogoMeshMaterial.reportClientError((Throwable) ((Object) var5), 1, "S1");
               var10 = (String) null;
-              AccountRegistrationPanel.a(15, (String) null);
+              AccountRegistrationPanel.handleCountryListDownload(15, (String) null);
               LoginCredentials.field_i = null;
             }
           }
@@ -639,12 +639,12 @@ abstract class NetworkGameClient extends GameAppletShell {
           var3 = 1200 * WeightedLruCache.getClientTicksPerSecond(1);
           if (this.field_v ||
             !(DungeonGridDimensions.getKeyboardIdleTicks((byte) 31) <= var3) &&
-            !(var3 >= ClientScreenTransitionState.a((byte) 106))) {
+            !(var3 >= ClientScreenTransitionState.getMouseIdleTicks((byte) 106))) {
             this.field_v = false;
             AsyncUrlDownload.a(122);
             TextLayout.showLoginAfterConnectionReset(param1 + 73);
             QuickChatPhraseDefinition.handleGameLoginResult(2, true, ResizableModalDialog.field_V);
-            DelegatingCanvas.a((byte) -105);
+            DelegatingCanvas.checkLoginNoticeGuard((byte) -105);
             DefaultTextWidgetRenderer.field_c = true;
             EmailValidationError.field_a = 15000L + DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
           }
@@ -759,7 +759,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (CheckboxRenderer.field_c == 3 &&
           DelegatingCanvas.areStartupUiAssetsReady(GameAppletShell.field_b, DungeonGridDimensions.field_b, (byte) 61, InstructionsScreen.field_u) &&
           ScaledAnimationFrameCache.tryLoadAllArchiveGroups(-43, DungeonGridDimensions.field_b)) {
-          ClientSocialListSupport.a(false);
+          ClientSocialListSupport.clearSharedFrameReferences(false);
           MenuFrameState.checkMenuInitializationGuard(112);
           IsometricDungeonViewport.field_e = RenownRankingsScreen.field_t;
           MenuTextAndBackdropSupport.field_b = false;

@@ -12,14 +12,14 @@ final class IncomingGamePacketState {
     static BitmapFont field_e;
     static int field_d;
 
-    final static boolean b(int param0) {
+    final static boolean isDungeonProfileReady(int param0) {
         if (param0 != 1) {
           IncomingGamePacketState.resetStaticState(-2);
           if (!VolumeAdjustedMusicTrack.field_d) {
-            return ScrollableWidgetContainer.c(true) ? true : false;
+            return ScrollableWidgetContainer.isOfflineMode(true) ? true : false;
           }
           if (null == DungeonProfileState.field_d) {
-            return ScrollableWidgetContainer.c(true) ? true : false;
+            return ScrollableWidgetContainer.isOfflineMode(true) ? true : false;
           }
           return true;
         }
@@ -27,9 +27,9 @@ final class IncomingGamePacketState {
           if (null != DungeonProfileState.field_d) {
             return true;
           }
-          return ScrollableWidgetContainer.c(true) ? true : false;
+          return ScrollableWidgetContainer.isOfflineMode(true) ? true : false;
         }
-        if (!ScrollableWidgetContainer.c(true)) {
+        if (!ScrollableWidgetContainer.isOfflineMode(true)) {
           return false;
         }
         return true;

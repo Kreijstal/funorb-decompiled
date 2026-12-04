@@ -293,7 +293,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static int a(PacketBuffer param0, int param1) {
+    final static int readUnsignedByteWithMissingSentinel(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int stackIn_5_0 = 0;
@@ -472,7 +472,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static double a(byte param0, int param1, int param2, double param3, int param4) {
+    final static double calculateRaidSuccessProbability(byte param0, int param1, int param2, double param3, int param4) {
         double var6 = (double)param4 / (double)param2;
         double var8 = -((double)param1 * 0.02) + 0.1;
         int var12 = -29 / ((54 - param0) / 40);
@@ -565,7 +565,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static void q(int param0) {
+    final static void handleBinaryServiceReply(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
@@ -621,7 +621,7 @@ class EditableTextField extends InteractiveWidget {
               AsyncUrlDownload.a(126);
               return;
             }
-            LogoMeshMaterial.reportClientError((Throwable) null, 1, "A1: " + ResizableModalDialog.l(192));
+            LogoMeshMaterial.reportClientError((Throwable) null, 1, "A1: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
             AsyncUrlDownload.a(-85);
           }
           return;
@@ -653,7 +653,7 @@ class EditableTextField extends InteractiveWidget {
         var10 = (TextWidgetRenderer) ((Object) this.field_o);
         if (param0 != -24768) {
           var9 = (PacketBuffer) null;
-          EditableTextField.a((PacketBuffer) null, -49);
+          EditableTextField.readUnsignedByteWithMissingSentinel((PacketBuffer) null, -49);
         }
         var3 = var10.getTextLayout(-2, (UiWidget) (this));
         var4 = var3.getMaxLineRightX(-117);
@@ -701,7 +701,7 @@ class EditableTextField extends InteractiveWidget {
         return this.field_w.substring(var2, var3);
     }
 
-    final static void r(int param0) {
+    final static void loadIntroSlideshowArtwork(int param0) {
         int var1_int = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -719,7 +719,7 @@ class EditableTextField extends InteractiveWidget {
             ResizableModalDialog.field_db = LoginCredentials.field_e;
           }
           if (param0 != 22362) {
-            EditableTextField.q(124);
+            EditableTextField.handleBinaryServiceReply(124);
           }
           ConfirmedEmailAvailabilityValidator.field_o[0] = HostedAppletResources.loadArchiveImageAsRgbSprite("", SpriteDecodeBufferCleanup.field_a, "intro_01.jpg", (byte) 71);
           ConfirmedEmailAvailabilityValidator.field_o[1] = HostedAppletResources.loadArchiveImageAsRgbSprite("", SpriteDecodeBufferCleanup.field_a, "intro_03.jpg", (byte) 71);

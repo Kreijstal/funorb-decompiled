@@ -468,7 +468,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
           AlphaWidgetContainer.field_J = 0;
           discarded$0 = new FlickeringFlameEffect(58, 394, 80, 160, 16711680, 768, 249);
           discarded$1 = new FlickeringFlameEffect(580, 394, 80, 160, 16711680, 768, 249);
-          TriangleMesh.a(-13716, this.field_o, 24);
+          TriangleMesh.advanceTutorialForEvent(-13716, this.field_o, 24);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "fk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

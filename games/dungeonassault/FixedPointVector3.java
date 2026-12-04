@@ -12,12 +12,12 @@ final class FixedPointVector3 {
     final static boolean a(boolean param0) {
         if (param0) {
           FixedPointVector3.a(false);
-          if (!ScrollableWidgetContainer.c(true)) {
+          if (!ScrollableWidgetContainer.isOfflineMode(true)) {
             return StrongCacheEntry.field_G <= 0 ? true : false;
           }
           return true;
         }
-        if (ScrollableWidgetContainer.c(true)) {
+        if (ScrollableWidgetContainer.isOfflineMode(true)) {
           return true;
         }
         if (StrongCacheEntry.field_G > 0) {

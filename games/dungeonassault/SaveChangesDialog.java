@@ -190,7 +190,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
               return;
             }
             if (4 != var2) {
-              LogoMeshMaterial.reportClientError((Throwable) null, 1, "F1: " + ResizableModalDialog.l(param0 + 69));
+              LogoMeshMaterial.reportClientError((Throwable) null, 1, "F1: " + ResizableModalDialog.formatGamePacketDiagnostics(param0 + 69));
               AsyncUrlDownload.a(param0 ^ -61);
               return;
             }

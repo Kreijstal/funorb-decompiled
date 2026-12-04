@@ -36,7 +36,7 @@ final class ImageProducerRasterBuffer extends AwtRasterBuffer implements java.aw
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int getMenuOptionWidth(int param0, int param1, int param2) {
         if (param2 > -75) {
           return -59;
         }

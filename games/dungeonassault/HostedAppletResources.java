@@ -87,7 +87,7 @@ final class HostedAppletResources {
         }
     }
 
-    final static void a(int param0) {
+    final static void drawClientMessageDialogChoices(int param0) {
         int var3 = 0;
         int stackIn_10_0 = 0;
         boolean stackIn_11_1 = false;

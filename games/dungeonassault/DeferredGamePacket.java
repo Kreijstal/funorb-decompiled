@@ -49,7 +49,7 @@ final class DeferredGamePacket extends IntrusiveNode {
         if (ContentTransitionDialog.field_sb <= 0) {
           return false;
         }
-        if (!SecondaryNodeDeque.a(false)) {
+        if (!SecondaryNodeDeque.isStartupDisplayAllowed(false)) {
           return true;
         }
         return false;

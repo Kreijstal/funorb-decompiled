@@ -473,7 +473,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.refreshRaiderAndRoomIndicators(false);
     }
 
-    private final void a(int param0, boolean param1, Raider param2) {
+    private final void playRaiderDefeatAnimation(int param0, boolean param1, Raider param2) {
         SpriteAnimationPlayer stackIn_2_0 = null;
         int stackIn_3_1 = 0;
         RuntimeException stackIn_10_0 = null;
@@ -616,28 +616,28 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           ModalDialog.field_K.setTemplateVariable(var8Lifetime2, -114, "lastroom");
           this.field_R.clearTileHighlight(2985);
           if (var7.field_h.field_g == 2) {
-            TriangleMesh.a(param0 ^ 13822, this.field_N, 6);
+            TriangleMesh.advanceTutorialForEvent(param0 ^ 13822, this.field_N, 6);
             this.field_R.startTileHighlight(-9398, 16711935, var4_int);
           } else {
             if (var7.field_h.field_g != 1) {
               if (var7.field_h.field_g == 3) {
-                TriangleMesh.a(param0 - 13606, this.field_N, 9);
+                TriangleMesh.advanceTutorialForEvent(param0 - 13606, this.field_N, 9);
                 this.field_R.startTileHighlight(param0 - 9288, 8421631, var4_int);
               } else {
                 if (var7.field_a != 2) {
                   if (var7.field_a != 0) {
                     if (var7.field_a == 3) {
-                      TriangleMesh.a(param0 - 13606, this.field_z[0], 1);
+                      TriangleMesh.advanceTutorialForEvent(param0 - 13606, this.field_z[0], 1);
                     }
                   } else {
                     DungeonRoomDefinitions.setClientOverlayMode(3, param0 + 121);
                   }
                 } else {
-                  TriangleMesh.a(-13716, this.field_K, 14);
+                  TriangleMesh.advanceTutorialForEvent(-13716, this.field_K, 14);
                 }
               }
             } else {
-              TriangleMesh.a(-13716, this.field_N, 8);
+              TriangleMesh.advanceTutorialForEvent(-13716, this.field_N, 8);
               this.field_R.startTileHighlight(-9398, 65280, var4_int);
             }
           }
@@ -674,7 +674,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void b(int param0) {
+    private final void checkRaidPanelTimingGuard(int param0) {
         if (null == this.field_y) {
           return;
         }
@@ -729,7 +729,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           this.field_b.field_d) {
           if (this.field_b instanceof RaidSetupAndResultsDialog) {
             this.field_b.disposeDialogWidgets(-123);
-            AchievementIconEntry.a(11, -1, true, -62);
+            AchievementIconEntry.applyMenuChoiceAction(11, -1, true, -62);
           } else {
             if (this.field_b instanceof DungeonStatAllocationDialog) {
               var7 = (DungeonStatAllocationDialog) (this.field_b);
@@ -868,7 +868,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         var21 = null;
         var15 = DungeonAssault.field_K;
         this.field_s = -1;
-        if (AccountNameAvailabilityValidator.d(true)) {
+        if (AccountNameAvailabilityValidator.isAccountOverlayPending(true)) {
           var16 = (IntrusiveDeque) null;
           WeightedLruCache.processWidgetPointerInput((IntrusiveDeque) null, true);
           return;
@@ -897,12 +897,12 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             DungeonImageButton.switchDungeonScreen(Bzip2State.field_z, param0 - 2, 1, false);
           }
           if (this.field_K == DefaultTextWidgetRenderer.field_s) {
-            AchievementIconEntry.a(11, -1, true, -23);
+            AchievementIconEntry.applyMenuChoiceAction(11, -1, true, -23);
           }
           if (this.field_N == DefaultTextWidgetRenderer.field_s) {
             if (this.field_Y.field_k != 16) {
               if (32 == this.field_Y.field_k) {
-                this.e(param0 ^ 70);
+                this.resumeRaidAfterEncounter(param0 ^ 70);
               }
             } else {
               this.submitCombatStrategy(-124, 0);
@@ -913,7 +913,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               this.submitCombatStrategy(param0 ^ -119, 1);
             } else {
               if (this.field_Y.field_k == 32) {
-                this.e(68);
+                this.resumeRaidAfterEncounter(68);
               }
             }
           }
@@ -1154,7 +1154,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 param1.position = var6;
               } else if (var5 == LayeredWidgetTreeNode.field_lc ||
                 var5 == LayeredWidgetTreeNode.field_Gb) {
-                this.a(param0 ^ -71, this.field_Y.field_u);
+                this.playRaiderVictoryAnimation(param0 ^ -71, this.field_Y.field_u);
                 this.playTileActionEffects(this.field_Y.field_h[this.field_Y.field_B], -113);
               }
             } else {
@@ -1229,7 +1229,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         RaidMusicPlayback.transitionMusicWithVolume(64, RaidPresentationResources.field_Lb, true, true);
     }
 
-    private final void b(Raider param0, int param1) {
+    private final void playRaiderDeathAnimation(Raider param0, int param1) {
         try {
           param0.field_b.startAnimation(RaidRankingsQueue.field_h, param0.field_n.field_l, -10872);
           if (param0.field_n.field_g != null) {
@@ -1316,7 +1316,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void b(int param0, Raider param1) {
+    private final void playRaiderSelectionAnimationIfIdle(int param0, Raider param1) {
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -1376,10 +1376,10 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             this.field_Y.applyDragonFireToRaider(120, this.field_Y.field_A[var4]);
             if (0 == (4 & this.field_Y.field_A[var4].field_o)) {
               if ((this.field_Y.field_A[var4].field_o & 2) != 0) {
-                this.a(0, true, this.field_Y.field_A[var4]);
+                this.playRaiderDefeatAnimation(0, true, this.field_Y.field_A[var4]);
               }
             } else {
-              this.b(this.field_Y.field_A[var4], -126);
+              this.playRaiderDeathAnimation(this.field_Y.field_A[var4], -126);
               var3 = var3 | 1 << var4;
             }
           }
@@ -1531,7 +1531,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         RuntimeException var3_ref = null;
         try {
           this.field_Y.field_u = param1;
-          this.b(2, param1);
+          this.playRaiderSelectionAnimationIfIdle(2, param1);
           MenuSelectionInput.field_a = DialControlRenderer.wrapTextToWidthLimits(this.field_Y.field_u.field_n.field_F.toUpperCase(), DungeonWidgetContainer.field_I, -73, ChatMessage.field_b);
           if (this.field_Y.field_u.field_n.field_s != -1) {
             var5 = this.field_Y.field_u.field_n.field_d;
@@ -1726,16 +1726,16 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 this.field_Y.applyRoomTriggerDetectionEffects(true, 118, param1);
               }
               if (0 != (param0 & 2048)) {
-                this.b(var7, param3 - 127);
+                this.playRaiderDeathAnimation(var7, param3 - 127);
               } else {
-                this.a(0, true, var7);
+                this.playRaiderDefeatAnimation(0, true, var7);
               }
             } else {
               this.playTileActionEffects(var13, 2);
             }
           } else {
             this.playTileActionEffects(var13, 76);
-            this.a(4, var7);
+            this.playRaiderVictoryAnimation(4, var7);
           }
         } else {
           if (var13.field_h.field_g == 2) {
@@ -1749,7 +1749,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               for (var10 = 0; var9_ref_hb__.length > var10; var10++) {
                 var11_ref_hb = var9_ref_hb__[var10];
                 if (var11_ref_hb != null) {
-                  this.a(0, true, var11_ref_hb);
+                  this.playRaiderDefeatAnimation(0, true, var11_ref_hb);
                 }
               }
               this.updateRaidEndState((byte) -96);
@@ -1773,9 +1773,9 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                   this.field_Y.applyRoomTriggerDetectionEffects(true, param3 ^ -126, param1);
                 }
                 if ((param0 & 2048) == 0) {
-                  this.a(param3 + 1, true, var7);
+                  this.playRaiderDefeatAnimation(param3 + 1, true, var7);
                 } else {
-                  this.b(var7, -123);
+                  this.playRaiderDeathAnimation(var7, -123);
                 }
               }
             } else {
@@ -1804,7 +1804,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                   } else {
                     if (var11 <= 0 &&
                       var10 != 0) {
-                      this.a(4, var7);
+                      this.playRaiderVictoryAnimation(4, var7);
                       this.playTileActionEffects(var13, 57);
                       decompiledFrameCompleted0 = false;
                       break;
@@ -1818,9 +1818,9 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 (decompiledFrameCompleted0)) {
                 this.playRoomActivation((byte) 117, var13);
                 if ((param0 & 2048) != 0) {
-                  this.b(var7, -128);
+                  this.playRaiderDeathAnimation(var7, -128);
                 } else {
-                  this.a(0, true, var7);
+                  this.playRaiderDefeatAnimation(0, true, var7);
                 }
               }
             }
@@ -1834,13 +1834,13 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             (var13.field_h.field_g == 3)) {
             if (var13.field_h.hasRoomModifier((byte) -119, 10)) {
               if (param0 == 36864) {
-                this.a(param3 ^ -5, var7);
+                this.playRaiderVictoryAnimation(param3 ^ -5, var7);
                 this.playTileActionEffects(var13, param3 + 5);
               } else {
                 if (!param2) {
                   this.field_Y.applyRoomTriggerDetectionEffects(true, 113, param1);
                 }
-                this.a(~param3, false, var7);
+                this.playRaiderDefeatAnimation(~param3, false, var7);
                 this.playRoomActivation((byte) 85, var13);
               }
             } else {
@@ -1848,10 +1848,10 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 if (!param2) {
                   this.field_Y.applyRoomEntryDetectionEffects(param1, true, -12331);
                 }
-                this.a(0, false, var7);
+                this.playRaiderDefeatAnimation(0, false, var7);
                 this.playRoomActivation((byte) 117, var13);
               } else {
-                this.a(param3 ^ -5, var7);
+                this.playRaiderVictoryAnimation(param3 ^ -5, var7);
                 this.playTileActionEffects(var13, param3 ^ 100);
               }
             }
@@ -2000,7 +2000,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           this.field_x.drawCentered(320, 24, 1699);
         }
         this.field_R.drawDungeon((byte) -55);
-        this.b(-114);
+        this.checkRaidPanelTimingGuard(-114);
         if (this.field_b != null) {
           this.field_b.renderDialogBackgroundBuffer((byte) -110);
         }
@@ -2417,7 +2417,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.updateRaidEndState((byte) -119);
     }
 
-    private final void a(int param0, Raider param1) {
+    private final void playRaiderVictoryAnimation(int param0, Raider param1) {
         try {
           param1.field_b.playOnceThenIdle(95, param1.field_n.field_t);
           if (param0 != 4) {
@@ -2639,7 +2639,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void e(int param0) {
+    private final void resumeRaidAfterEncounter(int param0) {
         if (this.field_w) {
           if (!this.tryStartRaidActionCooldown(105)) {
             return;

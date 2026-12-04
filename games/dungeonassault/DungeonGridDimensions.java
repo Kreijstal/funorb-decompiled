@@ -63,7 +63,7 @@ final class DungeonGridDimensions {
           CachedSpriteReference.field_c.restoreWindowedSize(6733);
         }
         if (param0 != 930) {
-          DungeonGridDimensions.a((byte) -44);
+          DungeonGridDimensions.isClientNoticeVisible((byte) -44);
         }
         AwtRasterBuffer.field_h.requestFocus();
     }
@@ -134,7 +134,7 @@ final class DungeonGridDimensions {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isClientNoticeVisible(byte param0) {
         if (param0 < 25) {
           DungeonGridDimensions.buildDecodedRgbSprites(-45);
         }

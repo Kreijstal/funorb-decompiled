@@ -12,7 +12,7 @@ final class SecondaryNodeDeque implements Iterable {
     static int field_g;
     static String field_e;
 
-    final static boolean a(boolean param0) {
+    final static boolean isStartupDisplayAllowed(boolean param0) {
         if (param0) {
           field_g = -66;
           return true;
@@ -74,7 +74,7 @@ final class SecondaryNodeDeque implements Iterable {
           if (param0 <= -123) {
             return;
           }
-          SecondaryNodeDeque.a(true);
+          SecondaryNodeDeque.isStartupDisplayAllowed(true);
           return;
         }
         if (MouseWheelInput.field_d != -DefaultTextWidgetRenderer.field_b + 250) {
@@ -82,14 +82,14 @@ final class SecondaryNodeDeque implements Iterable {
           if (param0 <= -123) {
             return;
           }
-          SecondaryNodeDeque.a(true);
+          SecondaryNodeDeque.isStartupDisplayAllowed(true);
           return;
         }
         MouseWheelInput.field_d = MouseWheelInput.field_d + 1;
         if (param0 <= -123) {
           return;
         }
-        SecondaryNodeDeque.a(true);
+        SecondaryNodeDeque.isStartupDisplayAllowed(true);
     }
 
     final DualLinkNode removeFirst(boolean param0) {

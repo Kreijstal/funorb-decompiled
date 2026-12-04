@@ -80,7 +80,7 @@ final class ClientSecureRandomState {
         }
     }
 
-    final static void a(byte param0) {
+    final static void openAccountNameSelection(byte param0) {
         if (null != IntegerListNode.field_n) {
           IntegerListNode.field_n.closeDialog((byte) 73);
         }
@@ -92,11 +92,11 @@ final class ClientSecureRandomState {
         GameRequestBuffers.field_a.replaceContent(1, CombatState.field_c);
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isDungeonOverviewActionEnabled(int param0, int param1) {
         boolean stackIn_9_0 = false;
         boolean stackIn_15_0 = false;
         if (param0 != 15204376) {
-          ClientSecureRandomState.a(-31, -32);
+          ClientSecureRandomState.isDungeonOverviewActionEnabled(-31, -32);
         }
         if (4 != param1 &&
           3 != param1) {
@@ -146,7 +146,7 @@ final class ClientSecureRandomState {
         field_d = null;
         field_f = null;
         if (param0 != -68) {
-          ClientSecureRandomState.a((byte) 9);
+          ClientSecureRandomState.openAccountNameSelection((byte) 9);
         }
         field_c = (byte[][]) null;
         field_a = null;

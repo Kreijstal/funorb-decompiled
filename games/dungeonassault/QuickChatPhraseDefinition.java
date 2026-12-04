@@ -262,7 +262,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             }
             var3_int = 1;
             if (10 == param0) {
-              ClientSecureRandomState.a((byte) -61);
+              ClientSecureRandomState.openAccountNameSelection((byte) -61);
               var3_int = 0;
             }
             if (var3_int != 0) {

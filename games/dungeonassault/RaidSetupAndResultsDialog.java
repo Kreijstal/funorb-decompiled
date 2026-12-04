@@ -515,7 +515,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         return (int)(Math.log((double)(this.field_D + 1)) * 250.0 / Math.log(10.0));
     }
 
-    private final void d(byte param0) {
+    private final void showRaidResultCloseButton(byte param0) {
         this.field_s.detachWidget((byte) 30);
         this.field_s = ValidationStatusWidget.a((this.field_a - ClientSocialListSupport.field_i.field_y >> 1) + this.field_k, -ClientSocialListSupport.field_i.field_v + (this.field_i + this.field_j), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -64, TexturedTitleSprite.field_g);
         if (param0 > -86) {
@@ -619,7 +619,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                     this.field_p.announceStolenTreasure((byte) -121);
                     this.showRaidResultMessage(true, 16744448, StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(this.getAnimatedStolenGold(-90))}, ProgressDialog.field_qb, 30496));
                     this.setRaidResultBanner(DungeonRoomType.field_h, 16744448, -84);
-                    this.d((byte) -94);
+                    this.showRaidResultCloseButton((byte) -94);
                   }
                   return;
                 }
@@ -641,7 +641,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
               this.field_p.announceStolenTreasure((byte) -121);
               this.showRaidResultMessage(true, 16744448, StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(this.getAnimatedStolenGold(-90))}, ProgressDialog.field_qb, 30496));
               this.setRaidResultBanner(DungeonRoomType.field_h, 16744448, -84);
-              this.d((byte) -94);
+              this.showRaidResultCloseButton((byte) -94);
               return;
             }
             if (2 == this.field_t) {
@@ -670,7 +670,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                       var5 = var11;
                       this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var11);
                       this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
-                      this.d((byte) -88);
+                      this.showRaidResultCloseButton((byte) -88);
                       return;
                     }
                     var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var4)}, FieldValidationState.field_c, 30496);
@@ -682,14 +682,14 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                 }
                 this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var5);
                 this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
-                this.d((byte) -88);
+                this.showRaidResultCloseButton((byte) -88);
                 return;
               }
             } else {
               if (this.field_t == 4 &&
                 this.field_o.field_k == ConfirmedEmailAvailabilityValidator.field_n) {
                 this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, FindDragonDialog.field_v, -10872);
-                this.d((byte) -108);
+                this.showRaidResultCloseButton((byte) -108);
               }
             }
           }
@@ -728,7 +728,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             this.field_p.announceStolenTreasure((byte) -121);
             this.showRaidResultMessage(true, 16744448, StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(this.getAnimatedStolenGold(-90))}, ProgressDialog.field_qb, 30496));
             this.setRaidResultBanner(DungeonRoomType.field_h, 16744448, -84);
-            this.d((byte) -94);
+            this.showRaidResultCloseButton((byte) -94);
             return;
           }
           if (2 == this.field_t) {
@@ -744,7 +744,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
               var16 = var12;
               this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var12);
               this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
-              this.d((byte) -88);
+              this.showRaidResultCloseButton((byte) -88);
               return;
             }
             if (var4 > 1) {
@@ -753,7 +753,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
               var16 = var13;
               this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var13);
               this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
-              this.d((byte) -88);
+              this.showRaidResultCloseButton((byte) -88);
               return;
             }
             var14 = null;
@@ -763,7 +763,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                 var15 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{((String) (var14)).toUpperCase()}, ClientSecureRandomState.field_a, 30496);
                 this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var15);
                 this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
-                this.d((byte) -88);
+                this.showRaidResultCloseButton((byte) -88);
                 return;
               }
               if ((1 << var7Lifetime1 & var3Lifetime1) == 0) {
@@ -776,13 +776,13 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             var17 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var16.toUpperCase()}, ClientSecureRandomState.field_a, 30496);
             this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var17);
             this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
-            this.d((byte) -88);
+            this.showRaidResultCloseButton((byte) -88);
             return;
           }
           if (this.field_t == 4 &&
             this.field_o.field_k == ConfirmedEmailAvailabilityValidator.field_n) {
             this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, FindDragonDialog.field_v, -10872);
-            this.d((byte) -108);
+            this.showRaidResultCloseButton((byte) -108);
           }
         }
         return;

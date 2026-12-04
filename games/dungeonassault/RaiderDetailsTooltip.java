@@ -188,7 +188,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
         return var26;
     }
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean hasSelectedMenuScreen(int param0, byte param1) {
         int var2 = 35 / ((param1 + 60) / 56);
         return 0 <= param0 ? true : false;
     }
@@ -305,7 +305,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
           if (param14 <= 108) {
             field_l = (String) null;
           }
-          ClientScreenTransitionState.a(param8, param17, param10, -8);
+          ClientScreenTransitionState.checkMenuThemeGuard(param8, param17, param10, -8);
           IntroSlideshow.a(param2, -122, param7, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

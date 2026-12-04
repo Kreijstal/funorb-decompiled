@@ -58,10 +58,10 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         super.advanceDialogAnimation((byte) -113);
         this.field_C = this.field_C + 1;
         if (this.field_C == 100) {
-          this.d(126);
+          this.playEncounterOutcomeAnimation(126);
         }
         if (this.field_C == 115) {
-          this.d(true);
+          this.playEncounterOutcomeSound(true);
         }
         this.field_p.advanceAnimation((byte) 109, 20);
     }
@@ -71,7 +71,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         if (this.field_z == DefaultTextWidgetRenderer.field_s) {
           if (this.field_C < 100) {
             this.field_C = 100;
-            this.d(127);
+            this.playEncounterOutcomeAnimation(127);
           } else {
             if (this.field_C > 175) {
               this.field_d = true;
@@ -99,7 +99,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         field_A = null;
     }
 
-    private final void d(int param0) {
+    private final void playEncounterOutcomeAnimation(int param0) {
         this.field_p.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, this.field_x ? this.field_n.field_n.field_t : this.field_n.field_n.field_v, -10872);
         if (param0 <= 124) {
           return;
@@ -108,10 +108,10 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           RaidMusicPlayback.transitionMusicWithVolume(1024, HorizontalScrollbar.field_B, false, true);
         }
         if (this.field_x) {
-          TriangleMesh.a(-13716, this.field_z, 10);
+          TriangleMesh.advanceTutorialForEvent(-13716, this.field_z, 10);
         } else {
           if (this.field_F.field_h.field_g != 3) {
-            TriangleMesh.a(-13716, this.field_z, 11);
+            TriangleMesh.advanceTutorialForEvent(-13716, this.field_z, 11);
           }
         }
     }
@@ -266,7 +266,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         }
     }
 
-    private final void d(boolean param0) {
+    private final void playEncounterOutcomeSound(boolean param0) {
         if (!param0) {
           this.advanceDialogAnimation((byte) 56);
         }

@@ -21,12 +21,12 @@ final class ChatMessageBuffer {
           field_d = null;
           return;
         }
-        ChatMessageBuffer.a(1);
+        ChatMessageBuffer.initializeAccountMenuOnce(1);
         field_b = null;
         field_d = null;
     }
 
-    final static void a(int param0) {
+    final static void initializeAccountMenuOnce(int param0) {
         if (param0 != 22) {
           return;
         }
@@ -35,8 +35,8 @@ final class ChatMessageBuffer {
         }
         VolumeAdjustedMusicTrack.field_d = ModalDialog.field_S;
         if (VolumeAdjustedMusicTrack.field_d) {
-          InteractiveWidget.h(94);
-          SocialContactNode.g(1);
+          InteractiveWidget.closeStartupAccountDialogs(94);
+          SocialContactNode.initializeAccountMenuScreens(1);
         }
     }
 
