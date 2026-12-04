@@ -95,7 +95,7 @@ final class SecondaryKeyHashTable {
         }
     }
 
-    final static boolean a(Class param0, int param1, String param2) {
+    final static boolean loadNativeLibraryForClass(Class param0, int param1, String param2) {
         try {
           String stackIn_23_2 = null;
           String stackIn_26_2 = null;

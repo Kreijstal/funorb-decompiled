@@ -11,7 +11,7 @@ abstract class IndexedSpriteState {
     int width;
     int trimY;
 
-    final static boolean a(char param0, int param1) {
+    final static boolean isAsciiLetter(char param0, int param1) {
         int var2 = -120 / ((param1 - 22) / 39);
         if (param0 >= 65) {
           if (90 >= param0) {

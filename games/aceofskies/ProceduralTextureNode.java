@@ -17,7 +17,7 @@ abstract class ProceduralTextureNode extends IntrusiveNode {
         explosionSpriteData = null;
     }
 
-    final static void a(SoundPlayback param0, int param1) {
+    final static void removePlaybackFromMixer(SoundPlayback param0, int param1) {
         if (param1 >= -93) {
           return;
         }

@@ -28,7 +28,7 @@ final class OpenGlMaterialEffectManager {
         return this.field_d[param1].isEffectSupported((byte) -124);
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean hasInvalidPasswordLength(String param0, int param1) {
         String stackIn_13_2 = null;
         try {
           if (param0 != null &&
@@ -38,7 +38,7 @@ final class OpenGlMaterialEffectManager {
               return false;
             }
             String var3 = (String) null;
-            OpenGlMaterialEffectManager.a((String) null, 81);
+            OpenGlMaterialEffectManager.hasInvalidPasswordLength((String) null, 81);
             return false;
           }
           return true;
@@ -282,7 +282,7 @@ final class OpenGlMaterialEffectManager {
         this.field_a = param5;
     }
 
-    final boolean a(int param0, int param1, FixedFunctionOpenGlTexture param2) {
+    final boolean bindActiveTextureEffect(int param0, int param1, FixedFunctionOpenGlTexture param2) {
         String stackIn_11_2 = null;
         try {
           if (0 == this.field_i) {

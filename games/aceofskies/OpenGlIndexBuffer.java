@@ -12,10 +12,10 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
     static int field_q;
     static int[] field_t;
 
-    final static byte[] b(int param0, int param1) {
+    final static byte[] getNoisePermutation(int param0, int param1) {
         int var9 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (param0 != -3992) {
-          OpenGlIndexBuffer.c((byte) 102);
+          OpenGlIndexBuffer.getMouseIdleTicks((byte) 102);
         }
         CachedArchiveBytes var2 = (CachedArchiveBytes) (OpenGlMaterialEffect.field_b.getCachedNode((byte) -27, (long)param1));
         if (var2 == null) {
@@ -28,7 +28,7 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
           }
           for (int var5Lifetime1 = 0; var5Lifetime1 < 255; var5Lifetime1++) {
             int var6 = -var5Lifetime1 + 255;
-            int var7 = GameKeyHandler.a(-1, var4, var6);
+            int var7 = GameKeyHandler.nextBoundedRandomInt(-1, var4, var6);
             int var8 = var11[var7];
             var3[var7] = var11[var6];
             var3[511 - var5Lifetime1] = (byte) var8;
@@ -147,7 +147,7 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
         return super.mapBufferForWrite(this.field_a.field_Qc, param0, -10386);
     }
 
-    final static int c(byte param0) {
+    final static int getMouseIdleTicks(byte param0) {
         if (param0 != -37) {
           return -16;
         }

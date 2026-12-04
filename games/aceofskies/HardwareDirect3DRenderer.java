@@ -116,17 +116,17 @@ public final class HardwareDirect3DRenderer extends HardwareRenderer {
           int var10 = this.field_Ec.getRowPitch();
           if (stride == width &&
             var10 == 4 * width) {
-            this.field_Ec.a(pixels, offset, 0, width * height);
+            this.field_Ec.putInts(pixels, offset, 0, width * height);
           } else {
             for (int var11 = 0; var11 < height; var11++) {
-              this.field_Ec.a(pixels, stride * var11 + offset, var10 * var11, width);
+              this.field_Ec.putInts(pixels, stride * var11 + offset, var10 * var11, width);
             }
           }
           var9.UnlockRect();
         }
         this.field_Rc.StretchRect(var9, 0, 0, width, height, var12, x, y, width, height, 0);
-        var9.a(1618);
-        var12.a(1618);
+        var9.getComObjectAddress(1618);
+        var12.getComObjectAddress(1618);
     }
 
     final void applyDirectionalLightPositions(int param0) {

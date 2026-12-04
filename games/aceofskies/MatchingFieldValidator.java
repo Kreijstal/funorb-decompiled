@@ -7,7 +7,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
     static String field_g;
     static String field_h;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, Sprite[] param6, int param7, int param8, int param9, Sprite[] param10, int param11, int param12, BitmapFont param13, Sprite[] param14, BitmapFont param15, int param16, int param17, int param18, int param19, int param20) {
+    final static void initializeOverlayTheme(int param0, int param1, int param2, int param3, int param4, int param5, Sprite[] param6, int param7, int param8, int param9, Sprite[] param10, int param11, int param12, BitmapFont param13, Sprite[] param14, BitmapFont param15, int param16, int param17, int param18, int param19, int param20) {
         String stackIn_6_2 = null;
         String stackIn_9_2 = null;
         String stackIn_12_2 = null;
@@ -106,7 +106,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         field_g = null;
         if (param0 != 8405) {
           BitmapFont var2 = (BitmapFont) null;
-          MatchingFieldValidator.a(43, -66, -29, -19, -97, -21, (Sprite[]) null, -106, -7, 118, (Sprite[]) null, 107, 7, (BitmapFont) null, (Sprite[]) null, (BitmapFont) null, -45, -26, 109, -56, -123);
+          MatchingFieldValidator.initializeOverlayTheme(43, -66, -29, -19, -97, -21, (Sprite[]) null, -106, -7, 118, (Sprite[]) null, 107, 7, (BitmapFont) null, (Sprite[]) null, (BitmapFont) null, -45, -26, 109, -56, -123);
         }
     }
 

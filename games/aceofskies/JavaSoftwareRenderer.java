@@ -309,7 +309,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
           LoginCaptionsAndSpriteLoader discarded$0 = new LoginCaptionsAndSpriteLoader();
           this.allocateSoftwareRenderContexts(1);
           this.bindSoftwareContextToCurrentThread(0);
-          AccountServiceResult.a(true, 0, true);
+          AccountServiceResult.retainRasterPalettes(true, 0, true);
           this.field_h = true;
           this.field_B = (int)MonotonicClientClock.correctedCurrentTimeMillis(-61);
         } catch (Throwable throwable) {
@@ -351,9 +351,9 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         }
         if (x2 == 0) {
           if (y2 < 0) {
-            this.b(x1, y1 + y2, -y2 + 1, argb, blendMode);
+            this.drawClippedVerticalLine(x1, y1 + y2, -y2 + 1, argb, blendMode);
           } else {
-            this.b(x1, y1, y2 + 1, argb, blendMode);
+            this.drawClippedVerticalLine(x1, y1, y2 + 1, argb, blendMode);
           }
           return;
         }
@@ -605,8 +605,8 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
     final void drawRectOutline(int x, int y, int width, int height, int argb, int blendMode) {
         this.drawHorizontalLine(x, y, width, argb, blendMode);
         this.drawHorizontalLine(x, y + height - 1, width, argb, blendMode);
-        this.b(x, y + 1, height - 2, argb, blendMode);
-        this.b(x + width - 1, y + 1, height - 2, argb, blendMode);
+        this.drawClippedVerticalLine(x, y + 1, height - 2, argb, blendMode);
+        this.drawClippedVerticalLine(x + width - 1, y + 1, height - 2, argb, blendMode);
     }
 
     final DepthBuffer createDepthBuffer(int param0, int param1) {
@@ -764,7 +764,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         this.updateRasterizerScanlineOffsets();
     }
 
-    private final void b(int param0, int param1, int param2, int param3, int param4) {
+    private final void drawClippedVerticalLine(int param0, int param1, int param2, int param3, int param4) {
         if (param0 >= this.field_z) {
           if (param0 >= this.field_k) {
             return;
@@ -843,7 +843,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
 
     final void releaseRendererResources() {
         if (this.field_h) {
-          RendererBitmapFont.a(121, false, true);
+          RendererBitmapFont.releaseRasterPaletteReferences(121, false, true);
           this.field_h = false;
         }
         this.field_p = null;

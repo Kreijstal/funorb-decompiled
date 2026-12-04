@@ -15,7 +15,7 @@ public class MapBuffer extends jaclib.memory.NativeBuffer {
         boolean var1_int = true;
         if (this.c != 0) {
           var1_int = (jaggl.OpenGL.glUnmapBufferARB(this.c));
-          this.a(0L, 0);
+          this.setAddressAndSize(0L, 0);
           this.c = 0;
         }
         return (var1_int);
@@ -40,7 +40,7 @@ public class MapBuffer extends jaclib.memory.NativeBuffer {
         if (var4_long == 0L) {
           return false;
         }
-        this.a(var4_long, param1);
+        this.setAddressAndSize(var4_long, param1);
         this.c = param0;
         return true;
     }

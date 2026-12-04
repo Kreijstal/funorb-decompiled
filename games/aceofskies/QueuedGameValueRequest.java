@@ -8,7 +8,7 @@ final class QueuedGameValueRequest extends IntrusiveNode {
     static int field_g;
     int field_f;
 
-    final static boolean a(byte param0, boolean param1) {
+    final static boolean pollLoginSocketConnection(byte param0, boolean param1) {
         try {
           if (null == MenuInputState.field_b) {
             MenuInputState.field_b = ConfirmedEmailAvailabilityValidator.field_j.requestDirectSocket(2, ArchiveLoadingProgress.field_g, FlightGameAndAccountPacketState.field_b);
@@ -33,8 +33,8 @@ final class QueuedGameValueRequest extends IntrusiveNode {
               CommonUiAssetLoader.field_b = stackIn_11_0;
               AlphaWidgetContainer.field_w = stackIn_11_0;
               ArchiveLoadingProgress.field_f = KeyboardIconAndPasswordTextState.field_b;
-              SavedGameListAndBlendState.a(LegacyOpenGlCubeTexture.outgoingPacket, ClientUpdateNoticeState.field_a, EmailAvailabilityRequest.field_d, AlternateNumericLoginCredentials.field_f, 0);
-              AccountServiceResult.a(-34, -1);
+              SavedGameListAndBlendState.writeClientHandshakePreamble(LegacyOpenGlCubeTexture.outgoingPacket, ClientUpdateNoticeState.field_a, EmailAvailabilityRequest.field_d, AlternateNumericLoginCredentials.field_f, 0);
+              AccountServiceResult.flushOutgoingGamePackets(-34, -1);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               Throwable decompiledCaughtException = decompiledCaughtParameter0;
               IOException var3 = (IOException) (Object) decompiledCaughtException;

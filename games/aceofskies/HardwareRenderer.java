@@ -195,7 +195,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     abstract void applyTextureColorCombineMode(int param0);
 
-    final void a(boolean param0, boolean param1, int param2, int param3) {
+    final void bindMaterialTexture(boolean param0, boolean param1, int param2, int param3) {
         boolean stackIn_7_1 = false;
         boolean decompiledFrameRemainder0 = true;
         int var14 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -278,7 +278,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         return this.field_t;
     }
 
-    final void e(boolean param0, int param1) {
+    final void setAlphaBlendMode(boolean param0, int param1) {
         int var5 = 0;
         int var4 = 0;
         SimpleDisplayAndRendererFeatureState var3 = null;
@@ -324,11 +324,11 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     final void drawRectOutline(int x, int y, int width, int height, int argb, int blendMode) {
         float var7 = this.getPixelCenterOffset((byte) 42);
-        this.F(103);
+        this.useTwoDimensionalRenderState(103);
         this.setTextureFactorColor((byte) -74, argb);
         this.setTextureColorSource((byte) 122, 0, GameKeyHandler.field_a);
         this.setTextureAlphaSource(GameKeyHandler.field_a, 0, 0);
-        this.e(true, blendMode);
+        this.setAlphaBlendMode(true, blendMode);
         this.field_ec.setScale((float)(height - 1), (float)(width - 1), 1.0f, -125);
         this.field_ec.translate(-var7 + (float)y, (byte) -125, 0.0f, -var7 + (float)x);
         this.useDrawModelViewTransform((byte) 127);
@@ -527,7 +527,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     abstract void applyDirectionalLightPositions(int param0);
 
-    private final void g(byte param0) {
+    private final void rebuildPixelProjection(byte param0) {
         if (param0 >= -99) {
           this.field_C = (HardwareIndexBuffer) null;
         }
@@ -574,7 +574,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
     }
 
-    final int H(int param0) {
+    final int getWaterShaderIntensity(int param0) {
         if (param0 <= 20) {
           return 17;
         }
@@ -813,7 +813,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
             this.field_Z = var11.width;
             this.field_jb = var11.height;
             this.field_m = param5;
-            AccountServiceResult.a(false, 0, true);
+            AccountServiceResult.retainRasterPalettes(false, 0, true);
             if (null != this.field_a) {
               this.field_z = new HardwareTextureCache(this, this.field_a);
               this.field_i = new jagex3.graphics2.hw.NativeInterface(this.field_a.getTextureCount(28060), this.field_m);
@@ -926,7 +926,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
     }
 
-    final int j(byte param0) {
+    final int getWaterShaderDepthScale(byte param0) {
         if (param0 != 5) {
           this.drawPositionOnlyGeometry(-28);
         }
@@ -1014,13 +1014,13 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     final void prepareUntexturedGeometry(int param0) {
         if (this.field_Yb != 4) {
-          this.c(true);
+          this.usePixelProjection(true);
           this.setFogAllowed(false, false);
           this.setLightingEnabled(false, 256);
           this.setDepthTestEnabled((byte) -1, false);
           this.setDepthWriteEnabled(-32, false);
-          this.a(false, false, -2, 3);
-          this.e(true, 1);
+          this.bindMaterialTexture(false, false, -2, 3);
+          this.setAlphaBlendMode(true, 1);
           this.setTextureCombineMode(0, false);
           this.field_Yb = 4;
         }
@@ -1039,11 +1039,11 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     }
 
     final void fillRect(int x, int y, int width, int height, int argb, int blendMode) {
-        this.F(86);
+        this.useTwoDimensionalRenderState(86);
         this.setTextureFactorColor((byte) -74, argb);
         this.setTextureColorSource((byte) 121, 0, GameKeyHandler.field_a);
         this.setTextureAlphaSource(GameKeyHandler.field_a, 0, 0);
-        this.e(true, blendMode);
+        this.setAlphaBlendMode(true, blendMode);
         this.field_ec.setScale((float)height, (float)width, 1.0f, -84);
         this.field_ec.translateByIntegers(y, x, 0, 125);
         this.useDrawModelViewTransform((byte) 110);
@@ -1180,7 +1180,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         return this.field_kb.getHardwareCubeTexture(0);
     }
 
-    final int q(int param0) {
+    final int getWaterTextureConstantColor(int param0) {
         if (param0 != 0) {
           return -88;
         }
@@ -1253,7 +1253,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
     }
 
-    final int n(byte param0) {
+    final int getWaterShaderPlaneDistance(byte param0) {
         if (param0 >= -81) {
           return 6;
         }
@@ -1470,7 +1470,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         return this.field_x;
     }
 
-    final void S(int param0) {
+    final void useIdentityProjection(int param0) {
         if (param0 != -32) {
           return;
         }
@@ -1591,12 +1591,12 @@ abstract class HardwareRenderer extends GraphicsRenderer {
           this.field_Ab = false;
         }
         if (this.field_Yb != 2) {
-          this.c(true);
+          this.usePixelProjection(true);
           this.setFogAllowed(false, false);
           this.setLightingEnabled(false, 256);
           this.setDepthTestEnabled((byte) -1, false);
           this.setDepthWriteEnabled(-32, false);
-          this.a(false, false, -2, 3);
+          this.bindMaterialTexture(false, false, -2, 3);
           this.field_Yb = 2;
         }
     }
@@ -1671,7 +1671,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
             java.awt.Canvas var2 = (java.awt.Canvas) (var1_ref.nextElement());
             this.releaseCanvasSurface(0, var2, this.field_gb.get(var2));
           }
-          RendererBitmapFont.a(63, true, false);
+          RendererBitmapFont.releaseRasterPaletteReferences(63, true, false);
           this.field_i.release();
           this.field_qc = true;
         }
@@ -1716,7 +1716,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         this.field_M = param3;
         this.invalidateOrthographicProjection(-68);
         this.invalidatePerspectiveProjection(-23858);
-        this.S(-32);
+        this.useIdentityProjection(-32);
         this.clearHardwareRenderTargetReference(-7);
     }
 
@@ -1736,7 +1736,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
     }
 
-    final void c(boolean param0) {
+    final void usePixelProjection(boolean param0) {
         if (!param0) {
           this.releaseRendererResources();
         }
@@ -1746,7 +1746,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
           if (var2.usesProjectionTransform((byte) -92)) {
             this.invalidateHardwareModelView(true);
           }
-          this.g((byte) -122);
+          this.rebuildPixelProjection((byte) -122);
           this.field_N = this.field_yb;
           this.refreshMaterialProjection(false);
           this.field_Yb = this.field_Yb & -25;
@@ -1812,11 +1812,11 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         if (!this.uploadLineEndpointVertices(var8 + (float)y2, (float)x1, (float)y1, 0.0f, (byte) 47, 0.0f, var7 + (float)x2)) {
           return;
         }
-        this.F(84);
+        this.useTwoDimensionalRenderState(84);
         this.setTextureFactorColor((byte) -74, argb);
         this.setTextureColorSource((byte) 124, 0, GameKeyHandler.field_a);
         this.setTextureAlphaSource(GameKeyHandler.field_a, 0, 0);
-        this.e(true, blendMode);
+        this.setAlphaBlendMode(true, blendMode);
         this.resetDrawTransform((byte) 120);
         this.setMultisamplingEnabled((byte) -117, false);
         this.drawPositionOnlyGeometry(0);
@@ -1853,7 +1853,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void d(byte param0) {
+    private final void rebuildOrthographicProjection(byte param0) {
         if (param0 < 25) {
           this.setClip(-57, 60, -65, 127);
         }
@@ -1914,14 +1914,14 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         this.field_r = param0 & 2147483647;
     }
 
-    private final void F(int param0) {
+    private final void useTwoDimensionalRenderState(int param0) {
         if (this.field_Yb != 1) {
-          this.c(true);
+          this.usePixelProjection(true);
           this.setFogAllowed(false, false);
           this.setLightingEnabled(false, 256);
           this.setDepthTestEnabled((byte) -1, false);
           this.setDepthWriteEnabled(-32, false);
-          this.a(false, false, -2, 3);
+          this.bindMaterialTexture(false, false, -2, 3);
           this.setTextureCombineMode(1, false);
           this.setActiveTextureBinding(this.field_Kb, -9135);
           this.field_Yb = 1;
@@ -1983,7 +1983,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
           this.field_hb = false;
         }
         this.field_hb = false;
-        this.d((byte) 82);
+        this.rebuildOrthographicProjection((byte) 82);
         if (this.field_bb == SoftwareScanlineMask.field_f) {
           this.refreshMaterialProjection(false);
         }

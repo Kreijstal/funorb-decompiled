@@ -8,7 +8,7 @@ final class MicrosoftCursorController extends com.ms.dll.Callback {
     private volatile int field_e;
     private boolean field_c;
 
-    final void a(boolean param0, java.awt.Component param1, int param2) {
+    final void setSystemCursorVisible(boolean param0, java.awt.Component param1, int param2) {
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         com.ms.awt.WComponentPeer var9 = (com.ms.awt.WComponentPeer) null;

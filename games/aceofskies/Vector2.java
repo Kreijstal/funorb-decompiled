@@ -6,7 +6,7 @@ final class Vector2 {
     double x;
     double y;
 
-    final static String a(String param0, String param1, ResourceArchive param2, int param3) {
+    final static String formatArchiveLoadingProgress(String param0, String param1, ResourceArchive param2, int param3) {
         String stackIn_11_2 = null;
         String stackIn_14_2 = null;
         String stackIn_17_2 = null;
@@ -86,7 +86,7 @@ final class Vector2 {
         }
     }
 
-    final static boolean a(String param0, int param1) {
+    final static boolean hasUniformCharacters(String param0, int param1) {
         String stackIn_14_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -194,7 +194,7 @@ final class Vector2 {
         this.resetVectorToOrigin(1);
     }
 
-    final static void a(int param0) {
+    final static void applyQueuedKeyboardChanges(int param0) {
         int var2 = 0;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {

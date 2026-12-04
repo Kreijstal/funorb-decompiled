@@ -9,7 +9,7 @@ final class Direct3DRendererFactory {
             if (!OpenGlVertexLayout.loadHardwareRendererLibraries(true)) {
               throw new RuntimeException("");
             }
-            if (!GzipInflater.a("jagdx", (byte) -16)) {
+            if (!GzipInflater.loadClientNativeLibrary("jagdx", (byte) -16)) {
               throw new RuntimeException("");
             }
             Class var5 = Class.forName("HardwareDirect3DRenderer");

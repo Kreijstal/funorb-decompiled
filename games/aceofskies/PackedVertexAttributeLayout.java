@@ -5,7 +5,7 @@ final class PackedVertexAttributeLayout {
     private long field_a;
     private int field_b;
 
-    final static void a(int param0) {
+    final static void clearMeshPriorityBucketCounts(int param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           int[] var5 = HardwareRendererNativeHeap.field_i;
@@ -89,7 +89,7 @@ final class PackedVertexAttributeLayout {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, boolean param15) {
+    final static void drawHalfBlendedRgbTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, boolean param15) {
         int var17 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (param1 >= param8) {
           if (param4 > param1) {

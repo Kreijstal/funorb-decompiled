@@ -7,22 +7,22 @@ final class TextSubstitutionAndClockState {
     int field_d;
     static long field_c;
 
-    final static void a(BitmapFont param0, int param1, int param2, BitmapFont param3) {
+    final static void configureOverlayFonts(BitmapFont param0, int param1, int param2, BitmapFont param3) {
         AccountInputAndTooltipState.field_c = param0;
         FixedCapacityNodeCache.field_g = param1;
         FlightSession.field_e = param3;
-        SoftCacheReference.a(SoftwareRasterizer.framebufferHeight / 2, SoftwareRasterizer.stride / 2, (byte) 74);
+        SoftCacheReference.setMenuCenter(SoftwareRasterizer.framebufferHeight / 2, SoftwareRasterizer.stride / 2, (byte) 74);
         if (param2 != 24097) {
           return;
         }
         try {
-          OpenGlMaterialEffect.a(param3.capitalXAscent + param3.maxDescent, param0.maxDescent + param0.capitalXAscent, -79, param3.capitalXAscent, param0.capitalXAscent);
+          OpenGlMaterialEffect.configureOverlayRowMetrics(param3.capitalXAscent + param3.maxDescent, param0.maxDescent + param0.capitalXAscent, -79, param3.capitalXAscent, param0.capitalXAscent);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "sn.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final boolean a(RendererContextState param0, int param1) {
+    final boolean canReuseRenderer(RendererContextState param0, int param1) {
         String stackIn_8_2 = null;
         try {
           if (param1 == 0) {
@@ -61,7 +61,7 @@ final class TextSubstitutionAndClockState {
                 break;
               }
               String var7_ref_String = param0.substring(2 + var6_int, var5);
-              if (!CancelCaptionAndSpriteAssets.a(10, (CharSequence) ((Object) var7_ref_String))) {
+              if (!CancelCaptionAndSpriteAssets.isValidDecimalInteger(10, (CharSequence) ((Object) var7_ref_String))) {
                 continue;
               }
               if (var5 >= var3_int) {
@@ -98,7 +98,7 @@ final class TextSubstitutionAndClockState {
               break;
             }
             String var9 = param0.substring(var8Lifetime1 + 2, var5Lifetime1);
-            if (!CancelCaptionAndSpriteAssets.a(10, (CharSequence) ((Object) var9))) {
+            if (!CancelCaptionAndSpriteAssets.isValidDecimalInteger(10, (CharSequence) ((Object) var9))) {
               continue;
             }
             if (var5Lifetime1 >= var3_int) {
@@ -137,12 +137,12 @@ final class TextSubstitutionAndClockState {
         return super.toString();
     }
 
-    final boolean a(byte param0, TextSubstitutionAndClockState param1) {
+    final boolean isSameRendererKind(byte param0, TextSubstitutionAndClockState param1) {
         String stackIn_9_2 = null;
         try {
           if (param0 != -73) {
             RendererContextState var4 = (RendererContextState) null;
-            this.a((RendererContextState) null, 115);
+            this.canReuseRenderer((RendererContextState) null, 115);
           }
           boolean stackIn_5_0 = (this.field_d == param1.field_d);
           return stackIn_5_0;

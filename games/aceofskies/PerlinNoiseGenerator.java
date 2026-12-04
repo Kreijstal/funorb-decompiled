@@ -53,14 +53,14 @@ final class PerlinNoiseGenerator extends ProceduralTextureNode {
             if (!this.field_n) {
               for (int var10 = 0; IndexBufferBinding.field_d > var10; var10++) {
                 int var4_int = this.field_q * NetworkGameClient.field_v[var10];
-                int var6 = this.a(false, var4_int * var8 >> 12, var17, var18, var11, var14, var12);
+                int var6 = this.samplePerlinNoise(false, var4_int * var8 >> 12, var17, var18, var11, var14, var12);
                 param1[var10] = var6 * var9 >> 12;
               }
               return;
             }
             for (int var10Lifetime3 = 0; var10Lifetime3 < IndexBufferBinding.field_d; var10Lifetime3++) {
               int var4_intLifetime3 = this.field_q * NetworkGameClient.field_v[var10Lifetime3];
-              int var6Lifetime3 = this.a(false, var4_intLifetime3 * var8 >> 12, var17, var18, var11, var14, var12);
+              int var6Lifetime3 = this.samplePerlinNoise(false, var4_intLifetime3 * var8 >> 12, var17, var18, var11, var14, var12);
               var6Lifetime3 = var6Lifetime3 * var9 >> 12;
               param1[var10Lifetime3] = 2048 + (var6Lifetime3 >> 1);
             }
@@ -84,7 +84,7 @@ final class PerlinNoiseGenerator extends ProceduralTextureNode {
             int var14Lifetime1 = OpenGlBuffer.field_h[var11Lifetime1];
             for (int var10Lifetime1 = 0; var10Lifetime1 < IndexBufferBinding.field_d; var10Lifetime1++) {
               int var4_intLifetime1 = this.field_q * NetworkGameClient.field_v[var10Lifetime1];
-              int var6Lifetime1 = this.a(false, var4_intLifetime1 * var8Lifetime1 >> 12, var17Lifetime1, var18Lifetime1, var11Lifetime1, var14Lifetime1, var12Lifetime1);
+              int var6Lifetime1 = this.samplePerlinNoise(false, var4_intLifetime1 * var8Lifetime1 >> 12, var17Lifetime1, var18Lifetime1, var11Lifetime1, var14Lifetime1, var12Lifetime1);
               param1[var10Lifetime1] = var6Lifetime1 * var9Lifetime1 >> 12;
             }
           }
@@ -110,7 +110,7 @@ final class PerlinNoiseGenerator extends ProceduralTextureNode {
                 for (var10Lifetime2 = 0; var10Lifetime2 < IndexBufferBinding.field_d; var10Lifetime2++) {
                   var4_intLifetime2 = NetworkGameClient.field_v[var10Lifetime2] * this.field_q;
                   boolean stackIn_27_1 = !(param0);
-                  var6Lifetime2 = this.a(stackIn_27_1, var8Lifetime2 * var4_intLifetime2 >> 12, var17Lifetime2, var18Lifetime2, var11Lifetime2, var14Lifetime2, var12Lifetime2);
+                  var6Lifetime2 = this.samplePerlinNoise(stackIn_27_1, var8Lifetime2 * var4_intLifetime2 >> 12, var17Lifetime2, var18Lifetime2, var11Lifetime2, var14Lifetime2, var12Lifetime2);
                   var6Lifetime2 = param1[var10Lifetime2] + (var6Lifetime2 * var9Lifetime2 >> 12);
                   param1[var10Lifetime2] = 2048 + (var6Lifetime2 >> 1);
                 }
@@ -118,7 +118,7 @@ final class PerlinNoiseGenerator extends ProceduralTextureNode {
                 for (var10Lifetime2 = 0; IndexBufferBinding.field_d > var10Lifetime2; var10Lifetime2++) {
                   var4_intLifetime2 = this.field_q * NetworkGameClient.field_v[var10Lifetime2];
                   boolean stackIn_33_1 = !(param0);
-                  var6Lifetime2 = this.a(stackIn_33_1, var4_intLifetime2 * var8Lifetime2 >> 12, var17Lifetime2, var18Lifetime2, var11Lifetime2, var14Lifetime2, var12Lifetime2);
+                  var6Lifetime2 = this.samplePerlinNoise(stackIn_33_1, var4_intLifetime2 * var8Lifetime2 >> 12, var17Lifetime2, var18Lifetime2, var11Lifetime2, var14Lifetime2, var12Lifetime2);
                   param1[var10Lifetime2] = param1[var10Lifetime2] + (var9Lifetime2 * var6Lifetime2 >> 12);
                 }
               }
@@ -141,7 +141,7 @@ final class PerlinNoiseGenerator extends ProceduralTextureNode {
 
     final void initializeNoiseGenerator(int param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
-        this.field_i = OpenGlIndexBuffer.b(-3992, this.field_m);
+        this.field_i = OpenGlIndexBuffer.getNoisePermutation(-3992, this.field_m);
         this.initializeOctaveTables(98);
         if (param0 != 1) {
           this.field_i = (byte[]) null;
@@ -157,20 +157,20 @@ final class PerlinNoiseGenerator extends ProceduralTextureNode {
         }
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void updateFullscreenDisplayMode(byte param0, boolean param1) {
         int var2;
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (param0 > -72) {
           field_p = (byte[][]) null;
         }
         if (0 >= SimpleDisplayAndRendererFeatureState.field_a) {
-          var2 = (!RadialSelectorWidget.b(true)) ? 1 : 0;
+          var2 = (!RadialSelectorWidget.isOfflineEntrySelected(true)) ? 1 : 0;
         } else {
           if (OpenGlTurbulenceVolume.field_s != null) {
             CheckboxPainter.field_a = OpenGlTurbulenceVolume.field_s.enterFullscreen((byte) -111);
             ClientTimingAndSocketCleanupState.notifyBrowserResize(2, 64);
           } else {
-            CheckboxPainter.field_a = CommonUiArchiveAndFullscreenState.a(AccountValidationOutcome.field_b, 0, 640, 0, 0, 480);
+            CheckboxPainter.field_a = CommonUiArchiveAndFullscreenState.createFullscreenCanvas(AccountValidationOutcome.field_b, 0, 640, 0, 0, 480);
           }
           if (CheckboxPainter.field_a != null) {
             LoginIdentifierInput.detachCanvasInputListeners(CheckboxPainter.field_a, 74);
@@ -181,11 +181,11 @@ final class PerlinNoiseGenerator extends ProceduralTextureNode {
         }
         if (null == OpenGlTurbulenceVolume.field_s &&
           HardwareReflectionCubeMapEffect.field_h) {
-          MenuScreen.a((byte) -119, var2, param1);
+          MenuScreen.showGameOverlay((byte) -119, var2, param1);
         }
     }
 
-    private final int a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final int samplePerlinNoise(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int stackIn_9_0 = 0;
         int stackIn_13_0 = 0;
         int stackIn_18_0 = 0;

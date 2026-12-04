@@ -27,12 +27,12 @@ final class CachedArchiveProvider extends ArchiveProvider {
     private long field_x;
     private boolean field_i;
 
-    final static byte[] a(byte[] param0, byte param1) {
+    final static byte[] copyBytes(byte[] param0, byte param1) {
         String stackIn_7_2 = null;
         try {
           if (param1 <= 105) {
             String var4 = (String) null;
-            CachedArchiveProvider.a((String) null, 109);
+            CachedArchiveProvider.findSocialContactByName((String) null, 109);
           }
           int var2_int = param0.length;
           byte[] var3 = new byte[var2_int];
@@ -53,7 +53,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
         }
     }
 
-    final static ContactListEntry a(String param0, int param1) {
+    final static ContactListEntry findSocialContactByName(String param0, int param1) {
         String stackIn_21_2 = null;
         try {
           if (HardwareRendererNativeHeap.field_g == null) {
@@ -154,8 +154,8 @@ final class CachedArchiveProvider extends ArchiveProvider {
         return var4;
     }
 
-    final static void b(boolean param0) {
-        GuestPlayConfirmationForm.a(1, param0, AccountInputAndTooltipState.field_b, FixedFunctionOpenGlTexture.field_e);
+    final static void restoreAccountLoginForm(boolean param0) {
+        GuestPlayConfirmationForm.showLoginDialogWithPrefilledFields(1, param0, AccountInputAndTooltipState.field_b, FixedFunctionOpenGlTexture.field_e);
         HardwareTextureFallbackEffect.field_f = true;
     }
 
@@ -392,7 +392,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
         field_r = null;
         field_k = null;
         if (param0 <= 72) {
-          CachedArchiveProvider.b(false);
+          CachedArchiveProvider.restoreAccountLoginForm(false);
         }
         field_A = null;
     }
@@ -555,7 +555,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
         return (ArchiveRequest) (var4);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7) {
+    final static void uploadOpenGlMipLevels(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7) {
         String stackIn_29_2 = null;
         int var28 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {

@@ -6,7 +6,7 @@ final class AccountDialogInputState {
     static BitmapFont field_c;
     static int field_a;
 
-    final static boolean a(boolean param0, PacketBuffer param1) {
+    final static boolean readBooleanByte(boolean param0, PacketBuffer param1) {
         String stackIn_10_2 = null;
         try {
           int var2_int = param1.readUnsignedByte(119);
@@ -39,7 +39,7 @@ final class AccountDialogInputState {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean isAccountInterfaceReady(byte param0) {
         boolean stackIn_7_0 = false;
         if (param0 > -41) {
           return false;
@@ -47,7 +47,7 @@ final class AccountDialogInputState {
         if (InstrumentPatch.field_p) {
           stackIn_7_0 = true;
         } else {
-          if (RadialSelectorWidget.b(true)) {
+          if (RadialSelectorWidget.isOfflineEntrySelected(true)) {
             return true;
           }
           stackIn_7_0 = false;

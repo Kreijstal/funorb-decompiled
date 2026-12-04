@@ -17,7 +17,7 @@ final class FullscreenTimeoutNoticeState {
         field_c = null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean isLoginStartupAllowed(int param0) {
         if (param0 > -10) {
           FullscreenTimeoutNoticeState.clearFullscreenTimeoutSharedReferences(119);
           return true;
@@ -28,12 +28,12 @@ final class FullscreenTimeoutNoticeState {
     final static IndexedSprite[] loadIndexedSpriteFramesById(int param0, int param1, int param2, ResourceArchive param3) {
         String stackIn_8_2 = null;
         try {
-          if (!GuestPlayConfirmationForm.a(param3, (byte) -127, param2, param1)) {
+          if (!GuestPlayConfirmationForm.decodeArchivedSpriteSheet(param3, (byte) -127, param2, param1)) {
             Object stackIn_2_0 = null;
             return (IndexedSprite[]) (stackIn_2_0);
           }
           int var4_int = -91 / ((34 - param0) / 38);
-          IndexedSprite[] stackIn_4_0 = GameAudioAndFullscreenSupport.a(-125);
+          IndexedSprite[] stackIn_4_0 = GameAudioAndFullscreenSupport.buildDecodedIndexedSpriteFrames(-125);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

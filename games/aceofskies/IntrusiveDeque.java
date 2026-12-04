@@ -48,7 +48,7 @@ final class IntrusiveDeque {
         return null;
     }
 
-    final static int a(int param0, OpenGlTextureCombineMode param1) {
+    final static int getOpenGlTextureCombineOperation(int param0, OpenGlTextureCombineMode param1) {
         String stackIn_20_2 = null;
         try {
           int var2_int = 80 / ((-18 - param0) / 45);
@@ -87,7 +87,7 @@ final class IntrusiveDeque {
         }
     }
 
-    final static int a(boolean param0, String param1, boolean param2) {
+    final static int measureOverlayText(boolean param0, String param1, boolean param2) {
         String stackIn_11_2 = null;
         try {
           if (!param0) {
@@ -148,7 +148,7 @@ final class IntrusiveDeque {
           return;
         }
         OpenGlTextureCombineMode var2 = (OpenGlTextureCombineMode) null;
-        IntrusiveDeque.a(-73, (OpenGlTextureCombineMode) null);
+        IntrusiveDeque.getOpenGlTextureCombineOperation(-73, (OpenGlTextureCombineMode) null);
         field_d = null;
         field_a = null;
     }
@@ -162,7 +162,7 @@ final class IntrusiveDeque {
           node.next = this.sentinel;
           if (obfuscationGuard < 65) {
             String var4 = (String) null;
-            IntrusiveDeque.a(false, (String) null, true);
+            IntrusiveDeque.measureOverlayText(false, (String) null, true);
           }
           node.previous.next = node;
           node.next.previous = node;
@@ -203,7 +203,7 @@ final class IntrusiveDeque {
     final IntrusiveNode next(byte obfuscationGuard) {
         if (obfuscationGuard != 103) {
           String var3 = (String) null;
-          IntrusiveDeque.a(false, (String) null, true);
+          IntrusiveDeque.measureOverlayText(false, (String) null, true);
           IntrusiveNode var2 = this.traversalCursor;
           if (var2 != this.sentinel) {
             this.traversalCursor = var2.next;

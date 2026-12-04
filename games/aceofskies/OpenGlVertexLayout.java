@@ -10,14 +10,14 @@ final class OpenGlVertexLayout extends HardwareVertexLayout {
     static String[] field_e;
 
     final static boolean loadHardwareRendererLibraries(boolean param0) {
-        if (!GzipInflater.a("jaclib", (byte) -16)) {
+        if (!GzipInflater.loadClientNativeLibrary("jaclib", (byte) -16)) {
           return false;
         }
         if (param0) {
-          return GzipInflater.a("hw3d", (byte) -16);
+          return GzipInflater.loadClientNativeLibrary("hw3d", (byte) -16);
         }
         pendingScoreSubmissions = (IntrusiveDeque) null;
-        return GzipInflater.a("hw3d", (byte) -16);
+        return GzipInflater.loadClientNativeLibrary("hw3d", (byte) -16);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -31,10 +31,10 @@ final class OpenGlVertexLayout extends HardwareVertexLayout {
         }
     }
 
-    final static void b(boolean param0) {
+    final static void registerSessionOverlayMenu(boolean param0) {
         OpenGlBuffer.menuActions[4] = new int[]{5};
         if (!param0) {
-          OpenGlVertexLayout.b(false);
+          OpenGlVertexLayout.registerSessionOverlayMenu(false);
         }
         GlyphMask.menuScreens[4] = new MenuScreen(4);
         GraphicsMemoryHeap.registerMenuLayout(32, new int[]{8, 9, 10, 21, 5, 20}, 400, 30, 2, 468, (byte) 120);
@@ -42,16 +42,16 @@ final class OpenGlVertexLayout extends HardwareVertexLayout {
         if (SimpleDisplayAndRendererFeatureState.field_a <= 0) {
           TextLineMetrics.returnMenuId = 0;
           if ((64 & DraggableWidgetContainer.field_D) != 0) {
-            OpenGlDisplayListBlock.c(true);
+            OpenGlDisplayListBlock.registerInitialMenuScreen(true);
             return;
           }
           if (PasswordInstructionsAndReloadLabels.field_d < 2) {
             return;
           }
-          OpenGlDisplayListBlock.c(true);
+          OpenGlDisplayListBlock.registerInitialMenuScreen(true);
           return;
         }
-        if (RadialSelectorWidget.a(AccountValidationOutcome.field_b, (byte) 75)) {
+        if (RadialSelectorWidget.isPlatformFullscreenAvailable(AccountValidationOutcome.field_b, (byte) 75)) {
           GraphicsMemoryHeap.registerMenuLayout(32, new int[]{1, 12, 13, 4, 3, 7}, 180, 170, 1, 470, (byte) 121);
           GlyphMask.menuScreens[1] = new MenuScreen(1);
           GraphicsMemoryHeap.registerMenuLayout(32, new int[]{12, 13, 4, 5}, 180, 170, 7, 470, (byte) 87);
@@ -59,11 +59,11 @@ final class OpenGlVertexLayout extends HardwareVertexLayout {
         }
         TextLineMetrics.returnMenuId = 0;
         if ((64 & DraggableWidgetContainer.field_D) != 0) {
-          OpenGlDisplayListBlock.c(true);
+          OpenGlDisplayListBlock.registerInitialMenuScreen(true);
           return;
         }
         if (PasswordInstructionsAndReloadLabels.field_d >= 2) {
-          OpenGlDisplayListBlock.c(true);
+          OpenGlDisplayListBlock.registerInitialMenuScreen(true);
           return;
         }
     }

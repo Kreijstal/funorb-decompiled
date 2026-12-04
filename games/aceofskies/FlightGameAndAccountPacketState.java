@@ -6,7 +6,7 @@ final class FlightGameAndAccountPacketState {
     static boolean[] field_a;
     static FlightSession flightSession;
 
-    final static void a(int param0, byte param1, FullscreenUnavailableAndAccountState param2) {
+    final static void writeRankingQuery(int param0, byte param1, FullscreenUnavailableAndAccountState param2) {
         try {
           if (param1 != -92) {
             FlightGameAndAccountPacketState.clearStaticReferences((byte) -18);

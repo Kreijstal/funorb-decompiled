@@ -45,8 +45,8 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
         }
     }
 
-    private final void h(int param0) {
-        int var2 = this.field_b.n((byte) -103);
+    private final void enableUnderwaterVertexProgram(int param0) {
+        int var2 = this.field_b.getWaterShaderPlaneDistance((byte) -103);
         AffineTransform3D var3 = this.field_b.getViewTransform(-11198);
         if (this.field_f) {
           jaggl.OpenGL.glBindProgramARB(34336, var2 == 2147483647 ? this.field_g.field_d : this.field_j.field_d);
@@ -187,7 +187,7 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
         }
     }
 
-    final static void f(int param0) {
+    final static void clearSpriteDecodeBuffers(int param0) {
         ProceduralTextureNode.field_e = null;
         SpriteWidthAndTextureCoordinateState.field_b = null;
         FullscreenNoticeType.field_a = null;
@@ -207,9 +207,9 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
           int var3 = this.field_b.getNearClipDistance();
           float var4 = (float)var2 - 0.125f * (float)(-var3 + var2);
           float var5 = (float)var2 - (float)(-var3 + var2) * 0.25f;
-          jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 0, var5, var4, 1.0f / (float)this.field_b.j((byte) 5), (float)this.field_b.H(param0 ^ 111) / 255.0f);
+          jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 0, var5, var4, 1.0f / (float)this.field_b.getWaterShaderDepthScale((byte) 5), (float)this.field_b.getWaterShaderIntensity(param0 ^ 111) / 255.0f);
           this.field_b.setActiveTextureStage(1, (byte) 52);
-          this.field_b.setTextureFactorColor((byte) -74, this.field_b.q(0));
+          this.field_b.setTextureFactorColor((byte) -74, this.field_b.getWaterTextureConstantColor(0));
           this.field_b.setActiveTextureStage(0, (byte) 35);
         }
         if (param0 == 10) {
@@ -228,7 +228,7 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
           this.field_b.setTextureColorArgument(true, 2, true, CipherPacketBuffer.field_p, false);
           this.field_b.setTextureAlphaSource(ArchiveNetworkClient.field_i, 0, 0);
           this.field_b.setActiveTextureStage(0, (byte) 109);
-          this.h(-23521);
+          this.enableUnderwaterVertexProgram(-23521);
           return;
         }
         this.field_k = false;
@@ -240,7 +240,7 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
         this.field_b.setTextureColorArgument(true, 2, true, CipherPacketBuffer.field_p, false);
         this.field_b.setTextureAlphaSource(ArchiveNetworkClient.field_i, 0, 0);
         this.field_b.setActiveTextureStage(0, (byte) 109);
-        this.h(-23521);
+        this.enableUnderwaterVertexProgram(-23521);
     }
 
     static {

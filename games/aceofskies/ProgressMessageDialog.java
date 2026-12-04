@@ -33,7 +33,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           int var6_int = 80 % ((param4 + 27) / 61);
           if (!this.field_X) {
-            LayeredWidgetStyle.a((byte) 103, "tochangedisplayname.ws", EditableTextField.m(125));
+            LayeredWidgetStyle.openAppletRelativePage((byte) 103, "tochangedisplayname.ws", EditableTextField.getActiveApplet(125));
             return;
           }
           CommonUiArchiveAndFontState.setAccountActionCode(3, 20665);
@@ -60,7 +60,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
         this.field_z = false;
         if (this.field_cb) {
-          ArchiveNetworkClient.a(-21);
+          ArchiveNetworkClient.showReconnectLoginDialog(-21);
           return;
         }
         if (!this.field_V) {

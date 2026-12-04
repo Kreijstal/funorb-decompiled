@@ -90,7 +90,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (this.field_z != param1) {
             return;
           }
-          CachedArchiveProvider.b(true);
+          CachedArchiveProvider.restoreAccountLoginForm(true);
           this.field_y.closeDialog((byte) 119);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

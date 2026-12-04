@@ -42,7 +42,7 @@ final class RendererStateSnapshot {
         }
     }
 
-    final static int a(String param0, int param1, int param2, String param3, boolean param4, String param5, int param6) {
+    final static int pollAccountCreation(String param0, int param1, int param2, String param3, boolean param4, String param5, int param6) {
         String stackIn_8_2 = null;
         String stackIn_11_2 = null;
         String stackIn_14_2 = null;
@@ -53,7 +53,7 @@ final class RendererStateSnapshot {
             return stackIn_2_0;
           }
           LoginIdentifierInput var8 = new LoginIdentifierInput(param3);
-          int stackIn_4_0 = HardwareAnimatedVolumeEffect.a(var8, param2, param5, param4, param1 ^ -120, param6, var7);
+          int stackIn_4_0 = HardwareAnimatedVolumeEffect.pollAccountRequest(var8, param2, param5, param4, param1 ^ -120, param6, var7);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -93,16 +93,16 @@ final class RendererStateSnapshot {
         RendererStateSnapshot.clearStaticReferences(26);
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendQueuedRankingQueries(byte param0, int param1) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           FullscreenUnavailableAndAccountState var5 = (FullscreenUnavailableAndAccountState) (IntrusiveDequeCursor.field_b.first(268435455));
           if (param0 != 84) {
             String var4 = (String) null;
-            RendererStateSnapshot.a((String) null, 4, -49, (String) null, false, (String) null, 101);
+            RendererStateSnapshot.pollAccountCreation((String) null, 4, -49, (String) null, false, (String) null, 101);
           }
           while (var5 != null) {
-            FlightGameAndAccountPacketState.a(param1, (byte) -92, var5);
+            FlightGameAndAccountPacketState.writeRankingQuery(param1, (byte) -92, var5);
             var5 = (FullscreenUnavailableAndAccountState) (IntrusiveDequeCursor.field_b.next((byte) 103));
           }
           return;

@@ -46,7 +46,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param1 != 128) {
           this.setColours(90, 49, (byte) 110);
         }
-        FramedTextFieldPainter.c(2765);
+        FramedTextFieldPainter.popSoftwareRasterState(2765);
         return var13;
     }
 
@@ -75,7 +75,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_z < 65536) {
           QueuedGameValueRequest.pushAndIntersectRasterClip((byte) 77, var6, var6 + this.field_n, this.field_q + var5, (this.field_q * this.field_z >> 16) + var5);
           this.drawStripeTexture(var5, -101, var6, this.field_w[1]);
-          FramedTextFieldPainter.c(2765);
+          FramedTextFieldPainter.popSoftwareRasterState(2765);
         }
     }
 
@@ -106,7 +106,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 | var8 << 8 | var8 << 16);
           }
         }
-        FramedTextFieldPainter.c(2765);
+        FramedTextFieldPainter.popSoftwareRasterState(2765);
         return var3;
     }
 
@@ -148,13 +148,13 @@ final class StripedProgressWidget extends UiWidget {
           for (int var7 = -this.field_r + param0; var5_int > var7; var7 = var7 + param3.width) {
             param3.draw(var7, param2);
           }
-          FramedTextFieldPainter.c(2765);
+          FramedTextFieldPainter.popSoftwareRasterState(2765);
           if (this.field_D.width + param0 >= SoftwareRasterizer.clipLeft) {
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_A, -14492);
             param3.draw(-this.field_r, 0);
             param3.draw(2 * this.field_y - this.field_r, 0);
             this.field_C.drawMultiply(0, 0);
-            FramedTextFieldPainter.c(2765);
+            FramedTextFieldPainter.popSoftwareRasterState(2765);
             this.field_A.draw(param0, param2);
           }
           if (SoftwareRasterizer.clipRight >= var5_int - this.field_D.width) {
@@ -164,7 +164,7 @@ final class StripedProgressWidget extends UiWidget {
             param3.draw(-var8, 0);
             param3.draw(this.field_y * 2 - var8, 0);
             this.field_D.drawMultiply(0, 0);
-            FramedTextFieldPainter.c(2765);
+            FramedTextFieldPainter.popSoftwareRasterState(2765);
             this.field_A.draw(var5_int - this.field_D.width, param2);
             return;
           }

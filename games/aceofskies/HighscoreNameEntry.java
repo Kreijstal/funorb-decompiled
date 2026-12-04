@@ -10,7 +10,7 @@ final class HighscoreNameEntry {
     static Sprite field_d;
     String alternateName;
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean hasEitherVertexFlagGroup(int param0, int param1, int param2) {
         if (param1 != 544) {
           field_c = (String) null;
         }
@@ -78,7 +78,7 @@ final class HighscoreNameEntry {
             return (MonochromeBitmapFont) (stackIn_2_0);
           }
           MonochromeBitmapFont var2 = new MonochromeBitmapFont(param0, FullscreenNoticeType.field_a, RidgedNoiseVolume.field_j, SpriteWidthAndTextureCoordinateState.field_b, LegacyOpenGlCubeTextureProvider.field_e, IndexedSpritePixelScratch.field_a);
-          OpenGlUnderwaterEffect.f(1);
+          OpenGlUnderwaterEffect.clearSpriteDecodeBuffers(1);
           if (param1 != 544) {
             field_a = false;
           }
@@ -110,7 +110,7 @@ final class HighscoreNameEntry {
           }
           var1[var2] = new Sprite(SpriteDecodeWidthAndCanvasPaintState.field_a, JaggrabDownloader.field_i, FullscreenNoticeType.field_a[var2], RidgedNoiseVolume.field_j[var2], SpriteWidthAndTextureCoordinateState.field_b[var2], LegacyOpenGlCubeTextureProvider.field_e[var2], var5);
         }
-        OpenGlUnderwaterEffect.f(1);
+        OpenGlUnderwaterEffect.clearSpriteDecodeBuffers(1);
         return var1;
     }
 

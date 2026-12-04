@@ -60,7 +60,7 @@ final class LoginIdentifierInput {
             String var6 = (String) null;
             LoginIdentifierInput.loadNamedIndexedSprite((ResourceArchive) null, (String) null, (String) null, -13);
           }
-          IndexedSprite stackIn_3_0 = SectorCacheStore.a((byte) -123, var5, param0, var4_int);
+          IndexedSprite stackIn_3_0 = SectorCacheStore.loadFirstBitmapSpriteById((byte) -123, var5, param0, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

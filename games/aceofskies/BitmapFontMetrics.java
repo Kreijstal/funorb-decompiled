@@ -16,7 +16,7 @@ final class BitmapFontMetrics {
     final int measureCharacterAdvance(byte obfuscationGuard, int glyphIndex) {
         try {
           if (obfuscationGuard < 106) {
-            this.a((RenderSprite[]) null, -22, 118, (String) null);
+            this.truncateTextWithEllipsis((RenderSprite[]) null, -22, 118, (String) null);
           }
           int stackIn_4_0 = this.glyphAdvances[glyphIndex] & 255;
           return stackIn_4_0;
@@ -27,7 +27,7 @@ final class BitmapFontMetrics {
         }
     }
 
-    final static int b(int param0) {
+    final static int getSessionOverlayWidth(int param0) {
         try {
           if (param0 >= -76) {
             field_b = (int[]) null;
@@ -192,7 +192,7 @@ final class BitmapFontMetrics {
         }
     }
 
-    final String a(RenderSprite[] param0, int param1, int param2, String param3) {
+    final String truncateTextWithEllipsis(RenderSprite[] param0, int param1, int param2, String param3) {
         String stackIn_79_0 = null;
         String stackIn_84_2 = null;
         String stackIn_88_2 = null;

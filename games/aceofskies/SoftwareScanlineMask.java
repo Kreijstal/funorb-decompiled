@@ -25,7 +25,7 @@ final class SoftwareScanlineMask extends GlyphMask {
         }
         ArchiveRequest.field_n = ClientConnectionAndThemeState.createDefaultWidgetTheme((byte) 116);
         AgeValidator.field_f = new ModalDialogHost();
-        DraggableWidgetContainer.a(true, true, true);
+        DraggableWidgetContainer.showLoginDialogWithoutPreset(true, true, true);
     }
 
     public static void clearStaticReferences(byte param0) {

@@ -75,7 +75,7 @@ final class HardwareAnimatedVolumeEffect extends RenderEffect {
         this.field_b.setActiveTextureStage(0, (byte) 44);
     }
 
-    final static int a(LoginIdentifierInput param0, int param1, String param2, boolean param3, int param4, int param5, LoginIdentifierInput param6) {
+    final static int pollAccountRequest(LoginIdentifierInput param0, int param1, String param2, boolean param3, int param4, int param5, LoginIdentifierInput param6) {
         String stackIn_12_2 = null;
         String stackIn_15_2 = null;
         String stackIn_70_2 = null;
@@ -87,7 +87,7 @@ final class HardwareAnimatedVolumeEffect extends RenderEffect {
           String var14 = param6.getIdentifierText(-17233);
           String var8 = param0.getIdentifierText(-17233);
           if (MidiNote.field_l == null &&
-            !QueuedGameValueRequest.a((byte) -116, false)) {
+            !QueuedGameValueRequest.pollLoginSocketConnection((byte) -116, false)) {
             int stackIn_5_0 = -1;
             return stackIn_5_0;
           }
@@ -105,19 +105,19 @@ final class HardwareAnimatedVolumeEffect extends RenderEffect {
               HardwareVertexLayout.field_c.writePrefixedString(false, var14);
               HardwareVertexLayout.field_c.writePrefixedString(false, var8);
               CharSequence var15 = (CharSequence) ((Object) param2);
-              HardwareVertexLayout.field_c.writePrefixedString(false, ArchiveProvider.a((byte) -81, var15));
+              HardwareVertexLayout.field_c.writePrefixedString(false, ArchiveProvider.sanitizeAsciiAccountName((byte) -81, var15));
               HardwareVertexLayout.field_c.writeShort(param1, 23385);
               HardwareVertexLayout.field_c.writeByte(-1336879960, param5);
               HardwareVertexLayout.field_c.writeByte(-1336879960, var9);
               LegacyOpenGlCubeTexture.outgoingPacket.writeByte(-1336879960, 18);
               LegacyOpenGlCubeTexture.outgoingPacket.position = LegacyOpenGlCubeTexture.outgoingPacket.position + 2;
               int var10 = LegacyOpenGlCubeTexture.outgoingPacket.position;
-              String var11_ref_String = RendererTransform.readSavedAppletSettings(EditableTextField.m(108), false);
+              String var11_ref_String = RendererTransform.readSavedAppletSettings(EditableTextField.getActiveApplet(108), false);
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
               LegacyOpenGlCubeTexture.outgoingPacket.writeString(-117, var11_ref_String);
-              ScorchSpriteDataState.a(FloatFramebufferEffect.field_j, UpdateConnectionTextAndLoginModulus.field_a, LegacyOpenGlCubeTexture.outgoingPacket, HardwareVertexLayout.field_c, 92);
+              ScorchSpriteDataState.writeRsaPacketPayload(FloatFramebufferEffect.field_j, UpdateConnectionTextAndLoginModulus.field_a, LegacyOpenGlCubeTexture.outgoingPacket, HardwareVertexLayout.field_c, 92);
               LegacyOpenGlCubeTexture.outgoingPacket.backpatchShortLength(false, LegacyOpenGlCubeTexture.outgoingPacket.position - var10);
             } else {
               HardwareVertexLayout.field_c.position = 0;
@@ -142,14 +142,14 @@ final class HardwareAnimatedVolumeEffect extends RenderEffect {
               LegacyOpenGlCubeTexture.outgoingPacket.writeByte(-1336879960, 16);
               LegacyOpenGlCubeTexture.outgoingPacket.position = LegacyOpenGlCubeTexture.outgoingPacket.position + 1;
               var9 = LegacyOpenGlCubeTexture.outgoingPacket.position;
-              ScorchSpriteDataState.a(FloatFramebufferEffect.field_j, UpdateConnectionTextAndLoginModulus.field_a, LegacyOpenGlCubeTexture.outgoingPacket, HardwareVertexLayout.field_c, 78);
+              ScorchSpriteDataState.writeRsaPacketPayload(FloatFramebufferEffect.field_j, UpdateConnectionTextAndLoginModulus.field_a, LegacyOpenGlCubeTexture.outgoingPacket, HardwareVertexLayout.field_c, 78);
               LegacyOpenGlCubeTexture.outgoingPacket.patchByteLength(LegacyOpenGlCubeTexture.outgoingPacket.position - var9, (byte) 85);
             }
-            AccountServiceResult.a(-37, -1);
+            AccountServiceResult.flushOutgoingGamePackets(-37, -1);
             ArchiveLoadingProgress.field_f = RendererAuxiliaryCacheEntry.field_h;
           }
           if (RendererAuxiliaryCacheEntry.field_h == ArchiveLoadingProgress.field_f &&
-            RasterStateSnapshot.a(1, true)) {
+            RasterStateSnapshot.pollIncomingBytes(1, true)) {
             int var9Lifetime1 = IntKeyLookup.incomingPacket.readUnsignedByte(78);
             IntKeyLookup.incomingPacket.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -158,7 +158,7 @@ final class HardwareAnimatedVolumeEffect extends RenderEffect {
               OpenGlWaterReflectionEffect.field_j = new String[-100 + var9Lifetime1];
             } else {
               if (var9Lifetime1 == 248) {
-                HardwareNormalCubeMapEffect.setAppletStartupMarker(26099, EditableTextField.m(112));
+                HardwareNormalCubeMapEffect.setAppletStartupMarker(26099, EditableTextField.getActiveApplet(112));
                 HardwareRenderSprite.field_m = RasterStateSnapshot.field_h;
                 ClientTimingAndSocketCleanupState.closeGameSocket(true);
                 AccountResultAndClientResetState.field_d = false;
@@ -166,8 +166,8 @@ final class HardwareAnimatedVolumeEffect extends RenderEffect {
                 return stackIn_35_0;
               }
               if (var9Lifetime1 == 99) {
-                RasterStateSnapshot.a(QuickChatPhraseArchive.a(1), true);
-                StrongCacheReference.field_r = new Boolean(AccountDialogInputState.a(true, IntKeyLookup.incomingPacket));
+                RasterStateSnapshot.pollIncomingBytes(QuickChatPhraseArchive.getAccountBooleanReplyLength(1), true);
+                StrongCacheReference.field_r = new Boolean(AccountDialogInputState.readBooleanByte(true, IntKeyLookup.incomingPacket));
                 IntKeyLookup.incomingPacket.position = 0;
               } else {
                 ArchiveRequest.field_s = -1;
@@ -178,10 +178,10 @@ final class HardwareAnimatedVolumeEffect extends RenderEffect {
           }
           if (ArchiveLoadingProgress.field_f == OpenGlUnderwaterEffect.field_m) {
             int var9Lifetime2 = 2;
-            if (RasterStateSnapshot.a(var9Lifetime2, true)) {
+            if (RasterStateSnapshot.pollIncomingBytes(var9Lifetime2, true)) {
               int var10Lifetime1 = IntKeyLookup.incomingPacket.readUnsignedShort((byte) 0);
               IntKeyLookup.incomingPacket.position = 0;
-              if (RasterStateSnapshot.a(var10Lifetime1, true)) {
+              if (RasterStateSnapshot.pollIncomingBytes(var10Lifetime1, true)) {
                 int var11 = OpenGlWaterReflectionEffect.field_j.length;
                 for (int var12 = 0; var11 > var12; var12++) {
                   OpenGlWaterReflectionEffect.field_j[var12] = IntKeyLookup.incomingPacket.readPrefixedString((byte) 77);
@@ -198,7 +198,7 @@ final class HardwareAnimatedVolumeEffect extends RenderEffect {
             if (TooltipTimingAndCalendarState.field_b == 255) {
               String var9_ref_String = IntKeyLookup.incomingPacket.readNullableString((byte) -109);
               if (var9_ref_String != null) {
-                RendererPointLight.writeAppletSettingsCookie((byte) -125, EditableTextField.m(118), var9_ref_String);
+                RendererPointLight.writeAppletSettingsCookie((byte) -125, EditableTextField.getActiveApplet(118), var9_ref_String);
               }
             } else {
               HardwareRenderSprite.field_m = IntKeyLookup.incomingPacket.readNullTerminatedText(-17883);
@@ -256,7 +256,7 @@ final class HardwareAnimatedVolumeEffect extends RenderEffect {
     final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
         try {
           if (param1 <= 66) {
-            HardwareAnimatedVolumeEffect.a(97, 109);
+            HardwareAnimatedVolumeEffect.sampleFixedPointCosine(97, 109);
           }
           this.field_b.setActiveTextureBinding(param2, -9135);
         } catch (RuntimeException runtimeException) {
@@ -271,7 +271,7 @@ final class HardwareAnimatedVolumeEffect extends RenderEffect {
         return this.field_f.hasWaterNoiseTextures(false);
     }
 
-    final static int a(int param0, int param1) {
+    final static int sampleFixedPointCosine(int param0, int param1) {
         if (param0 > -106) {
           field_g = (SoftwareViewportPanel) null;
         }

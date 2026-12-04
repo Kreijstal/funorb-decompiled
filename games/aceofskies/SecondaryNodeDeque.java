@@ -35,7 +35,7 @@ final class SecondaryNodeDeque {
         return null;
     }
 
-    final static void a(byte param0) {
+    final static void initializeSoftwareShadingPalette(byte param0) {
         double var16_double = 0.0;
         int var16 = 0;
         int var17 = 0;

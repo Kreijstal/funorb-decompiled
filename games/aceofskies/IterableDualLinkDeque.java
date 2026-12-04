@@ -8,11 +8,11 @@ final class IterableDualLinkDeque implements Iterable {
     private DualLinkNode field_b;
     static int[] field_a;
 
-    final static boolean a(boolean param0, int param1, int param2) {
+    final static boolean hasVertexFlag16AndLayoutFlag2048(boolean param0, int param1, int param2) {
         if (param0) {
           return SingleChildWidgetContainer.hasVertexFlag16(-7493, param1, param2) & BufferElementType.hasVertexLayoutFlag2048(param2, param1, (byte) 70);
         }
-        IterableDualLinkDeque.a(true, -18, 122);
+        IterableDualLinkDeque.hasVertexFlag16AndLayoutFlag2048(true, -18, 122);
         return SingleChildWidgetContainer.hasVertexFlag16(-7493, param1, param2) & BufferElementType.hasVertexLayoutFlag2048(param2, param1, (byte) 70);
     }
 

@@ -6,7 +6,7 @@ final class TextureFilter {
     static int field_b;
     static PacketBuffer field_a;
 
-    final static void a(int param0, String param1) {
+    final static void setPendingLoginDisplayName(int param0, String param1) {
         try {
           ClientInputSnapshot.field_b = param1;
           if (param0 != -1) {

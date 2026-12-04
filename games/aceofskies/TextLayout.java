@@ -109,7 +109,7 @@ abstract class TextLayout {
         }
     }
 
-    final static void a(String[] args, int param1, String param2, int param3) {
+    final static void publishAccountCreationResult(String[] args, int param1, String param2, int param3) {
         String stackIn_17_2 = null;
         String stackIn_20_2 = null;
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -156,7 +156,7 @@ abstract class TextLayout {
         int var2 = -1;
         if (param0 != 24) {
           String var8 = (String) null;
-          TextLayout.a((String[]) null, -43, (String) null, -67);
+          TextLayout.publishAccountCreationResult((String[]) null, -43, (String) null, -67);
         }
         if (null != this.field_b) {
           TextLineMetrics[] var3 = this.field_b;

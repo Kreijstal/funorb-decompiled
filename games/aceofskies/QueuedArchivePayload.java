@@ -31,7 +31,7 @@ final class QueuedArchivePayload extends IntrusiveNode {
             MusicTrack var4 = (MusicTrack) null;
             QueuedArchivePayload.playClientMusicTrack((MusicTrack) null, 18, false);
           }
-          GraphicsRenderer.a(param0, (byte) -109, param2, 256);
+          GraphicsRenderer.changeMusicTrack(param0, (byte) -109, param2, 256);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "m.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

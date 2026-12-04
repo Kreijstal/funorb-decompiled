@@ -16,24 +16,24 @@ final class Direct3DSwapChainTarget {
     final void releaseSwapChainAndSurfaces(byte param0) {
         int var2 = 96 / ((param0 + 21) / 54);
         if (null != this.field_a) {
-          this.field_a.a(1618);
+          this.field_a.getComObjectAddress(1618);
           this.field_a = null;
         }
         if (this.field_c != null) {
-          this.field_c.a(1618);
+          this.field_c.getComObjectAddress(1618);
           this.field_c = null;
         }
         if (this.field_b == null) {
           return;
         }
-        this.field_b.a(1618);
+        this.field_b.getComObjectAddress(1618);
         this.field_b = null;
     }
 
     final void attachSwapChainAndSurface(jagdx.IDirect3DSurface param0, jagdx.IDirect3DSwapChain param1, int param2) {
         this.field_b = param1;
         this.field_c = param0;
-        this.field_a = this.field_b.a(0, param2);
+        this.field_a = this.field_b.getBackBuffer(0, param2);
     }
 
     final int presentSwapChain(int param0, int param1) {

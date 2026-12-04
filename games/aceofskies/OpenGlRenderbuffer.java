@@ -22,7 +22,7 @@ final class OpenGlRenderbuffer extends DualLinkNode implements FramebufferAttach
         }
     }
 
-    final static boolean a(byte param0, int param1, int param2) {
+    final static boolean requiresPositionBufferCopy(byte param0, int param1, int param2) {
         if (param0 >= 101) {
           return (ExternalUrlLauncher.hasAnyFlagInMask21((byte) -101, param1, param2) | DiskCacheWorker.hasAnyFlagInMask22(param1, param2, (byte) -84) | NoiseOctavesAndDiscardPrompts.hasAnyFlagInMask34(param1, param2, (byte) -3)) & FullscreenFocusNoticeAndAudioState.hasFlag2048(param1, true, param2);
         }
@@ -44,7 +44,7 @@ final class OpenGlRenderbuffer extends DualLinkNode implements FramebufferAttach
         super.finalize();
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void attachRenderbufferToFramebuffer(int param0, int param1, int param2) {
         if (param1 == -12658) {
           jaggl.OpenGL.glFramebufferRenderbufferEXT(param0, param2, 36161, this.field_p);
           this.field_n = param0;

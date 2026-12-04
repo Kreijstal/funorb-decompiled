@@ -76,7 +76,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         if (param0 != 0) {
           this.field_Jc = true;
         }
-        jaggl.OpenGL.glTexEnvi(8960, 34161, IntrusiveDeque.a(-84, this.field_H[this.field_F]));
+        jaggl.OpenGL.glTexEnvi(8960, 34161, IntrusiveDeque.getOpenGlTextureCombineOperation(-84, this.field_H[this.field_F]));
     }
 
     final void applyFogRange(byte param0) {
@@ -347,15 +347,15 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         this.resetScissorBounds(0);
         jaggl.OpenGL.glReadBuffer(1028);
         jaggl.OpenGL.glDrawBuffer(1029);
-        this.S(-32);
+        this.useIdentityProjection(-32);
         this.setFogAllowed(false, false);
         this.setLightingEnabled(false, 256);
         this.setDepthTestEnabled((byte) -1, false);
         this.setDepthWriteEnabled(-32, false);
         this.setActiveTextureBinding((HardwareTexture) null, -9135);
-        this.a(false, false, -2, 3);
+        this.bindMaterialTexture(false, false, -2, 3);
         this.setTextureCombineMode(1, false);
-        this.e(true, 0);
+        this.setAlphaBlendMode(true, 0);
         jaggl.OpenGL.glMatrixMode(5889);
         jaggl.OpenGL.glLoadIdentity();
         jaggl.OpenGL.glOrtho(0.0, 1.0, 0.0, 1.0, -1.0, 1.0);
@@ -499,7 +499,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
                       if (var21.charAt(0) == 120 &&
                         var21.length() >= 3) {
                         CharSequence var31 = (CharSequence) ((Object) var21.substring(1, 3));
-                        if (CancelCaptionAndSpriteAssets.a(10, var31)) {
+                        if (CancelCaptionAndSpriteAssets.isValidDecimalInteger(10, var31)) {
                           var16 = var21.substring(1);
                           var13 = true;
                         }
@@ -511,7 +511,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
                         }
                         if (var16.length() >= 4) {
                           CharSequence var32 = (CharSequence) ((Object) var16.substring(0, 4));
-                          if (CancelCaptionAndSpriteAssets.a(10, var32)) {
+                          if (CancelCaptionAndSpriteAssets.isValidDecimalInteger(10, var32)) {
                             CharSequence var33 = (CharSequence) ((Object) var16.substring(0, 4));
                             var11_int = GuestPlayPromptState.parseDecimalInteger(var33, (byte) 38);
                             decompiledRegionSelector0 = true;
@@ -1021,7 +1021,7 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
         if (param0 >= -124) {
           this.field_Uc = (IntrusiveDeque) null;
         }
-        jaggl.OpenGL.glTexEnvi(8960, 34162, IntrusiveDeque.a(61, this.field_w[this.field_F]));
+        jaggl.OpenGL.glTexEnvi(8960, 34162, IntrusiveDeque.getOpenGlTextureCombineOperation(61, this.field_w[this.field_F]));
     }
 
     final void applyDirectionalLightColors(byte param0) {
@@ -1095,9 +1095,9 @@ final class HardwareOpenGlRenderer extends HardwareRenderer {
 
     final void copyPixels(int x, int y, int width, int height, int[] pixels, int offset, int stride) {
         try {
-          this.c(true);
+          this.usePixelProjection(true);
           this.setActiveTextureBinding((HardwareTexture) null, -9135);
-          this.e(true, 0);
+          this.setAlphaBlendMode(true, 0);
           this.resetDrawTransform((byte) 108);
           jaggl.OpenGL.glPixelZoom(1.0f, -1.0f);
           jaggl.OpenGL.glRasterPos2i(x, y);

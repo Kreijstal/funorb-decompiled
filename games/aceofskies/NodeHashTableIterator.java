@@ -129,11 +129,11 @@ final class NodeHashTableIterator implements Iterator {
           LevelRingSpriteDataState.levelRingSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "levelring");
           KeyboardIconAndPasswordTextState.keySpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "keys");
           CipherPacketBuffer.fontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "fontalpha");
-          AlphaWidgetContainer.gameFontMetrics = FlightMusicTrackBank.a(fontMetricsArchive, 8191, "", "font");
+          AlphaWidgetContainer.gameFontMetrics = FlightMusicTrackBank.loadNamedMusicTrack(fontMetricsArchive, 8191, "", "font");
           LegacyOpenGlCubeTexture.bigFontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "bigfontalpha");
-          GameAudioAndFullscreenSupport.bigFontMetrics = FlightMusicTrackBank.a(fontMetricsArchive, 8191, "", "bigfont");
+          GameAudioAndFullscreenSupport.bigFontMetrics = FlightMusicTrackBank.loadNamedMusicTrack(fontMetricsArchive, 8191, "", "bigfont");
           TitleFontSpriteDataState.titleFontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "titlefontalpha");
-          ImageProducerRasterBuffer.titleFontMetrics = FlightMusicTrackBank.a(fontMetricsArchive, 8191, "", "titlefont");
+          ImageProducerRasterBuffer.titleFontMetrics = FlightMusicTrackBank.loadNamedMusicTrack(fontMetricsArchive, 8191, "", "titlefont");
           ModalDialogHost.woodenTileSpriteData = SpriteData.loadFirstFrame(gameSpriteArchive, "", "woodentile");
           LoginIdentifierKind.brassFrameSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassframe");
           CancelCaptionAndSpriteAssets.brassButtonSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassbutton");

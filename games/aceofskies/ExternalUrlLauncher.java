@@ -4,15 +4,15 @@
 final class ExternalUrlLauncher {
     static int[] field_a;
 
-    public static void a(boolean param0) {
+    public static void clearExternalUrlSharedReference(boolean param0) {
         field_a = null;
         if (param0) {
           java.applet.Applet var2 = (java.applet.Applet) null;
-          ExternalUrlLauncher.a((String) null, (java.applet.Applet) null, -86, true);
+          ExternalUrlLauncher.openExternalUrl((String) null, (java.applet.Applet) null, -86, true);
         }
     }
 
-    final static void a(String param0, java.applet.Applet param1, int param2, boolean param3) {
+    final static void openExternalUrl(String param0, java.applet.Applet param1, int param2, boolean param3) {
         try {
           String stackIn_13_2 = null;
           String stackIn_16_2 = null;
@@ -20,7 +20,7 @@ final class ExternalUrlLauncher {
           try {
             if (param2 != 14301) {
               java.applet.Applet var5 = (java.applet.Applet) null;
-              ExternalUrlLauncher.a((String) null, (java.applet.Applet) null, 36, true);
+              ExternalUrlLauncher.openExternalUrl((String) null, (java.applet.Applet) null, 36, true);
             }
             if (SystemTaskService.field_f.startsWith("win") &&
               QuickChatPhraseArchive.openHttpUrlOnWindows(param0, param2 - 14300)) {
@@ -32,7 +32,7 @@ final class ExternalUrlLauncher {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               java.net.MalformedURLException var4 = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              ClientErrorAndReconnectState.a("MGR1: " + param0, (byte) -52, (Throwable) null);
+              ClientErrorAndReconnectState.reportClientException("MGR1: " + param0, (byte) -52, (Throwable) null);
               return;
             }
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

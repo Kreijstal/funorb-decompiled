@@ -8,7 +8,7 @@ public final class NativeHeap {
     long peer;
     private int a;
 
-    public final synchronized void a() {
+    public final synchronized void deallocate() {
         if (this.b) {
           this.deallocateHeap();
         }
@@ -37,10 +37,10 @@ public final class NativeHeap {
 
     protected final synchronized void finalize() throws Throwable {
         super.finalize();
-        this.a();
+        this.deallocate();
     }
 
-    final synchronized boolean b() {
+    final synchronized boolean isAllocated() {
         return this.b;
     }
 

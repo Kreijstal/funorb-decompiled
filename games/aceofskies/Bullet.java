@@ -28,7 +28,7 @@ final class Bullet extends FlightBody {
         }
     }
 
-    final static void b(int param0) {
+    final static void persistSessionSeedBytes(int param0) {
         try {
           if (param0 != 0) {
             field_g = -18;
@@ -70,7 +70,7 @@ final class Bullet extends FlightBody {
         field_k = null;
     }
 
-    final static byte[] a(byte[] param0, int param1, byte param2, int param3) {
+    final static byte[] copyByteRange(byte[] param0, int param1, byte param2, int param3) {
         String stackIn_5_2 = null;
         try {
           byte[] var6 = new byte[param1];
@@ -93,14 +93,14 @@ final class Bullet extends FlightBody {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void sortAndLimitRankingRows(int param0, boolean param1) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          DefaultTextWidgetRenderer.a(MidiNote.field_o, (byte) -31, LoginCredentialsAndLogoAudio.field_a, param1, param0, DiskArchiveRequest.field_w, 0);
+          DefaultTextWidgetRenderer.sortRankingRowIndexes(MidiNote.field_o, (byte) -31, LoginCredentialsAndLogoAudio.field_a, param1, param0, DiskArchiveRequest.field_w, 0);
           for (int var2_int = 0; DiskArchiveRequest.field_w > var2_int; var2_int++) {
             WidgetMenuEntryAndDisplayState.field_d[param0 + var2_int] = var2_int;
           }
-          DefaultTextWidgetRenderer.a(PasswordEmailWarningState.field_d, (byte) -52, AccountInputAndTooltipState.field_a, false, param0 + param0, DiskArchiveRequest.field_w + param0, param0);
+          DefaultTextWidgetRenderer.sortRankingRowIndexes(PasswordEmailWarningState.field_d, (byte) -52, AccountInputAndTooltipState.field_a, false, param0 + param0, DiskArchiveRequest.field_w + param0, param0);
           if (param0 >= DiskArchiveRequest.field_w) {
             return;
           }

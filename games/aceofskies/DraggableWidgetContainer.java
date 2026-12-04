@@ -122,7 +122,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void a(boolean param0, boolean param1, boolean param2) {
+    final static void showLoginDialogWithoutPreset(boolean param0, boolean param1, boolean param2) {
         if (!param1) {
           return;
         }
@@ -217,7 +217,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         field_z = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, ModelMeshGeometry param7) {
+    final static void drawLitStartupMeshFaces(int param0, int param1, int param2, int param3, int param4, int param5, int param6, ModelMeshGeometry param7) {
         int stackIn_14_0 = 0;
         int stackIn_17_1 = 0;
         int stackIn_25_0 = 0;
@@ -239,9 +239,9 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (var45.field_x != null &&
             1 < var45.field_f) {
             byte[] var61 = var45.field_x;
-            LegacyOpenGlTexture2D.a(IterableDualLinkDeque.field_a, false, var61, 0, 0);
+            LegacyOpenGlTexture2D.groupMeshFacesByPriority(IterableDualLinkDeque.field_a, false, var61, 0, 0);
           } else {
-            PcmOutputWorker.a(true);
+            PcmOutputWorker.compactMeshFaceDepthBuckets(true);
           }
           int[] var55 = new int[param7.field_q];
           int[] var50 = var55;
@@ -330,7 +330,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
               var32 = 65280 & var30;
               var33 = var32 * var28 >>> 8 & -872349952 | (var31 * var28 & -16711822) >>> 8;
               var33 = var33 + var29 * 65793;
-              WeightedObjectCache.a((byte) 114, var26, var22, var23, var24, var27, (var33 & 16711422) >> 1, var25);
+              WeightedObjectCache.rasterizeHalfBlendedTriangle((byte) 114, var26, var22, var23, var24, var27, (var33 & 16711422) >> 1, var25);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];
@@ -352,7 +352,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
               int var39 = (var30 * var36 & 16711894) >>> 8 | (var35 * var30 & -16711830) >>> 8;
               var38 = var38 + 65793 * var32;
               var39 = var39 + 65793 * var33;
-              PackedVertexAttributeLayout.a(var37 & 255, var23, var22, var24, var27, 255 & var37 >> 8, var38 >> 8 & 255, var39 >> 16, var25, var39 & 255, var37 >> 16, 255 & var38, (var39 & 65506) >> 8, var38 >> 16, var26, false);
+              PackedVertexAttributeLayout.drawHalfBlendedRgbTriangle(var37 & 255, var23, var22, var24, var27, 255 & var37 >> 8, var38 >> 8 & 255, var39 >> 16, var25, var39 & 255, var37 >> 16, 255 & var38, (var39 & 65506) >> 8, var38 >> 16, var26, false);
             }
             var44++;
           }

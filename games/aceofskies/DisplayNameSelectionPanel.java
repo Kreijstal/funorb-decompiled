@@ -93,7 +93,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           return;
         }
         int var2 = 9 % ((param0 + 69) / 49);
-        GameCanvas.a(true, this.field_w.field_f);
+        GameCanvas.submitLoginDisplayName(true, this.field_w.field_f);
     }
 
     private final int addLabeledFieldWithValidationMessage(String param0, int param1, int param2, UiWidget param3, int param4, String param5, int param6) {
@@ -158,11 +158,11 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void showLoginForDisplayNameSelection(boolean param0, int param1) {
         if (param1 != 0) {
           return;
         }
-        DraggableWidgetContainer.a(param0, true, false);
+        DraggableWidgetContainer.showLoginDialogWithoutPreset(param0, true, false);
     }
 
     final boolean handleKey(int param0, int param1, char param2, UiWidget param3) {
@@ -256,7 +256,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public final void onWidgetActivated(int param0, InteractiveWidget param1, int param2, int param3, byte param4) {
         try {
           if (param1 == this.field_y) {
-            OpenGlBuffer.e(4754);
+            OpenGlBuffer.showEmptyLoginPanel(4754);
           } else if (this.field_v == param1) {
             this.submitDisplayName((byte) -128);
           }

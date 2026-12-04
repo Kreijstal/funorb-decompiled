@@ -9,7 +9,7 @@ final class SimpleDisplayAndRendererFeatureState {
         throw new IllegalStateException();
     }
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean hasAnyFlagInMask84080(int param0, int param1, int param2) {
         if (param1 != -7250) {
           return false;
         }

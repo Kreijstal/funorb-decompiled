@@ -21,10 +21,10 @@ abstract class LegacyOpenGlCubeTextureProvider extends TextureProviderBase {
 
     final static void drawMenuOverlayBackdrop(byte param0) {
         if (param0 == 14) {
-          int var1 = BitmapFontMetrics.b(-99);
-          int var2 = ArchiveNetworkClient.e(-121);
+          int var1 = BitmapFontMetrics.getSessionOverlayWidth(-99);
+          int var2 = ArchiveNetworkClient.getMenuContentHeight(-121);
           MouseWheelInput.field_d.drawTiledPanelFrame(-652, var1 + (DirectByteStorage.field_h << 1), (HardwareMeshRenderer.field_j << 1) + var2, AccountValidationOutcome.field_a - HardwareMeshRenderer.field_j, -DirectByteStorage.field_h + SoftwareDepthBuffer.field_c);
-          KeyboardIconAndPasswordTextState.b(-37);
+          KeyboardIconAndPasswordTextState.drawSessionOverlayRows(-37);
           return;
         }
     }
@@ -36,7 +36,7 @@ abstract class LegacyOpenGlCubeTextureProvider extends TextureProviderBase {
             CharSequence var3 = (CharSequence) null;
             LegacyOpenGlCubeTextureProvider.getDisplayNameValidationError((CharSequence) null, -16);
           }
-          String stackIn_3_0 = HardwareMeshRenderer.a(~param1, param0, false);
+          String stackIn_3_0 = HardwareMeshRenderer.getDisplayNameCharacterError(~param1, param0, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -99,7 +99,7 @@ abstract class LegacyOpenGlCubeTextureProvider extends TextureProviderBase {
             File var3 = (File) null;
             LegacyOpenGlCubeTextureProvider.readEntireFile(false, (File) null);
           }
-          byte[] stackIn_3_0 = RadialSelectorWidget.a(param1, (int)param1.length(), false);
+          byte[] stackIn_3_0 = RadialSelectorWidget.readFileBytes(param1, (int)param1.length(), false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

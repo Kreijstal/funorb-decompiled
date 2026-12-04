@@ -46,7 +46,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
         }
     }
 
-    final static int a(BufferElementType param0, byte param1) {
+    final static int getOpenGlElementType(BufferElementType param0, byte param1) {
         String stackIn_31_2 = null;
         try {
           if (param0 == BufferElementType.field_a) {
@@ -83,7 +83,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           }
           if (param1 >= -91) {
             BufferElementType var3 = (BufferElementType) null;
-            ValidatedTextField.a((BufferElementType) null, (byte) -56);
+            ValidatedTextField.getOpenGlElementType((BufferElementType) null, (byte) -56);
           }
           throw new IllegalArgumentException("");
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -112,7 +112,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (this.field_k != null) {
-          WeightedObjectCache.a(true, this.field_q + (-this.field_M + EndGameCaptionState.field_b), HardwareUnlitEffect.field_g);
+          WeightedObjectCache.setTooltipAnchor(true, this.field_q + (-this.field_M + EndGameCaptionState.field_b), HardwareUnlitEffect.field_g);
           return this.field_k;
         }
         return null;

@@ -23,7 +23,7 @@ final class ArchiveIndex {
     private int field_s;
     int[] field_a;
 
-    final static void a(String[] args, byte param1) {
+    final static void publishAccountNameSuggestions(String[] args, byte param1) {
         String stackIn_9_2 = null;
         try {
           int var2_int = 60 / ((param1 - 53) / 55);
@@ -48,7 +48,7 @@ final class ArchiveIndex {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void clearStartupArtworkReferences(boolean param0) {
         OpenGlRendererShader.field_b = null;
         if (!param0) {
           ArchiveIndex.selectAccountAction(111);

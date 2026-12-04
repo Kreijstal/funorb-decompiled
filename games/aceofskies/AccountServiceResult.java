@@ -11,7 +11,7 @@ final class AccountServiceResult {
     boolean field_d;
     int statusCode;
 
-    final static void a(float param0, float param1, int param2, float param3, float param4, int param5, byte[] param6, int param7, int param8, float param9, int param10, int param11, NoisePlaneSampler param12) {
+    final static void accumulateFractalNoiseVolume(float param0, float param1, int param2, float param3, float param4, int param5, byte[] param6, int param7, int param8, float param9, int param10, int param11, NoisePlaneSampler param12) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         try {
@@ -40,26 +40,26 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(boolean param0, int param1, boolean param2) {
+    final static void retainRasterPalettes(boolean param0, int param1, boolean param2) {
         if (param1 != 0) {
           field_e = 'L';
         }
         if (param0) {
           WeightedObjectCache.field_e = WeightedObjectCache.field_e + 1;
-          TickScalePainter.a(param1 + 2069944240);
+          TickScalePainter.initializeSoftwareHslPalette(param1 + 2069944240);
         }
         if (param2) {
           ViewportSizingController.field_m = ViewportSizingController.field_m + 1;
-          SecondaryNodeDeque.a((byte) -128);
+          SecondaryNodeDeque.initializeSoftwareShadingPalette((byte) -128);
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void flushOutgoingGamePackets(int param0, int param1) {
         try {
           if (null != MidiNote.field_l && (param1 < 0 ||
             ArchiveLoadingProgress.field_f == ArchiveSourceManager.field_e)) {
             if (param0 >= -12) {
-              AccountServiceResult.a(36, 96);
+              AccountServiceResult.flushOutgoingGamePackets(36, 96);
             }
             if (LegacyOpenGlCubeTexture.outgoingPacket.position == 0 &&
               10000L + TextLineMetrics.field_e < MonotonicClientClock.correctedCurrentTimeMillis(-64)) {

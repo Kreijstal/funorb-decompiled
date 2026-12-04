@@ -101,7 +101,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               this.field_F = new Sprite(var11, var12);
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               var19.drawRotatedAbout(112, 144, var19.fullWidth << 4, var19.fullHeight << 4, -this.field_E << 10, 4096);
-              FramedTextFieldPainter.c(2765);
+              FramedTextFieldPainter.popSoftwareRasterState(2765);
               this.field_F.drawAdditive(var9 - (var19.fullWidth >> 1), -var19.fullHeight + var10, 256);
               return;
             }
@@ -109,7 +109,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               this.field_F = new Sprite(var11, var12);
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               var19.drawRotatedAbout(112, 144, var19.fullWidth << 4, var19.fullHeight << 4, -this.field_E << 10, 4096);
-              FramedTextFieldPainter.c(2765);
+              FramedTextFieldPainter.popSoftwareRasterState(2765);
               this.field_F.drawAdditive(var9 - (var19.fullWidth >> 1), -var19.fullHeight + var10, 256);
               return;
             }
@@ -117,14 +117,14 @@ final class ValidationStatusWidget extends RichTextWidget {
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               SoftwareRasterizer.clearFramebuffer();
               var19.drawRotatedAbout(112, 144, var19.fullWidth << 4, var19.fullHeight << 4, -this.field_E << 10, 4096);
-              FramedTextFieldPainter.c(2765);
+              FramedTextFieldPainter.popSoftwareRasterState(2765);
               this.field_F.drawAdditive(var9 - (var19.fullWidth >> 1), -var19.fullHeight + var10, 256);
               return;
             }
             this.field_F = new Sprite(var11, var12);
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
             var19.drawRotatedAbout(112, 144, var19.fullWidth << 4, var19.fullHeight << 4, -this.field_E << 10, 4096);
-            FramedTextFieldPainter.c(2765);
+            FramedTextFieldPainter.popSoftwareRasterState(2765);
             this.field_F.drawAdditive(var9 - (var19.fullWidth >> 1), -var19.fullHeight + var10, 256);
             return;
           }
@@ -166,7 +166,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               this.field_F = new Sprite(var11Lifetime1, var12Lifetime1);
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               var23.drawRotatedAbout(112, 144, var23.fullWidth << 4, var23.fullHeight << 4, -this.field_E << 10, 4096);
-              FramedTextFieldPainter.c(2765);
+              FramedTextFieldPainter.popSoftwareRasterState(2765);
               this.field_F.drawAdditive(var9Lifetime1 - (var23.fullWidth >> 1), -var23.fullHeight + var10Lifetime1, 256);
               return;
             }
@@ -174,7 +174,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               this.field_F = new Sprite(var11Lifetime1, var12Lifetime1);
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               var23.drawRotatedAbout(112, 144, var23.fullWidth << 4, var23.fullHeight << 4, -this.field_E << 10, 4096);
-              FramedTextFieldPainter.c(2765);
+              FramedTextFieldPainter.popSoftwareRasterState(2765);
               this.field_F.drawAdditive(var9Lifetime1 - (var23.fullWidth >> 1), -var23.fullHeight + var10Lifetime1, 256);
               return;
             }
@@ -182,14 +182,14 @@ final class ValidationStatusWidget extends RichTextWidget {
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               SoftwareRasterizer.clearFramebuffer();
               var23.drawRotatedAbout(112, 144, var23.fullWidth << 4, var23.fullHeight << 4, -this.field_E << 10, 4096);
-              FramedTextFieldPainter.c(2765);
+              FramedTextFieldPainter.popSoftwareRasterState(2765);
               this.field_F.drawAdditive(var9Lifetime1 - (var23.fullWidth >> 1), -var23.fullHeight + var10Lifetime1, 256);
               return;
             }
             this.field_F = new Sprite(var11Lifetime1, var12Lifetime1);
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
             var23.drawRotatedAbout(112, 144, var23.fullWidth << 4, var23.fullHeight << 4, -this.field_E << 10, 4096);
-            FramedTextFieldPainter.c(2765);
+            FramedTextFieldPainter.popSoftwareRasterState(2765);
             this.field_F.drawAdditive(var9Lifetime1 - (var23.fullWidth >> 1), -var23.fullHeight + var10Lifetime1, 256);
             return;
           }
@@ -224,7 +224,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             this.field_F = new Sprite(var11Lifetime2, var12Lifetime2);
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
             var27.drawRotatedAbout(112, 144, var27.fullWidth << 4, var27.fullHeight << 4, -this.field_E << 10, 4096);
-            FramedTextFieldPainter.c(2765);
+            FramedTextFieldPainter.popSoftwareRasterState(2765);
             this.field_F.drawAdditive(var9Lifetime2 - (var27.fullWidth >> 1), -var27.fullHeight + var10Lifetime2, 256);
             return;
           }
@@ -232,7 +232,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             this.field_F = new Sprite(var11Lifetime2, var12Lifetime2);
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
             var27.drawRotatedAbout(112, 144, var27.fullWidth << 4, var27.fullHeight << 4, -this.field_E << 10, 4096);
-            FramedTextFieldPainter.c(2765);
+            FramedTextFieldPainter.popSoftwareRasterState(2765);
             this.field_F.drawAdditive(var9Lifetime2 - (var27.fullWidth >> 1), -var27.fullHeight + var10Lifetime2, 256);
             return;
           }
@@ -240,14 +240,14 @@ final class ValidationStatusWidget extends RichTextWidget {
             this.field_F = new Sprite(var11Lifetime2, var12Lifetime2);
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
             var27.drawRotatedAbout(112, 144, var27.fullWidth << 4, var27.fullHeight << 4, -this.field_E << 10, 4096);
-            FramedTextFieldPainter.c(2765);
+            FramedTextFieldPainter.popSoftwareRasterState(2765);
             this.field_F.drawAdditive(var9Lifetime2 - (var27.fullWidth >> 1), -var27.fullHeight + var10Lifetime2, 256);
             return;
           }
           ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
           SoftwareRasterizer.clearFramebuffer();
           var27.drawRotatedAbout(112, 144, var27.fullWidth << 4, var27.fullHeight << 4, -this.field_E << 10, 4096);
-          FramedTextFieldPainter.c(2765);
+          FramedTextFieldPainter.popSoftwareRasterState(2765);
           this.field_F.drawAdditive(var9Lifetime2 - (var27.fullWidth >> 1), -var27.fullHeight + var10Lifetime2, 256);
           return;
         }

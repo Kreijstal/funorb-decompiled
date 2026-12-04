@@ -17,19 +17,19 @@ final class RendererManager {
         }
     }
 
-    private final boolean b(java.awt.Canvas param0, int param1) {
+    private final boolean ensureRendererForCanvas(java.awt.Canvas param0, int param1) {
         boolean stackIn_15_0 = false;
         String stackIn_19_2 = null;
         try {
           if (param1 < 89) {
             HardwareOpenGlRenderer var4 = (HardwareOpenGlRenderer) null;
-            RendererManager.a((byte) -63, 59, (byte[]) null, (HardwareOpenGlRenderer) null);
+            RendererManager.compileOpenGlShader((byte) -63, 59, (byte[]) null, (HardwareOpenGlRenderer) null);
           }
           RendererContextState var3 = this.field_e;
           if (var3 == null ||
             !this.field_d ||
             param0 != var3.field_b) {
-            this.a(param0, 91);
+            this.selectRendererForCanvas(param0, 91);
           }
           if (null != this.field_e) {
             this.field_e.field_c.advanceRendererTime((int)(-this.field_e.field_a + MonotonicClientClock.correctedCurrentTimeMillis(-104)));
@@ -57,7 +57,7 @@ final class RendererManager {
         }
     }
 
-    final static OpenGlShaderObject a(byte param0, int param1, byte[] param2, HardwareOpenGlRenderer param3) {
+    final static OpenGlShaderObject compileOpenGlShader(byte param0, int param1, byte[] param2, HardwareOpenGlRenderer param3) {
         String stackIn_21_2 = null;
         String stackIn_24_2 = null;
         try {
@@ -113,10 +113,10 @@ final class RendererManager {
     }
 
     RendererManager(int param0, int param1, TextureProvider param2) {
-        this(RendererBitmapFont.a(param0, 1), ProxySocketConnector.a(param1, (byte) 118), param2, AccountValidationOutcome.field_b, IntrusiveDequeCursor.a(false));
+        this(RendererBitmapFont.getOrOpenRendererUiArchive(param0, 1), ProxySocketConnector.getOrOpenRendererResourceArchive(param1, (byte) 118), param2, AccountValidationOutcome.field_b, IntrusiveDequeCursor.getDefaultRendererCandidates(false));
     }
 
-    private final void a(java.awt.Canvas param0, int param1) {
+    private final void selectRendererForCanvas(java.awt.Canvas param0, int param1) {
         String stackIn_119_2 = null;
         RuntimeException decompiledCaughtException = null;
         Object var3 = null;
@@ -246,10 +246,10 @@ final class RendererManager {
               }
               if (decompiledFrameRemainder0) {
                 if (null != this.field_e) {
-                  if (this.field_e.field_d.a((byte) -73, var6) &&
+                  if (this.field_e.field_d.isSameRendererKind((byte) -73, var6) &&
                     this.field_e.field_c != null &&
                     param0 == this.field_e.field_b &&
-                    var6.a(this.field_e, 0)) {
+                    var6.canReuseRenderer(this.field_e, 0)) {
                     this.field_d = true;
                     return;
                   }
@@ -264,7 +264,7 @@ final class RendererManager {
                   GraphicsRenderer var11 = HardwareCubeTextureProvider.createRendererForCanvas(IntegerPayloadNode.field_h, this.field_b, -106, var6.field_a, param0, var6.field_d);
                   if (var11 != null) {
                     RendererContextState var8 = new RendererContextState(var11, var6, param0);
-                    if (var6.a(var8, 0)) {
+                    if (var6.canReuseRenderer(var8, 0)) {
                       if (null != this.field_e) {
                         if (var8.field_c == this.field_e.field_c &&
                           var8.field_b == this.field_e.field_b) {
@@ -312,7 +312,7 @@ final class RendererManager {
         }
     }
 
-    private final void a(byte param0, TextSubstitutionAndClockState[] param1) {
+    private final void setRendererCandidates(byte param0, TextSubstitutionAndClockState[] param1) {
         String stackIn_11_2 = null;
         try {
           if (this.field_g != param1) {
@@ -342,7 +342,7 @@ final class RendererManager {
 
     final boolean updateRendererForActiveCanvas(int param0) {
         int var2 = 10 / ((param0 - 68) / 53);
-        return this.b(HardwareVertexLayout.getActiveRenderCanvas(-8213), 118);
+        return this.ensureRendererForCanvas(HardwareVertexLayout.getActiveRenderCanvas(-8213), 118);
     }
 
     final GraphicsRenderer getActiveRenderer(byte param0) {
@@ -362,7 +362,7 @@ final class RendererManager {
           this.field_b = param2;
           IntegerPayloadNode.field_h = param1;
           ViewportSizingController.configureNativeLibraryResources((byte) 100, param3, param0);
-          this.a((byte) 116, param4);
+          this.setRendererCandidates((byte) 116, param4);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "l.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

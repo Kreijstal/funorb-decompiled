@@ -36,11 +36,11 @@ abstract class RasterBuffer {
         ClientException.field_d.replaceContent(new GuestPlayConfirmationForm(), -30244);
         if (param0 >= -21) {
           SavedGameEntry var2 = (SavedGameEntry) null;
-          RasterBuffer.a(19, (SavedGameEntry) null);
+          RasterBuffer.addRecentSessionIfAbsent(19, (SavedGameEntry) null);
         }
     }
 
-    final static void a(int param0, SavedGameEntry param1) {
+    final static void addRecentSessionIfAbsent(int param0, SavedGameEntry param1) {
         String stackIn_20_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -60,7 +60,7 @@ abstract class RasterBuffer {
           }
           if (param1.field_k == null) {
           }
-          SavedGameListAndBlendState.a(param1, param0 - 96);
+          SavedGameListAndBlendState.insertAndTrimRecentSessions(param1, param0 - 96);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

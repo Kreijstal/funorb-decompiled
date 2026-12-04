@@ -18,7 +18,7 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
         }
     }
 
-    private final synchronized void a(int param0, int param1, int param2, int param3, boolean param4) {
+    private final synchronized void publishPixelRegionToConsumer(int param0, int param1, int param2, int param3, boolean param4) {
         if (this.field_k == null) {
           return;
         }
@@ -50,7 +50,7 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
         }
     }
 
-    private final synchronized void e(int param0) {
+    private final synchronized void publishPixelsToConsumer(int param0) {
         if (param0 > -101) {
           this.field_k = (java.awt.image.ImageConsumer) null;
         }
@@ -71,20 +71,20 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
           this.field_j = this.field_i.createImage((java.awt.image.ImageProducer) (this));
           if (param0 != -12189) {
             OpenGlRendererShader[] var6 = (OpenGlRendererShader[]) null;
-            ImageProducerCanvasImageBuffer.a((OpenGlRenderer) null, (OpenGlRendererShader[]) null, (byte) -2);
+            ImageProducerCanvasImageBuffer.linkOpenGlShaderProgram((OpenGlRenderer) null, (OpenGlRendererShader[]) null, (byte) -2);
           }
-          this.e(param0 + 12078);
+          this.publishPixelsToConsumer(param0 + 12078);
           this.field_i.prepareImage(this.field_j, (java.awt.image.ImageObserver) ((Object) this.field_i));
-          this.e(-113);
+          this.publishPixelsToConsumer(-113);
           this.field_i.prepareImage(this.field_j, (java.awt.image.ImageObserver) ((Object) this.field_i));
-          this.e(-115);
+          this.publishPixelsToConsumer(-115);
           this.field_i.prepareImage(this.field_j, (java.awt.image.ImageObserver) ((Object) this.field_i));
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "br.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
     }
 
-    final static OpenGlRendererShaderProgram a(OpenGlRenderer param0, OpenGlRendererShader[] param1, byte param2) {
+    final static OpenGlRendererShaderProgram linkOpenGlShaderProgram(OpenGlRenderer param0, OpenGlRendererShader[] param1, byte param2) {
         String stackIn_29_2 = null;
         String stackIn_32_2 = null;
         try {
@@ -153,7 +153,7 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
     final void drawCanvasImageRegion(int param0, int param1, int param2, int param3, int param4, java.awt.Graphics param5, int param6, int param7) {
         try {
           int var10 = -117 / ((param4 - 65) / 59);
-          this.a(param3, param6, param0, param1, false);
+          this.publishPixelRegionToConsumer(param3, param6, param0, param1, false);
           java.awt.Shape var9 = param5.getClip();
           param5.clipRect(param2, param7, param0, param3);
           param5.drawImage(this.field_j, param2 - param6, -param1 + param7, (java.awt.image.ImageObserver) ((Object) this.field_i));
@@ -242,7 +242,7 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
         }
     }
 
-    final static void f(int param0) {
+    final static void completeQueuedValueRequest(int param0) {
         QueuedGameValueRequest var1 = (QueuedGameValueRequest) (QuickChatParameterTypes.field_d.first(268435455));
         if (var1 == null) {
           ClientTimingAndSocketCleanupState.closeGameSocket(true);

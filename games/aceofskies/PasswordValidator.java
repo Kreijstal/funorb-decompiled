@@ -20,7 +20,7 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean e(int param0) {
+    final static boolean isReconnectLoginMode(int param0) {
         if (param0 != 31574) {
           field_f = (String) null;
           return TextureCoordinateGenerationMode.field_a;
@@ -106,7 +106,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_5_0;
           }
           String var5 = var4;
-          if (OpenGlMaterialEffectManager.a(var5, param1 ^ 74)) {
+          if (OpenGlMaterialEffectManager.hasInvalidPasswordLength(var5, param1 ^ 74)) {
             String stackIn_9_0 = TextLineMetrics.field_a;
             return stackIn_9_0;
           }
@@ -114,7 +114,7 @@ final class PasswordValidator extends TextFieldValidator {
             String stackIn_12_0 = ConfirmedEmailAvailabilityValidator.field_g;
             return stackIn_12_0;
           }
-          if (Vector2.a(var5, 26035)) {
+          if (Vector2.hasUniformCharacters(var5, 26035)) {
             String stackIn_16_0 = OpenGlVolumeTexture.field_j;
             return stackIn_16_0;
           }
@@ -126,11 +126,11 @@ final class PasswordValidator extends TextFieldValidator {
             String stackIn_23_0 = OpenGlVertexArrayBuffer.field_g;
             return stackIn_23_0;
           }
-          if (SeededGradientNoiseSampler.a(var6, -128, var5)) {
+          if (SeededGradientNoiseSampler.containsTextOrReverse(var6, -128, var5)) {
             String stackIn_27_0 = PasswordPlayerNameWarningState.field_a;
             return stackIn_27_0;
           }
-          if (NanoFrameTimer.a(var5, var6, (byte) 52)) {
+          if (NanoFrameTimer.containsNameOrReverseIgnoringUnderscores(var5, var6, (byte) 52)) {
             String stackIn_30_0 = KeyboardIconAndPasswordTextState.field_c;
             return stackIn_30_0;
           }
@@ -167,7 +167,7 @@ final class PasswordValidator extends TextFieldValidator {
             AccountValidationOutcome stackIn_6_0 = InstructionsAndAccountPromptText.field_a;
             return stackIn_6_0;
           }
-          if (!CommonUiReadiness.a(118, var4, var3)) {
+          if (!CommonUiReadiness.passesPasswordChecks(118, var4, var3)) {
             AccountValidationOutcome stackIn_9_0 = InstructionsAndAccountPromptText.field_a;
             return stackIn_9_0;
           }

@@ -17,7 +17,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
     static String field_e;
     static String field_h;
 
-    final static boolean a(int param0, boolean param1) {
+    final static boolean pollIncomingBytes(int param0, boolean param1) {
         try {
           if (IntKeyLookup.incomingPacket.position >= param0) {
             return true;

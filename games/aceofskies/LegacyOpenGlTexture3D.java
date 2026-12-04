@@ -8,7 +8,7 @@ final class LegacyOpenGlTexture3D extends FixedFunctionOpenGlTexture {
     int field_m;
     int field_n;
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final void copyFramebufferRegionIntoTextureSlice(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
         jaggl.OpenGL.glCopyTexSubImage3D(this.field_f, 0, param7, param0, param5, param6, param1, param4, param3);
         jaggl.OpenGL.glFlush();
@@ -53,7 +53,7 @@ final class LegacyOpenGlTexture3D extends FixedFunctionOpenGlTexture {
           this.field_m = param3;
           this.field_n = param4;
           this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
-          jaggl.OpenGL.glTexImage3Dub(this.field_f, 0, this.field_b, this.field_l, this.field_m, this.field_n, 0, PrimitiveTopology.a(this.field_b, -16445), 5121, (byte[]) null, 0);
+          jaggl.OpenGL.glTexImage3Dub(this.field_f, 0, this.field_b, this.field_l, this.field_m, this.field_n, 0, PrimitiveTopology.getBaseTextureFormat(this.field_b, -16445), 5121, (byte[]) null, 0);
           this.setLinearFiltering(true, -128);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "sr.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');

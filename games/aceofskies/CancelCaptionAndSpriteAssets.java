@@ -14,11 +14,11 @@ final class CancelCaptionAndSpriteAssets {
         if (OpenGlFoamWaterReflectionEffect.field_f != null) {
           CanvasListenerRegistration.attachCanvasInputListeners(OpenGlFoamWaterReflectionEffect.field_f, 116);
           EndGameCaptionState.clearSharedInputHandler(0);
-          SingleChildWidgetContainer.h(param0 ^ -26318);
-          SectorCacheStore.c(-18535);
-          if (SessionConnectionState.a(false)) {
+          SingleChildWidgetContainer.clearSharedMouseInputHandler(param0 ^ -26318);
+          SectorCacheStore.closeClientArchiveServices(-18535);
+          if (SessionConnectionState.hasActiveGameSocket(false)) {
             LegacyOpenGlCubeTexture.outgoingPacket.writeCipheredOpcode(54, 1);
-            AccountServiceResult.a(param0 + 26270, 0);
+            AccountServiceResult.flushOutgoingGamePackets(param0 + 26270, 0);
             ClientTimingAndSocketCleanupState.closeGameSocket(true);
             return;
           }
@@ -26,18 +26,18 @@ final class CancelCaptionAndSpriteAssets {
           return;
         }
         EndGameCaptionState.clearSharedInputHandler(0);
-        SingleChildWidgetContainer.h(param0 ^ -26318);
-        SectorCacheStore.c(-18535);
-        if (!SessionConnectionState.a(false)) {
+        SingleChildWidgetContainer.clearSharedMouseInputHandler(param0 ^ -26318);
+        SectorCacheStore.closeClientArchiveServices(-18535);
+        if (!SessionConnectionState.hasActiveGameSocket(false)) {
           ClientTimingAndSocketCleanupState.closeGameSocket(true);
           return;
         }
         LegacyOpenGlCubeTexture.outgoingPacket.writeCipheredOpcode(54, 1);
-        AccountServiceResult.a(param0 + 26270, 0);
+        AccountServiceResult.flushOutgoingGamePackets(param0 + 26270, 0);
         ClientTimingAndSocketCleanupState.closeGameSocket(true);
     }
 
-    final static boolean a(int param0, CharSequence param1) {
+    final static boolean isValidDecimalInteger(int param0, CharSequence param1) {
         String stackIn_8_2 = null;
         try {
           if (param0 == 10) {

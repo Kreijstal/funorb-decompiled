@@ -5,7 +5,7 @@ final class AchievementDescriptionsAndLogoMeshes {
     static int field_a;
     static String[] field_b;
 
-    final static void a(ResourceArchive param0, boolean param1) {
+    final static void loadStartupLogoMeshes(ResourceArchive param0, boolean param1) {
         String stackIn_11_2 = null;
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -13,11 +13,11 @@ final class AchievementDescriptionsAndLogoMeshes {
           CipherPacketBuffer var10 = var8;
           int var3 = var10.readUnsignedByte(-63);
           var10.beginBitAccess(91);
-          GameCanvas.field_a = BlendFactorAndModelDecodeSupport.a(param1, var10);
+          GameCanvas.field_a = BlendFactorAndModelDecodeSupport.decodePackedMeshParts(param1, var10);
           PrimitiveTopology.field_a = new int[var3][];
           NetworkArchiveRequest.field_y = new ModelMeshGeometry[var3];
           for (int var4 = 0; var3 > var4; var4++) {
-            NetworkArchiveRequest.field_y[var4] = DropTargetWidgetContainer.a(var8, (byte) -14);
+            NetworkArchiveRequest.field_y[var4] = DropTargetWidgetContainer.decodePackedModelGeometry(var8, (byte) -14);
           }
           var10.endBitAccess((byte) 112);
           int var9 = 0;
@@ -25,7 +25,7 @@ final class AchievementDescriptionsAndLogoMeshes {
           while (var3 > var9) {
             ModelMeshGeometry var5 = NetworkArchiveRequest.field_y[var9];
             var5.scaleVertices(6, 1, 6, 6, false);
-            var5.b(32767);
+            var5.recomputeModelBounds(32767);
             int[] var6 = new int[]{var5.field_b + var5.field_N >> 1, var5.field_h + var5.field_J >> 1, var5.field_A + var5.field_s >> 1};
             PrimitiveTopology.field_a[var9] = var6;
             var5.translateVertices(-var6[0], 95, -var6[1], -var6[2]);

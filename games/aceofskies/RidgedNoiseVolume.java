@@ -117,7 +117,7 @@ class RidgedNoiseVolume extends FixedPointNoiseVolumeGenerator {
         RidgedNoiseVolume.clearStaticReferences((byte) -61);
     }
 
-    final static void a(int param0, int param1) {
+    final static void applyPackedChatFilters(int param0, int param1) {
         TickScaleInputWidget.field_z = param0 >> 4 & 3;
         if (TickScaleInputWidget.field_z > param1) {
           TickScaleInputWidget.field_z = 2;

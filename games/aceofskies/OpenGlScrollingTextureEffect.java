@@ -74,10 +74,10 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
         field_d = null;
     }
 
-    final static void c(byte param0) {
+    final static void startReconnectFlow(byte param0) {
         if (SoundCache.field_d == 10 ||
-          !FullscreenTimeoutNoticeState.b(-125)) {
-          VertexAttributeFormat.a((byte) 0);
+          !FullscreenTimeoutNoticeState.isLoginStartupAllowed(-125)) {
+          VertexAttributeFormat.showReconnectProgressDialog((byte) 0);
           SoundCache.field_d = 11;
         }
         int var1 = 8 % ((63 - param0) / 57);
@@ -131,7 +131,7 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
         this.field_a.selectOpenGlTextureUnit(false, 0);
     }
 
-    final static int b(byte param0, int param1, int param2) {
+    final static int findNoticeOptionAtPoint(byte param0, int param1, int param2) {
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param0 > -64) {
@@ -142,10 +142,10 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
           while (var3_int < OpenGlReflectionCubeMapEffect.field_g.length) {
             int var5 = PlayerNameLengthWarningState.field_a[var3_int];
             if (0 <= var5) {
-              int var6 = IntrusiveDeque.a(true, OpenGlReflectionCubeMapEffect.field_g[var3_int], true);
+              int var6 = IntrusiveDeque.measureOverlayText(true, OpenGlReflectionCubeMapEffect.field_g[var3_int], true);
               int var7 = -(var6 >> 1) + TooltipCenterXState.field_a;
               var4 = var4 + TextLayout.field_a;
-              if (VertexAttributeFormat.a((byte) -21, param1, param2, var6 + (ProceduralTextureNode.field_g << 1), FramePresentationException.field_h + (OpenGlTextureCombineMode.field_c << 1), -ProceduralTextureNode.field_g + var7, var4)) {
+              if (VertexAttributeFormat.isPointInsideRectangle((byte) -21, param1, param2, var6 + (ProceduralTextureNode.field_g << 1), FramePresentationException.field_h + (OpenGlTextureCombineMode.field_c << 1), -ProceduralTextureNode.field_g + var7, var4)) {
                 int stackIn_9_0 = var5;
                 return stackIn_9_0;
               }

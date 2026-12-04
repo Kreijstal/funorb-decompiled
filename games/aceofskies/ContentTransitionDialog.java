@@ -231,7 +231,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     public static void clearContentTransitionDialogReferences(int param0) {
         field_L = null;
         if (param0 != 12) {
-          ContentTransitionDialog.j(-73);
+          ContentTransitionDialog.shouldAttemptGameReconnect(-73);
           field_Q = null;
           return;
         }
@@ -251,7 +251,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    final static boolean j(int param0) {
+    final static boolean shouldAttemptGameReconnect(int param0) {
         if (param0 != 27711) {
           return false;
         }
@@ -259,7 +259,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return false;
         }
         if (!QuickChatParameterTypes.field_b) {
-          return !FlightMusicTrackBank.a(-90) ? true : false;
+          return !FlightMusicTrackBank.isGameConnectionEstablished(-90) ? true : false;
         }
         return false;
     }

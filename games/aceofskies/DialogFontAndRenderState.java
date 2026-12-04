@@ -19,7 +19,7 @@ final class DialogFontAndRenderState {
         throw new IllegalStateException();
     }
 
-    final static String a(String param0, String param1, ResourceArchive param2, int param3, String param4) {
+    final static String formatArchiveGroupLoadingProgress(String param0, String param1, ResourceArchive param2, int param3, String param4) {
         String stackIn_12_2 = null;
         String stackIn_15_2 = null;
         String stackIn_18_2 = null;
@@ -67,7 +67,7 @@ final class DialogFontAndRenderState {
         }
     }
 
-    final static void a(byte param0) {
+    final static void readIndexedQueryResponse(byte param0) {
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           CipherPacketBuffer var10 = IntKeyLookup.incomingPacket;
@@ -113,7 +113,7 @@ final class DialogFontAndRenderState {
             ClientTimingAndSocketCleanupState.closeGameSocket(true);
             return;
           }
-          ClientErrorAndReconnectState.a("LR1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
+          ClientErrorAndReconnectState.reportClientException("LR1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
           ClientTimingAndSocketCleanupState.closeGameSocket(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -348,10 +348,10 @@ final class OpenGlRenderer extends GraphicsRenderer {
         try {
           this.field_Wb = param0;
           this.field_Hb = param2;
-          if (!GzipInflater.a("jaclib", (byte) -16)) {
+          if (!GzipInflater.loadClientNativeLibrary("jaclib", (byte) -16)) {
             throw new RuntimeException("");
           }
-          if (!GzipInflater.a("jaggl", (byte) -16)) {
+          if (!GzipInflater.loadClientNativeLibrary("jaggl", (byte) -16)) {
             throw new RuntimeException("");
           }
           try {
@@ -385,7 +385,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
                     if (120 == var13.charAt(0) &&
                       var13.length() >= 3) {
                       CharSequence var21 = (CharSequence) ((Object) var13.substring(1, 3));
-                      if (CancelCaptionAndSpriteAssets.a(10, var21)) {
+                      if (CancelCaptionAndSpriteAssets.isValidDecimalInteger(10, var21)) {
                         var7 = true;
                         var10 = var13.substring(1);
                       }
@@ -399,7 +399,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
                       }
                       if (var10.length() >= 4) {
                         CharSequence var22 = (CharSequence) ((Object) var10.substring(0, 4));
-                        if (CancelCaptionAndSpriteAssets.a(10, var22)) {
+                        if (CancelCaptionAndSpriteAssets.isValidDecimalInteger(10, var22)) {
                           CharSequence var23 = (CharSequence) ((Object) var10.substring(0, 4));
                           var5_int = GuestPlayPromptState.parseDecimalInteger(var23, (byte) 38);
                           decompiledRegionSelector0 = true;
@@ -454,7 +454,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
                 throw new RuntimeException("");
               }
             }
-            AccountServiceResult.a(false, 0, true);
+            AccountServiceResult.retainRasterPalettes(false, 0, true);
             this.field_S = true;
             this.field_X = new OpenGlTextureCache(this, this.field_a);
             this.initializeOpenGlFallbackResources(-26394);
@@ -865,7 +865,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
             this.resetOpenGlTextureMatrix(116);
           }
           this.field_vb.selectMaterialEffect(var9, param3, 2147483647, var8, param0, var7);
-          if (!this.field_vb.a(var6, -1896, (FixedFunctionOpenGlTexture) (var5))) {
+          if (!this.field_vb.bindActiveTextureEffect(var6, -1896, (FixedFunctionOpenGlTexture) (var5))) {
             this.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (var5), 1);
             this.setOpenGlTextureCombineMode(var6, (byte) -39);
           }
@@ -1417,7 +1417,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           this.field_kc = null;
         }
         if (this.field_S) {
-          RendererBitmapFont.a(120, true, false);
+          RendererBitmapFont.releaseRasterPaletteReferences(120, true, false);
           this.field_S = false;
         }
     }
@@ -1787,7 +1787,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
             }
             if (EditableTextField.field_z == 1) {
               if (ModelMeshGeometry.field_l.status == 2) {
-                int stackIn_15_0 = OpenGlAffineTransform.a(-112, -1);
+                int stackIn_15_0 = OpenGlAffineTransform.recordArchiveSocketFailureAndRotatePort(-112, -1);
                 return stackIn_15_0;
               }
               if (ModelMeshGeometry.field_l.status == 1) {
@@ -1801,7 +1801,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
             if (2 == EditableTextField.field_z) {
               VertexDataBuffer.field_m = new BufferedSocket((java.net.Socket) (ModelMeshGeometry.field_l.result), OpenGlNormalMapGenerator.field_d);
               PacketBuffer var2 = new PacketBuffer(13);
-              SavedGameListAndBlendState.a(var2, LogoIntroAndResourceState.field_g, SoundCache.field_e, IntKeyLookup.field_b, 0);
+              SavedGameListAndBlendState.writeClientHandshakePreamble(var2, LogoIntroAndResourceState.field_g, SoundCache.field_e, IntKeyLookup.field_b, 0);
               var2.writeByte(-1336879960, 15);
               var2.writeInt((byte) 20, OpenGlDisplayListBlock.field_c);
               VertexDataBuffer.field_m.enqueueWrite(13, 0, 41, var2.payload);
@@ -1812,12 +1812,12 @@ final class OpenGlRenderer extends GraphicsRenderer {
               if (!(VertexDataBuffer.field_m.availableBytes(-120) <= 0)) {
                 int var1_int = VertexDataBuffer.field_m.readByteOrEof((byte) -116);
                 if (var1_int != 0) {
-                  int stackIn_29_0 = OpenGlAffineTransform.a(92, var1_int);
+                  int stackIn_29_0 = OpenGlAffineTransform.recordArchiveSocketFailureAndRotatePort(92, var1_int);
                   return stackIn_29_0;
                 }
                 EditableTextField.field_z = EditableTextField.field_z + 1;
               } else if (MonotonicClientClock.correctedCurrentTimeMillis(-116) > AircraftDefinition.field_j) {
-                int stackIn_34_0 = OpenGlAffineTransform.a(-126, -2);
+                int stackIn_34_0 = OpenGlAffineTransform.recordArchiveSocketFailureAndRotatePort(-126, -2);
                 return stackIn_34_0;
               }
             }
@@ -1834,7 +1834,7 @@ final class OpenGlRenderer extends GraphicsRenderer {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             Throwable decompiledCaughtException = decompiledCaughtParameter0;
             IOException var1 = (IOException) (Object) decompiledCaughtException;
-            return OpenGlAffineTransform.a(107, -3);
+            return OpenGlAffineTransform.recordArchiveSocketFailureAndRotatePort(107, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

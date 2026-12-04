@@ -72,7 +72,7 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
         }
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void recordAchievementUnlock(int param0, byte param1, int param2) {
         int var3 = 1 << param2;
         if (param1 != 111) {
           return;
@@ -87,7 +87,7 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
           HardwareTextureCache.field_c.addLast(param1 + 6, new AchievementSubmission(param2, param0, NetworkGameClient.field_x, RenderStateStack.field_h, ContactUpdatesAndLoginState.field_b, GzipInflater.field_a - TextureProviderBase.score));
           if (param2 == 6) {
             MenuScreen.field_g.addLast(116, new IntegerPayloadNode(-1));
-            OpenGlDisplayListBlock.c(true);
+            OpenGlDisplayListBlock.registerInitialMenuScreen(true);
             return;
           }
           return;
@@ -96,7 +96,7 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
           return;
         }
         MenuScreen.field_g.addLast(116, new IntegerPayloadNode(-1));
-        OpenGlDisplayListBlock.c(true);
+        OpenGlDisplayListBlock.registerInitialMenuScreen(true);
     }
 
     OpenGlTransparentWaterEffect(HardwareOpenGlRenderer param0, ResourceArchive param1, HardwareWaterTextureResources param2) {

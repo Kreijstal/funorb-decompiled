@@ -7,7 +7,7 @@ final class TooltipTimingAndCalendarState {
     static Calendar field_a;
     static int field_b;
 
-    final static void a(int param0, String param1) {
+    final static void updateTooltipState(int param0, String param1) {
         boolean stackIn_17_0 = false;
         String stackIn_44_2 = null;
         try {

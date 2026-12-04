@@ -2,10 +2,10 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ConnectionStage {
-    final boolean a(boolean param0) {
+    final boolean permitsActiveSocket(boolean param0) {
         try {
           if (!param0) {
-            this.a(true);
+            this.permitsActiveSocket(true);
           }
           boolean stackIn_13_0 = (this == CacheReference.field_o) || (this == ScorchMark.field_a) || (ArchiveSourceManager.field_e == this);
           return stackIn_13_0;
@@ -26,7 +26,7 @@ final class ConnectionStage {
         }
     }
 
-    final static void a(ModelMeshGeometry param0, int[] param1, int param2, boolean param3, boolean param4, int[] param5, boolean param6) {
+    final static void projectStartupMeshVertices(ModelMeshGeometry param0, int[] param1, int param2, boolean param3, boolean param4, int[] param5, boolean param6) {
         int stackIn_66_0 = 0;
         String stackIn_72_2 = null;
         String stackIn_76_2 = null;
@@ -177,7 +177,7 @@ final class ConnectionStage {
             stackIn_66_0 = var7_int;
             break;
           }
-          OpenGlTexture2D.a(stackIn_66_0, param0, (byte) -69, var8, param6);
+          OpenGlTexture2D.bucketVisibleMeshFacesByDepth(stackIn_66_0, param0, (byte) -69, var8, param6);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

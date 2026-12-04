@@ -18,11 +18,11 @@ final class TextHotspotBounds extends IntrusiveNode {
           return;
         }
         PcmSample var2 = (PcmSample) null;
-        TextHotspotBounds.a((PcmSample) null, -12, (byte) -87);
+        TextHotspotBounds.startSamplePlaybackAtRate((PcmSample) null, -12, (byte) -87);
         field_l = null;
     }
 
-    final static SoundPlayback a(PcmSample param0, int param1, byte param2) {
+    final static SoundPlayback startSamplePlaybackAtRate(PcmSample param0, int param1, byte param2) {
         String stackIn_7_2 = null;
         try {
           if (param2 >= -18) {

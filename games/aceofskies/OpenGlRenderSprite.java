@@ -157,7 +157,7 @@ final class OpenGlRenderSprite extends RenderSprite {
     final void copyFramebufferToSpriteTexture(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var10 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (!this.field_g.field_eb) {
-          this.field_j.a(param3, param1, param2, param6, param4, param0, 83);
+          this.field_j.copyFramebufferRegionIntoTexture(param3, param1, param2, param6, param4, param0, 83);
         } else {
           int[] var14 = this.field_g.readFramebufferPixels(param1, param6, (byte) -78, param0, param3);
           int[] var12 = var14;
@@ -267,7 +267,7 @@ final class OpenGlRenderSprite extends RenderSprite {
     public static void clearOpenGlSpriteSharedAssets(int param0) {
         if (param0 > -127) {
           int[] var2 = (int[]) null;
-          OpenGlRenderSprite.a(124, 122, 112, -109, 59, (int[]) null, 37, -107, -100);
+          OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(124, 122, 112, -109, 59, (int[]) null, 37, -107, -100);
         }
         field_l = null;
         field_h = null;
@@ -279,7 +279,7 @@ final class OpenGlRenderSprite extends RenderSprite {
 
     private final void uploadSpritePixels(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         try {
-          this.field_j.a(param3, param1, param6, true, param5, param0, param7, (byte) 0, param4);
+          this.field_j.uploadTextureInts(param3, param1, param6, true, param5, param0, param7, (byte) 0, param4);
           if (param2 != 0) {
             this.drawAffine(-1.3366332054138184f, -0.0905967578291893f, 1.239539384841919f, -0.2479313760995865f, 0.13926813006401062f, -0.1986529529094696f, -78, 35, 110, -22);
           }
@@ -288,7 +288,7 @@ final class OpenGlRenderSprite extends RenderSprite {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8) {
+    final static void fillHalfBlendedTriangleScanlines(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8) {
         String stackIn_75_2 = null;
         int var9_int = 0;
         int var10 = 0;
@@ -474,7 +474,7 @@ final class OpenGlRenderSprite extends RenderSprite {
         this.field_e = false;
         try {
           this.field_g = param0;
-          this.field_j = DequeWidgetContainer.a(param0, -126, false, param3, param4, param5, param1, param2);
+          this.field_j = DequeWidgetContainer.createIntSpriteTexture(param0, -126, false, param3, param4, param5, param1, param2);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "tm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + param5 + ')');
         }

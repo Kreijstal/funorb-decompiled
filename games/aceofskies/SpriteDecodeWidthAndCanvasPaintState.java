@@ -5,7 +5,7 @@ final class SpriteDecodeWidthAndCanvasPaintState {
     static IntrusiveDeque field_b;
     static int field_a;
 
-    final static void a(byte param0, java.awt.Canvas param1, boolean param2) {
+    final static void drawClientStartupFrame(byte param0, java.awt.Canvas param1, boolean param2) {
         String stackIn_17_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -18,13 +18,13 @@ final class SpriteDecodeWidthAndCanvasPaintState {
               AceOfSkies.field_J = false;
               var3_int = true;
             }
-            HardwareNormalCubeMapEffect.drawStartupProgressBar(GameAudioAndLoadingImageState.getClientResourceLoadingMessage(-115), OpenGlWaterFogVertexEffect.field_h, param0 ^ 153, MenuScreen.a((byte) 68), (var3_int));
+            HardwareNormalCubeMapEffect.drawStartupProgressBar(GameAudioAndLoadingImageState.getClientResourceLoadingMessage(-115), OpenGlWaterFogVertexEffect.field_h, param0 ^ 153, MenuScreen.getInterfaceLoadingPercent((byte) 68), (var3_int));
           } else if (!LogoIntroAndResourceState.hasFinishedLogoIntro((byte) -5)) {
             SoftwareRasterizer.clearFramebuffer();
-            KeyboardIconAndPasswordTextState.a(240, (byte) -4, 320);
+            KeyboardIconAndPasswordTextState.drawStartupLogoAnimation(240, (byte) -4, 320);
             ArchiveIndex.drawRasterToCanvas(0, false, param1, 0);
           } else if (SoundCache.field_d != 0) {
-            FullscreenFocusCanvas.a(param1, -12);
+            FullscreenFocusCanvas.drawStartupLoadingScreen(param1, -12);
           } else {
             MaskedPasswordFieldPainter.drawAccountOverlayBackdrop(param2, false, -7395);
             ArchiveIndex.drawRasterToCanvas(0, false, param1, 0);
@@ -51,7 +51,7 @@ final class SpriteDecodeWidthAndCanvasPaintState {
         }
     }
 
-    final static void a(byte param0, int param1, int param2, byte[] param3, int param4, int param5, int param6) {
+    final static void uploadByteTextureMipmaps(byte param0, int param1, int param2, byte[] param3, int param4, int param5, int param6) {
         String stackIn_31_2 = null;
         int var23 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {

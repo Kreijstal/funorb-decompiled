@@ -40,7 +40,7 @@ final class WeightedObjectCache {
             }
           }
           if (param2 != 21530) {
-            WeightedObjectCache.a(true, 117, 74);
+            WeightedObjectCache.setTooltipAnchor(true, 117, 74);
           }
           StringBuilder var6 = new StringBuilder(var5);
           for (int var7 = param3; var4_int > var7; var7++) {
@@ -77,7 +77,7 @@ final class WeightedObjectCache {
             if (fieldTemp$0 > (long)param1) {
               SoftCacheReference var4 = new SoftCacheReference(var3.getCachedValue((byte) 74), var3.field_p);
               this.field_b.put(-1, var4, var3.key);
-              RendererSelectionState.a(var4, -30575, var3);
+              RendererSelectionState.insertNodeAfter(var4, -30575, var3);
               var3.unlink(-125);
               var3.unlinkSecondaryNode(-115);
             }
@@ -94,54 +94,54 @@ final class WeightedObjectCache {
         field_a = 98;
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void rasterizeHalfBlendedTriangle(byte param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (param0 > 95) {
           if (param7 <= param3) {
             if (param3 < param5) {
-              OpenGlRenderSprite.a(param2, param5, param1, 14250, param4, SoftwareRasterizer.framebuffer, param7, param3, param6);
+              OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param2, param5, param1, 14250, param4, SoftwareRasterizer.framebuffer, param7, param3, param6);
               return;
             }
             if (param7 < param5) {
-              OpenGlRenderSprite.a(param1, param3, param2, 14250, param4, SoftwareRasterizer.framebuffer, param7, param5, param6);
+              OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param1, param3, param2, 14250, param4, SoftwareRasterizer.framebuffer, param7, param5, param6);
               return;
             }
-            OpenGlRenderSprite.a(param4, param3, param2, 14250, param1, SoftwareRasterizer.framebuffer, param5, param7, param6);
+            OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param4, param3, param2, 14250, param1, SoftwareRasterizer.framebuffer, param5, param7, param6);
             return;
           }
           if (param7 < param5) {
-            OpenGlRenderSprite.a(param4, param5, param1, 14250, param2, SoftwareRasterizer.framebuffer, param3, param7, param6);
+            OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param4, param5, param1, 14250, param2, SoftwareRasterizer.framebuffer, param3, param7, param6);
             return;
           }
           if (param3 < param5) {
-            OpenGlRenderSprite.a(param1, param7, param4, 14250, param2, SoftwareRasterizer.framebuffer, param3, param5, param6);
+            OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param1, param7, param4, 14250, param2, SoftwareRasterizer.framebuffer, param3, param5, param6);
             return;
           }
-          OpenGlRenderSprite.a(param2, param7, param4, 14250, param1, SoftwareRasterizer.framebuffer, param5, param3, param6);
+          OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param2, param7, param4, 14250, param1, SoftwareRasterizer.framebuffer, param5, param3, param6);
           return;
         }
         WeightedObjectCache.clearWeightedCacheSharedReference(-5);
         if (param7 <= param3) {
           if (param3 < param5) {
-            OpenGlRenderSprite.a(param2, param5, param1, 14250, param4, SoftwareRasterizer.framebuffer, param7, param3, param6);
+            OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param2, param5, param1, 14250, param4, SoftwareRasterizer.framebuffer, param7, param3, param6);
             return;
           }
           if (param7 < param5) {
-            OpenGlRenderSprite.a(param1, param3, param2, 14250, param4, SoftwareRasterizer.framebuffer, param7, param5, param6);
+            OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param1, param3, param2, 14250, param4, SoftwareRasterizer.framebuffer, param7, param5, param6);
             return;
           }
-          OpenGlRenderSprite.a(param4, param3, param2, 14250, param1, SoftwareRasterizer.framebuffer, param5, param7, param6);
+          OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param4, param3, param2, 14250, param1, SoftwareRasterizer.framebuffer, param5, param7, param6);
           return;
         }
         if (param7 < param5) {
-          OpenGlRenderSprite.a(param4, param5, param1, 14250, param2, SoftwareRasterizer.framebuffer, param3, param7, param6);
+          OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param4, param5, param1, 14250, param2, SoftwareRasterizer.framebuffer, param3, param7, param6);
           return;
         }
         if (param3 < param5) {
-          OpenGlRenderSprite.a(param1, param7, param4, 14250, param2, SoftwareRasterizer.framebuffer, param3, param5, param6);
+          OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param1, param7, param4, 14250, param2, SoftwareRasterizer.framebuffer, param3, param5, param6);
           return;
         }
-        OpenGlRenderSprite.a(param2, param7, param4, 14250, param1, SoftwareRasterizer.framebuffer, param5, param3, param6);
+        OpenGlRenderSprite.fillHalfBlendedTriangleScanlines(param2, param7, param4, 14250, param1, SoftwareRasterizer.framebuffer, param5, param3, param6);
     }
 
     private final void removeEntryAndRestoreCapacity(int param0, CacheReference param1) {
@@ -218,9 +218,9 @@ final class WeightedObjectCache {
         return var5;
     }
 
-    final static void a(boolean param0, int param1, int param2) {
+    final static void setTooltipAnchor(boolean param0, int param1, int param2) {
         if (!param0) {
-          WeightedObjectCache.a(false, 19, 116);
+          WeightedObjectCache.setTooltipAnchor(false, 19, 116);
           OpenGlRectangleTexture.field_k = param1;
           RegistrationAgreementPane.field_v = param2;
           return;
@@ -343,7 +343,7 @@ final class WeightedObjectCache {
     public static void clearWeightedCacheSharedReference(int param0) {
         field_d = null;
         if (param0 != 6408) {
-          WeightedObjectCache.a((byte) 93, -113, 71, 39, 20, -85, -2, -11);
+          WeightedObjectCache.rasterizeHalfBlendedTriangle((byte) 93, -113, 71, 39, 20, -85, -2, -11);
         }
     }
 

@@ -17,7 +17,7 @@ final class HudMessage extends IntrusiveNode {
         field_g = null;
     }
 
-    final boolean c(byte param0) {
+    final boolean isHudMessageStillVisible(byte param0) {
         if (param0 == 47) {
           return this.ageTicks < this.holdTicks + (GameAudioAndFullscreenSupport.bigFontMetrics.lineAdvance - this.fadeInTicks) ? true : false;
         }

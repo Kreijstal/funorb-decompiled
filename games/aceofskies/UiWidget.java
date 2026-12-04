@@ -203,7 +203,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static String a(int param0, byte[] param1) {
+    final static String decodeCp1252Bytes(int param0, byte[] param1) {
         String stackIn_8_2 = null;
         try {
           if (param0 == 0) {
@@ -387,19 +387,19 @@ class UiWidget extends IntrusiveNode {
             this.blur(7398);
           }
           QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+          TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
         if (AccountInputAndTooltipState.field_e == 0) {
           if (OpenGlShaderObject.pressedMouseButton == 0) {
             if (RendererContextState.heldMouseButton != 0) {
               QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-              TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+              TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
               return param3;
             }
             if (QueuedGameValueRequest.field_g == 0) {
               QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-              TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+              TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
               return param3;
             }
             this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
@@ -411,7 +411,7 @@ class UiWidget extends IntrusiveNode {
               ActiveWidgetDragState.field_a = null;
             }
             QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+            TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
           if (this.pointerPressed(34, param2, PasswordInstructionsAndReloadLabels.field_c, OpenGlShaderObject.pressedMouseButton, param0, this, AppletCookieAndAudioGroupSupport.field_a)) {
@@ -420,12 +420,12 @@ class UiWidget extends IntrusiveNode {
             this.blur(7398);
             if (RendererContextState.heldMouseButton != 0) {
               QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-              TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+              TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
               return param3;
             }
             if (QueuedGameValueRequest.field_g == 0) {
               QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-              TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+              TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
               return param3;
             }
             this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
@@ -437,17 +437,17 @@ class UiWidget extends IntrusiveNode {
               ActiveWidgetDragState.field_a = null;
             }
             QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+            TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
           if (RendererContextState.heldMouseButton != 0) {
             QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+            TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
           if (QueuedGameValueRequest.field_g == 0) {
             QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+            TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
           this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
@@ -460,7 +460,7 @@ class UiWidget extends IntrusiveNode {
             ActiveWidgetDragState.field_a = null;
           }
           QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+          TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
         if (var5) {
@@ -485,12 +485,12 @@ class UiWidget extends IntrusiveNode {
         if (OpenGlShaderObject.pressedMouseButton == 0) {
           if (RendererContextState.heldMouseButton != 0) {
             QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+            TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
           if (QueuedGameValueRequest.field_g == 0) {
             QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+            TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
           this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
@@ -503,7 +503,7 @@ class UiWidget extends IntrusiveNode {
             ActiveWidgetDragState.field_a = null;
           }
           QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+          TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
         if (this.pointerPressed(34, param2, PasswordInstructionsAndReloadLabels.field_c, OpenGlShaderObject.pressedMouseButton, param0, this, AppletCookieAndAudioGroupSupport.field_a)) {
@@ -512,12 +512,12 @@ class UiWidget extends IntrusiveNode {
           this.blur(7398);
           if (RendererContextState.heldMouseButton != 0) {
             QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+            TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
           if (QueuedGameValueRequest.field_g == 0) {
             QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+            TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
           this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
@@ -529,17 +529,17 @@ class UiWidget extends IntrusiveNode {
             ActiveWidgetDragState.field_a = null;
           }
           QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+          TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
         if (RendererContextState.heldMouseButton != 0) {
           QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+          TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
         if (QueuedGameValueRequest.field_g == 0) {
           QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+          TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
         this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
@@ -551,7 +551,7 @@ class UiWidget extends IntrusiveNode {
           ActiveWidgetDragState.field_a = null;
         }
         QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
-        TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
+        TooltipTimingAndCalendarState.updateTooltipState(-6939, this.getTooltipText((byte) -123));
         return param3;
     }
 

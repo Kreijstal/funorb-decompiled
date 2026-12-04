@@ -50,14 +50,14 @@ abstract class RendererBitmapFont {
         }
     }
 
-    final static ResourceArchive a(int param0, int param1) {
+    final static ResourceArchive getOrOpenRendererUiArchive(int param0, int param1) {
         ResourceArchive stackIn_6_0 = null;
         if (param1 != 1) {
           field_b = (int[]) null;
         }
         if (null == CommonUiArchiveAndFontState.field_d &&
           param0 != -1) {
-          stackIn_6_0 = IterableNodeHashTable.a(true, false, true, (byte) -65, 1, param0);
+          stackIn_6_0 = IterableNodeHashTable.openIndexedResourceArchive(true, false, true, (byte) -65, 1, param0);
         } else {
           stackIn_6_0 = CommonUiArchiveAndFontState.field_d;
         }
@@ -130,7 +130,7 @@ abstract class RendererBitmapFont {
         }
     }
 
-    final static void a(int param0, boolean param1, boolean param2) {
+    final static void releaseRasterPaletteReferences(int param0, boolean param1, boolean param2) {
         if (param0 < 8) {
           field_b = (int[]) null;
         }
@@ -194,7 +194,7 @@ abstract class RendererBitmapFont {
           if (0 < maximumLines &&
             var19 >= maximumLines) {
             var19 = maximumLines;
-            LayeredWidgetStyle.field_p[maximumLines - 1] = this.metrics.a(inlineImages, 0, width, LayeredWidgetStyle.field_p[-1 + maximumLines]);
+            LayeredWidgetStyle.field_p[maximumLines - 1] = this.metrics.truncateTextWithEllipsis(inlineImages, 0, width, LayeredWidgetStyle.field_p[-1 + maximumLines]);
           }
           if (3 == verticalAlignment &&
             var19 == 1) {
@@ -528,7 +528,7 @@ abstract class RendererBitmapFont {
         try {
           this.resetTextStyle(shadowColor, -1, textColor);
           if (obfuscationGuard > -93) {
-            RendererBitmapFont.a(126, -64);
+            RendererBitmapFont.getOrOpenRendererUiArchive(126, -64);
           }
           this.drawStyledText(0, inlineImages, -this.metrics.measureTextWidth((byte) 94, text) + rightX, text, (byte) 5, inlineImageBaselineOffsets, baselineY, (GlyphMask) null, 0);
         } catch (RuntimeException runtimeException) {

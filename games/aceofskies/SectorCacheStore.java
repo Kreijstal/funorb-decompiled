@@ -24,7 +24,7 @@ final class SectorCacheStore {
         return "" + this.field_a;
     }
 
-    final static void c(int param0) {
+    final static void closeClientArchiveServices(int param0) {
         try {
           Throwable decompiledCaughtException = null;
           int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -234,7 +234,7 @@ final class SectorCacheStore {
         }
     }
 
-    final static Sprite[] b(int param0) {
+    final static Sprite[] buildDecodedRgbOrArgbSprites(int param0) {
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         Sprite[] var1 = new Sprite[SingleChildWidgetContainer.field_t];
         for (int var2 = 0; SingleChildWidgetContainer.field_t > var2; var2++) {
@@ -264,18 +264,18 @@ final class SectorCacheStore {
         if (param0 > -79) {
           return (Sprite[]) null;
         }
-        OpenGlUnderwaterEffect.f(1);
+        OpenGlUnderwaterEffect.clearSpriteDecodeBuffers(1);
         return var1;
     }
 
-    final static IndexedSprite a(byte param0, int param1, ResourceArchive param2, int param3) {
+    final static IndexedSprite loadFirstBitmapSpriteById(byte param0, int param1, ResourceArchive param2, int param3) {
         String stackIn_9_2 = null;
         try {
           if (param0 > -89) {
             SectorCacheStore.getFrameRateLimit(63);
           }
-          if (GuestPlayConfirmationForm.a(param2, (byte) -127, param1, param3)) {
-            return CheckboxWidget.a(15636);
+          if (GuestPlayConfirmationForm.decodeArchivedSpriteSheet(param2, (byte) -127, param1, param3)) {
+            return CheckboxWidget.buildFirstDecodedIndexedSprite(15636);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

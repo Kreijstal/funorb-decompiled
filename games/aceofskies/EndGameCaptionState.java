@@ -5,7 +5,7 @@ final class EndGameCaptionState {
     static int field_b;
     static String field_a;
 
-    final static void a(int param0, boolean param1) {
+    final static void pollAndDiscardAccountDialogResult(int param0, boolean param1) {
         if (param1) {
           field_b = 93;
         }

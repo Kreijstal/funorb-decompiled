@@ -111,7 +111,7 @@ final class VertexAttributeFormat {
         throw new IllegalArgumentException("");
     }
 
-    final static boolean a(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static boolean isPointInsideRectangle(byte param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param0 != -21) {
           VertexAttributeFormat.getVertexAttributeFormat(122, (byte) -53);
           if (param1 < param5) {
@@ -143,19 +143,19 @@ final class VertexAttributeFormat {
         return false;
     }
 
-    final static void a(byte param0) {
-        FixedPointNoiseVolumeGenerator.b((byte) -98);
+    final static void showReconnectProgressDialog(byte param0) {
+        FixedPointNoiseVolumeGenerator.resetLoginFlowState((byte) -98);
         IntKeyLookup.field_a = true;
         if (param0 == 0) {
           TextureCoordinateGenerationMode.field_a = true;
           AgeValidator.field_f.closeAllDialogs((byte) 89);
-          OpenGlBuffer.a(RasterStateSnapshot.field_e, false, (byte) 104);
+          OpenGlBuffer.showLoginProgressDialog(RasterStateSnapshot.field_e, false, (byte) 104);
           return;
         }
         VertexAttributeFormat.getVertexAttributeFormat(-83, (byte) 35);
         TextureCoordinateGenerationMode.field_a = true;
         AgeValidator.field_f.closeAllDialogs((byte) 89);
-        OpenGlBuffer.a(RasterStateSnapshot.field_e, false, (byte) 104);
+        OpenGlBuffer.showLoginProgressDialog(RasterStateSnapshot.field_e, false, (byte) 104);
     }
 
     private VertexAttributeFormat(int param0, int param1, BufferElementType param2) {

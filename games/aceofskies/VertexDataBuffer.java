@@ -8,17 +8,17 @@ final class VertexDataBuffer extends PacketBuffer {
     static BufferedSocket field_m;
     static String[] menuActionLabels;
 
-    final static void a(int param0, int param1, PcmStreamMixer param2, ResourceArchive param3) {
+    final static void initializeStartupLogoResources(int param0, int param1, PcmStreamMixer param2, ResourceArchive param3) {
         try {
           BufferElementType.field_k = SectorCacheStore.getFrameRateLimit(113) * param0 / 1000;
           LoginCredentialsAndLogoAudio.loadPublisherLogoSound(20786, param3);
-          AchievementDescriptionsAndLogoMeshes.a(param3, true);
-          SavedGameListAndBlendState.a(param3, (byte) -88);
-          FramePresentationException.a(false);
+          AchievementDescriptionsAndLogoMeshes.loadStartupLogoMeshes(param3, true);
+          SavedGameListAndBlendState.loadStartupFinalFrameSlices(param3, (byte) -88);
+          FramePresentationException.initializeLogoRasterization(false);
           if (param1 <= 17) {
             field_l = (OpenGlTextureCombineMode) null;
           }
-          OpenGlRendererShader.b(540);
+          OpenGlRendererShader.buildStartupLogoGlowSprite(540);
           SoftwareRendererThreadContext.field_c = 0 - BufferElementType.field_k;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "du.D(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');

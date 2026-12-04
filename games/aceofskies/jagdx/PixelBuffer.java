@@ -21,7 +21,7 @@ public class PixelBuffer extends jaclib.peer.NativeHeapPeer implements jaclib.me
 
     private final native void getub(byte[] param0, int param1, int param2, int param3);
 
-    public final void a(int[] param0, int param1, int param2, int param3) {
+    public final void putInts(int[] param0, int param1, int param2, int param3) {
         if (((param0.length < param1 + param3 ? 1 : 0) | ((param1 < 0 ? 1 : 0) | (param0 == null ? 1 : 0)) | (0 > param2 ? 1 : 0)) != 0) {
           throw new jagdx.Direct3DException();
         }

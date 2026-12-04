@@ -6,20 +6,20 @@ abstract class FramebufferEffect extends IntrusiveNode {
     OpenGlRenderer field_g;
     static BufferedRandomAccessFile field_e;
 
-    final static void a(byte param0, int param1) {
+    final static void resendQueuedProgressAndIndexRequests(byte param0, int param1) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           LogoIntroAndResourceState var4 = (LogoIntroAndResourceState) (ClientErrorAndReconnectState.field_b.first(268435455));
           while (var4 != null) {
-            OpenGlRidgedNoiseVolume.a(param1, (byte) -76, var4);
+            OpenGlRidgedNoiseVolume.writeProgressSubmissionPacket(param1, (byte) -76, var4);
             var4 = (LogoIntroAndResourceState) (ClientErrorAndReconnectState.field_b.next((byte) 103));
           }
           if (param0 < 107) {
-            FramebufferEffect.a((byte) 89, -36);
+            FramebufferEffect.resendQueuedProgressAndIndexRequests((byte) 89, -36);
           }
           QueuedIndexedRequest var5 = (QueuedIndexedRequest) (CachedArchiveProvider.field_r.first(268435455));
           while (var5 != null) {
-            HardwareTextureFallbackEffect.a(var5, param1, (byte) -15);
+            HardwareTextureFallbackEffect.writeIndexedQueryRequest(var5, param1, (byte) -15);
             var5 = (QueuedIndexedRequest) (CachedArchiveProvider.field_r.next((byte) 103));
           }
           return;

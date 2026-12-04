@@ -13,7 +13,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         String stackIn_21_2 = null;
         try {
           CharSequence var5 = (CharSequence) ((Object) param0);
-          if (!SmokeParticle.a(var5, 0)) {
+          if (!SmokeParticle.isValidPlayerName(var5, 0)) {
             AccountValidationOutcome stackIn_3_0 = InstructionsAndAccountPromptText.field_a;
             return stackIn_3_0;
           }

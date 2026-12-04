@@ -12,7 +12,7 @@ final class MaskedPasswordFieldPainter extends FramedTextFieldPainter {
         try {
           for (int var2_int = 0; var2_int < param0.length(); var2_int++) {
             int var3 = param0.charAt(var2_int);
-            if (!IndexedSpriteState.a((char) var3, 63) &&
+            if (!IndexedSpriteState.isAsciiLetter((char) var3, 63) &&
               !HardwareNormalCubeMapEffect.isAsciiDigit((char) var3, (byte) -15)) {
               return true;
             }
@@ -68,7 +68,7 @@ final class MaskedPasswordFieldPainter extends FramedTextFieldPainter {
         if (param2 != -7395) {
           field_t = (String) null;
         }
-        OpenGlDisplayListBlock.a(param1, -32106);
+        OpenGlDisplayListBlock.drawAccountOverlayLayers(param1, -32106);
     }
 
     MaskedPasswordFieldPainter(int param0) {

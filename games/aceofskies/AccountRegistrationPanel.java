@@ -84,7 +84,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           int var3_int = -1 / ((param0 - 21) / 45);
         } catch (NumberFormatException numberFormatException) {
         }
-        return OpenGlNormalCubeMapEffect.a(this.field_D.field_f, var2, this.field_y.field_f, this.field_E.field_f, this, 0, this.field_z.field_s);
+        return OpenGlNormalCubeMapEffect.beginAccountRegistration(this.field_D.field_f, var2, this.field_y.field_f, this.field_E.field_f, this, 0, this.field_z.field_s);
     }
 
     final void updatePointer(byte param0, UiWidget param1, int param2, int param3) {

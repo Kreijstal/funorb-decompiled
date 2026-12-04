@@ -89,11 +89,11 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    final static void g(int param0) {
+    final static void queueStartupAchievementStateRequest(int param0) {
         if (param0 != 4) {
           field_t = true;
         }
-        if (!RadialSelectorWidget.b(true) &&
+        if (!RadialSelectorWidget.isOfflineEntrySelected(true) &&
           !InstrumentPatch.field_p) {
           if (HardwareVertexLayout.field_b == null) {
             HardwareVertexLayout.field_b = WidgetAppearanceLayer.queueAchievementStateRequest(false, 4);

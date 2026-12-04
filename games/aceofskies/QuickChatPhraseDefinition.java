@@ -28,7 +28,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         return stackIn_6_0;
     }
 
-    final static void a(byte[] param0, int param1) {
+    final static void decodeIndexedSpriteSheet(byte[] param0, int param1) {
         boolean stackIn_38_1 = false;
         boolean stackIn_49_1 = false;
         String stackIn_55_2 = null;
@@ -59,7 +59,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           }
           if (param1 != 7148) {
             byte[] var16 = (byte[]) null;
-            QuickChatPhraseDefinition.a((byte[]) null, -128);
+            QuickChatPhraseDefinition.decodeIndexedSpriteSheet((byte[]) null, -128);
           }
           for (int var4Lifetime2 = 0; SingleChildWidgetContainer.field_t > var4Lifetime2; var4Lifetime2++) {
             SpriteWidthAndTextureCoordinateState.field_b[var4Lifetime2] = var18.readUnsignedShort((byte) 0);
@@ -150,7 +150,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         StringBuilder discarded$15 = var6.append(this.field_q[0]);
         if (param0 != 1) {
           byte[] var5 = (byte[]) null;
-          QuickChatPhraseDefinition.a((byte[]) null, 105);
+          QuickChatPhraseDefinition.decodeIndexedSpriteSheet((byte[]) null, 105);
         }
         for (int var3 = 1; this.field_q.length > var3; var3++) {
           StringBuilder discarded$16 = var2.append("...");

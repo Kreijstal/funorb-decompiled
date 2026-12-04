@@ -13,10 +13,10 @@ final class CommonUiArchiveAndFullscreenState {
         field_b = null;
     }
 
-    final static FullscreenFocusCanvas a(SystemTaskService param0, int param1, int param2, int param3, int param4, int param5) {
+    final static FullscreenFocusCanvas createFullscreenCanvas(SystemTaskService param0, int param1, int param2, int param3, int param4, int param5) {
         String stackIn_8_2 = null;
         try {
-          java.awt.Frame var8 = GameAudioAndFullscreenSupport.a(param0, param2, param5, param4, param3, 29742);
+          java.awt.Frame var8 = GameAudioAndFullscreenSupport.openFullscreenFrame(param0, param2, param5, param4, param3, 29742);
           java.awt.Frame var6 = var8;
           if (var8 == null) {
             return null;

@@ -6,7 +6,7 @@ abstract class ArchiveProvider {
     static Sprite[] field_c;
     static int[] field_b;
 
-    final static String a(byte param0, CharSequence param1) {
+    final static String sanitizeAsciiAccountName(byte param0, CharSequence param1) {
         String stackIn_27_2 = null;
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -19,7 +19,7 @@ abstract class ArchiveProvider {
           char[] var3 = var8;
           if (param0 != -81) {
             CharSequence var7 = (CharSequence) null;
-            ArchiveProvider.a((byte) -114, (CharSequence) null);
+            ArchiveProvider.sanitizeAsciiAccountName((byte) -114, (CharSequence) null);
           }
           for (int var4 = 0; var2_int > var4; var4++) {
             int var5 = param1.charAt(var4);

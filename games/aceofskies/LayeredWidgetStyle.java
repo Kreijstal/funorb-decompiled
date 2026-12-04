@@ -9,7 +9,7 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
     static String field_n;
     private WidgetAppearanceLayer[] field_o;
 
-    final static void a(byte param0, String param1, java.applet.Applet param2) {
+    final static void openAppletRelativePage(byte param0, String param1, java.applet.Applet param2) {
         try {
           String stackIn_9_2 = null;
           String stackIn_12_2 = null;
@@ -21,7 +21,7 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
               }
               java.net.URL var3 = new java.net.URL(param2.getCodeBase(), param1);
               var3 = CheckboxPainter.applyAppletSessionSettingsToUrl(param2, var3, param0 ^ 54);
-              ExternalUrlLauncher.a(var3.toString(), param2, param0 + 14198, true);
+              ExternalUrlLauncher.openExternalUrl(var3.toString(), param2, param0 + 14198, true);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               Exception var3_ref = (Exception) (Object) decompiledCaughtException;
@@ -53,7 +53,7 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
         }
     }
 
-    private final void a(boolean param0, LayeredWidgetStyle param1, boolean param2) {
+    private final void copyLayeredStyleTo(boolean param0, LayeredWidgetStyle param1, boolean param2) {
         WidgetAppearanceLayer stackIn_11_1 = null;
         String stackIn_18_2 = null;
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -101,7 +101,7 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
     final WidgetAppearanceLayer replaceAppearanceLayer(int param0, int param1) {
         if (param0 >= -40) {
           PacketBuffer var4 = (PacketBuffer) null;
-          LayeredWidgetStyle.a((byte) 62, (PacketBuffer) null);
+          LayeredWidgetStyle.writeClientRandomSeed((byte) 62, (PacketBuffer) null);
         }
         WidgetAppearanceLayer dupTemp$0 = new WidgetAppearanceLayer();
         this.field_o[param1] = dupTemp$0;
@@ -131,7 +131,7 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
         try {
           if (param1 != -7592) {
             PacketBuffer var10 = (PacketBuffer) null;
-            LayeredWidgetStyle.a((byte) -20, (PacketBuffer) null);
+            LayeredWidgetStyle.writeClientRandomSeed((byte) -20, (PacketBuffer) null);
           }
           if (param3 instanceof InteractiveWidget) {
             stackIn_5_0 = (UiWidget) (param3);
@@ -179,7 +179,7 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
             }
           }
           this.field_q.drawAppearance(param3, true, param2, this, param4);
-          FramedTextFieldPainter.c(2765);
+          FramedTextFieldPainter.popSoftwareRasterState(2765);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -244,7 +244,7 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
     LayeredWidgetStyle(LayeredWidgetStyle param0, boolean param1) {
         this();
         try {
-          param0.a(param1, this, false);
+          param0.copyLayeredStyleTo(param1, this, false);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "vi.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -281,7 +281,7 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(byte param0, PacketBuffer param1) {
+    final static void writeClientRandomSeed(byte param0, PacketBuffer param1) {
         try {
           int var3_int = 0;
           String stackIn_22_2 = null;
@@ -317,7 +317,7 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
             }
             if (param0 != -1) {
               PacketBuffer var6 = (PacketBuffer) null;
-              LayeredWidgetStyle.a((byte) -110, (PacketBuffer) null);
+              LayeredWidgetStyle.writeClientRandomSeed((byte) -110, (PacketBuffer) null);
             }
             param1.writeBytes(true, 24, 0, var11);
             return;

@@ -33,7 +33,7 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
         return super.mapBufferForWrite(this.field_a.field_Fc, param0, -10386);
     }
 
-    final static boolean a(char param0, byte param1) {
+    final static boolean isBasicNameCharacter(char param0, byte param1) {
         if (Character.isISOControl(param0)) {
           return false;
         }
@@ -82,9 +82,9 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
         return this.field_o;
     }
 
-    final static void a(boolean param0, ResourceArchive param1, ResourceArchive param2, boolean param3, ResourceArchive param4) {
+    final static void initializeAccountUiResources(boolean param0, ResourceArchive param1, ResourceArchive param2, boolean param3, ResourceArchive param4) {
         try {
-          ModalDialog.field_x = OpenGlRidgedNoiseVolume.a("", 66);
+          ModalDialog.field_x = OpenGlRidgedNoiseVolume.createEmailAvailabilityQuery("", 66);
           ModalDialog.field_x.completeEmailAvailabilityCheck(param0, false);
           CommonUiAssetLoader.loadCommonInterfaceAssets(4, param2, param4, param1);
           SoftwareScanlineMask.initializeLoginUi(-8129);

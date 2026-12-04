@@ -23,7 +23,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         UiWidget var2 = this.field_s;
         if (param0 != 0) {
           java.awt.Canvas var3 = (java.awt.Canvas) null;
-          SingleChildWidgetContainer.a(6, (TextureProvider) null, (java.awt.Canvas) null, 19, -80);
+          SingleChildWidgetContainer.createSoftwareRenderer(6, (TextureProvider) null, (java.awt.Canvas) null, 19, -80);
         }
         if (var2 == null) {
           return null;
@@ -134,7 +134,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void g(int param0) {
+    final static void readSessionFlagResetPacket(int param0) {
         MusicPatchPcmStream.field_j = false;
         if (param0 != 0) {
           field_t = -91;
@@ -289,7 +289,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static GraphicsRenderer a(int param0, TextureProvider param1, java.awt.Canvas param2, int param3, int param4) {
+    final static GraphicsRenderer createSoftwareRenderer(int param0, TextureProvider param1, java.awt.Canvas param2, int param3, int param4) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         try {
@@ -333,7 +333,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static void h(int param0) {
+    final static void clearSharedMouseInputHandler(int param0) {
         Throwable decompiledCaughtException = null;
         if (null != PointerListenerState.field_b) {
           Object var1 = PointerListenerState.field_b;

@@ -15,14 +15,14 @@ final class GameCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(boolean param0, String param1) {
+    final static void submitLoginDisplayName(boolean param0, String param1) {
         try {
-          TextureFilter.a(-1, param1);
+          TextureFilter.setPendingLoginDisplayName(-1, param1);
           if (!param0) {
             String var3 = (String) null;
-            GameCanvas.a(true, (String) null);
+            GameCanvas.submitLoginDisplayName(true, (String) null);
           }
-          OpenGlBuffer.a(AffineTransform3D.field_o, false, (byte) 82);
+          OpenGlBuffer.showLoginProgressDialog(AffineTransform3D.field_o, false, (byte) 82);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "gj.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -23,7 +23,7 @@ final class InstrumentEnvelope {
         field_d = null;
     }
 
-    final static void a(int param0) {
+    final static void readQueuedValueArrayResponse(int param0) {
         Object var16 = null;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -73,7 +73,7 @@ final class InstrumentEnvelope {
             var14.field_e = var14.field_f[0];
             var14.unlink(-125);
           } else {
-            ClientErrorAndReconnectState.a("A1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
+            ClientErrorAndReconnectState.reportClientException("A1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
             ClientTimingAndSocketCleanupState.closeGameSocket(true);
           }
           return;
@@ -84,7 +84,7 @@ final class InstrumentEnvelope {
         }
     }
 
-    final static void a(int param0, int param1, boolean param2, int param3, MusicTrack param4) {
+    final static void switchMidiScore(int param0, int param1, boolean param2, int param3, MusicTrack param4) {
         try {
           DualLinkNode.field_e.switchTrack((byte) -50, param3, !param2 ? true : false, param1, param4, param0);
         } catch (RuntimeException runtimeException) {

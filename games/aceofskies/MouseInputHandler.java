@@ -4,7 +4,7 @@
 final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.event.MouseMotionListener, java.awt.event.FocusListener {
     static String field_a;
 
-    final static void a(byte param0) {
+    final static void readBinaryPayloadResponse(byte param0) {
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           CipherPacketBuffer var9 = IntKeyLookup.incomingPacket;
@@ -30,7 +30,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               var4.unlink(-127);
               return;
             }
-            ClientErrorAndReconnectState.a("A1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
+            ClientErrorAndReconnectState.reportClientException("A1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
             ClientTimingAndSocketCleanupState.closeGameSocket(true);
           } else {
             ClientTimingAndSocketCleanupState var3_ref_te = (ClientTimingAndSocketCleanupState) (DisplayNameSelectionPanel.field_z.first(268435455));
@@ -73,7 +73,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    final static void a(float[] param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void uploadFloatTextureMipmaps(float[] param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         String stackIn_27_2 = null;
         int var23 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -180,7 +180,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public static void clearMouseInputSharedText(int param0) {
         if (param0 != 2) {
           String var2 = (String) null;
-          MouseInputHandler.a(101, (String) null);
+          MouseInputHandler.getOrStartEmailAvailabilityCheck(101, (String) null);
         }
         field_a = null;
     }
@@ -230,12 +230,12 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static EmailAvailabilityRequest a(int param0, String param1) {
+    final static EmailAvailabilityRequest getOrStartEmailAvailabilityCheck(int param0, String param1) {
         String stackIn_8_2 = null;
         try {
           if (ModalDialog.field_x.isEmailAvailabilityCheckComplete(false) &&
             !param1.equals(ModalDialog.field_x.getEmailAddress(2))) {
-            ModalDialog.field_x = OpenGlRidgedNoiseVolume.a(param1, 60);
+            ModalDialog.field_x = OpenGlRidgedNoiseVolume.createEmailAvailabilityQuery(param1, 60);
           }
           int var2_int = 98 / ((param0 + 53) / 49);
           EmailAvailabilityRequest stackIn_4_0 = ModalDialog.field_x;

@@ -14,7 +14,7 @@ public class NativeBuffer implements jaclib.memory.Buffer, jaclib.memory.Source 
         this.put(this.a, param0, param1, param2, param3);
     }
 
-    protected final void a(long param0, int param1) {
+    protected final void setAddressAndSize(long param0, int param1) {
         this.a = param0;
         this.b = param1;
     }

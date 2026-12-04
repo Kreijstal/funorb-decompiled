@@ -36,7 +36,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           }
           if (!param1) {
             ResourceArchive var5 = (ResourceArchive) null;
-            SocketArchiveNetworkClient.a(120, (ResourceArchive) null, -58, -76);
+            SocketArchiveNetworkClient.loadRgbSpriteFramesById(120, (ResourceArchive) null, -58, -76);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -420,13 +420,13 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         }
     }
 
-    final static Sprite[] a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static Sprite[] loadRgbSpriteFramesById(int param0, ResourceArchive param1, int param2, int param3) {
         String stackIn_10_2 = null;
         try {
           if (param0 != 1) {
             field_r = 92;
           }
-          if (!GuestPlayConfirmationForm.a(param1, (byte) -127, param3, param2)) {
+          if (!GuestPlayConfirmationForm.decodeArchivedSpriteSheet(param1, (byte) -127, param3, param2)) {
             return null;
           }
           Sprite[] stackIn_6_0 = HighscoreNameEntry.buildDecodedRgbSprites(param0 ^ 1);

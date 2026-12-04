@@ -296,6 +296,6 @@ final class WhirlpoolHasher {
 
     static {
         field_b = new char[]{(char)91, (char)93, (char)35};
-        OpenGlEffectTextureData.a(10536, 50);
+        OpenGlEffectTextureData.checkRendererSetupGuard(10536, 50);
     }
 }

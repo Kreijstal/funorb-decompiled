@@ -17,7 +17,7 @@ public final class PeerReferenceTracker {
     }
 
     private final void disposeAndUnlinkPeer(jaclib.peer.PeerReference param0, int param1) {
-        param0.a(param1 + 26222);
+        param0.releaseNativePeer(param1 + 26222);
         if (param1 != -26315) {
           this.a = (java.lang.ref.ReferenceQueue) null;
         }

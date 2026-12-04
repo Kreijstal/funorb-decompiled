@@ -34,10 +34,10 @@ final class CheckboxWidget extends InteractiveWidget {
         }
     }
 
-    final static IndexedSprite a(int param0) {
+    final static IndexedSprite buildFirstDecodedIndexedSprite(int param0) {
         if (param0 == 15636) {
           IndexedSprite var1 = new IndexedSprite(SpriteDecodeWidthAndCanvasPaintState.field_a, JaggrabDownloader.field_i, FullscreenNoticeType.field_a[0], RidgedNoiseVolume.field_j[0], SpriteWidthAndTextureCoordinateState.field_b[0], LegacyOpenGlCubeTextureProvider.field_e[0], IndexedSpritePixelScratch.field_a[0], ProceduralTextureNode.field_e);
-          OpenGlUnderwaterEffect.f(1);
+          OpenGlUnderwaterEffect.clearSpriteDecodeBuffers(1);
           return var1;
         }
         return (IndexedSprite) null;

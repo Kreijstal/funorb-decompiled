@@ -139,7 +139,7 @@ final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
               }
             }
           }
-          this.field_h = DequeWidgetContainer.a(param0, -125, false, var33, 0, 0, var6Lifetime1, var6Lifetime1);
+          this.field_h = DequeWidgetContainer.createIntSpriteTexture(param0, -125, false, var33, 0, 0, var6Lifetime1, var6Lifetime1);
           this.field_e = false;
         } else {
           byte[] var30 = new byte[var6Lifetime1 * var6Lifetime1];
@@ -178,7 +178,7 @@ final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
               }
             }
           }
-          this.field_h = ArchiveSourceManager.a(param0, var6Lifetime1, var6Lifetime1, false, 6406, 6406, 9980, var30);
+          this.field_h = ArchiveSourceManager.createByteSpriteTexture(param0, var6Lifetime1, var6Lifetime1, false, 6406, 6406, 9980, var30);
           this.field_e = true;
         }
         this.field_h.setLinearFiltering(false, -128);

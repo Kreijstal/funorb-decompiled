@@ -12,10 +12,10 @@ final class OpenGlSpriteTexture extends LegacyOpenGlTexture2D {
         try {
           this.field_q = param2;
           this.field_o = param3;
-          this.a(0, param6, 0, true, 0, -34038, param3, 0, param7, param2);
+          this.uploadTextureBytes(0, param6, 0, true, 0, -34038, param3, 0, param7, param2);
           this.field_r = (float)param2 / (float)param4;
           this.field_p = (float)param3 / (float)param5;
-          this.a(false, 11779, false);
+          this.setTextureWrapModes(false, 11779, false);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "el.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + (param6 != null ? "{...}" : "null") + ',' + param7 + ')');
         }
@@ -26,10 +26,10 @@ final class OpenGlSpriteTexture extends LegacyOpenGlTexture2D {
         try {
           this.field_o = param2;
           this.field_q = param1;
-          this.a(param1, 0, param2, true, 0, param5, 0, (byte) 0, 0);
+          this.uploadTextureInts(param1, 0, param2, true, 0, param5, 0, (byte) 0, 0);
           this.field_r = (float)param1 / (float)param3;
           this.field_p = (float)param2 / (float)param4;
-          this.a(false, 11779, false);
+          this.setTextureWrapModes(false, 11779, false);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "el.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }

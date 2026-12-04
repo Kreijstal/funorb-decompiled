@@ -5,7 +5,7 @@ final class LoginIdentifierAndAudioState {
     static SavedGameEntry[] field_b;
     static String field_a;
 
-    final static String a(boolean param0) {
+    final static String getCurrentLoginEmailAddress(boolean param0) {
         if (AccountCreationResultPanel.field_fb == FullscreenUnavailableAndAccountState.field_k) {
           return FixedFunctionOpenGlTexture.field_e;
         }
@@ -13,7 +13,7 @@ final class LoginIdentifierAndAudioState {
           return ModalDialog.field_x.getEmailAddress(2);
         }
         if (!param0) {
-          LoginIdentifierAndAudioState.a((byte) -55, 101);
+          LoginIdentifierAndAudioState.setMusicVolume((byte) -55, 101);
           if (AccountCreationResultPanel.field_fb == OpenGlEffectTextureData.field_c) {
             return ModalDialog.field_x.getEmailAddress(2);
           }
@@ -31,7 +31,7 @@ final class LoginIdentifierAndAudioState {
         int var1 = 101 % ((-44 - param0) / 35);
     }
 
-    final static void a(byte param0, int param1) {
+    final static void setMusicVolume(byte param0, int param1) {
         RendererManager.field_c = param1;
         if (SoftwareViewportPanel.field_d != null) {
           SoftwareViewportPanel.field_d.setMasterVolume(param1, false);

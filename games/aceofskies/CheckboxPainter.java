@@ -48,7 +48,7 @@ final class CheckboxPainter implements WidgetRenderer {
           }
           int var6_int = param2 + param3.field_p;
           int var7 = param4 + param3.field_h;
-          BinaryRequestAndTextFieldSupport.a(var7, (byte) 70, var6_int, param3.field_q, param3.field_n);
+          BinaryRequestAndTextFieldSupport.drawBeveledWidgetBorder(var7, (byte) 70, var6_int, param3.field_q, param3.field_n);
           Sprite var8 = LoginIdentifierKind.field_c[1];
           if (param3 instanceof InteractiveWidget &&
             ((InteractiveWidget) (param3)).field_s) {

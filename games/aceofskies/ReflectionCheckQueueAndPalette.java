@@ -6,7 +6,7 @@ final class ReflectionCheckQueueAndPalette {
     private static int[] field_b;
     static QuickChatParameterType field_a;
 
-    final static boolean a(boolean param0) {
+    final static boolean registerGameMenuLayouts(boolean param0) {
         if (OpenGlBuffer.menuActions[0] != null) {
           return false;
         }
@@ -47,11 +47,11 @@ final class ReflectionCheckQueueAndPalette {
         return NoiseOctavesAndDiscardPrompts.field_a[var4];
     }
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean matchesWidgetAndMaterialFlags(int param0, int param1, int param2) {
         if (param0 != 22847) {
           field_b = (int[]) null;
         }
-        return InteractiveWidget.b(param1, param2, 22547) & HardwareReflectionCubeMapEffect.hasMaterialFlag2048(param2, param1, (byte) 82);
+        return InteractiveWidget.hasOptionalWidgetFeature(param1, param2, 22547) & HardwareReflectionCubeMapEffect.hasMaterialFlag2048(param2, param1, (byte) 82);
     }
 
     public static void clearStaticReferences(byte param0) {

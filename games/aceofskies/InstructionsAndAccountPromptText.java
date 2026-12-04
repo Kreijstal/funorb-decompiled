@@ -30,7 +30,7 @@ final class InstructionsAndAccountPromptText {
         return (String) null;
     }
 
-    final static void a(int param0) {
+    final static void showDisplayNameForm(int param0) {
         if (null != InstrumentPatch.field_m) {
           InstrumentPatch.field_m.closeDialog((byte) -23);
           OpenGlVolumeTextureData.field_f = new DisplayNameSelectionPanel();

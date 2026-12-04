@@ -374,12 +374,12 @@ final class Aircraft extends FlightBody {
         String stackIn_14_2 = null;
         String stackIn_17_2 = null;
         try {
-          TextSubstitutionAndClockState.a(param9, param7, 24097, param2);
-          OpenGlMaterialEffect.a(param6, param18, -92, param20, param5);
-          SoftCacheReference.a(param8, param15, (byte) 121);
+          TextSubstitutionAndClockState.configureOverlayFonts(param9, param7, 24097, param2);
+          OpenGlMaterialEffect.configureOverlayRowMetrics(param6, param18, -92, param20, param5);
+          SoftCacheReference.setMenuCenter(param8, param15, (byte) 121);
           int var21_int = -4 / ((46 - param10) / 53);
           ViewportSizingController.configureMenuEntryFrames(119, param17, param4, param16, param13, param0);
-          HighscoreQuery.a(param11, 25345, param3, param19);
+          HighscoreQuery.configureSessionOverlayBackdrop(param11, 25345, param3, param19);
           PerlinNoiseGenerator.configureOverlayFontMetrics(param12, 2048, param14, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -453,15 +453,15 @@ final class Aircraft extends FlightBody {
             }
             target.moveForward((double)targetLeadDistance, 128);
             this.moveForward(20.0, obfuscationGuard ^ 203);
-            double forwardDistanceSquared = IterableNodeHashTable.a(this.position, false, target.position);
+            double forwardDistanceSquared = IterableNodeHashTable.distanceSquaredBetweenPoints(this.position, false, target.position);
             this.moveForward(-20.0, 128);
             this.turn(-10.0, (byte) 25);
             this.moveForward(20.0, 128);
-            double leftDistanceSquared = IterableNodeHashTable.a(this.position, false, target.position);
+            double leftDistanceSquared = IterableNodeHashTable.distanceSquaredBetweenPoints(this.position, false, target.position);
             this.moveForward(-20.0, obfuscationGuard ^ 203);
             this.turn(20.0, (byte) 25);
             this.moveForward(20.0, obfuscationGuard + 53);
-            double rightDistanceSquared = IterableNodeHashTable.a(this.position, false, target.position);
+            double rightDistanceSquared = IterableNodeHashTable.distanceSquaredBetweenPoints(this.position, false, target.position);
             this.moveForward(-20.0, obfuscationGuard + 53);
             this.turn(-10.0, (byte) 25);
             double turnRate = this.definition.turnRate;
@@ -500,7 +500,7 @@ final class Aircraft extends FlightBody {
               }
             }
             target.moveForward((double)(-targetLeadDistance), 128);
-            if (TextureMaterialDefinition.a(obfuscationGuard + 30, target.position, 500.0, this.position)) {
+            if (TextureMaterialDefinition.arePointsCloserThan(obfuscationGuard + 30, target.position, 500.0, this.position)) {
               if (100 <= this.weaponHeat) {
                 return;
               }

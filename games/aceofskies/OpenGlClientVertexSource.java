@@ -6,7 +6,7 @@ final class OpenGlClientVertexSource extends OpenGlClientMemoryBuffer implements
 
     public final int getBufferObjectId(int param0) {
         if (param0 != 6530) {
-          OpenGlClientVertexSource.c(5);
+          OpenGlClientVertexSource.checkClientServiceInitializationGuard(5);
           return 0;
         }
         return 0;
@@ -27,9 +27,9 @@ final class OpenGlClientVertexSource extends OpenGlClientMemoryBuffer implements
         return param1 + "/" + param0;
     }
 
-    final static void c(int param0) {
+    final static void checkClientServiceInitializationGuard(int param0) {
         if (param0 != 5665) {
-          OpenGlClientVertexSource.c(-43);
+          OpenGlClientVertexSource.checkClientServiceInitializationGuard(-43);
         }
     }
 

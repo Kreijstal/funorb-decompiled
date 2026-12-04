@@ -12,13 +12,13 @@ final class AgeValidator extends TextFieldValidator {
         String stackIn_16_2 = null;
         try {
           CharSequence var5 = (CharSequence) ((Object) param0);
-          if (!CancelCaptionAndSpriteAssets.a(param1 ^ 8202, var5)) {
+          if (!CancelCaptionAndSpriteAssets.isValidDecimalInteger(param1 ^ 8202, var5)) {
             AccountValidationOutcome stackIn_3_0 = InstructionsAndAccountPromptText.field_a;
             return stackIn_3_0;
           }
           if (param1 != 8192) {
             String var4 = (String) null;
-            AgeValidator.a(63, (File) null, (String) null);
+            AgeValidator.registerNativeLibraryFile(63, (File) null, (String) null);
           }
           CharSequence var6 = (CharSequence) ((Object) param0);
           int var3_int = GuestPlayPromptState.parseDecimalInteger(var6, (byte) 38);
@@ -53,11 +53,11 @@ final class AgeValidator extends TextFieldValidator {
         field_f = null;
         if (param0 != 101) {
           String var2 = (String) null;
-          AgeValidator.a(55, (File) null, (String) null);
+          AgeValidator.registerNativeLibraryFile(55, (File) null, (String) null);
         }
     }
 
-    final static void a(int param0, File param1, String param2) {
+    final static void registerNativeLibraryFile(int param0, File param1, String param2) {
         if (param0 != 0) {
           return;
         }
@@ -73,7 +73,7 @@ final class AgeValidator extends TextFieldValidator {
         try {
           if (param1 != 72) {
             String var4 = (String) null;
-            AgeValidator.a(53, (File) null, (String) null);
+            AgeValidator.registerNativeLibraryFile(53, (File) null, (String) null);
           }
           if (this.getValidationStatus(param0, 8192) != InstructionsAndAccountPromptText.field_a) {
             return null;

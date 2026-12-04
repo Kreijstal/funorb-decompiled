@@ -7,7 +7,7 @@ final class ClientErrorAndReconnectState {
     static IntrusiveDeque field_b;
     static boolean field_a;
 
-    final static void a(String param0, byte param1, Throwable param2) {
+    final static void reportClientException(String param0, byte param1, Throwable param2) {
         try {
           String stackIn_17_6;
           int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -73,7 +73,7 @@ final class ClientErrorAndReconnectState {
         field_b = null;
     }
 
-    final static void a(boolean param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(boolean param0, java.applet.Applet param1) {
         try {
           String stackIn_8_2 = null;
           Throwable decompiledCaughtException = null;

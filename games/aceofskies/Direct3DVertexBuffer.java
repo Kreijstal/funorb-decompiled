@@ -34,7 +34,7 @@ final class Direct3DVertexBuffer implements HardwareVertexBuffer {
           boolean stackIn_14_0 = (this.buffer != null);
           return stackIn_14_0;
         }
-        this.buffer.a(1618);
+        this.buffer.getComObjectAddress(1618);
         this.buffer = this.renderer.field_Rc.createOrReplaceVertexBuffer(this.requestedSize, var5, 0, var4, this.buffer);
         this.allocatedSize = this.requestedSize;
         boolean stackIn_18_0 = (this.buffer != null);
@@ -43,7 +43,7 @@ final class Direct3DVertexBuffer implements HardwareVertexBuffer {
 
     public final void releaseBuffer(int param0) {
         if (null != this.buffer) {
-          this.buffer.a(1618);
+          this.buffer.getComObjectAddress(1618);
           this.buffer = null;
         }
         if (param0 == 4665) {

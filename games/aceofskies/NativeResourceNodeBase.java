@@ -8,14 +8,14 @@ abstract class NativeResourceNodeBase extends DualLinkNode {
     public static void clearNativeResourceNodeSharedText(int param0) {
         field_o = null;
         if (param0 != 27354) {
-          NativeResourceNodeBase.e(-50);
+          NativeResourceNodeBase.decreaseSoundEffectsVolume(-50);
         }
     }
 
     protected NativeResourceNodeBase() {
     }
 
-    final static void e(int param0) {
+    final static void decreaseSoundEffectsVolume(int param0) {
         if (param0 != -14598) {
           return;
         }

@@ -29,7 +29,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
         }
     }
 
-    final static Sprite a(ResourceArchive param0, String param1, String param2, int param3) {
+    final static Sprite loadFirstSpriteByName(ResourceArchive param0, String param1, String param2, int param3) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         String stackIn_13_2 = null;
@@ -39,7 +39,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
           }
           int var4_int = param0.getGroupIdByName(param2, 0);
           int var5 = param0.getFileIdByName(-122, var4_int, param1);
-          Sprite stackIn_3_0 = FullscreenFocusCanvas.a(false, var5, var4_int, param0);
+          Sprite stackIn_3_0 = FullscreenFocusCanvas.loadFirstSpriteById(false, var5, var4_int, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -72,7 +72,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
           return (FrameTimer) ((Object) new NanoFrameTimer());
         }
         String var2 = (String) null;
-        OpenGlAnimatedDepthTextureEffect.a((ResourceArchive) null, (String) null, (String) null, 105);
+        OpenGlAnimatedDepthTextureEffect.loadFirstSpriteByName((ResourceArchive) null, (String) null, (String) null, 105);
         return (FrameTimer) ((Object) new NanoFrameTimer());
     }
 
@@ -156,9 +156,9 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
         super(param0);
         try {
           this.field_f = param1;
-          this.c((byte) 118);
+          this.buildDepthTextureDisplayLists((byte) 118);
           this.field_d = new LegacyOpenGlTexture1D(this.field_a, 6406, 2, new byte[]{(byte) 0, (byte)-1}, 6406);
-          this.field_d.b(false, false);
+          this.field_d.setHorizontalWrap(false, false);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ij.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -205,7 +205,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
         field_j = null;
     }
 
-    private final void c(byte param0) {
+    private final void buildDepthTextureDisplayLists(byte param0) {
         this.field_e = new OpenGlDisplayListBlock(this.field_a, 2);
         this.field_e.beginDisplayList((byte) -125, 0);
         this.field_a.selectOpenGlTextureUnit(false, 1);

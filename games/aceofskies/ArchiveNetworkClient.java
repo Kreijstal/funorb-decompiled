@@ -20,9 +20,9 @@ abstract class ArchiveNetworkClient {
     volatile int field_e;
     NetworkArchiveRequest field_a;
 
-    final static int e(int param0) {
+    final static int getMenuContentHeight(int param0) {
         if (param0 > -70) {
-          ArchiveNetworkClient.a(116);
+          ArchiveNetworkClient.showReconnectLoginDialog(116);
           return OpenGlIndexBuffer.field_q;
         }
         return OpenGlIndexBuffer.field_q;
@@ -33,7 +33,7 @@ abstract class ArchiveNetworkClient {
         field_i = null;
         field_q = null;
         if (param0 != 6) {
-          ArchiveNetworkClient.e(26);
+          ArchiveNetworkClient.getMenuContentHeight(26);
           field_o = null;
           return;
         }
@@ -89,7 +89,7 @@ abstract class ArchiveNetworkClient {
 
     abstract void resetAfterValidationFailure(byte param0);
 
-    final static void a(int param0) {
+    final static void showReconnectLoginDialog(int param0) {
         if (!TextureCoordinateGenerationMode.field_a) {
           throw new IllegalStateException();
         }

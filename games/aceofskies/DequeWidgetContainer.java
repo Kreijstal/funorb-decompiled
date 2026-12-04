@@ -273,7 +273,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         field_r = null;
         if (!param0) {
           int[] var2 = (int[]) null;
-          DequeWidgetContainer.a((OpenGlRenderer) null, -29, true, (int[]) null, 99, -122, -8, -126);
+          DequeWidgetContainer.createIntSpriteTexture((OpenGlRenderer) null, -29, true, (int[]) null, 99, -122, -8, -126);
         }
     }
 
@@ -505,7 +505,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static OpenGlSpriteTexture a(OpenGlRenderer param0, int param1, boolean param2, int[] param3, int param4, int param5, int param6, int param7) {
+    final static OpenGlSpriteTexture createIntSpriteTexture(OpenGlRenderer param0, int param1, boolean param2, int[] param3, int param4, int param5, int param6, int param7) {
         String stackIn_17_2 = null;
         String stackIn_20_2 = null;
         try {

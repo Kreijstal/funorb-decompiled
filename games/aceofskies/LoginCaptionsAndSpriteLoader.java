@@ -8,23 +8,23 @@ final class LoginCaptionsAndSpriteLoader extends RendererTransform {
     static int field_g;
 
     LoginCaptionsAndSpriteLoader() {
-        this.b(0);
+        this.checkLoginCaptionGuard(0);
     }
 
-    private final void b(int param0) {
+    private final void checkLoginCaptionGuard(int param0) {
         if (param0 != 0) {
-          this.b(-8);
+          this.checkLoginCaptionGuard(-8);
         }
     }
 
-    final static IndexedSprite[] a(ResourceArchive param0, String param1, byte param2, String param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesByName(ResourceArchive param0, String param1, byte param2, String param3) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         String stackIn_13_2 = null;
         try {
           if (param2 != -86) {
             String var6 = (String) null;
-            LoginCaptionsAndSpriteLoader.a((ResourceArchive) null, (String) null, (byte) 65, (String) null);
+            LoginCaptionsAndSpriteLoader.loadIndexedSpriteFramesByName((ResourceArchive) null, (String) null, (byte) 65, (String) null);
           }
           int var4_int = param0.getGroupIdByName(param1, 0);
           int var5 = param0.getFileIdByName(-67, var4_int, param3);

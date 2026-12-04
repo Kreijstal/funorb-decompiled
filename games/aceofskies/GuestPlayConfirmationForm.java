@@ -14,7 +14,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         field_t = null;
     }
 
-    final static boolean a(int param0, CipherPacketBuffer param1) {
+    final static boolean readBitFlag(int param0, CipherPacketBuffer param1) {
         String stackIn_7_2 = null;
         try {
           int var2_int = 110 / ((param0 - 9) / 54);
@@ -74,19 +74,19 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         }
     }
 
-    final static boolean a(ResourceArchive param0, byte param1, int param2, int param3) {
+    final static boolean decodeArchivedSpriteSheet(ResourceArchive param0, byte param1, int param2, int param3) {
         String stackIn_11_2 = null;
         try {
           byte[] var6 = param0.getFile(param3, -10470, param2);
           byte[] var4 = var6;
           if (param1 != -127) {
             CipherPacketBuffer var5 = (CipherPacketBuffer) null;
-            GuestPlayConfirmationForm.a(-9, (CipherPacketBuffer) null);
+            GuestPlayConfirmationForm.readBitFlag(-9, (CipherPacketBuffer) null);
           }
           if (var6 == null) {
             return false;
           }
-          QuickChatPhraseDefinition.a(var6, param1 + 7275);
+          QuickChatPhraseDefinition.decodeIndexedSpriteSheet(var6, param1 + 7275);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -102,7 +102,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         }
     }
 
-    final static Sprite a(int param0, int param1, boolean param2) {
+    final static Sprite createSolidSquareSprite(int param0, int param1, boolean param2) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (!param2) {
           return (Sprite) null;
@@ -140,11 +140,11 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.addChild(this.field_x, 1);
     }
 
-    final static void a(int param0, boolean param1, String param2, String param3) {
+    final static void showLoginDialogWithPrefilledFields(int param0, boolean param1, String param2, String param3) {
         try {
           ContactUpdatesAndLoginState.field_a = param3;
           ImageProducerRasterBuffer.field_i = param2;
-          OpenGlBuffer.a(AffineTransform3D.field_o, param1, (byte) -101);
+          OpenGlBuffer.showLoginProgressDialog(AffineTransform3D.field_o, param1, (byte) -101);
           if (param0 != 1) {
             field_w = (int[]) null;
           }
@@ -159,7 +159,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         try {
           int var6_int = 77 % ((param4 + 27) / 61);
           if (param1 == this.field_v) {
-            OpenGlBuffer.e(4754);
+            OpenGlBuffer.showEmptyLoginPanel(4754);
           } else if (this.field_u == param1) {
             OpenGlRenderbuffer.showRegistrationPanel((byte) 96);
           } else if (param1 == this.field_x) {

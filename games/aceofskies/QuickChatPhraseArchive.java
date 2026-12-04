@@ -7,7 +7,7 @@ final class QuickChatPhraseArchive {
     private WeightedObjectCache field_a;
     private ResourceArchive field_d;
 
-    final static int a(int param0) {
+    final static int getAccountBooleanReplyLength(int param0) {
         if (param0 != 1) {
           return 11;
         }

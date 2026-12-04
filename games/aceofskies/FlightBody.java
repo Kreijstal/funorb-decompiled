@@ -14,7 +14,7 @@ class FlightBody {
           this.moveForward(this.speed, 128);
           return;
         }
-        FlightBody.a(-85, -82, 96, -41, -118, -52);
+        FlightBody.appendRankingRow(-85, -82, 96, -41, -118, -52);
         this.moveForward(this.speed, 128);
     }
 
@@ -22,7 +22,7 @@ class FlightBody {
         radarSpriteData = null;
         field_c = null;
         if (!param0) {
-          FlightBody.a(-30, 98, 16, -74, 112, -14);
+          FlightBody.appendRankingRow(-30, 98, 16, -74, 112, -14);
         }
     }
 
@@ -187,7 +187,7 @@ class FlightBody {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void appendRankingRow(int param0, int param1, int param2, int param3, int param4, int param5) {
         int stackIn_10_0 = 0;
         int stackIn_25_0 = 0;
         BitmapFontMetrics.field_b[DiskArchiveRequest.field_w] = param1;

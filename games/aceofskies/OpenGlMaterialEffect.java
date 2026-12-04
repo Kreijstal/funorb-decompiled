@@ -32,9 +32,9 @@ abstract class OpenGlMaterialEffect {
 
     abstract void bindEffectTexture(int param0, int param1, FixedFunctionOpenGlTexture param2);
 
-    final static void a(int param0, GraphicsRenderer param1) {
+    final static void drawMenuViewportComposite(int param0, GraphicsRenderer param1) {
         try {
-          RenderStateStack var2 = HardwareVertexLayout.a(param1, true);
+          RenderStateStack var2 = HardwareVertexLayout.getRendererStateSnapshot(param1, true);
           if (param0 != 255) {
             field_b = (FixedCapacityNodeCache) null;
           }
@@ -51,7 +51,7 @@ abstract class OpenGlMaterialEffect {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void configureOverlayRowMetrics(int param0, int param1, int param2, int param3, int param4) {
         LoginPanel.field_u = param1;
         if (param2 < -52) {
           TextureFilter.field_b = param3;
@@ -60,7 +60,7 @@ abstract class OpenGlMaterialEffect {
           return;
         }
         GraphicsRenderer var6 = (GraphicsRenderer) null;
-        OpenGlMaterialEffect.a(-76, (GraphicsRenderer) null);
+        OpenGlMaterialEffect.drawMenuViewportComposite(-76, (GraphicsRenderer) null);
         TextureFilter.field_b = param3;
         FrameTimer.field_b = param4;
         FramePresentationException.field_h = param0;
@@ -109,7 +109,7 @@ abstract class OpenGlMaterialEffect {
         return (param1 & 256) != 0 ? true : false;
     }
 
-    final static int[][] a(byte param0, int param1, int param2, boolean param3, int param4, float param5, int param6, int param7, int param8) {
+    final static int[][] generatePerlinGrid(byte param0, int param1, int param2, boolean param3, int param4, float param5, int param6, int param7, int param8) {
         int var13 = AceOfSkies.obfuscationControl ? 1 : 0;
         int[][] var16 = new int[param4][param2];
         int[][] var15 = var16;

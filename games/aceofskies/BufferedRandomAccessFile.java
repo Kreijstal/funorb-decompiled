@@ -303,7 +303,7 @@ final class BufferedRandomAccessFile {
         this.field_k = param1;
         if (!param0) {
           ResourceArchive var5 = (ResourceArchive) null;
-          BufferedRandomAccessFile.a((byte) 37, (ResourceArchive) null);
+          BufferedRandomAccessFile.tryLoadAllArchiveGroups((byte) 37, (ResourceArchive) null);
         }
     }
 
@@ -327,12 +327,12 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static boolean a(byte param0, ResourceArchive param1) {
+    final static boolean tryLoadAllArchiveGroups(byte param0, ResourceArchive param1) {
         String stackIn_7_2 = null;
         try {
           if (param0 != 15) {
             ResourceArchive var3 = (ResourceArchive) null;
-            BufferedRandomAccessFile.a((byte) 52, (ResourceArchive) null);
+            BufferedRandomAccessFile.tryLoadAllArchiveGroups((byte) 52, (ResourceArchive) null);
           }
           boolean stackIn_3_0 = param1.tryLoadAllGroups(0);
           return stackIn_3_0;

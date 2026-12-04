@@ -75,7 +75,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           ProxySocketConnector.bindSpriteAsRasterTarget(IndexBufferBinding.field_c, -14492);
         }
         var15.drawRotatedAbout(112, 144, var15.fullWidth << 4, var15.fullHeight << 4, -this.field_y << 10, 4096);
-        FramedTextFieldPainter.c(2765);
+        FramedTextFieldPainter.popSoftwareRasterState(2765);
         IndexBufferBinding.field_c.drawAdditive(var5 - var15.fullWidth, -var15.fullHeight + var6, 256);
         return;
     }
@@ -103,7 +103,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         return null;
     }
 
-    final static int a(int param0, String param1, int param2, boolean param3, String param4, boolean param5) {
+    final static int pollLoginHandshake(int param0, String param1, int param2, boolean param3, String param4, boolean param5) {
         try {
           String stackIn_99_2 = null;
           String stackIn_102_2 = null;
@@ -112,7 +112,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           int var9 = AceOfSkies.obfuscationControl ? 1 : 0;
           try {
             if (MidiNote.field_l == null &&
-              !QueuedGameValueRequest.a((byte) 82, param5)) {
+              !QueuedGameValueRequest.pollLoginSocketConnection((byte) 82, param5)) {
               int stackIn_5_0 = -1;
               return stackIn_5_0;
             }
@@ -126,11 +126,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
               LegacyOpenGlCubeTexture.outgoingPacket.position = 0;
               LegacyOpenGlCubeTexture.outgoingPacket.writeByte(param2 - 1336879960, 14);
               LegacyOpenGlCubeTexture.outgoingPacket.writeByte(-1336879960, AccountRequestState.field_a.getCredentialKind(param2 ^ -69).field_c);
-              AccountServiceResult.a(param2 - 21, -1);
+              AccountServiceResult.flushOutgoingGamePackets(param2 - 21, -1);
               ArchiveLoadingProgress.field_f = CanvasListenerRegistration.field_a;
             }
             if (ArchiveLoadingProgress.field_f == CanvasListenerRegistration.field_a &&
-              RasterStateSnapshot.a(1, true)) {
+              RasterStateSnapshot.pollIncomingBytes(1, true)) {
               int var6_int = IntKeyLookup.incomingPacket.readUnsignedByte(117);
               if (0 == var6_int) {
                 ArchiveLoadingProgress.field_f = DialogFontAndRenderState.field_a;
@@ -142,7 +142,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               IntKeyLookup.incomingPacket.position = 0;
             }
             if (DialogFontAndRenderState.field_a == ArchiveLoadingProgress.field_f &&
-              RasterStateSnapshot.a(8, true)) {
+              RasterStateSnapshot.pollIncomingBytes(8, true)) {
               FixedPointOrientationSupport.field_a = IntKeyLookup.incomingPacket.readLong((byte) 90);
               IntKeyLookup.incomingPacket.position = 0;
               AceOfSkies.writeLoginRequest(param0, param5, AccountRequestState.field_a, param3, -12209);
@@ -150,7 +150,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             boolean decompiledFrameRemainder0 = true;
             if (ArchiveLoadingProgress.field_f == CacheReference.field_o &&
-              RasterStateSnapshot.a(1, true)) {
+              RasterStateSnapshot.pollIncomingBytes(1, true)) {
               int var6_intLifetime1 = IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ 63);
               ClientInputSnapshot.field_b = null;
               TooltipTimingAndCalendarState.field_b = var6_intLifetime1;
@@ -183,7 +183,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               String var11 = IntKeyLookup.incomingPacket.readNullableString((byte) -122);
               int var7 = IntKeyLookup.incomingPacket.readUnsignedByte(118);
               if (0 != (1 & var7)) {
-                Bullet.b(param2 + 0);
+                Bullet.persistSessionSeedBytes(param2 + 0);
               }
               if (!param5) {
                 boolean stackIn_41_0 = ((var7 & 8) != 0);
@@ -209,25 +209,25 @@ final class ValidationStatusIcon extends InteractiveWidget {
               ArchiveNetworkClient.field_c = IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ -95);
               ArchiveLoadingProgress.field_f = ArchiveSourceManager.field_e;
               if (AccountRequestState.field_a.getCredentialKind(-78) == SteeringMode.field_a) {
-                ViewportSizingController.field_k.rememberLoginMethod(EditableTextField.m(param2 + 113), (byte) 125);
+                ViewportSizingController.field_k.rememberLoginMethod(EditableTextField.getActiveApplet(param2 + 113), (byte) 125);
               } else if (AccountRequestState.field_a.getCredentialKind(-87) == QueuedBinaryRequest.field_e) {
-                FramePresentationException.field_f.rememberLoginMethod(EditableTextField.m(111), (byte) 8);
+                FramePresentationException.field_f.rememberLoginMethod(EditableTextField.getActiveApplet(111), (byte) 8);
               }
               AccountResultAndClientResetState.field_d = false;
               if (var11 != null) {
-                RendererPointLight.writeAppletSettingsCookie((byte) -122, EditableTextField.m(123), var11);
+                RendererPointLight.writeAppletSettingsCookie((byte) -122, EditableTextField.getActiveApplet(123), var11);
               }
               if (SimpleDisplayAndRendererFeatureState.field_a <= 0 &&
                 !OpenGlWaterFogVertexEffect.field_k) {
                 try {
-                  JavaScriptBridge.callWithoutArguments("unzap", (byte) -108, EditableTextField.m(115));
+                  JavaScriptBridge.callWithoutArguments("unzap", (byte) -108, EditableTextField.getActiveApplet(115));
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", -15201, new Object[]{BufferedSocket.decodeBase37DisplayName(OpenGlTextureCombineMode.field_b, 28304)}, EditableTextField.m(119));
+                  JavaScriptBridge.callWithArguments("zap", -15201, new Object[]{BufferedSocket.decodeBase37DisplayName(OpenGlTextureCombineMode.field_b, 28304)}, EditableTextField.getActiveApplet(119));
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

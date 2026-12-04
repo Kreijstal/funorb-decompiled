@@ -7,7 +7,7 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
     private int field_n;
     int field_k;
 
-    final void a(int param0, byte[] param1, int param2, boolean param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final void uploadTextureBytes(int param0, byte[] param1, int param2, boolean param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int stackIn_17_0 = 0;
         String stackIn_29_2 = null;
         boolean var19 = (AceOfSkies.obfuscationControl);
@@ -72,7 +72,7 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
         }
     }
 
-    final void a(int param0, int param1, int param2, boolean param3, int param4, int[] param5, int param6, byte param7, int param8) {
+    final void uploadTextureInts(int param0, int param1, int param2, boolean param3, int param4, int[] param5, int param6, byte param7, int param8) {
         int stackIn_16_0 = 0;
         String stackIn_28_2 = null;
         boolean var15 = (AceOfSkies.obfuscationControl);
@@ -134,7 +134,7 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
         }
     }
 
-    final void a(boolean param0, int param1, boolean param2) {
+    final void setTextureWrapModes(boolean param0, int param1, boolean param2) {
         if (this.field_f == 3553) {
           this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
           jaggl.OpenGL.glTexParameteri(this.field_f, 10242, !param2 ? 33071 : 10497);
@@ -146,7 +146,7 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
         this.field_k = 28;
     }
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void attachTextureToFramebuffer(int param0, int param1, int param2, int param3) {
         jaggl.OpenGL.glFramebufferTexture2DEXT(param3, param0, this.field_f, this.field_d, param2);
         this.field_l = param3;
         if (param1 == 0) {
@@ -154,7 +154,7 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
           return;
         }
         int[] var6 = (int[]) null;
-        this.a(100, -69, 53, true, 65, (int[]) null, 57, (byte) -105, -113);
+        this.uploadTextureInts(100, -69, 53, true, 65, (int[]) null, 57, (byte) -105, -113);
         this.field_n = param0;
     }
 
@@ -209,7 +209,7 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
             decompiledSharedTail0 = ((var16));
           }
           if (decompiledSharedTail0) {
-            CachedArchiveProvider.a(this.field_m, this.field_k, this.field_f, 32993, 72, param6, this.field_j.field_tb, this.field_b);
+            CachedArchiveProvider.uploadOpenGlMipLevels(this.field_m, this.field_k, this.field_f, 32993, 72, param6, this.field_j.field_tb, this.field_b);
             this.markMipmapsPresent(true, false);
           }
           this.setLinearFiltering(true, -128);
@@ -241,7 +241,7 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
           this.field_n = -1;
           return;
         }
-        this.a(false, 38, false);
+        this.setTextureWrapModes(false, 38, false);
         this.field_l = -1;
         this.field_n = -1;
     }
@@ -294,7 +294,7 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
             decompiledSharedTail0 = ((var15));
           }
           if (decompiledSharedTail0) {
-            SpriteDecodeWidthAndCanvasPaintState.a((byte) -55, param7, param2, param6, param1, param4, param3);
+            SpriteDecodeWidthAndCanvasPaintState.uploadByteTextureMipmaps((byte) -55, param7, param2, param6, param1, param4, param3);
             this.markMipmapsPresent(true, false);
           }
           jaggl.OpenGL.glPixelStorei(3317, 4);
@@ -320,7 +320,7 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void copyFramebufferRegionIntoTexture(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         if (param6 > 79) {
           int var8 = -param3 - param0 + this.field_j.field_bb;
           this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
@@ -343,7 +343,7 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
           boolean decompiledSharedTail0 = (!(param5) ||
             34037 == this.field_f);
           if (!decompiledSharedTail0) {
-            MouseInputHandler.a(param6, param1, param2, param4, param7, param3, -1);
+            MouseInputHandler.uploadFloatTextureMipmaps(param6, param1, param2, param4, param7, param3, -1);
             this.markMipmapsPresent(true, false);
             decompiledSharedTail0 = (AceOfSkies.obfuscationControl);
           }
@@ -381,14 +381,14 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
           this.field_k = param4;
           this.field_m = param3;
           this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
-          jaggl.OpenGL.glTexImage2Dub(this.field_f, 0, this.field_b, param3, param4, 0, PrimitiveTopology.a(this.field_b, -16445), 5121, (byte[]) null, 0);
+          jaggl.OpenGL.glTexImage2Dub(this.field_f, 0, this.field_b, param3, param4, 0, PrimitiveTopology.getBaseTextureFormat(this.field_b, -16445), 5121, (byte[]) null, 0);
           this.setLinearFiltering(true, -128);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "nr.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }
     }
 
-    final static void a(int[] param0, boolean param1, byte[] param2, int param3, int param4) {
+    final static void groupMeshFacesByPriority(int[] param0, boolean param1, byte[] param2, int param3, int param4) {
         String stackIn_18_2 = null;
         String stackIn_21_2 = null;
         boolean var7 = (AceOfSkies.obfuscationControl);

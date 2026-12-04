@@ -15,7 +15,7 @@ final class SavedGameEntry {
     static String field_h;
     private long field_c;
 
-    final int a(int param0) {
+    final int getRecentSessionCategory(int param0) {
         if (param0 != 0) {
           this.field_a = -18;
         }
@@ -32,7 +32,7 @@ final class SavedGameEntry {
         if (TaggedUiOptionAndLogoState.field_a != 2) {
           return 0;
         }
-        if (ScorchMark.a(param0 - 8759, this.field_g)) {
+        if (ScorchMark.isIgnoredPlayerName(param0 - 8759, this.field_g)) {
           return 1;
         }
         return 0;
@@ -84,9 +84,9 @@ final class SavedGameEntry {
         }
     }
 
-    final static void a(String param0, boolean param1, String param2) {
+    final static void showLoginDialogWithCredentials(String param0, boolean param1, String param2) {
         try {
-          GuestPlayConfirmationForm.a(1, param1, param0, param2);
+          GuestPlayConfirmationForm.showLoginDialogWithPrefilledFields(1, param1, param0, param2);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "s.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

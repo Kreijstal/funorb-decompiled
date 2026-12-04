@@ -28,7 +28,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         field_x = null;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean pollKeyboardEvent(byte param0) {
         Throwable var2 = null;
         boolean stackIn_8_0 = false;
         Throwable decompiledCaughtException = null;
@@ -38,7 +38,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             return false;
           }
           if (param0 >= -125) {
-            NameSuggestionsPanel.a((byte) 107);
+            NameSuggestionsPanel.pollKeyboardEvent((byte) 107);
           }
           OpenGlAnimatedTextureProgramEffect.lastKeyCode = ArchiveIndex.field_e[KeyboardEventReadIndex.field_a];
           AccountServiceResult.field_e = FramedButtonPainter.field_o[KeyboardEventReadIndex.field_a];
@@ -103,7 +103,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             int var3_int = param0.length;
             this.field_v = new String[var3_int];
             for (int var4_int = 0; var3_int > var4_int; var4_int++) {
-              this.field_v[var4_int] = LegacyOpenGlTexture1D.a(0, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
+              this.field_v[var4_int] = LegacyOpenGlTexture1D.formatCanonicalDisplayName(0, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
             UnderlinedActionTextPainter var4 = new UnderlinedActionTextPainter(DialogFontAndRenderState.field_b, 0, 1);
             this.field_t = new InteractiveWidget[var3_int + 1];

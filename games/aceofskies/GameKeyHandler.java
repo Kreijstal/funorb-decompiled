@@ -65,7 +65,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
     final static Sprite[] createCenterOnlyFrameSprites(int param0, boolean param1) {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
-        var3[4] = GuestPlayConfirmationForm.a(param0, 64, true);
+        var3[4] = GuestPlayConfirmationForm.createSolidSquareSprite(param0, 64, true);
         if (!param1) {
           return var2;
         }
@@ -131,7 +131,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         }
     }
 
-    final static int a(int param0, Random param1, int param2) {
+    final static int nextBoundedRandomInt(int param0, Random param1, int param2) {
         int var4 = 0;
         String stackIn_13_2 = null;
         try {

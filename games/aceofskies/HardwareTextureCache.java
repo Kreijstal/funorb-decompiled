@@ -41,7 +41,7 @@ final class HardwareTextureCache {
             }
             return var13;
           }
-          if (!PointerAndTextureVariantState.a((int) var5.field_c, (byte) -109)) {
+          if (!PointerAndTextureVariantState.usesAlternateTexturePixelProcessing((int) var5.field_c, (byte) -109)) {
             int[] var7_arrayLifetime4 = this.field_d.loadPixels(param1, -10805, var6, false, 0.699999988079071f, var6);
             HardwareRenderer stackIn_20_0 = this.field_a;
             int[] stackIn_20_1 = var7_arrayLifetime4;
@@ -108,7 +108,7 @@ final class HardwareTextureCache {
           HardwareTextureCache.measureGlyphKerning((byte[][]) null, 68, 35, (int[]) null, (int[]) null, (byte[][]) null, 64, (byte[]) null);
           return var19;
         }
-        if (PointerAndTextureVariantState.a((int) var5.field_c, (byte) -109)) {
+        if (PointerAndTextureVariantState.usesAlternateTexturePixelProcessing((int) var5.field_c, (byte) -109)) {
           int[] var7_arrayLifetime2 = this.field_d.loadPixels(var6, param1, (byte) -18, true, var6, 0.699999988079071f);
           HardwareRenderer stackIn_51_0 = this.field_a;
           int[] stackIn_51_1 = var7_arrayLifetime2;
@@ -240,7 +240,7 @@ final class HardwareTextureCache {
         String stackIn_11_2 = null;
         try {
           if (param0 > 9) {
-            double stackIn_4_0 = Math.sqrt(IterableNodeHashTable.a(param1, false, param2));
+            double stackIn_4_0 = Math.sqrt(IterableNodeHashTable.distanceSquaredBetweenPoints(param1, false, param2));
             return stackIn_4_0;
           }
           double stackIn_2_0 = 0.5045225109294477;

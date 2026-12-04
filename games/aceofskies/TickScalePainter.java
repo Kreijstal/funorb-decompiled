@@ -52,7 +52,7 @@ final class TickScalePainter implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0) {
+    final static void initializeSoftwareHslPalette(int param0) {
         int var23 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (null != ClientWidgetTheme.field_h) {
@@ -61,7 +61,7 @@ final class TickScalePainter implements WidgetRenderer {
           ClientWidgetTheme.field_h = new int[65536];
           double var1_double = -0.015 + 0.03 * Math.random() + 0.7;
           if (param0 != 2069944240) {
-            TickScalePainter.a(-104);
+            TickScalePainter.initializeSoftwareHslPalette(-104);
           }
           int var3 = 0;
           for (int var4 = 0; var4 < 512; var4++) {

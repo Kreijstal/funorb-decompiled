@@ -49,26 +49,26 @@ final class CommonUiReadiness {
         }
     }
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean passesPasswordChecks(int param0, String param1, String param2) {
         String stackIn_31_2 = null;
         String stackIn_34_2 = null;
         try {
           if (MaskedPasswordFieldPainter.containsNonAsciiAlphanumeric(param1, (byte) -106)) {
             return false;
           }
-          if (Vector2.a(param1, 26035)) {
+          if (Vector2.hasUniformCharacters(param1, 26035)) {
             return false;
           }
-          if (OpenGlMaterialEffectManager.a(param1, 2)) {
+          if (OpenGlMaterialEffectManager.hasInvalidPasswordLength(param1, 2)) {
             return false;
           }
           if (param2.length() == 0) {
             return true;
           }
-          if (SeededGradientNoiseSampler.a(param2, -124, param1)) {
+          if (SeededGradientNoiseSampler.containsTextOrReverse(param2, -124, param1)) {
             return false;
           }
-          if (NanoFrameTimer.a(param1, param2, (byte) 52)) {
+          if (NanoFrameTimer.containsNameOrReverseIgnoringUnderscores(param1, param2, (byte) 52)) {
             return false;
           }
           if (SoftwareFramebuffer.containsNameOrReverse(param2, param1, -103)) {

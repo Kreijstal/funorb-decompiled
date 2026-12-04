@@ -38,7 +38,7 @@ final class RenderStateStack {
           if (param2 != 23187) {
             field_g = (String) null;
           }
-          SoundPlayback stackIn_3_0 = FixedPointNoiseVolumeGenerator.a(param0[MenuLabelAndSoundRandomState.nextBoundedGameRandomInt(20, param0.length)], param1, -27227);
+          SoundPlayback stackIn_3_0 = FixedPointNoiseVolumeGenerator.playGameSampleAtRate(param0[MenuLabelAndSoundRandomState.nextBoundedGameRandomInt(20, param0.length)], param1, -27227);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

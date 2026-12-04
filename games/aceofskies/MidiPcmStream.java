@@ -142,16 +142,16 @@ final class MidiPcmStream extends PcmStream {
     private final void resetPlaybackChannels(boolean param0, int param1) {
         boolean var4 = (AceOfSkies.obfuscationControl);
         if (param0) {
-          this.b(-1, (byte) 67);
+          this.stopChannelVoices(-1, (byte) 67);
         }
         if (!param0 ||
           var4) {
-          this.a(true, -1);
+          this.releaseChannelNotes(true, -1);
         }
         if (param1 != 12705) {
           this.handleMidiMessage(-31, -4);
         }
-        this.c(-1, false);
+        this.resetChannelControllers(-1, false);
         int var3 = 0;
         do {
           if (var3 >= 16) {
@@ -176,7 +176,7 @@ final class MidiPcmStream extends PcmStream {
         return null;
     }
 
-    private final void a(boolean param0, int param1) {
+    private final void releaseChannelNotes(boolean param0, int param1) {
         int stackIn_10_0 = 0;
         boolean var4 = (AceOfSkies.obfuscationControl);
         MidiNote var3 = (MidiNote) (this.field_L.field_k.first(268435455));
@@ -296,7 +296,7 @@ final class MidiPcmStream extends PcmStream {
 
     }
 
-    private final void a(byte param0, int param1) {
+    private final void releasePortamentoHeldNotes(byte param0, int param1) {
         boolean var4 = (AceOfSkies.obfuscationControl);
         if (param0 >= -111) {
           return;
@@ -504,7 +504,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    private final void c(int param0, boolean param1) {
+    private final void resetChannelControllers(int param0, boolean param1) {
         boolean var4 = (AceOfSkies.obfuscationControl);
         if (0 > param0) {
           param0 = 0;
@@ -512,7 +512,7 @@ final class MidiPcmStream extends PcmStream {
             if (param0 >= 16) {
               return;
             }
-            this.c(param0, false);
+            this.resetChannelControllers(param0, false);
             param0++;
           } while (!var4);
           return;
@@ -526,8 +526,8 @@ final class MidiPcmStream extends PcmStream {
         this.field_N[param0] = 8192;
         this.field_A[param0] = 0;
         this.field_r[param0] = 8192;
-        this.a((byte) -116, param0);
-        this.a(param0, (byte) 4);
+        this.releasePortamentoHeldNotes((byte) -116, param0);
+        this.resetChannelRetriggerPhase(param0, (byte) 4);
         this.field_G[param0] = 0;
         this.field_D[param0] = 32767;
         this.field_B[param0] = 256;
@@ -535,7 +535,7 @@ final class MidiPcmStream extends PcmStream {
         this.setRetriggerRate(param0, 8192, 3830);
     }
 
-    final synchronized void a(int param0, int param1) {
+    final synchronized void setMidiTempoScale(int param0, int param1) {
         this.field_C = param0;
         if (param1 > -102) {
           this.field_J = (int[]) null;
@@ -582,7 +582,7 @@ final class MidiPcmStream extends PcmStream {
             var6++;
           } while (!var7);
           if (param0 <= 110) {
-            this.a(-102, (byte) -90);
+            this.resetChannelRetriggerPhase(-102, (byte) -90);
           }
           this.field_q = this.field_M.field_f[this.field_H];
           this.field_u = this.field_M.tickTime(this.field_q);
@@ -963,7 +963,7 @@ final class MidiPcmStream extends PcmStream {
               break;
             case 65:
               if (var6Lifetime1Lifetime2 < 64) {
-                this.a((byte) -126, var4Lifetime1Lifetime3);
+                this.releasePortamentoHeldNotes((byte) -126, var4Lifetime1Lifetime3);
                 this.field_G[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -3);
                 if (var8) {
                   this.field_G[var4Lifetime1Lifetime3] = TextFieldValidator.bitwiseOr(this.field_G[var4Lifetime1Lifetime3], 2);
@@ -985,13 +985,13 @@ final class MidiPcmStream extends PcmStream {
               this.field_D[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(16256, this.field_D[var4Lifetime1Lifetime3]) + 16384 + var6Lifetime1Lifetime2;
               break;
             case 120:
-              this.b(var4Lifetime1Lifetime3, (byte) 95);
+              this.stopChannelVoices(var4Lifetime1Lifetime3, (byte) 95);
               break;
             case 121:
-              this.c(var4Lifetime1Lifetime3, false);
+              this.resetChannelControllers(var4Lifetime1Lifetime3, false);
               break;
             case 123:
-              this.a(true, var4Lifetime1Lifetime3);
+              this.releaseChannelNotes(true, var4Lifetime1Lifetime3);
               break;
             case 6:
               var7 = this.field_D[var4Lifetime1Lifetime3];
@@ -1015,11 +1015,11 @@ final class MidiPcmStream extends PcmStream {
               if (64 <= var6Lifetime1Lifetime2) {
                 this.field_G[var4Lifetime1Lifetime3] = TextFieldValidator.bitwiseOr(this.field_G[var4Lifetime1Lifetime3], 4);
                 if (var8) {
-                  this.a(var4Lifetime1Lifetime3, (byte) 4);
+                  this.resetChannelRetriggerPhase(var4Lifetime1Lifetime3, (byte) 4);
                   this.field_G[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -5);
                 }
               } else {
-                this.a(var4Lifetime1Lifetime3, (byte) 4);
+                this.resetChannelRetriggerPhase(var4Lifetime1Lifetime3, (byte) 4);
                 this.field_G[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -5);
               }
               break;
@@ -1042,7 +1042,7 @@ final class MidiPcmStream extends PcmStream {
           var3_int = var3_int + (this.field_B[param1.field_m] * (-8192 + this.field_N[param1.field_m]) >> 12);
           InstrumentEnvelope var4 = param1.field_r;
           if (param0 > -56) {
-            this.b(-101, (byte) 115);
+            this.stopChannelVoices(-101, (byte) 115);
           }
           if (var4.field_i > 0 && (!(var4.field_j <= 0) ||
             this.field_A[param1.field_m] > 0)) {
@@ -1266,7 +1266,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    private final void b(int param0, byte param1) {
+    private final void stopChannelVoices(int param0, byte param1) {
         int stackIn_16_0 = 0;
         boolean var4 = (AceOfSkies.obfuscationControl);
         MidiNote var3 = (MidiNote) (this.field_L.field_k.first(268435455));
@@ -1302,7 +1302,7 @@ final class MidiPcmStream extends PcmStream {
         return;
     }
 
-    private final void a(int param0, byte param1) {
+    private final void resetChannelRetriggerPhase(int param0, byte param1) {
         boolean var4 = (AceOfSkies.obfuscationControl);
         if (param1 != 4) {
           this.prepareTrackSamples(6, 126, (MusicTrack) null, (ResourceArchive) null, (SoundCache) null);

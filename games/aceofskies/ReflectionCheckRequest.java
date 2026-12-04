@@ -12,13 +12,13 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     int field_g;
     SystemTask[] field_f;
 
-    final static int a(LoginIdentifierInput param0, byte param1, LoginIdentifierInput param2) {
+    final static int pollAccountDetailsValidation(LoginIdentifierInput param0, byte param1, LoginIdentifierInput param2) {
         String stackIn_5_2 = null;
         String stackIn_8_2 = null;
         try {
           int var3_int = 126 % ((-44 - param1) / 37);
           String var4 = (String) null;
-          int stackIn_1_0 = HardwareAnimatedVolumeEffect.a(param0, 0, (String) null, false, -107, 0, param2);
+          int stackIn_1_0 = HardwareAnimatedVolumeEffect.pollAccountRequest(param0, 0, (String) null, false, -107, 0, param2);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

@@ -31,12 +31,12 @@ final class NativeSoftwareRenderer extends GraphicsRenderer implements NativeRes
         this.field_h = new IntrusiveNodeHashTable(4);
         this.field_g = false;
         try {
-          if (!GzipInflater.a("sw3d", (byte) -16)) {
+          if (!GzipInflater.loadClientNativeLibrary("sw3d", (byte) -16)) {
             throw new RuntimeException("");
           }
           NativeResourceDisposer.retainRenderer(false);
           this.initializeNativeToolkit(this.field_a, 0, 0);
-          AccountServiceResult.a(false, 0, true);
+          AccountServiceResult.retainRasterPalettes(false, 0, true);
           this.field_g = true;
           NativeTransform3D discarded$1 = new NativeTransform3D();
           this.setRendererTransform(new NativeTransform3D());
@@ -92,7 +92,7 @@ final class NativeSoftwareRenderer extends GraphicsRenderer implements NativeRes
         this.field_m.clear(268435455);
         this.disposeNativeToolkit();
         if (this.field_g) {
-          RendererBitmapFont.a(24, true, false);
+          RendererBitmapFont.releaseRasterPaletteReferences(24, true, false);
           this.field_g = false;
         }
         this.collectGarbage();

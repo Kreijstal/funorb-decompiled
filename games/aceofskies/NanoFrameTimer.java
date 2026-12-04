@@ -9,15 +9,15 @@ final class NanoFrameTimer extends FrameTimer {
     private long[] field_d;
     private long field_c;
 
-    final static boolean a(String param0, String param1, byte param2) {
+    final static boolean containsNameOrReverseIgnoringUnderscores(String param0, String param1, byte param2) {
         String stackIn_11_2 = null;
         String stackIn_14_2 = null;
         try {
           param1 = HardwareQuadBuffers.replaceCharacter('_', param2 - 172, param1, "");
-          String var3 = IntrusiveNodeHashTable.a(param0, 0);
+          String var3 = IntrusiveNodeHashTable.reverseText(param0, 0);
           if (param2 != 52) {
             String var4 = (String) null;
-            NanoFrameTimer.a((String) null, (String) null, (byte) -22);
+            NanoFrameTimer.containsNameOrReverseIgnoringUnderscores((String) null, (String) null, (byte) -22);
           }
           boolean stackIn_7_0 = (-1 != param1.indexOf(param0)) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;

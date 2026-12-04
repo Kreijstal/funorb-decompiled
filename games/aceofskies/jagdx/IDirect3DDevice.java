@@ -54,7 +54,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
 
     public final jagdx.IDirect3DIndexBuffer createOrReplaceIndexBuffer(int param0, int param1, int param2, int param3, jagdx.IDirect3DIndexBuffer param4) {
         if (param4 != null) {
-          param4.a(1618);
+          param4.getComObjectAddress(1618);
         } else {
           param4 = new jagdx.IDirect3DIndexBuffer(this.b);
         }
@@ -208,7 +208,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
         if (param4 == null) {
           param4 = new jagdx.IDirect3DVertexBuffer(this.b);
         } else {
-          param4.a(1618);
+          param4.getComObjectAddress(1618);
         }
         int var6 = this._CreateVertexBuffer(param0, param1, param2, param3, param4);
         if (!jagdx.HResult.failed(-1, var6)) {
@@ -225,7 +225,7 @@ public final class IDirect3DDevice extends jaclib.peer.IUnknown {
         if (param1 == null) {
           param1 = new jagdx.IDirect3DVertexDeclaration(this.b);
         } else {
-          param1.a(1618);
+          param1.getComObjectAddress(1618);
         }
         int var3 = this._CreateVertexDeclaration(param0, param1);
         if (!jagdx.HResult.failed(-1, var3)) {

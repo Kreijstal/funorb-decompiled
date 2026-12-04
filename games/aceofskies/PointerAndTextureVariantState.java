@@ -6,9 +6,9 @@ final class PointerAndTextureVariantState {
     static boolean field_b;
     private static String field_z;
 
-    final static boolean a(int param0, byte param1) {
+    final static boolean usesAlternateTexturePixelProcessing(int param0, byte param1) {
         if (param1 > -71) {
-          PointerAndTextureVariantState.a(-17, (byte) 116);
+          PointerAndTextureVariantState.usesAlternateTexturePixelProcessing(-17, (byte) 116);
           if (param0 == 1) {
             return false;
           }

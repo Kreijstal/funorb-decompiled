@@ -6,7 +6,7 @@ final class FloatFramebufferEffect extends FramebufferEffect {
     static java.math.BigInteger field_j;
     static int field_h;
 
-    final static void a(byte param0, String param1) {
+    final static void ignoreCountryListResponse(byte param0, String param1) {
         try {
           if (param0 >= -110) {
             field_j = (java.math.BigInteger) null;

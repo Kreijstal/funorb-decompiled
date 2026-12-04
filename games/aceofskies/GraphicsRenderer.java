@@ -61,7 +61,7 @@ abstract class GraphicsRenderer {
         String stackIn_26_2 = null;
         try {
           if (param2 == 0) {
-            GraphicsRenderer stackIn_2_0 = SingleChildWidgetContainer.a(16, param7, param3, param6, param0);
+            GraphicsRenderer stackIn_2_0 = SingleChildWidgetContainer.createSoftwareRenderer(16, param7, param3, param6, param0);
             return stackIn_2_0;
           }
           if (2 == param2) {
@@ -69,7 +69,7 @@ abstract class GraphicsRenderer {
             return stackIn_6_0;
           }
           if (param2 == 1) {
-            GraphicsRenderer stackIn_9_0 = FullscreenNoticeType.a(param3, (byte) 66, param4, param7);
+            GraphicsRenderer stackIn_9_0 = FullscreenNoticeType.createLegacyOpenGlRenderer(param3, (byte) 66, param4, param7);
             return stackIn_9_0;
           }
           if (param2 == param5) {
@@ -178,12 +178,12 @@ abstract class GraphicsRenderer {
 
     abstract void intersectClip(int left, int top, int right, int bottom);
 
-    final static void a(MusicTrack param0, byte param1, boolean param2, int param3) {
+    final static void changeMusicTrack(MusicTrack param0, byte param1, boolean param2, int param3) {
         String stackIn_19_2 = null;
         try {
           int var4_int = -3 / ((param1 - 13) / 46);
           if (null != DualLinkNode.field_e) {
-            InstrumentEnvelope.a(1000000, param3, param2, 1048576, param0);
+            InstrumentEnvelope.switchMidiScore(1000000, param3, param2, 1048576, param0);
           }
           if (SoftwareViewportPanel.field_d != null) {
             Object var5 = MusicPatchPcmStream.field_m;

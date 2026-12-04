@@ -14,7 +14,7 @@ final class AccountResultAndClientResetState {
         field_c = null;
     }
 
-    final static void a(int param0) {
+    final static void clearSessionOverlayResources(int param0) {
         OpenGlRenderbuffer.field_r = false;
         RadialSelectorWidget.field_z = null;
         JaggrabDownloader.field_b = null;

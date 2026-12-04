@@ -16,7 +16,7 @@ final class FullscreenFocusNoticeAndAudioState {
         powerBulbSpriteData = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedBinaryRequests(int param0, int param1) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param1 != 2048) {
@@ -24,7 +24,7 @@ final class FullscreenFocusNoticeAndAudioState {
           }
           QueuedBinaryRequest var4 = (QueuedBinaryRequest) (ContactListEntry.field_eb.first(268435455));
           while (var4 != null) {
-            BinaryRequestAndTextFieldSupport.a(var4, param0, (byte) 62);
+            BinaryRequestAndTextFieldSupport.writeBinaryPayloadRequest(var4, param0, (byte) 62);
             var4 = (QueuedBinaryRequest) (ContactListEntry.field_eb.next((byte) 103));
           }
           IntrusiveNode var2 = DisplayNameSelectionPanel.field_z.first(268435455);
@@ -45,7 +45,7 @@ final class FullscreenFocusNoticeAndAudioState {
           return;
         }
         CanvasListenerRegistration.attachCanvasInputListeners(CheckboxPainter.field_a, param0 ^ -32631);
-        CheckboxPainter.field_a.a((byte) 87, AccountValidationOutcome.field_b);
+        CheckboxPainter.field_a.exitFullscreen((byte) 87, AccountValidationOutcome.field_b);
         CheckboxPainter.field_a = null;
         if (null != OpenGlTurbulenceVolume.field_s) {
           OpenGlTurbulenceVolume.field_s.restoreWindowedSize(1);

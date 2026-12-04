@@ -33,7 +33,7 @@ final class IterableNodeHashTable implements Iterable {
         return null;
     }
 
-    final static double a(Vector2 param0, boolean param1, Vector2 param2) {
+    final static double distanceSquaredBetweenPoints(Vector2 param0, boolean param1, Vector2 param2) {
         String stackIn_8_2 = null;
         String stackIn_11_2 = null;
         try {
@@ -82,14 +82,14 @@ final class IterableNodeHashTable implements Iterable {
             LoginIdentifierKind stackIn_3_0 = NetworkGameClient.field_t;
             return stackIn_3_0;
           }
-          LoginIdentifierKind[] var3 = OpenGlFoamWaterReflectionEffect.d((byte) 106);
+          LoginIdentifierKind[] var3 = OpenGlFoamWaterReflectionEffect.getSupportedLoginIdentifierKinds((byte) 106);
           if (param0 != 17123) {
             LoginIdentifierKind stackIn_6_0 = (LoginIdentifierKind) null;
             return stackIn_6_0;
           }
           for (int var4 = 0; var4 < var3.length; var4++) {
             LoginIdentifierKind var5 = var3[var4];
-            if (var5.a(param0 ^ 17127, var2)) {
+            if (var5.matchesLoginIdentifierToken(param0 ^ 17127, var2)) {
               LoginIdentifierKind stackIn_12_0 = var5;
               return stackIn_12_0;
             }
@@ -115,7 +115,7 @@ final class IterableNodeHashTable implements Iterable {
         return this.next(-71);
     }
 
-    final static ResourceArchive a(boolean param0, boolean param1, boolean param2, byte param3, int param4, int param5) {
+    final static ResourceArchive openIndexedResourceArchive(boolean param0, boolean param1, boolean param2, byte param3, int param4, int param5) {
         try {
           Object var6 = null;
           try {

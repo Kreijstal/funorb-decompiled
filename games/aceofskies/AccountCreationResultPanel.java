@@ -32,11 +32,11 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(int param0, InteractiveWidget param1, int param2, int param3, byte param4) {
         if (this.field_eb) {
-          DraggableWidgetContainer.a(false, true, true);
+          DraggableWidgetContainer.showLoginDialogWithoutPreset(false, true, true);
           return;
         }
         try {
-          CachedArchiveProvider.b(true);
+          CachedArchiveProvider.restoreAccountLoginForm(true);
           this.closeDialog((byte) -15);
           int var6_int = -106 % ((-27 - param4) / 61);
         } catch (RuntimeException runtimeException) {

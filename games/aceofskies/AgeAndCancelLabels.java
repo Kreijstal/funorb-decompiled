@@ -7,7 +7,7 @@ final class AgeAndCancelLabels {
     static String field_b;
     static int field_a;
 
-    final static SocketConnector a(String param0, int param1, int param2) {
+    final static SocketConnector createProxySocketConnector(String param0, int param1, int param2) {
         String stackIn_5_2 = null;
         try {
           int var3_int = -17 % ((param2 + 32) / 35);

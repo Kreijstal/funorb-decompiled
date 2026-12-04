@@ -22,7 +22,7 @@ public final class NativeHeapBuffer implements jaclib.memory.Buffer, jaclib.memo
     }
 
     private final synchronized boolean isValid() {
-        if (!this.d.b()) {
+        if (!this.d.isAllocated()) {
           return false;
         }
         if (!this.b) {

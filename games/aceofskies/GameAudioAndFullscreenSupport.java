@@ -6,7 +6,7 @@ final class GameAudioAndFullscreenSupport {
     static PcmSample[] field_c;
     static BitmapFontMetrics bigFontMetrics;
 
-    final static java.awt.Frame a(SystemTaskService param0, int param1, int param2, int param3, int param4, int param5) {
+    final static java.awt.Frame openFullscreenFrame(SystemTaskService param0, int param1, int param2, int param3, int param4, int param5) {
         String stackIn_46_2 = null;
         int var9 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -78,14 +78,14 @@ final class GameAudioAndFullscreenSupport {
         bigFontMetrics = null;
     }
 
-    final static IndexedSprite[] a(int param0) {
+    final static IndexedSprite[] buildDecodedIndexedSpriteFrames(int param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         int var1 = -37 / ((19 - param0) / 57);
         IndexedSprite[] var2 = new IndexedSprite[SingleChildWidgetContainer.field_t];
         for (int var3 = 0; var3 < SingleChildWidgetContainer.field_t; var3++) {
           var2[var3] = new IndexedSprite(SpriteDecodeWidthAndCanvasPaintState.field_a, JaggrabDownloader.field_i, FullscreenNoticeType.field_a[var3], RidgedNoiseVolume.field_j[var3], SpriteWidthAndTextureCoordinateState.field_b[var3], LegacyOpenGlCubeTextureProvider.field_e[var3], IndexedSpritePixelScratch.field_a[var3], ProceduralTextureNode.field_e);
         }
-        OpenGlUnderwaterEffect.f(1);
+        OpenGlUnderwaterEffect.clearSpriteDecodeBuffers(1);
         return var2;
     }
 

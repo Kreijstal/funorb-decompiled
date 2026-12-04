@@ -75,7 +75,7 @@ final class OpenGlAssemblyProgram {
           throw new IllegalStateException();
         }
         ConfirmPasswordLabelState.field_a = true;
-        DisplayNameSelectionPanel.a(false, param0 ^ param0);
+        DisplayNameSelectionPanel.showLoginForDisplayNameSelection(false, param0 ^ param0);
         SoundCache.field_d = 0;
     }
 

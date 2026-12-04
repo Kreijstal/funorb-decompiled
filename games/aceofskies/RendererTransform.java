@@ -15,7 +15,7 @@ abstract class RendererTransform {
         field_b = null;
     }
 
-    final static byte[] a(CipherPacketBuffer param0, byte[] param1, boolean param2, int param3) {
+    final static byte[] readPackedByteArray(CipherPacketBuffer param0, byte[] param1, boolean param2, int param3) {
         int var7 = 0;
         String stackIn_23_2 = null;
         String stackIn_26_2 = null;

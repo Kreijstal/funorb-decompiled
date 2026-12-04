@@ -136,12 +136,12 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
         }
     }
 
-    final static int f(int param0) {
+    final static int pollSessionOverlayInput(int param0) {
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           boolean var1_int = false;
           boolean var2 = false;
-          while (NameSuggestionsPanel.a((byte) -127)) {
+          while (NameSuggestionsPanel.pollKeyboardEvent((byte) -127)) {
             MenuInputAndCaptionState.field_b.handleVerticalKey(true);
             if (MenuInputAndCaptionState.field_b.isActivated((byte) 115)) {
               var1_int = true;
@@ -155,7 +155,7 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
             int stackIn_9_0 = 65;
             return stackIn_9_0;
           }
-          MenuInputAndCaptionState.field_b.updatePointer(OpenGlScrollingTextureEffect.b((byte) -113, PasswordInstructionsAndReloadLabels.field_c, AppletCookieAndAudioGroupSupport.field_a), OpenGlScrollingTextureEffect.b((byte) -105, EndGameCaptionState.field_b, HardwareUnlitEffect.field_g), -24702);
+          MenuInputAndCaptionState.field_b.updatePointer(OpenGlScrollingTextureEffect.findNoticeOptionAtPoint((byte) -113, PasswordInstructionsAndReloadLabels.field_c, AppletCookieAndAudioGroupSupport.field_a), OpenGlScrollingTextureEffect.findNoticeOptionAtPoint((byte) -105, EndGameCaptionState.field_b, HardwareUnlitEffect.field_g), -24702);
           if (MenuInputAndCaptionState.field_b.isActivated((byte) 83)) {
             var1_int = true;
           }
@@ -165,18 +165,18 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
             var3 = DisplayMode.field_g[MenuInputAndCaptionState.field_b.selectedIndex];
             if (var3 == 2 ||
               5 == var3) {
-              AccountResultAndClientResetState.a(param0 + 14178);
+              AccountResultAndClientResetState.clearSessionOverlayResources(param0 + 14178);
             }
           } else if (var2 &&
             2 != SeededGradientNoiseSampler.field_c) {
-            AccountResultAndClientResetState.a(14183);
+            AccountResultAndClientResetState.clearSessionOverlayResources(14183);
           }
           if (var3 == 0 &&
             SeededGradientNoiseSampler.field_c == 2) {
             long var4 = MonotonicClientClock.correctedCurrentTimeMillis(param0 ^ -64) - PacketBuffer.field_e;
             int var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
-              MenuScreen.a((byte) -119, 5, true);
+              MenuScreen.showGameOverlay((byte) -119, 5, true);
               var3 = 2;
             }
           }
@@ -308,7 +308,7 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
 
     final void updateEffectParameters(int param0, int param1, int param2) {
         if (param0 != 1786747298) {
-          HardwareNormalCubeMapEffect.f(-93);
+          HardwareNormalCubeMapEffect.pollSessionOverlayInput(-93);
         }
         if (this.field_f) {
           this.field_b.setActiveTextureStage(1, (byte) 101);

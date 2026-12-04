@@ -52,11 +52,11 @@ final class AppletCookieAndAudioGroupSupport {
         }
     }
 
-    final static SoundPlayback a(PcmSample[] param0, int param1) {
+    final static SoundPlayback playRandomSoundEffect(PcmSample[] param0, int param1) {
         String stackIn_5_2 = null;
         try {
           int var2_int = -14 / ((35 - param1) / 33);
-          SoundPlayback stackIn_1_0 = EditableTextField.a((byte) -70, param0[MenuLabelAndSoundRandomState.nextBoundedGameRandomInt(20, param0.length)]);
+          SoundPlayback stackIn_1_0 = EditableTextField.createSoundPlayback((byte) -70, param0[MenuLabelAndSoundRandomState.nextBoundedGameRandomInt(20, param0.length)]);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

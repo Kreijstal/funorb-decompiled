@@ -109,7 +109,7 @@ final class SystemTaskService implements Runnable {
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var8.result = AgeAndCancelLabels.a((String) (var8.objectArgument), var8.intArgument, -105).openSocket((byte) 97);
+                      var8.result = AgeAndCancelLabels.createProxySocketConnector((String) (var8.objectArgument), var8.intArgument, -105).openSocket((byte) 97);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter1) {
                       decompiledCaughtException = decompiledCaughtParameter1;
                       ProxyAuthenticationRequiredException var3_ref = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;
@@ -194,7 +194,7 @@ final class SystemTaskService implements Runnable {
                           var3_int = stackIn_60_0;
                           java.awt.Component var12 = (java.awt.Component) (var8.objectArgument);
                           if (this.microsoftJvm) {
-                            this.field_d.a(var3_int != 0, var12, -4);
+                            this.field_d.setSystemCursorVisible(var3_int != 0, var12, -4);
                           } else {
                             Class.forName("AwtCursorBridge").getDeclaredMethod("showcursor", new Class[]{java.awt.Component.class, Boolean.TYPE}).invoke(this.field_h, new Object[]{var12, new Boolean(var3_int != 0)});
                           }

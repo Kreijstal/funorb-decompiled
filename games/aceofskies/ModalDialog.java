@@ -64,7 +64,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         SoftwareRasterizer.clearFramebuffer();
         this.drawDialogBackground(false, 0, 0);
         super.drawWidget((byte) 87, param1, -this.field_h - param2, -this.field_p - param3);
-        FramedTextFieldPainter.c(2765);
+        FramedTextFieldPainter.popSoftwareRasterState(2765);
         CloudSpriteAndClientFlagState.field_b.drawWithOpacity(param3 + this.field_p, param2 + this.field_h, this.field_t);
         if (param0 <= 64) {
           this.drawDialogBackground(true, -76, 79);

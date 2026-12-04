@@ -20,7 +20,7 @@ final class HardwareWaterTextureResources {
             byte[] var19 = var22;
             byte[] var18 = var19;
             byte[] var2 = var18;
-            EditableTextField.field_C = RendererPointLight.a(false, -137, var22);
+            EditableTextField.field_C = RendererPointLight.storeByteArray(false, -137, var22);
           }
           byte[] var23 = PacketBuffer.extractByteArray(false, EditableTextField.field_C, -76);
           byte[] var20 = var23;

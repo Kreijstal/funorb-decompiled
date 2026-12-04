@@ -59,7 +59,7 @@ final class GrowableIntArray {
         if (param0 > -23) {
           return (ResourceArchive) null;
         }
-        return IterableNodeHashTable.a(true, false, false, (byte) -65, 1, param1);
+        return IterableNodeHashTable.openIndexedResourceArchive(true, false, false, (byte) -65, 1, param1);
     }
 
     final void append(byte param0, int param1) {

@@ -5,7 +5,7 @@ final class BlendFactorAndModelDecodeSupport {
     static String[] field_b;
     static float[] field_a;
 
-    final static InstructionsCaptionAndCounter[] a(boolean param0, CipherPacketBuffer param1) {
+    final static InstructionsCaptionAndCounter[] decodePackedMeshParts(boolean param0, CipherPacketBuffer param1) {
         String stackIn_18_2 = null;
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -16,7 +16,7 @@ final class BlendFactorAndModelDecodeSupport {
           int var3 = param1.readBits((byte) -77, 12);
           InstructionsCaptionAndCounter[] var4 = new InstructionsCaptionAndCounter[var3];
           for (int var5 = 0; var3 > var5; var5++) {
-            if (!GuestPlayConfirmationForm.a(101, param1)) {
+            if (!GuestPlayConfirmationForm.readBitFlag(101, param1)) {
               int var6 = param1.readBits((byte) 83, TaggedUiOptionAndLogoState.countSignificantBits(112, var5 - 1));
               var4[var5] = var4[var6];
             } else {
@@ -62,7 +62,7 @@ final class BlendFactorAndModelDecodeSupport {
         throw new IllegalStateException();
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, boolean param3) {
+    final static String getUnsavedResultsDiscardPrompt(boolean param0, boolean param1, boolean param2, boolean param3) {
         int var4 = 0;
         if (param0) {
           var4 += 4;

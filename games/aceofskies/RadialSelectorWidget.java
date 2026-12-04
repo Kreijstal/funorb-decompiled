@@ -57,10 +57,10 @@ final class RadialSelectorWidget extends InteractiveWidget {
           return;
         }
         SystemTaskService var2 = (SystemTaskService) null;
-        RadialSelectorWidget.a((SystemTaskService) null, (byte) 13);
+        RadialSelectorWidget.isPlatformFullscreenAvailable((SystemTaskService) null, (byte) 13);
     }
 
-    final static byte[] a(File param0, int param1, boolean param2) {
+    final static byte[] readFileBytes(File param0, int param1, boolean param2) {
         try {
           String stackIn_9_2 = null;
           Throwable decompiledCaughtException = null;
@@ -68,11 +68,11 @@ final class RadialSelectorWidget extends InteractiveWidget {
             try {
               if (param2) {
                 SystemTaskService var4 = (SystemTaskService) null;
-                RadialSelectorWidget.a((SystemTaskService) null, (byte) -127);
+                RadialSelectorWidget.isPlatformFullscreenAvailable((SystemTaskService) null, (byte) -127);
               }
               byte[] var5 = new byte[param1];
               byte[] var3 = var5;
-              IntKeyLookup.a((byte) -106, param1, param0, var5);
+              IntKeyLookup.readFileIntoBuffer((byte) -106, param1, param0, var5);
               byte[] stackIn_3_0 = var5;
               return stackIn_3_0;
             } catch (java.io.IOException decompiledCaughtParameter0) {
@@ -100,7 +100,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean isOfflineEntrySelected(boolean param0) {
         if (!param0) {
           RadialSelectorWidget.clearRadialSelectorSharedReference(95);
           return QuickChatParameterTypes.field_b;
@@ -112,7 +112,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         throw new Error();
     }
 
-    final static boolean a(SystemTaskService param0, byte param1) {
+    final static boolean isPlatformFullscreenAvailable(SystemTaskService param0, byte param1) {
         String stackIn_8_2 = null;
         try {
           if (param1 == 75) {

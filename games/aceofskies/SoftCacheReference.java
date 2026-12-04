@@ -21,10 +21,10 @@ final class SoftCacheReference extends CacheReference {
         brassButtonSprites = null;
     }
 
-    final static void a(int param0, int param1, byte param2) {
+    final static void setMenuCenter(int param0, int param1, byte param2) {
         TooltipCenterXState.field_a = param1;
         if (param2 < 22) {
-          SoftCacheReference.a(127, -101, (byte) 75);
+          SoftCacheReference.setMenuCenter(127, -101, (byte) 75);
           Aircraft.field_o = param0;
           return;
         }
@@ -33,7 +33,7 @@ final class SoftCacheReference extends CacheReference {
 
     final Object getCachedValue(byte param0) {
         if (param0 != 74) {
-          SoftCacheReference.a(69, -77, (byte) 76);
+          SoftCacheReference.setMenuCenter(69, -77, (byte) 76);
           return this.field_r.get();
         }
         return this.field_r.get();
@@ -48,7 +48,7 @@ final class SoftCacheReference extends CacheReference {
         }
     }
 
-    final static void c(byte param0) {
+    final static void pollFullscreenDialogInput(byte param0) {
         int var2 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (!RenderStateStack.hasActiveWindow((byte) 102)) {
@@ -64,7 +64,7 @@ final class SoftCacheReference extends CacheReference {
           if (param0 < 120) {
             return;
           }
-          while (NameSuggestionsPanel.a((byte) -127)) {
+          while (NameSuggestionsPanel.pollKeyboardEvent((byte) -127)) {
             HardwareCubeTextureProvider.field_e.processKeyInput(108, AccountServiceResult.field_e, OpenGlAnimatedTextureProgramEffect.lastKeyCode);
           }
           return;

@@ -6,31 +6,31 @@ final class LegacyOpenGlTexture1D extends FixedFunctionOpenGlTexture {
     static AircraftDefinition field_k;
     static int field_m;
 
-    final static LoginIdentifierInput e(int param0) {
-        String var1 = BufferElementType.a(4);
+    final static LoginIdentifierInput createActiveLoginLookupValue(int param0) {
+        String var1 = BufferElementType.getCurrentLoginIdentifier(4);
         if (var1 != null &&
           var1.indexOf('@') >= 0) {
           var1 = "";
         }
         if (param0 > 120) {
-          return new LoginIdentifierInput(BufferElementType.a(4), FlightSession.d(-98));
+          return new LoginIdentifierInput(BufferElementType.getCurrentLoginIdentifier(4), FlightSession.isDefaultLoginMode(-98));
         }
         field_k = (AircraftDefinition) null;
-        return new LoginIdentifierInput(BufferElementType.a(4), FlightSession.d(-98));
+        return new LoginIdentifierInput(BufferElementType.getCurrentLoginIdentifier(4), FlightSession.isDefaultLoginMode(-98));
     }
 
-    final void b(boolean param0, boolean param1) {
+    final void setHorizontalWrap(boolean param0, boolean param1) {
         this.field_j.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) (this), 1);
         if (!param0) {
           jaggl.OpenGL.glTexParameteri(this.field_f, 10242, param1 ? 10497 : 33071);
           return;
         }
         PacketBuffer var4 = (PacketBuffer) null;
-        LegacyOpenGlTexture1D.a(2, (PacketBuffer) null);
+        LegacyOpenGlTexture1D.readPackedScoreRow(2, (PacketBuffer) null);
         jaggl.OpenGL.glTexParameteri(this.field_f, 10242, param1 ? 10497 : 33071);
     }
 
-    final static String a(int param0, CharSequence param1) {
+    final static String formatCanonicalDisplayName(int param0, CharSequence param1) {
         String stackIn_9_2 = null;
         try {
           String var2 = BufferedSocket.decodeBase37DisplayName(AceOfSkies.encodeBase37AccountName(param1, -44), 28304);
@@ -39,7 +39,7 @@ final class LegacyOpenGlTexture1D extends FixedFunctionOpenGlTexture {
           }
           if (param0 != 0) {
             PacketBuffer var3 = (PacketBuffer) null;
-            LegacyOpenGlTexture1D.a(25, (PacketBuffer) null);
+            LegacyOpenGlTexture1D.readPackedScoreRow(25, (PacketBuffer) null);
           }
           String stackIn_5_0 = var2;
           return stackIn_5_0;
@@ -86,14 +86,14 @@ final class LegacyOpenGlTexture1D extends FixedFunctionOpenGlTexture {
         }
     }
 
-    final static void a(int param0, PacketBuffer param1) {
+    final static void readPackedScoreRow(int param0, PacketBuffer param1) {
         try {
           AccountResultAndClientResetState.field_a = param1.readUnsignedShort((byte) 0) << 5;
           int var2_int = param1.readUnsignedByte(113);
           BoundedRandomAccessFile.field_c = 1835008 & var2_int << 18;
           if (param0 != 965924047) {
             PacketBuffer var3 = (PacketBuffer) null;
-            LegacyOpenGlTexture1D.a(-45, (PacketBuffer) null);
+            LegacyOpenGlTexture1D.readPackedScoreRow(-45, (PacketBuffer) null);
           }
           AccountResultAndClientResetState.field_a = AccountResultAndClientResetState.field_a + (var2_int >> 3);
           BoundedRandomAccessFile.field_c = BoundedRandomAccessFile.field_c + (param1.readUnsignedShort((byte) 0) << 2);

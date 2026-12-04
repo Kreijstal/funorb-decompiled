@@ -4,7 +4,7 @@
 final class RendererSelectionState {
     static GraphicsRenderer field_a;
 
-    final static void a(DualLinkNode param0, int param1, DualLinkNode param2) {
+    final static void insertNodeAfter(DualLinkNode param0, int param1, DualLinkNode param2) {
         if (null != param0.previousSecondaryNode) {
           param0.unlinkSecondaryNode(param1 + 30453);
         }

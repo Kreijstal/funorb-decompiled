@@ -85,7 +85,7 @@ abstract class ClientConnectionAndThemeState {
           while (true) {
             if (stackIn_19_0 < 0) {
               IntKeyLookup.incomingPacket.position = 0;
-              if (!RasterStateSnapshot.a(1, true)) {
+              if (!RasterStateSnapshot.pollIncomingBytes(1, true)) {
                 return false;
               }
               AffineTransform3D.field_g = IntKeyLookup.incomingPacket.readCipheredOpcode((byte) -53);

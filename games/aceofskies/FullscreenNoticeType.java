@@ -8,14 +8,14 @@ final class FullscreenNoticeType {
         throw new IllegalStateException();
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isFullscreenActive(byte param0) {
         if (param0 >= -28) {
           return false;
         }
         return null != CheckboxPainter.field_a ? true : OpenGlRendererNativeHeap.field_e;
     }
 
-    final static GraphicsRenderer a(java.awt.Canvas param0, byte param1, int param2, TextureProvider param3) {
+    final static GraphicsRenderer createLegacyOpenGlRenderer(java.awt.Canvas param0, byte param1, int param2, TextureProvider param3) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         try {

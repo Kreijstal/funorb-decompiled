@@ -8,7 +8,7 @@ abstract class PeerReference extends java.lang.ref.WeakReference {
     private long peer;
     jaclib.peer.PeerReference a;
 
-    final long a(int param0) {
+    final long releaseNativePeer(int param0) {
         long var2 = 0L;
         if (this.peer == 0L) {
           var2 = 0L;
@@ -26,7 +26,7 @@ abstract class PeerReference extends java.lang.ref.WeakReference {
     }
 
     final void setPeer(long param0) {
-        this.a(-120);
+        this.releaseNativePeer(-120);
         this.peer = param0;
     }
 

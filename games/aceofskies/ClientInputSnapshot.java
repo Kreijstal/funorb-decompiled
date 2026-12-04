@@ -33,9 +33,9 @@ final class ClientInputSnapshot {
         field_c = null;
     }
 
-    final static int b(int param0) {
+    final static int getKeyboardIdleTicks(int param0) {
         if (param0 != 0) {
-          ClientInputSnapshot.b(-21);
+          ClientInputSnapshot.getKeyboardIdleTicks(-21);
           return CacheReference.field_n;
         }
         return CacheReference.field_n;

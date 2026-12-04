@@ -15,11 +15,11 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
     private jagdx.IDirect3DVertexShader field_i;
     private jagdx.IDirect3DVertexShader field_p;
 
-    private final void c(byte param0) {
+    private final void selectUnderwaterVertexShader(byte param0) {
         jagdx.IDirect3DVertexShader var2 = null;
         int var3 = 86 / ((-73 - param0) / 32);
         jagdx.IDirect3DDevice var4 = this.field_j.field_Rc;
-        int var5 = this.field_b.n((byte) -104);
+        int var5 = this.field_b.getWaterShaderPlaneDistance((byte) -104);
         AffineTransform3D var6 = this.field_b.getViewTransform(-11198);
         if (!this.field_q) {
           var2 = var5 == 2147483647 ? this.field_g : this.field_p;
@@ -29,7 +29,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         if (this.field_f != var2) {
           this.field_f = var2;
           this.field_j.bindVertexShader(var2, 5243);
-          this.f(-48);
+          this.uploadUnderwaterLightingConstants(-48);
           this.updateEffectProjection(404277666);
           this.updateEffectTextureTransform(18580);
           this.updateEffectModelView((byte) -25);
@@ -71,8 +71,8 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           float var5 = (float)var3 - 0.125f * (float)(-var4 + var3);
           float var6 = (float)var3 - 0.25f * (float)(var3 - var4);
           var2.setVertexShaderConstantVector(10, var6, 1.0f / (-var6 + var5), var5, 1.0f / (-var5 + (float)var3));
-          var2.setVertexShaderConstantVector(11, 1.0f / (float)this.field_b.j((byte) 5), (float)this.field_b.H(param0 + 73) / 255.0f, this.field_b.field_y, 1.0f / (-this.field_b.field_Xb + this.field_b.field_y));
-          this.field_b.setTextureFactorColor((byte) -74, this.field_b.q(0));
+          var2.setVertexShaderConstantVector(11, 1.0f / (float)this.field_b.getWaterShaderDepthScale((byte) 5), (float)this.field_b.getWaterShaderIntensity(param0 + 73) / 255.0f, this.field_b.field_y, 1.0f / (-this.field_b.field_Xb + this.field_b.field_y));
+          this.field_b.setTextureFactorColor((byte) -74, this.field_b.getWaterTextureConstantColor(0));
         }
         if (param0 == 10) {
           return;
@@ -136,7 +136,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           this.field_b.setTextureColorArgument(true, 2, true, CipherPacketBuffer.field_p, false);
           this.field_b.setTextureAlphaSource(ArchiveNetworkClient.field_i, 0, 0);
           this.field_b.setActiveTextureStage(0, (byte) 45);
-          this.c((byte) -111);
+          this.selectUnderwaterVertexShader((byte) -111);
           return;
         }
         this.field_q = true;
@@ -147,7 +147,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         this.field_b.setTextureColorArgument(true, 2, true, CipherPacketBuffer.field_p, false);
         this.field_b.setTextureAlphaSource(ArchiveNetworkClient.field_i, 0, 0);
         this.field_b.setActiveTextureStage(0, (byte) 45);
-        this.c((byte) -111);
+        this.selectUnderwaterVertexShader((byte) -111);
     }
 
     final void bindEffectTexture(int param0, int param1, HardwareTexture param2) {
@@ -242,7 +242,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         this.field_h = false;
     }
 
-    private final void f(int param0) {
+    private final void uploadUnderwaterLightingConstants(int param0) {
         if (this.field_f != null &&
           this.field_q) {
           AffineTransform3D var4 = this.field_b.getHardwareTextureTransform(false);

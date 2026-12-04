@@ -83,7 +83,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         try {
           this.field_s = param1;
           param1.setChannelGain((byte) -124, param2, -1);
-          param1.a(param0, -107);
+          param1.setMidiTempoScale(param0, -107);
           if (param3 != 30121) {
             MidiPcmStream var6 = (MidiPcmStream) null;
             this.attachSynthesizers((MidiPcmStream) null, 88, (MidiPcmStream) null);

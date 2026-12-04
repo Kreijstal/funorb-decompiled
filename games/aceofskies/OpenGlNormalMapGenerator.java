@@ -47,7 +47,7 @@ final class OpenGlNormalMapGenerator {
               jaggl.OpenGL.glTexCoord3f(0.0f, 1.0f, var10);
               jaggl.OpenGL.glVertex2f(0.0f, 1.0f);
               jaggl.OpenGL.glEnd();
-              param1.a(0, 0, -105, param1.field_m, param1.field_l, var9, 0, 0);
+              param1.copyFramebufferRegionIntoTextureSlice(0, 0, -105, param1.field_m, param1.field_l, var9, 0, 0);
             }
             jaggl.OpenGL.glUseProgramObjectARB(0L);
             jaggl.OpenGL.glPopAttrib();
@@ -96,7 +96,7 @@ final class OpenGlNormalMapGenerator {
         OpenGlRendererShader var3 = CommonUiAssetLoader.compileOpenGlShader("uniform float rcpRelief;\nuniform vec2 sampleSize;\nuniform sampler3D heightMap;\nvoid main() {\nfloat dx = texture3D(heightMap, vec3(-sampleSize.x, 0.0, 0.0)+gl_TexCoord[0].xyz).r - texture3D(heightMap, vec3(sampleSize.x, 0.0, 0.0)+gl_TexCoord[0].xyz).r;\nfloat dy = texture3D(heightMap, vec3(0.0, -sampleSize.y, 0.0)+gl_TexCoord[0].xyz).r - texture3D(heightMap, vec3(0.0, sampleSize.y, 0.0)+gl_TexCoord[0].xyz).r;\ngl_FragColor = vec4(0.5+normalize(vec3(dx, dy, rcpRelief))*0.5, texture3D(heightMap, gl_TexCoord[0].xyz).r);\n}\n", 35632, true, this.field_c);
         OpenGlRendererShader var2 = var3;
         if (var2 != null) {
-          this.field_b = ImageProducerCanvasImageBuffer.a(this.field_c, new OpenGlRendererShader[]{var3}, (byte) -122);
+          this.field_b = ImageProducerCanvasImageBuffer.linkOpenGlShaderProgram(this.field_c, new OpenGlRendererShader[]{var3}, (byte) -122);
           return this.field_b != null ? true : false;
         }
         return this.field_b != null ? true : false;
@@ -113,7 +113,7 @@ final class OpenGlNormalMapGenerator {
           }
           if (param3 instanceof byte[]) {
             byte[] var4 = (byte[]) (param3);
-            byte[] stackIn_8_0 = Bullet.a(var4, param2, (byte) 20, param1);
+            byte[] stackIn_8_0 = Bullet.copyByteRange(var4, param2, (byte) 20, param1);
             return stackIn_8_0;
           }
           if (!(param3 instanceof ByteStorage)) {
@@ -136,7 +136,7 @@ final class OpenGlNormalMapGenerator {
         }
     }
 
-    final static boolean a(ContactListEntry param0, int param1, ContactListEntry param2) {
+    final static boolean contactSortsAfter(ContactListEntry param0, int param1, ContactListEntry param2) {
         String stackIn_19_2 = null;
         String stackIn_22_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;

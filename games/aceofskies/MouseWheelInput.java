@@ -8,7 +8,7 @@ abstract class MouseWheelInput {
     static float[] field_a;
     static SoftwareViewportPanel field_d;
 
-    final static Sprite[] a(byte param0, ResourceArchive param1, String param2, String param3) {
+    final static Sprite[] loadRgbSpriteFramesByName(byte param0, ResourceArchive param1, String param2, String param3) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         String stackIn_13_2 = null;
@@ -18,7 +18,7 @@ abstract class MouseWheelInput {
           }
           int var4_int = param1.getGroupIdByName(param2, param0 ^ 3);
           int var5 = param1.getFileIdByName(-101, var4_int, param3);
-          Sprite[] stackIn_3_0 = SocketArchiveNetworkClient.a(1, param1, var4_int, var5);
+          Sprite[] stackIn_3_0 = SocketArchiveNetworkClient.loadRgbSpriteFramesById(1, param1, var4_int, var5);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

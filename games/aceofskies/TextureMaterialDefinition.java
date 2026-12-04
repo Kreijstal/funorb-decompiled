@@ -30,14 +30,14 @@ final class TextureMaterialDefinition {
         }
     }
 
-    final static boolean a(int param0, Vector2 param1, double param2, Vector2 param3) {
+    final static boolean arePointsCloserThan(int param0, Vector2 param1, double param2, Vector2 param3) {
         String stackIn_9_2 = null;
         String stackIn_12_2 = null;
         try {
           if (param0 < 59) {
             upgradeSounds = (PcmSample[]) null;
           }
-          boolean stackIn_5_0 = !(!(param2 * param2 > IterableNodeHashTable.a(param3, false, param1)));
+          boolean stackIn_5_0 = !(!(param2 * param2 > IterableNodeHashTable.distanceSquaredBetweenPoints(param3, false, param1)));
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

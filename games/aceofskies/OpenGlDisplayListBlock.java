@@ -29,7 +29,7 @@ final class OpenGlDisplayListBlock {
         return (param2 & 2048) != 0 ? true : false;
     }
 
-    final static void a(boolean param0, int param1) {
+    final static void drawAccountOverlayLayers(boolean param0, int param1) {
         if (param1 != -32106) {
           return;
         }
@@ -39,11 +39,11 @@ final class OpenGlDisplayListBlock {
     public static void clearDisplayListSharedReference(boolean param0) {
         field_d = null;
         if (!param0) {
-          OpenGlDisplayListBlock.a(false, 22);
+          OpenGlDisplayListBlock.drawAccountOverlayLayers(false, 22);
         }
     }
 
-    final static void c(boolean param0) {
+    final static void registerInitialMenuScreen(boolean param0) {
         MonotonicClientClock.field_a = param0 ? true : false;
         GraphicsMemoryHeap.registerMenuLayout(34, new int[]{0, 19, 3, 22, 2, 14, 11}, 220, 210, 0, 430, (byte) -67);
         GlyphMask.menuScreens[0] = new MenuScreen(0);

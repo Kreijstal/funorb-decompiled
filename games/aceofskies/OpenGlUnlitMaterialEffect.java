@@ -11,7 +11,7 @@ final class OpenGlUnlitMaterialEffect extends OpenGlMaterialEffect {
         String stackIn_7_2 = null;
         try {
           if (param1 != 4) {
-            OpenGlUnlitMaterialEffect.b(49);
+            OpenGlUnlitMaterialEffect.checkGameConnectionStateGuard(49);
           }
           int stackIn_3_0 = OpenGlIndexBuffer.parseIntInRadix(param2, true, -127, param0);
           return stackIn_3_0;
@@ -29,15 +29,15 @@ final class OpenGlUnlitMaterialEffect extends OpenGlMaterialEffect {
         }
     }
 
-    final static void b(int param0) {
+    final static void checkGameConnectionStateGuard(int param0) {
         if (param0 != 34066) {
-          OpenGlUnlitMaterialEffect.b(-127);
+          OpenGlUnlitMaterialEffect.checkGameConnectionStateGuard(-127);
         }
     }
 
     final static int nextRandomIntInRange(int param0, int param1, byte param2) {
         int var3 = 83 % ((param2 - 18) / 54);
-        return GameKeyHandler.a(-1, OpenGlFoamWaterReflectionEffect.gameRandom, -param0 + param1) + param0;
+        return GameKeyHandler.nextBoundedRandomInt(-1, OpenGlFoamWaterReflectionEffect.gameRandom, -param0 + param1) + param0;
     }
 
     final boolean isEffectSupported(byte param0) {

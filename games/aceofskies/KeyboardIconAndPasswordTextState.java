@@ -19,7 +19,7 @@ final class KeyboardIconAndPasswordTextState {
         keySpriteData = null;
     }
 
-    final static void b(int param0) {
+    final static void drawSessionOverlayRows(int param0) {
         int stackIn_21_0 = 0;
         int stackIn_24_0 = 0;
         String stackIn_30_0 = null;
@@ -86,7 +86,7 @@ final class KeyboardIconAndPasswordTextState {
             boolean stackIn_42_0 = true;
             String stackIn_42_1 = var6;
             boolean stackIn_43_2 = !(0 > var4);
-            int var7Lifetime1 = IntrusiveDeque.a(stackIn_42_0, stackIn_42_1, stackIn_43_2);
+            int var7Lifetime1 = IntrusiveDeque.measureOverlayText(stackIn_42_0, stackIn_42_1, stackIn_43_2);
             int var8Lifetime1 = -(var7Lifetime1 >> 1) + TooltipCenterXState.field_a;
             if (var4 >= 0) {
               var1_int = var1_int + TextLayout.field_a;
@@ -120,7 +120,7 @@ final class KeyboardIconAndPasswordTextState {
         }
     }
 
-    final static void a(int param0, byte param1, int param2) {
+    final static void drawStartupLogoAnimation(int param0, byte param1, int param2) {
         int var7Lifetime1;
         int var7Lifetime10;
         int var7Lifetime2Lifetime2;
@@ -140,17 +140,17 @@ final class KeyboardIconAndPasswordTextState {
         ProxySocketConnector.bindSpriteAsRasterTarget(AccountRegistrationPanel.field_v, -14492);
         TriangleRasterViewport.syncViewportFromRasterClip();
         SoftwareRasterizer.clearFramebuffer();
-        OpenGlFramebuffer.e((byte) -124);
+        OpenGlFramebuffer.drawStartupLogoMeshes((byte) -124);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.framebufferHeight, 0, -var5 + 256);
-          FramedTextFieldPainter.c(2765);
+          FramedTextFieldPainter.popSoftwareRasterState(2765);
           if (SoftwareRendererThreadContext.field_c < 150) {
             AccountRegistrationPanel.field_v.drawHalfSize(var3, var4);
           } else {
             HighscoreNameEntry.field_d.drawWithOpacity(var3 + 15, var4 + 10, var5);
           }
           if (param1 != -4) {
-            KeyboardIconAndPasswordTextState.b(109);
+            KeyboardIconAndPasswordTextState.drawSessionOverlayRows(109);
           }
           int var6 = SoftwareRendererThreadContext.field_c - 125;
           if (0 < var6) {
@@ -185,11 +185,11 @@ final class KeyboardIconAndPasswordTextState {
           }
           return;
         }
-        FramedTextFieldPainter.c(2765);
+        FramedTextFieldPainter.popSoftwareRasterState(2765);
         if (SoftwareRendererThreadContext.field_c >= 150) {
           HighscoreNameEntry.field_d.drawWithOpacity(var3 + 15, var4 + 10, var5);
           if (param1 != -4) {
-            KeyboardIconAndPasswordTextState.b(109);
+            KeyboardIconAndPasswordTextState.drawSessionOverlayRows(109);
           }
           int var6Lifetime1 = SoftwareRendererThreadContext.field_c - 125;
           if (0 < var6Lifetime1 &&
@@ -249,7 +249,7 @@ final class KeyboardIconAndPasswordTextState {
           }
           return;
         }
-        KeyboardIconAndPasswordTextState.b(109);
+        KeyboardIconAndPasswordTextState.drawSessionOverlayRows(109);
         int var6Lifetime3 = SoftwareRendererThreadContext.field_c - 125;
         if (0 >= var6Lifetime3) {
           var6Lifetime3 = -140 + SoftwareRendererThreadContext.field_c;

@@ -31,13 +31,13 @@ final class IntrusiveNodeHashTable {
         }
         if (obfuscationGuard != 106) {
           String var7 = (String) null;
-          IntrusiveNodeHashTable.a((String) null, 95);
+          IntrusiveNodeHashTable.reverseText((String) null, 95);
         }
         this.lookupCursor = null;
         return null;
     }
 
-    final static String a(String param0, int param1) {
+    final static String reverseText(String param0, int param1) {
         String stackIn_9_2 = null;
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {

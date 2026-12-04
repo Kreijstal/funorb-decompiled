@@ -22,7 +22,7 @@ final class FramePresentationException extends Exception {
         field_c = null;
     }
 
-    final static void a(boolean param0) {
+    final static void initializeLogoRasterization(boolean param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           TriangleRasterViewport.syncViewportFromRasterClip();

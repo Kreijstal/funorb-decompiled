@@ -36,14 +36,14 @@ final class ContactUpdatesAndLoginState {
             if (var3_int) {
               var1.readNullTerminatedText(-17883);
             }
-            ContactListEntry var5 = CachedArchiveProvider.a(var4_ref_String, 17680);
+            ContactListEntry var5 = CachedArchiveProvider.findSocialContactByName(var4_ref_String, 17680);
             String var6 = var1.readNullTerminatedText(-17883);
             String var7 = RendererContextState.normalizePlayerName(125, (CharSequence) ((Object) var4_ref_String));
             if (var7 == null) {
               var7 = var4_ref_String;
             }
             if (null == var5) {
-              var5 = CachedArchiveProvider.a(var6, 17680);
+              var5 = CachedArchiveProvider.findSocialContactByName(var6, 17680);
               if (null != var5) {
                 HardwareRendererNativeHeap.field_g.put(var5, (long)var7.hashCode(), (byte) 56);
               }
@@ -73,7 +73,7 @@ final class ContactUpdatesAndLoginState {
               return;
             }
             if (var2 != 4) {
-              ClientErrorAndReconnectState.a("F1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
+              ClientErrorAndReconnectState.reportClientException("F1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
               ClientTimingAndSocketCleanupState.closeGameSocket(true);
               return;
             }
@@ -81,7 +81,7 @@ final class ContactUpdatesAndLoginState {
             Object var3 = var1.readNullTerminatedText(-17883);
             MaskedPasswordFieldPainter.field_s = ((String) (var3)).intern();
             int var4 = var1.readUnsignedByte(-46);
-            RidgedNoiseVolume.a(var4, 2);
+            RidgedNoiseVolume.applyPackedChatFilters(var4, 2);
             return;
           }
           if (null == RasterBuffer.field_a) {
@@ -94,9 +94,9 @@ final class ContactUpdatesAndLoginState {
           }
           String var4_ref_StringLifetime1 = var1.readNullTerminatedText(-17883);
           String var5_ref = var1.readNullTerminatedText(-17883);
-          ContactListEntry var6_ref = CommonUiAssetLoader.a(var4_ref_StringLifetime1, (byte) 61);
+          ContactListEntry var6_ref = CommonUiAssetLoader.findIgnoredContactByName(var4_ref_StringLifetime1, (byte) 61);
           if (null == var6_ref) {
-            var6_ref = CommonUiAssetLoader.a(var5_ref, (byte) 61);
+            var6_ref = CommonUiAssetLoader.findIgnoredContactByName(var5_ref, (byte) 61);
             if (var6_ref != null) {
               RasterBuffer.field_a.put(var6_ref, (long)RendererContextState.normalizePlayerName(126, (CharSequence) ((Object) var4_ref_StringLifetime1)).hashCode(), (byte) 56);
             }
@@ -118,7 +118,7 @@ final class ContactUpdatesAndLoginState {
           ContactListEntry var7_ref = (ContactListEntry) (SoundPlayback.field_f.first(268435455));
           scanLoop1: while (true) {
             if (var7_ref != null) {
-              boolean stackOut_56_0 = OpenGlNormalMapGenerator.a(var7_ref, -115, var6_ref);
+              boolean stackOut_56_0 = OpenGlNormalMapGenerator.contactSortsAfter(var7_ref, -115, var6_ref);
               stackIn_67_0 = stackOut_56_0 ? 1 : 0;
               boolean stackIn_57_0 = stackOut_56_0;
               if (var8) {

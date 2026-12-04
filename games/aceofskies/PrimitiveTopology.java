@@ -4,7 +4,7 @@
 final class PrimitiveTopology {
     static int[][] field_a;
 
-    final static int a(int param0, int param1) {
+    final static int getBaseTextureFormat(int param0, int param1) {
         if (param0 == 6407) {
           return 6407;
         }
@@ -52,7 +52,7 @@ final class PrimitiveTopology {
 
     public static void clearTopologySharedData(int param0) {
         if (param0 != -6411) {
-          PrimitiveTopology.a(-120, -128);
+          PrimitiveTopology.getBaseTextureFormat(-120, -128);
           field_a = (int[][]) null;
           return;
         }

@@ -159,10 +159,10 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static java.applet.Applet m(int param0) {
+    final static java.applet.Applet getActiveApplet(int param0) {
         if (param0 < 106) {
           PcmSample var2 = (PcmSample) null;
-          EditableTextField.a((byte) -67, (PcmSample) null);
+          EditableTextField.createSoundPlayback((byte) -67, (PcmSample) null);
           if (CurrentAppletReference.field_a != null) {
             return CurrentAppletReference.field_a;
           }
@@ -226,7 +226,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static SoundPlayback a(byte param0, PcmSample param1) {
+    final static SoundPlayback createSoundPlayback(byte param0, PcmSample param1) {
         String stackIn_8_2 = null;
         try {
           if (param0 == -70) {
@@ -441,7 +441,7 @@ class EditableTextField extends InteractiveWidget {
           return;
         }
         PcmSample var2 = (PcmSample) null;
-        EditableTextField.a((byte) -72, (PcmSample) null);
+        EditableTextField.createSoundPlayback((byte) -72, (PcmSample) null);
         field_x = null;
         field_I = null;
         field_C = null;

@@ -47,7 +47,7 @@ class PacketBuffer extends IntrusiveNode {
             byte[] stackIn_9_0 = var4;
             return stackIn_9_0;
           }
-          byte[] stackIn_7_0 = CachedArchiveProvider.a(var4, (byte) 107);
+          byte[] stackIn_7_0 = CachedArchiveProvider.copyBytes(var4, (byte) 107);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

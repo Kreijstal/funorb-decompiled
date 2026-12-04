@@ -75,11 +75,11 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static boolean a(int param0, CharSequence param1, boolean param2) {
+    final static boolean isValidDisplayName(int param0, CharSequence param1, boolean param2) {
         String stackIn_17_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          if (!PlayerNameValidationNode.a(19069, param1, param2)) {
+          if (!PlayerNameValidationNode.hasValidDisplayNameStructure(19069, param1, param2)) {
             return false;
           }
           int var3_int = 0;
@@ -91,7 +91,7 @@ class InteractiveWidget extends UiWidget {
               field_r = (String) null;
               return true;
             }
-            if (OpenGlVertexBuffer.a(param1.charAt(var3_int), (byte) 117)) {
+            if (OpenGlVertexBuffer.isBasicNameCharacter(param1.charAt(var3_int), (byte) 117)) {
               var3_int++;
               continue;
             }
@@ -116,7 +116,7 @@ class InteractiveWidget extends UiWidget {
         this(param0, ArchiveRequest.field_n.field_c, param1);
     }
 
-    final static boolean b(int param0, int param1, int param2) {
+    final static boolean hasOptionalWidgetFeature(int param0, int param1, int param2) {
         if (param2 != 22547) {
           field_r = (String) null;
           return false;
@@ -126,7 +126,7 @@ class InteractiveWidget extends UiWidget {
 
     final void blur(int param0) {
         if (param0 != 7398) {
-          InteractiveWidget.b(45, -16, 2);
+          InteractiveWidget.hasOptionalWidgetFeature(45, -16, 2);
         }
         if (this.field_t) {
           this.field_t = false;
@@ -153,7 +153,7 @@ class InteractiveWidget extends UiWidget {
           }
           this.field_i = 0;
           if (param5 != 91) {
-            InteractiveWidget.b(36, -2, 6);
+            InteractiveWidget.hasOptionalWidgetFeature(36, -2, 6);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -215,7 +215,7 @@ class InteractiveWidget extends UiWidget {
     public static void clearInteractiveWidgetReference(int param0) {
         field_r = null;
         if (param0 < 82) {
-          InteractiveWidget.b(-79, 25, 3);
+          InteractiveWidget.hasOptionalWidgetFeature(-79, 25, 3);
         }
     }
 

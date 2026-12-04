@@ -9,13 +9,13 @@ final class SmokeParticle extends FlightBody {
     int colourOrBlastRadius;
     int spriteIndex;
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean isValidPlayerName(CharSequence param0, int param1) {
         String stackIn_7_2 = null;
         try {
           if (param1 != 0) {
             field_k = (String) null;
           }
-          boolean stackIn_3_0 = InteractiveWidget.a(-120, param0, false);
+          boolean stackIn_3_0 = InteractiveWidget.isValidDisplayName(-120, param0, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -66,7 +66,7 @@ final class SmokeParticle extends FlightBody {
         }
     }
 
-    final static String a(String param0, int param1, String param2, ResourceArchive param3, int param4) {
+    final static String formatArchiveGroupProgressById(String param0, int param1, String param2, ResourceArchive param3, int param4) {
         String stackIn_11_2 = null;
         String stackIn_14_2 = null;
         String stackIn_17_2 = null;
@@ -106,7 +106,7 @@ final class SmokeParticle extends FlightBody {
         }
     }
 
-    final static void a(byte[] param0, PacketBuffer param1, int param2, java.math.BigInteger param3, int param4, java.math.BigInteger param5, int param6) {
+    final static void writeEncryptedCredentialBlocks(byte[] param0, PacketBuffer param1, int param2, java.math.BigInteger param3, int param4, java.math.BigInteger param5, int param6) {
         String stackIn_25_2 = null;
         String stackIn_28_2 = null;
         String stackIn_31_2 = null;

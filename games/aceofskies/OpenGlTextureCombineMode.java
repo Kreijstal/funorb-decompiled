@@ -10,7 +10,7 @@ final class OpenGlTextureCombineMode {
         throw new IllegalStateException();
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, int param1, ResourceArchive param2, String param3, String param4) {
+    final static CoverageBitmapFont loadBitmapFontByName(ResourceArchive param0, int param1, ResourceArchive param2, String param3, String param4) {
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         String stackIn_13_2 = null;
@@ -21,7 +21,7 @@ final class OpenGlTextureCombineMode {
           }
           int var5_int = param2.getGroupIdByName(param4, 0);
           int var6 = param2.getFileIdByName(-110, var5_int, param3);
-          CoverageBitmapFont stackIn_3_0 = HighscoreQuery.a(121, param0, var6, param2, var5_int);
+          CoverageBitmapFont stackIn_3_0 = HighscoreQuery.loadBitmapFontById(121, param0, var6, param2, var5_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -55,7 +55,7 @@ final class OpenGlTextureCombineMode {
         }
     }
 
-    final static void a(int param0) {
+    final static void refreshDialogAndTooltipState(int param0) {
         if (null != AgeValidator.field_f) {
           AgeValidator.field_f.snapAndPruneDialogs(0);
         }

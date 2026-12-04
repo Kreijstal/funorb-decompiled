@@ -5,12 +5,12 @@ final class OpaqueRidgedNoiseVolume extends RidgedNoiseVolume {
     private byte[] field_w;
     static long field_v;
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] loadNamedInterfaceTextBytes(int param0, String param1) {
         String stackIn_7_2 = null;
         try {
           if (param0 != 4688) {
             String var3 = (String) null;
-            OpaqueRidgedNoiseVolume.a(-91, (String) null);
+            OpaqueRidgedNoiseVolume.loadNamedInterfaceTextBytes(-91, (String) null);
           }
           byte[] stackIn_3_0 = ClientTimingAndSocketCleanupState.field_f.getFileByName("", (byte) -71, param1);
           return stackIn_3_0;

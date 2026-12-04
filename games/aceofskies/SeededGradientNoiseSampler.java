@@ -85,14 +85,14 @@ final class SeededGradientNoiseSampler extends NoisePlaneSampler {
         field_f = null;
     }
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean containsTextOrReverse(String param0, int param1, String param2) {
         String stackIn_19_2 = null;
         String stackIn_22_2 = null;
         try {
           if (param1 > -123) {
             return true;
           }
-          String var3 = IntrusiveNodeHashTable.a(param0, 0);
+          String var3 = IntrusiveNodeHashTable.reverseText(param0, 0);
           if (param2.indexOf(param0) == -1 &&
             -1 == param2.indexOf(var3)) {
             boolean stackIn_15_0 = (param2.startsWith(param0)) || (param2.startsWith(var3)) || (param2.endsWith(param0)) || (param2.endsWith(var3));

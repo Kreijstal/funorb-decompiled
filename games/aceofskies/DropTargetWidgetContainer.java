@@ -55,7 +55,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static ModelMeshGeometry a(CipherPacketBuffer param0, byte param1) {
+    final static ModelMeshGeometry decodePackedModelGeometry(CipherPacketBuffer param0, byte param1) {
         String stackIn_29_2 = null;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -67,39 +67,39 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             ModelMeshGeometry stackIn_5_0 = (ModelMeshGeometry) null;
             return stackIn_5_0;
           }
-          boolean var3 = (GuestPlayConfirmationForm.a(83, param0));
-          boolean var4 = (GuestPlayConfirmationForm.a(-64, param0));
+          boolean var3 = (GuestPlayConfirmationForm.readBitFlag(83, param0));
+          boolean var4 = (GuestPlayConfirmationForm.readBitFlag(-64, param0));
           ModelMeshGeometry var5 = new ModelMeshGeometry();
           var5.field_r = (short)param0.readBits((byte) 87, 16);
-          var5.field_z = OpenGlBuffer.a(param0, var5.field_z, 0, 16);
-          var5.field_P = OpenGlBuffer.a(param0, var5.field_P, param1 + 14, 16);
-          var5.field_F = OpenGlBuffer.a(param0, var5.field_F, 0, 16);
+          var5.field_z = OpenGlBuffer.readPackedShortArray(param0, var5.field_z, 0, 16);
+          var5.field_P = OpenGlBuffer.readPackedShortArray(param0, var5.field_P, param1 + 14, 16);
+          var5.field_F = OpenGlBuffer.readPackedShortArray(param0, var5.field_F, 0, 16);
           var5.field_K = (short)param0.readBits((byte) 119, 16);
-          var5.field_I = OpenGlBuffer.a(param0, var5.field_I, param1 + 14, 16);
-          var5.field_t = OpenGlBuffer.a(param0, var5.field_t, 0, 16);
-          var5.field_m = OpenGlBuffer.a(param0, var5.field_m, 0, 16);
+          var5.field_I = OpenGlBuffer.readPackedShortArray(param0, var5.field_I, param1 + 14, 16);
+          var5.field_t = OpenGlBuffer.readPackedShortArray(param0, var5.field_t, 0, 16);
+          var5.field_m = OpenGlBuffer.readPackedShortArray(param0, var5.field_m, 0, 16);
           if (var3) {
             var5.field_q = (short)param0.readBits((byte) 83, 16);
-            var5.field_H = OpenGlBuffer.a(param0, var5.field_H, 0, 16);
-            var5.field_L = OpenGlBuffer.a(param0, var5.field_L, 0, 16);
-            var5.field_n = OpenGlBuffer.a(param0, var5.field_n, param1 ^ -14, 16);
-            var5.field_B = OpenGlBuffer.a(param0, var5.field_B, 0, 16);
-            var5.field_g = OpenGlBuffer.a(param0, var5.field_g, param1 + 14, 16);
-            var5.field_D = OpenGlBuffer.a(param0, var5.field_D, 0, 16);
+            var5.field_H = OpenGlBuffer.readPackedShortArray(param0, var5.field_H, 0, 16);
+            var5.field_L = OpenGlBuffer.readPackedShortArray(param0, var5.field_L, 0, 16);
+            var5.field_n = OpenGlBuffer.readPackedShortArray(param0, var5.field_n, param1 ^ -14, 16);
+            var5.field_B = OpenGlBuffer.readPackedShortArray(param0, var5.field_B, 0, 16);
+            var5.field_g = OpenGlBuffer.readPackedShortArray(param0, var5.field_g, param1 + 14, 16);
+            var5.field_D = OpenGlBuffer.readPackedShortArray(param0, var5.field_D, 0, 16);
           }
           if (var4) {
             param0.readBits((byte) 84, 16);
-            var5.field_G = OpenGlBuffer.a(param0, var5.field_G, param1 ^ -14, 16);
-            var5.field_d = OpenGlBuffer.a(param0, var5.field_d, 0, 16);
-            var5.field_y = OpenGlBuffer.a(param0, var5.field_y, 0, 16);
-            var5.field_C = OpenGlBuffer.a(param0, var5.field_C, param1 + 14, 16);
-            var5.field_v = OpenGlBuffer.a(param0, var5.field_v, 0, 16);
+            var5.field_G = OpenGlBuffer.readPackedShortArray(param0, var5.field_G, param1 ^ -14, 16);
+            var5.field_d = OpenGlBuffer.readPackedShortArray(param0, var5.field_d, 0, 16);
+            var5.field_y = OpenGlBuffer.readPackedShortArray(param0, var5.field_y, 0, 16);
+            var5.field_C = OpenGlBuffer.readPackedShortArray(param0, var5.field_C, param1 + 14, 16);
+            var5.field_v = OpenGlBuffer.readPackedShortArray(param0, var5.field_v, 0, 16);
           }
-          if (GuestPlayConfirmationForm.a(122, param0)) {
-            var5.field_u = OpenGlBuffer.a(param0, var5.field_u, param1 + 14, 16);
+          if (GuestPlayConfirmationForm.readBitFlag(122, param0)) {
+            var5.field_u = OpenGlBuffer.readPackedShortArray(param0, var5.field_u, param1 + 14, 16);
           }
-          if (GuestPlayConfirmationForm.a(83, param0)) {
-            var5.field_x = RendererTransform.a(param0, var5.field_x, true, 16);
+          if (GuestPlayConfirmationForm.readBitFlag(83, param0)) {
+            var5.field_x = RendererTransform.readPackedByteArray(param0, var5.field_x, true, 16);
             int var6 = 0;
             for (int var7 = 0; var7 < var5.field_x.length; var7++) {
               if (var6 < (var5.field_x[var7] & 255)) {

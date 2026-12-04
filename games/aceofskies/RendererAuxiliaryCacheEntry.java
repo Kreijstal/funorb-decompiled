@@ -9,7 +9,7 @@ final class RendererAuxiliaryCacheEntry extends IntrusiveNode {
     static BlendFactorAndModelDecodeSupport field_g;
     static String field_i;
 
-    final static TextSubstitutionAndClockState[] a(byte param0, int[] param1) {
+    final static TextSubstitutionAndClockState[] buildRendererCandidateList(byte param0, int[] param1) {
         int stackIn_7_0 = 0;
         String stackIn_19_2 = null;
         int var4Lifetime1;
@@ -25,7 +25,7 @@ final class RendererAuxiliaryCacheEntry extends IntrusiveNode {
           TextSubstitutionAndClockState[] var3 = new TextSubstitutionAndClockState[stackIn_7_0];
           int var4 = 0;
           if (param0 != 122) {
-            RendererAuxiliaryCacheEntry.a((byte) -13, 105, -5, 91, 36);
+            RendererAuxiliaryCacheEntry.computePerlinGradientDotProduct((byte) -13, 105, -5, 91, 36);
           }
           for (var4Lifetime1 = 0; param1.length > var4Lifetime1; var4Lifetime1++) {
             var3[var4Lifetime1] = new TextSubstitutionAndClockState(param1[var4Lifetime1], 2);
@@ -63,7 +63,7 @@ final class RendererAuxiliaryCacheEntry extends IntrusiveNode {
         field_h = null;
     }
 
-    final static int a(byte param0, int param1, int param2, int param3, int param4) {
+    final static int computePerlinGradientDotProduct(byte param0, int param1, int param2, int param3, int param4) {
         int stackIn_7_0 = 0;
         int stackIn_10_1 = 0;
         int stackIn_17_0 = 0;

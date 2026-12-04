@@ -8,7 +8,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     public final String getValidationMessage(boolean param0) {
         if (!param0) {
           String var3 = (String) null;
-          DebouncedFieldValidator.a(-62, -108, (String) null);
+          DebouncedFieldValidator.handleLoginResponseCode(-62, -108, (String) null);
           if (this.hasMissingInput(26921)) {
             return null;
           }
@@ -60,11 +60,11 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         field_b = null;
         if (param0 != -90) {
           String var2 = (String) null;
-          DebouncedFieldValidator.a(0, -79, (String) null);
+          DebouncedFieldValidator.handleLoginResponseCode(0, -79, (String) null);
         }
     }
 
-    final static void a(int param0, int param1, String param2) {
+    final static void handleLoginResponseCode(int param0, int param1, String param2) {
         try {
           int var3_int = 101 % ((65 - param0) / 43);
           IntKeyLookup.field_a = false;
@@ -83,7 +83,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             }
             boolean var4 = true;
             if (10 == param1) {
-              InstructionsAndAccountPromptText.a(10);
+              InstructionsAndAccountPromptText.showDisplayNameForm(10);
               var4 = false;
             }
             if (var4) {

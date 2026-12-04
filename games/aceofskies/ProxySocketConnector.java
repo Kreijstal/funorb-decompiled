@@ -165,7 +165,7 @@ final class ProxySocketConnector extends SocketConnector {
           var13.setSoTimeout(10000);
           OutputStream var6 = var13.getOutputStream();
           if (param0 <= 119) {
-            ProxySocketConnector.a(-79, (byte) 58);
+            ProxySocketConnector.getOrOpenRendererResourceArchive(-79, (byte) 58);
           }
           if (param1 != null) {
             var6.write(("CONNECT " + this.host + ":" + this.port + " HTTP/1.0\n" + param1 + "\n\n").getBytes(java.nio.charset.Charset.forName("ISO-8859-1")));
@@ -241,13 +241,13 @@ final class ProxySocketConnector extends SocketConnector {
         this.proxySelector = java.net.ProxySelector.getDefault();
     }
 
-    final static ResourceArchive a(int param0, byte param1) {
+    final static ResourceArchive getOrOpenRendererResourceArchive(int param0, byte param1) {
         int var2 = -125 % ((34 - param1) / 51);
         if (null != IntegerPayloadNode.field_h) {
           return IntegerPayloadNode.field_h;
         }
         if (param0 != -1) {
-          return IterableNodeHashTable.a(true, false, true, (byte) -65, 1, param0);
+          return IterableNodeHashTable.openIndexedResourceArchive(true, false, true, (byte) -65, 1, param0);
         }
         return IntegerPayloadNode.field_h;
     }

@@ -12,7 +12,7 @@ final class AwtFullscreenController {
         }
         param0.setUndecorated(true);
         param0.enableInputMethods(false);
-        this.a((byte) -105, param0);
+        this.setFullscreenWindow((byte) -105, param0);
         if (param4 == 0) {
           int var6 = this.field_b.getRefreshRate();
           java.awt.DisplayMode[] var7 = this.field_a.getDisplayModes();
@@ -57,10 +57,10 @@ final class AwtFullscreenController {
           }
           this.field_b = null;
         }
-        this.a((byte) -104, (java.awt.Frame) null);
+        this.setFullscreenWindow((byte) -104, (java.awt.Frame) null);
     }
 
-    private final void a(byte param0, java.awt.Frame param1) {
+    private final void setFullscreenWindow(byte param0, java.awt.Frame param1) {
         try {
           int decompiledRegionSelector0 = 0;
           Throwable decompiledCaughtException = null;

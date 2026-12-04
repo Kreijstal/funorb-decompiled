@@ -24,11 +24,11 @@ final class HighscoreQuery extends IntrusiveNode {
         }
     }
 
-    final static CoverageBitmapFont a(int param0, ResourceArchive param1, int param2, ResourceArchive param3, int param4) {
+    final static CoverageBitmapFont loadBitmapFontById(int param0, ResourceArchive param1, int param2, ResourceArchive param3, int param4) {
         String stackIn_8_2 = null;
         String stackIn_11_2 = null;
         try {
-          if (!GuestPlayConfirmationForm.a(param3, (byte) -127, param2, param4)) {
+          if (!GuestPlayConfirmationForm.decodeArchivedSpriteSheet(param3, (byte) -127, param2, param4)) {
             Object stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
@@ -55,7 +55,7 @@ final class HighscoreQuery extends IntrusiveNode {
         }
     }
 
-    final static void a(SoftwareViewportPanel param0, int param1, int param2, int param3) {
+    final static void configureSessionOverlayBackdrop(SoftwareViewportPanel param0, int param1, int param2, int param3) {
         if (param1 != 25345) {
           return;
         }

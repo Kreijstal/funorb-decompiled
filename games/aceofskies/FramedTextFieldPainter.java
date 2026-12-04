@@ -19,7 +19,7 @@ class FramedTextFieldPainter extends DefaultTextWidgetRenderer {
         super(param0, 4, 2, 2, 2, param1, -1, 0, 1, param0.maxAscent, -1, 2147483647, false);
     }
 
-    final static void c(int param0) {
+    final static void popSoftwareRasterState(int param0) {
         if (param0 != 2765) {
           return;
         }
@@ -36,7 +36,7 @@ class FramedTextFieldPainter extends DefaultTextWidgetRenderer {
     public final void paintWidget(boolean param0, int param1, int param2, UiWidget param3, int param4) {
         try {
           if (param0) {
-            BinaryRequestAndTextFieldSupport.a(param3.field_h + param4, (byte) 70, param3.field_p + param2, param3.field_q, param3.field_n);
+            BinaryRequestAndTextFieldSupport.drawBeveledWidgetBorder(param3.field_h + param4, (byte) 70, param3.field_p + param2, param3.field_q, param3.field_n);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {

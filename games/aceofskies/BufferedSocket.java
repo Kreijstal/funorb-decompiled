@@ -153,7 +153,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             Exception var1_ref = (Exception) (Object) decompiledCaughtException;
             String var7 = (String) null;
-            ClientErrorAndReconnectState.a((String) null, (byte) -52, (Throwable) ((Object) var1_ref));
+            ClientErrorAndReconnectState.reportClientException((String) null, (byte) -52, (Throwable) ((Object) var1_ref));
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

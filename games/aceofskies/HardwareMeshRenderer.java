@@ -13,7 +13,7 @@ final class HardwareMeshRenderer extends ClientConnectionAndThemeState {
     static int field_j;
     private IndexBufferBinding field_i;
 
-    final static void a(QueuedGameValueRequest param0, byte param1, int param2) {
+    final static void writeValueQueryRequest(QueuedGameValueRequest param0, byte param1, int param2) {
         try {
           CipherPacketBuffer var3 = LegacyOpenGlCubeTexture.outgoingPacket;
           var3.writeCipheredOpcode(127, param2);
@@ -27,14 +27,14 @@ final class HardwareMeshRenderer extends ClientConnectionAndThemeState {
         }
     }
 
-    final static SoundPlayback a(int param0, int param1, PcmSample param2) {
+    final static SoundPlayback startLoopingSamplePlayback(int param0, int param1, PcmSample param2) {
         String stackIn_8_2 = null;
         try {
           if (param1 != 0) {
             SoundPlayback stackIn_2_0 = (SoundPlayback) null;
             return stackIn_2_0;
           }
-          SoundPlayback var3 = TextHotspotBounds.a(param2, param0, (byte) -44);
+          SoundPlayback var3 = TextHotspotBounds.startSamplePlaybackAtRate(param2, param0, (byte) -44);
           var3.field_g.setLoopCount(-1);
           SoundPlayback stackIn_4_0 = var3;
           return stackIn_4_0;
@@ -52,7 +52,7 @@ final class HardwareMeshRenderer extends ClientConnectionAndThemeState {
         }
     }
 
-    final static String a(int param0, CharSequence param1, boolean param2) {
+    final static String getDisplayNameCharacterError(int param0, CharSequence param1, boolean param2) {
         String stackIn_17_2 = null;
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -69,7 +69,7 @@ final class HardwareMeshRenderer extends ClientConnectionAndThemeState {
             if (param1.length() <= var4) {
               return null;
             }
-            if (OpenGlVertexBuffer.a(param1.charAt(var4), (byte) 118)) {
+            if (OpenGlVertexBuffer.isBasicNameCharacter(param1.charAt(var4), (byte) 118)) {
               var4++;
               continue;
             }
@@ -140,7 +140,7 @@ final class HardwareMeshRenderer extends ClientConnectionAndThemeState {
           }
           if (param0 != 0) {
             CharSequence var3 = (CharSequence) null;
-            HardwareMeshRenderer.a(-108, (CharSequence) null, true);
+            HardwareMeshRenderer.getDisplayNameCharacterError(-108, (CharSequence) null, true);
           }
           if (null != this.field_i) {
             this.field_i.releaseIndexBufferBinding((byte) 29);
@@ -163,7 +163,7 @@ final class HardwareMeshRenderer extends ClientConnectionAndThemeState {
           return;
         }
         CharSequence var3Lifetime1 = (CharSequence) null;
-        HardwareMeshRenderer.a(-108, (CharSequence) null, true);
+        HardwareMeshRenderer.getDisplayNameCharacterError(-108, (CharSequence) null, true);
         if (null != this.field_i) {
           this.field_i.releaseIndexBufferBinding((byte) 29);
         }
@@ -184,25 +184,25 @@ final class HardwareMeshRenderer extends ClientConnectionAndThemeState {
           this.field_g = param1;
           if (param3 ||
             FullscreenFocusNoticeAndAudioState.hasFlag2048(this.field_g, true, this.field_d)) {
-            this.field_c = new VertexBufferBinding(OpenGlRenderbuffer.a((byte) 117, this.field_g, this.field_d));
+            this.field_c = new VertexBufferBinding(OpenGlRenderbuffer.requiresPositionBufferCopy((byte) 117, this.field_g, this.field_d));
           }
           if (param3 ||
             HardwareReflectionCubeMapEffect.hasMaterialFlag2048(this.field_g, this.field_d, (byte) 91)) {
-            this.field_b = new VertexBufferBinding(ReflectionCheckQueueAndPalette.a(22847, this.field_d, this.field_g));
+            this.field_b = new VertexBufferBinding(ReflectionCheckQueueAndPalette.matchesWidgetAndMaterialFlags(22847, this.field_d, this.field_g));
           }
           if (param3 ||
             OpenGlDisplayListBlock.hasVertexLayoutFlag2048(this.field_d, 2, this.field_g)) {
-            this.field_k = new VertexBufferBinding(AlphaWidgetContainer.c(14834, this.field_g, this.field_d));
+            this.field_k = new VertexBufferBinding(AlphaWidgetContainer.requiresNormalBufferCopy(14834, this.field_g, this.field_d));
           }
           if (param3 ||
             ScoreSubmission.hasMaterialAndVertexLayoutFlags(0, this.field_d, this.field_g)) {
-            this.field_f = new VertexBufferBinding(PasswordInstructionsAndReloadLabels.a(17, this.field_g, this.field_d));
+            this.field_f = new VertexBufferBinding(PasswordInstructionsAndReloadLabels.requiresTextureCoordinateBufferCopy(17, this.field_g, this.field_d));
           }
           if (!param3 &&
             !BufferElementType.hasVertexLayoutFlag2048(this.field_d, this.field_g, (byte) 21)) {
             return;
           }
-          this.field_i = new IndexBufferBinding(IterableDualLinkDeque.a(true, this.field_g, this.field_d));
+          this.field_i = new IndexBufferBinding(IterableDualLinkDeque.hasVertexFlag16AndLayoutFlag2048(true, this.field_g, this.field_d));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

@@ -9,7 +9,7 @@ final class OpenGlRendererShader {
     static java.util.zip.CRC32 field_d;
     private OpenGlRenderer field_c;
 
-    final static void b(int param0) {
+    final static void buildStartupLogoGlowSprite(int param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           Sprite var1 = new Sprite(param0, 140);
@@ -17,7 +17,7 @@ final class OpenGlRendererShader {
           TriangleRasterViewport.syncViewportFromRasterClip();
           SoftwareRasterizer.clearFramebuffer();
           SoftwareRendererThreadContext.field_c = 0;
-          OpenGlFramebuffer.e((byte) -128);
+          OpenGlFramebuffer.drawStartupLogoMeshes((byte) -128);
           Sprite var2 = var1.copy();
           for (int var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);
@@ -25,7 +25,7 @@ final class OpenGlRendererShader {
           }
           ProgressMessageDialog.field_W.makeRasterTarget();
           var1.drawHalfSize(0, 0);
-          FramedTextFieldPainter.c(2765);
+          FramedTextFieldPainter.popSoftwareRasterState(2765);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "aq.C(" + param0 + ')');
         }

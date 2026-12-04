@@ -25,7 +25,7 @@ abstract class FixedPointNoiseVolumeGenerator {
         }
         for (int var3Lifetime1 = 0; 255 > var3Lifetime1; var3Lifetime1++) {
           int var4Lifetime1 = 255 - var3Lifetime1;
-          int var5 = GameKeyHandler.a(-1, var7, var4Lifetime1);
+          int var5 = GameKeyHandler.nextBoundedRandomInt(-1, var7, var4Lifetime1);
           int var6 = this.field_d[var5];
           this.field_d[var5] = this.field_d[var4Lifetime1];
           this.field_d[256 + var4Lifetime1] = (short) var6;
@@ -42,7 +42,7 @@ abstract class FixedPointNoiseVolumeGenerator {
             byte[] stackIn_2_0 = (byte[]) null;
             return stackIn_2_0;
           }
-          AccountServiceResult.a(param7, param6, 0, param8, param2, param9, var12, param4, param5, param10, param0, 0, param3);
+          AccountServiceResult.accumulateFractalNoiseVolume(param7, param6, 0, param8, param2, param9, var12, param4, param5, param10, param0, 0, param3);
           byte[] stackIn_4_0 = var12;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -61,13 +61,13 @@ abstract class FixedPointNoiseVolumeGenerator {
 
     abstract void resetVolumeOutput(int param0);
 
-    final static SoundPlayback a(PcmSample param0, int param1, int param2) {
+    final static SoundPlayback playGameSampleAtRate(PcmSample param0, int param1, int param2) {
         String stackIn_7_2 = null;
         try {
           if (param2 != -27227) {
             field_a = (PcmSample) null;
           }
-          SoundPlayback stackIn_3_0 = TextHotspotBounds.a(param0, param1, (byte) -33);
+          SoundPlayback stackIn_3_0 = TextHotspotBounds.startSamplePlaybackAtRate(param0, param1, (byte) -33);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -83,7 +83,7 @@ abstract class FixedPointNoiseVolumeGenerator {
         }
     }
 
-    final static void b(byte param0) {
+    final static void resetLoginFlowState(byte param0) {
         TextureCoordinateGenerationMode.field_a = false;
         if (param0 != -98) {
           NoisePlaneSampler var2 = (NoisePlaneSampler) null;
@@ -168,18 +168,18 @@ abstract class FixedPointNoiseVolumeGenerator {
                 int var27 = this.field_d[var24 + var13];
                 int var28 = this.field_d[var14 + var24];
                 int var25 = this.field_d[var23 + var13];
-                int var29 = RendererAuxiliaryCacheEntry.a((byte) -128, var5, var7, (int) this.field_d[var25 + var11], var6);
-                int var30 = RendererAuxiliaryCacheEntry.a((byte) -125, var20, var7, (int) this.field_d[var12 + var25], var6);
+                int var29 = RendererAuxiliaryCacheEntry.computePerlinGradientDotProduct((byte) -128, var5, var7, (int) this.field_d[var25 + var11], var6);
+                int var30 = RendererAuxiliaryCacheEntry.computePerlinGradientDotProduct((byte) -125, var20, var7, (int) this.field_d[var12 + var25], var6);
                 int var31 = var29 + (var17 * (-var29 + var30) >> 12);
-                int var29Lifetime1 = RendererAuxiliaryCacheEntry.a((byte) -84, var5, var7, (int) this.field_d[var26 + var11], var21);
-                int var30Lifetime1 = RendererAuxiliaryCacheEntry.a((byte) -109, var20, var7, (int) this.field_d[var26 + var12], var21);
+                int var29Lifetime1 = RendererAuxiliaryCacheEntry.computePerlinGradientDotProduct((byte) -84, var5, var7, (int) this.field_d[var26 + var11], var21);
+                int var30Lifetime1 = RendererAuxiliaryCacheEntry.computePerlinGradientDotProduct((byte) -109, var20, var7, (int) this.field_d[var26 + var12], var21);
                 int var32 = ((-var29Lifetime1 + var30Lifetime1) * var17 >> 12) + var29Lifetime1;
                 int var33 = var31 + (var18 * (var32 - var31) >> 12);
-                int var29Lifetime2 = RendererAuxiliaryCacheEntry.a((byte) 78, var5, var22, (int) this.field_d[var27 + var11], var6);
-                int var30Lifetime2 = RendererAuxiliaryCacheEntry.a((byte) -62, var20, var22, (int) this.field_d[var12 + var27], var6);
+                int var29Lifetime2 = RendererAuxiliaryCacheEntry.computePerlinGradientDotProduct((byte) 78, var5, var22, (int) this.field_d[var27 + var11], var6);
+                int var30Lifetime2 = RendererAuxiliaryCacheEntry.computePerlinGradientDotProduct((byte) -62, var20, var22, (int) this.field_d[var12 + var27], var6);
                 int var31Lifetime1 = var29Lifetime2 + ((var30Lifetime2 - var29Lifetime2) * var17 >> 12);
-                int var29Lifetime3 = RendererAuxiliaryCacheEntry.a((byte) 110, var5, var22, (int) this.field_d[var11 + var28], var21);
-                int var30Lifetime3 = RendererAuxiliaryCacheEntry.a((byte) 108, var20, var22, (int) this.field_d[var12 + var28], var21);
+                int var29Lifetime3 = RendererAuxiliaryCacheEntry.computePerlinGradientDotProduct((byte) 110, var5, var22, (int) this.field_d[var11 + var28], var21);
+                int var30Lifetime3 = RendererAuxiliaryCacheEntry.computePerlinGradientDotProduct((byte) 108, var20, var22, (int) this.field_d[var12 + var28], var21);
                 int var32Lifetime1 = ((var30Lifetime3 - var29Lifetime3) * var17 >> 12) + var29Lifetime3;
                 int var34 = var31Lifetime1 + (var18 * (var32Lifetime1 - var31Lifetime1) >> 12);
                 this.accumulateNoiseOctave(var38, var33 + (var19 * (-var33 + var34) >> 12), (byte) 119);

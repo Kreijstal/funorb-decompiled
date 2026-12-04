@@ -21,7 +21,7 @@ abstract class HardwareCubeTextureProvider extends TextureProviderBase {
 
     final static void showLoginDialog(boolean param0, String param1, boolean param2, byte param3) {
         try {
-          FixedPointNoiseVolumeGenerator.b((byte) -98);
+          FixedPointNoiseVolumeGenerator.resetLoginFlowState((byte) -98);
           AgeValidator.field_f.closeAllDialogs((byte) 74);
           OpenGlMaterialEffectManager.field_b = new LoginPanel(ContactUpdatesAndLoginState.field_a, (String) null, TextureCoordinateGenerationMode.field_a, param2, param0);
           ClientException.field_d = new StandardContentDialog(AgeValidator.field_f, OpenGlMaterialEffectManager.field_b);
@@ -88,7 +88,7 @@ abstract class HardwareCubeTextureProvider extends TextureProviderBase {
           }
           OpenGlVertexBufferObject.field_d.setProgress(param2, -111, param3, param0);
           SoftwareRasterizer.clearFramebuffer();
-          OpenGlDisplayListBlock.a(true, -32106);
+          OpenGlDisplayListBlock.drawAccountOverlayLayers(true, -32106);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "hr.B(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }

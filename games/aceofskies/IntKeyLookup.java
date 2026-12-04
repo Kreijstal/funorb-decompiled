@@ -45,7 +45,7 @@ final class IntKeyLookup {
         return (char)var2Lifetime1;
     }
 
-    final static void a(byte param0, int param1, File param2, byte[] param3) throws IOException {
+    final static void readFileIntoBuffer(byte param0, int param1, File param2, byte[] param3) throws IOException {
         try {
           DataInputStream var4 = new DataInputStream((InputStream) ((Object) new BufferedInputStream((InputStream) ((Object) new FileInputStream(param2)))));
           if (param0 > -64) {

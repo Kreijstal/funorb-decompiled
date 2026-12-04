@@ -7,7 +7,7 @@ public abstract class Peer {
     protected jaclib.peer.PeerReference reference;
 
     protected long getPeerAddress() {
-        return this.reference.a(30);
+        return this.reference.releaseNativePeer(30);
     }
 
     private final native static void init(Class param0);

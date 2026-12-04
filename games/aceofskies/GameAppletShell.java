@@ -33,7 +33,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     abstract void renderGame(int obfuscationGuard);
 
-    final synchronized void b(int param0) {
+    final synchronized void replaceAppletCanvas(int param0) {
         Object var2 = null;
         boolean var4 = (AceOfSkies.obfuscationControl);
         try {
@@ -200,7 +200,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final static void a(boolean param0) {
+    final static void readLocalDisplayNamePacket(boolean param0) {
         try {
           if (!param0) {
             field_o = (AccountValidationOutcome) null;
@@ -406,7 +406,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               if (param0 >= -102) {
                 field_l = (AccountServiceResult) null;
               }
-              JavaScriptBridge.callWithoutArguments("loggedout", (byte) -108, EditableTextField.m(107));
+              JavaScriptBridge.callWithoutArguments("loggedout", (byte) -108, EditableTextField.getActiveApplet(107));
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               Throwable var3 = decompiledCaughtException;
@@ -541,7 +541,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       String var4 = var2.substring(6, var3);
-                      if (CancelCaptionAndSpriteAssets.a(10, (CharSequence) ((Object) var4)) &&
+                      if (CancelCaptionAndSpriteAssets.isValidDecimalInteger(10, (CharSequence) ((Object) var4)) &&
                         !(GuestPlayPromptState.parseDecimalInteger((CharSequence) ((Object) var4), (byte) 38) >= 10)) {
                         this.showErrorPage(-111, "wrongjava");
                         decompiledFrameRemainder3 = ((var5));
@@ -599,7 +599,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   }
                 }
                 OpenGlCubeTexture.recordMaximumHeapMegabytes(34069);
-                this.b(-14829);
+                this.replaceAppletCanvas(-14829);
                 ContactListEntry.field_fb = TurbulenceNoiseVolume.createMouseWheelHandler((java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f), true, ArchiveIndex.field_h, GuestPlayPromptState.field_b);
                 this.initializeClient(28060);
                 OpenGlShaderProgram.field_c = OpenGlAnimatedDepthTextureEffect.createNanoFrameTimer(8194);
@@ -632,7 +632,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              ClientErrorAndReconnectState.a((String) null, (byte) -52, (Throwable) (var1));
+              ClientErrorAndReconnectState.reportClientException((String) null, (byte) -52, (Throwable) (var1));
               this.showErrorPage(-107, "crash");
             }
             this.shutdownApplet(true, (byte) 82);
@@ -722,7 +722,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               SoftwareScanlineMask.field_e = param0;
               OpenGlFoamWaterReflectionEffect.field_g = param1;
               CrossfadingMidiPcmStream.field_x = 0;
-              ClientInputSnapshot.field_c = EditableTextField.m(124);
+              ClientInputSnapshot.field_c = EditableTextField.getActiveApplet(124);
               SystemTaskService dupTemp$0 = new SystemTaskService(param6, param3, param2, true);
               AccountValidationOutcome.field_b = dupTemp$0;
               RendererStateSnapshot.field_a = dupTemp$0;
@@ -739,7 +739,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               Throwable var8_ref = decompiledCaughtException;
-              ClientErrorAndReconnectState.a((String) null, (byte) -52, var8_ref);
+              ClientErrorAndReconnectState.reportClientException((String) null, (byte) -52, var8_ref);
               this.showErrorPage(param1 ^ -119, "crash");
             }
             return;

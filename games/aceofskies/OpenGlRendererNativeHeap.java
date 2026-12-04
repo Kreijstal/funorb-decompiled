@@ -10,10 +10,10 @@ final class OpenGlRendererNativeHeap extends GraphicsMemoryHeap {
         if (param0 >= -116) {
           return;
         }
-        this.field_g.a();
+        this.field_g.deallocate();
     }
 
-    final static byte[] a(int param0, String param1) {
+    final static byte[] readNamedGameTextResource(int param0, String param1) {
         String stackIn_7_2 = null;
         try {
           if (param0 < 33) {
@@ -39,9 +39,9 @@ final class OpenGlRendererNativeHeap extends GraphicsMemoryHeap {
         this.field_g = new jaclib.memory.heap.NativeHeap(param0);
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean shouldShowClientLoadingView(boolean param0) {
         if (!param0) {
-          OpenGlRendererNativeHeap.a(false);
+          OpenGlRendererNativeHeap.shouldShowClientLoadingView(false);
           if (SectorCacheStore.field_c < 20) {
             return true;
           }
@@ -51,7 +51,7 @@ final class OpenGlRendererNativeHeap extends GraphicsMemoryHeap {
           if (ArchiveNetworkClient.field_c <= 0) {
             return false;
           }
-          if (!FullscreenTimeoutNoticeState.b(-111)) {
+          if (!FullscreenTimeoutNoticeState.isLoginStartupAllowed(-111)) {
             return true;
           }
           return false;
@@ -65,7 +65,7 @@ final class OpenGlRendererNativeHeap extends GraphicsMemoryHeap {
         if (ArchiveNetworkClient.field_c <= 0) {
           return false;
         }
-        if (!FullscreenTimeoutNoticeState.b(-111)) {
+        if (!FullscreenTimeoutNoticeState.isLoginStartupAllowed(-111)) {
           return true;
         }
         return false;

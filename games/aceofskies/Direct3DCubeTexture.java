@@ -54,10 +54,10 @@ final class Direct3DCubeTexture extends Direct3DTexture implements HardwareCubeT
             int var8 = var11.getRowPitch();
             if (4 * this.field_g != var8) {
               for (int var9 = 0; var9 < this.field_g; var9++) {
-                var10.a(param3[var6], var9 * this.field_g, var9 * var8, this.field_g);
+                var10.putInts(param3[var6], var9 * this.field_g, var9 * var8, this.field_g);
               }
             } else {
-              var10.a(param3[var6], 0, 0, this.field_g * this.field_g);
+              var10.putInts(param3[var6], 0, 0, this.field_g * this.field_g);
             }
             this.field_f.UnlockRect(var6, 0);
           }

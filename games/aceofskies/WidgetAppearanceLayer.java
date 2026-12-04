@@ -261,7 +261,7 @@ final class WidgetAppearanceLayer {
         return this;
     }
 
-    final WidgetAppearanceLayer a(byte param0, boolean param1) {
+    final WidgetAppearanceLayer setDrawBaseLayerFirst(byte param0, boolean param1) {
         this.field_c = param1 ? true : false;
         if (param0 == -50) {
           return this;

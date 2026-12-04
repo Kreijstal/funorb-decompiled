@@ -5,9 +5,9 @@ abstract class GraphicsMemoryHeap extends IntrusiveNode {
     protected GraphicsMemoryHeap() {
     }
 
-    final static boolean a(byte param0, char param1) {
+    final static boolean isAccountNameSeparator(byte param0, char param1) {
         if (param0 != 117) {
-          GraphicsMemoryHeap.a((byte) -61, '￑');
+          GraphicsMemoryHeap.isAccountNameSeparator((byte) -61, '￑');
           if (160 == param1) {
             return true;
           }

@@ -223,7 +223,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             submission.unlink(-127);
             return;
           }
-          ClientErrorAndReconnectState.a("HS1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
+          ClientErrorAndReconnectState.reportClientException("HS1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
           ClientTimingAndSocketCleanupState.closeGameSocket(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -268,10 +268,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     private final void submitLogin(byte param0) {
-        if (PasswordValidator.e(31574) ||
+        if (PasswordValidator.isReconnectLoginMode(31574) ||
           !(this.field_v.field_f.length() <= 0) &&
           !(0 >= this.field_x.field_f.length())) {
-          SavedGameEntry.a(this.field_x.field_f, false, this.field_v.field_f);
+          SavedGameEntry.showLoginDialogWithCredentials(this.field_x.field_f, false, this.field_v.field_f);
         }
         if (param0 > -59) {
           this.submitLogin((byte) -4);
@@ -393,7 +393,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_h = this.field_h + (5 + var7.measureWrappedHeight(this.field_y, this.field_q - 40, var7.maxAscent));
           }
           String var8 = ValidatedTextField.field_J;
-          LoginIdentifierKind var9 = IterableNodeHashTable.readRememberedLoginMethod(17123, EditableTextField.m(125));
+          LoginIdentifierKind var9 = IterableNodeHashTable.readRememberedLoginMethod(17123, EditableTextField.getActiveApplet(125));
           if (ViewportSizingController.field_k == var9) {
             var8 = CurrentAppletReference.field_b;
           } else if (FramePresentationException.field_f == var9) {

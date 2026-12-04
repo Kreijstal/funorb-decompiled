@@ -94,7 +94,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
               int stackIn_38_0 = -1;
               return stackIn_38_0;
             }
-            AgeValidator.a(0, var12, param0);
+            AgeValidator.registerNativeLibraryFile(0, var12, param0);
             int stackIn_40_0 = 100;
             return stackIn_40_0;
           }

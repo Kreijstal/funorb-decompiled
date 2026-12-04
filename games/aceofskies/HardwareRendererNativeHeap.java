@@ -8,7 +8,7 @@ final class HardwareRendererNativeHeap extends GraphicsMemoryHeap {
     static String[] field_f;
     static int[] field_e;
 
-    final static boolean a(boolean param0) {
+    final static boolean isSessionOverlayVisible(boolean param0) {
         if (!param0) {
           return true;
         }
@@ -20,7 +20,7 @@ final class HardwareRendererNativeHeap extends GraphicsMemoryHeap {
     }
 
     final void closeHardwareRendererHeap(int param0) {
-        this.field_h.a();
+        this.field_h.deallocate();
         if (param0 <= 124) {
           HardwareRendererNativeHeap.clearNativeHeapSharedReferences(-62);
         }
@@ -31,7 +31,7 @@ final class HardwareRendererNativeHeap extends GraphicsMemoryHeap {
         field_i = null;
         field_f = null;
         if (param0 != -12085) {
-          HardwareRendererNativeHeap.a(false);
+          HardwareRendererNativeHeap.isSessionOverlayVisible(false);
           field_e = null;
           return;
         }

@@ -17,7 +17,7 @@ final class ClientException extends RuntimeException {
           return;
         }
         int[] var2 = (int[]) null;
-        ClientException.a(-20, (IndexedSprite) null, (int[]) null);
+        ClientException.copyIndexedSpriteWithPalette(-20, (IndexedSprite) null, (int[]) null);
         menuRight = null;
     }
 
@@ -33,7 +33,7 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static IndexedSprite a(int param0, IndexedSprite param1, int[] param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(int param0, IndexedSprite param1, int[] param2) {
         String stackIn_8_2 = null;
         String stackIn_11_2 = null;
         try {

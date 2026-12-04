@@ -20,7 +20,7 @@ final class AccountRequestState {
         return var3;
     }
 
-    final static void a(byte param0) {
+    final static void increaseSoundEffectsVolume(byte param0) {
         if (param0 != -2) {
           loadingMessage = (String) null;
           if (224 <= ScorchSpriteDataState.field_a) {
@@ -43,7 +43,7 @@ final class AccountRequestState {
         String stackIn_7_2 = null;
         try {
           if (param1 != 32) {
-            AccountRequestState.a((byte) 54);
+            AccountRequestState.increaseSoundEffectsVolume((byte) 54);
           }
           AccountServiceResult var3 = new AccountServiceResult(false);
           var3.statusCode = param0;

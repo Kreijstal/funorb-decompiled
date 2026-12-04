@@ -30,13 +30,13 @@ final class SoftwareViewportPanel {
     }
 
     final static void presentCenteredSoftwareViewport(GraphicsRenderer param0, int param1) {
-        RenderStateStack var2 = HardwareVertexLayout.a(param0, true);
-        int var3 = 40 + (BitmapFontMetrics.b(-112) + 40);
+        RenderStateStack var2 = HardwareVertexLayout.getRendererStateSnapshot(param0, true);
+        int var3 = 40 + (BitmapFontMetrics.getSessionOverlayWidth(-112) + 40);
         if (param1 != 1150039905) {
           return;
         }
         try {
-          int var4 = 40 + ArchiveNetworkClient.e(-107);
+          int var4 = 40 + ArchiveNetworkClient.getMenuContentHeight(-107);
           int var5 = DropTargetWidgetContainer.field_u - var3 >> 1;
           int var6 = NetworkArchiveRequest.field_w - var4 >> 1;
           param0.fillRectAlpha(var4, var3, var6, param1 ^ -1150034421, -65281, var5);

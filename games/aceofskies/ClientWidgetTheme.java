@@ -22,7 +22,7 @@ final class ClientWidgetTheme {
     final void fillWidgetRectangleAlpha(int param0, int param1, int param2, int param3, int param4, byte param5, int param6) {
         if (param5 != -54) {
           String var9 = (String) null;
-          this.a((String) null, 110, -89, 29);
+          this.drawSingleLineTooltip((String) null, 110, -89, 29);
         }
         SoftwareRasterizer.fillRectangleAlpha(param3, param1, param0, param6, param2, param4);
     }
@@ -34,7 +34,7 @@ final class ClientWidgetTheme {
         }
     }
 
-    private final void a(String param0, int param1, int param2, int param3) {
+    private final void drawSingleLineTooltip(String param0, int param1, int param2, int param3) {
         String stackIn_12_2 = null;
         try {
           int var5_int = this.field_b.measureTextWidth(param0);
@@ -73,7 +73,7 @@ final class ClientWidgetTheme {
         field_h = null;
     }
 
-    private final void b(int param0, String param1, int param2, int param3) {
+    private final void drawWrappedTooltip(int param0, String param1, int param2, int param3) {
         String stackIn_31_2 = null;
         int var12 = 0;
         int var15 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -167,8 +167,8 @@ final class ClientWidgetTheme {
             var16.pixels[var7_int] = 1077952576;
           }
           var5[4] = (Sprite) ((Object) var18);
-          var4.replaceAppearanceLayer(param1 ^ -63, 4).a((byte) -50, true).setFrameSprites(var5, false);
-          var4.replaceAppearanceLayer(-99, 5).setFrameSprites(LoginPanel.buildThinBeveledFrame(0, 65793, -29003, 0, 0), false).a((byte) -50, true).setTextColor(-1, param1 - 5);
+          var4.replaceAppearanceLayer(param1 ^ -63, 4).setDrawBaseLayerFirst((byte) -50, true).setFrameSprites(var5, false);
+          var4.replaceAppearanceLayer(-99, 5).setFrameSprites(LoginPanel.buildThinBeveledFrame(0, 65793, -29003, 0, 0), false).setDrawBaseLayerFirst((byte) -50, true).setTextColor(-1, param1 - 5);
           this.field_c = (WidgetRenderer) ((Object) var4);
           LayeredWidgetStyle var6 = new LayeredWidgetStyle(var4, true);
           var6.field_e = 0;
@@ -182,7 +182,7 @@ final class ClientWidgetTheme {
           LayeredWidgetStyle var8 = new LayeredWidgetStyle();
           var17.copyStyleTo(var8, 27529);
           var8.replaceAppearanceLayer(param1 - 58, 0).setFrameSprites(SpriteState.buildThinPartialFrame(-80, 10066329, 7829367, 15658734), false).setTextColor(1118481, -2).setTextShadowColor(-1, (byte) -79);
-          var8.replaceAppearanceLayer(-63, 4).a((byte) -50, true).setFrameSprites(var5, false);
+          var8.replaceAppearanceLayer(-63, 4).setDrawBaseLayerFirst((byte) -50, true).setFrameSprites(var5, false);
           this.field_n = (WidgetRenderer) ((Object) var8);
           Sprite[] var9 = new Sprite[9];
           var9[4] = new Sprite(2, 1);
@@ -217,9 +217,9 @@ final class ClientWidgetTheme {
         String stackIn_9_2 = null;
         try {
           if (!this.field_m) {
-            this.a(param1, param0 ^ -10076557, param2, param3);
+            this.drawSingleLineTooltip(param1, param0 ^ -10076557, param2, param3);
           } else {
-            this.b(param3, param1, param2, 27201);
+            this.drawWrappedTooltip(param3, param1, param2, 27201);
           }
           if (param0 != 10066329) {
             this.drawWidgetLine(1, -66, 80, 107, 71, -12);

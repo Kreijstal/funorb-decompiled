@@ -7,11 +7,11 @@ final class AchievementsAndPreviousLabels {
     static String field_c;
     static int field_b;
 
-    final static void a(int param0, byte param1) {
+    final static void resendQueuedAchievementRequests(int param0, byte param1) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param1 > -29) {
-            AchievementsAndPreviousLabels.a(-27, (byte) -64);
+            AchievementsAndPreviousLabels.resendQueuedAchievementRequests(-27, (byte) -64);
           }
           AchievementSubmission var4 = (AchievementSubmission) (OpenGlFoamWaterReflectionEffect.field_j.first(268435455));
           while (var4 != null) {

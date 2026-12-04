@@ -4,7 +4,7 @@
 final class SavedGameListAndBlendState {
     static BlendFactorAndModelDecodeSupport field_a;
 
-    final static void a(SavedGameEntry param0, int param1) {
+    final static void insertAndTrimRecentSessions(SavedGameEntry param0, int param1) {
         String stackIn_25_2 = null;
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -16,17 +16,17 @@ final class SavedGameListAndBlendState {
           }
           for (int var2_intLifetime1 = 0; var2_intLifetime1 < AgeAndCancelLabels.field_a; var2_intLifetime1++) {
             if (param0.field_f == LoginIdentifierAndAudioState.field_b[var2_intLifetime1].field_f) {
-              int dupTemp$3 = LoginIdentifierAndAudioState.field_b[var2_intLifetime1].a(0);
+              int dupTemp$3 = LoginIdentifierAndAudioState.field_b[var2_intLifetime1].getRecentSessionCategory(0);
               GlyphMask.field_c[dupTemp$3] = GlyphMask.field_c[dupTemp$3] + 1;
             }
           }
-          int dupTemp$0 = param0.a(0);
+          int dupTemp$0 = param0.getRecentSessionCategory(0);
           GlyphMask.field_c[dupTemp$0] = GlyphMask.field_c[dupTemp$0] + 1;
           int var2_intLifetime2 = 0;
           for (int var3 = 0; AgeAndCancelLabels.field_a > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
             if (LoginIdentifierAndAudioState.field_b[var3].field_f == param0.field_f) {
-              int var4 = LoginIdentifierAndAudioState.field_b[var3].a(0);
+              int var4 = LoginIdentifierAndAudioState.field_b[var3].getRecentSessionCategory(0);
               if (WeightedObjectCache.field_a < GlyphMask.field_c[var4]) {
                 GlyphMask.field_c[var4] = GlyphMask.field_c[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -64,7 +64,7 @@ final class SavedGameListAndBlendState {
         field_a = null;
     }
 
-    final static void a(ResourceArchive param0, byte param1) {
+    final static void loadStartupFinalFrameSlices(ResourceArchive param0, byte param1) {
         Sprite var2 = new Sprite(param0.getFileByName("final_frame.jpg", (byte) -71, ""), (java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f));
         int var3 = var2.width;
         int var4 = var2.height;
@@ -80,13 +80,13 @@ final class SavedGameListAndBlendState {
           return;
         }
         try {
-          FramedTextFieldPainter.c(2765);
+          FramedTextFieldPainter.popSoftwareRasterState(2765);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "tr.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static void a(PacketBuffer param0, int param1, int param2, int param3, int param4) {
+    final static void writeClientHandshakePreamble(PacketBuffer param0, int param1, int param2, int param3, int param4) {
         try {
           param0.writeByte(-1336879960, 12);
           param0.writeShort(17, 23385);
@@ -95,7 +95,7 @@ final class SavedGameListAndBlendState {
           param0.writeByte(-1336879960, param1);
           if (param4 != 0) {
             PacketBuffer var6 = (PacketBuffer) null;
-            SavedGameListAndBlendState.a((PacketBuffer) null, 50, -109, 117, 45);
+            SavedGameListAndBlendState.writeClientHandshakePreamble((PacketBuffer) null, 50, -109, 117, 45);
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "tr.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');

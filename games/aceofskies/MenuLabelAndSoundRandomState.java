@@ -15,9 +15,9 @@ final class MenuLabelAndSoundRandomState {
     final static int nextBoundedGameRandomInt(int param0, int param1) {
         if (param0 != 20) {
           upgradeSpriteData = (SpriteData[]) null;
-          return GameKeyHandler.a(-1, OpenGlFoamWaterReflectionEffect.gameRandom, param1);
+          return GameKeyHandler.nextBoundedRandomInt(-1, OpenGlFoamWaterReflectionEffect.gameRandom, param1);
         }
-        return GameKeyHandler.a(-1, OpenGlFoamWaterReflectionEffect.gameRandom, param1);
+        return GameKeyHandler.nextBoundedRandomInt(-1, OpenGlFoamWaterReflectionEffect.gameRandom, param1);
     }
 
     public static void clearStaticReferences(byte param0) {

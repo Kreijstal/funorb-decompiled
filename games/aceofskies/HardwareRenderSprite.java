@@ -18,7 +18,7 @@ final class HardwareRenderSprite extends RenderSprite {
 
     public static void clearHardwareSpriteSharedText(int param0) {
         if (param0 != 16523) {
-          HardwareRenderSprite.b(89);
+          HardwareRenderSprite.advanceStartupLogoFrame(89);
           field_c = null;
           field_m = null;
           return;
@@ -31,7 +31,7 @@ final class HardwareRenderSprite extends RenderSprite {
         return this.field_b + this.field_h + this.field_l;
     }
 
-    final static void b(int param0) {
+    final static void advanceStartupLogoFrame(int param0) {
         if (param0 != 1) {
           field_c = (String) null;
           if (SoftwareRendererThreadContext.field_c == -BufferElementType.field_k + 0) {
@@ -71,7 +71,7 @@ final class HardwareRenderSprite extends RenderSprite {
         }
         this.field_e.prepareHardwareSpriteDrawing((byte) 112);
         this.field_e.setActiveTextureBinding(this.field_g, -9135);
-        this.field_e.e(true, param8);
+        this.field_e.setAlphaBlendMode(true, param8);
         this.field_e.setTextureCombineMode(param6, false);
         this.field_e.setTextureColorSource((byte) 124, 1, GameKeyHandler.field_a);
         this.field_e.setTextureAlphaSource(GameKeyHandler.field_a, 1, 0);
@@ -128,7 +128,7 @@ final class HardwareRenderSprite extends RenderSprite {
         ((HardwareTexture2D) (Object) stackIn_4_0).setTextureFilter(stackIn_5_1, -31662);
         this.field_e.prepareHardwareSpriteDrawing((byte) 107);
         this.field_e.setActiveTextureBinding(this.field_g, -9135);
-        this.field_e.e(true, param6);
+        this.field_e.setAlphaBlendMode(true, param6);
         this.field_e.setTextureCombineMode(param4, false);
         this.field_e.setTextureColorSource((byte) 124, 1, GameKeyHandler.field_a);
         this.field_e.setTextureAlphaSource(GameKeyHandler.field_a, 1, 0);
@@ -162,7 +162,7 @@ final class HardwareRenderSprite extends RenderSprite {
         this.field_g.setTextureFilter(NearestTextureFilterState.field_a, -31662);
         this.field_e.prepareHardwareSpriteDrawing((byte) 117);
         this.field_e.setActiveTextureBinding(this.field_g, -9135);
-        this.field_e.e(true, param4);
+        this.field_e.setAlphaBlendMode(true, param4);
         this.field_e.setTextureCombineMode(blendMode, false);
         this.field_e.setTextureColorSource((byte) 120, 1, GameKeyHandler.field_a);
         this.field_e.setTextureAlphaSource(GameKeyHandler.field_a, 1, 0);

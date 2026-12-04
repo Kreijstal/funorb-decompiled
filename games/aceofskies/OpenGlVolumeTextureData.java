@@ -22,13 +22,13 @@ final class OpenGlVolumeTextureData {
         if (OpenGlRenderer.field_r == null) {
           OpaqueRidgedNoiseVolume var1 = new OpaqueRidgedNoiseVolume();
           byte[] var3 = var1.buildOpaqueRidgedVolume(128, 128, (byte) -120, 16);
-          OpenGlRenderer.field_r = RendererPointLight.a(false, -137, var3);
+          OpenGlRenderer.field_r = RendererPointLight.storeByteArray(false, -137, var3);
         }
         if (param0 <= -50) {
           if (null == RidgedNoiseVolume.field_l) {
             HardwareTurbulenceVolume var1_ref = new HardwareTurbulenceVolume();
             byte[] var4 = var1_ref.buildPackedTurbulenceVolume(128, 16, 128, (byte) 118);
-            RidgedNoiseVolume.field_l = RendererPointLight.a(false, -137, var4);
+            RidgedNoiseVolume.field_l = RendererPointLight.storeByteArray(false, -137, var4);
           }
           return;
         }
@@ -36,7 +36,7 @@ final class OpenGlVolumeTextureData {
         if (null == RidgedNoiseVolume.field_l) {
           HardwareTurbulenceVolume var1_refLifetime1 = new HardwareTurbulenceVolume();
           byte[] var4Lifetime1 = var1_refLifetime1.buildPackedTurbulenceVolume(128, 16, 128, (byte) 118);
-          RidgedNoiseVolume.field_l = RendererPointLight.a(false, -137, var4Lifetime1);
+          RidgedNoiseVolume.field_l = RendererPointLight.storeByteArray(false, -137, var4Lifetime1);
         }
     }
 

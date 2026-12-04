@@ -8,10 +8,10 @@ public class IUnknown extends jaclib.peer.Peer {
         this.reference = (jaclib.peer.PeerReference) ((Object) new jaclib.peer.IUnknownReference(this, param0));
     }
 
-    public final long a(int param0) {
+    public final long getComObjectAddress(int param0) {
         RuntimeException var2;
         if (param0 != 1618) {
-          this.a(-78);
+          this.getComObjectAddress(-78);
         }
         return super.getPeerAddress();
     }

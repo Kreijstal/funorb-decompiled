@@ -28,7 +28,7 @@ final class OpenGlPbuffer extends DualLinkNode {
         if (param0 != -46) {
           return (LoginIdentifierInput) null;
         }
-        return new LoginIdentifierInput(LoginIdentifierAndAudioState.a(true), QueuedIndexedRequest.a((byte) 114));
+        return new LoginIdentifierInput(LoginIdentifierAndAudioState.getCurrentLoginEmailAddress(true), QueuedIndexedRequest.isEmailAvailabilityCheckPending((byte) 114));
     }
 
     final static GraphicsRenderer createHardwareOpenGlRenderer(int param0, TextureProvider param1, java.awt.Canvas param2, ResourceArchive param3, int param4) {
@@ -39,7 +39,7 @@ final class OpenGlPbuffer extends DualLinkNode {
           if (!OpenGlVertexLayout.loadHardwareRendererLibraries(true)) {
             throw new RuntimeException("");
           }
-          if (!GzipInflater.a("jaggl", (byte) -16)) {
+          if (!GzipInflater.loadClientNativeLibrary("jaggl", (byte) -16)) {
             throw new RuntimeException("");
           }
           if (param0 > -25) {
@@ -99,7 +99,7 @@ final class OpenGlPbuffer extends DualLinkNode {
               return;
             }
             String[] var7 = param3;
-            ArchiveIndex.a(var7, (byte) -17);
+            ArchiveIndex.publishAccountNameSuggestions(var7, (byte) -17);
             GameAppletShell.field_l = FullscreenStatusDialog.createAccountSuggestionsResult((byte) -93, param3);
             return;
           }
@@ -107,7 +107,7 @@ final class OpenGlPbuffer extends DualLinkNode {
           boolean stackIn_7_1 = !(OpenGlWaterReflectionEffect.field_h >= 13);
           GameAppletShell.field_l = OpenGlRendererShaderProgram.createAccountSuccessResultWithIntGuard(stackIn_6_0, stackIn_7_1);
           String[] var6 = (String[]) null;
-          ArchiveIndex.a((String[]) null, (byte) -120);
+          ArchiveIndex.publishAccountNameSuggestions((String[]) null, (byte) -120);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

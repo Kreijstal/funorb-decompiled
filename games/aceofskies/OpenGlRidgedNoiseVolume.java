@@ -6,7 +6,7 @@ final class OpenGlRidgedNoiseVolume extends RidgedNoiseVolume {
     static ResourceArchive musicTrackArchive;
     static String field_v;
 
-    final static EmailAvailabilityRequest a(String param0, int param1) {
+    final static EmailAvailabilityRequest createEmailAvailabilityQuery(String param0, int param1) {
         String stackIn_7_2 = null;
         try {
           if (param1 < 55) {
@@ -28,7 +28,7 @@ final class OpenGlRidgedNoiseVolume extends RidgedNoiseVolume {
         }
     }
 
-    final static void a(int param0, byte param1, LogoIntroAndResourceState param2) {
+    final static void writeProgressSubmissionPacket(int param0, byte param1, LogoIntroAndResourceState param2) {
         CipherPacketBuffer var5 = LegacyOpenGlCubeTexture.outgoingPacket;
         var5.writeCipheredOpcode(71, param0);
         var5.position = var5.position + 1;
@@ -74,7 +74,7 @@ final class OpenGlRidgedNoiseVolume extends RidgedNoiseVolume {
         musicTrackArchive = null;
         if (param0 != -96) {
           String var2 = (String) null;
-          OpenGlRidgedNoiseVolume.a((String) null, -124);
+          OpenGlRidgedNoiseVolume.createEmailAvailabilityQuery((String) null, -124);
         }
     }
 
@@ -82,7 +82,7 @@ final class OpenGlRidgedNoiseVolume extends RidgedNoiseVolume {
         super(8, 5, 8, 8, 2, 0.10000000149011612f, 0.550000011920929f, 3.0f);
     }
 
-    final static String a(CharSequence[] param0, int param1) {
+    final static String joinAllText(CharSequence[] param0, int param1) {
         String stackIn_8_2 = null;
         try {
           if (param1 == 3) {

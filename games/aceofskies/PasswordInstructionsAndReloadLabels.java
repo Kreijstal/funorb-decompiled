@@ -7,12 +7,12 @@ final class PasswordInstructionsAndReloadLabels {
     static String field_a;
     static int field_c;
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean requiresTextureCoordinateBufferCopy(int param0, int param1, int param2) {
         if (param0 > 16) {
-          return ScoreSubmission.hasMaterialAndVertexLayoutFlags(0, param2, param1) & (HighscoreNameEntry.a(param1, 544, param2) | ((param1 & 8192) != 0 ? true : false) | BufferedRandomAccessFile.hasExtendedVertexFlagOrOverride(param2, false, param1));
+          return ScoreSubmission.hasMaterialAndVertexLayoutFlags(0, param2, param1) & (HighscoreNameEntry.hasEitherVertexFlagGroup(param1, 544, param2) | ((param1 & 8192) != 0 ? true : false) | BufferedRandomAccessFile.hasExtendedVertexFlagOrOverride(param2, false, param1));
         }
         field_a = (String) null;
-        return ScoreSubmission.hasMaterialAndVertexLayoutFlags(0, param2, param1) & (HighscoreNameEntry.a(param1, 544, param2) | ((param1 & 8192) != 0 ? true : false) | BufferedRandomAccessFile.hasExtendedVertexFlagOrOverride(param2, false, param1));
+        return ScoreSubmission.hasMaterialAndVertexLayoutFlags(0, param2, param1) & (HighscoreNameEntry.hasEitherVertexFlagGroup(param1, 544, param2) | ((param1 & 8192) != 0 ? true : false) | BufferedRandomAccessFile.hasExtendedVertexFlagOrOverride(param2, false, param1));
     }
 
     public static void clearStaticReferences(byte param0) {

@@ -4,7 +4,7 @@
 final class FlightMusicTrackBank {
     static MusicTrack[] musicTracks;
 
-    final static BitmapFontMetrics a(ResourceArchive param0, int param1, String param2, String param3) {
+    final static BitmapFontMetrics loadNamedMusicTrack(ResourceArchive param0, int param1, String param2, String param3) {
         String stackIn_10_2 = null;
         String stackIn_13_2 = null;
         String stackIn_16_2 = null;
@@ -53,7 +53,7 @@ final class FlightMusicTrackBank {
         return param0 >= 6144 ? -FramePresentationException.field_c[-param0 + 8192] : -FramePresentationException.field_c[-4096 + param0];
     }
 
-    final static boolean a(int param0) {
+    final static boolean isGameConnectionEstablished(int param0) {
         if (param0 >= -87) {
           FlightMusicTrackBank.sampleFixedPointSine(120, -95);
           if (MidiNote.field_l == null) {

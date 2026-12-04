@@ -41,7 +41,7 @@ class ContactRecordBase extends PlayerNameValidationNode {
     private int field_E;
     private int field_V;
 
-    private final void a(ContactRecordBase param0, int param1) {
+    private final void inheritDefinedStyleProperties(ContactRecordBase param0, int param1) {
         String stackIn_100_2 = null;
         try {
           if (param1 >= -109) {
@@ -202,7 +202,7 @@ class ContactRecordBase extends PlayerNameValidationNode {
         this.field_Y = -2147483648;
         try {
           this.key = param0;
-          this.a(param1, -115);
+          this.inheritDefinedStyleProperties(param1, -115);
           if (param6 != null) {
             this.field_x = param6;
           }

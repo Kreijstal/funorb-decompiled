@@ -5,7 +5,7 @@ final class NearestTextureFilterState {
     static TextureFilter field_a;
     static int field_b;
 
-    final static void a(int param0, SoundPlayback param1) {
+    final static void removeSoundPlayback(int param0, SoundPlayback param1) {
         if (param1 == null ||
           null == param1.field_g) {
           return;
@@ -14,7 +14,7 @@ final class NearestTextureFilterState {
           if (param0 != 50) {
             field_b = -46;
           }
-          ProceduralTextureNode.a(param1, -98);
+          ProceduralTextureNode.removePlaybackFromMixer(param1, -98);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "jp.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

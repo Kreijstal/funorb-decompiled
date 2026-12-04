@@ -47,11 +47,11 @@ final class StrongCacheReference extends CacheReference {
         return false;
     }
 
-    final static void c(byte param0) {
+    final static void leaveOfflineEntryForLogin(byte param0) {
         if (QuickChatParameterTypes.field_b) {
           int var1 = 71 % ((param0 + 64) / 57);
           ConfirmPasswordLabelState.field_a = true;
-          DisplayNameSelectionPanel.a(true, 0);
+          DisplayNameSelectionPanel.showLoginForDisplayNameSelection(true, 0);
           SoundCache.field_d = 0;
           return;
         }
@@ -67,7 +67,7 @@ final class StrongCacheReference extends CacheReference {
         }
     }
 
-    final static void h(int param0) {
+    final static void initializeMouseWheelAdapterGuard(int param0) {
         if (param0 <= 28) {
           StrongCacheReference.createMouseWheelInput(-8);
         }

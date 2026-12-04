@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class BinaryRequestAndTextFieldSupport {
-    final static void a(QueuedBinaryRequest param0, int param1, byte param2) {
+    final static void writeBinaryPayloadRequest(QueuedBinaryRequest param0, int param1, byte param2) {
         CipherPacketBuffer var5 = LegacyOpenGlCubeTexture.outgoingPacket;
         var5.writeCipheredOpcode(109, param1);
         var5.position = var5.position + 1;
@@ -27,7 +27,7 @@ final class BinaryRequestAndTextFieldSupport {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4) {
+    final static void drawBeveledWidgetBorder(int param0, byte param1, int param2, int param3, int param4) {
         int var10 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           SoftwareRasterizer.drawHorizontalLine(param2, param0, param3 + 1, 10000536);

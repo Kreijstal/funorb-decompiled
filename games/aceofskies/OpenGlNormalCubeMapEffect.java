@@ -14,7 +14,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
           this.field_a.bindTextureOnActiveStage(param2, 1);
           if (param1 != -1486691000) {
             AccountRegistrationPanel var5 = (AccountRegistrationPanel) null;
-            OpenGlNormalCubeMapEffect.a((String) null, 16, (String) null, (String) null, (AccountRegistrationPanel) null, -73, false);
+            OpenGlNormalCubeMapEffect.beginAccountRegistration((String) null, 16, (String) null, (String) null, (AccountRegistrationPanel) null, -73, false);
           }
           this.field_a.setOpenGlTextureCombineMode(param0, (byte) -39);
         } catch (RuntimeException runtimeException) {
@@ -41,7 +41,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
         this.field_a.selectOpenGlTextureUnit(false, 0);
     }
 
-    final static boolean a(String param0, int param1, String param2, String param3, AccountRegistrationPanel param4, int param5, boolean param6) {
+    final static boolean beginAccountRegistration(String param0, int param1, String param2, String param3, AccountRegistrationPanel param4, int param5, boolean param6) {
         String stackIn_14_2 = null;
         String stackIn_17_2 = null;
         String stackIn_20_2 = null;
@@ -155,7 +155,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
             this.field_d[0] = new LegacyOpenGlCubeTexture(this.field_a, 6406, 64, false, var27, 6406);
             this.field_d[1] = new LegacyOpenGlCubeTexture(this.field_a, 6406, 64, false, var28, 6406);
             this.field_d[2] = new LegacyOpenGlCubeTexture(this.field_a, 6406, 64, false, var29, 6406);
-            this.d((byte) -57);
+            this.buildNormalCubeMapDisplayLists((byte) -57);
             return;
           }
           return;
@@ -176,7 +176,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
     final void refreshEffectState(int param0, boolean param1) {
         this.field_a.setTextureCombineOperations(8448, param0 ^ -30721, 7681);
         if (param0 != 4096) {
-          OpenGlNormalCubeMapEffect.c((byte) 102);
+          OpenGlNormalCubeMapEffect.increaseMusicVolume((byte) 102);
         }
     }
 
@@ -191,7 +191,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
           if (!param0) {
             return;
           }
-          OpenGlNormalCubeMapEffect.c((byte) -106);
+          OpenGlNormalCubeMapEffect.increaseMusicVolume((byte) -106);
           return;
         }
         if (!param1) {
@@ -199,7 +199,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
           if (!param0) {
             return;
           }
-          OpenGlNormalCubeMapEffect.c((byte) -106);
+          OpenGlNormalCubeMapEffect.increaseMusicVolume((byte) -106);
           return;
         }
         if (!this.field_e) {
@@ -212,10 +212,10 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
         if (!param0) {
           return;
         }
-        OpenGlNormalCubeMapEffect.c((byte) -106);
+        OpenGlNormalCubeMapEffect.increaseMusicVolume((byte) -106);
     }
 
-    private final void d(byte param0) {
+    private final void buildNormalCubeMapDisplayLists(byte param0) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         this.field_i = new OpenGlDisplayListBlock(this.field_a, 2);
         this.field_i.beginDisplayList((byte) 125, 0);
@@ -278,7 +278,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
           this.field_a.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 94);
           this.field_a.setTextureCombineOperations(8448, -26625, 8448);
           if (param0 <= 5) {
-            OpenGlNormalCubeMapEffect.c((byte) 80);
+            OpenGlNormalCubeMapEffect.increaseMusicVolume((byte) 80);
             return;
           }
           return;
@@ -294,7 +294,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
           this.field_h = false;
           this.field_a.setTextureCombineOperations(8448, -26625, 8448);
           if (param0 <= 5) {
-            OpenGlNormalCubeMapEffect.c((byte) 80);
+            OpenGlNormalCubeMapEffect.increaseMusicVolume((byte) 80);
             return;
           }
           return;
@@ -308,15 +308,15 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
         if (param0 > 5) {
           return;
         }
-        OpenGlNormalCubeMapEffect.c((byte) 80);
+        OpenGlNormalCubeMapEffect.increaseMusicVolume((byte) 80);
     }
 
-    final static void c(byte param0) {
+    final static void increaseMusicVolume(byte param0) {
         if (RendererManager.field_c >= 224) {
-          LoginIdentifierAndAudioState.a((byte) 43, 256);
+          LoginIdentifierAndAudioState.setMusicVolume((byte) 43, 256);
         } else {
           int var1 = RendererManager.field_c % 32;
-          LoginIdentifierAndAudioState.a((byte) 43, -var1 + RendererManager.field_c + 32);
+          LoginIdentifierAndAudioState.setMusicVolume((byte) 43, -var1 + RendererManager.field_c + 32);
         }
         int var1Lifetime1 = -94 % ((param0 + 73) / 39);
     }

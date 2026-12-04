@@ -8,7 +8,7 @@ final class FixedPointOrientationSupport {
         throw new IllegalStateException();
     }
 
-    final static int a(boolean param0) {
+    final static int getRegistrationAge(boolean param0) {
         if (param0) {
           return -107;
         }
@@ -28,9 +28,9 @@ final class FixedPointOrientationSupport {
         if (param1 > -17) {
           FixedPointOrientationSupport.showLoadingPanel(111);
         }
-        int var4 = HardwareAnimatedVolumeEffect.a(-123, param2);
+        int var4 = HardwareAnimatedVolumeEffect.sampleFixedPointCosine(-123, param2);
         int var5 = FlightMusicTrackBank.sampleFixedPointSine(param0, -4097);
-        int var6 = HardwareAnimatedVolumeEffect.a(-116, param0);
+        int var6 = HardwareAnimatedVolumeEffect.sampleFixedPointCosine(-116, param0);
         int var7 = (int)((long)var5 * (long)var3 >> 16);
         int var8 = (int)((long)var3 * (long)var6 >> 16);
         int var9 = (int)((long)var5 * (long)var4 >> 16);

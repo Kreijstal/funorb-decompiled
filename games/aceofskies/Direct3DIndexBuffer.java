@@ -65,7 +65,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
             var3 = 1;
           }
           if (this.buffer != null) {
-            this.buffer.a(1618);
+            this.buffer.getComObjectAddress(1618);
             this.buffer = this.renderer.field_Rc.createOrReplaceIndexBuffer(this.requestedSize, var4, this.elementType != BufferElementType.field_b ? 102 : 101, var3, this.buffer);
             this.allocatedSize = this.requestedSize;
             if (param0 == -12880) {
@@ -85,7 +85,7 @@ final class Direct3DIndexBuffer implements HardwareIndexBuffer {
 
     public final void releaseBuffer(int param0) {
         if (null != this.buffer) {
-          this.buffer.a(1618);
+          this.buffer.getComObjectAddress(1618);
           this.buffer = null;
           this.allocatedSize = 0;
           this.requestedSize = 0;

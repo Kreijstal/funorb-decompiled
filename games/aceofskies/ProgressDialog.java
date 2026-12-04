@@ -57,7 +57,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    final static void a(BitmapFont param0, String param1, TextLineMetrics param2, int param3, byte param4) {
+    final static void computeJustifiedCaretPositions(BitmapFont param0, String param1, TextLineMetrics param2, int param3, byte param4) {
         String stackIn_20_2 = null;
         String stackIn_23_2 = null;
         String stackIn_26_2 = null;
@@ -116,7 +116,7 @@ final class ProgressDialog extends ResizableModalDialog {
         field_J = null;
         if (param0 != 11617) {
           TextLineMetrics var2 = (TextLineMetrics) null;
-          ProgressDialog.a((BitmapFont) null, (String) null, (TextLineMetrics) null, 27, (byte) -23);
+          ProgressDialog.computeJustifiedCaretPositions((BitmapFont) null, (String) null, (TextLineMetrics) null, 27, (byte) -23);
         }
     }
 

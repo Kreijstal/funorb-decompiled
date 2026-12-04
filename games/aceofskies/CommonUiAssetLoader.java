@@ -54,17 +54,17 @@ final class CommonUiAssetLoader {
     final static void loadCommonInterfaceAssets(int param0, ResourceArchive param1, ResourceArchive param2, ResourceArchive param3) {
         int var13 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          ArchiveProvider.field_c = MouseWheelInput.a((byte) 3, param1, "commonui", "frame_top");
-          HighscoreQuery.field_k = MouseWheelInput.a((byte) 3, param1, "commonui", "frame_bottom");
-          TaggedUiOptionAndLogoState.field_b = OpenGlAnimatedDepthTextureEffect.a(param1, "jagex_logo_grey", "commonui", 1);
-          HardwareAnimatedVolumeEffect.field_i = MouseWheelInput.a((byte) 3, param1, "commonui", "button");
+          ArchiveProvider.field_c = MouseWheelInput.loadRgbSpriteFramesByName((byte) 3, param1, "commonui", "frame_top");
+          HighscoreQuery.field_k = MouseWheelInput.loadRgbSpriteFramesByName((byte) 3, param1, "commonui", "frame_bottom");
+          TaggedUiOptionAndLogoState.field_b = OpenGlAnimatedDepthTextureEffect.loadFirstSpriteByName(param1, "jagex_logo_grey", "commonui", 1);
+          HardwareAnimatedVolumeEffect.field_i = MouseWheelInput.loadRgbSpriteFramesByName((byte) 3, param1, "commonui", "button");
           LoginIdentifierKind.field_c = OpenGlAffineTransform.loadSpriteGroupByName("validation", "commonui", 1, param1);
-          CommonUiArchiveAndFontState.field_c = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, -119, param1, "arezzo12", "commonui"));
-          DialogFontAndRenderState.field_b = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, -104, param1, "arezzo14", "commonui"));
-          AccountDialogInputState.field_c = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, param0 ^ -112, param1, "arezzo14bold", "commonui"));
+          CommonUiArchiveAndFontState.field_c = (BitmapFont) ((Object) OpenGlTextureCombineMode.loadBitmapFontByName(param3, -119, param1, "arezzo12", "commonui"));
+          DialogFontAndRenderState.field_b = (BitmapFont) ((Object) OpenGlTextureCombineMode.loadBitmapFontByName(param3, -104, param1, "arezzo14", "commonui"));
+          AccountDialogInputState.field_c = (BitmapFont) ((Object) OpenGlTextureCombineMode.loadBitmapFontByName(param3, param0 ^ -112, param1, "arezzo14bold", "commonui"));
           Sprite var17 = new Sprite(param2.getFileByName("button.gif", (byte) -71, ""), (java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f));
           LoginIdentifierInput.loadNamedIndexedSprite(param1, "commonui", "dropdown", param0 - 116);
-          IndexedSprite[] var5 = LoginCaptionsAndSpriteLoader.a(param1, "commonui", (byte) -86, "screen_options");
+          IndexedSprite[] var5 = LoginCaptionsAndSpriteLoader.loadIndexedSpriteFramesByName(param1, "commonui", (byte) -86, "screen_options");
           MenuInputState.field_i = new IndexedSprite[param0];
           DiskCacheWorker.field_e = new IndexedSprite[4];
           FramedTextFieldPainter.field_o = new IndexedSprite[4];
@@ -84,7 +84,7 @@ final class CommonUiAssetLoader {
             IndexedSprite[] var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (int var11_int = 0; var11_int < var14.length; var11_int++) {
-              var14[var11_int] = ClientException.a(15810, var5[var9], var19[var11_int]);
+              var14[var11_int] = ClientException.copyIndexedSpriteWithPalette(15810, var5[var9], var19[var11_int]);
             }
           }
           int var9Lifetime1 = var17.height;
@@ -101,14 +101,14 @@ final class CommonUiAssetLoader {
           Sprite var12 = new Sprite(-(var9Lifetime1 * 2) + var17.width, var9Lifetime1);
           var12.makeRasterTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          FramedTextFieldPainter.c(param0 + 2761);
+          FramedTextFieldPainter.popSoftwareRasterState(param0 + 2761);
           HardwareAnimatedVolumeEffect.field_i = new Sprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "kg.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateStartupLogoPieceTransform(int param0, int param1) {
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         int var2 = param0;
         int var3 = SoftwareRendererThreadContext.field_c;
@@ -216,7 +216,7 @@ final class CommonUiAssetLoader {
         }
     }
 
-    final static ContactListEntry a(String param0, byte param1) {
+    final static ContactListEntry findIgnoredContactByName(String param0, byte param1) {
         String stackIn_24_2 = null;
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {

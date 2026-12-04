@@ -111,7 +111,7 @@ final class OpenGlAffineTransform extends RendererTransform {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int recordArchiveSocketFailureAndRotatePort(int param0, int param1) {
         int var3Lifetime1;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         VertexDataBuffer.field_m = null;
@@ -206,7 +206,7 @@ final class OpenGlAffineTransform extends RendererTransform {
         try {
           int var4_int = param3.getGroupIdByName(param1, param2 ^ param2);
           int var5 = param3.getFileIdByName(-39, var4_int, param0);
-          Sprite[] stackIn_1_0 = ScorchMark.a(param3, var4_int, (byte) -70, var5);
+          Sprite[] stackIn_1_0 = ScorchMark.loadRgbOrArgbSpriteFramesById(param3, var4_int, (byte) -70, var5);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

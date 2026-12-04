@@ -114,7 +114,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (!param0.equals(this.field_f)) {
-            EmailAvailabilityRequest var3 = MouseInputHandler.a(-111, param0);
+            EmailAvailabilityRequest var3 = MouseInputHandler.getOrStartEmailAvailabilityCheck(-111, param0);
             if (!var3.isEmailAvailabilityCheckComplete(false)) {
               AccountValidationOutcome stackIn_6_0 = LoginPanel.field_t;
               return stackIn_6_0;

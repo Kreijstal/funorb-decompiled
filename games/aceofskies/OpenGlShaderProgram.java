@@ -27,7 +27,7 @@ final class OpenGlShaderProgram {
         try {
           QueuedGameValueRequest var5 = (QueuedGameValueRequest) (QuickChatParameterTypes.field_d.first(268435455));
           while (var5 != null) {
-            HardwareMeshRenderer.a(var5, (byte) 115, param1);
+            HardwareMeshRenderer.writeValueQueryRequest(var5, (byte) 115, param1);
             var5 = (QueuedGameValueRequest) (QuickChatParameterTypes.field_d.next((byte) 103));
           }
           int var3 = 127 % ((param0 + 37) / 51);

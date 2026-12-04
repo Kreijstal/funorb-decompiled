@@ -26,7 +26,7 @@ final class LoginIdentifierKind {
         }
     }
 
-    final static void a(int param0) {
+    final static void readRankingResponse(int param0) {
         Object var3 = null;
         int var12 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -57,14 +57,14 @@ final class LoginIdentifierKind {
             }
             ProceduralTextureNode.ensureRankingWorkspace(var4, var5, 2);
             for (int var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              LegacyOpenGlTexture1D.a(965924047, var15);
+              LegacyOpenGlTexture1D.readPackedScoreRow(965924047, var15);
               if (var6_intLifetime1 != 0) {
-                FlightBody.a(BoundedRandomAccessFile.field_c, var6_intLifetime1, 54, OpenGlAffineTransform.field_o, AccountResultAndClientResetState.field_a, HighscoreNameEntry.field_b);
+                FlightBody.appendRankingRow(BoundedRandomAccessFile.field_c, var6_intLifetime1, 54, OpenGlAffineTransform.field_o, AccountResultAndClientResetState.field_a, HighscoreNameEntry.field_b);
               } else {
-                FlightBody.a(BoundedRandomAccessFile.field_c, var6_intLifetime1, 56, OpenGlAffineTransform.field_o, AccountResultAndClientResetState.field_a, HighscoreNameEntry.field_b);
+                FlightBody.appendRankingRow(BoundedRandomAccessFile.field_c, var6_intLifetime1, 56, OpenGlAffineTransform.field_o, AccountResultAndClientResetState.field_a, HighscoreNameEntry.field_b);
               }
             }
-            Bullet.a(var5, true);
+            Bullet.sortAndLimitRankingRows(var5, true);
             String[][] var6 = new String[2][var5];
             int[][] var19 = new int[2][var5 * 4];
             int var8 = DiskArchiveRequest.field_w;
@@ -113,7 +113,7 @@ final class LoginIdentifierKind {
         }
     }
 
-    final boolean a(int param0, String param1) {
+    final boolean matchesLoginIdentifierToken(int param0, String param1) {
         String stackIn_7_2 = null;
         try {
           if (param0 != 4) {

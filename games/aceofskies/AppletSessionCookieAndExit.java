@@ -296,7 +296,7 @@ final class AppletSessionCookieAndExit {
               JavaScriptBridge.evaluate(param2, -7012, "document.cookie=\"" + var5 + "\"");
             } catch (Throwable throwable) {
             }
-            ClientErrorAndReconnectState.a(true, param2);
+            ClientErrorAndReconnectState.updateBrowserNavigationLinks(true, param2);
           } catch (RuntimeException runtimeException) {
             throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "rr.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

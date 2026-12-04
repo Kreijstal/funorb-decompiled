@@ -40,7 +40,7 @@ abstract class OpenGlVertexBufferObject {
           var4_int++;
         }
         Sprite var4 = new Sprite(SpriteDecodeWidthAndCanvasPaintState.field_a, JaggrabDownloader.field_i, FullscreenNoticeType.field_a[0], RidgedNoiseVolume.field_j[0], SpriteWidthAndTextureCoordinateState.field_b[0], LegacyOpenGlCubeTextureProvider.field_e[0], var3);
-        OpenGlUnderwaterEffect.f(1);
+        OpenGlUnderwaterEffect.clearSpriteDecodeBuffers(1);
         return var4;
     }
 

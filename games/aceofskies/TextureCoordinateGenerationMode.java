@@ -8,7 +8,7 @@ final class TextureCoordinateGenerationMode {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void startOverlayTransition(int param0, int param1, int param2) {
         DialogFontAndRenderState.field_c = param2;
         MenuTransitionAndNameHash.field_b = 1;
         if (param0 != 25368) {

@@ -173,18 +173,18 @@ final class Direct3DTexture2D extends Direct3DTexture implements HardwareTexture
         int var10 = var12.getRowPitch();
         if (4 * param1 != var10) {
           for (int var11 = 0; param2 > var11; var11++) {
-            var12.a(param4, param6 * var11 + param5, var10 * var11, param1);
+            var12.putInts(param4, param6 * var11 + param5, var10 * var11, param1);
           }
           this.field_i.UnlockRect(0);
           return;
         }
         if (param1 == param6) {
-          var12.a(param4, param5, 0, param2 * param1);
+          var12.putInts(param4, param5, 0, param2 * param1);
           this.field_i.UnlockRect(0);
           return;
         }
         for (int var11Lifetime1 = 0; param2 > var11Lifetime1; var11Lifetime1++) {
-          var12.a(param4, param6 * var11Lifetime1 + param5, var10 * var11Lifetime1, param1);
+          var12.putInts(param4, param6 * var11Lifetime1 + param5, var10 * var11Lifetime1, param1);
         }
         this.field_i.UnlockRect(0);
         return;

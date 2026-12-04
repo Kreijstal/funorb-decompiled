@@ -32,18 +32,18 @@ final class BufferElementType {
           field_h = null;
           return;
         }
-        BufferElementType.a(119);
+        BufferElementType.getCurrentLoginIdentifier(119);
         field_a = null;
         field_j = null;
         field_h = null;
     }
 
-    final static void a(boolean param0, java.applet.Applet param1) {
+    final static void clearSessionAndReloadApplet(boolean param0, java.applet.Applet param1) {
         try {
           AppletSessionCookieAndExit.writeAppletSessionCookie("", (byte) -112, param1);
           if (!param0) {
             java.applet.Applet var3 = (java.applet.Applet) null;
-            BufferElementType.a(true, (java.applet.Applet) null);
+            BufferElementType.clearSessionAndReloadApplet(true, (java.applet.Applet) null);
           }
           DialogMessagePane.reloadAppletPage((byte) 120, param1);
         } catch (RuntimeException runtimeException) {
@@ -55,7 +55,7 @@ final class BufferElementType {
         this.field_c = param0;
     }
 
-    final static String a(int param0) {
+    final static String getCurrentLoginIdentifier(int param0) {
         if (AccountCreationResultPanel.field_fb == FullscreenUnavailableAndAccountState.field_k) {
           return BoundedRandomAccessFile.field_g;
         }

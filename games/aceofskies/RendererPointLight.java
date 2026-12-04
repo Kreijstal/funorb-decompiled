@@ -9,7 +9,7 @@ abstract class RendererPointLight extends IntrusiveNode {
     private int field_g;
     private int field_e;
 
-    final static Object a(boolean param0, int param1, byte[] param2) {
+    final static Object storeByteArray(boolean param0, int param1, byte[] param2) {
         String stackIn_14_2 = null;
         try {
           if (param2 == null) {
@@ -23,7 +23,7 @@ abstract class RendererPointLight extends IntrusiveNode {
             return stackIn_5_0;
           }
           if (param0) {
-            byte[] stackIn_10_0 = CachedArchiveProvider.a(param2, (byte) 121);
+            byte[] stackIn_10_0 = CachedArchiveProvider.copyBytes(param2, (byte) 121);
             return stackIn_10_0;
           }
           byte[] stackIn_8_0 = (byte[]) (param2);
@@ -90,7 +90,7 @@ abstract class RendererPointLight extends IntrusiveNode {
             return;
           }
           try {
-            ClientErrorAndReconnectState.a(true, param1);
+            ClientErrorAndReconnectState.updateBrowserNavigationLinks(true, param1);
           } catch (RuntimeException runtimeException) {
             throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "sf.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

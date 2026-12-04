@@ -9,7 +9,7 @@ final class GzipInflater {
     private java.util.zip.Inflater field_b;
     static String field_c;
 
-    final static void a(int param0) {
+    final static void flushReflectionCheckReplies(int param0) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           int var1_int = -36 % ((-50 - param0) / 48);
@@ -43,13 +43,13 @@ final class GzipInflater {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean loadClientNativeLibrary(String param0, byte param1) {
         String stackIn_7_2 = null;
         try {
           if (param1 != -16) {
             field_c = (String) null;
           }
-          boolean stackIn_3_0 = SecondaryKeyHashTable.a(PasswordInstructionsAndReloadLabels.class, -106, param0);
+          boolean stackIn_3_0 = SecondaryKeyHashTable.loadNativeLibraryForClass(PasswordInstructionsAndReloadLabels.class, -106, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

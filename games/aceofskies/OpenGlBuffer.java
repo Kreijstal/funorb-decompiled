@@ -88,7 +88,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         int var1 = -51 / ((param0 - 59) / 37);
     }
 
-    final static short[] a(CipherPacketBuffer param0, short[] param1, int param2, int param3) {
+    final static short[] readPackedShortArray(CipherPacketBuffer param0, short[] param1, int param2, int param3) {
         int var7 = 0;
         String stackIn_20_2 = null;
         String stackIn_23_2 = null;
@@ -204,7 +204,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         super.finalize();
     }
 
-    final static void e(int param0) {
+    final static void showEmptyLoginPanel(int param0) {
         if (param0 != 4754) {
           field_d = (GameKeyHandler) null;
         }
@@ -233,14 +233,14 @@ abstract class OpenGlBuffer implements HardwareBuffer {
     }
 
     final static void markAppletStartupComplete(int param0) {
-        HardwareNormalCubeMapEffect.setAppletStartupMarker(param0 ^ 26099, EditableTextField.m(124));
+        HardwareNormalCubeMapEffect.setAppletStartupMarker(param0 ^ 26099, EditableTextField.getActiveApplet(124));
         if (param0 != 0) {
           short[] var2 = (short[]) null;
-          OpenGlBuffer.a((CipherPacketBuffer) null, (short[]) null, 101, 22);
+          OpenGlBuffer.readPackedShortArray((CipherPacketBuffer) null, (short[]) null, 101, 22);
         }
     }
 
-    final static void a(String param0, boolean param1, byte param2) {
+    final static void showLoginProgressDialog(String param0, boolean param1, byte param2) {
         try {
           int var3_int = 117 % ((16 - param2) / 58);
           HardwareTextureFallbackEffect.field_f = param1 ? true : false;

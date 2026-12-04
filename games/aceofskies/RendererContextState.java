@@ -20,14 +20,14 @@ final class RendererContextState {
           int var2_int = 0;
           int var3 = displayName.length();
           while (var3 > var2_int) {
-            if (GraphicsMemoryHeap.a((byte) 117, displayName.charAt(var2_int))) {
+            if (GraphicsMemoryHeap.isAccountNameSeparator((byte) 117, displayName.charAt(var2_int))) {
               var2_int++;
               continue;
             }
             break;
           }
           while (var2_int < var3) {
-            if (GraphicsMemoryHeap.a((byte) 117, displayName.charAt(var3 - 1))) {
+            if (GraphicsMemoryHeap.isAccountNameSeparator((byte) 117, displayName.charAt(var3 - 1))) {
               var3--;
               continue;
             }

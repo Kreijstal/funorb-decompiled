@@ -236,7 +236,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
           this.field_k = param4;
           this.field_j = param3;
           this.field_g.setActiveTextureBinding((HardwareTexture) (this), -9135);
-          jaggl.OpenGL.glTexImage2Dub(this.field_e, 0, this.getGlInternalTextureFormat(false), param3, param4, 0, WeightedObjectCache.getGlPixelFormat(this.field_h, -29824), ValidatedTextField.a(this.field_c, (byte) -96), (byte[]) null, 0);
+          jaggl.OpenGL.glTexImage2Dub(this.field_e, 0, this.getGlInternalTextureFormat(false), param3, param4, 0, WeightedObjectCache.getGlPixelFormat(this.field_h, -29824), ValidatedTextField.getOpenGlElementType(this.field_c, (byte) -96), (byte[]) null, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -320,7 +320,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         }
     }
 
-    final static void a(int param0, ModelMeshGeometry param1, byte param2, int param3, boolean param4) {
+    final static void bucketVisibleMeshFacesByDepth(int param0, ModelMeshGeometry param1, byte param2, int param3, boolean param4) {
         int stackIn_34_2 = 0;
         int stackIn_53_0 = 0;
         String stackIn_70_2 = null;
@@ -332,9 +332,9 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
         try {
           int var5_int = NameSuggestionsPanel.bitLength((byte) 103, (-param0 + param3) * 3);
           int var6 = param0 * 3;
-          PackedVertexAttributeLayout.a(0);
+          PackedVertexAttributeLayout.clearMeshPriorityBucketCounts(0);
           if (param2 >= -60) {
-            OpenGlTexture2D.a(-54, (ModelMeshGeometry) null, (byte) -49, -81, true);
+            OpenGlTexture2D.bucketVisibleMeshFacesByDepth(-54, (ModelMeshGeometry) null, (byte) -49, -81, true);
           }
           int var7 = var5_int - 10;
           if (param1.field_f > 0 &&
@@ -443,7 +443,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
     public final int getTextureHeight(byte param0) {
         try {
           if (param0 <= 2) {
-            OpenGlTexture2D.a(125, (ModelMeshGeometry) null, (byte) -44, -22, true);
+            OpenGlTexture2D.bucketVisibleMeshFacesByDepth(125, (ModelMeshGeometry) null, (byte) -44, -22, true);
           }
           int stackIn_4_0 = this.field_k;
           return stackIn_4_0;

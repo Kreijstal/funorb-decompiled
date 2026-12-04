@@ -94,24 +94,24 @@ final class ToggleBoxPainter implements WidgetRenderer {
         field_a = null;
         field_e = null;
         if (!param0) {
-          ToggleBoxPainter.a(107);
+          ToggleBoxPainter.decreaseMusicVolume(107);
         }
     }
 
-    final static void a(int param0) {
+    final static void decreaseMusicVolume(int param0) {
         if (RendererManager.field_c > 32) {
           int var1 = RendererManager.field_c % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          LoginIdentifierAndAudioState.a((byte) 43, RendererManager.field_c - var1);
+          LoginIdentifierAndAudioState.setMusicVolume((byte) 43, RendererManager.field_c - var1);
           if (param0 <= 97) {
             ToggleBoxPainter.clearTogglePainterSharedResources(true);
             return;
           }
           return;
         }
-        LoginIdentifierAndAudioState.a((byte) 43, 0);
+        LoginIdentifierAndAudioState.setMusicVolume((byte) 43, 0);
         if (param0 <= 97) {
           ToggleBoxPainter.clearTogglePainterSharedResources(true);
           return;

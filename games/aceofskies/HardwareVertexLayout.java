@@ -6,7 +6,7 @@ abstract class HardwareVertexLayout {
     static PacketBuffer field_c;
     static AchievementStateRequest field_b;
 
-    final static RenderStateStack a(GraphicsRenderer param0, boolean param1) {
+    final static RenderStateStack getRendererStateSnapshot(GraphicsRenderer param0, boolean param1) {
         RenderStateStack var3 = null;
         String stackIn_17_2 = null;
         try {

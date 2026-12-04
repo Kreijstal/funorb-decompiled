@@ -20,7 +20,7 @@ final class ArchiveSourceManager {
         field_i = null;
     }
 
-    final static OpenGlSpriteTexture a(OpenGlRenderer param0, int param1, int param2, boolean param3, int param4, int param5, int param6, byte[] param7) {
+    final static OpenGlSpriteTexture createByteSpriteTexture(OpenGlRenderer param0, int param1, int param2, boolean param3, int param4, int param5, int param6, byte[] param7) {
         String stackIn_16_2 = null;
         String stackIn_19_2 = null;
         try {

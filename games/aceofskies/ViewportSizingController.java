@@ -188,7 +188,7 @@ final class ViewportSizingController {
         this.field_l.resizeViewport(this.field_u, false, this.field_c);
         if (param0 == -111) {
           TextureProviderBase.field_c = false;
-          FullscreenFocusCanvas var2 = CommonUiArchiveAndFullscreenState.a(AccountValidationOutcome.field_b, 0, this.field_c, 0, 0, this.field_u);
+          FullscreenFocusCanvas var2 = CommonUiArchiveAndFullscreenState.createFullscreenCanvas(AccountValidationOutcome.field_b, 0, this.field_c, 0, 0, this.field_u);
           if (var2 == null) {
             this.restoreWindowedSize(1);
           }
@@ -196,7 +196,7 @@ final class ViewportSizingController {
         }
         this.field_p = -7;
         TextureProviderBase.field_c = false;
-        FullscreenFocusCanvas var2Lifetime1 = CommonUiArchiveAndFullscreenState.a(AccountValidationOutcome.field_b, 0, this.field_c, 0, 0, this.field_u);
+        FullscreenFocusCanvas var2Lifetime1 = CommonUiArchiveAndFullscreenState.createFullscreenCanvas(AccountValidationOutcome.field_b, 0, this.field_c, 0, 0, this.field_u);
         if (var2Lifetime1 == null) {
           this.restoreWindowedSize(1);
         }

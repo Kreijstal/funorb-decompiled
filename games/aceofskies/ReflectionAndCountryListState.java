@@ -228,7 +228,7 @@ final class ReflectionAndCountryListState {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, GraphicsRenderer param7, byte param8, RenderSprite[] param9) {
+    final static void drawNineSliceFrame(int param0, int param1, int param2, int param3, int param4, int param5, int param6, GraphicsRenderer param7, byte param8, RenderSprite[] param9) {
         int stackIn_16_0 = 0;
         int stackIn_20_0 = 0;
         int stackIn_24_0 = 0;
@@ -237,7 +237,7 @@ final class ReflectionAndCountryListState {
         String stackIn_126_2 = null;
         boolean var28 = (AceOfSkies.obfuscationControl);
         try {
-          RenderStateStack var10 = HardwareVertexLayout.a(param7, true);
+          RenderStateStack var10 = HardwareVertexLayout.getRendererStateSnapshot(param7, true);
           if (param9 == null) {
             return;
           }

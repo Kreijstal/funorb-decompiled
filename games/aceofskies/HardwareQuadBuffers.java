@@ -73,7 +73,7 @@ final class HardwareQuadBuffers {
         }
     }
 
-    final static void a(int param0, MusicTrack param1, boolean param2, byte param3) {
+    final static void switchMidiScoreAtFullVolume(int param0, MusicTrack param1, boolean param2, byte param3) {
         try {
           int var4_int = 65 / ((56 - param3) / 36);
           DualLinkNode.field_e.switchTrack((byte) -62, param0, !param2 ? true : false, 256, param1, 1000000);
@@ -97,7 +97,7 @@ final class HardwareQuadBuffers {
         this.field_d.releaseBuffer(4665);
         if (param0 < 120) {
           MusicTrack var3 = (MusicTrack) null;
-          HardwareQuadBuffers.a(-96, (MusicTrack) null, true, (byte) 114);
+          HardwareQuadBuffers.switchMidiScoreAtFullVolume(-96, (MusicTrack) null, true, (byte) 114);
         }
     }
 
