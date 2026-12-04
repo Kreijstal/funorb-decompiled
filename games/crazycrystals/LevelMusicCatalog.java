@@ -6,7 +6,7 @@ final class LevelMusicCatalog {
     static int field_a;
     static String[] field_b;
 
-    final static void a(int param0) {
+    final static void showConnectionProgressForMenuAction(int param0) {
         RichTextWidget.showConnectionProgressDialog(param0 ^ 7);
         CampaignAndOfflineSupport.setPendingAccountMenuAction(param0 - 25541, param0);
     }

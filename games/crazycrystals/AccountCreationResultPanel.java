@@ -46,7 +46,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         field_mb = null;
     }
 
-    final static void n(int param0) {
+    final static void startCampaignPlaySession(int param0) {
         int var1_int = 0;
         RawPcmStream var4 = null;
         RawPcmStream var5 = null;
@@ -114,7 +114,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param2.message;
               if (param2.statusCode == 248) {
                 if (!param1) {
-                  QueuedKeyboardEvents.a((byte) -62);
+                  QueuedKeyboardEvents.markAppletStartupCookie((byte) -62);
                 }
                 this.field_ob = true;
                 var4 = StartupLogoAndAccountSupport.field_c;
@@ -179,7 +179,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           return;
         }
         try {
-          MirrorTile.g(108);
+          MirrorTile.showReconnectDialogWithRetainedCredentials(108);
           this.closeDialog((byte) -121);
           int var6_int = 62 / ((param0 - 83) / 36);
         } catch (RuntimeException runtimeException) {

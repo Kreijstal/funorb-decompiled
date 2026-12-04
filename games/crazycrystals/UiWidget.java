@@ -698,7 +698,7 @@ class UiWidget extends IntrusiveNode {
         }
     }
 
-    final static int a(AccountFormValue param0, int param1, AccountFormValue param2) {
+    final static int pollAccountLookupRequest(AccountFormValue param0, int param1, AccountFormValue param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -711,7 +711,7 @@ class UiWidget extends IntrusiveNode {
           if (param1 <= 84) {
             UiWidget.clearSharedIntegerTable(-54);
           }
-          stackIn_3_0 = AsyncUrlDownload.a(param2, false, (String) null, 0, param0, (byte) 84, 0);
+          stackIn_3_0 = AsyncUrlDownload.pollAccountServiceRequest(param2, false, (String) null, 0, param0, (byte) 84, 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -12,7 +12,7 @@ final class LoadingScreenState {
     final static void drawLoadingFrameToCanvas(int param0, java.awt.Canvas param1) {
         try {
           if (11 == HighScoreSubmission.field_s) {
-            KeyRevealStep.c((byte) 95);
+            KeyRevealStep.handleLoginLoadingFrame((byte) 95);
           }
           StartupRasterAndLoginSupport.drawStartupProgressDialog(WallTile.field_p, AnimatedScoreTallyPhase.field_i, (byte) -41, BallTallyStep.field_f);
           EmailLoginCredentials.drawRasterToCanvas(param1, param0, 0, 4);

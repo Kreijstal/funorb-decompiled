@@ -78,7 +78,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static void a(int param0, int param1, int param2, PuzzleTile[][] param3) {
+    final static void updateBoardTileNeighbors(int param0, int param1, int param2, PuzzleTile[][] param3) {
         try {
           LevelCompleteScene.updateSpecialTileNeighbors(param0, param3, param2, false, 1);
           if (param1 != -8383) {

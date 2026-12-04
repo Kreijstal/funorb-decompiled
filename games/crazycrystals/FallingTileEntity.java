@@ -132,11 +132,11 @@ abstract class FallingTileEntity extends PositionedTileEntity {
           stackIn_19_0 = ((var5_int & 8) == 0) ? 0 : 1;
           var7 = stackIn_19_0;
           if (var6Lifetime1 != 0) {
-            stackIn_24_0 = (!this.a(param3 - 1, (byte) 94, param2, param1)) ? 0 : 1;
+            stackIn_24_0 = (!this.checkSideColumnAndCopyAttribution(param3 - 1, (byte) 94, param2, param1)) ? 0 : 1;
             var6Lifetime1 = stackIn_24_0;
           }
           if (var7 != 0) {
-            stackIn_30_0 = (!this.a(param3 + 1, (byte) 94, param2, param1)) ? 0 : 1;
+            stackIn_30_0 = (!this.checkSideColumnAndCopyAttribution(param3 + 1, (byte) 94, param2, param1)) ? 0 : 1;
             var7 = stackIn_30_0;
           }
           if (var7 != 0) {
@@ -147,7 +147,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
             this.beginEntityMove(param2, param1, false, 0, param3, -1);
             return;
           }
-          this.field_u = this.a((byte) 68, param1, param3, param2);
+          this.field_u = this.canStartFalling((byte) 68, param1, param3, param2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -190,7 +190,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
         return 0;
     }
 
-    private final boolean c(int param0, int param1, int param2, PuzzleTile[][] param3) {
+    private final boolean hasSideColumnFallSupport(int param0, int param1, int param2, PuzzleTile[][] param3) {
         RuntimeException var5 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -294,7 +294,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
         }
     }
 
-    private final boolean a(byte param0, int param1, int param2, PuzzleTile[][] param3) {
+    private final boolean canStartFalling(byte param0, int param1, int param2, PuzzleTile[][] param3) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -327,11 +327,11 @@ abstract class FallingTileEntity extends PositionedTileEntity {
           stackIn_19_0 = (0 == (var5_int & 8)) ? 0 : 1;
           var7 = stackIn_19_0;
           if (var6 != 0) {
-            stackIn_24_0 = (!this.c(0, param1, -1 + param2, param3)) ? 0 : 1;
+            stackIn_24_0 = (!this.hasSideColumnFallSupport(0, param1, -1 + param2, param3)) ? 0 : 1;
             var6 = stackIn_24_0;
           }
           if (var7 != 0) {
-            stackIn_29_0 = (!this.c(0, param1, 1 + param2, param3)) ? 0 : 1;
+            stackIn_29_0 = (!this.hasSideColumnFallSupport(0, param1, 1 + param2, param3)) ? 0 : 1;
             var7 = stackIn_29_0;
           }
           stackIn_35_0 = (var6 != 0) || (var7 != 0);
@@ -432,7 +432,7 @@ abstract class FallingTileEntity extends PositionedTileEntity {
         }
     }
 
-    private final boolean a(int param0, byte param1, PuzzleTile[][] param2, int param3) {
+    private final boolean checkSideColumnAndCopyAttribution(int param0, byte param1, PuzzleTile[][] param2, int param3) {
         int stackIn_6_0 = 0;
         int stackIn_9_0 = 0;
         int stackIn_23_1 = 0;

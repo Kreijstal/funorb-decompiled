@@ -133,7 +133,7 @@ final class TallyExplosionOverlay extends ExplosionTileOverlay {
         if (0 >= ProgressDialog.field_V) {
           return false;
         }
-        if (!AchievementSubmission.a((byte) 117)) {
+        if (!AchievementSubmission.isLoginStartupAdvanceEnabled((byte) 117)) {
           return true;
         }
         return false;

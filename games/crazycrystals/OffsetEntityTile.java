@@ -74,7 +74,7 @@ final class OffsetEntityTile extends TileOverlay {
           SurvivalBonus.field_m = param0;
           int var4_int = 37 / ((param2 - 58) / 47);
           BouncyBall.field_F = param1;
-          TextMenuButton.a(SoftwareRasterizer.field_l / 2, -20, SoftwareRasterizer.field_d / 2);
+          TextMenuButton.setSessionMenuCenter(SoftwareRasterizer.field_l / 2, -20, SoftwareRasterizer.field_d / 2);
           DelayedIncomingPacket.setOverlayLineMetrics(param0.field_u + param0.field_A, param1.field_A, param0.field_A, param1.field_A + param1.field_u, (byte) -16);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "sl.BA(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -376,7 +376,7 @@ final class OffsetEntityTile extends TileOverlay {
         int var9 = 0;
         if (this.field_p &&
           this.field_o.field_s >= 0) {
-          var10 = RasterClipManager.a(SoftwareRasterizer.field_j, param4, 0, param4 + param1 * 2, SoftwareRasterizer.field_b);
+          var10 = RasterClipManager.pushClippedRasterArea(SoftwareRasterizer.field_j, param4, 0, param4 + param1 * 2, SoftwareRasterizer.field_b);
           if (var10 == null) {
             return;
           }
@@ -593,7 +593,7 @@ final class OffsetEntityTile extends TileOverlay {
         }
     }
 
-    final PuzzleTile e(byte param0) {
+    final PuzzleTile reorderOffsetEntityOverlay(byte param0) {
         LaserBeamTile var3;
         PositionedTileEntity var4;
         OffsetEntityTile var5;
@@ -603,7 +603,7 @@ final class OffsetEntityTile extends TileOverlay {
             return (PuzzleTile) (this);
           }
           this.field_l = var3.field_l;
-          var3.field_l = this.e((byte) -8);
+          var3.field_l = this.reorderOffsetEntityOverlay((byte) -8);
           return (PuzzleTile) ((Object) var3);
         }
         if (param0 != -8) {
@@ -616,7 +616,7 @@ final class OffsetEntityTile extends TileOverlay {
             return (PuzzleTile) (this);
           }
           this.field_l = var4.field_l;
-          var4.field_l = this.e((byte) -8);
+          var4.field_l = this.reorderOffsetEntityOverlay((byte) -8);
           return (PuzzleTile) ((Object) var4);
         }
         if (this.field_l instanceof OffsetEntityTile) {
@@ -625,7 +625,7 @@ final class OffsetEntityTile extends TileOverlay {
             0 == this.field_o.field_s &&
             !(var5.field_o.field_s > 0)) {
             this.field_l = var5.field_l;
-            var5.field_l = this.e((byte) -8);
+            var5.field_l = this.reorderOffsetEntityOverlay((byte) -8);
             return (PuzzleTile) ((Object) var5);
           }
         }

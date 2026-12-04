@@ -31,14 +31,14 @@ final class ContactListEntry extends InheritableUiStyle {
           var1 = ScoreModifierCountStep.field_o.size();
           for (var3 = 0; var3 < var1; var3++) {
             var15 = (PlayerTileEntity) (ScoreModifierCountStep.field_o.elementAt(var3));
-            NodeHashTableIterator.a(var2, var15, (byte) 118);
+            NodeHashTableIterator.expandBoundsToIncludePlayer(var2, var15, (byte) 118);
           }
         } else {
           for (var3 = 0; var3 < 3; var3++) {
             var16 = PlayerAndAccountResultSupport.field_a[var3];
             if (var16 != null) {
               var1++;
-              NodeHashTableIterator.a(var2, var16, (byte) 118);
+              NodeHashTableIterator.expandBoundsToIncludePlayer(var2, var16, (byte) 118);
             }
           }
           if (0 == var1) {

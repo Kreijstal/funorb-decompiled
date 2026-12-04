@@ -113,7 +113,7 @@ final class LevelBoardSetup {
             BoundedRandomAccessFile.field_e = 0;
             ArchivedSpriteDecoder.field_c = new int[2];
             IntrusiveDequeIterator.field_d = CipherPacketBuffer.copyPuzzleTilesWithBorder(var8, false, var7, -93, var4);
-            AccountNameAvailabilityValidator.a(var8, -8383, var7, IntrusiveDequeIterator.field_d);
+            AccountNameAvailabilityValidator.updateBoardTileNeighbors(var8, -8383, var7, IntrusiveDequeIterator.field_d);
             if (null == SpiderRevealStep.field_q ||
               !SpiderRevealStep.field_q.equals(LevelMusicCatalog.field_b[var10.field_d])) {
               SecondCrystalTallyStep.setBoardMusicTrack(FloatingScoreLabel.field_j[var10.field_d], LevelMusicCatalog.field_b[var10.field_d], (byte) 80);

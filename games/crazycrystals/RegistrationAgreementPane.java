@@ -135,7 +135,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (param4 != this.field_C) {
             return;
           }
-          MirrorTile.g(-53);
+          MirrorTile.showReconnectDialogWithRetainedCredentials(-53);
           this.field_z.closeDialog((byte) -46);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -113,7 +113,7 @@ final class TooltipRenderer {
           }
           var5[4] = (RgbSprite) ((Object) var18);
           var4.createStateStyle((byte) -124, 4).setResetBeforeApplying(false, true).setFrameSprites(46, var5);
-          var4.createStateStyle((byte) 43, 5).setFrameSprites(31, AgeValidator.a(0, 0, (byte) -70, 65793, 0)).setResetBeforeApplying(param1, true).setTextColor(-1, -98);
+          var4.createStateStyle((byte) 43, 5).setFrameSprites(31, AgeValidator.createShadedFrameStyle(0, 0, (byte) -70, 65793, 0)).setResetBeforeApplying(param1, true).setTextColor(-1, -98);
           this.field_p = (WidgetRenderer) ((Object) var4);
           var6 = new StyledWidgetRenderer(var4, true);
           var6.field_i = 0;

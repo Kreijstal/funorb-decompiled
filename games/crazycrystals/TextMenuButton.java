@@ -176,7 +176,7 @@ final class TextMenuButton extends MenuControl {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void setSessionMenuCenter(int param0, int param1, int param2) {
         if (param1 != -20) {
           short[] var4 = (short[]) null;
           TextMenuButton.readPackedShortArray((byte) -79, (CipherPacketBuffer) null, 13, (short[]) null);

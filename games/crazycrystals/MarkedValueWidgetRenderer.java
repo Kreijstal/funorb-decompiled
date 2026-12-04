@@ -73,18 +73,18 @@ final class MarkedValueWidgetRenderer implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void initializeMembershipPreviewSelection(int param0, boolean param1) {
         LevelLostEntrancePhase.field_g = 0;
         LoginMethodToken.field_f = ByteArrayPoolSupport.field_b;
         FrontendMenu.field_a = 0;
         CheckboxIconRenderer.field_b = 0;
         AwtRasterBuffer.field_f = new MenuSelectionInput(2);
-        AwtRasterBuffer.field_f.initializeSelection((byte) 41, param1, DequeWidgetContainer.a(param0, IsaacRandom.field_h, ScoreModifierCountStep.field_i), -1);
+        AwtRasterBuffer.field_f.initializeSelection((byte) 41, param1, DequeWidgetContainer.hitTestMembershipButton(param0, IsaacRandom.field_h, ScoreModifierCountStep.field_i), -1);
     }
 
-    final static void a(int param0, RgbSprite[] param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void drawFrameFromSlices(int param0, RgbSprite[] param1, int param2, int param3, int param4, int param5, int param6) {
         try {
-          BombTallyStep.a(param0, param6, param3, param1, param5, param2, param4);
+          BombTallyStep.drawNineSliceFrameWithOpacity(param0, param6, param3, param1, param5, param2, param4);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "ip.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ')');
         }

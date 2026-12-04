@@ -82,7 +82,7 @@ final class MidiPcmStream extends PcmStream {
 
     public static void clearStickyBallDescription(int param0) {
         if (param0 < 12) {
-          MidiPcmStream.f(72);
+          MidiPcmStream.queueAccountMenuActionFour(72);
         }
         field_N = null;
     }
@@ -312,7 +312,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final static void f(int param0) {
+    final static void queueAccountMenuActionFour(int param0) {
         if (param0 != -11142) {
           MidiPcmStream.clearStickyBallDescription(18);
         }
@@ -822,7 +822,7 @@ final class MidiPcmStream extends PcmStream {
         int var5 = -102 / ((param0 - 8) / 46);
     }
 
-    final synchronized void d(int param0) {
+    final synchronized void resetMidiPlayback(int param0) {
         if (param0 < 15) {
           this.allNotesOff(-8, -80);
         }

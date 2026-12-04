@@ -55,7 +55,7 @@ final class TileInspectionEntry {
         String var22;
         String var7_ref_StringLifetime1;
         var11 = CrazyCrystals.field_B;
-        var13 = RasterClipManager.a(72 + (param1 + 4), 486, 0, 534, param1 + 4);
+        var13 = RasterClipManager.pushClippedRasterArea(72 + (param1 + 4), 486, 0, 534, param1 + 4);
         var4 = -126 % ((71 - param0) / 38);
         if (var13 == null) {
           return;

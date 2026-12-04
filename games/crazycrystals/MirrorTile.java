@@ -24,7 +24,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 > -74) {
-            MirrorTile.g(-49);
+            MirrorTile.showReconnectDialogWithRetainedCredentials(-49);
           }
           var5 = param0.turnAndGetCornerSprite(13214, this.field_m);
           stackIn_3_0 = new LaserBeamTile(var5, (PuzzleTile) (this), param0);
@@ -49,8 +49,8 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         }
     }
 
-    private final void a(int param0, byte param1, int param2, int param3, boolean param4, int param5) {
-        RasterClipSnapshot var10 = RasterClipManager.a(SoftwareRasterizer.field_j, param2, 0, param0 * 2 + param2, SoftwareRasterizer.field_b);
+    private final void drawMirrorPrimaryBallLayer(int param0, byte param1, int param2, int param3, boolean param4, int param5) {
+        RasterClipSnapshot var10 = RasterClipManager.pushClippedRasterArea(SoftwareRasterizer.field_j, param2, 0, param0 * 2 + param2, SoftwareRasterizer.field_b);
         if (var10 == null) {
           return;
         }
@@ -99,7 +99,7 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final static void g(int param0) {
+    final static void showReconnectDialogWithRetainedCredentials(int param0) {
         int var1 = -38 % ((18 - param0) / 61);
         SecondaryNodeDequeIterator.showLoginProgressForCredentials(Cp1252AndClientTiming.field_a, true, SpiderClearingBonus.field_i, false);
         ContentTransitionDialog.field_U = true;
@@ -174,10 +174,10 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         if (this.field_p == null) {
           if (null == this.field_o) {
             if (var7 != 0) {
-              this.a(param3, param1, 2, param5, param2, param4);
+              this.drawMirrorSecondaryBallLayer(param3, param1, 2, param5, param2, param4);
             }
             if (var8 != 0) {
-              this.a(param1, (byte) -64, param4, param5, param3, param2);
+              this.drawMirrorPrimaryBallLayer(param1, (byte) -64, param4, param5, param3, param2);
             }
             var12 = -84 % ((param0 - 74) / 41);
             if (param1 != 24) {
@@ -220,10 +220,10 @@ final class MirrorTile extends TileOverlay implements Cloneable {
               }
             }
             if (var7 != 0) {
-              this.a(param3, param1, 2, param5, param2, param4);
+              this.drawMirrorSecondaryBallLayer(param3, param1, 2, param5, param2, param4);
             }
             if (var8 != 0) {
-              this.a(param1, (byte) -64, param4, param5, param3, param2);
+              this.drawMirrorPrimaryBallLayer(param1, (byte) -64, param4, param5, param3, param2);
             }
             var12 = -84 % ((param0 - 74) / 41);
             if (param1 != 24) {
@@ -237,10 +237,10 @@ final class MirrorTile extends TileOverlay implements Cloneable {
             }
           }
           if (var9 != 0) {
-            this.a(param3, param1, 2, param5, param2, param4);
+            this.drawMirrorSecondaryBallLayer(param3, param1, 2, param5, param2, param4);
           }
           if (var10 != 0) {
-            this.a(param1, (byte) -125, param4, param5, param3, param2);
+            this.drawMirrorPrimaryBallLayer(param1, (byte) -125, param4, param5, param3, param2);
           }
           return;
         }
@@ -300,10 +300,10 @@ final class MirrorTile extends TileOverlay implements Cloneable {
               }
             }
             if (var7Lifetime1 != 0) {
-              this.a(param3, param1, 2, param5, param2, param4);
+              this.drawMirrorSecondaryBallLayer(param3, param1, 2, param5, param2, param4);
             }
             if (var8 != 0) {
-              this.a(param1, (byte) -64, param4, param5, param3, param2);
+              this.drawMirrorPrimaryBallLayer(param1, (byte) -64, param4, param5, param3, param2);
             }
             var12Lifetime1 = -84 % ((param0 - 74) / 41);
             if (param1 == 24 &&
@@ -353,10 +353,10 @@ final class MirrorTile extends TileOverlay implements Cloneable {
               }
             }
             if (var7Lifetime1 != 0) {
-              this.a(param3, param1, 2, param5, param2, param4);
+              this.drawMirrorSecondaryBallLayer(param3, param1, 2, param5, param2, param4);
             }
             if (var8 != 0) {
-              this.a(param1, (byte) -64, param4, param5, param3, param2);
+              this.drawMirrorPrimaryBallLayer(param1, (byte) -64, param4, param5, param3, param2);
             }
             var12Lifetime1 = -84 % ((param0 - 74) / 41);
             if (param1 == 24 &&
@@ -402,10 +402,10 @@ final class MirrorTile extends TileOverlay implements Cloneable {
               }
             }
             if (var7Lifetime1 != 0) {
-              this.a(param3, param1, 2, param5, param2, param4);
+              this.drawMirrorSecondaryBallLayer(param3, param1, 2, param5, param2, param4);
             }
             if (var8 != 0) {
-              this.a(param1, (byte) -64, param4, param5, param3, param2);
+              this.drawMirrorPrimaryBallLayer(param1, (byte) -64, param4, param5, param3, param2);
             }
             var12Lifetime1 = -84 % ((param0 - 74) / 41);
             if (param1 == 24 &&
@@ -461,10 +461,10 @@ final class MirrorTile extends TileOverlay implements Cloneable {
                 }
               }
               if (var7Lifetime1 != 0) {
-                this.a(param3, param1, 2, param5, param2, param4);
+                this.drawMirrorSecondaryBallLayer(param3, param1, 2, param5, param2, param4);
               }
               if (var8 != 0) {
-                this.a(param1, (byte) -64, param4, param5, param3, param2);
+                this.drawMirrorPrimaryBallLayer(param1, (byte) -64, param4, param5, param3, param2);
               }
               var12Lifetime1 = -84 % ((param0 - 74) / 41);
               if (param1 == 24 &&
@@ -514,10 +514,10 @@ final class MirrorTile extends TileOverlay implements Cloneable {
                 }
               }
               if (var7Lifetime1 != 0) {
-                this.a(param3, param1, 2, param5, param2, param4);
+                this.drawMirrorSecondaryBallLayer(param3, param1, 2, param5, param2, param4);
               }
               if (var8 != 0) {
-                this.a(param1, (byte) -64, param4, param5, param3, param2);
+                this.drawMirrorPrimaryBallLayer(param1, (byte) -64, param4, param5, param3, param2);
               }
               var12Lifetime1 = -84 % ((param0 - 74) / 41);
               if (param1 == 24 &&
@@ -530,10 +530,10 @@ final class MirrorTile extends TileOverlay implements Cloneable {
           }
         }
         if (var9Lifetime1 != 0) {
-          this.a(param3, param1, 2, param5, param2, param4);
+          this.drawMirrorSecondaryBallLayer(param3, param1, 2, param5, param2, param4);
         }
         if (var10 != 0) {
-          this.a(param1, (byte) -125, param4, param5, param3, param2);
+          this.drawMirrorPrimaryBallLayer(param1, (byte) -125, param4, param5, param3, param2);
         }
         return;
     }
@@ -591,10 +591,10 @@ final class MirrorTile extends TileOverlay implements Cloneable {
         return this.field_m != 1 ? 4 : 8;
     }
 
-    private final void a(boolean param0, int param1, int param2, int param3, int param4, int param5) {
+    private final void drawMirrorSecondaryBallLayer(boolean param0, int param1, int param2, int param3, int param4, int param5) {
         int var8 = 0;
         int var9 = 0;
-        RasterClipSnapshot var10 = RasterClipManager.a(SoftwareRasterizer.field_j, param5, param2 - 2, param5 + param1 * 2, SoftwareRasterizer.field_b);
+        RasterClipSnapshot var10 = RasterClipManager.pushClippedRasterArea(SoftwareRasterizer.field_j, param5, param2 - 2, param5 + param1 * 2, SoftwareRasterizer.field_b);
         if (var10 != null) {
           var8 = param2 * ((-this.field_p.field_p + this.field_p.field_m) * param1) / this.field_p.field_p;
           var9 = param4 * ((-this.field_p.field_p + this.field_p.field_m) * 2) / this.field_p.field_p;

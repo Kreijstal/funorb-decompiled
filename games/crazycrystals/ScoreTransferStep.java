@@ -151,7 +151,7 @@ final class ScoreTransferStep extends ResultScenePhase {
         var3Lifetime1 = -7 % ((19 - param0) / 47);
     }
 
-    final static boolean b(int param0) {
+    final static boolean hasAppletStartupCookieMarker(int param0) {
         if (param0 >= -108) {
           return false;
         }

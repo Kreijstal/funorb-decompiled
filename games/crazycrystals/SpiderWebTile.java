@@ -462,7 +462,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
         return param0 & param1;
     }
 
-    final static void e(byte param0) {
+    final static void handleCampaignProgressReply(byte param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
@@ -523,7 +523,7 @@ final class SpiderWebTile extends TileOverlay implements Cloneable {
             GameLoginHandshake.closeGameSocket(4);
             return;
           }
-          ClientErrorReporter.reportClientError((Throwable) null, "LR1: " + IntrusiveNodeHashTable.a(-1815), 21862);
+          ClientErrorReporter.reportClientError((Throwable) null, "LR1: " + IntrusiveNodeHashTable.formatIncomingPacketDiagnostics(-1815), 21862);
           GameLoginHandshake.closeGameSocket(4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -27,7 +27,7 @@ final class ServiceAcknowledgment extends IntrusiveNode {
         field_g = null;
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, int param8) {
+    final static void rasterizeHalfBlendedFlatTriangle(byte param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, int param8) {
         RuntimeException stackIn_81_0 = null;
         StringBuilder stackIn_81_1 = null;
         String stackIn_82_2 = null;
@@ -224,7 +224,7 @@ final class ServiceAcknowledgment extends IntrusiveNode {
     }
 
     final static void showReconnectProgressDialog(byte param0) {
-        MusicPatchNode.e(-119);
+        MusicPatchNode.resetAccountDialogState(-119);
         StrongCacheEntry.field_q = true;
         int var1 = 91 % ((-59 - param0) / 58);
         NameCheckAndPixelEffects.field_d = true;

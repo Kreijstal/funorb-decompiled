@@ -44,7 +44,7 @@ final class KeyRevealStep extends KeyTallyStep {
         return (ScoreTallyStep) ((Object) new SpiderRevealStep());
     }
 
-    final static void c(byte param0) {
+    final static void handleLoginLoadingFrame(byte param0) {
         if (param0 != 95) {
           KeyRevealStep.releaseDeclaredStaticReferences(-20);
         }

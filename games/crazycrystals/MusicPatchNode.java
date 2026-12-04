@@ -42,7 +42,7 @@ final class MusicPatchNode extends IntrusiveNode {
         this.field_A = null;
     }
 
-    final static void a(boolean param0, java.awt.Canvas param1, byte param2) {
+    final static void drawStartupScreen(boolean param0, java.awt.Canvas param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -91,7 +91,7 @@ final class MusicPatchNode extends IntrusiveNode {
         }
     }
 
-    final static void e(int param0) {
+    final static void resetAccountDialogState(int param0) {
         InheritableUiStyle.field_t = false;
         NameCheckAndPixelEffects.field_d = false;
         CampaignAndOfflineSupport.setPendingAccountMenuAction(-25537, -1);

@@ -18,10 +18,10 @@ final class AccountServiceResult {
         if (param0 == 14403) {
           return;
         }
-        AccountServiceResult.a(-109, true);
+        AccountServiceResult.resendPendingAchievementRequests(-109, true);
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void resendPendingAchievementRequests(int param0, boolean param1) {
         IntrusiveNode var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -42,7 +42,7 @@ final class AccountServiceResult {
           if (!param1) {
             return;
           }
-          AccountServiceResult.a(98, true);
+          AccountServiceResult.resendPendingAchievementRequests(98, true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

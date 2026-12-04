@@ -181,7 +181,7 @@ abstract class IndexedSpriteState {
 
     final static void drawTranslucentMenuBackdrop(int param0, RgbSprite[] param1, int param2, int param3, byte param4, int param5) {
         try {
-          BombTallyStep.a(192, param2, param3, param1, param0, param5, 2);
+          BombTallyStep.drawNineSliceFrameWithOpacity(192, param2, param3, param1, param0, param5, 2);
           if (param4 != -71) {
             field_b = (String) null;
           }

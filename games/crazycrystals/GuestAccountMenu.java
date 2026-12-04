@@ -589,7 +589,7 @@ final class GuestAccountMenu extends FrontendMenu {
         if (StartupUiState.field_e[param0] == -1) {
           return true;
         }
-        if (!AsyncUrlDownload.a(100, StartupUiState.field_e[param0])) {
+        if (!AsyncUrlDownload.isClientFeatureEnabled(100, StartupUiState.field_e[param0])) {
           return false;
         }
         return true;

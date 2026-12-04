@@ -349,7 +349,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         RuntimeException decompiledCaughtException = null;
         try {
           var7 = (CharSequence) ((Object) param1);
-          var3_long = DualLinkNode.a(true, var7);
+          var3_long = DualLinkNode.hashCp1252Text31(true, var7);
           var5 = (MusicTrack) (HuffmanDecoder.field_d.findByKey(var3_long, 0));
           if (var5 == null) {
             var5 = (MusicTrack) (WhirlpoolHasher.field_a.findByKey(var3_long, 0));

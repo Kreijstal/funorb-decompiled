@@ -65,7 +65,7 @@ class SharedExplosionResources extends DualLinkNode {
         field_l = null;
     }
 
-    final static void a(ResourceArchive param0, byte[] param1, IndexedSprite[] param2, int param3) {
+    final static void initializeMembershipOfferAssets(ResourceArchive param0, byte[] param1, IndexedSprite[] param2, int param3) {
         try {
           EditableTextField.field_L = param0;
           ValidationStatusWidget.field_I[16] = TextMenuButton.field_j;

@@ -204,7 +204,7 @@ final class WeightedLruCache {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
+    final static void drawHalfBlendedGradientTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15) {
         int var17;
         var17 = CrazyCrystals.field_B;
         if (param10 != 44) {
@@ -213,22 +213,22 @@ final class WeightedLruCache {
         if (param11 <= param13) {
           if (param3 <= param13) {
             if (param3 <= param11) {
-              StickyBall.a(param6, param12, param3, param4, param13, param9, param1, param5, param11, param0, param7, param15, param8, param2, 2, SoftwareRasterizer.field_i, param14);
+              StickyBall.rasterizeHalfBlendedGradientTriangle(param6, param12, param3, param4, param13, param9, param1, param5, param11, param0, param7, param15, param8, param2, 2, SoftwareRasterizer.field_i, param14);
             } else {
-              StickyBall.a(param2, param12, param11, param5, param13, param7, param1, param4, param3, param14, param9, param15, param8, param6, 2, SoftwareRasterizer.field_i, param0);
+              StickyBall.rasterizeHalfBlendedGradientTriangle(param2, param12, param11, param5, param13, param7, param1, param4, param3, param14, param9, param15, param8, param6, 2, SoftwareRasterizer.field_i, param0);
             }
           } else {
-            StickyBall.a(param2, param5, param11, param12, param3, param8, param6, param4, param13, param15, param9, param14, param7, param1, 2, SoftwareRasterizer.field_i, param0);
+            StickyBall.rasterizeHalfBlendedGradientTriangle(param2, param5, param11, param12, param3, param8, param6, param4, param13, param15, param9, param14, param7, param1, 2, SoftwareRasterizer.field_i, param0);
           }
         } else {
           if (param3 <= param11) {
             if (param3 <= param13) {
-              StickyBall.a(param6, param4, param3, param12, param11, param8, param2, param5, param13, param15, param7, param0, param9, param1, 2, SoftwareRasterizer.field_i, param14);
+              StickyBall.rasterizeHalfBlendedGradientTriangle(param6, param4, param3, param12, param11, param8, param2, param5, param13, param15, param7, param0, param9, param1, 2, SoftwareRasterizer.field_i, param14);
             } else {
-              StickyBall.a(param1, param4, param13, param5, param11, param7, param2, param12, param3, param14, param8, param0, param9, param6, 2, SoftwareRasterizer.field_i, param15);
+              StickyBall.rasterizeHalfBlendedGradientTriangle(param1, param4, param13, param5, param11, param7, param2, param12, param3, param14, param8, param0, param9, param6, 2, SoftwareRasterizer.field_i, param15);
             }
           } else {
-            StickyBall.a(param1, param5, param13, param4, param3, param9, param6, param12, param11, param0, param8, param14, param7, param2, 2, SoftwareRasterizer.field_i, param15);
+            StickyBall.rasterizeHalfBlendedGradientTriangle(param1, param5, param13, param4, param3, param9, param6, param12, param11, param0, param8, param14, param7, param2, 2, SoftwareRasterizer.field_i, param15);
           }
         }
     }
@@ -313,7 +313,7 @@ final class WeightedLruCache {
         WeightedCacheEntry var4 = (WeightedCacheEntry) (this.field_e.get(param0, -117));
         this.removeEntry(98, var4);
         if (param1 > -66) {
-          WeightedLruCache.a(6, -67, 121, -107, 106, -115, -66, 114, 26, -103, -124, 35, 74, -126, 34, 60);
+          WeightedLruCache.drawHalfBlendedGradientTriangle(6, -67, 121, -107, 106, -115, -66, 114, 26, -103, -124, 35, 74, -126, 34, 60);
         }
     }
 

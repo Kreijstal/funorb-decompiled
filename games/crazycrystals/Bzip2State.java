@@ -55,7 +55,7 @@ final class Bzip2State {
         field_j = null;
     }
 
-    final static boolean a(byte param0, boolean param1, CharSequence param2) {
+    final static boolean hasValidDisplayNameCharacters(byte param0, boolean param1, CharSequence param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -91,7 +91,7 @@ final class Bzip2State {
         }
     }
 
-    final static String a(byte param0) {
+    final static String getPendingAppletNavigationPath(byte param0) {
         int var1 = -53 % ((param0 + 57) / 50);
         return field_z;
     }

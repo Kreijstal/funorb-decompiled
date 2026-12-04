@@ -326,7 +326,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(String param0, int param1, int param2, byte param3, int param4) {
+    final static void drawBoardHintText(String param0, int param1, int param2, byte param3, int param4) {
         try {
           int var5_int = 108 % ((param3 - 31) / 54);
           TallyExplosionOverlay.drawFadingBoardHintText(32293, 32, param1, param4, param2, param0);

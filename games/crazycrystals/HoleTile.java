@@ -108,7 +108,7 @@ final class HoleTile extends PuzzleTile implements Cloneable {
         return true;
     }
 
-    final static ResourceArchive a(boolean param0, boolean param1, int param2, int param3, int param4) {
+    final static ResourceArchive openArchiveWithCacheOptions(boolean param0, boolean param1, int param2, int param3, int param4) {
         if (param4 == 12) {
           return DisplayNameSelectionPanel.createCachedResourceArchive(param2, param4 + 86, param0, param1, false, param3);
         }

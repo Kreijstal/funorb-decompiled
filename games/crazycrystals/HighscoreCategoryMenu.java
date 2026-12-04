@@ -170,7 +170,7 @@ final class HighscoreCategoryMenu extends FrontendMenu {
         field_n = null;
     }
 
-    final static void c(int param0) {
+    final static void checkHighScoreMenuGuard(int param0) {
         if (param0 != 29537) {
           String var2 = (String) null;
           HighscoreCategoryMenu.hasFriendWithName((byte) 17, (String) null);

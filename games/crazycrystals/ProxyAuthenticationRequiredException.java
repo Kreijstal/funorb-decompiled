@@ -21,7 +21,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void updateTutorialHintOpacity(int param0) {
         int var1_int = 0;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -50,9 +50,9 @@ final class ProxyAuthenticationRequiredException extends IOException {
         }
     }
 
-    final static int a(int param0, int param1) {
+    final static int lookupFixedPointCosine(int param0, int param1) {
         if (param0 != 2047) {
-          ProxyAuthenticationRequiredException.a(11);
+          ProxyAuthenticationRequiredException.updateTutorialHintOpacity(11);
         }
         return RasterViewport.field_c[2047 & param1];
     }

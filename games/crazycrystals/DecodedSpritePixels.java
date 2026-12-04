@@ -60,7 +60,7 @@ final class DecodedSpritePixels {
         field_b = null;
     }
 
-    final static int b(byte param0) {
+    final static int getAccountLookupReplyLength(byte param0) {
         if (param0 > -62) {
           DecodedSpritePixels.clearSpriteDecoderSharedReferences((byte) -27);
           return 1;

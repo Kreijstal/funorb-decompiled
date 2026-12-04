@@ -132,7 +132,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    final static void a(int param0, int param1, int param2, RgbSprite param3, int param4, int param5) {
+    final static void drawSpriteWithHorizontalAlphaGradient(int param0, int param1, int param2, RgbSprite param3, int param4, int param5) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_36_0 = null;
         StringBuilder stackIn_36_1 = null;
@@ -168,7 +168,7 @@ class InteractiveWidget extends UiWidget {
           var9 = 0;
           if (param1 != 617553576) {
             var21 = (RgbSprite) null;
-            InteractiveWidget.a(-79, 70, -75, (RgbSprite) null, 95, -72);
+            InteractiveWidget.drawSpriteWithHorizontalAlphaGradient(-79, 70, -75, (RgbSprite) null, 95, -72);
           }
           var10 = param3.field_u;
           var11 = param3.field_l;

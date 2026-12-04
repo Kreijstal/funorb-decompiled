@@ -5,7 +5,7 @@ abstract class ByteStorage {
     static int field_a;
     static RgbSprite field_b;
 
-    final static void b(int param0) {
+    final static void drawGameHudAndSidebar(int param0) {
         int stackIn_138_0 = 0;
         int stackIn_141_0 = 0;
         RgbSprite[] stackIn_142_1 = null;
@@ -83,7 +83,7 @@ abstract class ByteStorage {
           var1_int = 480;
           if (!AlternateUsernameLoginCredentials.field_n &&
             AlternateUsernameLoginCredentials.field_p == null &&
-            !FullscreenStatusDialog.d(false)) {
+            !FullscreenStatusDialog.pollLoginRetryReadiness(false)) {
             if (DebouncedFieldValidator.field_a == null) {
               if (ModalDialog.field_D instanceof LevelCompleteScene) {
                 var1_int -= 20;
@@ -104,7 +104,7 @@ abstract class ByteStorage {
           if (!PlayerLevelStatistics.field_a ||
             DebouncedFieldValidator.field_a != null) {
             SoftwareRasterizer.setClip(480, 54, 640, 168);
-            BombTallyStep.a(160, 54, 116, LoginCredentials.field_b, 480, 160, 2);
+            BombTallyStep.drawNineSliceFrameWithOpacity(160, 54, 116, LoginCredentials.field_b, 480, 160, 2);
             SoftwareRasterizer.resetClip();
           }
           boolean decompiledFrameCompleted0 = true;
@@ -112,12 +112,12 @@ abstract class ByteStorage {
           if (null == DebouncedFieldValidator.field_a) {
             if (!PlayerLevelStatistics.field_a) {
               SoftwareRasterizer.setClip(480, 168, 640, 270);
-              BombTallyStep.a(160, 166, 106, LoginCredentials.field_b, 480, 160, 2);
+              BombTallyStep.drawNineSliceFrameWithOpacity(160, 166, 106, LoginCredentials.field_b, 480, 160, 2);
               SoftwareRasterizer.resetClip();
               var2 = 480;
               if (!AlternateUsernameLoginCredentials.field_n &&
                 null == AlternateUsernameLoginCredentials.field_p &&
-                !FullscreenStatusDialog.d(false)) {
+                !FullscreenStatusDialog.pollLoginRetryReadiness(false)) {
                 if (!(ModalDialog.field_D instanceof LevelCompleteScene)) {
                   var2 -= 40;
                   if (var11 != 0) {
@@ -128,7 +128,7 @@ abstract class ByteStorage {
                 }
               }
               SoftwareRasterizer.setClip(480, 270, 640, var2);
-              BombTallyStep.a(160, 268, -268 + var2, LoginCredentials.field_b, 480, 160, 2);
+              BombTallyStep.drawNineSliceFrameWithOpacity(160, 268, -268 + var2, LoginCredentials.field_b, 480, 160, 2);
               SoftwareRasterizer.resetClip();
               var3_int = 182;
               var4_int = 0;
@@ -150,7 +150,7 @@ abstract class ByteStorage {
                 if (!AlternateUsernameLoginCredentials.field_n &&
                   AlternateUsernameLoginCredentials.field_p == null &&
                   null == ModalDialog.field_D &&
-                  !FullscreenStatusDialog.d(false)) {
+                  !FullscreenStatusDialog.pollLoginRetryReadiness(false)) {
                   FriendlyFirePenalty.field_l.drawParagraph(EncodedNameLoginCredentials.field_i, 484, -FriendlyFirePenalty.field_l.field_o + 15 + 4 + var3_int, 152, 1000, 16760896, -1, 1, 0, 20);
                   if (ScoreModifierCountStep.field_o.isEmpty() &&
                     ResizableModalDialog.field_O == 0 &&
@@ -176,18 +176,18 @@ abstract class ByteStorage {
             }
             if ((decompiledFrameRemainder1) &&
               (decompiledFrameCompleted0)) {
-              BombTallyStep.a(160, 54, var1_int - 54, LoginCredentials.field_b, 480, 160, param0 ^ 482);
+              BombTallyStep.drawNineSliceFrameWithOpacity(160, 54, var1_int - 54, LoginCredentials.field_b, 480, 160, param0 ^ 482);
               if ((ScoreModifierCountStep.field_o.isEmpty()) &&
                 (ResizableModalDialog.field_O == 0) &&
                 (ReflectionCheckAndCameraState.field_d == null) &&
                 (!(ModalDialog.field_D instanceof LevelCompleteScene)) &&
                 (!FriendlyFirePenalty.field_i)) {
                 SoftwareRasterizer.setClip(484, 58, 636, var1_int - 4);
-                StripedProgressWidget.d((byte) -51);
+                StripedProgressWidget.drawTutorialBoardHints((byte) -51);
                 SoftwareRasterizer.resetClip();
                 if (var11 != 0) {
                   SoftwareRasterizer.setClip(480, 168, 640, var1_int);
-                  BombTallyStep.a(160, 166, -166 + var1_int, LoginCredentials.field_b, 480, 160, param0 - 478);
+                  BombTallyStep.drawNineSliceFrameWithOpacity(160, 166, -166 + var1_int, LoginCredentials.field_b, 480, 160, param0 - 478);
                   SoftwareRasterizer.resetClip();
                   DebouncedFieldValidator.field_a.drawTileInspectionPanel(-51);
                 }
@@ -195,7 +195,7 @@ abstract class ByteStorage {
             }
           } else {
             SoftwareRasterizer.setClip(480, 168, 640, var1_int);
-            BombTallyStep.a(160, 166, -166 + var1_int, LoginCredentials.field_b, 480, 160, param0 - 478);
+            BombTallyStep.drawNineSliceFrameWithOpacity(160, 166, -166 + var1_int, LoginCredentials.field_b, 480, 160, param0 - 478);
             SoftwareRasterizer.resetClip();
             DebouncedFieldValidator.field_a.drawTileInspectionPanel(-51);
           }
@@ -203,7 +203,7 @@ abstract class ByteStorage {
             boolean decompiledFrameRemainder0 = true;
             if (!AlternateUsernameLoginCredentials.field_n &&
               AlternateUsernameLoginCredentials.field_p == null &&
-              !FullscreenStatusDialog.d(false)) {
+              !FullscreenStatusDialog.pollLoginRetryReadiness(false)) {
               var2 = 476;
               if (null != DebouncedFieldValidator.field_a) {
                 if (ScoreModifierCountStep.field_i >= 480 &&
@@ -221,7 +221,7 @@ abstract class ByteStorage {
                 } else {
                   stackIn_142_1 = TextHotspotBounds.field_g;
                 }
-                MarkedValueWidgetRenderer.a(stackIn_141_0, stackIn_142_1, 160, 20, 2, 480, var2 - 16);
+                MarkedValueWidgetRenderer.drawFrameFromSlices(stackIn_141_0, stackIn_142_1, 160, 20, 2, 480, var2 - 16);
                 stackIn_145_0 = var2;
                 stackIn_145_1 = false;
                 if (var3_intLifetime1 == 0) {
@@ -274,7 +274,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_184_1 = Spider.field_x;
                   }
-                  MarkedValueWidgetRenderer.a(stackIn_183_0, stackIn_184_1, 160, 20, 2, 480, -16 + var2);
+                  MarkedValueWidgetRenderer.drawFrameFromSlices(stackIn_183_0, stackIn_184_1, 160, 20, 2, 480, -16 + var2);
                   stackIn_187_0 = var2;
                   stackIn_187_1 = false;
                   if (var3_intLifetime1Lifetime1 != 0) {
@@ -309,7 +309,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_212_1 = TextHotspotBounds.field_g;
                   }
-                  MarkedValueWidgetRenderer.a(stackIn_211_0, stackIn_212_1, 160, 20, 2, 480, -16 + var2);
+                  MarkedValueWidgetRenderer.drawFrameFromSlices(stackIn_211_0, stackIn_212_1, 160, 20, 2, 480, -16 + var2);
                   stackIn_215_0 = var2;
                   stackIn_215_1 = false;
                   if (var3_intLifetime1Lifetime2 != 0) {
@@ -342,7 +342,7 @@ abstract class ByteStorage {
                   } else {
                     stackIn_237_1 = TextHotspotBounds.field_g;
                   }
-                  MarkedValueWidgetRenderer.a(stackIn_236_0, stackIn_237_1, 160, 20, 2, 480, var2 - 16);
+                  MarkedValueWidgetRenderer.drawFrameFromSlices(stackIn_236_0, stackIn_237_1, 160, 20, 2, 480, var2 - 16);
                   stackIn_240_0 = var2;
                   stackIn_240_1 = false;
                   if (var3_intLifetime1Lifetime3 != 0) {
@@ -363,7 +363,7 @@ abstract class ByteStorage {
               }
             }
             SoftwareRasterizer.setClip(0, 0, 640, 54);
-            MarkedValueWidgetRenderer.a(224, ByteArrayPoolSupport.field_d, 162, 56, 2, 480, 0);
+            MarkedValueWidgetRenderer.drawFrameFromSlices(224, ByteArrayPoolSupport.field_d, 162, 56, 2, 480, 0);
             SoftwareRasterizer.resetClip();
             var2 = CampaignAndOfflineSupport.field_a.size();
             stackIn_247_0 = 1;

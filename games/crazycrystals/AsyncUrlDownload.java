@@ -185,13 +185,13 @@ final class AsyncUrlDownload implements Runnable {
         return false;
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isClientFeatureEnabled(int param0, int param1) {
         if (-1 == param1) {
           return true;
         }
         if (param0 != 100) {
           AccountFormValue var3 = (AccountFormValue) null;
-          AsyncUrlDownload.a((AccountFormValue) null, false, (String) null, 83, (AccountFormValue) null, (byte) -124, -103);
+          AsyncUrlDownload.pollAccountServiceRequest((AccountFormValue) null, false, (String) null, 83, (AccountFormValue) null, (byte) -124, -103);
         }
         return (1 << param1 & IntHashTable.field_c) != 0 ? true : false;
     }
@@ -227,7 +227,7 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static int a(AccountFormValue param0, boolean param1, String param2, int param3, AccountFormValue param4, byte param5, int param6) {
+    final static int pollAccountServiceRequest(AccountFormValue param0, boolean param1, String param2, int param3, AccountFormValue param4, byte param5, int param6) {
         int var12 = 0;
         int stackIn_7_0 = 0;
         PacketBuffer stackIn_13_0 = null;
@@ -350,7 +350,7 @@ final class AsyncUrlDownload implements Runnable {
                 AccountDialogActions.field_b = -1;
                 ScoreTallyRevealPhase.field_k = StartupUiState.field_b;
               } else {
-                PlayerTileEntity.tryReadGameConnectionBytes(DecodedSpritePixels.b((byte) -123), (byte) 75);
+                PlayerTileEntity.tryReadGameConnectionBytes(DecodedSpritePixels.getAccountLookupReplyLength((byte) -123), (byte) 75);
                 LevelCompleteScene.field_f = new Boolean(MeshMaterial.readBooleanByte(ConfirmedEmailAvailabilityValidator.field_n, -2));
                 ConfirmedEmailAvailabilityValidator.field_n.position = 0;
               }

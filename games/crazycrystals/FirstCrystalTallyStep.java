@@ -27,7 +27,7 @@ abstract class FirstCrystalTallyStep extends TileScoreTallyStep {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            FrameTimer.a(var1, -9129);
+            FrameTimer.writeReflectionCheckReply(var1, -9129);
             HighScoreNameEntry.field_f.backpatchByteLength((byte) 47, var1.position - var2);
           }
           if (param0 == 0) {
@@ -118,7 +118,7 @@ abstract class FirstCrystalTallyStep extends TileScoreTallyStep {
           SaveResultsAndMembershipSupport.field_a = LabeledWidgetContainer.field_F;
           var3 = param2;
           LoginMethodToken.field_g = LoginMethodToken.field_g + var3;
-          AccountCreationResultPanel.n(-26);
+          AccountCreationResultPanel.startCampaignPlaySession(-26);
           MouseInputHandler.field_b = null;
           Bzip2State.field_n = 0;
           BouncyBall.field_C = 0;

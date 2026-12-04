@@ -284,7 +284,7 @@ final class StripedProgressWidget extends UiWidget {
         int var4 = 111 / ((param0 + 60) / 40);
     }
 
-    final static void d(byte param0) {
+    final static void drawTutorialBoardHints(byte param0) {
         int var2;
         int var3;
         int var4;
@@ -300,39 +300,39 @@ final class StripedProgressWidget extends UiWidget {
         var4 = -var3 + 264;
         if (PlayerExplosionAnimation.field_o != 0) {
           if (PlayerExplosionAnimation.field_o == 1) {
-            WhirlpoolHasher.a(LaserBeamTile.field_o, var4, 1, (byte) -53, 1);
-            WhirlpoolHasher.a(ClientExceptionSupport.field_b, var4, 9, (byte) 89, 9);
+            WhirlpoolHasher.drawBoardHintText(LaserBeamTile.field_o, var4, 1, (byte) -53, 1);
+            WhirlpoolHasher.drawBoardHintText(ClientExceptionSupport.field_b, var4, 9, (byte) 89, 9);
             TallyExplosionOverlay.drawFadingBoardHintText(32293, CipherPacketBuffer.field_k[1], var4, 12, 9, ProxySocketConnector.field_f);
-            WhirlpoolHasher.a(BallClearingBonus.field_g, var4, 14, (byte) 116, 14);
+            WhirlpoolHasher.drawBoardHintText(BallClearingBonus.field_g, var4, 14, (byte) 116, 14);
           } else {
             if (PlayerExplosionAnimation.field_o != 2) {
               if (PlayerExplosionAnimation.field_o == 3) {
-                WhirlpoolHasher.a(TextCountingAndTutorialAssets.field_c, var4, 5, (byte) 102, 5);
-                WhirlpoolHasher.a(ScoreModifierRevealStep.field_i, var4, 10, (byte) -67, 10);
-                WhirlpoolHasher.a(EmailValidationError.field_b, var4, 13, (byte) 101, 13);
-                WhirlpoolHasher.a(MeshMaterial.field_a, var4, 19, (byte) -57, 19);
+                WhirlpoolHasher.drawBoardHintText(TextCountingAndTutorialAssets.field_c, var4, 5, (byte) 102, 5);
+                WhirlpoolHasher.drawBoardHintText(ScoreModifierRevealStep.field_i, var4, 10, (byte) -67, 10);
+                WhirlpoolHasher.drawBoardHintText(EmailValidationError.field_b, var4, 13, (byte) 101, 13);
+                WhirlpoolHasher.drawBoardHintText(MeshMaterial.field_a, var4, 19, (byte) -57, 19);
               } else {
-                WhirlpoolHasher.a(ThreadSleepSupport.field_a, var4, 3, (byte) 119, 3);
-                WhirlpoolHasher.a(LevelRestartAndClientServices.field_c, var4, 3, (byte) -71, 6);
+                WhirlpoolHasher.drawBoardHintText(ThreadSleepSupport.field_a, var4, 3, (byte) 119, 3);
+                WhirlpoolHasher.drawBoardHintText(LevelRestartAndClientServices.field_c, var4, 3, (byte) -71, 6);
                 TallyExplosionOverlay.drawFadingBoardHintText(32293, CipherPacketBuffer.field_k[0], var4, 9, 9, DraggableWidgetContainer.field_M);
                 TallyExplosionOverlay.drawFadingBoardHintText(32293, CipherPacketBuffer.field_k[1], var4, 13, 12, SpatialSoundEffect.field_f);
                 TallyExplosionOverlay.drawFadingBoardHintText(32293, CipherPacketBuffer.field_k[1], var4, 25, 25, OffsetSparkBurstOverlay.field_o);
                 TallyExplosionOverlay.drawFadingBoardHintText(32293, CipherPacketBuffer.field_k[2], var4, 28, 27, GameAppletShell.field_f);
               }
             } else {
-              WhirlpoolHasher.a(SecondaryIntrusiveHashTable.field_g, var4, 2, (byte) -94, 1);
-              WhirlpoolHasher.a(MembershipBenefitsMenu.field_i, var4, 2, (byte) -67, 5);
-              WhirlpoolHasher.a(FrameTimer.field_c, var4, 12, (byte) 97, 12);
-              WhirlpoolHasher.a(SaveResultsAndMembershipSupport.field_f, var4, 19, (byte) -38, 19);
-              WhirlpoolHasher.a(TeleportTile.field_q, var4, 24, (byte) 122, 24);
-              WhirlpoolHasher.a(DraggableWidgetContainer.field_C, var4, 30, (byte) 103, 30);
+              WhirlpoolHasher.drawBoardHintText(SecondaryIntrusiveHashTable.field_g, var4, 2, (byte) -94, 1);
+              WhirlpoolHasher.drawBoardHintText(MembershipBenefitsMenu.field_i, var4, 2, (byte) -67, 5);
+              WhirlpoolHasher.drawBoardHintText(FrameTimer.field_c, var4, 12, (byte) 97, 12);
+              WhirlpoolHasher.drawBoardHintText(SaveResultsAndMembershipSupport.field_f, var4, 19, (byte) -38, 19);
+              WhirlpoolHasher.drawBoardHintText(TeleportTile.field_q, var4, 24, (byte) 122, 24);
+              WhirlpoolHasher.drawBoardHintText(DraggableWidgetContainer.field_C, var4, 30, (byte) 103, 30);
             }
           }
         } else {
-          WhirlpoolHasher.a(KeyboardFrameStateSupport.field_d, var4, 3, (byte) -115, 3);
-          WhirlpoolHasher.a(HighscoreCategoryMenu.field_m, var4, 6, (byte) -38, 6);
-          WhirlpoolHasher.a(TextLayout.field_f, var4, 9, (byte) -63, 9);
-          WhirlpoolHasher.a(MembershipAndSessionMenuSupport.field_c, var4, 14, (byte) 86, 14);
+          WhirlpoolHasher.drawBoardHintText(KeyboardFrameStateSupport.field_d, var4, 3, (byte) -115, 3);
+          WhirlpoolHasher.drawBoardHintText(HighscoreCategoryMenu.field_m, var4, 6, (byte) -38, 6);
+          WhirlpoolHasher.drawBoardHintText(TextLayout.field_f, var4, 9, (byte) -63, 9);
+          WhirlpoolHasher.drawBoardHintText(MembershipAndSessionMenuSupport.field_c, var4, 14, (byte) 86, 14);
         }
     }
 

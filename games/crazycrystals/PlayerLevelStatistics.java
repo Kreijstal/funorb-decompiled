@@ -19,7 +19,7 @@ final class PlayerLevelStatistics {
 
     public static void clearSharedSecretAchievementText(byte param0) {
         if (param0 != -114) {
-          PlayerLevelStatistics.a(67, -67);
+          PlayerLevelStatistics.updateStartupLogoRotationTransform(67, -67);
         }
         field_n = null;
     }
@@ -51,7 +51,7 @@ final class PlayerLevelStatistics {
         return (this.field_k[param1 >> 5] & 1 << (param1 & 31)) != 0 ? true : false;
     }
 
-    final static void a(int param0, int param1) {
+    final static void updateStartupLogoRotationTransform(int param0, int param1) {
         int var2;
         int var3;
         int var4;

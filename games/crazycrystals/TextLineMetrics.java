@@ -28,7 +28,7 @@ final class TextLineMetrics {
         return 0;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean getAccountCreationOption(byte param0) {
         if (param0 != 78) {
           return false;
         }

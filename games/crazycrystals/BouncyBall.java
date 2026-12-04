@@ -94,14 +94,14 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         return new AccountFormValue(BallRevealStep.getLoginIdentifierForAccountFlow(61), SecondaryIntrusiveDeque.isAccountNameValidationPending((byte) -102));
     }
 
-    private final void b(int param0, boolean param1, int param2, int param3, int param4, int param5) {
+    private final void drawBallRotationMarks(int param0, boolean param1, int param2, int param3, int param4, int param5) {
         if (this.field_G != 0) {
-          this.a(param1, param3, 23179, param5, param2, -1, 0.0, param0);
-          this.a(param1, param3, 23179, param5, param2, 1, 1.5707963267948966, param0);
+          this.drawBallAxialRotationMarks(param1, param3, 23179, param5, param2, -1, 0.0, param0);
+          this.drawBallAxialRotationMarks(param1, param3, 23179, param5, param2, 1, 1.5707963267948966, param0);
         }
         if (0 != this.field_x) {
-          this.a(param1, param2, param3, -1, param0, param5, (byte) -105, 0.0);
-          this.a(param1, param2, param3, 1, param0, param5, (byte) -105, 1.5707963267948966);
+          this.drawBallDiagonalRotationMarks(param1, param2, param3, -1, param0, param5, (byte) -105, 0.0);
+          this.drawBallDiagonalRotationMarks(param1, param2, param3, 1, param0, param5, (byte) -105, 1.5707963267948966);
         }
         int var7 = 100 / ((param4 + 50) / 33);
     }
@@ -524,7 +524,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           this.passesWebUpdatesToUnderlyingTile(3);
         }
         if (this.field_v) {
-          this.b(param3, false, param2, param4, -5, param1);
+          this.drawBallRotationMarks(param3, false, param2, param4, -5, param1);
         }
         if (param2 == 24 &&
           param3 == 24) {
@@ -539,7 +539,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           }
         }
         if (this.field_v) {
-          this.b(param3, true, param2, param4, 2, param1);
+          this.drawBallRotationMarks(param3, true, param2, param4, 2, param1);
         }
     }
 
@@ -558,7 +558,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           AccountCreationAndBoardSupport.field_d = param3;
           var4 = ClientServicesAndAudioState.field_c;
           synchronized (var4) {
-            PlayerTileEntity.field_x.d(62);
+            PlayerTileEntity.field_x.resetMidiPlayback(62);
             ClientServicesAndAudioState.field_c.flushAndMarkDrainCheck();
           }
           SingleChildWidgetContainer.field_x = null;
@@ -618,7 +618,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    private final void a(boolean param0, int param1, int param2, int param3, int param4, int param5, double param6, int param7) {
+    private final void drawBallAxialRotationMarks(boolean param0, int param1, int param2, int param3, int param4, int param5, double param6, int param7) {
         boolean stackIn_4_0 = false;
         int stackIn_5_1 = 0;
         int stackIn_11_0 = 0;
@@ -783,7 +783,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    private final void a(boolean param0, int param1, int param2, int param3, int param4, int param5, byte param6, double param7) {
+    private final void drawBallDiagonalRotationMarks(boolean param0, int param1, int param2, int param3, int param4, int param5, byte param6, double param7) {
         int stackIn_5_0 = 0;
         int stackIn_8_1 = 0;
         int stackIn_13_0 = 0;
@@ -880,7 +880,7 @@ final class BouncyBall extends PositionedTileEntity implements Cloneable {
           LoginPanel.field_N.applySpatialMix((byte) -16);
           SaveResultsAndMembershipSupport.field_c.applySpatialMix((byte) -84);
           QuickChatAndSoundState.field_a.applySpatialMix((byte) -94);
-          KeyCountStep.b(false);
+          KeyCountStep.releaseBoardSoundPlayers(false);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "gh.GC(" + param0 + ')');
         }

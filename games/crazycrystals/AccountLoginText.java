@@ -6,7 +6,7 @@ final class AccountLoginText {
     static int[] field_b;
     static String field_c;
 
-    final static void a(byte param0) {
+    final static void advanceStartupLogoFrame(byte param0) {
         if (0 - AccountCreationAndBoardSupport.field_a == ClientTextEncoding.field_c) {
           if (param0 == -82) {
             ClientTextEncoding.field_c = ClientTextEncoding.field_c + 1;

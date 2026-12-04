@@ -184,7 +184,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static int a(int param0, int param1, int param2) {
+    final static int hitTestMembershipButton(int param0, int param1, int param2) {
         if (CheckboxRenderer.field_a == null) {
           return -1;
         }

@@ -122,7 +122,7 @@ class EncodedNameLoginCredentials extends LoginCredentials {
             RgbSprite[] var5 = (RgbSprite[]) null;
             EncodedNameLoginCredentials.configureMenuThemeFromSprites((BitmapFont) null, (BitmapFont) null, true, false, 27, -113, -121, 67, 2, -38, (RgbSprite[]) null, (RgbSprite[]) null, 66, -114, 40, 57, 65);
           }
-          MusicPatchNode.e(-125);
+          MusicPatchNode.resetAccountDialogState(-125);
           LastCrystalBonus.field_g.closeAllDialogs((byte) -100);
           GameConnectionStage.field_b = new LoginPanel(DialogMessagePane.field_G, (String) null, NameCheckAndPixelEffects.field_d, param1, param0);
           MouseWheelInput.field_d = new StandardContentDialog(LastCrystalBonus.field_g, GameConnectionStage.field_b);

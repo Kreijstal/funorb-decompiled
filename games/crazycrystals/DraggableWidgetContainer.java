@@ -110,7 +110,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         RasterClipSnapshot var29 = null;
         var28 = CrazyCrystals.field_B;
         try {
-          var29 = RasterClipManager.a(param7 + param3, param5, 0, param5 + param2, param7);
+          var29 = RasterClipManager.pushClippedRasterArea(param7 + param3, param5, 0, param5 + param2, param7);
           if (var29 == null) {
             return;
           }

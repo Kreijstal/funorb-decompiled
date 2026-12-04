@@ -156,7 +156,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           }
           boolean decompiledFrameRemainder2 = true;
           SecondaryIntrusiveDeque.field_d = SecondaryIntrusiveDeque.field_d + 1;
-          RadialSelectorWidget.a(IntrusiveDequeIterator.field_d, ServicePayloadRequest.field_f, MostCrystalsBonus.field_i, (byte) -26);
+          RadialSelectorWidget.refreshInteriorTileBoardState(IntrusiveDequeIterator.field_d, ServicePayloadRequest.field_f, MostCrystalsBonus.field_i, (byte) -26);
           if (!AlternateUsernameLoginCredentials.field_n) {
             boolean decompiledFrameRemainder1 = true;
             if (ScoreModifierCountStep.field_o.isEmpty() ||
@@ -225,7 +225,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             if ((decompiledFrameRemainder2) &&
               (ScoreModifierCountStep.field_o.isEmpty())) {
               IntrusiveDequeIterator.field_e = IntrusiveDequeIterator.field_e + 1;
-              DualLinkNode.a(ServicePayloadRequest.field_f, -2, MostCrystalsBonus.field_i, IntrusiveDequeIterator.field_d);
+              DualLinkNode.initializeTileBoardInteractions(ServicePayloadRequest.field_f, -2, MostCrystalsBonus.field_i, IntrusiveDequeIterator.field_d);
               if (0 == ResizableModalDialog.field_O) {
                 EmailLoginCredentials.field_i = ContactListEntry.computePlayerCameraTarget((byte) -125);
                 if (EmailLoginCredentials.field_i == null) {
@@ -350,7 +350,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                     CampaignAndOfflineSupport.recordAchievementUnlock(1, LevelProgressUpdate.field_h, WeightedLruCache.field_a, 240, SessionMenuAndScoreState.field_j, 15, SaveResultsAndMembershipSupport.field_a);
                   }
                 }
-                if (AsyncUrlDownload.a(100, 0) &&
+                if (AsyncUrlDownload.isClientFeatureEnabled(100, 0) &&
                   PlayerExplosionAnimation.field_o - MusicPatch.field_h == 12) {
                   CampaignAndOfflineSupport.recordAchievementUnlock(1, LevelProgressUpdate.field_h, WeightedLruCache.field_a, 239, SessionMenuAndScoreState.field_j, 16, SaveResultsAndMembershipSupport.field_a);
                 }
@@ -370,7 +370,7 @@ public final class CrazyCrystals extends NetworkGameClient {
             null == ReflectionCheckAndCameraState.field_d &&
             !(ModalDialog.field_D instanceof LevelCompleteScene) &&
             !FriendlyFirePenalty.field_i)) {
-            ProxyAuthenticationRequiredException.a(127);
+            ProxyAuthenticationRequiredException.updateTutorialHintOpacity(127);
           }
           if (!AlternateUsernameLoginCredentials.field_n &&
             WallTile.field_v != 0) {
@@ -938,7 +938,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           }
           var2 = BombCountStep.getActiveGameCanvas(128);
           if (TallyExplosionOverlay.shouldDrawStartupScreen((byte) 114)) {
-            MusicPatchNode.a(DisplayMode.useFullscreenStartupLayout((byte) 2), var2, (byte) -59);
+            MusicPatchNode.drawStartupScreen(DisplayMode.useFullscreenStartupLayout((byte) 2), var2, (byte) -59);
             return;
           }
           if (!DualLinkNode.field_i) {
@@ -955,7 +955,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           if (null == MouseInputHandler.field_b) {
             if (LevelLostScene.field_m) {
               MarkedValueWidget.drawGameBoardWithOverlay(-26477);
-              ByteStorage.b(480);
+              ByteStorage.drawGameHudAndSidebar(480);
             }
             if (!ByteStorageAndMenuSupport.isSessionMenuActive(136)) {
               if (null != AlternateUsernameLoginCredentials.field_p) {
@@ -971,7 +971,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                   CrazyCrystals.drawSplitBoardTransition(0, var6, 0, var3, var5_ref_int__, var4_ref_int__, 0, var7);
                 }
               }
-              decompiledFrameRemainder0 = !(!FullscreenStatusDialog.d(false));
+              decompiledFrameRemainder0 = !(!FullscreenStatusDialog.pollLoginRetryReadiness(false));
               if (decompiledFrameRemainder0) {
                 if (RegistrationAgreementPane.field_E == null) {
                   stackIn_43_0 = LoginMethodToken.field_d;
@@ -1214,9 +1214,9 @@ public final class CrazyCrystals extends NetworkGameClient {
             LevelMenuRow.field_q = HighScoreSubmission.loadNamedAlphaBitmapFont(CipherPacketBuffer.field_p, 0, "fonts_smallfont", ResultScenePhase.field_d, "");
             var3 = CipherPacketBuffer.field_p.getFileByName(7693, "fonts_largefont", "");
             var4_ref_wj__ = SafeTile.loadNamedIndexedSprites(ResultScenePhase.field_d, "fonts_largefont", "", false);
-            SharedExplosionResources.a(ResultScenePhase.field_d, var3, var4_ref_wj__, 8);
+            SharedExplosionResources.initializeMembershipOfferAssets(ResultScenePhase.field_d, var3, var4_ref_wj__, 8);
             FriendlyFirePenalty.field_l = IndexedSpriteState.createBitmapFontFromGlyphSprites(0, var4_ref_wj__, var3);
-            ScoreTallyRevealPhase.field_m = CampaignProgressRequest.a(new int[]{}, (byte) 80, 1, var3, var4_ref_wj__);
+            ScoreTallyRevealPhase.field_m = CampaignProgressRequest.buildOutlinedBitmapFont(new int[]{}, (byte) 80, 1, var3, var4_ref_wj__);
             var5 = ScoreTallyRevealPhase.field_m.field_K[0].length;
             array$0 = new int[var5];
             ScoreTallyRevealPhase.field_m.field_K[1] = array$0;
@@ -1720,7 +1720,7 @@ public final class CrazyCrystals extends NetworkGameClient {
           KeyboardFrameStateSupport.field_e = 16760896;
           SpriteGeometry.field_s = 0;
           PasswordValidator.field_i = 1;
-          SpiderAttackPlayerAnimation.c((byte) 107);
+          SpiderAttackPlayerAnimation.clearClientFeatureFlags((byte) 107);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "CrazyCrystals.H(" + param0 + ')');
         }
@@ -1768,14 +1768,14 @@ public final class CrazyCrystals extends NetworkGameClient {
           }
           if (!TallyExplosionOverlay.shouldDrawStartupScreen((byte) -9)) {
             if (!DualLinkNode.field_i) {
-              ReflectionCheckRequest.a(CheckboxWidget.field_H, -118);
+              ReflectionCheckRequest.pollPendingAccountDialogInput(CheckboxWidget.field_H, -118);
               this.loadGameStartupAssets(true, (byte) -81);
             }
             boolean decompiledFrameRemainder1 = true;
             if (DualLinkNode.field_i) {
               if (SecondCrystalRevealStep.isCampaignReadyToPlay(true)) {
                 if (!ByteStorageAndMenuSupport.isSessionMenuActive(136)) {
-                  if (FullscreenStatusDialog.d(false)) {
+                  if (FullscreenStatusDialog.pollLoginRetryReadiness(false)) {
                     if (TeleportTile.field_w <= 0) {
                       if (SpiderCountStep.field_o) {
                         Cp1252AndClientTiming.setTargetFrameRate(false, 50);
@@ -1791,7 +1791,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                       stackIn_69_1 = (RegistrationAgreementPane.field_E != null);
                       var2_int = ProgressMessageDialog.pollAccountMenuActions((NetworkGameClient) (this), stackIn_69_1, 10);
                       if (var2_int == 2364824) {
-                        ServicePayloadRequest.a(33423575);
+                        ServicePayloadRequest.checkClientInitializationGuard(33423575);
                       }
                       if (var2_int == 1) {
                         PlayerResultState.exitFullscreenMode(false);
@@ -1841,7 +1841,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                         }
                         decompiledFrameRemainder1 = (0 == Bzip2State.field_n);
                         if (decompiledFrameRemainder1) {
-                          LoginPanel.j(17);
+                          LoginPanel.finishCampaignSession(17);
                           decompiledFrameRemainder1 = (var5 != 0);
                         }
                       }
@@ -1876,7 +1876,7 @@ public final class CrazyCrystals extends NetworkGameClient {
                     if (var2 != null) {
                       var2.decreaseBackgroundFade(-1);
                     }
-                    var4 = TextLayout.a(true);
+                    var4 = TextLayout.pollSessionMenuAction(true);
                     if (3 == var4) {
                       MarkedValueWidget.requestFullscreenMode(-32056, true);
                     }
@@ -1904,12 +1904,12 @@ public final class CrazyCrystals extends NetworkGameClient {
                     }
                   }
                   if (var5 != 0) {
-                    ReflectionCheckRequest.a(CheckboxWidget.field_H, -94);
+                    ReflectionCheckRequest.pollPendingAccountDialogInput(CheckboxWidget.field_H, -94);
                     BallCountStep.loadCampaignsAndPlayerProgress(-9762);
                   }
                 }
               } else {
-                ReflectionCheckRequest.a(CheckboxWidget.field_H, -94);
+                ReflectionCheckRequest.pollPendingAccountDialogInput(CheckboxWidget.field_H, -94);
                 BallCountStep.loadCampaignsAndPlayerProgress(-9762);
               }
             }
@@ -1932,7 +1932,7 @@ public final class CrazyCrystals extends NetworkGameClient {
               var2_intLifetime1 == 1) {
               FrontendMenu.resendCampaignKeyRequests(2, -109);
               TextHotspotBounds.resendPendingScoreAndProgressPackets(3, (byte) -98);
-              AccountServiceResult.a(4, false);
+              AccountServiceResult.resendPendingAchievementRequests(4, false);
               ScoreModifierTallyStep.resendPendingProgressRequests((byte) 5, 5);
             }
             if (var2_intLifetime1 == 2) {

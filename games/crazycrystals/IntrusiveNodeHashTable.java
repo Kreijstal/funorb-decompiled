@@ -76,7 +76,7 @@ final class IntrusiveNodeHashTable implements Iterable {
         field_a = null;
     }
 
-    final static String a(int param0) {
+    final static String formatIncomingPacketDiagnostics(int param0) {
         int var2 = 0;
         String var1;
         int var3;

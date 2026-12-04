@@ -16,14 +16,14 @@ final class FriendlyFirePenalty extends ScoreModifier {
         RuntimeException var2 = null;
         var3 = CrazyCrystals.field_B;
         try {
-          WallTile.a(GuestPlayConfirmationForm.field_F, param0, SecondaryNodeDeque.field_c, true, PlayerExplosionAnimation.field_m, (byte) 119, 0);
+          WallTile.sortRankingIndexRange(GuestPlayConfirmationForm.field_F, param0, SecondaryNodeDeque.field_c, true, PlayerExplosionAnimation.field_m, (byte) 119, 0);
           for (var2_int = 0; SecondaryNodeDeque.field_c > var2_int; var2_int++) {
             ClientErrorReporter.field_d[var2_int + param0] = var2_int;
           }
           if (param1 != 240) {
             return;
           }
-          WallTile.a(ResourceArchive.field_i, param0 + param0, SecondaryNodeDeque.field_c + param0, false, PlayerElectrocutionAnimation.field_i, (byte) 119, param0);
+          WallTile.sortRankingIndexRange(ResourceArchive.field_i, param0 + param0, SecondaryNodeDeque.field_c + param0, false, PlayerElectrocutionAnimation.field_i, (byte) 119, param0);
           if (param0 < SecondaryNodeDeque.field_c) {
             SecondaryNodeDeque.field_c = param0;
           }
@@ -89,7 +89,7 @@ final class FriendlyFirePenalty extends ScoreModifier {
         }
     }
 
-    final static void b(int param0) {
+    final static void readAccountResponseAndClearFlag(int param0) {
         NameCheckAndPixelEffects.field_b = false;
         ConfirmedEmailAvailabilityValidator.field_n.readUnsignedByte(param0 ^ 287);
         if (param0 != 480) {

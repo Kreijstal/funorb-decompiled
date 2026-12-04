@@ -91,7 +91,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         var7 = CrazyCrystals.field_B;
         try {
           if (this.field_B == param4) {
-            BoundedRandomAccessFile.b(53);
+            BoundedRandomAccessFile.showEmptyLoginForm(53);
           } else {
             if (this.field_E == param4) {
               GzipDecompressor.showAccountRegistrationForm((byte) 63);
@@ -100,7 +100,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
                 var6_int = -40 % ((param0 - 83) / 36);
                 return;
               }
-              LevelMusicCatalog.a(4);
+              LevelMusicCatalog.showConnectionProgressForMenuAction(4);
             }
           }
           var6_intLifetime1 = -40 % ((param0 - 83) / 36);

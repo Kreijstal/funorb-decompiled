@@ -92,7 +92,7 @@ final class ArchivedSpriteDecoder {
         }
     }
 
-    final static String a(boolean param0, boolean param1, boolean param2, int param3) {
+    final static String getSaveResultsPromptMessage(boolean param0, boolean param1, boolean param2, int param3) {
         int var4 = 0;
         if (param0) {
           var4 += 4;

@@ -24,7 +24,7 @@ final class BoundedRandomAccessFile {
         return this.field_b.length();
     }
 
-    final static void b(int param0) {
+    final static void showEmptyLoginForm(int param0) {
         String var2 = (String) null;
         LevelSelectionMenu.showLoginFormWithPrefill("", 79, (String) null);
         int var1 = 2 / ((1 - param0) / 38);
@@ -32,7 +32,7 @@ final class BoundedRandomAccessFile {
 
     final static boolean canAttemptAutomaticReconnect(int param0) {
         if (param0 != -11) {
-          BoundedRandomAccessFile.b(-7);
+          BoundedRandomAccessFile.showEmptyLoginForm(-7);
           if (HighScoreSubmission.field_s < 10) {
             return false;
           }
@@ -157,7 +157,7 @@ final class BoundedRandomAccessFile {
           this.field_b = null;
         }
         if (param0 < 85) {
-          BoundedRandomAccessFile.b(-69);
+          BoundedRandomAccessFile.showEmptyLoginForm(-69);
           return;
         }
     }

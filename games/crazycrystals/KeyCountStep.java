@@ -18,7 +18,7 @@ final class KeyCountStep extends KeyTallyStep {
 
     final ScoreTallyStep nextTallyStep(byte param0) {
         if (param0 >= -127) {
-          KeyCountStep.b(true);
+          KeyCountStep.releaseBoardSoundPlayers(true);
         }
         return (ScoreTallyStep) ((Object) new SpiderCountStep());
     }
@@ -70,7 +70,7 @@ final class KeyCountStep extends KeyTallyStep {
         return var1;
     }
 
-    final static void b(boolean param0) {
+    final static void releaseBoardSoundPlayers(boolean param0) {
         ArchiveProgressDisplay.field_f.applySpatialMix((byte) -116);
         ArchiveProgressDisplay.field_f = null;
         if (param0) {

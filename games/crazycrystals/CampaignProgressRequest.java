@@ -45,7 +45,7 @@ final class CampaignProgressRequest extends IntrusiveNode {
         }
     }
 
-    final static PalettedBitmapFont a(int[] param0, byte param1, int param2, byte[] param3, IndexedSprite[] param4) {
+    final static PalettedBitmapFont buildOutlinedBitmapFont(int[] param0, byte param1, int param2, byte[] param3, IndexedSprite[] param4) {
         int var12_int = 0;
         byte[] array$0 = null;
         int var24_int = 0;
@@ -236,7 +236,7 @@ final class CampaignProgressRequest extends IntrusiveNode {
         field_i = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
+    final static void drawHalfBlendedFlatTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
         int var9;
         var9 = CrazyCrystals.field_B;
         if (param3 != 0) {
@@ -245,21 +245,21 @@ final class CampaignProgressRequest extends IntrusiveNode {
         if (param2 < param1) {
           if (param0 <= param1) {
             if (param2 < param0) {
-              ServiceAcknowledgment.a((byte) 99, param4, param5, param1, SoftwareRasterizer.field_i, param2, param6, param7, param0);
+              ServiceAcknowledgment.rasterizeHalfBlendedFlatTriangle((byte) 99, param4, param5, param1, SoftwareRasterizer.field_i, param2, param6, param7, param0);
             } else {
-              ServiceAcknowledgment.a((byte) 99, param7, param5, param1, SoftwareRasterizer.field_i, param0, param6, param4, param2);
+              ServiceAcknowledgment.rasterizeHalfBlendedFlatTriangle((byte) 99, param7, param5, param1, SoftwareRasterizer.field_i, param0, param6, param4, param2);
             }
           } else {
-            ServiceAcknowledgment.a((byte) 99, param5, param4, param0, SoftwareRasterizer.field_i, param2, param6, param7, param1);
+            ServiceAcknowledgment.rasterizeHalfBlendedFlatTriangle((byte) 99, param5, param4, param0, SoftwareRasterizer.field_i, param2, param6, param7, param1);
           }
         } else {
           if (param0 > param2) {
-            ServiceAcknowledgment.a((byte) 99, param7, param4, param0, SoftwareRasterizer.field_i, param1, param6, param5, param2);
+            ServiceAcknowledgment.rasterizeHalfBlendedFlatTriangle((byte) 99, param7, param4, param0, SoftwareRasterizer.field_i, param1, param6, param5, param2);
           } else {
             if (param0 <= param1) {
-              ServiceAcknowledgment.a((byte) 99, param5, param7, param2, SoftwareRasterizer.field_i, param0, param6, param4, param1);
+              ServiceAcknowledgment.rasterizeHalfBlendedFlatTriangle((byte) 99, param5, param7, param2, SoftwareRasterizer.field_i, param0, param6, param4, param1);
             } else {
-              ServiceAcknowledgment.a((byte) 99, param4, param7, param2, SoftwareRasterizer.field_i, param1, param6, param5, param0);
+              ServiceAcknowledgment.rasterizeHalfBlendedFlatTriangle((byte) 99, param4, param7, param2, SoftwareRasterizer.field_i, param1, param6, param5, param0);
             }
           }
         }

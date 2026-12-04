@@ -222,7 +222,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         RuntimeException decompiledCaughtException = null;
         try {
           if (param4 == this.field_C) {
-            BoundedRandomAccessFile.b(-108);
+            BoundedRandomAccessFile.showEmptyLoginForm(-108);
           } else {
             if (this.field_B == param4) {
               this.submitDisplayName(-25);

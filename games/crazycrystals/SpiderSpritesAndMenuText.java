@@ -6,7 +6,7 @@ final class SpiderSpritesAndMenuText {
     static boolean field_b;
     static RgbSprite[] field_c;
 
-    final static void a(String param0, int param1) {
+    final static void ignoreCountryListResponse(String param0, int param1) {
         try {
           if (param1 != 48) {
             field_b = false;

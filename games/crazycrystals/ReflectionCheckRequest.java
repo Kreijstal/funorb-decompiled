@@ -24,7 +24,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
 
     final static java.awt.Container getAppletContainer(int param0) {
         if (param0 != 0) {
-          ReflectionCheckRequest.a(32, 84);
+          ReflectionCheckRequest.pollPendingAccountDialogInput(32, 84);
           if (null == MenuOverlay.field_d) {
             return (java.awt.Container) ((Object) FirstTryBonus.getActiveApplet((byte) -20));
           }
@@ -39,7 +39,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     ReflectionCheckRequest() {
     }
 
-    final static void a(int param0, int param1) {
+    final static void pollPendingAccountDialogInput(int param0, int param1) {
         EditableTextField.pollAccountDialogAction(-1);
         int var2 = 97 / ((param1 + 34) / 55);
     }

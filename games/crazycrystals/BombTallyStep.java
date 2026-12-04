@@ -15,7 +15,7 @@ abstract class BombTallyStep extends TileScoreTallyStep {
         }
         if (param1 != 0) {
           RgbSprite[] var3 = (RgbSprite[]) null;
-          BombTallyStep.a(9, -14, -108, (RgbSprite[]) null, -100, -14, -83);
+          BombTallyStep.drawNineSliceFrameWithOpacity(9, -14, -108, (RgbSprite[]) null, -100, -14, -83);
         }
     }
 
@@ -81,7 +81,7 @@ abstract class BombTallyStep extends TileScoreTallyStep {
         return param1 ? 16 : 2;
     }
 
-    final static void a(int param0, int param1, int param2, RgbSprite[] param3, int param4, int param5, int param6) {
+    final static void drawNineSliceFrameWithOpacity(int param0, int param1, int param2, RgbSprite[] param3, int param4, int param5, int param6) {
         int var22 = 0;
         int stackIn_11_0 = 0;
         int stackIn_14_0 = 0;

@@ -190,7 +190,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, RgbSprite param1) {
+    final static void setMembershipPreviewBackdrop(int param0, RgbSprite param1) {
         try {
           LoginMethodToken.field_b = param1;
           int var2_int = 84 / ((-64 - param0) / 41);

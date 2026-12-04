@@ -103,7 +103,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
         }
     }
 
-    private final PuzzleTile g(int param0, int param1, PuzzleTile[][] param2, int param3) {
+    private final PuzzleTile detonateBombAndPropagateBlast(int param0, int param1, PuzzleTile[][] param2, int param3) {
         PlayerLevelStatistics dupTemp$1 = null;
         ExplosionTileOverlay stackIn_14_0 = null;
         PuzzleTile[] stackIn_18_0 = null;
@@ -1176,7 +1176,7 @@ final class Bomb extends FallingTileEntity implements Cloneable {
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h - 6;
           SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j - 3;
           SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a - 6;
-          stackIn_2_0 = this.g(param0, param1, param2, -1);
+          stackIn_2_0 = this.detonateBombAndPropagateBlast(param0, param1, param2, -1);
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

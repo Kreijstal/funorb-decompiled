@@ -171,7 +171,7 @@ final class TeleportParticleOverlay extends TileOverlay {
     }
 
     final void drawTileForeground(int param0, int param1, int param2, boolean param3, int param4, int param5) {
-        this.a(param5, false, param1, param2, param4);
+        this.drawRadiatingTileParticles(param5, false, param1, param2, param4);
         int var7 = 114 / ((74 - param0) / 41);
     }
 
@@ -275,7 +275,7 @@ final class TeleportParticleOverlay extends TileOverlay {
         }
     }
 
-    private final void a(int param0, boolean param1, int param2, int param3, int param4) {
+    private final void drawRadiatingTileParticles(int param0, boolean param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var12 = 0;
         int var18;

@@ -56,7 +56,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, byte param2, int param3, int param4) {
+    final static RgbSprite[] createShadedFrameStyle(int param0, int param1, byte param2, int param3, int param4) {
         if (param2 == -70) {
           return CampaignAndOfflineSupport.createShadedNineSliceFrame(3, 1, param1, param3, 1, param0, param4, param2 ^ -3020, 1);
         }

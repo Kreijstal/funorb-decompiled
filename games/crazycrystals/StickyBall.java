@@ -124,7 +124,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
 
     final void drawPositionedEntity(boolean param0, int param1, int param2, int param3, int param4, int param5) {
         if (this.field_B) {
-          this.a(0.0, param3, 1, param2, param4, -72, param1);
+          this.drawStickyBallRotatingMarkers(0.0, param3, 1, param2, param4, -72, param1);
         }
         if (param2 == 24 &&
           param3 == 24) {
@@ -144,11 +144,11 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
           return;
         }
         if (this.field_B) {
-          this.a(1.5707963267948966, param3, -1, param2, param4, -114, param1);
+          this.drawStickyBallRotatingMarkers(1.5707963267948966, param3, -1, param2, param4, -114, param1);
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int[] param15, int param16) {
+    final static void rasterizeHalfBlendedGradientTriangle(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int[] param15, int param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -353,14 +353,14 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                         var38 = -1 + RasterViewport.field_d - var37;
                       }
                       if (var37 < 0) {
-                        ServicePayloadRequest.a(-(var39 * var37) + var21, (byte) -52, param15, var40, -(var37 * var40) + var25, var41, var39, var29 - var41 * var37, var37 + var38, var36Lifetime2);
+                        ServicePayloadRequest.blendHalfRgbGradientSpan(-(var39 * var37) + var21, (byte) -52, param15, var40, -(var37 * var40) + var25, var41, var39, var29 - var41 * var37, var37 + var38, var36Lifetime2);
                       } else {
-                        ServicePayloadRequest.a(var21, (byte) -52, param15, var40, var25, var41, var39, var29, var38, var37 + var36Lifetime2);
+                        ServicePayloadRequest.blendHalfRgbGradientSpan(var21, (byte) -52, param15, var40, var25, var41, var39, var29, var38, var37 + var36Lifetime2);
                       }
                     } else {
                       if (var37 >= 0 &&
                         var37 < RasterViewport.field_d) {
-                        ServicePayloadRequest.a(var21, (byte) -52, param15, 0, var25, 0, 0, var29, var38, var37 + var36Lifetime2);
+                        ServicePayloadRequest.blendHalfRgbGradientSpan(var21, (byte) -52, param15, 0, var25, 0, 0, var29, var38, var37 + var36Lifetime2);
                       }
                     }
                   }
@@ -435,7 +435,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                 if (var37Lifetime1 == 0) {
                   if (var36Lifetime1 >= 0 &&
                     var36Lifetime1 < RasterViewport.field_d) {
-                    ServicePayloadRequest.a(var21, (byte) -52, param15, 0, var25, 0, 0, var29, var37Lifetime1, var35Lifetime1 + var36Lifetime1);
+                    ServicePayloadRequest.blendHalfRgbGradientSpan(var21, (byte) -52, param15, 0, var25, 0, 0, var29, var37Lifetime1, var35Lifetime1 + var36Lifetime1);
                   }
                 } else {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
@@ -445,9 +445,9 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
                     var37Lifetime1 = RasterViewport.field_d + (-var36Lifetime1 - 1);
                   }
                   if (var36Lifetime1 < 0) {
-                    ServicePayloadRequest.a(var21 - var36Lifetime1 * var38Lifetime1, (byte) -52, param15, var39Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var40Lifetime1, var38Lifetime1, -(var36Lifetime1 * var40Lifetime1) + var29, var37Lifetime1 + var36Lifetime1, var35Lifetime1);
+                    ServicePayloadRequest.blendHalfRgbGradientSpan(var21 - var36Lifetime1 * var38Lifetime1, (byte) -52, param15, var39Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var40Lifetime1, var38Lifetime1, -(var36Lifetime1 * var40Lifetime1) + var29, var37Lifetime1 + var36Lifetime1, var35Lifetime1);
                   } else {
-                    ServicePayloadRequest.a(var21, (byte) -52, param15, var39Lifetime1, var25, var40Lifetime1, var38Lifetime1, var29, var37Lifetime1, var35Lifetime1 + var36Lifetime1);
+                    ServicePayloadRequest.blendHalfRgbGradientSpan(var21, (byte) -52, param15, var39Lifetime1, var25, var40Lifetime1, var38Lifetime1, var29, var37Lifetime1, var35Lifetime1 + var36Lifetime1);
                   }
                 }
               }
@@ -530,7 +530,7 @@ final class StickyBall extends PositionedTileEntity implements Cloneable {
         return false;
     }
 
-    private final void a(double param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final void drawStickyBallRotatingMarkers(double param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var10 = -110 % ((param5 - 47) / 56);
         int var9 = param3 + param6 << 4;
         int var11 = (param4 << 4) + (param1 << 3);

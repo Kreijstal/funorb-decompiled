@@ -95,7 +95,7 @@ final class ArchiveSourceManager {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isArchiveMasterIndexReady(byte param0) {
         if (param0 != -56) {
           field_f = (String) null;
         }
@@ -193,7 +193,7 @@ final class ArchiveSourceManager {
               var4_ref_qp.unlink(false);
               return;
             }
-            ClientErrorReporter.reportClientError((Throwable) null, "A1: " + IntrusiveNodeHashTable.a(-1815), 21862);
+            ClientErrorReporter.reportClientError((Throwable) null, "A1: " + IntrusiveNodeHashTable.formatIncomingPacketDiagnostics(-1815), 21862);
             GameLoginHandshake.closeGameSocket(4);
           }
           return;

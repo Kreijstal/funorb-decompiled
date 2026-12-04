@@ -242,12 +242,12 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
         }
     }
 
-    final static void e(byte param0) {
+    final static void beginReconnectLoginStage(byte param0) {
         if (HighScoreSubmission.field_s == 10) {
           ServiceAcknowledgment.showReconnectProgressDialog((byte) 102);
           HighScoreSubmission.field_s = 11;
         } else {
-          if (!AchievementSubmission.a((byte) 72)) {
+          if (!AchievementSubmission.isLoginStartupAdvanceEnabled((byte) 72)) {
             ServiceAcknowledgment.showReconnectProgressDialog((byte) 102);
             HighScoreSubmission.field_s = 11;
           }
@@ -276,7 +276,7 @@ final class OffsetSparkBurstOverlay extends TileOverlay {
 
     final void drawTileForeground(int param0, int param1, int param2, boolean param3, int param4, int param5) {
         int var7 = 41 % ((param0 - 74) / 41);
-        this.field_p.a(this.field_r, param2, param1, this.field_n, param5, 5461, param4);
+        this.field_p.drawGlowingTileParticles(this.field_r, param2, param1, this.field_n, param5, 5461, param4);
     }
 
     final boolean canReceiveTeleport(int param0) {

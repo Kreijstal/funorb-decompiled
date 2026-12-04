@@ -23,7 +23,7 @@ final class WallTile extends CloneableTileOverlay implements Cloneable {
         return this.field_u;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, byte param5, int param6) {
+    final static void sortRankingIndexRange(int param0, int param1, int param2, boolean param3, int param4, byte param5, int param6) {
         int var11 = 0;
         int incrementValue$0 = 0;
         int stackIn_23_0 = 0;
@@ -76,8 +76,8 @@ final class WallTile extends CloneableTileOverlay implements Cloneable {
                 }
               }
             }
-            WallTile.a(var9, param1, var8, param3, param4, param5, param6);
-            WallTile.a(param0, param1, param2, param3, var10, (byte) 119, var8);
+            WallTile.sortRankingIndexRange(var9, param1, var8, param3, param4, param5, param6);
+            WallTile.sortRankingIndexRange(param0, param1, param2, param3, var10, (byte) 119, var8);
             return;
           }
           for (var7_intLifetime1 = -1 + param2; param6 < var7_intLifetime1; var7_intLifetime1--) {

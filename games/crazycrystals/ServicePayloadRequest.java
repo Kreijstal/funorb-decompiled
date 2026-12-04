@@ -14,7 +14,7 @@ final class ServicePayloadRequest extends IntrusiveNode {
         return var4;
     }
 
-    final static void a(int param0, byte param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
+    final static void blendHalfRgbGradientSpan(int param0, byte param1, int[] param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9) {
         int var16 = 0;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
@@ -67,7 +67,7 @@ final class ServicePayloadRequest extends IntrusiveNode {
         throw new Error();
     }
 
-    final static void a(int param0) {
+    final static void checkClientInitializationGuard(int param0) {
         if (param0 != 33423575) {
           field_g = -117;
         }

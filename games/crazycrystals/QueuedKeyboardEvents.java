@@ -41,10 +41,10 @@ final class QueuedKeyboardEvents {
         return stackIn_7_0;
     }
 
-    final static void a(byte param0) {
+    final static void markAppletStartupCookie(byte param0) {
         TeleportTile.setAppletStartupMarker(1148, FirstTryBonus.getActiveApplet((byte) -20));
         if (param0 > -3) {
-          QueuedKeyboardEvents.a((byte) -27);
+          QueuedKeyboardEvents.markAppletStartupCookie((byte) -27);
         }
     }
 

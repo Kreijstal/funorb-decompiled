@@ -54,7 +54,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
           for (var3 = 0; var1_int > var3; var3++) {
             var4_ref_jg = SpiderRevealStep.field_o[var3];
             var4_ref_jg.computeMeshBounds(32767);
-            PlayerLevelStatistics.a(var3, 10718);
+            PlayerLevelStatistics.updateStartupLogoRotationTransform(var3, 10718);
             var5 = var4_ref_jg.field_j + var4_ref_jg.field_x >> 1;
             var6 = var4_ref_jg.field_E + var4_ref_jg.field_C >> 1;
             var7 = var4_ref_jg.field_p + var4_ref_jg.field_e >> 1;
@@ -102,11 +102,11 @@ final class LevelCompleteScene extends AnimatedResultScene {
             }
             var21[var16] = -2147483648;
             var17 = SpiderRevealStep.field_o[var16];
-            PlayerLevelStatistics.a(var16, 10718);
+            PlayerLevelStatistics.updateStartupLogoRotationTransform(var16, 10718);
             for (var18 = 0; var18 < 3; var18++) {
               StartupUiState.field_a[var18] = StartupUiState.field_a[var18] + SessionMenuAndScoreState.field_d[var15][var18];
             }
-            ArchiveRequest.a(AsyncUrlDownload.field_j, var17, 9, false, false, StartupUiState.field_a, true);
+            ArchiveRequest.projectMeshAndBucketFaces(AsyncUrlDownload.field_j, var17, 9, false, false, StartupUiState.field_a, true);
             StartupRasterAndLoginSupport.rasterizeLitModelFaces(var9Lifetime1, var7Lifetime1, var12Lifetime1, -9206, var14, var8Lifetime1, var17, var13Lifetime1);
           }
           return;
@@ -137,7 +137,7 @@ final class LevelCompleteScene extends AnimatedResultScene {
 
     final static void requestReconnect(BitmapFont param0, int param1, int param2, int param3, int param4, int param5) {
         try {
-          OffsetSparkBurstOverlay.e((byte) -128);
+          OffsetSparkBurstOverlay.beginReconnectLoginStage((byte) -128);
           if (param5 != -17213) {
             field_h = (RgbSprite[]) null;
           }

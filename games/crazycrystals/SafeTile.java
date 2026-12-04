@@ -75,7 +75,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
         try {
           var4_int = param0.getGroupIdByName(param2, -1);
           if (param3) {
-            SafeTile.c((byte) -89);
+            SafeTile.getAccountCreationAge((byte) -89);
           }
           var5 = param0.getFileIdByName(-2862, param1, var4_int);
           stackIn_3_0 = DisplayNameSelectionPanel.loadIndexedSpriteFramesById(false, var4_int, param0, var5);
@@ -145,7 +145,7 @@ final class SafeTile extends PuzzleTile implements Cloneable {
         }
     }
 
-    final static int c(byte param0) {
+    final static int getAccountCreationAge(byte param0) {
         if (param0 != 112) {
           return -103;
         }

@@ -195,7 +195,7 @@ final class BallCountStep extends BallTallyStep {
         }
     }
 
-    final static EmailValidationError a(byte param0, String param1) {
+    final static EmailValidationError validateEmailTopLevelDomain(byte param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

@@ -10684,17 +10684,17 @@
       "inputTreeSha256": "bb3dfcf46b89f012ae7a499e137086c984daf881763ebd79b778558870ab7fbd",
       "sources": {
         "files": 394,
-        "sha256": "c197b19ec99a5df27e9a28399ec4ced4d149a6dc8dd4a8258febf69fd60149ee"
+        "sha256": "5f1684acf765a91473ea5a32ab614b64e8da8c73450c5297947ea6154f3fbf0d"
       },
       "dictionary": {
         "path": "decompilation/crazycrystals-naming.json",
-        "sha256": "867ca94d21445a27e62feb026455aeb4b0d860e5b0fefb5c94490504956ac2fc"
+        "sha256": "0b7d571962dd538c39c158c16f2f7c81ff5557245a0bcb1701032a5789935379"
       },
       "readingGuide": {
         "path": "games/crazycrystals/README.md",
         "sha256": "d24679ab80b3c1e31797f6534ba83456c7bafeeb6ebe0f0c23ead478984f206e"
       },
-      "rulesSha256": "d1f2c6ba5eb4ae451c63a22ce5950dc64392c1ecf49b5bc9a688d8d830b92a77",
+      "rulesSha256": "bb8b974895b8c59adfc953998cea059bdc4eb7ea521f3e246531d116cad9f31d",
       "compiler": {
         "commit": "00c1c12fb58cdbd6be065e604ee5e9acbcebeff7"
       }
@@ -11993,7 +11993,7 @@
         },
         "publishedSources": {
           "files": 394,
-          "sha256": "c197b19ec99a5df27e9a28399ec4ced4d149a6dc8dd4a8258febf69fd60149ee"
+          "sha256": "5f1684acf765a91473ea5a32ab614b64e8da8c73450c5297947ea6154f3fbf0d"
         },
         "sourceRepairs": {
           "classes": {

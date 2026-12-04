@@ -94,7 +94,7 @@ abstract class AnimatedResultScene extends ResultScene {
           CampaignLevel.field_g = CampaignLevel.field_g + 12;
         }
         TileInspectionEntry.field_k = FloatingScoreLabel.field_a[0].length;
-        RadialSelectorWidget.a(FloatingScoreLabel.field_a, 0, 0, (byte) -45);
+        RadialSelectorWidget.refreshInteriorTileBoardState(FloatingScoreLabel.field_a, 0, 0, (byte) -45);
         TileInspectionEntry.field_k = 0;
         this.field_c = this.field_c.updatePhase(param0 + 37);
         if (null == this.field_c) {

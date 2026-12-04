@@ -101,7 +101,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean b(boolean param0) {
+    final static boolean isReconnectLoginActive(boolean param0) {
         if (param0) {
           MatchingFieldValidator.getCommonUiLoadProgress((byte) 86);
           return NameCheckAndPixelEffects.field_d;

@@ -68,7 +68,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
           MidiPcmStream.field_P = true;
           var2 = "tuhstatbut";
           if (param0 != 1148) {
-            TeleportTile.e((byte) -125);
+            TeleportTile.queueAccountMenuAction17((byte) -125);
           }
           var3 = "rvnadlm";
           var4 = -1L;
@@ -114,7 +114,7 @@ final class TeleportTile extends TileOverlay implements Cloneable {
         }
     }
 
-    final static void e(byte param0) {
+    final static void queueAccountMenuAction17(byte param0) {
         CampaignAndOfflineSupport.setPendingAccountMenuAction(-25537, 17);
         if (param0 != 125) {
           field_r = (String) null;

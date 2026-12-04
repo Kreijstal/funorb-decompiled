@@ -57,7 +57,7 @@ abstract class SpiderTallyStep extends TileScoreTallyStep {
           var5 = 0;
           while (true) {
             if (var4.length <= var5) {
-              stackIn_20_0 = BallCountStep.a((byte) 46, var3[var3.length - 1]);
+              stackIn_20_0 = BallCountStep.validateEmailTopLevelDomain((byte) 46, var3[var3.length - 1]);
               return stackIn_20_0;
             }
             var6 = var4[var5];

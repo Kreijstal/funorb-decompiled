@@ -184,7 +184,7 @@ final class AchievementSubmission extends IntrusiveNode {
         this.field_k = param1;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean isLoginStartupAdvanceEnabled(byte param0) {
         if (param0 <= 3) {
           field_j = -8;
           return true;

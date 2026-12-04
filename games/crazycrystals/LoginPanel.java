@@ -47,7 +47,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (param0) {
           return;
         }
-        if (MatchingFieldValidator.b(param0) ||
+        if (MatchingFieldValidator.isReconnectLoginActive(param0) ||
           !(0 >= this.field_J.field_o.length()) &&
           !(this.field_z.field_o.length() <= 0)) {
           TextMenuButton.submitLoginFormCredentials((byte) 1, this.field_J.field_o, this.field_z.field_o);
@@ -83,10 +83,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             } else {
               if (this.field_G == param4) {
                 if (this.field_E) {
-                  TeleportTile.e((byte) 125);
+                  TeleportTile.queueAccountMenuAction17((byte) 125);
                 } else {
                   if (!this.field_A) {
-                    MidiPcmStream.f(-11142);
+                    MidiPcmStream.queueAccountMenuActionFour(-11142);
                   } else {
                     BombClearingBonus.showAccountEntryPanel((byte) 93);
                   }
@@ -130,7 +130,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         return this.field_J.field_o;
     }
 
-    final static void j(int param0) {
+    final static void finishCampaignSession(int param0) {
         HighscoreCategoryMenu dupTemp$0 = null;
         HighscoreCategoryMenu dupTemp$1 = null;
         int var1;
@@ -177,19 +177,19 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         var4 = PlayerExplosionAnimation.field_o;
         BallClearingBonus.field_j = BallClearingBonus.field_j + var4;
         if (param0 <= 4) {
-          LoginPanel.j(-59);
+          LoginPanel.finishCampaignSession(-59);
         }
         if (FrameTimer.field_b[CrystalTile.field_o] >= PlayerExplosionAnimation.field_o) {
           if (var1 > 0 &&
             CrystalTile.field_o == 1) {
-            ScrollArrowButton.a(-111, 65535, PlayerExplosionAnimation.field_o - 1, MusicPatch.field_h, var1, 70, 0);
+            ScrollArrowButton.submitCampaignHighScore(-111, 65535, PlayerExplosionAnimation.field_o - 1, MusicPatch.field_h, var1, 70, 0);
             dupTemp$0 = new HighscoreCategoryMenu(var2, 8, MusicPatchEnvelope.field_h, 0, 70, true);
             var3 = dupTemp$0;
             MouseInputHandler.field_b = (FrontendMenu) ((Object) dupTemp$0);
           }
           if (0 < var1 &&
             4 == CrystalTile.field_o) {
-            ScrollArrowButton.a(-77, 65534, -1 + PlayerExplosionAnimation.field_o, MusicPatch.field_h, var1, 25, 1);
+            ScrollArrowButton.submitCampaignHighScore(-77, 65534, -1 + PlayerExplosionAnimation.field_o, MusicPatch.field_h, var1, 25, 1);
             dupTemp$1 = new HighscoreCategoryMenu(var2, 9, PlayerTileEntity.field_G, 1, 25, true);
             var3 = dupTemp$1;
             MouseInputHandler.field_b = (FrontendMenu) ((Object) dupTemp$1);

@@ -40,7 +40,7 @@ final class QuickChatPhrase extends DualLinkNode {
           }
           var8 = new AccountCreationResultPanel(LastCrystalBonus.field_g, param2);
           LastCrystalBonus.field_g.showDialog(-3264, var8);
-          if (!ScoreTransferStep.b(-120)) {
+          if (!ScoreTransferStep.hasAppletStartupCookieMarker(-120)) {
             MirrorTile.field_n = param6;
             BombTallyStep.field_i = null;
             ScoreModifierCountStep.field_f = param5;

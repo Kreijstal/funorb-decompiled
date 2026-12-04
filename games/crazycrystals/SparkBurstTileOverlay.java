@@ -299,7 +299,7 @@ final class SparkBurstTileOverlay extends TileOverlay {
         return 250 < ClientTextEncoding.field_c ? true : false;
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void drawGlowingTileParticles(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var10 = 0;
         int var9;
         int var16;
@@ -310,7 +310,7 @@ final class SparkBurstTileOverlay extends TileOverlay {
         int var14;
         int var15;
         var16 = CrazyCrystals.field_B;
-        var17 = RasterClipManager.a(480, param6, 0, param6 + param2 * 2, 0);
+        var17 = RasterClipManager.pushClippedRasterArea(480, param6, 0, param6 + param2 * 2, 0);
         if (var17 == null) {
           return;
         }
@@ -339,7 +339,7 @@ final class SparkBurstTileOverlay extends TileOverlay {
 
     final void drawTileForeground(int param0, int param1, int param2, boolean param3, int param4, int param5) {
         int var7 = -77 / ((param0 - 74) / 41);
-        this.a(0, param2, param1, 0, param5, 5461, param4);
+        this.drawGlowingTileParticles(0, param2, param1, 0, param5, 5461, param4);
     }
 
     public static void clearDeclaredStaticReferences(byte param0) {

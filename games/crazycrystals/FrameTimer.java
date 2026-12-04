@@ -19,7 +19,7 @@ abstract class FrameTimer {
         try {
           if (param1 != 28515) {
             var3 = (CipherPacketBuffer) null;
-            FrameTimer.a((CipherPacketBuffer) null, -96);
+            FrameTimer.writeReflectionCheckReply((CipherPacketBuffer) null, -96);
           }
           if (RadialSelectorRenderer.field_e.isComplete(param1 ^ -28494) &&
             !param0.equals(RadialSelectorRenderer.field_e.getCheckedName(125))) {
@@ -79,7 +79,7 @@ abstract class FrameTimer {
         return this.advanceTicks(param0, param1 ^ 18);
     }
 
-    final static void a(CipherPacketBuffer param0, int param1) {
+    final static void writeReflectionCheckReply(CipherPacketBuffer param0, int param1) {
         try {
           int var5 = 0;
           int var10_int = 0;

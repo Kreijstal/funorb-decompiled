@@ -345,7 +345,7 @@ final class LaserBeamTile extends TileOverlay {
             var6_ref_hp.unlink(false);
             return;
           }
-          ClientErrorReporter.reportClientError((Throwable) null, "HS1: " + IntrusiveNodeHashTable.a(-1815), 21862);
+          ClientErrorReporter.reportClientError((Throwable) null, "HS1: " + IntrusiveNodeHashTable.formatIncomingPacketDiagnostics(-1815), 21862);
           GameLoginHandshake.closeGameSocket(4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

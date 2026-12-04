@@ -9,7 +9,7 @@ class DualLinkNode extends IntrusiveNode {
     static boolean field_i;
     static boolean field_h;
 
-    final static long a(boolean param0, CharSequence param1) {
+    final static long hashCp1252Text31(boolean param0, CharSequence param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         long var3 = 0L;
@@ -48,7 +48,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1, int param2, PuzzleTile[][] param3) {
+    final static void initializeTileBoardInteractions(int param0, int param1, int param2, PuzzleTile[][] param3) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;

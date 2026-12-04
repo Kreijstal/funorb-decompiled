@@ -11,7 +11,7 @@ final class SpiderAttackPlayerAnimation extends SingleSequencePlayerAnimation {
     private int field_m;
     static String field_o;
 
-    final static void c(byte param0) {
+    final static void clearClientFeatureFlags(byte param0) {
         IntHashTable.field_c = 0;
         if (param0 != 107) {
           field_o = (String) null;

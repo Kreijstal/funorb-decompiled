@@ -37,7 +37,7 @@ final class LevelLostExitPhase extends ResultScenePhase {
 
     final ResultScenePhase updatePhase(int param0) {
         TileInspectionEntry.field_k = FloatingScoreLabel.field_a[0].length;
-        DualLinkNode.a(0, param0, 0, FloatingScoreLabel.field_a);
+        DualLinkNode.initializeTileBoardInteractions(0, param0, 0, FloatingScoreLabel.field_a);
         TileInspectionEntry.field_k = 0;
         if (!(this.field_f.field_o > this.field_i)) {
           GameLoginHandshake.field_b = GameLoginHandshake.field_b - (~GameLoginHandshake.field_b >> 3);

@@ -179,7 +179,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           }
           OffsetEntityTile.configureOverlayFonts(param5, param8, 107, param18);
           DelayedIncomingPacket.setOverlayLineMetrics(param20, param3, param4, param0, (byte) -16);
-          TextMenuButton.a(param7, -20, param1);
+          TextMenuButton.setSessionMenuCenter(param7, -20, param1);
           PuzzleTile.configureNoticePanelFrames(param16, param15, param17, param13, param14, (byte) 104);
           AccountRequestState.configureNoticeFrameStyle(param6, param12, 250, param9);
           KeyboardInputHandler.setOverlayTextColors(param11, (byte) 118, param10, param19);
@@ -298,7 +298,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -38 / ((45 - param0) / 48);
-          stackIn_1_0 = Bzip2State.a((byte) -123, false, param1);
+          stackIn_1_0 = Bzip2State.hasValidDisplayNameCharacters((byte) -123, false, param1);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -159,7 +159,7 @@ abstract class TextLayout {
     final static void drawOutlinedSmallText(int param0, boolean param1, int param2, int param3, String param4) {
         try {
           if (param1) {
-            TextLayout.a(false);
+            TextLayout.pollSessionMenuAction(false);
           }
           LevelMenuRow.field_q.drawString(param4, -1 + param3, param0, 0, -1);
           LevelMenuRow.field_q.drawString(param4, param3 + 1, param0, 0, -1);
@@ -275,7 +275,7 @@ abstract class TextLayout {
         return -1;
     }
 
-    final static int a(boolean param0) {
+    final static int pollSessionMenuAction(boolean param0) {
         int var1_int = 0;
         int var2 = 0;
         int var3 = 0;

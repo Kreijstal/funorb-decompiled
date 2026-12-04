@@ -12,7 +12,7 @@ final class RasterClipManager {
         }
     }
 
-    final static RasterClipSnapshot a(int param0, int param1, int param2, int param3, int param4) {
+    final static RasterClipSnapshot pushClippedRasterArea(int param0, int param1, int param2, int param3, int param4) {
         int var5 = SoftwareRasterizer.field_c;
         if (param2 != 0) {
           return (RasterClipSnapshot) null;

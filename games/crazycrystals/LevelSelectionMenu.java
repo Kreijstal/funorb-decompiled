@@ -660,7 +660,7 @@ final class LevelSelectionMenu extends FrontendMenu {
             }
           }
           if (param0) {
-            AwtRasterBuffer.field_f.updatePointerSelection(0, DequeWidgetContainer.a(0, ProfileDataRequest.field_h, LoadingScreenState.field_a), DequeWidgetContainer.a(0, IsaacRandom.field_h, ScoreModifierCountStep.field_i));
+            AwtRasterBuffer.field_f.updatePointerSelection(0, DequeWidgetContainer.hitTestMembershipButton(0, ProfileDataRequest.field_h, LoadingScreenState.field_a), DequeWidgetContainer.hitTestMembershipButton(0, IsaacRandom.field_h, ScoreModifierCountStep.field_i));
             if (AwtRasterBuffer.field_f.isClickOrConfirmRequested(true)) {
               if (0 == AwtRasterBuffer.field_f.field_c) {
                 stackIn_59_0 = 3;

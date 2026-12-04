@@ -62,7 +62,7 @@ final class MembershipBenefitsMenu extends FrontendMenu {
         super(0);
         try {
           this.field_f = param0;
-          MarkedValueWidgetRenderer.a(0, param1);
+          MarkedValueWidgetRenderer.initializeMembershipPreviewSelection(0, param1);
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "rb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -89,8 +89,8 @@ final class MembershipBenefitsMenu extends FrontendMenu {
               var3.bindAsRenderTarget();
               CachedArchiveSource.field_m.drawDownscaledAreaAveraged(3, 3, CachedArchiveSource.field_m.field_n / 3, CachedArchiveSource.field_m.field_o / 3);
               MusicPatch.field_o.setAsRasterTarget(6945);
-              RankingTableRequest.a(3, var3.field_o, 0, var3.field_n, var3, -126, 1, 0);
-              TextHotspotBounds.a(param0 ^ -12, var3);
+              RankingTableRequest.expandSpriteOutline(3, var3.field_o, 0, var3.field_n, var3, -126, 1, 0);
+              TextHotspotBounds.setMembershipPreviewBackdrop(param0 ^ -12, var3);
               LoginPacketSupport.field_c = true;
               SecondaryIntrusiveHashTable.resetFrameTimingHistory(107);
             }

@@ -119,7 +119,7 @@ final class AccountFlowAndDeathAnimationSupport {
           }
           var7 = new AccountFormValue(param5);
           var8 = new AccountFormValue(param3);
-          stackIn_4_0 = AsyncUrlDownload.a(var7, param0, param6, param2, var8, (byte) 92, param4);
+          stackIn_4_0 = AsyncUrlDownload.pollAccountServiceRequest(var7, param0, param6, param2, var8, (byte) 92, param4);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -10,7 +10,7 @@ final class RankingTableRequest extends IntrusiveNode {
     int field_j;
     int field_f;
 
-    final static void a(int param0, int param1, int param2, int param3, RgbSprite param4, int param5, int param6, int param7) {
+    final static void expandSpriteOutline(int param0, int param1, int param2, int param3, RgbSprite param4, int param5, int param6, int param7) {
         int var16 = 0;
         int var17 = 0;
         RuntimeException stackIn_45_0 = null;

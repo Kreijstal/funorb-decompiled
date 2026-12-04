@@ -95,7 +95,7 @@ abstract class PositionedTileEntity extends TileOverlay {
           }
           ReflectionCheckAndCameraState.field_e.accumulateSpatialSound(64, param2 * 12, param1 * 12, 0, (byte) -111);
           var8 = new ExplosionTileOverlay(param0, SharedExplosionResources.field_n, (PuzzleTile) null, true);
-          var8.field_l = this.a(param1, param2, var8, -122, param3);
+          var8.field_l = this.replaceEntityAndClearMovementProxy(param1, param2, var8, -122, param3);
           stackIn_14_0 = var8;
           return (PuzzleTile) ((Object) stackIn_14_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -124,7 +124,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    private final boolean a(int param0, int param1, boolean param2, PuzzleTile[][] param3, int param4, PlayerTileEntity param5, int param6) {
+    private final boolean canPlayerEnterMovingEntity(int param0, int param1, boolean param2, PuzzleTile[][] param3, int param4, PlayerTileEntity param5, int param6) {
         boolean discarded$1 = false;
         RuntimeException var8 = null;
         PositionedTileEntity var9 = null;
@@ -139,7 +139,7 @@ abstract class PositionedTileEntity extends TileOverlay {
             return false;
           }
           var9 = (PositionedTileEntity) null;
-          discarded$1 = this.a(59, -123, (PuzzleTile[][]) null, -125, (PositionedTileEntity) null, -112, 91);
+          discarded$1 = this.canEntityEnterRestingEntity(59, -123, (PuzzleTile[][]) null, -125, (PositionedTileEntity) null, -112, 91);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -205,7 +205,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    final PuzzleTile a(int param0, int param1, PuzzleTile param2, int param3, PuzzleTile[][] param4) {
+    final PuzzleTile replaceEntityAndClearMovementProxy(int param0, int param1, PuzzleTile param2, int param3, PuzzleTile[][] param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         PuzzleTile var7 = null;
@@ -355,10 +355,10 @@ abstract class PositionedTileEntity extends TileOverlay {
             return true;
           }
           if ((this.field_o | this.field_s) != 0) {
-            stackIn_11_0 = this.a(param4, param6, param5, param1, param7, false, param3);
+            stackIn_11_0 = this.canEntityEnterMovingEntity(param4, param6, param5, param1, param7, false, param3);
             return stackIn_11_0;
           }
-          stackIn_9_0 = this.a(param0 - 16736253, param3, param1, param5, param6, param7, param4);
+          stackIn_9_0 = this.canEntityEnterRestingEntity(param0 - 16736253, param3, param1, param5, param6, param7, param4);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -389,7 +389,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         field_q = null;
     }
 
-    private final boolean a(int param0, int param1, PuzzleTile[][] param2, int param3, PositionedTileEntity param4, int param5, int param6) {
+    private final boolean canEntityEnterRestingEntity(int param0, int param1, PuzzleTile[][] param2, int param3, PositionedTileEntity param4, int param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -817,7 +817,7 @@ abstract class PositionedTileEntity extends TileOverlay {
               }
               if (!this.handleDestructiveTileHit((byte) 42, param0, var5)) {
                 ReflectionCheckAndCameraState.field_e.accumulateSpatialSound(64, param1 * 12, 12 * param2, 0, (byte) -111);
-                param0[param2][param1] = (PuzzleTile) ((Object) new ExplosionTileOverlay(var5, SharedExplosionResources.field_n, this.a(param2, param1, var5, 103, param0), true));
+                param0[param2][param1] = (PuzzleTile) ((Object) new ExplosionTileOverlay(var5, SharedExplosionResources.field_n, this.replaceEntityAndClearMovementProxy(param2, param1, var5, 103, param0), true));
                 ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
                 LoginMethodToken.field_g = LoginMethodToken.field_g - ScrollArrowButton.field_j;
                 SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a - 4;
@@ -843,7 +843,7 @@ abstract class PositionedTileEntity extends TileOverlay {
                 return;
               }
               ReflectionCheckAndCameraState.field_e.accumulateSpatialSound(64, param1 * 12, 12 * param2, 0, (byte) -111);
-              param0[param2][param1] = this.a(param2, param1, var5, -119, param0);
+              param0[param2][param1] = this.replaceEntityAndClearMovementProxy(param2, param1, var5, -119, param0);
               param0[this.field_s + param2][this.field_o + param1] = (PuzzleTile) ((Object) new ExplosionTileOverlay(var5, SharedExplosionResources.field_n, param0[this.field_s + param2][this.field_o + param1], true));
               LoginMethodToken.field_g = LoginMethodToken.field_g - ScrollArrowButton.field_j;
               ArchiveNetworkClient.field_l = ArchiveNetworkClient.field_l - 1;
@@ -872,7 +872,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         }
     }
 
-    private final boolean a(int param0, PositionedTileEntity param1, int param2, PuzzleTile[][] param3, int param4, boolean param5, int param6) {
+    private final boolean canEntityEnterMovingEntity(int param0, PositionedTileEntity param1, int param2, PuzzleTile[][] param3, int param4, boolean param5, int param6) {
         RuntimeException var8 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
@@ -998,7 +998,7 @@ abstract class PositionedTileEntity extends TileOverlay {
         if (this.field_s > 0) {
           return;
         }
-        RasterClipSnapshot var8 = RasterClipManager.a(SoftwareRasterizer.field_j, param4, 0, param4 + 2 * param1, SoftwareRasterizer.field_b);
+        RasterClipSnapshot var8 = RasterClipManager.pushClippedRasterArea(SoftwareRasterizer.field_j, param4, 0, param4 + 2 * param1, SoftwareRasterizer.field_b);
         if (var8 != null) {
           var9 = 2 * this.field_m * param1 / this.field_p;
           var10 = param2 * (this.field_m * 2) / this.field_p;
@@ -1082,7 +1082,7 @@ abstract class PositionedTileEntity extends TileOverlay {
             stackIn_12_0 = this.canPlayerPushRestingEntity(param3, -1, param4, param1, param6, param5, param2);
             return stackIn_12_0;
           }
-          stackIn_10_0 = this.a(param2, param6, true, param1, param4, param5, param3);
+          stackIn_10_0 = this.canPlayerEnterMovingEntity(param2, param6, true, param1, param4, param5, param3);
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -1184,7 +1184,7 @@ abstract class PositionedTileEntity extends TileOverlay {
           param0[param3 + param1][param4 + param5] = param0[param3 + param1][param5 + param4].onEntityEnteringTile(param3, this, param5, param1, (byte) -110, param4, param0);
           var8 = new OffsetEntityTile(this, param0[param1 + param3][param4 + param5]);
           var7 = var8;
-          param0[param3 + param1][param5 + param4] = var8.e((byte) -8);
+          param0[param3 + param1][param5 + param4] = var8.reorderOffsetEntityOverlay((byte) -8);
           stackIn_3_0 = var7;
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

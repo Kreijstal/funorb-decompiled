@@ -316,7 +316,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               return;
             }
             if (4 != var2) {
-              ClientErrorReporter.reportClientError((Throwable) null, "F1: " + IntrusiveNodeHashTable.a(-1815), 21862);
+              ClientErrorReporter.reportClientError((Throwable) null, "F1: " + IntrusiveNodeHashTable.formatIncomingPacketDiagnostics(-1815), 21862);
               GameLoginHandshake.closeGameSocket(4);
               return;
             }

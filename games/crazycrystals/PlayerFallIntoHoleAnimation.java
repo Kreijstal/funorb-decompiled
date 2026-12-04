@@ -50,7 +50,7 @@ final class PlayerFallIntoHoleAnimation extends PlayerTileAnimation {
             if (param4) {
               var13 = param6 + 2 * param2;
             }
-            var14 = RasterClipManager.a(var13, 0, 0, 640, var12);
+            var14 = RasterClipManager.pushClippedRasterArea(var13, 0, 0, 640, var12);
             if (var14 == null) {
               return;
             }

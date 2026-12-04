@@ -187,7 +187,7 @@ final class StartupRasterAndLoginSupport {
               var32 = var30 & 65280;
               var33 = (var28 * var31 & -16711763) >>> 8 | (var32 * var28 & 16711882) >>> 8;
               var33 = var33 + 65793 * var29;
-              CampaignProgressRequest.a(var27, var25, var23, param3 + 9206, var26, var24, (var33 & 16711422) >> 1, var22);
+              CampaignProgressRequest.drawHalfBlendedFlatTriangle(var27, var25, var23, param3 + 9206, var26, var24, (var33 & 16711422) >> 1, var22);
             } else {
               var28 = var55[var18];
               var29 = var55[var19];
@@ -209,7 +209,7 @@ final class StartupRasterAndLoginSupport {
               var37 = var37 + 65793 * var31;
               var39 = 1191117055 & var35 * var30 >>> 8 | var30 * var36 >>> 8 & 1845559040;
               var39 = var39 + 65793 * var33;
-              WeightedLruCache.a((var38 & 65480) >> 8, var22, var24, var27, var38 & 255, 255 & var39, var26, var39 >> 16, var37 >> 16, var38 >> 16, 44, var25, 255 & var37, var23, (65374 & var39) >> 8, (var37 & 65471) >> 8);
+              WeightedLruCache.drawHalfBlendedGradientTriangle((var38 & 65480) >> 8, var22, var24, var27, var38 & 255, 255 & var39, var26, var39 >> 16, var37 >> 16, var38 >> 16, 44, var25, 255 & var37, var23, (65374 & var39) >> 8, (var37 & 65471) >> 8);
             }
             var44++;
           }

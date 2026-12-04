@@ -183,7 +183,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         }
     }
 
-    final static int e(byte param0) {
+    final static int getKeyboardFrameCounter(byte param0) {
         if (param0 != 125) {
           Spider.clearDeclaredStaticReferences(-58);
           return RasterClipManager.field_a;
@@ -207,7 +207,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           WeightedLruCache.field_a = WeightedLruCache.field_a + 20;
           this.field_t = param6;
           if (param4 != 17512) {
-            Spider.e((byte) -65);
+            Spider.getKeyboardFrameCounter((byte) -65);
           }
           LoginMethodToken.field_g = LoginMethodToken.field_g - 10;
           BallClearingBonus.field_j = BallClearingBonus.field_j - 10;
@@ -257,7 +257,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           }
           if (param2 &&
             this.field_p >= 2 * this.field_m) {
-            var5 = this.a(param0.field_c, param0.field_b, param0.field_a, -119, param3);
+            var5 = this.replaceEntityAndClearMovementProxy(param0.field_c, param0.field_b, param0.field_a, -119, param3);
           }
           stackIn_7_0 = new LaserBeamTile(param0.getStraightBeamSprite((byte) 84), (PuzzleTile) (var5), param0);
           return (PuzzleTile) ((Object) stackIn_7_0);
@@ -292,7 +292,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (this.field_p <= this.field_m * 2) {
-            stackIn_2_0 = this.a(-this.field_s + param2, param3 - this.field_o, param1, -124, param0);
+            stackIn_2_0 = this.replaceEntityAndClearMovementProxy(-this.field_s + param2, param3 - this.field_o, param1, -124, param0);
             return stackIn_2_0;
           }
           if (!param4) {
@@ -741,7 +741,7 @@ final class Spider extends PositionedTileEntity implements Cloneable {
           SaveResultsAndMembershipSupport.field_a = SaveResultsAndMembershipSupport.field_a + 2;
           SessionMenuAndScoreState.field_j = SessionMenuAndScoreState.field_j + 1;
           LevelProgressUpdate.field_h = LevelProgressUpdate.field_h + 2;
-          stackIn_7_0 = this.a(param4, param1, param6, 13, param2);
+          stackIn_7_0 = this.replaceEntityAndClearMovementProxy(param4, param1, param6, 13, param2);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

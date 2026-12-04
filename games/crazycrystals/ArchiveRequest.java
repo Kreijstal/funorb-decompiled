@@ -11,7 +11,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract byte[] getData(int param0);
 
-    final static void a(int[] param0, ModelMesh param1, int param2, boolean param3, boolean param4, int[] param5, boolean param6) {
+    final static void projectMeshAndBucketFaces(int[] param0, ModelMesh param1, int param2, boolean param3, boolean param4, int[] param5, boolean param6) {
         int stackIn_62_0 = 0;
         int stackIn_62_1 = 0;
         RuntimeException stackIn_72_0 = null;
@@ -238,7 +238,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param3 <= 53) {
-            ArchiveRequest.a((byte) 54);
+            ArchiveRequest.allocateProgressReplyValues((byte) 54);
           }
           if (ArchivedSpriteDecoder.decodeArchivedSpriteSheet(param2, param0, true, param1)) {
             stackIn_7_0 = SpriteAndCanvasSupport.createDecodedRgbSprites(71);
@@ -260,7 +260,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         }
     }
 
-    final static int[] a(byte param0) {
+    final static int[] allocateProgressReplyValues(byte param0) {
         RuntimeException var1 = null;
         int[] stackIn_4_0 = null;
         RuntimeException decompiledCaughtException = null;
@@ -309,7 +309,7 @@ abstract class ArchiveRequest extends DualLinkNode {
           field_p = (RgbSprite[][]) null;
           field_o = null;
           if (param0 >= -38) {
-            ArchiveRequest.a((byte) 90);
+            ArchiveRequest.allocateProgressReplyValues((byte) 90);
           }
         } catch (RuntimeException runtimeException) {
           throw ClientExceptionSupport.wrapClientException((Throwable) ((Object) runtimeException), "wl.M(" + param0 + ')');
