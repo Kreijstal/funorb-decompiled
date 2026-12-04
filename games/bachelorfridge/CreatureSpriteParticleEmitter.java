@@ -330,7 +330,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   } else {
                     if (var6 <= var12.field_Jb) {
                       if (0 != (var8 & ~var12.field_xb)) {
-                        var25_int = ho.a(91, ~var12.field_xb & var8);
+                        var25_int = ho.highestSetBitMask(91, ~var12.field_xb & var8);
                         var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{var20}, VoronoiNoiseOperator.field_s);
                         if (0 < var25_int &&
                           null != ffa.field_j &&
@@ -354,7 +354,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                       var24Lifetime2 = lga.substituteIndexedPlaceholders(true, new String[]{null, Integer.toString(var6)}, QuickChatPhraseDefinition.field_q);
                     } else {
                       if ((~var12.field_xb & var8) != 0) {
-                        var25_int = ho.a(86, ~var12.field_xb & var8);
+                        var25_int = ho.highestSetBitMask(86, ~var12.field_xb & var8);
                         var24Lifetime2 = BirthDateValidator.field_f;
                         if (var25_int > 0 &&
                           ffa.field_j != null &&

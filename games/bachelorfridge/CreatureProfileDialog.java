@@ -395,7 +395,7 @@ final class CreatureProfileDialog {
           if (-1 == var5Lifetime1) {
             return;
           }
-          var6 = al.a(-111, IsaacRandom.field_f.field_b[var5Lifetime1]);
+          var6 = CreaturePartAnimationReference.findMoveDefinitionById(-111, IsaacRandom.field_f.field_b[var5Lifetime1]);
           if (this.field_x != -1) {
           }
           var7Lifetime1 = 640;
@@ -644,7 +644,7 @@ final class CreatureProfileDialog {
         }
         PcmSample var2 = PizzaPartyAnimation.field_y[param0];
         if (var2 != null) {
-          ol.a(var2, true);
+          ol.playSoundEffect(var2, true);
         }
     }
 
@@ -787,7 +787,7 @@ final class CreatureProfileDialog {
           BananarangEvent.field_s.field_g.field_f = -1;
           RasterBuffer.a(13, 7758);
           OneEvent.c(0, -121);
-          a.a(15843842, 32, 16763049, 16435458);
+          a.interpolateRgbGradient(15843842, 32, 16763049, 16435458);
           Crc32Table.a(16, (byte) -61);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mk.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');

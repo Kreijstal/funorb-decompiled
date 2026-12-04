@@ -102,7 +102,7 @@ final class SlowAllAnimation extends EventAnimation {
             return;
           }
           var3_ref = (DamageEffect) (this.field_x.effects.beginForward((byte) 90));
-          al.a(118, this.field_x.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(118, this.field_x.moveId);
           while (var3_ref != null) {
             var3_ref.apply(var9, this.screen.field_h, 12);
             var10 = var3_ref.target.resolveCreatureView(-27449, this.screen);
@@ -119,7 +119,7 @@ final class SlowAllAnimation extends EventAnimation {
           return;
         }
         var3_refLifetime1 = (DamageEffect) (this.field_x.effects.beginForward((byte) 90));
-        al.a(118, this.field_x.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(118, this.field_x.moveId);
         while (var3_refLifetime1 != null) {
           var3_refLifetime1.apply(var7, this.screen.field_h, 12);
           var8 = var3_refLifetime1.target.resolveCreatureView(-27449, this.screen);

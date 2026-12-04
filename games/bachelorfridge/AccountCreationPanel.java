@@ -453,7 +453,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
           if (param0 != 25323) {
             return false;
           }
-          if (var4 == cq.field_g) {
+          if (var4 == ActiveSoundEffect.field_g) {
             return false;
           }
           if (md.field_o != var4) {

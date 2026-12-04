@@ -195,7 +195,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.createCanvas(50);
                 ProgressDialog.field_U = GasCloudEvent.a(MissileLaunchTileReveal.field_j, MouseInputHandler.field_b, (java.awt.Component) ((Object) TBomberAnimation.field_y), 29548);
                 this.initialize((byte) 91);
-                ena.field_m = us.a(-4127);
+                FreezerAssetLoader.field_m = us.a(-4127);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != ResizableModalDialog.field_K) {
@@ -207,7 +207,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    DiskCacheWorker.field_f = ena.field_m.waitAndCountTicks((byte) 109, TextureEllipse.field_h);
+                    DiskCacheWorker.field_f = FreezerAssetLoader.field_m.waitAndCountTicks((byte) 109, TextureEllipse.field_h);
                     stackIn_98_0 = 0;
                   }
                   var3 = stackIn_98_0;
@@ -270,7 +270,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               ArchiveSourceManager.field_h = param4;
               qw.field_d = 0;
               QuickChatPhraseArchive.field_g = 0;
-              ej.field_p = param1;
+              EliminatePlayerChange.field_p = param1;
               MouseInputHandler.field_b = param6;
               DreamsSpecial.field_q = param6;
               DropTargetWidgetContainer.field_C = this;

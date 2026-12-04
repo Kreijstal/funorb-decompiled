@@ -148,7 +148,7 @@ final class BoardChangeBatch extends BattleUpdate {
               continue;
             }
             if (var3 == 2) {
-              this.field_k.addLast(new tga(param0), true);
+              this.field_k.addLast(new RestoreOriginalTileChange(param0), true);
               continue;
             }
             if (3 == var3) {
@@ -156,19 +156,19 @@ final class BoardChangeBatch extends BattleUpdate {
               continue;
             }
             if (var3 == 4) {
-              this.field_k.addLast(new fi(param0), true);
+              this.field_k.addLast(new AdvanceTimedTileStage(param0), true);
               continue;
             }
             if (var3 == 5) {
-              this.field_k.addLast(new bg(param0), true);
+              this.field_k.addLast(new ResetTileSweepTimer(param0), true);
               continue;
             }
             if (var3 == 6) {
-              this.field_k.addLast(new bja(param0), true);
+              this.field_k.addLast(new RestoreBaseTileFlags(param0), true);
               continue;
             }
             if (var3 == 7) {
-              this.field_k.addLast(new ej(param0), true);
+              this.field_k.addLast(new EliminatePlayerChange(param0), true);
               continue;
             }
             if (var3 == 8) {

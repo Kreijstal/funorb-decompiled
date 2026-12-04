@@ -116,7 +116,7 @@ final class sr {
             if (!ChargeAttackEvent.field_y) {
               stackIn_40_0 = PlaceCreatureEffect.field_j;
               if (var8 != 0) {
-                stackIn_41_1 = bg.field_m;
+                stackIn_41_1 = ResetTileSweepTimer.field_m;
               } else {
                 stackIn_41_1 = ReflectionCheckRequest.field_h;
               }
@@ -136,8 +136,8 @@ final class sr {
               if (null != pha.field_h) {
                 uu.field_yb = false;
                 ShieldSpecial.field_q = false;
-                if (bja.field_o == null) {
-                  bja.field_o = new byte[ld.field_q];
+                if (RestoreBaseTileFlags.field_o == null) {
+                  RestoreBaseTileFlags.field_o = new byte[ld.field_q];
                   ala.field_b = new boolean[ld.field_q];
                 }
                 var13 = 0;
@@ -243,13 +243,13 @@ final class sr {
     final static void a(byte param0) {
         int var1 = 0;
         if (32 >= bs.field_k) {
-          gka.a(119, 0);
+          FlyCaptureAnimation.a(119, 0);
         } else {
           var1 = bs.field_k % 32;
           if (var1 == 0) {
             var1 = 32;
           }
-          gka.a(126, -var1 + bs.field_k);
+          FlyCaptureAnimation.a(126, -var1 + bs.field_k);
         }
         if (param0 > -9) {
           sr.resetStaticState((byte) -4);

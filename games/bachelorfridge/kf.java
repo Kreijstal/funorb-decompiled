@@ -21,7 +21,7 @@ final class kf {
         mc.field_g.setBounds(40, 31407, MoveInfoPanel.field_e.field_sb, 0, -40 + MoveInfoPanel.field_e.field_p);
         BoardTile.field_f.setBounds(30, 31407, FullHealSpecial.field_r.field_sb, 0, 0);
         nea.field_yb.setBounds(FullHealSpecial.field_r.field_p - 72, param0 + 31413, FullHealSpecial.field_r.field_sb, 0, 30);
-        fl.field_m.setBounds(30, 31407, 68, 5, 5);
+        MartyrDefeatAnimation.field_m.setBounds(30, 31407, 68, 5, 5);
         if (param0 == -6) {
           nd.field_i.setBounds(30, param0 + 31413, 78, 75, 5);
           ScavengerSpecial.field_q.setBounds(30, param0 ^ -31403, 48, 155, 5);
@@ -54,7 +54,7 @@ final class kf {
         String var5Lifetime1;
         String var5Lifetime2;
         if (gf.field_k == 9) {
-          if (!eu.a(MissileLaunchTileReveal.field_l, (byte) -126, ArchiveProceduralTextureProvider.field_g, cp.field_d, fl.field_p)) {
+          if (!eu.a(MissileLaunchTileReveal.field_l, (byte) -126, ArchiveProceduralTextureProvider.field_g, cp.field_d, MartyrDefeatAnimation.field_p)) {
             if (gf.field_k == 10) {
               if (var3 == 0) {
                 HomingMissileEvent.d(116);
@@ -103,11 +103,11 @@ final class kf {
           }
           if (cp.field_d != 2) {
             if (var3 == 0) {
-              return NoEffectSpecialEvent.a(fl.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, MissileLaunchTileReveal.field_l);
+              return NoEffectSpecialEvent.a(MartyrDefeatAnimation.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, MissileLaunchTileReveal.field_l);
             }
             return false;
           }
-          return NoEffectSpecialEvent.a(fl.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, MissileLaunchTileReveal.field_l);
+          return NoEffectSpecialEvent.a(MartyrDefeatAnimation.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, MissileLaunchTileReveal.field_l);
         }
         if (gf.field_k == 10) {
           if (var3 != 0) {

@@ -20,10 +20,10 @@ final class MatchResultAnimation extends AnimationNode {
           if (!Bzip2State.field_B.tryLoadGroupByName("commonui", 20637)) {
             return 40;
           }
-          if (!fi.field_n.ensureIndexLoaded(0)) {
+          if (!AdvanceTimedTileStage.field_n.ensureIndexLoaded(0)) {
             return 50;
           }
-          if (!fi.field_n.tryLoadGroupByName("commonui", 20637)) {
+          if (!AdvanceTimedTileStage.field_n.tryLoadGroupByName("commonui", 20637)) {
             return 60;
           }
           if (!FullscreenStatusDialog.field_T.ensureIndexLoaded(0)) {
@@ -51,10 +51,10 @@ final class MatchResultAnimation extends AnimationNode {
         if (!Bzip2State.field_B.tryLoadGroupByName("commonui", 20637)) {
           return 57;
         }
-        if (!fi.field_n.ensureIndexLoaded(0)) {
+        if (!AdvanceTimedTileStage.field_n.ensureIndexLoaded(0)) {
           return 71;
         }
-        if (!fi.field_n.tryLoadGroupByName("commonui", 20637)) {
+        if (!AdvanceTimedTileStage.field_n.tryLoadGroupByName("commonui", 20637)) {
           return 80;
         }
         if (!FullscreenStatusDialog.field_T.ensureIndexLoaded(0)) {

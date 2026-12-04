@@ -120,8 +120,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var7Lifetime1++;
         }
         RandomBrickOperator.field_s.draw(-90 + (param2 + this.width), 10 + param0);
-        ao.a(param2 + 5, oea.field_s, this.width - 10, (byte) -128, param0 + 35);
-        ao.a(param2, LevitateAnimation.field_v, this.width, (byte) -128, this.height + (param0 - 22));
+        ao.drawHorizontalThreeSlice(param2 + 5, oea.field_s, this.width - 10, (byte) -128, param0 + 35);
+        ao.drawHorizontalThreeSlice(param2, LevitateAnimation.field_v, this.width, (byte) -128, this.height + (param0 - 22));
         var5Lifetime2 = 169;
         var4Lifetime2 = this.height - 79;
         var6Lifetime2 = 127;

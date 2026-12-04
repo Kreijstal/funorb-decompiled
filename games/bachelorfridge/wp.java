@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wp extends tga {
+final class wp extends RestoreOriginalTileChange {
     static int[] field_q;
     static int field_r;
 
@@ -221,14 +221,14 @@ final class wp extends tga {
             decompiledFrameRemainder1 = !(2 > qha.field_c.length);
             if (decompiledFrameRemainder1) {
               if (param3) {
-                stackIn_22_0 = (aca.field_k != -1) ? 1 : 0;
+                stackIn_22_0 = (TileParticleBurst.field_k != -1) ? 1 : 0;
               } else {
                 stackIn_22_0 = 0;
               }
               var6 = stackIn_22_0;
               decompiledFrameRemainder0 = (var6 != 0);
               if (decompiledFrameRemainder0) {
-                var7 = aca.field_k;
+                var7 = TileParticleBurst.field_k;
                 for (var8_int = 0; LevitateEvent.field_r.length > var8_int; var8_int++) {
                   LevitateEvent.field_r[var8_int] = (byte) 0;
                 }
@@ -263,14 +263,14 @@ final class wp extends tga {
             decompiledFrameRemainder1 = !(2 > qha.field_c.length);
             if (decompiledFrameRemainder1) {
               if (param3) {
-                stackIn_55_0 = (aca.field_k != -1) ? 1 : 0;
+                stackIn_55_0 = (TileParticleBurst.field_k != -1) ? 1 : 0;
               } else {
                 stackIn_55_0 = 0;
               }
               var6 = stackIn_55_0;
               decompiledFrameRemainder0 = (var6 != 0);
               if (decompiledFrameRemainder0) {
-                var7 = aca.field_k;
+                var7 = TileParticleBurst.field_k;
                 for (var8_int = 0; LevitateEvent.field_r.length > var8_int; var8_int++) {
                   LevitateEvent.field_r[var8_int] = (byte) 0;
                 }
@@ -285,7 +285,7 @@ final class wp extends tga {
             stackIn_63_0 = (!param3) ? 0 : -1;
             for (var7 = stackIn_63_0; qha.field_c.length > var7; var7++) {
               if (var6 != 0) {
-                stackIn_71_0 = (aca.field_k != var7) ? 1 : 0;
+                stackIn_71_0 = (TileParticleBurst.field_k != var7) ? 1 : 0;
               } else {
                 stackIn_71_0 = 0;
               }
@@ -345,9 +345,9 @@ final class wp extends tga {
               var28.field_R != 0) {
               if (param3) {
                 if (var6Lifetime1 != 0) {
-                  ena.field_n = ena.field_n ^ var6Lifetime1;
+                  FreezerAssetLoader.field_n = FreezerAssetLoader.field_n ^ var6Lifetime1;
                 } else {
-                  ena.field_n = 0;
+                  FreezerAssetLoader.field_n = 0;
                 }
               } else {
                 if (var6Lifetime1 != param1.field_Lb) {
@@ -362,11 +362,11 @@ final class wp extends tga {
             if (param3) {
               if (0 == var6Lifetime1) {
                 stackIn_136_0 = var28;
-                stackIn_137_1 = (0 == ena.field_n);
+                stackIn_137_1 = (0 == FreezerAssetLoader.field_n);
                 stackIn_136_0.field_t = stackIn_137_1;
               } else {
                 stackIn_132_0 = var28;
-                stackIn_133_1 = ((ena.field_n & var6Lifetime1) != 0);
+                stackIn_133_1 = ((FreezerAssetLoader.field_n & var6Lifetime1) != 0);
                 stackIn_132_0.field_t = stackIn_133_1;
               }
             } else {
@@ -376,8 +376,8 @@ final class wp extends tga {
             }
           }
           if (param3 &&
-            bma.field_u > 1) {
-            for (var6Lifetime2 = 0; var6Lifetime2 < bma.field_u + 1; var6Lifetime2++) {
+            BattleSpriteParticle.field_u > 1) {
+            for (var6Lifetime2 = 0; var6Lifetime2 < BattleSpriteParticle.field_u + 1; var6Lifetime2++) {
               var29 = gd.field_n[3][var6Lifetime2];
               if (var4_int != 0 &&
                 0 != var29.field_R) {
@@ -421,7 +421,7 @@ final class wp extends tga {
                   wda.field_c[var7] != null &&
                   (wda.field_c[var7][var9] & ~ArenaTheme.field_d) > 0) {
                   var14 = 1;
-                  var15 = ho.a(62, wda.field_c[var7][var9] & ~ArenaTheme.field_d);
+                  var15 = ho.highestSetBitMask(62, wda.field_c[var7][var9] & ~ArenaTheme.field_d);
                 }
                 if (DelegatingCanvas.field_b != null &&
                   DelegatingCanvas.field_b[var7] != null &&
@@ -493,9 +493,9 @@ final class wp extends tga {
                 var9 >= 0 &&
                 pha.field_h != null && (!param3 ||
                 !ChargeAttackEvent.field_y)) {
-                if (null == bja.field_o) {
+                if (null == RestoreBaseTileFlags.field_o) {
                   ala.field_b = new boolean[ld.field_q];
-                  bja.field_o = new byte[ld.field_q];
+                  RestoreBaseTileFlags.field_o = new byte[ld.field_q];
                 }
                 ShieldSpecial.field_q = false;
                 uu.field_yb = false;
@@ -731,7 +731,7 @@ final class wp extends tga {
           } else {
             param0.addChild(27799, new iu(60, 128));
           }
-          param0.addChild(27799, new TileEffectAnimation(new dw(var5, this.field_n, this.field_o)));
+          param0.addChild(27799, new TileEffectAnimation(new CartoonExplosionAnimation(var5, this.field_n, this.field_o)));
           this.a(param0, this.field_o, this.field_n, (byte) 83);
           this.a(param0, this.field_o, -1 + this.field_n, (byte) 83);
           this.a(param0, this.field_o, this.field_n + 1, (byte) 83);

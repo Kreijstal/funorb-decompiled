@@ -37,7 +37,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
               vc.a((byte) -124);
               return;
             }
-            var6 = dw.field_f - var11.position;
+            var6 = CartoonExplosionAnimation.field_f - var11.position;
             var13 = var5.field_g;
             var12 = var13;
             var7 = var12;
@@ -239,7 +239,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
           }
           var4.field_q = new int[var4.effects.countWithOffset(param1 - 3)];
           for (var10Lifetime1 = 0; var10Lifetime1 < var4.field_q.length; var10Lifetime1++) {
-            var4.field_q[var10Lifetime1] = 1 + DiveBomberAnimation.a(4, param0.field_w, -2147483648);
+            var4.field_q[var10Lifetime1] = 1 + DiveBomberAnimation.nextIntBelowBound(4, param0.field_w, -2147483648);
           }
           stackIn_32_0 = var4;
           return (CreatureEvent) ((Object) stackIn_32_0);

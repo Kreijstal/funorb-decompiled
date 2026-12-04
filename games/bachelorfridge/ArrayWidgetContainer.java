@@ -195,11 +195,11 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
     }
 
     final static void g(int param0) {
-        cq var1 = null;
+        ActiveSoundEffect var1 = null;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1_ref = null;
-        cq var1Lifetime1;
+        ActiveSoundEffect var1Lifetime1;
         var2 = BachelorFridge.field_y;
         try {
           BoardChangeBatch.field_l.serviceOutput();
@@ -207,20 +207,20 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
           rq.field_f = rq.field_f - 1;
           if (0 == rq.field_f) {
             rq.field_f = 200;
-            var1 = (cq) (SocketConnector.field_d.beginForward((byte) 90));
+            var1 = (ActiveSoundEffect) (SocketConnector.field_d.beginForward((byte) 90));
             while (var1 != null) {
               if (!var1.field_h.isLinked((byte) -106)) {
                 var1.unlink(false);
               }
-              var1 = (cq) (SocketConnector.field_d.nextForward(0));
+              var1 = (ActiveSoundEffect) (SocketConnector.field_d.nextForward(0));
             }
             if (TileCaptureFlash.field_i != null) {
-              var1Lifetime1 = (cq) (TileCaptureFlash.field_i.beginForward((byte) 90));
+              var1Lifetime1 = (ActiveSoundEffect) (TileCaptureFlash.field_i.beginForward((byte) 90));
               while (var1Lifetime1 != null) {
                 if (!var1Lifetime1.field_h.isLinked((byte) -106)) {
                   var1Lifetime1.unlink(false);
                 }
-                var1Lifetime1 = (cq) (TileCaptureFlash.field_i.nextForward(0));
+                var1Lifetime1 = (ActiveSoundEffect) (TileCaptureFlash.field_i.nextForward(0));
               }
             }
           }

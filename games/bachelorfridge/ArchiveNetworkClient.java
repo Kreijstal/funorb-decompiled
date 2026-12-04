@@ -163,7 +163,7 @@ abstract class ArchiveNetworkClient {
           WidgetTheme.clearSharedRasterBuffer((byte) 89);
           if (param3.field_n > 0 &&
             param3.field_d != null) {
-            ej.clearMeshFacePriorityScratch(-11163);
+            EliminatePlayerChange.clearMeshFacePriorityScratch(-11163);
           }
           ArrayWidgetContainer.field_y = 0;
           var8 = 0;

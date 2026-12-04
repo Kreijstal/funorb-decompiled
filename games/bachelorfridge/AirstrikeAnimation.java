@@ -6,7 +6,7 @@ final class AirstrikeAnimation extends EventAnimation {
     private int field_w;
     private rr[] field_I;
     private int field_y;
-    private cq field_G;
+    private ActiveSoundEffect field_G;
     static IntrusiveDeque field_z;
     AirstrikeEvent field_B;
     private boolean field_v;
@@ -123,7 +123,7 @@ final class AirstrikeAnimation extends EventAnimation {
         if (this.field_G != null) {
           PizzaArenaTheme.removeSoundFromMixer(-95, this.field_G);
         }
-        gka.a(-128, this.field_x);
+        FlyCaptureAnimation.a(-128, this.field_x);
         int var2 = -114 % ((param0 + 7) / 34);
     }
 
@@ -348,7 +348,7 @@ final class AirstrikeAnimation extends EventAnimation {
           if (0 > var3) {
             var3 = 0;
           }
-          gka.a(-56, var3);
+          FlyCaptureAnimation.a(-56, var3);
         }
         this.field_w = this.field_w + 1;
         if (this.field_m.isLinked((byte) -106)) {
@@ -360,8 +360,8 @@ final class AirstrikeAnimation extends EventAnimation {
         }
         if (this.field_w > 128 &&
           this.field_G == null) {
-          gka.a(107, 0);
-          this.field_G = tw.a(PcmSampleStream.createWithVolume(rt.field_a[68], 384, 256), (byte) -36);
+          FlyCaptureAnimation.a(107, 0);
+          this.field_G = tw.registerSoundEffectStream(PcmSampleStream.createWithVolume(rt.field_a[68], 384, 256), (byte) -36);
         }
         var3Lifetime1 = 1;
         var8 = this.field_I;

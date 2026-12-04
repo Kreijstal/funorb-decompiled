@@ -49,7 +49,7 @@ final class FullHealAnimation extends EventAnimation {
         }
         if (!var6.isDown(-83)) {
           var3_ref = (DamageEffect) (this.field_z.effects.beginForward((byte) 90));
-          al.a(-86, this.field_z.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(-86, this.field_z.moveId);
           while (var3_ref != null) {
             var3_ref.apply(var6, this.screen.field_h, 12);
             var7 = var3_ref.target.resolveCreatureView(-27449, this.screen);

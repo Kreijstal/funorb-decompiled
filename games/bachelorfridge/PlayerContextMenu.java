@@ -127,7 +127,7 @@ final class PlayerContextMenu {
           if (var4 != null) {
             if (!SnowAnimation.field_w.field_Zb ||
               !(0 > SnowAnimation.field_w.field_Nb)) {
-              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, gka.field_m), true, 1);
+              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var5}, FlyCaptureAnimation.field_m), true, 1);
             }
           } else {
             if (var7 != null &&

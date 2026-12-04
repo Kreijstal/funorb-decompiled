@@ -44,7 +44,7 @@ abstract class CreatureOrder extends IntrusiveNode {
     }
 
     public final String toString() {
-        MoveDefinition var1 = al.a(123, this.moveId);
+        MoveDefinition var1 = CreaturePartAnimationReference.findMoveDefinitionById(123, this.moveId);
         if (var1 == null) {
           return "Move not found.";
         }

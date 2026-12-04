@@ -195,7 +195,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
             MissileLaunchTileReveal.field_l = param0.field_g;
             cp.field_d = param0.field_p;
             ArchiveProceduralTextureProvider.field_g = param0.field_a;
-            fl.field_p = param0.field_o;
+            MartyrDefeatAnimation.field_p = param0.field_o;
           }
           CranberrySpecial.appendChatHistory((byte) -100, param0);
           return;

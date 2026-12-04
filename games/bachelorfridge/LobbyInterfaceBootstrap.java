@@ -175,7 +175,7 @@ final class LobbyInterfaceBootstrap {
     }
 
     final static void a(byte param0) {
-        if (-fa.field_l + 0 == WhirlpoolDigest.field_d) {
+        if (-CreatureHitFlashAnimation.field_l + 0 == WhirlpoolDigest.field_d) {
           WhirlpoolDigest.field_d = WhirlpoolDigest.field_d + 1;
           if (param0 == -34) {
             return;
@@ -183,7 +183,7 @@ final class LobbyInterfaceBootstrap {
           LobbyInterfaceBootstrap.a(126, 17);
           return;
         }
-        if (WhirlpoolDigest.field_d != -fa.field_l + 250) {
+        if (WhirlpoolDigest.field_d != -CreatureHitFlashAnimation.field_l + 250) {
           WhirlpoolDigest.field_d = WhirlpoolDigest.field_d + 1;
           if (param0 == -34) {
             return;

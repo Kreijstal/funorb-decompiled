@@ -49,7 +49,7 @@ final class ChargeAttackAnimation extends CreatureAttackAnimation {
             var5.queueFloatingCreatureText(16777152, 14, m.field_c);
           } else {
             if (!this.field_q.field_n) {
-              al.a(109, this.field_q.moveId);
+              CreaturePartAnimationReference.findMoveDefinitionById(109, this.field_q.moveId);
               this.highlightAttackArea(-120);
             } else {
               var5.queueFloatingCreatureText(16761024, 110, PerlinNoiseOperator.field_o);

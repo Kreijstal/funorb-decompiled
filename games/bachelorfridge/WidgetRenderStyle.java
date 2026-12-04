@@ -121,7 +121,7 @@ final class WidgetRenderStyle {
         int var13Lifetime1;
         var19 = BachelorFridge.field_y;
         try {
-          aca.field_g = new int[]{0, 0, param0, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
+          TileParticleBurst.field_g = new int[]{0, 0, param0, 65536, 0, 0, 0, -65536, 0, 0, 0, 65536};
           var1_int = gaa.field_i.length;
           var21 = new int[var1_int];
           var20 = var21;
@@ -133,17 +133,17 @@ final class WidgetRenderStyle {
             var5 = var4_ref_ma.field_u + var4_ref_ma.field_A >> 1;
             var6 = var4_ref_ma.field_B + var4_ref_ma.field_G >> 1;
             var7 = var4_ref_ma.field_I + var4_ref_ma.field_q >> 1;
-            var8 = aca.field_g[9] >> 2;
-            var9 = aca.field_g[10] >> 2;
-            var10_int = aca.field_g[11] >> 2;
+            var8 = TileParticleBurst.field_g[9] >> 2;
+            var9 = TileParticleBurst.field_g[10] >> 2;
+            var10_int = TileParticleBurst.field_g[11] >> 2;
             var11 = BattleResultsMenu.field_j[3] * var8 + (var9 * BattleResultsMenu.field_j[4] + BattleResultsMenu.field_j[5] * var10_int) >> 14;
             var12 = var10_int * BattleResultsMenu.field_j[8] + BattleResultsMenu.field_j[6] * var8 + BattleResultsMenu.field_j[7] * var9 >> 14;
             var13 = BattleResultsMenu.field_j[11] * var10_int + BattleResultsMenu.field_j[9] * var8 + BattleResultsMenu.field_j[10] * var9 >> 14;
             var2[var3] = var13 * var7 + var6 * var12 + var11 * var5 >> 16;
           }
-          var3Lifetime1 = aca.field_g[9] >> 8;
-          var4 = aca.field_g[10] >> 8;
-          var5Lifetime1 = aca.field_g[11] >> 8;
+          var3Lifetime1 = TileParticleBurst.field_g[9] >> 8;
+          var4 = TileParticleBurst.field_g[10] >> 8;
+          var5Lifetime1 = TileParticleBurst.field_g[11] >> 8;
           var6Lifetime1 = WhirlpoolDigest.field_d << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = via.sampleFixedPointSine(var6Lifetime1, (byte) 59) >> 8;
@@ -178,7 +178,7 @@ final class WidgetRenderStyle {
             for (var18 = 0; 3 > var18; var18++) {
               BattleResultsMenu.field_j[var18] = BattleResultsMenu.field_j[var18] + AlternateUsernameCredentials.field_l[var15][var18];
             }
-            pt.a(true, aca.field_g, var17, false, (byte) -121, false, BattleResultsMenu.field_j);
+            pt.a(true, TileParticleBurst.field_g, var17, false, (byte) -121, false, BattleResultsMenu.field_j);
             QuickChatCategoryArchive.drawLitCreatureMeshFaces(var7Lifetime1, var9Lifetime1, var13Lifetime1, var8Lifetime1, var17, (byte) -98, var14, var12Lifetime1);
           }
           return;

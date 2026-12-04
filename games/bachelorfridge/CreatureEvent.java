@@ -147,7 +147,7 @@ abstract class CreatureEvent extends BattleUpdate {
           }
           NetworkGameClient.field_u.addLobbyInvitationActions(true);
           if (param1) {
-            if (hja.field_i != NetworkGameClient.field_u.field_k) {
+            if (BoardTileType.field_i != NetworkGameClient.field_u.field_k) {
               var13 = NetworkGameClient.field_u;
               var14 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, BevelOperator.field_k);
               var13.field_a.a(var14, true, 15);

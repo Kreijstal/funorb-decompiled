@@ -441,7 +441,7 @@ final class BattleScreen extends BattleScreenBase {
               this.field_L % 40 > 20) {
               var4Lifetime2 = 16711680;
             }
-            ej.a(38, var4Lifetime2, ArenaTheme.field_e, true, 12 + (-ShieldAnimation.field_w.field_p + SoundCache.field_a.field_rb + TileCaptureFlash.field_g.field_u), -100);
+            EliminatePlayerChange.drawCenteredBattleLabel(38, var4Lifetime2, ArenaTheme.field_e, true, 12 + (-ShieldAnimation.field_w.field_p + SoundCache.field_a.field_rb + TileCaptureFlash.field_g.field_u), -100);
           }
         }
         if (BananarangSpecial.field_r >= 2) {
@@ -555,7 +555,7 @@ final class BattleScreen extends BattleScreenBase {
               var7Lifetime1 = Math.abs(this.field_N - var4);
             }
           }
-          var8 = (BasicMoveDefinition) (al.a(-98, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
+          var8 = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-98, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
           if (var7Lifetime1 >= var8.field_w) {
             if (var10.field_s.getMoveMaxRange(87, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]) < var7Lifetime1) {
               this.clearCreatureSelection(10);
@@ -630,7 +630,7 @@ final class BattleScreen extends BattleScreenBase {
             if (var3 == null) {
               break;
             }
-            var4 = al.a(-110, var3.moveId);
+            var4 = CreaturePartAnimationReference.findMoveDefinitionById(-110, var3.moveId);
             AccountRequestField.field_b[var4.field_h].draw(var3.creature.field_f * 39 + 16, 28);
             if (AccountRequestField.field_b[var4.field_h].isOpaqueAt(39 * var3.creature.field_f + 16, 28, CreatureProfileDialog.field_p, gd.field_m)) {
               var5 = 640;
@@ -1416,7 +1416,7 @@ final class BattleScreen extends BattleScreenBase {
               this.field_h.returnFlagToBase(this.field_h.getCarriedFlagTeam((byte) 121, param0.field_s), (byte) 97);
               this.field_h.field_C[param0.field_s.ownerIndex] = this.field_h.field_C[param0.field_s.ownerIndex] + 1;
               param0.field_s.statusId = 0;
-              param0.queueFloatingCreatureText(this.getTeamColor(param0.field_s.ownerIndex, 2271), 46, gka.field_r);
+              param0.queueFloatingCreatureText(this.getTeamColor(param0.field_s.ownerIndex, 2271), 46, FlyCaptureAnimation.field_r);
             }
           }
           return;
@@ -1541,9 +1541,9 @@ final class BattleScreen extends BattleScreenBase {
           }
           RasterBuffer.a(10, param1 ^ -7759);
           this.field_db = param0;
-          var5 = (BasicMoveDefinition) (al.a(116, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
+          var5 = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(116, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
           this.field_P.queueFloatingCreatureText(16776960, 41, var5.name);
-          this.field_Z = (CreatureOrder) ((Object) new AttackOrder(al.a(94, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]).field_j, this.field_P.field_s));
+          this.field_Z = (CreatureOrder) ((Object) new AttackOrder(CreaturePartAnimationReference.findMoveDefinitionById(94, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]).field_j, this.field_P.field_s));
           this.field_ab = true;
           return;
         }
@@ -1739,7 +1739,7 @@ final class BattleScreen extends BattleScreenBase {
           this.field_ab = false;
           RasterBuffer.a(10, 7758);
           this.field_db = param1;
-          var6 = (SpecialMoveDefinition) (al.a(-103, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
+          var6 = (SpecialMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-103, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
           var3 = var6;
           if (param0 != 16776960) {
             return;
@@ -1751,7 +1751,7 @@ final class BattleScreen extends BattleScreenBase {
             if (var5 >= 31) {
               var5++;
             }
-            var7 = (SpecialMoveDefinition) (al.a(94, var5 + 88));
+            var7 = (SpecialMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(94, var5 + 88));
             var3 = var7;
             this.field_P.queueFloatingCreatureText(16776960, param0 ^ 16777086, var7.name);
           }
@@ -2387,8 +2387,8 @@ final class BattleScreen extends BattleScreenBase {
     }
 
     private final void drawTurnPhaseAndTimer(int param0) {
-        ej.a(592, 16776960, TileEffectAnimation.field_j[-1 + this.field_M][0], true, 16, 86);
-        ej.a(592, 16776960, TileEffectAnimation.field_j[-1 + this.field_M][1], true, 30, -66);
+        EliminatePlayerChange.drawCenteredBattleLabel(592, 16776960, TileEffectAnimation.field_j[-1 + this.field_M][0], true, 16, 86);
+        EliminatePlayerChange.drawCenteredBattleLabel(592, 16776960, TileEffectAnimation.field_j[-1 + this.field_M][1], true, 30, -66);
         if (this.field_e.field_a) {
           ika.a(3, 2, 563, 16777215, -54, 52, this.field_p / 50, 256);
           ika.a(3, 1, 597, 16777215, -120, 52, this.field_p / 50, 256);
@@ -2573,7 +2573,7 @@ final class BattleScreen extends BattleScreenBase {
             discarded$0 = this.hasPointerMovedPastClickThreshold(107);
           }
           this.field_db = param1;
-          var4 = (tv) (al.a(-113, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
+          var4 = (tv) (CreaturePartAnimationReference.findMoveDefinitionById(-113, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
           this.field_P.queueFloatingCreatureText(16776960, 89, var4.name);
           this.field_Z = (CreatureOrder) ((Object) new MoveOrder(this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]], this.field_P.field_s));
           return;

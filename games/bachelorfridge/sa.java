@@ -25,8 +25,8 @@ final class sa extends pu {
           if (var2_int > 0) {
             throw new IllegalStateException("" + var2_int);
           }
-          var3 = fa.readBooleanBit((byte) -75, param1) ? 1 : 0;
-          var4 = fa.readBooleanBit((byte) -75, param1) ? 1 : 0;
+          var3 = CreatureHitFlashAnimation.readBooleanBit((byte) -75, param1) ? 1 : 0;
+          var4 = CreatureHitFlashAnimation.readBooleanBit((byte) -75, param1) ? 1 : 0;
           var5 = new PackedCreatureMesh();
           if (param0) {
             var9 = (BitPacketBuffer) null;
@@ -57,10 +57,10 @@ final class sa extends pu {
             var5.field_H = as.readPackedShortArray(var5.field_H, 96, param1, 16);
             var5.field_v = as.readPackedShortArray(var5.field_v, 75, param1, 16);
           }
-          if (fa.readBooleanBit((byte) -75, param1)) {
+          if (CreatureHitFlashAnimation.readBooleanBit((byte) -75, param1)) {
             var5.field_w = as.readPackedShortArray(var5.field_w, 81, param1, 16);
           }
-          if (fa.readBooleanBit((byte) -75, param1)) {
+          if (CreatureHitFlashAnimation.readBooleanBit((byte) -75, param1)) {
             var5.field_d = SpecialMoveDefinition.readPackedByteArray(var5.field_d, param1, (byte) 103, 16);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_d.length; var7++) {
@@ -453,7 +453,7 @@ final class sa extends pu {
             LevitateEvent.field_r[var3Lifetime2] = ((PacketBuffer) ((Object) var1)).readByte(true);
           }
           RichTextLayout.field_h = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
-          ena.field_n = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
+          FreezerAssetLoader.field_n = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
           for (var3Lifetime3 = 0; var3Lifetime3 < MouseWheelInput.field_c.length; var3Lifetime3++) {
             MouseWheelInput.field_c[var3Lifetime3] = ((PacketBuffer) ((Object) var1)).readByte(true);
           }

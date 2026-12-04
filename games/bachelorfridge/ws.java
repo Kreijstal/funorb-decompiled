@@ -16,8 +16,8 @@ final class ws {
           var3[var4_int] = LoginIdentifierType.field_f[MissileLaunchTileReveal.bitwiseAnd(255, (int) var6[var4_int])];
           var4_int++;
         }
-        Sprite var4 = new Sprite(ok.field_Bb, MassPoisonEvent.field_r, fl.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], var3);
-        al.releaseStatics(-18073);
+        Sprite var4 = new Sprite(ok.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], var3);
+        CreaturePartAnimationReference.releaseStatics(-18073);
         return var4;
     }
 

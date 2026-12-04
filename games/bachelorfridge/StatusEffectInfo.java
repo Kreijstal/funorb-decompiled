@@ -95,7 +95,7 @@ final class StatusEffectInfo {
           if (OhNoEvent.field_s != 0 &&
             kaa.field_m == -3 &&
             OhNoEvent.field_s != 12) {
-            ena.a((byte) -44, IterableNodeHashTable.field_a);
+            FreezerAssetLoader.loadFreezerAssets((byte) -44, IterableNodeHashTable.field_a);
             return;
           }
           if (kaa.field_m == -1) {

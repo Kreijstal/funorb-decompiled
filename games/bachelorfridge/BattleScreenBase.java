@@ -45,7 +45,7 @@ class BattleScreenBase {
           LoginCredentials.field_c = new DualLinkNodeHashTable(param2);
           QuickChatPhraseArchive.field_a = -1;
           FullHealSpecial.field_q = -1;
-          hja.field_i = 0;
+          BoardTileType.field_i = 0;
           DialogMessagePane.field_J = 0;
           if (null == param7.children) {
             param7.children = new IntrusiveDeque();

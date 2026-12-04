@@ -47,15 +47,15 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
         }
         if (!(this.field_g <= 32)) {
           for (var2 = 0; var2 < 2; var2++) {
-            var3 = -(3.141592653589793 * (double)((DiveBomberAnimation.a(50, this.field_f, -2147483648) + 50 * (-1 + this.field_j)) * 2) / 200.0 - 1.5707963267948966);
+            var3 = -(3.141592653589793 * (double)((DiveBomberAnimation.nextIntBelowBound(50, this.field_f, -2147483648) + 50 * (-1 + this.field_j)) * 2) / 200.0 - 1.5707963267948966);
             var13 = this.b(64);
-            var6 = var13[0] + (DiveBomberAnimation.a(30, this.field_f, -2147483648) - 15 >> 1);
-            var7 = var13[1] + (DiveBomberAnimation.a(30, this.field_f, -2147483648) - 15 >> 1);
+            var6 = var13[0] + (DiveBomberAnimation.nextIntBelowBound(30, this.field_f, -2147483648) - 15 >> 1);
+            var7 = var13[1] + (DiveBomberAnimation.nextIntBelowBound(30, this.field_f, -2147483648) - 15 >> 1);
             var8 = new lh(var6 << 4, 0, var7 << 4);
-            DiveBomberAnimation.a(30, this.field_f, -2147483648);
-            var8.field_p = 4 - DiveBomberAnimation.a(8, this.field_f, -2147483648);
-            var8.field_k = -DiveBomberAnimation.a(8, this.field_f, -2147483648) + 4;
-            var8.field_g = 4 - DiveBomberAnimation.a(8, this.field_f, -2147483648);
+            DiveBomberAnimation.nextIntBelowBound(30, this.field_f, -2147483648);
+            var8.field_p = 4 - DiveBomberAnimation.nextIntBelowBound(8, this.field_f, -2147483648);
+            var8.field_k = -DiveBomberAnimation.nextIntBelowBound(8, this.field_f, -2147483648) + 4;
+            var8.field_g = 4 - DiveBomberAnimation.nextIntBelowBound(8, this.field_f, -2147483648);
             var8.field_m = -1;
             var8.field_o = 32;
             var8.field_l = 0;

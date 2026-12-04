@@ -69,8 +69,8 @@ final class HailAnimation extends EventAnimation {
           HailAnimation.releaseStatics(-36);
         }
         var8 = var6 - 1 >> 1;
-        var9 = DiveBomberAnimation.a(513, m.field_a, -2147483648) - 256;
-        var10 = -128 + DiveBomberAnimation.a(257, m.field_a, param0 + 2147483601);
+        var9 = DiveBomberAnimation.nextIntBelowBound(513, m.field_a, -2147483648) - 256;
+        var10 = -128 + DiveBomberAnimation.nextIntBelowBound(257, m.field_a, param0 + 2147483601);
         for (var11 = 0; var5 > var11; var11++) {
           for (var12 = 0; var12 < var6; var12++) {
             if (var21[var11][var12] == 1) {

@@ -45,7 +45,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
         int[][] var21;
         var18 = null;
         var16 = BachelorFridge.field_y;
-        var18_ref = (SpecialMoveDefinition) (al.a(-111, this.field_z.moveId));
+        var18_ref = (SpecialMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-111, this.field_z.moveId));
         var3 = this.screen.field_h;
         var4 = this.field_z.creature.resolveCreature(92, this.screen.field_h);
         if (param0 > -56) {
@@ -107,7 +107,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
           return;
         }
         EventEffect var3 = (EventEffect) (this.field_z.effects.beginForward((byte) 90));
-        al.a(param0 ^ 19, this.field_z.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(param0 ^ 19, this.field_z.moveId);
         while (var3 != null) {
           var4 = var3.target.resolveCreatureView(-27449, this.screen);
           this.addChild(27799, new ActorAnimation(this.screen, var4));

@@ -108,13 +108,13 @@ final class CreatureSpriteRenderer {
           this.field_u = null;
           return;
         }
-        this.field_u = new CreaturePartAnimationPlayback(aca.a((byte) -100, param1, param4), param0);
+        this.field_u = new CreaturePartAnimationPlayback(TileParticleBurst.getOrLoadCreaturePartAnimation((byte) -100, param1, param4), param0);
         this.field_u.field_c = param2;
         if (!param3) {
           this.field_l = (int[]) null;
         }
         if (0 == param4) {
-          this.field_u.field_d = this.field_u.field_d + DiveBomberAnimation.a(100, m.field_a, -2147483648);
+          this.field_u.field_d = this.field_u.field_d + DiveBomberAnimation.nextIntBelowBound(100, m.field_a, -2147483648);
         }
     }
 

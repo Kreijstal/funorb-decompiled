@@ -29,7 +29,7 @@ final class SetFriendlyEffect extends EventEffect {
             if (0 > var5) {
               var4 = var4 + FlyAnimation.field_z;
             } else {
-              var6 = gg.a(true, -103, mj.field_h[var3_int]);
+              var6 = FreezerPadlockSprite.measureMenuTextWidth(true, -103, mj.field_h[var3_int]);
               var7 = mg.field_k - (var6 >> 1);
               var4 = var4 + cba.field_d;
               if (SleepAnimation.a((um.field_d << 1) + DialogMessagePane.field_D, param1, (CreatureSpriteParticleEmitter.field_k << 1) + var6, 1, var7 - CreatureSpriteParticleEmitter.field_k, var4, param0)) {

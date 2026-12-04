@@ -112,7 +112,7 @@ final class ns extends BoardChange {
 
     final void applyForAnimation(BoardChangeAnimation param0, int param1) {
         try {
-          param0.addChild(27799, new gka(param0.field_o, this));
+          param0.addChild(27799, new FlyCaptureAnimation(param0.field_o, this));
           if (param1 > -2) {
             BattleState var4 = (BattleState) null;
             this.applyToBattle(false, (BattleState) null);

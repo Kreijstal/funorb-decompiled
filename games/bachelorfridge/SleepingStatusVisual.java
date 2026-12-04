@@ -63,9 +63,9 @@ final class SleepingStatusVisual extends CreatureStatusVisual {
     private final void spawnSleepParticle(byte param0) {
         int var3 = 0;
         BattleParticle var4 = null;
-        int var2 = DiveBomberAnimation.a(256, WidgetContainer.field_z, -2147483648);
+        int var2 = DiveBomberAnimation.nextIntBelowBound(256, WidgetContainer.field_z, -2147483648);
         if (param0 < -80) {
-          var3 = DiveBomberAnimation.a(1024, WidgetContainer.field_z, -2147483648);
+          var3 = DiveBomberAnimation.nextIntBelowBound(1024, WidgetContainer.field_z, -2147483648);
           var4 = new BattleParticle(var2, 0, var3);
           var4.setOpacityAndFadeRate(119, 128, -2);
           var4.setVelocity(0, -15, 0, 0);

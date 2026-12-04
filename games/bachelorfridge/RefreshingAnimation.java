@@ -24,7 +24,7 @@ final class RefreshingAnimation extends EventAnimation {
           if (!param1) {
             RefreshingAnimation.d(126);
           }
-          ChangeCreatureStatOrHealthEffect.a(uaa.field_i, CreaturePartTransform.field_f, MoveEventAnimation.field_y, rea.field_g, AlphaWidgetContainer.field_H, AchievementsMenu.field_n, qs.field_m, oe.field_c, DefeatedCreatureEntry.field_k, -30803, ByteStorage.field_c, param2);
+          ChangeCreatureStatOrHealthEffect.a(TileDamageParticleCloud.field_i, CreaturePartTransform.field_f, MoveEventAnimation.field_y, rea.field_g, AlphaWidgetContainer.field_H, AchievementsMenu.field_n, qs.field_m, oe.field_c, DefeatedCreatureEntry.field_k, -30803, ByteStorage.field_c, param2);
           ClientException.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "chatfilter", param3, -112);
           qo.field_a[0] = UiWidget.field_x;
           qo.field_a[2] = PlaceCreatureEffect.field_i;
@@ -72,7 +72,7 @@ final class RefreshingAnimation extends EventAnimation {
         int var3 = 22 % ((param0 - 16) / 42);
         if (!var2.isDown(84)) {
           var4 = (DamageEffect) (this.field_w.effects.beginForward((byte) 90));
-          al.a(-42, this.field_w.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(-42, this.field_w.moveId);
           while (var4 != null) {
             var4.apply(var2, this.screen.field_h, 12);
             var5 = var4.target.resolveCreatureView(-27449, this.screen);

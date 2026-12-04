@@ -7,7 +7,7 @@ final class gna extends UiComponent {
 
     final static void f(byte param0) {
         int var1 = 20 % ((-9 - param0) / 54);
-        bja.a(new Sprite(fi.field_p, (java.awt.Component) ((Object) TBomberAnimation.field_y)), 6, ep.field_m);
+        RestoreBaseTileFlags.rebuildFridgeDirtSprites(new Sprite(AdvanceTimedTileStage.field_p, (java.awt.Component) ((Object) TBomberAnimation.field_y)), 6, ep.field_m);
     }
 
     gna(long param0, UiComponent param1, UiComponent param2, UiComponent param3, Sprite param4, String param5) {

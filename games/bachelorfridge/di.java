@@ -103,29 +103,29 @@ final class di extends pu {
     }
 
     final static void a(boolean param0, int param1) {
-        cq var2 = null;
+        ActiveSoundEffect var2 = null;
         int var3 = 0;
         boolean stackIn_14_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
-        cq var2Lifetime1;
+        ActiveSoundEffect var2Lifetime1;
         var3 = BachelorFridge.field_y;
         try {
           b.field_u = param1;
           if (!param0) {
             return;
           }
-          var2 = (cq) (SocketConnector.field_d.beginForward((byte) 90));
+          var2 = (ActiveSoundEffect) (SocketConnector.field_d.beginForward((byte) 90));
           while (var2 != null) {
             if (!var2.field_h.isLinked((byte) -106)) {
               var2.unlink(false);
             } else {
               var2.field_i.setVolume(var2.field_f * b.field_u + 128 >> 8);
             }
-            var2 = (cq) (SocketConnector.field_d.nextForward(0));
+            var2 = (ActiveSoundEffect) (SocketConnector.field_d.nextForward(0));
           }
           if (TileCaptureFlash.field_i != null) {
-            var2Lifetime1 = (cq) (TileCaptureFlash.field_i.beginForward((byte) 90));
+            var2Lifetime1 = (ActiveSoundEffect) (TileCaptureFlash.field_i.beginForward((byte) 90));
             while (var2Lifetime1 != null) {
               stackIn_14_0 = var2Lifetime1.field_h.isLinked((byte) -106);
               if (stackIn_14_0) {
@@ -133,7 +133,7 @@ final class di extends pu {
               } else {
                 var2Lifetime1.unlink(false);
               }
-              var2Lifetime1 = (cq) (TileCaptureFlash.field_i.nextForward(0));
+              var2Lifetime1 = (ActiveSoundEffect) (TileCaptureFlash.field_i.nextForward(0));
             }
             return;
           }

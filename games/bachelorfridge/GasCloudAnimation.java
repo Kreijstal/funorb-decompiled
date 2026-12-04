@@ -492,7 +492,7 @@ final class GasCloudAnimation extends EventAnimation {
                 if (!var13.field_zb &&
                   !var13.field_Wb) {
                   if (var13.field_Bb) {
-                    var13.field_hc.field_Z = hja.field_g;
+                    var13.field_hc.field_Z = BoardTileType.field_g;
                   } else {
                     var13.field_hc.field_Z = SpriteTileOperator.field_s;
                   }
@@ -693,7 +693,7 @@ final class GasCloudAnimation extends EventAnimation {
                 if (var13.field_Fb) {
                   stackIn_163_0 = ShoppingBagTutorialLesson.field_m;
                 } else {
-                  stackIn_163_0 = bja.field_p;
+                  stackIn_163_0 = RestoreBaseTileFlags.field_p;
                 }
               } else {
                 stackIn_163_0 = lm.field_c;
@@ -961,7 +961,7 @@ final class GasCloudAnimation extends EventAnimation {
             GasCloudAnimation.a(93, (IndexedSprite[]) null, (ResourceArchive) null, (ResourceArchive) null, (int[]) null);
           }
           CreaturePartTransform.field_f = new UiComponent(0L, SleepingStatusVisual.field_k);
-          uaa.field_i = new UiComponent(0L, SleepingStatusVisual.field_k);
+          TileDamageParticleCloud.field_i = new UiComponent(0L, SleepingStatusVisual.field_k);
           HailEvent.field_r = new UiComponent(0L, SleepingStatusVisual.field_k);
           SleepingStatusVisual.field_k.field_eb = tj.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "smallbutton", param2, -111), (byte) -65);
           SleepingStatusVisual.field_k.field_A = tj.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "smallbutton_mouseover", param2, -76), (byte) -1);
@@ -997,11 +997,11 @@ final class GasCloudAnimation extends EventAnimation {
           dupTemp$2 = tj.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "chatbutton_active", param2, -64), (byte) -127);
           CreaturePartTransform.field_f.field_K = dupTemp$2;
           CreaturePartTransform.field_f.field_db = dupTemp$2;
-          uaa.field_i.field_eb = tj.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "chatfilterbutton", param2, -74), (byte) 122);
-          uaa.field_i.field_A = tj.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "chatfilterbutton_mouseover", param2, -69), (byte) -79);
+          TileDamageParticleCloud.field_i.field_eb = tj.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "chatfilterbutton", param2, -74), (byte) 122);
+          TileDamageParticleCloud.field_i.field_A = tj.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "chatfilterbutton_mouseover", param2, -69), (byte) -79);
           dupTemp$3 = tj.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "chatfilterbutton_active", param2, -125), (byte) 107);
-          uaa.field_i.field_K = dupTemp$3;
-          uaa.field_i.field_db = dupTemp$3;
+          TileDamageParticleCloud.field_i.field_K = dupTemp$3;
+          TileDamageParticleCloud.field_i.field_db = dupTemp$3;
           var17 = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "checkbox", param2, -76);
           RageAnimation.field_v = new daa(0L, var17[1], var17[0], 1, DefeatedCreatureEntry.field_k, (String) null);
           ClampOperator.field_n = new UiComponent(0L, (UiComponent) null);

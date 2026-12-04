@@ -168,7 +168,7 @@ final class BagpipeAnimation extends EventAnimation {
           return;
         }
         DamageEffect var3 = (DamageEffect) (this.field_v.effects.beginForward((byte) 90));
-        al.a(param0 + 88, this.field_v.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(param0 + 88, this.field_v.moveId);
         if (param0 != 0) {
           BagpipeAnimation.a((byte[]) null, (int[]) null, (byte[]) null, (IndexedSprite[]) null, -84, (int[]) null, true, (ResourceArchive) null, (Sprite[][]) null, (String[][]) null, 83, (String[]) null, 45, (ResourceArchive) null, (String[]) null, (Sprite[][]) null, (ResourceArchive) null, (String[][]) null, -71);
         } else {

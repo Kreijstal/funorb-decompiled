@@ -136,7 +136,7 @@ final class StartFloodEffect extends EventEffect {
               if (!DiveBomberEvent.field_r.privilegedTasksEnabled) {
                 var3_int = DirectionalCreatureParticleSweep.a(ec.field_a, FullHealEvent.field_s, LineNoiseOperator.field_l, CreaturePoseAnimation.field_o, -10);
               } else {
-                var3_int = DirectionalCreatureParticleSweep.a(ec.field_a, FullHealEvent.field_s, ej.field_o, CreaturePoseAnimation.field_o, -5);
+                var3_int = DirectionalCreatureParticleSweep.a(ec.field_a, FullHealEvent.field_s, EliminatePlayerChange.field_o, CreaturePoseAnimation.field_o, -5);
               }
               var4 = var3_int + 2;
               fr.field_l = new int[var4];
@@ -281,7 +281,7 @@ final class StartFloodEffect extends EventEffect {
           var3_intLifetime1 = 0;
           for (var4Lifetime1 = 0; mj.field_h.length > var4Lifetime1; var4Lifetime1++) {
             stackIn_91_0 = !(fr.field_l[var4Lifetime1] < 0);
-            var5Lifetime1 = gg.a(stackIn_91_0, -54, mj.field_h[var4Lifetime1]);
+            var5Lifetime1 = FreezerPadlockSprite.measureMenuTextWidth(stackIn_91_0, -54, mj.field_h[var4Lifetime1]);
             if (var5Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -291,7 +291,7 @@ final class StartFloodEffect extends EventEffect {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var5Lifetime2 < var10.length; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = gg.a(false, -46, var11);
+              var7Lifetime1 = FreezerPadlockSprite.measureMenuTextWidth(false, -46, var11);
               if (var3_intLifetime1 < var7Lifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -299,7 +299,7 @@ final class StartFloodEffect extends EventEffect {
             var4_ref_String__Lifetime1 = LoginPacketKind.field_a;
             for (var5Lifetime2Lifetime1 = 0; var4_ref_String__Lifetime1.length > var5Lifetime2Lifetime1; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = gg.a(false, -120, var12);
+              var7Lifetime1Lifetime1 = FreezerPadlockSprite.measureMenuTextWidth(false, -120, var12);
               if (var7Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
@@ -326,7 +326,7 @@ final class StartFloodEffect extends EventEffect {
             if (0 > var6Lifetime1) {
               var5Lifetime3 = var5Lifetime3 + FlyAnimation.field_z;
             } else {
-              var7Lifetime2 = gg.a(true, -84, mj.field_h[var4Lifetime3]);
+              var7Lifetime2 = FreezerPadlockSprite.measureMenuTextWidth(true, -84, mj.field_h[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + cba.field_d;
               var8Lifetime1 = mg.field_k - (var7Lifetime2 >> 1);
               a.field_m[var4Lifetime3] = new int[4];

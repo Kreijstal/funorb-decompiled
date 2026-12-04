@@ -158,9 +158,9 @@ final class HorizontalGradientOperator extends TextureOperator {
             if (var4_ref_bs != null &&
               var2_long > var4_ref_bs.field_f) {
               var4_ref_bs.unlink(false);
-              dw.field_f = var4_ref_bs.field_h.length;
+              CartoonExplosionAnimation.field_f = var4_ref_bs.field_h.length;
               BrickPatternOperator.field_m.position = 0;
-              for (var5_int = 0; var5_int < dw.field_f; var5_int++) {
+              for (var5_int = 0; var5_int < CartoonExplosionAnimation.field_f; var5_int++) {
                 BrickPatternOperator.field_m.payload[var5_int] = var4_ref_bs.field_h[var5_int];
               }
               MonotonicClientClock.field_b = RangeOperator.field_l;
@@ -178,7 +178,7 @@ final class HorizontalGradientOperator extends TextureOperator {
               }
               SpecialMoveDefinition.field_m = BrickPatternOperator.field_m.readCipheredByte(694);
               BrickPatternOperator.field_m.position = 0;
-              dw.field_f = param1[SpecialMoveDefinition.field_m];
+              CartoonExplosionAnimation.field_f = param1[SpecialMoveDefinition.field_m];
             }
             if (!StickyEvent.d((byte) -67)) {
               return false;
@@ -198,8 +198,8 @@ final class HorizontalGradientOperator extends TextureOperator {
                 var4 = 0;
               }
             }
-            var5 = new bs(var2_long + (long)var4, SpecialMoveDefinition.field_m, new byte[dw.field_f]);
-            for (var6 = 0; var6 < dw.field_f; var6++) {
+            var5 = new bs(var2_long + (long)var4, SpecialMoveDefinition.field_m, new byte[CartoonExplosionAnimation.field_f]);
+            for (var6 = 0; var6 < CartoonExplosionAnimation.field_f; var6++) {
               var5.field_h[var6] = BrickPatternOperator.field_m.payload[var6];
             }
             mba.field_c.addLast(var5, true);

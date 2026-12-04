@@ -79,7 +79,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
             regionExit3: {
               var14 = BachelorFridge.field_y;
               var6 = this.field_L.getValidationStatus(-19704);
-              if (cq.field_g != var6 &&
+              if (ActiveSoundEffect.field_g != var6 &&
                 var6 != ji.field_f) {
                 var5 = this.field_L.getValidationMessage((byte) 110);
                 if (var5 == null) {
@@ -106,7 +106,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
         var9 = (WidgetMetrics) ((Object) this.renderer);
         var10 = param3 + this.x;
         var11 = var9.getTextOriginY((UiWidget) (this), param1, (byte) -54) + (var9.getTextLayout((UiWidget) (this), false).getLayoutHeight(false) >> 1);
-        if (var6Lifetime1 == cq.field_g) {
+        if (var6Lifetime1 == ActiveSoundEffect.field_g) {
           var19 = fr.field_q[0];
           var12 = var19.field_n << 1;
           var13 = var19.field_o << 1;

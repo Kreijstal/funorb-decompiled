@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class al {
+final class CreaturePartAnimationReference {
     static int field_a;
     private Object field_b;
 
-    final CreaturePartAnimationSequence a(int param0) {
+    final CreaturePartAnimationSequence getAnimationSequence(int param0) {
         try {
           CreaturePartAnimationSequence stackIn_3_0 = null;
           Throwable decompiledCaughtException = null;
@@ -29,7 +29,7 @@ final class al {
           if (param0 == 0) {
             return null;
           }
-          al.a(-107, -17);
+          CreaturePartAnimationReference.findMoveDefinitionById(-107, -17);
           return null;
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -38,7 +38,7 @@ final class al {
         }
     }
 
-    al(CreaturePartAnimationSequence param0) {
+    CreaturePartAnimationReference(CreaturePartAnimationSequence param0) {
         try {
           RuntimeException stackIn_12_0 = null;
           StringBuilder stackIn_12_1 = null;
@@ -98,10 +98,10 @@ final class al {
         AirstrikeAnimation.field_D = null;
         LoginIdentifierType.field_f = null;
         ArrayWidgetContainer.field_A = null;
-        fl.field_j = null;
+        MartyrDefeatAnimation.field_j = null;
     }
 
-    final static MoveDefinition a(int param0, int param1) {
+    final static MoveDefinition findMoveDefinitionById(int param0, int param1) {
         int var3 = 0;
         int var2;
         int var4;

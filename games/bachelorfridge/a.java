@@ -15,11 +15,11 @@ final class a extends MoveDefinition {
         field_n = null;
         field_o = null;
         if (param0 != 16763049) {
-          a.a(-43, -100, -66, 126);
+          a.interpolateRgbGradient(-43, -100, -66, 126);
         }
     }
 
-    final static int[] a(int param0, int param1, int param2, int param3) {
+    final static int[] interpolateRgbGradient(int param0, int param1, int param2, int param3) {
         int var20 = 0;
         int var21 = BachelorFridge.field_y;
         int[] var24 = new int[param1];

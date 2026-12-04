@@ -8,7 +8,7 @@ final class PetAttackAnimation extends EventAnimation {
     static int[] field_x;
     private boolean field_v;
 
-    final static void a(int param0, int param1, int param2, IntrusiveDeque param3, int param4, byte param5) {
+    final static void drawFadingAttackParticles(int param0, int param1, int param2, IntrusiveDeque param3, int param4, byte param5) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -23,7 +23,7 @@ final class PetAttackAnimation extends EventAnimation {
           var6 = (rea) (param3.beginForward((byte) 90));
           if (param5 > -104) {
             var9 = (IntrusiveDeque) null;
-            PetAttackAnimation.a(6, 16, -46, (IntrusiveDeque) null, -23, (byte) 95);
+            PetAttackAnimation.drawFadingAttackParticles(6, 16, -46, (IntrusiveDeque) null, -23, (byte) 95);
           }
           while (var6 != null) {
             var7 = (var6.field_n >> 1) + (630 & (int)var6.field_m * 8357 + 326565 * (int)var6.field_j);

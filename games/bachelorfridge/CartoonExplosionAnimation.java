@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dw extends TileEffect {
+final class CartoonExplosionAnimation extends TileEffect {
     private int field_h;
     static int field_f;
     static byte[] field_g;
 
-    dw(BattleScreen param0, int param1, int param2) {
+    CartoonExplosionAnimation(BattleScreen param0, int param1, int param2) {
         super(param0, param1, param2);
         try {
           this.field_h = 39;
@@ -20,7 +20,7 @@ final class dw extends TileEffect {
         if (!param0) {
           return;
         }
-        dw.a(30, -41, 76, 123, -15, -79);
+        CartoonExplosionAnimation.fillEllipseInRasterRows(30, -41, 76, 123, -15, -79);
     }
 
     final boolean advanceTileEffect(int param0) {
@@ -35,7 +35,7 @@ final class dw extends TileEffect {
         return false;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void fillEllipseInRasterRows(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var6_int = 0;
         int var7 = 0;
         int var8 = 0;
@@ -117,7 +117,7 @@ final class dw extends TileEffect {
         if (param1 == 0) {
           return;
         }
-        dw.a(-16, -27, -89, -115, 68, -58);
+        CartoonExplosionAnimation.fillEllipseInRasterRows(-16, -27, -89, -115, 68, -58);
     }
 
     final void drawTileEffectOverlay(int param0, boolean param1, int param2) {

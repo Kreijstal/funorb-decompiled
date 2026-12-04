@@ -5,7 +5,7 @@ final class BuffVendorAnimation extends EventAnimation {
     static IndexedSprite field_C;
     static int[][] field_A;
     static Sprite field_B;
-    static hja[] field_w;
+    static BoardTileType[] field_w;
     private BuffVendorEvent field_y;
     private boolean field_x;
     static String field_z;
@@ -147,6 +147,6 @@ final class BuffVendorAnimation extends EventAnimation {
     static {
         field_A = new int[][]{new int[]{89, 367}, new int[]{134, 382}, new int[]{181, 388}, new int[]{228, 382}, new int[]{273, 367}};
         field_z = "Name";
-        field_w = new hja[40];
+        field_w = new BoardTileType[40];
     }
 }

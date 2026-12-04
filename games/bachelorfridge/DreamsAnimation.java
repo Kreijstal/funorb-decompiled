@@ -48,7 +48,7 @@ final class DreamsAnimation extends EventAnimation {
           return;
         }
         DamageEffect var3 = (DamageEffect) (this.field_w.effects.beginForward((byte) 90));
-        al.a(107, this.field_w.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(107, this.field_w.moveId);
         while (var3 != null) {
           var3.apply(var2, this.screen.field_h, 12);
           var4 = var3.target.resolveCreatureView(-27449, this.screen);

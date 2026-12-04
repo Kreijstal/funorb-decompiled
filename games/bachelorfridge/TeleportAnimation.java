@@ -74,7 +74,7 @@ final class TeleportAnimation extends EventAnimation {
           return;
         }
         EventEffect var3 = (EventEffect) (this.field_A.effects.beginForward((byte) 90));
-        al.a(-99, this.field_A.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(-99, this.field_A.moveId);
         while (var3 != null) {
           var4 = var3.target.resolveCreatureView(-27449, this.screen);
           var4.playAnimation(-1, 7);
@@ -156,9 +156,9 @@ final class TeleportAnimation extends EventAnimation {
         int var1_int = 0;
         int var3 = BachelorFridge.field_y;
         try {
-          fi.field_m = new IntrusiveNodeHashTable(4);
+          AdvanceTimedTileStage.field_m = new IntrusiveNodeHashTable(4);
           for (var1_int = 0; SuperSpeedEvent.field_q.length > var1_int; var1_int++) {
-            fi.field_m.put((long)SuperSpeedEvent.field_q[var1_int].hashCode(), (byte) 86, new ji(var1_int + 1));
+            AdvanceTimedTileStage.field_m.put((long)SuperSpeedEvent.field_q[var1_int].hashCode(), (byte) 86, new ji(var1_int + 1));
           }
           int var2 = -38 % ((param0 - 43) / 46);
         } catch (RuntimeException runtimeException) {

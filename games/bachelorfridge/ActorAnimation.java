@@ -63,7 +63,7 @@ final class ActorAnimation extends AnimationNode {
         this.field_v = this.field_j - this.field_o;
         this.field_r = this.field_k - this.field_t;
         if (param0) {
-          var2 = DiveBomberAnimation.a(2, this.field_n.field_h.field_w, -2147483648) == 1 ? -1 : 1;
+          var2 = DiveBomberAnimation.nextIntBelowBound(2, this.field_n.field_h.field_w, -2147483648) == 1 ? -1 : 1;
           var12 = new CurvePoint(this.field_t, this.field_o);
           var13 = new CurvePoint((int)((double)var2 * ((double)this.field_v * 0.2) + (double)this.field_t), (int)((double)this.field_o - (double)var2 * (0.2 * (double)this.field_r)));
           var14 = new CurvePoint((int)((double)this.field_k + (double)var2 * ((double)this.field_v * 0.2)), (int)((double)this.field_j - (double)this.field_r * 0.2 * (double)var2));
@@ -73,7 +73,7 @@ final class ActorAnimation extends AnimationNode {
         }
         BattleScreen var7 = (BattleScreen) null;
         this.a(34, (byte) 123, -56, (BattleScreen) null);
-        var2Lifetime1 = DiveBomberAnimation.a(2, this.field_n.field_h.field_w, -2147483648) == 1 ? -1 : 1;
+        var2Lifetime1 = DiveBomberAnimation.nextIntBelowBound(2, this.field_n.field_h.field_w, -2147483648) == 1 ? -1 : 1;
         CurvePoint var8 = new CurvePoint(this.field_t, this.field_o);
         CurvePoint var9 = new CurvePoint((int)((double)var2Lifetime1 * ((double)this.field_v * 0.2) + (double)this.field_t), (int)((double)this.field_o - (double)var2Lifetime1 * (0.2 * (double)this.field_r)));
         CurvePoint var10 = new CurvePoint((int)((double)this.field_k + (double)var2Lifetime1 * ((double)this.field_v * 0.2)), (int)((double)this.field_j - (double)this.field_r * 0.2 * (double)var2Lifetime1));

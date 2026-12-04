@@ -69,7 +69,7 @@ final class rba {
           }
           for (var5Lifetime1 = 0; 255 > var5Lifetime1; var5Lifetime1++) {
             var6 = -var5Lifetime1 + 255;
-            var7 = DiveBomberAnimation.a(var6, var4, -2147483648);
+            var7 = DiveBomberAnimation.nextIntBelowBound(var6, var4, -2147483648);
             var8 = var11[var7];
             var3[var7] = var11[var6];
             var3[511 - var5Lifetime1] = (byte) var8;

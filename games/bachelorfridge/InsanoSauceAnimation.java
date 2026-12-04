@@ -67,7 +67,7 @@ final class InsanoSauceAnimation extends EventAnimation {
         if (param0 != 35) {
           field_v = (int[]) null;
         }
-        al.a(109, this.field_w.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(109, this.field_w.moveId);
         int var4 = 0;
         while (var3 != null) {
           var5 = var3.target.resolveCreatureView(-27449, this.screen);
@@ -112,7 +112,7 @@ final class InsanoSauceAnimation extends EventAnimation {
         int[][] var21;
         var18 = null;
         var16 = BachelorFridge.field_y;
-        var18_ref = (SpecialMoveDefinition) (al.a(-88, this.field_w.moveId));
+        var18_ref = (SpecialMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-88, this.field_w.moveId));
         if (param0 >= -123) {
           return;
         }

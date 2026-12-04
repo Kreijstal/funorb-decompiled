@@ -113,20 +113,20 @@ class CreatureProfile extends IntrusiveNode {
         if (param0 != 87) {
           this.field_g = (boolean[]) null;
         }
-        var3 = (BasicMoveDefinition) (al.a(-104, param1));
+        var3 = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-104, param1));
         if (var3.field_p != 4) {
           return var3.field_t;
         }
         if (this.hasEquippedMove(36, param0 - 78)) {
-          return ((a) (al.a(87, 36))).field_r;
+          return ((a) (CreaturePartAnimationReference.findMoveDefinitionById(87, 36))).field_r;
         }
         if (this.hasEquippedMove(35, 9)) {
-          return ((a) (al.a(param0 ^ 12, 35))).field_r;
+          return ((a) (CreaturePartAnimationReference.findMoveDefinitionById(param0 ^ 12, 35))).field_r;
         }
         if (!this.hasEquippedMove(34, 9)) {
           return var3.field_t;
         }
-        return ((a) (al.a(-42, 34))).field_r;
+        return ((a) (CreaturePartAnimationReference.findMoveDefinitionById(-42, 34))).field_r;
     }
 
     void writeCreatureData(byte param0, PacketBuffer param1) {
@@ -273,7 +273,7 @@ class CreatureProfile extends IntrusiveNode {
           this.field_h = new IntrusiveDeque();
           var2 = (ho) (param0.field_h.beginForward((byte) 90));
           while (var2 != null) {
-            this.field_h.addLast(var2.c((byte) 68), true);
+            this.field_h.addLast(var2.copyOptionSelection((byte) 68), true);
             this.field_g[var2.field_i * 3 - 2] = true;
             var2 = (ho) (param0.field_h.nextForward(0));
           }
@@ -496,12 +496,12 @@ class CreatureProfile extends IntrusiveNode {
         if (param0 <= 122) {
           this.field_j = (int[]) null;
         }
-        var3 = (BasicMoveDefinition) (al.a(114, param1));
+        var3 = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(114, param1));
         if (var3.field_p != 4) {
           return var3.field_r;
         }
         if (this.hasEquippedMove(53, 9)) {
-          return ((a) (al.a(-82, 53))).field_q;
+          return ((a) (CreaturePartAnimationReference.findMoveDefinitionById(-82, 53))).field_q;
         }
         return var3.field_r;
     }
@@ -579,7 +579,7 @@ class CreatureProfile extends IntrusiveNode {
           this.field_m[0] = 0;
           this.field_m[1] = 1;
           discarded$0 = this.storeUnusedProfileValue(0);
-          this.key = (long)DiveBomberAnimation.a(2147483647, this.field_p, -2147483648);
+          this.key = (long)DiveBomberAnimation.nextIntBelowBound(2147483647, this.field_p, -2147483648);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rk.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

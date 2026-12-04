@@ -48,7 +48,7 @@ final class SpiltMilkEvent extends SpecialEvent {
             stackIn_13_1 = null;
             stackIn_13_2 = null;
             stackIn_13_3 = BoxBlurOperator.field_m.getCodeBase();
-            stackIn_13_4 = new StringBuilder().append("clienterror.ws?c=").append(ej.field_p).append("&u=");
+            stackIn_13_4 = new StringBuilder().append("clienterror.ws?c=").append(EliminatePlayerChange.field_p).append("&u=");
             if (null == da.field_b) {
               stackIn_14_1 = null;
               stackIn_14_2 = null;

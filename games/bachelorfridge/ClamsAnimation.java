@@ -22,7 +22,7 @@ final class ClamsAnimation extends EventAnimation {
         }
         EventEffect var3 = (EventEffect) (this.field_w.effects.beginForward((byte) 90));
         if (param0 == 6) {
-          al.a(param0 ^ -103, this.field_w.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(param0 ^ -103, this.field_w.moveId);
           while (var3 != null) {
             var4 = var3.target.resolveCreatureView(param0 ^ -27455, this.screen);
             var4.playAnimation(-1, 6);
@@ -43,7 +43,7 @@ final class ClamsAnimation extends EventAnimation {
         int var7;
         SpecialMoveDefinition var8;
         var7 = BachelorFridge.field_y;
-        var8 = (SpecialMoveDefinition) (al.a(-79, this.field_w.moveId));
+        var8 = (SpecialMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-79, this.field_w.moveId));
         var2 = var8;
         var3 = this.screen.field_h;
         this.field_w.creature.resolveCreature(90, this.screen.field_h);

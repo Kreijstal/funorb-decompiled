@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hja {
+final class BoardTileType {
     static String field_g;
     boolean field_c;
     private int field_h;
@@ -14,14 +14,14 @@ final class hja {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 <= 55) {
-          hja.clearStaticReferences((byte) -52);
+          BoardTileType.clearStaticReferences((byte) -52);
           field_g = null;
           return;
         }
         field_g = null;
     }
 
-    hja(int param0, int param1, boolean param2, boolean param3, int param4) {
+    BoardTileType(int param0, int param1, boolean param2, boolean param3, int param4) {
         boolean stackIn_3_1 = false;
         boolean stackIn_8_1 = false;
         boolean stackIn_14_1 = false;

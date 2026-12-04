@@ -17,7 +17,7 @@ final class ho extends IntrusiveNode {
         field_f = null;
     }
 
-    final ho c(byte param0) {
+    final ho copyOptionSelection(byte param0) {
         if (param0 > 45) {
           return new ho(this.field_h, this.field_i);
         }
@@ -25,7 +25,7 @@ final class ho extends IntrusiveNode {
         return new ho(this.field_h, this.field_i);
     }
 
-    final static int a(int param0, int param1) {
+    final static int highestSetBitMask(int param0, int param1) {
         int var2 = 0;
         if (param0 > 25) {
           var2 = param1 >>> 1;

@@ -37,7 +37,7 @@ final class kaa extends pu {
           var1 = FridgeScreen.field_e.getAccountIdentifier(1);
         }
         if (var1.length() == 0) {
-          var1 = uaa.d((byte) -82);
+          var1 = TileDamageParticleCloud.d((byte) -82);
         }
         if (param0 > 14) {
           if (var1.length() == 0) {

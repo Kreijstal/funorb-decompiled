@@ -16,13 +16,13 @@ final class InvincibleSpecial extends SpecialOrder {
     }
 
     final static IndexedSprite b(int param0) {
-        IndexedSprite var1 = new IndexedSprite(ok.field_Bb, MassPoisonEvent.field_r, fl.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], BananarangAnimation.field_P[0], LoginIdentifierType.field_f);
+        IndexedSprite var1 = new IndexedSprite(ok.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], BananarangAnimation.field_P[0], LoginIdentifierType.field_f);
         if (param0 == -32124) {
-          al.releaseStatics(-18073);
+          CreaturePartAnimationReference.releaseStatics(-18073);
           return var1;
         }
         field_p = (IndexedSprite) null;
-        al.releaseStatics(-18073);
+        CreaturePartAnimationReference.releaseStatics(-18073);
         return var1;
     }
 

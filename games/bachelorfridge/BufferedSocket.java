@@ -99,13 +99,13 @@ final class BufferedSocket implements Runnable {
         var4 = BachelorFridge.field_y;
         try {
           SpiltMilkAnimation.field_v = param1;
-          SpecialEvent.field_n = new al[50][12];
+          SpecialEvent.field_n = new CreaturePartAnimationReference[50][12];
           if (!param0) {
             return;
           }
           for (var2_int = 0; var2_int < 50; var2_int++) {
             for (var3 = 0; var3 < 12; var3++) {
-              SpecialEvent.field_n[var2_int][var3] = new al((CreaturePartAnimationSequence) null);
+              SpecialEvent.field_n[var2_int][var3] = new CreaturePartAnimationReference((CreaturePartAnimationSequence) null);
             }
           }
           return;

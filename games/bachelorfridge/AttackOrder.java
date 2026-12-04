@@ -67,14 +67,14 @@ final class AttackOrder extends CreatureOrder {
           BananarangAnimation.field_P = new byte[ok.field_vb][];
           WrappedAngleInterpolator.field_d = new byte[ok.field_vb][];
           uf.field_b = new boolean[ok.field_vb];
-          fl.field_j = new int[ok.field_vb];
+          MartyrDefeatAnimation.field_j = new int[ok.field_vb];
           ArrayWidgetContainer.field_A = new int[ok.field_vb];
           var18.position = -(8 * ok.field_vb) + param1.length - 7;
           ok.field_Bb = var18.readUnsignedShort((byte) 101);
           MassPoisonEvent.field_r = var18.readUnsignedShort((byte) 60);
           var3 = (var18.readUnsignedByte(16711935) & 255) + 1;
           for (var4 = 0; var4 < ok.field_vb; var4++) {
-            fl.field_j[var4] = var17.readUnsignedShort((byte) 57);
+            MartyrDefeatAnimation.field_j[var4] = var17.readUnsignedShort((byte) 57);
           }
           for (var4Lifetime1 = 0; var4Lifetime1 < ok.field_vb; var4Lifetime1++) {
             AirstrikeAnimation.field_D[var4Lifetime1] = var18.readUnsignedShort((byte) 99);
@@ -168,13 +168,13 @@ final class AttackOrder extends CreatureOrder {
     }
 
     private final AttackEvent a(boolean param0, boolean param1, boolean param2, int param3) {
-        if (((BasicMoveDefinition) (al.a(param3 ^ -366, this.moveId))).field_p == 3) {
+        if (((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(param3 ^ -366, this.moveId))).field_p == 3) {
           return (AttackEvent) ((Object) new ChargeAttackEvent(this.moveId, this.creature, this.field_j, param0, param2, param1, 0));
         }
         if (param3 != -279) {
           this.field_j = -73;
         }
-        if (((BasicMoveDefinition) (al.a(param3 + 240, this.moveId))).field_p == 2) {
+        if (((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(param3 + 240, this.moveId))).field_p == 2) {
           return (AttackEvent) ((Object) new TargetedAttackEvent(this.moveId, this.creature, this.field_j, this.field_k, param0, param2, param1, false));
         }
         return new AttackEvent(this.moveId, this.creature, this.field_j, this.field_k, param0, param2, param1);
@@ -215,14 +215,14 @@ final class AttackOrder extends CreatureOrder {
             return (CreatureEvent) ((Object) stackIn_10_0);
           }
           if (11 == var10.statusId &&
-            50 < DiveBomberAnimation.a(100, param0.field_w, -2147483648)) {
+            50 < DiveBomberAnimation.nextIntBelowBound(100, param0.field_w, -2147483648)) {
             stackIn_15_0 = this.a(false, true, true, -279);
             return (CreatureEvent) ((Object) stackIn_15_0);
           }
-          var4 = (BasicMoveDefinition) (al.a(-107, this.moveId));
+          var4 = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-107, this.moveId));
           if (var10.field_q < 10) {
           }
-          DiveBomberAnimation.a(50, param0.field_w, param1 + 2147483645);
+          DiveBomberAnimation.nextIntBelowBound(50, param0.field_w, param1 + 2147483645);
           var5 = null;
           if (var4.field_p == 3) {
             var6 = this.field_k;
@@ -318,10 +318,10 @@ final class AttackOrder extends CreatureOrder {
         var28 = null;
         var27 = BachelorFridge.field_y;
         try {
-          var28_ref = (BasicMoveDefinition) (al.a(-103, this.moveId));
+          var28_ref = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-103, this.moveId));
           var29 = var28_ref;
           var5 = this.creature.resolveCreature(67, param2);
-          var33 = haa.b(1, var5.getAttackShape(125, this.moveId), this.field_j);
+          var33 = BoardTileDropAnimation.buildMoveAreaMask(1, var5.getAttackShape(125, this.moveId), this.field_j);
           var7 = var5.tileX;
           if (param0 <= 26) {
             this.field_j = -84;

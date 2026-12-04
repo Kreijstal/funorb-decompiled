@@ -10,7 +10,7 @@ final class MassPoisonEvent extends SpecialEvent {
           return;
         }
         try {
-          fi.a(param6, param1, param7, 0, 0, param8, SoftwareRasterizer.field_e, 0, -123, 0, param4, param5, 0, param2, param3, 0, param8.field_v);
+          AdvanceTimedTileStage.a(param6, param1, param7, 0, 0, param8, SoftwareRasterizer.field_e, 0, -123, 0, param4, param5, 0, param2, param3, 0, param8.field_v);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "kh.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + (param8 != null ? "{...}" : "null") + ')');
         }

@@ -21,8 +21,8 @@ final class AirstrikeSpecial extends SpecialOrder {
           if (param1 == null) {
             return null;
           }
-          var2 = new BinaryBitmapFont(param1, fl.field_j, AirstrikeAnimation.field_D, ArrayWidgetContainer.field_A, InsanoSauceSpecial.field_s, BananarangAnimation.field_P);
-          al.releaseStatics(-18073);
+          var2 = new BinaryBitmapFont(param1, MartyrDefeatAnimation.field_j, AirstrikeAnimation.field_D, ArrayWidgetContainer.field_A, InsanoSauceSpecial.field_s, BananarangAnimation.field_P);
+          CreaturePartAnimationReference.releaseStatics(-18073);
           if (param0 != -3) {
             AirstrikeSpecial.releaseStatics(5);
           }
@@ -58,12 +58,12 @@ final class AirstrikeSpecial extends SpecialOrder {
           if (param0 != -12238) {
             field_s = (int[]) null;
           }
-          fa.field_k = new UiComponent(0L, DefeatedCreatureEntry.field_k);
+          CreatureHitFlashAnimation.field_k = new UiComponent(0L, DefeatedCreatureEntry.field_k);
           ov.field_d.addChildComponent(param0 ^ 12237, FullscreenFocusCanvas.field_d);
           ov.field_d.addChildComponent(-1, TileSpriteRevealEffect.field_k);
           ov.field_d.addChildComponent(-1, vl.field_d);
           ov.field_d.addChildComponent(param0 ^ 12237, rba.field_a);
-          ov.field_d.addChildComponent(-1, fa.field_k);
+          ov.field_d.addChildComponent(-1, CreatureHitFlashAnimation.field_k);
           rba.field_a.field_xb.field_wb.inheritComponentStyle(qs.field_m, 80);
           rba.field_a.field_xb.field_wb.field_Y = 1;
           var5 = rba.field_a.field_xb.field_wb;
@@ -165,7 +165,7 @@ final class AirstrikeSpecial extends SpecialOrder {
           }
           for (var12Lifetime2 = 0; var12Lifetime2 < var10Lifetime1 - 1; var12Lifetime2++) {
             if (6 > var12Lifetime2) {
-              var13Lifetime1 = DiveBomberAnimation.a(-var12Lifetime2 + var10Lifetime1, param0.field_w, -2147483648) + var12Lifetime2;
+              var13Lifetime1 = DiveBomberAnimation.nextIntBelowBound(-var12Lifetime2 + var10Lifetime1, param0.field_w, -2147483648) + var12Lifetime2;
               if (var13Lifetime1 != var12Lifetime2) {
                 var14_ref_aj = var11[var12Lifetime2];
                 var11[var12Lifetime2] = var11[var13Lifetime1];

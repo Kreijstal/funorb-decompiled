@@ -239,7 +239,7 @@ final class WhirlpoolDigest {
         var2 = 0;
         var3 = 0;
         while (var2 < 8) {
-          this.field_o[var2] = gv.bitwiseXor(gv.bitwiseXor(gv.bitwiseXor(gv.bitwiseXor(gv.bitwiseXor(gv.bitwiseXor(gv.bitwiseXor((long)this.field_i[var3] << 56, DisplayNameSelectionPanel.bitwiseAnd(255L, (long)this.field_i[var3 + 1]) << 48), DisplayNameSelectionPanel.bitwiseAnd(280375465082880L, (long)this.field_i[var3 + 2] << 40)), DisplayNameSelectionPanel.bitwiseAnd((long)this.field_i[var3 + 3] << 32, 1095216660480L)), DisplayNameSelectionPanel.bitwiseAnd(4278190080L, (long)this.field_i[var3 + 4] << 24)), DisplayNameSelectionPanel.bitwiseAnd(255L, (long)this.field_i[5 + var3]) << 16), DisplayNameSelectionPanel.bitwiseAnd((long)this.field_i[6 + var3] << 8, 65280L)), DisplayNameSelectionPanel.bitwiseAnd(255L, (long)this.field_i[7 + var3]));
+          this.field_o[var2] = DoughnutDropAnimation.bitwiseXor(DoughnutDropAnimation.bitwiseXor(DoughnutDropAnimation.bitwiseXor(DoughnutDropAnimation.bitwiseXor(DoughnutDropAnimation.bitwiseXor(DoughnutDropAnimation.bitwiseXor(DoughnutDropAnimation.bitwiseXor((long)this.field_i[var3] << 56, DisplayNameSelectionPanel.bitwiseAnd(255L, (long)this.field_i[var3 + 1]) << 48), DisplayNameSelectionPanel.bitwiseAnd(280375465082880L, (long)this.field_i[var3 + 2] << 40)), DisplayNameSelectionPanel.bitwiseAnd((long)this.field_i[var3 + 3] << 32, 1095216660480L)), DisplayNameSelectionPanel.bitwiseAnd(4278190080L, (long)this.field_i[var3 + 4] << 24)), DisplayNameSelectionPanel.bitwiseAnd(255L, (long)this.field_i[5 + var3]) << 16), DisplayNameSelectionPanel.bitwiseAnd((long)this.field_i[6 + var3] << 8, 65280L)), DisplayNameSelectionPanel.bitwiseAnd(255L, (long)this.field_i[7 + var3]));
           var3 += 8;
           var2++;
         }
@@ -247,7 +247,7 @@ final class WhirlpoolDigest {
           dupTemp$0 = this.field_h[var2Lifetime1];
           arrayValue$1 = this.field_o[var2Lifetime1];
           this.field_g[var2Lifetime1] = dupTemp$0;
-          this.field_n[var2Lifetime1] = gv.bitwiseXor(arrayValue$1, dupTemp$0);
+          this.field_n[var2Lifetime1] = DoughnutDropAnimation.bitwiseXor(arrayValue$1, dupTemp$0);
         }
         for (var2Lifetime2 = 1; var2Lifetime2 <= 10; var2Lifetime2++) {
           for (var3Lifetime1 = 0; var3Lifetime1 < 8; var3Lifetime1++) {
@@ -255,7 +255,7 @@ final class WhirlpoolDigest {
             var4 = 0;
             var5 = 56;
             while (8 > var4) {
-              this.field_a[var3Lifetime1] = gv.bitwiseXor(this.field_a[var3Lifetime1], SleepAnimation.field_v[var4][MissileLaunchTileReveal.bitwiseAnd(255, (int)(this.field_g[MissileLaunchTileReveal.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
+              this.field_a[var3Lifetime1] = DoughnutDropAnimation.bitwiseXor(this.field_a[var3Lifetime1], SleepAnimation.field_v[var4][MissileLaunchTileReveal.bitwiseAnd(255, (int)(this.field_g[MissileLaunchTileReveal.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
               var4++;
               var5 -= 8;
             }
@@ -263,14 +263,14 @@ final class WhirlpoolDigest {
           for (var3Lifetime1Lifetime1 = 0; var3Lifetime1Lifetime1 < 8; var3Lifetime1Lifetime1++) {
             this.field_g[var3Lifetime1Lifetime1] = this.field_a[var3Lifetime1Lifetime1];
           }
-          this.field_g[0] = gv.bitwiseXor(this.field_g[0], SleepAnimation.field_z[var2Lifetime2]);
+          this.field_g[0] = DoughnutDropAnimation.bitwiseXor(this.field_g[0], SleepAnimation.field_z[var2Lifetime2]);
           for (var3Lifetime1Lifetime2 = 0; 8 > var3Lifetime1Lifetime2; var3Lifetime1Lifetime2++) {
             this.field_a[var3Lifetime1Lifetime2] = this.field_g[var3Lifetime1Lifetime2];
             var7 = 0;
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (8 > var7) {
-              this.field_a[var3Lifetime1Lifetime2] = gv.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], SleepAnimation.field_v[var7][MissileLaunchTileReveal.bitwiseAnd(255, (int)(this.field_n[MissileLaunchTileReveal.bitwiseAnd(7, var3Lifetime1Lifetime2 - var7)] >>> var5Lifetime1))]);
+              this.field_a[var3Lifetime1Lifetime2] = DoughnutDropAnimation.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], SleepAnimation.field_v[var7][MissileLaunchTileReveal.bitwiseAnd(255, (int)(this.field_n[MissileLaunchTileReveal.bitwiseAnd(7, var3Lifetime1Lifetime2 - var7)] >>> var5Lifetime1))]);
               var7++;
               var5Lifetime1 -= 8;
             }
@@ -284,7 +284,7 @@ final class WhirlpoolDigest {
           this.processBlock(true);
         }
         while (var2Lifetime3 < 8) {
-          this.field_h[var2Lifetime3] = gv.bitwiseXor(this.field_h[var2Lifetime3], gv.bitwiseXor(this.field_n[var2Lifetime3], this.field_o[var2Lifetime3]));
+          this.field_h[var2Lifetime3] = DoughnutDropAnimation.bitwiseXor(this.field_h[var2Lifetime3], DoughnutDropAnimation.bitwiseXor(this.field_n[var2Lifetime3], this.field_o[var2Lifetime3]));
           var2Lifetime3++;
         }
     }

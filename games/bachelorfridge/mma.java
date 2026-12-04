@@ -42,14 +42,14 @@ final class mma {
             }
             if (ColorRowCache.field_a == EmailValidationError.field_c) {
               if (!param3) {
-                uaa.field_f = FridgeFoodTutorialLesson.createCredentialsFromLoginText(26130, false, param4, param1);
+                TileDamageParticleCloud.field_f = FridgeFoodTutorialLesson.createCredentialsFromLoginText(26130, false, param4, param1);
               } else {
                 var10 = (String) null;
-                uaa.field_f = ov.createLoginCredentials(DefaultWidgetRenderer.field_a, false, (String) null, param1, (byte) 94);
+                TileDamageParticleCloud.field_f = ov.createLoginCredentials(DefaultWidgetRenderer.field_a, false, (String) null, param1, (byte) 94);
               }
               StandardContentDialog.field_fb.position = 0;
               StandardContentDialog.field_fb.writeByte(14, 0);
-              StandardContentDialog.field_fb.writeByte(uaa.field_f.getLoginPacketKind((byte) -106).field_b, 0);
+              StandardContentDialog.field_fb.writeByte(TileDamageParticleCloud.field_f.getLoginPacketKind((byte) -106).field_b, 0);
               ConfirmedEmailAvailabilityValidator.a(-1, 71);
               ColorRowCache.field_a = ArchiveSourceManager.field_e;
             }
@@ -57,7 +57,7 @@ final class mma {
               CreatureEvent.pollIncomingBytes(1, 0)) {
               var6_int = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if (var6_int != 0) {
-                dw.field_f = -1;
+                CartoonExplosionAnimation.field_f = -1;
                 ri.field_a = var6_int;
                 ColorRowCache.field_a = lf.field_a;
               } else {
@@ -69,7 +69,7 @@ final class mma {
               CreatureEvent.pollIncomingBytes(8, 0)) {
               IconButtonMenuScreen.field_j = BrickPatternOperator.field_m.readLong(-121);
               BrickPatternOperator.field_m.position = 0;
-              TileEffectAnimation.a(param5, 0, uaa.field_f, param0, param3);
+              TileEffectAnimation.a(param5, 0, TileDamageParticleCloud.field_f, param0, param3);
               ColorRowCache.field_a = DisplayMode.field_c;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -82,7 +82,7 @@ final class mma {
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
-                  dw.field_f = -1;
+                  CartoonExplosionAnimation.field_f = -1;
                   ColorRowCache.field_a = lf.field_a;
                   decompiledFrameRemainder0 = false;
                 }
@@ -94,7 +94,7 @@ final class mma {
                 }
               }
               if (decompiledFrameRemainder0) {
-                dw.field_f = -1;
+                CartoonExplosionAnimation.field_f = -1;
                 ColorRowCache.field_a = CreatureStatusVisual.field_f;
               }
             }
@@ -138,10 +138,10 @@ final class mma {
               JaggrabDownloader.field_a = HomingMissileSpecial.a(0, var12);
               ChargeAttackAnimation.field_o = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               ColorRowCache.field_a = Crc32Table.field_a;
-              if (uaa.field_f.getLoginPacketKind((byte) -106) == bs.field_g) {
+              if (TileDamageParticleCloud.field_f.getLoginPacketKind((byte) -106) == bs.field_g) {
                 DiskCacheRequest.field_u.rememberLoginMethod(94, CreatureFeedingTutorialLesson.d(-31768));
               } else {
-                if (uaa.field_f.getLoginPacketKind((byte) -106) == DisableAnimation.field_x) {
+                if (TileDamageParticleCloud.field_f.getLoginPacketKind((byte) -106) == DisableAnimation.field_x) {
                   FlirtAnimation.field_x.rememberLoginMethod(103, CreatureFeedingTutorialLesson.d(-31768));
                 }
               }

@@ -18,7 +18,7 @@ final class ZombiesAnimation extends EventAnimation {
         }
         if (!var6.isDown(89)) {
           var3_ref = (EventEffect) (this.field_v.effects.beginForward((byte) 90));
-          al.a(-121, this.field_v.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(-121, this.field_v.moveId);
           while (var3_ref != null) {
             var3_ref.apply(var6, this.screen.field_h, 12);
             if (var3_ref instanceof DamageEffect) {

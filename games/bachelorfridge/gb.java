@@ -82,10 +82,10 @@ final class gb extends IntrusiveNode {
             var5 = 20;
             var6 = var5 / 2;
             for (var7 = 0; var7 < 24; var7++) {
-              var4 = var4 + (var6 + DiveBomberAnimation.a(var5, BacteriumVerticalStepAnimation.field_n, param1 ^ -2130706433));
+              var4 = var4 + (var6 + DiveBomberAnimation.nextIntBelowBound(var5, BacteriumVerticalStepAnimation.field_n, param1 ^ -2130706433));
               gs.field_c[var7] = var4;
-              TextureRectangle.field_h[var7] = DiveBomberAnimation.a(120, BacteriumVerticalStepAnimation.field_n, param1 + 2130706433) + 70;
-              wda.field_b[var7] = DiveBomberAnimation.a(120, BacteriumVerticalStepAnimation.field_n, -2147483648) + 70;
+              TextureRectangle.field_h[var7] = DiveBomberAnimation.nextIntBelowBound(120, BacteriumVerticalStepAnimation.field_n, param1 + 2130706433) + 70;
+              wda.field_b[var7] = DiveBomberAnimation.nextIntBelowBound(120, BacteriumVerticalStepAnimation.field_n, -2147483648) + 70;
             }
             MatchResultCreatureEntry.field_f = true;
           }

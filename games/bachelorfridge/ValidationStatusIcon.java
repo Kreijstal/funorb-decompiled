@@ -23,7 +23,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
         int var6 = this.y + (param1 + (this.height >> 1));
         int var9 = -121 % ((-20 - param0) / 54);
         jg var8 = this.field_A.getValidationStatus(-19704);
-        if (var8 == cq.field_g) {
+        if (var8 == ActiveSoundEffect.field_g) {
           var16 = fr.field_q[0];
           var10 = var16.field_n << 1;
           var11 = var16.field_o << 1;

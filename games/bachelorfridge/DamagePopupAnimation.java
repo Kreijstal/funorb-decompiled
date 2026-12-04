@@ -119,7 +119,7 @@ final class DamagePopupAnimation extends AnimationNode {
           if (param1.field_s.hp > 0) {
             return;
           }
-          this.addChild(27799, new fl(this.field_l, param1));
+          this.addChild(27799, new MartyrDefeatAnimation(this.field_l, param1));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

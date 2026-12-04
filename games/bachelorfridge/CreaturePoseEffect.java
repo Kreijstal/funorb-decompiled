@@ -160,9 +160,9 @@ final class CreaturePoseEffect extends EventEffect {
               var8 = PlaceCreatureEffect.field_j;
               var10 = 2;
               if (pha.field_h != null) {
-                if (bja.field_o == null) {
+                if (RestoreBaseTileFlags.field_o == null) {
                   ala.field_b = new boolean[ld.field_q];
-                  bja.field_o = new byte[ld.field_q];
+                  RestoreBaseTileFlags.field_o = new byte[ld.field_q];
                 }
                 var11 = 0;
                 do {
@@ -422,7 +422,7 @@ final class CreaturePoseEffect extends EventEffect {
                   if (PlaceCreatureEffect.field_j.field_E) {
                     boolean decompiledSharedTail0 = (0 != BitPacketBuffer.field_n.field_a.field_yb);
                     if (!decompiledSharedTail0) {
-                      MusicPatchPcmStream.field_m = bma.field_t;
+                      MusicPatchPcmStream.field_m = BattleSpriteParticle.field_t;
                       decompiledSharedTail0 = (var19 != 0);
                     }
                     if (decompiledSharedTail0) {

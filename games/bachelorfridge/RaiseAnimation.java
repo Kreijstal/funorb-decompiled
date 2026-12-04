@@ -20,7 +20,7 @@ final class RaiseAnimation extends EventAnimation {
             return;
           }
           var3_ref = (EventEffect) (this.field_w.effects.beginForward((byte) 90));
-          al.a(87, this.field_w.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(87, this.field_w.moveId);
           while (var3_ref != null) {
             var6 = var3_ref.target.resolveCreatureView(-27449, this.screen);
             var6.playAnimation(-1, 19);
@@ -34,7 +34,7 @@ final class RaiseAnimation extends EventAnimation {
           return;
         }
         var3_refLifetime1 = (EventEffect) (this.field_w.effects.beginForward((byte) 90));
-        al.a(87, this.field_w.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(87, this.field_w.moveId);
         while (var3_refLifetime1 != null) {
           var7 = var3_refLifetime1.target.resolveCreatureView(-27449, this.screen);
           var7.playAnimation(-1, 19);

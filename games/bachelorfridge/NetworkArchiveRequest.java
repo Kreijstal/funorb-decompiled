@@ -98,11 +98,11 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           ChangeCreatureStatOrHealthEffect.field_k.setBounds(param1, 31407, var11, -var11 + (var9_int - 5), var10);
           var12 = param1 + (var10 + 5);
           qc.field_b.setBounds(param8, 31407, var9_int, 0, 0);
-          tga.field_m.setBounds(var12, 31407, var9_int, 0, param8);
+          RestoreOriginalTileChange.field_m.setBounds(var12, 31407, var9_int, 0, param8);
           if (param3 > -114) {
             field_w = (String) null;
           }
-          tga.field_m.field_eb = mu.a(11579568, 3, tga.field_m.field_p, 8421504, 2105376, (byte) 17);
+          RestoreOriginalTileChange.field_m.field_eb = mu.a(11579568, 3, RestoreOriginalTileChange.field_m.field_p, 8421504, 2105376, (byte) 17);
           var12 = var12 + param8;
           IconButtonMenuScreen.field_h.setBounds(var12, 31407, var9_int, param2 - var9_int / 2, -(var12 / 2) + param6);
         } catch (RuntimeException runtimeException) {

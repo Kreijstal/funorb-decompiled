@@ -353,7 +353,7 @@ final class TargetedAttackAnimation extends CreatureAttackAnimation {
               var5.queueFloatingCreatureText(16761024, 89, PerlinNoiseOperator.field_o);
             } else {
               if (!this.field_o.field_t) {
-                al.a(-115, this.field_o.moveId);
+                CreaturePartAnimationReference.findMoveDefinitionById(-115, this.field_o.moveId);
                 this.highlightAttackArea(-109);
                 this.field_j = 50;
                 this.field_q = new MoveEventAnimation(this.field_p, this.field_o.creature, this.field_o.moveId, this.field_o.field_q, this.field_o.field_w, false);
@@ -399,7 +399,7 @@ final class TargetedAttackAnimation extends CreatureAttackAnimation {
         var6 = BachelorFridge.field_y;
         var3 = -16 / ((71 - param0) / 47);
         var7 = this.field_o.creature.resolveCreatureView(-27449, this.field_p);
-        var4 = (BasicMoveDefinition) (al.a(-108, this.field_o.moveId));
+        var4 = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-108, this.field_o.moveId));
         if (this.field_j == 25 &&
           !this.field_o.field_r &&
           !this.field_o.field_n &&

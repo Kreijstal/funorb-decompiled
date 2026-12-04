@@ -35,16 +35,16 @@ final class tw {
         }
     }
 
-    final static cq a(PcmSampleStream param0, byte param1) {
-        cq var2 = null;
+    final static ActiveSoundEffect registerSoundEffectStream(PcmSampleStream param0, byte param1) {
+        ActiveSoundEffect var2 = null;
         RuntimeException var2_ref = null;
-        cq stackIn_3_0 = null;
+        ActiveSoundEffect stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = new cq(param0, param0);
+          var2 = new ActiveSoundEffect(param0, param0);
           if (param1 != -36) {
             field_d = (String) null;
           }

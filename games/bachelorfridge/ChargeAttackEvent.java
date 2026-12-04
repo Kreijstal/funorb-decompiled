@@ -157,7 +157,7 @@ final class ChargeAttackEvent extends AttackEvent {
           if (!this.field_r &&
             !this.field_n) {
             var3 = this.creature.resolveCreature(69, param0);
-            var4 = (BasicMoveDefinition) (al.a(120, this.moveId));
+            var4 = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(120, this.moveId));
             var5 = 0;
             if (var4.field_u == 15 ||
               var4.field_u == 45 ||

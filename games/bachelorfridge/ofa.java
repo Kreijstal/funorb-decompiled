@@ -21,7 +21,7 @@ final class ofa extends UiComponent {
 
     final static void a(int param0, PcmSampleStream param1) {
         try {
-          tw.a(param1, (byte) -36);
+          tw.registerSoundEffectStream(param1, (byte) -36);
           if (param0 != 0) {
             PcmSampleStream var3 = (PcmSampleStream) null;
             ofa.a(7, (PcmSampleStream) null);

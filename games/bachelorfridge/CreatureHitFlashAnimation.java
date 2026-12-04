@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fa extends TileEffect {
+final class CreatureHitFlashAnimation extends TileEffect {
     private Sprite field_j;
     private int field_h;
     private Sprite field_m;
@@ -91,7 +91,7 @@ final class fa extends TileEffect {
               return;
             }
             var3 = (BitPacketBuffer) null;
-            fa.readBooleanBit((byte) 74, (BitPacketBuffer) null);
+            CreatureHitFlashAnimation.readBooleanBit((byte) 74, (BitPacketBuffer) null);
             return;
           }
         }
@@ -100,10 +100,10 @@ final class fa extends TileEffect {
           return;
         }
         var3Lifetime1 = (BitPacketBuffer) null;
-        fa.readBooleanBit((byte) 74, (BitPacketBuffer) null);
+        CreatureHitFlashAnimation.readBooleanBit((byte) 74, (BitPacketBuffer) null);
     }
 
-    fa(BattleScreen param0, int param1, int param2, CreatureSpriteRenderer param3) {
+    CreatureHitFlashAnimation(BattleScreen param0, int param1, int param2, CreatureSpriteRenderer param3) {
         super(param0, param1, param2);
         try {
           this.field_i = param3;

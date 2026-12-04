@@ -96,7 +96,7 @@ final class ClamsSpecial extends SpecialOrder {
                   0 <= var14 &&
                   param0.height > var14 &&
                   var10 < 12 &&
-                  8 >= DiveBomberAnimation.a(10, param0.field_w, -2147483648)) {
+                  8 >= DiveBomberAnimation.nextIntBelowBound(10, param0.field_w, -2147483648)) {
                   var4.field_r[var10][0] = var13;
                   var4.field_r[var10][1] = var14;
                   var10++;

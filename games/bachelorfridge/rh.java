@@ -141,7 +141,7 @@ final class rh {
           if (var10 != null) {
             ShuffleAnimation.a(var10, (byte) -111);
           }
-          var9 = gr.a(2);
+          var9 = HighlightedFoodIcons.a(2);
           if (var9 != null) {
             MusicPatchPcmStream.field_m = var9;
           }

@@ -135,8 +135,8 @@ final class te extends TileEffect {
         super(param0, param1, param2);
         try {
           this.field_g = 80;
-          this.field_i = DiveBomberAnimation.a(129, m.field_a, -2147483648) - 64;
-          this.field_h = -32 + DiveBomberAnimation.a(65, m.field_a, -2147483648);
+          this.field_i = DiveBomberAnimation.nextIntBelowBound(129, m.field_a, -2147483648) - 64;
+          this.field_h = -32 + DiveBomberAnimation.nextIntBelowBound(65, m.field_a, -2147483648);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "te.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

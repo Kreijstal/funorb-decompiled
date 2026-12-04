@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fl extends AnimationNode {
+final class MartyrDefeatAnimation extends AnimationNode {
     static UiComponent field_m;
     static int field_q;
     static int[] field_j;
@@ -20,14 +20,14 @@ final class fl extends AnimationNode {
           field_j = null;
           return;
         }
-        fl.releaseStatics(true);
+        MartyrDefeatAnimation.releaseStatics(true);
         field_o = null;
         field_l = null;
         field_p = null;
         field_j = null;
     }
 
-    private final void d(byte param0) {
+    private final void showMartyrCallout(byte param0) {
         if (param0 == -82) {
           if (this.field_n.field_s.statusId == 31) {
             this.field_n.queueFloatingCreatureText(24831, 101, kna.field_g[31]);
@@ -52,14 +52,14 @@ final class fl extends AnimationNode {
           return false;
         }
         if (this.field_n.field_j <= 0) {
-          this.d((byte) -82);
+          this.showMartyrCallout((byte) -82);
           int var2 = 2 % ((param0 - 71) / 47);
           return true;
         }
         return false;
     }
 
-    fl(BattleScreen param0, CreatureActor param1) {
+    MartyrDefeatAnimation(BattleScreen param0, CreatureActor param1) {
         try {
           this.field_n = param1;
           this.field_n.field_f.setCreatureAnimationState((byte) 18, this.field_n.field_s.field_o.field_b, 5);

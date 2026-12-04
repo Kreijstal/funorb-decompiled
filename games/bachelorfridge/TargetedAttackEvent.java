@@ -119,7 +119,7 @@ final class TargetedAttackEvent extends AttackEvent {
           sv.field_c = var10[29];
           it.field_i = var10[32];
           MusicPatch.field_g = new IndexedSprite[][]{new IndexedSprite[]{var10[34], var10[35]}, new IndexedSprite[]{var10[36], var10[37]}, new IndexedSprite[]{var10[38], var10[39]}};
-          ena.field_l = var10[33];
+          FreezerAssetLoader.field_l = var10[33];
           rw.field_a = var10[31];
           Object var2 = null;
           var11 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "special_tiles_twos", param1);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fi extends BoardChange {
+final class AdvanceTimedTileStage extends BoardChange {
     static ResourceArchive field_n;
     static String field_o;
     static IntrusiveNodeHashTable field_m;
@@ -892,14 +892,14 @@ final class fi extends BoardChange {
 
     final void applyForAnimation(BoardChangeAnimation param0, int param1) {
         BattleScreen var3 = null;
-        aca var4 = null;
+        TileParticleBurst var4 = null;
         try {
           var3 = param0.field_o;
           if (param1 >= -2) {
             field_o = (String) null;
           }
           this.applyToBattle(false, var3.field_h);
-          var4 = new aca(var3, this.field_r, this.field_q, false);
+          var4 = new TileParticleBurst(var3, this.field_r, this.field_q, false);
           ((TileEffect) ((Object) var4)).attachTileEffect(0);
           var3.field_s.field_F = 0;
         } catch (RuntimeException runtimeException) {
@@ -907,13 +907,13 @@ final class fi extends BoardChange {
         }
     }
 
-    fi(int param0, int param1) {
+    AdvanceTimedTileStage(int param0, int param1) {
         this.field_q = param1;
         this.field_j = 4;
         this.field_r = param0;
     }
 
-    fi(PacketBuffer param0) {
+    AdvanceTimedTileStage(PacketBuffer param0) {
         try {
           this.field_j = 4;
           this.field_r = param0.readUnsignedByte(16711935);

@@ -27,7 +27,7 @@ final class StickyAnimation extends EventAnimation {
         int[][] var20;
         var16 = null;
         var15 = BachelorFridge.field_y;
-        var16_ref = (SpecialMoveDefinition) (al.a(103, this.field_w.moveId));
+        var16_ref = (SpecialMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(103, this.field_w.moveId));
         var2 = var16_ref;
         var3 = this.screen.field_h;
         this.field_w.creature.resolveCreature(param0 + 46, this.screen.field_h);

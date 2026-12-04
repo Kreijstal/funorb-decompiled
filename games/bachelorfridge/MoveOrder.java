@@ -58,7 +58,7 @@ final class MoveOrder extends CreatureOrder {
           }
           var9 = this.field_l;
           if (var8 != 0) {
-            var9 = var9 + (-1 + DiveBomberAnimation.a(3, param1.field_w, -2147483648));
+            var9 = var9 + (-1 + DiveBomberAnimation.nextIntBelowBound(3, param1.field_w, -2147483648));
             if (var9 < 1) {
               var9 = 1;
             }
@@ -215,7 +215,7 @@ final class MoveOrder extends CreatureOrder {
             return (CreatureEvent) ((Object) stackIn_3_0);
           }
           if (var13.statusId == 11 &&
-            DiveBomberAnimation.a(100, param0.field_w, param1 + 2147483645) > 50) {
+            DiveBomberAnimation.nextIntBelowBound(100, param0.field_w, param1 + 2147483645) > 50) {
             stackIn_8_0 = this.b(25683, 0, true);
             return (CreatureEvent) ((Object) stackIn_8_0);
           }
@@ -225,7 +225,7 @@ final class MoveOrder extends CreatureOrder {
             return (CreatureEvent) ((Object) stackIn_13_0);
           }
           if (var13.statusId == 51) {
-            this.field_i = 1 + DiveBomberAnimation.a(4, param0.field_w, -2147483648);
+            this.field_i = 1 + DiveBomberAnimation.nextIntBelowBound(4, param0.field_w, -2147483648);
           }
           var13.field_s = this.field_i;
           this.field_l = this.a((byte) -97, param0);

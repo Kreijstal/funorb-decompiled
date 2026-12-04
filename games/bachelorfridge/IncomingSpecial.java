@@ -38,11 +38,11 @@ final class IncomingSpecial extends SpecialOrder {
           var17 = this.creature.resolveCreature(18, param0);
           var4 = this.field_k;
           var5 = this.field_n;
-          var4Lifetime1 = -2 + this.field_k + DiveBomberAnimation.a(5, param0.field_w, -2147483648);
+          var4Lifetime1 = -2 + this.field_k + DiveBomberAnimation.nextIntBelowBound(5, param0.field_w, -2147483648);
           if (var4Lifetime1 < 0) {
             var4Lifetime1 = 0;
           }
-          var5Lifetime1 = -2 + this.field_n + DiveBomberAnimation.a(5, param0.field_w, param1 + 2147483645);
+          var5Lifetime1 = -2 + this.field_n + DiveBomberAnimation.nextIntBelowBound(5, param0.field_w, param1 + 2147483645);
           if (param0.width <= var4Lifetime1) {
             var4Lifetime1 = param0.width - 1;
           }

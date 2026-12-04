@@ -8,7 +8,7 @@ final class rr extends AnimationNode {
     private AirstrikeAnimation field_o;
     private int field_u;
     private int field_k;
-    private cq field_l;
+    private ActiveSoundEffect field_l;
     private int field_q;
     private int field_n;
     int field_w;
@@ -106,9 +106,9 @@ final class rr extends AnimationNode {
           var4 = (lh) (param1.beginForward((byte) 90));
           while (var4 != null) {
             if (var4.update(true)) {
-              DiveBomberAnimation.a(50, param3, -2147483648);
-              var4.field_p = (int)((double)(128 + DiveBomberAnimation.a(80000, param3, -2147483648)) * Math.sin(var4.field_r));
-              var4.field_g = (int)((double)(DiveBomberAnimation.a(40000, param3, -2147483648) + 128) * Math.cos(var4.field_r));
+              DiveBomberAnimation.nextIntBelowBound(50, param3, -2147483648);
+              var4.field_p = (int)((double)(128 + DiveBomberAnimation.nextIntBelowBound(80000, param3, -2147483648)) * Math.sin(var4.field_r));
+              var4.field_g = (int)((double)(DiveBomberAnimation.nextIntBelowBound(40000, param3, -2147483648) + 128) * Math.cos(var4.field_r));
             }
             var4 = (lh) (param1.nextForward(0));
           }
@@ -167,7 +167,7 @@ final class rr extends AnimationNode {
         if (this.field_w == -this.field_t) {
           var3 = PcmSampleStream.createWithVolume(rt.field_a[20], 256, 128);
           var3.setLoopCount(-1);
-          this.field_l = tw.a(var3, (byte) -36);
+          this.field_l = tw.registerSoundEffectStream(var3, (byte) -36);
         }
         int fieldTemp$0 = this.field_w + 1;
         this.field_w = this.field_w + 1;

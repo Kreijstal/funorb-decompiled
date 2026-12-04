@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class tga extends BoardChange {
+class RestoreOriginalTileChange extends BoardChange {
     int field_o;
     static UiComponent field_p;
     int field_n;
@@ -35,7 +35,7 @@ class tga extends BoardChange {
         int var3_int = 0;
         try {
           if (param0) {
-            tga.releaseStatics(-106);
+            RestoreOriginalTileChange.releaseStatics(-106);
           }
           var3_int = param1.field_L.field_o[this.field_n][this.field_o].terrain;
           if (param1.field_L.field_o[this.field_n][this.field_o].field_a != -1 &&
@@ -50,7 +50,7 @@ class tga extends BoardChange {
 
     public static void releaseStatics(int param0) {
         if (param0 >= -63) {
-          tga.releaseStatics(110);
+          RestoreOriginalTileChange.releaseStatics(110);
           field_m = null;
           field_p = null;
           return;
@@ -59,13 +59,13 @@ class tga extends BoardChange {
         field_p = null;
     }
 
-    tga(int param0, int param1) {
+    RestoreOriginalTileChange(int param0, int param1) {
         this.field_n = param0;
         this.field_o = param1;
         this.field_j = 2;
     }
 
-    tga(PacketBuffer param0) {
+    RestoreOriginalTileChange(PacketBuffer param0) {
         try {
           this.field_j = 2;
           this.field_n = param0.readUnsignedByte(16711935);

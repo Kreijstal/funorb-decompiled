@@ -36,8 +36,8 @@ final class WelcomeTutorialLesson extends TutorialLesson {
             stackIn_4_0 = null;
             return (AntialiasedBitmapFont) (stackIn_4_0);
           }
-          var2 = new AntialiasedBitmapFont(param1, fl.field_j, AirstrikeAnimation.field_D, ArrayWidgetContainer.field_A, InsanoSauceSpecial.field_s, LoginIdentifierType.field_f, BananarangAnimation.field_P);
-          al.releaseStatics(-18073);
+          var2 = new AntialiasedBitmapFont(param1, MartyrDefeatAnimation.field_j, AirstrikeAnimation.field_D, ArrayWidgetContainer.field_A, InsanoSauceSpecial.field_s, LoginIdentifierType.field_f, BananarangAnimation.field_P);
+          CreaturePartAnimationReference.releaseStatics(-18073);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

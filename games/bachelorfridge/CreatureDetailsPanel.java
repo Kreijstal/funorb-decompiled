@@ -52,7 +52,7 @@ final class CreatureDetailsPanel {
           for (var3 = 0; var3 < mj.field_h.length; var3++) {
             var4 = fr.field_l[var3];
             if (var4 < 0) {
-              var5 = fa.field_f;
+              var5 = CreatureHitFlashAnimation.field_f;
             } else {
               if (ShoppingBagTutorialLesson.field_o.field_g != var4) {
                 var5 = QuickChatCategoryDefinition.field_t;
@@ -97,7 +97,7 @@ final class CreatureDetailsPanel {
             if (-2 == var4) {
               var6 = Integer.toString(var2);
             }
-            var7Lifetime1 = gg.a(!(0 > var4), -59, var6);
+            var7Lifetime1 = FreezerPadlockSprite.measureMenuTextWidth(!(0 > var4), -59, var6);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + mg.field_k;
             if (var4 >= 0) {
               if (var4 != ShoppingBagTutorialLesson.field_o.field_g) {
@@ -291,7 +291,7 @@ final class CreatureDetailsPanel {
           if (this.field_e[var3_int] != null &&
             this.field_e[var3_int].field_zb != -1) {
             regionExit1: {
-              var11 = al.a(-113, this.field_e[var3_int].field_zb);
+              var11 = CreaturePartAnimationReference.findMoveDefinitionById(-113, this.field_e[var3_int].field_zb);
               var14 = var11;
               OneAnimation.field_E.draw(this.field_e[var3_int].field_kb, this.field_e[var3_int].field_rb);
               if (!(var14 instanceof tv)) {
@@ -351,7 +351,7 @@ final class CreatureDetailsPanel {
           if (null != this.field_e[var12] &&
             this.field_e[var12].field_zb != -1 &&
             this.field_e[var12].field_T) {
-            var15 = al.a(109, this.field_e[var12].field_zb);
+            var15 = CreaturePartAnimationReference.findMoveDefinitionById(109, this.field_e[var12].field_zb);
             var5 = 640;
             var6 = 480;
             var7 = 4 + CreatureProfileDialog.field_p;

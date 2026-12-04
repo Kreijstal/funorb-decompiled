@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bg extends BoardChange {
+final class ResetTileSweepTimer extends BoardChange {
     static String field_m;
 
-    public bg() {
+    public ResetTileSweepTimer() {
         this.field_j = 5;
     }
 
@@ -17,7 +17,7 @@ final class bg extends BoardChange {
         }
     }
 
-    bg(PacketBuffer param0) {
+    ResetTileSweepTimer(PacketBuffer param0) {
         try {
           this.field_j = 5;
         } catch (RuntimeException runtimeException) {
@@ -28,7 +28,7 @@ final class bg extends BoardChange {
     public static void releaseStatics(int param0) {
         field_m = null;
         if (param0 != 5) {
-          bg.releaseStatics(92);
+          ResetTileSweepTimer.releaseStatics(92);
         }
     }
 

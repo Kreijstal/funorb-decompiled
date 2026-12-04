@@ -16,7 +16,7 @@ final class OneSpecial extends SpecialOrder {
         }
     }
 
-    private final boolean a(BattleState param0, int param1, BattleCreature param2, OneEvent param3, byte param4, int param5, int param6) {
+    private final boolean trySpawnOnManhattanRing(BattleState param0, int param1, BattleCreature param2, OneEvent param3, byte param4, int param5, int param6) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;
@@ -38,16 +38,16 @@ final class OneSpecial extends SpecialOrder {
               }
               return false;
             }
-            if (this.a(param1 - var8_int, param5 - param6 + var8_int, param2, true, param3, param0)) {
+            if (this.tryQueueCreatureSpawn(param1 - var8_int, param5 - param6 + var8_int, param2, true, param3, param0)) {
               return true;
             }
-            if (this.a(param1 + var8_int, param6 + (param5 - var8_int), param2, true, param3, param0)) {
+            if (this.tryQueueCreatureSpawn(param1 + var8_int, param6 + (param5 - var8_int), param2, true, param3, param0)) {
               return true;
             }
-            if (this.a(-param6 + (param1 + var8_int), var8_int + param5, param2, true, param3, param0)) {
+            if (this.tryQueueCreatureSpawn(-param6 + (param1 + var8_int), var8_int + param5, param2, true, param3, param0)) {
               return true;
             }
-            if (!this.a(param1 + param6 - var8_int, -var8_int + param5, param2, true, param3, param0)) {
+            if (!this.tryQueueCreatureSpawn(param1 + param6 - var8_int, -var8_int + param5, param2, true, param3, param0)) {
               var8_int++;
               continue;
             }
@@ -80,7 +80,7 @@ final class OneSpecial extends SpecialOrder {
         }
     }
 
-    private final boolean a(BattleState param0, int param1, int param2, BattleCreature param3, int param4) {
+    private final boolean canSpawnCreatureAt(BattleState param0, int param1, int param2, BattleCreature param3, int param4) {
         int var6_int = 0;
         RuntimeException var6 = null;
         RuntimeException stackIn_20_0 = null;
@@ -128,7 +128,7 @@ final class OneSpecial extends SpecialOrder {
         }
     }
 
-    private final boolean a(int param0, int param1, BattleCreature param2, boolean param3, OneEvent param4, BattleState param5) {
+    private final boolean tryQueueCreatureSpawn(int param0, int param1, BattleCreature param2, boolean param3, OneEvent param4, BattleState param5) {
         RuntimeException var7 = null;
         BattleState var8 = null;
         RuntimeException stackIn_10_0 = null;
@@ -140,7 +140,7 @@ final class OneSpecial extends SpecialOrder {
         String stackIn_17_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!this.a(param5, param0, param1, param2, 79)) {
+          if (!this.canSpawnCreatureAt(param5, param0, param1, param2, 79)) {
             return false;
           }
           if (!param3) {
@@ -198,7 +198,7 @@ final class OneSpecial extends SpecialOrder {
           var4 = new OneEvent(this.moveId, new CreatureRef(var10));
           if (param1 != 3) {
             var9 = (BattleCreature) null;
-            discarded$1 = this.a((BattleState) null, -99, -115, (BattleCreature) null, -106);
+            discarded$1 = this.canSpawnCreatureAt((BattleState) null, -99, -115, (BattleCreature) null, -106);
           }
           var5 = this.field_j.resolveCreature(79, param0);
           if (var5 != null &&
@@ -209,7 +209,7 @@ final class OneSpecial extends SpecialOrder {
                 stackIn_16_0 = var4;
                 return (CreatureEvent) ((Object) stackIn_16_0);
               }
-              if (!this.a(param0, var10.tileY, var5, var4, (byte) -90, var10.tileX, var6)) {
+              if (!this.trySpawnOnManhattanRing(param0, var10.tileY, var5, var4, (byte) -90, var10.tileX, var6)) {
                 var6++;
                 continue;
               }

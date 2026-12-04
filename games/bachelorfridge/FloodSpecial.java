@@ -25,7 +25,7 @@ final class FloodSpecial extends SpecialOrder {
           }
         }
         var6Lifetime1 = var12.countWithOffset(0);
-        var7 = DiveBomberAnimation.a(var6Lifetime1, vj.field_o, -2147483648);
+        var7 = DiveBomberAnimation.nextIntBelowBound(var6Lifetime1, vj.field_o, -2147483648);
         var8 = param0;
         var9 = (lr) (var12.beginForward((byte) 90));
         while (var9 != null) {

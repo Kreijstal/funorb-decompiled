@@ -116,7 +116,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               AlternateUsernameCredentials.field_j = stackIn_13_0;
               ColorRowCache.field_a = EmailValidationError.field_c;
               var5.position = 0;
-              HazmatAnimation.a(StandardContentDialog.field_fb, fl.field_q, (byte) -106, GameKeyHandler.field_a, kha.field_k);
+              HazmatAnimation.a(StandardContentDialog.field_fb, MartyrDefeatAnimation.field_q, (byte) -106, GameKeyHandler.field_a, kha.field_k);
               ConfirmedEmailAvailabilityValidator.a(-1, 117);
             } catch (java.io.IOException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

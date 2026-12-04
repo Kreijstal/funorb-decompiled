@@ -184,7 +184,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             this.field_s = false;
             vc.a((byte) -65);
             FirstBattleTutorialLesson.e(10);
-            ns.showAccountDialogResult(bja.field_m, -11, 2);
+            ns.showAccountDialogResult(RestoreBaseTileFlags.field_m, -11, 2);
             MusicPatch.c((byte) -69);
             ViewportSizingController.field_l = true;
             StandardContentDialog.field_hb = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + 15000L;
@@ -274,10 +274,10 @@ abstract class NetworkGameClient extends GameAppletShell {
             lh.field_s = daa.c(68, OneAnimation.field_z);
           }
           Bzip2State.field_B = StatusEffectInfo.a(1, false, 0, true, OneEvent.field_q);
-          fi.field_n = StatusEffectInfo.a(1, false, 0, true, mj.field_j);
+          AdvanceTimedTileStage.field_n = StatusEffectInfo.a(1, false, 0, true, mj.field_j);
           FullscreenStatusDialog.field_T = StatusEffectInfo.a(1, false, 0, true, GzipDecompressor.field_d);
           SuperSpeedAllEvent.field_r = 2;
-          ClamsSpecial.field_p = fi.field_n;
+          ClamsSpecial.field_p = AdvanceTimedTileStage.field_n;
           ScavengerSpecial.field_p = Bzip2State.field_B;
         }
         if (SuperSpeedAllEvent.field_r == 2) {
@@ -298,13 +298,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
         }
         if (3 == SuperSpeedAllEvent.field_r &&
-          us.areStartupUiAssetsReady(fi.field_n, Bzip2State.field_B, FullscreenStatusDialog.field_T, 76) &&
+          us.areStartupUiAssetsReady(AdvanceTimedTileStage.field_n, Bzip2State.field_B, FullscreenStatusDialog.field_T, 76) &&
           WidgetContainer.a((byte) 89, FullscreenStatusDialog.field_T)) {
           sr.a(48);
           DirectionalCreatureParticleSweep.d(-124);
           ChangeHealthAndStatusEffect.field_i = false;
           MassPoisonSpecial.field_p = LobbyPlayerEntry.field_Ab;
-          SauceOfFlameAnimation.a(vs.field_c, -12472, FullscreenStatusDialog.field_T, Bzip2State.field_B, fi.field_n);
+          SauceOfFlameAnimation.a(vs.field_c, -12472, FullscreenStatusDialog.field_T, Bzip2State.field_B, AdvanceTimedTileStage.field_n);
           if (FloodSpecial.field_p ||
             RisingTileIconEffect.field_i != null) {
             stackIn_103_0 = -6;
@@ -322,7 +322,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           DropTargetWidgetContainer.a(StripedProgressWidget.field_E, DefeatedCreatureEntry.field_l, FullscreenStatusDialog.field_T, false);
           FullscreenStatusDialog.field_T = null;
           Bzip2State.field_B = null;
-          fi.field_n = null;
+          AdvanceTimedTileStage.field_n = null;
           rh.checkAppletUsernameParameter(19007, (java.applet.Applet) (this));
           mia.b(32);
           SuperSpeedAllEvent.field_r = 10;
@@ -408,7 +408,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 this.readSessionCookieUpdate(-1);
                 break;
               case 8:
-                CreaturePartKeyframe.decodeAndQueueReflectionCheck(dw.field_f, BrickPatternOperator.field_m, DiveBomberEvent.field_r, true);
+                CreaturePartKeyframe.decodeAndQueueReflectionCheck(CartoonExplosionAnimation.field_f, BrickPatternOperator.field_m, DiveBomberEvent.field_r, true);
                 break;
               case 16:
                 MusicPatchPcmStream.b(-1048576);
@@ -718,7 +718,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int discarded$0 = 0;
         int var2 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
         int var3 = (1 & var2) != 0 ? 1 : 0;
-        int var4 = dw.field_f - 1;
+        int var4 = CartoonExplosionAnimation.field_f - 1;
         byte[] var5 = new byte[var4];
         BrickPatternOperator.field_m.readCipheredBytes(var5, var4, 0, param0 - 31918);
         DirectionalCreatureSpriteReveal.a(var3 != 0, CreatureFeedingTutorialLesson.d(-31768), ChangeCreatureStatOrHealthEffect.a(var5, false), 38);
@@ -786,7 +786,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (SuperSpeedAllEvent.field_r >= 10) {
             if (CreatureActor.d((byte) 38)) {
               if (DirectionalCreatureParticleBurst.field_j != 0) {
-                aca.a((byte) -118, vc.field_a);
+                TileParticleBurst.a((byte) -118, vc.field_a);
               } else {
                 discarded$8 = this.processAccountUiActions(false, 113, false);
               }

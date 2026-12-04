@@ -140,7 +140,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
             stackIn_13_0 = var6;
             return stackIn_13_0;
           }
-          stackIn_5_0 = gka.field_n;
+          stackIn_5_0 = FlyCaptureAnimation.field_n;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

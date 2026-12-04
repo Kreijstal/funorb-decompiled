@@ -450,7 +450,7 @@ final class BattleCreature extends CreatureProfile {
             }
             if (-1 != var5 ||
               var8 != 0) {
-              var6 = al.a(-80, this.field_o.field_g.field_b[var5]);
+              var6 = CreaturePartAnimationReference.findMoveDefinitionById(-80, this.field_o.field_g.field_b[var5]);
               var7 = this.field_K[var4];
               if (var7 == 0) {
                 param0.a("move " + var4 + ": " + var6.name, 4819);
@@ -892,7 +892,7 @@ final class BattleCreature extends CreatureProfile {
               var6.a(true, new ChangeHealthAndStatusEffect(new CreatureRef(this.ownerIndex, this.rosterSlot), 5, -1));
             }
             if (var5_int == 16) {
-              var6.a(true, new ChangeHealthAndStatusEffect(new CreatureRef(this.ownerIndex, this.rosterSlot), 0, DiveBomberAnimation.a(14, this.field_p, param3 + 2147483527) + 1));
+              var6.a(true, new ChangeHealthAndStatusEffect(new CreatureRef(this.ownerIndex, this.rosterSlot), 0, DiveBomberAnimation.nextIntBelowBound(14, this.field_p, param3 + 2147483527) + 1));
             }
           }
           var7 = this.findAdjacentTerrainTile(36, 73);
@@ -1129,7 +1129,7 @@ final class BattleCreature extends CreatureProfile {
               var4.unlink(false);
             } else {
               var4.field_l = var4.field_l + var4.field_o;
-              DiveBomberAnimation.a(50, param0, -2147483648);
+              DiveBomberAnimation.nextIntBelowBound(50, param0, -2147483648);
             }
             var4 = (rea) (param2.nextForward(0));
           }

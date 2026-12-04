@@ -126,7 +126,7 @@ final class HomingMissileAnimation extends EventAnimation {
                 if (var13 != 0) {
                   var14 = new ColoredTilePulseEffect(this.screen, var11, var12, var7);
                 } else {
-                  var14 = new dw(this.screen, var11, var12);
+                  var14 = new CartoonExplosionAnimation(this.screen, var11, var12);
                 }
                 ((TileEffect) (var14)).attachTileEffect(param0 + 1);
                 this.a(var11, var12, var6, param0 + 1);

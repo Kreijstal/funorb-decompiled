@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cq extends IntrusiveNode {
+final class ActiveSoundEffect extends IntrusiveNode {
     PcmSampleStream field_i;
     int field_f;
     static jg field_g;
@@ -12,7 +12,7 @@ final class cq extends IntrusiveNode {
         int var1 = -118 / ((param0 - 24) / 34);
     }
 
-    cq(PcmSampleStream param0, IntrusiveNode param1) {
+    ActiveSoundEffect(PcmSampleStream param0, IntrusiveNode param1) {
         try {
           this.field_i = param0;
           this.field_f = param0.getTargetVolume();

@@ -163,7 +163,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "idlemessage20min");
                 if (null != var2) {
-                  bja.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  RestoreBaseTileFlags.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "error_js5crc");
                 if (null != var2) {
@@ -435,7 +435,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "no");
                 if (var2 != null) {
-                  fl.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  MartyrDefeatAnimation.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_invite_players");
                 if (null != var2) {
@@ -495,7 +495,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gameopt_kick_x_from_this_game");
                 if (var2 != null) {
-                  gka.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  FlyCaptureAnimation.field_m = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gameopt_withdraw_invite_to_x");
                 if (null != var2) {
@@ -611,7 +611,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "find_opponents_plural");
                 if (null != var2) {
-                  bg.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ResetTileSweepTimer.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rated_game_tips_setup_singular");
                 if (var2 != null) {
@@ -723,7 +723,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "status_full");
                 if (var2 != null) {
-                  hja.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BoardTileType.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "players_in_game");
                 if (null != var2) {
@@ -751,7 +751,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "you_cannot_join_in_progress");
                 if (null != var2) {
-                  bja.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  RestoreBaseTileFlags.field_p = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "you_can_spectate");
                 if (var2 != null) {
@@ -979,7 +979,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_playersdontqualify");
                 if (null != var2) {
-                  bma.field_t = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  BattleSpriteParticle.field_t = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_playersdontqualify_selectgametab");
                 if (var2 != null) {
@@ -1441,7 +1441,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "year");
                 if (null != var2) {
-                  ca.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MouldyFoodIconState.field_d = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "monthnames,0");
                 if (var2 != null) {
@@ -2650,7 +2650,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rating_won");
                 if (var2 != null) {
-                  ej.field_n = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  EliminatePlayerChange.field_n = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rating_lost");
                 if (var2 != null) {
@@ -2798,7 +2798,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "fs_unavailable");
                 if (null != var2) {
-                  ej.field_o = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  EliminatePlayerChange.field_o = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "fs_unavailable_try_signed_applet");
                 if (null != var2) {
@@ -3178,21 +3178,21 @@ final class StickyEvent extends SpecialEvent {
           if (param0 != -67) {
             StickyEvent.d((byte) 53);
           }
-          if (-1 == dw.field_f) {
+          if (-1 == CartoonExplosionAnimation.field_f) {
             if (!CreatureEvent.pollIncomingBytes(1, 0)) {
               return false;
             }
-            dw.field_f = BrickPatternOperator.field_m.readUnsignedByte(16711935);
+            CartoonExplosionAnimation.field_f = BrickPatternOperator.field_m.readUnsignedByte(16711935);
             BrickPatternOperator.field_m.position = 0;
           }
-          if (dw.field_f == -2) {
+          if (CartoonExplosionAnimation.field_f == -2) {
             if (!CreatureEvent.pollIncomingBytes(2, param0 + 67)) {
               return false;
             }
-            dw.field_f = BrickPatternOperator.field_m.readUnsignedShort((byte) 84);
+            CartoonExplosionAnimation.field_f = BrickPatternOperator.field_m.readUnsignedShort((byte) 84);
             BrickPatternOperator.field_m.position = 0;
           }
-          stackIn_20_0 = CreatureEvent.pollIncomingBytes(dw.field_f, 0);
+          stackIn_20_0 = CreatureEvent.pollIncomingBytes(CartoonExplosionAnimation.field_f, 0);
           return stackIn_20_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

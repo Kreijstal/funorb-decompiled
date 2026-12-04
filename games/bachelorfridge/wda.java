@@ -63,13 +63,13 @@ final class wda {
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               ml.a(var14, 2064384);
               if (var6_intLifetime1 == 0) {
-                var3.field_h = al.field_a;
+                var3.field_h = CreaturePartAnimationReference.field_a;
                 var3.field_f = gk.field_b;
                 var3.field_l = TextureEllipse.field_k;
                 var3.field_j = kka.field_g;
-                im.a(var6_intLifetime1, kka.field_g, al.field_a, false, TextureEllipse.field_k, gk.field_b);
+                im.a(var6_intLifetime1, kka.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, gk.field_b);
               } else {
-                im.a(var6_intLifetime1, kka.field_g, al.field_a, false, TextureEllipse.field_k, gk.field_b);
+                im.a(var6_intLifetime1, kka.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, gk.field_b);
               }
             }
             it.a(8766, var5);

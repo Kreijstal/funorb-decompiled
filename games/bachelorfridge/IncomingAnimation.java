@@ -46,23 +46,23 @@ final class IncomingAnimation extends EventAnimation {
           this.field_D = StripedProgressWidget.field_F.toRgbSprite();
           var3_int = this.screen.field_h.width;
           var4 = this.screen.field_h.height;
-          var5 = DiveBomberAnimation.a(4, m.field_a, -2147483648);
+          var5 = DiveBomberAnimation.nextIntBelowBound(4, m.field_a, -2147483648);
           if (var5 != 0) {
             if (var5 != 1) {
               if (var5 == 2) {
                 this.field_B = var3_int + 3;
-                this.field_C = -3 + DiveBomberAnimation.a(6 + var4 - 2, m.field_a, -2147483648) + 1;
+                this.field_C = -3 + DiveBomberAnimation.nextIntBelowBound(6 + var4 - 2, m.field_a, -2147483648) + 1;
               } else {
-                this.field_B = DiveBomberAnimation.a(4 + var3_int, m.field_a, -2147483648) - 3 + 1;
+                this.field_B = DiveBomberAnimation.nextIntBelowBound(4 + var3_int, m.field_a, -2147483648) - 3 + 1;
                 this.field_C = -3;
               }
             } else {
-              this.field_B = DiveBomberAnimation.a(5 + var3_int, m.field_a, -2147483648) - 2;
+              this.field_B = DiveBomberAnimation.nextIntBelowBound(5 + var3_int, m.field_a, -2147483648) - 2;
               this.field_C = 3 + var4;
             }
           } else {
             this.field_B = -3;
-            this.field_C = DiveBomberAnimation.a(-1 + var4 + 6, m.field_a, -2147483648) - 3;
+            this.field_C = DiveBomberAnimation.nextIntBelowBound(-1 + var4 + 6, m.field_a, -2147483648) - 3;
           }
           this.field_y = this.field_m;
           return;
@@ -204,7 +204,7 @@ final class IncomingAnimation extends EventAnimation {
                 if (var12 != 0) {
                   var13 = new ColoredTilePulseEffect(this.screen, var10, var11, var7);
                 } else {
-                  var13 = new dw(this.screen, var10, var11);
+                  var13 = new CartoonExplosionAnimation(this.screen, var10, var11);
                 }
                 ((TileEffect) (var13)).attachTileEffect(0);
                 this.a(var10, var11, var6, 0);

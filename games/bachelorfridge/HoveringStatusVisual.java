@@ -86,14 +86,14 @@ final class HoveringStatusVisual extends CreatureStatusVisual {
           if (param1 == 6) {
             var2 = 2;
           }
-          ol.a(pja.field_a[param1][6 + DiveBomberAnimation.a(var2, m.field_a, -2147483648)], true);
+          ol.playSoundEffect(pja.field_a[param1][6 + DiveBomberAnimation.nextIntBelowBound(var2, m.field_a, -2147483648)], true);
           return;
         }
         HoveringStatusVisual.a(88, 16);
         if (param1 == 6) {
           var2 = 2;
         }
-        ol.a(pja.field_a[param1][6 + DiveBomberAnimation.a(var2, m.field_a, -2147483648)], true);
+        ol.playSoundEffect(pja.field_a[param1][6 + DiveBomberAnimation.nextIntBelowBound(var2, m.field_a, -2147483648)], true);
     }
 
     public HoveringStatusVisual() {

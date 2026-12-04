@@ -169,8 +169,8 @@ final class pna extends UiComponent {
           cla.field_a = param6;
           qha.field_c = param13;
           rha.field_e = param0;
-          dw.field_g = param5;
-          bma.field_u = param1;
+          CartoonExplosionAnimation.field_g = param5;
+          BattleSpriteParticle.field_u = param1;
           ScavengerSpecial.field_s = param10;
           md.field_p = param11;
           BattleParticle.field_f = param4;
@@ -209,7 +209,7 @@ final class pna extends UiComponent {
           mc.field_g = new UiComponent(0L, iw.field_a, pja.field_f.toUpperCase());
           BoardTile.field_f = new UiComponent(0L, p.field_o, vl.field_b.toUpperCase());
           nea.field_yb = new UiComponent(0L, SlowAllAnimation.field_v);
-          fl.field_m = new UiComponent(0L, iia.field_m, MoveDefinition.field_e);
+          MartyrDefeatAnimation.field_m = new UiComponent(0L, iia.field_m, MoveDefinition.field_e);
           nd.field_i = new UiComponent(0L, DisableAnimation.field_z, iia.field_n);
           ScavengerSpecial.field_q = new UiComponent(0L, DisableAnimation.field_z, DreamsAnimation.field_z);
           SplitSpecial.field_p = new UiComponent(0L, DisableAnimation.field_z, oda.field_a);
@@ -235,7 +235,7 @@ final class pna extends UiComponent {
           FullHealSpecial.field_r = new UiComponent(0L, (UiComponent) null);
           FullHealSpecial.field_r.addChildComponent(-1, BoardTile.field_f);
           FullHealSpecial.field_r.addChildComponent(-1, nea.field_yb);
-          nea.field_yb.addChildComponent(-1, fl.field_m);
+          nea.field_yb.addChildComponent(-1, MartyrDefeatAnimation.field_m);
           nea.field_yb.addChildComponent(-1, nd.field_i);
           nea.field_yb.addChildComponent(-1, ScavengerSpecial.field_q);
           if (IntrusiveDeque.field_c) {
@@ -293,22 +293,22 @@ final class pna extends UiComponent {
             }
           }
           LinkWidgetRenderer.field_b[2] = new UiComponent(0L, AchievementsMenu.field_n, SauceOfFlameSpecial.field_q);
-          gd.field_n[2] = new gna[]{new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j), new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[0], fl.field_l), new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[1], vj.field_l)};
-          if (bma.field_u > 1) {
+          gd.field_n[2] = new gna[]{new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j), new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[0], MartyrDefeatAnimation.field_l), new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, EffectBatch.field_k[1], vj.field_l)};
+          if (BattleSpriteParticle.field_u > 1) {
             LinkWidgetRenderer.field_b[3] = new UiComponent(0L, AchievementsMenu.field_n, MassPoisonAnimation.field_w);
-            array$1 = new gna[1 + bma.field_u];
+            array$1 = new gna[1 + BattleSpriteParticle.field_u];
             gd.field_n[3] = array$1;
             gd.field_n[3][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
-            for (var17_intLifetime2 = 0; var17_intLifetime2 < bma.field_u; var17_intLifetime2++) {
+            for (var17_intLifetime2 = 0; var17_intLifetime2 < BattleSpriteParticle.field_u; var17_intLifetime2++) {
               gd.field_n[3][var17_intLifetime2 + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, BattleParticle.field_f[var17_intLifetime2]);
             }
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param3; var17_intLifetime3++) {
             LinkWidgetRenderer.field_b[4 + var17_intLifetime3] = new UiComponent(0L, AchievementsMenu.field_n, kka.field_k[var17_intLifetime3]);
-            array$2 = new gna[1 + MissileLaunchTileReveal.bitwiseAnd(255, (int) dw.field_g[var17_intLifetime3])];
+            array$2 = new gna[1 + MissileLaunchTileReveal.bitwiseAnd(255, (int) CartoonExplosionAnimation.field_g[var17_intLifetime3])];
             gd.field_n[var17_intLifetime3 + 4] = array$2;
             gd.field_n[4 + var17_intLifetime3][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
-            for (var18 = 0; var18 < (dw.field_g[var17_intLifetime3] & 255); var18++) {
+            for (var18 = 0; var18 < (CartoonExplosionAnimation.field_g[var17_intLifetime3] & 255); var18++) {
               if (rha.field_e == null) {
                 var19_ref = null;
               } else {
@@ -357,7 +357,7 @@ final class pna extends UiComponent {
           for (var18Lifetime2 = 0; var18Lifetime2 < 4 + param3; var18Lifetime2++) {
             if ((var18Lifetime2 != 1 ||
               !(qha.field_c.length < 2)) && (var18Lifetime2 != 3 ||
-              !(bma.field_u <= 1))) {
+              !(BattleSpriteParticle.field_u <= 1))) {
               ArchiveNetworkClient.field_i.addChildComponent(-1, LinkWidgetRenderer.field_b[var18Lifetime2]);
               for (var19 = 0; gd.field_n[var18Lifetime2].length > var19; var19++) {
                 if (null != gd.field_n[var18Lifetime2][var19]) {

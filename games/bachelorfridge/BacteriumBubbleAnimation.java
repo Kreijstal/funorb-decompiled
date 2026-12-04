@@ -46,9 +46,9 @@ final class BacteriumBubbleAnimation extends BacteriumAnimation {
         }
         if (40 >= this.field_g &&
           0 == this.field_g % 8) {
-          this.field_m[this.field_j][0] = DiveBomberAnimation.a(15, m.field_a, -2147483648);
-          this.field_m[this.field_j][1] = DiveBomberAnimation.a(15, m.field_a, -2147483648);
-          this.field_m[this.field_j][2] = DiveBomberAnimation.a(10, m.field_a, -2147483648) + 20;
+          this.field_m[this.field_j][0] = DiveBomberAnimation.nextIntBelowBound(15, m.field_a, -2147483648);
+          this.field_m[this.field_j][1] = DiveBomberAnimation.nextIntBelowBound(15, m.field_a, -2147483648);
+          this.field_m[this.field_j][2] = DiveBomberAnimation.nextIntBelowBound(10, m.field_a, -2147483648) + 20;
           this.field_m[this.field_j][3] = 2;
           this.field_j = this.field_j + 1;
         }

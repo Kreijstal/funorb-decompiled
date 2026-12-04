@@ -264,7 +264,7 @@ final class DamageEffect extends EventEffect {
               } else {
                 ColorRowCache.field_a = mba.field_b;
                 ri.field_a = var9Lifetime1;
-                dw.field_f = -1;
+                CartoonExplosionAnimation.field_f = -1;
               }
             }
           }

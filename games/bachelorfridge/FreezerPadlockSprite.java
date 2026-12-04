@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gg {
+final class FreezerPadlockSprite {
     static Sprite field_a;
 
     public static void releaseStatics(byte param0) {
@@ -11,7 +11,7 @@ final class gg {
         }
     }
 
-    final static int a(boolean param0, int param1, String param2) {
+    final static int measureMenuTextWidth(boolean param0, int param1, String param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_5_0 = 0;

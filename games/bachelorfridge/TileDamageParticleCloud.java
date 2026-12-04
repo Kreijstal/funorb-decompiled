@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class uaa extends TileEffect {
+final class TileDamageParticleCloud extends TileEffect {
     private BattleCreature field_j;
     static LoginCredentials field_f;
     static UiComponent field_i;
@@ -11,36 +11,36 @@ final class uaa extends TileEffect {
     private DamageTileEffect field_g;
 
     final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
-        bma var4_ref = null;
+        BattleSpriteParticle var4_ref = null;
         int var5 = 0;
         int var6 = 0;
         Object var4 = null;
         int var7 = BachelorFridge.field_y;
-        bma var4_refLifetime1;
+        BattleSpriteParticle var4_refLifetime1;
         int var5Lifetime1;
         int var6Lifetime1;
         if (!param1) {
-          uaa.d((byte) -65);
+          TileDamageParticleCloud.d((byte) -65);
         } else {
-          var4_ref = (bma) (this.field_h.beginForward((byte) 90));
+          var4_ref = (BattleSpriteParticle) (this.field_h.beginForward((byte) 90));
           while (var4_ref != null) {
             var5 = (var4_ref.field_i >> 4) + param2;
             var6 = -(var4_ref.field_h >> 4) + (param0 + (var4_ref.field_q >> 5));
             TextLineMetrics.field_b[var4_ref.field_v].draw(var5, var6);
-            var4_ref = (bma) (this.field_h.nextForward(0));
+            var4_ref = (BattleSpriteParticle) (this.field_h.nextForward(0));
           }
           return;
         }
-        var4_refLifetime1 = (bma) (this.field_h.beginForward((byte) 90));
+        var4_refLifetime1 = (BattleSpriteParticle) (this.field_h.beginForward((byte) 90));
         while (var4_refLifetime1 != null) {
           var5Lifetime1 = (var4_refLifetime1.field_i >> 4) + param2;
           var6Lifetime1 = -(var4_refLifetime1.field_h >> 4) + (param0 + (var4_refLifetime1.field_q >> 5));
           TextLineMetrics.field_b[var4_refLifetime1.field_v].draw(var5Lifetime1, var6Lifetime1);
-          var4_refLifetime1 = (bma) (this.field_h.nextForward(0));
+          var4_refLifetime1 = (BattleSpriteParticle) (this.field_h.nextForward(0));
         }
     }
 
-    uaa(BattleScreen param0, DamageTileEffect param1, BattleCreature param2) {
+    TileDamageParticleCloud(BattleScreen param0, DamageTileEffect param1, BattleCreature param2) {
         super(param0, param1.field_i, param1.field_l);
         int var4_int = 0;
         RuntimeException stackIn_7_0 = null;
@@ -57,7 +57,7 @@ final class uaa extends TileEffect {
           this.field_g = param1;
           this.field_j = param2;
           for (var4_int = 0; var4_int < 500; var4_int++) {
-            this.c(-22786);
+            this.emitDamageParticle(-22786);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -86,16 +86,16 @@ final class uaa extends TileEffect {
         }
     }
 
-    private final void c(int param0) {
-        int var2 = DiveBomberAnimation.a(1024, GasCloudAnimation.field_I, -2147483648);
-        int var3 = DiveBomberAnimation.a(1024, GasCloudAnimation.field_I, -2147483648);
+    private final void emitDamageParticle(int param0) {
+        int var2 = DiveBomberAnimation.nextIntBelowBound(1024, GasCloudAnimation.field_I, -2147483648);
+        int var3 = DiveBomberAnimation.nextIntBelowBound(1024, GasCloudAnimation.field_I, -2147483648);
         if (param0 != -22786) {
           return;
         }
         int var4 = var3 + var2;
         int var5 = var2 - var3;
-        int var6 = DiveBomberAnimation.a(1024, GasCloudAnimation.field_I, -2147483648);
-        bma var7 = new bma(var4, var6, var5, DiveBomberAnimation.a(TextLineMetrics.field_b.length, GasCloudAnimation.field_I, param0 - 2147460862), 50 + DiveBomberAnimation.a(50, GasCloudAnimation.field_I, param0 ^ 2147460862));
+        int var6 = DiveBomberAnimation.nextIntBelowBound(1024, GasCloudAnimation.field_I, -2147483648);
+        BattleSpriteParticle var7 = new BattleSpriteParticle(var4, var6, var5, DiveBomberAnimation.nextIntBelowBound(TextLineMetrics.field_b.length, GasCloudAnimation.field_I, param0 - 2147460862), 50 + DiveBomberAnimation.nextIntBelowBound(50, GasCloudAnimation.field_I, param0 ^ 2147460862));
         var7.field_p = -64 + (var7.field_i >> 4);
         var7.field_g = (var7.field_q >> 4) - 32;
         var7.field_k = var7.field_h >> 4;
@@ -108,7 +108,7 @@ final class uaa extends TileEffect {
           return "";
         }
         if (param0 >= -24) {
-          uaa.a(false);
+          TileDamageParticleCloud.a(false);
           return CreatureViewerTutorialLesson.field_l;
         }
         return CreatureViewerTutorialLesson.field_l;
@@ -129,35 +129,35 @@ final class uaa extends TileEffect {
     }
 
     final boolean advanceTileEffect(int param0) {
-        bma var2_ref = null;
+        BattleSpriteParticle var2_ref = null;
         Object var2 = null;
         int var3 = BachelorFridge.field_y;
-        bma var2_refLifetime1;
+        BattleSpriteParticle var2_refLifetime1;
         if (null != this.field_g) {
           this.field_g.apply(this.field_j, this.field_e.field_h, 12);
           if (param0 <= 21) {
             return true;
           }
-          var2_ref = (bma) (this.field_h.beginForward((byte) 90));
+          var2_ref = (BattleSpriteParticle) (this.field_h.beginForward((byte) 90));
           while (var2_ref != null) {
             var2_ref.update(true);
             if (!(var2_ref.field_h >= 0)) {
               var2_ref.unlink(false);
             }
-            var2_ref = (bma) (this.field_h.nextForward(0));
+            var2_ref = (BattleSpriteParticle) (this.field_h.nextForward(0));
           }
           return this.field_h.isEmpty(12917);
         }
         if (param0 <= 21) {
           return true;
         }
-        var2_refLifetime1 = (bma) (this.field_h.beginForward((byte) 90));
+        var2_refLifetime1 = (BattleSpriteParticle) (this.field_h.beginForward((byte) 90));
         while (var2_refLifetime1 != null) {
           var2_refLifetime1.update(true);
           if (!(var2_refLifetime1.field_h >= 0)) {
             var2_refLifetime1.unlink(false);
           }
-          var2_refLifetime1 = (bma) (this.field_h.nextForward(0));
+          var2_refLifetime1 = (BattleSpriteParticle) (this.field_h.nextForward(0));
         }
         return this.field_h.isEmpty(12917);
     }
@@ -169,7 +169,7 @@ final class uaa extends TileEffect {
         var4.field_N = 1;
         var4.field_eb = bga.field_j;
         if (param0) {
-          uaa.d((byte) -72);
+          TileDamageParticleCloud.d((byte) -72);
         }
         BacteriumBubbleAnimation.field_p.field_Y = 1;
         IntrusiveNode.field_a = new UiComponent("checkout", BacteriumBubbleAnimation.field_p, 444, 324, 167, 38, "");

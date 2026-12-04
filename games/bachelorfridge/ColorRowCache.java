@@ -253,7 +253,7 @@ final class ColorRowCache {
         }
         int var2 = -67 / ((param0 + 35) / 46);
         for (var3 = 0; var3 < this.field_i; var3++) {
-          this.field_e[var3] = fa.field_g;
+          this.field_e[var3] = CreatureHitFlashAnimation.field_g;
         }
         return this.field_c;
     }
@@ -273,7 +273,7 @@ final class ColorRowCache {
         if (this.field_h == this.field_i) {
           stackIn_18_1 = (this.field_e[param0] == null);
           this.field_b = stackIn_18_1;
-          this.field_e[param0] = fa.field_g;
+          this.field_e[param0] = CreatureHitFlashAnimation.field_g;
           return this.field_c[param0];
         }
         if (this.field_i == 1) {

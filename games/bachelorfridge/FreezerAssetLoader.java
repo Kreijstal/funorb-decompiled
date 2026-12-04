@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ena extends pu {
+final class FreezerAssetLoader extends pu {
     static byte[][] field_p;
     static IndexedSprite field_l;
     static GameClock field_m;
@@ -18,7 +18,7 @@ final class ena extends pu {
         field_m = null;
     }
 
-    final static void a(byte param0, ResourceArchive param1) {
+    final static void loadFreezerAssets(byte param0, ResourceArchive param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = BachelorFridge.field_y;
@@ -33,12 +33,12 @@ final class ena extends pu {
         SpriteTileOperator.field_r = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "ice_tray_lower");
         BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "freezer_open");
         PerlinNoiseOperator.field_y = pi.loadColorSpriteFramesByName(param1, param0 ^ 8871, "basic", "food_icons");
-        ca.field_c = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "food_icons_mouldy");
+        MouldyFoodIconState.field_c = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "food_icons_mouldy");
         a.field_n = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "food_icons_eaten");
-        gr.field_a = new Sprite[PerlinNoiseOperator.field_y.length];
-        for (var2_int = 0; var2_int < gr.field_a.length; var2_int++) {
-          gr.field_a[var2_int] = new Sprite(39, 39);
-          gr.field_a[var2_int].bindAsRenderTarget();
+        HighlightedFoodIcons.field_a = new Sprite[PerlinNoiseOperator.field_y.length];
+        for (var2_int = 0; var2_int < HighlightedFoodIcons.field_a.length; var2_int++) {
+          HighlightedFoodIcons.field_a[var2_int] = new Sprite(39, 39);
+          HighlightedFoodIcons.field_a[var2_int].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 39, 39, 16700762);
           nk.a((ArgbSprite) (PerlinNoiseOperator.field_y[var2_int])).drawDownscaledAreaAveraged(0, 0, 39, 39);
         }
@@ -132,7 +132,7 @@ final class ena extends pu {
           WelcomeTutorialLesson.field_n = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "tutorial_highlight_list");
           GreenTileParticleEffect.field_i = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "tutorial_highlight_mag");
           var2 = null;
-          gg.field_a = FullHealEvent.loadFirstColorSpriteByName("padlock_freezer", param1, "basic", (byte) -58);
+          FreezerPadlockSprite.field_a = FullHealEvent.loadFirstColorSpriteByName("padlock_freezer", param1, "basic", (byte) -58);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ena.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

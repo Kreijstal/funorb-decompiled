@@ -45,7 +45,7 @@ final class BrickPatternOperator extends TextureOperator {
         for (var5 = 0; this.field_v > var5; var5++) {
           if (var5 > 0) {
             var6 = this.field_l;
-            var7 = (DiveBomberAnimation.a(4096, var11, -2147483648) - 2048) * this.field_o >> 12;
+            var7 = (DiveBomberAnimation.nextIntBelowBound(4096, var11, -2147483648) - 2048) * this.field_o >> 12;
             var6 = var6 + (var4 * var7 >> 12);
             this.field_u[var5] = this.field_u[-1 + var5] + var6;
           }
@@ -53,11 +53,11 @@ final class BrickPatternOperator extends TextureOperator {
           for (var6Lifetime1 = 0; this.field_x > var6Lifetime1; var6Lifetime1++) {
             if (var6Lifetime1 > 0) {
               var7Lifetime1 = this.field_q;
-              var8 = (DiveBomberAnimation.a(4096, var11, -2147483648) - 2048) * this.field_k >> 12;
+              var8 = (DiveBomberAnimation.nextIntBelowBound(4096, var11, -2147483648) - 2048) * this.field_k >> 12;
               var7Lifetime1 = var7Lifetime1 + (var3 * var8 >> 12);
               this.field_r[var5][var6Lifetime1] = var7Lifetime1 + this.field_r[var5][var6Lifetime1 - 1];
             }
-            this.field_p[var5][var6Lifetime1] = this.field_s <= 0 ? 4096 : -DiveBomberAnimation.a(this.field_s, var10, -2147483648) + 4096;
+            this.field_p[var5][var6Lifetime1] = this.field_s <= 0 ? 4096 : -DiveBomberAnimation.nextIntBelowBound(this.field_s, var10, -2147483648) + 4096;
           }
           this.field_r[var5][this.field_x] = 4096;
         }
@@ -187,11 +187,11 @@ final class BrickPatternOperator extends TextureOperator {
             return stackIn_2_0;
           }
           var2_int = param0.readUnsignedShort((byte) 64);
-          if (3 == ((BasicMoveDefinition) (al.a(103, var2_int))).field_p) {
+          if (3 == ((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(103, var2_int))).field_p) {
             stackIn_6_0 = MonochromeFillOperator.a(param0, 4096, var2_int);
             return (BattleUpdate) ((Object) stackIn_6_0);
           }
-          if (((BasicMoveDefinition) (al.a(118, var2_int))).field_p == 2) {
+          if (((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(118, var2_int))).field_p == 2) {
             stackIn_10_0 = SuperSpeedAllSpecial.a(param0, var2_int, (byte) -116);
             return (BattleUpdate) ((Object) stackIn_10_0);
           }

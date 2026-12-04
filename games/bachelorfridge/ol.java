@@ -69,20 +69,20 @@ final class ol extends pu {
         }
     }
 
-    final static cq a(PcmSample param0, boolean param1) {
+    final static ActiveSoundEffect playSoundEffect(PcmSample param0, boolean param1) {
         RuntimeException var2 = null;
-        cq stackIn_2_0 = null;
-        cq stackIn_4_0 = null;
+        ActiveSoundEffect stackIn_2_0 = null;
+        ActiveSoundEffect stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1) {
-            stackIn_4_0 = tw.a(PcmSampleStream.createForPlaybackRate(param0, 100, 96), (byte) -36);
+            stackIn_4_0 = tw.registerSoundEffectStream(PcmSampleStream.createForPlaybackRate(param0, 100, 96), (byte) -36);
             return stackIn_4_0;
           }
-          stackIn_2_0 = (cq) null;
+          stackIn_2_0 = (ActiveSoundEffect) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

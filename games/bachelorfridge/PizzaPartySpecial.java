@@ -64,7 +64,7 @@ final class PizzaPartySpecial extends SpecialOrder {
                   if (0 == var14.terrain &&
                     var14.occupant == null &&
                     6 > var4.field_u &&
-                    DiveBomberAnimation.a(10, param0.field_w, -2147483648) <= 3) {
+                    DiveBomberAnimation.nextIntBelowBound(10, param0.field_w, -2147483648) <= 3) {
                     fieldTemp$0 = var4.field_u;
                     var4.field_u = var4.field_u + 1;
                     var4.field_s[fieldTemp$0] = new IntPoint(var12, var13);
@@ -74,7 +74,7 @@ final class PizzaPartySpecial extends SpecialOrder {
             }
           }
           if (var4.field_u > 0) {
-            var4.field_r = DiveBomberAnimation.a(var4.field_u, param0.field_w, -2147483648);
+            var4.field_r = DiveBomberAnimation.nextIntBelowBound(var4.field_u, param0.field_w, -2147483648);
           }
           stackIn_26_0 = var4;
           return (CreatureEvent) ((Object) stackIn_26_0);

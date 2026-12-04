@@ -35,7 +35,7 @@ final class BananarangAnimation extends EventAnimation {
         RageSpecial.field_p = null;
         ColorizeOperator.field_k = null;
         NoEffectSpecialEvent.field_q = null;
-        gg.field_a = null;
+        FreezerPadlockSprite.field_a = null;
         AxisScrollbar.field_xb = null;
         ArenaCombatTutorialLesson.field_l = null;
         PerlinNoiseOperator.field_y = null;
@@ -46,7 +46,7 @@ final class BananarangAnimation extends EventAnimation {
         ZombiesEvent.field_q = null;
         if (param0 == 17035) {
           pja.field_b = null;
-          ca.field_c = null;
+          MouldyFoodIconState.field_c = null;
           OneAnimation.field_E = null;
           WelcomeTutorialLesson.field_n = null;
           kaa.field_l = null;
@@ -79,7 +79,7 @@ final class BananarangAnimation extends EventAnimation {
         IntrusiveDeque var2 = (IntrusiveDeque) null;
         BananarangAnimation.a((IntrusiveDeque) null, true, -4, -1, -110, -21);
         pja.field_b = null;
-        ca.field_c = null;
+        MouldyFoodIconState.field_c = null;
         OneAnimation.field_E = null;
         WelcomeTutorialLesson.field_n = null;
         kaa.field_l = null;

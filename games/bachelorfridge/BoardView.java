@@ -171,7 +171,7 @@ final class BoardView {
         int var16Lifetime1;
         var19 = BachelorFridge.field_y;
         param3--;
-        var30 = haa.b(1, param2, param0);
+        var30 = BoardTileDropAnimation.buildMoveAreaMask(1, param2, param0);
         var10 = 17;
         var11 = 17;
         var12 = var10 - 1 >> 1;
@@ -273,7 +273,7 @@ final class BoardView {
           if (param3 instanceof AttackOrder) {
             var6 = (AttackOrder) (param3);
             var7 = this.field_i.field_G[var6.creature.field_f].field_s;
-            al.a(param0 - 60, var6.moveId);
+            CreaturePartAnimationReference.findMoveDefinitionById(param0 - 60, var6.moveId);
             var21 = new IntPoint(this.getTileScreenPosition(var7.tileY, (byte) -96, var7.tileX));
             if (!param2) {
               return;
@@ -292,7 +292,7 @@ final class BoardView {
                 }
               }
             }
-            var29 = haa.b(param0 ^ -63, var7.getAttackShape(125, var6.moveId), var6.field_j);
+            var29 = BoardTileDropAnimation.buildMoveAreaMask(param0 ^ -63, var7.getAttackShape(125, var6.moveId), var6.field_j);
             var10Lifetime1 = 17;
             var11Lifetime1 = 17;
             var12Lifetime1 = -1 + var10Lifetime1 >> 1;
@@ -2059,7 +2059,7 @@ final class BoardView {
           var6 = this.getTileScreenPosition(var41.tileY, (byte) -117, var41.tileX);
           var9Lifetime2 = var41.field_m[this.field_i.field_db];
           var10Lifetime1 = var41.field_o.field_g.field_b[var9Lifetime2];
-          var11 = (BasicMoveDefinition) (al.a(-83, var10Lifetime1));
+          var11 = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-83, var10Lifetime1));
           var12Lifetime1 = var41.getMoveMaxRange(87, var10Lifetime1);
           var13Lifetime1 = var11.field_w;
           var14 = 0;
@@ -2570,8 +2570,8 @@ final class BoardView {
         if (param0 != -1907) {
           return;
         }
-        this.field_b = this.field_b + (-(param1 >> 1) + DiveBomberAnimation.a(param1, m.field_a, -2147483648));
-        this.field_B = this.field_B + (-(param1 >> 1) + DiveBomberAnimation.a(param1, m.field_a, -2147483648));
+        this.field_b = this.field_b + (-(param1 >> 1) + DiveBomberAnimation.nextIntBelowBound(param1, m.field_a, -2147483648));
+        this.field_B = this.field_B + (-(param1 >> 1) + DiveBomberAnimation.nextIntBelowBound(param1, m.field_a, -2147483648));
     }
 
     BoardView(BattleScreen param0) {
@@ -2618,31 +2618,31 @@ final class BoardView {
           this.rebuildCreatureDrawOrder(-22048);
           this.field_G = new int[4][3];
           for (var2_intLifetime2 = 0; var2_intLifetime2 < 4; var2_intLifetime2++) {
-            var3 = DiveBomberAnimation.a(9, this.field_i.field_h.field_w, -2147483648);
+            var3 = DiveBomberAnimation.nextIntBelowBound(9, this.field_i.field_h.field_w, -2147483648);
             var4 = 0;
             var5 = 0;
             if (var2_intLifetime2 != 0) {
               if (var2_intLifetime2 == 1) {
                 var4 = this.field_a + 3;
-                var5 = DiveBomberAnimation.a(this.field_z, this.field_i.field_h.field_w, -2147483648);
+                var5 = DiveBomberAnimation.nextIntBelowBound(this.field_z, this.field_i.field_h.field_w, -2147483648);
               } else {
                 if (2 != var2_intLifetime2) {
                   if (var2_intLifetime2 == 3) {
-                    var4 = DiveBomberAnimation.a(this.field_a, this.field_i.field_h.field_w, -2147483648);
+                    var4 = DiveBomberAnimation.nextIntBelowBound(this.field_a, this.field_i.field_h.field_w, -2147483648);
                     var5 = this.field_z + 3;
                   }
                 } else {
-                  var4 = DiveBomberAnimation.a(this.field_a, this.field_i.field_h.field_w, -2147483648);
+                  var4 = DiveBomberAnimation.nextIntBelowBound(this.field_a, this.field_i.field_h.field_w, -2147483648);
                   var5 = -3;
                 }
               }
             } else {
-              var5 = DiveBomberAnimation.a(this.field_z, this.field_i.field_h.field_w, -2147483648);
+              var5 = DiveBomberAnimation.nextIntBelowBound(this.field_z, this.field_i.field_h.field_w, -2147483648);
               var4 = -3;
             }
             this.field_G[var2_intLifetime2] = new int[]{var3, var4, var5};
           }
-          this.field_v = a.a(12889, 64, 16763049, 46335);
+          this.field_v = a.interpolateRgbGradient(12889, 64, 16763049, 46335);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

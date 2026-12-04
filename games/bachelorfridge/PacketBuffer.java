@@ -552,13 +552,13 @@ class PacketBuffer extends IntrusiveNode {
         uha var6 = null;
         uha var7 = null;
         BitPacketBuffer var4 = null;
-        if (param0 != hja.field_i) {
-          var6 = (uha) (FridgeScreen.field_g.a((long)hja.field_i, (byte) -87));
+        if (param0 != BoardTileType.field_i) {
+          var6 = (uha) (FridgeScreen.field_g.a((long)BoardTileType.field_i, (byte) -87));
           var7 = var6;
           if (var7 != null) {
             var7.field_Cb = null;
           }
-          hja.field_i = param0;
+          BoardTileType.field_i = param0;
           var4 = StandardContentDialog.field_fb;
           var4.writeCipheredByte(param1, (byte) 113);
           var4.writeByte(3, 0);

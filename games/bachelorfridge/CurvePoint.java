@@ -150,7 +150,7 @@ final class CurvePoint {
               var5.unlink(false);
             } else {
               var5.field_l = var5.field_l + var5.field_o;
-              DiveBomberAnimation.a(50, param2, -2147483648);
+              DiveBomberAnimation.nextIntBelowBound(50, param2, -2147483648);
             }
             var5 = (rea) (param0.nextForward(0));
           }

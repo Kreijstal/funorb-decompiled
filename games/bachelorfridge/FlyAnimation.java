@@ -13,7 +13,7 @@ final class FlyAnimation extends EventAnimation {
     private int field_w;
     private boolean field_A;
     private int field_x;
-    private cq field_y;
+    private ActiveSoundEffect field_y;
     private int field_B;
 
     private final void e(byte param0) {
@@ -39,7 +39,7 @@ final class FlyAnimation extends EventAnimation {
         if (null == this.field_y) {
           var5 = PcmSampleStream.createWithVolume(rt.field_a[20], 256, 192);
           var5.setLoopCount(-1);
-          this.field_y = tw.a(var5, (byte) -36);
+          this.field_y = tw.registerSoundEffectStream(var5, (byte) -36);
         }
         int fieldTemp$0 = this.field_F + 1;
         this.field_F = this.field_F + 1;

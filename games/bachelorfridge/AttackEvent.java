@@ -114,7 +114,7 @@ class AttackEvent extends CreatureEvent {
             stackIn_2_0 = (AnimationNode) null;
             return stackIn_2_0;
           }
-          if (4 != ((BasicMoveDefinition) (al.a(-121, this.moveId))).field_p) {
+          if (4 != ((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-121, this.moveId))).field_p) {
             stackIn_7_0 = new CreatureAttackAnimation(param1, this);
             return (AnimationNode) ((Object) stackIn_7_0);
           }
@@ -227,7 +227,7 @@ class AttackEvent extends CreatureEvent {
                   this.moveId != 68) &&
                   (this.moveId != 69 &&
                   this.moveId != 70)) {
-                  var6 = ((BasicMoveDefinition) (al.a(-67, this.moveId))).field_s;
+                  var6 = ((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-67, this.moveId))).field_s;
                   if (this.field_p == 31) {
                     var6 = 0;
                   }

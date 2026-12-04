@@ -29,8 +29,8 @@ final class it {
         if (param0 >= -13) {
           discarded$0 = this.c(95);
         }
-        this.field_k = DiveBomberAnimation.a(100, m.field_a, -2147483648);
-        this.field_q = DiveBomberAnimation.a(100, m.field_a, -2147483648);
+        this.field_k = DiveBomberAnimation.nextIntBelowBound(100, m.field_a, -2147483648);
+        this.field_q = DiveBomberAnimation.nextIntBelowBound(100, m.field_a, -2147483648);
     }
 
     public static void releaseStatics(int param0) {
@@ -53,7 +53,7 @@ final class it {
         nk.a(WhiteNoiseOperator.field_k, param1 + 16 + this.field_p, 4 + this.field_j, 48, 28);
         if (this.field_a) {
           if (this.field_b == 0) {
-            ca.field_c[this.field_e].draw(16 + this.field_p + param1, -22 + this.field_j);
+            MouldyFoodIconState.field_c[this.field_e].draw(16 + this.field_p + param1, -22 + this.field_j);
           } else {
             PerlinNoiseOperator.field_y[this.field_e].draw(param1 + (16 + this.field_p), -22 + this.field_j);
             if (256 - (this.field_b >> 2) > 0) {

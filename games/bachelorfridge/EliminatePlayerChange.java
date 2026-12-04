@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ej extends BoardChange {
+final class EliminatePlayerChange extends BoardChange {
     private int field_m;
     static String field_n;
     static String field_o;
     static int field_p;
 
-    ej(int param0) {
+    EliminatePlayerChange(int param0) {
         this.field_m = param0;
         this.field_j = 7;
     }
@@ -55,7 +55,7 @@ final class ej extends BoardChange {
         }
     }
 
-    final static void a(int param0, int param1, String param2, boolean param3, int param4, int param5) {
+    final static void drawCenteredBattleLabel(int param0, int param1, String param2, boolean param3, int param4, int param5) {
         try {
           param0 = param0 - (AlphaWidgetContainer.field_C.stringWidth(param2) >> 1);
           gb.a(param0, param4, param1, 0, param3, param2);
@@ -65,7 +65,7 @@ final class ej extends BoardChange {
         }
     }
 
-    ej(PacketBuffer param0) {
+    EliminatePlayerChange(PacketBuffer param0) {
         try {
           this.field_j = 7;
           this.field_m = param0.readUnsignedByte(16711935);
@@ -140,7 +140,7 @@ final class ej extends BoardChange {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 != -12) {
-            ej.releaseStatics(-110);
+            EliminatePlayerChange.releaseStatics(-110);
           }
           if (!param0.ensureIndexLoaded(0)) {
             stackIn_5_0 = (String) (param1);
@@ -191,7 +191,7 @@ final class ej extends BoardChange {
         var4 = BachelorFridge.field_y;
         try {
           if (param0 != -11163) {
-            ej.releaseStatics(49);
+            EliminatePlayerChange.releaseStatics(49);
           }
           var5 = MeshFacePriorityScratch.field_a;
           var1 = var5;

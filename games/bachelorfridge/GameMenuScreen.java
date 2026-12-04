@@ -994,7 +994,7 @@ class GameMenuScreen {
                 LevitateEvent.field_q >= ResourceArchive.field_b) {
                 break regionExit2;
               }
-              ol.a(AirstrikeSpecial.field_r[0], true);
+              ol.playSoundEffect(AirstrikeSpecial.field_r[0], true);
               LevitateEvent.field_q = 20 + ResourceArchive.field_b;
               if (var9 == 0) {
                 break regionExit2;
@@ -1015,10 +1015,10 @@ class GameMenuScreen {
               (decompiledFrameRemainder11) &&
               (decompiledFrameRemainder10)) {
               if (this.field_e.isHomeKey(-9907)) {
-                gka.a(-119, 0);
+                FlyCaptureAnimation.a(-119, 0);
               }
               if (this.field_e.isEndKey(param0 + 37)) {
-                gka.a(-52, 230);
+                FlyCaptureAnimation.a(-52, 230);
               }
               if (this.field_e.isPointerPressed(param0 ^ -38)) {
                 var6Lifetime1 = -89 + (this.getButtonLeft(param1, true) + this.getButtonRight(param1, 40)) + CreatureAttackAnimation.field_n >> 1;
@@ -1026,19 +1026,19 @@ class GameMenuScreen {
                 var8Lifetime1 = var7Lifetime1 * 230 / 89;
                 if (var8Lifetime1 > 0) {
                   if (230 > var8Lifetime1) {
-                    gka.a(81, var8Lifetime1);
+                    FlyCaptureAnimation.a(81, var8Lifetime1);
                     if (var9 != 0) {
-                      gka.a(param0 ^ -87, 230);
-                      gka.a(-97, 0);
+                      FlyCaptureAnimation.a(param0 ^ -87, 230);
+                      FlyCaptureAnimation.a(-97, 0);
                     }
                   } else {
-                    gka.a(param0 ^ -87, 230);
+                    FlyCaptureAnimation.a(param0 ^ -87, 230);
                     if (var9 != 0) {
-                      gka.a(-97, 0);
+                      FlyCaptureAnimation.a(-97, 0);
                     }
                   }
                 } else {
-                  gka.a(-97, 0);
+                  FlyCaptureAnimation.a(-97, 0);
                 }
               }
               if (this.field_e.isLeftKey(param0 ^ 88)) {
@@ -1940,7 +1940,7 @@ class GameMenuScreen {
             var13 = 16763392;
           }
         }
-        var20 = a.a(var12, 32, param2 + 16763049, var13);
+        var20 = a.interpolateRgbGradient(var12, 32, param2 + 16763049, var13);
         gna.a(true, var20, var5, var10, false, var9 + LinkTextWidget.field_D.field_u);
         if (20 == var4Lifetime1 ||
           var4Lifetime1 == 21) {

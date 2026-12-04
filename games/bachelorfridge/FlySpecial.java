@@ -37,7 +37,7 @@ final class FlySpecial extends SpecialOrder {
           if (param1 != 3) {
             field_p = (Sprite[]) null;
           }
-          var4.field_q = 2 * DiveBomberAnimation.a(4, param0.field_w, param1 ^ -2147483645) + 6;
+          var4.field_q = 2 * DiveBomberAnimation.nextIntBelowBound(4, param0.field_w, param1 ^ -2147483645) + 6;
           stackIn_3_0 = var4;
           return (CreatureEvent) ((Object) stackIn_3_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -136,7 +136,7 @@ final class FlySpecial extends SpecialOrder {
           qs.b(false);
           SpriteTileOperator.a(var16, -49);
           wv.a((byte) -73, var16);
-          fi.field_m = null;
+          AdvanceTimedTileStage.field_m = null;
           BuffVendorEvent.field_t = null;
           QuickChatParameterType.field_a = null;
           ResetAnimation.field_v = null;

@@ -17,7 +17,7 @@ final class ClearPendingPetAttackEffect extends EventEffect {
           param1.field_R = false;
           if (param2 != 12) {
             PcmSample var5 = (PcmSample) null;
-            ClearPendingPetAttackEffect.a(-10, (PcmSample) null, -60);
+            ClearPendingPetAttackEffect.playSoundEffectAtVolume(-10, (PcmSample) null, -60);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ic.C(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
@@ -48,9 +48,9 @@ final class ClearPendingPetAttackEffect extends EventEffect {
         ClearPendingPetAttackEffect.releaseStatics(true);
     }
 
-    final static cq a(int param0, PcmSample param1, int param2) {
+    final static ActiveSoundEffect playSoundEffectAtVolume(int param0, PcmSample param1, int param2) {
         RuntimeException var3 = null;
-        cq stackIn_3_0 = null;
+        ActiveSoundEffect stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -59,7 +59,7 @@ final class ClearPendingPetAttackEffect extends EventEffect {
           if (param2 != -31855) {
             field_i = (MenuSelectionState) null;
           }
-          stackIn_3_0 = tw.a(PcmSampleStream.createForPlaybackRate(param1, 100, param0), (byte) -36);
+          stackIn_3_0 = tw.registerSoundEffectStream(PcmSampleStream.createForPlaybackRate(param1, 100, param0), (byte) -36);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

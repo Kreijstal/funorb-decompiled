@@ -40,7 +40,7 @@ final class FullscreenNoticeType {
               BoundedRandomAccessFile.field_e[var2] = var2;
             }
             for (var2Lifetime1 = 0; var2Lifetime1 < -1 + var1_int; var2Lifetime1++) {
-              var3 = DiveBomberAnimation.a(var1_int - var2Lifetime1, m.field_a, -2147483648) + var2Lifetime1;
+              var3 = DiveBomberAnimation.nextIntBelowBound(var1_int - var2Lifetime1, m.field_a, -2147483648) + var2Lifetime1;
               if (~var3 != ~var2Lifetime1) {
                 var4 = BoundedRandomAccessFile.field_e[var2Lifetime1];
                 BoundedRandomAccessFile.field_e[var2Lifetime1] = BoundedRandomAccessFile.field_e[var3];

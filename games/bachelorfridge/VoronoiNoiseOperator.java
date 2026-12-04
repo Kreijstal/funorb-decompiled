@@ -48,7 +48,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
         this.field_k = new short[512];
         if (0 < this.field_m) {
           for (var3 = 0; var3 < 512; var3++) {
-            this.field_k[var3] = (short)DiveBomberAnimation.a(this.field_m, var5, -2147483648);
+            this.field_k[var3] = (short)DiveBomberAnimation.nextIntBelowBound(this.field_m, var5, -2147483648);
           }
         }
     }

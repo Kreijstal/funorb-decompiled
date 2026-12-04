@@ -148,7 +148,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         this.drawRankingColumnHeader(1, BananarangSpecial.field_q, 0);
         if (param0 == 9) {
           this.drawRankingColumnHeader(2, IntPoint.field_b, 0);
-          this.drawRankingColumnHeader(3, ej.field_n, param0 - 9);
+          this.drawRankingColumnHeader(3, EliminatePlayerChange.field_n, param0 - 9);
           this.drawRankingColumnHeader(4, FridgeStainPlacement.field_h, 0);
           this.drawRankingColumnHeader(5, LevitateSpecial.field_q, 0);
           for (var7 = 0; var7 < 10; var7++) {
@@ -189,7 +189,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         }
         this.field_k = (BitmapFont) null;
         this.drawRankingColumnHeader(2, IntPoint.field_b, 0);
-        this.drawRankingColumnHeader(3, ej.field_n, param0 - 9);
+        this.drawRankingColumnHeader(3, EliminatePlayerChange.field_n, param0 - 9);
         this.drawRankingColumnHeader(4, FridgeStainPlacement.field_h, 0);
         this.drawRankingColumnHeader(5, LevitateSpecial.field_q, 0);
         for (var7Lifetime1 = 0; var7Lifetime1 < 10; var7Lifetime1++) {

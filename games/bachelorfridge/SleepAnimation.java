@@ -36,7 +36,7 @@ final class SleepAnimation extends EventAnimation {
           return;
         }
         DamageEffect var3 = (DamageEffect) (this.field_x.effects.beginForward((byte) 90));
-        al.a(107, this.field_x.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(107, this.field_x.moveId);
         while (var3 != null) {
           var4 = var3.target.resolveCreatureView(-27449, this.screen);
           var4.playAnimation(param0 + 10648, 6);
@@ -92,7 +92,7 @@ final class SleepAnimation extends EventAnimation {
         RuntimeException decompiledCaughtException = null;
         var6 = BachelorFridge.field_y;
         try {
-          var2 = fi.getCookieValue("jagex-last-login-method", 61, param1);
+          var2 = AdvanceTimedTileStage.getCookieValue("jagex-last-login-method", 61, param1);
           if (param0 < 121) {
             SleepAnimation.releaseStatics(78);
           }
@@ -176,7 +176,7 @@ final class SleepAnimation extends EventAnimation {
         var0 = var15;
         while (var15 <= 10) {
             var1 = 8 * (var15 - 1);
-            field_z[var15] = gv.bitwiseXor(gv.bitwiseXor(gv.bitwiseXor(DisplayNameSelectionPanel.bitwiseAnd(field_v[5][var1 + 5], 16711680L), gv.bitwiseXor(DisplayNameSelectionPanel.bitwiseAnd(field_v[4][var1 + 4], 4278190080L), gv.bitwiseXor(DisplayNameSelectionPanel.bitwiseAnd(1095216660480L, field_v[3][var1 + 3]), gv.bitwiseXor(gv.bitwiseXor(DisplayNameSelectionPanel.bitwiseAnd(71776119061217280L, field_v[1][1 + var1]), DisplayNameSelectionPanel.bitwiseAnd(-72057594037927936L, field_v[0][var1])), DisplayNameSelectionPanel.bitwiseAnd(280375465082880L, field_v[2][2 + var1]))))), DisplayNameSelectionPanel.bitwiseAnd(65280L, field_v[6][var1 + 6])), DisplayNameSelectionPanel.bitwiseAnd(field_v[7][7 + var1], 255L));
+            field_z[var15] = DoughnutDropAnimation.bitwiseXor(DoughnutDropAnimation.bitwiseXor(DoughnutDropAnimation.bitwiseXor(DisplayNameSelectionPanel.bitwiseAnd(field_v[5][var1 + 5], 16711680L), DoughnutDropAnimation.bitwiseXor(DisplayNameSelectionPanel.bitwiseAnd(field_v[4][var1 + 4], 4278190080L), DoughnutDropAnimation.bitwiseXor(DisplayNameSelectionPanel.bitwiseAnd(1095216660480L, field_v[3][var1 + 3]), DoughnutDropAnimation.bitwiseXor(DoughnutDropAnimation.bitwiseXor(DisplayNameSelectionPanel.bitwiseAnd(71776119061217280L, field_v[1][1 + var1]), DisplayNameSelectionPanel.bitwiseAnd(-72057594037927936L, field_v[0][var1])), DisplayNameSelectionPanel.bitwiseAnd(280375465082880L, field_v[2][2 + var1]))))), DisplayNameSelectionPanel.bitwiseAnd(65280L, field_v[6][var1 + 6])), DisplayNameSelectionPanel.bitwiseAnd(field_v[7][7 + var1], 255L));
             var15++;
         }
     }

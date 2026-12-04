@@ -121,7 +121,7 @@ class BacteriumAnimation extends IntrusiveNode {
           for (var6 = 0; 4 + ld.field_q > var6; var6++) {
             if ((1 != var6 ||
               !(qha.field_c.length < 2)) && (var6 != 3 ||
-              !(bma.field_u <= 1))) {
+              !(BattleSpriteParticle.field_u <= 1))) {
               if (!param0 &&
                 3 == var6) {
                 var14 = LinkWidgetRenderer.field_b[var6];

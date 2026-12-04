@@ -283,8 +283,8 @@ final class iu extends AnimationNode {
 
     final static void a(int param0, ResourceArchive param1) {
         try {
-          fi.field_p = param1.getFileByName((byte) 123, "minimal/fridge-view-bg.jpg", "");
-          DirectByteStorage.field_j = new Sprite(fi.field_p, (java.awt.Component) ((Object) TBomberAnimation.field_y));
+          AdvanceTimedTileStage.field_p = param1.getFileByName((byte) 123, "minimal/fridge-view-bg.jpg", "");
+          DirectByteStorage.field_j = new Sprite(AdvanceTimedTileStage.field_p, (java.awt.Component) ((Object) TBomberAnimation.field_y));
           if (param0 != -1638641311) {
             iu.d(-98);
           }

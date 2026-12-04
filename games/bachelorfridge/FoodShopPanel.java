@@ -225,7 +225,7 @@ final class FoodShopPanel {
             while (!(var5Lifetime1 >= this.field_c.field_r.length)) {
               var6Lifetime1 = var5Lifetime1 % 5;
               var7Lifetime1 = var5Lifetime1 / 5;
-              gg.field_a.draw(-24 + (696 + (-this.field_b + var6Lifetime1 * 45) + param0), -65 + var7Lifetime1 * 35 + 154);
+              FreezerPadlockSprite.field_a.draw(-24 + (696 + (-this.field_b + var6Lifetime1 * 45) + param0), -65 + var7Lifetime1 * 35 + 154);
               var5Lifetime1++;
               if (var11 != 0) {
                 decompiledFrameCompleted0 = false;

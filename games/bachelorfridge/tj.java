@@ -63,7 +63,7 @@ final class tj {
           var6 = new CreatureProfile[50];
           var2 = var6;
           for (var3 = 0; var3 < 50; var3++) {
-            var6[var3] = gka.a(param1, 255);
+            var6[var3] = FlyCaptureAnimation.decodeGameOptionEntry(param1, 255);
           }
           if (param0 != 124) {
             var5 = (PacketBuffer) null;

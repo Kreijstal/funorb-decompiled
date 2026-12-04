@@ -20,7 +20,7 @@ final class cba {
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4) {
-        MoveDefinition var5 = al.a(-71, param3);
+        MoveDefinition var5 = CreaturePartAnimationReference.findMoveDefinitionById(-71, param3);
         int var7 = 37 / ((param4 - 1) / 35);
         int var6 = var5.field_h;
         int var8 = var5.field_l;

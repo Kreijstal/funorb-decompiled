@@ -10,11 +10,11 @@ final class b extends BattleParticle {
     static int field_u;
 
     b() {
-        super(-DiveBomberAnimation.a(256, kf.field_a, -2147483648), 0, 0);
+        super(-DiveBomberAnimation.nextIntBelowBound(256, kf.field_a, -2147483648), 0, 0);
         this.setOpacityAndFadeRate(88, 128, -2);
-        this.setVelocity(0, DiveBomberAnimation.a(64, kf.field_a, -2147483648) - 32, 0, -32 + DiveBomberAnimation.a(64, kf.field_a, -2147483648));
+        this.setVelocity(0, DiveBomberAnimation.nextIntBelowBound(64, kf.field_a, -2147483648) - 32, 0, -32 + DiveBomberAnimation.nextIntBelowBound(64, kf.field_a, -2147483648));
         this.setVerticalAcceleration(73, -2);
-        this.field_s = DiveBomberAnimation.a(3, kf.field_a, -2147483648);
+        this.field_s = DiveBomberAnimation.nextIntBelowBound(3, kf.field_a, -2147483648);
     }
 
     public static void resetStaticState(int param0) {

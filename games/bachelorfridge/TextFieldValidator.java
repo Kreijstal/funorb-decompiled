@@ -82,7 +82,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     final static void a(byte param0, int param1) {
         int var2 = 84 % ((param0 + 18) / 34);
-        ol.a(PizzaPartyAnimation.field_y[param1], true);
+        ol.playSoundEffect(PizzaPartyAnimation.field_y[param1], true);
     }
 
     public final void onTextSubmitted(TextInputWidget param0, int param1) {

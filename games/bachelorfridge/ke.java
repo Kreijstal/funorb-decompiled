@@ -22,7 +22,7 @@ final class ke extends pu {
                 var6 = "bf_";
                 var7 = var6 + ls.field_b[var1_int];
                 var8 = var7 + "_";
-                var9 = var8 + ca.field_e[var2];
+                var9 = var8 + MouldyFoodIconState.field_e[var2];
                 if (var1_int != 6 ||
                   1 + var3 != 3 ||
                   var2 != 2) {

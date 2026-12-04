@@ -224,7 +224,7 @@ final class FridgeCreature extends IntrusiveNode {
         this.field_z = -1;
         this.field_x = -1;
         this.field_o = null;
-        var2 = DiveBomberAnimation.a(1500, this.field_r, param0 ^ 2147483644);
+        var2 = DiveBomberAnimation.nextIntBelowBound(1500, this.field_r, param0 ^ 2147483644);
         if (-1 + this.field_m[0].length > this.field_l &&
           this.field_m[this.field_u][this.field_l].field_e == 0) {
           if (this.field_l < -1 + this.field_m[0].length) {
@@ -340,8 +340,8 @@ final class FridgeCreature extends IntrusiveNode {
 
     private final void chooseRandomMovementTarget(int param0) {
         this.field_t = true;
-        this.field_x = DiveBomberAnimation.a(6, this.field_r, -2147483648);
-        this.field_z = DiveBomberAnimation.a(10, this.field_r, -2147483648);
+        this.field_x = DiveBomberAnimation.nextIntBelowBound(6, this.field_r, -2147483648);
+        this.field_z = DiveBomberAnimation.nextIntBelowBound(10, this.field_r, -2147483648);
         if (this.field_m[this.field_x][this.field_z].field_e == 3) {
           this.field_t = false;
           this.field_z = -1;
@@ -441,7 +441,7 @@ final class FridgeCreature extends IntrusiveNode {
           this.field_r = new Random();
           this.field_j = new Sprite(39, 39);
           var5 = new int[256];
-          var8 = a.a(0, 256, 16763049, 4552212);
+          var8 = a.interpolateRgbGradient(0, 256, 16763049, 4552212);
           var7 = var8;
           var6 = var7;
           var5Lifetime1 = var6;

@@ -14,7 +14,7 @@ class ao extends kda {
         field_d = null;
     }
 
-    final static void a(int param0, Sprite[] param1, int param2, byte param3, int param4) {
+    final static void drawHorizontalThreeSlice(int param0, Sprite[] param1, int param2, byte param3, int param4) {
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
         String stackIn_15_2 = null;

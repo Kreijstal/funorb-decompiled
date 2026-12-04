@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bja extends BoardChange {
+final class RestoreBaseTileFlags extends BoardChange {
     static String field_m;
     static String field_n;
     static byte[] field_o;
@@ -17,7 +17,7 @@ final class bja extends BoardChange {
         }
     }
 
-    public bja() {
+    public RestoreBaseTileFlags() {
         this.field_j = 6;
     }
 
@@ -64,14 +64,14 @@ final class bja extends BoardChange {
           param0.addChild(27799, new mi(param0.field_o, this));
           if (param1 >= -2) {
             Sprite var4 = (Sprite) null;
-            bja.a((Sprite) null, 59, 82);
+            RestoreBaseTileFlags.rebuildFridgeDirtSprites((Sprite) null, 59, 82);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bja.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    bja(PacketBuffer param0) {
+    RestoreBaseTileFlags(PacketBuffer param0) {
         try {
           this.field_j = 6;
         } catch (RuntimeException runtimeException) {
@@ -79,7 +79,7 @@ final class bja extends BoardChange {
         }
     }
 
-    final static void a(Sprite param0, int param1, int param2) {
+    final static void rebuildFridgeDirtSprites(Sprite param0, int param1, int param2) {
         int var10 = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;

@@ -51,7 +51,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     final void a(int param0, PlatformTaskDispatcher param1) {
         try {
           int var3_int = 80 / ((-61 - param0) / 41);
-          gv.exitFullscreenAndDisposeFrame(-110, param1, this.field_g);
+          DoughnutDropAnimation.exitFullscreenAndDisposeFrame(-110, param1, this.field_g);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "kg.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

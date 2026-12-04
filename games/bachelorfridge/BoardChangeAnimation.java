@@ -126,7 +126,7 @@ final class BoardChangeAnimation extends AnimationNode {
                     if (param4 <= var13_intLifetime1) {
                       break scanLoop1;
                     }
-                    if ((255 & bja.field_o[var13_intLifetime1]) != var14) {
+                    if ((255 & RestoreBaseTileFlags.field_o[var13_intLifetime1]) != var14) {
                       break scanLoop1;
                     }
                   }
@@ -196,7 +196,7 @@ final class BoardChangeAnimation extends AnimationNode {
                   if (param4 == -1) {
                     param6 = var11;
                   } else {
-                    bja.field_o[param4] = (byte)var11;
+                    RestoreBaseTileFlags.field_o[param4] = (byte)var11;
                   }
                   BoardChangeAnimation.a(param0, param1, -93, param3, param4 + 1, param5, param6, param7);
                   if (ShieldSpecial.field_q) {
@@ -206,7 +206,7 @@ final class BoardChangeAnimation extends AnimationNode {
                 break;
               }
               if (-1 != param4) {
-                bja.field_o[param4] = (byte)var11;
+                RestoreBaseTileFlags.field_o[param4] = (byte)var11;
               } else {
                 param6 = var11;
               }

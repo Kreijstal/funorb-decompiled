@@ -112,7 +112,7 @@ final class FlirtAnimation extends EventAnimation {
         sia.field_h = true;
         kaa.field_m = -3;
         if (param0 < -64) {
-          ena.a((byte) -44, IterableNodeHashTable.field_a);
+          FreezerAssetLoader.loadFreezerAssets((byte) -44, IterableNodeHashTable.field_a);
           gs.field_f = new FridgeInterface(CreatureViewerTutorialLesson.field_l);
           aq.a(0, -1);
           jn.b(0);
@@ -132,7 +132,7 @@ final class FlirtAnimation extends EventAnimation {
           return;
         }
         var3 = (EventEffect) (this.field_w.effects.beginForward((byte) 90));
-        al.a(116, this.field_w.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(116, this.field_w.moveId);
         if (param0 != -1) {
           return;
         }
@@ -152,7 +152,7 @@ final class FlirtAnimation extends EventAnimation {
         super(param0, param1);
         try {
           this.field_w = param1;
-          al.a(105, this.field_w.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(105, this.field_w.moveId);
           this.field_v = new ActorAnimation(this.screen, this.field_w.field_s.resolveCreatureView(-27449, this.screen));
           this.addChild(27799, this.field_v);
         } catch (RuntimeException runtimeException) {

@@ -64,7 +64,7 @@ final class MoveInfoPanel {
           if (var3.field_zb != -1) {
             var6Lifetime1 = var3.field_zb;
             if (var3.field_zb != -1 &&
-              al.a(-119, var3.field_zb).kind != 3 &&
+              CreaturePartAnimationReference.findMoveDefinitionById(-119, var3.field_zb).kind != 3 &&
               var3.field_T &&
               var3.field_R == 1 &&
               var4 < var10.field_s.field_m.length &&
@@ -137,8 +137,8 @@ final class MoveInfoPanel {
           for (var5 = 0; var4.length > var5; var5++) {
             var6 = var4[var5];
             if (var6 != -1 &&
-              al.a(127, this.field_m.field_P.field_s.field_o.field_g.field_b[var6]).kind != 3 &&
-              al.a(124, this.field_m.field_P.field_s.field_o.field_g.field_b[var6]).kind != 2) {
+              CreaturePartAnimationReference.findMoveDefinitionById(127, this.field_m.field_P.field_s.field_o.field_g.field_b[var6]).kind != 3 &&
+              CreaturePartAnimationReference.findMoveDefinitionById(124, this.field_m.field_P.field_s.field_o.field_g.field_b[var6]).kind != 2) {
               var3_int++;
             }
           }
@@ -292,13 +292,13 @@ final class MoveInfoPanel {
                   if (var8.field_zb == -1) {
                     continue;
                   }
-                  if (al.a(-125, var8.field_zb).kind == 3) {
+                  if (CreaturePartAnimationReference.findMoveDefinitionById(-125, var8.field_zb).kind == 3) {
                     continue;
                   }
                   var8 = (jj) (this.field_d.children.nextForward(0));
                   continue;
                 }
-                var26 = al.a(116, var8.field_zb);
+                var26 = CreaturePartAnimationReference.findMoveDefinitionById(116, var8.field_zb);
                 if (this.field_m.field_P.field_s.statusId != 40 &&
                   this.field_m.field_P.field_s.statusId != 42 &&
                   this.field_m.field_P.field_s.statusId != 39 &&
@@ -351,7 +351,7 @@ final class MoveInfoPanel {
                 if (var8.field_zb == -1) {
                   continue;
                 }
-                if (al.a(-125, var8.field_zb).kind == 3) {
+                if (CreaturePartAnimationReference.findMoveDefinitionById(-125, var8.field_zb).kind == 3) {
                   continue;
                 }
                 var8 = (jj) (this.field_d.children.nextForward(0));
@@ -362,7 +362,7 @@ final class MoveInfoPanel {
             var8 = (jj) (this.field_d.children.beginForward((byte) 90));
             while (var8 != null) {
               boolean decompiledFrameRemainder0 = true;
-              var24 = al.a(-95, var8.field_zb);
+              var24 = CreaturePartAnimationReference.findMoveDefinitionById(-95, var8.field_zb);
               var27 = var24;
               SoftwareRasterizer.fillCircle(11 + var8.field_kb + this.field_d.field_kb, 11 + var8.field_rb + this.field_d.field_rb, 15, 65793);
               if (!(var27 instanceof tv)) {
@@ -454,7 +454,7 @@ final class MoveInfoPanel {
                 }
               }
               if (-1 != var8.field_zb &&
-                al.a(102, var8.field_zb).kind != 3) {
+                CreaturePartAnimationReference.findMoveDefinitionById(102, var8.field_zb).kind != 3) {
                 CreatureType.drawMoveIcon(true, -4 + this.field_d.field_rb + var8.field_rb, var8.field_kb + (this.field_d.field_kb - 4), var8.field_zb, 90);
               }
               var12 = 0;
@@ -503,7 +503,7 @@ final class MoveInfoPanel {
               while (var8 != null) {
                 if (var8.field_T &&
                   50 < var8.field_vb) {
-                  var28 = al.a(117, var8.field_zb);
+                  var28 = CreaturePartAnimationReference.findMoveDefinitionById(117, var8.field_zb);
                   var12 = 620;
                   var13 = SoundCache.field_a.field_rb;
                   var14_int = 4 + CreatureProfileDialog.field_p;
@@ -550,7 +550,7 @@ final class MoveInfoPanel {
               if (this.field_h.field_vb > 50 &&
                 this.field_h.field_T &&
                 var10 != null) {
-                var31 = al.a(-128, var10.moveId);
+                var31 = CreaturePartAnimationReference.findMoveDefinitionById(-128, var10.moveId);
                 var12 = CreatureProfileDialog.field_p + 4;
                 var13 = gd.field_m + 4;
                 var14 = var31.a((byte) 37);
@@ -600,7 +600,7 @@ final class MoveInfoPanel {
 
     final static void setListEntryColors(int param0, int param1, int param2, int param3) {
         nja.field_a = param2;
-        fa.field_f = param1;
+        CreatureHitFlashAnimation.field_f = param1;
         QuickChatCategoryDefinition.field_t = param0;
         if (param3 < 106) {
           field_e = (UiComponent) null;
@@ -640,14 +640,14 @@ final class MoveInfoPanel {
         for (var6_int = 0; var6_int < var12.field_s.field_m.length; var6_int++) {
           if (var12.field_s.field_m[var6_int] != -1) {
             var7_int = var12.field_s.field_o.field_g.field_b[var12.field_s.field_m[var6_int]];
-            if (3 != al.a(102, var7_int).kind && ((var3 == 0 ||
-              al.a(124, var7_int).kind != 2) &&
+            if (3 != CreaturePartAnimationReference.findMoveDefinitionById(102, var7_int).kind && ((var3 == 0 ||
+              CreaturePartAnimationReference.findMoveDefinitionById(124, var7_int).kind != 2) &&
               (var3 != 0 ||
-              2 == al.a(-86, var7_int).kind))) {
+              2 == CreaturePartAnimationReference.findMoveDefinitionById(-86, var7_int).kind))) {
               var8_int = WhirlpoolDigest.field_e[var7_int].kind;
               if (var7_int != -1) {
                 var9 = 1;
-                var13 = al.a(96, var7_int);
+                var13 = CreaturePartAnimationReference.findMoveDefinitionById(96, var7_int);
                 if (var13.field_g != 0 &&
                   var12.field_s.field_K[var6_int] != var13.field_g + 1) {
                   var9 = 0;
@@ -703,8 +703,8 @@ final class MoveInfoPanel {
           for (var5 = 0; var4.length > var5; var5++) {
             var6 = var4[var5];
             if (var6 != -1 &&
-              al.a(107, this.field_m.field_P.field_s.field_o.field_g.field_b[var6]).kind != 3 &&
-              al.a(param1 + 123, this.field_m.field_P.field_s.field_o.field_g.field_b[var6]).kind == 2) {
+              CreaturePartAnimationReference.findMoveDefinitionById(107, this.field_m.field_P.field_s.field_o.field_g.field_b[var6]).kind != 3 &&
+              CreaturePartAnimationReference.findMoveDefinitionById(param1 + 123, this.field_m.field_P.field_s.field_o.field_g.field_b[var6]).kind == 2) {
               var3_int++;
             }
           }
@@ -764,7 +764,7 @@ final class MoveInfoPanel {
         CreatureProfile var7 = null;
         var6 = BachelorFridge.field_y;
         try {
-          var7 = gka.a(param2, 255);
+          var7 = FlyCaptureAnimation.decodeGameOptionEntry(param2, 255);
           if (var7 == null) {
             return null;
           }
@@ -836,14 +836,14 @@ final class MoveInfoPanel {
         Math.sin(var7);
         var9 = -1;
         if (param1 == 2) {
-          var9 = al.a(-49, param4).field_h;
+          var9 = CreaturePartAnimationReference.findMoveDefinitionById(-49, param4).field_h;
         } else {
           if (param1 != 1) {
             if (param1 == 4) {
-              var9 = al.a(-75, param4).field_h;
+              var9 = CreaturePartAnimationReference.findMoveDefinitionById(-75, param4).field_h;
             }
           } else {
-            var9 = al.a(-60, param4).field_h;
+            var9 = CreaturePartAnimationReference.findMoveDefinitionById(-60, param4).field_h;
           }
         }
         this.field_m.findQueuedCreatureOrder(this.field_m.field_P, true);
@@ -959,7 +959,7 @@ final class MoveInfoPanel {
           for (var3_int = 0; var3_int < 256; var3_int++) {
             this.field_o[var3_int] = var3_int * 65793;
           }
-          this.field_b = a.a(12889, 64, 16763049, 46335);
+          this.field_b = a.interpolateRgbGradient(12889, 64, 16763049, 46335);
           this.field_k = new Sprite(84, 84);
           this.field_k.bindAsRenderTarget();
           SoftwareRasterizer.addRadialGlow(672, 672, 672, 128, this.field_o);

@@ -31,7 +31,7 @@ final class vda {
             IntHashTable.field_b = param4;
             kha.field_k = param3;
             QuickChatCategoryArchive.field_e = param8;
-            fl.field_q = param1;
+            MartyrDefeatAnimation.field_q = param1;
             CurryArenaTheme.field_h = param13;
             if (null == QuickChatCategoryArchive.field_e.field_a) {
               return;

@@ -21,8 +21,8 @@ final class ByteArrayPoolSupport {
           lt.field_b > 0) {
           fieldTemp$3 = lt.field_b - 1;
           lt.field_b = lt.field_b - 1;
-          var2_ref_byte__ = ena.field_p[fieldTemp$3];
-          ena.field_p[lt.field_b] = null;
+          var2_ref_byte__ = FreezerAssetLoader.field_p[fieldTemp$3];
+          FreezerAssetLoader.field_p[lt.field_b] = null;
           return var2_ref_byte__;
         }
         if (param0 == param1 &&

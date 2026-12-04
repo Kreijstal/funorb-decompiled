@@ -9,13 +9,13 @@ final class DropTargetWidgetContainer extends WidgetWrapper {
 
     final static void a(int param0, PcmStreamMixer param1, ResourceArchive param2, boolean param3) {
         try {
-          fa.field_l = param0 * RemoveDefeatedCreatureEffect.a(0) / 1000;
+          CreatureHitFlashAnimation.field_l = param0 * RemoveDefeatedCreatureEffect.a(0) / 1000;
           PizzaArenaTheme.preloadJagexLogoAudio(param2, 64);
           FullscreenFocusCanvas.a(param2, 112);
           sha.a(param2, param3);
           MonochromeRowCache.c(-95);
           uw.e(65536);
-          WhirlpoolDigest.field_d = 0 - fa.field_l;
+          WhirlpoolDigest.field_d = 0 - CreatureHitFlashAnimation.field_l;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "re.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

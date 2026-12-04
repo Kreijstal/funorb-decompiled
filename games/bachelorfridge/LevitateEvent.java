@@ -43,7 +43,7 @@ final class LevitateEvent extends SpecialEvent {
     }
 
     final static void c(int param0, int param1) {
-        ol.a(pja.field_a[param1][param0 + DiveBomberAnimation.a(3, m.field_a, -2147483648)], true);
+        ol.playSoundEffect(pja.field_a[param1][param0 + DiveBomberAnimation.nextIntBelowBound(3, m.field_a, -2147483648)], true);
     }
 
     LevitateEvent(int param0, CreatureRef param1) {

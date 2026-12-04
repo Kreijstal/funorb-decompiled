@@ -422,12 +422,12 @@ final class LineNoiseOperator extends TextureOperator {
             if (this.field_r <= 0) {
               stackIn_9_0 = this.field_q;
             } else {
-              stackIn_9_0 = this.field_q + (DiveBomberAnimation.a(this.field_r, var6, -2147483648) - var4);
+              stackIn_9_0 = this.field_q + (DiveBomberAnimation.nextIntBelowBound(this.field_r, var6, -2147483648) - var4);
             }
             var8 = stackIn_9_0;
             var8 = var8 >> 4 & 255;
-            var9 = DiveBomberAnimation.a(AccountRequestField.field_d, var6, -2147483648);
-            var10 = DiveBomberAnimation.a(IconButtonMenuScreen.field_g, var6, param1 + -2147483648);
+            var9 = DiveBomberAnimation.nextIntBelowBound(AccountRequestField.field_d, var6, -2147483648);
+            var10 = DiveBomberAnimation.nextIntBelowBound(IconButtonMenuScreen.field_g, var6, param1 + -2147483648);
             var11 = var9 + (ResizableModalDialog.field_R[var8] * this.field_o >> 12);
             var12 = var10 + (this.field_o * BananarangAnimation.field_z[var8] >> 12);
             var13 = var12 - var10;
@@ -463,7 +463,7 @@ final class LineNoiseOperator extends TextureOperator {
               var18 = -var10 + var12;
               var19 = -var17Lifetime2 / 2;
               var20 = 2048 / var17Lifetime2;
-              var21 = -(DiveBomberAnimation.a(4096, var6, -2147483648) >> 2) + 1024;
+              var21 = -(DiveBomberAnimation.nextIntBelowBound(4096, var6, -2147483648) >> 2) + 1024;
               stackIn_30_0 = (var10 >= var12) ? -1 : 1;
               var22 = stackIn_30_0;
               if (var18 < 0) {

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bma extends BattleParticle {
+final class BattleSpriteParticle extends BattleParticle {
     static int field_u;
     int field_r;
     static String field_t;
     int field_v;
     int field_s;
 
-    bma(int param0, int param1, int param2, int param3, int param4) {
+    BattleSpriteParticle(int param0, int param1, int param2, int param3, int param4) {
         super(param0, param1, param2);
         this.field_m = 0;
         this.field_l = 0;

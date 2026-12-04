@@ -176,7 +176,7 @@ final class CreatureType {
         int var7Lifetime1;
         int var8Lifetime1;
         if (param4 >= 61) {
-          var10 = al.a(-72, param3);
+          var10 = CreaturePartAnimationReference.findMoveDefinitionById(-72, param3);
           var6 = var10.field_h;
           var7 = var10.kind;
           var8 = var10.field_l;
@@ -230,7 +230,7 @@ final class CreatureType {
           return;
         }
         CreatureType.initializeAttackShapeNameIndex((byte) 117);
-        var11 = al.a(-72, param3);
+        var11 = CreaturePartAnimationReference.findMoveDefinitionById(-72, param3);
         var6Lifetime1 = var11.field_h;
         var7Lifetime1 = var11.kind;
         var8Lifetime1 = var11.field_l;

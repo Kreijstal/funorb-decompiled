@@ -1276,7 +1276,7 @@ final class BattleState {
         for (var3Lifetime1 = 3; var3Lifetime1 >= 1; var3Lifetime1--) {
           var4Lifetime1 = (CreatureOrder) (var7.beginForward((byte) 90));
           while (var4Lifetime1 != null) {
-            var5 = al.a(120, var4Lifetime1.moveId);
+            var5 = CreaturePartAnimationReference.findMoveDefinitionById(120, var4Lifetime1.moveId);
             if (2 == var5.kind &&
               AlphaWidgetContainer.a((byte) 121, var5.field_j) &&
               var5.field_l == var3Lifetime1) {
@@ -2045,8 +2045,8 @@ final class BattleState {
           }
           var3_int = param0.tileX;
           var4 = param0.tileY;
-          var5 = ((BasicMoveDefinition) (al.a(-97, 24))).field_t;
-          var6 = 1 + DiveBomberAnimation.a(4, this.field_w, -2147483648);
+          var5 = ((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-97, 24))).field_t;
+          var6 = 1 + DiveBomberAnimation.nextIntBelowBound(4, this.field_w, -2147483648);
           var7 = var6;
           var8 = 0;
           var9 = 0;
@@ -2186,10 +2186,10 @@ final class BattleState {
             var8++;
           }
           if (0 == var9) {
-            var9 = 1 + DiveBomberAnimation.a(4, this.field_w, -2147483648);
+            var9 = 1 + DiveBomberAnimation.nextIntBelowBound(4, this.field_w, -2147483648);
           }
           if (var10 == 0) {
-            var10 = DiveBomberAnimation.a(var5, this.field_w, param1 ^ -2147483648);
+            var10 = DiveBomberAnimation.nextIntBelowBound(var5, this.field_w, param1 ^ -2147483648);
           }
           stackIn_70_0 = new int[]{var9, -1 + var10};
           return stackIn_70_0;
@@ -2572,7 +2572,7 @@ final class BattleState {
           var3_int = param1.tileX;
           var4 = param1.tileY;
           var5 = param1.getBaseMovementRange((byte) 123);
-          var6 = DiveBomberAnimation.a(4, this.field_w, -2147483648) + 1;
+          var6 = DiveBomberAnimation.nextIntBelowBound(4, this.field_w, -2147483648) + 1;
           if (!param0) {
             stackIn_3_0 = (int[]) null;
             return stackIn_3_0;
@@ -2686,10 +2686,10 @@ final class BattleState {
             var8++;
           }
           if (var9 == 0) {
-            var9 = 1 + DiveBomberAnimation.a(4, this.field_w, -2147483648);
+            var9 = 1 + DiveBomberAnimation.nextIntBelowBound(4, this.field_w, -2147483648);
           }
           if (var10 == 0) {
-            var10 = DiveBomberAnimation.a(var5, this.field_w, -2147483648);
+            var10 = DiveBomberAnimation.nextIntBelowBound(var5, this.field_w, -2147483648);
           }
           stackIn_84_0 = new int[]{var9, var10};
           return stackIn_84_0;
@@ -2798,7 +2798,7 @@ final class BattleState {
         int stackIn_38_0 = 0;
         int var3;
         int var4;
-        ej var4_ref_ej;
+        EliminatePlayerChange var4_ref_ej;
         BoardTile var5_ref_wia;
         int var6;
         int var7;
@@ -2829,7 +2829,7 @@ final class BattleState {
             }
             if (this.tiles[var3][var4].terrain == 27 &&
               this.tiles[var3][var4].field_j <= 3) {
-              var8.a(new fi(var3, var4), (byte) 113);
+              var8.a(new AdvanceTimedTileStage(var3, var4), (byte) 113);
             }
             if (BuffVendorAnimation.field_w[this.tiles[var3][var4].terrain].field_b &&
               !this.tiles[var3][var4].field_m &&
@@ -2868,7 +2868,7 @@ final class BattleState {
             }
             if (this.tiles[var3Lifetime2][var4Lifetime2].field_j == -1 &&
               this.tiles[var3Lifetime2][var4Lifetime2].terrain == 33) {
-              var8.a(new tga(var3Lifetime2, var4Lifetime2), (byte) 51);
+              var8.a(new RestoreOriginalTileChange(var3Lifetime2, var4Lifetime2), (byte) 51);
             }
           }
         }
@@ -2897,15 +2897,15 @@ final class BattleState {
           for (var3Lifetime4 = 0; var3Lifetime4 < this.width; var3Lifetime4++) {
             for (var4Lifetime4 = 0; this.height > var4Lifetime4; var4Lifetime4++) {
               if (27 == this.tiles[var3Lifetime4][var4Lifetime4].terrain) {
-                var8.a(new tga(var3Lifetime4, var4Lifetime4), (byte) 117);
+                var8.a(new RestoreOriginalTileChange(var3Lifetime4, var4Lifetime4), (byte) 117);
               }
             }
           }
-          var8.a(new bg(), (byte) 39);
+          var8.a(new ResetTileSweepTimer(), (byte) 39);
         }
         if (this.field_l &&
           this.field_F >= 3) {
-          var8.a(new bja(), (byte) 114);
+          var8.a(new RestoreBaseTileFlags(), (byte) 114);
         }
         var8.apply(this, false);
         this.field_U.addLast(var8, true);
@@ -2913,7 +2913,7 @@ final class BattleState {
         for (var3Lifetime5 = 0; var3Lifetime5 < this.playerCount; var3Lifetime5++) {
           if (!this.rosters[var3Lifetime5].field_c &&
             this.hasPlayerResigned((byte) 53, var3Lifetime5)) {
-            var4_ref_ej = new ej(var3Lifetime5);
+            var4_ref_ej = new EliminatePlayerChange(var3Lifetime5);
             var8.a(var4_ref_ej, (byte) 112);
             var4_ref_ej.applyToBattle(false, this);
           }
@@ -3273,7 +3273,7 @@ final class BattleState {
               stackIn_15_1 = (this.field_L.field_o[var9][var8].terrain == 1);
               stackIn_14_0.field_i = stackIn_15_1;
               if (this.tiles[var9][var8].isCurryBaseTile(false, this)) {
-                this.tiles[var9][var8].field_j = DiveBomberAnimation.a(3, this.field_w, -2147483648);
+                this.tiles[var9][var8].field_j = DiveBomberAnimation.nextIntBelowBound(3, this.field_w, -2147483648);
               }
               if (-1 != this.field_L.field_o[var9][var8].field_a &&
                 this.field_L.field_o[var9][var8].field_a < 13) {

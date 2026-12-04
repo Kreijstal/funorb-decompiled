@@ -73,7 +73,7 @@ final class AttackUpAllAnimation extends EventAnimation {
           var7 = this.field_v.creature.resolveCreature(63, this.screen.field_h);
           if (!var7.isDown(-100)) {
             var3_ref = (DamageEffect) (this.field_v.effects.beginForward((byte) 90));
-            al.a(106, this.field_v.moveId);
+            CreaturePartAnimationReference.findMoveDefinitionById(106, this.field_v.moveId);
             while (var3_ref != null) {
               var3_ref.apply(var7, this.screen.field_h, 12);
               var8 = var3_ref.target.resolveCreatureView(param0 ^ 24849, this.screen);
@@ -92,7 +92,7 @@ final class AttackUpAllAnimation extends EventAnimation {
         BattleCreature var9 = this.field_v.creature.resolveCreature(63, this.screen.field_h);
         if (!var9.isDown(-100)) {
           var3_refLifetime1 = (DamageEffect) (this.field_v.effects.beginForward((byte) 90));
-          al.a(106, this.field_v.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(106, this.field_v.moveId);
           while (var3_refLifetime1 != null) {
             var3_refLifetime1.apply(var9, this.screen.field_h, 12);
             var10 = var3_refLifetime1.target.resolveCreatureView(param0 ^ 24849, this.screen);

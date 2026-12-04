@@ -28,7 +28,7 @@ final class rq extends TileEffect {
           }
           return;
         }
-        ena.field_l.draw(param2, param0 - 32);
+        FreezerAssetLoader.field_l.draw(param2, param0 - 32);
         if (param1 == 0) {
           return;
         }

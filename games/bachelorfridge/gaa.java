@@ -49,7 +49,7 @@ final class gaa extends lg {
           SuperSpeedAllSpecial.makeQuickChatPlaceholder(0, var4);
           var13 = (BitmapFont) null;
           mj.field_k = RisingStatusIconEffect.a(1513239, 1513239, 0, 1127256, 65793, 8947848, -24, (BitmapFont) null, 4020342, 2245737, 5138823, 65793, 65793);
-          tga.field_p = RisingStatusIconEffect.a(0, 0, 16764006, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
+          RestoreOriginalTileChange.field_p = RisingStatusIconEffect.a(0, 0, 16764006, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
           DirectionalCreatureParticleBurst.field_i = RisingStatusIconEffect.a(0, 0, 16777215, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
           var5 = SoftwareRasterizer.field_i;
           var6 = SoftwareRasterizer.field_c;
@@ -64,7 +64,7 @@ final class gaa extends lg {
             SoftwareRasterizer.drawVerticalLine(var8, var8 + 1, 14 - (var8 << 1), 16777215);
           }
           SoftwareRasterizer.setTarget(var17, var5, var6);
-          BattleResultsTutorialLesson.field_m = CreatureActor.buildQuickChatCategoryMenu(mj.field_k, var4, tga.field_p, DirectionalCreatureParticleBurst.field_i, false);
+          BattleResultsTutorialLesson.field_m = CreatureActor.buildQuickChatCategoryMenu(mj.field_k, var4, RestoreOriginalTileChange.field_p, DirectionalCreatureParticleBurst.field_i, false);
           QuickChatMenuRoot.field_a.children = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -126,7 +126,7 @@ final class gaa extends lg {
           EdgeDetectOperator.field_q = DisableSpecial.field_r;
           IconButtonMenuScreen.field_h = new UiComponent(0L, param4);
           qc.field_b = new UiComponent(0L, param3);
-          tga.field_m = new UiComponent(0L, (UiComponent) null);
+          RestoreOriginalTileChange.field_m = new UiComponent(0L, (UiComponent) null);
           BacteriumHorizontalStepAnimation.field_p = new UiComponent(0L, param1);
           HailAnimation.field_A = new UiComponent(0L, param0);
           HailAnimation.field_A.field_jb = PerlinNoiseOperator.field_r;
@@ -139,10 +139,10 @@ final class gaa extends lg {
           BoardChangeAnimation.field_k = new UiComponent(0L, uc.field_l, FlySpecial.field_s);
           ChangeCreatureStatOrHealthEffect.field_k = new UiComponent(0L, uc.field_l);
           IconButtonMenuScreen.field_h.addChildComponent(param2 ^ -56, qc.field_b);
-          IconButtonMenuScreen.field_h.addChildComponent(-1, tga.field_m);
-          tga.field_m.addChildComponent(param2 ^ -56, BacteriumHorizontalStepAnimation.field_p);
-          tga.field_m.addChildComponent(param2 ^ -56, BoardChangeAnimation.field_k);
-          tga.field_m.addChildComponent(-1, ChangeCreatureStatOrHealthEffect.field_k);
+          IconButtonMenuScreen.field_h.addChildComponent(-1, RestoreOriginalTileChange.field_m);
+          RestoreOriginalTileChange.field_m.addChildComponent(param2 ^ -56, BacteriumHorizontalStepAnimation.field_p);
+          RestoreOriginalTileChange.field_m.addChildComponent(param2 ^ -56, BoardChangeAnimation.field_k);
+          RestoreOriginalTileChange.field_m.addChildComponent(-1, ChangeCreatureStatOrHealthEffect.field_k);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

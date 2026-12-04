@@ -935,7 +935,7 @@ class LinkTextWidget extends InteractiveWidget {
             }
             void loadBattlePhasesMovesAndStatusEffects() throws java.lang.RuntimeException {
                 if (var2 != null) {
-                  gka.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FlyCaptureAnimation.field_r = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("move_phase", (byte) 95);
                 if (null != var2) {
@@ -1059,7 +1059,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("resisted", (byte) 84);
                 if (null != var2) {
-                  bja.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  RestoreBaseTileFlags.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("failed", (byte) 90);
                 if (null != var2) {
@@ -2156,7 +2156,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.a("TUT_CREATUREVIEWER_HELP", (byte) 72);
                 if (var2 != null) {
-                  fi.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  AdvanceTimedTileStage.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.a("TUT_OPEN_CREATUREVIEWER", (byte) 109);
                 if (null != var2) {

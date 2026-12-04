@@ -56,7 +56,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2 = (SpecialMoveDefinition) (al.a(-56, param0.moveId));
+          var2 = (SpecialMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-56, param0.moveId));
           if (param1) {
             stackIn_4_0 = var2.name;
             return stackIn_4_0;
@@ -87,7 +87,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) >= (350L + this.field_d)) {
           return this.evaluateValidationStatus((byte) 35);
         }
-        return cq.field_g;
+        return ActiveSoundEffect.field_g;
     }
 
     static {

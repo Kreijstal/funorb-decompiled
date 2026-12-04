@@ -200,7 +200,7 @@ final class fu extends AnimationNode {
           this.field_k = param2;
           this.field_q = -this.field_k + this.field_j;
           this.field_n = -this.field_p + this.field_r;
-          var6_int = DiveBomberAnimation.a(2, this.field_m.field_h.field_w, -2147483648) == 1 ? -1 : 1;
+          var6_int = DiveBomberAnimation.nextIntBelowBound(2, this.field_m.field_h.field_w, -2147483648) == 1 ? -1 : 1;
           var7 = new CurvePoint(this.field_p, this.field_k);
           var8 = new CurvePoint(this.field_r, this.field_j);
           var9 = new CurvePoint((int)((double)this.field_p + (double)var6_int * ((double)this.field_q * 0.2)), (int)((double)this.field_k - 0.2 * (double)this.field_n * (double)var6_int));

@@ -49,17 +49,17 @@ final class DiveBomberAnimation extends EventAnimation {
     }
 
     private final void e(byte param0) {
-        al.a(109, this.field_v.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(109, this.field_v.moveId);
         BattleCreature var2 = this.field_v.creature.resolveCreature(36, this.screen.field_h);
         if (param0 != -60) {
           return;
         }
         this.field_v.d((byte) 27);
-        gv var3 = new gv(this.screen, var2.tileX, var2.tileY);
+        DoughnutDropAnimation var3 = new DoughnutDropAnimation(this.screen, var2.tileX, var2.tileY);
         ((TileEffect) ((Object) var3)).attachTileEffect(0);
     }
 
-    final static int a(int param0, Random param1, int param2) {
+    final static int nextIntBelowBound(int param0, Random param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -163,11 +163,11 @@ final class DiveBomberAnimation extends EventAnimation {
         if (!Bzip2State.field_B.tryLoadGroupByName("commonui", 20637)) {
           return iea.field_b + " - " + Bzip2State.field_B.getGroupLoadPercentByName(0, "commonui") + "%";
         }
-        if (!fi.field_n.ensureIndexLoaded(param0 + 10284)) {
+        if (!AdvanceTimedTileStage.field_n.ensureIndexLoaded(param0 + 10284)) {
           return is.field_d;
         }
-        if (!fi.field_n.tryLoadGroupByName("commonui", 20637)) {
-          return BevelOperator.field_m + " - " + fi.field_n.getGroupLoadPercentByName(0, "commonui") + "%";
+        if (!AdvanceTimedTileStage.field_n.tryLoadGroupByName("commonui", 20637)) {
+          return BevelOperator.field_m + " - " + AdvanceTimedTileStage.field_n.getGroupLoadPercentByName(0, "commonui") + "%";
         }
         if (!FullscreenStatusDialog.field_T.ensureIndexLoaded(0)) {
           return AirstrikeSpecial.field_p;
@@ -227,7 +227,7 @@ final class DiveBomberAnimation extends EventAnimation {
         if (param0 <= 110) {
           return;
         }
-        al.a(89, this.field_v.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(89, this.field_v.moveId);
         while (var3 != null) {
           var4 = var3.target.resolveCreatureView(-27449, this.screen);
           var4.playAnimation(-1, 6);

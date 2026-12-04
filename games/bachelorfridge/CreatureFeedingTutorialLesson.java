@@ -164,9 +164,9 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
         }
         String var6 = "(" + MonotonicClientClock.field_b + " " + RangeOperator.field_l + " " + AlternateUsernameCredentials.field_j + ") " + ri.field_a;
         String var1 = var6;
-        if (dw.field_f > 0) {
+        if (CartoonExplosionAnimation.field_f > 0) {
           var1 = var6 + ":";
-          for (var2 = 0; var2 < dw.field_f; var2++) {
+          for (var2 = 0; var2 < CartoonExplosionAnimation.field_f; var2++) {
             var7 = var1 + ' ';
             var3 = 255 & BrickPatternOperator.field_m.payload[var2];
             var4 = var3 >> 4;

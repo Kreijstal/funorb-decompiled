@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gv extends TileEffect {
+final class DoughnutDropAnimation extends TileEffect {
     private int field_f;
 
     final static void exitFullscreenAndDisposeFrame(int param0, PlatformTaskDispatcher param1, java.awt.Frame param2) {
@@ -59,7 +59,7 @@ final class gv extends TileEffect {
         }
     }
 
-    gv(BattleScreen param0, int param1, int param2) {
+    DoughnutDropAnimation(BattleScreen param0, int param1, int param2) {
         super(param0, param1, param2);
     }
 

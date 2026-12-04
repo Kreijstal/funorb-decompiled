@@ -33,7 +33,7 @@ final class MartyrAnimation extends EventAnimation {
           return;
         }
         var3 = (DamageEffect) (this.field_w.effects.beginForward((byte) 90));
-        al.a(-48, this.field_w.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(-48, this.field_w.moveId);
         if (param0 <= 60) {
           return;
         }
@@ -78,7 +78,7 @@ final class MartyrAnimation extends EventAnimation {
     }
 
     final static void a(int param0, byte param1) {
-        ol.a(rt.field_a[param0], true);
+        ol.playSoundEffect(rt.field_a[param0], true);
         int var2 = 49 / ((83 - param1) / 43);
     }
 

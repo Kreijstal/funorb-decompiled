@@ -98,7 +98,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
               return true;
             }
             if (ri.field_a == 74) {
-              ((BattleScreen) (var1)).field_h.readTurnUpdates(dw.field_f, true, BrickPatternOperator.field_m);
+              ((BattleScreen) (var1)).field_h.readTurnUpdates(CartoonExplosionAnimation.field_f, true, BrickPatternOperator.field_m);
               if (!((BattleScreen) (var1)).field_h.field_U.isEmpty(12917)) {
                 ((BattleScreen) (var1)).field_g = ((BattleUpdate) (((BattleScreen) (var1)).field_h.field_U.beginBackward(6))).field_j;
               }
@@ -228,7 +228,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             var15 = new CreatureProfile[var11_int];
             var10 = var15;
             for (var12 = 0; var12 < var11_int; var12++) {
-              var15[var12] = gka.a(BrickPatternOperator.field_m, 255);
+              var15[var12] = FlyCaptureAnimation.decodeGameOptionEntry(BrickPatternOperator.field_m, 255);
             }
           }
           var11 = new BattleScreen(var8, var7Lifetime1, (CreatureProfile[]) (var10), true);

@@ -25,7 +25,7 @@ class CreatureAttackAnimation extends AnimationNode {
         FloatingTileNumberEffect var9 = null;
         int var10 = 0;
         TileEffect var11 = null;
-        fa var11_ref = null;
+        CreatureHitFlashAnimation var11_ref = null;
         RisingStatusIconEffect var11_ref2 = null;
         int var11_int = 0;
         CreatureActor var12 = null;
@@ -51,7 +51,7 @@ class CreatureAttackAnimation extends AnimationNode {
               return;
             }
             var4_ref = (EventEffect) (this.field_k.field_o.beginForward((byte) 90));
-            var5_ref = (BasicMoveDefinition) (al.a(106, this.field_k.moveId));
+            var5_ref = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(106, this.field_k.moveId));
             var6 = 0;
             while (var4_ref != null) {
               boolean decompiledFrameRemainder0 = true;
@@ -66,7 +66,7 @@ class CreatureAttackAnimation extends AnimationNode {
                   var10 = stackIn_97_0;
                   if (var10 != 0 &&
                     var8.field_h <= var21.field_f) {
-                    var11 = (TileEffect) ((Object) new uaa(this.field_l, var21, var3));
+                    var11 = (TileEffect) ((Object) new TileDamageParticleCloud(this.field_l, var21, var3));
                     var11.field_b = ((TileEffect) ((Object) var9)).field_b;
                     ((TileEffect) ((Object) var9)).field_b = var11;
                   } else {
@@ -131,11 +131,11 @@ class CreatureAttackAnimation extends AnimationNode {
                     }
                   } else {
                     this.addChild(27799, new DamagePopupAnimation(this.field_l, var18, var4_ref.field_f));
-                    var11_ref = new fa(this.field_l, var18.field_s.tileX, var18.field_s.tileY, var18.field_f);
+                    var11_ref = new CreatureHitFlashAnimation(this.field_l, var18.field_s.tileX, var18.field_s.tileY, var18.field_f);
                     ((TileEffect) ((Object) var11_ref)).attachTileEffect(0);
                   }
                 } else {
-                  var18.queueFloatingCreatureText(16777215, 106, bja.field_n);
+                  var18.queueFloatingCreatureText(16777215, 106, RestoreBaseTileFlags.field_n);
                   if (var5_ref.field_p != 4 ||
                     0 != var4_ref.field_f) {
                     this.addChild(27799, new DamagePopupAnimation(this.field_l, var18, var4_ref.field_f));
@@ -161,7 +161,7 @@ class CreatureAttackAnimation extends AnimationNode {
                 }
                 var6Lifetime1 = var4_ref.field_f;
                 HoveringStatusVisual.a(1220394217, var16.field_o.field_e);
-                var11_int = ((BasicMoveDefinition) (al.a(112, this.field_k.moveId))).field_s;
+                var11_int = ((BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(112, this.field_k.moveId))).field_s;
                 if (this.field_k.field_p == 31) {
                   var11_int = 0;
                 }
@@ -232,7 +232,7 @@ class CreatureAttackAnimation extends AnimationNode {
         var7 = BachelorFridge.field_y;
         try {
           var3 = 14 % ((71 - param0) / 47);
-          var8_ref = (BasicMoveDefinition) (al.a(88, this.field_k.moveId));
+          var8_ref = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(88, this.field_k.moveId));
           var4 = this.field_k.creature.resolveCreature(72, this.field_l.field_h);
           var5 = this.field_k.creature.resolveCreatureView(-27449, this.field_l);
           this.field_l.field_s.centerBoardOnTile((byte) -57, var4.tileY, var4.tileX);
@@ -354,10 +354,10 @@ class CreatureAttackAnimation extends AnimationNode {
         int[][] var22 = null;
         var17 = BachelorFridge.field_y;
         try {
-          al.a(91, this.field_k.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(91, this.field_k.moveId);
           var19 = this.field_l.field_h;
           var3 = this.field_k.creature.resolveCreature(84, this.field_l.field_h);
-          var22 = haa.b(1, var3.getAttackShape(124, this.field_k.moveId), this.field_k.field_q);
+          var22 = BoardTileDropAnimation.buildMoveAreaMask(1, var3.getAttackShape(124, this.field_k.moveId), this.field_k.field_q);
           var5 = var3.tileX;
           var6 = var3.tileY;
           if (this.field_k.field_q == 2) {
@@ -450,7 +450,7 @@ class CreatureAttackAnimation extends AnimationNode {
         try {
           this.field_k = param1;
           this.field_l = param0;
-          var6 = (BasicMoveDefinition) (al.a(-91, this.field_k.moveId));
+          var6 = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-91, this.field_k.moveId));
           var4 = this.field_k.creature.resolveCreatureView(-27449, this.field_l);
           if (var6.field_p != 2 &&
             var6.field_p != 3) {

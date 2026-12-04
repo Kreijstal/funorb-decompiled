@@ -90,7 +90,7 @@ final class OhNoEvent extends SpecialEvent {
         nca.field_a = null;
         if (param0 == 34) {
           DelegatingCanvas.field_c = null;
-          ena.field_l = null;
+          FreezerAssetLoader.field_l = null;
           CurryArenaTheme.field_g = null;
           ld.field_l = null;
           fw.field_f = null;
@@ -102,7 +102,7 @@ final class OhNoEvent extends SpecialEvent {
         PacketBuffer var2 = (PacketBuffer) null;
         OhNoEvent.b((byte) 59, (PacketBuffer) null);
         DelegatingCanvas.field_c = null;
-        ena.field_l = null;
+        FreezerAssetLoader.field_l = null;
         CurryArenaTheme.field_g = null;
         ld.field_l = null;
         fw.field_f = null;

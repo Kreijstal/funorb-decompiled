@@ -145,7 +145,7 @@ final class r extends pu {
               var4.unlink(false);
             } else {
               var4.field_l = var4.field_l + var4.field_o;
-              DiveBomberAnimation.a(50, param2, -2147483648);
+              DiveBomberAnimation.nextIntBelowBound(50, param2, -2147483648);
             }
             var4 = (rea) (param3.nextForward(0));
           }

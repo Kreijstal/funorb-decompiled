@@ -114,8 +114,8 @@ final class kw extends TileEffect {
         try {
           this.field_o = param5 ? true : false;
           this.field_l = 80;
-          this.field_i = -64 + DiveBomberAnimation.a(129, m.field_a, -2147483648) + param3;
-          this.field_h = DiveBomberAnimation.a(65, m.field_a, -2147483648) + param4 - 32;
+          this.field_i = -64 + DiveBomberAnimation.nextIntBelowBound(129, m.field_a, -2147483648) + param3;
+          this.field_h = DiveBomberAnimation.nextIntBelowBound(65, m.field_a, -2147483648) + param4 - 32;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "kw.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }

@@ -144,16 +144,16 @@ final class GreenTileParticleEffect extends TileEffect {
           for (var2 = 0; var2 < 1; var2++) {
             var3 = this.field_f;
             var3 += 16;
-            var4 = DiveBomberAnimation.a(96, this.field_e.field_h.field_w, -2147483648);
-            var5 = DiveBomberAnimation.a(48, this.field_e.field_h.field_w, -2147483648);
-            DiveBomberAnimation.a(50, this.field_e.field_h.field_w, -2147483648);
+            var4 = DiveBomberAnimation.nextIntBelowBound(96, this.field_e.field_h.field_w, -2147483648);
+            var5 = DiveBomberAnimation.nextIntBelowBound(48, this.field_e.field_h.field_w, -2147483648);
+            DiveBomberAnimation.nextIntBelowBound(50, this.field_e.field_h.field_w, -2147483648);
             var6 = 128 + var4;
             var7 = 64 + var5;
             var8 = (int)(Math.sin((double)var3 * 300.0) * 100.0) * 0;
-            var9 = new rea(var6, var8, var7, DiveBomberAnimation.a(3, this.field_e.field_h.field_w, -2147483648));
-            DiveBomberAnimation.a(3, this.field_e.field_h.field_w, -2147483648);
-            DiveBomberAnimation.a(5000, this.field_e.field_h.field_w, -2147483648);
-            var9.field_o = (double)(-DiveBomberAnimation.a(2, this.field_e.field_h.field_w, -2147483648) - 1);
+            var9 = new rea(var6, var8, var7, DiveBomberAnimation.nextIntBelowBound(3, this.field_e.field_h.field_w, -2147483648));
+            DiveBomberAnimation.nextIntBelowBound(3, this.field_e.field_h.field_w, -2147483648);
+            DiveBomberAnimation.nextIntBelowBound(5000, this.field_e.field_h.field_w, -2147483648);
+            var9.field_o = (double)(-DiveBomberAnimation.nextIntBelowBound(2, this.field_e.field_h.field_w, -2147483648) - 1);
             var9.field_n = 64;
             var9.field_h = -1;
             this.field_g.addLast(var9, true);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gka extends AnimationNode {
+final class FlyCaptureAnimation extends AnimationNode {
     static String field_m;
     private BattleScreen field_p;
     private ns field_o;
@@ -46,7 +46,7 @@ final class gka extends AnimationNode {
         }
     }
 
-    final static CreatureProfile a(PacketBuffer param0, int param1) {
+    final static CreatureProfile decodeGameOptionEntry(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         CreatureProfile var3 = null;
@@ -106,7 +106,7 @@ final class gka extends AnimationNode {
         return false;
     }
 
-    gka(BattleScreen param0, ns param1) {
+    FlyCaptureAnimation(BattleScreen param0, ns param1) {
         this.field_q = false;
         try {
           this.field_p = param0;

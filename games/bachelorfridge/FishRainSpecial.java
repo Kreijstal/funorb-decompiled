@@ -73,7 +73,7 @@ final class FishRainSpecial extends SpecialOrder {
                   var15 = param0.tiles[var13][var14];
                   var16 = var15.occupant;
                   if (6 > var10 &&
-                    5 >= DiveBomberAnimation.a(10, param0.field_w, param1 + 2147483645)) {
+                    5 >= DiveBomberAnimation.nextIntBelowBound(10, param0.field_w, param1 + 2147483645)) {
                     if (var16 != null) {
                       var17 = new DamageEffect(new CreatureRef(var16), false, 1, 30, 12);
                       var4.effects.addLast(var17, true);

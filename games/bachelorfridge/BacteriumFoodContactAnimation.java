@@ -159,10 +159,10 @@ final class BacteriumFoodContactAnimation extends BacteriumAnimation {
           for (var6 = 0; var6 < var3; var6++) {
             var5[var6] = LoginIdentifierType.field_f[MissileLaunchTileReveal.bitwiseAnd(255, (int) var4[var6])];
           }
-          var1[var2] = new Sprite(ok.field_Bb, MassPoisonEvent.field_r, fl.field_j[var2], AirstrikeAnimation.field_D[var2], ArrayWidgetContainer.field_A[var2], InsanoSauceSpecial.field_s[var2], var5);
+          var1[var2] = new Sprite(ok.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[var2], AirstrikeAnimation.field_D[var2], ArrayWidgetContainer.field_A[var2], InsanoSauceSpecial.field_s[var2], var5);
         }
         var3Lifetime1 = 60 / ((-56 - param0) / 46);
-        al.releaseStatics(-18073);
+        CreaturePartAnimationReference.releaseStatics(-18073);
         return var1;
     }
 

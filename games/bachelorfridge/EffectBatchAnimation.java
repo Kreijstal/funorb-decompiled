@@ -37,7 +37,7 @@ final class EffectBatchAnimation extends AnimationNode {
             }
             if (!(var2 instanceof ClearCreatureStatusEffect)) {
               if (var2 instanceof SetMoveSlotCooldownEffect) {
-                var4 = al.a(101, var3_ref_ad.field_s.field_o.field_g.field_b[var3_ref_ad.field_s.field_m[((SetMoveSlotCooldownEffect) (var2)).field_l]]);
+                var4 = CreaturePartAnimationReference.findMoveDefinitionById(101, var3_ref_ad.field_s.field_o.field_g.field_b[var3_ref_ad.field_s.field_m[((SetMoveSlotCooldownEffect) (var2)).field_l]]);
                 if (this.field_l.field_n == var3_ref_ad.field_s.ownerIndex) {
                   var3_ref_ad.queueFloatingCreatureText(24831, 97, lga.substituteIndexedPlaceholders(true, new String[]{var4.name}, rh.field_a));
                 }

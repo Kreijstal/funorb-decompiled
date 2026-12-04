@@ -569,7 +569,7 @@ final class ModelMesh extends ModelMeshBase {
                 break regionExit1;
               }
               if (param1 &&
-                this.isPointInTriangleBounds(aca.field_i + TriangleRasterizer.field_h, ProceduralTextureGraph.field_n + TriangleRasterizer.field_j, field_F[var9], field_F[var10], field_F[var11], var12, var13, var14_int)) {
+                this.isPointInTriangleBounds(TileParticleBurst.field_i + TriangleRasterizer.field_h, ProceduralTextureGraph.field_n + TriangleRasterizer.field_j, field_F[var9], field_F[var10], field_F[var11], var12, var13, var14_int)) {
                 fieldTemp$13 = dn.field_a;
                 dn.field_a = dn.field_a + 1;
                 p.field_l[fieldTemp$13] = param2;

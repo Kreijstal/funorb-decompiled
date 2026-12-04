@@ -58,7 +58,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
 
     final boolean isFinished(byte param0) {
         Object var6 = null;
-        BasicMoveDefinition var6_ref = (BasicMoveDefinition) (al.a(-69, this.field_k.moveId));
+        BasicMoveDefinition var6_ref = (BasicMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-69, this.field_k.moveId));
         BattleCreature var3 = this.field_k.creature.resolveCreature(125, this.field_l.field_h);
         CreatureActor var4 = this.field_k.creature.resolveCreatureView(-27449, this.field_l);
         this.field_l.field_s.centerBoardOnTile((byte) -57, var3.tileY, var3.tileX);

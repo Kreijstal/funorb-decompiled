@@ -102,7 +102,7 @@ final class nja {
           for (var5_int = 0; var1 > var5_int; var5_int++) {
             var8[var5_int] = LoginIdentifierType.field_f[MissileLaunchTileReveal.bitwiseAnd((int) var16[var5_int], 255)];
           }
-          var3 = new Sprite(ok.field_Bb, MassPoisonEvent.field_r, fl.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], var8);
+          var3 = new Sprite(ok.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], var8);
         } else {
           var17 = WrappedAngleInterpolator.field_d[0];
           var13 = new int[var1];
@@ -111,9 +111,9 @@ final class nja {
           for (var6 = 0; var6 < var1; var6++) {
             var5[var6] = MassPoisonSpecial.bitwiseOr(MissileLaunchTileReveal.bitwiseAnd(255, (int) var17[var6]) << 24, LoginIdentifierType.field_f[MissileLaunchTileReveal.bitwiseAnd(255, (int) var16[var6])]);
           }
-          var3 = new ArgbSprite(ok.field_Bb, MassPoisonEvent.field_r, fl.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], var13);
+          var3 = new ArgbSprite(ok.field_Bb, MassPoisonEvent.field_r, MartyrDefeatAnimation.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], var13);
         }
-        al.releaseStatics(-18073);
+        CreaturePartAnimationReference.releaseStatics(-18073);
         if (!param0) {
           nja.a(28);
         }

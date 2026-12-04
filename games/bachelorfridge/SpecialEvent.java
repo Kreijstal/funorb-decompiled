@@ -3,17 +3,17 @@
  */
 abstract class SpecialEvent extends CreatureEvent {
     boolean field_p;
-    static al[][] field_n;
+    static CreaturePartAnimationReference[][] field_n;
     IntrusiveDeque effects;
 
     public static void c(int param0) {
         if (param0 == 15) {
-          field_n = (al[][]) null;
+          field_n = (CreaturePartAnimationReference[][]) null;
           return;
         }
         ResourceArchive var2 = (ResourceArchive) null;
         SpecialEvent.setClientResourceArchives(-63, (ResourceArchive) null, (ResourceArchive) null);
-        field_n = (al[][]) null;
+        field_n = (CreaturePartAnimationReference[][]) null;
     }
 
     private final void applySpecialMoveCooldown(BattleCreature param0, int param1) {
@@ -32,7 +32,7 @@ abstract class SpecialEvent extends CreatureEvent {
           if (param1 == 119) {
             return;
           }
-          field_n = (al[][]) null;
+          field_n = (CreaturePartAnimationReference[][]) null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -159,7 +159,7 @@ abstract class SpecialEvent extends CreatureEvent {
         try {
           param1.writeShort(this.moveId, -113);
           if (param0 > -12) {
-            field_n = (al[][]) null;
+            field_n = (CreaturePartAnimationReference[][]) null;
           }
           param1.writeByte(this.effects.countWithOffset(0), 0);
           var5 = (EventEffect) (this.effects.beginForward((byte) 90));

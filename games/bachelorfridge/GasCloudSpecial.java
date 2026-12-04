@@ -7,7 +7,7 @@ final class GasCloudSpecial extends SpecialOrder {
     static int field_q;
 
     final static void c(byte param0) {
-        bg.a(param0 ^ 51);
+        ResetTileSweepTimer.a(param0 ^ 51);
         if (param0 != 73) {
           GasCloudSpecial.c((byte) -18);
         }

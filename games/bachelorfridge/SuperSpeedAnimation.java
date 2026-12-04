@@ -18,7 +18,7 @@ final class SuperSpeedAnimation extends EventAnimation {
           return;
         }
         var3 = (DamageEffect) (this.field_w.effects.beginForward((byte) 90));
-        al.a(-84, this.field_w.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(-84, this.field_w.moveId);
         if (!param0) {
           while (var3 != null) {
             var3.apply(var2, this.screen.field_h, 12);

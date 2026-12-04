@@ -52,11 +52,11 @@ final class PizzaPartyAnimation extends EventAnimation {
     private final void c(boolean param0) {
         int var2 = 0;
         IntPoint var3 = null;
-        haa var4 = null;
+        BoardTileDropAnimation var4 = null;
         int var5 = BachelorFridge.field_y;
         for (var2 = 0; this.field_w.field_u > var2; var2++) {
           var3 = this.field_w.field_s[var2];
-          var4 = new haa(this.screen, var3.field_c, var3.field_a, this.field_w.field_r == var2 ? true : false);
+          var4 = new BoardTileDropAnimation(this.screen, var3.field_c, var3.field_a, this.field_w.field_r == var2 ? true : false);
           ((TileEffect) ((Object) var4)).attachTileEffect(0);
         }
         if (!param0) {

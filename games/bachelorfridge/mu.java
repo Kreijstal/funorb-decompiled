@@ -123,7 +123,7 @@ final class mu {
           this.field_e = CreatureStatusVisual.a(0, param0);
           this.field_i = new CreatureProfile[50];
           for (var4_int = 0; var4_int < 50; var4_int++) {
-            this.field_i[var4_int] = gka.a(param0, 255);
+            this.field_i[var4_int] = FlyCaptureAnimation.decodeGameOptionEntry(param0, 255);
           }
           if (4 >= var3_int) {
             var4_intLifetime1 = param0.readUnsignedByte(16711935);
@@ -131,7 +131,7 @@ final class mu {
               var4_intLifetime1 < 3) {
               param0.readInt(99);
             }
-            gka.a(param0, 255);
+            FlyCaptureAnimation.decodeGameOptionEntry(param0, 255);
             param0.readLong(-104);
             param0.readLong(-97);
           }

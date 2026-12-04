@@ -74,7 +74,7 @@ final class DisableSpecial extends SpecialOrder {
           if (param4 != var11.status) {
             return var7;
           }
-          gv.exitFullscreenAndDisposeFrame(-111, param1, var7);
+          DoughnutDropAnimation.exitFullscreenAndDisposeFrame(-111, param1, var7);
           stackIn_37_0 = null;
           return (java.awt.Frame) (stackIn_37_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -127,7 +127,7 @@ final class DisableSpecial extends SpecialOrder {
           }
           var5 = new DisableEvent(this.moveId, new CreatureRef(var3), this.field_j);
           var6 = var4.countRechargeEligibleMoves(param1 ^ 119);
-          var7 = DiveBomberAnimation.a(var6, param0.field_w, param1 + 2147483645);
+          var7 = DiveBomberAnimation.nextIntBelowBound(var6, param0.field_w, param1 + 2147483645);
           var5.effects.addLast(new DisableMoveSlotEffect(new CreatureRef(var4), var7), true);
           stackIn_7_0 = var5;
           return (CreatureEvent) ((Object) stackIn_7_0);

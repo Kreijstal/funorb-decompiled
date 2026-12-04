@@ -515,7 +515,7 @@ final class FridgeScreen {
                   this.field_m.addLast(new FridgeCreature(new CreatureProfile(CreaturePartTransform.field_a[this.field_i[var3][var4].field_f.field_e]), var3, var4, this.field_i), true);
                   MartyrAnimation.a(3909, var3, this.field_i[var3][var4].field_f.field_e, (FridgeCreature) (this.field_m.beginBackward(6)), var4);
                   Crc32Table.a(9, (byte) 99);
-                  this.field_q.addLast(new FridgeStainPlacement(this.field_i[var3][var4].field_f.field_p, this.field_i[var3][var4].field_f.field_j, DiveBomberAnimation.a(6, m.field_a, -2147483648)), true);
+                  this.field_q.addLast(new FridgeStainPlacement(this.field_i[var3][var4].field_f.field_p, this.field_i[var3][var4].field_f.field_j, DiveBomberAnimation.nextIntBelowBound(6, m.field_a, -2147483648)), true);
                   this.field_i[var3][var4].field_f.field_a = false;
                 }
               }
@@ -656,7 +656,7 @@ final class FridgeScreen {
             return;
           }
           for (var5 = 0; var5 < var4Lifetime2; var5++) {
-            var6 = gka.a(param1, 255);
+            var6 = FlyCaptureAnimation.decodeGameOptionEntry(param1, 255);
             this.field_m.addLast(var6, true);
           }
           return;
@@ -797,7 +797,7 @@ final class FridgeScreen {
           this.field_m = new IntrusiveDeque();
           var3 = (CreatureProfile) (param1.field_m.beginForward((byte) 90));
           while (var3 != null) {
-            this.field_m.addLast(new FridgeCreature(var3, DiveBomberAnimation.a(6, var3.field_p, -2147483648), DiveBomberAnimation.a(10, var3.field_p, -2147483648), this.field_i), true);
+            this.field_m.addLast(new FridgeCreature(var3, DiveBomberAnimation.nextIntBelowBound(6, var3.field_p, -2147483648), DiveBomberAnimation.nextIntBelowBound(10, var3.field_p, -2147483648), this.field_i), true);
             var3 = (CreatureProfile) (param1.field_m.nextForward(0));
           }
           return;

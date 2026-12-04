@@ -28,7 +28,7 @@ final class LevitateAnimation extends EventAnimation {
           return;
         }
         var3 = (DamageEffect) (this.field_w.effects.beginForward((byte) 90));
-        al.a(-44, this.field_w.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(-44, this.field_w.moveId);
         if (param0 == -23403) {
           while (var3 != null) {
             var3.apply(var6, this.screen.field_h, param0 ^ -23399);

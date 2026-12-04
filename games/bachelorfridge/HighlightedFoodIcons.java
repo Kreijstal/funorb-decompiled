@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gr {
+final class HighlightedFoodIcons {
     static Sprite[] field_a;
 
     public static void b(int param0) {

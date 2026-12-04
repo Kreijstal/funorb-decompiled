@@ -27,7 +27,7 @@ final class ShieldAnimation extends EventAnimation {
         if (param0 >= -11) {
           field_v = (Sprite) null;
         } else {
-          al.a(110, this.field_x.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(110, this.field_x.moveId);
           while (var3 != null) {
             var7 = var3.target.resolveCreatureView(-27449, this.screen);
             if (var7 != null) {
@@ -40,7 +40,7 @@ final class ShieldAnimation extends EventAnimation {
           }
           return;
         }
-        al.a(110, this.field_x.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(110, this.field_x.moveId);
         while (var3 != null) {
           var8 = var3.target.resolveCreatureView(-27449, this.screen);
           if (var8 != null) {

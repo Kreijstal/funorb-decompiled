@@ -208,12 +208,12 @@ final class SnowAnimation extends EventAnimation {
         int var9;
         int var12;
         int var13;
-        aca var14;
+        TileParticleBurst var14;
         int var15;
         BattleState var17;
         int[][] var20;
         var15 = BachelorFridge.field_y;
-        al.a(-32, this.field_v.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(-32, this.field_v.moveId);
         var17 = this.screen.field_h;
         this.field_v.creature.resolveCreature(123, this.screen.field_h);
         var20 = this.field_v.d(1);
@@ -234,7 +234,7 @@ final class SnowAnimation extends EventAnimation {
                 var17.width > var12 &&
                 0 <= var13 &&
                 var17.height > var13) {
-                var14 = new aca(this.screen, var12, var13, true);
+                var14 = new TileParticleBurst(this.screen, var12, var13, true);
                 ((TileEffect) ((Object) var14)).attachTileEffect(0);
               }
             }
@@ -255,7 +255,7 @@ final class SnowAnimation extends EventAnimation {
         BattleCreature var2 = this.field_v.creature.resolveCreature(81, this.screen.field_h);
         if (!var2.isDown(param0 - 93)) {
           var3 = (EventEffect) (this.field_v.effects.beginForward((byte) 90));
-          al.a(param0 - 69, this.field_v.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(param0 - 69, this.field_v.moveId);
           while (var3 != null) {
             var3.apply(var2, this.screen.field_h, 12);
             var3 = (EventEffect) (this.field_v.effects.nextForward(0));

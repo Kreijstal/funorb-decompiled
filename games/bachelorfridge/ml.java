@@ -15,11 +15,11 @@ final class ml {
           gk.field_b = gk.field_b + (var2_int >> 3);
           TextureEllipse.field_k = TextureEllipse.field_k + (param0.readUnsignedShort((byte) 117) << 2);
           var2_intLifetime1 = param0.readUnsignedByte(param1 + 14647551);
-          al.field_a = var2_intLifetime1 << 15 & param1;
+          CreaturePartAnimationReference.field_a = var2_intLifetime1 << 15 & param1;
           TextureEllipse.field_k = TextureEllipse.field_k + (var2_intLifetime1 >> 6);
-          al.field_a = al.field_a + (param0.readUnsignedByte(param1 + 14647551) << 7);
+          CreaturePartAnimationReference.field_a = CreaturePartAnimationReference.field_a + (param0.readUnsignedByte(param1 + 14647551) << 7);
           var2_intLifetime2 = param0.readUnsignedByte(16711935);
-          al.field_a = al.field_a + (var2_intLifetime2 >> 1);
+          CreaturePartAnimationReference.field_a = CreaturePartAnimationReference.field_a + (var2_intLifetime2 >> 1);
           kka.field_g = var2_intLifetime2 << 16 & 65536;
           kka.field_g = kka.field_g + param0.readUnsignedShort((byte) 65);
         } catch (RuntimeException runtimeException) {

@@ -38,7 +38,7 @@ final class SpiltMilkAnimation extends EventAnimation {
           field_w = (String) null;
         } else {
           var3_ref = (DamageEffect) (this.field_x.effects.beginForward((byte) 90));
-          al.a(-36, this.field_x.moveId);
+          CreaturePartAnimationReference.findMoveDefinitionById(-36, this.field_x.moveId);
           while (var3_ref != null) {
             var3_ref.apply(var2, this.screen.field_h, 12);
             var6 = var3_ref.target.resolveCreatureView(-27449, this.screen);
@@ -49,7 +49,7 @@ final class SpiltMilkAnimation extends EventAnimation {
           return;
         }
         var3_refLifetime1 = (DamageEffect) (this.field_x.effects.beginForward((byte) 90));
-        al.a(-36, this.field_x.moveId);
+        CreaturePartAnimationReference.findMoveDefinitionById(-36, this.field_x.moveId);
         while (var3_refLifetime1 != null) {
           var3_refLifetime1.apply(var2, this.screen.field_h, 12);
           var7 = var3_refLifetime1.target.resolveCreatureView(-27449, this.screen);

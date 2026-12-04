@@ -327,7 +327,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
         int var2;
         this.field_p = this.findAchievementAtPoint((byte) -117, CreatureProfileDialog.field_p, gd.field_m);
         if (1 == lf.field_c) {
-          ol.a(AirstrikeSpecial.field_r[0], true);
+          ol.playSoundEffect(AirstrikeSpecial.field_r[0], true);
           var2 = this.findAchievementAtPoint((byte) -123, PointerXState.field_a, QuickChatCategoryDefinition.field_r);
           if (this.field_t == var2) {
             this.field_t = -1;
@@ -377,7 +377,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             }
             this.field_l = (Sprite) ((Object) new ArgbSprite(var5 << 1, var6 << 1));
             this.field_l.bindAsRenderTarget();
-            var8Lifetime1 = DiveBomberAnimation.a(768, m.field_a, -2147483648) - 384;
+            var8Lifetime1 = DiveBomberAnimation.nextIntBelowBound(768, m.field_a, -2147483648) - 384;
             MassPoisonEvent.a(false, var6 << 3, var5 << 4, 4096, 4096, var6 << 4, var5 << 3, var8Lifetime1, var7);
             ((BitmapFont) ((Object) var3)).drawCentred(param1, var5, (9 * var6 >> 3) - 2, -16711423, -1);
             db.b(104);

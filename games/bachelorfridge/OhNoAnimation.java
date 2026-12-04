@@ -6,7 +6,7 @@ final class OhNoAnimation extends EventAnimation {
     private OhNoEvent field_v;
 
     private final void f(int param0) {
-        SpecialMoveDefinition var4 = (SpecialMoveDefinition) (al.a(103, this.field_v.moveId));
+        SpecialMoveDefinition var4 = (SpecialMoveDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(103, this.field_v.moveId));
         var4 = var4;
         this.field_v.creature.resolveCreature(19, this.screen.field_h);
         this.field_v.d((byte) 2);
