@@ -63,7 +63,7 @@ final class CachedResourceArchiveFactory {
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, Object[] param3, int param4) {
+    final static void quicksortPairedIntAndObjectRange(int param0, int param1, int[] param2, Object[] param3, int param4) {
         int var10 = 0;
         int incrementValue$0 = 0;
         int stackIn_8_0 = 0;
@@ -114,8 +114,8 @@ final class CachedResourceArchiveFactory {
             param2[var6] = var7;
             param3[param1] = param3[var6];
             param3[var6] = var8;
-            CachedResourceArchiveFactory.a(param0 ^ 0, var6 - 1, param2, param3, param4);
-            CachedResourceArchiveFactory.a(256, param1, param2, param3, 1 + var6);
+            CachedResourceArchiveFactory.quicksortPairedIntAndObjectRange(param0 ^ 0, var6 - 1, param2, param3, param4);
+            CachedResourceArchiveFactory.quicksortPairedIntAndObjectRange(256, param1, param2, param3, 1 + var6);
             return;
           }
           return;

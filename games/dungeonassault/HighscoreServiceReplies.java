@@ -87,7 +87,7 @@ final class HighscoreServiceReplies {
               break;
             }
             if (var4_ref == null) {
-              AsyncUrlDownload.a(-68);
+              AsyncUrlDownload.closeGameSocket(-68);
               return;
             }
             var5 = var27.readUnsignedByte(true);
@@ -186,11 +186,11 @@ final class HighscoreServiceReplies {
               var4.unlink(false);
               return;
             }
-            AsyncUrlDownload.a(-96);
+            AsyncUrlDownload.closeGameSocket(-96);
             return;
           }
           LogoMeshMaterial.reportClientError((Throwable) null, 1, "HS1: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
-          AsyncUrlDownload.a(-33);
+          AsyncUrlDownload.closeGameSocket(-33);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -306,7 +306,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
             field_l = (String) null;
           }
           ClientScreenTransitionState.checkMenuThemeGuard(param8, param17, param10, -8);
-          IntroSlideshow.a(param2, -122, param7, param4);
+          IntroSlideshow.setClientTextColors(param2, -122, param7, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

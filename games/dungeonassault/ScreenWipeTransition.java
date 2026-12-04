@@ -119,7 +119,7 @@ final class ScreenWipeTransition {
         }
     }
 
-    final static void a(byte param0, int param1, int param2) {
+    final static void setOverlayPointerCoordinates(byte param0, int param1, int param2) {
         EmailLoginCredentials.field_m = param1;
         if (param0 <= 5) {
           field_c = (String) null;

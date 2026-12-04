@@ -176,7 +176,7 @@ final class BufferedRandomAccessFile {
     }
 
     final static void openAccountLoginDialog(int param0, boolean param1, String param2, boolean param3) {
-        ValidationStatusWidget.a(-1);
+        ValidationStatusWidget.resetAccountFlowState(-1);
         IndexedParticleEmitter.field_w.closeAllDialogs(1);
         LoginDialogState.field_e = new LoginPanel(DiskArchiveRequest.field_C, (String) null, MenuScreen.field_t, param3, param1);
         if (param0 != 8192) {
@@ -216,7 +216,7 @@ final class BufferedRandomAccessFile {
           if (var2 == 0) {
             var4_ref_kj = (ProgressLookupRequest) (DiskCacheWorker.field_i.beginBackward(-24172));
             if (var4_ref_kj == null) {
-              AsyncUrlDownload.a(-21);
+              AsyncUrlDownload.closeGameSocket(-21);
               return;
             }
             var5_int = AchievementDisplayState.field_b - var9.position;
@@ -244,14 +244,14 @@ final class BufferedRandomAccessFile {
               break;
             }
             if (var5 == null) {
-              AsyncUrlDownload.a(-23);
+              AsyncUrlDownload.closeGameSocket(-23);
               return;
             }
             var5.unlink(false);
             return;
           }
           LogoMeshMaterial.reportClientError((Throwable) null, 1, "LR1: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
-          AsyncUrlDownload.a(-51);
+          AsyncUrlDownload.closeGameSocket(-51);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

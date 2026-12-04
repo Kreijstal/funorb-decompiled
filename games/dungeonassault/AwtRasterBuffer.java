@@ -28,7 +28,7 @@ abstract class AwtRasterBuffer {
         if (param3 < 26) {
           return;
         }
-        RaidTargetSelectionState.a(param1, 0, -14561, 0, param0, param2);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(param1, 0, -14561, 0, param0, param2);
     }
 
     public static void clearStaticReferences(int param0) {

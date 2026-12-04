@@ -62,7 +62,7 @@ final class TexturedTitleSprite {
           if (ImageProducerRasterBuffer.field_p != null) {
             SocketArchiveNetworkClient.setLoadingStatus(param1 ^ 1041792331, 92.0f, AgeValidator.field_n);
             RaidPresentationResources.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), param1 ^ 1041775506);
-            ArchiveRequest.c((byte) 117);
+            ArchiveRequest.loadRaiderAnimationResources((byte) 117);
             ImageProducerRasterBuffer.field_p = null;
             QuickChatPhraseDefinition.resetFrameTimingHistory(0);
             return false;

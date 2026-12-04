@@ -330,7 +330,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         }
         this.field_n = null;
         this.field_s.detachWidget((byte) 30);
-        this.field_s = ValidationStatusWidget.a(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), -ClientSocialListSupport.field_i.field_v + this.field_i + this.field_j, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -124, TexturedTitleSprite.field_g);
+        this.field_s = ValidationStatusWidget.createLabeledMenuButton(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), -ClientSocialListSupport.field_i.field_v + this.field_i + this.field_j, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -124, TexturedTitleSprite.field_g);
         this.field_f.addFirst(this.field_s, false);
         this.field_y.clearAnimationFrameCaches((byte) -19);
         System.gc();
@@ -410,11 +410,11 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           DungeonAssaultScreen.drawInsetPanelShadow(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
           DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, 16, 14, 1, 2, 1);
           DecodedSpriteMetrics.drawVerticalFrameTrim(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
-          RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
-          RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, 6);
-          RaidTargetSelectionState.a(this.field_a, 2, param0 - 14598, 2, 0, 54);
-          RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, this.field_i - 16);
-          RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
+          RaidTargetSelectionState.drawTiledHorizontalFrame(-16 + this.field_a, 2, -14561, 2, 8, 0);
+          RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, -14561, 2, 0, 6);
+          RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, param0 - 14598, 2, 0, 54);
+          RaidTargetSelectionState.drawTiledHorizontalFrame(-16 + this.field_a, 2, -14561, 2, 8, this.field_i - 16);
+          RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
           DecodedSpriteMetrics.drawVerticalFrameTrim(40, 70, 14, 1, 2, 1);
           DecodedSpriteMetrics.drawVerticalFrameTrim(40, this.field_a - 78, 14, 1, 2, 1);
           ReflectionCheckRequest.field_m.draw(8, 21);
@@ -430,11 +430,11 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         DungeonAssaultScreen.drawInsetPanelShadow(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
         DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, 16, 14, 1, 2, 1);
         DecodedSpriteMetrics.drawVerticalFrameTrim(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
-        RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
-        RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, 6);
-        RaidTargetSelectionState.a(this.field_a, 2, param0 - 14598, 2, 0, 54);
-        RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, this.field_i - 16);
-        RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(-16 + this.field_a, 2, -14561, 2, 8, 0);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, -14561, 2, 0, 6);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, param0 - 14598, 2, 0, 54);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(-16 + this.field_a, 2, -14561, 2, 8, this.field_i - 16);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
         DecodedSpriteMetrics.drawVerticalFrameTrim(40, 70, 14, 1, 2, 1);
         DecodedSpriteMetrics.drawVerticalFrameTrim(40, this.field_a - 78, 14, 1, 2, 1);
         ReflectionCheckRequest.field_m.draw(8, 21);
@@ -484,12 +484,12 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           this.field_y = AccountRegistrationPanel.field_M[0];
           this.field_o = new SpriteAnimationPlayer(this.field_y);
           if (this.field_p.field_Y.field_l <= 0) {
-            this.field_s = ValidationStatusWidget.a((this.field_a - ClientSocialListSupport.field_i.field_y >> 1) + this.field_k, -ClientSocialListSupport.field_i.field_v + this.field_j + this.field_i, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -75, QueuedAchievementQuery.field_n);
+            this.field_s = ValidationStatusWidget.createLabeledMenuButton((this.field_a - ClientSocialListSupport.field_i.field_y >> 1) + this.field_k, -ClientSocialListSupport.field_i.field_v + this.field_j + this.field_i, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -75, QueuedAchievementQuery.field_n);
             this.field_f.addFirst(this.field_s, false);
             this.field_f.addFirst(this.field_n, false);
             this.field_t = 0;
           } else {
-            this.field_s = ValidationStatusWidget.a(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), this.field_j + this.field_i - ClientSocialListSupport.field_i.field_v, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -47, RaiderSelectionWidget.field_X);
+            this.field_s = ValidationStatusWidget.createLabeledMenuButton(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), this.field_j + this.field_i - ClientSocialListSupport.field_i.field_v, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -47, RaiderSelectionWidget.field_X);
             this.field_f.addFirst(this.field_s, false);
             this.field_t = 5;
           }
@@ -517,7 +517,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
 
     private final void showRaidResultCloseButton(byte param0) {
         this.field_s.detachWidget((byte) 30);
-        this.field_s = ValidationStatusWidget.a((this.field_a - ClientSocialListSupport.field_i.field_y >> 1) + this.field_k, -ClientSocialListSupport.field_i.field_v + (this.field_i + this.field_j), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -64, TexturedTitleSprite.field_g);
+        this.field_s = ValidationStatusWidget.createLabeledMenuButton((this.field_a - ClientSocialListSupport.field_i.field_y >> 1) + this.field_k, -ClientSocialListSupport.field_i.field_v + (this.field_i + this.field_j), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -64, TexturedTitleSprite.field_g);
         if (param0 > -86) {
           this.buildDialogBackground((byte) -86);
           this.field_f.addFirst(this.field_s, false);

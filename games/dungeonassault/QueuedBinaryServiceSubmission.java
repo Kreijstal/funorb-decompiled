@@ -15,7 +15,7 @@ final class QueuedBinaryServiceSubmission extends IntrusiveNode {
         return DungeonLocalizationResources.field_f;
     }
 
-    final static void a(int param0) {
+    final static void queueAlternateLoginMenuAction(int param0) {
         int var1 = 95 % ((param0 - 38) / 34);
         DungeonFrameDrawing.setClientOverlayStage(97, 4);
     }
@@ -61,7 +61,7 @@ final class QueuedBinaryServiceSubmission extends IntrusiveNode {
         throw new Error();
     }
 
-    final static void a(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static void rasterizeHalfBlendedTriangle(int param0, int[] param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         RuntimeException stackIn_96_0 = null;
         StringBuilder stackIn_96_1 = null;
         String stackIn_97_2 = null;

@@ -199,7 +199,7 @@ final class LayeredWidgetTreeNode extends WidgetTreeNode {
           PlayerDungeonProfile.field_C.bindAsRenderTarget();
           var2.drawOpaque(0, -ClientSceneResources.field_g.field_v);
           PlayerDungeonProfile.field_C.field_A = ClientSceneResources.field_g.field_v;
-          CachedArchiveSource.c(true);
+          CachedArchiveSource.popRasterState(true);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ob.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

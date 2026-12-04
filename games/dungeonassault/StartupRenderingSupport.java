@@ -38,7 +38,7 @@ final class StartupRenderingSupport {
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0, 256 - var5);
         }
-        CachedArchiveSource.c(true);
+        CachedArchiveSource.popRasterState(true);
         if (MouseWheelInput.field_d < 150) {
           IncomingGamePacketState.field_a.drawHalfSize(var3, var4);
         } else {

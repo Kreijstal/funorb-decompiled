@@ -28,7 +28,7 @@ final class DecodedSpritePixelBuffers extends IntrusiveNode {
         field_j = null;
     }
 
-    final static int a(byte param0, int param1) {
+    final static int getEncounterVariantOffset(byte param0, int param1) {
         if (param0 == 15) {
           return param1 == 0 ? 0 : param1 != 1 ? param1 == 2 ? 6 : 9 : 3;
         }

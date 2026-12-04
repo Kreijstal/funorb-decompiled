@@ -270,7 +270,7 @@ final class MusicPatch extends IntrusiveNode {
           if (var6 == null) {
             return false;
           }
-          ValidationStatusWidget.a(param1 + 105, var6);
+          ValidationStatusWidget.decodeIndexedSpriteSheet(param1 + 105, var6);
           if (param1 == 1) {
             return true;
           }

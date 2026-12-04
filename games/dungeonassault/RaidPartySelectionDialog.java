@@ -455,8 +455,8 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         try {
           this.field_t = param1;
           this.field_w = param0;
-          this.field_p = ValidationStatusWidget.a(140, -20 + (-ClientSocialListSupport.field_i.field_v + this.field_j) + this.field_i, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -112, MatchingFieldValidator.field_r.toUpperCase());
-          this.field_o = ValidationStatusWidget.a(-ClientSocialListSupport.field_i.field_y + 500, -ClientSocialListSupport.field_i.field_v + this.field_j + (this.field_i - 20), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -73, MasteryOrbWidget.field_P);
+          this.field_p = ValidationStatusWidget.createLabeledMenuButton(140, -20 + (-ClientSocialListSupport.field_i.field_v + this.field_j) + this.field_i, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -112, MatchingFieldValidator.field_r.toUpperCase());
+          this.field_o = ValidationStatusWidget.createLabeledMenuButton(-ClientSocialListSupport.field_i.field_y + 500, -ClientSocialListSupport.field_i.field_v + this.field_j + (this.field_i - 20), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -73, MasteryOrbWidget.field_P);
           this.field_f.addFirst(this.field_p, false);
           this.field_f.addFirst(this.field_o, false);
           this.refreshStableRaiders((PlayerDungeonProfile) null, 83);

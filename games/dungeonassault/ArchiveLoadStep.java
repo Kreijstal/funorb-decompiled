@@ -358,7 +358,7 @@ final class ArchiveLoadStep {
           PackedBitSet.field_h = ScaledAnimationFrameCache.field_i.copyMirroredHorizontally();
           SecondaryNodeDeque.field_a = DungeonWidget.createDownArrowSprite((byte) 127);
           LogoMeshMaterial.field_g = BoundedRandomAccessFile.createProhibitedActionIcon(true);
-          DungeonGridAndButtonResources.field_a = LoginDialogState.a(5, 1, 6, 5, 16744448);
+          DungeonGridAndButtonResources.field_a = LoginDialogState.createUpArrowSprite(5, 1, 6, 5, 16744448);
           BoundedRandomAccessFile.field_a = DungeonGridAndButtonResources.field_a.copy();
           BoundedRandomAccessFile.field_a.rotateClockwise();
           SavedRasterState.field_v = BoundedRandomAccessFile.field_a.copy();

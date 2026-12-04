@@ -99,13 +99,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != 2) {
           return;
         }
-        if (!AccountServiceResult.a(22084)) {
+        if (!AccountServiceResult.isClientAndArchiveStartupReady(22084)) {
           if (CheckboxRenderer.field_c >= 10) {
             if (!TextLayout.hasStartupLogoAnimationFinished(true)) {
               SecondaryNodeDeque.advanceStartupLogoFrame(-128);
             } else {
               if (AccountNameAvailabilityValidator.field_n != 0) {
-                AccountCreationFlow.a(CombatState.field_r, param0 + 119);
+                AccountCreationFlow.processAccountDialogInput(CombatState.field_r, param0 + 119);
               } else {
                 discarded$0 = this.processAccountUiActions(false, false, false);
               }
@@ -160,7 +160,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         StateStyledWidget.initializeArchiveServices(this.field_r, this.field_F, -69, this.field_z, this.field_p, IncomingGamePacketState.field_d, this.field_w, param1, SavedRasterState.field_A);
         MeshPriorityBucketSupport.initializePunctuationKeyMappings(param6 ^ 5031);
         ViewportSizingController.field_j = RaidRankingsRequest.createMouseWheelInput((byte) 109);
-        GzipDecompressor.a(AwtRasterBuffer.field_h, (byte) -126);
+        GzipDecompressor.attachCanvasInputListeners(AwtRasterBuffer.field_h, (byte) -126);
         MouseInput.field_a = param5;
         StartupArchiveIndex.field_a = param7;
         RichTextWidget.field_P = param2;
@@ -381,7 +381,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 return;
                               }
                               LogoMeshMaterial.reportClientError((Throwable) null, 1, "MGS1: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
-                              AsyncUrlDownload.a(124);
+                              AsyncUrlDownload.closeGameSocket(124);
                               return;
                             }
                             stackIn_32_0 = (var2 == 12);
@@ -413,7 +413,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           return;
         }
         LogoMeshMaterial.reportClientError((Throwable) null, 1, "MGS2: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
-        AsyncUrlDownload.a(-48);
+        AsyncUrlDownload.closeGameSocket(-48);
     }
 
     private final void handleOpenUrlPacket(int param0) {
@@ -472,7 +472,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = EmailFormatValidator.pollAccountCreationRequest(this.field_q, TutorialScrollResources.a(-87), SocketArchiveNetworkClient.hasOptedInToAccountEmails((byte) -73), NetworkArchiveRequest.getActiveAccountPassword(7142), EmailLoginCredentials.c(-29455), 57, DiskArchiveRequest.getAccountEmailInput((byte) 57));
+            var5_intLifetime1 = EmailFormatValidator.pollAccountCreationRequest(this.field_q, TutorialScrollResources.getAccountRegistrationAge(-87), SocketArchiveNetworkClient.hasOptedInToAccountEmails((byte) -73), NetworkArchiveRequest.getActiveAccountPassword(7142), EmailLoginCredentials.getAccountUsername(-29455), 57, DiskArchiveRequest.getAccountEmailInput((byte) 57));
             if (-1 != var5_intLifetime1) {
               FrameTimer.handleAccountCreationResponse(var5_intLifetime1, 29120, DungeonMaskArtwork.field_c, SocketArchiveNetworkClient.field_v);
               SocketArchiveNetworkClient.field_v = null;
@@ -488,7 +488,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (param2) {
               DefaultTextWidgetRenderer.field_c = false;
             } else {
-              var5_intLifetime2 = RichTextWidget.pollGameLoginHandshake(this.field_u, NetworkArchiveRequest.getActiveAccountPassword(7142), 106, this.field_q, false, EmailLoginCredentials.c(-29455));
+              var5_intLifetime2 = RichTextWidget.pollGameLoginHandshake(this.field_u, NetworkArchiveRequest.getActiveAccountPassword(7142), 106, this.field_q, false, EmailLoginCredentials.getAccountUsername(-29455));
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 == 0) {
                   IntrusiveNode.field_g = MusicPatchPcmStream.field_s;
@@ -543,7 +543,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 LoginCredentials.field_i = new AsyncUrlDownload(SavedRasterState.field_A, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
               if (LoginCredentials.field_i.pollDownloadCompletion(34)) {
-                var12 = LoginCredentials.field_i.c(3);
+                var12 = LoginCredentials.field_i.getDownloadedPacket(3);
                 if (var12 == null) {
                   var9 = (String) null;
                   AccountRegistrationPanel.handleCountryListDownload(15, (String) null);
@@ -617,7 +617,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         var5 = DungeonAssault.field_K;
         if (null != CachedSpriteReference.field_c) {
           if (RegistrationAgreementPane.field_R == null) {
-            var6 = DisplayNameValidationSupport.a(0);
+            var6 = DisplayNameValidationSupport.getActiveCanvasHost(0);
             var4 = var6.getSize();
             CachedSpriteReference.field_c.setRequestedSize(var4.height, true, var4.width);
           }
@@ -641,7 +641,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             !(DungeonGridDimensions.getKeyboardIdleTicks((byte) 31) <= var3) &&
             !(var3 >= ClientScreenTransitionState.getMouseIdleTicks((byte) 106))) {
             this.field_v = false;
-            AsyncUrlDownload.a(122);
+            AsyncUrlDownload.closeGameSocket(122);
             TextLayout.showLoginAfterConnectionReset(param1 + 73);
             QuickChatPhraseDefinition.handleGameLoginResult(2, true, ResizableModalDialog.field_V);
             DelegatingCanvas.checkLoginNoticeGuard((byte) -105);
@@ -824,7 +824,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           FixedPointVector3.field_a) {
           VerticalScrollbar.detachCanvasInputListeners(AwtRasterBuffer.field_h, -32);
           this.recreateGameCanvas((byte) 121);
-          GzipDecompressor.a(AwtRasterBuffer.field_h, (byte) -124);
+          GzipDecompressor.attachCanvasInputListeners(AwtRasterBuffer.field_h, (byte) -124);
         }
         if (CombatState.field_w[8]) {
           GameRequestBuffers.sendReadyReflectionCheckReplies(12841);
@@ -845,7 +845,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (DefaultTextWidgetRenderer.field_c) {
           return -1;
         }
-        var2 = RichTextWidget.pollGameLoginHandshake(this.field_u, NetworkArchiveRequest.getActiveAccountPassword(7142), 116, this.field_q, true, EmailLoginCredentials.c(-29455));
+        var2 = RichTextWidget.pollGameLoginHandshake(this.field_u, NetworkArchiveRequest.getActiveAccountPassword(7142), 116, this.field_q, true, EmailLoginCredentials.getAccountUsername(-29455));
         if (var2 == -1) {
           return -1;
         }

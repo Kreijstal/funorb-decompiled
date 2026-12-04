@@ -1052,7 +1052,7 @@ final class AgeValidator extends TextFieldValidator {
             var11 = new RgbSprite(4 + DelegatingCanvas.field_c.field_y, DelegatingCanvas.field_c.field_v + 4);
             var11.bindAsRenderTarget();
             DelegatingCanvas.field_c.drawGrayModulated(2, 2, BoundedRandomSupport.field_d);
-            StripedProgressWidget.a(1, 2, var11.field_y, var11, 0, var11.field_v, 0, false);
+            StripedProgressWidget.expandSpriteOutline(1, 2, var11.field_y, var11, 0, var11.field_v, 0, false);
             DelegatingCanvas.field_c = var11;
             HighscoreLookupRequest.field_j = DelegatingCanvas.field_c.copyMirroredHorizontally();
             var12 = new RgbSprite(195, 221);
@@ -1064,13 +1064,13 @@ final class AgeValidator extends TextFieldValidator {
             TextLineMetrics.field_l.drawCentred(StandardContentDialog.substituteIndexedPlaceholders(new String[]{SecondaryNodeDeque.field_f}, ClientSocialListSupport.field_b, 30496), var6, 130, 16777215, -1);
             Bzip2State.field_e.drawCentred(ArchiveSourceManager.field_l, var6, 180, 16777215, -1);
             TextLineMetrics.field_l.drawCentred(AchievementTitleArtwork.field_c, var6, 200, 16777215, -1);
-            StripedProgressWidget.a(1, 3, var12.field_y, var12, 0, var12.field_v, 0, false);
+            StripedProgressWidget.expandSpriteOutline(1, 3, var12.field_y, var12, 0, var12.field_v, 0, false);
             TutorialMessagePage.field_c.bindAsRenderTarget();
             var12.draw(18 - TutorialMessagePage.field_c.field_w, -TutorialMessagePage.field_c.field_A + 241);
             for (var7 = 0; var7 < PacketBuffer.field_l.length; var7++) {
               DungeonTooltip.field_b[var7].bindAsRenderTarget();
               TextLineMetrics.field_l.drawParagraph(PacketBuffer.field_l[var7], 3, 3, DungeonTooltip.field_b[var7].field_y - 6, -6 + DungeonTooltip.field_b[var7].field_v, BoundedRandomSupport.field_d, -1, 1, 1, TextLineMetrics.field_l.field_H + TextLineMetrics.field_l.field_E);
-              StripedProgressWidget.a(1, 3, DungeonTooltip.field_b[var7].field_y, DungeonTooltip.field_b[var7], 0, DungeonTooltip.field_b[var7].field_v, 0, false);
+              StripedProgressWidget.expandSpriteOutline(1, 3, DungeonTooltip.field_b[var7].field_y, DungeonTooltip.field_b[var7], 0, DungeonTooltip.field_b[var7].field_v, 0, false);
             }
             PacketBuffer.field_l = null;
             IntrusiveNode.field_d = DirectByteStorage.field_g.copy();
@@ -1142,7 +1142,7 @@ final class AgeValidator extends TextFieldValidator {
             var9 = new RgbSprite(MenuScreen.field_z.field_E, MenuScreen.field_z.field_G);
             var9.bindAsRenderTarget();
             Bzip2State.field_e.drawParagraph(var14, IsometricDungeonViewport.field_m, HighscoreSubmissionQueue.field_b, PackedBitSet.field_b, PlainTextTooltip.field_d, 16777215, -1, 1, 1, Bzip2State.field_e.field_H + Bzip2State.field_e.field_E);
-            StripedProgressWidget.a(1, 3, var9.field_E, var9, 0, var9.field_G, 0, false);
+            StripedProgressWidget.expandSpriteOutline(1, 3, var9.field_E, var9, 0, var9.field_G, 0, false);
             MenuScreen.field_z.bindAsRenderTarget();
             var9.draw(0, 0);
             IntroSequenceScreen.field_r = new RgbSprite(640, 480);
@@ -1164,7 +1164,7 @@ final class AgeValidator extends TextFieldValidator {
             IndexedParticleEmitter.field_m = null;
             var16.bindAsRenderTarget();
             TextLineMetrics.field_l.drawParagraph(var5_ref_String, 3, 3, var16.field_y - 6, var16.field_v - 6, 16777215, -1, 0, 1, TextLineMetrics.field_l.field_H + TextLineMetrics.field_l.field_E);
-            StripedProgressWidget.a(1, 3, var16.field_y, var16, 0, var16.field_v, 0, false);
+            StripedProgressWidget.expandSpriteOutline(1, 3, var16.field_y, var16, 0, var16.field_v, 0, false);
             ModalDialog.field_Q.bindAsRenderTarget();
             var16.draw(199 - ModalDialog.field_Q.field_w, 83 - ModalDialog.field_Q.field_A);
             SoftwareRasterizer.setRasterBuffer(var29, var2Lifetime2, var3Lifetime2);
@@ -1182,7 +1182,7 @@ final class AgeValidator extends TextFieldValidator {
             var7Lifetime2 = WhirlpoolHasher.field_b.field_E + (var6Lifetime2 + 20);
             ModalDialog.field_Q.bindAsRenderTarget();
             TextLineMetrics.field_l.drawString(ClientSecureRandomState.field_h, var7Lifetime2 - ModalDialog.field_Q.field_w, TextLineMetrics.field_l.field_H + 155 - (ModalDialog.field_Q.field_A - TextLineMetrics.field_l.field_E), 16777215, -1);
-            StripedProgressWidget.a(1, 3, var4, ModalDialog.field_Q, -ModalDialog.field_Q.field_w + (var7Lifetime2 - 4), 50, -ModalDialog.field_Q.field_A + 155, false);
+            StripedProgressWidget.expandSpriteOutline(1, 3, var4, ModalDialog.field_Q, -ModalDialog.field_Q.field_w + (var7Lifetime2 - 4), 50, -ModalDialog.field_Q.field_A + 155, false);
             var8Lifetime1 = -((-TextLineMetrics.field_l.field_E - TextLineMetrics.field_l.field_H + (-3 + WhirlpoolHasher.field_b.field_G)) / 2) + (155 - ModalDialog.field_Q.field_A);
             WhirlpoolHasher.field_b.draw(-ModalDialog.field_Q.field_w + var6Lifetime2, var8Lifetime1);
             SoftwareRasterizer.setRasterBuffer(var30, var2Lifetime3, var3Lifetime3);

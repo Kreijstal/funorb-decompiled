@@ -76,7 +76,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
               var13.unlink(false);
               return;
             }
-            AsyncUrlDownload.a(111);
+            AsyncUrlDownload.closeGameSocket(111);
             return;
           }
           if (1 == var2) {
@@ -85,17 +85,17 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
               var12.unlink(false);
               return;
             }
-            AsyncUrlDownload.a(-110);
+            AsyncUrlDownload.closeGameSocket(-110);
             return;
           }
           if (var2 != 2) {
             LogoMeshMaterial.reportClientError((Throwable) null, 1, "A1: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
-            AsyncUrlDownload.a(-16);
+            AsyncUrlDownload.closeGameSocket(-16);
             return;
           }
           var14 = (QueuedAchievementQuery) (OverheadDungeonViewport.field_c.beginBackward(-24172));
           if (var14 == null) {
-            AsyncUrlDownload.a(-43);
+            AsyncUrlDownload.closeGameSocket(-43);
             return;
           }
           IntrusiveNodeHashTable.createEightSlotWorkArray(-1);
@@ -142,11 +142,11 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
           DungeonAssaultScreen.drawInsetPanelShadow(23, 13, -46 + this.field_a, this.field_i - 34, 256, 32, 8, 128);
           DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, 16, 14, 1, 2, 1);
           DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, this.field_a - 24, 14, 1, 2, 1);
-          RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
-          RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, 6);
-          RaidTargetSelectionState.a(this.field_a, 2, param0 ^ -14534, 2, 0, 54);
-          RaidTargetSelectionState.a(this.field_a - 16, 2, param0 ^ -14534, 2, 8, this.field_i - 16);
-          RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
+          RaidTargetSelectionState.drawTiledHorizontalFrame(-16 + this.field_a, 2, -14561, 2, 8, 0);
+          RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, -14561, 2, 0, 6);
+          RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, param0 ^ -14534, 2, 0, 54);
+          RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a - 16, 2, param0 ^ -14534, 2, 8, this.field_i - 16);
+          RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
           DecodedSpriteMetrics.drawVerticalFrameTrim(40, 80, 14, 1, 2, 1);
           DecodedSpriteMetrics.drawVerticalFrameTrim(40, -88 + this.field_a, 14, 1, 2, 1);
           ReflectionCheckRequest.field_m.draw(8, 21);
@@ -170,11 +170,11 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         DungeonAssaultScreen.drawInsetPanelShadow(23, 13, -46 + this.field_a, this.field_i - 34, 256, 32, 8, 128);
         DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, 16, 14, 1, 2, 1);
         DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, this.field_a - 24, 14, 1, 2, 1);
-        RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
-        RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, 6);
-        RaidTargetSelectionState.a(this.field_a, 2, param0 ^ -14534, 2, 0, 54);
-        RaidTargetSelectionState.a(this.field_a - 16, 2, param0 ^ -14534, 2, 8, this.field_i - 16);
-        RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(-16 + this.field_a, 2, -14561, 2, 8, 0);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, -14561, 2, 0, 6);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, param0 ^ -14534, 2, 0, 54);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a - 16, 2, param0 ^ -14534, 2, 8, this.field_i - 16);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
         DecodedSpriteMetrics.drawVerticalFrameTrim(40, 80, 14, 1, 2, 1);
         DecodedSpriteMetrics.drawVerticalFrameTrim(40, -88 + this.field_a, 14, 1, 2, 1);
         ReflectionCheckRequest.field_m.draw(8, 21);
@@ -205,8 +205,8 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
           var6_int = 78 + (ClientSocialListSupport.field_i.field_v + MenuTextAndBackdropSupport.countWrappedTextLines(this.field_m, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
           this.centerDialogInGameArea(450, 0, var6_int);
           this.field_d = false;
-          this.field_n = ValidationStatusWidget.a(-ClientSocialListSupport.field_i.field_y + (-10 + (this.field_a >> 1)) + this.field_k, this.field_i + (this.field_j - 16) - (ClientSocialListSupport.field_i.field_v >> 1), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -67, param2);
-          this.field_s = ValidationStatusWidget.a(this.field_k - (-(this.field_a >> 1) - 10), -(ClientSocialListSupport.field_i.field_v >> 1) - 16 + (this.field_j + this.field_i), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -93, param3);
+          this.field_n = ValidationStatusWidget.createLabeledMenuButton(-ClientSocialListSupport.field_i.field_y + (-10 + (this.field_a >> 1)) + this.field_k, this.field_i + (this.field_j - 16) - (ClientSocialListSupport.field_i.field_v >> 1), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -67, param2);
+          this.field_s = ValidationStatusWidget.createLabeledMenuButton(this.field_k - (-(this.field_a >> 1) - 10), -(ClientSocialListSupport.field_i.field_v >> 1) - 16 + (this.field_j + this.field_i), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -93, param3);
           this.field_f.addFirst(this.field_n, false);
           this.field_f.addFirst(this.field_s, false);
           return;

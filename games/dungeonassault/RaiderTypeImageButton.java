@@ -10,7 +10,7 @@ final class RaiderTypeImageButton extends DungeonImageButton {
     static boolean field_O;
     static String field_R;
 
-    final static int a(int param0, int param1, boolean param2) {
+    final static int calculateFixedPointAtan2(int param0, int param1, boolean param2) {
         if (!param2) {
           return 117;
         }
@@ -163,7 +163,7 @@ final class RaiderTypeImageButton extends DungeonImageButton {
         }
     }
 
-    final static void a(int param0, PlayerDungeonProfile param1) {
+    final static void updateRaiderRosterAnimations(int param0, PlayerDungeonProfile param1) {
         int var2_int = 0;
         SpriteAnimation var3 = null;
         int var4 = 0;
@@ -242,7 +242,7 @@ final class RaiderTypeImageButton extends DungeonImageButton {
         SoftwareRasterizer.fillRectangle(var10, var9, 32, 32, 0);
     }
 
-    final static String a(BitmapFont param0, byte param1, String param2, int param3, int param4, int param5) {
+    final static String formatColoredPlayerTitleToWidth(BitmapFont param0, byte param1, String param2, int param3, int param4, int param5) {
         int var6_int = 0;
         RuntimeException var6 = null;
         String stackIn_1_0 = null;

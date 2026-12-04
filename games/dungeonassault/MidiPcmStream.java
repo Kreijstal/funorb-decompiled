@@ -1316,7 +1316,7 @@ final class MidiPcmStream extends PcmStream {
         }
     }
 
-    final synchronized void b(int param0, int param1) {
+    final synchronized void setMidiTimeScale(int param0, int param1) {
         this.field_x = param0;
         if (param1 != 0) {
           this.startTrack(true, -114, (MusicTrack) null, false);

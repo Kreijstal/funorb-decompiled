@@ -17,7 +17,7 @@ final class IntrusiveNodeHashTable {
     static int[] field_m;
     static int field_l;
 
-    final static void a(int param0, int param1, int param2, RgbSprite param3, int param4, int param5) {
+    final static void drawRaidStatIconAndValue(int param0, int param1, int param2, RgbSprite param3, int param4, int param5) {
         try {
           param3.draw(param4, param5);
           DungeonOverviewScreen.field_v.drawString(Integer.toString(param0), 20 + param4, (param3.field_v + ChatMessage.field_b.field_H >> 1) + param5, param2, param1);
@@ -86,7 +86,7 @@ final class IntrusiveNodeHashTable {
         field_j = null;
         if (param0 != 23413) {
           RgbSprite var2 = (RgbSprite) null;
-          IntrusiveNodeHashTable.a(-5, (RgbSprite) null);
+          IntrusiveNodeHashTable.setMembershipGameLogo(-5, (RgbSprite) null);
           field_f = null;
           field_e = null;
           return;
@@ -95,7 +95,7 @@ final class IntrusiveNodeHashTable {
         field_e = null;
     }
 
-    final static void a(int param0, RgbSprite param1) {
+    final static void setMembershipGameLogo(int param0, RgbSprite param1) {
         try {
           if (param0 < 116) {
             field_m = (int[]) null;

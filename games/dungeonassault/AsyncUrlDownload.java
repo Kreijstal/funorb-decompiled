@@ -250,7 +250,7 @@ final class AsyncUrlDownload implements Runnable {
         return '_';
     }
 
-    final PacketBuffer c(int param0) {
+    final PacketBuffer getDownloadedPacket(int param0) {
         if (this.field_a != param0) {
           return null;
         }
@@ -297,7 +297,7 @@ final class AsyncUrlDownload implements Runnable {
         this.field_b = null;
     }
 
-    final static void a(int param0) {
+    final static void closeGameSocket(int param0) {
         if (GameSocketState.field_c != null) {
           GameSocketState.field_c.close(-6624);
           GameSocketState.field_c = null;
@@ -452,7 +452,7 @@ final class AsyncUrlDownload implements Runnable {
         }
     }
 
-    final static String b(int param0) {
+    final static String getStartupLoadingMessage(int param0) {
         if (~CheckboxRenderer.field_c > param0) {
           return ClientOverlayActionSupport.field_g;
         }

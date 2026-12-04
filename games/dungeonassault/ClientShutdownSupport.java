@@ -19,7 +19,7 @@ final class ClientShutdownSupport {
             DungeonRoomType.field_B.writeCipheredByte((byte) -87, 1);
             AccountCreationService.flushOutgoingGamePackets(0, 0);
           }
-          AsyncUrlDownload.a(param0 - 72);
+          AsyncUrlDownload.closeGameSocket(param0 - 72);
           if (param0 != 1) {
             field_b = (ConnectionStage) null;
             return;
@@ -33,7 +33,7 @@ final class ClientShutdownSupport {
           DungeonRoomType.field_B.writeCipheredByte((byte) -87, 1);
           AccountCreationService.flushOutgoingGamePackets(0, 0);
         }
-        AsyncUrlDownload.a(param0 - 72);
+        AsyncUrlDownload.closeGameSocket(param0 - 72);
         if (param0 == 1) {
           return;
         }

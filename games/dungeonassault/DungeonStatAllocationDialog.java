@@ -18,8 +18,8 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
           this.field_p = param0;
           this.field_n = param1;
           this.field_q = param2;
-          this.field_m = ValidationStatusWidget.a((-ClientSocialListSupport.field_i.field_y + this.field_a >> 1) + this.field_k, -(2 * ClientSocialListSupport.field_i.field_v) + (this.field_i + this.field_j) - 24, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -39, "Accept");
-          this.field_r = ValidationStatusWidget.a((this.field_a - ClientSocialListSupport.field_i.field_y >> 1) + this.field_k, -16 + (this.field_i + (this.field_j - ClientSocialListSupport.field_i.field_v)), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -70, "Cancel");
+          this.field_m = ValidationStatusWidget.createLabeledMenuButton((-ClientSocialListSupport.field_i.field_y + this.field_a >> 1) + this.field_k, -(2 * ClientSocialListSupport.field_i.field_v) + (this.field_i + this.field_j) - 24, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -39, "Accept");
+          this.field_r = ValidationStatusWidget.createLabeledMenuButton((this.field_a - ClientSocialListSupport.field_i.field_y >> 1) + this.field_k, -16 + (this.field_i + (this.field_j - ClientSocialListSupport.field_i.field_v)), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -70, "Cancel");
           this.field_f.addFirst(this.field_m, false);
           this.field_f.addFirst(this.field_r, false);
         } catch (RuntimeException runtimeException) {
@@ -49,7 +49,7 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
           }
           ButtonGroupLink.field_l.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          CachedArchiveSource.c(true);
+          CachedArchiveSource.popRasterState(true);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "hn.C(" + param0 + ')');
         }

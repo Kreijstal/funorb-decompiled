@@ -235,7 +235,7 @@ abstract class TextLayout {
         }
         if (AccountNameAvailabilityValidator.field_n == 10 ||
           !SecondaryNodeDeque.isStartupDisplayAllowed(false)) {
-          IntroSlideshow.a((byte) -86);
+          IntroSlideshow.openStartupLoginDialog((byte) -86);
           AccountNameAvailabilityValidator.field_n = 11;
         }
         RaiderTypeImageButton.field_O = true;
@@ -309,7 +309,7 @@ abstract class TextLayout {
             }
             var1_int = 1;
           }
-          RaiderDefinition.field_h.updatePointerSelection(-7734, ProgressDialog.c(AchievementIconEntry.field_k, param0 ^ 2118074, SoundCache.field_c), ProgressDialog.c(SpriteAnimation.field_h, 2113632, RaiderSelectionWidget.field_S));
+          RaiderDefinition.field_h.updatePointerSelection(-7734, ProgressDialog.findNoticeMenuItemAt(AchievementIconEntry.field_k, param0 ^ 2118074, SoundCache.field_c), ProgressDialog.findNoticeMenuItemAt(SpriteAnimation.field_h, 2113632, RaiderSelectionWidget.field_S));
           if (RaiderDefinition.field_h.isActivationRequested(param0 - 4689)) {
             var1_int = 1;
           }

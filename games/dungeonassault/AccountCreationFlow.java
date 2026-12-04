@@ -18,7 +18,7 @@ final class AccountCreationFlow {
         field_d = null;
     }
 
-    final static void a(int param0, int param1) {
+    final static void processAccountDialogInput(int param0, int param1) {
         ArchiveLoadQueue.pollAccountDialogAction(false);
         if (param1 <= 120) {
           String var3 = (String) null;

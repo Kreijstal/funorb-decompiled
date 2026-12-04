@@ -22,7 +22,7 @@ final class HighscorePlayerNameRecord {
     final static void drawDialogBackdropAndLayers(boolean param0, boolean param1, boolean param2) {
         if (!param2) {
           SoftwareRasterizer.clearRaster();
-          ByteStorage.a(param2, (byte) -106);
+          ByteStorage.drawAccountOverlayWidgets(param2, (byte) -106);
           if (param0) {
             field_b = (String) null;
             return;
@@ -30,7 +30,7 @@ final class HighscorePlayerNameRecord {
           return;
         }
         SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0, 192);
-        ByteStorage.a(param2, (byte) -106);
+        ByteStorage.drawAccountOverlayWidgets(param2, (byte) -106);
         if (param0) {
           field_b = (String) null;
           return;

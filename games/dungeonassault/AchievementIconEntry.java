@@ -27,7 +27,7 @@ final class AchievementIconEntry extends IntrusiveNode {
         var4 = param0;
         if (var4 == 2) {
           var4 = param2 ? 1 : 0;
-          stackIn_34_0 = (FixedPointVector3.a(false)) ? 12 : 0;
+          stackIn_34_0 = (FixedPointVector3.usesStandardClientDisplay(false)) ? 12 : 0;
           DungeonImageButton.switchDungeonScreen(stackIn_34_0, 0, -1, var4 != 0);
         } else {
           if (var4 == 4) {
@@ -122,7 +122,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                             }
                                           } else {
                                             if (!ScrollableWidgetContainer.isOfflineMode(true)) {
-                                              stackIn_67_0 = (!FixedPointVector3.a(false)) ? 0 : 12;
+                                              stackIn_67_0 = (!FixedPointVector3.usesStandardClientDisplay(false)) ? 0 : 12;
                                               DungeonImageButton.switchDungeonScreen(stackIn_67_0, 0, -3, false);
                                             } else {
                                               GlowingOrbAnimation.field_f[Bzip2State.field_z].field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(DecodedSpritePixelBuffers.field_k.toUpperCase(), DecodedSpritePixelBuffers.field_r, CachedResourceArchiveFactory.field_e.toUpperCase(), RaiderSelectionWidget.field_X, 0));
@@ -355,7 +355,7 @@ final class AchievementIconEntry extends IntrusiveNode {
           var2 = ProgressDialog.field_ob;
           if (var2 != null &&
             var2.field_n != null) {
-            BoundedRandomSupport.a(var2.field_n, 95);
+            BoundedRandomSupport.setCurrentTooltipContent(var2.field_n, 95);
           }
           if (DebouncedFieldValidator.field_e != null &&
             TutorialMessagePage.field_h == 20 &&

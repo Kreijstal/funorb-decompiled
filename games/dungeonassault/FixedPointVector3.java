@@ -9,9 +9,9 @@ final class FixedPointVector3 {
     int field_d;
     static String field_c;
 
-    final static boolean a(boolean param0) {
+    final static boolean usesStandardClientDisplay(boolean param0) {
         if (param0) {
-          FixedPointVector3.a(false);
+          FixedPointVector3.usesStandardClientDisplay(false);
           if (!ScrollableWidgetContainer.isOfflineMode(true)) {
             return StrongCacheEntry.field_G <= 0 ? true : false;
           }
@@ -75,7 +75,7 @@ final class FixedPointVector3 {
         field_c = null;
     }
 
-    final static String a(int param0, long param1, int param2, int param3, boolean param4) {
+    final static String formatLocalizedFixedPointNumber(int param0, long param1, int param2, int param3, boolean param4) {
         StringBuilder discarded$1 = null;
         StringBuilder discarded$0 = null;
         StringBuilder discarded$2 = null;

@@ -15,22 +15,22 @@ final class DungeonAssetInitialization {
         var9 = DungeonAssault.field_K;
         if (param3 >= param7) {
           if (param3 < param6) {
-            QueuedBinaryServiceSubmission.a(param7, SoftwareRasterizer.field_b, param5, param6, param1, param3, param0, param2, 16);
+            QueuedBinaryServiceSubmission.rasterizeHalfBlendedTriangle(param7, SoftwareRasterizer.field_b, param5, param6, param1, param3, param0, param2, 16);
           } else {
             if (param6 > param7) {
-              QueuedBinaryServiceSubmission.a(param7, SoftwareRasterizer.field_b, param5, param3, param2, param6, param0, param1, 16);
+              QueuedBinaryServiceSubmission.rasterizeHalfBlendedTriangle(param7, SoftwareRasterizer.field_b, param5, param3, param2, param6, param0, param1, 16);
             } else {
-              QueuedBinaryServiceSubmission.a(param6, SoftwareRasterizer.field_b, param5, param3, param0, param7, param2, param1, 16);
+              QueuedBinaryServiceSubmission.rasterizeHalfBlendedTriangle(param6, SoftwareRasterizer.field_b, param5, param3, param0, param7, param2, param1, 16);
             }
           }
         } else {
           if (param7 < param6) {
-            QueuedBinaryServiceSubmission.a(param3, SoftwareRasterizer.field_b, param5, param6, param0, param7, param1, param2, 16);
+            QueuedBinaryServiceSubmission.rasterizeHalfBlendedTriangle(param3, SoftwareRasterizer.field_b, param5, param6, param0, param7, param1, param2, 16);
           } else {
             if (param3 >= param6) {
-              QueuedBinaryServiceSubmission.a(param6, SoftwareRasterizer.field_b, param5, param7, param1, param3, param2, param0, 16);
+              QueuedBinaryServiceSubmission.rasterizeHalfBlendedTriangle(param6, SoftwareRasterizer.field_b, param5, param7, param1, param3, param2, param0, 16);
             } else {
-              QueuedBinaryServiceSubmission.a(param3, SoftwareRasterizer.field_b, param5, param7, param2, param6, param1, param0, 16);
+              QueuedBinaryServiceSubmission.rasterizeHalfBlendedTriangle(param3, SoftwareRasterizer.field_b, param5, param7, param2, param6, param1, param0, 16);
             }
           }
         }

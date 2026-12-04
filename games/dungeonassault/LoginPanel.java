@@ -57,10 +57,10 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             if (this.field_V != param0) {
               if (this.field_K == param0) {
                 if (this.field_X) {
-                  ArchiveLoadQueue.a(-1);
+                  ArchiveLoadQueue.queueAlternateRegistrationMenuAction(-1);
                 } else {
                   if (!this.field_M) {
-                    QueuedBinaryServiceSubmission.a(param1 - 178);
+                    QueuedBinaryServiceSubmission.queueAlternateLoginMenuAction(param1 - 178);
                   } else {
                     RaidRankingsQueue.showGuestPlayConfirmation(param1 + 218);
                   }

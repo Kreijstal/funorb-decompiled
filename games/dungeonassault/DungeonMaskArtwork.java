@@ -210,7 +210,7 @@ final class DungeonMaskArtwork {
               LinearSliderRenderer.field_d = false;
               var3_int = 1;
             }
-            BufferedRandomAccessFile.drawStartupProgressBar(AsyncUrlDownload.b(-3), DecodedSpriteMetrics.field_d, var3_int != 0, (byte) 105, RaiderDefinition.measureStartupAssetLoadPercent(-3));
+            BufferedRandomAccessFile.drawStartupProgressBar(AsyncUrlDownload.getStartupLoadingMessage(-3), DecodedSpriteMetrics.field_d, var3_int != 0, (byte) 105, RaiderDefinition.measureStartupAssetLoadPercent(-3));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

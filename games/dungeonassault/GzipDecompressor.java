@@ -10,7 +10,7 @@ final class GzipDecompressor {
     static RgbSprite field_e;
     static int field_a;
 
-    final static PackedBitSet a(int param0, Random param1) {
+    final static PackedBitSet generateRandomDungeonLayout(int param0, Random param1) {
         int fieldTemp$0 = 0;
         int var10 = 0;
         int var7 = 0;
@@ -171,7 +171,7 @@ final class GzipDecompressor {
         this(-1, 1000000, 1000000);
     }
 
-    final static void a(java.awt.Canvas param0, byte param1) {
+    final static void attachCanvasInputListeners(java.awt.Canvas param0, byte param1) {
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;

@@ -138,7 +138,7 @@ final class BoundedRandomSupport {
         field_b = null;
     }
 
-    final static void a(DungeonTooltip param0, int param1) {
+    final static void setCurrentTooltipContent(DungeonTooltip param0, int param1) {
         try {
           CheckboxWidget.field_O = param0;
           if (param1 != 95) {

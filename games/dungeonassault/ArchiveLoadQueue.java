@@ -107,7 +107,7 @@ final class ArchiveLoadQueue {
         field_f = null;
     }
 
-    final static void a(int param0) {
+    final static void queueAlternateRegistrationMenuAction(int param0) {
         if (param0 != -1) {
           ArchiveLoadQueue.pollAccountDialogAction(true);
           DungeonFrameDrawing.setClientOverlayStage(66, 17);

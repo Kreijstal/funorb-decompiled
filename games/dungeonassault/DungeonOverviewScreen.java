@@ -315,7 +315,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           var2_intLifetime1 = ((MasteryOrbWidget) (MidiNoteMask.field_j.field_l)).field_O;
           var3Lifetime1 = DungeonProfileState.field_d.field_J[var2_intLifetime1] + DungeonProfileState.field_d.field_F[var2_intLifetime1];
           var4 = (var3Lifetime1 * 1 + 10) * AchievementScreenEffects.field_g[var2_intLifetime1] / 10;
-          if (FixedPointVector3.a(false)) {
+          if (FixedPointVector3.usesStandardClientDisplay(false)) {
             if (var3Lifetime1 >= 5) {
               stackIn_35_0 = (AchievementIconEntry.field_m[var2_intLifetime1]) ? 1 : 0;
             } else {
@@ -587,7 +587,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         KeyboardInput.field_e.field_N = false;
         var5.field_w = false;
         this.field_p.addFirst(KeyboardInput.field_e, false);
-        ContentTransitionDialog.field_mb = ValidationStatusWidget.a(-(GameAppletShell.field_a.field_y / 2) + (363 + (200 - DeferredGamePacket.field_n.field_E >> 1)) + DeferredGamePacket.field_n.field_E / 2, 337, field_v, GameAppletShell.field_a, -81, RenownRankingsScreen.field_x.toUpperCase());
+        ContentTransitionDialog.field_mb = ValidationStatusWidget.createLabeledMenuButton(-(GameAppletShell.field_a.field_y / 2) + (363 + (200 - DeferredGamePacket.field_n.field_E >> 1)) + DeferredGamePacket.field_n.field_E / 2, 337, field_v, GameAppletShell.field_a, -81, RenownRankingsScreen.field_x.toUpperCase());
         var6 = ContentTransitionDialog.field_mb;
         ContentTransitionDialog.field_mb.field_D = false;
         var6.field_w = false;
@@ -869,7 +869,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var6 = stackIn_6_0;
         stackIn_9_0 = (!param3) ? 65793 : 12690143;
         var7 = stackIn_9_0;
-        var8 = RaiderTypeImageButton.a(field_v, (byte) 68, CrossfadingMidiPcmStream.field_u, param1, var5, SpriteAnimation.field_o.field_q - 25);
+        var8 = RaiderTypeImageButton.formatColoredPlayerTitleToWidth(field_v, (byte) 68, CrossfadingMidiPcmStream.field_u, param1, var5, SpriteAnimation.field_o.field_q - 25);
         var9 = field_v.stringWidth(var8);
         var10 = field_v.field_H + ChatMessage.field_b.field_E;
         var11 = new RgbSprite(var9, var10);
@@ -1029,7 +1029,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           SpriteAnimationPlayer.field_l[var4_int].drawGlowingOrb(var3, var2, true, 100);
           field_v.drawCentred(RaidRankingsQueue.field_b[var4_int], var2, var3 + 90, 0, -1);
           var5 = DungeonProfileState.field_d.field_J[var4_int] + DungeonProfileState.field_d.field_F[var4_int];
-          if (FixedPointVector3.a(false)) {
+          if (FixedPointVector3.usesStandardClientDisplay(false)) {
             if (AchievementIconEntry.field_m[var4_int]) {
               stackIn_11_0 = (var5 >= 5) ? 1 : 0;
             } else {

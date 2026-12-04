@@ -637,7 +637,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           var12 = new RgbSprite(var17.field_y - var9 * 2, var9);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9, 0);
-          CachedArchiveSource.c(true);
+          CachedArchiveSource.popRasterState(true);
           SkinnedButtonRenderer.field_C = new RgbSprite[]{var15, var12, var11};
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -739,7 +739,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
               DefaultTextWidgetRenderer.field_r = (DungeonTooltip) ((Object) new RoomDetailsTooltip(var2_ref_ai.field_h));
               SpriteGeometry.field_x = var2_ref_ai;
             }
-            BoundedRandomSupport.a(DefaultTextWidgetRenderer.field_r, 95);
+            BoundedRandomSupport.setCurrentTooltipContent(DefaultTextWidgetRenderer.field_r, 95);
           }
         }
         boolean decompiledFrameRemainder1 = true;
@@ -1298,8 +1298,8 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         this.field_R = new ButtonSelectionGroup(true);
         this.field_M = new ButtonSelectionGroup(false);
         ContentTransitionDialog.field_nb = new ScrollableWidgetContainer(8, 90, 180, 382);
-        this.field_Q = ValidationStatusWidget.a(16, 12, IntrusiveNode.field_c, ClientSocialListSupport.field_i, param0 ^ -18245, MasteryOrbWidget.field_P);
-        this.field_O = ValidationStatusWidget.a(472, 12, IntrusiveNode.field_c, ClientSocialListSupport.field_i, param0 ^ -18248, MatchingFieldValidator.field_r.toUpperCase());
+        this.field_Q = ValidationStatusWidget.createLabeledMenuButton(16, 12, IntrusiveNode.field_c, ClientSocialListSupport.field_i, param0 ^ -18245, MasteryOrbWidget.field_P);
+        this.field_O = ValidationStatusWidget.createLabeledMenuButton(472, 12, IntrusiveNode.field_c, ClientSocialListSupport.field_i, param0 ^ -18248, MatchingFieldValidator.field_r.toUpperCase());
         this.field_A = ResizableModalDialog.createGroupedImageButton(24, 87, 66, BoundedRandomSupport.field_c, this.field_M);
         this.field_L = ResizableModalDialog.createGroupedImageButton(55, 96, 66, DungeonImageButton.field_E, this.field_M);
         this.field_C = ResizableModalDialog.createGroupedImageButton(86, 110, 66, DungeonConstructionBudget.field_b, this.field_M);

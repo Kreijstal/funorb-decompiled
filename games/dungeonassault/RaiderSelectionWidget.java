@@ -236,7 +236,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
             var7 = var14 - (param2.field_y >> 1);
             var5_intLifetime1 = var19 * param2.field_y + var14;
             for (var20 = var15; var20 < 0; var20++) {
-              var11 = 11 * RaiderTypeImageButton.a(var7, var8, true) >> 6;
+              var11 = 11 * RaiderTypeImageButton.calculateFixedPointAtan2(var7, var8, true) >> 6;
               var9 = (int)(128.0 * (1.0 + ProceduralTextureGenerator.sampleOctaveNoise2D(RaidActionResult.field_a + param2.hashCode(), var11, 0.0078125)));
               if (var9 > 0) {
                 var10 = param2.field_B[var5_intLifetime1];

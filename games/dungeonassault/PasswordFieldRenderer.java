@@ -40,7 +40,7 @@ final class PasswordFieldRenderer extends TextFieldRenderer {
           if (RegistrationAgreementPane.field_R == null) {
             var2Lifetime1 = 3;
           } else {
-            GzipDecompressor.a(RegistrationAgreementPane.field_R, (byte) -124);
+            GzipDecompressor.attachCanvasInputListeners(RegistrationAgreementPane.field_R, (byte) -124);
             var2Lifetime1 = 2;
           }
         } else {
@@ -49,7 +49,7 @@ final class PasswordFieldRenderer extends TextFieldRenderer {
           if (RegistrationAgreementPane.field_R == null) {
             var2Lifetime1 = 3;
           } else {
-            GzipDecompressor.a(RegistrationAgreementPane.field_R, (byte) -124);
+            GzipDecompressor.attachCanvasInputListeners(RegistrationAgreementPane.field_R, (byte) -124);
             var2Lifetime1 = 2;
           }
         }

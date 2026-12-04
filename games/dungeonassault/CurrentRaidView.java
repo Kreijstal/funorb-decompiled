@@ -42,7 +42,7 @@ final class CurrentRaidView {
           return;
         }
         try {
-          CachedResourceArchiveFactory.a(256, -1 + param2.length, param2, param0, 0);
+          CachedResourceArchiveFactory.quicksortPairedIntAndObjectRange(256, -1 + param2.length, param2, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ik.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

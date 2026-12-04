@@ -3350,7 +3350,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               UiWidget.pushSpriteRasterTarget(GameRequestBuffers.field_b, (byte) 108);
             }
             var7.drawRotatedAboutBilinear(112, 144, var7.field_E << 4, var7.field_G << 4, -this.field_O << 10, 4096);
-            CachedArchiveSource.c(true);
+            CachedArchiveSource.popRasterState(true);
             GameRequestBuffers.field_b.drawAdditive(-var7.field_E + var5_int, -var7.field_G + var6, 256);
             if (var11 == 0) {
               return;

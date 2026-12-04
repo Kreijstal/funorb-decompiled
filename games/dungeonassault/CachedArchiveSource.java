@@ -500,7 +500,7 @@ final class CachedArchiveSource extends ArchiveProvider {
         return 0;
     }
 
-    final static void c(boolean param0) {
+    final static void popRasterState(boolean param0) {
         if (!param0) {
           return;
         }

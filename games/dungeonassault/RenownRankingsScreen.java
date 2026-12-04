@@ -130,11 +130,11 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
         AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 0, (byte) 64);
         AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 40, (byte) 75);
-        ArchiveRequest.a(432, true, 33, 114, 48);
-        ArchiveRequest.a(432, true, 599, 115, 48);
-        ArchiveRequest.a(32, true, 164, -54, 8);
-        ArchiveRequest.a(32, true, 468, 107, 8);
-        ByteStorage.a(41, (byte) 63, 558, 416, true);
+        ArchiveRequest.drawVerticalFrameStrip(432, true, 33, 114, 48);
+        ArchiveRequest.drawVerticalFrameStrip(432, true, 599, 115, 48);
+        ArchiveRequest.drawVerticalFrameStrip(32, true, 164, -54, 8);
+        ArchiveRequest.drawVerticalFrameStrip(32, true, 468, 107, 8);
+        ByteStorage.drawHorizontalFrameStrip(41, (byte) 63, 558, 416, true);
         this.drawRankingsColumnHeaders(40, 70, 117);
         NormalMappedRenderTargetStack.restoreRenderTarget();
         RaidPartySelectionDialog.transitionMenuMusic((byte) 121, CipherPacketBuffer.field_u);
@@ -157,7 +157,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         } else {
           DungeonRoomDefinitions.setClientOverlayMode(22, 11);
         }
-        EmailLoginCredentials.a(1, (byte) -49);
+        EmailLoginCredentials.advanceDungeonProfileStage(1, (byte) -49);
     }
 
     private final void drawHoveredRankingRow(int param0, int param1, int param2, RenownRankingEntry param3) {
@@ -247,9 +247,9 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
 
     private final void createRankingScreenControls(byte param0) {
         this.resetScreenWidgets();
-        DungeonTutorialPages.field_g = ValidationStatusWidget.a(-ClientSocialListSupport.field_i.field_y + 164 >> 1, 8 + (32 - ClientSocialListSupport.field_i.field_v >> 1), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -62, TextLayout.field_d);
-        WeightedCacheEntry.field_w = ValidationStatusWidget.a(580 - ClientSocialListSupport.field_i.field_y, (-ClientSocialListSupport.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -52, GuestPlayConfirmationForm.field_Y);
-        PasswordFieldRenderer.field_y = ValidationStatusWidget.a(60, (-ClientSocialListSupport.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -61, Raider.field_l.toUpperCase());
+        DungeonTutorialPages.field_g = ValidationStatusWidget.createLabeledMenuButton(-ClientSocialListSupport.field_i.field_y + 164 >> 1, 8 + (32 - ClientSocialListSupport.field_i.field_v >> 1), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -62, TextLayout.field_d);
+        WeightedCacheEntry.field_w = ValidationStatusWidget.createLabeledMenuButton(580 - ClientSocialListSupport.field_i.field_y, (-ClientSocialListSupport.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -52, GuestPlayConfirmationForm.field_Y);
+        PasswordFieldRenderer.field_y = ValidationStatusWidget.createLabeledMenuButton(60, (-ClientSocialListSupport.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -61, Raider.field_l.toUpperCase());
         WeightedCacheEntry.field_w.field_w = false;
         PasswordFieldRenderer.field_y.field_w = !ScrollableWidgetContainer.isOfflineMode(true) ? true : false;
         int var2 = DeferredGamePacket.field_o - 10;
@@ -311,7 +311,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           return;
         }
         try {
-          var10 = RaiderTypeImageButton.a(ChatMessage.field_b, (byte) 44, param5.field_g, param5.field_j, param2, param1);
+          var10 = RaiderTypeImageButton.formatColoredPlayerTitleToWidth(ChatMessage.field_b, (byte) 44, param5.field_g, param5.field_j, param2, param1);
           var11 = ChatMessage.field_b.stringWidth(var10);
           param0 = param0 - ((var11 >> 1) + 5);
           for (var12 = 0; var12 < var8_int; var12++) {
@@ -419,7 +419,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
             this.drawRankingPlayerNameAndMarkers(var8Lifetime1, var7Lifetime2, 16777215, (byte) 126, param0, param2, var5_int);
             ChatMessage.field_b.drawCentred(DungeonRoomDefinitions.formatSignedTenths(param2.field_a, (byte) -121), StartupArchiveIndex.field_b[2] + StartupArchiveIndex.field_b[3] >> 1, param0, 16777215, -1);
             if (!param2.field_c.equals("")) {
-              var9 = RaiderTypeImageButton.a(ChatMessage.field_b, (byte) -111, param2.field_c, FullscreenFocusCanvas.field_c, 16777215, -StartupArchiveIndex.field_b[3] + (StartupArchiveIndex.field_b[4] - 25));
+              var9 = RaiderTypeImageButton.formatColoredPlayerTitleToWidth(ChatMessage.field_b, (byte) -111, param2.field_c, FullscreenFocusCanvas.field_c, 16777215, -StartupArchiveIndex.field_b[3] + (StartupArchiveIndex.field_b[4] - 25));
               var10 = StartupArchiveIndex.field_b[3] + 10;
               if (0 < param2.field_f) {
                 var11 = QueuedBinaryServiceSubmission.field_i[0];
@@ -617,7 +617,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           this.drawRankedPlayerNameWithIndicators(12690143, -StartupArchiveIndex.field_b[0] + (StartupArchiveIndex.field_b[2] + StartupArchiveIndex.field_b[1] >> 1), 120, param0, -5 + StartupArchiveIndex.field_b[2] - StartupArchiveIndex.field_b[1], ChatMessage.field_b.field_H);
           ((BitmapFont) ((Object) var3)).drawCentred(DungeonRoomDefinitions.formatSignedTenths(param0.field_a, (byte) -117), -StartupArchiveIndex.field_b[0] + (StartupArchiveIndex.field_b[2] + StartupArchiveIndex.field_b[3] >> 1), ChatMessage.field_b.field_H, 12690143, -1);
           if (!param0.field_c.equals("")) {
-            var7 = RaiderTypeImageButton.a(var3, (byte) 124, param0.field_c, FullscreenFocusCanvas.field_c, 12690143, -StartupArchiveIndex.field_b[3] + StartupArchiveIndex.field_b[4] - 25);
+            var7 = RaiderTypeImageButton.formatColoredPlayerTitleToWidth(var3, (byte) 124, param0.field_c, FullscreenFocusCanvas.field_c, 12690143, -StartupArchiveIndex.field_b[3] + StartupArchiveIndex.field_b[4] - 25);
             var8 = 10 - StartupArchiveIndex.field_b[0] + StartupArchiveIndex.field_b[3];
             if (param0.field_f > 0) {
               var9 = QueuedBinaryServiceSubmission.field_i[0];
@@ -746,7 +746,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
             this.drawRankingPlayerNameAndMarkers(var8, var7, var5_int, (byte) 125, param3, param2, var6);
             ChatMessage.field_b.drawCentred(DungeonRoomDefinitions.formatSignedTenths(param2.field_a, (byte) -110), StartupArchiveIndex.field_b[3] + StartupArchiveIndex.field_b[2] >> 1, param3, var5_int, -1);
             if (0 < param2.field_c.length()) {
-              var9 = RaiderTypeImageButton.a(ChatMessage.field_b, (byte) -76, param2.field_c, FullscreenFocusCanvas.field_c, var5_int, -StartupArchiveIndex.field_b[3] + (StartupArchiveIndex.field_b[4] - 25));
+              var9 = RaiderTypeImageButton.formatColoredPlayerTitleToWidth(ChatMessage.field_b, (byte) -76, param2.field_c, FullscreenFocusCanvas.field_c, var5_int, -StartupArchiveIndex.field_b[3] + (StartupArchiveIndex.field_b[4] - 25));
               ChatMessage.field_b.stringWidth(var9);
               var10 = StartupArchiveIndex.field_b[3] + 10;
               if (param2.field_f > 0) {

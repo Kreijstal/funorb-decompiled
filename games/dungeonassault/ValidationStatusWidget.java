@@ -46,7 +46,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static String a(byte param0, String param1) {
+    final static String toSentenceCase(byte param0, String param1) {
         int var4 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -99,7 +99,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static void a(int param0) {
+    final static void resetAccountFlowState(int param0) {
         LoginIdentifier.field_b = false;
         MenuScreen.field_t = false;
         DungeonFrameDrawing.setClientOverlayStage(49, param0);
@@ -107,7 +107,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         WhirlpoolHasher.field_i = GameSocketState.field_e;
     }
 
-    final static MultiStateSpriteButton a(int param0, int param1, BitmapFont param2, RgbSprite param3, int param4, String param5) {
+    final static MultiStateSpriteButton createLabeledMenuButton(int param0, int param1, BitmapFont param2, RgbSprite param3, int param4, String param5) {
         int var10_int = 0;
         MultiStateSpriteButton stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
@@ -142,7 +142,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           param2.drawString(param5, 0, param2.field_H, 16760960, -1);
           if (param4 > -36) {
             var18 = (String) null;
-            ValidationStatusWidget.a(9, 109, (BitmapFont) null, (RgbSprite) null, 59, (String) null);
+            ValidationStatusWidget.createLabeledMenuButton(9, 109, (BitmapFont) null, (RgbSprite) null, 59, (String) null);
           }
           var9 = ProceduralTextureGenerator.buildNoiseTexture(var6_int, var7, MasteryOrbTheme.field_c, 32, 32, 0.125);
           for (var10_int = 0; var9.field_B.length > var10_int; var10_int++) {
@@ -214,7 +214,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         field_W = null;
         if (param0 != -89) {
           String var2 = (String) null;
-          ValidationStatusWidget.a(-105, -33, (BitmapFont) null, (RgbSprite) null, -20, (String) null);
+          ValidationStatusWidget.createLabeledMenuButton(-105, -33, (BitmapFont) null, (RgbSprite) null, -20, (String) null);
         }
         field_U = null;
         field_I = null;
@@ -287,12 +287,12 @@ final class ValidationStatusWidget extends RichTextWidget {
             UiWidget.pushSpriteRasterTarget(this.field_V, (byte) -79);
           }
           var14.drawRotatedAboutBilinear(112, 144, var14.field_E << 4, var14.field_G << 4, -this.field_X << 10, 4096);
-          CachedArchiveSource.c(true);
+          CachedArchiveSource.popRasterState(true);
           this.field_V.drawAdditive(var9 - (var14.field_E >> 1), -var14.field_G + var10, 256);
         }
     }
 
-    final static void a(int param0, byte[] param1) {
+    final static void decodeIndexedSpriteSheet(int param0, byte[] param1) {
         byte dupTemp$0 = 0;
         byte dupTemp$1 = 0;
         int stackIn_38_0 = 0;

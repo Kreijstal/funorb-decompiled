@@ -159,7 +159,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (param1 != 98) {
             field_Pb = (DungeonTileState) null;
           }
-          DualLinkDeque.b(-121);
+          DualLinkDeque.openLoginAfterRegistration(-121);
           this.closeDialog((byte) 77);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "jb.FA(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ')');

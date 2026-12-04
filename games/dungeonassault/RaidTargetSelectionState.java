@@ -14,7 +14,7 @@ final class RaidTargetSelectionState {
         field_d = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawTiledHorizontalFrame(int param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;
@@ -36,7 +36,7 @@ final class RaidTargetSelectionState {
           SoftwareRasterizer.setClip(param4, param5, param4 + param0, 8 + param5);
           var7 = 0;
           if (param2 != -14561) {
-            RaidTargetSelectionState.a(-78, 112, -21, -44, 75, -60);
+            RaidTargetSelectionState.drawTiledHorizontalFrame(-78, 112, -21, -44, 75, -60);
           }
           while (param0 > var7) {
             PcmOutputWorker.field_e.drawOpaque(var7 + param4, param5);

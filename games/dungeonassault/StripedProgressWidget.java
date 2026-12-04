@@ -41,7 +41,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 8 | var8 | var8 << 16);
           }
         }
-        CachedArchiveSource.c(param0);
+        CachedArchiveSource.popRasterState(param0);
         return var3;
     }
 
@@ -76,7 +76,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(this.field_B + var7, var6, this.field_B, var12Lifetime1);
           SoftwareRasterizer.drawHorizontalLine(var7 - this.field_B, var6, this.field_B, var12Lifetime1);
         }
-        CachedArchiveSource.c(true);
+        CachedArchiveSource.popRasterState(true);
         var6Lifetime1 = 87 / ((15 - param1) / 57);
         return var14;
     }
@@ -102,13 +102,13 @@ final class StripedProgressWidget extends UiWidget {
             param3.draw(var6, param1);
             var6 = var6 + param3.field_y;
           }
-          CachedArchiveSource.c(true);
+          CachedArchiveSource.popRasterState(true);
           if (SoftwareRasterizer.field_j <= param2 + this.field_D.field_y) {
             UiWidget.pushSpriteRasterTarget(this.field_P, (byte) -107);
             param3.draw(-this.field_O, 0);
             param3.draw(-this.field_O + 2 * this.field_B, 0);
             this.field_T.drawMultiply(0, 0);
-            CachedArchiveSource.c(true);
+            CachedArchiveSource.popRasterState(true);
             this.field_P.draw(param2, param1);
           }
           if (SoftwareRasterizer.field_h >= var5_int - this.field_D.field_y) {
@@ -118,7 +118,7 @@ final class StripedProgressWidget extends UiWidget {
             param3.draw(-var7Lifetime1, 0);
             param3.draw(2 * this.field_B - var7Lifetime1, 0);
             this.field_D.drawMultiply(0, 0);
-            CachedArchiveSource.c(true);
+            CachedArchiveSource.popRasterState(true);
             this.field_P.draw(var5_int - this.field_D.field_y, param1);
             return;
           }
@@ -137,7 +137,7 @@ final class StripedProgressWidget extends UiWidget {
         }
     }
 
-    final static boolean g(int param0) {
+    final static boolean isAccountCreationPromptActive(int param0) {
         int var1 = -39 % ((56 - param0) / 38);
         return IntrusiveListLinking.field_b != null ? true : false;
     }
@@ -147,7 +147,7 @@ final class StripedProgressWidget extends UiWidget {
         this.refreshTextures(param0 ^ -370091864);
     }
 
-    final static void a(int param0, int param1, int param2, RgbSprite param3, int param4, int param5, int param6, boolean param7) {
+    final static void expandSpriteOutline(int param0, int param1, int param2, RgbSprite param3, int param4, int param5, int param6, boolean param7) {
         int var16 = 0;
         int var17 = 0;
         RuntimeException stackIn_46_0 = null;
@@ -258,7 +258,7 @@ final class StripedProgressWidget extends UiWidget {
         RuntimeException var5 = null;
         try {
           if (!param3) {
-            StripedProgressWidget.g(-103);
+            StripedProgressWidget.isAccountCreationPromptActive(-103);
           }
           if (this.field_R) {
             this.field_O = this.field_O + 1;
@@ -292,7 +292,7 @@ final class StripedProgressWidget extends UiWidget {
         if (this.field_S < 65536) {
           DungeonLocalizationResources.pushRasterClip(var5 + (this.field_x * this.field_S >> 16), var6 + this.field_s, this.field_x + var5, var6, false);
           this.drawStripeTexture(-99, var6, var5, this.field_M[1]);
-          CachedArchiveSource.c(true);
+          CachedArchiveSource.popRasterState(true);
         }
     }
 

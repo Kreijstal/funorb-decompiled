@@ -40,8 +40,8 @@ final class IntroSlideshow {
         this.field_w = this.field_w + 1;
     }
 
-    final static void a(byte param0) {
-        ValidationStatusWidget.a(-1);
+    final static void openStartupLoginDialog(byte param0) {
+        ValidationStatusWidget.resetAccountFlowState(-1);
         if (param0 > -64) {
           field_v = (String) null;
         }
@@ -188,7 +188,7 @@ final class IntroSlideshow {
         field_b = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void setClientTextColors(int param0, int param1, int param2, int param3) {
         LogoMeshMaterial.field_c = param2;
         MembershipBenefitsResources.field_a = param0;
         AgeValidator.field_p = param3;

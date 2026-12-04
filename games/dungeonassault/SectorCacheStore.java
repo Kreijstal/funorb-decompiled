@@ -201,7 +201,7 @@ final class SectorCacheStore {
     }
 
     final static LoginIdentifier getRememberedAccountIdentifier(byte param0) {
-        String var1 = EmailLoginCredentials.c(param0 - 29335);
+        String var1 = EmailLoginCredentials.getAccountUsername(param0 - 29335);
         if (var1 != null &&
           !(0 > var1.indexOf('@'))) {
           var1 = "";
@@ -209,7 +209,7 @@ final class SectorCacheStore {
         if (param0 != -120) {
           field_e = -79;
         }
-        return new LoginIdentifier(EmailLoginCredentials.c(param0 - 29335), WidgetStyle.isAccountNameValidationPending(-555));
+        return new LoginIdentifier(EmailLoginCredentials.getAccountUsername(param0 - 29335), WidgetStyle.isAccountNameValidationPending(-555));
     }
 
     public static void clearStaticReferences(int param0) {

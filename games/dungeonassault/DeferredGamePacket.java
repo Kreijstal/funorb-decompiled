@@ -43,7 +43,7 @@ final class DeferredGamePacket extends IntrusiveNode {
         if (CheckboxRenderer.field_c < 20) {
           return true;
         }
-        if (!AccountServiceResult.a(22084)) {
+        if (!AccountServiceResult.isClientAndArchiveStartupReady(22084)) {
           return true;
         }
         if (ContentTransitionDialog.field_sb <= 0) {

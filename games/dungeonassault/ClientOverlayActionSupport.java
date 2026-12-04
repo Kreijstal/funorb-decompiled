@@ -27,7 +27,7 @@ final class ClientOverlayActionSupport {
           field_d = (byte[][]) null;
           return;
         }
-        ClientOverlayActionSupport.b(98);
+        ClientOverlayActionSupport.checkLegacyClientGuard(98);
         field_e = null;
         field_f = null;
         field_b = null;
@@ -54,7 +54,7 @@ final class ClientOverlayActionSupport {
           var3 = 0;
           var4 = 0;
           if (param0 < 114) {
-            ClientOverlayActionSupport.b(47);
+            ClientOverlayActionSupport.checkLegacyClientGuard(47);
           }
           while (var2_int > var4) {
             var3 = Raider.encodeCp1252Character((byte) -38, param1.charAt(var4)) + (-var3 + (var3 << 5));
@@ -138,11 +138,11 @@ final class ClientOverlayActionSupport {
         }
     }
 
-    final static void b(int param0) {
+    final static void checkLegacyClientGuard(int param0) {
         if (param0 > 57) {
           return;
         }
-        ClientOverlayActionSupport.b(-76);
+        ClientOverlayActionSupport.checkLegacyClientGuard(-76);
     }
 
     static {

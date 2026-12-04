@@ -81,8 +81,8 @@ class DungeonModalDialog {
           NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_l);
           SocialListConnectionState.drawUncappedVerticalFrameTrim(-101, 0, this.field_i, 0);
           SocialListConnectionState.drawUncappedVerticalFrameTrim(21, this.field_a - 8, this.field_i, 0);
-          ByteStorage.a(8, (byte) -127, this.field_a - 16, 0, true);
-          ByteStorage.a(8, (byte) 50, this.field_a - 16, this.field_i - 8, true);
+          ByteStorage.drawHorizontalFrameStrip(8, (byte) -127, this.field_a - 16, 0, true);
+          ByteStorage.drawHorizontalFrameStrip(8, (byte) 50, this.field_a - 16, this.field_i - 8, true);
           DungeonAssaultScreen.drawInsetPanelShadow(8, 8, -16 + this.field_a, this.field_i - 16, 224, 32, 7, 128);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           return;

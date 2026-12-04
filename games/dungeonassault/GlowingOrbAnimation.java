@@ -145,14 +145,14 @@ final class GlowingOrbAnimation {
           SoftwareRasterizer.restoreClip(DungeonAssetInitialization.field_g);
           AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 0, (byte) 80);
           AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 40, (byte) 46);
-          ArchiveRequest.a(432, true, 33, -75, 48);
-          ArchiveRequest.a(432, true, 599, 113, 48);
-          ArchiveRequest.a(32, true, 164, -113, 8);
+          ArchiveRequest.drawVerticalFrameStrip(432, true, 33, -75, 48);
+          ArchiveRequest.drawVerticalFrameStrip(432, true, 599, 113, 48);
+          ArchiveRequest.drawVerticalFrameStrip(32, true, 164, -113, 8);
           if (param1 > -127) {
             field_m = (TexturedTitleSprite) null;
           }
-          ArchiveRequest.a(32, true, 468, 108, 8);
-          ByteStorage.a(41, (byte) 77, 558, 416, true);
+          ArchiveRequest.drawVerticalFrameStrip(32, true, 468, 108, 8);
+          ByteStorage.drawHorizontalFrameStrip(41, (byte) 77, 558, 416, true);
           QuickChatParameterType.field_e.draw(41, 48);
           QuickChatParameterType.field_e.drawFlippedHorizontal(-QuickChatParameterType.field_e.field_d + 599, 48);
           QuickChatParameterType.field_e.drawFlippedBothAxes(164 - QuickChatParameterType.field_e.field_d, 40 - QuickChatParameterType.field_e.field_b);
@@ -253,7 +253,7 @@ final class GlowingOrbAnimation {
             break;
           }
           if (var3 == null) {
-            AsyncUrlDownload.a(param0 ^ -19664);
+            AsyncUrlDownload.closeGameSocket(param0 ^ -19664);
             return;
           }
           var4 = var15.readUnsignedByte(true);

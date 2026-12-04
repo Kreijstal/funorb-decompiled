@@ -205,7 +205,7 @@ class RichTextWidget extends InteractiveWidget {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  AsyncUrlDownload.a(127);
+                  AsyncUrlDownload.closeGameSocket(127);
                   ResourceArchive.field_e = false;
                   stackIn_32_0 = var6_intLifetime1;
                   return stackIn_32_0;
@@ -293,7 +293,7 @@ class RichTextWidget extends InteractiveWidget {
             }
             if (VerticalScrollbar.field_A == DropTargetWidgetContainer.field_K &&
               AccountNameAvailabilityValidator.pollLengthPrefixedGamePacket((byte) -60)) {
-              AsyncUrlDownload.a(-17);
+              AsyncUrlDownload.closeGameSocket(-17);
               if (IncomingGamePacketState.field_c == 7 &&
                 !ResourceArchive.field_e) {
                 ResourceArchive.field_e = true;

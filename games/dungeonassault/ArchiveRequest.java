@@ -12,7 +12,7 @@ abstract class ArchiveRequest extends DualLinkNode {
 
     abstract byte[] getData(boolean param0);
 
-    final static int[] a(int param0, int param1, byte param2) {
+    final static int[] createPitchYawTransform(int param0, int param1, byte param2) {
         int var3 = MenuTextAndBackdropSupport.sampleFixedPointSine(param1, (byte) 51);
         int var4 = FixedPointCosineLookup.cosineWithAngleMask(8191, param1);
         int var5 = MenuTextAndBackdropSupport.sampleFixedPointSine(param0, (byte) 51);
@@ -27,7 +27,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         return new int[]{0, 0, 0, var6, 0, var5, var7, var4, -var8, -var9, var3, var10};
     }
 
-    final static void c(byte param0) {
+    final static void loadRaiderAnimationResources(byte param0) {
         int var2 = 0;
         int var3 = DungeonAssault.field_K;
         if (null == ImageProducerRasterBuffer.field_p) {
@@ -115,7 +115,7 @@ abstract class ArchiveRequest extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, boolean param1, int param2, int param3, int param4) {
+    final static void drawVerticalFrameStrip(int param0, boolean param1, int param2, int param3, int param4) {
         int var5 = 117 / ((param3 - 57) / 40);
         if (param1) {
           DecodedSpriteMetrics.drawVerticalFrameTrim(param0, param2, param4, 1, 2, 1);
@@ -129,7 +129,7 @@ abstract class ArchiveRequest extends DualLinkNode {
     public static void clearArchiveRequestStatics(int param0) {
         field_y = null;
         if (param0 < 17) {
-          ArchiveRequest.a(-90, 6, (byte) -38);
+          ArchiveRequest.createPitchYawTransform(-90, 6, (byte) -38);
         }
         field_A = null;
     }

@@ -200,7 +200,7 @@ final class StateStyledWidget extends DefaultTextWidgetRenderer {
             }
           }
           this.field_A.drawWidgetAppearance(0, param1, param3, param2, this);
-          CachedArchiveSource.c(true);
+          CachedArchiveSource.popRasterState(true);
           if (param0 != 34) {
             var10 = (RgbSprite[]) null;
             this.setFrameSpritesForState(117, (RgbSprite[]) null, 121);

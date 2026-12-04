@@ -34,7 +34,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
           if (this.field_N != param0) {
             return;
           }
-          DualLinkDeque.b(-80);
+          DualLinkDeque.openLoginAfterRegistration(-80);
           this.field_O.closeDialog((byte) 98);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

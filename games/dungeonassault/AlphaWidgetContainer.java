@@ -62,7 +62,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         RgbSprite var6 = new RgbSprite(this.field_D.field_x, this.field_D.field_s);
         UiWidget.pushSpriteRasterTarget(var6, (byte) -79);
         this.field_D.drawWidget(param0, 0, param2 ^ 0, param2);
-        CachedArchiveSource.c(true);
+        CachedArchiveSource.popRasterState(true);
         var6.drawWithOpacity(param1 + this.field_q, this.field_v + param3, this.field_H);
     }
 

@@ -21,7 +21,7 @@ final class DualLinkDeque {
         return var2;
     }
 
-    final static void c(byte param0) {
+    final static void updatePointerFollowerMotion(byte param0) {
         int var1 = 0;
         int var2 = 0;
         int var3 = 0;
@@ -100,7 +100,7 @@ final class DualLinkDeque {
         return var2;
     }
 
-    final static void b(int param0) {
+    final static void openLoginAfterRegistration(int param0) {
         if (param0 < -78) {
           MusicPatchNode.beginLoginWithCredentials(AccountCreationFlow.field_d, -40, true, AgeValidator.field_m);
           QueuedGameServiceRequest.field_l = true;
@@ -131,7 +131,7 @@ final class DualLinkDeque {
     public static void clearStaticReferences(boolean param0) {
         field_c = null;
         if (param0) {
-          DualLinkDeque.c((byte) 109);
+          DualLinkDeque.updatePointerFollowerMotion((byte) 109);
           field_b = null;
           return;
         }

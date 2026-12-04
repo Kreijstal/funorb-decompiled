@@ -86,8 +86,8 @@ final class SaveChangesDialog extends DungeonModalDialog {
           var4_int = 88 - (-(2 * ClientSocialListSupport.field_i.field_v) - MenuTextAndBackdropSupport.countWrappedTextLines(this.field_r, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
           this.centerDialogInGameArea(param2, 0, var4_int);
           this.field_d = false;
-          this.field_o = ValidationStatusWidget.a(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), this.field_i + (this.field_j - 24 - ClientSocialListSupport.field_i.field_v * 2), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -81, ClientSoundAndTextSupport.field_e);
-          this.field_s = ValidationStatusWidget.a(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), -16 + this.field_j - (-this.field_i + ClientSocialListSupport.field_i.field_v), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -111, SocketConnector.field_d);
+          this.field_o = ValidationStatusWidget.createLabeledMenuButton(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), this.field_i + (this.field_j - 24 - ClientSocialListSupport.field_i.field_v * 2), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -81, ClientSoundAndTextSupport.field_e);
+          this.field_s = ValidationStatusWidget.createLabeledMenuButton(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), -16 + this.field_j - (-this.field_i + ClientSocialListSupport.field_i.field_v), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -111, SocketConnector.field_d);
           this.field_f.addFirst(this.field_o, false);
           this.field_f.addFirst(this.field_s, false);
           return;
@@ -191,7 +191,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
             }
             if (4 != var2) {
               LogoMeshMaterial.reportClientError((Throwable) null, 1, "F1: " + ResizableModalDialog.formatGamePacketDiagnostics(param0 + 69));
-              AsyncUrlDownload.a(param0 ^ -61);
+              AsyncUrlDownload.closeGameSocket(param0 ^ -61);
               return;
             }
             SocialListConnectionState.field_d = 1;

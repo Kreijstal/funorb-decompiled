@@ -17,20 +17,20 @@ abstract class ByteStorage {
         int var1 = 113 % ((85 - param0) / 33);
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void drawAccountOverlayWidgets(boolean param0, byte param1) {
         IndexedParticleEmitter.field_w.drawAllLayers(0, 0, 452);
         if (param1 != -106) {
-          ByteStorage.a(-99, (byte) -119, 66, 70, false);
+          ByteStorage.drawHorizontalFrameStrip(-99, (byte) -119, 66, 70, false);
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, boolean param4) {
+    final static void drawHorizontalFrameStrip(int param0, byte param1, int param2, int param3, boolean param4) {
         int var5 = 91 / ((-26 - param1) / 59);
         if (param4) {
-          RaidTargetSelectionState.a(param2, 1, -14561, 1, param0, param3);
+          RaidTargetSelectionState.drawTiledHorizontalFrame(param2, 1, -14561, 1, param0, param3);
           return;
         }
-        RaidTargetSelectionState.a(param2, 0, -14561, 0, param0, param3);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(param2, 0, -14561, 0, param0, param3);
     }
 
     abstract void setBytes(byte[] param0, int param1);

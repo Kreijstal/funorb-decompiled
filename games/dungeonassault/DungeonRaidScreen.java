@@ -331,20 +331,20 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
         NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
         DungeonRaidScreen.tintPanelWithRadialLight(this.field_e, 0, 0, 640, 480, 320, 240);
-        PasswordValidator.a(82, 82, 398, 336, 152);
-        PasswordValidator.a(118, 72, 408, 185, 0);
-        PasswordValidator.a(57, 72, 408, 185, 455);
-        ArchiveRequest.a(32, true, 164, 106, 8);
-        ArchiveRequest.a(32, true, 468, 115, 8);
-        ArchiveRequest.a(352, true, 32, -39, 48);
-        ArchiveRequest.a(352, true, 600, 103, 48);
+        PasswordValidator.drawShadedRaidPanel(82, 82, 398, 336, 152);
+        PasswordValidator.drawShadedRaidPanel(118, 72, 408, 185, 0);
+        PasswordValidator.drawShadedRaidPanel(57, 72, 408, 185, 455);
+        ArchiveRequest.drawVerticalFrameStrip(32, true, 164, 106, 8);
+        ArchiveRequest.drawVerticalFrameStrip(32, true, 468, 115, 8);
+        ArchiveRequest.drawVerticalFrameStrip(352, true, 32, -39, 48);
+        ArchiveRequest.drawVerticalFrameStrip(352, true, 600, 103, 48);
         ArchiveSourceManager.tileSpriteInClippedRectangle((byte) -99, 352, 48, WidgetStyle.field_b, 0, 32);
         ArchiveSourceManager.tileSpriteInClippedRectangle((byte) -113, 352, 48, WidgetStyle.field_b, 608, 32);
         AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 0, (byte) 118);
         AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 40, (byte) 65);
-        RaidTargetSelectionState.a(200, 2, -14561, 0, 0, 400);
-        RaidTargetSelectionState.a(200, 0, -14561, 2, 440, 400);
-        RaidTargetSelectionState.a(360, 2, -14561, 2, 140, 390);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(200, 2, -14561, 0, 0, 400);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(200, 0, -14561, 2, 440, 400);
+        RaidTargetSelectionState.drawTiledHorizontalFrame(360, 2, -14561, 2, 140, 390);
         SocialListConnectionState.drawUncappedVerticalFrameTrim(17, 185, 72, 408);
         SocialListConnectionState.drawUncappedVerticalFrameTrim(111, 447, 72, 408);
         SocialListConnectionState.drawUncappedVerticalFrameTrim(76, 144, 2, 398);
@@ -977,7 +977,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             }
             AccountCreationResultPanel.field_Pb = var4_ref_ai;
           }
-          BoundedRandomSupport.a(AccountNameAvailabilityValidator.field_u, 95);
+          BoundedRandomSupport.setCurrentTooltipContent(AccountNameAvailabilityValidator.field_u, 95);
         }
         if (FixedPointCosineLookup.isPointerInsideRectangle(false, 10, 112, 112, 57) &&
           this.field_Y.field_u != null) {
@@ -1007,15 +1007,15 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               var10 -= 16;
             }
           }
-          BoundedRandomSupport.a(var5, 95);
+          BoundedRandomSupport.setCurrentTooltipContent(var5, 95);
         }
         for (var4Lifetime1 = 0; var4Lifetime1 < 4; var4Lifetime1++) {
           var5_int = 126;
           if (FixedPointCosineLookup.isPointerInsideRectangle(false, 50, 16, var5_int, 16 * var4Lifetime1 + 320)) {
-            BoundedRandomSupport.a(InstructionsScreen.field_r[var4Lifetime1], 95);
+            BoundedRandomSupport.setCurrentTooltipContent(InstructionsScreen.field_r[var4Lifetime1], 95);
           }
           if (FixedPointCosineLookup.isPointerInsideRectangle(false, -var5_int + 590, 16, var5_int, 320 + 16 * var4Lifetime1)) {
-            BoundedRandomSupport.a(SpriteGeometry.field_F[var4Lifetime1], 95);
+            BoundedRandomSupport.setCurrentTooltipContent(SpriteGeometry.field_F[var4Lifetime1], 95);
           }
         }
         if (0 <= this.field_u &&
@@ -1070,18 +1070,18 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 AccountNameAvailabilityValidator.field_u = (DungeonTooltip) ((Object) new TextTooltip(var9.field_z.toUpperCase(), var9.field_t, var9.field_z));
                 AccountCreationResultPanel.field_Pb = var21_ref;
                 var7 = AccountNameAvailabilityValidator.field_u;
-                BoundedRandomSupport.a((DungeonTooltip) (var7), 95);
+                BoundedRandomSupport.setCurrentTooltipContent((DungeonTooltip) (var7), 95);
                 return;
               }
               AccountNameAvailabilityValidator.field_u = (DungeonTooltip) ((Object) new RoomDetailsTooltip(this.field_Y, var21_ref));
               AccountCreationResultPanel.field_Pb = var21_ref;
               var7 = AccountNameAvailabilityValidator.field_u;
-              BoundedRandomSupport.a((DungeonTooltip) (var7), 95);
+              BoundedRandomSupport.setCurrentTooltipContent((DungeonTooltip) (var7), 95);
               return;
             }
             var7 = AccountNameAvailabilityValidator.field_u;
           }
-          BoundedRandomSupport.a((DungeonTooltip) (var7), 95);
+          BoundedRandomSupport.setCurrentTooltipContent((DungeonTooltip) (var7), 95);
         }
         return;
     }
@@ -2110,12 +2110,12 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         } else {
           if (DungeonTooltip.hasNonzeroOption(param0 ^ -17159, GrowableIntArray.field_e)) {
             var3 = param1 ? 1 : 0;
-            stackIn_19_0 = (FixedPointVector3.a(false)) ? 12 : 0;
+            stackIn_19_0 = (FixedPointVector3.usesStandardClientDisplay(false)) ? 12 : 0;
             DungeonImageButton.switchDungeonScreen(stackIn_19_0, 0, 9, var3 != 0);
           } else {
-            if (!FixedPointVector3.a(false)) {
+            if (!FixedPointVector3.usesStandardClientDisplay(false)) {
               var3 = param1 ? 1 : 0;
-              stackIn_15_0 = (FixedPointVector3.a(false)) ? 12 : 0;
+              stackIn_15_0 = (FixedPointVector3.usesStandardClientDisplay(false)) ? 12 : 0;
               DungeonImageButton.switchDungeonScreen(stackIn_15_0, param0 ^ 17158, 0, var3 != 0);
             } else {
               DungeonImageButton.switchDungeonScreen(0, 0, 12, param1);
@@ -2681,8 +2681,8 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.field_N = SocialListConnectionState.createRaidActionSpriteButton(var2, (byte) -123, DungeonRoomDefinitions.field_g[1], 464);
         this.field_t = SocialListConnectionState.createRaidActionSpriteButton(var2, (byte) -125, DungeonRoomDefinitions.field_g[2], 548);
         this.field_O = SocialListConnectionState.createRaidActionSpriteButton(var2, (byte) -114, DungeonRoomDefinitions.field_g[3], 590);
-        this.field_J = ValidationStatusWidget.a(-ClientSocialListSupport.field_i.field_y + 164 >> 1, (32 - ClientSocialListSupport.field_i.field_v >> 1) + 8, IntrusiveNode.field_c, ClientSocialListSupport.field_i, param0 - 18125, TextLayout.field_d);
-        this.field_K = ValidationStatusWidget.a(476 + (-ClientSocialListSupport.field_i.field_y + 164 >> 1), 8 + (32 - ClientSocialListSupport.field_i.field_v >> 1), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -109, FullscreenNoticeType.field_a);
+        this.field_J = ValidationStatusWidget.createLabeledMenuButton(-ClientSocialListSupport.field_i.field_y + 164 >> 1, (32 - ClientSocialListSupport.field_i.field_v >> 1) + 8, IntrusiveNode.field_c, ClientSocialListSupport.field_i, param0 - 18125, TextLayout.field_d);
+        this.field_K = ValidationStatusWidget.createLabeledMenuButton(476 + (-ClientSocialListSupport.field_i.field_y + 164 >> 1), 8 + (32 - ClientSocialListSupport.field_i.field_v >> 1), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -109, FullscreenNoticeType.field_a);
         var3 = 424;
         this.field_M = new ButtonSelectionGroup(false);
         this.field_z = new RaiderSelectionWidget[4];

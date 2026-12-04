@@ -11,7 +11,7 @@ final class LoginDialogState {
     static String field_d;
     static int field_b;
 
-    final static RgbSprite a(int param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite createUpArrowSprite(int param0, int param1, int param2, int param3, int param4) {
         int var9 = 0;
         int var8 = 0;
         int var10 = DungeonAssault.field_K;

@@ -126,7 +126,7 @@ final class IndexedParticleEmitter {
     final static void consumeGameServiceReply(int param0) {
         QueuedGameServiceRequest var1 = (QueuedGameServiceRequest) (GameRequestBuffers.field_f.beginBackward(-24172));
         if (var1 == null) {
-          AsyncUrlDownload.a(-63);
+          AsyncUrlDownload.closeGameSocket(-63);
           return;
         }
         CipherPacketBuffer var2 = IntHashTable.field_c;

@@ -283,9 +283,9 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
               ClientException.getElapsedClientMillis(124) <= 30000L) {
               return false;
             }
-            AsyncUrlDownload.a(-77);
+            AsyncUrlDownload.closeGameSocket(-77);
           } catch (IOException iOException) {
-            AsyncUrlDownload.a(param0 + 13056);
+            AsyncUrlDownload.closeGameSocket(param0 + 13056);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

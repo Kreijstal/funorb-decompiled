@@ -112,7 +112,7 @@ final class MembershipBenefitsResources {
           GrowableIntArray.setMembershipFrameAndTitle(ArchiveLoadStep.field_j, (byte) 51, RememberedLoginMethod.field_h);
           WeightedLruCache.configureMembershipChoiceFrames(80, 15, 16744576, 40, 5, DungeonWidget.field_s, 2, 40, -2400, IntrusiveNode.field_c, 80);
           DungeonGridDimensions.setMembershipSlideshowSprites(-4, RaidPresentationResources.field_Gb);
-          IntrusiveNodeHashTable.a(123, DungeonTraversalAndSoundSupport.field_a);
+          IntrusiveNodeHashTable.setMembershipGameLogo(123, DungeonTraversalAndSoundSupport.field_a);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

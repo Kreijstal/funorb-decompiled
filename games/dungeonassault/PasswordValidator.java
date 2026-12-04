@@ -9,7 +9,7 @@ final class PasswordValidator extends TextFieldValidator {
     static int field_r;
     private EditableTextField field_p;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawShadedRaidPanel(int param0, int param1, int param2, int param3, int param4) {
         int var8 = 0;
         int var5_int = 0;
         int var6 = 0;

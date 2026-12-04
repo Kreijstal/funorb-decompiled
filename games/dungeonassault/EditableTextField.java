@@ -587,7 +587,7 @@ class EditableTextField extends InteractiveWidget {
           if (var2 == 0) {
             var8 = (DecodedSpritePixelBuffers) (RenownRankingsScreen.field_s.beginBackward(-24172));
             if (var8 == null) {
-              AsyncUrlDownload.a(-86);
+              AsyncUrlDownload.closeGameSocket(-86);
               return;
             }
             var4 = var9.readUnsignedByte(true);
@@ -599,7 +599,7 @@ class EditableTextField extends InteractiveWidget {
             }
             var9.position = var9.position + 4;
             if (!var9.verifyCrc32(true)) {
-              AsyncUrlDownload.a(param0 ^ -5667);
+              AsyncUrlDownload.closeGameSocket(param0 ^ -5667);
               return;
             }
             var8.unlink(false);
@@ -618,11 +618,11 @@ class EditableTextField extends InteractiveWidget {
                 var4_ref_ue.unlink(false);
                 return;
               }
-              AsyncUrlDownload.a(126);
+              AsyncUrlDownload.closeGameSocket(126);
               return;
             }
             LogoMeshMaterial.reportClientError((Throwable) null, 1, "A1: " + ResizableModalDialog.formatGamePacketDiagnostics(192));
-            AsyncUrlDownload.a(-85);
+            AsyncUrlDownload.closeGameSocket(-85);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

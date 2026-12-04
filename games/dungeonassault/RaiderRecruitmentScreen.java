@@ -328,7 +328,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
               var10 = var7;
             }
           }
-          BoundedRandomSupport.a(var4, 95);
+          BoundedRandomSupport.setCurrentTooltipContent(var4, 95);
         }
         regionExit1: {
           if (DefaultTextWidgetRenderer.field_s != DungeonFrameDrawing.field_b) {
@@ -474,7 +474,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         NormalMappedRenderTargetStack.restoreRenderTarget();
         this.initializeRecruitmentControls(65);
         PlayerDungeonProfile var3 = (PlayerDungeonProfile) null;
-        RaiderTypeImageButton.a(1, (PlayerDungeonProfile) null);
+        RaiderTypeImageButton.updateRaiderRosterAnimations(1, (PlayerDungeonProfile) null);
         this.field_F = null;
         this.field_A = DungeonMaskArtwork.createGradientHighlightFrame(10449103, 96, 6, 96, (byte) 72);
         this.field_u = DungeonMaskArtwork.createGradientHighlightFrame(255, 96, 12, 96, (byte) 85);
@@ -512,9 +512,9 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         AccountCreationService.field_d = new ButtonSelectionGroup(true);
         SpriteAnimationPlayer.field_f = new ButtonSelectionGroup(false);
         IntroSequenceScreen.field_t = new ScrollableWidgetContainer(8, 90, 180, 382);
-        DungeonFrameDrawing.field_b = ValidationStatusWidget.a(16, 12, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -107, MasteryOrbWidget.field_P);
-        MouseWheelInput.field_a = ValidationStatusWidget.a(472, 12, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -76, MatchingFieldValidator.field_r.toUpperCase());
-        NetworkGameClient.field_y = ValidationStatusWidget.a((164 - ClientSocialListSupport.field_i.field_y >> 1) + 340, 376, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -100, AnimatedTooltipDisplay.field_e);
+        DungeonFrameDrawing.field_b = ValidationStatusWidget.createLabeledMenuButton(16, 12, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -107, MasteryOrbWidget.field_P);
+        MouseWheelInput.field_a = ValidationStatusWidget.createLabeledMenuButton(472, 12, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -76, MatchingFieldValidator.field_r.toUpperCase());
+        NetworkGameClient.field_y = ValidationStatusWidget.createLabeledMenuButton((164 - ClientSocialListSupport.field_i.field_y >> 1) + 340, 376, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -100, AnimatedTooltipDisplay.field_e);
         LoginCredentials.field_b = ResizableModalDialog.createGroupedImageButton(22, param0 ^ 38, 65, BoundedRandomSupport.field_c, SpriteAnimationPlayer.field_f);
         DungeonSelectionWidgets.field_a = ResizableModalDialog.createGroupedImageButton(55, 109, 65, DungeonImageButton.field_E, SpriteAnimationPlayer.field_f);
         DungeonModalDialog.field_h = ResizableModalDialog.createGroupedImageButton(86, 104, 65, DungeonConstructionBudget.field_b, SpriteAnimationPlayer.field_f);

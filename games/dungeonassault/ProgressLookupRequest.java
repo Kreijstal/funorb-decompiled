@@ -90,7 +90,7 @@ final class ProgressLookupRequest extends IntrusiveNode {
             ProgressLookupRequest.resetStaticState(93);
           }
           SoftwareRasterizer.clearRaster();
-          ByteStorage.a(true, (byte) -106);
+          ByteStorage.drawAccountOverlayWidgets(true, (byte) -106);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "kj.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

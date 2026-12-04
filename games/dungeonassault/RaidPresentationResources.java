@@ -152,7 +152,7 @@ final class RaidPresentationResources extends WidgetTreeNode {
     final static void drawStartupLoadingScreen(java.awt.Canvas param0, int param1) {
         try {
           if (11 == AccountNameAvailabilityValidator.field_n) {
-            ClientOverlayActionSupport.b(113);
+            ClientOverlayActionSupport.checkLegacyClientGuard(113);
           }
           if (param1 != 18131) {
             field_Hb = -115;

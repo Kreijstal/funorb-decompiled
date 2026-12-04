@@ -84,7 +84,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
           if (var3 != 0) {
             var4 = var9 + ", " + StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var3)}, ClientOverlayActionSupport.field_a, 30496);
           }
-          if (!FixedPointVector3.a(false)) {
+          if (!FixedPointVector3.usesStandardClientDisplay(false)) {
             var10 = RaidRankingsQueue.field_b[this.field_O];
             var6 = DungeonOverviewScreen.field_v.stringWidth(var10);
             var7 = DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_E;

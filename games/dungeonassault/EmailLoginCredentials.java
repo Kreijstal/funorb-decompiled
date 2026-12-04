@@ -19,7 +19,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         }
     }
 
-    final static String c(int param0) {
+    final static String getAccountUsername(int param0) {
         if (DelegatingCanvas.field_f == WhirlpoolHasher.field_i) {
           return NodeHashTableIterator.field_i;
         }
@@ -27,7 +27,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           return GlowingOrbAnimation.field_o;
         }
         if (param0 != -29455) {
-          EmailLoginCredentials.a(32, (byte) 15);
+          EmailLoginCredentials.advanceDungeonProfileStage(32, (byte) 15);
           if (LinearSliderRenderer.field_b.hasCompleted(36)) {
             return DiskArchiveRequest.field_C;
           }
@@ -42,7 +42,7 @@ final class EmailLoginCredentials extends LoginCredentials {
     public static void clearStaticReferences(byte param0) {
         field_l = null;
         if (param0 > -51) {
-          EmailLoginCredentials.a(-115, (byte) 61);
+          EmailLoginCredentials.advanceDungeonProfileStage(-115, (byte) 61);
         }
     }
 
@@ -57,7 +57,7 @@ final class EmailLoginCredentials extends LoginCredentials {
           SpriteDecodeBufferCleanup.clearDecodedSpriteBuffers(500);
           return var1;
         }
-        EmailLoginCredentials.c(-93);
+        EmailLoginCredentials.getAccountUsername(-93);
         SpriteDecodeBufferCleanup.clearDecodedSpriteBuffers(500);
         return var1;
     }
@@ -67,7 +67,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         return QueuedAchievementQuery.field_j;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void advanceDungeonProfileStage(int param0, byte param1) {
         if (!ScrollableWidgetContainer.isOfflineMode(true)) {
           if (!(param0 > DungeonProfileState.field_d.field_K)) {
             return;

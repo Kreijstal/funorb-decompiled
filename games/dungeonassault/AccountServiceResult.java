@@ -22,7 +22,7 @@ final class AccountServiceResult {
         return var2;
     }
 
-    final static boolean a(int param0) {
+    final static boolean isClientAndArchiveStartupReady(int param0) {
         if (param0 != 22084) {
           field_b = (String) null;
           if (AccountNameAvailabilityValidator.field_n < 10) {

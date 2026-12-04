@@ -13,7 +13,7 @@ final class TutorialScrollResources {
     public static void clearStaticReferences(int param0) {
         field_g = null;
         if (param0 != 64) {
-          TutorialScrollResources.a(93);
+          TutorialScrollResources.getAccountRegistrationAge(93);
         }
         field_d = null;
         field_c = null;
@@ -66,7 +66,7 @@ final class TutorialScrollResources {
         }
     }
 
-    final static int a(int param0) {
+    final static int getAccountRegistrationAge(int param0) {
         if (param0 > -66) {
           return -64;
         }

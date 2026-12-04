@@ -150,13 +150,13 @@ final class SocialContactNode extends WidgetTreeNode {
         TextFieldRenderer.defineMenuScreenActions((byte) 86, 8, QuickChatPhraseRepository.field_e);
         if (param0 != 1) {
           field_Gb = (String[]) null;
-          if (FixedPointVector3.a(false)) {
+          if (FixedPointVector3.usesStandardClientDisplay(false)) {
             return;
           }
           TextFieldRenderer.defineMenuScreenActions((byte) 37, 1, NetworkGameClient.field_B);
           return;
         }
-        if (!FixedPointVector3.a(false)) {
+        if (!FixedPointVector3.usesStandardClientDisplay(false)) {
           TextFieldRenderer.defineMenuScreenActions((byte) 37, 1, NetworkGameClient.field_B);
           return;
         }

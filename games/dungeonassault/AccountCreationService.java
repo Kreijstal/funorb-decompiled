@@ -26,7 +26,7 @@ final class AccountCreationService {
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
-                AsyncUrlDownload.a(117);
+                AsyncUrlDownload.closeGameSocket(117);
               }
               DungeonRoomType.field_B.position = 0;
             }
@@ -165,7 +165,7 @@ final class AccountCreationService {
               if (248 == var9Lifetime1) {
                 DungeonWidgetContainer.setAppletStartupMarker((byte) -126, DebouncedFieldValidator.getActiveApplet(true));
                 SocketArchiveNetworkClient.field_v = DebouncedFieldValidator.field_f;
-                AsyncUrlDownload.a(-84);
+                AsyncUrlDownload.closeGameSocket(-84);
                 ResourceArchive.field_e = false;
                 stackIn_34_0 = var9Lifetime1;
                 return stackIn_34_0;
@@ -191,7 +191,7 @@ final class AccountCreationService {
                 for (var12 = 0; var11 > var12; var12++) {
                   DungeonMaskArtwork.field_c[var12] = IntHashTable.field_c.readPrefixedString(-21030);
                 }
-                AsyncUrlDownload.a(-60);
+                AsyncUrlDownload.closeGameSocket(-60);
                 ResourceArchive.field_e = false;
                 stackIn_45_0 = var11 + 100;
                 return stackIn_45_0;
@@ -208,7 +208,7 @@ final class AccountCreationService {
                 AccountCreationResultPanel.writeAppletSettingsCookie(true, var9_ref_String, DebouncedFieldValidator.getActiveApplet(true));
               }
             }
-            AsyncUrlDownload.a(-59);
+            AsyncUrlDownload.closeGameSocket(-59);
             ResourceArchive.field_e = false;
             stackIn_54_0 = IncomingGamePacketState.field_c;
             return stackIn_54_0;

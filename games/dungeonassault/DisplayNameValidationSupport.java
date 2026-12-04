@@ -48,12 +48,12 @@ final class DisplayNameValidationSupport {
         }
     }
 
-    final static java.awt.Container a(int param0) {
+    final static java.awt.Container getActiveCanvasHost(int param0) {
         if (null != QuickChatParameterType.field_d) {
           return (java.awt.Container) ((Object) QuickChatParameterType.field_d);
         }
         if (param0 != 0) {
-          DisplayNameValidationSupport.a(-74);
+          DisplayNameValidationSupport.getActiveCanvasHost(-74);
           return (java.awt.Container) ((Object) DebouncedFieldValidator.getActiveApplet(true));
         }
         return (java.awt.Container) ((Object) DebouncedFieldValidator.getActiveApplet(true));

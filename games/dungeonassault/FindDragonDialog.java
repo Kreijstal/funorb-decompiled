@@ -125,8 +125,8 @@ final class FindDragonDialog extends DungeonModalDialog {
           var2_int = 88 + 2 * ClientSocialListSupport.field_i.field_v + MenuTextAndBackdropSupport.countWrappedTextLines(LoginCredentials.field_k, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H;
           this.centerDialogInGameArea(350, 0, var2_int);
           this.field_d = false;
-          this.field_r = ValidationStatusWidget.a(this.field_k + 10 + (-10 + (this.field_a >> 1) - ClientSocialListSupport.field_i.field_y >> 1), this.field_i + (this.field_j - 16) - ClientSocialListSupport.field_i.field_v, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -85, Raider.field_l);
-          this.field_n = ValidationStatusWidget.a((-ClientSocialListSupport.field_i.field_y + (this.field_a >> 1) - 10 >> 1) + (this.field_a >> 1) + this.field_k, this.field_i + this.field_j + (-16 - ClientSocialListSupport.field_i.field_v), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -125, MatchingFieldValidator.field_r);
+          this.field_r = ValidationStatusWidget.createLabeledMenuButton(this.field_k + 10 + (-10 + (this.field_a >> 1) - ClientSocialListSupport.field_i.field_y >> 1), this.field_i + (this.field_j - 16) - ClientSocialListSupport.field_i.field_v, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -85, Raider.field_l);
+          this.field_n = ValidationStatusWidget.createLabeledMenuButton((-ClientSocialListSupport.field_i.field_y + (this.field_a >> 1) - 10 >> 1) + (this.field_a >> 1) + this.field_k, this.field_i + this.field_j + (-16 - ClientSocialListSupport.field_i.field_v), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -125, MatchingFieldValidator.field_r);
           this.field_f.addFirst(this.field_r, false);
           this.field_f.addFirst(this.field_n, false);
         } catch (RuntimeException runtimeException) {

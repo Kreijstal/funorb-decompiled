@@ -16,7 +16,7 @@ final class ProgressDialog extends ResizableModalDialog {
     private boolean field_pb;
     static volatile int field_tb;
 
-    final static int c(int param0, int param1, int param2) {
+    final static int findNoticeMenuItemAt(int param0, int param1, int param2) {
         int var3_int = 0;
         int var4 = 0;
         int var5 = 0;

@@ -172,11 +172,11 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         ByteArrayPoolSupport.field_e = false;
         AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 0, (byte) 44);
         AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 40, (byte) 44);
-        ArchiveRequest.a(432, true, 33, 125, 48);
-        ArchiveRequest.a(432, true, 599, 117, 48);
-        ArchiveRequest.a(32, true, 164, -110, 8);
-        ArchiveRequest.a(32, true, 468, -2, 8);
-        ByteStorage.a(41, (byte) -98, 558, 416, true);
+        ArchiveRequest.drawVerticalFrameStrip(432, true, 33, 125, 48);
+        ArchiveRequest.drawVerticalFrameStrip(432, true, 599, 117, 48);
+        ArchiveRequest.drawVerticalFrameStrip(32, true, 164, -110, 8);
+        ArchiveRequest.drawVerticalFrameStrip(32, true, 468, -2, 8);
+        ByteStorage.drawHorizontalFrameStrip(41, (byte) -98, 558, 416, true);
         QuickChatParameterType.field_e.draw(41, 48);
         QuickChatParameterType.field_e.drawFlippedHorizontal(-QuickChatParameterType.field_e.field_d + 599, 48);
         QuickChatParameterType.field_e.drawFlippedBothAxes(164 - QuickChatParameterType.field_e.field_d, -QuickChatParameterType.field_e.field_b + 40);
@@ -259,16 +259,16 @@ final class InstructionsScreen extends DungeonAssaultScreen {
           var3 = null;
           var4 = null;
           if (this.field_B == 2) {
-            var4 = ValidationStatusWidget.a((byte) -65, this.getMenuActionLabel(-13, 26));
+            var4 = ValidationStatusWidget.toSentenceCase((byte) -65, this.getMenuActionLabel(-13, 26));
             var3 = GouraudTriangleDrawing.field_a;
           } else {
             if (1 != this.field_B) {
               if (this.field_B == 0) {
-                var4 = ValidationStatusWidget.a((byte) -76, this.getMenuActionLabel(-13, 24));
+                var4 = ValidationStatusWidget.toSentenceCase((byte) -76, this.getMenuActionLabel(-13, 24));
                 var3 = BoundedRandomSupport.field_b;
               }
             } else {
-              var4 = ValidationStatusWidget.a((byte) -99, this.getMenuActionLabel(-13, 25));
+              var4 = ValidationStatusWidget.toSentenceCase((byte) -99, this.getMenuActionLabel(-13, 25));
               var3 = StateStyledWidget.field_D;
             }
           }

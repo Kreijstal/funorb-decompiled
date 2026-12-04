@@ -32,7 +32,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
     private final void configureSynthesizer(MidiPcmStream param0, int param1, int param2, int param3) {
         try {
           param0.setChannelGain(param1, param3, (byte) -82);
-          param0.b(param2, 0);
+          param0.setMidiTimeScale(param2, 0);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "tc.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }
