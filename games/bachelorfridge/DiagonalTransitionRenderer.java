@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kp {
-    final static void a(int param0, int param1) {
+final class DiagonalTransitionRenderer {
+    final static void drawDotsFromBottomRight(int param0, int param1) {
         int var2 = 0;
         int var3 = 0;
         int var4;
@@ -19,7 +19,7 @@ final class kp {
         }
     }
 
-    final static void b(int param0, int param1) {
+    final static void drawDotsFromTopLeft(int param0, int param1) {
         int var2 = 0;
         int var3 = 0;
         int var4;

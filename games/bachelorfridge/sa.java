@@ -90,7 +90,7 @@ final class sa extends pu {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearEntryMismatchMessage(int param0) {
         field_l = null;
         if (param0 != 0) {
           BitPacketBuffer var2 = (BitPacketBuffer) null;
@@ -101,7 +101,7 @@ final class sa extends pu {
     final static void c(int param0) {
         SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.d(-31768), (byte) 95);
         if (param0 >= -82) {
-          sa.b(116);
+          sa.clearEntryMismatchMessage(116);
         }
     }
 
@@ -238,7 +238,7 @@ final class sa extends pu {
               var3 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 97);
               var4_ref_uha = (uha) (FridgeScreen.field_g.findFirstByKey((long)var3, (byte) -87));
               if (var4_ref_uha == null) {
-                var4_ref_uha = new uha(ld.field_q);
+                var4_ref_uha = new uha(CreatureActionPanelState.field_q);
                 FridgeScreen.field_g.put(var4_ref_uha, 91, (long)var3);
               }
               FlyEvent.a(var4_ref_uha, var1, 80, true);
@@ -310,7 +310,7 @@ final class sa extends pu {
                     stackIn_99_0.field_zb = stackIn_100_1;
                     var7.field_Kb = ((PacketBuffer) ((Object) var1)).readUnsignedByte(16711935);
                     var7.field_xb = ((PacketBuffer) ((Object) var1)).readUnsignedByte(param0 + 16711942);
-                    bia.field_g.addLast(var7, true);
+                    LobbyListAndActionState.field_g.addLast(var7, true);
                     return;
                   }
                   if (19 == var2) {
@@ -404,11 +404,11 @@ final class sa extends pu {
             SpiltMilkSpecial.a(var28, 0);
             return;
           }
-          var3_ref_emaLifetime1 = (LobbyPlayerEntry) (bia.field_g.beginForward((byte) 90));
+          var3_ref_emaLifetime1 = (LobbyPlayerEntry) (LobbyListAndActionState.field_g.beginForward((byte) 90));
           while (var3_ref_emaLifetime1 != null) {
             var3_ref_emaLifetime1.unlink(false);
             var3_ref_emaLifetime1.unlinkSecondary(0);
-            var3_ref_emaLifetime1 = (LobbyPlayerEntry) (bia.field_g.nextForward(0));
+            var3_ref_emaLifetime1 = (LobbyPlayerEntry) (LobbyListAndActionState.field_g.nextForward(0));
           }
           var3_ref_emaLifetime2 = (LobbyPlayerEntry) (LoginCredentials.field_c.beginIteration((byte) -73));
           while (var3_ref_emaLifetime2 != null) {
@@ -429,7 +429,7 @@ final class sa extends pu {
           }
           if (var2 == 4) {
             var3Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 45);
-            SnowAnimation.field_w = new uha(ld.field_q);
+            SnowAnimation.field_w = new uha(CreatureActionPanelState.field_q);
             SnowAnimation.field_w.setSecondaryKey(true, (long)var3Lifetime1);
             FlyEvent.a(SnowAnimation.field_w, var1, 54, false);
             FridgeGridCell.field_a = 0L;
@@ -441,7 +441,7 @@ final class sa extends pu {
             EffectBatch.field_n = null;
           } else {
             if (null == EffectBatch.field_n) {
-              EffectBatch.field_n = new uha(ld.field_q);
+              EffectBatch.field_n = new uha(CreatureActionPanelState.field_q);
             }
           }
           if (var2 != 3) {

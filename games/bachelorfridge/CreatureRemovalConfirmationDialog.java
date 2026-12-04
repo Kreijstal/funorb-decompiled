@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class CreatureRemovalConfirmationDialog extends lg {
+final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
     static String field_l;
     static PackedCreatureMesh[] field_i;
     static int field_k;
@@ -58,8 +58,8 @@ final class CreatureRemovalConfirmationDialog extends lg {
             var10 = (String) null;
             CreatureRemovalConfirmationDialog.a((String) null, -16);
           }
-          kga.field_a = new Sprite(10, 14);
-          kga.field_a.bindAsRenderTarget();
+          GameOptionValueList.field_a = new Sprite(10, 14);
+          GameOptionValueList.field_a.bindAsRenderTarget();
           for (var8 = 2; 7 > var8; var8++) {
             SoftwareRasterizer.drawVerticalLine(var8, var8 + 1, 14 - (var8 << 1), 16777215);
           }
@@ -109,7 +109,7 @@ final class CreatureRemovalConfirmationDialog extends lg {
           }
           CreatureSpriteRenderer.field_q = false;
           if (AlphaWidgetContainer.field_I) {
-            var5 = kna.field_h;
+            var5 = CreatureStatusEffectEntry.field_h;
           } else {
             if (!sea.field_j) {
               var5 = FoodBasketWidgetState.field_a;

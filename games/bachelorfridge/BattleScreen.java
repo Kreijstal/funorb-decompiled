@@ -102,7 +102,7 @@ final class BattleScreen extends BattleScreenBase {
     final void clearCreatureSelection(int param0) {
         RasterBuffer.playBattleSound(param0, 7758);
         this.field_l = false;
-        lf.field_c = 1;
+        FoodListSelectionState.field_c = 1;
         this.field_J = false;
         this.field_ab = false;
         this.field_P = null;
@@ -564,7 +564,7 @@ final class BattleScreen extends BattleScreenBase {
                 var8.field_j == 81) &&
                 this.field_h.tiles[this.field_N][this.field_H].occupant != null) {
                 this.clearCreatureSelection(10);
-                lf.field_c = 0;
+                FoodListSelectionState.field_c = 0;
                 this.field_f = 5;
                 return;
               }
@@ -586,7 +586,7 @@ final class BattleScreen extends BattleScreenBase {
           } else {
             this.clearCreatureSelection(10);
           }
-          lf.field_c = 0;
+          FoodListSelectionState.field_c = 0;
           this.field_f = 5;
           return;
         }
@@ -831,10 +831,10 @@ final class BattleScreen extends BattleScreenBase {
                 !(CreatureProfileDialog.field_p >= ShieldAnimation.field_w.field_q) &&
                 !(SoundCache.field_a.field_rb - ShieldAnimation.field_w.field_p >= PointerYAndBoardTileState.field_m) &&
                 !(SoundCache.field_a.field_rb <= PointerYAndBoardTileState.field_m) &&
-                lf.field_c == 1) {
+                FoodListSelectionState.field_c == 1) {
                 stackIn_51_0 = !(UiWidget.field_g);
                 UiWidget.field_g = stackIn_51_0;
-                lf.field_c = 0;
+                FoodListSelectionState.field_c = 0;
               }
             } else {
               var3 = 0;
@@ -903,7 +903,7 @@ final class BattleScreen extends BattleScreenBase {
         try {
           var4_int = param1.field_s.hasStatus(32, (byte) 109) ? 1 : 0;
           param1.field_s.tryApplyStatus(-2049, param2);
-          param1.queueFloatingCreatureText(24831, 45, kna.field_g[param2]);
+          param1.queueFloatingCreatureText(24831, 45, CreatureStatusEffectEntry.field_g[param2]);
           if (param0 != -16007) {
             this.field_g = -44;
           }
@@ -1372,7 +1372,7 @@ final class BattleScreen extends BattleScreenBase {
               var5_ref_nj = new RisingTileIconEffect(this, param0.field_s.tileX, param0.field_s.tileY, BuffVendorAnimation.field_w[var13.terrain].field_f);
               ((TileEffect) ((Object) var5_ref_nj)).attachTileEffect(0);
             }
-            param0.queueFloatingCreatureText(24831, 11, kna.field_g[var15.getPowerupStatusId(-36)]);
+            param0.queueFloatingCreatureText(24831, 11, CreatureStatusEffectEntry.field_g[var15.getPowerupStatusId(-36)]);
           }
           stackIn_30_0 = (var15.terrain != 38) ? 0 : 1;
           var5 = stackIn_30_0;
@@ -1523,7 +1523,7 @@ final class BattleScreen extends BattleScreenBase {
         OhNoSpecial.copyRasterPixelsToSprite(480, 640, var2, 0, (byte) 124, 0);
         AccountServiceResult.a(var2, this, (byte) -111);
         sia.field_h = false;
-        lg.a(true, 3, false);
+        FramedMessageDialog.a(true, 3, false);
     }
 
     final void beginAttackOrder(int param0, int param1) {
@@ -1875,7 +1875,7 @@ final class BattleScreen extends BattleScreenBase {
             this.clearCreatureSelection(param0 + 27);
           }
           this.field_f = 5;
-          lf.field_c = 0;
+          FoodListSelectionState.field_c = 0;
           return;
         }
     }
@@ -2023,7 +2023,7 @@ final class BattleScreen extends BattleScreenBase {
           !(8 + this.field_h.field_k * 39 <= PointerXState.field_a)) {
           var3 = -1;
           var3Lifetime1 = (PointerXState.field_a - 4) / 39;
-          if (lf.field_c != 0 &&
+          if (FoodListSelectionState.field_c != 0 &&
             !(this.field_h.field_k <= var3Lifetime1)) {
             if (null == this.field_G[var3Lifetime1]) {
               return;
@@ -2064,7 +2064,7 @@ final class BattleScreen extends BattleScreenBase {
           var4 = this.field_s.getTileScreenPosition(this.field_P.field_s.tileY, (byte) 56, this.field_P.field_s.tileX);
           this.field_W.positionMovePanel(-3, var4.field_c - 40, -90 + var4.field_a);
         }
-        if (lf.field_c == 1 &&
+        if (FoodListSelectionState.field_c == 1 &&
           !this.field_C.field_T &&
           !this.field_O.field_T) {
           if (this.field_M == 1 &&
@@ -2079,7 +2079,7 @@ final class BattleScreen extends BattleScreenBase {
             this.confirmSpecialTarget(-17);
           }
         }
-        if (lf.field_c == 2) {
+        if (FoodListSelectionState.field_c == 2) {
           this.field_R = CreatureProfileDialog.field_p;
           this.field_B = CreatureProfileDialog.field_p;
           this.field_t = PointerYAndBoardTileState.field_m;
@@ -2160,7 +2160,7 @@ final class BattleScreen extends BattleScreenBase {
             if (this.field_W.field_l.field_R == 1) {
               this.showCreatureDetails(this.field_P, (byte) -52);
               this.field_J = false;
-              lf.field_c = 0;
+              FoodListSelectionState.field_c = 0;
             }
           }
           if (this.field_C.field_R == 1 &&
@@ -2188,7 +2188,7 @@ final class BattleScreen extends BattleScreenBase {
           !this.field_O.field_T &&
           this.field_f <= 0 &&
           !this.field_J &&
-          1 == lf.field_c) {
+          1 == FoodListSelectionState.field_c) {
           this.field_E = this.field_s.field_h;
           this.field_q = this.field_s.field_s;
           if (nd.field_h == 1 &&
@@ -2547,7 +2547,7 @@ final class BattleScreen extends BattleScreenBase {
             var2 = 4;
           }
         }
-        lg.a(true, var2, false);
+        FramedMessageDialog.a(true, var2, false);
     }
 
     final CreatureActor getCreatureActorAtTile(int param0, boolean param1, int param2) {

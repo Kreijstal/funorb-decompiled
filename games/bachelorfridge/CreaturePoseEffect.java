@@ -7,7 +7,7 @@ final class CreaturePoseEffect extends EventEffect {
     static UiComponent field_k;
     static UiComponent field_j;
 
-    public static void a(int param0) {
+    public static void clearCreaturePoseSharedAssets(int param0) {
         if (param0 != -15947) {
           CreaturePoseEffect.a(true, true, true, 49, (byte) 86);
         }
@@ -161,12 +161,12 @@ final class CreaturePoseEffect extends EventEffect {
               var10 = 2;
               if (WeightedObjectCache.field_h != null) {
                 if (RestoreBaseTileFlags.field_o == null) {
-                  EmailUpdateMessages.field_b = new boolean[ld.field_q];
-                  RestoreBaseTileFlags.field_o = new byte[ld.field_q];
+                  EmailUpdateMessages.field_b = new boolean[CreatureActionPanelState.field_q];
+                  RestoreBaseTileFlags.field_o = new byte[CreatureActionPanelState.field_q];
                 }
                 var11 = 0;
                 do {
-                  if (!(var11 < ld.field_q)) {
+                  if (!(var11 < CreatureActionPanelState.field_q)) {
                     var10 = 0;
                     break;
                   }
@@ -264,13 +264,13 @@ final class CreaturePoseEffect extends EventEffect {
                   var12 = 0;
                   var13 = 0;
                   while (true) {
-                    if (ld.field_q > var13) {
+                    if (CreatureActionPanelState.field_q > var13) {
                       stackOut_79_0 = EmailUpdateMessages.field_b[var13];
                       stackIn_87_0 = stackOut_79_0 ? 1 : 0;
                       stackIn_80_0 = stackOut_79_0;
                       if (var19 == 0) {
                         if (stackIn_80_0) {
-                          var22 = "<col=A00000>" + kka.field_k[var13] + "</col>";
+                          var22 = "<col=A00000>" + ClientSurfaceAndLobbyLabels.field_k[var13] + "</col>";
                           if (var11_ref == null) {
                             var11_ref = var22;
                           } else {
@@ -294,7 +294,7 @@ final class CreaturePoseEffect extends EventEffect {
                       decompiledSharedTail2 = (var19 != 0);
                     }
                     if (decompiledSharedTail2) {
-                      var14_ref_String = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var11_ref)}, ec.field_b);
+                      var14_ref_String = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{(String) (var11_ref)}, LobbyInvitationMessages.field_b);
                     }
                   } else {
                     var13_ref_String = LinkTextWidget.field_H;
@@ -321,7 +321,7 @@ final class CreaturePoseEffect extends EventEffect {
                 var15 = 0;
                 var16 = 0;
                 boolean decompiledNaturalLoopExit0 = false;
-                while (!(decompiledNaturalLoopExit0 = (!(ld.field_q > var16)))) {
+                while (!(decompiledNaturalLoopExit0 = (!(CreatureActionPanelState.field_q > var16)))) {
                   var17_int = SnowAnimation.field_w.field_Eb[var16] & 255;
                   if (var19 == 0) {
                     if (DelegatingCanvas.field_b != null &&

@@ -7,7 +7,7 @@ final class SetBoardTileTimers extends BoardChange {
 
     final void applyForAnimation(BoardChangeAnimation param0, int param1) {
         try {
-          param0.addChild(27799, new lv(param0.field_o, this.field_m));
+          param0.addChild(27799, new BoardTileChangeSequence(param0.field_o, this.field_m));
           if (param1 >= -2) {
             java.applet.Applet var4 = (java.applet.Applet) null;
             SetBoardTileTimers.applyAppletSessionOverrides((java.net.URL) null, (byte) 29, (java.applet.Applet) null);

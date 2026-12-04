@@ -26,7 +26,7 @@ class BattleScreenBase {
           LabeledWidgetContainer.field_F = -1L;
           StampedeSpecial.field_s = param4;
           ArchiveSourceManager.field_j = param5;
-          ld.field_q = param4.length;
+          CreatureActionPanelState.field_q = param4.length;
           LevitateEvent.field_r = new byte[(7 + ArchiveSourceManager.field_j) / 8];
           ChargeAttackEvent.field_y = false;
           EffectBatch.field_n = null;
@@ -56,8 +56,8 @@ class BattleScreenBase {
           if (null == param6.children) {
             param6.children = new IntrusiveDeque();
           }
-          bia.field_g = param6.children;
-          bia.field_g.clear(param3 + 92);
+          LobbyListAndActionState.field_g = param6.children;
+          LobbyListAndActionState.field_g.clear(param3 + 92);
           CachedRasterTextureProvider.field_i = new DualLinkNodeHashTable(param1);
           FridgeGridCell.field_a = 0L;
           DiveBomberAnimation.field_x = param0;
@@ -98,14 +98,14 @@ class BattleScreenBase {
         int var4 = BachelorFridge.field_y;
         if (0 == hp.field_c) {
           if (CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
-            lg.a(true, 8, param1);
+            FramedMessageDialog.a(true, 8, param1);
             if (param0 != 8) {
               this.field_a = true;
               return;
             }
             return;
           }
-          lg.a(true, 0, param1);
+          FramedMessageDialog.a(true, 0, param1);
           if (param0 != 8) {
             this.field_a = true;
             return;

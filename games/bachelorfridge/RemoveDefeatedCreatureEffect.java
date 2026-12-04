@@ -183,7 +183,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
           if (param0.field_m != 0 ||
             param0.field_j != 0) {
             for (var2_int = 0; var2_int < qs.field_n; var2_int++) {
-              var3 = kw.field_k[var2_int];
+              var3 = LobbyChatHistoryState.field_k[var2_int];
               if (var3.field_p == 2 &&
                 var3.field_m == param0.field_m &&
                 var3.field_j == param0.field_j) {
@@ -193,7 +193,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
           }
           if (param0.field_o != null) {
             MissileLaunchTileReveal.field_l = param0.field_g;
-            cp.field_d = param0.field_p;
+            BattleStatisticsColumnLabels.field_d = param0.field_p;
             ArchiveProceduralTextureProvider.field_g = param0.field_a;
             MartyrDefeatAnimation.field_p = param0.field_o;
           }

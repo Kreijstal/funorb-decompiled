@@ -19,7 +19,7 @@ final class m {
         return ((IntegerValueNode) (VerticalScrollbar.field_zb.get(true, (long)var3.hashCode()))).field_h;
     }
 
-    public static void a(byte param0) {
+    public static void clearClientRandomAndAssets(byte param0) {
         field_a = null;
         field_c = null;
         field_b = null;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kga {
+final class GameOptionValueList {
     static FullscreenFocusCanvas field_c;
     static Sprite field_d;
     static Sprite field_a;
@@ -16,7 +16,7 @@ final class kga {
         field_c = null;
     }
 
-    kga(int param0, int[] param1) {
+    GameOptionValueList(int param0, int[] param1) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_11_0 = null;

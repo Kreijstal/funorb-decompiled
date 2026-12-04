@@ -49,7 +49,7 @@ final class EffectBatchAnimation extends AnimationNode {
                         var2 = (EventEffect) (this.field_j.field_m.nextForward(0));
                         continue;
                       }
-                      var3_ref_ad.queueFloatingCreatureText(24831, 17, kna.field_g[((ChangeHealthAndStatusEffect) (var2)).field_k]);
+                      var3_ref_ad.queueFloatingCreatureText(24831, 17, CreatureStatusEffectEntry.field_g[((ChangeHealthAndStatusEffect) (var2)).field_k]);
                     }
                   } else {
                     this.addChild(27799, new DamagePopupAnimation(this.field_l, var3_ref_ad, var2.field_f));

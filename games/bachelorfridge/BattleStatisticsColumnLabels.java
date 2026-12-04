@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class cp {
+final class BattleStatisticsColumnLabels {
     static ParticleRandomAndLobbyLayoutState field_b;
     static int field_c;
     static String[] field_a;

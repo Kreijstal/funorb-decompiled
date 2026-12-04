@@ -86,8 +86,8 @@ final class qs extends pu {
         if (CrossedSineBandsOperator.field_q > 0) {
           CrossedSineBandsOperator.field_q = CrossedSineBandsOperator.field_q - 1;
         } else {
-          if (ld.field_p > 0) {
-            ld.field_p = ld.field_p - 1;
+          if (CreatureActionPanelState.field_p > 0) {
+            CreatureActionPanelState.field_p = CreatureActionPanelState.field_p - 1;
           } else {
             if (!(FridgeFontState.field_m <= 0)) {
               FridgeFontState.field_m = FridgeFontState.field_m - 1;
@@ -97,8 +97,8 @@ final class qs extends pu {
         if (CrossedSineBandsOperator.field_q > 0) {
           IncomingAnimation.f(param0 + 11100);
         }
-        if (ld.field_p > 0) {
-          TabbedWidgetContainer.c(ld.field_p, false);
+        if (CreatureActionPanelState.field_p > 0) {
+          TabbedWidgetContainer.c(CreatureActionPanelState.field_p, false);
         }
         if (!(FridgeFontState.field_m <= 0)) {
           TabbedWidgetContainer.c(FridgeFontState.field_m, false);

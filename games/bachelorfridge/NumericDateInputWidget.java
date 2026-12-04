@@ -9,7 +9,7 @@ final class NumericDateInputWidget extends DateInputWidget {
     static String field_O;
     private TextInputWidget field_L;
     static IntrusiveDeque field_M;
-    static kga[] field_P;
+    static GameOptionValueList[] field_P;
 
     NumericDateInputWidget(WidgetRenderer param0, boolean param1, int param2, int param3, int param4, int param5) {
         this(param0, param1);
@@ -289,6 +289,6 @@ final class NumericDateInputWidget extends DateInputWidget {
 
     static {
         field_O = "You cannot chat to <%0> because <%0> is offline in your friend list.";
-        field_P = new kga[8];
+        field_P = new GameOptionValueList[8];
     }
 }

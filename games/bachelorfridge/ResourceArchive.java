@@ -661,7 +661,7 @@ final class ResourceArchive {
           }
           var4 = (LeaderboardQueryResult) (rg.field_f.beginForward((byte) 90));
           while (var4 != null) {
-            kja.sendLeaderboardRequest(param1, (byte) 58, var4);
+            InterfaceSpriteBounds.sendLeaderboardRequest(param1, (byte) 58, var4);
             var4 = (LeaderboardQueryResult) (rg.field_f.nextForward(0));
           }
           return;
@@ -821,7 +821,7 @@ final class ResourceArchive {
     final static void configureClientUi(int param0, BitmapFont param1, int param2, int param3, int param4, Sprite[] param5, int param6, BitmapFont param7, int param8, int param9, boolean param10, Sprite[] param11, int param12, int param13, int param14) {
         try {
           Sprite[] var16 = (Sprite[]) null;
-          ll.a(QuickChatCategoryDefinition.field_t, param13, param3, param2, param8, param5, 0, param6, param1, param9, param4, (Sprite[]) null, nja.field_a, param11, param7, param0, 0, 256, param12, param14, CreatureHitFlashAnimation.field_f);
+          InstructionsCaptionState.a(QuickChatCategoryDefinition.field_t, param13, param3, param2, param8, param5, 0, param6, param1, param9, param4, (Sprite[]) null, nja.field_a, param11, param7, param0, 0, 256, param12, param14, CreatureHitFlashAnimation.field_f);
           TBomberEvent.a(param10, 2);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "vr.L(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ',' + param8 + ',' + param9 + ',' + param10 + ',' + (param11 != null ? "{...}" : "null") + ',' + param12 + ',' + param13 + ',' + param14 + ')');

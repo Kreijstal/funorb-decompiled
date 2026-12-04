@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class iha extends AnimationNode {
+abstract class BoardActionSequence extends AnimationNode {
     static int field_j;
     static String field_k;
 
-    iha() {
+    BoardActionSequence() {
     }
 
     final boolean update(int param0) {

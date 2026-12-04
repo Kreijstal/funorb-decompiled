@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ai {
+final class BattleSoundAndArtworkState {
     static SoundCache field_d;
     static boolean field_c;
     int field_b;
@@ -12,7 +12,7 @@ final class ai {
     public static void releaseStatics(int param0) {
         field_d = null;
         if (param0 != 22309) {
-          ai.releaseStatics(67);
+          BattleSoundAndArtworkState.releaseStatics(67);
           field_a = null;
           return;
         }

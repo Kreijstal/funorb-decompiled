@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ec {
+final class LobbyInvitationMessages {
     static String[] field_a;
     static String field_b;
 
     public static void releaseStatics(int param0) {
         field_a = null;
         if (param0 != -29584) {
-          ec.releaseStatics(-78);
+          LobbyInvitationMessages.releaseStatics(-78);
         }
         field_b = null;
     }

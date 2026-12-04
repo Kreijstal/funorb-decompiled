@@ -13,7 +13,7 @@ final class BattleEffectParticle extends IntrusiveNode {
     static Sprite field_k;
     int field_h;
 
-    public static void c(byte param0) {
+    public static void clearBattleEffectParticleSharedAssets(byte param0) {
         field_g = null;
         if (param0 <= -105) {
           field_k = null;

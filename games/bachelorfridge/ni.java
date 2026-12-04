@@ -14,17 +14,17 @@ final class ni extends BacteriumAnimation {
         }
     }
 
-    final static ai[] a(byte param0, BitPacketBuffer param1) {
+    final static BattleSoundAndArtworkState[] a(byte param0, BitPacketBuffer param1) {
         int var5 = 0;
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
-        ai[] var4 = null;
-        ai var6_ref_ai = null;
+        BattleSoundAndArtworkState[] var4 = null;
+        BattleSoundAndArtworkState var6_ref_ai = null;
         int var6 = 0;
         int var7 = 0;
-        ai[] stackIn_6_0 = null;
-        ai[] stackIn_14_0 = null;
+        BattleSoundAndArtworkState[] stackIn_6_0 = null;
+        BattleSoundAndArtworkState[] stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -37,16 +37,16 @@ final class ni extends BacteriumAnimation {
           }
           var3 = param1.readBits(12, (byte) 45);
           if (param0 != 41) {
-            stackIn_6_0 = (ai[]) null;
+            stackIn_6_0 = (BattleSoundAndArtworkState[]) null;
             return stackIn_6_0;
           }
-          var4 = new ai[var3];
+          var4 = new BattleSoundAndArtworkState[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (!CreatureHitFlashAnimation.readBooleanBit((byte) -75, param1)) {
               var6 = param1.readBits(CreatureFeedingTutorialLesson.a(-1 + var5, false), (byte) 64);
               var4[var5] = var4[var6];
             } else {
-              var6_ref_ai = new ai();
+              var6_ref_ai = new BattleSoundAndArtworkState();
               param1.readBits(24, (byte) -105);
               param1.readBits(24, (byte) 50);
               var6_ref_ai.field_b = param1.readBits(24, (byte) -123);

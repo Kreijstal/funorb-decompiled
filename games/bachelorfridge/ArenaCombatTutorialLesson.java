@@ -6,7 +6,7 @@ final class ArenaCombatTutorialLesson extends TutorialLesson {
     static Sprite field_l;
 
     ArenaCombatTutorialLesson() {
-        super(true, new String[]{CreaturePoseInterpolator.field_e, AccountNameValidation.field_d, WhirlpoolDigest.field_f, ld.field_m, uu.field_zb, MartyrAnimation.field_v}, FoodBasketIconWidget.field_xb);
+        super(true, new String[]{CreaturePoseInterpolator.field_e, AccountNameValidation.field_d, WhirlpoolDigest.field_f, CreatureActionPanelState.field_m, uu.field_zb, MartyrAnimation.field_v}, FoodBasketIconWidget.field_xb);
         try {
           this.field_c = new int[][]{new int[]{160, 390}, new int[]{160, 390}, new int[]{160, 350}, new int[]{160, 390}, new int[]{160, 380}, new int[]{160, 400}};
         } catch (RuntimeException runtimeException) {
@@ -14,7 +14,7 @@ final class ArenaCombatTutorialLesson extends TutorialLesson {
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearArenaTutorialSharedAssets(byte param0) {
         field_m = null;
         if (param0 > -92) {
           return;
@@ -36,7 +36,7 @@ final class ArenaCombatTutorialLesson extends TutorialLesson {
           if (param0 > 103) {
             return;
           }
-          ArenaCombatTutorialLesson.d((byte) 72);
+          ArenaCombatTutorialLesson.clearArenaTutorialSharedAssets((byte) 72);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -52,7 +52,7 @@ final class ArenaCombatTutorialLesson extends TutorialLesson {
         var4 = BachelorFridge.field_y;
         try {
           if (param1 != 73) {
-            ArenaCombatTutorialLesson.d((byte) -86);
+            ArenaCombatTutorialLesson.clearArenaTutorialSharedAssets((byte) -86);
           }
           if (param0 == 38 &&
             this.field_e != 5 &&

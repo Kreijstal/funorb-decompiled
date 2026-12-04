@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kha extends IntrusiveNode {
+final class PendingFoodItemCount extends IntrusiveNode {
     int field_h;
     static boolean field_f;
     int field_g;
@@ -14,14 +14,14 @@ final class kha extends IntrusiveNode {
         int var2 = 41 % ((param0 + 14) / 40);
     }
 
-    kha(int param0, int param1) {
+    PendingFoodItemCount(int param0, int param1) {
         this.field_g = param1;
         this.field_h = param0;
     }
 
     public static void releaseStatics(int param0) {
         if (param0 > -111) {
-          kha.releaseStatics(36);
+          PendingFoodItemCount.releaseStatics(36);
           field_j = null;
           field_i = null;
           return;

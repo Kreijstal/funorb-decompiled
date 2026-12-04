@@ -199,7 +199,7 @@ final class DirectionalCreatureParticleSweep extends CreatureOverlayEffect {
         int var3;
         int var4;
         int var5;
-        lh var6;
+        DirectionalBattleParticle var6;
         int var7;
         var7 = BachelorFridge.field_y;
         this.field_g = this.field_g - 1;
@@ -210,7 +210,7 @@ final class DirectionalCreatureParticleSweep extends CreatureOverlayEffect {
             var3 = -15 + (this.field_i.field_c << 4) + DiveBomberAnimation.nextIntBelowBound(30, this.field_f, -2147483648);
             var4 = -15 + (this.field_i.field_a << 4) + DiveBomberAnimation.nextIntBelowBound(30, this.field_f, -2147483648);
             var5 = 0;
-            var6 = new lh(var3, var5, var4);
+            var6 = new DirectionalBattleParticle(var3, var5, var4);
             DiveBomberAnimation.nextIntBelowBound(100, this.field_f, -2147483648);
             var6.field_p = 16 - DiveBomberAnimation.nextIntBelowBound(32, this.field_f, -2147483648);
             var6.field_k = 16 - DiveBomberAnimation.nextIntBelowBound(32, this.field_f, -2147483648);
@@ -236,9 +236,9 @@ final class DirectionalCreatureParticleSweep extends CreatureOverlayEffect {
         RuntimeException var1 = null;
         var2 = BachelorFridge.field_y;
         try {
-          eu.field_b = new IntrusiveNodeHashTable(8);
+          PasswordConfirmationAndNameIndex.field_b = new IntrusiveNodeHashTable(8);
           for (var1_int = 0; ra.field_k.length > var1_int; var1_int++) {
-            eu.field_b.put((long)ra.field_k[var1_int].toLowerCase().hashCode(), (byte) -81, new IntegerValueNode(var1_int));
+            PasswordConfirmationAndNameIndex.field_b.put((long)ra.field_k[var1_int].toLowerCase().hashCode(), (byte) -81, new IntegerValueNode(var1_int));
           }
           if (param0 != -22021) {
             DirectionalCreatureParticleSweep.resetStaticState(11);

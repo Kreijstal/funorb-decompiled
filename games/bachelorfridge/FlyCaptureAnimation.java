@@ -17,16 +17,16 @@ final class FlyCaptureAnimation extends AnimationNode {
         DelayedGamePacket.field_k = param1;
         if (null != uf.field_c) {
           uf.field_c.setMasterVolume(23679, param1);
-          if (null != kw.field_j) {
-            kw.field_j.setVolume(param1, true);
+          if (null != LobbyChatHistoryState.field_j) {
+            LobbyChatHistoryState.field_j.setVolume(param1, true);
             return;
           }
           return;
         }
-        if (null == kw.field_j) {
+        if (null == LobbyChatHistoryState.field_j) {
           return;
         }
-        kw.field_j.setVolume(param1, true);
+        LobbyChatHistoryState.field_j.setVolume(param1, true);
     }
 
     public static void releaseStatics(int param0) {

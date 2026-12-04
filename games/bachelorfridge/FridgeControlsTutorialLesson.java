@@ -198,13 +198,13 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
             var7 = (nea) (var4.nextForward(0));
           }
           if (RageAnimation.field_w.field_Ab.field_R != 0) {
-            RefreshingSpecial.field_p = new oa(RageAnimation.field_w.field_Ab.field_D, RageAnimation.field_w.field_Ab.field_M, RageAnimation.field_w.field_Ab.field_sb, RageAnimation.field_w.field_Ab.field_p, SuperSpeedAllSpecial.field_p, kha.field_i, qs.field_m, qs.field_m);
+            RefreshingSpecial.field_p = new oa(RageAnimation.field_w.field_Ab.field_D, RageAnimation.field_w.field_Ab.field_M, RageAnimation.field_w.field_Ab.field_sb, RageAnimation.field_w.field_Ab.field_p, SuperSpeedAllSpecial.field_p, PendingFoodItemCount.field_i, qs.field_m, qs.field_m);
             GzipDecompressor.field_f = 2;
           }
           if (RageAnimation.field_w.field_yb.field_R == 0) {
             return;
           }
-          RefreshingSpecial.field_p = new oa(RageAnimation.field_w.field_yb.field_D, RageAnimation.field_w.field_yb.field_M, RageAnimation.field_w.field_yb.field_sb, RageAnimation.field_w.field_yb.field_p, TextureSampleOperator.field_p, kha.field_i, qs.field_m, qs.field_m);
+          RefreshingSpecial.field_p = new oa(RageAnimation.field_w.field_yb.field_D, RageAnimation.field_w.field_yb.field_M, RageAnimation.field_w.field_yb.field_sb, RageAnimation.field_w.field_yb.field_p, TextureSampleOperator.field_p, PendingFoodItemCount.field_i, qs.field_m, qs.field_m);
           GzipDecompressor.field_f = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

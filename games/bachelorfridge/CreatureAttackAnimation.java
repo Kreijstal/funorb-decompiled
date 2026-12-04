@@ -149,7 +149,7 @@ class CreatureAttackAnimation extends AnimationNode {
                   var5_ref.field_u != 20 && (var18.field_s.statusId != 32 ||
                   var5_ref.c(27863))) {
                   if (!var18.field_s.isCarryingFlag((byte) 85)) {
-                    var18.queueFloatingCreatureText(24831, 14, kna.field_g[var5_ref.field_u]);
+                    var18.queueFloatingCreatureText(24831, 14, CreatureStatusEffectEntry.field_g[var5_ref.field_u]);
                     if (LobbyActionMenu.field_zb[var5_ref.field_u].field_i != -1 &&
                       var5_ref.field_u != 9) {
                       var11_ref2 = new RisingStatusIconEffect(this.field_l, var18.field_s.tileX, var18.field_s.tileY, LobbyActionMenu.field_zb[var5_ref.field_u].field_i);
@@ -424,7 +424,7 @@ class CreatureAttackAnimation extends AnimationNode {
         }
     }
 
-    public static void e(byte param0) {
+    public static void clearCreatureAttackSharedText(byte param0) {
         try {
           field_m = null;
           if (param0 <= 0) {

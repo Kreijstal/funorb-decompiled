@@ -30,7 +30,7 @@ final class rg extends IntrusiveNode {
         MeshObject.a(param1, 80, var5, 0, param0, 0, BacteriumHorizontalSlideAnimation.field_o, -3702, 30);
     }
 
-    public static void a(int param0) {
+    public static void clearLeaderboardQueueAndAssets(int param0) {
         field_f = null;
         if (param0 != 0) {
           rg.drawBenefitsButtonFrameWithIntGuard(-107, 55, -71, true);

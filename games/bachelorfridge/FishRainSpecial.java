@@ -131,7 +131,7 @@ final class FishRainSpecial extends SpecialOrder {
           TileCaptureFlash.field_g.drawText(SnowEvent.field_t, 22, 146, 16370176, -1);
           WidgetWrapper.field_z.drawText(SnowEvent.field_t, 22, 146, 65793, -1);
           if (mg.field_m.field_a >= ArenaBasicsTutorialLesson.field_n) {
-            fba.field_a.draw(48 + IntrusiveNode.field_a.field_kb, 4 + IntrusiveNode.field_a.field_rb);
+            FridgeControlIconState.field_a.draw(48 + IntrusiveNode.field_a.field_kb, 4 + IntrusiveNode.field_a.field_rb);
             if (IntrusiveNode.field_a.field_T) {
               GreenTileParticleEffect.field_h.draw(48 + IntrusiveNode.field_a.field_kb, IntrusiveNode.field_a.field_rb + 4);
             }

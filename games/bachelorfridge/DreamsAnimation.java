@@ -26,7 +26,7 @@ final class DreamsAnimation extends EventAnimation {
         return false;
     }
 
-    public static void d(int param0) {
+    public static void clearDreamsAnimationSharedAssets(int param0) {
         field_y = null;
         field_z = null;
         field_B = null;
@@ -53,7 +53,7 @@ final class DreamsAnimation extends EventAnimation {
           var3.apply(var2, this.screen.field_h, 12);
           var4 = var3.target.resolveCreatureView(-27449, this.screen);
           var4.playAnimation(-1, 18);
-          var4.queueFloatingCreatureText(24831, 110, kna.field_g[44]);
+          var4.queueFloatingCreatureText(24831, 110, CreatureStatusEffectEntry.field_g[44]);
           var3 = (DamageEffect) (this.field_w.effects.nextForward(param0 ^ 44));
         }
     }
@@ -74,7 +74,7 @@ final class DreamsAnimation extends EventAnimation {
           var6 = 2 + rg.field_h * var4;
           var7 = ResetAnimation.a(12, var5, var2_int, -21264);
           if (param0 != -25942) {
-            DreamsAnimation.d(20);
+            DreamsAnimation.clearDreamsAnimationSharedAssets(20);
           }
           var8 = TextureLine.a(var6, var3, (byte) 126, 20);
           SoftwareRasterizer.drawRectangle(var7, var8, var5, var6, 0);

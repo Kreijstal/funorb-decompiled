@@ -20,8 +20,8 @@ final class ml {
           CreaturePartAnimationReference.field_a = CreaturePartAnimationReference.field_a + (param0.readUnsignedByte(param1 + 14647551) << 7);
           var2_intLifetime2 = param0.readUnsignedByte(16711935);
           CreaturePartAnimationReference.field_a = CreaturePartAnimationReference.field_a + (var2_intLifetime2 >> 1);
-          kka.field_g = var2_intLifetime2 << 16 & 65536;
-          kka.field_g = kka.field_g + param0.readUnsignedShort((byte) 65);
+          ClientSurfaceAndLobbyLabels.field_g = var2_intLifetime2 << 16 & 65536;
+          ClientSurfaceAndLobbyLabels.field_g = ClientSurfaceAndLobbyLabels.field_g + param0.readUnsignedShort((byte) 65);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ml.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

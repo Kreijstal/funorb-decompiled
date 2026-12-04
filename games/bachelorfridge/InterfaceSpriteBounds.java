@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class kja {
+final class InterfaceSpriteBounds {
     int field_a;
     static Sprite field_e;
     int field_c;
@@ -22,7 +22,7 @@ final class kja {
 
     final static UiComponent a(byte param0) {
         if (param0 != 20) {
-          kja.a(-25, 95, (byte) 51, true);
+          InterfaceSpriteBounds.a(-25, 95, (byte) 51, true);
           return SnowEvent.field_q.field_vb;
         }
         return SnowEvent.field_q.field_vb;
@@ -50,7 +50,7 @@ final class kja {
         try {
           if (param1 < 1) {
             LeaderboardQueryResult var4 = (LeaderboardQueryResult) null;
-            kja.sendLeaderboardRequest(80, (byte) 81, (LeaderboardQueryResult) null);
+            InterfaceSpriteBounds.sendLeaderboardRequest(80, (byte) 81, (LeaderboardQueryResult) null);
           }
           var3 = StandardContentDialog.field_fb;
           var3.writeCipheredByte(param0, (byte) 108);

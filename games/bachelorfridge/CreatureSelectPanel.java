@@ -197,8 +197,8 @@ final class CreatureSelectPanel {
               continue;
             }
           } else {
-            if (!this.field_f.isCreatureDetailsOpen((byte) 115) && (lf.field_c == 1 ||
-              2 == lf.field_c)) {
+            if (!this.field_f.isCreatureDetailsOpen((byte) 115) && (FoodListSelectionState.field_c == 1 ||
+              2 == FoodListSelectionState.field_c)) {
               var2_int = -1;
               var3 = 0;
               while (true) {
@@ -225,7 +225,7 @@ final class CreatureSelectPanel {
                 if (var3_ref_ad == null) {
                   break;
                 }
-                if (lf.field_c == 1) {
+                if (FoodListSelectionState.field_c == 1) {
                   boolean decompiledFrameRemainder0 = true;
                   var4_int = 1 << var2_int;
                   if ((this.field_e & var4_int) != 0) {
@@ -311,7 +311,7 @@ final class CreatureSelectPanel {
                         this.field_g.field_u = false;
                         Crc32Table.a(18, (byte) 119);
                       }
-                      lf.field_c = 0;
+                      FoodListSelectionState.field_c = 0;
                       return;
                     }
                     this.field_c = this.field_c + 1;
@@ -395,7 +395,7 @@ final class CreatureSelectPanel {
                   this.field_g.field_u = false;
                   Crc32Table.a(18, (byte) 119);
                 }
-                lf.field_c = 0;
+                FoodListSelectionState.field_c = 0;
                 return;
               }
             }
@@ -453,7 +453,7 @@ final class CreatureSelectPanel {
               this.field_g.field_u = false;
               Crc32Table.a(18, (byte) 119);
             }
-            lf.field_c = 0;
+            FoodListSelectionState.field_c = 0;
             return;
           }
           this.field_g.field_u = true;
@@ -496,7 +496,7 @@ final class CreatureSelectPanel {
               }
             }
           }
-          lf.field_c = 0;
+          FoodListSelectionState.field_c = 0;
           return;
         }
         if (MartyrAnimation.field_x) {
@@ -563,7 +563,7 @@ final class CreatureSelectPanel {
             this.field_g.field_u = false;
             Crc32Table.a(18, (byte) 119);
           }
-          lf.field_c = 0;
+          FoodListSelectionState.field_c = 0;
           return;
         }
         this.field_g.field_u = false;
@@ -572,15 +572,15 @@ final class CreatureSelectPanel {
         }
         this.field_g.updateComponentTreeInput(19842, true);
         if (this.field_d) {
-          lf.field_c = 0;
+          FoodListSelectionState.field_c = 0;
           return;
         }
         if (this.field_g.field_R != 1) {
-          lf.field_c = 0;
+          FoodListSelectionState.field_c = 0;
           return;
         }
         if (0 >= this.field_c) {
-          lf.field_c = 0;
+          FoodListSelectionState.field_c = 0;
           return;
         }
         if (this.field_c <= this.field_f.field_h.field_k) {
@@ -643,7 +643,7 @@ final class CreatureSelectPanel {
           this.field_g.field_u = false;
           Crc32Table.a(18, (byte) 119);
         }
-        lf.field_c = 0;
+        FoodListSelectionState.field_c = 0;
         return;
     }
 

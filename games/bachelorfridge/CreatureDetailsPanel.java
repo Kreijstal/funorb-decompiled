@@ -226,7 +226,7 @@ final class CreatureDetailsPanel {
         this.field_d.updateComponentTreeInput(19842, true);
         if (1 == this.field_d.field_R) {
           this.field_c.closeCreatureDetails(7955);
-          lf.field_c = 0;
+          FoodListSelectionState.field_c = 0;
           this.field_d.field_R = 0;
         }
         for (var2 = 0; var2 < this.field_e.length; var2++) {

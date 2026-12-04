@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class bia extends IntrusiveNode {
+class LobbyListAndActionState extends IntrusiveNode {
     static ws field_i;
     static Sprite[] field_h;
     static IntrusiveDeque field_g;
     static boolean[] field_f;
 
-    bia() {
+    LobbyListAndActionState() {
     }
 
     public static void releaseStatics(int param0) {

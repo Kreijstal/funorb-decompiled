@@ -11,10 +11,10 @@ abstract class SocketConnector {
 
     final static Sprite[] a(int param0, int param1, int param2, int param3, int param4) {
         if (param2 == 3) {
-          return ec.createBeveledFrameSprites(3, 5, param3, param1, 1, param4, 1, param0, 1);
+          return LobbyInvitationMessages.createBeveledFrameSprites(3, 5, param3, param1, 1, param4, 1, param0, 1);
         }
         field_c = (String) null;
-        return ec.createBeveledFrameSprites(3, 5, param3, param1, 1, param4, 1, param0, 1);
+        return LobbyInvitationMessages.createBeveledFrameSprites(3, 5, param3, param1, 1, param4, 1, param0, 1);
     }
 
     abstract java.net.Socket openSocket(byte param0) throws IOException;

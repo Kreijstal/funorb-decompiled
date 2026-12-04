@@ -170,7 +170,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
                 var14 = (Sprite) null;
                 AccountServiceResult.a((Sprite) null, (BattleScreen) (var1), (byte) -111);
                 sia.field_h = false;
-                lg.a(true, 3, false);
+                FramedMessageDialog.a(true, 3, false);
               }
               return true;
             }
@@ -277,7 +277,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
     }
 
     final void finishDecoding(byte param0) {
-        gea.initializeTextureSineAndCosineTables(4231);
+        QuickChatLobbyMessages.initializeTextureSineAndCosineTables(4231);
         if (param0 != -68) {
           PacketBuffer var3 = (PacketBuffer) null;
           this.decodeParameter((byte) -6, (PacketBuffer) null, -101);

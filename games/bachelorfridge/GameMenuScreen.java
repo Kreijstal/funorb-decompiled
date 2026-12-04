@@ -281,7 +281,7 @@ class GameMenuScreen {
           if (CrossedSineBandsOperator.field_l.field_R == 1) {
             StatusEffectInfo.a(true);
             sia.field_h = true;
-            lg.a(true, -3, true);
+            FramedMessageDialog.a(true, -3, true);
           }
           EffectBatch.field_l.updateComponentTreeInput(19842, true);
           if (1 == EffectBatch.field_l.field_R) {
@@ -304,56 +304,56 @@ class GameMenuScreen {
             Crc32Table.a(31, (byte) -127);
             RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 1;
-            lf.a(param1 ^ 28154);
+            FoodListSelectionState.a(param1 ^ 28154);
           }
           LocalizedTextResources.field_l.updateComponentTreeInput(19842, true);
           if (LocalizedTextResources.field_l.field_R == 1) {
             Crc32Table.a(31, (byte) -87);
             RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 2;
-            lf.a(106);
+            FoodListSelectionState.a(106);
           }
           FisticuffsModeAssets.field_b.updateComponentTreeInput(19842, true);
           if (FisticuffsModeAssets.field_b.field_R == 1) {
             Crc32Table.a(31, (byte) -10);
             RasterBuffer.playBattleSound(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 3;
-            lf.a(82);
+            FoodListSelectionState.a(82);
           }
           ClamsEvent.field_u.updateComponentTreeInput(19842, true);
           if (ClamsEvent.field_u.field_R == 1) {
             Crc32Table.a(31, (byte) 105);
             RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 4;
-            lf.a(97);
+            FoodListSelectionState.a(97);
           }
           sea.field_k.updateComponentTreeInput(19842, true);
           if (sea.field_k.field_R == 1) {
             Crc32Table.a(31, (byte) -91);
             RasterBuffer.playBattleSound(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 5;
-            lf.a(76);
+            FoodListSelectionState.a(76);
           }
           CreatureProfileDialog.field_h.updateComponentTreeInput(param1 ^ 8260, true);
           if (1 == CreatureProfileDialog.field_h.field_R) {
             Crc32Table.a(31, (byte) -62);
             RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 6;
-            lf.a(114);
+            FoodListSelectionState.a(114);
           }
           StampedeSpecial.field_q.updateComponentTreeInput(param1 ^ 8260, true);
           if (StampedeSpecial.field_q.field_R == 1) {
             Crc32Table.a(31, (byte) -65);
             RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 7;
-            lf.a(param1 ^ 28154);
+            FoodListSelectionState.a(param1 ^ 28154);
           }
           MagnifierHoverSpriteState.field_b.updateComponentTreeInput(19842, true);
           if (1 == MagnifierHoverSpriteState.field_b.field_R) {
             Crc32Table.a(31, (byte) 120);
             RasterBuffer.playBattleSound(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 8;
-            lf.a(103);
+            FoodListSelectionState.a(103);
           }
           WelcomeTutorialLesson.e((byte) -87);
           return;
@@ -646,7 +646,7 @@ class GameMenuScreen {
                 if (!this.field_e.isSelectionActivated(0)) {
                   break regionExit1;
                 }
-                lg.a(true, 14, param2);
+                FramedMessageDialog.a(true, 14, param2);
                 break regionExit2;
               }
             }
@@ -675,7 +675,7 @@ class GameMenuScreen {
               (decompiledFrameRemainder1) &&
               (decompiledFrameRemainder0)) {
               if (!(!this.field_e.isSelectionActivated(0))) {
-                lg.a(true, 15, param2);
+                FramedMessageDialog.a(true, 15, param2);
               }
               break regionExit2;
             }
@@ -722,7 +722,7 @@ class GameMenuScreen {
                   break regionExit2;
                 }
               }
-              lg.a(true, -4, param2);
+              FramedMessageDialog.a(true, -4, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -754,12 +754,12 @@ class GameMenuScreen {
               }
               if (ActiveBattleScreenState.field_c == null &&
                 UiComponent.field_fb == null) {
-                lg.a(true, -3, param2);
+                FramedMessageDialog.a(true, -3, param2);
                 if (var9 == 0) {
                   break regionExit2;
                 }
               }
-              lg.a(true, -1, param2);
+              FramedMessageDialog.a(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -788,7 +788,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              lg.a(true, 0, param2);
+              FramedMessageDialog.a(true, 0, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -816,8 +816,8 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              lg.a(true, 11, param2);
-              ai.field_c = true;
+              FramedMessageDialog.a(true, 11, param2);
+              BattleSoundAndArtworkState.field_c = true;
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -844,7 +844,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit1;
               }
-              lg.a(true, 7, param2);
+              FramedMessageDialog.a(true, 7, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -871,7 +871,7 @@ class GameMenuScreen {
                 break regionExit2;
               }
               RasterClipScratch.field_a = 0;
-              lg.a(true, 6, param2);
+              FramedMessageDialog.a(true, 6, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -896,7 +896,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit2;
               }
-              lg.a(true, DirectionalCreatureParticleSweep.field_o, param2);
+              FramedMessageDialog.a(true, DirectionalCreatureParticleSweep.field_o, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -920,7 +920,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(param0 ^ -38)) {
                 break regionExit2;
               }
-              lg.a(true, 5, param2);
+              FramedMessageDialog.a(true, 5, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1068,7 +1068,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit1;
               }
-              if (null == kga.field_c) {
+              if (null == GameOptionValueList.field_c) {
                 oq.a(param2, false);
                 if (var9 == 0) {
                   break regionExit2;
@@ -1129,7 +1129,7 @@ class GameMenuScreen {
                 break regionExit1;
               }
               ActiveBattleScreenState.field_c.field_e.sendOnlineBattleCommand(param0 + 97);
-              lg.a(true, -1, param2);
+              FramedMessageDialog.a(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1148,7 +1148,7 @@ class GameMenuScreen {
                 break regionExit1;
               }
               ActiveBattleScreenState.field_c.field_e.markPlayerExitedBattle(-111);
-              lg.a(true, -1, param2);
+              FramedMessageDialog.a(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1169,7 +1169,7 @@ class GameMenuScreen {
                 break regionExit2;
               }
               ActiveBattleScreenState.field_c.field_e.sendBattleExitCommand((byte) 27);
-              lg.a(true, -1, param2);
+              FramedMessageDialog.a(true, -1, param2);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1323,7 +1323,7 @@ class GameMenuScreen {
 
     private final void openAccountScreenFromMenu(boolean param0, int param1) {
         if (vs.field_d) {
-          lg.a(true, -5, param0);
+          FramedMessageDialog.a(true, -5, param0);
         }
         if (param1 != -17807) {
           field_d = (IndexedSprite) null;
@@ -1684,16 +1684,16 @@ class GameMenuScreen {
           stackIn_6_0 = !(RefreshingAnimation.e(-8774));
           var2 = FullscreenStatusDialog.updateMembershipSlides(stackIn_6_0, param0 ^ 8456);
           if (var2 == 3) {
-            if (null != kga.field_c) {
+            if (null != GameOptionValueList.field_c) {
               FridgeRoutePlanner.leaveFullscreen((byte) 119);
             }
             TextureCubicCurve.openSubscriptionPage(param0 - 38592, CreatureFeedingTutorialLesson.d(-31768));
           }
           if (1 == var2) {
-            lg.a(true, 0, false);
+            FramedMessageDialog.a(true, 0, false);
           }
           if (var2 == 2) {
-            lg.a(true, 0, true);
+            FramedMessageDialog.a(true, 0, true);
           }
           return;
         }
@@ -1734,7 +1734,7 @@ class GameMenuScreen {
                   UiComponent.field_fb == null) {
                   if (this.field_b != 13 ||
                     LobbyChatEntry.field_f != null) {
-                    lg.a(true, -3, false);
+                    FramedMessageDialog.a(true, -3, false);
                     if (var3 == 0) {
                       continue;
                     }
@@ -1744,7 +1744,7 @@ class GameMenuScreen {
                     continue;
                   }
                 }
-                lg.a(true, -1, false);
+                FramedMessageDialog.a(true, -1, false);
                 if (var3 == 0) {
                   continue;
                 }

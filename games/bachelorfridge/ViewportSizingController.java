@@ -158,7 +158,7 @@ final class ViewportSizingController {
 
     final void updateViewport(byte param0) {
         int fieldTemp$0 = 0;
-        if (null != kga.field_c) {
+        if (null != GameOptionValueList.field_c) {
           return;
         }
         if (ProxySocketConnector.field_f <= 0) {

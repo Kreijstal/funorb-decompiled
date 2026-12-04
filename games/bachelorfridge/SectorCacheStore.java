@@ -139,7 +139,7 @@ final class SectorCacheStore {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearSectorCacheSharedAssets(int param0) {
         field_b = null;
         if (param0 != 255) {
           PacketBuffer var2 = (PacketBuffer) null;

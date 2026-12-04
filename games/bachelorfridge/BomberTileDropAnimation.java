@@ -24,7 +24,7 @@ final class BomberTileDropAnimation extends TileEffect {
               HomingMissileAnimation.field_G.close(20);
             }
             if (param0 <= 39) {
-              BomberTileDropAnimation.c(26);
+              BomberTileDropAnimation.clearBomberTileDropSharedAssets(26);
             }
             if (null != StrongWeightedCacheEntry.field_q) {
               StrongWeightedCacheEntry.field_q.shutdown((byte) -36);
@@ -63,7 +63,7 @@ final class BomberTileDropAnimation extends TileEffect {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearBomberTileDropSharedAssets(int param0) {
         if (param0 != 35) {
           BomberTileDropAnimation.closeArchiveAndCacheServices((byte) -70);
           field_f = null;

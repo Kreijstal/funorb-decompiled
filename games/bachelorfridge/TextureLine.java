@@ -41,7 +41,7 @@ final class TextureLine extends TextureShape {
         LobbyActionMenu.drawClippedLine(var7, this.field_f, param1 ^ param1, var5, var4, var6);
     }
 
-    public static void a(int param0) {
+    public static void clearTextureLineSharedAssets(int param0) {
         field_i = null;
         field_j = null;
         if (param0 == -20804) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mj extends lg {
+final class mj extends FramedMessageDialog {
     static int field_i;
     static QuickChatParameterType field_l;
     static UiComponent field_k;

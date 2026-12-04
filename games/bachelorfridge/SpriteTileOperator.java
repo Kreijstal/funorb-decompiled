@@ -118,7 +118,7 @@ final class SpriteTileOperator extends SpriteSampleOperator {
             var3 = TextInputWidget.field_E[var2_int][3];
             var4 = TextInputWidget.field_E[var2_int][16];
             var5 = m.a(var2_int, (byte) -98, 1);
-            var6 = kka.a(var2_int, -114, 2);
+            var6 = ClientSurfaceAndLobbyLabels.a(var2_int, -114, 2);
             var7 = vc.a(var2_int, 9, -16306);
             var8 = lt.b(28427, var2_int) ? 1 : 0;
             ChangeCreatureStatOrHealthEffect.a(var8 != 0, var4, var3, var5, var7, var6, var6, 29052);

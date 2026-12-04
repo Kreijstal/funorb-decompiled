@@ -341,7 +341,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
 
     final static void openAccountCreationPanel(int param0) {
         qi.field_b = new AccountCreationPanel();
-        kka.field_l.replaceContent(qi.field_b, 33);
+        ClientSurfaceAndLobbyLabels.field_l.replaceContent(qi.field_b, 33);
         int var1 = -78 / ((param0 - 45) / 53);
     }
 

@@ -201,7 +201,7 @@ final class StripeOperator extends TextureOperator {
           if (param0 != -1) {
             field_l = (String) null;
           }
-          if (kw.field_j != null) {
+          if (LobbyChatHistoryState.field_j != null) {
             ImageProducerRasterBuffer.a(1048576, param1, param3, param2, (byte) -112);
           }
           if (null != uf.field_c) {

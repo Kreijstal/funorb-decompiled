@@ -22,7 +22,7 @@ abstract class IndexedSpriteState {
         ArenaBoardLayout.field_k[23] = SuperSpeedAnimation.field_x;
         ArenaBoardLayout.field_k[2] = QuickChatPhraseArchive.field_i;
         ArenaBoardLayout.field_k[21] = BananarangSpecial.field_t;
-        ArenaBoardLayout.field_k[5] = ll.field_l;
+        ArenaBoardLayout.field_k[5] = InstructionsCaptionState.field_l;
         ArenaBoardLayout.field_k[6] = GasCloudEvent.field_t;
         ArenaBoardLayout.field_k[param0] = BagpipeSpecial.field_q;
         ArenaBoardLayout.field_k[18] = ResetSpecial.field_q;

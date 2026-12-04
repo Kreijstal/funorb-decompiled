@@ -54,7 +54,7 @@ final class TBomberSpecial extends SpecialOrder {
         String stackIn_5_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          kka.field_h = param1;
+          ClientSurfaceAndLobbyLabels.field_h = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

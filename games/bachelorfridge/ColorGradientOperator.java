@@ -180,7 +180,7 @@ final class ColorGradientOperator extends TextureOperator {
             ScavengerSpecial.field_s != ArchiveLoadingProgress.field_c[0]) {
             ScavengerSpecial.field_s = ArchiveLoadingProgress.field_c[0];
           }
-          dn.sendLobbyGameCreationOptions(-25, ScavengerSpecial.field_s, 0, param2, true, cla.field_a);
+          dn.sendLobbyGameCreationOptions(-25, ScavengerSpecial.field_s, 0, param2, true, ParticleLaunchAndGameOptions.field_a);
         }
         if (param1 != BacteriumHorizontalStepAnimation.field_l.field_R) {
           TileSpriteRevealEffect.field_j = false;

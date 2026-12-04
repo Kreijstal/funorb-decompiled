@@ -54,7 +54,7 @@ final class AirstrikeAnimation extends EventAnimation {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearAirstrikeSharedAssets(int param0) {
         field_z = null;
         field_E = null;
         field_D = null;
@@ -305,7 +305,7 @@ final class AirstrikeAnimation extends EventAnimation {
                   var5Lifetime1 = via.removeFriendByName(param1, var4, -75);
                 }
                 if (GzipDecompressor.field_f == 2) {
-                  var5Lifetime1 = ip.requestAddIgnoredPlayer(var4, (byte) -80, param1);
+                  var5Lifetime1 = RisingBeamAnimation.requestAddIgnoredPlayer(var4, (byte) -80, param1);
                 }
                 if (GzipDecompressor.field_f == 3) {
                   var5Lifetime1 = DreamsSpecial.a(2, var4, var4, param1);

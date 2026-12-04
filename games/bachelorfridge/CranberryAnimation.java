@@ -66,7 +66,7 @@ final class CranberryAnimation extends EventAnimation {
         og.a(12);
     }
 
-    public static void f(int param0) {
+    public static void clearCranberryAnimationSprites(int param0) {
         if (param0 <= 78) {
           CranberryAnimation.e((byte) -99);
           field_v = null;

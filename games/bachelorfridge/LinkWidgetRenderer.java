@@ -132,7 +132,7 @@ final class LinkWidgetRenderer implements WidgetRenderer {
           ArenaBasicsTutorialLesson.field_n = 0;
           LoginBufferAndProfileNoticeState.field_d = 0;
           StatusEffectInfo.a(true);
-          lg.a(true, -3, true);
+          FramedMessageDialog.a(true, -3, true);
           LobbyChatEntry.field_f.copyFridgeIdToSaveState(-65);
         }
     }

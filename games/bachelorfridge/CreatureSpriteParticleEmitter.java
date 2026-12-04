@@ -86,7 +86,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
             null != DropTargetWidgetContainer.field_F ||
             null != ProceduralTextureMetadata.field_c ||
             null != FridgeGridCell.field_c)) {
-            for (var9 = 0; var9 < ld.field_q; var9++) {
+            for (var9 = 0; var9 < CreatureActionPanelState.field_q; var9++) {
               var10_int = SnowAnimation.field_w.field_Eb[var9] & 255;
               if (DelegatingCanvas.field_b != null &&
                 DelegatingCanvas.field_b[var9] != null &&
@@ -304,7 +304,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   rda.a((byte) -104, 0, 0, param0, QuickChatCategoryDefinition.field_r, var12, PointerXState.field_a);
                 }
               } else {
-                bia.sendLobbyActionForPlayer((byte) 90, var12.field_Eb, param1);
+                LobbyListAndActionState.sendLobbyActionForPlayer((byte) 90, var12.field_Eb, param1);
               }
             }
             var11 = var12;
@@ -382,7 +382,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                 var25 = var30_refLifetime1;
                 var25 = null;
                 var26Lifetime1 = 0;
-                for (var27_int = 0; var27_int < ld.field_q; var27_int++) {
+                for (var27_int = 0; var27_int < CreatureActionPanelState.field_q; var27_int++) {
                   var28 = 255 & SnowAnimation.field_w.field_Eb[var27_int];
                   var29 = 0;
                   if (DelegatingCanvas.field_b != null &&
@@ -421,7 +421,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                     var29 = 1;
                   }
                   if (var29 != 0) {
-                    var30_refLifetime2 = "<col=A00000>" + kka.field_k[var27_int] + "</col>";
+                    var30_refLifetime2 = "<col=A00000>" + ClientSurfaceAndLobbyLabels.field_k[var27_int] + "</col>";
                     var25 = var30_refLifetime2;
                     var24Lifetime2 = var25;
                     var25 = var30_refLifetime2;

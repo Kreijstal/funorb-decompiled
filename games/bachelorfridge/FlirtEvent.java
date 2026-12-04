@@ -39,9 +39,9 @@ final class FlirtEvent extends SpecialEvent {
             NumericDateInputWidget.field_M = null;
           }
           FridgeScreen.field_g = null;
-          if (null != bia.field_g) {
-            bia.field_g.clear(79);
-            bia.field_g = null;
+          if (null != LobbyListAndActionState.field_g) {
+            LobbyListAndActionState.field_g.clear(79);
+            LobbyListAndActionState.field_g = null;
           }
           CachedRasterTextureProvider.field_i = null;
           if (null != LoginCredentials.field_c) {

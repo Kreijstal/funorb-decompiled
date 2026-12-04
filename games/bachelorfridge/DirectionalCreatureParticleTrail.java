@@ -35,7 +35,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
         int[] var13 = null;
         int var6 = 0;
         int var7 = 0;
-        lh var8 = null;
+        DirectionalBattleParticle var8 = null;
         int var9 = BachelorFridge.field_y;
         int fieldTemp$0 = this.field_g - 1;
         this.field_g = this.field_g - 1;
@@ -51,7 +51,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
             var13 = this.b(64);
             var6 = var13[0] + (DiveBomberAnimation.nextIntBelowBound(30, this.field_f, -2147483648) - 15 >> 1);
             var7 = var13[1] + (DiveBomberAnimation.nextIntBelowBound(30, this.field_f, -2147483648) - 15 >> 1);
-            var8 = new lh(var6 << 4, 0, var7 << 4);
+            var8 = new DirectionalBattleParticle(var6 << 4, 0, var7 << 4);
             DiveBomberAnimation.nextIntBelowBound(30, this.field_f, -2147483648);
             var8.field_p = 4 - DiveBomberAnimation.nextIntBelowBound(8, this.field_f, -2147483648);
             var8.field_k = -DiveBomberAnimation.nextIntBelowBound(8, this.field_f, -2147483648) + 4;

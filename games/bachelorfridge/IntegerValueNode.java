@@ -21,9 +21,9 @@ final class IntegerValueNode extends IntrusiveNode {
           if (param0 >= -87) {
             IntegerValueNode.releaseStatics(-69);
           }
-          if (ld.field_n == -1 &&
+          if (CreatureActionPanelState.field_n == -1 &&
             StripeOperator.field_o == -1) {
-            ld.field_n = CreatureProfileDialog.field_p;
+            CreatureActionPanelState.field_n = CreatureProfileDialog.field_p;
             StripeOperator.field_o = PointerYAndBoardTileState.field_m;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -64,18 +64,18 @@ final class IntegerValueNode extends IntrusiveNode {
                 AnimatedSpriteParticle.field_r = true;
               }
             }
-            SuperSpeedEvent.field_s = ld.field_n;
+            SuperSpeedEvent.field_s = CreatureActionPanelState.field_n;
             IntrusiveDeque.field_b = StripeOperator.field_o;
           }
           ov.field_g = param1;
           if (!AnimatedSpriteParticle.field_r &&
             BacteriumAnimation.field_i > MoveEvent.field_o &&
             MissileLaunchTileReveal.field_f) {
-            SuperSpeedEvent.field_s = ld.field_n;
+            SuperSpeedEvent.field_s = CreatureActionPanelState.field_n;
             MoveEvent.field_o = 0;
             IntrusiveDeque.field_b = StripeOperator.field_o;
           }
-          ld.field_n = -1;
+          CreatureActionPanelState.field_n = -1;
           StripeOperator.field_o = -1;
           if (AnimatedSpriteParticle.field_r &&
             MoveEvent.field_o == CrossedSineBandsOperator.field_o) {

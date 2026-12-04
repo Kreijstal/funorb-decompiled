@@ -10,7 +10,7 @@ abstract class EventEffect extends IntrusiveNode {
         try {
           HailAnimation.field_A.field_sb = HailAnimation.field_A.field_sb + DisableSpecial.field_r.field_sb;
           if (param1 != 5) {
-            EventEffect.c((byte) 17);
+            EventEffect.clearEventEffectSharedReference((byte) 17);
           }
           HailAnimation.field_A.field_Z = param2;
           HailAnimation.field_A.field_gb = param0;
@@ -132,7 +132,7 @@ abstract class EventEffect extends IntrusiveNode {
     EventEffect() {
     }
 
-    public static void c(byte param0) {
+    public static void clearEventEffectSharedReference(byte param0) {
         field_g = null;
         if (param0 != -75) {
           String var2 = (String) null;

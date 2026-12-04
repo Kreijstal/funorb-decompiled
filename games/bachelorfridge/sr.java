@@ -65,7 +65,7 @@ final class sr {
           if (!param0) {
             return;
           }
-          stackIn_5_0 = ld.field_p;
+          stackIn_5_0 = CreatureActionPanelState.field_p;
           stackIn_6_1 = !(param0);
           TabbedWidgetContainer.c(stackIn_5_0, stackIn_6_1);
           if (null != EffectBatch.field_n) {
@@ -137,16 +137,16 @@ final class sr {
                 uu.field_yb = false;
                 ShieldSpecial.field_q = false;
                 if (RestoreBaseTileFlags.field_o == null) {
-                  RestoreBaseTileFlags.field_o = new byte[ld.field_q];
-                  EmailUpdateMessages.field_b = new boolean[ld.field_q];
+                  RestoreBaseTileFlags.field_o = new byte[CreatureActionPanelState.field_q];
+                  EmailUpdateMessages.field_b = new boolean[CreatureActionPanelState.field_q];
                 }
                 var13 = 0;
                 var9_intLifetime1 = var13;
-                while (var13 < ld.field_q) {
+                while (var13 < CreatureActionPanelState.field_q) {
                   EmailUpdateMessages.field_b[var13] = false;
                   var13++;
                 }
-                BoardChangeAnimation.a(0, true, -81, -1, -1, EffectBatch.field_n, -1, ld.field_q);
+                BoardChangeAnimation.a(0, true, -81, -1, -1, EffectBatch.field_n, -1, CreatureActionPanelState.field_q);
                 if (!(2 > BananarangSpecial.field_r) &&
                   InvincibleEvent.field_q[12]) {
                   ShieldSpecial.field_q = true;
@@ -163,9 +163,9 @@ final class sr {
                     var11Lifetime1 = var9;
                     var9 = var11Lifetime1;
                   }
-                  for (var10Lifetime1 = 0; ld.field_q > var10Lifetime1; var10Lifetime1++) {
+                  for (var10Lifetime1 = 0; CreatureActionPanelState.field_q > var10Lifetime1; var10Lifetime1++) {
                     if (EmailUpdateMessages.field_b[var10Lifetime1]) {
-                      var11_ref = "<col=A00000>" + kka.field_k[var10Lifetime1] + "</col>";
+                      var11_ref = "<col=A00000>" + ClientSurfaceAndLobbyLabels.field_k[var10Lifetime1] + "</col>";
                       var9 = var11_ref;
                       var9 = var11_ref;
                       if (var9 == null) {
@@ -175,7 +175,7 @@ final class sr {
                       }
                     }
                   }
-                  MusicPatchPcmStream.field_m = "<col=A00000>" + iha.field_k + "<br>" + BoardChange.field_l + (String) (var9);
+                  MusicPatchPcmStream.field_m = "<col=A00000>" + BoardActionSequence.field_k + "<br>" + BoardChange.field_l + (String) (var9);
                 }
               }
             } else {

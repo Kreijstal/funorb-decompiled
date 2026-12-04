@@ -8,7 +8,7 @@ final class IsaacRandom {
     static int field_e;
     private int field_a;
     private int[] field_c;
-    static kga field_f;
+    static GameOptionValueList field_f;
     private int field_j;
     static ResourceArchive field_g;
     static String field_h;
@@ -48,7 +48,7 @@ final class IsaacRandom {
           this.field_b[var2] = dupTemp$2;
         }
         if (param0) {
-          IsaacRandom.a((byte) -43);
+          IsaacRandom.clearIsaacClassSharedAssets((byte) -43);
         }
     }
 
@@ -220,7 +220,7 @@ final class IsaacRandom {
         return this.field_b[fieldTemp$0];
     }
 
-    public static void a(byte param0) {
+    public static void clearIsaacClassSharedAssets(byte param0) {
         if (param0 >= -41) {
           IsaacRandom.a(35, (byte) -68);
         }

@@ -75,7 +75,7 @@ final class PetAttackAnimation extends EventAnimation {
               ZombiesSpecial.field_p = ValidationStatusIcon.createAccountErrorResult(param1, (byte) 97, param2);
               return;
             }
-            ZombiesSpecial.field_p = kw.createAccountSuggestionsResult(false, param3);
+            ZombiesSpecial.field_p = LobbyChatHistoryState.createAccountSuggestionsResult(false, param3);
             return;
           }
           stackIn_11_0 = 120;

@@ -3,7 +3,7 @@
  */
 final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
     private int field_q;
-    static kka field_x;
+    static ClientSurfaceAndLobbyLabels field_x;
     static byte[][][] field_o;
     static IndexedSprite[] field_r;
     static long field_v;
@@ -174,7 +174,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
           }
           QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
           var4 = UpdateConnectionMessages.field_d.hasPressedMenuEntry(-16360) ? 1 : 0;
-          if (lf.field_c != 0 &&
+          if (FoodListSelectionState.field_c != 0 &&
             var4 == 0) {
             BoardChangeBatch.b(-1);
             param3 = false;
@@ -203,7 +203,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
         }
         QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
         var4Lifetime1 = UpdateConnectionMessages.field_d.hasPressedMenuEntry(-16360) ? 1 : 0;
-        if (lf.field_c != 0 &&
+        if (FoodListSelectionState.field_c != 0 &&
           var4Lifetime1 == 0) {
           BoardChangeBatch.b(-1);
           param3 = false;

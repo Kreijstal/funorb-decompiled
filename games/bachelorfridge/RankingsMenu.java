@@ -170,7 +170,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
               IncomingGamePacketState.field_b.field_h == 0 &&
               IncomingGamePacketState.field_b.field_l == 0) {
               if (var2 == 0) {
-                stackIn_52_0 = gea.field_g;
+                stackIn_52_0 = QuickChatLobbyMessages.field_g;
               } else {
                 stackIn_52_0 = "";
               }
@@ -181,7 +181,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
             var2 = 1;
           }
           if (var2 == 0) {
-            stackIn_57_0 = gea.field_g;
+            stackIn_57_0 = QuickChatLobbyMessages.field_g;
           } else {
             stackIn_57_0 = "";
           }
@@ -208,7 +208,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         }
         if (var6 != 0) {
           if (var2 == 0) {
-            stackIn_17_0 = gea.field_g;
+            stackIn_17_0 = QuickChatLobbyMessages.field_g;
           } else {
             stackIn_17_0 = "";
           }
@@ -219,7 +219,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
           this.drawRankingRow(CreatureViewerTutorialLesson.field_l, var5, IncomingGamePacketState.field_b.field_l, 22442, IncomingGamePacketState.field_b.field_j, IncomingGamePacketState.field_b.field_f, IncomingGamePacketState.field_b.field_h, var7Lifetime2, -1);
           var2 = 1;
           if (var2 == 0) {
-            stackIn_23_0 = gea.field_g;
+            stackIn_23_0 = QuickChatLobbyMessages.field_g;
           } else {
             stackIn_23_0 = "";
           }
@@ -232,7 +232,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
           var2 = 1;
         }
         if (var2 == 0) {
-          stackIn_32_0 = gea.field_g;
+          stackIn_32_0 = QuickChatLobbyMessages.field_g;
         } else {
           stackIn_32_0 = "";
         }

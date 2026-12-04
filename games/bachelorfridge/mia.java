@@ -38,7 +38,7 @@ final class mia extends BattleParticle {
         if (param0 != -104) {
           mia.b(-95);
         }
-        return kja.a((byte) 20);
+        return InterfaceSpriteBounds.a((byte) 20);
     }
 
     static {

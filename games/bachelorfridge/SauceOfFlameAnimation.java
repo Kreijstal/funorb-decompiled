@@ -27,7 +27,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
     private final void f(byte param0) {
         int var12 = 0;
         int var13 = 0;
-        ip discarded$0 = null;
+        RisingBeamAnimation discarded$0 = null;
         ColoredTilePulseEffect discarded$1 = null;
         BattleState var3;
         BattleCreature var4;
@@ -67,7 +67,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
                 var3.width > var14 &&
                 var15 >= 0 &&
                 var15 < var3.height) {
-                discarded$0 = new ip(this.screen, var14, var15);
+                discarded$0 = new RisingBeamAnimation(this.screen, var14, var15);
                 discarded$1 = new ColoredTilePulseEffect(this.screen, var14, var15, ProceduralTextureMetadata.field_e[var18_ref.field_q].field_a);
               }
             }
@@ -112,7 +112,7 @@ final class SauceOfFlameAnimation extends EventAnimation {
           var4 = var3.target.resolveCreatureView(-27449, this.screen);
           this.addChild(27799, new ActorAnimation(this.screen, var4));
           this.addChild(27799, new TimedCreaturePoseAnimation(var4, 6));
-          this.addChild(27799, new TileEffectAnimation(new ip(this.screen, var4.field_s.tileX, var4.field_s.tileY)));
+          this.addChild(27799, new TileEffectAnimation(new RisingBeamAnimation(this.screen, var4.field_s.tileX, var4.field_s.tileY)));
           this.addChild(27799, new TileEffectAnimation(new oia(this.screen, var4.field_s.tileX, var4.field_s.tileY)));
           var3.apply(var6, this.screen.field_h, 12);
           var3 = (EventEffect) (this.field_z.effects.nextForward(param0 - 69));

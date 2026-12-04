@@ -55,7 +55,7 @@ final class ReportReasonDialog extends UiComponent {
           return -1;
         }
         if (param0 &&
-          lf.field_c != 0 &&
+          FoodListSelectionState.field_c != 0 &&
           0 == this.field_R) {
           return -1;
         }

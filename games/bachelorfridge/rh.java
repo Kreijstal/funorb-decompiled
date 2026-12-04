@@ -156,7 +156,7 @@ final class rh {
     final static void a(boolean param0, IntrusiveDeque param1) {
         int var2_int = 0;
         int var3 = 0;
-        kha var4 = null;
+        PendingFoodItemCount var4 = null;
         int var5 = 0;
         int var6 = BachelorFridge.field_y;
         try {
@@ -171,12 +171,12 @@ final class rh {
           var2_int = StandardContentDialog.field_fb.position;
           StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 1;
           var3 = 0;
-          var4 = (kha) (param1.beginForward((byte) 90));
+          var4 = (PendingFoodItemCount) (param1.beginForward((byte) 90));
           while (var4 != null) {
             StandardContentDialog.field_fb.writeByte(var4.field_h, 0);
             var3++;
             StandardContentDialog.field_fb.writeByte(var4.field_g, 0);
-            var4 = (kha) (param1.nextForward(0));
+            var4 = (PendingFoodItemCount) (param1.nextForward(0));
           }
           var5 = StandardContentDialog.field_fb.position;
           StandardContentDialog.field_fb.position = var2_int;

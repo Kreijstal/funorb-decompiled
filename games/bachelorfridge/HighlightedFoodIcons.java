@@ -108,12 +108,12 @@ final class HighlightedFoodIcons {
                   var4 = "<col=999999>" + var4 + LineNoiseOperator.field_m + "</col>";
                   if (var10 != 0) {
                     var5 = "";
-                    var4 = "<col=999999>" + var4 + kna.field_h + "</col>";
+                    var4 = "<col=999999>" + var4 + CreatureStatusEffectEntry.field_h + "</col>";
                   }
                 }
               } else {
                 var5 = "";
-                var4 = "<col=999999>" + var4 + kna.field_h + "</col>";
+                var4 = "<col=999999>" + var4 + CreatureStatusEffectEntry.field_h + "</col>";
               }
               var9 = PerlinNoiseOperator.field_r.stringWidth(var4);
               if (!SnowEvent.e(param0 - 1377)) {

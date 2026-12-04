@@ -26,10 +26,10 @@ final class GameConnectionBootstrap {
             }
             GameKeyHandler.field_a = param10;
             oca.field_p = param11;
-            cp.field_c = param12;
+            BattleStatisticsColumnLabels.field_c = param12;
             FixedCapacityNodeCache.field_a = param0;
             IntHashTable.field_b = param4;
-            kha.field_k = param3;
+            PendingFoodItemCount.field_k = param3;
             QuickChatCategoryArchive.field_e = param8;
             MartyrDefeatAnimation.field_q = param1;
             CurryArenaTheme.field_h = param13;

@@ -53,7 +53,7 @@ final class ValidatedTextField extends TextInputWidget implements FieldValidator
         }
     }
 
-    public static void k(int param0) {
+    public static void clearValidatedTextFieldSharedAssets(int param0) {
         field_M = null;
         if (param0 != -9063) {
           CharSequence var2 = (CharSequence) null;
@@ -70,7 +70,7 @@ final class ValidatedTextField extends TextInputWidget implements FieldValidator
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 < 106) {
-            ValidatedTextField.k(-80);
+            ValidatedTextField.clearValidatedTextFieldSharedAssets(-80);
           }
           stackIn_3_0 = MatchResultCreatureEntry.canParseIntInRadix(10, -44, true, param1);
           return stackIn_3_0;

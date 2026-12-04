@@ -6,7 +6,7 @@ final class SlowAllAnimation extends EventAnimation {
     static int field_w;
     private SlowAllEvent field_x;
 
-    public static void e(byte param0) {
+    public static void clearSlowAllSharedReference(byte param0) {
         if (param0 < 53) {
           SlowAllAnimation.a((byte) 89, false);
           field_v = null;
@@ -18,7 +18,7 @@ final class SlowAllAnimation extends EventAnimation {
     final static void a(byte param0, boolean param1) {
         DirectionalCreatureParticleSweep.field_m.setValidationResponse(param1, param0 + 1537025669);
         if (param0 != -64) {
-          SlowAllAnimation.e((byte) -127);
+          SlowAllAnimation.clearSlowAllSharedReference((byte) -127);
         }
     }
 
@@ -108,7 +108,7 @@ final class SlowAllAnimation extends EventAnimation {
             var10 = var3_ref.target.resolveCreatureView(-27449, this.screen);
             this.addChild(27799, new ActorAnimation(this.screen, var10));
             this.addChild(27799, new TimedCreaturePoseAnimation(var10, 6));
-            this.addChild(27799, new CreatureStatusCallout(var10, kna.field_g[5], 24831));
+            this.addChild(27799, new CreatureStatusCallout(var10, CreatureStatusEffectEntry.field_g[5], 24831));
             var3_ref = (DamageEffect) (this.field_x.effects.nextForward(0));
           }
           return;
@@ -125,7 +125,7 @@ final class SlowAllAnimation extends EventAnimation {
           var8 = var3_refLifetime1.target.resolveCreatureView(-27449, this.screen);
           this.addChild(27799, new ActorAnimation(this.screen, var8));
           this.addChild(27799, new TimedCreaturePoseAnimation(var8, 6));
-          this.addChild(27799, new CreatureStatusCallout(var8, kna.field_g[5], 24831));
+          this.addChild(27799, new CreatureStatusCallout(var8, CreatureStatusEffectEntry.field_g[5], 24831));
           var3_refLifetime1 = (DamageEffect) (this.field_x.effects.nextForward(0));
         }
         return;

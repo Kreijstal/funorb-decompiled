@@ -85,9 +85,9 @@ final class sp extends pu {
         }
         String var1 = ClientModeAndKeyboardState.getLoginNamePrefill(97);
         FridgeScreen.field_e = new LoginPanel(var1, (String) null, true, false, false);
-        DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (kka.field_l), (byte) 82);
-        kka.field_l.replaceContent(FridgeScreen.field_e, 33);
-        kka.field_l.finishResize(param0 ^ 17311);
+        DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (ClientSurfaceAndLobbyLabels.field_l), (byte) 82);
+        ClientSurfaceAndLobbyLabels.field_l.replaceContent(FridgeScreen.field_e, 33);
+        ClientSurfaceAndLobbyLabels.field_l.finishResize(param0 ^ 17311);
     }
 
     final static void a(byte[] param0, int param1) {
@@ -110,7 +110,7 @@ final class sp extends pu {
                 var3 != 6 &&
                 var3 != 9 &&
                 var3 != 12) {
-                ArchiveProceduralTextureProvider.field_h[-1 + var2_int][-2 + var3] = kka.a(var2_int, 63, var3);
+                ArchiveProceduralTextureProvider.field_h[-1 + var2_int][-2 + var3] = ClientSurfaceAndLobbyLabels.a(var2_int, 63, var3);
               }
             }
           }

@@ -6,7 +6,7 @@ abstract class MeshObject {
     static boolean field_a;
 
     final static void a(int param0) {
-        kha var1 = null;
+        PendingFoodItemCount var1 = null;
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1_ref = null;
@@ -16,12 +16,12 @@ abstract class MeshObject {
             field_b = (String[]) null;
           }
           ArenaBasicsTutorialLesson.field_n = 0;
-          var1 = (kha) (FoodBasketItemList.field_d.beginForward((byte) 90));
+          var1 = (PendingFoodItemCount) (FoodBasketItemList.field_d.beginForward((byte) 90));
           while (var1 != null) {
             if (TileClipScratch.field_a == 0) {
               ArenaBasicsTutorialLesson.field_n = ArenaBasicsTutorialLesson.field_n + fw.field_h[var1.field_h].field_f * var1.field_g;
             }
-            var1 = (kha) (FoodBasketItemList.field_d.nextForward(0));
+            var1 = (PendingFoodItemCount) (FoodBasketItemList.field_d.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -36,7 +36,7 @@ abstract class MeshObject {
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
-        lh var6 = null;
+        DirectionalBattleParticle var6 = null;
         RuntimeException var6_ref = null;
         int var7 = 0;
         int var8 = 0;
@@ -44,7 +44,7 @@ abstract class MeshObject {
         var9 = BachelorFridge.field_y;
         try {
           param0 -= 8;
-          var6 = (lh) (param5.beginForward((byte) 90));
+          var6 = (DirectionalBattleParticle) (param5.beginForward((byte) 90));
           var7 = 0;
           if (param3 >= -82) {
             field_a = true;
@@ -57,7 +57,7 @@ abstract class MeshObject {
               }
               LoginCredentials.field_a[2 + var7 % 7].drawWithOpacity((var6.field_i * param1 >> 16) + (param4 - 32), param0 - (((var6.field_h - var6.field_q) * param1 >> 16) + 2 + 32), var6.field_o);
             }
-            var6 = (lh) (param5.nextForward(0));
+            var6 = (DirectionalBattleParticle) (param5.nextForward(0));
             var7++;
           }
           return;

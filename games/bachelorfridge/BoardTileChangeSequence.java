@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lv extends iha {
+final class BoardTileChangeSequence extends BoardActionSequence {
     private IntPoint[] field_n;
     static int[] field_l;
     static Object[] field_m;
@@ -33,7 +33,7 @@ final class lv extends iha {
         field_m = null;
     }
 
-    lv(BattleScreen param0, IntPoint[] param1) {
+    BoardTileChangeSequence(BattleScreen param0, IntPoint[] param1) {
         int var4 = 0;
         IntPoint[] var3 = null;
         IntPoint var5 = null;

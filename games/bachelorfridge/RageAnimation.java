@@ -90,7 +90,7 @@ final class RageAnimation extends EventAnimation {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearRageAnimationSharedAssets(int param0) {
         field_w = null;
         field_v = null;
         field_y = null;

@@ -13,7 +13,7 @@ abstract class TextureShape {
 
     abstract void drawFillAndStroke(byte param0, int param1, int param2);
 
-    public static void a(byte param0) {
+    public static void clearTextureShapeSharedAssets(byte param0) {
         field_d = null;
         field_b = null;
         if (param0 <= -121) {
@@ -39,7 +39,7 @@ abstract class TextureShape {
           var2 = qi.a(param1, (byte) 96);
           var3 = param1.readSignedShort((byte) -85);
           if (param0 > -37) {
-            TextureShape.a((byte) 104);
+            TextureShape.clearTextureShapeSharedAssets((byte) 104);
           }
           var4 = param1.readByte(true);
           stackIn_3_0 = new ChangeHealthAndStatusEffect(var2, var3, var4);

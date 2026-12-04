@@ -35,7 +35,7 @@ final class FoodShopPanel {
         while (var2 < this.field_o.length) {
           if (var3 == 0) {
             if (this.field_o[var2] != 0) {
-              QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(var2, kka.field_i[var2], new kna(var2, this.field_o[var2])));
+              QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(var2, ClientSurfaceAndLobbyLabels.field_i[var2], new CreatureStatusEffectEntry(var2, this.field_o[var2])));
             }
             var2++;
             continue;
@@ -82,9 +82,9 @@ final class FoodShopPanel {
               if (!this.field_s.field_T ||
                 QuickChatCategoryArchive.field_b.children == null) {
                 CreatureStatusVisual.field_g.draw(410 + param0, 148);
-                kga.field_d.draw(param0 + 410, 138);
+                GameOptionValueList.field_d.draw(param0 + 410, 138);
               } else {
-                kga.field_d.draw(param0 + 410, 138);
+                GameOptionValueList.field_d.draw(param0 + 410, 138);
               }
             }
           } else {
@@ -92,10 +92,10 @@ final class FoodShopPanel {
               QuickChatCategoryArchive.field_b.children == null) {
               CreatureStatusVisual.field_g.draw(410 + param0, 148);
               if (var11 != 0) {
-                kga.field_d.draw(param0 + 410, 138);
+                GameOptionValueList.field_d.draw(param0 + 410, 138);
               }
             } else {
-              kga.field_d.draw(param0 + 410, 138);
+              GameOptionValueList.field_d.draw(param0 + 410, 138);
             }
           }
         }
@@ -187,7 +187,7 @@ final class FoodShopPanel {
                 var5 >= 5) {
                 var6 = var5 % 5;
                 var7 = var5 / 5;
-                kja.field_e.draw(param0 + 696 - this.field_b + (45 * var6 - 34), 150 - (-(var7 * 35) + 65));
+                InterfaceSpriteBounds.field_e.draw(param0 + 696 - this.field_b + (45 * var6 - 34), 150 - (-(var7 * 35) + 65));
                 if (null != this.field_c.field_r[var5]) {
                   var8_ref_jfa = this.field_c.field_r[var5];
                   var9 = (var4 + 5) % 5;
@@ -202,7 +202,7 @@ final class FoodShopPanel {
                   var6_ref_jfa = this.field_c.field_r[var5];
                   var7 = var3 % 5;
                   var8 = var3 / 5;
-                  kja.field_e.draw(-this.field_b + (696 + 45 * var7) - 34 + param0, 150 + var8 * 35 - 65);
+                  InterfaceSpriteBounds.field_e.draw(-this.field_b + (696 + 45 * var7) - 34 + param0, 150 + var8 * 35 - 65);
                   SoftwareRasterizer.setClip(param0 + 662 + (-this.field_b + 45 * var7), -63 + (35 * var8 + 150), -this.field_b + (696 + var7 * 45 - (34 - param0) + 42), -65 + 35 * var8 + 150 + 30);
                   var6_ref_jfa.field_v.drawCreatureThumbnail(2048, 104 + (34 * var8 - 65), 192, 8, 2048, -this.field_b + 642 + var7 * 45 + (-34 + param0));
                   var3++;
@@ -459,7 +459,7 @@ final class FoodShopPanel {
                     }
                   }
                   if (var3Lifetime2 == null) {
-                    QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(this.field_p.field_g, kka.field_i[this.field_p.field_g], new kna(this.field_p.field_g, this.field_o[this.field_p.field_g])));
+                    QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(this.field_p.field_g, ClientSurfaceAndLobbyLabels.field_i[this.field_p.field_g], new CreatureStatusEffectEntry(this.field_p.field_g, this.field_o[this.field_p.field_g])));
                     if (var8 != 0) {
                       ((ona) (var3Lifetime2)).field_zb.b(true);
                     }
@@ -732,7 +732,7 @@ final class FoodShopPanel {
           this.field_i = this.field_i - 16;
         }
         boolean decompiledFrameRemainder1 = true;
-        if (lf.field_c == 1 && (null == this.field_h ||
+        if (FoodListSelectionState.field_c == 1 && (null == this.field_h ||
           !this.field_h.field_d) && (null == this.field_p ||
           !this.field_p.field_e)) {
           boolean decompiledFrameRemainder0 = true;
@@ -868,7 +868,7 @@ final class FoodShopPanel {
             }
             if (this.field_o[var3_int] != 0 &&
               this.field_o[var3_int] != 0) {
-              QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(var3_int, kka.field_i[var3_int], new kna(var3_int, this.field_o[var3_int])));
+              QuickChatCategoryArchive.field_b.addChildComponent(-1, new ona(var3_int, ClientSurfaceAndLobbyLabels.field_i[var3_int], new CreatureStatusEffectEntry(var3_int, this.field_o[var3_int])));
             }
             var3_int++;
           }

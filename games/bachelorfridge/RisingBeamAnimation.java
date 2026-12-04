@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ip extends TileEffect {
+final class RisingBeamAnimation extends TileEffect {
     static Sprite[] field_f;
     private int field_g;
 
-    ip(BattleScreen param0, int param1, int param2) {
+    RisingBeamAnimation(BattleScreen param0, int param1, int param2) {
         super(param0, param1, param2);
     }
 
@@ -68,7 +68,7 @@ final class ip extends TileEffect {
             return stackIn_18_0;
           }
           if (param1 != -80) {
-            ip.releaseStatics((byte) 108);
+            RisingBeamAnimation.releaseStatics((byte) 108);
           }
           var5 = StandardContentDialog.field_fb;
           var5.writeCipheredByte(param2, (byte) 107);
@@ -121,7 +121,7 @@ final class ip extends TileEffect {
         int var3;
         var3 = BachelorFridge.field_y;
         if (param0 != 22) {
-          ip.selectMusicForClientState((byte) 109, 122);
+          RisingBeamAnimation.selectMusicForClientState((byte) 109, 122);
         }
         var2 = param1;
         if (var2 == 0) {

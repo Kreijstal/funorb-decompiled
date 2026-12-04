@@ -22,7 +22,7 @@ final class MenuSelectionState {
 
     final static void drawChatOverlayWidgets(boolean param0, byte param1) {
         if (CrossedSineBandsOperator.field_q <= 0) {
-          if (ld.field_p > 0) {
+          if (CreatureActionPanelState.field_p > 0) {
             if (ArchiveProceduralTextureProvider.field_e) {
               SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
               ClientCanvasLayoutState.field_b.drawComponentTree(param0, 7802);
@@ -44,7 +44,7 @@ final class MenuSelectionState {
           }
         } else {
           if (!TileSpriteRevealEffect.field_j) {
-            if (ld.field_p > 0) {
+            if (CreatureActionPanelState.field_p > 0) {
               if (ArchiveProceduralTextureProvider.field_e) {
                 SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
                 ClientCanvasLayoutState.field_b.drawComponentTree(param0, 7802);
@@ -59,7 +59,7 @@ final class MenuSelectionState {
           } else {
             SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
             sb.field_n.drawComponentTree(param0, 7802);
-            if (ld.field_p > 0) {
+            if (CreatureActionPanelState.field_p > 0) {
               if (ArchiveProceduralTextureProvider.field_e) {
                 SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
                 ClientCanvasLayoutState.field_b.drawComponentTree(param0, 7802);
@@ -338,15 +338,15 @@ final class MenuSelectionState {
         this.field_a = 0;
         this.field_b = false;
         this.field_h = 0;
-        if (lf.field_c != 0) {
+        if (FoodListSelectionState.field_c != 0) {
           this.field_g = param0;
           this.field_c = true;
-          this.field_a = lf.field_c;
-          this.field_f = lf.field_c;
+          this.field_a = FoodListSelectionState.field_c;
+          this.field_f = FoodListSelectionState.field_c;
           this.field_i = ScavengerEvent.field_r;
         }
         if (this.field_f == 0) {
-          if (lf.field_c == 0) {
+          if (FoodListSelectionState.field_c == 0) {
             if (LevitateEvent.field_t != 0) {
               if (this.field_f == 0) {
                 if (!this.field_c &&
@@ -405,7 +405,7 @@ final class MenuSelectionState {
         }
         boolean decompiledFrameRemainder0 = true;
         if (LevitateEvent.field_t == 0) {
-          if (lf.field_c == 0) {
+          if (FoodListSelectionState.field_c == 0) {
             if (LevitateEvent.field_t != 0) {
               if (this.field_f == 0) {
                 if (!this.field_c &&
@@ -430,10 +430,10 @@ final class MenuSelectionState {
           }
         } else {
           if (this.field_i <= 0) {
-            this.field_i = kw.field_f;
+            this.field_i = LobbyChatHistoryState.field_f;
           }
           this.field_i = this.field_i - 1;
-          if (lf.field_c == 0) {
+          if (FoodListSelectionState.field_c == 0) {
             if (LevitateEvent.field_t != 0) {
               if (this.field_f != 0) {
                 return;

@@ -117,7 +117,7 @@ final class DirectionalCreatureSpriteReveal extends CreatureOverlayEffect {
         if (param0 != -16103) {
           return false;
         }
-        return kga.field_c != null ? true : SetMoveSlotCooldownEffect.field_i;
+        return GameOptionValueList.field_c != null ? true : SetMoveSlotCooldownEffect.field_i;
     }
 
     final static void openExternalUrl(boolean param0, java.applet.Applet param1, String param2, int param3) {

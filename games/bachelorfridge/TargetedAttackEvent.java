@@ -115,7 +115,7 @@ final class TargetedAttackEvent extends AttackEvent {
           ChangeCreatureStatOrHealthEffect.field_i[2] = var10[19];
           ChangeCreatureStatOrHealthEffect.field_i[1] = var10[18];
           BagAndTileDropSprites.field_c = new IndexedSprite[]{var10[23], var10[24], var10[25]};
-          iw.field_b = new IndexedSprite[]{var10[26], var10[27], var10[28]};
+          LobbyEntryStyleAndIconState.field_b = new IndexedSprite[]{var10[26], var10[27], var10[28]};
           sv.field_c = var10[29];
           FridgeFoodItem.field_i = var10[32];
           MusicPatch.field_g = new IndexedSprite[][]{new IndexedSprite[]{var10[34], var10[35]}, new IndexedSprite[]{var10[36], var10[37]}, new IndexedSprite[]{var10[38], var10[39]}};
@@ -123,7 +123,7 @@ final class TargetedAttackEvent extends AttackEvent {
           rw.field_a = var10[31];
           Object var2 = null;
           var11 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "special_tiles_twos", param1);
-          kka.field_f = var11[0];
+          ClientSurfaceAndLobbyLabels.field_f = var11[0];
           ConfirmedEmailAvailabilityValidator.field_h = var11[1];
           StripedProgressWidget.field_F = var11[2];
           StripedProgressWidget.field_F.flipVertically();
@@ -136,16 +136,16 @@ final class TargetedAttackEvent extends AttackEvent {
           var11[7].draw(128, 0);
           ProgressDialog.field_U.setAsRasterTarget((byte) 119);
           CreatureDetailsPanel.field_g = var11[8];
-          co.field_b = new IndexedSprite[5];
-          co.field_b[4] = var11[13];
-          co.field_b[1] = var11[10];
-          co.field_b[2] = var11[11];
-          co.field_b[3] = var11[12];
-          co.field_b[0] = var11[9];
-          lf.field_b = new IndexedSprite[3];
-          lf.field_b[2] = var11[16];
-          lf.field_b[1] = var11[15];
-          lf.field_b[0] = var11[14];
+          LobbyOptionAndEffectSprites.field_b = new IndexedSprite[5];
+          LobbyOptionAndEffectSprites.field_b[4] = var11[13];
+          LobbyOptionAndEffectSprites.field_b[1] = var11[10];
+          LobbyOptionAndEffectSprites.field_b[2] = var11[11];
+          LobbyOptionAndEffectSprites.field_b[3] = var11[12];
+          LobbyOptionAndEffectSprites.field_b[0] = var11[9];
+          FoodListSelectionState.field_b = new IndexedSprite[3];
+          FoodListSelectionState.field_b[2] = var11[16];
+          FoodListSelectionState.field_b[1] = var11[15];
+          FoodListSelectionState.field_b[0] = var11[14];
           Object var3 = null;
           TextLineMetrics.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "snowflakes");
           QuickChatParameterType.field_b = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "cat_head");
@@ -165,9 +165,9 @@ final class TargetedAttackEvent extends AttackEvent {
           EmailUpdateMessages.field_a = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "spinners");
           var12 = RageSpecial.loadIndexedSpriteFramesByName(29611, "basic", "milk_jam", param1);
           var5 = var12;
-          ld.field_l = new IndexedSprite[7];
+          CreatureActionPanelState.field_l = new IndexedSprite[7];
           for (var6_intLifetime1 = 0; var6_intLifetime1 < 7; var6_intLifetime1++) {
-            ld.field_l[var6_intLifetime1] = var12[var6_intLifetime1];
+            CreatureActionPanelState.field_l[var6_intLifetime1] = var12[var6_intLifetime1];
           }
           DebouncedFieldValidator.field_b = new IndexedSprite[7];
           for (var6_intLifetime2 = 0; var6_intLifetime2 < 7; var6_intLifetime2++) {
@@ -227,7 +227,7 @@ final class TargetedAttackEvent extends AttackEvent {
           vc.field_d[6] = (Sprite) ((Object) ((ArgbSprite) (var7[0])).copyArgb());
           vc.field_d[7] = (Sprite) ((Object) ((ArgbSprite) (var7[1])).copyArgb());
           vc.field_d[8] = (Sprite) ((Object) ((ArgbSprite) (var8[0])).copyArgb());
-          ip.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "combat_dummy");
+          RisingBeamAnimation.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "combat_dummy");
           CartoonExplosionSprites.field_d = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "toonsplosion");
           QuarterWaveTrigTable.field_f = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "v_particles");
           LoginCredentials.field_a = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "p_particles");

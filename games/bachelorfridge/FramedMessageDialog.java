@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class lg {
+class FramedMessageDialog {
     int field_f;
     int field_g;
     int field_c;
@@ -51,7 +51,7 @@ class lg {
         try {
           DualLinkNode.field_f = new IntrusiveNodeHashTable(64);
           if (param0 >= -10) {
-            lg.c(56);
+            FramedMessageDialog.c(56);
           }
           for (var1_int = 0; FridgeRouteNode.field_i.length > var1_int; var1_int++) {
             DualLinkNode.field_f.put((long)FridgeRouteNode.field_i[var1_int].toLowerCase().hashCode(), (byte) -102, new IntegerValueNode(var1_int));
@@ -87,7 +87,7 @@ class lg {
         return -1;
     }
 
-    lg(int param0, int param1, int param2, int param3, int param4, String param5) {
+    FramedMessageDialog(int param0, int param1, int param2, int param3, int param4, String param5) {
         try {
           this.field_c = param3;
           this.field_f = param1;

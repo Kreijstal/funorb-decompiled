@@ -79,7 +79,7 @@ class BacteriumAnimation extends IntrusiveNode {
           StopFloodEffect.field_i = SoftwareRasterizer.field_c;
           FullscreenFocusCanvas.field_b = SoftwareRasterizer.field_i;
           if (param0) {
-            stackIn_6_0 = ld.field_p;
+            stackIn_6_0 = CreatureActionPanelState.field_p;
           } else {
             stackIn_6_0 = FridgeFontState.field_m;
           }
@@ -101,7 +101,7 @@ class BacteriumAnimation extends IntrusiveNode {
           IndexedGameOptionWidget.field_wb.setBounds(40, 31407, DisableMoveSlotEffect.field_i.field_sb, 0, -40 + DisableMoveSlotEffect.field_i.field_p);
           GzipDecompressor.field_a.setBounds(30, 31407, CreatureFoodSlotEntry.field_g.field_sb, 0, 0);
           ArchiveNetworkClient.field_i.setBounds(-40 + (CreatureFoodSlotEntry.field_g.field_p - 32), 31407, CreatureFoodSlotEntry.field_g.field_sb, 0, 30);
-          var2_int = 3 + ld.field_q;
+          var2_int = 3 + CreatureActionPanelState.field_q;
           if (ArchiveLoadingProgress.field_c.length < 2) {
             var2_int--;
           }
@@ -118,7 +118,7 @@ class BacteriumAnimation extends IntrusiveNode {
           }
           CreaturePoseEffect.field_j.setBounds(var4, 31407, -5 + (ArchiveNetworkClient.field_i.field_sb - 5), 5, 5);
           var5 = var4 + 5 + 2;
-          for (var6 = 0; 4 + ld.field_q > var6; var6++) {
+          for (var6 = 0; 4 + CreatureActionPanelState.field_q > var6; var6++) {
             if ((1 != var6 ||
               !(ArchiveLoadingProgress.field_c.length < 2)) && (var6 != 3 ||
               !(BattleSpriteParticle.field_u <= 1))) {

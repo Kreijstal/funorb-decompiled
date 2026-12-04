@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kka extends IntrusiveNode {
+final class ClientSurfaceAndLobbyLabels extends IntrusiveNode {
     static int field_g;
     static Sprite[] field_i;
     static StandardContentDialog field_l;
@@ -33,7 +33,7 @@ final class kka extends IntrusiveNode {
         field_i = null;
     }
 
-    kka() {
+    ClientSurfaceAndLobbyLabels() {
         this.field_j = false;
     }
 

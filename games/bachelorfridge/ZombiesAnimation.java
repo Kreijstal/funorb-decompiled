@@ -26,7 +26,7 @@ final class ZombiesAnimation extends EventAnimation {
               this.addChild(27799, new ActorAnimation(this.screen, var7));
               this.addChild(27799, new IndexedBattleSoundAction(67, 256));
               this.addChild(27799, new TimedCreaturePoseAnimation(var7, 19));
-              this.addChild(27799, new CreatureStatusCallout(var7, kna.field_g[35], 24831));
+              this.addChild(27799, new CreatureStatusCallout(var7, CreatureStatusEffectEntry.field_g[35], 24831));
             }
             var3_ref = (EventEffect) (this.field_v.effects.nextForward(0));
           }

@@ -179,7 +179,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
         this.field_I.tooltip = MoveEventAnimation.field_w;
         this.field_K.tooltip = Bzip2State.field_d;
         this.field_G.tooltip = UiWidget.field_r;
-        this.field_F.tooltip = eu.field_a;
+        this.field_F.tooltip = PasswordConfirmationAndNameIndex.field_a;
         this.field_D.tooltip = ColorizeOperator.field_m;
         this.field_H.tooltip = EmailUpdateMessages.field_c;
         this.field_C.setFieldValidator(7, new AccountNameAvailabilityValidator(this.field_C));

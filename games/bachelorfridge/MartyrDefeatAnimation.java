@@ -30,14 +30,14 @@ final class MartyrDefeatAnimation extends AnimationNode {
     private final void showMartyrCallout(byte param0) {
         if (param0 == -82) {
           if (this.field_n.field_s.statusId == 31) {
-            this.field_n.queueFloatingCreatureText(24831, 101, kna.field_g[31]);
+            this.field_n.queueFloatingCreatureText(24831, 101, CreatureStatusEffectEntry.field_g[31]);
             MartyrAnimation.playIndexedSoundEffect(34, (byte) 126);
           }
           return;
         }
         field_p = (int[]) null;
         if (this.field_n.field_s.statusId == 31) {
-          this.field_n.queueFloatingCreatureText(24831, 101, kna.field_g[31]);
+          this.field_n.queueFloatingCreatureText(24831, 101, CreatureStatusEffectEntry.field_g[31]);
           MartyrAnimation.playIndexedSoundEffect(34, (byte) 126);
         }
     }

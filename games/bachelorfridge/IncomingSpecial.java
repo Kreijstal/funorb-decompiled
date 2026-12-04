@@ -512,7 +512,7 @@ final class IncomingSpecial extends SpecialOrder {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearIncomingEffectSharedAssets(int param0) {
         field_q = null;
         if (param0 != -19353) {
           int[] var2 = (int[]) null;

@@ -32,7 +32,7 @@ final class FridgeScreen {
         FridgeCreature var5;
         int var2Lifetime1;
         var4 = BachelorFridge.field_y;
-        if (1 == lf.field_c &&
+        if (1 == FoodListSelectionState.field_c &&
           !this.field_h &&
           !this.hasReturningDrag((byte) -77)) {
           if (this.isInsideFridgeDragArea(CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m, false)) {
@@ -588,7 +588,7 @@ final class FridgeScreen {
           IndexedBattleSoundAction.createFoodListViewport(37);
           StatusEffectInfo.a(true);
           sia.field_h = false;
-          lg.a(true, 12, true);
+          FramedMessageDialog.a(true, 12, true);
         }
     }
 

@@ -60,7 +60,7 @@ final class TileEffectAnimation extends AnimationNode {
           }
           StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
           var5_int = StandardContentDialog.field_fb.position;
-          StandardContentDialog.field_fb.writeInt(cp.field_c, param1 - 1615464796);
+          StandardContentDialog.field_fb.writeInt(BattleStatisticsColumnLabels.field_c, param1 - 1615464796);
           StandardContentDialog.field_fb.writeLong(param1 + 1686281208, FixedCapacityNodeCache.field_a);
           var6 = 0;
           if (vs.field_c) {

@@ -1903,7 +1903,7 @@ final class BoardView {
               if (39 == this.field_I[var7Lifetime3][var8Lifetime1].terrain) {
                 var30 = this.getTileScreenPosition(var8Lifetime1, (byte) -90, var7Lifetime3);
                 var6 = var30;
-                ip.field_f[1].draw(var30.field_c + 32, var30.field_a - 32);
+                RisingBeamAnimation.field_f[1].draw(var30.field_c + 32, var30.field_a - 32);
               }
             }
           }
@@ -2251,7 +2251,7 @@ final class BoardView {
           for (var9Lifetime3 = 0; var9Lifetime3 < this.field_i.field_h.height; var9Lifetime3++) {
             var48 = this.getTileScreenPosition(var9Lifetime3, (byte) 124, var8Lifetime8);
             if (this.field_i.field_h.tiles[var8Lifetime8][var9Lifetime3].field_d) {
-              co.field_b[4].drawWithOpacity(var48.field_c, -64 + (var48.field_a + (var3 >> 1)), 192);
+              LobbyOptionAndEffectSprites.field_b[4].drawWithOpacity(var48.field_c, -64 + (var48.field_a + (var3 >> 1)), 192);
             }
           }
         }
@@ -2319,7 +2319,7 @@ final class BoardView {
         for (var3 = 0; var3 < this.field_a; var3++) {
           for (var4 = 0; var4 < this.field_z; var4++) {
             var7 = this.getTileScreenPosition(var4, (byte) 52, var3);
-            if (lf.field_c != 0 &&
+            if (FoodListSelectionState.field_c != 0 &&
               this.field_p.isOpaqueAt(var7.field_c, var7.field_a, PointerXState.field_a, QuickChatCategoryDefinition.field_r)) {
               this.field_s = var3;
               this.field_h = var4;

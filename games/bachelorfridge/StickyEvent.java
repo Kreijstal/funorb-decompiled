@@ -663,7 +663,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "quickchat_lobby");
                 if (null != var2) {
-                  gea.field_f = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  QuickChatLobbyMessages.field_f = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "message_game");
                 if (null != var2) {
@@ -823,7 +823,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "dob_chatdisabled");
                 if (var2 != null) {
-                  kna.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "dob_enterforchat");
                 if (var2 != null) {
@@ -1003,7 +1003,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_inviteplayers_or_trychanging1");
                 if (null != var2) {
-                  ec.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  LobbyInvitationMessages.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_inviteplayers_or_trychanging2");
                 if (var2 != null) {
@@ -1011,7 +1011,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_novalidcombos");
                 if (null != var2) {
-                  iha.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BoardActionSequence.field_k = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "gameopt_pleasetrychanging");
                 if (null != var2) {
@@ -1645,7 +1645,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_password_confirm_tooltip");
                 if (var2 != null) {
-                  eu.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  PasswordConfirmationAndNameIndex.field_a = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_email_tooltip");
                 if (var2 != null) {
@@ -1991,7 +1991,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "instructions");
                 if (null != var2) {
-                  ll.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  InstructionsCaptionState.field_l = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "tutorial");
                 if (null != var2) {
@@ -2638,7 +2638,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rating_noratings");
                 if (null != var2) {
-                  gea.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  QuickChatLobbyMessages.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rating_rating");
                 if (var2 != null) {

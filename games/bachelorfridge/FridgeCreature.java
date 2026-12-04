@@ -385,7 +385,7 @@ final class FridgeCreature extends IntrusiveNode {
         if (var2.equals("")) {
           return -1;
         }
-        return ((IntegerValueNode) (eu.field_b.get(true, (long)var2.hashCode()))).field_h;
+        return ((IntegerValueNode) (PasswordConfirmationAndNameIndex.field_b.get(true, (long)var2.hashCode()))).field_h;
     }
 
     final void drawCreature(byte param0, int param1) {

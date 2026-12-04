@@ -76,7 +76,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (PizzaArenaTheme.field_h != null) {
             var3 = 357 - PizzaArenaTheme.field_h.field_o / 2;
             var4 = 0;
-            if (0 != lf.field_c &&
+            if (0 != FoodListSelectionState.field_c &&
               var3 < QuickChatCategoryDefinition.field_r &&
               QuickChatCategoryDefinition.field_r < PizzaArenaTheme.field_h.field_p + var3) {
               if (269 - PizzaArenaTheme.field_h.field_q < PointerXState.field_a &&

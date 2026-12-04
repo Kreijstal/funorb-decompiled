@@ -124,7 +124,7 @@ final class WidgetStyle extends DefaultWidgetRenderer {
         return dupTemp$0;
     }
 
-    public static void c(int param0) {
+    public static void clearWidgetStyleSharedAssets(int param0) {
         field_w = null;
         field_x = null;
         field_v = null;
@@ -243,7 +243,7 @@ final class WidgetStyle extends DefaultWidgetRenderer {
         try {
           EmbossOperator.writeEncryptedAccountPayload((byte) -68, 0, param0, param4, param2, param3.payload, param3.position);
           if (param1 >= -50) {
-            WidgetStyle.c(36);
+            WidgetStyle.clearWidgetStyleSharedAssets(36);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "wd.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');

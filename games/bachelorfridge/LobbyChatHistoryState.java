@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class kw extends TileEffect {
+final class LobbyChatHistoryState extends TileEffect {
     private int field_l;
     static MusicCrossfadeStream field_j;
     private int field_h;
@@ -109,7 +109,7 @@ final class kw extends TileEffect {
         }
     }
 
-    kw(BattleScreen param0, int param1, int param2, int param3, int param4, boolean param5) {
+    LobbyChatHistoryState(BattleScreen param0, int param1, int param2, int param3, int param4, boolean param5) {
         super(param0, param1, param2);
         try {
           this.field_o = param5 ? true : false;
@@ -144,7 +144,7 @@ final class kw extends TileEffect {
         int var7 = 0;
         if (param1 == 0) {
           var4 = this.field_l * (((80 - this.field_l) * 655360 >> 16) + 400) / 80;
-          var5 = kka.field_f;
+          var5 = ClientSurfaceAndLobbyLabels.field_f;
           var6 = param2 - this.field_i * this.field_l / 80;
           var7 = param0 - var4 - this.field_l * this.field_h / 80;
           var5.draw(var6, var7 - 64);

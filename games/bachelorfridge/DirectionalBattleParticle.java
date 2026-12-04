@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lh extends BattleParticle {
+final class DirectionalBattleParticle extends BattleParticle {
     static ResourceArchive field_s;
     double field_r;
     static String field_t;
@@ -11,11 +11,11 @@ final class lh extends BattleParticle {
         field_t = null;
         field_s = null;
         if (param0 != -12847) {
-          lh.releaseStatics(63);
+          DirectionalBattleParticle.releaseStatics(63);
         }
     }
 
-    lh(int param0, int param1, int param2) {
+    DirectionalBattleParticle(int param0, int param1, int param2) {
         super(param0, param1, param2);
     }
 

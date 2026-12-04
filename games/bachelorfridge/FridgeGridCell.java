@@ -59,17 +59,17 @@ final class FridgeGridCell {
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               vs.field_a[var6_int] = var14.readString(80);
             }
-            iw.ensureParallelLayoutArrays(var5, -10410, var4);
+            LobbyEntryStyleAndIconState.ensureParallelLayoutArrays(var5, -10410, var4);
             for (var6_intLifetime1 = 0; var6_intLifetime1 < var4; var6_intLifetime1++) {
               ml.a(var14, 2064384);
               if (var6_intLifetime1 == 0) {
                 var3.field_h = CreaturePartAnimationReference.field_a;
                 var3.field_f = ChatComposerState.field_b;
                 var3.field_l = TextureEllipse.field_k;
-                var3.field_j = kka.field_g;
-                MemberAccessMessages.a(var6_intLifetime1, kka.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, ChatComposerState.field_b);
+                var3.field_j = ClientSurfaceAndLobbyLabels.field_g;
+                MemberAccessMessages.a(var6_intLifetime1, ClientSurfaceAndLobbyLabels.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, ChatComposerState.field_b);
               } else {
-                MemberAccessMessages.a(var6_intLifetime1, kka.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, ChatComposerState.field_b);
+                MemberAccessMessages.a(var6_intLifetime1, ClientSurfaceAndLobbyLabels.field_g, CreaturePartAnimationReference.field_a, false, TextureEllipse.field_k, ChatComposerState.field_b);
               }
             }
             FridgeFoodItem.a(8766, var5);

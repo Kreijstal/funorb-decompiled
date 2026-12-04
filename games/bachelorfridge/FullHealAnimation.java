@@ -102,7 +102,7 @@ final class FullHealAnimation extends EventAnimation {
             while (param0 != 0L) {
               var7 = param0;
               param0 = param0 / 37L;
-              var9 = ga.field_a[(int)(-(param0 * 37L) + var7)];
+              var9 = ArchiveDiskCacheWorkerState.field_a[(int)(-(param0 * 37L) + var7)];
               if (var9 == 95) {
                 var10 = var12.length() - 1;
                 var9 = 160;
@@ -133,7 +133,7 @@ final class FullHealAnimation extends EventAnimation {
           while (param0 != 0L) {
             var7Lifetime1 = param0;
             param0 = param0 / 37L;
-            var9Lifetime1 = ga.field_a[(int)(-(param0 * 37L) + var7Lifetime1)];
+            var9Lifetime1 = ArchiveDiskCacheWorkerState.field_a[(int)(-(param0 * 37L) + var7Lifetime1)];
             if (var9Lifetime1 == 95) {
               var10Lifetime1 = var13.length() - 1;
               var9Lifetime1 = 160;

@@ -39,8 +39,8 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
         int[] var11 = null;
         int[] var12 = null;
         CircleSectorRasterizer var13 = null;
-        kka var14 = null;
-        kka var15 = null;
+        ClientSurfaceAndLobbyLabels var14 = null;
+        ClientSurfaceAndLobbyLabels var15 = null;
         var9 = BachelorFridge.field_y;
         try {
           var1_int = -96 / ((19 - param0) / 53);
@@ -56,7 +56,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
             for (var8 = 0; var7 > var8; var8++) {
               var11[var8] = ((PacketBuffer) ((Object) var6)).readInt(-61);
             }
-            var14 = (kka) (LobbyChatEntry.field_l.beginForward((byte) 90));
+            var14 = (ClientSurfaceAndLobbyLabels) (LobbyChatEntry.field_l.beginForward((byte) 90));
             if (var14 == null) {
               vc.a((byte) -70);
               return;
@@ -80,7 +80,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
             vc.a((byte) -115);
             return;
           }
-          var15 = (kka) (LobbyChatEntry.field_l.beginForward((byte) 90));
+          var15 = (ClientSurfaceAndLobbyLabels) (LobbyChatEntry.field_l.beginForward((byte) 90));
           if (var15 == null) {
             vc.a((byte) -100);
             return;

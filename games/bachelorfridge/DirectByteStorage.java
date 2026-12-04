@@ -6,7 +6,7 @@ final class DirectByteStorage extends ByteStorage {
     private java.nio.ByteBuffer buffer;
     static boolean field_k;
 
-    public static void a(byte param0) {
+    public static void clearFridgeViewBackdrop(byte param0) {
         field_j = null;
         if (param0 != -62) {
           PacketBuffer var2 = (PacketBuffer) null;

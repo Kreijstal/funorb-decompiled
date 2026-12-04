@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class wo extends bia {
+final class wo extends LobbyListAndActionState {
     static int field_j;
     static Sprite[][] field_k;
     private static String field_z;

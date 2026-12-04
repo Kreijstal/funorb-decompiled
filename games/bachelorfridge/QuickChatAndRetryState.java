@@ -17,11 +17,11 @@ final class QuickChatAndRetryState extends IntrusiveNode {
         }
         MartyrEvent.field_q = new DisplayNameSelectionPanel();
         if (param0 < -4) {
-          kka.field_l.replaceContent(MartyrEvent.field_q, 33);
+          ClientSurfaceAndLobbyLabels.field_l.replaceContent(MartyrEvent.field_q, 33);
           return;
         }
         field_j = (Sprite[]) null;
-        kka.field_l.replaceContent(MartyrEvent.field_q, 33);
+        ClientSurfaceAndLobbyLabels.field_l.replaceContent(MartyrEvent.field_q, 33);
     }
 
     public static void releaseStatics(boolean param0) {

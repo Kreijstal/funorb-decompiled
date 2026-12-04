@@ -78,8 +78,8 @@ final class CranberrySpecial extends SpecialOrder {
             oma.field_a[var2_int] = 0;
           }
           for (var2_intLifetime1 = 0; var2_intLifetime1 < qs.field_n; var2_intLifetime1++) {
-            if (param1.field_p == kw.field_k[var2_intLifetime1].field_p) {
-              dupTemp$3 = kw.field_k[var2_intLifetime1].getChatDisplayPriority((byte) 124);
+            if (param1.field_p == LobbyChatHistoryState.field_k[var2_intLifetime1].field_p) {
+              dupTemp$3 = LobbyChatHistoryState.field_k[var2_intLifetime1].getChatDisplayPriority((byte) 124);
               oma.field_a[dupTemp$3] = oma.field_a[dupTemp$3] + 1;
             }
           }
@@ -88,8 +88,8 @@ final class CranberrySpecial extends SpecialOrder {
           var2_intLifetime2 = 0;
           for (var3 = 0; qs.field_n > var3; var3++) {
             boolean decompiledFrameRemainder0 = true;
-            if (kw.field_k[var3].field_p == param1.field_p) {
-              var4 = kw.field_k[var3].getChatDisplayPriority((byte) 119);
+            if (LobbyChatHistoryState.field_k[var3].field_p == param1.field_p) {
+              var4 = LobbyChatHistoryState.field_k[var3].getChatDisplayPriority((byte) 119);
               if (oma.field_a[var4] > ProceduralTextureGraph.field_t) {
                 oma.field_a[var4] = oma.field_a[var4] - 1;
                 decompiledFrameRemainder0 = false;
@@ -98,14 +98,14 @@ final class CranberrySpecial extends SpecialOrder {
             if (decompiledFrameRemainder0) {
               incrementValue$2 = var2_intLifetime2;
               var2_intLifetime2++;
-              kw.field_k[incrementValue$2] = kw.field_k[var3];
+              LobbyChatHistoryState.field_k[incrementValue$2] = LobbyChatHistoryState.field_k[var3];
             }
           }
           var3Lifetime1 = 16 / ((-12 - param0) / 59);
           qs.field_n = var2_intLifetime2;
           fieldTemp$1 = qs.field_n;
           qs.field_n = qs.field_n + 1;
-          kw.field_k[fieldTemp$1] = param1;
+          LobbyChatHistoryState.field_k[fieldTemp$1] = param1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

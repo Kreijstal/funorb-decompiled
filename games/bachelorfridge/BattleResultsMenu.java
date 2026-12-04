@@ -120,7 +120,7 @@ final class BattleResultsMenu extends GameMenuScreen {
             }
           }
           if (var14 != 0) {
-            var15 = kha.field_j;
+            var15 = PendingFoodItemCount.field_j;
           }
           var5Lifetime1 += 20;
           SoftwareRasterizer.setClip(var4, var5Lifetime1, var8 + var4, var7 + var5Lifetime1);
@@ -219,7 +219,7 @@ final class BattleResultsMenu extends GameMenuScreen {
           if (null != NameSuggestionsPanel.field_G) {
             var2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{NameSuggestionsPanel.field_G}, MeshFaceNormal.field_d);
           } else {
-            var2 = kw.field_n;
+            var2 = LobbyChatHistoryState.field_n;
           }
         }
         InsanoSauceEvent.a(var2, 40, 16760896, true, 320, false);

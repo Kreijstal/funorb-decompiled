@@ -130,7 +130,7 @@ abstract class ArenaTheme {
               var3_int = 255;
             }
           }
-          var4 = iw.field_b;
+          var4 = LobbyEntryStyleAndIconState.field_b;
           var5 = var4.length;
           this.field_c = new ArgbSprite[var5];
           if (param1 != -1) {
@@ -140,10 +140,10 @@ abstract class ArenaTheme {
             if (var6 == 0) {
               stackIn_16_0 = null;
             } else {
-              stackIn_16_0 = iw.field_b[var6 - 1].toRgbSprite();
+              stackIn_16_0 = LobbyEntryStyleAndIconState.field_b[var6 - 1].toRgbSprite();
             }
             var7 = stackIn_16_0;
-            var8 = iw.field_b[var6].toRgbSprite();
+            var8 = LobbyEntryStyleAndIconState.field_b[var6].toRgbSprite();
             this.field_c[var6] = this.crossfadeTerrainSprites(var8, var7, false, var3_int);
           }
           return;
@@ -307,7 +307,7 @@ abstract class ArenaTheme {
             } else {
               if (var9 == 28) {
                 if (var23.field_h >= BuffVendorAnimation.field_w[var9].field_e) {
-                  kka.field_f.draw(param4, param5 - 64);
+                  ClientSurfaceAndLobbyLabels.field_f.draw(param4, param5 - 64);
                 } else {
                   ConfirmedEmailAvailabilityValidator.field_h.draw(param4, param5 - 64);
                 }
@@ -315,8 +315,8 @@ abstract class ArenaTheme {
                 if (27 == var9) {
                   var10 = var23.field_j - 1;
                   if (var10 >= 0) {
-                    if (iw.field_b.length <= var10) {
-                      var10 = iw.field_b.length - 1;
+                    if (LobbyEntryStyleAndIconState.field_b.length <= var10) {
+                      var10 = LobbyEntryStyleAndIconState.field_b.length - 1;
                     }
                     var11 = this.field_c[var10];
                     var11.draw(param4, param5);
@@ -328,7 +328,7 @@ abstract class ArenaTheme {
                         DebouncedFieldValidator.field_b[(param2 + param0) % 7].draw(param4, param5);
                       } else {
                         if (var9 == 39) {
-                          ip.field_f[0].draw(32 + param4, -32 + param5);
+                          RisingBeamAnimation.field_f[0].draw(32 + param4, -32 + param5);
                         } else {
                           if (var9 == 37) {
                             var10 = (param0 + 47 * param2) % 3;
@@ -352,7 +352,7 @@ abstract class ArenaTheme {
                         }
                       }
                     } else {
-                      ld.field_l[(param2 + param0) % 7].draw(param4, param5);
+                      CreatureActionPanelState.field_l[(param2 + param0) % 7].draw(param4, param5);
                     }
                   } else {
                     CreatureDetailsPanel.field_g.draw(param4, -64 + param5);
@@ -776,17 +776,17 @@ abstract class ArenaTheme {
           }
           if (30 == param4.field_j[param0][param3].terrain) {
             if (param4.field_j[param0][param3].field_k == 5) {
-              ld.field_l[4].draw(param2, param5);
-              ld.field_l[1].draw(param2, param5);
+              CreatureActionPanelState.field_l[4].draw(param2, param5);
+              CreatureActionPanelState.field_l[1].draw(param2, param5);
             } else {
               if (10 == param4.field_j[param0][param3].field_k) {
-                ld.field_l[8].draw(param2, param5);
-                ld.field_l[2].draw(param2, param5);
+                CreatureActionPanelState.field_l[8].draw(param2, param5);
+                CreatureActionPanelState.field_l[2].draw(param2, param5);
               } else {
                 if (param4.field_j[param0][param3].field_k != 15) {
-                  ld.field_l[param4.field_j[param0][param3].field_k].draw(param2, param5);
+                  CreatureActionPanelState.field_l[param4.field_j[param0][param3].field_k].draw(param2, param5);
                 } else {
-                  ld.field_l[(param3 + param0) % 4 * 5].draw(param2, param5);
+                  CreatureActionPanelState.field_l[(param3 + param0) % 4 * 5].draw(param2, param5);
                 }
               }
             }

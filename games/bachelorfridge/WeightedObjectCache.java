@@ -48,7 +48,7 @@ final class WeightedObjectCache {
 
     final static java.awt.Canvas getActiveGameCanvas(int param0) {
         int var1 = -20 % ((56 - param0) / 46);
-        return kga.field_c != null ? (java.awt.Canvas) ((Object) kga.field_c) : TBomberAnimation.field_y;
+        return GameOptionValueList.field_c != null ? (java.awt.Canvas) ((Object) GameOptionValueList.field_c) : TBomberAnimation.field_y;
     }
 
     private final void removeCachedValue(byte param0, long param1) {

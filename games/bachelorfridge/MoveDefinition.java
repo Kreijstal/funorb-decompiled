@@ -105,7 +105,7 @@ class MoveDefinition {
               } else {
                 var4 = args;
                 ThresholdOperator.a(var4, (byte) -38);
-                TextureShape.field_d = kw.createAccountSuggestionsResult(false, args);
+                TextureShape.field_d = LobbyChatHistoryState.createAccountSuggestionsResult(false, args);
               }
             }
           }

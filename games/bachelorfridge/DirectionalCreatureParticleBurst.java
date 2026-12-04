@@ -43,7 +43,7 @@ final class DirectionalCreatureParticleBurst extends CreatureOverlayEffect {
         int var6 = 0;
         int var7 = 0;
         int var8 = 0;
-        lh var9 = null;
+        DirectionalBattleParticle var9 = null;
         int var10 = BachelorFridge.field_y;
         if (param0 > 0) {
           this.advanceCreatureOverlay(20);
@@ -61,7 +61,7 @@ final class DirectionalCreatureParticleBurst extends CreatureOverlayEffect {
             var6 = (int)((double)(-1600 + (this.field_g << 3)) * Math.sin(var4)) << 4;
             var7 = (int)((double)(-1600 + (this.field_g << 3)) * Math.cos(var4)) << 4;
             var8 = (int)(100.0 * Math.sin((double)var2 * 300.0));
-            var9 = new lh(var6, var8, var7);
+            var9 = new DirectionalBattleParticle(var6, var8, var7);
             DiveBomberAnimation.nextIntBelowBound(20, this.field_f, -2147483648);
             var9.field_p = -DiveBomberAnimation.nextIntBelowBound(5000, this.field_f, -2147483648);
             var9.field_k = -DiveBomberAnimation.nextIntBelowBound(5000, this.field_f, -2147483648);

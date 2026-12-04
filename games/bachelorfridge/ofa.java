@@ -7,7 +7,7 @@ final class ofa extends UiComponent {
     final boolean a(boolean param0, byte param1) {
         int var3 = -74 / ((-55 - param1) / 48);
         this.updateComponentTreeInput(19842, true);
-        if (lf.field_c != 0) {
+        if (FoodListSelectionState.field_c != 0) {
           if (this.field_R == 0) {
             return true;
           }

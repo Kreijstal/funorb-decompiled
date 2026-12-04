@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lf {
+final class FoodListSelectionState {
     static GameConnectionPhase field_a;
     static IndexedSprite[] field_b;
     static int field_c;
@@ -66,10 +66,10 @@ final class lf {
           if (var1 != 8) {
             return;
           }
-          SnowEvent.field_t = lh.field_t;
+          SnowEvent.field_t = DirectionalBattleParticle.field_t;
           return;
         }
-        lf.resetStaticState(-42);
+        FoodListSelectionState.resetStaticState(-42);
         MoveDefinition.b((byte) -34);
         mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, 31407, 400, 105, 350);
         RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, TimedCreaturePoseAnimation.field_m, nha.field_e);
@@ -111,7 +111,7 @@ final class lf {
         if (var1Lifetime1 != 8) {
           return;
         }
-        SnowEvent.field_t = lh.field_t;
+        SnowEvent.field_t = DirectionalBattleParticle.field_t;
         return;
     }
 

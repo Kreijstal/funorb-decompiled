@@ -134,7 +134,7 @@ final class FridgeRoutePlanner {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearRoutePlannerSharedAssets(int param0) {
         if (param0 == -4) {
           field_i = null;
           field_n = null;
@@ -377,12 +377,12 @@ final class FridgeRoutePlanner {
     }
 
     final static void leaveFullscreen(byte param0) {
-        if (null == kga.field_c) {
+        if (null == GameOptionValueList.field_c) {
           return;
         }
-        WidgetStyle.detachCanvasInputListeners((byte) 70, kga.field_c);
-        kga.field_c.a(-6, DiveBomberEvent.field_r);
-        kga.field_c = null;
+        WidgetStyle.detachCanvasInputListeners((byte) 70, GameOptionValueList.field_c);
+        GameOptionValueList.field_c.a(-6, DiveBomberEvent.field_r);
+        GameOptionValueList.field_c = null;
         if (null != CloseButtonSpriteState.field_l) {
           CloseButtonSpriteState.field_l.restoreWindowedSize(true);
         }

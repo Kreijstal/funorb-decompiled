@@ -73,7 +73,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         } else {
           LevitateSpecial.field_p[ClientModeAndKeyboardState.field_m].onMenuEnter(param3, 32);
           if (ClientModeAndKeyboardState.field_m == 11) {
-            fba.resetPointerInteraction(param3, (byte) -77);
+            FridgeControlIconState.resetPointerInteraction(param3, (byte) -77);
           }
           if (OhNoEvent.field_s == 0) {
             if (ClientModeAndKeyboardState.field_m != -3) {

@@ -160,7 +160,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var3Lifetime2;
         var5 = BachelorFridge.field_y;
         if (null != CloseButtonSpriteState.field_l) {
-          if (null == kga.field_c) {
+          if (null == GameOptionValueList.field_c) {
             var6 = vw.a(-1334);
             var4 = var6.getSize();
             CloseButtonSpriteState.field_l.setRequestedSize(false, var4.width, var4.height);
@@ -271,7 +271,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (1 == SuperSpeedAllEvent.field_r) {
           if (0 != SetMoveSlotCooldownEffect.field_k) {
-            lh.field_s = StackedReportNoticeWidget.createStartupResourceArchive(68, OneAnimation.field_z);
+            DirectionalBattleParticle.field_s = StackedReportNoticeWidget.createStartupResourceArchive(68, OneAnimation.field_z);
           }
           Bzip2State.field_B = StatusEffectInfo.createClientResourceArchive(1, false, 0, true, OneEvent.field_q);
           AdvanceTimedTileStage.field_n = StatusEffectInfo.createClientResourceArchive(1, false, 0, true, mj.field_j);
@@ -281,19 +281,19 @@ abstract class NetworkGameClient extends GameAppletShell {
           ScavengerSpecial.field_p = Bzip2State.field_B;
         }
         if (SuperSpeedAllEvent.field_r == 2) {
-          if (lh.field_s != null &&
-            lh.field_s.ensureIndexLoaded(0)) {
-            if (!lh.field_s.hasGroupName("", false)) {
-              lh.field_s = null;
+          if (DirectionalBattleParticle.field_s != null &&
+            DirectionalBattleParticle.field_s.ensureIndexLoaded(0)) {
+            if (!DirectionalBattleParticle.field_s.hasGroupName("", false)) {
+              DirectionalBattleParticle.field_s = null;
             } else {
-              if (lh.field_s.tryLoadGroupByName("", 20637)) {
-                StickyEvent.loadSharedInterfaceText(false, lh.field_s);
-                lh.field_s = null;
+              if (DirectionalBattleParticle.field_s.tryLoadGroupByName("", 20637)) {
+                StickyEvent.loadSharedInterfaceText(false, DirectionalBattleParticle.field_s);
+                DirectionalBattleParticle.field_s = null;
                 mia.b(32);
               }
             }
           }
-          if (lh.field_s == null) {
+          if (DirectionalBattleParticle.field_s == null) {
             SuperSpeedAllEvent.field_r = 3;
           }
         }
@@ -603,11 +603,11 @@ abstract class NetworkGameClient extends GameAppletShell {
           var5Lifetime3 = 110 / ((-1 - param1) / 57);
           if (var4 == 13) {
             try {
-              if (lf.field_d == null) {
-                lf.field_d = new JaggrabDownloader(DiveBomberEvent.field_r, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+              if (FoodListSelectionState.field_d == null) {
+                FoodListSelectionState.field_d = new JaggrabDownloader(DiveBomberEvent.field_r, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (lf.field_d.pollDownloadCompletion((byte) 126)) {
-                var7 = lf.field_d.getDownloadedResponse(-11514);
+              if (FoodListSelectionState.field_d.pollDownloadCompletion((byte) 126)) {
+                var7 = FoodListSelectionState.field_d.getDownloadedResponse(-11514);
                 if (var7 == null) {
                   var10 = (String) null;
                   EventAnimation.discardCountryListResponse(-1, (String) null);
@@ -615,7 +615,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   var8 = RandomBrickOperator.decodeCp1252String(0, var7.payload, (byte) 104, var7.position);
                   EventAnimation.discardCountryListResponse(-1, var8);
                 }
-                lf.field_d = null;
+                FoodListSelectionState.field_d = null;
               }
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -623,7 +623,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               SpiltMilkEvent.reportClientError(1, "S1", (Throwable) ((Object) var6));
               var11 = (String) null;
               EventAnimation.discardCountryListResponse(-1, (String) null);
-              lf.field_d = null;
+              FoodListSelectionState.field_d = null;
             }
           }
           if (var4 == 15) {
@@ -780,7 +780,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         boolean stackIn_10_1 = false;
         var3 = BachelorFridge.field_y;
         if (CubicBezierCurve.a((byte) 110)) {
-          stackIn_10_1 = (kga.field_c != null);
+          stackIn_10_1 = (GameOptionValueList.field_c != null);
           discarded$7 = this.processAccountUiActions(stackIn_10_1, -89, false);
         } else {
           if (SuperSpeedAllEvent.field_r >= 10) {

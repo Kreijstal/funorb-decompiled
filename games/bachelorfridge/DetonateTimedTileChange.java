@@ -404,7 +404,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
             }
           }
           var6Lifetime3 = 0;
-          for (var7 = 0; var7 < ld.field_q; var7++) {
+          for (var7 = 0; var7 < CreatureActionPanelState.field_q; var7++) {
             var30 = PointerYAndBoardTileState.field_n[var7 + 4];
             var8_array = var30;
             stackIn_168_0 = (param3) ? -1 : 0;
@@ -494,8 +494,8 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                 WeightedObjectCache.field_h != null && (!param3 ||
                 !ChargeAttackEvent.field_y)) {
                 if (null == RestoreBaseTileFlags.field_o) {
-                  EmailUpdateMessages.field_b = new boolean[ld.field_q];
-                  RestoreBaseTileFlags.field_o = new byte[ld.field_q];
+                  EmailUpdateMessages.field_b = new boolean[CreatureActionPanelState.field_q];
+                  RestoreBaseTileFlags.field_o = new byte[CreatureActionPanelState.field_q];
                 }
                 ShieldSpecial.field_q = false;
                 uu.field_yb = false;
@@ -536,9 +536,9 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
               }
               if (var9 >= 0 &&
                 var17.field_E) {
-                if (null != co.field_a) {
-                  if (null != co.field_a[var7]) {
-                    var18_ref = co.field_a[var7][var9];
+                if (null != LobbyOptionAndEffectSprites.field_a) {
+                  if (null != LobbyOptionAndEffectSprites.field_a[var7]) {
+                    var18_ref = LobbyOptionAndEffectSprites.field_a[var7][var9];
                   } else {
                     var18_ref = null;
                   }
@@ -618,7 +618,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                   }
                   for (var24 = 0; var7 > var24; var24++) {
                     if (EmailUpdateMessages.field_b[var24]) {
-                      var25_ref = "</col>" + kka.field_k[var24] + "<col=A00000>";
+                      var25_ref = "</col>" + ClientSurfaceAndLobbyLabels.field_k[var24] + "<col=A00000>";
                       var22 = var25_ref;
                       var21 = var22;
                       var22 = var25_ref;

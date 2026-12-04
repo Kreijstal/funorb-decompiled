@@ -157,8 +157,8 @@ final class SpiltMilkEvent extends SpecialEvent {
         var2 = BachelorFridge.field_y;
         try {
           if (!StatusEffectInfo.hasActiveClientView(true)) {
-            if (kga.field_c != null &&
-              kga.field_c.field_f) {
+            if (GameOptionValueList.field_c != null &&
+              GameOptionValueList.field_c.field_f) {
               FridgeRoutePlanner.leaveFullscreen((byte) 112);
               pja.field_e.showDialog((UiWidget) (new FullscreenStatusDialog(pja.field_e, r.field_m)), (byte) 93);
             }

@@ -13,7 +13,7 @@ final class WhiteNoiseOperator extends TextureOperator {
         if (!AccountRequestState.field_a) {
           StatusEffectInfo.a(true);
           sia.field_h = false;
-          lg.a(true, -4, true);
+          FramedMessageDialog.a(true, -4, true);
           if (param0 >= 115) {
             Crc32Table.a(18, (byte) 117);
             return;

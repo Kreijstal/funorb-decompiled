@@ -151,8 +151,8 @@ final class DiveBomberAnimation extends EventAnimation {
         if (!(SuperSpeedAllEvent.field_r >= 2)) {
           return PerlinNoiseOperator.field_m;
         }
-        if (null != lh.field_s) {
-          if (!lh.field_s.ensureIndexLoaded(0)) {
+        if (null != DirectionalBattleParticle.field_s) {
+          if (!DirectionalBattleParticle.field_s.ensureIndexLoaded(0)) {
             return OneAnimation.field_G;
           }
           return TextureCubicCurve.field_q;

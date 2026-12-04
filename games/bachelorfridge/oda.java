@@ -127,7 +127,7 @@ final class oda {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearLobbySettingLabels(int param0) {
         field_a = null;
         field_b = null;
         if (param0 != 14124) {

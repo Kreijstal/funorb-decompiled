@@ -35,7 +35,7 @@ final class StatusEffectInfo {
           if (GameClock.isNonnegativeScreenId(OhNoEvent.field_s, 124)) {
             LevitateSpecial.field_p[OhNoEvent.field_s].onMenuExit(-5);
           }
-          ip.selectMusicForClientState((byte) 22, ClientModeAndKeyboardState.field_m);
+          RisingBeamAnimation.selectMusicForClientState((byte) 22, ClientModeAndKeyboardState.field_m);
           OhNoEvent.field_s = ClientModeAndKeyboardState.field_m;
           TimedAreaAttackAnimation.field_w = sia.field_h;
           SplitAnimation.field_v = 0;
@@ -54,7 +54,7 @@ final class StatusEffectInfo {
             BananarangAnimation.e(17035);
             OhNoEvent.d(34);
           }
-          if (ai.field_c) {
+          if (BattleSoundAndArtworkState.field_c) {
             AirstrikeEvent.field_q = new IntrusiveDeque();
             var9 = ZombiesSpecial.field_q;
             var7 = var9;
@@ -73,7 +73,7 @@ final class StatusEffectInfo {
               var10[var6] = 0;
               var6++;
             }
-            ai.field_c = false;
+            BattleSoundAndArtworkState.field_c = false;
           }
           if (LabeledWidgetContainer.field_D) {
             FirstBattleTutorialLesson.d((byte) -109);
@@ -137,7 +137,7 @@ final class StatusEffectInfo {
     StatusEffectInfo(int param0, int param1) {
         this.field_i = param1;
         this.field_b = param0;
-        this.name = kna.field_g[this.field_b];
+        this.name = CreatureStatusEffectEntry.field_g[this.field_b];
         this.description = HoveringStatusVisual.field_k[this.field_b];
     }
 

@@ -79,12 +79,12 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        kha var4 = null;
+        PendingFoodItemCount var4 = null;
         int var5 = 0;
         var5 = BachelorFridge.field_y;
         try {
           var3_int = 0;
-          var4 = (kha) (FoodBasketItemList.field_d.beginForward((byte) 90));
+          var4 = (PendingFoodItemCount) (FoodBasketItemList.field_d.beginForward((byte) 90));
           if (param0 >= -40) {
             field_j = true;
           }
@@ -99,14 +99,14 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
                 mg.field_m.field_f[param1] + var4.field_g == 255) {
                 var3_int = 1;
               }
-              var4 = (kha) (FoodBasketItemList.field_d.nextForward(0));
+              var4 = (PendingFoodItemCount) (FoodBasketItemList.field_d.nextForward(0));
               continue;
             }
             break;
           }
           if (var3_int == 0) {
-            FoodBasketItemList.field_d.addLast(new kha(param1, param2), true);
-            FoodBasketWidgetState.field_b.addChildComponent(-1, new FoodBasketIconWidget(param1, HighlightedFoodIcons.field_a[param1], (kha) (FoodBasketItemList.field_d.beginBackward(6))));
+            FoodBasketItemList.field_d.addLast(new PendingFoodItemCount(param1, param2), true);
+            FoodBasketWidgetState.field_b.addChildComponent(-1, new FoodBasketIconWidget(param1, HighlightedFoodIcons.field_a[param1], (PendingFoodItemCount) (FoodBasketItemList.field_d.beginBackward(6))));
           }
           MeshObject.a(-110);
           LoginBufferAndProfileNoticeState.field_d = LoginBufferAndProfileNoticeState.field_d + 1;
@@ -197,7 +197,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
     final static void a(int param0, MusicTrack param1, int param2, boolean param3, byte param4) {
         try {
           int var5_int = -93 % ((param4 + 9) / 42);
-          kw.field_j.switchTrack(param1, !param3 ? true : false, 1000000, param2, param0, true);
+          LobbyChatHistoryState.field_j.switchTrack(param1, !param3 ? true : false, 1000000, param2, param0, true);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "uka.H(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ')');
         }

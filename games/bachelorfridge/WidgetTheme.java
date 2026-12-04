@@ -394,7 +394,7 @@ final class WidgetTheme {
           PointerYAndBoardTileState.field_m = ReportTextField.field_A;
           MissileLaunchTileReveal.field_f = DirectionalCreatureSpriteReveal.field_j;
           DirectionalCreatureSpriteReveal.field_j = false;
-          lf.field_c = BevelOperator.field_l;
+          FoodListSelectionState.field_c = BevelOperator.field_l;
           if (param0 <= 103) {
             WidgetTheme.drawConnectorBrackets(94, -48, 114, -68, -92, -64, 34, 23);
           }

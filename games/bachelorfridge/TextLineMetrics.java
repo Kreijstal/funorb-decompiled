@@ -76,10 +76,10 @@ final class TextLineMetrics {
             }
             var1_ref = (uha) (NumericDateInputWidget.field_M.nextForward(0));
           }
-          var1Lifetime1 = (LobbyPlayerEntry) (bia.field_g.beginForward((byte) 90));
+          var1Lifetime1 = (LobbyPlayerEntry) (LobbyListAndActionState.field_g.beginForward((byte) 90));
           while (var1Lifetime1 != null) {
             if (var1Lifetime1.field_Mb <= 0) {
-              var1Lifetime1 = (LobbyPlayerEntry) (bia.field_g.nextForward(0));
+              var1Lifetime1 = (LobbyPlayerEntry) (LobbyListAndActionState.field_g.nextForward(0));
               continue;
             }
             var1Lifetime1.field_Mb = var1Lifetime1.field_Mb - 1;
@@ -89,7 +89,7 @@ final class TextLineMetrics {
                 var1Lifetime1.unlink(false);
               }
             }
-            var1Lifetime1 = (LobbyPlayerEntry) (bia.field_g.nextForward(0));
+            var1Lifetime1 = (LobbyPlayerEntry) (LobbyListAndActionState.field_g.nextForward(0));
           }
           var2 = -100 % ((param0 + 66) / 37);
           return;

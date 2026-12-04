@@ -527,16 +527,16 @@ final class WidgetRenderStyle {
 
     final static void sendPendingClientRecords(int param0, int param1) {
         int var3 = 0;
-        gea var4 = null;
+        QuickChatLobbyMessages var4 = null;
         rg var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = BachelorFridge.field_y;
         try {
-          var4 = (gea) (WidgetStyle.field_t.beginForward((byte) 90));
+          var4 = (QuickChatLobbyMessages) (WidgetStyle.field_t.beginForward((byte) 90));
           while (var4 != null) {
             JaggrabDownloader.a(var4, 5, param0);
-            var4 = (gea) (WidgetStyle.field_t.nextForward(0));
+            var4 = (QuickChatLobbyMessages) (WidgetStyle.field_t.nextForward(0));
           }
           if (param1 != -16482) {
             return;

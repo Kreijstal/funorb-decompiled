@@ -19,7 +19,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMusicPatchSharedAssets(int param0) {
         if (param0 <= 116) {
           MusicPatch.c((byte) 21);
         }
@@ -630,7 +630,7 @@ final class MusicPatch extends IntrusiveNode {
     final void releaseSampleIds(boolean param0) {
         this.field_k = null;
         if (param0) {
-          MusicPatch.a(-113);
+          MusicPatch.clearMusicPatchSharedAssets(-113);
         }
     }
 

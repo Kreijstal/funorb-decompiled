@@ -55,7 +55,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           var2_int = this.field_e.getDay((byte) 112);
           var3 = this.field_e.getMonthIndex((byte) 99);
           var4 = this.field_e.getYear(-1);
-          var5 = kja.getCurrentCalendarYear(27168);
+          var5 = InterfaceSpriteBounds.getCurrentCalendarYear(27168);
           if (1890 <= var4 &&
             -3 + var5 >= var4) {
             if (MidiPcmStream.a(var4, var3, (byte) 85, var2_int)) {
@@ -111,7 +111,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           if (param0 != 35) {
             field_g = (String) null;
           }
-          var5 = kja.getCurrentCalendarYear(27168);
+          var5 = InterfaceSpriteBounds.getCurrentCalendarYear(27168);
           if (var4 < 1890) {
             stackIn_5_0 = FoodShopPanel.field_f;
             return stackIn_5_0;

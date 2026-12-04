@@ -33,7 +33,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (fieldTemp$0 != this.field_W) {
             this.field_S.field_F = -((this.field_Z << 8) / this.field_W) + 256;
           } else {
-            this.field_Y = cp.field_b;
+            this.field_Y = BattleStatisticsColumnLabels.field_b;
             this.resizeDialog(this.field_db, 26012, this.field_T.height + 12 + this.field_bb, 12 + this.field_T.width);
             this.field_S.field_F = 0;
             this.field_Z = 0;
@@ -193,7 +193,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           if (param1 != 33) {
             return;
           }
-          if (this.field_Y == cp.field_b) {
+          if (this.field_Y == BattleStatisticsColumnLabels.field_b) {
             this.resizeDialog(this.field_db, 26012, this.field_T.height + this.field_bb + 12, 12 + this.field_T.width);
             this.field_Z = 0;
             return;

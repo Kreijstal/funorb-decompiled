@@ -100,7 +100,7 @@ final class BoardChangeAnimation extends AnimationNode {
               scanLoop1: while (true) {
                 if (var12 >= var19.length) {
                   if (var11 == 0 &&
-                    ld.field_q != param4) {
+                    CreatureActionPanelState.field_q != param4) {
                     break scanLoop1;
                   }
                   for (var12 = 0; var19.length > var12; var12 += 2) {

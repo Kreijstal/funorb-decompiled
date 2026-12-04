@@ -27,7 +27,7 @@ final class FreezerAssetLoader extends pu {
         System.gc();
         LobbyOptionWidget.refreshFridgeSurfaceSprites((byte) -98);
         ArchiveRequest.field_r = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, param0 ^ 43, "basic", "freezer_side");
-        kja.field_e = FullHealEvent.loadFirstColorSpriteByName("ice_cube", param1, "basic", (byte) 113);
+        InterfaceSpriteBounds.field_e = FullHealEvent.loadFirstColorSpriteByName("ice_cube", param1, "basic", (byte) 113);
         GameMenuScreen.field_d = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "ice_tray_mid");
         IceTrayTopSpriteState.field_c = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "ice_tray_top");
         SpriteTileOperator.field_r = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "ice_tray_lower");
@@ -43,10 +43,10 @@ final class FreezerAssetLoader extends pu {
           nk.a((ArgbSprite) (PerlinNoiseOperator.field_y[var2_int])).drawDownscaledAreaAveraged(0, 0, 39, 39);
         }
         ProgressDialog.field_U.setAsRasterTarget((byte) -10);
-        kka.field_i = new Sprite[PerlinNoiseOperator.field_y.length];
-        for (var2_intLifetime1 = 0; kka.field_i.length > var2_intLifetime1; var2_intLifetime1++) {
-          kka.field_i[var2_intLifetime1] = new Sprite(39, 39);
-          kka.field_i[var2_intLifetime1].bindAsRenderTarget();
+        ClientSurfaceAndLobbyLabels.field_i = new Sprite[PerlinNoiseOperator.field_y.length];
+        for (var2_intLifetime1 = 0; ClientSurfaceAndLobbyLabels.field_i.length > var2_intLifetime1; var2_intLifetime1++) {
+          ClientSurfaceAndLobbyLabels.field_i[var2_intLifetime1] = new Sprite(39, 39);
+          ClientSurfaceAndLobbyLabels.field_i[var2_intLifetime1].bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 39, 39, 12688481);
           nk.a((ArgbSprite) (PerlinNoiseOperator.field_y[var2_intLifetime1])).drawDownscaledAreaAveraged(0, 0, 39, 39);
         }
@@ -83,7 +83,7 @@ final class FreezerAssetLoader extends pu {
         fw.createHorizontalThreeSliceFrame((byte) -122, us.field_b, wja.field_l, ZombiesAnimation.field_y);
         ZombiesEvent.field_q = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "shop_bg");
         BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "button_add_to_cart");
-        fba.field_a = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "icon_buy");
+        FridgeControlIconState.field_a = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "icon_buy");
         GreenTileParticleEffect.field_h = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "icon_buy_hover");
         AccountServiceResult.field_b = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_green", param1, -76, "basic");
         RichTextLayout.field_g = LoginIdentifierType.loadNineSliceTilesWithFullEdges("scroll_yellow", param1, -94, "basic");
@@ -106,7 +106,7 @@ final class FreezerAssetLoader extends pu {
         BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -125, "bucket_empty");
         MoveInfoPanel.field_a = FullHealEvent.loadFirstColorSpriteByName("bag_hover", param1, "basic", (byte) 88);
         ConsumeCreatureRemainsEffect.field_k = FullHealEvent.loadFirstColorSpriteByName("bag_bg", param1, "basic", (byte) -108);
-        kga.field_d = FullHealEvent.loadFirstColorSpriteByName("bag_full_hover", param1, "basic", (byte) -111);
+        GameOptionValueList.field_d = FullHealEvent.loadFirstColorSpriteByName("bag_full_hover", param1, "basic", (byte) -111);
         AppletPopupFrameState.field_l = pi.loadColorSpriteFramesByName(param1, param0 - 8801, "basic", "arena_entrance_anim");
         BattleEffectParticle.field_k = FullHealEvent.loadFirstColorSpriteByName("arena_sign_off", param1, "basic", (byte) -100);
         EncodedUsernameCredentials.field_e = FullHealEvent.loadFirstColorSpriteByName("arena_sign_on", param1, "basic", (byte) 116);

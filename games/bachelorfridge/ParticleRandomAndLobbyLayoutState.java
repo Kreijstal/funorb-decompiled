@@ -54,7 +54,7 @@ final class ParticleRandomAndLobbyLayoutState {
         String var5Lifetime1;
         String var5Lifetime2;
         if (TileSpriteParticleAnimation.field_k == 9) {
-          if (!eu.canOpenQuickChatOptions(MissileLaunchTileReveal.field_l, (byte) -126, ArchiveProceduralTextureProvider.field_g, cp.field_d, MartyrDefeatAnimation.field_p)) {
+          if (!PasswordConfirmationAndNameIndex.canOpenQuickChatOptions(MissileLaunchTileReveal.field_l, (byte) -126, ArchiveProceduralTextureProvider.field_g, BattleStatisticsColumnLabels.field_d, MartyrDefeatAnimation.field_p)) {
             if (TileSpriteParticleAnimation.field_k == 10) {
               if (var3 == 0) {
                 HomingMissileEvent.resetChatComposer(116);
@@ -101,13 +101,13 @@ final class ParticleRandomAndLobbyLayoutState {
             }
             return false;
           }
-          if (cp.field_d != 2) {
+          if (BattleStatisticsColumnLabels.field_d != 2) {
             if (var3 == 0) {
-              return NoEffectSpecialEvent.a(MartyrDefeatAnimation.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, MissileLaunchTileReveal.field_l);
+              return NoEffectSpecialEvent.a(MartyrDefeatAnimation.field_p, ArchiveProceduralTextureProvider.field_g, BattleStatisticsColumnLabels.field_d, false, MissileLaunchTileReveal.field_l);
             }
             return false;
           }
-          return NoEffectSpecialEvent.a(MartyrDefeatAnimation.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, MissileLaunchTileReveal.field_l);
+          return NoEffectSpecialEvent.a(MartyrDefeatAnimation.field_p, ArchiveProceduralTextureProvider.field_g, BattleStatisticsColumnLabels.field_d, false, MissileLaunchTileReveal.field_l);
         }
         if (TileSpriteParticleAnimation.field_k == 10) {
           if (var3 != 0) {

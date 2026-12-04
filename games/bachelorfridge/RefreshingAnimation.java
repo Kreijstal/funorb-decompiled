@@ -22,7 +22,7 @@ final class RefreshingAnimation extends EventAnimation {
     final static void a(ResourceArchive param0, boolean param1, boolean param2, ResourceArchive param3) {
         try {
           if (!param1) {
-            RefreshingAnimation.d(126);
+            RefreshingAnimation.clearRefreshingAnimationSharedReference(126);
           }
           ChangeCreatureStatOrHealthEffect.a(TileDamageParticleCloud.field_i, CreaturePartTransform.field_f, MoveEventAnimation.field_y, BattleEffectParticle.field_g, AlphaWidgetContainer.field_H, AchievementsMenu.field_n, qs.field_m, oe.field_c, DefeatedCreatureEntry.field_k, -30803, ByteStorage.field_c, param2);
           ClientException.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "chatfilter", param3, -112);
@@ -77,14 +77,14 @@ final class RefreshingAnimation extends EventAnimation {
             var4.apply(var2, this.screen.field_h, 12);
             var5 = var4.target.resolveCreatureView(-27449, this.screen);
             var5.playAnimation(-1, 6);
-            var5.queueFloatingCreatureText(24831, 44, kw.field_g);
+            var5.queueFloatingCreatureText(24831, 44, LobbyChatHistoryState.field_g);
             var4 = (DamageEffect) (this.field_w.effects.nextForward(0));
           }
           return;
         }
     }
 
-    public static void d(int param0) {
+    public static void clearRefreshingAnimationSharedReference(int param0) {
         if (param0 != -1) {
           ResourceArchive var2 = (ResourceArchive) null;
           RefreshingAnimation.a((ResourceArchive) null, true, true, (ResourceArchive) null);

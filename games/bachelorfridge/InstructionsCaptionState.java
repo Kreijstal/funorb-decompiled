@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ll extends pu {
+final class InstructionsCaptionState extends pu {
     static String field_l;
 
     final static void a(int param0, int param1, int param2, int param3, int param4, Sprite[] param5, int param6, int param7, BitmapFont param8, int param9, int param10, Sprite[] param11, int param12, Sprite[] param13, BitmapFont param14, int param15, int param16, int param17, int param18, int param19, int param20) {
@@ -23,7 +23,7 @@ final class ll extends pu {
           DreamsSpecial.a(new InterfaceFrameSprites(param5), param14, param7, new InterfaceFrameSprites(param13), param9, param16, param6, param15, true, param2, param1, param8, new InterfaceFrameSprites(param11), param18, param12, param10, param20, param3, param4, param19, param0);
           if (param17 != 256) {
             var22 = (BitmapFont) null;
-            ll.a(-16, -38, -63, 72, 88, (Sprite[]) null, -28, -64, (BitmapFont) null, 105, -128, (Sprite[]) null, 110, (Sprite[]) null, (BitmapFont) null, -76, 31, -87, 88, -62, 81);
+            InstructionsCaptionState.a(-16, -38, -63, 72, 88, (Sprite[]) null, -28, -64, (BitmapFont) null, 105, -128, (Sprite[]) null, 110, (Sprite[]) null, (BitmapFont) null, -76, 31, -87, 88, -62, 81);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -126,7 +126,7 @@ final class ll extends pu {
           var29 = var34;
           var4 = var29;
           if (param1 != -8659) {
-            ll.d((byte) 123);
+            InstructionsCaptionState.clearInstructionsCaption((byte) 123);
           }
           var32 = new int[256];
           var27 = var32;
@@ -213,11 +213,11 @@ final class ll extends pu {
         }
     }
 
-    public static void d(byte param0) {
+    public static void clearInstructionsCaption(byte param0) {
         field_l = null;
         if (param0 != 63) {
           BitmapFont var2 = (BitmapFont) null;
-          ll.a(52, 15, 22, -43, 103, (Sprite[]) null, -109, 112, (BitmapFont) null, 123, 80, (Sprite[]) null, 125, (Sprite[]) null, (BitmapFont) null, 89, -55, 32, -96, 61, 68);
+          InstructionsCaptionState.a(52, 15, 22, -43, 103, (Sprite[]) null, -109, 112, (BitmapFont) null, 123, 80, (Sprite[]) null, 125, (Sprite[]) null, (BitmapFont) null, 89, -55, 32, -96, 61, 68);
         }
     }
 

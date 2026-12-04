@@ -18,7 +18,7 @@ final class GreenCreatureParticleBurst extends CreatureOverlayEffect {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
-        lh var8 = null;
+        DirectionalBattleParticle var8 = null;
         int var9 = BachelorFridge.field_y;
         int fieldTemp$0 = this.field_g - 2;
         this.field_g = this.field_g - 2;
@@ -33,7 +33,7 @@ final class GreenCreatureParticleBurst extends CreatureOverlayEffect {
             var5 = -(int)((double)((64 + DiveBomberAnimation.nextIntBelowBound(50, this.field_f, -2147483648) - 25) * (16384 / (var2 / 16))) * Math.sin((double)var4));
             var6 = -(int)((double)(6144 / (var2 / 16) * (-25 + DiveBomberAnimation.nextIntBelowBound(50, this.field_f, -2147483648) + 64)) * Math.cos((double)var4));
             var7 = (int)(Math.sin((double)var2 * 300.0) * 100.0);
-            var8 = new lh(var5, var7, var6);
+            var8 = new DirectionalBattleParticle(var5, var7, var6);
             DiveBomberAnimation.nextIntBelowBound(10, this.field_f, -2147483648);
             var8.field_p = -DiveBomberAnimation.nextIntBelowBound(5000, this.field_f, -2147483648);
             var8.field_k = -DiveBomberAnimation.nextIntBelowBound(5000, this.field_f, -2147483648);
@@ -45,7 +45,7 @@ final class GreenCreatureParticleBurst extends CreatureOverlayEffect {
             this.field_j.addLast(var8, true);
           }
         }
-        cla.launchActiveParticles((byte) 11, this.field_j, this.field_g, this.field_f);
+        ParticleLaunchAndGameOptions.launchActiveParticles((byte) 11, this.field_j, this.field_g, this.field_f);
         if (param0 > 0) {
           return true;
         }
@@ -53,7 +53,7 @@ final class GreenCreatureParticleBurst extends CreatureOverlayEffect {
     }
 
     final static void a(int param0, int param1, boolean param2) {
-        ld.field_n = param1;
+        CreatureActionPanelState.field_n = param1;
         if (param2) {
           GreenCreatureParticleBurst.releaseStatics(true);
         }

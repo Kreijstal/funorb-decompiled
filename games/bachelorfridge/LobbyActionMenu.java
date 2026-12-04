@@ -165,8 +165,8 @@ final class LobbyActionMenu extends UiComponent {
         int var17_intLifetime4;
         var21 = BachelorFridge.field_y;
         try {
-          kka.field_k = param8;
-          cla.field_a = param6;
+          ClientSurfaceAndLobbyLabels.field_k = param8;
+          ParticleLaunchAndGameOptions.field_a = param6;
           ArchiveLoadingProgress.field_c = param13;
           IndentedTextBuilder.field_e = param0;
           CartoonExplosionAnimation.field_g = param5;
@@ -178,7 +178,7 @@ final class LobbyActionMenu extends UiComponent {
             return;
           }
           uha.field_Xb = param12;
-          co.field_a = param14;
+          LobbyOptionAndEffectSprites.field_a = param14;
           ChatComposerState.field_c = param7;
           DirectionalCreatureParticleSweep.field_r = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "gameprivacy", param2, -89);
           AxisScrollbar.field_Db = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "ratedgame", param2, -81);
@@ -206,7 +206,7 @@ final class LobbyActionMenu extends UiComponent {
           var24.field_N = 1;
           ArenaBasicsTutorialLesson.field_m = new UiComponent(0L, qs.field_m);
           ArenaBasicsTutorialLesson.field_m.field_N = 1;
-          mc.field_g = new UiComponent(0L, iw.field_a, pja.field_f.toUpperCase());
+          mc.field_g = new UiComponent(0L, LobbyEntryStyleAndIconState.field_a, pja.field_f.toUpperCase());
           BoardTile.field_f = new UiComponent(0L, p.field_o, IceTrayTopSpriteState.field_b.toUpperCase());
           nea.field_yb = new UiComponent(0L, SlowAllAnimation.field_v);
           MartyrDefeatAnimation.field_m = new UiComponent(0L, iia.field_m, MoveDefinition.field_e);
@@ -272,7 +272,7 @@ final class LobbyActionMenu extends UiComponent {
             ByteStorage.field_f.addChildComponent(-1, DirectionalCreatureParticleSweep.field_q);
           }
           ByteStorage.field_f.addChildComponent(-1, SnowEvent.field_q);
-          IndexedGameOptionWidget.field_wb = new UiComponent(0L, iw.field_a, ArmPetAttackEffect.field_i.toUpperCase());
+          IndexedGameOptionWidget.field_wb = new UiComponent(0L, LobbyEntryStyleAndIconState.field_a, ArmPetAttackEffect.field_i.toUpperCase());
           GzipDecompressor.field_a = new UiComponent(0L, p.field_o);
           ArchiveNetworkClient.field_i = new UiComponent(0L, SlowAllAnimation.field_v);
           CreaturePoseEffect.field_j = new UiComponent(0L, rda.field_a, IterableDualLinkDeque.field_c.toUpperCase());
@@ -304,7 +304,7 @@ final class LobbyActionMenu extends UiComponent {
             }
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param3; var17_intLifetime3++) {
-            LinkWidgetRenderer.field_b[4 + var17_intLifetime3] = new UiComponent(0L, AchievementsMenu.field_n, kka.field_k[var17_intLifetime3]);
+            LinkWidgetRenderer.field_b[4 + var17_intLifetime3] = new UiComponent(0L, AchievementsMenu.field_n, ClientSurfaceAndLobbyLabels.field_k[var17_intLifetime3]);
             array$2 = new LobbyOptionWidget[1 + MissileLaunchTileReveal.bitwiseAnd(255, (int) CartoonExplosionAnimation.field_g[var17_intLifetime3])];
             PointerYAndBoardTileState.field_n[var17_intLifetime3 + 4] = array$2;
             PointerYAndBoardTileState.field_n[4 + var17_intLifetime3][0] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
@@ -318,13 +318,13 @@ final class LobbyActionMenu extends UiComponent {
                   var19_ref = IndentedTextBuilder.field_e[var17_intLifetime3][var18];
                 }
               }
-              if (null == co.field_a) {
+              if (null == LobbyOptionAndEffectSprites.field_a) {
                 var20 = null;
               } else {
-                if (co.field_a[var17_intLifetime3] == null) {
+                if (LobbyOptionAndEffectSprites.field_a[var17_intLifetime3] == null) {
                   var20 = null;
                 } else {
-                  var20 = co.field_a[var17_intLifetime3][var18];
+                  var20 = LobbyOptionAndEffectSprites.field_a[var17_intLifetime3][var18];
                 }
               }
               PointerYAndBoardTileState.field_n[var17_intLifetime3 + 4][var18 + 1] = new LobbyOptionWidget(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) (var19_ref), (String) (var20));
@@ -521,7 +521,7 @@ final class LobbyActionMenu extends UiComponent {
         if (param1 < 67) {
           this.field_Db = (Sprite[]) null;
         }
-        if (lf.field_c != 0) {
+        if (FoodListSelectionState.field_c != 0) {
           return -1;
         }
         return this.field_Ab;

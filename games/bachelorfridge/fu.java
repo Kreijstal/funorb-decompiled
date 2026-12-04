@@ -29,7 +29,7 @@ final class fu extends AnimationNode {
         int var2 = BachelorFridge.field_y;
         try {
           for (var1_int = 0; var1_int < qs.field_n; var1_int++) {
-            kw.field_k[var1_int] = null;
+            LobbyChatHistoryState.field_k[var1_int] = null;
           }
           if (param0 != 13042) {
             ResourceArchive var3 = (ResourceArchive) null;
@@ -129,10 +129,10 @@ final class fu extends AnimationNode {
           qs.field_l[10] = dupTemp$9;
           wo.field_k[10] = SocketArchiveNetworkClient.a(tw.field_c, false);
           dupTemp$10 = FridgeCreature.loadCreaturePartSprites(param0, 4, "right_foot");
-          bia.field_h = dupTemp$10;
+          LobbyListAndActionState.field_h = dupTemp$10;
           qs.field_l[6] = dupTemp$10;
           TeleportSpecial.a(0, qs.field_l[6]);
-          wo.field_k[6] = SocketArchiveNetworkClient.a(bia.field_h, param1);
+          wo.field_k[6] = SocketArchiveNetworkClient.a(LobbyListAndActionState.field_h, param1);
           dupTemp$11 = fw.buildFoodIconPaletteVariant(8, (byte) -74);
           RisingStatusIconEffect.field_g = dupTemp$11;
           qs.field_l[11] = dupTemp$11;

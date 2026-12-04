@@ -98,10 +98,10 @@ final class IncomingAnimation extends EventAnimation {
           this.field_x.attachTileEffect(0);
           this.field_y = new ActorAnimation(this.screen, this.field_E.field_s, this.field_E.field_r);
           this.addChild(27799, this.field_y);
-          this.field_w = bia.field_i;
+          this.field_w = LobbyListAndActionState.field_i;
           return false;
         }
-        if (bia.field_i == this.field_w) {
+        if (LobbyListAndActionState.field_i == this.field_w) {
           this.field_y = new ActorAnimation(this.screen, this.field_B, this.field_C);
           this.field_y.field_p = false;
           this.addChild(27799, this.field_y);
@@ -223,7 +223,7 @@ final class IncomingAnimation extends EventAnimation {
         if (param0 > -10) {
           this.field_C = 66;
         }
-        if (bia.field_i == this.field_w) {
+        if (LobbyListAndActionState.field_i == this.field_w) {
           var5 = this.screen.field_s.getTileScreenPosition(this.field_C, (byte) -117, this.field_B);
           this.field_D.drawVerticalFlip(var5.field_c, var5.field_a);
         } else {

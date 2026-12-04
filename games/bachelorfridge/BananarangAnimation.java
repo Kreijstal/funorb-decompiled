@@ -40,7 +40,7 @@ final class BananarangAnimation extends EventAnimation {
         ArenaCombatTutorialLesson.field_l = null;
         PerlinNoiseOperator.field_y = null;
         WidgetStyle.field_w = null;
-        kja.field_e = null;
+        InterfaceSpriteBounds.field_e = null;
         SpriteTileOperator.field_r = null;
         IceTrayTopSpriteState.field_c = null;
         ZombiesEvent.field_q = null;
@@ -60,7 +60,7 @@ final class BananarangAnimation extends EventAnimation {
           BattleState.field_I = null;
           CreatureFeedingTutorialLesson.field_l = null;
           a.field_o = null;
-          fba.field_a = null;
+          FridgeControlIconState.field_a = null;
           RichTextLayout.field_g = null;
           ZombiesAnimation.field_y = null;
           AlphaWidgetContainer.field_D = null;
@@ -93,7 +93,7 @@ final class BananarangAnimation extends EventAnimation {
         BattleState.field_I = null;
         CreatureFeedingTutorialLesson.field_l = null;
         a.field_o = null;
-        fba.field_a = null;
+        FridgeControlIconState.field_a = null;
         RichTextLayout.field_g = null;
         ZombiesAnimation.field_y = null;
         AlphaWidgetContainer.field_D = null;

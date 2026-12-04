@@ -8,7 +8,7 @@ final class HailSpecial extends SpecialOrder {
     static String field_p;
     static String[] field_r;
 
-    public static void c(byte param0) {
+    public static void clearHailSpecialSharedAssets(byte param0) {
         field_q = null;
         field_p = null;
         field_t = null;
@@ -91,7 +91,7 @@ final class HailSpecial extends SpecialOrder {
 
     final static void a(int[] param0, int param1, int param2) {
         try {
-          NumericDateInputWidget.field_P[param1] = new kga(param1, param0);
+          NumericDateInputWidget.field_P[param1] = new GameOptionValueList(param1, param0);
           if (param2 != 0) {
             int[] var4 = (int[]) null;
             HailSpecial.a((int[]) null, 60, -103);

@@ -14,7 +14,7 @@ final class ArchiveClientPollState {
     }
 
     final static int pollArchiveConnection(byte param0) {
-        ga.field_c.pollArchiveSources((byte) 102);
+        ArchiveDiskCacheWorkerState.field_c.pollArchiveSources((byte) 102);
         if (!HomingMissileAnimation.field_G.pollNetwork((byte) 69)) {
           return MouseWheelInput.a(param0 ^ 72);
         }

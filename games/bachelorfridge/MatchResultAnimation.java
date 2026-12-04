@@ -34,14 +34,14 @@ final class MatchResultAnimation extends AnimationNode {
           }
           return 80;
         }
-        if (null != lh.field_s) {
-          if (!lh.field_s.ensureIndexLoaded(0)) {
+        if (null != DirectionalBattleParticle.field_s) {
+          if (!DirectionalBattleParticle.field_s.ensureIndexLoaded(0)) {
             return 14;
           }
-          if (!lh.field_s.hasGroupName("", false)) {
+          if (!DirectionalBattleParticle.field_s.hasGroupName("", false)) {
             return 29;
           }
-          if (!lh.field_s.tryLoadGroupByName("", 20637)) {
+          if (!DirectionalBattleParticle.field_s.tryLoadGroupByName("", 20637)) {
             return 29;
           }
         }

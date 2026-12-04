@@ -80,7 +80,7 @@ final class TextLinkRegion extends IntrusiveNode {
             LobbyTabPanel.field_b = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 72, "headline");
             ColoredTilePulseEffect.field_j = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, -71, "blurbpane");
             HomingMissileAnimation.field_E = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 126, "button");
-            ai.field_a = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 87, "signup_text");
+            BattleSoundAndArtworkState.field_a = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 87, "signup_text");
             DisableAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 106, "menu_text");
             BacteriumHorizontalSlideAnimation.field_o = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, -115, "button_frame");
             PizzaArenaTheme.field_h = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 113, "arrow");
@@ -114,7 +114,7 @@ final class TextLinkRegion extends IntrusiveNode {
               sb.a(0, 3, ActorAnimation.field_m[var7], ActorAnimation.field_m[var7].field_p, 0, ActorAnimation.field_m[var7].field_q, 1, 88);
             }
             MeshObject.field_b = null;
-            BananarangAnimation.field_y = ai.field_a.copy();
+            BananarangAnimation.field_y = BattleSoundAndArtworkState.field_a.copy();
             BananarangAnimation.field_y.bindAsRenderTarget();
             AirstrikeSpecial.a(SoftwareRasterizer.field_i, SoftwareRasterizer.field_c * 2 / 3, 16711680, 64, 0, 0);
             SoftwareRasterizer.setTarget(var27, var2, var3);
@@ -211,24 +211,24 @@ final class TextLinkRegion extends IntrusiveNode {
             SoftwareRasterizer.setTarget(var29, var2Lifetime2, var3Lifetime2);
             SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
           }
-          if (kka.field_h != null &&
+          if (ClientSurfaceAndLobbyLabels.field_h != null &&
             MidiNoteMask.field_f != null) {
             var30 = SoftwareRasterizer.field_e;
             var2Lifetime3 = SoftwareRasterizer.field_i;
             var3Lifetime3 = SoftwareRasterizer.field_c;
             SoftwareRasterizer.saveClip(RasterClipScratch.field_b);
             var4 = 6 + MidiNoteMask.field_f.maxLineWidth(MembershipBenefitsCaptionState.field_c, 640);
-            var5Lifetime1 = 20 + kka.field_h.field_n + var4;
+            var5Lifetime1 = 20 + ClientSurfaceAndLobbyLabels.field_h.field_n + var4;
             var6Lifetime2 = 427 - var5Lifetime1 / 2;
-            var7Lifetime2 = 20 + kka.field_h.field_n + var6Lifetime2;
+            var7Lifetime2 = 20 + ClientSurfaceAndLobbyLabels.field_h.field_n + var6Lifetime2;
             BagpipeAnimation.field_x.bindAsRenderTarget();
             MidiNoteMask.field_f.drawText(MembershipBenefitsCaptionState.field_c, -BagpipeAnimation.field_x.field_t + var7Lifetime2, MidiNoteMask.field_f.field_B + (MidiNoteMask.field_f.field_u - BagpipeAnimation.field_x.field_u) + 155, 16777215, -1);
             sb.a(-4 - BagpipeAnimation.field_x.field_t + var7Lifetime2, 3, BagpipeAnimation.field_x, 50, -BagpipeAnimation.field_x.field_u + 155, var4, 1, 117);
-            var8Lifetime1 = -((-MidiNoteMask.field_f.field_B + (-MidiNoteMask.field_f.field_u - 3 + kka.field_h.field_o)) / 2) + 155 - BagpipeAnimation.field_x.field_u;
-            kka.field_h.draw(-BagpipeAnimation.field_x.field_t + var6Lifetime2, var8Lifetime1);
+            var8Lifetime1 = -((-MidiNoteMask.field_f.field_B + (-MidiNoteMask.field_f.field_u - 3 + ClientSurfaceAndLobbyLabels.field_h.field_o)) / 2) + 155 - BagpipeAnimation.field_x.field_u;
+            ClientSurfaceAndLobbyLabels.field_h.draw(-BagpipeAnimation.field_x.field_t + var6Lifetime2, var8Lifetime1);
             SoftwareRasterizer.setTarget(var30, var2Lifetime3, var3Lifetime3);
             SoftwareRasterizer.restoreClip(RasterClipScratch.field_b);
-            kka.field_h = null;
+            ClientSurfaceAndLobbyLabels.field_h = null;
           }
           SoftwareRasterizer.saveClip(RasterClipScratch.field_b);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ShoppingBagTutorialLesson.field_q, BuffVendorSpecial.field_q);
@@ -249,7 +249,7 @@ final class TextLinkRegion extends IntrusiveNode {
           if (HomingMissileAnimation.field_E != null &&
             null != BacteriumHorizontalSlideAnimation.field_o) {
             HomingMissileAnimation.field_E.draw(231, 390);
-            var1 = ai.field_a;
+            var1 = BattleSoundAndArtworkState.field_a;
             if (ClearPendingPetAttackEffect.field_i.field_g == 0) {
               var1 = BananarangAnimation.field_y;
             }
@@ -261,7 +261,7 @@ final class TextLinkRegion extends IntrusiveNode {
             } else {
               stackIn_51_2 = 3;
             }
-            var2Lifetime4 = (stackIn_50_0 * iw.lookupWrappedSine(stackIn_50_1 << stackIn_51_2, 2047) >> 16) + 40;
+            var2Lifetime4 = (stackIn_50_0 * LobbyEntryStyleAndIconState.lookupWrappedSine(stackIn_50_1 << stackIn_51_2, 2047) >> 16) + 40;
             if (0 < var2Lifetime4) {
               HomingMissileAnimation.field_E.drawAdditive(230, 389, var2Lifetime4);
               HomingMissileAnimation.field_E.drawAdditive(232, 389, var2Lifetime4);
@@ -297,7 +297,7 @@ final class TextLinkRegion extends IntrusiveNode {
             vs.field_b.draw(586, var1_int);
             if (PointerYAndBoardTileState.field_m > var1_int &&
               PointerYAndBoardTileState.field_m < var1_int + PizzaArenaTheme.field_h.field_p) {
-              var2Lifetime5 = (iw.lookupWrappedSine(InvincibleEvent.field_s << 4, 2047) * 40 >> 16) + 40;
+              var2Lifetime5 = (LobbyEntryStyleAndIconState.lookupWrappedSine(InvincibleEvent.field_s << 4, 2047) * 40 >> 16) + 40;
               if (var2Lifetime5 > 0) {
                 if (-PizzaArenaTheme.field_h.field_q + 269 < CreatureProfileDialog.field_p &&
                   CreatureProfileDialog.field_p < 269) {

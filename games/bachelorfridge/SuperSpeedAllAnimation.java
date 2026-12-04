@@ -32,7 +32,7 @@ final class SuperSpeedAllAnimation extends EventAnimation {
           var4 = var3.target.resolveCreatureView(-27449, this.screen);
           this.addChild(27799, new ActorAnimation(this.screen, var4));
           this.addChild(27799, new TimedCreaturePoseAnimation(var4, 7));
-          this.addChild(27799, new CreatureStatusCallout(var4, kna.field_g[17], 24831));
+          this.addChild(27799, new CreatureStatusCallout(var4, CreatureStatusEffectEntry.field_g[17], 24831));
           var3 = (DamageEffect) (this.field_v.effects.nextForward(0));
         }
         if (param0 == 24831) {

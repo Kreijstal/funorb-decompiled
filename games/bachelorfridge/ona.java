@@ -3,7 +3,7 @@
  */
 final class ona extends UiComponent {
     static String field_vb;
-    kna field_zb;
+    CreatureStatusEffectEntry field_zb;
     static Sprite field_yb;
     int field_wb;
     static String field_xb;
@@ -120,7 +120,7 @@ final class ona extends UiComponent {
         }
     }
 
-    ona(int param0, Sprite param1, kna param2) {
+    ona(int param0, Sprite param1, CreatureStatusEffectEntry param2) {
         try {
           this.field_p = 39;
           this.field_v = param1;

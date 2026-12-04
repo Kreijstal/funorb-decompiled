@@ -110,7 +110,7 @@ final class DelayedGamePacket extends IntrusiveNode {
             TBomberAnimation.d(-122);
             if (OhNoEvent.field_s == 8 &&
               !CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
-              lg.a(true, 0, false);
+              FramedMessageDialog.a(true, 0, false);
               return;
             }
           }

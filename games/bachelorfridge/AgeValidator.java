@@ -138,7 +138,7 @@ final class AgeValidator extends TextFieldValidator {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearAgeValidatorSharedText(int param0) {
         if (param0 >= 0) {
           String var2 = (String) null;
           AgeValidator.measureOverlayText(true, true, (String) null);

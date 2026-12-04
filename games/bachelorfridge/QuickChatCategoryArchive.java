@@ -90,7 +90,7 @@ final class QuickChatCategoryArchive {
         int stackIn_27_0 = 0;
         int stackIn_30_0 = 0;
         int stackIn_33_0 = 0;
-        ai stackIn_41_0 = null;
+        BattleSoundAndArtworkState stackIn_41_0 = null;
         int stackIn_46_0 = 0;
         int stackIn_50_0 = 0;
         RuntimeException stackIn_55_0 = null;
@@ -107,7 +107,7 @@ final class QuickChatCategoryArchive {
         int var18 = 0;
         int var19 = 0;
         int var20 = 0;
-        ai var21 = null;
+        BattleSoundAndArtworkState var21 = null;
         int var22 = 0;
         int var23 = 0;
         int var24 = 0;
@@ -212,12 +212,12 @@ final class QuickChatCategoryArchive {
               stackIn_33_0 = -1;
             }
             var20 = stackIn_33_0;
-            if (null != ld.field_o &&
+            if (null != CreatureActionPanelState.field_o &&
               param4.field_w != null &&
               var14Lifetime1 < param4.field_w.length &&
               param4.field_w[var14Lifetime1] != -1 &&
-              param4.field_w[var14Lifetime1] < ld.field_o.length) {
-              stackIn_41_0 = ld.field_o[param4.field_w[var14Lifetime1]];
+              param4.field_w[var14Lifetime1] < CreatureActionPanelState.field_o.length) {
+              stackIn_41_0 = CreatureActionPanelState.field_o[param4.field_w[var14Lifetime1]];
             } else {
               stackIn_41_0 = null;
             }
@@ -297,7 +297,7 @@ final class QuickChatCategoryArchive {
           DreamsAnimation.field_x = param3;
           HomingMissileAnimation.field_G = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           StrongWeightedCacheEntry.field_q = new DiskCacheWorker(param5);
-          ga.field_c = new ArchiveSourceManager(HomingMissileAnimation.field_G, StrongWeightedCacheEntry.field_q);
+          ArchiveDiskCacheWorkerState.field_c = new ArchiveSourceManager(HomingMissileAnimation.field_G, StrongWeightedCacheEntry.field_q);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "cc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

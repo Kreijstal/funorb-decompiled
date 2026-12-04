@@ -53,9 +53,9 @@ final class CreaturePartAnimationReference {
             if (null == TextureRectangle.field_g) {
               return;
             }
-            lv.field_m[0] = param0;
+            BoardTileChangeSequence.field_m[0] = param0;
             try {
-              this.field_b = TextureRectangle.field_g.newInstance(lv.field_m);
+              this.field_b = TextureRectangle.field_g.newInstance(BoardTileChangeSequence.field_m);
               return;
             } catch (java.lang.IllegalAccessException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

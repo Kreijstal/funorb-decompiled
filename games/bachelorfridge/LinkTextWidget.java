@@ -857,7 +857,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("misc", (byte) 94);
                 if (var2 != null) {
-                  lh.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  DirectionalBattleParticle.field_t = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("options", (byte) 92);
                 if (null != var2) {
@@ -983,7 +983,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("on_cooldown", (byte) 80);
                 if (var2 != null) {
-                  gea.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  QuickChatLobbyMessages.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("cant_use", (byte) 71);
                 if (var2 != null) {
@@ -1039,7 +1039,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("game_drawn", (byte) 79);
                 if (null != var2) {
-                  kw.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyChatHistoryState.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("chat", (byte) 70);
                 if (var2 != null) {
@@ -1083,7 +1083,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("refreshed", (byte) 78);
                 if (null != var2) {
-                  kw.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyChatHistoryState.field_g = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("cleared", (byte) 110);
                 if (null != var2) {
@@ -1091,31 +1091,31 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,0", (byte) 84);
                 if (var2 != null) {
-                  cp.field_a[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BattleStatisticsColumnLabels.field_a[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,1", (byte) 72);
                 if (var2 != null) {
-                  cp.field_a[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BattleStatisticsColumnLabels.field_a[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,2", (byte) 125);
                 if (var2 != null) {
-                  cp.field_a[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BattleStatisticsColumnLabels.field_a[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,3", (byte) 104);
                 if (null != var2) {
-                  cp.field_a[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BattleStatisticsColumnLabels.field_a[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,4", (byte) 87);
                 if (null != var2) {
-                  cp.field_a[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BattleStatisticsColumnLabels.field_a[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,5", (byte) 117);
                 if (null != var2) {
-                  cp.field_a[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BattleStatisticsColumnLabels.field_a[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("postwin_columns,6", (byte) 101);
                 if (var2 != null) {
-                  cp.field_a[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BattleStatisticsColumnLabels.field_a[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("HP", (byte) 85);
                 if (null != var2) {
@@ -1235,7 +1235,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("must_be_rated", (byte) 95);
                 if (null != var2) {
-                  kw.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyChatHistoryState.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("FOOD_CATEGORIES,0", (byte) 80);
                 if (var2 != null) {
@@ -1283,223 +1283,223 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,0", (byte) 107);
                 if (var2 != null) {
-                  kna.field_g[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[0] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,1", (byte) 86);
                 if (null != var2) {
-                  kna.field_g[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,2", (byte) 115);
                 if (var2 != null) {
-                  kna.field_g[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[2] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,3", (byte) 72);
                 if (var2 != null) {
-                  kna.field_g[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[3] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,4", (byte) 78);
                 if (var2 != null) {
-                  kna.field_g[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,5", (byte) 77);
                 if (null != var2) {
-                  kna.field_g[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,6", (byte) 75);
                 if (var2 != null) {
-                  kna.field_g[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,7", (byte) 83);
                 if (var2 != null) {
-                  kna.field_g[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,8", (byte) 123);
                 if (null != var2) {
-                  kna.field_g[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,9", (byte) 97);
                 if (null != var2) {
-                  kna.field_g[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,10", (byte) 77);
                 if (var2 != null) {
-                  kna.field_g[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,11", (byte) 93);
                 if (var2 != null) {
-                  kna.field_g[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[11] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,12", (byte) 88);
                 if (var2 != null) {
-                  kna.field_g[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,13", (byte) 123);
                 if (var2 != null) {
-                  kna.field_g[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[13] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,14", (byte) 98);
                 if (var2 != null) {
-                  kna.field_g[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[14] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,15", (byte) 117);
                 if (null != var2) {
-                  kna.field_g[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[15] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,16", (byte) 105);
                 if (var2 != null) {
-                  kna.field_g[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[16] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,17", (byte) 102);
                 if (null != var2) {
-                  kna.field_g[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[17] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,18", (byte) 106);
                 if (var2 != null) {
-                  kna.field_g[18] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[18] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,19", (byte) 94);
                 if (var2 != null) {
-                  kna.field_g[19] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[19] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,20", (byte) 87);
                 if (var2 != null) {
-                  kna.field_g[20] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[20] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,21", (byte) 71);
                 if (null != var2) {
-                  kna.field_g[21] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[21] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,22", (byte) 72);
                 if (var2 != null) {
-                  kna.field_g[22] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[22] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,23", (byte) 116);
                 if (null != var2) {
-                  kna.field_g[23] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[23] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,24", (byte) 96);
                 if (null != var2) {
-                  kna.field_g[24] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[24] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,25", (byte) 75);
                 if (null != var2) {
-                  kna.field_g[25] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[25] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,26", (byte) 79);
                 if (null != var2) {
-                  kna.field_g[26] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[26] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,27", (byte) 95);
                 if (var2 != null) {
-                  kna.field_g[27] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[27] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,28", (byte) 120);
                 if (null != var2) {
-                  kna.field_g[28] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[28] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,29", (byte) 79);
                 if (var2 != null) {
-                  kna.field_g[29] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[29] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,30", (byte) 89);
                 if (var2 != null) {
-                  kna.field_g[30] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[30] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,31", (byte) 120);
                 if (var2 != null) {
-                  kna.field_g[31] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[31] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,32", (byte) 122);
                 if (null != var2) {
-                  kna.field_g[32] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[32] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,33", (byte) 80);
                 if (null != var2) {
-                  kna.field_g[33] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[33] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,34", (byte) 71);
                 if (null != var2) {
-                  kna.field_g[34] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[34] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,35", (byte) 110);
                 if (null != var2) {
-                  kna.field_g[35] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[35] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,36", (byte) 117);
                 if (null != var2) {
-                  kna.field_g[36] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[36] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,37", (byte) 109);
                 if (null != var2) {
-                  kna.field_g[37] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[37] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,38", (byte) 114);
                 if (var2 != null) {
-                  kna.field_g[38] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[38] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,39", (byte) 125);
                 if (null != var2) {
-                  kna.field_g[39] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[39] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,40", (byte) 74);
                 if (var2 != null) {
-                  kna.field_g[40] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[40] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,41", (byte) 107);
                 if (null != var2) {
-                  kna.field_g[41] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[41] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,42", (byte) 123);
                 if (var2 != null) {
-                  kna.field_g[42] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[42] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,43", (byte) 89);
                 if (var2 != null) {
-                  kna.field_g[43] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[43] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,44", (byte) 79);
                 if (null != var2) {
-                  kna.field_g[44] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[44] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,45", (byte) 92);
                 if (null != var2) {
-                  kna.field_g[45] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[45] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,46", (byte) 91);
                 if (var2 != null) {
-                  kna.field_g[46] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[46] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,47", (byte) 79);
                 if (var2 != null) {
-                  kna.field_g[47] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[47] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,48", (byte) 102);
                 if (var2 != null) {
-                  kna.field_g[48] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[48] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,49", (byte) 88);
                 if (var2 != null) {
-                  kna.field_g[49] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[49] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,50", (byte) 77);
                 if (var2 != null) {
-                  kna.field_g[50] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[50] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,51", (byte) 115);
                 if (null != var2) {
-                  kna.field_g[51] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[51] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,52", (byte) 87);
                 if (var2 != null) {
-                  kna.field_g[52] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[52] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,53", (byte) 103);
                 if (null != var2) {
-                  kna.field_g[53] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[53] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("STATUS_EFFECTS_TEXT,54", (byte) 95);
                 if (var2 != null) {
-                  kna.field_g[54] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureStatusEffectEntry.field_g[54] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("raised", (byte) 94);
                 if (null != var2) {
@@ -2212,7 +2212,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_HIT_OK", (byte) 112);
                 if (null != var2) {
-                  ld.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  CreatureActionPanelState.field_m = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_ATTACKS", (byte) 98);
                 if (var2 != null) {
@@ -2236,7 +2236,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_BLOCKS", (byte) 111);
                 if (null != var2) {
-                  gea.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  QuickChatLobbyMessages.field_l = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("TUT_WIN_HELP", (byte) 104);
                 if (var2 != null) {
@@ -2476,7 +2476,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("no_rewards", (byte) 85);
                 if (null != var2) {
-                  kha.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  PendingFoodItemCount.field_j = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("loading_phrase_failed", (byte) 96);
                 if (var2 != null) {
@@ -2833,7 +2833,7 @@ class LinkTextWidget extends InteractiveWidget {
         }
     }
 
-    public static void b(boolean param0) {
+    public static void clearLinkWidgetSharedAssets(boolean param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         try {

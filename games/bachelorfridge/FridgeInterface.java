@@ -70,7 +70,7 @@ final class FridgeInterface {
             ClientModeAndKeyboardState.field_m != 0 &&
             0 != OhNoEvent.field_s) {
             var2_int = 1;
-            lg.a(true, var2_int, false);
+            FramedMessageDialog.a(true, var2_int, false);
             return;
           }
           var2_intLifetime1 = 52 % ((param0 + 13) / 62);
@@ -216,7 +216,7 @@ final class FridgeInterface {
             }
           }
           if (this.field_j &&
-            lf.field_c == 1) {
+            FoodListSelectionState.field_c == 1) {
             var5 = this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, PointerYAndBoardTileState.field_m);
             var6 = var5;
             if (var6 != null) {
@@ -229,19 +229,19 @@ final class FridgeInterface {
             }
           }
           if (this.field_p &&
-            lf.field_c == 2) {
+            FoodListSelectionState.field_c == 2) {
             this.field_p = false;
             OneEvent.setHoveredFoodIconIndex(0, -123);
             this.field_o = 5;
             this.field_t = false;
           }
           if (this.field_h &&
-            lf.field_c == 2) {
+            FoodListSelectionState.field_c == 2) {
             this.field_h = false;
             OneEvent.setHoveredFoodIconIndex(0, -124);
           }
           if (this.field_j &&
-            lf.field_c == 2) {
+            FoodListSelectionState.field_c == 2) {
             this.field_j = false;
             OneEvent.setHoveredFoodIconIndex(0, -127);
           }
@@ -256,7 +256,7 @@ final class FridgeInterface {
               if (null == this.field_q &&
                 null != this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, PointerYAndBoardTileState.field_m)) {
                 stackIn_119_0 = this.field_p;
-                if (lf.field_c != 1) {
+                if (FoodListSelectionState.field_c != 1) {
                   stackIn_120_0 = stackIn_119_0;
                   stackIn_120_1 = false;
                 } else {
@@ -266,9 +266,9 @@ final class FridgeInterface {
                 }
                 if (!(stackIn_120_0 & !stackIn_120_1) ||
                   4 == nd.field_h &&
-                  2 == lf.field_c) {
+                  2 == FoodListSelectionState.field_c) {
                   this.field_t = false;
-                  lf.field_c = 0;
+                  FoodListSelectionState.field_c = 0;
                   this.field_c = true;
                   if ((this.field_d.field_c.findFridgeCreatureUnderPointer(CreatureProfileDialog.field_p, -4456, PointerYAndBoardTileState.field_m) != null)) {
                     this.field_i = true;
@@ -305,13 +305,13 @@ final class FridgeInterface {
               if ((decompiledFrameRemainder0) && (this.field_q == null &&
                 this.field_d.field_c.field_k.isPointerInShopColumn(-22263) &&
                 this.field_d.field_c.field_k.field_a == 1)) {
-                stackIn_142_0 = (1 == lf.field_c);
+                stackIn_142_0 = (1 == FoodListSelectionState.field_c);
                 if ((!stackIn_142_0 & this.field_p) &&
                   (decompiledFrameRemainder0 = (nd.field_h == 4))) {
-                  decompiledFrameRemainder0 = (2 == lf.field_c);
+                  decompiledFrameRemainder0 = (2 == FoodListSelectionState.field_c);
                 }
                 if (decompiledFrameRemainder0) {
-                  lf.field_c = 0;
+                  FoodListSelectionState.field_c = 0;
                   var2_intLifetime2 = this.field_d.field_c.field_k.findFreezerSlotUnderPointer(false);
                   if (var2_intLifetime2 != -1) {
                     this.field_l = var2_intLifetime2;
@@ -352,7 +352,7 @@ final class FridgeInterface {
             }
           }
           if (this.field_c &&
-            lf.field_c == 2) {
+            FoodListSelectionState.field_c == 2) {
             this.field_t = false;
             this.field_g = -1;
             this.field_c = false;
@@ -447,7 +447,7 @@ final class FridgeInterface {
 
     final void applyLocalFoodPurchase(IntrusiveDeque param0, int param1) {
         int[] var3 = null;
-        kha var4 = null;
+        PendingFoodItemCount var4 = null;
         int var5 = 0;
         int[] var6 = null;
         RuntimeException stackIn_10_0 = null;
@@ -459,10 +459,10 @@ final class FridgeInterface {
         try {
           var6 = new int[param1];
           var3 = var6;
-          var4 = (kha) (param0.beginForward((byte) 90));
+          var4 = (PendingFoodItemCount) (param0.beginForward((byte) 90));
           while (var4 != null) {
             var6[var4.field_h] = var6[var4.field_h] + var4.field_g;
-            var4 = (kha) (param0.nextForward(0));
+            var4 = (PendingFoodItemCount) (param0.nextForward(0));
           }
           mg.field_m.field_f = var3;
           this.field_d.field_c.field_k.addFoodStock(false, mg.field_m.field_f);
@@ -739,15 +739,15 @@ final class FridgeInterface {
           CranberryAnimation.e((byte) 90);
           if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
             if (!CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
-              lg.a(true, 0, param0);
+              FramedMessageDialog.a(true, 0, param0);
             } else {
-              lg.a(!param1, 9, param0);
+              FramedMessageDialog.a(!param1, 9, param0);
             }
           } else {
             if (CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
-              lg.a(!param1, 8, param0);
+              FramedMessageDialog.a(!param1, 8, param0);
             } else {
-              lg.a(!param1, 0, param0);
+              FramedMessageDialog.a(!param1, 0, param0);
             }
           }
           return;

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class FoodBasketIconWidget extends UiComponent {
-    kha field_yb;
+    PendingFoodItemCount field_yb;
     static String field_wb;
     static String field_xb;
     static String field_zb;
@@ -30,7 +30,7 @@ final class FoodBasketIconWidget extends UiComponent {
         field_wb = null;
     }
 
-    FoodBasketIconWidget(int param0, Sprite param1, kha param2) {
+    FoodBasketIconWidget(int param0, Sprite param1, PendingFoodItemCount param2) {
         try {
           this.field_p = 39;
           this.field_v = param1;

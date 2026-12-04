@@ -24,7 +24,7 @@ final class CreatureSpriteRenderer {
     private boolean field_o;
     private int field_n;
     CreaturePartAnimationPlayback field_u;
-    private kja[] field_j;
+    private InterfaceSpriteBounds[] field_j;
     boolean field_x;
     private int field_w;
     boolean field_v;
@@ -209,16 +209,16 @@ final class CreatureSpriteRenderer {
 
     private final void initializePartLayout(byte param0) {
         int var3 = 0;
-        kja dupTemp$0 = null;
-        kja dupTemp$1 = null;
-        kja dupTemp$2 = null;
-        kja dupTemp$3 = null;
+        InterfaceSpriteBounds dupTemp$0 = null;
+        InterfaceSpriteBounds dupTemp$1 = null;
+        InterfaceSpriteBounds dupTemp$2 = null;
+        InterfaceSpriteBounds dupTemp$3 = null;
         int var2 = 0;
         int var4 = BachelorFridge.field_y;
         int var2Lifetime1;
-        this.field_j = new kja[14];
+        this.field_j = new InterfaceSpriteBounds[14];
         for (var2 = 0; var2 < 14; var2++) {
-          this.field_j[var2] = new kja();
+          this.field_j[var2] = new InterfaceSpriteBounds();
         }
         this.field_j[6].field_c = this.field_D[6].field_q;
         this.field_j[6].field_d = this.field_D[6].field_p;

@@ -65,7 +65,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
           stackIn_12_1 = (param0) && (!TileSpriteRevealEffect.field_j);
           ((UiComponent) (Object) stackIn_11_0).drawComponentTree(stackIn_12_1, 7802);
         }
-        if (ld.field_p > 0) {
+        if (CreatureActionPanelState.field_p > 0) {
           if (LobbyGameLogoState.field_l != null) {
             LobbyGameLogoState.field_l.drawOpaque(DisableMoveSlotEffect.field_i.field_kb, 0);
           }

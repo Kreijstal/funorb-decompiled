@@ -10,7 +10,7 @@ class SpecialOrder extends CreatureOrder {
     int field_i;
     int field_n;
 
-    public static void b(boolean param0) {
+    public static void clearSpecialOrderSharedAssets(boolean param0) {
         field_l = null;
         field_o = null;
         if (param0) {

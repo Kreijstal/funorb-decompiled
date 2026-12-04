@@ -86,7 +86,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
     }
 
     FirstBattleTutorialLesson() {
-        super(false, new String[]{AttackUpAllEvent.field_q, we.field_a, gea.field_l}, FishRainSpecial.field_r);
+        super(false, new String[]{AttackUpAllEvent.field_q, we.field_a, QuickChatLobbyMessages.field_l}, FishRainSpecial.field_r);
         this.field_c = new int[][]{new int[]{150, 300}, new int[]{150, 300}, new int[]{150, 290}};
     }
 

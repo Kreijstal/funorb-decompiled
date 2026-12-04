@@ -139,7 +139,7 @@ class UiWidget extends IntrusiveNode {
             IntegerValueNode.a(param3 - 6496, this.getTooltip((byte) 16));
             return param0;
           }
-          if (lf.field_c == 0) {
+          if (FoodListSelectionState.field_c == 0) {
             FullHealAnimation.field_y = LevitateEvent.field_t;
             if (param3 != 6381) {
               this.draw((byte) -90, -84, 109, 31);
@@ -161,7 +161,7 @@ class UiWidget extends IntrusiveNode {
           var5 != 0) {
           this.handleWheel(PointerYAndBoardTileState.field_m, 13, CreatureProfileDialog.field_p, vc.field_a, param2, this, param1);
         }
-        if (0 == lf.field_c) {
+        if (0 == FoodListSelectionState.field_c) {
           if (LevitateEvent.field_t == 0 &&
             FullHealAnimation.field_y != 0) {
             this.pointerReleased(param1, CreatureProfileDialog.field_p, (byte) -101, this, PointerYAndBoardTileState.field_m, param2);
@@ -174,7 +174,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
         } else {
-          if (this.pointerPressed(PointerXState.field_a, -7375, param1, lf.field_c, param2, this, QuickChatCategoryDefinition.field_r)) {
+          if (this.pointerPressed(PointerXState.field_a, -7375, param1, FoodListSelectionState.field_c, param2, this, QuickChatCategoryDefinition.field_r)) {
             param0 = false;
             if (var7 == 0) {
               if (LevitateEvent.field_t == 0 &&
@@ -605,7 +605,7 @@ class UiWidget extends IntrusiveNode {
         return stackIn_18_0;
     }
 
-    public static void c(int param0) {
+    public static void clearWidgetSharedAssets(int param0) {
         field_n = null;
         field_l = null;
         field_r = null;

@@ -11,7 +11,7 @@ final class CubicBezierCurve {
 
     final CurvePoint sampleCurvePoint(double param0, int param1) {
         if (param1 <= 57) {
-          CubicBezierCurve.a(69);
+          CubicBezierCurve.clearBezierCurveSharedReference(69);
         }
         double var4 = 1.0 - param0;
         double var6 = Math.pow(var4, 3.0) * (double)this.field_f.field_c + param0 * (3.0 * Math.pow(var4, 2.0)) * (double)this.field_b.field_c + var4 * (Math.pow(param0, 2.0) * 3.0) * (double)this.field_a.field_c + Math.pow(param0, 3.0) * (double)this.field_d.field_c;
@@ -84,7 +84,7 @@ final class CubicBezierCurve {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearBezierCurveSharedReference(int param0) {
         field_c = null;
         if (param0 != 25354) {
           CubicBezierCurve.a((byte) 11);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ga {
+final class ArchiveDiskCacheWorkerState {
     static ArchiveSourceManager field_c;
     static char[] field_a;
     static int[][] field_b;

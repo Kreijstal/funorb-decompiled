@@ -119,7 +119,7 @@ final class RageSpecial extends SpecialOrder {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearRageEffectSharedAssets(int param0) {
         field_p = null;
         if (param0 == 42) {
           field_q = null;

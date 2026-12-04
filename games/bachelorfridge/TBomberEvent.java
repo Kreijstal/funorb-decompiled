@@ -13,7 +13,7 @@ final class TBomberEvent extends SpecialEvent {
         try {
           FullscreenNoticeType.field_b = param1;
           if (param0 != 3) {
-            TBomberEvent.d(-39);
+            TBomberEvent.clearBomberEventSharedReference(-39);
           }
           var2_int = 1000;
           var3 = 6 + (FullscreenNoticeType.field_b.field_B + FullscreenNoticeType.field_b.field_F);
@@ -27,7 +27,7 @@ final class TBomberEvent extends SpecialEvent {
         }
     }
 
-    public static void d(int param0) {
+    public static void clearBomberEventSharedReference(int param0) {
         field_s = null;
         if (param0 != 2) {
           PalettedBitmapFont var2 = (PalettedBitmapFont) null;
@@ -79,7 +79,7 @@ final class TBomberEvent extends SpecialEvent {
           if (AttackUpAllAnimation.isAccountBackActionPending(param1 ^ -29917)) {
             var2 = 0;
             if (CloseButtonSpriteState.field_l == null &&
-              ai.field_e) {
+              BattleSoundAndArtworkState.field_e) {
               StartFloodEffect.a(var2, param1 ^ 3, param0);
             }
             if (param1 == 2) {
@@ -91,20 +91,20 @@ final class TBomberEvent extends SpecialEvent {
           var2 = 1;
         } else {
           if (null == CloseButtonSpriteState.field_l) {
-            kga.field_c = GameKeyHandler.createFullscreenCanvas(true, 640, 0, 480, DiveBomberEvent.field_r, 0);
+            GameOptionValueList.field_c = GameKeyHandler.createFullscreenCanvas(true, 640, 0, 480, DiveBomberEvent.field_r, 0);
           } else {
-            kga.field_c = CloseButtonSpriteState.field_l.enterFullscreen((byte) -91);
+            GameOptionValueList.field_c = CloseButtonSpriteState.field_l.enterFullscreen((byte) -91);
             FloatingTileNumberEffect.a(2, (byte) -2);
           }
-          if (kga.field_c == null) {
+          if (GameOptionValueList.field_c == null) {
             var2 = 3;
           } else {
-            nl.attachCanvasInputListeners(kga.field_c, (byte) 92);
+            nl.attachCanvasInputListeners(GameOptionValueList.field_c, (byte) 92);
             var2 = 2;
           }
         }
         if (CloseButtonSpriteState.field_l == null &&
-          ai.field_e) {
+          BattleSoundAndArtworkState.field_e) {
           StartFloodEffect.a(var2, param1 ^ 3, param0);
         }
         if (param1 == 2) {

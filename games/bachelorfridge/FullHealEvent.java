@@ -127,7 +127,7 @@ final class FullHealEvent extends SpecialEvent {
         }
     }
 
-    public static void c(boolean param0) {
+    public static void clearFullHealSharedAssets(boolean param0) {
         field_q = null;
         field_r = null;
         if (param0) {

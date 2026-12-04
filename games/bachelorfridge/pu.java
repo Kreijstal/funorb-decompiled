@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class pu extends bia {
+class pu extends LobbyListAndActionState {
     static BattleScreen field_j;
     static String field_k;
 
@@ -23,7 +23,7 @@ class pu extends bia {
           GreenCreatureParticleBurst.field_i = param4;
           oaa.field_b = param0;
           SpriteSampleOperator.field_l = param3;
-          ai.field_d = new SoundCache(SpriteSampleOperator.field_l, GreenCreatureParticleBurst.field_i);
+          BattleSoundAndArtworkState.field_d = new SoundCache(SpriteSampleOperator.field_l, GreenCreatureParticleBurst.field_i);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pu.I(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + (param4 != null ? "{...}" : "null") + ')');
         }

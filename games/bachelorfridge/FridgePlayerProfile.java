@@ -110,8 +110,8 @@ final class FridgePlayerProfile {
         var8 = BachelorFridge.field_y;
         try {
           var3_int = param0.readUnsignedByte(16711935);
-          if (iha.field_j < var3_int) {
-            throw new RuntimeException("Profile version too recent! " + var3_int + " > " + iha.field_j);
+          if (BoardActionSequence.field_j < var3_int) {
+            throw new RuntimeException("Profile version too recent! " + var3_int + " > " + BoardActionSequence.field_j);
           }
           param0.readInt(-122);
           param0.readLong(-127);

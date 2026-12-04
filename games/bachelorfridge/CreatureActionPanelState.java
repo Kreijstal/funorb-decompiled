@@ -1,11 +1,11 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ld extends pu {
+final class CreatureActionPanelState extends pu {
     static int field_n;
     static String field_m;
     static int field_p;
-    static ai[] field_o;
+    static BattleSoundAndArtworkState[] field_o;
     static IndexedSprite[] field_l;
     static int field_q;
 
@@ -292,7 +292,7 @@ final class ld extends pu {
     final static void a(int param0, int param1, int param2, int param3) {
         ProceduralTextureMetadata.field_e[param1] = new si(param1, param0, param0);
         if (param2 != 45) {
-          ld.resetStaticState(true);
+          CreatureActionPanelState.resetStaticState(true);
         }
     }
 

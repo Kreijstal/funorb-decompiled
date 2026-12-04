@@ -172,7 +172,7 @@ final class ShuffleAnimation extends EventAnimation {
               var6.field_a.addTextAction(var7, true, 14);
             }
             var8 = NetworkGameClient.field_u;
-            var9 = gea.field_f;
+            var9 = QuickChatLobbyMessages.field_f;
             var8.field_a.addTextAction(var9, true, 20);
           }
           if (param0.field_p == 1 &&

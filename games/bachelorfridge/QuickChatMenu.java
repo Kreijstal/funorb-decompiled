@@ -230,7 +230,7 @@ final class QuickChatMenu extends UiComponent {
             var14 = null;
             if (null != this.field_Hb[var13] ||
               this.field_yb[var13] == -1) {
-              var14 = kga.field_a;
+              var14 = GameOptionValueList.field_a;
             }
             this.field_vb[var13] = new LobbyOptionWidget(0L, param2, (UiComponent) null, param3, (Sprite) (var14), param6[var13]);
             this.addChildComponent(-1, this.field_vb[var13]);
@@ -239,7 +239,7 @@ final class QuickChatMenu extends UiComponent {
               this.field_Gb = var15;
             }
           }
-          this.field_Gb = this.field_Gb + (10 + kga.field_a.field_n);
+          this.field_Gb = this.field_Gb + (10 + GameOptionValueList.field_a.field_n);
           this.positionAnimatedMenuRows(12, false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

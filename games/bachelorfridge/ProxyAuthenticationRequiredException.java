@@ -27,7 +27,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = 21 / ((param2 - 41) / 37);
-          stackIn_1_0 = kna.parseIntInRadix(param0, param1, true, 24808);
+          stackIn_1_0 = CreatureStatusEffectEntry.parseIntInRadix(param0, param1, true, 24808);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -19,12 +19,12 @@ final class nja {
         }
         if (param0) {
           if (0 >= CrossedSineBandsOperator.field_q) {
-            if (ld.field_p <= 0) {
+            if (CreatureActionPanelState.field_p <= 0) {
               if (FridgeFontState.field_m > 0) {
                 FridgeFontState.field_m = FridgeFontState.field_m - 1;
               }
             } else {
-              ld.field_p = ld.field_p - 1;
+              CreatureActionPanelState.field_p = CreatureActionPanelState.field_p - 1;
             }
           } else {
             CrossedSineBandsOperator.field_q = CrossedSineBandsOperator.field_q - 1;
@@ -36,11 +36,11 @@ final class nja {
                 if (FridgeFontState.field_m > 0) {
                   FridgeFontState.field_m = FridgeFontState.field_m - 1;
                 } else {
-                  if (FridgeInterface.field_b > ld.field_p) {
-                    if (ld.field_p == 0) {
+                  if (FridgeInterface.field_b > CreatureActionPanelState.field_p) {
+                    if (CreatureActionPanelState.field_p == 0) {
                       ActiveBattleScreenState.assembleLobbyChatWidgets(0, true);
                     }
-                    ld.field_p = ld.field_p + 1;
+                    CreatureActionPanelState.field_p = CreatureActionPanelState.field_p + 1;
                   }
                 }
               } else {
@@ -48,7 +48,7 @@ final class nja {
               }
             } else {
               ArchiveProceduralTextureProvider.field_e = false;
-              if (0 >= ld.field_p) {
+              if (0 >= CreatureActionPanelState.field_p) {
                 if (0 < FridgeFontState.field_m) {
                   FridgeFontState.field_m = FridgeFontState.field_m - 1;
                 } else {
@@ -60,14 +60,14 @@ final class nja {
                   }
                 }
               } else {
-                ld.field_p = ld.field_p - 1;
+                CreatureActionPanelState.field_p = CreatureActionPanelState.field_p - 1;
               }
             }
           } else {
             if (CrossedSineBandsOperator.field_q > 0) {
               CrossedSineBandsOperator.field_q = CrossedSineBandsOperator.field_q - 1;
             } else {
-              if (ld.field_p <= 0) {
+              if (CreatureActionPanelState.field_p <= 0) {
                 if (FridgeFontState.field_m < FridgeInterface.field_b) {
                   if (FridgeFontState.field_m == 0) {
                     ActiveBattleScreenState.assembleLobbyChatWidgets(param1 - 81, false);
@@ -75,7 +75,7 @@ final class nja {
                   FridgeFontState.field_m = FridgeFontState.field_m + 1;
                 }
               } else {
-                ld.field_p = ld.field_p - 1;
+                CreatureActionPanelState.field_p = CreatureActionPanelState.field_p - 1;
               }
             }
           }

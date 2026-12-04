@@ -114,7 +114,7 @@ final class r extends pu {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearFridgeInstructionSharedImages(int param0) {
         field_m = null;
         field_n = null;
         field_l = null;

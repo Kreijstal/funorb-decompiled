@@ -650,19 +650,19 @@ class UiComponent extends UiNode {
         var12 = param2 ? 1 : 0;
         if (!FridgePlayerProfile.field_k &&
           param0 &&
-          lf.field_c != 0 &&
+          FoodListSelectionState.field_c != 0 &&
           SoftwareRasterizer.field_f <= PointerXState.field_a &&
           SoftwareRasterizer.field_h > PointerXState.field_a &&
           QuickChatCategoryDefinition.field_r >= SoftwareRasterizer.field_j &&
           QuickChatCategoryDefinition.field_r < SoftwareRasterizer.field_k) {
           var12 = 1;
-          this.field_ib = lf.field_c;
-          this.field_R = lf.field_c;
+          this.field_ib = FoodListSelectionState.field_c;
+          this.field_R = FoodListSelectionState.field_c;
           this.field_S = -this.field_M + QuickChatCategoryDefinition.field_r;
           this.field_nb = PointerXState.field_a - this.field_D;
         } else {
           this.field_R = 0;
-          if (lf.field_c != 0) {
+          if (FoodListSelectionState.field_c != 0) {
             this.field_ib = 0;
           }
         }

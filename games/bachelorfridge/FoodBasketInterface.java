@@ -46,7 +46,7 @@ final class FoodBasketInterface extends pu {
             mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
             RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             TileDamageParticleCloud.a(false);
-            lf.a(114);
+            FoodListSelectionState.a(114);
             FoodBasketWidgetState.field_b.setBounds(507, 31407, 170, 442, 161);
             BacteriumHorizontalSlideAnimation.field_q = new TwoAxisScrollPane("basket", FoodBasketWidgetState.field_b, ScoringTileFlash.field_j, FridgeLevelManifest.field_a);
             BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);
@@ -56,7 +56,7 @@ final class FoodBasketInterface extends pu {
             mda.field_b.setBounds(400, 31407, 400, 105, 350);
             RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             TileDamageParticleCloud.a(false);
-            lf.a(114);
+            FoodListSelectionState.a(114);
             FoodBasketWidgetState.field_b.setBounds(507, 31407, 170, 442, 161);
             BacteriumHorizontalSlideAnimation.field_q = new TwoAxisScrollPane("basket", FoodBasketWidgetState.field_b, ScoringTileFlash.field_j, FridgeLevelManifest.field_a);
             BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);
@@ -64,7 +64,7 @@ final class FoodBasketInterface extends pu {
           }
           RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
           TileDamageParticleCloud.a(false);
-          lf.a(114);
+          FoodListSelectionState.a(114);
           FoodBasketWidgetState.field_b.setBounds(507, 31407, 170, 442, 161);
           BacteriumHorizontalSlideAnimation.field_q = new TwoAxisScrollPane("basket", FoodBasketWidgetState.field_b, ScoringTileFlash.field_j, FridgeLevelManifest.field_a);
           BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);
@@ -97,7 +97,7 @@ final class FoodBasketInterface extends pu {
             mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
             RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             TileDamageParticleCloud.a(false);
-            lf.a(114);
+            FoodListSelectionState.a(114);
             FoodBasketWidgetState.field_b.setBounds(507, 31407, 170, 442, 161);
             BacteriumHorizontalSlideAnimation.field_q = new TwoAxisScrollPane("basket", FoodBasketWidgetState.field_b, ScoringTileFlash.field_j, FridgeLevelManifest.field_a);
             BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);
@@ -107,7 +107,7 @@ final class FoodBasketInterface extends pu {
             mda.field_b.setBounds(400, 31407, 400, 105, 350);
             RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             TileDamageParticleCloud.a(false);
-            lf.a(114);
+            FoodListSelectionState.a(114);
             FoodBasketWidgetState.field_b.setBounds(507, 31407, 170, 442, 161);
             BacteriumHorizontalSlideAnimation.field_q = new TwoAxisScrollPane("basket", FoodBasketWidgetState.field_b, ScoringTileFlash.field_j, FridgeLevelManifest.field_a);
             BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);
@@ -115,7 +115,7 @@ final class FoodBasketInterface extends pu {
           }
           RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
           TileDamageParticleCloud.a(false);
-          lf.a(114);
+          FoodListSelectionState.a(114);
           FoodBasketWidgetState.field_b.setBounds(507, 31407, 170, 442, 161);
           BacteriumHorizontalSlideAnimation.field_q = new TwoAxisScrollPane("basket", FoodBasketWidgetState.field_b, ScoringTileFlash.field_j, FridgeLevelManifest.field_a);
           BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);
@@ -146,7 +146,7 @@ final class FoodBasketInterface extends pu {
           mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
           RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
           TileDamageParticleCloud.a(false);
-          lf.a(114);
+          FoodListSelectionState.a(114);
           FoodBasketWidgetState.field_b.setBounds(507, 31407, 170, 442, 161);
           BacteriumHorizontalSlideAnimation.field_q = new TwoAxisScrollPane("basket", FoodBasketWidgetState.field_b, ScoringTileFlash.field_j, FridgeLevelManifest.field_a);
           BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);
@@ -155,7 +155,7 @@ final class FoodBasketInterface extends pu {
         if (TileClipScratch.field_a != 1) {
           RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
           TileDamageParticleCloud.a(false);
-          lf.a(114);
+          FoodListSelectionState.a(114);
           FoodBasketWidgetState.field_b.setBounds(507, 31407, 170, 442, 161);
           BacteriumHorizontalSlideAnimation.field_q = new TwoAxisScrollPane("basket", FoodBasketWidgetState.field_b, ScoringTileFlash.field_j, FridgeLevelManifest.field_a);
           BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);
@@ -164,7 +164,7 @@ final class FoodBasketInterface extends pu {
         mda.field_b.setBounds(400, 31407, 400, 105, 350);
         RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
         TileDamageParticleCloud.a(false);
-        lf.a(114);
+        FoodListSelectionState.a(114);
         FoodBasketWidgetState.field_b.setBounds(507, 31407, 170, 442, 161);
         BacteriumHorizontalSlideAnimation.field_q = new TwoAxisScrollPane("basket", FoodBasketWidgetState.field_b, ScoringTileFlash.field_j, FridgeLevelManifest.field_a);
         BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);

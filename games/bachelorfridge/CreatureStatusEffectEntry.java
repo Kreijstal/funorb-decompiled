@@ -1,15 +1,15 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kna extends IntrusiveNode {
+final class CreatureStatusEffectEntry extends IntrusiveNode {
     static String field_h;
     static String[] field_g;
     int field_f;
 
-    public static void a(int param0) {
+    public static void clearStatusEffectLabels(int param0) {
         if (param0 <= 33) {
           CharSequence var2 = (CharSequence) null;
-          kna.parseIntInRadix(-6, (CharSequence) null, true, 97);
+          CreatureStatusEffectEntry.parseIntInRadix(-6, (CharSequence) null, true, 97);
         }
         field_h = null;
         field_g = null;
@@ -38,7 +38,7 @@ final class kna extends IntrusiveNode {
             var4_int = 0;
             if (param3 != 24808) {
               var12 = (CharSequence) null;
-              kna.parseIntInRadix(91, (CharSequence) null, false, -125);
+              CreatureStatusEffectEntry.parseIntInRadix(91, (CharSequence) null, false, -125);
             }
             var5 = 0;
             var6 = 0;
@@ -112,7 +112,7 @@ final class kna extends IntrusiveNode {
         int var2 = 66 / ((param0 + 69) / 55);
     }
 
-    kna(int param0, int param1) {
+    CreatureStatusEffectEntry(int param0, int param1) {
         this.field_f = param1;
     }
 

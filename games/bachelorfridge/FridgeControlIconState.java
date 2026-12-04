@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fba {
+final class FridgeControlIconState {
     static IndexedSprite field_a;
 
     public static void clearOverlaySprite(int param0) {
         field_a = null;
         if (param0 != 2) {
-          fba.resetPointerInteraction(false, (byte) 68);
+          FridgeControlIconState.resetPointerInteraction(false, (byte) 68);
         }
     }
 

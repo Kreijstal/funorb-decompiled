@@ -5,7 +5,7 @@ final class pt implements WidgetRenderer {
     static String[] field_a;
     static String[] field_b;
 
-    public static void a(int param0) {
+    public static void clearSoftwareMeshSharedData(int param0) {
         try {
           int var1_int = 1 % ((-76 - param0) / 49);
           field_a = null;
@@ -127,7 +127,7 @@ final class pt implements WidgetRenderer {
           var21Lifetime1 = param6[0] - param1[0];
           var22Lifetime1 = param6[1] - param1[1];
           if (param4 != -121) {
-            pt.a(101);
+            pt.clearSoftwareMeshSharedData(101);
           }
           var23Lifetime1 = -param1[2] + param6[2];
           var9 = var23Lifetime1 * param1[5] + (param1[3] * var21Lifetime1 + var22Lifetime1 * param1[4]) >> 16 - TeleportEvent.field_s;
@@ -312,7 +312,7 @@ final class pt implements WidgetRenderer {
             SoftwareRasterizer.drawVerticalLine(var9_int, param5, 1 - param5 + param2, param1);
           }
           if (param7 <= 43) {
-            pt.a(-3);
+            pt.clearSoftwareMeshSharedData(-3);
           }
           if (var9_int >= param8) {
             if (var10 != 0) {

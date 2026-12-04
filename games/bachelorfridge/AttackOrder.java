@@ -421,7 +421,7 @@ final class AttackOrder extends CreatureOrder {
                           !var29.c(27863)) {
                           var23 = 0;
                         }
-                        var24 = ga.field_b[var29.field_c][var21.field_o.field_k.field_b];
+                        var24 = ArchiveDiskCacheWorkerState.field_b[var29.field_c][var21.field_o.field_k.field_b];
                         if (var20.field_d) {
                           var23 = var23 >> 1;
                         }
@@ -462,7 +462,7 @@ final class AttackOrder extends CreatureOrder {
               if (var12_ref_wia.terrain == 18) {
                 var15 = 0;
               }
-              var16 = ga.field_b[var28_ref.field_c][var13_ref_aga.field_o.field_k.field_b];
+              var16 = ArchiveDiskCacheWorkerState.field_b[var28_ref.field_c][var13_ref_aga.field_o.field_k.field_b];
               if (var16 == 2) {
                 var15 = var15 << 1;
               } else {

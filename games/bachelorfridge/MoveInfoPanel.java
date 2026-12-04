@@ -96,7 +96,7 @@ final class MoveInfoPanel {
                   return;
                 }
               }
-              lf.field_c = 0;
+              FoodListSelectionState.field_c = 0;
             }
           }
           var4++;
@@ -589,7 +589,7 @@ final class MoveInfoPanel {
                   }
                   CreatureActor.field_h.drawText("Damage " + var20, 20 + var12, var19 + 48 + var13, 0, -1);
                   if (var21 != 0) {
-                    CreatureActor.field_h.drawRightAligned("Status effect " + kna.field_g[var21], var12 + (var17 + 10), 44 + (var13 + var19), 0, -1);
+                    CreatureActor.field_h.drawRightAligned("Status effect " + CreatureStatusEffectEntry.field_g[var21], var12 + (var17 + 10), 44 + (var13 + var19), 0, -1);
                   }
                 }
               }

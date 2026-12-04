@@ -19,7 +19,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
         rg var5 = null;
         int var5_int = 0;
         int var6 = 0;
-        gea var6_ref_gea = null;
+        QuickChatLobbyMessages var6_ref_gea = null;
         int[] var7 = null;
         int var9 = 0;
         BitPacketBuffer var11 = null;
@@ -52,11 +52,11 @@ final class InsanoSauceSpecial extends SpecialOrder {
           }
           if (var2 == 1) {
             var5_int = var11.readSignedSmart(-4095);
-            var6_ref_gea = (gea) (WidgetStyle.field_t.beginForward((byte) 90));
+            var6_ref_gea = (QuickChatLobbyMessages) (WidgetStyle.field_t.beginForward((byte) 90));
             while (var6_ref_gea != null) {
               if (var6_ref_gea.field_i != var4 ||
                 var5_int != var6_ref_gea.field_m) {
-                var6_ref_gea = (gea) (WidgetStyle.field_t.nextForward(0));
+                var6_ref_gea = (QuickChatLobbyMessages) (WidgetStyle.field_t.nextForward(0));
                 continue;
               }
               break;

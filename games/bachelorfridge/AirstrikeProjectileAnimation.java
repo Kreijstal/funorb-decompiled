@@ -92,7 +92,7 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
     }
 
     final static void a(int param0, IntrusiveDeque param1, int param2, Random param3) {
-        lh var4 = null;
+        DirectionalBattleParticle var4 = null;
         int var5 = 0;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -103,14 +103,14 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
         RuntimeException var4_ref = null;
         var5 = BachelorFridge.field_y;
         try {
-          var4 = (lh) (param1.beginForward((byte) 90));
+          var4 = (DirectionalBattleParticle) (param1.beginForward((byte) 90));
           while (var4 != null) {
             if (var4.update(true)) {
               DiveBomberAnimation.nextIntBelowBound(50, param3, -2147483648);
               var4.field_p = (int)((double)(128 + DiveBomberAnimation.nextIntBelowBound(80000, param3, -2147483648)) * Math.sin(var4.field_r));
               var4.field_g = (int)((double)(DiveBomberAnimation.nextIntBelowBound(40000, param3, -2147483648) + 128) * Math.cos(var4.field_r));
             }
-            var4 = (lh) (param1.nextForward(0));
+            var4 = (DirectionalBattleParticle) (param1.nextForward(0));
           }
           if (param0 >= 120) {
             return;

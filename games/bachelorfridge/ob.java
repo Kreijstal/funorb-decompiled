@@ -58,7 +58,7 @@ final class ob extends TileEffect {
         field_g = null;
     }
 
-    final static void a(String param0, int param1, int[] param2, String param3, int param4, byte param5, int param6, String param7, kga param8, int[] param9) {
+    final static void a(String param0, int param1, int[] param2, String param3, int param4, byte param5, int param6, String param7, GameOptionValueList param8, int[] param9) {
         try {
           CreaturePartTransform.field_a[param4] = new CreatureType(param6, param0, param7, param2, param9, param1, param8, param3);
           if (param5 != 22) {
@@ -73,7 +73,7 @@ final class ob extends TileEffect {
 
     final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (param1) {
-          co.field_b[4].drawWithOpacity(param2, -64 + param0, (100 - this.field_f) * 192 / 100);
+          LobbyOptionAndEffectSprites.field_b[4].drawWithOpacity(param2, -64 + param0, (100 - this.field_f) * 192 / 100);
           return;
         }
     }

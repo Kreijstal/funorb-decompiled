@@ -55,7 +55,7 @@ final class HailAnimation extends EventAnimation {
         int var13;
         int var14;
         int var15;
-        kw var16;
+        LobbyChatHistoryState var16;
         int var17;
         int[][] var21;
         var17 = BachelorFridge.field_y;
@@ -79,7 +79,7 @@ final class HailAnimation extends EventAnimation {
               if (this.screen.field_h.isTileTerrainTraversable(var13, var14, (byte) 61)) {
                 stackIn_15_0 = (this.screen.field_h.tiles[var13][var14].occupant != null) ? 0 : 1;
                 var15 = stackIn_15_0;
-                var16 = new kw(this.screen, var13, var14, var9, var10, var15 != 0);
+                var16 = new LobbyChatHistoryState(this.screen, var13, var14, var9, var10, var15 != 0);
                 ((TileEffect) ((Object) var16)).attachTileEffect(0);
               }
             }

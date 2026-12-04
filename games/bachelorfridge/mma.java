@@ -59,7 +59,7 @@ final class mma {
               if (var6_int != 0) {
                 CartoonExplosionAnimation.field_f = -1;
                 IncomingGamePacketState.field_a = var6_int;
-                ColorRowCache.field_a = lf.field_a;
+                ColorRowCache.field_a = FoodListSelectionState.field_a;
               } else {
                 ColorRowCache.field_a = mn.field_m;
               }
@@ -83,7 +83,7 @@ final class mma {
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
                   CartoonExplosionAnimation.field_f = -1;
-                  ColorRowCache.field_a = lf.field_a;
+                  ColorRowCache.field_a = FoodListSelectionState.field_a;
                   decompiledFrameRemainder0 = false;
                 }
                 else {
@@ -176,7 +176,7 @@ final class mma {
               stackIn_83_0 = IncomingGamePacketState.field_a;
               return stackIn_83_0;
             }
-            if (lf.field_a == ColorRowCache.field_a &&
+            if (FoodListSelectionState.field_a == ColorRowCache.field_a &&
               StickyEvent.d((byte) -67)) {
               vc.a((byte) -128);
               if (IncomingGamePacketState.field_a == 7 &&

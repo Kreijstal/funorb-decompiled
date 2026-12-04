@@ -182,7 +182,7 @@ final class PlayerContextMenu {
           discarded$1 = this.handleSocialAndChatAction(-100, 21, 18);
         }
         if (param0 == 0) {
-          bia.sendLobbyActionForPlayer((byte) 35, this.field_e, param2);
+          LobbyListAndActionState.sendLobbyActionForPlayer((byte) 35, this.field_e, param2);
         } else {
           if (param0 == 1) {
             BuffVendorAnimation.a(this.field_e, param2, 2);
@@ -311,7 +311,7 @@ final class PlayerContextMenu {
                     }
                     HomingMissileEvent.resetChatComposer(param0 + 14);
                   } else {
-                    kw.a(true);
+                    LobbyChatHistoryState.a(true);
                   }
                 } else {
                   HomingMissileEvent.a(param0 ^ -108, this.field_b, param1, 2);
@@ -417,7 +417,7 @@ final class PlayerContextMenu {
               }
               var4_ref = DreamsSpecial.a(2, this.field_j, this.field_f, param0);
             } else {
-              var4_ref = ip.requestAddIgnoredPlayer(this.field_j, (byte) -80, param0);
+              var4_ref = RisingBeamAnimation.requestAddIgnoredPlayer(this.field_j, (byte) -80, param0);
             }
           } else {
             var4_ref = via.removeFriendByName(param0, this.field_j, -100);

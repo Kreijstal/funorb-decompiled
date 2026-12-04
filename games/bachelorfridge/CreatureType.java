@@ -8,7 +8,7 @@ final class CreatureType {
     private int field_m;
     private int field_i;
     private int field_j;
-    kga field_g;
+    GameOptionValueList field_g;
     private int field_d;
     String field_a;
     static int field_n;
@@ -397,7 +397,7 @@ final class CreatureType {
         }
     }
 
-    CreatureType(int param0, String param1, String param2, int[] param3, int[] param4, int param5, kga param6, String param7) {
+    CreatureType(int param0, String param1, String param2, int[] param3, int[] param4, int param5, GameOptionValueList param6, String param7) {
         Random discarded$0 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;

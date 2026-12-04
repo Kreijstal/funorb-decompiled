@@ -52,7 +52,7 @@ final class AttackUpAllEvent extends SpecialEvent {
         var2 = BachelorFridge.field_y;
         try {
           if (param0 <= 102) {
-            AttackUpAllEvent.d(26);
+            AttackUpAllEvent.clearAttackBuffSharedAssets(26);
           }
           for (var1_int = 0; 9 > var1_int; var1_int++) {
             BacteriumFoodContactAnimation.a((byte) -103, var1_int);
@@ -81,7 +81,7 @@ final class AttackUpAllEvent extends SpecialEvent {
         return WidgetRenderStyle.hasTutorialStatusMarker(24215, CreatureFeedingTutorialLesson.d(-31768));
     }
 
-    public static void d(int param0) {
+    public static void clearAttackBuffSharedAssets(int param0) {
         field_t = null;
         field_q = null;
         field_r = null;

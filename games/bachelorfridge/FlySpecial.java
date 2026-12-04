@@ -54,7 +54,7 @@ final class FlySpecial extends SpecialOrder {
         }
     }
 
-    public static void c(boolean param0) {
+    public static void clearFlySpecialSharedAssets(boolean param0) {
         if (!param0) {
           field_t = null;
           field_s = null;
@@ -106,7 +106,7 @@ final class FlySpecial extends SpecialOrder {
           TeleportAnimation.f(-93);
           TargetedAttackEvent.c(7);
           TextureSampleOperator.indexFoodCatalogLabels(param1 - 109);
-          lg.c(8);
+          FramedMessageDialog.c(8);
           FridgeFoodTutorialLesson.e(-117);
           CreatureProfileDialog.buildAnimationNameLookup((byte) -43);
           DirectionalCreatureParticleSweep.c(-22021);
@@ -122,7 +122,7 @@ final class FlySpecial extends SpecialOrder {
           var2Lifetime1 = var5;
           WidgetTheme.buildCaseInsensitiveNameIndex((byte) -104);
           MoveCreatureEffect.a(var14, (byte) 22);
-          lg.a(-92);
+          FramedMessageDialog.a(-92);
           var15 = param0.getFileByName((byte) 123, "UnlockerTable.csv", "");
           var11 = var15;
           var6 = var11;

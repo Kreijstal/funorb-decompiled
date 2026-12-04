@@ -52,7 +52,7 @@ final class IndexedBattleSoundAction extends AnimationNode {
         var5 = 0;
         var6 = 0;
         for (var7 = -1 + qs.field_n; 0 <= var7; var7--) {
-          var8_ref_gs = kw.field_k[var7];
+          var8_ref_gs = LobbyChatHistoryState.field_k[var7];
           var9 = 0;
           if (!AlphaWidgetContainer.field_I &&
             ProceduralTextureGraph.field_t > var5) {
@@ -88,7 +88,7 @@ final class IndexedBattleSoundAction extends AnimationNode {
           IndexedBattleSoundAction.loadFridgeViewBackdrop(-40, (ResourceArchive) null);
           var7Lifetime1 = 0;
           for (var8 = 0; qs.field_n > var8; var8++) {
-            var15 = kw.field_k[var8];
+            var15 = LobbyChatHistoryState.field_k[var8];
             if (null != var15.field_h) {
               AccountRequestState.field_b.field_vb.addChildComponent(-1, var15.field_h);
               var15.field_h.setBounds(param3, 31407, var15.field_h.measurePreferredWidth(-1), param2, var7Lifetime1);
@@ -126,7 +126,7 @@ final class IndexedBattleSoundAction extends AnimationNode {
         }
         var7Lifetime2 = 0;
         for (var8Lifetime1 = 0; qs.field_n > var8Lifetime1; var8Lifetime1++) {
-          var16 = kw.field_k[var8Lifetime1];
+          var16 = LobbyChatHistoryState.field_k[var8Lifetime1];
           if (null != var16.field_h) {
             AccountRequestState.field_b.field_vb.addChildComponent(-1, var16.field_h);
             var16.field_h.setBounds(param3, 31407, var16.field_h.measurePreferredWidth(-1), param2, var7Lifetime2);

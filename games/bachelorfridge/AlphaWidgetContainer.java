@@ -217,7 +217,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         }
     }
 
-    public static void h(int param0) {
+    public static void clearAlphaWidgetSharedAssets(int param0) {
         field_H = null;
         field_E = null;
         field_C = null;

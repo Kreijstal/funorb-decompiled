@@ -171,9 +171,9 @@ final class TBomberAnimation extends EventAnimation {
         if (MoveInfoPanel.usesLimitedContent((byte) -24)) {
           return;
         }
-        fma.registerClientScreen(1, true, CachedRasterTextureProvider.field_o);
-        fma.registerClientScreen(2, true, MoveOrder.field_j);
-        fma.registerClientScreen(4, true, MeshProjectionScratch.field_g);
+        ClientScreenRegistration.registerClientScreen(1, true, CachedRasterTextureProvider.field_o);
+        ClientScreenRegistration.registerClientScreen(2, true, MoveOrder.field_j);
+        ClientScreenRegistration.registerClientScreen(4, true, MeshProjectionScratch.field_g);
     }
 
     static {

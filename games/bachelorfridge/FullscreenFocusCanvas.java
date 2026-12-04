@@ -19,7 +19,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    public static void a(byte param0) {
+    public static void clearFullscreenCanvasSharedAssets(byte param0) {
         if (param0 != 36) {
           ResourceArchive var2 = (ResourceArchive) null;
           FullscreenFocusCanvas.a((ResourceArchive) null, -47);
@@ -81,7 +81,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
           var10 = var8;
           var3 = var10.readUnsignedByte(16711935);
           var10.startBitAccess(1);
-          ld.field_o = ni.a((byte) 41, var10);
+          CreatureActionPanelState.field_o = ni.a((byte) 41, var10);
           AlternateUsernameCredentials.field_l = new int[var3][];
           CreatureRemovalConfirmationDialog.field_i = new PackedCreatureMesh[var3];
           if (param1 < 110) {

@@ -334,7 +334,7 @@ final class GasCloudAnimation extends EventAnimation {
               }
               stackIn_10_0.field_Db = new UiComponent(stackIn_10_3, stackIn_11_4);
               var13.addChildComponent(-1, var13.field_Db);
-              var13.field_Ab = new UiComponent[ld.field_q];
+              var13.field_Ab = new UiComponent[CreatureActionPanelState.field_q];
               var13.field_xb = new UiComponent(0L, (UiComponent) null);
               if ((1 << LoginPacketKind.field_c & var15) != 0) {
                 var13.field_Db.addChildComponent(-1, var13.field_xb);
@@ -358,7 +358,7 @@ final class GasCloudAnimation extends EventAnimation {
               var44.field_Y = 1;
               var45.field_Y = 1;
               var46.field_Y = 1;
-              for (var19_int = 0; var19_int < ld.field_q; var19_int++) {
+              for (var19_int = 0; var19_int < CreatureActionPanelState.field_q; var19_int++) {
                 var13.field_Ab[var19_int] = new UiComponent(0L, (UiComponent) null);
                 if (0 != (var15 & 1 << ClamsEvent.field_v + var19_int)) {
                   var13.field_Db.addChildComponent(-1, var13.field_Ab[var19_int]);
@@ -424,7 +424,7 @@ final class GasCloudAnimation extends EventAnimation {
             var22 = var13.field_Db;
             var13.field_Db.field_p = 0;
             var22.field_sb = 0;
-            for (var23_int = 0; ld.field_q > var23_int; var23_int++) {
+            for (var23_int = 0; CreatureActionPanelState.field_q > var23_int; var23_int++) {
               var13.field_Ab[var23_int].field_v = null;
               var24 = var13.field_Ab[var23_int];
               var13.field_Ab[var23_int].field_p = 0;
@@ -573,7 +573,7 @@ final class GasCloudAnimation extends EventAnimation {
                 var35_int = var35_int + (var54_ref.field_n + LobbyTabPanel.field_d);
               }
               if (null != uha.field_Xb) {
-                for (var37Lifetime1 = 0; var37Lifetime1 < ld.field_q; var37Lifetime1++) {
+                for (var37Lifetime1 = 0; var37Lifetime1 < CreatureActionPanelState.field_q; var37Lifetime1++) {
                   if (uha.field_Xb[var37Lifetime1] != null &&
                     0 != (1 << var37Lifetime1 + ClamsEvent.field_v & var15Lifetime1)) {
                     var43 = uha.field_Xb[var37Lifetime1][255 & var13.field_Eb[var37Lifetime1]];
@@ -590,7 +590,7 @@ final class GasCloudAnimation extends EventAnimation {
                 var13.field_wb.field_kb = var13.field_wb.field_kb + var37Lifetime2;
                 var13.field_Qb.field_kb = var13.field_Qb.field_kb + var37Lifetime2;
                 var13.field_fc.field_kb = var13.field_fc.field_kb + var37Lifetime2;
-                for (var38_int = 0; var38_int < ld.field_q; var38_int++) {
+                for (var38_int = 0; var38_int < CreatureActionPanelState.field_q; var38_int++) {
                   dupTemp$0 = var13.field_Ab[var38_int];
                   dupTemp$0.field_kb = dupTemp$0.field_kb + var37Lifetime2;
                 }
@@ -653,7 +653,7 @@ final class GasCloudAnimation extends EventAnimation {
             if (var14 != 0) {
               p.field_n.field_vb.positionComponentBelow(false, var13, (UiComponent) (var12), 2);
             }
-            for (var35_intLifetime2 = 0; var35_intLifetime2 < ld.field_q; var35_intLifetime2++) {
+            for (var35_intLifetime2 = 0; var35_intLifetime2 < CreatureActionPanelState.field_q; var35_intLifetime2++) {
               if (var13.field_Ab[var35_intLifetime2].field_T) {
                 if (ChatComposerState.field_c == null) {
                   var36 = null;
@@ -665,9 +665,9 @@ final class GasCloudAnimation extends EventAnimation {
                   }
                 }
                 if (var36 != null) {
-                  MusicPatchPcmStream.field_m = kka.field_k[var35_intLifetime2] + " - " + (String) (var36);
+                  MusicPatchPcmStream.field_m = ClientSurfaceAndLobbyLabels.field_k[var35_intLifetime2] + " - " + (String) (var36);
                 } else {
-                  MusicPatchPcmStream.field_m = kka.field_k[var35_intLifetime2];
+                  MusicPatchPcmStream.field_m = ClientSurfaceAndLobbyLabels.field_k[var35_intLifetime2];
                 }
               }
             }
@@ -872,8 +872,8 @@ final class GasCloudAnimation extends EventAnimation {
           ByteStorage.field_c.field_eb = nba.a(false, 8421504, 1, false, 120, 4210752);
           oe.field_c = new UiComponent(0L, (UiComponent) null);
           oe.field_c.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(6316128, 3, 114, 6316128, 1, (byte) 17);
-          kha.field_i = new UiComponent(0L, (UiComponent) null);
-          kha.field_i.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "popup", param2, -54), (byte) -56);
+          PendingFoodItemCount.field_i = new UiComponent(0L, (UiComponent) null);
+          PendingFoodItemCount.field_i.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "popup", param2, -54), (byte) -56);
           var12 = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "popup_mouseover", param2, param0 - 30913), (byte) 125);
           var13 = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "button", param2, -96);
           var14 = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "tab_active", param2, -128), (byte) -29);
@@ -919,7 +919,7 @@ final class GasCloudAnimation extends EventAnimation {
           ClientException.field_c = new UiComponent(0L, AchievementsMenu.field_n);
           ClientException.field_c.inheritComponentStyle(DefeatedCreatureEntry.field_k, 41);
           var16 = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "button_mouseover", param2, param0 - 30928);
-          SpecialOrder.field_o = new LobbyActionMenu(kha.field_i, var12, qs.field_m, DefeatedCreatureEntry.field_k, 3, 2, LobbyTabPanel.field_d, 3, rg.field_h);
+          SpecialOrder.field_o = new LobbyActionMenu(PendingFoodItemCount.field_i, var12, qs.field_m, DefeatedCreatureEntry.field_k, 3, 2, LobbyTabPanel.field_d, 3, rg.field_h);
           WidgetStyle.field_v = new UiComponent(0L, DefeatedCreatureEntry.field_k);
           WidgetStyle.field_v.field_V = 1;
           WidgetStyle.field_v.field_lb = 1;
@@ -955,7 +955,7 @@ final class GasCloudAnimation extends EventAnimation {
           SleepingStatusVisual.field_k.field_V = 1;
           CreaturePoseEffect.field_k = new UiComponent(0L, SleepingStatusVisual.field_k);
           JaggrabDownloader.field_c = new UiComponent(0L, SleepingStatusVisual.field_k);
-          iw.field_a = new UiComponent(0L, TextureShape.field_b);
+          LobbyEntryStyleAndIconState.field_a = new UiComponent(0L, TextureShape.field_b);
           if (param0 != 30869) {
             var19 = (int[]) null;
             GasCloudAnimation.a(93, (IndexedSprite[]) null, (ResourceArchive) null, (ResourceArchive) null, (int[]) null);
@@ -982,10 +982,10 @@ final class GasCloudAnimation extends EventAnimation {
           JaggrabDownloader.field_c.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "redbutton", param2, param0 ^ -30894), (byte) 123);
           JaggrabDownloader.field_c.field_A = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "redbutton_mouseover", param2, -84), (byte) -70);
           JaggrabDownloader.field_c.field_db = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "redbutton_mouseheld", param2, -88), (byte) -106);
-          iw.field_a.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "backbutton", param2, -83), (byte) 106);
-          iw.field_a.field_A = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "backbutton_mouseover", param2, -104), (byte) -72);
-          iw.field_a.field_db = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "backbutton_mouseheld", param2, -80), (byte) -82);
-          iw.field_a.field_X = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "backbutton_disabled", param2, -38), (byte) -92);
+          LobbyEntryStyleAndIconState.field_a.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "backbutton", param2, -83), (byte) 106);
+          LobbyEntryStyleAndIconState.field_a.field_A = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "backbutton_mouseover", param2, -104), (byte) -72);
+          LobbyEntryStyleAndIconState.field_a.field_db = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "backbutton_mouseheld", param2, -80), (byte) -82);
+          LobbyEntryStyleAndIconState.field_a.field_X = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "backbutton_disabled", param2, -38), (byte) -92);
           HailEvent.field_r.field_eb = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "gameoptionbutton", param2, -67), (byte) -26);
           HailEvent.field_r.field_A = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "gameoptionbutton_mouseover", param2, -50), (byte) -61);
           dupTemp$1 = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "gameoptionbutton_active", param2, param0 ^ -30958), (byte) 109);

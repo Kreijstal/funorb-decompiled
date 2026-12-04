@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class gea extends IntrusiveNode {
+final class QuickChatLobbyMessages extends IntrusiveNode {
     int field_h;
     static String field_f;
     static String field_g;
@@ -50,7 +50,7 @@ final class gea extends IntrusiveNode {
         field_g = null;
     }
 
-    private gea() throws Throwable {
+    private QuickChatLobbyMessages() throws Throwable {
         throw new Error();
     }
 

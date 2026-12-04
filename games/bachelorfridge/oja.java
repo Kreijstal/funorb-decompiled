@@ -10,7 +10,7 @@ final class oja {
     static Sprite[] field_f;
     static String field_e;
 
-    public static void a(int param0) {
+    public static void clearLocalizationSharedReferences(int param0) {
         field_e = null;
         field_d = null;
         field_b = null;

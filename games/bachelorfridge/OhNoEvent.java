@@ -31,14 +31,14 @@ final class OhNoEvent extends SpecialEvent {
         SnowAnimation.field_y = null;
         RageSpecial.field_p = null;
         uu.field_vb = null;
-        iw.field_b = null;
-        kka.field_f = null;
-        co.field_b = null;
+        LobbyEntryStyleAndIconState.field_b = null;
+        ClientSurfaceAndLobbyLabels.field_f = null;
+        LobbyOptionAndEffectSprites.field_b = null;
         AccountRequestField.field_b = null;
         DreamsEvent.field_r = null;
         HuffmanCodec.field_a = null;
         AlphaWidgetContainer.field_D = null;
-        lf.field_b = null;
+        FoodListSelectionState.field_b = null;
         DefaultWidgetRenderer.field_h = null;
         BuffVendorAnimation.field_C = null;
         PlayerContextMenu.field_h = null;
@@ -86,13 +86,13 @@ final class OhNoEvent extends SpecialEvent {
         MiniCreatureStatsPanel.field_h = null;
         IterableDualLinkDeque.field_d = null;
         SleepAnimation.field_y = null;
-        ip.field_f = null;
+        RisingBeamAnimation.field_f = null;
         BoardTileShadowSprites.field_a = null;
         if (param0 == 34) {
           DelegatingCanvas.field_c = null;
           FreezerAssetLoader.field_l = null;
           CurryArenaTheme.field_g = null;
-          ld.field_l = null;
+          CreatureActionPanelState.field_l = null;
           fw.field_f = null;
           sv.field_c = null;
           HuffmanCodec.field_b = null;
@@ -104,7 +104,7 @@ final class OhNoEvent extends SpecialEvent {
         DelegatingCanvas.field_c = null;
         FreezerAssetLoader.field_l = null;
         CurryArenaTheme.field_g = null;
-        ld.field_l = null;
+        CreatureActionPanelState.field_l = null;
         fw.field_f = null;
         sv.field_c = null;
         HuffmanCodec.field_b = null;

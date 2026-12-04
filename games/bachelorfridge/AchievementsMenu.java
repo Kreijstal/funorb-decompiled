@@ -29,10 +29,10 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             return true;
           }
           if (MoveInfoPanel.usesLimitedContent((byte) -24) &&
-            bia.field_f[param0]) {
+            LobbyListAndActionState.field_f[param0]) {
             return false;
           }
-          return !hp.isPackedBitSet(param0, (byte) -99, lv.field_l) ? true : false;
+          return !hp.isPackedBitSet(param0, (byte) -99, BoardTileChangeSequence.field_l) ? true : false;
         }
         return hp.isPackedBitSet(param0, (byte) -102, TextureLine.field_i);
     }
@@ -61,7 +61,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
         this.drawAchievementGrid(true);
         this.drawAchievementDetails(param0 - 2);
         this.drawEnabledMenuButtons(true);
-        EmbossOperator.field_n.drawParagraph(kw.field_m, 89, 340, 250, 100, 10, -1, 1, 0, 12);
+        EmbossOperator.field_n.drawParagraph(LobbyChatHistoryState.field_m, 89, 340, 250, 100, 10, -1, 1, 0, 12);
         if (param0 != 9) {
           this.field_m = (String) null;
         }
@@ -326,7 +326,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
     final void updateMenu(int param0) {
         int var2;
         this.field_p = this.findAchievementAtPoint((byte) -117, CreatureProfileDialog.field_p, PointerYAndBoardTileState.field_m);
-        if (1 == lf.field_c) {
+        if (1 == FoodListSelectionState.field_c) {
           ol.playSoundEffect(AirstrikeSpecial.field_r[0], true);
           var2 = this.findAchievementAtPoint((byte) -123, PointerXState.field_a, QuickChatCategoryDefinition.field_r);
           if (this.field_t == var2) {

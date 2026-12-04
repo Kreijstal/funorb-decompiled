@@ -93,7 +93,7 @@ final class oa extends UiComponent {
           if (!param0) {
             return this.field_zb;
           }
-          if (lf.field_c == 0) {
+          if (FoodListSelectionState.field_c == 0) {
             return this.field_zb;
           }
           if (this.field_R != 0) {
@@ -108,7 +108,7 @@ final class oa extends UiComponent {
             if (!param0) {
               return this.field_zb;
             }
-            if (lf.field_c == 0) {
+            if (FoodListSelectionState.field_c == 0) {
               return this.field_zb;
             }
             if (this.field_R != 0) {

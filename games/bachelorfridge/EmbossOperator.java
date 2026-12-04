@@ -142,7 +142,7 @@ final class EmbossOperator extends TextureOperator {
         }
     }
 
-    public static void f(byte param0) {
+    public static void clearEmbossOperatorSharedAssets(byte param0) {
         if (param0 < 75) {
           Sprite var2 = (Sprite) null;
           EmbossOperator.a(-79, (byte) 41, 48, -26, -58, (Sprite) null);

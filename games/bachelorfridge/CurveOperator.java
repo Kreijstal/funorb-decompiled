@@ -267,7 +267,7 @@ final class CurveOperator extends TextureOperator {
         if (this.field_n == 2) {
           this.extrapolateCurveEndpoints(false);
         }
-        gea.initializeTextureSineAndCosineTables(param0 ^ -4293);
+        QuickChatLobbyMessages.initializeTextureSineAndCosineTables(param0 ^ -4293);
         this.buildCurveLookupTable(0);
     }
 

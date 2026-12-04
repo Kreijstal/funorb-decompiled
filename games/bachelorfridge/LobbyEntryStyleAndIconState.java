@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class iw {
+final class LobbyEntryStyleAndIconState {
     static UiComponent field_a;
     static IndexedSprite[] field_b;
 
@@ -334,14 +334,14 @@ final class iw {
     final static void initializeLobbyChatHistory(int param0, byte param1) {
         if (param1 < -8) {
           ProceduralTextureGraph.field_t = param0;
-          kw.field_k = new LobbyChatEntry[15 * param0];
+          LobbyChatHistoryState.field_k = new LobbyChatEntry[15 * param0];
           oma.field_a = new int[3];
           qs.field_n = 0;
           return;
         }
         field_a = (UiComponent) null;
         ProceduralTextureGraph.field_t = param0;
-        kw.field_k = new LobbyChatEntry[15 * param0];
+        LobbyChatHistoryState.field_k = new LobbyChatEntry[15 * param0];
         oma.field_a = new int[3];
         qs.field_n = 0;
     }
