@@ -150,7 +150,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               var9.field_B[var10_int] = 0;
             }
           }
-          var10 = CheckboxWidget.a(16, var8, 16776960, (byte) 100);
+          var10 = CheckboxWidget.createColoredSpriteOutline(16, var8, 16776960, (byte) 100);
           var11 = -var8.field_y + param3.field_y >> 1;
           var12 = param3.field_v - var8.field_v >> 1;
           var13 = HorizontalScrollbar.createSpriteOutlineMask((byte) -112, 4, var9);
@@ -165,7 +165,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var15.makeTransparentPixelsOpaque();
           var16 = param3.copy();
           var16.bindAsRenderTarget();
-          CheckboxWidget.a(8, var8, 12690143, (byte) -59).drawAdditive(var11, var12, 32);
+          CheckboxWidget.createColoredSpriteOutline(8, var8, 12690143, (byte) -59).drawAdditive(var11, var12, 32);
           var8.draw(var11, var12);
           var10.field_w = var10.field_w + var11;
           var10.field_A = var10.field_A + var12;

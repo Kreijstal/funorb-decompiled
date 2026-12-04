@@ -23,7 +23,7 @@ final class InsetIconLabelRenderer implements WidgetRenderer {
     static int field_t;
     static String field_n;
 
-    final static void a(int param0, int param1) {
+    final static void markReachableDungeonRoomTypes(int param0, int param1) {
         RuntimeException decompiledCaughtException = null;
         int var2_int = 0;
         RuntimeException var2 = null;
@@ -45,18 +45,18 @@ final class InsetIconLabelRenderer implements WidgetRenderer {
               continue;
             }
             if (var2_int % 7 > 0) {
-              DisplayNameAvailabilityCheck.a(var2_int, -1 + var2_int, (byte) 69, var2_int - 1 - var2_int / 7);
+              DisplayNameAvailabilityCheck.enqueueUnvisitedConnectedRoom(var2_int, -1 + var2_int, (byte) 69, var2_int - 1 - var2_int / 7);
             }
             if (var2_int % 7 < 6) {
-              DisplayNameAvailabilityCheck.a(var2_int, var2_int + 1, (byte) 114, -(var2_int / 7) + var2_int);
+              DisplayNameAvailabilityCheck.enqueueUnvisitedConnectedRoom(var2_int, var2_int + 1, (byte) 114, -(var2_int / 7) + var2_int);
             }
             if (var2_int > 6) {
-              DisplayNameAvailabilityCheck.a(var2_int, -7 + var2_int, (byte) 71, var2_int - 7 + 42);
+              DisplayNameAvailabilityCheck.enqueueUnvisitedConnectedRoom(var2_int, -7 + var2_int, (byte) 71, var2_int - 7 + 42);
             }
             if (42 <= var2_int) {
               continue;
             }
-            DisplayNameAvailabilityCheck.a(var2_int, 7 + var2_int, (byte) 115, var2_int + 42);
+            DisplayNameAvailabilityCheck.enqueueUnvisitedConnectedRoom(var2_int, 7 + var2_int, (byte) 115, var2_int + 42);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

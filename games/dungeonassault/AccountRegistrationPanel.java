@@ -20,7 +20,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         if (param0 > -107) {
           field_P = (int[]) null;
         }
-        return MembershipBenefitsResources.isAppletStartupMarkerSet(DebouncedFieldValidator.c(true), 2);
+        return MembershipBenefitsResources.isAppletStartupMarkerSet(DebouncedFieldValidator.getActiveApplet(true), 2);
     }
 
     private final String getLinkCloseMarkup(byte param0) {
@@ -81,7 +81,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         RuntimeException var6 = null;
         try {
           if (this.field_V == param0) {
-            RaidRankingsQueue.c(param1 + 218);
+            RaidRankingsQueue.showGuestPlayConfirmation(param1 + 218);
           } else {
             if (this.field_N == param0) {
               discarded$1 = this.submitRegistration((byte) -124);
@@ -193,14 +193,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         try {
           if (param0 != 0) {
             if (param0 == 1) {
-              MasteryOrbWidget.a("privacy.ws", (byte) 58);
+              MasteryOrbWidget.queuePolicyPageNavigation("privacy.ws", (byte) 58);
             } else {
               if (param0 == 2) {
-                MasteryOrbWidget.a("conduct.ws", (byte) 58);
+                MasteryOrbWidget.queuePolicyPageNavigation("conduct.ws", (byte) 58);
               }
             }
           } else {
-            MasteryOrbWidget.a("terms.ws", (byte) 58);
+            MasteryOrbWidget.queuePolicyPageNavigation("terms.ws", (byte) 58);
           }
           if (param2 != 126) {
             this.field_K = (ValidatedTextField) null;

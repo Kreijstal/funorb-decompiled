@@ -224,7 +224,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
               stackIn_19_0 = this.field_w;
               stackIn_19_1 = this.field_t;
               stackIn_20_2 = !(param0);
-              TextFieldRenderer.a(stackIn_19_0, stackIn_19_1, stackIn_20_2, RaidPartySelectionState.field_c);
+              TextFieldRenderer.submitRaidPartySelection(stackIn_19_0, stackIn_19_1, stackIn_20_2, RaidPartySelectionState.field_c);
             }
           }
         }
@@ -460,9 +460,9 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
           this.field_f.addFirst(this.field_p, false);
           this.field_f.addFirst(this.field_o, false);
           this.refreshStableRaiders((PlayerDungeonProfile) null, 83);
-          this.field_m = DungeonMaskArtwork.a(10449103, 72, 6, 72, (byte) -102);
-          this.field_n = DungeonMaskArtwork.a(255, 72, 12, 72, (byte) 71);
-          this.field_u = DungeonMaskArtwork.a(16711680, 72, 12, 72, (byte) -83);
+          this.field_m = DungeonMaskArtwork.createGradientHighlightFrame(10449103, 72, 6, 72, (byte) -102);
+          this.field_n = DungeonMaskArtwork.createGradientHighlightFrame(255, 72, 12, 72, (byte) 71);
+          this.field_u = DungeonMaskArtwork.createGradientHighlightFrame(16711680, 72, 12, 72, (byte) -83);
           RaidPartySelectionState.field_c = new boolean[8];
           this.field_o.field_w = false;
           AlphaWidgetContainer.field_J = 0;

@@ -62,7 +62,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (!this.field_M) {
                     QueuedBinaryServiceSubmission.a(param1 - 178);
                   } else {
-                    RaidRankingsQueue.c(param1 + 218);
+                    RaidRankingsQueue.showGuestPlayConfirmation(param1 + 218);
                   }
                 }
               }
@@ -230,7 +230,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (param0 != -24327) {
           return;
         }
-        if (OverlayActionState.a((byte) 118) ||
+        if (OverlayActionState.isLeaderboardLoginMode((byte) 118) ||
           !(this.field_O.field_w.length() <= 0) &&
           !(this.field_R.field_w.length() <= 0)) {
           InteractiveWidget.submitLoginFields(this.field_R.field_w, 11, this.field_O.field_w);
@@ -346,7 +346,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_v = this.field_v + (5 + var7.textHeight(this.field_S, -40 + this.field_x, var7.field_H));
           }
           var8 = RoomConstructionOptionWidget.field_T;
-          var9 = QuickChatPhraseRepository.readRememberedLoginMethod(DebouncedFieldValidator.c(true), -119);
+          var9 = QuickChatPhraseRepository.readRememberedLoginMethod(DebouncedFieldValidator.getActiveApplet(true), -119);
           if (RememberedLoginMethod.field_e == var9) {
             var8 = DisplayNameAvailabilityCheck.field_e;
           } else {

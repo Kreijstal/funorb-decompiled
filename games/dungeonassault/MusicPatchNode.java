@@ -44,7 +44,7 @@ final class MusicPatchNode extends IntrusiveNode {
         this.field_v = null;
     }
 
-    final static void a(String param0, int param1, boolean param2, String param3) {
+    final static void beginLoginWithCredentials(String param0, int param1, boolean param2, String param3) {
         try {
           FullscreenFocusCanvas.field_i = param0;
           DiskArchiveRequest.field_C = param3;

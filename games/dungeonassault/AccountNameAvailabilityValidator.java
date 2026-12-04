@@ -119,16 +119,16 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final static boolean d(byte param0) {
+    final static boolean pollLengthPrefixedGamePacket(byte param0) {
         if (-1 == AchievementDisplayState.field_b) {
-          if (!DraggableWidgetContainer.a(-12929, 1)) {
+          if (!DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, 1)) {
             return false;
           }
           AchievementDisplayState.field_b = IntHashTable.field_c.readUnsignedByte(true);
           IntHashTable.field_c.position = 0;
         }
         if (AchievementDisplayState.field_b == -2) {
-          if (!DraggableWidgetContainer.a(-12929, 2)) {
+          if (!DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, 2)) {
             return false;
           }
           AchievementDisplayState.field_b = IntHashTable.field_c.readUnsignedShort(0);
@@ -137,7 +137,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         if (param0 > -59) {
           field_q = (long[]) null;
         }
-        return DraggableWidgetContainer.a(-12929, AchievementDisplayState.field_b);
+        return DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, AchievementDisplayState.field_b);
     }
 
     final static boolean d(boolean param0) {

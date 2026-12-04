@@ -132,7 +132,7 @@ public final class DungeonAssault extends NetworkGameClient {
             var9.field_v = GzipDecompressor.a(0, new Random());
             for (var4 = 0; 49 > var4; var4++) {
               stackIn_112_0 = 0;
-              stackIn_112_1 = DraggableWidgetContainer.b(0, 5);
+              stackIn_112_1 = DraggableWidgetContainer.nextDungeonRandomInt(0, 5);
               if (stackIn_112_0 == stackIn_112_1 &&
                 var9.field_h[var4].field_a == 0) {
                 var9.field_h[var4] = new DungeonTileState(ModalDialogHost.nextDungeonRandomIntInRange(37, false, 4));
@@ -311,7 +311,7 @@ public final class DungeonAssault extends NetworkGameClient {
                     this.updateScreensAndTransitions(false, (byte) -69);
                   } else {
                     if (~TextTemplateVariables.field_a == ~TextTemplateVariables.field_e) {
-                      var2_int = TextLayout.d(4570);
+                      var2_int = TextLayout.pollNoticeMenuSelection(4570);
                       if (var2_int == 1) {
                         CurrentRaidView.setLoadingPhase(RichTextWidget.field_Q, 53, 0);
                       }
@@ -330,7 +330,7 @@ public final class DungeonAssault extends NetworkGameClient {
                       DungeonGridDimensions.exitFullscreen(930);
                     }
                     if (var2_int == 2) {
-                      WeightedLruCache.openQuitPage((byte) 120, DebouncedFieldValidator.c(true));
+                      WeightedLruCache.openQuitPage((byte) 120, DebouncedFieldValidator.getActiveApplet(true));
                     }
                   }
                   this.updateScreensAndTransitions(true, (byte) -69);
@@ -338,7 +338,7 @@ public final class DungeonAssault extends NetworkGameClient {
               } else {
                 DualLinkDeque.c((byte) 126);
                 if (~TextTemplateVariables.field_e == ~TextTemplateVariables.field_a) {
-                  var2_int = DungeonMaskArtwork.b(12210);
+                  var2_int = DungeonMaskArtwork.pollOverlayChoiceAction(12210);
                   if (var2_int == 2) {
                     DungeonGridDimensions.exitFullscreen(930);
                   } else {
@@ -515,7 +515,7 @@ public final class DungeonAssault extends NetworkGameClient {
           }
           stackIn_254_0Lifetime1 = 0;
           stackIn_254_1Lifetime1 = 0;
-          AccountCreationService.a(stackIn_254_0Lifetime1, stackIn_254_1Lifetime1);
+          AccountCreationService.flushOutgoingGamePackets(stackIn_254_0Lifetime1, stackIn_254_1Lifetime1);
           if (ClientSceneResources.canAttemptAutomaticReconnect(81)) {
             var2_intLifetime2 = this.reconnectAndResendRequests((byte) 101);
             if (var2_intLifetime2 == 0 ||
@@ -544,7 +544,7 @@ public final class DungeonAssault extends NetworkGameClient {
               var3Lifetime1 = 0;
             }
             if (var3Lifetime1 != 0) {
-              TextLayout.a(-1);
+              TextLayout.showLoginAfterConnectionReset(-1);
               return;
             }
           }
@@ -1076,7 +1076,7 @@ public final class DungeonAssault extends NetworkGameClient {
         try {
           var11 = InstructionsScreen.getActiveCanvas(false);
           if (DeferredGamePacket.shouldDrawStartupScreen((byte) 72)) {
-            DungeonMaskArtwork.a((byte) -101, IntrusiveDeque.f(20), var11);
+            DungeonMaskArtwork.drawStartupScreenToCanvas((byte) -101, IntrusiveDeque.hasCanvasFocus(20), var11);
             return;
           }
           if (!ConnectionStage.field_h) {
@@ -1093,7 +1093,7 @@ public final class DungeonAssault extends NetworkGameClient {
           }
           RaidRankingsQueue.field_k = RaidRankingsQueue.field_k + 1;
           if (~TextTemplateVariables.field_a != ~ViewportSizingController.field_n) {
-            BoundedRandomAccessFile.a((byte) -24, ClientScreenTransitionState.field_b, true);
+            BoundedRandomAccessFile.updateSelectedMenuScreen((byte) -24, ClientScreenTransitionState.field_b, true);
             if (DiskArchiveRequest.field_G != null) {
               DiskArchiveRequest.field_G.drawScreenWipe(true, RoomDetailsTooltip.field_f);
               RoomDetailsTooltip.field_f = RoomDetailsTooltip.field_f + 1;
@@ -1104,8 +1104,8 @@ public final class DungeonAssault extends NetworkGameClient {
           }
           if (DungeonGridDimensions.a((byte) 35)) {
             SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c);
-            var3_int = 15 + ChatMessage.a((byte) -105);
-            var4_int = 30 + KeyboardInput.b(4);
+            var3_int = 15 + ChatMessage.getMenuOverlayTextWidth((byte) -105);
+            var4_int = 30 + KeyboardInput.getMenuOverlayTextHeight(4);
             TextTemplateVariables.a(DefaultWidgetThemeAccess.a((byte) 13), var3_int, var4_int, (byte) -127);
             TextHotspotBounds.drawGameOverlayChoices((byte) -119);
           }

@@ -64,7 +64,7 @@ class WidgetTreeNode extends ProgressRequestSupport {
     private int field_J;
     static int field_z;
 
-    final void a(int param0, boolean param1) {
+    final void layoutWidgetTreeToRaster(int param0, boolean param1) {
         LinearSliderRenderer.field_a = !param1 ? true : false;
         CachedArchiveSource.field_i = !param1 ? true : false;
         this.updateWidgetTreeLayout(SoftwareRasterizer.field_c, 0, 7183, 0, true, SoftwareRasterizer.field_i);
@@ -308,7 +308,7 @@ class WidgetTreeNode extends ProgressRequestSupport {
         }
     }
 
-    final void b(boolean param0, int param1) {
+    final void drawWidgetTreeToRaster(boolean param0, int param1) {
         if (param1 < 59) {
           WidgetTreeNode.releaseDeclaredStaticReferences(124);
         }

@@ -329,7 +329,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             this.field_i = true;
             System.out.println("error_game_" + param1);
             try {
-              JavaScriptBridge.callWithoutArguments((byte) -21, DebouncedFieldValidator.c(true), "loggedout");
+              JavaScriptBridge.callWithoutArguments((byte) -21, DebouncedFieldValidator.getActiveApplet(true), "loggedout");
               if (param0 != -112) {
                 this.processClientTick(116);
               }
@@ -836,7 +836,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               CipherPacketBuffer.field_s = param6;
               RememberedLoginMethod.field_c = this;
               MeshCoordinateDecoding.field_Gb = 0;
-              TextHotspotBounds.field_q = DebouncedFieldValidator.c(true);
+              TextHotspotBounds.field_q = DebouncedFieldValidator.getActiveApplet(true);
               dupTemp$0 = new PlatformTaskDispatcher(param0, param2, param5, true);
               SavedRasterState.field_A = dupTemp$0;
               ImageProducerRasterBuffer.field_o = dupTemp$0;

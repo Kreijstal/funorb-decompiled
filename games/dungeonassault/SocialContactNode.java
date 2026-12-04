@@ -36,7 +36,7 @@ final class SocialContactNode extends WidgetTreeNode {
             SoftwareRasterizer.drawHorizontalLine(param3, var4_int, 200, 0);
             var4_int += 5;
           }
-          var5 = DialControlRenderer.a(param1.field_f, new int[]{194}, -65, ChatMessage.field_b);
+          var5 = DialControlRenderer.wrapTextToWidthLimits(param1.field_f, new int[]{194}, -65, ChatMessage.field_b);
           var4_int = var4_int + (param0 + ChatMessage.field_b.field_H);
           var6 = var5;
           for (var7 = 0; var7 < var6.length; var7++) {
@@ -70,16 +70,16 @@ final class SocialContactNode extends WidgetTreeNode {
           PacketBuffer.loadGameInterfaceText(PacketBuffer.field_k, false);
           PacketBuffer.field_k = null;
           QuickChatPhraseDefinition.resetFrameTimingHistory(0);
-          SecondaryNodeDequeIterator.field_i = MidiNoteMask.a(3, (byte) 34);
-          DungeonMusicAndMenuResources.field_e = MidiNoteMask.a(4, (byte) 34);
+          SecondaryNodeDequeIterator.field_i = MidiNoteMask.openStandardResourceArchive(3, (byte) 34);
+          DungeonMusicAndMenuResources.field_e = MidiNoteMask.openStandardResourceArchive(4, (byte) 34);
           RaiderSelectionWidget.field_Z = RenownRankingsScreen.openGameResourceArchive(true, 9, false, false, true);
-          DungeonWidgetContainer.field_A = MidiNoteMask.a(10, (byte) 34);
+          DungeonWidgetContainer.field_A = MidiNoteMask.openStandardResourceArchive(10, (byte) 34);
           ImageProducerRasterBuffer.field_p = RenownRankingsScreen.openGameResourceArchive(true, 11, false, false, true);
           SpriteDecodeBufferCleanup.field_a = RenownRankingsScreen.openGameResourceArchive(true, 12, false, false, true);
-          GuestPlayConfirmationForm.field_W = MidiNoteMask.a(13, (byte) 34);
-          DualLinkNode.field_r = MidiNoteMask.a(14, (byte) 34);
-          AsyncUrlDownload.field_k = MidiNoteMask.a(15, (byte) 34);
-          ArchiveLoadStep.field_t = MidiNoteMask.a(16, (byte) 34);
+          GuestPlayConfirmationForm.field_W = MidiNoteMask.openStandardResourceArchive(13, (byte) 34);
+          DualLinkNode.field_r = MidiNoteMask.openStandardResourceArchive(14, (byte) 34);
+          AsyncUrlDownload.field_k = MidiNoteMask.openStandardResourceArchive(15, (byte) 34);
+          ArchiveLoadStep.field_t = MidiNoteMask.openStandardResourceArchive(16, (byte) 34);
           MatchingFieldValidator.field_s = new ArchiveLoadQueue(75);
           var1 = -17 / ((3 - param0) / 44);
           MatchingFieldValidator.field_s.queueNamedArchiveGroup(AnimatedTooltipDisplay.field_w, "basic", SpriteFrameSkin.field_c, StripedProgressWidget.field_I, -108);
@@ -101,16 +101,16 @@ final class SocialContactNode extends WidgetTreeNode {
           MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, ProgressLookupRequest.field_m, DungeonMusicAndMenuResources.field_e);
           return;
         }
-        SecondaryNodeDequeIterator.field_i = MidiNoteMask.a(3, (byte) 34);
-        DungeonMusicAndMenuResources.field_e = MidiNoteMask.a(4, (byte) 34);
+        SecondaryNodeDequeIterator.field_i = MidiNoteMask.openStandardResourceArchive(3, (byte) 34);
+        DungeonMusicAndMenuResources.field_e = MidiNoteMask.openStandardResourceArchive(4, (byte) 34);
         RaiderSelectionWidget.field_Z = RenownRankingsScreen.openGameResourceArchive(true, 9, false, false, true);
-        DungeonWidgetContainer.field_A = MidiNoteMask.a(10, (byte) 34);
+        DungeonWidgetContainer.field_A = MidiNoteMask.openStandardResourceArchive(10, (byte) 34);
         ImageProducerRasterBuffer.field_p = RenownRankingsScreen.openGameResourceArchive(true, 11, false, false, true);
         SpriteDecodeBufferCleanup.field_a = RenownRankingsScreen.openGameResourceArchive(true, 12, false, false, true);
-        GuestPlayConfirmationForm.field_W = MidiNoteMask.a(13, (byte) 34);
-        DualLinkNode.field_r = MidiNoteMask.a(14, (byte) 34);
-        AsyncUrlDownload.field_k = MidiNoteMask.a(15, (byte) 34);
-        ArchiveLoadStep.field_t = MidiNoteMask.a(16, (byte) 34);
+        GuestPlayConfirmationForm.field_W = MidiNoteMask.openStandardResourceArchive(13, (byte) 34);
+        DualLinkNode.field_r = MidiNoteMask.openStandardResourceArchive(14, (byte) 34);
+        AsyncUrlDownload.field_k = MidiNoteMask.openStandardResourceArchive(15, (byte) 34);
+        ArchiveLoadStep.field_t = MidiNoteMask.openStandardResourceArchive(16, (byte) 34);
         MatchingFieldValidator.field_s = new ArchiveLoadQueue(75);
         var1Lifetime1 = -17 / ((3 - param0) / 44);
         MatchingFieldValidator.field_s.queueNamedArchiveGroup(AnimatedTooltipDisplay.field_w, "basic", SpriteFrameSkin.field_c, StripedProgressWidget.field_I, -108);
@@ -147,17 +147,17 @@ final class SocialContactNode extends WidgetTreeNode {
     }
 
     final static void g(int param0) {
-        TextFieldRenderer.a((byte) 86, 8, QuickChatPhraseRepository.field_e);
+        TextFieldRenderer.defineMenuScreenActions((byte) 86, 8, QuickChatPhraseRepository.field_e);
         if (param0 != 1) {
           field_Gb = (String[]) null;
           if (FixedPointVector3.a(false)) {
             return;
           }
-          TextFieldRenderer.a((byte) 37, 1, NetworkGameClient.field_B);
+          TextFieldRenderer.defineMenuScreenActions((byte) 37, 1, NetworkGameClient.field_B);
           return;
         }
         if (!FixedPointVector3.a(false)) {
-          TextFieldRenderer.a((byte) 37, 1, NetworkGameClient.field_B);
+          TextFieldRenderer.defineMenuScreenActions((byte) 37, 1, NetworkGameClient.field_B);
           return;
         }
     }

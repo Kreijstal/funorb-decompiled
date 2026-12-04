@@ -56,7 +56,7 @@ final class ProgressLookupRequest extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void sortAndLimitRankingsRows(int param0, int param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -79,7 +79,7 @@ final class ProgressLookupRequest extends IntrusiveNode {
         }
     }
 
-    final static void a(String param0, boolean param1, int param2, float param3) {
+    final static void drawLoadingProgressDialog(String param0, boolean param1, int param2, float param3) {
         try {
           if (null == MusicPatchPcmStream.field_r) {
             MusicPatchPcmStream.field_r = new ProgressDialog(IndexedParticleEmitter.field_w, DecodedSpritePixelBuffers.field_o);

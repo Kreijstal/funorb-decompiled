@@ -81,7 +81,7 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static boolean a(boolean param0, CharSequence param1, byte param2) {
+    final static boolean hasValidDisplayNameStructure(boolean param0, CharSequence param1, byte param2) {
         int var7 = 0;
         RuntimeException stackIn_37_0 = null;
         StringBuilder stackIn_37_1 = null;
@@ -147,9 +147,9 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    final static ResourceArchive a(int param0, byte param1) {
+    final static ResourceArchive openStandardResourceArchive(int param0, byte param1) {
         if (param1 != 34) {
-          MidiNoteMask.a(109, (byte) -40);
+          MidiNoteMask.openStandardResourceArchive(109, (byte) -40);
         }
         return CachedResourceArchiveFactory.createCachedResourceArchive(false, 1, true, param0, param1 + 27813, false);
     }

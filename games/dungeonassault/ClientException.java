@@ -234,7 +234,7 @@ final class ClientException extends RuntimeException {
             var6 = var6 | 16;
           }
           DungeonRoomType.field_B.writeByte(6, var6);
-          var7 = MenuTextAndBackdropSupport.readSavedAppletSettings(DebouncedFieldValidator.c(true), (byte) 98);
+          var7 = MenuTextAndBackdropSupport.readSavedAppletSettings(DebouncedFieldValidator.getActiveApplet(true), (byte) 98);
           if (null == var7) {
             var7 = "";
           }
@@ -242,9 +242,9 @@ final class ClientException extends RuntimeException {
           if (null != VerticalScrollbar.field_E) {
             DungeonRoomType.field_B.writePrefixedString(2, VerticalScrollbar.field_E);
           }
-          MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, MembershipBenefitsResources.field_c, (byte) -114, GameRequestBuffers.field_c);
+          MusicPatchEnvelope.writeEncryptedCredentialPayload(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, MembershipBenefitsResources.field_c, (byte) -114, GameRequestBuffers.field_c);
           DungeonRoomType.field_B.backpatchShortLength(-var5_int + DungeonRoomType.field_B.position, 1);
-          AccountCreationService.a(0, -1);
+          AccountCreationService.flushOutgoingGamePackets(0, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

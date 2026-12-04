@@ -152,7 +152,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
 
     public final void onWidgetActivated(InteractiveWidget param0, byte param1, int param2, int param3, int param4) {
         if (this.field_Wb) {
-          SkinnedButtonRenderer.a(false, 2591221, true);
+          SkinnedButtonRenderer.openLoginDialogForMode(false, 2591221, true);
           return;
         }
         try {

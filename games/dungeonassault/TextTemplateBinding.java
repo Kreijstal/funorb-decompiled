@@ -24,7 +24,7 @@ final class TextTemplateBinding {
         }
     }
 
-    final static String a(byte param0, int param1, int param2, int param3) {
+    final static String formatGameTimestamp(byte param0, int param1, int param2, int param3) {
         long var4 = 0L;
         String var6 = null;
         String var6Lifetime1;
@@ -34,7 +34,7 @@ final class TextTemplateBinding {
           var6 = java.text.DateFormat.getDateTimeInstance(param2, param1).format(new Date(var4));
           return var6;
         }
-        TextTemplateBinding.a((byte) 65, -82, -76, 109);
+        TextTemplateBinding.formatGameTimestamp((byte) 65, -82, -76, 109);
         var4Lifetime1 = 60000L * ((long)param3 + 16912800L);
         var6Lifetime1 = java.text.DateFormat.getDateTimeInstance(param2, param1).format(new Date(var4Lifetime1));
         return var6Lifetime1;

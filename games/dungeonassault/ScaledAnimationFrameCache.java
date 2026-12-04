@@ -39,7 +39,7 @@ final class ScaledAnimationFrameCache extends IntrusiveNode {
     }
 
     final static void a(boolean param0, byte param1) {
-        HighscorePlayerNameRecord.a(false, param0, true);
+        HighscorePlayerNameRecord.drawDialogBackdropAndLayers(false, param0, true);
         if (param1 >= 117) {
           return;
         }

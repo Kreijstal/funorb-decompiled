@@ -39,7 +39,7 @@ final class FullscreenNoticeType {
             }
             return !(param2 >= param3);
           }
-          FullscreenNoticeType.a((byte) -57, 96);
+          FullscreenNoticeType.applyPackedSocialSettings((byte) -57, 96);
           var4Lifetime3 = CrossfadingMidiPcmStream.field_w[param2] + DungeonMaskArtwork.field_d[param2] + IntrusiveNodeHashTable.field_m[param2];
           var5Lifetime3 = DungeonMaskArtwork.field_d[param3] - (-IntrusiveNodeHashTable.field_m[param3] - CrossfadingMidiPcmStream.field_w[param3]);
           if (var5Lifetime3 > var4Lifetime3) {
@@ -73,7 +73,7 @@ final class FullscreenNoticeType {
           }
           return !(param2 >= param3);
         }
-        FullscreenNoticeType.a((byte) -57, 96);
+        FullscreenNoticeType.applyPackedSocialSettings((byte) -57, 96);
         var4Lifetime2 = CrossfadingMidiPcmStream.field_w[param2] + DungeonMaskArtwork.field_d[param2] + IntrusiveNodeHashTable.field_m[param2];
         var5Lifetime2 = DungeonMaskArtwork.field_d[param3] - (-IntrusiveNodeHashTable.field_m[param3] - CrossfadingMidiPcmStream.field_w[param3]);
         if (var5Lifetime2 > var4Lifetime2) {
@@ -92,7 +92,7 @@ final class FullscreenNoticeType {
         throw new IllegalStateException();
     }
 
-    final static void a(byte param0, int param1) {
+    final static void applyPackedSocialSettings(byte param0, int param1) {
         UiWidget.field_k = (param1 & 54) >> 4;
         ClientSoundAndTextSupport.field_d = (12 & param1) >> 2;
         if (param0 >= -58) {

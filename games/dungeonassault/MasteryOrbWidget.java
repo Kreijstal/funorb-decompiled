@@ -9,12 +9,12 @@ final class MasteryOrbWidget extends DungeonImageButton {
     int field_O;
     static String field_P;
 
-    final static void a(String param0, byte param1) {
+    final static void queuePolicyPageNavigation(String param0, byte param1) {
         try {
           DungeonConstructionBudget.field_d = param0;
           DungeonFrameDrawing.a(93, 12);
           if (param1 != 58) {
-            MasteryOrbWidget.f(87);
+            MasteryOrbWidget.releaseIntroSlideshowResources(87);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "lk.F(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -36,7 +36,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
     MasteryOrbWidget(int param0, int param1, int param2, int param3, int param4) {
         super(param0, param1, param2, param3, 0);
         this.field_O = param4;
-        this.g(255);
+        this.refreshMasteryOrbArtwork(255);
     }
 
     public static void clearMasteryOrbStatics(int param0) {
@@ -47,11 +47,11 @@ final class MasteryOrbWidget extends DungeonImageButton {
           return;
         }
         String var2 = (String) null;
-        MasteryOrbWidget.a((String) null, (byte) -122);
+        MasteryOrbWidget.queuePolicyPageNavigation((String) null, (byte) -122);
         field_P = null;
     }
 
-    final void g(int param0) {
+    final void refreshMasteryOrbArtwork(int param0) {
         String var9 = null;
         String var10 = null;
         String var11 = null;
@@ -115,8 +115,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
               this.field_H.field_A = this.field_x - var7 >> 1;
               this.field_z.field_w = 60;
               this.field_z.field_A = this.field_x - var7 >> 1;
-              this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
-              this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
+              this.field_I = CheckboxWidget.createColoredSpriteOutline(16, this.field_z, param0, (byte) -33);
+              this.field_N = CheckboxWidget.createColoredSpriteOutline(16, this.field_H, 16711680, (byte) -18);
               return;
             }
             DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
@@ -133,8 +133,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_H.field_A = this.field_x - var7 >> 1;
             this.field_z.field_w = 60;
             this.field_z.field_A = this.field_x - var7 >> 1;
-            this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
-            this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
+            this.field_I = CheckboxWidget.createColoredSpriteOutline(16, this.field_z, param0, (byte) -33);
+            this.field_N = CheckboxWidget.createColoredSpriteOutline(16, this.field_H, 16711680, (byte) -18);
             return;
           }
           if (!AchievementIconEntry.field_m[this.field_O]) {
@@ -168,8 +168,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
               this.field_H.field_A = this.field_x - var7Lifetime2 >> 1;
               this.field_z.field_w = 60;
               this.field_z.field_A = this.field_x - var7Lifetime2 >> 1;
-              this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
-              this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
+              this.field_I = CheckboxWidget.createColoredSpriteOutline(16, this.field_z, param0, (byte) -33);
+              this.field_N = CheckboxWidget.createColoredSpriteOutline(16, this.field_H, 16711680, (byte) -18);
               return;
             }
             DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
@@ -186,8 +186,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_H.field_A = this.field_x - var7Lifetime2 >> 1;
             this.field_z.field_w = 60;
             this.field_z.field_A = this.field_x - var7Lifetime2 >> 1;
-            this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
-            this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
+            this.field_I = CheckboxWidget.createColoredSpriteOutline(16, this.field_z, param0, (byte) -33);
+            this.field_N = CheckboxWidget.createColoredSpriteOutline(16, this.field_H, 16711680, (byte) -18);
             return;
           }
           if (var2 < 5) {
@@ -221,8 +221,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
               this.field_H.field_A = this.field_x - var7Lifetime3 >> 1;
               this.field_z.field_w = 60;
               this.field_z.field_A = this.field_x - var7Lifetime3 >> 1;
-              this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
-              this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
+              this.field_I = CheckboxWidget.createColoredSpriteOutline(16, this.field_z, param0, (byte) -33);
+              this.field_N = CheckboxWidget.createColoredSpriteOutline(16, this.field_H, 16711680, (byte) -18);
               return;
             }
             DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
@@ -239,8 +239,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_H.field_A = this.field_x - var7Lifetime3 >> 1;
             this.field_z.field_w = 60;
             this.field_z.field_A = this.field_x - var7Lifetime3 >> 1;
-            this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
-            this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
+            this.field_I = CheckboxWidget.createColoredSpriteOutline(16, this.field_z, param0, (byte) -33);
+            this.field_N = CheckboxWidget.createColoredSpriteOutline(16, this.field_H, 16711680, (byte) -18);
             return;
           }
           var14 = (String) (var4) + ", " + TriangleMesh.field_j;
@@ -274,8 +274,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
             this.field_H.field_A = this.field_x - var7Lifetime4 >> 1;
             this.field_z.field_w = 60;
             this.field_z.field_A = this.field_x - var7Lifetime4 >> 1;
-            this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
-            this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
+            this.field_I = CheckboxWidget.createColoredSpriteOutline(16, this.field_z, param0, (byte) -33);
+            this.field_N = CheckboxWidget.createColoredSpriteOutline(16, this.field_H, 16711680, (byte) -18);
             return;
           }
           DungeonOverviewScreen.field_v.drawString(var14, 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
@@ -292,8 +292,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
           this.field_H.field_A = this.field_x - var7Lifetime4 >> 1;
           this.field_z.field_w = 60;
           this.field_z.field_A = this.field_x - var7Lifetime4 >> 1;
-          this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
-          this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
+          this.field_I = CheckboxWidget.createColoredSpriteOutline(16, this.field_z, param0, (byte) -33);
+          this.field_N = CheckboxWidget.createColoredSpriteOutline(16, this.field_H, 16711680, (byte) -18);
           return;
         }
         if (var3 != 0) {
@@ -329,8 +329,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
           this.field_H.field_A = this.field_x - var7Lifetime1 >> 1;
           this.field_z.field_w = 60;
           this.field_z.field_A = this.field_x - var7Lifetime1 >> 1;
-          this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
-          this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
+          this.field_I = CheckboxWidget.createColoredSpriteOutline(16, this.field_z, param0, (byte) -33);
+          this.field_N = CheckboxWidget.createColoredSpriteOutline(16, this.field_H, 16711680, (byte) -18);
           return;
         }
         DungeonOverviewScreen.field_v.drawString((String) (var4), 0, ChatMessage.field_b.field_H * 2, 8421504, -1);
@@ -347,8 +347,8 @@ final class MasteryOrbWidget extends DungeonImageButton {
         this.field_H.field_A = this.field_x - var7Lifetime1 >> 1;
         this.field_z.field_w = 60;
         this.field_z.field_A = this.field_x - var7Lifetime1 >> 1;
-        this.field_I = CheckboxWidget.a(16, this.field_z, param0, (byte) -33);
-        this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
+        this.field_I = CheckboxWidget.createColoredSpriteOutline(16, this.field_z, param0, (byte) -33);
+        this.field_N = CheckboxWidget.createColoredSpriteOutline(16, this.field_H, 16711680, (byte) -18);
     }
 
     final static String formatArchiveLoadingStatus(String param0, ResourceArchive param1, String param2, byte param3) {
@@ -401,7 +401,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
         }
     }
 
-    final static void f(int param0) {
+    final static void releaseIntroSlideshowResources(int param0) {
         GuestPlayConfirmationForm.field_K = null;
         GouraudTriangleDrawing.field_b = null;
         ConfirmedEmailAvailabilityValidator.field_o = null;

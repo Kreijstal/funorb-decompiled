@@ -267,7 +267,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void resendQueuedBinaryServiceRequests(int param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         QueuedBinaryServiceSubmission var4 = null;

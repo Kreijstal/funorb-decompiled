@@ -171,17 +171,17 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
             this.onTextHotspotActivated(113, (RichTextWidget) null, 9, -25);
           }
           if (param0 == 0) {
-            MasteryOrbWidget.a("terms.ws", (byte) 58);
+            MasteryOrbWidget.queuePolicyPageNavigation("terms.ws", (byte) 58);
             return;
           }
           if (param0 == 1) {
-            MasteryOrbWidget.a("privacy.ws", (byte) 58);
+            MasteryOrbWidget.queuePolicyPageNavigation("privacy.ws", (byte) 58);
             return;
           }
           if (param0 != 2) {
             return;
           }
-          MasteryOrbWidget.a("conduct.ws", (byte) 58);
+          MasteryOrbWidget.queuePolicyPageNavigation("conduct.ws", (byte) 58);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -275,6 +275,6 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         field_T = new QuickChatParameterType(10, 2, 2, 0);
         field_K = "Raider escapes!";
         field_S = "Hoard";
-        field_M = CheckboxWidget.b(12632256, 8421504, 64);
+        field_M = CheckboxWidget.buildColorRamp(12632256, 8421504, 64);
     }
 }

@@ -69,12 +69,12 @@ final class ByteArrayPoolSupport {
         field_d = null;
         if (param0 != 0) {
           String var2 = (String) null;
-          ByteArrayPoolSupport.a(114, (String) null, -104, -11, 95, -38, (String) null, (String) null);
+          ByteArrayPoolSupport.loadRaiderActionSoundEffects(114, (String) null, -104, -11, 95, -38, (String) null, (String) null);
         }
         field_f = null;
     }
 
-    final static void a(int param0, String param1, int param2, int param3, int param4, int param5, String param6, String param7) {
+    final static void loadRaiderActionSoundEffects(int param0, String param1, int param2, int param3, int param4, int param5, String param6, String param7) {
         RaiderDefinition stackIn_5_0 = null;
         SoundEffect stackIn_6_1 = null;
         RaiderDefinition stackIn_8_0 = null;
@@ -113,7 +113,7 @@ final class ByteArrayPoolSupport {
           stackIn_8_0.field_g = stackIn_9_1;
           if (param4 < 123) {
             var9 = (String) null;
-            ByteArrayPoolSupport.a(19, (String) null, 101, 48, 18, -38, (String) null, (String) null);
+            ByteArrayPoolSupport.loadRaiderActionSoundEffects(19, (String) null, 101, 48, 18, -38, (String) null, (String) null);
           }
           stackIn_13_0 = var8;
           if (param6 != null) {

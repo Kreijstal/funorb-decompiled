@@ -34,7 +34,7 @@ final class ClientSocialListSupport {
         }
     }
 
-    final static void a(ChatMessage param0, byte param1) {
+    final static void appendUniqueChatMessage(ChatMessage param0, byte param1) {
         int var2_int = 0;
         ChatMessage var3 = null;
         int var4 = 0;
@@ -62,7 +62,7 @@ final class ClientSocialListSupport {
           }
           if (param1 != 116) {
             var5 = (ChatMessage) null;
-            ClientSocialListSupport.a((ChatMessage) null, (byte) 75);
+            ClientSocialListSupport.appendUniqueChatMessage((ChatMessage) null, (byte) 75);
           }
           if (null != param0.field_i) {
           }
@@ -133,7 +133,7 @@ final class ClientSocialListSupport {
         AccountCreationFlow.field_a = null;
         if (param0) {
           ChatMessage var2 = (ChatMessage) null;
-          ClientSocialListSupport.a((ChatMessage) null, (byte) -11);
+          ClientSocialListSupport.appendUniqueChatMessage((ChatMessage) null, (byte) -11);
         }
     }
 
@@ -157,7 +157,7 @@ final class ClientSocialListSupport {
         DungeonAssaultScreen.drawOuterPanelShadow(param1 - 1, -1 + param4, 2 + param2, param0 + 2, 192, 64, 3, 192);
         if (param3 >= -73) {
           ChatMessage var6 = (ChatMessage) null;
-          ClientSocialListSupport.a((ChatMessage) null, (byte) 25);
+          ClientSocialListSupport.appendUniqueChatMessage((ChatMessage) null, (byte) 25);
         }
     }
 

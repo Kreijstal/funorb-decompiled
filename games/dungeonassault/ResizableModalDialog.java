@@ -35,9 +35,9 @@ abstract class ResizableModalDialog extends ModalDialog {
             field_hb = (QuickChatParameterType) null;
           }
           var5 = RaidPartySelectionDialog.copyTintedSprite((byte) 36, param3, 192, 12690143);
-          var6 = CheckboxWidget.a(16, var5, 255, (byte) -53);
+          var6 = CheckboxWidget.createColoredSpriteOutline(16, var5, 255, (byte) -53);
           var7 = RaidPartySelectionDialog.copyTintedSprite((byte) 36, param3, 192, 16744448);
-          var8 = CheckboxWidget.a(16, var7, 16711680, (byte) 92);
+          var8 = CheckboxWidget.createColoredSpriteOutline(16, var7, 16711680, (byte) 92);
           var9 = new DungeonImageButton(param3, var5, var6, var7, var8, param0, param2);
           param4.addButtonToGroup(var9, (byte) -20);
           stackIn_3_0 = var9;
@@ -163,7 +163,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           var3.bindAsRenderTarget();
           param0.drawSilhouette(0, 0, 8421504);
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          var4 = CheckboxWidget.a(8, var2, 255, (byte) -116);
+          var4 = CheckboxWidget.createColoredSpriteOutline(8, var2, 255, (byte) -116);
           if (param1 <= 4) {
             field_hb = (QuickChatParameterType) null;
           }

@@ -17,7 +17,7 @@ final class ClientShutdownSupport {
           UiWidget.closeArchiveAndCacheServices((byte) -99);
           if (ConnectionStage.canSendGamePackets(0)) {
             DungeonRoomType.field_B.writeCipheredByte((byte) -87, 1);
-            AccountCreationService.a(0, 0);
+            AccountCreationService.flushOutgoingGamePackets(0, 0);
           }
           AsyncUrlDownload.a(param0 - 72);
           if (param0 != 1) {
@@ -31,7 +31,7 @@ final class ClientShutdownSupport {
         UiWidget.closeArchiveAndCacheServices((byte) -99);
         if (ConnectionStage.canSendGamePackets(0)) {
           DungeonRoomType.field_B.writeCipheredByte((byte) -87, 1);
-          AccountCreationService.a(0, 0);
+          AccountCreationService.flushOutgoingGamePackets(0, 0);
         }
         AsyncUrlDownload.a(param0 - 72);
         if (param0 == 1) {

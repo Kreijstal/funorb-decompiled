@@ -113,7 +113,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         }
     }
 
-    final static int a(boolean param0, int param1, int param2) {
+    final static int multiplyFixedPoint16(boolean param0, int param1, int param2) {
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;

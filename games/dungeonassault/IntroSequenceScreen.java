@@ -70,7 +70,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
 
     private final void finishIntroSequence(boolean param0, int param1) {
         GuestPlayConfirmationForm.field_K.field_w = 0;
-        MasteryOrbWidget.f(param1 - 4080);
+        MasteryOrbWidget.releaseIntroSlideshowResources(param1 - 4080);
         DungeonImageButton.switchDungeonScreen(0, param1 ^ param1, 0, param0);
         RegistrationAgreementPane.a(1.600000023841858f, 0.9200000166893005f, param1 - 11884, 0.10000000149011612f, 25.0f);
     }
@@ -152,11 +152,11 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
             if (OverheadDungeonViewport.field_g != 0) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, OverheadDungeonViewport.field_g);
             }
-            ModalDialog.field_O.b(false, 84);
+            ModalDialog.field_O.drawWidgetTreeToRaster(false, 84);
             (ModalDialog.field_O.field_hb ? WidgetTreeNode.field_Y : DecodedSpritePixelBuffers.field_i).drawAt(ModalDialog.field_O.field_D, 32, ModalDialog.field_O.field_gb + ModalDialog.field_O.field_ob / 2 - WidgetTreeNode.field_Y.field_i / 2);
           } else {
             GuestPlayConfirmationForm.field_K.drawSlideshowAtTick(-101);
-            ModalDialog.field_O.b(false, 125);
+            ModalDialog.field_O.drawWidgetTreeToRaster(false, 125);
             (!ModalDialog.field_O.field_hb ? DecodedSpritePixelBuffers.field_i : WidgetTreeNode.field_Y).drawAt(ModalDialog.field_O.field_D, 32, -(WidgetTreeNode.field_Y.field_i / 2) + (ModalDialog.field_O.field_ob / 2 + ModalDialog.field_O.field_gb));
           }
         }
@@ -170,7 +170,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         if (!param0) {
           return;
         }
-        ModalDialog.field_O.a(-2, true);
+        ModalDialog.field_O.layoutWidgetTreeToRaster(-2, true);
         if (ModalDialog.field_O.field_G != 0) {
           this.finishIntroSequence(true, 4096);
           return;

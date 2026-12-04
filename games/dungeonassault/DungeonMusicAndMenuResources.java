@@ -48,7 +48,7 @@ final class DungeonMusicAndMenuResources {
               var8.field_B[var9_int] = 0;
             }
           }
-          var9 = CheckboxWidget.a(16, var7, 16776960, (byte) -38);
+          var9 = CheckboxWidget.createColoredSpriteOutline(16, var7, 16776960, (byte) -38);
           if (param3 != 13195) {
             field_c = (String) null;
           }
@@ -65,7 +65,7 @@ final class DungeonMusicAndMenuResources {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, param4.field_y, param4.field_v, 0, 160);
           var15 = param4.copy();
           var15.bindAsRenderTarget();
-          CheckboxWidget.a(8, var7, 12690143, (byte) -34).drawAdditive(var10, var11, 32);
+          CheckboxWidget.createColoredSpriteOutline(8, var7, 12690143, (byte) -34).drawAdditive(var10, var11, 32);
           var7.draw(var10, var11);
           var9.field_w = var9.field_w + var10;
           var9.field_A = var9.field_A + var11;
@@ -104,7 +104,7 @@ final class DungeonMusicAndMenuResources {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void setOverlayRowGeometry(int param0, int param1, int param2, int param3, int param4) {
         if (param1 == 25570) {
           MasteryOrbTheme.field_a = param4;
           HighscorePlayerNameRecord.field_g = param2;
@@ -155,7 +155,7 @@ final class DungeonMusicAndMenuResources {
         if (param0 == 210041889) {
           return;
         }
-        DungeonMusicAndMenuResources.a(44, 123, 42, -24, 87);
+        DungeonMusicAndMenuResources.setOverlayRowGeometry(44, 123, 42, -24, 87);
     }
 
     public static void clearStaticReferences(int param0) {

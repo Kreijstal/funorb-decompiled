@@ -19,7 +19,7 @@ final class HighscorePlayerNameRecord {
         field_b = null;
     }
 
-    final static void a(boolean param0, boolean param1, boolean param2) {
+    final static void drawDialogBackdropAndLayers(boolean param0, boolean param1, boolean param2) {
         if (!param2) {
           SoftwareRasterizer.clearRaster();
           ByteStorage.a(param2, (byte) -106);

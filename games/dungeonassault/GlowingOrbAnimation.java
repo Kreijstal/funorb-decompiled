@@ -136,8 +136,8 @@ final class GlowingOrbAnimation {
               LogoMeshDecoder.field_c.drawOpaque(var2_int, 48);
             }
           } else {
-            var2_int = DraggableWidgetContainer.b(0, 3);
-            var3 = DraggableWidgetContainer.b(0, 3);
+            var2_int = DraggableWidgetContainer.nextDungeonRandomInt(0, 3);
+            var3 = DraggableWidgetContainer.nextDungeonRandomInt(0, 3);
             ClientSceneResources.field_d[var2_int].drawOpaque(41, 48);
             IterableNodeHashTable.field_f[var3].drawOpaque(-IterableNodeHashTable.field_f[0].field_y + 599, 48);
             LogoMeshDecoder.field_c.drawOpaque(41 + ClientSceneResources.field_d[var2_int].field_y, 48);
@@ -272,7 +272,7 @@ final class GlowingOrbAnimation {
                 RaidEncounterDialog.recordRankingsRow(var6_intLifetime1, (byte) -66, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, TextTemplateVariables.field_g, SectorCacheStore.field_e);
               }
             }
-            ProgressLookupRequest.a(var5, 0);
+            ProgressLookupRequest.sortAndLimitRankingsRows(var5, 0);
             var6 = new String[2][var5];
             var19 = new int[2][var5 * 4];
             var8 = SoundCache.field_d;
@@ -346,8 +346,8 @@ final class GlowingOrbAnimation {
             this.field_a[var2] = this.field_a[var2] - 6;
           }
         }
-        var2Lifetime1 = 864 + DraggableWidgetContainer.b(0, 160);
-        var3 = 0.01 * (double)DraggableWidgetContainer.b(0, 21400);
+        var2Lifetime1 = 864 + DraggableWidgetContainer.nextDungeonRandomInt(0, 160);
+        var3 = 0.01 * (double)DraggableWidgetContainer.nextDungeonRandomInt(0, 21400);
         this.field_c[this.field_g] = (int)((double)var2Lifetime1 * Math.sin(var3));
         this.field_j[this.field_g] = (int)((double)var2Lifetime1 * Math.cos(var3));
         this.field_g = this.field_g + 1;
@@ -394,7 +394,7 @@ final class GlowingOrbAnimation {
 
     final static void loadRoomAnimationSet(int param0, int param1, int param2, int param3, String param4) {
         try {
-          ByteArrayPoolSupport.a(param2, param4 + "_defeat", param1, param0, 125, 96, param4 + "_special", param4 + "_reveal");
+          ByteArrayPoolSupport.loadRaiderActionSoundEffects(param2, param4 + "_defeat", param1, param0, 125, 96, param4 + "_special", param4 + "_reveal");
           if (param3 != -18228) {
             GlowingOrbAnimation.clearStaticReferences((byte) -43);
           }

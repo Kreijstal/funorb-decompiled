@@ -191,7 +191,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ProgressRequestSupport.resendPendingProgressRequests(true, 5);
           }
           if (CombatState.field_w[5]) {
-            WhirlpoolHasher.a(8, 6);
+            WhirlpoolHasher.resendQueuedBinaryServiceRequests(8, 6);
           }
           if (CombatState.field_w[6]) {
             CrossfadingMidiPcmStream.resendRaidRankingsLookups(7, (byte) -112);
@@ -369,7 +369,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             if (var2 != 11 &&
                               var2 != 12) {
                               if (var2 == 13) {
-                                SaveChangesDialog.d((byte) 123);
+                                SaveChangesDialog.handleContactListUpdate((byte) 123);
                                 return;
                               }
                               if (17 == var2) {
@@ -377,7 +377,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                                 return;
                               }
                               if (18 == var2) {
-                                HostedAppletResources.c(16777215);
+                                HostedAppletResources.readLoginFlagResetPacket(16777215);
                                 return;
                               }
                               LogoMeshMaterial.reportClientError((Throwable) null, 1, "MGS1: " + ResizableModalDialog.l(192));
@@ -386,7 +386,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                             }
                             stackIn_32_0 = (var2 == 12);
                             var3 = DungeonLocalizationResources.decodeChatMessage(stackIn_32_0, (byte) 118);
-                            ClientSocialListSupport.a(var3, (byte) 116);
+                            ClientSocialListSupport.appendUniqueChatMessage(var3, (byte) 116);
                           } else {
                             RaiderRecruitmentScreen.readLocalDisplayNamePacket((byte) 59);
                           }
@@ -404,7 +404,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   BufferedRandomAccessFile.handleProgressServiceReply(!param0);
                 }
               } else {
-                DungeonConfirmationDialog.d(126);
+                DungeonConfirmationDialog.handleAchievementServiceReply(126);
               }
             }
           } else {
@@ -425,7 +425,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = AchievementDisplayState.field_b - 1;
         byte[] var5 = new byte[var4];
         IntHashTable.field_c.readCipheredBytes(0, (byte) 95, var4, var5);
-        ReflectionCheckRequest.openExternalUrl((byte) 121, var3 != 0, DebouncedFieldValidator.c(true), IntrusiveDequeCursor.decodeCp1252Bytes(var5, false));
+        ReflectionCheckRequest.openExternalUrl((byte) 121, var3 != 0, DebouncedFieldValidator.getActiveApplet(true), IntrusiveDequeCursor.decodeCp1252Bytes(var5, false));
     }
 
     private final int processAccountUiActions(boolean param0, boolean param1, boolean param2) {
@@ -452,7 +452,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (param0) {
             discarded$0 = this.processAccountUiActions(false, false, false);
           }
-          var4 = DungeonSoundEffectPlayback.a(16711680, IncomingGamePacketState.field_d, param1, CombatState.field_r);
+          var4 = DungeonSoundEffectPlayback.getAccountOverlayMode(16711680, IncomingGamePacketState.field_d, param1, CombatState.field_r);
           if (var4 == 0) {
             throw new IllegalStateException();
           }
@@ -496,7 +496,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   AccountNameAvailabilityValidator.field_n = 10;
                   AsyncUrlDownload.field_l = false;
                 } else {
-                  QuickChatPhraseDefinition.a(var5_intLifetime2, true, SocketArchiveNetworkClient.field_v);
+                  QuickChatPhraseDefinition.handleGameLoginResult(var5_intLifetime2, true, SocketArchiveNetworkClient.field_v);
                   SocketArchiveNetworkClient.field_v = null;
                 }
               }
@@ -507,35 +507,35 @@ abstract class NetworkGameClient extends GameAppletShell {
               AsyncUrlDownload.field_l = true;
               AccountNameAvailabilityValidator.field_n = 10;
             } else {
-              VerticalScrollbar.clearAppletSessionAndReload(5189, DebouncedFieldValidator.c(true));
+              VerticalScrollbar.clearAppletSessionAndReload(5189, DebouncedFieldValidator.getActiveApplet(true));
             }
           }
           if (var4 == 5) {
-            WeightedLruCache.openQuitPage((byte) -37, DebouncedFieldValidator.c(true));
+            WeightedLruCache.openQuitPage((byte) -37, DebouncedFieldValidator.getActiveApplet(true));
           }
           if (6 == var4 &&
             MenuTextAndBackdropSupport.field_b) {
             AccountNameAvailabilityValidator.field_n = 10;
           }
           if (var4 == 7) {
-            AppletSessionContext.openServerListPage(123, DebouncedFieldValidator.c(true));
+            AppletSessionContext.openServerListPage(123, DebouncedFieldValidator.getActiveApplet(true));
           }
           if (8 == var4) {
             stackIn_47_0 = 5189;
             stackIn_48_1 = (param0) ? false : true;
-            VerticalScrollbar.clearAppletSessionAndReload(stackIn_47_0, DebouncedFieldValidator.c(stackIn_48_1));
+            VerticalScrollbar.clearAppletSessionAndReload(stackIn_47_0, DebouncedFieldValidator.getActiveApplet(stackIn_48_1));
           }
           if (9 == var4) {
-            ArchiveChecksumSupport.openSupportPage(DebouncedFieldValidator.c(true), false);
+            ArchiveChecksumSupport.openSupportPage(DebouncedFieldValidator.getActiveApplet(true), false);
           }
           if (10 == var4) {
             DungeonRoomType.field_B.writeCipheredByte((byte) -90, 17);
           }
           if (var4 == 11) {
-            RaidPartySelectionDialog.reloadAppletPage(84, DebouncedFieldValidator.c(true));
+            RaidPartySelectionDialog.reloadAppletPage(84, DebouncedFieldValidator.getActiveApplet(true));
           }
           if (var4 == 12) {
-            ReflectionCheckRequest.openAppletRelativeUrl(DeferredGamePacket.getRequestedPolicyPage(-21), DebouncedFieldValidator.c(true), (byte) 94);
+            ReflectionCheckRequest.openAppletRelativeUrl(DeferredGamePacket.getRequestedPolicyPage(-21), DebouncedFieldValidator.getActiveApplet(true), (byte) 94);
           }
           if (13 == var4) {
             try {
@@ -584,7 +584,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           return;
         }
         String var2 = WeightedLruCache.readIncomingString(-96);
-        LogoMeshMaterial.writeAppletSessionCookie(DebouncedFieldValidator.c(true), 31500, var2);
+        LogoMeshMaterial.writeAppletSessionCookie(DebouncedFieldValidator.getActiveApplet(true), 31500, var2);
     }
 
     final void startWithDefaultSize(int param0, String param1, int param2) {
@@ -642,8 +642,8 @@ abstract class NetworkGameClient extends GameAppletShell {
             !(var3 >= ClientScreenTransitionState.a((byte) 106))) {
             this.field_v = false;
             AsyncUrlDownload.a(122);
-            TextLayout.a(param1 + 73);
-            QuickChatPhraseDefinition.a(2, true, ResizableModalDialog.field_V);
+            TextLayout.showLoginAfterConnectionReset(param1 + 73);
+            QuickChatPhraseDefinition.handleGameLoginResult(2, true, ResizableModalDialog.field_V);
             DelegatingCanvas.a((byte) -105);
             DefaultTextWidgetRenderer.field_c = true;
             EmailValidationError.field_a = 15000L + DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
@@ -669,23 +669,23 @@ abstract class NetworkGameClient extends GameAppletShell {
           DungeonProfileState.field_c != 0) {
           if (10 <= CheckboxRenderer.field_c) {
             if (AccountNameAvailabilityValidator.field_n >= 10) {
-              TextLayout.a(param1 + 73);
+              TextLayout.showLoginAfterConnectionReset(param1 + 73);
               if (3 != DungeonProfileState.field_c) {
                 if (DungeonProfileState.field_c == 4) {
-                  QuickChatPhraseDefinition.a(256, true, OverheadDungeonViewport.field_e);
+                  QuickChatPhraseDefinition.handleGameLoginResult(256, true, OverheadDungeonViewport.field_e);
                 } else {
                   if (DungeonProfileState.field_c == 2) {
-                    QuickChatPhraseDefinition.a(256, true, ChatHistory.field_b);
+                    QuickChatPhraseDefinition.handleGameLoginResult(256, true, ChatHistory.field_b);
                   } else {
                     if (DungeonProfileState.field_c != 5) {
-                      QuickChatPhraseDefinition.a(256, true, ClientException.field_b);
+                      QuickChatPhraseDefinition.handleGameLoginResult(256, true, ClientException.field_b);
                     } else {
-                      QuickChatPhraseDefinition.a(5, true, ScrollableWidgetContainer.field_W);
+                      QuickChatPhraseDefinition.handleGameLoginResult(5, true, ScrollableWidgetContainer.field_W);
                     }
                   }
                 }
               } else {
-                QuickChatPhraseDefinition.a(256, true, InteractiveWidget.field_D);
+                QuickChatPhraseDefinition.handleGameLoginResult(256, true, InteractiveWidget.field_D);
               }
               DefaultTextWidgetRenderer.field_c = true;
             }
@@ -730,7 +730,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (CheckboxRenderer.field_c == 1) {
           if (IncomingGamePacketState.field_d != 0) {
-            GuestPlayConfirmationForm.field_U = MidiNoteMask.a(MouseInput.field_a, (byte) 34);
+            GuestPlayConfirmationForm.field_U = MidiNoteMask.openStandardResourceArchive(MouseInput.field_a, (byte) 34);
           }
           InstructionsScreen.field_u = RaidPartySelectionState.openStartupResourceArchive(false, true, StartupArchiveIndex.field_a, (byte) -31, 1);
           GameAppletShell.field_b = RaidPartySelectionState.openStartupResourceArchive(false, true, RaidRankingsRequest.field_m, (byte) -31, 1);
@@ -773,7 +773,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             BufferedRandomAccessFile.openAccountLoginDialog(stackIn_102_0, stackIn_103_1, stackIn_105_2, stackIn_106_3);
           }
           if (DungeonBuilderInterfaceSupport.field_d) {
-            DungeonAssetInitialization.a(4);
+            DungeonAssetInitialization.openLoadingProgressOverlay(4);
           }
           if (ArchiveSourceManager.field_c == null) {
             ArchiveSourceManager.field_c = WidgetTransitionPhase.getGlobalAudioMixer((byte) 127);
@@ -783,13 +783,13 @@ abstract class NetworkGameClient extends GameAppletShell {
           DungeonGridDimensions.field_b = null;
           InstructionsScreen.field_u = null;
           GameAppletShell.field_b = null;
-          DungeonRoomPreviewState.a((java.applet.Applet) (this), (byte) 89);
+          DungeonRoomPreviewState.checkAppletUsernameParameter((java.applet.Applet) (this), (byte) 89);
           QuickChatPhraseDefinition.resetFrameTimingHistory(0);
           CheckboxRenderer.field_c = 10;
         }
         if (CheckboxRenderer.field_c == 10) {
           if (IncomingGamePacketState.field_d != 0) {
-            PacketBuffer.field_k = MidiNoteMask.a(RichTextWidget.field_P, (byte) 34);
+            PacketBuffer.field_k = MidiNoteMask.openStandardResourceArchive(RichTextWidget.field_P, (byte) 34);
           }
           CheckboxRenderer.field_c = 11;
         }
@@ -854,8 +854,8 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (!EditableTextField.field_P) {
             this.showErrorPage((byte) -112, "reconnect");
           }
-          TextLayout.a(-1);
-          QuickChatPhraseDefinition.a(var2, true, SocketArchiveNetworkClient.field_v);
+          TextLayout.showLoginAfterConnectionReset(-1);
+          QuickChatPhraseDefinition.handleGameLoginResult(var2, true, SocketArchiveNetworkClient.field_v);
           DefaultTextWidgetRenderer.field_c = true;
           EmailValidationError.field_a = 15000L + DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
           return var2;

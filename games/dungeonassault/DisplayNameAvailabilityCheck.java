@@ -34,7 +34,7 @@ final class DisplayNameAvailabilityCheck {
         field_c = null;
     }
 
-    final static void a(int param0, int param1, byte param2, int param3) {
+    final static void enqueueUnvisitedConnectedRoom(int param0, int param1, byte param2, int param3) {
         if (!IntegerListNode.field_o.isBitSet(param3, (byte) 99)) {
           return;
         }
@@ -62,7 +62,7 @@ final class DisplayNameAvailabilityCheck {
         this.field_h = true;
         this.field_b = param0 ? true : false;
         if (param1) {
-          DisplayNameAvailabilityCheck.a(118, -45, (byte) -83, -85);
+          DisplayNameAvailabilityCheck.enqueueUnvisitedConnectedRoom(118, -45, (byte) -83, -85);
         }
     }
 

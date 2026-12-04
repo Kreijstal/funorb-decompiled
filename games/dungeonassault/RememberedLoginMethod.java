@@ -31,7 +31,7 @@ final class RememberedLoginMethod {
           return;
         }
         try {
-          KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+          KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ba.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

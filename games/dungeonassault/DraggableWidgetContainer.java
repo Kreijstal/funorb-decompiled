@@ -143,7 +143,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static int b(int param0, int param1) {
+    final static int nextDungeonRandomInt(int param0, int param1) {
         if (param0 != 0) {
           return 121;
         }
@@ -242,7 +242,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void f(byte param0) {
+    final static void requestDefaultRaidTargetRankings(byte param0) {
         InsetIconLabelRenderer.field_s = 10;
         DialControlRenderer.field_c = false;
         SocialListConnectionState.field_b = RaidTargetSelectionState.field_a;
@@ -252,7 +252,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         ClientSocialListSupport.sendRaidTargetSearchQuery(param0 ^ -17601);
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean fillIncomingGamePacketBuffer(int param0, int param1) {
         try {
           if (IntHashTable.field_c.position >= param1) {
             return true;

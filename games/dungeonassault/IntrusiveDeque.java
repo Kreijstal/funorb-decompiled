@@ -70,7 +70,7 @@ final class IntrusiveDeque {
         return var2;
     }
 
-    final static void a(int param0, int param1) {
+    final static void selectInstructionPage(int param0, int param1) {
         RaidActionResult.field_e = param1;
         if (ProgressMessageDialog.field_Jb.field_b < 0) {
           if (param0 != 20631) {
@@ -118,7 +118,7 @@ final class IntrusiveDeque {
         }
     }
 
-    final static boolean f(int param0) {
+    final static boolean hasCanvasFocus(int param0) {
         if (param0 != 20) {
           return false;
         }
@@ -172,7 +172,7 @@ final class IntrusiveDeque {
         IntrusiveNode var2Lifetime1;
         if (param0 != 4) {
           RgbSprite var3 = (RgbSprite) null;
-          IntrusiveDeque.a(-3, (RgbSprite) null);
+          IntrusiveDeque.padSpriteToFourPixelAlignment(-3, (RgbSprite) null);
           var2 = this.iterationCursor;
           if (var2 == this.sentinel) {
             this.iterationCursor = null;
@@ -229,7 +229,7 @@ final class IntrusiveDeque {
         return null;
     }
 
-    final static void a(int param0, RgbSprite param1) {
+    final static void padSpriteToFourPixelAlignment(int param0, RgbSprite param1) {
         int var8 = 0;
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;

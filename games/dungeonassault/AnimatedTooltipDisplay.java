@@ -214,7 +214,7 @@ final class AnimatedTooltipDisplay {
         try {
           NormalMappedRenderTargetStack.saveRenderTarget();
           var6_int = -40 + this.field_b;
-          var7 = DialControlRenderer.a(param3, new int[]{var6_int}, -121, ChatMessage.field_b);
+          var7 = DialControlRenderer.wrapTextToWidthLimits(param3, new int[]{var6_int}, -121, ChatMessage.field_b);
           var8 = var7.length;
           var9 = ChatMessage.field_b.field_E + var8 * ChatMessage.field_b.field_H;
           if (param1 != null) {

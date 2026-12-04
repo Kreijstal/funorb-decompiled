@@ -36,7 +36,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
         }
     }
 
-    final static void a(boolean param0, int param1, int[] param2, boolean param3, TriangleMesh param4, boolean param5, int[] param6) {
+    final static void projectMeshAndBucketFaces(boolean param0, int param1, int[] param2, boolean param3, TriangleMesh param4, boolean param5, int[] param6) {
         int stackIn_62_0 = 0;
         int stackIn_62_1 = 0;
         RuntimeException stackIn_67_0 = null;

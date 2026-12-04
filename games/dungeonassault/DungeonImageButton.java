@@ -245,7 +245,7 @@ class DungeonImageButton extends DungeonWidget {
         System.gc();
         GlowingOrbAnimation.field_f[Bzip2State.field_z].initializeScreen(param3);
         if (Bzip2State.field_z == 12) {
-          DebouncedFieldValidator.a(param1 ^ 115, param3);
+          DebouncedFieldValidator.resetMembershipChoiceMenu(param1 ^ 115, param3);
           return;
         }
     }

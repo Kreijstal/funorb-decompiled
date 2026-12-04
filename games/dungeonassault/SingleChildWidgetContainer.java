@@ -455,15 +455,15 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           DisplayNameAvailabilityCheck.field_g[6] = new DungeonTileState(3);
           DisplayNameAvailabilityCheck.field_g[42] = new DungeonTileState(3);
           DisplayNameAvailabilityCheck.field_g[48] = new DungeonTileState(3);
-          ClientSoundAndTextSupport.a(param2, CachedSpriteReference.field_d, -127, 0, 2);
-          ClientSoundAndTextSupport.a(param2, CachedSpriteReference.field_d, -127, 6, 2);
-          ClientSoundAndTextSupport.a(param2, CachedSpriteReference.field_d, -127, 42, 2);
-          ClientSoundAndTextSupport.a(param2, CachedSpriteReference.field_d, -128, 48, 2);
-          ClientSoundAndTextSupport.a(param2, TextLinkRenderer.field_e, -128, 0, 1);
+          ClientSoundAndTextSupport.populateReachableDungeonRooms(param2, CachedSpriteReference.field_d, -127, 0, 2);
+          ClientSoundAndTextSupport.populateReachableDungeonRooms(param2, CachedSpriteReference.field_d, -127, 6, 2);
+          ClientSoundAndTextSupport.populateReachableDungeonRooms(param2, CachedSpriteReference.field_d, -127, 42, 2);
+          ClientSoundAndTextSupport.populateReachableDungeonRooms(param2, CachedSpriteReference.field_d, -128, 48, 2);
+          ClientSoundAndTextSupport.populateReachableDungeonRooms(param2, TextLinkRenderer.field_e, -128, 0, 1);
           var3_int = -91 % ((-10 - param1) / 37);
-          ClientSoundAndTextSupport.a(param2, TextLinkRenderer.field_e, -127, 6, 1);
-          ClientSoundAndTextSupport.a(param2, TextLinkRenderer.field_e, -128, 42, 1);
-          ClientSoundAndTextSupport.a(param2, TextLinkRenderer.field_e, -128, 48, 1);
+          ClientSoundAndTextSupport.populateReachableDungeonRooms(param2, TextLinkRenderer.field_e, -127, 6, 1);
+          ClientSoundAndTextSupport.populateReachableDungeonRooms(param2, TextLinkRenderer.field_e, -128, 42, 1);
+          ClientSoundAndTextSupport.populateReachableDungeonRooms(param2, TextLinkRenderer.field_e, -128, 48, 1);
           for (var4 = 0; var4 < 49; var4++) {
             regionExit1: {
               if (BoundedRandomSupport.nextBoundedRandomInt(param2, 37, 5) == 0 &&

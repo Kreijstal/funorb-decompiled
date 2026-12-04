@@ -50,18 +50,18 @@ final class VerticalScrollbar extends DungeonWidget {
         }
         this.field_z = var4;
         if (param1 != 128) {
-          VerticalScrollbar.c(57, 88, (byte) -82);
+          VerticalScrollbar.isPointerInsideTutorialPanel(57, 88, (byte) -82);
         }
     }
 
     final void setScrollbarRange(int param0, int param1) {
         if (param0 != 4973) {
-          VerticalScrollbar.c(-62, 37, (byte) -14);
+          VerticalScrollbar.isPointerInsideTutorialPanel(-62, 37, (byte) -14);
         }
         this.configureScrollbarSteps(param1 >> 5, -18566, param1, param1 >> 4);
     }
 
-    final static boolean c(int param0, int param1, byte param2) {
+    final static boolean isPointerInsideTutorialPanel(int param0, int param1, byte param2) {
         int var3;
         boolean stackIn_6_0 = false;
         var3 = -8 / ((param2 - 14) / 43);
@@ -112,7 +112,7 @@ final class VerticalScrollbar extends DungeonWidget {
         try {
           LogoMeshMaterial.writeAppletSessionCookie(param1, 31500, "");
           if (param0 != 5189) {
-            VerticalScrollbar.c(66, -39, (byte) -110);
+            VerticalScrollbar.isPointerInsideTutorialPanel(66, -39, (byte) -110);
           }
           RaidPartySelectionDialog.reloadAppletPage(param0 ^ 5137, param1);
         } catch (RuntimeException runtimeException) {

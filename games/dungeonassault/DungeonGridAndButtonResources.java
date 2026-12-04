@@ -59,6 +59,6 @@ final class DungeonGridAndButtonResources {
     }
 
     static {
-        field_c = CheckboxWidget.b(16777215, 8421504, 64);
+        field_c = CheckboxWidget.buildColorRamp(16777215, 8421504, 64);
     }
 }

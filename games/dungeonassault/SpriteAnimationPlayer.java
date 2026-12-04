@@ -226,7 +226,7 @@ final class SpriteAnimationPlayer {
           if (null == this.field_i) {
             return;
           }
-          this.advanceAnimation((byte) 109, DraggableWidgetContainer.b(0, this.field_i.field_f));
+          this.advanceAnimation((byte) 109, DraggableWidgetContainer.nextDungeonRandomInt(0, this.field_i.field_f));
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -265,7 +265,7 @@ final class SpriteAnimationPlayer {
             var10 = this.field_g.getScaledAnimationFrame(param2, this.field_h, param4, param1 - 1);
             if (var10 != null) {
               var7 = -((this.field_c << 8) / this.field_b) + 256;
-              LayeredWidgetTreeNode.a(var10, param3, var7, param0, true);
+              LayeredWidgetTreeNode.drawClippedSpriteMask(var10, param3, var7, param0, true);
             }
             return;
           }
@@ -276,7 +276,7 @@ final class SpriteAnimationPlayer {
           RgbSprite var9 = var11;
           if (var11 != null) {
             var7Lifetime3 = -((this.field_c << 8) / this.field_b) + 256;
-            LayeredWidgetTreeNode.a(var11, param3, var7Lifetime3, param0, true);
+            LayeredWidgetTreeNode.drawClippedSpriteMask(var11, param3, var7Lifetime3, param0, true);
             return;
           }
           return;
@@ -290,7 +290,7 @@ final class SpriteAnimationPlayer {
             var12 = this.field_g.getScaledAnimationFrame(param2, this.field_h, param4, param1 - 1);
             if (var12 != null) {
               var7Lifetime1 = -((this.field_c << 8) / this.field_b) + 256;
-              LayeredWidgetTreeNode.a(var12, param3, var7Lifetime1, param0, true);
+              LayeredWidgetTreeNode.drawClippedSpriteMask(var12, param3, var7Lifetime1, param0, true);
             }
             return;
           }
@@ -299,7 +299,7 @@ final class SpriteAnimationPlayer {
         RgbSprite var13 = this.field_g.getScaledAnimationFrame(param2, this.field_h, param4, param1 - 1);
         if (var13 != null) {
           var7Lifetime2 = -((this.field_c << 8) / this.field_b) + 256;
-          LayeredWidgetTreeNode.a(var13, param3, var7Lifetime2, param0, true);
+          LayeredWidgetTreeNode.drawClippedSpriteMask(var13, param3, var7Lifetime2, param0, true);
           return;
         }
     }

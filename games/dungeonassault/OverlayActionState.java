@@ -10,7 +10,7 @@ final class OverlayActionState {
     static String field_a;
     static int[] field_g;
 
-    final static boolean a(byte param0) {
+    final static boolean isLeaderboardLoginMode(byte param0) {
         int var1 = 6 / ((param0 - 54) / 57);
         return MenuScreen.field_t;
     }

@@ -20,7 +20,7 @@ final class MusicPatchEnvelope {
     static FullscreenNoticeType field_g;
     int field_a;
 
-    final static void a(PacketBuffer param0, java.math.BigInteger param1, java.math.BigInteger param2, byte param3, PacketBuffer param4) {
+    final static void writeEncryptedCredentialPayload(PacketBuffer param0, java.math.BigInteger param1, java.math.BigInteger param2, byte param3, PacketBuffer param4) {
         try {
           HighscoreSubmissionQueue.writeHybridEncryptedPayload(param1, param4.position, param4.payload, param0, 5471, param2, 0);
           if (param3 > -110) {

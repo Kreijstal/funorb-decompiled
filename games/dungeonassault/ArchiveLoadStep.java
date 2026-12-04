@@ -120,7 +120,7 @@ final class ArchiveLoadStep {
           AccountNameAvailabilityValidator.field_m = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "cursor", -49);
           FixedPointCosineLookup.field_c = new RgbSprite[AccountNameAvailabilityValidator.field_m.length];
           for (var1_intLifetime2 = 0; AccountNameAvailabilityValidator.field_m.length > var1_intLifetime2; var1_intLifetime2++) {
-            FixedPointCosineLookup.field_c[var1_intLifetime2] = CheckboxWidget.a(8, AccountNameAvailabilityValidator.field_m[var1_intLifetime2], 16711680, (byte) 124);
+            FixedPointCosineLookup.field_c[var1_intLifetime2] = CheckboxWidget.createColoredSpriteOutline(8, AccountNameAvailabilityValidator.field_m[var1_intLifetime2], 16711680, (byte) 124);
           }
           GlowingOrbAnimation.field_d = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "smoke");
           SocialContactNode.field_Kb = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "scrollbar_top");
@@ -208,8 +208,8 @@ final class ArchiveLoadStep {
           }
           DungeonRoomType.field_w = new NormalMappedSprite(var4, var10);
           PacketBuffer.field_j = ArchiveProvider.loadIndexedSpriteFramesByName(15322, "achievements_large", "", RaiderSelectionWidget.field_Z);
-          IntrusiveDeque.a(97, DungeonBuilderInterfaceSupport.field_a);
-          IntrusiveDeque.a(98, PlayerDungeonProfile.field_o);
+          IntrusiveDeque.padSpriteToFourPixelAlignment(97, DungeonBuilderInterfaceSupport.field_a);
+          IntrusiveDeque.padSpriteToFourPixelAlignment(98, PlayerDungeonProfile.field_o);
           SoundEffect.field_f = new RgbSprite(32, 32);
           SoundEffect.field_f.bindAsRenderTarget();
           PlayerDungeonProfile.field_o.drawDownscaledAreaAveraged(0, 0, 32, 32);
@@ -357,7 +357,7 @@ final class ArchiveLoadStep {
           ScaledAnimationFrameCache.field_i = HighscoreSubmission.createLeftArrowSprite(2);
           PackedBitSet.field_h = ScaledAnimationFrameCache.field_i.copyMirroredHorizontally();
           SecondaryNodeDeque.field_a = DungeonWidget.a((byte) 127);
-          LogoMeshMaterial.field_g = BoundedRandomAccessFile.a(true);
+          LogoMeshMaterial.field_g = BoundedRandomAccessFile.createProhibitedActionIcon(true);
           DungeonGridAndButtonResources.field_a = LoginDialogState.a(5, 1, 6, 5, 16744448);
           BoundedRandomAccessFile.field_a = DungeonGridAndButtonResources.field_a.copy();
           BoundedRandomAccessFile.field_a.rotateClockwise();

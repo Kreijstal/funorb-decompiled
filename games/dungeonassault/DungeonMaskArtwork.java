@@ -57,7 +57,7 @@ final class DungeonMaskArtwork {
             }
             param1.writeBytes(var10, 1, 24, 0);
             if (param0 != -30463) {
-              DungeonMaskArtwork.a(114, 83, 37, -91, (byte) -11);
+              DungeonMaskArtwork.createGradientHighlightFrame(114, 83, 37, -91, (byte) -11);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -79,7 +79,7 @@ final class DungeonMaskArtwork {
         }
     }
 
-    final static RgbSprite a(int param0, int param1, int param2, int param3, byte param4) {
+    final static RgbSprite createGradientHighlightFrame(int param0, int param1, int param2, int param3, byte param4) {
         int var10 = 0;
         int var12 = 0;
         int var13 = 0;
@@ -103,7 +103,7 @@ final class DungeonMaskArtwork {
         return var7;
     }
 
-    final static int b(int param0) {
+    final static int pollOverlayChoiceAction(int param0) {
         int stackIn_13_0 = 0;
         int stackIn_29_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -178,7 +178,7 @@ final class DungeonMaskArtwork {
         field_a = null;
     }
 
-    final static void a(byte param0, boolean param1, java.awt.Canvas param2) {
+    final static void drawStartupScreenToCanvas(byte param0, boolean param1, java.awt.Canvas param2) {
         int var3_int = 0;
         int var4 = 0;
         RuntimeException stackIn_15_0 = null;
@@ -194,7 +194,7 @@ final class DungeonMaskArtwork {
           if (10 <= CheckboxRenderer.field_c) {
             if (TextLayout.hasStartupLogoAnimationFinished(true)) {
               if (AccountNameAvailabilityValidator.field_n == 0) {
-                HighscorePlayerNameRecord.a(false, param1, false);
+                HighscorePlayerNameRecord.drawDialogBackdropAndLayers(false, param1, false);
                 LayeredWidgetTreeNode.drawRasterToCanvas(0, -84, param2, 0);
               } else {
                 RaidPresentationResources.drawStartupLoadingScreen(param2, 18131);

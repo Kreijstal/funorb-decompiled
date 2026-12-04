@@ -76,7 +76,7 @@ final class RaiderTypeImageButton extends DungeonImageButton {
           var19 = this.field_Q.field_F;
           var4 = var19;
           var5 = DungeonGridDimensions.getAdjustedRaiderRecruitmentCost(this.field_Q, 918);
-          var6 = DialControlRenderer.a(var19, new int[]{140, 88}, -78, DungeonOverviewScreen.field_v);
+          var6 = DialControlRenderer.wrapTextToWidthLimits(var19, new int[]{140, 88}, -78, DungeonOverviewScreen.field_v);
           var7 = var6.length * DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_H + 42;
           if (0 >= StrongCacheEntry.field_G) {
             stackIn_7_0 = (0 != (1 & this.field_Q.field_x)) ? 1 : 0;
@@ -140,8 +140,8 @@ final class RaiderTypeImageButton extends DungeonImageButton {
           DisplayNameSelectionPanel.drawRaiderBaseStatLabels(52, this.field_Q, 115, 12632256, var14);
           ClientSecureRandomState.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          var16 = CheckboxWidget.a(16, var12, 255, (byte) 99);
-          var17 = CheckboxWidget.a(16, var12, 16711680, (byte) -128);
+          var16 = CheckboxWidget.createColoredSpriteOutline(16, var12, 255, (byte) 99);
+          var17 = CheckboxWidget.createColoredSpriteOutline(16, var12, 16711680, (byte) -128);
           this.setButtonStateSprites(var12, var11, var17, var13, (byte) 106, var16);
           this.field_n = (DungeonTooltip) ((Object) new RaiderDetailsTooltip(this.field_Q));
           if (var10 == 0) {

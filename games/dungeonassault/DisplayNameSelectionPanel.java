@@ -355,7 +355,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         if (!this.canSubmitDisplayName(126)) {
           return;
         }
-        DungeonConfirmationDialog.a(-96, this.field_R.field_w);
+        DungeonConfirmationDialog.beginLoginWithSelectedDisplayName(-96, this.field_R.field_w);
     }
 
     final static void drawRaiderBaseStatLabels(int param0, RaiderDefinition param1, int param2, int param3, int param4) {
@@ -375,7 +375,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     final static void notifyBrowserOfResize(int param0, byte param1) {
         try {
           try {
-            JavaScriptBridge.callWithArguments("resizing", DebouncedFieldValidator.c(true), param1 + 15643, new Object[]{new Integer(param0)});
+            JavaScriptBridge.callWithArguments("resizing", DebouncedFieldValidator.getActiveApplet(true), param1 + 15643, new Object[]{new Integer(param0)});
           } catch (Throwable throwable) {
           }
           if (param1 == 4) {
@@ -403,7 +403,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
             this.updatePointer(-18, 59, (UiWidget) null, false);
           }
           if (param0 == this.field_N) {
-            HostedAppletResources.b(param1 ^ 4);
+            HostedAppletResources.showEmptyLoginForm(param1 ^ 4);
             return;
           }
           if (param0 != this.field_M) {

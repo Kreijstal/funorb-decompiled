@@ -6,7 +6,7 @@ final class FieldValidationState {
     static String field_a;
     static String[] field_b;
 
-    final static boolean a(byte param0) {
+    final static boolean handleTutorialPanelInput(byte param0) {
         int fieldTemp$14 = 0;
         int fieldTemp$15 = 0;
         int fieldTemp$18 = 0;
@@ -74,7 +74,7 @@ final class FieldValidationState {
               IntegerListNode.field_i = -1;
             }
           }
-          if (!VerticalScrollbar.c(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
+          if (!VerticalScrollbar.isPointerInsideTutorialPanel(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
             return false;
           }
           if (ClientTooltipState.field_d != 0 &&
@@ -91,7 +91,7 @@ final class FieldValidationState {
                   return true;
                 }
                 var4 = (TutorialMessagePage) null;
-                KeyboardInput.a(false, 0, (TutorialMessagePage) null);
+                KeyboardInput.selectTutorialMessagePage(false, 0, (TutorialMessagePage) null);
                 return true;
               }
               fieldTemp$14 = RaiderDetailsTooltip.field_d - 1;
@@ -99,14 +99,14 @@ final class FieldValidationState {
               if (0 > fieldTemp$14) {
                 RaiderDetailsTooltip.field_d = -1 + CachedResourceArchiveFactory.field_f.length;
               }
-              KeyboardInput.a(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+              KeyboardInput.selectTutorialMessagePage(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
             } else {
               fieldTemp$15 = RaiderDetailsTooltip.field_d + 1;
               RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
               if (fieldTemp$15 >= CachedResourceArchiveFactory.field_f.length) {
                 RaiderDetailsTooltip.field_d = 0;
               }
-              KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+              KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
             }
             return true;
           }
@@ -117,7 +117,7 @@ final class FieldValidationState {
               if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
                   var4Lifetime5 = (TutorialMessagePage) null;
-                  KeyboardInput.a(false, 0, (TutorialMessagePage) null);
+                  KeyboardInput.selectTutorialMessagePage(false, 0, (TutorialMessagePage) null);
                 }
               } else {
                 fieldTemp$18 = RaiderDetailsTooltip.field_d - 1;
@@ -125,7 +125,7 @@ final class FieldValidationState {
                 if (0 > fieldTemp$18) {
                   RaiderDetailsTooltip.field_d = -1 + CachedResourceArchiveFactory.field_f.length;
                 }
-                KeyboardInput.a(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+                KeyboardInput.selectTutorialMessagePage(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
               }
             } else {
               fieldTemp$19 = RaiderDetailsTooltip.field_d + 1;
@@ -133,7 +133,7 @@ final class FieldValidationState {
               if (fieldTemp$19 >= CachedResourceArchiveFactory.field_f.length) {
                 RaiderDetailsTooltip.field_d = 0;
               }
-              KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+              KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
             }
             return true;
           }
@@ -144,7 +144,7 @@ final class FieldValidationState {
             if (fieldTemp$17 >= CachedResourceArchiveFactory.field_f.length) {
               RaiderDetailsTooltip.field_d = 0;
             }
-            KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+            KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
             return true;
           }
           if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
@@ -152,7 +152,7 @@ final class FieldValidationState {
               return true;
             }
             var4Lifetime6 = (TutorialMessagePage) null;
-            KeyboardInput.a(false, 0, (TutorialMessagePage) null);
+            KeyboardInput.selectTutorialMessagePage(false, 0, (TutorialMessagePage) null);
             return true;
           }
           fieldTemp$16 = RaiderDetailsTooltip.field_d - 1;
@@ -160,7 +160,7 @@ final class FieldValidationState {
           if (0 > fieldTemp$16) {
             RaiderDetailsTooltip.field_d = -1 + CachedResourceArchiveFactory.field_f.length;
           }
-          KeyboardInput.a(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+          KeyboardInput.selectTutorialMessagePage(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         if (null != DialControlRenderer.field_l) {
@@ -192,7 +192,7 @@ final class FieldValidationState {
               IntegerListNode.field_i = -1;
             }
           }
-          if (!VerticalScrollbar.c(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
+          if (!VerticalScrollbar.isPointerInsideTutorialPanel(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
             return false;
           }
           if (ClientTooltipState.field_d != 0 &&
@@ -207,7 +207,7 @@ final class FieldValidationState {
               if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
                   var4Lifetime1 = (TutorialMessagePage) null;
-                  KeyboardInput.a(false, 0, (TutorialMessagePage) null);
+                  KeyboardInput.selectTutorialMessagePage(false, 0, (TutorialMessagePage) null);
                 }
               } else {
                 fieldTemp$8 = RaiderDetailsTooltip.field_d - 1;
@@ -215,7 +215,7 @@ final class FieldValidationState {
                 if (0 > fieldTemp$8) {
                   RaiderDetailsTooltip.field_d = -1 + CachedResourceArchiveFactory.field_f.length;
                 }
-                KeyboardInput.a(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+                KeyboardInput.selectTutorialMessagePage(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
               }
             } else {
               fieldTemp$9 = RaiderDetailsTooltip.field_d + 1;
@@ -223,7 +223,7 @@ final class FieldValidationState {
               if (fieldTemp$9 >= CachedResourceArchiveFactory.field_f.length) {
                 RaiderDetailsTooltip.field_d = 0;
               }
-              KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+              KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
             }
             return true;
           }
@@ -234,7 +234,7 @@ final class FieldValidationState {
               if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
                   var4Lifetime1Lifetime1 = (TutorialMessagePage) null;
-                  KeyboardInput.a(false, 0, (TutorialMessagePage) null);
+                  KeyboardInput.selectTutorialMessagePage(false, 0, (TutorialMessagePage) null);
                 }
               } else {
                 fieldTemp$12 = RaiderDetailsTooltip.field_d - 1;
@@ -242,7 +242,7 @@ final class FieldValidationState {
                 if (0 > fieldTemp$12) {
                   RaiderDetailsTooltip.field_d = -1 + CachedResourceArchiveFactory.field_f.length;
                 }
-                KeyboardInput.a(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+                KeyboardInput.selectTutorialMessagePage(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
               }
             } else {
               fieldTemp$13 = RaiderDetailsTooltip.field_d + 1;
@@ -250,7 +250,7 @@ final class FieldValidationState {
               if (fieldTemp$13 >= CachedResourceArchiveFactory.field_f.length) {
                 RaiderDetailsTooltip.field_d = 0;
               }
-              KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+              KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
             }
             return true;
           }
@@ -261,7 +261,7 @@ final class FieldValidationState {
             if (fieldTemp$11 >= CachedResourceArchiveFactory.field_f.length) {
               RaiderDetailsTooltip.field_d = 0;
             }
-            KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+            KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
             return true;
           }
           if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
@@ -269,7 +269,7 @@ final class FieldValidationState {
               return true;
             }
             var4Lifetime1Lifetime2 = (TutorialMessagePage) null;
-            KeyboardInput.a(false, 0, (TutorialMessagePage) null);
+            KeyboardInput.selectTutorialMessagePage(false, 0, (TutorialMessagePage) null);
             return true;
           }
           fieldTemp$10 = RaiderDetailsTooltip.field_d - 1;
@@ -277,14 +277,14 @@ final class FieldValidationState {
           if (0 > fieldTemp$10) {
             RaiderDetailsTooltip.field_d = -1 + CachedResourceArchiveFactory.field_f.length;
           }
-          KeyboardInput.a(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+          KeyboardInput.selectTutorialMessagePage(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         if (ClientTooltipState.field_d != 0) {
-          if (!VerticalScrollbar.c(AchievementIconEntry.field_k, SoundCache.field_c, (byte) 67)) {
+          if (!VerticalScrollbar.isPointerInsideTutorialPanel(AchievementIconEntry.field_k, SoundCache.field_c, (byte) 67)) {
             return false;
           }
-          KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+          KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         if (ChatMessage.field_g == 0) {
@@ -315,7 +315,7 @@ final class FieldValidationState {
             IntegerListNode.field_i = -1;
           }
         }
-        if (!VerticalScrollbar.c(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
+        if (!VerticalScrollbar.isPointerInsideTutorialPanel(SpriteAnimation.field_h, RaiderSelectionWidget.field_S, (byte) 120)) {
           return false;
         }
         if (ClientTooltipState.field_d != 0 &&
@@ -329,7 +329,7 @@ final class FieldValidationState {
               if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
                   var4Lifetime2 = (TutorialMessagePage) null;
-                  KeyboardInput.a(false, 0, (TutorialMessagePage) null);
+                  KeyboardInput.selectTutorialMessagePage(false, 0, (TutorialMessagePage) null);
                 }
               } else {
                 fieldTemp$2 = RaiderDetailsTooltip.field_d - 1;
@@ -337,7 +337,7 @@ final class FieldValidationState {
                 if (0 > fieldTemp$2) {
                   RaiderDetailsTooltip.field_d = -1 + CachedResourceArchiveFactory.field_f.length;
                 }
-                KeyboardInput.a(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+                KeyboardInput.selectTutorialMessagePage(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
               }
             } else {
               fieldTemp$3 = RaiderDetailsTooltip.field_d + 1;
@@ -345,7 +345,7 @@ final class FieldValidationState {
               if (fieldTemp$3 >= CachedResourceArchiveFactory.field_f.length) {
                 RaiderDetailsTooltip.field_d = 0;
               }
-              KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+              KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
             }
             return true;
           }
@@ -356,7 +356,7 @@ final class FieldValidationState {
             if (fieldTemp$1 >= CachedResourceArchiveFactory.field_f.length) {
               RaiderDetailsTooltip.field_d = 0;
             }
-            KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+            KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
             return true;
           }
           if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
@@ -364,7 +364,7 @@ final class FieldValidationState {
               return true;
             }
             var4Lifetime2Lifetime1 = (TutorialMessagePage) null;
-            KeyboardInput.a(false, 0, (TutorialMessagePage) null);
+            KeyboardInput.selectTutorialMessagePage(false, 0, (TutorialMessagePage) null);
             return true;
           }
           fieldTemp$0 = RaiderDetailsTooltip.field_d - 1;
@@ -372,7 +372,7 @@ final class FieldValidationState {
           if (0 > fieldTemp$0) {
             RaiderDetailsTooltip.field_d = -1 + CachedResourceArchiveFactory.field_f.length;
           }
-          KeyboardInput.a(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+          KeyboardInput.selectTutorialMessagePage(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         if (param0 <= -50) {
@@ -383,7 +383,7 @@ final class FieldValidationState {
             if (fieldTemp$5 >= CachedResourceArchiveFactory.field_f.length) {
               RaiderDetailsTooltip.field_d = 0;
             }
-            KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+            KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
             return true;
           }
           if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
@@ -391,7 +391,7 @@ final class FieldValidationState {
               return true;
             }
             var4Lifetime3 = (TutorialMessagePage) null;
-            KeyboardInput.a(false, 0, (TutorialMessagePage) null);
+            KeyboardInput.selectTutorialMessagePage(false, 0, (TutorialMessagePage) null);
             return true;
           }
           fieldTemp$4 = RaiderDetailsTooltip.field_d - 1;
@@ -399,7 +399,7 @@ final class FieldValidationState {
           if (0 > fieldTemp$4) {
             RaiderDetailsTooltip.field_d = -1 + CachedResourceArchiveFactory.field_f.length;
           }
-          KeyboardInput.a(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+          KeyboardInput.selectTutorialMessagePage(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         field_b = (String[]) null;
@@ -410,7 +410,7 @@ final class FieldValidationState {
           if (fieldTemp$7 >= CachedResourceArchiveFactory.field_f.length) {
             RaiderDetailsTooltip.field_d = 0;
           }
-          KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+          KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
           return true;
         }
         if (IntroSlideshow.field_k != DefaultTextWidgetRenderer.field_s) {
@@ -418,7 +418,7 @@ final class FieldValidationState {
             return true;
           }
           var4Lifetime4 = (TutorialMessagePage) null;
-          KeyboardInput.a(false, 0, (TutorialMessagePage) null);
+          KeyboardInput.selectTutorialMessagePage(false, 0, (TutorialMessagePage) null);
           return true;
         }
         fieldTemp$6 = RaiderDetailsTooltip.field_d - 1;
@@ -426,7 +426,7 @@ final class FieldValidationState {
         if (0 > fieldTemp$6) {
           RaiderDetailsTooltip.field_d = -1 + CachedResourceArchiveFactory.field_f.length;
         }
-        KeyboardInput.a(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+        KeyboardInput.selectTutorialMessagePage(true, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
         return true;
     }
 

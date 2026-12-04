@@ -80,7 +80,7 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
           var19 = this.field_S.field_z;
           var4 = var19;
           var5 = this.field_S.field_c;
-          var6 = DialControlRenderer.a(var19, new int[]{140, 88}, -108, DungeonOverviewScreen.field_v);
+          var6 = DialControlRenderer.wrapTextToWidthLimits(var19, new int[]{140, 88}, -108, DungeonOverviewScreen.field_v);
           var7 = DungeonOverviewScreen.field_v.field_H * var6.length + ChatMessage.field_b.field_H + 42;
           if (StrongCacheEntry.field_G <= 0) {
             stackIn_7_0 = ((this.field_S.field_j & 1) != 0) ? 1 : 0;
@@ -144,8 +144,8 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
           HighscoreLookupRequest.drawRoomStatIconsAndValues(52, var14, false, this.field_S, 12632256);
           ClientSecureRandomState.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          var16 = CheckboxWidget.a(16, var12, 255, (byte) -95);
-          var17 = CheckboxWidget.a(16, var12, 16711680, (byte) -75);
+          var16 = CheckboxWidget.createColoredSpriteOutline(16, var12, 255, (byte) -95);
+          var17 = CheckboxWidget.createColoredSpriteOutline(16, var12, 16711680, (byte) -75);
           this.setButtonStateSprites(var12, var11, var17, var13, (byte) 126, var16);
           this.field_n = (DungeonTooltip) ((Object) new RoomDetailsTooltip(this.field_S));
           if (var10 != 0) {

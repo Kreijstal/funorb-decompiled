@@ -56,7 +56,7 @@ final class DialControlRenderer implements WidgetRenderer {
         }
     }
 
-    final static String[] a(String param0, int[] param1, int param2, BitmapFont param3) {
+    final static String[] wrapTextToWidthLimits(String param0, int[] param1, int param2, BitmapFont param3) {
         int var6 = 0;
         ArrayIndexOutOfBoundsException arrayIndexOutOfBoundsException = null;
         int var4_int = 0;
@@ -83,7 +83,7 @@ final class DialControlRenderer implements WidgetRenderer {
           }
           if (param2 > -59) {
             var8 = (BitmapFont) null;
-            DialControlRenderer.a((String) null, (int[]) null, -127, (BitmapFont) null);
+            DialControlRenderer.wrapTextToWidthLimits((String) null, (int[]) null, -127, (BitmapFont) null);
           }
           do {
             try {

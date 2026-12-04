@@ -80,7 +80,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
         }
     }
 
-    final static int a(int param0, int param1, boolean param2, int param3) {
+    final static int getAccountOverlayMode(int param0, int param1, boolean param2, int param3) {
         if (param0 != 16711680) {
           String var5 = (String) null;
           DungeonSoundEffectPlayback.loadRoomEncounterAnimations(-52, (String) null, 46);
@@ -90,7 +90,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
 
     final static int getMenuOptionTop(int param0, byte param1, int param2) {
         int var3 = TextLineMetrics.field_f[param0][param2];
-        if (SocialListConnectionState.a(57, var3)) {
+        if (SocialListConnectionState.isSpecialMenuOption(57, var3)) {
           return 439;
         }
         if (param1 < 93) {
@@ -99,7 +99,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
         return param2 * TextLineMetrics.field_d[param0] + TextLineMetrics.field_h[param0];
     }
 
-    final static boolean a(int[] param0, int[] param1, int param2, PlayerDungeonProfile param3, boolean param4) {
+    final static boolean hasEarnedTitle(int[] param0, int[] param1, int param2, PlayerDungeonProfile param3, boolean param4) {
         int var6 = 0;
         boolean stackIn_17_0 = false;
         boolean stackIn_20_0 = false;
@@ -246,7 +246,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void hideTutorialPanel(int param0) {
         ByteArrayPoolSupport.field_g = false;
         if (param0 <= 110) {
           String var2 = (String) null;

@@ -345,10 +345,10 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         RaidTargetSelectionState.a(200, 2, -14561, 0, 0, 400);
         RaidTargetSelectionState.a(200, 0, -14561, 2, 440, 400);
         RaidTargetSelectionState.a(360, 2, -14561, 2, 140, 390);
-        SocialListConnectionState.a(17, 185, 72, 408);
-        SocialListConnectionState.a(111, 447, 72, 408);
-        SocialListConnectionState.a(76, 144, 2, 398);
-        SocialListConnectionState.a(-99, 488, 2, 398);
+        SocialListConnectionState.drawUncappedVerticalFrameTrim(17, 185, 72, 408);
+        SocialListConnectionState.drawUncappedVerticalFrameTrim(111, 447, 72, 408);
+        SocialListConnectionState.drawUncappedVerticalFrameTrim(76, 144, 2, 398);
+        SocialListConnectionState.drawUncappedVerticalFrameTrim(-99, 488, 2, 398);
         DungeonTooltip.drawTextPanelBackdrop((byte) -1, 40, 552, 100, 60);
         NormalMappedRenderTargetStack.restoreRenderTarget();
         FlickeringFlameEffect discarded$2 = new FlickeringFlameEffect(191, 345, 80, 160, 16711680, 768, 249);
@@ -874,7 +874,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           return;
         }
         if (ByteArrayPoolSupport.field_g &&
-          FieldValidationState.a((byte) -76)) {
+          FieldValidationState.handleTutorialPanelInput((byte) -76)) {
           return;
         }
         if (super.dispatchModalOrPointerInput()) {
@@ -1212,7 +1212,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         int var3 = DungeonAssault.field_K;
         this.field_U = new int[32];
         for (var2 = 0; 32 > var2; var2++) {
-          this.field_U[var2] = DraggableWidgetContainer.b(0, 4);
+          this.field_U[var2] = DraggableWidgetContainer.nextDungeonRandomInt(0, 4);
         }
         this.field_P = new int[4];
         if (param0 != 7872) {
@@ -1532,7 +1532,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         try {
           this.field_Y.field_u = param1;
           this.b(2, param1);
-          MenuSelectionInput.field_a = DialControlRenderer.a(this.field_Y.field_u.field_n.field_F.toUpperCase(), DungeonWidgetContainer.field_I, -73, ChatMessage.field_b);
+          MenuSelectionInput.field_a = DialControlRenderer.wrapTextToWidthLimits(this.field_Y.field_u.field_n.field_F.toUpperCase(), DungeonWidgetContainer.field_I, -73, ChatMessage.field_b);
           if (this.field_Y.field_u.field_n.field_s != -1) {
             var5 = this.field_Y.field_u.field_n.field_d;
             var3 = var5;
@@ -1628,7 +1628,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.field_E = this.field_W;
         NormalMappedRenderTargetStack.saveRenderTarget();
         int var2 = -40 + this.field_q.field_b;
-        String[] var3 = DialControlRenderer.a(this.field_W, new int[]{var2}, -103, ChatMessage.field_b);
+        String[] var3 = DialControlRenderer.wrapTextToWidthLimits(this.field_W, new int[]{var2}, -103, ChatMessage.field_b);
         int var4 = var3.length;
         int var5 = ChatMessage.field_b.field_E + ChatMessage.field_b.field_H * var4;
         int var6 = ChatMessage.field_b.field_H;
@@ -1974,7 +1974,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         if (var16 != null) {
           DungeonRaidScreen.drawDungeonTilePreview(518, 57, var16);
           if (var16 != DungeonRoomType.field_n) {
-            ColoredTextLineSupport.field_b = DialControlRenderer.a(var16.field_h.field_z.toUpperCase(), DungeonWidgetContainer.field_I, -122, ChatMessage.field_b);
+            ColoredTextLineSupport.field_b = DialControlRenderer.wrapTextToWidthLimits(var16.field_h.field_z.toUpperCase(), DungeonWidgetContainer.field_I, -122, ChatMessage.field_b);
             DungeonRoomType.field_n = var16;
           }
           var5 = 85;
@@ -2031,7 +2031,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             var8 = this.field_O.field_t - (-this.field_O.field_q + var6);
             var9 = this.field_N.field_x;
             if (null == GzipDecompressor.field_e) {
-              GzipDecompressor.field_e = DungeonMaskArtwork.a(16744448, 4 + var9, 8, 4 + var8, (byte) 112);
+              GzipDecompressor.field_e = DungeonMaskArtwork.createGradientHighlightFrame(16744448, 4 + var9, 8, 4 + var8, (byte) 112);
             }
             if (this.field_X % 30 >= 15) {
               PacketBuffer.drawClippedTintedMask(var7Lifetime1 - 2, var6 - 2, (byte) -93, GzipDecompressor.field_e, 16711680, 256);
@@ -2051,7 +2051,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             var8Lifetime1 = 166;
             var9Lifetime1 = this.field_z[0].field_x;
             if (SpriteGeometry.field_z == null) {
-              SpriteGeometry.field_z = DungeonMaskArtwork.a(16744448, 4 + var9Lifetime1, 8, var8Lifetime1 + 4, (byte) 115);
+              SpriteGeometry.field_z = DungeonMaskArtwork.createGradientHighlightFrame(16744448, 4 + var9Lifetime1, 8, var8Lifetime1 + 4, (byte) 115);
             }
             if (15 <= this.field_X % 30) {
               PacketBuffer.drawClippedTintedMask(-2 + var7Lifetime1Lifetime1, -2 + var6Lifetime2, (byte) -96, SpriteGeometry.field_z, 16711680, 256);
@@ -2171,7 +2171,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             var12++;
           }
           if (this.field_P[2] > 0 &&
-            0 == DraggableWidgetContainer.b(0, 100)) {
+            0 == DraggableWidgetContainer.nextDungeonRandomInt(0, 100)) {
             this.field_B.addFirst(ArchiveSourceManager.playRandomSoundEffect(0, AnimatedTooltipDisplay.field_v), false);
           }
         } else if (this.field_Y.field_q != -1) {
@@ -2196,17 +2196,17 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             }
           }
           if (this.field_P[2] > 0 &&
-            0 == DraggableWidgetContainer.b(0, 100)) {
+            0 == DraggableWidgetContainer.nextDungeonRandomInt(0, 100)) {
             this.field_B.addFirst(ArchiveSourceManager.playRandomSoundEffect(0, AnimatedTooltipDisplay.field_v), false);
           }
         } else {
           if (this.field_P[2] > 0 &&
-            0 == DraggableWidgetContainer.b(0, 100)) {
+            0 == DraggableWidgetContainer.nextDungeonRandomInt(0, 100)) {
             this.field_B.addFirst(ArchiveSourceManager.playRandomSoundEffect(0, AnimatedTooltipDisplay.field_v), false);
           }
         }
         if (this.field_P[3] > 0 &&
-          DraggableWidgetContainer.b(0, 100) == 0) {
+          DraggableWidgetContainer.nextDungeonRandomInt(0, 100) == 0) {
           this.field_T.addFirst(ArchiveSourceManager.playRandomSoundEffect(param1 - 251569954, RaiderTypeDefinitions.field_c), false);
         }
         this.field_D.setScaledVolume(SoundEffectVolumeSettings.field_d * (MembershipBenefitsResources.field_b.field_a * this.field_P[0]) / 96 >> 8);

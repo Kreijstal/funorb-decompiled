@@ -18,12 +18,12 @@ final class ChatMessage {
     private String field_e;
     int field_m;
 
-    final static int a(byte param0) {
+    final static int getMenuOverlayTextWidth(byte param0) {
         int var1 = 66 / ((param0 + 40) / 60);
         return -GlowingOrbAnimation.field_b + DungeonLocalizationResources.field_e;
     }
 
-    final static int a(int param0, byte param1) {
+    final static int lookupFixedPointSine(int param0, byte param1) {
         if (param1 != 86) {
           field_f = false;
           return RasterProjectionViewport.field_f[param0 & 2047];
@@ -53,7 +53,7 @@ final class ChatMessage {
         return 0;
     }
 
-    final static int a(int param0) {
+    final static int getEmailValidationReplyLength(int param0) {
         if (param0 != 23940) {
           field_l = (int[]) null;
           return 1;

@@ -58,7 +58,7 @@ final class IndexedParticleEmitter {
         }
         if (param1) {
           var5 = (RgbSprite) null;
-          IndexedParticleEmitter.a(54, -127, 107, -64, -29, (RgbSprite) null);
+          IndexedParticleEmitter.drawSpriteWithHorizontalAlphaGradient(54, -127, 107, -64, -29, (RgbSprite) null);
         }
     }
 
@@ -173,7 +173,7 @@ final class IndexedParticleEmitter {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, RgbSprite param5) {
+    final static void drawSpriteWithHorizontalAlphaGradient(int param0, int param1, int param2, int param3, int param4, RgbSprite param5) {
         int incrementValue$0 = 0;
         RuntimeException stackIn_34_0 = null;
         StringBuilder stackIn_34_1 = null;

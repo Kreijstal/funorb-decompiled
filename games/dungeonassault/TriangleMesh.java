@@ -130,7 +130,7 @@ final class TriangleMesh {
         this.field_f = false;
     }
 
-    final static void a(int param0) {
+    final static void drawMembershipScreenshotPreview(int param0) {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2_int = 0;
@@ -173,9 +173,9 @@ final class TriangleMesh {
               var2_int = WeightedCacheEntry.field_x * (var7Lifetime2.field_E + 60) / MenuFrameState.field_g;
               var3 = -30 + var2_int;
               if (!SoundEffectVolumeSettings.field_a) {
-                IndexedParticleEmitter.a((var7Lifetime2.field_E - var3) * 256 / 30, 65280, var3 * -256 / 30, 199, 245, var7Lifetime2);
+                IndexedParticleEmitter.drawSpriteWithHorizontalAlphaGradient((var7Lifetime2.field_E - var3) * 256 / 30, 65280, var3 * -256 / 30, 199, 245, var7Lifetime2);
               } else {
-                IndexedParticleEmitter.a(-256 * var3 / 30, param0 + 65035, (-var3 + var7Lifetime2.field_E) * 256 / 30, 199, 245, var7Lifetime2);
+                IndexedParticleEmitter.drawSpriteWithHorizontalAlphaGradient(-256 * var3 / 30, param0 + 65035, (-var3 + var7Lifetime2.field_E) * 256 / 30, 199, 245, var7Lifetime2);
               }
             }
           }
@@ -298,7 +298,7 @@ final class TriangleMesh {
             field_E = (String[]) null;
           }
           var4 = (String) null;
-          stackIn_3_0 = AccountCreationService.a(param1, 0, 0, param2, (String) null, -115, false);
+          stackIn_3_0 = AccountCreationService.pollAccountCreationOrValidation(param1, 0, 0, param2, (String) null, -115, false);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

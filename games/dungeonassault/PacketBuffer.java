@@ -68,7 +68,7 @@ class PacketBuffer extends IntrusiveNode {
           if (var9 > 0 &&
             var8 > 0) {
             if (param5 != 256) {
-              DungeonRoomPreviewState.a(param4, 0, 0, var7, param3.field_B, var10, param5, var11, 0, 0, 0, 105, SoftwareRasterizer.field_b, var9, var6_int, var8);
+              DungeonRoomPreviewState.blitTintedSpriteWithOpacity(param4, 0, 0, var7, param3.field_B, var10, param5, var11, 0, 0, 0, 105, SoftwareRasterizer.field_b, var9, var6_int, var8);
               if (DungeonAssault.field_K == 0) {
                 return;
               }

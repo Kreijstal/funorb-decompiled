@@ -21,6 +21,6 @@ final class MasteryOrbTheme {
 
     static {
         field_b = "Orbs of Mastery";
-        field_c = CheckboxWidget.b(16760896, 12615712, 64);
+        field_c = CheckboxWidget.buildColorRamp(16760896, 12615712, 64);
     }
 }

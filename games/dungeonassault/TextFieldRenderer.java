@@ -36,7 +36,7 @@ class TextFieldRenderer extends DefaultTextWidgetRenderer {
         MenuFrameState.field_c = param0 * 400 / 150;
     }
 
-    final static void a(byte param0, int param1, int[] param2) {
+    final static void defineMenuScreenActions(byte param0, int param1, int[] param2) {
         try {
           if (param0 <= 15) {
             TextFieldRenderer.clearDeclaredStaticReferences(21);
@@ -48,7 +48,7 @@ class TextFieldRenderer extends DefaultTextWidgetRenderer {
         }
     }
 
-    final static void a(String param0, int param1, boolean param2, boolean[] param3) {
+    final static void submitRaidPartySelection(String param0, int param1, boolean param2, boolean[] param3) {
         int var5 = 0;
         int var4_int = 0;
         int var6 = 0;
@@ -79,7 +79,7 @@ class TextFieldRenderer extends DefaultTextWidgetRenderer {
           if (!DungeonProfileState.field_d.field_H) {
             DungeonRoomType.field_B.writeCipheredByte((byte) -89, 58);
           }
-          DungeonSoundEffectPlayback.a(121);
+          DungeonSoundEffectPlayback.hideTutorialPanel(121);
           DungeonRoomType.field_B.writeCipheredByte((byte) -105, 61);
           var4_int = 0;
           for (var5 = 0; var5 < 8; var5++) {

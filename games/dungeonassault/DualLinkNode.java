@@ -118,7 +118,7 @@ class DualLinkNode extends IntrusiveNode {
         if (!(RaiderDetailsTooltip.field_d <= CachedResourceArchiveFactory.field_f.length)) {
           RaiderDetailsTooltip.field_d = 0;
         }
-        KeyboardInput.a(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
+        KeyboardInput.selectTutorialMessagePage(false, 0, CachedResourceArchiveFactory.field_f[RaiderDetailsTooltip.field_d]);
     }
 
     final void unlinkSecondary(byte param0) {
@@ -197,7 +197,7 @@ class DualLinkNode extends IntrusiveNode {
         }
     }
 
-    final static boolean a(byte param0, Random param1, int[] param2, int[] param3) {
+    final static boolean tryPlaceRandomDungeonRoomType(byte param0, Random param1, int[] param2, int[] param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         boolean stackIn_4_0 = false;
@@ -214,7 +214,7 @@ class DualLinkNode extends IntrusiveNode {
             return true;
           }
           var4_int = BoundedRandomSupport.nextBoundedRandomInt(param1, 37, param3.length);
-          stackIn_4_0 = RaidActionResult.a(param2, param3[var4_int], param1, (byte) -74);
+          stackIn_4_0 = RaidActionResult.tryPlaceRoomInAvailableCell(param2, param3[var4_int], param1, (byte) -74);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

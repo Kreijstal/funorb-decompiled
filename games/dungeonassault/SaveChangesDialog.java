@@ -111,7 +111,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
         }
     }
 
-    final static void d(byte param0) {
+    final static void handleContactListUpdate(byte param0) {
         int fieldTemp$0 = 0;
         int fieldTemp$1 = 0;
         int stackIn_11_0 = 0;
@@ -175,7 +175,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
           }
           if (var2 != 1) {
             if (param0 != 123) {
-              SaveChangesDialog.d((byte) 37);
+              SaveChangesDialog.handleContactListUpdate((byte) 37);
             }
             if (var2 == 2) {
               if (SocialListConnectionState.field_d == 1) {
@@ -198,7 +198,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
             var3 = var1.readString(param0 - 247);
             DungeonProfileState.field_b = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(true);
-            FullscreenNoticeType.a((byte) -112, var4);
+            FullscreenNoticeType.applyPackedSocialSettings((byte) -112, var4);
             return;
           }
           if (RaidPartySelectionDialog.field_v == null) {

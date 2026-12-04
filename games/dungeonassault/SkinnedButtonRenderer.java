@@ -25,7 +25,7 @@ final class SkinnedButtonRenderer extends DefaultTextWidgetRenderer {
         field_y = null;
     }
 
-    final static void a(boolean param0, int param1, boolean param2) {
+    final static void openLoginDialogForMode(boolean param0, int param1, boolean param2) {
         BufferedRandomAccessFile.openAccountLoginDialog(param1 ^ 2599413, param2, (String) null, param0);
         if (param1 != 2591221) {
           field_A = (RgbSprite) null;

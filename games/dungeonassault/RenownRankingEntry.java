@@ -60,14 +60,14 @@ final class RenownRankingEntry {
           while (true) {
             if (MultiStateSpriteButton.field_J < 0) {
               IntHashTable.field_c.position = 0;
-              if (!DraggableWidgetContainer.a(-12929, 1)) {
+              if (!DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, 1)) {
                 return false;
               }
               MultiStateSpriteButton.field_J = IntHashTable.field_c.readCipheredByte(255);
               IntHashTable.field_c.position = 0;
               AchievementDisplayState.field_b = param0[MultiStateSpriteButton.field_J];
             }
-            if (!AccountNameAvailabilityValidator.d((byte) -117)) {
+            if (!AccountNameAvailabilityValidator.pollLengthPrefixedGamePacket((byte) -117)) {
               return false;
             }
             if (RaidRankingsRequest.field_p == 0) {

@@ -224,14 +224,14 @@ abstract class TextLayout {
         field_f = null;
         field_d = null;
         if (param0 != -24) {
-          TextLayout.d(85);
+          TextLayout.pollNoticeMenuSelection(85);
         }
         field_a = null;
     }
 
-    final static void a(int param0) {
+    final static void showLoginAfterConnectionReset(int param0) {
         if (param0 != -1) {
-          TextLayout.a(116);
+          TextLayout.showLoginAfterConnectionReset(116);
         }
         if (AccountNameAvailabilityValidator.field_n == 10 ||
           !SecondaryNodeDeque.a(false)) {
@@ -287,7 +287,7 @@ abstract class TextLayout {
         }
     }
 
-    final static int d(int param0) {
+    final static int pollNoticeMenuSelection(int param0) {
         int var1_int = 0;
         int var3 = 0;
         int stackIn_3_0 = 0;

@@ -129,7 +129,7 @@ final class TextTooltip extends DungeonTooltip {
           return null;
         }
         NormalMappedRenderTargetStack.saveRenderTarget();
-        String[] var12 = DialControlRenderer.a(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_d, (byte) -48), new int[]{200}, -63, DungeonOverviewScreen.field_v);
+        String[] var12 = DialControlRenderer.wrapTextToWidthLimits(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_d, (byte) -48), new int[]{200}, -63, DungeonOverviewScreen.field_v);
         String[] var2 = var12;
         int var3 = var12.length;
         int var4 = DungeonOverviewScreen.field_v.field_E + DungeonOverviewScreen.field_v.field_H * var3;
@@ -162,7 +162,7 @@ final class TextTooltip extends DungeonTooltip {
         String var10 = null;
         int var11 = DungeonAssault.field_K;
         NormalMappedRenderTargetStack.saveRenderTarget();
-        String[] var12 = DialControlRenderer.a(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_g, (byte) -48), new int[]{param1}, -83, ChatMessage.field_b);
+        String[] var12 = DialControlRenderer.wrapTextToWidthLimits(InteractiveWidget.field_H.substituteNamedPlaceholders(this.field_g, (byte) -48), new int[]{param1}, -83, ChatMessage.field_b);
         String[] var3 = var12;
         int var4 = var12.length;
         int var5 = var4 * ChatMessage.field_b.field_H + ChatMessage.field_b.field_E;

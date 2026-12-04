@@ -283,7 +283,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         var14 = DungeonAssault.field_K;
         this.field_t = -1;
         if (ByteArrayPoolSupport.field_g &&
-          FieldValidationState.a((byte) -52)) {
+          FieldValidationState.handleTutorialPanelInput((byte) -52)) {
           return;
         }
         if (param0 != -24900) {
@@ -459,10 +459,10 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         RaiderRecruitmentScreen.drawInsetPanelShadow(460, 8, 172, 32, 256, 64, 4, 128);
         this.field_B.drawAt(12, 32, 640 - this.field_B.field_i >> 1);
         RaiderDefinition.drawTiledPanelBorder(false, 425, 618, true, PcmOutputWorker.field_e.field_b + 40);
-        SocialListConnectionState.a(55, 180, 480, 0);
-        SocialListConnectionState.a(51, 605, 480, PcmOutputWorker.field_e.field_b + 40);
-        SocialListConnectionState.a(106, 640 - MatchingFieldValidator.field_o.field_d, 480, 0);
-        SocialListConnectionState.a(66, 0, 480, 0);
+        SocialListConnectionState.drawUncappedVerticalFrameTrim(55, 180, 480, 0);
+        SocialListConnectionState.drawUncappedVerticalFrameTrim(51, 605, 480, PcmOutputWorker.field_e.field_b + 40);
+        SocialListConnectionState.drawUncappedVerticalFrameTrim(106, 640 - MatchingFieldValidator.field_o.field_d, 480, 0);
+        SocialListConnectionState.drawUncappedVerticalFrameTrim(66, 0, 480, 0);
         AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 0, (byte) 30);
         AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 40, (byte) 55);
         DecodedSpriteMetrics.drawVerticalFrameTrim(32, 460 - MatchingFieldValidator.field_o.field_d, 8, 1, 2, 1);
@@ -476,10 +476,10 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         PlayerDungeonProfile var3 = (PlayerDungeonProfile) null;
         RaiderTypeImageButton.a(1, (PlayerDungeonProfile) null);
         this.field_F = null;
-        this.field_A = DungeonMaskArtwork.a(10449103, 96, 6, 96, (byte) 72);
-        this.field_u = DungeonMaskArtwork.a(255, 96, 12, 96, (byte) 85);
-        this.field_z = DungeonMaskArtwork.a(16711680, 96, 12, 96, (byte) -87);
-        this.field_I = DungeonMaskArtwork.a(8454143, 96, 12, 96, (byte) -43);
+        this.field_A = DungeonMaskArtwork.createGradientHighlightFrame(10449103, 96, 6, 96, (byte) 72);
+        this.field_u = DungeonMaskArtwork.createGradientHighlightFrame(255, 96, 12, 96, (byte) 85);
+        this.field_z = DungeonMaskArtwork.createGradientHighlightFrame(16711680, 96, 12, 96, (byte) -87);
+        this.field_I = DungeonMaskArtwork.createGradientHighlightFrame(8454143, 96, 12, 96, (byte) -43);
         this.field_y = new FlickeringFlameEffect(205, 371, 80, 160, 16711680, 768, 249);
         this.field_D = new FlickeringFlameEffect(-ReflectionCheckRequest.field_m.field_d + 640, 371, 80, 160, 16711680, 768, 249);
         TriangleMesh.a(-13716, SaveChangesDialog.field_y[1], 20);

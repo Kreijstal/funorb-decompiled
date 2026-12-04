@@ -18,7 +18,7 @@ final class DisplayNameValidationSupport {
         RuntimeException decompiledCaughtException = null;
         var5 = DungeonAssault.field_K;
         try {
-          if (!MidiNoteMask.a(param1, param2, (byte) 64)) {
+          if (!MidiNoteMask.hasValidDisplayNameStructure(param1, param2, (byte) 64)) {
             return false;
           }
           var3_int = 0;
@@ -54,9 +54,9 @@ final class DisplayNameValidationSupport {
         }
         if (param0 != 0) {
           DisplayNameValidationSupport.a(-74);
-          return (java.awt.Container) ((Object) DebouncedFieldValidator.c(true));
+          return (java.awt.Container) ((Object) DebouncedFieldValidator.getActiveApplet(true));
         }
-        return (java.awt.Container) ((Object) DebouncedFieldValidator.c(true));
+        return (java.awt.Container) ((Object) DebouncedFieldValidator.getActiveApplet(true));
     }
 
     public static void clearStaticReferences(byte param0) {

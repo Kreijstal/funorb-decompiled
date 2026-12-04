@@ -157,7 +157,7 @@ final class RaidPresentationResources extends WidgetTreeNode {
           if (param1 != 18131) {
             field_Hb = -115;
           }
-          ProgressLookupRequest.a(IsometricDungeonViewport.field_e, RaiderTypeImageButton.field_O, -2958, SoundCache.field_e);
+          ProgressLookupRequest.drawLoadingProgressDialog(IsometricDungeonViewport.field_e, RaiderTypeImageButton.field_O, -2958, SoundCache.field_e);
           LayeredWidgetTreeNode.drawRasterToCanvas(0, -102, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "g.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

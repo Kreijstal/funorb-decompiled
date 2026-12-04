@@ -209,7 +209,7 @@ final class SectorCacheStore {
         if (param0 != -120) {
           field_e = -79;
         }
-        return new LoginIdentifier(EmailLoginCredentials.c(param0 - 29335), WidgetStyle.c(-555));
+        return new LoginIdentifier(EmailLoginCredentials.c(param0 - 29335), WidgetStyle.isAccountNameValidationPending(-555));
     }
 
     public static void clearStaticReferences(int param0) {

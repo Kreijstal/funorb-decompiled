@@ -9,7 +9,7 @@ final class AccountCreationService {
     static String field_b;
     static int[] field_c;
 
-    final static void a(int param0, int param1) {
+    final static void flushOutgoingGamePackets(int param0, int param1) {
         try {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
@@ -40,7 +40,7 @@ final class AccountCreationService {
         }
     }
 
-    final static int a(LoginIdentifier param0, int param1, int param2, LoginIdentifier param3, String param4, int param5, boolean param6) {
+    final static int pollAccountCreationOrValidation(LoginIdentifier param0, int param1, int param2, LoginIdentifier param3, String param4, int param5, boolean param6) {
         int var12 = 0;
         int stackIn_7_0 = 0;
         PacketBuffer stackIn_12_0 = null;
@@ -83,7 +83,7 @@ final class AccountCreationService {
         var13 = DungeonAssault.field_K;
         try {
           if (param5 > -47) {
-            AccountCreationService.a(3, -113);
+            AccountCreationService.flushOutgoingGamePackets(3, -113);
           }
           var14 = param0.getIdentifier(-1);
           var11_ref_String = var14;
@@ -117,12 +117,12 @@ final class AccountCreationService {
               DungeonRoomType.field_B.writeByte(6, 18);
               DungeonRoomType.field_B.position = DungeonRoomType.field_B.position + 2;
               var10 = DungeonRoomType.field_B.position;
-              var11_ref_StringLifetime4 = MenuTextAndBackdropSupport.readSavedAppletSettings(DebouncedFieldValidator.c(true), (byte) -21);
+              var11_ref_StringLifetime4 = MenuTextAndBackdropSupport.readSavedAppletSettings(DebouncedFieldValidator.getActiveApplet(true), (byte) -21);
               if (var11_ref_StringLifetime4 == null) {
                 var11_ref_StringLifetime4 = "";
               }
               DungeonRoomType.field_B.writeString(var11_ref_StringLifetime4, (byte) -20);
-              MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, MembershipBenefitsResources.field_c, (byte) -120, GameRequestBuffers.field_c);
+              MusicPatchEnvelope.writeEncryptedCredentialPayload(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, MembershipBenefitsResources.field_c, (byte) -120, GameRequestBuffers.field_c);
               DungeonRoomType.field_B.backpatchShortLength(-var10 + DungeonRoomType.field_B.position, 1);
             } else {
               GameRequestBuffers.field_c.position = 0;
@@ -147,14 +147,14 @@ final class AccountCreationService {
               DungeonRoomType.field_B.writeByte(6, 16);
               DungeonRoomType.field_B.position = DungeonRoomType.field_B.position + 1;
               var9 = DungeonRoomType.field_B.position;
-              MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, MembershipBenefitsResources.field_c, (byte) -116, GameRequestBuffers.field_c);
+              MusicPatchEnvelope.writeEncryptedCredentialPayload(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, MembershipBenefitsResources.field_c, (byte) -116, GameRequestBuffers.field_c);
               DungeonRoomType.field_B.backpatchByteLength(DungeonRoomType.field_B.position - var9, -1);
             }
-            AccountCreationService.a(0, -1);
+            AccountCreationService.flushOutgoingGamePackets(0, -1);
             VerticalScrollbar.field_A = ClientShutdownSupport.field_b;
           }
           if (VerticalScrollbar.field_A == ClientShutdownSupport.field_b &&
-            DraggableWidgetContainer.a(-12929, 1)) {
+            DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, 1)) {
             var9Lifetime1 = IntHashTable.field_c.readUnsignedByte(true);
             IntHashTable.field_c.position = 0;
             if (var9Lifetime1 >= 100 &&
@@ -163,7 +163,7 @@ final class AccountCreationService {
               DungeonMaskArtwork.field_c = new String[-100 + var9Lifetime1];
             } else {
               if (248 == var9Lifetime1) {
-                DungeonWidgetContainer.setAppletStartupMarker((byte) -126, DebouncedFieldValidator.c(true));
+                DungeonWidgetContainer.setAppletStartupMarker((byte) -126, DebouncedFieldValidator.getActiveApplet(true));
                 SocketArchiveNetworkClient.field_v = DebouncedFieldValidator.field_f;
                 AsyncUrlDownload.a(-84);
                 ResourceArchive.field_e = false;
@@ -171,7 +171,7 @@ final class AccountCreationService {
                 return stackIn_34_0;
               }
               if (99 == var9Lifetime1) {
-                DraggableWidgetContainer.a(-12929, ChatMessage.a(23940));
+                DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, ChatMessage.getEmailValidationReplyLength(23940));
                 AchievementScreenEffects.field_e = new Boolean(TextTemplateVariables.readBooleanByte(IntHashTable.field_c, -127));
                 IntHashTable.field_c.position = 0;
               } else {
@@ -183,10 +183,10 @@ final class AccountCreationService {
           }
           if (VerticalScrollbar.field_A == FixedPointCosineLookup.field_a) {
             var9Lifetime2 = 2;
-            if (DraggableWidgetContainer.a(-12929, var9Lifetime2)) {
+            if (DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, var9Lifetime2)) {
               var10Lifetime1 = IntHashTable.field_c.readUnsignedShort(0);
               IntHashTable.field_c.position = 0;
-              if (DraggableWidgetContainer.a(-12929, var10Lifetime1)) {
+              if (DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, var10Lifetime1)) {
                 var11 = DungeonMaskArtwork.field_c.length;
                 for (var12 = 0; var11 > var12; var12++) {
                   DungeonMaskArtwork.field_c[var12] = IntHashTable.field_c.readPrefixedString(-21030);
@@ -199,13 +199,13 @@ final class AccountCreationService {
             }
           }
           if (VerticalScrollbar.field_A == AlphaWidgetContainer.field_G &&
-            AccountNameAvailabilityValidator.d((byte) -75)) {
+            AccountNameAvailabilityValidator.pollLengthPrefixedGamePacket((byte) -75)) {
             if (IncomingGamePacketState.field_c != 255) {
               SocketArchiveNetworkClient.field_v = IntHashTable.field_c.readString(-101);
             } else {
               var9_ref_String = IntHashTable.field_c.readNullableString(true);
               if (var9_ref_String != null) {
-                AccountCreationResultPanel.writeAppletSettingsCookie(true, var9_ref_String, DebouncedFieldValidator.c(true));
+                AccountCreationResultPanel.writeAppletSettingsCookie(true, var9_ref_String, DebouncedFieldValidator.getActiveApplet(true));
               }
             }
             AsyncUrlDownload.a(-59);

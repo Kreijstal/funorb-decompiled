@@ -18,7 +18,7 @@ class RichTextWidget extends InteractiveWidget {
         if (param2) {
           return -123;
         }
-        if (SocialListConnectionState.a(71, var3)) {
+        if (SocialListConnectionState.isSpecialMenuOption(71, var3)) {
           return 260;
         }
         return TextLineMetrics.field_b[param1];
@@ -168,11 +168,11 @@ class RichTextWidget extends InteractiveWidget {
               DungeonRoomType.field_B.position = 0;
               DungeonRoomType.field_B.writeByte(6, 14);
               DungeonRoomType.field_B.writeByte(6, MatchingFieldValidator.field_n.getLoginRequestType(-110).field_c);
-              AccountCreationService.a(0, -1);
+              AccountCreationService.flushOutgoingGamePackets(0, -1);
               VerticalScrollbar.field_A = CurrentRaidView.field_b;
             }
             if (VerticalScrollbar.field_A == CurrentRaidView.field_b &&
-              DraggableWidgetContainer.a(-12929, 1)) {
+              DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, 1)) {
               var6_int = IntHashTable.field_c.readUnsignedByte(true);
               if (var6_int != 0) {
                 IncomingGamePacketState.field_c = var6_int;
@@ -184,7 +184,7 @@ class RichTextWidget extends InteractiveWidget {
               IntHashTable.field_c.position = 0;
             }
             if (MouseInput.field_c == VerticalScrollbar.field_A &&
-              DraggableWidgetContainer.a(-12929, 8)) {
+              DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, 8)) {
               DungeonSoundEffectPlayback.field_j = IntHashTable.field_c.readLong((byte) 105);
               IntHashTable.field_c.position = 0;
               ClientException.writeLoginHandshakePacket(MatchingFieldValidator.field_n, param0, (byte) -27, param3, param4);
@@ -192,7 +192,7 @@ class RichTextWidget extends InteractiveWidget {
             }
             boolean decompiledFrameRemainder0 = true;
             if (ClientSecureRandomState.field_d == VerticalScrollbar.field_A &&
-              DraggableWidgetContainer.a(-12929, 1)) {
+              DraggableWidgetContainer.fillIncomingGamePacketBuffer(-12929, 1)) {
               var6_intLifetime1 = IntHashTable.field_c.readUnsignedByte(true);
               IntHashTable.field_c.position = 0;
               IncomingGamePacketState.field_c = var6_intLifetime1;
@@ -220,7 +220,7 @@ class RichTextWidget extends InteractiveWidget {
               field_N = (String[]) null;
             }
             if (TextTemplateBinding.field_e == VerticalScrollbar.field_A &&
-              AccountNameAvailabilityValidator.d((byte) -86)) {
+              AccountNameAvailabilityValidator.pollLengthPrefixedGamePacket((byte) -86)) {
               MusicPatchPcmStream.field_s = IntHashTable.field_c.readLong((byte) 53);
               ResourceArchive.field_k = IntHashTable.field_c.readUnsignedByte(true);
               IntHashTable.field_c.readUnsignedByte(true);
@@ -255,26 +255,26 @@ class RichTextWidget extends InteractiveWidget {
               VerticalScrollbar.field_A = ArchiveProvider.field_c;
               if (MatchingFieldValidator.field_n.getLoginRequestType(65) != QueuedAchievementQuery.field_j) {
                 if (MatchingFieldValidator.field_n.getLoginRequestType(-104) == MidiPcmStream.field_w) {
-                  ScreenPoint.field_c.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
+                  ScreenPoint.field_c.rememberLoginMethod(64, DebouncedFieldValidator.getActiveApplet(true));
                 }
               } else {
-                RememberedLoginMethod.field_e.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
+                RememberedLoginMethod.field_e.rememberLoginMethod(64, DebouncedFieldValidator.getActiveApplet(true));
               }
               ResourceArchive.field_e = false;
               if (var6 != null) {
-                AccountCreationResultPanel.writeAppletSettingsCookie(true, var6, DebouncedFieldValidator.c(true));
+                AccountCreationResultPanel.writeAppletSettingsCookie(true, var6, DebouncedFieldValidator.getActiveApplet(true));
               }
               if (StrongCacheEntry.field_G <= 0 &&
                 !PlainTextTooltip.field_l) {
                 try {
-                  JavaScriptBridge.callWithoutArguments((byte) -21, DebouncedFieldValidator.c(true), "unzap");
+                  JavaScriptBridge.callWithoutArguments((byte) -21, DebouncedFieldValidator.getActiveApplet(true), "unzap");
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", DebouncedFieldValidator.c(true), 15647, new Object[]{BoundedRandomSupport.decodeBase37DisplayName(MusicPatchPcmStream.field_s, -1)});
+                  JavaScriptBridge.callWithArguments("zap", DebouncedFieldValidator.getActiveApplet(true), 15647, new Object[]{BoundedRandomSupport.decodeBase37DisplayName(MusicPatchPcmStream.field_s, -1)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
@@ -292,7 +292,7 @@ class RichTextWidget extends InteractiveWidget {
               return stackIn_77_0;
             }
             if (VerticalScrollbar.field_A == DropTargetWidgetContainer.field_K &&
-              AccountNameAvailabilityValidator.d((byte) -60)) {
+              AccountNameAvailabilityValidator.pollLengthPrefixedGamePacket((byte) -60)) {
               AsyncUrlDownload.a(-17);
               if (IncomingGamePacketState.field_c == 7 &&
                 !ResourceArchive.field_e) {

@@ -630,7 +630,7 @@ abstract class DungeonAssaultScreen {
 
     final static void drawRecessedPanelFrame(int param0, int param1, int param2, int param3) {
         SoftwareRasterizer.fillRectangle(param0 - 1, param1 - 1, param2 + 2, param3 + 2, 0);
-        LayeredWidgetTreeNode.a(param0, param1, (byte) -102, param3, param2);
+        LayeredWidgetTreeNode.drawHorizontalGradientRows(param0, param1, (byte) -102, param3, param2);
         DungeonAssaultScreen.drawInsetPanelShadow(param0 + 2, param1 + 2, param2 - 4, param3 - 4, 256, 64, 4, 128);
         ClientSecureRandomState.drawBeveledPanelBorder(5, param2 - 4, (byte) 108, param0 + 2, param3 - 4, DialogMessagePane.field_S, param1 + 2);
     }

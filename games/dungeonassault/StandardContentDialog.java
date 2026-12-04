@@ -74,7 +74,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         try {
           var3_int = param1.length();
           if (param2 != 30496) {
-            StandardContentDialog.a(21, -86);
+            StandardContentDialog.formatGameDateAndTime(21, -86);
           }
           var4 = var3_int;
           var5 = 0;
@@ -170,11 +170,11 @@ final class StandardContentDialog extends ContentTransitionDialog {
         super(param0, param1, 33, 20, 30);
     }
 
-    final static String a(int param0, int param1) {
+    final static String formatGameDateAndTime(int param0, int param1) {
         if (param0 <= 110) {
           return (String) null;
         }
-        return TextTemplateBinding.a((byte) -122, 1, 1, param1);
+        return TextTemplateBinding.formatGameTimestamp((byte) -122, 1, 1, param1);
     }
 
     static {

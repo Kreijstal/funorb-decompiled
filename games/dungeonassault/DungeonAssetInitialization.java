@@ -40,7 +40,7 @@ final class DungeonAssetInitialization {
         DungeonAssetInitialization.correctedCurrentTimeMillis(114);
     }
 
-    final static void a(int param0) {
+    final static void openLoadingProgressOverlay(int param0) {
         LoginCredentials.showLoginProgressNotice(true);
         DungeonFrameDrawing.a(param0 ^ 61, param0);
     }

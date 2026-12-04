@@ -26,7 +26,7 @@ abstract class DungeonTooltip {
         RuntimeException var5 = null;
         var7 = DungeonAssault.field_K;
         try {
-          LayeredWidgetTreeNode.a(param1, param4, (byte) -102, param3, param2);
+          LayeredWidgetTreeNode.drawHorizontalGradientRows(param1, param4, (byte) -102, param3, param2);
           if (param0 != -1) {
             field_b = (RgbSprite[]) null;
           }

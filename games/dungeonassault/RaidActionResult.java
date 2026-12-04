@@ -49,7 +49,7 @@ final class RaidActionResult {
         }
     }
 
-    final static boolean a(int[] param0, int param1, Random param2, byte param3) {
+    final static boolean tryPlaceRoomInAvailableCell(int[] param0, int param1, Random param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

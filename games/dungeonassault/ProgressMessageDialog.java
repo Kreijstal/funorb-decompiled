@@ -136,7 +136,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (this.field_Gb) {
-            DungeonWidgetContainer.d((byte) 95);
+            DungeonWidgetContainer.showLoginForPendingAccount((byte) 95);
             return;
           }
           return;
@@ -149,7 +149,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         if (!this.field_Gb) {
           return;
         }
-        DungeonWidgetContainer.d((byte) 95);
+        DungeonWidgetContainer.showLoginForPendingAccount((byte) 95);
     }
 
     public static void releaseDeclaredStaticReferences(int param0) {
@@ -189,7 +189,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (!this.field_Db) {
-            ReflectionCheckRequest.openAppletRelativeUrl("tochangedisplayname.ws", DebouncedFieldValidator.c(true), (byte) 96);
+            ReflectionCheckRequest.openAppletRelativeUrl("tochangedisplayname.ws", DebouncedFieldValidator.getActiveApplet(true), (byte) 96);
             return;
           }
           DungeonFrameDrawing.a(param1 ^ 60, 3);
@@ -216,7 +216,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         this.replaceContent(param0 - 4210751, var2);
     }
 
-    final static void a(String param0, byte param1) {
+    final static void updateTooltipState(String param0, byte param1) {
         int stackIn_18_0 = 0;
         RuntimeException stackIn_44_0 = null;
         StringBuilder stackIn_44_1 = null;

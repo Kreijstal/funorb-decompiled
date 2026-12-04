@@ -66,7 +66,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         }
     }
 
-    final static void a(boolean param0, int param1, TutorialMessagePage param2) {
+    final static void selectTutorialMessagePage(boolean param0, int param1, TutorialMessagePage param2) {
         try {
           if (param2 != null) {
             param2.refreshTutorialPageLayout((byte) -117);
@@ -280,7 +280,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         }
     }
 
-    final static int b(int param0) {
+    final static int getMenuOverlayTextHeight(int param0) {
         if (param0 != 4) {
           return -99;
         }

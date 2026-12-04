@@ -27,7 +27,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return null;
     }
 
-    final static void a(int param0, boolean param1) {
+    final static void resetMembershipChoiceMenu(int param0, boolean param1) {
         ArchiveLoadStep.field_c = 0;
         if (param0 >= 82) {
           DisplayNameAvailabilityCheck.field_f = 0;
@@ -55,7 +55,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 <= -91) {
           return this.evaluateValidationStatus(false);
         }
-        DebouncedFieldValidator.c(false);
+        DebouncedFieldValidator.getActiveApplet(false);
         return this.evaluateValidationStatus(false);
     }
 
@@ -84,7 +84,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    final static void b(byte param0) {
+    final static void increaseSoundEffectVolumeStep(byte param0) {
         int var1 = 0;
         int var1Lifetime1;
         if (param0 < 34) {
@@ -107,7 +107,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     abstract String evaluateValidationMessage(int param0);
 
-    final static java.applet.Applet c(boolean param0) {
+    final static java.applet.Applet getActiveApplet(boolean param0) {
         if (!param0) {
           return (java.applet.Applet) null;
         }

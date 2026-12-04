@@ -31,7 +31,7 @@ final class BoundedRandomAccessFile {
           }
           this.field_g.write(param2, param0, param3);
           if (param1 < 36) {
-            BoundedRandomAccessFile.a(true);
+            BoundedRandomAccessFile.createProhibitedActionIcon(true);
           }
           this.field_b = this.field_b + (long)param3;
         } catch (RuntimeException runtimeException) {
@@ -39,7 +39,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static RgbSprite a(boolean param0) {
+    final static RgbSprite createProhibitedActionIcon(boolean param0) {
         int var3 = 0;
         int var4 = 0;
         int var2;
@@ -122,7 +122,7 @@ final class BoundedRandomAccessFile {
     public static void clearStaticReferences(byte param0) {
         field_a = null;
         if (param0 != 56) {
-          BoundedRandomAccessFile.a(false);
+          BoundedRandomAccessFile.createProhibitedActionIcon(false);
         }
         field_c = null;
         field_f = null;
@@ -136,7 +136,7 @@ final class BoundedRandomAccessFile {
         }
     }
 
-    final static void a(byte param0, int param1, boolean param2) {
+    final static void updateSelectedMenuScreen(byte param0, int param1, boolean param2) {
         if (param0 != -24) {
           field_c = (String) null;
         }

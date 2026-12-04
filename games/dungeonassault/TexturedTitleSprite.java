@@ -179,7 +179,7 @@ final class TexturedTitleSprite {
     }
 
     static {
-        field_k = CheckboxWidget.b(8421504, 4210752, 64);
+        field_k = CheckboxWidget.buildColorRamp(8421504, 4210752, 64);
         field_g = "CLOSE";
     }
 }

@@ -16,20 +16,20 @@ final class DungeonRoomPreviewState {
         field_d = null;
         if (param0 != -2418) {
           int[] var2 = (int[]) null;
-          DungeonRoomPreviewState.a(68, -99, 85, 14, (int[]) null, 57, 16, 52, 84, 64, 97, 118, (int[]) null, 57, -36, -28);
+          DungeonRoomPreviewState.blitTintedSpriteWithOpacity(68, -99, 85, 14, (int[]) null, 57, 16, 52, 84, 64, 97, 118, (int[]) null, 57, -36, -28);
         }
         field_e = null;
         field_f = null;
     }
 
-    final static void a(byte param0) {
+    final static void initializeLoginDialogTree(byte param0) {
         int var1 = -31 / ((param0 + 45) / 35);
         LoginCredentials.field_a = DefaultWidgetThemeAccess.getDefaultClientWidgetTheme(120);
         IndexedParticleEmitter.field_w = new ModalDialogHost();
-        SkinnedButtonRenderer.a(true, 2591221, true);
+        SkinnedButtonRenderer.openLoginDialogForMode(true, 2591221, true);
     }
 
-    final static void a(java.applet.Applet param0, byte param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, byte param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;
@@ -63,7 +63,7 @@ final class DungeonRoomPreviewState {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int[] param12, int param13, int param14, int param15) {
+    final static void blitTintedSpriteWithOpacity(int param0, int param1, int param2, int param3, int[] param4, int param5, int param6, int param7, int param8, int param9, int param10, int param11, int[] param12, int param13, int param14, int param15) {
         int incrementValue$1 = 0;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;

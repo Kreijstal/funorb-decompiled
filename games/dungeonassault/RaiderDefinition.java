@@ -156,7 +156,7 @@ final class RaiderDefinition {
           if (param0 != 8171) {
             RaiderDefinition.clearRaiderDefinitionGlobals((byte) 32);
           }
-          DungeonRoomPreviewState.a((byte) 102);
+          DungeonRoomPreviewState.initializeLoginDialogTree((byte) 102);
           SpriteAnimationPlayer.field_d = GameSocketState.field_e;
           WhirlpoolHasher.field_i = GameSocketState.field_e;
         } catch (RuntimeException runtimeException) {

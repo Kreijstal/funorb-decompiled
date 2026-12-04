@@ -39,7 +39,7 @@ final class LayeredWidgetTreeNode extends WidgetTreeNode {
     static String[] field_Rb;
     static MidiPcmStream field_Xb;
 
-    final static void a(RgbSprite param0, int param1, int param2, int param3, boolean param4) {
+    final static void drawClippedSpriteMask(RgbSprite param0, int param1, int param2, int param3, boolean param4) {
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -226,7 +226,7 @@ final class LayeredWidgetTreeNode extends WidgetTreeNode {
           }
           if (param1 > -76) {
             var5 = (RgbSprite) null;
-            LayeredWidgetTreeNode.a((RgbSprite) null, -84, 120, -93, false);
+            LayeredWidgetTreeNode.drawClippedSpriteMask((RgbSprite) null, -84, 120, -93, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -254,7 +254,7 @@ final class LayeredWidgetTreeNode extends WidgetTreeNode {
         field_oc = null;
     }
 
-    final static void a(int param0, int param1, byte param2, int param3, int param4) {
+    final static void drawHorizontalGradientRows(int param0, int param1, byte param2, int param3, int param4) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException decompiledCaughtException = null;

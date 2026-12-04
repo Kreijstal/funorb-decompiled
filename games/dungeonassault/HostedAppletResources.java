@@ -71,7 +71,7 @@ final class HostedAppletResources {
         }
     }
 
-    final static void b(int param0) {
+    final static void showEmptyLoginForm(int param0) {
         if (param0 <= 79) {
           field_a = (SpriteFrameSkin) null;
         }
@@ -79,7 +79,7 @@ final class HostedAppletResources {
         ScreenPoint.replaceLoginPanel((byte) -103, (String) null, "");
     }
 
-    final static void c(int param0) {
+    final static void readLoginFlagResetPacket(int param0) {
         RichTextWidget.field_M = false;
         IntHashTable.field_c.readUnsignedByte(true);
         if (param0 != 16777215) {

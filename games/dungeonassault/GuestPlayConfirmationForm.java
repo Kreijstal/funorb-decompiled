@@ -58,7 +58,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
             this.handleKey((UiWidget) null, 'ﾀ', -77, (byte) 92);
           }
           if (this.field_Z == param0) {
-            HostedAppletResources.b(112);
+            HostedAppletResources.showEmptyLoginForm(112);
             return;
           }
           if (this.field_V == param0) {
@@ -68,7 +68,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (param0 != this.field_T) {
             return;
           }
-          DungeonAssetInitialization.a(param1 ^ 102);
+          DungeonAssetInitialization.openLoadingProgressOverlay(param1 ^ 102);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

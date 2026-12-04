@@ -114,7 +114,7 @@ final class WidgetStyle {
         }
     }
 
-    final static boolean c(int param0) {
+    final static boolean isAccountNameValidationPending(int param0) {
         if (param0 != -555) {
           WidgetStyle.clearStaticReferences(49);
         }

@@ -142,7 +142,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
             for (var18 = 0; var18 < 3; var18++) {
               CombatState.field_e[var18] = CombatState.field_e[var18] + MasteryOrbWidget.field_R[var15][var18];
             }
-            StrongCacheEntry.a(true, 0, AlphaWidgetContainer.field_F, false, var17, false, CombatState.field_e);
+            StrongCacheEntry.projectMeshAndBucketFaces(true, 0, AlphaWidgetContainer.field_F, false, var17, false, CombatState.field_e);
             QuickChatParameterType.drawLitStartupMeshFaces(var13Lifetime1, var8Lifetime1, var7Lifetime1, var14, -106, var12Lifetime1, var9Lifetime1, var17);
           }
           return;

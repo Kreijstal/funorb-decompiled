@@ -1626,7 +1626,7 @@ final class MidiPcmStream extends PcmStream {
     }
 
     static {
-        field_E = CheckboxWidget.b(0, 0, 64);
+        field_E = CheckboxWidget.buildColorRamp(0, 0, 64);
         field_w = new LoginRequestType(2);
         field_M = new String[]{"Hoard Room", "Well done! By reaching the <%highlight>hoard room</col> you have claimed possession of this dungeon. It is now yours to defend against other players. When you raid the dungeon of another player, their dragon will occupy this central tile instead, and you will have the opportunity to steal a portion of their Treasure and Renown.<br><br><%command>For now, end this game (by clicking Exit) and we will move on to Dungeon Construction.</col>"};
     }

@@ -25,11 +25,11 @@ final class RaidMusicPlayback {
 
     final static void requestLoginScreen(boolean param0, int param1) {
         if (param1 == 0) {
-          SkinnedButtonRenderer.a(param0, param1 + 2591221, false);
+          SkinnedButtonRenderer.openLoginDialogForMode(param0, param1 + 2591221, false);
           return;
         }
         RaidMusicPlayback.requestLoginScreen(true, 23);
-        SkinnedButtonRenderer.a(param0, param1 + 2591221, false);
+        SkinnedButtonRenderer.openLoginDialogForMode(param0, param1 + 2591221, false);
     }
 
     public static void clearStaticReferences(int param0) {

@@ -128,7 +128,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           var7 = new LoginIdentifier(param4);
           var8 = new LoginIdentifier(param6);
-          stackIn_3_0 = AccountCreationService.a(var7, param0, param1, var8, param3, ~param5, param2);
+          stackIn_3_0 = AccountCreationService.pollAccountCreationOrValidation(var7, param0, param1, var8, param3, ~param5, param2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

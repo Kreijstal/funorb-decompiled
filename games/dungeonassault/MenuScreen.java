@@ -30,7 +30,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         var5 = RaidPartySelectionState.getMenuChoiceWidth(param1, 380, this.field_B);
         var6 = DungeonSoundEffectPlayback.getMenuOptionTop(this.field_B, (byte) 122, param1);
         var7 = ImageProducerRasterBuffer.a(param1, this.field_B, -96);
-        if (!SocialListConnectionState.a(105, var3) &&
+        if (!SocialListConnectionState.isSpecialMenuOption(105, var3) &&
           this.field_B != 3) {
           MusicPatchEnvelope.field_j.draw(640 - MusicPatchEnvelope.field_j.field_y >> 1, var6);
           var6 += 4;
@@ -247,13 +247,13 @@ final class MenuScreen extends DungeonAssaultScreen {
           }
           if (this.field_x.isRightPressed((byte) 109) &&
             256 > SoundEffectVolumeSettings.field_d) {
-            DebouncedFieldValidator.b((byte) 64);
+            DebouncedFieldValidator.increaseSoundEffectVolumeStep((byte) 64);
             var5 = 1;
           }
           if (var5 != 0 && (!this.field_x.isPointerHeld((byte) 127) ||
             !(RaidActionResult.field_a <= GuestPlayConfirmationForm.field_X))) {
             var6_ref_cf__ = MarkerSliderWidget.field_O;
-            var7 = DraggableWidgetContainer.b(0, var6_ref_cf__.length);
+            var7 = DraggableWidgetContainer.nextDungeonRandomInt(0, var6_ref_cf__.length);
             var8_ref_cf = var6_ref_cf__[var7];
             SoundEffect.playSoundEffectSample(100, var8_ref_cf.field_e, var8_ref_cf.field_a << 2);
             GuestPlayConfirmationForm.field_X = 20 + RaidActionResult.field_a;
@@ -364,8 +364,8 @@ final class MenuScreen extends DungeonAssaultScreen {
         }
         IntrusiveNode.field_c.drawString(var4, 0, IntrusiveNode.field_c.field_H, 16760960, -1);
         NormalMappedRenderTargetStack.restoreRenderTarget();
-        this.field_A[param1] = CheckboxWidget.a(8, var7, 16760960, (byte) 105);
-        this.field_s[param1] = CheckboxWidget.a(16, var7, 6307840, (byte) -124);
+        this.field_A[param1] = CheckboxWidget.createColoredSpriteOutline(8, var7, 16760960, (byte) 105);
+        this.field_s[param1] = CheckboxWidget.createColoredSpriteOutline(16, var7, 6307840, (byte) -124);
     }
 
     private final void drawAchievementScreenFrame(boolean param0, int param1) {
@@ -714,7 +714,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         }
         ImageProducerRasterBuffer.a(param0, this.field_B, param1 - 46);
         var10 = -var6 + var8 + var7 >> 1;
-        if (!SocialListConnectionState.a(param1 + 105, var4) &&
+        if (!SocialListConnectionState.isSpecialMenuOption(param1 + 105, var4) &&
           this.field_B != 3) {
           var9 += 4;
         }
@@ -805,7 +805,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         var15 = DungeonAssault.field_K;
         super.initializeScreen(param0);
         if (this.field_B == 0) {
-          DungeonSoundEffectPlayback.a(121);
+          DungeonSoundEffectPlayback.hideTutorialPanel(121);
           if (ScrollableWidgetContainer.c(true)) {
             DungeonProfileState.field_d = null;
           }
@@ -943,7 +943,7 @@ final class MenuScreen extends DungeonAssaultScreen {
             if (null != RegistrationAgreementPane.field_R) {
               DungeonGridDimensions.exitFullscreen(930);
             }
-            OverheadDungeonViewport.openSubscriptionPage(false, DebouncedFieldValidator.c(true));
+            OverheadDungeonViewport.openSubscriptionPage(false, DebouncedFieldValidator.getActiveApplet(true));
           }
           if (var2 == 1) {
             DungeonImageButton.switchDungeonScreen(Bzip2State.field_z, 0, 0, false);

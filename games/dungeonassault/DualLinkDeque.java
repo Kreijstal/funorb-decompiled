@@ -102,12 +102,12 @@ final class DualLinkDeque {
 
     final static void b(int param0) {
         if (param0 < -78) {
-          MusicPatchNode.a(AccountCreationFlow.field_d, -40, true, AgeValidator.field_m);
+          MusicPatchNode.beginLoginWithCredentials(AccountCreationFlow.field_d, -40, true, AgeValidator.field_m);
           QueuedGameServiceRequest.field_l = true;
           return;
         }
         DualLinkDeque.clearStaticReferences(true);
-        MusicPatchNode.a(AccountCreationFlow.field_d, -40, true, AgeValidator.field_m);
+        MusicPatchNode.beginLoginWithCredentials(AccountCreationFlow.field_d, -40, true, AgeValidator.field_m);
         QueuedGameServiceRequest.field_l = true;
     }
 

@@ -18,7 +18,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
 
     public static void clearConfirmationDialogReferences(int param0) {
         if (param0 <= 84) {
-          DungeonConfirmationDialog.d(-81);
+          DungeonConfirmationDialog.handleAchievementServiceReply(-81);
           field_o = null;
           field_q = null;
           return;
@@ -27,19 +27,19 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         field_q = null;
     }
 
-    final static void a(int param0, String param1) {
+    final static void beginLoginWithSelectedDisplayName(int param0, String param1) {
         try {
           DungeonTileState.setPendingLoginPlayerName(param1, 14);
           DungeonRoomDefinitions.showLoginProgressDialog(23321, MembershipStartupResources.field_a, false);
           if (param0 >= -1) {
-            DungeonConfirmationDialog.d(79);
+            DungeonConfirmationDialog.handleAchievementServiceReply(79);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "pk.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static void d(int param0) {
+    final static void handleAchievementServiceReply(int param0) {
         int var8 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;

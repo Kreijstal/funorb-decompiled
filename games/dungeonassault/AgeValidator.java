@@ -1217,7 +1217,7 @@ final class AgeValidator extends TextFieldValidator {
             } else {
               stackIn_51_1 = 3;
             }
-            var3Lifetime4 = (ChatMessage.a(stackIn_50_0 << stackIn_51_1, (byte) 86) * 40 >> 16) + 40;
+            var3Lifetime4 = (ChatMessage.lookupFixedPointSine(stackIn_50_0 << stackIn_51_1, (byte) 86) * 40 >> 16) + 40;
             if (var3Lifetime4 > 0) {
               AsyncUrlDownload.field_i.drawAdditive(230, 389, var3Lifetime4);
               AsyncUrlDownload.field_i.drawAdditive(232, 389, var3Lifetime4);
@@ -1247,9 +1247,9 @@ final class AgeValidator extends TextFieldValidator {
             HighscoreLookupRequest.field_j.draw(586, var2Lifetime4);
             if (var2Lifetime4 < SpriteAnimation.field_h &&
               var2Lifetime4 + DelegatingCanvas.field_c.field_v > SpriteAnimation.field_h) {
-              var3Lifetime5 = 40 + (ChatMessage.a(DecodedSpriteMetrics.field_e << 4, (byte) 86) * 40 >> 16);
+              var3Lifetime5 = 40 + (ChatMessage.lookupFixedPointSine(DecodedSpriteMetrics.field_e << 4, (byte) 86) * 40 >> 16);
               if (var3Lifetime5 <= 0) {
-                TriangleMesh.a(245);
+                TriangleMesh.drawMembershipScreenshotPreview(245);
                 DungeonTooltip.field_b[DisplayNameAvailabilityCheck.field_f].draw(269, 340);
                 return;
               }
@@ -1270,7 +1270,7 @@ final class AgeValidator extends TextFieldValidator {
               }
             }
           }
-          TriangleMesh.a(245);
+          TriangleMesh.drawMembershipScreenshotPreview(245);
           DungeonTooltip.field_b[DisplayNameAvailabilityCheck.field_f].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

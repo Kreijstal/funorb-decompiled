@@ -91,12 +91,12 @@ final class AchievementIconEntry extends IntrusiveNode {
                                   if (var4 != 16) {
                                     if (var4 == 18) {
                                       if (0 < RaidActionResult.field_e) {
-                                        IntrusiveDeque.a(20631, -1 + RaidActionResult.field_e);
+                                        IntrusiveDeque.selectInstructionPage(20631, -1 + RaidActionResult.field_e);
                                       }
                                     } else {
                                       if (var4 != 19) {
                                         if (var4 == 12) {
-                                          WeightedLruCache.openQuitPage((byte) -105, DebouncedFieldValidator.c(true));
+                                          WeightedLruCache.openQuitPage((byte) -105, DebouncedFieldValidator.getActiveApplet(true));
                                         } else {
                                           if (var4 != 20) {
                                             if (var4 == 21) {
@@ -131,7 +131,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                         }
                                       } else {
                                         if (-1 + DungeonAssetInitialization.field_e.length > RaidActionResult.field_e) {
-                                          IntrusiveDeque.a(20631, 1 + RaidActionResult.field_e);
+                                          IntrusiveDeque.selectInstructionPage(20631, 1 + RaidActionResult.field_e);
                                         }
                                       }
                                     }
@@ -151,7 +151,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                           }
                         }
                       } else {
-                        IntrusiveDeque.a(20631, 0);
+                        IntrusiveDeque.selectInstructionPage(20631, 0);
                         var4 = param2 ? 1 : 0;
                         DungeonImageButton.switchDungeonScreen(Bzip2State.field_z, 0, 7, var4 != 0);
                       }
@@ -221,7 +221,7 @@ final class AchievementIconEntry extends IntrusiveNode {
         var5 = DungeonAssault.field_K;
         try {
           ArchiveLoadStep.field_c = ArchiveLoadStep.field_c + 65536;
-          while (MouseInput.a(true, ArchiveLoadStep.field_c, MenuFrameState.field_d) >= 65536) {
+          while (MouseInput.multiplyFixedPoint16(true, ArchiveLoadStep.field_c, MenuFrameState.field_d) >= 65536) {
             DecodedSpriteMetrics.field_e = DecodedSpriteMetrics.field_e + 1;
             ArchiveLoadStep.field_c = ArchiveLoadStep.field_c - MenuFrameState.field_d;
           }

@@ -35,7 +35,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         }
         regionExit1: {
           var11 = (int[]) null;
-          if (DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var3, DungeonProfileState.field_d, true)) {
+          if (DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var3, DungeonProfileState.field_d, true)) {
             var12 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{CombatState.formatPlayerNameWithTitle((byte) 66, DungeonProfileState.field_d.field_w, CrossfadingMidiPcmStream.field_u)}, DungeonAssault.field_G, 30496);
             ChatMessage.field_b.drawParagraph(var12, 70, 338, 270, 180, 16760960, -1, 1, 0, ChatMessage.field_b.field_H + ChatMessage.field_b.field_E);
             if (var10 == 0) {
@@ -151,8 +151,8 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (param1 != -121) {
           DungeonOverviewScreen.clearStaticReferences((byte) 98);
         }
-        ConfirmedEmailAvailabilityValidator.field_r = CheckboxWidget.a(8, var7, 16760960, (byte) 109);
-        DiskArchiveRequest.field_F = CheckboxWidget.a(16, var7, 6307840, (byte) -111);
+        ConfirmedEmailAvailabilityValidator.field_r = CheckboxWidget.createColoredSpriteOutline(8, var7, 16760960, (byte) 109);
+        DiskArchiveRequest.field_F = CheckboxWidget.createColoredSpriteOutline(16, var7, 6307840, (byte) -111);
         QuickChatPhraseDefinition.field_y = param0;
     }
 
@@ -177,7 +177,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var8 = RaidPartySelectionState.getMenuChoiceWidth(param1, 380, 3);
         var9 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 101, param1);
         var10 = -var6 + (var7 + var8) >> 1;
-        if (!SocialListConnectionState.a(97, var4)) {
+        if (!SocialListConnectionState.isSpecialMenuOption(97, var4)) {
           var9 += 4;
         }
         var11 = ClientSecureRandomState.a(15204376, var4) ? 1 : 0;
@@ -285,7 +285,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
               DefaultTextWidgetRenderer.field_s.field_u instanceof Integer) {
               var2_int = ((Integer) (DefaultTextWidgetRenderer.field_s.field_u)).intValue();
               var7 = (int[]) null;
-              if (DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var2_int, DungeonProfileState.field_d, true)) {
+              if (DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var2_int, DungeonProfileState.field_d, true)) {
                 DungeonProfileState.field_d.field_w = var2_int;
                 DungeonRoomType.field_B.writeCipheredByte((byte) -106, 59);
                 DungeonRoomType.field_B.writeByte(6, var2_int);
@@ -370,7 +370,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         }
         var6 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 110, param1);
         var7 = ImageProducerRasterBuffer.a(param1, 3, -114);
-        if (SocialListConnectionState.a(76, var3)) {
+        if (SocialListConnectionState.isSpecialMenuOption(76, var3)) {
           SoftwareRasterizer.drawRectangleOutline(-4 + var4, -6 + var6, 8 + var5 - var4, var7 + 8, 0);
           DungeonOverviewScreen.blendFilledRectangleWithStoredAlpha(var4, var6 - 2, var5 - var4, var7, 8421504, 128, 128);
           ClientSecureRandomState.drawBeveledPanelBorder(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
@@ -456,7 +456,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         while (!(decompiledNaturalLoopExit1 = (!(ArchiveLoadStep.field_n.length > var5_int)))) {
           var6_int = WidgetTreeNode.field_z + var5_int;
           var11 = (int[]) null;
-          stackIn_5_0 = (!DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var6_int, DungeonProfileState.field_d, true)) ? 0 : 1;
+          stackIn_5_0 = (!DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var6_int, DungeonProfileState.field_d, true)) ? 0 : 1;
           var7 = stackIn_5_0;
           var17 = this.a(var3, var6_int, 32, var7 != 0);
           var3 = var3 + (3 + var17.field_x);
@@ -484,7 +484,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           if (Bzip2State.field_p.length > var5_int) {
             var6_intLifetime1 = var5_int + PackedBitSet.field_a;
             var12 = (int[]) null;
-            stackIn_16_0 = (!DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var6_intLifetime1, DungeonProfileState.field_d, true)) ? 0 : 1;
+            stackIn_16_0 = (!DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var6_intLifetime1, DungeonProfileState.field_d, true)) ? 0 : 1;
             var7Lifetime1 = stackIn_16_0;
             var19 = this.a(var3, var6_intLifetime1, 2, var7Lifetime1 != 0);
             var3 = var3 + (var19.field_x + 3);
@@ -511,7 +511,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           if (Raider.field_m.length > var5_intLifetime1) {
             var6_intLifetime2 = MeshPriorityBucketSupport.field_a + var5_intLifetime1;
             var13 = (int[]) null;
-            stackIn_29_0 = (!DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var6_intLifetime2, DungeonProfileState.field_d, true)) ? 0 : 1;
+            stackIn_29_0 = (!DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var6_intLifetime2, DungeonProfileState.field_d, true)) ? 0 : 1;
             var7Lifetime2 = stackIn_29_0;
             var21 = this.a(var3, var6_intLifetime2, -117, var7Lifetime2 != 0);
             var3 = var3 + (var21.field_x + 3);
@@ -538,7 +538,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           if (var5_intLifetime2 < TextHotspotBounds.field_s.length) {
             var6_intLifetime3 = var5_intLifetime2 + TutorialMessagePage.field_d;
             var14 = (int[]) null;
-            stackIn_41_0 = (!DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var6_intLifetime3, DungeonProfileState.field_d, true)) ? 0 : 1;
+            stackIn_41_0 = (!DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var6_intLifetime3, DungeonProfileState.field_d, true)) ? 0 : 1;
             var7Lifetime3 = stackIn_41_0;
             var23 = this.a(var3, var6_intLifetime3, -112, var7Lifetime3 != 0);
             var3 = var3 + (var23.field_x + 3);
@@ -565,7 +565,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         while (!(decompiledNaturalLoopExit0 = (!(SecondaryNodeDequeIterator.field_j.length > var5_intLifetime3)))) {
           var6_intLifetime4 = RoomConstructionOptionWidget.field_R + var5_intLifetime3;
           var15 = (int[]) null;
-          stackIn_54_0 = (!DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var6_intLifetime4, DungeonProfileState.field_d, true)) ? 0 : 1;
+          stackIn_54_0 = (!DungeonSoundEffectPlayback.hasEarnedTitle(FrameTimer.field_c, (int[]) null, var6_intLifetime4, DungeonProfileState.field_d, true)) ? 0 : 1;
           var7Lifetime4 = stackIn_54_0;
           var25 = this.a(var3, var6_intLifetime4, -121, var7Lifetime4 != 0);
           var3 = var3 + (3 + var25.field_x);
@@ -886,8 +886,8 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var11.drawSilhouette(0, 0, var7);
         var14 = -55 % ((-49 - param2) / 36);
         NormalMappedRenderTargetStack.restoreRenderTarget();
-        var15 = CheckboxWidget.a(16, var12, 255, (byte) 81);
-        var16 = CheckboxWidget.a(16, var12, 16711680, (byte) -44);
+        var15 = CheckboxWidget.createColoredSpriteOutline(16, var12, 255, (byte) 81);
+        var16 = CheckboxWidget.createColoredSpriteOutline(16, var12, 16711680, (byte) -44);
         var17 = new DungeonImageButton(var11, var13, var15, var12, var16, 0, param0);
         var17.field_u = new Integer(param1);
         SpriteAnimation.field_o.addChildWidget(var17, (byte) -49);
@@ -1064,7 +1064,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             var4 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(DungeonProfileState.field_d.field_e)}, LabeledWidgetContainer.field_G, 30496);
           }
           var5Lifetime1 = 16711680;
-          var6 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{StandardContentDialog.a(120, DungeonProfileState.field_d.field_A)}, ScaledAnimationFrameCache.field_n, 30496);
+          var6 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{StandardContentDialog.formatGameDateAndTime(120, DungeonProfileState.field_d.field_A)}, ScaledAnimationFrameCache.field_n, 30496);
           ChatMessage.field_b.drawParagraph(var6, 80, 338, 250, 180, var5Lifetime1, -1, 1, 0, field_v.field_H);
         }
         ChatMessage.field_b.drawParagraph(var4, 80, -ChatMessage.field_b.field_H + 211, 250, 45, var5Lifetime1, -1, 1, 2, field_v.field_H);

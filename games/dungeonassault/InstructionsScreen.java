@@ -356,8 +356,8 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         NormalMappedRenderTargetStack.pushColorRenderTarget(var7);
         IntrusiveNode.field_c.drawString(var4, 0, IntrusiveNode.field_c.field_H, 16760960, -1);
         NormalMappedRenderTargetStack.restoreRenderTarget();
-        this.field_v = CheckboxWidget.a(8, var7, 16760960, (byte) 77);
-        this.field_C = CheckboxWidget.a(16, var7, 6307840, (byte) -105);
+        this.field_v = CheckboxWidget.createColoredSpriteOutline(8, var7, 16760960, (byte) 77);
+        this.field_C = CheckboxWidget.createColoredSpriteOutline(16, var7, 6307840, (byte) -105);
         this.field_y = param0;
     }
 
@@ -476,7 +476,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         RuntimeException var7_ref = null;
         var12 = DungeonAssault.field_K;
         try {
-          var7 = DialControlRenderer.a(param3, new int[]{param4}, param1 - 3847, ChatMessage.field_b);
+          var7 = DialControlRenderer.wrapTextToWidthLimits(param3, new int[]{param4}, param1 - 3847, ChatMessage.field_b);
           if (param1 != 3740) {
             return;
           }

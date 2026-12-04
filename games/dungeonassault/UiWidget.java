@@ -744,12 +744,12 @@ class UiWidget extends IntrusiveNode {
             }
             if (0 != ChatMessage.field_g) {
               ReflectionCheckRequest.field_i = ChatMessage.field_g;
-              ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+              ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
             if (ReflectionCheckRequest.field_i == 0) {
               ReflectionCheckRequest.field_i = ChatMessage.field_g;
-              ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+              ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
             this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
@@ -762,23 +762,23 @@ class UiWidget extends IntrusiveNode {
               StartupRenderingSupport.field_b = null;
             }
             ReflectionCheckRequest.field_i = ChatMessage.field_g;
-            ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+            ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
           if (var5 == 0) {
             ReflectionCheckRequest.field_i = ChatMessage.field_g;
-            ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+            ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
           if (ClientTooltipState.field_d == 0) {
             ReflectionCheckRequest.field_i = ChatMessage.field_g;
-            ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+            ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
           this.blur(23);
           if (var7 == 0) {
             ReflectionCheckRequest.field_i = ChatMessage.field_g;
-            ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+            ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
           if (0 != CombatState.field_r) {
@@ -795,12 +795,12 @@ class UiWidget extends IntrusiveNode {
               }
               if (0 != ChatMessage.field_g) {
                 ReflectionCheckRequest.field_i = ChatMessage.field_g;
-                ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+                ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
                 return param3;
               }
               if (ReflectionCheckRequest.field_i == 0) {
                 ReflectionCheckRequest.field_i = ChatMessage.field_g;
-                ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+                ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
                 return param3;
               }
               this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
@@ -812,7 +812,7 @@ class UiWidget extends IntrusiveNode {
                 StartupRenderingSupport.field_b = null;
               }
               ReflectionCheckRequest.field_i = ChatMessage.field_g;
-              ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+              ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
             this.handleWheel(param2, param0, RaiderSelectionWidget.field_S, CombatState.field_r, SpriteAnimation.field_h, this, (byte) -84);
@@ -825,12 +825,12 @@ class UiWidget extends IntrusiveNode {
               param3 = false;
               if (0 != ChatMessage.field_g) {
                 ReflectionCheckRequest.field_i = ChatMessage.field_g;
-                ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+                ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
                 return param3;
               }
               if (ReflectionCheckRequest.field_i == 0) {
                 ReflectionCheckRequest.field_i = ChatMessage.field_g;
-                ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+                ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
                 return param3;
               }
               this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
@@ -842,18 +842,18 @@ class UiWidget extends IntrusiveNode {
                 StartupRenderingSupport.field_b = null;
               }
               ReflectionCheckRequest.field_i = ChatMessage.field_g;
-              ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+              ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
           }
           if (0 != ChatMessage.field_g) {
             ReflectionCheckRequest.field_i = ChatMessage.field_g;
-            ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+            ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
           if (ReflectionCheckRequest.field_i == 0) {
             ReflectionCheckRequest.field_i = ChatMessage.field_g;
-            ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+            ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
           this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
@@ -865,7 +865,7 @@ class UiWidget extends IntrusiveNode {
             StartupRenderingSupport.field_b = null;
           }
           ReflectionCheckRequest.field_i = ChatMessage.field_g;
-          ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+          ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
         this.updatePointer(param2, param0, this, true);
@@ -891,7 +891,7 @@ class UiWidget extends IntrusiveNode {
                 }
               }
               ReflectionCheckRequest.field_i = ChatMessage.field_g;
-              ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+              ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
             this.handleWheel(param2, param0, RaiderSelectionWidget.field_S, CombatState.field_r, SpriteAnimation.field_h, this, (byte) -84);
@@ -934,23 +934,23 @@ class UiWidget extends IntrusiveNode {
             }
           }
           ReflectionCheckRequest.field_i = ChatMessage.field_g;
-          ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+          ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
         if (var5Lifetime1 == 0) {
           ReflectionCheckRequest.field_i = ChatMessage.field_g;
-          ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+          ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
         if (ClientTooltipState.field_d == 0) {
           ReflectionCheckRequest.field_i = ChatMessage.field_g;
-          ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+          ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
         this.blur(23);
         if (var7 == 0) {
           ReflectionCheckRequest.field_i = ChatMessage.field_g;
-          ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+          ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
         if (0 != CombatState.field_r) {
@@ -964,12 +964,12 @@ class UiWidget extends IntrusiveNode {
             param3 = false;
             if (0 != ChatMessage.field_g) {
               ReflectionCheckRequest.field_i = ChatMessage.field_g;
-              ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+              ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
             if (ReflectionCheckRequest.field_i == 0) {
               ReflectionCheckRequest.field_i = ChatMessage.field_g;
-              ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+              ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
               return param3;
             }
             this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
@@ -982,18 +982,18 @@ class UiWidget extends IntrusiveNode {
               StartupRenderingSupport.field_b = null;
             }
             ReflectionCheckRequest.field_i = ChatMessage.field_g;
-            ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+            ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
             return param3;
           }
         }
         if (0 != ChatMessage.field_g) {
           ReflectionCheckRequest.field_i = ChatMessage.field_g;
-          ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+          ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
         if (ReflectionCheckRequest.field_i == 0) {
           ReflectionCheckRequest.field_i = ChatMessage.field_g;
-          ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+          ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
           return param3;
         }
         this.pointerReleased(param0, true, SpriteAnimation.field_h, this, param2, RaiderSelectionWidget.field_S);
@@ -1005,7 +1005,7 @@ class UiWidget extends IntrusiveNode {
           StartupRenderingSupport.field_b = null;
         }
         ReflectionCheckRequest.field_i = ChatMessage.field_g;
-        ProgressMessageDialog.a(this.getTooltipText((byte) 34), (byte) 23);
+        ProgressMessageDialog.updateTooltipState(this.getTooltipText((byte) 34), (byte) 23);
         return param3;
     }
 

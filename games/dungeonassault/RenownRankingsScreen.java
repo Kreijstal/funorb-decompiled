@@ -144,7 +144,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         }
         DropTargetWidgetContainer.field_G = false;
         if (ScrollableWidgetContainer.c(true)) {
-          DraggableWidgetContainer.f((byte) 100);
+          DraggableWidgetContainer.requestDefaultRaidTargetRankings((byte) 100);
         } else {
           AccountNameResponses.requestDragonSearch(CrossfadingMidiPcmStream.field_u, -113);
         }
@@ -481,7 +481,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
                 var7_int = 100;
               }
               var8 = var7_int + "%";
-              var9 = StandardContentDialog.a(param2 + 127, param3);
+              var9 = StandardContentDialog.formatGameDateAndTime(param2 + 127, param3);
               this.field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(GuestPlayConfirmationForm.field_Y, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var8, var9}, ClientTooltipState.field_e, 30496), 0));
             }
           }
@@ -637,8 +637,8 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
             return;
           }
           NormalMappedRenderTargetStack.restoreRenderTarget();
-          this.field_u = CheckboxWidget.a(8, var6, 12690143, (byte) -38);
-          this.field_v = CheckboxWidget.a(16, var6, 255, (byte) -74);
+          this.field_u = CheckboxWidget.createColoredSpriteOutline(8, var6, 12690143, (byte) -38);
+          this.field_v = CheckboxWidget.createColoredSpriteOutline(16, var6, 255, (byte) -74);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -792,7 +792,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         RenownRankingEntry var8;
         var4 = DungeonAssault.field_K;
         if (ByteArrayPoolSupport.field_g &&
-          FieldValidationState.a((byte) -116)) {
+          FieldValidationState.handleTutorialPanelInput((byte) -116)) {
           return;
         }
         if (super.dispatchModalOrPointerInput()) {
@@ -800,7 +800,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         }
         if (RaidTargetSelectionState.field_a != DungeonSelectionWidgets.field_c.field_z) {
           this.setRankingScrollOffset((byte) -104, DungeonSelectionWidgets.field_c.field_z);
-          DraggableWidgetContainer.f((byte) 100);
+          DraggableWidgetContainer.requestDefaultRaidTargetRankings((byte) 100);
         }
         var2 = this.getRankingIndexAtPointer(-73, SpriteAnimation.field_h, RaiderSelectionWidget.field_S);
         var3 = -1;

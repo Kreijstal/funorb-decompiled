@@ -1479,7 +1479,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            stackIn_15_0 = DraggableWidgetContainer.b(0, 5);
+            stackIn_15_0 = DraggableWidgetContainer.nextDungeonRandomInt(0, 5);
           }
           var5 = stackIn_15_0;
           if (var4 <= 0) {

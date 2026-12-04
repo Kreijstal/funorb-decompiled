@@ -377,7 +377,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         this.field_t = 1;
         this.field_C = param0;
         int var5 = this.getTreasureAnimationDuration(-2);
-        this.field_x = var5 != 0 ? DraggableWidgetContainer.b(0, this.getTreasureAnimationDuration(-2)) : 0;
+        this.field_x = var5 != 0 ? DraggableWidgetContainer.nextDungeonRandomInt(0, this.getTreasureAnimationDuration(-2)) : 0;
         if (null == this.field_n) {
           this.field_n = null;
           return;
@@ -560,7 +560,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           this.field_v = new RgbSprite(var4_int, var5);
           NormalMappedRenderTargetStack.pushColorRenderTarget(this.field_v);
           IntrusiveNode.field_c.drawString(param0, 0, IntrusiveNode.field_c.field_H, param1, -1);
-          this.field_q = CheckboxWidget.a(16, this.field_v, param1, (byte) 86);
+          this.field_q = CheckboxWidget.createColoredSpriteOutline(16, this.field_v, param1, (byte) 86);
           this.field_v.addOutline(65793);
           NormalMappedRenderTargetStack.restoreRenderTarget();
         } catch (RuntimeException runtimeException) {

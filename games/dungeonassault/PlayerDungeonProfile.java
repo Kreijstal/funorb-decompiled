@@ -273,13 +273,13 @@ final class PlayerDungeonProfile {
         field_v = null;
     }
 
-    final static void a(BitmapFont param0, BitmapFont param1, int param2, int param3) {
+    final static void configureMenuFontsAndTextPosition(BitmapFont param0, BitmapFont param1, int param2, int param3) {
         try {
           IntrusiveNodeHashTable.field_l = param2;
           SavedRasterState.field_x = param0;
           OverlayActionState.field_c = param1;
           PackedBitSet.setLayoutCenter((byte) -52, SoftwareRasterizer.field_i / 2, SoftwareRasterizer.field_c / param3);
-          DungeonMusicAndMenuResources.a(param0.field_N, 25570, param0.field_E + param0.field_N, param1.field_N, param1.field_N + param1.field_E);
+          DungeonMusicAndMenuResources.setOverlayRowGeometry(param0.field_N, 25570, param0.field_E + param0.field_N, param1.field_N, param1.field_N + param1.field_E);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "lb.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

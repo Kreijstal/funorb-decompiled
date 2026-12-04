@@ -22,7 +22,7 @@ final class ClientSoundAndTextSupport {
         field_f = null;
     }
 
-    final static void a(Random param0, int[] param1, int param2, int param3, int param4) {
+    final static void populateReachableDungeonRooms(Random param0, int[] param1, int param2, int param3, int param4) {
         int var5_int = 0;
         RuntimeException runtimeException = null;
         int var6 = 0;
@@ -37,14 +37,14 @@ final class ClientSoundAndTextSupport {
         try {
           if (param2 > -126) {
             var7 = (int[]) null;
-            ClientSoundAndTextSupport.a((Random) null, (int[]) null, -15, 56, 15);
+            ClientSoundAndTextSupport.populateReachableDungeonRooms((Random) null, (int[]) null, -15, 56, 15);
           }
           for (var5_int = 0; 8 > var5_int; var5_int++) {
-            InsetIconLabelRenderer.a(param4, 7);
+            InsetIconLabelRenderer.markReachableDungeonRoomTypes(param4, 7);
             if (!HighscoreLookupRequest.field_o.isBitSet(param3, (byte) 104)) {
               return;
             }
-            if (DualLinkNode.a((byte) -110, param0, Raider.buildGridPathFromParents((byte) -111, param3), param1)) {
+            if (DualLinkNode.tryPlaceRandomDungeonRoomType((byte) -110, param0, Raider.buildGridPathFromParents((byte) -111, param3), param1)) {
               continue;
             }
             break;
@@ -70,7 +70,7 @@ final class ClientSoundAndTextSupport {
         }
     }
 
-    final static SoundEffect a(String param0, String param1, int param2, int param3) {
+    final static SoundEffect loadSoundEffectWithPrefix(String param0, String param1, int param2, int param3) {
         RuntimeException var4 = null;
         int[] var5 = null;
         SoundEffect stackIn_3_0 = null;
@@ -83,7 +83,7 @@ final class ClientSoundAndTextSupport {
         try {
           if (param2 != 0) {
             var5 = (int[]) null;
-            ClientSoundAndTextSupport.a((Random) null, (int[]) null, -57, -11, 117);
+            ClientSoundAndTextSupport.populateReachableDungeonRooms((Random) null, (int[]) null, -57, -11, 117);
           }
           stackIn_3_0 = BufferedRandomAccessFile.loadNamedSoundEffect(false, param3, param1 + "_" + param0);
           return stackIn_3_0;

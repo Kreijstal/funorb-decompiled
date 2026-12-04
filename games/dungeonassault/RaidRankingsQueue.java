@@ -15,7 +15,7 @@ final class RaidRankingsQueue {
     static String field_i;
     static String[] field_f;
 
-    final static void c(int param0) {
+    final static void showGuestPlayConfirmation(int param0) {
         GameRequestBuffers.field_a.replaceContent(1, new GuestPlayConfirmationForm());
         if (param0 != 316) {
           field_j = 24;
@@ -26,7 +26,7 @@ final class RaidRankingsQueue {
         if (param0 != -8) {
           RaidRankingsQueue.resetStaticState(true);
         }
-        DungeonWidgetContainer.setAppletStartupMarker((byte) -123, DebouncedFieldValidator.c(true));
+        DungeonWidgetContainer.setAppletStartupMarker((byte) -123, DebouncedFieldValidator.getActiveApplet(true));
     }
 
     public static void resetStaticState(boolean param0) {

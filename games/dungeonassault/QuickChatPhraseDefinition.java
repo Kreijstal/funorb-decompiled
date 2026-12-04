@@ -239,7 +239,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
     }
 
-    final static void a(int param0, boolean param1, String param2) {
+    final static void handleGameLoginResult(int param0, boolean param1, String param2) {
         int var3_int = 0;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;

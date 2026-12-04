@@ -26,7 +26,7 @@ final class DungeonSelectionWidgets {
             KeyboardInput.field_e.field_J != null) {
             var3 = (MasteryOrbWidget) (KeyboardInput.field_e.field_J.beginBackward(-24172));
             while (var3 != null) {
-              var3.g(255);
+              var3.refreshMasteryOrbArtwork(255);
               var3 = (MasteryOrbWidget) (KeyboardInput.field_e.field_J.nextBackward(param0 + 3));
             }
             if (param0 == 1) {

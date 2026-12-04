@@ -26,7 +26,7 @@ final class AchievementDisplayState {
         field_a = null;
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, int param2) {
+    final static void setMembershipResourceArchives(ResourceArchive param0, ResourceArchive param1, int param2) {
         try {
           ContentTransitionDialog.field_pb = param0;
           if (param2 != -6332) {

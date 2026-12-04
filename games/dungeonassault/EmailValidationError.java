@@ -19,7 +19,7 @@ final class EmailValidationError {
           if (SecondaryNodeDequeIterator.field_l != null &&
             RaiderDetailsTooltip.field_d == CachedResourceArchiveFactory.field_f.length - 1) {
             if (SecondaryNodeDequeIterator.field_l != ArchiveLoadStep.field_l) {
-              RaiderDefinition.field_f = DungeonMaskArtwork.a(16744448, SecondaryNodeDequeIterator.field_l.field_x, 8, SecondaryNodeDequeIterator.field_l.field_q, (byte) -124);
+              RaiderDefinition.field_f = DungeonMaskArtwork.createGradientHighlightFrame(16744448, SecondaryNodeDequeIterator.field_l.field_x, 8, SecondaryNodeDequeIterator.field_l.field_q, (byte) -124);
               ArchiveLoadStep.field_l = SecondaryNodeDequeIterator.field_l;
             }
             var1_int = 32 - RaidActionResult.field_a % 50 << 3;

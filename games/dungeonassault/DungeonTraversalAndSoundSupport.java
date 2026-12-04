@@ -93,7 +93,7 @@ final class DungeonTraversalAndSoundSupport {
           var3_int = param2.length;
           var4 = new SoundEffect[var3_int];
           for (var5 = 0; var5 < var3_int; var5++) {
-            var4[var5] = ClientSoundAndTextSupport.a(Integer.toString(var5 + 1), param1, 0, param2[var5]);
+            var4[var5] = ClientSoundAndTextSupport.loadSoundEffectWithPrefix(Integer.toString(var5 + 1), param1, 0, param2[var5]);
           }
           if (param0 >= -55) {
             var7 = (PlayerDungeonProfile) null;

@@ -8,7 +8,7 @@ final class SocialListConnectionState {
     static int field_d;
     static String[] field_c;
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void drawUncappedVerticalFrameTrim(int param0, int param1, int param2, int param3) {
         DecodedSpriteMetrics.drawVerticalFrameTrim(param2, param1, param3, 0, 2, 0);
         int var4 = 14 / ((-45 - param0) / 48);
     }
@@ -61,7 +61,7 @@ final class SocialListConnectionState {
           if (param1 > -108) {
             field_e = -70;
           }
-          var7 = CheckboxWidget.a(32, param2, 8421631, (byte) 117);
+          var7 = CheckboxWidget.createColoredSpriteOutline(32, param2, 8421631, (byte) 117);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           stackIn_3_0 = new MultiStateSpriteButton(var4, var5, var6, var7, param3, param0);
           return stackIn_3_0;
@@ -79,7 +79,7 @@ final class SocialListConnectionState {
         }
     }
 
-    final static boolean a(int param0, int param1) {
+    final static boolean isSpecialMenuOption(int param0, int param1) {
         if (param0 <= 56) {
           return true;
         }

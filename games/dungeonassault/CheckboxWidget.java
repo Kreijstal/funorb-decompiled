@@ -19,7 +19,7 @@ final class CheckboxWidget extends InteractiveWidget {
         }
     }
 
-    final static int[] b(int param0, int param1, int param2) {
+    final static int[] buildColorRamp(int param0, int param1, int param2) {
         int var4 = 0;
         int[] var5 = new int[param2];
         int[] var3 = var5;
@@ -29,7 +29,7 @@ final class CheckboxWidget extends InteractiveWidget {
         return var5;
     }
 
-    final static RgbSprite a(int param0, RgbSprite param1, int param2, byte param3) {
+    final static RgbSprite createColoredSpriteOutline(int param0, RgbSprite param1, int param2, byte param3) {
         RuntimeException var4 = null;
         int var5 = 0;
         int var6 = 0;
