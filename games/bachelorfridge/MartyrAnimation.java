@@ -64,7 +64,7 @@ final class MartyrAnimation extends EventAnimation {
           StandardContentDialog.field_fb.writeCipheredByte(90, (byte) 126);
           StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
           var5_int = StandardContentDialog.field_fb.position;
-          rha.a(param3.field_g, StandardContentDialog.field_fb, (byte) -93);
+          IndentedTextBuilder.a(param3.field_g, StandardContentDialog.field_fb, (byte) -93);
           if (param0 != 3909) {
             field_x = true;
           }

@@ -49,7 +49,7 @@ final class StampedeAnimation extends EventAnimation {
         int var9Lifetime1;
         int var8Lifetime1;
         try {
-          oea.field_s = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "frame_top", param1, -107);
+          StrongWeightedCacheEntry.field_s = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "frame_top", param1, -107);
           LevitateAnimation.field_v = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "frame_bottom", param1, -84);
           RandomBrickOperator.field_s = BoardMessagePanel.loadFirstRgbSpriteByName("commonui", param1, -59, "jagex_logo_grey");
           DamageTileEffect.field_k = CubicBezierCurve.loadRgbSpriteFramesByName("commonui", "button", param1, -61);

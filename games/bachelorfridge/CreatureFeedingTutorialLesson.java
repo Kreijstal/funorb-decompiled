@@ -162,7 +162,7 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
         if (param0 > -80) {
           return (String) null;
         }
-        String var6 = "(" + MonotonicClientClock.field_b + " " + RangeOperator.field_l + " " + AlternateUsernameCredentials.field_j + ") " + ri.field_a;
+        String var6 = "(" + MonotonicClientClock.field_b + " " + RangeOperator.field_l + " " + AlternateUsernameCredentials.field_j + ") " + IncomingGamePacketState.field_a;
         String var1 = var6;
         if (CartoonExplosionAnimation.field_f > 0) {
           var1 = var6 + ":";

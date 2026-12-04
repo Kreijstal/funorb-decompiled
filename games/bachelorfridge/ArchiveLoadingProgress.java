@@ -1,8 +1,8 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qha {
-    private ap[] field_f;
+final class ArchiveLoadingProgress {
+    private ArchiveLoadingStep[] field_f;
     private int field_g;
     static int[] field_c;
     String field_d;
@@ -19,7 +19,7 @@ final class qha {
         field_h = null;
     }
 
-    private final void a(ap param0, int param1, int param2) {
+    private final void updateDisplayedLoadProgress(ArchiveLoadingStep param0, int param1, int param2) {
         float var4_float = 0.0f;
         RuntimeException var4 = null;
         RuntimeException stackIn_6_0 = null;
@@ -49,13 +49,13 @@ final class qha {
         }
     }
 
-    final static void a(int param0, ResourceArchive param1) {
+    final static void loadMinimalStartupSprites(int param0, ResourceArchive param1) {
         try {
           IterableNodeHashTable.field_a = param1;
           vj.field_p = FullHealEvent.loadFirstColorSpriteByName("logo", param1, "minimal", (byte) -86);
           if (param0 < 114) {
             ResourceArchive var3 = (ResourceArchive) null;
-            qha.a(-41, (ResourceArchive) null);
+            ArchiveLoadingProgress.loadMinimalStartupSprites(-41, (ResourceArchive) null);
           }
           FullscreenStatusDialog.field_S = FullHealEvent.loadFirstColorSpriteByName("loading", param1, "minimal", (byte) -74);
           ml.field_a = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "minimal", "fridgedoor2d");
@@ -65,37 +65,37 @@ final class qha {
         }
     }
 
-    private qha() throws Throwable {
+    private ArchiveLoadingProgress() throws Throwable {
         throw new Error();
     }
 
-    final boolean a(byte param0) {
-        ap var2;
+    final boolean pollArchiveLoadingSteps(byte param0) {
+        ArchiveLoadingStep var2;
         int var3;
-        ap var4;
+        ArchiveLoadingStep var4;
         var3 = BachelorFridge.field_y;
         while (this.field_g > this.field_a) {
           var4 = this.field_f[this.field_a];
           var2 = var4;
           if (!var4.field_e.ensureIndexLoaded(0)) {
-            this.a(var4, -1, 0);
+            this.updateDisplayedLoadProgress(var4, -1, 0);
             return false;
           }
           if (var4.field_d >= 0 &&
             !var4.field_e.tryLoadGroup(var4.field_d, -734)) {
-            this.a(var2, -1, var4.field_e.getGroupLoadPercent(var4.field_d, (byte) -87));
+            this.updateDisplayedLoadProgress(var2, -1, var4.field_e.getGroupLoadPercent(var4.field_d, (byte) -87));
             return false;
           }
           if (null != var4.field_f &&
             !var4.field_e.tryLoadGroupByName(var4.field_f, 20637)) {
-            this.a(var2, -1, var4.field_e.getGroupLoadPercentByName(0, var4.field_f));
+            this.updateDisplayedLoadProgress(var2, -1, var4.field_e.getGroupLoadPercentByName(0, var4.field_f));
             return false;
           }
           if (var4.field_d < 0 &&
             var4.field_f == null &&
             var4.field_b != null &&
             !var4.field_e.tryLoadAllGroups((byte) 111)) {
-            this.a(var2, -1, var4.field_e.getLoadPercent(true));
+            this.updateDisplayedLoadProgress(var2, -1, var4.field_e.getLoadPercent(true));
             return false;
           }
           this.field_a = this.field_a + 1;

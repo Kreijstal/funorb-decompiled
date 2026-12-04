@@ -7,7 +7,7 @@ final class InsanoSauceAnimation extends EventAnimation {
     static int[] field_y;
     static int[] field_v;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void drawThickRectangleBorder(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var7_int = 0;
         int var8 = 0;
         int var9 = 0;
@@ -25,18 +25,18 @@ final class InsanoSauceAnimation extends EventAnimation {
           var8 = param0 - param4;
           var7_int = param4 + param6;
           for (var11 = param6; var11 < var7_int; var11++) {
-            TargetedAttackEvent.a(param1, param2, tj.field_b[var11], 7, param3);
+            TargetedAttackEvent.fillRasterSpan(param1, param2, ShapeRasterState.field_b[var11], 7, param3);
           }
           var12 = -103 % ((param5 - 16) / 45);
           for (var11Lifetime1 = param0; var8 < var11Lifetime1; var11Lifetime1--) {
-            TargetedAttackEvent.a(param1, param2, tj.field_b[var11Lifetime1], 7, param3);
+            TargetedAttackEvent.fillRasterSpan(param1, param2, ShapeRasterState.field_b[var11Lifetime1], 7, param3);
           }
           var10 = param3 - param4;
           var9 = param4 + param2;
           for (var11Lifetime2 = var7_int; var8 >= var11Lifetime2; var11Lifetime2++) {
-            var17 = tj.field_b[var11Lifetime2];
-            TargetedAttackEvent.a(param1, param2, var17, 7, var9);
-            TargetedAttackEvent.a(param1, var10, var17, 7, param3);
+            var17 = ShapeRasterState.field_b[var11Lifetime2];
+            TargetedAttackEvent.fillRasterSpan(param1, param2, var17, 7, var9);
+            TargetedAttackEvent.fillRasterSpan(param1, var10, var17, 7, param3);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -51,7 +51,7 @@ final class InsanoSauceAnimation extends EventAnimation {
         field_v = null;
         field_x = null;
         if (param0) {
-          InsanoSauceAnimation.a(-88, 115, -61, 22, -9, -70, 105);
+          InsanoSauceAnimation.drawThickRectangleBorder(-88, 115, -61, 22, -9, -70, 105);
         }
     }
 

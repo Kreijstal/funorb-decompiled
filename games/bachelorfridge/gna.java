@@ -206,7 +206,7 @@ final class gna extends UiComponent {
               gna.f((byte) -62);
             }
             if (param0) {
-              PlaceCreatureEffect.a((byte) -63, var9, ap.field_c, param1, param3, param5, MouseWheelInput.field_a);
+              PlaceCreatureEffect.a((byte) -63, var9, ArchiveLoadingStep.field_c, param1, param3, param5, MouseWheelInput.field_a);
               return;
             }
             NumericDateInputWidget.a(var9, param3, 0, MouseWheelInput.field_a, param5, param1);

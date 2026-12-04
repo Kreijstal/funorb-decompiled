@@ -52,11 +52,11 @@ final class cm extends oka {
         }
         SoundCache.field_a.setBounds(120, 31407, 640, ChargeAttackEvent.field_t, param0);
         if (param1 == -111) {
-          ActorAnimation.a(5, AxisScrollbar.field_Bb, 115, -24 + QuickChatPhraseDefinition.field_p, lm.field_d, 0, 640);
+          ActorAnimation.a(5, AxisScrollbar.field_Bb, 115, -24 + QuickChatPhraseDefinition.field_p, LobbyTabPanel.field_d, 0, 640);
           return;
         }
         cm.releaseStatics(27);
-        ActorAnimation.a(5, AxisScrollbar.field_Bb, 115, -24 + QuickChatPhraseDefinition.field_p, lm.field_d, 0, 640);
+        ActorAnimation.a(5, AxisScrollbar.field_Bb, 115, -24 + QuickChatPhraseDefinition.field_p, LobbyTabPanel.field_d, 0, 640);
     }
 
     final static void setMenuItemTextColors(int param0, int param1, int param2, int param3) {

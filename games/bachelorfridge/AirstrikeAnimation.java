@@ -4,7 +4,7 @@
 final class AirstrikeAnimation extends EventAnimation {
     private ActorAnimation field_F;
     private int field_w;
-    private rr[] field_I;
+    private AirstrikeProjectileAnimation[] field_I;
     private int field_y;
     private ActiveSoundEffect field_G;
     static IntrusiveDeque field_z;
@@ -67,7 +67,7 @@ final class AirstrikeAnimation extends EventAnimation {
     AirstrikeAnimation(BattleScreen param0, AirstrikeEvent param1) {
         super(param0, param1);
         int var6 = 0;
-        rr dupTemp$1 = null;
+        AirstrikeProjectileAnimation dupTemp$1 = null;
         int var3_int = 0;
         int var4 = 0;
         IntPoint[] var5 = null;
@@ -88,9 +88,9 @@ final class AirstrikeAnimation extends EventAnimation {
           var3_int = stackIn_4_0;
           var4 = this.field_B.field_u;
           var5 = this.field_B.field_t;
-          this.field_I = new rr[var4];
+          this.field_I = new AirstrikeProjectileAnimation[var4];
           for (var6 = 0; var6 < var4; var6++) {
-            this.field_I[var6] = new rr(this.screen, this, var5[var6].field_c, var5[var6].field_a, var3_int != 0);
+            this.field_I[var6] = new AirstrikeProjectileAnimation(this.screen, this, var5[var6].field_c, var5[var6].field_a, var3_int != 0);
             dupTemp$1 = this.field_I[var6];
             dupTemp$1.field_w = dupTemp$1.field_w - var6 * this.field_y;
           }
@@ -255,10 +255,10 @@ final class AirstrikeAnimation extends EventAnimation {
 
     final void drawBattleAnimation(int param0) {
         int var3 = 0;
-        rr[] var2;
-        rr var4;
+        AirstrikeProjectileAnimation[] var2;
+        AirstrikeProjectileAnimation var4;
         int var5;
-        rr[] var6;
+        AirstrikeProjectileAnimation[] var6;
         var5 = BachelorFridge.field_y;
         var6 = this.field_I;
         var2 = var6;
@@ -329,13 +329,13 @@ final class AirstrikeAnimation extends EventAnimation {
         int var5 = 0;
         int var2;
         int var3;
-        rr[] var4;
-        rr var4_ref;
+        AirstrikeProjectileAnimation[] var4;
+        AirstrikeProjectileAnimation var4_ref;
         Object var6;
         int var7;
-        rr[] var8;
-        rr var9;
-        rr var10;
+        AirstrikeProjectileAnimation[] var8;
+        AirstrikeProjectileAnimation var9;
+        AirstrikeProjectileAnimation var10;
         int var3Lifetime1;
         var7 = BachelorFridge.field_y;
         var2 = -3 % ((param0 - 71) / 47);

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qg {
+final class FoodBasketWidgetState {
     static String field_a;
     static String field_c;
     static UiComponent field_b;
@@ -815,7 +815,7 @@ final class qg {
         field_a = null;
         field_c = null;
         if (param0 != 4096) {
-          qg.releaseStatics(60);
+          FoodBasketWidgetState.releaseStatics(60);
         }
         field_b = null;
     }

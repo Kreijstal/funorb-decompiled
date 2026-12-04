@@ -1,21 +1,21 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oea extends ul {
+final class StrongWeightedCacheEntry extends WeightedCacheEntry {
     static DiskCacheWorker field_q;
     static MidiPcmStream field_p;
     static Sprite[] field_s;
     private Object field_r;
 
-    final boolean f(int param0) {
+    final boolean isSoftReference(int param0) {
         if (param0 <= 123) {
-          oea.releaseStatics(-45);
+          StrongWeightedCacheEntry.releaseStatics(-45);
           return false;
         }
         return false;
     }
 
-    oea(Object param0, int param1) {
+    StrongWeightedCacheEntry(Object param0, int param1) {
         super(param1);
         try {
           this.field_r = param0;
@@ -24,7 +24,7 @@ final class oea extends ul {
         }
     }
 
-    final Object e(int param0) {
+    final Object getCachedValue(int param0) {
         if (param0 != -19795) {
           return (Object) null;
         }

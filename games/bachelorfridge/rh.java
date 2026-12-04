@@ -27,7 +27,7 @@ final class rh {
             if (var5 < 0) {
               var4 = var4 + MusicPatchEnvelope.field_i;
             } else {
-              var6 = AgeValidator.a(true, true, pt.field_a[var3_int]);
+              var6 = AgeValidator.measureOverlayText(true, true, pt.field_a[var3_int]);
               var4 = var4 + DraggableWidgetContainer.field_J;
               var7 = ByteArrayPoolSupport.field_a - (var6 >> 1);
               if (SleepAnimation.a(BoardView.field_t + (ShieldEvent.field_r << 1), param2, var6 + (ConfirmedEmailAvailabilityValidator.field_k << 1), 1, var7 - ConfirmedEmailAvailabilityValidator.field_k, var4, param0)) {

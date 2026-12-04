@@ -112,7 +112,7 @@ final class gaa extends lg {
             var5 = kna.field_h;
           } else {
             if (!sea.field_j) {
-              var5 = qg.field_a;
+              var5 = FoodBasketWidgetState.field_a;
             } else {
               var5 = ContentTransitionDialog.field_eb;
             }

@@ -176,9 +176,9 @@ final class ColorGradientOperator extends TextureOperator {
           aq.a(param2, (byte) 47);
         }
         if (BagpipeAnimation.field_y.field_R != 0) {
-          if (qha.field_c.length == 1 &&
-            ScavengerSpecial.field_s != qha.field_c[0]) {
-            ScavengerSpecial.field_s = qha.field_c[0];
+          if (ArchiveLoadingProgress.field_c.length == 1 &&
+            ScavengerSpecial.field_s != ArchiveLoadingProgress.field_c[0]) {
+            ScavengerSpecial.field_s = ArchiveLoadingProgress.field_c[0];
           }
           dn.a(-25, ScavengerSpecial.field_s, 0, param2, true, cla.field_a);
         }
@@ -244,13 +244,13 @@ final class ColorGradientOperator extends TextureOperator {
         try {
           if (param4 < param0) {
             for (var5_int = param4; param0 > var5_int; var5_int++) {
-              tj.field_b[var5_int][param2] = param1;
+              ShapeRasterState.field_b[var5_int][param2] = param1;
             }
           } else {
             var7 = param0;
             var5_int = var7;
             while (var7 < param4) {
-              tj.field_b[var7][param2] = param1;
+              ShapeRasterState.field_b[var7][param2] = param1;
               var7++;
             }
           }

@@ -159,13 +159,13 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var3Lifetime1;
         int var3Lifetime2;
         var5 = BachelorFridge.field_y;
-        if (null != qt.field_l) {
+        if (null != CloseButtonSpriteState.field_l) {
           if (null == kga.field_c) {
             var6 = vw.a(-1334);
             var4 = var6.getSize();
-            qt.field_l.setRequestedSize(false, var4.width, var4.height);
+            CloseButtonSpriteState.field_l.setRequestedSize(false, var4.width, var4.height);
           }
-          qt.field_l.updateViewport((byte) 106);
+          CloseButtonSpriteState.field_l.updateViewport((byte) 106);
         }
         hi.a(116);
         WidgetTheme.snapshotPointerInput((byte) 117);
@@ -355,7 +355,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (SuperSpeedAllEvent.field_r == 13) {
           var3Lifetime2 = 1;
           if (null != HailSpecial.field_t) {
-            stackIn_140_0 = (!HailSpecial.field_t.a((byte) 49)) ? 0 : 1;
+            stackIn_140_0 = (!HailSpecial.field_t.pollArchiveLoadingSteps((byte) 49)) ? 0 : 1;
             var3Lifetime2 = stackIn_140_0;
             ArenaBasicsTutorialLesson.setLoadingStatus(HailSpecial.field_t.field_d, HailSpecial.field_t.field_b, 115);
           }
@@ -396,7 +396,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         gs var3;
         int var4;
         var4 = BachelorFridge.field_y;
-        var2 = ri.field_a;
+        var2 = IncomingGamePacketState.field_a;
         if (64 > var2 &&
           SocketArchiveNetworkClient.field_p[var2]) {
           if (0 == var2) {

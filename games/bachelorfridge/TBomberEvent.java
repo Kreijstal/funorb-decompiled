@@ -21,7 +21,7 @@ final class TBomberEvent extends SpecialEvent {
             var3++;
           }
           MouseWheelInput.field_a = new Sprite(var2_int, var3);
-          ap.field_c = new Sprite(var2_int, var3);
+          ArchiveLoadingStep.field_c = new Sprite(var2_int, var3);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "la.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -78,7 +78,7 @@ final class TBomberEvent extends SpecialEvent {
         if (ProxySocketConnector.field_f <= 0) {
           if (AttackUpAllAnimation.isAccountBackActionPending(param1 ^ -29917)) {
             var2 = 0;
-            if (qt.field_l == null &&
+            if (CloseButtonSpriteState.field_l == null &&
               ai.field_e) {
               StartFloodEffect.a(var2, param1 ^ 3, param0);
             }
@@ -90,10 +90,10 @@ final class TBomberEvent extends SpecialEvent {
           }
           var2 = 1;
         } else {
-          if (null == qt.field_l) {
+          if (null == CloseButtonSpriteState.field_l) {
             kga.field_c = GameKeyHandler.createFullscreenCanvas(true, 640, 0, 480, DiveBomberEvent.field_r, 0);
           } else {
-            kga.field_c = qt.field_l.enterFullscreen((byte) -91);
+            kga.field_c = CloseButtonSpriteState.field_l.enterFullscreen((byte) -91);
             FloatingTileNumberEffect.a(2, (byte) -2);
           }
           if (kga.field_c == null) {
@@ -103,7 +103,7 @@ final class TBomberEvent extends SpecialEvent {
             var2 = 2;
           }
         }
-        if (qt.field_l == null &&
+        if (CloseButtonSpriteState.field_l == null &&
           ai.field_e) {
           StartFloodEffect.a(var2, param1 ^ 3, param0);
         }

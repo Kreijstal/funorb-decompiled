@@ -3,7 +3,7 @@
  */
 final class ChangeHealthAndStatusEffect extends EventEffect {
     int field_k;
-    static lm field_j;
+    static LobbyTabPanel field_j;
     static boolean field_i;
 
     final void apply(BattleCreature param0, BattleState param1, int param2) {
@@ -74,7 +74,7 @@ final class ChangeHealthAndStatusEffect extends EventEffect {
 
     final static WidgetTheme a(int param0) {
         if (param0 != 5) {
-          field_j = (lm) null;
+          field_j = (LobbyTabPanel) null;
         }
         if (null == SpriteState.field_s) {
           SpriteState.field_s = new WidgetTheme();

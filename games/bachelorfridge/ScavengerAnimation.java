@@ -116,12 +116,12 @@ final class ScavengerAnimation extends EventAnimation {
           var12 = -var8;
           var13 = -1;
           var14 = -1;
-          var35 = tj.field_b[param3];
+          var35 = ShapeRasterState.field_b[param3];
           var16 = param6 - var8;
-          TargetedAttackEvent.a(param4, param6 - param1, var35, param0 + 67, var16);
+          TargetedAttackEvent.fillRasterSpan(param4, param6 - param1, var35, param0 + 67, var16);
           var17 = param6 + var8;
-          TargetedAttackEvent.a(param5, var16, var35, 7, var17);
-          TargetedAttackEvent.a(param4, var17, var35, param0 ^ -61, param1 + param6);
+          TargetedAttackEvent.fillRasterSpan(param5, var16, var35, 7, var17);
+          TargetedAttackEvent.fillRasterSpan(param4, var17, var35, param0 ^ -61, param1 + param6);
           while (var9 > var7_int) {
             var13 += 2;
             var14 += 2;
@@ -138,35 +138,35 @@ final class ScavengerAnimation extends EventAnimation {
               var9--;
               var10 = var10 - (var9 << 1);
               if (var8 > var9) {
-                var29 = tj.field_b[param3 + var9];
-                var30 = tj.field_b[-var9 + param3];
+                var29 = ShapeRasterState.field_b[param3 + var9];
+                var30 = ShapeRasterState.field_b[-var9 + param3];
                 var20 = it.field_l[var9];
                 var21 = param6 + var7_int;
                 var22 = -var7_int + param6;
                 var23 = var20 + param6;
                 var24 = -var20 + param6;
-                TargetedAttackEvent.a(param4, var22, var29, param0 ^ -61, var24);
-                TargetedAttackEvent.a(param5, var24, var29, 7, var23);
-                TargetedAttackEvent.a(param4, var23, var29, 7, var21);
-                TargetedAttackEvent.a(param4, var22, var30, 7, var24);
-                TargetedAttackEvent.a(param5, var24, var30, 7, var23);
-                TargetedAttackEvent.a(param4, var23, var30, 7, var21);
+                TargetedAttackEvent.fillRasterSpan(param4, var22, var29, param0 ^ -61, var24);
+                TargetedAttackEvent.fillRasterSpan(param5, var24, var29, 7, var23);
+                TargetedAttackEvent.fillRasterSpan(param4, var23, var29, 7, var21);
+                TargetedAttackEvent.fillRasterSpan(param4, var22, var30, 7, var24);
+                TargetedAttackEvent.fillRasterSpan(param5, var24, var30, 7, var23);
+                TargetedAttackEvent.fillRasterSpan(param4, var23, var30, 7, var21);
               } else {
-                var27 = tj.field_b[param3 + var9];
-                var28 = tj.field_b[-var9 + param3];
+                var27 = ShapeRasterState.field_b[param3 + var9];
+                var28 = ShapeRasterState.field_b[-var9 + param3];
                 var20 = var7_int + param6;
                 var21 = param6 - var7_int;
-                TargetedAttackEvent.a(param4, var21, var27, 7, var20);
-                TargetedAttackEvent.a(param4, var21, var28, 7, var20);
+                TargetedAttackEvent.fillRasterSpan(param4, var21, var27, 7, var20);
+                TargetedAttackEvent.fillRasterSpan(param4, var21, var28, 7, var20);
               }
             }
-            var31 = tj.field_b[var7_int + param3];
-            var32 = tj.field_b[-var7_int + param3];
+            var31 = ShapeRasterState.field_b[var7_int + param3];
+            var32 = ShapeRasterState.field_b[-var7_int + param3];
             var20Lifetime1 = param6 + var9;
             var21Lifetime1 = -var9 + param6;
             if (var7_int >= var8) {
-              TargetedAttackEvent.a(param4, var21Lifetime1, var31, param0 ^ -61, var20Lifetime1);
-              TargetedAttackEvent.a(param4, var21Lifetime1, var32, 7, var20Lifetime1);
+              TargetedAttackEvent.fillRasterSpan(param4, var21Lifetime1, var31, param0 ^ -61, var20Lifetime1);
+              TargetedAttackEvent.fillRasterSpan(param4, var21Lifetime1, var32, 7, var20Lifetime1);
               continue;
             }
             if (var11 < var7_int) {
@@ -177,12 +177,12 @@ final class ScavengerAnimation extends EventAnimation {
             var22Lifetime1 = stackIn_22_0;
             var23Lifetime1 = var22Lifetime1 + param6;
             var24Lifetime1 = -var22Lifetime1 + param6;
-            TargetedAttackEvent.a(param4, var21Lifetime1, var31, param0 + 67, var24Lifetime1);
-            TargetedAttackEvent.a(param5, var24Lifetime1, var31, param0 + 67, var23Lifetime1);
-            TargetedAttackEvent.a(param4, var23Lifetime1, var31, 7, var20Lifetime1);
-            TargetedAttackEvent.a(param4, var21Lifetime1, var32, param0 + 67, var24Lifetime1);
-            TargetedAttackEvent.a(param5, var24Lifetime1, var32, 7, var23Lifetime1);
-            TargetedAttackEvent.a(param4, var23Lifetime1, var32, 7, var20Lifetime1);
+            TargetedAttackEvent.fillRasterSpan(param4, var21Lifetime1, var31, param0 + 67, var24Lifetime1);
+            TargetedAttackEvent.fillRasterSpan(param5, var24Lifetime1, var31, param0 + 67, var23Lifetime1);
+            TargetedAttackEvent.fillRasterSpan(param4, var23Lifetime1, var31, 7, var20Lifetime1);
+            TargetedAttackEvent.fillRasterSpan(param4, var21Lifetime1, var32, param0 + 67, var24Lifetime1);
+            TargetedAttackEvent.fillRasterSpan(param5, var24Lifetime1, var32, 7, var23Lifetime1);
+            TargetedAttackEvent.fillRasterSpan(param4, var23Lifetime1, var32, 7, var20Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

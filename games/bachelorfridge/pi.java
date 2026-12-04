@@ -78,13 +78,13 @@ final class pi extends TileEffect {
         int stackIn_10_0 = 0;
         int stackIn_10_1 = 0;
         int stackIn_13_1 = 0;
-        rea stackIn_15_0;
-        rea stackIn_15_1;
+        BattleEffectParticle stackIn_15_0;
+        BattleEffectParticle stackIn_15_1;
         int stackIn_15_2;
         int stackIn_15_3;
         int stackIn_15_4;
-        rea stackIn_16_0;
-        rea stackIn_16_1;
+        BattleEffectParticle stackIn_16_0;
+        BattleEffectParticle stackIn_16_1;
         int stackIn_16_5;
         int var2;
         int var4;
@@ -92,7 +92,7 @@ final class pi extends TileEffect {
         int var6;
         int var7;
         int var8;
-        rea var9;
+        BattleEffectParticle var9;
         int var10;
         var10 = BachelorFridge.field_y;
         int fieldTemp$0 = this.field_f - 2;
@@ -132,7 +132,7 @@ final class pi extends TileEffect {
               stackIn_16_1 = null;
               stackIn_16_5 = LinkTextWidget.field_A[this.field_e.field_h.field_E][1];
             }
-            var9 = new rea(stackIn_15_2, stackIn_15_3, stackIn_15_4, stackIn_16_5);
+            var9 = new BattleEffectParticle(stackIn_15_2, stackIn_15_3, stackIn_15_4, stackIn_16_5);
             DiveBomberAnimation.nextIntBelowBound(3, this.field_e.field_h.field_w, -2147483648);
             DiveBomberAnimation.nextIntBelowBound(5000, this.field_e.field_h.field_w, -2147483648);
             var9.field_o = (double)(-DiveBomberAnimation.nextIntBelowBound(2, this.field_e.field_h.field_w, -2147483648));

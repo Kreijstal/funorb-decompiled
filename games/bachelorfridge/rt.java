@@ -58,13 +58,13 @@ final class rt {
     }
 
     final static void a(java.awt.Canvas param0, byte param1, PlatformTaskDispatcher param2) {
-        oea.field_p = new MidiPcmStream();
+        StrongWeightedCacheEntry.field_p = new MidiPcmStream();
         if (param1 < 73) {
           return;
         }
         try {
-          oea.field_p.setChannelProgram(128, (byte) 39, 9);
-          CrossedSineBandsOperator.a(22050, param2, true, (byte) 107, oea.field_p, (java.awt.Component) ((Object) param0));
+          StrongWeightedCacheEntry.field_p.setChannelProgram(128, (byte) 39, 9);
+          CrossedSineBandsOperator.a(22050, param2, true, (byte) 107, StrongWeightedCacheEntry.field_p, (java.awt.Component) ((Object) param0));
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rt.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

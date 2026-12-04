@@ -18,7 +18,7 @@ final class PerlinNoiseOperator extends TextureOperator {
     static String field_o;
     static String field_m;
 
-    private final void d(int param0) {
+    private final void initializeNoiseOctaves(int param0) {
         int var2;
         int var3;
         var3 = BachelorFridge.field_y;
@@ -43,7 +43,7 @@ final class PerlinNoiseOperator extends TextureOperator {
         }
     }
 
-    private final int a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    private final int interpolateNoiseCell(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int stackIn_7_0 = 0;
         int stackIn_11_0 = 0;
         int stackIn_16_0 = 0;
@@ -155,10 +155,10 @@ final class PerlinNoiseOperator extends TextureOperator {
         int var3;
         int var4;
         var4 = BachelorFridge.field_y;
-        this.field_s = rba.a(this.field_v, -123);
-        this.d(param0 ^ -61);
+        this.field_s = rba.getNoisePermutationTable(this.field_v, -123);
+        this.initializeNoiseOctaves(param0 ^ -61);
         if (param0 != -68) {
-          discarded$1 = this.a(-16, -33, -101, 0, 61, 126, 106);
+          discarded$1 = this.interpolateNoiseCell(-16, -33, -101, 0, 61, 126, 106);
         }
         for (var2 = this.field_n - 1; var2 >= 1; var2--) {
           var3 = this.field_q[var2];
@@ -171,7 +171,7 @@ final class PerlinNoiseOperator extends TextureOperator {
         }
     }
 
-    private final void a(int param0, int[] param1, int param2) {
+    private final void fillPerlinNoiseRow(int param0, int[] param1, int param2) {
         int var7 = 0;
         RuntimeException stackIn_42_0 = null;
         StringBuilder stackIn_42_1 = null;
@@ -195,7 +195,7 @@ final class PerlinNoiseOperator extends TextureOperator {
         int var19 = 0;
         var19 = BachelorFridge.field_y;
         try {
-          var5 = tj.field_f[param2] * this.field_x;
+          var5 = ShapeRasterState.field_f[param2] * this.field_x;
           if (this.field_n == 1) {
             var8 = this.field_p[0] << 12;
             var9 = this.field_q[0];
@@ -214,13 +214,13 @@ final class PerlinNoiseOperator extends TextureOperator {
             if (!this.field_l) {
               for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
                 var4_int = MaskBlendOperator.field_k[var10] * this.field_w;
-                var6 = this.a(var4_int * var8 >> 12, var12, var14, var18, var17, var11, param0 - 257);
+                var6 = this.interpolateNoiseCell(var4_int * var8 >> 12, var12, var14, var18, var17, var11, param0 - 257);
                 param1[var10] = var9 * var6 >> 12;
               }
             } else {
               for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
                 var4_int = this.field_w * MaskBlendOperator.field_k[var10];
-                var6 = this.a(var8 * var4_int >> 12, var12, var14, var18, var17, var11, -2);
+                var6 = this.interpolateNoiseCell(var8 * var4_int >> 12, var12, var14, var18, var17, var11, -2);
                 var6 = var9 * var6 >> 12;
                 param1[var10] = 2048 + (var6 >> 1);
               }
@@ -244,7 +244,7 @@ final class PerlinNoiseOperator extends TextureOperator {
               var17 = this.field_s[var15 & 255] & 255;
               for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
                 var4_int = this.field_w * MaskBlendOperator.field_k[var10];
-                var6 = this.a(var4_int * var8 >> 12, var12, var14, var18, var17, var11, -2);
+                var6 = this.interpolateNoiseCell(var4_int * var8 >> 12, var12, var14, var18, var17, var11, -2);
                 param1[var10] = var9 * var6 >> 12;
               }
             }
@@ -269,14 +269,14 @@ final class PerlinNoiseOperator extends TextureOperator {
                   -1 + this.field_n == var7) {
                   for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
                     var4_int = this.field_w * MaskBlendOperator.field_k[var10];
-                    var6 = this.a(var4_int * var8 >> 12, var12, var14, var18, var17, var11, -2);
+                    var6 = this.interpolateNoiseCell(var4_int * var8 >> 12, var12, var14, var18, var17, var11, -2);
                     var6 = (var9 * var6 >> 12) + param1[var10];
                     param1[var10] = 2048 + (var6 >> 1);
                   }
                 } else {
                   for (var10 = 0; var10 < AccountRequestField.field_d; var10++) {
                     var4_int = this.field_w * MaskBlendOperator.field_k[var10];
-                    var6 = this.a(var8 * var4_int >> 12, var12, var14, var18, var17, var11, -2);
+                    var6 = this.interpolateNoiseCell(var8 * var4_int >> 12, var12, var14, var18, var17, var11, -2);
                     param1[var10] = param1[var10] + (var9 * var6 >> 12);
                   }
                 }
@@ -305,7 +305,7 @@ final class PerlinNoiseOperator extends TextureOperator {
         int[] var4 = this.field_j.getMonochromeRow(param0, ~param1);
         int[] var3 = var4;
         if (this.field_j.field_m) {
-          this.a(255, var4, param0);
+          this.fillPerlinNoiseRow(255, var4, param0);
         }
         if (param1 != 0) {
           this.field_l = false;

@@ -78,7 +78,7 @@ final class SpiltMilkEvent extends SpecialEvent {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawSinglePixelRectangleBorder(int param0, int param1, int param2, int param3, int param4, int param5) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int var6_int = 0;
@@ -95,12 +95,12 @@ final class SpiltMilkEvent extends SpecialEvent {
           }
           incrementValue$0 = param5;
           param5++;
-          TargetedAttackEvent.a(param0, param3, tj.field_b[incrementValue$0], param1 ^ 28853, param4);
+          TargetedAttackEvent.fillRasterSpan(param0, param3, ShapeRasterState.field_b[incrementValue$0], param1 ^ 28853, param4);
           incrementValue$1 = param2;
           param2--;
-          TargetedAttackEvent.a(param0, param3, tj.field_b[incrementValue$1], param1 - 28843, param4);
+          TargetedAttackEvent.fillRasterSpan(param0, param3, ShapeRasterState.field_b[incrementValue$1], param1 - 28843, param4);
           for (var6_int = param5; param2 >= var6_int; var6_int++) {
-            var7 = tj.field_b[var6_int];
+            var7 = ShapeRasterState.field_b[var6_int];
             var7[param4] = param0;
             var7[param3] = param0;
           }

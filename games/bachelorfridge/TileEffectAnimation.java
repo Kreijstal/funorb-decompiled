@@ -152,18 +152,18 @@ final class TileEffectAnimation extends AnimationNode {
           var8_int = IntHashTable.a(SpriteTileOperator.field_q, param6 + param7, GreenCreatureParticleBurst.field_n, 0);
           var9 = IntHashTable.a(SpriteTileOperator.field_q, param2 - param6, GreenCreatureParticleBurst.field_n, 0);
           for (var16 = var12; var8_int > var16; var16++) {
-            TargetedAttackEvent.a(param3, var14, tj.field_b[var16], 7, var15);
+            TargetedAttackEvent.fillRasterSpan(param3, var14, ShapeRasterState.field_b[var16], 7, var15);
           }
           for (var16Lifetime1 = var13; var16Lifetime1 > var9; var16Lifetime1--) {
-            TargetedAttackEvent.a(param3, var14, tj.field_b[var16Lifetime1], 7, var15);
+            TargetedAttackEvent.fillRasterSpan(param3, var14, ShapeRasterState.field_b[var16Lifetime1], 7, var15);
           }
           var10 = IntHashTable.a(DualLinkNode.field_l, param6 + param4, SnowAnimation.field_x, 0);
           var11 = IntHashTable.a(DualLinkNode.field_l, param0 - param6, SnowAnimation.field_x, 0);
           for (var16Lifetime2 = var8_int; var9 >= var16Lifetime2; var16Lifetime2++) {
-            var22 = tj.field_b[var16Lifetime2];
-            TargetedAttackEvent.a(param3, var14, var22, 7, var10);
-            TargetedAttackEvent.a(param5, var10, var22, 7, var11);
-            TargetedAttackEvent.a(param3, var11, var22, 7, var15);
+            var22 = ShapeRasterState.field_b[var16Lifetime2];
+            TargetedAttackEvent.fillRasterSpan(param3, var14, var22, 7, var10);
+            TargetedAttackEvent.fillRasterSpan(param5, var10, var22, 7, var11);
+            TargetedAttackEvent.fillRasterSpan(param3, var11, var22, 7, var15);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

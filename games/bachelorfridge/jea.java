@@ -18,7 +18,7 @@ final class jea {
         }
         oda.a(-705481812);
         qi.b(-1);
-        te.closeArchiveAndCacheServices((byte) 94);
+        BomberTileDropAnimation.closeArchiveAndCacheServices((byte) 94);
         if (lt.hasActiveLoginSocket((byte) 99)) {
           StandardContentDialog.field_fb.writeCipheredByte(1, (byte) 125);
           ConfirmedEmailAvailabilityValidator.a(0, 68);

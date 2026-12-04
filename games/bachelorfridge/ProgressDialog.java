@@ -150,7 +150,7 @@ final class ProgressDialog extends ResizableModalDialog {
               if (2 != var6) {
                 if (var6 == 4) {
                   var11 = TabbedWidgetContainer.lookupCreatureFamilyId(var2_int, false);
-                  var12 = te.a(var2_int, (byte) 65);
+                  var12 = BomberTileDropAnimation.a(var2_int, (byte) 65);
                   var13 = vc.a(var2_int, 8, -16306);
                   var14 = vc.a(var2_int, 9, -16306);
                   var15 = vc.a(var2_int, 10, -16306);
@@ -160,7 +160,7 @@ final class ProgressDialog extends ResizableModalDialog {
                 } else {
                   if (var6 == 3) {
                     var11 = vc.a(var2_int, 10, -16306);
-                    var12 = te.a(var2_int, (byte) -53);
+                    var12 = BomberTileDropAnimation.a(var2_int, (byte) -53);
                     IncomingAnimation.a(var9, var3, 12635, var7, var8, var11, var4, var5, var12);
                   }
                 }
@@ -172,7 +172,7 @@ final class ProgressDialog extends ResizableModalDialog {
               stackIn_7_0 = var2_int;
               stackIn_8_1 = !(param0);
               var12 = TabbedWidgetContainer.lookupCreatureFamilyId(stackIn_7_0, stackIn_8_1);
-              var13 = te.a(var2_int, (byte) 64);
+              var13 = BomberTileDropAnimation.a(var2_int, (byte) 64);
               var14 = vc.a(var2_int, 8, -16306);
               var15 = vc.a(var2_int, 9, -16306);
               var16 = vc.a(var2_int, 10, -16306);

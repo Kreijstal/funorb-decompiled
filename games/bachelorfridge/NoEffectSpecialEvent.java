@@ -248,11 +248,11 @@ final class NoEffectSpecialEvent extends SpecialEvent {
         int var5 = 0;
         int var5Lifetime1;
         if (param0 <= param4) {
-          TargetedAttackEvent.a(param3, param0, tj.field_b[param1], 7, param4);
+          TargetedAttackEvent.fillRasterSpan(param3, param0, ShapeRasterState.field_b[param1], 7, param4);
           var5 = 13 % ((param2 + 26) / 40);
           return;
         }
-        TargetedAttackEvent.a(param3, param4, tj.field_b[param1], 7, param0);
+        TargetedAttackEvent.fillRasterSpan(param3, param4, ShapeRasterState.field_b[param1], 7, param0);
         var5Lifetime1 = 13 % ((param2 + 26) / 40);
     }
 

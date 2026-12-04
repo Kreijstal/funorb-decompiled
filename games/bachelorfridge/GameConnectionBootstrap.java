@@ -22,7 +22,7 @@ final class GameConnectionBootstrap {
             vs.field_c = param5;
             oja.field_c = param9;
             if (param7 != 64) {
-              GameConnectionBootstrap.a(-73, -89, 99, 10, (byte) 120, -109);
+              GameConnectionBootstrap.fillClippedEllipseInRasterRows(-73, -89, 99, 10, (byte) 120, -109);
             }
             GameKeyHandler.field_a = param10;
             oca.field_p = param11;
@@ -74,7 +74,7 @@ final class GameConnectionBootstrap {
         field_a = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, byte param4, int param5) {
+    final static void fillClippedEllipseInRasterRows(int param0, int param1, int param2, int param3, byte param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;
@@ -121,7 +121,7 @@ final class GameConnectionBootstrap {
             GreenCreatureParticleBurst.field_n >= param2) {
             var22 = IntHashTable.a(DualLinkNode.field_l, param3 + param5, SnowAnimation.field_x, 0);
             var23 = IntHashTable.a(DualLinkNode.field_l, param5 - param3, SnowAnimation.field_x, 0);
-            TargetedAttackEvent.a(param1, var23, tj.field_b[param2], 7, var22);
+            TargetedAttackEvent.fillRasterSpan(param1, var23, ShapeRasterState.field_b[param2], 7, var22);
           }
           var21 = (-1 + var7) * var16;
           while (true) {
@@ -160,12 +160,12 @@ final class GameConnectionBootstrap {
             var24 = IntHashTable.a(DualLinkNode.field_l, var6_int + param5, SnowAnimation.field_x, 0);
             var25 = IntHashTable.a(DualLinkNode.field_l, -var6_int + param5, SnowAnimation.field_x, 0);
             if (var22Lifetime1 >= SpriteTileOperator.field_q) {
-              TargetedAttackEvent.a(param1, var25, tj.field_b[var22Lifetime1], 7, var24);
+              TargetedAttackEvent.fillRasterSpan(param1, var25, ShapeRasterState.field_b[var22Lifetime1], 7, var24);
             }
             if (var23Lifetime1 > GreenCreatureParticleBurst.field_n) {
               continue;
             }
-            TargetedAttackEvent.a(param1, var25, tj.field_b[var23Lifetime1], 7, var24);
+            TargetedAttackEvent.fillRasterSpan(param1, var25, ShapeRasterState.field_b[var23Lifetime1], 7, var24);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

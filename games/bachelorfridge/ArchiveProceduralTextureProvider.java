@@ -75,7 +75,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
             var6 = pt.field_a[var3];
             stackIn_12_0 = true;
             stackIn_13_1 = !(var4 < 0);
-            var7 = AgeValidator.a(stackIn_12_0, stackIn_13_1, var6);
+            var7 = AgeValidator.measureOverlayText(stackIn_12_0, stackIn_13_1, var6);
             var8 = -(var7 >> 1) + ByteArrayPoolSupport.field_a;
             if (var4 >= 0) {
               if (fw.field_i.field_g == var4) {

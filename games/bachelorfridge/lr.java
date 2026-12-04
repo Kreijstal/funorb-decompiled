@@ -47,7 +47,7 @@ final class lr extends IntrusiveNode {
         if (CrossedSineBandsOperator.field_q > 0) {
           ColorGradientOperator.a(param9, 0, param4, param6);
         }
-        VerticalScrollbar.field_yb.field_L = rea.field_g.field_L;
+        VerticalScrollbar.field_yb.field_L = BattleEffectParticle.field_g.field_L;
         VerticalScrollbar.field_yb.field_N = param5;
         if (0 < ld.field_p) {
           sr.a(true, param6, param4, param9);

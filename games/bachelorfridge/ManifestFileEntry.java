@@ -13,7 +13,7 @@ final class ManifestFileEntry extends IntrusiveNode {
         }
         SetMoveSlotCooldownEffect.field_m.addChildComponent(-1, tv.field_o);
         if (param0 == 2048) {
-          ChangeHealthAndStatusEffect.field_j = new lm(FlyEvent.field_r, SetMoveSlotCooldownEffect.field_m);
+          ChangeHealthAndStatusEffect.field_j = new LobbyTabPanel(FlyEvent.field_r, SetMoveSlotCooldownEffect.field_m);
           MoveInfoPanel.field_e = new UiComponent(0L, (UiComponent) null);
           MoveInfoPanel.field_e.addChildComponent(-1, ChangeHealthAndStatusEffect.field_j.field_a);
           MoveInfoPanel.field_e.addChildComponent(-1, mc.field_g);
@@ -21,7 +21,7 @@ final class ManifestFileEntry extends IntrusiveNode {
           return;
         }
         ManifestFileEntry.initializeLobbyTabContents(93);
-        ChangeHealthAndStatusEffect.field_j = new lm(FlyEvent.field_r, SetMoveSlotCooldownEffect.field_m);
+        ChangeHealthAndStatusEffect.field_j = new LobbyTabPanel(FlyEvent.field_r, SetMoveSlotCooldownEffect.field_m);
         MoveInfoPanel.field_e = new UiComponent(0L, (UiComponent) null);
         MoveInfoPanel.field_e.addChildComponent(-1, ChangeHealthAndStatusEffect.field_j.field_a);
         MoveInfoPanel.field_e.addChildComponent(-1, mc.field_g);

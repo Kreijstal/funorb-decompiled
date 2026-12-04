@@ -348,8 +348,8 @@ class GameMenuScreen {
             BananarangAnimation.field_Q = 7;
             lf.a(param1 ^ 28154);
           }
-          rfa.field_b.updateComponentTreeInput(19842, true);
-          if (1 == rfa.field_b.field_R) {
+          MagnifierHoverSpriteState.field_b.updateComponentTreeInput(19842, true);
+          if (1 == MagnifierHoverSpriteState.field_b.field_R) {
             Crc32Table.a(31, (byte) 120);
             RasterBuffer.a(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 8;
@@ -1701,7 +1701,7 @@ class GameMenuScreen {
           GameMenuScreen.updateFoodShopControls(true, param0 ^ 19662);
         }
         if (!bka.field_h &&
-          !pha.field_a &&
+          !WeightedObjectCache.field_a &&
           ~this.field_b == ~kaa.field_m) {
           while (true) {
             if (kaa.b(127)) {
@@ -1825,7 +1825,7 @@ class GameMenuScreen {
 
     void onMenuExit(int param0) {
         if (this.field_b == 5) {
-          ri.field_b = null;
+          IncomingGamePacketState.field_b = null;
         }
         if (param0 != -5) {
           field_c = (String) null;
@@ -1957,7 +1957,7 @@ class GameMenuScreen {
           SoftwareRasterizer.setClip(var10, var9, var15 + var10, var9 + var11);
           ni.field_j.drawOpaque(var10, var9);
           SoftwareRasterizer.restoreClip(BattleScreenBase.field_c);
-          qw.field_c.draw(-qw.field_c.field_q + 2 * var15 + 2 * var10 >> 1, -var11 + (2 * qw.field_c.field_p + var9 * 2) >> 1);
+          ClientCanvasLayoutState.field_c.draw(-ClientCanvasLayoutState.field_c.field_q + 2 * var15 + 2 * var10 >> 1, -var11 + (2 * ClientCanvasLayoutState.field_c.field_p + var9 * 2) >> 1);
         }
     }
 
@@ -2166,15 +2166,15 @@ class GameMenuScreen {
         int var4 = 10 + (25 + r.field_n.field_q);
         int var3 = -r.field_n.field_q + 590;
         var2 = var2 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[4], var4, 40 + MidiNoteMask.field_g.field_u * var2, var3, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
-        pt.a(315, 3518976, 145, true, var2 * MidiNoteMask.field_g.field_u + 40 - MidiNoteMask.field_g.field_u / 2, 180, 5, (byte) 111, 350);
+        pt.drawBeveledRectangleOutline(315, 3518976, 145, true, var2 * MidiNoteMask.field_g.field_u + 40 - MidiNoteMask.field_g.field_u / 2, 180, 5, (byte) 111, 350);
         var2++;
         WidgetTheme.drawConnectorBrackets(180, 270, -1271, 234, MidiNoteMask.field_g.field_u * (1 + var2) + 40, 350, 5, 3518976);
         var2 = var2 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[5], var4, 40 + MidiNoteMask.field_g.field_u * var2, var3, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var2++;
-        pt.a(283, 3518976, 215, true, (var2 + 1) * MidiNoteMask.field_g.field_u + 40, 280, 5, (byte) 53, 350);
+        pt.drawBeveledRectangleOutline(283, 3518976, 215, true, (var2 + 1) * MidiNoteMask.field_g.field_u + 40, 280, 5, (byte) 53, 350);
         var2 = var2 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[6], var4, 40 + MidiNoteMask.field_g.field_u * var2, var3, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var2++;
-        pt.a(322, 3518976, 295, true, 40 + MidiNoteMask.field_g.field_u * (var2 + 1), 360, 10, (byte) 64, 350);
+        pt.drawBeveledRectangleOutline(322, 3518976, 295, true, 40 + MidiNoteMask.field_g.field_u * (var2 + 1), 360, 10, (byte) 64, 350);
         var2 = var2 + MidiNoteMask.field_g.drawParagraph(EventAnimation.field_j[7], var4, var2 * MidiNoteMask.field_g.field_u + 40, var3, 430, 3518976, -1, 0, 0, MidiNoteMask.field_g.field_u);
         var3 = r.field_n.field_q;
         int var5 = 1;

@@ -4,14 +4,14 @@
 final class KaleidoscopeOperator extends TextureOperator {
     static Sprite field_k;
 
-    private final void a(int param0, int param1, int param2) {
+    private final void mapKaleidoscopeCoordinates(int param0, int param1, int param2) {
         int var4;
         int var5;
         float var6;
         int var7;
         var7 = BachelorFridge.field_y;
         var4 = MaskBlendOperator.field_k[param2];
-        var5 = tj.field_f[param1];
+        var5 = ShapeRasterState.field_f[param1];
         if (param0 != 1) {
           return;
         }
@@ -74,7 +74,7 @@ final class KaleidoscopeOperator extends TextureOperator {
           var5 = var13[1];
           var6 = var13[2];
           for (var7 = 0; var7 < AccountRequestField.field_d; var7++) {
-            this.a(1, param1, var7);
+            this.mapKaleidoscopeCoordinates(1, param1, var7);
             var14 = this.getInputColorRow((byte) -91, 0, AttackUpAllEvent.field_s);
             var4[var7] = var14[0][ArchiveSourceManager.field_g];
             var5[var7] = var14[1][ArchiveSourceManager.field_g];
@@ -95,7 +95,7 @@ final class KaleidoscopeOperator extends TextureOperator {
         int[] var3 = var7;
         if (this.field_j.field_m) {
           for (var4 = 0; AccountRequestField.field_d > var4; var4++) {
-            this.a(param1 ^ 1, param0, var4);
+            this.mapKaleidoscopeCoordinates(param1 ^ 1, param0, var4);
             var5 = this.getInputMonochromeRow(0, AttackUpAllEvent.field_s, (byte) 118);
             var7[var4] = var5[ArchiveSourceManager.field_g];
           }

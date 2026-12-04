@@ -199,7 +199,7 @@ final class ResourceArchive {
                 param0[3] != 0);
             }
             if (decompiledFrameRemainder0) {
-              var35 = tb.extractBytes(true, (byte) 105, this.field_c[param3]);
+              var35 = StartupTextFontState.extractBytes(true, (byte) 105, this.field_c[param3]);
               var25 = var35;
               var9 = var25;
               var26 = new PacketBuffer(var35);
@@ -208,7 +208,7 @@ final class ResourceArchive {
             }
           }
           if (decompiledFrameRemainder1) {
-            var9 = tb.extractBytes(false, (byte) 81, this.field_c[param3]);
+            var9 = StartupTextFontState.extractBytes(false, (byte) 81, this.field_c[param3]);
           }
           try {
             var36 = SpecialOrder.decompressArchiveContainer(-124, var9);
@@ -615,7 +615,7 @@ final class ResourceArchive {
             throw new RuntimeException("");
           }
           if (null != this.field_d[param0][param3]) {
-            var7 = tb.extractBytes(false, (byte) 96, this.field_d[param0][param3]);
+            var7 = StartupTextFontState.extractBytes(false, (byte) 96, this.field_d[param0][param3]);
             var5 = var7;
             if (var7 == null) {
               throw new RuntimeException("");

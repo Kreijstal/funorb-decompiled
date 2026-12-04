@@ -85,7 +85,7 @@ class BacteriumAnimation extends IntrusiveNode {
           }
           stackIn_9_1 = !(param1);
           TabbedWidgetContainer.c(stackIn_6_0, stackIn_9_1);
-          BitPacketBuffer.field_n.a(0, DisableMoveSlotEffect.field_i.field_p - 42, 0, DisableMoveSlotEffect.field_i.field_sb, (byte) 99);
+          BitPacketBuffer.field_n.layoutLobbyTabPanel(0, DisableMoveSlotEffect.field_i.field_p - 42, 0, DisableMoveSlotEffect.field_i.field_sb, (byte) 99);
           StampedeSpecial.field_t.setBounds(rg.field_h, 31407, ByteStorage.field_f.field_sb, 0, 0);
           stackIn_11_0 = FlirtEvent.field_t;
           stackIn_11_1 = 18;
@@ -102,7 +102,7 @@ class BacteriumAnimation extends IntrusiveNode {
           GzipDecompressor.field_a.setBounds(30, 31407, ho.field_g.field_sb, 0, 0);
           ArchiveNetworkClient.field_i.setBounds(-40 + (ho.field_g.field_p - 32), 31407, ho.field_g.field_sb, 0, 30);
           var2_int = 3 + ld.field_q;
-          if (qha.field_c.length < 2) {
+          if (ArchiveLoadingProgress.field_c.length < 2) {
             var2_int--;
           }
           if (param0) {
@@ -120,7 +120,7 @@ class BacteriumAnimation extends IntrusiveNode {
           var5 = var4 + 5 + 2;
           for (var6 = 0; 4 + ld.field_q > var6; var6++) {
             if ((1 != var6 ||
-              !(qha.field_c.length < 2)) && (var6 != 3 ||
+              !(ArchiveLoadingProgress.field_c.length < 2)) && (var6 != 3 ||
               !(BattleSpriteParticle.field_u <= 1))) {
               if (!param0 &&
                 3 == var6) {
@@ -188,23 +188,23 @@ class BacteriumAnimation extends IntrusiveNode {
                       var9_ref_gna.field_sb = 0;
                     }
                   } else {
-                    gd.field_n[var6][0].a(38, 2, var3, var8_int, lm.field_d, (byte) -113, var5);
+                    gd.field_n[var6][0].a(38, 2, var3, var8_int, LobbyTabPanel.field_d, (byte) -113, var5);
                     var8_int += 40;
                   }
                   var9 = ho.field_g.field_sb + (-5 - var8_int + 2);
                   var10_int = -1 + gd.field_n[var6].length;
                   for (var11 = 0; var10_int > var11; var11++) {
                     var12 = var11 * var9 / var10_int;
-                    gd.field_n[var6][var11 + 1].a(-var12 + (var9 * (1 + var11) / var10_int - 2), 2, var3, var12 + var8_int, lm.field_d, (byte) -9, var5);
+                    gd.field_n[var6][var11 + 1].a(-var12 + (var9 * (1 + var11) / var10_int - 2), 2, var3, var12 + var8_int, LobbyTabPanel.field_d, (byte) -9, var5);
                   }
                   var5 = var5 + (2 + var3);
                 }
               }
             }
           }
-          qw.field_b.setBounds(-124 + (SoftwareRasterizer.field_c - 10 - 10), 31407, 360, SoftwareRasterizer.field_i - 360 >> 1, 10);
-          FridgeInterface.field_f.setBounds(24, 31407, qw.field_b.field_sb, 0, 0);
-          ArchiveIndex.field_q.setBounds(-24 + qw.field_b.field_p, 31407, qw.field_b.field_sb, 0, 24);
+          ClientCanvasLayoutState.field_b.setBounds(-124 + (SoftwareRasterizer.field_c - 10 - 10), 31407, 360, SoftwareRasterizer.field_i - 360 >> 1, 10);
+          FridgeInterface.field_f.setBounds(24, 31407, ClientCanvasLayoutState.field_b.field_sb, 0, 0);
+          ArchiveIndex.field_q.setBounds(-24 + ClientCanvasLayoutState.field_b.field_p, 31407, ClientCanvasLayoutState.field_b.field_sb, 0, 24);
           ArchiveIndex.field_q.field_eb = mu.a(11579568, 3, ArchiveIndex.field_q.field_p, 8421504, 1, (byte) 17);
           tv.field_o.setBounds(-26 + (-10 + ArchiveIndex.field_q.field_p), 31407, ArchiveIndex.field_q.field_sb - 10, 5, 5);
           FloatingNotice.field_h.setBounds(24, 31407, 80, (ArchiveIndex.field_q.field_sb - 80) / 2, -24 + ArchiveIndex.field_q.field_p - 5);

@@ -151,17 +151,17 @@ class SpriteSampleOperator extends TextureOperator {
             for (var9 = 0; var9 < var8; var9++) {
               gn.field_l[var9] = -1;
             }
-            st.field_a = new int[2];
+            MembershipBenefitsPriceSpriteState.field_a = new int[2];
             for (var9 = 0; var9 < var7; var9++) {
               pt.field_a[var9] = db.field_b[var9];
             }
             pt.field_a[-3 + var8] = "";
             pt.field_a[var8 - 2] = var6;
             gn.field_l[var8 - 2] = 0;
-            st.field_a[0] = 1;
+            MembershipBenefitsPriceSpriteState.field_a[0] = 1;
             pt.field_a[-1 + var8] = ala.field_d;
             gn.field_l[-1 + var8] = 1;
-            st.field_a[1] = 2;
+            MembershipBenefitsPriceSpriteState.field_a[1] = 2;
           } else {
             if (1 != PetAttackAnimation.field_w) {
               throw new IllegalArgumentException();
@@ -173,21 +173,21 @@ class SpriteSampleOperator extends TextureOperator {
             for (var9 = 0; var8 > var9; var9++) {
               gn.field_l[var9] = -1;
             }
-            st.field_a = new int[1];
+            MembershipBenefitsPriceSpriteState.field_a = new int[1];
             for (var9 = 0; var9 < var7; var9++) {
               pt.field_a[var9] = db.field_b[var9];
             }
             pt.field_a[-2 + var8] = "";
             pt.field_a[-1 + var8] = ala.field_d;
             gn.field_l[-1 + var8] = 0;
-            st.field_a[0] = 2;
+            MembershipBenefitsPriceSpriteState.field_a[0] = 2;
           }
-          fw.field_i.field_e = st.field_a.length;
+          fw.field_i.field_e = MembershipBenefitsPriceSpriteState.field_a.length;
           var7Lifetime1 = 0;
           for (var8Lifetime1 = 0; var8Lifetime1 < pt.field_a.length; var8Lifetime1++) {
             stackIn_25_0 = true;
             stackIn_26_1 = !(gn.field_l[var8Lifetime1] < 0);
-            var9Lifetime1 = AgeValidator.a(stackIn_25_0, stackIn_26_1, pt.field_a[var8Lifetime1]);
+            var9Lifetime1 = AgeValidator.measureOverlayText(stackIn_25_0, stackIn_26_1, pt.field_a[var8Lifetime1]);
             if (gn.field_l[var8Lifetime1] != -1) {
               var9Lifetime1 = var9Lifetime1 + 2 * ConfirmedEmailAvailabilityValidator.field_k;
             }

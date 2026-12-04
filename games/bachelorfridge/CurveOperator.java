@@ -9,7 +9,7 @@ final class CurveOperator extends TextureOperator {
     private int[] field_p;
     private int field_n;
 
-    private final void e(int param0) {
+    private final void buildCurveLookupTable(int param0) {
         int var2;
         int var3;
         int var4;
@@ -50,10 +50,10 @@ final class CurveOperator extends TextureOperator {
             }
             var22 = this.field_o[var3 - 1];
             var34 = this.field_o[var3];
-            var7 = this.a(-2 + var3, (byte) 122)[1];
+            var7 = this.getCurveControlPoint(-2 + var3, (byte) 122)[1];
             var8 = var22[1];
             var9 = var34[1];
-            var10 = this.a(var3 + 1, (byte) 122)[1];
+            var10 = this.getCurveControlPoint(var3 + 1, (byte) 122)[1];
             var11 = (var4 - var22[0] << 12) / (var34[0] - var22[0]);
             var12 = var11 * var11 >> 12;
             var13 = var8 - var9 + var10 - var7;
@@ -120,9 +120,9 @@ final class CurveOperator extends TextureOperator {
         }
     }
 
-    private final int[] a(int param0, byte param1) {
+    private final int[] getCurveControlPoint(int param0, byte param1) {
         if (param1 != 122) {
-          this.b(true);
+          this.extrapolateCurveEndpoints(true);
         }
         if (param0 < 0) {
           return this.field_p;
@@ -201,7 +201,7 @@ final class CurveOperator extends TextureOperator {
         }
     }
 
-    private final void b(boolean param0) {
+    private final void extrapolateCurveEndpoints(boolean param0) {
         int[] var10 = this.field_o[0];
         int[] var8 = var10;
         int[] var6 = var8;
@@ -265,10 +265,10 @@ final class CurveOperator extends TextureOperator {
           throw new RuntimeException("Curve operation requires at least two markers");
         }
         if (this.field_n == 2) {
-          this.b(false);
+          this.extrapolateCurveEndpoints(false);
         }
         gea.a(param0 ^ -4293);
-        this.e(0);
+        this.buildCurveLookupTable(0);
     }
 
     static {

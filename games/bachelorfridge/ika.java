@@ -123,7 +123,7 @@ final class ika {
           if (param0 != 18) {
             ika.a(70, -118, -128, -79, -74, -69, 108, -112);
           }
-          jka.field_l = param1;
+          EllipseOutlineRasterizer.field_l = param1;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ika.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

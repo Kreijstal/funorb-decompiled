@@ -260,7 +260,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_O.renderer = (WidgetRenderer) ((Object) var6);
           }
           if (null != this.field_O) {
-            this.field_O.tooltip = qha.field_h;
+            this.field_O.tooltip = ArchiveLoadingProgress.field_h;
           }
           if (!this.field_J) {
             if (this.field_F) {

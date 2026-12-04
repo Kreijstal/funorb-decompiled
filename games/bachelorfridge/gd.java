@@ -25,7 +25,7 @@ final class gd extends pu {
           StatusEffectInfo.field_c = param2;
           BuffVendorAnimation.field_B = param4;
           SetMoveSlotCooldownEffect.field_j = param9;
-          sha.field_m = param10;
+          MembershipBenefitsArchiveState.field_m = param10;
           if (param3 > -57) {
             field_l = -90L;
           }

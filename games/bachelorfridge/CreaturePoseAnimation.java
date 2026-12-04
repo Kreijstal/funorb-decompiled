@@ -47,7 +47,7 @@ final class CreaturePoseAnimation extends AnimationNode {
           var2 = 0;
           if (var1_int != 0 &&
             fw.field_i.field_g >= 0) {
-            var2 = st.field_a[fw.field_i.field_g];
+            var2 = MembershipBenefitsPriceSpriteState.field_a[fw.field_i.field_g];
             if (2 == var2) {
               SuperSpeedAllSpecial.b(param0 - 16);
             }

@@ -184,12 +184,12 @@ final class TileDamageParticleCloud extends TileEffect {
         sea.field_k = new UiComponent("fruitnveg", BacteriumBubbleAnimation.field_p, 322, 90, 73, 34, "Fruit & Veg");
         CreatureProfileDialog.field_h = new UiComponent("drinks", BacteriumBubbleAnimation.field_p, 399, 90, 73, 34, "Drinks");
         StampedeSpecial.field_q = new UiComponent("readymeal", BacteriumBubbleAnimation.field_p, 476, 90, 73, 34, "Ready Meal");
-        rfa.field_b = new UiComponent("misc", BacteriumBubbleAnimation.field_p, 553, 90, 73, 34, "Misc.");
+        MagnifierHoverSpriteState.field_b = new UiComponent("misc", BacteriumBubbleAnimation.field_p, 553, 90, 73, 34, "Misc.");
         DiskCacheRequest.field_s[3] = ClamsEvent.field_u;
         DiskCacheRequest.field_s[0] = mg.field_l;
         DiskCacheRequest.field_s[4] = sea.field_k;
         DiskCacheRequest.field_s[6] = StampedeSpecial.field_q;
-        DiskCacheRequest.field_s[7] = rfa.field_b;
+        DiskCacheRequest.field_s[7] = MagnifierHoverSpriteState.field_b;
         DiskCacheRequest.field_s[2] = FisticuffsModeAssets.field_b;
         DiskCacheRequest.field_s[1] = LocalizedTextResources.field_l;
         DiskCacheRequest.field_s[5] = CreatureProfileDialog.field_h;

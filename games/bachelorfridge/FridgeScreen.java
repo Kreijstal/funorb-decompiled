@@ -226,7 +226,7 @@ final class FridgeScreen {
           this.field_a.field_T) {
           EncodedUsernameCredentials.field_e.draw(param1 + 48, 330);
         } else {
-          rea.field_k.draw(48 + param1, 330);
+          BattleEffectParticle.field_k.draw(48 + param1, 330);
         }
         for (var4_int = 0; var4_int < 6; var4_int++) {
           for (var5 = 0; var5 < 10; var5++) {
@@ -426,10 +426,10 @@ final class FridgeScreen {
           if (var2 == 1) {
             var3Lifetime1 = var28.readUnsignedShort((byte) 46);
             var28.readLong(-109);
-            var4 = (nc) (tb.field_c.beginForward((byte) 90));
+            var4 = (nc) (StartupTextFontState.field_c.beginForward((byte) 90));
             while (var4 != null) {
               if (var4.field_j != var3Lifetime1) {
-                var4 = (nc) (tb.field_c.nextForward(0));
+                var4 = (nc) (StartupTextFontState.field_c.nextForward(0));
                 continue;
               }
               break;

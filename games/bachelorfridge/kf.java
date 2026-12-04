@@ -13,7 +13,7 @@ final class kf {
         StopFloodEffect.field_i = SoftwareRasterizer.field_c;
         FullscreenFocusCanvas.field_b = SoftwareRasterizer.field_i;
         IncomingAnimation.f(199);
-        ChangeHealthAndStatusEffect.field_j.a(0, -42 + MoveInfoPanel.field_e.field_p, 0, MoveInfoPanel.field_e.field_sb, (byte) 59);
+        ChangeHealthAndStatusEffect.field_j.layoutLobbyTabPanel(0, -42 + MoveInfoPanel.field_e.field_p, 0, MoveInfoPanel.field_e.field_sb, (byte) 59);
         ArenaBasicsTutorialLesson.field_m.setBounds(rg.field_h, 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, 0);
         int var1 = 2 + rg.field_h;
         tv.field_o.setBounds(SetMoveSlotCooldownEffect.field_m.field_p - (IntrusiveDeque.field_c ? var1 : 0), 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, IntrusiveDeque.field_c ? var1 : 0);

@@ -168,7 +168,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         if (param0 < 20) {
           field_g = (String) null;
         }
-        int var1 = te.d((byte) 89);
+        int var1 = BomberTileDropAnimation.d((byte) 89);
         int var2 = nka.a((byte) -74);
         DraggableWidgetContainer.field_I.drawFrame((LabeledWidgetContainer.field_I << 1) + var2, 9, -wo.field_j + StatusEffectInfo.field_a, GasCloudSpecial.field_q - LabeledWidgetContainer.field_I, (wo.field_j << 1) + var1);
         ArchiveProceduralTextureProvider.drawCenteredMenuEntries(true);

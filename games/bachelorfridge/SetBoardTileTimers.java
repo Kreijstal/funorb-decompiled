@@ -37,9 +37,9 @@ final class SetBoardTileTimers extends BoardChange {
             var4 = var3;
             var4 = var3;
           }
-          if (null != rha.field_d &&
-            !rha.field_d.equals(param2.getParameter("session"))) {
-            var4 = rha.field_d;
+          if (null != IndentedTextBuilder.field_d &&
+            !IndentedTextBuilder.field_d.equals(param2.getParameter("session"))) {
+            var4 = IndentedTextBuilder.field_d;
           }
           if (param1 >= -74) {
             var5 = (java.applet.Applet) null;

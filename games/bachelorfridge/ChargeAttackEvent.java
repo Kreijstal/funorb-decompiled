@@ -122,7 +122,7 @@ final class ChargeAttackEvent extends AttackEvent {
             SoftwareRasterizer.setTarget(var12, var7, var8);
             HomingMissileEvent.d((byte) 69);
             if (param5) {
-              fw.a(param4, MouseWheelInput.field_a, var9, param1, true, ap.field_c, param2);
+              fw.a(param4, MouseWheelInput.field_a, var9, param1, true, ArchiveLoadingStep.field_c, param2);
               return;
             }
             EmbossOperator.a(param1, (byte) 11, var9, param4, param2, MouseWheelInput.field_a);

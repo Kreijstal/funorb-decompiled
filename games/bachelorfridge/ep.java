@@ -15,7 +15,7 @@ final class ep extends pu {
         StandardContentDialog.field_fb.writeCipheredByte(88, (byte) 114);
         StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
         int var5_int = StandardContentDialog.field_fb.position;
-        rha.a(param1.field_g, StandardContentDialog.field_fb, (byte) -119);
+        IndentedTextBuilder.a(param1.field_g, StandardContentDialog.field_fb, (byte) -119);
         StandardContentDialog.field_fb.writeByte(param2 ? 1 : 0, 0);
         StandardContentDialog.field_fb.writeByte(param3, 0);
         int[] var6 = param4;

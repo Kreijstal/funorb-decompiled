@@ -28,10 +28,10 @@ final class AccountRequestState {
             var2 = ShuffleSpecial.field_p;
           }
           if (param0 == 1) {
-            var2 = ri.field_c;
+            var2 = IncomingGamePacketState.field_c;
           }
           if (2 == param0) {
-            var2 = fj.field_g;
+            var2 = SavedRasterState.field_g;
           }
           return var2;
         }
@@ -41,10 +41,10 @@ final class AccountRequestState {
           var2Lifetime1 = ShuffleSpecial.field_p;
         }
         if (param0 == 1) {
-          var2Lifetime1 = ri.field_c;
+          var2Lifetime1 = IncomingGamePacketState.field_c;
         }
         if (2 == param0) {
-          var2Lifetime1 = fj.field_g;
+          var2Lifetime1 = SavedRasterState.field_g;
         }
         return var2Lifetime1;
     }

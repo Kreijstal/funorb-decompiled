@@ -37,7 +37,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
         this.field_C.listener = (WidgetListener) (this);
         this.field_E.listener = (WidgetListener) (this);
         this.field_F.listener = (WidgetListener) (this);
-        this.field_E.tooltip = qha.field_h;
+        this.field_E.tooltip = ArchiveLoadingProgress.field_h;
         this.field_F.tooltip = CreatureSpriteRenderer.field_h;
         this.addChild(this.field_C, -121);
         this.addChild(this.field_E, 122);

@@ -99,7 +99,7 @@ final class FreezerAssetLoader extends pu {
         }
         BlendModeOperator.field_k = FullHealEvent.loadFirstColorSpriteByName("shop_list", param1, "basic", (byte) -22);
         PetAttackEvent.field_s = FullHealEvent.loadFirstColorSpriteByName("shop_list_hover", param1, "basic", (byte) 60);
-        rfa.field_a = FullHealEvent.loadFirstColorSpriteByName("mag_hover", param1, "basic", (byte) 122);
+        MagnifierHoverSpriteState.field_a = FullHealEvent.loadFirstColorSpriteByName("mag_hover", param1, "basic", (byte) 122);
         FullHealEvent.loadFirstColorSpriteByName("rag", param1, "basic", (byte) -35);
         FullHealEvent.loadFirstColorSpriteByName("rag_hover", param1, "basic", (byte) 67);
         BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, param0 - 50, "bucket");
@@ -108,7 +108,7 @@ final class FreezerAssetLoader extends pu {
         ConsumeCreatureRemainsEffect.field_k = FullHealEvent.loadFirstColorSpriteByName("bag_bg", param1, "basic", (byte) -108);
         kga.field_d = FullHealEvent.loadFirstColorSpriteByName("bag_full_hover", param1, "basic", (byte) -111);
         ve.field_l = pi.loadColorSpriteFramesByName(param1, param0 - 8801, "basic", "arena_entrance_anim");
-        rea.field_k = FullHealEvent.loadFirstColorSpriteByName("arena_sign_off", param1, "basic", (byte) -100);
+        BattleEffectParticle.field_k = FullHealEvent.loadFirstColorSpriteByName("arena_sign_off", param1, "basic", (byte) -100);
         EncodedUsernameCredentials.field_e = FullHealEvent.loadFirstColorSpriteByName("arena_sign_on", param1, "basic", (byte) 116);
         ShoppingBagTutorialLesson.field_n = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "bin");
         FoodBasketItemList.field_a = FullHealEvent.loadFirstColorSpriteByName("bin_shadow", param1, "basic", (byte) 117);

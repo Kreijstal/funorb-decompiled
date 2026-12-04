@@ -4,7 +4,7 @@
 import java.io.*;
 import java.util.*;
 
-final class te extends TileEffect {
+final class BomberTileDropAnimation extends TileEffect {
     private int field_i;
     private int field_g;
     static String field_f;
@@ -24,10 +24,10 @@ final class te extends TileEffect {
               HomingMissileAnimation.field_G.close(20);
             }
             if (param0 <= 39) {
-              te.c(26);
+              BomberTileDropAnimation.c(26);
             }
-            if (null != oea.field_q) {
-              oea.field_q.shutdown((byte) -36);
+            if (null != StrongWeightedCacheEntry.field_q) {
+              StrongWeightedCacheEntry.field_q.shutdown((byte) -36);
             }
             if (null != MonotonicClientClock.field_a) {
               try {
@@ -65,7 +65,7 @@ final class te extends TileEffect {
 
     public static void c(int param0) {
         if (param0 != 35) {
-          te.closeArchiveAndCacheServices((byte) -70);
+          BomberTileDropAnimation.closeArchiveAndCacheServices((byte) -70);
           field_f = null;
           return;
         }
@@ -131,7 +131,7 @@ final class te extends TileEffect {
         var5Lifetime1.draw(var6Lifetime1, var7Lifetime1 - 64);
     }
 
-    te(BattleScreen param0, int param1, int param2) {
+    BomberTileDropAnimation(BattleScreen param0, int param1, int param2) {
         super(param0, param1, param2);
         try {
           this.field_g = 80;
@@ -144,7 +144,7 @@ final class te extends TileEffect {
 
     final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
-          te.closeArchiveAndCacheServices((byte) 59);
+          BomberTileDropAnimation.closeArchiveAndCacheServices((byte) 59);
         }
     }
 

@@ -41,14 +41,14 @@ final class nha {
         field_a = null;
         field_d = null;
         if (param0 != -18307) {
-          nha.a(91, -69, -16, true, -30, -112);
+          nha.drawClippedSinglePixelRectangleBorder(91, -69, -16, true, -30, -112);
         }
         field_b = null;
         field_e = null;
         field_c = null;
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5) {
+    final static void drawClippedSinglePixelRectangleBorder(int param0, int param1, int param2, boolean param3, int param4, int param5) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -91,19 +91,19 @@ final class nha {
             } else {
               incrementValue$0 = param2;
               param2++;
-              TargetedAttackEvent.a(param0, param4, tj.field_b[incrementValue$0], 7, param5);
+              TargetedAttackEvent.fillRasterSpan(param0, param4, ShapeRasterState.field_b[incrementValue$0], 7, param5);
             }
             if (GreenCreatureParticleBurst.field_n >= param1) {
               incrementValue$1 = param1;
               param1--;
-              TargetedAttackEvent.a(param0, param4, tj.field_b[incrementValue$1], 7, param5);
+              TargetedAttackEvent.fillRasterSpan(param0, param4, ShapeRasterState.field_b[incrementValue$1], 7, param5);
             } else {
               param1 = GreenCreatureParticleBurst.field_n;
             }
             if (var6_int != 0 &&
               var7 != 0) {
               for (var8 = param2; var8 <= param1; var8++) {
-                var12 = tj.field_b[var8];
+                var12 = ShapeRasterState.field_b[var8];
                 var11 = var12;
                 var9 = var11;
                 var12[param5] = param0;
@@ -112,12 +112,12 @@ final class nha {
             } else {
               if (var6_int != 0) {
                 for (var8 = param2; param1 >= var8; var8++) {
-                  tj.field_b[var8][param4] = param0;
+                  ShapeRasterState.field_b[var8][param4] = param0;
                 }
               } else {
                 if (var7 != 0) {
                   for (var8 = param2; var8 <= param1; var8++) {
-                    tj.field_b[var8][param5] = param0;
+                    ShapeRasterState.field_b[var8][param5] = param0;
                   }
                 }
               }

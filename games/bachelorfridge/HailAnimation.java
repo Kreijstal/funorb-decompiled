@@ -117,7 +117,7 @@ final class HailAnimation extends EventAnimation {
           StandardContentDialog.field_fb.writeCipheredByte(param2, (byte) 109);
           StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
           var3_int = StandardContentDialog.field_fb.position;
-          rha.a(param1.field_g, StandardContentDialog.field_fb, (byte) -93);
+          IndentedTextBuilder.a(param1.field_g, StandardContentDialog.field_fb, (byte) -93);
           oe.a(-21332, StandardContentDialog.field_fb, param0);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var3_int);
         } catch (RuntimeException runtimeException) {

@@ -411,7 +411,7 @@ final class BattleCreature extends CreatureProfile {
         }
     }
 
-    final void appendCreatureDebugInfo(rha param0, byte param1) {
+    final void appendCreatureDebugInfo(IndentedTextBuilder param0, byte param1) {
         RuntimeException stackIn_37_0 = null;
         StringBuilder stackIn_37_1 = null;
         String stackIn_38_2 = null;
@@ -1110,12 +1110,12 @@ final class BattleCreature extends CreatureProfile {
         StringBuilder stackIn_22_1 = null;
         String stackIn_23_2 = null;
         RuntimeException decompiledCaughtException = null;
-        rea var4 = null;
+        BattleEffectParticle var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;
         var5 = BachelorFridge.field_y;
         try {
-          var4 = (rea) (param2.beginForward((byte) 90));
+          var4 = (BattleEffectParticle) (param2.beginForward((byte) 90));
           if (!param1) {
             return;
           }
@@ -1131,7 +1131,7 @@ final class BattleCreature extends CreatureProfile {
               var4.field_l = var4.field_l + var4.field_o;
               DiveBomberAnimation.nextIntBelowBound(50, param0, -2147483648);
             }
-            var4 = (rea) (param2.nextForward(0));
+            var4 = (BattleEffectParticle) (param2.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

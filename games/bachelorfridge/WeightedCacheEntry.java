@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class ul extends DualLinkNode {
+abstract class WeightedCacheEntry extends DualLinkNode {
     static String field_o;
     int field_n;
 
@@ -14,7 +14,7 @@ abstract class ul extends DualLinkNode {
         field_o = null;
     }
 
-    abstract Object e(int param0);
+    abstract Object getCachedValue(int param0);
 
     final static int roundUpPowerOfTwo(int param0, int param1) {
         param1--;
@@ -33,9 +33,9 @@ abstract class ul extends DualLinkNode {
         return param1 + 1;
     }
 
-    abstract boolean f(int param0);
+    abstract boolean isSoftReference(int param0);
 
-    ul(int param0) {
+    WeightedCacheEntry(int param0) {
         this.field_n = param0;
     }
 

@@ -268,7 +268,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               }
               MissileLaunchTileReveal.field_j = param4;
               ArchiveSourceManager.field_h = param4;
-              qw.field_d = 0;
+              ClientCanvasLayoutState.field_d = 0;
               QuickChatPhraseArchive.field_g = 0;
               EliminatePlayerChange.field_p = param1;
               MouseInputHandler.field_b = param6;
@@ -600,12 +600,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           TBomberAnimation.field_y.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == RemoveDefeatedCreatureEffect.field_j);
           if (!decompiledSharedTail0) {
-            TBomberAnimation.field_y.setLocation(qw.field_d, QuickChatPhraseArchive.field_g);
+            TBomberAnimation.field_y.setLocation(ClientCanvasLayoutState.field_d, QuickChatPhraseArchive.field_g);
             decompiledSharedTail0 = (var4 != 0);
           }
           if (decompiledSharedTail0) {
             var3 = RemoveDefeatedCreatureEffect.field_j.getInsets();
-            TBomberAnimation.field_y.setLocation(var3.left + qw.field_d, var3.top + QuickChatPhraseArchive.field_g);
+            TBomberAnimation.field_y.setLocation(var3.left + ClientCanvasLayoutState.field_d, var3.top + QuickChatPhraseArchive.field_g);
           }
           TBomberAnimation.field_y.addFocusListener((java.awt.event.FocusListener) (this));
           TBomberAnimation.field_y.requestFocus();
@@ -804,12 +804,12 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             if (RemoveDefeatedCreatureEffect.field_j != null &&
               ve.field_n == null) {
               var6 = RemoveDefeatedCreatureEffect.field_j.getInsets();
-              TBomberAnimation.field_y.setLocation(var6.left + qw.field_d, QuickChatPhraseArchive.field_g + var6.top);
+              TBomberAnimation.field_y.setLocation(var6.left + ClientCanvasLayoutState.field_d, QuickChatPhraseArchive.field_g + var6.top);
               if (BachelorFridge.field_y != 0) {
-                TBomberAnimation.field_y.setLocation(qw.field_d, QuickChatPhraseArchive.field_g);
+                TBomberAnimation.field_y.setLocation(ClientCanvasLayoutState.field_d, QuickChatPhraseArchive.field_g);
               }
             } else {
-              TBomberAnimation.field_y.setLocation(qw.field_d, QuickChatPhraseArchive.field_g);
+              TBomberAnimation.field_y.setLocation(ClientCanvasLayoutState.field_d, QuickChatPhraseArchive.field_g);
             }
           }
           this.draw((byte) 32);

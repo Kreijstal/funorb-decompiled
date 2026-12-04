@@ -75,8 +75,8 @@ final class CrossedSineBandsOperator extends TextureOperator {
         int var5Lifetime2;
         var13 = BachelorFridge.field_y;
         try {
-          if (ri.field_a != 57 &&
-            ri.field_a != 58) {
+          if (IncomingGamePacketState.field_a != 57 &&
+            IncomingGamePacketState.field_a != 58) {
             var1 = null;
             if (param0 > -30) {
               field_l = (UiComponent) null;
@@ -91,13 +91,13 @@ final class CrossedSineBandsOperator extends TextureOperator {
             if (var1 == null) {
               return false;
             }
-            if (ri.field_a == 73) {
+            if (IncomingGamePacketState.field_a == 73) {
               ((BattleScreen) (var1)).field_h.read(-2, BrickPatternOperator.field_m);
               ((BattleScreen) (var1)).initializeBoardAndRosterActors(-67);
               ((BattleScreen) (var1)).prepareBattleOrders((byte) 77);
               return true;
             }
-            if (ri.field_a == 74) {
+            if (IncomingGamePacketState.field_a == 74) {
               ((BattleScreen) (var1)).field_h.readTurnUpdates(CartoonExplosionAnimation.field_f, true, BrickPatternOperator.field_m);
               if (!((BattleScreen) (var1)).field_h.field_U.isEmpty(12917)) {
                 ((BattleScreen) (var1)).field_g = ((BattleUpdate) (((BattleScreen) (var1)).field_h.field_U.beginBackward(6))).field_j;
@@ -108,7 +108,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
               ((BattleScreen) (var1)).field_e.resetBattleCompletionReport((byte) 75);
               return true;
             }
-            if (ri.field_a == 60) {
+            if (IncomingGamePacketState.field_a == 60) {
               if (var1 != null) {
                 var2 = BrickPatternOperator.field_m.readUnsignedShort((byte) 66);
                 stackIn_45_0 = (BrickPatternOperator.field_m.readUnsignedByte(16711935) != 1) ? 0 : 1;
@@ -144,20 +144,20 @@ final class CrossedSineBandsOperator extends TextureOperator {
               }
               return true;
             }
-            if (ri.field_a == 61) {
+            if (IncomingGamePacketState.field_a == 61) {
               return true;
             }
-            if (75 == ri.field_a) {
+            if (75 == IncomingGamePacketState.field_a) {
               var2Lifetime2 = BrickPatternOperator.field_m.readUnsignedShort((byte) 121);
               ((BattleScreen) (var1)).field_u = var2Lifetime2;
               ((BattleScreen) (var1)).field_p = var2Lifetime2 - 500;
               ((BattleScreen) (var1)).beginOrderEntryPhase(false);
               return true;
             }
-            if (ri.field_a == 84) {
+            if (IncomingGamePacketState.field_a == 84) {
               return true;
             }
-            if (ri.field_a == 62) {
+            if (IncomingGamePacketState.field_a == 62) {
               var2Lifetime3 = BrickPatternOperator.field_m.readByte(true);
               var3 = ((BattleScreen) (var1)).field_h;
               var4 = new PlayerMatchStats[var3.playerCount];
@@ -174,29 +174,29 @@ final class CrossedSineBandsOperator extends TextureOperator {
               }
               return true;
             }
-            if (ri.field_a == 63) {
+            if (IncomingGamePacketState.field_a == 63) {
               ((BattleScreen) (var1)).field_h.field_h = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if (vs.field_d) {
                 qi.a((byte) 120);
               }
               return true;
             }
-            if (ri.field_a == 64) {
+            if (IncomingGamePacketState.field_a == 64) {
               ((BattleScreen) (var1)).field_h.field_v = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               return true;
             }
-            if (ri.field_a == 65) {
+            if (IncomingGamePacketState.field_a == 65) {
               ((BattleScreen) (var1)).field_h.field_s = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               return true;
             }
-            if (ri.field_a == 66) {
+            if (IncomingGamePacketState.field_a == 66) {
               ((BattleScreen) (var1)).field_h.field_f = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if (vs.field_d) {
                 AttackOrder.c((byte) -109);
               }
               return true;
             }
-            if (ri.field_a != 67) {
+            if (IncomingGamePacketState.field_a != 67) {
               return false;
             }
             ((BattleScreen) (var1)).field_V = BrickPatternOperator.field_m.readUnsignedByte(16711935);
@@ -242,7 +242,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             var11.field_m = true;
           }
           var11.tallyControlTileOwners(-57);
-          if (ri.field_a == 57) {
+          if (IncomingGamePacketState.field_a == 57) {
             vs.field_d = true;
             dj.field_c = var11;
             AttackOrder.c((byte) -119);
@@ -252,7 +252,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             UiComponent.field_fb = var11;
             DirectionalCreatureSpriteReveal.field_n = true;
           }
-          pha.field_a = false;
+          WeightedObjectCache.field_a = false;
           sia.field_h = true;
           kaa.field_m = -1;
           ArmPetAttackEffect.a((byte) 58, var2Lifetime1);
@@ -321,7 +321,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
         var12 = this.field_j.getMonochromeRow(param0, -1);
         var3 = var12;
         if (this.field_j.field_m) {
-          var4 = tj.field_f[param0] - 2048;
+          var4 = ShapeRasterState.field_f[param0] - 2048;
           for (var5 = 0; AccountRequestField.field_d > var5; var5++) {
             var6 = -2048 + MaskBlendOperator.field_k[var5];
             var7 = var6 + this.field_v;

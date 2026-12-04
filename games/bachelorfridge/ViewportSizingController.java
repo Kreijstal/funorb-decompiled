@@ -118,7 +118,7 @@ final class ViewportSizingController {
                 }
               }
               if (this.field_i > 0) {
-                qw.field_d = (this.field_i - MissileLaunchTileReveal.field_j) / 2;
+                ClientCanvasLayoutState.field_d = (this.field_i - MissileLaunchTileReveal.field_j) / 2;
               }
               return;
             }
@@ -143,7 +143,7 @@ final class ViewportSizingController {
           }
         }
         if (this.field_i > 0) {
-          qw.field_d = (this.field_i - MissileLaunchTileReveal.field_j) / 2;
+          ClientCanvasLayoutState.field_d = (this.field_i - MissileLaunchTileReveal.field_j) / 2;
         }
     }
 
@@ -182,10 +182,10 @@ final class ViewportSizingController {
           return;
         }
         if (MissileLaunchTileReveal.field_j < this.field_i) {
-          qw.field_d = (this.field_i - MissileLaunchTileReveal.field_j) / 2;
+          ClientCanvasLayoutState.field_d = (this.field_i - MissileLaunchTileReveal.field_j) / 2;
         } else {
           if (0 < this.field_i) {
-            qw.field_d = 0;
+            ClientCanvasLayoutState.field_d = 0;
           }
         }
         if (MissileLaunchTileReveal.field_j == this.field_h &&

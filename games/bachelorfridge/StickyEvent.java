@@ -215,7 +215,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "ticketing_oneunread");
                 if (null != var2) {
-                  qw.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ClientCanvasLayoutState.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "ticketing_xunread");
                 if (null != var2) {
@@ -303,7 +303,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_removed");
                 if (null != var2) {
-                  rr.field_x = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  AirstrikeProjectileAnimation.field_x = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_x_dropped_out");
                 if (null != var2) {
@@ -367,7 +367,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_lobby_location");
                 if (null != var2) {
-                  te.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  BomberTileDropAnimation.field_f = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mu_gamelist_all_games");
                 if (null != var2) {
@@ -447,7 +447,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "add_x_to_friends");
                 if (var2 != null) {
-                  faa.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ClippedThickRectangleRasterizer.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "add_x_to_ignore");
                 if (null != var2) {
@@ -583,7 +583,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "you_are_on_x_server");
                 if (var2 != null) {
-                  qg.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FoodBasketWidgetState.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rated_game");
                 if (var2 != null) {
@@ -715,7 +715,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "status_join");
                 if (null != var2) {
-                  rea.field_f = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  BattleEffectParticle.field_f = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "status_private");
                 if (null != var2) {
@@ -743,7 +743,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "you_can_join");
                 if (var2 != null) {
-                  lm.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  LobbyTabPanel.field_c = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "you_can_ask_to_join");
                 if (null != var2) {
@@ -815,7 +815,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "presstabtochat");
                 if (null != var2) {
-                  qg.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FoodBasketWidgetState.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "pressf10toquickchat");
                 if (var2 != null) {
@@ -1605,7 +1605,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "login_create_tooltip");
                 if (var2 != null) {
-                  qha.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ArchiveLoadingProgress.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "login_justplay_tooltip");
                 if (null != var2) {
@@ -1697,7 +1697,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_namelength");
                 if (null != var2) {
-                  tb.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  StartupTextFontState.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "create_alert_namechars");
                 if (null != var2) {
@@ -2127,7 +2127,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "endgame");
                 if (var2 != null) {
-                  ul.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  WeightedCacheEntry.field_o = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "endtutorial");
                 if (null != var2) {
@@ -2203,7 +2203,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "cont");
                 if (var2 != null) {
-                  tj.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ShapeRasterState.field_a = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "continue_spectating");
                 if (null != var2) {

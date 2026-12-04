@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rfa {
+final class MagnifierHoverSpriteState {
     static Sprite field_a;
     static UiComponent field_b;
 
@@ -34,7 +34,7 @@ final class rfa {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != 29428) {
-            rfa.releaseStatics((byte) 60);
+            MagnifierHoverSpriteState.releaseStatics((byte) 60);
           }
           stackIn_3_0 = new EffectBatch(param1);
           return (BattleUpdate) ((Object) stackIn_3_0);

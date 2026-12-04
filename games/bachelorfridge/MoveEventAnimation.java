@@ -291,20 +291,20 @@ final class MoveEventAnimation extends MovementAnimation {
         RuntimeException var1 = null;
         var3 = BachelorFridge.field_y;
         try {
-          if (qg.field_b.children == null) {
+          if (FoodBasketWidgetState.field_b.children == null) {
             return;
           }
           var1_int = 0;
           if (param0 != 20434) {
             field_x = (PcmSample[]) null;
           }
-          var2 = (FoodBasketIconWidget) (qg.field_b.children.beginForward((byte) 90));
+          var2 = (FoodBasketIconWidget) (FoodBasketWidgetState.field_b.children.beginForward((byte) 90));
           while (var2 != null) {
-            if (null != qg.field_b.children) {
+            if (null != FoodBasketWidgetState.field_b.children) {
               var2.field_kb = var1_int % 4 * 39;
               var2.field_rb = var1_int / 4 * 39;
             }
-            var2 = (FoodBasketIconWidget) (qg.field_b.children.nextForward(param0 ^ 20434));
+            var2 = (FoodBasketIconWidget) (FoodBasketWidgetState.field_b.children.nextForward(param0 ^ 20434));
             var1_int++;
           }
           return;

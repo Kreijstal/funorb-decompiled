@@ -159,7 +159,7 @@ final class CreaturePoseEffect extends EventEffect {
               stackIn_20_0.field_u = stackIn_21_1;
               var8 = PlaceCreatureEffect.field_j;
               var10 = 2;
-              if (pha.field_h != null) {
+              if (WeightedObjectCache.field_h != null) {
                 if (RestoreBaseTileFlags.field_o == null) {
                   ala.field_b = new boolean[ld.field_q];
                   RestoreBaseTileFlags.field_o = new byte[ld.field_q];
@@ -183,9 +183,9 @@ final class CreaturePoseEffect extends EventEffect {
                     var12 = stackIn_70_0;
                     while (true) {
                       stackIn_36_0 = ~var12;
-                      stackIn_36_1 = ~pha.field_h.length;
+                      stackIn_36_1 = ~WeightedObjectCache.field_h.length;
                       if (stackIn_36_0 > stackIn_36_1) {
-                        var23 = pha.field_h[var12];
+                        var23 = WeightedObjectCache.field_h[var12];
                         var21 = var23;
                         var20 = var21;
                         var13_ref_int__ = var20;
@@ -450,7 +450,7 @@ final class CreaturePoseEffect extends EventEffect {
           stackIn_172_1 = 19842;
           stackIn_173_2 = (param2) && (!param1) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_172_0).updateComponentTreeInput(stackIn_172_1, stackIn_173_2);
-          stackIn_177_0 = qw.field_b;
+          stackIn_177_0 = ClientCanvasLayoutState.field_b;
           stackIn_177_1 = 19842;
           stackIn_178_2 = (param2) && (!param1) && (ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_177_0).updateComponentTreeInput(stackIn_177_1, stackIn_178_2);

@@ -5,14 +5,14 @@ final class QuickChatCategoryArchive {
     static String field_a;
     private ResourceArchive field_c;
     private ResourceArchive field_f;
-    private pha field_g;
+    private WeightedObjectCache field_g;
     static String[] field_d;
     static UiComponent field_b;
     static PlatformTaskDispatcher field_e;
 
     final QuickChatCategoryDefinition getQuickChatCategory(byte param0, int param1) {
         byte[] var4 = null;
-        QuickChatCategoryDefinition var3 = (QuickChatCategoryDefinition) (this.field_g.a(-100, (long)param1));
+        QuickChatCategoryDefinition var3 = (QuickChatCategoryDefinition) (this.field_g.getCachedValue(-100, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -29,7 +29,7 @@ final class QuickChatCategoryArchive {
         if (param1 >= 32768) {
           var3.markGlobalCategoryEntries((byte) -25);
         }
-        this.field_g.a((long)param1, 1, var3);
+        this.field_g.putCachedValue((long)param1, 1, var3);
         return var3;
     }
 
@@ -52,7 +52,7 @@ final class QuickChatCategoryArchive {
         StringBuilder stackIn_11_1 = null;
         String stackIn_12_2 = null;
         RuntimeException decompiledCaughtException = null;
-        this.field_g = new pha(64);
+        this.field_g = new WeightedObjectCache(64);
         try {
           this.field_c = param1;
           this.field_f = param2;
@@ -296,8 +296,8 @@ final class QuickChatCategoryArchive {
           ColoredTilePulseEffect.field_i = param7;
           DreamsAnimation.field_x = param3;
           HomingMissileAnimation.field_G = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
-          oea.field_q = new DiskCacheWorker(param5);
-          ga.field_c = new ArchiveSourceManager(HomingMissileAnimation.field_G, oea.field_q);
+          StrongWeightedCacheEntry.field_q = new DiskCacheWorker(param5);
+          ga.field_c = new ArchiveSourceManager(HomingMissileAnimation.field_G, StrongWeightedCacheEntry.field_q);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "cc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

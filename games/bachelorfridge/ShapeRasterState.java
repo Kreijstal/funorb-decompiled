@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tj {
+final class ShapeRasterState {
     static QuickChatParameterType field_d;
     static int[] field_e;
     static int[] field_f;
@@ -67,7 +67,7 @@ final class tj {
           }
           if (param0 != 124) {
             var5 = (PacketBuffer) null;
-            tj.a((byte) -37, (PacketBuffer) null);
+            ShapeRasterState.a((byte) -37, (PacketBuffer) null);
           }
           stackIn_7_0 = var2;
           return stackIn_7_0;

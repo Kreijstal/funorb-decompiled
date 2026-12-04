@@ -925,7 +925,7 @@ class LinkTextWidget extends InteractiveWidget {
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("right_click_to_view_stats", (byte) 83);
                 if (null != var2) {
-                  st.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  MembershipBenefitsPriceSpriteState.field_e = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = BuffVendorAnimation.readNamedClientTextResource("end_turn", (byte) 125);
                 if (var2 != null) {

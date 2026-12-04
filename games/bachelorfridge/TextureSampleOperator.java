@@ -193,8 +193,8 @@ final class TextureSampleOperator extends TextureOperator {
           if (param0 > -93) {
             return;
           }
-          for (var1_int = 0; fj.field_m.length > var1_int; var1_int++) {
-            MoveInfoPanel.field_f.put((long)fj.field_m[var1_int].toLowerCase().hashCode(), (byte) -114, new ji(var1_int));
+          for (var1_int = 0; SavedRasterState.field_m.length > var1_int; var1_int++) {
+            MoveInfoPanel.field_f.put((long)SavedRasterState.field_m[var1_int].toLowerCase().hashCode(), (byte) -114, new ji(var1_int));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

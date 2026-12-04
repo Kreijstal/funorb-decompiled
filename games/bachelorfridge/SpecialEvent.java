@@ -118,7 +118,7 @@ abstract class SpecialEvent extends CreatureEvent {
             SpecialEvent.setClientResourceArchives(51, (ResourceArchive) null, (ResourceArchive) null);
           }
           TBomberEvent.field_s = param2;
-          sha.field_l = param1;
+          MembershipBenefitsArchiveState.field_l = param1;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bca.I(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

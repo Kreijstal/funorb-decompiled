@@ -24,10 +24,10 @@ final class BoardChangeAnimation extends AnimationNode {
         RuntimeException var2 = null;
         var3 = BachelorFridge.field_y;
         try {
-          var4 = (nc) (tb.field_c.beginForward((byte) 90));
+          var4 = (nc) (StartupTextFontState.field_c.beginForward((byte) 90));
           while (var4 != null) {
             qn.a(param0, var4, -8692);
-            var4 = (nc) (tb.field_c.nextForward(0));
+            var4 = (nc) (StartupTextFontState.field_c.nextForward(0));
           }
           if (param1 != 1) {
             return;
@@ -83,7 +83,7 @@ final class BoardChangeAnimation extends AnimationNode {
             var8_int = 1;
             var9 = 0;
             while (true) {
-              if (pha.field_h.length <= var9) {
+              if (WeightedObjectCache.field_h.length <= var9) {
                 if (var8_int == 0) {
                   decompiledFrameCompleted2 = false;
                   break;
@@ -92,7 +92,7 @@ final class BoardChangeAnimation extends AnimationNode {
                 decompiledFrameCompleted1 = false;
                 break;
               }
-              var19 = pha.field_h[var9];
+              var19 = WeightedObjectCache.field_h[var9];
               var17 = var19;
               var10_ref_int__ = var17;
               var11 = 0;
@@ -131,7 +131,7 @@ final class BoardChangeAnimation extends AnimationNode {
                     }
                   }
                 } else {
-                  if (qha.field_c[param6] != var14) {
+                  if (ArchiveLoadingProgress.field_c[param6] != var14) {
                     break scanLoop1;
                   }
                 }
@@ -158,7 +158,7 @@ final class BoardChangeAnimation extends AnimationNode {
             var9 = 1;
             if (param1) {
               if (param4 == -1) {
-                for (var10 = 0; qha.field_c.length > var10; var10++) {
+                for (var10 = 0; ArchiveLoadingProgress.field_c.length > var10; var10++) {
                   if ((LevitateEvent.field_r[var10 / 8] & 1 << (7 & var10)) != 0) {
                     var9 = 0;
                     decompiledFrameCompleted0 = false;
@@ -184,7 +184,7 @@ final class BoardChangeAnimation extends AnimationNode {
             while (true) {
               stackIn_55_0 = var11;
               if (param4 == -1) {
-                stackIn_56_1 = qha.field_c.length;
+                stackIn_56_1 = ArchiveLoadingProgress.field_c.length;
               } else {
                 stackIn_56_1 = var18.length - 1;
               }
@@ -211,7 +211,7 @@ final class BoardChangeAnimation extends AnimationNode {
                 param6 = var11;
               }
               if (param4 == -1 &&
-                qha.field_c.length == 1) {
+                ArchiveLoadingProgress.field_c.length == 1) {
                 var12 = 1;
               } else {
                 var13 = var8[var11 + 1];
@@ -230,7 +230,7 @@ final class BoardChangeAnimation extends AnimationNode {
                   if (-1 != param4) {
                     stackIn_71_0 = (var11 != (255 & SnowAnimation.field_w.field_Eb[param4])) ? 0 : 1;
                   } else {
-                    stackIn_71_0 = (SnowAnimation.field_w.field_Pb != qha.field_c[var11]) ? 0 : 1;
+                    stackIn_71_0 = (SnowAnimation.field_w.field_Pb != ArchiveLoadingProgress.field_c[var11]) ? 0 : 1;
                   }
                   var12 = stackIn_71_0;
                 }

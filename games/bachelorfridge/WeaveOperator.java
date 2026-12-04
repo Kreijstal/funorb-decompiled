@@ -91,7 +91,7 @@ final class WeaveOperator extends TextureOperator {
             boolean decompiledFrameRemainder1 = true;
             boolean decompiledFrameRemainder0 = true;
             var5 = MaskBlendOperator.field_k[var4];
-            var6 = tj.field_f[param0];
+            var6 = ShapeRasterState.field_f[param0];
             var7 = this.field_l * var5 >> 12;
             var8 = this.field_o * var6 >> 12;
             var9 = var5 % (4096 / this.field_l) * this.field_l;

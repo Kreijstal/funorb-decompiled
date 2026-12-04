@@ -17,7 +17,7 @@ abstract class ArchiveNetworkClient {
     byte field_m;
     NetworkArchiveRequest field_h;
 
-    final static String a(String param0, byte param1) {
+    final static String reverseString(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         char[] var3 = null;

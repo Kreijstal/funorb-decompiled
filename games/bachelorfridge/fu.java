@@ -85,9 +85,9 @@ final class fu extends AnimationNode {
           qs.field_l = new Sprite[14][50];
           wo.field_k = new Sprite[14][50];
           dupTemp$0 = FridgeCreature.loadCreaturePartSprites(param0, 4, "left_eye");
-          pha.field_f = dupTemp$0;
+          WeightedObjectCache.field_f = dupTemp$0;
           qs.field_l[1] = dupTemp$0;
-          wo.field_k[1] = SocketArchiveNetworkClient.a(pha.field_f, false);
+          wo.field_k[1] = SocketArchiveNetworkClient.a(WeightedObjectCache.field_f, false);
           dupTemp$1 = FridgeCreature.loadCreaturePartSprites(param0, 4, "hat");
           ns.field_m = dupTemp$1;
           qs.field_l[0] = dupTemp$1;
@@ -172,12 +172,12 @@ final class fu extends AnimationNode {
           CreatureStatusVisual.field_g = FullHealEvent.loadFirstColorSpriteByName("bag_full", param0, "basic", (byte) 106);
           FoodCategoryAndSoundBarAssets.field_c = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, 94, "sound_bar_empty");
           ni.field_j = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, -42, "sound_bar_full");
-          qw.field_c = FullHealEvent.loadFirstColorSpriteByName("sound_button", param0, "basic", (byte) 123);
+          ClientCanvasLayoutState.field_c = FullHealEvent.loadFirstColorSpriteByName("sound_button", param0, "basic", (byte) 123);
           HslAdjustOperator.field_q = FullHealEvent.loadFirstColorSpriteByName("options_slime_a", param0, "basic", (byte) 57);
           pi.loadColorSpriteFramesByName(param0, -8845, "basic", "frank");
           sia.field_j = FullHealEvent.loadFirstColorSpriteByName("tutorial_arrow_black", param0, "basic", (byte) -96);
           WaveformOperator.field_p = FullHealEvent.loadFirstColorSpriteByName("tutorial_arrow_green", param0, "basic", (byte) 59);
-          qt.field_m = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, -80, "close_cross");
+          CloseButtonSpriteState.field_m = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, -80, "close_cross");
           mr.field_f = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, 109, "instructions_back_tile");
           BasicMoveDefinition.a(0, param0);
           param0 = null;

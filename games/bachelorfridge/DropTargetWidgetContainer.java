@@ -12,7 +12,7 @@ final class DropTargetWidgetContainer extends WidgetWrapper {
           CreatureHitFlashAnimation.field_l = param0 * RemoveDefeatedCreatureEffect.a(0) / 1000;
           PizzaArenaTheme.preloadJagexLogoAudio(param2, 64);
           FullscreenFocusCanvas.a(param2, 112);
-          sha.a(param2, param3);
+          MembershipBenefitsArchiveState.a(param2, param3);
           MonochromeRowCache.c(-95);
           uw.e(65536);
           WhirlpoolDigest.field_d = 0 - CreatureHitFlashAnimation.field_l;

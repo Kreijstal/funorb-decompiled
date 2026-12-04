@@ -156,7 +156,7 @@ final class gb extends IntrusiveNode {
               if (param5 > GreenCreatureParticleBurst.field_n) {
                 qn.a(param4, param1, param3, param2, 69, param5);
               } else {
-                AgeValidator.a(param4, -1, param5, param3, param1, param2);
+                AgeValidator.fillRasterRectangle(param4, -1, param5, param3, param1, param2);
               }
             }
           }

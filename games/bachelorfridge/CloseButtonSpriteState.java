@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qt extends pu {
+final class CloseButtonSpriteState extends pu {
     static ViewportSizingController field_l;
     static Sprite field_m;
     private static String field_z;

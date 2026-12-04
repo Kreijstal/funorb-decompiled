@@ -15,17 +15,17 @@ final class uc extends BacteriumAnimation {
     }
 
     final static void d(int param0) {
-        fj var1 = (fj) (CreatureEvent.field_m.removeLast((byte) -124));
+        SavedRasterState var1 = (SavedRasterState) (CreatureEvent.field_m.removeLast((byte) -124));
         if (var1 == null) {
-          var1 = new fj();
+          var1 = new SavedRasterState();
         }
         if (param0 >= 9) {
-          var1.a(SoftwareRasterizer.field_f, SoftwareRasterizer.field_c, SoftwareRasterizer.field_k, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h, SoftwareRasterizer.field_e, (byte) -92, SoftwareRasterizer.field_i);
+          var1.captureRasterState(SoftwareRasterizer.field_f, SoftwareRasterizer.field_c, SoftwareRasterizer.field_k, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h, SoftwareRasterizer.field_e, (byte) -92, SoftwareRasterizer.field_i);
           TextureSampleOperator.field_o.addLast(var1, true);
           return;
         }
         uc.releaseStatics((byte) -24);
-        var1.a(SoftwareRasterizer.field_f, SoftwareRasterizer.field_c, SoftwareRasterizer.field_k, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h, SoftwareRasterizer.field_e, (byte) -92, SoftwareRasterizer.field_i);
+        var1.captureRasterState(SoftwareRasterizer.field_f, SoftwareRasterizer.field_c, SoftwareRasterizer.field_k, SoftwareRasterizer.field_j, SoftwareRasterizer.field_h, SoftwareRasterizer.field_e, (byte) -92, SoftwareRasterizer.field_i);
         TextureSampleOperator.field_o.addLast(var1, true);
     }
 

@@ -266,7 +266,7 @@ final class pt implements WidgetRenderer {
         }
     }
 
-    final static void a(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6, byte param7, int param8) {
+    final static void drawBeveledRectangleOutline(int param0, int param1, int param2, boolean param3, int param4, int param5, int param6, byte param7, int param8) {
         int stackIn_17_0 = 0;
         int stackIn_27_0 = 0;
         RuntimeException decompiledCaughtException = null;

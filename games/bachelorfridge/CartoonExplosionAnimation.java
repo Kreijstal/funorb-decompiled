@@ -74,7 +74,7 @@ final class CartoonExplosionAnimation extends TileEffect {
           var17 = var10 * (3 + (var6_int << 1));
           var18 = ((var7 << 1) - 3) * var11;
           var19 = var16 * (1 + var6_int);
-          TargetedAttackEvent.a(param4, -param3 + param5, tj.field_b[param0], 7, param3 + param5);
+          TargetedAttackEvent.fillRasterSpan(param4, -param3 + param5, ShapeRasterState.field_b[param0], 7, param3 + param5);
           var20 = var15 * (-1 + var7);
           while (var7 > 0) {
             if (var13 < 0) {
@@ -102,8 +102,8 @@ final class CartoonExplosionAnimation extends TileEffect {
             var22 = param0 + var7;
             var23 = var6_int + param5;
             var24 = param5 - var6_int;
-            TargetedAttackEvent.a(param4, var24, tj.field_b[var21], 7, var23);
-            TargetedAttackEvent.a(param4, var24, tj.field_b[var22], param2 ^ 7, var23);
+            TargetedAttackEvent.fillRasterSpan(param4, var24, ShapeRasterState.field_b[var21], 7, var23);
+            TargetedAttackEvent.fillRasterSpan(param4, var24, ShapeRasterState.field_b[var22], param2 ^ 7, var23);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

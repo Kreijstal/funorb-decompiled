@@ -83,22 +83,22 @@ final class sr {
             var7 = (2 + ho.field_g.field_sb) / 2;
             VerticalScrollbar.field_yb.setBounds(40, 31407, var7 - 2, 0, ho.field_g.field_p - 40);
             PlaceCreatureEffect.field_j.setBounds(40, 31407, -var7 + ho.field_g.field_sb, var7, ho.field_g.field_p - 40);
-            if (1 == qha.field_c.length &&
-              qha.field_c[0] == 2) {
+            if (1 == ArchiveLoadingProgress.field_c.length &&
+              ArchiveLoadingProgress.field_c[0] == 2) {
               var8 = 0;
             } else {
               var8 = 0;
               var9_int = 0;
               var10 = 0;
               while (true) {
-                if (var10 < qha.field_c.length) {
+                if (var10 < ArchiveLoadingProgress.field_c.length) {
                   stackIn_16_0 = ((LevitateEvent.field_r[var10 / 8] & 1 << (7 & var10)) == 0) ? 0 : 1;
                   var11_int = stackIn_16_0;
                   if (var11_int != 0) {
                     var9_int++;
                   }
                   if (var11_int != 0 &&
-                    qha.field_c[var10] != 2) {
+                    ArchiveLoadingProgress.field_c[var10] != 2) {
                     var8 = 1;
                   } else {
                     var10++;
@@ -133,7 +133,7 @@ final class sr {
               VerticalScrollbar.field_yb.field_Z = FullscreenNoticeType.field_a;
               ShieldSpecial.field_q = true;
               jj.field_wb.field_u = true;
-              if (null != pha.field_h) {
+              if (null != WeightedObjectCache.field_h) {
                 uu.field_yb = false;
                 ShieldSpecial.field_q = false;
                 if (RestoreBaseTileFlags.field_o == null) {
@@ -214,7 +214,7 @@ final class sr {
           stackIn_78_1 = 19842;
           stackIn_79_2 = (param3) && (!param1) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_78_0).updateComponentTreeInput(stackIn_78_1, stackIn_79_2);
-          stackIn_83_0 = qw.field_b;
+          stackIn_83_0 = ClientCanvasLayoutState.field_b;
           stackIn_83_1 = 19842;
           stackIn_84_2 = (param3) && (!param1) && (ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_83_0).updateComponentTreeInput(stackIn_83_1, stackIn_84_2);
@@ -271,7 +271,7 @@ final class sr {
 
     final static void a(int param0) {
         WaveformOperator.field_m = null;
-        tb.field_b = null;
+        StartupTextFontState.field_b = null;
         if (param0 != 48) {
           sr.resetStaticState((byte) 41);
         }

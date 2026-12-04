@@ -54,7 +54,7 @@ final class AirstrikeSpecial extends SpecialOrder {
           FullscreenFocusCanvas.field_d = new UiComponent(0L, qs.field_m);
           FullscreenFocusCanvas.field_d.field_N = 1;
           TileSpriteRevealEffect.field_k = new UiComponent(0L, iia.field_m, DelayedGamePacket.field_j);
-          vl.field_d = new UiComponent(0L, GameConnectionBootstrap.field_a, te.field_f);
+          vl.field_d = new UiComponent(0L, GameConnectionBootstrap.field_a, BomberTileDropAnimation.field_f);
           if (param0 != -12238) {
             field_s = (int[]) null;
           }

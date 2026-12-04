@@ -218,7 +218,7 @@ final class wp extends RestoreOriginalTileChange {
           boolean decompiledFrameRemainder0 = true;
           var5 = param0 ? 1 : 0;
           if (param3) {
-            decompiledFrameRemainder1 = !(2 > qha.field_c.length);
+            decompiledFrameRemainder1 = !(2 > ArchiveLoadingProgress.field_c.length);
             if (decompiledFrameRemainder1) {
               if (param3) {
                 stackIn_22_0 = (TileParticleBurst.field_k != -1) ? 1 : 0;
@@ -260,7 +260,7 @@ final class wp extends RestoreOriginalTileChange {
                 MusicPatchPcmStream.field_m = BacteriumVerticalSlideAnimation.field_p;
               }
             }
-            decompiledFrameRemainder1 = !(2 > qha.field_c.length);
+            decompiledFrameRemainder1 = !(2 > ArchiveLoadingProgress.field_c.length);
             if (decompiledFrameRemainder1) {
               if (param3) {
                 stackIn_55_0 = (TileParticleBurst.field_k != -1) ? 1 : 0;
@@ -283,7 +283,7 @@ final class wp extends RestoreOriginalTileChange {
           }
           if (decompiledFrameRemainder1) {
             stackIn_63_0 = (!param3) ? 0 : -1;
-            for (var7 = stackIn_63_0; qha.field_c.length > var7; var7++) {
+            for (var7 = stackIn_63_0; ArchiveLoadingProgress.field_c.length > var7; var7++) {
               if (var6 != 0) {
                 stackIn_71_0 = (TileParticleBurst.field_k != var7) ? 1 : 0;
               } else {
@@ -293,7 +293,7 @@ final class wp extends RestoreOriginalTileChange {
               if (var4_int != 0 &&
                 gd.field_n[1][1 + var7].field_R != 0) {
                 if (!param3) {
-                  var9 = qha.field_c[var7];
+                  var9 = ArchiveLoadingProgress.field_c[var7];
                   if (param1.field_Pb != var9) {
                     var5 = 1;
                     param1.field_Pb = var9;
@@ -313,7 +313,7 @@ final class wp extends RestoreOriginalTileChange {
               if (param3) {
                 if (var7 == -1) {
                   gd.field_n[1][var7 + 1].field_t = true;
-                  for (var9 = 0; qha.field_c.length > var9; var9++) {
+                  for (var9 = 0; ArchiveLoadingProgress.field_c.length > var9; var9++) {
                     dupTemp$0 = gd.field_n[1][var7 + 1];
                     stackIn_94_0 = dupTemp$0;
                     stackIn_94_1 = dupTemp$0.field_t;
@@ -328,7 +328,7 @@ final class wp extends RestoreOriginalTileChange {
                   stackIn_97_0.field_t = stackIn_100_1;
                 }
               } else {
-                var9 = qha.field_c[var7];
+                var9 = ArchiveLoadingProgress.field_c[var7];
                 stackIn_87_0 = gd.field_n[1][var7 + 1];
                 stackIn_88_1 = (var9 == param1.field_Pb);
                 stackIn_87_0.field_t = stackIn_88_1;
@@ -491,7 +491,7 @@ final class wp extends RestoreOriginalTileChange {
               ShieldSpecial.field_q = true;
               if (var16Lifetime1 == 0 &&
                 var9 >= 0 &&
-                pha.field_h != null && (!param3 ||
+                WeightedObjectCache.field_h != null && (!param3 ||
                 !ChargeAttackEvent.field_y)) {
                 if (null == RestoreBaseTileFlags.field_o) {
                   ala.field_b = new boolean[ld.field_q];

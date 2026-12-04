@@ -50,7 +50,7 @@ final class TextureRectangle extends TextureShape {
           var5 = this.field_i * param2 >> 12;
           var6 = param1 * this.field_k >> 12;
           var7 = param1 * this.field_l >> 12;
-          jka.a(var5, var4, this.field_e, this.field_a, var7, (byte) 88, var6, this.field_f);
+          EllipseOutlineRasterizer.drawEllipseOutline(var5, var4, this.field_e, this.field_a, var7, (byte) 88, var6, this.field_f);
           return;
         }
     }
@@ -62,7 +62,7 @@ final class TextureRectangle extends TextureShape {
         int var6 = this.field_k * param2 >> 12;
         if (param1 == -25222) {
           var7 = this.field_l * param2 >> 12;
-          HslAdjustOperator.a(var5, 1, this.field_e, var6, var7, var4, this.field_f);
+          HslAdjustOperator.drawRectangleBorder(var5, 1, this.field_e, var6, var7, var4, this.field_f);
           return;
         }
     }

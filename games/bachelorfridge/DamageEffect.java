@@ -263,7 +263,7 @@ final class DamageEffect extends EventEffect {
                 BrickPatternOperator.field_m.position = 0;
               } else {
                 ColorRowCache.field_a = CartoonExplosionSprites.field_b;
-                ri.field_a = var9Lifetime1;
+                IncomingGamePacketState.field_a = var9Lifetime1;
                 CartoonExplosionAnimation.field_f = -1;
               }
             }
@@ -287,7 +287,7 @@ final class DamageEffect extends EventEffect {
           }
           if (CartoonExplosionSprites.field_b == ColorRowCache.field_a &&
             StickyEvent.d((byte) -67)) {
-            if (ri.field_a != 255) {
+            if (IncomingGamePacketState.field_a != 255) {
               CreatureSpriteParticleEmitter.field_m = BrickPatternOperator.field_m.readString(125);
             } else {
               var9_ref_String = BrickPatternOperator.field_m.readNullableString((byte) 56);
@@ -297,7 +297,7 @@ final class DamageEffect extends EventEffect {
             }
             vc.a((byte) -121);
             DiskCacheRequest.field_x = false;
-            stackIn_55_0 = ri.field_a;
+            stackIn_55_0 = IncomingGamePacketState.field_a;
             return stackIn_55_0;
           }
           if (GameSocketState.field_b == null) {
@@ -510,7 +510,7 @@ final class DamageEffect extends EventEffect {
         int var2 = -(FishRainSpecial.field_t * FishRainSpecial.field_t) + var1;
         int var3 = BattleSessionController.field_f + (QuickChatPhraseDefinition.field_p - BattleSessionController.field_f) * var2 / var1;
         SoundCache.field_a.setBounds(120, 31407, 640, ChargeAttackEvent.field_t, var3);
-        ActorAnimation.a(5, AxisScrollbar.field_Bb, 91, -24 + QuickChatPhraseDefinition.field_p, lm.field_d, 0, 640);
+        ActorAnimation.a(5, AxisScrollbar.field_Bb, 91, -24 + QuickChatPhraseDefinition.field_p, LobbyTabPanel.field_d, 0, 640);
     }
 
     private final AnimationNode a(int param0, byte param1, CreatureActor param2, int param3, BattleScreen param4) {

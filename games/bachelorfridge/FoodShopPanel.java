@@ -166,7 +166,7 @@ final class FoodShopPanel {
             GameMenuScreen.field_d.draw(param0 - this.field_b + 656, GameMenuScreen.field_d.field_e * var3 + 118);
             var3++;
           } while (var11 == 0);
-          stackIn_53_0 = qt.field_m;
+          stackIn_53_0 = CloseButtonSpriteState.field_m;
           stackIn_53_1 = -this.field_b + (875 + param0);
           stackIn_53_2 = 10;
           if (!this.field_k.field_T) {
@@ -523,7 +523,7 @@ final class FoodShopPanel {
           } else {
             oaa.field_a.draw(594, 403);
           }
-          stackIn_14_0 = qt.field_m;
+          stackIn_14_0 = CloseButtonSpriteState.field_m;
           stackIn_14_1 = 590;
           stackIn_14_2 = 132;
           if (this.field_k.field_T) {

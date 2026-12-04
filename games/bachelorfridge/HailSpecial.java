@@ -3,7 +3,7 @@
  */
 final class HailSpecial extends SpecialOrder {
     static String field_q;
-    static qha field_t;
+    static ArchiveLoadingProgress field_t;
     static int field_s;
     static String field_p;
     static String[] field_r;

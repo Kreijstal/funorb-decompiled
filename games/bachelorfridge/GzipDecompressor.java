@@ -418,7 +418,7 @@ final class GzipDecompressor {
             return stackIn_31_0;
           }
           if (param1 == 12) {
-            stackIn_34_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, rr.field_x);
+            stackIn_34_0 = lga.substituteIndexedPlaceholders(true, new String[]{param0}, AirstrikeProjectileAnimation.field_x);
             return stackIn_34_0;
           }
           if (13 != param1) {

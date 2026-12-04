@@ -550,7 +550,7 @@ final class FridgeInterface {
             this.field_s == null) {
             this.field_d.field_c.tickFridgeSimulation((byte) 46);
           }
-          if (this.field_e != pha.field_g &&
+          if (this.field_e != WeightedObjectCache.field_g &&
             ResourceArchive.field_b % this.field_e == 0) {
             this.copyFridgeIdToSaveState(-91);
           }
@@ -619,7 +619,7 @@ final class FridgeInterface {
           if (!this.field_p) {
             if (sn.field_m.field_T &&
               this.field_d.field_c.field_k.field_a != 0) {
-              rfa.field_a.draw(param1 + 418, 31);
+              MagnifierHoverSpriteState.field_a.draw(param1 + 418, 31);
             } else {
               VoronoiNoiseOperator.field_r.draw(param1 + 418, 41);
             }

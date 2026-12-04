@@ -24,31 +24,31 @@ final class HslAdjustOperator extends TextureOperator {
         this.field_x = 0;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void drawRectangleBorder(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var8;
         var8 = BachelorFridge.field_y;
         if (param1 != 1) {
-          HslAdjustOperator.a(19, -118, 72, -6, 50, -27, -99);
+          HslAdjustOperator.drawRectangleBorder(19, -118, 72, -6, 50, -27, -99);
         }
         if (DualLinkNode.field_l <= param5 &&
           SnowAnimation.field_x >= param0 &&
           SpriteTileOperator.field_q <= param3 &&
           param4 <= GreenCreatureParticleBurst.field_n) {
           if (param2 != 1) {
-            InsanoSauceAnimation.a(param4, param6, param5, param0, param2, 64, param3);
+            InsanoSauceAnimation.drawThickRectangleBorder(param4, param6, param5, param0, param2, 64, param3);
           } else {
-            SpiltMilkEvent.a(param6, param1 + 28849, param4, param5, param0, param3);
+            SpiltMilkEvent.drawSinglePixelRectangleBorder(param6, param1 + 28849, param4, param5, param0, param3);
           }
         } else {
           if (1 == param2) {
-            nha.a(param6, param4, param3, true, param5, param0);
+            nha.drawClippedSinglePixelRectangleBorder(param6, param4, param3, true, param5, param0);
           } else {
-            faa.a(param6, param0, param5, 14040, param4, param3, param2);
+            ClippedThickRectangleRasterizer.drawClippedThickRectangleBorder(param6, param0, param5, 14040, param4, param3, param2);
           }
         }
     }
 
-    private final void a(int param0, int param1, byte param2, int param3) {
+    private final void convertRgbToHsl(int param0, int param1, byte param2, int param3) {
         int stackIn_3_0 = 0;
         int stackIn_8_0 = 0;
         int stackIn_11_0 = 0;
@@ -178,7 +178,7 @@ final class HslAdjustOperator extends TextureOperator {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3) {
+    private final void convertHslToRgb(int param0, int param1, int param2, int param3) {
         int stackIn_3_0 = 0;
         int var5;
         int var6;
@@ -295,7 +295,7 @@ final class HslAdjustOperator extends TextureOperator {
           var9 = var20[1];
           var10 = var20[2];
           for (var11 = 0; var11 < AccountRequestField.field_d; var11++) {
-            this.a(var29[var11], var30[var11], (byte) 127, var31[var11]);
+            this.convertRgbToHsl(var29[var11], var30[var11], (byte) 127, var31[var11]);
             this.field_v = this.field_v + this.field_w;
             this.field_o = this.field_o + this.field_x;
             this.field_s = this.field_s + this.field_l;
@@ -317,7 +317,7 @@ final class HslAdjustOperator extends TextureOperator {
             if (this.field_s > 4096) {
               this.field_s = 4096;
             }
-            this.a(-6, this.field_s, this.field_o, this.field_v);
+            this.convertHslToRgb(-6, this.field_s, this.field_o, this.field_v);
             var8[var11] = this.field_p;
             var9[var11] = this.field_r;
             var10[var11] = this.field_t;

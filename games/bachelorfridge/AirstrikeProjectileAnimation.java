@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class rr extends AnimationNode {
+final class AirstrikeProjectileAnimation extends AnimationNode {
     private int field_s;
     private AirstrikeAnimation field_o;
     private int field_u;
@@ -115,7 +115,7 @@ final class rr extends AnimationNode {
           if (param0 >= 120) {
             return;
           }
-          rr.releaseStatics(63);
+          AirstrikeProjectileAnimation.releaseStatics(63);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -195,7 +195,7 @@ final class rr extends AnimationNode {
         }
     }
 
-    rr(BattleScreen param0, AirstrikeAnimation param1, int param2, int param3, boolean param4) {
+    AirstrikeProjectileAnimation(BattleScreen param0, AirstrikeAnimation param1, int param2, int param3, boolean param4) {
         boolean stackIn_4_1 = false;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;

@@ -69,13 +69,13 @@ final class PlayerContextMenu {
             this.field_a.a(BirthDateChatEnableForm.field_D, true, 13);
           }
           if (param1.field_p == 1) {
-            if (ri.field_c == 0) {
+            if (IncomingGamePacketState.field_c == 0) {
               this.field_a.a(ffa.field_i, true, 12);
             }
             this.field_a.a(GasCloudAnimation.field_B, true, 13);
           }
           if (param1.field_p == 2) {
-            if (0 == fj.field_g) {
+            if (0 == SavedRasterState.field_g) {
               this.field_a.a(FoodBasketItemList.field_c, true, 12);
             }
             this.field_a.a(ho.field_f, true, 13);
@@ -244,7 +244,7 @@ final class PlayerContextMenu {
             var6 = DisableAnimation.a((byte) 5, this.field_j) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
-              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, faa.field_a), true, 4);
+              this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, ClippedThickRectangleRasterizer.field_a), true, 4);
               this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, TargetedAttackEvent.field_v), true, 6);
               if (param0 != null &&
                 2 != param2 &&
@@ -254,7 +254,7 @@ final class PlayerContextMenu {
               }
             }
             if (var5 != null) {
-              if (!sha.isActivePrivateChatRecipient((byte) -24, this.field_j) &&
+              if (!MembershipBenefitsArchiveState.isActivePrivateChatRecipient((byte) -24, this.field_j) &&
                 !AlphaWidgetContainer.field_I) {
                 if (!sea.field_j) {
                   this.field_a.a(lga.substituteIndexedPlaceholders(true, new String[]{var7}, DirectionalCreatureParticleBurst.field_m), true, 8);
@@ -378,7 +378,7 @@ final class PlayerContextMenu {
           var4.writeCipheredByte(85, (byte) 117);
           StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
           var5 = StandardContentDialog.field_fb.position;
-          rha.a(param1.field_g, var4, (byte) -116);
+          IndentedTextBuilder.a(param1.field_g, var4, (byte) -116);
           var4.writeByte(param0, 0);
           var4.writeByte(param3, param2 ^ param2);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var5);

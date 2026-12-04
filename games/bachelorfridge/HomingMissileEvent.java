@@ -139,14 +139,14 @@ final class HomingMissileEvent extends SpecialEvent {
           HomingMissileEvent.d((byte) 22);
           if (param1 != 0) {
             if (1 == param1 &&
-              ri.field_c != param3) {
-              ri.field_c = param3;
+              IncomingGamePacketState.field_c != param3) {
+              IncomingGamePacketState.field_c = param3;
               BoardTile.field_e = true;
               LobbyInterfaceBootstrap.a(4, param2);
               if (param1 == 2) {
-                if (param3 != fj.field_g) {
+                if (param3 != SavedRasterState.field_g) {
                   BoardTile.field_e = true;
-                  fj.field_g = param3;
+                  SavedRasterState.field_g = param3;
                   LobbyInterfaceBootstrap.a(4, param2);
                 }
                 return;
@@ -156,11 +156,11 @@ final class HomingMissileEvent extends SpecialEvent {
             if (param1 != 2) {
               return;
             }
-            if (param3 == fj.field_g) {
+            if (param3 == SavedRasterState.field_g) {
               return;
             }
             BoardTile.field_e = true;
-            fj.field_g = param3;
+            SavedRasterState.field_g = param3;
             LobbyInterfaceBootstrap.a(4, param2);
             return;
           }
@@ -173,35 +173,35 @@ final class HomingMissileEvent extends SpecialEvent {
             if (param1 != 2) {
               return;
             }
-            if (param3 != fj.field_g) {
+            if (param3 != SavedRasterState.field_g) {
               BoardTile.field_e = true;
-              fj.field_g = param3;
+              SavedRasterState.field_g = param3;
               LobbyInterfaceBootstrap.a(4, param2);
               return;
             }
             return;
           }
-          if (ri.field_c != param3) {
-            ri.field_c = param3;
+          if (IncomingGamePacketState.field_c != param3) {
+            IncomingGamePacketState.field_c = param3;
             BoardTile.field_e = true;
             LobbyInterfaceBootstrap.a(4, param2);
             if (param1 != 2) {
               return;
             }
-            if (param3 == fj.field_g) {
+            if (param3 == SavedRasterState.field_g) {
               return;
             }
             BoardTile.field_e = true;
-            fj.field_g = param3;
+            SavedRasterState.field_g = param3;
             LobbyInterfaceBootstrap.a(4, param2);
             return;
           }
           if (param1 != 2) {
             return;
           }
-          if (param3 != fj.field_g) {
+          if (param3 != SavedRasterState.field_g) {
             BoardTile.field_e = true;
-            fj.field_g = param3;
+            SavedRasterState.field_g = param3;
             LobbyInterfaceBootstrap.a(4, param2);
             return;
           }
@@ -213,35 +213,35 @@ final class HomingMissileEvent extends SpecialEvent {
               if (param1 != 2) {
                 return;
               }
-              if (param3 != fj.field_g) {
+              if (param3 != SavedRasterState.field_g) {
                 BoardTile.field_e = true;
-                fj.field_g = param3;
+                SavedRasterState.field_g = param3;
                 LobbyInterfaceBootstrap.a(4, param2);
                 return;
               }
               return;
             }
-            if (ri.field_c == param3) {
+            if (IncomingGamePacketState.field_c == param3) {
               if (param1 != 2) {
                 return;
               }
-              if (param3 != fj.field_g) {
+              if (param3 != SavedRasterState.field_g) {
                 BoardTile.field_e = true;
-                fj.field_g = param3;
+                SavedRasterState.field_g = param3;
                 LobbyInterfaceBootstrap.a(4, param2);
                 return;
               }
               return;
             }
-            ri.field_c = param3;
+            IncomingGamePacketState.field_c = param3;
             BoardTile.field_e = true;
             LobbyInterfaceBootstrap.a(4, param2);
             if (param1 != 2) {
               return;
             }
-            if (param3 != fj.field_g) {
+            if (param3 != SavedRasterState.field_g) {
               BoardTile.field_e = true;
-              fj.field_g = param3;
+              SavedRasterState.field_g = param3;
               LobbyInterfaceBootstrap.a(4, param2);
               return;
             }
@@ -252,16 +252,16 @@ final class HomingMissileEvent extends SpecialEvent {
           LobbyInterfaceBootstrap.a(4, param2);
         }
         if (1 == param1 &&
-          ri.field_c != param3) {
-          ri.field_c = param3;
+          IncomingGamePacketState.field_c != param3) {
+          IncomingGamePacketState.field_c = param3;
           BoardTile.field_e = true;
           LobbyInterfaceBootstrap.a(4, param2);
           if (param1 != 2) {
             return;
           }
-          if (param3 != fj.field_g) {
+          if (param3 != SavedRasterState.field_g) {
             BoardTile.field_e = true;
-            fj.field_g = param3;
+            SavedRasterState.field_g = param3;
             LobbyInterfaceBootstrap.a(4, param2);
             return;
           }
@@ -270,9 +270,9 @@ final class HomingMissileEvent extends SpecialEvent {
         if (param1 != 2) {
           return;
         }
-        if (param3 != fj.field_g) {
+        if (param3 != SavedRasterState.field_g) {
           BoardTile.field_e = true;
-          fj.field_g = param3;
+          SavedRasterState.field_g = param3;
           LobbyInterfaceBootstrap.a(4, param2);
           return;
         }

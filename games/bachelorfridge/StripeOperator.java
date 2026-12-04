@@ -93,7 +93,7 @@ final class StripeOperator extends TextureOperator {
         var12 = var13;
         var3 = var12;
         if (this.field_j.field_m) {
-          var4 = tj.field_f[param0];
+          var4 = ShapeRasterState.field_f[param0];
           if (0 == this.field_m) {
             var5 = 0;
             var6 = 0;

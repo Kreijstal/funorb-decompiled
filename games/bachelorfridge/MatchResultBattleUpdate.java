@@ -179,7 +179,7 @@ final class MatchResultBattleUpdate extends BattleUpdate {
           if (param2 != 22997) {
             MatchResultBattleUpdate.releaseStatics((byte) -13);
           }
-          qg.a(param0.field_v, param4, param0, param1, 0, 0, 0, 0, SoftwareRasterizer.field_e, 0, param3, param7, param6, 0, 0, param5, param8);
+          FoodBasketWidgetState.a(param0.field_v, param4, param0, param1, 0, 0, 0, 0, SoftwareRasterizer.field_e, 0, param3, param7, param6, 0, 0, param5, param8);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "vg.P(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }

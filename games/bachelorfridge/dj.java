@@ -18,14 +18,14 @@ final class dj {
     }
 
     final static void a(int param0, boolean param1) {
-        BitPacketBuffer.field_n = !param1 ? new lm(WidgetWrapper.field_B, ByteStorage.field_f) : new lm(ArenaBasicsTutorialLesson.field_l, sr.field_b);
+        BitPacketBuffer.field_n = !param1 ? new LobbyTabPanel(WidgetWrapper.field_B, ByteStorage.field_f) : new LobbyTabPanel(ArenaBasicsTutorialLesson.field_l, sr.field_b);
         DisableMoveSlotEffect.field_i = new UiComponent(0L, (UiComponent) null);
         DisableMoveSlotEffect.field_i.addChildComponent(-1, BitPacketBuffer.field_n.field_a);
         DisableMoveSlotEffect.field_i.addChildComponent(param0 - 1, jj.field_wb);
-        qw.field_b = new UiComponent(0L, BoundedRandomAccessFile.field_d);
+        ClientCanvasLayoutState.field_b = new UiComponent(0L, BoundedRandomAccessFile.field_d);
         ArchiveIndex.field_q = new UiComponent((long)param0, (UiComponent) null);
-        qw.field_b.addChildComponent(-1, FridgeInterface.field_f);
-        qw.field_b.addChildComponent(param0 - 1, ArchiveIndex.field_q);
+        ClientCanvasLayoutState.field_b.addChildComponent(-1, FridgeInterface.field_f);
+        ClientCanvasLayoutState.field_b.addChildComponent(param0 - 1, ArchiveIndex.field_q);
         ArchiveIndex.field_q.addChildComponent(-1, tv.field_o);
         ArchiveIndex.field_q.addChildComponent(-1, FloatingNotice.field_h);
         BacteriumAnimation.a(param1, true);

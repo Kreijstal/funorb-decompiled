@@ -106,7 +106,7 @@ final class ImageProducerRasterBuffer extends RasterBuffer implements java.awt.i
           }
           if (var3_int == 0) {
             FoodBasketItemList.field_d.addLast(new kha(param1, param2), true);
-            qg.field_b.addChildComponent(-1, new FoodBasketIconWidget(param1, HighlightedFoodIcons.field_a[param1], (kha) (FoodBasketItemList.field_d.beginBackward(6))));
+            FoodBasketWidgetState.field_b.addChildComponent(-1, new FoodBasketIconWidget(param1, HighlightedFoodIcons.field_a[param1], (kha) (FoodBasketItemList.field_d.beginBackward(6))));
           }
           MeshObject.a(-110);
           gu.field_d = gu.field_d + 1;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qw {
+final class ClientCanvasLayoutState {
     static UiComponent field_b;
     static int field_d;
     static Sprite field_c;

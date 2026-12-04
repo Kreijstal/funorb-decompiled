@@ -96,7 +96,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
           this.b(false);
         }
         if (this.field_j.field_m) {
-          var4 = tj.field_f[param0] * this.field_q + 2048;
+          var4 = ShapeRasterState.field_f[param0] * this.field_q + 2048;
           var5 = var4 >> 12;
           var6 = var5 + 1;
           for (var14 = 0; AccountRequestField.field_d > var14; var14++) {
@@ -301,7 +301,7 @@ final class VoronoiNoiseOperator extends TextureOperator {
     }
 
     final void finishDecoding(byte param0) {
-        this.field_t = rba.a(this.field_o, -96);
+        this.field_t = rba.getNoisePermutationTable(this.field_o, -96);
         this.b(false);
         if (param0 != -68) {
           PacketBuffer var3 = (PacketBuffer) null;

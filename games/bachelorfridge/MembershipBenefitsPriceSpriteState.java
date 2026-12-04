@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class st {
+final class MembershipBenefitsPriceSpriteState {
     static int[] field_d;
     static InterfaceFrameSprites field_b;
     static String field_e;

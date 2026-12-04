@@ -39,7 +39,7 @@ final class db {
     }
 
     final static void restoreRasterState(int param0) {
-        fj var1 = (fj) (TextureSampleOperator.field_o.removeLast((byte) -124));
+        SavedRasterState var1 = (SavedRasterState) (TextureSampleOperator.field_o.removeLast((byte) -124));
         if (var1 == null) {
           throw new IllegalStateException();
         }
@@ -79,7 +79,7 @@ final class db {
         RuntimeException var3_ref = null;
         try {
           param0 = BoardChange.replaceCharacter((byte) 75, param0, '_', "");
-          var3 = ArchiveNetworkClient.a(param0, (byte) 106);
+          var3 = ArchiveNetworkClient.reverseString(param0, (byte) 106);
           if (param2) {
             var4 = (String) null;
             db.containsTextOrItsReverseIgnoringUnderscores((String) null, (String) null, false);

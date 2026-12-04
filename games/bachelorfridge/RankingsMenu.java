@@ -140,8 +140,8 @@ final class RankingsMenu extends IconButtonMenuScreen {
         int var7Lifetime4;
         var10 = BachelorFridge.field_y;
         var2 = 0;
-        var3 = ri.field_b.field_k[ClearCreatureStatusEffect.field_i];
-        var4 = ri.field_b.field_g[ClearCreatureStatusEffect.field_i];
+        var3 = IncomingGamePacketState.field_b.field_k[ClearCreatureStatusEffect.field_i];
+        var4 = IncomingGamePacketState.field_b.field_g[ClearCreatureStatusEffect.field_i];
         var5 = this.field_k.field_u + 108;
         this.drawRankingColumnHeader(0, BuffVendorAnimation.field_z, param0 ^ 9);
         var6 = 0;
@@ -166,9 +166,9 @@ final class RankingsMenu extends IconButtonMenuScreen {
             var5 += 23;
           }
           if (var6 == 0) {
-            if (ri.field_b.field_f == 0 &&
-              ri.field_b.field_h == 0 &&
-              ri.field_b.field_l == 0) {
+            if (IncomingGamePacketState.field_b.field_f == 0 &&
+              IncomingGamePacketState.field_b.field_h == 0 &&
+              IncomingGamePacketState.field_b.field_l == 0) {
               if (var2 == 0) {
                 stackIn_52_0 = gea.field_g;
               } else {
@@ -177,7 +177,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
               return stackIn_52_0;
             }
             var7Lifetime4 = 3518976;
-            this.drawRankingRow(CreatureViewerTutorialLesson.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime4, -1);
+            this.drawRankingRow(CreatureViewerTutorialLesson.field_l, var5, IncomingGamePacketState.field_b.field_l, 22442, IncomingGamePacketState.field_b.field_j, IncomingGamePacketState.field_b.field_f, IncomingGamePacketState.field_b.field_h, var7Lifetime4, -1);
             var2 = 1;
           }
           if (var2 == 0) {
@@ -214,9 +214,9 @@ final class RankingsMenu extends IconButtonMenuScreen {
           }
           return stackIn_17_0;
         }
-        if (ri.field_b.field_f != 0) {
+        if (IncomingGamePacketState.field_b.field_f != 0) {
           var7Lifetime2 = 3518976;
-          this.drawRankingRow(CreatureViewerTutorialLesson.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime2, -1);
+          this.drawRankingRow(CreatureViewerTutorialLesson.field_l, var5, IncomingGamePacketState.field_b.field_l, 22442, IncomingGamePacketState.field_b.field_j, IncomingGamePacketState.field_b.field_f, IncomingGamePacketState.field_b.field_h, var7Lifetime2, -1);
           var2 = 1;
           if (var2 == 0) {
             stackIn_23_0 = gea.field_g;
@@ -225,10 +225,10 @@ final class RankingsMenu extends IconButtonMenuScreen {
           }
           return stackIn_23_0;
         }
-        if (ri.field_b.field_h != 0 ||
-          ri.field_b.field_l != 0) {
+        if (IncomingGamePacketState.field_b.field_h != 0 ||
+          IncomingGamePacketState.field_b.field_l != 0) {
           var7Lifetime3 = 3518976;
-          this.drawRankingRow(CreatureViewerTutorialLesson.field_l, var5, ri.field_b.field_l, 22442, ri.field_b.field_j, ri.field_b.field_f, ri.field_b.field_h, var7Lifetime3, -1);
+          this.drawRankingRow(CreatureViewerTutorialLesson.field_l, var5, IncomingGamePacketState.field_b.field_l, 22442, IncomingGamePacketState.field_b.field_j, IncomingGamePacketState.field_b.field_f, IncomingGamePacketState.field_b.field_h, var7Lifetime3, -1);
           var2 = 1;
         }
         if (var2 == 0) {
@@ -252,18 +252,18 @@ final class RankingsMenu extends IconButtonMenuScreen {
         int var3Lifetime3;
         int var3Lifetime4;
         int var3Lifetime5;
-        if (ri.field_b == null) {
-          ri.field_b = au.a(7, 16757, 0, 10);
+        if (IncomingGamePacketState.field_b == null) {
+          IncomingGamePacketState.field_b = au.a(7, 16757, 0, 10);
         }
         if (param0 != 1) {
           this.field_k = (BitmapFont) null;
-          if (!ri.field_b.field_p) {
+          if (!IncomingGamePacketState.field_b.field_p) {
             var5 = QuickChatMenuRoot.field_b;
             var3 = 95 + this.field_k.field_u + 253;
             this.field_k.drawCentred(var5, 320, var3, 3518976, -1);
             return;
           }
-          if (null != ri.field_b.field_k) {
+          if (null != IncomingGamePacketState.field_b.field_k) {
             var6 = this.drawRankingsTable((byte) 9);
             var3Lifetime4 = 95 + this.field_k.field_u + 253;
             this.field_k.drawCentred(var6, 320, var3Lifetime4, 3518976, -1);
@@ -274,13 +274,13 @@ final class RankingsMenu extends IconButtonMenuScreen {
           this.field_k.drawCentred(var7, 320, var3Lifetime5, 3518976, -1);
           return;
         }
-        if (!ri.field_b.field_p) {
+        if (!IncomingGamePacketState.field_b.field_p) {
           var8 = QuickChatMenuRoot.field_b;
           var3Lifetime1 = 95 + this.field_k.field_u + 253;
           this.field_k.drawCentred(var8, 320, var3Lifetime1, 3518976, -1);
           return;
         }
-        if (null != ri.field_b.field_k) {
+        if (null != IncomingGamePacketState.field_b.field_k) {
           var9 = this.drawRankingsTable((byte) 9);
           var3Lifetime2 = 95 + this.field_k.field_u + 253;
           this.field_k.drawCentred(var9, 320, var3Lifetime2, 3518976, -1);

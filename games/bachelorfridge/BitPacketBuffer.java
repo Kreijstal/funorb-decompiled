@@ -6,7 +6,7 @@ final class BitPacketBuffer extends PacketBuffer {
     private static long[] field_j;
     private IsaacRandom cipher;
     static String field_i;
-    static lm field_n;
+    static LobbyTabPanel field_n;
     static String field_k;
 
     BitPacketBuffer(int param0) {
@@ -70,7 +70,7 @@ final class BitPacketBuffer extends PacketBuffer {
     final void startBitAccess(int param0) {
         this.bitPosition = this.position * 8;
         if (param0 != 1) {
-          field_n = (lm) null;
+          field_n = (LobbyTabPanel) null;
         }
     }
 

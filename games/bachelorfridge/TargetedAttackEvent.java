@@ -266,7 +266,7 @@ final class TargetedAttackEvent extends AttackEvent {
         }
     }
 
-    final static void a(int param0, int param1, int[] param2, int param3, int param4) {
+    final static void fillRasterSpan(int param0, int param1, int[] param2, int param3, int param4) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_9_0 = null;

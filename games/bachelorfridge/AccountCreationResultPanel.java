@@ -74,7 +74,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               this.replaceContent(new TermsPanel(this), 33);
               return;
             }
-            var5.addListenerButton((WidgetListener) (this), tj.field_a, 19528);
+            var5.addListenerButton((WidgetListener) (this), ShapeRasterState.field_a, 19528);
           } else {
             if (!this.field_mb) {
               if (5 != param2.statusCode) {
@@ -84,7 +84,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 var5.addActionButton(7, ContentTransitionDialog.field_ab, 17);
               }
             } else {
-              var5.addListenerButton((WidgetListener) (this), tj.field_a, 19528);
+              var5.addListenerButton((WidgetListener) (this), ShapeRasterState.field_a, 19528);
             }
             if (param2.statusCode != 3) {
               if (param2.statusCode != 6) {

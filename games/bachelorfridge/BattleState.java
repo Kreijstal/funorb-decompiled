@@ -1981,7 +1981,7 @@ final class BattleState {
           }
           for (var4_int = 0; var4_int < 7; var4_int++) {
             var5 = this.rosters[param0].field_b[var4_int];
-            rha.a(var5, param1, (byte) -118);
+            IndentedTextBuilder.a(var5, param1, (byte) -118);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -3079,13 +3079,13 @@ final class BattleState {
         int var5_int;
         int var6;
         int var7;
-        rha var8;
+        IndentedTextBuilder var8;
         int var3Lifetime1;
         int var3Lifetime2;
         int var3Lifetime3;
         int var4Lifetime1;
         var6 = BachelorFridge.field_y;
-        var8 = new rha();
+        var8 = new IndentedTextBuilder();
         var8.a("gametype: " + this.getBattleModeName((byte) 42), 4819);
         var8.a("players: " + this.playerCount, 4819);
         var8.a(99, 2);
@@ -3245,7 +3245,7 @@ final class BattleState {
           this.field_k = param2;
           this.field_o = param3;
           this.field_m = param4;
-          this.field_J = st.field_d[this.field_m];
+          this.field_J = MembershipBenefitsPriceSpriteState.field_d[this.field_m];
           this.field_y = param5;
           this.field_L = FloodSpecial.a(0, this.playerCount, this.field_o, this.field_k, AccountRequestState.field_a);
           this.field_D = this.field_L.field_g;

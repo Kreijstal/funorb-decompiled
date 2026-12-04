@@ -14,7 +14,7 @@ final class rba {
         int var1 = -16 / ((param0 - 16) / 44);
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void blendPixelIntoRaster(int param0, int param1, int param2, int param3, int param4) {
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -42,7 +42,7 @@ final class rba {
         }
     }
 
-    final static byte[] a(int param0, int param1) {
+    final static byte[] getNoisePermutationTable(int param0, int param1) {
         uw var2;
         byte[] var3;
         Random var4;

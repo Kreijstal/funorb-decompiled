@@ -165,8 +165,8 @@ final class HorizontalGradientOperator extends TextureOperator {
               }
               MonotonicClientClock.field_b = RangeOperator.field_l;
               RangeOperator.field_l = AlternateUsernameCredentials.field_j;
-              AlternateUsernameCredentials.field_j = ri.field_a;
-              ri.field_a = var4_ref_bs.field_i;
+              AlternateUsernameCredentials.field_j = IncomingGamePacketState.field_a;
+              IncomingGamePacketState.field_a = var4_ref_bs.field_i;
               return true;
             }
           }
@@ -186,8 +186,8 @@ final class HorizontalGradientOperator extends TextureOperator {
             if (0 == DisableEvent.field_s) {
               MonotonicClientClock.field_b = RangeOperator.field_l;
               RangeOperator.field_l = AlternateUsernameCredentials.field_j;
-              AlternateUsernameCredentials.field_j = ri.field_a;
-              ri.field_a = SpecialMoveDefinition.field_m;
+              AlternateUsernameCredentials.field_j = IncomingGamePacketState.field_a;
+              IncomingGamePacketState.field_a = SpecialMoveDefinition.field_m;
               SpecialMoveDefinition.field_m = -1;
               return true;
             }

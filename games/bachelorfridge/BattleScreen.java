@@ -1520,7 +1520,7 @@ final class BattleScreen extends BattleScreenBase {
           return;
         }
         Sprite var2 = new Sprite(640, 480);
-        OhNoSpecial.a(480, 640, var2, 0, (byte) 124, 0);
+        OhNoSpecial.copyRasterPixelsToSprite(480, 640, var2, 0, (byte) 124, 0);
         AccountServiceResult.a(var2, this, (byte) -111);
         sia.field_h = false;
         lg.a(true, 3, false);
@@ -2536,7 +2536,7 @@ final class BattleScreen extends BattleScreenBase {
             } else {
               SoftwareRasterizer.darkenRectangle(0, 0, 640, 480);
               var3 = new Sprite(640, 480);
-              OhNoSpecial.a(480, 640, var3, 0, (byte) -90, 0);
+              OhNoSpecial.copyRasterPixelsToSprite(480, 640, var3, 0, (byte) -90, 0);
               AccountServiceResult.a(var3, this, (byte) -111);
               sia.field_h = false;
               var2 = 3;

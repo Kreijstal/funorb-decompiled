@@ -14,13 +14,13 @@ final class oia extends TileEffect {
         int var3 = 0;
         int stackIn_11_0 = 0;
         int stackIn_12_1 = 0;
-        rea stackIn_14_0;
-        rea stackIn_14_1;
+        BattleEffectParticle stackIn_14_0;
+        BattleEffectParticle stackIn_14_1;
         int stackIn_14_2;
         int stackIn_14_3;
         int stackIn_14_4;
-        rea stackIn_15_0;
-        rea stackIn_15_1;
+        BattleEffectParticle stackIn_15_0;
+        BattleEffectParticle stackIn_15_1;
         int stackIn_15_5;
         int var2;
         int var4;
@@ -28,7 +28,7 @@ final class oia extends TileEffect {
         int var6;
         int var7;
         int var8;
-        rea var9;
+        BattleEffectParticle var9;
         int var10;
         var10 = BachelorFridge.field_y;
         if (param0 <= 21) {
@@ -69,7 +69,7 @@ final class oia extends TileEffect {
               stackIn_15_1 = null;
               stackIn_15_5 = 16631867;
             }
-            var9 = new rea(stackIn_14_2, stackIn_14_3, stackIn_14_4, stackIn_15_5);
+            var9 = new BattleEffectParticle(stackIn_14_2, stackIn_14_3, stackIn_14_4, stackIn_15_5);
             DiveBomberAnimation.nextIntBelowBound(3, this.field_e.field_h.field_w, -2147483648);
             DiveBomberAnimation.nextIntBelowBound(5000, this.field_e.field_h.field_w, -2147483648);
             var9.field_o = (double)(-1 - DiveBomberAnimation.nextIntBelowBound(2, this.field_e.field_h.field_w, -2147483648));

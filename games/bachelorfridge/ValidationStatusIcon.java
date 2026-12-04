@@ -163,7 +163,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var8 = -1;
           var9 = IntHashTable.a(DualLinkNode.field_l, param3 + param2, SnowAnimation.field_x, 0);
           var10 = IntHashTable.a(DualLinkNode.field_l, param3 - param2, SnowAnimation.field_x, 0);
-          TargetedAttackEvent.a(param0, var10, tj.field_b[param1], 7, var9);
+          TargetedAttackEvent.fillRasterSpan(param0, var10, ShapeRasterState.field_b[param1], 7, var9);
           while (var6 > var5_int) {
             var8 += 2;
             var7 = var7 + var8;
@@ -177,10 +177,10 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 var13 = IntHashTable.a(DualLinkNode.field_l, param3 + var5_int, SnowAnimation.field_x, 0);
                 var14 = IntHashTable.a(DualLinkNode.field_l, -var5_int + param3, SnowAnimation.field_x, 0);
                 if (var12 <= GreenCreatureParticleBurst.field_n) {
-                  TargetedAttackEvent.a(param0, var14, tj.field_b[var12], 7, var13);
+                  TargetedAttackEvent.fillRasterSpan(param0, var14, ShapeRasterState.field_b[var12], 7, var13);
                 }
                 if (var11 >= SpriteTileOperator.field_q) {
-                  TargetedAttackEvent.a(param0, var14, tj.field_b[var11], 7, var13);
+                  TargetedAttackEvent.fillRasterSpan(param0, var14, ShapeRasterState.field_b[var11], 7, var13);
                 }
               }
             }
@@ -196,12 +196,12 @@ final class ValidationStatusIcon extends InteractiveWidget {
             var13Lifetime1 = IntHashTable.a(DualLinkNode.field_l, var6 + param3, SnowAnimation.field_x, 0);
             var14Lifetime1 = IntHashTable.a(DualLinkNode.field_l, param3 - var6, SnowAnimation.field_x, param4 + 23);
             if (var12Lifetime1 <= GreenCreatureParticleBurst.field_n) {
-              TargetedAttackEvent.a(param0, var14Lifetime1, tj.field_b[var12Lifetime1], 7, var13Lifetime1);
+              TargetedAttackEvent.fillRasterSpan(param0, var14Lifetime1, ShapeRasterState.field_b[var12Lifetime1], 7, var13Lifetime1);
             }
             if (SpriteTileOperator.field_q > var11Lifetime1) {
               continue;
             }
-            TargetedAttackEvent.a(param0, var14Lifetime1, tj.field_b[var11Lifetime1], param4 + 30, var13Lifetime1);
+            TargetedAttackEvent.fillRasterSpan(param0, var14Lifetime1, ShapeRasterState.field_b[var11Lifetime1], param4 + 30, var13Lifetime1);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

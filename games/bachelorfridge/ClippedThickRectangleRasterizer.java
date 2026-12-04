@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class faa {
+final class ClippedThickRectangleRasterizer {
     static String field_a;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void drawClippedThickRectangleBorder(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var7_int = 0;
         int var8 = 0;
         int var9 = 0;
@@ -29,17 +29,17 @@ final class faa {
           var7_int = IntHashTable.a(SpriteTileOperator.field_q, param5 + param6, GreenCreatureParticleBurst.field_n, 0);
           var8 = IntHashTable.a(SpriteTileOperator.field_q, param4 - param6, GreenCreatureParticleBurst.field_n, 0);
           for (var15 = var11; var15 < var7_int; var15++) {
-            TargetedAttackEvent.a(param0, var13, tj.field_b[var15], 7, var14);
+            TargetedAttackEvent.fillRasterSpan(param0, var13, ShapeRasterState.field_b[var15], 7, var14);
           }
           for (var15Lifetime1 = var12; var15Lifetime1 > var8; var15Lifetime1--) {
-            TargetedAttackEvent.a(param0, var13, tj.field_b[var15Lifetime1], param3 ^ 14047, var14);
+            TargetedAttackEvent.fillRasterSpan(param0, var13, ShapeRasterState.field_b[var15Lifetime1], param3 ^ 14047, var14);
           }
           var9 = IntHashTable.a(DualLinkNode.field_l, param6 + param2, SnowAnimation.field_x, 0);
           var10 = IntHashTable.a(DualLinkNode.field_l, -param6 + param1, SnowAnimation.field_x, 0);
           for (var15Lifetime2 = var7_int; var15Lifetime2 <= var8; var15Lifetime2++) {
-            var21 = tj.field_b[var15Lifetime2];
-            TargetedAttackEvent.a(param0, var13, var21, 7, var9);
-            TargetedAttackEvent.a(param0, var10, var21, 7, var14);
+            var21 = ShapeRasterState.field_b[var15Lifetime2];
+            TargetedAttackEvent.fillRasterSpan(param0, var13, var21, 7, var9);
+            TargetedAttackEvent.fillRasterSpan(param0, var10, var21, 7, var14);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -84,7 +84,7 @@ final class SplitSpecial extends SpecialOrder {
           var5 = null;
           if (um.field_c == 2) {
             ov.field_d.field_u = true;
-            FullscreenFocusCanvas.field_d.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{StandardContentDialog.field_gb}, qg.field_c);
+            FullscreenFocusCanvas.field_d.field_Z = lga.substituteIndexedPlaceholders(true, new String[]{StandardContentDialog.field_gb}, FoodBasketWidgetState.field_c);
             rba.field_a.field_xb.field_wb.field_Z = null;
             var6 = null;
             var7 = (nea) (var4.beginForward((byte) 90));
@@ -180,7 +180,7 @@ final class SplitSpecial extends SpecialOrder {
                   var16 = var7.field_xb;
                   SleepEvent.a(-1, (int[]) null, 0L, (String) null, var16, -1, -123, rba.field_a.field_xb, var7);
                   if (var7.field_vb != null &&
-                    !sha.isActivePrivateChatRecipient((byte) -24, NetworkGameClient.field_u.field_j) &&
+                    !MembershipBenefitsArchiveState.isActivePrivateChatRecipient((byte) -24, NetworkGameClient.field_u.field_j) &&
                     !AlphaWidgetContainer.field_I) {
                     if (!sea.field_j) {
                       var17 = NetworkGameClient.field_u;

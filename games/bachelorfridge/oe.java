@@ -109,7 +109,7 @@ final class oe implements so {
           }
           if (var8 == 0) {
             for (var14 = param5; var14 <= param3; var14++) {
-              tj.field_b[var9Lifetime2][var14] = param1;
+              ShapeRasterState.field_b[var9Lifetime2][var14] = param1;
               var12 = var12 + var11;
               if (var12 > 0) {
                 var9Lifetime2 = var9Lifetime2 + var13;
@@ -121,7 +121,7 @@ final class oe implements so {
           var16 = param5;
           var14Lifetime1 = var16;
           while (param3 >= var16) {
-            tj.field_b[var16][var9Lifetime2] = param1;
+            ShapeRasterState.field_b[var16][var9Lifetime2] = param1;
             var12 = var12 + var11;
             if (var12 > 0) {
               var12 = var12 - var10Lifetime2;

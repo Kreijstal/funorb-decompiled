@@ -72,7 +72,7 @@ final class SplitAnimation extends EventAnimation {
           if (param1 != -5) {
             field_x = (FullscreenNoticeType) null;
           }
-          tj.field_b = param0;
+          ShapeRasterState.field_b = param0;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tma.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -114,7 +114,7 @@ final class SplitAnimation extends EventAnimation {
             return stackIn_17_0;
           }
           if (var2_int == 5) {
-            stackIn_20_0 = rfa.a(29428, param0);
+            stackIn_20_0 = MagnifierHoverSpriteState.a(29428, param0);
             return stackIn_20_0;
           }
           if (var2_int == 6) {

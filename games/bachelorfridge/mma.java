@@ -58,7 +58,7 @@ final class mma {
               var6_int = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               if (var6_int != 0) {
                 CartoonExplosionAnimation.field_f = -1;
-                ri.field_a = var6_int;
+                IncomingGamePacketState.field_a = var6_int;
                 ColorRowCache.field_a = lf.field_a;
               } else {
                 ColorRowCache.field_a = mn.field_m;
@@ -78,7 +78,7 @@ final class mma {
               var6_intLifetime1 = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               ij.field_m = null;
               BrickPatternOperator.field_m.position = 0;
-              ri.field_a = var6_intLifetime1;
+              IncomingGamePacketState.field_a = var6_intLifetime1;
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
@@ -173,24 +173,24 @@ final class mma {
                 ImageProducerRasterBuffer.field_i[var8Lifetime1] = ImageProducerRasterBuffer.field_i[var8Lifetime1] + 50;
               }
               BrickPatternOperator.field_m.seedCipher(ImageProducerRasterBuffer.field_i, 8829);
-              stackIn_83_0 = ri.field_a;
+              stackIn_83_0 = IncomingGamePacketState.field_a;
               return stackIn_83_0;
             }
             if (lf.field_a == ColorRowCache.field_a &&
               StickyEvent.d((byte) -67)) {
               vc.a((byte) -128);
-              if (ri.field_a == 7 &&
+              if (IncomingGamePacketState.field_a == 7 &&
                 !DiskCacheRequest.field_x) {
                 DiskCacheRequest.field_x = true;
                 stackIn_89_0 = -1;
                 return stackIn_89_0;
               }
-              if (ri.field_a == 7) {
-                ri.field_a = 3;
+              if (IncomingGamePacketState.field_a == 7) {
+                IncomingGamePacketState.field_a = 3;
               }
               CreatureSpriteParticleEmitter.field_m = BrickPatternOperator.field_m.readString(81);
               DiskCacheRequest.field_x = false;
-              stackIn_94_0 = ri.field_a;
+              stackIn_94_0 = IncomingGamePacketState.field_a;
               return stackIn_94_0;
             }
             var6_intLifetime2 = 52 / ((-58 - param2) / 58);

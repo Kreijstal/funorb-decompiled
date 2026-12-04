@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pha {
+final class WeightedObjectCache {
     private int field_e;
     static int field_g;
     static boolean field_a;
@@ -11,11 +11,11 @@ final class pha {
     static int[][] field_h;
     private int field_c;
 
-    pha(int param0) {
+    WeightedObjectCache(int param0) {
         this(param0, param0);
     }
 
-    private final void a(int param0, ul param1) {
+    private final void unlinkEntryAndRestoreCapacity(int param0, WeightedCacheEntry param1) {
         RuntimeException var3 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
@@ -46,44 +46,44 @@ final class pha {
         }
     }
 
-    final static java.awt.Canvas a(int param0) {
+    final static java.awt.Canvas getActiveGameCanvas(int param0) {
         int var1 = -20 % ((56 - param0) / 46);
         return kga.field_c != null ? (java.awt.Canvas) ((Object) kga.field_c) : TBomberAnimation.field_y;
     }
 
-    private final void a(byte param0, long param1) {
+    private final void removeCachedValue(byte param0, long param1) {
         if (param0 != -76) {
           return;
         }
-        ul var4 = (ul) (this.field_d.get(param1, (byte) -122));
-        this.a(-29063, var4);
+        WeightedCacheEntry var4 = (WeightedCacheEntry) (this.field_d.get(param1, (byte) -122));
+        this.unlinkEntryAndRestoreCapacity(-29063, var4);
     }
 
-    final void a(long param0, int param1, Object param2) {
+    final void putCachedValue(long param0, int param1, Object param2) {
         try {
-          this.a(126, param1, param0, param2);
+          this.insertWeightedEntry(126, param1, param0, param2);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pha.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final Object a(int param0, long param1) {
-        oea var7 = null;
+    final Object getCachedValue(int param0, long param1) {
+        StrongWeightedCacheEntry var7 = null;
         int var4 = 78 % ((30 - param0) / 60);
-        ul var5 = (ul) (this.field_d.get(param1, (byte) -119));
+        WeightedCacheEntry var5 = (WeightedCacheEntry) (this.field_d.get(param1, (byte) -119));
         if (var5 == null) {
           return null;
         }
-        Object var6 = var5.e(-19795);
+        Object var6 = var5.getCachedValue(-19795);
         if (var6 != null) {
-          if (!var5.f(125)) {
+          if (!var5.isSoftReference(125)) {
             this.field_b.a(var5, (byte) -118);
             var5.secondaryKey = 0L;
           } else {
-            var7 = new oea(var6, var5.field_n);
+            var7 = new StrongWeightedCacheEntry(var6, var5.field_n);
             this.field_d.put(0, var5.key, var7);
             this.field_b.a(var7, (byte) -118);
-            ((ul) ((Object) var7)).secondaryKey = 0L;
+            ((WeightedCacheEntry) ((Object) var7)).secondaryKey = 0L;
             var5.unlink(false);
             var5.unlinkSecondary(0);
           }
@@ -95,25 +95,25 @@ final class pha {
         return null;
     }
 
-    private final void a(int param0, int param1, long param2, Object param3) {
-        ul var7 = null;
-        oea var7_ref = null;
+    private final void insertWeightedEntry(int param0, int param1, long param2, Object param3) {
+        WeightedCacheEntry var7 = null;
+        StrongWeightedCacheEntry var7_ref = null;
         int var8 = BachelorFridge.field_y;
         try {
           if (this.field_c < param1) {
             throw new IllegalStateException();
           }
-          this.a((byte) -76, param2);
+          this.removeCachedValue((byte) -76, param2);
           this.field_e = this.field_e - param1;
           int var6_int = 10 / ((-23 - param0) / 35);
           while (0 > this.field_e) {
-            var7 = (ul) (this.field_b.a(24383));
-            this.a(-29063, var7);
+            var7 = (WeightedCacheEntry) (this.field_b.a(24383));
+            this.unlinkEntryAndRestoreCapacity(-29063, var7);
           }
-          var7_ref = new oea(param3, param1);
+          var7_ref = new StrongWeightedCacheEntry(param3, param1);
           this.field_d.put(0, param2, var7_ref);
           this.field_b.a(var7_ref, (byte) -118);
-          ((ul) ((Object) var7_ref)).secondaryKey = 0L;
+          ((WeightedCacheEntry) ((Object) var7_ref)).secondaryKey = 0L;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pha.D(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -123,11 +123,11 @@ final class pha {
         field_f = null;
         field_h = (int[][]) null;
         if (!param0) {
-          pha.a(-21);
+          WeightedObjectCache.getActiveGameCanvas(-21);
         }
     }
 
-    private pha(int param0, int param1) {
+    private WeightedObjectCache(int param0, int param1) {
         int var3;
         this.field_b = new IterableDualLinkDeque();
         this.field_c = param0;

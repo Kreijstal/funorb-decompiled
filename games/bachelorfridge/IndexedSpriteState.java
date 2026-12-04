@@ -30,7 +30,7 @@ abstract class IndexedSpriteState {
         lr.field_k[8] = null;
         lr.field_k[17] = WidgetTheme.field_q;
         lr.field_k[33] = BitPacketBuffer.field_i;
-        lr.field_k[34] = tj.field_a;
+        lr.field_k[34] = ShapeRasterState.field_a;
         AlphaWidgetContainer.field_G = new String[]{HazmatAnimation.field_w, SetTileTerrainEffect.field_i, ArchiveNetworkClient.field_g, mg.field_p};
         lr.field_k[11] = EffectBatchAnimation.field_m;
         lr.field_k[19] = WidgetWrapper.field_y;
@@ -39,7 +39,7 @@ abstract class IndexedSpriteState {
         lr.field_k[22] = InvertOperator.field_k;
         lr.field_k[1] = BoundedRandomAccessFile.field_a;
         lr.field_k[7] = nha.field_b;
-        lr.field_k[9] = ul.field_o;
+        lr.field_k[9] = WeightedCacheEntry.field_o;
         lr.field_k[4] = WelcomeTutorialLesson.field_l;
         lr.field_k[20] = HomingMissileSpecial.field_q;
         lr.field_k[0] = dj.field_a;

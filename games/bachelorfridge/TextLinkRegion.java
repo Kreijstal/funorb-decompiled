@@ -71,21 +71,21 @@ final class TextLinkRegion extends IntrusiveNode {
         int var9_intLifetime3;
         var10 = BachelorFridge.field_y;
         try {
-          if (null != sha.field_l &&
-            sha.field_l.ensureIndexLoaded(0) &&
-            sha.field_l.tryLoadGroupByName("benefits", 20637) &&
+          if (null != MembershipBenefitsArchiveState.field_l &&
+            MembershipBenefitsArchiveState.field_l.ensureIndexLoaded(0) &&
+            MembershipBenefitsArchiveState.field_l.tryLoadGroupByName("benefits", 20637) &&
             null != TBomberEvent.field_s &&
             TBomberEvent.field_s.ensureIndexLoaded(0) &&
             TBomberEvent.field_s.tryLoadGroupByName("benefits", 20637)) {
-            lm.field_b = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, 72, "headline");
-            ColoredTilePulseEffect.field_j = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, -71, "blurbpane");
-            HomingMissileAnimation.field_E = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, 126, "button");
-            ai.field_a = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, 87, "signup_text");
-            DisableAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, 106, "menu_text");
-            BacteriumHorizontalSlideAnimation.field_o = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, -115, "button_frame");
-            PizzaArenaTheme.field_h = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", sha.field_l, 113, "arrow");
-            ShuffleEvent.field_q = (BitmapFont) ((Object) ClamsSpecial.a("large_font", sha.field_l, -58, "benefits", TBomberEvent.field_s));
-            MidiNoteMask.field_f = (BitmapFont) ((Object) ClamsSpecial.a("small_font", sha.field_l, 117, "benefits", TBomberEvent.field_s));
+            LobbyTabPanel.field_b = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 72, "headline");
+            ColoredTilePulseEffect.field_j = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, -71, "blurbpane");
+            HomingMissileAnimation.field_E = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 126, "button");
+            ai.field_a = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 87, "signup_text");
+            DisableAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 106, "menu_text");
+            BacteriumHorizontalSlideAnimation.field_o = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, -115, "button_frame");
+            PizzaArenaTheme.field_h = BoardMessagePanel.loadFirstRgbSpriteByName("benefits", MembershipBenefitsArchiveState.field_l, 113, "arrow");
+            ShuffleEvent.field_q = (BitmapFont) ((Object) ClamsSpecial.a("large_font", MembershipBenefitsArchiveState.field_l, -58, "benefits", TBomberEvent.field_s));
+            MidiNoteMask.field_f = (BitmapFont) ((Object) ClamsSpecial.a("small_font", MembershipBenefitsArchiveState.field_l, 117, "benefits", TBomberEvent.field_s));
             var27 = SoftwareRasterizer.field_e;
             var2 = SoftwareRasterizer.field_i;
             var3 = SoftwareRasterizer.field_c;
@@ -121,7 +121,7 @@ final class TextLinkRegion extends IntrusiveNode {
             SoftwareRasterizer.restoreClip(ie.field_b);
             WaveformOperator.field_l = 390 + (HomingMissileAnimation.field_E.field_p - BacteriumHorizontalSlideAnimation.field_o.field_p) / 2;
             SnowEvent.field_u = 434 + (-BacteriumHorizontalSlideAnimation.field_o.field_q + HomingMissileAnimation.field_E.field_q) / 2;
-            sha.field_l = null;
+            MembershipBenefitsArchiveState.field_l = null;
             AgeValidator.field_h = (HomingMissileAnimation.field_E.field_p - BacteriumHorizontalSlideAnimation.field_o.field_p) / 2 + 390;
             qs.field_o = (-BacteriumHorizontalSlideAnimation.field_o.field_q + HomingMissileAnimation.field_E.field_q) / 2 + 231;
           }
@@ -147,14 +147,14 @@ final class TextLinkRegion extends IntrusiveNode {
               var5 = var5 + 2 * var9_int;
               StatusEffectInfo.field_c = StatusEffectInfo.field_c + var9_int;
               var7Lifetime1 = var7Lifetime1 + var9_int;
-              sha.field_m = sha.field_m - var9_int;
+              MembershipBenefitsArchiveState.field_m = MembershipBenefitsArchiveState.field_m - var9_int;
               BuffVendorAnimation.field_B.field_n = BuffVendorAnimation.field_B.field_n + var9_int * 2;
               BuffVendorAnimation.field_B.field_t = BuffVendorAnimation.field_B.field_t + var9_int;
             }
             var6Lifetime1 += 6;
             if (var7Lifetime1 + var5 > BuffVendorAnimation.field_B.field_n) {
               var9_intLifetime1 = var5 + var7Lifetime1 - BuffVendorAnimation.field_B.field_n;
-              sha.field_m = sha.field_m - var9_intLifetime1;
+              MembershipBenefitsArchiveState.field_m = MembershipBenefitsArchiveState.field_m - var9_intLifetime1;
               StatusEffectInfo.field_c = StatusEffectInfo.field_c + var9_intLifetime1;
               var5 = var5 + 2 * var9_intLifetime1;
               BuffVendorAnimation.field_B.field_t = BuffVendorAnimation.field_B.field_t + var9_intLifetime1;
@@ -188,21 +188,21 @@ final class TextLinkRegion extends IntrusiveNode {
             var9.draw(0, 0);
             is.field_c = new Sprite(640, 480);
             is.field_c.bindAsRenderTarget();
-            BuffVendorAnimation.field_B.drawRotated(sha.field_m + (BuffVendorAnimation.field_B.field_n >> 1), ArchiveRequest.field_p + (BuffVendorAnimation.field_B.field_o >> 1), IterableDualLinkDeque.field_b, 4096);
+            BuffVendorAnimation.field_B.drawRotated(MembershipBenefitsArchiveState.field_m + (BuffVendorAnimation.field_B.field_n >> 1), ArchiveRequest.field_p + (BuffVendorAnimation.field_B.field_o >> 1), IterableDualLinkDeque.field_b, 4096);
             BuffVendorAnimation.field_B = null;
             is.field_c.trimTransparentBorders();
             SoftwareRasterizer.setTarget(var28, var2Lifetime1, var3Lifetime1);
             SoftwareRasterizer.restoreClip(ie.field_b);
           }
-          if (null != rr.field_r &&
+          if (null != AirstrikeProjectileAnimation.field_r &&
             MidiNoteMask.field_f != null) {
             var29 = SoftwareRasterizer.field_e;
             var2Lifetime2 = SoftwareRasterizer.field_i;
             var3Lifetime2 = SoftwareRasterizer.field_c;
             SoftwareRasterizer.saveClip(ie.field_b);
             var16 = new Sprite(412, 43);
-            var5_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{rr.field_r}, FoodBasketIconWidget.field_wb);
-            rr.field_r = null;
+            var5_ref_String = lga.substituteIndexedPlaceholders(true, new String[]{AirstrikeProjectileAnimation.field_r}, FoodBasketIconWidget.field_wb);
+            AirstrikeProjectileAnimation.field_r = null;
             var16.bindAsRenderTarget();
             MidiNoteMask.field_f.drawParagraph(var5_ref_String, 3, 3, -6 + var16.field_q, var16.field_p - 6, 16777215, -1, 0, 1, MidiNoteMask.field_f.field_u + MidiNoteMask.field_f.field_B);
             sb.a(0, 3, var16, var16.field_p, 0, var16.field_q, 1, 120);
@@ -233,8 +233,8 @@ final class TextLinkRegion extends IntrusiveNode {
           SoftwareRasterizer.saveClip(ie.field_b);
           SoftwareRasterizer.fillRoundedRectangleAlpha(16, 16, 608, 112, 15, ShoppingBagTutorialLesson.field_q, BuffVendorSpecial.field_q);
           SoftwareRasterizer.fillRoundedRectangleAlpha(231, 144, 393, 232, 15, ShoppingBagTutorialLesson.field_q, BuffVendorSpecial.field_q);
-          if (null != lm.field_b) {
-            lm.field_b.draw(0, 0);
+          if (null != LobbyTabPanel.field_b) {
+            LobbyTabPanel.field_b.draw(0, 0);
           }
           if (param0 >= -105) {
             TextLinkRegion.releaseStatics((byte) 87);

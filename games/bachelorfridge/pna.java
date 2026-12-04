@@ -55,7 +55,7 @@ final class pna extends UiComponent {
         var7 = -param5 + param0;
         if (var6 == 0) {
           if (var7 != 0) {
-            ap.drawClippedHorizontalLine(param0, param4, param5, param2 + 76, param1);
+            ArchiveLoadingStep.drawClippedHorizontalLine(param0, param4, param5, param2 + 76, param1);
           }
           return;
         }
@@ -167,8 +167,8 @@ final class pna extends UiComponent {
         try {
           kka.field_k = param8;
           cla.field_a = param6;
-          qha.field_c = param13;
-          rha.field_e = param0;
+          ArchiveLoadingProgress.field_c = param13;
+          IndentedTextBuilder.field_e = param0;
           CartoonExplosionAnimation.field_g = param5;
           BattleSpriteParticle.field_u = param1;
           ScavengerSpecial.field_s = param10;
@@ -283,13 +283,13 @@ final class pna extends UiComponent {
           for (var17_int = 0; var17_int < 5; var17_int++) {
             gd.field_n[0][var17_int + 1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, DirectionalCreatureParticleSweep.field_r[var17_int], QuickChatCategoryArchive.field_d[var17_int]);
           }
-          if (qha.field_c.length >= 2) {
+          if (ArchiveLoadingProgress.field_c.length >= 2) {
             LinkWidgetRenderer.field_b[1] = new UiComponent(0L, AchievementsMenu.field_n, gb.field_j);
-            array$0 = new gna[qha.field_c.length + 1];
+            array$0 = new gna[ArchiveLoadingProgress.field_c.length + 1];
             gd.field_n[1] = array$0;
             gd.field_n[1][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
-            for (var17_intLifetime1 = 0; qha.field_c.length > var17_intLifetime1; var17_intLifetime1++) {
-              gd.field_n[1][1 + var17_intLifetime1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, Integer.toString(qha.field_c[var17_intLifetime1]));
+            for (var17_intLifetime1 = 0; ArchiveLoadingProgress.field_c.length > var17_intLifetime1; var17_intLifetime1++) {
+              gd.field_n[1][1 + var17_intLifetime1] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, Integer.toString(ArchiveLoadingProgress.field_c[var17_intLifetime1]));
             }
           }
           LinkWidgetRenderer.field_b[2] = new UiComponent(0L, AchievementsMenu.field_n, SauceOfFlameSpecial.field_q);
@@ -309,13 +309,13 @@ final class pna extends UiComponent {
             gd.field_n[var17_intLifetime3 + 4] = array$2;
             gd.field_n[4 + var17_intLifetime3][0] = new gna(0L, HailEvent.field_r, (UiComponent) null, DefeatedCreatureEntry.field_k, (Sprite) null, WhirlpoolDigest.field_j);
             for (var18 = 0; var18 < (CartoonExplosionAnimation.field_g[var17_intLifetime3] & 255); var18++) {
-              if (rha.field_e == null) {
+              if (IndentedTextBuilder.field_e == null) {
                 var19_ref = null;
               } else {
-                if (rha.field_e[var17_intLifetime3] == null) {
+                if (IndentedTextBuilder.field_e[var17_intLifetime3] == null) {
                   var19_ref = null;
                 } else {
-                  var19_ref = rha.field_e[var17_intLifetime3][var18];
+                  var19_ref = IndentedTextBuilder.field_e[var17_intLifetime3][var18];
                 }
               }
               if (null == co.field_a) {
@@ -345,7 +345,7 @@ final class pna extends UiComponent {
           }
           PlayerContextMenu.field_i = new UiComponent(0L, TextureShape.field_b);
           PlaceCreatureEffect.field_j = new UiComponent(0L, TextureShape.field_b);
-          VerticalScrollbar.field_yb = new UiComponent(0L, rea.field_g);
+          VerticalScrollbar.field_yb = new UiComponent(0L, BattleEffectParticle.field_g);
           VerticalScrollbar.field_yb.inheritComponentStyle(qs.field_m, 16);
           var17 = VerticalScrollbar.field_yb;
           VerticalScrollbar.field_yb.field_Y = 1;
@@ -356,7 +356,7 @@ final class pna extends UiComponent {
           ArchiveNetworkClient.field_i.addChildComponent(-1, CreaturePoseEffect.field_j);
           for (var18Lifetime2 = 0; var18Lifetime2 < 4 + param3; var18Lifetime2++) {
             if ((var18Lifetime2 != 1 ||
-              !(qha.field_c.length < 2)) && (var18Lifetime2 != 3 ||
+              !(ArchiveLoadingProgress.field_c.length < 2)) && (var18Lifetime2 != 3 ||
               !(BattleSpriteParticle.field_u <= 1))) {
               ArchiveNetworkClient.field_i.addChildComponent(-1, LinkWidgetRenderer.field_b[var18Lifetime2]);
               for (var19 = 0; gd.field_n[var18Lifetime2].length > var19; var19++) {

@@ -208,7 +208,7 @@ class BoardTile {
         }
     }
 
-    final void appendTileDebugInfo(int param0, int param1, rha param2, BattleState param3, int param4) {
+    final void appendTileDebugInfo(int param0, int param1, IndentedTextBuilder param2, BattleState param3, int param4) {
         boolean discarded$0 = false;
         RuntimeException stackIn_15_0 = null;
         StringBuilder stackIn_15_1 = null;

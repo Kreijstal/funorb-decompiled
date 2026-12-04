@@ -248,8 +248,8 @@ final class lha {
         try {
           try {
             var9 = TBomberAnimation.field_y.getGraphics();
-            if (null == tb.field_b) {
-              tb.field_b = new java.awt.Font("Helvetica", 1, 13);
+            if (null == StartupTextFontState.field_b) {
+              StartupTextFontState.field_b = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param3) {
               var9.setColor(java.awt.Color.black);
@@ -269,7 +269,7 @@ final class lha {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(2 + 3 * param2, 2, -(param4 * param2) + 300, 30);
-              var10.setFont(tb.field_b);
+              var10.setFont(StartupTextFontState.field_b);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (304 - 6 * param0.length()) / 2, 22);
               var9.drawImage(WaveformOperator.field_m, MissileLaunchTileReveal.field_j / 2 - 152, -18 + MouseInputHandler.field_b / 2, (java.awt.image.ImageObserver) null);
@@ -284,12 +284,12 @@ final class lha {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(var7 + 1, 1 + var8, 301, 31);
               var9.fillRect(3 * param2 + var7 + 2, 2 + var8, -(3 * param2) + 300, 30);
-              var9.setFont(tb.field_b);
+              var9.setFont(StartupTextFontState.field_b);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param0, var7 + (-(param0.length() * 6) + 304) / 2, var8 + 22);
             }
             if (AchievementsMenu.field_r != null) {
-              var9.setFont(tb.field_b);
+              var9.setFont(StartupTextFontState.field_b);
               var9.setColor(java.awt.Color.white);
               var9.drawString(AchievementsMenu.field_r, MissileLaunchTileReveal.field_j / 2 - 6 * AchievementsMenu.field_r.length() / 2, -26 + MouseInputHandler.field_b / 2);
             }

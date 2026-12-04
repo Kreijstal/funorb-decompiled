@@ -243,7 +243,7 @@ final class BoxBlurOperator extends TextureOperator {
             if (param1 >= -64) {
               field_m = (java.applet.Applet) null;
             }
-            rha.field_d = param0;
+            IndentedTextBuilder.field_d = param0;
             try {
               var3 = param2.getParameter("cookieprefix");
               var4 = param2.getParameter("cookiehost");

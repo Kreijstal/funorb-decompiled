@@ -157,7 +157,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
             if (var2 != 1) {
               AnimationNode.field_i = lga.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var2)}, ra.field_j);
             } else {
-              AnimationNode.field_i = qw.field_a;
+              AnimationNode.field_i = ClientCanvasLayoutState.field_a;
             }
             AnimationNode.field_i = rca.a(0, new CharSequence[]{(CharSequence) ((Object) AnimationNode.field_i), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) DualLinkNode.field_j)});
           }

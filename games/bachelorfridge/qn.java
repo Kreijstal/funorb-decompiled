@@ -69,7 +69,7 @@ final class qn extends TileEffect {
           var8 = IntHashTable.a(DualLinkNode.field_l, param0, SnowAnimation.field_x, 0);
           var9 = IntHashTable.a(DualLinkNode.field_l, param1, SnowAnimation.field_x, 0);
           for (var10 = var6_int; var10 <= var7; var10++) {
-            TargetedAttackEvent.a(param3, var8, tj.field_b[var10], 7, var9);
+            TargetedAttackEvent.fillRasterSpan(param3, var8, ShapeRasterState.field_b[var10], 7, var9);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

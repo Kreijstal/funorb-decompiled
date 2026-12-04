@@ -6,7 +6,7 @@ final class AgeValidator extends TextFieldValidator {
     static int field_i;
     static String field_g;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void fillRasterRectangle(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var6_int = 0;
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -14,7 +14,7 @@ final class AgeValidator extends TextFieldValidator {
         var7 = BachelorFridge.field_y;
         try {
           for (var6_int = param3; var6_int <= param2; var6_int++) {
-            TargetedAttackEvent.a(param5, param0, tj.field_b[var6_int], param1 + 8, param4);
+            TargetedAttackEvent.fillRasterSpan(param5, param0, ShapeRasterState.field_b[var6_int], param1 + 8, param4);
           }
           if (param1 != -1) {
             field_h = -122;
@@ -48,7 +48,7 @@ final class AgeValidator extends TextFieldValidator {
           var5 = (CharSequence) ((Object) param0);
           var3_int = CreatureTableEntry.parseDecimalInt((byte) 47, var5);
           if (param1) {
-            AgeValidator.a(-79, 12, 84, 122, 69, -84);
+            AgeValidator.fillRasterRectangle(-79, 12, 84, 122, 69, -84);
           }
           if (var3_int > 0 &&
             var3_int <= 130) {
@@ -104,7 +104,7 @@ final class AgeValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static int a(boolean param0, boolean param1, String param2) {
+    final static int measureOverlayText(boolean param0, boolean param1, String param2) {
         RuntimeException var3 = null;
         int stackIn_2_0 = 0;
         int stackIn_5_0 = 0;
@@ -141,7 +141,7 @@ final class AgeValidator extends TextFieldValidator {
     public static void d(int param0) {
         if (param0 >= 0) {
           String var2 = (String) null;
-          AgeValidator.a(true, true, (String) null);
+          AgeValidator.measureOverlayText(true, true, (String) null);
         }
         field_g = null;
     }

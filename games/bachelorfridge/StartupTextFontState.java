@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tb {
+final class StartupTextFontState {
     static IntrusiveDeque field_c;
     static java.awt.Font field_b;
     static String field_a;

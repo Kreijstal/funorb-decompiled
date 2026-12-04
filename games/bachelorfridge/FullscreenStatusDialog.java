@@ -151,19 +151,19 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         if (!(ShuffleSpecial.field_p <= 2)) {
           ShuffleSpecial.field_p = 2;
         }
-        ri.field_c = param1 >> 2 & 3;
-        if (2 < ri.field_c) {
-          ri.field_c = 2;
-          fj.field_g = 3 & param1;
-          if (param0 < fj.field_g) {
-            fj.field_g = 2;
+        IncomingGamePacketState.field_c = param1 >> 2 & 3;
+        if (2 < IncomingGamePacketState.field_c) {
+          IncomingGamePacketState.field_c = 2;
+          SavedRasterState.field_g = 3 & param1;
+          if (param0 < SavedRasterState.field_g) {
+            SavedRasterState.field_g = 2;
             return;
           }
           return;
         }
-        fj.field_g = 3 & param1;
-        if (param0 < fj.field_g) {
-          fj.field_g = 2;
+        SavedRasterState.field_g = 3 & param1;
+        if (param0 < SavedRasterState.field_g) {
+          SavedRasterState.field_g = 2;
           return;
         }
     }

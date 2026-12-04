@@ -26,7 +26,7 @@ final class tr {
             var9 = var8_int % param1.field_q;
             var10 = var8_int / param1.field_q;
             if ((-16777216 & param1.field_v[var8_int]) == -16777216) {
-              rba.a(param2, param0 + var10, var9 + param7, -1, param4.field_v[param3 + (var9 + (var10 + param5) * param4.field_q)]);
+              rba.blendPixelIntoRaster(param2, param0 + var10, var9 + param7, -1, param4.field_v[param3 + (var9 + (var10 + param5) * param4.field_q)]);
             }
           }
           if (param6 == -26512) {

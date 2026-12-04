@@ -137,12 +137,12 @@ final class CurvePoint {
         RuntimeException decompiledCaughtException = null;
         int var4_int = 0;
         RuntimeException var4 = null;
-        rea var5 = null;
+        BattleEffectParticle var5 = null;
         int var6 = 0;
         var6 = BachelorFridge.field_y;
         try {
           var4_int = 64 / ((param3 + 22) / 47);
-          var5 = (rea) (param0.beginForward((byte) 90));
+          var5 = (BattleEffectParticle) (param0.beginForward((byte) 90));
           while (var5 != null) {
             fieldTemp$0 = var5.field_n + var5.field_h;
             var5.field_n = var5.field_n + var5.field_h;
@@ -152,7 +152,7 @@ final class CurvePoint {
               var5.field_l = var5.field_l + var5.field_o;
               DiveBomberAnimation.nextIntBelowBound(50, param2, -2147483648);
             }
-            var5 = (rea) (param0.nextForward(0));
+            var5 = (BattleEffectParticle) (param0.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

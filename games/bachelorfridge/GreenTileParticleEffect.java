@@ -37,7 +37,7 @@ final class GreenTileParticleEffect extends TileEffect {
           if (SuperSpeedAllEvent.field_r >= 10) {
             if (!CreatureActor.d((byte) 27)) {
               SoftwareRasterizer.clear();
-              rha.a(240, false, 320);
+              IndentedTextBuilder.a(240, false, 320);
               IncomingEvent.drawRasterToCanvas(0, -83, param1, 0);
             } else {
               if (0 == DirectionalCreatureParticleBurst.field_j) {
@@ -88,7 +88,7 @@ final class GreenTileParticleEffect extends TileEffect {
         if (param1 != 0) {
           this.drawTileEffectOverlay(34, true, 68);
         }
-        rea.a(this.field_g, 65280, param2, (byte) 118, 10, param0);
+        BattleEffectParticle.drawHealingParticles(this.field_g, 65280, param2, (byte) 118, 10, param0);
     }
 
     final static Sprite loadFirstColorSprite(ResourceArchive param0, byte param1, int param2, int param3) {
@@ -130,7 +130,7 @@ final class GreenTileParticleEffect extends TileEffect {
         int var6;
         int var7;
         int var8;
-        rea var9;
+        BattleEffectParticle var9;
         int var10;
         java.awt.Canvas var11;
         var10 = BachelorFridge.field_y;
@@ -150,7 +150,7 @@ final class GreenTileParticleEffect extends TileEffect {
             var6 = 128 + var4;
             var7 = 64 + var5;
             var8 = (int)(Math.sin((double)var3 * 300.0) * 100.0) * 0;
-            var9 = new rea(var6, var8, var7, DiveBomberAnimation.nextIntBelowBound(3, this.field_e.field_h.field_w, -2147483648));
+            var9 = new BattleEffectParticle(var6, var8, var7, DiveBomberAnimation.nextIntBelowBound(3, this.field_e.field_h.field_w, -2147483648));
             DiveBomberAnimation.nextIntBelowBound(3, this.field_e.field_h.field_w, -2147483648);
             DiveBomberAnimation.nextIntBelowBound(5000, this.field_e.field_h.field_w, -2147483648);
             var9.field_o = (double)(-DiveBomberAnimation.nextIntBelowBound(2, this.field_e.field_h.field_w, -2147483648) - 1);

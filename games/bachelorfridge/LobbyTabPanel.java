@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lm {
+final class LobbyTabPanel {
     TabbedWidgetContainer field_a;
     static String field_c;
     static int field_d;
@@ -13,7 +13,7 @@ final class lm {
         int var1 = 83 % ((param0 - 49) / 36);
     }
 
-    lm(String param0, UiComponent param1) {
+    LobbyTabPanel(String param0, UiComponent param1) {
         String[] var3 = null;
         UiComponent[] var4 = null;
         try {
@@ -25,7 +25,7 @@ final class lm {
         }
     }
 
-    final void a(int param0, int param1, int param2, int param3, byte param4) {
+    final void layoutLobbyTabPanel(int param0, int param1, int param2, int param3, byte param4) {
         int var6 = 24;
         int var7 = 5;
         if (param4 > 45) {

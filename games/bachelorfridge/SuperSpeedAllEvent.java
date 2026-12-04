@@ -27,7 +27,7 @@ final class SuperSpeedAllEvent extends SpecialEvent {
         var9 = BachelorFridge.field_y;
         try {
           if (param0 == null) {
-            stackIn_4_0 = tb.field_a;
+            stackIn_4_0 = StartupTextFontState.field_a;
             return stackIn_4_0;
           }
           var3_int = param0.length();
@@ -62,10 +62,10 @@ final class SuperSpeedAllEvent extends SpecialEvent {
               stackIn_19_0 = FlirtEvent.field_r;
               return stackIn_19_0;
             }
-            stackIn_14_0 = tb.field_a;
+            stackIn_14_0 = StartupTextFontState.field_a;
             return stackIn_14_0;
           }
-          stackIn_9_0 = tb.field_a;
+          stackIn_9_0 = StartupTextFontState.field_a;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

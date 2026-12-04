@@ -383,8 +383,8 @@ final class lga {
         WidgetStyle.detachCanvasInputListeners((byte) 70, kga.field_c);
         kga.field_c.a(-6, DiveBomberEvent.field_r);
         kga.field_c = null;
-        if (null != qt.field_l) {
-          qt.field_l.restoreWindowedSize(true);
+        if (null != CloseButtonSpriteState.field_l) {
+          CloseButtonSpriteState.field_l.restoreWindowedSize(true);
         }
         if (param0 > 107) {
           TBomberAnimation.field_y.requestFocus();

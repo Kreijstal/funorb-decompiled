@@ -27,7 +27,7 @@ final class tw {
           StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
           var3_int = StandardContentDialog.field_fb.position;
           StandardContentDialog.field_fb.writeByte(param0, 0);
-          rha.a(param1.field_g, StandardContentDialog.field_fb, (byte) -81);
+          IndentedTextBuilder.a(param1.field_g, StandardContentDialog.field_fb, (byte) -81);
           int var4 = 21 / ((param2 - 3) / 60);
           StandardContentDialog.field_fb.writeLengthShort((byte) -88, StandardContentDialog.field_fb.position - var3_int);
         } catch (RuntimeException runtimeException) {

@@ -37,7 +37,7 @@ final class WhiteNoiseOperator extends TextureOperator {
         int[] var7 = this.field_j.getMonochromeRow(param0, -1);
         int[] var3 = var7;
         if (this.field_j.field_m) {
-          var4 = tj.field_f[param0];
+          var4 = ShapeRasterState.field_f[param0];
           for (var5 = 0; AccountRequestField.field_d > var5; var5++) {
             var7[var5] = this.a(false, MaskBlendOperator.field_k[var5], var4) % 4096;
           }

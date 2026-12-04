@@ -33,14 +33,14 @@ final class EmbossOperator extends TextureOperator {
         var10 = BachelorFridge.field_y;
         try {
           var7_int = ValidatedTextField.a(-9938, param6);
-          if (null == fj.field_i) {
-            fj.field_i = new java.security.SecureRandom();
+          if (null == SavedRasterState.field_i) {
+            SavedRasterState.field_i = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
           var8 = var12;
           for (var9 = 0; var9 < 4; var9++) {
-            var8[var9] = fj.field_i.nextInt();
+            var8[var9] = SavedRasterState.field_i.nextInt();
           }
           if (null == BuffVendorSpecial.field_p ||
             !(var7_int <= BuffVendorSpecial.field_p.payload.length)) {

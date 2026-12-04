@@ -85,8 +85,8 @@ final class CreatureSelectPanel {
           stackIn_23_4 = 11250603;
         }
         ((BinaryBitmapFont) (Object) stackIn_22_0).drawCentred(stackIn_22_1, stackIn_22_2, stackIn_22_3, stackIn_23_4, -1);
-        TileCaptureFlash.field_g.drawParagraph(st.field_e, 300, 360, 300, 100, 16776960, -1, 1, 0, 14);
-        WidgetWrapper.field_z.drawParagraph(st.field_e, 300, 340, 300, 100, 65793, -1, 1, 0, 14);
+        TileCaptureFlash.field_g.drawParagraph(MembershipBenefitsPriceSpriteState.field_e, 300, 360, 300, 100, 16776960, -1, 1, 0, 14);
+        WidgetWrapper.field_z.drawParagraph(MembershipBenefitsPriceSpriteState.field_e, 300, 340, 300, 100, 65793, -1, 1, 0, 14);
     }
 
     final void a(byte param0) {

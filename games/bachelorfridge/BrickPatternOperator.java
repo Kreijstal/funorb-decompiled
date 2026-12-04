@@ -241,7 +241,7 @@ final class BrickPatternOperator extends TextureOperator {
         var3 = var18;
         if (this.field_j.field_m) {
           var7 = 0;
-          for (var9 = tj.field_f[param0] + this.field_t; var9 < 0; var9 += 4096) {
+          for (var9 = ShapeRasterState.field_f[param0] + this.field_t; var9 < 0; var9 += 4096) {
           }
           while (var9 > 4096) {
             var9 -= 4096;

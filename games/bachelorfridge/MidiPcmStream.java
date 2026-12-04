@@ -710,12 +710,12 @@ final class MidiPcmStream extends PcmStream {
           }
           if (param2 != IconButtonMenuScreen.field_g) {
             if (param2 != AccountRequestField.field_d) {
-              tj.field_f = new int[param2];
+              ShapeRasterState.field_f = new int[param2];
               for (var4Lifetime1 = 0; param2 > var4Lifetime1; var4Lifetime1++) {
-                tj.field_f[var4Lifetime1] = (var4Lifetime1 << 12) / param2;
+                ShapeRasterState.field_f[var4Lifetime1] = (var4Lifetime1 << 12) / param2;
               }
             } else {
-              tj.field_f = MaskBlendOperator.field_k;
+              ShapeRasterState.field_f = MaskBlendOperator.field_k;
             }
             it.field_r = param2 - 1;
             IconButtonMenuScreen.field_g = param2;

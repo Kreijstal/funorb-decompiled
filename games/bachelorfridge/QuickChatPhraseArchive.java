@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class QuickChatPhraseArchive {
-    private pha field_d;
+    private WeightedObjectCache field_d;
     static int field_g;
     private ResourceArchive field_c;
     static int field_f;
@@ -38,7 +38,7 @@ final class QuickChatPhraseArchive {
         QuickChatPhraseDefinition var3;
         byte[] var4;
         QuickChatPhraseDefinition var3Lifetime1;
-        var3 = (QuickChatPhraseDefinition) (this.field_d.a(122, (long)param1));
+        var3 = (QuickChatPhraseDefinition) (this.field_d.getCachedValue(122, (long)param1));
         if (var3 != null) {
           return var3;
         }
@@ -57,7 +57,7 @@ final class QuickChatPhraseArchive {
         if (32768 <= param1) {
           var3Lifetime1.markGlobalResponseIds(true);
         }
-        this.field_d.a((long)param1, 1, var3Lifetime1);
+        this.field_d.putCachedValue((long)param1, 1, var3Lifetime1);
         return var3Lifetime1;
     }
 
@@ -71,7 +71,7 @@ final class QuickChatPhraseArchive {
         StringBuilder stackIn_15_1 = null;
         String stackIn_16_2 = null;
         RuntimeException decompiledCaughtException = null;
-        this.field_d = new pha(64);
+        this.field_d = new WeightedObjectCache(64);
         try {
           this.field_h = param2;
           this.field_c = param1;

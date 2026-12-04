@@ -186,7 +186,7 @@ final class BananarangAnimation extends EventAnimation {
     }
 
     final static void a(IntrusiveDeque param0, boolean param1, int param2, int param3, int param4, int param5) {
-        rea var6 = null;
+        BattleEffectParticle var6 = null;
         int var7 = 0;
         int var8 = 0;
         IntrusiveDeque var9 = null;
@@ -201,7 +201,7 @@ final class BananarangAnimation extends EventAnimation {
             var9 = (IntrusiveDeque) null;
             BananarangAnimation.a((IntrusiveDeque) null, true, 50, 90, 110, 28);
           }
-          var6 = (rea) (param0.beginForward((byte) 90));
+          var6 = (BattleEffectParticle) (param0.beginForward((byte) 90));
           while (var6 != null) {
             var7 = (326565 * (int)var6.field_j + 8357 * (int)var6.field_m & 630) + (var6.field_n >> 1);
             param2 = var6.field_i;
@@ -210,7 +210,7 @@ final class BananarangAnimation extends EventAnimation {
             }
             SoftwareRasterizer.addVerticalLine(((int)var6.field_m * param5 >> 16) + param3, -2 + param4 - (((int)var6.field_j - (int)var6.field_l) * param5 >> 16), 5, param2);
             SoftwareRasterizer.fillCircleAlpha(param3 + (int)var6.field_m, (int)var6.field_l + param4 - 2, (-var6.field_n + 128) / 12, param2, 256 - var7 >> 3);
-            var6 = (rea) (param0.nextForward(0));
+            var6 = (BattleEffectParticle) (param0.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

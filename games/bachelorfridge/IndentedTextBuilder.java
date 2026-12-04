@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rha {
+final class IndentedTextBuilder {
     private StringBuilder field_c;
     static Sprite[][] field_e;
     static String field_d;
@@ -146,7 +146,7 @@ final class rha {
           }
         }
         if (param1) {
-          rha.releaseStatics(-72);
+          IndentedTextBuilder.releaseStatics(-72);
         }
         var6Lifetime1 = WhirlpoolDigest.field_d - 140;
         if (var6Lifetime1 > 0) {
@@ -194,7 +194,7 @@ final class rha {
         }
     }
 
-    rha() {
+    IndentedTextBuilder() {
         this.field_c = new StringBuilder(1024);
         this.field_a = true;
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ap {
+final class ArchiveLoadingStep {
     String field_b;
     static Sprite field_c;
     String field_f;
@@ -19,7 +19,7 @@ final class ap {
           }
           return;
         }
-        ap.drawClippedHorizontalLine(57, -68, -47, 62, 23);
+        ArchiveLoadingStep.drawClippedHorizontalLine(57, -68, -47, 62, 23);
         if (DualLinkNode.field_l <= param1 &&
           param1 <= SnowAnimation.field_x) {
           param2 = IntHashTable.a(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
@@ -33,7 +33,7 @@ final class ap {
         field_c = null;
     }
 
-    private ap() throws Throwable {
+    private ArchiveLoadingStep() throws Throwable {
         throw new Error();
     }
 

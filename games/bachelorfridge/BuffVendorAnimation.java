@@ -25,18 +25,18 @@ final class BuffVendorAnimation extends EventAnimation {
     final static boolean e(byte param0) {
         if (param0 >= -124) {
           BuffVendorAnimation.a(-16L, 12, -52);
-          if (qt.field_l == null) {
+          if (CloseButtonSpriteState.field_l == null) {
             return false;
           }
-          if (qt.field_l.canUseAdaptiveSize(-8455)) {
+          if (CloseButtonSpriteState.field_l.canUseAdaptiveSize(-8455)) {
             return true;
           }
           return false;
         }
-        if (qt.field_l == null) {
+        if (CloseButtonSpriteState.field_l == null) {
           return false;
         }
-        if (qt.field_l.canUseAdaptiveSize(-8455)) {
+        if (CloseButtonSpriteState.field_l.canUseAdaptiveSize(-8455)) {
           return true;
         }
         return false;

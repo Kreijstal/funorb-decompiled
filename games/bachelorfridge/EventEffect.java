@@ -26,7 +26,7 @@ abstract class EventEffect extends IntrusiveNode {
 
     final static void a(String param0, int param1, Sprite param2) {
         try {
-          rr.field_r = param0;
+          AirstrikeProjectileAnimation.field_r = param0;
           if (param1 > -81) {
             String var4 = (String) null;
             EventEffect.setChatHeaderText(-97, -115, (String) null, -107, (String) null);

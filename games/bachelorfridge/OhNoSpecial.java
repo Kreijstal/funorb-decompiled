@@ -42,16 +42,16 @@ final class OhNoSpecial extends SpecialOrder {
           TileSpriteRevealEffect.a(param3, param4, param1, false, param5);
         } else {
           if (param4 - param1 < DualLinkNode.field_l) {
-            GameConnectionBootstrap.a(param0, param5, param3, param1, (byte) -115, param4);
+            GameConnectionBootstrap.fillClippedEllipseInRasterRows(param0, param5, param3, param1, (byte) -115, param4);
           } else {
             if (SnowAnimation.field_x < param1 + param4) {
-              GameConnectionBootstrap.a(param0, param5, param3, param1, (byte) -115, param4);
+              GameConnectionBootstrap.fillClippedEllipseInRasterRows(param0, param5, param3, param1, (byte) -115, param4);
             } else {
               if (param3 - param0 < SpriteTileOperator.field_q) {
-                GameConnectionBootstrap.a(param0, param5, param3, param1, (byte) -115, param4);
+                GameConnectionBootstrap.fillClippedEllipseInRasterRows(param0, param5, param3, param1, (byte) -115, param4);
               } else {
                 if (param3 + param0 > GreenCreatureParticleBurst.field_n) {
-                  GameConnectionBootstrap.a(param0, param5, param3, param1, (byte) -115, param4);
+                  GameConnectionBootstrap.fillClippedEllipseInRasterRows(param0, param5, param3, param1, (byte) -115, param4);
                 } else {
                   CartoonExplosionAnimation.fillEllipseInRasterRows(param3, param0, 0, param1, param5, param4);
                 }
@@ -61,7 +61,7 @@ final class OhNoSpecial extends SpecialOrder {
         }
     }
 
-    final static void a(int param0, int param1, Sprite param2, int param3, byte param4, int param5) {
+    final static void copyRasterPixelsToSprite(int param0, int param1, Sprite param2, int param3, byte param4, int param5) {
         int var6_int = 0;
         int var7 = 0;
         int var8 = 0;

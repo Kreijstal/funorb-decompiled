@@ -101,7 +101,7 @@ final class CreatureDetailsPanel {
             var8Lifetime1 = -(var7Lifetime1 >> 1) + mg.field_k;
             if (var4 >= 0) {
               if (var4 != ShoppingBagTutorialLesson.field_o.field_g) {
-                stackIn_43_0 = st.field_b;
+                stackIn_43_0 = MembershipBenefitsPriceSpriteState.field_b;
               } else {
                 stackIn_43_0 = hi.field_a;
               }
@@ -340,7 +340,7 @@ final class CreatureDetailsPanel {
             }
           }
         }
-        stackIn_42_0 = qt.field_m;
+        stackIn_42_0 = CloseButtonSpriteState.field_m;
         stackIn_42_1 = 510;
         stackIn_42_2 = 142;
         stackIn_43_3 = (!this.field_d.field_T) ? 16764160 : 16777215;

@@ -17,13 +17,13 @@ final class vj extends pu {
         int var3Lifetime1;
         if (param0 != 1) {
           var3 = -80 / ((param2 - 82) / 44);
-          return tj.field_e[param0];
+          return ShapeRasterState.field_e[param0];
         }
         if (CreatureActor.isLeapYear(30, param1)) {
           return 29;
         }
         var3Lifetime1 = -80 / ((param2 - 82) / 44);
-        return tj.field_e[param0];
+        return ShapeRasterState.field_e[param0];
     }
 
     public static void releaseStatics(int param0) {

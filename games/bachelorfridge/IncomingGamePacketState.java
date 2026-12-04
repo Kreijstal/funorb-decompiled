@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ri {
+final class IncomingGamePacketState {
     static int field_c;
     static ne field_b;
     static int field_a;
@@ -9,7 +9,7 @@ final class ri {
 
     public static void releaseStatics(boolean param0) {
         if (param0) {
-          ri.releaseStatics(false);
+          IncomingGamePacketState.releaseStatics(false);
           field_b = null;
           return;
         }
