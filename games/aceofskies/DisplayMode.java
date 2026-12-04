@@ -18,7 +18,7 @@ final class DisplayMode {
         }
     }
 
-    final static boolean a(int param0) {
+    final static boolean ensureIncomingPacketPayload(int param0) {
         if (~ArchiveRequest.field_s == param0) {
           if (!RasterStateSnapshot.a(1, true)) {
             return false;

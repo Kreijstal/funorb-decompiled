@@ -12,7 +12,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (this.hasMissingInput(26921)) {
             return null;
           }
-          if (kh.correctedCurrentTimeMillis(-104) >= this.field_a + 350L) {
+          if (MonotonicClientClock.correctedCurrentTimeMillis(-104) >= this.field_a + 350L) {
             return this.evaluateValidationMessage(8192);
           }
           return null;
@@ -20,43 +20,43 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput(26921)) {
           return null;
         }
-        if (kh.correctedCurrentTimeMillis(-104) >= this.field_a + 350L) {
+        if (MonotonicClientClock.correctedCurrentTimeMillis(-104) >= this.field_a + 350L) {
           return this.evaluateValidationMessage(8192);
         }
         return null;
     }
 
-    abstract pt evaluateValidationStatus(int param0);
+    abstract AccountValidationOutcome evaluateValidationStatus(int param0);
 
     public final void recordInputChange(byte param0) {
         if (param0 <= 62) {
           this.evaluateValidationMessage(-122);
-          this.field_a = kh.correctedCurrentTimeMillis(-74);
+          this.field_a = MonotonicClientClock.correctedCurrentTimeMillis(-74);
           return;
         }
-        this.field_a = kh.correctedCurrentTimeMillis(-74);
+        this.field_a = MonotonicClientClock.correctedCurrentTimeMillis(-74);
     }
 
     abstract String evaluateValidationMessage(int param0);
 
-    public final pt getValidationStatus(boolean param0) {
+    public final AccountValidationOutcome getValidationStatus(boolean param0) {
         if (this.hasMissingInput(26921)) {
           return GameAppletShell.field_o;
         }
         if (!param0) {
           this.recordInputChange((byte) 120);
-          if (!(kh.correctedCurrentTimeMillis(-113) >= (this.field_a + 350L))) {
+          if (!(MonotonicClientClock.correctedCurrentTimeMillis(-113) >= (this.field_a + 350L))) {
             return HardwareOpenGlRenderer.field_Pc;
           }
           return this.evaluateValidationStatus(0);
         }
-        if (!(kh.correctedCurrentTimeMillis(-113) >= (this.field_a + 350L))) {
+        if (!(MonotonicClientClock.correctedCurrentTimeMillis(-113) >= (this.field_a + 350L))) {
           return HardwareOpenGlRenderer.field_Pc;
         }
         return this.evaluateValidationStatus(0);
     }
 
-    public static void b(byte param0) {
+    public static void clearDebouncedValidatorMessage(byte param0) {
         field_b = null;
         if (param0 != -90) {
           String var2 = (String) null;
@@ -74,24 +74,24 @@ abstract class DebouncedFieldValidator implements FieldValidator {
             if (param1 != 8) {
             } else {
               if (!TextureCoordinateGenerationMode.field_a) {
-                param2 = id.field_e;
+                param2 = EmailAvailabilityRequest.field_e;
               } else {
                 param2 = QuickChatPhraseDefinition.field_p;
               }
               param1 = 2;
-              OpenGlMaterialEffectManager.field_b.setAccountAndClearPassword(se.field_a, 122);
+              OpenGlMaterialEffectManager.field_b.setAccountAndClearPassword(ContactUpdatesAndLoginState.field_a, 122);
             }
             boolean var4 = true;
             if (10 == param1) {
-              bt.a(10);
+              InstructionsAndAccountPromptText.a(10);
               var4 = false;
             }
             if (var4) {
               if (IntKeyLookup.field_a) {
-                param2 = sn.substituteIndexedPlaceholders(LabeledWidgetContainer.field_v, 107, new String[]{param2});
+                param2 = TextSubstitutionAndClockState.substituteIndexedPlaceholders(LabeledWidgetContainer.field_v, 107, new String[]{param2});
               }
               if (HardwareTextureFallbackEffect.field_f) {
-                param2 = sl.field_n;
+                param2 = FramedTextFieldPainter.field_n;
               }
               InstrumentPatch.field_m.showResult((byte) -117, param1, param2);
             }

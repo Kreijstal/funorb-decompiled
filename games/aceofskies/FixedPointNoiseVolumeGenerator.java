@@ -90,9 +90,9 @@ abstract class FixedPointNoiseVolumeGenerator {
           FixedPointNoiseVolumeGenerator.buildFractalNoiseVolume(121, 109, 0.5157560110092163f, (NoisePlaneSampler) null, 51, 109, -0.17956805229187012f, 1.0828834772109985f, -1.4294534921646118f, 111, 0.21281719207763672f);
         }
         StripedProgressWidget.field_t = false;
-        CommonUiArchiveAndFontState.a(-1, 20665);
+        CommonUiArchiveAndFontState.setAccountActionCode(-1, 20665);
         OpenGlEffectTextureData.field_c = DiskCacheWorker.field_h;
-        ht.field_k = DiskCacheWorker.field_h;
+        FullscreenUnavailableAndAccountState.field_k = DiskCacheWorker.field_h;
     }
 
     public static void clearNoiseGeneratorStatics(boolean param0) {

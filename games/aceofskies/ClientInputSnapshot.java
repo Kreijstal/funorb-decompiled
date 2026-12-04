@@ -10,18 +10,18 @@ final class ClientInputSnapshot {
 
     final static void snapshotClientInput(int param0) {
         Throwable decompiledCaughtException = null;
-        Object var1 = ho.field_b;
+        Object var1 = PointerListenerState.field_b;
         synchronized (var1) {
           HardwareNormalCubeMapEffect.field_g = HardwareNormalCubeMapEffect.field_g + 1;
-          vu.heldMouseButton = AccountNameAvailabilityValidator.field_g;
-          ic.field_b = sj.field_a;
+          RendererContextState.heldMouseButton = AccountNameAvailabilityValidator.field_g;
+          EndGameCaptionState.field_b = PointerAndTextureVariantState.field_a;
           HardwareUnlitEffect.field_g = TurbulenceNoiseVolume.field_m;
           MatchingFieldValidator.pointerMoved = OpenGlDisplayListBlock.field_b;
           OpenGlDisplayListBlock.field_b = false;
-          OpenGlShaderObject.pressedMouseButton = me.field_b;
-          ln.field_c = CommonUiAssetLoader.field_a;
-          lq.field_a = SteeringMode.field_e;
-          me.field_b = 0;
+          OpenGlShaderObject.pressedMouseButton = InstructionsCaptionAndCounter.field_b;
+          PasswordInstructionsAndReloadLabels.field_c = CommonUiAssetLoader.field_a;
+          AppletCookieAndAudioGroupSupport.field_a = SteeringMode.field_e;
+          InstructionsCaptionAndCounter.field_b = 0;
           int var2 = -26 / ((param0 - 11) / 61);
         }
     }

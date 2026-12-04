@@ -6,7 +6,7 @@ final class Direct3DCubeTexture extends Direct3DTexture implements HardwareCubeT
     private int field_g;
 
     public final void bindTexture(byte param0) {
-        this.field_c.a((Direct3DTexture) (this), (byte) 73);
+        this.field_c.bindTextureAndFilter((Direct3DTexture) (this), (byte) 73);
         if (param0 != -50) {
           this.bindTexture((byte) -19);
         }

@@ -26,7 +26,7 @@ final class SeededGradientNoiseSampler extends NoisePlaneSampler {
           float var19 = -var18 + 1.0f;
           var16 = var16 & var14;
           var17 = var17 & var14;
-          float var20 = LoginPanel.a(var18, -59);
+          float var20 = LoginPanel.quinticSmoothstep(var18, -59);
           int var21 = this.field_d[var16];
           int var22 = this.field_d[var17];
           int var23 = 0;
@@ -42,7 +42,7 @@ final class SeededGradientNoiseSampler extends NoisePlaneSampler {
             float var28 = -var27 + 1.0f;
             var26 = var26 & var13;
             var25 = var25 & var13;
-            float var29 = LoginPanel.a(var27, -87);
+            float var29 = LoginPanel.quinticSmoothstep(var27, -87);
             int var30 = this.field_d[var21 + var25];
             int var31 = this.field_d[var21 + var26];
             int var32 = this.field_d[var22 + var25];
@@ -54,11 +54,11 @@ final class SeededGradientNoiseSampler extends NoisePlaneSampler {
               float var38 = var35 - (float)var36;
               float var39 = -var38 + 1.0f;
               var37 = var37 & var12_int;
-              float var40 = LoginPanel.a(var38, -81);
+              float var40 = LoginPanel.quinticSmoothstep(var38, -81);
               var36 = var36 & var12_int;
               int incrementValue$1 = param8;
               param8++;
-              param9[incrementValue$1] = LevelRingSpriteDataState.interpolateNoiseSample(var20, 26921, LevelRingSpriteDataState.interpolateNoiseSample(var29, 26921, LevelRingSpriteDataState.interpolateNoiseSample(var40, 26921, ViewportSizingController.computeGradientDotProduct(var38, var18, -87, var27, pg.bitwiseAnd(7, this.field_d[var37 + var33])), ViewportSizingController.computeGradientDotProduct(var39, var18, -98, var27, pg.bitwiseAnd(7, this.field_d[var36 + var33]))), LevelRingSpriteDataState.interpolateNoiseSample(var40, 26921, ViewportSizingController.computeGradientDotProduct(var38, var18, -116, var28, pg.bitwiseAnd(7, this.field_d[var32 + var37])), ViewportSizingController.computeGradientDotProduct(var39, var18, -115, var28, pg.bitwiseAnd(this.field_d[var32 + var36], 7)))), LevelRingSpriteDataState.interpolateNoiseSample(var29, 26921, LevelRingSpriteDataState.interpolateNoiseSample(var40, 26921, ViewportSizingController.computeGradientDotProduct(var38, var19, -47, var27, pg.bitwiseAnd(this.field_d[var31 + var37], 7)), ViewportSizingController.computeGradientDotProduct(var39, var19, -111, var27, pg.bitwiseAnd(7, this.field_d[var31 + var36]))), LevelRingSpriteDataState.interpolateNoiseSample(var40, 26921, ViewportSizingController.computeGradientDotProduct(var38, var19, -85, var28, pg.bitwiseAnd(this.field_d[var37 + var30], 7)), ViewportSizingController.computeGradientDotProduct(var39, var19, -35, var28, pg.bitwiseAnd(this.field_d[var30 + var36], 7))))) * param1;
+              param9[incrementValue$1] = LevelRingSpriteDataState.interpolateNoiseSample(var20, 26921, LevelRingSpriteDataState.interpolateNoiseSample(var29, 26921, LevelRingSpriteDataState.interpolateNoiseSample(var40, 26921, ViewportSizingController.computeGradientDotProduct(var38, var18, -87, var27, CanvasListenerRegistration.bitwiseAnd(7, this.field_d[var37 + var33])), ViewportSizingController.computeGradientDotProduct(var39, var18, -98, var27, CanvasListenerRegistration.bitwiseAnd(7, this.field_d[var36 + var33]))), LevelRingSpriteDataState.interpolateNoiseSample(var40, 26921, ViewportSizingController.computeGradientDotProduct(var38, var18, -116, var28, CanvasListenerRegistration.bitwiseAnd(7, this.field_d[var32 + var37])), ViewportSizingController.computeGradientDotProduct(var39, var18, -115, var28, CanvasListenerRegistration.bitwiseAnd(this.field_d[var32 + var36], 7)))), LevelRingSpriteDataState.interpolateNoiseSample(var29, 26921, LevelRingSpriteDataState.interpolateNoiseSample(var40, 26921, ViewportSizingController.computeGradientDotProduct(var38, var19, -47, var27, CanvasListenerRegistration.bitwiseAnd(this.field_d[var31 + var37], 7)), ViewportSizingController.computeGradientDotProduct(var39, var19, -111, var27, CanvasListenerRegistration.bitwiseAnd(7, this.field_d[var31 + var36]))), LevelRingSpriteDataState.interpolateNoiseSample(var40, 26921, ViewportSizingController.computeGradientDotProduct(var38, var19, -85, var28, CanvasListenerRegistration.bitwiseAnd(this.field_d[var37 + var30], 7)), ViewportSizingController.computeGradientDotProduct(var39, var19, -35, var28, CanvasListenerRegistration.bitwiseAnd(this.field_d[var30 + var36], 7))))) * param1;
             }
             var23++;
           }

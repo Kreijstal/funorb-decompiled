@@ -498,7 +498,7 @@ final class ResourceArchive {
             RuntimeException stackIn_38_0 = var11_ref_RuntimeException;
             StringBuilder stackIn_38_1 = new StringBuilder();
             boolean stackIn_39_2 = (param1 != null);
-            throw PcmOutputWorker.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(lj.computeCrc32Prefix(-124, var9, var9.length)).append(" ").append(lj.computeCrc32Prefix(-118, var9, var9.length - 2)).append(" ").append(this.index.field_g[param2]).append(" ").append(this.index.field_t).toString());
+            throw PcmOutputWorker.wrapClientException((Throwable) ((Object) stackIn_38_0), ((StringBuilder) (Object) stackIn_38_1).append(stackIn_39_2).append(" ").append(param2).append(" ").append(var9.length).append(" ").append(ToggleBoxPainter.computeCrc32Prefix(-124, var9, var9.length)).append(" ").append(ToggleBoxPainter.computeCrc32Prefix(-118, var9, var9.length - 2)).append(" ").append(this.index.field_g[param2]).append(" ").append(this.index.field_t).toString());
           }
           if (this.discardPackedGroups) {
             this.packedGroups[param2] = null;

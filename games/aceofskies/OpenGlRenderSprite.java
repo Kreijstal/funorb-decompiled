@@ -17,13 +17,13 @@ final class OpenGlRenderSprite extends RenderSprite {
 
     final void drawBlended(int x, int y, int blendMode, int argb, int param4) {
         this.field_j.setLinearFiltering(false, -128);
-        this.field_g.g(1025208104);
-        this.field_g.b((byte) -113, param4);
+        this.field_g.prepareOpenGlSpriteDrawing(1025208104);
+        this.field_g.setOpenGlBlendMode((byte) -113, param4);
         jaggl.OpenGL.glColor4ub((byte)(argb >> 16), (byte)(argb >> 8), (byte)argb, (byte)(argb >> 24));
         x = x + this.field_c;
         y = y + this.field_a;
         if (this.field_f != null) {
-          this.a(false, blendMode);
+          this.configureSpriteMaskTextureUnit(false, blendMode);
           this.field_f.setLinearFiltering(false, -128);
           jaggl.OpenGL.glBegin(7);
           jaggl.OpenGL.glMultiTexCoord2f(33985, 0.0f, this.field_j.field_p);
@@ -39,10 +39,10 @@ final class OpenGlRenderSprite extends RenderSprite {
           jaggl.OpenGL.glTexCoord2f(this.field_j.field_r, this.field_j.field_p);
           jaggl.OpenGL.glVertex2i(this.field_j.field_q + x, y);
           jaggl.OpenGL.glEnd();
-          this.b(118);
+          this.restoreSpriteMaskTextureUnit(118);
         } else {
           this.field_g.bindTextureOnActiveStage(this.field_j, 1);
-          this.field_g.a(blendMode, (byte) -39);
+          this.field_g.setOpenGlTextureCombineMode(blendMode, (byte) -39);
           jaggl.OpenGL.glBegin(7);
           jaggl.OpenGL.glTexCoord2f(0.0f, this.field_j.field_p);
           jaggl.OpenGL.glVertex2i(x, y);
@@ -95,10 +95,10 @@ final class OpenGlRenderSprite extends RenderSprite {
         float var11Lifetime1 = param4 + (-param0 + param2);
         this.field_j.setLinearFiltering((1 & param9) != 0 ? true : false, -128);
         float var12Lifetime1 = param3 + (-param1 + param5);
-        this.field_g.g(1025208104);
+        this.field_g.prepareOpenGlSpriteDrawing(1025208104);
         this.field_g.bindTextureOnActiveStage(this.field_j, 1);
-        this.field_g.b((byte) -126, param8);
-        this.field_g.a(param6, (byte) -39);
+        this.field_g.setOpenGlBlendMode((byte) -126, param8);
+        this.field_g.setOpenGlTextureCombineMode(param6, (byte) -39);
         jaggl.OpenGL.glColor4ub((byte)(param7 >> 16), (byte)(param7 >> 8), (byte)param7, (byte)(param7 >> 24));
         jaggl.OpenGL.glBegin(7);
         jaggl.OpenGL.glTexCoord2f(0.0f, this.field_j.field_p);
@@ -116,10 +116,10 @@ final class OpenGlRenderSprite extends RenderSprite {
         if (param1 > -87) {
           field_l = (int[]) null;
         }
-        ld.field_b = 1000000000L / (long)param0;
+        AccountResultAndClientResetState.field_b = 1000000000L / (long)param0;
     }
 
-    private final void b(int param0) {
+    private final void restoreSpriteMaskTextureUnit(int param0) {
         this.field_g.selectOpenGlTextureUnit(false, 1);
         this.field_g.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
         this.field_g.setTextureCombineOperations(8448, -26625, 8448);
@@ -132,7 +132,7 @@ final class OpenGlRenderSprite extends RenderSprite {
         this.field_g.setOpenGlColorCombineArgument(34168, 768, 34176, 1);
     }
 
-    private final void a(boolean param0, int param1) {
+    private final void configureSpriteMaskTextureUnit(boolean param0, int param1) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         this.field_g.selectOpenGlTextureUnit(param0, 1);
         this.field_g.bindTextureOnActiveStage(this.field_j, 1);
@@ -184,8 +184,8 @@ final class OpenGlRenderSprite extends RenderSprite {
         OpenGlSpriteTexture stackIn_2_0 = this.field_j;
         boolean stackIn_3_1 = ((param7 & 1) == 0) ? false : true;
         ((OpenGlSpriteTexture) (Object) stackIn_2_0).setLinearFiltering(stackIn_3_1, -128);
-        this.field_g.g(1025208104);
-        this.field_g.b((byte) -97, param6);
+        this.field_g.prepareOpenGlSpriteDrawing(1025208104);
+        this.field_g.setOpenGlBlendMode((byte) -97, param6);
         jaggl.OpenGL.glColor4ub((byte)(param5 >> 16), (byte)(param5 >> 8), (byte)param5, (byte)(param5 >> 24));
         if (this.field_e) {
           float var9 = (float)destinationWidth / (float)this.getFullWidth();
@@ -195,7 +195,7 @@ final class OpenGlRenderSprite extends RenderSprite {
           float var13 = var11 + (float)this.field_j.field_q * var9;
           float var14 = (float)this.field_j.field_o * var10 + var12;
           if (null != this.field_f) {
-            this.a(false, param4);
+            this.configureSpriteMaskTextureUnit(false, param4);
             this.field_f.setLinearFiltering(true, -128);
             jaggl.OpenGL.glBegin(7);
             jaggl.OpenGL.glMultiTexCoord2f(33985, 0.0f, this.field_j.field_p);
@@ -211,10 +211,10 @@ final class OpenGlRenderSprite extends RenderSprite {
             jaggl.OpenGL.glTexCoord2f(this.field_j.field_r, this.field_j.field_p);
             jaggl.OpenGL.glVertex2f(var13, var12);
             jaggl.OpenGL.glEnd();
-            this.b(85);
+            this.restoreSpriteMaskTextureUnit(85);
           } else {
             this.field_g.bindTextureOnActiveStage(this.field_j, 1);
-            this.field_g.a(param4, (byte) -39);
+            this.field_g.setOpenGlTextureCombineMode(param4, (byte) -39);
             jaggl.OpenGL.glBegin(7);
             jaggl.OpenGL.glTexCoord2f(0.0f, this.field_j.field_p);
             jaggl.OpenGL.glVertex2f(var11, var12);
@@ -228,7 +228,7 @@ final class OpenGlRenderSprite extends RenderSprite {
           }
         } else if (null == this.field_f) {
           this.field_g.bindTextureOnActiveStage(this.field_j, 1);
-          this.field_g.a(param4, (byte) -39);
+          this.field_g.setOpenGlTextureCombineMode(param4, (byte) -39);
           jaggl.OpenGL.glBegin(7);
           jaggl.OpenGL.glTexCoord2f(0.0f, this.field_j.field_p);
           jaggl.OpenGL.glVertex2i(x, y);
@@ -240,7 +240,7 @@ final class OpenGlRenderSprite extends RenderSprite {
           jaggl.OpenGL.glVertex2i(destinationWidth + x, y);
           jaggl.OpenGL.glEnd();
         } else {
-          this.a(false, param4);
+          this.configureSpriteMaskTextureUnit(false, param4);
           this.field_f.setLinearFiltering(true, -128);
           jaggl.OpenGL.glBegin(7);
           jaggl.OpenGL.glMultiTexCoord2f(33985, 0.0f, this.field_j.field_p);
@@ -256,7 +256,7 @@ final class OpenGlRenderSprite extends RenderSprite {
           jaggl.OpenGL.glTexCoord2f(this.field_j.field_r, this.field_j.field_p);
           jaggl.OpenGL.glVertex2i(x + destinationWidth, y);
           jaggl.OpenGL.glEnd();
-          this.b(123);
+          this.restoreSpriteMaskTextureUnit(123);
         }
     }
 
@@ -264,7 +264,7 @@ final class OpenGlRenderSprite extends RenderSprite {
         return this.field_j.field_o;
     }
 
-    public static void a(int param0) {
+    public static void clearOpenGlSpriteSharedAssets(int param0) {
         if (param0 > -127) {
           int[] var2 = (int[]) null;
           OpenGlRenderSprite.a(124, 122, 112, -109, 59, (int[]) null, 37, -107, -100);
@@ -382,13 +382,13 @@ final class OpenGlRenderSprite extends RenderSprite {
                         var18 = -1 + (TriangleRasterViewport.field_b - var17);
                       }
                       if (var17 >= 0) {
-                        ut.a(var18, (byte) -96, param5, param8, var17 + var16Lifetime2);
+                        ClientUpdateNoticeState.blendHalfOpacityRasterSpan(var18, (byte) -96, param5, param8, var17 + var16Lifetime2);
                       } else {
-                        ut.a(var18 + var17, (byte) -96, param5, param8, var16Lifetime2);
+                        ClientUpdateNoticeState.blendHalfOpacityRasterSpan(var18 + var17, (byte) -96, param5, param8, var16Lifetime2);
                       }
                     } else if (var17 >= 0 &&
                       TriangleRasterViewport.field_b > var17) {
-                      ut.a(var18, (byte) -96, param5, param8, var17 + var16Lifetime2);
+                      ClientUpdateNoticeState.blendHalfOpacityRasterSpan(var18, (byte) -96, param5, param8, var17 + var16Lifetime2);
                     }
                   }
                   param6++;
@@ -431,13 +431,13 @@ final class OpenGlRenderSprite extends RenderSprite {
                     var17Lifetime1 = -1 + (-var16Lifetime1 + TriangleRasterViewport.field_b);
                   }
                   if (var16Lifetime1 >= 0) {
-                    ut.a(var17Lifetime1, (byte) -96, param5, param8, var16Lifetime1 + var15Lifetime1);
+                    ClientUpdateNoticeState.blendHalfOpacityRasterSpan(var17Lifetime1, (byte) -96, param5, param8, var16Lifetime1 + var15Lifetime1);
                   } else {
-                    ut.a(var17Lifetime1 + var16Lifetime1, (byte) -96, param5, param8, var15Lifetime1);
+                    ClientUpdateNoticeState.blendHalfOpacityRasterSpan(var17Lifetime1 + var16Lifetime1, (byte) -96, param5, param8, var15Lifetime1);
                   }
                 } else if (var16Lifetime1 >= 0 &&
                   TriangleRasterViewport.field_b > var16Lifetime1) {
-                  ut.a(var17Lifetime1, (byte) -96, param5, param8, var16Lifetime1 + var15Lifetime1);
+                  ClientUpdateNoticeState.blendHalfOpacityRasterSpan(var17Lifetime1, (byte) -96, param5, param8, var16Lifetime1 + var15Lifetime1);
                 }
               }
               param6++;

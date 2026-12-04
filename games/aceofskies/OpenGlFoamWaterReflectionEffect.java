@@ -8,7 +8,7 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
     private OpenGlRendererShaderProgram field_k;
     private boolean field_l;
     static Random gameRandom;
-    private qe field_h;
+    private LegacyOpenGlWaterTextureBank field_h;
     static int nextMenuId;
     static int field_g;
     static IntrusiveDeque field_j;
@@ -25,7 +25,7 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
         if (param0) {
           return;
         }
-        LegacyOpenGlCubeTexture var3 = this.field_a.c(true);
+        LegacyOpenGlCubeTexture var3 = this.field_a.getCurrentLegacyCubeTexture(true);
         if (!this.field_e) {
           return;
         }
@@ -75,7 +75,7 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
         }
     }
 
-    final static int b(int param0) {
+    final static int getStartupAudioBufferMillis(int param0) {
         if (param0 != 15) {
           return 114;
         }
@@ -87,7 +87,7 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
         try {
           if (!this.field_l) {
             this.field_a.bindTextureOnActiveStage(param2, param1 + 1486691001);
-            this.field_a.a(param0, (byte) -39);
+            this.field_a.setOpenGlTextureCombineMode(param0, (byte) -39);
           }
           if (param1 == -1486691000) {
             return;
@@ -185,7 +185,7 @@ final class OpenGlFoamWaterReflectionEffect extends OpenGlMaterialEffect {
         }
     }
 
-    OpenGlFoamWaterReflectionEffect(OpenGlRenderer param0, qe param1) {
+    OpenGlFoamWaterReflectionEffect(OpenGlRenderer param0, LegacyOpenGlWaterTextureBank param1) {
         super(param0);
         this.field_l = false;
         this.field_e = false;

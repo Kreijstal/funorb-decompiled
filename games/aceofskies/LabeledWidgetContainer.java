@@ -12,7 +12,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
     private int field_z;
     private int field_x;
 
-    final static int a(String param0, byte param1) {
+    final static int getNativeLibraryLoadProgress(String param0, byte param1) {
         String stackIn_46_2 = null;
         Throwable decompiledCaughtException = null;
         File var12 = null;
@@ -32,15 +32,15 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             return stackIn_10_0;
           }
           String var3 = SectorCacheStore.field_g + var11;
-          if (!rj.field_b.hasFileName(var3, -126, "")) {
+          if (!NativeLibraryArchiveAndMembershipState.field_b.hasFileName(var3, -126, "")) {
             int stackIn_13_0 = -1;
             return stackIn_13_0;
           }
-          if (!rj.field_b.tryLoadGroupByName(var3, -14012)) {
-            int stackIn_16_0 = rj.field_b.getGroupLoadPercentByName(var3, (byte) -79);
+          if (!NativeLibraryArchiveAndMembershipState.field_b.tryLoadGroupByName(var3, -14012)) {
+            int stackIn_16_0 = NativeLibraryArchiveAndMembershipState.field_b.getGroupLoadPercentByName(var3, (byte) -79);
             return stackIn_16_0;
           }
-          byte[] var15 = rj.field_b.getFileByName(var3, (byte) -71, "");
+          byte[] var15 = NativeLibraryArchiveAndMembershipState.field_b.getFileByName(var3, (byte) -71, "");
           byte[] var13 = var15;
           byte[] var4 = var13;
           int var6 = -26 / ((param1 + 35) / 33);
@@ -58,7 +58,7 @@ final class LabeledWidgetContainer extends SingleChildWidgetContainer {
             boolean decompiledFrameRemainder0 = true;
             boolean decompiledFrameCompleted0 = true;
             boolean var7 = true;
-            byte[] var16 = ee.a(true, var12);
+            byte[] var16 = LegacyOpenGlCubeTextureProvider.readEntireFile(true, var12);
             byte[] var14 = var16;
             byte[] var8 = var14;
             if (var8 != null &&

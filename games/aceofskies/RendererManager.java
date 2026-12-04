@@ -4,11 +4,11 @@
 final class RendererManager {
     private boolean field_d;
     static SpriteData bulletSpriteData;
-    private vu field_e;
+    private RendererContextState field_e;
     static int field_f;
     static int field_c;
     private TextureProvider field_b;
-    private sn[] field_g;
+    private TextSubstitutionAndClockState[] field_g;
 
     public static void clearStaticReferences(boolean param0) {
         bulletSpriteData = null;
@@ -25,14 +25,14 @@ final class RendererManager {
             HardwareOpenGlRenderer var4 = (HardwareOpenGlRenderer) null;
             RendererManager.a((byte) -63, 59, (byte[]) null, (HardwareOpenGlRenderer) null);
           }
-          vu var3 = this.field_e;
+          RendererContextState var3 = this.field_e;
           if (var3 == null ||
             !this.field_d ||
             param0 != var3.field_b) {
             this.a(param0, 91);
           }
           if (null != this.field_e) {
-            this.field_e.field_c.advanceRendererTime((int)(-this.field_e.field_a + kh.correctedCurrentTimeMillis(-104)));
+            this.field_e.field_c.advanceRendererTime((int)(-this.field_e.field_a + MonotonicClientClock.correctedCurrentTimeMillis(-104)));
           }
           if (this.field_e != null && (var3 == null ||
             this.field_e.field_c != var3.field_c)) {
@@ -113,7 +113,7 @@ final class RendererManager {
     }
 
     RendererManager(int param0, int param1, TextureProvider param2) {
-        this(RendererBitmapFont.a(param0, 1), ProxySocketConnector.a(param1, (byte) 118), param2, pt.field_b, IntrusiveDequeCursor.a(false));
+        this(RendererBitmapFont.a(param0, 1), ProxySocketConnector.a(param1, (byte) 118), param2, AccountValidationOutcome.field_b, IntrusiveDequeCursor.a(false));
     }
 
     private final void a(java.awt.Canvas param0, int param1) {
@@ -125,13 +125,13 @@ final class RendererManager {
         int var10 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           var3 = null;
-          sn[] var4 = this.field_g;
+          TextSubstitutionAndClockState[] var4 = this.field_g;
           if (param1 <= 55) {
-            this.field_e = (vu) null;
+            this.field_e = (RendererContextState) null;
           }
           for (int var5 = 0; var5 < var4.length; var5++) {
             boolean decompiledFrameRemainder0 = true;
-            sn var6 = var4[var5];
+            TextSubstitutionAndClockState var6 = var4[var5];
             if (var6.field_b) {
               int var7_int = var6.field_d;
               if (var7_int != 0) {
@@ -139,7 +139,7 @@ final class RendererManager {
                   if (!CommonUiArchiveAndFontState.field_d.ensureIndexLoaded((byte) -90)) {
                     return;
                   }
-                  var7_int = LabeledWidgetContainer.a("hw3d", (byte) -95);
+                  var7_int = LabeledWidgetContainer.getNativeLibraryLoadProgress("hw3d", (byte) -95);
                   if (-1 == var7_int) {
                     var6.field_b = false;
                     decompiledFrameRemainder0 = false;
@@ -148,7 +148,7 @@ final class RendererManager {
                     if (var7_int < 100) {
                       return;
                     }
-                    var8_int = LabeledWidgetContainer.a("jaclib", (byte) 49);
+                    var8_int = LabeledWidgetContainer.getNativeLibraryLoadProgress("jaclib", (byte) 49);
                     if (var8_int == -1) {
                       var6.field_b = false;
                       decompiledFrameRemainder0 = false;
@@ -157,7 +157,7 @@ final class RendererManager {
                       if (var8_int < 100) {
                         return;
                       }
-                      var9 = LabeledWidgetContainer.a("jaggl", (byte) -75);
+                      var9 = LabeledWidgetContainer.getNativeLibraryLoadProgress("jaggl", (byte) -75);
                       if (var9 == -1) {
                         var6.field_b = false;
                         decompiledFrameRemainder0 = false;
@@ -170,7 +170,7 @@ final class RendererManager {
                   if (!CommonUiArchiveAndFontState.field_d.ensureIndexLoaded((byte) -44)) {
                     return;
                   }
-                  var7_int = LabeledWidgetContainer.a("jaclib", (byte) -120);
+                  var7_int = LabeledWidgetContainer.getNativeLibraryLoadProgress("jaclib", (byte) -120);
                   if (var7_int == -1) {
                     var6.field_b = false;
                     decompiledFrameRemainder0 = false;
@@ -179,7 +179,7 @@ final class RendererManager {
                     if (var7_int < 100) {
                       return;
                     }
-                    var8_int = LabeledWidgetContainer.a("jaggl", (byte) -80);
+                    var8_int = LabeledWidgetContainer.getNativeLibraryLoadProgress("jaggl", (byte) -80);
                     if (var8_int == -1) {
                       var6.field_b = false;
                       decompiledFrameRemainder0 = false;
@@ -191,7 +191,7 @@ final class RendererManager {
                   if (!CommonUiArchiveAndFontState.field_d.ensureIndexLoaded((byte) 116)) {
                     return;
                   }
-                  var7_int = LabeledWidgetContainer.a("jaclib", (byte) 12);
+                  var7_int = LabeledWidgetContainer.getNativeLibraryLoadProgress("jaclib", (byte) 12);
                   if (var7_int == -1) {
                     var6.field_b = false;
                     decompiledFrameRemainder0 = false;
@@ -200,7 +200,7 @@ final class RendererManager {
                     if (var7_int < 100) {
                       return;
                     }
-                    var8_int = LabeledWidgetContainer.a("jagdx", (byte) 47);
+                    var8_int = LabeledWidgetContainer.getNativeLibraryLoadProgress("jagdx", (byte) 47);
                     if (var8_int == -1) {
                       var6.field_b = false;
                       decompiledFrameRemainder0 = false;
@@ -209,7 +209,7 @@ final class RendererManager {
                       if (var8_int < 100) {
                         return;
                       }
-                      var9 = LabeledWidgetContainer.a("hw3d", (byte) 1);
+                      var9 = LabeledWidgetContainer.getNativeLibraryLoadProgress("hw3d", (byte) 1);
                       if (var9 == -1) {
                         var6.field_b = false;
                         decompiledFrameRemainder0 = false;
@@ -225,7 +225,7 @@ final class RendererManager {
                   if (!CommonUiArchiveAndFontState.field_d.ensureIndexLoaded((byte) -39)) {
                     return;
                   }
-                  var7_int = LabeledWidgetContainer.a("jaclib", (byte) 74);
+                  var7_int = LabeledWidgetContainer.getNativeLibraryLoadProgress("jaclib", (byte) 74);
                   if (var7_int == -1) {
                     var6.field_b = false;
                     decompiledFrameRemainder0 = false;
@@ -234,7 +234,7 @@ final class RendererManager {
                     if (100 > var7_int) {
                       return;
                     }
-                    var8_int = LabeledWidgetContainer.a("sw3d", (byte) 41);
+                    var8_int = LabeledWidgetContainer.getNativeLibraryLoadProgress("sw3d", (byte) 41);
                     if (var8_int == -1) {
                       var6.field_b = false;
                       decompiledFrameRemainder0 = false;
@@ -255,15 +255,15 @@ final class RendererManager {
                   }
                   if (var6.field_d == this.field_e.field_d.field_d &&
                     null != this.field_e.field_c) {
-                    var3 = this.field_e.a((byte) 38);
-                    this.field_e.field_c.a(-9);
+                    var3 = this.field_e.captureRendererSnapshotOnce((byte) 38);
+                    this.field_e.field_c.clearRendererSlotInUse(-9);
                     this.field_e = null;
                   }
                 }
                 try {
-                  GraphicsRenderer var11 = hr.a(IntegerPayloadNode.field_h, this.field_b, -106, var6.field_a, param0, var6.field_d);
+                  GraphicsRenderer var11 = HardwareCubeTextureProvider.createRendererForCanvas(IntegerPayloadNode.field_h, this.field_b, -106, var6.field_a, param0, var6.field_d);
                   if (var11 != null) {
-                    vu var8 = new vu(var11, var6, param0);
+                    RendererContextState var8 = new RendererContextState(var11, var6, param0);
                     if (var6.a(var8, 0)) {
                       if (null != this.field_e) {
                         if (var8.field_c == this.field_e.field_c &&
@@ -272,14 +272,14 @@ final class RendererManager {
                           this.field_e = var8;
                           return;
                         }
-                        var3 = this.field_e.a((byte) 38);
-                        this.field_e.field_c.a(-9);
+                        var3 = this.field_e.captureRendererSnapshotOnce((byte) 38);
+                        this.field_e.field_c.clearRendererSlotInUse(-9);
                       }
                       if (var8.field_c.supportsGraphicsHeaps()) {
                         var8.field_c.selectGraphicsHeap(var8.field_c.createGraphicsHeap(100663296));
                       }
                       if (var3 == null) {
-                        var8.field_a = kh.correctedCurrentTimeMillis(-75);
+                        var8.field_a = MonotonicClientClock.correctedCurrentTimeMillis(-75);
                       } else {
                         ((RendererStateSnapshot) (var3)).restoreRendererState(true, var8);
                       }
@@ -312,7 +312,7 @@ final class RendererManager {
         }
     }
 
-    private final void a(byte param0, sn[] param1) {
+    private final void a(byte param0, TextSubstitutionAndClockState[] param1) {
         String stackIn_11_2 = null;
         try {
           if (this.field_g != param1) {
@@ -340,12 +340,12 @@ final class RendererManager {
         }
     }
 
-    final boolean a(int param0) {
+    final boolean updateRendererForActiveCanvas(int param0) {
         int var2 = 10 / ((param0 - 68) / 53);
-        return this.b(fa.a(-8213), 118);
+        return this.b(HardwareVertexLayout.getActiveRenderCanvas(-8213), 118);
     }
 
-    final GraphicsRenderer a(byte param0) {
+    final GraphicsRenderer getActiveRenderer(byte param0) {
         if (param0 <= 59) {
           return (GraphicsRenderer) null;
         }
@@ -355,7 +355,7 @@ final class RendererManager {
         return this.field_e.field_c;
     }
 
-    private RendererManager(ResourceArchive param0, ResourceArchive param1, TextureProvider param2, SystemTaskService param3, sn[] param4) {
+    private RendererManager(ResourceArchive param0, ResourceArchive param1, TextureProvider param2, SystemTaskService param3, TextSubstitutionAndClockState[] param4) {
         this.field_d = false;
         try {
           CommonUiArchiveAndFontState.field_d = param0;

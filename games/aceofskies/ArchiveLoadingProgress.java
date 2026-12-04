@@ -4,9 +4,9 @@
 final class ArchiveLoadingProgress {
     private int field_a;
     static int field_h;
-    private qq[] field_c;
+    private MenuLabelAndSoundRandomState[] field_c;
     static String field_g;
-    static eg field_f;
+    static ConnectionStage field_f;
     float field_d;
     private int field_e;
     String field_j;
@@ -19,8 +19,8 @@ final class ArchiveLoadingProgress {
           this.field_e = 91;
         }
         while (this.field_e < this.field_a) {
-          qq var4 = this.field_c[this.field_e];
-          qq var2 = var4;
+          MenuLabelAndSoundRandomState var4 = this.field_c[this.field_e];
+          MenuLabelAndSoundRandomState var2 = var4;
           if (!var4.field_d.ensureIndexLoaded((byte) -95)) {
             this.updateArchiveLoadingProgress(param0 + 18737, var4, 0);
             return false;
@@ -47,7 +47,7 @@ final class ArchiveLoadingProgress {
         return true;
     }
 
-    private final void updateArchiveLoadingProgress(int param0, qq param1, int param2) {
+    private final void updateArchiveLoadingProgress(int param0, MenuLabelAndSoundRandomState param1, int param2) {
         String stackIn_7_2 = null;
         try {
           float var4_float = (float)param2 / 100.0f + (float)(1 + this.field_e);

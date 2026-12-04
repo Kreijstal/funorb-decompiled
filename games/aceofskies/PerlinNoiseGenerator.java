@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class PerlinNoiseGenerator extends ud {
+final class PerlinNoiseGenerator extends ProceduralTextureNode {
     static byte[][] field_p;
     private short[] field_k;
     int field_s;
@@ -163,17 +163,17 @@ final class PerlinNoiseGenerator extends ud {
         if (param0 > -72) {
           field_p = (byte[][]) null;
         }
-        if (0 >= qr.field_a) {
+        if (0 >= SimpleDisplayAndRendererFeatureState.field_a) {
           var2 = (!RadialSelectorWidget.b(true)) ? 1 : 0;
         } else {
           if (OpenGlTurbulenceVolume.field_s != null) {
-            jf.field_a = OpenGlTurbulenceVolume.field_s.enterFullscreen((byte) -111);
-            te.a(2, 64);
+            CheckboxPainter.field_a = OpenGlTurbulenceVolume.field_s.enterFullscreen((byte) -111);
+            ClientTimingAndSocketCleanupState.notifyBrowserResize(2, 64);
           } else {
-            jf.field_a = uj.a(pt.field_b, 0, 640, 0, 0, 480);
+            CheckboxPainter.field_a = CommonUiArchiveAndFullscreenState.a(AccountValidationOutcome.field_b, 0, 640, 0, 0, 480);
           }
-          if (jf.field_a != null) {
-            LoginIdentifierInput.detachCanvasInputListeners(jf.field_a, 74);
+          if (CheckboxPainter.field_a != null) {
+            LoginIdentifierInput.detachCanvasInputListeners(CheckboxPainter.field_a, 74);
             var2 = 2;
           } else {
             var2 = 3;
@@ -200,7 +200,7 @@ final class PerlinNoiseGenerator extends ud {
         int var9Lifetime1;
         int var18 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (param0) {
-          PerlinNoiseGenerator.a(40, -122, 38, 74);
+          PerlinNoiseGenerator.configureOverlayFontMetrics(40, -122, 38, 74);
         }
         int var13 = param1 >> 12;
         int var12 = var13 + 1;
@@ -274,13 +274,13 @@ final class PerlinNoiseGenerator extends ud {
         return var16 + (param5 * (var17 - var16) >> 12);
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
-        so.field_b = param2;
+    final static void configureOverlayFontMetrics(int param0, int param1, int param2, int param3) {
+        AchievementsAndPreviousLabels.field_b = param2;
         if (param1 != 2048) {
           return;
         }
         SpriteState.field_t = param0;
-        hn.field_a = param3;
+        AchievementDescriptionsAndLogoMeshes.field_a = param3;
     }
 
     PerlinNoiseGenerator() {

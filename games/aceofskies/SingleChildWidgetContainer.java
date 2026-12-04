@@ -8,7 +8,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
     static ScoreSubmission lastScoreSubmission;
     static int field_t;
 
-    final static boolean b(int param0, int param1, int param2) {
+    final static boolean hasVertexFlag16(int param0, int param1, int param2) {
         if (param0 != -7493) {
           return true;
         }
@@ -294,7 +294,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         String stackIn_10_2 = null;
         try {
           if (param0 != 16) {
-            SingleChildWidgetContainer.b(-16, -37, 49);
+            SingleChildWidgetContainer.hasVertexFlag16(-16, -37, 49);
           }
           JavaSoftwareRenderer stackIn_3_0 = new JavaSoftwareRenderer(param2, param1, param4, param3);
           return (GraphicsRenderer) ((Object) stackIn_3_0);
@@ -335,10 +335,10 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
 
     final static void h(int param0) {
         Throwable decompiledCaughtException = null;
-        if (null != ho.field_b) {
-          Object var1 = ho.field_b;
+        if (null != PointerListenerState.field_b) {
+          Object var1 = PointerListenerState.field_b;
           synchronized (var1) {
-            ho.field_b = null;
+            PointerListenerState.field_b = null;
           }
         }
         if (param0 != 1) {

@@ -4,7 +4,7 @@
 final class ArchiveSourceManager {
     private PacketBuffer field_b;
     private NetworkArchiveRequest field_h;
-    static eg field_e;
+    static ConnectionStage field_e;
     private java.math.BigInteger field_c;
     private ArchiveNetworkClient field_a;
     private java.math.BigInteger field_f;
@@ -27,13 +27,13 @@ final class ArchiveSourceManager {
           if (param6 != 9980) {
             field_i = (String) null;
           }
-          if (!param0.field_Cc && (!mg.isPowerOfTwoOrZero(param1, (byte) -26) ||
-            !mg.isPowerOfTwoOrZero(param2, (byte) 124))) {
+          if (!param0.field_Cc && (!SoftwareViewportPanel.isPowerOfTwoOrZero(param1, (byte) -26) ||
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param2, (byte) 124))) {
             if (param0.field_u) {
               OpenGlSpriteTexture stackIn_10_0 = new OpenGlSpriteTexture(param0, 34037, param4, param1, param2, param3, param7, param5);
               return stackIn_10_0;
             }
-            OpenGlSpriteTexture stackIn_8_0 = new OpenGlSpriteTexture(param0, param4, param1, param2, fk.roundUpPowerOfTwo(param1, 87), fk.roundUpPowerOfTwo(param2, 61), param7, param5);
+            OpenGlSpriteTexture stackIn_8_0 = new OpenGlSpriteTexture(param0, param4, param1, param2, IndexedSpritePixelScratch.roundUpPowerOfTwo(param1, 87), IndexedSpritePixelScratch.roundUpPowerOfTwo(param2, 61), param7, param5);
             return stackIn_8_0;
           }
           OpenGlSpriteTexture stackIn_12_0 = new OpenGlSpriteTexture(param0, 3553, param4, param1, param2, param3, param7, param5);
@@ -191,6 +191,6 @@ final class ArchiveSourceManager {
 
     static {
         field_i = "arcade";
-        field_e = new eg();
+        field_e = new ConnectionStage();
     }
 }

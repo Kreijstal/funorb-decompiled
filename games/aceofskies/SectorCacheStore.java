@@ -32,8 +32,8 @@ final class SectorCacheStore {
             if (param0 != -18535) {
               field_g = (String) null;
             }
-            if (null != ul.field_r) {
-              ul.field_r.close((byte) -108);
+            if (null != MaskedPasswordFieldPainter.field_r) {
+              MaskedPasswordFieldPainter.field_r.close((byte) -108);
             }
             if (ConfirmedEmailAvailabilityValidator.field_m != null) {
               ConfirmedEmailAvailabilityValidator.field_m.shutdown((byte) -85);
@@ -89,9 +89,9 @@ final class SectorCacheStore {
                 return null;
               }
               this.field_d.seek(true, (long)(param0 * 6));
-              this.field_d.readFully(param1 - 255, 6, s.field_i, 0);
-              int var4_int = (param1 & s.field_i[2]) + ((65280 & s.field_i[1] << 8) + (s.field_i[0] << 16 & 16711680));
-              int var5 = (255 & s.field_i[5]) + (((255 & s.field_i[3]) << 16) + ((255 & s.field_i[4]) << 8));
+              this.field_d.readFully(param1 - 255, 6, SavedGameEntry.field_i, 0);
+              int var4_int = (param1 & SavedGameEntry.field_i[2]) + ((65280 & SavedGameEntry.field_i[1] << 8) + (SavedGameEntry.field_i[0] << 16 & 16711680));
+              int var5 = (255 & SavedGameEntry.field_i[5]) + (((255 & SavedGameEntry.field_i[3]) << 16) + ((255 & SavedGameEntry.field_i[4]) << 8));
               if (var4_int < 0) {
                 return null;
               }
@@ -119,21 +119,21 @@ final class SectorCacheStore {
                     var9 = 510;
                   }
                   var14 = 10;
-                  this.field_f.readFully(param1 ^ 255, var9 + var14, s.field_i, 0);
-                  var11 = (255 & s.field_i[5]) + (65280 & s.field_i[4] << 8);
-                  var10 = (s.field_i[3] & 255) + (65280 & s.field_i[2] << 8) + (((255 & s.field_i[0]) << 24) + (s.field_i[1] << 16 & 16711680));
-                  var13 = s.field_i[9] & 255;
-                  var12 = (255 & s.field_i[8]) + ((s.field_i[6] << 16 & 16711680) + (s.field_i[7] << 8 & 65280));
+                  this.field_f.readFully(param1 ^ 255, var9 + var14, SavedGameEntry.field_i, 0);
+                  var11 = (255 & SavedGameEntry.field_i[5]) + (65280 & SavedGameEntry.field_i[4] << 8);
+                  var10 = (SavedGameEntry.field_i[3] & 255) + (65280 & SavedGameEntry.field_i[2] << 8) + (((255 & SavedGameEntry.field_i[0]) << 24) + (SavedGameEntry.field_i[1] << 16 & 16711680));
+                  var13 = SavedGameEntry.field_i[9] & 255;
+                  var12 = (255 & SavedGameEntry.field_i[8]) + ((SavedGameEntry.field_i[6] << 16 & 16711680) + (SavedGameEntry.field_i[7] << 8 & 65280));
                 } else {
                   var14 = 8;
                   if (512 < var9) {
                     var9 = 512;
                   }
-                  this.field_f.readFully(0, var14 + var9, s.field_i, 0);
-                  var10 = (255 & s.field_i[1]) + ((s.field_i[0] & 255) << 8);
-                  var11 = (s.field_i[3] & 255) + (65280 & s.field_i[2] << 8);
-                  var13 = s.field_i[7] & 255;
-                  var12 = (s.field_i[4] << 16 & 16711680) + (((s.field_i[5] & 255) << 8) + (255 & s.field_i[6]));
+                  this.field_f.readFully(0, var14 + var9, SavedGameEntry.field_i, 0);
+                  var10 = (255 & SavedGameEntry.field_i[1]) + ((SavedGameEntry.field_i[0] & 255) << 8);
+                  var11 = (SavedGameEntry.field_i[3] & 255) + (65280 & SavedGameEntry.field_i[2] << 8);
+                  var13 = SavedGameEntry.field_i[7] & 255;
+                  var12 = (SavedGameEntry.field_i[4] << 16 & 16711680) + (((SavedGameEntry.field_i[5] & 255) << 8) + (255 & SavedGameEntry.field_i[6]));
                 }
                 if (param0 != var10) {
                   return null;
@@ -155,7 +155,7 @@ final class SectorCacheStore {
                 for (int var16 = var14; var15 > var16; var16++) {
                   int incrementValue$2 = var7;
                   var7++;
-                  var6[incrementValue$2] = s.field_i[var16];
+                  var6[incrementValue$2] = SavedGameEntry.field_i[var16];
                 }
                 var5 = var12;
                 var8++;
@@ -176,11 +176,11 @@ final class SectorCacheStore {
         }
     }
 
-    final static int a(int param0) {
+    final static int getFrameRateLimit(int param0) {
         if (param0 <= 55) {
           SectorCacheStore.clearStaticReferences(54);
         }
-        return (int)(1000000000L / ld.field_b);
+        return (int)(1000000000L / AccountResultAndClientResetState.field_b);
     }
 
     SectorCacheStore(int param0, BufferedRandomAccessFile param1, BufferedRandomAccessFile param2, int param3) {
@@ -238,15 +238,15 @@ final class SectorCacheStore {
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         Sprite[] var1 = new Sprite[SingleChildWidgetContainer.field_t];
         for (int var2 = 0; SingleChildWidgetContainer.field_t > var2; var2++) {
-          int var3 = ji.field_b[var2] * ee.field_e[var2];
-          byte[] var21 = fk.field_a[var2];
+          int var3 = SpriteWidthAndTextureCoordinateState.field_b[var2] * LegacyOpenGlCubeTextureProvider.field_e[var2];
+          byte[] var21 = IndexedSpritePixelScratch.field_a[var2];
           if (!LegacyOpenGlCubeTexture.field_k[var2]) {
             int[] var10 = new int[var3];
             int[] var22 = var10;
             for (int var6 = 0; var3 > var6; var6++) {
-              var10[var6] = ud.field_e[pg.bitwiseAnd((int) var21[var6], 255)];
+              var10[var6] = ProceduralTextureNode.field_e[CanvasListenerRegistration.bitwiseAnd((int) var21[var6], 255)];
             }
-            var1[var2] = new Sprite(pu.field_a, JaggrabDownloader.field_i, FullscreenNoticeType.field_a[var2], RidgedNoiseVolume.field_j[var2], ji.field_b[var2], ee.field_e[var2], var22);
+            var1[var2] = new Sprite(SpriteDecodeWidthAndCanvasPaintState.field_a, JaggrabDownloader.field_i, FullscreenNoticeType.field_a[var2], RidgedNoiseVolume.field_j[var2], SpriteWidthAndTextureCoordinateState.field_b[var2], LegacyOpenGlCubeTextureProvider.field_e[var2], var22);
           } else {
             byte[] var15 = PerlinNoiseGenerator.field_p[var2];
             byte[] var11 = var15;
@@ -256,9 +256,9 @@ final class SectorCacheStore {
             int[] var13 = var17;
             int[] var6_ref_int__ = var13;
             for (int var7 = 0; var3 > var7; var7++) {
-              var6_ref_int__[var7] = TextFieldValidator.bitwiseOr(pg.bitwiseAnd(-16777216, var15[var7] << 24), ud.field_e[pg.bitwiseAnd(255, (int) var21[var7])]);
+              var6_ref_int__[var7] = TextFieldValidator.bitwiseOr(CanvasListenerRegistration.bitwiseAnd(-16777216, var15[var7] << 24), ProceduralTextureNode.field_e[CanvasListenerRegistration.bitwiseAnd(255, (int) var21[var7])]);
             }
-            var1[var2] = (Sprite) ((Object) new ArgbSprite(pu.field_a, JaggrabDownloader.field_i, FullscreenNoticeType.field_a[var2], RidgedNoiseVolume.field_j[var2], ji.field_b[var2], ee.field_e[var2], var17));
+            var1[var2] = (Sprite) ((Object) new ArgbSprite(SpriteDecodeWidthAndCanvasPaintState.field_a, JaggrabDownloader.field_i, FullscreenNoticeType.field_a[var2], RidgedNoiseVolume.field_j[var2], SpriteWidthAndTextureCoordinateState.field_b[var2], LegacyOpenGlCubeTextureProvider.field_e[var2], var17));
           }
         }
         if (param0 > -79) {
@@ -272,10 +272,10 @@ final class SectorCacheStore {
         String stackIn_9_2 = null;
         try {
           if (param0 > -89) {
-            SectorCacheStore.a(63);
+            SectorCacheStore.getFrameRateLimit(63);
           }
           if (GuestPlayConfirmationForm.a(param2, (byte) -127, param1, param3)) {
-            return sq.a(15636);
+            return CheckboxWidget.a(15636);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -313,8 +313,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.field_d.seek(true, (long)(6 * param0));
-                  this.field_d.readFully(0, 6, s.field_i, 0);
-                  var7_int = (255 & s.field_i[5]) + (65280 & s.field_i[4] << 8) + (s.field_i[3] << 16 & 16711680);
+                  this.field_d.readFully(0, 6, SavedGameEntry.field_i, 0);
+                  var7_int = (255 & SavedGameEntry.field_i[5]) + (65280 & SavedGameEntry.field_i[4] << 8) + (SavedGameEntry.field_i[3] << 16 & 16711680);
                   if (0 >= var7_int ||
                     !((this.field_f.length(116) / 520L) >= (long)var7_int)) {
                     return false;
@@ -325,14 +325,14 @@ final class SectorCacheStore {
                     var7_int = 1;
                   }
                 }
-                s.field_i[4] = (byte)(var7_int >> 8);
-                s.field_i[0] = (byte)(param1 >> 16);
-                s.field_i[1] = (byte)(param1 >> 8);
-                s.field_i[3] = (byte)(var7_int >> 16);
-                s.field_i[param4] = (byte)param1;
-                s.field_i[5] = (byte)var7_int;
+                SavedGameEntry.field_i[4] = (byte)(var7_int >> 8);
+                SavedGameEntry.field_i[0] = (byte)(param1 >> 16);
+                SavedGameEntry.field_i[1] = (byte)(param1 >> 8);
+                SavedGameEntry.field_i[3] = (byte)(var7_int >> 16);
+                SavedGameEntry.field_i[param4] = (byte)param1;
+                SavedGameEntry.field_i[5] = (byte)var7_int;
                 this.field_d.seek(true, (long)(6 * param0));
-                this.field_d.write(6, s.field_i, 0, 120);
+                this.field_d.write(6, SavedGameEntry.field_i, 0, 120);
                 int var8 = 0;
                 int var9 = 0;
                 scanLoop1: while (true) {
@@ -343,7 +343,7 @@ final class SectorCacheStore {
                       this.field_f.seek(true, (long)(var7_int * 520));
                       if (param0 > 65535) {
                         try {
-                          this.field_f.readFully(0, 10, s.field_i, 0);
+                          this.field_f.readFully(0, 10, SavedGameEntry.field_i, 0);
                           decompiledRegionSelector0 = false;
                         } catch (java.io.EOFException decompiledCaughtParameter0) {
                           decompiledCaughtException = decompiledCaughtParameter0;
@@ -353,13 +353,13 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector0) {
                           break scanLoop1;
                         }
-                        var10 = ((s.field_i[6] & 255) << 16) + (((s.field_i[7] & 255) << 8) + (s.field_i[8] & 255));
-                        var12 = (s.field_i[4] << 8 & 65280) + (255 & s.field_i[5]);
-                        var13 = s.field_i[9] & 255;
-                        var11 = (-16777216 & s.field_i[0] << 24) + ((255 & s.field_i[1]) << 16) - (-(s.field_i[2] << 8 & 65280) - (255 & s.field_i[3]));
+                        var10 = ((SavedGameEntry.field_i[6] & 255) << 16) + (((SavedGameEntry.field_i[7] & 255) << 8) + (SavedGameEntry.field_i[8] & 255));
+                        var12 = (SavedGameEntry.field_i[4] << 8 & 65280) + (255 & SavedGameEntry.field_i[5]);
+                        var13 = SavedGameEntry.field_i[9] & 255;
+                        var11 = (-16777216 & SavedGameEntry.field_i[0] << 24) + ((255 & SavedGameEntry.field_i[1]) << 16) - (-(SavedGameEntry.field_i[2] << 8 & 65280) - (255 & SavedGameEntry.field_i[3]));
                       } else {
                         try {
-                          this.field_f.readFully(0, 8, s.field_i, 0);
+                          this.field_f.readFully(0, 8, SavedGameEntry.field_i, 0);
                           decompiledRegionSelector1 = false;
                         } catch (java.io.EOFException decompiledCaughtParameter1) {
                           decompiledCaughtException = decompiledCaughtParameter1;
@@ -369,10 +369,10 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector1) {
                           break scanLoop1;
                         }
-                        var12 = (65280 & s.field_i[2] << 8) + (255 & s.field_i[3]);
-                        var13 = s.field_i[7] & 255;
-                        var10 = (s.field_i[6] & 255) + ((s.field_i[4] & 255) << 16) + (65280 & s.field_i[5] << 8);
-                        var11 = (65280 & s.field_i[0] << 8) + (s.field_i[1] & 255);
+                        var12 = (65280 & SavedGameEntry.field_i[2] << 8) + (255 & SavedGameEntry.field_i[3]);
+                        var13 = SavedGameEntry.field_i[7] & 255;
+                        var10 = (SavedGameEntry.field_i[6] & 255) + ((SavedGameEntry.field_i[4] & 255) << 16) + (65280 & SavedGameEntry.field_i[5] << 8);
+                        var11 = (65280 & SavedGameEntry.field_i[0] << 8) + (SavedGameEntry.field_i[1] & 255);
                       }
                       if (param0 == var11 &&
                         var9 == var12 &&
@@ -399,18 +399,18 @@ final class SectorCacheStore {
                       var10 = 0;
                     }
                     if (65535 < param0) {
-                      s.field_i[8] = (byte)var10;
-                      s.field_i[0] = (byte)(param0 >> 24);
-                      s.field_i[5] = (byte)var9;
-                      s.field_i[7] = (byte)(var10 >> 8);
-                      s.field_i[2] = (byte)(param0 >> 8);
-                      s.field_i[3] = (byte)param0;
-                      s.field_i[6] = (byte)(var10 >> 16);
-                      s.field_i[4] = (byte)(var9 >> 8);
-                      s.field_i[1] = (byte)(param0 >> 16);
-                      s.field_i[9] = (byte)this.field_a;
+                      SavedGameEntry.field_i[8] = (byte)var10;
+                      SavedGameEntry.field_i[0] = (byte)(param0 >> 24);
+                      SavedGameEntry.field_i[5] = (byte)var9;
+                      SavedGameEntry.field_i[7] = (byte)(var10 >> 8);
+                      SavedGameEntry.field_i[2] = (byte)(param0 >> 8);
+                      SavedGameEntry.field_i[3] = (byte)param0;
+                      SavedGameEntry.field_i[6] = (byte)(var10 >> 16);
+                      SavedGameEntry.field_i[4] = (byte)(var9 >> 8);
+                      SavedGameEntry.field_i[1] = (byte)(param0 >> 16);
+                      SavedGameEntry.field_i[9] = (byte)this.field_a;
                       this.field_f.seek(true, (long)(var7_int * 520));
-                      this.field_f.write(10, s.field_i, 0, 108);
+                      this.field_f.write(10, SavedGameEntry.field_i, 0, 108);
                       var11 = param1 - var8;
                       if (510 < var11) {
                         var11 = 510;
@@ -418,16 +418,16 @@ final class SectorCacheStore {
                       this.field_f.write(var11, param3, var8, 105);
                       var8 = var8 + var11;
                     } else {
-                      s.field_i[1] = (byte)param0;
-                      s.field_i[2] = (byte)(var9 >> 8);
-                      s.field_i[4] = (byte)(var10 >> 16);
-                      s.field_i[0] = (byte)(param0 >> 8);
-                      s.field_i[6] = (byte)var10;
-                      s.field_i[5] = (byte)(var10 >> 8);
-                      s.field_i[7] = (byte)this.field_a;
-                      s.field_i[3] = (byte)var9;
+                      SavedGameEntry.field_i[1] = (byte)param0;
+                      SavedGameEntry.field_i[2] = (byte)(var9 >> 8);
+                      SavedGameEntry.field_i[4] = (byte)(var10 >> 16);
+                      SavedGameEntry.field_i[0] = (byte)(param0 >> 8);
+                      SavedGameEntry.field_i[6] = (byte)var10;
+                      SavedGameEntry.field_i[5] = (byte)(var10 >> 8);
+                      SavedGameEntry.field_i[7] = (byte)this.field_a;
+                      SavedGameEntry.field_i[3] = (byte)var9;
                       this.field_f.seek(true, (long)(520 * var7_int));
-                      this.field_f.write(8, s.field_i, 0, 84);
+                      this.field_f.write(8, SavedGameEntry.field_i, 0, 84);
                       var11 = -var8 + param1;
                       if (512 < var11) {
                         var11 = 512;

@@ -21,18 +21,18 @@ public final class AceOfSkies extends NetworkGameClient {
         try {
           boolean decompiledFrameRemainder0 = true;
           int var3_int = -35 / ((obfuscationGuard - 1) / 48);
-          qq.a((byte) -100);
+          MenuLabelAndSoundRandomState.initializeMenuLabels((byte) -100);
           if (OpenGlDynamicVertexResources.synthesizedSoundArchive != null) {
             if (DraggableWidgetContainer.sharedSpriteArchive.ensureIndexLoaded((byte) 95) &&
               DraggableWidgetContainer.sharedSpriteArchive.tryLoadGroupByName("basic", -14012)) {
               if (!DraggableWidgetContainer.sharedSpriteArchive.tryLoadGroupByName("arialbold14", -14012)) {
-                PasswordValidator.setLoadingProgress(-124, 4.0f, qo.a(OpenGlAnimatedTextureProgramEffect.field_g, "arialbold14", DraggableWidgetContainer.sharedSpriteArchive, 13525, QuickChatParameterTypes.field_c));
+                PasswordValidator.setLoadingProgress(-124, 4.0f, DialogFontAndRenderState.a(OpenGlAnimatedTextureProgramEffect.field_g, "arialbold14", DraggableWidgetContainer.sharedSpriteArchive, 13525, QuickChatParameterTypes.field_c));
                 return false;
               }
               if (CachedArchiveProvider.sharedFontMetricsArchive.ensureIndexLoaded((byte) -119) &&
                 CachedArchiveProvider.sharedFontMetricsArchive.tryLoadGroupByName("arialbold14", -14012)) {
                 if (!DraggableWidgetContainer.sharedSpriteArchive.tryLoadGroupByName("arial13", -14012)) {
-                  PasswordValidator.setLoadingProgress(-65, 4.0f, qo.a(OpenGlAnimatedTextureProgramEffect.field_g, "arial13", DraggableWidgetContainer.sharedSpriteArchive, 13525, QuickChatParameterTypes.field_c));
+                  PasswordValidator.setLoadingProgress(-65, 4.0f, DialogFontAndRenderState.a(OpenGlAnimatedTextureProgramEffect.field_g, "arial13", DraggableWidgetContainer.sharedSpriteArchive, 13525, QuickChatParameterTypes.field_c));
                   return false;
                 }
                 if (CachedArchiveProvider.sharedFontMetricsArchive.ensureIndexLoaded((byte) -127) &&
@@ -45,8 +45,8 @@ public final class AceOfSkies extends NetworkGameClient {
                         GrowableIntArray.musicPatchArchive.tryLoadAllGroups(0)) {
                         if (OpenGlRidgedNoiseVolume.musicTrackArchive.ensureIndexLoaded((byte) -57) &&
                           OpenGlRidgedNoiseVolume.musicTrackArchive.tryLoadAllGroups(0)) {
-                          if (wi.gameSpriteArchive.ensureIndexLoaded((byte) 92) &&
-                            wi.gameSpriteArchive.tryLoadAllGroups(0)) {
+                          if (PlayerNameCharacterWarningState.gameSpriteArchive.ensureIndexLoaded((byte) 92) &&
+                            PlayerNameCharacterWarningState.gameSpriteArchive.tryLoadAllGroups(0)) {
                             if (IntegerPayloadNode.gameFontMetricsArchive.ensureIndexLoaded((byte) -111) &&
                               IntegerPayloadNode.gameFontMetricsArchive.tryLoadAllGroups(0)) {
                               PasswordValidator.setLoadingProgress(-112, 65.0f, SecondaryNodeDeque.field_c);
@@ -57,77 +57,77 @@ public final class AceOfSkies extends NetworkGameClient {
                               }
                             }
                             if (decompiledFrameRemainder0) {
-                              PasswordValidator.setLoadingProgress(-117, 55.0f, qo.a(OpenGlAnimatedTextureProgramEffect.field_g, "", IntegerPayloadNode.gameFontMetricsArchive, 13525, QuickChatParameterTypes.field_c));
+                              PasswordValidator.setLoadingProgress(-117, 55.0f, DialogFontAndRenderState.a(OpenGlAnimatedTextureProgramEffect.field_g, "", IntegerPayloadNode.gameFontMetricsArchive, 13525, QuickChatParameterTypes.field_c));
                               return false;
                             }
                           }
                           if (decompiledFrameRemainder0) {
-                            PasswordValidator.setLoadingProgress(-91, 45.0f, qo.a(TextLineMetrics.field_j, "", wi.gameSpriteArchive, 13525, HardwareQuadBuffers.field_b));
+                            PasswordValidator.setLoadingProgress(-91, 45.0f, DialogFontAndRenderState.a(TextLineMetrics.field_j, "", PlayerNameCharacterWarningState.gameSpriteArchive, 13525, HardwareQuadBuffers.field_b));
                             return false;
                           }
                         }
                         if (decompiledFrameRemainder0) {
-                          PasswordValidator.setLoadingProgress(-65, 40.0f, qo.a(MouseInputHandler.field_a, "", OpenGlRidgedNoiseVolume.musicTrackArchive, 13525, GzipInflater.field_c));
+                          PasswordValidator.setLoadingProgress(-65, 40.0f, DialogFontAndRenderState.a(MouseInputHandler.field_a, "", OpenGlRidgedNoiseVolume.musicTrackArchive, 13525, GzipInflater.field_c));
                           return false;
                         }
                       }
                       if (decompiledFrameRemainder0) {
-                        PasswordValidator.setLoadingProgress(-117, 30.0f, SmokeParticle.a(ff.field_a, 0, LoginCredentials.field_b, GrowableIntArray.musicPatchArchive, 81));
+                        PasswordValidator.setLoadingProgress(-117, 30.0f, SmokeParticle.a(BalancedNoticeTextWrapper.field_a, 0, LoginCredentials.field_b, GrowableIntArray.musicPatchArchive, 81));
                         return false;
                       }
                     }
                     if (decompiledFrameRemainder0) {
-                      PasswordValidator.setLoadingProgress(-99, 20.0f, qo.a(pr.field_a, "", MidiNoteMask.vorbisSoundArchive, 13525, ResourceArchive.field_c));
+                      PasswordValidator.setLoadingProgress(-99, 20.0f, DialogFontAndRenderState.a(MenuInputAndCaptionState.field_a, "", MidiNoteMask.vorbisSoundArchive, 13525, ResourceArchive.field_c));
                       return false;
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    PasswordValidator.setLoadingProgress(-86, 10.0f, qo.a(pr.field_a, "", OpenGlDynamicVertexResources.synthesizedSoundArchive, 13525, ResourceArchive.field_c));
+                    PasswordValidator.setLoadingProgress(-86, 10.0f, DialogFontAndRenderState.a(MenuInputAndCaptionState.field_a, "", OpenGlDynamicVertexResources.synthesizedSoundArchive, 13525, ResourceArchive.field_c));
                     return false;
                   }
                 }
                 if (decompiledFrameRemainder0) {
-                  PasswordValidator.setLoadingProgress(-46, 5.0f, qo.a(OpenGlAnimatedTextureProgramEffect.field_g, "arial13", CachedArchiveProvider.sharedFontMetricsArchive, 13525, QuickChatParameterTypes.field_c));
+                  PasswordValidator.setLoadingProgress(-46, 5.0f, DialogFontAndRenderState.a(OpenGlAnimatedTextureProgramEffect.field_g, "arial13", CachedArchiveProvider.sharedFontMetricsArchive, 13525, QuickChatParameterTypes.field_c));
                   return false;
                 }
               }
               if (decompiledFrameRemainder0) {
-                PasswordValidator.setLoadingProgress(-86, 5.0f, qo.a(OpenGlAnimatedTextureProgramEffect.field_g, "arialbold14", CachedArchiveProvider.sharedFontMetricsArchive, 13525, QuickChatParameterTypes.field_c));
+                PasswordValidator.setLoadingProgress(-86, 5.0f, DialogFontAndRenderState.a(OpenGlAnimatedTextureProgramEffect.field_g, "arialbold14", CachedArchiveProvider.sharedFontMetricsArchive, 13525, QuickChatParameterTypes.field_c));
                 return false;
               }
             }
             if (decompiledFrameRemainder0) {
-              PasswordValidator.setLoadingProgress(-110, 3.0f, qo.a(TextLineMetrics.field_j, "basic", DraggableWidgetContainer.sharedSpriteArchive, 13525, HardwareQuadBuffers.field_b));
+              PasswordValidator.setLoadingProgress(-110, 3.0f, DialogFontAndRenderState.a(TextLineMetrics.field_j, "basic", DraggableWidgetContainer.sharedSpriteArchive, 13525, HardwareQuadBuffers.field_b));
               return false;
             }
           }
           if (OpenGlDynamicVertexResources.synthesizedSoundArchive != null) {
             OpenGlTextureCombineMode.a(-110);
             GameAudioAndLoadingImageState.loadingSoundCache = new SoundCache(OpenGlDynamicVertexResources.synthesizedSoundArchive, MidiNoteMask.vorbisSoundArchive);
-            jf.a(-4, MidiNoteMask.vorbisSoundArchive, OpenGlDynamicVertexResources.synthesizedSoundArchive);
+            CheckboxPainter.loadSharedGameSoundBanks(-4, MidiNoteMask.vorbisSoundArchive, OpenGlDynamicVertexResources.synthesizedSoundArchive);
             OpenGlDynamicVertexResources.synthesizedSoundArchive = null;
             MidiNoteMask.vorbisSoundArchive = null;
-            te.resetFrameTiming(34);
+            ClientTimingAndSocketCleanupState.resetFrameTiming(34);
             return false;
           }
           if (OpenGlRidgedNoiseVolume.musicTrackArchive != null) {
-            tg.musicTracks = new MusicTrack[3];
-            tg.musicTracks[0] = MusicTrack.load(OpenGlRidgedNoiseVolume.musicTrackArchive, "", "aos_main_title");
-            tg.musicTracks[1] = MusicTrack.load(OpenGlRidgedNoiseVolume.musicTrackArchive, "", "aos level_channels_v2");
-            tg.musicTracks[2] = MusicTrack.load(OpenGlRidgedNoiseVolume.musicTrackArchive, "", "aos boss level");
+            FlightMusicTrackBank.musicTracks = new MusicTrack[3];
+            FlightMusicTrackBank.musicTracks[0] = MusicTrack.load(OpenGlRidgedNoiseVolume.musicTrackArchive, "", "aos_main_title");
+            FlightMusicTrackBank.musicTracks[1] = MusicTrack.load(OpenGlRidgedNoiseVolume.musicTrackArchive, "", "aos level_channels_v2");
+            FlightMusicTrackBank.musicTracks[2] = MusicTrack.load(OpenGlRidgedNoiseVolume.musicTrackArchive, "", "aos boss level");
             OpenGlRidgedNoiseVolume.musicTrackArchive = null;
-            te.resetFrameTiming(102);
+            ClientTimingAndSocketCleanupState.resetFrameTiming(102);
             return false;
           }
           if (null == GrowableIntArray.musicPatchArchive) {
             if (DraggableWidgetContainer.sharedSpriteArchive != null) {
-              NodeHashTableIterator.decodeGameImagesAndFonts(IntegerPayloadNode.gameFontMetricsArchive, (byte) 77, DraggableWidgetContainer.sharedSpriteArchive, wi.gameSpriteArchive);
-              MenuScreen.decodeMenuResources((byte) -56, wi.gameSpriteArchive, IntegerPayloadNode.gameFontMetricsArchive);
+              NodeHashTableIterator.decodeGameImagesAndFonts(IntegerPayloadNode.gameFontMetricsArchive, (byte) 77, DraggableWidgetContainer.sharedSpriteArchive, PlayerNameCharacterWarningState.gameSpriteArchive);
+              MenuScreen.decodeMenuResources((byte) -56, PlayerNameCharacterWarningState.gameSpriteArchive, IntegerPayloadNode.gameFontMetricsArchive);
               IntegerPayloadNode.gameFontMetricsArchive = null;
               DraggableWidgetContainer.sharedSpriteArchive = null;
-              wi.gameSpriteArchive = null;
-              AffineTransform3D.a(10, 10, ka.field_a, 40, hn.field_a, RenderStateStack.menuBitmapFont, so.field_b, ResizableModalDialog.field_F, DualLinkNode.field_h, DropTargetWidgetContainer.field_u >> 1, NetworkArchiveRequest.field_w >> 1, 92, SpriteState.field_t, 10, 20);
-              te.resetFrameTiming(62);
+              PlayerNameCharacterWarningState.gameSpriteArchive = null;
+              AffineTransform3D.configureSharedDialogTheme(10, 10, ClientConnectionAndThemeState.field_a, 40, AchievementDescriptionsAndLogoMeshes.field_a, RenderStateStack.menuBitmapFont, AchievementsAndPreviousLabels.field_b, ResizableModalDialog.field_F, DualLinkNode.field_h, DropTargetWidgetContainer.field_u >> 1, NetworkArchiveRequest.field_w >> 1, 92, SpriteState.field_t, 10, 20);
+              ClientTimingAndSocketCleanupState.resetFrameTiming(62);
               return false;
             }
             if (ReflectionCheckQueueAndPalette.a(true)) {
@@ -140,20 +140,20 @@ public final class AceOfSkies extends NetworkGameClient {
                     continue;
                   }
                 } else {
-                  po.activeMenuId = 0;
+                  HardwareMeshRenderer.activeMenuId = 0;
                   OpenGlRenderSprite.setTargetFrameRate(50, -113);
                 }
                 break;
               }
               OpenGlEffectTextureData.a(10536, 50);
             }
-            if (FlightSession.rendererManager.a((byte) 113) == null) {
-              FlightSession.rendererManager.a(-23);
+            if (FlightSession.rendererManager.getActiveRenderer((byte) 113) == null) {
+              FlightSession.rendererManager.updateRendererForActiveCanvas(-23);
               return false;
             }
             ScoreSubmission.createRendererResources(118);
-            sg.flightSession = new FlightSession();
-            QueuedArchivePayload.playClientMusicTrack(tg.musicTracks[0], 27966, true);
+            FlightGameAndAccountPacketState.flightSession = new FlightSession();
+            QueuedArchivePayload.playClientMusicTrack(FlightMusicTrackBank.musicTracks[0], 27966, true);
             return true;
           }
           int var4Lifetime1 = 0;
@@ -163,9 +163,9 @@ public final class AceOfSkies extends NetworkGameClient {
               break;
             }
             if (!var5) {
-              if (tg.musicTracks[var4Lifetime1] != null &&
-                !DualLinkNode.field_e.field_n.prepareTrackSamples(-1, 176400, tg.musicTracks[var4Lifetime1], GrowableIntArray.musicPatchArchive, GameAudioAndLoadingImageState.loadingSoundCache)) {
-                te.resetFrameTiming(74);
+              if (FlightMusicTrackBank.musicTracks[var4Lifetime1] != null &&
+                !DualLinkNode.field_e.field_n.prepareTrackSamples(-1, 176400, FlightMusicTrackBank.musicTracks[var4Lifetime1], GrowableIntArray.musicPatchArchive, GameAudioAndLoadingImageState.loadingSoundCache)) {
+                ClientTimingAndSocketCleanupState.resetFrameTiming(74);
                 return false;
               }
               var4Lifetime1++;
@@ -177,9 +177,9 @@ public final class AceOfSkies extends NetworkGameClient {
           while (!(decompiledNaturalLoopExit0 = (var4Lifetime1 >= 3))) {
             stackIn_109_0 = null;
             if (!var5) {
-              if (stackIn_109_0 != tg.musicTracks[var4Lifetime1] &&
-                !DualLinkNode.field_e.field_p.prepareTrackSamples(-1, 176400, tg.musicTracks[var4Lifetime1], GrowableIntArray.musicPatchArchive, GameAudioAndLoadingImageState.loadingSoundCache)) {
-                te.resetFrameTiming(120);
+              if (stackIn_109_0 != FlightMusicTrackBank.musicTracks[var4Lifetime1] &&
+                !DualLinkNode.field_e.field_p.prepareTrackSamples(-1, 176400, FlightMusicTrackBank.musicTracks[var4Lifetime1], GrowableIntArray.musicPatchArchive, GameAudioAndLoadingImageState.loadingSoundCache)) {
+                ClientTimingAndSocketCleanupState.resetFrameTiming(120);
                 return false;
               }
               var4Lifetime1++;
@@ -194,7 +194,7 @@ public final class AceOfSkies extends NetworkGameClient {
             stackIn_109_0 = null;
           }
           GrowableIntArray.musicPatchArchive = (ResourceArchive) (stackIn_109_0);
-          te.resetFrameTiming(77);
+          ClientTimingAndSocketCleanupState.resetFrameTiming(77);
           return false;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -203,7 +203,7 @@ public final class AceOfSkies extends NetworkGameClient {
         }
     }
 
-    final static void a(int param0, boolean param1, LoginCredentials param2, boolean param3, int param4) {
+    final static void writeLoginRequest(int param0, boolean param1, LoginCredentials param2, boolean param3, int param4) {
         String stackIn_32_2 = null;
         try {
           if (param4 != -12209) {
@@ -211,16 +211,16 @@ public final class AceOfSkies extends NetworkGameClient {
           }
           EditableTextField.field_w[0] = OpenGlMaterialEffectManager.field_h.nextInt();
           EditableTextField.field_w[1] = OpenGlMaterialEffectManager.field_h.nextInt();
-          fa.field_c.position = 0;
-          EditableTextField.field_w[3] = (int)of.field_a;
-          EditableTextField.field_w[2] = (int)(of.field_a >> 32);
-          fa.field_c.writeInt((byte) 50, EditableTextField.field_w[0]);
-          fa.field_c.writeInt((byte) 41, EditableTextField.field_w[1]);
-          fa.field_c.writeInt((byte) 113, EditableTextField.field_w[2]);
-          fa.field_c.writeInt((byte) 45, EditableTextField.field_w[3]);
-          LayeredWidgetStyle.a((byte) -1, fa.field_c);
-          fa.field_c.writeShort(param0, 23385);
-          param2.writeLoginCredentials(fa.field_c, true);
+          HardwareVertexLayout.field_c.position = 0;
+          EditableTextField.field_w[3] = (int)FixedPointOrientationSupport.field_a;
+          EditableTextField.field_w[2] = (int)(FixedPointOrientationSupport.field_a >> 32);
+          HardwareVertexLayout.field_c.writeInt((byte) 50, EditableTextField.field_w[0]);
+          HardwareVertexLayout.field_c.writeInt((byte) 41, EditableTextField.field_w[1]);
+          HardwareVertexLayout.field_c.writeInt((byte) 113, EditableTextField.field_w[2]);
+          HardwareVertexLayout.field_c.writeInt((byte) 45, EditableTextField.field_w[3]);
+          LayeredWidgetStyle.a((byte) -1, HardwareVertexLayout.field_c);
+          HardwareVertexLayout.field_c.writeShort(param0, 23385);
+          param2.writeLoginCredentials(HardwareVertexLayout.field_c, true);
           LegacyOpenGlCubeTexture.outgoingPacket.position = 0;
           if (param1) {
             LegacyOpenGlCubeTexture.outgoingPacket.writeByte(-1336879960, 18);
@@ -234,7 +234,7 @@ public final class AceOfSkies extends NetworkGameClient {
           LegacyOpenGlCubeTexture.outgoingPacket.writeInt((byte) 126, MidiNoteMask.field_g);
           LegacyOpenGlCubeTexture.outgoingPacket.writeLong((byte) -102, BoundedRandomAccessFile.field_a);
           int var6 = 0;
-          if (te.field_h) {
+          if (ClientTimingAndSocketCleanupState.field_h) {
             var6 = var6 | 1;
           }
           if (HighscoreNameEntry.field_a) {
@@ -255,7 +255,7 @@ public final class AceOfSkies extends NetworkGameClient {
           if (ClientInputSnapshot.field_b != null) {
             LegacyOpenGlCubeTexture.outgoingPacket.writePrefixedString(false, ClientInputSnapshot.field_b);
           }
-          ScorchSpriteDataState.a(FloatFramebufferEffect.field_j, pb.field_a, LegacyOpenGlCubeTexture.outgoingPacket, fa.field_c, param4 + 12313);
+          ScorchSpriteDataState.a(FloatFramebufferEffect.field_j, UpdateConnectionTextAndLoginModulus.field_a, LegacyOpenGlCubeTexture.outgoingPacket, HardwareVertexLayout.field_c, param4 + 12313);
           LegacyOpenGlCubeTexture.outgoingPacket.backpatchShortLength(false, LegacyOpenGlCubeTexture.outgoingPacket.position - var5_int);
           AccountServiceResult.a(param4 + 12171, -1);
           return;
@@ -276,9 +276,9 @@ public final class AceOfSkies extends NetworkGameClient {
     private final void advanceGame(int obfuscationGuard) {
         boolean var3 = (obfuscationControl);
         try {
-          if (ln.field_d >= 2 &&
+          if (PasswordInstructionsAndReloadLabels.field_d >= 2 &&
             FramePresentationException.heldKeys[41]) {
-            tt.field_a = true;
+            FullscreenFocusNoticeAndAudioState.field_a = true;
             DraggableWidgetContainer.field_D = 16777215;
           }
           if (obfuscationGuard != 9046) {
@@ -293,28 +293,28 @@ public final class AceOfSkies extends NetworkGameClient {
             }
           }
           if (MenuTransitionAndNameHash.field_b == 0) {
-            FlightSession stackIn_23_0 = sg.flightSession;
+            FlightSession stackIn_23_0 = FlightGameAndAccountPacketState.flightSession;
             boolean stackIn_23_1 = true;
-            boolean stackIn_24_2 = (po.activeMenuId == -1);
+            boolean stackIn_24_2 = (HardwareMeshRenderer.activeMenuId == -1);
             ((FlightSession) (Object) stackIn_23_0).advanceSession(stackIn_23_1, stackIn_24_2);
-            if (po.activeMenuId != OpenGlFoamWaterReflectionEffect.nextMenuId) {
+            if (HardwareMeshRenderer.activeMenuId != OpenGlFoamWaterReflectionEffect.nextMenuId) {
               AffineTransform3D.menuTransitionTicks = AffineTransform3D.menuTransitionTicks + 1;
               if (AffineTransform3D.menuTransitionTicks != 40) {
                 return;
               }
-              if (po.activeMenuId == 2) {
+              if (HardwareMeshRenderer.activeMenuId == 2) {
                 PerlinNoiseGenerator.activeHighscoreQuery = null;
               }
-              po.activeMenuId = OpenGlFoamWaterReflectionEffect.nextMenuId;
+              HardwareMeshRenderer.activeMenuId = OpenGlFoamWaterReflectionEffect.nextMenuId;
               AffineTransform3D.menuTransitionTicks = 0;
               if (!var3) {
                 return;
               }
             }
-            if (-1 == po.activeMenuId) {
+            if (-1 == HardwareMeshRenderer.activeMenuId) {
               return;
             }
-            GlyphMask.menuScreens[po.activeMenuId].advanceMenu(-25039);
+            GlyphMask.menuScreens[HardwareMeshRenderer.activeMenuId].advanceMenu(-25039);
             if (!var3) {
               return;
             }
@@ -348,23 +348,23 @@ public final class AceOfSkies extends NetworkGameClient {
             }
           }
           if (!RadialSelectorWidget.b(true)) {
-            fa.field_b = WidgetAppearanceLayer.a(false, 4);
-            if (sg.flightSession != null) {
-              sg.flightSession.submitFinalScore(-8);
+            HardwareVertexLayout.field_b = WidgetAppearanceLayer.queueAchievementStateRequest(false, 4);
+            if (FlightGameAndAccountPacketState.flightSession != null) {
+              FlightGameAndAccountPacketState.flightSession.submitFinalScore(-8);
             }
-            po.activeMenuId = qo.field_c;
-            if (po.activeMenuId == -2) {
-              po.activeMenuId = 0;
+            HardwareMeshRenderer.activeMenuId = DialogFontAndRenderState.field_c;
+            if (HardwareMeshRenderer.activeMenuId == -2) {
+              HardwareMeshRenderer.activeMenuId = 0;
               PerlinNoiseGenerator.a((byte) -103, false);
               if (var3) {
-                po.activeMenuId = ru.field_b;
+                HardwareMeshRenderer.activeMenuId = ModulateTextureOperationState.field_b;
               }
             }
           } else {
-            po.activeMenuId = ru.field_b;
+            HardwareMeshRenderer.activeMenuId = ModulateTextureOperationState.field_b;
           }
           AffineTransform3D.menuTransitionTicks = 39;
-          OpenGlFoamWaterReflectionEffect.nextMenuId = po.activeMenuId;
+          OpenGlFoamWaterReflectionEffect.nextMenuId = HardwareMeshRenderer.activeMenuId;
           MenuTransitionAndNameHash.field_b = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -376,17 +376,17 @@ public final class AceOfSkies extends NetworkGameClient {
 
     final void initializeClient(int obfuscationGuard) {
         try {
-          this.a(-13, 2, 18, 10, 3, 0, 1);
+          this.initializeClientFramework(-13, 2, 18, 10, 3, 0, 1);
           MidiPcmStream var2 = new MidiPcmStream();
           MidiPcmStream var3 = new MidiPcmStream();
           var2.setChannelProgram(128, false, 9);
           var3.setChannelProgram(128, false, 9);
-          ModelMeshGeometry.a(22050, true, (java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f), pt.field_b, 32767, new CrossfadingMidiPcmStream(var2, var3));
+          ModelMeshGeometry.a(22050, true, (java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f), AccountValidationOutcome.field_b, 32767, new CrossfadingMidiPcmStream(var2, var3));
           if (obfuscationGuard != 28060) {
-            AceOfSkies.a(-33, true, (LoginCredentials) null, true, 99);
+            AceOfSkies.writeLoginRequest(-33, true, (LoginCredentials) null, true, 99);
           }
-          so.field_b = 16777215;
-          hn.field_a = 15632639;
+          AchievementsAndPreviousLabels.field_b = 16777215;
+          AchievementDescriptionsAndLogoMeshes.field_a = 15632639;
           SpriteState.field_t = 16777215;
           this.configureOptionalPacketHandlers((byte) 62, false, true, true, false);
           return;
@@ -405,36 +405,36 @@ public final class AceOfSkies extends NetworkGameClient {
           FramePresentationException.clearStaticReferences((byte) -70);
           RenderStateStack.clearStaticReferences(18598);
           GraphicsRenderer.clearStaticReferences(true);
-          pd.clearStaticReferences(62);
+          DefaultSteeringModeState.clearStaticReferences(62);
           RendererManager.clearStaticReferences(true);
-          vl.clearStaticReferences(8664);
-          ru.clearStaticReferences((byte) 76);
-          jp.clearStaticReferences(true);
+          CancelCaptionAndSpriteAssets.clearStaticReferences(8664);
+          ModulateTextureOperationState.clearStaticReferences((byte) 76);
+          NearestTextureFilterState.clearStaticReferences(true);
           CommonUiArchiveAndFontState.clearStaticReferences(2801);
           CurrentAppletReference.clearStaticReferences((byte) -118);
           GameKeyHandler.clearStaticReferences(127);
-          tr.clearStaticReferences(-79);
+          SavedGameListAndBlendState.clearStaticReferences(-79);
           NetworkGameClient.clearStaticReferences(obfuscationGuard ^ -31983);
-          ClientException.a(false);
-          GameAppletShell.b((byte) 104);
+          ClientException.clearClientExceptionSharedReferences(false);
+          GameAppletShell.clearAppletSharedReferences((byte) 104);
           JaggrabDownloader.clearStaticReferences(obfuscationGuard ^ -19469);
-          MouseInputHandler.a(obfuscationGuard ^ 19471);
+          MouseInputHandler.clearMouseInputSharedText(obfuscationGuard ^ 19471);
           MouseWheelInput.clearStaticReferences(obfuscationGuard ^ 19558);
           SoftwareRasterizer.clearStaticReferences();
           ResourceArchive.clearStaticReferences((byte) -73);
           TitleFontSpriteDataState.clearStaticReferences(480);
-          so.clearStaticReferences((byte) -108);
+          AchievementsAndPreviousLabels.clearStaticReferences((byte) -108);
           PacketBuffer.clearStaticReferences(true);
-          qh.clearStaticReferences(-92);
+          NoiseOctavesAndDiscardPrompts.clearStaticReferences(-92);
           LevelRingSpriteDataState.clearStaticReferences(2483);
-          dt.clearStaticReferences(13748);
-          uj.clearStaticReferences((byte) 34);
-          ic.a((byte) -122);
-          ut.clearStaticReferences((byte) 105);
-          ho.clearStaticReferences((byte) -90);
-          CommonUiAssetLoader.a(18567);
-          s.clearStaticReferences((byte) 125);
-          fj.resetStaticState(obfuscationGuard - 31434);
+          MusicAndSampleBankState.clearStaticReferences(13748);
+          CommonUiArchiveAndFullscreenState.clearStaticReferences((byte) 34);
+          EndGameCaptionState.clearEndGameCaption((byte) -122);
+          ClientUpdateNoticeState.clearStaticReferences((byte) 105);
+          PointerListenerState.clearStaticReferences((byte) -90);
+          CommonUiAssetLoader.clearUiAssetLoaderCaption(18567);
+          SavedGameEntry.clearStaticReferences((byte) 125);
+          PasswordEmailWarningState.resetStaticState(obfuscationGuard - 31434);
           RenderbufferIdScratch.clearStaticReferences(-7978);
           RasterBuffer.clearStaticReferences((byte) 48);
           ArchiveLoadingProgress.clearStaticReferences(0);
@@ -442,72 +442,72 @@ public final class AceOfSkies extends NetworkGameClient {
           SoundCache.resetStaticState(false);
           MenuScreen.clearStaticReferences((byte) 85);
           FlightSession.releaseStaticReferences(32458);
-          ji.clearStaticReferences(0);
+          SpriteWidthAndTextureCoordinateState.clearStaticReferences(0);
           IntrusiveNode.clearDeclaredStaticReferences(-45);
-          ArchiveNetworkClient.d(6);
-          DiskCacheWorker.a(obfuscationGuard - 19473);
+          ArchiveNetworkClient.clearArchiveNetworkSharedReferences(6);
+          DiskCacheWorker.clearDiskCacheWorkerSharedReferences(obfuscationGuard - 19473);
           ArchiveSourceManager.clearStaticReferences(obfuscationGuard - 34460);
           BufferedRandomAccessFile.clearStaticReferences(0);
           BufferedSocket.clearStaticReferences((byte) -128);
           RendererBitmapFont.clearStaticReferences(5);
-          BitmapFontMetrics.a(126);
+          BitmapFontMetrics.clearFontMetricsSharedReferences(126);
           MidiPcmStream.clearStaticReferences(-543142776);
           IntrusiveNodeHashTable.clearStaticReferences(82);
           MidiNote.clearStaticReferences((byte) 101);
           MidiFileReader.clearStaticReferences();
           MusicPatchPcmStream.clearStaticReferences((byte) 113);
           AudioOutput.clearStaticReferences();
-          rn.clearStaticReferences(false);
+          PlayerNameLengthWarningState.clearStaticReferences(false);
           MenuInputState.clearStaticReferences(-126);
-          ou.clearStaticReferences(108);
-          mg.clearStaticReferences(0);
-          mf.clearStaticReferences((byte) -56);
+          PlayerNameValidationNode.clearStaticReferences(108);
+          SoftwareViewportPanel.clearStaticReferences(0);
+          MenuCaptionState.clearStaticReferences((byte) -56);
           BitmapFont.releaseTextScratchStorage();
           OpenGlVolumeTextureData.clearStaticReferences((byte) 89);
-          mm.clearStaticReferences((byte) 104);
+          ActiveWidgetDragState.clearStaticReferences((byte) 104);
           ArchiveIndex.clearStaticReferences(0);
           GzipInflater.clearStaticReferences(false);
           ArchiveProvider.clearStaticReferences(-61);
-          ln.clearStaticReferences((byte) -109);
-          vu.clearStaticReferences(true);
-          ur.a(8192);
+          PasswordInstructionsAndReloadLabels.clearStaticReferences((byte) -109);
+          RendererContextState.clearStaticReferences(true);
+          FullscreenTimeoutNoticeState.clearFullscreenTimeoutSharedReferences(8192);
           QuickChatParameterTypes.clearStaticReferences((byte) 109);
-          se.a((byte) 123);
+          ContactUpdatesAndLoginState.clearLoginAndAudioReferences((byte) 123);
           ModalDialogHost.clearStaticReferences(110);
           AccountCreationResultPanel.clearStaticReferences(85);
-          ProgressDialog.j(11617);
+          ProgressDialog.clearProgressDialogMessages(11617);
           StandardContentDialog.resetStaticState(false);
           ProgressMessageDialog.clearDeclaredStaticReferences((byte) 105);
-          AccountRegistrationPanel.h(11663);
+          AccountRegistrationPanel.clearRegistrationPanelSharedReferences(11663);
           GuestPlayConfirmationForm.clearStaticReferences((byte) -110);
           LoginPanel.clearStaticReferences(96);
           DisplayNameSelectionPanel.clearStaticReferences(-33);
           LoginIdentifierInput.clearStaticReferences(0);
           ClientWidgetTheme.clearStaticReferences(-128);
-          ld.clearStaticReferences((byte) 62);
+          AccountResultAndClientResetState.clearStaticReferences((byte) 62);
           VorbisSample.clearStaticReferences();
           GameAudioAndLoadingImageState.clearStaticReferences(-122);
           Bullet.clearStaticReferences(24);
           ScorchMark.clearStaticReferences((byte) -44);
-          FlightBody.a(true);
+          FlightBody.clearFlightBodySharedAssets(true);
           Aircraft.clearStaticReferences(20);
           Pickup.clearStaticReferences(256);
-          SmokeParticle.b(0);
+          SmokeParticle.clearSmokeParticleSharedReference(0);
           ClientInputSnapshot.clearStaticReferences((byte) 52);
           CipherPacketBuffer.clearStaticReferences((byte) 122);
-          we.resetStaticState(obfuscationGuard - 19469);
-          pu.resetStaticState(240);
-          sg.clearStaticReferences((byte) 110);
-          tt.clearStaticReferences(20525);
+          AccountTermsNoticeState.resetStaticState(obfuscationGuard - 19469);
+          SpriteDecodeWidthAndCanvasPaintState.resetStaticState(240);
+          FlightGameAndAccountPacketState.clearStaticReferences((byte) 110);
+          FullscreenFocusNoticeAndAudioState.clearStaticReferences(20525);
           ScorchSpriteDataState.clearStaticReferences((byte) -72);
-          eo.clearStaticReferences((byte) 50);
+          TaggedUiOptionAndLogoState.clearStaticReferences((byte) 50);
           LoginCredentials.clearStaticReferences((byte) -5);
           GlyphMask.clearGlyphMaskStatics(0);
-          hn.clearStaticReferences(0);
-          pr.clearStaticReferences(obfuscationGuard - 19552);
-          mr.clearStaticReferences(0);
-          ve.clearStaticReferences((byte) 64);
-          ReflectionAndCountryListState.a(-12029);
+          AchievementDescriptionsAndLogoMeshes.clearStaticReferences(0);
+          MenuInputAndCaptionState.clearStaticReferences(obfuscationGuard - 19552);
+          PasswordPlayerNameWarningState.clearStaticReferences(0);
+          LoginIdentifierAndAudioState.clearStaticReferences((byte) 64);
+          ReflectionAndCountryListState.clearReflectionAndCountryListReference(-12029);
           PcmOutputWorker.resetStaticState(9);
           SynthesizedSoundInstrument.clearStaticReferences();
           VorbisFloor.clearStaticReferences();
@@ -516,23 +516,23 @@ public final class AceOfSkies extends NetworkGameClient {
           SecondaryNodeDeque.clearStaticReferences(-61);
           NetworkArchiveRequest.clearStaticReferences((byte) 78);
           SectorCacheStore.clearStaticReferences(-126);
-          CachedArchiveProvider.b((byte) 122);
+          CachedArchiveProvider.clearCachedArchiveProviderSharedReferences((byte) 122);
           BoundedRandomAccessFile.clearStaticReferences((byte) 117);
-          pb.clearStaticReferences((byte) -53);
+          UpdateConnectionTextAndLoginModulus.clearStaticReferences((byte) -53);
           ArchiveRequest.resetStaticState((byte) 34);
           PowerIconSpriteDataState.clearStaticReferences(false);
           TriangleRasterViewport.clearStaticReferences();
-          nh.resetStaticState(-101);
-          me.resetStaticState((byte) 127);
-          ModelMeshGeometry.a(true);
-          rr.clearStaticReferences(6537);
-          qs.resetStaticState((byte) 118);
-          wi.clearStaticReferences(-80);
-          b.a((byte) 28);
-          dd.clearStaticReferences(obfuscationGuard ^ -14224);
-          v.clearStaticReferences(32342);
-          td.clearStaticReferences(-12546);
-          di.clearStaticReferences(false);
+          AccountInputAndTooltipState.resetStaticState(-101);
+          InstructionsCaptionAndCounter.resetStaticState((byte) 127);
+          ModelMeshGeometry.clearMeshGeometrySharedReferences(true);
+          AppletSessionCookieAndExit.clearStaticReferences(6537);
+          TooltipTimingAndCalendarState.resetStaticState((byte) 118);
+          PlayerNameCharacterWarningState.clearStaticReferences(-80);
+          AccountDialogInputState.clearAccountDialogInputReferences((byte) 28);
+          AgeAndCancelLabels.clearStaticReferences(obfuscationGuard ^ -14224);
+          ClientErrorAndReconnectState.clearStaticReferences(32342);
+          GuestPlayPromptState.clearStaticReferences(-12546);
+          ContactRecordBase.clearStaticReferences(false);
           SecondaryKeyHashTable.clearStaticReferences(1020);
           GameCanvas.resetStaticState(true);
           KeyboardIconAndPasswordTextState.clearStaticReferences(-7);
@@ -541,47 +541,47 @@ public final class AceOfSkies extends NetworkGameClient {
           Bzip2Decompressor.clearStaticReferences();
           Bzip2State.clearStaticReferences(16);
           ReflectionCheckRequest.clearStaticReferences(-15388);
-          kn.clearStaticReferences(-1);
-          lj.a(true);
+          GameAudioAndFullscreenSupport.clearStaticReferences(-1);
+          ToggleBoxPainter.clearTogglePainterSharedResources(true);
           LayeredWidgetStyle.clearStaticReferences(false);
-          InteractiveWidget.g(111);
+          InteractiveWidget.clearInteractiveWidgetReference(111);
           SingleChildWidgetContainer.resetStaticState(0);
           ResizableModalDialog.clearStaticReferences(true);
           ModalDialog.clearStaticReferences((byte) -76);
-          DequeWidgetContainer.c(true);
+          DequeWidgetContainer.clearDequeWidgetSharedText(true);
           IntrusiveDequeCursor.clearStaticReferences(32041);
-          MenuTransitionAndNameHash.a(2334);
-          wc.a(false);
+          MenuTransitionAndNameHash.clearMenuTransitionReference(2334);
+          ExternalUrlLauncher.a(false);
           QuickChatPhraseDefinition.clearStaticReferences(false);
-          op.a(6337);
-          WeightedObjectCache.a(6408);
+          LoginCredentialsAndLogoAudio.clearPublisherAudioPreference(6337);
+          WeightedObjectCache.clearWeightedCacheSharedReference(6408);
           HuffmanDecodeTree.clearStaticReferences(obfuscationGuard - 18291);
           BackgroundRenderSprites.clearStaticReferences(-92);
-          tg.clearStaticReferences((byte) 109);
+          FlightMusicTrackBank.clearStaticReferences((byte) 109);
           SocketConnector.clearStaticReferences(105);
           ImageProducerRasterBuffer.clearDeclaredStaticReferences((byte) -55);
           DisplayMode.clearStaticReferences((byte) 127);
-          MidiNoteMask.a(false);
+          MidiNoteMask.clearMidiNoteMaskSharedReferences(false);
           WhirlpoolHasher.clearStaticReferences(true);
           InstrumentPatch.clearStaticReferences(0);
           InstrumentEnvelope.clearStaticReferences((byte) -116);
-          bt.clearStaticReferences(4);
-          nq.clearStaticReferences(true);
-          uh.clearStaticReferences(-102);
+          InstructionsAndAccountPromptText.clearStaticReferences(4);
+          ConfirmPasswordLabelState.clearStaticReferences(true);
+          TextureMaterialDefinition.clearStaticReferences(-102);
           LabeledWidgetContainer.clearStaticReferences(14912);
           ValidatedTextField.clearStaticReferences(true);
-          EditableTextField.d((byte) -106);
-          ContentTransitionDialog.k(12);
+          EditableTextField.clearEditableTextFieldSharedReferences((byte) -106);
+          ContentTransitionDialog.clearContentTransitionDialogReferences(12);
           NameSuggestionsPanel.clearStaticReferences(false);
           ValidationStatusIcon.clearStaticReferences(4096);
           ValidationStatusWidget.clearStaticReferences(obfuscationGuard + 1927864887);
           TextFieldValidator.clearStaticReferences(14695);
-          fk.a((byte) 28);
+          IndexedSpritePixelScratch.clearDecodedSpriteScratch((byte) 28);
           RegistrationAgreementPane.clearStaticReferences((byte) 105);
-          RadialSelectorWidget.a(-96);
-          pf.clearStaticReferences(true);
+          RadialSelectorWidget.clearRadialSelectorSharedReference(-96);
+          TickScaleInputWidget.clearStaticReferences(true);
           SoundFilter.clearStaticReferences();
-          rj.clearStaticReferences(true);
+          NativeLibraryArchiveAndMembershipState.clearStaticReferences(true);
           CanvasImageBuffer.clearStaticReferences(obfuscationGuard ^ 21630);
           SoftwareFramebuffer.clearStaticReferences(24);
           RendererTransform.clearDeclaredStaticReferences(obfuscationGuard - 19411);
@@ -592,27 +592,27 @@ public final class AceOfSkies extends NetworkGameClient {
           FloatFramebufferEffect.clearStaticReferences((byte) -66);
           OpenGlDynamicVertexResources.clearDynamicVertexResourceStatics(obfuscationGuard ^ 14407);
           OpenGlNormalMapGenerator.clearStaticReferences(true);
-          OpenGlRenderSprite.a(-128);
+          OpenGlRenderSprite.clearOpenGlSpriteSharedAssets(-128);
           OpenGlAffineTransform.clearStaticReferences((byte) -95);
           FixedFunctionOpenGlTexture.clearStaticReferences((byte) -63);
-          ee.a(false);
+          LegacyOpenGlCubeTextureProvider.clearSharedSpriteDecodeDimensions(false);
           LegacyOpenGlCubeTexture.clearStaticReferences(-107);
           VertexAttributeFormat.clearStaticReferences(obfuscationGuard - 32254);
-          BufferElementType.a((byte) -86);
+          BufferElementType.clearBufferElementTypeState((byte) -86);
           HardwareWaterTextureResources.clearStaticReferences(true);
           AffineTransform3D.clearStaticReferences(0);
-          qo.clearStaticReferences((byte) 23);
-          st.clearDeclaredStaticReferences((byte) -112);
+          DialogFontAndRenderState.clearStaticReferences((byte) 23);
+          BlendFactorAndModelDecodeSupport.clearDeclaredStaticReferences((byte) -112);
           OpenGlTextureCombineMode.resetStaticState(obfuscationGuard - 19344);
-          sb.a(126);
+          HardwareTextureCache.clearTextureCacheSharedReference(126);
           RenderEffect.clearDeclaredStaticReferences((byte) 91);
-          hr.clearStaticReferences(true);
+          HardwareCubeTextureProvider.clearStaticReferences(true);
           HardwareQuadBuffers.clearStaticReferences(-8192);
-          fa.clearStaticReferences(false);
-          po.resetStaticState(-30534);
+          HardwareVertexLayout.clearStaticReferences(false);
+          HardwareMeshRenderer.resetStaticState(-30534);
           TextureComponentLayout.clearStaticReferences(30714);
           TextureCombineSource.clearTextureCombineSourceStatics(obfuscationGuard - 46603);
-          PrimitiveTopology.a(-6411);
+          PrimitiveTopology.clearTopologySharedData(-6411);
           HardwareOpenGlRenderer.clearStaticReferences(obfuscationGuard ^ 19581);
           OpenGlVertexBuffer.clearStaticReferences(-33);
           RichTextLayout.clearStaticReferences(0);
@@ -627,43 +627,43 @@ public final class AceOfSkies extends NetworkGameClient {
           StrongCacheReference.clearStaticReferences((byte) -122);
           SoftCacheReference.clearStaticReferences(255);
           ReflectionCheckQueueAndPalette.clearStaticReferences((byte) -44);
-          iu.resetStaticState((byte) 119);
-          ff.a((byte) 8);
+          LoginCaptionsAndSpriteLoader.resetStaticState((byte) 119);
+          BalancedNoticeTextWrapper.clearInstrumentLoadingCaption((byte) 8);
           ScrollingSoftwareTexture.clearStaticReferences();
           SoftwareDepthBuffer.clearStaticReferences(-28819);
-          ka.clearStaticReferences((byte) -126);
-          NativeResourceNodeBase.f(27354);
+          ClientConnectionAndThemeState.clearStaticReferences((byte) -126);
+          NativeResourceNodeBase.clearNativeResourceNodeSharedText(27354);
           VertexDataBuffer.clearStaticReferences(obfuscationGuard - 19583);
           OpenGlRendererShaderProgram.clearStaticReferences(true);
           FramebufferEffect.clearStaticReferences(-118);
           OpenGlMaterialEffect.clearStaticReferences(30);
-          qe.clearStaticReferences(5575);
+          LegacyOpenGlWaterTextureBank.clearStaticReferences(5575);
           OpenGlEffectTextureData.clearStaticReferences(126);
           OpenGlPbuffer.clearPbufferStatics(obfuscationGuard ^ -19569);
-          OpenGlDisplayListBlock.a(true);
-          or.clearStaticReferences((byte) 63);
+          OpenGlDisplayListBlock.clearDisplayListSharedReference(true);
+          TextureProviderBase.clearStaticReferences((byte) 63);
           OpenGlVertexArrayBuffer.clearStaticReferences(34962);
           OpenGlVertexBufferObject.clearVertexBufferStatics((byte) 89);
           OpenGlClientVertexSource.clearStaticReferences(-21649);
           OpenGlAnimatedTextureProgramEffect.resetStaticState(66);
-          ud.clearStaticReferences(false);
+          ProceduralTextureNode.clearStaticReferences(false);
           PerlinNoiseGenerator.clearStaticReferences((byte) -58);
-          uf.clearStaticReferences((byte) -77);
+          WidgetMenuEntryAndDisplayState.clearStaticReferences((byte) -77);
           OpenGlAnimatedDepthTextureEffect.clearDeclaredStaticReferences(1822);
           LegacyOpenGlTexture1D.clearStaticReferences(122);
           OpenGlScrollingTextureEffect.clearDeclaredStaticReferences(obfuscationGuard ^ -15995);
-          OpenGlUnlitMaterialEffect.c(9216);
+          OpenGlUnlitMaterialEffect.clearUnlitMaterialSharedReferences(9216);
           OpenGlReflectionCubeMapEffect.clearDeclaredStaticReferences(obfuscationGuard - 19447);
           OpenGlWaterFogVertexEffect.clearDeclaredStaticReferences(103);
-          OpenGlWaterReflectionEffect.b(0);
+          OpenGlWaterReflectionEffect.clearWaterReflectionSharedAssets(0);
           OpenGlFoamWaterReflectionEffect.resetStaticState((byte) -47);
           OpenGlRendererShader.clearStaticReferences(32683);
-          pg.clearStaticReferences(true);
+          CanvasListenerRegistration.clearStaticReferences(true);
           TextureFilter.clearStaticReferences(obfuscationGuard - 19345);
-          HardwareRendererNativeHeap.a(-12085);
-          ns.clearStaticReferences(-24169);
+          HardwareRendererNativeHeap.clearNativeHeapSharedReferences(-12085);
+          RendererSelectionState.clearStaticReferences(-24169);
           SeededGradientNoiseSampler.clearDeclaredStaticReferences(127);
-          HardwareRenderSprite.a(16523);
+          HardwareRenderSprite.clearHardwareSpriteSharedText(16523);
           HardwareUnlitEffect.clearStaticReferences(-95);
           HardwareAnimatedVolumeEffect.clearStaticReferences(true);
           HardwareReflectionCubeMapEffect.clearStaticReferences(true);
@@ -672,7 +672,7 @@ public final class AceOfSkies extends NetworkGameClient {
           FixedPointNoiseVolumeGenerator.clearNoiseGeneratorStatics(true);
           TurbulenceNoiseVolume.clearTurbulenceVolumeStatics(obfuscationGuard - 12162);
           NoisePlaneSampler.clearStaticReferences(-28739);
-          na.clearStaticReferences(obfuscationGuard ^ 21852);
+          CloudSpriteAndClientFlagState.clearStaticReferences(obfuscationGuard ^ 21852);
           OpenGlRectangleTexture.resetStaticState(true);
           OpenGlCubeTexture.clearStaticReferences(true);
           OpenGlVolumeTexture.clearStaticReferences(126);
@@ -682,57 +682,57 @@ public final class AceOfSkies extends NetworkGameClient {
           OpenGlShaderProgram.clearStaticReferences(obfuscationGuard - 52006);
           OpenGlBuffer.clearDeclaredStaticReferences(107);
           OpenGlIndexBuffer.clearStaticReferences((byte) 80);
-          tq.clearStaticReferences(400);
+          OpenGlVertexLayout.clearStaticReferences(400);
           NodeHashTableIterator.clearStaticReferences(19592);
           DualLinkDequeIterator.clearStaticReferences((byte) 116);
           SoftwareScanlineMask.clearStaticReferences((byte) -59);
           OpenGlTextureMask.clearTextureMaskStatics(obfuscationGuard ^ -19509);
-          qk.clearStaticReferences(0);
+          FixedCapacityNodeCache.clearStaticReferences(0);
           OpenGlShaderObject.clearStaticReferences(1);
           RendererAuxiliaryCacheEntry.clearStaticReferences(20370);
           RenderStateSnapshot.clearRenderStateStatics(25613);
           HighscoreQuery.clearStaticReferences((byte) 35);
-          HighscoreNameEntry.b(-11760);
+          HighscoreNameEntry.clearHighscoreNameEntryAssets(-11760);
           SoundPlayback.clearStaticReferences(32081);
-          qb.clearStaticReferences(true);
-          wg.clearStaticReferences(true);
-          sl.clearStaticReferences(111);
-          ul.clearStaticReferences((byte) -128);
-          jf.clearStaticReferences((byte) -50);
+          FramedButtonPainter.clearStaticReferences(true);
+          UnderlinedActionTextPainter.clearStaticReferences(true);
+          FramedTextFieldPainter.clearStaticReferences(111);
+          MaskedPasswordFieldPainter.clearStaticReferences((byte) -128);
+          CheckboxPainter.clearStaticReferences((byte) -50);
           AlphaWidgetContainer.clearStaticReferences(-86);
           ContactListEntry.clearStaticReferences((byte) -98);
-          ht.clearStaticReferences(-91);
-          qq.clearStaticReferences((byte) 116);
+          FullscreenUnavailableAndAccountState.clearStaticReferences(-91);
+          MenuLabelAndSoundRandomState.clearStaticReferences((byte) 116);
           HudMessage.clearStaticReferences((byte) 117);
           AchievementSubmission.clearAchievementSubmissionStatics((byte) 121);
           RendererStateSnapshot.clearStaticReferences(3);
           AccountRequestState.releaseStatics(122);
-          id.clearStaticReferences((byte) 106);
+          EmailAvailabilityRequest.clearStaticReferences((byte) 106);
           QueuedArchivePayload.clearStaticReferences(256);
-          DialogMessagePane.h(-89);
+          DialogMessagePane.clearDialogMessagePaneReference(-89);
           SteeringMode.clearStaticReferences(false);
           LoginIdentifierKind.clearStaticReferences(false);
           NumericLoginCredentials.clearStaticReferences(93);
-          AlternateNumericLoginCredentials.c(0);
+          AlternateNumericLoginCredentials.clearAlternateLoginReference(0);
           NameBasedLoginCredentials.clearStaticReferences(64);
           FullscreenNoticeType.clearStaticReferences(obfuscationGuard ^ 18173);
           RasterStateSnapshot.clearStaticReferences(-125);
-          uk.resetStaticState(250);
-          te.clearStaticReferences(false);
-          ds.clearStaticReferences(-93);
+          LogoIntroAndResourceState.resetStaticState(250);
+          ClientTimingAndSocketCleanupState.clearStaticReferences(false);
+          QueuedBinaryRequest.clearStaticReferences(-93);
           WidgetAppearanceLayer.clearStaticReferences(126);
-          TextLineMetrics.a(-13392);
+          TextLineMetrics.clearTextLineMetricsSharedReferences(-13392);
           AccountNameAvailabilityValidator.clearStaticReferences((byte) -11);
           PasswordValidator.clearStaticReferences(true);
           ConfirmedEmailAvailabilityValidator.clearStaticReferences((byte) -22);
-          AgeValidator.c((byte) 101);
-          MatchingFieldValidator.e(obfuscationGuard ^ 27864);
-          TextHotspotBounds.a((byte) -125);
-          pt.resetStaticState(0);
-          DebouncedFieldValidator.b((byte) -90);
+          AgeValidator.clearAgeValidatorSharedReferences((byte) 101);
+          MatchingFieldValidator.clearMatchingFieldValidatorMessages(obfuscationGuard ^ 27864);
+          TextHotspotBounds.clearTextHotspotSharedReferences((byte) -125);
+          AccountValidationOutcome.resetStaticState(0);
+          DebouncedFieldValidator.clearDebouncedValidatorMessage((byte) -90);
           HardwareTurbulenceVolume.clearStaticReferences((byte) -27);
           IndexBufferBinding.clearStaticReferences((byte) -15);
-          OpenGlRidgedNoiseVolume.d((byte) -96);
+          OpenGlRidgedNoiseVolume.clearRidgedNoiseVolumeSharedReferences((byte) -96);
           OpenGlTurbulenceVolume.clearStaticReferences((byte) 113);
           CachedArchiveBytes.clearStaticReferences(false);
           this.field_w = null;
@@ -751,19 +751,19 @@ public final class AceOfSkies extends NetworkGameClient {
           if (null != LoginCredentials.field_a) {
             ModelMeshGeometry.a(-113, LoginCredentials.field_a);
             LoginCredentials.field_a = null;
-            te.resetFrameTiming(38);
+            ClientTimingAndSocketCleanupState.resetFrameTiming(38);
           }
           ClientException.field_e = true;
-          wi.gameSpriteArchive = GrowableIntArray.a(-28, 4);
-          IntegerPayloadNode.gameFontMetricsArchive = GrowableIntArray.a(-65, 5);
-          OpenGlDynamicVertexResources.synthesizedSoundArchive = GrowableIntArray.a(-31, 6);
-          MidiNoteMask.vorbisSoundArchive = GrowableIntArray.a(-76, 7);
-          GrowableIntArray.musicPatchArchive = GrowableIntArray.a(-62, 8);
-          OpenGlRidgedNoiseVolume.musicTrackArchive = GrowableIntArray.a(-81, 9);
+          PlayerNameCharacterWarningState.gameSpriteArchive = GrowableIntArray.openMasterIndexArchive(-28, 4);
+          IntegerPayloadNode.gameFontMetricsArchive = GrowableIntArray.openMasterIndexArchive(-65, 5);
+          OpenGlDynamicVertexResources.synthesizedSoundArchive = GrowableIntArray.openMasterIndexArchive(-31, 6);
+          MidiNoteMask.vorbisSoundArchive = GrowableIntArray.openMasterIndexArchive(-76, 7);
+          GrowableIntArray.musicPatchArchive = GrowableIntArray.openMasterIndexArchive(-62, 8);
+          OpenGlRidgedNoiseVolume.musicTrackArchive = GrowableIntArray.openMasterIndexArchive(-81, 9);
           if (obfuscationGuard <= 43) {
             return;
           }
-          OpenGlFoamWaterReflectionEffect.gameRandom = new Random(kh.correctedCurrentTimeMillis(-99));
+          OpenGlFoamWaterReflectionEffect.gameRandom = new Random(MonotonicClientClock.correctedCurrentTimeMillis(-99));
           FlightSession.rendererManager = new RendererManager(11, 12, (TextureProvider) null);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -859,33 +859,33 @@ public final class AceOfSkies extends NetworkGameClient {
           String var9 = null;
           boolean var10 = (obfuscationControl);
           try {
-            java.awt.Canvas var2 = fa.a(-8213);
+            java.awt.Canvas var2 = HardwareVertexLayout.getActiveRenderCanvas(-8213);
             SoftwareRasterizer.clearFramebuffer();
             boolean var3 = false;
             if (OpenGlRendererNativeHeap.a(true)) {
-              pu.a((byte) 21, var2, FullscreenNoticeType.a((byte) -94));
+              SpriteDecodeWidthAndCanvasPaintState.a((byte) 21, var2, FullscreenNoticeType.a((byte) -94));
               return;
             }
             if (!WeightedObjectCache.field_f) {
               FullscreenFocusCanvas.a(var2, -12);
               return;
             }
-            if (!b.b((byte) -94)) {
+            if (!AccountDialogInputState.b((byte) -94)) {
               PasswordValidator.setLoadingProgress(-42, 100.0f, Bzip2State.field_I);
               FullscreenFocusCanvas.a(var2, -12);
               return;
             }
-            if (FlightSession.rendererManager.a(122)) {
+            if (FlightSession.rendererManager.updateRendererForActiveCanvas(122)) {
               ScoreSubmission.createRendererResources(39);
             }
-            GraphicsRenderer var4 = FlightSession.rendererManager.a((byte) 127);
-            sg.flightSession.renderSession(-16711936, false, var4);
-            if (~po.activeMenuId != ~OpenGlFoamWaterReflectionEffect.nextMenuId) {
-              if (po.activeMenuId != -1 &&
+            GraphicsRenderer var4 = FlightSession.rendererManager.getActiveRenderer((byte) 127);
+            FlightGameAndAccountPacketState.flightSession.renderSession(-16711936, false, var4);
+            if (~HardwareMeshRenderer.activeMenuId != ~OpenGlFoamWaterReflectionEffect.nextMenuId) {
+              if (HardwareMeshRenderer.activeMenuId != -1 &&
                 AffineTransform3D.menuTransitionTicks < 30) {
                 int var5_int = AffineTransform3D.menuTransitionTicks;
                 var5_int = (int)(480.0 * Math.cos(3.141592653589793 * (double)var5_int / 2.0 / 30.0));
-                GlyphMask.menuScreens[po.activeMenuId].drawMenu(-var5_int + 480, var4, -4);
+                GlyphMask.menuScreens[HardwareMeshRenderer.activeMenuId].drawMenu(-var5_int + 480, var4, -4);
               }
               if (OpenGlFoamWaterReflectionEffect.nextMenuId != -1 &&
                 !(AffineTransform3D.menuTransitionTicks <= 10)) {
@@ -893,17 +893,17 @@ public final class AceOfSkies extends NetworkGameClient {
                 var5_intLifetime2 = (int)(480.0 * Math.cos(3.141592653589793 * (double)var5_intLifetime2 / 2.0 / 30.0));
                 GlyphMask.menuScreens[OpenGlFoamWaterReflectionEffect.nextMenuId].drawMenu(-var5_intLifetime2 + 480, var4, obfuscationGuard - 154);
                 if (var10 &&
-                  po.activeMenuId != -1) {
-                  GlyphMask.menuScreens[po.activeMenuId].drawMenu(0, var4, -4);
+                  HardwareMeshRenderer.activeMenuId != -1) {
+                  GlyphMask.menuScreens[HardwareMeshRenderer.activeMenuId].drawMenu(0, var4, -4);
                 }
               }
-            } else if (po.activeMenuId != -1) {
-              GlyphMask.menuScreens[po.activeMenuId].drawMenu(0, var4, -4);
+            } else if (HardwareMeshRenderer.activeMenuId != -1) {
+              GlyphMask.menuScreens[HardwareMeshRenderer.activeMenuId].drawMenu(0, var4, -4);
             }
             if (HardwareRendererNativeHeap.a(true)) {
               var3 = true;
               SoftwareRasterizer.darkenRectangleHalf(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.framebufferHeight);
-              ee.c((byte) 14);
+              LegacyOpenGlCubeTextureProvider.drawMenuOverlayBackdrop((byte) 14);
             }
             if (0 != MenuTransitionAndNameHash.field_b) {
               var3 = true;
@@ -912,17 +912,17 @@ public final class AceOfSkies extends NetworkGameClient {
                 SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.framebufferHeight, 0, var5_intLifetime1);
               }
             }
-            if (jf.a(obfuscationGuard + 14850) &&
+            if (CheckboxPainter.scheduleSessionReconnect(obfuscationGuard + 14850) &&
               !HardwareRendererNativeHeap.a(true)) {
               var3 = true;
-              if (jf.field_a != null) {
+              if (CheckboxPainter.field_a != null) {
                 stackIn_54_0 = true;
               } else {
                 stackIn_54_0 = OpenGlRendererNativeHeap.field_e;
               }
-              ProxyAuthenticationRequiredException.a(stackIn_54_0, (byte) -37);
+              ProxyAuthenticationRequiredException.drawLoginOverlayBackdrop(stackIn_54_0, (byte) -37);
             }
-            if (ln.field_d >= 2 &&
+            if (PasswordInstructionsAndReloadLabels.field_d >= 2 &&
               SoftwareFramebuffer.field_e) {
               PacketBuffer.gameFont.drawText(16777215, 1, 20, Integer.toString(OpenGlNormalCubeMapEffect.field_f), obfuscationGuard ^ 18877, 20);
             }
@@ -963,9 +963,9 @@ public final class AceOfSkies extends NetworkGameClient {
               PacketBuffer.gameFont.drawParagraph(0, DropTargetWidgetContainer.field_u - 180, 16777215 | var6_int << 24, true, -1, 1, var8, 18, 0, (RenderSprite[]) null, (GlyphMask) null, 0, (int[]) null, 170, 150, var9);
             }
             if (var3) {
-              if (0 == MenuTransitionAndNameHash.field_b && (!jf.a(15000) ||
+              if (0 == MenuTransitionAndNameHash.field_b && (!CheckboxPainter.scheduleSessionReconnect(15000) ||
                 HardwareRendererNativeHeap.a(true))) {
-                mg.a(var4, obfuscationGuard ^ 1150040055);
+                SoftwareViewportPanel.presentCenteredSoftwareViewport(var4, obfuscationGuard ^ 1150040055);
                 if (var10) {
                   OpenGlMaterialEffect.a(obfuscationGuard ^ 105, var4);
                 }
@@ -974,7 +974,7 @@ public final class AceOfSkies extends NetworkGameClient {
               }
             }
             if (RendererStateSnapshot.field_b &&
-              ln.field_d >= 2) {
+              PasswordInstructionsAndReloadLabels.field_d >= 2) {
               String var6 = (Runtime.getRuntime().totalMemory() - Runtime.getRuntime().freeMemory()) / 1024L + "kb/" + Runtime.getRuntime().totalMemory() / 1024L + "kb";
               PacketBuffer.gameFont.drawRightAlignedText(var6, -1, -16777216, DropTargetWidgetContainer.field_u - 10, 45, (byte) 92);
               PacketBuffer.gameFont.drawRightAlignedText(Integer.toString(OpenGlNormalCubeMapEffect.field_f), -1, -16777216, DropTargetWidgetContainer.field_u - 10, 60, (byte) 92);
@@ -1005,16 +1005,16 @@ public final class AceOfSkies extends NetworkGameClient {
         int var2_int = 0;
         boolean var3 = (obfuscationControl);
         try {
-          we.a(200);
+          AccountTermsNoticeState.serviceAudioOutputsAndPruneEffects(200);
           if (obfuscationGuard != 5883) {
             AceOfSkies.encodeBase37AccountName((CharSequence) null, -79);
           }
-          if (null != jf.field_a &&
-            jf.field_a.field_b) {
-            tt.b(-32546);
+          if (null != CheckboxPainter.field_a &&
+            CheckboxPainter.field_a.field_b) {
+            FullscreenFocusNoticeAndAudioState.exitFullscreen(-32546);
             AlphaWidgetContainer.j(8585);
           }
-          boolean stackIn_15_1 = (jf.field_a != null);
+          boolean stackIn_15_1 = (CheckboxPainter.field_a != null);
           this.serviceFramework(stackIn_15_1, (byte) 95);
           if (DialogMessagePane.field_t) {
             this.initializeGameResources((byte) 124);
@@ -1023,7 +1023,7 @@ public final class AceOfSkies extends NetworkGameClient {
           if (OpenGlRendererNativeHeap.a(true)) {
             this.updateLoginFlow(4);
             if (OpenGlRendererNativeHeap.a(true)) {
-              if (QuickChatPhraseDefinition.a((byte) 32)) {
+              if (QuickChatPhraseDefinition.hasReachedGameplayState((byte) 32)) {
                 boolean discarded$0 = this.advanceResourceLoading((byte) 59, false);
               }
               return;
@@ -1031,7 +1031,7 @@ public final class AceOfSkies extends NetworkGameClient {
           }
           boolean decompiledFrameRemainder0 = true;
           if (!WeightedObjectCache.field_f) {
-            ic.a(nh.field_e, false);
+            EndGameCaptionState.a(AccountInputAndTooltipState.field_e, false);
             decompiledFrameRemainder0 = !(!this.advanceResourceLoading((byte) -62, true));
             if (decompiledFrameRemainder0) {
               WeightedObjectCache.field_f = true;
@@ -1039,7 +1039,7 @@ public final class AceOfSkies extends NetworkGameClient {
             }
           }
           if (decompiledFrameRemainder0) {
-            boolean decompiledSharedTail0 = !(b.b((byte) -119));
+            boolean decompiledSharedTail0 = !(AccountDialogInputState.b((byte) -119));
             if (!decompiledSharedTail0) {
               if (HardwareRendererNativeHeap.a(true)) {
                 if (0 == MenuTransitionAndNameHash.field_b) {
@@ -1055,11 +1055,11 @@ public final class AceOfSkies extends NetworkGameClient {
                         break;
                       }
                     case 2:
-                      tt.b(-32546);
+                      FullscreenFocusNoticeAndAudioState.exitFullscreen(-32546);
                       break;
                   }
                   if (!HardwareRendererNativeHeap.a(true)) {
-                    GlyphMask.menuScreens[po.activeMenuId].open(true, 1);
+                    GlyphMask.menuScreens[HardwareMeshRenderer.activeMenuId].open(true, 1);
                   }
                   decompiledFrameRemainder0 = ((var3));
                 }
@@ -1069,20 +1069,20 @@ public final class AceOfSkies extends NetworkGameClient {
                 }
               }
               if (decompiledFrameRemainder0) {
-                if (!jf.a(obfuscationGuard + 9117)) {
+                if (!CheckboxPainter.scheduleSessionReconnect(obfuscationGuard + 9117)) {
                   this.advanceGame(obfuscationGuard ^ 13741);
                   decompiledFrameRemainder0 = ((var3));
                 }
                 if (decompiledFrameRemainder0) {
-                  boolean stackIn_78_1 = (null != jf.field_a);
+                  boolean stackIn_78_1 = (null != CheckboxPainter.field_a);
                   var2_int = this.pollAccountUiActions(stackIn_78_1, obfuscationGuard - 5990);
                   if (var2_int == 1 ||
                     2 == var2_int) {
-                    if (jf.field_a != null) {
-                      tt.b(-32546);
+                    if (CheckboxPainter.field_a != null) {
+                      FullscreenFocusNoticeAndAudioState.exitFullscreen(-32546);
                     }
                     if (var2_int == 2) {
-                      rr.openQuitPage((byte) -77, EditableTextField.m(114));
+                      AppletSessionCookieAndExit.openQuitPage((byte) -77, EditableTextField.m(114));
                     }
                   }
                   decompiledSharedTail0 = ((var3));
@@ -1092,12 +1092,12 @@ public final class AceOfSkies extends NetworkGameClient {
             if (decompiledFrameRemainder0 &&
               decompiledSharedTail0) {
               DialogMessagePane.g(4);
-              if (b.b((byte) -127)) {
+              if (AccountDialogInputState.b((byte) -127)) {
                 OpenGlVertexAttributeDescription.a(-1889);
-                tq.b(true);
-                if (po.activeMenuId == 5 &&
+                OpenGlVertexLayout.b(true);
+                if (HardwareMeshRenderer.activeMenuId == 5 &&
                   NativeResourceNodeBase.field_n == 0) {
-                  po.activeMenuId = 2;
+                  HardwareMeshRenderer.activeMenuId = 2;
                   Bullet.requestMenu((byte) -92, 2, false);
                 }
                 if (HardwareRendererNativeHeap.a(true)) {
@@ -1108,7 +1108,7 @@ public final class AceOfSkies extends NetworkGameClient {
           }
           if (!RadialSelectorWidget.b(true)) {
             do {
-              AchievementSubmission var2 = (AchievementSubmission) (sb.field_c.removeFirst(121));
+              AchievementSubmission var2 = (AchievementSubmission) (HardwareTextureCache.field_c.removeFirst(121));
               if (null != var2) {
                 PcmOutputWorker.enqueueAndWriteAchievementSubmission(var2, (byte) -117, 4);
               } else if (!var3) {
@@ -1117,7 +1117,7 @@ public final class AceOfSkies extends NetworkGameClient {
             } while (!var3);
           }
           do {
-            if (!ka.a((byte) 93, ho.field_d)) {
+            if (!ClientConnectionAndThemeState.pollIncomingGamePacket((byte) 93, PointerListenerState.field_d)) {
               AccountServiceResult.a(-100, 0);
               break;
             }
@@ -1142,11 +1142,11 @@ public final class AceOfSkies extends NetworkGameClient {
 
     final void shutdownClient(int obfuscationGuard) {
         try {
-          dt.a(0);
-          if (jf.field_a != null) {
-            tt.b(-32546);
+          MusicAndSampleBankState.stopActiveMusicStreams(0);
+          if (CheckboxPainter.field_a != null) {
+            FullscreenFocusNoticeAndAudioState.exitFullscreen(-32546);
           }
-          vl.a(-26317);
+          CancelCaptionAndSpriteAssets.releaseCanvasAndSessionResources(-26317);
           if (obfuscationGuard > -95) {
             field_J = true;
           }

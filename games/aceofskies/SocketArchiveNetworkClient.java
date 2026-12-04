@@ -106,7 +106,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             this.field_p = 0;
-            this.field_m = kh.correctedCurrentTimeMillis(-59);
+            this.field_m = MonotonicClientClock.correctedCurrentTimeMillis(-59);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;
@@ -142,7 +142,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
             if (var8 != 0) {
               if (var8 >= 128 &&
                 160 > var8) {
-                int var9 = te.field_e[-128 + var8];
+                int var9 = ClientTimingAndSocketCleanupState.field_e[-128 + var8];
                 if (var9 == 0) {
                   var9 = 63;
                 }
@@ -195,7 +195,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           NetworkArchiveRequest var14_ref = null;
           int var16 = AceOfSkies.obfuscationControl ? 1 : 0;
           if (this.field_s != null) {
-            long var2_long = kh.correctedCurrentTimeMillis(-97);
+            long var2_long = MonotonicClientClock.correctedCurrentTimeMillis(-97);
             var4 = (int)(-this.field_m + var2_long);
             if (var4 > 200) {
               var4 = 200;
@@ -260,7 +260,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   this.field_s.readFully(this.field_h.position, var5, this.field_h.payload, true);
                   if (0 != this.field_k) {
                     for (var6 = 0; var6 < var5; var6++) {
-                      this.field_h.payload[var6 + this.field_h.position] = (byte)id.bitwiseXor((int) this.field_h.payload[var6 + this.field_h.position], (int) this.field_k);
+                      this.field_h.payload[var6 + this.field_h.position] = (byte)EmailAvailabilityRequest.bitwiseXor((int) this.field_h.payload[var6 + this.field_h.position], (int) this.field_k);
                     }
                   }
                   this.field_h.position = this.field_h.position + var5;
@@ -334,7 +334,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
                   this.field_s.readFully(this.field_a.field_u.position, var6, this.field_a.field_u.payload, true);
                   if (this.field_k != 0) {
                     for (var7 = 0; var7 < var6; var7++) {
-                      this.field_a.field_u.payload[var7 + this.field_a.field_u.position] = (byte)id.bitwiseXor((int) this.field_a.field_u.payload[var7 + this.field_a.field_u.position], (int) this.field_k);
+                      this.field_a.field_u.payload[var7 + this.field_a.field_u.position] = (byte)EmailAvailabilityRequest.bitwiseXor((int) this.field_a.field_u.payload[var7 + this.field_a.field_u.position], (int) this.field_k);
                     }
                   }
                   this.field_a.field_u.position = this.field_a.field_u.position + var6;
@@ -429,7 +429,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           if (!GuestPlayConfirmationForm.a(param1, (byte) -127, param3, param2)) {
             return null;
           }
-          Sprite[] stackIn_6_0 = HighscoreNameEntry.a(param0 ^ 1);
+          Sprite[] stackIn_6_0 = HighscoreNameEntry.buildDecodedRgbSprites(param0 ^ 1);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

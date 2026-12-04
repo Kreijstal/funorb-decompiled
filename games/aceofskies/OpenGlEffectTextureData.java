@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class OpenGlEffectTextureData extends ka {
+final class OpenGlEffectTextureData extends ClientConnectionAndThemeState {
     static int[][] field_b;
     static AccountRequestState field_c;
 
@@ -22,9 +22,9 @@ final class OpenGlEffectTextureData extends ka {
           }
           OpenGlNormalMapGenerator var11 = param1.field_cc;
           if (var11.prepareNormalMapShader(true) &&
-            null == ho.field_a) {
+            null == PointerListenerState.field_a) {
             byte[] var21 = FixedPointNoiseVolumeGenerator.buildFractalNoiseVolume(8, -93, 16.0f, new SeededGradientNoiseSampler(419684), 128, 128, 4.0f, 4.0f, 0.5f, 16, 0.6000000238418579f);
-            ho.field_a = RendererPointLight.a(false, -137, var21);
+            PointerListenerState.field_a = RendererPointLight.a(false, -137, var21);
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "nb.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
@@ -44,7 +44,7 @@ final class OpenGlEffectTextureData extends ka {
           OpenGlVertexAttributeDescription discarded$1 = new OpenGlVertexAttributeDescription((OpenGlVertexSource) null, 5126, 2, 0);
           OpenGlVertexAttributeDescription discarded$2 = new OpenGlVertexAttributeDescription((OpenGlVertexSource) null, 5126, 3, 0);
           OpenGlVertexAttributeDescription discarded$3 = new OpenGlVertexAttributeDescription((OpenGlVertexSource) null, 5121, 4, 0);
-          nn discarded$4 = new nn();
+          BinaryRequestAndTextFieldSupport discarded$4 = new BinaryRequestAndTextFieldSupport();
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "nb.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

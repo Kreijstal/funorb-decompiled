@@ -20,7 +20,7 @@ final class Direct3DVolumeTexture extends Direct3DTexture implements HardwareVol
         this.field_h = param3;
         this.field_f = param4;
         this.field_i = param2;
-        this.field_g = this.field_c.field_Rc.createVolumeTexture(param2, param3, param4, 1, 0, HardwareDirect3DRenderer.a(param1, this.field_d, false), 1);
+        this.field_g = this.field_c.field_Rc.createVolumeTexture(param2, param3, param4, 1, 0, HardwareDirect3DRenderer.getDirect3dPixelFormat(param1, this.field_d, false), 1);
         jagdx.PixelBuffer var15 = this.field_c.field_Ec;
         int var8 = this.field_g.LockBox(0, 0, 0, 0, param2, param3, param4, 0, var15);
         if (jagdx.HResult.succeeded((byte) 64, var8)) {
@@ -50,7 +50,7 @@ final class Direct3DVolumeTexture extends Direct3DTexture implements HardwareVol
     }
 
     public final void bindTexture(byte param0) {
-        this.field_c.a(param0 + 66, this);
+        this.field_c.bindVolumeTexture(param0 + 66, this);
         if (param0 != -50) {
           this.getDirect3DTextureHandle(15);
         }

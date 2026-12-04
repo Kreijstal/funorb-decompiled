@@ -55,7 +55,7 @@ final class GrowableIntArray {
         this.field_f = this.field_f - 1;
     }
 
-    final static ResourceArchive a(int param0, int param1) {
+    final static ResourceArchive openMasterIndexArchive(int param0, int param1) {
         if (param0 > -23) {
           return (ResourceArchive) null;
         }

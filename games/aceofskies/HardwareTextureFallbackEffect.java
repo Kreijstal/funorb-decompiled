@@ -12,7 +12,7 @@ final class HardwareTextureFallbackEffect extends RenderEffect {
         }
     }
 
-    final static void a(oh param0, int param1, byte param2) {
+    final static void a(QueuedIndexedRequest param0, int param1, byte param2) {
         CipherPacketBuffer var3 = LegacyOpenGlCubeTexture.outgoingPacket;
         var3.writeCipheredOpcode(84, param1);
         var3.writeByte(param2 - 1336879945, 2);

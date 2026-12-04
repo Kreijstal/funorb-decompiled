@@ -43,29 +43,29 @@ final class ViewportSizingController {
         String stackIn_30_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          rj.field_b = param2;
+          NativeLibraryArchiveAndMembershipState.field_b = param2;
           SectorCacheStore.field_g = "";
           if (param0 <= 93) {
             field_k = (LoginIdentifierKind) null;
           }
           EditableTextField.field_I = param1;
-          if (rr.field_b.startsWith("win")) {
+          if (AppletSessionCookieAndExit.field_b.startsWith("win")) {
             SectorCacheStore.field_g = SectorCacheStore.field_g + "windows/";
-          } else if (rr.field_b.startsWith("linux")) {
+          } else if (AppletSessionCookieAndExit.field_b.startsWith("linux")) {
             SectorCacheStore.field_g = SectorCacheStore.field_g + "linux/";
-          } else if (rr.field_b.startsWith("mac")) {
+          } else if (AppletSessionCookieAndExit.field_b.startsWith("mac")) {
             SectorCacheStore.field_g = SectorCacheStore.field_g + "macos/";
           }
           if (EditableTextField.field_I.microsoftJvm) {
             SectorCacheStore.field_g = SectorCacheStore.field_g + "msjava/";
           } else {
-            if (!rr.field_a.startsWith("amd64") &&
-              !rr.field_a.startsWith("x86_64")) {
-              if (!rr.field_a.startsWith("i386") &&
-                !rr.field_a.startsWith("i486") &&
-                !rr.field_a.startsWith("i586") &&
-                !rr.field_a.startsWith("x86")) {
-                if (!rr.field_a.startsWith("ppc")) {
+            if (!AppletSessionCookieAndExit.field_a.startsWith("amd64") &&
+              !AppletSessionCookieAndExit.field_a.startsWith("x86_64")) {
+              if (!AppletSessionCookieAndExit.field_a.startsWith("i386") &&
+                !AppletSessionCookieAndExit.field_a.startsWith("i486") &&
+                !AppletSessionCookieAndExit.field_a.startsWith("i586") &&
+                !AppletSessionCookieAndExit.field_a.startsWith("x86")) {
+                if (!AppletSessionCookieAndExit.field_a.startsWith("ppc")) {
                   SectorCacheStore.field_g = SectorCacheStore.field_g + "universal/";
                   return;
                 }
@@ -123,10 +123,10 @@ final class ViewportSizingController {
               var3 = (int)((float)var2 / this.field_q);
             } else if (var4 < var2) {
               var2 = var4;
-              if (td.field_b != var2) {
+              if (GuestPlayPromptState.field_b != var2) {
                 this.field_l.resizeViewport(var3, false, var2);
                 if (this.field_e > 0) {
-                  OpenGlFoamWaterReflectionEffect.field_g = (-td.field_b + this.field_e) / 2;
+                  OpenGlFoamWaterReflectionEffect.field_g = (-GuestPlayPromptState.field_b + this.field_e) / 2;
                 }
                 return;
               }
@@ -136,7 +136,7 @@ final class ViewportSizingController {
               if (this.field_e <= 0) {
                 return;
               }
-              OpenGlFoamWaterReflectionEffect.field_g = (-td.field_b + this.field_e) / 2;
+              OpenGlFoamWaterReflectionEffect.field_g = (-GuestPlayPromptState.field_b + this.field_e) / 2;
               return;
             }
           }
@@ -150,13 +150,13 @@ final class ViewportSizingController {
                 var2 = var4;
               }
             }
-            if (td.field_b != var2) {
+            if (GuestPlayPromptState.field_b != var2) {
               this.field_l.resizeViewport(var3, false, var2);
             } else if (var3 != ArchiveIndex.field_h) {
               this.field_l.resizeViewport(var3, false, var2);
             }
             if (this.field_e > 0) {
-              OpenGlFoamWaterReflectionEffect.field_g = (-td.field_b + this.field_e) / 2;
+              OpenGlFoamWaterReflectionEffect.field_g = (-GuestPlayPromptState.field_b + this.field_e) / 2;
             }
             return;
           }
@@ -170,7 +170,7 @@ final class ViewportSizingController {
             }
           }
         }
-        if (td.field_b != var2) {
+        if (GuestPlayPromptState.field_b != var2) {
           this.field_l.resizeViewport(var3, false, var2);
         } else if (var3 != ArchiveIndex.field_h) {
           this.field_l.resizeViewport(var3, false, var2);
@@ -178,25 +178,25 @@ final class ViewportSizingController {
         if (this.field_e <= 0) {
           return;
         }
-        OpenGlFoamWaterReflectionEffect.field_g = (-td.field_b + this.field_e) / 2;
+        OpenGlFoamWaterReflectionEffect.field_g = (-GuestPlayPromptState.field_b + this.field_e) / 2;
         return;
     }
 
     final FullscreenFocusCanvas enterFullscreen(byte param0) {
         this.field_n = ArchiveIndex.field_h;
-        this.field_r = td.field_b;
+        this.field_r = GuestPlayPromptState.field_b;
         this.field_l.resizeViewport(this.field_u, false, this.field_c);
         if (param0 == -111) {
-          or.field_c = false;
-          FullscreenFocusCanvas var2 = uj.a(pt.field_b, 0, this.field_c, 0, 0, this.field_u);
+          TextureProviderBase.field_c = false;
+          FullscreenFocusCanvas var2 = CommonUiArchiveAndFullscreenState.a(AccountValidationOutcome.field_b, 0, this.field_c, 0, 0, this.field_u);
           if (var2 == null) {
             this.restoreWindowedSize(1);
           }
           return var2;
         }
         this.field_p = -7;
-        or.field_c = false;
-        FullscreenFocusCanvas var2Lifetime1 = uj.a(pt.field_b, 0, this.field_c, 0, 0, this.field_u);
+        TextureProviderBase.field_c = false;
+        FullscreenFocusCanvas var2Lifetime1 = CommonUiArchiveAndFullscreenState.a(AccountValidationOutcome.field_b, 0, this.field_c, 0, 0, this.field_u);
         if (var2Lifetime1 == null) {
           this.restoreWindowedSize(1);
         }
@@ -205,12 +205,12 @@ final class ViewportSizingController {
 
     final static float computeGradientDotProduct(float param0, float param1, int param2, float param3, int param4) {
         if (param2 < -30) {
-          float[] var6 = uj.field_a[param4];
+          float[] var6 = CommonUiArchiveAndFullscreenState.field_a[param4];
           float[] var5 = var6;
           return var6[1] * param3 + var6[0] * param0 + var6[2] * param1;
         }
         field_k = (LoginIdentifierKind) null;
-        float[] var6Lifetime1 = uj.field_a[param4];
+        float[] var6Lifetime1 = CommonUiArchiveAndFullscreenState.field_a[param4];
         float[] var5Lifetime1 = var6Lifetime1;
         return var6Lifetime1[1] * param3 + var6Lifetime1[0] * param0 + var6Lifetime1[2] * param1;
     }
@@ -232,7 +232,7 @@ final class ViewportSizingController {
         }
     }
 
-    final static void configureMenuEntryFrames(int param0, mg param1, mg param2, int param3, int param4, int param5) {
+    final static void configureMenuEntryFrames(int param0, SoftwareViewportPanel param1, SoftwareViewportPanel param2, int param3, int param4, int param5) {
         try {
           if (param0 < 15) {
             field_g = (String) null;
@@ -241,7 +241,7 @@ final class ViewportSizingController {
           QuickChatParameterType.field_a = param2;
           TextLayout.field_a = param5;
           HardwareAnimatedVolumeEffect.field_g = param1;
-          ud.field_g = param4;
+          ProceduralTextureNode.field_g = param4;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ef.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ')');
         }
@@ -253,7 +253,7 @@ final class ViewportSizingController {
           if (this.field_s > NameBasedLoginCredentials.field_g) {
             return false;
           }
-          if (qr.field_a > 0) {
+          if (SimpleDisplayAndRendererFeatureState.field_a > 0) {
             return true;
           }
           return false;
@@ -261,19 +261,19 @@ final class ViewportSizingController {
         if (this.field_s > NameBasedLoginCredentials.field_g) {
           return false;
         }
-        if (qr.field_a > 0) {
+        if (SimpleDisplayAndRendererFeatureState.field_a > 0) {
           return true;
         }
         return false;
     }
 
     final void updateViewport(int param0) {
-        if (jf.field_a != null) {
+        if (CheckboxPainter.field_a != null) {
           return;
         }
         if (!(param0 >= 38)) {
           ViewportSizingController.computeGradientDotProduct(0.5743587017059326f, 1.6069247722625732f, 74, -0.5514667630195618f, -105);
-          if (qr.field_a > 0) {
+          if (SimpleDisplayAndRendererFeatureState.field_a > 0) {
             if (this.field_b) {
               int fieldTemp$0 = this.field_j - 1;
               this.field_j = this.field_j - 1;
@@ -288,12 +288,12 @@ final class ViewportSizingController {
               }
               return;
             }
-            if (this.field_e > td.field_b) {
-              OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - td.field_b) / 2;
+            if (this.field_e > GuestPlayPromptState.field_b) {
+              OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - GuestPlayPromptState.field_b) / 2;
             } else if (0 < this.field_e) {
               OpenGlFoamWaterReflectionEffect.field_g = 0;
             }
-            if (this.field_t == td.field_b &&
+            if (this.field_t == GuestPlayPromptState.field_b &&
               this.field_h == ArchiveIndex.field_h) {
               return;
             }
@@ -315,12 +315,12 @@ final class ViewportSizingController {
             }
             return;
           }
-          if (this.field_e > td.field_b) {
-            OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - td.field_b) / 2;
+          if (this.field_e > GuestPlayPromptState.field_b) {
+            OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - GuestPlayPromptState.field_b) / 2;
           } else if (0 < this.field_e) {
             OpenGlFoamWaterReflectionEffect.field_g = 0;
           }
-        } else if (qr.field_a <= 0) {
+        } else if (SimpleDisplayAndRendererFeatureState.field_a <= 0) {
           this.field_b = false;
           if (this.field_b) {
             int fieldTemp$3 = this.field_j - 1;
@@ -336,8 +336,8 @@ final class ViewportSizingController {
             }
             return;
           }
-          if (this.field_e > td.field_b) {
-            OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - td.field_b) / 2;
+          if (this.field_e > GuestPlayPromptState.field_b) {
+            OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - GuestPlayPromptState.field_b) / 2;
           } else if (0 < this.field_e) {
             OpenGlFoamWaterReflectionEffect.field_g = 0;
           }
@@ -356,11 +356,11 @@ final class ViewportSizingController {
             }
             return;
           }
-          if (this.field_e > td.field_b) {
-            OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - td.field_b) / 2;
+          if (this.field_e > GuestPlayPromptState.field_b) {
+            OpenGlFoamWaterReflectionEffect.field_g = (this.field_e - GuestPlayPromptState.field_b) / 2;
           } else {
             if (0 >= this.field_e) {
-              if (this.field_t == td.field_b &&
+              if (this.field_t == GuestPlayPromptState.field_b &&
                 this.field_h == ArchiveIndex.field_h) {
                 return;
               }
@@ -370,7 +370,7 @@ final class ViewportSizingController {
             OpenGlFoamWaterReflectionEffect.field_g = 0;
           }
         }
-        if (this.field_t != td.field_b) {
+        if (this.field_t != GuestPlayPromptState.field_b) {
           this.field_l.resizeViewport(this.field_h, false, this.field_t);
         } else if (this.field_h != ArchiveIndex.field_h) {
           this.field_l.resizeViewport(this.field_h, false, this.field_t);

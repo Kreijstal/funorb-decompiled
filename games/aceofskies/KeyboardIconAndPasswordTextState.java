@@ -3,7 +3,7 @@
  */
 final class KeyboardIconAndPasswordTextState {
     static SpriteData[] keySpriteData;
-    static eg field_b;
+    static ConnectionStage field_b;
     static String field_c;
 
     public static void clearStaticReferences(int param0) {
@@ -24,27 +24,27 @@ final class KeyboardIconAndPasswordTextState {
         int stackIn_24_0 = 0;
         String stackIn_30_0 = null;
         String stackIn_37_0 = null;
-        mg stackIn_47_0 = null;
+        SoftwareViewportPanel stackIn_47_0 = null;
         int var5 = 0;
         int var10 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          int var1_int = pt.field_a;
+          int var1_int = AccountValidationOutcome.field_a;
           int var2 = 0;
           if (2 == SeededGradientNoiseSampler.field_c) {
-            long var3_long = kh.correctedCurrentTimeMillis(-71) - PacketBuffer.field_e;
+            long var3_long = MonotonicClientClock.correctedCurrentTimeMillis(-71) - PacketBuffer.field_e;
             var2 = (int)((10999L - var3_long) / 1000L);
             if (var2 < 0) {
               var2 = 0;
             }
           }
           for (int var3 = 0; OpenGlReflectionCubeMapEffect.field_g.length > var3; var3++) {
-            int var4 = rn.field_a[var3];
+            int var4 = PlayerNameLengthWarningState.field_a[var3];
             if (var4 < 0) {
               var5 = SpriteState.field_t;
-            } else if (var4 != pr.field_b.selectedIndex) {
-              var5 = so.field_b;
+            } else if (var4 != MenuInputAndCaptionState.field_b.selectedIndex) {
+              var5 = AchievementsAndPreviousLabels.field_b;
             } else {
-              var5 = hn.field_a;
+              var5 = AchievementDescriptionsAndLogoMeshes.field_a;
             }
             String var6 = OpenGlReflectionCubeMapEffect.field_g[var3];
             if (SeededGradientNoiseSampler.field_c == 2 &&
@@ -87,17 +87,17 @@ final class KeyboardIconAndPasswordTextState {
             String stackIn_42_1 = var6;
             boolean stackIn_43_2 = !(0 > var4);
             int var7Lifetime1 = IntrusiveDeque.a(stackIn_42_0, stackIn_42_1, stackIn_43_2);
-            int var8Lifetime1 = -(var7Lifetime1 >> 1) + ri.field_a;
+            int var8Lifetime1 = -(var7Lifetime1 >> 1) + TooltipCenterXState.field_a;
             if (var4 >= 0) {
               var1_int = var1_int + TextLayout.field_a;
-              if (pr.field_b.selectedIndex != var4) {
+              if (MenuInputAndCaptionState.field_b.selectedIndex != var4) {
                 stackIn_47_0 = QuickChatParameterType.field_a;
               } else {
                 stackIn_47_0 = HardwareAnimatedVolumeEffect.field_g;
               }
-              mg var9 = stackIn_47_0;
+              SoftwareViewportPanel var9 = stackIn_47_0;
               if (var9 != null) {
-                var9.a(-652, (ud.field_g << 1) + var7Lifetime1, FramePresentationException.field_h + (OpenGlTextureCombineMode.field_c << 1), var1_int, -ud.field_g + var8Lifetime1);
+                var9.drawTiledPanelFrame(-652, (ProceduralTextureNode.field_g << 1) + var7Lifetime1, FramePresentationException.field_h + (OpenGlTextureCombineMode.field_c << 1), var1_int, -ProceduralTextureNode.field_g + var8Lifetime1);
               }
               var1_int = var1_int + OpenGlTextureCombineMode.field_c;
             }
@@ -105,7 +105,7 @@ final class KeyboardIconAndPasswordTextState {
               FlightSession.field_e.drawText(var6, var8Lifetime1, TextureFilter.field_b + var1_int, var5, -1);
               var1_int = var1_int + (TextLayout.field_a + OpenGlTextureCombineMode.field_c + FramePresentationException.field_h);
             } else {
-              nh.field_c.drawText(var6, var8Lifetime1, FrameTimer.field_b + var1_int, var5, -1);
+              AccountInputAndTooltipState.field_c.drawText(var6, var8Lifetime1, FrameTimer.field_b + var1_int, var5, -1);
               var1_int = var1_int + LoginPanel.field_u;
             }
           }
@@ -143,7 +143,7 @@ final class KeyboardIconAndPasswordTextState {
         OpenGlFramebuffer.e((byte) -124);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.framebufferHeight, 0, -var5 + 256);
-          sl.c(2765);
+          FramedTextFieldPainter.c(2765);
           if (SoftwareRendererThreadContext.field_c < 150) {
             AccountRegistrationPanel.field_v.drawHalfSize(var3, var4);
           } else {
@@ -185,7 +185,7 @@ final class KeyboardIconAndPasswordTextState {
           }
           return;
         }
-        sl.c(2765);
+        FramedTextFieldPainter.c(2765);
         if (SoftwareRendererThreadContext.field_c >= 150) {
           HighscoreNameEntry.field_d.drawWithOpacity(var3 + 15, var4 + 10, var5);
           if (param1 != -4) {
@@ -312,7 +312,7 @@ final class KeyboardIconAndPasswordTextState {
     }
 
     static {
-        field_b = new eg();
+        field_b = new ConnectionStage();
         field_c = "This password is part of your Player Name, and would be easy to guess";
     }
 }

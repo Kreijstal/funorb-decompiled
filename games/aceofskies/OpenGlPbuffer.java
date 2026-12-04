@@ -28,7 +28,7 @@ final class OpenGlPbuffer extends DualLinkNode {
         if (param0 != -46) {
           return (LoginIdentifierInput) null;
         }
-        return new LoginIdentifierInput(ve.a(true), oh.a((byte) 114));
+        return new LoginIdentifierInput(LoginIdentifierAndAudioState.a(true), QueuedIndexedRequest.a((byte) 114));
     }
 
     final static GraphicsRenderer createHardwareOpenGlRenderer(int param0, TextureProvider param1, java.awt.Canvas param2, ResourceArchive param3, int param4) {
@@ -36,7 +36,7 @@ final class OpenGlPbuffer extends DualLinkNode {
         String stackIn_17_2 = null;
         String stackIn_20_2 = null;
         try {
-          if (!tq.c(true)) {
+          if (!OpenGlVertexLayout.loadHardwareRendererLibraries(true)) {
             throw new RuntimeException("");
           }
           if (!GzipInflater.a("jaggl", (byte) -16)) {
@@ -85,7 +85,7 @@ final class OpenGlPbuffer extends DualLinkNode {
         String stackIn_20_2 = null;
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          OpenGlEffectTextureData.field_c = uk.field_j;
+          OpenGlEffectTextureData.field_c = LogoIntroAndResourceState.field_j;
           if (param0 <= 119) {
             field_o = (Sprite) null;
           }

@@ -17,7 +17,7 @@ final class VertexAttributeFormat {
     static boolean field_p;
     static String field_i;
     static int[] field_a;
-    static st field_o;
+    static BlendFactorAndModelDecodeSupport field_o;
 
     final static VertexAttributeFormat getVertexAttributeFormat(int param0, byte param1) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -195,6 +195,6 @@ final class VertexAttributeFormat {
         field_p = false;
         field_i = "Unfortunately you are not eligible to create an account.";
         field_a = new int[4];
-        field_o = new st();
+        field_o = new BlendFactorAndModelDecodeSupport();
     }
 }

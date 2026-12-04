@@ -104,12 +104,12 @@ final class SystemTaskService implements Runnable {
                 int var2_int = var8.requestType;
                 switch (var2_int) {
                   case 22:
-                    if (field_u > kh.correctedCurrentTimeMillis(-107)) {
+                    if (field_u > MonotonicClientClock.correctedCurrentTimeMillis(-107)) {
                       throw new IOException();
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var8.result = dd.a((String) (var8.objectArgument), var8.intArgument, -105).openSocket((byte) 97);
+                      var8.result = AgeAndCancelLabels.a((String) (var8.objectArgument), var8.intArgument, -105).openSocket((byte) 97);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter1) {
                       decompiledCaughtException = decompiledCaughtParameter1;
                       ProxyAuthenticationRequiredException var3_ref = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;
@@ -148,7 +148,7 @@ final class SystemTaskService implements Runnable {
                     }
                     switch (var2_int) {
                       case 21:
-                        if (kh.correctedCurrentTimeMillis(-92) < field_u) {
+                        if (MonotonicClientClock.correctedCurrentTimeMillis(-92) < field_u) {
                           throw new IOException();
                         }
                         var8.result = java.net.InetAddress.getByName((String) (var8.objectArgument)).getAddress();
@@ -182,7 +182,7 @@ final class SystemTaskService implements Runnable {
                           var3_int = var8.intArgument;
                           int var4 = var8.secondaryIntArgument;
                           if (this.microsoftJvm) {
-                            this.field_d.a(0, var3_int, var4);
+                            this.field_d.moveSystemCursor(0, var3_int, var4);
                           } else {
                             Class.forName("AwtCursorBridge").getDeclaredMethod("movemouse", new Class[]{Integer.TYPE, Integer.TYPE}).invoke(this.field_h, new Object[]{new Integer(var3_int), new Integer(var4)});
                           }
@@ -244,7 +244,7 @@ final class SystemTaskService implements Runnable {
                         }
                         break;
                       case 3:
-                        if (kh.correctedCurrentTimeMillis(-87) < field_u) {
+                        if (MonotonicClientClock.correctedCurrentTimeMillis(-87) < field_u) {
                           throw new IOException();
                         }
                         var10 = (var8.intArgument >> 24 & 255) + "." + ((16746416 & var8.intArgument) >> 16) + "." + (255 & var8.intArgument >> 8) + "." + (var8.intArgument & 255);
@@ -261,13 +261,13 @@ final class SystemTaskService implements Runnable {
                     var8.result = ((Class) (var9[0])).getDeclaredField((String) (var9[1]));
                     break;
                   case 4:
-                    if (kh.correctedCurrentTimeMillis(-59) < field_u) {
+                    if (MonotonicClientClock.correctedCurrentTimeMillis(-59) < field_u) {
                       throw new IOException();
                     }
                     var8.result = new DataInputStream(((java.net.URL) (var8.objectArgument)).openStream());
                     break;
                   case 1:
-                    if (kh.correctedCurrentTimeMillis(-101) < field_u) {
+                    if (MonotonicClientClock.correctedCurrentTimeMillis(-101) < field_u) {
                       throw new IOException();
                     }
                     var8.result = new java.net.Socket(java.net.InetAddress.getByName((String) (var8.objectArgument)), var8.intArgument);

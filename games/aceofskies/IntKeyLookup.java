@@ -20,7 +20,7 @@ final class IntKeyLookup {
             return (char)var2;
           }
           if (var2 < 160) {
-            int var3 = te.field_e[-128 + var2];
+            int var3 = ClientTimingAndSocketCleanupState.field_e[-128 + var2];
             if (var3 == 0) {
               var3 = 63;
             }
@@ -37,7 +37,7 @@ final class IntKeyLookup {
         if (var2 >= 160) {
           return (char)var2;
         }
-        int var3Lifetime1 = te.field_e[-128 + var2];
+        int var3Lifetime1 = ClientTimingAndSocketCleanupState.field_e[-128 + var2];
         if (var3Lifetime1 == 0) {
           var3Lifetime1 = 63;
         }

@@ -12,9 +12,9 @@ final class WidgetAppearanceLayer {
     Sprite field_f;
     Sprite[] field_d;
 
-    final WidgetAppearanceLayer a(int param0, int param1) {
+    final WidgetAppearanceLayer setTextColor(int param0, int param1) {
         if (param1 != -2) {
-          this.b(-40, (byte) -33);
+          this.setVerticalContentOffset(-40, (byte) -33);
           this.field_g = param0;
           return this;
         }
@@ -40,7 +40,7 @@ final class WidgetAppearanceLayer {
         }
     }
 
-    final static AchievementStateRequest a(boolean param0, int param1) {
+    final static AchievementStateRequest queueAchievementStateRequest(boolean param0, int param1) {
         if (param0) {
           return (AchievementStateRequest) null;
         }
@@ -50,7 +50,7 @@ final class WidgetAppearanceLayer {
         return var2;
     }
 
-    final WidgetAppearanceLayer b(int param0, byte param1) {
+    final WidgetAppearanceLayer setVerticalContentOffset(int param0, byte param1) {
         if (param1 != -125) {
           return (WidgetAppearanceLayer) null;
         }
@@ -58,7 +58,7 @@ final class WidgetAppearanceLayer {
         return this;
     }
 
-    final WidgetAppearanceLayer c(int param0, byte param1) {
+    final WidgetAppearanceLayer setTextShadowColor(int param0, byte param1) {
         if (param1 != -79) {
           this.resetAppearance(-72);
           this.field_a = param0;
@@ -79,7 +79,7 @@ final class WidgetAppearanceLayer {
           param0.field_c = this.field_c;
           param0.field_d = this.field_d;
           if (param1 != -22) {
-            this.a(39, (byte) 68);
+            this.setHorizontalContentOffset(39, (byte) 68);
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "sc.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -97,7 +97,7 @@ final class WidgetAppearanceLayer {
           int stackIn_2_1 = param0.field_q;
           int stackIn_2_2 = param2 + param0.field_p;
           boolean stackIn_3_3 = !(param1);
-          we.a(stackIn_2_0, stackIn_2_1, stackIn_2_2, stackIn_3_3, param0.field_h + param4, this.field_d);
+          AccountTermsNoticeState.drawNineSliceFrame(stackIn_2_0, stackIn_2_1, stackIn_2_2, stackIn_3_3, param0.field_h + param4, this.field_d);
           if (this.field_f != null) {
             int var6_int = this.field_e + param0.field_p + param2;
             if (param3.field_e == 1) {
@@ -255,7 +255,7 @@ final class WidgetAppearanceLayer {
         }
     }
 
-    final WidgetAppearanceLayer a(int param0, byte param1) {
+    final WidgetAppearanceLayer setHorizontalContentOffset(int param0, byte param1) {
         int var3 = 23 / ((param1 - 27) / 35);
         this.field_e = param0;
         return this;

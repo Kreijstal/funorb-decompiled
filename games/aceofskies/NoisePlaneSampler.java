@@ -20,12 +20,12 @@ abstract class NoisePlaneSampler {
             param0.length() != 0) {
             int var2_int = param0.indexOf('@');
             if (var2_int == -1) {
-              EmailValidationError stackIn_8_0 = nh.field_f;
+              EmailValidationError stackIn_8_0 = AccountInputAndTooltipState.field_f;
               return stackIn_8_0;
             }
             String var3 = param0.substring(0, var2_int);
             String var4 = param0.substring(var2_int + 1);
-            EmailValidationError var5 = ds.validateEmailLocalPart(false, var3);
+            EmailValidationError var5 = QueuedBinaryRequest.validateEmailLocalPart(false, var3);
             if (var5 != null) {
               EmailValidationError stackIn_12_0 = var5;
               return stackIn_12_0;

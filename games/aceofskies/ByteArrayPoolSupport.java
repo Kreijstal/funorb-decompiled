@@ -11,11 +11,11 @@ final class ByteArrayPoolSupport {
           if (param1 < 110) {
             ByteArrayPoolSupport.acquireByteArray(-122, (byte) 55);
             if (5000 == param0 &&
-              fa.field_a > 0) {
-              int fieldTemp$25 = fa.field_a - 1;
-              fa.field_a = fa.field_a - 1;
-              var2_ref_byte__ = tq.field_f[fieldTemp$25];
-              tq.field_f[fa.field_a] = null;
+              HardwareVertexLayout.field_a > 0) {
+              int fieldTemp$25 = HardwareVertexLayout.field_a - 1;
+              HardwareVertexLayout.field_a = HardwareVertexLayout.field_a - 1;
+              var2_ref_byte__ = OpenGlVertexLayout.field_f[fieldTemp$25];
+              OpenGlVertexLayout.field_f[HardwareVertexLayout.field_a] = null;
               return var2_ref_byte__;
             }
             if (param0 == 30000 &&
@@ -29,8 +29,8 @@ final class ByteArrayPoolSupport {
             if (null == HardwareQuadBuffers.field_c) {
               return new byte[param0];
             }
-            for (int var2 = 0; te.field_g.length > var2; var2++) {
-              if (param0 == te.field_g[var2] &&
+            for (int var2 = 0; ClientTimingAndSocketCleanupState.field_g.length > var2; var2++) {
+              if (param0 == ClientTimingAndSocketCleanupState.field_g[var2] &&
                 0 < ReflectionCheckRequest.field_m[var2]) {
                 int dupTemp$27 = ReflectionCheckRequest.field_m[var2] - 1;
                 byte[][] arrayValue$28 = HardwareQuadBuffers.field_c[var2];
@@ -43,11 +43,11 @@ final class ByteArrayPoolSupport {
             return new byte[param0];
           }
           if (5000 == param0) {
-            if (fa.field_a > 0) {
-              int fieldTemp$24 = fa.field_a - 1;
-              fa.field_a = fa.field_a - 1;
-              var2_ref_byte__Lifetime5 = tq.field_f[fieldTemp$24];
-              tq.field_f[fa.field_a] = null;
+            if (HardwareVertexLayout.field_a > 0) {
+              int fieldTemp$24 = HardwareVertexLayout.field_a - 1;
+              HardwareVertexLayout.field_a = HardwareVertexLayout.field_a - 1;
+              var2_ref_byte__Lifetime5 = OpenGlVertexLayout.field_f[fieldTemp$24];
+              OpenGlVertexLayout.field_f[HardwareVertexLayout.field_a] = null;
               return var2_ref_byte__Lifetime5;
             }
             if (param0 == 30000 &&
@@ -61,8 +61,8 @@ final class ByteArrayPoolSupport {
             if (null == HardwareQuadBuffers.field_c) {
               return new byte[param0];
             }
-            for (int var2Lifetime5 = 0; te.field_g.length > var2Lifetime5; var2Lifetime5++) {
-              if (param0 == te.field_g[var2Lifetime5] &&
+            for (int var2Lifetime5 = 0; ClientTimingAndSocketCleanupState.field_g.length > var2Lifetime5; var2Lifetime5++) {
+              if (param0 == ClientTimingAndSocketCleanupState.field_g[var2Lifetime5] &&
                 0 < ReflectionCheckRequest.field_m[var2Lifetime5]) {
                 int dupTemp$22 = ReflectionCheckRequest.field_m[var2Lifetime5] - 1;
                 byte[][] arrayValue$23 = HardwareQuadBuffers.field_c[var2Lifetime5];
@@ -78,8 +78,8 @@ final class ByteArrayPoolSupport {
             if (null == HardwareQuadBuffers.field_c) {
               return new byte[param0];
             }
-            for (int var2Lifetime6 = 0; te.field_g.length > var2Lifetime6; var2Lifetime6++) {
-              if (param0 == te.field_g[var2Lifetime6] &&
+            for (int var2Lifetime6 = 0; ClientTimingAndSocketCleanupState.field_g.length > var2Lifetime6; var2Lifetime6++) {
+              if (param0 == ClientTimingAndSocketCleanupState.field_g[var2Lifetime6] &&
                 0 < ReflectionCheckRequest.field_m[var2Lifetime6]) {
                 int dupTemp$16 = ReflectionCheckRequest.field_m[var2Lifetime6] - 1;
                 byte[][] arrayValue$17 = HardwareQuadBuffers.field_c[var2Lifetime6];
@@ -101,8 +101,8 @@ final class ByteArrayPoolSupport {
           if (null == HardwareQuadBuffers.field_c) {
             return new byte[param0];
           }
-          for (int var2Lifetime7 = 0; te.field_g.length > var2Lifetime7; var2Lifetime7++) {
-            if (param0 == te.field_g[var2Lifetime7] &&
+          for (int var2Lifetime7 = 0; ClientTimingAndSocketCleanupState.field_g.length > var2Lifetime7; var2Lifetime7++) {
+            if (param0 == ClientTimingAndSocketCleanupState.field_g[var2Lifetime7] &&
               0 < ReflectionCheckRequest.field_m[var2Lifetime7]) {
               int dupTemp$18 = ReflectionCheckRequest.field_m[var2Lifetime7] - 1;
               byte[][] arrayValue$19 = HardwareQuadBuffers.field_c[var2Lifetime7];
@@ -117,18 +117,18 @@ final class ByteArrayPoolSupport {
         if (0 < NameBasedLoginCredentials.field_e) {
           int fieldTemp$15 = NameBasedLoginCredentials.field_e - 1;
           NameBasedLoginCredentials.field_e = NameBasedLoginCredentials.field_e - 1;
-          byte[] var2_ref_byte__Lifetime1 = pg.field_c[fieldTemp$15];
-          pg.field_c[NameBasedLoginCredentials.field_e] = null;
+          byte[] var2_ref_byte__Lifetime1 = CanvasListenerRegistration.field_c[fieldTemp$15];
+          CanvasListenerRegistration.field_c[NameBasedLoginCredentials.field_e] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param1 < 110) {
           ByteArrayPoolSupport.acquireByteArray(-122, (byte) 55);
           if (5000 == param0 &&
-            fa.field_a > 0) {
-            int fieldTemp$11 = fa.field_a - 1;
-            fa.field_a = fa.field_a - 1;
-            byte[] var2_ref_byte__Lifetime2 = tq.field_f[fieldTemp$11];
-            tq.field_f[fa.field_a] = null;
+            HardwareVertexLayout.field_a > 0) {
+            int fieldTemp$11 = HardwareVertexLayout.field_a - 1;
+            HardwareVertexLayout.field_a = HardwareVertexLayout.field_a - 1;
+            byte[] var2_ref_byte__Lifetime2 = OpenGlVertexLayout.field_f[fieldTemp$11];
+            OpenGlVertexLayout.field_f[HardwareVertexLayout.field_a] = null;
             return var2_ref_byte__Lifetime2;
           }
           if (param0 == 30000 &&
@@ -142,8 +142,8 @@ final class ByteArrayPoolSupport {
           if (null == HardwareQuadBuffers.field_c) {
             return new byte[param0];
           }
-          for (int var2Lifetime1 = 0; te.field_g.length > var2Lifetime1; var2Lifetime1++) {
-            if (param0 == te.field_g[var2Lifetime1] &&
+          for (int var2Lifetime1 = 0; ClientTimingAndSocketCleanupState.field_g.length > var2Lifetime1; var2Lifetime1++) {
+            if (param0 == ClientTimingAndSocketCleanupState.field_g[var2Lifetime1] &&
               0 < ReflectionCheckRequest.field_m[var2Lifetime1]) {
               int dupTemp$13 = ReflectionCheckRequest.field_m[var2Lifetime1] - 1;
               byte[][] arrayValue$14 = HardwareQuadBuffers.field_c[var2Lifetime1];
@@ -156,11 +156,11 @@ final class ByteArrayPoolSupport {
           return new byte[param0];
         }
         if (5000 == param0) {
-          if (fa.field_a > 0) {
-            int fieldTemp$10 = fa.field_a - 1;
-            fa.field_a = fa.field_a - 1;
-            byte[] var2_ref_byte__Lifetime3 = tq.field_f[fieldTemp$10];
-            tq.field_f[fa.field_a] = null;
+          if (HardwareVertexLayout.field_a > 0) {
+            int fieldTemp$10 = HardwareVertexLayout.field_a - 1;
+            HardwareVertexLayout.field_a = HardwareVertexLayout.field_a - 1;
+            byte[] var2_ref_byte__Lifetime3 = OpenGlVertexLayout.field_f[fieldTemp$10];
+            OpenGlVertexLayout.field_f[HardwareVertexLayout.field_a] = null;
             return var2_ref_byte__Lifetime3;
           }
           if (param0 == 30000 &&
@@ -174,8 +174,8 @@ final class ByteArrayPoolSupport {
           if (null == HardwareQuadBuffers.field_c) {
             return new byte[param0];
           }
-          for (int var2Lifetime2 = 0; te.field_g.length > var2Lifetime2; var2Lifetime2++) {
-            if (param0 == te.field_g[var2Lifetime2] &&
+          for (int var2Lifetime2 = 0; ClientTimingAndSocketCleanupState.field_g.length > var2Lifetime2; var2Lifetime2++) {
+            if (param0 == ClientTimingAndSocketCleanupState.field_g[var2Lifetime2] &&
               0 < ReflectionCheckRequest.field_m[var2Lifetime2]) {
               int dupTemp$8 = ReflectionCheckRequest.field_m[var2Lifetime2] - 1;
               byte[][] arrayValue$9 = HardwareQuadBuffers.field_c[var2Lifetime2];
@@ -191,8 +191,8 @@ final class ByteArrayPoolSupport {
           if (null == HardwareQuadBuffers.field_c) {
             return new byte[param0];
           }
-          for (int var2Lifetime3 = 0; te.field_g.length > var2Lifetime3; var2Lifetime3++) {
-            if (param0 == te.field_g[var2Lifetime3] &&
+          for (int var2Lifetime3 = 0; ClientTimingAndSocketCleanupState.field_g.length > var2Lifetime3; var2Lifetime3++) {
+            if (param0 == ClientTimingAndSocketCleanupState.field_g[var2Lifetime3] &&
               0 < ReflectionCheckRequest.field_m[var2Lifetime3]) {
               int dupTemp$2 = ReflectionCheckRequest.field_m[var2Lifetime3] - 1;
               byte[][] arrayValue$3 = HardwareQuadBuffers.field_c[var2Lifetime3];
@@ -214,8 +214,8 @@ final class ByteArrayPoolSupport {
         if (null == HardwareQuadBuffers.field_c) {
           return new byte[param0];
         }
-        for (int var2Lifetime4 = 0; te.field_g.length > var2Lifetime4; var2Lifetime4++) {
-          if (param0 == te.field_g[var2Lifetime4] &&
+        for (int var2Lifetime4 = 0; ClientTimingAndSocketCleanupState.field_g.length > var2Lifetime4; var2Lifetime4++) {
+          if (param0 == ClientTimingAndSocketCleanupState.field_g[var2Lifetime4] &&
             0 < ReflectionCheckRequest.field_m[var2Lifetime4]) {
             int dupTemp$4 = ReflectionCheckRequest.field_m[var2Lifetime4] - 1;
             byte[][] arrayValue$5 = HardwareQuadBuffers.field_c[var2Lifetime4];

@@ -46,7 +46,7 @@ final class StripedProgressWidget extends UiWidget {
         if (param1 != 128) {
           this.setColours(90, 49, (byte) 110);
         }
-        sl.c(2765);
+        FramedTextFieldPainter.c(2765);
         return var13;
     }
 
@@ -73,9 +73,9 @@ final class StripedProgressWidget extends UiWidget {
           this.field_B = -13;
         }
         if (this.field_z < 65536) {
-          fp.a((byte) 77, var6, var6 + this.field_n, this.field_q + var5, (this.field_q * this.field_z >> 16) + var5);
+          QueuedGameValueRequest.pushAndIntersectRasterClip((byte) 77, var6, var6 + this.field_n, this.field_q + var5, (this.field_q * this.field_z >> 16) + var5);
           this.drawStripeTexture(var5, -101, var6, this.field_w[1]);
-          sl.c(2765);
+          FramedTextFieldPainter.c(2765);
         }
     }
 
@@ -106,7 +106,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 | var8 << 8 | var8 << 16);
           }
         }
-        sl.c(2765);
+        FramedTextFieldPainter.c(2765);
         return var3;
     }
 
@@ -143,18 +143,18 @@ final class StripedProgressWidget extends UiWidget {
         int var9 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           int var5_int = this.field_q + param0;
-          fp.a((byte) 44, param2, param2 + this.field_n, -this.field_D.width + var5_int, param0 + this.field_D.width);
+          QueuedGameValueRequest.pushAndIntersectRasterClip((byte) 44, param2, param2 + this.field_n, -this.field_D.width + var5_int, param0 + this.field_D.width);
           int var6 = -13 / ((-39 - param1) / 58);
           for (int var7 = -this.field_r + param0; var5_int > var7; var7 = var7 + param3.width) {
             param3.draw(var7, param2);
           }
-          sl.c(2765);
+          FramedTextFieldPainter.c(2765);
           if (this.field_D.width + param0 >= SoftwareRasterizer.clipLeft) {
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_A, -14492);
             param3.draw(-this.field_r, 0);
             param3.draw(2 * this.field_y - this.field_r, 0);
             this.field_C.drawMultiply(0, 0);
-            sl.c(2765);
+            FramedTextFieldPainter.c(2765);
             this.field_A.draw(param0, param2);
           }
           if (SoftwareRasterizer.clipRight >= var5_int - this.field_D.width) {
@@ -164,7 +164,7 @@ final class StripedProgressWidget extends UiWidget {
             param3.draw(-var8, 0);
             param3.draw(this.field_y * 2 - var8, 0);
             this.field_D.drawMultiply(0, 0);
-            sl.c(2765);
+            FramedTextFieldPainter.c(2765);
             this.field_A.draw(var5_int - this.field_D.width, param2);
             return;
           }

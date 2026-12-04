@@ -137,7 +137,7 @@ final class OpenGlShaderObject {
     }
 
     protected final void finalize() throws Throwable {
-        this.field_e.a(-25160, this.field_c);
+        this.field_e.queueHardwareShaderObjectDeletion(-25160, this.field_c);
         super.finalize();
     }
 

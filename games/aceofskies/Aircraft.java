@@ -22,7 +22,7 @@ final class Aircraft extends FlightBody {
     int lifecyclePhase;
     int dropPickupCode;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, byte param16) {
+    final static void rasterizeHalfBlendedRgbTriangle(int param0, int param1, int param2, int param3, int param4, int[] param5, int param6, int param7, int param8, int param9, int param10, int param11, int param12, int param13, int param14, int param15, byte param16) {
         int var17_int = 0;
         int var18 = 0;
         int var19 = 0;
@@ -131,13 +131,13 @@ final class Aircraft extends FlightBody {
                         var38 = -var37 + TriangleRasterViewport.field_b - 1;
                       }
                       if (0 > var37) {
-                        s.a((byte) 118, var21 - var37 * var39, -(var41 * var37) + var29, param5, var41, var40, var37 + var38, var36Lifetime2, var39, var25 - var40 * var37);
+                        SavedGameEntry.blendHalfOpacityGradientSpan((byte) 118, var21 - var37 * var39, -(var41 * var37) + var29, param5, var41, var40, var37 + var38, var36Lifetime2, var39, var25 - var40 * var37);
                       } else {
-                        s.a((byte) 118, var21, var29, param5, var41, var40, var38, var37 + var36Lifetime2, var39, var25);
+                        SavedGameEntry.blendHalfOpacityGradientSpan((byte) 118, var21, var29, param5, var41, var40, var38, var37 + var36Lifetime2, var39, var25);
                       }
                     } else if (var37 >= 0 &&
                       TriangleRasterViewport.field_b > var37) {
-                      s.a((byte) 118, var21, var29, param5, 0, 0, var38, var37 + var36Lifetime2, 0, var25);
+                      SavedGameEntry.blendHalfOpacityGradientSpan((byte) 118, var21, var29, param5, 0, 0, var38, var37 + var36Lifetime2, 0, var25);
                     }
                   }
                   param15++;
@@ -288,13 +288,13 @@ final class Aircraft extends FlightBody {
                     var37Lifetime1 = -1 - var36Lifetime1 + TriangleRasterViewport.field_b;
                   }
                   if (var36Lifetime1 < 0) {
-                    s.a((byte) 118, -(var38Lifetime1 * var36Lifetime1) + var21, var29 - var40Lifetime1 * var36Lifetime1, param5, var40Lifetime1, var39Lifetime1, var36Lifetime1 + var37Lifetime1, var35Lifetime1, var38Lifetime1, var25 - var36Lifetime1 * var39Lifetime1);
+                    SavedGameEntry.blendHalfOpacityGradientSpan((byte) 118, -(var38Lifetime1 * var36Lifetime1) + var21, var29 - var40Lifetime1 * var36Lifetime1, param5, var40Lifetime1, var39Lifetime1, var36Lifetime1 + var37Lifetime1, var35Lifetime1, var38Lifetime1, var25 - var36Lifetime1 * var39Lifetime1);
                   } else {
-                    s.a((byte) 118, var21, var29, param5, var40Lifetime1, var39Lifetime1, var37Lifetime1, var36Lifetime1 + var35Lifetime1, var38Lifetime1, var25);
+                    SavedGameEntry.blendHalfOpacityGradientSpan((byte) 118, var21, var29, param5, var40Lifetime1, var39Lifetime1, var37Lifetime1, var36Lifetime1 + var35Lifetime1, var38Lifetime1, var25);
                   }
                 } else if (var36Lifetime1 >= 0 &&
                   var36Lifetime1 < TriangleRasterViewport.field_b) {
-                  s.a((byte) 118, var21, var29, param5, 0, 0, var37Lifetime1, var36Lifetime1 + var35Lifetime1, 0, var25);
+                  SavedGameEntry.blendHalfOpacityGradientSpan((byte) 118, var21, var29, param5, 0, 0, var37Lifetime1, var36Lifetime1 + var35Lifetime1, 0, var25);
                 }
               }
               param15++;
@@ -340,9 +340,9 @@ final class Aircraft extends FlightBody {
           this.hitPoints = this.definition.maximumHitPoints;
           this.fireRequested = false;
           this.lifecyclePhase = 92;
-          this.steeringMode = qo.field_e;
+          this.steeringMode = DialogFontAndRenderState.field_e;
           this.speed = this.definition.maximumSpeed;
-          this.heading = (double)qq.a(20, 256);
+          this.heading = (double)MenuLabelAndSoundRandomState.nextBoundedGameRandomInt(20, 256);
           this.pursuingAircraft = null;
           this.damageSmokeTicks = 0;
           this.bankOffset = 0;
@@ -367,20 +367,20 @@ final class Aircraft extends FlightBody {
         }
     }
 
-    final static void a(int param0, int param1, BitmapFont param2, int param3, mg param4, int param5, int param6, int param7, int param8, BitmapFont param9, byte param10, mg param11, int param12, int param13, int param14, int param15, int param16, mg param17, int param18, int param19, int param20) {
+    final static void configureOverlayTheme(int param0, int param1, BitmapFont param2, int param3, SoftwareViewportPanel param4, int param5, int param6, int param7, int param8, BitmapFont param9, byte param10, SoftwareViewportPanel param11, int param12, int param13, int param14, int param15, int param16, SoftwareViewportPanel param17, int param18, int param19, int param20) {
         String stackIn_5_2 = null;
         String stackIn_8_2 = null;
         String stackIn_11_2 = null;
         String stackIn_14_2 = null;
         String stackIn_17_2 = null;
         try {
-          sn.a(param9, param7, 24097, param2);
+          TextSubstitutionAndClockState.a(param9, param7, 24097, param2);
           OpenGlMaterialEffect.a(param6, param18, -92, param20, param5);
           SoftCacheReference.a(param8, param15, (byte) 121);
           int var21_int = -4 / ((46 - param10) / 53);
           ViewportSizingController.configureMenuEntryFrames(119, param17, param4, param16, param13, param0);
           HighscoreQuery.a(param11, 25345, param3, param19);
-          PerlinNoiseGenerator.a(param12, 2048, param14, param1);
+          PerlinNoiseGenerator.configureOverlayFontMetrics(param12, 2048, param14, param1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -426,25 +426,25 @@ final class Aircraft extends FlightBody {
         int turnDirection;
         int obfuscationControl = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          if (qo.field_e != this.steeringMode &&
+          if (DialogFontAndRenderState.field_e != this.steeringMode &&
             target != null) {
             if (target.speed * 4.0 < (double)aimLead) {
               aimLead = 4 * (int)target.speed;
             }
             if (this.definition != OpenGlIndexBuffer.field_u) {
               if (this.weaponHeat < 150) {
-                stackIn_16_1 = ht.field_i;
+                stackIn_16_1 = FullscreenUnavailableAndAccountState.field_i;
               } else {
-                stackIn_16_1 = pd.field_a;
+                stackIn_16_1 = DefaultSteeringModeState.field_a;
               }
               this.steeringMode = stackIn_16_1;
-            } else if (pd.field_a != this.steeringMode) {
-              this.steeringMode = ht.field_i;
+            } else if (DefaultSteeringModeState.field_a != this.steeringMode) {
+              this.steeringMode = FullscreenUnavailableAndAccountState.field_i;
             } else {
               int fieldTemp$0 = this.aimStallTicks + 1;
               this.aimStallTicks = this.aimStallTicks + 1;
               if (0 <= fieldTemp$0) {
-                this.steeringMode = ht.field_i;
+                this.steeringMode = FullscreenUnavailableAndAccountState.field_i;
               }
             }
             int targetLeadDistance = 15 * aimLead - 128;
@@ -466,7 +466,7 @@ final class Aircraft extends FlightBody {
             this.turn(-10.0, (byte) 25);
             double turnRate = this.definition.turnRate;
             int var13 = 0;
-            if (pd.field_a == this.steeringMode) {
+            if (DefaultSteeringModeState.field_a == this.steeringMode) {
               if (leftDistanceSquared > rightDistanceSquared) {
                 int stackIn_38_0 = (!(leftDistanceSquared > forwardDistanceSquared)) ? 0 : -1;
                 turnDirection = stackIn_38_0;
@@ -500,7 +500,7 @@ final class Aircraft extends FlightBody {
               }
             }
             target.moveForward((double)(-targetLeadDistance), 128);
-            if (uh.a(obfuscationGuard + 30, target.position, 500.0, this.position)) {
+            if (TextureMaterialDefinition.a(obfuscationGuard + 30, target.position, 500.0, this.position)) {
               if (100 <= this.weaponHeat) {
                 return;
               }
@@ -512,10 +512,10 @@ final class Aircraft extends FlightBody {
                 if (9.5 < targetAlignment) {
                   this.fireRequested = true;
                   this.aimStallTicks = 0;
-                  if (pd.field_a != this.steeringMode) {
+                  if (DefaultSteeringModeState.field_a != this.steeringMode) {
                     return;
                   }
-                  this.steeringMode = ht.field_i;
+                  this.steeringMode = FullscreenUnavailableAndAccountState.field_i;
                   return;
                 }
                 int fieldTemp$1 = this.aimStallTicks + 1;
@@ -523,7 +523,7 @@ final class Aircraft extends FlightBody {
                 if (fieldTemp$1 < 150) {
                   return;
                 }
-                this.steeringMode = pd.field_a;
+                this.steeringMode = DefaultSteeringModeState.field_a;
                 this.aimStallTicks = 150;
                 return;
               }

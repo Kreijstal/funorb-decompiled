@@ -17,9 +17,9 @@ abstract class SpriteState extends DualLinkNode {
     SpriteState() {
     }
 
-    final static Sprite[] a(int param0, int param1, int param2, int param3) {
+    final static Sprite[] buildThinPartialFrame(int param0, int param1, int param2, int param3) {
         int var4 = -46 / ((53 - param0) / 49);
-        return or.a((byte) -101, 1, param1, param3, param2);
+        return TextureProviderBase.createPartialNineSliceSprites((byte) -101, 1, param1, param3, param2);
     }
 
     static {

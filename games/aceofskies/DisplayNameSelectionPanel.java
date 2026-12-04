@@ -50,16 +50,16 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_w = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(CommonUiArchiveAndFontState.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, qo.field_b.maxAscent, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(CommonUiArchiveAndFontState.field_c, 0, 0, 0, 0, 16777215, -1, 3, 0, DialogFontAndRenderState.field_b.maxAscent, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(HardwareReflectionCubeMapEffect.field_f, var1, (WidgetEventListener) null);
         this.field_v = new InteractiveWidget(SmokeParticle.field_k, (WidgetEventListener) null);
-        this.field_y = new InteractiveWidget(dd.field_d, (WidgetEventListener) null);
-        this.field_w.field_k = ht.field_e;
+        this.field_y = new InteractiveWidget(AgeAndCancelLabels.field_d, (WidgetEventListener) null);
+        this.field_w.field_k = FullscreenUnavailableAndAccountState.field_e;
         this.field_w.setFieldValidator(new AccountNameAvailabilityValidator(this.field_w), 1472);
         this.field_v.field_u = false;
-        this.field_v.field_e = (WidgetRenderer) ((Object) new qb());
-        this.field_y.field_e = (WidgetRenderer) ((Object) new wg());
-        this.field_w.field_e = (WidgetRenderer) ((Object) new sl(10000536));
+        this.field_v.field_e = (WidgetRenderer) ((Object) new FramedButtonPainter());
+        this.field_y.field_e = (WidgetRenderer) ((Object) new UnderlinedActionTextPainter());
+        this.field_w.field_e = (WidgetRenderer) ((Object) new FramedTextFieldPainter(10000536));
         int var3 = 20;
         int var4 = 4;
         int var5 = 200;
@@ -101,7 +101,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         String stackIn_8_2 = null;
         String stackIn_11_2 = null;
         try {
-          LabeledWidgetContainer var10 = new LabeledWidgetContainer(20, param2, 120 + param6, 25, param3, false, 120, 3, qo.field_b, 16777215, param0);
+          LabeledWidgetContainer var10 = new LabeledWidgetContainer(20, param2, 120 + param6, 25, param3, false, 120, 3, DialogFontAndRenderState.field_b, 16777215, param0);
           this.addChild(var10, param1 - 125);
           ValidationStatusWidget var9 = new ValidationStatusWidget(((FieldValidatorProvider) ((Object) param3)).getFieldValidator(0), param5, param1, param2 + var10.field_n, 25 + param6, param4);
           var9.field_o = (WidgetEventListener) (this);
@@ -141,7 +141,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (var3 == null) {
             return true;
           }
-          pt var4 = var3.getValidationStatus(true);
+          AccountValidationOutcome var4 = var3.getValidationStatus(true);
           boolean stackIn_7_0 = (var4 == OpenGlVolumeTextureData.field_a);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

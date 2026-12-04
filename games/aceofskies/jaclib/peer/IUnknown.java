@@ -13,7 +13,7 @@ public class IUnknown extends jaclib.peer.Peer {
         if (param0 != 1618) {
           this.a(-78);
         }
-        return super.a();
+        return super.getPeerAddress();
     }
 
     public final native long AddRef();

@@ -8,8 +8,8 @@ public class IDirect3DIndexBuffer extends jaclib.peer.IUnknown {
 
     public final native int Lock(int param0, int param1, int param2, jagdx.GeometryBuffer param3);
 
-    protected final long a() {
-        return super.a();
+    protected final long getPeerAddress() {
+        return super.getPeerAddress();
     }
 
     private final native boolean _Update(long param0, int param1, int param2);

@@ -15,8 +15,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             CacheReference.field_n = 0;
             int var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              var2_int < so.field_d.length) {
-              var2_int = so.field_d[var2_int];
+              var2_int < AchievementsAndPreviousLabels.field_d.length) {
+              var2_int = AchievementsAndPreviousLabels.field_d[var2_int];
               if (0 != (var2_int & 128)) {
                 var2_int = -1;
               }
@@ -35,7 +35,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
               int var3 = 127 & 1 + SpriteState.field_w;
               if (var3 != KeyboardEventReadIndex.field_a) {
                 ArchiveIndex.field_e[SpriteState.field_w] = var2_int;
-                qb.field_o[SpriteState.field_w] = (char)0;
+                FramedButtonPainter.field_o[SpriteState.field_w] = (char)0;
                 SpriteState.field_w = var3;
               }
             }
@@ -62,7 +62,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
         }
     }
 
-    final static Sprite[] a(int param0, boolean param1) {
+    final static Sprite[] createCenterOnlyFrameSprites(int param0, boolean param1) {
         Sprite[] var3 = new Sprite[9];
         Sprite[] var2 = var3;
         var3[4] = GuestPlayConfirmationForm.a(param0, 64, true);
@@ -80,8 +80,8 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             CacheReference.field_n = 0;
             int var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
-              var2_int < so.field_d.length) {
-              var2_int = so.field_d[var2_int] & -129;
+              var2_int < AchievementsAndPreviousLabels.field_d.length) {
+              var2_int = AchievementsAndPreviousLabels.field_d[var2_int] & -129;
             } else {
               var2_int = -1;
             }
@@ -138,7 +138,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           if (~param2 >= param0) {
             throw new IllegalArgumentException();
           }
-          if (mg.isPowerOfTwoOrZero(param2, (byte) -20)) {
+          if (SoftwareViewportPanel.isPowerOfTwoOrZero(param2, (byte) -20)) {
             int stackIn_4_0 = (int)((4294967295L & (long)param1.nextInt()) * (long)param2 >> 32);
             return stackIn_4_0;
           }
@@ -146,7 +146,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           do {
             var4 = param1.nextInt();
           } while (var4 >= var3_int);
-          int stackIn_9_0 = MouseWheelInput.a((byte) 119, param2, var4);
+          int stackIn_9_0 = MouseWheelInput.floorMod((byte) 119, param2, var4);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -168,11 +168,11 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             int var2_int = param0.getKeyChar();
             if (0 != var2_int &&
               var2_int != 65535 &&
-              mr.isSupportedCp1252KeyCharacter((char) var2_int, 2004352972)) {
+              PasswordPlayerNameWarningState.isSupportedCp1252KeyCharacter((char) var2_int, 2004352972)) {
               int var3 = 1 + SpriteState.field_w & 127;
               if (var3 != KeyboardEventReadIndex.field_a) {
                 ArchiveIndex.field_e[SpriteState.field_w] = -1;
-                qb.field_o[SpriteState.field_w] = (char)var2_int;
+                FramedButtonPainter.field_o[SpriteState.field_w] = (char)var2_int;
                 SpriteState.field_w = var3;
               }
             }

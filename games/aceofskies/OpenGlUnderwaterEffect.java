@@ -9,7 +9,7 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
     private boolean field_f;
     private boolean field_i;
     private boolean field_k;
-    static eg field_m;
+    static ConnectionStage field_m;
     private OpenGlAssemblyProgram field_g;
     private boolean field_h;
     private HardwareTexture2D field_n;
@@ -17,7 +17,7 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
     final void disableEffect(boolean param0) {
         this.field_b.setActiveTextureStage(1, (byte) 116);
         this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
-        this.field_b.setActiveTextureCombineOperations(ru.field_a, param0, ru.field_a);
+        this.field_b.setActiveTextureCombineOperations(ModulateTextureOperationState.field_a, param0, ModulateTextureOperationState.field_a);
         this.field_b.setTextureColorSource((byte) 126, 0, CipherPacketBuffer.field_p);
         this.field_b.setTextureColorSource((byte) 119, 2, GameKeyHandler.field_a);
         this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
@@ -61,7 +61,7 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
           this.updateEffectFogParameters(10);
           return;
         }
-        field_m = (eg) null;
+        field_m = (ConnectionStage) null;
         this.field_h = true;
         var3.transformPlane(0.0f, -1.0f, this.field_l, 0.0f, (float)var2, 11);
         jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 1, this.field_l[0], this.field_l[1], this.field_l[2], this.field_l[3]);
@@ -188,16 +188,16 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
     }
 
     final static void f(int param0) {
-        ud.field_e = null;
-        ji.field_b = null;
+        ProceduralTextureNode.field_e = null;
+        SpriteWidthAndTextureCoordinateState.field_b = null;
         FullscreenNoticeType.field_a = null;
-        fk.field_a = (byte[][]) null;
-        ee.field_e = null;
+        IndexedSpritePixelScratch.field_a = (byte[][]) null;
+        LegacyOpenGlCubeTextureProvider.field_e = null;
         if (param0 == 1) {
           RidgedNoiseVolume.field_j = null;
           return;
         }
-        field_m = (eg) null;
+        field_m = (ConnectionStage) null;
         RidgedNoiseVolume.field_j = null;
     }
 
@@ -244,6 +244,6 @@ final class OpenGlUnderwaterEffect extends RenderEffect {
     }
 
     static {
-        field_m = new eg();
+        field_m = new ConnectionStage();
     }
 }

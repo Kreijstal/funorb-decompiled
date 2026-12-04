@@ -59,18 +59,18 @@ final class PackedVertexAttributeLayout {
     final static void resendPendingHighscores(int opcode, int obfuscationGuard) {
         int obfuscationControl = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          ScoreSubmission submission = (ScoreSubmission) (tq.pendingScoreSubmissions.first(268435455));
+          ScoreSubmission submission = (ScoreSubmission) (OpenGlVertexLayout.pendingScoreSubmissions.first(268435455));
           while (submission != null) {
             SoftwareDepthBuffer.writeScoreSubmission(0, opcode, submission);
-            submission = (ScoreSubmission) (tq.pendingScoreSubmissions.next((byte) 103));
+            submission = (ScoreSubmission) (OpenGlVertexLayout.pendingScoreSubmissions.next((byte) 103));
           }
           if (obfuscationGuard != 0) {
             return;
           }
-          HighscoreQuery query = (HighscoreQuery) (nh.pendingHighscoreQueries.first(268435455));
+          HighscoreQuery query = (HighscoreQuery) (AccountInputAndTooltipState.pendingHighscoreQueries.first(268435455));
           while (query != null) {
             ArchiveRequest.writeHighscoreQuery(opcode, 5, query);
-            query = (HighscoreQuery) (nh.pendingHighscoreQueries.next((byte) 103));
+            query = (HighscoreQuery) (AccountInputAndTooltipState.pendingHighscoreQueries.next((byte) 103));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -93,18 +93,18 @@ final class PackedVertexAttributeLayout {
         int var17 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (param1 >= param8) {
           if (param4 > param1) {
-            Aircraft.a(param4, param9, param6, param10, param3, SoftwareRasterizer.framebuffer, param0, param11, param2, param12, param14, param5, param13, param7, param1, param8, (byte) -120);
+            Aircraft.rasterizeHalfBlendedRgbTriangle(param4, param9, param6, param10, param3, SoftwareRasterizer.framebuffer, param0, param11, param2, param12, param14, param5, param13, param7, param1, param8, (byte) -120);
           } else if (param8 >= param4) {
-            Aircraft.a(param1, param0, param12, param13, param14, SoftwareRasterizer.framebuffer, param11, param9, param3, param5, param2, param6, param7, param10, param8, param4, (byte) -46);
+            Aircraft.rasterizeHalfBlendedRgbTriangle(param1, param0, param12, param13, param14, SoftwareRasterizer.framebuffer, param11, param9, param3, param5, param2, param6, param7, param10, param8, param4, (byte) -46);
           } else {
-            Aircraft.a(param1, param0, param6, param7, param3, SoftwareRasterizer.framebuffer, param9, param11, param14, param5, param2, param12, param13, param10, param4, param8, (byte) -24);
+            Aircraft.rasterizeHalfBlendedRgbTriangle(param1, param0, param6, param7, param3, SoftwareRasterizer.framebuffer, param9, param11, param14, param5, param2, param12, param13, param10, param4, param8, (byte) -24);
           }
         } else if (param4 > param8) {
-          Aircraft.a(param4, param9, param5, param13, param2, SoftwareRasterizer.framebuffer, param11, param0, param3, param12, param14, param6, param10, param7, param8, param1, (byte) -70);
+          Aircraft.rasterizeHalfBlendedRgbTriangle(param4, param9, param5, param13, param2, SoftwareRasterizer.framebuffer, param11, param0, param3, param12, param14, param6, param10, param7, param8, param1, (byte) -70);
         } else if (param1 < param4) {
-          Aircraft.a(param8, param11, param5, param7, param2, SoftwareRasterizer.framebuffer, param9, param0, param14, param6, param3, param12, param10, param13, param4, param1, (byte) -65);
+          Aircraft.rasterizeHalfBlendedRgbTriangle(param8, param11, param5, param7, param2, SoftwareRasterizer.framebuffer, param9, param0, param14, param6, param3, param12, param10, param13, param4, param1, (byte) -65);
         } else {
-          Aircraft.a(param8, param11, param12, param10, param14, SoftwareRasterizer.framebuffer, param0, param9, param2, param6, param3, param5, param7, param13, param1, param4, (byte) -102);
+          Aircraft.rasterizeHalfBlendedRgbTriangle(param8, param11, param12, param10, param14, SoftwareRasterizer.framebuffer, param0, param9, param2, param6, param3, param5, param7, param13, param1, param4, (byte) -102);
         }
         if (!param15) {
           return;
@@ -141,7 +141,7 @@ final class PackedVertexAttributeLayout {
         return this.field_b;
     }
 
-    final static String b(int param0) {
+    final static String readIncomingPacketText(int param0) {
         int var1 = 123 % ((param0 + 43) / 56);
         return IntKeyLookup.incomingPacket.readNullTerminatedText(-17883);
     }

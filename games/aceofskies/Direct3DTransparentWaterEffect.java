@@ -73,7 +73,7 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
         this.field_b.setTextureColorSource((byte) 122, 1, GameKeyHandler.field_a);
         this.field_b.setTextureColorArgument(false, 2, true, SoftwareDepthBuffer.field_b, true);
         this.field_b.setFogEnabled(false, -113);
-        this.field_g.a(this.field_f, 5243);
+        this.field_g.bindVertexShader(this.field_f, 5243);
         this.updateEffectModelView((byte) -25);
         this.updateEffectTextureTransform(18580);
         this.updateEffectProjection(404277666);
@@ -124,7 +124,7 @@ final class Direct3DTransparentWaterEffect extends RenderEffect {
     }
 
     final void disableEffect(boolean param0) {
-        this.field_g.a((jagdx.IDirect3DVertexShader) null, 5243);
+        this.field_g.bindVertexShader((jagdx.IDirect3DVertexShader) null, 5243);
         this.field_b.setTextureColorSource((byte) 119, 0, CipherPacketBuffer.field_p);
         this.field_b.setTextureColorSource((byte) 123, 1, SoftwareDepthBuffer.field_b);
         this.field_b.setTextureColorSource((byte) 119, 2, GameKeyHandler.field_a);

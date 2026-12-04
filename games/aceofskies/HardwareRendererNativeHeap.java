@@ -22,11 +22,11 @@ final class HardwareRendererNativeHeap extends GraphicsMemoryHeap {
     final void closeHardwareRendererHeap(int param0) {
         this.field_h.a();
         if (param0 <= 124) {
-          HardwareRendererNativeHeap.a(-62);
+          HardwareRendererNativeHeap.clearNativeHeapSharedReferences(-62);
         }
     }
 
-    public static void a(int param0) {
+    public static void clearNativeHeapSharedReferences(int param0) {
         field_g = null;
         field_i = null;
         field_f = null;

@@ -50,7 +50,7 @@ final class StrongCacheReference extends CacheReference {
     final static void c(byte param0) {
         if (QuickChatParameterTypes.field_b) {
           int var1 = 71 % ((param0 + 64) / 57);
-          nq.field_a = true;
+          ConfirmPasswordLabelState.field_a = true;
           DisplayNameSelectionPanel.a(true, 0);
           SoundCache.field_d = 0;
           return;

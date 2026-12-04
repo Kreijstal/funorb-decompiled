@@ -42,8 +42,8 @@ abstract class OpenGlBuffer implements HardwareBuffer {
                 return (jaclib.memory.Buffer) ((Object) stackIn_11_0);
               }
             }
-            if (!param0.a() &&
-              param0.a(this.field_b, this.field_n, 35001)) {
+            if (!param0.isMapped() &&
+              param0.map(this.field_b, this.field_n, 35001)) {
               this.field_m = 2;
               jaggl.MapBuffer stackIn_16_0 = (jaggl.MapBuffer) (param0);
               return (jaclib.memory.Buffer) ((Object) stackIn_16_0);
@@ -147,9 +147,9 @@ abstract class OpenGlBuffer implements HardwareBuffer {
             if (0 < this.field_k) {
               jaggl.OpenGL.glBindBufferARB(this.field_b, this.field_k);
               if (this.field_m == 1) {
-                jaggl.OpenGL.glBufferSubDataARBa(this.field_b, 0, this.field_i, this.field_a.field_Q.a());
+                jaggl.OpenGL.glBufferSubDataARBa(this.field_b, 0, this.field_i, this.field_a.field_Q.getAddress());
               } else {
-                boolean stackIn_8_0 = !(!param0.b());
+                boolean stackIn_8_0 = !(!param0.unmap());
                 var3_int = stackIn_8_0;
               }
             }
@@ -191,7 +191,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
 
     void releaseBuffer(int param0) {
         if (this.field_k > 0) {
-          this.field_a.a(this.field_n, 9841, this.field_k);
+          this.field_a.queueHardwareBufferDeletion(this.field_n, 9841, this.field_k);
           this.field_k = -1;
         }
         if (param0 != 4665) {
@@ -209,7 +209,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
           field_d = (GameKeyHandler) null;
         }
         String var2 = (String) null;
-        MidiNoteMask.a("", (String) null, -89);
+        MidiNoteMask.replaceLoginPanel("", (String) null, -89);
     }
 
     private final void createBufferObjectIfNeeded(int param0) {
@@ -229,10 +229,10 @@ abstract class OpenGlBuffer implements HardwareBuffer {
         if (param0 <= 29) {
           return -98L;
         }
-        return this.field_k == 0 ? this.field_f.a() : 0L;
+        return this.field_k == 0 ? this.field_f.getAddress() : 0L;
     }
 
-    final static void c(int param0) {
+    final static void markAppletStartupComplete(int param0) {
         HardwareNormalCubeMapEffect.setAppletStartupMarker(param0 ^ 26099, EditableTextField.m(124));
         if (param0 != 0) {
           short[] var2 = (short[]) null;
@@ -245,7 +245,7 @@ abstract class OpenGlBuffer implements HardwareBuffer {
           int var3_int = 117 % ((16 - param2) / 58);
           HardwareTextureFallbackEffect.field_f = param1 ? true : false;
           StripedProgressWidget.field_t = true;
-          InstrumentPatch.field_m = new ProgressMessageDialog(AgeValidator.field_f, b.field_c, param0, TextureCoordinateGenerationMode.field_a, HardwareTextureFallbackEffect.field_f);
+          InstrumentPatch.field_m = new ProgressMessageDialog(AgeValidator.field_f, AccountDialogInputState.field_c, param0, TextureCoordinateGenerationMode.field_a, HardwareTextureFallbackEffect.field_f);
           AgeValidator.field_f.showDialog(InstrumentPatch.field_m, 0);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ua.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');

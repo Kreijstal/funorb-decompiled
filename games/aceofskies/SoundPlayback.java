@@ -3,7 +3,7 @@
  */
 final class SoundPlayback extends IntrusiveNode {
     PcmSampleStream field_g;
-    static qo field_e;
+    static DialogFontAndRenderState field_e;
     IntrusiveNode field_i;
     int field_h;
     static IntrusiveDeque field_f;
@@ -12,20 +12,20 @@ final class SoundPlayback extends IntrusiveNode {
         field_e = null;
         field_f = null;
         if (param0 != 32081) {
-          field_e = (qo) null;
+          field_e = (DialogFontAndRenderState) null;
         }
     }
 
-    final void b(int param0, int param1) {
+    final void setPlaybackSampleStepMagnitude(int param0, int param1) {
         if (param0 != -2580) {
-          this.b(108, -13);
+          this.setPlaybackSampleStepMagnitude(108, -13);
           this.field_g.setSampleStepMagnitude(param1);
           return;
         }
         this.field_g.setSampleStepMagnitude(param1);
     }
 
-    final void a(int param0, int param1) {
+    final void setPlaybackVolume(int param0, int param1) {
         param1 = param1 << 6;
         this.field_h = param1;
         if (param0 == -128) {
@@ -48,6 +48,6 @@ final class SoundPlayback extends IntrusiveNode {
     }
 
     static {
-        field_e = new qo();
+        field_e = new DialogFontAndRenderState();
     }
 }

@@ -6,7 +6,7 @@ final class Direct3DRendererFactory {
         try {
           Throwable decompiledCaughtException = null;
           try {
-            if (!tq.c(true)) {
+            if (!OpenGlVertexLayout.loadHardwareRendererLibraries(true)) {
               throw new RuntimeException("");
             }
             if (!GzipInflater.a("jagdx", (byte) -16)) {

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class LoginPanel extends DequeWidgetContainer implements TextFieldListener, WidgetActivationListener {
-    static pt field_t;
+    static AccountValidationOutcome field_t;
     private EditableTextField field_x;
     private boolean field_B;
     private InteractiveWidget field_D;
@@ -17,7 +17,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
 
     final void drawWidget(byte param0, int param1, int param2, int param3) {
         if (this.field_y != null) {
-          qo.field_b.drawParagraph(this.field_y, 20 + param3 + this.field_p, 15 + param2 + this.field_h, this.field_q - 40, this.field_n, 16777215, -1, 1, 0, qo.field_b.maxAscent);
+          DialogFontAndRenderState.field_b.drawParagraph(this.field_y, 20 + param3 + this.field_p, 15 + param2 + this.field_h, this.field_q - 40, this.field_n, 16777215, -1, 1, 0, DialogFontAndRenderState.field_b.maxAscent);
         }
         if (null != this.field_w) {
           SoftwareRasterizer.drawHorizontalLine(param3 + 10, param2 + 134, -20 + this.field_q, 4210752);
@@ -28,7 +28,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         super.drawWidget((byte) 77, param1, param2, param3);
     }
 
-    final static float a(float param0, int param1) {
+    final static float quinticSmoothstep(float param0, int param1) {
         if (param1 > -55) {
           field_u = -54;
         }
@@ -108,16 +108,16 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           int responseKind = packet.readUnsignedByte(-85);
           if (responseKind == 0) {
             int queryId = packet.readUnsignedShort((byte) 0);
-            HighscoreQuery query = (HighscoreQuery) (nh.pendingHighscoreQueries.first(268435455));
+            HighscoreQuery query = (HighscoreQuery) (AccountInputAndTooltipState.pendingHighscoreQueries.first(268435455));
             while (query != null) {
               if (queryId != query.queryId) {
-                query = (HighscoreQuery) (nh.pendingHighscoreQueries.next((byte) 103));
+                query = (HighscoreQuery) (AccountInputAndTooltipState.pendingHighscoreQueries.next((byte) 103));
                 continue;
               }
               break;
             }
             if (query == null) {
-              te.b(true);
+              ClientTimingAndSocketCleanupState.closeGameSocket(true);
               return;
             }
             int nameEntryCount = packet.readUnsignedByte(obfuscationGuard - 167);
@@ -125,7 +125,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               int entryLimit = query.entryLimit;
               NodeHashTableIterator.highscoreNameEntries[0].alternateName = null;
               int valuesPerEntry = query.valuesPerEntry;
-              NodeHashTableIterator.highscoreNameEntries[0].primaryName = fj.playerDisplayName;
+              NodeHashTableIterator.highscoreNameEntries[0].primaryName = PasswordEmailWarningState.playerDisplayName;
               NodeHashTableIterator.highscoreNameEntries[0].usedInUniqueView = false;
               for (int nameEntryIndex = 1; nameEntryIndex < nameEntryCount; nameEntryIndex++) {
                 NodeHashTableIterator.highscoreNameEntries[nameEntryIndex].primaryName = packet.readNullTerminatedText(-17883);
@@ -172,7 +172,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   }
                   if (displayName != null &&
                     OpenGlVolumeTextureData.isCurrentPlayerName(displayName, (byte) -6)) {
-                    namesByView[1][ownRowCount] = fj.playerDisplayName;
+                    namesByView[1][ownRowCount] = PasswordEmailWarningState.playerDisplayName;
                     alternateNamesByView[1][ownRowCount] = null;
                     submissionTokensByView[1][ownRowCount] = submissionToken;
                     ownRowCount++;
@@ -207,24 +207,24 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (responseKind == 1) {
             int submissionId = packet.readUnsignedShort((byte) 0);
             long acknowledgementToken = packet.readLong((byte) 64);
-            ScoreSubmission submission = (ScoreSubmission) (tq.pendingScoreSubmissions.first(268435455));
+            ScoreSubmission submission = (ScoreSubmission) (OpenGlVertexLayout.pendingScoreSubmissions.first(268435455));
             while (submission != null) {
               if (submission.submissionId != submissionId) {
-                submission = (ScoreSubmission) (tq.pendingScoreSubmissions.next((byte) 103));
+                submission = (ScoreSubmission) (OpenGlVertexLayout.pendingScoreSubmissions.next((byte) 103));
                 continue;
               }
               break;
             }
             if (submission == null) {
-              te.b(true);
+              ClientTimingAndSocketCleanupState.closeGameSocket(true);
               return;
             }
             submission.submissionToken = acknowledgementToken;
             submission.unlink(-127);
             return;
           }
-          v.a("HS1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
-          te.b(true);
+          ClientErrorAndReconnectState.a("HS1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
+          ClientTimingAndSocketCleanupState.closeGameSocket(true);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -260,7 +260,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static boolean g(int param0) {
+    final static boolean shouldSendAccountEmailUpdates(int param0) {
         if (param0 != -3) {
           return false;
         }
@@ -271,7 +271,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         if (PasswordValidator.e(31574) ||
           !(this.field_v.field_f.length() <= 0) &&
           !(0 >= this.field_x.field_f.length())) {
-          s.a(this.field_x.field_f, false, this.field_v.field_f);
+          SavedGameEntry.a(this.field_x.field_f, false, this.field_v.field_f);
         }
         if (param0 > -59) {
           this.submitLogin((byte) -4);
@@ -290,14 +290,14 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
               return;
             }
             if (this.field_C) {
-              ArchiveIndex.b(17);
+              ArchiveIndex.selectAccountAction(17);
             } else if (this.field_E) {
-              RasterBuffer.b((byte) -75);
+              RasterBuffer.showGuestPlayConfirmation((byte) -75);
             } else {
-              PacketBuffer.i(-112);
+              PacketBuffer.selectLoadingAccountAction(-112);
             }
           } else {
-            OpenGlRenderbuffer.c((byte) 104);
+            OpenGlRenderbuffer.showRegistrationPanel((byte) 104);
           }
           int var6_intLifetime1 = 122 % ((param4 + 27) / 61);
           return;
@@ -365,9 +365,9 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
             this.field_z = new InteractiveWidget(SoftCacheReference.field_s, (WidgetEventListener) null);
             this.field_v.field_u = false;
           }
-          this.field_v.field_e = (WidgetRenderer) ((Object) new sl(10000536));
-          this.field_x.field_e = (WidgetRenderer) ((Object) new ul(10000536));
-          qb var6 = new qb();
+          this.field_v.field_e = (WidgetRenderer) ((Object) new FramedTextFieldPainter(10000536));
+          this.field_x.field_e = (WidgetRenderer) ((Object) new MaskedPasswordFieldPainter(10000536));
+          FramedButtonPainter var6 = new FramedButtonPainter();
           this.field_D.field_e = (WidgetRenderer) ((Object) var6);
           if (null != this.field_z) {
             this.field_z.field_e = (WidgetRenderer) ((Object) var6);
@@ -382,13 +382,13 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           if (this.field_C) {
             this.field_z.field_k = WeightedObjectCache.field_d;
           } else if (this.field_E) {
-            this.field_z.field_k = td.field_c;
-            this.field_z.field_e = (WidgetRenderer) ((Object) new wg());
+            this.field_z.field_k = GuestPlayPromptState.field_c;
+            this.field_z.field_e = (WidgetRenderer) ((Object) new UnderlinedActionTextPainter());
           } else {
-            this.field_z.field_e = (WidgetRenderer) ((Object) new wg());
+            this.field_z.field_e = (WidgetRenderer) ((Object) new UnderlinedActionTextPainter());
           }
           this.field_h = 15;
-          BitmapFont var7 = qo.field_b;
+          BitmapFont var7 = DialogFontAndRenderState.field_b;
           if (null != this.field_y) {
             this.field_h = this.field_h + (5 + var7.measureWrappedHeight(this.field_y, this.field_q - 40, var7.maxAscent));
           }
@@ -464,11 +464,11 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static Sprite[] b(int param0, int param1, int param2, int param3, int param4) {
+    final static Sprite[] buildThinBeveledFrame(int param0, int param1, int param2, int param3, int param4) {
         if (param2 != -29003) {
-          field_t = (pt) null;
+          field_t = (AccountValidationOutcome) null;
         }
-        return qk.a(3, 1, param3, param4, 1, 1, param1, -128, param0);
+        return FixedCapacityNodeCache.buildBeveledNineSliceFrame(3, 1, param3, param4, 1, 1, param1, -128, param0);
     }
 
     public static void clearStaticReferences(int param0) {
@@ -477,6 +477,6 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
     }
 
     static {
-        field_t = new pt();
+        field_t = new AccountValidationOutcome();
     }
 }

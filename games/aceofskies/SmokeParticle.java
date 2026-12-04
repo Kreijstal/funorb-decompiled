@@ -36,11 +36,11 @@ final class SmokeParticle extends FlightBody {
           this.position.setFrom(position, true);
           this.colourOrBlastRadius = colourOrBlastRadius;
           if (obfuscationGuard < 99) {
-            SmokeParticle.a((byte) -97, true);
+            SmokeParticle.completeEmailAvailabilityCheck((byte) -97, true);
           }
           this.lifetimeTicks = lifetimeTicks;
           this.ageTicks = 10;
-          this.spriteIndex = qq.a(20, SecondaryKeyHashTable.smokeSprites.length);
+          this.spriteIndex = MenuLabelAndSoundRandomState.nextBoundedGameRandomInt(20, SecondaryKeyHashTable.smokeSprites.length);
           this.depthPhase = depthPhase;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "qf.O(" + lifetimeTicks + ',' + obfuscationGuard + ',' + colourOrBlastRadius + ',' + depthPhase + ',' + (position != null ? "{...}" : "null") + ')');
@@ -59,7 +59,7 @@ final class SmokeParticle extends FlightBody {
           this.lifetimeTicks = lifetimeTicks;
           int var5_int = 68 / ((43 - obfuscationGuard) / 61);
           this.ageTicks = 10;
-          this.spriteIndex = qq.a(20, SecondaryKeyHashTable.smokeSprites.length);
+          this.spriteIndex = MenuLabelAndSoundRandomState.nextBoundedGameRandomInt(20, SecondaryKeyHashTable.smokeSprites.length);
           this.depthPhase = 92;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "qf.L(" + obfuscationGuard + ',' + (position != null ? "{...}" : "null") + ',' + colourOrBlastRadius + ',' + lifetimeTicks + ')');
@@ -72,7 +72,7 @@ final class SmokeParticle extends FlightBody {
         String stackIn_17_2 = null;
         try {
           if (param4 <= 65) {
-            SmokeParticle.b(-73);
+            SmokeParticle.clearSmokeParticleSharedReference(-73);
           }
           if (!param3.ensureIndexLoaded((byte) -77)) {
             String stackIn_5_0 = (String) (param2);
@@ -121,7 +121,7 @@ final class SmokeParticle extends FlightBody {
           int[] var12 = var13;
           int[] var8 = var12;
           if (param2 != 25215) {
-            SmokeParticle.a((byte) 115, false);
+            SmokeParticle.completeEmailAvailabilityCheck((byte) 115, false);
           }
           for (int var9 = 0; var9 < 4; var9++) {
             var8[var9] = FramePresentationException.field_b.nextInt();
@@ -183,18 +183,18 @@ final class SmokeParticle extends FlightBody {
         }
     }
 
-    public static void b(int param0) {
+    public static void clearSmokeParticleSharedReference(int param0) {
         if (param0 != 0) {
-          SmokeParticle.a((byte) 104, true);
+          SmokeParticle.completeEmailAvailabilityCheck((byte) 104, true);
         }
         field_k = null;
     }
 
-    final static void a(byte param0, boolean param1) {
+    final static void completeEmailAvailabilityCheck(byte param0, boolean param1) {
         if (param0 != 77) {
           return;
         }
-        ModalDialog.field_x.a(false, param1);
+        ModalDialog.field_x.completeEmailAvailabilityCheck(false, param1);
     }
 
     static {

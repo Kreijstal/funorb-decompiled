@@ -46,7 +46,7 @@ final class InstrumentEnvelope {
             }
             AchievementStateRequest var16_ref = (AchievementStateRequest) (ModelMeshGeometry.field_w.first(268435455));
             if (var16_ref == null) {
-              te.b(true);
+              ClientTimingAndSocketCleanupState.closeGameSocket(true);
               return;
             }
             var16_ref.field_g = true;
@@ -58,14 +58,14 @@ final class InstrumentEnvelope {
           if (var2 == 1) {
             AchievementSubmission var12 = (AchievementSubmission) (OpenGlFoamWaterReflectionEffect.field_j.first(268435455));
             if (var12 == null) {
-              te.b(true);
+              ClientTimingAndSocketCleanupState.closeGameSocket(true);
               return;
             }
             var12.unlink(-123);
           } else if (var2 == 2) {
             AchievementStateRequest var14 = (AchievementStateRequest) (ModelMeshGeometry.field_w.first(268435455));
             if (var14 == null) {
-              te.b(true);
+              ClientTimingAndSocketCleanupState.closeGameSocket(true);
               return;
             }
             var14.field_f = OpenGlVertexBufferObject.allocateReplyValues(true);
@@ -73,8 +73,8 @@ final class InstrumentEnvelope {
             var14.field_e = var14.field_f[0];
             var14.unlink(-125);
           } else {
-            v.a("A1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
-            te.b(true);
+            ClientErrorAndReconnectState.a("A1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
+            ClientTimingAndSocketCleanupState.closeGameSocket(true);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

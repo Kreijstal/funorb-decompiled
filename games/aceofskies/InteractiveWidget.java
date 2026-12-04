@@ -79,7 +79,7 @@ class InteractiveWidget extends UiWidget {
         String stackIn_17_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          if (!ou.a(19069, param1, param2)) {
+          if (!PlayerNameValidationNode.a(19069, param1, param2)) {
             return false;
           }
           int var3_int = 0;
@@ -212,7 +212,7 @@ class InteractiveWidget extends UiWidget {
         }
     }
 
-    public static void g(int param0) {
+    public static void clearInteractiveWidgetReference(int param0) {
         field_r = null;
         if (param0 < 82) {
           InteractiveWidget.b(-79, 25, 3);
@@ -226,12 +226,12 @@ class InteractiveWidget extends UiWidget {
           }
           super.updatePointer((byte) 115, param1, param2, param3);
           if (this.field_i != 0 &&
-            vu.heldMouseButton != this.field_i) {
-            if (this.containsPointer(HardwareUnlitEffect.field_g, param2, -41, param3, ic.field_b) &&
-              0 == vu.heldMouseButton) {
-              this.activateFromInput(0, -param3 + ic.field_b, this.field_i, -param2 + HardwareUnlitEffect.field_g);
+            RendererContextState.heldMouseButton != this.field_i) {
+            if (this.containsPointer(HardwareUnlitEffect.field_g, param2, -41, param3, EndGameCaptionState.field_b) &&
+              0 == RendererContextState.heldMouseButton) {
+              this.activateFromInput(0, -param3 + EndGameCaptionState.field_b, this.field_i, -param2 + HardwareUnlitEffect.field_g);
             }
-            this.pointerReleased(param3, param2, HardwareUnlitEffect.field_g, ic.field_b, param1, (byte) 91);
+            this.pointerReleased(param3, param2, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, param1, (byte) 91);
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "mi.S(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');

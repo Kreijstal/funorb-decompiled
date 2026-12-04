@@ -4,7 +4,7 @@
 final class HighscoreQuery extends IntrusiveNode {
     boolean completed;
     int[][] valuesByView;
-    static qr field_l;
+    static SimpleDisplayAndRendererFeatureState field_l;
     int queryId;
     int entryLimit;
     static Sprite[] field_k;
@@ -33,7 +33,7 @@ final class HighscoreQuery extends IntrusiveNode {
             return (CoverageBitmapFont) (stackIn_2_0);
           }
           int var5_int = -15 / ((param0 - 65) / 51);
-          CoverageBitmapFont stackIn_4_0 = te.a(param1.getFile(param4, -10470, param2), -80);
+          CoverageBitmapFont stackIn_4_0 = ClientTimingAndSocketCleanupState.buildDecodedBitmapFont(param1.getFile(param4, -10470, param2), -80);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -55,13 +55,13 @@ final class HighscoreQuery extends IntrusiveNode {
         }
     }
 
-    final static void a(mg param0, int param1, int param2, int param3) {
+    final static void a(SoftwareViewportPanel param0, int param1, int param2, int param3) {
         if (param1 != 25345) {
           return;
         }
         try {
           MouseWheelInput.field_d = param0;
-          po.field_j = param2;
+          HardwareMeshRenderer.field_j = param2;
           DirectByteStorage.field_h = param3;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "uc.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
@@ -72,6 +72,6 @@ final class HighscoreQuery extends IntrusiveNode {
     }
 
     static {
-        field_l = new qr();
+        field_l = new SimpleDisplayAndRendererFeatureState();
     }
 }

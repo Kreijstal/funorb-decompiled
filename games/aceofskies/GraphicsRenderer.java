@@ -2,14 +2,14 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class GraphicsRenderer {
-    static of field_b;
+    static FixedPointOrientationSupport field_b;
     int field_c;
     TextureProvider field_a;
 
     final void releaseRendererSharedScratch(int param0) throws FramePresentationException {
         this.presentFrameAt(0, 0);
         if (param0 >= -3) {
-          field_b = (of) null;
+          field_b = (FixedPointOrientationSupport) null;
         }
     }
 
@@ -123,7 +123,7 @@ abstract class GraphicsRenderer {
 
     abstract DepthBuffer createDepthBuffer(int param0, int param1);
 
-    final void b(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawLineWithReorderedCoordinates(int param0, int param1, int param2, int param3, int param4, int param5) {
         this.drawLine(param1, param0, param2, param4, param3, param5);
     }
 
@@ -135,7 +135,7 @@ abstract class GraphicsRenderer {
 
     abstract Framebuffer createFramebuffer(ColorBuffer param0, DepthBuffer param1);
 
-    final void a(int param0) {
+    final void clearRendererSlotInUse(int param0) {
         OpenGlShaderObject.field_f[this.field_c] = false;
         if (param0 != -9) {
           this.supportsFloatingPointTextures();
@@ -185,18 +185,18 @@ abstract class GraphicsRenderer {
           if (null != DualLinkNode.field_e) {
             InstrumentEnvelope.a(1000000, param3, param2, 1048576, param0);
           }
-          if (mg.field_d != null) {
+          if (SoftwareViewportPanel.field_d != null) {
             Object var5 = MusicPatchPcmStream.field_m;
             synchronized (var5) {
-              mg.field_d.setChannelGain((byte) -116, param3, -1);
-              if (param0 == dt.field_c) {
+              SoftwareViewportPanel.field_d.setChannelGain((byte) -116, param3, -1);
+              if (param0 == MusicAndSampleBankState.field_c) {
                 return;
               }
-              mg.field_d.stopPlayback(-126);
+              SoftwareViewportPanel.field_d.stopPlayback(-126);
               MusicPatchPcmStream.field_m.flushAndMarkDrainCheck();
-              dt.field_c = param0;
-              if (null != dt.field_c) {
-                mg.field_d.playTrack(param2, -2029711608, dt.field_c);
+              MusicAndSampleBankState.field_c = param0;
+              if (null != MusicAndSampleBankState.field_c) {
+                SoftwareViewportPanel.field_d.playTrack(param2, -2029711608, MusicAndSampleBankState.field_c);
               }
             }
           }
@@ -231,7 +231,7 @@ abstract class GraphicsRenderer {
     abstract void drawHorizontalLine(int x, int y, int length, int argb, int blendMode);
 
     protected void finalize() {
-        this.a(-9);
+        this.clearRendererSlotInUse(-9);
     }
 
     abstract void advanceRendererTime(int param0);
@@ -278,6 +278,6 @@ abstract class GraphicsRenderer {
     }
 
     static {
-        field_b = new of();
+        field_b = new FixedPointOrientationSupport();
     }
 }

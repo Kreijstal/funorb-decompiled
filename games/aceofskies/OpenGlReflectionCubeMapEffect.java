@@ -4,7 +4,7 @@
 final class OpenGlReflectionCubeMapEffect extends OpenGlMaterialEffect {
     private OpenGlDisplayListBlock field_j;
     private boolean field_d;
-    static qr field_i;
+    static SimpleDisplayAndRendererFeatureState field_i;
     static String field_f;
     static String[] field_g;
     static String field_e;
@@ -54,7 +54,7 @@ final class OpenGlReflectionCubeMapEffect extends OpenGlMaterialEffect {
     }
 
     final void enableEffect(boolean param0, boolean param1) {
-        LegacyOpenGlCubeTexture var3 = this.field_a.c(true);
+        LegacyOpenGlCubeTexture var3 = this.field_a.getCurrentLegacyCubeTexture(true);
         if (param0) {
           return;
         }
@@ -124,7 +124,7 @@ final class OpenGlReflectionCubeMapEffect extends OpenGlMaterialEffect {
           if (param1 != -1486691000) {
             this.refreshEffectState(29, true);
           }
-          this.field_a.a(param0, (byte) -39);
+          this.field_a.setOpenGlTextureCombineMode(param0, (byte) -39);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ne.J(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -135,12 +135,12 @@ final class OpenGlReflectionCubeMapEffect extends OpenGlMaterialEffect {
           this.field_a.setTextureCombineOperations(8448, -26625, 7681);
           return;
         }
-        field_i = (qr) null;
+        field_i = (SimpleDisplayAndRendererFeatureState) null;
         this.field_a.setTextureCombineOperations(8448, -26625, 7681);
     }
 
     static {
-        field_i = new qr();
+        field_i = new SimpleDisplayAndRendererFeatureState();
         field_f = "Visit the Account Management section on the main site to view.";
         field_e = "Close";
         field_h = "Quit";

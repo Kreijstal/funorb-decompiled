@@ -2,11 +2,11 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class OpenGlTurbulenceVolume extends TurbulenceNoiseVolume {
-    static eg field_u;
+    static ConnectionStage field_u;
     private byte[] field_q;
     static ViewportSizingController field_s;
     static TextureComponentLayout field_r;
-    static qo field_v;
+    static DialogFontAndRenderState field_v;
     static long[] field_w;
     static long[][] field_t;
 
@@ -56,10 +56,10 @@ final class OpenGlTurbulenceVolume extends TurbulenceNoiseVolume {
         long var10 = 0L;
         long var12 = 0L;
         int var14 = 0;
-        field_u = new eg();
+        field_u = new ConnectionStage();
         field_s = null;
         field_r = new TextureComponentLayout(1);
-        field_v = new qo();
+        field_v = new DialogFontAndRenderState();
         field_t = new long[8][256];
         field_w = new long[11];
         int var0 = 0;
@@ -80,9 +80,9 @@ final class OpenGlTurbulenceVolume extends TurbulenceNoiseVolume {
                 var10 = var10 ^ 285L;
             }
             var12 = var10 ^ var2;
-            field_t[0][var0] = fk.bitwiseOr(fk.bitwiseOr(fk.bitwiseOr(var8 << 16, fk.bitwiseOr(var10 << 24, fk.bitwiseOr(var2 << 32, fk.bitwiseOr(var6 << 40, fk.bitwiseOr(var2 << 56, var2 << 48))))), var4 << 8), var12);
+            field_t[0][var0] = IndexedSpritePixelScratch.bitwiseOr(IndexedSpritePixelScratch.bitwiseOr(IndexedSpritePixelScratch.bitwiseOr(var8 << 16, IndexedSpritePixelScratch.bitwiseOr(var10 << 24, IndexedSpritePixelScratch.bitwiseOr(var2 << 32, IndexedSpritePixelScratch.bitwiseOr(var6 << 40, IndexedSpritePixelScratch.bitwiseOr(var2 << 56, var2 << 48))))), var4 << 8), var12);
             for (var14 = 1; 8 > var14; var14++) {
-                field_t[var14][var0] = fk.bitwiseOr(field_t[-1 + var14][var0] >>> 8, field_t[var14 - 1][var0] << 56);
+                field_t[var14][var0] = IndexedSpritePixelScratch.bitwiseOr(field_t[-1 + var14][var0] >>> 8, field_t[var14 - 1][var0] << 56);
             }
             var0++;
         }

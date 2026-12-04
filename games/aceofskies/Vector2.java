@@ -47,10 +47,10 @@ final class Vector2 {
         }
     }
 
-    private final void d(int param0) {
+    private final void resetVectorToOrigin(int param0) {
         this.set(0.0, 0.0, true);
         if (param0 != 1) {
-          this.d(60);
+          this.resetVectorToOrigin(60);
         }
     }
 
@@ -191,7 +191,7 @@ final class Vector2 {
     }
 
     public Vector2() {
-        this.d(1);
+        this.resetVectorToOrigin(1);
     }
 
     final static void a(int param0) {

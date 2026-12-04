@@ -14,9 +14,9 @@ final class MatchingFieldValidator extends TextFieldValidator {
         String stackIn_15_2 = null;
         String stackIn_18_2 = null;
         try {
-          Aircraft.a(param20, param0, param15, param18, new mg(param14), param8, param7, param4, param2, param13, (byte) 106, new mg(param10), param12, param17, param9, param11, param19, new mg(param6), param1, param5, param16);
+          Aircraft.configureOverlayTheme(param20, param0, param15, param18, new SoftwareViewportPanel(param14), param8, param7, param4, param2, param13, (byte) 106, new SoftwareViewportPanel(param10), param12, param17, param9, param11, param19, new SoftwareViewportPanel(param6), param1, param5, param16);
           if (param3 != -28265) {
-            MatchingFieldValidator.e(99);
+            MatchingFieldValidator.clearMatchingFieldValidatorMessages(99);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -57,8 +57,8 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final pt getValidationStatus(String param0, int param1) {
-        pt stackIn_12_0 = null;
+    final AccountValidationOutcome getValidationStatus(String param0, int param1) {
+        AccountValidationOutcome stackIn_12_0 = null;
         String stackIn_16_2 = null;
         try {
           if (param1 != 8192) {
@@ -68,14 +68,14 @@ final class MatchingFieldValidator extends TextFieldValidator {
             FieldValidator var3 = ((FieldValidatorProvider) ((Object) this.field_f)).getFieldValidator(0);
             if (var3 != null &&
               var3.getValidationStatus(true) != OpenGlVolumeTextureData.field_a) {
-              pt stackIn_8_0 = bt.field_a;
+              AccountValidationOutcome stackIn_8_0 = InstructionsAndAccountPromptText.field_a;
               return stackIn_8_0;
             }
           }
           if (param0.equals(this.field_f.field_f)) {
             stackIn_12_0 = OpenGlVolumeTextureData.field_a;
           } else {
-            stackIn_12_0 = bt.field_a;
+            stackIn_12_0 = InstructionsAndAccountPromptText.field_a;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -101,7 +101,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    public static void e(int param0) {
+    public static void clearMatchingFieldValidatorMessages(int param0) {
         field_h = null;
         field_g = null;
         if (param0 != 8405) {

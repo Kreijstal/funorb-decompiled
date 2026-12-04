@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class NativeToolkitModel extends ka implements NativeResource {
+final class NativeToolkitModel extends ClientConnectionAndThemeState implements NativeResource {
     long field_nativeid;
 
     private final native void initializeEmptyNativeModel(NativeSoftwareRenderer param0);

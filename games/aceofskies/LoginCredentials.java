@@ -18,7 +18,7 @@ abstract class LoginCredentials {
 
     abstract void writeLoginCredentials(PacketBuffer param0, boolean param1);
 
-    abstract eo getCredentialKind(int param0);
+    abstract TaggedUiOptionAndLogoState getCredentialKind(int param0);
 
     static {
         field_z = "fn.C(";

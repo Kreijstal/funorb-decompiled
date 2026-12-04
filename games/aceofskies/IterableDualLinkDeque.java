@@ -10,13 +10,13 @@ final class IterableDualLinkDeque implements Iterable {
 
     final static boolean a(boolean param0, int param1, int param2) {
         if (param0) {
-          return SingleChildWidgetContainer.b(-7493, param1, param2) & BufferElementType.a(param2, param1, (byte) 70);
+          return SingleChildWidgetContainer.hasVertexFlag16(-7493, param1, param2) & BufferElementType.hasVertexLayoutFlag2048(param2, param1, (byte) 70);
         }
         IterableDualLinkDeque.a(true, -18, 122);
-        return SingleChildWidgetContainer.b(-7493, param1, param2) & BufferElementType.a(param2, param1, (byte) 70);
+        return SingleChildWidgetContainer.hasVertexFlag16(-7493, param1, param2) & BufferElementType.hasVertexLayoutFlag2048(param2, param1, (byte) 70);
     }
 
-    final void a(DualLinkNode param0, byte param1) {
+    final void addLast(DualLinkNode param0, byte param1) {
         try {
           if (null != param0.previousSecondaryNode) {
             param0.unlinkSecondaryNode(-114);
@@ -42,7 +42,7 @@ final class IterableDualLinkDeque implements Iterable {
         return (Iterator) ((Object) new DualLinkDequeIterator(this));
     }
 
-    final DualLinkNode a(boolean param0) {
+    final DualLinkNode nextForward(boolean param0) {
         DualLinkNode var2 = this.field_b;
         if (var2 == this.field_c) {
           this.field_b = null;
@@ -55,7 +55,7 @@ final class IterableDualLinkDeque implements Iterable {
         return (DualLinkNode) null;
     }
 
-    private final DualLinkNode a(DualLinkNode param0, int param1) {
+    private final DualLinkNode beginForwardAt(DualLinkNode param0, int param1) {
         DualLinkNode var3 = null;
         String stackIn_14_2 = null;
         try {
@@ -89,12 +89,12 @@ final class IterableDualLinkDeque implements Iterable {
         }
     }
 
-    final DualLinkNode a(int param0) {
+    final DualLinkNode first(int param0) {
         int var2 = -23 / ((param0 + 5) / 45);
-        return this.a((DualLinkNode) null, 128);
+        return this.beginForwardAt((DualLinkNode) null, 128);
     }
 
-    final DualLinkNode b(boolean param0) {
+    final DualLinkNode removeFirst(boolean param0) {
         DualLinkNode var2 = this.field_c.nextSecondaryNode;
         if (var2 == this.field_c) {
           return null;

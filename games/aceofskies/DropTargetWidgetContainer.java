@@ -23,7 +23,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         String stackIn_11_2 = null;
         try {
           super.pointerReleased(param0, param1, param2, param3, param4, param5);
-          DraggableWidgetContainer var8 = mm.field_a;
+          DraggableWidgetContainer var8 = ActiveWidgetDragState.field_a;
           DraggableWidgetContainer var7 = var8;
           if (var8 != null) {
             if (!this.containsPointer(param2, param1, param5 ^ -122, param0, param3)) {
@@ -31,12 +31,12 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
             }
             if (this.field_o instanceof WidgetDropListener) {
               ((WidgetDropListener) (this.field_o)).widgetDropped(var8, -16073, this);
-              mm.field_a = null;
+              ActiveWidgetDragState.field_a = null;
               return;
             }
             if (var8.field_o instanceof WidgetDropListener) {
               ((WidgetDropListener) (var8.field_o)).widgetDropped(var8, -16073, this);
-              mm.field_a = null;
+              ActiveWidgetDragState.field_a = null;
               return;
             }
           }

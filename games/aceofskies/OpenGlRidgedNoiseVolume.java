@@ -6,13 +6,13 @@ final class OpenGlRidgedNoiseVolume extends RidgedNoiseVolume {
     static ResourceArchive musicTrackArchive;
     static String field_v;
 
-    final static id a(String param0, int param1) {
+    final static EmailAvailabilityRequest a(String param0, int param1) {
         String stackIn_7_2 = null;
         try {
           if (param1 < 55) {
-            OpenGlRidgedNoiseVolume.d((byte) 64);
+            OpenGlRidgedNoiseVolume.clearRidgedNoiseVolumeSharedReferences((byte) 64);
           }
-          id stackIn_3_0 = new id(param0);
+          EmailAvailabilityRequest stackIn_3_0 = new EmailAvailabilityRequest(param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -28,7 +28,7 @@ final class OpenGlRidgedNoiseVolume extends RidgedNoiseVolume {
         }
     }
 
-    final static void a(int param0, byte param1, uk param2) {
+    final static void a(int param0, byte param1, LogoIntroAndResourceState param2) {
         CipherPacketBuffer var5 = LegacyOpenGlCubeTexture.outgoingPacket;
         var5.writeCipheredOpcode(71, param0);
         var5.position = var5.position + 1;
@@ -69,7 +69,7 @@ final class OpenGlRidgedNoiseVolume extends RidgedNoiseVolume {
         this.field_w[var4] = (byte)(3 * var5Lifetime1 >> 5);
     }
 
-    public static void d(byte param0) {
+    public static void clearRidgedNoiseVolumeSharedReferences(byte param0) {
         field_v = null;
         musicTrackArchive = null;
         if (param0 != -96) {

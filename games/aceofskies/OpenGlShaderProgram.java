@@ -18,17 +18,17 @@ final class OpenGlShaderProgram {
     }
 
     protected final void finalize() throws Throwable {
-        this.field_b.a(-25160, this.field_d);
+        this.field_b.queueHardwareShaderObjectDeletion(-25160, this.field_d);
         super.finalize();
     }
 
     final static void resendQueuedRequests(byte param0, int param1) {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          fp var5 = (fp) (QuickChatParameterTypes.field_d.first(268435455));
+          QueuedGameValueRequest var5 = (QueuedGameValueRequest) (QuickChatParameterTypes.field_d.first(268435455));
           while (var5 != null) {
-            po.a(var5, (byte) 115, param1);
-            var5 = (fp) (QuickChatParameterTypes.field_d.next((byte) 103));
+            HardwareMeshRenderer.a(var5, (byte) 115, param1);
+            var5 = (QueuedGameValueRequest) (QuickChatParameterTypes.field_d.next((byte) 103));
           }
           int var3 = 127 % ((param0 + 37) / 51);
         } catch (RuntimeException runtimeException) {

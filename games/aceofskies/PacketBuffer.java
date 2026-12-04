@@ -612,8 +612,8 @@ class PacketBuffer extends IntrusiveNode {
         return SocketArchiveNetworkClient.decodeCp1252String(-124, var3, var2, this.payload);
     }
 
-    final static void i(int param0) {
-        CommonUiArchiveAndFontState.a(4, 20665);
+    final static void selectLoadingAccountAction(int param0) {
+        CommonUiArchiveAndFontState.setAccountActionCode(4, 20665);
         int var1 = -84 % ((param0 - 3) / 35);
     }
 

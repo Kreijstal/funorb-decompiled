@@ -20,7 +20,7 @@ final class AffineTransform3D extends RendererTransform {
     static RenderSprite[] radarSprites;
     private float field_n;
 
-    final static void a(int param0, int param1, Sprite[] param2, int param3, int param4, BitmapFont param5, int param6, Sprite[] param7, Sprite[] param8, int param9, int param10, int param11, int param12, int param13, int param14) {
+    final static void configureSharedDialogTheme(int param0, int param1, Sprite[] param2, int param3, int param4, BitmapFont param5, int param6, Sprite[] param7, Sprite[] param8, int param9, int param10, int param11, int param12, int param13, int param14) {
         String stackIn_6_2 = null;
         String stackIn_9_2 = null;
         String stackIn_12_2 = null;
@@ -174,14 +174,14 @@ final class AffineTransform3D extends RendererTransform {
         }
     }
 
-    final static String b(byte param0) {
-        if (fj.playerDisplayName == null) {
+    final static String getPlayerDisplayNameOrEmpty(byte param0) {
+        if (PasswordEmailWarningState.playerDisplayName == null) {
           return "";
         }
         if (param0 > -116) {
           return (String) null;
         }
-        return fj.playerDisplayName;
+        return PasswordEmailWarningState.playerDisplayName;
     }
 
     final float[] writeTextureTransformMatrix(float[] param0, int param1) {
@@ -437,10 +437,10 @@ final class AffineTransform3D extends RendererTransform {
 
     final void setXRotationAndScale(int param0, int param1) {
         this.field_l = (float)param1;
-        float dupTemp$0 = qe.field_a[param0 & 16383];
+        float dupTemp$0 = LegacyOpenGlWaterTextureBank.field_a[param0 & 16383];
         this.field_j = dupTemp$0;
         this.field_f = dupTemp$0;
-        this.field_u = qe.field_i[param0 & 16383];
+        this.field_u = LegacyOpenGlWaterTextureBank.field_i[param0 & 16383];
         this.field_r = 0.0f;
         this.field_k = 0.0f;
         this.field_q = 0.0f;

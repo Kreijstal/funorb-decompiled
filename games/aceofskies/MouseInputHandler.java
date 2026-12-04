@@ -15,27 +15,27 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (var2 != 0) {
             if (var2 == 1) {
               int var3 = var9.readInt((byte) 117);
-              ds var4 = (ds) (ContactListEntry.field_eb.first(268435455));
+              QueuedBinaryRequest var4 = (QueuedBinaryRequest) (ContactListEntry.field_eb.first(268435455));
               while (var4 != null) {
                 if (var4.field_g != var3) {
-                  var4 = (ds) (ContactListEntry.field_eb.next((byte) 103));
+                  var4 = (QueuedBinaryRequest) (ContactListEntry.field_eb.next((byte) 103));
                   continue;
                 }
                 break;
               }
               if (var4 == null) {
-                te.b(true);
+                ClientTimingAndSocketCleanupState.closeGameSocket(true);
                 return;
               }
               var4.unlink(-127);
               return;
             }
-            v.a("A1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
-            te.b(true);
+            ClientErrorAndReconnectState.a("A1: " + CipherPacketBuffer.describeIncomingPacket((byte) 65), (byte) -52, (Throwable) null);
+            ClientTimingAndSocketCleanupState.closeGameSocket(true);
           } else {
-            te var3_ref_te = (te) (DisplayNameSelectionPanel.field_z.first(268435455));
+            ClientTimingAndSocketCleanupState var3_ref_te = (ClientTimingAndSocketCleanupState) (DisplayNameSelectionPanel.field_z.first(268435455));
             if (var3_ref_te == null) {
-              te.b(true);
+              ClientTimingAndSocketCleanupState.closeGameSocket(true);
               return;
             }
             int var4_int = var9.readUnsignedByte(-79);
@@ -47,7 +47,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             }
             var9.position = var9.position + 4;
             if (!var9.verifyCrc32(6103)) {
-              te.b(true);
+              ClientTimingAndSocketCleanupState.closeGameSocket(true);
               return;
             }
             var3_ref_te.unlink(-124);
@@ -62,9 +62,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseExited(java.awt.event.MouseEvent param0) {
         try {
-          if (null != ho.field_b) {
+          if (null != PointerListenerState.field_b) {
             HardwareNormalCubeMapEffect.field_g = 0;
-            sj.field_a = -1;
+            PointerAndTextureVariantState.field_a = -1;
             TurbulenceNoiseVolume.field_m = -1;
             OpenGlDisplayListBlock.field_b = true;
           }
@@ -78,11 +78,11 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         int var23 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param5 > 0 &&
-            !mg.isPowerOfTwoOrZero(param5, (byte) 127)) {
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param5, (byte) 127)) {
             throw new IllegalArgumentException("");
           }
           if (param6 > ~param3 &&
-            !mg.isPowerOfTwoOrZero(param3, (byte) 21)) {
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param3, (byte) 21)) {
             throw new IllegalArgumentException("");
           }
           int var7_int = VertexAttributeFormat.getOpenGlPixelFormatSize(param6 + 5, param4);
@@ -147,7 +147,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseReleased(java.awt.event.MouseEvent param0) {
         String stackIn_11_2 = null;
         try {
-          if (null != ho.field_b) {
+          if (null != PointerListenerState.field_b) {
             HardwareNormalCubeMapEffect.field_g = 0;
             AccountNameAvailabilityValidator.field_g = 0;
             OpenGlDisplayListBlock.field_b = true;
@@ -177,7 +177,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMouseInputSharedText(int param0) {
         if (param0 != 2) {
           String var2 = (String) null;
           MouseInputHandler.a(101, (String) null);
@@ -188,16 +188,16 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mousePressed(java.awt.event.MouseEvent param0) {
         String stackIn_14_2 = null;
         try {
-          if (ho.field_b != null) {
+          if (PointerListenerState.field_b != null) {
             HardwareNormalCubeMapEffect.field_g = 0;
             CommonUiAssetLoader.field_a = param0.getX();
             SteeringMode.field_e = param0.getY();
-            kh.correctedCurrentTimeMillis(-125);
+            MonotonicClientClock.correctedCurrentTimeMillis(-125);
             if (javax.swing.SwingUtilities.isRightMouseButton(param0)) {
-              me.field_b = 2;
+              InstructionsCaptionAndCounter.field_b = 2;
               AccountNameAvailabilityValidator.field_g = 2;
             } else {
-              me.field_b = 1;
+              InstructionsCaptionAndCounter.field_b = 1;
               AccountNameAvailabilityValidator.field_g = 1;
             }
             int var2_int = param0.getModifiers();
@@ -230,15 +230,15 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final void focusGained(java.awt.event.FocusEvent param0) {
     }
 
-    final static id a(int param0, String param1) {
+    final static EmailAvailabilityRequest a(int param0, String param1) {
         String stackIn_8_2 = null;
         try {
-          if (ModalDialog.field_x.a(false) &&
-            !param1.equals(ModalDialog.field_x.b(2))) {
+          if (ModalDialog.field_x.isEmailAvailabilityCheckComplete(false) &&
+            !param1.equals(ModalDialog.field_x.getEmailAddress(2))) {
             ModalDialog.field_x = OpenGlRidgedNoiseVolume.a(param1, 60);
           }
           int var2_int = 98 / ((param0 + 53) / 49);
-          id stackIn_4_0 = ModalDialog.field_x;
+          EmailAvailabilityRequest stackIn_4_0 = ModalDialog.field_x;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -257,7 +257,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         String stackIn_7_2 = null;
         try {
-          if (null != ho.field_b) {
+          if (null != PointerListenerState.field_b) {
             AccountNameAvailabilityValidator.field_g = 0;
           }
           return;
@@ -278,9 +278,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
     public final synchronized void mouseMoved(java.awt.event.MouseEvent param0) {
         String stackIn_7_2 = null;
         try {
-          if (ho.field_b != null) {
+          if (PointerListenerState.field_b != null) {
             HardwareNormalCubeMapEffect.field_g = 0;
-            sj.field_a = param0.getX();
+            PointerAndTextureVariantState.field_a = param0.getX();
             TurbulenceNoiseVolume.field_m = param0.getY();
             OpenGlDisplayListBlock.field_b = true;
           }
@@ -301,9 +301,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseEntered(java.awt.event.MouseEvent param0) {
         try {
-          if (ho.field_b != null) {
+          if (PointerListenerState.field_b != null) {
             HardwareNormalCubeMapEffect.field_g = 0;
-            sj.field_a = param0.getX();
+            PointerAndTextureVariantState.field_a = param0.getX();
             TurbulenceNoiseVolume.field_m = param0.getY();
             OpenGlDisplayListBlock.field_b = true;
           }
@@ -314,9 +314,9 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
 
     public final synchronized void mouseDragged(java.awt.event.MouseEvent param0) {
         try {
-          if (ho.field_b != null) {
+          if (PointerListenerState.field_b != null) {
             HardwareNormalCubeMapEffect.field_g = 0;
-            sj.field_a = param0.getX();
+            PointerAndTextureVariantState.field_a = param0.getX();
             TurbulenceNoiseVolume.field_m = param0.getY();
             OpenGlDisplayListBlock.field_b = true;
           }

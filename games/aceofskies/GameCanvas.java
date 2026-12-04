@@ -2,9 +2,9 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class GameCanvas extends java.awt.Canvas {
-    static st field_b;
+    static BlendFactorAndModelDecodeSupport field_b;
     static double field_c;
-    static me[] field_a;
+    static InstructionsCaptionAndCounter[] field_a;
     private java.awt.Component field_d;
 
     public final void paint(java.awt.Graphics param0) {
@@ -53,7 +53,7 @@ final class GameCanvas extends java.awt.Canvas {
     }
 
     static {
-        field_b = new st();
+        field_b = new BlendFactorAndModelDecodeSupport();
         field_c = Math.atan2(1.0, 0.0);
     }
 }

@@ -83,8 +83,8 @@ final class OpenGlTransparentWaterEffect extends RenderEffect {
         DraggableWidgetContainer.field_D = DraggableWidgetContainer.field_D | var3;
         NativeResourceNodeBase.field_n = NativeResourceNodeBase.field_n | var3;
         MenuScreen.field_g.addLast(92, new IntegerPayloadNode(param2));
-        if (!tt.field_a) {
-          sb.field_c.addLast(param1 + 6, new AchievementSubmission(param2, param0, NetworkGameClient.field_x, RenderStateStack.field_h, se.field_b, GzipInflater.field_a - or.score));
+        if (!FullscreenFocusNoticeAndAudioState.field_a) {
+          HardwareTextureCache.field_c.addLast(param1 + 6, new AchievementSubmission(param2, param0, NetworkGameClient.field_x, RenderStateStack.field_h, ContactUpdatesAndLoginState.field_b, GzipInflater.field_a - TextureProviderBase.score));
           if (param2 == 6) {
             MenuScreen.field_g.addLast(116, new IntegerPayloadNode(-1));
             OpenGlDisplayListBlock.c(true);

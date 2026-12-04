@@ -4,14 +4,14 @@
 final class OpenGlWaterFogVertexEffect extends OpenGlMaterialEffect {
     static java.awt.Color field_h;
     private boolean field_i;
-    private uf field_n;
+    private WidgetMenuEntryAndDisplayState field_n;
     private boolean field_j;
-    private uf field_g;
-    private uf field_m;
+    private WidgetMenuEntryAndDisplayState field_g;
+    private WidgetMenuEntryAndDisplayState field_m;
     private boolean field_e;
     static boolean field_k;
     private LegacyOpenGlTexture2D field_l;
-    private uf field_d;
+    private WidgetMenuEntryAndDisplayState field_d;
     private boolean field_f;
 
     final void enableEffect(boolean param0, boolean param1) {
@@ -142,10 +142,10 @@ final class OpenGlWaterFogVertexEffect extends OpenGlMaterialEffect {
               this.field_j = false;
             }
             this.field_a.bindTextureOnActiveStage(param2, param1 + 1486691001);
-            this.field_a.a(param0, (byte) -39);
+            this.field_a.setOpenGlTextureCombineMode(param0, (byte) -39);
           } else if (!this.field_j) {
             this.field_a.bindTextureOnActiveStage(this.field_a.field_Vb, 1);
-            this.field_a.a(1, (byte) -39);
+            this.field_a.setOpenGlTextureCombineMode(1, (byte) -39);
             this.field_a.setOpenGlColorCombineArgument(34168, 768, 34176, 0);
             this.field_a.setOpenGlAlphaCombineArgument(770, 34168, 0, (byte) 80);
             this.field_j = true;
@@ -171,9 +171,9 @@ final class OpenGlWaterFogVertexEffect extends OpenGlMaterialEffect {
 
     final static void detachMouseListeners(java.awt.Component param0, int param1) {
         try {
-          param0.removeMouseListener(ho.field_b);
-          param0.removeMouseMotionListener(ho.field_b);
-          param0.removeFocusListener(ho.field_b);
+          param0.removeMouseListener(PointerListenerState.field_b);
+          param0.removeMouseMotionListener(PointerListenerState.field_b);
+          param0.removeFocusListener(PointerListenerState.field_b);
           AccountNameAvailabilityValidator.field_g = param1;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "g.I(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

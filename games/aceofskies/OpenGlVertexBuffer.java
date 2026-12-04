@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuffer {
-    static qr field_p;
+    static SimpleDisplayAndRendererFeatureState field_p;
     private byte field_o;
 
     public final boolean unlockVertexBuffer(byte param0) {
@@ -22,7 +22,7 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
     public static void clearStaticReferences(int param0) {
         field_p = null;
         if (param0 != -33) {
-          field_p = (qr) null;
+          field_p = (SimpleDisplayAndRendererFeatureState) null;
         }
     }
 
@@ -74,7 +74,7 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
         return true;
     }
 
-    final int c(byte param0) {
+    final int getVertexStride(byte param0) {
         if (param0 < 17) {
           this.unlockVertexBuffer((byte) -104);
           return this.field_o;
@@ -85,17 +85,17 @@ final class OpenGlVertexBuffer extends OpenGlBuffer implements HardwareVertexBuf
     final static void a(boolean param0, ResourceArchive param1, ResourceArchive param2, boolean param3, ResourceArchive param4) {
         try {
           ModalDialog.field_x = OpenGlRidgedNoiseVolume.a("", 66);
-          ModalDialog.field_x.a(param0, false);
+          ModalDialog.field_x.completeEmailAvailabilityCheck(param0, false);
           CommonUiAssetLoader.loadCommonInterfaceAssets(4, param2, param4, param1);
           SoftwareScanlineMask.initializeLoginUi(-8129);
           OpenGlEffectTextureData.field_c = DiskCacheWorker.field_h;
-          ht.field_k = DiskCacheWorker.field_h;
+          FullscreenUnavailableAndAccountState.field_k = DiskCacheWorker.field_h;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "cg.R(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
     static {
-        field_p = new qr();
+        field_p = new SimpleDisplayAndRendererFeatureState();
     }
 }

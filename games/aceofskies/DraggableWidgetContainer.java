@@ -33,7 +33,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             return true;
           }
           this.field_A = -param4 + (param6 - this.field_h);
-          mm.field_a = this;
+          ActiveWidgetDragState.field_a = this;
           this.field_B = -param1 + (-this.field_p + param2);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -59,7 +59,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if (OpenGlEffectTextureData.field_c == AccountCreationResultPanel.field_fb) {
             return null;
           }
-          if (uk.field_j == OpenGlEffectTextureData.field_c &&
+          if (LogoIntroAndResourceState.field_j == OpenGlEffectTextureData.field_c &&
             param1.equals(OpenGlBuffer.field_j)) {
             OpenGlEffectTextureData.field_c = DiskCacheWorker.field_h;
             AccountServiceResult stackIn_8_0 = GameAppletShell.field_l;
@@ -127,7 +127,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           return;
         }
         String var4 = (String) null;
-        hr.a(param2, (String) null, param0, (byte) -61);
+        HardwareCubeTextureProvider.showLoginDialog(param2, (String) null, param0, (byte) -61);
     }
 
     private DraggableWidgetContainer(int param0, int param1, int param2, int param3, WidgetRenderer param4, WidgetEventListener param5, UiWidget param6, boolean param7, boolean param8) {
@@ -152,7 +152,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
           if ((!(this.field_s instanceof InteractiveWidget) ||
             ((InteractiveWidget) (this.field_s)).field_u) &&
             this.field_i == 1) {
-            var5_int = -param3 + (-this.field_B + ic.field_b);
+            var5_int = -param3 + (-this.field_B + EndGameCaptionState.field_b);
             int var6 = -param2 + HardwareUnlitEffect.field_g - this.field_A;
             if (this.field_p != var5_int ||
               var6 != this.field_h) {
@@ -223,7 +223,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         int stackIn_25_0 = 0;
         int stackIn_28_0 = 0;
         int stackIn_31_0 = 0;
-        me stackIn_38_0 = null;
+        InstructionsCaptionAndCounter stackIn_38_0 = null;
         int stackIn_43_0 = 0;
         int stackIn_47_0 = 0;
         String stackIn_53_2 = null;
@@ -309,7 +309,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             } else {
               stackIn_38_0 = null;
             }
-            me var21 = stackIn_38_0;
+            InstructionsCaptionAndCounter var21 = stackIn_38_0;
             int var22 = StrongCacheReference.field_t[var15Lifetime1];
             int var23 = OpenGlIndexBuffer.field_t[var15Lifetime1];
             int var24 = StrongCacheReference.field_t[var16];

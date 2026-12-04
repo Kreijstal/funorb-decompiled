@@ -42,22 +42,22 @@ final class SoftwareRendererThreadContext {
 
     SoftwareRendererThreadContext(JavaSoftwareRenderer param0) {
         String stackIn_8_2 = null;
-        iu discarded$11 = new iu();
+        LoginCaptionsAndSpriteLoader discarded$11 = new LoginCaptionsAndSpriteLoader();
         try {
           this.field_b = param0;
           this.field_d = new SoftwareRasterScratch(param0, this);
-          hm discarded$12 = new hm(this.field_b);
-          hm discarded$13 = new hm(this.field_b);
-          hm discarded$14 = new hm(this.field_b);
-          hm discarded$15 = new hm(this.field_b);
-          hm discarded$16 = new hm(this.field_b);
-          hm discarded$17 = new hm(this.field_b);
-          hm discarded$18 = new hm(this.field_b);
-          hm discarded$19 = new hm(this.field_b);
-          hm discarded$20 = new hm(this.field_b);
-          hm discarded$21 = new hm(this.field_b);
-          this.field_e = new int[hm.field_b];
-          for (int var2_int = 0; hm.field_b > var2_int; var2_int++) {
+          SoftwareRendererSlotCapacity discarded$12 = new SoftwareRendererSlotCapacity(this.field_b);
+          SoftwareRendererSlotCapacity discarded$13 = new SoftwareRendererSlotCapacity(this.field_b);
+          SoftwareRendererSlotCapacity discarded$14 = new SoftwareRendererSlotCapacity(this.field_b);
+          SoftwareRendererSlotCapacity discarded$15 = new SoftwareRendererSlotCapacity(this.field_b);
+          SoftwareRendererSlotCapacity discarded$16 = new SoftwareRendererSlotCapacity(this.field_b);
+          SoftwareRendererSlotCapacity discarded$17 = new SoftwareRendererSlotCapacity(this.field_b);
+          SoftwareRendererSlotCapacity discarded$18 = new SoftwareRendererSlotCapacity(this.field_b);
+          SoftwareRendererSlotCapacity discarded$19 = new SoftwareRendererSlotCapacity(this.field_b);
+          SoftwareRendererSlotCapacity discarded$20 = new SoftwareRendererSlotCapacity(this.field_b);
+          SoftwareRendererSlotCapacity discarded$21 = new SoftwareRendererSlotCapacity(this.field_b);
+          this.field_e = new int[SoftwareRendererSlotCapacity.field_b];
+          for (int var2_int = 0; SoftwareRendererSlotCapacity.field_b > var2_int; var2_int++) {
             this.field_e[var2_int] = -1;
           }
           return;

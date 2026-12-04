@@ -116,28 +116,28 @@ final class HardwareQuadBuffers {
           jaclib.memory.Buffer var7 = this.field_e.lockIndexBuffer(true, 32570);
           if (var7 != null) {
             jaclib.memory.Stream var8 = param0.getBufferWriteStream(86, var7);
-            if (!jaclib.memory.Stream.b()) {
+            if (!jaclib.memory.Stream.isNativeBigEndian()) {
               for (var4_int = 0; var4_int < 8191; var4_int++) {
                 var5 = 4 * var4_int;
-                var8.b(var5);
-                var8.b(1 + var5);
-                var8.b(var5 + 2);
-                var8.b(var5 + 2);
-                var8.b(var5 + 3);
-                var8.b(var5);
+                var8.writeShortLittleEndian(var5);
+                var8.writeShortLittleEndian(1 + var5);
+                var8.writeShortLittleEndian(var5 + 2);
+                var8.writeShortLittleEndian(var5 + 2);
+                var8.writeShortLittleEndian(var5 + 3);
+                var8.writeShortLittleEndian(var5);
               }
             } else {
               for (var4_int = 0; 8191 > var4_int; var4_int++) {
                 var5 = 4 * var4_int;
-                var8.a(var5);
-                var8.a(1 + var5);
-                var8.a(2 + var5);
-                var8.a(2 + var5);
-                var8.a(var5 + 3);
-                var8.a(var5);
+                var8.writeShortBigEndian(var5);
+                var8.writeShortBigEndian(1 + var5);
+                var8.writeShortBigEndian(2 + var5);
+                var8.writeShortBigEndian(2 + var5);
+                var8.writeShortBigEndian(var5 + 3);
+                var8.writeShortBigEndian(var5);
               }
             }
-            var8.a();
+            var8.flush();
             this.field_e.unlockIndexBuffer((byte) 33);
           }
           jaclib.memory.Buffer var9 = this.field_a.lockVertexBuffer(true, (byte) -87);
@@ -145,38 +145,38 @@ final class HardwareQuadBuffers {
             return;
           }
           jaclib.memory.Stream var4 = param0.getBufferWriteStream(-115, var9);
-          if (jaclib.memory.Stream.b()) {
+          if (jaclib.memory.Stream.isNativeBigEndian()) {
             for (var5Lifetime1 = 0; 8191 > var5Lifetime1; var5Lifetime1++) {
-              var4.b(0.0f);
-              var4.b(-1.0f);
-              var4.b(0.0f);
-              var4.b(0.0f);
-              var4.b(-1.0f);
-              var4.b(0.0f);
-              var4.b(0.0f);
-              var4.b(-1.0f);
-              var4.b(0.0f);
-              var4.b(0.0f);
-              var4.b(-1.0f);
-              var4.b(0.0f);
+              var4.writeFloatBigEndian(0.0f);
+              var4.writeFloatBigEndian(-1.0f);
+              var4.writeFloatBigEndian(0.0f);
+              var4.writeFloatBigEndian(0.0f);
+              var4.writeFloatBigEndian(-1.0f);
+              var4.writeFloatBigEndian(0.0f);
+              var4.writeFloatBigEndian(0.0f);
+              var4.writeFloatBigEndian(-1.0f);
+              var4.writeFloatBigEndian(0.0f);
+              var4.writeFloatBigEndian(0.0f);
+              var4.writeFloatBigEndian(-1.0f);
+              var4.writeFloatBigEndian(0.0f);
             }
           } else {
             for (var5Lifetime1 = 0; var5Lifetime1 < 8191; var5Lifetime1++) {
-              var4.a(0.0f);
-              var4.a(-1.0f);
-              var4.a(0.0f);
-              var4.a(0.0f);
-              var4.a(-1.0f);
-              var4.a(0.0f);
-              var4.a(0.0f);
-              var4.a(-1.0f);
-              var4.a(0.0f);
-              var4.a(0.0f);
-              var4.a(-1.0f);
-              var4.a(0.0f);
+              var4.writeFloatLittleEndian(0.0f);
+              var4.writeFloatLittleEndian(-1.0f);
+              var4.writeFloatLittleEndian(0.0f);
+              var4.writeFloatLittleEndian(0.0f);
+              var4.writeFloatLittleEndian(-1.0f);
+              var4.writeFloatLittleEndian(0.0f);
+              var4.writeFloatLittleEndian(0.0f);
+              var4.writeFloatLittleEndian(-1.0f);
+              var4.writeFloatLittleEndian(0.0f);
+              var4.writeFloatLittleEndian(0.0f);
+              var4.writeFloatLittleEndian(-1.0f);
+              var4.writeFloatLittleEndian(0.0f);
             }
           }
-          var4.a();
+          var4.flush();
           this.field_a.unlockVertexBuffer((byte) -60);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

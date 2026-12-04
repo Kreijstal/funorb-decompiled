@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-public class dxVertexLayout extends fa {
+public class dxVertexLayout extends HardwareVertexLayout {
     jagdx.IDirect3DVertexDeclaration field_d;
 
     dxVertexLayout(HardwareDirect3DRenderer param0, PackedVertexAttributeLayout[] param1) {

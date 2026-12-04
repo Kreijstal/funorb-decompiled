@@ -36,7 +36,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             LayeredWidgetStyle.a((byte) 103, "tochangedisplayname.ws", EditableTextField.m(125));
             return;
           }
-          CommonUiArchiveAndFontState.a(3, 20665);
+          CommonUiArchiveAndFontState.setAccountActionCode(3, 20665);
           this.closeDialog((byte) -64);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -135,7 +135,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           DialogMessagePane var7 = new DialogMessagePane(this, this.field_U, param2);
           DialogMessagePane var4 = var7;
           if (param1 == 5) {
-            var7.addActionButton(11, (byte) 113, ln.field_a);
+            var7.addActionButton(11, (byte) 113, PasswordInstructionsAndReloadLabels.field_a);
             var7.addActionButton(17, (byte) -120, SoftCacheReference.field_s);
           } else if (param1 != 256) {
             DialogMessagePane stackIn_13_0 = var7;

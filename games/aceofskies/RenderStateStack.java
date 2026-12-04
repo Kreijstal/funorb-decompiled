@@ -15,18 +15,18 @@ final class RenderStateStack {
     final static boolean hasActiveWindow(byte param0) {
         if (param0 != 102) {
           RenderStateStack.hasActiveWindow((byte) -128);
-          if (hr.field_e == null) {
+          if (HardwareCubeTextureProvider.field_e == null) {
             return false;
           }
-          if (null != hr.field_e.getTopOpenDialog((byte) -112)) {
+          if (null != HardwareCubeTextureProvider.field_e.getTopOpenDialog((byte) -112)) {
             return true;
           }
           return false;
         }
-        if (hr.field_e == null) {
+        if (HardwareCubeTextureProvider.field_e == null) {
           return false;
         }
-        if (null != hr.field_e.getTopOpenDialog((byte) -112)) {
+        if (null != HardwareCubeTextureProvider.field_e.getTopOpenDialog((byte) -112)) {
           return true;
         }
         return false;
@@ -38,7 +38,7 @@ final class RenderStateStack {
           if (param2 != 23187) {
             field_g = (String) null;
           }
-          SoundPlayback stackIn_3_0 = FixedPointNoiseVolumeGenerator.a(param0[qq.a(20, param0.length)], param1, -27227);
+          SoundPlayback stackIn_3_0 = FixedPointNoiseVolumeGenerator.a(param0[MenuLabelAndSoundRandomState.nextBoundedGameRandomInt(20, param0.length)], param1, -27227);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

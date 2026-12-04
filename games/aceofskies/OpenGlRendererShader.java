@@ -25,7 +25,7 @@ final class OpenGlRendererShader {
           }
           ProgressMessageDialog.field_W.makeRasterTarget();
           var1.drawHalfSize(0, 0);
-          sl.c(2765);
+          FramedTextFieldPainter.c(2765);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "aq.C(" + param0 + ')');
         }

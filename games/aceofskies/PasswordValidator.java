@@ -28,15 +28,15 @@ final class PasswordValidator extends TextFieldValidator {
         return TextureCoordinateGenerationMode.field_a;
     }
 
-    final static String c(byte param0) {
+    final static String getVisibleTooltipText(byte param0) {
         int var1 = 106 / ((-51 - param0) / 60);
-        if (ht.field_g) {
+        if (FullscreenUnavailableAndAccountState.field_g) {
           return null;
         }
-        if (jp.field_b > ScreenParticle.field_o) {
+        if (NearestTextureFilterState.field_b > ScreenParticle.field_o) {
           return null;
         }
-        if (!(ScreenParticle.field_o >= NetworkGameClient.field_B + jp.field_b)) {
+        if (!(ScreenParticle.field_o >= NetworkGameClient.field_B + NearestTextureFilterState.field_b)) {
           return StrongCacheReference.field_s;
         }
         return null;
@@ -110,7 +110,7 @@ final class PasswordValidator extends TextFieldValidator {
             String stackIn_9_0 = TextLineMetrics.field_a;
             return stackIn_9_0;
           }
-          if (ul.a(var5, (byte) -115)) {
+          if (MaskedPasswordFieldPainter.containsNonAsciiAlphanumeric(var5, (byte) -115)) {
             String stackIn_12_0 = ConfirmedEmailAvailabilityValidator.field_g;
             return stackIn_12_0;
           }
@@ -119,7 +119,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_16_0;
           }
           if (this.containsEmailComponent(param0, -1)) {
-            String stackIn_20_0 = fj.field_b;
+            String stackIn_20_0 = PasswordEmailWarningState.field_b;
             return stackIn_20_0;
           }
           if (var6.length() <= 0) {
@@ -127,7 +127,7 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_23_0;
           }
           if (SeededGradientNoiseSampler.a(var6, -128, var5)) {
-            String stackIn_27_0 = mr.field_a;
+            String stackIn_27_0 = PasswordPlayerNameWarningState.field_a;
             return stackIn_27_0;
           }
           if (NanoFrameTimer.a(var5, var6, (byte) 52)) {
@@ -138,7 +138,7 @@ final class PasswordValidator extends TextFieldValidator {
             String stackIn_35_0 = TextLineMetrics.field_a;
             return stackIn_35_0;
           }
-          String stackIn_33_0 = mr.field_a;
+          String stackIn_33_0 = PasswordPlayerNameWarningState.field_a;
           return stackIn_33_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -154,28 +154,28 @@ final class PasswordValidator extends TextFieldValidator {
         }
     }
 
-    final pt getValidationStatus(String param0, int param1) {
+    final AccountValidationOutcome getValidationStatus(String param0, int param1) {
         String stackIn_18_2 = null;
         try {
           if (param1 != 8192) {
-            pt stackIn_2_0 = (pt) null;
+            AccountValidationOutcome stackIn_2_0 = (AccountValidationOutcome) null;
             return stackIn_2_0;
           }
           String var3 = this.field_i.field_f.toLowerCase();
           String var4 = param0.toLowerCase();
           if (var4.length() == 0) {
-            pt stackIn_6_0 = bt.field_a;
+            AccountValidationOutcome stackIn_6_0 = InstructionsAndAccountPromptText.field_a;
             return stackIn_6_0;
           }
           if (!CommonUiReadiness.a(118, var4, var3)) {
-            pt stackIn_9_0 = bt.field_a;
+            AccountValidationOutcome stackIn_9_0 = InstructionsAndAccountPromptText.field_a;
             return stackIn_9_0;
           }
           if (!this.containsEmailComponent(param0, -1)) {
-            pt stackIn_14_0 = OpenGlVolumeTextureData.field_a;
+            AccountValidationOutcome stackIn_14_0 = OpenGlVolumeTextureData.field_a;
             return stackIn_14_0;
           }
-          pt stackIn_12_0 = bt.field_a;
+          AccountValidationOutcome stackIn_12_0 = InstructionsAndAccountPromptText.field_a;
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

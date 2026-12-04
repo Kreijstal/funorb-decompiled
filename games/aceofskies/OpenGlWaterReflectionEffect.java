@@ -3,7 +3,7 @@
  */
 final class OpenGlWaterReflectionEffect extends OpenGlMaterialEffect {
     static String[] field_j;
-    private qe field_i;
+    private LegacyOpenGlWaterTextureBank field_i;
     static boolean[][] musicLayerPresets;
     private boolean field_f;
     private OpenGlRendererShaderProgram field_l;
@@ -39,7 +39,7 @@ final class OpenGlWaterReflectionEffect extends OpenGlMaterialEffect {
         field_e = (String) null;
     }
 
-    public static void b(int param0) {
+    public static void clearWaterReflectionSharedAssets(int param0) {
         field_e = null;
         musicLayerPresets = (boolean[][]) null;
         if (param0 == 0) {
@@ -77,7 +77,7 @@ final class OpenGlWaterReflectionEffect extends OpenGlMaterialEffect {
             return;
           }
           this.field_a.bindTextureOnActiveStage(param2, 1);
-          this.field_a.a(param0, (byte) -39);
+          this.field_a.setOpenGlTextureCombineMode(param0, (byte) -39);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -93,7 +93,7 @@ final class OpenGlWaterReflectionEffect extends OpenGlMaterialEffect {
         }
     }
 
-    OpenGlWaterReflectionEffect(OpenGlRenderer param0, qe param1) {
+    OpenGlWaterReflectionEffect(OpenGlRenderer param0, LegacyOpenGlWaterTextureBank param1) {
         super(param0);
         this.field_f = false;
         this.field_g = false;
@@ -114,7 +114,7 @@ final class OpenGlWaterReflectionEffect extends OpenGlMaterialEffect {
     }
 
     final void enableEffect(boolean param0, boolean param1) {
-        LegacyOpenGlCubeTexture var3 = this.field_a.c(!param0 ? true : false);
+        LegacyOpenGlCubeTexture var3 = this.field_a.getCurrentLegacyCubeTexture(!param0 ? true : false);
         if (this.field_f &&
           var3 != null) {
           this.field_a.selectOpenGlTextureUnit(false, 1);

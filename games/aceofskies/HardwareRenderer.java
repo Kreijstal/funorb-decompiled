@@ -35,9 +35,9 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     int field_V;
     int field_q;
     private int field_Yb;
-    st[] field_f;
+    BlendFactorAndModelDecodeSupport[] field_f;
     boolean field_pc;
-    qo field_bb;
+    DialogFontAndRenderState field_bb;
     RendererPointLight[] field_D;
     boolean field_mb;
     private int field_lb;
@@ -48,7 +48,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     OpenGlTextureCombineMode[] field_w;
     private int field_ab;
     private float[] field_W;
-    qr field_zb;
+    SimpleDisplayAndRendererFeatureState field_zb;
     int field_x;
     float field_fb;
     boolean field_Vb;
@@ -58,11 +58,11 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     float field_g;
     int field_r;
     private int field_hc;
-    private sb field_z;
+    private HardwareTextureCache field_z;
     OpenGlTextureCombineMode[] field_H;
     boolean field_Db;
     private int field_M;
-    private hr field_kb;
+    private HardwareCubeTextureProvider field_kb;
     private boolean field_S;
     boolean field_Ab;
     int field_Nb;
@@ -110,18 +110,18 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     boolean field_ob;
     private int field_G;
     int field_h;
-    private fa field_xb;
+    private HardwareVertexLayout field_xb;
     private HardwareVertexBuffer field_ac;
-    private po field_sb;
-    private fa field_P;
-    private po field_vb;
-    private po field_pb;
-    private po field_cb;
+    private HardwareMeshRenderer field_sb;
+    private HardwareVertexLayout field_P;
+    private HardwareMeshRenderer field_vb;
+    private HardwareMeshRenderer field_pb;
+    private HardwareMeshRenderer field_cb;
     private HardwareIndexBuffer field_C;
     private HardwareVertexBuffer field_s;
-    fa field_Eb;
+    HardwareVertexLayout field_Eb;
     private HardwareVertexBuffer field_K;
-    private po field_k;
+    private HardwareMeshRenderer field_k;
     boolean field_Cb;
 
     final void intersectClip(int left, int top, int right, int bottom) {
@@ -212,8 +212,8 @@ abstract class HardwareRenderer extends GraphicsRenderer {
           int stackIn_12_0 = (!this.field_Bb) ? 0 : 3;
           int var9 = stackIn_12_0;
           if (0 <= param2) {
-            var5 = this.field_z.a((byte) -69, param2);
-            uh var10 = this.field_a.getTextureMetadata(false, param2);
+            var5 = this.field_z.getOrLoadHardwareTexture((byte) -69, param2);
+            TextureMaterialDefinition var10 = this.field_a.getTextureMetadata(false, param2);
             if (var10.field_n == 0 &&
               var10.field_j == 0) {
               this.resetActiveTextureTransform(param3 - 21044);
@@ -223,7 +223,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
               int var12 = 50 * var11;
               AffineTransform3D var13 = this.getTextureTransformForActiveStage(12343);
               var13.setTranslation((float)(this.field_r % var12 * var10.field_n) / (float)var12, (byte) 107, (float)(this.field_r % var12 * var10.field_j) / (float)var12, 0.0f);
-              this.setActiveTextureTransformMode(tr.field_a, (byte) -87);
+              this.setActiveTextureTransformMode(SavedGameListAndBlendState.field_a, (byte) -87);
             }
             var6 = var10.field_e;
             if (!this.field_Bb) {
@@ -281,7 +281,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     final void e(boolean param0, int param1) {
         int var5 = 0;
         int var4 = 0;
-        qr var3 = null;
+        SimpleDisplayAndRendererFeatureState var3 = null;
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (!param0) {
           return;
@@ -402,11 +402,11 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         if (param0 == 1) {
           this.setActiveTextureCombineOperations(Bzip2State.field_C, true, Bzip2State.field_C);
         } else if (param0 == 0) {
-          this.setActiveTextureCombineOperations(ru.field_a, true, ru.field_a);
+          this.setActiveTextureCombineOperations(ModulateTextureOperationState.field_a, true, ModulateTextureOperationState.field_a);
         } else if (param0 == 2) {
           this.setActiveTextureCombineOperations(VertexDataBuffer.field_l, true, Bzip2State.field_C);
         } else if (param0 == 3) {
-          this.setActiveTextureCombineOperations(OpenGlEnvironmentWaterEffect.field_j, true, ru.field_a);
+          this.setActiveTextureCombineOperations(OpenGlEnvironmentWaterEffect.field_j, true, ModulateTextureOperationState.field_a);
         } else if (4 == param0) {
           this.setActiveTextureCombineOperations(BoundedRandomAccessFile.field_d, true, BoundedRandomAccessFile.field_d);
         }
@@ -457,20 +457,20 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
     }
 
-    final void s(int param0) {
+    final void drawSpriteQuad(int param0) {
         this.drawWithDefaultVertexLayout(OpenGlCubeTexture.field_j, (byte) 123, param0);
     }
 
     private final void clearHardwareRenderTargetReference(int param0) {
         if (param0 != -7) {
-          this.field_z = (sb) null;
+          this.field_z = (HardwareTextureCache) null;
         }
     }
 
     private final void selectMaterialEffect(byte param0, boolean param1, int param2, boolean param3, int param4, int param5) {
         int stackIn_8_0 = 0;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
-        param3 = param3 & this.i(-7865);
+        param3 = param3 & this.isHardwareEffectSlotThreeSupported(-7865);
         int var7 = -100 / ((69 - param0) / 43);
         if (!param3 && (param4 == 4 ||
           8 == param4 ||
@@ -514,12 +514,12 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
     }
 
-    private final void k(int param0) {
+    private final void invalidatePerspectiveProjection(int param0) {
         this.field_e = false;
         if (param0 != -23858) {
           this.field_peer = -76L;
         }
-        this.u(12221);
+        this.rebuildPerspectiveProjection(12221);
         if (this.field_bb == OpenGlTurbulenceVolume.field_v) {
           this.refreshMaterialProjection(false);
         }
@@ -591,7 +591,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     RenderEffect createMaterialEffect(int param0, byte param1) {
         if (param1 <= 31) {
-          this.E(-25);
+          this.invalidateOrthographicProjection(-25);
         }
         int var3 = param0;
         if (var3 == 6) {
@@ -609,7 +609,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         return (RenderEffect) ((Object) new HardwareTextureFallbackEffect(this));
     }
 
-    private final void e(boolean param0) {
+    private final void invalidateHardwareModelView(boolean param0) {
         if (!param0) {
           this.applyActiveTextureUnit((byte) 95);
         }
@@ -620,7 +620,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         this.invalidateViewTransform(5);
     }
 
-    private final void u(int param0) {
+    private final void rebuildPerspectiveProjection(int param0) {
         if (!this.field_e) {
           float[] var8 = this.field_n;
           float[] var2 = var8;
@@ -677,7 +677,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     abstract void unbindActiveTexture(int param0);
 
-    private final void A(int param0) {
+    private final void createUnitCircleVertexBuffer(int param0) {
         int var10 = AceOfSkies.obfuscationControl ? 1 : 0;
         this.field_K = this.createVertexBuffer(false, (byte) 118);
         if (param0 != -32) {
@@ -690,24 +690,24 @@ abstract class HardwareRenderer extends GraphicsRenderer {
             jaclib.memory.Buffer var3 = this.field_K.lockVertexBuffer(true, (byte) -59);
             if (var3 != null) {
               jaclib.memory.Stream var4 = this.getBufferWriteStream(-105, var3);
-              var4.b(0.0f);
-              var4.b(0.0f);
-              var4.b(0.0f);
+              var4.writeFloatBigEndian(0.0f);
+              var4.writeFloatBigEndian(0.0f);
+              var4.writeFloatBigEndian(0.0f);
               for (int var5 = 0; 256 >= var5; var5++) {
                 double var6 = 3.141592653589793 * (double)(2 * var5) / 256.0;
                 float var8 = (float)Math.cos(var6);
                 float var9 = (float)Math.sin(var6);
-                if (jaclib.memory.Stream.b()) {
-                  var4.b(var9);
-                  var4.b(var8);
-                  var4.b(0.0f);
+                if (jaclib.memory.Stream.isNativeBigEndian()) {
+                  var4.writeFloatBigEndian(var9);
+                  var4.writeFloatBigEndian(var8);
+                  var4.writeFloatBigEndian(0.0f);
                 } else {
-                  var4.a(var9);
-                  var4.a(var8);
-                  var4.a(0.0f);
+                  var4.writeFloatLittleEndian(var9);
+                  var4.writeFloatLittleEndian(var8);
+                  var4.writeFloatLittleEndian(0.0f);
                 }
               }
-              var4.a();
+              var4.flush();
               if (this.field_K.unlockVertexBuffer((byte) -60)) {
                 break scanLoop1;
               }
@@ -815,10 +815,10 @@ abstract class HardwareRenderer extends GraphicsRenderer {
             this.field_m = param5;
             AccountServiceResult.a(false, 0, true);
             if (null != this.field_a) {
-              this.field_z = new sb(this, this.field_a);
+              this.field_z = new HardwareTextureCache(this, this.field_a);
               this.field_i = new jagex3.graphics2.hw.NativeInterface(this.field_a.getTextureCount(28060), this.field_m);
               for (int var8 = 0; var8 < this.field_a.getTextureCount(28060); var8++) {
-                uh var9 = this.field_a.getTextureMetadata(false, var8);
+                TextureMaterialDefinition var9 = this.field_a.getTextureMetadata(false, var8);
                 if (var9 != null) {
                   this.field_i.initTextureMetrics(var8, var9.field_r, var9.field_b);
                 }
@@ -832,7 +832,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
             decompiledCaughtException = decompiledCaughtParameter0;
             Throwable var7 = decompiledCaughtException;
             var7.printStackTrace();
-            this.a(-9);
+            this.clearRendererSlotInUse(-9);
             throw new RuntimeException("");
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
@@ -910,9 +910,9 @@ abstract class HardwareRenderer extends GraphicsRenderer {
           this.field_pc = true;
         }
         this.field_gb = var2;
-        this.h(26339);
+        this.allocateDynamicQuadVertexBuffer(26339);
         this.initializePositionVertexBuffer(24);
-        this.A(-32);
+        this.createUnitCircleVertexBuffer(-32);
         this.field_wb.allocateDynamicQuadVertices(this, 0);
     }
 
@@ -922,7 +922,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
           this.applyActiveTextureUnit((byte) -73);
         }
         if (param1 < 24) {
-          this.field_P = (fa) null;
+          this.field_P = (HardwareVertexLayout) null;
         }
     }
 
@@ -944,13 +944,13 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     final void initializeTextureStageState(byte param0) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         this.field_u = new HardwareTexture[this.field_h];
-        this.field_f = new st[this.field_h];
+        this.field_f = new BlendFactorAndModelDecodeSupport[this.field_h];
         this.field_H = new OpenGlTextureCombineMode[this.field_h];
         this.field_w = new OpenGlTextureCombineMode[this.field_h];
         this.field_L = new AffineTransform3D[this.field_h];
         for (int var2 = 0; this.field_h > var2; var2++) {
-          this.field_w[var2] = ru.field_a;
-          this.field_H[var2] = ru.field_a;
+          this.field_w[var2] = ModulateTextureOperationState.field_a;
+          this.field_H[var2] = ModulateTextureOperationState.field_a;
           this.field_f[var2] = RendererAuxiliaryCacheEntry.field_g;
           this.field_L[var2] = new AffineTransform3D();
         }
@@ -961,19 +961,19 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         this.createVertexLayout(new PackedVertexAttributeLayout[]{new PackedVertexAttributeLayout(new VertexAttributeFormat[]{VertexAttributeFormat.field_b, VertexAttributeFormat.field_c})}, param0 - 229);
         this.createVertexLayout(new PackedVertexAttributeLayout[]{new PackedVertexAttributeLayout(VertexAttributeFormat.field_b), new PackedVertexAttributeLayout(VertexAttributeFormat.field_c), new PackedVertexAttributeLayout(VertexAttributeFormat.field_j), new PackedVertexAttributeLayout(VertexAttributeFormat.field_m)}, -127);
         this.createVertexLayout(new PackedVertexAttributeLayout[]{new PackedVertexAttributeLayout(VertexAttributeFormat.field_b), new PackedVertexAttributeLayout(VertexAttributeFormat.field_c), new PackedVertexAttributeLayout(VertexAttributeFormat.field_j)}, param0 ^ -28);
-        po discarded$0 = new po(this, 0, 0, false, false);
-        this.field_cb = new po(this, 0, 0, true, true);
+        HardwareMeshRenderer discarded$0 = new HardwareMeshRenderer(this, 0, 0, false, false);
+        this.field_cb = new HardwareMeshRenderer(this, 0, 0, true, true);
         if (param0 != 101) {
           this.refreshMaterialFog(-44);
         }
-        po discarded$1 = new po(this, 0, 0, false, false);
-        this.field_vb = new po(this, 0, 0, true, true);
-        po discarded$2 = new po(this, 0, 0, false, false);
-        this.field_k = new po(this, 0, 0, true, true);
-        po discarded$3 = new po(this, 0, 0, false, false);
-        this.field_sb = new po(this, 0, 0, true, true);
-        po discarded$4 = new po(this, 0, 0, false, false);
-        this.field_pb = new po(this, 0, 0, true, true);
+        HardwareMeshRenderer discarded$1 = new HardwareMeshRenderer(this, 0, 0, false, false);
+        this.field_vb = new HardwareMeshRenderer(this, 0, 0, true, true);
+        HardwareMeshRenderer discarded$2 = new HardwareMeshRenderer(this, 0, 0, false, false);
+        this.field_k = new HardwareMeshRenderer(this, 0, 0, true, true);
+        HardwareMeshRenderer discarded$3 = new HardwareMeshRenderer(this, 0, 0, false, false);
+        this.field_sb = new HardwareMeshRenderer(this, 0, 0, true, true);
+        HardwareMeshRenderer discarded$4 = new HardwareMeshRenderer(this, 0, 0, false, false);
+        this.field_pb = new HardwareMeshRenderer(this, 0, 0, true, true);
         this.field_wb = new HardwareQuadBuffers(this);
         this.field_C = this.createIndexBuffer(true, param0 ^ 8799);
         this.rebuildCanvasSurfaceHandles((byte) 61);
@@ -1048,7 +1048,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         this.field_ec.translateByIntegers(y, x, 0, 125);
         this.useDrawModelViewTransform((byte) 110);
         this.setMultisamplingEnabled((byte) -126, false);
-        this.s(2);
+        this.drawSpriteQuad(2);
         this.setMultisamplingEnabled((byte) -116, true);
         this.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
         this.setTextureColorSource((byte) 127, 0, CipherPacketBuffer.field_p);
@@ -1138,28 +1138,28 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         }
     }
 
-    private final boolean a(float param0, float param1, float param2, float param3, byte param4, float param5, float param6) {
+    private final boolean uploadLineEndpointVertices(float param0, float param1, float param2, float param3, byte param4, float param5, float param6) {
         jaclib.memory.Buffer var10 = this.field_ac.lockVertexBuffer(true, (byte) -77);
         if (var10 == null) {
           return false;
         }
         jaclib.memory.Stream var9 = this.getBufferWriteStream(-125, var10);
-        if (!jaclib.memory.Stream.b()) {
-          var9.a(param1);
-          var9.a(param2);
-          var9.a(param3);
-          var9.a(param6);
-          var9.a(param0);
-          var9.a(param5);
+        if (!jaclib.memory.Stream.isNativeBigEndian()) {
+          var9.writeFloatLittleEndian(param1);
+          var9.writeFloatLittleEndian(param2);
+          var9.writeFloatLittleEndian(param3);
+          var9.writeFloatLittleEndian(param6);
+          var9.writeFloatLittleEndian(param0);
+          var9.writeFloatLittleEndian(param5);
         } else {
-          var9.b(param1);
-          var9.b(param2);
-          var9.b(param3);
-          var9.b(param6);
-          var9.b(param0);
-          var9.b(param5);
+          var9.writeFloatBigEndian(param1);
+          var9.writeFloatBigEndian(param2);
+          var9.writeFloatBigEndian(param3);
+          var9.writeFloatBigEndian(param6);
+          var9.writeFloatBigEndian(param0);
+          var9.writeFloatBigEndian(param5);
         }
-        var9.a();
+        var9.flush();
         if (param4 != 47) {
           this.field_gc = 66;
         }
@@ -1177,7 +1177,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         if (this.field_kb == null) {
           return null;
         }
-        return this.field_kb.a(0);
+        return this.field_kb.getHardwareCubeTexture(0);
     }
 
     final int q(int param0) {
@@ -1209,7 +1209,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
                 for (var8 = 0; data.width > var8; var8++) {
                   int incrementValue$2 = var6;
                   var6++;
-                  var4[incrementValue$2] = TextFieldValidator.bitwiseOr(data.alpha[var5] << 24, data.palette[pg.bitwiseAnd((int) data.indices[var5], 255)]);
+                  var4[incrementValue$2] = TextFieldValidator.bitwiseOr(data.alpha[var5] << 24, data.palette[CanvasListenerRegistration.bitwiseAnd((int) data.indices[var5], 255)]);
                   var5++;
                 }
               }
@@ -1301,13 +1301,13 @@ abstract class HardwareRenderer extends GraphicsRenderer {
           param1 != this.field_x) {
           this.field_Mb = param0;
           this.field_x = param1;
-          this.k(-23858);
-          this.E(-68);
+          this.invalidatePerspectiveProjection(-23858);
+          this.invalidateOrthographicProjection(-68);
           this.refreshMaterialFog(-26661);
         }
     }
 
-    abstract fa createVertexLayout(PackedVertexAttributeLayout[] param0, int param1);
+    abstract HardwareVertexLayout createVertexLayout(PackedVertexAttributeLayout[] param0, int param1);
 
     final void setActiveTextureCombineOperations(OpenGlTextureCombineMode param0, boolean param1, OpenGlTextureCombineMode param2) {
         String stackIn_12_2 = null;
@@ -1355,18 +1355,18 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         this.field_n[14] = this.field_mc;
         this.field_n[10] = this.field_T;
         if (param0 <= 7) {
-          this.field_f = (st[]) null;
+          this.field_f = (BlendFactorAndModelDecodeSupport[]) null;
         }
     }
 
-    private final boolean i(int param0) {
+    private final boolean isHardwareEffectSlotThreeSupported(int param0) {
         if (param0 != -7865) {
           this.createMaterialEffect(61, (byte) -27);
         }
         return this.field_Ob[3].isEffectSupported(3);
     }
 
-    private final void h(int param0) {
+    private final void allocateDynamicQuadVertexBuffer(int param0) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
         this.field_s = this.createVertexBuffer(false, (byte) 111);
         if (param0 != 26339) {
@@ -1379,80 +1379,80 @@ abstract class HardwareRenderer extends GraphicsRenderer {
             jaclib.memory.Buffer var3 = this.field_s.lockVertexBuffer(true, (byte) -64);
             if (var3 != null) {
               jaclib.memory.Stream var4 = this.getBufferWriteStream(84, var3);
-              if (jaclib.memory.Stream.b()) {
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(1.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(1.0f);
-                var4.b(0.0f);
-                var4.b(1.0f);
-                var4.b(1.0f);
-                var4.b(1.0f);
-                var4.b(0.0f);
-                var4.b(1.0f);
-                var4.b(1.0f);
-                var4.b(1.0f);
-                var4.b(1.0f);
-                var4.b(1.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(1.0f);
-                var4.b(0.0f);
-                var4.b(1.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
-                var4.b(0.0f);
+              if (jaclib.memory.Stream.isNativeBigEndian()) {
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(1.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
+                var4.writeFloatBigEndian(0.0f);
               } else {
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(1.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(1.0f);
-                var4.a(0.0f);
-                var4.a(1.0f);
-                var4.a(1.0f);
-                var4.a(1.0f);
-                var4.a(0.0f);
-                var4.a(1.0f);
-                var4.a(1.0f);
-                var4.a(1.0f);
-                var4.a(1.0f);
-                var4.a(1.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(1.0f);
-                var4.a(0.0f);
-                var4.a(1.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
-                var4.a(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(1.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
+                var4.writeFloatLittleEndian(0.0f);
               }
-              var4.a();
+              var4.flush();
               if (this.field_s.unlockVertexBuffer((byte) -60)) {
                 break scanLoop1;
               }
@@ -1475,10 +1475,10 @@ abstract class HardwareRenderer extends GraphicsRenderer {
           return;
         }
         if (this.field_bb != ArchiveIndex.field_d) {
-          qo var2 = this.field_bb;
+          DialogFontAndRenderState var2 = this.field_bb;
           this.field_bb = ArchiveIndex.field_d;
-          if (var2.b((byte) -92)) {
-            this.e(true);
+          if (var2.usesProjectionTransform((byte) -92)) {
+            this.invalidateHardwareModelView(true);
           }
           this.field_Yb = this.field_Yb & -32;
           this.field_N = this.field_W;
@@ -1510,7 +1510,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     final jaclib.memory.heap.NativeHeapBuffer allocateGraphicsHeapBuffer(byte param0, int param1, boolean param2) {
         if (param0 != -77) {
-          this.h(86);
+          this.allocateDynamicQuadVertexBuffer(86);
         }
         return this.field_Qb.allocate(param1, param2);
     }
@@ -1586,7 +1586,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     abstract void applyDepthTestEnabled(boolean param0);
 
-    final void r(byte param0) {
+    final void prepareHardwareSpriteDrawing(byte param0) {
         if (param0 <= 102) {
           this.field_Ab = false;
         }
@@ -1656,7 +1656,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         return this.field_qb + this.field_jc + this.field_j;
     }
 
-    abstract void bindVertexLayout(fa param0, byte param1);
+    abstract void bindVertexLayout(HardwareVertexLayout param0, byte param1);
 
     void releaseRendererResources() {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -1700,11 +1700,11 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         this.field_s.releaseBuffer(4665);
         this.field_ac.releaseBuffer(4665);
         this.field_K.releaseBuffer(4665);
-        this.field_cb.b(0);
-        this.field_vb.b(0);
-        this.field_k.b(param0 + 0);
-        this.field_sb.b(0);
-        this.field_pb.b(param0);
+        this.field_cb.releaseMeshBufferBindings(0);
+        this.field_vb.releaseMeshBufferBindings(0);
+        this.field_k.releaseMeshBufferBindings(param0 + 0);
+        this.field_sb.releaseMeshBufferBindings(0);
+        this.field_pb.releaseMeshBufferBindings(param0);
         this.field_wb.releaseDynamicQuadVertices(126);
         this.field_C.releaseBuffer(4665);
     }
@@ -1714,15 +1714,15 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         this.field_oc = param2;
         this.field_Ub = param0;
         this.field_M = param3;
-        this.E(-68);
-        this.k(-23858);
+        this.invalidateOrthographicProjection(-68);
+        this.invalidatePerspectiveProjection(-23858);
         this.S(-32);
         this.clearHardwareRenderTargetReference(-7);
     }
 
     private final void refreshMaterialFog(int param0) {
         if (param0 != -26661) {
-          this.field_k = (po) null;
+          this.field_k = (HardwareMeshRenderer) null;
         }
         if (this.field_nb != null) {
           this.field_nb.updateEffectFogParameters(10);
@@ -1730,7 +1730,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
         this.applyFogRange((byte) -121);
     }
 
-    private final void z(int param0) {
+    private final void checkDirectionalLightUpdateGuard(int param0) {
         if (param0 != 27304) {
           this.field_fb = 1.323685884475708f;
         }
@@ -1741,10 +1741,10 @@ abstract class HardwareRenderer extends GraphicsRenderer {
           this.releaseRendererResources();
         }
         if (SoundPlayback.field_e != this.field_bb) {
-          qo var2 = this.field_bb;
+          DialogFontAndRenderState var2 = this.field_bb;
           this.field_bb = SoundPlayback.field_e;
-          if (var2.b((byte) -92)) {
-            this.e(true);
+          if (var2.usesProjectionTransform((byte) -92)) {
+            this.invalidateHardwareModelView(true);
           }
           this.g((byte) -122);
           this.field_N = this.field_yb;
@@ -1780,7 +1780,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
     final jaclib.memory.Stream getBufferWriteStream(int param0, jaclib.memory.Buffer param1) {
         String stackIn_5_2 = null;
         try {
-          this.field_l.a(param1);
+          this.field_l.setBuffer(param1);
           int var3_int = 107 / ((param0 + 48) / 50);
           jaclib.memory.Stream stackIn_1_0 = this.field_l;
           return stackIn_1_0;
@@ -1809,7 +1809,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
           var7 = var7 * var9;
           var8 = var8 * var9;
         }
-        if (!this.a(var8 + (float)y2, (float)x1, (float)y1, 0.0f, (byte) 47, 0.0f, var7 + (float)x2)) {
+        if (!this.uploadLineEndpointVertices(var8 + (float)y2, (float)x1, (float)y1, 0.0f, (byte) 47, 0.0f, var7 + (float)x2)) {
           return;
         }
         this.F(84);
@@ -1902,14 +1902,14 @@ abstract class HardwareRenderer extends GraphicsRenderer {
             var2[12] = 0.0f;
             var2[6] = 0.0f;
           }
-          this.z(27304);
+          this.checkDirectionalLightUpdateGuard(27304);
           this.field_hb = true;
         }
     }
 
     void advanceRendererTime(int param0) {
         if (this.field_z != null) {
-          this.field_z.a((byte) 126);
+          this.field_z.ageCachedHardwareTextures((byte) 126);
         }
         this.field_r = param0 & 2147483647;
     }
@@ -1962,7 +1962,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     abstract HardwareTexture2D createEmptyTexture2D(BufferElementType param0, int param1, int param2, int param3, TextureComponentLayout param4);
 
-    final void setActiveTextureTransformMode(st param0, byte param1) {
+    final void setActiveTextureTransformMode(BlendFactorAndModelDecodeSupport param0, byte param1) {
         try {
           this.field_f[this.field_F] = param0;
           this.refreshMaterialTextureTransform(15);
@@ -1978,7 +1978,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
 
     abstract float getPixelCenterOffset(byte param0);
 
-    private final void E(int param0) {
+    private final void invalidateOrthographicProjection(int param0) {
         if (param0 != -68) {
           this.field_hb = false;
         }
@@ -1999,7 +1999,7 @@ abstract class HardwareRenderer extends GraphicsRenderer {
           this.field_nb.updateEffectTextureTransform(18580);
         }
         if (param0 != 15) {
-          this.z(1);
+          this.checkDirectionalLightUpdateGuard(1);
         }
     }
 

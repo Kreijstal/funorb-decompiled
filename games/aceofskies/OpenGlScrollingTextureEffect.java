@@ -4,7 +4,7 @@
 final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
     static QuickChatParameterType field_e;
     private OpenGlDisplayListBlock field_f;
-    private qe field_g;
+    private LegacyOpenGlWaterTextureBank field_g;
     static Vector2 field_d;
 
     final void disableEffect(byte param0) {
@@ -17,7 +17,7 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
         this.field_a.selectOpenGlTextureUnit(false, 0);
     }
 
-    OpenGlScrollingTextureEffect(OpenGlRenderer param0, qe param1) {
+    OpenGlScrollingTextureEffect(OpenGlRenderer param0, LegacyOpenGlWaterTextureBank param1) {
         super(param0);
         try {
           this.field_g = param1;
@@ -60,7 +60,7 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
             this.field_f = (OpenGlDisplayListBlock) null;
           }
           this.field_a.bindTextureOnActiveStage(param2, 1);
-          this.field_a.a(param0, (byte) -39);
+          this.field_a.setOpenGlTextureCombineMode(param0, (byte) -39);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "rc.J(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -76,7 +76,7 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
 
     final static void c(byte param0) {
         if (SoundCache.field_d == 10 ||
-          !ur.b(-125)) {
+          !FullscreenTimeoutNoticeState.b(-125)) {
           VertexAttributeFormat.a((byte) 0);
           SoundCache.field_d = 11;
         }
@@ -99,22 +99,22 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
         boolean var7 = stackIn_6_0;
         this.field_a.selectOpenGlTextureUnit(false, 1);
         if (!var7) {
-          rn.field_b[2] = var6;
-          rn.field_b[0] = 0.0f;
-          rn.field_b[1] = 0.0f;
-          rn.field_b[3] = 0.0f;
+          PlayerNameLengthWarningState.field_b[2] = var6;
+          PlayerNameLengthWarningState.field_b[0] = 0.0f;
+          PlayerNameLengthWarningState.field_b[1] = 0.0f;
+          PlayerNameLengthWarningState.field_b[3] = 0.0f;
         } else {
-          rn.field_b[1] = 0.0f;
-          rn.field_b[2] = 0.0f;
-          rn.field_b[3] = 0.0f;
-          rn.field_b[0] = var6;
+          PlayerNameLengthWarningState.field_b[1] = 0.0f;
+          PlayerNameLengthWarningState.field_b[2] = 0.0f;
+          PlayerNameLengthWarningState.field_b[3] = 0.0f;
+          PlayerNameLengthWarningState.field_b[0] = var6;
         }
-        jaggl.OpenGL.glTexGenfv(8192, 9474, rn.field_b, 0);
-        rn.field_b[1] = var6;
-        rn.field_b[0] = 0.0f;
-        rn.field_b[2] = 0.0f;
-        rn.field_b[3] = (float)this.field_a.field_hb * var4 % 1.0f;
-        jaggl.OpenGL.glTexGenfv(8193, 9474, rn.field_b, 0);
+        jaggl.OpenGL.glTexGenfv(8192, 9474, PlayerNameLengthWarningState.field_b, 0);
+        PlayerNameLengthWarningState.field_b[1] = var6;
+        PlayerNameLengthWarningState.field_b[0] = 0.0f;
+        PlayerNameLengthWarningState.field_b[2] = 0.0f;
+        PlayerNameLengthWarningState.field_b[3] = (float)this.field_a.field_hb * var4 % 1.0f;
+        jaggl.OpenGL.glTexGenfv(8193, 9474, PlayerNameLengthWarningState.field_b, 0);
         if (param0 != -65) {
           field_d = (Vector2) null;
         }
@@ -122,11 +122,11 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
           int var8 = (int)(var5 * (float)this.field_a.field_hb * 16.0f);
           this.field_a.bindTextureOnActiveStage(this.field_g.field_c[var8 % 16], param0 ^ -66);
         } else {
-          rn.field_b[2] = 0.0f;
-          rn.field_b[0] = 0.0f;
-          rn.field_b[1] = 0.0f;
-          rn.field_b[3] = (float)this.field_a.field_hb * var5 % 1.0f;
-          jaggl.OpenGL.glTexGenfv(8194, 9473, rn.field_b, 0);
+          PlayerNameLengthWarningState.field_b[2] = 0.0f;
+          PlayerNameLengthWarningState.field_b[0] = 0.0f;
+          PlayerNameLengthWarningState.field_b[1] = 0.0f;
+          PlayerNameLengthWarningState.field_b[3] = (float)this.field_a.field_hb * var5 % 1.0f;
+          jaggl.OpenGL.glTexGenfv(8194, 9473, PlayerNameLengthWarningState.field_b, 0);
         }
         this.field_a.selectOpenGlTextureUnit(false, 0);
     }
@@ -138,14 +138,14 @@ final class OpenGlScrollingTextureEffect extends OpenGlMaterialEffect {
             field_d = (Vector2) null;
           }
           int var3_int = 0;
-          int var4 = pt.field_a;
+          int var4 = AccountValidationOutcome.field_a;
           while (var3_int < OpenGlReflectionCubeMapEffect.field_g.length) {
-            int var5 = rn.field_a[var3_int];
+            int var5 = PlayerNameLengthWarningState.field_a[var3_int];
             if (0 <= var5) {
               int var6 = IntrusiveDeque.a(true, OpenGlReflectionCubeMapEffect.field_g[var3_int], true);
-              int var7 = -(var6 >> 1) + ri.field_a;
+              int var7 = -(var6 >> 1) + TooltipCenterXState.field_a;
               var4 = var4 + TextLayout.field_a;
-              if (VertexAttributeFormat.a((byte) -21, param1, param2, var6 + (ud.field_g << 1), FramePresentationException.field_h + (OpenGlTextureCombineMode.field_c << 1), -ud.field_g + var7, var4)) {
+              if (VertexAttributeFormat.a((byte) -21, param1, param2, var6 + (ProceduralTextureNode.field_g << 1), FramePresentationException.field_h + (OpenGlTextureCombineMode.field_c << 1), -ProceduralTextureNode.field_g + var7, var4)) {
                 int stackIn_9_0 = var5;
                 return stackIn_9_0;
               }

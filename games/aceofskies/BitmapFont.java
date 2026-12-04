@@ -46,31 +46,31 @@ abstract class BitmapFont extends DualLinkNode {
         try {
           if (tag.startsWith("col=")) {
             CharSequence var3 = (CharSequence) ((Object) tag.substring(4));
-            currentTextColor = OpenGlUnlitMaterialEffect.a(var3, 4, 16);
+            currentTextColor = OpenGlUnlitMaterialEffect.parseSignedIntInRadix(var3, 4, 16);
           } else if (tag.equals("/col")) {
             currentTextColor = defaultTextColor;
           } else if (tag.startsWith("trans=")) {
             CharSequence var4 = (CharSequence) ((Object) tag.substring(6));
-            currentAlpha256 = td.a(var4, (byte) 38);
+            currentAlpha256 = GuestPlayPromptState.parseDecimalInteger(var4, (byte) 38);
           } else if (tag.equals("/trans")) {
             currentAlpha256 = defaultAlpha256;
           } else if (tag.startsWith("str=")) {
             CharSequence var5 = (CharSequence) ((Object) tag.substring(4));
-            strikethroughColor = OpenGlUnlitMaterialEffect.a(var5, 4, 16);
+            strikethroughColor = OpenGlUnlitMaterialEffect.parseSignedIntInRadix(var5, 4, 16);
           } else if (tag.equals("str")) {
             strikethroughColor = 8388608;
           } else if (tag.equals("/str")) {
             strikethroughColor = -1;
           } else if (tag.startsWith("u=")) {
             CharSequence var6 = (CharSequence) ((Object) tag.substring(2));
-            underlineColor = OpenGlUnlitMaterialEffect.a(var6, 4, 16);
+            underlineColor = OpenGlUnlitMaterialEffect.parseSignedIntInRadix(var6, 4, 16);
           } else if (tag.equals("u")) {
             underlineColor = 0;
           } else if (tag.equals("/u")) {
             underlineColor = -1;
           } else if (tag.startsWith("shad=")) {
             CharSequence var7 = (CharSequence) ((Object) tag.substring(5));
-            currentShadowColor = OpenGlUnlitMaterialEffect.a(var7, 4, 16);
+            currentShadowColor = OpenGlUnlitMaterialEffect.parseSignedIntInRadix(var7, 4, 16);
           } else if (tag.equals("shad")) {
             currentShadowColor = 0;
           } else if (tag.equals("/shad")) {
@@ -331,7 +331,7 @@ abstract class BitmapFont extends DualLinkNode {
               } else if (var15.startsWith("img=")) {
                 try {
                   CharSequence var18 = (CharSequence) ((Object) var15.substring(4));
-                  int var16_int = td.a(var18, (byte) 38);
+                  int var16_int = GuestPlayPromptState.parseDecimalInteger(var18, (byte) 38);
                   var4 = var4 + this.inlineImages[var16_int].fullWidth;
                   var10 = 0;
                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -493,7 +493,7 @@ abstract class BitmapFont extends DualLinkNode {
                 if (var8.startsWith("img=")) {
                   try {
                     CharSequence var10 = (CharSequence) ((Object) var8.substring(4));
-                    int var9_int = td.a(var10, (byte) 38);
+                    int var9_int = GuestPlayPromptState.parseDecimalInteger(var10, (byte) 38);
                     var4 = var4 + this.inlineImages[var9_int].fullWidth;
                     var3 = 0;
                   } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -566,7 +566,7 @@ abstract class BitmapFont extends DualLinkNode {
                 } else {
                   try {
                     CharSequence var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                    var10 = td.a(var13, (byte) 38);
+                    var10 = GuestPlayPromptState.parseDecimalInteger(var13, (byte) 38);
                     IndexedSpriteState var11_ref_df = this.inlineImages[var10];
                     if (this.inlineImageBaselineOffsets == null) {
                       stackIn_27_0 = var11_ref_df.fullHeight;

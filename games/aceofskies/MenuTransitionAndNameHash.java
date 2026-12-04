@@ -46,7 +46,7 @@ final class MenuTransitionAndNameHash {
               if (param2 != -18) {
                 field_b = -1;
               }
-              String[] var4 = ee.a((byte) 10, ';', var3);
+              String[] var4 = LegacyOpenGlCubeTextureProvider.splitStringOnCharacter((byte) 10, ';', var3);
               for (int var5 = 0; var5 < var4.length; var5++) {
                 int var6 = var4[var5].indexOf('=');
                 if (var6 >= 0 &&
@@ -86,7 +86,7 @@ final class MenuTransitionAndNameHash {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearMenuTransitionReference(int param0) {
         field_a = null;
         if (param0 != 2334) {
           CharSequence var2 = (CharSequence) null;

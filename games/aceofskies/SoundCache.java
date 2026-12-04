@@ -103,15 +103,15 @@ final class SoundCache {
     final static String mapNativeLibraryFilename(String param0, byte param1) {
         String stackIn_17_2 = null;
         try {
-          if (rr.field_b.startsWith("win")) {
+          if (AppletSessionCookieAndExit.field_b.startsWith("win")) {
             String stackIn_2_0 = param0 + ".dll";
             return stackIn_2_0;
           }
-          if (rr.field_b.startsWith("linux")) {
+          if (AppletSessionCookieAndExit.field_b.startsWith("linux")) {
             String stackIn_5_0 = "lib" + param0 + ".so";
             return stackIn_5_0;
           }
-          if (rr.field_b.startsWith("mac")) {
+          if (AppletSessionCookieAndExit.field_b.startsWith("mac")) {
             String stackIn_8_0 = "lib" + param0 + ".dylib";
             return stackIn_8_0;
           }

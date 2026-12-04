@@ -32,10 +32,10 @@ final class LoginIdentifierKind {
         try {
           CipherPacketBuffer var15 = IntKeyLookup.incomingPacket;
           int var2 = var15.readUnsignedByte(param0 - 90);
-          ht var3_ref = (ht) (IntrusiveDequeCursor.field_b.first(268435455));
+          FullscreenUnavailableAndAccountState var3_ref = (FullscreenUnavailableAndAccountState) (IntrusiveDequeCursor.field_b.first(268435455));
           while (var3_ref != null) {
             if (~var2 != ~var3_ref.field_l) {
-              var3_ref = (ht) (IntrusiveDequeCursor.field_b.next((byte) 103));
+              var3_ref = (FullscreenUnavailableAndAccountState) (IntrusiveDequeCursor.field_b.next((byte) 103));
               continue;
             }
             break;
@@ -45,23 +45,23 @@ final class LoginIdentifierKind {
             LoginIdentifierKind.loadMusicPatch(-24, (ResourceArchive) null, -121);
           }
           if (var3_ref == null) {
-            te.b(true);
+            ClientTimingAndSocketCleanupState.closeGameSocket(true);
             return;
           }
           int var4 = var15.readUnsignedByte(param0 + 117);
           if (var4 != 0) {
             int var5 = var3_ref.field_f;
-            SoftCacheReference.field_t[0] = fj.playerDisplayName;
+            SoftCacheReference.field_t[0] = PasswordEmailWarningState.playerDisplayName;
             for (int var6_int = 1; var6_int < var4; var6_int++) {
               SoftCacheReference.field_t[var6_int] = var15.readNullTerminatedText(-17883);
             }
-            ud.a(var4, var5, 2);
+            ProceduralTextureNode.ensureRankingWorkspace(var4, var5, 2);
             for (int var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               LegacyOpenGlTexture1D.a(965924047, var15);
               if (var6_intLifetime1 != 0) {
-                FlightBody.a(BoundedRandomAccessFile.field_c, var6_intLifetime1, 54, OpenGlAffineTransform.field_o, ld.field_a, HighscoreNameEntry.field_b);
+                FlightBody.a(BoundedRandomAccessFile.field_c, var6_intLifetime1, 54, OpenGlAffineTransform.field_o, AccountResultAndClientResetState.field_a, HighscoreNameEntry.field_b);
               } else {
-                FlightBody.a(BoundedRandomAccessFile.field_c, var6_intLifetime1, 56, OpenGlAffineTransform.field_o, ld.field_a, HighscoreNameEntry.field_b);
+                FlightBody.a(BoundedRandomAccessFile.field_c, var6_intLifetime1, 56, OpenGlAffineTransform.field_o, AccountResultAndClientResetState.field_a, HighscoreNameEntry.field_b);
               }
             }
             Bullet.a(var5, true);
@@ -71,14 +71,14 @@ final class LoginIdentifierKind {
             int var9 = 0;
             int var10 = 0;
             while (var9 < var8) {
-              int var11 = uf.field_d[var9];
+              int var11 = WidgetMenuEntryAndDisplayState.field_d[var9];
               var6[0][var10] = SoftCacheReference.field_t[var11];
               var19[0][var10 * 4] = DualLinkDequeIterator.field_c[var11];
               var19[0][1 + var10 * 4] = DraggableWidgetContainer.field_C[var11];
               var19[0][var10 * 4 + 2] = TurbulenceNoiseVolume.field_p[var11];
-              var19[0][3 + 4 * var10] = dd.field_c[var11];
+              var19[0][3 + 4 * var10] = AgeAndCancelLabels.field_c[var11];
               if (OpenGlVolumeTextureData.isCurrentPlayerName(SoftCacheReference.field_t[var11], (byte) -6) &&
-                TurbulenceNoiseVolume.field_p[var11] + (DraggableWidgetContainer.field_C[var11] + dd.field_c[var11]) == 0) {
+                TurbulenceNoiseVolume.field_p[var11] + (DraggableWidgetContainer.field_C[var11] + AgeAndCancelLabels.field_c[var11]) == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -89,14 +89,14 @@ final class LoginIdentifierKind {
             int var14 = 0;
             int var10Lifetime1 = var14;
             while (var8 > var9Lifetime1) {
-              int var11Lifetime1 = uf.field_d[var9Lifetime1 + var5];
+              int var11Lifetime1 = WidgetMenuEntryAndDisplayState.field_d[var9Lifetime1 + var5];
               var6[1][var14] = SoftCacheReference.field_t[var11Lifetime1];
               var19[1][var14 * 4] = DualLinkDequeIterator.field_c[var11Lifetime1];
               var19[1][var14 * 4 + 1] = DraggableWidgetContainer.field_C[var11Lifetime1];
               var19[1][2 + var14 * 4] = TurbulenceNoiseVolume.field_p[var11Lifetime1];
-              var19[1][3 + var14 * 4] = dd.field_c[var11Lifetime1];
+              var19[1][3 + var14 * 4] = AgeAndCancelLabels.field_c[var11Lifetime1];
               if (OpenGlVolumeTextureData.isCurrentPlayerName(SoftCacheReference.field_t[var11Lifetime1], (byte) -6) &&
-                DraggableWidgetContainer.field_C[var11Lifetime1] + TurbulenceNoiseVolume.field_p[var11Lifetime1] + dd.field_c[var11Lifetime1] == 0) {
+                DraggableWidgetContainer.field_C[var11Lifetime1] + TurbulenceNoiseVolume.field_p[var11Lifetime1] + AgeAndCancelLabels.field_c[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
               }
@@ -165,7 +165,7 @@ final class LoginIdentifierKind {
 
     final void rememberLoginMethod(java.applet.Applet param0, byte param1) {
         try {
-          CrossfadingMidiPcmStream.a("jagex-last-login-method", this.field_b, 31536000L, param0, 0);
+          CrossfadingMidiPcmStream.writeBrowserCookie("jagex-last-login-method", this.field_b, 31536000L, param0, 0);
           int var3_int = 79 / ((param1 - 77) / 44);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "gu.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

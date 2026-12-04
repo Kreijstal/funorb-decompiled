@@ -117,18 +117,18 @@ abstract class TextLayout {
           if (param3 != 26326) {
             return;
           }
-          ht.field_k = uk.field_j;
+          FullscreenUnavailableAndAccountState.field_k = LogoIntroAndResourceState.field_j;
           if (param1 == 255) {
             int stackIn_11_0 = 111;
             boolean stackIn_12_1 = !(OpenGlWaterReflectionEffect.field_h >= 13);
-            ld.field_c = OpenGlRendererShaderProgram.createAccountSuccessResultWithIntGuard(stackIn_11_0, stackIn_12_1);
+            AccountResultAndClientResetState.field_c = OpenGlRendererShaderProgram.createAccountSuccessResultWithIntGuard(stackIn_11_0, stackIn_12_1);
           } else {
             if (param1 >= 100 &&
               param1 <= 105) {
-              ld.field_c = FullscreenStatusDialog.createAccountSuggestionsResult((byte) -63, args);
+              AccountResultAndClientResetState.field_c = FullscreenStatusDialog.createAccountSuggestionsResult((byte) -63, args);
               return;
             }
-            ld.field_c = AccountRequestState.createAccountErrorResult(param1, 32, param2);
+            AccountResultAndClientResetState.field_c = AccountRequestState.createAccountErrorResult(param1, 32, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

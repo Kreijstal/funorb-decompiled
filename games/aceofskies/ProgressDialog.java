@@ -44,7 +44,7 @@ final class ProgressDialog extends ResizableModalDialog {
         try {
           this.field_M = param1;
           if (this.field_M != null) {
-            int var3_int = b.field_c.measureWrappedHeight(this.field_M, 260, b.field_c.maxAscent);
+            int var3_int = AccountDialogInputState.field_c.measureWrappedHeight(this.field_M, 260, AccountDialogInputState.field_c.maxAscent);
             this.setCenteredSize(300, (byte) 29, var3_int + 150);
           }
           this.field_L = new StripedProgressWidget(13, 50, 274, 30, 15, 2113632, 4210752);
@@ -112,7 +112,7 @@ final class ProgressDialog extends ResizableModalDialog {
         }
     }
 
-    public static void j(int param0) {
+    public static void clearProgressDialogMessages(int param0) {
         field_J = null;
         if (param0 != 11617) {
           TextLineMetrics var2 = (TextLineMetrics) null;
@@ -122,10 +122,10 @@ final class ProgressDialog extends ResizableModalDialog {
 
     final void drawDialogBackground(boolean param0, int param1, int param2) {
         super.drawDialogBackground(param0, param1, param2);
-        b.field_c.drawCenteredText(this.field_K, (this.field_q >> 1) + param1, 103 + param2, 16777215, -1);
+        AccountDialogInputState.field_c.drawCenteredText(this.field_K, (this.field_q >> 1) + param1, 103 + param2, 16777215, -1);
         if (null != this.field_M) {
           SoftwareRasterizer.drawHorizontalLine(20 + param1, 120 + param2 - 7, 260, 8421504);
-          b.field_c.drawParagraph(this.field_M, 20 + param1, 128 + param2, 260, 100, 16777215, -1, 1, 0, b.field_c.maxAscent);
+          AccountDialogInputState.field_c.drawParagraph(this.field_M, 20 + param1, 128 + param2, 260, 100, 16777215, -1, 1, 0, AccountDialogInputState.field_c.maxAscent);
         }
     }
 

@@ -4,13 +4,13 @@
 final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
     private float[] field_k;
     private int field_j;
-    private qe field_h;
+    private LegacyOpenGlWaterTextureBank field_h;
     static int lastKeyCode;
     private float field_d;
     static int[] menuTop;
     static String field_g;
     private OpenGlDisplayListBlock field_l;
-    private uf field_i;
+    private WidgetMenuEntryAndDisplayState field_i;
 
     public static void resetStaticState(int param0) {
         if (param0 != 66) {
@@ -41,7 +41,7 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
     final void bindEffectTexture(int param0, int param1, FixedFunctionOpenGlTexture param2) {
         try {
           this.field_a.bindTextureOnActiveStage(param2, 1);
-          this.field_a.a(param0, (byte) -39);
+          this.field_a.setOpenGlTextureCombineMode(param0, (byte) -39);
           if (param1 != -1486691000) {
             menuTop = (int[]) null;
           }
@@ -69,10 +69,10 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
               if (0 != (64 & param1)) {
                 jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 66, 1.0f, 1.0f, 1.0f, 1.0f);
               } else {
-                st.field_a[1] = this.field_a.field_Fb * this.field_a.field_wb;
-                st.field_a[2] = this.field_a.field_w * this.field_a.field_Fb;
-                st.field_a[0] = this.field_a.field_ic * this.field_a.field_Fb;
-                jaggl.OpenGL.glProgramLocalParameter4fvARB(34336, 66, st.field_a, 0);
+                BlendFactorAndModelDecodeSupport.field_a[1] = this.field_a.field_Fb * this.field_a.field_wb;
+                BlendFactorAndModelDecodeSupport.field_a[2] = this.field_a.field_w * this.field_a.field_Fb;
+                BlendFactorAndModelDecodeSupport.field_a[0] = this.field_a.field_ic * this.field_a.field_Fb;
+                jaggl.OpenGL.glProgramLocalParameter4fvARB(34336, 66, BlendFactorAndModelDecodeSupport.field_a, 0);
               }
               int var4Lifetime4 = param1 & 3;
               if (2 == var4Lifetime4) {
@@ -100,20 +100,20 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
                 }
                 return;
               }
-              st.field_a[1] = this.field_a.field_Fb * this.field_a.field_wb;
-              st.field_a[2] = this.field_a.field_w * this.field_a.field_Fb;
-              st.field_a[0] = this.field_a.field_ic * this.field_a.field_Fb;
-              jaggl.OpenGL.glProgramLocalParameter4fvARB(34336, 66, st.field_a, 0);
+              BlendFactorAndModelDecodeSupport.field_a[1] = this.field_a.field_Fb * this.field_a.field_wb;
+              BlendFactorAndModelDecodeSupport.field_a[2] = this.field_a.field_w * this.field_a.field_Fb;
+              BlendFactorAndModelDecodeSupport.field_a[0] = this.field_a.field_ic * this.field_a.field_Fb;
+              jaggl.OpenGL.glProgramLocalParameter4fvARB(34336, 66, BlendFactorAndModelDecodeSupport.field_a, 0);
             } else {
               this.field_j = 19;
               this.field_a.selectOpenGlTextureUnit(false, 0);
               if (0 != (64 & param1)) {
                 jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 66, 1.0f, 1.0f, 1.0f, 1.0f);
               } else {
-                st.field_a[1] = this.field_a.field_Fb * this.field_a.field_wb;
-                st.field_a[2] = this.field_a.field_w * this.field_a.field_Fb;
-                st.field_a[0] = this.field_a.field_ic * this.field_a.field_Fb;
-                jaggl.OpenGL.glProgramLocalParameter4fvARB(34336, 66, st.field_a, 0);
+                BlendFactorAndModelDecodeSupport.field_a[1] = this.field_a.field_Fb * this.field_a.field_wb;
+                BlendFactorAndModelDecodeSupport.field_a[2] = this.field_a.field_w * this.field_a.field_Fb;
+                BlendFactorAndModelDecodeSupport.field_a[0] = this.field_a.field_ic * this.field_a.field_Fb;
+                jaggl.OpenGL.glProgramLocalParameter4fvARB(34336, 66, BlendFactorAndModelDecodeSupport.field_a, 0);
               }
             }
             int var4Lifetime3 = param1 & 3;
@@ -142,10 +142,10 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
         if (0 != (64 & param1)) {
           jaggl.OpenGL.glProgramLocalParameter4fARB(34336, 66, 1.0f, 1.0f, 1.0f, 1.0f);
         } else {
-          st.field_a[1] = this.field_a.field_Fb * this.field_a.field_wb;
-          st.field_a[2] = this.field_a.field_w * this.field_a.field_Fb;
-          st.field_a[0] = this.field_a.field_ic * this.field_a.field_Fb;
-          jaggl.OpenGL.glProgramLocalParameter4fvARB(34336, 66, st.field_a, 0);
+          BlendFactorAndModelDecodeSupport.field_a[1] = this.field_a.field_Fb * this.field_a.field_wb;
+          BlendFactorAndModelDecodeSupport.field_a[2] = this.field_a.field_w * this.field_a.field_Fb;
+          BlendFactorAndModelDecodeSupport.field_a[0] = this.field_a.field_ic * this.field_a.field_Fb;
+          jaggl.OpenGL.glProgramLocalParameter4fvARB(34336, 66, BlendFactorAndModelDecodeSupport.field_a, 0);
         }
         int var4Lifetime1 = param1 & 3;
         if (2 == var4Lifetime1) {
@@ -157,7 +157,7 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
         }
     }
 
-    OpenGlAnimatedTextureProgramEffect(OpenGlRenderer param0, qe param1) {
+    OpenGlAnimatedTextureProgramEffect(OpenGlRenderer param0, LegacyOpenGlWaterTextureBank param1) {
         super(param0);
         String stackIn_17_2 = null;
         String stackIn_20_2 = null;
@@ -266,7 +266,7 @@ final class OpenGlAnimatedTextureProgramEffect extends OpenGlMaterialEffect {
         jaggl.OpenGL.glMatrixMode(5890);
         jaggl.OpenGL.glLoadIdentity();
         jaggl.OpenGL.glMatrixMode(5888);
-        this.field_a.a(0, (byte) -39);
+        this.field_a.setOpenGlTextureCombineMode(0, (byte) -39);
         this.field_a.setOpenGlAlphaCombineArgument(770, 5890, 0, (byte) 88);
         this.field_a.selectOpenGlTextureUnit(false, 0);
         jaggl.OpenGL.glBindProgramARB(34336, 0);

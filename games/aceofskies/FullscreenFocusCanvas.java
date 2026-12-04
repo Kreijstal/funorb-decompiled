@@ -8,9 +8,9 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     final static void a(java.awt.Canvas param0, int param1) {
         try {
           if (param1 == ~SoundCache.field_d) {
-            st.clearStaticReferences((byte) 87);
+            BlendFactorAndModelDecodeSupport.clearStaticReferences((byte) 87);
           }
-          hr.a(NetworkGameClient.loadingPercent, 0, EmailValidationError.field_a, AccountRequestState.loadingMessage);
+          HardwareCubeTextureProvider.showClientLoadingProgress(NetworkGameClient.loadingPercent, 0, EmailValidationError.field_a, AccountRequestState.loadingMessage);
           ArchiveIndex.drawRasterToCanvas(0, false, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "hj.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

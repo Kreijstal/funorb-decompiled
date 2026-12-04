@@ -17,7 +17,7 @@ public class OpenGL {
 
     public final native static void glPixelStorei(int param0, int param1);
 
-    public final synchronized boolean a() {
+    public final synchronized boolean detachFromThread() {
         if (this.a != Thread.currentThread()) {
           return false;
         }
@@ -99,7 +99,7 @@ public class OpenGL {
 
     public final native static void glTexCoord2f(float param0, float param1);
 
-    public final boolean a(String param0) {
+    public final boolean isExtensionAvailable(String param0) {
         if (null != this.c) {
           return this.c.containsKey(param0);
         }
@@ -359,7 +359,7 @@ public class OpenGL {
 
     public final native static String glGetString(int param0);
 
-    public final synchronized boolean b() {
+    public final synchronized boolean attachToThread() {
         Thread var1 = Thread.currentThread();
         if (this.attachPeer()) {
           jaggl.OpenGL var3 = (jaggl.OpenGL) (b.put(var1, this));

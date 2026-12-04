@@ -8,7 +8,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     static AircraftDefinition field_y;
     static QuickChatParameterType field_v;
     static String field_w;
-    static id field_x;
+    static EmailAvailabilityRequest field_x;
 
     public static void clearStaticReferences(byte param0) {
         field_v = null;
@@ -21,7 +21,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     }
 
     final void setCenteredSize(int param0, byte param1, int param2) {
-        this.setBounds(param2, fj.field_c - param0 >> 1, TitleFontSpriteDataState.field_d - param2 >> 1, param0, (byte) 124);
+        this.setBounds(param2, PasswordEmailWarningState.field_c - param0 >> 1, TitleFontSpriteDataState.field_d - param2 >> 1, param0, (byte) 124);
         if (param1 != 29) {
           this.drawDialogBackground(true, 82, -19);
         }
@@ -55,24 +55,24 @@ abstract class ModalDialog extends DequeWidgetContainer {
           super.drawWidget((byte) 94, param1, param2, param3);
           return;
         }
-        if (null == na.field_b ||
-          !(na.field_b.width >= this.field_q) ||
-          !(na.field_b.height >= this.field_n)) {
-          na.field_b = new Sprite(this.field_q, this.field_n);
+        if (null == CloudSpriteAndClientFlagState.field_b ||
+          !(CloudSpriteAndClientFlagState.field_b.width >= this.field_q) ||
+          !(CloudSpriteAndClientFlagState.field_b.height >= this.field_n)) {
+          CloudSpriteAndClientFlagState.field_b = new Sprite(this.field_q, this.field_n);
         }
-        ProxySocketConnector.bindSpriteAsRasterTarget(na.field_b, -14492);
+        ProxySocketConnector.bindSpriteAsRasterTarget(CloudSpriteAndClientFlagState.field_b, -14492);
         SoftwareRasterizer.clearFramebuffer();
         this.drawDialogBackground(false, 0, 0);
         super.drawWidget((byte) 87, param1, -this.field_h - param2, -this.field_p - param3);
-        sl.c(2765);
-        na.field_b.drawWithOpacity(param3 + this.field_p, param2 + this.field_h, this.field_t);
+        FramedTextFieldPainter.c(2765);
+        CloudSpriteAndClientFlagState.field_b.drawWithOpacity(param3 + this.field_p, param2 + this.field_h, this.field_t);
         if (param0 <= 64) {
           this.drawDialogBackground(true, -76, 79);
         }
     }
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(fj.field_c - param1 >> 1, TitleFontSpriteDataState.field_d - param2 >> 1, param1, param2, (WidgetRenderer) null);
+        super(PasswordEmailWarningState.field_c - param1 >> 1, TitleFontSpriteDataState.field_d - param2 >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_t = 0;
           this.field_u = param0;
@@ -82,11 +82,11 @@ abstract class ModalDialog extends DequeWidgetContainer {
         }
     }
 
-    final static long g(int param0) {
+    final static long getElapsedClientMillis(int param0) {
         if (param0 != -1) {
           ModalDialog.clearStaticReferences((byte) -17);
         }
-        return -ff.field_b + kh.correctedCurrentTimeMillis(param0 - 91);
+        return -BalancedNoticeTextWrapper.field_b + MonotonicClientClock.correctedCurrentTimeMillis(param0 - 91);
     }
 
     boolean advanceDialogAnimation(int param0) {

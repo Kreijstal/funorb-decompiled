@@ -7,7 +7,7 @@ final class OpenGlUnlitMaterialEffect extends OpenGlMaterialEffect {
     static String field_e;
     static float[] field_d;
 
-    final static int a(CharSequence param0, int param1, int param2) {
+    final static int parseSignedIntInRadix(CharSequence param0, int param1, int param2) {
         String stackIn_7_2 = null;
         try {
           if (param1 != 4) {
@@ -35,7 +35,7 @@ final class OpenGlUnlitMaterialEffect extends OpenGlMaterialEffect {
         }
     }
 
-    final static int a(int param0, int param1, byte param2) {
+    final static int nextRandomIntInRange(int param0, int param1, byte param2) {
         int var3 = 83 % ((param2 - 18) / 54);
         return GameKeyHandler.a(-1, OpenGlFoamWaterReflectionEffect.gameRandom, -param0 + param1) + param0;
     }
@@ -51,7 +51,7 @@ final class OpenGlUnlitMaterialEffect extends OpenGlMaterialEffect {
         }
         try {
           this.field_a.bindTextureOnActiveStage(param2, 1);
-          this.field_a.a(param0, (byte) -39);
+          this.field_a.setOpenGlTextureCombineMode(param0, (byte) -39);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "np.J(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -63,7 +63,7 @@ final class OpenGlUnlitMaterialEffect extends OpenGlMaterialEffect {
         }
     }
 
-    final static int a(TextureCoordinateGenerationMode param0, boolean param1) {
+    final static int getOpenGlTextureCombineSource(TextureCoordinateGenerationMode param0, boolean param1) {
         String stackIn_15_2 = null;
         try {
           if (param0 == OpenGlAnimatedDepthTextureEffect.field_g) {
@@ -99,10 +99,10 @@ final class OpenGlUnlitMaterialEffect extends OpenGlMaterialEffect {
     final void disableEffect(byte param0) {
         if (param0 <= 5) {
           field_e = (String) null;
-          this.field_a.a((byte) -126, false);
+          this.field_a.setOpenGlLightingSuppressed((byte) -126, false);
           return;
         }
-        this.field_a.a((byte) -126, false);
+        this.field_a.setOpenGlLightingSuppressed((byte) -126, false);
     }
 
     final void refreshEffectState(int param0, boolean param1) {
@@ -111,12 +111,12 @@ final class OpenGlUnlitMaterialEffect extends OpenGlMaterialEffect {
         }
     }
 
-    public static void c(int param0) {
+    public static void clearUnlitMaterialSharedReferences(int param0) {
         field_d = null;
         field_e = null;
         if (param0 != 9216) {
           CharSequence var2 = (CharSequence) null;
-          OpenGlUnlitMaterialEffect.a((CharSequence) null, 73, 16);
+          OpenGlUnlitMaterialEffect.parseSignedIntInRadix((CharSequence) null, 73, 16);
         }
     }
 
@@ -127,10 +127,10 @@ final class OpenGlUnlitMaterialEffect extends OpenGlMaterialEffect {
     final void enableEffect(boolean param0, boolean param1) {
         if (param0) {
           field_d = (float[]) null;
-          this.field_a.a((byte) -126, true);
+          this.field_a.setOpenGlLightingSuppressed((byte) -126, true);
           return;
         }
-        this.field_a.a((byte) -126, true);
+        this.field_a.setOpenGlLightingSuppressed((byte) -126, true);
     }
 
     static {

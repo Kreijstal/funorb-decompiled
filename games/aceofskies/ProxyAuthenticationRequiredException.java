@@ -8,25 +8,25 @@ final class ProxyAuthenticationRequiredException extends IOException {
         super(param0);
     }
 
-    final static void a(boolean param0, byte param1) {
-        ul.a(param0, true, param1 - 7358);
+    final static void drawLoginOverlayBackdrop(boolean param0, byte param1) {
+        MaskedPasswordFieldPainter.drawAccountOverlayBackdrop(param0, true, param1 - 7358);
         if (param1 != -37) {
-          ProxyAuthenticationRequiredException.a(false, (byte) -113);
+          ProxyAuthenticationRequiredException.drawLoginOverlayBackdrop(false, (byte) -113);
         }
     }
 
-    final static String a(CharSequence param0, boolean param1, byte param2) {
+    final static String validateNameLengthAndSeparators(CharSequence param0, boolean param1, byte param2) {
         String stackIn_39_2 = null;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param0 == null) {
-            String stackIn_4_0 = rn.field_c;
+            String stackIn_4_0 = PlayerNameLengthWarningState.field_c;
             return stackIn_4_0;
           }
           int var3_int = param0.length();
           if (var3_int >= 1 &&
             var3_int <= 12) {
-            String var4 = vu.normalizePlayerName(param2 + 104, param0);
+            String var4 = RendererContextState.normalizePlayerName(param2 + 104, param0);
             if (var4 != null &&
               var4.length() >= 1) {
               if (!GraphicsMemoryHeap.a((byte) 117, var4.charAt(0)) &&
@@ -47,7 +47,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
                 }
                 if (param2 != 21) {
                   CharSequence var9 = (CharSequence) null;
-                  ProxyAuthenticationRequiredException.a((CharSequence) null, true, (byte) -120);
+                  ProxyAuthenticationRequiredException.validateNameLengthAndSeparators((CharSequence) null, true, (byte) -120);
                 }
                 if (var5 <= 0) {
                   return null;
@@ -58,10 +58,10 @@ final class ProxyAuthenticationRequiredException extends IOException {
               String stackIn_19_0 = TextureComponentLayout.field_a;
               return stackIn_19_0;
             }
-            String stackIn_14_0 = rn.field_c;
+            String stackIn_14_0 = PlayerNameLengthWarningState.field_c;
             return stackIn_14_0;
           }
-          String stackIn_9_0 = rn.field_c;
+          String stackIn_9_0 = PlayerNameLengthWarningState.field_c;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

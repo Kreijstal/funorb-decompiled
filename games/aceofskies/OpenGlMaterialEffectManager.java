@@ -7,7 +7,7 @@ final class OpenGlMaterialEffectManager {
     private int field_a;
     private int field_f;
     static Random field_h;
-    private qe field_e;
+    private LegacyOpenGlWaterTextureBank field_e;
     static LoginPanel field_b;
     private OpenGlRenderer field_g;
     private OpenGlMaterialEffect[] field_d;
@@ -21,7 +21,7 @@ final class OpenGlMaterialEffectManager {
         field_b = null;
     }
 
-    final boolean a(byte param0, int param1) {
+    final boolean isIndexedEffectSupported(byte param0, int param1) {
         if (param0 != -118) {
           return false;
         }
@@ -57,7 +57,7 @@ final class OpenGlMaterialEffectManager {
     }
 
     final void selectMaterialEffect(int param0, boolean param1, int param2, int param3, boolean param4, int param5) {
-        param4 = param4 & this.field_g.c((byte) 16);
+        param4 = param4 & this.field_g.supportsOpenGlEffectSlotThree((byte) 16);
         if (param2 == 2147483647) {
           if (!param4) {
             if (param0 != 4 &&
@@ -289,7 +289,7 @@ final class OpenGlMaterialEffectManager {
             return false;
           }
           if (param1 != -1896) {
-            this.a((byte) 95, -4);
+            this.isIndexedEffectSupported((byte) 95, -4);
           }
           this.field_d[this.field_i & 2147483647].bindEffectTexture(param0, -1486691000, param2);
           return true;
@@ -314,7 +314,7 @@ final class OpenGlMaterialEffectManager {
         this.field_i = 0;
         try {
           this.field_g = param0;
-          this.field_e = new qe(param0);
+          this.field_e = new LegacyOpenGlWaterTextureBank(param0);
           this.field_d = new OpenGlMaterialEffect[10];
           this.field_d[1] = (OpenGlMaterialEffect) ((Object) new OpenGlNormalCubeMapEffect(param0));
           this.field_d[2] = (OpenGlMaterialEffect) ((Object) new OpenGlAnimatedTextureProgramEffect(param0, this.field_e));

@@ -89,7 +89,7 @@ class TurbulenceNoiseVolume extends FixedPointNoiseVolumeGenerator {
     void writeTurbulenceSample(int param0, int param1, byte param2) {
         int fieldTemp$0 = this.field_o;
         this.field_o = this.field_o + 1;
-        this.field_l[fieldTemp$0] = (byte)((pg.bitwiseAnd(param0, (int) param2) >> 1) + 127);
+        this.field_l[fieldTemp$0] = (byte)((CanvasListenerRegistration.bitwiseAnd(param0, (int) param2) >> 1) + 127);
     }
 
     final void resetVolumeOutput(int param0) {

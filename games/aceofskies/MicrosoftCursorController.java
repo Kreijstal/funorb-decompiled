@@ -101,7 +101,7 @@ final class MicrosoftCursorController extends com.ms.dll.Callback {
         return 0;
     }
 
-    final void a(int param0, int param1, int param2) {
+    final void moveSystemCursor(int param0, int param1, int param2) {
         if (param0 != 0) {
           this.field_d = false;
           com.ms.win32.User32.SetCursorPos(param1, param2);

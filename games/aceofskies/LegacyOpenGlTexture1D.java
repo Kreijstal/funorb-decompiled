@@ -88,14 +88,14 @@ final class LegacyOpenGlTexture1D extends FixedFunctionOpenGlTexture {
 
     final static void a(int param0, PacketBuffer param1) {
         try {
-          ld.field_a = param1.readUnsignedShort((byte) 0) << 5;
+          AccountResultAndClientResetState.field_a = param1.readUnsignedShort((byte) 0) << 5;
           int var2_int = param1.readUnsignedByte(113);
           BoundedRandomAccessFile.field_c = 1835008 & var2_int << 18;
           if (param0 != 965924047) {
             PacketBuffer var3 = (PacketBuffer) null;
             LegacyOpenGlTexture1D.a(-45, (PacketBuffer) null);
           }
-          ld.field_a = ld.field_a + (var2_int >> 3);
+          AccountResultAndClientResetState.field_a = AccountResultAndClientResetState.field_a + (var2_int >> 3);
           BoundedRandomAccessFile.field_c = BoundedRandomAccessFile.field_c + (param1.readUnsignedShort((byte) 0) << 2);
           int var2_intLifetime1 = param1.readUnsignedByte(57);
           OpenGlAffineTransform.field_o = (63 & var2_intLifetime1) << 15;

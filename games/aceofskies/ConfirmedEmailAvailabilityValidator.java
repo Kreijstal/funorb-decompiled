@@ -78,14 +78,14 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     final String getValidationMessage(String param0, byte param1) {
         String stackIn_13_2 = null;
         try {
-          if (this.field_h.getValidationStatus(param0, 8192) == bt.field_a) {
+          if (this.field_h.getValidationStatus(param0, 8192) == InstructionsAndAccountPromptText.field_a) {
             String stackIn_2_0 = this.field_h.getValidationMessage(param0, (byte) 72);
             return stackIn_2_0;
           }
           if (param1 != 72) {
             this.field_i = true;
           }
-          if (this.getValidationStatus(param0, 8192) != bt.field_a) {
+          if (this.getValidationStatus(param0, 8192) != InstructionsAndAccountPromptText.field_a) {
             String stackIn_9_0 = BufferedRandomAccessFile.field_o;
             return stackIn_9_0;
           }
@@ -105,22 +105,22 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         }
     }
 
-    final pt getValidationStatus(String param0, int param1) {
-        pt stackIn_13_0 = null;
+    final AccountValidationOutcome getValidationStatus(String param0, int param1) {
+        AccountValidationOutcome stackIn_13_0 = null;
         String stackIn_17_2 = null;
         try {
-          if (this.field_h.getValidationStatus(param0, param1 ^ 0) == bt.field_a) {
-            pt stackIn_2_0 = bt.field_a;
+          if (this.field_h.getValidationStatus(param0, param1 ^ 0) == InstructionsAndAccountPromptText.field_a) {
+            AccountValidationOutcome stackIn_2_0 = InstructionsAndAccountPromptText.field_a;
             return stackIn_2_0;
           }
           if (!param0.equals(this.field_f)) {
-            id var3 = MouseInputHandler.a(-111, param0);
-            if (!var3.a(false)) {
-              pt stackIn_6_0 = LoginPanel.field_t;
+            EmailAvailabilityRequest var3 = MouseInputHandler.a(-111, param0);
+            if (!var3.isEmailAvailabilityCheckComplete(false)) {
+              AccountValidationOutcome stackIn_6_0 = LoginPanel.field_t;
               return stackIn_6_0;
             }
             this.field_f = param0;
-            this.field_i = var3.a(param1 - 10107);
+            this.field_i = var3.isEmailAvailable(param1 - 10107);
           }
           if (param1 != 8192) {
             String var4 = (String) null;
@@ -129,7 +129,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (this.field_i) {
             stackIn_13_0 = OpenGlVolumeTextureData.field_a;
           } else {
-            stackIn_13_0 = bt.field_a;
+            stackIn_13_0 = InstructionsAndAccountPromptText.field_a;
           }
           return stackIn_13_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

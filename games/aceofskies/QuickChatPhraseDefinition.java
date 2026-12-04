@@ -20,9 +20,9 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         field_p = null;
     }
 
-    final static boolean a(byte param0) {
+    final static boolean hasReachedGameplayState(byte param0) {
         if (param0 != 32) {
-          QuickChatPhraseDefinition.a((byte) 88);
+          QuickChatPhraseDefinition.hasReachedGameplayState((byte) 88);
         }
         boolean stackIn_6_0 = (SoundCache.field_d >= 10) && (13 <= SectorCacheStore.field_c);
         return stackIn_6_0;
@@ -40,15 +40,15 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
           PacketBuffer var18 = var17;
           var18.position = param0.length - 2;
           SingleChildWidgetContainer.field_t = var18.readUnsignedShort((byte) 0);
-          ji.field_b = new int[SingleChildWidgetContainer.field_t];
+          SpriteWidthAndTextureCoordinateState.field_b = new int[SingleChildWidgetContainer.field_t];
           FullscreenNoticeType.field_a = new int[SingleChildWidgetContainer.field_t];
           LegacyOpenGlCubeTexture.field_k = new boolean[SingleChildWidgetContainer.field_t];
           RidgedNoiseVolume.field_j = new int[SingleChildWidgetContainer.field_t];
           PerlinNoiseGenerator.field_p = new byte[SingleChildWidgetContainer.field_t][];
-          fk.field_a = new byte[SingleChildWidgetContainer.field_t][];
-          ee.field_e = new int[SingleChildWidgetContainer.field_t];
+          IndexedSpritePixelScratch.field_a = new byte[SingleChildWidgetContainer.field_t][];
+          LegacyOpenGlCubeTextureProvider.field_e = new int[SingleChildWidgetContainer.field_t];
           var18.position = -(SingleChildWidgetContainer.field_t * 8) + (-7 + param0.length);
-          pu.field_a = var18.readUnsignedShort((byte) 0);
+          SpriteDecodeWidthAndCanvasPaintState.field_a = var18.readUnsignedShort((byte) 0);
           JaggrabDownloader.field_i = var18.readUnsignedShort((byte) 0);
           int var3 = (var18.readUnsignedByte(param1 ^ 7055) & 255) + 1;
           for (int var4 = 0; SingleChildWidgetContainer.field_t > var4; var4++) {
@@ -62,28 +62,28 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             QuickChatPhraseDefinition.a((byte[]) null, -128);
           }
           for (int var4Lifetime2 = 0; SingleChildWidgetContainer.field_t > var4Lifetime2; var4Lifetime2++) {
-            ji.field_b[var4Lifetime2] = var18.readUnsignedShort((byte) 0);
+            SpriteWidthAndTextureCoordinateState.field_b[var4Lifetime2] = var18.readUnsignedShort((byte) 0);
           }
           for (int var4Lifetime3 = 0; var4Lifetime3 < SingleChildWidgetContainer.field_t; var4Lifetime3++) {
-            ee.field_e[var4Lifetime3] = var18.readUnsignedShort((byte) 0);
+            LegacyOpenGlCubeTextureProvider.field_e[var4Lifetime3] = var18.readUnsignedShort((byte) 0);
           }
           var18.position = param0.length - 7 - SingleChildWidgetContainer.field_t * 8 - (-3 + 3 * var3);
-          ud.field_e = new int[var3];
+          ProceduralTextureNode.field_e = new int[var3];
           for (int var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
-            ud.field_e[var4Lifetime4] = var18.readUnsignedMedium((byte) -107);
-            if (ud.field_e[var4Lifetime4] == 0) {
-              ud.field_e[var4Lifetime4] = 1;
+            ProceduralTextureNode.field_e[var4Lifetime4] = var18.readUnsignedMedium((byte) -107);
+            if (ProceduralTextureNode.field_e[var4Lifetime4] == 0) {
+              ProceduralTextureNode.field_e[var4Lifetime4] = 1;
             }
           }
           var18.position = 0;
           for (int var4Lifetime5 = 0; var4Lifetime5 < SingleChildWidgetContainer.field_t; var4Lifetime5++) {
-            int var5 = ji.field_b[var4Lifetime5];
-            int var6 = ee.field_e[var4Lifetime5];
+            int var5 = SpriteWidthAndTextureCoordinateState.field_b[var4Lifetime5];
+            int var6 = LegacyOpenGlCubeTextureProvider.field_e[var4Lifetime5];
             int var7 = var5 * var6;
             byte[] var21 = new byte[var7];
             byte[] var19 = var21;
             byte[] var8 = var19;
-            fk.field_a[var4Lifetime5] = var21;
+            IndexedSpritePixelScratch.field_a[var4Lifetime5] = var21;
             byte[] var22 = new byte[var7];
             byte[] var20 = var22;
             byte[] var9 = var20;
@@ -96,7 +96,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               }
               if ((2 & var11) != 0) {
                 for (var12 = 0; var7 > var12; var12++) {
-                  byte dupTemp$0 = var18.readByte(id.bitwiseXor(param1, 7148));
+                  byte dupTemp$0 = var18.readByte(EmailAvailabilityRequest.bitwiseXor(param1, 7148));
                   var9[var12] = dupTemp$0;
                   var13 = dupTemp$0;
                   boolean stackIn_48_0 = var10;
@@ -181,7 +181,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             this.field_t = (int[]) null;
           }
           if (param2 == 1) {
-            this.field_q = ee.a((byte) 10, '<', param0.readNullTerminatedText(-17883));
+            this.field_q = LegacyOpenGlCubeTextureProvider.splitStringOnCharacter((byte) 10, '<', param0.readNullTerminatedText(-17883));
           } else {
             if (param2 == 2) {
               var4_int = param0.readUnsignedByte(-61);

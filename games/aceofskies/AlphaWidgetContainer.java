@@ -33,30 +33,30 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
 
     final static boolean c(int param0, int param1, int param2) {
         if (param0 == 14834) {
-          if (!OpenGlDisplayListBlock.a(param2, 2, param1)) {
+          if (!OpenGlDisplayListBlock.hasVertexLayoutFlag2048(param2, 2, param1)) {
             return false;
           }
-          boolean stackIn_20_0 = qr.a(param1, param0 - 22084, param2);
+          boolean stackIn_20_0 = SimpleDisplayAndRendererFeatureState.a(param1, param0 - 22084, param2);
           boolean stackIn_21_1 = ((param1 & 36864) == 0) ? false : true;
-          if (stackIn_20_0 | stackIn_21_1 | OpenGlMaterialEffect.a(0, param1, param2)) {
+          if (stackIn_20_0 | stackIn_21_1 | OpenGlMaterialEffect.hasVertexFlag256(0, param1, param2)) {
             return true;
           }
           boolean stackIn_25_0 = (0 != (param1 & 8192));
-          boolean stackIn_27_0 = stackIn_25_0 | HighscoreNameEntry.a(param1, 544, param2) | BufferedRandomAccessFile.a(param2, false, param1);
+          boolean stackIn_27_0 = stackIn_25_0 | HighscoreNameEntry.a(param1, 544, param2) | BufferedRandomAccessFile.hasExtendedVertexFlagOrOverride(param2, false, param1);
           boolean stackIn_28_1 = ((55 & param2) != 0) ? false : true;
           return stackIn_27_0 & stackIn_28_1;
         }
         AlphaWidgetContainer.clearStaticReferences(13);
-        if (!OpenGlDisplayListBlock.a(param2, 2, param1)) {
+        if (!OpenGlDisplayListBlock.hasVertexLayoutFlag2048(param2, 2, param1)) {
           return false;
         }
-        boolean stackIn_5_0 = qr.a(param1, param0 - 22084, param2);
+        boolean stackIn_5_0 = SimpleDisplayAndRendererFeatureState.a(param1, param0 - 22084, param2);
         boolean stackIn_6_1 = ((param1 & 36864) == 0) ? false : true;
-        if (stackIn_5_0 | stackIn_6_1 | OpenGlMaterialEffect.a(0, param1, param2)) {
+        if (stackIn_5_0 | stackIn_6_1 | OpenGlMaterialEffect.hasVertexFlag256(0, param1, param2)) {
           return true;
         }
         boolean stackIn_10_0 = (0 != (param1 & 8192));
-        boolean stackIn_12_0 = stackIn_10_0 | HighscoreNameEntry.a(param1, 544, param2) | BufferedRandomAccessFile.a(param2, false, param1);
+        boolean stackIn_12_0 = stackIn_10_0 | HighscoreNameEntry.a(param1, 544, param2) | BufferedRandomAccessFile.hasExtendedVertexFlagOrOverride(param2, false, param1);
         boolean stackIn_13_1 = ((55 & param2) != 0) ? false : true;
         return stackIn_12_0 & stackIn_13_1;
     }
@@ -78,7 +78,7 @@ final class AlphaWidgetContainer extends SingleChildWidgetContainer {
         Sprite var6 = new Sprite(this.field_s.field_q, this.field_s.field_n);
         ProxySocketConnector.bindSpriteAsRasterTarget(var6, -14492);
         this.field_s.drawWidget((byte) 90, param1, 0, 0);
-        sl.c(2765);
+        FramedTextFieldPainter.c(2765);
         var6.drawWithOpacity(param3 + this.field_p, param2 + this.field_h, this.field_u);
         if (param0 >= 64) {
           return;

@@ -14,12 +14,12 @@ final class BufferElementType {
     static SpriteData[] achievementSpriteData;
     static int field_k;
 
-    final static boolean a(int param0, int param1, byte param2) {
+    final static boolean hasVertexLayoutFlag2048(int param0, int param1, byte param2) {
         int var3 = -114 % ((-75 - param2) / 38);
         return 0 != (param1 & 2048) ? true : false;
     }
 
-    public static void a(byte param0) {
+    public static void clearBufferElementTypeState(byte param0) {
         field_d = null;
         achievementSpriteData = null;
         field_f = null;
@@ -40,7 +40,7 @@ final class BufferElementType {
 
     final static void a(boolean param0, java.applet.Applet param1) {
         try {
-          rr.writeAppletSessionCookie("", (byte) -112, param1);
+          AppletSessionCookieAndExit.writeAppletSessionCookie("", (byte) -112, param1);
           if (!param0) {
             java.applet.Applet var3 = (java.applet.Applet) null;
             BufferElementType.a(true, (java.applet.Applet) null);
@@ -56,7 +56,7 @@ final class BufferElementType {
     }
 
     final static String a(int param0) {
-        if (AccountCreationResultPanel.field_fb == ht.field_k) {
+        if (AccountCreationResultPanel.field_fb == FullscreenUnavailableAndAccountState.field_k) {
           return BoundedRandomAccessFile.field_g;
         }
         if (OpenGlEffectTextureData.field_c == AccountCreationResultPanel.field_fb) {
@@ -64,15 +64,15 @@ final class BufferElementType {
         }
         if (param0 != 4) {
           field_h = (BufferElementType) null;
-          if (!ModalDialog.field_x.a(false)) {
+          if (!ModalDialog.field_x.isEmailAvailabilityCheckComplete(false)) {
             return OpenGlBuffer.field_j;
           }
-          return se.field_a;
+          return ContactUpdatesAndLoginState.field_a;
         }
-        if (!ModalDialog.field_x.a(false)) {
+        if (!ModalDialog.field_x.isEmailAvailabilityCheckComplete(false)) {
           return OpenGlBuffer.field_j;
         }
-        return se.field_a;
+        return ContactUpdatesAndLoginState.field_a;
     }
 
     public final String toString() {

@@ -107,20 +107,20 @@ final class NodeHashTableIterator implements Iterator {
           if (obfuscationGuard <= 22) {
             field_c = (String) null;
           }
-          na.cloudSpriteData = new SpriteData[1];
+          CloudSpriteAndClientFlagState.cloudSpriteData = new SpriteData[1];
           for (int var4_intLifetime2 = 0; var4_intLifetime2 < 1; var4_intLifetime2++) {
-            na.cloudSpriteData[var4_intLifetime2] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "cloud" + var4_intLifetime2);
+            CloudSpriteAndClientFlagState.cloudSpriteData[var4_intLifetime2] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "cloud" + var4_intLifetime2);
           }
           RendererManager.bulletSpriteData = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "bullet");
-          tq.smokeSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "smoke");
-          ud.explosionSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "explosion");
+          OpenGlVertexLayout.smokeSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "smoke");
+          ProceduralTextureNode.explosionSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "explosion");
           ScorchSpriteDataState.scorchSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "scorch");
           BoundedRandomAccessFile.titleImageData = SpriteData.loadFirstFrame(gameSpriteArchive, "", "titleimage");
           ArchiveIndex.gaugeSpriteData = new SpriteData[3][];
           ArchiveIndex.gaugeSpriteData[0] = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "oilgauge");
           ArchiveIndex.gaugeSpriteData[1] = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "heatgauge");
           ArchiveIndex.gaugeSpriteData[2] = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "supergauge");
-          qq.upgradeSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "upgrades");
+          MenuLabelAndSoundRandomState.upgradeSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "upgrades");
           FlightBody.radarSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "radar");
           OpenGlTextureCache.counterPanelSpriteData = new SpriteData[2];
           OpenGlTextureCache.counterPanelSpriteData[0] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "scorecounter");
@@ -129,23 +129,23 @@ final class NodeHashTableIterator implements Iterator {
           LevelRingSpriteDataState.levelRingSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "levelring");
           KeyboardIconAndPasswordTextState.keySpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "keys");
           CipherPacketBuffer.fontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "fontalpha");
-          AlphaWidgetContainer.gameFontMetrics = tg.a(fontMetricsArchive, 8191, "", "font");
+          AlphaWidgetContainer.gameFontMetrics = FlightMusicTrackBank.a(fontMetricsArchive, 8191, "", "font");
           LegacyOpenGlCubeTexture.bigFontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "bigfontalpha");
-          kn.bigFontMetrics = tg.a(fontMetricsArchive, 8191, "", "bigfont");
+          GameAudioAndFullscreenSupport.bigFontMetrics = FlightMusicTrackBank.a(fontMetricsArchive, 8191, "", "bigfont");
           TitleFontSpriteDataState.titleFontSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "titlefontalpha");
-          ImageProducerRasterBuffer.titleFontMetrics = tg.a(fontMetricsArchive, 8191, "", "titlefont");
+          ImageProducerRasterBuffer.titleFontMetrics = FlightMusicTrackBank.a(fontMetricsArchive, 8191, "", "titlefont");
           ModalDialogHost.woodenTileSpriteData = SpriteData.loadFirstFrame(gameSpriteArchive, "", "woodentile");
           LoginIdentifierKind.brassFrameSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassframe");
-          vl.brassButtonSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassbutton");
-          qk.brassSliderSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassslider");
+          CancelCaptionAndSpriteAssets.brassButtonSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassbutton");
+          FixedCapacityNodeCache.brassSliderSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "brassslider");
           SeededGradientNoiseSampler.powerchuteSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "powerchutes");
           PowerIconSpriteDataState.powerIconSpriteData = SpriteData.loadFrames(gameSpriteArchive, "aceofskies", "powericons");
-          tt.powerBulbSpriteData = new SpriteData[2];
-          tt.powerBulbSpriteData[0] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "glassbulb");
-          tt.powerBulbSpriteData[1] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "bulblight");
+          FullscreenFocusNoticeAndAudioState.powerBulbSpriteData = new SpriteData[2];
+          FullscreenFocusNoticeAndAudioState.powerBulbSpriteData[0] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "glassbulb");
+          FullscreenFocusNoticeAndAudioState.powerBulbSpriteData[1] = SpriteData.loadFirstFrame(gameSpriteArchive, "aceofskies", "bulblight");
           BufferElementType.achievementSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "achievements");
           ByteStorage.medalSpriteData = SpriteData.loadFrames(gameSpriteArchive, "", "medals");
-          vl.coinSpriteData = SpriteData.loadFirstFrame(sharedSpriteArchive, "basic", "orbcoin");
+          CancelCaptionAndSpriteAssets.coinSpriteData = SpriteData.loadFirstFrame(sharedSpriteArchive, "basic", "orbcoin");
           SecondaryKeyHashTable.lockedSpriteData = SpriteData.loadFirstFrame(sharedSpriteArchive, "basic", "locked");
           HighscoreQuery.unachievedSpriteData = SpriteData.loadFirstFrame(sharedSpriteArchive, "basic", "unachieved");
         } catch (RuntimeException runtimeException) {
@@ -202,7 +202,7 @@ final class NodeHashTableIterator implements Iterator {
         field_c = null;
     }
 
-    final static DefaultTextWidgetRenderer a(byte param0) {
+    final static DefaultTextWidgetRenderer getDefaultTextWidgetRenderer(byte param0) {
         int var1 = 33 / ((14 - param0) / 58);
         if (OpenGlAnimatedDepthTextureEffect.field_j == null) {
           OpenGlAnimatedDepthTextureEffect.field_j = new DefaultTextWidgetRenderer(CommonUiArchiveAndFontState.field_c, 20, 0, 0, 0, 11579568, -1, 0, 0, CommonUiArchiveAndFontState.field_c.maxAscent, -1, 2147483647, true);

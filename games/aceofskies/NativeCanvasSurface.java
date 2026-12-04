@@ -19,13 +19,13 @@ final class NativeCanvasSurface extends IntrusiveNode implements NativeResource 
         this.attachNativeCanvas(param0, param1, param2);
     }
 
-    private final void a(Exception param0) {
+    private final void handleCanvasPresentationFailure(Exception param0) {
         if (!field_e) {
-          field_f = kh.correctedCurrentTimeMillis(-115);
+          field_f = MonotonicClientClock.correctedCurrentTimeMillis(-115);
           field_e = true;
           return;
         }
-        if (kh.correctedCurrentTimeMillis(-65) - field_f >= 30000L) {
+        if (MonotonicClientClock.correctedCurrentTimeMillis(-65) - field_f >= 30000L) {
           throw new RuntimeException(param0.getMessage());
         }
         this.field_i.repaint();

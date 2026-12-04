@@ -4,7 +4,7 @@
 final class ScorchMark {
     int worldY;
     int diameter;
-    static eg field_a;
+    static ConnectionStage field_a;
     int spriteIndex;
     int worldX;
     static int[] field_f;
@@ -66,7 +66,7 @@ final class ScorchMark {
         this.diameter = diameter;
         this.worldY = worldY;
         this.worldX = worldX;
-        this.spriteIndex = qq.a(20, TextLineMetrics.scorchSprites.length);
+        this.spriteIndex = MenuLabelAndSoundRandomState.nextBoundedGameRandomInt(20, TextLineMetrics.scorchSprites.length);
         if (obfuscationGuard <= 103) {
           String var6 = (String) null;
           ScorchMark.a(24, (String) null);
@@ -74,6 +74,6 @@ final class ScorchMark {
     }
 
     static {
-        field_a = new eg();
+        field_a = new ConnectionStage();
     }
 }

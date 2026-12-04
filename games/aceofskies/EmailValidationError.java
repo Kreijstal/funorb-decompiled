@@ -8,7 +8,7 @@ final class EmailValidationError {
         String stackIn_7_2 = null;
         try {
           SoundPlayback var2 = new SoundPlayback(param1, param1);
-          di.activeSoundPlaybacks.addLast(param0 ^ -23077, var2);
+          ContactRecordBase.activeSoundPlaybacks.addLast(param0 ^ -23077, var2);
           if (param0 != -23159) {
             PcmSampleStream var3 = (PcmSampleStream) null;
             EmailValidationError.startPcmPlayback(117, (PcmSampleStream) null);

@@ -34,7 +34,7 @@ final class RasterStateSnapshot extends IntrusiveNode {
               var2_int = param0 - IntKeyLookup.incomingPacket.position;
             }
             MidiNote.field_l.readFully(IntKeyLookup.incomingPacket.position, var2_int, IntKeyLookup.incomingPacket.payload, true);
-            ff.field_b = kh.correctedCurrentTimeMillis(-127);
+            BalancedNoticeTextWrapper.field_b = MonotonicClientClock.correctedCurrentTimeMillis(-127);
             IntKeyLookup.incomingPacket.position = IntKeyLookup.incomingPacket.position + var2_int;
             if (!(IntKeyLookup.incomingPacket.position >= param0)) {
               return false;
@@ -45,12 +45,12 @@ final class RasterStateSnapshot extends IntrusiveNode {
           try {
             if (false) throw (IOException) null;
             if (var2_int >= 0 &&
-              ModalDialog.g(-1) <= 30000L) {
+              ModalDialog.getElapsedClientMillis(-1) <= 30000L) {
               return false;
             }
-            te.b(true);
+            ClientTimingAndSocketCleanupState.closeGameSocket(true);
           } catch (IOException iOException) {
-            te.b(true);
+            ClientTimingAndSocketCleanupState.closeGameSocket(true);
           }
           return false;
         } catch (RuntimeException | Error decompiledUncheckedException) {

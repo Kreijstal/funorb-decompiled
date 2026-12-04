@@ -6,7 +6,7 @@ abstract class MouseWheelInput {
     static String field_b;
     static int[] field_e;
     static float[] field_a;
-    static mg field_d;
+    static SoftwareViewportPanel field_d;
 
     final static Sprite[] a(byte param0, ResourceArchive param1, String param2, String param3) {
         String stackIn_7_2 = null;
@@ -14,7 +14,7 @@ abstract class MouseWheelInput {
         String stackIn_13_2 = null;
         try {
           if (param0 != 3) {
-            MouseWheelInput.a((byte) -15, -89, 51);
+            MouseWheelInput.floorMod((byte) -15, -89, 51);
           }
           int var4_int = param1.getGroupIdByName(param2, param0 ^ 3);
           int var5 = param1.getFileIdByName(-101, var4_int, param3);
@@ -60,7 +60,7 @@ abstract class MouseWheelInput {
 
     abstract void attach(java.awt.Component param0, int param1);
 
-    final static int a(byte param0, int param1, int param2) {
+    final static int floorMod(byte param0, int param1, int param2) {
         int var3 = param2 >> 31 & -1 + param1;
         int var4 = -80 % ((param0 - 34) / 57);
         return ((param2 >>> 31) + param2) % param1 + var3;

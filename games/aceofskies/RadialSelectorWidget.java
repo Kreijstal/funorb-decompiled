@@ -51,7 +51,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearRadialSelectorSharedReference(int param0) {
         field_z = null;
         if (param0 < -27) {
           return;
@@ -102,7 +102,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
 
     final static boolean b(boolean param0) {
         if (!param0) {
-          RadialSelectorWidget.a(95);
+          RadialSelectorWidget.clearRadialSelectorSharedReference(95);
           return QuickChatParameterTypes.field_b;
         }
         return QuickChatParameterTypes.field_b;

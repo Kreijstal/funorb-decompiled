@@ -50,7 +50,7 @@ final class PrimitiveTopology {
         throw new IllegalStateException();
     }
 
-    public static void a(int param0) {
+    public static void clearTopologySharedData(int param0) {
         if (param0 != -6411) {
           PrimitiveTopology.a(-120, -128);
           field_a = (int[][]) null;

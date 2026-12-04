@@ -20,8 +20,8 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
                 return;
               }
               java.net.URL var3 = new java.net.URL(param2.getCodeBase(), param1);
-              var3 = jf.a(param2, var3, param0 ^ 54);
-              wc.a(var3.toString(), param2, param0 + 14198, true);
+              var3 = CheckboxPainter.applyAppletSessionSettingsToUrl(param2, var3, param0 ^ 54);
+              ExternalUrlLauncher.a(var3.toString(), param2, param0 + 14198, true);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               Exception var3_ref = (Exception) (Object) decompiledCaughtException;
@@ -139,7 +139,7 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
             stackIn_5_0 = null;
           }
           InteractiveWidget var11 = (InteractiveWidget) (stackIn_5_0);
-          fp.a((byte) 67, param4 + param3.field_h, param3.field_n + param3.field_h + param4, param3.field_q + (param2 + param3.field_p), param3.field_p + param2);
+          QueuedGameValueRequest.pushAndIntersectRasterClip((byte) 67, param4 + param3.field_h, param3.field_n + param3.field_h + param4, param3.field_q + (param2 + param3.field_p), param3.field_p + param2);
           if (var11 != null) {
             param0 = param0 & var11.field_u;
           }
@@ -179,7 +179,7 @@ final class LayeredWidgetStyle extends DefaultTextWidgetRenderer {
             }
           }
           this.field_q.drawAppearance(param3, true, param2, this, param4);
-          sl.c(2765);
+          FramedTextFieldPainter.c(2765);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

@@ -51,12 +51,12 @@ final class Direct3DVertexBuffer implements HardwareVertexBuffer {
           this.requestedSize = 0;
           return;
         }
-        this.b(28);
+        this.getVertexStride(28);
         this.allocatedSize = 0;
         this.requestedSize = 0;
     }
 
-    final int b(int param0) {
+    final int getVertexStride(int param0) {
         if (param0 != 1) {
           this.unlockVertexBuffer((byte) 105);
           return this.field_g;

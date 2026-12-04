@@ -12,7 +12,7 @@ final class OpenGlRenderbuffer extends DualLinkNode implements FramebufferAttach
     private int field_p;
     private int field_s;
 
-    final void d(byte param0) {
+    final void releaseRenderbuffer(byte param0) {
         if (param0 == -108) {
           if (0 < this.field_p) {
             this.field_t.queueRenderbufferDeletion((byte) -126, this.field_o, this.field_p);
@@ -24,10 +24,10 @@ final class OpenGlRenderbuffer extends DualLinkNode implements FramebufferAttach
 
     final static boolean a(byte param0, int param1, int param2) {
         if (param0 >= 101) {
-          return (wc.a((byte) -101, param1, param2) | DiskCacheWorker.a(param1, param2, (byte) -84) | qh.a(param1, param2, (byte) -3)) & tt.a(param1, true, param2);
+          return (ExternalUrlLauncher.hasAnyFlagInMask21((byte) -101, param1, param2) | DiskCacheWorker.hasAnyFlagInMask22(param1, param2, (byte) -84) | NoiseOctavesAndDiscardPrompts.hasAnyFlagInMask34(param1, param2, (byte) -3)) & FullscreenFocusNoticeAndAudioState.hasFlag2048(param1, true, param2);
         }
-        OpenGlRenderbuffer.c((byte) 81);
-        return (wc.a((byte) -101, param1, param2) | DiskCacheWorker.a(param1, param2, (byte) -84) | qh.a(param1, param2, (byte) -3)) & tt.a(param1, true, param2);
+        OpenGlRenderbuffer.showRegistrationPanel((byte) 81);
+        return (ExternalUrlLauncher.hasAnyFlagInMask21((byte) -101, param1, param2) | DiskCacheWorker.hasAnyFlagInMask22(param1, param2, (byte) -84) | NoiseOctavesAndDiscardPrompts.hasAnyFlagInMask34(param1, param2, (byte) -3)) & FullscreenFocusNoticeAndAudioState.hasFlag2048(param1, true, param2);
     }
 
     public final void detachFramebufferAttachment(byte param0) {
@@ -40,7 +40,7 @@ final class OpenGlRenderbuffer extends DualLinkNode implements FramebufferAttach
     }
 
     protected final void finalize() throws Throwable {
-        this.d((byte) -108);
+        this.releaseRenderbuffer((byte) -108);
         super.finalize();
     }
 
@@ -57,15 +57,15 @@ final class OpenGlRenderbuffer extends DualLinkNode implements FramebufferAttach
         this.field_q = param2;
     }
 
-    final static void c(byte param0) {
+    final static void showRegistrationPanel(byte param0) {
         if (param0 > 76) {
-          qk.field_e = new AccountRegistrationPanel();
-          ClientException.field_d.replaceContent(qk.field_e, -30244);
+          FixedCapacityNodeCache.field_e = new AccountRegistrationPanel();
+          ClientException.field_d.replaceContent(FixedCapacityNodeCache.field_e, -30244);
           return;
         }
         field_r = true;
-        qk.field_e = new AccountRegistrationPanel();
-        ClientException.field_d.replaceContent(qk.field_e, -30244);
+        FixedCapacityNodeCache.field_e = new AccountRegistrationPanel();
+        ClientException.field_d.replaceContent(FixedCapacityNodeCache.field_e, -30244);
     }
 
     OpenGlRenderbuffer(OpenGlRenderer param0, int param1, int param2, int param3) {

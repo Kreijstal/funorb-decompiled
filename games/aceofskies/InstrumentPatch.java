@@ -259,7 +259,7 @@ final class InstrumentPatch extends IntrusiveNode {
               }
               var22 = var38.readVarInt(127);
             }
-            this.field_n[var23] = (short)(this.field_n[var23] + pg.bitwiseAnd(32768, -1 + var22 << 14));
+            this.field_n[var23] = (short)(this.field_n[var23] + CanvasListenerRegistration.bitwiseAnd(32768, -1 + var22 << 14));
             var20Lifetime2--;
             this.field_g[var23] = var22;
           }
@@ -408,7 +408,7 @@ final class InstrumentPatch extends IntrusiveNode {
               int var31 = var15[var29Lifetime3 + 1];
               int var32 = (-var27Lifetime6 + var30) / 2 + (-var27Lifetime6 + var30) * var28;
               for (int var33 = var27Lifetime6; var30 > var33; var33++) {
-                int var34 = oh.a(var30 - var27Lifetime6, var32, (byte) -124);
+                int var34 = QueuedIndexedRequest.floorDivide(var30 - var27Lifetime6, var32, (byte) -124);
                 var32 = var32 + (var31 - var28);
                 this.field_k[var33] = (byte)(this.field_k[var33] * var34 + 32 >> 6);
               }
@@ -450,7 +450,7 @@ final class InstrumentPatch extends IntrusiveNode {
               int var37 = var27Lifetime6Lifetime1;
               int var33Lifetime1 = var37;
               while (var37 < var30Lifetime2) {
-                int var34Lifetime1 = oh.a(-var27Lifetime6Lifetime1 + var30Lifetime2, var32Lifetime1, (byte) 40);
+                int var34Lifetime1 = QueuedIndexedRequest.floorDivide(-var27Lifetime6Lifetime1 + var30Lifetime2, var32Lifetime1, (byte) 40);
                 int var35 = (this.field_q[var37] & 255) + var34Lifetime1;
                 if (0 > var35) {
                   var35 = 0;

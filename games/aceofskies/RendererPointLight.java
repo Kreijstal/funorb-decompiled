@@ -52,7 +52,7 @@ abstract class RendererPointLight extends IntrusiveNode {
 
     final static QuickChatParameterType[] listQuickChatParameterTypes(byte param0) {
         if (param0 >= 52) {
-          return new QuickChatParameterType[]{ModalDialog.field_v, FlightBody.field_c, ReflectionCheckQueueAndPalette.field_a, pg.field_d, qe.field_e, HudMessage.field_g, QuickChatParameterType.field_b, ValidationStatusWidget.field_C, op.field_b, TurbulenceNoiseVolume.field_n, OpenGlScrollingTextureEffect.field_e, NetworkGameClient.field_H, IterableNodeHashTable.field_b, InstrumentPatch.field_j};
+          return new QuickChatParameterType[]{ModalDialog.field_v, FlightBody.field_c, ReflectionCheckQueueAndPalette.field_a, CanvasListenerRegistration.field_d, LegacyOpenGlWaterTextureBank.field_e, HudMessage.field_g, QuickChatParameterType.field_b, ValidationStatusWidget.field_C, LoginCredentialsAndLogoAudio.field_b, TurbulenceNoiseVolume.field_n, OpenGlScrollingTextureEffect.field_e, NetworkGameClient.field_H, IterableNodeHashTable.field_b, InstrumentPatch.field_j};
         }
         return (QuickChatParameterType[]) null;
     }
@@ -81,7 +81,7 @@ abstract class RendererPointLight extends IntrusiveNode {
             if (param2.length() == 0) {
               var5Lifetime6 = var7 + "; Expires=Thu, 01-Jan-1970 00:00:00 GMT; Max-Age=0";
             } else {
-              var5Lifetime6 = var7 + "; Expires=" + bt.formatCookieExpiryDate(false, 94608000000L + kh.correctedCurrentTimeMillis(-125)) + "; Max-Age=" + 94608000L;
+              var5Lifetime6 = var7 + "; Expires=" + InstructionsAndAccountPromptText.formatCookieExpiryDate(false, 94608000000L + MonotonicClientClock.correctedCurrentTimeMillis(-125)) + "; Max-Age=" + 94608000L;
             }
             JavaScriptBridge.evaluate(param1, -7012, "document.cookie=\"" + var5Lifetime6 + "\"");
           } catch (Throwable throwable) {
@@ -90,7 +90,7 @@ abstract class RendererPointLight extends IntrusiveNode {
             return;
           }
           try {
-            v.a(true, param1);
+            ClientErrorAndReconnectState.a(true, param1);
           } catch (RuntimeException runtimeException) {
             throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "sf.E(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

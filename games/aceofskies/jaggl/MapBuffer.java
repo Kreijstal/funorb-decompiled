@@ -6,11 +6,11 @@ package jaggl;
 public class MapBuffer extends jaclib.memory.NativeBuffer {
     private int c;
 
-    public final boolean a() {
+    public final boolean isMapped() {
         return this.c != 0;
     }
 
-    public final boolean b() {
+    public final boolean unmap() {
         RuntimeException var1;
         boolean var1_int = true;
         if (this.c != 0) {
@@ -31,7 +31,7 @@ public class MapBuffer extends jaclib.memory.NativeBuffer {
         super.putBytes(param0, param1, param2, param3);
     }
 
-    public final boolean a(int param0, int param1, int param2) {
+    public final boolean map(int param0, int param1, int param2) {
         RuntimeException var4;
         if (this.c != 0) {
           return false;

@@ -11,17 +11,17 @@ public final class NativeHeapBuffer implements jaclib.memory.Buffer, jaclib.memo
 
     protected final synchronized void finalize() throws Throwable {
         super.finalize();
-        this.c();
+        this.releaseBuffer();
     }
 
     public final synchronized void putBytes(byte[] param0, int param1, int param2, int param3) {
-        if (((!this.b() ? 1 : 0) | (param0 == null ? 1 : 0) | (param1 < 0 ? 1 : 0) | (param3 + param1 > param0.length ? 1 : 0) | (0 > param2 ? 1 : 0) | (this.c < param3 + param2 ? 1 : 0)) != 0) {
+        if (((!this.isValid() ? 1 : 0) | (param0 == null ? 1 : 0) | (param1 < 0 ? 1 : 0) | (param3 + param1 > param0.length ? 1 : 0) | (0 > param2 ? 1 : 0) | (this.c < param3 + param2 ? 1 : 0)) != 0) {
           throw new RuntimeException();
         }
         this.d.put(this.a, param0, param1, param2, param3);
     }
 
-    private final synchronized boolean b() {
+    private final synchronized boolean isValid() {
         if (!this.d.b()) {
           return false;
         }
@@ -31,7 +31,7 @@ public final class NativeHeapBuffer implements jaclib.memory.Buffer, jaclib.memo
         return true;
     }
 
-    public final long a() {
+    public final long getAddress() {
         return this.d.getBufferAddress(this.a);
     }
 
@@ -39,8 +39,8 @@ public final class NativeHeapBuffer implements jaclib.memory.Buffer, jaclib.memo
         return this.c;
     }
 
-    private final synchronized void c() {
-        if (this.b()) {
+    private final synchronized void releaseBuffer() {
+        if (this.isValid()) {
           this.d.deallocateBuffer(this.a);
           this.b = false;
           return;

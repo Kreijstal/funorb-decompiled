@@ -4,7 +4,7 @@
 final class OpenGlVolumeTextureData {
     static String field_e;
     static PcmSample[][] field_b;
-    static pt field_a;
+    static AccountValidationOutcome field_a;
     static DisplayNameSelectionPanel field_f;
     static String field_c;
     static int field_d;
@@ -47,7 +47,7 @@ final class OpenGlVolumeTextureData {
             field_c = (String) null;
           }
           CharSequence var3 = (CharSequence) ((Object) displayName);
-          boolean stackIn_3_0 = HardwareUnlitEffect.normalizedPlayerName.equals(vu.normalizePlayerName(127, var3));
+          boolean stackIn_3_0 = HardwareUnlitEffect.normalizedPlayerName.equals(RendererContextState.normalizePlayerName(127, var3));
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -89,7 +89,7 @@ final class OpenGlVolumeTextureData {
 
     static {
         field_e = "Please check if address is correct";
-        field_a = new pt();
+        field_a = new AccountValidationOutcome();
         field_c = "Score";
     }
 }

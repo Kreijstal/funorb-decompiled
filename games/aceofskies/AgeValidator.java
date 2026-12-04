@@ -8,12 +8,12 @@ final class AgeValidator extends TextFieldValidator {
     static ModalDialogHost field_f;
     static String field_e;
 
-    final pt getValidationStatus(String param0, int param1) {
+    final AccountValidationOutcome getValidationStatus(String param0, int param1) {
         String stackIn_16_2 = null;
         try {
           CharSequence var5 = (CharSequence) ((Object) param0);
-          if (!vl.a(param1 ^ 8202, var5)) {
-            pt stackIn_3_0 = bt.field_a;
+          if (!CancelCaptionAndSpriteAssets.a(param1 ^ 8202, var5)) {
+            AccountValidationOutcome stackIn_3_0 = InstructionsAndAccountPromptText.field_a;
             return stackIn_3_0;
           }
           if (param1 != 8192) {
@@ -21,13 +21,13 @@ final class AgeValidator extends TextFieldValidator {
             AgeValidator.a(63, (File) null, (String) null);
           }
           CharSequence var6 = (CharSequence) ((Object) param0);
-          int var3_int = td.a(var6, (byte) 38);
+          int var3_int = GuestPlayPromptState.parseDecimalInteger(var6, (byte) 38);
           if (var3_int > 0 &&
             var3_int <= 130) {
-            pt stackIn_12_0 = OpenGlVolumeTextureData.field_a;
+            AccountValidationOutcome stackIn_12_0 = OpenGlVolumeTextureData.field_a;
             return stackIn_12_0;
           }
-          pt stackIn_10_0 = bt.field_a;
+          AccountValidationOutcome stackIn_10_0 = InstructionsAndAccountPromptText.field_a;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -47,7 +47,7 @@ final class AgeValidator extends TextFieldValidator {
         super(param0);
     }
 
-    public static void c(byte param0) {
+    public static void clearAgeValidatorSharedReferences(byte param0) {
         field_g = null;
         field_e = null;
         field_f = null;
@@ -75,7 +75,7 @@ final class AgeValidator extends TextFieldValidator {
             String var4 = (String) null;
             AgeValidator.a(53, (File) null, (String) null);
           }
-          if (this.getValidationStatus(param0, 8192) != bt.field_a) {
+          if (this.getValidationStatus(param0, 8192) != InstructionsAndAccountPromptText.field_a) {
             return null;
           }
           String stackIn_5_0 = ContentTransitionDialog.field_L;

@@ -12,7 +12,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     public ModalDialogHost() {
-        super(0, 0, fj.field_c, TitleFontSpriteDataState.field_d, (WidgetRenderer) null, (WidgetEventListener) null);
+        super(0, 0, PasswordEmailWarningState.field_c, TitleFontSpriteDataState.field_d, (WidgetRenderer) null, (WidgetEventListener) null);
         this.field_w = new IntrusiveDeque();
     }
 

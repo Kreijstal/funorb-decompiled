@@ -229,7 +229,7 @@ final class MenuInputState {
         }
         if (this.heldButton == 0) {
           if (0 == OpenGlShaderObject.pressedMouseButton) {
-            if (vu.heldMouseButton != 0) {
+            if (RendererContextState.heldMouseButton != 0) {
               if (0 == this.heldButton) {
                 if (!this.pointerSelection &&
                   !MatchingFieldValidator.pointerMoved) {
@@ -271,9 +271,9 @@ final class MenuInputState {
           this.pointerSelection = true;
           return;
         }
-        if (0 == vu.heldMouseButton) {
+        if (0 == RendererContextState.heldMouseButton) {
           if (0 == OpenGlShaderObject.pressedMouseButton &&
-            vu.heldMouseButton == 0) {
+            RendererContextState.heldMouseButton == 0) {
             this.heldButton = 0;
           }
           if (0 != this.heldButton) {
@@ -299,7 +299,7 @@ final class MenuInputState {
         if (this.repeatCountdown > 0) {
           this.repeatCountdown = this.repeatCountdown - 1;
           if (0 == OpenGlShaderObject.pressedMouseButton &&
-            vu.heldMouseButton == 0) {
+            RendererContextState.heldMouseButton == 0) {
             this.heldButton = 0;
           }
           if (0 != this.heldButton) {
@@ -345,7 +345,7 @@ final class MenuInputState {
           this.pointerSelection = true;
           return;
         }
-        if (vu.heldMouseButton == 0) {
+        if (RendererContextState.heldMouseButton == 0) {
           this.heldButton = 0;
         }
         if (0 == this.heldButton) {

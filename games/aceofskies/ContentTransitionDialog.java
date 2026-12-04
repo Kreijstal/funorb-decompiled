@@ -9,12 +9,12 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     static String field_L;
     private int field_O;
     private int field_N;
-    private of field_R;
+    private FixedPointOrientationSupport field_R;
     private int field_J;
     private UiWidget field_P;
 
     final void resizeCompleted(byte param0) {
-        if (vu.field_g == this.field_R) {
+        if (RendererContextState.field_g == this.field_R) {
           return;
         }
         this.field_R = GraphicsRenderer.field_b;
@@ -83,16 +83,16 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             this.field_N = -48;
           }
           this.field_P = param0;
-          if (this.field_R == we.field_a) {
+          if (this.field_R == AccountTermsNoticeState.field_a) {
             this.resizeDialog(param1 + 30131, this.field_P.field_n + 12 + this.field_N, this.field_P.field_q + 12, this.field_S);
             this.field_K = 0;
             return;
           }
-          if (this.field_R == vu.field_g) {
+          if (this.field_R == RendererContextState.field_g) {
             return;
           }
           this.field_K = 0;
-          this.field_R = vu.field_g;
+          this.field_R = RendererContextState.field_g;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -111,7 +111,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     boolean advanceDialogAnimation(int param0) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (this.field_R != null) {
-          if (this.field_R == vu.field_g) {
+          if (this.field_R == RendererContextState.field_g) {
             int fieldTemp$0 = this.field_K + 1;
             this.field_K = this.field_K + 1;
             if (fieldTemp$0 != this.field_O) {
@@ -122,7 +122,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
               }
               return super.advanceDialogAnimation(11);
             }
-            this.field_R = we.field_a;
+            this.field_R = AccountTermsNoticeState.field_a;
             this.resizeDialog(-34, this.field_N + (12 + this.field_P.field_n), this.field_P.field_q + 12, this.field_S);
             this.field_K = 0;
             this.field_M.field_u = 0;
@@ -228,7 +228,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         }
     }
 
-    public static void k(int param0) {
+    public static void clearContentTransitionDialogReferences(int param0) {
         field_L = null;
         if (param0 != 12) {
           ContentTransitionDialog.j(-73);
@@ -259,7 +259,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
           return false;
         }
         if (!QuickChatParameterTypes.field_b) {
-          return !tg.a(-90) ? true : false;
+          return !FlightMusicTrackBank.a(-90) ? true : false;
         }
         return false;
     }

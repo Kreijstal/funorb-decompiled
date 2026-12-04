@@ -4,7 +4,7 @@
 abstract class OpenGlMaterialEffect {
     OpenGlRenderer field_a;
     static TextureComponentLayout field_c;
-    static qk field_b;
+    static FixedCapacityNodeCache field_b;
 
     abstract void refreshEffectState(int param0, boolean param1);
 
@@ -34,9 +34,9 @@ abstract class OpenGlMaterialEffect {
 
     final static void a(int param0, GraphicsRenderer param1) {
         try {
-          RenderStateStack var2 = fa.a(param1, true);
+          RenderStateStack var2 = HardwareVertexLayout.a(param1, true);
           if (param0 != 255) {
-            field_b = (qk) null;
+            field_b = (FixedCapacityNodeCache) null;
           }
           int var3 = DropTargetWidgetContainer.field_u;
           int var4 = NetworkArchiveRequest.field_w;
@@ -90,22 +90,22 @@ abstract class OpenGlMaterialEffect {
         }
         try {
           OpenGlNormalMapGenerator.field_d = param5;
-          uk.field_g = param6;
+          LogoIntroAndResourceState.field_g = param6;
           AlphaWidgetContainer.field_x = param1;
           HardwareTurbulenceVolume.field_s = param0;
-          ul.field_r = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
+          MaskedPasswordFieldPainter.field_r = (ArchiveNetworkClient) ((Object) new SocketArchiveNetworkClient());
           ConfirmedEmailAvailabilityValidator.field_m = new DiskCacheWorker(param5);
-          OpenGlClientVertexSource.field_c = new ArchiveSourceManager(ul.field_r, ConfirmedEmailAvailabilityValidator.field_m);
+          OpenGlClientVertexSource.field_c = new ArchiveSourceManager(MaskedPasswordFieldPainter.field_r, ConfirmedEmailAvailabilityValidator.field_m);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "hh.P(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ',' + param8 + ')');
         }
     }
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean hasVertexFlag256(int param0, int param1, int param2) {
         if (param0 == 0) {
           return (param1 & 256) != 0 ? true : false;
         }
-        field_b = (qk) null;
+        field_b = (FixedCapacityNodeCache) null;
         return (param1 & 256) != 0 ? true : false;
     }
 
@@ -123,7 +123,7 @@ abstract class OpenGlMaterialEffect {
         var10.field_s = param1;
         var10.field_n = param3 ? true : false;
         var10.initializeNoiseGenerator(1);
-        ji.a(param4, param2, (byte) 37);
+        SpriteWidthAndTextureCoordinateState.initializeNormalizedTextureCoordinates(param4, param2, (byte) 37);
         for (int var12 = 0; param4 > var12; var12++) {
           var10.fillNoiseRow(true, var16[var12], var12);
         }
@@ -134,6 +134,6 @@ abstract class OpenGlMaterialEffect {
 
     static {
         field_c = new TextureComponentLayout(2);
-        field_b = new qk(16);
+        field_b = new FixedCapacityNodeCache(16);
     }
 }

@@ -25,7 +25,7 @@ final class DiskCacheWorker implements Runnable {
           var5.field_x = param1;
           var5.field_q = false;
           if (!param2) {
-            DiskCacheWorker.a(-85);
+            DiskCacheWorker.clearDiskCacheWorkerSharedReferences(-85);
           }
           this.enqueue((byte) -88, var5);
           DiskArchiveRequest stackIn_3_0 = var5;
@@ -93,7 +93,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearDiskCacheWorkerSharedReferences(int param0) {
         if (param0 == -4) {
           field_h = null;
           field_e = null;
@@ -104,7 +104,7 @@ final class DiskCacheWorker implements Runnable {
           field_b = null;
           return;
         }
-        DiskCacheWorker.a(-105, 77, (byte) -91);
+        DiskCacheWorker.hasAnyFlagInMask22(-105, 77, (byte) -91);
         field_h = null;
         field_e = null;
         field_a = null;
@@ -160,7 +160,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               Exception var2_ref = (Exception) (Object) decompiledCaughtException;
               String var6 = (String) null;
-              v.a((String) null, (byte) -52, (Throwable) ((Object) var2_ref));
+              ClientErrorAndReconnectState.a((String) null, (byte) -52, (Throwable) ((Object) var2_ref));
               decompiledRegionSelector1 = true;
             }
             if (!decompiledRegionSelector1) {
@@ -196,7 +196,7 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static boolean a(int param0, int param1, byte param2) {
+    final static boolean hasAnyFlagInMask22(int param0, int param1, byte param2) {
         if (param2 == -84) {
           return 0 != (param0 & 34) ? true : false;
         }

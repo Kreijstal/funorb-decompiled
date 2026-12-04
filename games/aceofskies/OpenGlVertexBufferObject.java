@@ -28,18 +28,18 @@ abstract class OpenGlVertexBufferObject {
 
     final static Sprite buildFirstDecodedSprite(int param0) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
-        int var1 = ee.field_e[0] * ji.field_b[0];
-        byte[] var2 = fk.field_a[0];
+        int var1 = LegacyOpenGlCubeTextureProvider.field_e[0] * SpriteWidthAndTextureCoordinateState.field_b[0];
+        byte[] var2 = IndexedSpritePixelScratch.field_a[0];
         int[] var3 = new int[var1];
         int var4_int = 0;
         if (param0 != 30346) {
           field_d = (ProgressDialog) null;
         }
         while (var4_int < var1) {
-          var3[var4_int] = ud.field_e[pg.bitwiseAnd((int) var2[var4_int], 255)];
+          var3[var4_int] = ProceduralTextureNode.field_e[CanvasListenerRegistration.bitwiseAnd((int) var2[var4_int], 255)];
           var4_int++;
         }
-        Sprite var4 = new Sprite(pu.field_a, JaggrabDownloader.field_i, FullscreenNoticeType.field_a[0], RidgedNoiseVolume.field_j[0], ji.field_b[0], ee.field_e[0], var3);
+        Sprite var4 = new Sprite(SpriteDecodeWidthAndCanvasPaintState.field_a, JaggrabDownloader.field_i, FullscreenNoticeType.field_a[0], RidgedNoiseVolume.field_j[0], SpriteWidthAndTextureCoordinateState.field_b[0], LegacyOpenGlCubeTextureProvider.field_e[0], var3);
         OpenGlUnderwaterEffect.f(1);
         return var4;
     }

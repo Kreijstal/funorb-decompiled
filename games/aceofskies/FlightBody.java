@@ -18,7 +18,7 @@ class FlightBody {
         this.moveForward(this.speed, 128);
     }
 
-    public static void a(boolean param0) {
+    public static void clearFlightBodySharedAssets(boolean param0) {
         radarSpriteData = null;
         field_c = null;
         if (!param0) {
@@ -191,18 +191,18 @@ class FlightBody {
         int stackIn_10_0 = 0;
         int stackIn_25_0 = 0;
         BitmapFontMetrics.field_b[DiskArchiveRequest.field_w] = param1;
-        uf.field_d[DiskArchiveRequest.field_w] = DiskArchiveRequest.field_w;
+        WidgetMenuEntryAndDisplayState.field_d[DiskArchiveRequest.field_w] = DiskArchiveRequest.field_w;
         DualLinkDequeIterator.field_c[DiskArchiveRequest.field_w] = param5;
         if (MidiNote.field_o < param5) {
-          fj.field_d = param5;
+          PasswordEmailWarningState.field_d = param5;
         }
         if (param2 > 14) {
-          if (op.field_a > param5) {
-            nh.field_a = param5;
+          if (LoginCredentialsAndLogoAudio.field_a > param5) {
+            AccountInputAndTooltipState.field_a = param5;
           }
           DraggableWidgetContainer.field_C[DiskArchiveRequest.field_w] = param4;
           TurbulenceNoiseVolume.field_p[DiskArchiveRequest.field_w] = param0;
-          dd.field_c[DiskArchiveRequest.field_w] = param3;
+          AgeAndCancelLabels.field_c[DiskArchiveRequest.field_w] = param3;
           int var6 = param0 + param4 + param3;
           if (0 == var6) {
             stackIn_25_0 = 0;
@@ -211,23 +211,23 @@ class FlightBody {
           }
           int var7 = stackIn_25_0;
           NoisePlaneSampler.field_a[DiskArchiveRequest.field_w] = var7;
-          if (nh.field_a > var7) {
-            nh.field_a = var7;
+          if (AccountInputAndTooltipState.field_a > var7) {
+            AccountInputAndTooltipState.field_a = var7;
           }
           DiskArchiveRequest.field_w = DiskArchiveRequest.field_w + 1;
-          if (fj.field_d >= var7) {
+          if (PasswordEmailWarningState.field_d >= var7) {
             return;
           }
-          fj.field_d = var7;
+          PasswordEmailWarningState.field_d = var7;
           return;
         }
         radarSpriteData = (SpriteData[]) null;
-        if (op.field_a > param5) {
-          nh.field_a = param5;
+        if (LoginCredentialsAndLogoAudio.field_a > param5) {
+          AccountInputAndTooltipState.field_a = param5;
         }
         DraggableWidgetContainer.field_C[DiskArchiveRequest.field_w] = param4;
         TurbulenceNoiseVolume.field_p[DiskArchiveRequest.field_w] = param0;
-        dd.field_c[DiskArchiveRequest.field_w] = param3;
+        AgeAndCancelLabels.field_c[DiskArchiveRequest.field_w] = param3;
         int var6Lifetime1 = param0 + param4 + param3;
         if (0 == var6Lifetime1) {
           stackIn_10_0 = 0;
@@ -236,14 +236,14 @@ class FlightBody {
         }
         int var7Lifetime1 = stackIn_10_0;
         NoisePlaneSampler.field_a[DiskArchiveRequest.field_w] = var7Lifetime1;
-        if (nh.field_a > var7Lifetime1) {
-          nh.field_a = var7Lifetime1;
+        if (AccountInputAndTooltipState.field_a > var7Lifetime1) {
+          AccountInputAndTooltipState.field_a = var7Lifetime1;
         }
         DiskArchiveRequest.field_w = DiskArchiveRequest.field_w + 1;
-        if (fj.field_d >= var7Lifetime1) {
+        if (PasswordEmailWarningState.field_d >= var7Lifetime1) {
           return;
         }
-        fj.field_d = var7Lifetime1;
+        PasswordEmailWarningState.field_d = var7Lifetime1;
     }
 
     FlightBody(Vector2 position) {

@@ -56,7 +56,7 @@ final class IntrusiveDeque {
             int stackIn_15_0 = 7681;
             return stackIn_15_0;
           }
-          if (ru.field_a == param1) {
+          if (ModulateTextureOperationState.field_a == param1) {
             int stackIn_13_0 = 8448;
             return stackIn_13_0;
           }
@@ -98,7 +98,7 @@ final class IntrusiveDeque {
             int stackIn_7_0 = FlightSession.field_e.measureTextWidth(param1);
             return stackIn_7_0;
           }
-          int stackIn_5_0 = nh.field_c.measureTextWidth(param1);
+          int stackIn_5_0 = AccountInputAndTooltipState.field_c.measureTextWidth(param1);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

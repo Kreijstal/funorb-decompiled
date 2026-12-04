@@ -16,7 +16,7 @@ final class AccountServiceResult {
         String stackIn_10_2 = null;
         try {
           for (int var13_int = param2; param5 > var13_int; var13_int++) {
-            qh.a(param2 + 2, param12, param10, param0, param9, param4, param1, param11, param5, param6, param3, var13_int, param8, param7);
+            NoiseOctavesAndDiscardPrompts.accumulateNoiseOctaves(param2 + 2, param12, param10, param0, param9, param4, param1, param11, param5, param6, param3, var13_int, param8, param7);
             param11 = param11 + param7 * param8;
           }
           return;
@@ -46,7 +46,7 @@ final class AccountServiceResult {
         }
         if (param0) {
           WeightedObjectCache.field_e = WeightedObjectCache.field_e + 1;
-          us.a(param1 + 2069944240);
+          TickScalePainter.a(param1 + 2069944240);
         }
         if (param2) {
           ViewportSizingController.field_m = ViewportSizingController.field_m + 1;
@@ -62,17 +62,17 @@ final class AccountServiceResult {
               AccountServiceResult.a(36, 96);
             }
             if (LegacyOpenGlCubeTexture.outgoingPacket.position == 0 &&
-              10000L + TextLineMetrics.field_e < kh.correctedCurrentTimeMillis(-64)) {
+              10000L + TextLineMetrics.field_e < MonotonicClientClock.correctedCurrentTimeMillis(-64)) {
               LegacyOpenGlCubeTexture.outgoingPacket.writeCipheredOpcode(44, param1);
             }
             if (0 < LegacyOpenGlCubeTexture.outgoingPacket.position) {
               try {
                 MidiNote.field_l.enqueueWrite(LegacyOpenGlCubeTexture.outgoingPacket.position, 0, 76, LegacyOpenGlCubeTexture.outgoingPacket.payload);
-                TextLineMetrics.field_e = kh.correctedCurrentTimeMillis(-84);
+                TextLineMetrics.field_e = MonotonicClientClock.correctedCurrentTimeMillis(-84);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 Throwable decompiledCaughtException = decompiledCaughtParameter0;
                 IOException iOException = (IOException) (Object) decompiledCaughtException;
-                te.b(true);
+                ClientTimingAndSocketCleanupState.closeGameSocket(true);
               }
               LegacyOpenGlCubeTexture.outgoingPacket.position = 0;
             }

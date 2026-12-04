@@ -3,7 +3,7 @@
  */
 abstract class CacheReference extends DualLinkNode {
     int field_p;
-    static eg field_o;
+    static ConnectionStage field_o;
     static volatile int field_n;
 
     public static void resetStaticState(int param0) {
@@ -25,6 +25,6 @@ abstract class CacheReference extends DualLinkNode {
 
     static {
         field_n = 0;
-        field_o = new eg();
+        field_o = new ConnectionStage();
     }
 }

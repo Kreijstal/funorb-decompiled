@@ -8,13 +8,13 @@ abstract class CanvasImageBuffer extends IntrusiveNode {
     int field_g;
 
     final static AccountServiceResult pollAccountCreationResult(int param0) {
-        if (DiskCacheWorker.field_h == ht.field_k) {
+        if (DiskCacheWorker.field_h == FullscreenUnavailableAndAccountState.field_k) {
           throw new IllegalStateException();
         }
         int var1 = 35 % ((23 - param0) / 61);
-        if (uk.field_j == ht.field_k) {
-          ht.field_k = DiskCacheWorker.field_h;
-          return ld.field_c;
+        if (LogoIntroAndResourceState.field_j == FullscreenUnavailableAndAccountState.field_k) {
+          FullscreenUnavailableAndAccountState.field_k = DiskCacheWorker.field_h;
+          return AccountResultAndClientResetState.field_c;
         }
         return null;
     }

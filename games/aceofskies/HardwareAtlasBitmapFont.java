@@ -134,7 +134,7 @@ final class HardwareAtlasBitmapFont extends RendererBitmapFont {
           }
           this.field_g = true;
         }
-        this.field_e.setTextureFilter(jp.field_a, -31662);
+        this.field_e.setTextureFilter(NearestTextureFilterState.field_a, -31662);
         this.field_h = param0.createVertexBuffer(false, (byte) 126);
         this.field_h.allocateVertexBuffer(20, -121, 20480);
         int var7 = 0;
@@ -158,52 +158,52 @@ final class HardwareAtlasBitmapFont extends RendererBitmapFont {
               float var21 = var19 * var11;
               float var22 = (var18 + (float)var15Lifetime1) * var10;
               float var23 = (var19 + (float)var14Lifetime1) * var11;
-              if (!jaclib.memory.Stream.b()) {
-                var34.a((float)var17Lifetime1);
-                var34.a((float)var16Lifetime1);
-                var34.a(0.0f);
-                var34.a(var20);
-                var34.a(var21);
-                var34.a((float)var17Lifetime1);
-                var34.a((float)(var16Lifetime1 + var14Lifetime1));
-                var34.a(0.0f);
-                var34.a(var20);
-                var34.a(var23);
-                var34.a((float)(var17Lifetime1 + var15Lifetime1));
-                var34.a((float)(var16Lifetime1 + var14Lifetime1));
-                var34.a(0.0f);
-                var34.a(var22);
-                var34.a(var23);
-                var34.a((float)(var17Lifetime1 + var15Lifetime1));
-                var34.a((float)var16Lifetime1);
-                var34.a(0.0f);
-                var34.a(var22);
-                var34.a(var21);
+              if (!jaclib.memory.Stream.isNativeBigEndian()) {
+                var34.writeFloatLittleEndian((float)var17Lifetime1);
+                var34.writeFloatLittleEndian((float)var16Lifetime1);
+                var34.writeFloatLittleEndian(0.0f);
+                var34.writeFloatLittleEndian(var20);
+                var34.writeFloatLittleEndian(var21);
+                var34.writeFloatLittleEndian((float)var17Lifetime1);
+                var34.writeFloatLittleEndian((float)(var16Lifetime1 + var14Lifetime1));
+                var34.writeFloatLittleEndian(0.0f);
+                var34.writeFloatLittleEndian(var20);
+                var34.writeFloatLittleEndian(var23);
+                var34.writeFloatLittleEndian((float)(var17Lifetime1 + var15Lifetime1));
+                var34.writeFloatLittleEndian((float)(var16Lifetime1 + var14Lifetime1));
+                var34.writeFloatLittleEndian(0.0f);
+                var34.writeFloatLittleEndian(var22);
+                var34.writeFloatLittleEndian(var23);
+                var34.writeFloatLittleEndian((float)(var17Lifetime1 + var15Lifetime1));
+                var34.writeFloatLittleEndian((float)var16Lifetime1);
+                var34.writeFloatLittleEndian(0.0f);
+                var34.writeFloatLittleEndian(var22);
+                var34.writeFloatLittleEndian(var21);
               } else {
-                var34.b((float)var17Lifetime1);
-                var34.b((float)var16Lifetime1);
-                var34.b(0.0f);
-                var34.b(var20);
-                var34.b(var21);
-                var34.b((float)var17Lifetime1);
-                var34.b((float)(var16Lifetime1 + var14Lifetime1));
-                var34.b(0.0f);
-                var34.b(var20);
-                var34.b(var23);
-                var34.b((float)(var17Lifetime1 + var15Lifetime1));
-                var34.b((float)(var16Lifetime1 + var14Lifetime1));
-                var34.b(0.0f);
-                var34.b(var22);
-                var34.b(var23);
-                var34.b((float)(var17Lifetime1 + var15Lifetime1));
-                var34.b((float)var16Lifetime1);
-                var34.b(0.0f);
-                var34.b(var22);
-                var34.b(var21);
+                var34.writeFloatBigEndian((float)var17Lifetime1);
+                var34.writeFloatBigEndian((float)var16Lifetime1);
+                var34.writeFloatBigEndian(0.0f);
+                var34.writeFloatBigEndian(var20);
+                var34.writeFloatBigEndian(var21);
+                var34.writeFloatBigEndian((float)var17Lifetime1);
+                var34.writeFloatBigEndian((float)(var16Lifetime1 + var14Lifetime1));
+                var34.writeFloatBigEndian(0.0f);
+                var34.writeFloatBigEndian(var20);
+                var34.writeFloatBigEndian(var23);
+                var34.writeFloatBigEndian((float)(var17Lifetime1 + var15Lifetime1));
+                var34.writeFloatBigEndian((float)(var16Lifetime1 + var14Lifetime1));
+                var34.writeFloatBigEndian(0.0f);
+                var34.writeFloatBigEndian(var22);
+                var34.writeFloatBigEndian(var23);
+                var34.writeFloatBigEndian((float)(var17Lifetime1 + var15Lifetime1));
+                var34.writeFloatBigEndian((float)var16Lifetime1);
+                var34.writeFloatBigEndian(0.0f);
+                var34.writeFloatBigEndian(var22);
+                var34.writeFloatBigEndian(var21);
               }
               var24++;
             }
-            var34.a();
+            var34.flush();
             if (this.field_h.unlockVertexBuffer((byte) -60)) {
               return;
             }
@@ -220,7 +220,7 @@ final class HardwareAtlasBitmapFont extends RendererBitmapFont {
           !shadowPass) {
           this.field_f.setActiveTextureCombineOperations(Bzip2State.field_C, true, Bzip2State.field_C);
         } else {
-          this.field_f.setActiveTextureCombineOperations(Bzip2State.field_C, true, ru.field_a);
+          this.field_f.setActiveTextureCombineOperations(Bzip2State.field_C, true, ModulateTextureOperationState.field_a);
           this.field_f.setTextureColorSource((byte) 122, 0, GameKeyHandler.field_a);
           this.field_f.setTextureFactorColor((byte) -74, color);
         }

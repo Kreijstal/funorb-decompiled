@@ -45,13 +45,13 @@ final class OpenGlRendererNativeHeap extends GraphicsMemoryHeap {
           if (SectorCacheStore.field_c < 20) {
             return true;
           }
-          if (!QuickChatPhraseDefinition.a((byte) 32)) {
+          if (!QuickChatPhraseDefinition.hasReachedGameplayState((byte) 32)) {
             return true;
           }
           if (ArchiveNetworkClient.field_c <= 0) {
             return false;
           }
-          if (!ur.b(-111)) {
+          if (!FullscreenTimeoutNoticeState.b(-111)) {
             return true;
           }
           return false;
@@ -59,13 +59,13 @@ final class OpenGlRendererNativeHeap extends GraphicsMemoryHeap {
         if (SectorCacheStore.field_c < 20) {
           return true;
         }
-        if (!QuickChatPhraseDefinition.a((byte) 32)) {
+        if (!QuickChatPhraseDefinition.hasReachedGameplayState((byte) 32)) {
           return true;
         }
         if (ArchiveNetworkClient.field_c <= 0) {
           return false;
         }
-        if (!ur.b(-111)) {
+        if (!FullscreenTimeoutNoticeState.b(-111)) {
           return true;
         }
         return false;

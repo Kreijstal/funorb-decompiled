@@ -9,7 +9,7 @@ final class BitmapFontMetrics {
     static int[] field_b;
     int field_a;
     static boolean field_f;
-    static sn[] field_c;
+    static TextSubstitutionAndClockState[] field_c;
     int maxDescent;
     static BufferedRandomAccessFile field_g;
 
@@ -32,7 +32,7 @@ final class BitmapFontMetrics {
           if (param0 >= -76) {
             field_b = (int[]) null;
           }
-          int stackIn_4_0 = -SoftwareDepthBuffer.field_c + je.field_a;
+          int stackIn_4_0 = -SoftwareDepthBuffer.field_c + SessionConnectionState.field_a;
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -41,12 +41,12 @@ final class BitmapFontMetrics {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearFontMetricsSharedReferences(int param0) {
         try {
           field_c = null;
           field_g = null;
           if (param0 <= 108) {
-            BitmapFontMetrics.a(77);
+            BitmapFontMetrics.clearFontMetricsSharedReferences(77);
           }
           field_b = null;
           return;
@@ -107,7 +107,7 @@ final class BitmapFontMetrics {
                                 (decompiledFrameRemainder0 = !(!var10.startsWith("img="))) &&
                                 (decompiledFrameRemainder0 = (inlineImages != null))) {
                                 try {
-                                  int var11_int = td.a((CharSequence) ((Object) var10.substring(4)), (byte) 38);
+                                  int var11_int = GuestPlayPromptState.parseDecimalInteger((CharSequence) ((Object) var10.substring(4)), (byte) 38);
                                   var5 = -1;
                                   var6 = var6 + inlineImages[var11_int].getFullWidth();
                                   decompiledRegionSelector0 = false;
@@ -251,7 +251,7 @@ final class BitmapFontMetrics {
                           if (decompiledFrameRemainder0 &&
                             (decompiledFrameRemainder0 = (null != param0))) {
                             try {
-                              int var13_int = td.a((CharSequence) ((Object) var12_ref_String.substring(4)), (byte) 38);
+                              int var13_int = GuestPlayPromptState.parseDecimalInteger((CharSequence) ((Object) var12_ref_String.substring(4)), (byte) 38);
                               var7 = var7 + param0[var13_int].getFullWidth();
                               var6 = -1;
                               if (param2 < var7) {
@@ -460,7 +460,7 @@ final class BitmapFontMetrics {
                                   break regionExit1;
                                 }
                                 try {
-                                  int var21_int = td.a((CharSequence) ((Object) var20.substring(4)), (byte) 38);
+                                  int var21_int = GuestPlayPromptState.parseDecimalInteger((CharSequence) ((Object) var20.substring(4)), (byte) 38);
                                   var12 = -1;
                                   var18 = var18 + inlineImages[var21_int].getFullWidth();
                                   decompiledRegionSelector0 = false;
@@ -722,7 +722,7 @@ final class BitmapFontMetrics {
                     stackIn_49_1 = -33;
                     if (stackIn_49_0 != stackIn_49_1 && (var10Lifetime2 != 160 ||
                       var12)) {
-                      this.pairKerning[var9Lifetime2][var10Lifetime2] = (byte)sb.a(var8, var10Lifetime2, -1, var5, var6, var7, var9Lifetime2, this.glyphAdvances);
+                      this.pairKerning[var9Lifetime2][var10Lifetime2] = (byte)HardwareTextureCache.measureGlyphKerning(var8, var10Lifetime2, -1, var5, var6, var7, var9Lifetime2, this.glyphAdvances);
                     }
                     var10Lifetime2++;
                   }

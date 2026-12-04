@@ -28,7 +28,7 @@ abstract class ArchiveNetworkClient {
         return OpenGlIndexBuffer.field_q;
     }
 
-    public static void d(int param0) {
+    public static void clearArchiveNetworkSharedReferences(int param0) {
         field_f = null;
         field_i = null;
         field_q = null;
@@ -95,7 +95,7 @@ abstract class ArchiveNetworkClient {
         }
         if (InstrumentPatch.field_m != null) {
           InstrumentPatch.field_m.closeDialog((byte) 9);
-          String var2 = ka.a(param0 ^ 118);
+          String var2 = ClientConnectionAndThemeState.getLoginIdentifierPrefill(param0 ^ 118);
           if (param0 != -21) {
             field_i = (TextureCombineSource) null;
             OpenGlMaterialEffectManager.field_b = new LoginPanel(var2, (String) null, true, false, false);
@@ -110,7 +110,7 @@ abstract class ArchiveNetworkClient {
           ClientException.field_d.finishResize((byte) 85);
           return;
         }
-        String var3 = ka.a(param0 ^ 118);
+        String var3 = ClientConnectionAndThemeState.getLoginIdentifierPrefill(param0 ^ 118);
         if (param0 == -21) {
           OpenGlMaterialEffectManager.field_b = new LoginPanel(var3, (String) null, true, false, false);
           AgeValidator.field_f.showDialog(ClientException.field_d, 0);

@@ -10,10 +10,10 @@ final class VertexDataBuffer extends PacketBuffer {
 
     final static void a(int param0, int param1, PcmStreamMixer param2, ResourceArchive param3) {
         try {
-          BufferElementType.field_k = SectorCacheStore.a(113) * param0 / 1000;
-          op.a(20786, param3);
-          hn.a(param3, true);
-          tr.a(param3, (byte) -88);
+          BufferElementType.field_k = SectorCacheStore.getFrameRateLimit(113) * param0 / 1000;
+          LoginCredentialsAndLogoAudio.loadPublisherLogoSound(20786, param3);
+          AchievementDescriptionsAndLogoMeshes.a(param3, true);
+          SavedGameListAndBlendState.a(param3, (byte) -88);
           FramePresentationException.a(false);
           if (param1 <= 17) {
             field_l = (OpenGlTextureCombineMode) null;
@@ -26,18 +26,18 @@ final class VertexDataBuffer extends PacketBuffer {
     }
 
     final static void initializePunctuationKeyMappings(int param0) {
-        so.field_d[61] = 27;
-        so.field_d[47] = 73;
-        so.field_d[192] = 28;
-        so.field_d[520] = 59;
-        so.field_d[222] = 58;
-        so.field_d[92] = 74;
-        so.field_d[91] = 42;
-        so.field_d[46] = 72;
-        so.field_d[59] = 57;
-        so.field_d[44] = 71;
-        so.field_d[93] = 43;
-        so.field_d[45] = 26;
+        AchievementsAndPreviousLabels.field_d[61] = 27;
+        AchievementsAndPreviousLabels.field_d[47] = 73;
+        AchievementsAndPreviousLabels.field_d[192] = 28;
+        AchievementsAndPreviousLabels.field_d[520] = 59;
+        AchievementsAndPreviousLabels.field_d[222] = 58;
+        AchievementsAndPreviousLabels.field_d[92] = 74;
+        AchievementsAndPreviousLabels.field_d[91] = 42;
+        AchievementsAndPreviousLabels.field_d[46] = 72;
+        AchievementsAndPreviousLabels.field_d[59] = 57;
+        AchievementsAndPreviousLabels.field_d[44] = 71;
+        AchievementsAndPreviousLabels.field_d[93] = 43;
+        AchievementsAndPreviousLabels.field_d[45] = 26;
         if (param0 >= -119) {
           menuActionLabels = (String[]) null;
         }

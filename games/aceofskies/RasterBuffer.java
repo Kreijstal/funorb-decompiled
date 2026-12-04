@@ -4,12 +4,12 @@
 abstract class RasterBuffer {
     static SecondaryKeyHashTable field_a;
     int[] field_e;
-    static eg field_f;
+    static ConnectionStage field_f;
     int field_b;
     int field_c;
     java.awt.Image field_d;
 
-    final static PcmStreamMixer c(byte param0) {
+    final static PcmStreamMixer getPcmMixer(byte param0) {
         if (param0 > -61) {
           RasterBuffer.clearStaticReferences((byte) 38);
           return GameAudioAndLoadingImageState.pcmMixer;
@@ -22,7 +22,7 @@ abstract class RasterBuffer {
     final void setAsRasterTarget(int param0) {
         SoftwareRasterizer.setRasterTarget(this.field_e, this.field_c, this.field_b);
         if (param0 != -12595) {
-          field_f = (eg) null;
+          field_f = (ConnectionStage) null;
         }
     }
 
@@ -32,15 +32,15 @@ abstract class RasterBuffer {
         field_a = null;
     }
 
-    final static void b(byte param0) {
+    final static void showGuestPlayConfirmation(byte param0) {
         ClientException.field_d.replaceContent(new GuestPlayConfirmationForm(), -30244);
         if (param0 >= -21) {
-          s var2 = (s) null;
-          RasterBuffer.a(19, (s) null);
+          SavedGameEntry var2 = (SavedGameEntry) null;
+          RasterBuffer.a(19, (SavedGameEntry) null);
         }
     }
 
-    final static void a(int param0, s param1) {
+    final static void a(int param0, SavedGameEntry param1) {
         String stackIn_20_2 = null;
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
@@ -49,8 +49,8 @@ abstract class RasterBuffer {
           }
           if (param0 != param1.field_a ||
             0 != param1.field_b) {
-            for (int var2_int = 0; dd.field_a > var2_int; var2_int++) {
-              s var3 = ve.field_b[var2_int];
+            for (int var2_int = 0; AgeAndCancelLabels.field_a > var2_int; var2_int++) {
+              SavedGameEntry var3 = LoginIdentifierAndAudioState.field_b[var2_int];
               if (2 == var3.field_f &&
                 param1.field_a == var3.field_a &&
                 var3.field_b == param1.field_b) {
@@ -60,7 +60,7 @@ abstract class RasterBuffer {
           }
           if (param1.field_k == null) {
           }
-          tr.a(param1, param0 - 96);
+          SavedGameListAndBlendState.a(param1, param0 - 96);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -79,6 +79,6 @@ abstract class RasterBuffer {
     abstract void initialize(byte param0, int param1, int param2, java.awt.Component param3);
 
     static {
-        field_f = new eg();
+        field_f = new ConnectionStage();
     }
 }

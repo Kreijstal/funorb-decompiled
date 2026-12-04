@@ -197,9 +197,9 @@ class UiWidget extends IntrusiveNode {
           }
           break;
         }
-        String var5 = PasswordValidator.c((byte) -125);
+        String var5 = PasswordValidator.getVisibleTooltipText((byte) -125);
         if (var5 != null) {
-          ArchiveRequest.field_n.drawTooltip(10066329, var5, SpriteState.field_o, we.field_c);
+          ArchiveRequest.field_n.drawTooltip(10066329, var5, SpriteState.field_o, AccountTermsNoticeState.field_c);
         }
     }
 
@@ -230,7 +230,7 @@ class UiWidget extends IntrusiveNode {
         int stackIn_5_1 = 0;
         String stackIn_17_2 = null;
         try {
-          boolean var5_int = (this.containsPointer(HardwareUnlitEffect.field_g, param2, -98, param3, ic.field_b));
+          boolean var5_int = (this.containsPointer(HardwareUnlitEffect.field_g, param2, -98, param3, EndGameCaptionState.field_b));
           if (param0 <= 13) {
             this.processPointerInput(117, true, 91, true);
           }
@@ -386,88 +386,88 @@ class UiWidget extends IntrusiveNode {
             OpenGlShaderObject.pressedMouseButton != 0) {
             this.blur(7398);
           }
-          fp.field_g = vu.heldMouseButton;
-          qs.a(-6939, this.getTooltipText((byte) -123));
+          QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
-        if (nh.field_e == 0) {
+        if (AccountInputAndTooltipState.field_e == 0) {
           if (OpenGlShaderObject.pressedMouseButton == 0) {
-            if (vu.heldMouseButton != 0) {
-              fp.field_g = vu.heldMouseButton;
-              qs.a(-6939, this.getTooltipText((byte) -123));
+            if (RendererContextState.heldMouseButton != 0) {
+              QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+              TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
               return param3;
             }
-            if (fp.field_g == 0) {
-              fp.field_g = vu.heldMouseButton;
-              qs.a(-6939, this.getTooltipText((byte) -123));
+            if (QueuedGameValueRequest.field_g == 0) {
+              QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+              TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
               return param3;
             }
-            this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
-            DraggableWidgetContainer var7 = mm.field_a;
+            this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
+            DraggableWidgetContainer var7 = ActiveWidgetDragState.field_a;
             if (var7 != null) {
               if (var7.field_o instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var7.field_o)).widgetDropped(var7, -16073, (DropTargetWidgetContainer) null);
               }
-              mm.field_a = null;
+              ActiveWidgetDragState.field_a = null;
             }
-            fp.field_g = vu.heldMouseButton;
-            qs.a(-6939, this.getTooltipText((byte) -123));
+            QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
-          if (this.pointerPressed(34, param2, ln.field_c, OpenGlShaderObject.pressedMouseButton, param0, this, lq.field_a)) {
+          if (this.pointerPressed(34, param2, PasswordInstructionsAndReloadLabels.field_c, OpenGlShaderObject.pressedMouseButton, param0, this, AppletCookieAndAudioGroupSupport.field_a)) {
             param3 = false;
           } else if (var5) {
             this.blur(7398);
-            if (vu.heldMouseButton != 0) {
-              fp.field_g = vu.heldMouseButton;
-              qs.a(-6939, this.getTooltipText((byte) -123));
+            if (RendererContextState.heldMouseButton != 0) {
+              QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+              TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
               return param3;
             }
-            if (fp.field_g == 0) {
-              fp.field_g = vu.heldMouseButton;
-              qs.a(-6939, this.getTooltipText((byte) -123));
+            if (QueuedGameValueRequest.field_g == 0) {
+              QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+              TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
               return param3;
             }
-            this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
-            DraggableWidgetContainer var8 = mm.field_a;
+            this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
+            DraggableWidgetContainer var8 = ActiveWidgetDragState.field_a;
             if (var8 != null) {
               if (var8.field_o instanceof WidgetDropListener) {
                 ((WidgetDropListener) (var8.field_o)).widgetDropped(var8, -16073, (DropTargetWidgetContainer) null);
               }
-              mm.field_a = null;
+              ActiveWidgetDragState.field_a = null;
             }
-            fp.field_g = vu.heldMouseButton;
-            qs.a(-6939, this.getTooltipText((byte) -123));
+            QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
-          if (vu.heldMouseButton != 0) {
-            fp.field_g = vu.heldMouseButton;
-            qs.a(-6939, this.getTooltipText((byte) -123));
+          if (RendererContextState.heldMouseButton != 0) {
+            QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
-          if (fp.field_g == 0) {
-            fp.field_g = vu.heldMouseButton;
-            qs.a(-6939, this.getTooltipText((byte) -123));
+          if (QueuedGameValueRequest.field_g == 0) {
+            QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
-          this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
-          DraggableWidgetContainer var9 = mm.field_a;
+          this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
+          DraggableWidgetContainer var9 = ActiveWidgetDragState.field_a;
           DraggableWidgetContainer var6 = var9;
           if (var9 != null) {
             if (var9.field_o instanceof WidgetDropListener) {
               ((WidgetDropListener) (var9.field_o)).widgetDropped(var9, -16073, (DropTargetWidgetContainer) null);
             }
-            mm.field_a = null;
+            ActiveWidgetDragState.field_a = null;
           }
-          fp.field_g = vu.heldMouseButton;
-          qs.a(-6939, this.getTooltipText((byte) -123));
+          QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
         if (var5) {
           Object stackIn_49_0 = this;
           int stackIn_49_1 = HardwareUnlitEffect.field_g;
-          int stackIn_49_2 = ic.field_b;
-          int stackIn_49_3 = nh.field_e;
+          int stackIn_49_2 = EndGameCaptionState.field_b;
+          int stackIn_49_3 = AccountInputAndTooltipState.field_e;
           int stackIn_49_4 = param2;
           int stackIn_49_5 = param0;
           Object stackIn_49_6 = this;
@@ -483,75 +483,75 @@ class UiWidget extends IntrusiveNode {
           this.handleWheel(stackIn_49_1, stackIn_49_2, stackIn_49_3, stackIn_49_4, stackIn_49_5, this, stackIn_50_7);
         }
         if (OpenGlShaderObject.pressedMouseButton == 0) {
-          if (vu.heldMouseButton != 0) {
-            fp.field_g = vu.heldMouseButton;
-            qs.a(-6939, this.getTooltipText((byte) -123));
+          if (RendererContextState.heldMouseButton != 0) {
+            QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
-          if (fp.field_g == 0) {
-            fp.field_g = vu.heldMouseButton;
-            qs.a(-6939, this.getTooltipText((byte) -123));
+          if (QueuedGameValueRequest.field_g == 0) {
+            QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
-          this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
-          DraggableWidgetContainer var10 = mm.field_a;
+          this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
+          DraggableWidgetContainer var10 = ActiveWidgetDragState.field_a;
           DraggableWidgetContainer var6Lifetime1 = var10;
           if (var10 != null) {
             if (var10.field_o instanceof WidgetDropListener) {
               ((WidgetDropListener) (var10.field_o)).widgetDropped(var10, -16073, (DropTargetWidgetContainer) null);
             }
-            mm.field_a = null;
+            ActiveWidgetDragState.field_a = null;
           }
-          fp.field_g = vu.heldMouseButton;
-          qs.a(-6939, this.getTooltipText((byte) -123));
+          QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
-        if (this.pointerPressed(34, param2, ln.field_c, OpenGlShaderObject.pressedMouseButton, param0, this, lq.field_a)) {
+        if (this.pointerPressed(34, param2, PasswordInstructionsAndReloadLabels.field_c, OpenGlShaderObject.pressedMouseButton, param0, this, AppletCookieAndAudioGroupSupport.field_a)) {
           param3 = false;
         } else if (var5) {
           this.blur(7398);
-          if (vu.heldMouseButton != 0) {
-            fp.field_g = vu.heldMouseButton;
-            qs.a(-6939, this.getTooltipText((byte) -123));
+          if (RendererContextState.heldMouseButton != 0) {
+            QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
-          if (fp.field_g == 0) {
-            fp.field_g = vu.heldMouseButton;
-            qs.a(-6939, this.getTooltipText((byte) -123));
+          if (QueuedGameValueRequest.field_g == 0) {
+            QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+            TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
             return param3;
           }
-          this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
-          DraggableWidgetContainer var12 = mm.field_a;
+          this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
+          DraggableWidgetContainer var12 = ActiveWidgetDragState.field_a;
           if (var12 != null) {
             if (var12.field_o instanceof WidgetDropListener) {
               ((WidgetDropListener) (var12.field_o)).widgetDropped(var12, -16073, (DropTargetWidgetContainer) null);
             }
-            mm.field_a = null;
+            ActiveWidgetDragState.field_a = null;
           }
-          fp.field_g = vu.heldMouseButton;
-          qs.a(-6939, this.getTooltipText((byte) -123));
+          QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
-        if (vu.heldMouseButton != 0) {
-          fp.field_g = vu.heldMouseButton;
-          qs.a(-6939, this.getTooltipText((byte) -123));
+        if (RendererContextState.heldMouseButton != 0) {
+          QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
-        if (fp.field_g == 0) {
-          fp.field_g = vu.heldMouseButton;
-          qs.a(-6939, this.getTooltipText((byte) -123));
+        if (QueuedGameValueRequest.field_g == 0) {
+          QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+          TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
           return param3;
         }
-        this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, ic.field_b, this, (byte) 91);
-        DraggableWidgetContainer var13 = mm.field_a;
+        this.pointerReleased(param2, param0, HardwareUnlitEffect.field_g, EndGameCaptionState.field_b, this, (byte) 91);
+        DraggableWidgetContainer var13 = ActiveWidgetDragState.field_a;
         if (var13 != null) {
           if (var13.field_o instanceof WidgetDropListener) {
             ((WidgetDropListener) (var13.field_o)).widgetDropped(var13, -16073, (DropTargetWidgetContainer) null);
           }
-          mm.field_a = null;
+          ActiveWidgetDragState.field_a = null;
         }
-        fp.field_g = vu.heldMouseButton;
-        qs.a(-6939, this.getTooltipText((byte) -123));
+        QueuedGameValueRequest.field_g = RendererContextState.heldMouseButton;
+        TooltipTimingAndCalendarState.a(-6939, this.getTooltipText((byte) -123));
         return param3;
     }
 

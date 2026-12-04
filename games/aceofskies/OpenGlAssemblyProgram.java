@@ -25,18 +25,18 @@ final class OpenGlAssemblyProgram {
             jaggl.OpenGL.glAttachObjectARB(var3_long, param2[var5].field_c);
           }
           jaggl.OpenGL.glLinkProgramARB(var3_long);
-          jaggl.OpenGL.glGetObjectParameterivARB(var3_long, 35714, ee.field_d, 0);
-          if (ee.field_d[param0] == 0) {
-            if (ee.field_d[0] == 0) {
+          jaggl.OpenGL.glGetObjectParameterivARB(var3_long, 35714, LegacyOpenGlCubeTextureProvider.field_d, 0);
+          if (LegacyOpenGlCubeTextureProvider.field_d[param0] == 0) {
+            if (LegacyOpenGlCubeTextureProvider.field_d[0] == 0) {
               System.out.println("Shader linking failed:");
             }
-            jaggl.OpenGL.glGetObjectParameterivARB(var3_long, 35716, ee.field_d, 1);
-            if (1 < ee.field_d[1]) {
-              byte[] var11 = new byte[ee.field_d[1]];
-              jaggl.OpenGL.glGetInfoLogARB(var3_long, ee.field_d[1], ee.field_d, 0, var11, 0);
+            jaggl.OpenGL.glGetObjectParameterivARB(var3_long, 35716, LegacyOpenGlCubeTextureProvider.field_d, 1);
+            if (1 < LegacyOpenGlCubeTextureProvider.field_d[1]) {
+              byte[] var11 = new byte[LegacyOpenGlCubeTextureProvider.field_d[1]];
+              jaggl.OpenGL.glGetInfoLogARB(var3_long, LegacyOpenGlCubeTextureProvider.field_d[1], LegacyOpenGlCubeTextureProvider.field_d, 0, var11, 0);
               System.out.println(new String(var11));
             }
-            if (ee.field_d[0] == 0) {
+            if (LegacyOpenGlCubeTextureProvider.field_d[0] == 0) {
               int var7 = 0;
               int var5Lifetime1 = var7;
               while (var7 < param2.length) {
@@ -74,7 +74,7 @@ final class OpenGlAssemblyProgram {
         if (!QuickChatParameterTypes.field_b) {
           throw new IllegalStateException();
         }
-        nq.field_a = true;
+        ConfirmPasswordLabelState.field_a = true;
         DisplayNameSelectionPanel.a(false, param0 ^ param0);
         SoundCache.field_d = 0;
     }
@@ -95,7 +95,7 @@ final class OpenGlAssemblyProgram {
     }
 
     protected final void finalize() throws Throwable {
-        this.field_b.c(110, this.field_d);
+        this.field_b.queueHardwareAssemblyProgramDeletion(110, this.field_d);
         super.finalize();
     }
 

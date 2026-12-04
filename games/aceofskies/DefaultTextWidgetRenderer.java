@@ -30,7 +30,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         int var11 = 0;
         int var13 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          fp.a((byte) 39, param6.field_h + param0, param6.field_n + (param0 + param6.field_h), param6.field_q + param1 + param6.field_p, param6.field_p + param1);
+          QueuedGameValueRequest.pushAndIntersectRasterClip((byte) 39, param6.field_h + param0, param6.field_n + (param0 + param6.field_h), param6.field_q + param1 + param6.field_p, param6.field_p + param1);
           if (param2 != -28524415) {
             this.field_g = -12;
           }
@@ -64,7 +64,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               this.field_i.drawText(this.resolveDisplayText(param6, -99), this.getUnalignedTextOriginX(param6, 103, param1, param5), var11 + this.getUnalignedTextOriginY((byte) -24, param3, param0, param6), param7, param4);
             }
           }
-          sl.c(2765);
+          FramedTextFieldPainter.c(2765);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -152,13 +152,13 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static void a(int param0, byte param1) {
-        ji.field_a = pb.field_b[param0];
+    final static void selectLocalizedLoadingText(int param0, byte param1) {
+        SpriteWidthAndTextureCoordinateState.field_a = UpdateConnectionTextAndLoginModulus.field_b[param0];
         ModalDialog.field_w = VertexDataBuffer.field_o[param0];
         if (param1 != -44) {
           return;
         }
-        dt.field_b = ProgressDialog.field_J[param0];
+        MusicAndSampleBankState.field_b = ProgressDialog.field_J[param0];
     }
 
     public final int getTextAreaWidth(UiWidget param0, int param1) {
@@ -207,9 +207,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             stackIn_7_3 = var13.field_b[var7 + 1].field_f;
           }
           int var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
-          fp.a((byte) 108, param2 + param4.field_h, param4.field_h + param2 + param4.field_n, param4.field_q + (param1 + param4.field_p), param4.field_p + param1);
-          ArchiveRequest.field_n.a(this.field_d, var11, var10, var10, 13053, var12);
-          sl.c(2765);
+          QueuedGameValueRequest.pushAndIntersectRasterClip((byte) 108, param2 + param4.field_h, param4.field_h + param2 + param4.field_n, param4.field_q + (param1 + param4.field_p), param4.field_p + param1);
+          ArchiveRequest.field_n.drawWidgetLine(this.field_d, var11, var10, var10, 13053, var12);
+          FramedTextFieldPainter.c(2765);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -287,7 +287,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             int var9 = param0;
             int var10 = param2;
             for (int var11 = param6; param5 > var11; var11++) {
-              int var12 = uf.field_d[var11];
+              int var12 = WidgetMenuEntryAndDisplayState.field_d[var11];
               if (param3) {
                 stackIn_25_0 = DualLinkDequeIterator.field_c[var12];
               } else {
@@ -295,10 +295,10 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               }
               int var13 = stackIn_25_0;
               if (var13 > var7_int) {
-                uf.field_d[var11] = uf.field_d[var8];
+                WidgetMenuEntryAndDisplayState.field_d[var11] = WidgetMenuEntryAndDisplayState.field_d[var8];
                 int incrementValue$0 = var8;
                 var8++;
-                uf.field_d[incrementValue$0] = var12;
+                WidgetMenuEntryAndDisplayState.field_d[incrementValue$0] = var12;
                 if (var9 > var13) {
                   var9 = var13;
                 }
@@ -315,11 +315,11 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           }
           for (int var7_intLifetime1 = -1 + param5; var7_intLifetime1 > param6; var7_intLifetime1--) {
             for (int var8Lifetime1 = param6; var7_intLifetime1 > var8Lifetime1; var8Lifetime1++) {
-              int var9Lifetime1 = uf.field_d[var8Lifetime1];
-              int var10Lifetime1 = uf.field_d[var8Lifetime1 + 1];
-              if (jf.a(var10Lifetime1, param3, (byte) 67, var9Lifetime1)) {
-                uf.field_d[var8Lifetime1] = var10Lifetime1;
-                uf.field_d[1 + var8Lifetime1] = var9Lifetime1;
+              int var9Lifetime1 = WidgetMenuEntryAndDisplayState.field_d[var8Lifetime1];
+              int var10Lifetime1 = WidgetMenuEntryAndDisplayState.field_d[var8Lifetime1 + 1];
+              if (CheckboxPainter.shouldRankStatisticsRowFirst(var10Lifetime1, param3, (byte) 67, var9Lifetime1)) {
+                WidgetMenuEntryAndDisplayState.field_d[var8Lifetime1] = var10Lifetime1;
+                WidgetMenuEntryAndDisplayState.field_d[1 + var8Lifetime1] = var9Lifetime1;
               }
             }
           }
@@ -570,7 +570,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             int var11 = var8.getLineIndexForTextOffset(1, var9);
             int var12 = var8.getLineIndexForTextOffset(1, var10);
-            fp.a((byte) 73, param4.field_h + param2, param4.field_n + (param2 + param4.field_h), param4.field_q + param3 + param4.field_p, param4.field_p + param3);
+            QueuedGameValueRequest.pushAndIntersectRasterClip((byte) 73, param4.field_h + param2, param4.field_n + (param2 + param4.field_h), param4.field_q + param3 + param4.field_p, param4.field_p + param3);
             for (int var13 = var11; var12 >= var13; var13++) {
               TextLineMetrics var14 = var8.field_b[var13];
               if (var13 == var11) {
@@ -587,9 +587,9 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
                 stackIn_18_0 = 0;
               }
               int var16 = stackIn_18_0;
-              ArchiveRequest.field_n.a(var16 - var15, var14.field_f + this.field_a + (param4.field_h + param2 + param4.field_l), this.field_j, this.getUnalignedTextOriginX(param4, 95, param3, var15), this.field_j >>> 24, (byte) -54, var14.field_d);
+              ArchiveRequest.field_n.fillWidgetRectangleAlpha(var16 - var15, var14.field_f + this.field_a + (param4.field_h + param2 + param4.field_l), this.field_j, this.getUnalignedTextOriginX(param4, 95, param3, var15), this.field_j >>> 24, (byte) -54, var14.field_d);
             }
-            sl.c(2765);
+            FramedTextFieldPainter.c(2765);
             return;
           }
           return;

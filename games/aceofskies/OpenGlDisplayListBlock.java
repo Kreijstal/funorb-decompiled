@@ -21,7 +21,7 @@ final class OpenGlDisplayListBlock {
         }
     }
 
-    final static boolean a(int param0, int param1, int param2) {
+    final static boolean hasVertexLayoutFlag2048(int param0, int param1, int param2) {
         if (param1 == 2) {
           return (param2 & 2048) != 0 ? true : false;
         }
@@ -36,7 +36,7 @@ final class OpenGlDisplayListBlock {
         AgeValidator.field_f.drawAllLayers(0, 0, 0);
     }
 
-    public static void a(boolean param0) {
+    public static void clearDisplayListSharedReference(boolean param0) {
         field_d = null;
         if (!param0) {
           OpenGlDisplayListBlock.a(false, 22);
@@ -44,7 +44,7 @@ final class OpenGlDisplayListBlock {
     }
 
     final static void c(boolean param0) {
-        kh.field_a = param0 ? true : false;
+        MonotonicClientClock.field_a = param0 ? true : false;
         GraphicsMemoryHeap.registerMenuLayout(34, new int[]{0, 19, 3, 22, 2, 14, 11}, 220, 210, 0, 430, (byte) -67);
         GlyphMask.menuScreens[0] = new MenuScreen(0);
     }

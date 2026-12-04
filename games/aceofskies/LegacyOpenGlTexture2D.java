@@ -294,7 +294,7 @@ class LegacyOpenGlTexture2D extends FixedFunctionOpenGlTexture {
             decompiledSharedTail0 = ((var15));
           }
           if (decompiledSharedTail0) {
-            pu.a((byte) -55, param7, param2, param6, param1, param4, param3);
+            SpriteDecodeWidthAndCanvasPaintState.a((byte) -55, param7, param2, param6, param1, param4, param3);
             this.markMipmapsPresent(true, false);
           }
           jaggl.OpenGL.glPixelStorei(3317, 4);

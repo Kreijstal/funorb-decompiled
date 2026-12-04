@@ -236,7 +236,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
         }
     }
 
-    final static void a(String param0, String param1, long param2, java.applet.Applet param3, int param4) {
+    final static void writeBrowserCookie(String param0, String param1, long param2, java.applet.Applet param3, int param4) {
         try {
           String stackIn_10_2 = null;
           String stackIn_13_2 = null;
@@ -254,7 +254,7 @@ final class CrossfadingMidiPcmStream extends PcmStream {
               if (param2 < (long)param4) {
                 var7Lifetime4 = var9 + "; Discard;";
               } else {
-                var7Lifetime4 = var9 + "; Expires=" + bt.formatCookieExpiryDate(false, 1000L * param2 + kh.correctedCurrentTimeMillis(-83)) + "; Max-Age=" + param2;
+                var7Lifetime4 = var9 + "; Expires=" + InstructionsAndAccountPromptText.formatCookieExpiryDate(false, 1000L * param2 + MonotonicClientClock.correctedCurrentTimeMillis(-83)) + "; Max-Age=" + param2;
               }
               JavaScriptBridge.evaluate(param3, -7012, "document.cookie=\"" + var7Lifetime4 + "\"");
             } catch (java.lang.Throwable decompiledCaughtParameter0) {

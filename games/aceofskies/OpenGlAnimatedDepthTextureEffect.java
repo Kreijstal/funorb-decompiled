@@ -3,7 +3,7 @@
  */
 final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
     static DefaultTextWidgetRenderer field_j;
-    private qe field_f;
+    private LegacyOpenGlWaterTextureBank field_f;
     static ResourceArchive field_h;
     private LegacyOpenGlTexture1D field_d;
     static TextureCoordinateGenerationMode field_g;
@@ -67,7 +67,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
         }
     }
 
-    final static FrameTimer c(int param0) {
+    final static FrameTimer createNanoFrameTimer(int param0) {
         if (param0 == 8194) {
           return (FrameTimer) ((Object) new NanoFrameTimer());
         }
@@ -132,7 +132,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
           jaggl.OpenGL.glLoadIdentity();
           jaggl.OpenGL.glTexGenfv(8192, 9474, OpenGlRenderer.field_Ub, 0);
           jaggl.OpenGL.glPopMatrix();
-          this.field_a.a(0.5f, (float)this.field_a.field_C, 61);
+          this.field_a.setOpenGlFogDistanceInputs(0.5f, (float)this.field_a.field_C, 61);
           this.field_a.bindTextureOnActiveStage(this.field_d, 1);
           this.field_a.selectOpenGlTextureUnit(false, 0);
         }
@@ -152,7 +152,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
         return true;
     }
 
-    OpenGlAnimatedDepthTextureEffect(OpenGlRenderer param0, qe param1) {
+    OpenGlAnimatedDepthTextureEffect(OpenGlRenderer param0, LegacyOpenGlWaterTextureBank param1) {
         super(param0);
         try {
           this.field_f = param1;
@@ -170,7 +170,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
           if (!(this.field_a.field_C <= 0)) {
             this.field_a.selectOpenGlTextureUnit(false, 1);
             this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
-            this.field_a.a(1.0f, 0.0f, 62);
+            this.field_a.setOpenGlFogDistanceInputs(1.0f, 0.0f, 62);
             this.field_a.selectOpenGlTextureUnit(false, 0);
           }
           this.field_a.setTextureCombineOperations(8448, -26625, 8448);
@@ -184,7 +184,7 @@ final class OpenGlAnimatedDepthTextureEffect extends OpenGlMaterialEffect {
         if (!(this.field_a.field_C <= 0)) {
           this.field_a.selectOpenGlTextureUnit(false, 1);
           this.field_a.bindTextureOnActiveStage((FixedFunctionOpenGlTexture) null, 1);
-          this.field_a.a(1.0f, 0.0f, 62);
+          this.field_a.setOpenGlFogDistanceInputs(1.0f, 0.0f, 62);
           this.field_a.selectOpenGlTextureUnit(false, 0);
         }
         this.field_a.setTextureCombineOperations(8448, -26625, 8448);

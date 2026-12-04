@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ContactListEntry extends di {
+final class ContactListEntry extends ContactRecordBase {
     static IntrusiveDeque field_eb;
     int field_cb;
     String field_bb;
@@ -47,7 +47,7 @@ final class ContactListEntry extends di {
     }
 
     ContactListEntry() {
-        super(0L, (di) null);
+        super(0L, (ContactRecordBase) null);
     }
 
     static {

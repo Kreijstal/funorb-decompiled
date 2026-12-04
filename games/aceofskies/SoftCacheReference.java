@@ -22,7 +22,7 @@ final class SoftCacheReference extends CacheReference {
     }
 
     final static void a(int param0, int param1, byte param2) {
-        ri.field_a = param1;
+        TooltipCenterXState.field_a = param1;
         if (param2 < 22) {
           SoftCacheReference.a(127, -101, (byte) 75);
           Aircraft.field_o = param0;
@@ -52,20 +52,20 @@ final class SoftCacheReference extends CacheReference {
         int var2 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (!RenderStateStack.hasActiveWindow((byte) 102)) {
-            if (null != jf.field_a &&
-              jf.field_a.field_b) {
-              tt.b(-32546);
-              hr.field_e.showDialog(new FullscreenStatusDialog(hr.field_e, OpenGlIndexBuffer.field_r), 0);
+            if (null != CheckboxPainter.field_a &&
+              CheckboxPainter.field_a.field_b) {
+              FullscreenFocusNoticeAndAudioState.exitFullscreen(-32546);
+              HardwareCubeTextureProvider.field_e.showDialog(new FullscreenStatusDialog(HardwareCubeTextureProvider.field_e, OpenGlIndexBuffer.field_r), 0);
             }
             return;
           }
-          hr.field_e.processPointerInput(OpenGlRectangleTexture.field_l, true, qo.field_d, true);
-          hr.field_e.advanceDialogs((byte) 33);
+          HardwareCubeTextureProvider.field_e.processPointerInput(OpenGlRectangleTexture.field_l, true, DialogFontAndRenderState.field_d, true);
+          HardwareCubeTextureProvider.field_e.advanceDialogs((byte) 33);
           if (param0 < 120) {
             return;
           }
           while (NameSuggestionsPanel.a((byte) -127)) {
-            hr.field_e.processKeyInput(108, AccountServiceResult.field_e, OpenGlAnimatedTextureProgramEffect.lastKeyCode);
+            HardwareCubeTextureProvider.field_e.processKeyInput(108, AccountServiceResult.field_e, OpenGlAnimatedTextureProgramEffect.lastKeyCode);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -60,17 +60,17 @@ final class CachedArchiveProvider extends ArchiveProvider {
             return null;
           }
           if (param1 != 17680) {
-            CachedArchiveProvider.b((byte) -26);
+            CachedArchiveProvider.clearCachedArchiveProviderSharedReferences((byte) -26);
           }
           CharSequence var5 = (CharSequence) ((Object) param0);
-          String var2 = vu.normalizePlayerName(param1 ^ 17773, var5);
+          String var2 = RendererContextState.normalizePlayerName(param1 ^ 17773, var5);
           if (var2 == null) {
             var2 = param0;
           }
           ContactListEntry var3 = (ContactListEntry) (HardwareRendererNativeHeap.field_g.firstWithKey(param1 - 17556, (long)var2.hashCode()));
           while (var3 != null) {
             CharSequence var6 = (CharSequence) ((Object) var3.field_I);
-            String var4 = vu.normalizePlayerName(125, var6);
+            String var4 = RendererContextState.normalizePlayerName(125, var6);
             if (var4 == null) {
               var4 = var3.field_I;
             }
@@ -155,7 +155,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
     }
 
     final static void b(boolean param0) {
-        GuestPlayConfirmationForm.a(1, param0, nh.field_b, FixedFunctionOpenGlTexture.field_e);
+        GuestPlayConfirmationForm.a(1, param0, AccountInputAndTooltipState.field_b, FixedFunctionOpenGlTexture.field_e);
         HardwareTextureFallbackEffect.field_f = true;
     }
 
@@ -259,7 +259,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
                 }
                 decompiledFrameRemainder0 = (this.field_i);
                 if (decompiledFrameRemainder0 &&
-                  (decompiledFrameRemainder0 = !(this.field_x > kh.correctedCurrentTimeMillis(-106)))) {
+                  (decompiledFrameRemainder0 = !(this.field_x > MonotonicClientClock.correctedCurrentTimeMillis(-106)))) {
                   ArchiveRequest var2 = (ArchiveRequest) (this.field_v.firstForIteration(false));
                   while (var2 != null) {
                     if (!var2.field_p) {
@@ -292,7 +292,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
           }
           decompiledFrameRemainder0 = (this.field_i);
           if (decompiledFrameRemainder0 &&
-            (decompiledFrameRemainder0 = !(this.field_x > kh.correctedCurrentTimeMillis(-106)))) {
+            (decompiledFrameRemainder0 = !(this.field_x > MonotonicClientClock.correctedCurrentTimeMillis(-106)))) {
             ArchiveRequest var2Lifetime1 = (ArchiveRequest) (this.field_v.firstForIteration(false));
             while (var2Lifetime1 != null) {
               if (!var2Lifetime1.field_p) {
@@ -310,7 +310,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
           }
         }
         if (decompiledFrameRemainder0) {
-          this.field_x = 1000L + kh.correctedCurrentTimeMillis(-95);
+          this.field_x = 1000L + MonotonicClientClock.correctedCurrentTimeMillis(-95);
         }
 
     }
@@ -386,7 +386,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
         return this.field_m;
     }
 
-    public static void b(byte param0) {
+    public static void clearCachedArchiveProviderSharedReferences(byte param0) {
         field_f = null;
         sharedFontMetricsArchive = null;
         field_r = null;
@@ -560,11 +560,11 @@ final class CachedArchiveProvider extends ArchiveProvider {
         int var28 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param0 > 0 &&
-            !mg.isPowerOfTwoOrZero(param0, (byte) 23)) {
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param0, (byte) 23)) {
             throw new IllegalArgumentException("");
           }
           if (param1 > 0 &&
-            !mg.isPowerOfTwoOrZero(param1, (byte) 10)) {
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param1, (byte) 10)) {
             throw new IllegalArgumentException("");
           }
           if (param3 != 32993) {
@@ -613,7 +613,7 @@ final class CachedArchiveProvider extends ArchiveProvider {
                 var22 = var22 + (var19 & 255);
                 int incrementValue$4 = var15;
                 var15++;
-                var13[incrementValue$4] = TextFieldValidator.bitwiseOr(TextFieldValidator.bitwiseOr(pg.bitwiseAnd(var21, 1020) << 6, TextFieldValidator.bitwiseOr(pg.bitwiseAnd(var20, 1020) << 14, pg.bitwiseAnd(-16777216, var23 << 22))), pg.bitwiseAnd(1020, var22) >> 2);
+                var13[incrementValue$4] = TextFieldValidator.bitwiseOr(TextFieldValidator.bitwiseOr(CanvasListenerRegistration.bitwiseAnd(var21, 1020) << 6, TextFieldValidator.bitwiseOr(CanvasListenerRegistration.bitwiseAnd(var20, 1020) << 14, CanvasListenerRegistration.bitwiseAnd(-16777216, var23 << 22))), CanvasListenerRegistration.bitwiseAnd(1020, var22) >> 2);
               }
               var24 = var24 + param0;
               var25 = var25 + param0;

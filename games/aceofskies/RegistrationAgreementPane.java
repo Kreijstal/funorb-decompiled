@@ -18,11 +18,11 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         int var6 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param3 == 0) {
-            qk.a("terms.ws", false);
+            FixedCapacityNodeCache.queuePolicyPageNavigation("terms.ws", false);
           } else if (1 == param3) {
-            qk.a("privacy.ws", false);
+            FixedCapacityNodeCache.queuePolicyPageNavigation("privacy.ws", false);
           } else if (param3 == 2) {
-            qk.a("conduct.ws", false);
+            FixedCapacityNodeCache.queuePolicyPageNavigation("conduct.ws", false);
           }
           if (param0 < -59) {
             return;
@@ -112,10 +112,10 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
         try {
           this.field_y = param0;
           this.field_z = new InteractiveWidget(RendererAuxiliaryCacheEntry.field_i, (WidgetEventListener) null);
-          this.field_z.field_e = (WidgetRenderer) ((Object) new qb());
-          String var7 = sn.substituteIndexedPlaceholders(LoginIdentifierInput.field_c, 122, new String[]{this.getAgreementLinkOpeningTag((byte) 127), this.getAgreementLinkClosingTag((byte) 101)});
+          this.field_z.field_e = (WidgetRenderer) ((Object) new FramedButtonPainter());
+          String var7 = TextSubstitutionAndClockState.substituteIndexedPlaceholders(LoginIdentifierInput.field_c, 122, new String[]{this.getAgreementLinkOpeningTag((byte) 127), this.getAgreementLinkClosingTag((byte) 101)});
           int var3 = 20;
-          DefaultTextWidgetRenderer var4 = new DefaultTextWidgetRenderer(qo.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, qo.field_b.maxAscent, -1, 2147483647, true);
+          DefaultTextWidgetRenderer var4 = new DefaultTextWidgetRenderer(DialogFontAndRenderState.field_b, 0, 0, 0, 0, 16777215, -1, 3, 0, DialogFontAndRenderState.field_b.maxAscent, -1, 2147483647, true);
           this.field_A = new RichTextWidget(var7, var4);
           this.field_A.field_k = "";
           this.field_A.setHotspotTooltip(-57, QueuedArchivePayload.field_g, 0);

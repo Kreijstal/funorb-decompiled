@@ -96,7 +96,7 @@ final class MusicPatchPcmStream extends PcmStream {
         return 0;
     }
 
-    final static s a(boolean param0, int param1) {
+    final static SavedGameEntry a(boolean param0, int param1) {
         int[] stackIn_23_0 = null;
         int var7 = AceOfSkies.obfuscationControl ? 1 : 0;
         CipherPacketBuffer var8 = IntKeyLookup.incomingPacket;
@@ -104,7 +104,7 @@ final class MusicPatchPcmStream extends PcmStream {
         int var3 = var8.readUnsignedByte(39);
         QueuedArchivePayload.field_f = 127 & var3;
         boolean stackIn_3_0 = ((var3 & 128) != 0);
-        sj.field_b = stackIn_3_0;
+        PointerAndTextureVariantState.field_b = stackIn_3_0;
         QuickChatPhraseArchive.field_b = var8.readUnsignedByte(-100);
         NodeHashTableIterator.field_g = var8.readLong((byte) 118);
         if (2 == QueuedArchivePayload.field_f) {
@@ -132,13 +132,13 @@ final class MusicPatchPcmStream extends PcmStream {
         if (!param0) {
           DisplayNameSelectionPanel.field_x = AlternateNumericLoginCredentials.readHuffmanCompressedText(var8, 80, (byte) -114);
           DirectByteStorage.field_e = null;
-          return new s(param0);
+          return new SavedGameEntry(param0);
         }
         int var5 = var8.readUnsignedShort((byte) 0);
         try {
-          QuickChatPhraseDefinition var9 = uk.field_f.getQuickChatPhrase(var5, -43);
+          QuickChatPhraseDefinition var9 = LogoIntroAndResourceState.field_f.getQuickChatPhrase(var5, -43);
           DisplayNameSelectionPanel.field_x = var9.getPhraseTemplate((byte) 1);
-          if (!GuestPlayConfirmationForm.field_t.equals(fj.playerDisplayName)) {
+          if (!GuestPlayConfirmationForm.field_t.equals(PasswordEmailWarningState.playerDisplayName)) {
             stackIn_23_0 = var9.field_t;
           } else {
             stackIn_23_0 = null;
@@ -147,12 +147,12 @@ final class MusicPatchPcmStream extends PcmStream {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           Throwable decompiledCaughtException = decompiledCaughtParameter0;
           Exception var6 = (Exception) (Object) decompiledCaughtException;
-          v.a("CC1", (byte) -52, (Throwable) ((Object) var6));
+          ClientErrorAndReconnectState.a("CC1", (byte) -52, (Throwable) ((Object) var6));
           DirectByteStorage.field_e = null;
           DisplayNameSelectionPanel.field_x = null;
-          return new s(param0);
+          return new SavedGameEntry(param0);
         }
-        return new s(param0);
+        return new SavedGameEntry(param0);
     }
 
     final PcmStream firstChildStream() {
@@ -217,7 +217,7 @@ final class MusicPatchPcmStream extends PcmStream {
         int var2 = AceOfSkies.obfuscationControl ? 1 : 0;
         if (param0 == 1) {
           StripedProgressWidget.field_t = false;
-          uf.field_e = null;
+          WidgetMenuEntryAndDisplayState.field_e = null;
           if (TextureCoordinateGenerationMode.field_a) {
             InstrumentPatch.field_m.showConnectionFailure(88);
             return;
@@ -225,11 +225,11 @@ final class MusicPatchPcmStream extends PcmStream {
           var1 = ArchiveNetworkClient.field_c;
           if (var1 > 0) {
             if (var1 == 1) {
-              uf.field_e = qk.field_f;
+              WidgetMenuEntryAndDisplayState.field_e = FixedCapacityNodeCache.field_f;
             } else {
-              uf.field_e = sn.substituteIndexedPlaceholders(field_n, 121, new String[]{Integer.toString(var1)});
+              WidgetMenuEntryAndDisplayState.field_e = TextSubstitutionAndClockState.substituteIndexedPlaceholders(field_n, 121, new String[]{Integer.toString(var1)});
             }
-            uf.field_e = OpenGlRidgedNoiseVolume.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) OpenGlReflectionCubeMapEffect.field_f)}, 3);
+            WidgetMenuEntryAndDisplayState.field_e = OpenGlRidgedNoiseVolume.a(new CharSequence[]{(CharSequence) ((Object) WidgetMenuEntryAndDisplayState.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) OpenGlReflectionCubeMapEffect.field_f)}, 3);
           }
           InstrumentPatch.field_m.closeDialog((byte) 127);
           SoftwareScanlineMask.showLoadingPanel(98);
@@ -237,18 +237,18 @@ final class MusicPatchPcmStream extends PcmStream {
         }
         field_n = (String) null;
         StripedProgressWidget.field_t = false;
-        uf.field_e = null;
+        WidgetMenuEntryAndDisplayState.field_e = null;
         if (TextureCoordinateGenerationMode.field_a) {
           InstrumentPatch.field_m.showConnectionFailure(88);
         } else {
           var1 = ArchiveNetworkClient.field_c;
           if (var1 > 0) {
             if (var1 == 1) {
-              uf.field_e = qk.field_f;
+              WidgetMenuEntryAndDisplayState.field_e = FixedCapacityNodeCache.field_f;
             } else {
-              uf.field_e = sn.substituteIndexedPlaceholders(field_n, 121, new String[]{Integer.toString(var1)});
+              WidgetMenuEntryAndDisplayState.field_e = TextSubstitutionAndClockState.substituteIndexedPlaceholders(field_n, 121, new String[]{Integer.toString(var1)});
             }
-            uf.field_e = OpenGlRidgedNoiseVolume.a(new CharSequence[]{(CharSequence) ((Object) uf.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) OpenGlReflectionCubeMapEffect.field_f)}, 3);
+            WidgetMenuEntryAndDisplayState.field_e = OpenGlRidgedNoiseVolume.a(new CharSequence[]{(CharSequence) ((Object) WidgetMenuEntryAndDisplayState.field_e), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) OpenGlReflectionCubeMapEffect.field_f)}, 3);
           }
           InstrumentPatch.field_m.closeDialog((byte) 127);
           SoftwareScanlineMask.showLoadingPanel(98);

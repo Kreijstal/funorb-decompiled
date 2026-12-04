@@ -28,7 +28,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
         }
         if (this.field_f != var2) {
           this.field_f = var2;
-          this.field_j.a(var2, 5243);
+          this.field_j.bindVertexShader(var2, 5243);
           this.f(-48);
           this.updateEffectProjection(404277666);
           this.updateEffectTextureTransform(18580);
@@ -186,7 +186,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
     final void disableEffect(boolean param0) {
         this.field_b.setActiveTextureStage(1, (byte) 114);
         this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
-        this.field_b.setActiveTextureCombineOperations(ru.field_a, param0, ru.field_a);
+        this.field_b.setActiveTextureCombineOperations(ModulateTextureOperationState.field_a, param0, ModulateTextureOperationState.field_a);
         this.field_b.setTextureColorSource((byte) 125, 0, CipherPacketBuffer.field_p);
         this.field_b.setTextureColorSource((byte) 122, 2, GameKeyHandler.field_a);
         this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
@@ -197,7 +197,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
             if (this.field_f == null) {
               return;
             }
-            this.field_j.a((jagdx.IDirect3DVertexShader) null, 5243);
+            this.field_j.bindVertexShader((jagdx.IDirect3DVertexShader) null, 5243);
             this.field_f = null;
             return;
           }
@@ -205,7 +205,7 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
           this.field_h = false;
           if (this.field_f != null) {
-            this.field_j.a((jagdx.IDirect3DVertexShader) null, 5243);
+            this.field_j.bindVertexShader((jagdx.IDirect3DVertexShader) null, 5243);
             this.field_f = null;
             return;
           }
@@ -219,14 +219,14 @@ final class Direct3DUnderwaterEffect extends RenderEffect {
           if (this.field_f == null) {
             return;
           }
-          this.field_j.a((jagdx.IDirect3DVertexShader) null, 5243);
+          this.field_j.bindVertexShader((jagdx.IDirect3DVertexShader) null, 5243);
           this.field_f = null;
           return;
         }
         if (this.field_f == null) {
           return;
         }
-        this.field_j.a((jagdx.IDirect3DVertexShader) null, 5243);
+        this.field_j.bindVertexShader((jagdx.IDirect3DVertexShader) null, 5243);
         this.field_f = null;
     }
 

@@ -86,7 +86,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var5 = (String) null;
-          v.a((String) null, (byte) -52, (Throwable) ((Object) exception));
+          ClientErrorAndReconnectState.a((String) null, (byte) -52, (Throwable) ((Object) exception));
         } finally {
           this.field_e = false;
         }

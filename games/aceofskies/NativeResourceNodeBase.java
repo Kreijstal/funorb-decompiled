@@ -5,7 +5,7 @@ abstract class NativeResourceNodeBase extends DualLinkNode {
     static String field_o;
     static int field_n;
 
-    public static void f(int param0) {
+    public static void clearNativeResourceNodeSharedText(int param0) {
         field_o = null;
         if (param0 != 27354) {
           NativeResourceNodeBase.e(-50);

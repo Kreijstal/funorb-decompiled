@@ -18,8 +18,8 @@ final class ReflectionCheckQueueAndPalette {
         GraphicsMemoryHeap.registerMenuLayout(32, new int[]{2, 5}, 400, 260, 5, 498, (byte) -64);
         GraphicsMemoryHeap.registerMenuLayout(32, new int[]{15, 16}, 200, 110, 6, 530, (byte) -65);
         GraphicsMemoryHeap.registerMenuLayout(32, new int[]{12, 13, 5}, 240, 170, 7, 470, (byte) 119);
-        FullscreenStatusDialog.field_K = kn.bigFontMetrics.measureTextWidth((byte) 94, VertexDataBuffer.menuActionLabels[12]);
-        int var1 = kn.bigFontMetrics.measureTextWidth((byte) 94, VertexDataBuffer.menuActionLabels[13]);
+        FullscreenStatusDialog.field_K = GameAudioAndFullscreenSupport.bigFontMetrics.measureTextWidth((byte) 94, VertexDataBuffer.menuActionLabels[12]);
+        int var1 = GameAudioAndFullscreenSupport.bigFontMetrics.measureTextWidth((byte) 94, VertexDataBuffer.menuActionLabels[13]);
         if (FullscreenStatusDialog.field_K < var1) {
           FullscreenStatusDialog.field_K = var1;
         }
@@ -44,7 +44,7 @@ final class ReflectionCheckQueueAndPalette {
           var4++;
         }
         int var5 = -111 / ((-32 - param0) / 57);
-        return qh.field_a[var4];
+        return NoiseOctavesAndDiscardPrompts.field_a[var4];
     }
 
     final static boolean a(int param0, int param1, int param2) {
@@ -106,6 +106,6 @@ final class ReflectionCheckQueueAndPalette {
           var4++;
         }
         int var5 = -111 / ((-32 - param0) / 57);
-        return qh.field_a[var4];
+        return NoiseOctavesAndDiscardPrompts.field_a[var4];
     }
 }

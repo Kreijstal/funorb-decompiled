@@ -13,16 +13,16 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         try {
           var3 = null;
           if (param1 == TextLineMetrics.field_k) {
-            var3 = ht.field_h;
+            var3 = FullscreenUnavailableAndAccountState.field_h;
           } else if (param1 == OpenGlIndexBuffer.field_r) {
-            var3 = tt.field_b;
+            var3 = FullscreenFocusNoticeAndAudioState.field_b;
             this.field_n = this.field_n + 10;
-            if (uf.a(false)) {
+            if (WidgetMenuEntryAndDisplayState.hasActiveFullscreenSession(false)) {
               this.field_n = this.field_n + 20;
               var3 = CachedArchiveBytes.field_o;
             }
           } else if (ArchiveNetworkClient.field_o == param1) {
-            var3 = ur.field_c;
+            var3 = FullscreenTimeoutNoticeState.field_c;
             this.field_n = this.field_n + 30;
           }
           UiWidget var4 = new UiWidget((String) (var3), (WidgetEventListener) null);
@@ -80,7 +80,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         String stackIn_8_2 = null;
         try {
           InteractiveWidget var4 = new InteractiveWidget(param0, param2);
-          var4.field_e = (WidgetRenderer) ((Object) new qb());
+          var4.field_e = (WidgetRenderer) ((Object) new FramedButtonPainter());
           int var5 = this.field_n - 6;
           this.field_n = this.field_n + 38;
           var4.setBounds(30, 15, var5, -16 + (-14 + this.field_q), (byte) 125);

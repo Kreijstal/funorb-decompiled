@@ -5,7 +5,7 @@ final class ArchiveIndex {
     static int field_h;
     int[] field_j;
     private int[] field_n;
-    static qo field_d;
+    static DialogFontAndRenderState field_d;
     int[] field_k;
     int field_l;
     private byte[] field_c;
@@ -27,8 +27,8 @@ final class ArchiveIndex {
         String stackIn_9_2 = null;
         try {
           int var2_int = 60 / ((param1 - 53) / 55);
-          if (null != qk.field_e) {
-            qk.field_e.field_B.setNameSuggestions(args, true);
+          if (null != FixedCapacityNodeCache.field_e) {
+            FixedCapacityNodeCache.field_e.field_B.setNameSuggestions(args, true);
           }
           if (null != OpenGlVolumeTextureData.field_f) {
             OpenGlVolumeTextureData.field_f.field_t.setNameSuggestions(args, true);
@@ -51,7 +51,7 @@ final class ArchiveIndex {
     final static void a(boolean param0) {
         OpenGlRendererShader.field_b = null;
         if (!param0) {
-          ArchiveIndex.b(111);
+          ArchiveIndex.selectAccountAction(111);
         }
         GameAudioAndLoadingImageState.field_d = null;
     }
@@ -74,7 +74,7 @@ final class ArchiveIndex {
           if (var4 >= 5 &&
             var4 <= 7) {
             if (param1 <= 65) {
-              ArchiveIndex.b(-65);
+              ArchiveIndex.selectAccountAction(-65);
             }
             if (6 <= var4) {
               this.field_m = var17.readInt((byte) 113);
@@ -238,8 +238,8 @@ final class ArchiveIndex {
         }
     }
 
-    final static void b(int param0) {
-        CommonUiArchiveAndFontState.a(param0, 20665);
+    final static void selectAccountAction(int param0) {
+        CommonUiArchiveAndFontState.setAccountActionCode(param0, 20665);
     }
 
     final static void drawRasterToCanvas(int param0, boolean param1, java.awt.Canvas param2, int param3) {
@@ -277,14 +277,14 @@ final class ArchiveIndex {
         field_d = null;
         field_e = null;
         if (param0 != 0) {
-          field_d = (qo) null;
+          field_d = (DialogFontAndRenderState) null;
         }
         gaugeSpriteData = (SpriteData[][]) null;
     }
 
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         try {
-          this.field_t = lj.computeCrc32Prefix(-124, param0, param0.length);
+          this.field_t = ToggleBoxPainter.computeCrc32Prefix(-124, param0, param0.length);
           if (param1 != this.field_t) {
             throw new RuntimeException();
           }
@@ -307,6 +307,6 @@ final class ArchiveIndex {
 
     static {
         field_e = new int[128];
-        field_d = new qo();
+        field_d = new DialogFontAndRenderState();
     }
 }

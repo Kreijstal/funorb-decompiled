@@ -106,7 +106,7 @@ final class ModelMeshGeometry {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearMeshGeometrySharedReferences(boolean param0) {
         try {
           field_l = null;
           field_w = null;
@@ -224,7 +224,7 @@ final class ModelMeshGeometry {
           }
           byte[] var2Lifetime2 = OpenGlRendererNativeHeap.a(76, "institle");
           if (var2Lifetime2 != null) {
-            bt.field_b = UiWidget.a(0, var2Lifetime2);
+            InstructionsAndAccountPromptText.field_b = UiWidget.a(0, var2Lifetime2);
           }
           byte[] var2Lifetime3 = OpenGlRendererNativeHeap.a(121, "pausetitle");
           if (var2Lifetime3 != null) {
@@ -256,7 +256,7 @@ final class ModelMeshGeometry {
           }
           byte[] var2Lifetime10 = OpenGlRendererNativeHeap.a(37, "allhs");
           if (var2Lifetime10 != null) {
-            mf.field_a = UiWidget.a(0, var2Lifetime10);
+            MenuCaptionState.field_a = UiWidget.a(0, var2Lifetime10);
           }
           byte[] var2Lifetime11 = OpenGlRendererNativeHeap.a(91, "thisishidden");
           if (var2Lifetime11 != null) {
@@ -296,7 +296,7 @@ final class ModelMeshGeometry {
           }
           byte[] var2Lifetime20 = OpenGlRendererNativeHeap.a(102, "startarcadegame");
           if (var2Lifetime20 != null) {
-            iu.field_f = UiWidget.a(0, var2Lifetime20);
+            LoginCaptionsAndSpriteLoader.field_f = UiWidget.a(0, var2Lifetime20);
           }
           byte[] var2Lifetime21 = OpenGlRendererNativeHeap.a(83, "arcadescores");
           if (null != var2Lifetime21) {
@@ -448,39 +448,39 @@ final class ModelMeshGeometry {
           }
           byte[] var2Lifetime58 = OpenGlRendererNativeHeap.a(106, "achievement_criteria,0");
           if (null != var2Lifetime58) {
-            hn.field_b[0] = UiWidget.a(0, var2Lifetime58);
+            AchievementDescriptionsAndLogoMeshes.field_b[0] = UiWidget.a(0, var2Lifetime58);
           }
           byte[] var2Lifetime59 = OpenGlRendererNativeHeap.a(117, "achievement_criteria,1");
           if (null != var2Lifetime59) {
-            hn.field_b[1] = UiWidget.a(0, var2Lifetime59);
+            AchievementDescriptionsAndLogoMeshes.field_b[1] = UiWidget.a(0, var2Lifetime59);
           }
           byte[] var2Lifetime60 = OpenGlRendererNativeHeap.a(78, "achievement_criteria,2");
           if (var2Lifetime60 != null) {
-            hn.field_b[2] = UiWidget.a(0, var2Lifetime60);
+            AchievementDescriptionsAndLogoMeshes.field_b[2] = UiWidget.a(0, var2Lifetime60);
           }
           byte[] var2Lifetime61 = OpenGlRendererNativeHeap.a(35, "achievement_criteria,3");
           if (null != var2Lifetime61) {
-            hn.field_b[3] = UiWidget.a(0, var2Lifetime61);
+            AchievementDescriptionsAndLogoMeshes.field_b[3] = UiWidget.a(0, var2Lifetime61);
           }
           byte[] var2Lifetime62 = OpenGlRendererNativeHeap.a(65, "achievement_criteria,4");
           if (null != var2Lifetime62) {
-            hn.field_b[4] = UiWidget.a(0, var2Lifetime62);
+            AchievementDescriptionsAndLogoMeshes.field_b[4] = UiWidget.a(0, var2Lifetime62);
           }
           byte[] var2Lifetime63 = OpenGlRendererNativeHeap.a(99, "achievement_criteria,5");
           if (null != var2Lifetime63) {
-            hn.field_b[5] = UiWidget.a(0, var2Lifetime63);
+            AchievementDescriptionsAndLogoMeshes.field_b[5] = UiWidget.a(0, var2Lifetime63);
           }
           byte[] var2Lifetime64 = OpenGlRendererNativeHeap.a(82, "achievement_criteria,6");
           if (var2Lifetime64 != null) {
-            hn.field_b[6] = UiWidget.a(0, var2Lifetime64);
+            AchievementDescriptionsAndLogoMeshes.field_b[6] = UiWidget.a(0, var2Lifetime64);
           }
           byte[] var2Lifetime65 = OpenGlRendererNativeHeap.a(123, "achievement_criteria,7");
           if (var2Lifetime65 != null) {
-            hn.field_b[7] = UiWidget.a(0, var2Lifetime65);
+            AchievementDescriptionsAndLogoMeshes.field_b[7] = UiWidget.a(0, var2Lifetime65);
           }
           byte[] var2Lifetime66 = OpenGlRendererNativeHeap.a(48, "achievement_criteria,8");
           if (var2Lifetime66 != null) {
-            hn.field_b[8] = UiWidget.a(0, var2Lifetime66);
+            AchievementDescriptionsAndLogoMeshes.field_b[8] = UiWidget.a(0, var2Lifetime66);
           }
           byte[] var2Lifetime67 = OpenGlRendererNativeHeap.a(68, "score_colon_space");
           if (null != var2Lifetime67) {
@@ -543,7 +543,7 @@ final class ModelMeshGeometry {
             HardwareTextureFallbackEffect.upgradeLabels[2] = UiWidget.a(0, var2Lifetime81);
           }
           if (param0 >= -35) {
-            ModelMeshGeometry.a(true);
+            ModelMeshGeometry.clearMeshGeometrySharedReferences(true);
           }
           byte[] var2Lifetime82 = OpenGlRendererNativeHeap.a(80, "purchasemessages,3");
           if (null != var2Lifetime82) {

@@ -31,7 +31,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         }
     }
 
-    final static String a(int param0) {
+    final static String getPendingPolicyPagePath(int param0) {
         if (param0 != -1903710079) {
           return (String) null;
         }
@@ -39,7 +39,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, NodeHashTableIterator.a((byte) -63));
+        super(param1, NodeHashTableIterator.getDefaultTextWidgetRenderer((byte) -63));
         try {
           this.field_B = param0;
           this.field_A = param1;
@@ -77,7 +77,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         Object var22 = null;
         Object var26 = null;
         int var13 = AceOfSkies.obfuscationControl ? 1 : 0;
-        pt var6 = this.field_B.getValidationStatus(true);
+        AccountValidationOutcome var6 = this.field_B.getValidationStatus(true);
         if (HardwareOpenGlRenderer.field_Pc == var6) {
           String var17 = MatchingFieldValidator.field_g;
           if (!var17.equals(this.field_f)) {
@@ -101,7 +101,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               this.field_F = new Sprite(var11, var12);
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               var19.drawRotatedAbout(112, 144, var19.fullWidth << 4, var19.fullHeight << 4, -this.field_E << 10, 4096);
-              sl.c(2765);
+              FramedTextFieldPainter.c(2765);
               this.field_F.drawAdditive(var9 - (var19.fullWidth >> 1), -var19.fullHeight + var10, 256);
               return;
             }
@@ -109,7 +109,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               this.field_F = new Sprite(var11, var12);
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               var19.drawRotatedAbout(112, 144, var19.fullWidth << 4, var19.fullHeight << 4, -this.field_E << 10, 4096);
-              sl.c(2765);
+              FramedTextFieldPainter.c(2765);
               this.field_F.drawAdditive(var9 - (var19.fullWidth >> 1), -var19.fullHeight + var10, 256);
               return;
             }
@@ -117,18 +117,18 @@ final class ValidationStatusWidget extends RichTextWidget {
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               SoftwareRasterizer.clearFramebuffer();
               var19.drawRotatedAbout(112, 144, var19.fullWidth << 4, var19.fullHeight << 4, -this.field_E << 10, 4096);
-              sl.c(2765);
+              FramedTextFieldPainter.c(2765);
               this.field_F.drawAdditive(var9 - (var19.fullWidth >> 1), -var19.fullHeight + var10, 256);
               return;
             }
             this.field_F = new Sprite(var11, var12);
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
             var19.drawRotatedAbout(112, 144, var19.fullWidth << 4, var19.fullHeight << 4, -this.field_E << 10, 4096);
-            sl.c(2765);
+            FramedTextFieldPainter.c(2765);
             this.field_F.drawAdditive(var9 - (var19.fullWidth >> 1), -var19.fullHeight + var10, 256);
             return;
           }
-          if (var6 == bt.field_a) {
+          if (var6 == InstructionsAndAccountPromptText.field_a) {
             Sprite var20 = LoginIdentifierKind.field_c[2];
             var20.drawAdditive(var9, -(var20.height >> 1) + var10, 256);
             return;
@@ -166,7 +166,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               this.field_F = new Sprite(var11Lifetime1, var12Lifetime1);
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               var23.drawRotatedAbout(112, 144, var23.fullWidth << 4, var23.fullHeight << 4, -this.field_E << 10, 4096);
-              sl.c(2765);
+              FramedTextFieldPainter.c(2765);
               this.field_F.drawAdditive(var9Lifetime1 - (var23.fullWidth >> 1), -var23.fullHeight + var10Lifetime1, 256);
               return;
             }
@@ -174,7 +174,7 @@ final class ValidationStatusWidget extends RichTextWidget {
               this.field_F = new Sprite(var11Lifetime1, var12Lifetime1);
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               var23.drawRotatedAbout(112, 144, var23.fullWidth << 4, var23.fullHeight << 4, -this.field_E << 10, 4096);
-              sl.c(2765);
+              FramedTextFieldPainter.c(2765);
               this.field_F.drawAdditive(var9Lifetime1 - (var23.fullWidth >> 1), -var23.fullHeight + var10Lifetime1, 256);
               return;
             }
@@ -182,18 +182,18 @@ final class ValidationStatusWidget extends RichTextWidget {
               ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
               SoftwareRasterizer.clearFramebuffer();
               var23.drawRotatedAbout(112, 144, var23.fullWidth << 4, var23.fullHeight << 4, -this.field_E << 10, 4096);
-              sl.c(2765);
+              FramedTextFieldPainter.c(2765);
               this.field_F.drawAdditive(var9Lifetime1 - (var23.fullWidth >> 1), -var23.fullHeight + var10Lifetime1, 256);
               return;
             }
             this.field_F = new Sprite(var11Lifetime1, var12Lifetime1);
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
             var23.drawRotatedAbout(112, 144, var23.fullWidth << 4, var23.fullHeight << 4, -this.field_E << 10, 4096);
-            sl.c(2765);
+            FramedTextFieldPainter.c(2765);
             this.field_F.drawAdditive(var9Lifetime1 - (var23.fullWidth >> 1), -var23.fullHeight + var10Lifetime1, 256);
             return;
           }
-          if (var6 == bt.field_a) {
+          if (var6 == InstructionsAndAccountPromptText.field_a) {
             Sprite var24 = LoginIdentifierKind.field_c[2];
             var24.drawAdditive(var9Lifetime1, -(var24.height >> 1) + var10Lifetime1, 256);
             return;
@@ -224,7 +224,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             this.field_F = new Sprite(var11Lifetime2, var12Lifetime2);
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
             var27.drawRotatedAbout(112, 144, var27.fullWidth << 4, var27.fullHeight << 4, -this.field_E << 10, 4096);
-            sl.c(2765);
+            FramedTextFieldPainter.c(2765);
             this.field_F.drawAdditive(var9Lifetime2 - (var27.fullWidth >> 1), -var27.fullHeight + var10Lifetime2, 256);
             return;
           }
@@ -232,7 +232,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             this.field_F = new Sprite(var11Lifetime2, var12Lifetime2);
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
             var27.drawRotatedAbout(112, 144, var27.fullWidth << 4, var27.fullHeight << 4, -this.field_E << 10, 4096);
-            sl.c(2765);
+            FramedTextFieldPainter.c(2765);
             this.field_F.drawAdditive(var9Lifetime2 - (var27.fullWidth >> 1), -var27.fullHeight + var10Lifetime2, 256);
             return;
           }
@@ -240,18 +240,18 @@ final class ValidationStatusWidget extends RichTextWidget {
             this.field_F = new Sprite(var11Lifetime2, var12Lifetime2);
             ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
             var27.drawRotatedAbout(112, 144, var27.fullWidth << 4, var27.fullHeight << 4, -this.field_E << 10, 4096);
-            sl.c(2765);
+            FramedTextFieldPainter.c(2765);
             this.field_F.drawAdditive(var9Lifetime2 - (var27.fullWidth >> 1), -var27.fullHeight + var10Lifetime2, 256);
             return;
           }
           ProxySocketConnector.bindSpriteAsRasterTarget(this.field_F, -14492);
           SoftwareRasterizer.clearFramebuffer();
           var27.drawRotatedAbout(112, 144, var27.fullWidth << 4, var27.fullHeight << 4, -this.field_E << 10, 4096);
-          sl.c(2765);
+          FramedTextFieldPainter.c(2765);
           this.field_F.drawAdditive(var9Lifetime2 - (var27.fullWidth >> 1), -var27.fullHeight + var10Lifetime2, 256);
           return;
         }
-        if (var6 == bt.field_a) {
+        if (var6 == InstructionsAndAccountPromptText.field_a) {
           Sprite var28 = LoginIdentifierKind.field_c[2];
           var28.drawAdditive(var9Lifetime2, -(var28.height >> 1) + var10Lifetime2, 256);
           return;
@@ -267,7 +267,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         if (param0 <= -41) {
           return null;
         }
-        ValidationStatusWidget.a(106);
+        ValidationStatusWidget.getPendingPolicyPagePath(106);
         return null;
     }
 

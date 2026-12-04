@@ -118,17 +118,17 @@ class RidgedNoiseVolume extends FixedPointNoiseVolumeGenerator {
     }
 
     final static void a(int param0, int param1) {
-        pf.field_z = param0 >> 4 & 3;
-        if (pf.field_z > param1) {
-          pf.field_z = 2;
+        TickScaleInputWidget.field_z = param0 >> 4 & 3;
+        if (TickScaleInputWidget.field_z > param1) {
+          TickScaleInputWidget.field_z = 2;
         }
         OpenGlVolumeTextureData.field_d = (15 & param0) >> 2;
         if (OpenGlVolumeTextureData.field_d > 2) {
           OpenGlVolumeTextureData.field_d = 2;
         }
-        b.field_a = param0 & 3;
-        if (b.field_a > 2) {
-          b.field_a = 2;
+        AccountDialogInputState.field_a = param0 & 3;
+        if (AccountDialogInputState.field_a > 2) {
+          AccountDialogInputState.field_a = 2;
         }
     }
 

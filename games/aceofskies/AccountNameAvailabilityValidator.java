@@ -8,13 +8,13 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static volatile int field_g;
     private String checkedName;
 
-    final pt getValidationStatus(String param0, int param1) {
-        pt stackIn_17_0 = null;
+    final AccountValidationOutcome getValidationStatus(String param0, int param1) {
+        AccountValidationOutcome stackIn_17_0 = null;
         String stackIn_21_2 = null;
         try {
           CharSequence var5 = (CharSequence) ((Object) param0);
           if (!SmokeParticle.a(var5, 0)) {
-            pt stackIn_3_0 = bt.field_a;
+            AccountValidationOutcome stackIn_3_0 = InstructionsAndAccountPromptText.field_a;
             return stackIn_3_0;
           }
           if (param1 != 8192) {
@@ -28,12 +28,12 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               this.nameAvailable = var3.success;
               this.checkedName = param0;
             } else {
-              pt stackIn_12_0 = LoginPanel.field_t;
+              AccountValidationOutcome stackIn_12_0 = LoginPanel.field_t;
               return stackIn_12_0;
             }
           }
           if (!this.nameAvailable) {
-            stackIn_17_0 = bt.field_a;
+            stackIn_17_0 = InstructionsAndAccountPromptText.field_a;
           } else {
             stackIn_17_0 = OpenGlVolumeTextureData.field_a;
           }
@@ -83,7 +83,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           CharSequence var5 = (CharSequence) ((Object) param0);
-          String var3 = ee.a(var5, 0);
+          String var3 = LegacyOpenGlCubeTextureProvider.getDisplayNameValidationError(var5, 0);
           if (var3 != null) {
             String stackIn_5_0 = var3;
             return stackIn_5_0;

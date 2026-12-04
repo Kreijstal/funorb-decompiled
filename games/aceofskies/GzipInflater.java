@@ -14,7 +14,7 @@ final class GzipInflater {
         try {
           int var1_int = -36 % ((-50 - param0) / 48);
           CipherPacketBuffer var2 = LegacyOpenGlCubeTexture.outgoingPacket;
-          while (ClientWidgetTheme.a(true)) {
+          while (ClientWidgetTheme.isFirstReflectionCheckReady(true)) {
             var2.writeCipheredOpcode(65, 8);
             int fieldTemp$0 = var2.position + 1;
             var2.position = var2.position + 1;
@@ -49,7 +49,7 @@ final class GzipInflater {
           if (param1 != -16) {
             field_c = (String) null;
           }
-          boolean stackIn_3_0 = SecondaryKeyHashTable.a(ln.class, -106, param0);
+          boolean stackIn_3_0 = SecondaryKeyHashTable.a(PasswordInstructionsAndReloadLabels.class, -106, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;

@@ -36,7 +36,7 @@ final class WhirlpoolHasher {
             int var4Lifetime1 = 0;
             int var5 = 56;
             while (var4Lifetime1 < 8) {
-              this.field_a[var3Lifetime1] = ArchiveNetworkClient.bitwiseXor(this.field_a[var3Lifetime1], OpenGlTurbulenceVolume.field_t[var4Lifetime1][pg.bitwiseAnd((int)(this.field_f[pg.bitwiseAnd(var3Lifetime1 - var4Lifetime1, 7)] >>> var5), 255)]);
+              this.field_a[var3Lifetime1] = ArchiveNetworkClient.bitwiseXor(this.field_a[var3Lifetime1], OpenGlTurbulenceVolume.field_t[var4Lifetime1][CanvasListenerRegistration.bitwiseAnd((int)(this.field_f[CanvasListenerRegistration.bitwiseAnd(var3Lifetime1 - var4Lifetime1, 7)] >>> var5), 255)]);
               var5 -= 8;
               var4Lifetime1++;
             }
@@ -50,7 +50,7 @@ final class WhirlpoolHasher {
             int var4Lifetime1Lifetime1 = 0;
             int var5Lifetime1 = 56;
             while (var4Lifetime1Lifetime1 < 8) {
-              this.field_a[var3Lifetime1Lifetime2] = ArchiveNetworkClient.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], OpenGlTurbulenceVolume.field_t[var4Lifetime1Lifetime1][pg.bitwiseAnd(255, (int)(this.field_k[pg.bitwiseAnd(-var4Lifetime1Lifetime1 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1))]);
+              this.field_a[var3Lifetime1Lifetime2] = ArchiveNetworkClient.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], OpenGlTurbulenceVolume.field_t[var4Lifetime1Lifetime1][CanvasListenerRegistration.bitwiseAnd(255, (int)(this.field_k[CanvasListenerRegistration.bitwiseAnd(-var4Lifetime1Lifetime1 + var3Lifetime1Lifetime2, 7)] >>> var5Lifetime1))]);
               var5Lifetime1 -= 8;
               var4Lifetime1Lifetime1++;
             }
@@ -64,7 +64,7 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static void a(java.applet.Applet param0, int param1) {
+    final static void checkAppletUsernameParameter(java.applet.Applet param0, int param1) {
         String stackIn_9_2 = null;
         try {
           if (param1 != 17337) {
@@ -96,7 +96,7 @@ final class WhirlpoolHasher {
         String stackIn_17_2 = null;
         int var8 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          this.field_j[this.field_g] = (byte)TextFieldValidator.bitwiseOr((int) this.field_j[this.field_g], 128 >>> pg.bitwiseAnd(7, this.field_c));
+          this.field_j[this.field_g] = (byte)TextFieldValidator.bitwiseOr((int) this.field_j[this.field_g], 128 >>> CanvasListenerRegistration.bitwiseAnd(7, this.field_c));
           this.field_g = this.field_g + 1;
           if (this.field_g > 32) {
             while (64 > this.field_g) {
@@ -147,13 +147,13 @@ final class WhirlpoolHasher {
         }
     }
 
-    final static LoginCredentials a(boolean param0, String param1, String param2, long param3, boolean param4) {
+    final static LoginCredentials createLoginCredentials(boolean param0, String param1, String param2, long param3, boolean param4) {
         String stackIn_14_2 = null;
         String stackIn_17_2 = null;
         try {
           if (!param4) {
             java.applet.Applet var7 = (java.applet.Applet) null;
-            WhirlpoolHasher.a((java.applet.Applet) null, -75);
+            WhirlpoolHasher.checkAppletUsernameParameter((java.applet.Applet) null, -75);
           }
           if (param3 == 0L &&
             param1 != null) {
@@ -237,7 +237,7 @@ final class WhirlpoolHasher {
                 this.field_c = 0;
                 this.field_g = 0;
               }
-              this.field_j[this.field_g] = (byte)pg.bitwiseAnd(255, var8 << 8 - var7);
+              this.field_j[this.field_g] = (byte)CanvasListenerRegistration.bitwiseAnd(255, var8 << 8 - var7);
               param2 = param2 - 8L;
               this.field_c = this.field_c + var7;
               var5_int++;
@@ -264,7 +264,7 @@ final class WhirlpoolHasher {
               this.field_g = 0;
               this.field_c = 0;
             }
-            this.field_j[this.field_g] = (byte)pg.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
+            this.field_j[this.field_g] = (byte)CanvasListenerRegistration.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
             this.field_c = this.field_c + (int)param2;
           }
           return;

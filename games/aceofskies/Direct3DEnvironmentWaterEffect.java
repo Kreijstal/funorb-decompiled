@@ -25,8 +25,8 @@ final class Direct3DEnvironmentWaterEffect extends RenderEffect {
 
     final void disableEffect(boolean param0) {
         if (this.field_j) {
-          this.field_f.a((jagdx.IDirect3DVertexShader) null, 5243);
-          this.field_f.a(68, (jagdx.IDirect3DPixelShader) null);
+          this.field_f.bindVertexShader((jagdx.IDirect3DVertexShader) null, 5243);
+          this.field_f.bindPixelShader(68, (jagdx.IDirect3DPixelShader) null);
           this.field_b.setActiveTextureStage(1, (byte) 107);
           this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
           this.field_b.setActiveTextureStage(0, (byte) 83);
@@ -106,8 +106,8 @@ final class Direct3DEnvironmentWaterEffect extends RenderEffect {
         if (this.field_l &&
           var3 != null) {
           jagdx.IDirect3DDevice var4 = this.field_f.field_Rc;
-          this.field_f.a(this.field_i, 5243);
-          this.field_f.a(124, this.field_h);
+          this.field_f.bindVertexShader(this.field_i, 5243);
+          this.field_f.bindPixelShader(124, this.field_h);
           this.field_b.setActiveTextureStage(1, (byte) 34);
           this.field_b.setActiveTextureBinding(var3, -9135);
           this.field_b.setActiveTextureStage(0, (byte) 90);

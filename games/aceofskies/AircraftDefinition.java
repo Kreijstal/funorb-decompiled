@@ -16,83 +16,83 @@ final class AircraftDefinition {
 
     final PcmSample getEngineSample(byte obfuscationGuard) {
         if (BufferedRandomAccessFile.playerDefinition == this) {
-          return lj.aircraftEngineSamples[0];
+          return ToggleBoxPainter.aircraftEngineSamples[0];
         }
         if (this == ValidatedTextField.field_N) {
-          return lj.aircraftEngineSamples[1];
+          return ToggleBoxPainter.aircraftEngineSamples[1];
         }
-        if (sl.field_p == this) {
-          return lj.aircraftEngineSamples[2];
+        if (FramedTextFieldPainter.field_p == this) {
+          return ToggleBoxPainter.aircraftEngineSamples[2];
         }
         if (this == ModalDialog.field_y) {
-          return lj.aircraftEngineSamples[3];
+          return ToggleBoxPainter.aircraftEngineSamples[3];
         }
-        if (qq.field_g == this) {
-          return lj.aircraftEngineSamples[4];
+        if (MenuLabelAndSoundRandomState.field_g == this) {
+          return ToggleBoxPainter.aircraftEngineSamples[4];
         }
         int var2 = -41 % ((obfuscationGuard + 5) / 58);
-        if (id.field_f == this) {
-          return lj.aircraftEngineSamples[4];
+        if (EmailAvailabilityRequest.field_f == this) {
+          return ToggleBoxPainter.aircraftEngineSamples[4];
         }
         if (LegacyOpenGlTexture1D.field_k == this) {
-          return lj.aircraftEngineSamples[5];
+          return ToggleBoxPainter.aircraftEngineSamples[5];
         }
         if (this != OpenGlIndexBuffer.field_u) {
           throw new RuntimeException();
         }
-        return lj.aircraftEngineSamples[6];
+        return ToggleBoxPainter.aircraftEngineSamples[6];
     }
 
-    final static boolean a(int param0) {
+    final static boolean hasAppletStartupMarker(int param0) {
         if (param0 != 0) {
           return false;
         }
-        return lq.isAppletStartupMarkerSet(EditableTextField.m(116), 61);
+        return AppletCookieAndAudioGroupSupport.isAppletStartupMarkerSet(EditableTextField.m(116), 61);
     }
 
     final RenderSprite[] getSprites(int obfuscationGuard) {
         if (BufferedRandomAccessFile.playerDefinition == this) {
-          return hr.aircraftSprites[0];
+          return HardwareCubeTextureProvider.aircraftSprites[0];
         }
         if (this == ValidatedTextField.field_N) {
-          return hr.aircraftSprites[1];
+          return HardwareCubeTextureProvider.aircraftSprites[1];
         }
-        if (this == sl.field_p) {
-          return hr.aircraftSprites[2];
+        if (this == FramedTextFieldPainter.field_p) {
+          return HardwareCubeTextureProvider.aircraftSprites[2];
         }
         if (obfuscationGuard != -32275) {
           this.toString();
           if (ModalDialog.field_y == this) {
-            return hr.aircraftSprites[3];
+            return HardwareCubeTextureProvider.aircraftSprites[3];
           }
-          if (this == qq.field_g) {
-            return hr.aircraftSprites[4];
+          if (this == MenuLabelAndSoundRandomState.field_g) {
+            return HardwareCubeTextureProvider.aircraftSprites[4];
           }
-          if (id.field_f == this) {
-            return hr.aircraftSprites[7];
+          if (EmailAvailabilityRequest.field_f == this) {
+            return HardwareCubeTextureProvider.aircraftSprites[7];
           }
           if (LegacyOpenGlTexture1D.field_k == this) {
-            return hr.aircraftSprites[5];
+            return HardwareCubeTextureProvider.aircraftSprites[5];
           }
           if (this == OpenGlIndexBuffer.field_u) {
-            return hr.aircraftSprites[6];
+            return HardwareCubeTextureProvider.aircraftSprites[6];
           }
           throw new RuntimeException();
         }
         if (ModalDialog.field_y == this) {
-          return hr.aircraftSprites[3];
+          return HardwareCubeTextureProvider.aircraftSprites[3];
         }
-        if (this == qq.field_g) {
-          return hr.aircraftSprites[4];
+        if (this == MenuLabelAndSoundRandomState.field_g) {
+          return HardwareCubeTextureProvider.aircraftSprites[4];
         }
-        if (id.field_f == this) {
-          return hr.aircraftSprites[7];
+        if (EmailAvailabilityRequest.field_f == this) {
+          return HardwareCubeTextureProvider.aircraftSprites[7];
         }
         if (LegacyOpenGlTexture1D.field_k == this) {
-          return hr.aircraftSprites[5];
+          return HardwareCubeTextureProvider.aircraftSprites[5];
         }
         if (this == OpenGlIndexBuffer.field_u) {
-          return hr.aircraftSprites[6];
+          return HardwareCubeTextureProvider.aircraftSprites[6];
         }
         throw new RuntimeException();
     }

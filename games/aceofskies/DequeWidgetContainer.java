@@ -269,7 +269,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    public static void c(boolean param0) {
+    public static void clearDequeWidgetSharedText(boolean param0) {
         field_r = null;
         if (!param0) {
           int[] var2 = (int[]) null;
@@ -513,13 +513,13 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             OpenGlSpriteTexture stackIn_2_0 = (OpenGlSpriteTexture) null;
             return stackIn_2_0;
           }
-          if (!param0.field_Cc && (!mg.isPowerOfTwoOrZero(param6, (byte) -72) ||
-            !mg.isPowerOfTwoOrZero(param7, (byte) -39))) {
+          if (!param0.field_Cc && (!SoftwareViewportPanel.isPowerOfTwoOrZero(param6, (byte) -72) ||
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param7, (byte) -39))) {
             if (param0.field_u) {
               OpenGlSpriteTexture stackIn_13_0 = new OpenGlSpriteTexture(param0, 34037, param6, param7, param2, param3, param5, param4);
               return stackIn_13_0;
             }
-            OpenGlSpriteTexture stackIn_11_0 = new OpenGlSpriteTexture(param0, param6, param7, fk.roundUpPowerOfTwo(param6, 61), fk.roundUpPowerOfTwo(param7, 115), param3);
+            OpenGlSpriteTexture stackIn_11_0 = new OpenGlSpriteTexture(param0, param6, param7, IndexedSpritePixelScratch.roundUpPowerOfTwo(param6, 61), IndexedSpritePixelScratch.roundUpPowerOfTwo(param7, 115), param3);
             return stackIn_11_0;
           }
           OpenGlSpriteTexture stackIn_8_0 = new OpenGlSpriteTexture(param0, 3553, param6, param7, param2, param3, param5, param4);

@@ -14,7 +14,7 @@ final class TextLineMetrics {
     static String field_a;
     static String field_g;
 
-    public static void a(int param0) {
+    public static void clearTextLineMetricsSharedReferences(int param0) {
         field_a = null;
         if (param0 != -13392) {
           TextLineMetrics.drawClippedDottedRectangle(24, -31, -7, 40, 82);

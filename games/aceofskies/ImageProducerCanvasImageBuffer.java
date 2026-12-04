@@ -243,9 +243,9 @@ final class ImageProducerCanvasImageBuffer extends CanvasImageBuffer implements 
     }
 
     final static void f(int param0) {
-        fp var1 = (fp) (QuickChatParameterTypes.field_d.first(268435455));
+        QueuedGameValueRequest var1 = (QueuedGameValueRequest) (QuickChatParameterTypes.field_d.first(268435455));
         if (var1 == null) {
-          te.b(true);
+          ClientTimingAndSocketCleanupState.closeGameSocket(true);
           return;
         }
         if (param0 <= 88) {

@@ -6,12 +6,12 @@ class NumericLoginCredentials extends LoginCredentials {
     private long field_e;
     static String field_d;
 
-    eo getCredentialKind(int param0) {
+    TaggedUiOptionAndLogoState getCredentialKind(int param0) {
         if (param0 >= -51) {
           field_d = (String) null;
-          return ds.field_e;
+          return QueuedBinaryRequest.field_e;
         }
-        return ds.field_e;
+        return QueuedBinaryRequest.field_e;
     }
 
     NumericLoginCredentials(long param0, String param1) {

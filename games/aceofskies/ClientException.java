@@ -9,7 +9,7 @@ final class ClientException extends RuntimeException {
     static boolean field_e;
     static int[] menuRight;
 
-    public static void a(boolean param0) {
+    public static void clearClientExceptionSharedReferences(boolean param0) {
         field_d = null;
         field_b = null;
         if (!param0) {
@@ -23,7 +23,7 @@ final class ClientException extends RuntimeException {
 
     final static void queueScoreSubmission(ScoreSubmission submission, boolean obfuscationGuard, int opcode) {
         try {
-          tq.pendingScoreSubmissions.addLast(84, submission);
+          OpenGlVertexLayout.pendingScoreSubmissions.addLast(84, submission);
           SoftwareDepthBuffer.writeScoreSubmission(0, opcode, submission);
           if (!obfuscationGuard) {
             field_e = false;

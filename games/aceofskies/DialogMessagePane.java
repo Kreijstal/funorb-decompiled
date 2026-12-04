@@ -25,7 +25,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
     }
 
-    public static void h(int param0) {
+    public static void clearDialogMessagePaneReference(int param0) {
         if (param0 > -55) {
           java.applet.Applet var2 = (java.applet.Applet) null;
           DialogMessagePane.reloadAppletPage((byte) -63, (java.applet.Applet) null);
@@ -38,7 +38,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         String stackIn_10_2 = null;
         try {
           InteractiveWidget var4 = new InteractiveWidget(param2, param0);
-          var4.field_e = (WidgetRenderer) ((Object) new qb());
+          var4.field_e = (WidgetRenderer) ((Object) new FramedButtonPainter());
           if (param1 != 17547) {
             String var6 = (String) null;
             this.addListenerButton((WidgetEventListener) null, 91, (String) null);
@@ -79,7 +79,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
                 this.field_x.closeDialog((byte) -67);
                 break;
               }
-              CommonUiArchiveAndFontState.a(this.field_A[var6_int], 20665);
+              CommonUiArchiveAndFontState.setAccountActionCode(this.field_A[var6_int], 20665);
               break;
             }
           }
@@ -95,14 +95,14 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
         }
         if (!RadialSelectorWidget.b(true) &&
           !InstrumentPatch.field_p) {
-          if (fa.field_b == null) {
-            fa.field_b = WidgetAppearanceLayer.a(false, 4);
+          if (HardwareVertexLayout.field_b == null) {
+            HardwareVertexLayout.field_b = WidgetAppearanceLayer.queueAchievementStateRequest(false, 4);
           }
-          if (fa.field_b.field_g) {
-            NativeResourceNodeBase.field_n = NativeResourceNodeBase.field_n & ~fa.field_b.field_e;
-            DraggableWidgetContainer.field_D = DraggableWidgetContainer.field_D | fa.field_b.field_e;
+          if (HardwareVertexLayout.field_b.field_g) {
+            NativeResourceNodeBase.field_n = NativeResourceNodeBase.field_n & ~HardwareVertexLayout.field_b.field_e;
+            DraggableWidgetContainer.field_D = DraggableWidgetContainer.field_D | HardwareVertexLayout.field_b.field_e;
             InstrumentPatch.field_p = true;
-            fa.field_b = null;
+            HardwareVertexLayout.field_b = null;
           }
         }
     }
@@ -143,7 +143,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
                 var4 = var4 + var2.substring(var3);
               }
               java.net.URL var5 = new java.net.URL(param1.getCodeBase(), var4);
-              param1.getAppletContext().showDocument(jf.a(param1, var5, 56), "_self");
+              param1.getAppletContext().showDocument(CheckboxPainter.applyAppletSessionSettingsToUrl(param1, var5, 56), "_self");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               Exception var2_ref = (Exception) (Object) decompiledCaughtException;

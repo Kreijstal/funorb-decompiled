@@ -20,7 +20,7 @@ final class ScreenParticle {
     int yQ8;
 
     final void spawnBurst(int yAccelerationQ8, int xQ8, int spreadQ8, int durationTicks, int yQ8, int radiusQ8, int obfuscationGuard) {
-        this.initializeMotion(yAccelerationQ8, 0, OpenGlUnlitMaterialEffect.a(-spreadQ8 << 1, spreadQ8 >> 1, (byte) -50), radiusQ8, 0, OpenGlUnlitMaterialEffect.a(-spreadQ8, spreadQ8, (byte) -56), xQ8, 0, yQ8, durationTicks, 0, 0, 255);
+        this.initializeMotion(yAccelerationQ8, 0, OpenGlUnlitMaterialEffect.nextRandomIntInRange(-spreadQ8 << 1, spreadQ8 >> 1, (byte) -50), radiusQ8, 0, OpenGlUnlitMaterialEffect.nextRandomIntInRange(-spreadQ8, spreadQ8, (byte) -56), xQ8, 0, yQ8, durationTicks, 0, 0, 255);
         if (obfuscationGuard != -1588713311) {
           this.xAccelerationQ8 = -84;
         } else {

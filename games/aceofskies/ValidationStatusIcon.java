@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ValidationStatusIcon extends InteractiveWidget {
-    static qr field_x;
+    static SimpleDisplayAndRendererFeatureState field_x;
     private FieldValidator field_w;
     private int field_y;
 
@@ -30,7 +30,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
 
     public static void clearStaticReferences(int param0) {
         if (param0 != 4096) {
-          field_x = (qr) null;
+          field_x = (SimpleDisplayAndRendererFeatureState) null;
         }
         field_x = null;
     }
@@ -43,14 +43,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         int var5 = (this.field_q >> 1) + (param3 + this.field_p);
         int var6 = (this.field_n >> 1) + param2 + this.field_h;
-        pt var8 = this.field_w.getValidationStatus(true);
+        AccountValidationOutcome var8 = this.field_w.getValidationStatus(true);
         if (param0 < 64) {
           UiWidget var12 = (UiWidget) null;
           this.takeFocus((UiWidget) null, (byte) -125);
         }
         if (HardwareOpenGlRenderer.field_Pc != var8 &&
           LoginPanel.field_t != var8) {
-          if (var8 == bt.field_a) {
+          if (var8 == InstructionsAndAccountPromptText.field_a) {
             Sprite var13 = LoginIdentifierKind.field_c[2];
             var13.drawAdditive(var5 - (var13.width >> 1), -(var13.height >> 1) + var6, 256);
             return;
@@ -75,7 +75,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
           ProxySocketConnector.bindSpriteAsRasterTarget(IndexBufferBinding.field_c, -14492);
         }
         var15.drawRotatedAbout(112, 144, var15.fullWidth << 4, var15.fullHeight << 4, -this.field_y << 10, 4096);
-        sl.c(2765);
+        FramedTextFieldPainter.c(2765);
         IndexBufferBinding.field_c.drawAdditive(var5 - var15.fullWidth, -var15.fullHeight + var6, 256);
         return;
     }
@@ -112,40 +112,40 @@ final class ValidationStatusIcon extends InteractiveWidget {
           int var9 = AceOfSkies.obfuscationControl ? 1 : 0;
           try {
             if (MidiNote.field_l == null &&
-              !fp.a((byte) 82, param5)) {
+              !QueuedGameValueRequest.a((byte) 82, param5)) {
               int stackIn_5_0 = -1;
               return stackIn_5_0;
             }
             if (KeyboardIconAndPasswordTextState.field_b == ArchiveLoadingProgress.field_f) {
               if (!param5) {
-                AccountRequestState.field_a = op.a(param4, false, param1, false);
+                AccountRequestState.field_a = LoginCredentialsAndLogoAudio.createLoginCredentialsFromText(param4, false, param1, false);
               } else {
                 String var10 = (String) null;
-                AccountRequestState.field_a = WhirlpoolHasher.a(false, (String) null, param4, OpenGlTextureCombineMode.field_b, true);
+                AccountRequestState.field_a = WhirlpoolHasher.createLoginCredentials(false, (String) null, param4, OpenGlTextureCombineMode.field_b, true);
               }
               LegacyOpenGlCubeTexture.outgoingPacket.position = 0;
               LegacyOpenGlCubeTexture.outgoingPacket.writeByte(param2 - 1336879960, 14);
               LegacyOpenGlCubeTexture.outgoingPacket.writeByte(-1336879960, AccountRequestState.field_a.getCredentialKind(param2 ^ -69).field_c);
               AccountServiceResult.a(param2 - 21, -1);
-              ArchiveLoadingProgress.field_f = pg.field_a;
+              ArchiveLoadingProgress.field_f = CanvasListenerRegistration.field_a;
             }
-            if (ArchiveLoadingProgress.field_f == pg.field_a &&
+            if (ArchiveLoadingProgress.field_f == CanvasListenerRegistration.field_a &&
               RasterStateSnapshot.a(1, true)) {
               int var6_int = IntKeyLookup.incomingPacket.readUnsignedByte(117);
               if (0 == var6_int) {
-                ArchiveLoadingProgress.field_f = qo.field_a;
+                ArchiveLoadingProgress.field_f = DialogFontAndRenderState.field_a;
               } else {
                 ArchiveLoadingProgress.field_f = OpenGlTurbulenceVolume.field_u;
-                qs.field_b = var6_int;
+                TooltipTimingAndCalendarState.field_b = var6_int;
                 ArchiveRequest.field_s = -1;
               }
               IntKeyLookup.incomingPacket.position = 0;
             }
-            if (qo.field_a == ArchiveLoadingProgress.field_f &&
+            if (DialogFontAndRenderState.field_a == ArchiveLoadingProgress.field_f &&
               RasterStateSnapshot.a(8, true)) {
-              of.field_a = IntKeyLookup.incomingPacket.readLong((byte) 90);
+              FixedPointOrientationSupport.field_a = IntKeyLookup.incomingPacket.readLong((byte) 90);
               IntKeyLookup.incomingPacket.position = 0;
-              AceOfSkies.a(param0, param5, AccountRequestState.field_a, param3, -12209);
+              AceOfSkies.writeLoginRequest(param0, param5, AccountRequestState.field_a, param3, -12209);
               ArchiveLoadingProgress.field_f = CacheReference.field_o;
             }
             boolean decompiledFrameRemainder0 = true;
@@ -153,7 +153,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               RasterStateSnapshot.a(1, true)) {
               int var6_intLifetime1 = IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ 63);
               ClientInputSnapshot.field_b = null;
-              qs.field_b = var6_intLifetime1;
+              TooltipTimingAndCalendarState.field_b = var6_intLifetime1;
               IntKeyLookup.incomingPacket.position = 0;
               if (var6_intLifetime1 != 0 &&
                 var6_intLifetime1 != 1) {
@@ -163,8 +163,8 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  te.b(true);
-                  ld.field_d = false;
+                  ClientTimingAndSocketCleanupState.closeGameSocket(true);
+                  AccountResultAndClientResetState.field_d = false;
                   int stackIn_29_0 = var6_intLifetime1;
                   return stackIn_29_0;
                 }
@@ -175,11 +175,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
               }
             }
             if (ScorchMark.field_a == ArchiveLoadingProgress.field_f &&
-              DisplayMode.a(0)) {
+              DisplayMode.ensureIncomingPacketPayload(0)) {
               OpenGlTextureCombineMode.field_b = IntKeyLookup.incomingPacket.readLong((byte) -87);
-              ln.field_d = IntKeyLookup.incomingPacket.readUnsignedByte(37);
+              PasswordInstructionsAndReloadLabels.field_d = IntKeyLookup.incomingPacket.readUnsignedByte(37);
               IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ 103);
-              qr.field_a = IntKeyLookup.incomingPacket.readUnsignedShort((byte) 0);
+              SimpleDisplayAndRendererFeatureState.field_a = IntKeyLookup.incomingPacket.readUnsignedShort((byte) 0);
               String var11 = IntKeyLookup.incomingPacket.readNullableString((byte) -122);
               int var7 = IntKeyLookup.incomingPacket.readUnsignedByte(118);
               if (0 != (1 & var7)) {
@@ -203,21 +203,21 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   TitleFontSpriteDataState.field_c[var8] = IntKeyLookup.incomingPacket.readByte(0);
                 }
               }
-              fj.playerDisplayName = IntKeyLookup.incomingPacket.readNullTerminatedText(-17883);
-              CharSequence var12 = (CharSequence) ((Object) fj.playerDisplayName);
-              HardwareUnlitEffect.normalizedPlayerName = vu.normalizePlayerName(param2 ^ 127, var12);
+              PasswordEmailWarningState.playerDisplayName = IntKeyLookup.incomingPacket.readNullTerminatedText(-17883);
+              CharSequence var12 = (CharSequence) ((Object) PasswordEmailWarningState.playerDisplayName);
+              HardwareUnlitEffect.normalizedPlayerName = RendererContextState.normalizePlayerName(param2 ^ 127, var12);
               ArchiveNetworkClient.field_c = IntKeyLookup.incomingPacket.readUnsignedByte(param2 ^ -95);
               ArchiveLoadingProgress.field_f = ArchiveSourceManager.field_e;
               if (AccountRequestState.field_a.getCredentialKind(-78) == SteeringMode.field_a) {
                 ViewportSizingController.field_k.rememberLoginMethod(EditableTextField.m(param2 + 113), (byte) 125);
-              } else if (AccountRequestState.field_a.getCredentialKind(-87) == ds.field_e) {
+              } else if (AccountRequestState.field_a.getCredentialKind(-87) == QueuedBinaryRequest.field_e) {
                 FramePresentationException.field_f.rememberLoginMethod(EditableTextField.m(111), (byte) 8);
               }
-              ld.field_d = false;
+              AccountResultAndClientResetState.field_d = false;
               if (var11 != null) {
                 RendererPointLight.writeAppletSettingsCookie((byte) -122, EditableTextField.m(123), var11);
               }
-              if (qr.field_a <= 0 &&
+              if (SimpleDisplayAndRendererFeatureState.field_a <= 0 &&
                 !OpenGlWaterFogVertexEffect.field_k) {
                 try {
                   JavaScriptBridge.callWithoutArguments("unzap", (byte) -108, EditableTextField.m(115));
@@ -233,52 +233,52 @@ final class ValidationStatusIcon extends InteractiveWidget {
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (qr.field_a > 0) {
-                te.field_h = true;
+              if (SimpleDisplayAndRendererFeatureState.field_a > 0) {
+                ClientTimingAndSocketCleanupState.field_h = true;
               }
               LegacyOpenGlCubeTexture.outgoingPacket.initializeOpcodeCipher(true, EditableTextField.field_w);
               for (int var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
                 EditableTextField.field_w[var8Lifetime1] = EditableTextField.field_w[var8Lifetime1] + 50;
               }
               IntKeyLookup.incomingPacket.initializeOpcodeCipher(true, EditableTextField.field_w);
-              int stackIn_70_0 = qs.field_b;
+              int stackIn_70_0 = TooltipTimingAndCalendarState.field_b;
               return stackIn_70_0;
             }
             if (param2 != 0) {
-              field_x = (qr) null;
+              field_x = (SimpleDisplayAndRendererFeatureState) null;
             }
             if (ArchiveLoadingProgress.field_f == OpenGlTurbulenceVolume.field_u &&
-              DisplayMode.a(0)) {
-              te.b(true);
-              if (qs.field_b == 7 &&
-                !ld.field_d) {
-                ld.field_d = true;
+              DisplayMode.ensureIncomingPacketPayload(0)) {
+              ClientTimingAndSocketCleanupState.closeGameSocket(true);
+              if (TooltipTimingAndCalendarState.field_b == 7 &&
+                !AccountResultAndClientResetState.field_d) {
+                AccountResultAndClientResetState.field_d = true;
                 int stackIn_84_0 = -1;
                 return stackIn_84_0;
               }
-              if (7 == qs.field_b) {
-                qs.field_b = 3;
+              if (7 == TooltipTimingAndCalendarState.field_b) {
+                TooltipTimingAndCalendarState.field_b = 3;
               }
               HardwareRenderSprite.field_m = IntKeyLookup.incomingPacket.readNullTerminatedText(-17883);
-              ld.field_d = false;
-              int stackIn_82_0 = qs.field_b;
+              AccountResultAndClientResetState.field_d = false;
+              int stackIn_82_0 = TooltipTimingAndCalendarState.field_b;
               return stackIn_82_0;
             }
             if (null == MidiNote.field_l) {
-              if (ld.field_d) {
-                if (30000L < ModalDialog.g(-1)) {
+              if (AccountResultAndClientResetState.field_d) {
+                if (30000L < ModalDialog.getElapsedClientMillis(-1)) {
                   HardwareRenderSprite.field_m = DisplayMode.field_c;
                 } else {
-                  HardwareRenderSprite.field_m = jf.field_b;
+                  HardwareRenderSprite.field_m = CheckboxPainter.field_b;
                 }
-                ld.field_d = false;
+                AccountResultAndClientResetState.field_d = false;
                 int stackIn_93_0 = 3;
                 return stackIn_93_0;
               }
-              int var6_intLifetime2 = sg.field_b;
-              sg.field_b = ArchiveLoadingProgress.field_h;
+              int var6_intLifetime2 = FlightGameAndAccountPacketState.field_b;
+              FlightGameAndAccountPacketState.field_b = ArchiveLoadingProgress.field_h;
               ArchiveLoadingProgress.field_h = var6_intLifetime2;
-              ld.field_d = true;
+              AccountResultAndClientResetState.field_d = true;
             }
             int stackIn_95_0 = -1;
             return stackIn_95_0;
@@ -316,6 +316,6 @@ final class ValidationStatusIcon extends InteractiveWidget {
     }
 
     static {
-        field_x = new qr();
+        field_x = new SimpleDisplayAndRendererFeatureState();
     }
 }

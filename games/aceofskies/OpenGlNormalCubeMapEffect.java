@@ -16,7 +16,7 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
             AccountRegistrationPanel var5 = (AccountRegistrationPanel) null;
             OpenGlNormalCubeMapEffect.a((String) null, 16, (String) null, (String) null, (AccountRegistrationPanel) null, -73, false);
           }
-          this.field_a.a(param0, (byte) -39);
+          this.field_a.setOpenGlTextureCombineMode(param0, (byte) -39);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "wk.J(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }
@@ -47,22 +47,22 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
         String stackIn_20_2 = null;
         String stackIn_23_2 = null;
         try {
-          if (ht.field_k != DiskCacheWorker.field_h) {
+          if (FullscreenUnavailableAndAccountState.field_k != DiskCacheWorker.field_h) {
             return false;
           }
           AccountCreationResultPanel var8 = new AccountCreationResultPanel(AgeValidator.field_f, param4);
           AgeValidator.field_f.showDialog(var8, 0);
-          if (AircraftDefinition.a(param5)) {
+          if (AircraftDefinition.hasAppletStartupMarker(param5)) {
             var8.showAccountCreationConnectionFailure(126);
             return true;
           }
           OpenGlWaterReflectionEffect.field_h = param1;
           SpriteState.field_s = param6;
-          ld.field_c = null;
+          AccountResultAndClientResetState.field_c = null;
           FixedFunctionOpenGlTexture.field_e = param3;
           BoundedRandomAccessFile.field_g = param0;
-          ht.field_k = AccountCreationResultPanel.field_fb;
-          nh.field_b = param2;
+          FullscreenUnavailableAndAccountState.field_k = AccountCreationResultPanel.field_fb;
+          AccountInputAndTooltipState.field_b = param2;
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -313,10 +313,10 @@ final class OpenGlNormalCubeMapEffect extends OpenGlMaterialEffect {
 
     final static void c(byte param0) {
         if (RendererManager.field_c >= 224) {
-          ve.a((byte) 43, 256);
+          LoginIdentifierAndAudioState.a((byte) 43, 256);
         } else {
           int var1 = RendererManager.field_c % 32;
-          ve.a((byte) 43, -var1 + RendererManager.field_c + 32);
+          LoginIdentifierAndAudioState.a((byte) 43, -var1 + RendererManager.field_c + 32);
         }
         int var1Lifetime1 = -94 % ((param0 + 73) / 39);
     }

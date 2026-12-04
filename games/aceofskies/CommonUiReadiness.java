@@ -53,7 +53,7 @@ final class CommonUiReadiness {
         String stackIn_31_2 = null;
         String stackIn_34_2 = null;
         try {
-          if (ul.a(param1, (byte) -106)) {
+          if (MaskedPasswordFieldPainter.containsNonAsciiAlphanumeric(param1, (byte) -106)) {
             return false;
           }
           if (Vector2.a(param1, 26035)) {

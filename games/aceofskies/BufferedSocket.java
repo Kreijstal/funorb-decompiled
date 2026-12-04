@@ -153,7 +153,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             Exception var1_ref = (Exception) (Object) decompiledCaughtException;
             String var7 = (String) null;
-            v.a((String) null, (byte) -52, (Throwable) ((Object) var1_ref));
+            ClientErrorAndReconnectState.a((String) null, (byte) -52, (Throwable) ((Object) var1_ref));
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;
@@ -184,7 +184,7 @@ final class BufferedSocket implements Runnable {
           while (param0 != 0L) {
             long var7 = param0;
             param0 = param0 / 37L;
-            int var9 = ou.field_n[(int)(var7 - param0 * 37L)];
+            int var9 = PlayerNameValidationNode.field_n[(int)(var7 - param0 * 37L)];
             if (var9 == 95) {
               int var10 = -1 + var6.length();
               var9 = 160;

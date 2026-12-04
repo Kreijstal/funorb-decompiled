@@ -119,33 +119,33 @@ final class OpenGlAffineTransform extends RendererTransform {
         EditableTextField.field_z = 0;
         int var2 = RendererManager.field_f;
         RendererManager.field_f = HardwareTurbulenceVolume.field_s;
-        ul.field_r.field_j = ul.field_r.field_j + 1;
+        MaskedPasswordFieldPainter.field_r.field_j = MaskedPasswordFieldPainter.field_r.field_j + 1;
         HardwareTurbulenceVolume.field_s = var2;
         if (param1 == 51) {
-          ul.field_r.field_e = 2;
+          MaskedPasswordFieldPainter.field_r.field_e = 2;
           int var3 = 97 / ((17 - param0) / 62);
-          if (2 <= ul.field_r.field_j &&
+          if (2 <= MaskedPasswordFieldPainter.field_r.field_j &&
             param1 == 51) {
             return 2;
           }
-          if (ul.field_r.field_j >= 2 &&
+          if (MaskedPasswordFieldPainter.field_r.field_j >= 2 &&
             50 == param1) {
             return 5;
           }
-          if (ul.field_r.field_j < 4) {
+          if (MaskedPasswordFieldPainter.field_r.field_j < 4) {
             return -1;
           }
           return 1;
         }
         if (param1 == 50) {
-          ul.field_r.field_e = 5;
+          MaskedPasswordFieldPainter.field_r.field_e = 5;
           var3Lifetime1 = 97 / ((17 - param0) / 62);
-          if (2 > ul.field_r.field_j) {
-            if (ul.field_r.field_j >= 2 &&
+          if (2 > MaskedPasswordFieldPainter.field_r.field_j) {
+            if (MaskedPasswordFieldPainter.field_r.field_j >= 2 &&
               50 == param1) {
               return 5;
             }
-            if (ul.field_r.field_j < 4) {
+            if (MaskedPasswordFieldPainter.field_r.field_j < 4) {
               return -1;
             }
             return 1;
@@ -154,18 +154,18 @@ final class OpenGlAffineTransform extends RendererTransform {
             return 2;
           }
         } else {
-          ul.field_r.field_e = 1;
+          MaskedPasswordFieldPainter.field_r.field_e = 1;
           var3Lifetime1 = 97 / ((17 - param0) / 62);
-          if (2 <= ul.field_r.field_j &&
+          if (2 <= MaskedPasswordFieldPainter.field_r.field_j &&
             param1 == 51) {
             return 2;
           }
         }
-        if (ul.field_r.field_j >= 2 &&
+        if (MaskedPasswordFieldPainter.field_r.field_j >= 2 &&
           50 == param1) {
           return 5;
         }
-        if (ul.field_r.field_j >= 4) {
+        if (MaskedPasswordFieldPainter.field_r.field_j >= 4) {
           return 1;
         }
         return -1;

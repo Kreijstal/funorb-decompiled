@@ -2,14 +2,14 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class RendererAuxiliaryCacheEntry extends IntrusiveNode {
-    static eg field_h;
+    static ConnectionStage field_h;
     RenderStateStack field_j;
     GraphicsRenderer field_f;
     static Object field_e;
-    static st field_g;
+    static BlendFactorAndModelDecodeSupport field_g;
     static String field_i;
 
-    final static sn[] a(byte param0, int[] param1) {
+    final static TextSubstitutionAndClockState[] a(byte param0, int[] param1) {
         int stackIn_7_0 = 0;
         String stackIn_19_2 = null;
         int var4Lifetime1;
@@ -22,18 +22,18 @@ final class RendererAuxiliaryCacheEntry extends IntrusiveNode {
           } else {
             stackIn_7_0 = param1.length;
           }
-          sn[] var3 = new sn[stackIn_7_0];
+          TextSubstitutionAndClockState[] var3 = new TextSubstitutionAndClockState[stackIn_7_0];
           int var4 = 0;
           if (param0 != 122) {
             RendererAuxiliaryCacheEntry.a((byte) -13, 105, -5, 91, 36);
           }
           for (var4Lifetime1 = 0; param1.length > var4Lifetime1; var4Lifetime1++) {
-            var3[var4Lifetime1] = new sn(param1[var4Lifetime1], 2);
+            var3[var4Lifetime1] = new TextSubstitutionAndClockState(param1[var4Lifetime1], 2);
           }
           if (var4Lifetime1 < var3.length) {
-            var3[var4Lifetime1] = new sn(0, 2);
+            var3[var4Lifetime1] = new TextSubstitutionAndClockState(0, 2);
           }
-          sn[] stackIn_15_0 = var3;
+          TextSubstitutionAndClockState[] stackIn_15_0 = var3;
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -112,8 +112,8 @@ final class RendererAuxiliaryCacheEntry extends IntrusiveNode {
     }
 
     static {
-        field_h = new eg();
+        field_h = new ConnectionStage();
         field_i = "Continue";
-        field_g = new st();
+        field_g = new BlendFactorAndModelDecodeSupport();
     }
 }

@@ -6,18 +6,18 @@ final class IntrusiveDequeCursor {
     static IntrusiveDeque field_b;
     private IntrusiveNode field_a;
 
-    final static sn[] a(boolean param0) {
+    final static TextSubstitutionAndClockState[] a(boolean param0) {
         if (BitmapFontMetrics.field_c == null) {
           BitmapFontMetrics.field_c = RendererAuxiliaryCacheEntry.a((byte) 122, new int[]{1, 0});
           if (!param0) {
             return BitmapFontMetrics.field_c;
           }
-          return (sn[]) null;
+          return (TextSubstitutionAndClockState[]) null;
         }
         if (!param0) {
           return BitmapFontMetrics.field_c;
         }
-        return (sn[]) null;
+        return (TextSubstitutionAndClockState[]) null;
     }
 
     final IntrusiveNode nextForward(byte param0) {

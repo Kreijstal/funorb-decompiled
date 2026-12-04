@@ -40,7 +40,7 @@ abstract class GraphicsMemoryHeap extends IntrusiveNode {
     final static void registerMenuLayout(int rowSpacing, int[] actions, int top, int left, int screenId, int right, byte obfuscationGuard) {
         try {
           OpenGlBuffer.menuActions[screenId] = actions;
-          dt.menuLeft[screenId] = left;
+          MusicAndSampleBankState.menuLeft[screenId] = left;
           int var7_int = -99 % ((24 - obfuscationGuard) / 63);
           ClientException.menuRight[screenId] = right;
           OpenGlAnimatedTextureProgramEffect.menuTop[screenId] = top;

@@ -6,7 +6,7 @@ interface TextureProvider {
 
     public abstract int getTextureCount(int param0);
 
-    public abstract uh getTextureMetadata(boolean param0, int param1);
+    public abstract TextureMaterialDefinition getTextureMetadata(boolean param0, int param1);
 
     public abstract int[] loadPixels(int param0, int param1, byte param2, boolean param3, int param4, float param5);
 

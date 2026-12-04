@@ -11,7 +11,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     static IntrusiveDeque hudMessages;
     private ValidatedTextField field_D;
     static String[] field_G;
-    private sq field_z;
+    private CheckboxWidget field_z;
     private ValidatedTextField field_y;
     private InteractiveWidget field_A;
     private InteractiveWidget field_w;
@@ -20,7 +20,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
     public final void onWidgetActivated(int param0, InteractiveWidget param1, int param2, int param3, byte param4) {
         try {
           if (param1 == this.field_w) {
-            RasterBuffer.b((byte) -26);
+            RasterBuffer.showGuestPlayConfirmation((byte) -26);
           } else if (this.field_A == param1) {
             boolean discarded$0 = this.submitRegistration(90);
           }
@@ -92,7 +92,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           super.updatePointer((byte) 79, param1, param2, param3);
           this.field_A.field_u = this.canSubmitRegistration(56);
           if (param0 < 13) {
-            AccountRegistrationPanel.h(-67);
+            AccountRegistrationPanel.clearRegistrationPanelSharedReferences(-67);
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "wd.S(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
@@ -104,7 +104,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_10_2 = null;
         String stackIn_13_2 = null;
         try {
-          LabeledWidgetContainer var10 = new LabeledWidgetContainer(20, param1, 120 + param4, 25, param2, false, 120, 3, qo.field_b, 16777215, param6);
+          LabeledWidgetContainer var10 = new LabeledWidgetContainer(20, param1, 120 + param4, 25, param2, false, 120, 3, DialogFontAndRenderState.field_b, 16777215, param6);
           this.addChild(var10, 1);
           if (param3 != -100) {
             field_G = (String[]) null;
@@ -189,7 +189,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_7_2 = null;
         String stackIn_10_2 = null;
         try {
-          LabeledWidgetContainer var6 = new LabeledWidgetContainer(20, param0, 120 + param4, 25, param2, false, 120, 3, qo.field_b, 16777215, param1);
+          LabeledWidgetContainer var6 = new LabeledWidgetContainer(20, param0, 120 + param4, 25, param2, false, 120, 3, DialogFontAndRenderState.field_b, 16777215, param1);
           if (param3 != -1) {
             hudMessages = (IntrusiveDeque) null;
           }
@@ -261,13 +261,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_F = new ValidatedTextField("", (WidgetEventListener) null, 20);
         this.field_x = new ValidatedTextField("", (WidgetEventListener) null, 3);
         boolean var1 = true;
-        this.field_z = new sq("", (WidgetEventListener) null, (var1));
-        this.field_A = new InteractiveWidget(mg.field_a, (WidgetEventListener) null);
+        this.field_z = new CheckboxWidget("", (WidgetEventListener) null, (var1));
+        this.field_A = new InteractiveWidget(SoftwareViewportPanel.field_a, (WidgetEventListener) null);
         this.field_w = new InteractiveWidget(Aircraft.field_s, (WidgetEventListener) null);
-        this.field_D.field_k = ht.field_e;
+        this.field_D.field_k = FullscreenUnavailableAndAccountState.field_e;
         this.field_E.field_k = AgeValidator.field_e;
         this.field_u.field_k = SeededGradientNoiseSampler.field_f;
-        this.field_y.field_k = ln.field_b;
+        this.field_y.field_k = PasswordInstructionsAndReloadLabels.field_b;
         this.field_F.field_k = TitleFontSpriteDataState.field_b;
         this.field_x.field_k = MatchingFieldValidator.field_h;
         this.field_z.field_k = NoisePlaneSampler.field_b;
@@ -278,29 +278,29 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_F.setFieldValidator(new MatchingFieldValidator(this.field_F, this.field_y), 1472);
         this.field_x.setFieldValidator(new AgeValidator(this.field_x), 1472);
         this.field_A.field_u = false;
-        this.field_A.field_e = (WidgetRenderer) ((Object) new qb());
-        this.field_w.field_e = (WidgetRenderer) ((Object) new wg());
-        this.field_D.field_e = (WidgetRenderer) ((Object) new sl(10000536));
-        sl dupTemp$0 = new sl(10000536);
+        this.field_A.field_e = (WidgetRenderer) ((Object) new FramedButtonPainter());
+        this.field_w.field_e = (WidgetRenderer) ((Object) new UnderlinedActionTextPainter());
+        this.field_D.field_e = (WidgetRenderer) ((Object) new FramedTextFieldPainter(10000536));
+        FramedTextFieldPainter dupTemp$0 = new FramedTextFieldPainter(10000536);
         this.field_u.field_e = (WidgetRenderer) ((Object) dupTemp$0);
         this.field_E.field_e = (WidgetRenderer) ((Object) dupTemp$0);
-        this.field_x.field_e = (WidgetRenderer) ((Object) new sl(10000536));
-        this.field_z.field_e = (WidgetRenderer) ((Object) new jf());
-        ul dupTemp$1 = new ul(10000536);
+        this.field_x.field_e = (WidgetRenderer) ((Object) new FramedTextFieldPainter(10000536));
+        this.field_z.field_e = (WidgetRenderer) ((Object) new CheckboxPainter());
+        MaskedPasswordFieldPainter dupTemp$1 = new MaskedPasswordFieldPainter(10000536);
         this.field_F.field_e = (WidgetRenderer) ((Object) dupTemp$1);
         this.field_y.field_e = (WidgetRenderer) ((Object) dupTemp$1);
-        String var2 = sn.substituteIndexedPlaceholders(we.field_b, 107, new String[]{this.getLinkOpenMarkup(-99), this.getLinkCloseMarkup(-111)});
+        String var2 = TextSubstitutionAndClockState.substituteIndexedPlaceholders(AccountTermsNoticeState.field_b, 107, new String[]{this.getLinkOpenMarkup(-99), this.getLinkCloseMarkup(-111)});
         int var3 = 20;
         var3 = var3 + this.addLabeledField(var3, HardwareTurbulenceVolume.field_r, this.field_E, -1, 170);
-        var3 = var3 + (this.addLabeledFieldWithValidationMessage("", var3, this.field_u, (byte) -100, 170, 20, lj.field_e) + 5);
+        var3 = var3 + (this.addLabeledFieldWithValidationMessage("", var3, this.field_u, (byte) -100, 170, 20, ToggleBoxPainter.field_e) + 5);
         var3 = var3 + this.addLabeledField(var3, OpenGlShaderObject.field_b, this.field_y, -1, 170);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(nq.field_b, var3, this.field_F, OpenGlAffineTransform.field_n, -2791, 170));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(ConfirmPasswordLabelState.field_b, var3, this.field_F, OpenGlAffineTransform.field_n, -2791, 170));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(SecondaryKeyHashTable.field_g, var3, this.field_D, WidgetAppearanceLayer.field_b, -2791, 170) + 5);
-        var3 = var3 + this.addLabeledFieldWithValidationIcon(false, dd.field_b, this.field_x, var3, 170);
+        var3 = var3 + this.addLabeledFieldWithValidationIcon(false, AgeAndCancelLabels.field_b, this.field_x, var3, 170);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_q, 25, this.field_z, true, this.field_q - 120, 5, CommonUiArchiveAndFontState.field_c, 11579568, OpenGlTextureCombineMode.field_a);
         this.addChild(var4, 1);
         var3 = var3 + var4.field_n;
-        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(qo.field_b, 0, 0, 0, 0, 16777215, -1, 0, 0, qo.field_b.maxAscent, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(DialogFontAndRenderState.field_b, 0, 0, 0, 0, 16777215, -1, 0, 0, DialogFontAndRenderState.field_b.maxAscent, -1, 2147483647, true);
         this.field_C = new RichTextWidget(var2, var5);
         this.field_C.field_k = "";
         this.field_C.setHotspotTooltip(-126, QueuedArchivePayload.field_g, 0);
@@ -354,8 +354,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (var3 == null) {
             return true;
           }
-          pt var4 = var3.getValidationStatus(true);
-          if (bt.field_a == var4) {
+          AccountValidationOutcome var4 = var3.getValidationStatus(true);
+          if (InstructionsAndAccountPromptText.field_a == var4) {
             return false;
           }
           if (HardwareOpenGlRenderer.field_Pc == var4) {
@@ -387,17 +387,17 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             return;
           }
           if (param3 == 0) {
-            qk.a("terms.ws", false);
+            FixedCapacityNodeCache.queuePolicyPageNavigation("terms.ws", false);
             return;
           }
           if (param3 == 1) {
-            qk.a("privacy.ws", false);
+            FixedCapacityNodeCache.queuePolicyPageNavigation("privacy.ws", false);
             return;
           }
           if (2 != param3) {
             return;
           }
-          qk.a("conduct.ws", false);
+          FixedCapacityNodeCache.queuePolicyPageNavigation("conduct.ws", false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -413,7 +413,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         }
     }
 
-    public static void h(int param0) {
+    public static void clearRegistrationPanelSharedReferences(int param0) {
         if (param0 == 11663) {
           field_G = null;
           hudMessages = null;
@@ -430,7 +430,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         String stackIn_5_2 = null;
         String stackIn_8_2 = null;
         try {
-          LabeledWidgetContainer var8 = new LabeledWidgetContainer(20, param3, 120 + param4, 25, param2, param0, 120, 3, qo.field_b, 16777215, param1);
+          LabeledWidgetContainer var8 = new LabeledWidgetContainer(20, param3, 120 + param4, 25, param2, param0, 120, 3, DialogFontAndRenderState.field_b, 16777215, param1);
           this.addChild(var8, 1);
           ValidationStatusIcon var7 = new ValidationStatusIcon(((FieldValidatorProvider) ((Object) param2)).getFieldValidator(0));
           this.addChild(var7, 1);

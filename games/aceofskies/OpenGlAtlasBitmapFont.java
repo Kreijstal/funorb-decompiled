@@ -10,7 +10,7 @@ final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
     final void drawGlyphWithMask(char glyph, int x, int y, int color, boolean shadowPass, GlyphMask mask, int maskX, int maskY) {
         OpenGlTextureMask var9 = (OpenGlTextureMask) (mask);
         OpenGlSpriteTexture var10 = var9.field_e;
-        this.field_f.a((byte) 10);
+        this.field_f.prepareOpenGlEffectDrawing((byte) 10);
         this.field_f.bindTextureOnActiveStage(this.field_h, 1);
         if (!this.field_e &&
           !shadowPass) {
@@ -48,7 +48,7 @@ final class OpenGlAtlasBitmapFont extends RendererBitmapFont {
     }
 
     final void drawGlyph(char glyph, int x, int y, int color, boolean shadowPass) {
-        this.field_f.a((byte) 10);
+        this.field_f.prepareOpenGlEffectDrawing((byte) 10);
         this.field_f.bindTextureOnActiveStage(this.field_h, 1);
         if (!this.field_e &&
           !shadowPass) {

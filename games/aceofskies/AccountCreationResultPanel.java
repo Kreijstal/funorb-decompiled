@@ -22,7 +22,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     }
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, b.field_c, pg.field_b, false, false);
+        super(param0, AccountDialogInputState.field_c, CanvasListenerRegistration.field_b, false, false);
         try {
           this.field_db = param1;
         } catch (RuntimeException runtimeException) {
@@ -64,13 +64,13 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             var4 = param1.message;
             if (param1.statusCode == 248) {
               if (!param0) {
-                OpenGlBuffer.c(0);
+                OpenGlBuffer.markAppletStartupComplete(0);
               }
               var4 = VertexAttributeFormat.field_i;
               this.field_eb = true;
             }
           }
-          DialogMessagePane var5 = new DialogMessagePane((ProgressMessageDialog) (this), b.field_c, var4);
+          DialogMessagePane var5 = new DialogMessagePane((ProgressMessageDialog) (this), AccountDialogInputState.field_c, var4);
           if (param1.success) {
             if (param1.field_d) {
               this.replaceContent(new RegistrationAgreementPane(this), -30244);
@@ -81,7 +81,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
             if (this.field_eb) {
               var5.addListenerButton((WidgetEventListener) (this), param2 ^ 17536, RendererAuxiliaryCacheEntry.field_i);
             } else if (param1.statusCode == 5) {
-              var5.addActionButton(11, (byte) 105, ln.field_a);
+              var5.addActionButton(11, (byte) 105, PasswordInstructionsAndReloadLabels.field_a);
               var5.addActionButton(17, (byte) -126, SoftCacheReference.field_s);
             } else {
               var5.addActionButton(-1, (byte) -51, Bullet.field_j);

@@ -54,11 +54,11 @@ abstract class OpenGlTexture implements HardwareTexture {
         int var22 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param2 > 0 &&
-            !mg.isPowerOfTwoOrZero(param2, (byte) 0)) {
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param2, (byte) 0)) {
             throw new IllegalArgumentException("");
           }
           if (param3 > 0 &&
-            !mg.isPowerOfTwoOrZero(param3, (byte) 103)) {
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param3, (byte) 103)) {
             throw new IllegalArgumentException("");
           }
           if (!param1) {
@@ -137,7 +137,7 @@ abstract class OpenGlTexture implements HardwareTexture {
 
     private final void queueTextureDeletion(int param0) {
         if (param0 > ~this.field_d) {
-          this.field_g.b(param0 + 4, this.estimateTextureMemoryBytes(-88), this.field_d);
+          this.field_g.queueHardwareTextureDeletion(param0 + 4, this.estimateTextureMemoryBytes(-88), this.field_d);
           this.field_d = 0;
         }
     }
@@ -147,11 +147,11 @@ abstract class OpenGlTexture implements HardwareTexture {
         int var22 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (0 < param3 &&
-            !mg.isPowerOfTwoOrZero(param3, (byte) 114)) {
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param3, (byte) 114)) {
             throw new IllegalArgumentException("");
           }
           if (param1 > 0 &&
-            !mg.isPowerOfTwoOrZero(param1, (byte) -117)) {
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param1, (byte) -117)) {
             throw new IllegalArgumentException("");
           }
           int var6_int = this.field_h.field_b;
@@ -221,11 +221,11 @@ abstract class OpenGlTexture implements HardwareTexture {
         int var26 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           if (param2 > 0 &&
-            !mg.isPowerOfTwoOrZero(param2, (byte) -12)) {
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param2, (byte) -12)) {
             throw new IllegalArgumentException("");
           }
           if (param1 > 0 &&
-            !mg.isPowerOfTwoOrZero(param1, (byte) 118)) {
+            !SoftwareViewportPanel.isPowerOfTwoOrZero(param1, (byte) 118)) {
             throw new IllegalArgumentException("");
           }
           if (IterableNodeHashTable.field_g != this.field_h) {
@@ -273,7 +273,7 @@ abstract class OpenGlTexture implements HardwareTexture {
                 var18 = var18 + (255 & var17 >> 16);
                 int incrementValue$4 = var13;
                 var13++;
-                var11[incrementValue$4] = TextFieldValidator.bitwiseOr(pg.bitwiseAnd(255, var20 >> 2), TextFieldValidator.bitwiseOr(TextFieldValidator.bitwiseOr(pg.bitwiseAnd(1020, var18) << 14, pg.bitwiseAnd(var21, 1020) << 22), pg.bitwiseAnd(var19 << 6, 65280)));
+                var11[incrementValue$4] = TextFieldValidator.bitwiseOr(CanvasListenerRegistration.bitwiseAnd(255, var20 >> 2), TextFieldValidator.bitwiseOr(TextFieldValidator.bitwiseOr(CanvasListenerRegistration.bitwiseAnd(1020, var18) << 14, CanvasListenerRegistration.bitwiseAnd(var21, 1020) << 22), CanvasListenerRegistration.bitwiseAnd(var19 << 6, 65280)));
               }
               var23 = var23 + param2;
               var22 = var22 + param2;

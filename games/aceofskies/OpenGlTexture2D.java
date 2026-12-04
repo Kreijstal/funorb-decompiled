@@ -339,7 +339,7 @@ final class OpenGlTexture2D extends OpenGlTexture implements HardwareTexture2D {
           int var7 = var5_int - 10;
           if (param1.field_f > 0 &&
             param1.field_x != null) {
-            dt.b(8);
+            MusicAndSampleBankState.clearMeshPriorityBuckets(8);
           }
           AircraftDefinition.field_k = 0;
           int var8 = 0;

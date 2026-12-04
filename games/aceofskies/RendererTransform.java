@@ -81,7 +81,7 @@ abstract class RendererTransform {
                 String stackIn_3_0 = (String) null;
                 return stackIn_3_0;
               }
-              String[] var5 = ee.a((byte) 10, ';', var4);
+              String[] var5 = LegacyOpenGlCubeTextureProvider.splitStringOnCharacter((byte) 10, ';', var4);
               for (int var6 = 0; var6 < var5.length; var6++) {
                 int var7 = var5[var6].indexOf('=');
                 if (var7 >= 0 &&

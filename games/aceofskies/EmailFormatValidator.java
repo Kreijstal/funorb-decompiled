@@ -6,20 +6,20 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final pt getValidationStatus(String param0, int param1) {
+    final AccountValidationOutcome getValidationStatus(String param0, int param1) {
         String stackIn_13_2 = null;
         try {
           boolean stackIn_3_0 = !(null != NoisePlaneSampler.validateEmailAddress(param0, (byte) 12));
           boolean var3_int = stackIn_3_0;
           if (!var3_int) {
-            pt stackIn_5_0 = bt.field_a;
+            AccountValidationOutcome stackIn_5_0 = InstructionsAndAccountPromptText.field_a;
             return stackIn_5_0;
           }
           if (param1 != 8192) {
             String var4 = (String) null;
             this.getValidationMessage((String) null, (byte) 9);
           }
-          pt stackIn_9_0 = OpenGlVolumeTextureData.field_a;
+          AccountValidationOutcome stackIn_9_0 = OpenGlVolumeTextureData.field_a;
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           RuntimeException decompiledCaughtException = decompiledCaughtParameter0;
@@ -38,7 +38,7 @@ final class EmailFormatValidator extends TextFieldValidator {
     final String getValidationMessage(String param0, byte param1) {
         String stackIn_11_2 = null;
         try {
-          if (this.getValidationStatus(param0, param1 ^ 8264) == bt.field_a) {
+          if (this.getValidationStatus(param0, param1 ^ 8264) == InstructionsAndAccountPromptText.field_a) {
             String stackIn_2_0 = OpenGlVolumeTextureData.field_e;
             return stackIn_2_0;
           }

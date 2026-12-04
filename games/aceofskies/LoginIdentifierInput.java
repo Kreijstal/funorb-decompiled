@@ -4,7 +4,7 @@
 final class LoginIdentifierInput {
     private boolean field_d;
     static String field_c;
-    static eg field_a;
+    static ConnectionStage field_a;
     private String field_e;
     static int field_f;
     static int field_b;
@@ -13,7 +13,7 @@ final class LoginIdentifierInput {
         String stackIn_9_2 = null;
         try {
           GzipInflater.attachKeyboardListeners(107, (java.awt.Component) ((Object) param0));
-          de.attachMouseListeners((java.awt.Component) ((Object) param0), false);
+          RadialSelectorPainter.attachMouseListeners((java.awt.Component) ((Object) param0), false);
           if (param1 < 22) {
             field_c = (String) null;
           }
@@ -130,7 +130,7 @@ final class LoginIdentifierInput {
 
     static {
         field_c = "As you are under 13, we won't save your email address on our systems. Your email address will still be used to log in, but you won't recieve any emails from Jagex. For more information, please check the relevant parts of our <%0><hotspot=0>Terms and Conditions</hotspot><%1> and <%0><hotspot=1>Privacy Policy</hotspot><%1>.";
-        field_a = new eg();
+        field_a = new ConnectionStage();
         field_b = 0;
     }
 }

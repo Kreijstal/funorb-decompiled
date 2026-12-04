@@ -41,7 +41,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             NameSuggestionsPanel.a((byte) 107);
           }
           OpenGlAnimatedTextureProgramEffect.lastKeyCode = ArchiveIndex.field_e[KeyboardEventReadIndex.field_a];
-          AccountServiceResult.field_e = qb.field_o[KeyboardEventReadIndex.field_a];
+          AccountServiceResult.field_e = FramedButtonPainter.field_o[KeyboardEventReadIndex.field_a];
           KeyboardEventReadIndex.field_a = KeyboardEventReadIndex.field_a + 1 & 127;
           stackIn_8_0 = true;
         }
@@ -83,7 +83,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
         if (0 != param1) {
           return;
         }
-        BitmapFont var5 = qo.field_b;
+        BitmapFont var5 = DialogFontAndRenderState.field_b;
         if (null != this.field_v) {
           var5.drawParagraph(NativeResourceNodeBase.field_o, param3 + this.field_p, this.field_h + param2, this.field_q, 20, 16777215, -1, 0, 0, var5.maxDescent + var5.maxAscent);
         }
@@ -105,7 +105,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             for (int var4_int = 0; var3_int > var4_int; var4_int++) {
               this.field_v[var4_int] = LegacyOpenGlTexture1D.a(0, (CharSequence) ((Object) param0[var4_int])).replace(' ', ' ');
             }
-            wg var4 = new wg(qo.field_b, 0, 1);
+            UnderlinedActionTextPainter var4 = new UnderlinedActionTextPainter(DialogFontAndRenderState.field_b, 0, 1);
             this.field_t = new InteractiveWidget[var3_int + 1];
             if (!param1) {
               return;

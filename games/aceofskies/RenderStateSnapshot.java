@@ -19,9 +19,9 @@ final class RenderStateSnapshot {
 
     final static void resetTooltip(int param0) {
         SpriteState.field_o = -1;
-        ht.field_g = false;
+        FullscreenUnavailableAndAccountState.field_g = false;
         ScreenParticle.field_o = param0;
-        we.field_c = -1;
+        AccountTermsNoticeState.field_c = -1;
         StrongCacheReference.field_s = null;
     }
 

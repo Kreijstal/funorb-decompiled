@@ -237,7 +237,7 @@ final class ReflectionAndCountryListState {
         String stackIn_126_2 = null;
         boolean var28 = (AceOfSkies.obfuscationControl);
         try {
-          RenderStateStack var10 = fa.a(param7, true);
+          RenderStateStack var10 = HardwareVertexLayout.a(param7, true);
           if (param9 == null) {
             return;
           }
@@ -416,7 +416,7 @@ final class ReflectionAndCountryListState {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearReflectionAndCountryListReference(int param0) {
         if (param0 != -12029) {
           return;
         }

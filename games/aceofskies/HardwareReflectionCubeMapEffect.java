@@ -73,7 +73,7 @@ final class HardwareReflectionCubeMapEffect extends RenderEffect {
     }
 
     final void refreshEffectState(boolean param0, boolean param1) {
-        this.field_b.setActiveTextureCombineOperations(ru.field_a, !param0 ? true : false, Bzip2State.field_C);
+        this.field_b.setActiveTextureCombineOperations(ModulateTextureOperationState.field_a, !param0 ? true : false, Bzip2State.field_C);
         if (!param0) {
           return;
         }
@@ -86,8 +86,8 @@ final class HardwareReflectionCubeMapEffect extends RenderEffect {
           this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
         } else {
           this.field_b.setActiveTextureStage(1, (byte) 78);
-          this.field_b.setTextureCoordinateGeneration(b.field_b, false);
-          this.field_b.setActiveTextureCombineOperations(ru.field_a, true, ru.field_a);
+          this.field_b.setTextureCoordinateGeneration(AccountDialogInputState.field_b, false);
+          this.field_b.setActiveTextureCombineOperations(ModulateTextureOperationState.field_a, true, ModulateTextureOperationState.field_a);
           this.field_b.setTextureColorSource((byte) 124, 2, GameKeyHandler.field_a);
           this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
           this.field_b.resetActiveTextureTransform(-21041);
@@ -95,7 +95,7 @@ final class HardwareReflectionCubeMapEffect extends RenderEffect {
           this.field_b.setActiveTextureStage(0, (byte) 83);
           this.field_g = false;
         }
-        this.field_b.setActiveTextureCombineOperations(ru.field_a, param0, ru.field_a);
+        this.field_b.setActiveTextureCombineOperations(ModulateTextureOperationState.field_a, param0, ModulateTextureOperationState.field_a);
     }
 
     public static void clearStaticReferences(boolean param0) {

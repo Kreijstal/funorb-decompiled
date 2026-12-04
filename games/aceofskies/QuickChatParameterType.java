@@ -3,13 +3,13 @@
  */
 final class QuickChatParameterType {
     static QuickChatParameterType field_b;
-    static mg field_a;
+    static SoftwareViewportPanel field_a;
     int field_c;
     int field_d;
 
     public static void clearStaticReferences(int param0) {
         if (param0 != -29373) {
-          field_a = (mg) null;
+          field_a = (SoftwareViewportPanel) null;
           field_a = null;
           field_b = null;
           return;

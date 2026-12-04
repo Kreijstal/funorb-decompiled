@@ -102,7 +102,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
             var4.field_i = var4.field_i + var2;
             int var5 = var4.field_i / 20;
             if (var5 > 0) {
-              uh var6 = this.field_a.getTextureMetadata(false, var4.field_h);
+              TextureMaterialDefinition var6 = this.field_a.getTextureMetadata(false, var4.field_h);
               var4.scrollTexturePixels(var6.field_n * var2 * 50 / 1000, var6.field_j * var2 * 50 / 1000);
               var4.field_i = var4.field_i - var5 * 20;
             }
@@ -306,15 +306,15 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
         this.field_u = new WeightedObjectCache(16);
         try {
           this.field_F = new WeightedObjectCache(256);
-          iu discarded$0 = new iu();
+          LoginCaptionsAndSpriteLoader discarded$0 = new LoginCaptionsAndSpriteLoader();
           this.allocateSoftwareRenderContexts(1);
           this.bindSoftwareContextToCurrentThread(0);
           AccountServiceResult.a(true, 0, true);
           this.field_h = true;
-          this.field_B = (int)kh.correctedCurrentTimeMillis(-61);
+          this.field_B = (int)MonotonicClientClock.correctedCurrentTimeMillis(-61);
         } catch (Throwable throwable) {
           throwable.printStackTrace();
-          this.a(-9);
+          this.clearRendererSlotInUse(-9);
           throw new RuntimeException("");
         }
     }
@@ -821,7 +821,7 @@ final class JavaSoftwareRenderer extends GraphicsRenderer {
           this.removeCanvasSurface(param0);
         } catch (Throwable throwable) {
           throwable.printStackTrace();
-          this.a(-9);
+          this.clearRendererSlotInUse(-9);
           throw new RuntimeException("");
         }
     }

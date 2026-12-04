@@ -6,7 +6,7 @@ final class CommonUiAssetLoader {
     static String field_c;
     static int field_b;
 
-    public static void a(int param0) {
+    public static void clearUiAssetLoaderCaption(int param0) {
         field_c = null;
         if (param0 != 18567) {
           OpenGlRenderer var2 = (OpenGlRenderer) null;
@@ -56,19 +56,19 @@ final class CommonUiAssetLoader {
         try {
           ArchiveProvider.field_c = MouseWheelInput.a((byte) 3, param1, "commonui", "frame_top");
           HighscoreQuery.field_k = MouseWheelInput.a((byte) 3, param1, "commonui", "frame_bottom");
-          eo.field_b = OpenGlAnimatedDepthTextureEffect.a(param1, "jagex_logo_grey", "commonui", 1);
+          TaggedUiOptionAndLogoState.field_b = OpenGlAnimatedDepthTextureEffect.a(param1, "jagex_logo_grey", "commonui", 1);
           HardwareAnimatedVolumeEffect.field_i = MouseWheelInput.a((byte) 3, param1, "commonui", "button");
           LoginIdentifierKind.field_c = OpenGlAffineTransform.loadSpriteGroupByName("validation", "commonui", 1, param1);
           CommonUiArchiveAndFontState.field_c = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, -119, param1, "arezzo12", "commonui"));
-          qo.field_b = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, -104, param1, "arezzo14", "commonui"));
-          b.field_c = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, param0 ^ -112, param1, "arezzo14bold", "commonui"));
+          DialogFontAndRenderState.field_b = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, -104, param1, "arezzo14", "commonui"));
+          AccountDialogInputState.field_c = (BitmapFont) ((Object) OpenGlTextureCombineMode.a(param3, param0 ^ -112, param1, "arezzo14bold", "commonui"));
           Sprite var17 = new Sprite(param2.getFileByName("button.gif", (byte) -71, ""), (java.awt.Component) ((Object) OpenGlFoamWaterReflectionEffect.field_f));
           LoginIdentifierInput.loadNamedIndexedSprite(param1, "commonui", "dropdown", param0 - 116);
-          IndexedSprite[] var5 = iu.a(param1, "commonui", (byte) -86, "screen_options");
+          IndexedSprite[] var5 = LoginCaptionsAndSpriteLoader.a(param1, "commonui", (byte) -86, "screen_options");
           MenuInputState.field_i = new IndexedSprite[param0];
           DiskCacheWorker.field_e = new IndexedSprite[4];
-          sl.field_o = new IndexedSprite[4];
-          IndexedSprite[][] var6 = new IndexedSprite[][]{sl.field_o, DiskCacheWorker.field_e, MenuInputState.field_i};
+          FramedTextFieldPainter.field_o = new IndexedSprite[4];
+          IndexedSprite[][] var6 = new IndexedSprite[][]{FramedTextFieldPainter.field_o, DiskCacheWorker.field_e, MenuInputState.field_i};
           int[][] var19 = new int[4][];
           int[][] var16 = var19;
           int[][] var7 = var16;
@@ -88,7 +88,7 @@ final class CommonUiAssetLoader {
             }
           }
           int var9Lifetime1 = var17.height;
-          qk.a((byte) -92);
+          FixedCapacityNodeCache.pushSoftwareRasterState((byte) -92);
           var17.makeRasterTarget();
           SoftwareRasterizer.grayscaleRectangle(0, 0, SoftwareRasterizer.stride, SoftwareRasterizer.framebufferHeight);
           Sprite var15 = new Sprite(var9Lifetime1, var9Lifetime1);
@@ -101,7 +101,7 @@ final class CommonUiAssetLoader {
           Sprite var12 = new Sprite(-(var9Lifetime1 * 2) + var17.width, var9Lifetime1);
           var12.makeRasterTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          sl.c(param0 + 2761);
+          FramedTextFieldPainter.c(param0 + 2761);
           HardwareAnimatedVolumeEffect.field_i = new Sprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "kg.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -164,7 +164,7 @@ final class CommonUiAssetLoader {
           var5 = 1;
           var4 = 1;
         }
-        PacketBuffer.field_k = of.a(var5 * var2, -19, var4 * var2);
+        PacketBuffer.field_k = FixedPointOrientationSupport.buildFixedPointRotationTransform(var5 * var2, -19, var4 * var2);
     }
 
     final static OpenGlRendererShader compileOpenGlShader(String param0, int param1, boolean param2, OpenGlRenderer param3) {
@@ -230,7 +230,7 @@ final class CommonUiAssetLoader {
             return null;
           }
           CharSequence var6 = (CharSequence) ((Object) param0);
-          String var2 = vu.normalizePlayerName(param1 ^ 64, var6);
+          String var2 = RendererContextState.normalizePlayerName(param1 ^ 64, var6);
           if (var2 == null) {
             return null;
           }
@@ -244,7 +244,7 @@ final class CommonUiAssetLoader {
               return null;
             }
             CharSequence var7 = (CharSequence) ((Object) var3.field_I);
-            String var4 = vu.normalizePlayerName(param1 + 63, var7);
+            String var4 = RendererContextState.normalizePlayerName(param1 + 63, var7);
             if (!var4.equals(var2)) {
               var3 = (ContactListEntry) (RasterBuffer.field_a.nextWithLookupKey(false));
               continue;

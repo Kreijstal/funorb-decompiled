@@ -162,7 +162,7 @@ final class MidiPcmStream extends PcmStream {
           var3++;
         } while (!var4);
         while (var3 < 16) {
-          this.field_s[var3] = pg.bitwiseAnd(-128, this.field_F[var3]);
+          this.field_s[var3] = CanvasListenerRegistration.bitwiseAnd(-128, this.field_F[var3]);
           var3++;
           if (!var4) {
             continue;
@@ -915,56 +915,56 @@ final class MidiPcmStream extends PcmStream {
           int var5Lifetime1Lifetime3 = 127 & param1 >> 8;
           int var6Lifetime1Lifetime2 = param1 >> 16 & 127;
           if (var5Lifetime1Lifetime3 == 0) {
-            this.field_s[var4Lifetime1Lifetime3] = pg.bitwiseAnd(this.field_s[var4Lifetime1Lifetime3], -2080769) + (var6Lifetime1Lifetime2 << 14);
+            this.field_s[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(this.field_s[var4Lifetime1Lifetime3], -2080769) + (var6Lifetime1Lifetime2 << 14);
           }
           if (32 == var5Lifetime1Lifetime3) {
-            this.field_s[var4Lifetime1Lifetime3] = pg.bitwiseAnd(-16257, this.field_s[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
+            this.field_s[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(-16257, this.field_s[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
           }
           if (1 == var5Lifetime1Lifetime3) {
-            this.field_A[var4Lifetime1Lifetime3] = pg.bitwiseAnd(-16257, this.field_A[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
+            this.field_A[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(-16257, this.field_A[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
           }
           if (var5Lifetime1Lifetime3 == 33) {
-            this.field_A[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + pg.bitwiseAnd(this.field_A[var4Lifetime1Lifetime3], -128);
+            this.field_A[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + CanvasListenerRegistration.bitwiseAnd(this.field_A[var4Lifetime1Lifetime3], -128);
           }
           if (var5Lifetime1Lifetime3 == 5) {
-            this.field_r[var4Lifetime1Lifetime3] = pg.bitwiseAnd(-16257, this.field_r[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
+            this.field_r[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(-16257, this.field_r[var4Lifetime1Lifetime3]) + (var6Lifetime1Lifetime2 << 7);
           }
           if (var5Lifetime1Lifetime3 == 37) {
-            this.field_r[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + pg.bitwiseAnd(this.field_r[var4Lifetime1Lifetime3], -128);
+            this.field_r[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + CanvasListenerRegistration.bitwiseAnd(this.field_r[var4Lifetime1Lifetime3], -128);
           }
           if (7 == var5Lifetime1Lifetime3) {
-            this.field_J[var4Lifetime1Lifetime3] = pg.bitwiseAnd(this.field_J[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
+            this.field_J[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(this.field_J[var4Lifetime1Lifetime3], -16257) + (var6Lifetime1Lifetime2 << 7);
           }
           if (var5Lifetime1Lifetime3 == 39) {
-            this.field_J[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + pg.bitwiseAnd(this.field_J[var4Lifetime1Lifetime3], -128);
+            this.field_J[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + CanvasListenerRegistration.bitwiseAnd(this.field_J[var4Lifetime1Lifetime3], -128);
           }
           if (var5Lifetime1Lifetime3 == 10) {
-            this.field_p[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + pg.bitwiseAnd(-16257, this.field_p[var4Lifetime1Lifetime3]);
+            this.field_p[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + CanvasListenerRegistration.bitwiseAnd(-16257, this.field_p[var4Lifetime1Lifetime3]);
           }
           if (var5Lifetime1Lifetime3 == 42) {
-            this.field_p[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + pg.bitwiseAnd(this.field_p[var4Lifetime1Lifetime3], -128);
+            this.field_p[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + CanvasListenerRegistration.bitwiseAnd(this.field_p[var4Lifetime1Lifetime3], -128);
           }
           if (var5Lifetime1Lifetime3 == 11) {
-            this.field_w[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + pg.bitwiseAnd(-16257, this.field_w[var4Lifetime1Lifetime3]);
+            this.field_w[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + CanvasListenerRegistration.bitwiseAnd(-16257, this.field_w[var4Lifetime1Lifetime3]);
           }
           if (43 == var5Lifetime1Lifetime3) {
-            this.field_w[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + pg.bitwiseAnd(this.field_w[var4Lifetime1Lifetime3], -128);
+            this.field_w[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + CanvasListenerRegistration.bitwiseAnd(this.field_w[var4Lifetime1Lifetime3], -128);
           }
           switch (var5Lifetime1Lifetime3) {
             case 64:
               if (var6Lifetime1Lifetime2 >= 64) {
                 this.field_G[var4Lifetime1Lifetime3] = TextFieldValidator.bitwiseOr(this.field_G[var4Lifetime1Lifetime3], 1);
                 if (var8) {
-                  this.field_G[var4Lifetime1Lifetime3] = pg.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -2);
+                  this.field_G[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -2);
                 }
               } else {
-                this.field_G[var4Lifetime1Lifetime3] = pg.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -2);
+                this.field_G[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -2);
               }
               break;
             case 65:
               if (var6Lifetime1Lifetime2 < 64) {
                 this.a((byte) -126, var4Lifetime1Lifetime3);
-                this.field_G[var4Lifetime1Lifetime3] = pg.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -3);
+                this.field_G[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -3);
                 if (var8) {
                   this.field_G[var4Lifetime1Lifetime3] = TextFieldValidator.bitwiseOr(this.field_G[var4Lifetime1Lifetime3], 2);
                 }
@@ -973,16 +973,16 @@ final class MidiPcmStream extends PcmStream {
               }
               break;
             case 99:
-              this.field_D[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + pg.bitwiseAnd(this.field_D[var4Lifetime1Lifetime3], 127);
+              this.field_D[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + CanvasListenerRegistration.bitwiseAnd(this.field_D[var4Lifetime1Lifetime3], 127);
               break;
             case 98:
-              this.field_D[var4Lifetime1Lifetime3] = pg.bitwiseAnd(16256, this.field_D[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
+              this.field_D[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(16256, this.field_D[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
               break;
             case 101:
-              this.field_D[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + pg.bitwiseAnd(this.field_D[var4Lifetime1Lifetime3], 127) + 16384;
+              this.field_D[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + CanvasListenerRegistration.bitwiseAnd(this.field_D[var4Lifetime1Lifetime3], 127) + 16384;
               break;
             case 100:
-              this.field_D[var4Lifetime1Lifetime3] = pg.bitwiseAnd(16256, this.field_D[var4Lifetime1Lifetime3]) + 16384 + var6Lifetime1Lifetime2;
+              this.field_D[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(16256, this.field_D[var4Lifetime1Lifetime3]) + 16384 + var6Lifetime1Lifetime2;
               break;
             case 120:
               this.b(var4Lifetime1Lifetime3, (byte) 95);
@@ -996,31 +996,31 @@ final class MidiPcmStream extends PcmStream {
             case 6:
               var7 = this.field_D[var4Lifetime1Lifetime3];
               if (16384 == var7) {
-                this.field_B[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + pg.bitwiseAnd(this.field_B[var4Lifetime1Lifetime3], -16257);
+                this.field_B[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + CanvasListenerRegistration.bitwiseAnd(this.field_B[var4Lifetime1Lifetime3], -16257);
               }
               break;
             case 38:
               var7Lifetime1 = this.field_D[var4Lifetime1Lifetime3];
               if (var7Lifetime1 == 16384) {
-                this.field_B[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + pg.bitwiseAnd(this.field_B[var4Lifetime1Lifetime3], -128);
+                this.field_B[var4Lifetime1Lifetime3] = var6Lifetime1Lifetime2 + CanvasListenerRegistration.bitwiseAnd(this.field_B[var4Lifetime1Lifetime3], -128);
               }
               break;
             case 16:
-              this.field_z[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + pg.bitwiseAnd(this.field_z[var4Lifetime1Lifetime3], -16257);
+              this.field_z[var4Lifetime1Lifetime3] = (var6Lifetime1Lifetime2 << 7) + CanvasListenerRegistration.bitwiseAnd(this.field_z[var4Lifetime1Lifetime3], -16257);
               break;
             case 48:
-              this.field_z[var4Lifetime1Lifetime3] = pg.bitwiseAnd(-128, this.field_z[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
+              this.field_z[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(-128, this.field_z[var4Lifetime1Lifetime3]) + var6Lifetime1Lifetime2;
               break;
             case 81:
               if (64 <= var6Lifetime1Lifetime2) {
                 this.field_G[var4Lifetime1Lifetime3] = TextFieldValidator.bitwiseOr(this.field_G[var4Lifetime1Lifetime3], 4);
                 if (var8) {
                   this.a(var4Lifetime1Lifetime3, (byte) 4);
-                  this.field_G[var4Lifetime1Lifetime3] = pg.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -5);
+                  this.field_G[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -5);
                 }
               } else {
                 this.a(var4Lifetime1Lifetime3, (byte) 4);
-                this.field_G[var4Lifetime1Lifetime3] = pg.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -5);
+                this.field_G[var4Lifetime1Lifetime3] = CanvasListenerRegistration.bitwiseAnd(this.field_G[var4Lifetime1Lifetime3], -5);
               }
               break;
             case 17:
@@ -1259,7 +1259,7 @@ final class MidiPcmStream extends PcmStream {
 
     private final void setDefaultProgram(int param0, int param1, int param2) {
         this.field_F[param2] = param1;
-        this.field_s[param2] = pg.bitwiseAnd(-128, param1);
+        this.field_s[param2] = CanvasListenerRegistration.bitwiseAnd(-128, param1);
         this.setProgram(param2, (byte) 100, param1);
         if (param0 != 2993) {
           this.setProgram(-27, (byte) -89, -25);

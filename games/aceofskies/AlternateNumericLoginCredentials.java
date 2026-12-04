@@ -23,7 +23,7 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
               return stackIn_5_0;
             }
             byte[] var4 = new byte[var3_int];
-            param0.position = param0.position + tq.field_i.decodeHuffmanBytes(0, var3_int, param0.payload, true, param0.position, var4);
+            param0.position = param0.position + OpenGlVertexLayout.field_i.decodeHuffmanBytes(0, var3_int, param0.payload, true, param0.position, var4);
             String var5 = SocketArchiveNetworkClient.decodeCp1252String(26, var3_int, 0, var4);
             String stackIn_7_0 = var5;
             return stackIn_7_0;
@@ -47,15 +47,15 @@ final class AlternateNumericLoginCredentials extends NumericLoginCredentials {
         }
     }
 
-    final eo getCredentialKind(int param0) {
+    final TaggedUiOptionAndLogoState getCredentialKind(int param0) {
         if (param0 >= -51) {
           this.getCredentialKind(-83);
-          return iu.field_h;
+          return LoginCaptionsAndSpriteLoader.field_h;
         }
-        return iu.field_h;
+        return LoginCaptionsAndSpriteLoader.field_h;
     }
 
-    public static void c(int param0) {
+    public static void clearAlternateLoginReference(int param0) {
         brassFrameSprites = null;
         if (param0 != 0) {
           PacketBuffer var2 = (PacketBuffer) null;

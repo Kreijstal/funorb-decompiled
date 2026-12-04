@@ -12,10 +12,10 @@ final class SoftwareFramebuffer implements Framebuffer {
 
     final static int pollJs5Connection(int param0) {
         OpenGlClientVertexSource.field_c.pollArchiveSources((byte) 95);
-        if (ul.field_r.pollNetwork(param0 + param0)) {
+        if (MaskedPasswordFieldPainter.field_r.pollNetwork(param0 + param0)) {
           return 0;
         }
-        return OpenGlRenderer.t(19078);
+        return OpenGlRenderer.advanceArchiveServerHandshake(19078);
     }
 
     final static void openSupportWebsite(int param0, java.applet.Applet param1) {
@@ -25,7 +25,7 @@ final class SoftwareFramebuffer implements Framebuffer {
           try {
             try {
               java.net.URL var2 = new java.net.URL(param1.getCodeBase(), "tosupport.ws");
-              param1.getAppletContext().showDocument(jf.a(param1, var2, -69), "_top");
+              param1.getAppletContext().showDocument(CheckboxPainter.applyAppletSessionSettingsToUrl(param1, var2, -69), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               Exception var2_ref = (Exception) (Object) decompiledCaughtException;

@@ -62,7 +62,7 @@ final class CommonUiArchiveAndFontState {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setAccountActionCode(int param0, int param1) {
         if (param1 != 20665) {
           java.awt.Canvas var3 = (java.awt.Canvas) null;
           CommonUiArchiveAndFontState.createSoftwareCanvasSurface((java.awt.Canvas) null, 77, -52, -1);

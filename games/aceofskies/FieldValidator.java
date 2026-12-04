@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 interface FieldValidator {
-    public abstract pt getValidationStatus(boolean param0);
+    public abstract AccountValidationOutcome getValidationStatus(boolean param0);
 
     public abstract void recordInputChange(byte param0);
 

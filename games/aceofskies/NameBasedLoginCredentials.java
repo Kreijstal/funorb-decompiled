@@ -20,9 +20,9 @@ final class NameBasedLoginCredentials extends LoginCredentials {
         }
     }
 
-    final eo getCredentialKind(int param0) {
+    final TaggedUiOptionAndLogoState getCredentialKind(int param0) {
         if (param0 > -51) {
-          return (eo) null;
+          return (TaggedUiOptionAndLogoState) null;
         }
         return SteeringMode.field_a;
     }

@@ -7,7 +7,7 @@ final class MidiNoteMask extends IntrusiveNode {
     static AircraftDefinition basePlayerDefinition;
     byte[] field_e;
 
-    final static void a(String param0, String param1, int param2) {
+    final static void replaceLoginPanel(String param0, String param1, int param2) {
         String stackIn_12_2 = null;
         String stackIn_16_2 = null;
         try {
@@ -66,14 +66,14 @@ final class MidiNoteMask extends IntrusiveNode {
                 this.var4 = 0;
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
-                te.field_f = param1;
+                ClientTimingAndSocketCleanupState.field_f = param1;
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "loginm3");
                 if (null != var2) {
                   DisplayMode.field_c = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "loginm2");
                 if (var2 != null) {
-                  jf.field_b = UiWidget.a(0, var2);
+                  CheckboxPainter.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "loginm1");
                 if (var2 != null) {
@@ -101,7 +101,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "login_gameupdated");
                 if (null != var2) {
-                  ut.field_b = UiWidget.a(0, var2);
+                  ClientUpdateNoticeState.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_unable");
                 if (null != var2) {
@@ -133,7 +133,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "ticketing_oneunread");
                 if (var2 != null) {
-                  qk.field_f = UiWidget.a(0, var2);
+                  FixedCapacityNodeCache.field_f = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "ticketing_xunread");
                 if (var2 != null) {
@@ -1036,7 +1036,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "cancel");
                 if (null != var2) {
-                  dd.field_d = UiWidget.a(0, var2);
+                  AgeAndCancelLabels.field_d = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "pleaselogintoplay");
                 if (null != var2) {
@@ -1052,11 +1052,11 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "invaliduserorpass");
                 if (var2 != null) {
-                  id.field_e = UiWidget.a(0, var2);
+                  EmailAvailabilityRequest.field_e = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "pleasetryagain");
                 if (null != var2) {
-                  sl.field_n = UiWidget.a(0, var2);
+                  FramedTextFieldPainter.field_n = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "pleasereenterpass");
                 if (var2 != null) {
@@ -1068,7 +1068,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "reloadgame");
                 if (var2 != null) {
-                  ln.field_a = UiWidget.a(0, var2);
+                  PasswordInstructionsAndReloadLabels.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "toserverlist");
                 if (var2 != null) {
@@ -1322,7 +1322,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create");
                 if (null != var2) {
-                  mg.field_a = UiWidget.a(0, var2);
+                  SoftwareViewportPanel.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_pleasechooseapassword");
                 if (null != var2) {
@@ -1338,7 +1338,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "creatingyouraccount");
                 if (null != var2) {
-                  pg.field_b = UiWidget.a(0, var2);
+                  CanvasListenerRegistration.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_youmustaccept");
                 if (var2 != null) {
@@ -1438,7 +1438,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_password_confirm");
                 if (var2 != null) {
-                  nq.field_b = UiWidget.a(0, var2);
+                  ConfirmPasswordLabelState.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_email");
                 if (null != var2) {
@@ -1446,11 +1446,11 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_email_confirm");
                 if (var2 != null) {
-                  lj.field_e = UiWidget.a(0, var2);
+                  ToggleBoxPainter.field_e = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_age");
                 if (null != var2) {
-                  dd.field_b = UiWidget.a(0, var2);
+                  AgeAndCancelLabels.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_u13_email");
                 if (var2 != null) {
@@ -1494,7 +1494,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_agreeterms");
                 if (null != var2) {
-                  we.field_b = UiWidget.a(0, var2);
+                  AccountTermsNoticeState.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_u13terms");
                 if (null != var2) {
@@ -1530,7 +1530,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "login_justplay_tooltip");
                 if (var2 != null) {
-                  td.field_c = UiWidget.a(0, var2);
+                  GuestPlayPromptState.field_c = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "login_back_tooltip");
                 if (null != var2) {
@@ -1550,7 +1550,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_displayname_tooltip");
                 if (var2 != null) {
-                  ht.field_e = UiWidget.a(0, var2);
+                  FullscreenUnavailableAndAccountState.field_e = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_displayname_hint");
                 if (null != var2) {
@@ -1558,7 +1558,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_password_tooltip");
                 if (null != var2) {
-                  ln.field_b = UiWidget.a(0, var2);
+                  PasswordInstructionsAndReloadLabels.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_password_hint");
                 if (var2 != null) {
@@ -1618,11 +1618,11 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_namelength");
                 if (var2 != null) {
-                  rn.field_c = UiWidget.a(0, var2);
+                  PlayerNameLengthWarningState.field_c = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_namechars");
                 if (var2 != null) {
-                  wi.field_b = UiWidget.a(0, var2);
+                  PlayerNameCharacterWarningState.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_nameleadingspace");
                 if (null != var2) {
@@ -1646,11 +1646,11 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_passcontainsname");
                 if (null != var2) {
-                  mr.field_a = UiWidget.a(0, var2);
+                  PasswordPlayerNameWarningState.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_passcontainsemail");
                 if (null != var2) {
-                  fj.field_b = UiWidget.a(0, var2);
+                  PasswordEmailWarningState.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "create_alert_passcontainsname_partial");
                 if (var2 != null) {
@@ -1802,7 +1802,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_soundeffects");
                 if (var2 != null) {
-                  pr.field_a = UiWidget.a(0, var2);
+                  MenuInputAndCaptionState.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "waitingfor_music");
                 if (null != var2) {
@@ -1854,7 +1854,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_instruments");
                 if (var2 != null) {
-                  ff.field_a = UiWidget.a(0, var2);
+                  BalancedNoticeTextWrapper.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "loading_levels");
                 if (null != var2) {
@@ -1910,7 +1910,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "instructions");
                 if (var2 != null) {
-                  me.field_a = UiWidget.a(0, var2);
+                  InstructionsCaptionAndCounter.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "tutorial");
                 if (null != var2) {
@@ -1946,7 +1946,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "achievements");
                 if (var2 != null) {
-                  so.field_a = UiWidget.a(0, var2);
+                  AchievementsAndPreviousLabels.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "achievementsthisgame");
                 if (null != var2) {
@@ -1966,7 +1966,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "login_createaccount");
                 if (var2 != null) {
-                  iu.field_e = UiWidget.a(0, var2);
+                  LoginCaptionsAndSpriteLoader.field_e = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "tohighscores");
                 if (null != var2) {
@@ -2018,7 +2018,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "resumegame");
                 if (null != var2) {
-                  s.field_h = UiWidget.a(0, var2);
+                  SavedGameEntry.field_h = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "resumetutorial");
                 if (null != var2) {
@@ -2046,7 +2046,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "endgame");
                 if (var2 != null) {
-                  ic.field_a = UiWidget.a(0, var2);
+                  EndGameCaptionState.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "endtutorial");
                 if (var2 != null) {
@@ -2066,7 +2066,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "previous");
                 if (null != var2) {
-                  so.field_c = UiWidget.a(0, var2);
+                  AchievementsAndPreviousLabels.field_c = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "prev");
                 if (null != var2) {
@@ -2074,7 +2074,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "next");
                 if (null != var2) {
-                  ve.field_a = UiWidget.a(0, var2);
+                  LoginIdentifierAndAudioState.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_colon");
                 if (var2 != null) {
@@ -2288,7 +2288,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "mouseoveranicon");
                 if (null != var2) {
-                  sl.field_q = UiWidget.a(0, var2);
+                  FramedTextFieldPainter.field_q = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "notyetachieved");
                 if (var2 != null) {
@@ -2612,19 +2612,19 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_lost_seq,0");
                 if (null != var2) {
-                  uf.field_b[0] = UiWidget.a(0, var2);
+                  WidgetMenuEntryAndDisplayState.field_b[0] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_lost_seq,1");
                 if (var2 != null) {
-                  uf.field_b[1] = UiWidget.a(0, var2);
+                  WidgetMenuEntryAndDisplayState.field_b[1] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_lost_seq,2");
                 if (null != var2) {
-                  uf.field_b[2] = UiWidget.a(0, var2);
+                  WidgetMenuEntryAndDisplayState.field_b[2] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_lost_seq,3");
                 if (null != var2) {
-                  uf.field_b[3] = UiWidget.a(0, var2);
+                  WidgetMenuEntryAndDisplayState.field_b[3] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "reconnect_lost");
                 if (var2 != null) {
@@ -2688,7 +2688,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_button_cancel");
                 if (null != var2) {
-                  vl.field_a = UiWidget.a(0, var2);
+                  CancelCaptionAndSpriteAssets.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_accept_aftercancel");
                 if (var2 != null) {
@@ -2712,7 +2712,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_button_members");
                 if (null != var2) {
-                  rj.field_a = UiWidget.a(0, var2);
+                  NativeLibraryArchiveAndMembershipState.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_unavailable");
                 if (null != var2) {
@@ -2720,11 +2720,11 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_unavailable_try_signed_applet");
                 if (null != var2) {
-                  ht.field_h = UiWidget.a(0, var2);
+                  FullscreenUnavailableAndAccountState.field_h = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_focus");
                 if (null != var2) {
-                  tt.field_b = UiWidget.a(0, var2);
+                  FullscreenFocusNoticeAndAudioState.field_b = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_focus_or_resolution");
                 if (null != var2) {
@@ -2732,11 +2732,11 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_timeout");
                 if (null != var2) {
-                  ur.field_c = UiWidget.a(0, var2);
+                  FullscreenTimeoutNoticeState.field_c = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "fs_button_tryagain");
                 if (null != var2) {
-                  lj.field_a = UiWidget.a(0, var2);
+                  ToggleBoxPainter.field_a = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "graphics_ui_fs_countdown");
                 if (var2 != null) {
@@ -2788,15 +2788,15 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_mode_name,0");
                 if (var2 != null) {
-                  tq.field_e[0] = UiWidget.a(0, var2);
+                  OpenGlVertexLayout.field_e[0] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_mode_name,1");
                 if (null != var2) {
-                  tq.field_e[1] = UiWidget.a(0, var2);
+                  OpenGlVertexLayout.field_e[1] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "hs_mode_name,2");
                 if (var2 != null) {
-                  tq.field_e[2] = UiWidget.a(0, var2);
+                  OpenGlVertexLayout.field_e[2] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "rating_mode_name,0");
                 if (null != var2) {
@@ -2852,11 +2852,11 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "serviceunavailable");
                 if (var2 != null) {
-                  ul.field_t = UiWidget.a(0, var2);
+                  MaskedPasswordFieldPainter.field_t = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "createtouse");
                 if (var2 != null) {
-                  bt.field_c = UiWidget.a(0, var2);
+                  InstructionsAndAccountPromptText.field_c = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "achievementsoffline");
                 if (null != var2) {
@@ -2936,31 +2936,31 @@ final class MidiNoteMask extends IntrusiveNode {
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,1");
                 if (null != var2) {
-                  qh.field_a[1] = UiWidget.a(0, var2);
+                  NoiseOctavesAndDiscardPrompts.field_a[1] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,2");
                 if (var2 != null) {
-                  qh.field_a[2] = UiWidget.a(0, var2);
+                  NoiseOctavesAndDiscardPrompts.field_a[2] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,3");
                 if (var2 != null) {
-                  qh.field_a[3] = UiWidget.a(0, var2);
+                  NoiseOctavesAndDiscardPrompts.field_a[3] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,4");
                 if (null != var2) {
-                  qh.field_a[4] = UiWidget.a(0, var2);
+                  NoiseOctavesAndDiscardPrompts.field_a[4] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,5");
                 if (null != var2) {
-                  qh.field_a[5] = UiWidget.a(0, var2);
+                  NoiseOctavesAndDiscardPrompts.field_a[5] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,6");
                 if (null != var2) {
-                  qh.field_a[6] = UiWidget.a(0, var2);
+                  NoiseOctavesAndDiscardPrompts.field_a[6] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin4,7");
                 if (var2 != null) {
-                  qh.field_a[7] = UiWidget.a(0, var2);
+                  NoiseOctavesAndDiscardPrompts.field_a[7] = UiWidget.a(0, var2);
                 }
                 var2 = OpaqueRidgedNoiseVolume.a(4688, "mustlogin_notloggedin");
                 if (null != var2) {
@@ -3050,7 +3050,7 @@ final class MidiNoteMask extends IntrusiveNode {
                 if (var2 != null) {
                   UiWidget.a(0, var2);
                 }
-                te.field_f = null;
+                ClientTimingAndSocketCleanupState.field_f = null;
             }
             void run() {
                 var3 = AceOfSkies.obfuscationControl ? 1 : 0;
@@ -3103,12 +3103,12 @@ final class MidiNoteMask extends IntrusiveNode {
         }
     }
 
-    public static void a(boolean param0) {
+    public static void clearMidiNoteMaskSharedReferences(boolean param0) {
         try {
           vorbisSoundArchive = null;
           basePlayerDefinition = null;
           if (param0) {
-            MidiNoteMask.a(true);
+            MidiNoteMask.clearMidiNoteMaskSharedReferences(true);
           }
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "ub.B(" + param0 + ')');

@@ -32,8 +32,8 @@ final class OpenGlTextureCache {
           if (!this.field_d.isTextureReady(param0, param1 ^ -3798)) {
             return null;
           }
-          uh var12 = this.field_d.getTextureMetadata(false, param0);
-          uh var5 = var12;
+          TextureMaterialDefinition var12 = this.field_d.getTextureMetadata(false, param0);
+          TextureMaterialDefinition var5 = var12;
           if (!var12.field_o) {
             stackIn_8_0 = this.field_b.field_Ab;
           } else {
@@ -43,7 +43,7 @@ final class OpenGlTextureCache {
           if (!var12.field_i) {
             if (var12.field_q == 2) {
               var7 = this.field_d.loadPixels(param0, -10805, var6, false, 0.699999988079071f, var6);
-            } else if (sj.a((int) var12.field_c, (byte) -125)) {
+            } else if (PointerAndTextureVariantState.a((int) var12.field_c, (byte) -125)) {
               var7 = this.field_d.loadPixels(var6, param0, (byte) -18, true, var6, 0.699999988079071f);
             } else {
               var7 = this.field_d.loadPixels(param0, -10805, var6, false, 0.699999988079071f, var6);
@@ -93,7 +93,7 @@ final class OpenGlTextureCache {
           }
           if (var12.field_q == 2) {
             var7Lifetime1 = this.field_d.loadPixels(param0, -10805, var6, false, 0.699999988079071f, var6);
-          } else if (sj.a((int) var12.field_c, (byte) -125)) {
+          } else if (PointerAndTextureVariantState.a((int) var12.field_c, (byte) -125)) {
             var7Lifetime1 = this.field_d.loadPixels(var6, param0, (byte) -18, true, var6, 0.699999988079071f);
           } else {
             var7Lifetime1 = this.field_d.loadPixels(param0, -10805, var6, false, 0.699999988079071f, var6);
@@ -124,8 +124,8 @@ final class OpenGlTextureCache {
         if (!this.field_d.isTextureReady(param0, param1 ^ -3798)) {
           return null;
         }
-        uh var38 = this.field_d.getTextureMetadata(false, param0);
-        uh var5Lifetime1 = var38;
+        TextureMaterialDefinition var38 = this.field_d.getTextureMetadata(false, param0);
+        TextureMaterialDefinition var5Lifetime1 = var38;
         if (!var38.field_o) {
           stackIn_42_0 = this.field_b.field_Ab;
         } else {
@@ -154,7 +154,7 @@ final class OpenGlTextureCache {
             this.field_a.putUnitWeightValue((long)param0, var40, -46);
             return var40;
           }
-          if (!sj.a((int) var38.field_c, (byte) -125)) {
+          if (!PointerAndTextureVariantState.a((int) var38.field_c, (byte) -125)) {
             int[] var60 = this.field_d.loadPixels(param0, -10805, var6Lifetime1, false, 0.699999988079071f, var6Lifetime1);
             LegacyOpenGlTexture2D stackIn_55_0 = null;
             LegacyOpenGlTexture2D stackIn_55_1 = null;
@@ -240,7 +240,7 @@ final class OpenGlTextureCache {
           this.field_a.putUnitWeightValue((long)param0, var46, -46);
           return var46;
         }
-        if (!sj.a((int) var38.field_c, (byte) -125)) {
+        if (!PointerAndTextureVariantState.a((int) var38.field_c, (byte) -125)) {
           int[] var63 = this.field_d.loadPixels(param0, -10805, var6Lifetime1, false, 0.699999988079071f, var6Lifetime1);
           LegacyOpenGlTexture2D stackIn_75_0 = null;
           LegacyOpenGlTexture2D stackIn_75_1 = null;

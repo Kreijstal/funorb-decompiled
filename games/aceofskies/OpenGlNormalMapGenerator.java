@@ -19,7 +19,7 @@ final class OpenGlNormalMapGenerator {
           OpenGlFramebuffer var12 = this.field_c.field_o;
           OpenGlRenderbuffer var7 = new OpenGlRenderbuffer(this.field_c, 6408, param1.field_l, param1.field_m);
           boolean var8 = false;
-          this.field_c.a(var12, 32925);
+          this.field_c.pushOpenGlFramebuffer(var12, 32925);
           var12.attachRenderbuffer(var7, 0, (byte) 119);
           if (var12.isFramebufferComplete((byte) -64)) {
             jaggl.OpenGL.glPushMatrix();
@@ -57,7 +57,7 @@ final class OpenGlNormalMapGenerator {
             jaggl.OpenGL.glPopMatrix();
           }
           var12.detachAttachment(0, (byte) -107);
-          this.field_c.b((byte) -113, var12);
+          this.field_c.popOpenGlFramebuffer((byte) -113, var12);
           boolean stackIn_11_0 = var8;
           return (stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -142,7 +142,7 @@ final class OpenGlNormalMapGenerator {
         int var4 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           int var3_int = param2.field_cb - param0.field_cb;
-          if (ul.field_s == param2.field_bb) {
+          if (MaskedPasswordFieldPainter.field_s == param2.field_bb) {
             var3_int -= 200;
           } else if (null == param2.field_bb) {
             var3_int += 200;
@@ -150,7 +150,7 @@ final class OpenGlNormalMapGenerator {
           if (param1 >= -50) {
             highscoreMode = -104;
           }
-          if (ul.field_s == param0.field_bb) {
+          if (MaskedPasswordFieldPainter.field_s == param0.field_bb) {
             var3_int += 200;
           } else if (param0.field_bb == null) {
             var3_int -= 200;

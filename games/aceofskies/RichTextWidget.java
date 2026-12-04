@@ -90,7 +90,7 @@ class RichTextWidget extends InteractiveWidget {
           super.updatePointer((byte) 53, param1, param2, param3);
           this.field_z = null;
           if (this.field_g) {
-            int var5_int = ic.field_b - (param3 + this.field_p);
+            int var5_int = EndGameCaptionState.field_b - (param3 + this.field_p);
             int var6 = -this.field_h + (HardwareUnlitEffect.field_g - param2);
             this.field_z = this.findHotspotAt(var6, 0, var5_int);
           }

@@ -3,7 +3,7 @@
  */
 final class SteeringMode {
     static MouseWheelInput field_c;
-    static eo field_a;
+    static TaggedUiOptionAndLogoState field_a;
     static SpriteData[][] aircraftSpriteData;
     static volatile int field_e;
     static String field_b;
@@ -24,7 +24,7 @@ final class SteeringMode {
 
     static {
         field_e = 0;
-        field_a = new eo(3);
+        field_a = new TaggedUiOptionAndLogoState(3);
         field_b = "Create a free Account";
     }
 }

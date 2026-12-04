@@ -37,7 +37,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
     final void drawWidget(byte param0, int param1, int param2, int param3) {
         int var5 = this.field_p + param3;
         int var6 = this.field_h + param2;
-        qo.field_b.drawParagraph(HardwareOpenGlRenderer.field_Mc, 20 + var5, var6 + 20, -40 + this.field_q, -50 + this.field_n, 16777215, -1, 1, 0, qo.field_b.maxAscent);
+        DialogFontAndRenderState.field_b.drawParagraph(HardwareOpenGlRenderer.field_Mc, 20 + var5, var6 + 20, -40 + this.field_q, -50 + this.field_n, 16777215, -1, 1, 0, DialogFontAndRenderState.field_b.maxAscent);
         if (param0 <= 64) {
           this.drawWidget((byte) 126, -69, -35, 122);
         }
@@ -120,7 +120,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_u = new InteractiveWidget(SteeringMode.field_b, (WidgetEventListener) null);
         this.field_v = new InteractiveWidget(Aircraft.field_s, (WidgetEventListener) null);
         this.field_x = new InteractiveWidget(PowerIconSpriteDataState.field_a, (WidgetEventListener) null);
-        qb var1 = new qb();
+        FramedButtonPainter var1 = new FramedButtonPainter();
         this.field_u.field_e = (WidgetRenderer) ((Object) var1);
         this.field_v.field_e = (WidgetRenderer) ((Object) var1);
         this.field_x.field_e = (WidgetRenderer) ((Object) var1);
@@ -134,7 +134,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         this.field_u.field_o = (WidgetEventListener) (this);
         this.field_x.field_o = (WidgetEventListener) (this);
         this.field_u.field_k = ContactListEntry.field_db;
-        this.field_x.field_k = td.field_c;
+        this.field_x.field_k = GuestPlayPromptState.field_c;
         this.addChild(this.field_v, 1);
         this.addChild(this.field_u, 1);
         this.addChild(this.field_x, 1);
@@ -142,7 +142,7 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
 
     final static void a(int param0, boolean param1, String param2, String param3) {
         try {
-          se.field_a = param3;
+          ContactUpdatesAndLoginState.field_a = param3;
           ImageProducerRasterBuffer.field_i = param2;
           OpenGlBuffer.a(AffineTransform3D.field_o, param1, (byte) -101);
           if (param0 != 1) {
@@ -161,9 +161,9 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
           if (param1 == this.field_v) {
             OpenGlBuffer.e(4754);
           } else if (this.field_u == param1) {
-            OpenGlRenderbuffer.c((byte) 96);
+            OpenGlRenderbuffer.showRegistrationPanel((byte) 96);
           } else if (param1 == this.field_x) {
-            of.a(111);
+            FixedPointOrientationSupport.showLoadingPanel(111);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

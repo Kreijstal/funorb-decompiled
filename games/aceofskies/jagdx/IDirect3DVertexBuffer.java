@@ -10,8 +10,8 @@ public class IDirect3DVertexBuffer extends jaclib.peer.IUnknown {
 
     public final native int Unlock();
 
-    protected final long a() {
-        return super.a();
+    protected final long getPeerAddress() {
+        return super.getPeerAddress();
     }
 
     IDirect3DVertexBuffer(jaclib.peer.PeerReferenceTracker param0) {

@@ -196,7 +196,7 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static boolean a(int param0, boolean param1, int param2) {
+    final static boolean hasExtendedVertexFlagOrOverride(int param0, boolean param1, int param2) {
         if (param1) {
           return true;
         }

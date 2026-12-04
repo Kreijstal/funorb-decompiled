@@ -10,28 +10,28 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         Object var5 = null;
         int obfuscationControl = AceOfSkies.obfuscationControl ? 1 : 0;
         if (obfuscationGuard >= 120) {
-          existingQuery = (HighscoreQuery) (nh.pendingHighscoreQueries.first(268435455));
+          existingQuery = (HighscoreQuery) (AccountInputAndTooltipState.pendingHighscoreQueries.first(268435455));
           while (existingQuery != null) {
             if (~queryId == ~existingQuery.queryId) {
               return existingQuery;
             }
-            existingQuery = (HighscoreQuery) (nh.pendingHighscoreQueries.next((byte) 103));
+            existingQuery = (HighscoreQuery) (AccountInputAndTooltipState.pendingHighscoreQueries.next((byte) 103));
           }
         } else {
           field_d = (int[]) null;
-          existingQuery = (HighscoreQuery) (nh.pendingHighscoreQueries.first(268435455));
+          existingQuery = (HighscoreQuery) (AccountInputAndTooltipState.pendingHighscoreQueries.first(268435455));
           while (existingQuery != null) {
             if (~queryId == ~existingQuery.queryId) {
               return existingQuery;
             }
-            existingQuery = (HighscoreQuery) (nh.pendingHighscoreQueries.next((byte) 103));
+            existingQuery = (HighscoreQuery) (AccountInputAndTooltipState.pendingHighscoreQueries.next((byte) 103));
           }
         }
         HighscoreQuery newQuery = new HighscoreQuery();
         newQuery.queryId = queryId;
         newQuery.entryLimit = entryLimit;
         newQuery.valuesPerEntry = valuesPerEntry;
-        nh.pendingHighscoreQueries.addLast(81, newQuery);
+        AccountInputAndTooltipState.pendingHighscoreQueries.addLast(81, newQuery);
         ArchiveRequest.writeHighscoreQuery(opcode, 5, newQuery);
         return newQuery;
     }
@@ -87,7 +87,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract String getValidationMessage(String param0, byte param1);
 
-    final pt evaluateValidationStatus(int param0) {
+    final AccountValidationOutcome evaluateValidationStatus(int param0) {
         if (param0 == 0) {
           return this.getValidationStatus(this.field_c.field_f, param0 + 8192);
         }
@@ -95,7 +95,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         return this.getValidationStatus(this.field_c.field_f, param0 + 8192);
     }
 
-    abstract pt getValidationStatus(String param0, int param1);
+    abstract AccountValidationOutcome getValidationStatus(String param0, int param1);
 
     TextFieldValidator(EditableTextField param0) {
         try {

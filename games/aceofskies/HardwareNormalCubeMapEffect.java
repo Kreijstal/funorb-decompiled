@@ -104,7 +104,7 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
             this.field_b.setTextureColorArgument(true, 0, true, CipherPacketBuffer.field_p, false);
             this.field_b.setTextureAlphaSource(SoftwareDepthBuffer.field_b, 0, 0);
           } else {
-            this.field_b.setActiveTextureCombineOperations(Bzip2State.field_C, true, ru.field_a);
+            this.field_b.setActiveTextureCombineOperations(Bzip2State.field_C, true, ModulateTextureOperationState.field_a);
             this.field_b.setTextureColorSource((byte) 119, 0, ArchiveNetworkClient.field_i);
             this.field_b.setActiveTextureStage(2, (byte) 79);
             this.field_b.setActiveTextureCombineOperations(OpenGlEnvironmentWaterEffect.field_j, true, Bzip2State.field_C);
@@ -142,8 +142,8 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
           boolean var1_int = false;
           boolean var2 = false;
           while (NameSuggestionsPanel.a((byte) -127)) {
-            pr.field_b.handleVerticalKey(true);
-            if (pr.field_b.isActivated((byte) 115)) {
+            MenuInputAndCaptionState.field_b.handleVerticalKey(true);
+            if (MenuInputAndCaptionState.field_b.isActivated((byte) 115)) {
               var1_int = true;
             }
             if (OpenGlAnimatedTextureProgramEffect.lastKeyCode != 13) {
@@ -155,25 +155,25 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
             int stackIn_9_0 = 65;
             return stackIn_9_0;
           }
-          pr.field_b.updatePointer(OpenGlScrollingTextureEffect.b((byte) -113, ln.field_c, lq.field_a), OpenGlScrollingTextureEffect.b((byte) -105, ic.field_b, HardwareUnlitEffect.field_g), -24702);
-          if (pr.field_b.isActivated((byte) 83)) {
+          MenuInputAndCaptionState.field_b.updatePointer(OpenGlScrollingTextureEffect.b((byte) -113, PasswordInstructionsAndReloadLabels.field_c, AppletCookieAndAudioGroupSupport.field_a), OpenGlScrollingTextureEffect.b((byte) -105, EndGameCaptionState.field_b, HardwareUnlitEffect.field_g), -24702);
+          if (MenuInputAndCaptionState.field_b.isActivated((byte) 83)) {
             var1_int = true;
           }
           int var3 = 0;
           if (var1_int &&
-            pr.field_b.selectedIndex >= 0) {
-            var3 = DisplayMode.field_g[pr.field_b.selectedIndex];
+            MenuInputAndCaptionState.field_b.selectedIndex >= 0) {
+            var3 = DisplayMode.field_g[MenuInputAndCaptionState.field_b.selectedIndex];
             if (var3 == 2 ||
               5 == var3) {
-              ld.a(param0 + 14178);
+              AccountResultAndClientResetState.a(param0 + 14178);
             }
           } else if (var2 &&
             2 != SeededGradientNoiseSampler.field_c) {
-            ld.a(14183);
+            AccountResultAndClientResetState.a(14183);
           }
           if (var3 == 0 &&
             SeededGradientNoiseSampler.field_c == 2) {
-            long var4 = kh.correctedCurrentTimeMillis(param0 ^ -64) - PacketBuffer.field_e;
+            long var4 = MonotonicClientClock.correctedCurrentTimeMillis(param0 ^ -64) - PacketBuffer.field_e;
             int var6 = (int)((-var4 + 10999L) / 1000L);
             if (var6 <= 0) {
               MenuScreen.a((byte) -119, 5, true);
@@ -190,7 +190,7 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
     }
 
     final void refreshEffectState(boolean param0, boolean param1) {
-        this.field_b.setActiveTextureCombineOperations(ru.field_a, true, Bzip2State.field_C);
+        this.field_b.setActiveTextureCombineOperations(ModulateTextureOperationState.field_a, true, Bzip2State.field_C);
         if (param0) {
           this.disableEffect(false);
         }
@@ -208,7 +208,7 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
             }
             if (param4) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, td.field_b, ArchiveIndex.field_h);
+              var9.fillRect(0, 0, GuestPlayPromptState.field_b, ArchiveIndex.field_h);
             }
             if (param1 == null) {
               param1 = new java.awt.Color(140, 17, 17);
@@ -230,11 +230,11 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
               var10.setFont(OpenGlRendererShader.field_b);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (304 - param0.length() * 6) / 2, 22);
-              var9.drawImage(GameAudioAndLoadingImageState.field_d, td.field_b / 2 - 152, -18 + ArchiveIndex.field_h / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(GameAudioAndLoadingImageState.field_d, GuestPlayPromptState.field_b / 2 - 152, -18 + ArchiveIndex.field_h / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               Exception var6 = (Exception) (Object) decompiledCaughtException;
-              int var7 = td.field_b / 2 - 152;
+              int var7 = GuestPlayPromptState.field_b / 2 - 152;
               int var8 = ArchiveIndex.field_h / 2 - 18;
               var9.setColor(param1);
               var9.drawRect(var7, var8, 303, 33);
@@ -246,10 +246,10 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
               var9.setColor(java.awt.Color.white);
               var9.drawString(param0, (304 - 6 * param0.length()) / 2 + var7, 22 + var8);
             }
-            if (qh.field_b != null) {
+            if (NoiseOctavesAndDiscardPrompts.field_b != null) {
               var9.setFont(OpenGlRendererShader.field_b);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(qh.field_b, td.field_b / 2 - 6 * qh.field_b.length() / 2, ArchiveIndex.field_h / 2 - 26);
+              var9.drawString(NoiseOctavesAndDiscardPrompts.field_b, GuestPlayPromptState.field_b / 2 - 6 * NoiseOctavesAndDiscardPrompts.field_b.length() / 2, ArchiveIndex.field_h / 2 - 26);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;
@@ -284,17 +284,17 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
         } else {
           this.field_b.setActiveTextureStage(1, (byte) 45);
           this.field_b.setActiveTextureBinding((HardwareTexture) null, -9135);
-          this.field_b.setTextureCoordinateGeneration(b.field_b, false);
+          this.field_b.setTextureCoordinateGeneration(AccountDialogInputState.field_b, false);
           this.field_b.resetActiveTextureTransform(-21041);
           if (this.field_i) {
-            this.field_b.setActiveTextureCombineOperations(ru.field_a, true, ru.field_a);
+            this.field_b.setActiveTextureCombineOperations(ModulateTextureOperationState.field_a, true, ModulateTextureOperationState.field_a);
             this.field_b.setTextureColorSource((byte) 118, 0, CipherPacketBuffer.field_p);
             this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
           } else {
-            this.field_b.setActiveTextureCombineOperations(ru.field_a, param0, ru.field_a);
+            this.field_b.setActiveTextureCombineOperations(ModulateTextureOperationState.field_a, param0, ModulateTextureOperationState.field_a);
             this.field_b.setTextureColorSource((byte) 121, 0, CipherPacketBuffer.field_p);
             this.field_b.setActiveTextureStage(2, (byte) 26);
-            this.field_b.setActiveTextureCombineOperations(ru.field_a, true, ru.field_a);
+            this.field_b.setActiveTextureCombineOperations(ModulateTextureOperationState.field_a, true, ModulateTextureOperationState.field_a);
             this.field_b.setTextureColorSource((byte) 122, 0, CipherPacketBuffer.field_p);
             this.field_b.setTextureColorSource((byte) 121, 1, ArchiveNetworkClient.field_i);
             this.field_b.setTextureAlphaSource(CipherPacketBuffer.field_p, 0, 0);
@@ -303,7 +303,7 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
           this.field_b.setActiveTextureStage(0, (byte) 103);
           this.field_f = false;
         }
-        this.field_b.setActiveTextureCombineOperations(ru.field_a, param0, ru.field_a);
+        this.field_b.setActiveTextureCombineOperations(ModulateTextureOperationState.field_a, param0, ModulateTextureOperationState.field_a);
     }
 
     final void updateEffectParameters(int param0, int param1, int param2) {
@@ -324,7 +324,7 @@ final class HardwareNormalCubeMapEffect extends RenderEffect {
           String var2 = "tuhstatbut";
           String var3 = "rvnadlm";
           long var4 = -1L;
-          CrossfadingMidiPcmStream.a(var2, var3, var4, param1, 0);
+          CrossfadingMidiPcmStream.writeBrowserCookie(var2, var3, var4, param1, 0);
           if (param0 != 26099) {
             java.awt.Color var6 = (java.awt.Color) null;
             HardwareNormalCubeMapEffect.drawStartupProgressBar((String) null, (java.awt.Color) null, -128, 49, true);

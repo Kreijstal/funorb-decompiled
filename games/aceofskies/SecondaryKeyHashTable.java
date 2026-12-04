@@ -134,7 +134,7 @@ final class SecondaryKeyHashTable {
               decompiledCaughtException = decompiledCaughtParameter0;
               NoSuchMethodException var5_ref = (NoSuchMethodException) (Object) decompiledCaughtException;
               System.load(((File) (var4)).getPath());
-              RenderEffect.field_e.put(param2, ln.class);
+              RenderEffect.field_e.put(param2, PasswordInstructionsAndReloadLabels.class);
               return true;
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;

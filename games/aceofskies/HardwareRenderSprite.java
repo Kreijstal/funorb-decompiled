@@ -16,7 +16,7 @@ final class HardwareRenderSprite extends RenderSprite {
     static String field_m;
     static String field_c;
 
-    public static void a(int param0) {
+    public static void clearHardwareSpriteSharedText(int param0) {
         if (param0 != 16523) {
           HardwareRenderSprite.b(89);
           field_c = null;
@@ -61,15 +61,15 @@ final class HardwareRenderSprite extends RenderSprite {
         AffineTransform3D var12 = this.field_e.getTextureTransformForActiveStage(12343);
         HardwareTexture2D stackIn_4_0 = this.field_g;
         if (this.field_f) {
-          ((HardwareTexture2D) (Object) stackIn_4_0).setTextureFilter(jp.field_a, -31662);
+          ((HardwareTexture2D) (Object) stackIn_4_0).setTextureFilter(NearestTextureFilterState.field_a, -31662);
         } else if (this.field_i) {
-          ((HardwareTexture2D) (Object) stackIn_4_0).setTextureFilter(jp.field_a, -31662);
+          ((HardwareTexture2D) (Object) stackIn_4_0).setTextureFilter(NearestTextureFilterState.field_a, -31662);
         } else if ((1 & param9) != 0) {
           ((HardwareTexture2D) (Object) stackIn_4_0).setTextureFilter(CachedArchiveProvider.field_A, -31662);
         } else {
-          ((HardwareTexture2D) (Object) stackIn_4_0).setTextureFilter(jp.field_a, -31662);
+          ((HardwareTexture2D) (Object) stackIn_4_0).setTextureFilter(NearestTextureFilterState.field_a, -31662);
         }
-        this.field_e.r((byte) 112);
+        this.field_e.prepareHardwareSpriteDrawing((byte) 112);
         this.field_e.setActiveTextureBinding(this.field_g, -9135);
         this.field_e.e(true, param8);
         this.field_e.setTextureCombineMode(param6, false);
@@ -101,9 +101,9 @@ final class HardwareRenderSprite extends RenderSprite {
         var27.setLinearComponents(-9596, 0.0f, -param0 + param4, 1.0f, -param0 + param2, 0.0f, 0.0f, -param1 + param5, 0.0f, param3 - param1);
         var27.translate(param1, (byte) -128, 0.0f, param0);
         var12.setScale(this.field_g.toTextureV((float)this.field_l, (byte) -32), this.field_g.toTextureU(112, (float)this.field_k), 1.0f, 32);
-        this.field_e.setActiveTextureTransformMode(tr.field_a, (byte) 103);
+        this.field_e.setActiveTextureTransformMode(SavedGameListAndBlendState.field_a, (byte) 103);
         this.field_e.useDrawModelViewTransform((byte) 83);
-        this.field_e.s(2);
+        this.field_e.drawSpriteQuad(2);
         this.field_e.resetActiveTextureTransform(-21041);
         this.field_e.setTextureColorSource((byte) 118, 1, ArchiveNetworkClient.field_i);
         this.field_e.setTextureAlphaSource(ArchiveNetworkClient.field_i, 1, 0);
@@ -123,10 +123,10 @@ final class HardwareRenderSprite extends RenderSprite {
           (param7 & 1) != 0) {
           stackIn_5_1 = CachedArchiveProvider.field_A;
         } else {
-          stackIn_5_1 = jp.field_a;
+          stackIn_5_1 = NearestTextureFilterState.field_a;
         }
         ((HardwareTexture2D) (Object) stackIn_4_0).setTextureFilter(stackIn_5_1, -31662);
-        this.field_e.r((byte) 107);
+        this.field_e.prepareHardwareSpriteDrawing((byte) 107);
         this.field_e.setActiveTextureBinding(this.field_g, -9135);
         this.field_e.e(true, param6);
         this.field_e.setTextureCombineMode(param4, false);
@@ -142,9 +142,9 @@ final class HardwareRenderSprite extends RenderSprite {
         }
         var11.setScale((float)destinationHeight, (float)destinationWidth, 0.0f, 68);
         var11.translateByIntegers(y, x, 0, -120);
-        this.field_e.setActiveTextureTransformMode(tr.field_a, (byte) -111);
+        this.field_e.setActiveTextureTransformMode(SavedGameListAndBlendState.field_a, (byte) -111);
         this.field_e.useDrawModelViewTransform((byte) 119);
-        this.field_e.s(2);
+        this.field_e.drawSpriteQuad(2);
         this.field_e.resetActiveTextureTransform(-21041);
         this.field_e.setTextureColorSource((byte) 120, 1, ArchiveNetworkClient.field_i);
         this.field_e.setTextureAlphaSource(ArchiveNetworkClient.field_i, 1, 0);
@@ -159,8 +159,8 @@ final class HardwareRenderSprite extends RenderSprite {
         AffineTransform3D var7 = this.field_e.getTextureTransformForActiveStage(12343);
         y = y + this.field_h;
         x = x + this.field_a;
-        this.field_g.setTextureFilter(jp.field_a, -31662);
-        this.field_e.r((byte) 117);
+        this.field_g.setTextureFilter(NearestTextureFilterState.field_a, -31662);
+        this.field_e.prepareHardwareSpriteDrawing((byte) 117);
         this.field_e.setActiveTextureBinding(this.field_g, -9135);
         this.field_e.e(true, param4);
         this.field_e.setTextureCombineMode(blendMode, false);
@@ -170,9 +170,9 @@ final class HardwareRenderSprite extends RenderSprite {
         var8.setScale((float)this.field_l, (float)this.field_k, 0.0f, -83);
         var8.translateByIntegers(y, x, 0, 124);
         var7.setScale(this.field_g.toTextureV((float)this.field_l, (byte) -32), this.field_g.toTextureU(118, (float)this.field_k), 1.0f, -94);
-        this.field_e.setActiveTextureTransformMode(tr.field_a, (byte) 55);
+        this.field_e.setActiveTextureTransformMode(SavedGameListAndBlendState.field_a, (byte) 55);
         this.field_e.useDrawModelViewTransform((byte) 73);
-        this.field_e.s(2);
+        this.field_e.drawSpriteQuad(2);
         this.field_e.resetActiveTextureTransform(-21041);
         this.field_e.setTextureColorSource((byte) 126, 1, ArchiveNetworkClient.field_i);
         this.field_e.setTextureAlphaSource(ArchiveNetworkClient.field_i, 1, 0);

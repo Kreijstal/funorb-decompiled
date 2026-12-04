@@ -80,11 +80,11 @@ final class OpenGlFramebuffer implements FramebufferBinding {
           int var5Lifetime1 = MouseWheelInput.field_e[11] >> 8;
           int var6Lifetime1 = SoftwareRendererThreadContext.field_c << 4;
           int var7Lifetime1 = 0;
-          int var8Lifetime1 = tg.sampleFixedPointSine(var6Lifetime1, -4097) >> 8;
+          int var8Lifetime1 = FlightMusicTrackBank.sampleFixedPointSine(var6Lifetime1, -4097) >> 8;
           int var9Lifetime1 = HardwareAnimatedVolumeEffect.a(-108, var6Lifetime1) >> 8;
-          if (ic.field_b != -1 &&
+          if (EndGameCaptionState.field_b != -1 &&
             -1 != HardwareUnlitEffect.field_g) {
-            var7Lifetime1 = -320 + ic.field_b;
+            var7Lifetime1 = -320 + EndGameCaptionState.field_b;
             var9Lifetime1 = -128;
             var8Lifetime1 = 240 - HardwareUnlitEffect.field_g;
           }
@@ -116,7 +116,7 @@ final class OpenGlFramebuffer implements FramebufferBinding {
             for (int var18 = 0; 3 > var18; var18++) {
               PacketBuffer.field_k[var18] = PacketBuffer.field_k[var18] + PrimitiveTopology.field_a[var15][var18];
             }
-            eg.a(var17, MouseWheelInput.field_e, 45, true, false, PacketBuffer.field_k, false);
+            ConnectionStage.a(var17, MouseWheelInput.field_e, 45, true, false, PacketBuffer.field_k, false);
             DraggableWidgetContainer.a(var14, var8Lifetime1, var13Lifetime1, var12Lifetime1, var9Lifetime1, 255, var7Lifetime1, var17);
           }
           return;
@@ -267,9 +267,9 @@ final class OpenGlFramebuffer implements FramebufferBinding {
         this.field_c = this.getActiveFramebufferTarget(-15395);
     }
 
-    final static void e(int param0) {
-        ul.field_r.field_j = 0;
-        ul.field_r.field_e = 0;
+    final static void resetArchiveConnectionErrors(int param0) {
+        MaskedPasswordFieldPainter.field_r.field_j = 0;
+        MaskedPasswordFieldPainter.field_r.field_e = 0;
         if (param0 <= 74) {
           return;
         }
@@ -293,8 +293,8 @@ final class OpenGlFramebuffer implements FramebufferBinding {
             throw new IllegalStateException("");
           }
           this.field_e = param0;
-          jaggl.OpenGL.glGenFramebuffersEXT(1, ho.field_c, 0);
-          this.field_d = ho.field_c[0];
+          jaggl.OpenGL.glGenFramebuffersEXT(1, PointerListenerState.field_c, 0);
+          this.field_d = PointerListenerState.field_c[0];
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "wj.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

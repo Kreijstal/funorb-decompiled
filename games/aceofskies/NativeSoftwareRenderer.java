@@ -50,7 +50,7 @@ final class NativeSoftwareRenderer extends GraphicsRenderer implements NativeRes
         } catch (java.lang.Throwable decompiledCaughtParameter0) {
           Throwable decompiledCaughtException = decompiledCaughtParameter0;
           Throwable var5 = decompiledCaughtException;
-          this.a(-9);
+          this.clearRendererSlotInUse(-9);
           throw new RuntimeException();
         }
     }
@@ -127,7 +127,7 @@ final class NativeSoftwareRenderer extends GraphicsRenderer implements NativeRes
         Throwable decompiledCaughtException = null;
         Object var2_ref = this;
         synchronized (var2_ref) {
-          uh var3 = this.field_a.getTextureMetadata(false, (int) param0);
+          TextureMaterialDefinition var3 = this.field_a.getTextureMetadata(false, (int) param0);
           if (var3 == null) {
             return false;
           }
@@ -230,7 +230,7 @@ final class NativeSoftwareRenderer extends GraphicsRenderer implements NativeRes
           if (!this.field_a.isTextureReady((int) param0, -3804)) {
             return false;
           }
-          uh var3 = this.field_a.getTextureMetadata(false, (int) param0);
+          TextureMaterialDefinition var3 = this.field_a.getTextureMetadata(false, (int) param0);
           if (var3 == null) {
             return false;
           }
@@ -313,7 +313,7 @@ final class NativeSoftwareRenderer extends GraphicsRenderer implements NativeRes
     }
 
     protected final synchronized void finalize() {
-        this.a(-9);
+        this.clearRendererSlotInUse(-9);
         if (this.field_nativeid != 0L) {
           NativeResourceDisposer.disposeOrEnqueue((NativeResource) (this), -111);
         }

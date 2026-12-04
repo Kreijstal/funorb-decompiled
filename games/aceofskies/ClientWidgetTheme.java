@@ -19,7 +19,7 @@ final class ClientWidgetTheme {
     static int[] field_h;
     WidgetRenderer field_p;
 
-    final void a(int param0, int param1, int param2, int param3, int param4, byte param5, int param6) {
+    final void fillWidgetRectangleAlpha(int param0, int param1, int param2, int param3, int param4, byte param5, int param6) {
         if (param5 != -54) {
           String var9 = (String) null;
           this.a((String) null, 110, -89, 29);
@@ -27,7 +27,7 @@ final class ClientWidgetTheme {
         SoftwareRasterizer.fillRectangleAlpha(param3, param1, param0, param6, param2, param4);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final void drawWidgetLine(int param0, int param1, int param2, int param3, int param4, int param5) {
         SoftwareRasterizer.drawLine(param3, param1, param2, param5, param0);
         if (param4 != 13053) {
           this.field_m = true;
@@ -99,14 +99,14 @@ final class ClientWidgetTheme {
               int var13 = var9 / var8;
               var12 = 2 * ((-1 + var13 + var9 % var8) / var13) + var8;
             }
-            if (or.field_b == null) {
-              or.field_b = new String[16];
+            if (TextureProviderBase.field_b == null) {
+              TextureProviderBase.field_b = new String[16];
             }
-            int var11Lifetime1 = this.field_b.wrapText(param1, new int[]{var12}, or.field_b);
+            int var11Lifetime1 = this.field_b.wrapText(param1, new int[]{var12}, TextureProviderBase.field_b);
             var9 = 0;
             var10 = var10 + var7 * (var11Lifetime1 - 1);
             for (int var13Lifetime2 = 0; var11Lifetime1 > var13Lifetime2; var13Lifetime2++) {
-              int var14 = this.field_b.measureTextWidth(or.field_b[var13Lifetime2]);
+              int var14 = this.field_b.measureTextWidth(TextureProviderBase.field_b[var13Lifetime2]);
               if (var14 > var9) {
                 var9 = var14;
               }
@@ -157,9 +157,9 @@ final class ClientWidgetTheme {
           this.field_l = 3;
           this.field_i = -1;
           this.field_j = 5592405;
-          var4.replaceAppearanceLayer(-115, 0).a(15658734, param1 ^ -3).setFrameSprites(SpriteState.a(-125, 7829367, 10066329, 8947848), false);
-          var4.replaceAppearanceLayer(-78, 1).setFrameSprites(SpriteState.a(param1 ^ 1, 13421772, 10066329, 11184810), false);
-          var4.replaceAppearanceLayer(-42, 3).setFrameSprites(SpriteState.a(-106, 10066329, 7829367, 8947848), false).a(1, (byte) 81).b(1, (byte) -125);
+          var4.replaceAppearanceLayer(-115, 0).setTextColor(15658734, param1 ^ -3).setFrameSprites(SpriteState.buildThinPartialFrame(-125, 7829367, 10066329, 8947848), false);
+          var4.replaceAppearanceLayer(-78, 1).setFrameSprites(SpriteState.buildThinPartialFrame(param1 ^ 1, 13421772, 10066329, 11184810), false);
+          var4.replaceAppearanceLayer(-42, 3).setFrameSprites(SpriteState.buildThinPartialFrame(-106, 10066329, 7829367, 8947848), false).setHorizontalContentOffset(1, (byte) 81).setVerticalContentOffset(1, (byte) -125);
           Sprite[] var5 = new Sprite[9];
           ArgbSprite var16 = new ArgbSprite(32, 32);
           ArgbSprite var18 = var16;
@@ -168,20 +168,20 @@ final class ClientWidgetTheme {
           }
           var5[4] = (Sprite) ((Object) var18);
           var4.replaceAppearanceLayer(param1 ^ -63, 4).a((byte) -50, true).setFrameSprites(var5, false);
-          var4.replaceAppearanceLayer(-99, 5).setFrameSprites(LoginPanel.b(0, 65793, -29003, 0, 0), false).a((byte) -50, true).a(-1, param1 - 5);
+          var4.replaceAppearanceLayer(-99, 5).setFrameSprites(LoginPanel.buildThinBeveledFrame(0, 65793, -29003, 0, 0), false).a((byte) -50, true).setTextColor(-1, param1 - 5);
           this.field_c = (WidgetRenderer) ((Object) var4);
           LayeredWidgetStyle var6 = new LayeredWidgetStyle(var4, true);
           var6.field_e = 0;
           LayeredWidgetStyle var7 = new LayeredWidgetStyle(var4, true);
           var7.field_e = 0;
-          var7.setSharedFrameSprites(-117, GameKeyHandler.a(8947848, false));
-          var7.replaceAppearanceLayer(-105, 1).setFrameSprites(GameKeyHandler.a(11184810, false), false).a(2236962, -2);
-          this.field_g = (WidgetRenderer) ((Object) new lj(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
-          de discarded$0 = new de(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
-          us discarded$1 = new us(param0, 16777215, -1, 125269879, 4473924, param1, 268435455);
+          var7.setSharedFrameSprites(-117, GameKeyHandler.createCenterOnlyFrameSprites(8947848, false));
+          var7.replaceAppearanceLayer(-105, 1).setFrameSprites(GameKeyHandler.createCenterOnlyFrameSprites(11184810, false), false).setTextColor(2236962, -2);
+          this.field_g = (WidgetRenderer) ((Object) new ToggleBoxPainter(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
+          RadialSelectorPainter discarded$0 = new RadialSelectorPainter(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
+          TickScalePainter discarded$1 = new TickScalePainter(param0, 16777215, -1, 125269879, 4473924, param1, 268435455);
           LayeredWidgetStyle var8 = new LayeredWidgetStyle();
           var17.copyStyleTo(var8, 27529);
-          var8.replaceAppearanceLayer(param1 - 58, 0).setFrameSprites(SpriteState.a(-80, 10066329, 7829367, 15658734), false).a(1118481, -2).c(-1, (byte) -79);
+          var8.replaceAppearanceLayer(param1 - 58, 0).setFrameSprites(SpriteState.buildThinPartialFrame(-80, 10066329, 7829367, 15658734), false).setTextColor(1118481, -2).setTextShadowColor(-1, (byte) -79);
           var8.replaceAppearanceLayer(-63, 4).a((byte) -50, true).setFrameSprites(var5, false);
           this.field_n = (WidgetRenderer) ((Object) var8);
           Sprite[] var9 = new Sprite[9];
@@ -222,7 +222,7 @@ final class ClientWidgetTheme {
             this.b(param3, param1, param2, 27201);
           }
           if (param0 != 10066329) {
-            this.a(1, -66, 80, 107, 71, -12);
+            this.drawWidgetLine(1, -66, 80, 107, 71, -12);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -239,7 +239,7 @@ final class ClientWidgetTheme {
         }
     }
 
-    final static boolean a(boolean param0) {
+    final static boolean isFirstReflectionCheckReady(boolean param0) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
           ReflectionCheckRequest var4 = (ReflectionCheckRequest) (ReflectionCheckQueueAndPalette.field_c.first(268435455));
@@ -268,12 +268,12 @@ final class ClientWidgetTheme {
         }
     }
 
-    final static String b(int param0) {
+    final static String getLoginPassword(int param0) {
         if (param0 != -25752) {
           field_h = (int[]) null;
         }
-        if (AccountCreationResultPanel.field_fb == ht.field_k) {
-          return nh.field_b;
+        if (AccountCreationResultPanel.field_fb == FullscreenUnavailableAndAccountState.field_k) {
+          return AccountInputAndTooltipState.field_b;
         }
         return ImageProducerRasterBuffer.field_i;
     }

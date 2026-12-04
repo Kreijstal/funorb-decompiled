@@ -10,7 +10,7 @@ final class RendererStateSnapshot {
     private long field_e;
     static SystemTaskService field_a;
 
-    final void restoreRendererState(boolean param0, vu param1) {
+    final void restoreRendererState(boolean param0, RendererContextState param1) {
         GraphicsRenderer var4 = param1.field_c;
         GraphicsRenderer var3 = var4;
         var4.setClip(this.field_c[0], this.field_c[1], this.field_c[2], this.field_c[3]);
@@ -26,7 +26,7 @@ final class RendererStateSnapshot {
         }
     }
 
-    final void captureRendererState(vu param0, boolean param1) {
+    final void captureRendererState(RendererContextState param0, boolean param1) {
         GraphicsRenderer var3 = param0.field_c;
         var3.getClip(this.field_c);
         this.field_d = var3.getProjectionParameters();
@@ -96,14 +96,14 @@ final class RendererStateSnapshot {
     final static void a(byte param0, int param1) {
         int var3 = AceOfSkies.obfuscationControl ? 1 : 0;
         try {
-          ht var5 = (ht) (IntrusiveDequeCursor.field_b.first(268435455));
+          FullscreenUnavailableAndAccountState var5 = (FullscreenUnavailableAndAccountState) (IntrusiveDequeCursor.field_b.first(268435455));
           if (param0 != 84) {
             String var4 = (String) null;
             RendererStateSnapshot.a((String) null, 4, -49, (String) null, false, (String) null, 101);
           }
           while (var5 != null) {
-            sg.a(param1, (byte) -92, var5);
-            var5 = (ht) (IntrusiveDequeCursor.field_b.next((byte) 103));
+            FlightGameAndAccountPacketState.a(param1, (byte) -92, var5);
+            var5 = (FullscreenUnavailableAndAccountState) (IntrusiveDequeCursor.field_b.next((byte) 103));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

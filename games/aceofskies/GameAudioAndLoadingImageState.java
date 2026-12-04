@@ -4,7 +4,7 @@
 final class GameAudioAndLoadingImageState {
     static java.awt.Image field_d;
     static SoundCache loadingSoundCache;
-    static st field_a;
+    static BlendFactorAndModelDecodeSupport field_a;
     static PcmStreamMixer pcmMixer;
 
     public static void clearStaticReferences(int param0) {
@@ -17,13 +17,13 @@ final class GameAudioAndLoadingImageState {
 
     final static String getClientResourceLoadingMessage(int param0) {
         if (2 > SectorCacheStore.field_c) {
-          return ji.field_a;
+          return SpriteWidthAndTextureCoordinateState.field_a;
         }
         if (OpenGlAnimatedDepthTextureEffect.field_h != null) {
           if (!OpenGlAnimatedDepthTextureEffect.field_h.ensureIndexLoaded((byte) 94)) {
             return ModalDialog.field_w;
           }
-          return dt.field_b;
+          return MusicAndSampleBankState.field_b;
         }
         if (!CommonUiArchiveAndFontState.field_a.ensureIndexLoaded((byte) 86)) {
           return TextLineMetrics.field_j;
@@ -31,11 +31,11 @@ final class GameAudioAndLoadingImageState {
         if (!CommonUiArchiveAndFontState.field_a.tryLoadGroupByName("commonui", -14012)) {
           return HardwareQuadBuffers.field_b + " - " + CommonUiArchiveAndFontState.field_a.getGroupLoadPercentByName("commonui", (byte) -79) + "%";
         }
-        if (!uj.field_b.ensureIndexLoaded((byte) -21)) {
+        if (!CommonUiArchiveAndFullscreenState.field_b.ensureIndexLoaded((byte) -21)) {
           return OpenGlAnimatedTextureProgramEffect.field_g;
         }
-        if (!uj.field_b.tryLoadGroupByName("commonui", -14012)) {
-          return QuickChatParameterTypes.field_c + " - " + uj.field_b.getGroupLoadPercentByName("commonui", (byte) -79) + "%";
+        if (!CommonUiArchiveAndFullscreenState.field_b.tryLoadGroupByName("commonui", -14012)) {
+          return QuickChatParameterTypes.field_c + " - " + CommonUiArchiveAndFullscreenState.field_b.getGroupLoadPercentByName("commonui", (byte) -79) + "%";
         }
         if (!HardwareUnlitEffect.field_f.ensureIndexLoaded((byte) 106)) {
           return Bzip2State.field_I;
@@ -50,6 +50,6 @@ final class GameAudioAndLoadingImageState {
     }
 
     static {
-        field_a = new st();
+        field_a = new BlendFactorAndModelDecodeSupport();
     }
 }

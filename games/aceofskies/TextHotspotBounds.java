@@ -11,7 +11,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     int field_e;
     int field_h;
 
-    public static void a(byte param0) {
+    public static void clearTextHotspotSharedReferences(byte param0) {
         field_j = null;
         if (param0 < -118) {
           field_l = null;
@@ -26,7 +26,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         String stackIn_7_2 = null;
         try {
           if (param2 >= -18) {
-            TextHotspotBounds.a((byte) 24);
+            TextHotspotBounds.clearTextHotspotSharedReferences((byte) 24);
           }
           SoundPlayback stackIn_3_0 = EmailValidationError.startPcmPlayback(-23159, PcmSampleStream.createForPlaybackRate(param0, 100, param1));
           return stackIn_3_0;

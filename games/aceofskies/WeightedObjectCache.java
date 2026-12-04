@@ -69,7 +69,7 @@ final class WeightedObjectCache {
 
     final void demoteIdleCacheEntries(byte param0, int param1) {
         int var5 = AceOfSkies.obfuscationControl ? 1 : 0;
-        CacheReference var3 = (CacheReference) (this.field_h.a(-115));
+        CacheReference var3 = (CacheReference) (this.field_h.first(-115));
         while (var3 != null) {
           if (!var3.isSoftReference(0)) {
             long fieldTemp$0 = var3.secondaryKey + 1L;
@@ -77,7 +77,7 @@ final class WeightedObjectCache {
             if (fieldTemp$0 > (long)param1) {
               SoftCacheReference var4 = new SoftCacheReference(var3.getCachedValue((byte) 74), var3.field_p);
               this.field_b.put(-1, var4, var3.key);
-              ns.a(var4, -30575, var3);
+              RendererSelectionState.a(var4, -30575, var3);
               var3.unlink(-125);
               var3.unlinkSecondaryNode(-115);
             }
@@ -86,7 +86,7 @@ final class WeightedObjectCache {
             var3.unlinkSecondaryNode(-126);
             this.field_g = this.field_g + var3.field_p;
           }
-          var3 = (CacheReference) (this.field_h.a(true));
+          var3 = (CacheReference) (this.field_h.nextForward(true));
         }
         if (param0 <= -33) {
           return;
@@ -120,7 +120,7 @@ final class WeightedObjectCache {
           OpenGlRenderSprite.a(param2, param7, param4, 14250, param1, SoftwareRasterizer.framebuffer, param5, param3, param6);
           return;
         }
-        WeightedObjectCache.a(-5);
+        WeightedObjectCache.clearWeightedCacheSharedReference(-5);
         if (param7 <= param3) {
           if (param3 < param5) {
             OpenGlRenderSprite.a(param2, param5, param1, 14250, param4, SoftwareRasterizer.framebuffer, param7, param3, param6);
@@ -186,13 +186,13 @@ final class WeightedObjectCache {
             return null;
           }
           if (!var7.isSoftReference(0)) {
-            this.field_h.a((DualLinkNode) (var7), (byte) 85);
+            this.field_h.addLast((DualLinkNode) (var7), (byte) 85);
             var7.secondaryKey = 0L;
             return var5;
           }
           StrongCacheReference var6 = new StrongCacheReference(var5, var7.field_p);
           this.field_b.put(-1, var6, var7.key);
-          this.field_h.a((DualLinkNode) (var6), (byte) -74);
+          this.field_h.addLast((DualLinkNode) (var6), (byte) -74);
           ((CacheReference) ((Object) var6)).secondaryKey = 0L;
           var7.unlink(-128);
           var7.unlinkSecondaryNode(-119);
@@ -205,13 +205,13 @@ final class WeightedObjectCache {
           return null;
         }
         if (!var7.isSoftReference(0)) {
-          this.field_h.a((DualLinkNode) (var7), (byte) 85);
+          this.field_h.addLast((DualLinkNode) (var7), (byte) 85);
           var7.secondaryKey = 0L;
           return var5;
         }
         StrongCacheReference var6Lifetime1 = new StrongCacheReference(var5, var7.field_p);
         this.field_b.put(-1, var6Lifetime1, var7.key);
-        this.field_h.a((DualLinkNode) (var6Lifetime1), (byte) -74);
+        this.field_h.addLast((DualLinkNode) (var6Lifetime1), (byte) -74);
         ((CacheReference) ((Object) var6Lifetime1)).secondaryKey = 0L;
         var7.unlink(-128);
         var7.unlinkSecondaryNode(-119);
@@ -335,12 +335,12 @@ final class WeightedObjectCache {
         CacheReference var4 = (CacheReference) (this.field_b.get(param1, (byte) 91));
         this.removeEntryAndRestoreCapacity(6646, var4);
         if (param0 > -108) {
-          WeightedObjectCache.a(-85);
+          WeightedObjectCache.clearWeightedCacheSharedReference(-85);
           return;
         }
     }
 
-    public static void a(int param0) {
+    public static void clearWeightedCacheSharedReference(int param0) {
         field_d = null;
         if (param0 != 6408) {
           WeightedObjectCache.a((byte) 93, -113, 71, 39, 20, -85, -2, -11);
@@ -356,13 +356,13 @@ final class WeightedObjectCache {
           this.removeCachedValue(-111, param0);
           this.field_g = this.field_g - param2;
           while (this.field_g < 0) {
-            CacheReference var9 = (CacheReference) (this.field_h.b(false));
+            CacheReference var9 = (CacheReference) (this.field_h.removeFirst(false));
             this.removeEntryAndRestoreCapacity(6646, var9);
           }
           StrongCacheReference var6 = new StrongCacheReference(param3, param2);
           int var7 = -16 / ((-52 - param1) / 34);
           this.field_b.put(-1, var6, param0);
-          this.field_h.a((DualLinkNode) (var6), (byte) 64);
+          this.field_h.addLast((DualLinkNode) (var6), (byte) 64);
           ((CacheReference) ((Object) var6)).secondaryKey = 0L;
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "gq.K(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');

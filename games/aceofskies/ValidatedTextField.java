@@ -40,7 +40,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           if (param0 <= 13) {
             this.getFieldValidator(113);
           }
-          this.field_M = -this.field_p + (ic.field_b - param3);
+          this.field_M = -this.field_p + (EndGameCaptionState.field_b - param3);
         } catch (RuntimeException runtimeException) {
           throw PcmOutputWorker.wrapClientException((Throwable) ((Object) runtimeException), "kk.S(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }
@@ -112,7 +112,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (this.field_k != null) {
-          WeightedObjectCache.a(true, this.field_q + (-this.field_M + ic.field_b), HardwareUnlitEffect.field_g);
+          WeightedObjectCache.a(true, this.field_q + (-this.field_M + EndGameCaptionState.field_b), HardwareUnlitEffect.field_g);
           return this.field_k;
         }
         return null;

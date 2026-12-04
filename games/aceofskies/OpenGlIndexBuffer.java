@@ -17,7 +17,7 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
         if (param0 != -3992) {
           OpenGlIndexBuffer.c((byte) 102);
         }
-        CachedArchiveBytes var2 = (CachedArchiveBytes) (OpenGlMaterialEffect.field_b.a((byte) -27, (long)param1));
+        CachedArchiveBytes var2 = (CachedArchiveBytes) (OpenGlMaterialEffect.field_b.getCachedNode((byte) -27, (long)param1));
         if (var2 == null) {
           byte[] var11 = new byte[512];
           byte[] var10 = var11;
@@ -35,7 +35,7 @@ final class OpenGlIndexBuffer extends OpenGlBuffer implements HardwareIndexBuffe
             var3[var6] = (byte) var8;
           }
           var2 = new CachedArchiveBytes(var11);
-          OpenGlMaterialEffect.field_b.a(var2, 2, (long)param1);
+          OpenGlMaterialEffect.field_b.putCachedNode(var2, 2, (long)param1);
         }
         return var2.field_n;
     }
