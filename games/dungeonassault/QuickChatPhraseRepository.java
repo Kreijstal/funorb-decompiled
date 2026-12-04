@@ -6,11 +6,11 @@ final class QuickChatPhraseRepository {
     private ResourceArchive field_d;
     static int field_a;
     private ResourceArchive field_b;
-    private eg field_c;
+    private WeightedLruCache field_c;
 
     final QuickChatPhraseDefinition getQuickChatPhrase(int param0, int param1) {
         byte[] var4 = null;
-        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_c.a(-70, (long)param0));
+        QuickChatPhraseDefinition var3 = (QuickChatPhraseDefinition) (this.field_c.getCachedValue(-70, (long)param0));
         if (var3 != null) {
           return var3;
         }
@@ -29,21 +29,21 @@ final class QuickChatPhraseRepository {
         if (32768 <= param0) {
           var3.markLinkedQuickChatPhrasesGlobal((byte) -74);
         }
-        this.field_c.a(true, var3, (long)param0);
+        this.field_c.putCachedValue(true, var3, (long)param0);
         return var3;
     }
 
-    final static ba readRememberedLoginMethod(java.applet.Applet param0, int param1) {
+    final static RememberedLoginMethod readRememberedLoginMethod(java.applet.Applet param0, int param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
-        ba[] var3 = null;
-        ba var5 = null;
+        RememberedLoginMethod[] var3 = null;
+        RememberedLoginMethod var5 = null;
         int var6 = 0;
         java.applet.Applet var7 = null;
-        ba stackIn_3_0 = null;
-        ba stackIn_11_0 = null;
-        ba stackIn_14_0 = null;
+        RememberedLoginMethod stackIn_3_0 = null;
+        RememberedLoginMethod stackIn_11_0 = null;
+        RememberedLoginMethod stackIn_14_0 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -62,7 +62,7 @@ final class QuickChatPhraseRepository {
           var3 = jg.b((byte) 24);
           for (var4 = 0; var4 < var3.length; var4++) {
             var5 = var3[var4];
-            if (var5.a(var2, 20886)) {
+            if (var5.matchesStoredLoginMethod(var2, 20886)) {
               stackIn_11_0 = var5;
               return stackIn_11_0;
             }

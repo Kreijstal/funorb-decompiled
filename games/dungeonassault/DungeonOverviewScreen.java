@@ -28,7 +28,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           this.b((byte) 115);
         }
         var2 = 241;
-        field_v.drawCentred(fd.field_a, 213, var2, 16777215, -1);
+        field_v.drawCentred(LoginRequestType.field_a, 213, var2, 16777215, -1);
         var3 = gm.field_d.field_w;
         if (null != fo.field_d.field_l) {
           var3 = ((Integer) (fo.field_d.field_l.field_u)).intValue();

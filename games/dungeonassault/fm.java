@@ -193,7 +193,7 @@ final class fm {
           var18 = var18 - jn.field_n.field_v.field_h;
           var18 = var18 - var15;
           var18 = var18 + var17;
-          jn.field_n.field_v.b(var18, -var16 + (var14 + var13));
+          jn.field_n.field_v.drawFlippedHorizontal(var18, -var16 + (var14 + var13));
           if (param0 != null) {
             for (var19 = 0; param0.length > var19; var19++) {
               if (param0[var19] != null) {
@@ -479,7 +479,7 @@ final class fm {
 
     final static void a(int param0, int param1) {
         DungeonWidget var3 = (DungeonWidget) null;
-        ba.a((DungeonWidget) null, (byte) 59, param1);
+        RememberedLoginMethod.selectTutorialStep((DungeonWidget) null, (byte) 59, param1);
         if (param0 <= 30) {
           fm.clearStaticReferences(true);
         }

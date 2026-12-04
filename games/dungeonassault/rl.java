@@ -7,7 +7,7 @@ final class rl {
     static int field_b;
     static int field_f;
     static String[] field_i;
-    static ba field_j;
+    static RememberedLoginMethod field_j;
     static String field_a;
     static String field_k;
     static IntrusiveDeque field_h;
@@ -38,7 +38,7 @@ final class rl {
         field_a = "My Stable";
         field_c = "Select an adjacent room to scout";
         field_k = "Loading sound effects";
-        field_j = new ba("");
+        field_j = new RememberedLoginMethod("");
         field_g = new String[]{null, "Or click", "Or click", "Or click", "Or click", "Or click", "Or click", "Or click"};
         field_h = new IntrusiveDeque();
         field_e = new String[]{null, "Your goal when attacking a dungeon is to reach the hoard room, and steal as much gold as you can without waking the rival dragon."};

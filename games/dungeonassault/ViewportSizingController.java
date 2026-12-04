@@ -66,7 +66,7 @@ final class ViewportSizingController {
               if (this.field_o != up.field_d) {
                 this.field_g.resizeViewport(this.field_v, this.field_o, (byte) -118);
               } else {
-                if (eg.field_d != this.field_v) {
+                if (WeightedLruCache.field_d != this.field_v) {
                   this.field_g.resizeViewport(this.field_v, this.field_o, (byte) -118);
                 }
               }
@@ -106,7 +106,7 @@ final class ViewportSizingController {
           }
         }
         if (this.field_o == up.field_d &&
-          eg.field_d == this.field_v) {
+          WeightedLruCache.field_d == this.field_v) {
           return;
         }
         this.field_g.resizeViewport(this.field_v, this.field_o, (byte) -118);
@@ -237,7 +237,7 @@ final class ViewportSizingController {
             if (var2 != up.field_d) {
               this.field_g.resizeViewport(var3, var2, (byte) -109);
             } else {
-              if (eg.field_d != var3) {
+              if (WeightedLruCache.field_d != var3) {
                 this.field_g.resizeViewport(var3, var2, (byte) -109);
               }
             }
@@ -258,7 +258,7 @@ final class ViewportSizingController {
               if (var2 != up.field_d) {
                 this.field_g.resizeViewport(var3, var2, (byte) -109);
               } else {
-                if (eg.field_d != var3) {
+                if (WeightedLruCache.field_d != var3) {
                   this.field_g.resizeViewport(var3, var2, (byte) -109);
                 }
               }
@@ -284,7 +284,7 @@ final class ViewportSizingController {
           if (var2 < var5Lifetime1Lifetime1) {
             var3 = (int)((float)var2 / this.field_y);
             if (var2 == up.field_d &&
-              eg.field_d == var3) {
+              WeightedLruCache.field_d == var3) {
               if (0 >= this.field_x) {
                 return;
               }
@@ -304,7 +304,7 @@ final class ViewportSizingController {
         if (var2 != up.field_d) {
           this.field_g.resizeViewport(var3, var2, (byte) -109);
         } else {
-          if (eg.field_d != var3) {
+          if (WeightedLruCache.field_d != var3) {
             this.field_g.resizeViewport(var3, var2, (byte) -109);
           }
         }
@@ -335,7 +335,7 @@ final class ViewportSizingController {
     }
 
     final FullscreenFocusCanvas enterFullscreen(int param0) {
-        this.field_e = eg.field_d;
+        this.field_e = WeightedLruCache.field_d;
         this.field_t = up.field_d;
         this.field_g.resizeViewport(this.field_w, this.field_u, (byte) -86);
         if (param0 < 32) {

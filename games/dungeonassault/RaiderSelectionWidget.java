@@ -80,7 +80,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
 
     final static RgbSprite[] a(int param0, int param1, byte param2, int param3, int param4) {
         int var5 = 6 / ((param2 - 62) / 33);
-        return ba.a(param0, 3, -102, param3, param4, 1, 1, param1, 1);
+        return RememberedLoginMethod.buildColoredNineSliceSprites(param0, 3, -102, param3, param4, 1, 1, param1, 1);
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

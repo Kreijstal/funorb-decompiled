@@ -224,8 +224,8 @@ final class op {
               stackIn_61_0 = 249;
               return stackIn_61_0;
             }
-            var9Lifetime3 = an.field_E;
-            an.field_E = TextLayout.field_b;
+            var9Lifetime3 = StateStyledWidget.field_E;
+            StateStyledWidget.field_E = TextLayout.field_b;
             ResourceArchive.field_e = true;
             TextLayout.field_b = var9Lifetime3;
           }

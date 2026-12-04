@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ScreenPoint {
-    static ba field_c;
+    static RememberedLoginMethod field_c;
     static long field_d;
     int field_b;
     int field_f;
@@ -88,7 +88,7 @@ final class ScreenPoint {
           field_g = null;
           return;
         }
-        field_c = (ba) null;
+        field_c = (RememberedLoginMethod) null;
         field_c = null;
         field_a = null;
         field_g = null;
@@ -191,7 +191,7 @@ final class ScreenPoint {
 
     static {
         field_e = "Raider";
-        field_c = new ba("usename");
+        field_c = new RememberedLoginMethod("usename");
         field_a = new int[1024];
         field_g = new int[]{0, 0, 0, 0, 0, 0, 0, 0, 0, 0};
     }

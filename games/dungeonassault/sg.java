@@ -67,15 +67,15 @@ final class sg {
         var42 = DungeonAssault.field_K;
         try {
           if (param3 >= 0 &&
-            re.field_i > param9) {
+            RasterProjectionViewport.field_i > param9) {
             if (param14 < 0 &&
               param5 < 0 &&
               param16 < 0) {
               return;
             }
-            if (param14 >= re.field_b &&
-              re.field_b <= param5 &&
-              re.field_b <= param16) {
+            if (param14 >= RasterProjectionViewport.field_b &&
+              RasterProjectionViewport.field_b <= param5 &&
+              RasterProjectionViewport.field_b <= param16) {
               return;
             }
             if (param8 != -13) {
@@ -212,22 +212,22 @@ final class sg {
                 }
               }
               if (decompiledFrameRemainder0) {
-                var36Lifetime2 = re.field_e[param9];
+                var36Lifetime2 = RasterProjectionViewport.field_e[param9];
                 while (param7 > param9) {
                   var37 = var17_int >> 16;
-                  if (var37 < re.field_b) {
+                  if (var37 < RasterProjectionViewport.field_b) {
                     var38 = (var18 >> 16) - (var17_int >> 16);
                     if (var38 == 0) {
                       if (var37 >= 0 &&
-                        re.field_b > var37) {
+                        RasterProjectionViewport.field_b > var37) {
                         IndexedSpriteState.a(var38, var37 + var36Lifetime2, 0, var25, 0, var21, param0, 0, var29, 0);
                       }
                     } else {
                       var39 = (-var21 + var22) / var38;
                       var40 = (-var25 + var26) / var38;
                       var41 = (var30 - var29) / var38;
-                      if (var38 + var37 >= re.field_b) {
-                        var38 = -1 + (re.field_b - var37);
+                      if (var38 + var37 >= RasterProjectionViewport.field_b) {
+                        var38 = -1 + (RasterProjectionViewport.field_b - var37);
                       }
                       if (var37 < 0) {
                         IndexedSpriteState.a(var37 + var38, var36Lifetime2, var41, var25 - var40 * var37, 0, var21 - var39 * var37, param0, var39, var29 - var37 * var41, var40);
@@ -237,7 +237,7 @@ final class sg {
                     }
                   }
                   param9++;
-                  if (param9 >= re.field_i) {
+                  if (param9 >= RasterProjectionViewport.field_i) {
                     return;
                   }
                   var21 = var21 + var23;
@@ -299,17 +299,17 @@ final class sg {
               var29 = var29 + param9 * var31;
               param9 = 0;
             }
-            var35Lifetime1 = re.field_e[param9];
+            var35Lifetime1 = RasterProjectionViewport.field_e[param9];
             while (param9 < param3) {
               var36Lifetime1 = var17_int >> 16;
-              if (re.field_b > var36Lifetime1) {
+              if (RasterProjectionViewport.field_b > var36Lifetime1) {
                 var37Lifetime1 = (var18 >> 16) - (var17_int >> 16);
                 if (var37Lifetime1 != 0) {
                   var38Lifetime1 = (-var21 + var22) / var37Lifetime1;
                   var39Lifetime1 = (-var25 + var26) / var37Lifetime1;
                   var40Lifetime1 = (-var29 + var30) / var37Lifetime1;
-                  if (var36Lifetime1 + var37Lifetime1 >= re.field_b) {
-                    var37Lifetime1 = -1 + (-var36Lifetime1 + re.field_b);
+                  if (var36Lifetime1 + var37Lifetime1 >= RasterProjectionViewport.field_b) {
+                    var37Lifetime1 = -1 + (-var36Lifetime1 + RasterProjectionViewport.field_b);
                   }
                   if (0 <= var36Lifetime1) {
                     IndexedSpriteState.a(var37Lifetime1, var35Lifetime1 + var36Lifetime1, var40Lifetime1, var25, 0, var21, param0, var38Lifetime1, var29, var39Lifetime1);
@@ -318,13 +318,13 @@ final class sg {
                   }
                 } else {
                   if (0 <= var36Lifetime1 &&
-                    var36Lifetime1 < re.field_b) {
+                    var36Lifetime1 < RasterProjectionViewport.field_b) {
                     IndexedSpriteState.a(var37Lifetime1, var36Lifetime1 + var35Lifetime1, 0, var25, 0, var21, param0, 0, var29, 0);
                   }
                 }
               }
               param9++;
-              if (param9 >= re.field_i) {
+              if (param9 >= RasterProjectionViewport.field_i) {
                 return;
               }
               var29 = var29 + var31;

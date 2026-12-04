@@ -19,7 +19,7 @@ final class ke {
         field_c = null;
     }
 
-    final static void b(int param0) {
+    final static void snapshotPointerInput(int param0) {
         Throwable decompiledCaughtException = null;
         Object var1 = null;
         var1 = ib.field_f;
@@ -27,7 +27,7 @@ final class ke {
           la.field_g = ua.field_a;
           RaiderDetailsTooltip.field_m = RaiderDetailsTooltip.field_m + 1;
           RaiderSelectionWidget.field_S = ProgressDialog.field_tb;
-          eh.field_h = dj.field_d;
+          eh.field_h = IntrusiveDequeCursor.field_d;
           cp.field_U = IsometricDungeonViewport.field_g;
           IsometricDungeonViewport.field_g = false;
           no.field_d = PackedBitSet.field_g;

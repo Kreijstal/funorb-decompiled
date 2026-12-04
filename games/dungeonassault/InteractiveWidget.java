@@ -234,7 +234,7 @@ class InteractiveWidget extends UiWidget {
         int var1_intLifetime1;
         var4 = DungeonAssault.field_K;
         try {
-          re.b();
+          RasterProjectionViewport.syncRasterClip();
           StandardContentDialog.field_Bb = new int[260];
           lh.field_t = 11;
           if (param0 != 65) {

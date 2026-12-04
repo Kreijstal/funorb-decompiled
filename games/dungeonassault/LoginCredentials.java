@@ -6,7 +6,7 @@ abstract class LoginCredentials {
     static lh field_a;
     static DungeonImageButton field_b;
     static volatile int field_g;
-    static ad field_c;
+    static QuickChatParameterType field_c;
     static int[] field_e;
     static String field_d;
     static int field_f;
@@ -96,7 +96,7 @@ abstract class LoginCredentials {
 
     abstract void writeLoginCredentials(PacketBuffer param0, byte param1);
 
-    abstract fd getLoginRequestType(int param0);
+    abstract LoginRequestType getLoginRequestType(int param0);
 
     final static void a(boolean param0) {
         lg.field_w.closeAllDialogs(1);
@@ -116,7 +116,7 @@ abstract class LoginCredentials {
 
     static {
         field_g = 0;
-        field_c = new ad(0, 2, 2, 1);
+        field_c = new QuickChatParameterType(0, 2, 2, 1);
         field_k = "Enter the name of the player you wish to find in the Dragons of Renown table";
         field_e = new int[]{45, 210, 490, 630, 850, 1010, 1305, 1475, 1665};
         field_j = "The pit in this room may be shallow, but it's full of metal nails waiting to shred a careless raider.<br><br>Trapped raiders permanently lose 1 <%defence>. (If <%defence> reduced to 0, the raider dies)";

@@ -4,7 +4,7 @@
 final class pm extends IntrusiveNode {
     int field_i;
     int field_j;
-    static ad field_l;
+    static QuickChatParameterType field_l;
     static int field_p;
     static String field_o;
     static String[] field_k;
@@ -27,7 +27,7 @@ final class pm extends IntrusiveNode {
           MouseWheelInput stackIn_3_0 = null;
           Throwable decompiledCaughtException = null;
           if (param0 <= 83) {
-            field_l = (ad) null;
+            field_l = (QuickChatParameterType) null;
           }
           try {
             stackIn_3_0 = (MouseWheelInput) (Class.forName("MouseWheelHandler").newInstance());
@@ -49,7 +49,7 @@ final class pm extends IntrusiveNode {
     }
 
     static {
-        field_l = new ad(12, 0, 1, 0);
+        field_l = new QuickChatParameterType(12, 0, 1, 0);
         field_p = 0;
         field_k = new String[]{"Fickle", "The <%0> will allow himself to be bound only to the greatest souls. Should you prove your inadequacy by failing any raid, he will abandon you and advance the power of chaos with one of your more worthy rivals."};
         field_n = "Dodge";

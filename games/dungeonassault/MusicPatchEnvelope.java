@@ -5,7 +5,7 @@ final class MusicPatchEnvelope {
     int field_c;
     static RgbSprite field_j;
     int field_b;
-    static fd field_p;
+    static LoginRequestType field_p;
     static RgbSprite[] field_q;
     int field_e;
     static int field_l;
@@ -64,7 +64,7 @@ final class MusicPatchEnvelope {
 
     public static void clearStaticReferences(byte param0) {
         if (param0 <= 44) {
-          field_p = (fd) null;
+          field_p = (LoginRequestType) null;
         }
         field_q = null;
         field_j = null;
@@ -75,7 +75,7 @@ final class MusicPatchEnvelope {
     }
 
     static {
-        field_p = new fd(0);
+        field_p = new LoginRequestType(0);
         field_g = new FullscreenNoticeType();
     }
 }

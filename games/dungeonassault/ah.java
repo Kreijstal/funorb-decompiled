@@ -32,7 +32,7 @@ final class ah {
           ah.clearStaticReferences(-19);
         }
         UiWidget.a(hc.field_a, (byte) -91);
-        re.b();
+        RasterProjectionViewport.syncRasterClip();
         SoftwareRasterizer.clearRaster();
         SecondaryNodeDequeIterator.a(439027688);
         if (var5 < 256) {

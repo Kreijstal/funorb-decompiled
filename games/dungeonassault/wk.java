@@ -186,7 +186,7 @@ final class wk {
             stackIn_17_0 = 1;
             return stackIn_17_0;
           }
-          if (!im.field_b.b(36)) {
+          if (!im.field_b.hasCompleted(36)) {
             stackIn_21_0 = 1;
             return stackIn_21_0;
           }

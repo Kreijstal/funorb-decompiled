@@ -85,7 +85,7 @@ final class ResourceArchive {
     }
 
     final static void initializeLogoAnimation(byte param0, ResourceArchive param1, PcmStreamMixer param2, int param3) {
-        DefaultTextWidgetRenderer.field_b = eg.c(1) * param3 / 1000;
+        DefaultTextWidgetRenderer.field_b = WeightedLruCache.getClientTicksPerSecond(1) * param3 / 1000;
         ac.a((byte) -125, param1);
         kd.a(31913, param1);
         ob.a((byte) -53, param1);

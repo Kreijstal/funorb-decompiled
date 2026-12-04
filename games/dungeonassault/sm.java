@@ -46,10 +46,10 @@ final class sm {
               var3 = var3 + param2;
             }
             sn.a(11580, var3);
-            var7 = eg.a(var3, ":", "%3a", true);
-            var8 = eg.a(var7, "@", "%40", true);
-            var9 = eg.a(var8, "&", "%26", true);
-            var10 = eg.a(var9, "#", "%23", true);
+            var7 = WeightedLruCache.replaceLiteralText(var3, ":", "%3a", true);
+            var8 = WeightedLruCache.replaceLiteralText(var7, "@", "%40", true);
+            var9 = WeightedLruCache.replaceLiteralText(var8, "&", "%26", true);
+            var10 = WeightedLruCache.replaceLiteralText(var9, "#", "%23", true);
             if (null == TextHotspotBounds.field_q) {
               return;
             }

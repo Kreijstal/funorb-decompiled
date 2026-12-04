@@ -62,7 +62,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
     final od getValidationStatus(String param0, int param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
-        me var4 = null;
+        DisplayNameAvailabilityCheck var4 = null;
         od stackIn_2_0 = null;
         od stackIn_7_0 = null;
         od stackIn_12_0 = null;
@@ -78,12 +78,12 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           }
           if (!param0.equals(this.field_m)) {
             var4 = DisplayNameSelectionPanel.a(-115, param0);
-            if (!var4.b(36)) {
+            if (!var4.hasCompleted(36)) {
               stackIn_7_0 = RaidEncounterDialog.field_A;
               return stackIn_7_0;
             }
             this.field_m = param0;
-            this.field_s = var4.a((byte) 109);
+            this.field_s = var4.isNameAvailable((byte) 109);
           }
           if (this.field_s) {
             stackIn_12_0 = AwtRasterBuffer.field_d;

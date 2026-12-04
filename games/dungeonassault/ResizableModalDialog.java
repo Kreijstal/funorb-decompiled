@@ -5,7 +5,7 @@ abstract class ResizableModalDialog extends ModalDialog {
     private int field_ab;
     private int field_gb;
     private int field_Z;
-    static ad field_hb;
+    static QuickChatParameterType field_hb;
     private int field_X;
     private int field_Y;
     static int field_bb;
@@ -32,7 +32,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 <= 82) {
-            field_hb = (ad) null;
+            field_hb = (QuickChatParameterType) null;
           }
           var5 = DungeonLoginDialog.a((byte) 36, param3, 192, 12690143);
           var6 = rb.a(16, var5, 255, (byte) -53);
@@ -99,7 +99,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         field_V = null;
         field_cb = null;
         if (param0 != -10) {
-          field_hb = (ad) null;
+          field_hb = (QuickChatParameterType) null;
         }
     }
 
@@ -165,7 +165,7 @@ abstract class ResizableModalDialog extends ModalDialog {
           NormalMappedRenderTargetStack.restoreRenderTarget();
           var4 = rb.a(8, var2, 255, (byte) -116);
           if (param1 <= 4) {
-            field_hb = (ad) null;
+            field_hb = (QuickChatParameterType) null;
           }
           stackIn_3_0 = new pp(param0, var3, var2, var4, 0, 30);
           return stackIn_3_0;
@@ -393,7 +393,7 @@ abstract class ResizableModalDialog extends ModalDialog {
 
     static {
         field_bb = 64;
-        field_hb = new ad(14, 0, 4, 1);
+        field_hb = new QuickChatParameterType(14, 0, 4, 1);
         field_W = "Dungeon and Stable";
         field_cb = new String[]{"Connecting to update server", "Verbinde mit Aktualisierungsserver", "Connexion au serveur de mise à jour", "Conectando ao servidor de atualização", "Met updateserver verbinden", "Connecting to update server (untranslated)"};
         field_eb = "While demon lords are still a raider's worst nightmare, pit demons are still very, very bad dreams.";

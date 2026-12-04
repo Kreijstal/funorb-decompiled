@@ -6,7 +6,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
     static int field_P;
     private RichTextWidget field_L;
     private AccountCreationResultPanel field_O;
-    static ad field_T;
+    static QuickChatParameterType field_T;
     static boolean field_Q;
     static String field_S;
     static String field_K;
@@ -141,11 +141,11 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
 
     final static void a(float param0, float param1, int param2, float param3, float param4) {
         if (param2 == -7788) {
-          IntrusiveDeque.a(1.0f, param1, 1.0f, param0, param3, 0, param4);
+          IntrusiveDeque.configureReverbStream(1.0f, param1, 1.0f, param0, param3, 0, param4);
           return;
         }
         field_S = (String) null;
-        IntrusiveDeque.a(1.0f, param1, 1.0f, param0, param3, 0, param4);
+        IntrusiveDeque.configureReverbStream(1.0f, param1, 1.0f, param0, param3, 0, param4);
     }
 
     private final String getAgreementLinkOpeningTag(int param0) {
@@ -272,7 +272,7 @@ final class RegistrationAgreementPane extends DequeWidgetContainer implements Te
     }
 
     static {
-        field_T = new ad(10, 2, 2, 0);
+        field_T = new QuickChatParameterType(10, 2, 2, 0);
         field_K = "Raider escapes!";
         field_S = "Hoard";
         field_M = rb.b(12632256, 8421504, 64);

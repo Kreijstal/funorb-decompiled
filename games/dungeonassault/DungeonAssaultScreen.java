@@ -300,7 +300,7 @@ abstract class DungeonAssaultScreen {
           var3++;
           param2[incrementValue$0] = var8;
         }
-        var8Lifetime1 = DungeonAssaultScreen.a(var5, param0.field_n.field_r, dj.field_c, ue.field_i[1]);
+        var8Lifetime1 = DungeonAssaultScreen.a(var5, param0.field_n.field_r, IntrusiveDequeCursor.field_c, ue.field_i[1]);
         if (var8Lifetime1 != null) {
           incrementValue$1 = var3;
           var3++;
@@ -384,7 +384,7 @@ abstract class DungeonAssaultScreen {
           this.field_b.processDialogPointerInput(false);
           return true;
         }
-        eg.processWidgetPointerInput(this.field_p, true);
+        WeightedLruCache.processWidgetPointerInput(this.field_p, true);
         return false;
     }
 
@@ -721,7 +721,7 @@ abstract class DungeonAssaultScreen {
           var5++;
           param4[incrementValue$0] = var10;
         }
-        var10Lifetime1 = DungeonAssaultScreen.a(var7, param0.field_h.field_k, dj.field_c, ue.field_i[1]);
+        var10Lifetime1 = DungeonAssaultScreen.a(var7, param0.field_h.field_k, IntrusiveDequeCursor.field_c, ue.field_i[1]);
         if (var10Lifetime1 != null) {
           incrementValue$1 = var5;
           var5++;
@@ -733,7 +733,7 @@ abstract class DungeonAssaultScreen {
           var5++;
           param4[incrementValue$2] = var10Lifetime2;
         }
-        var10Lifetime3 = DungeonAssaultScreen.a(var9, param0.field_h.field_r, eg.field_f, ue.field_i[8]);
+        var10Lifetime3 = DungeonAssaultScreen.a(var9, param0.field_h.field_r, WeightedLruCache.field_f, ue.field_i[8]);
         if (var10Lifetime3 != null) {
           incrementValue$3 = var5;
           var5++;

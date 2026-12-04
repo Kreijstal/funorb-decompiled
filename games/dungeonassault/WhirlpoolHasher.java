@@ -121,7 +121,7 @@ final class WhirlpoolHasher {
         var2 = 0;
         var3 = 0;
         while (8 > var2) {
-          this.field_j[var2] = mn.bitwiseXor(eg.bitwiseAnd(255L, (long)this.field_m[7 + var3]), mn.bitwiseXor(eg.bitwiseAnd((long)this.field_m[6 + var3], 255L) << 8, mn.bitwiseXor(mn.bitwiseXor(eg.bitwiseAnd(255L, (long)this.field_m[4 + var3]) << 24, mn.bitwiseXor(eg.bitwiseAnd(255L, (long)this.field_m[var3 + 3]) << 32, mn.bitwiseXor(eg.bitwiseAnd((long)this.field_m[2 + var3] << 40, 280375465082880L), mn.bitwiseXor(eg.bitwiseAnd(255L, (long)this.field_m[1 + var3]) << 48, (long)this.field_m[var3] << 56)))), eg.bitwiseAnd((long)this.field_m[5 + var3] << 16, 16711680L))));
+          this.field_j[var2] = mn.bitwiseXor(WeightedLruCache.bitwiseAnd(255L, (long)this.field_m[7 + var3]), mn.bitwiseXor(WeightedLruCache.bitwiseAnd((long)this.field_m[6 + var3], 255L) << 8, mn.bitwiseXor(mn.bitwiseXor(WeightedLruCache.bitwiseAnd(255L, (long)this.field_m[4 + var3]) << 24, mn.bitwiseXor(WeightedLruCache.bitwiseAnd(255L, (long)this.field_m[var3 + 3]) << 32, mn.bitwiseXor(WeightedLruCache.bitwiseAnd((long)this.field_m[2 + var3] << 40, 280375465082880L), mn.bitwiseXor(WeightedLruCache.bitwiseAnd(255L, (long)this.field_m[1 + var3]) << 48, (long)this.field_m[var3] << 56)))), WeightedLruCache.bitwiseAnd((long)this.field_m[5 + var3] << 16, 16711680L))));
           var2++;
           var3 += 8;
         }

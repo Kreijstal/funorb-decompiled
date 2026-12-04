@@ -72,7 +72,7 @@ abstract class TextLayout {
         return var2;
     }
 
-    final static fa a(PcmSampleStream param0, int param1) {
+    final static fa registerSoundEffectStream(PcmSampleStream param0, int param1) {
         fa var2 = null;
         RuntimeException var2_ref = null;
         String var3 = null;
@@ -87,7 +87,7 @@ abstract class TextLayout {
           IntrusiveNodeHashTable.field_j.addChildStream(param0);
           if (param1 != 0) {
             var3 = (String) null;
-            TextLayout.a((String) null, false, -33L, false, (String) null);
+            TextLayout.createLoginCredentials((String) null, false, -33L, false, (String) null);
           }
           stackIn_3_0 = var2;
           return stackIn_3_0;
@@ -241,7 +241,7 @@ abstract class TextLayout {
         u.field_O = true;
     }
 
-    final static LoginCredentials a(String param0, boolean param1, long param2, boolean param3, String param4) {
+    final static LoginCredentials createLoginCredentials(String param0, boolean param1, long param2, boolean param3, String param4) {
         RuntimeException var6 = null;
         AlternateUsernameLoginCredentials stackIn_5_0 = null;
         EmailLoginCredentials stackIn_7_0 = null;

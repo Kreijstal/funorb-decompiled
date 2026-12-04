@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fd {
+final class LoginRequestType {
     static String[] field_b;
     static String field_a;
     int field_c;
 
-    final static FrameTimer b(byte param0) {
+    final static FrameTimer createFrameTimer(byte param0) {
         if (param0 != 108) {
           return (FrameTimer) null;
         }
@@ -17,7 +17,7 @@ final class fd {
         throw new IllegalStateException();
     }
 
-    final static void a(int param0) {
+    final static void clearGlobalPointerInputListener(int param0) {
         Object var1 = null;
         Throwable var2 = null;
         Throwable decompiledCaughtException = null;
@@ -32,17 +32,17 @@ final class fd {
         }
     }
 
-    public static void a(byte param0) {
+    public static void clearLoginRequestTypeStatics(byte param0) {
         field_b = null;
         if (param0 < 18) {
-          fd.a(-49);
+          LoginRequestType.clearGlobalPointerInputListener(-49);
           field_a = null;
           return;
         }
         field_a = null;
     }
 
-    fd(int param0) {
+    LoginRequestType(int param0) {
         this.field_c = param0;
     }
 

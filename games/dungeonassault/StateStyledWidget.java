@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class an extends DefaultTextWidgetRenderer {
+final class StateStyledWidget extends DefaultTextWidgetRenderer {
     static String field_C;
     static String field_D;
     static int field_w;
@@ -13,17 +13,17 @@ final class an extends DefaultTextWidgetRenderer {
     static String field_x;
     static String field_z;
 
-    final WidgetStyle a(int param0, byte param1) {
+    final WidgetStyle createStateStyle(int param0, byte param1) {
         if (param1 > -81) {
           RgbSprite[] var4 = (RgbSprite[]) null;
-          this.a(65, (RgbSprite[]) null, -101);
+          this.setFrameSpritesForState(65, (RgbSprite[]) null, -101);
         }
         WidgetStyle dupTemp$0 = new WidgetStyle();
         this.field_B[param0] = dupTemp$0;
         return dupTemp$0;
     }
 
-    final void a(byte param0, RgbSprite param1) {
+    final void setContentSpriteForAllStates(byte param0, RgbSprite param1) {
         int var4 = 0;
         WidgetStyle[] var3 = null;
         WidgetStyle var5 = null;
@@ -72,7 +72,7 @@ final class an extends DefaultTextWidgetRenderer {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 != -109) {
-            an.clearDeclaredStaticReferences(26);
+            StateStyledWidget.clearDeclaredStaticReferences(26);
           }
           if (param3 == null) {
             stackIn_5_0 = ValidationStatusIcon.field_K;
@@ -108,16 +108,16 @@ final class an extends DefaultTextWidgetRenderer {
         field_D = null;
     }
 
-    an(an param0, boolean param1) {
+    StateStyledWidget(StateStyledWidget param0, boolean param1) {
         this();
         try {
-          param0.a(0, this, param1);
+          param0.copyWidgetStylesTo(0, this, param1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "an.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, String param4, int param5, int param6, int param7, PlatformTaskDispatcher param8) {
+    final static void initializeArchiveServices(int param0, int param1, int param2, int param3, String param4, int param5, int param6, int param7, PlatformTaskDispatcher param8) {
         try {
           MusicPatchEnvelope.field_d = param4;
           ri.field_b = param0;
@@ -203,7 +203,7 @@ final class an extends DefaultTextWidgetRenderer {
           CachedArchiveSource.c(true);
           if (param0 != 34) {
             var10 = (RgbSprite[]) null;
-            this.a(117, (RgbSprite[]) null, 121);
+            this.setFrameSpritesForState(117, (RgbSprite[]) null, 121);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -220,7 +220,7 @@ final class an extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(int param0, RgbSprite[] param1, int param2) {
+    final void setFrameSpritesForState(int param0, RgbSprite[] param1, int param2) {
         int var4_int = 0;
         try {
           var4_int = param0;
@@ -234,7 +234,7 @@ final class an extends DefaultTextWidgetRenderer {
         }
     }
 
-    final void a(RgbSprite[] param0, int param1) {
+    final void setSharedFrameSprites(RgbSprite[] param0, int param1) {
         int var4 = 0;
         WidgetStyle[] var3 = null;
         WidgetStyle var5 = null;
@@ -270,7 +270,7 @@ final class an extends DefaultTextWidgetRenderer {
         }
     }
 
-    private final void a(int param0, an param1, boolean param2) {
+    private final void copyWidgetStylesTo(int param0, StateStyledWidget param1, boolean param2) {
         int var4_int = 0;
         WidgetStyle dupTemp$0 = null;
         WidgetStyle stackIn_10_0 = null;
@@ -287,7 +287,7 @@ final class an extends DefaultTextWidgetRenderer {
         var7 = DungeonAssault.field_K;
         try {
           if (param0 != 0) {
-            an.clearDeclaredStaticReferences(98);
+            StateStyledWidget.clearDeclaredStaticReferences(98);
           }
           super.copyStyleTo((byte) 127, param1);
           if (param2) {
@@ -327,7 +327,7 @@ final class an extends DefaultTextWidgetRenderer {
         }
     }
 
-    public an() {
+    public StateStyledWidget() {
         this.field_B = new WidgetStyle[6];
         this.field_A = new WidgetStyle();
         WidgetStyle dupTemp$0 = new WidgetStyle();

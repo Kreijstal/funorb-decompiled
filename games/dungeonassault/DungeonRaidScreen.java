@@ -870,7 +870,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.field_s = -1;
         if (AccountNameAvailabilityValidator.d(true)) {
           var16 = (IntrusiveDeque) null;
-          eg.processWidgetPointerInput((IntrusiveDeque) null, true);
+          WeightedLruCache.processWidgetPointerInput((IntrusiveDeque) null, true);
           return;
         }
         if (ByteArrayPoolSupport.field_g &&
@@ -1224,8 +1224,8 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.field_L = PcmSampleStream.createForSampleStepWithScaledVolume(k.field_f.field_e, 256, 0);
         this.field_D.setLoopCount(-1);
         this.field_L.setLoopCount(-1);
-        TextLayout.a(this.field_D, 0);
-        TextLayout.a(this.field_L, 0);
+        TextLayout.registerSoundEffectStream(this.field_D, 0);
+        TextLayout.registerSoundEffectStream(this.field_L, 0);
         t.a(64, g.field_Lb, true, true);
     }
 
@@ -1994,8 +1994,8 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           var15.drawWidgetBackgroundAtOrigin(65);
           var15 = (DungeonWidget) (this.field_p.nextBackward(4));
         }
-        ad.field_e.drawFlippedVertical(172, -ad.field_e.field_b + 40);
-        ad.field_e.drawFlippedBothAxes(468 - ad.field_e.field_d, 40 - ad.field_e.field_b);
+        QuickChatParameterType.field_e.drawFlippedVertical(172, -QuickChatParameterType.field_e.field_b + 40);
+        QuickChatParameterType.field_e.drawFlippedBothAxes(468 - QuickChatParameterType.field_e.field_d, 40 - QuickChatParameterType.field_e.field_b);
         if (null != this.field_x) {
           this.field_x.a(320, 24, 1699);
         }
@@ -2078,7 +2078,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         if (RaiderSelectionWidget.field_S != -1) {
           if (!this.drawRaidAbilityTargetCursor(true)) {
           }
-          oh.a((byte) 17);
+          oh.drawHoveredTooltipOverlay((byte) 17);
         }
         if (DualLinkNode.field_k &&
           0 < this.field_H) {
@@ -2755,7 +2755,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           if (var6.field_h.field_g == 1) {
             if (36864 != var5_int) {
               if (20480 == var5_int) {
-                var9 = new RaidEncounterDialog(var7, var6, true, ba.field_d);
+                var9 = new RaidEncounterDialog(var7, var6, true, RememberedLoginMethod.field_d);
               } else {
                 if (0 != (var5_int & 2048)) {
                   var9 = new RaidEncounterDialog(var7, var6, false, vb.field_a);

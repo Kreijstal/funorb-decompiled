@@ -13,7 +13,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private int field_tb;
     private AlphaWidgetContainer field_rb;
     private fb field_kb;
-    static ad field_wb;
+    static QuickChatParameterType field_wb;
     static ScrollableWidgetContainer field_nb;
     static eh field_ib;
     static RgbSprite field_Ab;
@@ -242,6 +242,6 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
         field_ob = new IntrusiveDeque();
         field_zb = "Names should contain a maximum of 12 characters";
         field_yb = new int[16384];
-        field_wb = new ad(13, 0, 1, 0);
+        field_wb = new QuickChatParameterType(13, 0, 1, 0);
     }
 }

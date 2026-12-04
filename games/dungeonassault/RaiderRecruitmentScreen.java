@@ -154,10 +154,10 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           var4.drawWidgetBackgroundAtOrigin(93);
           var4 = (DungeonWidget) (this.field_p.nextBackward(4));
         }
-        ad.field_e.draw(188, 48);
-        ad.field_e.drawFlippedVertical(188, -ad.field_e.field_b + 40);
-        ad.field_e.drawFlippedVertical(460, -ad.field_e.field_b + 40);
-        ad.field_e.drawFlippedBothAxes(-ad.field_e.field_d - MatchingFieldValidator.field_o.field_d + 460, -ad.field_e.field_b + 40);
+        QuickChatParameterType.field_e.draw(188, 48);
+        QuickChatParameterType.field_e.drawFlippedVertical(188, -QuickChatParameterType.field_e.field_b + 40);
+        QuickChatParameterType.field_e.drawFlippedVertical(460, -QuickChatParameterType.field_e.field_b + 40);
+        QuickChatParameterType.field_e.drawFlippedBothAxes(-QuickChatParameterType.field_e.field_d - MatchingFieldValidator.field_o.field_d + 460, -QuickChatParameterType.field_e.field_b + 40);
         oe.field_m.draw(171, 360);
         oe.field_m.drawFlippedHorizontal(-oe.field_m.field_d + 620, 360);
         if (null != this.field_b) {
@@ -199,7 +199,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
             var8.drawWithOpacity(var6, var7, 128);
           }
         }
-        oh.a((byte) 99);
+        oh.drawHoveredTooltipOverlay((byte) 99);
     }
 
     final static String[] splitOnCharacter(int param0, char param1, String param2) {
@@ -538,7 +538,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         this.field_q.a(true, lg.field_h, (byte) 91, a.field_m, 16777215);
         LoginCredentials.field_b.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{ValidationStatusWidget.field_U}, ib.field_c, 30496)));
         hi.field_a.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{qk.field_d}, ib.field_c, 30496)));
-        DungeonModalDialog.field_h.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{dj.field_c}, ib.field_c, param0 ^ 30561)));
+        DungeonModalDialog.field_h.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{IntrusiveDequeCursor.field_c}, ib.field_c, param0 ^ 30561)));
         cd.field_d.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{pm.field_n}, ib.field_c, 30496)));
         am.field_f.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{QuickChatPhraseDefinition.field_x}, ib.field_c, 30496)));
         MouseWheelInput.field_a.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, pm.field_o, ProgressMessageDialog.field_Lb));

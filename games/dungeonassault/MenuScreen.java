@@ -187,7 +187,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           SoftwareRasterizer.darkenRectangleHalf(0, 0, 640, 480);
           this.field_b.drawDialog(-113);
         }
-        oh.a((byte) 113);
+        oh.drawHoveredTooltipOverlay((byte) 113);
         this.field_r.d();
         this.field_v.d();
         return;
@@ -941,7 +941,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           var2 = AchievementIconEntry.updateMembershipSlides(stackIn_5_0, (byte) -20);
           if (var2 == 3) {
             if (null != RegistrationAgreementPane.field_R) {
-              ib.a(930);
+              ib.exitFullscreen(930);
             }
             OverheadDungeonViewport.openSubscriptionPage(false, DebouncedFieldValidator.c(true));
           }

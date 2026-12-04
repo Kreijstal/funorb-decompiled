@@ -20,7 +20,7 @@ final class jj {
         if (param0 >= -87) {
           field_b = (RgbSprite) null;
         }
-        eg.processWidgetPointerInput(rl.field_h, true);
+        WeightedLruCache.processWidgetPointerInput(rl.field_h, true);
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {

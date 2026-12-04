@@ -54,7 +54,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
 
     public final java.net.URL getCodeBase() {
         RuntimeException var1;
-        if (ad.field_d != null) {
+        if (QuickChatParameterType.field_d != null) {
           return null;
         }
         if (rc.field_b != null &&
@@ -68,7 +68,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException runtimeException = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (ba.field_c == this &&
+          if (RememberedLoginMethod.field_c == this &&
             !DiskCacheWorker.field_c) {
             nj.field_e = 4000L + kd.correctedCurrentTimeMillis(-2456);
             return;
@@ -107,7 +107,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
     public abstract void init();
 
     public final void destroy() {
-        if (ba.field_c != this ||
+        if (RememberedLoginMethod.field_c != this ||
           DiskCacheWorker.field_c) {
           return;
         }
@@ -223,7 +223,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
               }
               if (decompiledFrameRemainder3) {
-                var1 = ba.field_c;
+                var1 = RememberedLoginMethod.field_c;
                 if (null != rc.field_b) {
                   var1 = rc.field_b;
                 }
@@ -236,11 +236,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     var3_ref_Throwable = decompiledCaughtException;
                   }
                 }
-                eg.recordMaximumHeapMegabytes(116);
+                WeightedLruCache.recordMaximumHeapMegabytes(116);
                 this.d((byte) 114);
-                k.field_h = ViewportSizingController.createAwtRasterBuffer(-1, (java.awt.Component) ((Object) AwtRasterBuffer.field_h), up.field_d, eg.field_d);
+                k.field_h = ViewportSizingController.createAwtRasterBuffer(-1, (java.awt.Component) ((Object) AwtRasterBuffer.field_h), up.field_d, WeightedLruCache.field_d);
                 this.initializeGame((byte) -80);
-                DungeonSoundEffectPlayback.field_o = fd.b((byte) 108);
+                DungeonSoundEffectPlayback.field_o = LoginRequestType.createFrameTimer((byte) 108);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (nj.field_e != 0L) {
@@ -396,7 +396,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.applet.AppletContext stackIn_14_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != ad.field_d) {
+          if (null != QuickChatParameterType.field_d) {
             stackIn_4_0 = null;
             return (java.applet.AppletContext) (stackIn_4_0);
           }
@@ -432,34 +432,34 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             decompiledFrameRemainder0 = (var4 != 0);
           }
           if (decompiledFrameRemainder0) {
-            if (ad.field_d != null) {
-              var2 = ad.field_d;
+            if (QuickChatParameterType.field_d != null) {
+              var2 = QuickChatParameterType.field_d;
               if (var4 != 0) {
                 if (rc.field_b != null) {
                   var2 = rc.field_b;
-                  var2 = ba.field_c;
+                  var2 = RememberedLoginMethod.field_c;
                 } else {
-                  var2 = ba.field_c;
+                  var2 = RememberedLoginMethod.field_c;
                 }
               }
             } else {
               if (rc.field_b != null) {
                 var2 = rc.field_b;
                 if (var4 != 0) {
-                  var2 = ba.field_c;
+                  var2 = RememberedLoginMethod.field_c;
                 }
               } else {
-                var2 = ba.field_c;
+                var2 = RememberedLoginMethod.field_c;
               }
             }
           }
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           AwtRasterBuffer.field_h = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) AwtRasterBuffer.field_h));
-          AwtRasterBuffer.field_h.setSize(up.field_d, eg.field_d);
+          AwtRasterBuffer.field_h.setSize(up.field_d, WeightedLruCache.field_d);
           AwtRasterBuffer.field_h.setVisible(true);
-          if (ad.field_d == var2) {
-            var3 = ad.field_d.getInsets();
+          if (QuickChatParameterType.field_d == var2) {
+            var3 = QuickChatParameterType.field_d.getInsets();
             AwtRasterBuffer.field_h.setLocation(aj.field_Gb + var3.left, rb.field_L + var3.top);
             if (var4 != 0) {
               AwtRasterBuffer.field_h.setLocation(aj.field_Gb, rb.field_L);
@@ -491,7 +491,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException runtimeException = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this == ba.field_c &&
+          if (this == RememberedLoginMethod.field_c &&
             !DiskCacheWorker.field_c) {
             nj.field_e = 0L;
             return;
@@ -512,7 +512,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2_ref = null;
         try {
-          if (ba.field_c == this &&
+          if (RememberedLoginMethod.field_c == this &&
             !DiskCacheWorker.field_c) {
             im.field_d = true;
             if (GuestPlayConfirmationForm.field_O &&
@@ -617,7 +617,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != ad.field_d) {
+          if (null != QuickChatParameterType.field_d) {
             stackIn_2_0 = null;
             return (String) (stackIn_2_0);
           }
@@ -668,11 +668,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (fieldTemp$1 > 50) {
             im.field_d = true;
             sb.field_b = sb.field_b - 50;
-            AwtRasterBuffer.field_h.setSize(up.field_d, eg.field_d);
+            AwtRasterBuffer.field_h.setSize(up.field_d, WeightedLruCache.field_d);
             AwtRasterBuffer.field_h.setVisible(true);
-            if (null != ad.field_d &&
+            if (null != QuickChatParameterType.field_d &&
               null == DefaultTextWidgetRenderer.field_k) {
-              var6 = ad.field_d.getInsets();
+              var6 = QuickChatParameterType.field_d.getInsets();
               AwtRasterBuffer.field_h.setLocation(var6.left + aj.field_Gb, rb.field_L + var6.top);
               if (DungeonAssault.field_K != 0) {
                 AwtRasterBuffer.field_h.setLocation(aj.field_Gb, rb.field_L);
@@ -743,7 +743,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
           }
           this.releaseGameResources(false);
-          if (ad.field_d != null) {
+          if (QuickChatParameterType.field_d != null) {
             try {
               System.exit(0);
             } catch (java.lang.Throwable decompiledCaughtParameter3) {
@@ -787,7 +787,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         java.net.URL stackIn_12_0 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null != ad.field_d) {
+          if (null != QuickChatParameterType.field_d) {
             stackIn_4_0 = null;
             return (java.net.URL) (stackIn_4_0);
           }
@@ -819,7 +819,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           var9 = DungeonAssault.field_K;
           try {
             try {
-              if (null != ba.field_c) {
+              if (null != RememberedLoginMethod.field_c) {
                 DelegatingCanvas.field_b = DelegatingCanvas.field_b + 1;
                 if (DelegatingCanvas.field_b >= 3) {
                   this.showErrorPage((byte) -112, "alreadyloaded");
@@ -828,13 +828,13 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.getAppletContext().showDocument(this.getDocumentBase(), "_self");
                 return;
               }
-              eg.field_d = param3;
+              WeightedLruCache.field_d = param3;
               sl.field_d = param3;
               rb.field_L = 0;
               up.field_d = param4;
               OverheadDungeonViewport.field_h = param4;
               CipherPacketBuffer.field_s = param6;
-              ba.field_c = this;
+              RememberedLoginMethod.field_c = this;
               aj.field_Gb = 0;
               TextHotspotBounds.field_q = DebouncedFieldValidator.c(true);
               dupTemp$0 = new PlatformTaskDispatcher(param0, param2, param5, true);

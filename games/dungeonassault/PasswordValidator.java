@@ -79,8 +79,8 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_7_0 = fm.field_j;
             return stackIn_7_0;
           }
-          if (dj.a(6623, var5)) {
-            stackIn_10_0 = ad.field_c;
+          if (IntrusiveDequeCursor.a(6623, var5)) {
+            stackIn_10_0 = QuickChatParameterType.field_c;
             return stackIn_10_0;
           }
           if (RadialSelectorWidget.a(var5, (byte) -124)) {

@@ -3,7 +3,7 @@
  */
 final class ve {
     int field_b;
-    static ad field_e;
+    static QuickChatParameterType field_e;
     int field_f;
     static volatile boolean field_a;
     int field_d;
@@ -33,7 +33,7 @@ final class ve {
         if (param2 >= 72) {
           return;
         }
-        field_e = (ad) null;
+        field_e = (QuickChatParameterType) null;
     }
 
     final void b(boolean param0) {
@@ -169,7 +169,7 @@ final class ve {
     }
 
     static {
-        field_e = new ad(11, 0, 1, 2);
+        field_e = new QuickChatParameterType(11, 0, 1, 2);
         field_a = false;
         field_c = "Please log in as a subscribing member to access this feature.";
     }

@@ -76,7 +76,7 @@ final class na extends DefaultTextWidgetRenderer {
             stackIn_14_0 = this.field_E;
           }
           var7 = stackIn_14_0;
-          ad.a(param1.field_x, param3 + param1.field_v + (-this.field_x[0].field_G + param1.field_s >> 1), param2 + param1.field_q, (byte) -2, var7, this.field_x);
+          QuickChatParameterType.drawTintedHorizontalThreeSlice(param1.field_x, param3 + param1.field_v + (-this.field_x[0].field_G + param1.field_s >> 1), param2 + param1.field_q, (byte) -2, var7, this.field_x);
           stackIn_17_0 = (!param4) ? 7105644 : 16777215;
           var8 = stackIn_17_0;
           if (param0 != 34) {

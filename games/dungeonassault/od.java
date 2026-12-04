@@ -84,7 +84,7 @@ final class od {
             if (param0 > -50) {
               field_b = (String[]) null;
             }
-            eg.processWidgetPointerInput(pp.field_K, true);
+            WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A != DefaultTextWidgetRenderer.field_s) {
@@ -112,7 +112,7 @@ final class od {
           }
           if (param0 > -50) {
             field_b = (String[]) null;
-            eg.processWidgetPointerInput(pp.field_K, true);
+            WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
@@ -137,7 +137,7 @@ final class od {
             }
             return true;
           }
-          eg.processWidgetPointerInput(pp.field_K, true);
+          WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
             fieldTemp$17 = RaiderDetailsTooltip.field_d + 1;
             RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
@@ -202,7 +202,7 @@ final class od {
             if (param0 > -50) {
               field_b = (String[]) null;
             }
-            eg.processWidgetPointerInput(pp.field_K, true);
+            WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
@@ -229,7 +229,7 @@ final class od {
           }
           if (param0 > -50) {
             field_b = (String[]) null;
-            eg.processWidgetPointerInput(pp.field_K, true);
+            WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
@@ -254,7 +254,7 @@ final class od {
             }
             return true;
           }
-          eg.processWidgetPointerInput(pp.field_K, true);
+          WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
             fieldTemp$11 = RaiderDetailsTooltip.field_d + 1;
             RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
@@ -324,7 +324,7 @@ final class od {
           a.field_i = AchievementIconEntry.field_k;
           if (param0 > -50) {
             field_b = (String[]) null;
-            eg.processWidgetPointerInput(pp.field_K, true);
+            WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
             if (PacketBuffer.field_n != DefaultTextWidgetRenderer.field_s) {
               if (tk.field_k != DefaultTextWidgetRenderer.field_s) {
                 if (CachedArchiveSource.field_A == DefaultTextWidgetRenderer.field_s) {
@@ -349,7 +349,7 @@ final class od {
             }
             return true;
           }
-          eg.processWidgetPointerInput(pp.field_K, true);
+          WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
             fieldTemp$1 = RaiderDetailsTooltip.field_d + 1;
             RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
@@ -376,7 +376,7 @@ final class od {
           return true;
         }
         if (param0 <= -50) {
-          eg.processWidgetPointerInput(pp.field_K, true);
+          WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
           if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
             fieldTemp$5 = RaiderDetailsTooltip.field_d + 1;
             RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;
@@ -403,7 +403,7 @@ final class od {
           return true;
         }
         field_b = (String[]) null;
-        eg.processWidgetPointerInput(pp.field_K, true);
+        WeightedLruCache.processWidgetPointerInput(pp.field_K, true);
         if (PacketBuffer.field_n == DefaultTextWidgetRenderer.field_s) {
           fieldTemp$7 = RaiderDetailsTooltip.field_d + 1;
           RaiderDetailsTooltip.field_d = RaiderDetailsTooltip.field_d + 1;

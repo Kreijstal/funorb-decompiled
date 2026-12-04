@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class eg {
+final class WeightedLruCache {
     private int field_a;
     static String field_f;
     static String[] field_b;
@@ -11,7 +11,7 @@ final class eg {
     static String field_g;
     static int field_d;
 
-    final Object a(int param0, long param1) {
+    final Object getCachedValue(int param0, long param1) {
         pb var6 = null;
         wf var7 = (wf) (this.field_h.get(1, param1));
         pb var6Lifetime1;
@@ -51,7 +51,7 @@ final class eg {
         return var5;
     }
 
-    final static String a(int param0) {
+    final static String readIncomingString(int param0) {
         if (param0 > -4) {
           field_d = 71;
           return IntHashTable.field_c.readString(-104);
@@ -59,12 +59,12 @@ final class eg {
         return IntHashTable.field_c.readString(-104);
     }
 
-    final static int c(int param0) {
+    final static int getClientTicksPerSecond(int param0) {
         if (param0 == 1) {
           return (int)(1000000000L / hk.field_e);
         }
         String var2 = (String) null;
-        eg.a((String) null, (String) null, (String) null, false);
+        WeightedLruCache.replaceLiteralText((String) null, (String) null, (String) null, false);
         return (int)(1000000000L / hk.field_e);
     }
 
@@ -90,20 +90,20 @@ final class eg {
         }
     }
 
-    private final void a(long param0, byte param1) {
+    private final void removeCachedValue(long param0, byte param1) {
         wf var4 = null;
         wf var4Lifetime1;
         if (param1 == -110) {
           var4 = (wf) (this.field_h.get(1, param0));
-          this.a(var4, (byte) 85);
+          this.removeCacheEntry(var4, (byte) 85);
           return;
         }
         this.field_h = (IterableNodeHashTable) null;
         var4Lifetime1 = (wf) (this.field_h.get(1, param0));
-        this.a(var4Lifetime1, (byte) 85);
+        this.removeCacheEntry(var4Lifetime1, (byte) 85);
     }
 
-    private final void a(wf param0, byte param1) {
+    private final void removeCacheEntry(wf param0, byte param1) {
         try {
           if (param0 != null) {
             param0.unlink(false);
@@ -116,7 +116,7 @@ final class eg {
         }
     }
 
-    private eg() throws Throwable {
+    private WeightedLruCache() throws Throwable {
         throw new Error();
     }
 
@@ -129,14 +129,14 @@ final class eg {
         field_f = null;
     }
 
-    final static String a(String param0, String param1, String param2, boolean param3) {
+    final static String replaceLiteralText(String param0, String param1, String param2, boolean param3) {
         int var4 = 0;
         int var5 = 0;
         String stackIn_6_0 = null;
         var5 = DungeonAssault.field_K;
         var4 = param0.indexOf(param1);
         if (!param3) {
-          eg.recordMaximumHeapMegabytes(-74);
+          WeightedLruCache.recordMaximumHeapMegabytes(-74);
         }
         while (true) {
           if (var4 == -1) {
@@ -174,7 +174,7 @@ final class eg {
               }
             }
             if (param0 <= 74) {
-              eg.clearStaticReferences(92);
+              WeightedLruCache.clearStaticReferences(92);
               return;
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
@@ -241,7 +241,7 @@ final class eg {
         var4 = DungeonAssault.field_K;
         try {
           if (param1 != 200) {
-            eg.recordMaximumHeapMegabytes(47);
+            WeightedLruCache.recordMaximumHeapMegabytes(47);
           }
           var3_int = -param2.field_Ib + param0.field_Ib;
           if (param0.field_Nb == gm.field_b) {
@@ -286,12 +286,12 @@ final class eg {
         }
     }
 
-    final void a(boolean param0, Object param1, long param2) {
+    final void putCachedValue(boolean param0, Object param1, long param2) {
         try {
-          this.a(param1, 1, (byte) -123, param2);
+          this.putWeightedCachedValue(param1, 1, (byte) -123, param2);
           if (!param0) {
             String var6 = (String) null;
-            eg.a((String) null, (String) null, (String) null, false);
+            WeightedLruCache.replaceLiteralText((String) null, (String) null, (String) null, false);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "eg.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
@@ -313,7 +313,7 @@ final class eg {
         try {
           if (!param1) {
             var5 = (IntrusiveDeque) null;
-            eg.processWidgetPointerInput((IntrusiveDeque) null, true);
+            WeightedLruCache.processWidgetPointerInput((IntrusiveDeque) null, true);
           }
           var6 = to.a(RaiderSelectionWidget.field_S, eh.field_h, param0, 0);
           var2 = var6;
@@ -389,7 +389,7 @@ final class eg {
         }
     }
 
-    private final void a(Object param0, int param1, byte param2, long param3) {
+    private final void putWeightedCachedValue(Object param0, int param1, byte param2, long param3) {
         RuntimeException runtimeException = null;
         pb var6 = null;
         int var7 = 0;
@@ -404,15 +404,15 @@ final class eg {
           if (this.field_a < param1) {
             throw new IllegalStateException();
           }
-          this.a(param3, (byte) -110);
+          this.removeCachedValue(param3, (byte) -110);
           this.field_e = this.field_e - param1;
           if (param2 >= -28) {
             var8 = (String) null;
-            eg.a((String) null, (String) null, (String) null, true);
+            WeightedLruCache.replaceLiteralText((String) null, (String) null, (String) null, true);
           }
           while (0 > this.field_e) {
             var9 = (wf) (this.field_c.removeFirst(true));
-            this.a(var9, (byte) 120);
+            this.removeCacheEntry(var9, (byte) 120);
             if (var7 == 0) {
               continue;
             }

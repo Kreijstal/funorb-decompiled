@@ -97,10 +97,10 @@ final class om {
           if (!RaiderSelectionWidget.field_Z.tryLoadGroupByName(false, "benefits")) {
             return false;
           }
-          bl.field_j = oh.a(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_borders");
-          DungeonWidget.field_s = oh.a(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_price");
+          bl.field_j = oh.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_borders");
+          DungeonWidget.field_s = oh.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_price");
           var1_int = -103 / ((param0 - 15) / 37);
-          sh.field_a = oh.a(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_logo");
+          sh.field_a = oh.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "benefits", 11091, "members_benefits_logo");
           g.field_Gb = new RgbSprite[4];
           g.field_Gb[0] = rc.a("", sb.field_a, "mb_da_thumbs_01.jpg", (byte) 71);
           g.field_Gb[1] = rc.a("", sb.field_a, "mb_da_thumbs_02.jpg", (byte) 71);
@@ -109,8 +109,8 @@ final class om {
           for (var2 = g.field_Gb.length - 1; var2 >= 0; var2--) {
             g.field_Gb[var2].makeTransparentPixelsOpaque();
           }
-          GrowableIntArray.a(bl.field_j, (byte) 51, ba.field_h);
-          eg.a(80, 15, 16744576, 40, 5, DungeonWidget.field_s, 2, 40, -2400, IntrusiveNode.field_c, 80);
+          GrowableIntArray.a(bl.field_j, (byte) 51, RememberedLoginMethod.field_h);
+          WeightedLruCache.a(80, 15, 16744576, 40, 5, DungeonWidget.field_s, 2, 40, -2400, IntrusiveNode.field_c, 80);
           ib.a(-4, g.field_Gb);
           IntrusiveNodeHashTable.a(123, sh.field_a);
           return true;

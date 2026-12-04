@@ -143,7 +143,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
               CombatState.field_e[var18] = CombatState.field_e[var18] + lk.field_R[var15][var18];
             }
             pb.a(true, 0, AlphaWidgetContainer.field_F, false, var17, false, CombatState.field_e);
-            ad.a(var13Lifetime1, var8Lifetime1, var7Lifetime1, var14, -106, var12Lifetime1, var9Lifetime1, var17);
+            QuickChatParameterType.a(var13Lifetime1, var8Lifetime1, var7Lifetime1, var14, -106, var12Lifetime1, var9Lifetime1, var17);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

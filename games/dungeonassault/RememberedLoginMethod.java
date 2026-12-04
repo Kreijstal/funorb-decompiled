@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ba {
+final class RememberedLoginMethod {
     private String field_g;
     static int field_f;
     static String field_d;
     static GameAppletShell field_c;
     static int[] field_b;
-    static ba field_e;
+    static RememberedLoginMethod field_e;
     static String field_a;
     static String field_h;
 
@@ -22,7 +22,7 @@ final class ba {
         field_e = null;
     }
 
-    final static void a(DungeonWidget param0, byte param1, int param2) {
+    final static void selectTutorialStep(DungeonWidget param0, byte param1, int param2) {
         kd.field_c = param2;
         uo.field_f = le.field_b[kd.field_c];
         RaiderDetailsTooltip.field_d = 0;
@@ -41,7 +41,7 @@ final class ba {
         try {
           if (param0 != 64) {
             DungeonWidget var4 = (DungeonWidget) null;
-            ba.a((DungeonWidget) null, (byte) 20, -83);
+            RememberedLoginMethod.selectTutorialStep((DungeonWidget) null, (byte) 20, -83);
           }
           UiWidget.a(false, "jagex-last-login-method", 31536000L, param1, this.field_g);
         } catch (RuntimeException runtimeException) {
@@ -49,7 +49,7 @@ final class ba {
         }
     }
 
-    final boolean a(String param0, int param1) {
+    final boolean matchesStoredLoginMethod(String param0, int param1) {
         RuntimeException var3 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
@@ -80,7 +80,7 @@ final class ba {
         throw new IllegalStateException();
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
+    final static RgbSprite[] buildColoredNineSliceSprites(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8) {
         int var14 = 0;
         int var9;
         RgbSprite[] var10;
@@ -144,7 +144,7 @@ final class ba {
         return var10;
     }
 
-    ba(String param0) {
+    RememberedLoginMethod(String param0) {
         try {
           this.field_g = param0;
         } catch (RuntimeException runtimeException) {
@@ -157,7 +157,7 @@ final class ba {
         field_b = new int[]{0, 1, 3, 7, 15, 31, 63, 127, 255, 511, 1023, 2047, 4095, 8191, 16383, 32767, 65535, 131071, 262143, 524287, 1048575, 2097151, 4194303, 8388607, 16777215, 33554431, 67108863, 134217727, 268435455, 536870911, 1073741823, 2147483647, -1};
         field_a = "Notoriously dimwitted, the ogres share the highlands with the goblin and orc tribes. What this particular ogre thug lacks in intellect and subtlety, he compensates for with raw force.";
         field_c = null;
-        field_e = new ba("email");
+        field_e = new RememberedLoginMethod("email");
         field_h = "Dungeon Assault";
     }
 }

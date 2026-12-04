@@ -473,7 +473,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(-96, var3, hp.field_a, "", 170, this.field_U, 20) + 5);
         var3 = var3 + this.addLabeledField(3, DungeonLoginDialog.field_r, this.field_K, var3, 170);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(qj.field_a, this.field_L, -126, td.field_b, 170, var3));
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(wf.field_B, this.field_R, -123, an.field_z, 170, var3));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(wf.field_B, this.field_R, -123, StateStyledWidget.field_z, 170, var3));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(fl.field_o, 170, var3, this.field_S, 3);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_x, 25, this.field_T, true, this.field_x - 120, 5, ta.field_e, 11579568, SaveChangesDialog.field_q);
         this.addChild((byte) -117, var4);

@@ -115,17 +115,17 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         }
     }
 
-    final static me a(int param0, String param1) {
+    final static DisplayNameAvailabilityCheck a(int param0, String param1) {
         RuntimeException var2 = null;
-        me stackIn_7_0 = null;
+        DisplayNameAvailabilityCheck stackIn_7_0 = null;
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (im.field_b.b(36) &&
-            !param1.equals(im.field_b.c(-2085))) {
-            im.field_b = oh.a(param1, -8);
+          if (im.field_b.hasCompleted(36) &&
+            !param1.equals(im.field_b.getCheckedName(-2085))) {
+            im.field_b = oh.createDisplayNameAvailabilityCheck(param1, -8);
           }
           if (param0 >= -88) {
             field_L = (gn) null;
@@ -335,7 +335,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
         var2.setBounds(0, 270, var3, 20, 50);
         this.addChild((byte) -49, var2);
         var3 += 50;
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(an.field_z, 170, this.field_R, wf.field_B, 21287, var3));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(StateStyledWidget.field_z, 170, this.field_R, wf.field_B, 21287, var3));
         this.field_M.setBounds(0, var5, var3, 496 - var5 >> 1, 40);
         this.field_N.setBounds(0, 60, var3 + 15, 3 + var4, 40);
         this.field_N.field_n = (WidgetEventListener) (this);

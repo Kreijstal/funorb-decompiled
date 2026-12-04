@@ -14,7 +14,7 @@ final class lg {
     private int field_y;
     int field_j;
     private int field_f;
-    static ad field_n;
+    static QuickChatParameterType field_n;
     private int[] field_p;
     static String[] field_d;
     private int field_b;
@@ -97,7 +97,7 @@ final class lg {
         var10 = DungeonAssault.field_K;
         var2 = this.field_v.field_h;
         var3 = this.field_v.field_e;
-        this.field_v.b();
+        this.field_v.clearPixels();
         var12 = this.field_v.field_j;
         var11 = var12;
         var4 = var11;
@@ -309,7 +309,7 @@ final class lg {
     static {
         int var0 = 0;
         field_s = "<col=FF0000>Lethal</col>";
-        field_n = new ad(15, 0, 1, 0);
+        field_n = new QuickChatParameterType(15, 0, 1, 0);
         field_x = new mj[255];
         field_r = "Found openly only in the courts of some of the more power-hungry human nobles, the dark spells of the necromancer grant her the ability to tackle a variety of situations.";
         field_e = "<%col_detect>Detect +2</col> in adjacent rooms.";

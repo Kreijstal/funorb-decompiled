@@ -40,23 +40,23 @@ final class oh implements WidgetRenderer {
           ContentTransitionDialog.field_ob.addFirst(new a(24), false);
           while (!ContentTransitionDialog.field_ob.isEmpty((byte) -88)) {
             var2_int = ((a) (ContentTransitionDialog.field_ob.removeLast((byte) -124))).field_j;
-            if (me.field_g[var2_int].field_h.field_g == param0) {
+            if (DisplayNameAvailabilityCheck.field_g[var2_int].field_h.field_g == param0) {
               al.field_o.clearBit(var2_int, param1 + 24);
               continue;
             }
             if (var2_int % 7 > 0) {
-              me.a(var2_int, -1 + var2_int, (byte) 69, var2_int - 1 - var2_int / 7);
+              DisplayNameAvailabilityCheck.a(var2_int, -1 + var2_int, (byte) 69, var2_int - 1 - var2_int / 7);
             }
             if (var2_int % 7 < 6) {
-              me.a(var2_int, var2_int + 1, (byte) 114, -(var2_int / 7) + var2_int);
+              DisplayNameAvailabilityCheck.a(var2_int, var2_int + 1, (byte) 114, -(var2_int / 7) + var2_int);
             }
             if (var2_int > 6) {
-              me.a(var2_int, -7 + var2_int, (byte) 71, var2_int - 7 + 42);
+              DisplayNameAvailabilityCheck.a(var2_int, -7 + var2_int, (byte) 71, var2_int - 7 + 42);
             }
             if (42 <= var2_int) {
               continue;
             }
-            me.a(var2_int, 7 + var2_int, (byte) 115, var2_int + 42);
+            DisplayNameAvailabilityCheck.a(var2_int, 7 + var2_int, (byte) 115, var2_int + 42);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -78,20 +78,20 @@ final class oh implements WidgetRenderer {
         field_o = null;
     }
 
-    final static me a(String param0, int param1) {
+    final static DisplayNameAvailabilityCheck createDisplayNameAvailabilityCheck(String param0, int param1) {
         RuntimeException var2 = null;
-        me stackIn_2_0 = null;
-        me stackIn_4_0 = null;
+        DisplayNameAvailabilityCheck stackIn_2_0 = null;
+        DisplayNameAvailabilityCheck stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 == -8) {
-            stackIn_4_0 = new me(param0);
+            stackIn_4_0 = new DisplayNameAvailabilityCheck(param0);
             return stackIn_4_0;
           }
-          stackIn_2_0 = (me) null;
+          stackIn_2_0 = (DisplayNameAvailabilityCheck) null;
           return stackIn_2_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -107,7 +107,7 @@ final class oh implements WidgetRenderer {
         }
     }
 
-    final static void a(byte param0) {
+    final static void drawHoveredTooltipOverlay(byte param0) {
         int var1 = 0;
         int var2 = 0;
         int var3 = 0;
@@ -199,7 +199,7 @@ final class oh implements WidgetRenderer {
         }
     }
 
-    final static RgbSprite a(ResourceArchive param0, String param1, int param2, String param3) {
+    final static RgbSprite loadRgbSpriteByName(ResourceArchive param0, String param1, int param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -216,7 +216,7 @@ final class oh implements WidgetRenderer {
         try {
           if (param2 != 11091) {
             var6 = (String) null;
-            oh.a((String) null, -24);
+            oh.createDisplayNameAvailabilityCheck((String) null, -24);
           }
           var4_int = param0.getGroupIdByName(param1, 1000);
           var5 = param0.getFileIdByName(0, param3, var4_int);

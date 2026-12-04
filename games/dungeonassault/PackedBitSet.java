@@ -78,7 +78,7 @@ final class PackedBitSet {
         String stackIn_35_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (dj.a(param2 + 6706, param1)) {
+          if (IntrusiveDequeCursor.a(param2 + 6706, param1)) {
             return false;
           }
           if (RadialSelectorWidget.a(param1, (byte) -124)) {

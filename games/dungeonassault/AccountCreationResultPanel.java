@@ -27,12 +27,12 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         mo.field_g = null;
         sn.field_a = null;
         if (param0 == 61270) {
-          fd.field_b = null;
+          LoginRequestType.field_b = null;
           cp.field_Q = null;
           return;
         }
         field_Ub = (String) null;
-        fd.field_b = null;
+        LoginRequestType.field_b = null;
         cp.field_Q = null;
     }
 

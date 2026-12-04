@@ -25,7 +25,7 @@ final class MidiPcmStream extends PcmStream {
     private int[] field_P;
     static int[] field_E;
     int[] field_G;
-    static fd field_w;
+    static LoginRequestType field_w;
     private long field_F;
     private boolean field_T;
     private long field_z;
@@ -603,7 +603,7 @@ final class MidiPcmStream extends PcmStream {
             stackIn_7_0 = stackOut_6_0;
             if (var5 == 0) {
               if (!stackIn_7_0) {
-                stackIn_10_0 = me.field_a;
+                stackIn_10_0 = DisplayNameAvailabilityCheck.field_a;
                 return stackIn_10_0;
               }
               var4++;
@@ -1627,7 +1627,7 @@ final class MidiPcmStream extends PcmStream {
 
     static {
         field_E = rb.b(0, 0, 64);
-        field_w = new fd(2);
+        field_w = new LoginRequestType(2);
         field_M = new String[]{"Hoard Room", "Well done! By reaching the <%highlight>hoard room</col> you have claimed possession of this dungeon. It is now yours to defend against other players. When you raid the dungeon of another player, their dragon will occupy this central tile instead, and you will have the opportunity to steal a portion of their Treasure and Renown.<br><br><%command>For now, end this game (by clicking Exit) and we will move on to Dungeon Construction.</col>"};
     }
 }

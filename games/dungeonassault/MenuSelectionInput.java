@@ -318,16 +318,16 @@ final class MenuSelectionInput {
             }
             mo.field_g = new String[var4];
             ArrayBlockSupport.copyObjectRange(qj.field_e, 0, mo.field_g, 0, var4);
-            fd.field_b = new String[-1 - var4 + var3_int];
-            ArrayBlockSupport.copyObjectRange(qj.field_e, var4 + 1, fd.field_b, 0, -1 + var3_int - var4);
+            LoginRequestType.field_b = new String[-1 - var4 + var3_int];
+            ArrayBlockSupport.copyObjectRange(qj.field_e, var4 + 1, LoginRequestType.field_b, 0, -1 + var3_int - var4);
             if (sn.field_a.length < mo.field_g.length) {
               stackIn_32_0 = mo.field_g.length;
             } else {
               stackIn_32_0 = sn.field_a.length;
             }
             var5 = stackIn_32_0;
-            if (cp.field_Q.length < fd.field_b.length) {
-              stackIn_35_0 = fd.field_b.length;
+            if (cp.field_Q.length < LoginRequestType.field_b.length) {
+              stackIn_35_0 = LoginRequestType.field_b.length;
             } else {
               stackIn_35_0 = cp.field_Q.length;
             }
@@ -364,12 +364,12 @@ final class MenuSelectionInput {
             for (var8Lifetime3 = 0; var6 > var8Lifetime3; var8Lifetime3++) {
               stackIn_47_0 = DungeonRaidScreen.field_A;
               stackIn_47_1 = 7 - (-var5 - var8Lifetime3);
-              stackIn_47_2 = fd.field_b.length;
+              stackIn_47_2 = LoginRequestType.field_b.length;
               stackIn_47_3 = var8Lifetime3;
               if (stackIn_47_2 <= stackIn_47_3) {
                 stackIn_50_2 = "";
               } else {
-                stackIn_50_2 = fd.field_b[var8Lifetime3];
+                stackIn_50_2 = LoginRequestType.field_b[var8Lifetime3];
               }
               stackIn_47_0[stackIn_47_1] = stackIn_50_2;
             }

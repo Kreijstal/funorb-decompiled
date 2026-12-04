@@ -14,7 +14,7 @@ final class WidgetStyle {
     RgbSprite[] field_e;
     private int field_f;
 
-    final void drawWidgetAppearance(int param0, UiWidget param1, int param2, int param3, an param4) {
+    final void drawWidgetAppearance(int param0, UiWidget param1, int param2, int param3, StateStyledWidget param4) {
         BitmapFont stackIn_18_0;
         String stackIn_18_1;
         int stackIn_18_2;
@@ -123,8 +123,8 @@ final class WidgetStyle {
 
     final WidgetStyle setTextColor(int param0, int param1) {
         if (param0 != -7695) {
-          an var4 = (an) null;
-          this.applyStyleOverrides((UiWidget) null, (byte) 80, (WidgetStyle) null, -58, (an) null, -78);
+          StateStyledWidget var4 = (StateStyledWidget) null;
+          this.applyStyleOverrides((UiWidget) null, (byte) 80, (WidgetStyle) null, -58, (StateStyledWidget) null, -78);
         }
         this.field_f = param1;
         return this;
@@ -481,7 +481,7 @@ final class WidgetStyle {
         }
     }
 
-    final void applyStyleOverrides(UiWidget param0, byte param1, WidgetStyle param2, int param3, an param4, int param5) {
+    final void applyStyleOverrides(UiWidget param0, byte param1, WidgetStyle param2, int param3, StateStyledWidget param4, int param5) {
         RuntimeException stackIn_25_0 = null;
         StringBuilder stackIn_25_1 = null;
         String stackIn_26_2 = null;

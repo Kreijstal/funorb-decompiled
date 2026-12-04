@@ -70,7 +70,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         if (ByteArrayPoolSupport.field_g) {
           EmailValidationError.a(0);
         }
-        oh.a((byte) 125);
+        oh.drawHoveredTooltipOverlay((byte) 125);
     }
 
     final void updateScreen(boolean param0) {

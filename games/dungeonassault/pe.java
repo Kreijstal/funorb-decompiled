@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class pe extends IntrusiveNode {
-    static fd field_j;
+    static LoginRequestType field_j;
     static String field_k;
     static String field_n;
     static String field_i;
@@ -111,7 +111,7 @@ final class pe extends IntrusiveNode {
 
     static {
         field_k = "A large, wolf-like creature with brown-black hair and horns.";
-        field_j = new fd(3);
+        field_j = new LoginRequestType(3);
         field_n = "ACCEPT";
         field_i = "Select a raider to enchant with additional Defence";
     }

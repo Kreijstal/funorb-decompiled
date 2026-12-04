@@ -73,7 +73,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           }
           RaiderDetailsTooltip.field_m = 0;
           ProgressDialog.field_tb = param0.getX();
-          dj.field_d = param0.getY();
+          IntrusiveDequeCursor.field_d = param0.getY();
           IsometricDungeonViewport.field_g = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -105,7 +105,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (ib.field_f != null) {
             RaiderDetailsTooltip.field_m = 0;
             ProgressDialog.field_tb = param0.getX();
-            dj.field_d = param0.getY();
+            IntrusiveDequeCursor.field_d = param0.getY();
             IsometricDungeonViewport.field_g = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -133,7 +133,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           if (null != ib.field_f) {
             RaiderDetailsTooltip.field_m = 0;
             ProgressDialog.field_tb = -1;
-            dj.field_d = -1;
+            IntrusiveDequeCursor.field_d = -1;
             IsometricDungeonViewport.field_g = true;
           }
         } catch (RuntimeException runtimeException) {
@@ -205,7 +205,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
           }
           RaiderDetailsTooltip.field_m = 0;
           ProgressDialog.field_tb = param0.getX();
-          dj.field_d = param0.getY();
+          IntrusiveDequeCursor.field_d = param0.getY();
           IsometricDungeonViewport.field_g = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -3,7 +3,7 @@
  */
 final class kj extends IntrusiveNode {
     int[] field_l;
-    static ad field_p;
+    static QuickChatParameterType field_p;
     static int field_n;
     static String field_m;
     int field_j;
@@ -114,7 +114,7 @@ final class kj extends IntrusiveNode {
     static {
         field_n = 0;
         field_m = "Loading extra data";
-        field_p = new ad(6, 0, 4, 2);
+        field_p = new QuickChatParameterType(6, 0, 4, 2);
         field_k = "Checking";
         field_i = "A knight in very nasty-looking, black, skeletal armour, holding a shield with a skull on it and a magical sword. Through countless victorious battles, this raider has gained a mastery over death.";
     }

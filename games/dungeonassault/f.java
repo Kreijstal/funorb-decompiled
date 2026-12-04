@@ -25,10 +25,10 @@ final class f {
 
     final static boolean a(byte param0) {
         if (param0 < -19) {
-          return !im.field_b.b(36) ? true : false;
+          return !im.field_b.hasCompleted(36) ? true : false;
         }
         field_c = (String) null;
-        return !im.field_b.b(36) ? true : false;
+        return !im.field_b.hasCompleted(36) ? true : false;
     }
 
     final static int a(int param0, int param1, int param2) {

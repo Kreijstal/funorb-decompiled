@@ -7,7 +7,7 @@ final class sn {
     static pp field_b;
 
     final static void a(int param0, String param1) {
-        System.out.println("Error: " + eg.a(param1, "%0a", "\n", true));
+        System.out.println("Error: " + WeightedLruCache.replaceLiteralText(param1, "%0a", "\n", true));
         if (param0 != 11580) {
           field_c = (RgbSprite[]) null;
         }

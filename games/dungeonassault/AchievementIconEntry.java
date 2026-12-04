@@ -76,7 +76,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                     i.field_A.requestCursorVisibility((java.awt.Component) ((Object) RegistrationAgreementPane.field_R), (byte) 101, false);
                                   }
                                 } else {
-                                  ib.a(930);
+                                  ib.exitFullscreen(930);
                                 }
                               } else {
                                 if (11 == var4) {
@@ -96,7 +96,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                     } else {
                                       if (var4 != 19) {
                                         if (var4 == 12) {
-                                          eg.openQuitPage((byte) -105, DebouncedFieldValidator.c(true));
+                                          WeightedLruCache.openQuitPage((byte) -105, DebouncedFieldValidator.c(true));
                                         } else {
                                           if (var4 != 20) {
                                             if (var4 == 21) {
@@ -242,29 +242,29 @@ final class AchievementIconEntry extends IntrusiveNode {
             if (am.field_c > wf.field_x) {
               wf.field_x = wf.field_x + 1;
               if (wf.field_x > am.field_g && (MusicPatchEnvelope.field_q == null ||
-                null == MusicPatchEnvelope.field_q[me.field_f])) {
+                null == MusicPatchEnvelope.field_q[DisplayNameAvailabilityCheck.field_f])) {
                 wf.field_x = wf.field_x - 1;
                 decompiledFrameRemainder0 = false;
               }
               else {
                 if (wf.field_x >= am.field_c &&
-                  null == MusicPatchEnvelope.field_q[(me.field_f + 1) % var2_int]) {
+                  null == MusicPatchEnvelope.field_q[(DisplayNameAvailabilityCheck.field_f + 1) % var2_int]) {
                   wf.field_x = wf.field_x - 1;
                 }
               }
             }
             if (wf.field_x >= am.field_c) {
-              DungeonTileState.field_n = me.field_f;
+              DungeonTileState.field_n = DisplayNameAvailabilityCheck.field_f;
               wf.field_x = wf.field_x - am.field_c;
               if (oo.field_a) {
-                me.field_f = me.field_f + 1;
-                if (me.field_f >= var2_int) {
-                  me.field_f = me.field_f - var2_int;
+                DisplayNameAvailabilityCheck.field_f = DisplayNameAvailabilityCheck.field_f + 1;
+                if (DisplayNameAvailabilityCheck.field_f >= var2_int) {
+                  DisplayNameAvailabilityCheck.field_f = DisplayNameAvailabilityCheck.field_f - var2_int;
                 }
               } else {
-                me.field_f = me.field_f - 1;
-                if (me.field_f < 0) {
-                  me.field_f = me.field_f + var2_int;
+                DisplayNameAvailabilityCheck.field_f = DisplayNameAvailabilityCheck.field_f - 1;
+                if (DisplayNameAvailabilityCheck.field_f < 0) {
+                  DisplayNameAvailabilityCheck.field_f = DisplayNameAvailabilityCheck.field_f + var2_int;
                 }
               }
             }

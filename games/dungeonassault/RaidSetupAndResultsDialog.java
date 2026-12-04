@@ -419,8 +419,8 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           jc.a(40, this.field_a - 78, 14, 1, 2, 1);
           oe.field_m.draw(8, 21);
           oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
-          ad.field_e.drawFlippedVertical(23, -38 + this.field_i);
-          ad.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
+          QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
+          QuickChatParameterType.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
           SingleChildWidgetContainer.a(ak.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
@@ -439,8 +439,8 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         jc.a(40, this.field_a - 78, 14, 1, 2, 1);
         oe.field_m.draw(8, 21);
         oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
-        ad.field_e.drawFlippedVertical(23, -38 + this.field_i);
-        ad.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
+        QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
+        QuickChatParameterType.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
         SingleChildWidgetContainer.a(ak.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
         NormalMappedRenderTargetStack.restoreRenderTarget();
     }

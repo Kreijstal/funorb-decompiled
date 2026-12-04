@@ -28,12 +28,12 @@ final class EmailLoginCredentials extends LoginCredentials {
         }
         if (param0 != -29455) {
           EmailLoginCredentials.a(32, (byte) 15);
-          if (im.field_b.b(36)) {
+          if (im.field_b.hasCompleted(36)) {
             return DiskArchiveRequest.field_C;
           }
           return GlowingOrbAnimation.field_o;
         }
-        if (im.field_b.b(36)) {
+        if (im.field_b.hasCompleted(36)) {
           return DiskArchiveRequest.field_C;
         }
         return GlowingOrbAnimation.field_o;
@@ -62,7 +62,7 @@ final class EmailLoginCredentials extends LoginCredentials {
         return var1;
     }
 
-    final fd getLoginRequestType(int param0) {
+    final LoginRequestType getLoginRequestType(int param0) {
         int var2 = -64 / ((param0 + 56) / 41);
         return pe.field_j;
     }

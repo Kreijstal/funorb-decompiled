@@ -163,7 +163,7 @@ class RichTextWidget extends InteractiveWidget {
                 MatchingFieldValidator.field_n = TextTooltip.a(96, false, param1, param5);
               } else {
                 var10 = (String) null;
-                MatchingFieldValidator.field_n = TextLayout.a(param1, false, MusicPatchPcmStream.field_s, false, (String) null);
+                MatchingFieldValidator.field_n = TextLayout.createLoginCredentials(param1, false, MusicPatchPcmStream.field_s, false, (String) null);
               }
               ac.field_B.position = 0;
               ac.field_B.writeByte(6, 14);
@@ -258,7 +258,7 @@ class RichTextWidget extends InteractiveWidget {
                   ScreenPoint.field_c.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
                 }
               } else {
-                ba.field_e.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
+                RememberedLoginMethod.field_e.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
               }
               ResourceArchive.field_e = false;
               if (var6 != null) {
@@ -319,8 +319,8 @@ class RichTextWidget extends InteractiveWidget {
                 stackIn_96_0 = 3;
                 return stackIn_96_0;
               }
-              var6_intLifetime2 = an.field_E;
-              an.field_E = TextLayout.field_b;
+              var6_intLifetime2 = StateStyledWidget.field_E;
+              StateStyledWidget.field_E = TextLayout.field_b;
               TextLayout.field_b = var6_intLifetime2;
               ResourceArchive.field_e = true;
             }

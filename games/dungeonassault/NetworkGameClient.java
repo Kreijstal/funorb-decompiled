@@ -156,8 +156,8 @@ abstract class NetworkGameClient extends GameAppletShell {
         this.setBackground(java.awt.Color.black);
         hc.field_d = this.field_x;
         MenuSelectionInput.selectLocalizedLoadingText(hc.field_d, -5);
-        dj.a(param1, 5000, this.field_A, this.field_z, this.field_p, this.field_w, hc.field_d, this.field_F, this.field_r, this.field_s, param6, param0, (byte) -27, i.field_A);
-        an.a(this.field_r, this.field_F, -69, this.field_z, this.field_p, hc.field_d, this.field_w, param1, i.field_A);
+        IntrusiveDequeCursor.initializeClientConnectionState(param1, 5000, this.field_A, this.field_z, this.field_p, this.field_w, hc.field_d, this.field_F, this.field_r, this.field_s, param6, param0, (byte) -27, i.field_A);
+        StateStyledWidget.initializeArchiveServices(this.field_r, this.field_F, -69, this.field_z, this.field_p, hc.field_d, this.field_w, param1, i.field_A);
         uf.initializePunctuationKeyMappings(param6 ^ 5031);
         ViewportSizingController.field_j = pm.createMouseWheelInput((byte) 109);
         GzipDecompressor.a(AwtRasterBuffer.field_h, (byte) -126);
@@ -425,7 +425,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         int var4 = nj.field_b - 1;
         byte[] var5 = new byte[var4];
         IntHashTable.field_c.readCipheredBytes(0, (byte) 95, var4, var5);
-        oe.a((byte) 121, var3 != 0, DebouncedFieldValidator.c(true), dj.a(var5, false));
+        oe.a((byte) 121, var3 != 0, DebouncedFieldValidator.c(true), IntrusiveDequeCursor.decodeCp1252Bytes(var5, false));
     }
 
     private final int processAccountUiActions(boolean param0, boolean param1, boolean param2) {
@@ -511,7 +511,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 5) {
-            eg.openQuitPage((byte) -37, DebouncedFieldValidator.c(true));
+            WeightedLruCache.openQuitPage((byte) -37, DebouncedFieldValidator.c(true));
           }
           if (6 == var4 &&
             oj.field_b) {
@@ -583,7 +583,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (param0 != 8) {
           return;
         }
-        String var2 = eg.a(-96);
+        String var2 = WeightedLruCache.readIncomingString(-96);
         sm.writeAppletSessionCookie(DebouncedFieldValidator.c(true), 31500, var2);
     }
 
@@ -624,7 +624,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           il.field_c.updateViewport(6731);
         }
         GrowableIntArray.b(94);
-        ke.b(param1 + 74);
+        ke.snapshotPointerInput(param1 + 74);
         if (param1 != -74) {
           this.field_q = -128;
         }
@@ -636,7 +636,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           CombatState.field_r = ViewportSizingController.field_j.pollRotation(6);
         }
         if (SecondaryNodeDeque.a((byte) -120)) {
-          var3 = 1200 * eg.c(1);
+          var3 = 1200 * WeightedLruCache.getClientTicksPerSecond(1);
           if (this.field_v ||
             !(ib.b((byte) 31) <= var3) &&
             !(var3 >= mn.a((byte) 106))) {

@@ -791,3165 +791,3165 @@ class PacketBuffer extends IntrusiveNode {
                 d.field_d = param0;
                 var2 = gm.a("text_game_name", false);
                 if (var2 != null) {
-                  ba.field_h = dj.a(var2, param1);
+                  RememberedLoginMethod.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_benefits,0", false);
                 if (var2 != null) {
-                  qk.field_b[0] = dj.a(var2, false);
+                  qk.field_b[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_benefits,1", false);
                 if (null != var2) {
-                  qk.field_b[1] = dj.a(var2, param1);
+                  qk.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_benefits,2", false);
                 if (var2 != null) {
-                  qk.field_b[2] = dj.a(var2, false);
+                  qk.field_b[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_benefits,3", false);
                 if (null != var2) {
-                  qk.field_b[3] = dj.a(var2, false);
+                  qk.field_b[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,0", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[0] = dj.a(var2, false);
+                  FindDragonDialog.field_o[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,1", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[1] = dj.a(var2, false);
+                  FindDragonDialog.field_o[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,2", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[2] = dj.a(var2, false);
+                  FindDragonDialog.field_o[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,3", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[3] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_names,4", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[4] = dj.a(var2, false);
+                  FindDragonDialog.field_o[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,5", param1);
                 if (null != var2) {
-                  FindDragonDialog.field_o[5] = dj.a(var2, false);
+                  FindDragonDialog.field_o[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,6", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[6] = dj.a(var2, false);
+                  FindDragonDialog.field_o[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,7", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[7] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_names,8", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[8] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_names,9", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[9] = dj.a(var2, false);
+                  FindDragonDialog.field_o[9] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,10", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[10] = dj.a(var2, false);
+                  FindDragonDialog.field_o[10] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,11", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[11] = dj.a(var2, false);
+                  FindDragonDialog.field_o[11] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,12", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[12] = dj.a(var2, false);
+                  FindDragonDialog.field_o[12] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,13", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[13] = dj.a(var2, false);
+                  FindDragonDialog.field_o[13] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,14", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[14] = dj.a(var2, false);
+                  FindDragonDialog.field_o[14] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,15", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[15] = dj.a(var2, false);
+                  FindDragonDialog.field_o[15] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,16", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[16] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[16] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_names,17", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[17] = dj.a(var2, false);
+                  FindDragonDialog.field_o[17] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,18", param1);
                 if (null != var2) {
-                  FindDragonDialog.field_o[18] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[18] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_names,19", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[19] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[19] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_names,20", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[20] = dj.a(var2, false);
+                  FindDragonDialog.field_o[20] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,21", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[21] = dj.a(var2, false);
+                  FindDragonDialog.field_o[21] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,22", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[22] = dj.a(var2, false);
+                  FindDragonDialog.field_o[22] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,23", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[23] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[23] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_names,24", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[24] = dj.a(var2, false);
+                  FindDragonDialog.field_o[24] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,25", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[25] = dj.a(var2, false);
+                  FindDragonDialog.field_o[25] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,26", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[26] = dj.a(var2, false);
+                  FindDragonDialog.field_o[26] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,27", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[27] = dj.a(var2, false);
+                  FindDragonDialog.field_o[27] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,28", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[28] = dj.a(var2, false);
+                  FindDragonDialog.field_o[28] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,29", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[29] = dj.a(var2, false);
+                  FindDragonDialog.field_o[29] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,30", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[30] = dj.a(var2, false);
+                  FindDragonDialog.field_o[30] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,31", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[31] = dj.a(var2, false);
+                  FindDragonDialog.field_o[31] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,32", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[32] = dj.a(var2, false);
+                  FindDragonDialog.field_o[32] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,33", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[33] = dj.a(var2, false);
+                  FindDragonDialog.field_o[33] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,34", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[34] = dj.a(var2, false);
+                  FindDragonDialog.field_o[34] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,35", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[35] = dj.a(var2, false);
+                  FindDragonDialog.field_o[35] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,36", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[36] = dj.a(var2, false);
+                  FindDragonDialog.field_o[36] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,37", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[37] = dj.a(var2, false);
+                  FindDragonDialog.field_o[37] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,38", param1);
                 if (null != var2) {
-                  FindDragonDialog.field_o[38] = dj.a(var2, false);
+                  FindDragonDialog.field_o[38] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,39", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[39] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[39] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_names,40", param1);
                 if (null != var2) {
-                  FindDragonDialog.field_o[40] = dj.a(var2, false);
+                  FindDragonDialog.field_o[40] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,41", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[41] = dj.a(var2, false);
+                  FindDragonDialog.field_o[41] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,42", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[42] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[42] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_names,43", false);
                 if (null != var2) {
-                  FindDragonDialog.field_o[43] = dj.a(var2, false);
+                  FindDragonDialog.field_o[43] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_names,44", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_o[44] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[44] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_names,45", param1);
                 if (null != var2) {
-                  FindDragonDialog.field_o[45] = dj.a(var2, param1);
+                  FindDragonDialog.field_o[45] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,0", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[0] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,1", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[1] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,2", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[2] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,3", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[3] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,4", param1);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[4] = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_k[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,5", param1);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[5] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,6", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[6] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,7", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[7] = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_k[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,8", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[8] = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_k[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,9", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[9] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[9] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,10", param1);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[10] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[10] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,11", param1);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[11] = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_k[11] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,12", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[12] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[12] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,13", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[13] = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_k[13] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,14", param1);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[14] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[14] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,15", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[15] = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_k[15] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,16", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[16] = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_k[16] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,17", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[17] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[17] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,18", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[18] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[18] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,19", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[19] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[19] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,20", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[20] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[20] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,21", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[21] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[21] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,22", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[22] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[22] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,23", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[23] = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_k[23] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,24", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[24] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[24] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,25", param1);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[25] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[25] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,26", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[26] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[26] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,27", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[27] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[27] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,28", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[28] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[28] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,29", param1);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[29] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[29] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,30", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[30] = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_k[30] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,31", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[31] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[31] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,32", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[32] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[32] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,33", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[33] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[33] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,34", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[34] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[34] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,35", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[35] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[35] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,36", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[36] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[36] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,37", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[37] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[37] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,38", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[38] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[38] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,39", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[39] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[39] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,40", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[40] = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_k[40] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("achievement_criteria,41", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[41] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[41] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,42", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[42] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[42] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,43", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[43] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[43] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,44", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_k[44] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[44] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_criteria,45", param1);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_k[45] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_k[45] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("intro_captions,0", false);
                 if (var2 != null) {
-                  qh.field_J[0] = dj.a(var2, false);
+                  qh.field_J[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("intro_captions,1", false);
                 if (null != var2) {
-                  qh.field_J[1] = dj.a(var2, param1);
+                  qh.field_J[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("intro_captions,2", false);
                 if (null != var2) {
-                  qh.field_J[2] = dj.a(var2, param1);
+                  qh.field_J[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("intro_captions,3", param1);
                 if (null != var2) {
-                  qh.field_J[3] = dj.a(var2, false);
+                  qh.field_J[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("intro_captions,4", false);
                 if (null != var2) {
-                  qh.field_J[4] = dj.a(var2, false);
+                  qh.field_J[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("intro_captions,5", false);
                 if (var2 != null) {
-                  qh.field_J[5] = dj.a(var2, false);
+                  qh.field_J[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("intro_captions,6", false);
                 if (var2 != null) {
-                  qh.field_J[6] = dj.a(var2, false);
+                  qh.field_J[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("intro_captions,7", param1);
                 if (var2 != null) {
-                  qh.field_J[7] = dj.a(var2, false);
+                  qh.field_J[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("intro_captions,8", false);
                 if (var2 != null) {
-                  qh.field_J[8] = dj.a(var2, param1);
+                  qh.field_J[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("instructions_pages,0", false);
                 if (var2 != null) {
-                  DungeonTooltip.field_a[0] = dj.a(var2, param1);
+                  DungeonTooltip.field_a[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("instructions_pages,1", param1);
                 if (null != var2) {
-                  DungeonTooltip.field_a[1] = dj.a(var2, false);
+                  DungeonTooltip.field_a[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_pages,2", param1);
                 if (null != var2) {
-                  DungeonTooltip.field_a[2] = dj.a(var2, false);
+                  DungeonTooltip.field_a[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_pages,3", false);
                 if (var2 != null) {
-                  DungeonTooltip.field_a[3] = dj.a(var2, false);
+                  DungeonTooltip.field_a[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_pages,4", false);
                 if (null != var2) {
-                  DungeonTooltip.field_a[4] = dj.a(var2, false);
+                  DungeonTooltip.field_a[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_pages,5", false);
                 if (var2 != null) {
-                  DungeonTooltip.field_a[5] = dj.a(var2, false);
+                  DungeonTooltip.field_a[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_pages,6", false);
                 if (var2 != null) {
-                  DungeonTooltip.field_a[6] = dj.a(var2, param1);
+                  DungeonTooltip.field_a[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("instructions_pages,7", param1);
                 if (var2 != null) {
-                  DungeonTooltip.field_a[7] = dj.a(var2, false);
+                  DungeonTooltip.field_a[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_monsterroom", false);
                 if (var2 != null) {
-                  uj.field_b = dj.a(var2, false);
+                  uj.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_traproom", false);
                 if (null != var2) {
-                  an.field_D = dj.a(var2, param1);
+                  StateStyledWidget.field_D = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("instructions_guardianroom", false);
                 if (var2 != null) {
-                  sg.field_a = dj.a(var2, false);
+                  sg.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,0", false);
                 if (null != var2) {
-                  ie.field_j[0] = dj.a(var2, false);
+                  ie.field_j[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,1", false);
                 if (null != var2) {
-                  ie.field_j[1] = dj.a(var2, false);
+                  ie.field_j[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,2", false);
                 if (var2 != null) {
-                  ie.field_j[2] = dj.a(var2, param1);
+                  ie.field_j[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("instructions_subtitles_text,3", param1);
                 if (null != var2) {
-                  ie.field_j[3] = dj.a(var2, false);
+                  ie.field_j[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,4", false);
                 if (var2 != null) {
-                  ie.field_j[4] = dj.a(var2, false);
+                  ie.field_j[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,5", false);
                 if (var2 != null) {
-                  ie.field_j[5] = dj.a(var2, false);
+                  ie.field_j[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,6", param1);
                 if (null != var2) {
-                  ie.field_j[6] = dj.a(var2, false);
+                  ie.field_j[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("instructions_subtitles_text,7", false);
                 if (var2 != null) {
-                  ie.field_j[7] = dj.a(var2, false);
+                  ie.field_j[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_welcome1,0", false);
                 if (var2 != null) {
-                  RichTextWidget.field_J[0] = dj.a(var2, false);
+                  RichTextWidget.field_J[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_welcome1,1", false);
                 if (var2 != null) {
-                  RichTextWidget.field_J[1] = dj.a(var2, param1);
+                  RichTextWidget.field_J[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_welcome2,0", param1);
                 if (null != var2) {
-                  QuickChatPhraseDefinition.field_C[0] = dj.a(var2, false);
+                  QuickChatPhraseDefinition.field_C[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_welcome2,1", false);
                 if (null != var2) {
-                  QuickChatPhraseDefinition.field_C[1] = dj.a(var2, false);
+                  QuickChatPhraseDefinition.field_C[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_raiding1,1", param1);
                 if (null != var2) {
-                  rl.field_e[1] = dj.a(var2, false);
+                  rl.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_raiding2,0", param1);
                 if (null != var2) {
-                  DiskArchiveRequest.field_J[0] = dj.a(var2, param1);
+                  DiskArchiveRequest.field_J[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_raiding2,1", false);
                 if (var2 != null) {
-                  DiskArchiveRequest.field_J[1] = dj.a(var2, false);
+                  DiskArchiveRequest.field_J[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_raiders1,1", false);
                 if (var2 != null) {
-                  DungeonBuilderScreen.field_J[1] = dj.a(var2, param1);
+                  DungeonBuilderScreen.field_J[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_raiders2,1", param1);
                 if (null != var2) {
-                  ArchiveSourceManager.field_f[1] = dj.a(var2, false);
+                  ArchiveSourceManager.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_raiders3,1", param1);
                 if (var2 != null) {
-                  KeyboardInput.field_a[1] = dj.a(var2, false);
+                  KeyboardInput.field_a[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_raiders4,0", false);
                 if (null != var2) {
-                  RaiderDefinition.field_y[0] = dj.a(var2, param1);
+                  RaiderDefinition.field_y[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_raiders4,1", false);
                 if (var2 != null) {
-                  RaiderDefinition.field_y[1] = dj.a(var2, param1);
+                  RaiderDefinition.field_y[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_rooms1,0", param1);
                 if (null != var2) {
-                  pp.field_E[0] = dj.a(var2, false);
+                  pp.field_E[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_rooms1,1", param1);
                 if (null != var2) {
-                  pp.field_E[1] = dj.a(var2, param1);
+                  pp.field_E[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_rooms2,1", param1);
                 if (var2 != null) {
-                  DungeonWidgetContainer.field_C[1] = dj.a(var2, false);
+                  DungeonWidgetContainer.field_C[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_firstroom1a,0", param1);
                 if (var2 != null) {
-                  eg.field_b[0] = dj.a(var2, param1);
+                  WeightedLruCache.field_b[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_firstroom1a,1", param1);
                 if (null != var2) {
-                  eg.field_b[1] = dj.a(var2, false);
+                  WeightedLruCache.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_firstroom1b,0", false);
                 if (null != var2) {
-                  ViewportSizingController.field_m[0] = dj.a(var2, param1);
+                  ViewportSizingController.field_m[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_firstroom1b,1", false);
                 if (var2 != null) {
-                  ViewportSizingController.field_m[1] = dj.a(var2, false);
+                  ViewportSizingController.field_m[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_firstroom2,1", false);
                 if (var2 != null) {
-                  MusicPatchNode.field_q[1] = dj.a(var2, false);
+                  MusicPatchNode.field_q[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_monster1,0", param1);
                 if (var2 != null) {
-                  rl.field_i[0] = dj.a(var2, false);
+                  rl.field_i[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_monster1,1", false);
                 if (null != var2) {
-                  rl.field_i[1] = dj.a(var2, false);
+                  rl.field_i[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_monster2,1", false);
                 if (var2 != null) {
-                  PlayerDungeonProfile.field_d[1] = dj.a(var2, false);
+                  PlayerDungeonProfile.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_monster3,1", false);
                 if (var2 != null) {
-                  le.field_c[1] = dj.a(var2, param1);
+                  le.field_c[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_strategies1,0", param1);
                 if (null != var2) {
-                  SocketArchiveNetworkClient.field_C[0] = dj.a(var2, false);
+                  SocketArchiveNetworkClient.field_C[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_strategies1,1", false);
                 if (null != var2) {
-                  SocketArchiveNetworkClient.field_C[1] = dj.a(var2, false);
+                  SocketArchiveNetworkClient.field_C[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_strategies2,1", false);
                 if (var2 != null) {
-                  MusicPatchNode.field_F[1] = dj.a(var2, param1);
+                  MusicPatchNode.field_F[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_strategies3,1", false);
                 if (null != var2) {
-                  MouseWheelInput.field_f[1] = dj.a(var2, false);
+                  MouseWheelInput.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_strategies4,1", false);
                 if (null != var2) {
-                  DualLinkNode.field_j[1] = dj.a(var2, param1);
+                  DualLinkNode.field_j[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_trap1,0", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_t[0] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_t[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_trap1,1", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_t[1] = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_t[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_trap2,1", false);
                 if (null != var2) {
-                  ka.field_d[1] = dj.a(var2, false);
+                  ka.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_guardian1,0", false);
                 if (var2 != null) {
-                  eh.field_e[0] = dj.a(var2, false);
+                  eh.field_e[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_guardian1,1", false);
                 if (null != var2) {
-                  eh.field_e[1] = dj.a(var2, param1);
+                  eh.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_guardian2,1", param1);
                 if (var2 != null) {
-                  PcmOutputWorker.field_f[1] = dj.a(var2, param1);
+                  PcmOutputWorker.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_victory,0", false);
                 if (var2 != null) {
-                  RaiderSelectionWidget.field_O[0] = dj.a(var2, param1);
+                  RaiderSelectionWidget.field_O[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_victory,1", false);
                 if (var2 != null) {
-                  RaiderSelectionWidget.field_O[1] = dj.a(var2, false);
+                  RaiderSelectionWidget.field_O[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_defeat,0", false);
                 if (var2 != null) {
-                  FullscreenFocusCanvas.field_j[0] = dj.a(var2, param1);
+                  FullscreenFocusCanvas.field_j[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_defeat,1", param1);
                 if (null != var2) {
-                  FullscreenFocusCanvas.field_j[1] = dj.a(var2, param1);
+                  FullscreenFocusCanvas.field_j[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_defeat_repeated,0", param1);
                 if (null != var2) {
-                  EditableTextField.field_S[0] = dj.a(var2, param1);
+                  EditableTextField.field_S[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_defeat_repeated,1", param1);
                 if (null != var2) {
-                  EditableTextField.field_S[1] = dj.a(var2, false);
+                  EditableTextField.field_S[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_death,0", false);
                 if (null != var2) {
-                  ProxyAuthenticationRequiredException.field_c[0] = dj.a(var2, false);
+                  ProxyAuthenticationRequiredException.field_c[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_death,1", param1);
                 if (var2 != null) {
-                  ProxyAuthenticationRequiredException.field_c[1] = dj.a(var2, false);
+                  ProxyAuthenticationRequiredException.field_c[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_hoardroom,0", false);
                 if (null != var2) {
-                  ProxySocketConnector.field_j[0] = dj.a(var2, false);
+                  ProxySocketConnector.field_j[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_hoardroom,1", false);
                 if (null != var2) {
-                  ProxySocketConnector.field_j[1] = dj.a(var2, false);
+                  ProxySocketConnector.field_j[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_abilities,0", false);
                 if (null != var2) {
-                  ArchiveProvider.field_e[0] = dj.a(var2, false);
+                  ArchiveProvider.field_e[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_abilities,1", false);
                 if (var2 != null) {
-                  ArchiveProvider.field_e[1] = dj.a(var2, param1);
+                  ArchiveProvider.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_modifiers,0", param1);
                 if (var2 != null) {
-                  AsyncUrlDownload.field_m[0] = dj.a(var2, false);
+                  AsyncUrlDownload.field_m[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_modifiers,1", param1);
                 if (var2 != null) {
-                  AsyncUrlDownload.field_m[1] = dj.a(var2, false);
+                  AsyncUrlDownload.field_m[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_raid_complete,0", false);
                 if (null != var2) {
-                  MidiPcmStream.field_M[0] = dj.a(var2, param1);
+                  MidiPcmStream.field_M[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_raid_complete,1", false);
                 if (var2 != null) {
-                  MidiPcmStream.field_M[1] = dj.a(var2, false);
+                  MidiPcmStream.field_M[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_construction1,0", param1);
                 if (var2 != null) {
-                  qh.field_E[0] = dj.a(var2, false);
+                  qh.field_E[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_construction1,1", false);
                 if (null != var2) {
-                  qh.field_E[1] = dj.a(var2, false);
+                  qh.field_E[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_construction2,1", false);
                 if (null != var2) {
-                  LabeledWidgetContainer.field_O[1] = dj.a(var2, param1);
+                  LabeledWidgetContainer.field_O[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_placeroom1,1", false);
                 if (var2 != null) {
-                  TextLineMetrics.field_e[1] = dj.a(var2, false);
+                  TextLineMetrics.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_placeroom2,1", param1);
                 if (null != var2) {
-                  uo.field_g[1] = dj.a(var2, false);
+                  uo.field_g[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_stable1,0", false);
                 if (null != var2) {
-                  DefaultTextWidgetRenderer.field_n[0] = dj.a(var2, false);
+                  DefaultTextWidgetRenderer.field_n[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_stable1,1", false);
                 if (null != var2) {
-                  DefaultTextWidgetRenderer.field_n[1] = dj.a(var2, param1);
+                  DefaultTextWidgetRenderer.field_n[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_stable2,1", false);
                 if (null != var2) {
-                  fj.field_a[1] = dj.a(var2, false);
+                  fj.field_a[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_stable3,1", false);
                 if (null != var2) {
-                  k.field_a[1] = dj.a(var2, false);
+                  k.field_a[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_stable_noraider,1", false);
                 if (var2 != null) {
-                  rn.field_g[1] = dj.a(var2, false);
+                  rn.field_g[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_end_justplay,0", param1);
                 if (null != var2) {
-                  GameAppletShell.field_e[0] = dj.a(var2, false);
+                  GameAppletShell.field_e[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_end_justplay,1", false);
                 if (var2 != null) {
-                  GameAppletShell.field_e[1] = dj.a(var2, false);
+                  GameAppletShell.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_dragonsofrenown1,0", false);
                 if (var2 != null) {
-                  ArchiveRequest.field_A[0] = dj.a(var2, false);
+                  ArchiveRequest.field_A[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_dragonsofrenown1,1", param1);
                 if (var2 != null) {
-                  ArchiveRequest.field_A[1] = dj.a(var2, false);
+                  ArchiveRequest.field_A[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_dragonsofrenown2,1", false);
                 if (var2 != null) {
-                  qd.field_e[1] = dj.a(var2, param1);
+                  qd.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_dragonsofrenown3,1", false);
                 if (var2 != null) {
-                  BufferedSocket.field_k[1] = dj.a(var2, false);
+                  BufferedSocket.field_k[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_dragonsofrenown4,1", false);
                 if (null != var2) {
-                  ByteStorage.field_b[1] = dj.a(var2, false);
+                  ByteStorage.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tutorial_selectraiders,1", param1);
                 if (var2 != null) {
-                  SocketArchiveNetworkClient.field_A[1] = dj.a(var2, param1);
+                  SocketArchiveNetworkClient.field_A[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tutorial_justplay_warning", param1);
                 if (null != var2) {
-                  ub.field_r = dj.a(var2, false);
+                  ub.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("goblin_runt", param1);
                 if (null != var2) {
-                  d.field_a = dj.a(var2, param1);
+                  d.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("saurus_spawn", false);
                 if (null != var2) {
-                  ValidationStatusIcon.field_J = dj.a(var2, false);
+                  ValidationStatusIcon.field_J = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("goblin_cleaver", false);
                 if (null != var2) {
-                  ub.field_l = dj.a(var2, false);
+                  ub.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("orc_warrior", false);
                 if (null != var2) {
-                  FrameTimer.field_a = dj.a(var2, false);
+                  FrameTimer.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("witch", false);
                 if (var2 != null) {
-                  ml.field_c = dj.a(var2, false);
+                  ml.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("beastman", param1);
                 if (null != var2) {
-                  DungeonAssault.field_J = dj.a(var2, param1);
+                  DungeonAssault.field_J = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("saurus_slink", false);
                 if (var2 != null) {
-                  fb.field_b = dj.a(var2, param1);
+                  fb.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("mercenary_knight", false);
                 if (var2 != null) {
-                  jl.field_b = dj.a(var2, false);
+                  jl.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("priest", false);
                 if (null != var2) {
-                  StandardContentDialog.field_Cb = dj.a(var2, false);
+                  StandardContentDialog.field_Cb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("orc_blademaster", false);
                 if (null != var2) {
-                  Bzip2State.field_H = dj.a(var2, false);
+                  Bzip2State.field_H = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("goblin_scout", false);
                 if (null != var2) {
-                  LoginPanel.field_W = dj.a(var2, false);
+                  LoginPanel.field_W = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("necromancer", false);
                 if (null != var2) {
-                  df.field_g = dj.a(var2, param1);
+                  df.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ogre_thug", false);
                 if (var2 != null) {
-                  SaveChangesDialog.field_v = dj.a(var2, false);
+                  SaveChangesDialog.field_v = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("enchantress", false);
                 if (null != var2) {
-                  ok.field_jb = dj.a(var2, false);
+                  ok.field_jb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("saurus_warrior", false);
                 if (null != var2) {
-                  AlphaWidgetContainer.field_I = dj.a(var2, false);
+                  AlphaWidgetContainer.field_I = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("orc_shaman", false);
                 if (null != var2) {
-                  ik.field_d = dj.a(var2, false);
+                  ik.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("cave_troll", false);
                 if (var2 != null) {
-                  ua.field_d = dj.a(var2, false);
+                  ua.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("northman_ranger", false);
                 if (var2 != null) {
-                  oa.field_i = dj.a(var2, false);
+                  oa.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("dwarf_renegade", false);
                 if (null != var2) {
-                  MenuSelectionInput.field_c = dj.a(var2, false);
+                  MenuSelectionInput.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("thief", false);
             }
             void loadAdventurerAndAbilityDescriptions() throws java.lang.RuntimeException {
                 if (null != var2) {
-                  DungeonSoundEffectPlayback.field_l = dj.a(var2, false);
+                  DungeonSoundEffectPlayback.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("zealot", false);
                 if (var2 != null) {
-                  bo.field_Mb = dj.a(var2, param1);
+                  bo.field_Mb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("dark_elf_assassin", false);
                 if (var2 != null) {
-                  op.field_b = dj.a(var2, false);
+                  op.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("berserker", false);
                 if (null != var2) {
-                  SaveChangesDialog.field_p = dj.a(var2, false);
+                  SaveChangesDialog.field_p = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ogre_brute", false);
                 if (var2 != null) {
-                  sp.field_f = dj.a(var2, false);
+                  sp.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("spy", false);
                 if (var2 != null) {
-                  hp.field_d = dj.a(var2, param1);
+                  hp.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("shapeshifter", false);
                 if (null != var2) {
-                  mp.field_g = dj.a(var2, false);
+                  mp.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("black_knight", param1);
                 if (var2 != null) {
-                  RaidSetupAndResultsDialog.field_m = dj.a(var2, false);
+                  RaidSetupAndResultsDialog.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("minotaur", false);
                 if (var2 != null) {
-                  uf.field_c = dj.a(var2, param1);
+                  uf.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("warlock", false);
                 if (null != var2) {
-                  ImageProducerRasterBuffer.field_i = dj.a(var2, param1);
+                  ImageProducerRasterBuffer.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("death_knight", param1);
                 if (var2 != null) {
-                  PlainTextTooltip.field_k = dj.a(var2, param1);
+                  PlainTextTooltip.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("chaos_champion", false);
                 if (var2 != null) {
-                  RaiderRecruitmentScreen.field_v = dj.a(var2, param1);
+                  RaiderRecruitmentScreen.field_v = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("centaur", false);
                 if (var2 != null) {
-                  gh.field_e = dj.a(var2, param1);
+                  gh.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("daemonette", false);
                 if (var2 != null) {
-                  sg.field_f = dj.a(var2, false);
+                  sg.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("dryad", false);
                 if (null != var2) {
-                  UiWidget.field_r = dj.a(var2, false);
+                  UiWidget.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("none", false);
                 if (null != var2) {
-                  ic.field_A = dj.a(var2, false);
+                  ic.field_A = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("unknown", false);
                 if (var2 != null) {
-                  ie.field_n = dj.a(var2, param1);
+                  ie.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("hoard", false);
                 if (null != var2) {
-                  RegistrationAgreementPane.field_S = dj.a(var2, false);
+                  RegistrationAgreementPane.field_S = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("entrance", param1);
                 if (null != var2) {
-                  ProgressDialog.field_mb = dj.a(var2, param1);
+                  ProgressDialog.field_mb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("pit", false);
                 if (var2 != null) {
-                  DungeonRaidScreen.field_F = dj.a(var2, false);
+                  DungeonRaidScreen.field_F = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("snakes", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_m = dj.a(var2, false);
+                  FindDragonDialog.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("nails", false);
                 if (var2 != null) {
-                  i.field_w = dj.a(var2, false);
+                  i.field_w = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("hidden_pit", false);
                 if (null != var2) {
-                  oh.field_q = dj.a(var2, param1);
+                  oh.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("teleport", param1);
                 if (var2 != null) {
-                  ld.field_h = dj.a(var2, false);
+                  ld.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("hidden_nails", param1);
                 if (null != var2) {
-                  FullscreenStatusDialog.field_mb = dj.a(var2, false);
+                  FullscreenStatusDialog.field_mb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("bottomless_pit", false);
                 if (null != var2) {
-                  HorizontalScrollbar.field_z = dj.a(var2, false);
+                  HorizontalScrollbar.field_z = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("crusher", false);
                 if (null != var2) {
-                  DualLinkNode.field_u = dj.a(var2, false);
+                  DualLinkNode.field_u = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("hidden_darts", false);
                 if (var2 != null) {
-                  sm.field_a = dj.a(var2, false);
+                  sm.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("whirling_blades", false);
                 if (null != var2) {
-                  NanoFrameTimer.field_o = dj.a(var2, false);
+                  NanoFrameTimer.field_o = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("poison_gas", false);
                 if (null != var2) {
-                  ea.field_b = dj.a(var2, param1);
+                  ea.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("giant_rats", false);
                 if (null != var2) {
-                  cp.field_O = dj.a(var2, param1);
+                  cp.field_O = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("rot_worms", false);
                 if (null != var2) {
-                  cb.field_c = dj.a(var2, false);
+                  cb.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("troglodytes", false);
                 if (null != var2) {
-                  AccountCreationResultPanel.field_Ub = dj.a(var2, false);
+                  AccountCreationResultPanel.field_Ub = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("giant_snake", false);
                 if (var2 != null) {
-                  ProgressDialog.field_rb = dj.a(var2, false);
+                  ProgressDialog.field_rb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("giant_spider", false);
                 if (null != var2) {
-                  VerticalScrollbar.field_G = dj.a(var2, param1);
+                  VerticalScrollbar.field_G = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("skeleton_sentinels", false);
                 if (var2 != null) {
-                  MusicPatchPcmStream.field_p = dj.a(var2, param1);
+                  MusicPatchPcmStream.field_p = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("corrosive_slime", false);
                 if (null != var2) {
-                  NameSuggestionsPanel.field_P = dj.a(var2, false);
+                  NameSuggestionsPanel.field_P = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("razor_construct", param1);
                 if (var2 != null) {
-                  jj.field_a = dj.a(var2, false);
+                  jj.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("rabid_wolf", param1);
                 if (var2 != null) {
-                  g.field_Kb = dj.a(var2, param1);
+                  g.field_Kb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("vampire_bats", false);
                 if (var2 != null) {
-                  OverheadDungeonViewport.field_i = dj.a(var2, false);
+                  OverheadDungeonViewport.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("imp", param1);
                 if (var2 != null) {
-                  AccountCreationResultPanel.field_Vb = dj.a(var2, false);
+                  AccountCreationResultPanel.field_Vb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("stone_golem", false);
                 if (var2 != null) {
-                  wf.field_v = dj.a(var2, false);
+                  wf.field_v = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("spectre", false);
                 if (null != var2) {
-                  RaiderRecruitmentScreen.field_s = dj.a(var2, false);
+                  RaiderRecruitmentScreen.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("banshee", false);
                 if (var2 != null) {
-                  DiskCacheWorker.field_a = dj.a(var2, param1);
+                  DiskCacheWorker.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("raging_beast", param1);
                 if (null != var2) {
-                  Raider.field_h = dj.a(var2, param1);
+                  Raider.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("basilisk", param1);
                 if (null != var2) {
-                  field_q = dj.a(var2, param1);
+                  field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("pit_demon", false);
                 if (null != var2) {
-                  MusicPatch.field_i = dj.a(var2, param1);
+                  MusicPatch.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("vampire_lord", false);
                 if (null != var2) {
-                  ea.field_a = dj.a(var2, false);
+                  ea.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("hell_beast", false);
                 if (var2 != null) {
-                  ImageProducerRasterBuffer.field_q = dj.a(var2, param1);
+                  ImageProducerRasterBuffer.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("demon_lord", false);
                 if (var2 != null) {
-                  FrameTimer.field_b = dj.a(var2, false);
+                  FrameTimer.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tripwire_bell", param1);
                 if (var2 != null) {
-                  mi.field_b = dj.a(var2, param1);
+                  mi.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("hall_of_glass", param1);
                 if (null != var2) {
-                  nj.field_d = dj.a(var2, false);
+                  nj.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("magical_guardian_room", false);
                 if (null != var2) {
-                  DualLinkNode.field_s = dj.a(var2, false);
+                  DualLinkNode.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_goblin_runt", false);
                 if (var2 != null) {
-                  FullscreenStatusDialog.field_lb = dj.a(var2, false);
+                  FullscreenStatusDialog.field_lb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_saurus_spawn", false);
                 if (var2 != null) {
-                  a.field_p = dj.a(var2, false);
+                  a.field_p = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_goblin_cleaver", false);
                 if (null != var2) {
-                  mm.field_m = dj.a(var2, false);
+                  mm.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_orc_warrior", false);
                 if (var2 != null) {
-                  fm.field_d = dj.a(var2, false);
+                  fm.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_witch", param1);
                 if (var2 != null) {
-                  fj.field_c = dj.a(var2, false);
+                  fj.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_beastman", false);
                 if (null != var2) {
-                  gh.field_j = dj.a(var2, false);
+                  gh.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_saurus_slink", false);
                 if (var2 != null) {
-                  NetworkGameClient.field_t = dj.a(var2, param1);
+                  NetworkGameClient.field_t = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_mercenary_knight", false);
                 if (null != var2) {
-                  RaiderSelectionWidget.field_ab = dj.a(var2, param1);
+                  RaiderSelectionWidget.field_ab = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_priest", false);
                 if (null != var2) {
-                  RaiderDetailsTooltip.field_h = dj.a(var2, false);
+                  RaiderDetailsTooltip.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_orc_blademaster", param1);
                 if (var2 != null) {
-                  tb.field_h = dj.a(var2, false);
+                  tb.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_goblin_scout", false);
                 if (null != var2) {
-                  StripedProgressWidget.field_Q = dj.a(var2, param1);
+                  StripedProgressWidget.field_Q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_necromancer", false);
                 if (var2 != null) {
-                  lg.field_r = dj.a(var2, false);
+                  lg.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_ogre_thug", false);
                 if (null != var2) {
-                  ba.field_a = dj.a(var2, param1);
+                  RememberedLoginMethod.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_enchantress", false);
                 if (var2 != null) {
-                  a.field_l = dj.a(var2, false);
+                  a.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_saurus_warrior", false);
                 if (null != var2) {
-                  df.field_f = dj.a(var2, false);
+                  df.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_orc_shaman", false);
                 if (var2 != null) {
-                  ik.field_c = dj.a(var2, false);
+                  ik.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_cave_troll", param1);
                 if (null != var2) {
-                  RaiderDefinition.field_n = dj.a(var2, false);
+                  RaiderDefinition.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_northman_ranger", false);
                 if (var2 != null) {
-                  oe.field_p = dj.a(var2, false);
+                  oe.field_p = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_dwarf_renegade", false);
                 if (var2 != null) {
-                  ta.field_h = dj.a(var2, false);
+                  ta.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_thief", false);
                 if (var2 != null) {
-                  DungeonTileState.field_k = dj.a(var2, param1);
+                  DungeonTileState.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_zealot", false);
                 if (var2 != null) {
-                  DungeonConfirmationDialog.field_q = dj.a(var2, false);
+                  DungeonConfirmationDialog.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_dark_elf_assassin", false);
                 if (var2 != null) {
-                  AgeValidator.field_r = dj.a(var2, false);
+                  AgeValidator.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_berserker", param1);
                 if (var2 != null) {
-                  gh.field_b = dj.a(var2, false);
+                  gh.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_ogre_brute", false);
                 if (var2 != null) {
-                  dk.field_a = dj.a(var2, false);
+                  dk.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_spy", false);
                 if (var2 != null) {
-                  hc.field_g = dj.a(var2, param1);
+                  hc.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_shapeshifter", param1);
                 if (var2 != null) {
-                  MarkerSliderWidget.field_M = dj.a(var2, false);
+                  MarkerSliderWidget.field_M = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_black_knight", false);
                 if (var2 != null) {
-                  DelegatingCanvas.field_l = dj.a(var2, false);
+                  DelegatingCanvas.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_minotaur", false);
                 if (var2 != null) {
-                  jm.field_g = dj.a(var2, param1);
+                  jm.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_warlock", false);
                 if (null != var2) {
-                  IterableNodeHashTable.field_c = dj.a(var2, false);
+                  IterableNodeHashTable.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_death_knight", false);
                 if (null != var2) {
-                  kj.field_i = dj.a(var2, false);
+                  kj.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_chaos_champion", false);
                 if (null != var2) {
-                  no.field_b = dj.a(var2, param1);
+                  no.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_centaur", false);
                 if (null != var2) {
-                  oo.field_e = dj.a(var2, false);
+                  oo.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_daemonette", param1);
                 if (var2 != null) {
-                  AccountServiceResult.field_b = dj.a(var2, false);
+                  AccountServiceResult.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_dryad", param1);
                 if (var2 != null) {
-                  jd.field_n = dj.a(var2, false);
+                  jd.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_none", false);
                 if (var2 != null) {
-                  ResourceArchive.field_a = dj.a(var2, param1);
+                  ResourceArchive.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_unknown", false);
                 if (var2 != null) {
-                  s.field_c = dj.a(var2, false);
+                  s.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_pit", false);
                 if (null != var2) {
-                  SocketConnector.field_e = dj.a(var2, false);
+                  SocketConnector.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_snakes", false);
                 if (var2 != null) {
-                  fj.field_b = dj.a(var2, false);
+                  fj.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_nails", false);
                 if (null != var2) {
-                  fn.field_j = dj.a(var2, false);
+                  fn.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_hidden_pit", false);
                 if (var2 != null) {
-                  RichTextWidget.field_L = dj.a(var2, false);
+                  RichTextWidget.field_L = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_teleport", false);
                 if (var2 != null) {
-                  to.field_f = dj.a(var2, false);
+                  to.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_hidden_nails", param1);
                 if (var2 != null) {
-                  LoginCredentials.field_j = dj.a(var2, false);
+                  LoginCredentials.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_bottomless_pit", param1);
                 if (var2 != null) {
-                  fa.field_k = dj.a(var2, param1);
+                  fa.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_crusher", false);
                 if (var2 != null) {
-                  dm.field_b = dj.a(var2, false);
+                  dm.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_hidden_darts", false);
                 if (var2 != null) {
-                  PlainTextTooltip.field_i = dj.a(var2, false);
+                  PlainTextTooltip.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_whirling_blades", false);
                 if (var2 != null) {
-                  nb.field_c = dj.a(var2, false);
+                  nb.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_poison_gas", param1);
                 if (var2 != null) {
-                  cp.field_P = dj.a(var2, false);
+                  cp.field_P = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_giant_rats", false);
                 if (null != var2) {
-                  il.field_b = dj.a(var2, false);
+                  il.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_rot_worms", false);
                 if (null != var2) {
-                  ul.field_a = dj.a(var2, false);
+                  ul.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_troglodytes", false);
                 if (var2 != null) {
-                  rn.field_f = dj.a(var2, param1);
+                  rn.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_giant_snake", false);
                 if (var2 != null) {
-                  ke.field_a = dj.a(var2, false);
+                  ke.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_giant_spider", false);
                 if (var2 != null) {
-                  li.field_d = dj.a(var2, false);
+                  li.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_skeleton_sentinels", false);
                 if (null != var2) {
-                  ValidationStatusWidget.field_Y = dj.a(var2, false);
+                  ValidationStatusWidget.field_Y = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_corrosive_slime", false);
                 if (null != var2) {
-                  bc.field_c = dj.a(var2, false);
+                  bc.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_razor_construct", param1);
                 if (null != var2) {
-                  qh.field_D = dj.a(var2, false);
+                  qh.field_D = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_rabid_wolf", false);
                 if (var2 != null) {
-                  f.field_e = dj.a(var2, param1);
+                  f.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_vampire_bats", false);
                 if (var2 != null) {
-                  ScrollableWidgetContainer.field_R = dj.a(var2, false);
+                  ScrollableWidgetContainer.field_R = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_imp", param1);
                 if (var2 != null) {
-                  CachedArchiveSource.field_n = dj.a(var2, false);
+                  CachedArchiveSource.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_stone_golem", false);
                 if (var2 != null) {
-                  ProgressDialog.field_lb = dj.a(var2, false);
+                  ProgressDialog.field_lb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_spectre", param1);
                 if (var2 != null) {
-                  om.field_e = dj.a(var2, false);
+                  om.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_banshee", false);
                 if (var2 != null) {
-                  mj.field_c = dj.a(var2, false);
+                  mj.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_raging_beast", param1);
                 if (var2 != null) {
-                  pe.field_k = dj.a(var2, false);
+                  pe.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_basilisk", param1);
                 if (var2 != null) {
-                  jm.field_d = dj.a(var2, false);
+                  jm.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_pit_demon", false);
                 if (var2 != null) {
-                  ResizableModalDialog.field_eb = dj.a(var2, false);
+                  ResizableModalDialog.field_eb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_vampire_lord", false);
                 if (null != var2) {
-                  an.field_x = dj.a(var2, false);
+                  StateStyledWidget.field_x = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_hell_beast", false);
                 if (null != var2) {
-                  sm.field_b = dj.a(var2, false);
+                  sm.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_demon_lord", param1);
                 if (null != var2) {
-                  NanoFrameTimer.field_f = dj.a(var2, param1);
+                  NanoFrameTimer.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_tripwire_bell", param1);
                 if (null != var2) {
-                  AccountCreationResultPanel.field_Nb = dj.a(var2, false);
+                  AccountCreationResultPanel.field_Nb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("desc_hall_of_glass", false);
                 if (null != var2) {
-                  TextLineMetrics.field_a = dj.a(var2, param1);
+                  TextLineMetrics.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("desc_magical_guardian_room", false);
                 if (null != var2) {
-                  ic.field_z = dj.a(var2, param1);
+                  ic.field_z = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tip_nails", false);
                 if (null != var2) {
-                  gm.field_e = dj.a(var2, false);
+                  gm.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_teleport", false);
                 if (var2 != null) {
-                  FullscreenFocusCanvas.field_a = dj.a(var2, false);
+                  FullscreenFocusCanvas.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_hidden_nails", param1);
                 if (null != var2) {
-                  dl.field_c = dj.a(var2, false);
+                  dl.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_bottomless_pit", param1);
                 if (var2 != null) {
-                  QuickChatPhraseDefinition.field_w = dj.a(var2, param1);
+                  QuickChatPhraseDefinition.field_w = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tip_lethal", param1);
                 if (var2 != null) {
-                  dj.a(var2, false);
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_hidden_darts", false);
                 if (var2 != null) {
-                  fb.field_e = dj.a(var2, false);
+                  fb.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_whirling_blades", false);
                 if (null != var2) {
-                  NodeHashTableIterator.field_e = dj.a(var2, false);
+                  NodeHashTableIterator.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_rot_worms", false);
                 if (null != var2) {
-                  vc.field_a = dj.a(var2, false);
+                  vc.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_skeleton_sentinels", param1);
                 if (var2 != null) {
-                  PlayerDungeonProfile.field_x = dj.a(var2, false);
+                  PlayerDungeonProfile.field_x = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_corrosive_slime", false);
                 if (var2 != null) {
-                  fm.field_l = dj.a(var2, false);
+                  fm.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_razor_construct", false);
                 if (var2 != null) {
-                  ub.field_m = dj.a(var2, false);
+                  ub.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_rabid_wolf", false);
                 if (var2 != null) {
-                  lg.field_e = dj.a(var2, false);
+                  lg.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_vampire_bats", false);
                 if (var2 != null) {
-                  df.field_b = dj.a(var2, param1);
+                  df.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tip_stone_golem", false);
                 if (null != var2) {
-                  ko.field_w = dj.a(var2, false);
+                  ko.field_w = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_spectre", param1);
                 if (null != var2) {
-                  EmailFormatValidator.field_p = dj.a(var2, false);
+                  EmailFormatValidator.field_p = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_banshee", param1);
                 if (var2 != null) {
-                  MarkerSliderWidget.field_L = dj.a(var2, param1);
+                  MarkerSliderWidget.field_L = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("tip_vampire_lord", false);
                 if (var2 != null) {
-                  DungeonTileState.field_b = dj.a(var2, false);
+                  DungeonTileState.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_demon_lord", param1);
                 if (var2 != null) {
-                  tk.field_b = dj.a(var2, false);
+                  tk.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_tripwire_bell", false);
                 if (var2 != null) {
-                  LoginCredentials.field_d = dj.a(var2, false);
+                  LoginCredentials.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_hall_of_glass", param1);
                 if (var2 != null) {
-                  eg.field_g = dj.a(var2, false);
+                  WeightedLruCache.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("tip_magical_guardian_room", false);
                 if (var2 != null) {
-                  DequeWidgetContainer.field_J = dj.a(var2, param1);
+                  DequeWidgetContainer.field_J = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_pitimmunity,0", false);
                 if (var2 != null) {
-                  ao.field_i[0] = dj.a(var2, param1);
+                  ao.field_i[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_pitimmunity,1", false);
                 if (null != var2) {
-                  ao.field_i[1] = dj.a(var2, false);
+                  ao.field_i[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_boostdef,0", param1);
                 if (var2 != null) {
-                  bo.field_Gb[0] = dj.a(var2, false);
+                  bo.field_Gb[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_boostdef,1", false);
                 if (var2 != null) {
-                  bo.field_Gb[1] = dj.a(var2, false);
+                  bo.field_Gb[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_boostsneak,0", false);
                 if (null != var2) {
-                  oa.field_g[0] = dj.a(var2, false);
+                  oa.field_g[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_boostsneak,1", false);
                 if (null != var2) {
-                  oa.field_g[1] = dj.a(var2, false);
+                  oa.field_g[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_tough,0", param1);
                 if (null != var2) {
-                  vc.field_d[0] = dj.a(var2, false);
+                  vc.field_d[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_tough,1", false);
                 if (var2 != null) {
-                  vc.field_d[1] = dj.a(var2, param1);
+                  vc.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_retreat,0", false);
                 if (var2 != null) {
-                  up.field_c[0] = dj.a(var2, false);
+                  up.field_c[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_retreat,1", param1);
                 if (var2 != null) {
-                  up.field_c[1] = dj.a(var2, false);
+                  up.field_c[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_sacrifice_green,0", false);
                 if (var2 != null) {
-                  lg.field_d[0] = dj.a(var2, false);
+                  lg.field_d[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_sacrifice_green,1", false);
                 if (null != var2) {
-                  lg.field_d[1] = dj.a(var2, false);
+                  lg.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_thief,0", param1);
                 if (null != var2) {
-                  qj.field_f[0] = dj.a(var2, false);
+                  qj.field_f[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_thief,1", false);
                 if (var2 != null) {
-                  qj.field_f[1] = dj.a(var2, param1);
+                  qj.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_summon,0", param1);
                 if (var2 != null) {
-                  jm.field_a[0] = dj.a(var2, false);
+                  jm.field_a[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_summon,1", false);
                 if (var2 != null) {
-                  jm.field_a[1] = dj.a(var2, false);
+                  jm.field_a[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_revive,0", param1);
                 if (var2 != null) {
-                  DefaultTextWidgetRenderer.field_h[0] = dj.a(var2, false);
+                  DefaultTextWidgetRenderer.field_h[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_revive,1", false);
                 if (null != var2) {
-                  DefaultTextWidgetRenderer.field_h[1] = dj.a(var2, false);
+                  DefaultTextWidgetRenderer.field_h[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_circumvent,0", false);
                 if (var2 != null) {
-                  HuffmanDecoder.field_d[0] = dj.a(var2, false);
+                  HuffmanDecoder.field_d[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_circumvent,1", false);
                 if (null != var2) {
-                  HuffmanDecoder.field_d[1] = dj.a(var2, false);
+                  HuffmanDecoder.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_scout,0", false);
                 if (var2 != null) {
-                  li.field_f[0] = dj.a(var2, false);
+                  li.field_f[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_scout,1", false);
                 if (null != var2) {
-                  li.field_f[1] = dj.a(var2, param1);
+                  li.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_spy,0", false);
                 if (null != var2) {
-                  sp.field_g[0] = dj.a(var2, false);
+                  sp.field_g[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_spy,1", false);
                 if (var2 != null) {
-                  sp.field_g[1] = dj.a(var2, param1);
+                  sp.field_g[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_glamour,0", false);
                 if (null != var2) {
-                  RaiderSelectionWidget.field_P[0] = dj.a(var2, param1);
+                  RaiderSelectionWidget.field_P[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_glamour,1", false);
                 if (null != var2) {
-                  RaiderSelectionWidget.field_P[1] = dj.a(var2, false);
+                  RaiderSelectionWidget.field_P[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_intimidate,0", param1);
                 if (null != var2) {
-                  ModalDialog.field_N[0] = dj.a(var2, false);
+                  ModalDialog.field_N[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_intimidate,1", param1);
                 if (null != var2) {
-                  ModalDialog.field_N[1] = dj.a(var2, false);
+                  ModalDialog.field_N[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_ferocity,0", false);
                 if (var2 != null) {
-                  DualLinkNode.field_t[0] = dj.a(var2, false);
+                  DualLinkNode.field_t[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_ferocity,1", false);
                 if (null != var2) {
-                  DualLinkNode.field_t[1] = dj.a(var2, false);
+                  DualLinkNode.field_t[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_firststrike,0", param1);
                 if (null != var2) {
-                  an.field_F[0] = dj.a(var2, param1);
+                  StateStyledWidget.field_F[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_firststrike,1", false);
                 if (null != var2) {
-                  an.field_F[1] = dj.a(var2, false);
+                  StateStyledWidget.field_F[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_fragility,0", false);
                 if (var2 != null) {
-                  ob.field_oc[0] = dj.a(var2, false);
+                  ob.field_oc[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_fragility,1", false);
                 if (var2 != null) {
-                  ob.field_oc[1] = dj.a(var2, false);
+                  ob.field_oc[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_armoured,0", false);
                 if (var2 != null) {
-                  DungeonWidgetContainer.field_z[0] = dj.a(var2, param1);
+                  DungeonWidgetContainer.field_z[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_armoured,1", param1);
                 if (var2 != null) {
-                  DungeonWidgetContainer.field_z[1] = dj.a(var2, false);
+                  DungeonWidgetContainer.field_z[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_fireimmunity,0", false);
                 if (null != var2) {
-                  BoundedRandomAccessFile.field_f[0] = dj.a(var2, false);
+                  BoundedRandomAccessFile.field_f[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_fireimmunity,1", false);
                 if (var2 != null) {
-                  BoundedRandomAccessFile.field_f[1] = dj.a(var2, false);
+                  BoundedRandomAccessFile.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_immortal,0", false);
                 if (var2 != null) {
-                  vb.field_b[0] = dj.a(var2, false);
+                  vb.field_b[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_immortal,1", false);
                 if (null != var2) {
-                  vb.field_b[1] = dj.a(var2, false);
+                  vb.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_chaos_champion,0", false);
                 if (null != var2) {
-                  ob.field_Rb[0] = dj.a(var2, false);
+                  ob.field_Rb[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_chaos_champion,1", false);
                 if (var2 != null) {
-                  ob.field_Rb[1] = dj.a(var2, false);
+                  ob.field_Rb[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_fickle,0", param1);
                 if (null != var2) {
-                  pm.field_k[0] = dj.a(var2, param1);
+                  pm.field_k[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_fickle,1", false);
                 if (null != var2) {
-                  pm.field_k[1] = dj.a(var2, false);
+                  pm.field_k[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_redistribute,0", false);
                 if (var2 != null) {
-                  RadialSelectorWidget.field_S[0] = dj.a(var2, false);
+                  RadialSelectorWidget.field_S[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_redistribute,1", param1);
                 if (var2 != null) {
-                  RadialSelectorWidget.field_S[1] = dj.a(var2, param1);
+                  RadialSelectorWidget.field_S[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_pitimmunity_brief,0", param1);
                 if (null != var2) {
-                  IntrusiveNode.field_f[0] = dj.a(var2, false);
+                  IntrusiveNode.field_f[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_pitimmunity_brief,1", false);
                 if (null != var2) {
-                  IntrusiveNode.field_f[1] = dj.a(var2, false);
+                  IntrusiveNode.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_boostdef_brief,0", false);
                 if (var2 != null) {
-                  ProxySocketConnector.field_l[0] = dj.a(var2, false);
+                  ProxySocketConnector.field_l[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_boostdef_brief,1", false);
                 if (var2 != null) {
-                  ProxySocketConnector.field_l[1] = dj.a(var2, param1);
+                  ProxySocketConnector.field_l[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_boostsneak_brief,0", false);
                 if (var2 != null) {
-                  rp.field_b[0] = dj.a(var2, param1);
+                  rp.field_b[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_boostsneak_brief,1", false);
                 if (var2 != null) {
-                  rp.field_b[1] = dj.a(var2, false);
+                  rp.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_tough_brief,0", false);
                 if (var2 != null) {
-                  BufferedSocket.field_f[0] = dj.a(var2, param1);
+                  BufferedSocket.field_f[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_tough_brief,1", false);
                 if (null != var2) {
-                  BufferedSocket.field_f[1] = dj.a(var2, param1);
+                  BufferedSocket.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_retreat_brief,0", false);
                 if (var2 != null) {
-                  DropTargetWidgetContainer.field_H[0] = dj.a(var2, false);
+                  DropTargetWidgetContainer.field_H[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_retreat_brief,1", false);
                 if (null != var2) {
-                  DropTargetWidgetContainer.field_H[1] = dj.a(var2, param1);
+                  DropTargetWidgetContainer.field_H[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_sacrifice_green_brief,0", false);
                 if (var2 != null) {
-                  ArchiveNetworkClient.field_l[0] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_l[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_sacrifice_green_brief,1", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_l[1] = dj.a(var2, false);
+                  ArchiveNetworkClient.field_l[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_thief_brief,0", false);
                 if (var2 != null) {
-                  al.field_i[0] = dj.a(var2, param1);
+                  al.field_i[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_thief_brief,1", false);
                 if (null != var2) {
-                  al.field_i[1] = dj.a(var2, false);
+                  al.field_i[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_summon_brief,0", false);
                 if (var2 != null) {
-                  hk.field_d[0] = dj.a(var2, false);
+                  hk.field_d[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_summon_brief,1", false);
                 if (var2 != null) {
-                  hk.field_d[1] = dj.a(var2, false);
+                  hk.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_revive_brief,0", param1);
                 if (null != var2) {
-                  rp.field_f[0] = dj.a(var2, false);
+                  rp.field_f[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_revive_brief,1", param1);
                 if (var2 != null) {
-                  rp.field_f[1] = dj.a(var2, false);
+                  rp.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_circumvent_brief,0", false);
                 if (var2 != null) {
-                  SocketConnector.field_b[0] = dj.a(var2, false);
+                  SocketConnector.field_b[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_circumvent_brief,1", false);
                 if (var2 != null) {
-                  SocketConnector.field_b[1] = dj.a(var2, false);
+                  SocketConnector.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_scout_brief,0", false);
                 if (var2 != null) {
-                  NameSuggestionsPanel.field_K[0] = dj.a(var2, param1);
+                  NameSuggestionsPanel.field_K[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_scout_brief,1", false);
                 if (var2 != null) {
-                  NameSuggestionsPanel.field_K[1] = dj.a(var2, false);
+                  NameSuggestionsPanel.field_K[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_spy_brief,0", false);
                 if (null != var2) {
-                  RichTextLayout.field_n[0] = dj.a(var2, param1);
+                  RichTextLayout.field_n[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_spy_brief,1", false);
                 if (null != var2) {
-                  RichTextLayout.field_n[1] = dj.a(var2, false);
+                  RichTextLayout.field_n[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_glamour_brief,0", false);
                 if (null != var2) {
-                  gl.field_Kb[0] = dj.a(var2, false);
+                  gl.field_Kb[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_glamour_brief,1", false);
                 if (null != var2) {
-                  gl.field_Kb[1] = dj.a(var2, false);
+                  gl.field_Kb[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_intimidate_brief,0", false);
                 if (var2 != null) {
-                  uf.field_d[0] = dj.a(var2, param1);
+                  uf.field_d[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_intimidate_brief,1", param1);
                 if (null != var2) {
-                  uf.field_d[1] = dj.a(var2, false);
+                  uf.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_ferocity_brief,0", param1);
                 if (null != var2) {
-                  mi.field_a[0] = dj.a(var2, false);
+                  mi.field_a[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_ferocity_brief,1", false);
                 if (var2 != null) {
-                  mi.field_a[1] = dj.a(var2, false);
+                  mi.field_a[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_firststrike_brief,0", false);
                 if (null != var2) {
-                  dm.field_e[0] = dj.a(var2, false);
+                  dm.field_e[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_firststrike_brief,1", param1);
                 if (var2 != null) {
-                  dm.field_e[1] = dj.a(var2, false);
+                  dm.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_fragility_brief,0", param1);
                 if (var2 != null) {
-                  to.field_b[0] = dj.a(var2, false);
+                  to.field_b[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_fragility_brief,1", false);
                 if (var2 != null) {
-                  to.field_b[1] = dj.a(var2, false);
+                  to.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_armoured_brief,0", false);
                 if (null != var2) {
-                  DungeonWidget.field_j[0] = dj.a(var2, false);
+                  DungeonWidget.field_j[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_armoured_brief,1", false);
                 if (null != var2) {
-                  DungeonWidget.field_j[1] = dj.a(var2, false);
+                  DungeonWidget.field_j[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_fireimmunity_brief,0", false);
                 if (null != var2) {
-                  LoginPanel.field_N[0] = dj.a(var2, false);
+                  LoginPanel.field_N[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
             }
             void loadAbilitiesTitlesAndEncounterActions() throws java.lang.RuntimeException {
                 var2 = gm.a("ability_fireimmunity_brief,1", false);
                 if (null != var2) {
-                  LoginPanel.field_N[1] = dj.a(var2, false);
+                  LoginPanel.field_N[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_immortal_brief,0", false);
                 if (var2 != null) {
-                  IconLabelTooltip.field_e[0] = dj.a(var2, false);
+                  IconLabelTooltip.field_e[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_immortal_brief,1", false);
                 if (null != var2) {
-                  IconLabelTooltip.field_e[1] = dj.a(var2, false);
+                  IconLabelTooltip.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_chaos_champion_brief,0", param1);
                 if (var2 != null) {
-                  RichTextWidget.field_N[0] = dj.a(var2, param1);
+                  RichTextWidget.field_N[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_chaos_champion_brief,1", false);
                 if (null != var2) {
-                  RichTextWidget.field_N[1] = dj.a(var2, false);
+                  RichTextWidget.field_N[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_fickle_brief,0", param1);
                 if (null != var2) {
-                  ua.field_c[0] = dj.a(var2, false);
+                  ua.field_c[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_fickle_brief,1", false);
                 if (var2 != null) {
-                  ua.field_c[1] = dj.a(var2, false);
+                  ua.field_c[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_redistribute_brief,0", false);
                 if (null != var2) {
-                  wf.field_z[0] = dj.a(var2, param1);
+                  wf.field_z[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("ability_redistribute_brief,1", param1);
                 if (var2 != null) {
-                  wf.field_z[1] = dj.a(var2, false);
+                  wf.field_z[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_ferocity_message", false);
                 if (var2 != null) {
-                  GuestPlayConfirmationForm.field_N = dj.a(var2, false);
+                  GuestPlayConfirmationForm.field_N = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_armoured_message", false);
                 if (null != var2) {
-                  le.field_e = dj.a(var2, false);
+                  le.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("ability_room_armoured_message", false);
                 if (null != var2) {
-                  IterableNodeHashTable.field_h = dj.a(var2, param1);
+                  IterableNodeHashTable.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("fatal_monster", param1);
                 if (var2 != null) {
-                  rb.field_K = dj.a(var2, false);
+                  rb.field_K = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("fatal_trap", false);
                 if (null != var2) {
-                  gm.field_a = dj.a(var2, false);
+                  gm.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("fatal_guardian", param1);
                 if (var2 != null) {
-                  SaveChangesDialog.field_m = dj.a(var2, false);
+                  SaveChangesDialog.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("fatal_brief", false);
                 if (null != var2) {
-                  lg.field_s = dj.a(var2, param1);
+                  lg.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("orb_preservation", false);
                 if (null != var2) {
-                  FullscreenFocusCanvas.field_d = dj.a(var2, param1);
+                  FullscreenFocusCanvas.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("orb_majesty", param1);
                 if (null != var2) {
-                  SocketArchiveNetworkClient.field_z = dj.a(var2, param1);
+                  SocketArchiveNetworkClient.field_z = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("orb_brilliance", false);
                 if (var2 != null) {
-                  df.field_d = dj.a(var2, param1);
+                  df.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("orb_war", false);
                 if (null != var2) {
-                  TextLineMetrics.field_n = dj.a(var2, param1);
+                  TextLineMetrics.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("orb_preservation_desc", false);
                 if (var2 != null) {
-                  SingleChildWidgetContainer.field_E = dj.a(var2, false);
+                  SingleChildWidgetContainer.field_E = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("orb_majesty_desc", false);
                 if (var2 != null) {
-                  IsometricDungeonViewport.field_j = dj.a(var2, false);
+                  IsometricDungeonViewport.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("orb_brilliance_desc", false);
                 if (null != var2) {
-                  an.field_C = dj.a(var2, param1);
+                  StateStyledWidget.field_C = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("orb_war_desc", false);
                 if (null != var2) {
-                  DropTargetWidgetContainer.field_J = dj.a(var2, false);
+                  DropTargetWidgetContainer.field_J = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_age_male,0", false);
                 if (null != var2) {
-                  od.field_b[0] = dj.a(var2, false);
+                  od.field_b[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_age_male,1", false);
                 if (null != var2) {
-                  od.field_b[1] = dj.a(var2, false);
+                  od.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_age_male,2", false);
                 if (null != var2) {
-                  od.field_b[2] = dj.a(var2, param1);
+                  od.field_b[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_age_male,3", false);
                 if (null != var2) {
-                  od.field_b[3] = dj.a(var2, false);
+                  od.field_b[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_age_male,4", param1);
                 if (var2 != null) {
-                  od.field_b[4] = dj.a(var2, false);
+                  od.field_b[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_age_male,5", false);
                 if (null != var2) {
-                  od.field_b[5] = dj.a(var2, false);
+                  od.field_b[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_age_female,0", false);
                 if (null != var2) {
-                  FullscreenFocusCanvas.field_h[0] = dj.a(var2, false);
+                  FullscreenFocusCanvas.field_h[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_age_female,1", param1);
                 if (var2 != null) {
-                  FullscreenFocusCanvas.field_h[1] = dj.a(var2, false);
+                  FullscreenFocusCanvas.field_h[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_age_female,2", false);
                 if (null != var2) {
-                  FullscreenFocusCanvas.field_h[2] = dj.a(var2, param1);
+                  FullscreenFocusCanvas.field_h[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_age_female,3", false);
                 if (var2 != null) {
-                  FullscreenFocusCanvas.field_h[3] = dj.a(var2, false);
+                  FullscreenFocusCanvas.field_h[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_age_female,4", false);
                 if (var2 != null) {
-                  FullscreenFocusCanvas.field_h[4] = dj.a(var2, false);
+                  FullscreenFocusCanvas.field_h[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_age_female,5", false);
                 if (null != var2) {
-                  FullscreenFocusCanvas.field_h[5] = dj.a(var2, false);
+                  FullscreenFocusCanvas.field_h[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,0", param1);
                 if (null != var2) {
-                  RadialSelectorWidget.field_O[0] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,1", false);
                 if (var2 != null) {
-                  RadialSelectorWidget.field_O[1] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,2", param1);
                 if (null != var2) {
-                  RadialSelectorWidget.field_O[2] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,3", false);
                 if (var2 != null) {
-                  RadialSelectorWidget.field_O[3] = dj.a(var2, param1);
+                  RadialSelectorWidget.field_O[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_mastery_male,4", param1);
                 if (var2 != null) {
-                  RadialSelectorWidget.field_O[4] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,5", false);
                 if (var2 != null) {
-                  RadialSelectorWidget.field_O[5] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,6", false);
                 if (null != var2) {
-                  RadialSelectorWidget.field_O[6] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_male,7", false);
                 if (var2 != null) {
-                  RadialSelectorWidget.field_O[7] = dj.a(var2, false);
+                  RadialSelectorWidget.field_O[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_female,0", false);
                 if (null != var2) {
-                  IsaacRandom.field_f[0] = dj.a(var2, false);
+                  IsaacRandom.field_f[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_female,1", false);
                 if (var2 != null) {
-                  IsaacRandom.field_f[1] = dj.a(var2, false);
+                  IsaacRandom.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_female,2", param1);
                 if (var2 != null) {
-                  IsaacRandom.field_f[2] = dj.a(var2, false);
+                  IsaacRandom.field_f[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_female,3", param1);
                 if (null != var2) {
-                  IsaacRandom.field_f[3] = dj.a(var2, false);
+                  IsaacRandom.field_f[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_female,4", param1);
                 if (var2 != null) {
-                  IsaacRandom.field_f[4] = dj.a(var2, false);
+                  IsaacRandom.field_f[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_female,5", false);
                 if (null != var2) {
-                  IsaacRandom.field_f[5] = dj.a(var2, false);
+                  IsaacRandom.field_f[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_mastery_female,6", false);
                 if (var2 != null) {
-                  IsaacRandom.field_f[6] = dj.a(var2, param1);
+                  IsaacRandom.field_f[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_mastery_female,7", false);
                 if (var2 != null) {
-                  IsaacRandom.field_f[7] = dj.a(var2, false);
+                  IsaacRandom.field_f[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_male,0", param1);
                 if (var2 != null) {
-                  BufferedRandomAccessFile.field_m[0] = dj.a(var2, param1);
+                  BufferedRandomAccessFile.field_m[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_aggression_male,1", false);
                 if (null != var2) {
-                  BufferedRandomAccessFile.field_m[1] = dj.a(var2, false);
+                  BufferedRandomAccessFile.field_m[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_male,2", false);
                 if (null != var2) {
-                  BufferedRandomAccessFile.field_m[2] = dj.a(var2, param1);
+                  BufferedRandomAccessFile.field_m[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_aggression_male,3", false);
                 if (var2 != null) {
-                  BufferedRandomAccessFile.field_m[3] = dj.a(var2, false);
+                  BufferedRandomAccessFile.field_m[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_male,4", param1);
                 if (var2 != null) {
-                  BufferedRandomAccessFile.field_m[4] = dj.a(var2, false);
+                  BufferedRandomAccessFile.field_m[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_male,5", false);
                 if (var2 != null) {
-                  BufferedRandomAccessFile.field_m[5] = dj.a(var2, false);
+                  BufferedRandomAccessFile.field_m[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_male,6", false);
                 if (var2 != null) {
-                  BufferedRandomAccessFile.field_m[6] = dj.a(var2, param1);
+                  BufferedRandomAccessFile.field_m[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_aggression_male,7", false);
                 if (null != var2) {
-                  BufferedRandomAccessFile.field_m[7] = dj.a(var2, false);
+                  BufferedRandomAccessFile.field_m[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_male,8", false);
                 if (null != var2) {
-                  BufferedRandomAccessFile.field_m[8] = dj.a(var2, param1);
+                  BufferedRandomAccessFile.field_m[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_aggression_female,0", false);
                 if (var2 != null) {
-                  DisplayMode.field_h[0] = dj.a(var2, param1);
+                  DisplayMode.field_h[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_aggression_female,1", false);
                 if (null != var2) {
-                  DisplayMode.field_h[1] = dj.a(var2, false);
+                  DisplayMode.field_h[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,2", false);
                 if (var2 != null) {
-                  DisplayMode.field_h[2] = dj.a(var2, false);
+                  DisplayMode.field_h[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,3", false);
                 if (var2 != null) {
-                  DisplayMode.field_h[3] = dj.a(var2, false);
+                  DisplayMode.field_h[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,4", param1);
                 if (var2 != null) {
-                  DisplayMode.field_h[4] = dj.a(var2, param1);
+                  DisplayMode.field_h[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_aggression_female,5", false);
                 if (var2 != null) {
-                  DisplayMode.field_h[5] = dj.a(var2, false);
+                  DisplayMode.field_h[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,6", false);
                 if (null != var2) {
-                  DisplayMode.field_h[6] = dj.a(var2, false);
+                  DisplayMode.field_h[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,7", param1);
                 if (var2 != null) {
-                  DisplayMode.field_h[7] = dj.a(var2, false);
+                  DisplayMode.field_h[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_aggression_female,8", false);
                 if (null != var2) {
-                  DisplayMode.field_h[8] = dj.a(var2, false);
+                  DisplayMode.field_h[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_achievements_male,0", false);
                 if (null != var2) {
-                  nj.field_c[0] = dj.a(var2, false);
+                  nj.field_c[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_achievements_male,1", false);
                 if (null != var2) {
-                  nj.field_c[1] = dj.a(var2, false);
+                  nj.field_c[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_achievements_male,2", false);
                 if (null != var2) {
-                  nj.field_c[2] = dj.a(var2, false);
+                  nj.field_c[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_achievements_male,3", false);
                 if (null != var2) {
-                  nj.field_c[3] = dj.a(var2, false);
+                  nj.field_c[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_achievements_male,4", false);
                 if (null != var2) {
-                  nj.field_c[4] = dj.a(var2, false);
+                  nj.field_c[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_achievements_female,0", false);
                 if (var2 != null) {
-                  lh.field_n[0] = dj.a(var2, false);
+                  lh.field_n[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_achievements_female,1", false);
                 if (var2 != null) {
-                  lh.field_n[1] = dj.a(var2, param1);
+                  lh.field_n[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_achievements_female,2", false);
                 if (var2 != null) {
-                  lh.field_n[2] = dj.a(var2, false);
+                  lh.field_n[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_achievements_female,3", false);
                 if (null != var2) {
-                  lh.field_n[3] = dj.a(var2, param1);
+                  lh.field_n[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_achievements_female,4", false);
                 if (null != var2) {
-                  lh.field_n[4] = dj.a(var2, param1);
+                  lh.field_n[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_external_male,0", param1);
                 if (var2 != null) {
-                  PackedBitSet.field_i[0] = dj.a(var2, false);
+                  PackedBitSet.field_i[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_male,1", false);
                 if (var2 != null) {
-                  PackedBitSet.field_i[1] = dj.a(var2, false);
+                  PackedBitSet.field_i[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_male,2", param1);
                 if (var2 != null) {
-                  PackedBitSet.field_i[2] = dj.a(var2, false);
+                  PackedBitSet.field_i[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_male,3", false);
                 if (var2 != null) {
-                  PackedBitSet.field_i[3] = dj.a(var2, false);
+                  PackedBitSet.field_i[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_male,4", false);
                 if (null != var2) {
-                  PackedBitSet.field_i[4] = dj.a(var2, false);
+                  PackedBitSet.field_i[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_male,5", param1);
                 if (var2 != null) {
-                  PackedBitSet.field_i[5] = dj.a(var2, false);
+                  PackedBitSet.field_i[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_male,6", false);
                 if (null != var2) {
-                  PackedBitSet.field_i[6] = dj.a(var2, param1);
+                  PackedBitSet.field_i[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_external_male,7", false);
                 if (var2 != null) {
-                  PackedBitSet.field_i[7] = dj.a(var2, param1);
+                  PackedBitSet.field_i[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_external_male,8", false);
                 if (null != var2) {
-                  PackedBitSet.field_i[8] = dj.a(var2, false);
+                  PackedBitSet.field_i[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_male,9", false);
                 if (var2 != null) {
-                  PackedBitSet.field_i[9] = dj.a(var2, false);
+                  PackedBitSet.field_i[9] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_female,0", param1);
                 if (var2 != null) {
-                  PackedBitSet.field_d[0] = dj.a(var2, false);
+                  PackedBitSet.field_d[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_female,1", false);
                 if (null != var2) {
-                  PackedBitSet.field_d[1] = dj.a(var2, false);
+                  PackedBitSet.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_female,2", false);
                 if (var2 != null) {
-                  PackedBitSet.field_d[2] = dj.a(var2, param1);
+                  PackedBitSet.field_d[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_external_female,3", false);
                 if (null != var2) {
-                  PackedBitSet.field_d[3] = dj.a(var2, false);
+                  PackedBitSet.field_d[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_female,4", false);
                 if (var2 != null) {
-                  PackedBitSet.field_d[4] = dj.a(var2, false);
+                  PackedBitSet.field_d[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_female,5", false);
                 if (null != var2) {
-                  PackedBitSet.field_d[5] = dj.a(var2, false);
+                  PackedBitSet.field_d[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_female,6", false);
                 if (var2 != null) {
-                  PackedBitSet.field_d[6] = dj.a(var2, param1);
+                  PackedBitSet.field_d[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_external_female,7", false);
                 if (null != var2) {
-                  PackedBitSet.field_d[7] = dj.a(var2, false);
+                  PackedBitSet.field_d[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_female,8", false);
                 if (null != var2) {
-                  PackedBitSet.field_d[8] = dj.a(var2, false);
+                  PackedBitSet.field_d[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_female,9", false);
                 if (null != var2) {
-                  PackedBitSet.field_d[9] = dj.a(var2, false);
+                  PackedBitSet.field_d[9] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_game,0", false);
                 if (var2 != null) {
-                  EmailValidationError.field_d[0] = dj.a(var2, param1);
+                  EmailValidationError.field_d[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_external_game,1", false);
                 if (null != var2) {
-                  EmailValidationError.field_d[1] = dj.a(var2, false);
+                  EmailValidationError.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_game,2", param1);
                 if (null != var2) {
-                  EmailValidationError.field_d[2] = dj.a(var2, false);
+                  EmailValidationError.field_d[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_game,3", false);
                 if (var2 != null) {
-                  EmailValidationError.field_d[3] = dj.a(var2, false);
+                  EmailValidationError.field_d[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_game,4", false);
                 if (null != var2) {
-                  EmailValidationError.field_d[4] = dj.a(var2, false);
+                  EmailValidationError.field_d[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_game,5", false);
                 if (var2 != null) {
-                  EmailValidationError.field_d[5] = dj.a(var2, false);
+                  EmailValidationError.field_d[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_game,6", false);
                 if (var2 != null) {
-                  EmailValidationError.field_d[6] = dj.a(var2, false);
+                  EmailValidationError.field_d[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_game,7", param1);
                 if (var2 != null) {
-                  EmailValidationError.field_d[7] = dj.a(var2, param1);
+                  EmailValidationError.field_d[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_external_game,8", false);
                 if (var2 != null) {
-                  EmailValidationError.field_d[8] = dj.a(var2, false);
+                  EmailValidationError.field_d[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_game,9", false);
                 if (null != var2) {
-                  EmailValidationError.field_d[9] = dj.a(var2, false);
+                  EmailValidationError.field_d[9] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_achievement,0", false);
                 if (null != var2) {
-                  ka.field_b[0] = dj.a(var2, false);
+                  ka.field_b[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_achievement,1", false);
                 if (var2 != null) {
-                  ka.field_b[1] = dj.a(var2, false);
+                  ka.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_achievement,2", false);
                 if (var2 != null) {
-                  ka.field_b[2] = dj.a(var2, false);
+                  ka.field_b[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_achievement,3", param1);
                 if (var2 != null) {
-                  ka.field_b[3] = dj.a(var2, param1);
+                  ka.field_b[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_external_achievement,4", false);
                 if (null != var2) {
-                  ka.field_b[4] = dj.a(var2, false);
+                  ka.field_b[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_achievement,5", false);
                 if (null != var2) {
-                  ka.field_b[5] = dj.a(var2, false);
+                  ka.field_b[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_achievement,6", false);
                 if (null != var2) {
-                  ka.field_b[6] = dj.a(var2, false);
+                  ka.field_b[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_achievement,7", param1);
                 if (var2 != null) {
-                  ka.field_b[7] = dj.a(var2, false);
+                  ka.field_b[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_achievement,8", false);
                 if (var2 != null) {
-                  ka.field_b[8] = dj.a(var2, false);
+                  ka.field_b[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_external_achievement,9", false);
                 if (var2 != null) {
-                  ka.field_b[9] = dj.a(var2, param1);
+                  ka.field_b[9] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_purchased,0", param1);
                 if (null != var2) {
-                  FindDragonDialog.field_q[0] = dj.a(var2, false);
+                  FindDragonDialog.field_q[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,1", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_q[1] = dj.a(var2, false);
+                  FindDragonDialog.field_q[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,2", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_q[2] = dj.a(var2, false);
+                  FindDragonDialog.field_q[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,3", false);
                 if (null != var2) {
-                  FindDragonDialog.field_q[3] = dj.a(var2, false);
+                  FindDragonDialog.field_q[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,4", false);
                 if (null != var2) {
-                  FindDragonDialog.field_q[4] = dj.a(var2, false);
+                  FindDragonDialog.field_q[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,5", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_q[5] = dj.a(var2, false);
+                  FindDragonDialog.field_q[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,6", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_q[6] = dj.a(var2, false);
+                  FindDragonDialog.field_q[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,7", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_q[7] = dj.a(var2, false);
+                  FindDragonDialog.field_q[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,8", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_q[8] = dj.a(var2, false);
+                  FindDragonDialog.field_q[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,9", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_q[9] = dj.a(var2, param1);
+                  FindDragonDialog.field_q[9] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("titles_purchased,10", false);
                 if (null != var2) {
-                  FindDragonDialog.field_q[10] = dj.a(var2, false);
+                  FindDragonDialog.field_q[10] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,11", param1);
                 if (var2 != null) {
-                  FindDragonDialog.field_q[11] = dj.a(var2, false);
+                  FindDragonDialog.field_q[11] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,12", false);
                 if (null != var2) {
-                  FindDragonDialog.field_q[12] = dj.a(var2, false);
+                  FindDragonDialog.field_q[12] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,13", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_q[13] = dj.a(var2, false);
+                  FindDragonDialog.field_q[13] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,14", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_q[14] = dj.a(var2, false);
+                  FindDragonDialog.field_q[14] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("titles_purchased,15", false);
                 if (var2 != null) {
-                  FindDragonDialog.field_q[15] = dj.a(var2, false);
+                  FindDragonDialog.field_q[15] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_initiate_raid", param1);
                 if (var2 != null) {
-                  t.field_b = dj.a(var2, false);
+                  t.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_dragons_of_renown", false);
                 if (null != var2) {
-                  AwtRasterBuffer.field_e = dj.a(var2, param1);
+                  AwtRasterBuffer.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_my_profile", false);
                 if (null != var2) {
-                  ResizableModalDialog.field_W = dj.a(var2, false);
+                  ResizableModalDialog.field_W = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_construction", false);
                 if (null != var2) {
-                  StripedProgressWidget.field_C = dj.a(var2, false);
+                  StripedProgressWidget.field_C = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_stable", false);
                 if (null != var2) {
-                  rl.field_a = dj.a(var2, false);
+                  rl.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_result", false);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_q = dj.a(var2, false);
+                  ArchiveNetworkClient.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_continue", false);
                 if (var2 != null) {
-                  RaiderSelectionWidget.field_X = dj.a(var2, param1);
+                  RaiderSelectionWidget.field_X = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_dungeon_assault", false);
                 if (var2 != null) {
-                  SocketArchiveNetworkClient.field_u = dj.a(var2, false);
+                  SocketArchiveNetworkClient.field_u = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_instructions", param1);
                 if (var2 != null) {
-                  ViewportSizingController.field_q = dj.a(var2, false);
+                  ViewportSizingController.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_achievements", false);
                 if (null != var2) {
-                  vd.field_c = dj.a(var2, false);
+                  vd.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_profile", param1);
                 if (var2 != null) {
-                  DisplayNameSelectionPanel.field_K = dj.a(var2, false);
+                  DisplayNameSelectionPanel.field_K = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_dungeon_builder", param1);
                 if (var2 != null) {
-                  f.field_c = dj.a(var2, false);
+                  f.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_cost_colon", false);
                 if (var2 != null) {
-                  ef.field_f = dj.a(var2, false);
+                  ef.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_treasure_colon", param1);
                 if (var2 != null) {
-                  pb.field_I = dj.a(var2, false);
+                  pb.field_I = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_menu", param1);
                 if (null != var2) {
-                  TextLayout.field_d = dj.a(var2, false);
+                  TextLayout.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_rooms", false);
                 if (var2 != null) {
-                  dj.a(var2, false);
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_commit", param1);
                 if (null != var2) {
-                  lk.field_P = dj.a(var2, false);
+                  lk.field_P = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_cancel", false);
                 if (var2 != null) {
-                  MatchingFieldValidator.field_r = dj.a(var2, param1);
+                  MatchingFieldValidator.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_members_only", false);
                 if (var2 != null) {
-                  LoginPanel.field_T = dj.a(var2, false);
+                  LoginPanel.field_T = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_orbmode", false);
                 if (var2 != null) {
-                  MatchingFieldValidator.field_q = dj.a(var2, false);
+                  MatchingFieldValidator.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_x_renown", false);
                 if (null != var2) {
-                  n.field_a = dj.a(var2, param1);
+                  n.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_exit", false);
                 if (null != var2) {
-                  FullscreenNoticeType.field_a = dj.a(var2, param1);
+                  FullscreenNoticeType.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_raid", param1);
                 if (var2 != null) {
-                  GuestPlayConfirmationForm.field_Y = dj.a(var2, false);
+                  GuestPlayConfirmationForm.field_Y = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_search", param1);
                 if (var2 != null) {
-                  Raider.field_l = dj.a(var2, false);
+                  Raider.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_search_tip", false);
                 if (var2 != null) {
-                  LoginCredentials.field_k = dj.a(var2, param1);
+                  LoginCredentials.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_recently_raided", false);
                 if (null != var2) {
-                  no.field_e = dj.a(var2, param1);
+                  no.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_dismiss", false);
                 if (null != var2) {
-                  dj.a(var2, false);
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_revive", param1);
                 if (null != var2) {
-                  AnimatedTooltipDisplay.field_e = dj.a(var2, param1);
+                  AnimatedTooltipDisplay.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_heal", false);
                 if (var2 != null) {
-                  MenuSelectionInput.field_e = dj.a(var2, false);
+                  MenuSelectionInput.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raid_fatal", false);
                 if (null != var2) {
-                  DialogMessagePane.field_P = dj.a(var2, param1);
+                  DialogMessagePane.field_P = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_recruit", false);
                 if (null != var2) {
-                  dj.a(var2, false);
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raider_recruitment", false);
                 if (var2 != null) {
-                  lg.field_h = dj.a(var2, param1);
+                  lg.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_raider_selection", param1);
                 if (null != var2) {
-                  WidgetStyle.field_i = dj.a(var2, false);
+                  WidgetStyle.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_inst_trap", param1);
                 if (var2 != null) {
-                  an.field_y = dj.a(var2, false);
+                  StateStyledWidget.field_y = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_inst_monster", false);
                 if (null != var2) {
-                  SecondaryNodeDequeIterator.field_k = dj.a(var2, false);
+                  SecondaryNodeDequeIterator.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_inst_guardian", false);
                 if (null != var2) {
-                  KeyboardInput.field_d = dj.a(var2, param1);
+                  KeyboardInput.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_renowntable_hint", false);
                 if (var2 != null) {
-                  DungeonTileState.field_e = dj.a(var2, false);
+                  DungeonTileState.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_stake", param1);
                 if (null != var2) {
-                  le.field_a = dj.a(var2, false);
+                  le.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_protection", false);
                 if (null != var2) {
-                  EmailLoginCredentials.field_l = dj.a(var2, false);
+                  EmailLoginCredentials.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_bounty", param1);
                 if (null != var2) {
-                  mi.field_c = dj.a(var2, false);
+                  mi.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_bounty_protection", false);
                 if (null != var2) {
-                  IntHashTable.field_a = dj.a(var2, param1);
+                  IntHashTable.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_bounty_claimed", param1);
                 if (var2 != null) {
-                  PackedBitSet.field_e = dj.a(var2, false);
+                  PackedBitSet.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_please_wait", false);
                 if (null != var2) {
-                  MouseWheelInput.field_c = dj.a(var2, false);
+                  MouseWheelInput.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_gold_stolen", param1);
                 if (null != var2) {
-                  eh.field_a = dj.a(var2, param1);
+                  eh.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_renown_lost", false);
                 if (var2 != null) {
-                  jc.field_a = dj.a(var2, param1);
+                  jc.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_spendable_renown", param1);
                 if (var2 != null) {
-                  FullscreenStatusDialog.field_jb = dj.a(var2, false);
+                  FullscreenStatusDialog.field_jb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_renown_gained", false);
                 if (var2 != null) {
-                  DungeonModalDialog.field_e = dj.a(var2, false);
+                  DungeonModalDialog.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_risk_of_waking", false);
                 if (null != var2) {
-                  li.field_e = dj.a(var2, false);
+                  li.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_too_heavy", false);
                 if (null != var2) {
-                  oo.field_b = dj.a(var2, false);
+                  oo.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_steal_gold", false);
                 if (var2 != null) {
-                  EmailValidationError.field_b = dj.a(var2, param1);
+                  EmailValidationError.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_claim_bounty", param1);
                 if (null != var2) {
-                  dj.a(var2, param1);
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_hoard_room", param1);
                 if (null != var2) {
-                  ak.field_p = dj.a(var2, false);
+                  ak.field_p = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_accept", param1);
                 if (var2 != null) {
-                  pe.field_n = dj.a(var2, false);
+                  pe.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_close", false);
                 if (null != var2) {
-                  tf.field_g = dj.a(var2, param1);
+                  tf.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_orbs_of_mastery", false);
                 if (var2 != null) {
-                  ag.field_b = dj.a(var2, false);
+                  ag.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_renown_and_raids", false);
                 if (null != var2) {
-                  uj.field_e = dj.a(var2, param1);
+                  uj.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_cost_x", false);
                 if (null != var2) {
-                  NodeHashTableIterator.field_c = dj.a(var2, false);
+                  NodeHashTableIterator.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_plan", false);
                 if (var2 != null) {
-                  mm.field_s = dj.a(var2, false);
+                  mm.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_3dview", false);
                 if (null != var2) {
-                  cf.field_d = dj.a(var2, false);
+                  cf.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_viewstyle", param1);
                 if (var2 != null) {
-                  uf.field_b = dj.a(var2, param1);
+                  uf.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_isometric", false);
                 if (var2 != null) {
-                  DelegatingCanvas.field_g = dj.a(var2, param1);
+                  DelegatingCanvas.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_topdown", false);
                 if (var2 != null) {
-                  DungeonRaidScreen.field_V = dj.a(var2, false);
+                  DungeonRaidScreen.field_V = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_buy", false);
                 if (null != var2) {
-                  RenownRankingsScreen.field_x = dj.a(var2, false);
+                  RenownRankingsScreen.field_x = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_orb_warning", false);
                 if (var2 != null) {
-                  oj.field_c = dj.a(var2, param1);
+                  oj.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_charging_hint_none", false);
                 if (var2 != null) {
-                  ValidationStatusIcon.field_L = dj.a(var2, false);
+                  ValidationStatusIcon.field_L = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_charging_hint_x", false);
                 if (var2 != null) {
-                  LabeledWidgetContainer.field_G = dj.a(var2, false);
+                  LabeledWidgetContainer.field_G = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_charging_hint_one", false);
                 if (null != var2) {
-                  RaidEncounterDialog.field_v = dj.a(var2, param1);
+                  RaidEncounterDialog.field_v = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_dungeon_reset", false);
                 if (null != var2) {
-                  fl.field_n = dj.a(var2, false);
+                  fl.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_orbs_active_x", param1);
                 if (null != var2) {
-                  ResourceArchive.field_i = dj.a(var2, param1);
+                  ResourceArchive.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_orbs_charging_x", false);
                 if (null != var2) {
-                  to.field_a = dj.a(var2, false);
+                  to.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_limit_reached", false);
                 if (null != var2) {
-                  qh.field_j = dj.a(var2, false);
+                  qh.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_limit_reached_long", false);
                 if (var2 != null) {
-                  bl.field_b = dj.a(var2, param1);
+                  bl.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_stole_gold", param1);
                 if (var2 != null) {
-                  ProgressDialog.field_qb = dj.a(var2, false);
+                  ProgressDialog.field_qb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_woke_dragon", false);
                 if (var2 != null) {
-                  sm.field_e = dj.a(var2, false);
+                  sm.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raiders_died_none", false);
                 if (null != var2) {
-                  TextLayout.field_f = dj.a(var2, false);
+                  TextLayout.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raiders_died_one", param1);
                 if (var2 != null) {
-                  rp.field_a = dj.a(var2, false);
+                  rp.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raiders_died_x", false);
                 if (var2 != null) {
-                  od.field_c = dj.a(var2, param1);
+                  od.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_status_postcombat", param1);
                 if (null != var2) {
-                  DiskArchiveRequest.field_E = dj.a(var2, param1);
+                  DiskArchiveRequest.field_E = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_status_pregame", false);
                 if (null != var2) {
-                  DropTargetWidgetContainer.field_I = dj.a(var2, false);
+                  DropTargetWidgetContainer.field_I = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_flee_tooltip", false);
                 if (var2 != null) {
-                  MarkerSliderWidget.field_I = dj.a(var2, false);
+                  MarkerSliderWidget.field_I = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_advance_tooltip", false);
                 if (var2 != null) {
-                  AchievementIconEntry.field_l = dj.a(var2, param1);
+                  AchievementIconEntry.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_charge_tooltip", false);
                 if (null != var2) {
-                  mo.field_f = dj.a(var2, false);
+                  mo.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_disarm_trap_tooltip", false);
             }
             void loadEncounterActionsAndRenownText() throws java.lang.RuntimeException {
                 if (var2 != null) {
-                  DungeonTileState.field_d = dj.a(var2, false);
+                  DungeonTileState.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_disarm_guardian_tooltip", false);
                 if (var2 != null) {
-                  GameAppletShell.field_k = dj.a(var2, param1);
+                  GameAppletShell.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_sneak_past_tooltip", false);
                 if (null != var2) {
-                  a.field_k = dj.a(var2, false);
+                  a.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_continue_tooltip", false);
                 if (var2 != null) {
-                  pb.field_H = dj.a(var2, false);
+                  pb.field_H = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_flee_coloured", false);
                 if (null != var2) {
-                  ArchiveProvider.field_d = dj.a(var2, false);
+                  ArchiveProvider.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_advance_coloured", false);
                 if (var2 != null) {
-                  LoginPanel.field_L = dj.a(var2, false);
+                  LoginPanel.field_L = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_charge_coloured", param1);
                 if (null != var2) {
-                  lh.field_b = dj.a(var2, false);
+                  lh.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_disarm_trap_coloured", false);
                 if (null != var2) {
-                  vd.field_b = dj.a(var2, param1);
+                  vd.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_disarm_guardian_coloured", false);
                 if (null != var2) {
-                  u.field_S = dj.a(var2, false);
+                  u.field_S = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_useskill_coloured", false);
                 if (var2 != null) {
-                  dj.a(var2, false);
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_flee_minitip", false);
                 if (null != var2) {
-                  jc.field_b = dj.a(var2, false);
+                  jc.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_advance_minitip", param1);
                 if (null != var2) {
-                  NameSuggestionsPanel.field_Q = dj.a(var2, false);
+                  NameSuggestionsPanel.field_Q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_charge_minitip", false);
                 if (var2 != null) {
-                  fp.field_e = dj.a(var2, param1);
+                  fp.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_disarm_trap_minitip", param1);
                 if (null != var2) {
-                  PasswordValidator.field_o = dj.a(var2, false);
+                  PasswordValidator.field_o = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_disarm_guardian_minitip", param1);
                 if (var2 != null) {
-                  rb.field_I = dj.a(var2, false);
+                  rb.field_I = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_useskill_minitip", false);
                 if (null != var2) {
-                  dj.a(var2, param1);
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_guardian_detected_alerted", false);
                 if (var2 != null) {
-                  ResourceArchive.field_b = dj.a(var2, false);
+                  ResourceArchive.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raider_snuck_past_guardian", param1);
                 if (null != var2) {
-                  AwtRasterBuffer.field_c = dj.a(var2, false);
+                  AwtRasterBuffer.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_guardian_trapped_alerted", param1);
                 if (var2 != null) {
-                  ah.field_a = dj.a(var2, param1);
+                  ah.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_raider_avoided_guardian", false);
                 if (null != var2) {
-                  DungeonWidgetContainer.field_G = dj.a(var2, param1);
+                  DungeonWidgetContainer.field_G = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_monster_wins", param1);
                 if (var2 != null) {
-                  RaiderDefinition.field_i = dj.a(var2, false);
+                  RaiderDefinition.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_monster_attacks", false);
                 if (var2 != null) {
-                  u.field_R = dj.a(var2, false);
+                  u.field_R = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raider_wins", param1);
                 if (null != var2) {
-                  IsometricDungeonViewport.field_p = dj.a(var2, false);
+                  IsometricDungeonViewport.field_p = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raider_escapes", param1);
                 if (null != var2) {
-                  RegistrationAgreementPane.field_K = dj.a(var2, param1);
+                  RegistrationAgreementPane.field_K = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_raider_attacks", false);
                 if (var2 != null) {
-                  ri.field_c = dj.a(var2, param1);
+                  ri.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_raider_dodges", false);
                 if (var2 != null) {
-                  al.field_m = dj.a(var2, false);
+                  al.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_success", false);
                 if (var2 != null) {
-                  ac.field_h = dj.a(var2, false);
+                  ac.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_failure", param1);
                 if (var2 != null) {
-                  MusicPatchNode.field_n = dj.a(var2, param1);
+                  MusicPatchNode.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_party_sneaks_past", false);
                 if (var2 != null) {
-                  qj.field_d = dj.a(var2, false);
+                  qj.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_monster_failed_to_trap", false);
                 if (null != var2) {
-                  RaiderDetailsTooltip.field_e = dj.a(var2, param1);
+                  RaiderDetailsTooltip.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_raider_detected", param1);
                 if (var2 != null) {
-                  uo.field_d = dj.a(var2, param1);
+                  uo.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_raider_avoided_detection", param1);
                 if (var2 != null) {
-                  mo.field_h = dj.a(var2, false);
+                  mo.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raiders_flee_in_terror", false);
                 if (var2 != null) {
-                  DirectByteStorage.field_i = dj.a(var2, false);
+                  DirectByteStorage.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raider_trapped_incap", false);
                 if (null != var2) {
-                  GrowableIntArray.field_c = dj.a(var2, false);
+                  GrowableIntArray.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raider_trapped_killed", param1);
                 if (null != var2) {
-                  vb.field_a = dj.a(var2, false);
+                  vb.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raider_avoided_trap", false);
                 if (null != var2) {
-                  ba.field_d = dj.a(var2, false);
+                  RememberedLoginMethod.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raider_disarmed_trap", param1);
                 if (null != var2) {
-                  UsernameLoginCredentials.field_l = dj.a(var2, param1);
+                  UsernameLoginCredentials.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_status_precombat", param1);
                 if (var2 != null) {
-                  rn.field_d = dj.a(var2, false);
+                  rn.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_select_room", false);
                 if (null != var2) {
-                  WidgetStyle.field_g = dj.a(var2, false);
+                  WidgetStyle.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_select_raider", param1);
                 if (var2 != null) {
-                  NodeHashTableIterator.field_b = dj.a(var2, false);
+                  NodeHashTableIterator.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_party_defeated", false);
                 if (null != var2) {
-                  al.field_n = dj.a(var2, false);
+                  al.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hoardroom_hint", false);
                 if (null != var2) {
-                  SocketConnector.field_c = dj.a(var2, false);
+                  SocketConnector.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_cost", false);
                 if (var2 != null) {
-                  ValidationStatusWidget.field_U = dj.a(var2, false);
+                  ValidationStatusWidget.field_U = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_attack", false);
                 if (null != var2) {
-                  qk.field_d = dj.a(var2, false);
+                  qk.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_defence", false);
                 if (null != var2) {
-                  dj.field_c = dj.a(var2, false);
+                  IntrusiveDequeCursor.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_dodge", false);
                 if (var2 != null) {
-                  pm.field_n = dj.a(var2, false);
+                  pm.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_sneak", param1);
                 if (var2 != null) {
-                  QuickChatPhraseDefinition.field_x = dj.a(var2, false);
+                  QuickChatPhraseDefinition.field_x = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_snare", false);
                 if (null != var2) {
-                  BufferedSocket.field_a = dj.a(var2, false);
+                  BufferedSocket.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_detect", param1);
                 if (null != var2) {
-                  eg.field_f = dj.a(var2, false);
+                  WeightedLruCache.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_sort_raiders_by", false);
                 if (var2 != null) {
-                  ib.field_c = dj.a(var2, false);
+                  ib.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_sort_rooms_by", false);
                 if (null != var2) {
-                  SocketArchiveNetworkClient.field_w = dj.a(var2, false);
+                  SocketArchiveNetworkClient.field_w = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_modifier_stat_increased", false);
                 if (var2 != null) {
-                  so.field_a = dj.a(var2, false);
+                  so.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_modifier_stat_decreased", param1);
                 if (null != var2) {
-                  vc.field_b = dj.a(var2, false);
+                  vc.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_modifier_glamour", false);
                 if (var2 != null) {
-                  DungeonModalDialog.field_b = dj.a(var2, param1);
+                  DungeonModalDialog.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_dead", false);
                 if (null != var2) {
-                  GameAppletShell.field_m = dj.a(var2, param1);
+                  GameAppletShell.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_incapacitated", false);
                 if (var2 != null) {
-                  gl.field_Hb = dj.a(var2, false);
+                  gl.field_Hb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_ability_used", false);
                 if (null != var2) {
-                  ProgressDialog.field_nb = dj.a(var2, param1);
+                  ProgressDialog.field_nb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_disarmed", false);
                 if (var2 != null) {
-                  InstructionsScreen.field_t = dj.a(var2, false);
+                  InstructionsScreen.field_t = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_defeated", param1);
                 if (var2 != null) {
-                  DequeWidgetContainer.field_C = dj.a(var2, param1);
+                  DequeWidgetContainer.field_C = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_modifier_blinded", false);
                 if (null != var2) {
-                  dm.field_c = dj.a(var2, param1);
+                  dm.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_passive_ability", param1);
                 if (null != var2) {
-                  EditableTextField.field_J = dj.a(var2, false);
+                  EditableTextField.field_J = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_ability_ready", param1);
                 if (null != var2) {
-                  g.field_Jb = dj.a(var2, param1);
+                  g.field_Jb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_active_ability", param1);
                 if (null != var2) {
-                  SoundCache.field_g = dj.a(var2, param1);
+                  SoundCache.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_activeraider", param1);
                 if (var2 != null) {
-                  od.field_a = dj.a(var2, param1);
+                  od.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_useskill", false);
                 if (var2 != null) {
-                  PasswordValidator.field_m = dj.a(var2, false);
+                  PasswordValidator.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raider", param1);
                 if (null != var2) {
-                  ScreenPoint.field_e = dj.a(var2, false);
+                  ScreenPoint.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_monster", false);
                 if (var2 != null) {
-                  AccountRequestState.field_a = dj.a(var2, param1);
+                  AccountRequestState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_trap", false);
                 if (var2 != null) {
-                  DungeonAssault.field_H = dj.a(var2, false);
+                  DungeonAssault.field_H = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_guardian", false);
                 if (var2 != null) {
-                  DisplayMode.field_e = dj.a(var2, false);
+                  DisplayMode.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raiders", false);
                 if (null != var2) {
-                  ak.field_m = dj.a(var2, param1);
+                  ak.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_monsters", param1);
                 if (null != var2) {
-                  wo.field_f = dj.a(var2, false);
+                  wo.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_traps", false);
                 if (var2 != null) {
-                  SecondaryNodeDeque.field_e = dj.a(var2, param1);
+                  SecondaryNodeDeque.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_guardians", false);
                 if (var2 != null) {
-                  PackedBitSet.field_j = dj.a(var2, false);
+                  PackedBitSet.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_no_defences", false);
                 if (var2 != null) {
-                  ValidatedTextField.field_V = dj.a(var2, param1);
+                  ValidatedTextField.field_V = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_defences", false);
                 if (null != var2) {
-                  rb.field_M = dj.a(var2, param1);
+                  rb.field_M = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_no_raids", false);
                 if (var2 != null) {
-                  IntrusiveNodeHashTable.field_f = dj.a(var2, false);
+                  IntrusiveNodeHashTable.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_outcome", false);
                 if (null != var2) {
-                  TextFieldValidator.field_k = dj.a(var2, param1);
+                  TextFieldValidator.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_raids", false);
                 if (null != var2) {
-                  DungeonBuilderScreen.field_r = dj.a(var2, false);
+                  DungeonBuilderScreen.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_income_rate", false);
                 if (var2 != null) {
-                  la.field_j = dj.a(var2, false);
+                  la.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_unspent_x", false);
                 if (null != var2) {
-                  GrowableIntArray.field_h = dj.a(var2, param1);
+                  GrowableIntArray.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_highest_x", false);
                 if (var2 != null) {
-                  mm.field_j = dj.a(var2, param1);
+                  mm.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_renown_x", false);
                 if (null != var2) {
-                  MusicPatch.field_s = dj.a(var2, param1);
+                  MusicPatch.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_confirm_changes", false);
                 if (null != var2) {
-                  oa.field_h = dj.a(var2, false);
+                  oa.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_confirm_changes_dungeon", false);
                 if (var2 != null) {
-                  CipherPacketBuffer.field_x = dj.a(var2, false);
+                  CipherPacketBuffer.field_x = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_confirm_changes_stable", false);
                 if (var2 != null) {
-                  pb.field_F = dj.a(var2, false);
+                  pb.field_F = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_save_and_exit", param1);
                 if (null != var2) {
-                  IntroSequenceScreen.field_u = dj.a(var2, param1);
+                  IntroSequenceScreen.field_u = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_exit_without_saving", false);
                 if (var2 != null) {
-                  pm.field_o = dj.a(var2, false);
+                  pm.field_o = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_save_and_exit_brief", false);
                 if (var2 != null) {
-                  DraggableWidgetContainer.field_M = dj.a(var2, param1);
+                  DraggableWidgetContainer.field_M = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_exit_without_saving_brief", false);
                 if (var2 != null) {
-                  ProgressMessageDialog.field_Lb = dj.a(var2, false);
+                  ProgressMessageDialog.field_Lb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_warning_activate_dungeon", false);
                 if (var2 != null) {
-                  SecondaryNodeDeque.field_c = dj.a(var2, false);
+                  SecondaryNodeDeque.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_dungeon_builder_hint", false);
                 if (var2 != null) {
-                  wh.field_c = dj.a(var2, false);
+                  wh.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_activate_dungeon_dialog_title", false);
                 if (var2 != null) {
-                  dj.a(var2, false);
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_activate_dungeon_dialog_body", param1);
                 if (null != var2) {
-                  dj.a(var2, false);
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_raider_recruitment_hint", param1);
                 if (var2 != null) {
-                  a.field_m = dj.a(var2, param1);
+                  a.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_dismiss_tooltip", false);
                 if (null != var2) {
-                  dj.a(var2, false);
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_revive_tooltip", param1);
                 if (null != var2) {
-                  PlainTextTooltip.field_g = dj.a(var2, false);
+                  PlainTextTooltip.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_heal_tooltip", false);
                 if (null != var2) {
-                  t.field_c = dj.a(var2, param1);
+                  t.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_recruit_tooltip", false);
                 if (null != var2) {
-                  dj.a(var2, false);
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_title_heading", param1);
                 if (null != var2) {
-                  fd.field_a = dj.a(var2, false);
+                  LoginRequestType.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_title_requirements_age_x", false);
                 if (null != var2) {
-                  vj.field_i = dj.a(var2, false);
+                  vj.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_title_requirements_age_one", param1);
                 if (var2 != null) {
-                  MatchingFieldValidator.field_m = dj.a(var2, false);
+                  MatchingFieldValidator.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_title_requirements_mastery_x", false);
                 if (null != var2) {
-                  wf.field_y = dj.a(var2, false);
+                  wf.field_y = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_title_requirements_mastery_one", false);
                 if (null != var2) {
-                  AsyncUrlDownload.field_c = dj.a(var2, false);
+                  AsyncUrlDownload.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_title_requirements_aggression", false);
                 if (var2 != null) {
-                  ac.field_f = dj.a(var2, false);
+                  ac.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_title_requirements_achievement", false);
                 if (var2 != null) {
-                  TextLayout.field_c = dj.a(var2, param1);
+                  TextLayout.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_title_requirements_external", false);
                 if (var2 != null) {
-                  GzipDecompressor.field_b = dj.a(var2, false);
+                  GzipDecompressor.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_title_requirements_unknown", false);
                 if (var2 != null) {
-                  dk.field_e = dj.a(var2, false);
+                  dk.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_title_hint", param1);
                 if (var2 != null) {
-                  DungeonAssault.field_G = dj.a(var2, param1);
+                  DungeonAssault.field_G = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_recently_raided_by", false);
                 if (null != var2) {
-                  oh.field_o = dj.a(var2, false);
+                  oh.field_o = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_redistribute", false);
                 if (null != var2) {
-                  MarkerSliderWidget.field_P = dj.a(var2, false);
+                  MarkerSliderWidget.field_P = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_spy", false);
                 if (var2 != null) {
-                  li.field_c = dj.a(var2, false);
+                  li.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_sacrifice_raider", false);
                 if (null != var2) {
-                  wf.field_D = dj.a(var2, false);
+                  wf.field_D = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_sacrifice_greenskin", param1);
                 if (var2 != null) {
-                  ta.field_g = dj.a(var2, false);
+                  ta.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_sacrifice_goblin", param1);
                 if (var2 != null) {
-                  NetworkArchiveRequest.field_F = dj.a(var2, false);
+                  NetworkArchiveRequest.field_F = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_scout_room", false);
                 if (var2 != null) {
-                  rl.field_c = dj.a(var2, false);
+                  rl.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_revive", false);
                 if (var2 != null) {
-                  mo.field_b = dj.a(var2, false);
+                  mo.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_ability_glamour", false);
                 if (null != var2) {
-                  jd.field_i = dj.a(var2, false);
+                  jd.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_hint_ability_boostsneak", param1);
                 if (null != var2) {
-                  ArchiveNetworkClient.field_r = dj.a(var2, param1);
+                  ArchiveNetworkClient.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = gm.a("text_hint_ability_boostdef", param1);
                 if (var2 != null) {
-                  pe.field_i = dj.a(var2, false);
+                  pe.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_acv_hunter_singleton", false);
                 if (var2 != null) {
-                  i.field_y = dj.a(var2, false);
+                  i.field_y = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_acv_hunter", false);
                 if (var2 != null) {
-                  ModalDialogHost.field_H = dj.a(var2, false);
+                  ModalDialogHost.field_H = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_acv_riches", false);
                 if (null != var2) {
-                  fn.field_q = dj.a(var2, false);
+                  fn.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("text_acv_habit", param1);
                 if (var2 != null) {
-                  ProxyAuthenticationRequiredException.field_b = dj.a(var2, false);
+                  ProxyAuthenticationRequiredException.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("title_dtdtdt", param1);
                 if (var2 != null) {
-                  ValidationStatusIcon.field_K = dj.a(var2, false);
+                  ValidationStatusIcon.field_K = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("renowntable_column_text,0", false);
                 if (null != var2) {
-                  rb.field_J[0] = dj.a(var2, false);
+                  rb.field_J[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("renowntable_column_text,1", false);
                 if (null != var2) {
-                  rb.field_J[1] = dj.a(var2, false);
+                  rb.field_J[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("renowntable_column_text,2", param1);
                 if (var2 != null) {
-                  rb.field_J[2] = dj.a(var2, false);
+                  rb.field_J[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("renowntable_column_text,3", false);
                 if (null != var2) {
-                  rb.field_J[3] = dj.a(var2, false);
+                  rb.field_J[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("renowntable_error", false);
                 if (var2 != null) {
-                  ac.field_D = dj.a(var2, false);
+                  ac.field_D = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = gm.a("achievement_title", false);
                 if (var2 != null) {
-                  f.field_b = dj.a(var2, false);
+                  f.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 d.field_d = null;
             }

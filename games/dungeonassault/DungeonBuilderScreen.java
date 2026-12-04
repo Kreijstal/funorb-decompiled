@@ -399,9 +399,9 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         var4 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         do {
           if (var4 == null) {
-            ad.field_e.draw(187, 48);
-            ad.field_e.drawFlippedVertical(187, -ad.field_e.field_b + 40);
-            ad.field_e.drawFlippedBothAxes(604 - ad.field_e.field_d, 40 - ad.field_e.field_b);
+            QuickChatParameterType.field_e.draw(187, 48);
+            QuickChatParameterType.field_e.drawFlippedVertical(187, -QuickChatParameterType.field_e.field_b + 40);
+            QuickChatParameterType.field_e.drawFlippedBothAxes(604 - QuickChatParameterType.field_e.field_d, 40 - QuickChatParameterType.field_e.field_b);
             oe.field_m.draw(171, 382);
             oe.field_m.drawFlippedHorizontal(580, 99);
             break;
@@ -536,7 +536,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         if (ByteArrayPoolSupport.field_g) {
           EmailValidationError.a(0);
         }
-        oh.a((byte) 54);
+        oh.drawHoveredTooltipOverlay((byte) 54);
         return;
     }
 
@@ -571,7 +571,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         try {
           gn.field_i = ByteArrayPoolSupport.a(param3, "commonui", "frame_top", -62);
           RenownRankingEntry.field_l = ByteArrayPoolSupport.a(param3, "commonui", "frame_bottom", -91);
-          bl.field_e = oh.a(param3, "commonui", 11091, "jagex_logo_grey");
+          bl.field_e = oh.loadRgbSpriteByName(param3, "commonui", 11091, "jagex_logo_grey");
           na.field_C = ByteArrayPoolSupport.a(param3, "commonui", "button", -94);
           sl.field_c = SingleChildWidgetContainer.a("commonui", "validation", 0, param3);
           ta.field_e = (BitmapFont) ((Object) MusicPatch.a(param2, param3, "arezzo12", 0, "commonui"));
@@ -1315,9 +1315,9 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         this.field_p.addFirst(this.field_y, false);
         this.field_A.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{ValidationStatusWidget.field_U}, SocketArchiveNetworkClient.field_w, 30496)));
         this.field_L.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{qk.field_d}, SocketArchiveNetworkClient.field_w, param0 + 12257)));
-        this.field_C.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{dj.field_c}, SocketArchiveNetworkClient.field_w, param0 + 12257)));
+        this.field_C.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{IntrusiveDequeCursor.field_c}, SocketArchiveNetworkClient.field_w, param0 + 12257)));
         this.field_P.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{BufferedSocket.field_a}, SocketArchiveNetworkClient.field_w, 30496)));
-        this.field_y.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{eg.field_f}, SocketArchiveNetworkClient.field_w, 30496)));
+        this.field_y.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip(StandardContentDialog.substituteIndexedPlaceholders(new String[]{WeightedLruCache.field_f}, SocketArchiveNetworkClient.field_w, 30496)));
         this.field_O.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, pm.field_o, ProgressMessageDialog.field_Lb));
         this.field_Q.field_n = (DungeonTooltip) ((Object) new PlainTextTooltip((String) null, IntroSequenceScreen.field_u, DraggableWidgetContainer.field_M));
         this.populateAvailableRoomWidgets((byte) 26);
@@ -1340,10 +1340,10 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
 
     private final void initializeDungeonBoardArtwork(int param0) {
         WhirlpoolHasher.field_a = new RgbSprite[4];
-        WhirlpoolHasher.field_a[0] = me.a(32, param0, 14, 0, 14);
-        WhirlpoolHasher.field_a[1] = me.a(32, 14, 0, 14, 14);
-        WhirlpoolHasher.field_a[2] = me.a(IntrusiveDeque.bitwiseXor(param0, 46), 0, 14, 14, 14);
-        WhirlpoolHasher.field_a[3] = me.a(32, 14, 14, 14, 0);
+        WhirlpoolHasher.field_a[0] = DisplayNameAvailabilityCheck.a(32, param0, 14, 0, 14);
+        WhirlpoolHasher.field_a[1] = DisplayNameAvailabilityCheck.a(32, 14, 0, 14, 14);
+        WhirlpoolHasher.field_a[2] = DisplayNameAvailabilityCheck.a(IntrusiveDeque.bitwiseXor(param0, 46), 0, 14, 14, 14);
+        WhirlpoolHasher.field_a[3] = DisplayNameAvailabilityCheck.a(32, 14, 14, 14, 0);
         if (!gl.field_Lb) {
           WhirlpoolHasher.field_a = DungeonBuilderScreen.a(wk.a(WhirlpoolHasher.field_a, param0 - 14), 400);
         }

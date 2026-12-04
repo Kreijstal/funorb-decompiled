@@ -101,16 +101,16 @@ final class IntrusiveDeque {
         return this.sentinel.previous == this.sentinel ? true : false;
     }
 
-    final static void a(float param0, float param1, float param2, float param3, float param4, int param5, float param6) {
+    final static void configureReverbStream(float param0, float param1, float param2, float param3, float param4, int param5, float param6) {
         if (null == GlowingOrbAnimation.field_h) {
           GlowingOrbAnimation.field_h = new ReverbPcmStream(IntrusiveNodeHashTable.field_j);
           AchievementIconEntry.field_n.setRootStream(GlowingOrbAnimation.field_h);
         }
-        GlowingOrbAnimation.field_h.f(param4);
-        GlowingOrbAnimation.field_h.e(param1);
-        GlowingOrbAnimation.field_h.d(param6);
+        GlowingOrbAnimation.field_h.setReverbInputGain(param4);
+        GlowingOrbAnimation.field_h.setCombFeedbackGain(param1);
+        GlowingOrbAnimation.field_h.setDampingTimeMicros(param6);
         GlowingOrbAnimation.field_h.setWetGain(param3);
-        GlowingOrbAnimation.field_h.b(param0);
+        GlowingOrbAnimation.field_h.setDryGain(param0);
         GlowingOrbAnimation.field_h.setStereoWidth(param2);
         if (param5 != 0) {
           field_b = 91;

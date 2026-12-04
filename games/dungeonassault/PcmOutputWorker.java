@@ -60,30 +60,30 @@ final class PcmOutputWorker implements Runnable {
             return 1;
           }
           try {
-            if (ba.field_f == 0) {
+            if (RememberedLoginMethod.field_f == 0) {
               IterableNodeHashTable.field_e = ByteArrayPoolSupport.field_f.requestDirectSocket(param0 ^ -119, lk.field_T, MusicPatchEnvelope.field_d);
-              ba.field_f = ba.field_f + 1;
+              RememberedLoginMethod.field_f = RememberedLoginMethod.field_f + 1;
             }
-            if (ba.field_f == 1) {
+            if (RememberedLoginMethod.field_f == 1) {
               if (IterableNodeHashTable.field_e.status == 2) {
                 stackIn_14_0 = dl.a(-5, -1);
                 return stackIn_14_0;
               }
               if (IterableNodeHashTable.field_e.status == 1) {
-                ba.field_f = ba.field_f + 1;
+                RememberedLoginMethod.field_f = RememberedLoginMethod.field_f + 1;
               }
             }
-            if (ba.field_f == 2) {
+            if (RememberedLoginMethod.field_f == 2) {
               pe.field_l = new BufferedSocket((java.net.Socket) (IterableNodeHashTable.field_e.result), ByteArrayPoolSupport.field_f);
               var2 = new PacketBuffer(13);
               AccountRegistrationPanel.a(ri.field_b, var2, CombatState.field_a, param0 + 127, RadialSelectorWidget.field_J);
               var2.writeByte(6, 15);
               var2.writeInt((byte) 63, ValidationStatusIcon.field_I);
               pe.field_l.queueWrite(var2.payload, false, 0, 13);
-              ba.field_f = ba.field_f + 1;
+              RememberedLoginMethod.field_f = RememberedLoginMethod.field_f + 1;
               FindDragonDialog.field_s = kd.correctedCurrentTimeMillis(param0 - 2456) + 30000L;
             }
-            if (ba.field_f == 3) {
+            if (RememberedLoginMethod.field_f == 3) {
               if (0 >= pe.field_l.availableBytes(0)) {
                 if (kd.correctedCurrentTimeMillis(-2456) > FindDragonDialog.field_s) {
                   stackIn_29_0 = dl.a(param0 - 5, -2);
@@ -95,19 +95,19 @@ final class PcmOutputWorker implements Runnable {
                   stackIn_24_0 = dl.a(-5, var1_int);
                   return stackIn_24_0;
                 }
-                ba.field_f = ba.field_f + 1;
+                RememberedLoginMethod.field_f = RememberedLoginMethod.field_f + 1;
               }
             }
             if (param0 != 0) {
               field_f = (String[]) null;
             }
-            if (ba.field_f != 4) {
+            if (RememberedLoginMethod.field_f != 4) {
               stackIn_36_0 = -1;
               return stackIn_36_0;
             }
             Raider.field_a.attachSocket(pe.field_l, ByteArrayPoolSupport.field_c, (byte) 118);
             pe.field_l = null;
-            ba.field_f = 0;
+            RememberedLoginMethod.field_f = 0;
             IterableNodeHashTable.field_e = null;
             stackIn_34_0 = 0;
             return stackIn_34_0;

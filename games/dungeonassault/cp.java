@@ -256,7 +256,7 @@ final class cp extends DungeonImageButton {
           if (!fm.a((byte) -123)) {
             if (RegistrationAgreementPane.field_R != null &&
               RegistrationAgreementPane.field_R.focusLost) {
-              ib.a(930);
+              ib.exitFullscreen(930);
               na.field_D.showDialog(new FullscreenStatusDialog(na.field_D, MusicPatchEnvelope.field_g), -1);
             }
             return;

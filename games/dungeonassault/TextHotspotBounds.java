@@ -109,10 +109,10 @@ final class TextHotspotBounds extends IntrusiveNode {
                 stackIn_19_0 = sn.field_a.length;
               }
               var7 = stackIn_19_0;
-              if (fd.field_b.length <= cp.field_Q.length) {
+              if (LoginRequestType.field_b.length <= cp.field_Q.length) {
                 stackIn_22_0 = cp.field_Q.length;
               } else {
-                stackIn_22_0 = fd.field_b.length;
+                stackIn_22_0 = LoginRequestType.field_b.length;
               }
               var8 = stackIn_22_0;
               if (6 <= var3 &&

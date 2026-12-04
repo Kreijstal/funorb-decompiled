@@ -9,11 +9,11 @@ final class kp {
     static int[] field_a;
 
     final static void a(int param0) {
-        ib.a(930);
+        ib.exitFullscreen(930);
         if (null != AwtRasterBuffer.field_h) {
           VerticalScrollbar.detachCanvasInputListeners(AwtRasterBuffer.field_h, -32);
           ContentTransitionDialog.i((byte) -32);
-          fd.a(52);
+          LoginRequestType.clearGlobalPointerInputListener(52);
           UiWidget.b((byte) -99);
           if (ef.b(0)) {
             ac.field_B.writeCipheredByte((byte) -87, 1);
@@ -27,7 +27,7 @@ final class kp {
           return;
         }
         ContentTransitionDialog.i((byte) -32);
-        fd.a(52);
+        LoginRequestType.clearGlobalPointerInputListener(52);
         UiWidget.b((byte) -99);
         if (ef.b(0)) {
           ac.field_B.writeCipheredByte((byte) -87, 1);

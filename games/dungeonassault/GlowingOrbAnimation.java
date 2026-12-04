@@ -153,12 +153,12 @@ final class GlowingOrbAnimation {
           }
           ArchiveRequest.a(32, true, 468, 108, 8);
           ByteStorage.a(41, (byte) 77, 558, 416, true);
-          ad.field_e.draw(41, 48);
-          ad.field_e.drawFlippedHorizontal(-ad.field_e.field_d + 599, 48);
-          ad.field_e.drawFlippedBothAxes(164 - ad.field_e.field_d, 40 - ad.field_e.field_b);
-          ad.field_e.drawFlippedVertical(172, -ad.field_e.field_b + 40);
-          ad.field_e.drawFlippedBothAxes(-ad.field_e.field_d + 468, -ad.field_e.field_b + 40);
-          ad.field_e.drawFlippedVertical(476, -ad.field_e.field_b + 40);
+          QuickChatParameterType.field_e.draw(41, 48);
+          QuickChatParameterType.field_e.drawFlippedHorizontal(-QuickChatParameterType.field_e.field_d + 599, 48);
+          QuickChatParameterType.field_e.drawFlippedBothAxes(164 - QuickChatParameterType.field_e.field_d, 40 - QuickChatParameterType.field_e.field_b);
+          QuickChatParameterType.field_e.drawFlippedVertical(172, -QuickChatParameterType.field_e.field_b + 40);
+          QuickChatParameterType.field_e.drawFlippedBothAxes(-QuickChatParameterType.field_e.field_d + 468, -QuickChatParameterType.field_e.field_b + 40);
+          QuickChatParameterType.field_e.drawFlippedVertical(476, -QuickChatParameterType.field_e.field_b + 40);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -265,7 +265,7 @@ final class GlowingOrbAnimation {
             }
             MusicPatchPcmStream.a(param0 + 12087, var5, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
-              dj.readPackedScoreRow(var15, (byte) 123);
+              IntrusiveDequeCursor.readPackedScoreRow(var15, (byte) 123);
               if (var6_intLifetime1 != 0) {
                 RaidEncounterDialog.a(var6_intLifetime1, (byte) -59, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, fm.field_g, SectorCacheStore.field_e);
               } else {

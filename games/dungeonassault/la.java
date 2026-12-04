@@ -26,9 +26,9 @@ final class la {
     final static int a(int param0, byte param1) {
         if (param1 != 86) {
           field_f = false;
-          return re.field_f[param0 & 2047];
+          return RasterProjectionViewport.field_f[param0 & 2047];
         }
-        return re.field_f[param0 & 2047];
+        return RasterProjectionViewport.field_f[param0 & 2047];
     }
 
     final int b(byte param0) {

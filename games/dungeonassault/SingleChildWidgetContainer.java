@@ -445,16 +445,16 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         int[] var12 = null;
         var9 = DungeonAssault.field_K;
         try {
-          me.field_g = new DungeonTileState[49];
+          DisplayNameAvailabilityCheck.field_g = new DungeonTileState[49];
           a.field_o = param0;
           for (var3_int = 0; var3_int < 49; var3_int++) {
-            me.field_g[var3_int] = new DungeonTileState(0);
+            DisplayNameAvailabilityCheck.field_g[var3_int] = new DungeonTileState(0);
           }
-          me.field_g[24] = new DungeonTileState(2);
-          me.field_g[0] = new DungeonTileState(3);
-          me.field_g[6] = new DungeonTileState(3);
-          me.field_g[42] = new DungeonTileState(3);
-          me.field_g[48] = new DungeonTileState(3);
+          DisplayNameAvailabilityCheck.field_g[24] = new DungeonTileState(2);
+          DisplayNameAvailabilityCheck.field_g[0] = new DungeonTileState(3);
+          DisplayNameAvailabilityCheck.field_g[6] = new DungeonTileState(3);
+          DisplayNameAvailabilityCheck.field_g[42] = new DungeonTileState(3);
+          DisplayNameAvailabilityCheck.field_g[48] = new DungeonTileState(3);
           mp.a(param2, il.field_d, -127, 0, 2);
           mp.a(param2, il.field_d, -127, 6, 2);
           mp.a(param2, il.field_d, -127, 42, 2);
@@ -467,7 +467,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           for (var4 = 0; var4 < 49; var4++) {
             regionExit1: {
               if (uj.a(param2, 37, 5) == 0 &&
-                me.field_g[var4].field_a == 0) {
+                DisplayNameAvailabilityCheck.field_g[var4].field_a == 0) {
                 var5 = QuickChatPhraseDefinition.a(a.field_o, var4, (byte) 121);
                 var12 = var5;
                 var11 = var12;
@@ -493,11 +493,11 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
                 } else {
                   var6 = il.field_d;
                 }
-                me.field_g[var4] = new DungeonTileState(var6[uj.a(param2, 37, var6.length)]);
+                DisplayNameAvailabilityCheck.field_g[var4] = new DungeonTileState(var6[uj.a(param2, 37, var6.length)]);
               }
             }
           }
-          stackIn_32_0 = me.field_g;
+          stackIn_32_0 = DisplayNameAvailabilityCheck.field_g;
           return stackIn_32_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

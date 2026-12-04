@@ -112,8 +112,8 @@ final class pb extends wf {
           var9 = var22Lifetime1 * param2[4] + (param2[3] * var21Lifetime1 + param2[5] * var23Lifetime1) >> 16 - lh.field_t;
           var11 = param2[9] * var21Lifetime1 + var22Lifetime1 * param2[10] + param2[11] * var23Lifetime1 >> 16;
           var10 = param2[8] * var23Lifetime1 + (var21Lifetime1 * param2[6] + param2[7] * var22Lifetime1) >> -lh.field_t + 16;
-          var21Lifetime2 = re.field_d;
-          var22Lifetime2 = re.field_h;
+          var21Lifetime2 = RasterProjectionViewport.field_d;
+          var22Lifetime2 = RasterProjectionViewport.field_h;
           var23Lifetime2 = param1;
           scanLoop1: while (true) {
             if (var23Lifetime2 < param4.field_B) {

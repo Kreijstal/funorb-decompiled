@@ -7,7 +7,7 @@ class UsernameLoginCredentials extends LoginCredentials {
     static String field_l;
     private String field_o;
 
-    fd getLoginRequestType(int param0) {
+    LoginRequestType getLoginRequestType(int param0) {
         int var2 = 33 / ((-56 - param0) / 41);
         return MidiPcmStream.field_w;
     }

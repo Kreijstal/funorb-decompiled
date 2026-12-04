@@ -90,7 +90,7 @@ class DungeonModalDialog {
     }
 
     void processDialogPointerInput(boolean param0) {
-        eg.processWidgetPointerInput(this.field_f, true);
+        WeightedLruCache.processWidgetPointerInput(this.field_f, true);
         if (param0) {
           field_c = (String[]) null;
         }

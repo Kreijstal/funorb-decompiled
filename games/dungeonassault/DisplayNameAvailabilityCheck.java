@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class me {
+final class DisplayNameAvailabilityCheck {
     static DungeonTileState[] field_g;
     private boolean field_b;
     private String field_d;
@@ -11,9 +11,9 @@ final class me {
     static String field_c;
     static String field_a;
 
-    final boolean a(byte param0) {
+    final boolean isNameAvailable(byte param0) {
         if (param0 <= 36) {
-          me.clearStaticReferences(-118);
+          DisplayNameAvailabilityCheck.clearStaticReferences(-118);
           return this.field_b;
         }
         return this.field_b;
@@ -27,7 +27,7 @@ final class me {
           field_c = null;
           return;
         }
-        me.clearStaticReferences(95);
+        DisplayNameAvailabilityCheck.clearStaticReferences(95);
         field_e = null;
         field_g = null;
         field_a = null;
@@ -51,22 +51,22 @@ final class me {
         ContentTransitionDialog.field_ob.addFirst(new a(param1), false);
     }
 
-    final boolean b(int param0) {
+    final boolean hasCompleted(int param0) {
         if (param0 != 36) {
           return false;
         }
         return this.field_h;
     }
 
-    final void a(boolean param0, boolean param1) {
+    final void finishAvailabilityCheck(boolean param0, boolean param1) {
         this.field_h = true;
         this.field_b = param0 ? true : false;
         if (param1) {
-          me.a(118, -45, (byte) -83, -85);
+          DisplayNameAvailabilityCheck.a(118, -45, (byte) -83, -85);
         }
     }
 
-    me(String param0) {
+    DisplayNameAvailabilityCheck(String param0) {
         this.field_h = false;
         this.field_b = false;
         try {
@@ -89,7 +89,7 @@ final class me {
         return (RgbSprite) null;
     }
 
-    final String c(int param0) {
+    final String getCheckedName(int param0) {
         if (param0 != -2085) {
           return (String) null;
         }

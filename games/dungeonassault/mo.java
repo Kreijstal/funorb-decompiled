@@ -72,14 +72,14 @@ final class mo {
             }
             var6 = uj.a(param2, 37, var5);
             var7 = param0[var6];
-            if (me.field_g[var7].field_a != 0) {
+            if (DisplayNameAvailabilityCheck.field_g[var7].field_a != 0) {
               var5--;
               param0[var6] = param0[var5];
               continue;
             }
             break;
           }
-          me.field_g[var7] = new DungeonTileState(param1);
+          DisplayNameAvailabilityCheck.field_g[var7] = new DungeonTileState(param1);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

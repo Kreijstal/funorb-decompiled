@@ -20,13 +20,13 @@ final class DiskArchiveRequest extends ArchiveRequest {
         if (WhirlpoolHasher.field_i == DelegatingCanvas.field_f) {
           return AgeValidator.field_m;
         }
-        if (!im.field_b.b(36)) {
-          return im.field_b.c(-2085);
+        if (!im.field_b.hasCompleted(36)) {
+          return im.field_b.getCheckedName(-2085);
         }
         if (SpriteAnimationPlayer.field_d != DelegatingCanvas.field_f) {
           return field_C;
         }
-        return im.field_b.c(-2085);
+        return im.field_b.getCheckedName(-2085);
     }
 
     final byte[] getData(boolean param0) {

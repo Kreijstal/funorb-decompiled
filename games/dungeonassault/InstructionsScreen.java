@@ -177,12 +177,12 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         ArchiveRequest.a(32, true, 164, -110, 8);
         ArchiveRequest.a(32, true, 468, -2, 8);
         ByteStorage.a(41, (byte) -98, 558, 416, true);
-        ad.field_e.draw(41, 48);
-        ad.field_e.drawFlippedHorizontal(-ad.field_e.field_d + 599, 48);
-        ad.field_e.drawFlippedBothAxes(164 - ad.field_e.field_d, -ad.field_e.field_b + 40);
-        ad.field_e.drawFlippedVertical(172, 40 - ad.field_e.field_b);
-        ad.field_e.drawFlippedBothAxes(468 - ad.field_e.field_d, 40 - ad.field_e.field_b);
-        ad.field_e.drawFlippedVertical(476, -ad.field_e.field_b + 40);
+        QuickChatParameterType.field_e.draw(41, 48);
+        QuickChatParameterType.field_e.drawFlippedHorizontal(-QuickChatParameterType.field_e.field_d + 599, 48);
+        QuickChatParameterType.field_e.drawFlippedBothAxes(164 - QuickChatParameterType.field_e.field_d, -QuickChatParameterType.field_e.field_b + 40);
+        QuickChatParameterType.field_e.drawFlippedVertical(172, 40 - QuickChatParameterType.field_e.field_b);
+        QuickChatParameterType.field_e.drawFlippedBothAxes(468 - QuickChatParameterType.field_e.field_d, 40 - QuickChatParameterType.field_e.field_b);
+        QuickChatParameterType.field_e.drawFlippedVertical(476, -QuickChatParameterType.field_e.field_b + 40);
         NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
@@ -269,7 +269,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
               }
             } else {
               var4 = ValidationStatusWidget.a((byte) -99, this.getMenuActionLabel(-13, 25));
-              var3 = an.field_D;
+              var3 = StateStyledWidget.field_D;
             }
           }
           var5 = IntrusiveNode.field_c.field_E + IntrusiveNode.field_c.field_H;
@@ -288,7 +288,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
           var7 = var7 + (5 + var5);
           la.field_b.drawParagraph((String) (var3), 30 + var6, var7, var8 - 60, -30 + var9, 16777215, -1, 0, 0, la.field_b.field_H + la.field_b.field_E);
         }
-        oh.a((byte) 36);
+        oh.drawHoveredTooltipOverlay((byte) 36);
         this.field_D.d();
         this.field_s.d();
     }

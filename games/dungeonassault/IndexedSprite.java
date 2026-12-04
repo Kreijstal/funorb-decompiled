@@ -5,7 +5,7 @@ final class IndexedSprite extends IndexedSpriteState {
     byte[] field_j;
     int[] field_i;
 
-    final void a(int param0, int param1, int param2, int param3) {
+    final void drawScaled(int param0, int param1, int param2, int param3) {
         int var13 = 0;
         int var15 = 0;
         int var5 = this.field_h;
@@ -62,7 +62,7 @@ final class IndexedSprite extends IndexedSpriteState {
         IndexedSprite.blitIndexedScaled(SoftwareRasterizer.field_b, this.field_j, this.field_i, var7, var8, var13Lifetime2, var14, param2, param3, var11, var12, var5);
     }
 
-    final void b(int param0, int param1) {
+    final void drawFlippedHorizontal(int param0, int param1) {
         int var9 = 0;
         int var9Lifetime1;
         int var9Lifetime2;
@@ -423,7 +423,7 @@ final class IndexedSprite extends IndexedSpriteState {
         }
     }
 
-    final void b() {
+    final void clearPixels() {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         int incrementValue$2 = 0;

@@ -3,7 +3,7 @@
  */
 final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.FocusListener {
     static ScrollableWidgetContainer field_e;
-    static ad field_c;
+    static QuickChatParameterType field_c;
     static String[] field_b;
     static String[] field_a;
     static int field_f;
@@ -368,7 +368,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
     }
 
     static {
-        field_c = new ad(8, 0, 4, 1);
+        field_c = new QuickChatParameterType(8, 0, 4, 1);
         field_b = new String[]{"All scores", "My scores", "Best each"};
         field_a = new String[]{null, "One raider will be the <%highlight>party leader</col>, and will be first to enter the next room and encounter whatever lies inside. You can change your party leader before you enter any room by <col=FF0000>left-clicking on it in the party view</col> at the bottom-left of the screen."};
         field_d = "GUARDIAN";

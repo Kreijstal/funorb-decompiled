@@ -8,7 +8,7 @@ final class am {
     static int field_c;
     static int field_g;
     static RgbSprite field_a;
-    static ad field_b;
+    static QuickChatParameterType field_b;
 
     final static void b(int param0) {
         if (param0 <= 34) {
@@ -68,6 +68,6 @@ final class am {
 
     static {
         mc.setScaledAnimationTiming(50, 150);
-        field_b = new ad(1, 2, 2, 0);
+        field_b = new QuickChatParameterType(1, 2, 2, 0);
     }
 }

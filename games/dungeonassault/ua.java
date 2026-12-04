@@ -49,8 +49,8 @@ final class ua {
     }
 
     final static java.awt.Container a(int param0) {
-        if (null != ad.field_d) {
-          return (java.awt.Container) ((Object) ad.field_d);
+        if (null != QuickChatParameterType.field_d) {
+          return (java.awt.Container) ((Object) QuickChatParameterType.field_d);
         }
         if (param0 != 0) {
           ua.a(-74);

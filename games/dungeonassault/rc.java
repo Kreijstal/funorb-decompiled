@@ -133,7 +133,7 @@ final class rc {
               }
               var9 = stackIn_16_0;
               if (var9 != null) {
-                var9.a(var2, cd.field_e + (i.field_o << 1), var7 + (an.field_w << 1), 112, var8 - an.field_w);
+                var9.a(var2, cd.field_e + (i.field_o << 1), var7 + (StateStyledWidget.field_w << 1), 112, var8 - StateStyledWidget.field_w);
               }
               var2 = var2 + i.field_o;
             }

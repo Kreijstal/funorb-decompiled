@@ -12,7 +12,7 @@ final class im implements WidgetRenderer {
     private int field_k;
     private BitmapFont field_j;
     static RgbSprite field_m;
-    static me field_b;
+    static DisplayNameAvailabilityCheck field_b;
     private int field_h;
     static RgbSprite field_e;
 

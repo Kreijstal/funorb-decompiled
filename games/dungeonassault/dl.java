@@ -55,7 +55,7 @@ final class dl {
         int var2;
         int var3;
         var3 = DungeonAssault.field_K;
-        ba.field_f = 0;
+        RememberedLoginMethod.field_f = 0;
         IterableNodeHashTable.field_e = null;
         pe.field_l = null;
         var2 = lk.field_T;

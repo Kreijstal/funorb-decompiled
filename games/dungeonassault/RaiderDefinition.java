@@ -150,8 +150,8 @@ final class RaiderDefinition {
 
     final static void initializeGameUiAssets(int param0, ResourceArchive param1, ResourceArchive param2, boolean param3, ResourceArchive param4) {
         try {
-          im.field_b = oh.a("", -8);
-          im.field_b.a(false, false);
+          im.field_b = oh.createDisplayNameAvailabilityCheck("", -8);
+          im.field_b.finishAvailabilityCheck(false, false);
           DungeonBuilderScreen.loadCommonUiSprites(param2, 37, param4, param1);
           if (param0 != 8171) {
             RaiderDefinition.clearRaiderDefinitionGlobals((byte) 32);

@@ -87,15 +87,15 @@ final class ue extends IntrusiveNode {
         var19 = DungeonAssault.field_K;
         try {
           if (param3 >= 0 &&
-            re.field_i > param0) {
+            RasterProjectionViewport.field_i > param0) {
             if (param6 < 0 &&
               param4 < 0 &&
               param7 < 0) {
               return;
             }
-            if (re.field_b <= param6 &&
-              re.field_b <= param4 &&
-              re.field_b <= param7) {
+            if (RasterProjectionViewport.field_b <= param6 &&
+              RasterProjectionViewport.field_b <= param4 &&
+              RasterProjectionViewport.field_b <= param7) {
               return;
             }
             var14 = -param0 + param3;
@@ -141,19 +141,19 @@ final class ue extends IntrusiveNode {
                 var13 = 0;
               }
               if (0 <= param0) {
-                var16Lifetime2 = re.field_e[param0];
+                var16Lifetime2 = RasterProjectionViewport.field_e[param0];
                 while (param0 < param5) {
                   var17 = var9_int >> 16;
-                  if (var17 < re.field_b) {
+                  if (var17 < RasterProjectionViewport.field_b) {
                     var18 = -(var9_int >> 16) + (var10 >> 16);
                     if (var18 == 0) {
                       if (0 <= var17 &&
-                        var17 < re.field_b) {
+                        var17 < RasterProjectionViewport.field_b) {
                         AnimatedTooltipDisplay.a((byte) 45, var18, var16Lifetime2 + var17, param2, param1);
                       }
                     } else {
-                      if (re.field_b <= var17 + var18) {
-                        var18 = re.field_b - var17 - 1;
+                      if (RasterProjectionViewport.field_b <= var17 + var18) {
+                        var18 = RasterProjectionViewport.field_b - var17 - 1;
                       }
                       if (var17 >= 0) {
                         AnimatedTooltipDisplay.a((byte) 45, var18, var17 + var16Lifetime2, param2, param1);
@@ -163,7 +163,7 @@ final class ue extends IntrusiveNode {
                     }
                   }
                   param0++;
-                  if (re.field_i <= param0) {
+                  if (RasterProjectionViewport.field_i <= param0) {
                     return;
                   }
                   var16Lifetime2 = var16Lifetime2 + SoftwareRasterizer.field_i;
@@ -175,19 +175,19 @@ final class ue extends IntrusiveNode {
                 var10 = var10 + param0 * var12;
                 var9_int = var9_int + var11 * param0;
                 param0 = 0;
-                var16Lifetime2 = re.field_e[param0];
+                var16Lifetime2 = RasterProjectionViewport.field_e[param0];
                 while (param0 < param5) {
                   var17 = var9_int >> 16;
-                  if (var17 < re.field_b) {
+                  if (var17 < RasterProjectionViewport.field_b) {
                     var18 = -(var9_int >> 16) + (var10 >> 16);
                     if (var18 == 0) {
                       if (0 <= var17 &&
-                        var17 < re.field_b) {
+                        var17 < RasterProjectionViewport.field_b) {
                         AnimatedTooltipDisplay.a((byte) 45, var18, var16Lifetime2 + var17, param2, param1);
                       }
                     } else {
-                      if (re.field_b <= var17 + var18) {
-                        var18 = re.field_b - var17 - 1;
+                      if (RasterProjectionViewport.field_b <= var17 + var18) {
+                        var18 = RasterProjectionViewport.field_b - var17 - 1;
                       }
                       if (var17 >= 0) {
                         AnimatedTooltipDisplay.a((byte) 45, var18, var17 + var16Lifetime2, param2, param1);
@@ -197,7 +197,7 @@ final class ue extends IntrusiveNode {
                     }
                   }
                   param0++;
-                  if (re.field_i <= param0) {
+                  if (RasterProjectionViewport.field_i <= param0) {
                     return;
                   }
                   var16Lifetime2 = var16Lifetime2 + SoftwareRasterizer.field_i;
@@ -231,22 +231,22 @@ final class ue extends IntrusiveNode {
               var10 = var10 + var12 * param0;
               param0 = 0;
             }
-            var15Lifetime1 = re.field_e[param0];
+            var15Lifetime1 = RasterProjectionViewport.field_e[param0];
             if (param8 != 16) {
               field_j = (int[]) null;
             }
             while (param3 > param0) {
               var16Lifetime1 = var9_int >> 16;
-              if (re.field_b > var16Lifetime1) {
+              if (RasterProjectionViewport.field_b > var16Lifetime1) {
                 var17Lifetime1 = (var10 >> 16) - (var9_int >> 16);
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
-                    var16Lifetime1 < re.field_b) {
+                    var16Lifetime1 < RasterProjectionViewport.field_b) {
                     AnimatedTooltipDisplay.a((byte) 45, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param2, param1);
                   }
                 } else {
-                  if (var17Lifetime1 + var16Lifetime1 >= re.field_b) {
-                    var17Lifetime1 = re.field_b - var16Lifetime1 - 1;
+                  if (var17Lifetime1 + var16Lifetime1 >= RasterProjectionViewport.field_b) {
+                    var17Lifetime1 = RasterProjectionViewport.field_b - var16Lifetime1 - 1;
                   }
                   if (var16Lifetime1 >= 0) {
                     AnimatedTooltipDisplay.a((byte) 45, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param2, param1);
@@ -256,7 +256,7 @@ final class ue extends IntrusiveNode {
                 }
               }
               param0++;
-              if (re.field_i <= param0) {
+              if (RasterProjectionViewport.field_i <= param0) {
                 return;
               }
               var9_int = var9_int + var11;

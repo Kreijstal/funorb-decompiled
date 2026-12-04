@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class u extends DungeonImageButton {
-    static ad field_U;
+    static QuickChatParameterType field_U;
     static cf[] field_T;
     static int field_P;
     static String field_S;
@@ -254,7 +254,7 @@ final class u extends DungeonImageButton {
         RuntimeException decompiledCaughtException = null;
         try {
           var6_int = 106 % ((-21 - param1) / 43);
-          stackIn_1_0 = GuestPlayConfirmationForm.a(param5, param0, an.a(param4, (byte) -109, param3, param2), 0);
+          stackIn_1_0 = GuestPlayConfirmationForm.a(param5, param0, StateStyledWidget.a(param4, (byte) -109, param3, param2), 0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -286,7 +286,7 @@ final class u extends DungeonImageButton {
 
     static {
         field_S = "<col=8B1717>Disarm</col>";
-        field_U = new ad(7, 0, 1, 1);
+        field_U = new QuickChatParameterType(7, 0, 1, 1);
         field_R = "Monster attacks.";
     }
 }

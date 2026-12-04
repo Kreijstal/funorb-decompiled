@@ -235,7 +235,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
           var7_ref = (bo) (jm.field_f.beginBackward(-24172));
           scanLoop1: while (true) {
             if (var7_ref != null) {
-              stackOut_56_0 = eg.a(var6_ref, param0 + 77, var7_ref);
+              stackOut_56_0 = WeightedLruCache.a(var6_ref, param0 + 77, var7_ref);
               stackIn_67_0 = stackOut_56_0 ? 1 : 0;
               stackIn_57_0 = stackOut_56_0;
               if (var8 != 0) {

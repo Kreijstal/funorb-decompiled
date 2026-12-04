@@ -43,12 +43,12 @@ final class jg {
         return param1 < 2048 ? AccountCreationResultPanel.field_Tb[2048 - param1] : -AccountCreationResultPanel.field_Tb[param1 - 2048];
     }
 
-    final static ba[] b(byte param0) {
+    final static RememberedLoginMethod[] b(byte param0) {
         if (param0 == 24) {
-          return new ba[]{ba.field_e, ScreenPoint.field_c, rl.field_j};
+          return new RememberedLoginMethod[]{RememberedLoginMethod.field_e, ScreenPoint.field_c, rl.field_j};
         }
         field_a = (ef) null;
-        return new ba[]{ba.field_e, ScreenPoint.field_c, rl.field_j};
+        return new RememberedLoginMethod[]{RememberedLoginMethod.field_e, ScreenPoint.field_c, rl.field_j};
     }
 
     final static boolean a(boolean param0, int param1, int param2, int param3, int param4) {

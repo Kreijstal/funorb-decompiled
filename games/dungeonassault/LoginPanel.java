@@ -277,7 +277,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        ba var9 = null;
+        RememberedLoginMethod var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -347,8 +347,8 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           }
           var8 = cp.field_T;
           var9 = QuickChatPhraseRepository.readRememberedLoginMethod(DebouncedFieldValidator.c(true), -119);
-          if (ba.field_e == var9) {
-            var8 = me.field_e;
+          if (RememberedLoginMethod.field_e == var9) {
+            var8 = DisplayNameAvailabilityCheck.field_e;
           } else {
             if (var9 == ScreenPoint.field_c) {
               var8 = ContentTransitionDialog.field_ub;

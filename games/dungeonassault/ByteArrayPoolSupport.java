@@ -33,11 +33,11 @@ final class ByteArrayPoolSupport {
           field_c = true;
         }
         if (param0 == 5000 &&
-          0 < dj.field_a) {
-          fieldTemp$4 = dj.field_a - 1;
-          dj.field_a = dj.field_a - 1;
+          0 < IntrusiveDequeCursor.field_a) {
+          fieldTemp$4 = IntrusiveDequeCursor.field_a - 1;
+          IntrusiveDequeCursor.field_a = IntrusiveDequeCursor.field_a - 1;
           var2_ref_byte__Lifetime1 = rp.field_c[fieldTemp$4];
-          rp.field_c[dj.field_a] = null;
+          rp.field_c[IntrusiveDequeCursor.field_a] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param0 == 30000 &&

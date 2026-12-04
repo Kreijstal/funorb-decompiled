@@ -35,7 +35,7 @@ final class DungeonStatAllocationDialog extends DungeonModalDialog {
         try {
           var1 = new RgbSprite(540, 140);
           UiWidget.a(var1, (byte) 70);
-          re.b();
+          RasterProjectionViewport.syncRasterClip();
           if (param0 != -117) {
             field_t = -63;
           }

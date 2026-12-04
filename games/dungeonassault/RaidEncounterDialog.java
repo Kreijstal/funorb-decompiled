@@ -151,8 +151,8 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         jc.a(40, -88 + this.field_a, 14, 1, 2, 1);
         oe.field_m.draw(8, 21);
         oe.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
-        ad.field_e.drawFlippedVertical(23, this.field_i - 38);
-        ad.field_e.drawFlippedBothAxes(-39 + this.field_a, -38 + this.field_i);
+        QuickChatParameterType.field_e.drawFlippedVertical(23, this.field_i - 38);
+        QuickChatParameterType.field_e.drawFlippedBothAxes(-39 + this.field_a, -38 + this.field_i);
         SingleChildWidgetContainer.a(ArchiveNetworkClient.field_q, RegistrationAgreementPane.field_M, this.field_a >> 1, param0 + 1917623580, 14 + (IntrusiveNode.field_c.field_H + 36 >> 1), IntrusiveNode.field_c);
         NormalMappedRenderTargetStack.restoreRenderTarget();
     }

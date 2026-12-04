@@ -11,7 +11,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
     static String field_u;
     static String[] field_C;
     static String field_w;
-    static ad field_y;
+    static QuickChatParameterType field_y;
     static String field_v;
     static String field_x;
 
@@ -550,7 +550,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         field_C = new String[]{"Surprise", "There are other aspects to combat between raiders and monsters; first is the element of <%highlight>surprise</col>. If your raider succeeds in surprising the monster, it will be able to <%highlight>strike first</col> - coupled with a high <%attack> skill, your raider may be able to defeat the monster before it gets a chance to strike back."};
         field_B = new ef();
         field_w = "Sort rooms by <%0>";
-        field_y = new ad(2, 4, 4, 0);
+        field_y = new QuickChatParameterType(2, 4, 4, 0);
         field_x = "This password contains your email address, and would be easy to guess";
     }
 }

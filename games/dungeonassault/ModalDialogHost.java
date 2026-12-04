@@ -32,14 +32,14 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (this.field_o != null) {
           this.field_o.paintWidget((byte) 34, (UiWidget) (this), param1, param3, true);
         }
-        dj var5 = new dj(this.field_I);
+        IntrusiveDequeCursor var5 = new IntrusiveDequeCursor(this.field_I);
         if (param2 != 0) {
           this.field_I = (IntrusiveDeque) null;
         }
-        UiWidget var6 = (UiWidget) (var5.b(-1225818257));
+        UiWidget var6 = (UiWidget) (var5.beginForward(-1225818257));
         while (var6 != null) {
           var6.drawWidget(param0, param1 + this.field_q, 0, param3 + this.field_v);
-          var6 = (UiWidget) (var5.d(1834857157));
+          var6 = (UiWidget) (var5.nextForward(1834857157));
         }
     }
 
@@ -102,16 +102,16 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void advanceDialogs(boolean param0) {
         int var4 = DungeonAssault.field_K;
-        dj var2 = new dj(this.field_I);
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_I);
         if (!param0) {
           ModalDialogHost.a(-59, true, -77);
         }
-        ModalDialog var3 = (ModalDialog) (var2.a(-479592473));
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(-479592473));
         while (var3 != null) {
           if (var3.advanceDialogAnimation((byte) -90)) {
             var3.unlink(false);
           }
-          var3 = (ModalDialog) (var2.c(17756));
+          var3 = (ModalDialog) (var2.nextBackward(17756));
         }
         this.field_D = (UiWidget) ((Object) this.getTopOpenDialog(32));
     }
@@ -123,21 +123,21 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
 
     final void snapAndPruneDialogs(int param0) {
         int var4 = DungeonAssault.field_K;
-        dj var2 = new dj(this.field_I);
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_I);
         if (param0 != -33) {
           ModalDialogHost.a(-41, true, -105);
         }
-        ModalDialog var3 = (ModalDialog) (var2.a(-479592473));
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(-479592473));
         while (var3 != null) {
           if (var3.snapDialogAnimation(462)) {
             var3.unlink(false);
           }
-          var3 = (ModalDialog) (var2.c(17756));
+          var3 = (ModalDialog) (var2.nextBackward(17756));
         }
     }
 
     final UiWidget getFocusedChild(int param0) {
-        dj var2;
+        IntrusiveDequeCursor var2;
         ModalDialog var3;
         int var4;
         UiWidget var5;
@@ -146,13 +146,13 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
           var5 = (UiWidget) null;
           this.showDialog((UiWidget) null, 10);
         }
-        var2 = new dj(this.field_I);
-        var3 = (ModalDialog) (var2.a(-479592473));
+        var2 = new IntrusiveDequeCursor(this.field_I);
+        var3 = (ModalDialog) (var2.beginBackward(-479592473));
         while (var3 != null) {
           if (var3.field_T) {
             return var3.getFocusedChild(param0 - 20312);
           }
-          var3 = (ModalDialog) (var2.c(param0 + 17755));
+          var3 = (ModalDialog) (var2.nextBackward(param0 + 17755));
         }
         return null;
     }
@@ -162,11 +162,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param0 != 1) {
           field_F = (int[]) null;
         }
-        dj var2 = new dj(this.field_I);
-        ModalDialog var3 = (ModalDialog) (var2.a(-479592473));
+        IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_I);
+        ModalDialog var3 = (ModalDialog) (var2.beginBackward(-479592473));
         while (var3 != null) {
           var3.field_T = false;
-          var3 = (ModalDialog) (var2.c(param0 ^ 17757));
+          var3 = (ModalDialog) (var2.nextBackward(param0 ^ 17757));
         }
         this.field_D = null;
     }
@@ -181,20 +181,20 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
     }
 
     final ModalDialog getTopOpenDialog(int param0) {
-        dj var2;
+        IntrusiveDequeCursor var2;
         ModalDialog var3;
         int var4;
         var4 = DungeonAssault.field_K;
         if (param0 != 32) {
           return (ModalDialog) null;
         }
-        var2 = new dj(this.field_I);
-        var3 = (ModalDialog) (var2.a(-479592473));
+        var2 = new IntrusiveDequeCursor(this.field_I);
+        var3 = (ModalDialog) (var2.beginBackward(-479592473));
         while (var3 != null) {
           if (var3.field_T) {
             return var3;
           }
-          var3 = (ModalDialog) (var2.c(17756));
+          var3 = (ModalDialog) (var2.nextBackward(17756));
         }
         return null;
     }

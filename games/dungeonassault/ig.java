@@ -8,10 +8,10 @@ final class ig {
     final static void a(int param0, boolean param1) {
         if (param0 >= -15) {
           field_b = (String[]) null;
-          im.field_b.a(param1, false);
+          im.field_b.finishAvailabilityCheck(param1, false);
           return;
         }
-        im.field_b.a(param1, false);
+        im.field_b.finishAvailabilityCheck(param1, false);
     }
 
     final static void carryTextColorAcrossLines(String[] args, byte param1) {

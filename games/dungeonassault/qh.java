@@ -90,7 +90,7 @@ final class qh {
             if (param2 != 8) {
               if (param2 == 11 &&
                 DungeonSoundEffectPlayback.field_n.isBitSet(11, (byte) 127)) {
-                ba.a(param1, (byte) 52, 12);
+                RememberedLoginMethod.selectTutorialStep(param1, (byte) 52, 12);
                 return;
               }
             } else {
@@ -106,7 +106,7 @@ final class qh {
           }
           if (!DungeonSoundEffectPlayback.field_n.isBitSet(param2, (byte) 71)) {
             DungeonSoundEffectPlayback.field_n.setBit(param2, param0 ^ 13772);
-            ba.a(param1, (byte) 90, param2);
+            RememberedLoginMethod.selectTutorialStep(param1, (byte) 90, param2);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -157,7 +157,7 @@ final class qh {
             }
             return;
           }
-          var6 = MusicPatchEnvelope.field_q[me.field_f];
+          var6 = MusicPatchEnvelope.field_q[DisplayNameAvailabilityCheck.field_f];
           var7 = var6;
           var7Lifetime1 = var6;
           if (var6 == null) {

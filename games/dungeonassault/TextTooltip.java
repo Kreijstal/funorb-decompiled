@@ -31,7 +31,7 @@ final class TextTooltip extends DungeonTooltip {
           } else {
             var6 = param3;
           }
-          stackIn_6_0 = TextLayout.a(param2, false, var4_long, param1, (String) (var6));
+          stackIn_6_0 = TextLayout.createLoginCredentials(param2, false, var4_long, param1, (String) (var6));
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

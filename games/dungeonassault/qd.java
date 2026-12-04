@@ -8,16 +8,16 @@ final class qd {
     static String[] field_e;
     static String field_b;
 
-    final static ad a(int param0, int param1) {
+    final static QuickChatParameterType findQuickChatParameterType(int param0, int param1) {
         int var3 = 0;
-        ad[] var2;
+        QuickChatParameterType[] var2;
         int var4;
-        ad[] var5;
+        QuickChatParameterType[] var5;
         var4 = DungeonAssault.field_K;
         if (param0 <= 75) {
           qd.a(12, 55, 102);
         }
-        var5 = ad.b(65280);
+        var5 = QuickChatParameterType.listQuickChatParameterTypes(65280);
         var2 = var5;
         for (var3 = 0; var3 < var5.length; var3++) {
           if (param1 == var5[var3].field_b) {

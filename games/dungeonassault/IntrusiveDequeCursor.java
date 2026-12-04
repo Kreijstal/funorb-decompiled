@@ -3,19 +3,19 @@
  */
 import java.io.*;
 
-final class dj {
+final class IntrusiveDequeCursor {
     static volatile int field_d;
     private IntrusiveNode field_b;
     static int field_a;
     private IntrusiveDeque field_e;
     static String field_c;
 
-    final IntrusiveNode c(int param0) {
+    final IntrusiveNode nextBackward(int param0) {
         IntrusiveNode var2 = null;
         IntrusiveNode var2Lifetime1;
         if (param0 != 17756) {
           IntrusiveNode var3 = (IntrusiveNode) null;
-          this.a((IntrusiveNode) null, true);
+          this.beginForwardFrom((IntrusiveNode) null, true);
           var2 = this.field_b;
           if (var2 != this.field_e.sentinel) {
             this.field_b = var2.previous;
@@ -33,7 +33,7 @@ final class dj {
         return null;
     }
 
-    final static void a(int param0, int param1, long param2, int param3, String param4, int param5, int param6, int param7, int param8, boolean param9, int param10, boolean param11, byte param12, PlatformTaskDispatcher param13) {
+    final static void initializeClientConnectionState(int param0, int param1, long param2, int param3, String param4, int param5, int param6, int param7, int param8, boolean param9, int param10, boolean param11, byte param12, PlatformTaskDispatcher param13) {
         try {
           RuntimeException stackIn_15_0 = null;
           StringBuilder stackIn_15_1 = null;
@@ -51,11 +51,11 @@ final class dj {
             MouseInput.field_g = param8;
             ByteArrayPoolSupport.field_b = param0;
             fa.field_j = param11;
-            an.field_E = param3;
+            StateStyledWidget.field_E = param3;
             LoginPanel.field_Q = param2;
             if (param12 != -27) {
               var16 = (PacketBuffer) null;
-              dj.readPackedScoreRow((PacketBuffer) null, (byte) 79);
+              IntrusiveDequeCursor.readPackedScoreRow((PacketBuffer) null, (byte) 79);
             }
             TextLayout.field_b = param7;
             DequeWidgetContainer.field_D = param4;
@@ -134,7 +134,7 @@ final class dj {
         }
     }
 
-    final IntrusiveNode a(IntrusiveNode param0, boolean param1) {
+    final IntrusiveNode beginForwardFrom(IntrusiveNode param0, boolean param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         Object stackIn_8_0 = null;
@@ -174,7 +174,7 @@ final class dj {
         }
     }
 
-    final IntrusiveNode b(int param0) {
+    final IntrusiveNode beginForward(int param0) {
         IntrusiveNode var2 = this.field_e.sentinel.next;
         if (var2 == this.field_e.sentinel) {
           this.field_b = null;
@@ -184,11 +184,11 @@ final class dj {
         if (param0 == -1225818257) {
           return var2;
         }
-        this.a(-5);
+        this.beginBackward(-5);
         return var2;
     }
 
-    final IntrusiveNode a(boolean param0, IntrusiveNode param1) {
+    final IntrusiveNode beginBackwardFrom(boolean param0, IntrusiveNode param1) {
         IntrusiveNode var3 = null;
         RuntimeException var3_ref = null;
         IntrusiveNode stackIn_5_0 = null;
@@ -230,7 +230,7 @@ final class dj {
         }
     }
 
-    final IntrusiveNode d(int param0) {
+    final IntrusiveNode nextForward(int param0) {
         IntrusiveNode var2 = this.field_b;
         if (this.field_e.sentinel == var2) {
           this.field_b = null;
@@ -244,7 +244,7 @@ final class dj {
         return var2;
     }
 
-    final IntrusiveNode a(int param0) {
+    final IntrusiveNode beginBackward(int param0) {
         IntrusiveNode var2 = this.field_e.sentinel.previous;
         if (var2 == this.field_e.sentinel) {
           this.field_b = null;
@@ -259,15 +259,15 @@ final class dj {
         return var2;
     }
 
-    public static void a(byte param0) {
+    public static void clearSharedDefenceLabel(byte param0) {
         field_c = null;
         if (param0 < 22) {
           PlatformTaskDispatcher var2 = (PlatformTaskDispatcher) null;
-          dj.a(77, 24, 1L, 66, (String) null, -4, 49, 6, -5, true, 116, false, (byte) 34, (PlatformTaskDispatcher) null);
+          IntrusiveDequeCursor.initializeClientConnectionState(77, 24, 1L, 66, (String) null, -4, 49, 6, -5, true, 116, false, (byte) 34, (PlatformTaskDispatcher) null);
         }
     }
 
-    final static String a(byte[] param0, boolean param1) {
+    final static String decodeCp1252Bytes(byte[] param0, boolean param1) {
         RuntimeException var2 = null;
         String stackIn_2_0 = null;
         String stackIn_4_0 = null;
@@ -296,7 +296,7 @@ final class dj {
         }
     }
 
-    dj(IntrusiveDeque param0) {
+    IntrusiveDequeCursor(IntrusiveDeque param0) {
         try {
           this.field_e = param0;
         } catch (RuntimeException runtimeException) {
@@ -311,7 +311,7 @@ final class dj {
         try {
           SecondaryNodeDeque.field_g = param0.readUnsignedShort(0) << 5;
           if (param1 < 122) {
-            dj.a((byte) -97);
+            IntrusiveDequeCursor.clearSharedDefenceLabel((byte) -97);
           }
           var2_int = param0.readUnsignedByte(true);
           SecondaryNodeDeque.field_g = SecondaryNodeDeque.field_g + (var2_int >> 3);

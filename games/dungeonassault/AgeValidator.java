@@ -216,7 +216,7 @@ final class AgeValidator extends TextFieldValidator {
           DualLinkNode.field_m = new String[29];
           DualLinkNode.field_m[0] = DungeonSoundEffectPlayback.field_q.toUpperCase();
           DualLinkNode.field_m[1] = t.field_b.toUpperCase();
-          DualLinkNode.field_m[2] = me.field_c.toUpperCase();
+          DualLinkNode.field_m[2] = DisplayNameAvailabilityCheck.field_c.toUpperCase();
           DualLinkNode.field_m[3] = t.field_b.toUpperCase();
           DualLinkNode.field_m[4] = ResizableModalDialog.field_W.toUpperCase();
           DualLinkNode.field_m[5] = StripedProgressWidget.field_C.toUpperCase();
@@ -240,7 +240,7 @@ final class AgeValidator extends TextFieldValidator {
           DualLinkNode.field_m[23] = uj.field_e.toUpperCase();
           DualLinkNode.field_m[24] = SecondaryNodeDequeIterator.field_k.toUpperCase();
           DualLinkNode.field_m[26] = KeyboardInput.field_d.toUpperCase();
-          DualLinkNode.field_m[25] = an.field_y.toUpperCase();
+          DualLinkNode.field_m[25] = StateStyledWidget.field_y.toUpperCase();
           DualLinkNode.field_m[27] = hk.field_a.toUpperCase();
           var1 = new String[ob.field_ac][];
           var1[ob.field_fc] = bo.field_Gb;
@@ -250,7 +250,7 @@ final class AgeValidator extends TextFieldValidator {
           var1[ob.field_Nb] = jm.field_a;
           var1[ob.field_jc] = DualLinkNode.field_t;
           var1[ob.field_Hb] = qj.field_f;
-          var1[ob.field_Ob] = an.field_F;
+          var1[ob.field_Ob] = StateStyledWidget.field_F;
           var1[ob.field_Qb] = ob.field_oc;
           var1[ob.field_Lb] = sp.field_g;
           var1[ob.field_mc] = DungeonWidgetContainer.field_z;
@@ -380,7 +380,7 @@ final class AgeValidator extends TextFieldValidator {
             hp.field_b[12].field_F = var3_ref_StringLifetime11;
           }
           var3_ref_StringLifetime12 = SaveChangesDialog.field_v;
-          var4Lifetime12 = ba.field_a;
+          var4Lifetime12 = RememberedLoginMethod.field_a;
           if (null != hp.field_b[13]) {
             hp.field_b[13].field_F = var3_ref_StringLifetime12;
             hp.field_b[13].field_G = var4Lifetime12;
@@ -771,7 +771,7 @@ final class AgeValidator extends TextFieldValidator {
             gh.field_i[31].field_t = var4Lifetime65;
           }
           var3_ref_StringLifetime66 = ea.field_a;
-          var4Lifetime66 = an.field_x;
+          var4Lifetime66 = StateStyledWidget.field_x;
           var5Lifetime32 = DungeonTileState.field_b;
           if (null != gh.field_i[32]) {
             gh.field_i[32].field_t = var4Lifetime66;
@@ -804,7 +804,7 @@ final class AgeValidator extends TextFieldValidator {
           }
           var3_ref_StringLifetime70 = nj.field_d;
           var4Lifetime70 = TextLineMetrics.field_a;
-          var5Lifetime36 = eg.field_g;
+          var5Lifetime36 = WeightedLruCache.field_g;
           if (gh.field_i[36] != null) {
             gh.field_i[36].field_o = var5Lifetime36;
             gh.field_i[36].field_z = var3_ref_StringLifetime70;
@@ -825,7 +825,7 @@ final class AgeValidator extends TextFieldValidator {
           ByteStorage.field_a[1] = IsometricDungeonViewport.field_j;
           ByteStorage.field_a[0] = SingleChildWidgetContainer.field_E;
           ByteStorage.field_a[3] = DropTargetWidgetContainer.field_J;
-          ByteStorage.field_a[2] = an.field_C;
+          ByteStorage.field_a[2] = StateStyledWidget.field_C;
           DiskCacheWorker.field_e = new String[254];
           for (var3 = 0; var3 < Bzip2State.field_p.length; var3++) {
             DiskCacheWorker.field_e[var3 + PackedBitSet.field_a] = od.field_b[var3];
@@ -849,11 +849,11 @@ final class AgeValidator extends TextFieldValidator {
           }
           InteractiveWidget.field_H = new fm();
           InteractiveWidget.field_H.a("<col=FF0000>" + qk.field_d + "</col>", -111, "attack");
-          InteractiveWidget.field_H.a("<col=0A7500>" + dj.field_c + "</col>", param0 + 23590, "defence");
+          InteractiveWidget.field_H.a("<col=0A7500>" + IntrusiveDequeCursor.field_c + "</col>", param0 + 23590, "defence");
           InteractiveWidget.field_H.a("<col=21634A>" + pm.field_n + "</col>", -114, "dodge");
           InteractiveWidget.field_H.a("<col=00A7D2>" + QuickChatPhraseDefinition.field_x + "</col>", 59, "sneak");
           InteractiveWidget.field_H.a("<col=9F70CF>" + BufferedSocket.field_a + "</col>", 93, "snare");
-          InteractiveWidget.field_H.a("<col=7B633A>" + eg.field_f + "</col>", 116, "detect");
+          InteractiveWidget.field_H.a("<col=7B633A>" + WeightedLruCache.field_f + "</col>", 116, "detect");
           InteractiveWidget.field_H.a(lh.field_b, -114, "charge");
           InteractiveWidget.field_H.a(LoginPanel.field_L, param0 + 23391, "advance");
           InteractiveWidget.field_H.a(ArchiveProvider.field_d, 66, "flee");
@@ -1036,13 +1036,13 @@ final class AgeValidator extends TextFieldValidator {
             null != ContentTransitionDialog.field_pb &&
             ContentTransitionDialog.field_pb.ensureIndexLoaded(-14354) &&
             ContentTransitionDialog.field_pb.tryLoadGroupByName(false, "benefits")) {
-            GuestPlayConfirmationForm.field_Q = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "headline");
-            gn.field_c = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "blurbpane");
-            AsyncUrlDownload.field_i = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button");
-            DirectByteStorage.field_g = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "signup_text");
-            lg.field_u = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "menu_text");
-            MouseWheelInput.field_g = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button_frame");
-            DelegatingCanvas.field_c = oh.a(AccountCreationResultPanel.field_Qb, "benefits", 11091, "arrow");
+            GuestPlayConfirmationForm.field_Q = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "headline");
+            gn.field_c = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "blurbpane");
+            AsyncUrlDownload.field_i = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button");
+            DirectByteStorage.field_g = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "signup_text");
+            lg.field_u = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "menu_text");
+            MouseWheelInput.field_g = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "button_frame");
+            DelegatingCanvas.field_c = oh.loadRgbSpriteByName(AccountCreationResultPanel.field_Qb, "benefits", 11091, "arrow");
             Bzip2State.field_e = (BitmapFont) ((Object) ah.a(ContentTransitionDialog.field_pb, 200, "large_font", "benefits", AccountCreationResultPanel.field_Qb));
             TextLineMetrics.field_l = (BitmapFont) ((Object) ah.a(ContentTransitionDialog.field_pb, 200, "small_font", "benefits", AccountCreationResultPanel.field_Qb));
             var27 = SoftwareRasterizer.field_b;
@@ -1250,7 +1250,7 @@ final class AgeValidator extends TextFieldValidator {
               var3Lifetime5 = 40 + (la.a(jc.field_e << 4, (byte) 86) * 40 >> 16);
               if (var3Lifetime5 <= 0) {
                 qh.a(245);
-                DungeonTooltip.field_b[me.field_f].draw(269, 340);
+                DungeonTooltip.field_b[DisplayNameAvailabilityCheck.field_f].draw(269, 340);
                 return;
               }
               if (RaiderSelectionWidget.field_S > -DelegatingCanvas.field_c.field_y + 269 &&
@@ -1271,7 +1271,7 @@ final class AgeValidator extends TextFieldValidator {
             }
           }
           qh.a(245);
-          DungeonTooltip.field_b[me.field_f].draw(269, 340);
+          DungeonTooltip.field_b[DisplayNameAvailabilityCheck.field_f].draw(269, 340);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
