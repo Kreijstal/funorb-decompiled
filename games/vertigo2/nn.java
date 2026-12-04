@@ -33,10 +33,10 @@ final class nn extends IntrusiveNode {
           var6_int = param3 + (2 + (485 + (param1 + 8))) + 8;
           MultiplayerStatusMessages.field_f.a(89, var6_int - 6, -6 + td.field_c.field_db, 3, 3);
           var7 = -5 + MultiplayerStatusMessages.field_f.field_db;
-          bp.field_C.a(94, 485 + param1 + (2 + param3), param2, var7 - param2, 5);
-          dj.field_d.a(115, -param1 + bp.field_C.field_Fb - TextureMaterialProperties.field_b.field_Fb, param2, 0, param1);
+          DisplacementTextureFilter.field_C.a(94, 485 + param1 + (2 + param3), param2, var7 - param2, 5);
+          SharedPanelAndClientSettingsResources.field_d.a(115, -param1 + DisplacementTextureFilter.field_C.field_Fb - TextureMaterialProperties.field_b.field_Fb, param2, 0, param1);
           var7 = var7 - (2 + param2);
-          TextureMaterialProperties.field_b.a(82, TextureMaterialProperties.field_b.field_Fb, param2, 0, param1 + dj.field_d.field_Fb);
+          TextureMaterialProperties.field_b.a(82, TextureMaterialProperties.field_b.field_Fb, param2, 0, param1 + SharedPanelAndClientSettingsResources.field_d.field_Fb);
           LabeledWidgetContainer.field_R.a(5, 2, param3, var7 - 5, 5, param1 + 485 + (2 + param3), param0 ^ 3125);
           if (null != TextLineMetrics.field_a) {
             TextLineMetrics.field_a.setBounds(false, LabeledWidgetContainer.field_R.field_wb, LabeledWidgetContainer.field_R.field_N, LabeledWidgetContainer.field_R.field_db, LabeledWidgetContainer.field_R.field_Fb);
@@ -56,11 +56,11 @@ final class nn extends IntrusiveNode {
               var11++;
               var7Lifetime1 = -var13 + (var11 * (td.field_c.field_db - 6 + 2) / (1 + ModalDialogHost.field_L) + 3) - 2;
               if (var12 >= 5) {
-                ea.field_c.a(param0 + 95, var8, var7Lifetime1, var13, var6_int);
+                GameOverlayResources.field_c.a(param0 + 95, var8, var7Lifetime1, var13, var6_int);
               } else {
                 hl.field_q[var12].a(112, var8, var7Lifetime1, var13, var6_int);
                 gh.field_d[var12].a(126, -param1 + var9, var7Lifetime1, 0, param1);
-                w.field_C[var12].a(78, param4, -param5 + var7Lifetime1 - param5, param5, var9);
+                VerticalGradientTextureFilter.field_C[var12].a(78, param4, -param5 + var7Lifetime1 - param5, param5, var9);
                 LabeledWidgetContainer.field_M[var12].a(param0 ^ 91, -param1 + (var8 - var10), -param5 - param5 + var7Lifetime1, param5, var10);
               }
             }
@@ -102,7 +102,7 @@ final class nn extends IntrusiveNode {
         }
     }
 
-    final static RasterBuffer a(int param0, java.awt.Component param1, boolean param2, int param3) {
+    final static RasterBuffer createComponentRasterBuffer(int param0, java.awt.Component param1, boolean param2, int param3) {
         try {
           Class var4 = null;
           Throwable var4_ref = null;

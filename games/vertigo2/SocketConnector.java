@@ -15,11 +15,11 @@ abstract class SocketConnector {
         var3 = Vertigo2.field_L ? 1 : 0;
         if (param0 != 9790) {
           SocketConnector.a(false, 96, 75, 14, 14, -20, -1);
-          if (q.field_y <= 0) {
-            if (!ag.b(49)) {
+          if (QuickChatPhraseDefinition.field_y <= 0) {
+            if (!QuickChatMenuBuilder.b(49)) {
               var2 = 1;
               if (DiskCacheWorker.field_m == null) {
-                if (!rr.field_C) {
+                if (!KaleidoscopeTextureFilter.field_C) {
                   return;
                 }
                 bl.a(param1, var2, param0 ^ -24272);
@@ -28,7 +28,7 @@ abstract class SocketConnector {
             }
             var2 = 0;
             if (DiskCacheWorker.field_m == null) {
-              if (!rr.field_C) {
+              if (!KaleidoscopeTextureFilter.field_C) {
                 return;
               }
               bl.a(param1, var2, param0 ^ -24272);
@@ -36,63 +36,63 @@ abstract class SocketConnector {
             return;
           }
           if (null == DiskCacheWorker.field_m) {
-            dc.field_L = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, 640, gi.field_s, 480);
-            if (null == dc.field_L) {
+            CellularNoiseTextureFilter.field_L = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, 640, gi.field_s, 480);
+            if (null == CellularNoiseTextureFilter.field_L) {
               var2 = 3;
             } else {
-              ap.a(dc.field_L, -8228);
+              CanvasInputAndMusicPatchSupport.attachCanvasInputListeners(CellularNoiseTextureFilter.field_L, -8228);
               var2 = 2;
             }
             if (DiskCacheWorker.field_m != null) {
               return;
             }
-            if (rr.field_C) {
+            if (KaleidoscopeTextureFilter.field_C) {
               bl.a(param1, var2, param0 ^ -24272);
             }
             return;
           }
-          dc.field_L = DiskCacheWorker.field_m.enterFullscreen((byte) 115);
+          CellularNoiseTextureFilter.field_L = DiskCacheWorker.field_m.enterFullscreen((byte) 115);
           ModalDialog.notifyAppletResize(false, 2);
-          if (null == dc.field_L) {
+          if (null == CellularNoiseTextureFilter.field_L) {
             var2 = 3;
             if (DiskCacheWorker.field_m == null) {
-              if (!rr.field_C) {
+              if (!KaleidoscopeTextureFilter.field_C) {
                 return;
               }
               bl.a(param1, var2, param0 ^ -24272);
             }
             return;
           }
-          ap.a(dc.field_L, -8228);
+          CanvasInputAndMusicPatchSupport.attachCanvasInputListeners(CellularNoiseTextureFilter.field_L, -8228);
           var2 = 2;
         } else {
-          if (q.field_y <= 0) {
-            if (!ag.b(49)) {
+          if (QuickChatPhraseDefinition.field_y <= 0) {
+            if (!QuickChatMenuBuilder.b(49)) {
               var2 = 1;
             } else {
               var2 = 0;
             }
           } else {
             if (null == DiskCacheWorker.field_m) {
-              dc.field_L = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, 640, gi.field_s, 480);
-              if (null == dc.field_L) {
+              CellularNoiseTextureFilter.field_L = SoundCache.createFullscreenFocusCanvas(0, 0, (byte) 94, 640, gi.field_s, 480);
+              if (null == CellularNoiseTextureFilter.field_L) {
                 var2 = 3;
               } else {
-                ap.a(dc.field_L, -8228);
+                CanvasInputAndMusicPatchSupport.attachCanvasInputListeners(CellularNoiseTextureFilter.field_L, -8228);
                 var2 = 2;
               }
               if (DiskCacheWorker.field_m == null &&
-                rr.field_C) {
+                KaleidoscopeTextureFilter.field_C) {
                 bl.a(param1, var2, param0 ^ -24272);
               }
               return;
             }
-            dc.field_L = DiskCacheWorker.field_m.enterFullscreen((byte) 115);
+            CellularNoiseTextureFilter.field_L = DiskCacheWorker.field_m.enterFullscreen((byte) 115);
             ModalDialog.notifyAppletResize(false, 2);
-            if (null == dc.field_L) {
+            if (null == CellularNoiseTextureFilter.field_L) {
               var2 = 3;
             } else {
-              ap.a(dc.field_L, -8228);
+              CanvasInputAndMusicPatchSupport.attachCanvasInputListeners(CellularNoiseTextureFilter.field_L, -8228);
               var2 = 2;
             }
           }
@@ -100,7 +100,7 @@ abstract class SocketConnector {
         if (DiskCacheWorker.field_m != null) {
           return;
         }
-        if (!rr.field_C) {
+        if (!KaleidoscopeTextureFilter.field_C) {
           return;
         }
         bl.a(param1, var2, param0 ^ -24272);
@@ -109,11 +109,11 @@ abstract class SocketConnector {
     final static void a(boolean param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         String var7 = null;
         if (param2 != TextureMaterialProperties.field_g) {
-          var7 = up.field_D;
+          var7 = WeaveTextureFilter.field_D;
         } else {
           var7 = vj.field_e;
         }
-        f.a(param4, param5, 115, param3, param6, var7, param1, param0);
+        RangeMaskTextureFilter.a(param4, param5, 115, param3, param6, var7, param1, param0);
     }
 
     public static void a(int param0) {

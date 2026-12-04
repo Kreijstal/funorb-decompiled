@@ -145,23 +145,23 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final ba getValidationStatus(int param0, String param1) {
+    final BirthDateValidationStatus getValidationStatus(int param0, String param1) {
         int var3_int = 0;
         RuntimeException var3 = null;
-        ba stackIn_2_0 = null;
+        BirthDateValidationStatus stackIn_2_0 = null;
         int stackIn_6_0 = 0;
-        ba stackIn_8_0 = null;
-        ba stackIn_10_0 = null;
+        BirthDateValidationStatus stackIn_8_0 = null;
+        BirthDateValidationStatus stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 != -1) {
-            stackIn_2_0 = (ba) null;
+            stackIn_2_0 = (BirthDateValidationStatus) null;
             return stackIn_2_0;
           }
-          stackIn_6_0 = (null != ol.a(param1, param0 - 6674)) ? 0 : 1;
+          stackIn_6_0 = (null != BrickPatternTextureFilter.a(param1, param0 - 6674)) ? 0 : 1;
           var3_int = stackIn_6_0;
           if (var3_int != 0) {
             stackIn_10_0 = GuestPlayConfirmationForm.field_G;

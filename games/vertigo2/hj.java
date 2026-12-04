@@ -6,7 +6,7 @@ final class hj {
     static tj field_f;
     static int field_c;
     static boolean field_g;
-    static hq field_e;
+    static SpriteSheetLoader field_e;
     static boolean field_b;
     static int field_d;
 
@@ -73,12 +73,12 @@ final class hj {
           stackIn_7_6 = 15;
           stackIn_7_7 = true;
           stackIn_7_8 = param1;
-          stackIn_7_9 = uo.field_h;
+          stackIn_7_9 = QuickChatCategoryArchive.field_h;
           stackIn_7_10 = 14;
           stackIn_9_11 = (LevelRenderer.field_b) || (PacketBuffer.field_q);
-          fn.updateLobbyInterfaceWithIntGuard(stackIn_3_0, stackIn_3_1, stackIn_3_2 != 0, stackIn_3_3, stackIn_3_4, stackIn_4_5, stackIn_7_6, stackIn_7_7, stackIn_7_8, stackIn_7_9, stackIn_7_10, stackIn_9_11);
+          HashNoiseTextureFilter.updateLobbyInterfaceWithIntGuard(stackIn_3_0, stackIn_3_1, stackIn_3_2 != 0, stackIn_3_3, stackIn_3_4, stackIn_4_5, stackIn_7_6, stackIn_7_7, stackIn_7_8, stackIn_7_9, stackIn_7_10, stackIn_9_11);
         } else {
-          if (kh.a(-3, BezierTexturePrimitive.field_j.field_Qb)) {
+          if (LobbyPreviewResources.a(-3, BezierTexturePrimitive.field_j.field_Qb)) {
             var2 = 1;
             stackIn_44_0 = 109;
             stackIn_44_1 = 13;
@@ -89,16 +89,16 @@ final class hj {
             stackIn_48_6 = 15;
             stackIn_48_7 = true;
             stackIn_48_8 = param1;
-            stackIn_48_9 = uo.field_h;
+            stackIn_48_9 = QuickChatCategoryArchive.field_h;
             stackIn_48_10 = 14;
             stackIn_50_11 = (LevelRenderer.field_b) || (PacketBuffer.field_q);
-            fn.updateLobbyInterfaceWithIntGuard(stackIn_44_0, stackIn_44_1, stackIn_44_2 != 0, stackIn_44_3, stackIn_44_4, stackIn_45_5, stackIn_48_6, stackIn_48_7, stackIn_48_8, stackIn_48_9, stackIn_48_10, stackIn_50_11);
+            HashNoiseTextureFilter.updateLobbyInterfaceWithIntGuard(stackIn_44_0, stackIn_44_1, stackIn_44_2 != 0, stackIn_44_3, stackIn_44_4, stackIn_45_5, stackIn_48_6, stackIn_48_7, stackIn_48_8, stackIn_48_9, stackIn_48_10, stackIn_50_11);
             if (AgeValidator.field_p) {
               uh.field_Wb.writeCipheredByte(57, 123);
               AgeValidator.field_p = false;
             }
             if (param0 != 1726) {
-              field_e = (hq) null;
+              field_e = (SpriteSheetLoader) null;
             }
             if (!LevelCamera.field_v) {
               return;
@@ -117,17 +117,17 @@ final class hj {
           stackIn_28_6 = 15;
           stackIn_28_7 = true;
           stackIn_28_8 = param1;
-          stackIn_28_9 = uo.field_h;
+          stackIn_28_9 = QuickChatCategoryArchive.field_h;
           stackIn_28_10 = 14;
           stackIn_30_11 = (LevelRenderer.field_b) || (PacketBuffer.field_q);
-          fn.updateLobbyInterfaceWithIntGuard(stackIn_24_0, stackIn_24_1, stackIn_24_2 != 0, stackIn_24_3, stackIn_24_4, stackIn_25_5, stackIn_28_6, stackIn_28_7, stackIn_28_8, stackIn_28_9, stackIn_28_10, stackIn_30_11);
+          HashNoiseTextureFilter.updateLobbyInterfaceWithIntGuard(stackIn_24_0, stackIn_24_1, stackIn_24_2 != 0, stackIn_24_3, stackIn_24_4, stackIn_25_5, stackIn_28_6, stackIn_28_7, stackIn_28_8, stackIn_28_9, stackIn_28_10, stackIn_30_11);
         }
         if (AgeValidator.field_p) {
           uh.field_Wb.writeCipheredByte(57, 123);
           AgeValidator.field_p = false;
         }
         if (param0 != 1726) {
-          field_e = (hq) null;
+          field_e = (SpriteSheetLoader) null;
         }
         if (!LevelCamera.field_v) {
           return;

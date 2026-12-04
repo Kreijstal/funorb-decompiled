@@ -35,7 +35,7 @@ final class aa extends UiPanel {
         if (null == this.field_Ib &&
           TextureOperator.field_n == this &&
           var4 != 0) {
-          bm.g(0);
+          LinearRemapTextureFilter.g(0);
           return true;
         }
         int var5 = TextureOperator.field_r;
@@ -246,12 +246,12 @@ final class aa extends UiPanel {
             this.c(0, 0);
             this.field_Ub = param0;
             this.field_Ib = this.field_Wb[this.field_Ub];
-            bq.a(this.field_Ib, -1);
+            NormalMapTextureFilter.a(this.field_Ib, -1);
             this.field_Ib.c(0, 12);
           } else {
             if (this.field_Ob[param0] == -1) {
               or.b((byte) 110);
-              bm.g(0);
+              LinearRemapTextureFilter.g(0);
             } else {
               var5 = this.field_Ob[param0] | 32768;
               var6 = TextureMaterialProperties.field_g;
@@ -259,13 +259,13 @@ final class aa extends UiPanel {
                 null != BezierTexturePrimitive.field_j) {
                 var6 = 1;
               }
-              if (ArchiveProvider.a(0, var6) == 2) {
+              if (ArchiveProvider.getChatChannelVisibility(0, var6) == 2) {
                 SecondaryNodeDequeIterator.a(var6, 1, param3, (byte) 119);
               }
               var8 = (String) null;
-              tf.a(TextureMaterialProperties.field_g, ea.field_b, 47, (String) null, param1, var5);
-              FrameTimer.a(TextureMaterialProperties.field_g, param2 - 32771, var5, ie.field_Nb, ea.field_b);
-              bm.g(param2 - 32768);
+              ChatPacketAndOverlaySupport.writeChatMessagePacket(TextureMaterialProperties.field_g, GameOverlayResources.field_b, 47, (String) null, param1, var5);
+              FrameTimer.a(TextureMaterialProperties.field_g, param2 - 32771, var5, ie.field_Nb, GameOverlayResources.field_b);
+              LinearRemapTextureFilter.g(param2 - 32768);
               kk.a((byte) 43);
             }
           }

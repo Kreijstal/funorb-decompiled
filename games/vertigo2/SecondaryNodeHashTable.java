@@ -15,9 +15,9 @@ final class SecondaryNodeHashTable {
 
     final static void showLoginProgressDialog(int param0, boolean param1, String param2) {
         try {
-          bf.field_a = param1;
+          LoginFlowResources.field_a = param1;
           PacketBuffer.field_t = true;
-          BirthDateValidator.field_l = new ProgressMessageDialog(AccountServiceResult.field_e, sg.field_a, param2, ArchiveNetworkClient.field_e, bf.field_a);
+          BirthDateValidator.field_l = new ProgressMessageDialog(AccountServiceResult.field_e, sg.field_a, param2, ArchiveNetworkClient.field_e, LoginFlowResources.field_a);
           AccountServiceResult.field_e.showDialog(BirthDateValidator.field_l, param0 ^ param0);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "fi.B(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
@@ -137,8 +137,8 @@ final class SecondaryNodeHashTable {
         RuntimeException decompiledCaughtException = null;
         try {
           var5_int = 34 % ((-6 - param4) / 33);
-          if (hq.a(124, param0, param3, param1)) {
-            stackIn_4_0 = m.a(param2.getFile(param0, param3, (byte) -103), 0);
+          if (SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param0, param3, param1)) {
+            stackIn_4_0 = GrayscaleAverageTextureFilter.createCoverageBitmapFont(param2.getFile(param0, param3, (byte) -103), 0);
             return stackIn_4_0;
           }
           stackIn_2_0 = null;

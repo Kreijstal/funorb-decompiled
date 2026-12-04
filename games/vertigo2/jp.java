@@ -57,7 +57,7 @@ final class jp {
         field_j = null;
     }
 
-    final void a(byte param0) {
+    final void computeVertexBounds(byte param0) {
         int var8 = 0;
         int var2;
         int var3;
@@ -78,7 +78,7 @@ final class jp {
         var3 = 32767;
         var4 = 32767;
         if (param0 != 117) {
-          this.a((byte) -11);
+          this.computeVertexBounds((byte) -11);
         }
         var5 = -32768;
         var6 = -32768;

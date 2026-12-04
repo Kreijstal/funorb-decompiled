@@ -76,7 +76,7 @@ final class tn {
           field_p = -63L;
         }
         CanvasInputAndViewportState.field_c = param1;
-        s.field_u = param0;
+        LeaderboardRequest.field_u = param0;
     }
 
     final int a(byte param0) {
@@ -87,7 +87,7 @@ final class tn {
           if (this.field_b == RadialSelectorWidget.field_N) {
             return 1;
           }
-          if (ba.field_d == 2 &&
+          if (BirthDateValidationStatus.field_d == 2 &&
             AccountNameLoginRequest.a(this.field_a, (byte) -49)) {
             return 1;
           }
@@ -265,9 +265,9 @@ final class tn {
         } else {
           this.field_f = null;
         }
-        this.field_s = ln.field_c;
+        this.field_s = LobbyAndRasterUtilities.field_c;
         this.field_h = MusicPatchPcmStream.field_u;
-        this.field_m = qf.field_a;
+        this.field_m = TextureFilterFactory.field_a;
         this.field_b = FrameTimer.field_a;
         this.field_n = cb.field_Ib;
         this.field_a = PixelCacheSlot.field_p;

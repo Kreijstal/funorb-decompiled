@@ -127,20 +127,20 @@ abstract class TextLayout {
         RichTextLayout.field_q[8] = null;
         RichTextLayout.field_q[9] = np.field_Jb;
         RichTextLayout.field_q[2] = gb.field_a;
-        RichTextLayout.field_q[11] = fn.field_B;
+        RichTextLayout.field_q[11] = HashNoiseTextureFilter.field_B;
         RichTextLayout.field_q[3] = ClientException.field_c;
         RichTextLayout.field_q[5] = AccountCreationResultPanel.field_vb;
         RichTextLayout.field_q[6] = LobbyAndChatMessages.field_b;
         RichTextLayout.field_q[13] = pb.field_a;
         RichTextLayout.field_q[1] = MultiplayerLobbyState.field_a;
-        RichTextLayout.field_q[4] = rr.field_A;
+        RichTextLayout.field_q[4] = KaleidoscopeTextureFilter.field_A;
         RichTextLayout.field_q[7] = ArchiveRequest.field_x;
         RichTextLayout.field_q[0] = DialogMessagePane.field_E;
         RichTextLayout.field_q[22] = EllipsePrimitiveDecoder.field_a;
-        RichTextLayout.field_q[16] = bq.field_G[2];
+        RichTextLayout.field_q[16] = NormalMapTextureFilter.field_G[2];
         RichTextLayout.field_q[20] = RichTextWidget.field_H;
         RichTextLayout.field_q[33] = gm.field_a;
-        RichTextLayout.field_q[32] = ek.field_C;
+        RichTextLayout.field_q[32] = GrayscaleTintTextureFilter.field_C;
         RichTextLayout.field_q[17] = BirthDateValidator.field_n[0];
         if (param0 != -52) {
           return;
@@ -150,25 +150,25 @@ abstract class TextLayout {
         RichTextLayout.field_q[24] = AccountRegistrationPanel.field_K;
         RichTextLayout.field_q[26] = nn.field_p + RegistrationAgreementPane.field_F[1];
         RichTextLayout.field_q[34] = ByteStorage.field_b;
-        RichTextLayout.field_q[35] = in.field_a;
-        RichTextLayout.field_q[25] = RegistrationAgreementPane.field_F[0] + bb.field_y;
+        RichTextLayout.field_q[35] = ChatHistoryAndClientUi.field_a;
+        RichTextLayout.field_q[25] = RegistrationAgreementPane.field_F[0] + SelectiveColorScaleTextureFilter.field_y;
         RichTextLayout.field_q[29] = vo.field_v;
-        RichTextLayout.field_q[14] = bq.field_G[0];
-        RichTextLayout.field_q[30] = vi.field_B;
+        RichTextLayout.field_q[14] = NormalMapTextureFilter.field_G[0];
+        RichTextLayout.field_q[30] = CampaignScoreSubmission.field_B;
         RichTextLayout.field_q[23] = ResizableModalDialog.field_Q;
         RichTextLayout.field_q[21] = FullscreenFocusCanvas.field_f;
-        RichTextLayout.field_q[27] = vi.field_x;
-        RichTextLayout.field_q[15] = bq.field_G[1];
+        RichTextLayout.field_q[27] = CampaignScoreSubmission.field_x;
+        RichTextLayout.field_q[15] = NormalMapTextureFilter.field_G[1];
         RichTextLayout.field_q[18] = BirthDateValidator.field_n[1];
         RichTextLayout.field_q[28] = gm.field_a;
-        RichTextLayout.field_q[36] = ja.a(ek.field_C, (byte) -44);
+        RichTextLayout.field_q[36] = ja.a(GrayscaleTintTextureFilter.field_C, (byte) -44);
         AnimationSkeleton.field_q = new String[23];
         AnimationSkeleton.field_q[7] = AccountCreationResultPanel.field_vb.toLowerCase();
         AnimationSkeleton.field_q[17] = RichTextLayout.field_q[29].toLowerCase();
         AnimationSkeleton.field_q[18] = RichTextLayout.field_q[29].toLowerCase();
         AnimationSkeleton.field_q[8] = EllipsePrimitiveDecoder.field_a.toLowerCase();
         AnimationSkeleton.field_q[9] = EllipsePrimitiveDecoder.field_a.toLowerCase();
-        AnimationSkeleton.field_q[6] = rr.field_A.toLowerCase();
+        AnimationSkeleton.field_q[6] = KaleidoscopeTextureFilter.field_A.toLowerCase();
         AnimationSkeleton.field_q[5] = ClientException.field_c.toLowerCase();
         AnimationSkeleton.field_q[1] = PauseMenuResources.field_d.toLowerCase();
         AnimationSkeleton.field_q[2] = PauseMenuResources.field_d.toLowerCase();
@@ -178,8 +178,8 @@ abstract class TextLayout {
         AnimationSkeleton.field_q[13] = DiskCacheWorker.field_i.toLowerCase();
         AnimationSkeleton.field_q[15] = ByteStorage.field_e.toLowerCase();
         AnimationSkeleton.field_q[14] = ValidationStatusIcon.field_I.toLowerCase();
-        AnimationSkeleton.field_q[19] = ek.field_C.toLowerCase();
-        AnimationSkeleton.field_q[21] = nb.field_E.toLowerCase();
+        AnimationSkeleton.field_q[19] = GrayscaleTintTextureFilter.field_C.toLowerCase();
+        AnimationSkeleton.field_q[21] = CrossPatternTextureFilter.field_E.toLowerCase();
         td.field_l = new String[11];
         td.field_l[9] = FullscreenStatusDialog.field_ab;
         td.field_l[6] = ValidationStatusIcon.field_I;
@@ -189,15 +189,15 @@ abstract class TextLayout {
         td.field_l[10] = rp.field_d;
         ValidationStatusWidget.field_U = new String[10];
         td.field_l[2] = or.field_l;
-        td.field_l[1] = wp.field_e;
+        td.field_l[1] = DomainValidationStatus.field_e;
         td.field_l[5] = MenuSelectionCursor.field_e;
         td.field_l[3] = ua.field_d;
         td.field_l[7] = MusicPatchNode.field_t;
-        ValidationStatusWidget.field_U[0] = gg.field_s;
+        ValidationStatusWidget.field_U[0] = SamplePlaybackEntry.field_s;
         ValidationStatusWidget.field_U[5] = kf.field_a;
         ValidationStatusWidget.field_U[7] = b.field_b;
         ValidationStatusWidget.field_U[8] = pb.field_d;
-        ValidationStatusWidget.field_U[2] = jb.field_L;
+        ValidationStatusWidget.field_U[2] = HslAdjustmentTextureFilter.field_L;
         ValidationStatusWidget.field_U[4] = GameApplet.field_c;
         ValidationStatusWidget.field_U[1] = an.field_e;
         ValidationStatusWidget.field_U[6] = b.field_a;
@@ -311,9 +311,9 @@ abstract class TextLayout {
                 var10 = var10 ^ 285L;
             }
             var12 = var2 ^ var10;
-            field_h[0][var0] = bq.bitwiseOr(var12, bq.bitwiseOr(var4 << 8, bq.bitwiseOr(var8 << 16, bq.bitwiseOr(var10 << 24, bq.bitwiseOr(bq.bitwiseOr(var6 << 40, bq.bitwiseOr(var2 << 56, var2 << 48)), var2 << 32)))));
+            field_h[0][var0] = NormalMapTextureFilter.bitwiseOr(var12, NormalMapTextureFilter.bitwiseOr(var4 << 8, NormalMapTextureFilter.bitwiseOr(var8 << 16, NormalMapTextureFilter.bitwiseOr(var10 << 24, NormalMapTextureFilter.bitwiseOr(NormalMapTextureFilter.bitwiseOr(var6 << 40, NormalMapTextureFilter.bitwiseOr(var2 << 56, var2 << 48)), var2 << 32)))));
             for (var14 = 1; var14 < 8; var14++) {
-                field_h[var14][var0] = bq.bitwiseOr(field_h[-1 + var14][var0] << 56, field_h[var14 - 1][var0] >>> 8);
+                field_h[var14][var0] = NormalMapTextureFilter.bitwiseOr(field_h[-1 + var14][var0] << 56, field_h[var14 - 1][var0] >>> 8);
             }
             var0++;
         }

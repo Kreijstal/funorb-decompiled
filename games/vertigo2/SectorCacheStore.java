@@ -100,9 +100,9 @@ final class SectorCacheStore {
                 return (byte[]) (stackIn_3_0);
               }
               this.field_i.seek(-23669, (long)(param0 * 6));
-              this.field_i.readFully(-128, 0, lf.field_D, 6);
-              var4_int = (255 & lf.field_D[2]) + ((lf.field_D[0] << 16 & 16711680) + (lf.field_D[1] << 8 & 65280));
-              var5 = (255 & lf.field_D[5]) + ((16711680 & lf.field_D[3] << 16) + (lf.field_D[4] << 8 & 65280));
+              this.field_i.readFully(-128, 0, HorizontalGradientTextureFilter.field_D, 6);
+              var4_int = (255 & HorizontalGradientTextureFilter.field_D[2]) + ((HorizontalGradientTextureFilter.field_D[0] << 16 & 16711680) + (HorizontalGradientTextureFilter.field_D[1] << 8 & 65280));
+              var5 = (255 & HorizontalGradientTextureFilter.field_D[5]) + ((16711680 & HorizontalGradientTextureFilter.field_D[3] << 16) + (HorizontalGradientTextureFilter.field_D[4] << 8 & 65280));
               if (var4_int < 0) {
                 return null;
               }
@@ -134,21 +134,21 @@ final class SectorCacheStore {
                     var9 = 512;
                   }
                   var14 = 8;
-                  this.field_h.readFully(-127, 0, lf.field_D, var9 + var14);
-                  var12 = (255 & lf.field_D[6]) + (lf.field_D[5] << 8 & 65280) + ((255 & lf.field_D[4]) << 16);
-                  var13 = 255 & lf.field_D[7];
-                  var10 = (255 & lf.field_D[1]) + ((lf.field_D[0] & 255) << 8);
-                  var11 = ((255 & lf.field_D[2]) << 8) + (255 & lf.field_D[3]);
+                  this.field_h.readFully(-127, 0, HorizontalGradientTextureFilter.field_D, var9 + var14);
+                  var12 = (255 & HorizontalGradientTextureFilter.field_D[6]) + (HorizontalGradientTextureFilter.field_D[5] << 8 & 65280) + ((255 & HorizontalGradientTextureFilter.field_D[4]) << 16);
+                  var13 = 255 & HorizontalGradientTextureFilter.field_D[7];
+                  var10 = (255 & HorizontalGradientTextureFilter.field_D[1]) + ((HorizontalGradientTextureFilter.field_D[0] & 255) << 8);
+                  var11 = ((255 & HorizontalGradientTextureFilter.field_D[2]) << 8) + (255 & HorizontalGradientTextureFilter.field_D[3]);
                 } else {
                   var14 = 10;
                   if (510 < var9) {
                     var9 = 510;
                   }
-                  this.field_h.readFully(-121, 0, lf.field_D, var9 + var14);
-                  var12 = (255 & lf.field_D[8]) + ((255 & lf.field_D[7]) << 8) + (16711680 & lf.field_D[6] << 16);
-                  var10 = (255 & lf.field_D[3]) + (lf.field_D[2] << 8 & 65280) + ((lf.field_D[1] << 16 & 16711680) + (-16777216 & lf.field_D[0] << 24));
-                  var11 = (255 & lf.field_D[5]) + ((255 & lf.field_D[4]) << 8);
-                  var13 = lf.field_D[9] & 255;
+                  this.field_h.readFully(-121, 0, HorizontalGradientTextureFilter.field_D, var9 + var14);
+                  var12 = (255 & HorizontalGradientTextureFilter.field_D[8]) + ((255 & HorizontalGradientTextureFilter.field_D[7]) << 8) + (16711680 & HorizontalGradientTextureFilter.field_D[6] << 16);
+                  var10 = (255 & HorizontalGradientTextureFilter.field_D[3]) + (HorizontalGradientTextureFilter.field_D[2] << 8 & 65280) + ((HorizontalGradientTextureFilter.field_D[1] << 16 & 16711680) + (-16777216 & HorizontalGradientTextureFilter.field_D[0] << 24));
+                  var11 = (255 & HorizontalGradientTextureFilter.field_D[5]) + ((255 & HorizontalGradientTextureFilter.field_D[4]) << 8);
+                  var13 = HorizontalGradientTextureFilter.field_D[9] & 255;
                 }
                 if (param0 != var10) {
                   return null;
@@ -171,7 +171,7 @@ final class SectorCacheStore {
                 for (var16 = var14; var15 > var16; var16++) {
                   incrementValue$2 = var7;
                   var7++;
-                  var6[incrementValue$2] = lf.field_D[var16];
+                  var6[incrementValue$2] = HorizontalGradientTextureFilter.field_D[var16];
                 }
               }
               stackIn_51_0 = var6;
@@ -193,14 +193,14 @@ final class SectorCacheStore {
     final static void a(int param0) {
         if (param0 == -32739) {
           if (ce.field_b != TextLayout.field_g.field_d) {
-            tc.field_b = tc.field_b + (TextLayout.field_g.field_d - ce.field_b);
+            ChatPanelAndBackButtonResources.field_b = ChatPanelAndBackButtonResources.field_b + (TextLayout.field_g.field_d - ce.field_b);
             ce.field_b = TextLayout.field_g.field_d;
           }
           if (!(TextFieldValidator.field_i <= 0)) {
             TextFieldValidator.field_i = TextFieldValidator.field_i - 1;
           }
           if (TextFieldValidator.field_i > 0) {
-            kg.c((byte) 82);
+            FractalNoiseTextureFilter.c((byte) 82);
           }
           return;
         }
@@ -212,7 +212,7 @@ final class SectorCacheStore {
         if (kb.field_e.pollNetwork(-3599)) {
           return 0;
         }
-        return f.g(0);
+        return RangeMaskTextureFilter.g(0);
     }
 
     final static String d(int param0) {
@@ -259,8 +259,8 @@ final class SectorCacheStore {
                     return false;
                   }
                   this.field_i.seek(-23669, (long)(6 * param3));
-                  this.field_i.readFully(-113, 0, lf.field_D, 6);
-                  var7_int = (255 & lf.field_D[5]) + (((255 & lf.field_D[4]) << 8) + (16711680 & lf.field_D[3] << 16));
+                  this.field_i.readFully(-113, 0, HorizontalGradientTextureFilter.field_D, 6);
+                  var7_int = (255 & HorizontalGradientTextureFilter.field_D[5]) + (((255 & HorizontalGradientTextureFilter.field_D[4]) << 8) + (16711680 & HorizontalGradientTextureFilter.field_D[3] << 16));
                   if (var7_int <= 0 ||
                     !((long)var7_int <= this.field_h.length(-1) / 520L)) {
                     return false;
@@ -271,14 +271,14 @@ final class SectorCacheStore {
                     var7_int = 1;
                   }
                 }
-                lf.field_D[1] = (byte)(param4 >> 8);
-                lf.field_D[0] = (byte)(param4 >> 16);
-                lf.field_D[5] = (byte)var7_int;
-                lf.field_D[4] = (byte)(var7_int >> 8);
-                lf.field_D[3] = (byte)(var7_int >> 16);
-                lf.field_D[2] = (byte)param4;
+                HorizontalGradientTextureFilter.field_D[1] = (byte)(param4 >> 8);
+                HorizontalGradientTextureFilter.field_D[0] = (byte)(param4 >> 16);
+                HorizontalGradientTextureFilter.field_D[5] = (byte)var7_int;
+                HorizontalGradientTextureFilter.field_D[4] = (byte)(var7_int >> 8);
+                HorizontalGradientTextureFilter.field_D[3] = (byte)(var7_int >> 16);
+                HorizontalGradientTextureFilter.field_D[2] = (byte)param4;
                 this.field_i.seek(-23669, (long)(param3 * 6));
-                this.field_i.write(param2 - 255, 6, 0, lf.field_D);
+                this.field_i.write(param2 - 255, 6, 0, HorizontalGradientTextureFilter.field_D);
                 var8 = 0;
                 var9 = 0;
                 scanLoop1: while (true) {
@@ -289,7 +289,7 @@ final class SectorCacheStore {
                       this.field_h.seek(-23669, (long)(var7_int * 520));
                       if (param3 <= 65535) {
                         try {
-                          this.field_h.readFully(-122, 0, lf.field_D, 8);
+                          this.field_h.readFully(-122, 0, HorizontalGradientTextureFilter.field_D, 8);
                           decompiledRegionSelector0 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter0) {
                           decompiledCaughtException = decompiledCaughtParameter0;
@@ -299,13 +299,13 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector0 != 0) {
                           break scanLoop1;
                         }
-                        var13 = lf.field_D[7] & 255;
-                        var11 = (255 & lf.field_D[1]) + (65280 & lf.field_D[0] << 8);
-                        var12 = (255 & lf.field_D[3]) + ((255 & lf.field_D[2]) << 8);
-                        var10 = ((lf.field_D[5] & 255) << 8) + (((255 & lf.field_D[4]) << 16) + (255 & lf.field_D[6]));
+                        var13 = HorizontalGradientTextureFilter.field_D[7] & 255;
+                        var11 = (255 & HorizontalGradientTextureFilter.field_D[1]) + (65280 & HorizontalGradientTextureFilter.field_D[0] << 8);
+                        var12 = (255 & HorizontalGradientTextureFilter.field_D[3]) + ((255 & HorizontalGradientTextureFilter.field_D[2]) << 8);
+                        var10 = ((HorizontalGradientTextureFilter.field_D[5] & 255) << 8) + (((255 & HorizontalGradientTextureFilter.field_D[4]) << 16) + (255 & HorizontalGradientTextureFilter.field_D[6]));
                       } else {
                         try {
-                          this.field_h.readFully(param2 ^ -162, 0, lf.field_D, 10);
+                          this.field_h.readFully(param2 ^ -162, 0, HorizontalGradientTextureFilter.field_D, 10);
                           decompiledRegionSelector1 = 0;
                         } catch (java.io.EOFException decompiledCaughtParameter1) {
                           decompiledCaughtException = decompiledCaughtParameter1;
@@ -315,10 +315,10 @@ final class SectorCacheStore {
                         if (decompiledRegionSelector1 != 0) {
                           break scanLoop1;
                         }
-                        var12 = (lf.field_D[5] & 255) + ((lf.field_D[4] & 255) << 8);
-                        var13 = lf.field_D[9] & 255;
-                        var11 = (255 & lf.field_D[3]) + ((lf.field_D[2] & 255) << 8) + (((lf.field_D[1] & 255) << 16) + ((lf.field_D[0] & 255) << 24));
-                        var10 = ((255 & lf.field_D[7]) << 8) + ((16711680 & lf.field_D[6] << 16) + (255 & lf.field_D[8]));
+                        var12 = (HorizontalGradientTextureFilter.field_D[5] & 255) + ((HorizontalGradientTextureFilter.field_D[4] & 255) << 8);
+                        var13 = HorizontalGradientTextureFilter.field_D[9] & 255;
+                        var11 = (255 & HorizontalGradientTextureFilter.field_D[3]) + ((HorizontalGradientTextureFilter.field_D[2] & 255) << 8) + (((HorizontalGradientTextureFilter.field_D[1] & 255) << 16) + ((HorizontalGradientTextureFilter.field_D[0] & 255) << 24));
+                        var10 = ((255 & HorizontalGradientTextureFilter.field_D[7]) << 8) + ((16711680 & HorizontalGradientTextureFilter.field_D[6] << 16) + (255 & HorizontalGradientTextureFilter.field_D[8]));
                       }
                       if ((var11 == param3 &&
                         var9 == var12 &&
@@ -345,16 +345,16 @@ final class SectorCacheStore {
                       var10 = 0;
                     }
                     if (param3 <= 65535) {
-                      lf.field_D[7] = (byte)this.field_b;
-                      lf.field_D[5] = (byte)(var10 >> 8);
-                      lf.field_D[2] = (byte)(var9 >> 8);
-                      lf.field_D[3] = (byte)var9;
-                      lf.field_D[4] = (byte)(var10 >> 16);
-                      lf.field_D[1] = (byte)param3;
-                      lf.field_D[6] = (byte)var10;
-                      lf.field_D[0] = (byte)(param3 >> 8);
+                      HorizontalGradientTextureFilter.field_D[7] = (byte)this.field_b;
+                      HorizontalGradientTextureFilter.field_D[5] = (byte)(var10 >> 8);
+                      HorizontalGradientTextureFilter.field_D[2] = (byte)(var9 >> 8);
+                      HorizontalGradientTextureFilter.field_D[3] = (byte)var9;
+                      HorizontalGradientTextureFilter.field_D[4] = (byte)(var10 >> 16);
+                      HorizontalGradientTextureFilter.field_D[1] = (byte)param3;
+                      HorizontalGradientTextureFilter.field_D[6] = (byte)var10;
+                      HorizontalGradientTextureFilter.field_D[0] = (byte)(param3 >> 8);
                       this.field_h.seek(-23669, (long)(var7_int * 520));
-                      this.field_h.write(param2 - 255, 8, 0, lf.field_D);
+                      this.field_h.write(param2 - 255, 8, 0, HorizontalGradientTextureFilter.field_D);
                       var11 = param4 - var8;
                       if (var11 > 512) {
                         var11 = 512;
@@ -362,18 +362,18 @@ final class SectorCacheStore {
                       this.field_h.write(0, var11, var8, param1);
                       var8 = var8 + var11;
                     } else {
-                      lf.field_D[2] = (byte)(param3 >> 8);
-                      lf.field_D[5] = (byte)var9;
-                      lf.field_D[3] = (byte)param3;
-                      lf.field_D[4] = (byte)(var9 >> 8);
-                      lf.field_D[0] = (byte)(param3 >> 24);
-                      lf.field_D[9] = (byte)this.field_b;
-                      lf.field_D[1] = (byte)(param3 >> 16);
-                      lf.field_D[6] = (byte)(var10 >> 16);
-                      lf.field_D[8] = (byte)var10;
-                      lf.field_D[7] = (byte)(var10 >> 8);
+                      HorizontalGradientTextureFilter.field_D[2] = (byte)(param3 >> 8);
+                      HorizontalGradientTextureFilter.field_D[5] = (byte)var9;
+                      HorizontalGradientTextureFilter.field_D[3] = (byte)param3;
+                      HorizontalGradientTextureFilter.field_D[4] = (byte)(var9 >> 8);
+                      HorizontalGradientTextureFilter.field_D[0] = (byte)(param3 >> 24);
+                      HorizontalGradientTextureFilter.field_D[9] = (byte)this.field_b;
+                      HorizontalGradientTextureFilter.field_D[1] = (byte)(param3 >> 16);
+                      HorizontalGradientTextureFilter.field_D[6] = (byte)(var10 >> 16);
+                      HorizontalGradientTextureFilter.field_D[8] = (byte)var10;
+                      HorizontalGradientTextureFilter.field_D[7] = (byte)(var10 >> 8);
                       this.field_h.seek(-23669, (long)(520 * var7_int));
-                      this.field_h.write(param2 ^ 255, 10, 0, lf.field_D);
+                      this.field_h.write(param2 ^ 255, 10, 0, HorizontalGradientTextureFilter.field_D);
                       var11 = param4 - var8;
                       if (510 < var11) {
                         var11 = 510;

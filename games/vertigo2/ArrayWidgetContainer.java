@@ -233,12 +233,12 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
     }
 
     final static void serviceClientAudio(int param0) {
-        gg var1 = null;
+        SamplePlaybackEntry var1 = null;
         int var2 = 0;
         boolean stackIn_19_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1_ref = null;
-        gg var1Lifetime1;
+        SamplePlaybackEntry var1Lifetime1;
         var2 = Vertigo2.field_L ? 1 : 0;
         try {
           MatchResultsRequest.field_r.serviceOutput();
@@ -246,20 +246,20 @@ abstract class ArrayWidgetContainer extends UiWidget implements WidgetContainerM
           eh.field_c = eh.field_c - 1;
           if (eh.field_c == param0) {
             eh.field_c = 200;
-            var1 = (gg) (fm.field_b.beginBackward((byte) 100));
+            var1 = (SamplePlaybackEntry) (fm.field_b.beginBackward((byte) 100));
             while (var1 != null) {
               if (!var1.field_q.isLinked(param0 + 91)) {
                 var1.unlink(2);
               }
-              var1 = (gg) (fm.field_b.nextBackward(104));
+              var1 = (SamplePlaybackEntry) (fm.field_b.nextBackward(104));
             }
             if (TextLayout.field_b != null) {
-              var1Lifetime1 = (gg) (TextLayout.field_b.beginBackward((byte) 100));
+              var1Lifetime1 = (SamplePlaybackEntry) (TextLayout.field_b.beginBackward((byte) 100));
               while (var1Lifetime1 != null) {
                 if (!var1Lifetime1.field_q.isLinked(86)) {
                   var1Lifetime1.unlink(2);
                 }
-                var1Lifetime1 = (gg) (TextLayout.field_b.nextBackward(96));
+                var1Lifetime1 = (SamplePlaybackEntry) (TextLayout.field_b.nextBackward(96));
               }
             }
           }

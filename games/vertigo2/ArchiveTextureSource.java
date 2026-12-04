@@ -26,10 +26,10 @@ class ArchiveTextureSource implements TextureSource {
         return this.getTextureDefinition(param0 ^ -28760, param2).a(this.field_e, (double)param1, param3, this.field_g[param2].field_i, param5, 27127, param4, (TextureSource) (this));
     }
 
-    he getTextureDefinition(int param0, int param1) {
+    ProceduralTextureGraph getTextureDefinition(int param0, int param1) {
         DualLinkNode var3 = this.field_h.a((long)param1, false);
         if (var3 != null) {
-          return (he) (var3);
+          return (ProceduralTextureGraph) (var3);
         }
         byte[] var4 = this.field_i.getFlatFile(true, param1);
         if (param0 != 21922) {
@@ -38,13 +38,13 @@ class ArchiveTextureSource implements TextureSource {
         if (var4 == null) {
           return null;
         }
-        he var5 = new he(new PacketBuffer(var4));
+        ProceduralTextureGraph var5 = new ProceduralTextureGraph(new PacketBuffer(var4));
         this.field_h.a(-1, var5, (long)param1);
         return var5;
     }
 
     public final boolean isTextureReady(int param0, int param1) {
-        he var3;
+        ProceduralTextureGraph var3;
         boolean stackIn_6_0 = false;
         var3 = this.getTextureDefinition(21922, param1);
         if (param0 != 0) {

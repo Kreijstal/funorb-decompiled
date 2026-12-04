@@ -43,16 +43,16 @@ final class SecondaryNodeDequeIterator implements Iterator {
           return;
         }
         if (param0 == 0 &&
-          rm.field_B != param1) {
-          rm.field_B = param1;
-          dc.field_B = true;
-          jm.d(1, param2);
+          TileTextureFilter.field_B != param1) {
+          TileTextureFilter.field_B = param1;
+          CellularNoiseTextureFilter.field_B = true;
+          ColorGradientTextureFilter.d(1, param2);
         }
         if (param0 == 1 &&
           param1 != ConfirmedEmailAvailabilityValidator.field_p) {
           ConfirmedEmailAvailabilityValidator.field_p = param1;
-          dc.field_B = true;
-          jm.d(1, param2);
+          CellularNoiseTextureFilter.field_B = true;
+          ColorGradientTextureFilter.d(1, param2);
         }
         if (2 != param0) {
           return;
@@ -61,8 +61,8 @@ final class SecondaryNodeDequeIterator implements Iterator {
           return;
         }
         mf.field_b = param1;
-        dc.field_B = true;
-        jm.d(1, param2);
+        CellularNoiseTextureFilter.field_B = true;
+        ColorGradientTextureFilter.d(1, param2);
     }
 
     public final void remove() {

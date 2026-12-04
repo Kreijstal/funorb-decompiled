@@ -4,7 +4,7 @@
 final class PcmOutputWorker implements Runnable {
     volatile boolean field_b;
     volatile boolean field_a;
-    static wp field_e;
+    static DomainValidationStatus field_e;
     static int[] field_f;
     PlatformTaskDispatcher field_c;
     volatile AudioOutput[] field_d;
@@ -78,7 +78,7 @@ final class PcmOutputWorker implements Runnable {
             }
             ArrayWidgetContainer.sleepMillis(true, 10L);
             Object var5 = (Object) null;
-            e.postAwtWakeupEvent(this.field_c, (Object) null, -29785);
+            WidgetAppearance.postAwtWakeupEvent(this.field_c, (Object) null, -29785);
           }
         } catch (Exception exception) {
           String var6 = (String) null;
@@ -103,11 +103,11 @@ final class PcmOutputWorker implements Runnable {
           }
           var2 = LobbyAndChatMessages.field_h.beginBackward((byte) 100);
           while (var2 != null) {
-            hm.d(0, param0);
+            BumpLightingTextureFilter.d(0, param0);
             var2 = LobbyAndChatMessages.field_h.nextBackward(41);
           }
           if (param1 != 2) {
-            field_e = (wp) null;
+            field_e = (DomainValidationStatus) null;
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -128,30 +128,30 @@ final class PcmOutputWorker implements Runnable {
     final static void layoutLobbyAndGamePanels(int param0) {
         DraggableWidgetContainer.field_G = SoftwareRasterizer.field_e;
         om.field_D = SoftwareRasterizer.field_j;
-        km.i(202);
+        CachedNoisePermutation.i(202);
         ShapeDrawingTextureFilter.field_D.a(0, 14017, ca.field_h.field_Fb, 0, -2 + (-40 + ca.field_h.field_db));
-        bf.field_c.a(86, MouseWheelInput.field_k.field_Fb, Archive.field_f, 0, 0);
+        LoginFlowResources.field_c.a(86, MouseWheelInput.field_k.field_Fb, Archive.field_f, 0, 0);
         int var1 = 2 + Archive.field_f;
         BufferedRandomAccessFile.field_j.a(94, MouseWheelInput.field_k.field_Fb, MouseWheelInput.field_k.field_db - (MidiPcmStream.field_S ? var1 : 0), !MidiPcmStream.field_S ? 0 : var1, 0);
         PauseMenuResources.layoutPauseMenuPanels((byte) -52);
         DirectByteStorage.field_j.a(123, ca.field_h.field_Fb, 40, ca.field_h.field_db - 40, 0);
-        qn.field_s.a(121, ud.field_A.field_Fb, 30, 0, 0);
-        ja.field_b.a(115, ud.field_A.field_Fb, -30 + (-2 + ud.field_A.field_db - 40), 30, 0);
+        qn.field_s.a(121, QuickChatCategoryDefinition.field_A.field_Fb, 30, 0, 0);
+        ja.field_b.a(115, QuickChatCategoryDefinition.field_A.field_Fb, -30 + (-2 + QuickChatCategoryDefinition.field_A.field_db - 40), 30, 0);
         PauseMenuResources.field_a.a(72, 68, 30, 5, 5);
         mn.field_n.a(82, 78, 30, 5, 75);
         QuickChatParameterType.field_f.a(73, 48, 30, 5, 155);
         int var2 = 52 / ((param0 - 27) / 42);
-        ok.field_b.a(78, 48, 30, 5, 205);
+        GamePanelPresentation.field_b.a(78, 48, 30, 5, 205);
         int var3 = !MidiPcmStream.field_S ? 200 : 250;
         SocialListPlayerRow.field_Nb.a(98, 363 - var3, 30, 5, var3 + 5);
-        MouseInputHandler.field_b.a(72, -365 + (-5 + (ud.field_A.field_Fb - 5)), 30, 5, 370);
+        MouseInputHandler.field_b.a(72, -365 + (-5 + (QuickChatCategoryDefinition.field_A.field_Fb - 5)), 30, 5, 370);
         CachedArchiveSource.field_v.a(37, 2, GrowableIntArray.field_k, -5 + (ja.field_b.field_db - 5 - 32), 5, ja.field_b.field_Fb - 10, 3124);
-        int var4 = (ud.field_A.field_Fb + 2) / 2;
-        b.field_h.a(125, -2 + var4, 40, -40 + ud.field_A.field_db, 0);
+        int var4 = (QuickChatCategoryDefinition.field_A.field_Fb + 2) / 2;
+        b.field_h.a(125, -2 + var4, 40, -40 + QuickChatCategoryDefinition.field_A.field_db, 0);
         if (!MidiPcmStream.field_S) {
           var4 = 0;
         }
-        la.field_f.a(74, ud.field_A.field_Fb - var4, 40, -40 + ud.field_A.field_db, var4);
+        la.field_f.a(74, QuickChatCategoryDefinition.field_A.field_Fb - var4, 40, -40 + QuickChatCategoryDefinition.field_A.field_db, var4);
     }
 
     PcmOutputWorker() {
@@ -161,6 +161,6 @@ final class PcmOutputWorker implements Runnable {
     }
 
     static {
-        field_e = new wp();
+        field_e = new DomainValidationStatus();
     }
 }

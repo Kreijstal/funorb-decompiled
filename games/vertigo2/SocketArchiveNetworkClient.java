@@ -344,17 +344,17 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           if (on.field_e[param1] > on.field_e[param3]) {
             return false;
           }
-          if (hm.field_A[param1] < hm.field_A[param3]) {
+          if (BumpLightingTextureFilter.field_A[param1] < BumpLightingTextureFilter.field_A[param3]) {
             return true;
           }
-          if (hm.field_A[param1] > hm.field_A[param3]) {
+          if (BumpLightingTextureFilter.field_A[param1] > BumpLightingTextureFilter.field_A[param3]) {
             return false;
           }
         } else {
-          if (hm.field_A[param3] > hm.field_A[param1]) {
+          if (BumpLightingTextureFilter.field_A[param3] > BumpLightingTextureFilter.field_A[param1]) {
             return true;
           }
-          if (hm.field_A[param1] > hm.field_A[param3]) {
+          if (BumpLightingTextureFilter.field_A[param1] > BumpLightingTextureFilter.field_A[param3]) {
             return false;
           }
           if (on.field_e[param1] < on.field_e[param3]) {

@@ -22,7 +22,7 @@ final class NanoFrameTimer extends FrameTimer {
           if (param3 != 13416) {
             field_k = -9;
           }
-          if (hq.a(124, param1, param0, param2)) {
+          if (SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param1, param0, param2)) {
             return vd.a((byte) 76);
           }
           return null;
@@ -108,10 +108,10 @@ final class NanoFrameTimer extends FrameTimer {
 
     final static boolean a(byte param0) {
         if (param0 == 107) {
-          return 250 < hm.field_F ? true : false;
+          return 250 < BumpLightingTextureFilter.field_F ? true : false;
         }
         field_k = -83;
-        return 250 < hm.field_F ? true : false;
+        return 250 < BumpLightingTextureFilter.field_F ? true : false;
     }
 
     public static void clearDeclaredStaticReferences(int param0) {

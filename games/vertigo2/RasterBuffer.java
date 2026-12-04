@@ -38,7 +38,7 @@ abstract class RasterBuffer {
             stackIn_3_0 = or.field_a;
             return stackIn_3_0;
           }
-          if (ba.field_d != 2) {
+          if (BirthDateValidationStatus.field_d != 2) {
             stackIn_7_0 = ConfirmedEmailAvailabilityValidator.field_o;
             return stackIn_7_0;
           }
@@ -126,7 +126,7 @@ abstract class RasterBuffer {
           }
           boolean decompiledFrameRemainder0 = true;
           if (param4 != null && (param3 != 2 ||
-            rm.a((byte) -125, param1, param2))) {
+            TileTextureFilter.a((byte) -125, param1, param2))) {
             stackIn_8_0 = true;
             decompiledFrameRemainder0 = false;
           }

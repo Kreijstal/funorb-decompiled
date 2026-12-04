@@ -38,14 +38,14 @@ final class ti {
         RuntimeException decompiledCaughtException = null;
         RuntimeException var4 = null;
         try {
-          fm.a(RasterBuffer.field_a, fm.field_e, ca.field_f, ol.field_H, 12895, kb.field_c, MusicPatchPcmStream.field_t, param0, AccountRequestState.field_b, ja.field_e, ip.field_a, RichTextWidget.field_N);
+          fm.a(RasterBuffer.field_a, fm.field_e, ca.field_f, BrickPatternTextureFilter.field_H, 12895, kb.field_c, MusicPatchPcmStream.field_t, param0, AccountRequestState.field_b, ja.field_e, ip.field_a, RichTextWidget.field_N);
           kb.field_d = gk.a(param1, "lobby", "chatfilter", true);
-          ba.field_f[1] = uo.field_j;
-          ba.field_f[2] = vg.field_a;
+          BirthDateValidationStatus.field_f[1] = QuickChatCategoryArchive.field_j;
+          BirthDateValidationStatus.field_f[2] = BitmapFontAndDateSupport.field_a;
           if (param2 != 4) {
             field_b = (QuickChatParameterType) null;
           }
-          ba.field_f[0] = lo.field_g;
+          BirthDateValidationStatus.field_f[0] = lo.field_g;
           MusicPatchPcmStream.a(IntrusiveNode.field_e, param2 - 2, param3);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -78,8 +78,8 @@ final class ti {
             ti.a((byte) -39);
           }
           if (!MusicPatchEnvelope.field_o &&
-            qf.field_b >= ProxySocketConnector.field_h &&
-            (ea.field_g + ProxySocketConnector.field_h) > qf.field_b) {
+            TextureFilterFactory.field_b >= ProxySocketConnector.field_h &&
+            (GameOverlayResources.field_g + ProxySocketConnector.field_h) > TextureFilterFactory.field_b) {
             stackIn_13_0 = PlayerContextMenuResources.field_a;
             return stackIn_13_0;
           }
@@ -238,7 +238,7 @@ final class ti {
                   var20 = param6.field_O[var18];
                   var21 = param6.field_a[var18];
                   TextHotspotBounds.field_w[var18] = var21 * var15 + var20 * var12 + var19 * var9 >> 16;
-                  dp.field_A[var18] = var13 * var20 + var19 * var10 + var21 * var16 >> 16;
+                  StripePatternTextureFilter.field_A[var18] = var13 * var20 + var19 * var10 + var21 * var16 >> 16;
                   ByteStorage.field_d[var18] = var17 * var21 + var14 * var20 + var11 * var19 >> 16;
                   var18++;
                   break scanLoop1;
@@ -259,9 +259,9 @@ final class ti {
                 TextHotspotBounds.field_v[var23] = -2147483648;
               }
               if (param3) {
-                te.field_F[var23] = var27 >> BlastDebrisModel.field_j;
-                fa.field_u[var23] = var28 >> BlastDebrisModel.field_j;
-                ea.field_h[var23] = var29;
+                ConstantColorTextureFilter.field_F[var23] = var27 >> BlastDebrisModel.field_j;
+                QueuedPlayerSlot.field_u[var23] = var28 >> BlastDebrisModel.field_j;
+                GameOverlayResources.field_h[var23] = var29;
               }
               var23++;
               continue;
@@ -287,9 +287,9 @@ final class ti {
                 var24 = param6.field_s[var23];
                 var25 = param6.field_l[var23];
                 var26 = param6.field_v[var23];
-                jb.field_H[var23] = var9 + (var26 * var18 + (var12 * var24 + var25 * var15) >> 16);
+                HslAdjustmentTextureFilter.field_H[var23] = var9 + (var26 * var18 + (var12 * var24 + var25 * var15) >> 16);
                 fh.field_u[var23] = var10 + (var24 * var13 - (-(var25 * var16) - var26 * var19) >> 16);
-                ek.field_y[var23] = (var20 * var26 + (var17 * var25 + var14 * var24) >> 16) + var11;
+                GrayscaleTintTextureFilter.field_y[var23] = (var20 * var26 + (var17 * var25 + var14 * var24) >> 16) + var11;
                 var24 = param6.field_f[var23];
                 var25 = param6.field_b[var23];
                 var26 = param6.field_M[var23];
@@ -331,7 +331,7 @@ final class ti {
               var20 = param6.field_O[var18];
               var21 = param6.field_a[var18];
               TextHotspotBounds.field_w[var18] = var21 * var15 + var20 * var12 + var19 * var9 >> 16;
-              dp.field_A[var18] = var13 * var20 + var19 * var10 + var21 * var16 >> 16;
+              StripePatternTextureFilter.field_A[var18] = var13 * var20 + var19 * var10 + var21 * var16 >> 16;
               ByteStorage.field_d[var18] = var17 * var21 + var14 * var20 + var11 * var19 >> 16;
               var18++;
             } while (var30 == 0);

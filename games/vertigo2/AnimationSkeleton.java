@@ -31,7 +31,7 @@ final class AnimationSkeleton extends IntrusiveNode {
         if (param2 > -70) {
           AnimationSkeleton.initializeClientOverlay((byte) 6);
         }
-        DelegatingCanvas.a(param3, var4, 0);
+        DelegatingCanvas.writeMatchResultsRequest(param3, var4, 0);
         return var4;
     }
 

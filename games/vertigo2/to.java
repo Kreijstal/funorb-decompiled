@@ -29,9 +29,9 @@ final class to {
           var8 = SoundCache.field_f;
           var2 = var8.readUnsignedByte(-11);
           if (var2 == 0) {
-            var3_ref_j = (j) (vf.field_C.beginBackward((byte) 100));
+            var3_ref_j = (j) (ArithmeticCombineTextureFilter.field_C.beginBackward((byte) 100));
             if (var3_ref_j == null) {
-              rm.b((byte) -61);
+              TileTextureFilter.b((byte) -61);
               return;
             }
             var4_int = var8.readUnsignedByte(-11);
@@ -43,7 +43,7 @@ final class to {
             }
             var8.position = var8.position + 4;
             if (!var8.verifyTrailingCrc32(-4111)) {
-              rm.b((byte) 94);
+              TileTextureFilter.b((byte) 94);
               return;
             }
             var3_ref_j.unlink(2);
@@ -51,7 +51,7 @@ final class to {
           }
           if (1 != var2) {
             HuffmanCodec.reportClientError((Throwable) null, "A1: " + or.a(122), 0);
-            rm.b((byte) 117);
+            TileTextureFilter.b((byte) 117);
             return;
           }
           var3 = var8.readInt(true);
@@ -67,7 +67,7 @@ final class to {
             var4.unlink(2);
             return;
           }
-          rm.b((byte) 87);
+          TileTextureFilter.b((byte) 87);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

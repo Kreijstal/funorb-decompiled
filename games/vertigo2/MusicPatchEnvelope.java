@@ -93,7 +93,7 @@ final class MusicPatchEnvelope {
     }
 
     final static void a(int param0) {
-        kg.c((byte) 76);
+        FractalNoiseTextureFilter.c((byte) 76);
         if (param0 == 26780) {
           nn.a(1, NetworkArchiveRequest.field_G, Archive.field_f, GrowableIntArray.field_k, kb.field_d[0].field_x, NanoFrameTimer.field_k);
           return;

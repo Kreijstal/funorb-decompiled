@@ -4,7 +4,7 @@
 final class la {
     private DualLinkNode field_b;
     static int[] field_d;
-    static ej field_i;
+    static SavedLoginMethod field_i;
     static UiPanel field_f;
     static BitmapFont field_a;
     static Archive field_e;
@@ -16,7 +16,7 @@ final class la {
     final DualLinkNode a(long param0, boolean param1) {
         DualLinkNode var4 = (DualLinkNode) (this.field_g.findByKey(param0, (byte) 64));
         if (param1) {
-          field_i = (ej) null;
+          field_i = (SavedLoginMethod) null;
           if (var4 != null) {
             this.field_h.a(false, var4);
             return var4;
@@ -32,7 +32,7 @@ final class la {
 
     final static void a(String param0, String param1, int param2) {
         try {
-          km.a(param1, false, true, param0);
+          CachedNoisePermutation.a(param1, false, true, param0);
           if (param2 != 26806) {
             la.clearStaticReferences(true);
           }
@@ -42,7 +42,7 @@ final class la {
     }
 
     final static void a(int param0, boolean param1, byte param2, int param3) {
-        oi.a(param0, param3, param2 ^ -10, param1);
+        ViewportAndTextDrawing.a(param0, param3, param2 ^ -10, param1);
         if (param2 != -120) {
           la.a(-64, false, (byte) -93, -119);
         }
@@ -103,18 +103,18 @@ final class la {
     }
 
     final static void a(byte param0) {
-        in.field_c = null;
+        ChatHistoryAndClientUi.field_c = null;
         if (param0 > 14) {
-          vi.field_w = null;
-          se.field_y = (byte[][]) null;
+          CampaignScoreSubmission.field_w = null;
+          SlopeMagnitudeTextureFilter.field_y = (byte[][]) null;
           pc.field_a = null;
           ca.field_a = null;
           mh.field_c = null;
           return;
         }
         la.a((byte) 27);
-        vi.field_w = null;
-        se.field_y = (byte[][]) null;
+        CampaignScoreSubmission.field_w = null;
+        SlopeMagnitudeTextureFilter.field_y = (byte[][]) null;
         pc.field_a = null;
         ca.field_a = null;
         mh.field_c = null;
@@ -131,7 +131,7 @@ final class la {
     }
 
     static {
-        field_i = new ej("usename");
+        field_i = new SavedLoginMethod("usename");
         field_c = "Email: ";
     }
 }

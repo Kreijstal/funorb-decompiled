@@ -104,12 +104,12 @@ final class MenuSelectionCursor {
             this.field_d = uh.field_mc;
           }
           if (this.field_l != 0 &&
-            q.field_v != 0) {
+            QuickChatPhraseDefinition.field_v != 0) {
             if (0 >= this.field_d) {
-              this.field_d = ol.field_I;
+              this.field_d = BrickPatternTextureFilter.field_I;
               this.field_d = this.field_d - 1;
               if (kf.field_c == 0 &&
-                q.field_v == 0) {
+                QuickChatPhraseDefinition.field_v == 0) {
                 this.field_l = 0;
               }
               if (0 == this.field_l) {
@@ -136,7 +136,7 @@ final class MenuSelectionCursor {
             this.field_d = this.field_d - 1;
           }
           if (kf.field_c == 0) {
-            if (q.field_v != 0) {
+            if (QuickChatPhraseDefinition.field_v != 0) {
               if (0 == this.field_l) {
                 if (!this.field_f &&
                   !PlayerState.field_s) {
@@ -184,12 +184,12 @@ final class MenuSelectionCursor {
         this.field_i = 0;
         if (kf.field_c == 0) {
           if (this.field_l != 0 &&
-            q.field_v != 0) {
+            QuickChatPhraseDefinition.field_v != 0) {
             if (0 >= this.field_d) {
-              this.field_d = ol.field_I;
+              this.field_d = BrickPatternTextureFilter.field_I;
               this.field_d = this.field_d - 1;
               if (kf.field_c == 0 &&
-                q.field_v == 0) {
+                QuickChatPhraseDefinition.field_v == 0) {
                 this.field_l = 0;
               }
               if (0 == this.field_l) {
@@ -216,7 +216,7 @@ final class MenuSelectionCursor {
             this.field_d = this.field_d - 1;
           }
           if (kf.field_c == 0) {
-            if (q.field_v != 0) {
+            if (QuickChatPhraseDefinition.field_v != 0) {
               if (0 == this.field_l) {
                 if (!this.field_f &&
                   !PlayerState.field_s) {
@@ -267,7 +267,7 @@ final class MenuSelectionCursor {
         this.field_d = uh.field_mc;
         if (this.field_l == 0) {
           if (kf.field_c == 0 &&
-            q.field_v == 0) {
+            QuickChatPhraseDefinition.field_v == 0) {
             this.field_l = 0;
           }
           if (0 != this.field_l) {
@@ -290,9 +290,9 @@ final class MenuSelectionCursor {
           this.field_f = true;
           return;
         }
-        if (q.field_v != 0) {
+        if (QuickChatPhraseDefinition.field_v != 0) {
           if (0 >= this.field_d) {
-            this.field_d = ol.field_I;
+            this.field_d = BrickPatternTextureFilter.field_I;
             this.field_d = this.field_d - 1;
             if (kf.field_c != 0) {
               if (0 != this.field_l) {
@@ -318,7 +318,7 @@ final class MenuSelectionCursor {
               this.field_f = true;
               return;
             }
-            if (q.field_v == 0) {
+            if (QuickChatPhraseDefinition.field_v == 0) {
               this.field_l = 0;
             }
             if (0 != this.field_l) {
@@ -347,7 +347,7 @@ final class MenuSelectionCursor {
           this.field_d = this.field_d - 1;
         }
         if (kf.field_c == 0) {
-          if (q.field_v != 0) {
+          if (QuickChatPhraseDefinition.field_v != 0) {
             if (0 != this.field_l) {
               return;
             }

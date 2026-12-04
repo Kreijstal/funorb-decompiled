@@ -16,7 +16,7 @@ final class IsaacCipher {
 
     final static boolean b(byte param0) {
         int var1 = -29 % ((param0 + 65) / 52);
-        return bf.field_b == ArrayWidgetContainer.field_F ? true : false;
+        return LoginFlowResources.field_b == ArrayWidgetContainer.field_F ? true : false;
     }
 
     final static Sprite[] createSpritesFromDecodedPixels(int param0) {
@@ -42,17 +42,17 @@ final class IsaacCipher {
         var2 = 0;
         var3 = -51 / ((param0 - 55) / 61);
         while (var2 < RetryAndFullscreenState.field_m) {
-          var4 = vi.field_w[var2] * mh.field_c[var2];
-          var22 = se.field_y[var2];
+          var4 = CampaignScoreSubmission.field_w[var2] * mh.field_c[var2];
+          var22 = SlopeMagnitudeTextureFilter.field_y[var2];
           if (!vl.field_j[var2]) {
             var11 = new int[var4];
             var23 = var11;
             for (var7 = 0; var7 < var4; var7++) {
-              var11[var7] = in.field_c[b.bitwiseAnd(255, (int) var22[var7])];
+              var11[var7] = ChatHistoryAndClientUi.field_c[b.bitwiseAnd(255, (int) var22[var7])];
             }
-            var1[var2] = new Sprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[var2], pc.field_a[var2], mh.field_c[var2], vi.field_w[var2], var23);
+            var1[var2] = new Sprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[var2], pc.field_a[var2], mh.field_c[var2], CampaignScoreSubmission.field_w[var2], var23);
           } else {
-            var16 = ej.field_c[var2];
+            var16 = SavedLoginMethod.field_c[var2];
             var12 = var16;
             var10 = var12;
             var6 = var10;
@@ -60,9 +60,9 @@ final class IsaacCipher {
             var14 = var18;
             var7_ref_int__ = var14;
             for (var8 = 0; var8 < var4; var8++) {
-              var7_ref_int__[var8] = om.bitwiseOr(b.bitwiseAnd(var16[var8] << 24, -16777216), in.field_c[b.bitwiseAnd(255, (int) var22[var8])]);
+              var7_ref_int__[var8] = om.bitwiseOr(b.bitwiseAnd(var16[var8] << 24, -16777216), ChatHistoryAndClientUi.field_c[b.bitwiseAnd(255, (int) var22[var8])]);
             }
-            var1[var2] = (Sprite) ((Object) new ArgbSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[var2], pc.field_a[var2], mh.field_c[var2], vi.field_w[var2], var18));
+            var1[var2] = (Sprite) ((Object) new ArgbSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[var2], pc.field_a[var2], mh.field_c[var2], CampaignScoreSubmission.field_w[var2], var18));
           }
           var2++;
         }

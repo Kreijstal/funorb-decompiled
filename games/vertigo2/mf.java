@@ -27,7 +27,7 @@ final class mf {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!hq.a(124, param3, param1, param0)) {
+          if (!SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param3, param1, param0)) {
             stackIn_2_0 = null;
             return (Sprite) (stackIn_2_0);
           }

@@ -197,7 +197,7 @@ final class an {
         int var10Lifetime1;
         var12 = Vertigo2.field_L ? 1 : 0;
         try {
-          hq.b(NumericDateInputWidget.field_P, -128);
+          SpriteSheetLoader.b(NumericDateInputWidget.field_P, -128);
           if (MultiplayerRejectionOverlayState.field_d != null) {
             fo.field_f.field_db = 0;
             var15 = fo.field_f;
@@ -209,7 +209,7 @@ final class an {
             var6 = kk.field_f;
             kk.field_f.field_db = 0;
             var6.field_Fb = 0;
-            ud.field_x.field_S = ej.field_d.toUpperCase();
+            QuickChatCategoryDefinition.field_x.field_S = SavedLoginMethod.field_d.toUpperCase();
             var7 = (lb.field_c.field_Fb + 2) / 2;
             kk.field_f.a(110, var7 - 2, 40, lb.field_c.field_db - 40, 0);
             hd.field_g.a(120, lb.field_c.field_Fb - var7, 40, -40 + lb.field_c.field_db, var7);
@@ -248,13 +248,13 @@ final class an {
               if (var8 == 0) {
                 stackIn_37_1 = MatchSession.field_o;
               } else {
-                stackIn_37_1 = w.field_y;
+                stackIn_37_1 = VerticalGradientTextureFilter.field_y;
               }
               stackIn_36_0.field_S = ((String) (Object) stackIn_37_1).toUpperCase();
-              stackIn_39_0 = oi.field_a;
+              stackIn_39_0 = ViewportAndTextDrawing.field_a;
               stackIn_39_1 = new String[]{hd.field_g.field_S};
               if (var8 == 0) {
-                stackIn_40_2 = h.field_A;
+                stackIn_40_2 = ExternalTextureFilter.field_A;
               } else {
                 stackIn_40_2 = gh.field_c;
               }
@@ -265,18 +265,18 @@ final class an {
               if (null != FullscreenStatusDialog.field_W) {
                 BezierTexturePrimitive.field_r = false;
                 ng.field_a = false;
-                if (e.field_c == null) {
-                  mn.field_t = new boolean[ol.field_A];
-                  e.field_c = new byte[ol.field_A];
+                if (WidgetAppearance.field_c == null) {
+                  mn.field_t = new boolean[BrickPatternTextureFilter.field_A];
+                  WidgetAppearance.field_c = new byte[BrickPatternTextureFilter.field_A];
                 }
                 var13 = 0;
                 var9_intLifetime1 = var13;
-                while (var13 < ol.field_A) {
+                while (var13 < BrickPatternTextureFilter.field_A) {
                   mn.field_t[var13] = false;
                   var13++;
                 }
-                uq.a(MultiplayerRejectionOverlayState.field_d, ol.field_A, 20473, 0, -1, -1, -1, true);
-                if (!(fn.field_z < 2) &&
+                uq.a(MultiplayerRejectionOverlayState.field_d, BrickPatternTextureFilter.field_A, 20473, 0, -1, -1, -1, true);
+                if (!(HashNoiseTextureFilter.field_z < 2) &&
                   UiPanel.field_eb[12]) {
                   BezierTexturePrimitive.field_r = true;
                 }
@@ -292,9 +292,9 @@ final class an {
                     var11Lifetime1 = var9;
                     var9 = var11Lifetime1;
                   }
-                  for (var10Lifetime1 = 0; ol.field_A > var10Lifetime1; var10Lifetime1++) {
+                  for (var10Lifetime1 = 0; BrickPatternTextureFilter.field_A > var10Lifetime1; var10Lifetime1++) {
                     if (mn.field_t[var10Lifetime1]) {
-                      var11_ref = "<col=A00000>" + md.field_C[var10Lifetime1] + "</col>";
+                      var11_ref = "<col=A00000>" + RandomLineTextureFilter.field_C[var10Lifetime1] + "</col>";
                       var9 = var11_ref;
                       var9 = var11_ref;
                       if (var9 != null) {
@@ -308,7 +308,7 @@ final class an {
                 }
               }
             } else {
-              oi.field_a.field_S = pp.field_y;
+              ViewportAndTextDrawing.field_a.field_S = pp.field_y;
               DisplayNameSelectionPanel.field_G.field_lb = false;
               if (var8 == 0) {
                 stackIn_25_0 = ValidationStatusIcon.field_J;
@@ -351,13 +351,13 @@ final class an {
           IterableNodeHashTable.field_e.field_b.k(0);
           if (null != MultiplayerRejectionOverlayState.field_d) {
             if (DisplayNameSelectionPanel.field_G.field_tb != 0) {
-              hc.a(-74, param3);
+              AppletNavigationSupport.a(-74, param3);
             }
             if (0 != hd.field_g.field_tb) {
               if (!qn.field_q) {
                 AccountRegistrationPanel.b(-128, param3);
               } else {
-                ea.a(param3, true);
+                GameOverlayResources.a(param3, true);
               }
             }
             LabeledWidgetContainer.a(false, param3, true, MultiplayerRejectionOverlayState.field_d);
@@ -570,7 +570,7 @@ final class an {
             return stackIn_6_0;
           }
           if (param2 == 3) {
-            stackIn_10_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, hq.field_q, param0 + 107);
+            stackIn_10_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, SpriteSheetLoader.field_q, param0 + 107);
             return stackIn_10_0;
           }
           if (param2 == 4) {
@@ -578,7 +578,7 @@ final class an {
             return stackIn_14_0;
           }
           if (param2 == 5) {
-            stackIn_17_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, ea.field_a, param0 - 124);
+            stackIn_17_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, GameOverlayResources.field_a, param0 - 124);
             return stackIn_17_0;
           }
           if (param2 == 6) {
@@ -598,7 +598,7 @@ final class an {
             return stackIn_30_0;
           }
           if (param2 == 12) {
-            stackIn_34_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, fn.field_A, 52);
+            stackIn_34_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, HashNoiseTextureFilter.field_A, 52);
             return stackIn_34_0;
           }
           if (param2 == 13) {
@@ -724,7 +724,7 @@ final class an {
         String stackIn_10_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!hq.a(124, param2, param0, param1)) {
+          if (!SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param2, param0, param1)) {
             stackIn_2_0 = null;
             return (IndexedSprite[]) (stackIn_2_0);
           }

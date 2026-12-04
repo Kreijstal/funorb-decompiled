@@ -56,7 +56,7 @@ final class IntrusiveNodeHashTable {
           LevelTile.field_j = new int[var3][];
           GameKeyHandler.field_b = new jp[var3];
           for (var4 = 0; var3 > var4; var4++) {
-            GameKeyHandler.field_b[var4] = di.a(var8, true);
+            GameKeyHandler.field_b[var4] = BoxBlurTextureFilter.a(var8, true);
           }
           var10.endBitAccess((byte) -71);
           var9 = 0;
@@ -64,7 +64,7 @@ final class IntrusiveNodeHashTable {
           while (var3 > var9) {
             var5 = GameKeyHandler.field_b[var9];
             var5.a(6, (byte) -121, 6, 6, 1);
-            var5.a((byte) 117);
+            var5.computeVertexBounds((byte) 117);
             var6 = new int[]{var5.field_S + var5.field_D >> 1, var5.field_E + var5.field_t >> 1, var5.field_B + var5.field_k >> 1};
             LevelTile.field_j[var9] = var6;
             var5.a(-var6[1], -var6[2], -var6[0], 126);
@@ -112,7 +112,7 @@ final class IntrusiveNodeHashTable {
         var3 = Vertigo2.field_L ? 1 : 0;
         if (param0 >= -9) {
           var4 = (AccountFormValue) null;
-          IntrusiveNodeHashTable.a((AccountFormValue) null, (AccountFormValue) null, (byte) -49);
+          IntrusiveNodeHashTable.pollAccountDetailsValidation((AccountFormValue) null, (AccountFormValue) null, (byte) -49);
         }
         if (this.field_i > 0 &&
           this.field_c != this.field_e[-1 + this.field_i]) {
@@ -133,7 +133,7 @@ final class IntrusiveNodeHashTable {
         return var2;
     }
 
-    final static int a(AccountFormValue param0, AccountFormValue param1, byte param2) {
+    final static int pollAccountDetailsValidation(AccountFormValue param0, AccountFormValue param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         String var4 = null;

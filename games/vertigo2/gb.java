@@ -71,7 +71,7 @@ final class gb {
           if (param7 >= -82) {
             field_a = (String) null;
           }
-          jn.a(param4, param5, param1, param0, 256, param2, param3, 10, param6);
+          QuickChatPhraseArchive.a(param4, param5, param1, param0, 256, param2, param3, 10, param6);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "gb.D(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + param7 + ')');
         }

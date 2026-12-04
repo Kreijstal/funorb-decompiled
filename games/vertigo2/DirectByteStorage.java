@@ -46,8 +46,8 @@ final class DirectByteStorage extends ByteStorage {
             if (kb.field_e != null) {
               kb.field_e.close((byte) 9);
             }
-            if (null != ap.field_a) {
-              ap.field_a.shutdown(-82);
+            if (null != CanvasInputAndMusicPatchSupport.field_a) {
+              CanvasInputAndMusicPatchSupport.field_a.shutdown(-82);
             }
             if (null != MultiplayerStatusMessages.field_g) {
               try {

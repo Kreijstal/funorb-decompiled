@@ -10,11 +10,11 @@ final class LineTexturePrimitive extends TextureDrawingPrimitive {
     private int field_o;
     static String field_i;
     static String field_n;
-    static ba field_r;
+    static BirthDateValidationStatus field_r;
     static java.applet.Applet field_h;
     static String field_p;
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasInvalidPasswordLength(String param0, byte param1) {
         RuntimeException var2 = null;
         String var3 = null;
         RuntimeException stackIn_12_0 = null;
@@ -29,7 +29,7 @@ final class LineTexturePrimitive extends TextureDrawingPrimitive {
             }
             if (param1 != -113) {
               var3 = (String) null;
-              LineTexturePrimitive.a((String) null, (byte) 14);
+              LineTexturePrimitive.hasInvalidPasswordLength((String) null, (byte) 14);
             }
             return false;
           }
@@ -104,7 +104,7 @@ final class LineTexturePrimitive extends TextureDrawingPrimitive {
         field_m = new LobbyRosterAndAchievementLabels();
         field_i = "2 players compete to paint as much of the map as possible in their own colour - either purple or blue. In this mode you can only pick up your own colour of paint and any paint you pick up is immediately replaced. Also note that you can't paint the blocks that the paint pots are on. When the time limit is reached, the player with the most blocks of their colour is victorious.";
         field_n = "<%0> is already on your friend list.";
-        field_r = new ba();
+        field_r = new BirthDateValidationStatus();
         field_p = "Unpacking graphics";
     }
 }

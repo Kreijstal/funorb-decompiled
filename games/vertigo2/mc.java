@@ -154,32 +154,32 @@ final class mc {
 
     final void a(BitmapFont param0, int param1) {
         DefaultTextWidgetRenderer var17 = null;
-        mq var4 = null;
+        StatefulWidgetRenderer var4 = null;
         Sprite[] var5 = null;
         ArgbSprite var16 = null;
         ArgbSprite var18 = null;
         int var7_int = 0;
-        mq var6 = null;
-        mq var7 = null;
+        StatefulWidgetRenderer var6 = null;
+        StatefulWidgetRenderer var7 = null;
         td discarded$0 = null;
         jo discarded$1 = null;
-        mq var8 = null;
+        StatefulWidgetRenderer var8 = null;
         Sprite[] var9 = null;
         Sprite[] var10 = null;
         Sprite dupTemp$2 = null;
-        mq var11 = null;
-        mq var12 = null;
+        StatefulWidgetRenderer var11 = null;
+        StatefulWidgetRenderer var12 = null;
         Sprite var13 = null;
-        mq var14 = null;
-        mq var19 = null;
+        StatefulWidgetRenderer var14 = null;
+        StatefulWidgetRenderer var19 = null;
         int var15 = Vertigo2.field_L ? 1 : 0;
-        mq var14Lifetime1;
-        mq var14Lifetime2;
+        StatefulWidgetRenderer var14Lifetime1;
+        StatefulWidgetRenderer var14Lifetime2;
         try {
           var17 = new DefaultTextWidgetRenderer(param0, 2, 2, 2236962, 1, 1, 1, param0.field_M + (param0.field_z + 2));
           this.field_h = (WidgetListener) ((Object) var17);
           var17.field_e = 16777215;
-          var4 = new mq();
+          var4 = new StatefulWidgetRenderer();
           if (param1 != -2) {
             this.field_b = -17;
           }
@@ -195,9 +195,9 @@ final class mc {
           this.field_n = param0;
           this.field_l = 3;
           this.field_a = 3;
-          var4.a(0, 6216).a((byte) -59, 15658734).a(-115, wp.a(10066329, (byte) 75, 7829367, 8947848));
-          var4.a(1, 6216).a(param1 - 115, wp.a(10066329, (byte) 120, 13421772, 11184810));
-          var4.a(3, 6216).a(-121, wp.a(7829367, (byte) 77, 10066329, 8947848)).c(param1 ^ 32350, 1).a(97, 1);
+          var4.createWidgetStateAppearance(0, 6216).setTextColor((byte) -59, 15658734).setFrameSprites(-115, DomainValidationStatus.a(10066329, (byte) 75, 7829367, 8947848));
+          var4.createWidgetStateAppearance(1, 6216).setFrameSprites(param1 - 115, DomainValidationStatus.a(10066329, (byte) 120, 13421772, 11184810));
+          var4.createWidgetStateAppearance(3, 6216).setFrameSprites(-121, DomainValidationStatus.a(7829367, (byte) 77, 10066329, 8947848)).setHorizontalContentOffset(param1 ^ 32350, 1).setVerticalContentOffset(97, 1);
           var5 = new Sprite[9];
           var16 = new ArgbSprite(32, 32);
           var18 = var16;
@@ -205,22 +205,22 @@ final class mc {
             var16.field_F[var7_int] = 1077952576;
           }
           var5[4] = (Sprite) ((Object) var18);
-          var4.a(4, 6216).a(true, -107).a(param1 ^ 127, var5);
-          var4.a(5, 6216).a(-114, gb.a(0, 65793, 0, param1 ^ -28292, 0)).a(true, param1 ^ 90).a((byte) -68, -1);
+          var4.createWidgetStateAppearance(4, 6216).a(true, -107).setFrameSprites(param1 ^ 127, var5);
+          var4.createWidgetStateAppearance(5, 6216).setFrameSprites(-114, gb.a(0, 65793, 0, param1 ^ -28292, 0)).a(true, param1 ^ 90).setTextColor((byte) -68, -1);
           this.field_p = (WidgetListener) ((Object) var4);
-          var6 = new mq(var4, true);
+          var6 = new StatefulWidgetRenderer(var4, true);
           var6.field_m = 0;
-          var7 = new mq(var4, true);
+          var7 = new StatefulWidgetRenderer(var4, true);
           var7.field_m = 0;
-          var7.a(an.a(-105, 8947848), (byte) 62);
-          var7.a(1, 6216).a(-124, an.a(-115, 11184810)).a((byte) -105, 2236962);
+          var7.setFrameSpritesForAllStates(an.a(-105, 8947848), (byte) 62);
+          var7.createWidgetStateAppearance(1, 6216).setFrameSprites(-124, an.a(-115, 11184810)).setTextColor((byte) -105, 2236962);
           this.field_g = (WidgetListener) ((Object) new kn(param0, 2, 2, 16777215, -1, 5, 5, 15, 15, 4473924));
           discarded$0 = new td(param0, 2, 2, 16777215, -1, 16777215, 16729156, 4473924);
           discarded$1 = new jo(param0, 16777215, -1, 125269879, 4473924, 3, 268435455);
-          var8 = new mq();
+          var8 = new StatefulWidgetRenderer();
           var17.copyStyleTo(16777215, var8);
-          var8.a(0, param1 + 6218).a(param1 - 119, wp.a(7829367, (byte) 118, 10066329, 15658734)).a((byte) -57, 1118481).b(-1, -101);
-          var8.a(4, 6216).a(true, param1 - 91).a(-117, var5);
+          var8.createWidgetStateAppearance(0, param1 + 6218).setFrameSprites(param1 - 119, DomainValidationStatus.a(7829367, (byte) 118, 10066329, 15658734)).setTextColor((byte) -57, 1118481).setTextShadowColor(-1, -101);
+          var8.createWidgetStateAppearance(4, 6216).a(true, param1 - 91).setFrameSprites(-117, var5);
           this.field_c = (WidgetListener) ((Object) var8);
           var9 = new Sprite[9];
           var10 = new Sprite[9];
@@ -229,23 +229,23 @@ final class mc {
           dupTemp$2 = var9[4];
           dupTemp$2.field_F = new int[]{6710886, 7829367};
           var10[4].field_F = new int[]{6710886, 7829367};
-          var11 = new mq();
-          var12 = new mq();
-          var11.a(0, var9, false);
-          var12.a(0, var10, false);
+          var11 = new StatefulWidgetRenderer();
+          var12 = new StatefulWidgetRenderer();
+          var11.setWidgetStateFrameSprites(0, var9, false);
+          var12.setWidgetStateFrameSprites(0, var10, false);
           var13 = new Sprite(7, 4);
           var13.field_F = new int[]{8947848, 8947848, 8947848, 13421772, 8947848, 8947848, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 8947848, 8947848, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 8947848, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772, 13421772};
-          var14 = new mq(var4, true);
-          var14.a((byte) 73, var13.copy());
+          var14 = new StatefulWidgetRenderer(var4, true);
+          var14.setIconForAllWidgetStates((byte) 73, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime1 = new mq(var4, true);
-          var14Lifetime1.a((byte) -90, var13.copy());
+          var14Lifetime1 = new StatefulWidgetRenderer(var4, true);
+          var14Lifetime1.setIconForAllWidgetStates((byte) -90, var13.copy());
           var13.rotateClockwise();
-          var14Lifetime2 = new mq(var4, true);
-          var14Lifetime2.a((byte) -87, var13.copy());
+          var14Lifetime2 = new StatefulWidgetRenderer(var4, true);
+          var14Lifetime2.setIconForAllWidgetStates((byte) -87, var13.copy());
           var13.rotateClockwise();
-          var19 = new mq(var4, true);
-          var19.a((byte) 44, var13);
+          var19 = new StatefulWidgetRenderer(var4, true);
+          var19.setIconForAllWidgetStates((byte) 44, var13);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "mc.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -266,7 +266,7 @@ final class mc {
     }
 
     final static IndexedSprite a(byte param0) {
-        IndexedSprite var1 = new IndexedSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[0], pc.field_a[0], mh.field_c[0], vi.field_w[0], se.field_y[0], in.field_c);
+        IndexedSprite var1 = new IndexedSprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[0], pc.field_a[0], mh.field_c[0], CampaignScoreSubmission.field_w[0], SlopeMagnitudeTextureFilter.field_y[0], ChatHistoryAndClientUi.field_c);
         if (param0 != 9) {
           return (IndexedSprite) null;
         }

@@ -46,7 +46,7 @@ final class bl extends l {
         field_o = null;
     }
 
-    final static FrameTimer c(boolean param0) {
+    final static FrameTimer createGameClock(boolean param0) {
         if (!param0) {
           return (FrameTimer) null;
         }
@@ -102,7 +102,7 @@ final class bl extends l {
           ModalDialog.field_J = true;
           TextFieldValidator.field_j = param1;
           if (0 == TextFieldValidator.field_j) {
-            var3_int = dc.a(bc.field_c, RectangleTexturePrimitive.field_o, (byte) 101, MovingLevelTile.field_w, mf.field_c);
+            var3_int = CellularNoiseTextureFilter.a(bc.field_c, RectangleTexturePrimitive.field_o, (byte) 101, MovingLevelTile.field_w, mf.field_c);
             var4 = 3 + var3_int;
             BezierTexturePrimitive.field_s = new int[var4];
             mn.field_q = new String[var4];
@@ -114,14 +114,14 @@ final class bl extends l {
               mn.field_q[var5] = MovingLevelTile.field_w[var5];
             }
             mn.field_q[-3 + var4] = "";
-            mn.field_q[var4 - 2] = dc.field_M;
+            mn.field_q[var4 - 2] = CellularNoiseTextureFilter.field_M;
             BezierTexturePrimitive.field_s[var4 - 2] = 0;
             gi.field_n[0] = 4;
             mn.field_q[var4 - 1] = ValidationStatusIcon.field_N;
             BezierTexturePrimitive.field_s[var4 - 1] = 1;
             gi.field_n[1] = 5;
           } else if (TextFieldValidator.field_j == 1) {
-            var3_int = dc.a(bc.field_c, RectangleTexturePrimitive.field_o, (byte) 33, MovingLevelTile.field_w, mf.field_c);
+            var3_int = CellularNoiseTextureFilter.a(bc.field_c, RectangleTexturePrimitive.field_o, (byte) 33, MovingLevelTile.field_w, mf.field_c);
             var4 = var3_int + 2;
             BezierTexturePrimitive.field_s = new int[var4];
             mn.field_q = new String[var4];
@@ -139,9 +139,9 @@ final class bl extends l {
           } else if (2 != TextFieldValidator.field_j) {
             if (TextFieldValidator.field_j == 3) {
               if (!gi.field_s.privilegedTasksEnabled) {
-                var3_int = dc.a(bc.field_c, NumericDateInputWidget.field_U, (byte) 110, MovingLevelTile.field_w, mf.field_c);
+                var3_int = CellularNoiseTextureFilter.a(bc.field_c, NumericDateInputWidget.field_U, (byte) 110, MovingLevelTile.field_w, mf.field_c);
               } else {
-                var3_int = dc.a(bc.field_c, ArchiveNetworkClient.field_p, (byte) 91, MovingLevelTile.field_w, mf.field_c);
+                var3_int = CellularNoiseTextureFilter.a(bc.field_c, ArchiveNetworkClient.field_p, (byte) 91, MovingLevelTile.field_w, mf.field_c);
               }
               var4 = 2 + var3_int;
               BezierTexturePrimitive.field_s = new int[var4];
@@ -158,7 +158,7 @@ final class bl extends l {
               BezierTexturePrimitive.field_s[-1 + var4] = 0;
               gi.field_n[0] = 5;
             } else if (TextFieldValidator.field_j == 4) {
-              var3_int = dc.a(bc.field_c, lh.field_a, (byte) 50, MovingLevelTile.field_w, mf.field_c);
+              var3_int = CellularNoiseTextureFilter.a(bc.field_c, lh.field_a, (byte) 50, MovingLevelTile.field_w, mf.field_c);
               var4 = 2 + var3_int;
               BezierTexturePrimitive.field_s = new int[var4];
               mn.field_q = new String[var4];
@@ -177,7 +177,7 @@ final class bl extends l {
               if (TextFieldValidator.field_j != 5) {
                 throw new IllegalArgumentException();
               }
-              var3_int = dc.a(bc.field_c, w.field_D, (byte) 28, MovingLevelTile.field_w, mf.field_c);
+              var3_int = CellularNoiseTextureFilter.a(bc.field_c, VerticalGradientTextureFilter.field_D, (byte) 28, MovingLevelTile.field_w, mf.field_c);
               var4 = 3 + var3_int;
               mn.field_q = new String[var4];
               BezierTexturePrimitive.field_s = new int[var4];
@@ -197,7 +197,7 @@ final class bl extends l {
               gi.field_n[1] = 5;
             }
           } else {
-            var3_int = dc.a(bc.field_c, Vertigo2.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, bc.field_a, -112), (byte) 36, MovingLevelTile.field_w, mf.field_c);
+            var3_int = CellularNoiseTextureFilter.a(bc.field_c, Vertigo2.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, bc.field_a, -112), (byte) 36, MovingLevelTile.field_w, mf.field_c);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(MovingLevelTile.field_w[var5])) {
@@ -213,7 +213,7 @@ final class bl extends l {
             ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, 0, jo.field_g, 0, var4);
             field_z = new String[var3_int - var4 - 1];
             ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, 1 + var4, field_z, 0, -1 - var4 + var3_int);
-            var3_int = dc.a(bc.field_c, Vertigo2.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, TextLayout.field_f, -113), (byte) 102, MovingLevelTile.field_w, mf.field_c);
+            var3_int = CellularNoiseTextureFilter.a(bc.field_c, Vertigo2.substituteIndexedPlaceholders(new String[]{"<br><%0><br>"}, TextLayout.field_f, -113), (byte) 102, MovingLevelTile.field_w, mf.field_c);
             var4 = -1;
             for (var5 = 0; var3_int > var5; var5++) {
               if (!"<%0>".equals(MovingLevelTile.field_w[var5])) {
@@ -227,18 +227,18 @@ final class bl extends l {
             }
             rp.field_e = new String[var4];
             ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, 0, rp.field_e, 0, var4);
-            ba.field_b = new String[-1 - var4 + var3_int];
-            ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, var4 + 1, ba.field_b, 0, -var4 + var3_int - 1);
+            BirthDateValidationStatus.field_b = new String[-1 - var4 + var3_int];
+            ArrayBlockSupport.copyObjectRange(MovingLevelTile.field_w, var4 + 1, BirthDateValidationStatus.field_b, 0, -var4 + var3_int - 1);
             if (jo.field_g.length >= rp.field_e.length) {
               stackIn_29_0 = jo.field_g.length;
             } else {
               stackIn_29_0 = rp.field_e.length;
             }
             var5 = stackIn_29_0;
-            if (ba.field_b.length <= field_z.length) {
+            if (BirthDateValidationStatus.field_b.length <= field_z.length) {
               stackIn_32_0 = field_z.length;
             } else {
-              stackIn_32_0 = ba.field_b.length;
+              stackIn_32_0 = BirthDateValidationStatus.field_b.length;
             }
             var6 = stackIn_32_0;
             var7 = var5 + 7 + var6;
@@ -255,9 +255,9 @@ final class bl extends l {
             gi.field_n[1] = 2;
             gi.field_n[0] = 5;
             mn.field_q[3] = wn.field_i;
-            mn.field_q[2] = lf.field_E;
+            mn.field_q[2] = HorizontalGradientTextureFilter.field_E;
             mn.field_q[5] = "";
-            mn.field_q[4] = dc.field_K;
+            mn.field_q[4] = CellularNoiseTextureFilter.field_K;
             for (var8Lifetime2 = 0; var8Lifetime2 < var5; var8Lifetime2++) {
               stackIn_39_0 = mn.field_q;
               stackIn_39_1 = var8Lifetime2 + 6;
@@ -273,12 +273,12 @@ final class bl extends l {
             for (var8Lifetime3 = 0; var8Lifetime3 < var6; var8Lifetime3++) {
               stackIn_44_0 = mn.field_q;
               stackIn_44_1 = var8Lifetime3 + (7 + var5);
-              stackIn_44_2 = ~ba.field_b.length;
+              stackIn_44_2 = ~BirthDateValidationStatus.field_b.length;
               stackIn_44_3 = ~var8Lifetime3;
               if (stackIn_44_2 >= stackIn_44_3) {
                 stackIn_47_2 = "";
               } else {
-                stackIn_47_2 = ba.field_b[var8Lifetime3];
+                stackIn_47_2 = BirthDateValidationStatus.field_b[var8Lifetime3];
               }
               stackIn_44_0[stackIn_44_1] = stackIn_47_2;
             }
@@ -292,7 +292,7 @@ final class bl extends l {
           for (var4Lifetime1 = 0; var4Lifetime1 < mn.field_q.length; var4Lifetime1++) {
             stackIn_90_0 = mn.field_q[var4Lifetime1];
             stackIn_91_1 = !(BezierTexturePrimitive.field_s[var4Lifetime1] < 0);
-            var5Lifetime1 = uc.a(stackIn_90_0, stackIn_91_1, false);
+            var5Lifetime1 = uc.measureSelectedFontTextWidth(stackIn_90_0, stackIn_91_1, false);
             if (var3_intLifetime1 < var5Lifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -302,7 +302,7 @@ final class bl extends l {
             var4_ref_String__ = var10;
             for (var5Lifetime2 = 0; var10.length > var5Lifetime2; var5Lifetime2++) {
               var11 = var10[var5Lifetime2];
-              var7Lifetime1 = uc.a(var11, false, false);
+              var7Lifetime1 = uc.measureSelectedFontTextWidth(var11, false, false);
               if (var7Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1;
               }
@@ -310,7 +310,7 @@ final class bl extends l {
             var4_ref_String__Lifetime1 = field_z;
             for (var5Lifetime2Lifetime1 = 0; var5Lifetime2Lifetime1 < var4_ref_String__Lifetime1.length; var5Lifetime2Lifetime1++) {
               var12 = var4_ref_String__Lifetime1[var5Lifetime2Lifetime1];
-              var7Lifetime1Lifetime1 = uc.a(var12, false, false);
+              var7Lifetime1Lifetime1 = uc.measureSelectedFontTextWidth(var12, false, false);
               if (var7Lifetime1Lifetime1 > var3_intLifetime1) {
                 var3_intLifetime1 = var7Lifetime1Lifetime1;
               }
@@ -328,8 +328,8 @@ final class bl extends l {
             }
             jp.field_o = stackIn_115_0 + stackIn_116_1;
           }
-          be.field_t = -(jp.field_o >> 1) + s.field_u;
-          vi.field_C = new int[mn.field_q.length][];
+          be.field_t = -(jp.field_o >> 1) + LeaderboardRequest.field_u;
+          CampaignScoreSubmission.field_C = new int[mn.field_q.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = be.field_t;
           while (var4Lifetime3 < mn.field_q.length) {
@@ -337,14 +337,14 @@ final class bl extends l {
             if (0 > var6Lifetime1) {
               var5Lifetime3 = var5Lifetime3 + BezierTexturePrimitive.field_k;
             } else {
-              var7Lifetime2 = uc.a(mn.field_q[var4Lifetime3], true, false);
+              var7Lifetime2 = uc.measureSelectedFontTextWidth(mn.field_q[var4Lifetime3], true, false);
               var8Lifetime1 = -(var7Lifetime2 >> 1) + CanvasInputAndViewportState.field_c;
               var5Lifetime3 = var5Lifetime3 + MusicPatch.field_z;
-              vi.field_C[var4Lifetime3] = new int[4];
-              vi.field_C[var4Lifetime3][0] = -MusicPatchEnvelope.field_l + var8Lifetime1;
-              vi.field_C[var4Lifetime3][1] = var5Lifetime3;
-              vi.field_C[var4Lifetime3][2] = (MusicPatchEnvelope.field_l << 1) + var7Lifetime2;
-              vi.field_C[var4Lifetime3][3] = (qc.field_z << 1) + GameShell.field_z;
+              CampaignScoreSubmission.field_C[var4Lifetime3] = new int[4];
+              CampaignScoreSubmission.field_C[var4Lifetime3][0] = -MusicPatchEnvelope.field_l + var8Lifetime1;
+              CampaignScoreSubmission.field_C[var4Lifetime3][1] = var5Lifetime3;
+              CampaignScoreSubmission.field_C[var4Lifetime3][2] = (MusicPatchEnvelope.field_l << 1) + var7Lifetime2;
+              CampaignScoreSubmission.field_C[var4Lifetime3][3] = (qc.field_z << 1) + GameShell.field_z;
               var5Lifetime3 = var5Lifetime3 + (GameShell.field_z + (qc.field_z << 1) + MusicPatch.field_z);
             }
             var4Lifetime3++;
@@ -389,7 +389,7 @@ final class bl extends l {
         int var6Lifetime1;
         int var8Lifetime1;
         var13 = Vertigo2.field_L ? 1 : 0;
-        SoftwareRasterizer.saveClip(bm.field_E);
+        SoftwareRasterizer.saveClip(LinearRemapTextureFilter.field_E);
         SoftwareRasterizer.setClip(this.field_g, this.field_c + 4, -this.field_E + this.field_g + this.field_f, -4 + this.field_l.field_k + this.field_j + this.field_c);
         if (!this.field_n) {
           this.field_D = 0;
@@ -400,7 +400,7 @@ final class bl extends l {
         while (true) {
           if (this.field_k.length <= var3 &&
             this.field_j + this.field_c < var2) {
-            SoftwareRasterizer.restoreClip(bm.field_E);
+            SoftwareRasterizer.restoreClip(LinearRemapTextureFilter.field_E);
             var3 = param0 + (-this.field_E + (this.field_f + this.field_g));
             var4 = this.field_l.field_k + this.field_c;
             if (this.field_n) {
@@ -475,7 +475,7 @@ final class bl extends l {
                 var7_ref_er__ = LobbyRosterAndAchievementLabels.field_a;
               }
             } else {
-              var7_ref_er__ = ln.field_b;
+              var7_ref_er__ = LobbyAndRasterUtilities.field_b;
             }
             var8Lifetime1 = var7_ref_er__[0].field_y + var7_ref_er__[2].field_y;
             var9_int = (this.field_f - var8Lifetime1) / var7_ref_er__[1].field_y - 1;
@@ -492,13 +492,13 @@ final class bl extends l {
             this.field_l.a(var5_int, (byte) 78, -1, -10 + (this.field_g + this.field_f / 2 - var6Lifetime1 / 2), var4_ref_String, (-this.field_l.field_c + (-this.field_l.field_g + var7_ref_er__[1].field_t)) / 2 + var10_int + var7_ref_er__[0].field_t / 2);
             if (SocketConnector.field_c != null &&
               this.field_u) {
-              if (te.field_B[var3] >= SocketConnector.field_c[var3]) {
+              if (ConstantColorTextureFilter.field_B[var3] >= SocketConnector.field_c[var3]) {
                 MouseWheelInput.field_c.drawOpaque(42, var10_int - 2);
               } else {
                 if (sf.field_e[var3] >= SocketConnector.field_c[var3]) {
                   kq.field_Kb.drawOpaque(42, var10_int - 2);
                 } else {
-                  if (!(SocketConnector.field_c[var3] > bp.field_E[var3])) {
+                  if (!(SocketConnector.field_c[var3] > DisplacementTextureFilter.field_E[var3])) {
                     hh.field_a.drawOpaque(42, var10_int - 2);
                   }
                 }
@@ -550,20 +550,20 @@ final class bl extends l {
           this.field_D = 0;
         }
         this.field_s = this.field_s - 1;
-        stackIn_10_1 = (1 == q.field_v);
+        stackIn_10_1 = (1 == QuickChatPhraseDefinition.field_v);
         this.field_i = stackIn_10_1;
         this.field_p = this.field_p - 1;
         this.field_e = true;
         this.field_O = this.field_O - 1;
         if (this.field_e) {
-          this.field_L = this.field_L + uo.field_h;
+          this.field_L = this.field_L + QuickChatCategoryArchive.field_h;
           if (0 <= this.field_t &&
             this.field_t < this.field_k.length) {
             if (UiPanel.field_eb[98]) {
               if (this.field_O < 0) {
                 this.field_t = this.field_t - 1;
                 this.field_L = this.field_t;
-                this.field_O = wj.field_b;
+                this.field_O = AchievementLabelsAndKeyboardState.field_b;
               }
             } else {
               if (!UiPanel.field_eb[99]) {
@@ -578,7 +578,7 @@ final class bl extends l {
                     }
                     {
                       this.field_L = this.field_t;
-                      this.field_O = wj.field_b;
+                      this.field_O = AchievementLabelsAndKeyboardState.field_b;
                     }
                   }
                 }
@@ -601,7 +601,7 @@ final class bl extends l {
         boolean decompiledFrameRemainder0 = true;
         this.field_e = false;
         if (!this.field_i) {
-          if (q.field_v == 1) {
+          if (QuickChatPhraseDefinition.field_v == 1) {
             this.field_e = false;
           }
         } else {
@@ -615,7 +615,7 @@ final class bl extends l {
             PacketBuffer.field_n < this.field_g + (this.field_f + this.field_E)) {
             if (gb.field_d <= this.field_l.field_k + (this.field_c + this.field_E)) {
               if (this.field_s < 0) {
-                this.field_s = wj.field_b;
+                this.field_s = AchievementLabelsAndKeyboardState.field_b;
                 this.field_L = this.field_L - 1;
               }
               this.field_v = true;
@@ -624,7 +624,7 @@ final class bl extends l {
                 this.field_H = true;
                 if (this.field_s < 0) {
                   this.field_L = this.field_L + 1;
-                  this.field_s = wj.field_b;
+                  this.field_s = AchievementLabelsAndKeyboardState.field_b;
                   decompiledFrameRemainder1 = false;
                 }
                 else {
@@ -675,7 +675,7 @@ final class bl extends l {
                   this.field_p > 0) {
                   this.field_w = true;
                 }
-                this.field_p = wj.field_b;
+                this.field_p = AchievementLabelsAndKeyboardState.field_b;
               }
             }
           }

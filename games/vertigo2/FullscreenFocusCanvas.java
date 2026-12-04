@@ -22,7 +22,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
             qp.field_h.drawWithOpacity(var4_int, param3, 64);
           }
           SoftwareRasterizer.resetClip();
-          ln.field_f.drawWithOpacity(param2 + param1, param3, 64);
+          LobbyAndRasterUtilities.field_f.drawWithOpacity(param2 + param1, param3, 64);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "qi.B(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

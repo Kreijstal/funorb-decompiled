@@ -47,17 +47,17 @@ final class lh {
           vd.field_a = 0;
           PlayerListAndMusicLoadingResources.field_a.clear(0);
           vj.field_d.clear(0);
-          var1 = se.field_A.first(-125);
+          var1 = SlopeMagnitudeTextureFilter.field_A.first(-125);
           while (var1 != null) {
             var1.unlinkSecondary(-111);
-            var1 = se.field_A.next((byte) -60);
+            var1 = SlopeMagnitudeTextureFilter.field_A.next((byte) -60);
           }
-          var1Lifetime1 = jn.field_g.first(param0 ^ 106);
+          var1Lifetime1 = QuickChatPhraseArchive.field_g.first(param0 ^ 106);
           while (var1Lifetime1 != null) {
             var1Lifetime1.unlinkSecondary(-128);
-            var1Lifetime1 = jn.field_g.next((byte) -60);
+            var1Lifetime1 = QuickChatPhraseArchive.field_g.next((byte) -60);
           }
-          ba.field_d = 0;
+          BirthDateValidationStatus.field_d = 0;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lh.C(" + param0 + ')');
         }

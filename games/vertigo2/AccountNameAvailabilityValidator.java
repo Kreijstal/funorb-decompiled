@@ -10,21 +10,21 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static String field_r;
     static int field_n;
 
-    final ba getValidationStatus(int param0, String param1) {
+    final BirthDateValidationStatus getValidationStatus(int param0, String param1) {
         AccountServiceResult var3 = null;
         RuntimeException var3_ref = null;
         String var4 = null;
         CharSequence var5 = null;
-        ba stackIn_2_0 = null;
-        ba stackIn_10_0 = null;
-        ba stackIn_15_0 = null;
+        BirthDateValidationStatus stackIn_2_0 = null;
+        BirthDateValidationStatus stackIn_10_0 = null;
+        BirthDateValidationStatus stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param1);
-          if (!jc.a((byte) 82, var5)) {
+          if (!jc.isValidAccountName((byte) 82, var5)) {
             stackIn_2_0 = ir.field_a;
             return stackIn_2_0;
           }
@@ -39,7 +39,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               this.nameAvailable = var3.success;
               this.checkedName = param1;
             } else {
-              stackIn_10_0 = dj.field_c;
+              stackIn_10_0 = SharedPanelAndClientSettingsResources.field_c;
               return stackIn_10_0;
             }
           }

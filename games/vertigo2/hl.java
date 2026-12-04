@@ -16,7 +16,7 @@ final class hl extends IntrusiveNode {
         }
     }
 
-    final static boolean a(byte param0, String param1, String param2) {
+    final static boolean containsTextOrReverseIgnoringUnderscores(byte param0, String param1, String param2) {
         String var3 = null;
         int var4 = 0;
         boolean stackIn_5_0 = false;
@@ -30,7 +30,7 @@ final class hl extends IntrusiveNode {
         try {
           param1 = LevelCamera.replaceCharacterInString((byte) -126, "", '_', param1);
           var4 = 127 / ((-8 - param0) / 36);
-          var3 = mq.reverseString(param2, false);
+          var3 = StatefulWidgetRenderer.reverseString(param2, false);
           stackIn_5_0 = (-1 != param1.indexOf(param2)) || (param1.indexOf(var3) != -1);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

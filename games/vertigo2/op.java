@@ -7,7 +7,7 @@ final class op {
     static String field_b;
     static MusicTrack field_d;
 
-    final static void a(int param0, int[] param1, int param2, byte[] param3, boolean param4) {
+    final static void groupMeshFacesByPriority(int param0, int[] param1, int param2, byte[] param3, boolean param4) {
         int incrementValue$0 = 0;
         int incrementValue$1 = 0;
         byte dupTemp$2 = 0;
@@ -79,7 +79,7 @@ final class op {
         field_b = null;
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void updateBrowserNavigationLinks(int param0, java.applet.Applet param1) {
         try {
           RuntimeException stackIn_6_0 = null;
           StringBuilder stackIn_6_1 = null;

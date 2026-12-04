@@ -18,7 +18,7 @@ final class BitPacketBuffer extends PacketBuffer {
         int var4;
         int var5;
         var5 = Vertigo2.field_L ? 1 : 0;
-        param2 = param2 & e.field_b[param1];
+        param2 = param2 & WidgetAppearance.field_b[param1];
         while (param1 > this.field_y) {
           param1 = param1 - this.field_y;
           fieldTemp$1 = this.position;
@@ -65,7 +65,7 @@ final class BitPacketBuffer extends PacketBuffer {
         return 255 & this.payload[fieldTemp$0] - this.field_v.nextInt((byte) 72);
     }
 
-    final static Sprite[] a(String param0, Archive param1, byte param2, String param3) {
+    final static Sprite[] loadSpriteFramesByName(String param0, Archive param1, byte param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -84,7 +84,7 @@ final class BitPacketBuffer extends PacketBuffer {
             BitPacketBuffer.releaseDeclaredStaticReferences(66);
           }
           var5 = param1.getFileIdByName(var4_int, param0, 94);
-          stackIn_3_0 = bk.a(var4_int, var5, param1, -2724);
+          stackIn_3_0 = bk.loadSpriteFramesById(var4_int, var5, param1, -2724);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -141,14 +141,14 @@ final class BitPacketBuffer extends PacketBuffer {
           while (param1 > var4) {
             incrementValue$0 = var3;
             var3++;
-            var5 = var5 + ((e.field_b[var4] & this.payload[incrementValue$0]) << param1 - var4);
+            var5 = var5 + ((WidgetAppearance.field_b[var4] & this.payload[incrementValue$0]) << param1 - var4);
             param1 = param1 - var4;
             var4 = 8;
           }
           if (var4 != param1) {
-            var5 = var5 + (this.payload[var3] >> var4 - param1 & e.field_b[param1]);
+            var5 = var5 + (this.payload[var3] >> var4 - param1 & WidgetAppearance.field_b[param1]);
           } else {
-            var5 = var5 + (this.payload[var3] & e.field_b[var4]);
+            var5 = var5 + (this.payload[var3] & WidgetAppearance.field_b[var4]);
           }
           return var5;
         }
@@ -159,14 +159,14 @@ final class BitPacketBuffer extends PacketBuffer {
         while (param1 > var4Lifetime1) {
           incrementValue$1 = var3Lifetime1;
           var3Lifetime1++;
-          var5Lifetime1 = var5Lifetime1 + ((e.field_b[var4Lifetime1] & this.payload[incrementValue$1]) << param1 - var4Lifetime1);
+          var5Lifetime1 = var5Lifetime1 + ((WidgetAppearance.field_b[var4Lifetime1] & this.payload[incrementValue$1]) << param1 - var4Lifetime1);
           param1 = param1 - var4Lifetime1;
           var4Lifetime1 = 8;
         }
         if (var4Lifetime1 != param1) {
-          var5Lifetime1 = var5Lifetime1 + (this.payload[var3Lifetime1] >> var4Lifetime1 - param1 & e.field_b[param1]);
+          var5Lifetime1 = var5Lifetime1 + (this.payload[var3Lifetime1] >> var4Lifetime1 - param1 & WidgetAppearance.field_b[param1]);
         } else {
-          var5Lifetime1 = var5Lifetime1 + (this.payload[var3Lifetime1] & e.field_b[var4Lifetime1]);
+          var5Lifetime1 = var5Lifetime1 + (this.payload[var3Lifetime1] & WidgetAppearance.field_b[var4Lifetime1]);
         }
         return var5Lifetime1;
     }
@@ -249,7 +249,7 @@ final class BitPacketBuffer extends PacketBuffer {
         if (param0 != -32460) {
           BitPacketBuffer.releaseDeclaredStaticReferences(53);
         }
-        m.field_B = param1;
+        GrayscaleAverageTextureFilter.field_B = param1;
         var2 = param1;
         if (var2 == 0) {
           RichTextWidget.field_L = 1;
@@ -258,14 +258,14 @@ final class BitPacketBuffer extends PacketBuffer {
           TriangleRasterizer.field_i = true;
           hn.field_t = false;
           LevelCamera.field_r = false;
-          lf.field_C = false;
+          HorizontalGradientTextureFilter.field_C = false;
           return;
         }
         if (var2 == 1) {
           EllipseTexturePrimitive.field_n = 0;
           be.field_q = false;
           TriangleRasterizer.field_i = true;
-          lf.field_C = true;
+          HorizontalGradientTextureFilter.field_C = true;
           RichTextWidget.field_L = 1;
           hn.field_t = true;
           LevelCamera.field_r = true;
@@ -278,7 +278,7 @@ final class BitPacketBuffer extends PacketBuffer {
         hn.field_t = true;
         EllipseTexturePrimitive.field_n = 0;
         be.field_q = true;
-        lf.field_C = true;
+        HorizontalGradientTextureFilter.field_C = true;
         RichTextWidget.field_L = 0;
         TriangleRasterizer.field_i = false;
     }

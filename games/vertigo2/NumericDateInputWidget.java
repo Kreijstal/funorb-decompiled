@@ -146,7 +146,7 @@ final class NumericDateInputWidget extends DateInputWidget {
         var7 = Vertigo2.field_L ? 1 : 0;
         try {
           if (ce.field_b != TextLayout.field_g.field_d) {
-            tc.field_b = tc.field_b + (TextLayout.field_g.field_d - ce.field_b);
+            ChatPanelAndBackButtonResources.field_b = ChatPanelAndBackButtonResources.field_b + (TextLayout.field_g.field_d - ce.field_b);
             ce.field_b = TextLayout.field_g.field_d;
           }
           if (GameOptionUnlockResources.field_b > TextFieldValidator.field_i) {
@@ -155,7 +155,7 @@ final class NumericDateInputWidget extends DateInputWidget {
           if (TextFieldValidator.field_i <= 0) {
             return;
           }
-          kg.c((byte) 77);
+          FractalNoiseTextureFilter.c((byte) 77);
           td.field_c.a(0, param0);
           if (TextLineMetrics.field_a != null) {
             if (MusicPatchNode.field_r) {
@@ -170,13 +170,13 @@ final class NumericDateInputWidget extends DateInputWidget {
               if (var5.field_tb != 0) {
                 gh.a(var5, (byte) 42, var4_int);
               }
-              var6 = ArchiveProvider.a(0, var4_int);
-              w.field_C[var4_int].field_Db = kb.field_d[var6];
-              LabeledWidgetContainer.field_M[var4_int].field_S = ba.field_f[var6];
+              var6 = ArchiveProvider.getChatChannelVisibility(0, var4_int);
+              VerticalGradientTextureFilter.field_C[var4_int].field_Db = kb.field_d[var6];
+              LabeledWidgetContainer.field_M[var4_int].field_S = BirthDateValidationStatus.field_f[var6];
             }
           }
-          if (ea.field_c.field_tb != 0) {
-            up.field_z = new cb(ea.field_c.field_ob, ea.field_c.field_C, ea.field_c.field_Fb, ea.field_c.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, (String) null, 0L);
+          if (GameOverlayResources.field_c.field_tb != 0) {
+            WeaveTextureFilter.field_z = new cb(GameOverlayResources.field_c.field_ob, GameOverlayResources.field_c.field_C, GameOverlayResources.field_c.field_Fb, GameOverlayResources.field_c.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, (String) null, 0L);
           }
           var9 = RectangleTexturePrimitive.a(NetworkArchiveRequest.field_G, 55, param1, Archive.field_f);
           if (var9 != null) {

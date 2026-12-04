@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class RegistrationAgreementPane extends WidgetContainer implements TextHotspotListener, WidgetActivationListener {
-    static s field_J;
+    static LeaderboardRequest field_J;
     private RichTextWidget field_L;
     private InteractiveWidget field_P;
     private AccountCreationResultPanel field_E;
@@ -55,7 +55,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         if (param0 != 77) {
           RegistrationAgreementPane.b((byte) -108, -114);
         }
-        tc.field_b = param1;
+        ChatPanelAndBackButtonResources.field_b = param1;
         if (GameOptionUnlockResources.field_b != TextFieldValidator.field_i) {
           var2 = GameOptionUnlockResources.field_b * GameOptionUnlockResources.field_b;
           var3 = var2 - TextFieldValidator.field_i * TextFieldValidator.field_i;
@@ -74,7 +74,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         int var6 = 0;
         try {
           this.field_E = param0;
-          this.field_P = new InteractiveWidget(vi.field_x, (WidgetEventListener) null);
+          this.field_P = new InteractiveWidget(CampaignScoreSubmission.field_x, (WidgetEventListener) null);
           this.field_P.listener = (WidgetListener) ((Object) new vo());
           var7 = Vertigo2.substituteIndexedPlaceholders(new String[]{this.getAgreementLinkOpeningTag(0), this.getAgreementLinkClosingTag((byte) -88)}, BlastDebrisModel.field_n, -127);
           var3 = 20;
@@ -156,14 +156,14 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
           }
           if (0 != param1) {
             if (param1 == 1) {
-              se.a("privacy.ws", 12);
+              SlopeMagnitudeTextureFilter.queueAppletNavigationAction("privacy.ws", 12);
             } else {
               if (param1 == 2) {
-                se.a("conduct.ws", 12);
+                SlopeMagnitudeTextureFilter.queueAppletNavigationAction("conduct.ws", 12);
               }
             }
           } else {
-            se.a("terms.ws", 12);
+            SlopeMagnitudeTextureFilter.queueAppletNavigationAction("terms.ws", 12);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -198,7 +198,7 @@ final class RegistrationAgreementPane extends WidgetContainer implements TextHot
         field_J = null;
         field_G = new int[4096];
         for (var0 = 0; var0 < 4096; var0++) {
-          field_G[var0] = wg.b(0, var0);
+          field_G[var0] = ModelAnimationPlayer.quinticNoiseFade(0, var0);
         }
         field_F = new String[]{"<lt><lt> ", " <gt><gt>"};
         field_K = "The game can be played online in 2 distinct modes:";

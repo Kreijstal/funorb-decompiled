@@ -31,7 +31,7 @@ final class go {
         }
         var5 = stackIn_3_0;
         if (param0 > -114) {
-          go.b(-19);
+          go.clearMeshPriorityBucketCounts(-19);
         }
         for (var6 = 0; var6 < var5; var6++) {
           for (var7 = var4; var7 < this.field_e.length; var7++) {
@@ -44,7 +44,7 @@ final class go {
         return var3;
     }
 
-    final static void b(int param0) {
+    final static void clearMeshPriorityBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

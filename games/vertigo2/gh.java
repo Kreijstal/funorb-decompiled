@@ -11,11 +11,11 @@ final class gh {
         if (param3 != 11) {
           return;
         }
-        if (-param4 + param0 < ap.field_e) {
+        if (-param4 + param0 < CanvasInputAndMusicPatchSupport.field_e) {
           tq.a(param0, param4, param1, param2, false);
           return;
         }
-        if (ib.field_a < param0 + param4) {
+        if (BitAndTextureDimensions.field_a < param0 + param4) {
           tq.a(param0, param4, param1, param2, false);
           return;
         }
@@ -27,7 +27,7 @@ final class gh {
           tq.a(param0, param4, param1, param2, false);
           return;
         }
-        m.a(param1, param4, (byte) -78, param2, param0);
+        GrayscaleAverageTextureFilter.a(param1, param4, (byte) -78, param2, param0);
     }
 
     final static boolean a(int param0, int param1, int param2, int param3) {
@@ -36,9 +36,9 @@ final class gh {
             BirthDateChatEnableForm.i(-109);
             return true;
           }
-          if (up.field_z != null &&
-            up.field_z.c(false)) {
-            up.field_z = null;
+          if (WeaveTextureFilter.field_z != null &&
+            WeaveTextureFilter.field_z.c(false)) {
+            WeaveTextureFilter.field_z = null;
             BirthDateChatEnableForm.i(101);
             return true;
           }
@@ -53,7 +53,7 @@ final class gh {
           }
           return false;
         }
-        if (up.field_z == null) {
+        if (WeaveTextureFilter.field_z == null) {
           if (un.a((byte) -67)) {
             return true;
           }
@@ -65,8 +65,8 @@ final class gh {
           }
           return false;
         }
-        if (up.field_z.c(false)) {
-          up.field_z = null;
+        if (WeaveTextureFilter.field_z.c(false)) {
+          WeaveTextureFilter.field_z = null;
           BirthDateChatEnableForm.i(101);
           return true;
         }
@@ -150,7 +150,7 @@ final class gh {
           if (1 == param2) {
             var18 = un.field_Lb;
             var20Lifetime1 = kb.field_d[0];
-            var19 = qk.field_G;
+            var19 = TiledSpriteTextureFilter.field_G;
             var18.field_n.a(var19, var20Lifetime1, 11, -126);
             var21 = un.field_Lb;
             var23 = kb.field_d[1];
@@ -164,11 +164,11 @@ final class gh {
           if (param2 == 2) {
             var27 = un.field_Lb;
             var29 = kb.field_d[0];
-            var28 = ud.field_E;
+            var28 = QuickChatCategoryDefinition.field_E;
             var27.field_n.a(var28, var29, 11, -71);
             var30 = un.field_Lb;
             var32 = kb.field_d[1];
-            var31 = qf.field_c;
+            var31 = TextureFilterFactory.field_c;
             var30.field_n.a(var31, var32, 12, -128);
             var33 = un.field_Lb;
             var35 = kb.field_d[2];

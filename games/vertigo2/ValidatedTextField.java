@@ -118,7 +118,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             stackIn_6_0 = Vertigo2.field_K;
             return stackIn_6_0;
           }
-          if (2 != ba.field_d) {
+          if (2 != BirthDateValidationStatus.field_d) {
             stackIn_10_0 = jf.field_J;
             return stackIn_10_0;
           }
@@ -131,7 +131,7 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
             return stackIn_17_0;
           }
           if (AccountNameLoginRequest.a(param0, (byte) -116)) {
-            stackIn_21_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param0}, wb.field_C, -4);
+            stackIn_21_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{param0}, DiagonalWaveTextureFilter.field_C, -4);
             return stackIn_21_0;
           }
           var5 = uh.field_Wb;
@@ -187,11 +187,11 @@ final class ValidatedTextField extends EditableTextField implements FieldValidat
           return null;
         }
         if (!param0) {
-          jn.a(gb.field_d, -4765, PacketBuffer.field_n - (-this.width + this.field_V));
+          QuickChatPhraseArchive.setMenuTextOffsets(gb.field_d, -4765, PacketBuffer.field_n - (-this.width + this.field_V));
           return this.field_q;
         }
         ValidatedTextField.b(-110, (byte) -108);
-        jn.a(gb.field_d, -4765, PacketBuffer.field_n - (-this.width + this.field_V));
+        QuickChatPhraseArchive.setMenuTextOffsets(gb.field_d, -4765, PacketBuffer.field_n - (-this.width + this.field_V));
         return this.field_q;
     }
 

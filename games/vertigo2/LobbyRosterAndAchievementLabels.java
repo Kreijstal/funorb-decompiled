@@ -23,21 +23,21 @@ final class LobbyRosterAndAchievementLabels {
     }
 
     final static void a(byte param0) {
-        wj.field_c = new String[kq.field_Jb];
-        wj.field_c[16] = g.field_b;
-        wj.field_c[21] = LabeledWidgetContainer.field_L;
-        wj.field_c[17] = mm.field_b;
-        wj.field_c[4] = ok.field_a;
-        wj.field_c[9] = SocketConnector.field_d;
-        wj.field_c[19] = DropTargetWidgetContainer.field_M;
-        wj.field_c[6] = hm.field_B;
-        wj.field_c[18] = bo.field_p;
-        wj.field_c[11] = ie.field_Sb;
-        wj.field_c[5] = TextLayout.field_a;
-        wj.field_c[7] = EmailFormatValidator.field_l;
-        wj.field_c[param0] = jp.field_j;
-        wj.field_c[15] = pp.field_x;
-        wj.field_c[20] = hr.field_z;
+        AchievementLabelsAndKeyboardState.field_c = new String[kq.field_Jb];
+        AchievementLabelsAndKeyboardState.field_c[16] = g.field_b;
+        AchievementLabelsAndKeyboardState.field_c[21] = LabeledWidgetContainer.field_L;
+        AchievementLabelsAndKeyboardState.field_c[17] = mm.field_b;
+        AchievementLabelsAndKeyboardState.field_c[4] = GamePanelPresentation.field_a;
+        AchievementLabelsAndKeyboardState.field_c[9] = SocketConnector.field_d;
+        AchievementLabelsAndKeyboardState.field_c[19] = DropTargetWidgetContainer.field_M;
+        AchievementLabelsAndKeyboardState.field_c[6] = BumpLightingTextureFilter.field_B;
+        AchievementLabelsAndKeyboardState.field_c[18] = PlayerInputBatch.field_p;
+        AchievementLabelsAndKeyboardState.field_c[11] = ie.field_Sb;
+        AchievementLabelsAndKeyboardState.field_c[5] = TextLayout.field_a;
+        AchievementLabelsAndKeyboardState.field_c[7] = EmailFormatValidator.field_l;
+        AchievementLabelsAndKeyboardState.field_c[param0] = jp.field_j;
+        AchievementLabelsAndKeyboardState.field_c[15] = pp.field_x;
+        AchievementLabelsAndKeyboardState.field_c[20] = CurveTextureFilter.field_z;
     }
 
     static {

@@ -44,11 +44,11 @@ final class ByteArrayPoolSupport {
     }
 
     final static void c(int param0) {
-        if (hm.field_F != 0 - LobbyRosterAndAchievementLabels.field_e &&
-          -LobbyRosterAndAchievementLabels.field_e + 250 == hm.field_F) {
+        if (BumpLightingTextureFilter.field_F != 0 - LobbyRosterAndAchievementLabels.field_e &&
+          -LobbyRosterAndAchievementLabels.field_e + 250 == BumpLightingTextureFilter.field_F) {
         }
         int var1 = 60 / ((param0 + 6) / 39);
-        hm.field_F = hm.field_F + 1;
+        BumpLightingTextureFilter.field_F = BumpLightingTextureFilter.field_F + 1;
     }
 
     public static void clearStaticReferences(int param0) {
@@ -170,11 +170,11 @@ final class ByteArrayPoolSupport {
           return (byte[]) null;
         }
         if (param0 == 100 &&
-          so.field_B > 0) {
-          fieldTemp$0 = so.field_B - 1;
-          so.field_B = so.field_B - 1;
+          InvertTextureFilter.field_B > 0) {
+          fieldTemp$0 = InvertTextureFilter.field_B - 1;
+          InvertTextureFilter.field_B = InvertTextureFilter.field_B - 1;
           var2_ref_byte__ = DropTargetWidgetContainer.field_O[fieldTemp$0];
-          DropTargetWidgetContainer.field_O[so.field_B] = null;
+          DropTargetWidgetContainer.field_O[InvertTextureFilter.field_B] = null;
           return var2_ref_byte__;
         }
         if (param0 == 5000 &&
@@ -189,8 +189,8 @@ final class ByteArrayPoolSupport {
           ArchiveIndex.field_b > 0) {
           fieldTemp$2 = ArchiveIndex.field_b - 1;
           ArchiveIndex.field_b = ArchiveIndex.field_b - 1;
-          var2_ref_byte__Lifetime2 = uo.field_f[fieldTemp$2];
-          uo.field_f[ArchiveIndex.field_b] = null;
+          var2_ref_byte__Lifetime2 = QuickChatCategoryArchive.field_f[fieldTemp$2];
+          QuickChatCategoryArchive.field_f[ArchiveIndex.field_b] = null;
           return var2_ref_byte__Lifetime2;
         }
         if (BirthDateValidator.field_j != null) {

@@ -313,7 +313,7 @@ final class LevelCamera {
           param3 = -param3 + this.field_b;
           param2 = -param2 + this.field_g;
           param4 = this.field_h - param4;
-          var9 = wg.a(124, param3 * param3 + param4 * param4 + param2 * param2);
+          var9 = ModelAnimationPlayer.approximateIntegerSquareRoot(124, param3 * param3 + param4 * param4 + param2 * param2);
           param2 = (param2 << 16) / var9;
           param3 = (param3 << 16) / var9;
           param4 = (param4 << 16) / var9;
@@ -326,7 +326,7 @@ final class LevelCamera {
           var10 = var10 >> 2;
           var12 = -16384 * param4 >> 14;
           var12 = var12 >> 2;
-          var9 = wg.a(92, var10 * var10 - (-(var11 * var11) - var12 * var12));
+          var9 = ModelAnimationPlayer.approximateIntegerSquareRoot(92, var10 * var10 - (-(var11 * var11) - var12 * var12));
           var11 = (var11 << 16) / var9;
           var12 = (var12 << 16) / var9;
           var10 = (var10 << 16) / var9;
@@ -342,7 +342,7 @@ final class LevelCamera {
           var13 = param3 * var12 - var11 * param2 >> 16;
           var14 = -(var12 * param4) + param2 * var10 >> 16;
           var15 = param4 * var11 - param3 * var10 >> 16;
-          var9 = wg.a(123, var14 * var14 + (var13 * var13 + var15 * var15));
+          var9 = ModelAnimationPlayer.approximateIntegerSquareRoot(123, var14 * var14 + (var13 * var13 + var15 * var15));
           var15 = (var15 << 16) / var9;
           var13 = (var13 << 16) / var9;
           var14 = (var14 << 16) / var9;

@@ -5,9 +5,9 @@ final class LoopingGameSoundController {
     static sm field_a;
 
     final static void startLoopingSampleIfInactive(int param0, int param1) {
-        if (!rr.field_z[param0]) {
-          ResizableModalDialog.addSampleToSoundMixer(rr.field_B[param0], -84);
-          rr.field_z[param0] = true;
+        if (!KaleidoscopeTextureFilter.field_z[param0]) {
+          ResizableModalDialog.addSampleToSoundMixer(KaleidoscopeTextureFilter.field_B[param0], -84);
+          KaleidoscopeTextureFilter.field_z[param0] = true;
           if (param1 < 58) {
             LoopingGameSoundController.startLoopingSampleIfInactive(116, -22);
             return;

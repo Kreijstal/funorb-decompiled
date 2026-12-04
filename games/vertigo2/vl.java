@@ -41,7 +41,7 @@ final class vl {
             field_b = (String) null;
           }
           var5 = param2.getFileIdByName(var4_int, param3, 126);
-          stackIn_3_0 = wh.a(param2, 4080, var5, var4_int);
+          stackIn_3_0 = SpriteImageTextureFilter.a(param2, 4080, var5, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -87,9 +87,9 @@ final class vl {
             param1 <= LevelScoreSubmission.field_p.length) {
             if (null == jf.field_N) {
               jf.field_N = new int[param1 * 2];
-              if (null == hm.field_A ||
-                !(hm.field_A.length >= param1)) {
-                hm.field_A = new int[param1 * 2];
+              if (null == BumpLightingTextureFilter.field_A ||
+                !(BumpLightingTextureFilter.field_A.length >= param1)) {
+                BumpLightingTextureFilter.field_A = new int[param1 * 2];
               }
               if (null == DropTargetWidgetContainer.field_I ||
                 !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
@@ -102,9 +102,9 @@ final class vl {
             } else {
               if (jf.field_N.length < param1) {
                 jf.field_N = new int[param1 * 2];
-                if (null == hm.field_A ||
-                  !(hm.field_A.length >= param1)) {
-                  hm.field_A = new int[param1 * 2];
+                if (null == BumpLightingTextureFilter.field_A ||
+                  !(BumpLightingTextureFilter.field_A.length >= param1)) {
+                  BumpLightingTextureFilter.field_A = new int[param1 * 2];
                 }
                 if (null == DropTargetWidgetContainer.field_I ||
                   !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
@@ -115,8 +115,8 @@ final class vl {
                   RichTextLayout.field_m = new boolean[2 * param1];
                 }
               } else {
-                if (null == hm.field_A) {
-                  hm.field_A = new int[param1 * 2];
+                if (null == BumpLightingTextureFilter.field_A) {
+                  BumpLightingTextureFilter.field_A = new int[param1 * 2];
                   if (null == DropTargetWidgetContainer.field_I ||
                     !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
                     DropTargetWidgetContainer.field_I = new int[2 * (param0 + param1)];
@@ -126,8 +126,8 @@ final class vl {
                     RichTextLayout.field_m = new boolean[2 * param1];
                   }
                 } else {
-                  if (hm.field_A.length < param1) {
-                    hm.field_A = new int[param1 * 2];
+                  if (BumpLightingTextureFilter.field_A.length < param1) {
+                    BumpLightingTextureFilter.field_A = new int[param1 * 2];
                     if (null == DropTargetWidgetContainer.field_I ||
                       !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
                       DropTargetWidgetContainer.field_I = new int[2 * (param0 + param1)];
@@ -155,8 +155,8 @@ final class vl {
             SoundCache.field_d = -2147483648;
             FrameTimer.field_b = -2147483648;
             BlastEffectRenderer.field_i = 0;
-            q.field_x = 2147483647;
-            f.field_y = 2147483647;
+            QuickChatPhraseDefinition.field_x = 2147483647;
+            RangeMaskTextureFilter.field_y = 2147483647;
             return;
           }
           LevelScoreSubmission.field_p = new int[2 * param1];
@@ -164,9 +164,9 @@ final class vl {
             !(jf.field_N.length >= param1)) {
             jf.field_N = new int[param1 * 2];
           }
-          if (null == hm.field_A ||
-            !(hm.field_A.length >= param1)) {
-            hm.field_A = new int[param1 * 2];
+          if (null == BumpLightingTextureFilter.field_A ||
+            !(BumpLightingTextureFilter.field_A.length >= param1)) {
+            BumpLightingTextureFilter.field_A = new int[param1 * 2];
           }
           if (null == DropTargetWidgetContainer.field_I ||
             !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
@@ -186,9 +186,9 @@ final class vl {
               param1 <= LevelScoreSubmission.field_p.length) {
               if (null == jf.field_N) {
                 jf.field_N = new int[param1 * 2];
-                if (null == hm.field_A ||
-                  !(hm.field_A.length >= param1)) {
-                  hm.field_A = new int[param1 * 2];
+                if (null == BumpLightingTextureFilter.field_A ||
+                  !(BumpLightingTextureFilter.field_A.length >= param1)) {
+                  BumpLightingTextureFilter.field_A = new int[param1 * 2];
                 }
                 if (null == DropTargetWidgetContainer.field_I ||
                   !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
@@ -201,9 +201,9 @@ final class vl {
               } else {
                 if (jf.field_N.length < param1) {
                   jf.field_N = new int[param1 * 2];
-                  if (null == hm.field_A ||
-                    !(hm.field_A.length >= param1)) {
-                    hm.field_A = new int[param1 * 2];
+                  if (null == BumpLightingTextureFilter.field_A ||
+                    !(BumpLightingTextureFilter.field_A.length >= param1)) {
+                    BumpLightingTextureFilter.field_A = new int[param1 * 2];
                   }
                   if (null == DropTargetWidgetContainer.field_I ||
                     !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
@@ -214,8 +214,8 @@ final class vl {
                     RichTextLayout.field_m = new boolean[2 * param1];
                   }
                 } else {
-                  if (null == hm.field_A) {
-                    hm.field_A = new int[param1 * 2];
+                  if (null == BumpLightingTextureFilter.field_A) {
+                    BumpLightingTextureFilter.field_A = new int[param1 * 2];
                     if (null == DropTargetWidgetContainer.field_I ||
                       !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
                       DropTargetWidgetContainer.field_I = new int[2 * (param0 + param1)];
@@ -225,8 +225,8 @@ final class vl {
                       RichTextLayout.field_m = new boolean[2 * param1];
                     }
                   } else {
-                    if (hm.field_A.length < param1) {
-                      hm.field_A = new int[param1 * 2];
+                    if (BumpLightingTextureFilter.field_A.length < param1) {
+                      BumpLightingTextureFilter.field_A = new int[param1 * 2];
                       if (null == DropTargetWidgetContainer.field_I ||
                         !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
                         DropTargetWidgetContainer.field_I = new int[2 * (param0 + param1)];
@@ -254,8 +254,8 @@ final class vl {
               SoundCache.field_d = -2147483648;
               FrameTimer.field_b = -2147483648;
               BlastEffectRenderer.field_i = 0;
-              q.field_x = 2147483647;
-              f.field_y = 2147483647;
+              QuickChatPhraseDefinition.field_x = 2147483647;
+              RangeMaskTextureFilter.field_y = 2147483647;
               return;
             }
             LevelScoreSubmission.field_p = new int[2 * param1];
@@ -263,9 +263,9 @@ final class vl {
               !(jf.field_N.length >= param1)) {
               jf.field_N = new int[param1 * 2];
             }
-            if (null == hm.field_A ||
-              !(hm.field_A.length >= param1)) {
-              hm.field_A = new int[param1 * 2];
+            if (null == BumpLightingTextureFilter.field_A ||
+              !(BumpLightingTextureFilter.field_A.length >= param1)) {
+              BumpLightingTextureFilter.field_A = new int[param1 * 2];
             }
             if (null == DropTargetWidgetContainer.field_I ||
               !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
@@ -285,8 +285,8 @@ final class vl {
               param1 <= LevelScoreSubmission.field_p.length) {
               if (null == jf.field_N) {
                 jf.field_N = new int[param1 * 2];
-                if (null == hm.field_A) {
-                  hm.field_A = new int[param1 * 2];
+                if (null == BumpLightingTextureFilter.field_A) {
+                  BumpLightingTextureFilter.field_A = new int[param1 * 2];
                   if (null == DropTargetWidgetContainer.field_I ||
                     !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
                     DropTargetWidgetContainer.field_I = new int[2 * (param0 + param1)];
@@ -296,8 +296,8 @@ final class vl {
                     RichTextLayout.field_m = new boolean[2 * param1];
                   }
                 } else {
-                  if (hm.field_A.length < param1) {
-                    hm.field_A = new int[param1 * 2];
+                  if (BumpLightingTextureFilter.field_A.length < param1) {
+                    BumpLightingTextureFilter.field_A = new int[param1 * 2];
                     if (null == DropTargetWidgetContainer.field_I ||
                       !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
                       DropTargetWidgetContainer.field_I = new int[2 * (param0 + param1)];
@@ -323,29 +323,29 @@ final class vl {
               } else {
                 if (jf.field_N.length < param1) {
                   jf.field_N = new int[param1 * 2];
-                  if (null == hm.field_A ||
-                    !(hm.field_A.length >= param1)) {
-                    hm.field_A = new int[param1 * 2];
+                  if (null == BumpLightingTextureFilter.field_A ||
+                    !(BumpLightingTextureFilter.field_A.length >= param1)) {
+                    BumpLightingTextureFilter.field_A = new int[param1 * 2];
                   }
                   if (null == DropTargetWidgetContainer.field_I ||
                     !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
                     DropTargetWidgetContainer.field_I = new int[2 * (param0 + param1)];
                   }
                 } else {
-                  if (null == hm.field_A) {
-                    hm.field_A = new int[param1 * 2];
+                  if (null == BumpLightingTextureFilter.field_A) {
+                    BumpLightingTextureFilter.field_A = new int[param1 * 2];
                     if (null == DropTargetWidgetContainer.field_I ||
                       !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
                       DropTargetWidgetContainer.field_I = new int[2 * (param0 + param1)];
                     }
                   } else {
-                    if (hm.field_A.length >= param1) {
+                    if (BumpLightingTextureFilter.field_A.length >= param1) {
                       if (null == DropTargetWidgetContainer.field_I ||
                         !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
                         DropTargetWidgetContainer.field_I = new int[2 * (param0 + param1)];
                       }
                     } else {
-                      hm.field_A = new int[param1 * 2];
+                      BumpLightingTextureFilter.field_A = new int[param1 * 2];
                       if (null == DropTargetWidgetContainer.field_I ||
                         !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
                         DropTargetWidgetContainer.field_I = new int[2 * (param0 + param1)];
@@ -364,8 +364,8 @@ final class vl {
               SoundCache.field_d = -2147483648;
               FrameTimer.field_b = -2147483648;
               BlastEffectRenderer.field_i = 0;
-              q.field_x = 2147483647;
-              f.field_y = 2147483647;
+              QuickChatPhraseDefinition.field_x = 2147483647;
+              RangeMaskTextureFilter.field_y = 2147483647;
               return;
             }
             LevelScoreSubmission.field_p = new int[2 * param1];
@@ -373,9 +373,9 @@ final class vl {
               !(jf.field_N.length >= param1)) {
               jf.field_N = new int[param1 * 2];
             }
-            if (null == hm.field_A ||
-              !(hm.field_A.length >= param1)) {
-              hm.field_A = new int[param1 * 2];
+            if (null == BumpLightingTextureFilter.field_A ||
+              !(BumpLightingTextureFilter.field_A.length >= param1)) {
+              BumpLightingTextureFilter.field_A = new int[param1 * 2];
             }
             if (null == DropTargetWidgetContainer.field_I ||
               !(param1 + param0 <= DropTargetWidgetContainer.field_I.length)) {
@@ -386,8 +386,8 @@ final class vl {
               SoundCache.field_d = -2147483648;
               FrameTimer.field_b = -2147483648;
               BlastEffectRenderer.field_i = 0;
-              q.field_x = 2147483647;
-              f.field_y = 2147483647;
+              QuickChatPhraseDefinition.field_x = 2147483647;
+              RangeMaskTextureFilter.field_y = 2147483647;
               return;
             }
             RichTextLayout.field_m = new boolean[2 * param1];
@@ -396,8 +396,8 @@ final class vl {
         SoundCache.field_d = -2147483648;
         FrameTimer.field_b = -2147483648;
         BlastEffectRenderer.field_i = 0;
-        q.field_x = 2147483647;
-        f.field_y = 2147483647;
+        QuickChatPhraseDefinition.field_x = 2147483647;
+        RangeMaskTextureFilter.field_y = 2147483647;
     }
 
     public static void clearStaticReferences(byte param0) {

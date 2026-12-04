@@ -17,7 +17,7 @@ final class gm {
         try {
           if (param0 <= 79) {
             var3 = (String) null;
-            gm.a(112, (String) null, (String) null);
+            gm.containsNameOrReverseIgnoringUnderscores(112, (String) null, (String) null);
           }
           stackIn_3_0 = ce.a((byte) -119, false, param1);
           return stackIn_3_0;
@@ -35,7 +35,7 @@ final class gm {
         }
     }
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean containsNameOrReverseIgnoringUnderscores(int param0, String param1, String param2) {
         int var3_int = 0;
         String var4 = null;
         boolean stackIn_5_0 = false;
@@ -49,7 +49,7 @@ final class gm {
         try {
           var3_int = 114 / ((param0 - 55) / 42);
           param1 = LevelCamera.replaceCharacterInString((byte) -103, "", '_', param1);
-          var4 = mq.reverseString(param1, false);
+          var4 = StatefulWidgetRenderer.reverseString(param1, false);
           stackIn_5_0 = (param2.indexOf(param1) != -1) || (param2.indexOf(var4) != -1);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -82,27 +82,27 @@ final class gm {
           var3 = on.field_b[param0];
           var2 = var3;
           if (1 == var3.length) {
-            e.a(on.field_b[param0][0], false);
+            WidgetAppearance.playSoundEffect(on.field_b[param0][0], false);
             return;
           }
-          e.a(var3[be.a(var3.length, (byte) 83)], false);
+          WidgetAppearance.playSoundEffect(var3[be.a(var3.length, (byte) 83)], false);
           return;
         }
         var3Lifetime1 = on.field_b[param0];
         var2Lifetime1 = var3Lifetime1;
         if (1 == var3Lifetime1.length) {
-          e.a(on.field_b[param0][0], false);
+          WidgetAppearance.playSoundEffect(on.field_b[param0][0], false);
           return;
         }
-        e.a(var3Lifetime1[be.a(var3Lifetime1.length, (byte) 83)], false);
+        WidgetAppearance.playSoundEffect(var3Lifetime1[be.a(var3Lifetime1.length, (byte) 83)], false);
     }
 
-    final static ej[] a(int param0) {
+    final static SavedLoginMethod[] a(int param0) {
         if (param0 == 7554) {
-          return new ej[]{IntrusiveNode.field_j, la.field_i, DisplayNameSelectionPanel.field_N};
+          return new SavedLoginMethod[]{IntrusiveNode.field_j, la.field_i, DisplayNameSelectionPanel.field_N};
         }
         field_a = (String) null;
-        return new ej[]{IntrusiveNode.field_j, la.field_i, DisplayNameSelectionPanel.field_N};
+        return new SavedLoginMethod[]{IntrusiveNode.field_j, la.field_i, DisplayNameSelectionPanel.field_N};
     }
 
     final static void openSupportPage(java.applet.Applet param0, byte param1) {

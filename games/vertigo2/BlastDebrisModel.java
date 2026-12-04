@@ -10,7 +10,7 @@ final class BlastDebrisModel extends LevelRenderable {
     private int field_g;
     static int field_j;
     static String field_p;
-    private wg field_f;
+    private ModelAnimationPlayer field_f;
     private int field_h;
     static Archive field_o;
 
@@ -43,42 +43,42 @@ final class BlastDebrisModel extends LevelRenderable {
         int var10Lifetime14;
         int var10Lifetime15;
         int var10Lifetime16;
-        if (param7 < ap.field_e) {
+        if (param7 < CanvasInputAndMusicPatchSupport.field_e) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10 = 14 / ((param1 - 11) / 40);
           return;
         }
-        if (param7 > ib.field_a) {
+        if (param7 > BitAndTextureDimensions.field_a) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime1 = 14 / ((param1 - 11) / 40);
           return;
         }
-        if (param8 < ap.field_e) {
+        if (param8 < CanvasInputAndMusicPatchSupport.field_e) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime2 = 14 / ((param1 - 11) / 40);
           return;
         }
-        if (ib.field_a < param8) {
+        if (BitAndTextureDimensions.field_a < param8) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime3 = 14 / ((param1 - 11) / 40);
           return;
         }
-        if (ap.field_e > param2) {
+        if (CanvasInputAndMusicPatchSupport.field_e > param2) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime4 = 14 / ((param1 - 11) / 40);
           return;
         }
-        if (ib.field_a < param2) {
+        if (BitAndTextureDimensions.field_a < param2) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime5 = 14 / ((param1 - 11) / 40);
           return;
         }
-        if (param3 < ap.field_e) {
+        if (param3 < CanvasInputAndMusicPatchSupport.field_e) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime6 = 14 / ((param1 - 11) / 40);
           return;
         }
-        if (param3 > ib.field_a) {
+        if (param3 > BitAndTextureDimensions.field_a) {
           ValidationStatusIcon.a(param2, param7, (byte) 67, param0, param8, param6, param5, param4, param9, param3);
           var10Lifetime7 = 14 / ((param1 - 11) / 40);
           return;
@@ -141,7 +141,7 @@ final class BlastDebrisModel extends LevelRenderable {
         }
     }
 
-    final void setDebrisModelAndPosition(int param0, int param1, int param2, int param3, int param4, wg param5) {
+    final void setDebrisModelAndPosition(int param0, int param1, int param2, int param3, int param4, ModelAnimationPlayer param5) {
         try {
           this.field_l = param0;
           this.field_f = param5;
@@ -168,7 +168,7 @@ final class BlastDebrisModel extends LevelRenderable {
         RuntimeException decompiledCaughtException = null;
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (!jm.a(param1, 0, true)) {
+          if (!ColorGradientTextureFilter.a(param1, 0, true)) {
             return false;
           }
           var2_int = 0;
@@ -177,7 +177,7 @@ final class BlastDebrisModel extends LevelRenderable {
               var3 = 84 % ((param0 - 68) / 44);
               return true;
             }
-            if (cp.a((byte) 64, param1.charAt(var2_int))) {
+            if (FullscreenAndNameEntrySupport.isAllowedPlayerNameCharacter((byte) 64, param1.charAt(var2_int))) {
               var2_int++;
               continue;
             }
@@ -230,8 +230,8 @@ final class BlastDebrisModel extends LevelRenderable {
 
     final int getRenderHeight(int param0) {
         if (param0 != 5) {
-          wg var3 = (wg) null;
-          this.setDebrisModelAndPosition(-119, -50, -88, -70, 76, (wg) null);
+          ModelAnimationPlayer var3 = (ModelAnimationPlayer) null;
+          this.setDebrisModelAndPosition(-119, -50, -88, -70, 76, (ModelAnimationPlayer) null);
           return 0;
         }
         return 0;
@@ -288,7 +288,7 @@ final class BlastDebrisModel extends LevelRenderable {
             var6 = PlayerState.field_q[var7];
           }
           mj.a(this.field_l, this.field_k, 0, 0, this.field_m, (byte) -103, this.field_h);
-          var10 = (SoftwareModelMesh) (this.field_f.a(false, false, false, var6.createModelMesh(110, 1560, 10, -10, -5)));
+          var10 = (SoftwareModelMesh) (this.field_f.createAnimatedModelCopy(false, false, false, var6.createModelMesh(110, 1560, 10, -10, -5)));
           if (param0 != -30) {
             return;
           }

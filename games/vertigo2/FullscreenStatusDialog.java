@@ -34,7 +34,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           if (param1 != b.field_d) {
             if (ModalDialogHost.field_I != param1) {
               if (IterableNodeHashTable.field_d == param1) {
-                var3 = w.field_D;
+                var3 = VerticalGradientTextureFilter.field_D;
                 this.height = this.height + 30;
               }
             } else {
@@ -92,7 +92,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             (param1 < 160 ||
             255 < param1)) {
             if (param1 != 0) {
-              var6 = fa.field_o;
+              var6 = QueuedPlayerSlot.field_o;
               var2 = var6;
               var3 = 0;
               while (var6.length > var3) {

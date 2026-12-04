@@ -57,7 +57,7 @@ final class kf {
         UiPanel stackIn_135_0 = null;
         boolean stackIn_136_1 = false;
         java.applet.Applet var3;
-        jb.a(0, SoftwareRasterizer.field_e + 640 >> 1, -640 + SoftwareRasterizer.field_e >> 1, -30486, SoftwareRasterizer.field_j);
+        HslAdjustmentTextureFilter.a(0, SoftwareRasterizer.field_e + 640 >> 1, -640 + SoftwareRasterizer.field_e >> 1, -30486, SoftwareRasterizer.field_j);
         if (param0 == -7393) {
           if (ArchiveRequest.field_y <= 0) {
             if (!(0 >= NumericDateInputWidget.field_P) ||
@@ -86,12 +86,12 @@ final class kf {
             stackIn_85_0 = ca.field_h;
             stackIn_86_1 = (param1) && (!ce.field_c);
             ((UiPanel) (Object) stackIn_85_0).b(stackIn_86_1, 0);
-            stackIn_89_0 = ud.field_A;
+            stackIn_89_0 = QuickChatCategoryDefinition.field_A;
             stackIn_90_1 = (param1) && (!ce.field_c);
             ((UiPanel) (Object) stackIn_89_0).b(stackIn_90_1, 0);
             if (0 >= NumericDateInputWidget.field_P &&
               0 >= mp.field_b) {
-              ln.d(-28558);
+              LobbyAndRasterUtilities.restoreRasterState(-28558);
               return;
             }
             if (null == IntrusiveNodeHashTable.field_g) {
@@ -111,7 +111,7 @@ final class kf {
               ((UiPanel) (Object) stackIn_110_0).b(stackIn_111_1, 0);
             }
           }
-          ln.d(-28558);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
           return;
         }
         var3 = (java.applet.Applet) null;
@@ -121,7 +121,7 @@ final class kf {
             stackIn_6_0 = ca.field_h;
             stackIn_7_1 = (param1) && (!ce.field_c);
             ((UiPanel) (Object) stackIn_6_0).b(stackIn_7_1, 0);
-            stackIn_10_0 = ud.field_A;
+            stackIn_10_0 = QuickChatCategoryDefinition.field_A;
             stackIn_11_1 = (param1) && (!ce.field_c);
             ((UiPanel) (Object) stackIn_10_0).b(stackIn_11_1, 0);
             if (!(0 >= NumericDateInputWidget.field_P) ||
@@ -136,14 +136,14 @@ final class kf {
               stackIn_24_1 = (param1) && (!BufferedRandomAccessFile.field_g);
               ((UiPanel) (Object) stackIn_23_0).b(stackIn_24_1, 0);
             }
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
             return;
           }
           IntrusiveNodeHashTable.field_g.drawOpaque(ca.field_h.field_wb, 0);
           stackIn_29_0 = ca.field_h;
           stackIn_30_1 = (param1) && (!ce.field_c);
           ((UiPanel) (Object) stackIn_29_0).b(stackIn_30_1, 0);
-          stackIn_33_0 = ud.field_A;
+          stackIn_33_0 = QuickChatCategoryDefinition.field_A;
           stackIn_34_1 = (param1) && (!ce.field_c);
           ((UiPanel) (Object) stackIn_33_0).b(stackIn_34_1, 0);
         }
@@ -184,20 +184,20 @@ final class kf {
             }
           }
         }
-        ln.d(-28558);
+        LobbyAndRasterUtilities.restoreRasterState(-28558);
         return;
     }
 
-    final static ej readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
+    final static SavedLoginMethod readRememberedLoginMethod(byte param0, java.applet.Applet param1) {
         int var4 = 0;
         String var2 = null;
         RuntimeException var2_ref = null;
-        ej[] var3 = null;
-        ej var5 = null;
+        SavedLoginMethod[] var3 = null;
+        SavedLoginMethod var5 = null;
         int var6 = 0;
-        ej stackIn_4_0 = null;
-        ej stackIn_12_0 = null;
-        ej stackIn_15_0 = null;
+        SavedLoginMethod stackIn_4_0 = null;
+        SavedLoginMethod stackIn_12_0 = null;
+        SavedLoginMethod stackIn_15_0 = null;
         RuntimeException stackIn_18_0 = null;
         StringBuilder stackIn_18_1 = null;
         String stackIn_19_2 = null;
@@ -215,7 +215,7 @@ final class kf {
           }
           for (var4 = 0; var3.length > var4; var4++) {
             var5 = var3[var4];
-            if (var5.a(31588, var2)) {
+            if (var5.matchesLoginMethod(31588, var2)) {
               stackIn_12_0 = var5;
               return stackIn_12_0;
             }

@@ -26,10 +26,10 @@ final class ViewportSizingController {
 
     final void updateViewport(int param0) {
         int fieldTemp$0 = 0;
-        if (dc.field_L != null) {
+        if (CellularNoiseTextureFilter.field_L != null) {
           return;
         }
-        if (q.field_y <= 0) {
+        if (QuickChatPhraseDefinition.field_y <= 0) {
           this.field_b = false;
         }
         if (this.field_b) {
@@ -283,7 +283,7 @@ final class ViewportSizingController {
         GameShell.field_z = param0;
         GrowableIntArray.field_g = param3;
         BezierTexturePrimitive.field_k = param2;
-        gj.field_y = param4;
+        MaskBlendTextureFilter.field_y = param4;
     }
 
     final boolean canUseAdaptiveSize(boolean param0) {
@@ -292,7 +292,7 @@ final class ViewportSizingController {
           if (this.field_e > ChatPanelTransitionState.field_a) {
             return false;
           }
-          if (q.field_y > 0) {
+          if (QuickChatPhraseDefinition.field_y > 0) {
             return true;
           }
           return false;
@@ -300,7 +300,7 @@ final class ViewportSizingController {
         if (this.field_e > ChatPanelTransitionState.field_a) {
           return false;
         }
-        if (q.field_y > 0) {
+        if (QuickChatPhraseDefinition.field_y > 0) {
           return true;
         }
         return false;

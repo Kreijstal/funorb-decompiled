@@ -32,12 +32,12 @@ final class tq {
           var6 = param1;
           if (param4) {
             var16 = (java.applet.Applet) null;
-            tq.a(true, (java.applet.Applet) null);
+            tq.checkAppletUsernameParameter(true, (java.applet.Applet) null);
           }
           var7 = -param1;
           var8 = -1;
-          var9 = TextHotspotBounds.a((byte) -14, ib.field_a, param0 + param1, ap.field_e);
-          var10 = TextHotspotBounds.a((byte) -14, ib.field_a, param0 - param1, ap.field_e);
+          var9 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 + param1, CanvasInputAndMusicPatchSupport.field_e);
+          var10 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 - param1, CanvasInputAndMusicPatchSupport.field_e);
           ki.a(-110, var10, vl.field_e[param2], var9, param3);
           while (var6 > var5_int) {
             var8 += 2;
@@ -49,8 +49,8 @@ final class tq {
               var12 = param2 + var6;
               if (var12 >= ua.field_e &&
                 WidgetContainer.field_D >= var11) {
-                var13 = TextHotspotBounds.a((byte) -14, ib.field_a, param0 + var5_int, ap.field_e);
-                var14 = TextHotspotBounds.a((byte) -14, ib.field_a, param0 - var5_int, ap.field_e);
+                var13 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 + var5_int, CanvasInputAndMusicPatchSupport.field_e);
+                var14 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 - var5_int, CanvasInputAndMusicPatchSupport.field_e);
                 if (var12 <= WidgetContainer.field_D) {
                   ki.a(-123, var14, vl.field_e[var12], var13, param3);
                 }
@@ -68,8 +68,8 @@ final class tq {
             if (var11Lifetime1 > WidgetContainer.field_D) {
               continue;
             }
-            var13Lifetime1 = TextHotspotBounds.a((byte) -14, ib.field_a, var6 + param0, ap.field_e);
-            var14Lifetime1 = TextHotspotBounds.a((byte) -14, ib.field_a, -var6 + param0, ap.field_e);
+            var13Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var6 + param0, CanvasInputAndMusicPatchSupport.field_e);
+            var14Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var6 + param0, CanvasInputAndMusicPatchSupport.field_e);
             if (WidgetContainer.field_D >= var12Lifetime1) {
               ki.a(-88, var14Lifetime1, vl.field_e[var12Lifetime1], var13Lifetime1, param3);
             }
@@ -202,7 +202,7 @@ final class tq {
               }
               if (var5 != 0) {
                 var23.field_Hb = var5;
-                var23.field_Ub = lp.field_D;
+                var23.field_Ub = ConstantMonochromeTextureFilter.field_D;
               } else {
                 var23.unlink(param0 ^ -68);
               }
@@ -223,7 +223,7 @@ final class tq {
               var3 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
               var4 = (uh) (lh.field_b.get(3661, (long)var3));
               if (var4 == null) {
-                var4 = new uh(ol.field_A);
+                var4 = new uh(BrickPatternTextureFilter.field_A);
                 lh.field_b.put(var4, (long)var3, 45);
               }
               MidiNoteMask.a(var4, true, var1, true);
@@ -239,7 +239,7 @@ final class tq {
               }
               if (var4_int != 0) {
                 var32.field_Lb = var4_int;
-                var32.field_ic = lp.field_D;
+                var32.field_ic = ConstantMonochromeTextureFilter.field_D;
               } else {
                 var32.unlink(2);
               }
@@ -269,7 +269,7 @@ final class tq {
                 var6 = var13;
                 var13.field_Sb = false;
                 if (0 != var4_intLifetime1) {
-                  var15.field_ic = lp.field_D;
+                  var15.field_ic = ConstantMonochromeTextureFilter.field_D;
                   var15.field_Lb = var4_intLifetime1;
                 }
                 ce.a(true, var15);
@@ -283,7 +283,7 @@ final class tq {
                     var3_longLifetime2 = ((PacketBuffer) ((Object) var1)).readLong(-31016);
                     var26 = ((PacketBuffer) ((Object) var1)).readString(128);
                     var27 = ((PacketBuffer) ((Object) var1)).readString(128);
-                    var7 = eq.a(var3_longLifetime2, (byte) 89);
+                    var7 = ClampTextureFilter.findLobbyPlayerRowById(var3_longLifetime2, (byte) 89);
                     if (var7 == null) {
                       var7 = new bs(var26, var27, var3_longLifetime2);
                       ToggleButton.field_I.put(var7, var3_longLifetime2, param0 - 1);
@@ -303,7 +303,7 @@ final class tq {
                   if (var2 == 19) {
                     var3_longLifetime2 = ((PacketBuffer) ((Object) var1)).readLong(-31016);
                     var5Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-11);
-                    var14 = eq.a(var3_longLifetime2, (byte) 127);
+                    var14 = ClampTextureFilter.findLobbyPlayerRowById(var3_longLifetime2, (byte) 127);
                     var28 = var14;
                     if (var14 == null) {
                       return;
@@ -311,7 +311,7 @@ final class tq {
                     if (var5Lifetime1 == 0) {
                       var28.unlink(param0 ^ -68);
                     } else {
-                      var14.field_Ub = lp.field_D;
+                      var14.field_Ub = ConstantMonochromeTextureFilter.field_D;
                       var14.field_Hb = var5Lifetime1;
                     }
                     var28.unlinkSecondary(param0 ^ 58);
@@ -341,7 +341,7 @@ final class tq {
                     return;
                   }
                   HuffmanCodec.reportClientError((Throwable) null, "L1: " + or.a(param0 + 181), 0);
-                  rm.b((byte) -115);
+                  TileTextureFilter.b((byte) -115);
                   return;
                 }
                 var3_longLifetime2 = ((PacketBuffer) ((Object) var1)).readLong(-31016);
@@ -349,7 +349,7 @@ final class tq {
                 var25 = LevelTile.findLobbyPlayerById(var3_longLifetime2, -126);
                 if (var25 != null) {
                   if (var5Lifetime1Lifetime1 != 0) {
-                    var25.field_Ub = lp.field_D;
+                    var25.field_Ub = ConstantMonochromeTextureFilter.field_D;
                     var25.field_Hb = var5Lifetime1Lifetime1;
                   }
                   if (15 == var2) {
@@ -417,7 +417,7 @@ final class tq {
           }
           if (4 == var2) {
             var3Lifetime1 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) -11);
-            BezierTexturePrimitive.field_j = new uh(ol.field_A);
+            BezierTexturePrimitive.field_j = new uh(BrickPatternTextureFilter.field_A);
             BezierTexturePrimitive.field_j.setSecondaryKey(-1, (long)var3Lifetime1);
             MidiNoteMask.a(BezierTexturePrimitive.field_j, true, var1, false);
             Archive.field_h = 0L;
@@ -429,7 +429,7 @@ final class tq {
             MultiplayerRejectionOverlayState.field_d = null;
           } else {
             if (MultiplayerRejectionOverlayState.field_d == null) {
-              MultiplayerRejectionOverlayState.field_d = new uh(ol.field_A);
+              MultiplayerRejectionOverlayState.field_d = new uh(BrickPatternTextureFilter.field_A);
             }
           }
           if (var2 != 3) {
@@ -441,9 +441,9 @@ final class tq {
             qc.field_w[var3Lifetime2] = ((PacketBuffer) ((Object) var1)).readSignedByte(114);
           }
           ua.field_a = ((PacketBuffer) ((Object) var1)).readUnsignedByte(-11);
-          kg.field_y = ((PacketBuffer) ((Object) var1)).readUnsignedByte(param0 ^ 75);
-          for (var3Lifetime3 = 0; var3Lifetime3 < dj.field_a.length; var3Lifetime3++) {
-            dj.field_a[var3Lifetime3] = ((PacketBuffer) ((Object) var1)).readSignedByte(90);
+          FractalNoiseTextureFilter.field_y = ((PacketBuffer) ((Object) var1)).readUnsignedByte(param0 ^ 75);
+          for (var3Lifetime3 = 0; var3Lifetime3 < SharedPanelAndClientSettingsResources.field_a.length; var3Lifetime3++) {
+            SharedPanelAndClientSettingsResources.field_a[var3Lifetime3] = ((PacketBuffer) ((Object) var1)).readSignedByte(90);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -454,7 +454,7 @@ final class tq {
     }
 
     final static void b(byte param0) {
-        eb.field_c = uo.a(107);
+        eb.field_c = QuickChatCategoryArchive.a(107);
         AccountServiceResult.field_e = new ModalDialogHost();
         if (param0 != 44) {
           String var2 = (String) null;
@@ -571,7 +571,7 @@ final class tq {
         this.field_b = param0;
     }
 
-    final static void a(boolean param0, java.applet.Applet param1) {
+    final static void checkAppletUsernameParameter(boolean param0, java.applet.Applet param1) {
         String var2 = null;
         RuntimeException var2_ref = null;
         CharSequence var3 = null;

@@ -62,11 +62,11 @@ final class dm extends UiPanel {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        s var4 = null;
+        LeaderboardRequest var4 = null;
         long var4_long = 0L;
         int var5 = 0;
         int var6 = 0;
-        vi var6_ref_vi = null;
+        CampaignScoreSubmission var6_ref_vi = null;
         int var7 = 0;
         String[][] var8 = null;
         String[][] var9 = null;
@@ -98,16 +98,16 @@ final class dm extends UiPanel {
           var2 = var27.readUnsignedByte(-11);
           if (var2 == 0) {
             var3 = var27.readUnsignedShort((byte) -11);
-            var4 = (s) (wg.field_i.beginBackward((byte) 100));
+            var4 = (LeaderboardRequest) (ModelAnimationPlayer.field_i.beginBackward((byte) 100));
             while (var4 != null) {
               if (var4.field_p != var3) {
-                var4 = (s) (wg.field_i.nextBackward(param0 + 110));
+                var4 = (LeaderboardRequest) (ModelAnimationPlayer.field_i.nextBackward(param0 + 110));
                 continue;
               }
               break;
             }
             if (var4 == null) {
-              rm.b((byte) 122);
+              TileTextureFilter.b((byte) 122);
               return;
             }
             var5 = var27.readUnsignedByte(-11);
@@ -197,16 +197,16 @@ final class dm extends UiPanel {
           if (var2 == 1) {
             var3Lifetime1 = var27.readUnsignedShort((byte) -11);
             var4_long = var27.readLong(-31016);
-            var6_ref_vi = (vi) (mc.field_i.beginBackward((byte) 100));
+            var6_ref_vi = (CampaignScoreSubmission) (mc.field_i.beginBackward((byte) 100));
             while (var6_ref_vi != null) {
               if (var3Lifetime1 != var6_ref_vi.field_u) {
-                var6_ref_vi = (vi) (mc.field_i.nextBackward(param0 + 62));
+                var6_ref_vi = (CampaignScoreSubmission) (mc.field_i.nextBackward(param0 + 62));
                 continue;
               }
               break;
             }
             if (var6_ref_vi == null) {
-              rm.b((byte) 107);
+              TileTextureFilter.b((byte) 107);
               return;
             }
             var6_ref_vi.field_r = var4_long;
@@ -214,7 +214,7 @@ final class dm extends UiPanel {
             return;
           }
           HuffmanCodec.reportClientError((Throwable) null, "HS1: " + or.a(param0 + 121), 0);
-          rm.b((byte) 5);
+          TileTextureFilter.b((byte) 5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -239,27 +239,27 @@ final class dm extends UiPanel {
         try {
           if (param2 <= WidgetContainer.field_D &&
             param5 >= ua.field_e) {
-            if (param1 < ap.field_e) {
+            if (param1 < CanvasInputAndMusicPatchSupport.field_e) {
               var6_int = 0;
-              param1 = ap.field_e;
+              param1 = CanvasInputAndMusicPatchSupport.field_e;
             } else {
-              if (ib.field_a >= param1) {
+              if (BitAndTextureDimensions.field_a >= param1) {
                 var6_int = 1;
               } else {
-                param1 = ib.field_a;
+                param1 = BitAndTextureDimensions.field_a;
                 var6_int = 0;
               }
             }
-            if (ap.field_e <= param3) {
-              if (param3 > ib.field_a) {
-                param3 = ib.field_a;
+            if (CanvasInputAndMusicPatchSupport.field_e <= param3) {
+              if (param3 > BitAndTextureDimensions.field_a) {
+                param3 = BitAndTextureDimensions.field_a;
                 var7 = 0;
               } else {
                 var7 = 1;
               }
             } else {
               var7 = 0;
-              param3 = ap.field_e;
+              param3 = CanvasInputAndMusicPatchSupport.field_e;
             }
             if (ua.field_e <= param2) {
               incrementValue$0 = param2;

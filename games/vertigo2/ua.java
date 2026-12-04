@@ -21,7 +21,7 @@ final class ua {
         field_g = null;
     }
 
-    final static void a(int param0, Sprite[] param1, int param2, int param3, int param4, int param5, int param6, Sprite[] param7, int param8, BitmapFont param9, int param10, int param11, int param12, int param13, int param14, int param15, Sprite[] param16, int param17, int param18, byte param19, BitmapFont param20) {
+    final static void configureMenuThemeFromSprites(int param0, Sprite[] param1, int param2, int param3, int param4, int param5, int param6, Sprite[] param7, int param8, BitmapFont param9, int param10, int param11, int param12, int param13, int param14, int param15, Sprite[] param16, int param17, int param18, byte param19, BitmapFont param20) {
         RuntimeException stackIn_4_0 = null;
         StringBuilder stackIn_4_1 = null;
         String stackIn_5_2 = null;
@@ -37,7 +37,7 @@ final class ua {
         int var21_int = 0;
         RuntimeException var21 = null;
         try {
-          mq.a(param17, new mp(param1), param10, param9, param8, param18, param13, param14, param2, new mp(param7), (byte) 88, param4, param6, param3, param11, param20, param12, param0, param15, new mp(param16), param5);
+          StatefulWidgetRenderer.a(param17, new mp(param1), param10, param9, param8, param18, param13, param14, param2, new mp(param7), (byte) 88, param4, param6, param3, param11, param20, param12, param0, param15, new mp(param16), param5);
           var21_int = 93 % ((33 - param19) / 55);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

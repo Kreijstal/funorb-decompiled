@@ -71,7 +71,7 @@ final class uq {
               scanLoop1: while (true) {
                 if (var12 >= var19.length) {
                   if (var11 == 0 &&
-                    ol.field_A != param4) {
+                    BrickPatternTextureFilter.field_A != param4) {
                     break scanLoop1;
                   }
                   var8_int = 0;
@@ -101,7 +101,7 @@ final class uq {
                     if (var13_intLifetime1 >= param4) {
                       break scanLoop1;
                     }
-                    if ((e.field_c[var13_intLifetime1] & 255) != var14) {
+                    if ((WidgetAppearance.field_c[var13_intLifetime1] & 255) != var14) {
                       break scanLoop1;
                     }
                   }
@@ -141,7 +141,7 @@ final class uq {
               if ((decompiledFrameRemainder0) &&
                 (decompiledFrameCompleted0)) {
                 for (var10Lifetime2 = 0; var16.length - 1 > var10Lifetime2; var10Lifetime2++) {
-                  if (0 == (dj.field_a[(var10Lifetime2 + param3) / 8] & 1 << (var10Lifetime2 + param3 & 7))) {
+                  if (0 == (SharedPanelAndClientSettingsResources.field_a[(var10Lifetime2 + param3) / 8] & 1 << (var10Lifetime2 + param3 & 7))) {
                     continue;
                   }
                   var9 = 0;
@@ -164,7 +164,7 @@ final class uq {
                 }
                 for (var11 = 0; var11 < -1 + var18.length; var11++) {
                   if (param4 != -1) {
-                    e.field_c[param4] = (byte)var11;
+                    WidgetAppearance.field_c[param4] = (byte)var11;
                   } else {
                     param6 = var11;
                   }
@@ -176,7 +176,7 @@ final class uq {
                 break;
               }
               if (-1 != param4) {
-                e.field_c[param4] = (byte)var11;
+                WidgetAppearance.field_c[param4] = (byte)var11;
               } else {
                 param6 = var11;
               }

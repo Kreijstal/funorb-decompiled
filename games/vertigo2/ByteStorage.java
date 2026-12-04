@@ -13,7 +13,7 @@ abstract class ByteStorage {
         if (param0 != 127) {
           field_a = (String) null;
         }
-        return rm.a((byte) -125, ie.field_Nb, sm.field_Kb);
+        return TileTextureFilter.a((byte) -125, ie.field_Nb, sm.field_Kb);
     }
 
     abstract byte[] getBytes(int param0);
@@ -24,7 +24,7 @@ abstract class ByteStorage {
         }
         fm.field_d = param1;
         GameKeyHandler.field_d = param0;
-        ln.field_d.b(param0, -24066);
+        LobbyAndRasterUtilities.field_d.b(param0, -24066);
     }
 
     abstract void setBytes(byte[] param0, boolean param1);
@@ -84,7 +84,7 @@ abstract class ByteStorage {
             field_a = (String) null;
           }
           var6 = new tn(param2, param5, param4, param3, param1);
-          in.a(var6, 640);
+          ChatHistoryAndClientUi.appendBoundedChatHistory(var6, 640);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "dh.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
@@ -132,17 +132,17 @@ abstract class ByteStorage {
             if (nn.field_w == ProxyAuthenticationRequiredException.field_d) {
               if (param5) {
                 var11 = (String) null;
-                qn.field_y = dp.a(param2, (String) null, (byte) -7, false, tn.field_p);
+                qn.field_y = StripePatternTextureFilter.createLoginCredentials(param2, (String) null, (byte) -7, false, tn.field_p);
               } else {
-                qn.field_y = kq.a(false, param2, param0 ^ -24430, param3);
+                qn.field_y = kq.createLoginCredentialsFromText(false, param2, param0 ^ -24430, param3);
               }
               uh.field_Wb.position = 0;
               uh.field_Wb.writeByte(14, -47);
               uh.field_Wb.writeByte(qn.field_y.getLoginRequestType((byte) -83).field_b, param0 ^ 24323);
-              lf.d(72, -1);
-              ProxyAuthenticationRequiredException.field_d = vi.field_D;
+              HorizontalGradientTextureFilter.d(72, -1);
+              ProxyAuthenticationRequiredException.field_d = CampaignScoreSubmission.field_D;
             }
-            if (ProxyAuthenticationRequiredException.field_d == vi.field_D &&
+            if (ProxyAuthenticationRequiredException.field_d == CampaignScoreSubmission.field_D &&
               AccountNameLoginRequest.a(1, (byte) -104)) {
               var6_int = SoundCache.field_f.readUnsignedByte(-11);
               SoundCache.field_f.position = 0;
@@ -156,7 +156,7 @@ abstract class ByteStorage {
             }
             if (BezierTexturePrimitive.field_l == ProxyAuthenticationRequiredException.field_d &&
               AccountNameLoginRequest.a(8, (byte) -104)) {
-              dc.field_F = SoundCache.field_f.readLong(-31016);
+              CellularNoiseTextureFilter.field_F = SoundCache.field_f.readLong(-31016);
               SoundCache.field_f.position = 0;
               wl.a(param5, param1, (byte) 101, param4, qn.field_y);
               ProxyAuthenticationRequiredException.field_d = ir.field_c;
@@ -176,7 +176,7 @@ abstract class ByteStorage {
                   decompiledFrameRemainder0 = false;
                 }
                 else {
-                  rm.b((byte) -11);
+                  TileTextureFilter.b((byte) -11);
                   LobbyAndLoginResources.field_d = false;
                   stackIn_31_0 = var6_intLifetime1;
                   return stackIn_31_0;
@@ -190,10 +190,10 @@ abstract class ByteStorage {
             if (ProxyAuthenticationRequiredException.field_d == Vertigo2.field_E &&
               dl.b((byte) -126)) {
               tn.field_p = SoundCache.field_f.readLong(-31016);
-              nb.field_A = param2;
-              fn.field_z = SoundCache.field_f.readUnsignedByte(-11);
+              CrossPatternTextureFilter.field_A = param2;
+              HashNoiseTextureFilter.field_z = SoundCache.field_f.readUnsignedByte(-11);
               uh.field_oc = SoundCache.field_f.readUnsignedByte(param0 - 24440);
-              q.field_y = SoundCache.field_f.readUnsignedShort((byte) -11);
+              QuickChatPhraseDefinition.field_y = SoundCache.field_f.readUnsignedShort((byte) -11);
               var6 = SoundCache.field_f.readNullableString(param0 - 24553);
               var7 = SoundCache.field_f.readUnsignedByte(-11);
               if (0 != (var7 & 1)) {
@@ -212,7 +212,7 @@ abstract class ByteStorage {
                   hj.field_b = true;
                 }
               }
-              if (lm.field_G) {
+              if (IrregularBrickTextureFilter.field_G) {
                 SoundCache.field_f.readUnsignedByte(param0 - 24440);
                 SoundCache.field_f.readUnsignedByte(-11);
                 SoundCache.field_f.readInt(true);
@@ -226,7 +226,7 @@ abstract class ByteStorage {
               var12 = (CharSequence) ((Object) ValidationStatusWidget.field_V);
               Vertigo2.field_F = rc.a(var12, 320);
               rc.field_b = SoundCache.field_f.readUnsignedByte(-11);
-              ProxyAuthenticationRequiredException.field_d = bm.field_I;
+              ProxyAuthenticationRequiredException.field_d = LinearRemapTextureFilter.field_I;
               if (qn.field_y.getLoginRequestType((byte) -83) == lb.field_e) {
                 IntrusiveNode.field_j.rememberLoginMethod(LoginPanel.getActiveApplet((byte) -93), (byte) -121);
               } else {
@@ -238,7 +238,7 @@ abstract class ByteStorage {
               if (var6 != null) {
                 be.writeAppletSettingsCookie(var6, -1, LoginPanel.getActiveApplet((byte) -67));
               }
-              if (q.field_y <= 0 &&
+              if (QuickChatPhraseDefinition.field_y <= 0 &&
                 !BirthDateValidator.field_m) {
                 try {
                   JavaScriptBridge.callWithoutArguments(LoginPanel.getActiveApplet((byte) 127), false, "unzap");
@@ -248,20 +248,20 @@ abstract class ByteStorage {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments((byte) -63, "zap", LoginPanel.getActiveApplet((byte) -117), new Object[]{eq.decodeBase37DisplayName(0, tn.field_p)});
+                  JavaScriptBridge.callWithArguments((byte) -63, "zap", LoginPanel.getActiveApplet((byte) -117), new Object[]{ClampTextureFilter.decodeBase37DisplayName(0, tn.field_p)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
-              if (0 < q.field_y) {
+              if (0 < QuickChatPhraseDefinition.field_y) {
                 EllipseTexturePrimitive.field_i = true;
               }
-              uh.field_Wb.setCipherSeed(he.field_u, 124);
+              uh.field_Wb.setCipherSeed(ProceduralTextureGraph.field_u, 124);
               for (var8Lifetime1 = 0; var8Lifetime1 < 4; var8Lifetime1++) {
-                he.field_u[var8Lifetime1] = he.field_u[var8Lifetime1] + 50;
+                ProceduralTextureGraph.field_u[var8Lifetime1] = ProceduralTextureGraph.field_u[var8Lifetime1] + 50;
               }
-              SoundCache.field_f.setCipherSeed(he.field_u, 61);
+              SoundCache.field_f.setCipherSeed(ProceduralTextureGraph.field_u, 61);
               stackIn_81_0 = lc.field_f;
               return stackIn_81_0;
             }
@@ -271,7 +271,7 @@ abstract class ByteStorage {
             }
             if (ProxyAuthenticationRequiredException.field_d == hj.field_f &&
               dl.b((byte) 103)) {
-              rm.b((byte) 119);
+              TileTextureFilter.b((byte) 119);
               if (7 == lc.field_f &&
                 !LobbyAndLoginResources.field_d) {
                 LobbyAndLoginResources.field_d = true;
@@ -289,9 +289,9 @@ abstract class ByteStorage {
             if (lo.field_k == null) {
               if (LobbyAndLoginResources.field_d) {
                 if (30000L < DraggableWidgetContainer.getElapsedConnectionMillis(false)) {
-                  nk.field_Kb = tf.field_m;
+                  nk.field_Kb = ChatPacketAndOverlaySupport.field_m;
                 } else {
-                  nk.field_Kb = ba.field_c;
+                  nk.field_Kb = BirthDateValidationStatus.field_c;
                 }
                 LobbyAndLoginResources.field_d = false;
                 stackIn_104_0 = 3;

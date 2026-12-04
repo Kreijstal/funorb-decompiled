@@ -15,7 +15,7 @@ final class en {
         LabeledWidgetContainer.field_N = new IntrusiveDeque();
     }
 
-    final static String a(boolean param0, String param1, Archive param2, int param3, String param4) {
+    final static String formatIndexedArchiveGroupProgress(boolean param0, String param1, Archive param2, int param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_3_0 = null;
         String stackIn_6_0 = null;
@@ -65,7 +65,7 @@ final class en {
         }
     }
 
-    final static byte[] a(byte param0, String param1) {
+    final static byte[] readNamedGameTextResource(byte param0, String param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -124,7 +124,7 @@ final class en {
             stackIn_3_0 = or.field_a;
             return stackIn_3_0;
           }
-          if (ba.field_d != 2) {
+          if (BirthDateValidationStatus.field_d != 2) {
             stackIn_7_0 = DiskCacheWorker.field_n;
             return stackIn_7_0;
           }

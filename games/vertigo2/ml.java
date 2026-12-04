@@ -24,7 +24,7 @@ class ml extends DefaultTextWidgetRenderer {
     public final void paintWidget(boolean param0, int param1, boolean param2, UiWidget param3, int param4) {
         try {
           if (param0) {
-            h.a(param1 + param3.x, 1, param3.y + param4, param3.width, param3.height);
+            ExternalTextureFilter.a(param1 + param3.x, 1, param3.y + param4, param3.width, param3.height);
           }
           super.paintWidget(param0, param1, param2, param3, param4);
         } catch (RuntimeException runtimeException) {
@@ -35,8 +35,8 @@ class ml extends DefaultTextWidgetRenderer {
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
         int var6;
         var6 = 44 / ((param5 + 43) / 56);
-        if (param1 >= ap.field_e &&
-          ib.field_a >= param4 &&
+        if (param1 >= CanvasInputAndMusicPatchSupport.field_e &&
+          BitAndTextureDimensions.field_a >= param4 &&
           param3 >= ua.field_e &&
           WidgetContainer.field_D >= param2) {
           LevelRenderable.fillUnclippedRasterRectangle(param0, 61, param4, param3, param1, param2);

@@ -53,7 +53,7 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
           var9 = 0;
           if (!MusicPatchNode.field_r &&
             FullscreenNoticeType.field_b > var5) {
-            var10_int = ArchiveProvider.a(0, var8_ref_tn.field_s);
+            var10_int = ArchiveProvider.getChatChannelVisibility(0, var8_ref_tn.field_s);
             if (var8_ref_tn.a((byte) 44) >= var10_int && (var8_ref_tn.field_n ||
               !UiWidget.b(var8_ref_tn.field_a, 113))) {
               var9 = 1;
@@ -64,11 +64,11 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
           } else {
             var5++;
             if (var8_ref_tn.field_e == null ||
-              dc.field_B) {
+              CellularNoiseTextureFilter.field_B) {
               if (var8_ref_tn.field_e == null) {
-                wg.field_g = wg.field_g + 1;
+                ModelAnimationPlayer.field_g = ModelAnimationPlayer.field_g + 1;
               }
-              var10 = nb.a(var8_ref_tn, 106);
+              var10 = CrossPatternTextureFilter.a(var8_ref_tn, 106);
               var11 = var10 + BitmapFont.escapeMarkup(var8_ref_tn.field_d);
               var12 = mm.a(var8_ref_tn, 0);
               var8_ref_tn.field_e = new UiPanel(0L, np.field_Ib, var11);
@@ -98,13 +98,13 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
         }
         LabeledWidgetContainer.field_R.field_Nb.field_db = LabeledWidgetContainer.field_R.field_Nb.field_db - var8Lifetime1;
         LabeledWidgetContainer.field_R.field_Nb.field_N = LabeledWidgetContainer.field_R.field_Nb.field_N + var8Lifetime1;
-        if (dc.field_B) {
+        if (CellularNoiseTextureFilter.field_B) {
           LabeledWidgetContainer.field_R.field_Nb.field_db = var7Lifetime1;
         }
-        if (dc.field_B) {
-          dc.field_B = false;
+        if (CellularNoiseTextureFilter.field_B) {
+          CellularNoiseTextureFilter.field_B = false;
           LabeledWidgetContainer.field_R.field_Nb.field_L = 0;
-          nb.field_z = true;
+          CrossPatternTextureFilter.field_z = true;
           LabeledWidgetContainer.field_R.field_Nb.field_N = LabeledWidgetContainer.field_R.field_Lb.field_db - LabeledWidgetContainer.field_R.field_Nb.field_db;
         }
         LabeledWidgetContainer.field_R.field_Nb.field_kb = var7Lifetime1 - LabeledWidgetContainer.field_R.field_Nb.field_db;
@@ -112,16 +112,16 @@ final class RectangleTexturePrimitive extends TextureDrawingPrimitive {
           stackIn_40_0 = null;
           stackIn_40_1 = gk.field_c;
           if (stackIn_40_0 != stackIn_40_1) {
-            nb.field_z = true;
+            CrossPatternTextureFilter.field_z = true;
           }
         }
         var9Lifetime1 = -LabeledWidgetContainer.field_R.field_Nb.field_db + (-LabeledWidgetContainer.field_R.field_Nb.field_kb + LabeledWidgetContainer.field_R.field_Lb.field_db);
-        if (nb.field_z) {
+        if (CrossPatternTextureFilter.field_z) {
           LabeledWidgetContainer.field_R.field_Nb.field_L = -LabeledWidgetContainer.field_R.field_Nb.field_N + var9Lifetime1;
         }
         LabeledWidgetContainer.field_R.a(param3, true, -1, param2 * 2 * param3);
         stackIn_48_0 = (LabeledWidgetContainer.field_R.field_Nb.field_L + LabeledWidgetContainer.field_R.field_Nb.field_N == var9Lifetime1);
-        nb.field_z = stackIn_48_0;
+        CrossPatternTextureFilter.field_z = stackIn_48_0;
         return (tn) (var4);
     }
 

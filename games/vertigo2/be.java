@@ -31,7 +31,7 @@ final class be extends IntrusiveNode {
           var15_int = param12.field_t + param12.field_M;
           var16 = param12.field_t;
           var17 = 107 / ((-4 - param0) / 47);
-          AccountNameLoginRequest.a(param11, var16, var15_int, param3, param1, param9, param12, param4, param13, param5, param8, param14, param6, param10, param12, var16, 20412, param7, var15_int, param2);
+          AccountNameLoginRequest.configureInterfaceThemeFromFrameSprites(param11, var16, var15_int, param3, param1, param9, param12, param4, param13, param5, param8, param14, param6, param10, param12, var16, 20412, param7, var15_int, param2);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -69,7 +69,7 @@ final class be extends IntrusiveNode {
         if (param1 != 83) {
           return -74;
         }
-        return mj.a(-109, in.field_b, param0);
+        return mj.a(-109, ChatHistoryAndClientUi.field_b, param0);
     }
 
     public static void a(int param0) {
@@ -116,7 +116,7 @@ final class be extends IntrusiveNode {
               JavaScriptBridge.evaluate(param2, "document.cookie=\"" + var5Lifetime6 + "\"", (byte) 124);
             } catch (Throwable throwable) {
             }
-            op.a(~param1, param2);
+            op.updateBrowserNavigationLinks(~param1, param2);
           } catch (RuntimeException runtimeException) {
             throw wn.wrapClientException((Throwable) ((Object) runtimeException), "be.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
           }

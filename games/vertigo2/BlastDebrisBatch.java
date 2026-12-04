@@ -94,9 +94,9 @@ final class BlastDebrisBatch {
           } else {
             stackIn_4_0 = mp.field_b;
           }
-          hq.b(stackIn_4_0, -127);
+          SpriteSheetLoader.b(stackIn_4_0, -127);
           IterableNodeHashTable.field_e.a(0, 14017, AccountNameAvailabilityValidator.field_o.field_Fb, 0, -2 + (-40 + AccountNameAvailabilityValidator.field_o.field_db));
-          nb.field_D.a(param0 ^ 108, DebouncedFieldValidator.field_g.field_Fb, Archive.field_f, 0, 0);
+          CrossPatternTextureFilter.field_D.a(param0 ^ 108, DebouncedFieldValidator.field_g.field_Fb, Archive.field_f, 0, 0);
           stackIn_6_0 = uc.field_a;
           stackIn_6_1 = param0 + 83;
           if (MidiPcmStream.field_S) {
@@ -105,12 +105,12 @@ final class BlastDebrisBatch {
             stackIn_7_2 = 0;
           }
           ((UiPanel) (Object) stackIn_6_0).a(stackIn_6_1, -stackIn_7_2 + DebouncedFieldValidator.field_g.field_Fb, 18, 2 + Archive.field_f, 0);
-          eq.field_z.a(param0 + 95, GrowableIntArray.field_k + 42, 18, 2 + Archive.field_f, -40 + (-GrowableIntArray.field_k + (DebouncedFieldValidator.field_g.field_Fb - 2)));
+          ClampTextureFilter.field_z.a(param0 + 95, GrowableIntArray.field_k + 42, 18, 2 + Archive.field_f, -40 + (-GrowableIntArray.field_k + (DebouncedFieldValidator.field_g.field_Fb - 2)));
           vd.field_d.a(2 + Archive.field_f + 20, 2, GrowableIntArray.field_k, -22 + (DebouncedFieldValidator.field_g.field_db - Archive.field_f), 0, DebouncedFieldValidator.field_g.field_Fb, 3124);
           DisplayNameSelectionPanel.field_G.a(76, AccountNameAvailabilityValidator.field_o.field_Fb, 40, -40 + AccountNameAvailabilityValidator.field_o.field_db, param0);
-          ud.field_x.a(76, lb.field_c.field_Fb, 30, 0, 0);
+          QuickChatCategoryDefinition.field_x.a(76, lb.field_c.field_Fb, 30, 0, 0);
           PixelCacheSlot.field_s.a(108, lb.field_c.field_Fb, -2 + (lb.field_c.field_db - 70), 30, 0);
-          var2_int = 3 + ol.field_A;
+          var2_int = 3 + BrickPatternTextureFilter.field_A;
           if (rc.field_a.length < 2) {
             var2_int--;
           }
@@ -127,7 +127,7 @@ final class BlastDebrisBatch {
           }
           pc.field_b.a(84, -5 + (-5 + PixelCacheSlot.field_s.field_Fb), var4, 5, 5);
           var5 = 7 + var4;
-          for (var6 = 0; 4 + ol.field_A > var6; var6++) {
+          for (var6 = 0; 4 + BrickPatternTextureFilter.field_A > var6; var6++) {
             if ((1 != var6 ||
               !(rc.field_a.length < 2)) && (var6 != 3 ||
               !(ResizableModalDialog.field_O <= 1))) {
@@ -208,7 +208,7 @@ final class BlastDebrisBatch {
             }
           }
           PasswordValidator.field_m.a(param0 ^ 81, 360, -20 + (-124 + SoftwareRasterizer.field_j), 10, SoftwareRasterizer.field_e - 360 >> 1);
-          he.field_x.a(77, PasswordValidator.field_m.field_Fb, 24, 0, 0);
+          ProceduralTextureGraph.field_x.a(77, PasswordValidator.field_m.field_Fb, 24, 0, 0);
           ValidationStatusIcon.field_P.a(116, PasswordValidator.field_m.field_Fb, -24 + PasswordValidator.field_m.field_db, 24, 0);
           ValidationStatusIcon.field_P.field_Bb = vl.a(ValidationStatusIcon.field_P.field_db, 3, 0, 1, 11579568, 8421504);
           BufferedRandomAccessFile.field_j.a(99, ValidationStatusIcon.field_P.field_Fb - 10, -2 + (ValidationStatusIcon.field_P.field_db - 34), 5, 5);

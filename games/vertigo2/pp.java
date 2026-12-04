@@ -30,7 +30,7 @@ final class pp extends IntrusiveNode {
 
     final static UiPanel f(int param0) {
         int var1 = 87 % ((param0 + 53) / 59);
-        return h.field_D.field_Mb;
+        return ExternalTextureFilter.field_D.field_Mb;
     }
 
     final boolean a(boolean[] param0, int[] param1, int param2) {
@@ -255,14 +255,14 @@ final class pp extends IntrusiveNode {
     final static void a(int param0, boolean param1, int param2) {
         int var3 = 0;
         int var4 = 0;
-        if (up.field_z != null) {
-          var3 = up.field_z.b(13721, param1);
+        if (WeaveTextureFilter.field_z != null) {
+          var3 = WeaveTextureFilter.field_z.b(13721, param1);
           if (var3 != -2) {
             if (-1 != var3) {
-              var4 = up.field_z.k(22719) ? 1 : 0;
-              DraggableWidgetContainer.a(param2, var3, 0, var4 != 0, up.field_z.l(4), up.field_z.field_Kb);
+              var4 = WeaveTextureFilter.field_z.k(22719) ? 1 : 0;
+              DraggableWidgetContainer.a(param2, var3, 0, var4 != 0, WeaveTextureFilter.field_z.l(4), WeaveTextureFilter.field_z.field_Kb);
             }
-            up.field_z = null;
+            WeaveTextureFilter.field_z = null;
             BirthDateChatEnableForm.i(30);
           }
         }

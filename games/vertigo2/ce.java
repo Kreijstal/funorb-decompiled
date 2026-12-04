@@ -53,13 +53,13 @@ final class ce {
         long dupTemp$2 = 0L;
         int var2;
         if (null == PlayerAvatarRenderer.field_q) {
-          PlayerAvatarRenderer.field_q = ArchiveSourceManager.field_g.requestSocket(-121, DisplayMode.field_d, nb.field_y);
+          PlayerAvatarRenderer.field_q = ArchiveSourceManager.field_g.requestSocket(-121, DisplayMode.field_d, CrossPatternTextureFilter.field_y);
         }
         if (PlayerAvatarRenderer.field_q.status == 0) {
           return false;
         }
         dupTemp$2 = gk.correctedCurrentTimeMillis(99);
-        bm.field_H = dupTemp$2;
+        LinearRemapTextureFilter.field_H = dupTemp$2;
         LobbyAndLoginResources.field_b = dupTemp$2;
         var2 = 67 % ((param0 - 60) / 39);
         if (1 != PlayerAvatarRenderer.field_q.status) {
@@ -83,7 +83,7 @@ final class ce {
         RuntimeException decompiledCaughtException = null;
         var5 = Vertigo2.field_L ? 1 : 0;
         try {
-          var3 = dp.a(param2, false, param1);
+          var3 = StripePatternTextureFilter.a(param2, false, param1);
           if (var3 != null) {
             stackIn_3_0 = var3;
             return stackIn_3_0;
@@ -98,13 +98,13 @@ final class ce {
               stackIn_13_0 = null;
               return (String) (stackIn_13_0);
             }
-            if (wb.a(param2.charAt(var4), (byte) 123)) {
+            if (DiagonalWaveTextureFilter.a(param2.charAt(var4), (byte) 123)) {
               var4++;
               continue;
             }
             break;
           }
-          stackIn_8_0 = ud.field_w;
+          stackIn_8_0 = QuickChatCategoryDefinition.field_w;
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -145,7 +145,7 @@ final class ce {
           if (var2 == null) {
             CachedMaterialTextureSource.field_p.addFirst(param1, false);
           } else {
-            jn.a(param1, var2, 18724);
+            QuickChatPhraseArchive.insertNodeBefore(param1, var2, 18724);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

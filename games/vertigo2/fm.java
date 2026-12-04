@@ -65,18 +65,18 @@ final class fm {
         int var20 = 0;
         var20 = Vertigo2.field_L ? 1 : 0;
         try {
-          gg.field_n[0] = 16764000;
-          gg.field_n[1] = 6356832;
-          gg.field_n[3] = 16736511;
-          gg.field_n[2] = 9474303;
+          SamplePlaybackEntry.field_n[0] = 16764000;
+          SamplePlaybackEntry.field_n[1] = 6356832;
+          SamplePlaybackEntry.field_n[3] = 16736511;
+          SamplePlaybackEntry.field_n[2] = 9474303;
           IndexedSpriteState.field_i = param7;
-          gg.field_n[4] = 16711935;
+          SamplePlaybackEntry.field_n[4] = 16711935;
           np.field_Ib = param9;
           GameKeyHandler.field_f = param5;
           PasswordValidator.field_q[3] = 16736511;
           PasswordValidator.field_q[1] = 6356832;
           PasswordValidator.field_q[0] = 16764000;
-          gg.field_n[4] = 16711935;
+          SamplePlaybackEntry.field_n[4] = 16711935;
           MatchSession.field_p = 8421504;
           PasswordValidator.field_q[2] = 16736352;
           var12 = new Sprite(4, 4);
@@ -99,17 +99,17 @@ final class fm {
           var17.field_M = new IntrusiveDeque();
           LabeledWidgetContainer.field_R = new od(0L, var17, param1, param3);
           MultiplayerStatusMessages.field_f.b(LabeledWidgetContainer.field_R, 119);
-          bp.field_C = new UiPanel(0L, param11);
-          MultiplayerStatusMessages.field_f.b(bp.field_C, 125);
-          dj.field_d = new UiPanel(0L, param8);
-          dj.field_d.field_z = GameKeyHandler.field_f;
-          bp.field_C.b(dj.field_d, 120);
-          bp.field_C.i(-2147483648);
+          DisplacementTextureFilter.field_C = new UiPanel(0L, param11);
+          MultiplayerStatusMessages.field_f.b(DisplacementTextureFilter.field_C, 125);
+          SharedPanelAndClientSettingsResources.field_d = new UiPanel(0L, param8);
+          SharedPanelAndClientSettingsResources.field_d.field_z = GameKeyHandler.field_f;
+          DisplacementTextureFilter.field_C.b(SharedPanelAndClientSettingsResources.field_d, 120);
+          DisplacementTextureFilter.field_C.i(-2147483648);
           TextureMaterialProperties.field_b = new UiPanel(0L, (UiPanel) null);
           TextureMaterialProperties.field_b.field_Bb = var16;
-          bp.field_C.b(TextureMaterialProperties.field_b, 121);
+          DisplacementTextureFilter.field_C.b(TextureMaterialProperties.field_b, 121);
           hl.field_q = new UiPanel[5];
-          w.field_C = new UiPanel[5];
+          VerticalGradientTextureFilter.field_C = new UiPanel[5];
           gh.field_d = new UiPanel[5];
           LabeledWidgetContainer.field_M = new UiPanel[5];
           var18 = 0;
@@ -137,12 +137,12 @@ final class fm {
               if (decompiledFrameRemainder0) {
                 hl.field_q[var18] = new UiPanel(0L, param2);
                 gh.field_d[var18] = new UiPanel(0L, np.field_Ib, var19);
-                w.field_C[var18] = new UiPanel(0L, (UiPanel) null);
-                w.field_C[var18].field_ab = 1;
+                VerticalGradientTextureFilter.field_C[var18] = new UiPanel(0L, (UiPanel) null);
+                VerticalGradientTextureFilter.field_C[var18].field_ab = 1;
                 LabeledWidgetContainer.field_M[var18] = new UiPanel(0L, np.field_Ib);
                 LabeledWidgetContainer.field_M[var18].field_ab = 1;
                 hl.field_q[var18].b(gh.field_d[var18], 125);
-                hl.field_q[var18].b(w.field_C[var18], param4 ^ 12837);
+                hl.field_q[var18].b(VerticalGradientTextureFilter.field_C[var18], param4 ^ 12837);
                 hl.field_q[var18].b(LabeledWidgetContainer.field_M[var18], 120);
                 hl.field_q[var18].i(-2147483648);
                 td.field_c.b(hl.field_q[var18], param4 ^ 12834);
@@ -154,9 +154,9 @@ final class fm {
             break;
           }
           if (decompiledNaturalLoopExit0) {
-            ea.field_c = new UiPanel(0L, param10);
-            ea.field_c.field_S = MultiplayerStatusMessages.field_c;
-            td.field_c.b(ea.field_c, param4 - 12774);
+            GameOverlayResources.field_c = new UiPanel(0L, param10);
+            GameOverlayResources.field_c.field_S = MultiplayerStatusMessages.field_c;
+            td.field_c.b(GameOverlayResources.field_c, param4 - 12774);
             stackIn_34_0 = AccountCreationResultPanel.isGameConnectionInActiveState(76) ? 1 : 0;
           }
           if (stackIn_34_0 != 0 &&

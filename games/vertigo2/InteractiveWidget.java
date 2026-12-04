@@ -264,8 +264,8 @@ class InteractiveWidget extends UiWidget {
           var1 = SoundCache.field_f;
           var2 = var1.readUnsignedByte(-11);
           if (var2 == 0) {
-            if (null == jn.field_g) {
-              jn.field_g = new SecondaryNodeHashTable(128);
+            if (null == QuickChatPhraseArchive.field_g) {
+              QuickChatPhraseArchive.field_g = new SecondaryNodeHashTable(128);
               vd.field_a = 0;
             }
             stackIn_14_0 = (1 != var1.readUnsignedByte(-11)) ? 0 : 1;
@@ -287,12 +287,12 @@ class InteractiveWidget extends UiWidget {
             if (null == var6) {
               var6 = or.a(56, var7_ref);
               if (var6 != null) {
-                jn.field_g.put(var6, (long)var8.hashCode(), 72);
+                QuickChatPhraseArchive.field_g.put(var6, (long)var8.hashCode(), 72);
               }
             }
             if (null == var6) {
               var6 = new SocialListPlayerRow();
-              jn.field_g.put(var6, (long)var8.hashCode(), 98);
+              QuickChatPhraseArchive.field_g.put(var6, (long)var8.hashCode(), 98);
               fieldTemp$1 = vd.field_a;
               vd.field_a = vd.field_a + 1;
               var6.field_Pb = fieldTemp$1;
@@ -305,31 +305,31 @@ class InteractiveWidget extends UiWidget {
           }
           if (var2 != 1) {
             if (2 == var2) {
-              if (1 == ba.field_d) {
-                ba.field_d = 2;
+              if (1 == BirthDateValidationStatus.field_d) {
+                BirthDateValidationStatus.field_d = 2;
               }
               return;
             }
             if (var2 == 3) {
-              if (ba.field_d == 2) {
-                ba.field_d = 1;
+              if (BirthDateValidationStatus.field_d == 2) {
+                BirthDateValidationStatus.field_d = 1;
               }
               return;
             }
             if (var2 != 4) {
               HuffmanCodec.reportClientError((Throwable) null, "F1: " + or.a(118), 0);
-              rm.b((byte) -57);
+              TileTextureFilter.b((byte) -57);
               return;
             }
-            ba.field_d = 1;
+            BirthDateValidationStatus.field_d = 1;
             var3 = var1.readString(128);
             ClientException.field_d = ((String) (var3)).intern();
             var4 = var1.readUnsignedByte(-11);
             ir.a(var4, (byte) -65);
             return;
           }
-          if (se.field_A == null) {
-            se.field_A = new SecondaryNodeHashTable(128);
+          if (SlopeMagnitudeTextureFilter.field_A == null) {
+            SlopeMagnitudeTextureFilter.field_A = new SecondaryNodeHashTable(128);
             LobbyRosterAndAchievementLabels.field_b = 0;
           }
           var3Lifetime1 = var1.readString(128);
@@ -342,12 +342,12 @@ class InteractiveWidget extends UiWidget {
           if (var6Lifetime1 == null) {
             var6Lifetime1 = vo.a(var5Lifetime1, 0);
             if (null != var6Lifetime1) {
-              se.field_A.put(var6Lifetime1, (long)rc.a((CharSequence) ((Object) var4_ref_StringLifetime1), 320).hashCode(), -107);
+              SlopeMagnitudeTextureFilter.field_A.put(var6Lifetime1, (long)rc.a((CharSequence) ((Object) var4_ref_StringLifetime1), 320).hashCode(), -107);
             }
           }
           if (var6Lifetime1 == null) {
             var6Lifetime1 = new SocialListPlayerRow();
-            se.field_A.put(var6Lifetime1, (long)rc.a((CharSequence) ((Object) var4_ref_StringLifetime1), 320).hashCode(), -111);
+            SlopeMagnitudeTextureFilter.field_A.put(var6Lifetime1, (long)rc.a((CharSequence) ((Object) var4_ref_StringLifetime1), 320).hashCode(), -111);
             fieldTemp$0 = LobbyRosterAndAchievementLabels.field_b;
             LobbyRosterAndAchievementLabels.field_b = LobbyRosterAndAchievementLabels.field_b + 1;
             var6Lifetime1.field_Pb = fieldTemp$0;
@@ -362,7 +362,7 @@ class InteractiveWidget extends UiWidget {
           var6Lifetime1.unlink(2);
           var7 = (SocialListPlayerRow) (PlayerListAndMusicLoadingResources.field_a.beginBackward((byte) 100));
           while (var7 != null) {
-            if (md.a(1308, var7, var6Lifetime1)) {
+            if (RandomLineTextureFilter.a(1308, var7, var6Lifetime1)) {
               var7 = (SocialListPlayerRow) (PlayerListAndMusicLoadingResources.field_a.nextBackward(50));
               if (var9 == 0) {
                 continue;
@@ -371,7 +371,7 @@ class InteractiveWidget extends UiWidget {
             break;
           }
           if (null != var7) {
-            jn.a(var6Lifetime1, var7, 18724);
+            QuickChatPhraseArchive.insertNodeBefore(var6Lifetime1, var7, 18724);
             if (var9 == 0) {
               return;
             }
@@ -504,9 +504,9 @@ class InteractiveWidget extends UiWidget {
         try {
           super.updatePointer((byte) 34, param1, param2, param3);
           if (this.field_A != 0 &&
-            ~q.field_v != ~this.field_A) {
+            ~QuickChatPhraseDefinition.field_v != ~this.field_A) {
             if (this.containsPointer(0, param2, param1, PacketBuffer.field_n, gb.field_d) &&
-              q.field_v == 0) {
+              QuickChatPhraseDefinition.field_v == 0) {
               this.activateFromInput(PacketBuffer.field_n - param1, this.field_A, (byte) 117, gb.field_d - param2);
             }
             this.pointerReleased(param3, (byte) 46, param1, param2, PacketBuffer.field_n, gb.field_d);

@@ -353,17 +353,17 @@ final class ie extends UiPanel {
 
     final static AccountFormValue q(int param0) {
         if (param0 == 20) {
-          return new AccountFormValue(eb.a(-1), ln.c(132199140));
+          return new AccountFormValue(eb.a(-1), LobbyAndRasterUtilities.c(132199140));
         }
         ie.clearStaticReferences(-87);
-        return new AccountFormValue(eb.a(-1), ln.c(132199140));
+        return new AccountFormValue(eb.a(-1), LobbyAndRasterUtilities.c(132199140));
     }
 
     final static void b(int param0, boolean param1) {
         if (param0 != 20983) {
           return;
         }
-        e.a(param1, (byte) -128);
+        WidgetAppearance.drawChatComposerPanel(param1, (byte) -128);
         if (null != NumericDateInputWidget.field_S) {
           WidgetWrapper.drawPointerTooltip(NumericDateInputWidget.field_S, false);
         }

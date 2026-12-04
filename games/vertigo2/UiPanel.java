@@ -142,7 +142,7 @@ class UiPanel extends fh {
         this.field_N = -var5;
     }
 
-    final void a(UiPanel param0, int param1) {
+    final void inheritDefinedStyleProperties(UiPanel param0, int param1) {
         boolean stackIn_101_1 = false;
         RuntimeException stackIn_107_0 = null;
         StringBuilder stackIn_107_1 = null;
@@ -494,10 +494,10 @@ class UiPanel extends fh {
     final static void b(int param0, int param1, int param2, int param3, int param4) {
         if (param2 != -1) {
           String var6 = (String) null;
-          UiPanel.b((String) null, 22);
+          UiPanel.rejectNumericEmailDomainSuffix((String) null, 22);
         }
-        if (param3 >= ap.field_e &&
-          ib.field_a >= param3) {
+        if (param3 >= CanvasInputAndMusicPatchSupport.field_e &&
+          BitAndTextureDimensions.field_a >= param3) {
           param0 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param0, ua.field_e);
           param1 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param1, ua.field_e);
           ce.a(param3, (byte) -76, param0, param4, param1);
@@ -560,19 +560,19 @@ class UiPanel extends fh {
     final int j(int param0) {
         if (param0 != -21391) {
           UiPanel var3 = (UiPanel) null;
-          this.a((UiPanel) null, 10);
+          this.inheritDefinedStyleProperties((UiPanel) null, 10);
         }
         return this.b(param0 + 21393, 2147483647);
     }
 
-    final static wp b(String param0, int param1) {
+    final static DomainValidationStatus rejectNumericEmailDomainSuffix(String param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
         Object stackIn_7_0 = null;
-        wp stackIn_10_0 = null;
+        DomainValidationStatus stackIn_10_0 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;
@@ -583,7 +583,7 @@ class UiPanel extends fh {
           var3 = param1;
           while (true) {
             if (var2_int <= var3) {
-              stackIn_10_0 = bp.field_A;
+              stackIn_10_0 = DisplacementTextureFilter.field_A;
               return stackIn_10_0;
             }
             var4 = param0.charAt(var3);
@@ -597,7 +597,7 @@ class UiPanel extends fh {
             break;
           }
           stackIn_7_0 = null;
-          return (wp) (stackIn_7_0);
+          return (DomainValidationStatus) (stackIn_7_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var2 = decompiledCaughtException;
@@ -699,12 +699,12 @@ class UiPanel extends fh {
             this.field_xb = 0;
           }
         }
-        if (q.field_v == 0) {
+        if (QuickChatPhraseDefinition.field_v == 0) {
           this.field_xb = 0;
         }
         stackIn_35_1 = (!gi.field_o) && (SoftwareRasterizer.field_d <= PacketBuffer.field_n) && (PacketBuffer.field_n < SoftwareRasterizer.field_i) && (gb.field_d >= SoftwareRasterizer.field_f) && (SoftwareRasterizer.field_c > gb.field_d);
         this.field_G = stackIn_35_1;
-        stackIn_40_1 = (this.field_G) && (q.field_v == this.field_xb) && (param4);
+        stackIn_40_1 = (this.field_G) && (QuickChatPhraseDefinition.field_v == this.field_xb) && (param4);
         this.field_pb = stackIn_40_1;
         if (this.field_M != null) {
           var13 = (UiPanel) (this.field_M.beginForward((byte) -12));
@@ -773,8 +773,8 @@ class UiPanel extends fh {
             var5 = (Archive) null;
             UiPanel.a(0, (Archive) null, (byte) 109, 59);
           }
-          if (hq.a(124, param3, param0, param1)) {
-            stackIn_6_0 = ej.a((byte) 89);
+          if (SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param3, param0, param1)) {
+            stackIn_6_0 = SavedLoginMethod.a((byte) 89);
             return stackIn_6_0;
           }
           stackIn_4_0 = null;
@@ -840,7 +840,7 @@ class UiPanel extends fh {
           this.field_N = param3;
           this.field_Fb = param4;
           this.field_db = param5;
-          this.a(param1, -44);
+          this.inheritDefinedStyleProperties(param1, -44);
           if (param6 != null) {
             this.field_S = param6;
           }

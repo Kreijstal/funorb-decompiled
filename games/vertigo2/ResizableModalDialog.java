@@ -50,21 +50,21 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static gg addSampleToSoundMixer(SamplePlaybackStream param0, int param1) {
-        gg var2 = null;
+    final static SamplePlaybackEntry addSampleToSoundMixer(SamplePlaybackStream param0, int param1) {
+        SamplePlaybackEntry var2 = null;
         RuntimeException var2_ref = null;
-        gg stackIn_2_0 = null;
-        gg stackIn_4_0 = null;
+        SamplePlaybackEntry stackIn_2_0 = null;
+        SamplePlaybackEntry stackIn_4_0 = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;
         String stackIn_8_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
           if (param1 > -59) {
-            stackIn_2_0 = (gg) null;
+            stackIn_2_0 = (SamplePlaybackEntry) null;
             return stackIn_2_0;
           }
-          var2 = new gg(param0, param0);
+          var2 = new SamplePlaybackEntry(param0, param0);
           fm.field_b.addFirst(var2, false);
           MouseWheelInput.field_g.addChildStream(param0);
           stackIn_4_0 = var2;
@@ -195,8 +195,8 @@ abstract class ResizableModalDialog extends ModalDialog {
           var8Lifetime1++;
         }
         ShapeDrawingTextureFilter.field_y.draw(-90 + (param1 + this.width), 10 + param2);
-        kj.a(1, this.width - 10, param1 + 5, LevelSimulation.field_a, param2 + 35);
-        kj.a(1, this.width, param1, ki.field_b, -22 + (this.height + param2));
+        FlipTextureFilter.a(1, this.width - 10, param1 + 5, LevelSimulation.field_a, param2 + 35);
+        FlipTextureFilter.a(1, this.width, param1, ki.field_b, -22 + (this.height + param2));
         var4Lifetime2 = -79 + this.height;
         var5Lifetime2 = 169;
         var6Lifetime2 = 127;
@@ -236,18 +236,18 @@ abstract class ResizableModalDialog extends ModalDialog {
         field_K = null;
     }
 
-    final static ud e(byte param0) {
+    final static QuickChatCategoryDefinition e(byte param0) {
         int var1 = 0;
         int var2_int = 0;
-        ud var3 = null;
-        ud stackIn_5_0 = null;
+        QuickChatCategoryDefinition var3 = null;
+        QuickChatCategoryDefinition stackIn_5_0 = null;
         Throwable decompiledCaughtException = null;
         IllegalArgumentException var2 = null;
         var1 = -5 / ((param0 - 60) / 44);
         try {
           var2_int = 0;
           while (true) {
-            var3 = ni.field_d.a(var2_int, true);
+            var3 = QuickChatAndAccountResources.field_d.getQuickChatCategory(var2_int, true);
             if (var3.field_y) {
               stackIn_5_0 = var3;
               return stackIn_5_0;

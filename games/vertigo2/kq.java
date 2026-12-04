@@ -22,10 +22,10 @@ final class kq extends UiPanel {
     private nk[] field_Wb;
 
     final static void a(byte param0) {
-        if (ol.field_B != 0) {
-          ol.field_B = 0;
+        if (BrickPatternTextureFilter.field_B != 0) {
+          BrickPatternTextureFilter.field_B = 0;
         } else {
-          ol.field_B = -1;
+          BrickPatternTextureFilter.field_B = -1;
         }
         int var1 = -56 / ((92 - param0) / 32);
     }
@@ -205,7 +205,7 @@ final class kq extends UiPanel {
         field_Ub = null;
     }
 
-    final static LoginCredentialRequest a(boolean param0, String param1, int param2, String param3) {
+    final static LoginCredentialRequest createLoginCredentialsFromText(boolean param0, String param1, int param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
@@ -226,7 +226,7 @@ final class kq extends UiPanel {
             var7 = (CharSequence) ((Object) param3);
             var4_long = kq.encodeBase37AccountName((byte) 123, var7);
           }
-          stackIn_4_0 = dp.a(param1, (String) (var6), (byte) -7, param0, var4_long);
+          stackIn_4_0 = StripePatternTextureFilter.createLoginCredentials(param1, (String) (var6), (byte) -7, param0, var4_long);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

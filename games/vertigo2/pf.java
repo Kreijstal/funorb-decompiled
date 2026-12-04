@@ -4,10 +4,10 @@
 final class pf {
     static int field_a;
 
-    final static gg a(byte param0, PcmSample param1, int param2) {
+    final static SamplePlaybackEntry playSoundEffectAtRate(byte param0, PcmSample param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
-        gg stackIn_1_0 = null;
+        SamplePlaybackEntry stackIn_1_0 = null;
         RuntimeException stackIn_5_0 = null;
         StringBuilder stackIn_5_1 = null;
         String stackIn_6_2 = null;
@@ -67,22 +67,22 @@ final class pf {
         String var18Lifetime1;
         var19 = Vertigo2.field_L ? 1 : 0;
         try {
-          stackIn_4_0 = h.field_D.field_Lb;
+          stackIn_4_0 = ExternalTextureFilter.field_D.field_Lb;
           stackIn_4_1 = param2 * ((2 + Archive.field_f) * 3);
           stackIn_4_2 = 2;
           stackIn_4_3 = param1;
-          stackIn_5_4 = (AlphaWidgetContainer.field_M == h.field_D.field_Lb);
+          stackIn_5_4 = (AlphaWidgetContainer.field_M == ExternalTextureFilter.field_D.field_Lb);
           var3_int = ((od) (Object) stackIn_4_0).a(stackIn_4_1, stackIn_4_2, stackIn_4_3, stackIn_5_4, -5, 2 + Archive.field_f) ? 1 : 0;
-          var4 = h.field_D.field_Mb.field_M;
+          var4 = ExternalTextureFilter.field_D.field_Mb.field_M;
           if (param0) {
             pf.a(true, true, 108);
           }
           boolean decompiledFrameCompleted0 = true;
           var5 = null;
-          if (ba.field_d == 2) {
+          if (BirthDateValidationStatus.field_d == 2) {
             EmailAndPasswordLoginRequest.field_g.field_lb = true;
             IterableNodeHashTable.field_a.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{ClientException.field_d}, IntHashTable.field_a, 0);
-            h.field_D.field_Lb.field_Lb.field_S = null;
+            ExternalTextureFilter.field_D.field_Lb.field_Lb.field_S = null;
             var6 = null;
             var7 = (SocialListPlayerRow) (var4.beginBackward((byte) 100));
             while (var7 != null) {
@@ -105,7 +105,7 @@ final class pf {
                 var8 = 1;
                 var7.i(-2147483648);
               }
-              var7.field_Fb = h.field_D.field_Mb.field_Fb;
+              var7.field_Fb = ExternalTextureFilter.field_D.field_Mb.field_Fb;
               var9 = 0;
               if (null == var7.field_Lb) {
                 var10 = 13369344;
@@ -162,14 +162,14 @@ final class pf {
                 var7.field_kb = var9 - var7.field_db;
               }
               if (var8 != 0) {
-                h.field_D.field_Mb.a((byte) 121, (UiPanel) (var6), var7, 2);
+                ExternalTextureFilter.field_D.field_Mb.a((byte) 121, (UiPanel) (var6), var7, 2);
               }
               var6 = var7;
               if (var7.field_Ob == null ||
                 !var7.field_Ob.field_pb) {
                 if (var7.field_tb != 0) {
                   var16 = var7.field_Mb;
-                  oq.a(h.field_D.field_Lb, -1, 4462, -1, (String) null, (int[]) null, var7, 0L, var16);
+                  oq.a(ExternalTextureFilter.field_D.field_Lb, -1, 4462, -1, (String) null, (int[]) null, var7, 0L, var16);
                   if (var7.field_Lb != null &&
                     !ak.a(76, un.field_Lb.field_k) &&
                     !MusicPatchNode.field_r) {
@@ -193,27 +193,27 @@ final class pf {
               var7 = (SocialListPlayerRow) (var4.nextBackward(122));
             }
             if (decompiledFrameCompleted0) {
-              if (h.field_D.field_Hb.field_tb != 0) {
-                rc.field_d = new un(h.field_D.field_Hb.field_ob, h.field_D.field_Hb.field_C, h.field_D.field_Hb.field_Fb, h.field_D.field_Hb.field_db, kj.field_A, vf.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+              if (ExternalTextureFilter.field_D.field_Hb.field_tb != 0) {
+                rc.field_d = new un(ExternalTextureFilter.field_D.field_Hb.field_ob, ExternalTextureFilter.field_D.field_Hb.field_C, ExternalTextureFilter.field_D.field_Hb.field_Fb, ExternalTextureFilter.field_D.field_Hb.field_db, FlipTextureFilter.field_A, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
                 AccountNameAvailabilityValidator.field_n = 0;
               }
-              if (h.field_D.field_Kb.field_tb != 0) {
-                rc.field_d = new un(h.field_D.field_Kb.field_ob, h.field_D.field_Kb.field_C, h.field_D.field_Kb.field_Fb, h.field_D.field_Kb.field_db, ce.field_a, vf.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+              if (ExternalTextureFilter.field_D.field_Kb.field_tb != 0) {
+                rc.field_d = new un(ExternalTextureFilter.field_D.field_Kb.field_ob, ExternalTextureFilter.field_D.field_Kb.field_C, ExternalTextureFilter.field_D.field_Kb.field_Fb, ExternalTextureFilter.field_D.field_Kb.field_db, ce.field_a, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
                 AccountNameAvailabilityValidator.field_n = 1;
               }
             }
           } else {
             EmailAndPasswordLoginRequest.field_g.field_lb = false;
             IterableNodeHashTable.field_a.field_S = b.field_f;
-            if (ba.field_d != 1) {
-              h.field_D.field_Lb.field_Lb.field_S = mq.field_t;
+            if (BirthDateValidationStatus.field_d != 1) {
+              ExternalTextureFilter.field_D.field_Lb.field_Lb.field_S = StatefulWidgetRenderer.field_t;
               if (var19 != 0) {
-                h.field_D.field_Lb.field_Lb.field_S = tn.field_r;
+                ExternalTextureFilter.field_D.field_Lb.field_Lb.field_S = tn.field_r;
               }
             } else {
-              h.field_D.field_Lb.field_Lb.field_S = tn.field_r;
+              ExternalTextureFilter.field_D.field_Lb.field_Lb.field_S = tn.field_r;
             }
-            DelegatingCanvas.a(0, h.field_D.field_Mb);
+            DelegatingCanvas.a(0, ExternalTextureFilter.field_D.field_Mb);
           }
           if (decompiledFrameCompleted0) {
             stackIn_101_0 = var5;

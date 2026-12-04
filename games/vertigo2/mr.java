@@ -11,11 +11,11 @@ final class mr {
         var1 = PlayerContextMenuResources.field_b;
         synchronized (var1) {
           SecondaryNodeDequeIterator.field_a = SecondaryNodeDequeIterator.field_a + 1;
-          q.field_v = DisplayMode.field_f;
+          QuickChatPhraseDefinition.field_v = DisplayMode.field_f;
           PacketBuffer.field_n = ja.field_h;
           gb.field_d = ca.field_c;
-          PlayerState.field_s = ej.field_f;
-          ej.field_f = param0;
+          PlayerState.field_s = SavedLoginMethod.field_f;
+          SavedLoginMethod.field_f = param0;
           kf.field_c = LevelCompletionAndScoreResources.field_a;
           ModalDialogHost.field_N = hn.field_o;
           MultiplayerLobbyState.field_e = NodeHashTableIterator.field_e;
@@ -24,15 +24,15 @@ final class mr {
     }
 
     final static void a(byte param0) {
-        if (ol.field_B != 1) {
-          ol.field_B = 1;
+        if (BrickPatternTextureFilter.field_B != 1) {
+          BrickPatternTextureFilter.field_B = 1;
           if (param0 > -40) {
             field_a = (Boolean) null;
             return;
           }
           return;
         }
-        ol.field_B = -1;
+        BrickPatternTextureFilter.field_B = -1;
         if (param0 > -40) {
           field_a = (Boolean) null;
           return;

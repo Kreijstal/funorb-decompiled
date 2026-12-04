@@ -56,10 +56,10 @@ final class nf extends IntrusiveNode {
     }
 
     final static void a(int param0, int param1, byte param2, int param3, int param4, int param5, int param6) {
-        if (-param5 + param3 < ap.field_e) {
+        if (-param5 + param3 < CanvasInputAndMusicPatchSupport.field_e) {
           GameApplet.a(param4, param1, -1, param3, param5, param6, param0);
         } else {
-          if (ib.field_a < param3 + param5) {
+          if (BitAndTextureDimensions.field_a < param3 + param5) {
             GameApplet.a(param4, param1, -1, param3, param5, param6, param0);
           } else {
             if (ua.field_e > param6 - param5) {

@@ -4,7 +4,7 @@
 final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event.FocusListener {
     static jp[] field_b;
     static String field_c;
-    static wp field_a;
+    static DomainValidationStatus field_a;
     static int field_d;
     static BitmapFont field_f;
     static int[] field_e;
@@ -41,7 +41,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
             }
             if (fh.field_w >= 0 &&
               var2_int >= 0) {
-              bq.field_D[fh.field_w] = ~var2_int;
+              NormalMapTextureFilter.field_D[fh.field_w] = ~var2_int;
               fh.field_w = 127 & fh.field_w + 1;
               if (WhirlpoolHasher.field_f == fh.field_w) {
                 fh.field_w = -1;
@@ -123,7 +123,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
           }
           if (fh.field_w >= 0 &&
             var2_int >= 0) {
-            bq.field_D[fh.field_w] = var2_int;
+            NormalMapTextureFilter.field_D[fh.field_w] = var2_int;
             fh.field_w = fh.field_w + 1 & 127;
             if (fh.field_w == WhirlpoolHasher.field_f) {
               fh.field_w = -1;
@@ -167,7 +167,7 @@ final class GameKeyHandler implements java.awt.event.KeyListener, java.awt.event
 
     static {
         field_c = "Tips";
-        field_a = new wp();
+        field_a = new DomainValidationStatus();
         field_d = -1;
     }
 }

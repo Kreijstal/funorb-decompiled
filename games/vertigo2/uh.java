@@ -41,7 +41,7 @@ final class uh extends UiPanel {
     byte[] field_fc;
     static int field_mc;
     String field_Nb;
-    static vi field_Xb;
+    static CampaignScoreSubmission field_Xb;
     UiPanel field_Ib;
     static String field_lc;
     UiPanel field_wc;

@@ -15,10 +15,10 @@ final class aq {
     boolean field_i;
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7) {
-        if (param5 < ap.field_e) {
+        if (param5 < CanvasInputAndMusicPatchSupport.field_e) {
           IterableNodeHashTable.a(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
         } else {
-          if (ib.field_a < param0) {
+          if (BitAndTextureDimensions.field_a < param0) {
             IterableNodeHashTable.a(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
           } else {
             if (param7 < ua.field_e) {
@@ -27,7 +27,7 @@ final class aq {
               if (WidgetContainer.field_D < param4) {
                 IterableNodeHashTable.a(param1, (byte) -124, param2, param5, param0, param4, param7, param3);
               } else {
-                fn.a(param0, param5, param7, param4, param1, (byte) -11, param2, param3);
+                HashNoiseTextureFilter.a(param0, param5, param7, param4, param1, (byte) -11, param2, param3);
               }
             }
           }
@@ -66,7 +66,7 @@ final class aq {
         if (this.field_h == this.field_g) {
           stackIn_4_1 = (null == this.field_c[param0]);
           this.field_i = stackIn_4_1;
-          this.field_c[param0] = nb.field_F;
+          this.field_c[param0] = CrossPatternTextureFilter.field_F;
           return this.field_k[param0];
         }
         if (this.field_h == 1) {
@@ -124,7 +124,7 @@ final class aq {
           throw new RuntimeException("Can only retrieve a full image cache");
         }
         for (var2 = 0; var2 < this.field_h; var2++) {
-          this.field_c[var2] = nb.field_F;
+          this.field_c[var2] = CrossPatternTextureFilter.field_F;
         }
         return this.field_k;
     }

@@ -79,16 +79,16 @@ final class MatchSession {
           var10 = 4 * (var8 - DiskCacheWorker.field_l);
           if (var9 == 0) {
             var11 = var10 / 2;
-            f.field_B = f.field_B + var11;
+            RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + var11;
             hj.field_c = hj.field_c + (var10 - var11);
           } else {
             if (var9 == 1) {
               var11 = var10 / 3;
-              f.field_B = f.field_B + (var10 - var11);
+              RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + (var10 - var11);
               hj.field_c = hj.field_c + var11;
             } else {
               if (2 == var9) {
-                f.field_B = f.field_B + var10;
+                RangeMaskTextureFilter.field_B = RangeMaskTextureFilter.field_B + var10;
               } else {
                 if (var9 == 3) {
                   hj.field_c = hj.field_c + var10;
@@ -97,7 +97,7 @@ final class MatchSession {
             }
           }
           DiskCacheWorker.field_l = var8;
-          var5 = f.field_B;
+          var5 = RangeMaskTextureFilter.field_B;
           var6 = hj.field_c;
           var7 = ca.field_g;
           WidgetWrapper.field_D.addFirst(new LevelScoreSubmission(this.field_j, var3, var4Lifetime1, var5, var6, var7), false);
@@ -156,7 +156,7 @@ final class MatchSession {
     }
 
     final static void openChatPanel(byte param0) {
-        e.a(12899, PlayerAvatarRenderer.field_D, TextureOperator.field_s, AccountRequestState.field_b, ua.field_c);
+        WidgetAppearance.initializeChatComposer(12899, PlayerAvatarRenderer.field_D, TextureOperator.field_s, AccountRequestState.field_b, ua.field_c);
         if (param0 >= -114) {
           MatchSession.clearStaticReferences(80);
         }
@@ -259,7 +259,7 @@ final class MatchSession {
           }
           if (this.field_j == 3 &&
             this.field_r.isLevelActive(17940)) {
-            var5Lifetime1 = ln.field_d.field_s % 3;
+            var5Lifetime1 = LobbyAndRasterUtilities.field_d.field_s % 3;
             if (var5Lifetime1 == 0) {
               field_k = field_k + 1;
             } else {
@@ -317,7 +317,7 @@ final class MatchSession {
             }
             if (this.field_j == 3) {
               ByteStorage.a(this.field_e, this.field_l[0].field_H, true);
-              gj.a((byte) 91, false, LevelRenderer.field_n, 20);
+              MaskBlendTextureFilter.a((byte) 91, false, LevelRenderer.field_n, 20);
             } else {
               this.advanceOrReloadLevel(param1 + 30093, false);
             }

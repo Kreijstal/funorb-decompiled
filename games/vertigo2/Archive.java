@@ -437,7 +437,7 @@ final class Archive {
             var9 = pc.extractBytes((byte) 6, false, this.field_e[param1]);
           }
           try {
-            var36 = hm.decompressArchiveContainer(-20595, var9);
+            var36 = BumpLightingTextureFilter.decompressArchiveContainer(-20595, var9);
             var27 = var36;
             var23 = var27;
             var43 = var23;
@@ -447,7 +447,7 @@ final class Archive {
             stackIn_36_0 = var11_ref_RuntimeException;
             stackIn_36_1 = new StringBuilder();
             stackIn_37_2 = (param3 != null);
-            throw wn.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(" ").append(param1).append(" ").append(var9.length).append(" ").append(w.computeCrc32Prefix(var9.length, var9, -115)).append(" ").append(w.computeCrc32Prefix(var9.length - 2, var9, 67)).append(" ").append(this.field_g.field_j[param1]).append(" ").append(this.field_g.field_o).toString());
+            throw wn.wrapClientException((Throwable) ((Object) stackIn_36_0), ((StringBuilder) (Object) stackIn_36_1).append(stackIn_37_2).append(" ").append(param1).append(" ").append(var9.length).append(" ").append(VerticalGradientTextureFilter.computeCrc32Prefix(var9.length, var9, -115)).append(" ").append(VerticalGradientTextureFilter.computeCrc32Prefix(var9.length - 2, var9, 67)).append(" ").append(this.field_g.field_j[param1]).append(" ").append(this.field_g.field_o).toString());
           }
           if (this.field_b) {
             this.field_e[param1] = null;

@@ -140,7 +140,7 @@ final class un extends UiPanel {
           return true;
         }
         if (this.field_Kb.length() > 0) {
-          w.resizeBuilderWithPadding(true, ' ', -1 + this.field_Kb.length(), this.field_Kb);
+          VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', -1 + this.field_Kb.length(), this.field_Kb);
         }
         if (12 <= this.field_Kb.length()) {
           if (param0 == 1) {
@@ -387,7 +387,7 @@ final class un extends UiPanel {
           }
           if (DebouncedFieldValidator.field_f == 85 &&
             this.field_Kb.length() > 0) {
-            w.resizeBuilderWithPadding(true, ' ', this.field_Kb.length() - 1, this.field_Kb);
+            VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', this.field_Kb.length() - 1, this.field_Kb);
           }
           if (gi.a((CharSequence) ((Object) this.field_Kb), TextureOperator.field_r, (byte) 31)) {
             discarded$0 = this.field_Kb.append(TextureOperator.field_r);

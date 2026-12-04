@@ -11,7 +11,7 @@ final class ip {
             ip.a((byte) 87, (String) null, -2);
           }
           DiskCacheWorker.field_f = MultiplayerLobbyState.field_c;
-          lp.field_C = param2;
+          ConstantMonochromeTextureFilter.field_C = param2;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ip.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }

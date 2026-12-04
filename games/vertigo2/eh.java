@@ -61,25 +61,25 @@ final class eh {
           return;
         }
         if (var7 == 0) {
-          e.a(param2 ^ -29, param1, param4, param3, param5);
+          WidgetAppearance.drawClippedHorizontalLine(param2 ^ -29, param1, param4, param3, param5);
           return;
         }
         var12 = (var7 << 12) / var6;
         var13 = -(param5 * var12 >> 12) + param3;
-        if (ap.field_e > param1) {
-          var9 = ap.field_e;
-          var11 = var13 + (var12 * ap.field_e >> 12);
-          if (ap.field_e <= param5) {
-            if (ib.field_a >= param5) {
+        if (CanvasInputAndMusicPatchSupport.field_e > param1) {
+          var9 = CanvasInputAndMusicPatchSupport.field_e;
+          var11 = var13 + (var12 * CanvasInputAndMusicPatchSupport.field_e >> 12);
+          if (CanvasInputAndMusicPatchSupport.field_e <= param5) {
+            if (BitAndTextureDimensions.field_a >= param5) {
               var8 = param5;
               var10 = param3;
             } else {
-              var10 = (ib.field_a * var12 >> 12) + var13;
-              var8 = ib.field_a;
+              var10 = (BitAndTextureDimensions.field_a * var12 >> 12) + var13;
+              var8 = BitAndTextureDimensions.field_a;
             }
           } else {
-            var10 = (var12 * ap.field_e >> 12) + var13;
-            var8 = ap.field_e;
+            var10 = (var12 * CanvasInputAndMusicPatchSupport.field_e >> 12) + var13;
+            var8 = CanvasInputAndMusicPatchSupport.field_e;
           }
           if (ua.field_e > var11) {
             var11 = ua.field_e;
@@ -102,20 +102,20 @@ final class eh {
           MenuSelectionCursor.drawRasterLine(var8, var9, var11, true, var10, param4);
           return;
         }
-        if (param1 > ib.field_a) {
-          var9Lifetime1 = ib.field_a;
-          var11Lifetime1 = (ib.field_a * var12 >> 12) + var13;
-          if (ap.field_e <= param5) {
-            if (ib.field_a >= param5) {
+        if (param1 > BitAndTextureDimensions.field_a) {
+          var9Lifetime1 = BitAndTextureDimensions.field_a;
+          var11Lifetime1 = (BitAndTextureDimensions.field_a * var12 >> 12) + var13;
+          if (CanvasInputAndMusicPatchSupport.field_e <= param5) {
+            if (BitAndTextureDimensions.field_a >= param5) {
               var8Lifetime1 = param5;
               var10Lifetime1 = param3;
             } else {
-              var10Lifetime1 = (ib.field_a * var12 >> 12) + var13;
-              var8Lifetime1 = ib.field_a;
+              var10Lifetime1 = (BitAndTextureDimensions.field_a * var12 >> 12) + var13;
+              var8Lifetime1 = BitAndTextureDimensions.field_a;
             }
           } else {
-            var10Lifetime1 = (var12 * ap.field_e >> 12) + var13;
-            var8Lifetime1 = ap.field_e;
+            var10Lifetime1 = (var12 * CanvasInputAndMusicPatchSupport.field_e >> 12) + var13;
+            var8Lifetime1 = CanvasInputAndMusicPatchSupport.field_e;
           }
           if (ua.field_e > var11Lifetime1) {
             var11Lifetime1 = ua.field_e;
@@ -140,11 +140,11 @@ final class eh {
         }
         var11Lifetime2 = param0;
         var9Lifetime2 = param1;
-        if (ap.field_e > param5) {
-          var10Lifetime2 = (var12 * ap.field_e >> 12) + var13;
-          var8Lifetime2 = ap.field_e;
+        if (CanvasInputAndMusicPatchSupport.field_e > param5) {
+          var10Lifetime2 = (var12 * CanvasInputAndMusicPatchSupport.field_e >> 12) + var13;
+          var8Lifetime2 = CanvasInputAndMusicPatchSupport.field_e;
         } else {
-          if (ib.field_a >= param5) {
+          if (BitAndTextureDimensions.field_a >= param5) {
             var8Lifetime2 = param5;
             var10Lifetime2 = param3;
             if (ua.field_e > var11Lifetime2) {
@@ -168,8 +168,8 @@ final class eh {
             MenuSelectionCursor.drawRasterLine(var8Lifetime2, var9Lifetime2, var11Lifetime2, true, var10Lifetime2, param4);
             return;
           }
-          var10Lifetime2 = (ib.field_a * var12 >> 12) + var13;
-          var8Lifetime2 = ib.field_a;
+          var10Lifetime2 = (BitAndTextureDimensions.field_a * var12 >> 12) + var13;
+          var8Lifetime2 = BitAndTextureDimensions.field_a;
         }
         if (ua.field_e > var11Lifetime2) {
           var11Lifetime2 = ua.field_e;
@@ -265,11 +265,11 @@ final class eh {
         }
         if (param4 != 16711680) {
           field_f = 45;
-          if (param0 - param7 < ap.field_e) {
+          if (param0 - param7 < CanvasInputAndMusicPatchSupport.field_e) {
             sg.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
             return;
           }
-          if (ib.field_a < param7 + param0) {
+          if (BitAndTextureDimensions.field_a < param7 + param0) {
             sg.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
             return;
           }
@@ -284,11 +284,11 @@ final class eh {
           ip.a(param3, param0, param5, (byte) -45, param6, param7, param2, param1);
           return;
         }
-        if (param0 - param7 < ap.field_e) {
+        if (param0 - param7 < CanvasInputAndMusicPatchSupport.field_e) {
           sg.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
           return;
         }
-        if (ib.field_a < param7 + param0) {
+        if (BitAndTextureDimensions.field_a < param7 + param0) {
           sg.a(param1, param5, param7, (byte) 47, param0, param3, param2, param6);
           return;
         }

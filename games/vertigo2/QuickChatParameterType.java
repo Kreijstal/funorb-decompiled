@@ -28,14 +28,14 @@ final class QuickChatParameterType {
           var2_int = -50 % ((-39 - param0) / 41);
           param1.readUnsignedByte(-11);
           var3 = param1.readUnsignedByte(-11);
-          var4 = qf.a(-39, var3);
+          var4 = TextureFilterFactory.createTextureFilterByOpcode(-39, var3);
           var4.field_t = param1.readUnsignedByte(-11);
           var5 = param1.readUnsignedByte(-11);
           for (var6 = 0; var6 < var5; var6++) {
             var7 = param1.readUnsignedByte(-11);
-            var4.a((byte) 110, var7, param1);
+            var4.decodeTextureParameter((byte) 110, var7, param1);
           }
-          var4.a(-107);
+          var4.finishTextureConfiguration(-107);
           stackIn_5_0 = var4;
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -76,7 +76,7 @@ final class QuickChatParameterType {
         try {
           oq.a(CachedArchiveSource.field_v, -1, 4462, param1.a((byte) -38), (String) null, (int[]) null, param1, 0L, (String) null);
           if (param1.field_kc && (param1.field_xc == 2 ||
-            !(fn.field_z < 2))) {
+            !(HashNoiseTextureFilter.field_z < 2))) {
             var8 = un.field_Lb;
             var9 = Vertigo2.substituteIndexedPlaceholders(new String[]{param2}, AccountServiceResult.field_g, param0 - 243);
             var8.field_n.a(var9, 10, param0 - 117);
@@ -122,8 +122,8 @@ final class QuickChatParameterType {
     }
 
     final static boolean a(int param0, int param1, int param2, int param3, boolean param4, int param5, int param6) {
-        if (tf.a((byte) 45)) {
-          ol.a(param1, param4, param6, 74);
+        if (ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 45)) {
+          BrickPatternTextureFilter.a(param1, param4, param6, 74);
           if (un.field_Lb != null &&
             un.field_Lb.a(param2, param4, param6, param5, 2)) {
             param4 = false;

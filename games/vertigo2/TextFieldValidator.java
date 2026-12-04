@@ -35,7 +35,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
 
     abstract String getValidationMessage(int param0, String param1);
 
-    final ba evaluateValidationStatus(byte param0) {
+    final BirthDateValidationStatus evaluateValidationStatus(byte param0) {
         if (param0 > 24) {
           return this.getValidationStatus(-1, this.field_h.text);
         }
@@ -100,7 +100,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         }
     }
 
-    abstract ba getValidationStatus(int param0, String param1);
+    abstract BirthDateValidationStatus getValidationStatus(int param0, String param1);
 
     static {
     }

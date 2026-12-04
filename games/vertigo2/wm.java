@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class wm extends LobbyAndChatMessages {
-    static jn field_k;
+    static QuickChatPhraseArchive field_k;
     static int[] field_j;
 
     wm() {
@@ -113,7 +113,7 @@ class wm extends LobbyAndChatMessages {
           }
           return '_';
         }
-        field_k = (jn) null;
+        field_k = (QuickChatPhraseArchive) null;
         var2Lifetime1 = param0;
         if (var2Lifetime1 == 32) {
           return '_';

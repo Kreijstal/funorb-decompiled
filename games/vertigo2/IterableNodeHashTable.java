@@ -55,8 +55,8 @@ final class IterableNodeHashTable implements Iterable {
         try {
           var12 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param6, ua.field_e);
           var13 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param5, ua.field_e);
-          var14 = TextHotspotBounds.a((byte) -14, ib.field_a, param3, ap.field_e);
-          var15 = TextHotspotBounds.a((byte) -14, ib.field_a, param4, ap.field_e);
+          var14 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3, CanvasInputAndMusicPatchSupport.field_e);
+          var15 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4, CanvasInputAndMusicPatchSupport.field_e);
           if (param1 >= -122) {
             field_h = (UiPanel[]) null;
           }
@@ -68,8 +68,8 @@ final class IterableNodeHashTable implements Iterable {
           for (var16Lifetime1 = var13; var9 < var16Lifetime1; var16Lifetime1--) {
             ki.a(-75, var14, vl.field_e[var16Lifetime1], var15, param7);
           }
-          var10 = TextHotspotBounds.a((byte) -14, ib.field_a, param0 + param3, ap.field_e);
-          var11 = TextHotspotBounds.a((byte) -14, ib.field_a, -param0 + param4, ap.field_e);
+          var10 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0 + param3, CanvasInputAndMusicPatchSupport.field_e);
+          var11 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param0 + param4, CanvasInputAndMusicPatchSupport.field_e);
           for (var16Lifetime2 = var8_int; var9 >= var16Lifetime2; var16Lifetime2++) {
             var22 = vl.field_e[var16Lifetime2];
             ki.a(-107, var14, var22, var10, param7);

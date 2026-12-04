@@ -41,13 +41,13 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
         int var3 = Vertigo2.field_L ? 1 : 0;
         MusicPatch.field_t = 0;
         IntHashTable.field_f = null;
-        fn.field_y = null;
+        HashNoiseTextureFilter.field_y = null;
         int var2 = MatchingFieldValidator.field_l;
         if (param0 != 11) {
           field_j = (String) null;
-          MatchingFieldValidator.field_l = md.field_D;
+          MatchingFieldValidator.field_l = RandomLineTextureFilter.field_D;
           kb.field_e.field_m = kb.field_e.field_m + 1;
-          md.field_D = var2;
+          RandomLineTextureFilter.field_D = var2;
           if (param1 != 51) {
             if (param1 != 50) {
               kb.field_e.field_j = 1;
@@ -124,9 +124,9 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
           }
           return -1;
         }
-        MatchingFieldValidator.field_l = md.field_D;
+        MatchingFieldValidator.field_l = RandomLineTextureFilter.field_D;
         kb.field_e.field_m = kb.field_e.field_m + 1;
-        md.field_D = var2;
+        RandomLineTextureFilter.field_D = var2;
         if (param1 != 51) {
           if (param1 != 50) {
             kb.field_e.field_j = 1;
@@ -180,7 +180,7 @@ final class EllipseTexturePrimitive extends TextureDrawingPrimitive {
         if (param1 < -31) {
           var6 = param0 * this.field_m >> 12;
           var7 = this.field_o * param0 >> 12;
-          bm.a(var7, var6, this.field_g, (byte) 116, var5, var4);
+          LinearRemapTextureFilter.a(var7, var6, this.field_g, (byte) 116, var5, var4);
           return;
         }
     }

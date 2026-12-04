@@ -5,7 +5,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     private ValidatedTextField field_H;
     static int field_P;
     static UiPanel field_G;
-    static ej field_N;
+    static SavedLoginMethod field_N;
     static int[] field_O;
     private InteractiveWidget field_L;
     private InteractiveWidget field_M;
@@ -40,7 +40,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     final static void initializeGameViewPanels(boolean param0) {
         MouseWheelInput.field_k = new UiPanel(0L, (UiPanel) null);
         if (MidiPcmStream.field_S) {
-          MouseWheelInput.field_k.b(bf.field_c, 121);
+          MouseWheelInput.field_k.b(LoginFlowResources.field_c, 121);
         }
         MouseWheelInput.field_k.b(BufferedRandomAccessFile.field_j, 118);
         if (!param0) {
@@ -231,8 +231,8 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
         super(0, 0, 496, 0, (WidgetListener) null);
         this.field_H = new ValidatedTextField("", (WidgetEventListener) null, 12);
         DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(bl.field_N, 0, 0, 0, 0, 16777215, -1, 3, 0, qc.field_x.field_z, -1, 2147483647, true);
-        UiWidget var2 = new UiWidget(km.field_v, var1, (WidgetEventListener) null);
-        this.field_L = new InteractiveWidget(bm.field_y, (WidgetEventListener) null);
+        UiWidget var2 = new UiWidget(CachedNoisePermutation.field_v, var1, (WidgetEventListener) null);
+        this.field_L = new InteractiveWidget(LinearRemapTextureFilter.field_y, (WidgetEventListener) null);
         this.field_M = new InteractiveWidget(mp.field_c, (WidgetEventListener) null);
         this.field_H.field_q = BlastDebrisBatch.field_d;
         this.field_H.setFieldValidator(true, new AccountNameAvailabilityValidator(this.field_H));
@@ -303,7 +303,7 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
     private final boolean isFieldValid(FieldValidatorProvider param0, boolean param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        ba var4 = null;
+        BirthDateValidationStatus var4 = null;
         boolean stackIn_9_0 = false;
         RuntimeException stackIn_12_0 = null;
         StringBuilder stackIn_12_1 = null;
@@ -343,6 +343,6 @@ final class DisplayNameSelectionPanel extends WidgetContainer implements NameSug
 
     static {
         field_O = new int[8192];
-        field_N = new ej("");
+        field_N = new SavedLoginMethod("");
     }
 }

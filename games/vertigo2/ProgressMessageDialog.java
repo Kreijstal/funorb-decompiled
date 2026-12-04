@@ -47,7 +47,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               if (param6) {
                 stackIn_24_0 = on.field_e[var12];
               } else {
-                stackIn_24_0 = hm.field_A[var12];
+                stackIn_24_0 = BumpLightingTextureFilter.field_A[var12];
               }
               var13 = stackIn_24_0;
               if (var7_int < var13) {
@@ -130,7 +130,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         }
     }
 
-    final static aa a(UiPanel param0, UiPanel param1, ud param2, int param3, UiPanel param4) {
+    final static aa a(UiPanel param0, UiPanel param1, QuickChatCategoryDefinition param2, int param3, UiPanel param4) {
         int var14 = 0;
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
@@ -154,10 +154,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         int[] var10 = null;
         aa[] var11 = null;
         int var12 = 0;
-        ud var13_ref_ud = null;
+        QuickChatCategoryDefinition var13_ref_ud = null;
         int var13 = 0;
         int var15 = 0;
-        q var16 = null;
+        QuickChatPhraseDefinition var16 = null;
         int var17 = 0;
         int[] var18 = null;
         char[] var19 = null;
@@ -192,7 +192,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           var11 = new aa[var7];
           if (null != param2.field_C) {
             for (var12 = 0; var12 < param2.field_C.length; var12++) {
-              var13_ref_ud = ni.field_d.a(param2.field_C[var12], true);
+              var13_ref_ud = QuickChatAndAccountResources.field_d.getQuickChatCategory(param2.field_C[var12], true);
               var8[var12] = var13_ref_ud.field_D;
               var9[var12] = param2.field_v[var12];
               var11[var12] = ProgressMessageDialog.a(param0, param1, var13_ref_ud, 10, param4);
@@ -211,8 +211,8 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 var9[var12Lifetime1 + var14] = param2.field_u[var14];
                 var10[var12Lifetime1 + var14] = param2.field_z[var14];
               } else {
-                var16 = wm.field_k.a(1, var15);
-                var8[var14 + var12Lifetime1] = var16.h(ArchiveNetworkClient.bitwiseXor(param3, 43));
+                var16 = wm.field_k.getQuickChatPhrase(1, var15);
+                var8[var14 + var12Lifetime1] = var16.formatPhraseTemplate(ArchiveNetworkClient.bitwiseXor(param3, 43));
                 var9[var12Lifetime1 + var14] = param2.field_u[var14];
                 if (var9[var12Lifetime1 + var14] <= 0) {
                   var13 = (char)(var13 + 1);
@@ -275,7 +275,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
 
     final void showConnectionFailure(int param0) {
         this.field_fb.setColours(param0, -113, 4210752);
-        DialogMessagePane var2 = new DialogMessagePane(this, this.field_mb, qk.field_H);
+        DialogMessagePane var2 = new DialogMessagePane(this, this.field_mb, TiledSpriteTextureFilter.field_H);
         var2.addActionButton(gb.field_a, 15, -102);
         this.replaceContent(false, var2);
     }
@@ -290,7 +290,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         try {
           var6_int = 0 % ((param2 + 63) / 51);
           if (!this.field_kb) {
-            gg.a("tochangedisplayname.ws", true, LoginPanel.getActiveApplet((byte) 77));
+            SamplePlaybackEntry.openAppletNavigationPage("tochangedisplayname.ws", true, LoginPanel.getActiveApplet((byte) 77));
           } else {
             DialogMessagePane.b(-14, 3);
             this.closeDialog((byte) 93);
@@ -347,27 +347,27 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
               if (this.field_ib) {
                 stackIn_16_1 = bk.field_d;
               } else {
-                stackIn_16_1 = ap.field_f;
+                stackIn_16_1 = CanvasInputAndMusicPatchSupport.field_f;
               }
               ((DialogMessagePane) (Object) stackIn_15_0).addActionButton(stackIn_16_1, -1, -60);
             } else {
               var6.addListenerButton(bk.field_d, (WidgetEventListener) (this), -109);
             }
           } else {
-            var6.addActionButton(jb.field_A, 11, -66);
+            var6.addActionButton(HslAdjustmentTextureFilter.field_A, 11, -66);
             var6.addActionButton(RegistrationAndRespawnUi.field_b, 17, -60);
           }
           if (3 != param0) {
             if (param0 != 4) {
               if (6 == param0) {
-                var6.addActionButton(hm.field_H, 9, -90);
+                var6.addActionButton(BumpLightingTextureFilter.field_H, 9, -90);
               } else {
                 if (param0 == 9) {
-                  var6.addListenerButton(s.field_v, (WidgetEventListener) (this), -126);
+                  var6.addListenerButton(LeaderboardRequest.field_v, (WidgetEventListener) (this), -126);
                 }
               }
             } else {
-              var6.addActionButton(so.field_z, 8, -58);
+              var6.addActionButton(InvertTextureFilter.field_z, 8, -58);
             }
           } else {
             var6.addActionButton(PlayerAvatarRenderer.field_o, 7, -82);
@@ -389,9 +389,9 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
     }
 
     final static void openInitialLoginProgress(byte param0) {
-        km.a(DateInputWidget.field_H, true, true, AccountRegistrationPanel.field_S);
+        CachedNoisePermutation.a(DateInputWidget.field_H, true, true, AccountRegistrationPanel.field_S);
         int var1 = 68 % ((-79 - param0) / 44);
-        bf.field_a = true;
+        LoginFlowResources.field_a = true;
     }
 
     static {

@@ -13,7 +13,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
 
     final static void a(boolean param0, MidiPcmStream param1, int param2, PlatformTaskDispatcher param3, int param4, java.awt.Component param5) {
         try {
-          jn.a(param2, param4, param5, param2, param0, param4 + 17222, param1, param3);
+          QuickChatPhraseArchive.a(param2, param4, param5, param2, param0, param4 + 17222, param1, param3);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "nr.K(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
@@ -35,7 +35,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         return this.getTextureMaterialProperties(param1, -1).field_h;
     }
 
-    final static void a(int param0, int param1, vi param2) {
+    final static void a(int param0, int param1, CampaignScoreSubmission param2) {
         mc.field_i.addFirst(param2, false);
         if (param1 != -22754) {
           return;
@@ -47,8 +47,8 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         }
     }
 
-    private final ta getCachedMaterial(int param0, byte param1) {
-        ta var3 = (ta) (this.field_n.a((long)param0, false));
+    private final CachedTextureMaterial getCachedMaterial(int param0, byte param1) {
+        CachedTextureMaterial var3 = (CachedTextureMaterial) (this.field_n.a((long)param0, false));
         if (var3 != null) {
           return var3;
         }
@@ -56,14 +56,14 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         if (param1 < 40) {
           this.getTexturePixels(1.1444469690322876f, -2, -78);
           if (var4 != null) {
-            var3 = new ta(new PacketBuffer(var4));
+            var3 = new CachedTextureMaterial(new PacketBuffer(var4));
             this.field_n.a(-1, var3, (long)param0);
             return var3;
           }
           return null;
         }
         if (var4 != null) {
-          var3 = new ta(new PacketBuffer(var4));
+          var3 = new CachedTextureMaterial(new PacketBuffer(var4));
           this.field_n.a(-1, var3, (long)param0);
           return var3;
         }
@@ -71,22 +71,22 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
     }
 
     public final int[] getTexturePixels(float param0, int param1, int param2) {
-        ta stackIn_5_0;
+        CachedTextureMaterial stackIn_5_0;
         Object stackIn_5_1;
         Archive stackIn_5_2;
         float stackIn_5_3;
         Object stackIn_6_1;
         boolean stackIn_7_4 = false;
-        ta stackIn_14_0;
+        CachedTextureMaterial stackIn_14_0;
         Object stackIn_14_1;
         Archive stackIn_14_2;
         float stackIn_14_3;
         Object stackIn_15_1;
         boolean stackIn_16_4 = false;
-        ta var4;
+        CachedTextureMaterial var4;
         Object stackIn_5_1Lifetime1;
         Object stackIn_14_1Lifetime1;
-        ta var4Lifetime1;
+        CachedTextureMaterial var4Lifetime1;
         if (param2 == 233) {
           var4 = this.getCachedMaterial(param1, (byte) 79);
           if (var4 == null) {
@@ -110,7 +110,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
           if (decompiledFrameRemainder1) {
             stackIn_16_4 = true;
           }
-          return ((ta) (Object) stackIn_14_0).a((TextureSource) (this), stackIn_14_2, stackIn_14_3, stackIn_16_4);
+          return ((CachedTextureMaterial) (Object) stackIn_14_0).getOrRenderPixels((TextureSource) (this), stackIn_14_2, stackIn_14_3, stackIn_16_4);
         }
         field_p = (IntrusiveDeque) null;
         var4Lifetime1 = this.getCachedMaterial(param1, (byte) 79);
@@ -135,7 +135,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         if (decompiledFrameRemainder0) {
           stackIn_7_4 = true;
         }
-        return ((ta) (Object) stackIn_5_0).a((TextureSource) (this), stackIn_5_2, stackIn_5_3, stackIn_7_4);
+        return ((CachedTextureMaterial) (Object) stackIn_5_0).getOrRenderPixels((TextureSource) (this), stackIn_5_2, stackIn_5_3, stackIn_7_4);
     }
 
     public static void b(byte param0) {
@@ -157,13 +157,13 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         if (param0 == 1) {
           return false;
         }
-        ta discarded$0 = this.getCachedMaterial(-80, (byte) 53);
+        CachedTextureMaterial discarded$0 = this.getCachedMaterial(-80, (byte) 53);
         return false;
     }
 
-    final he getTextureDefinition(int param0, int param1) {
-        ta var3 = null;
-        ta var3Lifetime1;
+    final ProceduralTextureGraph getTextureDefinition(int param0, int param1) {
+        CachedTextureMaterial var3 = null;
+        CachedTextureMaterial var3Lifetime1;
         if (param0 == 21922) {
           var3 = this.getCachedMaterial(param1, (byte) 92);
           return var3 == null ? null : var3.field_v;
@@ -173,7 +173,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         return var3Lifetime1 == null ? null : var3Lifetime1.field_v;
     }
 
-    final static boolean a(PacketBuffer param0, int param1) {
+    final static boolean readAccountResponseFlag(PacketBuffer param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -263,7 +263,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
           UiWidget.field_x.writeByte(param2, 101);
           UiWidget.field_x.writeByte(param3, -67);
           UiWidget.field_x.writeShort(param1, param0 ^ -1670);
-          UiWidget.field_x.writeRsaBlock(lp.field_E, jm.field_H, 9157);
+          UiWidget.field_x.writeRsaBlock(ConstantMonochromeTextureFilter.field_E, ColorGradientTextureFilter.field_H, 9157);
           uh.field_Wb.writeCipheredByte(18, param0 + 5);
           fieldTemp$0 = uh.field_Wb.position + 1;
           uh.field_Wb.position = uh.field_Wb.position + 1;
@@ -276,7 +276,7 @@ final class CachedMaterialTextureSource extends ArchiveTextureSource implements 
         UiWidget.field_x.writeByte(param2, 101);
         UiWidget.field_x.writeByte(param3, -67);
         UiWidget.field_x.writeShort(param1, param0 ^ -1670);
-        UiWidget.field_x.writeRsaBlock(lp.field_E, jm.field_H, 9157);
+        UiWidget.field_x.writeRsaBlock(ConstantMonochromeTextureFilter.field_E, ColorGradientTextureFilter.field_H, 9157);
         uh.field_Wb.writeCipheredByte(18, param0 + 5);
         int fieldTemp$1 = uh.field_Wb.position + 1;
         uh.field_Wb.position = uh.field_Wb.position + 1;

@@ -5,7 +5,7 @@ import java.util.*;
 
 final class j extends IntrusiveNode {
     static String field_s;
-    static vi field_n;
+    static CampaignScoreSubmission field_n;
     static String field_o;
     static String field_p;
     static Random field_r;
@@ -43,7 +43,7 @@ final class j extends IntrusiveNode {
         int var7 = 0;
         var7 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (bm.field_I != ProxyAuthenticationRequiredException.field_d) {
+          if (LinearRemapTextureFilter.field_I != ProxyAuthenticationRequiredException.field_d) {
             return false;
           }
           if (param0 != 0) {
@@ -51,8 +51,8 @@ final class j extends IntrusiveNode {
           }
           var2_long = gk.correctedCurrentTimeMillis(109);
           if (ir.field_d != 0 &&
-            m.field_A < 0) {
-            var4_ref_hl = (hl) (s.field_t.beginBackward((byte) 100));
+            GrayscaleAverageTextureFilter.field_A < 0) {
+            var4_ref_hl = (hl) (LeaderboardRequest.field_t.beginBackward((byte) 100));
             if (var4_ref_hl != null &&
               var2_long > var4_ref_hl.field_p) {
               var4_ref_hl.unlink(2);
@@ -61,32 +61,32 @@ final class j extends IntrusiveNode {
               for (var5_int = 0; ca.field_b > var5_int; var5_int++) {
                 SoundCache.field_f.payload[var5_int] = var4_ref_hl.field_n[var5_int];
               }
-              NodeHashTableIterator.field_d = jb.field_G;
-              jb.field_G = cp.field_c;
-              cp.field_c = lc.field_f;
+              NodeHashTableIterator.field_d = HslAdjustmentTextureFilter.field_G;
+              HslAdjustmentTextureFilter.field_G = FullscreenAndNameEntrySupport.field_c;
+              FullscreenAndNameEntrySupport.field_c = lc.field_f;
               lc.field_f = var4_ref_hl.field_r;
               return true;
             }
           }
           while (true) {
-            if (0 > m.field_A) {
+            if (0 > GrayscaleAverageTextureFilter.field_A) {
               SoundCache.field_f.position = 0;
               if (!AccountNameLoginRequest.a(1, (byte) -104)) {
                 return false;
               }
-              m.field_A = SoundCache.field_f.readCipheredByte((byte) 35);
+              GrayscaleAverageTextureFilter.field_A = SoundCache.field_f.readCipheredByte((byte) 35);
               SoundCache.field_f.position = 0;
-              ca.field_b = param1[m.field_A];
+              ca.field_b = param1[GrayscaleAverageTextureFilter.field_A];
             }
             if (!dl.b((byte) 113)) {
               return false;
             }
             if (ir.field_d == 0) {
-              NodeHashTableIterator.field_d = jb.field_G;
-              jb.field_G = cp.field_c;
-              cp.field_c = lc.field_f;
-              lc.field_f = m.field_A;
-              m.field_A = -1;
+              NodeHashTableIterator.field_d = HslAdjustmentTextureFilter.field_G;
+              HslAdjustmentTextureFilter.field_G = FullscreenAndNameEntrySupport.field_c;
+              FullscreenAndNameEntrySupport.field_c = lc.field_f;
+              lc.field_f = GrayscaleAverageTextureFilter.field_A;
+              GrayscaleAverageTextureFilter.field_A = -1;
               return true;
             }
             var4 = ir.field_d;
@@ -96,12 +96,12 @@ final class j extends IntrusiveNode {
                 var4 = 0;
               }
             }
-            var5 = new hl((long)var4 + var2_long, m.field_A, new byte[ca.field_b]);
+            var5 = new hl((long)var4 + var2_long, GrayscaleAverageTextureFilter.field_A, new byte[ca.field_b]);
             for (var6 = 0; ca.field_b > var6; var6++) {
               var5.field_n[var6] = SoundCache.field_f.payload[var6];
             }
-            s.field_t.addFirst(var5, false);
-            m.field_A = -1;
+            LeaderboardRequest.field_t.addFirst(var5, false);
+            GrayscaleAverageTextureFilter.field_A = -1;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

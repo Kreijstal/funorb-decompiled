@@ -60,7 +60,7 @@ final class eb {
                 var5 = ImageProducerRasterBuffer.field_m;
               }
             } else {
-              var5 = oi.field_b;
+              var5 = ViewportAndTextDrawing.field_b;
             }
             var6 = mn.field_q[var3];
             if (TextFieldValidator.field_j == 2 &&
@@ -80,8 +80,8 @@ final class eb {
                 }
                 var6 = stackIn_24_0;
               }
-              if (ba.field_b.length > bl.field_z.length) {
-                stackIn_28_0 = ba.field_b.length;
+              if (BirthDateValidationStatus.field_b.length > bl.field_z.length) {
+                stackIn_28_0 = BirthDateValidationStatus.field_b.length;
               } else {
                 stackIn_28_0 = bl.field_z.length;
               }
@@ -101,11 +101,11 @@ final class eb {
             }
             stackIn_40_0 = var6;
             stackIn_41_1 = !(0 > var4);
-            var7Lifetime1 = uc.a(stackIn_40_0, stackIn_41_1, false);
+            var7Lifetime1 = uc.measureSelectedFontTextWidth(stackIn_40_0, stackIn_41_1, false);
             var8Lifetime1 = CanvasInputAndViewportState.field_c - (var7Lifetime1 >> 1);
             if (0 <= var4) {
               if (var4 == QuickChatParameterType.field_d.selectedIndex) {
-                stackIn_45_0 = mq.field_v;
+                stackIn_45_0 = StatefulWidgetRenderer.field_v;
               } else {
                 stackIn_45_0 = MusicPatchEnvelope.field_i;
               }
@@ -120,7 +120,7 @@ final class eb {
               gb.field_b.drawString(var6, var8Lifetime1, var1_int + GrowableIntArray.field_g, var5, -1);
               var1_int = var1_int + (GameShell.field_z + MusicPatch.field_z + qc.field_z);
             } else {
-              mf.field_c.drawString(var6, var8Lifetime1, gj.field_y + var1_int, var5, -1);
+              mf.field_c.drawString(var6, var8Lifetime1, MaskBlendTextureFilter.field_y + var1_int, var5, -1);
               var1_int = var1_int + BezierTexturePrimitive.field_k;
             }
           }
@@ -201,13 +201,13 @@ final class eb {
     }
 
     final static String a(int param0) {
-        if (un.field_Hb == bf.field_b) {
+        if (un.field_Hb == LoginFlowResources.field_b) {
           return AccountRegistrationPanel.field_S;
         }
         if (!DisplayMode.field_c.a((byte) -108)) {
           return DisplayMode.field_c.d((byte) 121);
         }
-        if (ArrayWidgetContainer.field_F == bf.field_b) {
+        if (ArrayWidgetContainer.field_F == LoginFlowResources.field_b) {
           return DisplayMode.field_c.d((byte) 119);
         }
         if (param0 != -1) {
@@ -230,7 +230,7 @@ final class eb {
         if (param0) {
           var4++;
         }
-        return m.field_y[var4];
+        return GrayscaleAverageTextureFilter.field_y[var4];
     }
 
     static {

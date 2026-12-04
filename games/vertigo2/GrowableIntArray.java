@@ -106,7 +106,7 @@ final class GrowableIntArray {
         if (param0 != -1087) {
           return (UiPanel) null;
         }
-        return tf.b((byte) 98);
+        return ChatPacketAndOverlaySupport.b((byte) 98);
     }
 
     final void removeAt(int param0, int param1) {

@@ -100,12 +100,12 @@ final class NodeHashTableIterator implements Iterator {
           return -21;
         }
         if (param0 != 1) {
-          return ni.field_b[param0];
+          return QuickChatAndAccountResources.field_b[param0];
         }
         if (ti.a(param1, false)) {
           return 29;
         }
-        return ni.field_b[param0];
+        return QuickChatAndAccountResources.field_b[param0];
     }
 
     public final Object next() {
@@ -172,7 +172,7 @@ final class NodeHashTableIterator implements Iterator {
           NodeHashTableIterator.a((byte) -67);
         }
         var3 = 1;
-        if (!nb.field_z &&
+        if (!CrossPatternTextureFilter.field_z &&
           null == gk.field_c) {
           var3 = 0;
         }
@@ -196,10 +196,10 @@ final class NodeHashTableIterator implements Iterator {
                   BezierTexturePrimitive.field_j != null) {
                   var5 = 1;
                 }
-                if (ArchiveProvider.a(0, var5) == 2) {
+                if (ArchiveProvider.getChatChannelVisibility(0, var5) == 2) {
                   SecondaryNodeDequeIterator.a(var5, 1, param0, (byte) 118);
                 }
-                tf.a(TextureMaterialProperties.field_g, ea.field_b, -117, var4_ref_String, param1, -1);
+                ChatPacketAndOverlaySupport.writeChatMessagePacket(TextureMaterialProperties.field_g, GameOverlayResources.field_b, -117, var4_ref_String, param1, -1);
                 SpriteState.h(0);
               } else {
                 var13 = (String) null;
@@ -225,7 +225,7 @@ final class NodeHashTableIterator implements Iterator {
           if (0 >= SpriteState.field_D.length()) {
             return true;
           }
-          w.resizeBuilderWithPadding(true, ' ', SpriteState.field_D.length() - 1, SpriteState.field_D);
+          VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', SpriteState.field_D.length() - 1, SpriteState.field_D);
           return true;
         }
         var4 = TextureOperator.field_r;
@@ -249,7 +249,7 @@ final class NodeHashTableIterator implements Iterator {
             var28 = var7 + var19 + ": ";
             var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var28);
             if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
-              w.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
+              VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
             }
             return true;
           }
@@ -259,7 +259,7 @@ final class NodeHashTableIterator implements Iterator {
                 var33 = var7 + var19 + ": ";
                 var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var33);
                 if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
-                  w.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
+                  VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
                 }
                 return true;
               }
@@ -268,7 +268,7 @@ final class NodeHashTableIterator implements Iterator {
                 var32 = var31 + var19 + ": ";
                 var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var32);
                 if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
-                  w.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
+                  VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
                 }
                 return true;
               }
@@ -277,7 +277,7 @@ final class NodeHashTableIterator implements Iterator {
                 var30 = var29 + var19 + ": ";
                 var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var30);
                 if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
-                  w.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
+                  VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
                 }
                 return true;
               }
@@ -285,7 +285,7 @@ final class NodeHashTableIterator implements Iterator {
               var33Lifetime1 = var7 + var19 + ": ";
               var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var33Lifetime1);
               if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
-                w.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
+                VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
               }
               return true;
             }
@@ -297,7 +297,7 @@ final class NodeHashTableIterator implements Iterator {
               var37 = var36 + var19 + ": ";
               var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var37);
               if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
-                w.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
+                VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
               }
               return true;
             }
@@ -306,7 +306,7 @@ final class NodeHashTableIterator implements Iterator {
               var35 = var34 + var19 + ": ";
               var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var35);
               if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) > var5Lifetime1) {
-                w.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
+                VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
               }
               return true;
             }
@@ -315,8 +315,8 @@ final class NodeHashTableIterator implements Iterator {
           var38 = var7 + var19 + ": ";
           var5Lifetime1 = var5Lifetime1 - GameKeyHandler.field_f.stringWidth(var38);
         } else {
-          var40 = (CharSequence) ((Object) ea.field_b);
-          var18 = Vertigo2.substituteIndexedPlaceholders(new String[]{vj.a(var40, (byte) 8)}, di.field_B, -117);
+          var40 = (CharSequence) ((Object) GameOverlayResources.field_b);
+          var18 = Vertigo2.substituteIndexedPlaceholders(new String[]{vj.a(var40, (byte) 8)}, BoxBlurTextureFilter.field_B, -117);
           var8 = Vertigo2.substituteIndexedPlaceholders(new String[]{var16}, DateInputWidget.field_L, 15);
           var9 = GameKeyHandler.field_f.stringWidth(var18);
           var10 = GameKeyHandler.field_f.stringWidth(var8);
@@ -329,7 +329,7 @@ final class NodeHashTableIterator implements Iterator {
         if (GameKeyHandler.field_f.stringWidth(SpriteState.field_D.toString()) <= var5Lifetime1) {
           return true;
         }
-        w.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
+        VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', -1 + SpriteState.field_D.length(), SpriteState.field_D);
         return true;
     }
 

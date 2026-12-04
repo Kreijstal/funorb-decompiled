@@ -80,7 +80,7 @@ final class JaggrabClient implements Runnable {
         this.field_c = null;
     }
 
-    final PacketBuffer a(int param0) {
+    final PacketBuffer getDownloadedPacket(int param0) {
         if (~this.field_e != param0) {
           return null;
         }
@@ -134,7 +134,7 @@ final class JaggrabClient implements Runnable {
               var3 = var4.getOutputStream();
               var3.write(17);
               var5 = (CharSequence) ((Object) ("JAGGRAB " + this.field_g.getFile() + "\n\n"));
-              var3.write(bo.encodeCp1252Bytes(var5, -711));
+              var3.write(PlayerInputBatch.encodeCp1252Bytes(var5, -711));
               this.field_k = new DataInputStream(var4.getInputStream());
             }
             this.field_j.position = 0;
@@ -193,14 +193,14 @@ final class JaggrabClient implements Runnable {
         RuntimeException decompiledCaughtException = null;
         var3 = Vertigo2.field_L ? 1 : 0;
         try {
-          ProgressMessageDialog.a(BlastEffectRenderer.field_i, 811497217, param0, q.field_x, FrameTimer.field_b, 0, true);
+          ProgressMessageDialog.a(BlastEffectRenderer.field_i, 811497217, param0, QuickChatPhraseDefinition.field_x, FrameTimer.field_b, 0, true);
           if (param1 != 2) {
             field_f = (Model[]) null;
           }
           for (var2_int = 0; BlastEffectRenderer.field_i > var2_int; var2_int++) {
             DropTargetWidgetContainer.field_I[var2_int + param0] = var2_int;
           }
-          ProgressMessageDialog.a(BlastEffectRenderer.field_i + param0, 811497217, param0 + param0, f.field_y, SoundCache.field_d, param0, false);
+          ProgressMessageDialog.a(BlastEffectRenderer.field_i + param0, 811497217, param0 + param0, RangeMaskTextureFilter.field_y, SoundCache.field_d, param0, false);
           if (BlastEffectRenderer.field_i <= param0) {
             return;
           }

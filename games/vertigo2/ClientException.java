@@ -19,17 +19,17 @@ final class ClientException extends RuntimeException {
         UiPanel stackIn_21_0 = null;
         int stackIn_21_1 = 0;
         boolean stackIn_22_2 = false;
-        km.i(202);
+        CachedNoisePermutation.i(202);
         if (rp.field_a >= 0) {
-          bf.field_c.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(rp.field_a)}, IntrusiveNode.field_b, 126);
+          LoginFlowResources.field_c.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(rp.field_a)}, IntrusiveNode.field_b, 126);
         } else {
-          bf.field_c.field_S = null;
+          LoginFlowResources.field_c.field_S = null;
         }
         stackIn_9_0 = ca.field_h;
         stackIn_9_1 = param0 ^ 0;
         stackIn_10_2 = (param3) && (!param2) && (!ce.field_c) && (null == BezierTexturePrimitive.field_j) && (MultiplayerRejectionOverlayState.field_d == null);
         ((UiPanel) (Object) stackIn_9_0).a(stackIn_9_1, stackIn_10_2);
-        stackIn_16_0 = ud.field_A;
+        stackIn_16_0 = QuickChatCategoryDefinition.field_A;
         stackIn_16_1 = 0;
         stackIn_17_2 = (param3) && (!param2) && (!ce.field_c) && (BezierTexturePrimitive.field_j == null) && (null == MultiplayerRejectionOverlayState.field_d);
         ((UiPanel) (Object) stackIn_16_0).a(stackIn_16_1, stackIn_17_2);
@@ -42,17 +42,17 @@ final class ClientException extends RuntimeException {
           LevelCamera.field_v = true;
         }
         if (0 != b.field_h.field_tb && (DirectByteStorage.field_g ||
-          !(q.field_y <= 0) ||
-          !(fn.field_z < 2) &&
+          !(QuickChatPhraseDefinition.field_y <= 0) ||
+          !(HashNoiseTextureFilter.field_z < 2) &&
           UiPanel.field_eb[12])) {
           ah.a((byte) -50, param1);
         }
         if (la.field_f.field_tb != 0) {
           if (rc.field_a.length == 1 &&
-            w.field_z != rc.field_a[0]) {
-            w.field_z = rc.field_a[0];
+            VerticalGradientTextureFilter.field_z != rc.field_a[0]) {
+            VerticalGradientTextureFilter.field_z = rc.field_a[0];
           }
-          PasswordValidator.a(SecondaryNodeHashTable.field_c, w.field_z, param1, param0 - 101, true, 0);
+          PasswordValidator.a(SecondaryNodeHashTable.field_c, VerticalGradientTextureFilter.field_z, param1, param0 - 101, true, 0);
         }
         if (param0 != gb.field_c.field_tb) {
           ce.field_c = false;
@@ -148,19 +148,19 @@ final class ClientException extends RuntimeException {
           var7 = 0;
           var8 = 0;
           if (BezierTexturePrimitive.field_j != null && (null != sf.field_f ||
-            te.field_D != null ||
+            ConstantColorTextureFilter.field_D != null ||
             null != SectorCacheStore.field_e ||
             MouseWheelInput.field_b != null)) {
-            for (var9 = 0; ol.field_A > var9; var9++) {
+            for (var9 = 0; BrickPatternTextureFilter.field_A > var9; var9++) {
               var10_int = BezierTexturePrimitive.field_j.field_fc[var9] & 255;
               if (sf.field_f != null &&
                 sf.field_f[var9] != null &&
                 sf.field_f[var9][var10_int]) {
                 var5_int = 1;
               }
-              if (te.field_D != null &&
-                null != te.field_D[var9]) {
-                var11_int = te.field_D[var9][var10_int];
+              if (ConstantColorTextureFilter.field_D != null &&
+                null != ConstantColorTextureFilter.field_D[var9]) {
+                var11_int = ConstantColorTextureFilter.field_D[var9][var10_int];
                 if (var6 < var11_int) {
                   var6 = var11_int;
                 }
@@ -351,7 +351,7 @@ final class ClientException extends RuntimeException {
             var25Lifetime1 = var24;
             if (var24 != null) {
               var25_intLifetime1 = var13.field_Qb.field_z.lineCount(var24, var13.field_Fb + (-NetworkArchiveRequest.field_G - NetworkArchiveRequest.field_G));
-              var13.field_Qb.field_U = var13.field_Ub * 256 / lp.field_D;
+              var13.field_Qb.field_U = var13.field_Ub * 256 / ConstantMonochromeTextureFilter.field_D;
               var13.field_Qb.field_S = var24;
               var13.field_Qb.a(125, -(NetworkArchiveRequest.field_G * 2) + var13.field_Fb, Archive.field_f * var25_intLifetime1, var20, NetworkArchiveRequest.field_G);
               var20 = var20 + Archive.field_f * var25_intLifetime1;
@@ -393,10 +393,10 @@ final class ClientException extends RuntimeException {
                 } else {
                   if (var7 <= var13.field_Mb) {
                     if (var6 > var13.field_Rb) {
-                      var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21, Integer.toString(var6)}, ud.field_t, 62);
+                      var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21, Integer.toString(var6)}, QuickChatCategoryDefinition.field_t, 62);
                     } else {
                       if (0 != (~var13.field_Kb & var8)) {
-                        var26_int = ib.a(var8 & ~var13.field_Kb, (byte) 79);
+                        var26_int = BitAndTextureDimensions.highestOneBit(var8 & ~var13.field_Kb, (byte) 79);
                         var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, qn.field_o, -22);
                         if (0 < var26_int &&
                           ToggleButton.field_H != null &&
@@ -411,7 +411,7 @@ final class ClientException extends RuntimeException {
                     if (var26_int == 1) {
                       var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21}, jc.field_c, 4);
                     }
-                    var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21, Integer.toString(var26_int)}, fa.field_p, -15);
+                    var25Lifetime2 = Vertigo2.substituteIndexedPlaceholders(new String[]{var21, Integer.toString(var26_int)}, QueuedPlayerSlot.field_p, -15);
                   }
                 }
               } else {
@@ -428,7 +428,7 @@ final class ClientException extends RuntimeException {
                   } else {
                     if (var6 <= var13.field_Rb) {
                       if (0 != (var8 & ~var13.field_Kb)) {
-                        var26_int = ib.a(~var13.field_Kb & var8, (byte) 79);
+                        var26_int = BitAndTextureDimensions.highestOneBit(~var13.field_Kb & var8, (byte) 79);
                         var25Lifetime2 = fm.field_f;
                         if (var26_int > 0 &&
                           null != ToggleButton.field_H &&
@@ -452,7 +452,7 @@ final class ClientException extends RuntimeException {
                 var26 = var31_refLifetime1;
                 var26 = null;
                 var27Lifetime1 = 0;
-                for (var28_int = 0; ol.field_A > var28_int; var28_int++) {
+                for (var28_int = 0; BrickPatternTextureFilter.field_A > var28_int; var28_int++) {
                   var29 = BezierTexturePrimitive.field_j.field_fc[var28_int] & 255;
                   var30 = 0;
                   if (sf.field_f != null &&
@@ -461,9 +461,9 @@ final class ClientException extends RuntimeException {
                     !var13.field_Zb) {
                     var30 = 1;
                   }
-                  if (te.field_D != null &&
-                    te.field_D[var28_int] != null) {
-                    var31_int = te.field_D[var28_int][var29];
+                  if (ConstantColorTextureFilter.field_D != null &&
+                    ConstantColorTextureFilter.field_D[var28_int] != null) {
+                    var31_int = ConstantColorTextureFilter.field_D[var28_int][var29];
                     if (var31_int != 0 &&
                       !DirectByteStorage.field_g &&
                       !var13.field_Zb) {
@@ -491,7 +491,7 @@ final class ClientException extends RuntimeException {
                     var30 = 1;
                   }
                   if (var30 != 0) {
-                    var31_refLifetime2 = "<col=A00000>" + md.field_C[var28_int] + "</col>";
+                    var31_refLifetime2 = "<col=A00000>" + RandomLineTextureFilter.field_C[var28_int] + "</col>";
                     var26 = var31_refLifetime2;
                     var25Lifetime2 = var26;
                     var26 = var31_refLifetime2;
@@ -508,7 +508,7 @@ final class ClientException extends RuntimeException {
                 if (vd.field_d == param1 &&
                   LevelCamera.isLocalPlayerLobbyHost(false)) {
                   if (var27Lifetime1 == 0) {
-                    var25Lifetime2 = var35 + "<br>" + Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var26)}, mq.field_u, 38);
+                    var25Lifetime2 = var35 + "<br>" + Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var26)}, StatefulWidgetRenderer.field_u, 38);
                   } else {
                     var25Lifetime2 = var35 + "<br>" + lb.field_f + (String) (var26);
                   }
@@ -516,7 +516,7 @@ final class ClientException extends RuntimeException {
                   if (var27Lifetime1 != 0) {
                     var25Lifetime2 = var35 + "<br>" + LabeledWidgetContainer.field_G + (String) (var26);
                   } else {
-                    var25Lifetime2 = var35 + "<br>" + Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var26)}, in.field_d, -114);
+                    var25Lifetime2 = var35 + "<br>" + Vertigo2.substituteIndexedPlaceholders(new String[]{(String) (var26)}, ChatHistoryAndClientUi.field_d, -114);
                   }
                 }
                 if (vd.field_d == param1 &&

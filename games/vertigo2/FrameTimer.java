@@ -14,13 +14,13 @@ abstract class FrameTimer {
         if (param0 < -46) {
           CanvasInputAndViewportState.field_b = param2;
           DiskCacheWorker.field_c = param1;
-          vg.field_d = param3;
+          BitmapFontAndDateSupport.field_d = param3;
           return;
         }
         field_c = (java.awt.Image) null;
         CanvasInputAndViewportState.field_b = param2;
         DiskCacheWorker.field_c = param1;
-        vg.field_d = param3;
+        BitmapFontAndDateSupport.field_d = param3;
     }
 
     abstract int advanceTicks(boolean param0, long param1);
@@ -33,27 +33,27 @@ abstract class FrameTimer {
         }
         try {
           ArchiveIndex.field_m = true;
-          ap.field_c = param2;
-          ba.field_a = param3;
+          CanvasInputAndMusicPatchSupport.field_c = param2;
+          BirthDateValidationStatus.field_a = param3;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ug.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final static wp a(String param0, byte param1) {
+    final static DomainValidationStatus a(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String[] var3 = null;
         String[] var4 = null;
         int var5 = 0;
         String var6 = null;
-        wp var7 = null;
+        DomainValidationStatus var7 = null;
         int var8 = 0;
-        wp stackIn_4_0 = null;
-        wp stackIn_7_0 = null;
-        wp stackIn_10_0 = null;
-        wp stackIn_17_0 = null;
-        wp stackIn_20_0 = null;
+        DomainValidationStatus stackIn_4_0 = null;
+        DomainValidationStatus stackIn_7_0 = null;
+        DomainValidationStatus stackIn_10_0 = null;
+        DomainValidationStatus stackIn_17_0 = null;
+        DomainValidationStatus stackIn_20_0 = null;
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -81,7 +81,7 @@ abstract class FrameTimer {
           var5 = 0;
           while (true) {
             if (var4.length <= var5) {
-              stackIn_20_0 = UiPanel.b(var3[var3.length - 1], 0);
+              stackIn_20_0 = UiPanel.rejectNumericEmailDomainSuffix(var3[var3.length - 1], 0);
               return stackIn_20_0;
             }
             var6 = var4[var5];

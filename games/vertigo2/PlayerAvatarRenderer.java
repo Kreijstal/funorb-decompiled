@@ -6,8 +6,8 @@ final class PlayerAvatarRenderer extends LevelRenderable {
     private Model field_i;
     private Model field_h;
     int field_w;
-    private wg field_n;
-    private wg field_u;
+    private ModelAnimationPlayer field_n;
+    private ModelAnimationPlayer field_u;
     static String field_o;
     private boolean field_f;
     private int field_E;
@@ -115,8 +115,8 @@ final class PlayerAvatarRenderer extends LevelRenderable {
         if (null != this.field_t) {
           var3 = new Model(this.field_t, false, false, false, false);
           var2Lifetime1 = var3;
-          var3.field_c = rr.field_D;
-          var3.field_o = lf.field_A[6];
+          var3.field_c = KaleidoscopeTextureFilter.field_D;
+          var3.field_o = HorizontalGradientTextureFilter.field_A[6];
           var2Lifetime1.field_D = AccountFormValue.field_b;
           var2Lifetime1.clearGeometryCaches();
           return var2Lifetime1;
@@ -147,8 +147,8 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           }
           var6_int = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param4, ua.field_e);
           var7 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param1, ua.field_e);
-          var8 = TextHotspotBounds.a((byte) -14, ib.field_a, param5, ap.field_e);
-          var9 = TextHotspotBounds.a((byte) -14, ib.field_a, param0, ap.field_e);
+          var8 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param5, CanvasInputAndMusicPatchSupport.field_e);
+          var9 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param0, CanvasInputAndMusicPatchSupport.field_e);
           for (var10 = var6_int; var7 >= var10; var10++) {
             ki.a(-112, var8, vl.field_e[var10], var9, param3);
           }
@@ -192,7 +192,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
             return;
           }
           this.field_g = 0;
-          this.field_n.a(ap.field_b[param0], (byte) 71);
+          this.field_n.startAnimation(CanvasInputAndMusicPatchSupport.field_b[param0], (byte) 71);
           this.field_r = true;
           this.field_l = param0;
           return;
@@ -202,7 +202,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
         }
         if (23 == param0) {
           this.field_g = 0;
-          this.field_n.a(ap.field_b[param0], (byte) 71);
+          this.field_n.startAnimation(CanvasInputAndMusicPatchSupport.field_b[param0], (byte) 71);
           this.field_r = true;
           this.field_l = param0;
           return;
@@ -312,7 +312,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
             }
           }
           this.field_g = 0;
-          this.field_n.a(ap.field_b[param0], (byte) 71);
+          this.field_n.startAnimation(CanvasInputAndMusicPatchSupport.field_b[param0], (byte) 71);
           this.field_r = true;
           this.field_l = param0;
           return;
@@ -342,7 +342,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
         int var12 = 0;
         var12 = Vertigo2.field_L ? 1 : 0;
         try {
-          this.field_n.c(-660903963);
+          this.field_n.tickAnimation(-660903963);
           this.field_r = this.field_r | this.field_n.field_d;
           var3_int = param0.getPlayerPhase(-1);
           if (param1 >= -36) {
@@ -350,7 +350,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
           }
           stackIn_8_1 = (param0.hasJetpackCharge(true)) || (9 == var3_int);
           this.field_y = stackIn_8_1;
-          this.field_u.c(-660903963);
+          this.field_u.tickAnimation(-660903963);
           this.field_g = this.field_g + 1;
           stackIn_11_1 = this.field_r;
           stackIn_12_2 = (this.field_y) && (this.field_u.field_d);
@@ -401,7 +401,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                   var5 = 1;
                   if (!param0.field_G &&
                     !this.field_y && (var7 == 1 ||
-                    ol.field_B == 1)) {
+                    BrickPatternTextureFilter.field_B == 1)) {
                     gm.a(2, (byte) -55);
                     this.requestAvatarAnimation(20, (byte) -36);
                     var8_int = param0.getSignedPaintRemaining(-1);
@@ -530,7 +530,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
             if (var3_int != 8 &&
               var3_int != 6) {
               if (this.field_l == 17 &&
-                this.field_n.a(-72)) {
+                this.field_n.isAnimationFinished(-72)) {
                 this.requestAvatarAnimation(18, (byte) -36);
               }
               if (var5 == 0) {
@@ -579,7 +579,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
                   return;
                 }
                 if (var7 > -10 && (this.field_l == 15 ||
-                  8 == this.field_l) && this.field_n.a(-80)) {
+                  8 == this.field_l) && this.field_n.isAnimationFinished(-80)) {
                   if (param0.field_X == -50) {
                     this.requestAvatarAnimation(16, (byte) -36);
                     return;
@@ -674,11 +674,11 @@ final class PlayerAvatarRenderer extends LevelRenderable {
             this.field_l != 17 &&
             this.field_l != 18 &&
             4 != this.field_l) {
-            this.field_u.a(this.field_B, -875079928);
+            this.field_u.applyCurrentAnimationFrame(this.field_B, -875079928);
           }
           this.field_B.field_q = var3;
           this.field_B.field_d = var2;
-          this.field_n.a(this.field_B, -875079928);
+          this.field_n.applyCurrentAnimationFrame(this.field_B, -875079928);
           this.field_B.field_d = var2;
           this.field_B.field_q = var3;
           mj.a(this.field_w, this.field_z, this.field_E, this.field_s, nf.field_q, (byte) -81, this.field_x);
@@ -771,7 +771,7 @@ final class PlayerAvatarRenderer extends LevelRenderable {
     final void resetAvatarAnimation(int param0) {
         this.field_g = 0;
         int var2 = -37 / ((-83 - param0) / 40);
-        this.field_n.a(ap.field_b[0], (byte) 75);
+        this.field_n.startAnimation(CanvasInputAndMusicPatchSupport.field_b[0], (byte) 75);
         this.field_f = false;
         this.field_l = 0;
         this.field_v = 0;
@@ -779,9 +779,9 @@ final class PlayerAvatarRenderer extends LevelRenderable {
 
     PlayerAvatarRenderer() {
         this.field_B = new Model(4096, 4096, 0, true, true, true, false, false);
-        this.field_n = new wg();
-        this.field_u = new wg();
-        this.field_u.a(ap.field_b[27], (byte) 87);
+        this.field_n = new ModelAnimationPlayer();
+        this.field_u = new ModelAnimationPlayer();
+        this.field_u.startAnimation(CanvasInputAndMusicPatchSupport.field_b[27], (byte) 87);
         this.field_l = -1;
         this.requestAvatarAnimation(0, (byte) -36);
     }

@@ -66,7 +66,7 @@ final class AlternateAccountNameLoginRequest extends AccountNameLoginRequest {
             param0.field_q == BezierTexturePrimitive.field_j.a((byte) -38)) {
             if (!hj.field_b) {
               var9 = un.field_Lb;
-              var10 = up.field_D;
+              var10 = WeaveTextureFilter.field_D;
               var9.field_n.a(var10, 14, 0);
             }
             var11 = un.field_Lb;

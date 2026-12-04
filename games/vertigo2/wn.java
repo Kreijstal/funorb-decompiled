@@ -279,14 +279,14 @@ final class wn {
           if (param2.field_M == null) {
             param2.field_M = new IntrusiveDeque();
           }
-          if (se.field_A == null) {
-            se.field_A = new SecondaryNodeHashTable(64);
+          if (SlopeMagnitudeTextureFilter.field_A == null) {
+            SlopeMagnitudeTextureFilter.field_A = new SecondaryNodeHashTable(64);
           }
           if (param0 >= -43) {
             wn.c(-19);
           }
-          if (jn.field_g == null) {
-            jn.field_g = new SecondaryNodeHashTable(64);
+          if (QuickChatPhraseArchive.field_g == null) {
+            QuickChatPhraseArchive.field_g = new SecondaryNodeHashTable(64);
           }
           vj.field_d = param2.field_M;
           PlayerListAndMusicLoadingResources.field_a = param1.field_M;
@@ -312,11 +312,11 @@ final class wn {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (null == nb.field_A) {
+          if (null == CrossPatternTextureFilter.field_A) {
             return false;
           }
           if (param1 == 0) {
-            stackIn_10_0 = !(param0.toLowerCase().indexOf(nb.field_A.toLowerCase()) < 0);
+            stackIn_10_0 = !(param0.toLowerCase().indexOf(CrossPatternTextureFilter.field_A.toLowerCase()) < 0);
             return stackIn_10_0;
           }
           return false;
@@ -459,7 +459,7 @@ final class wn {
               uh.field_Wb.writeByte(16, -53);
               uh.field_Wb.position = uh.field_Wb.position + 1;
               var9 = uh.field_Wb.position;
-              mq.a(jm.field_H, uh.field_Wb, lp.field_E, 12, UiWidget.field_x);
+              StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, uh.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
               uh.field_Wb.patchByteLength((byte) -97, uh.field_Wb.position - var9);
             } else {
               var9 = 0;
@@ -472,7 +472,7 @@ final class wn {
               UiWidget.field_x.writeCircumfixedString(684868900, var14);
               UiWidget.field_x.writeCircumfixedString(684868900, var8);
               var15 = (CharSequence) ((Object) param4);
-              UiWidget.field_x.writeCircumfixedString(684868900, rr.a(-99, var15));
+              UiWidget.field_x.writeCircumfixedString(684868900, KaleidoscopeTextureFilter.a(-99, var15));
               UiWidget.field_x.writeShort(param1, -1783);
               UiWidget.field_x.writeByte(param3, 80);
               UiWidget.field_x.writeByte(var9, 100);
@@ -484,10 +484,10 @@ final class wn {
                 var11_ref_String = "";
               }
               uh.field_Wb.writeString((byte) 0, var11_ref_String);
-              mq.a(jm.field_H, uh.field_Wb, lp.field_E, 12, UiWidget.field_x);
+              StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, uh.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
               uh.field_Wb.patchShortLength((byte) -120, -var10 + uh.field_Wb.position);
             }
-            lf.d(106, -1);
+            HorizontalGradientTextureFilter.d(106, -1);
             ProxyAuthenticationRequiredException.field_d = SecondaryNodeHashTable.field_b;
           }
           if (SecondaryNodeHashTable.field_b == ProxyAuthenticationRequiredException.field_d &&
@@ -502,7 +502,7 @@ final class wn {
               if (248 == var9Lifetime1) {
                 CrossfadingMidiPcmStream.setAppletStartupMarker(LoginPanel.getActiveApplet((byte) -77), 11514);
                 nk.field_Kb = BirthDateChatEnableForm.field_K;
-                rm.b((byte) 117);
+                TileTextureFilter.b((byte) 117);
                 LobbyAndLoginResources.field_d = false;
                 stackIn_30_0 = var9Lifetime1;
                 return stackIn_30_0;
@@ -513,7 +513,7 @@ final class wn {
                 ca.field_b = -1;
               } else {
                 AccountNameLoginRequest.a(ArchiveNetworkClient.c(1), (byte) -104);
-                mr.field_a = new Boolean(CachedMaterialTextureSource.a(SoundCache.field_f, 67));
+                mr.field_a = new Boolean(CachedMaterialTextureSource.readAccountResponseFlag(SoundCache.field_f, 67));
                 SoundCache.field_f.position = 0;
               }
             }
@@ -528,7 +528,7 @@ final class wn {
                 for (var12 = 0; var12 < var11; var12++) {
                   AgeValidator.field_m[var12] = SoundCache.field_f.readCircumfixedString(true);
                 }
-                rm.b((byte) -106);
+                TileTextureFilter.b((byte) -106);
                 LobbyAndLoginResources.field_d = false;
                 stackIn_44_0 = 100 + var11;
                 return stackIn_44_0;
@@ -545,7 +545,7 @@ final class wn {
                 be.writeAppletSettingsCookie(var9_ref_String, -1, LoginPanel.getActiveApplet((byte) 106));
               }
             }
-            rm.b((byte) 95);
+            TileTextureFilter.b((byte) 95);
             LobbyAndLoginResources.field_d = false;
             stackIn_55_0 = lc.field_f;
             return stackIn_55_0;
@@ -553,9 +553,9 @@ final class wn {
           if (null == lo.field_k) {
             if (LobbyAndLoginResources.field_d) {
               if (DraggableWidgetContainer.getElapsedConnectionMillis(false) <= 30000L) {
-                nk.field_Kb = ba.field_c;
+                nk.field_Kb = BirthDateValidationStatus.field_c;
               } else {
-                nk.field_Kb = tf.field_m;
+                nk.field_Kb = ChatPacketAndOverlaySupport.field_m;
               }
               LobbyAndLoginResources.field_d = false;
               stackIn_63_0 = 249;

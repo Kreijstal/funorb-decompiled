@@ -3,7 +3,7 @@
  */
 final class BlastEffectRenderer {
     private int field_d;
-    private wg field_f;
+    private ModelAnimationPlayer field_f;
     static int field_i;
     private int field_b;
     private int[][] field_a;
@@ -33,19 +33,19 @@ final class BlastEffectRenderer {
         SoftwareModelMesh var6 = null;
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (this.field_f.a(-128)) {
+          if (this.field_f.isAnimationFinished(-128)) {
             return;
           }
           if (this.field_b < 20) {
             for (var3_int = 0; var3_int < 100; var3_int++) {
-              jn.a(param0, this.field_j[var3_int][2] >> 4, LevelRenderer.field_o, this.field_j[var3_int][1] >> 4, 128, sf.field_b.field_t << 2, this.field_j[var3_int][0] >> 4, 10, sf.field_b.field_y << 2);
+              QuickChatPhraseArchive.a(param0, this.field_j[var3_int][2] >> 4, LevelRenderer.field_o, this.field_j[var3_int][1] >> 4, 128, sf.field_b.field_t << 2, this.field_j[var3_int][0] >> 4, 10, sf.field_b.field_y << 2);
             }
           } else {
             if (this.field_b <= 50) {
               var5 = 0;
               var3_int = var5;
               while (var5 < 100) {
-                jn.a(param0, this.field_j[var5][2] >> 4, LevelRenderer.field_o, this.field_j[var5][1] >> 4, 80 - (this.field_b * 4 - 128), sf.field_b.field_t << 2, this.field_j[var5][0] >> 4, 10, sf.field_b.field_y << 2);
+                QuickChatPhraseArchive.a(param0, this.field_j[var5][2] >> 4, LevelRenderer.field_o, this.field_j[var5][1] >> 4, 80 - (this.field_b * 4 - 128), sf.field_b.field_t << 2, this.field_j[var5][0] >> 4, 10, sf.field_b.field_y << 2);
                 var5++;
               }
             }
@@ -54,7 +54,7 @@ final class BlastEffectRenderer {
           if (param1 != -926966430) {
             this.startBlastEffect(-104, -100, -78, -48, (int[][]) null, (byte) 69);
           }
-          var6 = (SoftwareModelMesh) (this.field_f.a(false, false, false, MusicPatchPcmStream.field_r.createModelMesh(110, 1560, 10, -10, -5)));
+          var6 = (SoftwareModelMesh) (this.field_f.createAnimatedModelCopy(false, false, false, MusicPatchPcmStream.field_r.createModelMesh(110, 1560, 10, -10, -5)));
           var6.drawTransformed(param0, this.field_e);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -102,7 +102,7 @@ final class BlastEffectRenderer {
             this.field_c[var11].setDebrisModelAndPosition(param4[var11][1], param4[var11][3], param4[var11][0], param4[var11][2], -107, this.field_f);
             var11++;
           }
-          this.field_f.a(ap.field_b[26], (byte) 78);
+          this.field_f.startAnimation(CanvasInputAndMusicPatchSupport.field_b[26], (byte) 78);
           this.field_b = 0;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "cq.C(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ')');
@@ -122,7 +122,7 @@ final class BlastEffectRenderer {
         if (param0 != 68) {
           this.startBlastEffect(55, 9, -77, -47, (int[][]) null, (byte) -61);
         }
-        this.field_f.c(-660903963);
+        this.field_f.tickAnimation(-660903963);
         if (this.field_b > 6) {
           for (var2 = 0; var2 < 100; var2++) {
             dupTemp$0 = this.field_a[var2];
@@ -156,7 +156,7 @@ final class BlastEffectRenderer {
         this.field_a = new int[100][2];
         this.field_j = new int[100][3];
         this.field_b = 50;
-        this.field_f = new wg();
+        this.field_f = new ModelAnimationPlayer();
         this.field_c = new BlastDebrisModel[9];
         for (var1 = 0; var1 < this.field_c.length; var1++) {
           this.field_c[var1] = new BlastDebrisModel();

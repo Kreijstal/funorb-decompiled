@@ -17,7 +17,7 @@ final class fo {
           return;
         }
         if (this.field_b == 6) {
-          wh.field_D = null;
+          SpriteImageTextureFilter.field_D = null;
         }
         if (this.field_b == 5) {
           PlayerContextMenuResources.field_e = null;
@@ -79,7 +79,7 @@ final class fo {
         int var2Lifetime1;
         var4 = Vertigo2.field_L ? 1 : 0;
         if (!ProxyAuthenticationRequiredException.field_b &&
-          !kj.field_C) {
+          !FlipTextureFilter.field_C) {
           while (NodeHashTableIterator.a(false)) {
             if (DebouncedFieldValidator.field_f != 13) {
               this.d((byte) 106);
@@ -93,7 +93,7 @@ final class fo {
               continue;
             }
             if ((1 != this.field_b ||
-              ln.field_d == null) &&
+              LobbyAndRasterUtilities.field_d == null) &&
               (this.field_b != 2 &&
               22 != this.field_b &&
               this.field_b != 3 &&
@@ -125,10 +125,10 @@ final class fo {
                     if (4 == RegistrationAgreementPane.field_O) {
                       continue;
                     }
-                    gj.a((byte) 116, false, RegistrationAgreementPane.field_O, RegistrationAgreementPane.field_O);
+                    MaskBlendTextureFilter.a((byte) 116, false, RegistrationAgreementPane.field_O, RegistrationAgreementPane.field_O);
                     continue;
                   }
-                  gj.a((byte) -65, false, RegistrationAgreementPane.field_O, RegistrationAgreementPane.field_O);
+                  MaskBlendTextureFilter.a((byte) -65, false, RegistrationAgreementPane.field_O, RegistrationAgreementPane.field_O);
                   continue;
                 }
                 this.a(true, (byte) -66, false, 0);
@@ -138,10 +138,10 @@ final class fo {
                 an.field_c = true;
                 lc.field_d = false;
               }
-              gj.a((byte) 116, false, LevelRenderer.field_n, 0);
+              MaskBlendTextureFilter.a((byte) 116, false, LevelRenderer.field_n, 0);
               continue;
             }
-            gj.a((byte) 116, false, LevelRenderer.field_n, -1);
+            MaskBlendTextureFilter.a((byte) 116, false, LevelRenderer.field_n, -1);
           }
           this.field_a.updatePointerSelection((byte) -29, this.a(31, PacketBuffer.field_n, gb.field_d), this.a(121, ModalDialogHost.field_N, MultiplayerLobbyState.field_e));
           if (this.field_a.selectedIndex != -1) {
@@ -168,14 +168,14 @@ final class fo {
                   EmailAndPasswordLoginRequest.field_f = FullscreenFocusCanvas.field_d.field_t;
                   gm.a(29, (byte) -55);
                 }
-                if (tf.field_l != null &&
+                if (ChatPacketAndOverlaySupport.field_l != null &&
                   lb.field_d != null) {
-                  tf.field_l.advancePreviewRenderState(lb.field_d, 0, -88);
+                  ChatPacketAndOverlaySupport.field_l.advancePreviewRenderState(lb.field_d, 0, -88);
                 }
               } else {
-                if (tf.field_l != null &&
+                if (ChatPacketAndOverlaySupport.field_l != null &&
                   lb.field_d != null) {
-                  tf.field_l.advancePreviewRenderState(lb.field_d, 0, -88);
+                  ChatPacketAndOverlaySupport.field_l.advancePreviewRenderState(lb.field_d, 0, -88);
                 }
               }
               FullscreenFocusCanvas.field_d.b(false);
@@ -191,31 +191,31 @@ final class fo {
                   mh.field_a = true;
                 }
                 var2Lifetime1 = DiskCacheWorker.field_l;
-                for (var3 = 0; var3 < ap.field_d.field_k.length; var3++) {
-                  stackIn_57_0 = ap.field_d.field_y;
+                for (var3 = 0; var3 < CanvasInputAndMusicPatchSupport.field_d.field_k.length; var3++) {
+                  stackIn_57_0 = CanvasInputAndMusicPatchSupport.field_d.field_y;
                   stackIn_57_1 = var3;
                   stackIn_58_2 = !(var2Lifetime1 < var3);
                   stackIn_57_0[stackIn_57_1] = stackIn_58_2;
                 }
-                if (ap.field_d.field_t >= 0) {
-                  if (ap.field_d.field_t <= var2Lifetime1 &&
-                    ap.field_d.field_t != EmailAndPasswordLoginRequest.field_f) {
-                    TextLineMetrics.field_b.loadLevel((byte) 74, ap.field_d.field_t, kn.field_h[0][ap.field_d.field_t]);
-                    EmailAndPasswordLoginRequest.field_f = ap.field_d.field_t;
+                if (CanvasInputAndMusicPatchSupport.field_d.field_t >= 0) {
+                  if (CanvasInputAndMusicPatchSupport.field_d.field_t <= var2Lifetime1 &&
+                    CanvasInputAndMusicPatchSupport.field_d.field_t != EmailAndPasswordLoginRequest.field_f) {
+                    TextLineMetrics.field_b.loadLevel((byte) 74, CanvasInputAndMusicPatchSupport.field_d.field_t, kn.field_h[0][CanvasInputAndMusicPatchSupport.field_d.field_t]);
+                    EmailAndPasswordLoginRequest.field_f = CanvasInputAndMusicPatchSupport.field_d.field_t;
                     gm.a(29, (byte) -55);
                   }
-                  if (tf.field_l != null &&
+                  if (ChatPacketAndOverlaySupport.field_l != null &&
                     TextLineMetrics.field_b != null) {
-                    tf.field_l.advancePreviewRenderState(TextLineMetrics.field_b, 0, -109);
+                    ChatPacketAndOverlaySupport.field_l.advancePreviewRenderState(TextLineMetrics.field_b, 0, -109);
                   }
                 } else {
-                  if (tf.field_l != null &&
+                  if (ChatPacketAndOverlaySupport.field_l != null &&
                     TextLineMetrics.field_b != null) {
-                    tf.field_l.advancePreviewRenderState(TextLineMetrics.field_b, 0, -109);
+                    ChatPacketAndOverlaySupport.field_l.advancePreviewRenderState(TextLineMetrics.field_b, 0, -109);
                   }
                 }
-                ap.field_d.b(false);
-                if (!(!ap.field_d.c(85))) {
+                CanvasInputAndMusicPatchSupport.field_d.b(false);
+                if (!(!CanvasInputAndMusicPatchSupport.field_d.c(85))) {
                   this.a(true, (byte) -74, true, 1);
                 }
               }
@@ -241,9 +241,9 @@ final class fo {
         if (param0 != 380) {
           field_d = false;
         }
-        MatchSession var5 = LevelRenderer.field_b ? ln.field_d.field_D : AccountCreationResultPanel.field_pb.field_D;
+        MatchSession var5 = LevelRenderer.field_b ? LobbyAndRasterUtilities.field_d.field_D : AccountCreationResultPanel.field_pb.field_D;
         MatchSession var2 = var5;
-        int var3 = LevelRenderer.field_b ? ln.field_d.field_B : -1;
+        int var3 = LevelRenderer.field_b ? LobbyAndRasterUtilities.field_d.field_B : -1;
         if (var5.getWinningPlayerIndex((byte) 115) < 0) {
           DefaultTextWidgetRenderer.field_s.a(go.field_d, 16777215, -1, 320, 350, 2);
         } else {
@@ -296,12 +296,12 @@ final class fo {
 
     private final void d(int param0) {
         TextureDrawingPrimitive.a(92, 20, 110, 360, 310);
-        if (!ag.b(49)) {
+        if (!QuickChatMenuBuilder.b(49)) {
           this.g(2);
         } else {
           this.c((byte) 109);
         }
-        String var2 = !ag.b(49) ? GameplayScreen.field_O : vg.field_b;
+        String var2 = !QuickChatMenuBuilder.b(49) ? GameplayScreen.field_O : BitmapFontAndDateSupport.field_b;
         MusicPatchPcmStream.a(36, 32 + DefaultTextWidgetRenderer.field_s.a(param0 - 11058, var2), 425, -(DefaultTextWidgetRenderer.field_s.a(param0 - 11058, var2) / 2) - 16 + 320, 73, 100);
         DefaultTextWidgetRenderer.field_s.a(var2, 16777215, -1, 320, 450, 2);
         if (param0 != 11059) {
@@ -322,11 +322,11 @@ final class fo {
         }
         boolean decompiledFrameRemainder0 = true;
         if (fm.field_d < SocketConnector.field_c[GameKeyHandler.field_d]) {
-          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 120, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, fa.field_r, -123), 210);
+          DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 120, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, QueuedPlayerSlot.field_r, -123), 210);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-36, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -121), 460, 240, 16777215, -1);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-99, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, or.field_g, -20), 460, 260, 16777215, -1);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-65, true, false, -fm.field_d + SocketConnector.field_c[GameKeyHandler.field_d])}, to.field_f, -120), 460, 280, 65280, -1);
-          if (te.field_B[GameKeyHandler.field_d] < fm.field_d) {
+          if (ConstantColorTextureFilter.field_B[GameKeyHandler.field_d] < fm.field_d) {
             if (fm.field_d <= sf.field_e[GameKeyHandler.field_d]) {
               if (SocketConnector.field_c[GameKeyHandler.field_d] > sf.field_e[GameKeyHandler.field_d]) {
                 ArchiveNetworkClient.field_c.drawString(hd.field_h, 180, 240, 16777215, -1);
@@ -340,12 +340,12 @@ final class fo {
               decompiledFrameRemainder0 = false;
             }
             else {
-              if (bp.field_E[GameKeyHandler.field_d] < fm.field_d) {
+              if (DisplacementTextureFilter.field_E[GameKeyHandler.field_d] < fm.field_d) {
                 var2Lifetime2 = -24 % ((33 - param0) / 60);
                 decompiledFrameRemainder0 = false;
               }
               else {
-                if (SocketConnector.field_c[GameKeyHandler.field_d] <= bp.field_E[GameKeyHandler.field_d]) {
+                if (SocketConnector.field_c[GameKeyHandler.field_d] <= DisplacementTextureFilter.field_E[GameKeyHandler.field_d]) {
                   ArchiveNetworkClient.field_c.drawString(HuffmanCodec.field_c, 180, 240, 16777215, -1);
                   hh.field_a.drawOpaque(208, 256);
                 } else {
@@ -355,7 +355,7 @@ final class fo {
               }
             }
           } else {
-            if (te.field_B[GameKeyHandler.field_d] < SocketConnector.field_c[GameKeyHandler.field_d]) {
+            if (ConstantColorTextureFilter.field_B[GameKeyHandler.field_d] < SocketConnector.field_c[GameKeyHandler.field_d]) {
               ArchiveNetworkClient.field_c.drawString(hd.field_h, 180, 240, 16777215, -1);
               MouseWheelInput.field_c.drawOpaque(208, 256);
             } else {
@@ -366,14 +366,14 @@ final class fo {
         } else {
           DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 124, -1, 180, Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(1 + GameKeyHandler.field_d)}, Bzip2State.field_k, -11), 210);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-89, true, false, fm.field_d)}, AlphaWidgetContainer.field_L, -127), 460, 240, 16777215, -1);
-          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-72, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, he.field_t, 62), 460, 260, 16777215, -1);
+          ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-72, true, false, (int) SocketConnector.field_c[GameKeyHandler.field_d])}, ProceduralTextureGraph.field_t, 62), 460, 260, 16777215, -1);
           ArchiveNetworkClient.field_c.drawRightAligned(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-48, true, false, fm.field_d - SocketConnector.field_c[GameKeyHandler.field_d])}, ValidationStatusIcon.field_K, 39), 460, 280, 16711680, -1);
           ArchiveNetworkClient.field_c.drawString(HuffmanCodec.field_c, 180, 240, 16777215, -1);
-          if (SocketConnector.field_c[GameKeyHandler.field_d] <= te.field_B[GameKeyHandler.field_d]) {
+          if (SocketConnector.field_c[GameKeyHandler.field_d] <= ConstantColorTextureFilter.field_B[GameKeyHandler.field_d]) {
             MouseWheelInput.field_c.drawOpaque(208, 256);
           } else {
             if (sf.field_e[GameKeyHandler.field_d] < SocketConnector.field_c[GameKeyHandler.field_d]) {
-              if (SocketConnector.field_c[GameKeyHandler.field_d] <= bp.field_E[GameKeyHandler.field_d]) {
+              if (SocketConnector.field_c[GameKeyHandler.field_d] <= DisplacementTextureFilter.field_E[GameKeyHandler.field_d]) {
                 hh.field_a.drawOpaque(208, 256);
               }
             } else {
@@ -468,18 +468,18 @@ final class fo {
           stackIn_32_0 = ConfirmedEmailAvailabilityValidator.field_q;
         }
         var7Lifetime1 = stackIn_32_0;
-        if (ag.b(49)) {
+        if (QuickChatMenuBuilder.b(49)) {
           var8 = 240 + NameSuggestionsPanel.field_F[this.field_b] >> 1;
-          DefaultTextWidgetRenderer.field_s.a(vg.field_b, 16777215, -1, 320, var8, 2);
+          DefaultTextWidgetRenderer.field_s.a(BitmapFontAndDateSupport.field_b, 16777215, -1, 320, var8, 2);
         }
         if (var7Lifetime1 != -1) {
-          if (!ag.b(49)) {
+          if (!QuickChatMenuBuilder.b(49)) {
             var8Lifetime1 = DefaultTextWidgetRenderer.field_s.field_c + DefaultTextWidgetRenderer.field_s.field_g;
             DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 115, -1, 250, BlastDebrisModel.field_i[var7Lifetime1], 240);
             stackIn_40_0 = ((1 << var7Lifetime1 & var5) == 0) ? 0 : 1;
             var9 = stackIn_40_0;
             if (var9 != 0) {
-              DefaultTextWidgetRenderer.field_s.a(16725760, (byte) 84, -1, 250, wj.field_a, 10 + var8Lifetime1 + 240);
+              DefaultTextWidgetRenderer.field_s.a(16725760, (byte) 84, -1, 250, AchievementLabelsAndKeyboardState.field_a, 10 + var8Lifetime1 + 240);
             } else {
               DefaultTextWidgetRenderer.field_s.a(16725760, (byte) 91, -1, 250, UiPanel.field_Z, 240 + var8Lifetime1 + 10);
             }
@@ -514,7 +514,7 @@ final class fo {
             }
           }
         } else {
-          if (!ag.b(49)) {
+          if (!QuickChatMenuBuilder.b(49)) {
             DefaultTextWidgetRenderer.field_s.a(ProgressMessageDialog.field_hb, 16777215, -1, 320, 240, 2);
           }
         }
@@ -580,13 +580,13 @@ final class fo {
           DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -27, 16777215, var6, -1, Integer.toString(1 + param1.getLevelIndex(-6133)));
           var6 += 20;
           if (!PacketBuffer.field_q) {
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 103, -1, var4, w.field_B, var6);
+            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 103, -1, var4, VerticalGradientTextureFilter.field_B, var6);
             DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 - 25, 16777215, var6, -1, Integer.toString(param1.field_h));
             var6 += 20;
             DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 74, -1, var4, sg.field_c, var6);
             DefaultTextWidgetRenderer.field_s.a(var4 + var5, -32, 16777215, var6, -1, Integer.toString(param1.getLocalTilesPainted(-89)));
             var6 += 20;
-            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 90, -1, var4, km.field_u, var6);
+            DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 90, -1, var4, CachedNoisePermutation.field_u, var6);
             DefaultTextWidgetRenderer.field_s.a(var5 + var4, param0 ^ -53, 16777215, var6, -1, Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-39, false, false, param1.field_q)}, tn.field_g, param0 + 22));
             var6 += 20;
           } else {
@@ -659,7 +659,7 @@ final class fo {
           return true;
         }
         if (param0 == 1 &&
-          (null == ln.field_d || ln.field_d.field_D.field_r.field_f[0].isOutOfLives((byte) 117))) {
+          (null == LobbyAndRasterUtilities.field_d || LobbyAndRasterUtilities.field_d.field_D.field_r.field_f[0].isOutOfLives((byte) 117))) {
           return false;
         }
         return true;
@@ -673,7 +673,7 @@ final class fo {
     }
 
     private final void b(int param0) {
-        DefaultTextWidgetRenderer.field_s.a(vg.field_b, 16777215, -1, 320, 220 + (DefaultTextWidgetRenderer.field_s.field_j + 120), 2);
+        DefaultTextWidgetRenderer.field_s.a(BitmapFontAndDateSupport.field_b, 16777215, -1, 320, 220 + (DefaultTextWidgetRenderer.field_s.field_j + 120), 2);
         if (param0 < 106) {
           this.d((byte) 58);
         }
@@ -773,7 +773,7 @@ final class fo {
           }
         } else {
           if (var4 == 30) {
-            var5 = var21 + te.field_H[m.field_B];
+            var5 = var21 + ConstantColorTextureFilter.field_H[GrayscaleAverageTextureFilter.field_B];
           }
         }
         var6 = DefaultTextWidgetRenderer.field_s.a(1, var5);
@@ -788,7 +788,7 @@ final class fo {
         var11 = -var7 + var8;
         var12 = mn.field_o;
         if (param1) {
-          var12 = ln.field_b;
+          var12 = LobbyAndRasterUtilities.field_b;
         }
         if (!this.b(param0, (byte) 111) ||
           (14 == var4 &&
@@ -897,7 +897,7 @@ final class fo {
         var4Lifetime1 = var3;
         var3Lifetime1 = var4Lifetime1;
         TextureDrawingPrimitive.a(63, 332, 270, 274, 150);
-        DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 76, -1, 348, ni.field_c, DefaultTextWidgetRenderer.field_s.field_j + 280);
+        DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 76, -1, 348, QuickChatAndAccountResources.field_c, DefaultTextWidgetRenderer.field_s.field_j + 280);
         DefaultTextWidgetRenderer.field_s.a(580, -34, 16777215, DefaultTextWidgetRenderer.field_s.field_j + 280, -1, LobbyAndChatMessages.field_f);
         if (RegistrationAgreementPane.field_J.field_s) {
           if (RegistrationAgreementPane.field_J.field_x != null) {
@@ -978,7 +978,7 @@ final class fo {
           return;
         }
         if (LevelRenderer.field_b) {
-          stackIn_6_0 = ln.field_d.field_D;
+          stackIn_6_0 = LobbyAndRasterUtilities.field_d.field_D;
         } else {
           stackIn_6_0 = AccountCreationResultPanel.field_pb.field_D;
         }
@@ -987,22 +987,22 @@ final class fo {
         if (!LevelRenderer.field_b) {
           stackIn_9_0 = -1;
         } else {
-          stackIn_9_0 = ln.field_d.field_B;
+          stackIn_9_0 = LobbyAndRasterUtilities.field_d.field_B;
         }
         var3 = stackIn_9_0;
         if (0 == var3) {
           if (0 == var7.getWinningPlayerIndex((byte) 116)) {
-            ea.field_d[2].draw(-(ea.field_d[2].field_x / 2) + 320, 0);
+            GameOverlayResources.field_d[2].draw(-(GameOverlayResources.field_d[2].field_x / 2) + 320, 0);
           } else {
             if (var7.getWinningPlayerIndex((byte) 116) != 1) {
-              ea.field_d[4].draw(320 - ea.field_d[4].field_x / 2, 0);
+              GameOverlayResources.field_d[4].draw(320 - GameOverlayResources.field_d[4].field_x / 2, 0);
             } else {
-              ea.field_d[3].draw(-(ea.field_d[3].field_x / 2) + 320, 0);
+              GameOverlayResources.field_d[3].draw(-(GameOverlayResources.field_d[3].field_x / 2) + 320, 0);
             }
           }
         } else {
           if (var3 != 1) {
-            ea.field_d[6].draw(-(ea.field_d[6].field_x / 2) + 320, 0);
+            GameOverlayResources.field_d[6].draw(-(GameOverlayResources.field_d[6].field_x / 2) + 320, 0);
             var4 = var7.field_w[0];
             var5 = var7.field_w[1];
             if (var7.getWinningPlayerIndex((byte) 106) == 0) {
@@ -1016,12 +1016,12 @@ final class fo {
             }
           } else {
             if (var7.getWinningPlayerIndex((byte) 114) == 1) {
-              ea.field_d[2].draw(-(ea.field_d[2].field_x / 2) + 320, 0);
+              GameOverlayResources.field_d[2].draw(-(GameOverlayResources.field_d[2].field_x / 2) + 320, 0);
             } else {
               if (var7.getWinningPlayerIndex((byte) 123) == 0) {
-                ea.field_d[3].draw(320 - ea.field_d[3].field_x / 2, 0);
+                GameOverlayResources.field_d[3].draw(320 - GameOverlayResources.field_d[3].field_x / 2, 0);
               } else {
-                ea.field_d[4].draw(-(ea.field_d[4].field_x / 2) + 320, 0);
+                GameOverlayResources.field_d[4].draw(-(GameOverlayResources.field_d[4].field_x / 2) + 320, 0);
               }
             }
           }
@@ -1091,7 +1091,7 @@ final class fo {
 
     private final void g(int param0) {
         int stackIn_3_0 = 0;
-        s stackIn_15_0 = null;
+        LeaderboardRequest stackIn_15_0 = null;
         wn stackIn_22_0;
         int stackIn_22_1;
         int stackIn_22_2;
@@ -1101,7 +1101,7 @@ final class fo {
         String stackIn_23_6;
         String var2;
         int var3;
-        s var4;
+        LeaderboardRequest var4;
         int var5;
         String[] var6_ref_String__;
         int var6;
@@ -1147,7 +1147,7 @@ final class fo {
             var2 = b.field_f;
           } else {
             if (null != var4.field_x) {
-              DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 95, -1, 48, ni.field_c, 120 + DefaultTextWidgetRenderer.field_s.field_j);
+              DefaultTextWidgetRenderer.field_s.a(16777215, (byte) 95, -1, 48, QuickChatAndAccountResources.field_c, 120 + DefaultTextWidgetRenderer.field_s.field_j);
               stackIn_22_0 = DefaultTextWidgetRenderer.field_s;
               stackIn_22_1 = 360;
               stackIn_22_2 = -19;
@@ -1160,7 +1160,7 @@ final class fo {
                 stackIn_23_6 = dl.field_a;
               }
               ((wn) (Object) stackIn_22_0).a(stackIn_22_1, stackIn_22_2, stackIn_22_3, stackIn_22_4, stackIn_22_5, stackIn_23_6);
-              var2 = ej.field_b;
+              var2 = SavedLoginMethod.field_b;
               var13 = var2;
               var13Lifetime1 = var2;
               var6_ref_String__ = var4.field_x[var5];
@@ -1263,7 +1263,7 @@ final class fo {
         if (var5 != 21 &&
           var5 != 20 &&
           this.field_a.isActivationRequested(84)) {
-          e.a(on.field_b[0][0], false);
+          WidgetAppearance.playSoundEffect(on.field_b[0][0], false);
         }
         if (FullscreenFocusCanvas.field_d.field_t >= 0) {
           stackIn_11_0 = FullscreenFocusCanvas.field_d.field_t;
@@ -1278,28 +1278,28 @@ final class fo {
               if (var8 == 28) {
                 if (this.field_a.isActivationRequested(84)) {
                   var8 = param2 ? 1 : 0;
-                  gj.a((byte) 79, var8 != 0, LevelRenderer.field_n, -3);
+                  MaskBlendTextureFilter.a((byte) 79, var8 != 0, LevelRenderer.field_n, -3);
                 }
               } else {
                 if (35 == var8) {
                   if (!(!this.field_a.isActivationRequested(84))) {
                     var8 = param2 ? 1 : 0;
-                    gj.a((byte) -60, var8 != 0, LevelRenderer.field_n, -7);
+                    MaskBlendTextureFilter.a((byte) -60, var8 != 0, LevelRenderer.field_n, -7);
                   }
                   break regionExit1;
                 }
                 if (32 == var8) {
                   if (!(!this.field_a.isActivationRequested(84))) {
-                    if (ag.b(49)) {
+                    if (QuickChatMenuBuilder.b(49)) {
                       SoundCache.a(23);
                     } else {
-                      jm.field_E = new PlayerState[1];
-                      jm.field_E[0] = new PlayerState(0, false, 0, false, false, false);
-                      TextLineMetrics.field_b = new LevelSimulation(3, jm.field_E, false, false);
-                      if (ap.field_d.field_t < 0) {
+                      ColorGradientTextureFilter.field_E = new PlayerState[1];
+                      ColorGradientTextureFilter.field_E[0] = new PlayerState(0, false, 0, false, false, false);
+                      TextLineMetrics.field_b = new LevelSimulation(3, ColorGradientTextureFilter.field_E, false, false);
+                      if (CanvasInputAndMusicPatchSupport.field_d.field_t < 0) {
                         stackIn_81_0 = 0;
                       } else {
-                        stackIn_81_0 = ap.field_d.field_t;
+                        stackIn_81_0 = CanvasInputAndMusicPatchSupport.field_d.field_t;
                       }
                       var8 = stackIn_81_0;
                       TextLineMetrics.field_b.loadLevel((byte) 63, var8, kn.field_h[0][var8]);
@@ -1308,10 +1308,10 @@ final class fo {
                       } else {
                         var9_ref_String = PacketBuffer.field_o;
                       }
-                      tf.field_l = new LevelRenderer(0, 1, new String[]{var9_ref_String});
+                      ChatPacketAndOverlaySupport.field_l = new LevelRenderer(0, 1, new String[]{var9_ref_String});
                       mh.field_a = false;
                       var10 = param2 ? 1 : 0;
-                      gj.a((byte) 55, var10 != 0, LevelRenderer.field_n, 19);
+                      MaskBlendTextureFilter.a((byte) 55, var10 != 0, LevelRenderer.field_n, 19);
                     }
                   }
                   break regionExit1;
@@ -1319,40 +1319,40 @@ final class fo {
                 if (33 == var8) {
                   if (!(!this.field_a.isActivationRequested(84))) {
                     var8 = param2 ? 1 : 0;
-                    gj.a((byte) -51, var8 != 0, LevelRenderer.field_n, -6);
+                    MaskBlendTextureFilter.a((byte) -51, var8 != 0, LevelRenderer.field_n, -6);
                   }
                   break regionExit1;
                 }
                 if (var8 == 34) {
                   if (!(!this.field_a.isActivationRequested(84))) {
-                    if (!ag.b(49)) {
+                    if (!QuickChatMenuBuilder.b(49)) {
                       var8 = param2 ? 1 : 0;
-                      gj.a((byte) 124, var8 != 0, LevelRenderer.field_n, 21);
+                      MaskBlendTextureFilter.a((byte) 124, var8 != 0, LevelRenderer.field_n, 21);
                     } else {
-                      jm.field_E = new PlayerState[1];
-                      jm.field_E[0] = new PlayerState(0, false, 0, false, false, false);
-                      lb.field_d = new LevelSimulation(0, jm.field_E, false, false);
+                      ColorGradientTextureFilter.field_E = new PlayerState[1];
+                      ColorGradientTextureFilter.field_E[0] = new PlayerState(0, false, 0, false, false, false);
+                      lb.field_d = new LevelSimulation(0, ColorGradientTextureFilter.field_E, false, false);
                       lb.field_d.loadLevel((byte) -51, var6, kn.field_h[0][var6]);
                       if (null == ValidationStatusWidget.field_V) {
                         var8_ref_String = PacketBuffer.field_o;
                       } else {
                         var8_ref_String = ValidationStatusWidget.field_V;
                       }
-                      tf.field_l = new LevelRenderer(0, 1, new String[]{var8_ref_String});
+                      ChatPacketAndOverlaySupport.field_l = new LevelRenderer(0, 1, new String[]{var8_ref_String});
                       var9 = param2 ? 1 : 0;
-                      gj.a((byte) -87, var9 != 0, LevelRenderer.field_n, 13);
+                      MaskBlendTextureFilter.a((byte) -87, var9 != 0, LevelRenderer.field_n, 13);
                     }
                   }
                   break regionExit1;
                 }
                 if (var8 == 1) {
                   if (!(!this.field_a.isActivationRequested(84))) {
-                    if (ag.b(49)) {
+                    if (QuickChatMenuBuilder.b(49)) {
                       var8 = 0;
                       MusicPatchPcmStream.a(true, (byte) 127, var8, param2, HuffmanCodec.field_g);
                     } else {
                       var8 = param2 ? 1 : 0;
-                      gj.a((byte) 70, var8 != 0, LevelRenderer.field_n, -4);
+                      MaskBlendTextureFilter.a((byte) 70, var8 != 0, LevelRenderer.field_n, -4);
                     }
                   }
                   break regionExit1;
@@ -1360,7 +1360,7 @@ final class fo {
                 if (var8 == 2) {
                   if (!(!this.field_a.isActivationRequested(84))) {
                     var8 = param2 ? 1 : 0;
-                    gj.a((byte) -90, var8 != 0, LevelRenderer.field_n, -1);
+                    MaskBlendTextureFilter.a((byte) -90, var8 != 0, LevelRenderer.field_n, -1);
                   }
                   break regionExit1;
                 }
@@ -1372,14 +1372,14 @@ final class fo {
                       lc.field_d = false;
                     }
                     var8 = param2 ? 1 : 0;
-                    gj.a((byte) -74, var8 != 0, LevelRenderer.field_n, 0);
+                    MaskBlendTextureFilter.a((byte) -74, var8 != 0, LevelRenderer.field_n, 0);
                   }
                   break regionExit1;
                 }
                 if (var8 == 24) {
                   if (this.field_a.isActivationRequested(84)) {
                     var8 = param2 ? 1 : 0;
-                    gj.a((byte) 114, var8 != 0, LevelRenderer.field_n, 0);
+                    MaskBlendTextureFilter.a((byte) 114, var8 != 0, LevelRenderer.field_n, 0);
                     SectorCacheStore.field_f = true;
                   }
                 } else {
@@ -1388,7 +1388,7 @@ final class fo {
                       if (!(!this.field_a.isActivationRequested(84))) {
                         TextureDrawingPrimitive.field_b = 0;
                         var8 = param2 ? 1 : 0;
-                        gj.a((byte) 33, var8 != 0, LevelRenderer.field_n, 7);
+                        MaskBlendTextureFilter.a((byte) 33, var8 != 0, LevelRenderer.field_n, 7);
                       }
                       break regionExit1;
                     }
@@ -1396,13 +1396,13 @@ final class fo {
                       if (this.field_a.isActivationRequested(84)) {
                         var8 = RegistrationAgreementPane.field_O;
                         var9Lifetime1 = param2 ? 1 : 0;
-                        gj.a((byte) 46, var9Lifetime1 != 0, LevelRenderer.field_n, var8);
+                        MaskBlendTextureFilter.a((byte) 46, var9Lifetime1 != 0, LevelRenderer.field_n, var8);
                       }
                     } else {
                       if (var8 == 4) {
                         if (!(!this.field_a.isActivationRequested(84))) {
                           var8 = param2 ? 1 : 0;
-                          gj.a((byte) -90, var8 != 0, LevelRenderer.field_n, 6);
+                          MaskBlendTextureFilter.a((byte) -90, var8 != 0, LevelRenderer.field_n, 6);
                         }
                         break regionExit1;
                       }
@@ -1410,10 +1410,10 @@ final class fo {
                         if (!(!this.field_a.isActivationRequested(84))) {
                           if (9 != this.field_b) {
                             var8 = param2 ? 1 : 0;
-                            gj.a((byte) -127, var8 != 0, LevelRenderer.field_n, 5);
+                            MaskBlendTextureFilter.a((byte) -127, var8 != 0, LevelRenderer.field_n, 5);
                           } else {
                             var8 = param2 ? 1 : 0;
-                            gj.a((byte) 92, var8 != 0, LevelRenderer.field_n, 5);
+                            MaskBlendTextureFilter.a((byte) 92, var8 != 0, LevelRenderer.field_n, 5);
                           }
                         }
                         break regionExit1;
@@ -1457,11 +1457,11 @@ final class fo {
                         }
                         if ((var7 != 0)) {
                           if (this.field_a.isPointerHeld((byte) 85) &&
-                            ProxyAuthenticationRequiredException.field_f <= dc.field_O) {
+                            ProxyAuthenticationRequiredException.field_f <= CellularNoiseTextureFilter.field_O) {
                             break regionExit2;
                           }
-                          e.a(on.field_b[0][0], false);
-                          dc.field_O = ProxyAuthenticationRequiredException.field_f + 20;
+                          WidgetAppearance.playSoundEffect(on.field_b[0][0], false);
+                          CellularNoiseTextureFilter.field_O = ProxyAuthenticationRequiredException.field_f + 20;
                         }
                         break regionExit1;
                       }
@@ -1502,8 +1502,8 @@ final class fo {
                       }
                       if (6 == var8) {
                         if (!(!this.field_a.isActivationRequested(84))) {
-                          if (dc.field_L != null) {
-                            cp.a((byte) 125);
+                          if (CellularNoiseTextureFilter.field_L != null) {
+                            FullscreenAndNameEntrySupport.a((byte) 125);
                           } else {
                             SocketConnector.a(9790, param2);
                           }
@@ -1512,9 +1512,9 @@ final class fo {
                       }
                       if (var8 == 30) {
                         if (!(!this.field_a.isActivationRequested(84))) {
-                          var8 = m.field_B;
+                          var8 = GrayscaleAverageTextureFilter.field_B;
                           var8++;
-                          if (te.field_H.length <= var8) {
+                          if (ConstantColorTextureFilter.field_H.length <= var8) {
                             var8 = 0;
                           }
                           BitPacketBuffer.k(-32460, var8);
@@ -1524,9 +1524,9 @@ final class fo {
                       if (var8 != 9) {
                         if (var8 == 10) {
                           if (!(!this.field_a.isActivationRequested(84))) {
-                            ln.field_d.a(-101);
+                            LobbyAndRasterUtilities.field_d.a(-101);
                             var8 = param2 ? 1 : 0;
-                            gj.a((byte) 94, var8 != 0, LevelRenderer.field_n, -1);
+                            MaskBlendTextureFilter.a((byte) 94, var8 != 0, LevelRenderer.field_n, -1);
                           }
                           break regionExit1;
                         }
@@ -1535,10 +1535,10 @@ final class fo {
                             if (27 == var8) {
                               if (this.field_a.isActivationRequested(84) ||
                                 param0) {
-                                if (null == ln.field_d) {
+                                if (null == LobbyAndRasterUtilities.field_d) {
                                   stackIn_201_0 = AccountCreationResultPanel.field_pb;
                                 } else {
-                                  stackIn_201_0 = ln.field_d;
+                                  stackIn_201_0 = LobbyAndRasterUtilities.field_d;
                                 }
                                 var13 = stackIn_201_0;
                                 var8_ref_tr = var13;
@@ -1554,7 +1554,7 @@ final class fo {
                                   lc.field_d = false;
                                   an.field_c = true;
                                   var9Lifetime1 = param2 ? 1 : 0;
-                                  gj.a((byte) -124, var9Lifetime1 != 0, LevelRenderer.field_n, 19);
+                                  MaskBlendTextureFilter.a((byte) -124, var9Lifetime1 != 0, LevelRenderer.field_n, 19);
                                 }
                               }
                             } else {
@@ -1647,7 +1647,7 @@ final class fo {
                                 if (var8 == 29) {
                                   if (!(!this.field_a.isActivationRequested(84))) {
                                     var8 = param2 ? 1 : 0;
-                                    gj.a((byte) 54, var8 != 0, LevelRenderer.field_n, 17);
+                                    MaskBlendTextureFilter.a((byte) 54, var8 != 0, LevelRenderer.field_n, 17);
                                   }
                                   break regionExit1;
                                 }
@@ -1658,7 +1658,7 @@ final class fo {
                                   break regionExit1;
                                 }
                                 var8 = param2 ? 1 : 0;
-                                gj.a((byte) -98, var8 != 0, LevelRenderer.field_n, 18);
+                                MaskBlendTextureFilter.a((byte) -98, var8 != 0, LevelRenderer.field_n, 18);
                                 break regionExit2;
                               }
                             }
@@ -1666,7 +1666,7 @@ final class fo {
                               param0)) {
                               if (LevelRenderer.field_b) {
                                 var8 = param2 ? 1 : 0;
-                                gj.a((byte) 92, var8 != 0, LevelRenderer.field_n, -5);
+                                MaskBlendTextureFilter.a((byte) 92, var8 != 0, LevelRenderer.field_n, -5);
                               }
                               if (!(!PacketBuffer.field_q)) {
                                 bs.a(11, (byte) -47, 0);
@@ -1675,20 +1675,20 @@ final class fo {
                             break regionExit1;
                           }
                           if (this.field_a.isActivationRequested(84)) {
-                            ln.field_d.b(-27588);
+                            LobbyAndRasterUtilities.field_d.b(-27588);
                             var8 = param2 ? 1 : 0;
-                            gj.a((byte) -57, var8 != 0, LevelRenderer.field_n, -1);
+                            MaskBlendTextureFilter.a((byte) -57, var8 != 0, LevelRenderer.field_n, -1);
                           }
                         } else {
                           if (this.field_a.isActivationRequested(84)) {
-                            ln.field_d.b(true);
+                            LobbyAndRasterUtilities.field_d.b(true);
                             var8 = param2 ? 1 : 0;
-                            gj.a((byte) -84, var8 != 0, LevelRenderer.field_n, -1);
+                            MaskBlendTextureFilter.a((byte) -84, var8 != 0, LevelRenderer.field_n, -1);
                           }
                         }
                       } else {
                         if (this.field_a.isActivationRequested(84)) {
-                          ln.field_d.a(2, param2);
+                          LobbyAndRasterUtilities.field_d.a(2, param2);
                           an.field_c = true;
                           lc.field_d = false;
                         }
@@ -1697,7 +1697,7 @@ final class fo {
                   } else {
                     if (this.field_a.isActivationRequested(84)) {
                       var8 = param2 ? 1 : 0;
-                      gj.a((byte) -84, var8 != 0, LevelRenderer.field_n, 8);
+                      MaskBlendTextureFilter.a((byte) -84, var8 != 0, LevelRenderer.field_n, 8);
                     }
                   }
                 }
@@ -1705,13 +1705,13 @@ final class fo {
             }
           } else {
             if (this.field_a.isActivationRequested(84)) {
-              jm.field_E = new PlayerState[1];
-              jm.field_E[0] = new PlayerState(0, false, 0, false, false, false);
-              lb.field_d = new LevelSimulation(0, jm.field_E, false, false);
+              ColorGradientTextureFilter.field_E = new PlayerState[1];
+              ColorGradientTextureFilter.field_E[0] = new PlayerState(0, false, 0, false, false, false);
+              lb.field_d = new LevelSimulation(0, ColorGradientTextureFilter.field_E, false, false);
               lb.field_d.loadLevel((byte) 91, var6, kn.field_h[0][var6]);
-              tf.field_l = new LevelRenderer(0, 1, new String[]{ValidationStatusWidget.field_V});
+              ChatPacketAndOverlaySupport.field_l = new LevelRenderer(0, 1, new String[]{ValidationStatusWidget.field_V});
               var8 = param2 ? 1 : 0;
-              gj.a((byte) 74, var8 != 0, LevelRenderer.field_n, 13);
+              MaskBlendTextureFilter.a((byte) 74, var8 != 0, LevelRenderer.field_n, 13);
             }
           }
         }
@@ -1726,7 +1726,7 @@ final class fo {
         }
         this.field_a.initializeSelection(param1, this.a(110, PacketBuffer.field_n, gb.field_d), param2, (byte) 80);
         qc.field_t = -1;
-        dc.field_O = ProxyAuthenticationRequiredException.field_f;
+        CellularNoiseTextureFilter.field_O = ProxyAuthenticationRequiredException.field_f;
         ConfirmedEmailAvailabilityValidator.field_q = -1;
     }
 
@@ -1754,7 +1754,7 @@ final class fo {
           var3 = Vertigo2.field_L ? 1 : 0;
           if (this.field_b == 0) {
             uq.field_a.draw(-70, 480 - (uq.field_a.field_t + 20));
-            eq.field_F.draw(50, 10);
+            ClampTextureFilter.field_F.draw(50, 10);
             MusicPatchPcmStream.a(this.a(this.field_a.itemCount - 1, (byte) -80) + (this.c(-1 + this.field_a.itemCount, (byte) -116) - (this.a(0, (byte) -80) - 2 * IntrusiveNode.field_f)), this.a(0, -99) + (-this.b(0, 24) + 2 * IntrusiveNode.field_f), this.a(0, (byte) -80) - IntrusiveNode.field_f, this.b(0, param0 ^ -17) - IntrusiveNode.field_f, -101, 150);
           } else {
             if (this.field_b != 17 &&
@@ -1766,38 +1766,38 @@ final class fo {
                 this.field_b != 3 &&
                 this.field_b != 4) {
                 if (13 == this.field_b) {
-                  if (tf.field_l != null &&
+                  if (ChatPacketAndOverlaySupport.field_l != null &&
                     lb.field_d != null) {
                     TriangleRasterizer.setProjectionCenter(450, 240);
-                    tf.field_l.drawLevelSelectionPreview(0, param0 + 223, lb.field_d);
+                    ChatPacketAndOverlaySupport.field_l.drawLevelSelectionPreview(0, param0 + 223, lb.field_d);
                   }
                   TriangleRasterizer.centerProjection();
                   MusicPatchPcmStream.a(320, 280, 100, 30, 86, 150);
                   FullscreenFocusCanvas.field_d.b(param0 + 116);
                 } else {
                   if (19 == this.field_b) {
-                    if (null != tf.field_l &&
+                    if (null != ChatPacketAndOverlaySupport.field_l &&
                       null != TextLineMetrics.field_b) {
                       TriangleRasterizer.setProjectionCenter(545, 160);
-                      tf.field_l.drawAlternateLevelPreview(false, 0, TextLineMetrics.field_b, (byte) 119);
+                      ChatPacketAndOverlaySupport.field_l.drawAlternateLevelPreview(false, 0, TextLineMetrics.field_b, (byte) 119);
                     }
                     TriangleRasterizer.centerProjection();
                     MusicPatchPcmStream.a(320, 280, 100, 30, 75, 150);
-                    ap.field_d.b(2);
+                    CanvasInputAndMusicPatchSupport.field_d.b(2);
                     MusicPatchPcmStream.a(160, 148, 100, 330, 91, 150);
                     if (SocketConnector.field_c != null) {
-                      var2 = SocketConnector.field_c[ap.field_d.field_t];
+                      var2 = SocketConnector.field_c[CanvasInputAndMusicPatchSupport.field_d.field_t];
                       if (null != SocketConnector.field_c &&
-                        ap.field_d.field_t >= 0 &&
-                        ap.field_d.field_t < 50) {
+                        CanvasInputAndMusicPatchSupport.field_d.field_t >= 0 &&
+                        CanvasInputAndMusicPatchSupport.field_d.field_t < 50) {
                         ArchiveNetworkClient.field_c.drawCentred(Vertigo2.substituteIndexedPlaceholders(new String[]{MusicPatchEnvelope.formatElapsedGameTime(-49, true, false, var2)}, AlphaWidgetContainer.field_L, ~param0), 404, 125, 16777215, -1);
                       }
                       MouseWheelInput.field_c.drawScaled(350, 140, 28, 26);
-                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(-42, false, false, te.field_B[ap.field_d.field_t]), 390, 160, 16777215, -1);
+                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(-42, false, false, ConstantColorTextureFilter.field_B[CanvasInputAndMusicPatchSupport.field_d.field_t]), 390, 160, 16777215, -1);
                       kq.field_Kb.drawScaled(350, 175, 28, 26);
-                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(param0 + 1, false, false, sf.field_e[ap.field_d.field_t]), 390, 195, 16777215, -1);
+                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(param0 + 1, false, false, sf.field_e[CanvasInputAndMusicPatchSupport.field_d.field_t]), 390, 195, 16777215, -1);
                       hh.field_a.drawScaled(350, 210, 28, 26);
-                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(-88, false, false, bp.field_E[ap.field_d.field_t]), 390, 230, 16777215, -1);
+                      ArchiveNetworkClient.field_c.drawString(MusicPatchEnvelope.formatElapsedGameTime(-88, false, false, DisplacementTextureFilter.field_E[CanvasInputAndMusicPatchSupport.field_d.field_t]), 390, 230, 16777215, -1);
                     }
                     this.e(-14189);
                   } else {
@@ -1855,7 +1855,7 @@ final class fo {
                       stackIn_35_0 = DefaultTextWidgetRenderer.field_s;
                       stackIn_35_1 = 116;
                       stackIn_36_2 = (0 != TextureDrawingPrimitive.field_e);
-                      ((wn) (Object) stackIn_35_0).a(vi.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_35_1, stackIn_36_2, true, true), 16777215, -1, 320, var2, 2);
+                      ((wn) (Object) stackIn_35_0).a(CampaignScoreSubmission.getAlternativeButtonPromptPrefixWithIntGuard(stackIn_35_1, stackIn_36_2, true, true), 16777215, -1, 320, var2, 2);
                       var2 += 80;
                       stackIn_38_0 = DefaultTextWidgetRenderer.field_s;
                       stackIn_39_1 = (TextureDrawingPrimitive.field_e != 0);
@@ -1913,12 +1913,12 @@ final class fo {
         int var3Lifetime1Lifetime1;
         var9 = Vertigo2.field_L ? 1 : 0;
         TextureDrawingPrimitive.a(78, 20, 100, 600, 320);
-        if (ag.b(49)) {
+        if (QuickChatMenuBuilder.b(49)) {
           this.b(126);
           return;
         }
-        if (wh.field_D == null) {
-          wh.field_D = AnimationSkeleton.requestHighScoreTable(0, 10, (byte) -89, 7);
+        if (SpriteImageTextureFilter.field_D == null) {
+          SpriteImageTextureFilter.field_D = AnimationSkeleton.requestHighScoreTable(0, 10, (byte) -89, 7);
         }
         var2 = 120 + DefaultTextWidgetRenderer.field_s.field_j;
         if (!param0) {
@@ -1926,20 +1926,20 @@ final class fo {
         }
         regionExit1: {
           var3 = 16777215;
-          DefaultTextWidgetRenderer.field_s.a(var3, (byte) 123, -1, 48, ni.field_c, var2 - 10);
-          DefaultTextWidgetRenderer.field_s.a(ej.field_e, var3, -1, RichTextWidget.field_K[0], var2 - 10, 2);
+          DefaultTextWidgetRenderer.field_s.a(var3, (byte) 123, -1, 48, QuickChatAndAccountResources.field_c, var2 - 10);
+          DefaultTextWidgetRenderer.field_s.a(SavedLoginMethod.field_e, var3, -1, RichTextWidget.field_K[0], var2 - 10, 2);
           DefaultTextWidgetRenderer.field_s.a(IntrusiveNodeHashTable.field_h, var3, -1, RichTextWidget.field_K[1], var2 - 10, 2);
           DefaultTextWidgetRenderer.field_s.a(oq.field_D, var3, -1, RichTextWidget.field_K[2], var2 - 10, 2);
           DefaultTextWidgetRenderer.field_s.a(to.field_b, var3, -1, RichTextWidget.field_K[3], -10 + var2, 2);
           DefaultTextWidgetRenderer.field_s.a(YawTransformConfiguration.field_a, var3, -1, RichTextWidget.field_K[4], -10 + var2, 2);
           var2 = 150 + ArchiveNetworkClient.field_c.field_z;
-          if (!wh.field_D.field_v) {
+          if (!SpriteImageTextureFilter.field_D.field_v) {
             var4 = b.field_f;
           } else {
-            if (wh.field_D.field_t != null) {
+            if (SpriteImageTextureFilter.field_D.field_t != null) {
               var4 = LobbyRosterAndAchievementLabels.field_d;
-              var5 = wh.field_D.field_t[vl.field_k];
-              var6 = wh.field_D.field_q[vl.field_k];
+              var5 = SpriteImageTextureFilter.field_D.field_t[vl.field_k];
+              var6 = SpriteImageTextureFilter.field_D.field_q[vl.field_k];
               var7 = 0;
               for (var8 = 0; var8 < 10; var8++) {
                 if (null != var5[var8]) {
@@ -1955,7 +1955,7 @@ final class fo {
               }
               if ((var7 == 0)) {
                 var3Lifetime1Lifetime1 = 16777215;
-                this.a(wh.field_D.field_u, var2, wh.field_D.field_p, (byte) 30, wh.field_D.field_y, -1, ValidationStatusWidget.field_V, var3Lifetime1Lifetime1, wh.field_D.field_s);
+                this.a(SpriteImageTextureFilter.field_D.field_u, var2, SpriteImageTextureFilter.field_D.field_p, (byte) 30, SpriteImageTextureFilter.field_D.field_y, -1, ValidationStatusWidget.field_V, var3Lifetime1Lifetime1, SpriteImageTextureFilter.field_D.field_s);
               }
               break regionExit1;
             }

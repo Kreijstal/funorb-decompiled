@@ -24,7 +24,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
         field_B = null;
     }
 
-    final int[][] b(int param0, int param1) {
+    final int[][] getColorRow(int param0, int param1) {
         int var4 = 0;
         int var5 = 0;
         int[][] var29 = null;
@@ -65,7 +65,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
         return var3;
     }
 
-    final void a(byte param0, int param1, PacketBuffer param2) {
+    final void decodeTextureParameter(byte param0, int param1, PacketBuffer param2) {
         int var4_int = 0;
         boolean stackIn_19_1 = false;
         RuntimeException stackIn_25_0 = null;
@@ -88,7 +88,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
                   this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) FrameTimer.a(param2, 46));
                 } else {
                   if (var6 == 2) {
-                    this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) td.a(false, param2));
+                    this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) td.decodeRectanglePrimitive(false, param2));
                   } else {
                     if (var6 == 3) {
                       this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) EllipsePrimitiveDecoder.decodeEllipsePrimitive((byte) 104, param2));
@@ -96,7 +96,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
                   }
                 }
               } else {
-                this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) lb.a(param2, (byte) 92));
+                this.field_z[var4_int] = (TextureDrawingPrimitive) ((Object) lb.decodeLinePrimitive(param2, (byte) 92));
               }
             }
           } else {
@@ -123,9 +123,9 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
         }
     }
 
-    final int[] c(int param0, int param1) {
+    final int[] getMonochromeRow(int param0, int param1) {
         if (param1 <= 91) {
-          this.b(-13, -62);
+          this.getColorRow(-13, -62);
         }
         int[] var4 = this.field_x.a(param0, (byte) 98);
         int[] var3 = var4;
@@ -156,7 +156,7 @@ final class ShapeDrawingTextureFilter extends TextureOperator {
           var3_int = StripedProgressWidget.field_M;
           var4 = aa.field_Vb;
           RetryAndFullscreenState.setSoftwareRasterTarget(0, param1);
-          ec.a(CrossfadingMidiPcmStream.field_x, 0, rm.field_z, 0, (byte) -16);
+          WavePatternTextureFilter.a(CrossfadingMidiPcmStream.field_x, 0, TileTextureFilter.field_z, 0, (byte) -16);
           if (this.field_z != null) {
             for (var5 = 0; this.field_z.length > var5; var5++) {
               var6 = this.field_z[var5];

@@ -89,12 +89,12 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         if (param0 <= 59) {
           field_rb = (String) null;
         }
-        stackIn_6_0 = (null != lo.field_k) && (bm.field_I == ProxyAuthenticationRequiredException.field_d);
+        stackIn_6_0 = (null != lo.field_k) && (LinearRemapTextureFilter.field_I == ProxyAuthenticationRequiredException.field_d);
         return stackIn_6_0;
     }
 
     final void showAccountCreationConnectionFailure(int param0) {
-        this.showAccountCreationResult(fn.createAccountErrorResult(248, true, DateInputWidget.field_J), true, -120);
+        this.showAccountCreationResult(HashNoiseTextureFilter.createAccountErrorResult(248, true, DateInputWidget.field_J), true, -120);
         if (param0 != 16614) {
           AccountCreationResultPanel.isGameConnectionInActiveState(56);
         }
@@ -153,13 +153,13 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
           if (!param0.success) {
             if (!this.field_ub) {
               if (param0.statusCode != 5) {
-                var5.addActionButton(ap.field_f, -1, -61);
+                var5.addActionButton(CanvasInputAndMusicPatchSupport.field_f, -1, -61);
               } else {
-                var5.addActionButton(jb.field_A, 11, -123);
+                var5.addActionButton(HslAdjustmentTextureFilter.field_A, 11, -123);
                 var5.addActionButton(RegistrationAndRespawnUi.field_b, 17, -50);
               }
             } else {
-              var5.addListenerButton(vi.field_x, (WidgetEventListener) (this), -116);
+              var5.addListenerButton(CampaignScoreSubmission.field_x, (WidgetEventListener) (this), -116);
             }
             if (param0.statusCode == 3) {
               var5.addActionButton(PlayerAvatarRenderer.field_o, 7, -33);
@@ -168,14 +168,14 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
                 this.replaceContent(false, var5);
                 return;
               }
-              var5.addActionButton(hm.field_H, 9, -26);
+              var5.addActionButton(BumpLightingTextureFilter.field_H, 9, -26);
             }
           } else {
             if (param0.field_i) {
               this.replaceContent(false, new RegistrationAgreementPane(this));
               return;
             }
-            var5.addListenerButton(vi.field_x, (WidgetEventListener) (this), -110);
+            var5.addListenerButton(CampaignScoreSubmission.field_x, (WidgetEventListener) (this), -110);
           }
           this.replaceContent(false, var5);
           return;

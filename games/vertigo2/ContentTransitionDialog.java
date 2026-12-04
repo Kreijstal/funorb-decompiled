@@ -64,7 +64,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
             return stackIn_2_0;
           }
           var6 = param0.getFileIdByName(var5_int, param4, 117);
-          stackIn_4_0 = vg.a(var5_int, var6, param1 ^ -13, param0, param2);
+          stackIn_4_0 = BitmapFontAndDateSupport.loadBitmapFontById(var5_int, var6, param1 ^ -13, param0, param2);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

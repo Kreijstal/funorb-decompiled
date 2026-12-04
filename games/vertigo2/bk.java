@@ -37,7 +37,7 @@ final class bk {
         var10 = Vertigo2.field_L ? 1 : 0;
         try {
           var1_int = qp.field_d - TextHotspotBounds.field_o;
-          TextHotspotBounds.field_o = ni.field_a - (var1_int >> 1);
+          TextHotspotBounds.field_o = QuickChatAndAccountResources.field_a - (var1_int >> 1);
           qp.field_d = var1_int + TextHotspotBounds.field_o;
           if (param0 >= -90) {
             return;
@@ -49,10 +49,10 @@ final class bk {
             if (var4 < 0) {
               var5 = DiskCacheWorker.field_c;
             } else {
-              if (var4 == kg.field_G.selectedIndex) {
+              if (var4 == FractalNoiseTextureFilter.field_G.selectedIndex) {
                 var5 = CanvasInputAndViewportState.field_b;
               } else {
-                var5 = vg.field_d;
+                var5 = BitmapFontAndDateSupport.field_d;
               }
             }
             var6 = MusicPatch.field_y[var3];
@@ -60,25 +60,25 @@ final class bk {
             stackIn_12_1 = var6;
             stackIn_13_2 = !(0 > var4);
             var7 = RadialSelectorWidget.measureSelectedFontTextWidth(stackIn_12_0, stackIn_12_1, stackIn_13_2);
-            var8 = -(var7 >> 1) + ni.field_a;
+            var8 = -(var7 >> 1) + QuickChatAndAccountResources.field_a;
             if (0 <= var4) {
               var2 = var2 + vo.field_y;
-              if (kg.field_G.selectedIndex != var4) {
+              if (FractalNoiseTextureFilter.field_G.selectedIndex != var4) {
                 stackIn_18_0 = od.field_Jb;
               } else {
                 stackIn_18_0 = td.field_a;
               }
               var9 = stackIn_18_0;
               if (var9 != null) {
-                var9.a(ml.field_v + (eb.field_h << 1), -hc.field_a + var8, var2, (hc.field_a << 1) + var7, -59);
+                var9.a(ml.field_v + (eb.field_h << 1), -AppletNavigationSupport.field_a + var8, var2, (AppletNavigationSupport.field_a << 1) + var7, -59);
               }
               var2 = var2 + eb.field_h;
             }
             if (var4 >= 0) {
-              hd.field_f.drawString(var6, var8, hq.field_r + var2, var5, -1);
+              hd.field_f.drawString(var6, var8, SpriteSheetLoader.field_r + var2, var5, -1);
               var2 = var2 + (ml.field_v + vo.field_y + eb.field_h);
             } else {
-              oc.field_s.drawString(var6, var8, jm.field_G + var2, var5, -1);
+              oc.field_s.drawString(var6, var8, ColorGradientTextureFilter.field_G + var2, var5, -1);
               var2 = var2 + ResignationAndConnectionState.field_a;
             }
           }
@@ -98,7 +98,7 @@ final class bk {
         }
     }
 
-    final static Sprite[] a(int param0, int param1, Archive param2, int param3) {
+    final static Sprite[] loadSpriteFramesById(int param0, int param1, Archive param2, int param3) {
         RuntimeException var4 = null;
         Archive var5 = null;
         Object stackIn_4_0 = null;
@@ -110,9 +110,9 @@ final class bk {
         try {
           if (param3 != -2724) {
             var5 = (Archive) null;
-            bk.a(-14, -96, (Archive) null, 39);
+            bk.loadSpriteFramesById(-14, -96, (Archive) null, 39);
           }
-          if (hq.a(124, param0, param1, param2)) {
+          if (SpriteSheetLoader.decodeSpriteSheetFromArchive(124, param0, param1, param2)) {
             stackIn_6_0 = IsaacCipher.createSpritesFromDecodedPixels(param3 + 2846);
             return stackIn_6_0;
           }

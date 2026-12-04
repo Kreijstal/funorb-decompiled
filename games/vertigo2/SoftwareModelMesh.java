@@ -1336,8 +1336,8 @@ final class SoftwareModelMesh extends ModelMesh {
               }
               if (param1 &&
                 this.isPointInTriangleBounds(RandomAccessCacheFile.field_h + TriangleRasterizer.field_l, SpriteState.field_E + TriangleRasterizer.field_e, field_cb[var9], field_cb[var10], field_cb[var11], var12, var13, var14_int)) {
-                fieldTemp$13 = ec.field_C;
-                ec.field_C = ec.field_C + 1;
+                fieldTemp$13 = WavePatternTextureFilter.field_C;
+                WavePatternTextureFilter.field_C = WavePatternTextureFilter.field_C + 1;
                 un.field_Mb[fieldTemp$13] = param2;
                 param1 = false;
               }

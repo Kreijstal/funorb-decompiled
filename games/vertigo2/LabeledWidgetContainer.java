@@ -96,11 +96,11 @@ final class LabeledWidgetContainer extends WidgetWrapper {
     }
 
     final static void showClientLoadingProgress(int param0, boolean param1, float param2, String param3) {
-        if (null == bb.field_F) {
-          bb.field_F = new ProgressDialog(AccountServiceResult.field_e, SocketArchiveNetworkClient.field_t);
-          AccountServiceResult.field_e.showDialog(bb.field_F, 0);
+        if (null == SelectiveColorScaleTextureFilter.field_F) {
+          SelectiveColorScaleTextureFilter.field_F = new ProgressDialog(AccountServiceResult.field_e, SocketArchiveNetworkClient.field_t);
+          AccountServiceResult.field_e.showDialog(SelectiveColorScaleTextureFilter.field_F, 0);
         }
-        bb.field_F.setProgress(param2, 4210752, param1, param3);
+        SelectiveColorScaleTextureFilter.field_F.setProgress(param2, 4210752, param1, param3);
         if (param0 != 1) {
           return;
         }
@@ -250,7 +250,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
               if (LevelCamera.isLocalPlayerLobbyHost(false)) {
                 NumericDateInputWidget.field_S = qn.field_z;
               } else {
-                NumericDateInputWidget.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, e.field_e, 77);
+                NumericDateInputWidget.field_S = Vertigo2.substituteIndexedPlaceholders(new String[]{BezierTexturePrimitive.field_j.field_Nb}, WidgetAppearance.field_e, 77);
               }
             }
           }
@@ -336,9 +336,9 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 }
               } else {
                 if (var6Lifetime2 != 0) {
-                  kg.field_y = kg.field_y ^ var6Lifetime2;
+                  FractalNoiseTextureFilter.field_y = FractalNoiseTextureFilter.field_y ^ var6Lifetime2;
                 } else {
-                  kg.field_y = 0;
+                  FractalNoiseTextureFilter.field_y = 0;
                 }
               }
             }
@@ -349,11 +349,11 @@ final class LabeledWidgetContainer extends WidgetWrapper {
             } else {
               if (var6Lifetime2 != 0) {
                 stackIn_118_0 = var28;
-                stackIn_119_1 = ((var6Lifetime2 & kg.field_y) != 0);
+                stackIn_119_1 = ((var6Lifetime2 & FractalNoiseTextureFilter.field_y) != 0);
                 stackIn_118_0.field_V = stackIn_119_1;
               } else {
                 stackIn_114_0 = var28;
-                stackIn_115_1 = (kg.field_y == 0);
+                stackIn_115_1 = (FractalNoiseTextureFilter.field_y == 0);
                 stackIn_114_0.field_V = stackIn_115_1;
               }
             }
@@ -390,7 +390,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
             }
           }
           var6Lifetime4 = 0;
-          for (var7 = 0; ol.field_A > var7; var7++) {
+          for (var7 = 0; BrickPatternTextureFilter.field_A > var7; var7++) {
             var30 = field_S[var7 + 4];
             var8_array = var30;
             stackIn_156_0 = (!param2) ? 0 : -1;
@@ -406,25 +406,25 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 if (MouseWheelInput.field_b != null &&
                   null != MouseWheelInput.field_b[var7] &&
                   (MouseWheelInput.field_b[var7][var9] & ~LoginPanel.field_L) > 0) {
-                  var15 = ib.a(~LoginPanel.field_L & MouseWheelInput.field_b[var7][var9], (byte) 79);
+                  var15 = BitAndTextureDimensions.highestOneBit(~LoginPanel.field_L & MouseWheelInput.field_b[var7][var9], (byte) 79);
                   var14 = 1;
                 }
                 if (null != sf.field_f &&
                   sf.field_f[var7] != null &&
-                  q.field_y <= 0 &&
+                  QuickChatPhraseDefinition.field_y <= 0 &&
                   sf.field_f[var7][var9]) {
                   var10 = 1;
                 }
-                if (null != te.field_D &&
-                  te.field_D[var7] != null) {
-                  var16 = te.field_D[var7][var9];
+                if (null != ConstantColorTextureFilter.field_D &&
+                  ConstantColorTextureFilter.field_D[var7] != null) {
+                  var16 = ConstantColorTextureFilter.field_D[var7][var9];
                   if (var16 > 0 &&
                     rp.field_a < var16) {
                     var12 = 1;
                   }
                   if (var16 != 0 &&
                     !DirectByteStorage.field_g &&
-                    q.field_y <= 0) {
+                    QuickChatPhraseDefinition.field_y <= 0) {
                     var10 = 1;
                   }
                 }
@@ -433,7 +433,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                   var16Lifetime2 = SectorCacheStore.field_e[var7][var9];
                   if (0 != var16Lifetime2 &&
                     !DirectByteStorage.field_g &&
-                    q.field_y <= 0) {
+                    QuickChatPhraseDefinition.field_y <= 0) {
                     var10 = 1;
                   }
                   if (0 < var16Lifetime2 &&
@@ -456,7 +456,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 }
                 var13 = stackIn_204_0;
               }
-              if (2 <= fn.field_z &&
+              if (2 <= HashNoiseTextureFilter.field_z &&
                 UiPanel.field_eb[12]) {
                 var13 = 0;
                 var14 = 0;
@@ -483,16 +483,16 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 FullscreenStatusDialog.field_W != null && (!param2 ||
                 !qn.field_q)) {
                 ng.field_a = false;
-                if (null == e.field_c) {
-                  mn.field_t = new boolean[ol.field_A];
-                  e.field_c = new byte[ol.field_A];
+                if (null == WidgetAppearance.field_c) {
+                  mn.field_t = new boolean[BrickPatternTextureFilter.field_A];
+                  WidgetAppearance.field_c = new byte[BrickPatternTextureFilter.field_A];
                 }
                 BezierTexturePrimitive.field_r = false;
                 for (var17_int = 0; var17_int < var7; var17_int++) {
                   mn.field_t[var17_int] = false;
                 }
                 uq.a(param3, var7, 20473, 0, -1, var9, -1, param2);
-                if (fn.field_z >= 2 &&
+                if (HashNoiseTextureFilter.field_z >= 2 &&
                   UiPanel.field_eb[12]) {
                   BezierTexturePrimitive.field_r = true;
                 }
@@ -512,16 +512,16 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                 } else {
                   if (var9 == -1) {
                     for (var18 = var6Lifetime4; var18 < var30.length + (var6Lifetime4 - 1); var18++) {
-                      dj.field_a[var18 / 8] = (byte)b.bitwiseAnd((int) dj.field_a[var18 / 8], ~(1 << b.bitwiseAnd(7, var18)));
+                      SharedPanelAndClientSettingsResources.field_a[var18 / 8] = (byte)b.bitwiseAnd((int) SharedPanelAndClientSettingsResources.field_a[var18 / 8], ~(1 << b.bitwiseAnd(7, var18)));
                     }
                   } else {
-                    dj.field_a[(var9 + var6Lifetime4) / 8] = (byte)ArchiveNetworkClient.bitwiseXor((int) dj.field_a[(var9 + var6Lifetime4) / 8], 1 << b.bitwiseAnd(7, var9 + var6Lifetime4));
+                    SharedPanelAndClientSettingsResources.field_a[(var9 + var6Lifetime4) / 8] = (byte)ArchiveNetworkClient.bitwiseXor((int) SharedPanelAndClientSettingsResources.field_a[(var9 + var6Lifetime4) / 8], 1 << b.bitwiseAnd(7, var9 + var6Lifetime4));
                   }
                 }
               }
               if (param2 &&
                 var16Lifetime1 != 0) {
-                dj.field_a[(var6Lifetime4 + var9) / 8] = (byte)b.bitwiseAnd((int) dj.field_a[(var6Lifetime4 + var9) / 8], ~(1 << b.bitwiseAnd(7, var6Lifetime4 + var9)));
+                SharedPanelAndClientSettingsResources.field_a[(var6Lifetime4 + var9) / 8] = (byte)b.bitwiseAnd((int) SharedPanelAndClientSettingsResources.field_a[(var6Lifetime4 + var9) / 8], ~(1 << b.bitwiseAnd(7, var6Lifetime4 + var9)));
               }
               if (var9 >= 0 &&
                 var17.field_G) {
@@ -554,13 +554,13 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                     if (var11 != 0) {
                       var22_int = SectorCacheStore.field_e[var7][var9] - qn.field_w;
                       if (var22_int == 1) {
-                        var21 = jm.field_D;
+                        var21 = ColorGradientTextureFilter.field_D;
                       } else {
                         var21 = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(var22_int)}, kk.field_h, 53);
                       }
                     }
                     if (var12 != 0) {
-                      var31 = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(rp.field_a), Integer.toString(te.field_D[var7][var9])}, mf.field_a, -120);
+                      var31 = Vertigo2.substituteIndexedPlaceholders(new String[]{Integer.toString(rp.field_a), Integer.toString(ConstantColorTextureFilter.field_D[var7][var9])}, mf.field_a, -120);
                       var21 = var31;
                       var21 = var31;
                       if (var21 == null) {
@@ -603,7 +603,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                   var23 = 0;
                   for (var24 = 0; var24 < var7; var24++) {
                     if (mn.field_t[var24]) {
-                      var25_ref = "</col>" + md.field_C[var24] + "<col=A00000>";
+                      var25_ref = "</col>" + RandomLineTextureFilter.field_C[var24] + "<col=A00000>";
                       var22 = var25_ref;
                       var21 = var22;
                       var22 = var25_ref;
@@ -648,13 +648,13 @@ final class LabeledWidgetContainer extends WidgetWrapper {
                   while (var27 < var30.length + var6Lifetime4 - 1) {
                     stackIn_318_0 = var17;
                     stackIn_318_1 = var17.field_V;
-                    stackIn_319_2 = ((dj.field_a[var27 / 8] & 1 << (var27 & 7)) == 0);
+                    stackIn_319_2 = ((SharedPanelAndClientSettingsResources.field_a[var27 / 8] & 1 << (var27 & 7)) == 0);
                     stackIn_318_0.field_V = stackIn_318_1 & stackIn_319_2;
                     var27++;
                   }
                 } else {
                   stackIn_321_0 = var17;
-                  stackIn_321_1 = dj.field_a[(var9 + var6Lifetime4) / 8];
+                  stackIn_321_1 = SharedPanelAndClientSettingsResources.field_a[(var9 + var6Lifetime4) / 8];
                   stackIn_321_2 = 1;
                   stackIn_321_3 = 7 & var6Lifetime4 + var9;
                   stackIn_324_1 = ((stackIn_321_1 & stackIn_321_2 << stackIn_321_3) != 0);

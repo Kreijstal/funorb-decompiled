@@ -62,14 +62,14 @@ final class ha {
         int var17_intLifetime4;
         var21 = Vertigo2.field_L ? 1 : 0;
         try {
-          w.field_z = param2;
+          VerticalGradientTextureFilter.field_z = param2;
           MusicPatchEnvelope.field_p = param5;
           lh.field_c = param11;
           TextureDrawingPrimitive.field_c = param4;
           oq.field_G = param12;
-          md.field_C = param6;
+          RandomLineTextureFilter.field_C = param6;
           MatchingFieldValidator.field_m = param3;
-          kh.field_d = param1;
+          LobbyPreviewResources.field_d = param1;
           an.field_f = param8;
           rc.field_a = param10;
           SecondaryNodeHashTable.field_c = param13;
@@ -81,35 +81,35 @@ final class ha {
           gm.field_c = new String[5];
           gm.field_c[1] = DiskCacheWorker.field_k;
           gm.field_c[0] = fh.field_x;
-          gm.field_c[2] = fa.field_q;
+          gm.field_c[2] = QueuedPlayerSlot.field_q;
           gm.field_c[4] = IntHashTable.field_g;
           gm.field_c[3] = QuickChatParameterType.field_b;
           BufferedRandomAccessFile.field_j = new UiPanel(0L, (UiPanel) null);
-          hr.field_C = new UiPanel((long)param9, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
-          ArchiveRequest.field_v = new UiPanel(0L, MouseInputHandler.field_a, f.field_D);
-          ja.field_f = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, ol.field_H);
-          BufferedRandomAccessFile.field_j.b(hr.field_C, 118);
+          CurveTextureFilter.field_C = new UiPanel((long)param9, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
+          ArchiveRequest.field_v = new UiPanel(0L, MouseInputHandler.field_a, RangeMaskTextureFilter.field_D);
+          ja.field_f = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
+          BufferedRandomAccessFile.field_j.b(CurveTextureFilter.field_C, 118);
           if (MidiPcmStream.field_S) {
             BufferedRandomAccessFile.field_j.b(ArchiveRequest.field_v, 121);
           }
           BufferedRandomAccessFile.field_j.b(ja.field_f, 123);
-          ja.field_f.field_Lb.a(AccountRequestState.field_b, param9 - 27);
+          ja.field_f.field_Lb.inheritDefinedStyleProperties(AccountRequestState.field_b, param9 - 27);
           ja.field_f.field_Lb.field_ab = 1;
           var23 = ja.field_f.field_Lb;
           var24 = var23;
           var24.field_O = 1;
-          bf.field_c = new UiPanel(0L, AccountRequestState.field_b);
-          bf.field_c.field_O = 1;
+          LoginFlowResources.field_c = new UiPanel(0L, AccountRequestState.field_b);
+          LoginFlowResources.field_c.field_O = 1;
           DirectByteStorage.field_j = new UiPanel(0L, ByteArrayPoolSupport.field_b, RichTextLayout.field_x.toUpperCase());
           qn.field_s = new UiPanel(0L, j.field_q, MouseWheelInput.field_j.toUpperCase());
-          ja.field_b = new UiPanel(0L, dj.field_b);
+          ja.field_b = new UiPanel(0L, SharedPanelAndClientSettingsResources.field_b);
           PauseMenuResources.field_a = new UiPanel(0L, MidiPcmStream.field_t, MusicPatchNode.field_u);
-          mn.field_n = new UiPanel(0L, kl.field_Ib, he.field_B);
+          mn.field_n = new UiPanel(0L, kl.field_Ib, ProceduralTextureGraph.field_B);
           QuickChatParameterType.field_f = new UiPanel(0L, kl.field_Ib, MenuSelectionCursor.field_h);
-          ok.field_b = new UiPanel(0L, kl.field_Ib, SecondaryNodeHashTable.field_j);
-          SocialListPlayerRow.field_Nb = new UiPanel(0L, kl.field_Ib, eq.field_C);
+          GamePanelPresentation.field_b = new UiPanel(0L, kl.field_Ib, SecondaryNodeHashTable.field_j);
+          SocialListPlayerRow.field_Nb = new UiPanel(0L, kl.field_Ib, ClampTextureFilter.field_C);
           MouseInputHandler.field_b = new UiPanel(0L, MouseInputHandler.field_a, fm.field_a);
-          CachedArchiveSource.field_v = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, ol.field_H);
+          CachedArchiveSource.field_v = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
           b.field_h = new UiPanel(0L, SpriteState.field_u, ja.field_c.toUpperCase());
           b.field_h.field_lb = MidiPcmStream.field_S;
           stackIn_6_0 = null;
@@ -123,52 +123,52 @@ final class ha {
           } else {
             stackIn_7_0 = null;
             stackIn_7_1 = null;
-            stackIn_7_4 = jm.field_C;
+            stackIn_7_4 = ColorGradientTextureFilter.field_C;
           }
           la.field_f = new UiPanel(stackIn_6_2, stackIn_6_3, ((String) (Object) stackIn_7_4).toUpperCase());
-          ud.field_A = new UiPanel(0L, (UiPanel) null);
-          ud.field_A.b(qn.field_s, 123);
-          ud.field_A.b(ja.field_b, 125);
+          QuickChatCategoryDefinition.field_A = new UiPanel(0L, (UiPanel) null);
+          QuickChatCategoryDefinition.field_A.b(qn.field_s, 123);
+          QuickChatCategoryDefinition.field_A.b(ja.field_b, 125);
           ja.field_b.b(PauseMenuResources.field_a, param9 + 124);
           ja.field_b.b(mn.field_n, 120);
           ja.field_b.b(QuickChatParameterType.field_f, param9 ^ 121);
           if (MidiPcmStream.field_S) {
-            ja.field_b.b(ok.field_b, 125);
+            ja.field_b.b(GamePanelPresentation.field_b, 125);
           }
           ja.field_b.b(SocialListPlayerRow.field_Nb, 122);
           ja.field_b.b(MouseInputHandler.field_b, 120);
           ja.field_b.b(CachedArchiveSource.field_v, 123);
           if (MidiPcmStream.field_S) {
-            ud.field_A.b(b.field_h, 118);
+            QuickChatCategoryDefinition.field_A.b(b.field_h, 118);
           }
-          ud.field_A.b(la.field_f, param9 + 123);
+          QuickChatCategoryDefinition.field_A.b(la.field_f, param9 + 123);
           DialogMessagePane.field_I = new UiPanel(0L, AccountRequestState.field_b);
           DialogMessagePane.field_I.field_ab = 0;
           DialogMessagePane.field_I.field_O = 1;
-          gb.field_c = new UiPanel(0L, LevelScoreSubmission.field_t, bm.field_y.toUpperCase());
+          gb.field_c = new UiPanel(0L, LevelScoreSubmission.field_t, LinearRemapTextureFilter.field_y.toUpperCase());
           oc.field_v = new UiPanel(0L, PlayerAvatarRenderer.field_D);
           oc.field_v.b(DialogMessagePane.field_I, 118);
           oc.field_v.b(gb.field_c, 119);
-          oi.field_a = new UiPanel(0L, ua.field_c);
-          oi.field_a.a(AccountRequestState.field_b, -83);
-          var16 = oi.field_a;
-          oi.field_a.field_ab = 1;
+          ViewportAndTextDrawing.field_a = new UiPanel(0L, ua.field_c);
+          ViewportAndTextDrawing.field_a.inheritDefinedStyleProperties(AccountRequestState.field_b, -83);
+          var16 = ViewportAndTextDrawing.field_a;
+          ViewportAndTextDrawing.field_a.field_ab = 1;
           var16.field_O = 1;
           DebouncedFieldValidator.field_g = new UiPanel(0L, (UiPanel) null);
-          nb.field_D = new UiPanel(0L, AccountRequestState.field_b);
-          nb.field_D.field_O = 1;
+          CrossPatternTextureFilter.field_D = new UiPanel(0L, AccountRequestState.field_b);
+          CrossPatternTextureFilter.field_D.field_O = 1;
           uc.field_a = new UiPanel(0L, MidiPcmStream.field_t, LevelCompletionAndScoreResources.field_c);
-          eq.field_z = new UiPanel(0L, MouseInputHandler.field_a, f.field_D);
-          vd.field_d = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, ol.field_H);
-          DebouncedFieldValidator.field_g.b(nb.field_D, 118);
+          ClampTextureFilter.field_z = new UiPanel(0L, MouseInputHandler.field_a, RangeMaskTextureFilter.field_D);
+          vd.field_d = new od(0L, new UiPanel(0L, (UiPanel) null), ua.field_c, BrickPatternTextureFilter.field_H);
+          DebouncedFieldValidator.field_g.b(CrossPatternTextureFilter.field_D, 118);
           DebouncedFieldValidator.field_g.b(uc.field_a, param9 + 125);
           if (MidiPcmStream.field_S) {
-            DebouncedFieldValidator.field_g.b(eq.field_z, 119);
+            DebouncedFieldValidator.field_g.b(ClampTextureFilter.field_z, 119);
           }
           DebouncedFieldValidator.field_g.b(vd.field_d, 124);
           DisplayNameSelectionPanel.field_G = new UiPanel(0L, ByteArrayPoolSupport.field_b, pb.field_a.toUpperCase());
-          ud.field_x = new UiPanel(0L, j.field_q);
-          PixelCacheSlot.field_s = new UiPanel(0L, dj.field_b);
+          QuickChatCategoryDefinition.field_x = new UiPanel(0L, j.field_q);
+          PixelCacheSlot.field_s = new UiPanel(0L, SharedPanelAndClientSettingsResources.field_b);
           pc.field_b = new UiPanel(0L, LobbyAndLoginResources.field_f, GameOptionsAndLoadingMessages.field_c.toUpperCase());
           IterableNodeHashTable.field_h = new UiPanel[4 + param7];
           LabeledWidgetContainer.field_S = new nk[param7 + 4][];
@@ -186,7 +186,7 @@ final class ha {
               LabeledWidgetContainer.field_S[1][var17_intLifetime1 + 1] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, Integer.toString(rc.field_a[var17_intLifetime1]));
             }
           }
-          IterableNodeHashTable.field_h[2] = new UiPanel(0L, fm.field_e, in.field_f);
+          IterableNodeHashTable.field_h[2] = new UiPanel(0L, fm.field_e, ChatHistoryAndClientUi.field_f);
           LabeledWidgetContainer.field_S[2] = new nk[]{new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, pp.field_r), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[0], nf.field_w), new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, sf.field_a[1], ProxyAuthenticationRequiredException.field_h)};
           if (ResizableModalDialog.field_O > 1) {
             IterableNodeHashTable.field_h[3] = new UiPanel(0L, fm.field_e, ArrayWidgetContainer.field_H);
@@ -198,16 +198,16 @@ final class ha {
             }
           }
           for (var17_intLifetime3 = 0; var17_intLifetime3 < param7; var17_intLifetime3++) {
-            IterableNodeHashTable.field_h[var17_intLifetime3 + 4] = new UiPanel(0L, fm.field_e, md.field_C[var17_intLifetime3]);
+            IterableNodeHashTable.field_h[var17_intLifetime3 + 4] = new UiPanel(0L, fm.field_e, RandomLineTextureFilter.field_C[var17_intLifetime3]);
             array$2 = new nk[b.bitwiseAnd((int) oq.field_G[var17_intLifetime3], 255) + 1];
             LabeledWidgetContainer.field_S[var17_intLifetime3 + 4] = array$2;
             LabeledWidgetContainer.field_S[4 + var17_intLifetime3][0] = new nk(0L, GameplayScreen.field_l, (UiPanel) null, ja.field_e, (Sprite) null, pp.field_r);
             for (var18 = 0; (255 & oq.field_G[var17_intLifetime3]) > var18; var18++) {
-              if (kh.field_d != null) {
-                if (kh.field_d[var17_intLifetime3] == null) {
+              if (LobbyPreviewResources.field_d != null) {
+                if (LobbyPreviewResources.field_d[var17_intLifetime3] == null) {
                   var19_ref = null;
                 } else {
-                  var19_ref = kh.field_d[var17_intLifetime3][var18];
+                  var19_ref = LobbyPreviewResources.field_d[var17_intLifetime3][var18];
                 }
               } else {
                 var19_ref = null;
@@ -240,12 +240,12 @@ final class ha {
           fo.field_f = new UiPanel(0L, SpriteState.field_u);
           hd.field_g = new UiPanel(0L, SpriteState.field_u);
           kk.field_f = new UiPanel(0L, RichTextWidget.field_N);
-          kk.field_f.a(AccountRequestState.field_b, -86);
+          kk.field_f.inheritDefinedStyleProperties(AccountRequestState.field_b, -86);
           var17 = kk.field_f;
           kk.field_f.field_ab = 1;
           var17.field_O = 1;
           lb.field_c = new UiPanel(0L, (UiPanel) null);
-          lb.field_c.b(ud.field_x, 120);
+          lb.field_c.b(QuickChatCategoryDefinition.field_x, 120);
           lb.field_c.b(PixelCacheSlot.field_s, 118);
           PixelCacheSlot.field_s.b(pc.field_b, 121);
           for (var18Lifetime2 = 0; 4 + param7 > var18Lifetime2; var18Lifetime2++) {
@@ -263,7 +263,7 @@ final class ha {
           lb.field_c.b(fo.field_f, 119);
           lb.field_c.b(hd.field_g, 123);
           lb.field_c.b(kk.field_f, 118);
-          he.field_x = new UiPanel(0L, TextureOperator.field_s, eh.field_g.toUpperCase());
+          ProceduralTextureGraph.field_x = new UiPanel(0L, TextureOperator.field_s, eh.field_g.toUpperCase());
           Vertigo2.field_M = new UiPanel(0L, LevelScoreSubmission.field_t, DateInputWidget.field_I.toUpperCase());
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -355,16 +355,16 @@ final class ha {
           }
         }
         if (ArchiveRequest.field_y > 0) {
-          km.i(202);
+          CachedNoisePermutation.i(202);
         }
         if (NumericDateInputWidget.field_P > 0) {
-          hq.b(NumericDateInputWidget.field_P, -128);
+          SpriteSheetLoader.b(NumericDateInputWidget.field_P, -128);
         }
         if (param0 <= 72) {
           field_a = (UiPanel) null;
         }
         if (mp.field_b > 0) {
-          hq.b(mp.field_b, -128);
+          SpriteSheetLoader.b(mp.field_b, -128);
         }
     }
 

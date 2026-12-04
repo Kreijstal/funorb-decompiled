@@ -11,20 +11,20 @@ final class RegistrationAndRespawnUi {
         String var1 = null;
         String var1Lifetime1;
         if (!param0) {
-          var1 = hr.h(-101);
+          var1 = CurveTextureFilter.h(-101);
           if (var1 != null &&
             0 <= var1.indexOf('@')) {
             var1 = "";
           }
-          return new AccountFormValue(hr.h(-104), IsaacCipher.b((byte) -119));
+          return new AccountFormValue(CurveTextureFilter.h(-104), IsaacCipher.b((byte) -119));
         }
         RegistrationAndRespawnUi.clearStaticReferences(13);
-        var1Lifetime1 = hr.h(-101);
+        var1Lifetime1 = CurveTextureFilter.h(-101);
         if (var1Lifetime1 != null &&
           0 <= var1Lifetime1.indexOf('@')) {
           var1Lifetime1 = "";
         }
-        return new AccountFormValue(hr.h(-104), IsaacCipher.b((byte) -119));
+        return new AccountFormValue(CurveTextureFilter.h(-104), IsaacCipher.b((byte) -119));
     }
 
     public static void clearStaticReferences(int param0) {

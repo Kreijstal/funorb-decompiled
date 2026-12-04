@@ -91,7 +91,7 @@ final class vo extends DefaultTextWidgetRenderer {
         RuntimeException var2_ref = null;
         var5 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (se.field_A == null) {
+          if (SlopeMagnitudeTextureFilter.field_A == null) {
             return null;
           }
           if (param0 == null) {
@@ -109,7 +109,7 @@ final class vo extends DefaultTextWidgetRenderer {
             stackIn_12_0 = null;
             return (SocialListPlayerRow) (stackIn_12_0);
           }
-          var3 = (SocialListPlayerRow) (se.field_A.get(3661, (long)var2.hashCode()));
+          var3 = (SocialListPlayerRow) (SlopeMagnitudeTextureFilter.field_A.get(3661, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Mb);
             var4 = rc.a(var7, param1 + 320);
@@ -117,7 +117,7 @@ final class vo extends DefaultTextWidgetRenderer {
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (SocialListPlayerRow) (se.field_A.nextWithSameKey(-121));
+            var3 = (SocialListPlayerRow) (SlopeMagnitudeTextureFilter.field_A.nextWithSameKey(-121));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -137,7 +137,7 @@ final class vo extends DefaultTextWidgetRenderer {
     private vo(int param0, int param1, int param2) {
         this.field_l = sg.field_a;
         this.field_z = param1;
-        this.field_w = q.field_z;
+        this.field_w = QuickChatPhraseDefinition.field_z;
         this.field_B = param2;
         this.field_t = param0;
     }
@@ -161,7 +161,7 @@ final class vo extends DefaultTextWidgetRenderer {
             } else {
               SocketArchiveNetworkClient.field_t = FullscreenNoticeType.field_c;
             }
-            SocketArchiveNetworkClient.field_t = oq.a(new CharSequence[]{(CharSequence) ((Object) SocketArchiveNetworkClient.field_t), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) e.field_j)}, param0 - 31);
+            SocketArchiveNetworkClient.field_t = oq.concatenateTextSegments(new CharSequence[]{(CharSequence) ((Object) SocketArchiveNetworkClient.field_t), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) WidgetAppearance.field_j)}, param0 - 31);
           }
           BirthDateValidator.field_l.closeDialog((byte) 63);
           p.a(-33);
@@ -205,7 +205,7 @@ final class vo extends DefaultTextWidgetRenderer {
           var7 = stackIn_16_0;
           stackIn_19_0 = (param0) ? 16777215 : 7105644;
           var8 = stackIn_19_0;
-          s.a((byte) 49, this.field_w, (param3.height - this.field_w[0].field_B >> 1) + param4 + param3.y, param3.width, param3.x + param1, var7);
+          LeaderboardRequest.drawTiledHorizontalSpriteStrip((byte) 49, this.field_w, (param3.height - this.field_w[0].field_B >> 1) + param4 + param3.y, param3.width, param3.x + param1, var7);
           this.field_l.drawParagraph(param3.text, param1 + param3.x, -2 + (param4 + param3.y), param3.width, param3.height, var8, -1, 1, 1, this.field_l.field_z);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

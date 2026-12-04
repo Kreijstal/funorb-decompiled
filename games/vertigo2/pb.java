@@ -21,7 +21,7 @@ final class pb {
     }
 
     final static void a(byte param0, int param1, int param2, int param3) {
-        oi.field_b = param3;
+        ViewportAndTextDrawing.field_b = param3;
         ImageProducerRasterBuffer.field_m = param2;
         int var4 = -120 / ((64 - param0) / 39);
         SecondaryNodeDeque.field_a = param1;
@@ -91,9 +91,9 @@ final class pb {
           if (var44.field_x != null &&
             var44.field_G > 1) {
             var60 = var44.field_x;
-            op.a(0, oq.field_F, 0, var60, false);
+            op.groupMeshFacesByPriority(0, oq.field_F, 0, var60, false);
           } else {
-            ln.b(0);
+            LobbyAndRasterUtilities.compactFaceDepthBuckets(0);
           }
           var54 = new int[param3.field_K];
           var49 = var54;
@@ -104,7 +104,7 @@ final class pb {
           }
           var64 = new int[param3.field_K];
           var61 = TextHotspotBounds.field_w;
-          var62 = dp.field_A;
+          var62 = StripePatternTextureFilter.field_A;
           var63 = ByteStorage.field_d;
           for (var13 = 0; param3.field_K > var13; var13++) {
             var14 = var61[var13] * param4 + var62[var13] * param1 + param6 * var63[var13] >> 8;

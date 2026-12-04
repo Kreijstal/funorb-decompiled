@@ -33,7 +33,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = Vertigo2.field_L ? 1 : 0;
         try {
           var5_int = this.width + param0;
-          jb.a(param3, var5_int - this.field_I.field_y, param0 + this.field_I.field_y, -30486, param3 + this.height);
+          HslAdjustmentTextureFilter.a(param3, var5_int - this.field_I.field_y, param0 + this.field_I.field_y, -30486, param3 + this.height);
           var6 = -this.field_P + param0;
           if (param2) {
             return;
@@ -42,13 +42,13 @@ final class StripedProgressWidget extends UiWidget {
             param1.draw(var6, param3);
             var6 = var6 + param1.field_y;
           }
-          ln.d(-28558);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
           if (SoftwareRasterizer.field_d <= param0 + this.field_I.field_y) {
             TextLineMetrics.bindSpriteAsRasterTarget(this.field_Q, (byte) -94);
             param1.draw(-this.field_P, 0);
             param1.draw(-this.field_P + 2 * this.field_O, 0);
             this.field_E.drawMultiply(0, 0);
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
             this.field_Q.draw(param0, param3);
           }
           if (var5_int - this.field_I.field_y <= SoftwareRasterizer.field_i) {
@@ -58,7 +58,7 @@ final class StripedProgressWidget extends UiWidget {
             param1.draw(-var7, 0);
             param1.draw(-var7 + this.field_O * 2, 0);
             this.field_I.drawMultiply(0, 0);
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
             this.field_Q.draw(-this.field_I.field_y + var5_int, param3);
             return;
           }
@@ -78,18 +78,18 @@ final class StripedProgressWidget extends UiWidget {
     }
 
     final static void i(int param0) {
-        cp.a((byte) 126);
+        FullscreenAndNameEntrySupport.a((byte) 126);
         if (null != DisplayNameSelectionPanel.field_F) {
           Vertigo2.a(DisplayNameSelectionPanel.field_F, (byte) -35);
         }
-        wj.b(76);
-        ea.b((byte) 111);
+        AchievementLabelsAndKeyboardState.clearKeyboardHandler(76);
+        GameOverlayResources.b((byte) 111);
         DirectByteStorage.closeClientServices(65);
         if (ResignationAndConnectionState.b(-27440)) {
           uh.field_Wb.writeCipheredByte(1, param0 ^ -1733144137);
-          lf.d(61, 0);
+          HorizontalGradientTextureFilter.d(61, 0);
         }
-        rm.b((byte) 86);
+        TileTextureFilter.b((byte) 86);
         if (param0 != -1733144127) {
           StripedProgressWidget.i(-65);
         }
@@ -129,9 +129,9 @@ final class StripedProgressWidget extends UiWidget {
             var5 = ClientException.field_f[var3_int];
             if (var5 >= 0) {
               var6 = RadialSelectorWidget.measureSelectedFontTextWidth(120, MusicPatch.field_y[var3_int], true);
-              var7 = -(var6 >> 1) + ni.field_a;
+              var7 = -(var6 >> 1) + QuickChatAndAccountResources.field_a;
               var4 = var4 + vo.field_y;
-              if (MusicPatchNode.containsPointInRectangle(ml.field_v + (eb.field_h << 1), var4, param0, param2, (byte) 45, -hc.field_a + var7, (hc.field_a << 1) + var6)) {
+              if (MusicPatchNode.containsPointInRectangle(ml.field_v + (eb.field_h << 1), var4, param0, param2, (byte) 45, -AppletNavigationSupport.field_a + var7, (AppletNavigationSupport.field_a << 1) + var6)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
@@ -200,7 +200,7 @@ final class StripedProgressWidget extends UiWidget {
           SoftwareRasterizer.drawHorizontalLine(-this.field_O + var7, var6, this.field_O, var12Lifetime1);
           var6++;
         }
-        ln.d(-28558);
+        LobbyAndRasterUtilities.restoreRasterState(-28558);
         return var14;
     }
 
@@ -268,7 +268,7 @@ final class StripedProgressWidget extends UiWidget {
             SoftwareRasterizer.setPixel(var5, var4, var8 << 8 | var8 | var8 << 16);
           }
         }
-        ln.d(-28558);
+        LobbyAndRasterUtilities.restoreRasterState(-28558);
         return var3;
     }
 
@@ -291,9 +291,9 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = this.y + param3;
         this.drawStripeTexture(var5, this.field_D[0], param0, var6);
         if (this.field_G < 65536) {
-          jb.a(var6, var5 + this.width, var5 + (this.field_G * this.width >> 16), -30486, var6 + this.height);
+          HslAdjustmentTextureFilter.a(var6, var5 + this.width, var5 + (this.field_G * this.width >> 16), -30486, var6 + this.height);
           this.drawStripeTexture(var5, this.field_D[1], false, var6);
-          ln.d(-28558);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
         }
     }
 
@@ -327,8 +327,8 @@ final class StripedProgressWidget extends UiWidget {
           LevelSimulation.field_a = gk.a(param1, "commonui", "frame_top", true);
           ki.field_b = gk.a(param1, "commonui", "frame_bottom", true);
           ShapeDrawingTextureFilter.field_y = tn.a("jagex_logo_grey", param1, param3 - 38, "commonui");
-          q.field_z = gk.a(param1, "commonui", "button", true);
-          jn.field_b = BitPacketBuffer.a("validation", param1, (byte) 34, "commonui");
+          QuickChatPhraseDefinition.field_z = gk.a(param1, "commonui", "button", true);
+          QuickChatPhraseArchive.field_b = BitPacketBuffer.loadSpriteFramesByName("validation", param1, (byte) 34, "commonui");
           if (param3 != -57) {
             field_L = (String) null;
           }
@@ -339,9 +339,9 @@ final class StripedProgressWidget extends UiWidget {
           vl.a(0, "commonui", param1, "dropdown");
           var5 = WidgetWrapper.loadIndexedSpriteGroupByName((byte) -39, "screen_options", "commonui", param1);
           ProxyAuthenticationRequiredException.field_e = new IndexedSprite[4];
-          wh.field_F = new IndexedSprite[4];
+          SpriteImageTextureFilter.field_F = new IndexedSprite[4];
           Archive.field_k = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{wh.field_F, Archive.field_k, ProxyAuthenticationRequiredException.field_e};
+          var6 = new IndexedSprite[][]{SpriteImageTextureFilter.field_F, Archive.field_k, ProxyAuthenticationRequiredException.field_e};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -357,7 +357,7 @@ final class StripedProgressWidget extends UiWidget {
             var14 = var6[var9];
             IndexedSprite[] var10 = var14;
             for (var11_int = 0; var11_int < var14.length; var11_int++) {
-              var14[var11_int] = pc.a(var5[var9], var19[var11_int], param3 + 22);
+              var14[var11_int] = pc.copyIndexedSpriteWithPalette(var5[var9], var19[var11_int], param3 + 22);
             }
           }
           var9Lifetime1 = var17.field_t;
@@ -374,8 +374,8 @@ final class StripedProgressWidget extends UiWidget {
           var12 = new Sprite(var17.field_y - var9Lifetime1 * 2, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          ln.d(-28558);
-          q.field_z = new Sprite[]{var15, var12, var11};
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
+          QuickChatPhraseDefinition.field_z = new Sprite[]{var15, var12, var11};
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "we.A(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }

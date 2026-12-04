@@ -88,7 +88,7 @@ final class vj {
             var3 = (CharSequence) null;
             vj.a((CharSequence) null, (byte) -56);
           }
-          var2 = eq.decodeBase37DisplayName(0, kq.encodeBase37AccountName((byte) 85, param0));
+          var2 = ClampTextureFilter.decodeBase37DisplayName(0, kq.encodeBase37AccountName((byte) 85, param0));
           if (var2 == null) {
             var2 = "";
           }
@@ -254,7 +254,7 @@ final class vj {
         }
     }
 
-    final static void a(byte param0, String[] param1) {
+    final static void updateDisplayNameSuggestions(byte param0, String[] param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;

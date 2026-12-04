@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 class LevelTile extends LevelRenderable {
-    wg field_n;
+    ModelAnimationPlayer field_n;
     int field_g;
     int field_o;
     int field_p;
@@ -53,21 +53,21 @@ class LevelTile extends LevelRenderable {
             if (this.field_p != 7) {
               if (this.field_p == 26 ||
                 25 == this.field_p) {
-                this.field_n.a(EmailAndPasswordLoginRequest.field_d[4], (byte) 100);
+                this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[4], (byte) 100);
                 this.field_f = 4;
                 decompiledFrameRemainder0 = (var4 != 0);
               }
               if ((decompiledFrameRemainder0) &&
                 (this.field_p == 28)) {
-                this.field_n.a(EmailAndPasswordLoginRequest.field_d[5], (byte) 103);
+                this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[5], (byte) 103);
                 this.field_f = 5;
                 if (var4 != 0) {
-                  this.field_n.a(EmailAndPasswordLoginRequest.field_d[3], (byte) 126);
+                  this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[3], (byte) 126);
                   this.field_f = 3;
                 }
               }
             } else {
-              this.field_n.a(EmailAndPasswordLoginRequest.field_d[3], (byte) 126);
+              this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[3], (byte) 126);
               this.field_f = 3;
             }
           }
@@ -252,7 +252,7 @@ class LevelTile extends LevelRenderable {
             var6_int != 30 &&
             var6_int != 29) {
             if (this.field_f >= 0) {
-              var10_ref = (SoftwareModelMesh) (this.field_n.a(true, true, false, var8));
+              var10_ref = (SoftwareModelMesh) (this.field_n.createAnimatedModelCopy(true, true, false, var8));
               var11 = var10_ref.field_R;
               var10_ref.field_R = param3;
               var10_ref.drawTransformed(param1, Bzip2State.field_q);
@@ -476,26 +476,26 @@ class LevelTile extends LevelRenderable {
           var3_int = this.field_p;
           this.field_p = param0.field_p;
           if (!tj.field_c) {
-            this.field_n.a(param0.field_n, (byte) 64);
+            this.field_n.copyAnimationPlaybackFrom(param0.field_n, (byte) 64);
             if (7 != this.field_p ||
               var3_int == 7) {
               if ((this.field_p == 26 ||
                 25 == this.field_p) &&
                 (var3_int != 26 &&
                 var3_int != 25)) {
-                this.field_n.a(EmailAndPasswordLoginRequest.field_d[4], (byte) 120);
+                this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[4], (byte) 120);
                 decompiledFrameRemainder0 = (var4 != 0);
               }
               if ((decompiledFrameRemainder0) &&
                 (28 == this.field_p) &&
                 (28 != var3_int)) {
-                this.field_n.a(EmailAndPasswordLoginRequest.field_d[5], (byte) 55);
+                this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[5], (byte) 55);
                 if (var4 != 0) {
-                  this.field_n.a(EmailAndPasswordLoginRequest.field_d[3], (byte) 70);
+                  this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[3], (byte) 70);
                 }
               }
             } else {
-              this.field_n.a(EmailAndPasswordLoginRequest.field_d[3], (byte) 70);
+              this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[3], (byte) 70);
             }
           }
           this.field_d = param0.field_d;
@@ -549,7 +549,7 @@ class LevelTile extends LevelRenderable {
           }
           if (this.field_f == 2) {
             this.field_f = 1;
-            this.field_n.a(EmailAndPasswordLoginRequest.field_d[1], (byte) 86);
+            this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[1], (byte) 86);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -571,20 +571,20 @@ class LevelTile extends LevelRenderable {
             this.field_k = (short) 0;
           }
           if (!tj.field_c) {
-            this.field_n.c(-660903963);
-            if (this.field_n.a(param0 ^ -7643)) {
+            this.field_n.tickAnimation(-660903963);
+            if (this.field_n.isAnimationFinished(param0 ^ -7643)) {
               if (this.field_f != 0 &&
                 this.field_f != 2) {
                 if (this.field_f == 1) {
                   this.field_f = -1;
                   if (Vertigo2.field_L) {
                     this.field_f = 2;
-                    this.field_n.a(EmailAndPasswordLoginRequest.field_d[2], (byte) 67);
+                    this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[2], (byte) 67);
                   }
                 }
               } else {
                 this.field_f = 2;
-                this.field_n.a(EmailAndPasswordLoginRequest.field_d[2], (byte) 67);
+                this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[2], (byte) 67);
               }
             }
           }
@@ -612,7 +612,7 @@ class LevelTile extends LevelRenderable {
           }
           if (this.field_f == -1) {
             this.field_f = 0;
-            this.field_n.a(EmailAndPasswordLoginRequest.field_d[0], (byte) 76);
+            this.field_n.startAnimation(EmailAndPasswordLoginRequest.field_d[0], (byte) 76);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -653,7 +653,7 @@ class LevelTile extends LevelRenderable {
           this.field_r = MatchSession.floorDivideByPositive(this.field_g, false, 128);
           this.field_o = MatchSession.floorDivideByPositive(this.field_s, false, 240);
           if (!tj.field_c) {
-            this.field_n = new wg();
+            this.field_n = new ModelAnimationPlayer();
           }
           this.setTileTypeAndAnimation((byte) -122, param0);
           return;
@@ -672,7 +672,7 @@ class LevelTile extends LevelRenderable {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!tj.field_c) {
-            this.field_n = new wg();
+            this.field_n = new ModelAnimationPlayer();
           }
           this.copyTileStateFrom(param0, -106);
           return;

@@ -80,7 +80,7 @@ final class ArchiveIndex {
         int var13Lifetime1Lifetime1;
         var16 = Vertigo2.field_L ? 1 : 0;
         try {
-          var17 = new PacketBuffer(hm.decompressArchiveContainer(-20595, param0));
+          var17 = new PacketBuffer(BumpLightingTextureFilter.decompressArchiveContainer(-20595, param0));
           var4 = var17.readUnsignedByte(-11);
           if (var4 >= 5 &&
             var4 <= 7) {
@@ -271,7 +271,7 @@ final class ArchiveIndex {
     ArchiveIndex(byte[] param0, int param1, byte[] param2) {
         int var4_int = 0;
         try {
-          this.field_o = w.computeCrc32Prefix(param0.length, param0, -7);
+          this.field_o = VerticalGradientTextureFilter.computeCrc32Prefix(param0.length, param0, -7);
           if (param1 != this.field_o) {
             throw new RuntimeException();
           }

@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveProvider {
-    static wp field_a;
+    static DomainValidationStatus field_a;
     static boolean field_b;
     static UiPanel field_d;
     static String field_c;
@@ -24,10 +24,10 @@ abstract class ArchiveProvider {
 
     abstract byte[] takeGroupData(boolean param0, int param1);
 
-    final static int a(int param0, int param1) {
+    final static int getChatChannelVisibility(int param0, int param1) {
         int var2 = 0;
         if (param1 == param0) {
-          var2 = rm.field_B;
+          var2 = TileTextureFilter.field_B;
         }
         if (param1 == 1) {
           var2 = ConfirmedEmailAvailabilityValidator.field_p;
@@ -53,7 +53,7 @@ abstract class ArchiveProvider {
     abstract ArchiveIndex loadIndex(boolean param0);
 
     static {
-        field_a = new wp();
+        field_a = new DomainValidationStatus();
         field_c = "CRC mismatch - unable to get a valid download. Please check any firewall/antivirus/filtering software.";
     }
 }

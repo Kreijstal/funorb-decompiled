@@ -235,17 +235,17 @@ final class TextureMaterialProperties {
           var2 = null;
           if (field_g == 0 &&
             null != MultiplayerRejectionOverlayState.field_d) {
-            var2 = w.field_E;
+            var2 = VerticalGradientTextureFilter.field_E;
           }
           if (2 == field_g &&
             !ByteStorage.a((byte) 127)) {
             if (!AccountNameLoginRequest.a(sm.field_Kb, (byte) -125)) {
-              var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, RandomAccessCacheFile.field_b, param0 ^ 410);
+              var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{GameOverlayResources.field_b}, RandomAccessCacheFile.field_b, param0 ^ 410);
               if (var10 != 0) {
-                var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, ShapeDrawingTextureFilter.field_E, 91);
+                var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{GameOverlayResources.field_b}, ShapeDrawingTextureFilter.field_E, 91);
               }
             } else {
-              var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, ShapeDrawingTextureFilter.field_E, 91);
+              var2 = Vertigo2.substituteIndexedPlaceholders(new String[]{GameOverlayResources.field_b}, ShapeDrawingTextureFilter.field_E, 91);
             }
             if (BufferedSocket.field_a) {
               ByteStorage.a((byte) -114, (String) (var2), 2, (String) null, 0, (String) null);
@@ -253,7 +253,7 @@ final class TextureMaterialProperties {
             }
           }
           if (null == var2 &&
-            !nb.field_z &&
+            !CrossPatternTextureFilter.field_z &&
             null == gk.field_c) {
             var2 = AgeValidator.field_l;
           }
@@ -261,7 +261,7 @@ final class TextureMaterialProperties {
             field_b = (UiPanel) null;
           }
           if (null != var2) {
-            ir.a((String) null, MatchSession.field_p, (String) (var2), 0, 0);
+            ir.setChatHeaderText((String) null, MatchSession.field_p, (String) (var2), 0, 0);
           } else {
             var3 = ValidationStatusWidget.field_V;
             var3 = jk.a(15709, var3);
@@ -270,9 +270,9 @@ final class TextureMaterialProperties {
             var6 = field_g;
             var7 = 0;
             if (var6 == 2) {
-              var4 = Vertigo2.substituteIndexedPlaceholders(new String[]{ea.field_b}, di.field_B, -114);
+              var4 = Vertigo2.substituteIndexedPlaceholders(new String[]{GameOverlayResources.field_b}, BoxBlurTextureFilter.field_B, -114);
               var8 = Vertigo2.substituteIndexedPlaceholders(new String[]{var3}, DateInputWidget.field_L, -128);
-              var7 = -485 + (dj.field_d.field_Fb + field_b.field_Fb) - (-GameKeyHandler.field_f.stringWidth(var8) + GameKeyHandler.field_f.stringWidth(var4));
+              var7 = -485 + (SharedPanelAndClientSettingsResources.field_d.field_Fb + field_b.field_Fb) - (-GameKeyHandler.field_f.stringWidth(var8) + GameKeyHandler.field_f.stringWidth(var4));
               if (var7 < 0) {
                 var7 = 0;
               }
@@ -317,27 +317,27 @@ final class TextureMaterialProperties {
               }
               var9 = GameKeyHandler.field_f.stringWidth(var4);
               if (!ArchiveTextureSource.a((byte) 122)) {
-                if (dj.field_d.field_pb &&
-                  var9 > (-dj.field_d.field_ob + PacketBuffer.field_n)) {
+                if (SharedPanelAndClientSettingsResources.field_d.field_pb &&
+                  var9 > (-SharedPanelAndClientSettingsResources.field_d.field_ob + PacketBuffer.field_n)) {
                   if (!MusicPatchNode.field_r) {
                     var1 = pb.field_c;
                   } else {
                     var1 = "Broken!";
                   }
                 }
-                if (dj.field_d.field_tb != 0 &&
-                  dj.field_d.field_ub < var9 &&
+                if (SharedPanelAndClientSettingsResources.field_d.field_tb != 0 &&
+                  SharedPanelAndClientSettingsResources.field_d.field_ub < var9 &&
                   !MusicPatchNode.field_r) {
                   g.a((byte) -10);
                 }
               }
             }
-            ir.a(var5, gg.field_n[var6], var4 + BitmapFont.escapeMarkup(SpriteState.field_D.toString()), var7, 0);
+            ir.setChatHeaderText(var5, SamplePlaybackEntry.field_n[var6], var4 + BitmapFont.escapeMarkup(SpriteState.field_D.toString()), var7, 0);
             if (!MouseWheelInput.field_a) {
               field_b.field_pb = false;
             }
             if (field_b.field_pb) {
-              var1 = Vertigo2.substituteIndexedPlaceholders(new String[]{var3, ea.field_b}, WhirlpoolHasher.field_g, -113);
+              var1 = Vertigo2.substituteIndexedPlaceholders(new String[]{var3, GameOverlayResources.field_b}, WhirlpoolHasher.field_g, -113);
             }
           }
           stackIn_105_0 = var1;

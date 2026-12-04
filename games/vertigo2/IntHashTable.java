@@ -175,7 +175,7 @@ final class IntHashTable {
                     if (var38 == 0) {
                       if (var37 >= 0 &&
                         var37 < TriangleRasterizer.field_q) {
-                        hm.a(0, 0, var25, var38, (byte) 120, var21, var29, param13, var36Lifetime2 + var37, 0);
+                        BumpLightingTextureFilter.a(0, 0, var25, var38, (byte) 120, var21, var29, param13, var36Lifetime2 + var37, 0);
                       }
                     } else {
                       var39 = (-var21 + var22) / var38;
@@ -185,9 +185,9 @@ final class IntHashTable {
                         var38 = -var37 + (TriangleRasterizer.field_q - 1);
                       }
                       if (var37 >= 0) {
-                        hm.a(var41, var40, var25, var38, (byte) 52, var21, var29, param13, var37 + var36Lifetime2, var39);
+                        BumpLightingTextureFilter.a(var41, var40, var25, var38, (byte) 52, var21, var29, param13, var37 + var36Lifetime2, var39);
                       } else {
-                        hm.a(var41, var40, var25 - var40 * var37, var37 + var38, (byte) 40, var21 - var37 * var39, -(var41 * var37) + var29, param13, var36Lifetime2, var39);
+                        BumpLightingTextureFilter.a(var41, var40, var25 - var40 * var37, var37 + var38, (byte) 40, var21 - var37 * var39, -(var41 * var37) + var29, param13, var36Lifetime2, var39);
                       }
                     }
                   }
@@ -331,7 +331,7 @@ final class IntHashTable {
                 if (var37Lifetime1 == 0) {
                   if (var36Lifetime1 >= 0 &&
                     TriangleRasterizer.field_q > var36Lifetime1) {
-                    hm.a(0, 0, var25, var37Lifetime1, (byte) 68, var21, var29, param13, var36Lifetime1 + var35Lifetime1, 0);
+                    BumpLightingTextureFilter.a(0, 0, var25, var37Lifetime1, (byte) 68, var21, var29, param13, var36Lifetime1 + var35Lifetime1, 0);
                   }
                 } else {
                   var38Lifetime1 = (var22 - var21) / var37Lifetime1;
@@ -341,9 +341,9 @@ final class IntHashTable {
                     var37Lifetime1 = -1 - var36Lifetime1 + TriangleRasterizer.field_q;
                   }
                   if (var36Lifetime1 < 0) {
-                    hm.a(var40Lifetime1, var39Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var36Lifetime1 + var37Lifetime1, (byte) 107, var21 - var36Lifetime1 * var38Lifetime1, var29 - var36Lifetime1 * var40Lifetime1, param13, var35Lifetime1, var38Lifetime1);
+                    BumpLightingTextureFilter.a(var40Lifetime1, var39Lifetime1, -(var39Lifetime1 * var36Lifetime1) + var25, var36Lifetime1 + var37Lifetime1, (byte) 107, var21 - var36Lifetime1 * var38Lifetime1, var29 - var36Lifetime1 * var40Lifetime1, param13, var35Lifetime1, var38Lifetime1);
                   } else {
-                    hm.a(var40Lifetime1, var39Lifetime1, var25, var37Lifetime1, (byte) 89, var21, var29, param13, var36Lifetime1 + var35Lifetime1, var38Lifetime1);
+                    BumpLightingTextureFilter.a(var40Lifetime1, var39Lifetime1, var25, var37Lifetime1, (byte) 89, var21, var29, param13, var36Lifetime1 + var35Lifetime1, var38Lifetime1);
                   }
                 }
               }

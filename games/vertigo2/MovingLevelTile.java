@@ -190,7 +190,7 @@ final class MovingLevelTile extends LevelTile {
             var8.drawTransformed(param1, Bzip2State.field_q);
             var8.field_R = var14;
           } else {
-            var15 = (SoftwareModelMesh) (this.field_n.a(true, true, false, var8));
+            var15 = (SoftwareModelMesh) (this.field_n.createAnimatedModelCopy(true, true, false, var8));
             var13 = var15.field_R;
             var8.field_R = param3;
             var15.drawTransformed(param1, Bzip2State.field_q);
@@ -443,7 +443,7 @@ final class MovingLevelTile extends LevelTile {
             MusicTrack var3 = (MusicTrack) null;
             MovingLevelTile.playMusicTrackLooped(9, (MusicTrack) null);
           }
-          bm.a(param1, true, 4);
+          LinearRemapTextureFilter.a(param1, true, 4);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "rn.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

@@ -145,9 +145,9 @@ final class PlayerState {
           this.field_X = -50;
           var2 = -this.field_k + (-480 + this.field_f * 240) - 30 << 8;
           var3 = 64 + var2;
-          var4 = 128 + wg.a(115, -var3 << 8);
+          var4 = 128 + ModelAnimationPlayer.approximateIntegerSquareRoot(115, -var3 << 8);
           var4 = var4 << 1;
-          var5 = -wg.a(124, -var3 << 8) + 128;
+          var5 = -ModelAnimationPlayer.approximateIntegerSquareRoot(124, -var3 << 8) + 128;
           var5 = var5 << 1;
           var4 = var4 >> 8;
           var5 = var5 >> 8;
@@ -216,7 +216,7 @@ final class PlayerState {
           }
           var10 = null;
           if (0 == this.field_Y * this.field_Y) {
-            var10 = uo.field_e;
+            var10 = QuickChatCategoryArchive.field_e;
           } else {
             if (this.field_Y < 0) {
               var10 = LevelSimulation.field_y[-this.field_Y - 1];
@@ -246,7 +246,7 @@ final class PlayerState {
             var13 = var20.length();
             var14 = 6;
             var15 = new StringBuilder(var14);
-            w.resizeBuilderWithPadding(true, ' ', var14, var15);
+            VerticalGradientTextureFilter.resizeBuilderWithPadding(true, ' ', var14, var15);
             for (var16 = 0; -var13 + var14 > var16; var16++) {
               var15.setCharAt(var16, '0');
             }
@@ -518,10 +518,10 @@ final class PlayerState {
                                         !this.field_r &&
                                         0 < this.field_W - var7) {
                                         var8 = -var7 + this.field_W;
-                                        if (null != ln.field_d &&
-                                          ln.field_d.field_B >= 0 &&
+                                        if (null != LobbyAndRasterUtilities.field_d &&
+                                          LobbyAndRasterUtilities.field_d.field_B >= 0 &&
                                           null == AccountCreationResultPanel.field_pb) {
-                                          var9 = ln.field_d.field_s % 3;
+                                          var9 = LobbyAndRasterUtilities.field_d.field_s % 3;
                                           if (var9 != 0) {
                                             if (var9 == 1) {
                                               RichTextWidget.field_R = RichTextWidget.field_R - var8;
@@ -565,10 +565,10 @@ final class PlayerState {
                             !this.field_r &&
                             -var7 + this.field_W > 0) {
                             var8Lifetime2 = this.field_W - var7;
-                            if (ln.field_d != null &&
-                              ln.field_d.field_B >= 0 &&
+                            if (LobbyAndRasterUtilities.field_d != null &&
+                              LobbyAndRasterUtilities.field_d.field_B >= 0 &&
                               AccountCreationResultPanel.field_pb == null) {
-                              var9Lifetime2 = ln.field_d.field_s % 3;
+                              var9Lifetime2 = LobbyAndRasterUtilities.field_d.field_s % 3;
                               if (var9Lifetime2 != 0) {
                                 if (var9Lifetime2 == 1) {
                                   RichTextWidget.field_R = RichTextWidget.field_R - var8Lifetime2;
@@ -611,10 +611,10 @@ final class PlayerState {
                         !this.field_r &&
                         0 < -var7 + this.field_W) {
                         var8Lifetime1 = this.field_W - var7;
-                        if (ln.field_d != null &&
-                          ln.field_d.field_B >= 0 &&
+                        if (LobbyAndRasterUtilities.field_d != null &&
+                          LobbyAndRasterUtilities.field_d.field_B >= 0 &&
                           null == AccountCreationResultPanel.field_pb) {
-                          var9Lifetime1 = ln.field_d.field_s % 3;
+                          var9Lifetime1 = LobbyAndRasterUtilities.field_d.field_s % 3;
                           if (0 == var9Lifetime1) {
                             gi.field_u = gi.field_u + var8Lifetime1;
                           } else {
@@ -719,8 +719,8 @@ final class PlayerState {
         if (!(param0 <= FrameTimer.field_b)) {
           SoundCache.field_d = param0;
         }
-        if (!(param0 >= q.field_x)) {
-          f.field_y = param0;
+        if (!(param0 >= QuickChatPhraseDefinition.field_x)) {
+          RangeMaskTextureFilter.field_y = param0;
         }
         if (!param2) {
           PlayerState.appendPlayerMatchStats(36, -58, true, -105, -9, -63);
@@ -730,9 +730,9 @@ final class PlayerState {
         jf.field_N[BlastEffectRenderer.field_i] = param5;
         int var6 = param5 + param1 + param4;
         int var7 = var6 != 0 ? 1000 * param4 / var6 : 0;
-        hm.field_A[BlastEffectRenderer.field_i] = var7;
-        if (!(f.field_y <= var7)) {
-          f.field_y = var7;
+        BumpLightingTextureFilter.field_A[BlastEffectRenderer.field_i] = var7;
+        if (!(RangeMaskTextureFilter.field_y <= var7)) {
+          RangeMaskTextureFilter.field_y = var7;
         }
         if (!(var7 <= SoundCache.field_d)) {
           SoundCache.field_d = var7;

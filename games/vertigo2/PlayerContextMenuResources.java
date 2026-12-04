@@ -7,7 +7,7 @@ final class PlayerContextMenuResources {
     static String field_c;
     static String field_a;
     static MouseInputHandler field_b;
-    static s field_e;
+    static LeaderboardRequest field_e;
 
     public static void clearStaticReferences(int param0) {
         field_d = null;

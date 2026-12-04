@@ -52,7 +52,7 @@ abstract class TextureDrawingPrimitive {
 
     abstract void drawScaledOutline(int param0, int param1, int param2);
 
-    final static int a(byte param0) {
+    final static int getKeyboardIdleTicks(byte param0) {
         if (param0 != 29) {
           return -36;
         }

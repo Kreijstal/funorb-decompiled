@@ -28,16 +28,16 @@ final class MusicPatchNode extends IntrusiveNode {
     int field_D;
     int field_v;
 
-    final static wp validateDomainLabel(String param0, boolean param1) {
+    final static DomainValidationStatus validateDomainLabel(String param0, boolean param1) {
         int var3 = 0;
         int var2_int = 0;
         int var4 = 0;
         int var5 = 0;
-        ud var6 = null;
-        wp stackIn_3_0 = null;
-        wp stackIn_6_0 = null;
-        wp stackIn_18_0 = null;
-        wp stackIn_21_0 = null;
+        QuickChatCategoryDefinition var6 = null;
+        DomainValidationStatus stackIn_3_0 = null;
+        DomainValidationStatus stackIn_6_0 = null;
+        DomainValidationStatus stackIn_18_0 = null;
+        DomainValidationStatus stackIn_21_0 = null;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
         String stackIn_27_2 = null;
@@ -55,20 +55,20 @@ final class MusicPatchNode extends IntrusiveNode {
             return stackIn_6_0;
           }
           if (!param1) {
-            var6 = (ud) null;
-            MusicPatchNode.a((ud) null, 53);
+            var6 = (QuickChatCategoryDefinition) null;
+            MusicPatchNode.a((QuickChatCategoryDefinition) null, 53);
           }
           for (var3 = 0; var3 < var2_int; var3++) {
             var4 = param0.charAt(var3);
             if (var4 == 45) {
               if (var3 == 0 ||
                 -1 + var2_int == var3) {
-                stackIn_18_0 = bp.field_A;
+                stackIn_18_0 = DisplacementTextureFilter.field_A;
                 return stackIn_18_0;
               }
             } else {
               if (HuffmanCodec.field_d.indexOf(var4) == -1) {
-                stackIn_21_0 = bp.field_A;
+                stackIn_21_0 = DisplacementTextureFilter.field_A;
                 return stackIn_21_0;
               }
             }
@@ -98,7 +98,7 @@ final class MusicPatchNode extends IntrusiveNode {
         this.field_K = null;
     }
 
-    final static void a(ud param0, int param1) {
+    final static void a(QuickChatCategoryDefinition param0, int param1) {
         param0.field_z = new int[]{-1};
         if (param1 <= 82) {
           return;

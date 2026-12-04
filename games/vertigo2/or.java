@@ -41,18 +41,18 @@ final class or {
     }
 
     final static void b(int param0) {
-        kh.a((byte) -32);
+        LobbyPreviewResources.a((byte) -32);
         ArchiveNetworkClient.field_e = true;
         if (param0 == 4) {
           un.field_Ib = true;
           AccountServiceResult.field_e.closeAllDialogs(0);
-          SecondaryNodeHashTable.showLoginProgressDialog(param0 + 31816, false, wp.field_c);
+          SecondaryNodeHashTable.showLoginProgressDialog(param0 + 31816, false, DomainValidationStatus.field_c);
           return;
         }
         field_l = (String) null;
         un.field_Ib = true;
         AccountServiceResult.field_e.closeAllDialogs(0);
-        SecondaryNodeHashTable.showLoginProgressDialog(param0 + 31816, false, wp.field_c);
+        SecondaryNodeHashTable.showLoginProgressDialog(param0 + 31816, false, DomainValidationStatus.field_c);
     }
 
     final static String a(int param0) {
@@ -75,7 +75,7 @@ final class or {
         String var1Lifetime3;
         var5 = Vertigo2.field_L ? 1 : 0;
         if (param0 >= 112) {
-          var15 = "(" + NodeHashTableIterator.field_d + " " + jb.field_G + " " + cp.field_c + ") " + lc.field_f;
+          var15 = "(" + NodeHashTableIterator.field_d + " " + HslAdjustmentTextureFilter.field_G + " " + FullscreenAndNameEntrySupport.field_c + ") " + lc.field_f;
           var1 = var15;
           if (ca.field_b <= 0) {
             return var1;
@@ -102,7 +102,7 @@ final class or {
           return var1Lifetime3;
         }
         field_n = (String[]) null;
-        var9 = "(" + NodeHashTableIterator.field_d + " " + jb.field_G + " " + cp.field_c + ") " + lc.field_f;
+        var9 = "(" + NodeHashTableIterator.field_d + " " + HslAdjustmentTextureFilter.field_G + " " + FullscreenAndNameEntrySupport.field_c + ") " + lc.field_f;
         var1Lifetime1 = var9;
         if (ca.field_b <= 0) {
           return var1Lifetime1;
@@ -172,7 +172,7 @@ final class or {
             String var5 = (String) null;
             or.a((String) null, false, -70, false);
           }
-          kh.a((byte) -32);
+          LobbyPreviewResources.a((byte) -32);
           AccountServiceResult.field_e.closeAllDialogs(param2 - 65536);
           eb.field_d = new LoginPanel(ArchiveIndex.field_u, (String) null, ArchiveNetworkClient.field_e, param3, param1);
           SpectatorOverlayResources.field_b = new StandardContentDialog(AccountServiceResult.field_e, eb.field_d);
@@ -264,7 +264,7 @@ final class or {
         RuntimeException var2_ref = null;
         var5 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (jn.field_g == null) {
+          if (QuickChatPhraseArchive.field_g == null) {
             stackIn_3_0 = null;
             return (SocialListPlayerRow) (stackIn_3_0);
           }
@@ -277,7 +277,7 @@ final class or {
           if (var2 == null) {
             var2 = param1;
           }
-          var3 = (SocialListPlayerRow) (jn.field_g.get(3661, (long)var2.hashCode()));
+          var3 = (SocialListPlayerRow) (QuickChatPhraseArchive.field_g.get(3661, (long)var2.hashCode()));
           while (var3 != null) {
             var7 = (CharSequence) ((Object) var3.field_Mb);
             var4 = rc.a(var7, 320);
@@ -288,7 +288,7 @@ final class or {
               stackIn_19_0 = var3;
               return stackIn_19_0;
             }
-            var3 = (SocialListPlayerRow) (jn.field_g.nextWithSameKey(-122));
+            var3 = (SocialListPlayerRow) (QuickChatPhraseArchive.field_g.nextWithSameKey(-122));
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

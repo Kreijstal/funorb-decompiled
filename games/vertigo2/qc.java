@@ -71,10 +71,10 @@ abstract class qc extends DualLinkNode {
         int var2_intLifetime1;
         var3 = Vertigo2.field_L ? 1 : 0;
         try {
-          qf.field_b = qf.field_b + 1;
-          if (ek.field_E == -1 &&
+          TextureFilterFactory.field_b = TextureFilterFactory.field_b + 1;
+          if (GrayscaleTintTextureFilter.field_E == -1 &&
             or.field_c == -1) {
-            ek.field_E = PacketBuffer.field_n;
+            GrayscaleTintTextureFilter.field_E = PacketBuffer.field_n;
             or.field_c = gb.field_d;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -85,8 +85,8 @@ abstract class qc extends DualLinkNode {
           }
           if (decompiledFrameRemainder0) {
             if (!MusicPatchEnvelope.field_o) {
-              if (qf.field_b >= ProxySocketConnector.field_h) {
-                stackIn_17_0 = (ProxySocketConnector.field_h + ea.field_g > qf.field_b) ? 1 : 0;
+              if (TextureFilterFactory.field_b >= ProxySocketConnector.field_h) {
+                stackIn_17_0 = (ProxySocketConnector.field_h + GameOverlayResources.field_g > TextureFilterFactory.field_b) ? 1 : 0;
               } else {
                 stackIn_17_0 = 0;
               }
@@ -95,15 +95,15 @@ abstract class qc extends DualLinkNode {
             }
             var2_int = stackIn_17_0;
             if (param0 == null) {
-              qf.field_b = 0;
+              TextureFilterFactory.field_b = 0;
             } else {
               if (MusicPatchEnvelope.field_o) {
-                qf.field_b = ProxySocketConnector.field_h;
+                TextureFilterFactory.field_b = ProxySocketConnector.field_h;
               } else {
                 if (var2_int != 0) {
-                  qf.field_b = ProxySocketConnector.field_h;
+                  TextureFilterFactory.field_b = ProxySocketConnector.field_h;
                 } else {
-                  qf.field_b = 0;
+                  TextureFilterFactory.field_b = 0;
                 }
               }
             }
@@ -114,25 +114,25 @@ abstract class qc extends DualLinkNode {
             } else {
               MusicPatchEnvelope.field_o = false;
             }
-            hn.field_n = ek.field_E;
+            hn.field_n = GrayscaleTintTextureFilter.field_E;
             ContentTransitionDialog.field_db = or.field_c;
           }
           PlayerContextMenuResources.field_a = param0;
           if (!MusicPatchEnvelope.field_o &&
-            qf.field_b < ProxySocketConnector.field_h &&
+            TextureFilterFactory.field_b < ProxySocketConnector.field_h &&
             PlayerState.field_s) {
-            hn.field_n = ek.field_E;
-            qf.field_b = 0;
+            hn.field_n = GrayscaleTintTextureFilter.field_E;
+            TextureFilterFactory.field_b = 0;
             ContentTransitionDialog.field_db = or.field_c;
           }
           if (MusicPatchEnvelope.field_o &&
-            qf.field_b == td.field_g) {
+            TextureFilterFactory.field_b == td.field_g) {
             MusicPatchEnvelope.field_o = false;
-            qf.field_b = 0;
+            TextureFilterFactory.field_b = 0;
           }
           or.field_c = -1;
           var2_intLifetime1 = -102 % ((-47 - param1) / 38);
-          ek.field_E = -1;
+          GrayscaleTintTextureFilter.field_E = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

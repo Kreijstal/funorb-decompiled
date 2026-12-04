@@ -161,7 +161,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (ValidationStatusWidget.field_T == this &&
             !NodeHashTableIterator.field_g) {
-            lf.field_B = gk.correctedCurrentTimeMillis(52);
+            HorizontalGradientTextureFilter.field_B = gk.correctedCurrentTimeMillis(52);
             ArrayWidgetContainer.sleepMillis(true, 5000L);
             mr.field_b = null;
             this.shutdownApplet((byte) -53, false);
@@ -237,7 +237,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           return;
         }
         try {
-          lf.field_B = 0L;
+          HorizontalGradientTextureFilter.field_B = 0L;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "og.start()");
         }
@@ -351,7 +351,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         }
     }
 
-    final synchronized void a(byte param0) {
+    final synchronized void recreateGameCanvas(byte param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -441,7 +441,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
         try {
           if (ValidationStatusWidget.field_T == this &&
             !NodeHashTableIterator.field_g) {
-            lf.field_B = 4000L + gk.correctedCurrentTimeMillis(113);
+            HorizontalGradientTextureFilter.field_B = 4000L + gk.correctedCurrentTimeMillis(113);
             return;
           }
           return;
@@ -545,10 +545,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (param5 >= ua.field_e &&
             WidgetContainer.field_D >= param5) {
             var15_ref_int__ = vl.field_e[param5];
-            var16 = TextHotspotBounds.a((byte) -14, ib.field_a, -param4 + param3, ap.field_e);
-            var17 = TextHotspotBounds.a((byte) -14, ib.field_a, param4 + param3, ap.field_e);
-            var18 = TextHotspotBounds.a((byte) -14, ib.field_a, param3 - var8, ap.field_e);
-            var19 = TextHotspotBounds.a((byte) -14, ib.field_a, param3 + var8, ap.field_e);
+            var16 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param4 + param3, CanvasInputAndMusicPatchSupport.field_e);
+            var17 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 + param3, CanvasInputAndMusicPatchSupport.field_e);
+            var18 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 - var8, CanvasInputAndMusicPatchSupport.field_e);
+            var19 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var8, CanvasInputAndMusicPatchSupport.field_e);
             ki.a(-99, var16, var15_ref_int__, var18, param0);
             ki.a(param2 - 84, var18, var15_ref_int__, var19, param1);
             ki.a(-125, var19, var15_ref_int__, var17, param0);
@@ -577,10 +577,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                 var15 <= WidgetContainer.field_D) {
                 if (var8 > var9) {
                   var17Lifetime1 = jo.field_h[var9];
-                  var18Lifetime1 = TextHotspotBounds.a((byte) -14, ib.field_a, param3 + var7_int, ap.field_e);
-                  var19Lifetime1 = TextHotspotBounds.a((byte) -14, ib.field_a, param3 - var7_int, ap.field_e);
-                  var20 = TextHotspotBounds.a((byte) -14, ib.field_a, param3 + var17Lifetime1, ap.field_e);
-                  var21 = TextHotspotBounds.a((byte) -14, ib.field_a, -var17Lifetime1 + param3, ap.field_e);
+                  var18Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var7_int, CanvasInputAndMusicPatchSupport.field_e);
+                  var19Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 - var7_int, CanvasInputAndMusicPatchSupport.field_e);
+                  var20 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var17Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
+                  var21 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var17Lifetime1 + param3, CanvasInputAndMusicPatchSupport.field_e);
                   if (WidgetContainer.field_D >= var16Lifetime1) {
                     var22 = vl.field_e[var16Lifetime1];
                     ki.a(-102, var19Lifetime1, var22, var21, param0);
@@ -594,8 +594,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     ki.a(-79, var20, var22Lifetime2, var18Lifetime1, param0);
                   }
                 } else {
-                  var17Lifetime1 = TextHotspotBounds.a((byte) -14, ib.field_a, var7_int + param3, ap.field_e);
-                  var18Lifetime1 = TextHotspotBounds.a((byte) -14, ib.field_a, -var7_int + param3, ap.field_e);
+                  var17Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var7_int + param3, CanvasInputAndMusicPatchSupport.field_e);
+                  var18Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -var7_int + param3, CanvasInputAndMusicPatchSupport.field_e);
                   if (var16Lifetime1 <= WidgetContainer.field_D) {
                     ki.a(param2 ^ 87, var18Lifetime1, vl.field_e[var16Lifetime1], var17Lifetime1, param0);
                   }
@@ -612,10 +612,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
               var15Lifetime1 <= WidgetContainer.field_D) {
               var17Lifetime1Lifetime1 = param3 + var9;
               var18Lifetime1Lifetime1 = -var9 + param3;
-              if (var17Lifetime1Lifetime1 >= ap.field_e &&
-                var18Lifetime1Lifetime1 <= ib.field_a) {
-                var17Lifetime1Lifetime1 = TextHotspotBounds.a((byte) -14, ib.field_a, var17Lifetime1Lifetime1, ap.field_e);
-                var18Lifetime1Lifetime1 = TextHotspotBounds.a((byte) -14, ib.field_a, var18Lifetime1Lifetime1, ap.field_e);
+              if (var17Lifetime1Lifetime1 >= CanvasInputAndMusicPatchSupport.field_e &&
+                var18Lifetime1Lifetime1 <= BitAndTextureDimensions.field_a) {
+                var17Lifetime1Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var17Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
+                var18Lifetime1Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, var18Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
                 if (var8 <= var7_int) {
                   if (WidgetContainer.field_D >= var16Lifetime1Lifetime1) {
                     ki.a(-91, var18Lifetime1Lifetime1, vl.field_e[var16Lifetime1Lifetime1], var17Lifetime1Lifetime1, param0);
@@ -632,8 +632,8 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     stackIn_73_0 = jo.field_h[var7_int];
                   }
                   var19Lifetime1Lifetime1 = stackIn_73_0;
-                  var20Lifetime1 = TextHotspotBounds.a((byte) -14, ib.field_a, param3 + var19Lifetime1Lifetime1, ap.field_e);
-                  var21Lifetime1 = TextHotspotBounds.a((byte) -14, ib.field_a, param3 - var19Lifetime1Lifetime1, ap.field_e);
+                  var20Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 + var19Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
+                  var21Lifetime1 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param3 - var19Lifetime1Lifetime1, CanvasInputAndMusicPatchSupport.field_e);
                   if (var16Lifetime1Lifetime1 <= WidgetContainer.field_D) {
                     var22Lifetime1 = vl.field_e[var16Lifetime1Lifetime1];
                     ki.a(-95, var18Lifetime1Lifetime1, var22Lifetime1, var21Lifetime1, param0);
@@ -821,7 +821,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
           if (ValidationStatusWidget.field_T == this &&
             !NodeHashTableIterator.field_g) {
             uh.field_sc = true;
-            if (kj.field_E &&
+            if (FlipTextureFilter.field_E &&
               gk.correctedCurrentTimeMillis(88) - nf.field_x > 1000L) {
               var2 = param0.getClipBounds();
               if (null != var2) {
@@ -872,10 +872,10 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
             var6_int = (int)(var2_long - var4);
             IntrusiveNode.field_d = ((var6_int >> 1) + 32000) / var6_int;
           }
-          fieldTemp$1 = km.field_x;
-          km.field_x = km.field_x + 1;
+          fieldTemp$1 = CachedNoisePermutation.field_x;
+          CachedNoisePermutation.field_x = CachedNoisePermutation.field_x + 1;
           if (fieldTemp$1 > 50) {
-            km.field_x = km.field_x - 50;
+            CachedNoisePermutation.field_x = CachedNoisePermutation.field_x - 50;
             uh.field_sc = true;
             DisplayNameSelectionPanel.field_F.setSize(op.field_c, gh.field_a);
             DisplayNameSelectionPanel.field_F.setVisible(true);
@@ -996,7 +996,7 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   if (stackIn_80_0 > stackIn_80_1) {
                     break;
                   }
-                  kj.field_E = true;
+                  FlipTextureFilter.field_E = true;
                   break;
                 }
               }
@@ -1015,14 +1015,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                   }
                 }
                 nf.recordMaximumHeapMegabytes(true);
-                this.a((byte) -57);
-                TextLayout.field_g = nn.a(gh.field_a, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F), true, op.field_c);
+                this.recreateGameCanvas((byte) -57);
+                TextLayout.field_g = nn.createComponentRasterBuffer(gh.field_a, (java.awt.Component) ((Object) DisplayNameSelectionPanel.field_F), true, op.field_c);
                 this.initializeClient(255);
-                IsaacCipher.field_i = bl.c(true);
+                IsaacCipher.field_i = bl.createGameClock(true);
                 do {
                   boolean decompiledFrameRemainder0 = true;
-                  if (lf.field_B != 0L) {
-                    stackIn_101_0 = compareLongs(~gk.correctedCurrentTimeMillis(73), ~lf.field_B);
+                  if (HorizontalGradientTextureFilter.field_B != 0L) {
+                    stackIn_101_0 = compareLongs(~gk.correctedCurrentTimeMillis(73), ~HorizontalGradientTextureFilter.field_B);
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_101_0 <= 0)) {
@@ -1030,14 +1030,14 @@ public abstract class GameApplet extends java.applet.Applet implements Runnable,
                     }
                   }
                   if (decompiledFrameRemainder0) {
-                    tf.field_n = IsaacCipher.field_i.waitAndCountTicks(RichTextLayout.field_w, true);
+                    ChatPacketAndOverlaySupport.field_n = IsaacCipher.field_i.waitAndCountTicks(RichTextLayout.field_w, true);
                     stackIn_101_0 = 0;
                   }
                   var3 = stackIn_101_0;
                   do {
-                    if (!(var3 < tf.field_n)) {
+                    if (!(var3 < ChatPacketAndOverlaySupport.field_n)) {
                       this.renderAppletFrame(31);
-                      e.postAwtWakeupEvent(gi.field_s, DisplayNameSelectionPanel.field_F, -29785);
+                      WidgetAppearance.postAwtWakeupEvent(gi.field_s, DisplayNameSelectionPanel.field_F, -29785);
                       break;
                     }
                     this.processClientTick(11);

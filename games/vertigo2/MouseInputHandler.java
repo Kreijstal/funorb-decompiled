@@ -13,7 +13,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
             SecondaryNodeDequeIterator.field_a = 0;
             ja.field_h = param0.getX();
             ca.field_c = param0.getY();
-            ej.field_f = true;
+            SavedLoginMethod.field_f = true;
           }
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "sa.mouseEntered(" + (param0 != null ? "{...}" : "null") + ')');
@@ -33,7 +33,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           SecondaryNodeDequeIterator.field_a = 0;
           ja.field_h = -1;
           ca.field_c = -1;
-          ej.field_f = true;
+          SavedLoginMethod.field_f = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -80,7 +80,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
               DisplayMode.field_f = 2;
             }
             var2_int = param0.getModifiers();
-            ej.field_f = true;
+            SavedLoginMethod.field_f = true;
             if ((var2_int & 8) == 0) {
             }
             if (0 == (var2_int & 16)) {
@@ -159,7 +159,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           SecondaryNodeDequeIterator.field_a = 0;
           ja.field_h = param0.getX();
           ca.field_c = param0.getY();
-          ej.field_f = true;
+          SavedLoginMethod.field_f = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -189,7 +189,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (PlayerContextMenuResources.field_b != null) {
             SecondaryNodeDequeIterator.field_a = 0;
             DisplayMode.field_f = 0;
-            ej.field_f = true;
+            SavedLoginMethod.field_f = true;
             var2_int = param0.getModifiers();
             if ((16 & var2_int) != 0) {
             }
@@ -230,7 +230,7 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           SecondaryNodeDequeIterator.field_a = 0;
           ja.field_h = param0.getX();
           ca.field_c = param0.getY();
-          ej.field_f = true;
+          SavedLoginMethod.field_f = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

@@ -32,20 +32,20 @@ final class b {
         try {
           if (null != this.field_k && ((RadialSelectorWidget.field_N != this.field_o ||
             param1 == 2) &&
-            2 == ba.field_d)) {
+            2 == BirthDateValidationStatus.field_d)) {
             var7 = this.a(true);
             var4 = var7;
             var5 = vo.a(this.field_k, 0);
             var6 = UiWidget.b(this.field_k, 100) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
-              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, ln.field_e, 69), 4, 0);
+              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, LobbyAndRasterUtilities.field_e, 69), 4, 0);
               this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, BitPacketBuffer.field_x, 103), 6, 0);
               if (param0 != null &&
                 param1 != 2 &&
                 !MusicPatchNode.field_r) {
                 this.field_g = param0;
-                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, wp.field_b, -124), 19, 0);
+                this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, DomainValidationStatus.field_b, -124), 19, 0);
               }
             }
             if (var5 != null) {
@@ -57,13 +57,13 @@ final class b {
                 this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, hh.field_d, 76), 18, 0);
                 if (param0 != null) {
                   this.field_g = param0;
-                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, wp.field_b, -128), 19, 0);
+                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, DomainValidationStatus.field_b, -128), 19, 0);
                 }
               }
               this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, ProgressDialog.field_X, -115), 5, 0);
             }
             if (var6 != 0) {
-              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, f.field_J, -121), 7, 0);
+              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var7}, RangeMaskTextureFilter.field_J, -121), 7, 0);
             }
           }
           var4_int = -4 / ((param2 + 17) / 33);
@@ -92,7 +92,7 @@ final class b {
           this.field_j = 36;
           return;
         }
-        uh var5 = ln.a(0, this.field_j);
+        uh var5 = LobbyAndRasterUtilities.findLobbyGameById(0, this.field_j);
         if (var5 != null) {
           var3 = var5.field_Nb;
           if (!var5.field_Sb) {
@@ -228,7 +228,7 @@ final class b {
           }
           this.field_c = param1.field_s;
           if (param1.field_s == 0) {
-            if (rm.field_B == 0) {
+            if (TileTextureFilter.field_B == 0) {
               this.field_n.a(jk.field_a, 12, 0);
             }
             this.field_n.a(on.field_d, 13, 0);
@@ -269,7 +269,7 @@ final class b {
         if (param1 != 17) {
           return false;
         }
-        up.field_z = new cb(this.field_l.field_ob, this.field_l.field_C, this.field_l.field_Fb, this.field_l.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, this.field_k, this.field_o);
+        WeaveTextureFilter.field_z = new cb(this.field_l.field_ob, this.field_l.field_C, this.field_l.field_Fb, this.field_l.field_db, param2, PlayerAvatarRenderer.field_D, TextureOperator.field_s, eh.field_a, AccountRequestState.field_b, LoopingGameSoundController.field_a, ja.field_e, this.field_k, this.field_o);
         return true;
     }
 
@@ -280,7 +280,7 @@ final class b {
           this.field_j = 28;
         }
         if (param1 == 8) {
-          di.a((byte) 119, this.field_o, this.field_k);
+          BoxBlurTextureFilter.a((byte) 119, this.field_o, this.field_k);
           return true;
         }
         if (param1 == 18) {
@@ -512,14 +512,14 @@ final class b {
           return;
         }
         var7 = LevelTile.findLobbyPlayerById(this.field_o, -119);
-        var4 = eq.a(this.field_o, (byte) 84);
+        var4 = ClampTextureFilter.findLobbyPlayerRowById(this.field_o, (byte) 84);
         var5 = this.a(true);
         if (var4 != null) {
           if (!BezierTexturePrimitive.field_j.field_kc) {
-            this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, vi.field_s, -126), 1, 0);
+            this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, CampaignScoreSubmission.field_s, -126), 1, 0);
           } else {
             if (BezierTexturePrimitive.field_j.field_Yb >= 0) {
-              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, vi.field_s, -126), 1, 0);
+              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, CampaignScoreSubmission.field_s, -126), 1, 0);
             }
           }
         } else {
@@ -527,7 +527,7 @@ final class b {
             BezierTexturePrimitive.field_j.field_vc &&
             BezierTexturePrimitive.field_j.field_Qb < BezierTexturePrimitive.field_j.field_uc) {
             if (var7.field_Yb) {
-              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, kh.field_a, param0 ^ -118), 1, 0);
+              this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, LobbyPreviewResources.field_a, param0 ^ -118), 1, 0);
             } else {
               if (!param1) {
                 this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, pp.field_v, -118), 0, 0);
@@ -535,7 +535,7 @@ final class b {
                 if (!var7.field_Ob) {
                   this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, pp.field_v, -118), 0, 0);
                 } else {
-                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, te.field_y, param0 ^ 9), 0, param0 + 0);
+                  this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, ConstantColorTextureFilter.field_y, param0 ^ 9), 0, param0 + 0);
                   this.field_n.a(Vertigo2.substituteIndexedPlaceholders(new String[]{var5}, MultiplayerRejectionOverlayState.field_a, -7), 1, 0);
                 }
               }
@@ -568,7 +568,7 @@ final class b {
           return true;
         }
         if (param0 == 3) {
-          qk.d(this.field_j, param1, 18964);
+          TiledSpriteTextureFilter.d(this.field_j, param1, 18964);
           return true;
         }
         if (param0 == 10) {
@@ -576,13 +576,13 @@ final class b {
           return true;
         }
         if (param0 == 15) {
-          fa.a(param1, this.field_j, true);
+          QueuedPlayerSlot.a(param1, this.field_j, true);
           return true;
         }
         if (16 != param0) {
           return false;
         }
-        fa.a(param1, 0, true);
+        QueuedPlayerSlot.a(param1, 0, true);
         return true;
     }
 

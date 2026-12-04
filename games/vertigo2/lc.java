@@ -54,13 +54,13 @@ final class lc {
           var17 = var16;
           var17.position = -2 + param1.length;
           RetryAndFullscreenState.field_m = var17.readUnsignedShort((byte) -11);
-          vi.field_w = new int[RetryAndFullscreenState.field_m];
+          CampaignScoreSubmission.field_w = new int[RetryAndFullscreenState.field_m];
           vl.field_j = new boolean[RetryAndFullscreenState.field_m];
           pc.field_a = new int[RetryAndFullscreenState.field_m];
           mh.field_c = new int[RetryAndFullscreenState.field_m];
           ca.field_a = new int[RetryAndFullscreenState.field_m];
-          ej.field_c = new byte[RetryAndFullscreenState.field_m][];
-          se.field_y = new byte[RetryAndFullscreenState.field_m][];
+          SavedLoginMethod.field_c = new byte[RetryAndFullscreenState.field_m][];
+          SlopeMagnitudeTextureFilter.field_y = new byte[RetryAndFullscreenState.field_m][];
           var17.position = param1.length - 7 - RetryAndFullscreenState.field_m * 8;
           BirthDateChatEnableForm.field_M = var17.readUnsignedShort((byte) -11);
           vj.field_c = var17.readUnsignedShort((byte) -11);
@@ -75,14 +75,14 @@ final class lc {
             mh.field_c[var4Lifetime2] = var17.readUnsignedShort((byte) -11);
           }
           for (var4Lifetime3 = 0; RetryAndFullscreenState.field_m > var4Lifetime3; var4Lifetime3++) {
-            vi.field_w[var4Lifetime3] = var17.readUnsignedShort((byte) -11);
+            CampaignScoreSubmission.field_w[var4Lifetime3] = var17.readUnsignedShort((byte) -11);
           }
           var17.position = -(3 * (var3 - 1)) + (param1.length - 7 - RetryAndFullscreenState.field_m * 8);
-          in.field_c = new int[var3];
+          ChatHistoryAndClientUi.field_c = new int[var3];
           for (var4Lifetime4 = 1; var3 > var4Lifetime4; var4Lifetime4++) {
-            in.field_c[var4Lifetime4] = var17.readUnsignedMedium(0);
-            if (in.field_c[var4Lifetime4] == 0) {
-              in.field_c[var4Lifetime4] = 1;
+            ChatHistoryAndClientUi.field_c[var4Lifetime4] = var17.readUnsignedMedium(0);
+            if (ChatHistoryAndClientUi.field_c[var4Lifetime4] == 0) {
+              ChatHistoryAndClientUi.field_c[var4Lifetime4] = 1;
             }
           }
           if (param0 <= 52) {
@@ -91,16 +91,16 @@ final class lc {
           var17.position = 0;
           for (var4Lifetime5 = 0; var4Lifetime5 < RetryAndFullscreenState.field_m; var4Lifetime5++) {
             var5 = mh.field_c[var4Lifetime5];
-            var6 = vi.field_w[var4Lifetime5];
+            var6 = CampaignScoreSubmission.field_w[var4Lifetime5];
             var7 = var6 * var5;
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            se.field_y[var4Lifetime5] = var20;
+            SlopeMagnitudeTextureFilter.field_y[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;
-            ej.field_c[var4Lifetime5] = var21;
+            SavedLoginMethod.field_c[var4Lifetime5] = var21;
             var10 = 0;
             var11 = var17.readUnsignedByte(-11);
             stackIn_24_0 = 0;

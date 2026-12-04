@@ -172,33 +172,33 @@ final class DiskArchiveRequest extends ArchiveRequest {
             Archive.field_c = new int[var24_int];
             IntHashTable.field_c = new int[var24_int];
           }
-          if (ba.field_e == null ||
-            !(2 * param0 <= ba.field_e.length)) {
+          if (BirthDateValidationStatus.field_e == null ||
+            !(2 * param0 <= BirthDateValidationStatus.field_e.length)) {
             var24_intLifetime1 = 100 + 2 * param0;
-            ba.field_e = new int[var24_intLifetime1];
+            BirthDateValidationStatus.field_e = new int[var24_intLifetime1];
             la.field_d = new int[var24_intLifetime1];
           }
           var24 = IntHashTable.field_c;
-          if (wb.field_E == null) {
-            wb.field_E = new int[16];
+          if (DiagonalWaveTextureFilter.field_E == null) {
+            DiagonalWaveTextureFilter.field_E = new int[16];
           }
           var25 = Archive.field_c;
-          var26 = wb.field_E;
-          var27 = ba.field_e;
+          var26 = DiagonalWaveTextureFilter.field_E;
+          var27 = BirthDateValidationStatus.field_e;
           MultiplayerLobbyState.field_b = 0;
           RegistrationAndRespawnUi.field_d = 0;
-          rm.field_y = 0;
+          TileTextureFilter.field_y = 0;
           eb.field_b = 0;
           var28 = la.field_d;
-          if (null == kh.field_c ||
-            !(param14 <= kh.field_c.length)) {
-            kh.field_c = new int[param14 + 100];
+          if (null == LobbyPreviewResources.field_c ||
+            !(param14 <= LobbyPreviewResources.field_c.length)) {
+            LobbyPreviewResources.field_c = new int[param14 + 100];
             MouseInputHandler.field_c = new int[100 + param14];
             AccountNameAvailabilityValidator.field_q = new int[param14 + 100];
           }
           if (CanvasInputAndViewportState.field_a == null ||
             !(CanvasInputAndViewportState.field_a.length >= param0)) {
-            hm.field_C = new int[param0 + 100];
+            BumpLightingTextureFilter.field_C = new int[param0 + 100];
             CanvasInputAndViewportState.field_a = new int[100 + param0];
             MusicPatch.field_s = new int[100 + param0];
           }
@@ -209,21 +209,21 @@ final class DiskArchiveRequest extends ArchiveRequest {
             or.field_e = new int[100 + param0];
             LevelCompletionAndScoreResources.field_e = new int[100 + param0];
           }
-          if (lf.field_z == null ||
-            !(param14 <= lf.field_z.length)) {
+          if (HorizontalGradientTextureFilter.field_z == null ||
+            !(param14 <= HorizontalGradientTextureFilter.field_z.length)) {
             StandardContentDialog.field_hb = new int[100 + param14];
             MovingLevelTile.field_z = new int[param14 + 100];
-            lf.field_z = new int[param14 + 100];
+            HorizontalGradientTextureFilter.field_z = new int[param14 + 100];
           }
           if (null == b.field_m ||
             !(b.field_m.length >= param0)) {
             vj.field_f = new int[param0 + 100];
             b.field_m = new int[100 + param0];
-            tf.field_p = new int[100 + param0];
+            ChatPacketAndOverlaySupport.field_p = new int[100 + param0];
           }
-          if (null != param9 && (null == vf.field_y ||
-            !(param0 <= vf.field_y.length))) {
-            vf.field_y = new int[100 + param0];
+          if (null != param9 && (null == ArithmeticCombineTextureFilter.field_y ||
+            !(param0 <= ArithmeticCombineTextureFilter.field_y.length))) {
+            ArithmeticCombineTextureFilter.field_y = new int[100 + param0];
             PcmOutputWorker.field_f = new int[param0 + 100];
             hn.field_s = new int[100 + param0];
           }
@@ -281,7 +281,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                   var35 = fieldTemp$1;
                   var24[var40] = fieldTemp$1;
-                  kh.field_c[var35] = var43;
+                  LobbyPreviewResources.field_c[var35] = var43;
                   AccountNameAvailabilityValidator.field_q[var35] = var44;
                   MouseInputHandler.field_c[var35] = var45;
                 }
@@ -292,7 +292,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                   var35 = fieldTemp$2;
                   var24[var41] = fieldTemp$2;
-                  kh.field_c[var35] = var46;
+                  LobbyPreviewResources.field_c[var35] = var46;
                   AccountNameAvailabilityValidator.field_q[var35] = var47;
                   MouseInputHandler.field_c[var35] = var48;
                 }
@@ -303,11 +303,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                   var35 = fieldTemp$3;
                   var24[var42] = fieldTemp$3;
-                  kh.field_c[var35] = var49;
+                  LobbyPreviewResources.field_c[var35] = var49;
                   AccountNameAvailabilityValidator.field_q[var35] = var50;
                   MouseInputHandler.field_c[var35] = var51;
                 }
-                hm.field_C[var34] = var35;
+                BumpLightingTextureFilter.field_C[var34] = var35;
                 if (param9 != null) {
                   or.field_e[var34] = param9[var39];
                   LevelCompletionAndScoreResources.field_e[var34] = param10[var39];
@@ -315,10 +315,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 }
                 var27[var34] = var39;
               } else if ((-var54 | (-var53 | -var52)) < 0) {
-                if (kh.field_c.length < (param14 + var30 + 4)) {
+                if (LobbyPreviewResources.field_c.length < (param14 + var30 + 4)) {
                   var55 = new int[param14 + var30 + 104];
-                  ArrayBlockSupport.copyIntRange(kh.field_c, 0, var55, 0, RegistrationAndRespawnUi.field_d);
-                  kh.field_c = var55;
+                  ArrayBlockSupport.copyIntRange(LobbyPreviewResources.field_c, 0, var55, 0, RegistrationAndRespawnUi.field_d);
+                  LobbyPreviewResources.field_c = var55;
                   var55Lifetime4 = new int[var30 + param14 + 104];
                   ArrayBlockSupport.copyIntRange(AccountNameAvailabilityValidator.field_q, 0, var55Lifetime4, 0, RegistrationAndRespawnUi.field_d);
                   AccountNameAvailabilityValidator.field_q = var55Lifetime4;
@@ -326,10 +326,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   ArrayBlockSupport.copyIntRange(MouseInputHandler.field_c, 0, var55Lifetime5, 0, RegistrationAndRespawnUi.field_d);
                   MouseInputHandler.field_c = var55Lifetime5;
                 }
-                if (4 + param14 + var32 > lf.field_z.length) {
+                if (4 + param14 + var32 > HorizontalGradientTextureFilter.field_z.length) {
                   var55Lifetime1 = new int[param14 - (-var32 - 104)];
-                  ArrayBlockSupport.copyIntRange(lf.field_z, 0, var55Lifetime1, 0, MultiplayerLobbyState.field_b);
-                  lf.field_z = var55Lifetime1;
+                  ArrayBlockSupport.copyIntRange(HorizontalGradientTextureFilter.field_z, 0, var55Lifetime1, 0, MultiplayerLobbyState.field_b);
+                  HorizontalGradientTextureFilter.field_z = var55Lifetime1;
                   var55Lifetime1Lifetime1 = new int[var32 + param14 + 104];
                   ArrayBlockSupport.copyIntRange(StandardContentDialog.field_hb, 0, var55Lifetime1Lifetime1, 0, MultiplayerLobbyState.field_b);
                   StandardContentDialog.field_hb = var55Lifetime1Lifetime1;
@@ -375,7 +375,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                     var56++;
                     var35 = incrementValue$4;
                     var24[var40] = incrementValue$4;
-                    kh.field_c[var35] = var43;
+                    LobbyPreviewResources.field_c[var35] = var43;
                     AccountNameAvailabilityValidator.field_q[var35] = var44;
                     MouseInputHandler.field_c[var35] = var45;
                   }
@@ -390,7 +390,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                     var57++;
                     var35 = incrementValue$5;
                     var25[var40] = incrementValue$5;
-                    lf.field_z[var35] = var43;
+                    HorizontalGradientTextureFilter.field_z[var35] = var43;
                     StandardContentDialog.field_hb[var35] = var44;
                     MovingLevelTile.field_z[var35] = var45;
                   }
@@ -409,7 +409,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   var63 = (-(var37 * var52) + var36 * var53) / var64;
                   var62 = (var45 * var53 - var48 * var52) / var64;
                   var61 = (var44 * var53 - var52 * var47) / var64;
-                  kh.field_c[var35] = var60;
+                  LobbyPreviewResources.field_c[var35] = var60;
                   AccountNameAvailabilityValidator.field_q[var35] = var61;
                   MouseInputHandler.field_c[var35] = var62;
                   var26[var58 + 0] = var35;
@@ -418,7 +418,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   incrementValue$7 = var57;
                   var57++;
                   var35 = incrementValue$7;
-                  lf.field_z[var35] = var60;
+                  HorizontalGradientTextureFilter.field_z[var35] = var60;
                   StandardContentDialog.field_hb[var35] = var61;
                   MovingLevelTile.field_z[var35] = var62;
                   var26[4 + var59] = var35;
@@ -432,7 +432,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                     var56++;
                     var35 = incrementValue$8;
                     var24[var41] = incrementValue$8;
-                    kh.field_c[var35] = var46;
+                    LobbyPreviewResources.field_c[var35] = var46;
                     AccountNameAvailabilityValidator.field_q[var35] = var47;
                     MouseInputHandler.field_c[var35] = var48;
                   }
@@ -447,7 +447,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                     var57++;
                     var35 = incrementValue$9;
                     var25[var41] = incrementValue$9;
-                    lf.field_z[var35] = var46;
+                    HorizontalGradientTextureFilter.field_z[var35] = var46;
                     StandardContentDialog.field_hb[var35] = var47;
                     MovingLevelTile.field_z[var35] = var48;
                   }
@@ -466,7 +466,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   var63Lifetime1 = (var37 * var54 - var53 * var38) / var64Lifetime1;
                   var62Lifetime1 = (var48 * var54 - var53 * var51) / var64Lifetime1;
                   var60Lifetime1 = (var46 * var54 - var53 * var49) / var64Lifetime1;
-                  kh.field_c[var35] = var60Lifetime1;
+                  LobbyPreviewResources.field_c[var35] = var60Lifetime1;
                   AccountNameAvailabilityValidator.field_q[var35] = var61Lifetime1;
                   MouseInputHandler.field_c[var35] = var62Lifetime1;
                   var26[var58 + 0] = var35;
@@ -475,7 +475,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   var57++;
                   var35 = incrementValue$11;
                   var58++;
-                  lf.field_z[var35] = var60Lifetime1;
+                  HorizontalGradientTextureFilter.field_z[var35] = var60Lifetime1;
                   StandardContentDialog.field_hb[var35] = var61Lifetime1;
                   MovingLevelTile.field_z[var35] = var62Lifetime1;
                   var26[var59 + 4] = var35;
@@ -489,7 +489,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                     var56++;
                     var35 = incrementValue$12;
                     var24[var42] = incrementValue$12;
-                    kh.field_c[var35] = var49;
+                    LobbyPreviewResources.field_c[var35] = var49;
                     AccountNameAvailabilityValidator.field_q[var35] = var50;
                     MouseInputHandler.field_c[var35] = var51;
                   }
@@ -504,7 +504,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                     var57++;
                     var35 = incrementValue$13;
                     var25[var42] = incrementValue$13;
-                    lf.field_z[var35] = var49;
+                    HorizontalGradientTextureFilter.field_z[var35] = var49;
                     StandardContentDialog.field_hb[var35] = var50;
                     MovingLevelTile.field_z[var35] = var51;
                   }
@@ -522,7 +522,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   var61Lifetime2 = (-(var54 * var44) + var52 * var50) / var64Lifetime2;
                   var62Lifetime2 = (var52 * var51 - var54 * var45) / var64Lifetime2;
                   var60Lifetime2 = (var52 * var49 - var43 * var54) / var64Lifetime2;
-                  kh.field_c[var35] = var60Lifetime2;
+                  LobbyPreviewResources.field_c[var35] = var60Lifetime2;
                   AccountNameAvailabilityValidator.field_q[var35] = var61Lifetime2;
                   MouseInputHandler.field_c[var35] = var62Lifetime2;
                   var26[var58 + 0] = var35;
@@ -531,7 +531,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   incrementValue$15 = var57;
                   var57++;
                   var35 = incrementValue$15;
-                  lf.field_z[var35] = var60Lifetime2;
+                  HorizontalGradientTextureFilter.field_z[var35] = var60Lifetime2;
                   StandardContentDialog.field_hb[var35] = var61Lifetime2;
                   MovingLevelTile.field_z[var35] = var62Lifetime2;
                   var26[var59 + 4] = var35;
@@ -549,8 +549,8 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   ArrayBlockSupport.copyIntRange(MusicPatch.field_s, 0, var55Lifetime2Lifetime1, 0, var34);
                   MusicPatch.field_s = var55Lifetime2Lifetime1;
                   var55Lifetime2Lifetime2 = new int[98 + var31 + (param0 + var58)];
-                  ArrayBlockSupport.copyIntRange(hm.field_C, 0, var55Lifetime2Lifetime2, 0, var34);
-                  hm.field_C = var55Lifetime2Lifetime2;
+                  ArrayBlockSupport.copyIntRange(BumpLightingTextureFilter.field_C, 0, var55Lifetime2Lifetime2, 0, var34);
+                  BumpLightingTextureFilter.field_C = var55Lifetime2Lifetime2;
                   if (param9 != null) {
                     var55Lifetime2Lifetime3 = new int[98 + var58 + (var31 + param0)];
                     ArrayBlockSupport.copyIntRange(or.field_e, 0, var55Lifetime2Lifetime3, 0, var34);
@@ -565,7 +565,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 }
                 CanvasInputAndViewportState.field_a[var34] = var26[0];
                 MusicPatch.field_s[var34] = var26[1];
-                hm.field_C[var34] = var26[2];
+                BumpLightingTextureFilter.field_C[var34] = var26[2];
                 if (param9 != null) {
                   if (var65 == 0) {
                     or.field_e[var34] = var36;
@@ -580,7 +580,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 if (var58 == 4) {
                   CanvasInputAndViewportState.field_a[var34] = var26[2];
                   MusicPatch.field_s[var34] = var26[3];
-                  hm.field_C[var34] = var26[0];
+                  BumpLightingTextureFilter.field_C[var34] = var26[0];
                   if (null != param9) {
                     if (var65 != 0) {
                       or.field_e[var34] = var26[10];
@@ -596,22 +596,22 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 }
                 var32 = var32 + (var57 - MultiplayerLobbyState.field_b);
                 eb.field_b = var34;
-                var34 = rm.field_y;
+                var34 = TileTextureFilter.field_y;
                 MultiplayerLobbyState.field_b = var57;
                 if ((var59 + (param0 + var33 - 2)) > b.field_m.length) {
                   var55Lifetime3 = new int[98 + (param0 + var33) + var59];
                   ArrayBlockSupport.copyIntRange(b.field_m, 0, var55Lifetime3, 0, var34);
                   b.field_m = var55Lifetime3;
                   var55Lifetime3Lifetime1 = new int[param0 + var33 + (var59 + 98)];
-                  ArrayBlockSupport.copyIntRange(tf.field_p, 0, var55Lifetime3Lifetime1, 0, var34);
-                  tf.field_p = var55Lifetime3Lifetime1;
+                  ArrayBlockSupport.copyIntRange(ChatPacketAndOverlaySupport.field_p, 0, var55Lifetime3Lifetime1, 0, var34);
+                  ChatPacketAndOverlaySupport.field_p = var55Lifetime3Lifetime1;
                   var55Lifetime3Lifetime2 = new int[var59 + param0 + (var33 + 98)];
                   ArrayBlockSupport.copyIntRange(vj.field_f, 0, var55Lifetime3Lifetime2, 0, var34);
                   vj.field_f = var55Lifetime3Lifetime2;
                   if (param9 != null) {
                     var55Lifetime3Lifetime3 = new int[98 + var59 + (var33 + param0)];
-                    ArrayBlockSupport.copyIntRange(vf.field_y, 0, var55Lifetime3Lifetime3, 0, var34);
-                    vf.field_y = var55Lifetime3Lifetime3;
+                    ArrayBlockSupport.copyIntRange(ArithmeticCombineTextureFilter.field_y, 0, var55Lifetime3Lifetime3, 0, var34);
+                    ArithmeticCombineTextureFilter.field_y = var55Lifetime3Lifetime3;
                     var55Lifetime3Lifetime3 = new int[98 + param0 + (var33 + var59)];
                     ArrayBlockSupport.copyIntRange(hn.field_s, 0, var55Lifetime3Lifetime3, 0, var34);
                     hn.field_s = var55Lifetime3Lifetime3;
@@ -621,29 +621,29 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   }
                 }
                 b.field_m[var34] = var26[4];
-                tf.field_p[var34] = var26[5];
+                ChatPacketAndOverlaySupport.field_p[var34] = var26[5];
                 vj.field_f[var34] = var26[6];
                 if (param9 != null) {
                   if (var65 != 0) {
-                    vf.field_y[var34] = var26[12];
+                    ArithmeticCombineTextureFilter.field_y[var34] = var26[12];
                     hn.field_s[var34] = var26[13];
                     PcmOutputWorker.field_f[var34] = var26[14];
                   } else {
-                    vf.field_y[var34] = var36;
+                    ArithmeticCombineTextureFilter.field_y[var34] = var36;
                     PcmOutputWorker.field_f[var34] = var38;
                   }
                 }
                 var28[var34++] = var39;
                 if (var59 == 4) {
                   b.field_m[var34] = var26[6];
-                  tf.field_p[var34] = var26[7];
+                  ChatPacketAndOverlaySupport.field_p[var34] = var26[7];
                   vj.field_f[var34] = var26[4];
                   if (param9 != null) {
                     if (var65 == 0) {
-                      vf.field_y[var34] = var36;
+                      ArithmeticCombineTextureFilter.field_y[var34] = var36;
                       PcmOutputWorker.field_f[var34] = var38;
                     } else {
-                      vf.field_y[var34] = var26[14];
+                      ArithmeticCombineTextureFilter.field_y[var34] = var26[14];
                       hn.field_s[var34] = var26[15];
                       PcmOutputWorker.field_f[var34] = var26[12];
                     }
@@ -651,10 +651,10 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   var28[var34++] = var39;
                   var33++;
                 }
-                rm.field_y = var34;
+                TileTextureFilter.field_y = var34;
               } else {
-                fieldTemp$20 = rm.field_y;
-                rm.field_y = rm.field_y + 1;
+                fieldTemp$20 = TileTextureFilter.field_y;
+                TileTextureFilter.field_y = TileTextureFilter.field_y + 1;
                 var34 = fieldTemp$20;
                 var35 = var25[var40];
                 if (var35 < 0) {
@@ -662,7 +662,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                   var35 = fieldTemp$21;
                   var25[var40] = fieldTemp$21;
-                  lf.field_z[var35] = var43;
+                  HorizontalGradientTextureFilter.field_z[var35] = var43;
                   StandardContentDialog.field_hb[var35] = var44;
                   MovingLevelTile.field_z[var35] = var45;
                 }
@@ -673,24 +673,24 @@ final class DiskArchiveRequest extends ArchiveRequest {
                   MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                   var35 = fieldTemp$22;
                   var25[var41] = fieldTemp$22;
-                  lf.field_z[var35] = var46;
+                  HorizontalGradientTextureFilter.field_z[var35] = var46;
                   StandardContentDialog.field_hb[var35] = var47;
                   MovingLevelTile.field_z[var35] = var48;
                 }
-                tf.field_p[var34] = var35;
+                ChatPacketAndOverlaySupport.field_p[var34] = var35;
                 var35 = var25[var42];
                 if (var35 < 0) {
                   fieldTemp$23 = MultiplayerLobbyState.field_b;
                   MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                   var35 = fieldTemp$23;
                   var25[var42] = fieldTemp$23;
-                  lf.field_z[var35] = var49;
+                  HorizontalGradientTextureFilter.field_z[var35] = var49;
                   StandardContentDialog.field_hb[var35] = var50;
                   MovingLevelTile.field_z[var35] = var51;
                 }
                 vj.field_f[var34] = var35;
                 if (null != param9) {
-                  vf.field_y[var34] = param9[var39];
+                  ArithmeticCombineTextureFilter.field_y[var34] = param9[var39];
                   hn.field_s[var34] = param10[var39];
                   PcmOutputWorker.field_f[var34] = param7[var39];
                 }
@@ -738,7 +738,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                         RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                         var35Lifetime1 = fieldTemp$25;
                         var24[var34] = fieldTemp$25;
-                        kh.field_c[var35Lifetime1] = param17[var34];
+                        LobbyPreviewResources.field_c[var35Lifetime1] = param17[var34];
                         AccountNameAvailabilityValidator.field_q[var35Lifetime1] = param1[var34];
                         MouseInputHandler.field_c[var35Lifetime1] = param6[var34];
                       }
@@ -749,7 +749,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                         MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                         var35Lifetime1 = fieldTemp$26;
                         var25[var34] = fieldTemp$26;
-                        lf.field_z[var35Lifetime1] = param17[var34];
+                        HorizontalGradientTextureFilter.field_z[var35Lifetime1] = param17[var34];
                         StandardContentDialog.field_hb[var35Lifetime1] = param1[var34];
                         MovingLevelTile.field_z[var35Lifetime1] = param6[var34];
                       }
@@ -761,7 +761,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                         RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                         var35Lifetime1 = fieldTemp$27;
                         var24[var34] = fieldTemp$27;
-                        kh.field_c[var35Lifetime1] = param17[var34];
+                        LobbyPreviewResources.field_c[var35Lifetime1] = param17[var34];
                         AccountNameAvailabilityValidator.field_q[var35Lifetime1] = param1[var34];
                         MouseInputHandler.field_c[var35Lifetime1] = param6[var34];
                       }
@@ -772,7 +772,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                         MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                         var35Lifetime1 = fieldTemp$28;
                         var25[var34] = fieldTemp$28;
-                        lf.field_z[var35Lifetime1] = param17[var34];
+                        HorizontalGradientTextureFilter.field_z[var35Lifetime1] = param17[var34];
                         StandardContentDialog.field_hb[var35Lifetime1] = param1[var34];
                         MovingLevelTile.field_z[var35Lifetime1] = param6[var34];
                       }
@@ -784,7 +784,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                         RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                         var35Lifetime1 = fieldTemp$29;
                         var24[var34] = fieldTemp$29;
-                        kh.field_c[var35Lifetime1] = param17[var34];
+                        LobbyPreviewResources.field_c[var35Lifetime1] = param17[var34];
                         AccountNameAvailabilityValidator.field_q[var35Lifetime1] = param1[var34];
                         MouseInputHandler.field_c[var35Lifetime1] = param6[var34];
                       }
@@ -795,7 +795,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                         MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                         var35Lifetime1 = fieldTemp$30;
                         var25[var34] = fieldTemp$30;
-                        lf.field_z[var35Lifetime1] = param17[var34];
+                        HorizontalGradientTextureFilter.field_z[var35Lifetime1] = param17[var34];
                         StandardContentDialog.field_hb[var35Lifetime1] = param1[var34];
                         MovingLevelTile.field_z[var35Lifetime1] = param6[var34];
                       }
@@ -857,7 +857,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
               !(StandardContentDialog.field_jb.length >= param11)) {
               GameKeyHandler.field_e = new int[param11];
               StandardContentDialog.field_jb = new int[param11];
-              ln.field_g = new int[param11];
+              LobbyAndRasterUtilities.field_g = new int[param11];
             }
             var39Lifetime1Lifetime1 = 0;
             while (var39Lifetime1Lifetime1 < param11) {
@@ -871,7 +871,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$42;
                 var24[var34] = fieldTemp$42;
-                kh.field_c[var35Lifetime1Lifetime1] = param17[var34];
+                LobbyPreviewResources.field_c[var35Lifetime1Lifetime1] = param17[var34];
                 AccountNameAvailabilityValidator.field_q[var35Lifetime1Lifetime1] = param1[var34];
                 MouseInputHandler.field_c[var35Lifetime1Lifetime1] = param6[var34];
               }
@@ -882,7 +882,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$43;
                 var25[var34] = fieldTemp$43;
-                lf.field_z[var35Lifetime1Lifetime1] = param17[var34];
+                HorizontalGradientTextureFilter.field_z[var35Lifetime1Lifetime1] = param17[var34];
                 StandardContentDialog.field_hb[var35Lifetime1Lifetime1] = param1[var34];
                 MovingLevelTile.field_z[var35Lifetime1Lifetime1] = param6[var34];
               }
@@ -894,7 +894,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$44;
                 var24[var34] = fieldTemp$44;
-                kh.field_c[var35Lifetime1Lifetime1] = param17[var34];
+                LobbyPreviewResources.field_c[var35Lifetime1Lifetime1] = param17[var34];
                 AccountNameAvailabilityValidator.field_q[var35Lifetime1Lifetime1] = param1[var34];
                 MouseInputHandler.field_c[var35Lifetime1Lifetime1] = param6[var34];
               }
@@ -905,11 +905,11 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$45;
                 var25[var34] = fieldTemp$45;
-                lf.field_z[var35Lifetime1Lifetime1] = param17[var34];
+                HorizontalGradientTextureFilter.field_z[var35Lifetime1Lifetime1] = param17[var34];
                 StandardContentDialog.field_hb[var35Lifetime1Lifetime1] = param1[var34];
                 MovingLevelTile.field_z[var35Lifetime1Lifetime1] = param6[var34];
               }
-              ln.field_g[var39Lifetime1Lifetime1] = var35Lifetime1Lifetime1;
+              LobbyAndRasterUtilities.field_g[var39Lifetime1Lifetime1] = var35Lifetime1Lifetime1;
               var34 = param12[var39Lifetime1Lifetime1];
               var35Lifetime1Lifetime1 = var24[var34];
               if (0 > var35Lifetime1Lifetime1) {
@@ -917,7 +917,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 RegistrationAndRespawnUi.field_d = RegistrationAndRespawnUi.field_d + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$46;
                 var24[var34] = fieldTemp$46;
-                kh.field_c[var35Lifetime1Lifetime1] = param17[var34];
+                LobbyPreviewResources.field_c[var35Lifetime1Lifetime1] = param17[var34];
                 AccountNameAvailabilityValidator.field_q[var35Lifetime1Lifetime1] = param1[var34];
                 MouseInputHandler.field_c[var35Lifetime1Lifetime1] = param6[var34];
               }
@@ -928,7 +928,7 @@ final class DiskArchiveRequest extends ArchiveRequest {
                 MultiplayerLobbyState.field_b = MultiplayerLobbyState.field_b + 1;
                 var35Lifetime1Lifetime1 = fieldTemp$47;
                 var25[var34] = fieldTemp$47;
-                lf.field_z[var35Lifetime1Lifetime1] = param17[var34];
+                HorizontalGradientTextureFilter.field_z[var35Lifetime1Lifetime1] = param17[var34];
                 StandardContentDialog.field_hb[var35Lifetime1Lifetime1] = param1[var34];
                 MovingLevelTile.field_z[var35Lifetime1Lifetime1] = param6[var34];
               }

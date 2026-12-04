@@ -51,7 +51,7 @@ final class RichTextLayout extends TextLayout {
 
     final static boolean isFullscreenOrDisplayFlagSet(int param0) {
         int var1 = -92 / ((param0 - 49) / 40);
-        return dc.field_L != null ? true : MenuSelectionCursor.field_g;
+        return CellularNoiseTextureFilter.field_L != null ? true : MenuSelectionCursor.field_g;
     }
 
     final void layoutSingleLineLeftAligned(int param0, BitmapFont param1, String param2, int param3, int param4) {

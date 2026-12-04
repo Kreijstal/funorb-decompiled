@@ -32,9 +32,9 @@ abstract class SpriteState extends DualLinkNode {
           if (vj.field_h) {
             return true;
           }
-          return ag.b(49) ? true : false;
+          return QuickChatMenuBuilder.b(49) ? true : false;
         }
-        if (!ag.b(49)) {
+        if (!QuickChatMenuBuilder.b(49)) {
           return false;
         }
         return true;
@@ -54,7 +54,7 @@ abstract class SpriteState extends DualLinkNode {
     }
 
     final static void a(int param0, boolean param1) {
-        if (tf.a((byte) 117)) {
+        if (ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 117)) {
           param1 = false;
         }
         InteractiveWidget.a(69, param1);

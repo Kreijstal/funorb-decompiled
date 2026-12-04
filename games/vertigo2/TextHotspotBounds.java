@@ -70,7 +70,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             stackIn_12_0 = 3;
             return stackIn_12_0;
           }
-          if (bf.field_b == ArrayWidgetContainer.field_F) {
+          if (LoginFlowResources.field_b == ArrayWidgetContainer.field_F) {
             stackIn_16_0 = 1;
             return stackIn_16_0;
           }
@@ -78,7 +78,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             stackIn_19_0 = 1;
             return stackIn_19_0;
           }
-          if (bf.field_b != un.field_Hb) {
+          if (LoginFlowResources.field_b != un.field_Hb) {
             stackIn_24_0 = -1;
             return stackIn_24_0;
           }
@@ -93,27 +93,27 @@ final class TextHotspotBounds extends IntrusiveNode {
 
     final static void b(int param0, int param1) {
         int var2_int = 0;
-        gg var3 = null;
+        SamplePlaybackEntry var3 = null;
         int var4 = 0;
         boolean stackIn_12_0 = false;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
-        gg var3Lifetime1;
+        SamplePlaybackEntry var3Lifetime1;
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
           var2_int = -36 % ((-24 - param0) / 47);
           DelegatingCanvas.field_e = param1;
-          var3 = (gg) (fm.field_b.beginBackward((byte) 100));
+          var3 = (SamplePlaybackEntry) (fm.field_b.beginBackward((byte) 100));
           while (var3 != null) {
             if (!var3.field_q.isLinked(99)) {
               var3.unlink(2);
             } else {
               var3.field_r.setVolume(128 + var3.field_p * DelegatingCanvas.field_e >> 8);
             }
-            var3 = (gg) (fm.field_b.nextBackward(117));
+            var3 = (SamplePlaybackEntry) (fm.field_b.nextBackward(117));
           }
           if (TextLayout.field_b != null) {
-            var3Lifetime1 = (gg) (TextLayout.field_b.beginBackward((byte) 100));
+            var3Lifetime1 = (SamplePlaybackEntry) (TextLayout.field_b.beginBackward((byte) 100));
             while (var3Lifetime1 != null) {
               stackIn_12_0 = var3Lifetime1.field_q.isLinked(114);
               if (!stackIn_12_0) {
@@ -121,7 +121,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               } else {
                 var3Lifetime1.field_r.setVolume(128 + DelegatingCanvas.field_e * var3Lifetime1.field_p >> 8);
               }
-              var3Lifetime1 = (gg) (TextLayout.field_b.nextBackward(41));
+              var3Lifetime1 = (SamplePlaybackEntry) (TextLayout.field_b.nextBackward(41));
             }
             return;
           }

@@ -60,7 +60,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         super(param0, param1, param2, param3, (WidgetListener) null);
         this.field_I = new NumericDateInputWidget(new ml(10000536), lo.field_i, 0, 0, 140, 25);
         this.field_I.setDateValidator(-11808, new BirthDateValidator());
-        this.field_J = new InteractiveWidget(vi.field_x, (WidgetEventListener) (this));
+        this.field_J = new InteractiveWidget(CampaignScoreSubmission.field_x, (WidgetEventListener) (this));
         this.field_G = new UiWidget[]{(UiWidget) ((Object) this.field_I), (UiWidget) ((Object) this.field_J)};
         this.field_J.listener = (WidgetListener) ((Object) new vo());
         this.refreshLayout(-128);
@@ -104,9 +104,9 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             return;
           }
           var4 = RadialSelectorWidget.field_O.field_Mb.field_M;
-          if (ba.field_d != 2 &&
-            ba.field_d != 1) {
-            RadialSelectorWidget.field_O.field_Lb.field_Lb.field_S = mq.field_t;
+          if (BirthDateValidationStatus.field_d != 2 &&
+            BirthDateValidationStatus.field_d != 1) {
+            RadialSelectorWidget.field_O.field_Lb.field_Lb.field_S = StatefulWidgetRenderer.field_t;
             RadialSelectorWidget.field_O.field_lb = false;
             DelegatingCanvas.a(0, RadialSelectorWidget.field_O.field_Mb);
             return;
@@ -169,7 +169,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             if (var6.field_tb != 0) {
               oq.a(RadialSelectorWidget.field_O.field_Lb, -1, 4462, -1, var6.field_Mb, (int[]) null, var6, 0L, var6.field_Hb);
               var16 = un.field_Lb;
-              var13_ref_String = eq.field_B;
+              var13_ref_String = ClampTextureFilter.field_B;
               var16.field_n.a(var13_ref_String, 7, 0);
               var17 = un.field_Lb;
               var13 = ModalDialogHost.field_N;
@@ -180,13 +180,13 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
             var6 = (SocialListPlayerRow) (var4.nextBackward(75));
           }
           if (RadialSelectorWidget.field_O.field_Hb.field_tb != 0) {
-            rc.field_d = new un(RadialSelectorWidget.field_O.field_Hb.field_ob, RadialSelectorWidget.field_O.field_Hb.field_C, RadialSelectorWidget.field_O.field_Hb.field_Fb, RadialSelectorWidget.field_O.field_Hb.field_db, DualLinkNode.field_r, vf.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+            rc.field_d = new un(RadialSelectorWidget.field_O.field_Hb.field_ob, RadialSelectorWidget.field_O.field_Hb.field_C, RadialSelectorWidget.field_O.field_Hb.field_Fb, RadialSelectorWidget.field_O.field_Hb.field_db, DualLinkNode.field_r, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
             AccountNameAvailabilityValidator.field_n = 2;
           }
           if (RadialSelectorWidget.field_O.field_Kb.field_tb == 0) {
             return;
           }
-          rc.field_d = new un(RadialSelectorWidget.field_O.field_Kb.field_ob, RadialSelectorWidget.field_O.field_Kb.field_C, RadialSelectorWidget.field_O.field_Kb.field_Fb, RadialSelectorWidget.field_O.field_Kb.field_db, qc.field_y, vf.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
+          rc.field_d = new un(RadialSelectorWidget.field_O.field_Kb.field_ob, RadialSelectorWidget.field_O.field_Kb.field_C, RadialSelectorWidget.field_O.field_Kb.field_Fb, RadialSelectorWidget.field_O.field_Kb.field_db, qc.field_y, ArithmeticCombineTextureFilter.field_B, AccountRequestState.field_b, AccountRequestState.field_b);
           AccountNameAvailabilityValidator.field_n = 3;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

@@ -24,7 +24,7 @@ final class MusicPatchPcmStream extends PcmStream {
         RuntimeException decompiledCaughtException = null;
         int var3_int = 0;
         RuntimeException var3 = null;
-        ud var4 = null;
+        QuickChatCategoryDefinition var4 = null;
         int var5 = 0;
         int var6 = 0;
         int var9 = 0;
@@ -42,8 +42,8 @@ final class MusicPatchPcmStream extends PcmStream {
           }
           param2.field_b = false;
           param2.field_d = 0;
-          ni.field_d = new uo(var3_int, param2, param2);
-          wm.field_k = new jn(var3_int, param2, param2, new qf());
+          QuickChatAndAccountResources.field_d = new QuickChatCategoryArchive(var3_int, param2, param2);
+          wm.field_k = new QuickChatPhraseArchive(var3_int, param2, param2, new TextureFilterFactory());
           var4 = ResizableModalDialog.e((byte) -113);
           if (var4 == null) {
             var11 = (Throwable) null;
@@ -86,7 +86,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static Sprite a(Archive param0, String param1, String param2, byte param3) {
+    final static Sprite loadSpriteByName(Archive param0, String param1, String param2, byte param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -334,18 +334,18 @@ final class MusicPatchPcmStream extends PcmStream {
         int var9Lifetime2;
         var11 = Vertigo2.field_L ? 1 : 0;
         try {
-          hr.field_D = param2;
-          ii.field_z = true;
+          CurveTextureFilter.field_D = param2;
+          MandelbrotTextureFilter.field_z = true;
           var7 = 55 / ((23 - param1) / 41);
           var12 = param4;
           if (param0) {
             stackIn_4_0 = ResizableModalDialog.field_Q;
           } else {
-            stackIn_4_0 = dc.field_M;
+            stackIn_4_0 = CellularNoiseTextureFilter.field_M;
           }
           var6 = stackIn_4_0;
-          if (hr.field_D == 0) {
-            var8 = dc.a(480, var12, (byte) 79, or.field_n, oc.field_s);
+          if (CurveTextureFilter.field_D == 0) {
+            var8 = CellularNoiseTextureFilter.a(480, var12, (byte) 79, or.field_n, oc.field_s);
             var9 = 3 + var8;
             MusicPatch.field_y = new String[var9];
             ClientException.field_f = new int[var9];
@@ -364,10 +364,10 @@ final class MusicPatchPcmStream extends PcmStream {
             ClientException.field_f[-1 + var9] = 1;
             rc.field_c[1] = 2;
           } else {
-            if (hr.field_D != 1) {
+            if (CurveTextureFilter.field_D != 1) {
               throw new IllegalArgumentException();
             }
-            var8 = dc.a(480, var12, (byte) 99, or.field_n, oc.field_s);
+            var8 = CellularNoiseTextureFilter.a(480, var12, (byte) 99, or.field_n, oc.field_s);
             var9 = 2 + var8;
             MusicPatch.field_y = new String[var9];
             ClientException.field_f = new int[var9];
@@ -383,7 +383,7 @@ final class MusicPatchPcmStream extends PcmStream {
             ClientException.field_f[var9 - 1] = 0;
             rc.field_c[0] = 2;
           }
-          kg.field_G.itemCount = rc.field_c.length;
+          FractalNoiseTextureFilter.field_G.itemCount = rc.field_c.length;
           var8Lifetime1 = 0;
           for (var9Lifetime1 = 0; MusicPatch.field_y.length > var9Lifetime1; var9Lifetime1++) {
             stackIn_25_0 = 121;
@@ -391,15 +391,15 @@ final class MusicPatchPcmStream extends PcmStream {
             stackIn_26_2 = !(ClientException.field_f[var9Lifetime1] < 0);
             var10Lifetime1 = RadialSelectorWidget.measureSelectedFontTextWidth(stackIn_25_0, stackIn_25_1, stackIn_26_2);
             if (ClientException.field_f[var9Lifetime1] != -1) {
-              var10Lifetime1 = var10Lifetime1 + hc.field_a * 2;
+              var10Lifetime1 = var10Lifetime1 + AppletNavigationSupport.field_a * 2;
             }
             if (var10Lifetime1 > var8Lifetime1) {
               var8Lifetime1 = var10Lifetime1;
             }
           }
-          qp.field_d = -(var8Lifetime1 >> 1) + var8Lifetime1 + ni.field_a;
-          TextHotspotBounds.field_o = -(var8Lifetime1 >> 1) + ni.field_a;
-          sf.field_d = kg.field_G.itemCount * (vo.field_y + eb.field_h << 1);
+          qp.field_d = -(var8Lifetime1 >> 1) + var8Lifetime1 + QuickChatAndAccountResources.field_a;
+          TextHotspotBounds.field_o = -(var8Lifetime1 >> 1) + QuickChatAndAccountResources.field_a;
+          sf.field_d = FractalNoiseTextureFilter.field_G.itemCount * (vo.field_y + eb.field_h << 1);
           for (var9Lifetime2 = 0; var9Lifetime2 < MusicPatch.field_y.length; var9Lifetime2++) {
             stackIn_36_0 = sf.field_d;
             if (ClientException.field_f[var9Lifetime2] >= 0) {
@@ -410,7 +410,7 @@ final class MusicPatchPcmStream extends PcmStream {
             sf.field_d = stackIn_36_0 + stackIn_37_1;
           }
           TextureMaterialProperties.field_d = -(sf.field_d >> 1) + kf.field_b;
-          kg.field_G.initializeSelection(param3, StripedProgressWidget.a(gb.field_d, true, PacketBuffer.field_n), 0, (byte) 80);
+          FractalNoiseTextureFilter.field_G.initializeSelection(param3, StripedProgressWidget.a(gb.field_d, true, PacketBuffer.field_n), 0, (byte) 80);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

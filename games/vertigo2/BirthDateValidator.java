@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class BirthDateValidator extends DebouncedFieldValidator implements TextFieldListener, wr {
+final class BirthDateValidator extends DebouncedFieldValidator implements TextFieldListener, BirthDateValidatorMarker {
     static byte[][][] field_j;
     DateInputWidget field_h;
     static int field_k;
@@ -10,22 +10,22 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
     static String[] field_n;
     static String field_i;
 
-    final ba evaluateValidationStatus(byte param0) {
+    final BirthDateValidationStatus evaluateValidationStatus(byte param0) {
         int var2_int = 0;
         NumberFormatException var2 = null;
         int var3 = 0;
         int var4 = 0;
         int var5 = 0;
-        ba stackIn_2_0 = null;
-        ba stackIn_6_0 = null;
-        ba stackIn_10_0 = null;
-        ba stackIn_13_0 = null;
+        BirthDateValidationStatus stackIn_2_0 = null;
+        BirthDateValidationStatus stackIn_6_0 = null;
+        BirthDateValidationStatus stackIn_10_0 = null;
+        BirthDateValidationStatus stackIn_13_0 = null;
         Throwable decompiledCaughtException = null;
         try {
           var2_int = this.field_h.getDay(-32410);
           var3 = this.field_h.getMonthIndex(0);
           if (param0 < 24) {
-            stackIn_2_0 = (ba) null;
+            stackIn_2_0 = (BirthDateValidationStatus) null;
             return stackIn_2_0;
           }
           var4 = this.field_h.getYear(false);
@@ -38,7 +38,7 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
             stackIn_10_0 = ir.field_a;
             return stackIn_10_0;
           }
-          if (!vg.a(-4151, var3, var2_int, var4)) {
+          if (!BitmapFontAndDateSupport.isValidDayOfMonth(-4151, var3, var2_int, var4)) {
             stackIn_13_0 = ir.field_a;
             return stackIn_13_0;
           }
@@ -122,12 +122,12 @@ final class BirthDateValidator extends DebouncedFieldValidator implements TextFi
           var5 = hd.b(false);
           if (1890 <= var4 &&
             var4 <= -3 + var5) {
-            if (vg.a(-4151, var3, var2_int, var4)) {
+            if (BitmapFontAndDateSupport.isValidDayOfMonth(-4151, var3, var2_int, var4)) {
               stackIn_9_0 = null;
               return (String) (stackIn_9_0);
             }
           } else {
-            stackIn_6_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{"1890", Integer.toString(-3 + var5)}, ea.field_f, 7);
+            stackIn_6_0 = Vertigo2.substituteIndexedPlaceholders(new String[]{"1890", Integer.toString(-3 + var5)}, GameOverlayResources.field_f, 7);
             return stackIn_6_0;
           }
         } catch (java.lang.NumberFormatException decompiledCaughtParameter0) {

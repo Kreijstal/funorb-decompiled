@@ -16,7 +16,7 @@ final class jk {
         String stackIn_13_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var2_int = nf.a(106, uh.field_oc, fn.field_z);
+          var2_int = nf.a(106, uh.field_oc, HashNoiseTextureFilter.field_z);
           if (1 == var2_int) {
             param1 = "<img=0>" + param1;
           }
@@ -64,7 +64,7 @@ final class jk {
             LevelScoreSubmission var4 = (LevelScoreSubmission) null;
             jk.a(-25, (byte) -73, (LevelScoreSubmission) null);
           }
-          he.a(param0, param2, param1 ^ -27055);
+          ProceduralTextureGraph.a(param0, param2, param1 ^ -27055);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "jk.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

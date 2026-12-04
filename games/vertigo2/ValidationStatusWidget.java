@@ -32,7 +32,7 @@ final class ValidationStatusWidget extends RichTextWidget {
 
     final void drawWidget(boolean param0, int param1, int param2, int param3) {
         String var5;
-        ba var6;
+        BirthDateValidationStatus var6;
         int var9;
         int var10;
         int var11;
@@ -72,7 +72,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         int var12Lifetime4;
         int var11Lifetime1Lifetime1;
         int var12Lifetime1Lifetime1;
-        ba var6Lifetime1;
+        BirthDateValidationStatus var6Lifetime1;
         var18 = null;
         var24 = null;
         var29 = null;
@@ -90,7 +90,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9 = this.x + param2;
           var10 = var34.getTextOriginY((UiWidget) (this), 1, param3) + (var34.getTextLayout((UiWidget) (this), 110).getLayoutHeight((byte) 91) >> 1);
           if (ArchiveNetworkClient.field_n == var6) {
-            var20 = jn.field_b[0];
+            var20 = QuickChatPhraseArchive.field_b[0];
             var11 = var20.field_x << 1;
             var12 = var20.field_B << 1;
             if (null == this.field_bb) {
@@ -111,24 +111,24 @@ final class ValidationStatusWidget extends RichTextWidget {
               }
             }
             var20.drawRotatedAbout(112, 144, var20.field_x << 4, var20.field_B << 4, -this.field_Y << 10, 4096);
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
             this.field_bb.drawAdditive(-(var20.field_x >> 1) + var9, -var20.field_B + var10, 256);
             return;
           }
-          if (dj.field_c != var6) {
+          if (SharedPanelAndClientSettingsResources.field_c != var6) {
             if (ir.field_a == var6) {
-              var22 = jn.field_b[2];
+              var22 = QuickChatPhraseArchive.field_b[2];
               var22.drawAdditive(var9, var10 - (var22.field_t >> 1), 256);
               return;
             }
             if (GuestPlayConfirmationForm.field_G != var6) {
               return;
             }
-            var21 = jn.field_b[1];
+            var21 = QuickChatPhraseArchive.field_b[1];
             var21.drawAdditive(var9, var10 - (var21.field_t >> 1), 256);
             return;
           }
-          var19 = jn.field_b[0];
+          var19 = QuickChatPhraseArchive.field_b[0];
           var11Lifetime4 = var19.field_x << 1;
           var12Lifetime4 = var19.field_B << 1;
           if (null != this.field_bb &&
@@ -141,11 +141,11 @@ final class ValidationStatusWidget extends RichTextWidget {
             TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
           }
           var19.drawRotatedAbout(112, 144, var19.field_x << 4, var19.field_B << 4, -this.field_Y << 10, 4096);
-          ln.d(-28558);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
           this.field_bb.drawAdditive(-(var19.field_x >> 1) + var9, -var19.field_B + var10, 256);
           return;
         }
-        if (var6 == dj.field_c) {
+        if (var6 == SharedPanelAndClientSettingsResources.field_c) {
           var23 = ValidationStatusIcon.field_L;
           if (!var23.equals(this.text)) {
             this.text = var23;
@@ -157,7 +157,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var9Lifetime1 = this.x + param2;
           var10Lifetime1 = var35.getTextOriginY((UiWidget) (this), 1, param3) + (var35.getTextLayout((UiWidget) (this), 110).getLayoutHeight((byte) 91) >> 1);
           if (ArchiveNetworkClient.field_n == var6) {
-            var26 = jn.field_b[0];
+            var26 = QuickChatPhraseArchive.field_b[0];
             var11Lifetime1 = var26.field_x << 1;
             var12Lifetime1 = var26.field_B << 1;
             if (null == this.field_bb) {
@@ -178,24 +178,24 @@ final class ValidationStatusWidget extends RichTextWidget {
               }
             }
             var26.drawRotatedAbout(112, 144, var26.field_x << 4, var26.field_B << 4, -this.field_Y << 10, 4096);
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
             this.field_bb.drawAdditive(-(var26.field_x >> 1) + var9Lifetime1, -var26.field_B + var10Lifetime1, 256);
             return;
           }
-          if (dj.field_c != var6) {
+          if (SharedPanelAndClientSettingsResources.field_c != var6) {
             if (ir.field_a == var6) {
-              var28 = jn.field_b[2];
+              var28 = QuickChatPhraseArchive.field_b[2];
               var28.drawAdditive(var9Lifetime1, var10Lifetime1 - (var28.field_t >> 1), 256);
               return;
             }
             if (GuestPlayConfirmationForm.field_G != var6) {
               return;
             }
-            var27 = jn.field_b[1];
+            var27 = QuickChatPhraseArchive.field_b[1];
             var27.drawAdditive(var9Lifetime1, var10Lifetime1 - (var27.field_t >> 1), 256);
             return;
           }
-          var25 = jn.field_b[0];
+          var25 = QuickChatPhraseArchive.field_b[0];
           var11Lifetime1Lifetime1 = var25.field_x << 1;
           var12Lifetime1Lifetime1 = var25.field_B << 1;
           if (null != this.field_bb &&
@@ -208,7 +208,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
           }
           var25.drawRotatedAbout(112, 144, var25.field_x << 4, var25.field_B << 4, -this.field_Y << 10, 4096);
-          ln.d(-28558);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
           this.field_bb.drawAdditive(-(var25.field_x >> 1) + var9Lifetime1, -var25.field_B + var10Lifetime1, 256);
           return;
         }
@@ -226,7 +226,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var9Lifetime2 = this.x + param2;
         var10Lifetime2 = var36.getTextOriginY((UiWidget) (this), 1, param3) + (var36.getTextLayout((UiWidget) (this), 110).getLayoutHeight((byte) 91) >> 1);
         if (ArchiveNetworkClient.field_n == var6Lifetime1) {
-          var31 = jn.field_b[0];
+          var31 = QuickChatPhraseArchive.field_b[0];
           var11Lifetime2 = var31.field_x << 1;
           var12Lifetime2 = var31.field_B << 1;
           if (null == this.field_bb) {
@@ -247,24 +247,24 @@ final class ValidationStatusWidget extends RichTextWidget {
             }
           }
           var31.drawRotatedAbout(112, 144, var31.field_x << 4, var31.field_B << 4, -this.field_Y << 10, 4096);
-          ln.d(-28558);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
           this.field_bb.drawAdditive(-(var31.field_x >> 1) + var9Lifetime2, -var31.field_B + var10Lifetime2, 256);
           return;
         }
-        if (dj.field_c != var6Lifetime1) {
+        if (SharedPanelAndClientSettingsResources.field_c != var6Lifetime1) {
           if (ir.field_a == var6Lifetime1) {
-            var33 = jn.field_b[2];
+            var33 = QuickChatPhraseArchive.field_b[2];
             var33.drawAdditive(var9Lifetime2, var10Lifetime2 - (var33.field_t >> 1), 256);
             return;
           }
           if (GuestPlayConfirmationForm.field_G != var6Lifetime1) {
             return;
           }
-          var32 = jn.field_b[1];
+          var32 = QuickChatPhraseArchive.field_b[1];
           var32.drawAdditive(var9Lifetime2, var10Lifetime2 - (var32.field_t >> 1), 256);
           return;
         }
-        var30 = jn.field_b[0];
+        var30 = QuickChatPhraseArchive.field_b[0];
         var11Lifetime3 = var30.field_x << 1;
         var12Lifetime3 = var30.field_B << 1;
         if (null != this.field_bb &&
@@ -277,7 +277,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           TextLineMetrics.bindSpriteAsRasterTarget(this.field_bb, (byte) -94);
         }
         var30.drawRotatedAbout(112, 144, var30.field_x << 4, var30.field_B << 4, -this.field_Y << 10, 4096);
-        ln.d(-28558);
+        LobbyAndRasterUtilities.restoreRasterState(-28558);
         this.field_bb.drawAdditive(-(var30.field_x >> 1) + var9Lifetime2, -var30.field_B + var10Lifetime2, 256);
     }
 
@@ -294,7 +294,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, ni.a(false));
+        super(param1, QuickChatAndAccountResources.a(false));
         try {
           this.field_ab = param1;
           this.field_J = param0;
@@ -340,7 +340,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         String stackIn_15_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (bf.field_b == ArrayWidgetContainer.field_F) {
+          if (LoginFlowResources.field_b == ArrayWidgetContainer.field_F) {
             stackIn_2_0 = null;
             return (AccountServiceResult) (stackIn_2_0);
           }
@@ -355,7 +355,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           }
           CachedArchiveSource.field_u = param0;
           MatchingFieldValidator.field_p = null;
-          ArrayWidgetContainer.field_F = bf.field_b;
+          ArrayWidgetContainer.field_F = LoginFlowResources.field_b;
           stackIn_9_0 = null;
           return (AccountServiceResult) (stackIn_9_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

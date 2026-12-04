@@ -6,7 +6,7 @@ final class tj {
     static boolean field_c;
     static String field_a;
 
-    final static boolean a(int param0, String param1, String param2) {
+    final static boolean containsTextOrReverse(int param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_15_0 = false;
         RuntimeException stackIn_18_0 = null;
@@ -20,7 +20,7 @@ final class tj {
           if (param0 != -22697) {
             return true;
           }
-          var3 = mq.reverseString(param2, false);
+          var3 = StatefulWidgetRenderer.reverseString(param2, false);
           if (param1.indexOf(param2) == -1 &&
             param1.indexOf(var3) == -1) {
             stackIn_15_0 = (param1.startsWith(param2)) || (param1.startsWith(var3)) || (param1.endsWith(param2)) || (param1.endsWith(var3));
@@ -61,7 +61,7 @@ final class tj {
         if (Vertigo2.field_E == this) {
           return true;
         }
-        if (this != bm.field_I) {
+        if (this != LinearRemapTextureFilter.field_I) {
           return false;
         }
         return true;

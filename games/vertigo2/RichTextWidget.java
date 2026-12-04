@@ -317,7 +317,7 @@ class RichTextWidget extends InteractiveWidget {
           if (param0 <= 51) {
             field_H = (String) null;
           }
-          jm.field_B = param1;
+          ColorGradientTextureFilter.field_B = param1;
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "pn.V(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

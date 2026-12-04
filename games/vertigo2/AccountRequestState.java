@@ -11,7 +11,7 @@ final class AccountRequestState {
         if (param1 > -25) {
           return;
         }
-        e.a(on.field_b[param2][param0], false);
+        WidgetAppearance.playSoundEffect(on.field_b[param2][param0], false);
     }
 
     final static void a(int param0, Archive param1) {
@@ -93,10 +93,10 @@ final class AccountRequestState {
           if (param0 != -11747) {
             field_b = (UiPanel) null;
           }
-          while (var1_int < rr.field_B.length) {
-            if (rr.field_z[var1_int]) {
-              SocketArchiveNetworkClient.stopLoopingSample(88, rr.field_B[var1_int]);
-              rr.field_z[var1_int] = false;
+          while (var1_int < KaleidoscopeTextureFilter.field_B.length) {
+            if (KaleidoscopeTextureFilter.field_z[var1_int]) {
+              SocketArchiveNetworkClient.stopLoopingSample(88, KaleidoscopeTextureFilter.field_B[var1_int]);
+              KaleidoscopeTextureFilter.field_z[var1_int] = false;
             }
             var1_int++;
           }
@@ -232,7 +232,7 @@ final class AccountRequestState {
           Archive var3 = (Archive) null;
           AccountRequestState.a(77, (Archive) null);
         }
-        if (tf.a((byte) 112)) {
+        if (ChatPacketAndOverlaySupport.hasActiveChatOverlay((byte) 112)) {
           param1 = false;
         }
         kf.a(-7393, param1);

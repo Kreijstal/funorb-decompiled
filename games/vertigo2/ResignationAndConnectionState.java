@@ -6,7 +6,7 @@ final class ResignationAndConnectionState {
     static String field_c;
     static int field_a;
 
-    public static void a(int param0) {
+    public static void clearResignationResources(int param0) {
         field_b = null;
         if (param0 <= 63) {
           ResignationAndConnectionState.b(44);

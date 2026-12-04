@@ -154,8 +154,8 @@ final class mn extends IntrusiveNode {
         try {
           var1_float = 1.399999976158142f;
           TriangleRasterizer.rebuildPaletteWithGamma(var1_float);
-          for (var2 = 0; var2 < bm.field_G.length; var2++) {
-            var32 = bm.field_G[var2];
+          for (var2 = 0; var2 < LinearRemapTextureFilter.field_G.length; var2++) {
+            var32 = LinearRemapTextureFilter.field_G[var2];
             var4 = 0;
             var5 = 512;
             var6 = var4 * 128;
@@ -336,9 +336,9 @@ final class mn extends IntrusiveNode {
     }
 
     final static void b(int param0, int param1) {
-        if (rr.field_z[param1]) {
-          SocketArchiveNetworkClient.stopLoopingSample(85, rr.field_B[param1]);
-          rr.field_z[param1] = false;
+        if (KaleidoscopeTextureFilter.field_z[param1]) {
+          SocketArchiveNetworkClient.stopLoopingSample(85, KaleidoscopeTextureFilter.field_B[param1]);
+          KaleidoscopeTextureFilter.field_z[param1] = false;
         }
         if (param0 != 6) {
           mn.b(true, -91);
@@ -354,7 +354,7 @@ final class mn extends IntrusiveNode {
         }
         if (var3 >= 128 &&
           var3 < 160) {
-          var4 = fa.field_o[var3 - 128];
+          var4 = QueuedPlayerSlot.field_o[var3 - 128];
           if (var4 == 0) {
             var4 = 63;
           }

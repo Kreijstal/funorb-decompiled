@@ -84,9 +84,9 @@ abstract class LevelRenderable {
             var9.showAccountCreationConnectionFailure(16614);
             return true;
           }
-          un.field_Hb = bf.field_b;
+          un.field_Hb = LoginFlowResources.field_b;
           DateInputWidget.field_H = param4;
-          ea.field_e = param1;
+          GameOverlayResources.field_e = param1;
           wn.field_d = param0;
           ArchiveProvider.field_b = param3;
           mp.field_f = null;

@@ -13,7 +13,7 @@ final class vd {
           MusicPatch.field_z = param4;
           MusicPatchEnvelope.field_l = param0;
           MusicPatchEnvelope.field_i = param5;
-          mq.field_v = param1;
+          StatefulWidgetRenderer.field_v = param1;
           if (param2 != 1516482162) {
             field_a = -77;
           }
@@ -38,11 +38,11 @@ final class vd {
           DateInputWidget.field_E = DateInputWidget.field_E + (param0.readUnsignedShort((byte) -11) << 2);
           var2_intLifetime1 = param0.readUnsignedByte(-11);
           DateInputWidget.field_E = DateInputWidget.field_E + (var2_intLifetime1 >> 6);
-          bp.field_z = (var2_intLifetime1 & 63) << 15;
-          bp.field_z = bp.field_z + (param0.readUnsignedByte(-11) << 7);
+          DisplacementTextureFilter.field_z = (var2_intLifetime1 & 63) << 15;
+          DisplacementTextureFilter.field_z = DisplacementTextureFilter.field_z + (param0.readUnsignedByte(-11) << 7);
           var2_intLifetime2 = param0.readUnsignedByte(-11);
           EditableTextField.field_P = var2_intLifetime2 << 16 & 65536;
-          bp.field_z = bp.field_z + (var2_intLifetime2 >> 1);
+          DisplacementTextureFilter.field_z = DisplacementTextureFilter.field_z + (var2_intLifetime2 >> 1);
           EditableTextField.field_P = EditableTextField.field_P + param0.readUnsignedShort((byte) -11);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "vd.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -59,13 +59,13 @@ final class vd {
         Sprite[] var1 = new Sprite[RetryAndFullscreenState.field_m];
         if (param0 == 76) {
           for (var2 = 0; RetryAndFullscreenState.field_m > var2; var2++) {
-            var3 = mh.field_c[var2] * vi.field_w[var2];
-            var4 = se.field_y[var2];
+            var3 = mh.field_c[var2] * CampaignScoreSubmission.field_w[var2];
+            var4 = SlopeMagnitudeTextureFilter.field_y[var2];
             var5 = new int[var3];
             for (var6 = 0; var3 > var6; var6++) {
-              var5[var6] = in.field_c[b.bitwiseAnd((int) var4[var6], 255)];
+              var5[var6] = ChatHistoryAndClientUi.field_c[b.bitwiseAnd((int) var4[var6], 255)];
             }
-            var1[var2] = new Sprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[var2], pc.field_a[var2], mh.field_c[var2], vi.field_w[var2], var5);
+            var1[var2] = new Sprite(BirthDateChatEnableForm.field_M, vj.field_c, ca.field_a[var2], pc.field_a[var2], mh.field_c[var2], CampaignScoreSubmission.field_w[var2], var5);
           }
           la.a((byte) 60);
           return var1;

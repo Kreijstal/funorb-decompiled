@@ -10,7 +10,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
     static double field_f;
 
     final static void a(byte param0) {
-        nn var1 = (nn) (ag.field_b.removeFirst((byte) 92));
+        nn var1 = (nn) (QuickChatMenuBuilder.field_b.removeFirst((byte) 92));
         if (var1 == null) {
           var1 = new nn();
         }
@@ -22,7 +22,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
     }
 
     final static void a(int param0) {
-        if (!kg.h(0)) {
+        if (!FractalNoiseTextureFilter.h(0)) {
           return;
         }
         if (param0 >= 64) {
@@ -58,7 +58,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
         }
     }
 
-    final static void a(int param0, MatchResultsRequest param1, int param2) {
+    final static void writeMatchResultsRequest(int param0, MatchResultsRequest param1, int param2) {
         BitPacketBuffer var3 = null;
         RuntimeException var3_ref = null;
         RuntimeException stackIn_5_0 = null;

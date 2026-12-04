@@ -190,7 +190,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         if (param0 != 99) {
           field_I = (UiPanel) null;
         }
-        return ii.field_z;
+        return MandelbrotTextureFilter.field_z;
     }
 
     final InteractiveWidget addListenerButton(String param0, WidgetEventListener param1, int param2) {
@@ -243,7 +243,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActivatio
         ModalDialog.field_F = param1;
     }
 
-    final static Sprite[] a(Sprite param0, int param1) {
+    final static Sprite[] createCenterOnlyFrameSprites(Sprite param0, int param1) {
         Sprite[] var2 = null;
         RuntimeException var2_ref = null;
         Sprite[] var3 = null;

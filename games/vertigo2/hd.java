@@ -15,36 +15,36 @@ final class hd {
 
     final int a(byte param0, int param1) {
         IntrusiveDequeCursor var4 = null;
-        bo var5 = null;
+        PlayerInputBatch var5 = null;
         int var6 = Vertigo2.field_L ? 1 : 0;
         if (param0 != -17) {
           return -89;
         }
-        bo var3 = (bo) (this.field_e.beginForward((byte) -30));
+        PlayerInputBatch var3 = (PlayerInputBatch) (this.field_e.beginForward((byte) -30));
         while (var3 != null) {
           if (param1 == var3.field_q) {
             var4 = new IntrusiveDequeCursor(this.field_e);
-            var5 = (bo) (var4.a(var3, 3));
+            var5 = (PlayerInputBatch) (var4.a(var3, 3));
             while (var5 != null) {
               var5.unlink(param0 ^ -19);
-              var5 = (bo) (var4.a((byte) 23));
+              var5 = (PlayerInputBatch) (var4.a((byte) 23));
             }
             return var3.field_s;
           }
-          var3 = (bo) (this.field_e.nextForward(false));
+          var3 = (PlayerInputBatch) (this.field_e.nextForward(false));
         }
         return 0;
     }
 
     final int a(boolean param0, int param1) {
         int var4 = Vertigo2.field_L ? 1 : 0;
-        bo var3 = (bo) (this.field_e.beginBackward((byte) 100));
+        PlayerInputBatch var3 = (PlayerInputBatch) (this.field_e.beginBackward((byte) 100));
         while (var3 != null) {
           if (param1 >= var3.field_s &&
             !(10 + var3.field_s <= param1)) {
             return var3.field_o[param1 - var3.field_s];
           }
-          var3 = (bo) (this.field_e.nextBackward(39));
+          var3 = (PlayerInputBatch) (this.field_e.nextBackward(39));
         }
         if (!param0) {
           return -20;
@@ -61,27 +61,27 @@ final class hd {
 
     final void a(boolean param0) {
         BitPacketBuffer var2;
-        bo var3;
+        PlayerInputBatch var3;
         int var4;
         var4 = Vertigo2.field_L ? 1 : 0;
         var2 = uh.field_Wb;
         if (param0) {
           return;
         }
-        var3 = (bo) (this.field_e.beginBackward((byte) 100));
+        var3 = (PlayerInputBatch) (this.field_e.beginBackward((byte) 100));
         while (var3 != null &&
           -var2.position + var2.payload.length > 9) {
           if (!var3.field_n) {
             if (Math.random() < 0.7) {
               return;
             }
-            if (!var3.a((byte) 76)) {
+            if (!var3.isInputBatchFullOrSent((byte) 76)) {
               return;
             }
-            var3.a(0, var2);
+            var3.writePlayerInputBatch(0, var2);
             var3.field_n = true;
           }
-          var3 = (bo) (this.field_e.nextBackward(57));
+          var3 = (PlayerInputBatch) (this.field_e.nextBackward(57));
         }
         return;
     }
@@ -93,17 +93,17 @@ final class hd {
         if (this.field_e.size(true) >= 254) {
           return;
         }
-        bo var4 = (bo) (this.field_e.beginForward((byte) -125));
+        PlayerInputBatch var4 = (PlayerInputBatch) (this.field_e.beginForward((byte) -125));
         if (var4 == null) {
-          var4 = new bo(this.field_a, param0);
+          var4 = new PlayerInputBatch(this.field_a, param0);
           this.field_e.addFirst(var4, false);
         } else {
-          if (var4.a((byte) 76)) {
-            var4 = new bo(this.field_a, param0);
+          if (var4.isInputBatchFullOrSent((byte) 76)) {
+            var4 = new PlayerInputBatch(this.field_a, param0);
             this.field_e.addFirst(var4, false);
           }
         }
-        var4.b(param1, param2 - 7829378);
+        var4.appendPackedPlayerInput(param1, param2 - 7829378);
     }
 
     final static int b(boolean param0) {
@@ -187,7 +187,7 @@ final class hd {
         param3 = param3 - (var7 + param1);
         int var14 = -((param4 + var6) * (var8 - var10)) - var6 + (640 - param4);
         int var15 = var10;
-        bo var16_ref = (bo) (this.field_e.beginForward((byte) -24));
+        PlayerInputBatch var16_ref = (PlayerInputBatch) (this.field_e.beginForward((byte) -24));
         while (var16_ref != null) {
           if (var16_ref.field_n) {
             SoftwareRasterizer.fillRectangleAlpha(var14, param3, param4, param1, 8912896, 180);
@@ -210,7 +210,7 @@ final class hd {
             var15 = var8;
             var14 = -param4 + (640 - var6);
           }
-          var16_ref = (bo) (this.field_e.nextForward(false));
+          var16_ref = (PlayerInputBatch) (this.field_e.nextForward(false));
         }
         return param3;
     }
@@ -220,7 +220,7 @@ final class hd {
         rp.field_e = null;
         bl.field_z = null;
         jo.field_g = null;
-        ba.field_b = null;
+        BirthDateValidationStatus.field_b = null;
         if (param0 != 47) {
           field_f = (BitmapFont) null;
         }

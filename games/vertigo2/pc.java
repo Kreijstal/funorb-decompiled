@@ -95,7 +95,7 @@ final class pc {
         }
     }
 
-    final static IndexedSprite a(IndexedSprite param0, int[] param1, int param2) {
+    final static IndexedSprite copyIndexedSpriteWithPalette(IndexedSprite param0, int[] param1, int param2) {
         IndexedSprite var3 = null;
         RuntimeException var3_ref = null;
         IndexedSprite stackIn_2_0 = null;

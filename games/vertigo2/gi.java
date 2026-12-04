@@ -33,7 +33,7 @@ final class gi extends ah {
         String stackIn_23_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (!cp.a((byte) 64, param1)) {
+          if (!FullscreenAndNameEntrySupport.isAllowedPlayerNameCharacter((byte) 64, param1)) {
             return false;
           }
           if (param0 == null) {

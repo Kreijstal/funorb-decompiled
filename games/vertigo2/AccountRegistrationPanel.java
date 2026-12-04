@@ -41,7 +41,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
         int var4 = 0;
-        ba var5 = null;
+        BirthDateValidationStatus var5 = null;
         RuntimeException stackIn_17_0 = null;
         StringBuilder stackIn_17_1 = null;
         String stackIn_18_2 = null;
@@ -204,17 +204,17 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
             this.handleKey('\020', -23, 79, (UiWidget) null);
           }
           if (param1 == 0) {
-            se.a("terms.ws", 12);
+            SlopeMagnitudeTextureFilter.queueAppletNavigationAction("terms.ws", 12);
             return;
           }
           if (param1 == 1) {
-            se.a("privacy.ws", 12);
+            SlopeMagnitudeTextureFilter.queueAppletNavigationAction("privacy.ws", 12);
             return;
           }
           if (param1 != 2) {
             return;
           }
-          se.a("conduct.ws", 12);
+          SlopeMagnitudeTextureFilter.queueAppletNavigationAction("conduct.ws", 12);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -317,7 +317,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         int var1 = 1;
         this.field_R = new ToggleButton("", (WidgetEventListener) null, var1 != 0);
         this.field_I = new InteractiveWidget(DiskArchiveRequest.field_K, (WidgetEventListener) null);
-        this.field_O = new InteractiveWidget(tc.field_a, (WidgetEventListener) null);
+        this.field_O = new InteractiveWidget(ChatPanelAndBackButtonResources.field_a, (WidgetEventListener) null);
         this.field_H.field_q = BlastDebrisBatch.field_d;
         this.field_F.field_q = ak.field_f;
         this.field_L.field_q = BirthDateValidator.field_i;
@@ -348,7 +348,7 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var3 = var3 + this.addLabeledField(le.field_c, 48, this.field_F, 170, var3);
         var3 = var3 + (5 + this.addLabeledFieldWithValidationMessage(27557, var3, 20, this.field_L, "", 170, GrowableIntArray.field_f));
         var3 = var3 + this.addLabeledField(uc.field_c, 125, this.field_U, 170, var3);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(ag.field_c, this.field_Q, var3, ln.field_a, 0, 170));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(QuickChatMenuBuilder.field_c, this.field_Q, var3, LobbyAndRasterUtilities.field_a, 0, 170));
         var3 = var3 + (this.addLabeledFieldWithDefaultValidationMessage(LevelTile.field_m, this.field_H, var3, GameShell.field_q, 0, 170) + 5);
         var3 = var3 + this.addLabeledFieldWithValidationIcon(PauseMenuResources.field_b, 170, this.field_T, var3, 268);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, this.width - 90, 25, this.field_R, true, -120 + this.width, 5, bl.field_N, 11579568, FullscreenNoticeType.field_d);
@@ -386,14 +386,14 @@ final class AccountRegistrationPanel extends WidgetContainer implements TextHots
         var2.writeBytes(0, -10140, qc.field_w, qc.field_w.length);
         var2.writeByte(ua.field_a, 103);
         if (param0 < -76) {
-          var2.writeByte(kg.field_y, 106);
-          var2.writeBytes(0, -10140, dj.field_a, dj.field_a.length);
+          var2.writeByte(FractalNoiseTextureFilter.field_y, 106);
+          var2.writeBytes(0, -10140, SharedPanelAndClientSettingsResources.field_a, SharedPanelAndClientSettingsResources.field_a.length);
           var2.patchByteLength((byte) 24, var2.position - var3);
           return;
         }
         AccountRegistrationPanel.b(102, 66);
-        var2.writeByte(kg.field_y, 106);
-        var2.writeBytes(0, -10140, dj.field_a, dj.field_a.length);
+        var2.writeByte(FractalNoiseTextureFilter.field_y, 106);
+        var2.writeBytes(0, -10140, SharedPanelAndClientSettingsResources.field_a, SharedPanelAndClientSettingsResources.field_a.length);
         var2.patchByteLength((byte) 24, var2.position - var3);
     }
 

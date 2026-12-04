@@ -54,9 +54,9 @@ final class g {
     }
 
     final static void b(boolean param0) {
-        qn var1 = (qn) (te.field_z.beginBackward((byte) 100));
+        qn var1 = (qn) (ConstantColorTextureFilter.field_z.beginBackward((byte) 100));
         if (var1 == null) {
-          rm.b((byte) 85);
+          TileTextureFilter.b((byte) 85);
           return;
         }
         BitPacketBuffer var2 = SoundCache.field_f;
@@ -77,7 +77,7 @@ final class g {
           return;
         }
         TextureMaterialProperties.field_g = 0;
-        nb.h(param0 - 14819);
+        CrossPatternTextureFilter.h(param0 - 14819);
     }
 
     final static void b(int param0) {
@@ -106,9 +106,9 @@ final class g {
           if (lc.field_b == -1) {
             var1 = 0;
             var2 = 0;
-            if (null != ln.field_d) {
-              var1 = ln.field_d.field_D.getLevelIndex(-6133);
-              stackIn_14_0 = (1 != ln.field_d.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
+            if (null != LobbyAndRasterUtilities.field_d) {
+              var1 = LobbyAndRasterUtilities.field_d.field_D.getLevelIndex(-6133);
+              stackIn_14_0 = (1 != LobbyAndRasterUtilities.field_d.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
               var2 = stackIn_14_0;
             } else {
               if (null != AccountCreationResultPanel.field_pb) {
@@ -118,15 +118,15 @@ final class g {
               }
             }
             if (var2 != 0) {
-              MidiPcmStream.a(false, 12, (byte) 117, up.field_B[var1 % up.field_B.length], false, 12);
+              MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
             }
           } else {
             if (1 == lc.field_b) {
               var1 = 0;
               var2 = 0;
-              if (null != ln.field_d) {
-                var1 = ln.field_d.field_D.getLevelIndex(-6133);
-                stackIn_37_0 = (1 != ln.field_d.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
+              if (null != LobbyAndRasterUtilities.field_d) {
+                var1 = LobbyAndRasterUtilities.field_d.field_D.getLevelIndex(-6133);
+                stackIn_37_0 = (1 != LobbyAndRasterUtilities.field_d.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
                 var2 = stackIn_37_0;
               } else {
                 if (null != AccountCreationResultPanel.field_pb) {
@@ -136,7 +136,7 @@ final class g {
                 }
               }
               if (var2 != 0) {
-                MidiPcmStream.a(false, 12, (byte) 117, up.field_B[var1 % up.field_B.length], false, 12);
+                MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
               }
             } else {
               if (2 != lc.field_b &&
@@ -148,9 +148,9 @@ final class g {
               } else {
                 var1 = 0;
                 var2 = 0;
-                if (null != ln.field_d) {
-                  var1 = ln.field_d.field_D.getLevelIndex(-6133);
-                  stackIn_65_0 = (1 != ln.field_d.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
+                if (null != LobbyAndRasterUtilities.field_d) {
+                  var1 = LobbyAndRasterUtilities.field_d.field_D.getLevelIndex(-6133);
+                  stackIn_65_0 = (1 != LobbyAndRasterUtilities.field_d.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
                   var2 = stackIn_65_0;
                 } else {
                   if (null != AccountCreationResultPanel.field_pb) {
@@ -160,13 +160,13 @@ final class g {
                   }
                 }
                 if (var2 != 0) {
-                  MidiPcmStream.a(false, 12, (byte) 117, up.field_B[var1 % up.field_B.length], false, 12);
+                  MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
                 }
               }
             }
           }
           if (an.field_c) {
-            ln.field_d = null;
+            LobbyAndRasterUtilities.field_d = null;
             an.field_c = false;
             AccountCreationResultPanel.field_pb = null;
           }
@@ -197,9 +197,9 @@ final class g {
             if (lc.field_b == 18) {
               var1 = 0;
               var2 = 0;
-              if (null != ln.field_d) {
-                var1 = ln.field_d.field_D.getLevelIndex(-6133);
-                stackIn_102_0 = (1 != ln.field_d.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
+              if (null != LobbyAndRasterUtilities.field_d) {
+                var1 = LobbyAndRasterUtilities.field_d.field_D.getLevelIndex(-6133);
+                stackIn_102_0 = (1 != LobbyAndRasterUtilities.field_d.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
                 var2 = stackIn_102_0;
               } else {
                 if (null != AccountCreationResultPanel.field_pb) {
@@ -209,10 +209,10 @@ final class g {
                 }
               }
               if (var2 != 0) {
-                MidiPcmStream.a(false, 12, (byte) 117, up.field_B[var1 % up.field_B.length], false, 12);
+                MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
               }
               if (an.field_c) {
-                ln.field_d = null;
+                LobbyAndRasterUtilities.field_d = null;
                 an.field_c = false;
                 AccountCreationResultPanel.field_pb = null;
               }
@@ -240,7 +240,7 @@ final class g {
             }
             MidiPcmStream.a(false, 12, (byte) -128, op.field_d, true, 12);
             if (an.field_c) {
-              ln.field_d = null;
+              LobbyAndRasterUtilities.field_d = null;
               an.field_c = false;
               AccountCreationResultPanel.field_pb = null;
             }
@@ -288,9 +288,9 @@ final class g {
           }
           var1 = 0;
           var2 = 0;
-          if (null != ln.field_d) {
-            var1 = ln.field_d.field_D.getLevelIndex(-6133);
-            stackIn_135_0 = (1 != ln.field_d.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
+          if (null != LobbyAndRasterUtilities.field_d) {
+            var1 = LobbyAndRasterUtilities.field_d.field_D.getLevelIndex(-6133);
+            stackIn_135_0 = (1 != LobbyAndRasterUtilities.field_d.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
             var2 = stackIn_135_0;
           } else {
             if (null != AccountCreationResultPanel.field_pb) {
@@ -298,10 +298,10 @@ final class g {
               stackIn_120_0 = (1 != AccountCreationResultPanel.field_pb.field_D.field_r.getSimulationPhase(9979)) ? 0 : 1;
               var2 = stackIn_120_0;
               if (var2 != 0) {
-                MidiPcmStream.a(false, 12, (byte) 117, up.field_B[var1 % up.field_B.length], false, 12);
+                MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
               }
               if (an.field_c) {
-                ln.field_d = null;
+                LobbyAndRasterUtilities.field_d = null;
                 an.field_c = false;
                 AccountCreationResultPanel.field_pb = null;
               }
@@ -329,9 +329,9 @@ final class g {
             }
           }
           if (var2 != 0) {
-            MidiPcmStream.a(false, 12, (byte) 117, up.field_B[var1 % up.field_B.length], false, 12);
+            MidiPcmStream.a(false, 12, (byte) 117, WeaveTextureFilter.field_B[var1 % WeaveTextureFilter.field_B.length], false, 12);
             if (an.field_c) {
-              ln.field_d = null;
+              LobbyAndRasterUtilities.field_d = null;
               an.field_c = false;
               AccountCreationResultPanel.field_pb = null;
             }
@@ -351,7 +351,7 @@ final class g {
             }
           } else {
             if (an.field_c) {
-              ln.field_d = null;
+              LobbyAndRasterUtilities.field_d = null;
               an.field_c = false;
               AccountCreationResultPanel.field_pb = null;
             }

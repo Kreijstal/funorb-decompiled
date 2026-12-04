@@ -71,19 +71,19 @@ final class gk {
         long var1Lifetime1;
         if (param0 > 43) {
           var1 = System.currentTimeMillis();
-          if (!(var1 >= jm.field_y)) {
-            so.field_y = so.field_y + (-var1 + jm.field_y);
+          if (!(var1 >= ColorGradientTextureFilter.field_y)) {
+            InvertTextureFilter.field_y = InvertTextureFilter.field_y + (-var1 + ColorGradientTextureFilter.field_y);
           }
-          jm.field_y = var1;
-          return so.field_y + var1;
+          ColorGradientTextureFilter.field_y = var1;
+          return InvertTextureFilter.field_y + var1;
         }
         field_c = (UiPanel) null;
         var1Lifetime1 = System.currentTimeMillis();
-        if (!(var1Lifetime1 >= jm.field_y)) {
-          so.field_y = so.field_y + (-var1Lifetime1 + jm.field_y);
+        if (!(var1Lifetime1 >= ColorGradientTextureFilter.field_y)) {
+          InvertTextureFilter.field_y = InvertTextureFilter.field_y + (-var1Lifetime1 + ColorGradientTextureFilter.field_y);
         }
-        jm.field_y = var1Lifetime1;
-        return so.field_y + var1Lifetime1;
+        ColorGradientTextureFilter.field_y = var1Lifetime1;
+        return InvertTextureFilter.field_y + var1Lifetime1;
     }
 
     static {

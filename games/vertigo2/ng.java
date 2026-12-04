@@ -84,14 +84,14 @@ final class ng {
         int var8;
         int var7;
         var8 = Vertigo2.field_L ? 1 : 0;
-        if (ap.field_e <= param1 &&
-          param3 <= ib.field_a &&
+        if (CanvasInputAndMusicPatchSupport.field_e <= param1 &&
+          param3 <= BitAndTextureDimensions.field_a &&
           param6 >= ua.field_e &&
           param2 <= WidgetContainer.field_D) {
           if (param4 != 1) {
-            nb.a(param6, param3, param0, (byte) -92, param4, param2, param1);
+            CrossPatternTextureFilter.a(param6, param3, param0, (byte) -92, param4, param2, param1);
           } else {
-            f.a(param3, param1, param0, param6, (byte) -8, param2);
+            RangeMaskTextureFilter.a(param3, param1, param0, param6, (byte) -8, param2);
           }
         } else {
           if (param4 == 1) {

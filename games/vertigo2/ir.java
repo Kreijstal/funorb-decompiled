@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ir {
-    static ba field_a;
+    static BirthDateValidationStatus field_a;
     static tj field_c;
     static int field_d;
     static int[] field_e;
@@ -78,10 +78,10 @@ final class ir {
     final static void a(int param0, byte param1) {
         Archive var3 = null;
         Archive var3Lifetime1;
-        rm.field_B = (param0 & 63) >> 4;
+        TileTextureFilter.field_B = (param0 & 63) >> 4;
         ConfirmedEmailAvailabilityValidator.field_p = param0 >> 2 & 3;
-        if (!(rm.field_B <= 2)) {
-          rm.field_B = 2;
+        if (!(TileTextureFilter.field_B <= 2)) {
+          TileTextureFilter.field_B = 2;
         }
         mf.field_b = param0 & 3;
         if (2 < ConfirmedEmailAvailabilityValidator.field_p) {
@@ -125,15 +125,15 @@ final class ir {
         System.out.println("Error: " + mr.a("%0a", (byte) -48, "\n", param1));
     }
 
-    final static void a(String param0, int param1, String param2, int param3, int param4) {
+    final static void setChatHeaderText(String param0, int param1, String param2, int param3, int param4) {
         try {
-          dj.field_d.field_Fb = dj.field_d.field_Fb + TextureMaterialProperties.field_b.field_Fb;
-          dj.field_d.field_S = param2;
-          dj.field_d.field_J = param0;
-          dj.field_d.field_A = param1;
+          SharedPanelAndClientSettingsResources.field_d.field_Fb = SharedPanelAndClientSettingsResources.field_d.field_Fb + TextureMaterialProperties.field_b.field_Fb;
+          SharedPanelAndClientSettingsResources.field_d.field_S = param2;
+          SharedPanelAndClientSettingsResources.field_d.field_J = param0;
+          SharedPanelAndClientSettingsResources.field_d.field_A = param1;
           TextureMaterialProperties.field_b.field_wb = TextureMaterialProperties.field_b.field_wb + TextureMaterialProperties.field_b.field_Fb;
           TextureMaterialProperties.field_b.field_Fb = param3;
-          dj.field_d.field_Fb = dj.field_d.field_Fb - TextureMaterialProperties.field_b.field_Fb;
+          SharedPanelAndClientSettingsResources.field_d.field_Fb = SharedPanelAndClientSettingsResources.field_d.field_Fb - TextureMaterialProperties.field_b.field_Fb;
           if (param4 != 0) {
             ir.clearStaticReferences(true);
           }
@@ -144,7 +144,7 @@ final class ir {
     }
 
     static {
-        field_a = new ba();
+        field_a = new BirthDateValidationStatus();
         field_c = new tj();
         field_e = new int[]{7};
         field_f = 16777215;

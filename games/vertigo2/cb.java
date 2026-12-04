@@ -248,7 +248,7 @@ final class cb extends UiPanel {
         this.field_Tb = -2;
         try {
           this.field_Kb = param12;
-          this.field_Hb = new UiPanel(0L, param6, ol.field_z.toUpperCase());
+          this.field_Hb = new UiPanel(0L, param6, BrickPatternTextureFilter.field_z.toUpperCase());
           this.field_Hb.field_O = 1;
           this.b(this.field_Hb, 124);
           this.field_Rb = new UiPanel(0L, param7);
@@ -269,7 +269,7 @@ final class cb extends UiPanel {
             this.field_Nb.b(this.field_Sb, 126);
             this.field_Sb.field_J = "|";
             if (!(uh.field_oc < 5) ||
-              !(fn.field_z < 2)) {
+              !(HashNoiseTextureFilter.field_z < 2)) {
               regionExit1: {
                 stackIn_6_0 = this;
                 stackIn_6_1 = null;
@@ -279,11 +279,11 @@ final class cb extends UiPanel {
                 if (uh.field_oc < 7) {
                   stackIn_7_0 = this;
                   stackIn_6_0Lifetime1 = stackIn_7_0;
-                  if (fn.field_z < 2) {
+                  if (HashNoiseTextureFilter.field_z < 2) {
                     stackIn_8_0 = this;
                     stackIn_8_1 = null;
                     stackIn_8_2 = null;
-                    stackIn_8_5 = hm.field_z;
+                    stackIn_8_5 = BumpLightingTextureFilter.field_z;
                     break regionExit1;
                   }
                 }
@@ -305,8 +305,8 @@ final class cb extends UiPanel {
             this.field_Nb.b(var28[2], 126);
             this.field_Qb = new UiPanel[kq.field_Jb];
             for (var16 = 0; var16 < kq.field_Jb; var16++) {
-              if (wj.field_c[var16] != null) {
-                this.field_Qb[var16] = new UiPanel(0L, param10, wj.field_c[var16]);
+              if (AchievementLabelsAndKeyboardState.field_c[var16] != null) {
+                this.field_Qb[var16] = new UiPanel(0L, param10, AchievementLabelsAndKeyboardState.field_c[var16]);
                 this.field_Qb[var16].field_O = 0;
                 stackIn_14_0 = this.field_Qb[var16];
                 stackIn_15_1 = (param11 != null);

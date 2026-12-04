@@ -5,7 +5,7 @@ final class mm {
     static String field_b;
     static volatile int field_a;
 
-    final static void a(int param0, s param1, byte param2) {
+    final static void a(int param0, LeaderboardRequest param1, byte param2) {
         BitPacketBuffer var3 = uh.field_Wb;
         if (param2 != 108) {
           return;
@@ -50,7 +50,7 @@ final class mm {
             } else {
               if (param0.field_o == 0 &&
                 0 == param0.field_m) {
-                var2_intLifetime1 = gg.field_n[param0.field_s];
+                var2_intLifetime1 = SamplePlaybackEntry.field_n[param0.field_s];
               } else {
                 var2_intLifetime1 = PasswordValidator.field_q[param0.field_s];
               }
@@ -60,7 +60,7 @@ final class mm {
               if (~param0.field_b != ~RadialSelectorWidget.field_N) {
                 var2_intLifetime1 = PasswordValidator.field_q[param0.field_s];
               } else {
-                var2_intLifetime1 = gg.field_n[param0.field_s];
+                var2_intLifetime1 = SamplePlaybackEntry.field_n[param0.field_s];
               }
             } else {
               var2_intLifetime1 = PasswordValidator.field_q[param0.field_s];
@@ -96,15 +96,15 @@ final class mm {
     final static boolean b(int param0) {
         if (param0 != -12942) {
           mm.b(-83);
-          if (!ag.b(49)) {
-            return q.field_y <= 0 ? true : false;
+          if (!QuickChatMenuBuilder.b(49)) {
+            return QuickChatPhraseDefinition.field_y <= 0 ? true : false;
           }
           return true;
         }
-        if (ag.b(49)) {
+        if (QuickChatMenuBuilder.b(49)) {
           return true;
         }
-        if (q.field_y > 0) {
+        if (QuickChatPhraseDefinition.field_y > 0) {
           return false;
         }
         return true;

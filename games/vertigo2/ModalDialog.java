@@ -44,42 +44,42 @@ abstract class ModalDialog extends WidgetContainer {
           super.drawWidget(param0, param1, param2, param3);
           return;
         }
-        if (se.field_C == null) {
-          se.field_C = new Sprite(this.width, this.height);
-          TextLineMetrics.bindSpriteAsRasterTarget(se.field_C, (byte) -94);
+        if (SlopeMagnitudeTextureFilter.field_C == null) {
+          SlopeMagnitudeTextureFilter.field_C = new Sprite(this.width, this.height);
+          TextLineMetrics.bindSpriteAsRasterTarget(SlopeMagnitudeTextureFilter.field_C, (byte) -94);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground((byte) -128, 0, 0);
           super.drawWidget(param0, param1, -this.x - param2, -this.y - param3);
-          ln.d(-28558);
-          se.field_C.drawWithOpacity(this.x + param2, this.y + param3, this.field_G);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
+          SlopeMagnitudeTextureFilter.field_C.drawWithOpacity(this.x + param2, this.y + param3, this.field_G);
           return;
         }
-        if (this.width > se.field_C.field_y) {
-          se.field_C = new Sprite(this.width, this.height);
-          TextLineMetrics.bindSpriteAsRasterTarget(se.field_C, (byte) -94);
+        if (this.width > SlopeMagnitudeTextureFilter.field_C.field_y) {
+          SlopeMagnitudeTextureFilter.field_C = new Sprite(this.width, this.height);
+          TextLineMetrics.bindSpriteAsRasterTarget(SlopeMagnitudeTextureFilter.field_C, (byte) -94);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground((byte) -128, 0, 0);
           super.drawWidget(param0, param1, -this.x - param2, -this.y - param3);
-          ln.d(-28558);
-          se.field_C.drawWithOpacity(this.x + param2, this.y + param3, this.field_G);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
+          SlopeMagnitudeTextureFilter.field_C.drawWithOpacity(this.x + param2, this.y + param3, this.field_G);
           return;
         }
-        if (this.height > se.field_C.field_t) {
-          se.field_C = new Sprite(this.width, this.height);
-          TextLineMetrics.bindSpriteAsRasterTarget(se.field_C, (byte) -94);
+        if (this.height > SlopeMagnitudeTextureFilter.field_C.field_t) {
+          SlopeMagnitudeTextureFilter.field_C = new Sprite(this.width, this.height);
+          TextLineMetrics.bindSpriteAsRasterTarget(SlopeMagnitudeTextureFilter.field_C, (byte) -94);
           SoftwareRasterizer.clearRaster();
           this.drawDialogBackground((byte) -128, 0, 0);
           super.drawWidget(param0, param1, -this.x - param2, -this.y - param3);
-          ln.d(-28558);
-          se.field_C.drawWithOpacity(this.x + param2, this.y + param3, this.field_G);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
+          SlopeMagnitudeTextureFilter.field_C.drawWithOpacity(this.x + param2, this.y + param3, this.field_G);
           return;
         }
-        TextLineMetrics.bindSpriteAsRasterTarget(se.field_C, (byte) -94);
+        TextLineMetrics.bindSpriteAsRasterTarget(SlopeMagnitudeTextureFilter.field_C, (byte) -94);
         SoftwareRasterizer.clearRaster();
         this.drawDialogBackground((byte) -128, 0, 0);
         super.drawWidget(param0, param1, -this.x - param2, -this.y - param3);
-        ln.d(-28558);
-        se.field_C.drawWithOpacity(this.x + param2, this.y + param3, this.field_G);
+        LobbyAndRasterUtilities.restoreRasterState(-28558);
+        SlopeMagnitudeTextureFilter.field_C.drawWithOpacity(this.x + param2, this.y + param3, this.field_G);
     }
 
     private final int getTargetAlpha(int param0) {

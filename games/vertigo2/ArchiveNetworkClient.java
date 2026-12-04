@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ArchiveNetworkClient {
-    static ba field_n;
+    static BirthDateValidationStatus field_n;
     static BitmapFont field_c;
     ak field_b;
     static boolean field_e;
@@ -43,13 +43,13 @@ abstract class ArchiveNetworkClient {
         var8 = Vertigo2.field_L ? 1 : 0;
         if (ir.field_d != 0) {
           if (param2 == 0) {
-            s.field_t = null;
+            LeaderboardRequest.field_t = null;
             if (param0 != -1) {
               field_p = (String) null;
             }
             ir.field_d = param2;
             MouseWheelInput.field_e = param3;
-            if (0 == bq.field_E &&
+            if (0 == NormalMapTextureFilter.field_E &&
               param1 > 0) {
               discarded$20 = new IntrusiveDeque();
             } else {
@@ -61,7 +61,7 @@ abstract class ArchiveNetworkClient {
               field_p = (String) null;
               ir.field_d = param2;
               MouseWheelInput.field_e = param3;
-              if (0 == bq.field_E &&
+              if (0 == NormalMapTextureFilter.field_E &&
                 param1 > 0) {
                 discarded$19 = new IntrusiveDeque();
               } else {
@@ -71,10 +71,10 @@ abstract class ArchiveNetworkClient {
             } else {
               ir.field_d = param2;
               MouseWheelInput.field_e = param3;
-              if (0 == bq.field_E &&
+              if (0 == NormalMapTextureFilter.field_E &&
                 param1 > 0) {
                 discarded$18 = new IntrusiveDeque();
-                bq.field_E = param1;
+                NormalMapTextureFilter.field_E = param1;
                 PlayerState.field_S = param4;
                 return;
               }
@@ -84,14 +84,14 @@ abstract class ArchiveNetworkClient {
           }
         } else {
           if (param2 > 0) {
-            s.field_t = new IntrusiveDeque();
+            LeaderboardRequest.field_t = new IntrusiveDeque();
             if (param0 == -1) {
               ir.field_d = param2;
               MouseWheelInput.field_e = param3;
-              if (0 == bq.field_E &&
+              if (0 == NormalMapTextureFilter.field_E &&
                 param1 > 0) {
                 discarded$12 = new IntrusiveDeque();
-                bq.field_E = param1;
+                NormalMapTextureFilter.field_E = param1;
                 PlayerState.field_S = param4;
                 return;
               }
@@ -99,10 +99,10 @@ abstract class ArchiveNetworkClient {
               field_p = (String) null;
               ir.field_d = param2;
               MouseWheelInput.field_e = param3;
-              if (0 == bq.field_E &&
+              if (0 == NormalMapTextureFilter.field_E &&
                 param1 > 0) {
                 discarded$13 = new IntrusiveDeque();
-                bq.field_E = param1;
+                NormalMapTextureFilter.field_E = param1;
                 PlayerState.field_S = param4;
                 return;
               }
@@ -111,12 +111,12 @@ abstract class ArchiveNetworkClient {
             }
           } else {
             if (param2 == 0) {
-              s.field_t = null;
+              LeaderboardRequest.field_t = null;
               if (param0 != -1) {
                 field_p = (String) null;
                 ir.field_d = param2;
                 MouseWheelInput.field_e = param3;
-                if (0 == bq.field_E &&
+                if (0 == NormalMapTextureFilter.field_E &&
                   param1 > 0) {
                   discarded$17 = new IntrusiveDeque();
                 } else {
@@ -126,10 +126,10 @@ abstract class ArchiveNetworkClient {
               } else {
                 ir.field_d = param2;
                 MouseWheelInput.field_e = param3;
-                if (0 == bq.field_E &&
+                if (0 == NormalMapTextureFilter.field_E &&
                   param1 > 0) {
                   discarded$16 = new IntrusiveDeque();
-                  bq.field_E = param1;
+                  NormalMapTextureFilter.field_E = param1;
                   PlayerState.field_S = param4;
                   return;
                 }
@@ -140,10 +140,10 @@ abstract class ArchiveNetworkClient {
               if (param0 == -1) {
                 ir.field_d = param2;
                 MouseWheelInput.field_e = param3;
-                if (0 == bq.field_E &&
+                if (0 == NormalMapTextureFilter.field_E &&
                   param1 > 0) {
                   discarded$14 = new IntrusiveDeque();
-                  bq.field_E = param1;
+                  NormalMapTextureFilter.field_E = param1;
                   PlayerState.field_S = param4;
                   return;
                 }
@@ -151,10 +151,10 @@ abstract class ArchiveNetworkClient {
                 field_p = (String) null;
                 ir.field_d = param2;
                 MouseWheelInput.field_e = param3;
-                if (0 == bq.field_E &&
+                if (0 == NormalMapTextureFilter.field_E &&
                   param1 > 0) {
                   discarded$15 = new IntrusiveDeque();
-                  bq.field_E = param1;
+                  NormalMapTextureFilter.field_E = param1;
                   PlayerState.field_S = param4;
                   return;
                 }
@@ -164,7 +164,7 @@ abstract class ArchiveNetworkClient {
             }
           }
         }
-        bq.field_E = param1;
+        NormalMapTextureFilter.field_E = param1;
         PlayerState.field_S = param4;
     }
 
@@ -184,7 +184,7 @@ abstract class ArchiveNetworkClient {
     public static void clearStaticReferences(byte param0) {
         field_n = null;
         if (param0 <= 46) {
-          field_n = (ba) null;
+          field_n = (BirthDateValidationStatus) null;
           field_p = null;
           field_c = null;
           return;
@@ -193,7 +193,7 @@ abstract class ArchiveNetworkClient {
         field_c = null;
     }
 
-    final static byte[] a(String param0, boolean param1) {
+    final static byte[] readLocalizedGameText(String param0, boolean param1) {
         RuntimeException var2 = null;
         byte[] stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -322,7 +322,7 @@ abstract class ArchiveNetworkClient {
     }
 
     static {
-        field_n = new ba();
+        field_n = new BirthDateValidationStatus();
         field_p = "Unfortunately your configuration doesn't support fullscreen mode.";
     }
 }

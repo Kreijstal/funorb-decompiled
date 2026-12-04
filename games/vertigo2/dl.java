@@ -32,18 +32,18 @@ final class dl {
           un.field_Hb = AccountCreationResultPanel.field_qb;
           if (param3 != 255) {
             if (param3 < 100) {
-              mp.field_f = fn.createAccountErrorResult(param3, true, param2);
+              mp.field_f = HashNoiseTextureFilter.createAccountErrorResult(param3, true, param2);
               return;
             }
             if (param3 <= 105) {
               mp.field_f = oq.createAccountSuggestionsResult(param0 ^ 7, param1);
               return;
             }
-            mp.field_f = fn.createAccountErrorResult(param3, true, param2);
+            mp.field_f = HashNoiseTextureFilter.createAccountErrorResult(param3, true, param2);
             return;
           }
           stackIn_6_0 = -2956;
-          stackIn_7_1 = !(ea.field_e >= 13);
+          stackIn_7_1 = !(GameOverlayResources.field_e >= 13);
           mp.field_f = gi.createAccountSuccessResult(stackIn_6_0, stackIn_7_1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -115,7 +115,7 @@ final class dl {
           }
           var4 = (MatchResultsRequest) (LoginPanel.field_M.beginBackward((byte) 100));
           while (var4 != null) {
-            DelegatingCanvas.a(param1, var4, param0 + 5996);
+            DelegatingCanvas.writeMatchResultsRequest(param1, var4, param0 + 5996);
             var4 = (MatchResultsRequest) (LoginPanel.field_M.nextBackward(42));
           }
           return;

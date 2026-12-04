@@ -45,7 +45,7 @@ final class mp {
         }
         int var3 = null != MultiplayerRejectionOverlayState.field_d ? 1 : 0;
         if (DebouncedFieldValidator.field_f == 9) {
-          if (!RasterBuffer.a(1, DelegatingCanvas.field_a, uo.field_d, jo.field_b, ProgressMessageDialog.field_lb)) {
+          if (!RasterBuffer.a(1, DelegatingCanvas.field_a, QuickChatCategoryArchive.field_d, jo.field_b, ProgressMessageDialog.field_lb)) {
             if (DebouncedFieldValidator.field_f == 10) {
               if (var3 != 0) {
                 return false;
@@ -60,7 +60,7 @@ final class mp {
               return false;
             }
             if (ModalDialog.field_E == 2 &&
-              !rm.a((byte) -126, ba.field_a, FullscreenFocusCanvas.field_b)) {
+              !TileTextureFilter.a((byte) -126, BirthDateValidationStatus.field_a, FullscreenFocusCanvas.field_b)) {
               return false;
             }
             if (ModalDialog.field_E != 2) {
@@ -69,7 +69,7 @@ final class mp {
               }
               if (mf.b(-6390)) {
                 var4 = (String) null;
-                tf.a(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, ap.field_c);
+                ChatPacketAndOverlaySupport.writeChatMessagePacket(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, CanvasInputAndMusicPatchSupport.field_c);
                 return true;
               }
               return true;
@@ -78,16 +78,16 @@ final class mp {
               return true;
             }
             var4Lifetime2 = (String) null;
-            tf.a(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, ap.field_c);
+            ChatPacketAndOverlaySupport.writeChatMessagePacket(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, CanvasInputAndMusicPatchSupport.field_c);
             return true;
           }
           if (jo.field_b != 2) {
             if (var3 == 0) {
-              return GuestPlayConfirmationForm.a(ProgressMessageDialog.field_lb, uo.field_d, (byte) 83, jo.field_b, DelegatingCanvas.field_a);
+              return GuestPlayConfirmationForm.a(ProgressMessageDialog.field_lb, QuickChatCategoryArchive.field_d, (byte) 83, jo.field_b, DelegatingCanvas.field_a);
             }
             return false;
           }
-          return GuestPlayConfirmationForm.a(ProgressMessageDialog.field_lb, uo.field_d, (byte) 83, jo.field_b, DelegatingCanvas.field_a);
+          return GuestPlayConfirmationForm.a(ProgressMessageDialog.field_lb, QuickChatCategoryArchive.field_d, (byte) 83, jo.field_b, DelegatingCanvas.field_a);
         }
         if (DebouncedFieldValidator.field_f == 10) {
           if (var3 != 0) {
@@ -99,14 +99,14 @@ final class mp {
         if (DebouncedFieldValidator.field_f == 11 &&
           ArchiveIndex.field_m) {
           if (ModalDialog.field_E == 2 &&
-            !rm.a((byte) -126, ba.field_a, FullscreenFocusCanvas.field_b)) {
+            !TileTextureFilter.a((byte) -126, BirthDateValidationStatus.field_a, FullscreenFocusCanvas.field_b)) {
             return false;
           }
           if (ModalDialog.field_E != 2) {
             if (var3 == 0) {
               if (mf.b(-6390)) {
                 var4Lifetime1 = (String) null;
-                tf.a(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, ap.field_c);
+                ChatPacketAndOverlaySupport.writeChatMessagePacket(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, CanvasInputAndMusicPatchSupport.field_c);
               }
               return true;
             }
@@ -114,7 +114,7 @@ final class mp {
           }
           if (mf.b(-6390)) {
             var4Lifetime1Lifetime1 = (String) null;
-            tf.a(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, ap.field_c);
+            ChatPacketAndOverlaySupport.writeChatMessagePacket(ModalDialog.field_E, FullscreenFocusCanvas.field_b, -84, (String) null, param0, CanvasInputAndMusicPatchSupport.field_c);
           }
           return true;
         }

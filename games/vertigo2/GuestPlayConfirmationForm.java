@@ -3,14 +3,14 @@
  */
 final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetActivationListener {
     private InteractiveWidget field_F;
-    static ba field_G;
+    static BirthDateValidationStatus field_G;
     private InteractiveWidget field_E;
     private InteractiveWidget field_H;
 
     public GuestPlayConfirmationForm() {
         super(0, 0, 476, 225, (WidgetListener) null);
         this.field_F = new InteractiveWidget(TextHotspotBounds.field_r, (WidgetEventListener) null);
-        this.field_E = new InteractiveWidget(tc.field_a, (WidgetEventListener) null);
+        this.field_E = new InteractiveWidget(ChatPanelAndBackButtonResources.field_a, (WidgetEventListener) null);
         this.field_H = new InteractiveWidget(PixelCacheSlot.field_o, (WidgetEventListener) null);
         vo var1 = new vo();
         this.field_F.listener = (WidgetListener) ((Object) var1);
@@ -25,8 +25,8 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         this.field_E.field_v = (WidgetEventListener) (this);
         this.field_F.field_v = (WidgetEventListener) (this);
         this.field_H.field_v = (WidgetEventListener) (this);
-        this.field_F.field_q = ni.field_h;
-        this.field_H.field_q = he.field_z;
+        this.field_F.field_q = QuickChatAndAccountResources.field_h;
+        this.field_H.field_q = ProceduralTextureGraph.field_z;
         this.addChild((byte) -30, this.field_E);
         this.addChild((byte) 113, this.field_F);
         this.addChild((byte) -29, this.field_H);
@@ -126,7 +126,7 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
         RuntimeException decompiledCaughtException = null;
         try {
           if (param2 < 76) {
-            field_G = (ba) null;
+            field_G = (BirthDateValidationStatus) null;
           }
           if (!RasterBuffer.a(1, param4, param1, param3, param0)) {
             return false;
@@ -135,11 +135,11 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
             param3 = 0;
           }
           TextureMaterialProperties.field_g = param3;
-          ea.field_b = param1;
+          GameOverlayResources.field_b = param1;
           var7 = (CharSequence) ((Object) param1);
           sm.field_Kb = rc.a(var7, 320);
           ie.field_Nb = param4;
-          var6 = ag.a(fo.field_c, mp.field_g, 40, param0, DefaultTextWidgetRenderer.field_h);
+          var6 = QuickChatMenuBuilder.buildQuickChatPhraseMenu(fo.field_c, mp.field_g, 40, param0, DefaultTextWidgetRenderer.field_h);
           hh.a(-42, var6);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -172,11 +172,11 @@ final class GuestPlayConfirmationForm extends WidgetContainer implements WidgetA
     public static void clearStaticReferences(int param0) {
         field_G = null;
         if (param0 > -80) {
-          field_G = (ba) null;
+          field_G = (BirthDateValidationStatus) null;
         }
     }
 
     static {
-        field_G = new ba();
+        field_G = new BirthDateValidationStatus();
     }
 }

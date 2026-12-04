@@ -28,7 +28,7 @@ final class le {
     }
 
     final static void a(int param0) {
-        vi.b((byte) -45);
+        CampaignScoreSubmission.b((byte) -45);
         if (param0 != 468713154) {
           le.a(-53);
         }
@@ -60,7 +60,7 @@ final class le {
           if (var2 == 0) {
             var4 = (be) (AnimationSkeleton.field_v.beginBackward((byte) 100));
             if (var4 == null) {
-              rm.b((byte) -79);
+              TileTextureFilter.b((byte) -79);
               return;
             }
             var5 = -var9.position + ca.field_b;
@@ -79,7 +79,7 @@ final class le {
           }
           if (var2 != 1) {
             HuffmanCodec.reportClientError((Throwable) null, "LR1: " + or.a(119), 0);
-            rm.b((byte) -30);
+            TileTextureFilter.b((byte) -30);
             return;
           }
           var4_int = var9.readSignedSmart(-3084);
@@ -93,7 +93,7 @@ final class le {
             break;
           }
           if (var5_ref_ub == null) {
-            rm.b((byte) 83);
+            TileTextureFilter.b((byte) 83);
             return;
           }
           var5_ref_ub.unlink(2);

@@ -28,17 +28,17 @@ final class ca {
           }
           var9_int = 495;
           var10 = 5;
-          gg.field_o.a(88, -10 + var9_int, param3, var10, 5);
-          dj.field_d.a(97, -TextureMaterialProperties.field_b.field_Fb + gg.field_o.field_Fb, param3, 0, 0);
+          SamplePlaybackEntry.field_o.a(88, -10 + var9_int, param3, var10, 5);
+          SharedPanelAndClientSettingsResources.field_d.a(97, -TextureMaterialProperties.field_b.field_Fb + SamplePlaybackEntry.field_o.field_Fb, param3, 0, 0);
           var10 = var10 + (param8 + param3);
-          TextureMaterialProperties.field_b.a(83, TextureMaterialProperties.field_b.field_Fb, param3, 0, dj.field_d.field_Fb);
+          TextureMaterialProperties.field_b.a(83, TextureMaterialProperties.field_b.field_Fb, param3, 0, SharedPanelAndClientSettingsResources.field_d.field_Fb);
           kk.field_a.a(94, kk.field_a.j(-21391), param1, var10, 5);
           var11 = ConfirmedEmailAvailabilityValidator.field_s.j(-21391);
           ConfirmedEmailAvailabilityValidator.field_s.a(120, var11, param1, var10, -5 + var9_int - var11);
           PlayerAvatarRenderer.field_j.a(121, var9_int, param4, 0, 0);
           var12 = 5 + var10 + param1;
-          lm.field_F.a(120, var9_int, var12, param4, 0);
-          lm.field_F.field_Bb = vl.a(lm.field_F.field_db, 3, 0, 2105376, 11579568, 8421504);
+          IrregularBrickTextureFilter.field_F.a(120, var9_int, var12, param4, 0);
+          IrregularBrickTextureFilter.field_F.field_Bb = vl.a(IrregularBrickTextureFilter.field_F.field_db, 3, 0, 2105376, 11579568, 8421504);
           var12 = var12 + param4;
           gk.field_c.a(72, var9_int, var12, param0 - var12 / 2, -(var9_int / 2) + param5);
         } catch (RuntimeException runtimeException) {
@@ -83,8 +83,8 @@ final class ca {
         int var2Lifetime1;
         int var2Lifetime2;
         int var2Lifetime3;
-        if (ln.field_d != null) {
-          ln.field_d.a(param0, (byte) -28);
+        if (LobbyAndRasterUtilities.field_d != null) {
+          LobbyAndRasterUtilities.field_d.advancePredictedSimulation(param0, (byte) -28);
         }
         if (param1 != -16237) {
           return;
@@ -101,18 +101,18 @@ final class ca {
               stackIn_77_0 = 0;
             }
             var2 = stackIn_77_0;
-            stackIn_82_0 = (param0) && (m.h(param1 + 16109)) && (var2 == 0);
+            stackIn_82_0 = (param0) && (GrayscaleAverageTextureFilter.h(param1 + 16109)) && (var2 == 0);
             ArchiveIndex.a(stackIn_82_0, 11182);
             if (var2 == 0) {
               return;
             }
             stackIn_87_0 = 100;
-            stackIn_88_1 = (param0) && (m.h(-121));
+            stackIn_88_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
             uc.updateClientPanelStackWithIntGuard(stackIn_87_0, stackIn_88_1);
           }
           return;
         }
-        AccountCreationResultPanel.field_pb.a(param0, (byte) -28);
+        AccountCreationResultPanel.field_pb.advancePredictedSimulation(param0, (byte) -28);
         DefaultTextWidgetRenderer.field_s.b(119);
         if (!SectorCacheStore.field_g) {
           return;
@@ -126,16 +126,16 @@ final class ca {
             ArchiveIndex.a(false, 11182);
             if (var2Lifetime1 != 0) {
               stackIn_17_0 = 100;
-              stackIn_18_1 = (param0) && (m.h(-121));
+              stackIn_18_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
               uc.updateClientPanelStackWithIntGuard(stackIn_17_0, stackIn_18_1);
             }
             return;
           }
-          if (!m.h(param1 + 16109)) {
+          if (!GrayscaleAverageTextureFilter.h(param1 + 16109)) {
             ArchiveIndex.a(false, 11182);
             if (var2Lifetime1 != 0) {
               stackIn_27_0 = 100;
-              stackIn_28_1 = (param0) && (m.h(-121));
+              stackIn_28_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
               uc.updateClientPanelStackWithIntGuard(stackIn_27_0, stackIn_28_1);
             }
             return;
@@ -143,30 +143,30 @@ final class ca {
           ArchiveIndex.a((var2Lifetime1 == 0), 11182);
           if (var2Lifetime1 != 0) {
             stackIn_39_0 = 100;
-            stackIn_40_1 = (param0) && (m.h(-121));
+            stackIn_40_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
             uc.updateClientPanelStackWithIntGuard(stackIn_39_0, stackIn_40_1);
           }
           return;
         }
         if (!MouseWheelInput.field_a) {
           var2Lifetime2 = 0;
-          stackIn_48_0 = (param0) && (m.h(param1 + 16109)) && (var2Lifetime2 == 0);
+          stackIn_48_0 = (param0) && (GrayscaleAverageTextureFilter.h(param1 + 16109)) && (var2Lifetime2 == 0);
           ArchiveIndex.a(stackIn_48_0, 11182);
           if (var2Lifetime2 != 0) {
             stackIn_53_0 = 100;
-            stackIn_54_1 = (param0) && (m.h(-121));
+            stackIn_54_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
             uc.updateClientPanelStackWithIntGuard(stackIn_53_0, stackIn_54_1);
           }
           return;
         }
         var2Lifetime3 = 1;
-        stackIn_61_0 = (param0) && (m.h(param1 + 16109)) && (var2Lifetime3 == 0);
+        stackIn_61_0 = (param0) && (GrayscaleAverageTextureFilter.h(param1 + 16109)) && (var2Lifetime3 == 0);
         ArchiveIndex.a(stackIn_61_0, 11182);
         if (var2Lifetime3 == 0) {
           return;
         }
         stackIn_66_0 = 100;
-        stackIn_67_1 = (param0) && (m.h(-121));
+        stackIn_67_1 = (param0) && (GrayscaleAverageTextureFilter.h(-121));
         uc.updateClientPanelStackWithIntGuard(stackIn_66_0, stackIn_67_1);
     }
 

@@ -78,16 +78,16 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
               return true;
             }
             if (var2_int < 0) {
-              rm.b((byte) 94);
+              TileTextureFilter.b((byte) 94);
             } else {
               if (DraggableWidgetContainer.getElapsedConnectionMillis(false) > 30000L) {
-                rm.b((byte) 94);
+                TileTextureFilter.b((byte) 94);
               }
             }
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var2 = (IOException) (Object) decompiledCaughtException;
-            rm.b((byte) 114);
+            TileTextureFilter.b((byte) 114);
           }
           if (param1 != -104) {
             AccountNameLoginRequest.a(-128, -125);
@@ -115,7 +115,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
         int var6;
         var6 = Vertigo2.field_L ? 1 : 0;
         var2 = 0;
-        var3 = hm.field_F;
+        var3 = BumpLightingTextureFilter.field_F;
         if (var3 >= 5) {
           if (var3 < 105) {
             var2 = (16384 * var3 - 40960) / 220;
@@ -175,7 +175,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
           var4 = 1;
           var5 = 1;
         }
-        ba.field_g = hh.a(var5 * var2, var4 * var2, false);
+        BirthDateValidationStatus.field_g = hh.a(var5 * var2, var4 * var2, false);
     }
 
     public static void b(int param0) {
@@ -186,7 +186,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, Sprite[] param4, int param5, BitmapFont param6, int param7, int param8, int param9, Sprite[] param10, int param11, int param12, Sprite[] param13, BitmapFont param14, int param15, int param16, int param17, int param18, int param19) {
+    final static void configureInterfaceThemeFromFrameSprites(int param0, int param1, int param2, int param3, Sprite[] param4, int param5, BitmapFont param6, int param7, int param8, int param9, Sprite[] param10, int param11, int param12, Sprite[] param13, BitmapFont param14, int param15, int param16, int param17, int param18, int param19) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -204,7 +204,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
           if (param16 != 20412) {
             return;
           }
-          on.a(param6, param3, param9, param18, param1, param7, param12, new mp(param4), new mp(param13), param0, (byte) 24, param19, new mp(param10), param11, param17, param14, param8, param2, param15, param5);
+          on.configureInterfaceTheme(param6, param3, param9, param18, param1, param7, param12, new mp(param4), new mp(param13), param0, (byte) 24, param19, new mp(param10), param11, param17, param14, param8, param2, param15, param5);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -294,7 +294,7 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
             break;
           }
           if (var3 == null) {
-            rm.b((byte) -59);
+            TileTextureFilter.b((byte) -59);
             return;
           }
           var4 = var15.readUnsignedByte(-11);
@@ -311,10 +311,10 @@ class AccountNameLoginRequest extends LoginCredentialRequest {
                 var3.field_s = ValidatedTextField.field_U;
                 var3.field_y = EditableTextField.field_P;
                 var3.field_u = DateInputWidget.field_E;
-                var3.field_p = bp.field_z;
-                PlayerState.appendPlayerMatchStats(EditableTextField.field_P, DateInputWidget.field_E, true, var6_intLifetime1, ValidatedTextField.field_U, bp.field_z);
+                var3.field_p = DisplacementTextureFilter.field_z;
+                PlayerState.appendPlayerMatchStats(EditableTextField.field_P, DateInputWidget.field_E, true, var6_intLifetime1, ValidatedTextField.field_U, DisplacementTextureFilter.field_z);
               } else {
-                PlayerState.appendPlayerMatchStats(EditableTextField.field_P, DateInputWidget.field_E, true, var6_intLifetime1, ValidatedTextField.field_U, bp.field_z);
+                PlayerState.appendPlayerMatchStats(EditableTextField.field_P, DateInputWidget.field_E, true, var6_intLifetime1, ValidatedTextField.field_U, DisplacementTextureFilter.field_z);
               }
             }
             JaggrabClient.a(var5, 2);

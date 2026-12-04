@@ -8,5 +8,5 @@ interface FieldValidator {
 
     public abstract void recordInputChange(int param0);
 
-    public abstract ba getValidationStatus(int param0);
+    public abstract BirthDateValidationStatus getValidationStatus(int param0);
 }

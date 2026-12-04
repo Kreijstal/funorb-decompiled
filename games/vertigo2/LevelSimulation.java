@@ -477,7 +477,7 @@ final class LevelSimulation {
 
     private final void placeSkullOnPaintedTile(boolean param0, byte param1) {
         int var3_int = 0;
-        fa var3;
+        QueuedPlayerSlot var3;
         LevelTile var4;
         int var5;
         int var6;
@@ -502,12 +502,12 @@ final class LevelSimulation {
             var14 = this.field_b[var3_int];
             if (var14 != null && (var14.field_p == 3 ||
               var14.field_p == 4)) {
-              this.field_r.addFirst(new fa(var3_int), false);
+              this.field_r.addFirst(new QueuedPlayerSlot(var3_int), false);
             }
           }
         }
         if (this.field_r.size(true) > 0) {
-          var3 = (fa) (this.field_r.beginBackward((byte) 100));
+          var3 = (QueuedPlayerSlot) (this.field_r.beginBackward((byte) 100));
           while (var3 != null) {
             boolean decompiledFrameRemainder0 = true;
             var13 = this.field_b[var3.field_n];
@@ -538,7 +538,7 @@ final class LevelSimulation {
             if (decompiledFrameRemainder0) {
               var3.unlink(2);
             }
-            var3 = (fa) (this.field_r.nextBackward(24));
+            var3 = (QueuedPlayerSlot) (this.field_r.nextBackward(24));
           }
         }
         this.field_r.clear(0);
@@ -876,7 +876,7 @@ final class LevelSimulation {
             stackIn_17_0 = 0;
           } else {
             if (this.field_n > 10) {
-              stackIn_17_0 = (TextureDrawingPrimitive.a((byte) 29) < 10) ? 1 : 0;
+              stackIn_17_0 = (TextureDrawingPrimitive.getKeyboardIdleTicks((byte) 29) < 10) ? 1 : 0;
             } else {
               stackIn_17_0 = 0;
             }
@@ -907,7 +907,7 @@ final class LevelSimulation {
                   if (var7 != 3) {
                     if (4 == var7) {
                       if (this.field_n > 10 &&
-                        TextureDrawingPrimitive.a((byte) 29) < 10) {
+                        TextureDrawingPrimitive.getKeyboardIdleTicks((byte) 29) < 10) {
                         this.field_e = 7;
                         if (!this.field_C &&
                           param4) {
@@ -934,15 +934,15 @@ final class LevelSimulation {
                   } else {
                     if (!this.field_C &&
                       this.field_n > 10 &&
-                      TextureDrawingPrimitive.a((byte) 29) < 10) {
+                      TextureDrawingPrimitive.getKeyboardIdleTicks((byte) 29) < 10) {
                       if (this.field_w == 0) {
-                        ln.field_d.a(2, false);
+                        LobbyAndRasterUtilities.field_d.a(2, false);
                         lc.field_d = false;
                         an.field_c = true;
                       } else {
                         if (LevelRenderer.field_b) {
                           if (lc.field_b == LevelRenderer.field_n) {
-                            gj.a((byte) 102, false, LevelRenderer.field_n, 15);
+                            MaskBlendTextureFilter.a((byte) 102, false, LevelRenderer.field_n, 15);
                           }
                         } else {
                           if (PacketBuffer.field_q) {
@@ -956,7 +956,7 @@ final class LevelSimulation {
               } else {
                 if (0 == this.field_w) {
                   if (this.field_n > 10 &&
-                    TextureDrawingPrimitive.a((byte) 29) < 10 &&
+                    TextureDrawingPrimitive.getKeyboardIdleTicks((byte) 29) < 10 &&
                     !this.field_f[0].isMovingDownward(-1)) {
                     this.field_e = 7;
                     if (!this.field_C &&
@@ -1119,7 +1119,7 @@ final class LevelSimulation {
                 var10_ref_wo.updateMovementInput((byte) 68, 0);
               } else {
                 var10_ref_wo.updateMovementInput((byte) 86, GuestPlayConfirmationForm.a(var11Lifetime2, (byte) -115));
-                if (he.a((byte) -100, var11Lifetime2)) {
+                if (ProceduralTextureGraph.a((byte) -100, var11Lifetime2)) {
                   var10_ref_wo.tryUseDynamite((byte) -122);
                 }
               }
@@ -2170,7 +2170,7 @@ final class LevelSimulation {
               param1.field_k = param1.field_k - 1;
             }
             var20 = param1.field_k - 240 * var11;
-            if (lf.field_C) {
+            if (HorizontalGradientTextureFilter.field_C) {
               var35 = 1;
               if (var26 != 0) {
                 stackIn_151_0 = (var28 != 0) ? 1 : 0;

@@ -109,7 +109,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         }
     }
 
-    public final ba getValidationStatus(int param0) {
+    public final BirthDateValidationStatus getValidationStatus(int param0) {
         if (this.hasMissingInput(-12211)) {
           return LineTexturePrimitive.field_r;
         }
@@ -122,7 +122,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         return this.evaluateValidationStatus((byte) 76);
     }
 
-    abstract ba evaluateValidationStatus(byte param0);
+    abstract BirthDateValidationStatus evaluateValidationStatus(byte param0);
 
     static {
         field_c = "You are BLUE";

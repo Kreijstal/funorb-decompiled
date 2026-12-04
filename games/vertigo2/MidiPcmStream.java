@@ -462,16 +462,16 @@ final class MidiPcmStream extends PcmStream {
 
     final static String h(int param0) {
         if (!(qc.field_A >= param0)) {
-          return ap.field_g;
+          return CanvasInputAndMusicPatchSupport.field_g;
         }
         if (null != qc.field_B) {
           if (!qc.field_B.ensureIndexLoaded(0)) {
             return eb.field_a;
           }
-          return bq.field_A;
+          return NormalMapTextureFilter.field_A;
         }
         if (!HuffmanCodec.field_b.ensureIndexLoaded(0)) {
-          return ib.field_b;
+          return BitAndTextureDimensions.field_b;
         }
         if (!HuffmanCodec.field_b.tryLoadGroupByName("commonui", 0)) {
           return GameOptionsAndLoadingMessages.field_b + " - " + HuffmanCodec.field_b.getGroupLoadPercentByName("commonui", 0) + "%";
@@ -1200,7 +1200,7 @@ final class MidiPcmStream extends PcmStream {
             var10 = (int)var9.key;
             var13 = (MusicPatch) (this.field_G.findByKey((long)var10, (byte) 64));
             if (var13 == null) {
-              var14 = ap.loadMusicPatch(var10, param3, -125);
+              var14 = CanvasInputAndMusicPatchSupport.loadMusicPatch(var10, param3, -125);
               if (var14 == null) {
                 var6_int = 0;
                 decompiledFrameRemainder0 = false;

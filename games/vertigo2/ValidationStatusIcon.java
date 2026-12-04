@@ -86,11 +86,11 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         try {
           TextureMaterialProperties.field_g = 2;
-          ea.field_b = param1;
+          GameOverlayResources.field_b = param1;
           var5 = (CharSequence) ((Object) param1);
           sm.field_Kb = rc.a(var5, 320);
           ie.field_Nb = param2;
-          nb.h(-14829);
+          CrossPatternTextureFilter.h(-14829);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "lr.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ')');
         }
@@ -111,16 +111,16 @@ final class ValidationStatusIcon extends InteractiveWidget {
         }
         int var5 = this.x + param2 + (this.width >> 1);
         int var6 = this.y + (param3 + (this.height >> 1));
-        ba var8 = this.field_R.getValidationStatus(-23996);
+        BirthDateValidationStatus var8 = this.field_R.getValidationStatus(-23996);
         if (ArchiveNetworkClient.field_n == var8) {
-          var15 = jn.field_b[0];
+          var15 = QuickChatPhraseArchive.field_b[0];
           var9 = var15.field_x << 1;
           var10 = var15.field_B << 1;
           if (UiPanel.field_E == null) {
             UiPanel.field_E = new Sprite(var9, var10);
             TextLineMetrics.bindSpriteAsRasterTarget(UiPanel.field_E, (byte) -94);
             var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_B << 4, -this.field_Q << 10, 4096);
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
             UiPanel.field_E.drawAdditive(var5 - var15.field_x, var6 - var15.field_B, 256);
             return;
           }
@@ -128,7 +128,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             UiPanel.field_E = new Sprite(var9, var10);
             TextLineMetrics.bindSpriteAsRasterTarget(UiPanel.field_E, (byte) -94);
             var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_B << 4, -this.field_Q << 10, 4096);
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
             UiPanel.field_E.drawAdditive(var5 - var15.field_x, var6 - var15.field_B, 256);
             return;
           }
@@ -136,26 +136,26 @@ final class ValidationStatusIcon extends InteractiveWidget {
             UiPanel.field_E = new Sprite(var9, var10);
             TextLineMetrics.bindSpriteAsRasterTarget(UiPanel.field_E, (byte) -94);
             var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_B << 4, -this.field_Q << 10, 4096);
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
             UiPanel.field_E.drawAdditive(var5 - var15.field_x, var6 - var15.field_B, 256);
             return;
           }
           TextLineMetrics.bindSpriteAsRasterTarget(UiPanel.field_E, (byte) -94);
           SoftwareRasterizer.clearRaster();
           var15.drawRotatedAbout(112, 144, var15.field_x << 4, var15.field_B << 4, -this.field_Q << 10, 4096);
-          ln.d(-28558);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
           UiPanel.field_E.drawAdditive(var5 - var15.field_x, var6 - var15.field_B, 256);
           return;
         }
-        if (dj.field_c == var8) {
-          var16 = jn.field_b[0];
+        if (SharedPanelAndClientSettingsResources.field_c == var8) {
+          var16 = QuickChatPhraseArchive.field_b[0];
           var9Lifetime1 = var16.field_x << 1;
           var10Lifetime1 = var16.field_B << 1;
           if (UiPanel.field_E == null) {
             UiPanel.field_E = new Sprite(var9Lifetime1, var10Lifetime1);
             TextLineMetrics.bindSpriteAsRasterTarget(UiPanel.field_E, (byte) -94);
             var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_B << 4, -this.field_Q << 10, 4096);
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
             UiPanel.field_E.drawAdditive(var5 - var16.field_x, var6 - var16.field_B, 256);
             return;
           }
@@ -163,7 +163,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             UiPanel.field_E = new Sprite(var9Lifetime1, var10Lifetime1);
             TextLineMetrics.bindSpriteAsRasterTarget(UiPanel.field_E, (byte) -94);
             var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_B << 4, -this.field_Q << 10, 4096);
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
             UiPanel.field_E.drawAdditive(var5 - var16.field_x, var6 - var16.field_B, 256);
             return;
           }
@@ -171,26 +171,26 @@ final class ValidationStatusIcon extends InteractiveWidget {
             UiPanel.field_E = new Sprite(var9Lifetime1, var10Lifetime1);
             TextLineMetrics.bindSpriteAsRasterTarget(UiPanel.field_E, (byte) -94);
             var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_B << 4, -this.field_Q << 10, 4096);
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
             UiPanel.field_E.drawAdditive(var5 - var16.field_x, var6 - var16.field_B, 256);
             return;
           }
           TextLineMetrics.bindSpriteAsRasterTarget(UiPanel.field_E, (byte) -94);
           SoftwareRasterizer.clearRaster();
           var16.drawRotatedAbout(112, 144, var16.field_x << 4, var16.field_B << 4, -this.field_Q << 10, 4096);
-          ln.d(-28558);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
           UiPanel.field_E.drawAdditive(var5 - var16.field_x, var6 - var16.field_B, 256);
           return;
         }
         if (ir.field_a == var8) {
-          var13 = jn.field_b[2];
+          var13 = QuickChatPhraseArchive.field_b[2];
           var13.drawAdditive(var5 - (var13.field_y >> 1), var6 - (var13.field_t >> 1), 256);
           return;
         }
         if (GuestPlayConfirmationForm.field_G != var8) {
           return;
         }
-        Sprite var12 = jn.field_b[1];
+        Sprite var12 = QuickChatPhraseArchive.field_b[1];
         var12.drawAdditive(var5 - (var12.field_y >> 1), -(var12.field_t >> 1) + var6, 256);
     }
 

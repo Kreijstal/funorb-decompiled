@@ -57,7 +57,7 @@ final class rp implements TextureProvider {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3_ref = decompiledCaughtException;
             }
-            op.a(0, param0);
+            op.updateBrowserNavigationLinks(0, param0);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

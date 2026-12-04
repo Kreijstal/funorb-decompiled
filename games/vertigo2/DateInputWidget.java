@@ -33,7 +33,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
         RuntimeException decompiledCaughtException = null;
         var4 = Vertigo2.field_L ? 1 : 0;
         try {
-          if (!jm.a(param1, param2 ^ -99, param0)) {
+          if (!ColorGradientTextureFilter.a(param1, param2 ^ -99, param0)) {
             return false;
           }
           if (param2 != -99) {
@@ -44,7 +44,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
             if (param1.length() <= var3_int) {
               return true;
             }
-            if (wb.a(param1.charAt(var3_int), (byte) 115)) {
+            if (DiagonalWaveTextureFilter.a(param1.charAt(var3_int), (byte) 115)) {
               var3_int++;
               continue;
             }
@@ -102,7 +102,7 @@ abstract class DateInputWidget extends WidgetContainer implements FieldValidator
         if (param2 != 122) {
           return;
         }
-        ni.field_a = param0;
+        QuickChatAndAccountResources.field_a = param0;
     }
 
     static {

@@ -107,12 +107,12 @@ class UiWidget extends IntrusiveNode {
         return false;
     }
 
-    final static int e(int param0) {
+    final static int getAudioBufferDurationMillis(int param0) {
         if (param0 != 12343) {
           field_x = (PacketBuffer) null;
-          return wp.field_a;
+          return DomainValidationStatus.field_a;
         }
-        return wp.field_a;
+        return DomainValidationStatus.field_a;
     }
 
     final boolean processPointerInput(int param0, boolean param1, byte param2, int param3) {
@@ -135,9 +135,9 @@ class UiWidget extends IntrusiveNode {
           }
           if (param1 ||
             var7 != 0) {
-            if (uo.field_h != 0 &&
+            if (QuickChatCategoryArchive.field_h != 0 &&
               var5 != 0) {
-              this.handleWheel(PacketBuffer.field_n, uo.field_h, param3, param0, gb.field_d, (byte) -122, this);
+              this.handleWheel(PacketBuffer.field_n, QuickChatCategoryArchive.field_h, param3, param0, gb.field_d, (byte) -122, this);
               if (kf.field_c != 0) {
                 if (!this.pointerPressed(ModalDialogHost.field_N, param3, param0, this, kf.field_c, (byte) -125, MultiplayerLobbyState.field_e)) {
                   this.blur((byte) 2);
@@ -162,7 +162,7 @@ class UiWidget extends IntrusiveNode {
                 }
               }
             }
-            if (q.field_v == 0 &&
+            if (QuickChatPhraseDefinition.field_v == 0 &&
               ProxyAuthenticationRequiredException.field_c != 0) {
               this.pointerReleased(this, (byte) 46, param3, param0, PacketBuffer.field_n, gb.field_d);
               var6_ref_qg = ArrayWidgetContainer.field_E;
@@ -175,7 +175,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
         }
-        ProxyAuthenticationRequiredException.field_c = q.field_v;
+        ProxyAuthenticationRequiredException.field_c = QuickChatPhraseDefinition.field_v;
         qc.a(this.getTooltipText(false), 74);
         var6 = 96 % ((4 - param2) / 50);
         return param1;
@@ -481,7 +481,7 @@ class UiWidget extends IntrusiveNode {
         if (param1 == 0) {
           if (null == this.listener) {
             if (param0) {
-              UiWidget.e(-54);
+              UiWidget.getAudioBufferDurationMillis(-54);
               return;
             }
             return;
@@ -491,7 +491,7 @@ class UiWidget extends IntrusiveNode {
         if (!param0) {
           return;
         }
-        UiWidget.e(-54);
+        UiWidget.getAudioBufferDurationMillis(-54);
     }
 
     boolean isFocused(int param0) {
@@ -516,7 +516,7 @@ class UiWidget extends IntrusiveNode {
     public static void b(byte param0) {
         field_x = null;
         if (param0 != -73) {
-          UiWidget.e(106);
+          UiWidget.getAudioBufferDurationMillis(106);
           field_z = null;
           return;
         }
@@ -557,7 +557,7 @@ class UiWidget extends IntrusiveNode {
         return 0;
     }
 
-    final static int a(int param0, s param1, int param2, vi param3) {
+    final static int a(int param0, LeaderboardRequest param1, int param2, CampaignScoreSubmission param3) {
         int stackIn_7_0 = 0;
         int stackIn_10_0 = 0;
         int stackIn_29_0 = 0;

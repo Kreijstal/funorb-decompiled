@@ -57,7 +57,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             stackIn_2_0 = or.field_a;
             return stackIn_2_0;
           }
-          if (ba.field_d != 2) {
+          if (BirthDateValidationStatus.field_d != 2) {
             stackIn_6_0 = ce.field_d;
             return stackIn_6_0;
           }
@@ -70,12 +70,12 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return stackIn_13_0;
           }
           if (LobbyRosterAndAchievementLabels.field_b >= 100 &&
-            0 >= q.field_y) {
-            stackIn_17_0 = wh.field_B;
+            0 >= QuickChatPhraseDefinition.field_y) {
+            stackIn_17_0 = SpriteImageTextureFilter.field_B;
             return stackIn_17_0;
           }
           if (200 <= LobbyRosterAndAchievementLabels.field_b) {
-            stackIn_20_0 = wh.field_B;
+            stackIn_20_0 = SpriteImageTextureFilter.field_B;
             return stackIn_20_0;
           }
           if (UiWidget.b(param2, 101)) {
@@ -134,7 +134,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           if (var2 == null) {
             AccountRegistrationPanel.field_J.addFirst(param1, false);
           } else {
-            jn.a(param1, var2, 18724);
+            QuickChatPhraseArchive.insertNodeBefore(param1, var2, 18724);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -181,7 +181,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         var11 = Vertigo2.field_L ? 1 : 0;
         try {
           TextFieldValidator.field_k = param0.field_E;
-          hm.field_C = param0.field_u;
+          BumpLightingTextureFilter.field_C = param0.field_u;
           or.field_e = param0.field_i;
           pd.field_a = param0.field_D;
           LevelCompletionAndScoreResources.field_e = param0.field_X;
@@ -190,22 +190,22 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           CanvasInputAndViewportState.field_a = param0.field_o;
           MouseInputHandler.field_c = param0.field_A;
           hn.field_s = param9.field_X;
-          vf.field_y = param9.field_i;
+          ArithmeticCombineTextureFilter.field_y = param9.field_i;
           PcmOutputWorker.field_f = param9.field_bb;
           MovingLevelTile.field_z = param9.field_A;
-          ln.field_g = param9.field_D;
+          LobbyAndRasterUtilities.field_g = param9.field_D;
           MusicPatch.field_s = param0.field_a;
           IntrusiveDequeCursor.field_d = param0.field_bb;
-          tf.field_p = param9.field_a;
-          kh.field_c = param0.field_k;
+          ChatPacketAndOverlaySupport.field_p = param9.field_a;
+          LobbyPreviewResources.field_c = param0.field_k;
           vj.field_f = param9.field_u;
           b.field_m = param9.field_o;
-          lf.field_z = param9.field_k;
+          HorizontalGradientTextureFilter.field_z = param9.field_k;
           AccountNameAvailabilityValidator.field_q = param0.field_C;
           GameKeyHandler.field_e = param9.field_E;
           StandardContentDialog.field_jb = param9.field_N;
           DiskArchiveRequest.a(param2.field_w, param2.field_C, param6, param2.field_u, param2.field_N, (byte[]) null, param2.field_A, param2.field_bb, param2.field_D, param2.field_i, param2.field_X, param2.field_L, param2.field_E, param4, param2.field_T, param8, param7, param2.field_k, param2.field_o, -92, (Model) null, param5, param3, param2.field_a);
-          param0.field_u = hm.field_C;
+          param0.field_u = BumpLightingTextureFilter.field_C;
           param0.field_X = LevelCompletionAndScoreResources.field_e;
           param0.field_E = TextFieldValidator.field_k;
           param0.field_L = ValidatedTextField.field_T;
@@ -220,7 +220,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           param0.field_D = pd.field_a;
           param0.field_a = MusicPatch.field_s;
           param0.field_o = CanvasInputAndViewportState.field_a;
-          param0.field_k = kh.field_c;
+          param0.field_k = LobbyPreviewResources.field_c;
           if (param1 >= -19) {
             return;
           }
@@ -230,16 +230,16 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           param9.field_A = MovingLevelTile.field_z;
           param9.field_o = b.field_m;
           param9.field_u = vj.field_f;
-          param9.field_D = ln.field_g;
+          param9.field_D = LobbyAndRasterUtilities.field_g;
           param9.field_N = StandardContentDialog.field_jb;
-          param9.field_k = lf.field_z;
-          param9.field_i = vf.field_y;
+          param9.field_k = HorizontalGradientTextureFilter.field_z;
+          param9.field_i = ArithmeticCombineTextureFilter.field_y;
           param9.field_L = qn.field_u;
           param9.field_T = MultiplayerLobbyState.field_b;
           param9.field_W = vo.field_x;
-          param9.field_w = rm.field_y;
+          param9.field_w = TileTextureFilter.field_y;
           param9.field_E = GameKeyHandler.field_e;
-          param9.field_a = tf.field_p;
+          param9.field_a = ChatPacketAndOverlaySupport.field_p;
           if (param2.field_H != null) {
             if (param0.field_H == null ||
               !(param0.field_H.length >= param0.field_w)) {
@@ -250,7 +250,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               param9.field_H = new byte[param9.field_w + 100];
             }
             for (var10_int = 0; var10_int < param0.field_w; var10_int++) {
-              param0.field_H[var10_int] = param2.field_H[ba.field_e[var10_int]];
+              param0.field_H[var10_int] = param2.field_H[BirthDateValidationStatus.field_e[var10_int]];
             }
             for (var10_intLifetime5 = 0; param9.field_w > var10_intLifetime5; var10_intLifetime5++) {
               param9.field_H[var10_intLifetime5] = param2.field_H[la.field_d[var10_intLifetime5]];
@@ -273,7 +273,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               param9.field_R = new byte[100 + param9.field_w];
             }
             for (var10_intLifetime1 = 0; param0.field_w > var10_intLifetime1; var10_intLifetime1++) {
-              param0.field_R[var10_intLifetime1] = param2.field_R[ba.field_e[var10_intLifetime1]];
+              param0.field_R[var10_intLifetime1] = param2.field_R[BirthDateValidationStatus.field_e[var10_intLifetime1]];
             }
             for (var10_intLifetime1Lifetime1 = 0; var10_intLifetime1Lifetime1 < param9.field_w; var10_intLifetime1Lifetime1++) {
               param9.field_R[var10_intLifetime1Lifetime1] = param2.field_R[la.field_d[var10_intLifetime1Lifetime1]];
@@ -293,7 +293,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               param9.field_eb = new byte[100 + param9.field_w];
             }
             for (var10_intLifetime2 = 0; var10_intLifetime2 < param0.field_w; var10_intLifetime2++) {
-              param0.field_eb[var10_intLifetime2] = param2.field_eb[ba.field_e[var10_intLifetime2]];
+              param0.field_eb[var10_intLifetime2] = param2.field_eb[BirthDateValidationStatus.field_e[var10_intLifetime2]];
             }
             for (var10_intLifetime2Lifetime1 = 0; var10_intLifetime2Lifetime1 < param9.field_w; var10_intLifetime2Lifetime1++) {
               param9.field_eb[var10_intLifetime2Lifetime1] = param2.field_eb[la.field_d[var10_intLifetime2Lifetime1]];
@@ -313,7 +313,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               param9.field_F = new short[param9.field_w + 100];
             }
             for (var10_intLifetime3 = 0; param0.field_w > var10_intLifetime3; var10_intLifetime3++) {
-              param0.field_F[var10_intLifetime3] = param2.field_F[ba.field_e[var10_intLifetime3]];
+              param0.field_F[var10_intLifetime3] = param2.field_F[BirthDateValidationStatus.field_e[var10_intLifetime3]];
             }
             for (var10_intLifetime3Lifetime1 = 0; var10_intLifetime3Lifetime1 < param9.field_w; var10_intLifetime3Lifetime1++) {
               param9.field_F[var10_intLifetime3Lifetime1] = param2.field_F[la.field_d[var10_intLifetime3Lifetime1]];
@@ -333,7 +333,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
               param9.field_d = new short[param9.field_w + 100];
             }
             for (var10_intLifetime4 = 0; var10_intLifetime4 < param0.field_w; var10_intLifetime4++) {
-              param0.field_d[var10_intLifetime4] = param2.field_d[ba.field_e[var10_intLifetime4]];
+              param0.field_d[var10_intLifetime4] = param2.field_d[BirthDateValidationStatus.field_e[var10_intLifetime4]];
             }
             for (var10_intLifetime4Lifetime1 = 0; param9.field_w > var10_intLifetime4Lifetime1; var10_intLifetime4Lifetime1++) {
               param9.field_d[var10_intLifetime4Lifetime1] = param2.field_d[la.field_d[var10_intLifetime4Lifetime1]];

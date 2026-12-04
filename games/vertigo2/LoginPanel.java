@@ -175,7 +175,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
-        ej var9 = null;
+        SavedLoginMethod var9 = null;
         LabeledWidgetContainer var12 = null;
         LabeledWidgetContainer var13 = null;
         try {
@@ -197,13 +197,13 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             this.field_G = new InteractiveWidget(RegistrationAndRespawnUi.field_b, (WidgetEventListener) null);
             this.field_H.field_F = false;
           } else {
-            this.field_J = new InteractiveWidget(wp.field_d, (WidgetEventListener) null);
+            this.field_J = new InteractiveWidget(DomainValidationStatus.field_d, (WidgetEventListener) null);
             stackIn_17_1 = null;
             stackIn_17_2 = null;
             if (!this.field_R) {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
-              stackIn_18_3 = ap.field_f;
+              stackIn_18_3 = CanvasInputAndMusicPatchSupport.field_f;
             } else {
               stackIn_18_1 = null;
               stackIn_18_2 = null;
@@ -221,12 +221,12 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           if (this.field_G != null) {
             this.field_G.listener = (WidgetListener) ((Object) var6);
           }
-          this.field_H.field_q = wh.field_A;
+          this.field_H.field_q = SpriteImageTextureFilter.field_A;
           if (this.field_K != null) {
             this.field_K.listener = (WidgetListener) ((Object) var6);
           }
           if (null != this.field_K) {
-            this.field_K.field_q = ni.field_h;
+            this.field_K.field_q = QuickChatAndAccountResources.field_h;
           }
           if (this.field_N) {
             this.field_G.field_q = fm.field_h;
@@ -234,7 +234,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             if (!this.field_R) {
               this.field_G.listener = (WidgetListener) ((Object) new jc());
             } else {
-              this.field_G.field_q = he.field_z;
+              this.field_G.field_q = ProceduralTextureGraph.field_z;
               this.field_G.listener = (WidgetListener) ((Object) new jc());
             }
           }
@@ -249,7 +249,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
             var8 = la.field_c;
           } else {
             if (var9 == la.field_i) {
-              var8 = w.field_A;
+              var8 = VerticalGradientTextureFilter.field_A;
             }
           }
           dupTemp$0 = new LabeledWidgetContainer(10, this.y, -20 + this.width, 25, this.field_H, false, 80, 3, var7, 16777215, var8);

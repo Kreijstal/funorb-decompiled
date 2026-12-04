@@ -13,15 +13,15 @@ final class wl {
         String var7 = null;
         int var8 = 0;
         try {
-          he.field_u[0] = j.field_r.nextInt();
-          he.field_u[1] = j.field_r.nextInt();
-          he.field_u[2] = (int)(dc.field_F >> 32);
+          ProceduralTextureGraph.field_u[0] = j.field_r.nextInt();
+          ProceduralTextureGraph.field_u[1] = j.field_r.nextInt();
+          ProceduralTextureGraph.field_u[2] = (int)(CellularNoiseTextureFilter.field_F >> 32);
           UiWidget.field_x.position = 0;
-          he.field_u[3] = (int)dc.field_F;
-          UiWidget.field_x.writeInt(he.field_u[0], 0);
-          UiWidget.field_x.writeInt(he.field_u[1], 0);
-          UiWidget.field_x.writeInt(he.field_u[2], 0);
-          UiWidget.field_x.writeInt(he.field_u[3], 0);
+          ProceduralTextureGraph.field_u[3] = (int)CellularNoiseTextureFilter.field_F;
+          UiWidget.field_x.writeInt(ProceduralTextureGraph.field_u[0], 0);
+          UiWidget.field_x.writeInt(ProceduralTextureGraph.field_u[1], 0);
+          UiWidget.field_x.writeInt(ProceduralTextureGraph.field_u[2], 0);
+          UiWidget.field_x.writeInt(ProceduralTextureGraph.field_u[3], 0);
           LevelCamera.writeRandomDatBytes(UiWidget.field_x, 117);
           UiWidget.field_x.writeShort(param3, -1783);
           param4.writeCredentials(UiWidget.field_x, 47);
@@ -41,7 +41,7 @@ final class wl {
           if (EllipseTexturePrimitive.field_i) {
             var6 = var6 | 1;
           }
-          if (lm.field_G) {
+          if (IrregularBrickTextureFilter.field_G) {
             var6 = var6 | 4;
           }
           if (param1) {
@@ -60,9 +60,9 @@ final class wl {
             uh.field_Wb.writeCircumfixedString(684868900, go.field_g);
           }
           var8 = -1 % ((param2 - 22) / 34);
-          mq.a(jm.field_H, uh.field_Wb, lp.field_E, 12, UiWidget.field_x);
+          StatefulWidgetRenderer.a(ColorGradientTextureFilter.field_H, uh.field_Wb, ConstantMonochromeTextureFilter.field_E, 12, UiWidget.field_x);
           uh.field_Wb.patchShortLength((byte) -116, uh.field_Wb.position - var5_int);
-          lf.d(50, -1);
+          HorizontalGradientTextureFilter.d(50, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -124,7 +124,7 @@ final class wl {
           Bzip2State.a(256);
           if (param0.field_G > 0 &&
             null != param0.field_x) {
-            go.b(59);
+            go.clearMeshPriorityBucketCounts(59);
           }
           ja.field_a = 0;
           var8 = 0;

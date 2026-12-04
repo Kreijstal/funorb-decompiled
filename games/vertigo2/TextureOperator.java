@@ -14,20 +14,20 @@ abstract class TextureOperator extends IntrusiveNode {
     TextureOperator[] inputs;
     static String field_w;
 
-    void a(int param0) {
+    void finishTextureConfiguration(int param0) {
         if (param0 >= -98) {
           TextureOperator.clearStaticReferences(false);
         }
     }
 
-    final int[][] c(int param0, int param1, int param2) {
+    final int[][] getInputColorRow(int param0, int param1, int param2) {
         if (param1 != 3) {
           return (int[][]) null;
         }
         if (!this.inputs[param0].field_o) {
-          return this.inputs[param0].b(-3780, param2);
+          return this.inputs[param0].getColorRow(-3780, param2);
         }
-        int[] var6 = this.inputs[param0].c(param2, param1 ^ 110);
+        int[] var6 = this.inputs[param0].getMonochromeRow(param2, param1 ^ 110);
         int[] var4 = var6;
         int[][] var5 = new int[3][];
         var5[1] = var6;
@@ -36,20 +36,20 @@ abstract class TextureOperator extends IntrusiveNode {
         return var5;
     }
 
-    int e(int param0) {
+    int getRequiredTextureId(int param0) {
         if (param0 != 6557) {
-          this.c(-13, -120);
+          this.getMonochromeRow(-13, -120);
           return -1;
         }
         return -1;
     }
 
-    void f(int param0) {
+    void releaseTextureRowCaches(int param0) {
         if (this.field_o) {
           this.field_x.a(false);
           this.field_x = null;
           if (param0 != 2) {
-            this.b(109, -49);
+            this.getColorRow(109, -49);
             return;
           }
           return;
@@ -57,12 +57,12 @@ abstract class TextureOperator extends IntrusiveNode {
         this.field_v.b(32764);
         this.field_v = null;
         if (param0 != 2) {
-          this.b(109, -49);
+          this.getColorRow(109, -49);
           return;
         }
     }
 
-    int[] c(int param0, int param1) {
+    int[] getMonochromeRow(int param0, int param1) {
         if (param1 <= 91) {
           return (int[]) null;
         }
@@ -80,36 +80,36 @@ abstract class TextureOperator extends IntrusiveNode {
         field_q = null;
     }
 
-    final int[] a(int param0, int param1, int param2) {
+    final int[] getInputMonochromeRow(int param0, int param1, int param2) {
         if (param1 != -1) {
           this.field_o = false;
           if (!this.inputs[param0].field_o) {
-            return this.inputs[param0].b(param1 - 3779, param2)[0];
+            return this.inputs[param0].getColorRow(param1 - 3779, param2)[0];
           }
-          return this.inputs[param0].c(param2, 102);
+          return this.inputs[param0].getMonochromeRow(param2, 102);
         }
         if (!this.inputs[param0].field_o) {
-          return this.inputs[param0].b(param1 - 3779, param2)[0];
+          return this.inputs[param0].getColorRow(param1 - 3779, param2)[0];
         }
-        return this.inputs[param0].c(param2, 102);
+        return this.inputs[param0].getMonochromeRow(param2, 102);
     }
 
-    int[][] b(int param0, int param1) {
+    int[][] getColorRow(int param0, int param1) {
         if (param0 != -3780) {
           return (int[][]) null;
         }
         throw new IllegalStateException("This operation does not have a colour output");
     }
 
-    int a(byte param0) {
+    int getRequiredSpriteGroupId(byte param0) {
         if (param0 != -117) {
-          this.a(-71);
+          this.finishTextureConfiguration(-71);
           return -1;
         }
         return -1;
     }
 
-    void b(int param0, int param1, int param2) {
+    void initializeTextureRowCaches(int param0, int param1, int param2) {
         int var4 = param2 != this.field_t ? this.field_t : param0;
         if (!this.field_o) {
           this.field_v = new kk(var4, param0, param1);
@@ -123,7 +123,7 @@ abstract class TextureOperator extends IntrusiveNode {
         this.field_o = param1 ? true : false;
     }
 
-    void a(byte param0, int param1, PacketBuffer param2) {
+    void decodeTextureParameter(byte param0, int param1, PacketBuffer param2) {
         try {
           if (param0 != 110) {
             this.field_t = 59;

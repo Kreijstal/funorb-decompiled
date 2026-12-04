@@ -24,7 +24,7 @@ final class DraggableWidgetContainer extends WidgetWrapper {
     }
 
     final static void playIndexedGameSample(int param0, int param1, int param2, int param3) {
-        pf.a((byte) -88, on.field_b[param2][param3], param1);
+        pf.playSoundEffectAtRate((byte) -88, on.field_b[param2][param3], param1);
         if (param0 != 1) {
           DraggableWidgetContainer.a(105, 55, -99, true, (String) null, 34L);
         }

@@ -29,7 +29,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         Sprite var6 = new Sprite(this.field_C.width, this.field_C.height);
         TextLineMetrics.bindSpriteAsRasterTarget(var6, (byte) -94);
         this.field_C.drawWidget(param0, param1, 0, 0);
-        ln.d(-28558);
+        LobbyAndRasterUtilities.restoreRasterState(-28558);
         var6.drawWithOpacity(this.x + param2, param3 + this.y, this.field_J);
     }
 

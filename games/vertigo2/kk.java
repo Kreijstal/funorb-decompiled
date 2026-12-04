@@ -61,7 +61,7 @@ final class kk {
     }
 
     final static byte[] a(int param0, byte param1) {
-        km var2;
+        CachedNoisePermutation var2;
         byte[] var3;
         Random var4;
         int var5;
@@ -73,7 +73,7 @@ final class kk {
         byte[] var11;
         int var5Lifetime1;
         var9 = Vertigo2.field_L ? 1 : 0;
-        var2 = (km) (RandomAccessCacheFile.field_c.a((long)param0, false));
+        var2 = (CachedNoisePermutation) (RandomAccessCacheFile.field_c.a((long)param0, false));
         if (var2 == null) {
           var11 = new byte[512];
           var10 = var11;
@@ -90,7 +90,7 @@ final class kk {
             var3[511 - var5Lifetime1] = (byte) var8;
             var3[var6] = (byte) var8;
           }
-          var2 = new km(var11);
+          var2 = new CachedNoisePermutation(var11);
           RandomAccessCacheFile.field_c.a(-1, var2, (long)param0);
         }
         if (param1 != 38) {
@@ -169,14 +169,14 @@ final class kk {
         field_a = null;
         gk.field_c = null;
         if (null != ha.field_a) {
-          dj.field_d = ha.field_a;
-          TextureMaterialProperties.field_b = gj.field_z;
-          dj.field_d.field_B = -1;
-          dj.field_d.field_H = -1;
-          gj.field_z = null;
+          SharedPanelAndClientSettingsResources.field_d = ha.field_a;
+          TextureMaterialProperties.field_b = MaskBlendTextureFilter.field_z;
+          SharedPanelAndClientSettingsResources.field_d.field_B = -1;
+          SharedPanelAndClientSettingsResources.field_d.field_H = -1;
+          MaskBlendTextureFilter.field_z = null;
           ha.field_a = null;
         }
-        gg.field_o = null;
+        SamplePlaybackEntry.field_o = null;
         PlayerAvatarRenderer.field_j = null;
         ConfirmedEmailAvailabilityValidator.field_s = null;
     }

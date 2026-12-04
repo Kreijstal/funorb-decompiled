@@ -29,7 +29,7 @@ final class PcmStreamMixer extends PcmStream {
     private final void insertListenerByDeadline(IntrusiveNode param0, PcmMixerListener param1) {
         while (true) {
           if (param0 == this.field_r.sentinel) {
-            jn.a(param1, param0, 18724);
+            QuickChatPhraseArchive.insertNodeBefore(param1, param0, 18724);
             this.field_u = ((PcmMixerListener) (this.field_r.sentinel.previous)).field_n;
             return;
           }
@@ -39,7 +39,7 @@ final class PcmStreamMixer extends PcmStream {
           }
           break;
         }
-        jn.a(param1, param0, 18724);
+        QuickChatPhraseArchive.insertNodeBefore(param1, param0, 18724);
         this.field_u = ((PcmMixerListener) (this.field_r.sentinel.previous)).field_n;
         return;
     }

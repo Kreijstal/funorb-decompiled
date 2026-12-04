@@ -30,14 +30,14 @@ final class qn extends IntrusiveNode {
         }
     }
 
-    final static wp a(String param0, int param1) {
-        wp stackIn_4_0 = null;
-        wp stackIn_8_0 = null;
-        wp stackIn_13_0 = null;
+    final static DomainValidationStatus validateEmailLocalPart(String param0, int param1) {
+        DomainValidationStatus stackIn_4_0 = null;
+        DomainValidationStatus stackIn_8_0 = null;
+        DomainValidationStatus stackIn_13_0 = null;
         int stackIn_22_0 = 0;
-        wp stackIn_26_0 = null;
-        wp stackIn_40_0 = null;
-        wp stackIn_45_0 = null;
+        DomainValidationStatus stackIn_26_0 = null;
+        DomainValidationStatus stackIn_40_0 = null;
+        DomainValidationStatus stackIn_45_0 = null;
         RuntimeException stackIn_52_0 = null;
         StringBuilder stackIn_52_1 = null;
         String stackIn_53_2 = null;
@@ -64,7 +64,7 @@ final class qn extends IntrusiveNode {
           }
           if (param0.charAt(param1) == 34) {
             if (34 != param0.charAt(var2_int - 1)) {
-              stackIn_13_0 = bp.field_A;
+              stackIn_13_0 = DisplacementTextureFilter.field_A;
               return stackIn_13_0;
             }
             var3 = 0;
@@ -76,7 +76,7 @@ final class qn extends IntrusiveNode {
               } else {
                 if (var5 == 34 &&
                   var3 == 0) {
-                  stackIn_26_0 = bp.field_A;
+                  stackIn_26_0 = DisplacementTextureFilter.field_A;
                   return stackIn_26_0;
                 }
                 var3 = 0;
@@ -96,13 +96,13 @@ final class qn extends IntrusiveNode {
                 decompiledFrameRemainder0 = false;
               }
               else {
-                stackIn_40_0 = bp.field_A;
+                stackIn_40_0 = DisplacementTextureFilter.field_A;
                 return stackIn_40_0;
               }
             }
             if (decompiledFrameRemainder0) {
               if (gi.field_q.indexOf(var5Lifetime1) == -1) {
-                stackIn_45_0 = bp.field_A;
+                stackIn_45_0 = DisplacementTextureFilter.field_A;
                 return stackIn_45_0;
               }
               var3Lifetime1 = 0;

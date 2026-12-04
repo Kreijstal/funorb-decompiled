@@ -6,7 +6,7 @@ class IntrusiveNode {
     IntrusiveNode next;
     static int[] field_g;
     IntrusiveNode previous;
-    static ej field_j;
+    static SavedLoginMethod field_j;
     static int field_f;
     static BinaryBitmapFont field_e;
     static String field_h;
@@ -156,16 +156,16 @@ class IntrusiveNode {
     }
 
     final static void a(boolean param0, int param1) {
-        ap.field_g = RichTextWidget.field_Q[param1];
-        eb.field_a = f.field_I[param1];
-        bq.field_A = Vertigo2.field_H[param1];
+        CanvasInputAndMusicPatchSupport.field_g = RichTextWidget.field_Q[param1];
+        eb.field_a = RangeMaskTextureFilter.field_I[param1];
+        NormalMapTextureFilter.field_A = Vertigo2.field_H[param1];
         if (!param0) {
           field_d = 61;
         }
     }
 
     static {
-        field_j = new ej("email");
+        field_j = new SavedLoginMethod("email");
         field_b = "Your rating is <%0>";
         field_d = 0;
         field_f = 12;

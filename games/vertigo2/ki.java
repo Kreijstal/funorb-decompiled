@@ -10,15 +10,15 @@ final class ki {
         if (param0 < -36) {
           BirthDateChatEnableForm.i(34);
           MusicPatch.a((byte) -41);
-          up.field_z = null;
-          bm.g(0);
+          WeaveTextureFilter.field_z = null;
+          LinearRemapTextureFilter.g(0);
           return;
         }
         field_b = (Sprite[]) null;
         BirthDateChatEnableForm.i(34);
         MusicPatch.a((byte) -41);
-        up.field_z = null;
-        bm.g(0);
+        WeaveTextureFilter.field_z = null;
+        LinearRemapTextureFilter.g(0);
     }
 
     public static void clearStaticReferences(int param0) {

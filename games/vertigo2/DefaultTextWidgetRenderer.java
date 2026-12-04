@@ -410,7 +410,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
         var13 = Vertigo2.field_L ? 1 : 0;
         try {
           boolean decompiledFrameRemainder0 = true;
-          jb.a(param0 + param5.y, param5.width + (param5.x + param3), param5.x + param3, -30486, param5.height + param5.y + param0);
+          HslAdjustmentTextureFilter.a(param0 + param5.y, param5.width + (param5.x + param3), param5.x + param3, -30486, param5.height + param5.y + param0);
           var9_int = this.getTextAreaWidth(-1, param5);
           var10 = this.getTextAreaHeight(param5, 0);
           if (!this.field_q) {
@@ -445,7 +445,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
           } else {
             this.field_l.drawParagraph(this.resolveDisplayText((byte) -90, param5), this.getUnalignedTextOriginX(param3, (byte) -94, param5, param7), this.getUnalignedTextOriginY(param0, (byte) 110, param2, param5), var9_int, var10, param6, param1, this.field_m, this.field_d, this.field_n);
           }
-          ln.d(-28558);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
           if (param4 > 64) {
             return;
           }
@@ -487,9 +487,9 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
             var10 = this.getUnalignedTextOriginX(param2, (byte) -94, param3, var9);
             var11 = this.getTextOriginY(param3, 1, param4) + Math.max(0, var8.field_f);
             var12 = this.getTextOriginY(param3, 1, param4) + Math.min(this.getTextAreaHeight(param3, 0), Math.min(var8.field_d, var14.field_c.length > 1 + var7 ? var13.field_c[1 + var7].field_f : var8.field_d));
-            jb.a(param3.y + param4, param3.x + param2 + param3.width, param2 + param3.x, -30486, param4 + (param3.y + param3.height));
+            HslAdjustmentTextureFilter.a(param3.y + param4, param3.x + param2 + param3.width, param2 + param3.x, -30486, param4 + (param3.y + param3.height));
             eb.field_c.a(var10, var12, this.field_p, var10, var11, 105);
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
           }
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "va.J(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
@@ -704,7 +704,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
             }
             var10 = var18.getLineIndexForTextOffset(var8, 22413);
             var11 = var18.getLineIndexForTextOffset(var9, 22413);
-            jb.a(param0.y + param4, param0.width + param0.x + param5, param0.x + param5, -30486, param0.height + (param4 + param0.y));
+            HslAdjustmentTextureFilter.a(param0.y + param4, param0.width + param0.x + param5, param0.x + param5, -30486, param0.height + (param4 + param0.y));
             for (var12 = var10; var11 >= var12; var12++) {
               var13 = var17.field_c[var12];
               if (var12 != var10) {
@@ -725,7 +725,7 @@ class DefaultTextWidgetRenderer implements WidgetListener, TextWidgetRenderer {
               var15 = stackIn_19_0;
               eb.field_c.a(var13.field_d, (byte) -101, param4 + param0.y + (this.field_k + param0.field_y) + var13.field_f, this.field_a, this.field_a >>> 24, this.getUnalignedTextOriginX(param5, (byte) -94, param0, var14), var15 - var14);
             }
-            ln.d(-28558);
+            LobbyAndRasterUtilities.restoreRasterState(-28558);
           }
           if (!param2) {
             return;

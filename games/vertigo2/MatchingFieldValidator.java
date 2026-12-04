@@ -69,12 +69,12 @@ final class MatchingFieldValidator extends TextFieldValidator {
         }
     }
 
-    final ba getValidationStatus(int param0, String param1) {
+    final BirthDateValidationStatus getValidationStatus(int param0, String param1) {
         FieldValidator var3 = null;
         RuntimeException var3_ref = null;
-        ba stackIn_6_0 = null;
-        ba stackIn_9_0 = null;
-        ba stackIn_13_0 = null;
+        BirthDateValidationStatus stackIn_6_0 = null;
+        BirthDateValidationStatus stackIn_9_0 = null;
+        BirthDateValidationStatus stackIn_13_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -89,7 +89,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             }
           }
           if (param0 != -1) {
-            stackIn_9_0 = (ba) null;
+            stackIn_9_0 = (BirthDateValidationStatus) null;
             return stackIn_9_0;
           }
           if (param1.equals(this.field_r.text)) {

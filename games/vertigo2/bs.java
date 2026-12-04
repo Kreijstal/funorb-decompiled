@@ -65,8 +65,8 @@ final class bs extends UiPanel {
         try {
           var11 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param5, ua.field_e);
           var12 = TextHotspotBounds.a((byte) -14, WidgetContainer.field_D, param3, ua.field_e);
-          var13 = TextHotspotBounds.a((byte) -14, ib.field_a, param4, ap.field_e);
-          var14 = TextHotspotBounds.a((byte) -14, ib.field_a, param1, ap.field_e);
+          var13 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4, CanvasInputAndMusicPatchSupport.field_e);
+          var14 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param1, CanvasInputAndMusicPatchSupport.field_e);
           if (param6 != 0) {
             return;
           }
@@ -78,8 +78,8 @@ final class bs extends UiPanel {
           for (var15Lifetime1 = var12; var8 < var15Lifetime1; var15Lifetime1--) {
             ki.a(param6 - 126, var13, vl.field_e[var15Lifetime1], var14, param2);
           }
-          var9 = TextHotspotBounds.a((byte) -14, ib.field_a, param4 + param0, ap.field_e);
-          var10 = TextHotspotBounds.a((byte) -14, ib.field_a, -param0 + param1, ap.field_e);
+          var9 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, param4 + param0, CanvasInputAndMusicPatchSupport.field_e);
+          var10 = TextHotspotBounds.a((byte) -14, BitAndTextureDimensions.field_a, -param0 + param1, CanvasInputAndMusicPatchSupport.field_e);
           for (var15Lifetime2 = var7_int; var15Lifetime2 <= var8; var15Lifetime2++) {
             var21 = vl.field_e[var15Lifetime2];
             ki.a(param6 - 105, var13, var21, var9, param2);
@@ -168,8 +168,8 @@ final class bs extends UiPanel {
           TextLineMetrics.bindSpriteAsRasterTarget(var1, (byte) -94);
           TriangleRasterizer.useRasterClip();
           SoftwareRasterizer.clearRaster();
-          hm.field_F = 0;
-          bq.h(-105);
+          BumpLightingTextureFilter.field_F = 0;
+          NormalMapTextureFilter.h(-105);
           var2 = var1.copy();
           for (var3 = 0; var3 < 15; var3++) {
             var2.drawSilhouette(-2, -2, 16777215);
@@ -177,7 +177,7 @@ final class bs extends UiPanel {
           }
           EllipseTexturePrimitive.field_h.bindAsRenderTarget();
           var1.drawHalfSize(0, 0);
-          ln.d(-28558);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "bs.D(" + param0 + ')');
         }
@@ -188,8 +188,8 @@ final class bs extends UiPanel {
         UiPanel var4 = null;
         try {
           RectangleTexturePrimitive.field_q = tn.a("display_name_changed", param0, -99, "basic");
-          h.field_D = new dm(0L, pb.field_b, StripedProgressWidget.field_J, nf.field_o);
-          RadialSelectorWidget.field_O = new dm(0L, pb.field_b, RichTextLayout.field_s, eq.field_B);
+          ExternalTextureFilter.field_D = new dm(0L, pb.field_b, StripedProgressWidget.field_J, nf.field_o);
+          RadialSelectorWidget.field_O = new dm(0L, pb.field_b, RichTextLayout.field_s, ClampTextureFilter.field_B);
           EmailAndPasswordLoginRequest.field_g = new UiPanel(0L, (UiPanel) null);
           IterableNodeHashTable.field_a = new UiPanel(0L, AccountRequestState.field_b);
           IterableNodeHashTable.field_a.field_O = 1;
@@ -200,13 +200,13 @@ final class bs extends UiPanel {
           EmailAndPasswordLoginRequest.field_g.b(IterableNodeHashTable.field_a, 118);
           EmailAndPasswordLoginRequest.field_g.b(LevelTile.field_q, 127);
           EmailAndPasswordLoginRequest.field_g.b(DefaultTextWidgetRenderer.field_f, 127);
-          EmailAndPasswordLoginRequest.field_g.b(h.field_D, 118);
+          EmailAndPasswordLoginRequest.field_g.b(ExternalTextureFilter.field_D, 118);
           EmailAndPasswordLoginRequest.field_g.b(PlayerAvatarRenderer.field_k, 118);
-          h.field_D.field_Lb.field_Lb.a(AccountRequestState.field_b, -34);
-          h.field_D.field_Lb.field_Lb.field_ab = 1;
-          var3 = h.field_D.field_Lb.field_Lb;
+          ExternalTextureFilter.field_D.field_Lb.field_Lb.inheritDefinedStyleProperties(AccountRequestState.field_b, -34);
+          ExternalTextureFilter.field_D.field_Lb.field_Lb.field_ab = 1;
+          var3 = ExternalTextureFilter.field_D.field_Lb.field_Lb;
           var3.field_O = 1;
-          RadialSelectorWidget.field_O.field_Lb.field_Lb.a(AccountRequestState.field_b, -114);
+          RadialSelectorWidget.field_O.field_Lb.field_Lb.inheritDefinedStyleProperties(AccountRequestState.field_b, -114);
           var4 = RadialSelectorWidget.field_O.field_Lb.field_Lb;
           RadialSelectorWidget.field_O.field_Lb.field_Lb.field_ab = 1;
           var4.field_O = 1;

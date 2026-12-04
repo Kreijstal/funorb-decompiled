@@ -392,7 +392,7 @@ final class PlatformTaskDispatcher implements Runnable {
                     }
                     try {
                       if (false) throw (ProxyAuthenticationRequiredException) null;
-                      var8.result = wp.a((String) (var8.objectArgument), (byte) -109, var8.intArgument).openSocket(640);
+                      var8.result = DomainValidationStatus.createProxySocketConnector((String) (var8.objectArgument), (byte) -109, var8.intArgument).openSocket(640);
                     } catch (ProxyAuthenticationRequiredException decompiledCaughtParameter2) {
                       decompiledCaughtException = decompiledCaughtParameter2;
                       var3_ref3 = (ProxyAuthenticationRequiredException) (Object) decompiledCaughtException;

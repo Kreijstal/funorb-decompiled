@@ -547,13 +547,13 @@ class PacketBuffer extends IntrusiveNode {
     }
 
     final static void buildLobbyPanels(boolean param0, boolean param1) {
-        IterableNodeHashTable.field_e = !param0 ? new lb(or.field_k, DebouncedFieldValidator.field_g) : new lb(GameKeyHandler.field_c, oi.field_a);
+        IterableNodeHashTable.field_e = !param0 ? new lb(or.field_k, DebouncedFieldValidator.field_g) : new lb(GameKeyHandler.field_c, ViewportAndTextDrawing.field_a);
         AccountNameAvailabilityValidator.field_o = new UiPanel(0L, (UiPanel) null);
         AccountNameAvailabilityValidator.field_o.b(IterableNodeHashTable.field_e.field_b, 118);
         AccountNameAvailabilityValidator.field_o.b(DisplayNameSelectionPanel.field_G, 118);
         PasswordValidator.field_m = new UiPanel(0L, PlayerAvatarRenderer.field_D);
         ValidationStatusIcon.field_P = new UiPanel(0L, (UiPanel) null);
-        PasswordValidator.field_m.b(he.field_x, 118);
+        PasswordValidator.field_m.b(ProceduralTextureGraph.field_x, 118);
         PasswordValidator.field_m.b(ValidationStatusIcon.field_P, 126);
         if (param1) {
           PacketBuffer.clearStaticReferences(-28);

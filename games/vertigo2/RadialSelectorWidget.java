@@ -64,7 +64,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
           ValidationStatusIcon.field_O.bindAsRenderTarget();
           var2.drawOpaque(0, -qn.field_r.field_t);
           ValidationStatusIcon.field_O.field_z = qn.field_r.field_t;
-          ln.d(-28558);
+          LobbyAndRasterUtilities.restoreRasterState(-28558);
         } catch (RuntimeException runtimeException) {
           throw wn.wrapClientException((Throwable) ((Object) runtimeException), "ao.B(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

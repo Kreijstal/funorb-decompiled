@@ -10,7 +10,7 @@ final class lb {
     static double field_g;
     static LevelSimulation field_d;
 
-    final static LineTexturePrimitive a(PacketBuffer param0, byte param1) {
+    final static LineTexturePrimitive decodeLinePrimitive(PacketBuffer param0, byte param1) {
         RuntimeException var2 = null;
         LineTexturePrimitive stackIn_2_0 = null;
         LineTexturePrimitive stackIn_4_0 = null;
@@ -40,7 +40,7 @@ final class lb {
     }
 
     final static void a(int param0) {
-        ii.field_z = false;
+        MandelbrotTextureFilter.field_z = false;
         if (param0 != 11141) {
           field_g = -0.2747850976542781;
         }
@@ -69,7 +69,7 @@ final class lb {
           IterableNodeHashTable.field_a.a(94, EmailAndPasswordLoginRequest.field_g.field_Fb, Archive.field_f, 0, 0);
           LevelTile.field_q.a(114, -4 + (-GrowableIntArray.field_k + EmailAndPasswordLoginRequest.field_g.field_Fb - 80), 18, Archive.field_f + 2, 0);
           DefaultTextWidgetRenderer.field_f.a(param1 ^ 14013, 82 + GrowableIntArray.field_k, 18, 2 + Archive.field_f, -82 + (EmailAndPasswordLoginRequest.field_g.field_Fb - GrowableIntArray.field_k));
-          h.field_D.a(-Archive.field_f + (EmailAndPasswordLoginRequest.field_g.field_db - 2 - 20), 20, EmailAndPasswordLoginRequest.field_g.field_Fb, 2, 1, 0, GrowableIntArray.field_k, 2 + Archive.field_f + 20);
+          ExternalTextureFilter.field_D.a(-Archive.field_f + (EmailAndPasswordLoginRequest.field_g.field_db - 2 - 20), 20, EmailAndPasswordLoginRequest.field_g.field_Fb, 2, 1, 0, GrowableIntArray.field_k, 2 + Archive.field_f + 20);
           RadialSelectorWidget.field_O.a(GrowableIntArray.field_k, true, 2, 20);
           return;
         }
@@ -91,7 +91,7 @@ final class lb {
         String[] var3 = null;
         UiPanel[] var4 = null;
         try {
-          var3 = new String[]{param0, uo.field_j, dm.field_Ib};
+          var3 = new String[]{param0, QuickChatCategoryArchive.field_j, dm.field_Ib};
           var4 = new UiPanel[]{param1, EmailAndPasswordLoginRequest.field_g, (UiPanel) ((Object) RadialSelectorWidget.field_O)};
           this.field_b = new kl(0L, RectangleTexturePrimitive.field_m, var3, ArchiveProvider.field_d, var4, 0);
         } catch (RuntimeException runtimeException) {

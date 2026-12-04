@@ -23,7 +23,7 @@ final class oq extends qc {
         DialogMessagePane.b(-14, 4);
         if (!param0) {
           CharSequence[] var2 = (CharSequence[]) null;
-          oq.a((CharSequence[]) null, 95);
+          oq.concatenateTextSegments((CharSequence[]) null, 95);
         }
     }
 
@@ -85,7 +85,7 @@ final class oq extends qc {
         }
     }
 
-    final static String a(CharSequence[] param0, int param1) {
+    final static String concatenateTextSegments(CharSequence[] param0, int param1) {
         RuntimeException var2 = null;
         String stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -136,7 +136,7 @@ final class oq extends qc {
             } else {
               param2 = 2;
               if (!ArchiveNetworkClient.field_e) {
-                param1 = rr.field_y;
+                param1 = KaleidoscopeTextureFilter.field_y;
               } else {
                 param1 = ValidationStatusIcon.field_M;
               }
@@ -151,7 +151,7 @@ final class oq extends qc {
               if (un.field_Ib) {
                 param1 = Vertigo2.substituteIndexedPlaceholders(new String[]{param1}, MatchResultsRequest.field_o, -128);
               }
-              if (bf.field_a) {
+              if (LoginFlowResources.field_a) {
                 param1 = LevelRenderer.field_m;
               }
               BirthDateValidator.field_l.showResult(param2, true, param1);

@@ -19,8 +19,8 @@ final class p {
         nf var11 = null;
         BitPacketBuffer var12 = null;
         int[] var13 = null;
-        hq var14 = null;
-        hq var15 = null;
+        SpriteSheetLoader var14 = null;
+        SpriteSheetLoader var15 = null;
         int[] var16 = null;
         var8 = Vertigo2.field_L ? 1 : 0;
         try {
@@ -41,9 +41,9 @@ final class p {
             for (var7 = 0; var6 > var7; var7++) {
               var9[var7] = ((PacketBuffer) ((Object) var5)).readInt(true);
             }
-            var14 = (hq) (LobbyAndChatMessages.field_h.beginBackward((byte) 100));
+            var14 = (SpriteSheetLoader) (LobbyAndChatMessages.field_h.beginBackward((byte) 100));
             if (var14 == null) {
-              rm.b((byte) 88);
+              TileTextureFilter.b((byte) 88);
               return;
             }
             var14.field_o = true;
@@ -55,7 +55,7 @@ final class p {
           if (1 == var2) {
             var11 = (nf) (ki.field_a.beginBackward((byte) 100));
             if (var11 == null) {
-              rm.b((byte) 11);
+              TileTextureFilter.b((byte) 11);
               return;
             }
             var11.unlink(2);
@@ -63,12 +63,12 @@ final class p {
           }
           if (var2 != 2) {
             HuffmanCodec.reportClientError((Throwable) null, "A1: " + or.a(117), 0);
-            rm.b((byte) 89);
+            TileTextureFilter.b((byte) 89);
             return;
           }
-          var15 = (hq) (LobbyAndChatMessages.field_h.beginBackward((byte) 100));
+          var15 = (SpriteSheetLoader) (LobbyAndChatMessages.field_h.beginBackward((byte) 100));
           if (var15 == null) {
-            rm.b((byte) 100);
+            TileTextureFilter.b((byte) 100);
             return;
           }
           var15.field_n = mm.a(8);
@@ -153,10 +153,10 @@ final class p {
 
     final static void a(int param0) {
         AccountServiceResult.field_e.closeAllDialogs(param0 ^ param0);
-        if (null == bb.field_F) {
-          bb.field_F = new ProgressDialog(AccountServiceResult.field_e, SocketArchiveNetworkClient.field_t);
+        if (null == SelectiveColorScaleTextureFilter.field_F) {
+          SelectiveColorScaleTextureFilter.field_F = new ProgressDialog(AccountServiceResult.field_e, SocketArchiveNetworkClient.field_t);
         }
-        AccountServiceResult.field_e.showDialog(bb.field_F, 0);
+        AccountServiceResult.field_e.showDialog(SelectiveColorScaleTextureFilter.field_F, 0);
     }
 
     public static void clearStaticReferences(int param0) {

@@ -12,26 +12,26 @@ final class jc implements WidgetListener {
         int var2 = Vertigo2.field_L ? 1 : 0;
         if (param0 != 10) {
           field_c = (String) null;
-          if ((1 << ln.field_d.field_B & ln.field_d.field_D.field_d) != 0) {
+          if ((1 << LobbyAndRasterUtilities.field_d.field_B & LobbyAndRasterUtilities.field_d.field_D.field_d) != 0) {
             RichTextLayout.field_q[10] = LabeledWidgetContainer.field_T;
             return;
           }
-          if (0 == ln.field_d.field_D.field_d) {
+          if (0 == LobbyAndRasterUtilities.field_d.field_D.field_d) {
             RichTextLayout.field_q[10] = dm.field_Jb;
             return;
           }
-          RichTextLayout.field_q[10] = te.field_I;
+          RichTextLayout.field_q[10] = ConstantColorTextureFilter.field_I;
           return;
         }
-        if ((1 << ln.field_d.field_B & ln.field_d.field_D.field_d) != 0) {
+        if ((1 << LobbyAndRasterUtilities.field_d.field_B & LobbyAndRasterUtilities.field_d.field_D.field_d) != 0) {
           RichTextLayout.field_q[10] = LabeledWidgetContainer.field_T;
           return;
         }
-        if (0 == ln.field_d.field_D.field_d) {
+        if (0 == LobbyAndRasterUtilities.field_d.field_D.field_d) {
           RichTextLayout.field_q[10] = dm.field_Jb;
           return;
         }
-        RichTextLayout.field_q[10] = te.field_I;
+        RichTextLayout.field_q[10] = ConstantColorTextureFilter.field_I;
     }
 
     public final void paintWidget(boolean param0, int param1, boolean param2, UiWidget param3, int param4) {
@@ -97,7 +97,7 @@ final class jc implements WidgetListener {
         }
     }
 
-    final static boolean a(byte param0, CharSequence param1) {
+    final static boolean isValidAccountName(byte param0, CharSequence param1) {
         RuntimeException var2 = null;
         boolean stackIn_4_0 = false;
         RuntimeException stackIn_7_0 = null;
