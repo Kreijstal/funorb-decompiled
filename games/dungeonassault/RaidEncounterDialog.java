@@ -85,7 +85,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
                 this.field_n.field_n.field_v.a((byte) -19);
               }
               System.gc();
-              this.field_w.a(this.field_B, this.field_q, this.field_t, -1);
+              this.field_w.applyRoomEncounterOutcome(this.field_B, this.field_q, this.field_t, -1);
             }
           }
         }

@@ -152,7 +152,7 @@ final class RaiderDefinition {
         try {
           im.field_b = oh.a("", -8);
           im.field_b.a(false, false);
-          DungeonBuilderScreen.a(param2, 37, param4, param1);
+          DungeonBuilderScreen.loadCommonUiSprites(param2, 37, param4, param1);
           if (param0 != 8171) {
             RaiderDefinition.clearRaiderDefinitionGlobals((byte) 32);
           }

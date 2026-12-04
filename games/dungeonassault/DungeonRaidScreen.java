@@ -39,7 +39,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
     PcmSampleStream field_L;
     private pp field_K;
 
-    final void b(int param0, int param1) {
+    final void requestHoardTreasureTheft(int param0, int param1) {
         if (this.field_w) {
           if (!this.tryStartRaidActionCooldown(26)) {
             return;
@@ -53,10 +53,10 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         if (param1 != 69) {
           this.field_E = (String) null;
         }
-        this.a(true, var3.field_c, param1 + 53);
+        this.applyHoardRaidResponse(true, var3.field_c, param1 + 53);
     }
 
-    private final void a(byte param0, Raider param1) {
+    private final void beginRaiderAbility(byte param0, Raider param1) {
         RuntimeException stackIn_32_0 = null;
         StringBuilder stackIn_32_1 = null;
         String stackIn_33_2 = null;
@@ -126,7 +126,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             return;
           }
           this.playRaiderActionSound(param1, true);
-          this.a(var4, 114);
+          this.submitRaiderAbility(var4, 114);
           this.field_y = null;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -181,7 +181,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void a(byte param0, DungeonTileState param1) {
+    private final void playRoomActivation(byte param0, DungeonTileState param1) {
         RuntimeException stackIn_10_0 = null;
         StringBuilder stackIn_10_1 = null;
         String stackIn_11_2 = null;
@@ -277,7 +277,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
         var5 = stackIn_31_0;
         var5.field_c.position = 0;
-        this.a(true, var5.field_c, var3, 4743);
+        this.showRoomEncounterResult(true, var5.field_c, var3, 4743);
         return;
     }
 
@@ -396,7 +396,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void e(byte param0) {
+    private final void updateRaidEndState(byte param0) {
         RaidSetupAndResultsDialog var3 = null;
         ib.c(-107);
         int var2 = -56 % ((-42 - param0) / 52);
@@ -407,14 +407,14 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             this.field_Y.field_g == 3) {
             DungeonImageButton.playDungeonSoundEffect(64, ef.field_d);
             var3 = new RaidSetupAndResultsDialog(this);
-            var3.d(2);
+            var3.showRaidDefeat(2);
             this.field_b = (DungeonModalDialog) ((Object) var3);
           }
           t.a(1048576, ArchiveIndex.field_b, false, true);
         }
     }
 
-    private final void m(int param0) {
+    private final void refreshRaidPresentation(int param0) {
         int var4_int = 0;
         int var5 = 0;
         int var2;
@@ -427,11 +427,11 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         int var8;
         var8 = DungeonAssault.field_K;
         if (param0 < 86) {
-          this.e((byte) -9);
+          this.updateRaidEndState((byte) -9);
         }
         this.field_R.rebuildDungeonRaster(-20827);
         if (this.field_Y.field_k == 128) {
-          this.e((byte) -94);
+          this.updateRaidEndState((byte) -94);
         }
         if (ByteArrayPoolSupport.field_g) {
           var2 = 0;
@@ -548,7 +548,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         return;
     }
 
-    private final void a(byte param0, PacketBuffer param1, boolean param2) {
+    private final void applyRaiderMovementResponse(byte param0, PacketBuffer param1, boolean param2) {
         Raider stackIn_4_0 = null;
         RuntimeException stackIn_42_0 = null;
         StringBuilder stackIn_42_1 = null;
@@ -643,7 +643,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           }
           this.field_Y.enterDungeonRoom(var6, true, var4_int);
           if (!this.field_Y.field_j.isBitSet(var4_int, (byte) 89)) {
-            this.a(var7, 89);
+            this.playRoomEntryFeedback(var7, 89);
           }
           if (this.field_Y.field_k != 8) {
             if (this.field_Y.field_k == 16) {
@@ -657,7 +657,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             } else {
               this.setRaidMessage(NodeHashTableIterator.field_b, -8963);
             }
-            this.m(103);
+            this.refreshRaidPresentation(103);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -707,11 +707,11 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           this.field_H = this.field_H - 1;
         }
         if (param0) {
-          this.a(true, 251569954);
+          this.updateRaidAmbientAudio(true, 251569954);
         }
         this.advanceRaidAnimations(-127);
         if (param0) {
-          this.k(2);
+          this.processRaidPointerInput(2);
           if (ByteArrayPoolSupport.field_g) {
             bl.a(0);
           }
@@ -741,7 +741,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 var3_ref_ec.writeByte(6, this.field_y.field_e);
                 var3_ref_ec.writeByte(6, this.field_y.field_g);
                 this.playRaiderActionSound(this.field_y, true);
-                this.a(var3_ref_ec, 118);
+                this.submitRaiderAbility(var3_ref_ec, 118);
               }
             }
           }
@@ -793,7 +793,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.field_Q = stackIn_67_1;
     }
 
-    private final void a(DungeonTileState param0, int param1) {
+    private final void playRoomEntryFeedback(DungeonTileState param0, int param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -823,7 +823,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void k(int param0) {
+    private final void processRaidPointerInput(int param0) {
         int stackIn_65_0 = 0;
         int stackIn_108_0 = 0;
         DungeonTileState stackIn_115_0 = null;
@@ -924,7 +924,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           if (this.field_O == DefaultTextWidgetRenderer.field_s &&
             null != this.field_Y.field_u &&
             this.field_Y.canUseRaiderAbility(param0 - 2, this.field_Y.field_u)) {
-            this.a((byte) -94, this.field_Y.field_u);
+            this.beginRaiderAbility((byte) -94, this.field_Y.field_u);
           }
           if (DefaultTextWidgetRenderer.field_s instanceof RaiderSelectionWidget) {
             var18 = ((RaiderSelectionWidget) (DefaultTextWidgetRenderer.field_s)).field_V;
@@ -935,7 +935,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               this.field_Y.field_k == 4)) {
               this.selectActiveRaider((byte) 119, var18);
               this.setRaidMessage(pi.field_g, param0 - 8965);
-              this.m(param0 ^ 94);
+              this.refreshRaidPresentation(param0 ^ 94);
               gh.a(2, 11);
             }
           }
@@ -956,13 +956,13 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           }
           if (var4 != 0 &&
             this.field_Y.isTileSelectable(var3, 27747)) {
-            this.a(this.field_Y.field_u, var3, (byte) 123);
+            this.requestRaiderMovement(this.field_Y.field_u, var3, (byte) 123);
           } else {
             this.field_X = 125;
           }
         }
         if (this.field_y != null) {
-          this.a(this.field_y, (Raider) (var2), var3, (byte) -115);
+          this.targetRaiderAbility(this.field_y, (Raider) (var2), var3, (byte) -115);
         }
         if (-1 != this.field_s) {
           var19 = this.field_Y.field_h[this.field_s];
@@ -1086,7 +1086,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         return;
     }
 
-    private final void a(int param0, PacketBuffer param1, boolean param2) {
+    private final void applyRaiderAbilityResponse(int param0, PacketBuffer param1, boolean param2) {
         RuntimeException stackIn_44_0 = null;
         StringBuilder stackIn_44_1 = null;
         String stackIn_45_2 = null;
@@ -1115,7 +1115,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           var4 = var15;
           if (param0 != -67) {
             var14 = (PacketBuffer) null;
-            this.a(false, (PacketBuffer) null, 48, 11);
+            this.showRoomEncounterResult(false, (PacketBuffer) null, 48, 11);
           }
           var5 = var15.field_n.field_s;
           if (var5 != ob.field_dc &&
@@ -1304,7 +1304,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 this.field_Y.field_h[this.field_u] = dupTemp$0;
                 var3 = dupTemp$0;
                 this.field_Y.field_j.clearBit(this.field_u, 31);
-                this.a(var3, 76);
+                this.playRoomEntryFeedback(var3, 76);
                 var3.field_c = new SpriteAnimationPlayer(var3.field_h.field_d);
               }
             }
@@ -1360,7 +1360,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         return true;
     }
 
-    final int a(int param0, int param1) {
+    final int applyHoardRaidCasualties(int param0, int param1) {
         int var4 = 0;
         int var3;
         int var5;
@@ -1384,11 +1384,11 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             }
           }
         }
-        this.e((byte) -118);
+        this.updateRaidEndState((byte) -118);
         return var3;
     }
 
-    private final void a(Raider param0, Raider param1, int param2, byte param3) {
+    private final void targetRaiderAbility(Raider param0, Raider param1, int param2, byte param3) {
         int stackIn_32_0 = 0;
         int stackIn_51_0 = 0;
         RuntimeException stackIn_71_0 = null;
@@ -1496,7 +1496,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           }
           if (var7 != 0) {
             this.playRaiderActionSound(param0, true);
-            this.a(var6, 110);
+            this.submitRaiderAbility(var6, 110);
             this.refreshRaidPhaseMessage(27989);
           }
           return;
@@ -1557,7 +1557,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void a(Raider param0, int param1, byte param2) {
+    private final void requestRaiderMovement(Raider param0, int param1, byte param2) {
         PacketBuffer stackIn_16_0 = null;
         int stackIn_16_1 = 0;
         int stackIn_17_2 = 0;
@@ -1598,7 +1598,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           }
           ((PacketBuffer) (Object) stackIn_16_0).writeByte(stackIn_16_1, stackIn_17_2);
           var5.position = 0;
-          this.a((byte) -110, var5, true);
+          this.applyRaiderMovementResponse((byte) -110, var5, true);
           if (this.field_Y.field_h[this.field_Y.field_B].field_a == 2) {
             if (!ByteArrayPoolSupport.field_g) {
               this.revealRaidEntranceAndShowSetup(94);
@@ -1635,7 +1635,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         RgbSprite var7 = new RgbSprite(var2, var5);
         if (param0 > -62) {
           Raider var12 = (Raider) null;
-          this.a((Raider) null, (Raider) null, 123, (byte) -100);
+          this.targetRaiderAbility((Raider) null, (Raider) null, 123, (byte) -100);
         }
         var7.bindAsRenderTarget();
         String[] var8 = var3;
@@ -1685,7 +1685,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    final void a(int param0, int param1, boolean param2, int param3) {
+    final void applyRoomEncounterOutcome(int param0, int param1, boolean param2, int param3) {
         boolean discarded$0 = false;
         DungeonTileState stackIn_2_0 = null;
         boolean stackIn_3_1 = false;
@@ -1721,7 +1721,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               this.field_Y.applyRoomEntryDetectionEffects(param1, true, -12331);
             }
             if (param0 != 20480) {
-              this.a((byte) 76, var13);
+              this.playRoomActivation((byte) 76, var13);
               if (!param2) {
                 this.field_Y.applyRoomTriggerDetectionEffects(true, 118, param1);
               }
@@ -1744,7 +1744,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             if (var13.field_h.a((byte) -108, 7) &&
               var6 != 0) {
               this.field_Y.setRaidOutcome(32768, 3);
-              this.a((byte) 27, var13);
+              this.playRoomActivation((byte) 27, var13);
               var9_ref_hb__ = this.field_Y.field_A;
               for (var10 = 0; var9_ref_hb__.length > var10; var10++) {
                 var11_ref_hb = var9_ref_hb__[var10];
@@ -1752,8 +1752,8 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                   this.a(0, true, var11_ref_hb);
                 }
               }
-              this.e((byte) -96);
-              this.m(92);
+              this.updateRaidEndState((byte) -96);
+              this.refreshRaidPresentation(92);
               return;
             }
             if ((16384 & param0) != 0 &&
@@ -1768,7 +1768,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
               if ((param0 & 4096) != 0) {
                 this.playTileActionEffects(var13, param3 ^ -87);
               } else {
-                this.a((byte) 78, var13);
+                this.playRoomActivation((byte) 78, var13);
                 if (!param2) {
                   this.field_Y.applyRoomTriggerDetectionEffects(true, param3 ^ -126, param1);
                 }
@@ -1784,7 +1784,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 this.field_Y.moveCurrentTileToTarget(-100);
                 this.field_Y.setCombatMode(false, 32);
                 this.field_Y.setCombatMode(false, 8);
-                this.m(param3 ^ -121);
+                this.refreshRaidPresentation(param3 ^ -121);
                 return;
               }
               stackIn_40_0 = (0 == (param0 & 8192)) ? 0 : 1;
@@ -1816,7 +1816,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                 var10 != 0);
               if ((decompiledFrameCompleted1) &&
                 (decompiledFrameCompleted0)) {
-                this.a((byte) 117, var13);
+                this.playRoomActivation((byte) 117, var13);
                 if ((param0 & 2048) != 0) {
                   this.b(var7, -128);
                 } else {
@@ -1841,7 +1841,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                   this.field_Y.applyRoomTriggerDetectionEffects(true, 113, param1);
                 }
                 this.a(~param3, false, var7);
-                this.a((byte) 85, var13);
+                this.playRoomActivation((byte) 85, var13);
               }
             } else {
               if (param0 != 36864) {
@@ -1849,7 +1849,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
                   this.field_Y.applyRoomEntryDetectionEffects(param1, true, -12331);
                 }
                 this.a(0, false, var7);
-                this.a((byte) 117, var13);
+                this.playRoomActivation((byte) 117, var13);
               } else {
                 this.a(param3 ^ -5, var7);
                 this.playTileActionEffects(var13, param3 ^ 100);
@@ -1877,7 +1877,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         stackIn_101_0 = var13;
         stackIn_102_1 = (var8 == 0) ? false : true;
         stackIn_101_0.field_i = stackIn_102_1;
-        this.m(101);
+        this.refreshRaidPresentation(101);
     }
 
     final void renderScreen(boolean param0) {
@@ -2076,7 +2076,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
           EmailValidationError.a(0);
         }
         if (RaiderSelectionWidget.field_S != -1) {
-          if (!this.f(true)) {
+          if (!this.drawRaidAbilityTargetCursor(true)) {
           }
           oh.a((byte) 17);
         }
@@ -2102,7 +2102,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
         if (param0 != 17158) {
           var5 = (DungeonTileState) null;
-          this.a((DungeonTileState) null, 46);
+          this.playRoomEntryFeedback((DungeonTileState) null, 46);
         }
         if (ByteArrayPoolSupport.field_g &&
           kd.field_c == 17) {
@@ -2141,7 +2141,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    final void a(boolean param0, int param1) {
+    final void updateRaidAmbientAudio(boolean param0, int param1) {
         int var9 = 0;
         int stackIn_12_0 = 0;
         int stackIn_12_1 = 0;
@@ -2214,7 +2214,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         var3 = (DungeonSoundEffectPlayback) (this.field_B.beginBackward(param1 - 251594126));
         if (param1 != 251569954) {
           var11 = (PacketBuffer) null;
-          this.a(false, (PacketBuffer) null, 74);
+          this.applyHoardRaidResponse(false, (PacketBuffer) null, 74);
         }
         while (var3 != null) {
           var3.field_k.a(var3.field_p * this.field_P[2] >> 2, param1 ^ 251569970);
@@ -2234,7 +2234,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.field_H = 0;
     }
 
-    private final boolean f(boolean param0) {
+    private final boolean drawRaidAbilityTargetCursor(boolean param0) {
         int stackIn_23_0 = 0;
         int stackIn_41_0 = 0;
         int stackIn_57_0 = 0;
@@ -2370,17 +2370,17 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         CipherPacketBuffer var2 = IntHashTable.field_c;
         if (hc.field_c == 59) {
           this.clearRaidActionCooldown(false);
-          this.a((byte) -110, (PacketBuffer) (var2), false);
+          this.applyRaiderMovementResponse((byte) -110, (PacketBuffer) (var2), false);
           return true;
         }
         if (hc.field_c == 66) {
           this.clearRaidActionCooldown(false);
-          this.a(false, var2, this.field_Y.field_B, 4743);
+          this.showRoomEncounterResult(false, var2, this.field_Y.field_B, 4743);
           return true;
         }
         if (hc.field_c == 65) {
           this.clearRaidActionCooldown(false);
-          this.a(-67, var2, false);
+          this.applyRaiderAbilityResponse(-67, var2, false);
           return true;
         }
         if (hc.field_c == 70) {
@@ -2398,7 +2398,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
         if (hc.field_c == 68) {
           this.clearRaidActionCooldown(false);
-          this.a(false, var2, -33);
+          this.applyHoardRaidResponse(false, var2, -33);
           return true;
         }
         if (param0 != 0) {
@@ -2408,13 +2408,13 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         return false;
     }
 
-    final void c(byte param0) {
+    final void announceStolenTreasure(byte param0) {
         this.setRaidMessage(StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(this.field_C)}, ProgressDialog.field_qb, 30496), -8963);
         if (param0 >= -107) {
           DungeonRaidScreen.serviceAudioAndPruneFinishedSounds((byte) 51);
         }
         DungeonImageButton.playDungeonSoundEffect(64, EmailFormatValidator.field_n);
-        this.e((byte) -119);
+        this.updateRaidEndState((byte) -119);
     }
 
     private final void a(int param0, Raider param1) {
@@ -2491,7 +2491,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void a(PacketBuffer param0, int param1) {
+    private final void submitRaiderAbility(PacketBuffer param0, int param1) {
         if (this.field_w) {
           if (!this.tryStartRaidActionCooldown(56)) {
             return;
@@ -2506,7 +2506,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             this.renderScreen(false);
           }
           param0.position = 0;
-          this.a(-67, param0, true);
+          this.applyRaiderAbilityResponse(-67, param0, true);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "go.UC(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -2535,7 +2535,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         }
     }
 
-    private final void a(boolean param0, PacketBuffer param1, int param2) {
+    private final void applyHoardRaidResponse(boolean param0, PacketBuffer param1, int param2) {
         RaidSetupAndResultsDialog dupTemp$3 = null;
         int var4_int = 0;
         int var5 = 0;
@@ -2562,12 +2562,12 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
             if (!param0) {
               this.field_Y.setRaidOutcome(32768, 2);
             }
-            var6.a(15 & var5, this.field_C, (byte) 1);
+            var6.startTreasureAnimationWithCasualties(15 & var5, this.field_C, (byte) 1);
           } else {
             if (!param0) {
               this.field_Y.setRaidOutcome(32768, 1);
             }
-            var6.a((byte) 101, this.field_C);
+            var6.startTreasureAnimationWithoutCasualties((byte) 101, this.field_C);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -2650,7 +2650,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.field_Y.setCombatMode(false, 8);
         if (param0 != 68) {
           Raider var3 = (Raider) null;
-          this.a((Raider) null, (Raider) null, -76, (byte) -21);
+          this.targetRaiderAbility((Raider) null, (Raider) null, -76, (byte) -21);
         }
     }
 
@@ -2709,7 +2709,7 @@ final class DungeonRaidScreen extends DungeonAssaultScreen {
         this.renderRaidMessagePanel((byte) -70);
     }
 
-    private final void a(boolean param0, PacketBuffer param1, int param2, int param3) {
+    private final void showRoomEncounterResult(boolean param0, PacketBuffer param1, int param2, int param3) {
         int stackIn_17_0 = 0;
         int stackIn_41_0 = 0;
         int stackIn_44_0 = 0;

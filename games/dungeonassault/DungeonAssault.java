@@ -122,7 +122,7 @@ public final class DungeonAssault extends NetworkGameClient {
           }
           if (ik.field_e != null &&
             mn.field_b != -1) {
-            ik.field_e.a(false, 251569954);
+            ik.field_e.updateRaidAmbientAudio(false, 251569954);
           }
           if (param1 != -69) {
             this.updateScreensAndTransitions(true, (byte) -64);
