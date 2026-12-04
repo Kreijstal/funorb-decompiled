@@ -284,7 +284,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             return;
           }
           if (var2 != 1) {
-            SpiltMilkEvent.reportClientError(1, "A1: " + CreatureFeedingTutorialLesson.d((byte) -108), (Throwable) null);
+            SpiltMilkEvent.reportClientError(1, "A1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -108), (Throwable) null);
             vc.a((byte) -115);
             return;
           }

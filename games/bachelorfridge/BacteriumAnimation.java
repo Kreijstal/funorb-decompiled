@@ -86,7 +86,7 @@ class BacteriumAnimation extends IntrusiveNode {
           stackIn_9_1 = !(param1);
           TabbedWidgetContainer.c(stackIn_6_0, stackIn_9_1);
           BitPacketBuffer.field_n.layoutLobbyTabPanel(0, DisableMoveSlotEffect.field_i.field_p - 42, 0, DisableMoveSlotEffect.field_i.field_sb, (byte) 99);
-          StampedeSpecial.field_t.setBounds(rg.field_h, 31407, ByteStorage.field_f.field_sb, 0, 0);
+          StampedeSpecial.field_t.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, ByteStorage.field_f.field_sb, 0, 0);
           stackIn_11_0 = FlirtEvent.field_t;
           stackIn_11_1 = 18;
           stackIn_11_2 = 31407;
@@ -95,9 +95,9 @@ class BacteriumAnimation extends IntrusiveNode {
           } else {
             stackIn_12_3 = 4 + TextureCubicCurve.field_j + 40;
           }
-          ((UiComponent) (Object) stackIn_11_0).setBounds(stackIn_11_1, stackIn_11_2, -stackIn_12_3 + ByteStorage.field_f.field_sb, 0, rg.field_h + 2);
-          DirectionalCreatureParticleSweep.field_q.setBounds(18, 31407, 42 + TextureCubicCurve.field_j, -40 + (ByteStorage.field_f.field_sb - TextureCubicCurve.field_j - 2), rg.field_h + 2);
-          SnowEvent.field_q.layoutVerticalScrollPane((byte) -58, -2 + (ByteStorage.field_f.field_p - (rg.field_h + 20)), 0, 22 + rg.field_h, ByteStorage.field_f.field_sb, TextureCubicCurve.field_j, 2);
+          ((UiComponent) (Object) stackIn_11_0).setBounds(stackIn_11_1, stackIn_11_2, -stackIn_12_3 + ByteStorage.field_f.field_sb, 0, LeaderboardRequestAndNoticeState.field_h + 2);
+          DirectionalCreatureParticleSweep.field_q.setBounds(18, 31407, 42 + TextureCubicCurve.field_j, -40 + (ByteStorage.field_f.field_sb - TextureCubicCurve.field_j - 2), LeaderboardRequestAndNoticeState.field_h + 2);
+          SnowEvent.field_q.layoutVerticalScrollPane((byte) -58, -2 + (ByteStorage.field_f.field_p - (LeaderboardRequestAndNoticeState.field_h + 20)), 0, 22 + LeaderboardRequestAndNoticeState.field_h, ByteStorage.field_f.field_sb, TextureCubicCurve.field_j, 2);
           IndexedGameOptionWidget.field_wb.setBounds(40, 31407, DisableMoveSlotEffect.field_i.field_sb, 0, -40 + DisableMoveSlotEffect.field_i.field_p);
           GzipDecompressor.field_a.setBounds(30, 31407, CreatureFoodSlotEntry.field_g.field_sb, 0, 0);
           ArchiveNetworkClient.field_i.setBounds(-40 + (CreatureFoodSlotEntry.field_g.field_p - 32), 31407, CreatureFoodSlotEntry.field_g.field_sb, 0, 30);
@@ -206,7 +206,7 @@ class BacteriumAnimation extends IntrusiveNode {
           FridgeInterface.field_f.setBounds(24, 31407, ClientCanvasLayoutState.field_b.field_sb, 0, 0);
           ArchiveIndex.field_q.setBounds(-24 + ClientCanvasLayoutState.field_b.field_p, 31407, ClientCanvasLayoutState.field_b.field_sb, 0, 24);
           ArchiveIndex.field_q.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, ArchiveIndex.field_q.field_p, 8421504, 1, (byte) 17);
-          tv.field_o.setBounds(-26 + (-10 + ArchiveIndex.field_q.field_p), 31407, ArchiveIndex.field_q.field_sb - 10, 5, 5);
+          CreatureMovementDefinition.field_o.setBounds(-26 + (-10 + ArchiveIndex.field_q.field_p), 31407, ArchiveIndex.field_q.field_sb - 10, 5, 5);
           FloatingNotice.field_h.setBounds(24, 31407, 80, (ArchiveIndex.field_q.field_sb - 80) / 2, -24 + ArchiveIndex.field_q.field_p - 5);
           RageEvent.e(0);
           return;

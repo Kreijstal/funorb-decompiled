@@ -140,7 +140,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             this.field_hb = (BitmapFont) null;
           }
           if (!this.field_ib) {
-            ChatVisibilityState.openAppletRelativePage((byte) 127, "tochangedisplayname.ws", CreatureFeedingTutorialLesson.d(-31768));
+            ChatVisibilityState.openAppletRelativePage((byte) 127, "tochangedisplayname.ws", CreatureFeedingTutorialLesson.getActiveClientApplet(-31768));
             return;
           }
           FridgeDirtLevelState.queueAccountUiAction(3, 8192);

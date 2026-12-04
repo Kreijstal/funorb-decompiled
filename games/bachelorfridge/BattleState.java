@@ -1130,7 +1130,7 @@ final class BattleState {
             var7 = var5_ref_nq__[var6];
             if (var7 != null) {
               var4++;
-              FlirtAnimation.a(var7, 110, param0);
+              FlirtAnimation.writePackedCreatureReference(var7, 110, param0);
             }
           }
           var5 = param0.position;

@@ -12,13 +12,13 @@ final class ParticleRandomAndLobbyLayoutState {
         int var3 = 0;
         StopFloodEffect.field_i = SoftwareRasterizer.field_c;
         FullscreenFocusCanvas.field_b = SoftwareRasterizer.field_i;
-        IncomingAnimation.f(199);
+        IncomingAnimation.layoutSlidingLobbyControls(199);
         ChangeHealthAndStatusEffect.field_j.layoutLobbyTabPanel(0, -42 + MoveInfoPanel.field_e.field_p, 0, MoveInfoPanel.field_e.field_sb, (byte) 59);
-        ArenaBasicsTutorialLesson.field_m.setBounds(rg.field_h, 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, 0);
-        int var1 = 2 + rg.field_h;
-        tv.field_o.setBounds(SetMoveSlotCooldownEffect.field_m.field_p - (IntrusiveDeque.field_c ? var1 : 0), 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, IntrusiveDeque.field_c ? var1 : 0);
+        ArenaBasicsTutorialLesson.field_m.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, 0);
+        int var1 = 2 + LeaderboardRequestAndNoticeState.field_h;
+        CreatureMovementDefinition.field_o.setBounds(SetMoveSlotCooldownEffect.field_m.field_p - (IntrusiveDeque.field_c ? var1 : 0), 31407, SetMoveSlotCooldownEffect.field_m.field_sb, 0, IntrusiveDeque.field_c ? var1 : 0);
         RageEvent.e(0);
-        mc.field_g.setBounds(40, 31407, MoveInfoPanel.field_e.field_sb, 0, -40 + MoveInfoPanel.field_e.field_p);
+        LobbyAcceptActionState.field_g.setBounds(40, 31407, MoveInfoPanel.field_e.field_sb, 0, -40 + MoveInfoPanel.field_e.field_p);
         BoardTile.field_f.setBounds(30, 31407, FullHealSpecial.field_r.field_sb, 0, 0);
         nea.field_yb.setBounds(FullHealSpecial.field_r.field_p - 72, param0 + 31413, FullHealSpecial.field_r.field_sb, 0, 30);
         MartyrDefeatAnimation.field_m.setBounds(30, 31407, 68, 5, 5);

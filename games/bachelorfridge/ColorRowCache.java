@@ -5,7 +5,7 @@ final class ColorRowCache {
     private int field_i;
     private int field_j;
     private int[][][] field_c;
-    private fw[] field_e;
+    private FoodDefinitionTableState[] field_e;
     private int field_h;
     static GameConnectionPhase field_a;
     private IntrusiveDeque field_f;
@@ -35,7 +35,7 @@ final class ColorRowCache {
         if (param0 != -116) {
           return;
         }
-        lha.b((byte) 117);
+        SlidingFoodIcon.b((byte) 117);
         qs.c(-10901);
     }
 
@@ -261,11 +261,11 @@ final class ColorRowCache {
     final int[][] getColorRow(int param0, int param1) {
         boolean stackIn_7_1 = false;
         boolean stackIn_18_1 = false;
-        fw var3;
-        fw var4;
+        FoodDefinitionTableState var3;
+        FoodDefinitionTableState var4;
         int var5;
-        fw var4Lifetime1;
-        fw var4Lifetime2;
+        FoodDefinitionTableState var4Lifetime1;
+        FoodDefinitionTableState var4Lifetime2;
         var5 = BachelorFridge.field_y;
         if (param1 != -858) {
           return (int[][]) null;
@@ -288,11 +288,11 @@ final class ColorRowCache {
         if (var3 == null) {
           this.field_b = true;
           if (this.field_g < this.field_i) {
-            var3 = new fw(param0, this.field_g);
+            var3 = new FoodDefinitionTableState(param0, this.field_g);
             this.field_g = this.field_g + 1;
           } else {
-            var4Lifetime2 = (fw) (this.field_f.beginBackward(param1 + 864));
-            var3 = new fw(param0, var4Lifetime2.field_g);
+            var4Lifetime2 = (FoodDefinitionTableState) (this.field_f.beginBackward(param1 + 864));
+            var3 = new FoodDefinitionTableState(param0, var4Lifetime2.field_g);
             this.field_e[var4Lifetime2.field_k] = null;
             var4Lifetime2.unlink(false);
           }
@@ -311,7 +311,7 @@ final class ColorRowCache {
         this.field_b = false;
         this.field_i = param0;
         this.field_h = param1;
-        this.field_e = new fw[this.field_h];
+        this.field_e = new FoodDefinitionTableState[this.field_h];
         this.field_c = new int[this.field_i][3][param2];
     }
 

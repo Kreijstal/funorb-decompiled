@@ -94,7 +94,7 @@ final class LobbyChatEntry {
         this.field_p = wka.field_a;
         this.field_j = DisableAnimation.field_w;
         if (param0) {
-          this.field_o = hv.field_a;
+          this.field_o = PrivateChatRecipientState.field_a;
         } else {
           this.field_o = null;
         }

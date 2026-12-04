@@ -41,7 +41,7 @@ final class CreatureType {
               var4_int != 7 &&
               10 != var4_int &&
               !param2[var4_int] &&
-              fw.field_h[this.field_c[var4_int]].equals(param0)) {
+              FoodDefinitionTableState.field_h[this.field_c[var4_int]].equals(param0)) {
               var5 = (var4_int + 2) / 3;
               if (0 == var5) {
                 stackIn_12_0 = var4_int;
@@ -101,7 +101,7 @@ final class CreatureType {
                 stackIn_23_0 = 0;
                 return stackIn_23_0;
               }
-              if (fw.field_h[this.field_m].equals(param1) &&
+              if (FoodDefinitionTableState.field_h[this.field_m].equals(param1) &&
                 !param2[4]) {
                 stackIn_27_0 = 1;
                 return stackIn_27_0;
@@ -119,23 +119,23 @@ final class CreatureType {
               }
             }
           } else {
-            if (fw.field_h[this.field_j].equals(param1) &&
+            if (FoodDefinitionTableState.field_h[this.field_j].equals(param1) &&
               !param2[1]) {
               stackIn_4_0 = 0;
               return stackIn_4_0;
             }
-            if (fw.field_h[this.field_m].equals(param1) &&
+            if (FoodDefinitionTableState.field_h[this.field_m].equals(param1) &&
               !param2[4]) {
               stackIn_8_0 = 1;
               return stackIn_8_0;
             }
           }
-          if (fw.field_h[this.field_i].equals(param1) &&
+          if (FoodDefinitionTableState.field_h[this.field_i].equals(param1) &&
             !param2[7]) {
             stackIn_37_0 = 2;
             return stackIn_37_0;
           }
-          if (fw.field_h[this.field_d].equals(param1) &&
+          if (FoodDefinitionTableState.field_h[this.field_d].equals(param1) &&
             !param2[10]) {
             stackIn_35_0 = 3;
             return stackIn_35_0;
@@ -420,7 +420,7 @@ final class CreatureType {
           this.field_g = param6;
           this.field_b = param0;
           this.field_a = param7;
-          this.field_k = fw.field_h[this.field_b].field_g;
+          this.field_k = FoodDefinitionTableState.field_h[this.field_b].field_g;
           discarded$0 = new Random((long)param0);
           this.field_c = param4;
           this.field_e = param5;

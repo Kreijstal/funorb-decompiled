@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mj extends FramedMessageDialog {
+final class SingleButtonNoticeDialog extends FramedMessageDialog {
     static int field_i;
     static QuickChatParameterType field_l;
     static UiComponent field_k;
@@ -11,7 +11,7 @@ final class mj extends FramedMessageDialog {
     private final void c(byte param0) {
         if (param0 == -51) {
           this.field_a.children = null;
-          this.a(BananarangSpecial.field_s, 40, param0 ^ 4571, 72, 334, 366);
+          this.addDialogButton(BananarangSpecial.field_s, 40, param0 ^ 4571, 72, 334, 366);
           return;
         }
     }
@@ -33,10 +33,10 @@ final class mj extends FramedMessageDialog {
         SoftwareRasterizer.fillRoundedRectangleAlpha(40 + this.field_g, this.field_f + 20, -110 + this.field_d, -30 + this.field_c, 20, 65793, 64);
         ColorizeOperator.a(1, 14, 300, 16777215, 16 + this.field_f, 300, 65793, true, this.field_b, 0, this.field_g + 54);
         EventAnimation.field_r.draw(350, 330);
-        BacteriumVerticalStepAnimation.a(356, (byte) -112, 402, 16777215, BananarangSpecial.field_s, 65793);
+        BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(356, (byte) -112, 402, 16777215, BananarangSpecial.field_s, 65793);
     }
 
-    mj(int param0, int param1, int param2, int param3, String param4) {
+    SingleButtonNoticeDialog(int param0, int param1, int param2, int param3, String param4) {
         super(param0, param1, param2, param3, 0, param4);
         try {
           this.c((byte) -51);

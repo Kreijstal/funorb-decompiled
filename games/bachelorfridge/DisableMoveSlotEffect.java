@@ -21,7 +21,7 @@ final class DisableMoveSlotEffect extends EventEffect {
         try {
           int var3_int = 37 % ((34 - param1) / 58);
           super.write(param0, (byte) -49);
-          FlirtAnimation.a(this.target, 108, param0);
+          FlirtAnimation.writePackedCreatureReference(this.target, 108, param0);
           param0.writeByte(this.field_k, 0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ela.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

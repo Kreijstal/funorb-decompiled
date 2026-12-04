@@ -11,7 +11,7 @@ final class ns extends BoardChange {
 
     final void writePayload(PacketBuffer param0, byte param1) {
         try {
-          FlirtAnimation.a(this.field_n, 108, param0);
+          FlirtAnimation.writePackedCreatureReference(this.field_n, 108, param0);
           int var3_int = -18 / ((param1 - 37) / 38);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ns.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

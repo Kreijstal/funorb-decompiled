@@ -61,7 +61,7 @@ final class RestoreBaseTileFlags extends BoardChange {
 
     final void applyForAnimation(BoardChangeAnimation param0, int param1) {
         try {
-          param0.addChild(27799, new mi(param0.field_o, this));
+          param0.addChild(27799, new SequentialTileHighlight(param0.field_o, this));
           if (param1 >= -2) {
             Sprite var4 = (Sprite) null;
             RestoreBaseTileFlags.rebuildFridgeDirtSprites((Sprite) null, 59, 82);

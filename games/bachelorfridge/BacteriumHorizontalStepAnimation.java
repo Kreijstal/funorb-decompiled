@@ -10,7 +10,7 @@ final class BacteriumHorizontalStepAnimation extends BacteriumAnimation {
     private int field_n;
     private int field_k;
 
-    private final int d(int param0) {
+    private final int getHorizontalStepProgressPercent(int param0) {
         if (param0 >= 121) {
           return 100 * Math.abs(this.field_k) / 56;
         }
@@ -44,7 +44,7 @@ final class BacteriumHorizontalStepAnimation extends BacteriumAnimation {
         }
     }
 
-    private final int c(byte param0) {
+    private final int getInterpolatedStepHeight(byte param0) {
         if (param0 < -14) {
           return this.field_n + (int)((double)this.field_g * this.field_j);
         }
@@ -56,7 +56,7 @@ final class BacteriumHorizontalStepAnimation extends BacteriumAnimation {
         int discarded$1 = 0;
         int fieldTemp$0 = this.field_g + 1;
         this.field_g = this.field_g + 1;
-        if (fieldTemp$0 > this.d(124)) {
+        if (fieldTemp$0 > this.getHorizontalStepProgressPercent(124)) {
           this.c(64);
           return true;
         }
@@ -69,10 +69,10 @@ final class BacteriumHorizontalStepAnimation extends BacteriumAnimation {
             }
             this.field_f.field_v.setCreatureAnimationState((byte) 49, this.field_f.field_g.field_o.field_b, 15);
           }
-          this.field_f.field_n = this.c((byte) -92);
+          this.field_f.field_n = this.getInterpolatedStepHeight((byte) -92);
           return false;
         }
-        discarded$1 = this.d(-44);
+        discarded$1 = this.getHorizontalStepProgressPercent(-44);
         if (this.field_g == 1) {
           if (this.field_k >= 0) {
             this.field_f.field_u = this.field_f.field_u + 1;
@@ -81,7 +81,7 @@ final class BacteriumHorizontalStepAnimation extends BacteriumAnimation {
           }
           this.field_f.field_v.setCreatureAnimationState((byte) 49, this.field_f.field_g.field_o.field_b, 15);
         }
-        this.field_f.field_n = this.c((byte) -92);
+        this.field_f.field_n = this.getInterpolatedStepHeight((byte) -92);
         return false;
     }
 
@@ -95,7 +95,7 @@ final class BacteriumHorizontalStepAnimation extends BacteriumAnimation {
           this.field_k = param1;
           this.field_f = param0;
           this.field_n = this.field_f.field_n;
-          this.field_j = (double)this.field_k / (double)this.d(124);
+          this.field_j = (double)this.field_k / (double)this.getHorizontalStepProgressPercent(124);
           if (this.field_k < 0) {
             this.field_f.field_s = false;
             return;

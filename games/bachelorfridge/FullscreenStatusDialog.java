@@ -223,7 +223,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var3 = null;
-          if (dn.field_b != param1) {
+          if (LobbyGameCreationState.field_b != param1) {
             if (r.field_m == param1) {
               var3 = PlaceCreatureEffect.field_k;
               this.height = this.height + 10;

@@ -53,7 +53,7 @@ final class uha extends UiComponent {
         field_Xb = (Sprite[][]) null;
     }
 
-    final static EventEffect b(PacketBuffer param0, int param1) {
+    final static EventEffect decodeCreaturePoseEffect(PacketBuffer param0, int param1) {
         CreatureRef var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
@@ -160,7 +160,7 @@ final class uha extends UiComponent {
           }
           if (param0 != -7) {
             var7 = (PacketBuffer) null;
-            uha.b((PacketBuffer) null, -6);
+            uha.decodeCreaturePoseEffect((PacketBuffer) null, -6);
           }
           if (!this.field_Zb) {
             stackIn_48_0 = !(this.field_Ob >= param1.field_Ob);

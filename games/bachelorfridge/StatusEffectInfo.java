@@ -51,7 +51,7 @@ final class StatusEffectInfo {
             LobbyChatEntry.field_f = null;
             ActiveBattleScreenState.field_c = null;
             UiComponent.field_fb = null;
-            BananarangAnimation.e(17035);
+            BananarangAnimation.releaseBattleSpriteBanks(17035);
             OhNoEvent.d(34);
           }
           if (BattleSoundAndArtworkState.field_c) {
@@ -76,7 +76,7 @@ final class StatusEffectInfo {
             BattleSoundAndArtworkState.field_c = false;
           }
           if (LabeledWidgetContainer.field_D) {
-            FirstBattleTutorialLesson.d((byte) -109);
+            FirstBattleTutorialLesson.clearOpenClientDialogs((byte) -109);
             FlirtEvent.e(46);
             DualLinkNode.c(106);
             LabeledWidgetContainer.field_D = false;

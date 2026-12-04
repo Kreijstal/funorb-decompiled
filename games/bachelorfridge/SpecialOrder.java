@@ -22,7 +22,7 @@ class SpecialOrder extends CreatureOrder {
     final void writeOrderPayload(int param0, PacketBuffer param1) {
         try {
           if (this.a(-4)) {
-            FlirtAnimation.a(this.field_j, 111, param1);
+            FlirtAnimation.writePackedCreatureReference(this.field_j, 111, param1);
           } else {
             param1.writeByte(this.field_k, 0);
             param1.writeByte(this.field_n, 0);

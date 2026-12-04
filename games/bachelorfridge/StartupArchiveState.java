@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class db {
+final class StartupArchiveState {
     static ResourceArchive field_a;
     static String[] field_b;
 
@@ -50,7 +50,7 @@ final class db {
           CreatureEvent.field_m.addLast(var1, true);
           return;
         }
-        db.restoreRasterState(-65);
+        StartupArchiveState.restoreRasterState(-65);
         var1.field_o = null;
         CreatureEvent.field_m.addLast(var1, true);
     }
@@ -82,7 +82,7 @@ final class db {
           var3 = ArchiveNetworkClient.reverseString(param0, (byte) 106);
           if (param2) {
             var4 = (String) null;
-            db.containsTextOrItsReverseIgnoringUnderscores((String) null, (String) null, false);
+            StartupArchiveState.containsTextOrItsReverseIgnoringUnderscores((String) null, (String) null, false);
           }
           stackIn_7_0 = (param1.indexOf(param0) != -1) || (param1.indexOf(var3) != -1);
           return stackIn_7_0;

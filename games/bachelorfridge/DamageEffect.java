@@ -22,7 +22,7 @@ final class DamageEffect extends EventEffect {
         int var3_int = 0;
         try {
           super.write(param0, (byte) -28);
-          FlirtAnimation.a(this.target, 107, param0);
+          FlirtAnimation.writePackedCreatureReference(this.target, 107, param0);
           var3_int = 32767 & this.field_f;
           if (this.field_j) {
             var3_int = var3_int | 32768;
@@ -206,7 +206,7 @@ final class DamageEffect extends EventEffect {
               StandardContentDialog.field_fb.writeByte(18, 0);
               StandardContentDialog.field_fb.position = StandardContentDialog.field_fb.position + 2;
               var10 = StandardContentDialog.field_fb.position;
-              var11_ref_String = pi.readSavedAppletSettings(11713, CreatureFeedingTutorialLesson.d(-31768));
+              var11_ref_String = pi.readSavedAppletSettings(11713, CreatureFeedingTutorialLesson.getActiveClientApplet(-31768));
               if (var11_ref_String == null) {
                 var11_ref_String = "";
               }
@@ -250,7 +250,7 @@ final class DamageEffect extends EventEffect {
               WidgetContainer.field_B = new String[var9Lifetime1 - 100];
             } else {
               if (var9Lifetime1 == 248) {
-                SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.d(-31768), (byte) 87);
+                SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), (byte) 87);
                 CreatureSpriteParticleEmitter.field_m = oja.field_e;
                 vc.a((byte) -77);
                 DiskCacheRequest.field_x = false;
@@ -258,7 +258,7 @@ final class DamageEffect extends EventEffect {
                 return stackIn_33_0;
               }
               if (var9Lifetime1 == 99) {
-                CreatureEvent.pollIncomingBytes(md.d((byte) -125), param0 ^ -15);
+                CreatureEvent.pollIncomingBytes(FridgeFoodInstructionText.d((byte) -125), param0 ^ -15);
                 MatchResultBattleUpdate.field_l = new Boolean(RisingStatusIconEffect.readBooleanByte((byte) 112, BrickPatternOperator.field_m));
                 BrickPatternOperator.field_m.position = 0;
               } else {
@@ -292,7 +292,7 @@ final class DamageEffect extends EventEffect {
             } else {
               var9_ref_String = BrickPatternOperator.field_m.readNullableString((byte) 56);
               if (var9_ref_String != null) {
-                hp.writeAppletSettingsCookie(CreatureFeedingTutorialLesson.d(param0 - 31753), var9_ref_String, 3);
+                FridgeViewProgressState.writeAppletSettingsCookie(CreatureFeedingTutorialLesson.getActiveClientApplet(param0 - 31753), var9_ref_String, 3);
               }
             }
             vc.a((byte) -121);

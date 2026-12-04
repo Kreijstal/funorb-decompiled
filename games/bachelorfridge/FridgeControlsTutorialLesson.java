@@ -115,9 +115,9 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
         var16 = BachelorFridge.field_y;
         try {
           stackIn_3_0 = RageAnimation.field_w.field_xb;
-          stackIn_3_1 = 2 + rg.field_h;
+          stackIn_3_1 = 2 + LeaderboardRequestAndNoticeState.field_h;
           stackIn_3_2 = 2;
-          stackIn_3_3 = (6 + 3 * rg.field_h) * param1;
+          stackIn_3_3 = (6 + 3 * LeaderboardRequestAndNoticeState.field_h) * param1;
           stackIn_4_4 = (RageAnimation.field_w.field_xb == QuickChatAndRetryState.field_m);
           var3_int = ((VerticalScrollPane) (Object) stackIn_3_0).handleVerticalScrollInput(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, param0, true) ? 1 : 0;
           var4 = RageAnimation.field_w.field_wb.children;
@@ -144,13 +144,13 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
               var8 = 1;
             }
             var7.field_sb = RageAnimation.field_w.field_wb.field_sb;
-            var7.field_Db.setBounds(rg.field_h, 31407, var7.field_sb, 0, 0);
+            var7.field_Db.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, var7.field_sb, 0, 0);
             var9 = 0;
             if (var7.field_Ab != null &&
               !var7.field_Ab.equals("")) {
               var7.field_zb.field_v = TeleportAnimation.field_x;
               var7.field_zb.field_ab = 16737894;
-              var7.field_zb.setBounds(rg.field_h, 31407, TeleportAnimation.field_x.field_n + 3, 0, 0);
+              var7.field_zb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, TeleportAnimation.field_x.field_n + 3, 0, 0);
               var9 = 1;
             }
             var10 = 0;
@@ -168,9 +168,9 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
             stackIn_20_0.field_Z = stackIn_21_1;
             stackIn_24_0 = (var7.field_Db.field_Z.equals(var7.field_xb)) ? 0 : 1;
             var12 = stackIn_24_0;
-            var7.field_Db.setBounds(rg.field_h, 31407, var11, var10, 0);
+            var7.field_Db.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, var11, var10, 0);
             if (var3_int == 0) {
-              var7.field_hb = rg.field_h - var7.field_p;
+              var7.field_hb = LeaderboardRequestAndNoticeState.field_h - var7.field_p;
             }
             if (var8 != 0) {
               RageAnimation.field_w.field_wb.positionComponentBelow(false, var7, (UiComponent) (var6), 2);

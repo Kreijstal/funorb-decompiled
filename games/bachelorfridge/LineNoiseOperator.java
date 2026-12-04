@@ -102,7 +102,7 @@ final class LineNoiseOperator extends TextureOperator {
             var25 = ClientException.field_b[1];
             var31Lifetime1Lifetime2 = var25;
             var31Lifetime1Lifetime3 = var25;
-            var24 = mn.field_n;
+            var24 = GameChatAndStarterMenuState.field_n;
             var23.field_a.addIconAction((byte) 116, var24, var25, 12);
             var26 = NetworkGameClient.field_u;
             var28 = ClientException.field_b[2];

@@ -5,7 +5,7 @@ import java.util.*;
 
 final class FridgeScreen {
     FridgeGridCell[][] field_i;
-    private mj field_f;
+    private SingleButtonNoticeDialog field_f;
     private FridgeInterface field_c;
     private IntrusiveDeque field_q;
     FridgeCreature[] field_r;
@@ -81,7 +81,7 @@ final class FridgeScreen {
           }
         }
         if (this.field_j != null) {
-          this.field_j.a((byte) 125);
+          this.field_j.advanceCreaturePreviewSlide((byte) 125);
           if (this.field_h) {
             this.field_j.field_a = (float)PointerYAndBoardTileState.field_m;
             this.field_j.field_i = (float)CreatureProfileDialog.field_p;
@@ -274,7 +274,7 @@ final class FridgeScreen {
           } else {
             this.field_l = 0;
           }
-          this.field_j.b(-17613);
+          this.field_j.drawSlidingCreaturePreview(-17613);
         }
         if (null != this.field_f) {
           SoftwareRasterizer.darkenRectangle(0, 0, 640, 480);
@@ -348,17 +348,17 @@ final class FridgeScreen {
               return;
             }
             var6 = var4_ref.field_h;
-            mi.field_l[0].field_e = CreatureViewerTutorialLesson.field_l;
-            mi.field_l[0].field_b = null;
+            SequentialTileHighlight.field_l[0].field_e = CreatureViewerTutorialLesson.field_l;
+            SequentialTileHighlight.field_l[0].field_b = null;
             var7 = var4_ref.field_i;
-            mi.field_l[0].field_c = false;
+            SequentialTileHighlight.field_l[0].field_c = false;
             for (var8_int = 1; var8_int < var5; var8_int++) {
-              mi.field_l[var8_int].field_e = var28.readString(-82);
-              mi.field_l[var8_int].field_c = false;
+              SequentialTileHighlight.field_l[var8_int].field_e = var28.readString(-82);
+              SequentialTileHighlight.field_l[var8_int].field_c = false;
               if (var28.readUnsignedByte(16711935) == 1) {
-                mi.field_l[var8_int].field_b = var28.readString(-60);
+                SequentialTileHighlight.field_l[var8_int].field_b = var28.readString(-60);
               } else {
-                mi.field_l[var8_int].field_b = null;
+                SequentialTileHighlight.field_l[var8_int].field_b = null;
               }
             }
             var8 = new String[3][var6];
@@ -378,12 +378,12 @@ final class FridgeScreen {
             }
             for (var19 = 0; var19 < var18; var19++) {
               var20 = var28.readUnsignedByte(16711935);
-              var21 = mi.field_l[var20].field_e;
+              var21 = SequentialTileHighlight.field_l[var20].field_e;
               var22 = var28.readLong(-117);
               var24 = var28.position;
               if (var6 > var19) {
                 var8[0][var12] = var21;
-                var9[0][var12] = mi.field_l[var20].field_b;
+                var9[0][var12] = SequentialTileHighlight.field_l[var20].field_b;
                 var35[0][var12] = var22;
                 for (var25 = 0; var25 < var7; var25++) {
                   incrementValue$0 = var15;
@@ -406,10 +406,10 @@ final class FridgeScreen {
                 }
               }
               if (var6 > var14 &&
-                !mi.field_l[var20].field_c) {
-                mi.field_l[var20].field_c = true;
+                !SequentialTileHighlight.field_l[var20].field_c) {
+                SequentialTileHighlight.field_l[var20].field_c = true;
                 var8[2][var14] = var21;
-                var9[2][var14] = mi.field_l[var20].field_b;
+                var9[2][var14] = SequentialTileHighlight.field_l[var20].field_b;
                 var35[2][var14] = var22;
                 var14++;
                 var28.position = var24;
@@ -441,7 +441,7 @@ final class FridgeScreen {
             vc.a((byte) -99);
             return;
           }
-          SpiltMilkEvent.reportClientError(1, "HS1: " + CreatureFeedingTutorialLesson.d((byte) -108), (Throwable) null);
+          SpiltMilkEvent.reportClientError(1, "HS1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -108), (Throwable) null);
           vc.a((byte) -76);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -478,7 +478,7 @@ final class FridgeScreen {
         FridgeCreature var6;
         var5 = BachelorFridge.field_y;
         if (null != this.field_f) {
-          if (this.field_f.b(0) == 0) {
+          if (this.field_f.pollDialogButtonIndex(0) == 0) {
             this.field_f = null;
           }
           return;
@@ -515,7 +515,7 @@ final class FridgeScreen {
                   this.field_m.addLast(new FridgeCreature(new CreatureProfile(CreaturePartTransform.field_a[this.field_i[var3][var4].field_f.field_e]), var3, var4, this.field_i), true);
                   MartyrAnimation.a(3909, var3, this.field_i[var3][var4].field_f.field_e, (FridgeCreature) (this.field_m.beginBackward(6)), var4);
                   Crc32Table.a(9, (byte) 99);
-                  this.field_q.addLast(new FridgeStainPlacement(this.field_i[var3][var4].field_f.field_p, this.field_i[var3][var4].field_f.field_j, DiveBomberAnimation.nextIntBelowBound(6, m.field_a, -2147483648)), true);
+                  this.field_q.addLast(new FridgeStainPlacement(this.field_i[var3][var4].field_f.field_p, this.field_i[var3][var4].field_f.field_j, DiveBomberAnimation.nextIntBelowBound(6, BattleSoundAndDisarmState.field_a, -2147483648)), true);
                   this.field_i[var3][var4].field_f.field_a = false;
                 }
               }
@@ -568,9 +568,9 @@ final class FridgeScreen {
           else {
             if (AttackUpAllAnimation.isAccountBackActionPending(param0 - 29908) &&
               !AccountRequestState.field_a) {
-              this.field_f = new mj(100, 150, 440, 160, DamageEffect.field_i);
+              this.field_f = new SingleButtonNoticeDialog(100, 150, 440, 160, DamageEffect.field_i);
             } else {
-              this.field_f = new mj(100, 150, 440, 160, BacteriumBubbleAnimation.field_o);
+              this.field_f = new SingleButtonNoticeDialog(100, 150, 440, 160, BacteriumBubbleAnimation.field_o);
             }
           }
           Crc32Table.a(37, (byte) -115);

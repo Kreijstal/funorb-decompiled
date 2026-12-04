@@ -7,7 +7,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
     static UiComponent field_k;
     private int field_j;
 
-    final static String a(byte[] param0, boolean param1) {
+    final static String decodeArchiveTextBytes(byte[] param0, boolean param1) {
         RuntimeException var2 = null;
         String stackIn_4_0 = null;
         RuntimeException stackIn_8_0 = null;
@@ -42,7 +42,7 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          FlirtAnimation.a(this.target, 119, param0);
+          FlirtAnimation.writePackedCreatureReference(this.target, 119, param0);
           var3_int = -74 / ((34 - param1) / 58);
           param0.writeByte(this.field_j, 0);
           param0.writeShort(this.field_f, -127);
@@ -372,9 +372,9 @@ final class ChangeCreatureStatOrHealthEffect extends EventEffect {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          fw.field_h[param5] = new CreatureTableEntry(param5, param2, param1, param4, ProceduralTextureMetadata.field_e[param3], param6, param0);
+          FoodDefinitionTableState.field_h[param5] = new CreatureTableEntry(param5, param2, param1, param4, ProceduralTextureMetadata.field_e[param3], param6, param0);
           if (param7 != 29052) {
-            ChangeCreatureStatOrHealthEffect.a((byte[]) null, false);
+            ChangeCreatureStatOrHealthEffect.decodeArchiveTextBytes((byte[]) null, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

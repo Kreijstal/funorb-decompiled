@@ -98,7 +98,7 @@ final class FloodAnimation extends EventAnimation {
             }
           }
           for (var4Lifetime2 = 0; this.field_w > var4Lifetime2; var4Lifetime2++) {
-            var5Lifetime2 = DiveBomberAnimation.nextIntBelowBound(this.field_w, m.field_a, -2147483648);
+            var5Lifetime2 = DiveBomberAnimation.nextIntBelowBound(this.field_w, BattleSoundAndDisarmState.field_a, -2147483648);
             if (var4Lifetime2 != var5Lifetime2) {
               var6 = this.field_v[var4Lifetime2];
               this.field_v[var4Lifetime2] = this.field_v[var5Lifetime2];

@@ -215,9 +215,9 @@ final class FridgeRoutePlanner {
 
     final void queueNextRouteMovement(byte param0) {
         int var3;
-        mc var4;
+        LobbyAcceptActionState var4;
         var3 = BachelorFridge.field_y;
-        var4 = (mc) (this.field_e.beginForward((byte) 90));
+        var4 = (LobbyAcceptActionState) (this.field_e.beginForward((byte) 90));
         var4.unlink(false);
         if (var4.field_f == 8) {
           this.field_o.field_i.addLast(new BacteriumHorizontalSlideAnimation(this.field_o, var4.field_j * -56), true);
@@ -246,7 +246,7 @@ final class FridgeRoutePlanner {
         FridgeRouteNode var2;
         int var3;
         int var4;
-        mc var5;
+        LobbyAcceptActionState var5;
         int var6;
         FridgeRouteNode var8;
         FridgeRouteNode var9;
@@ -258,7 +258,7 @@ final class FridgeRoutePlanner {
           this.field_e = new IntrusiveDeque();
           var3 = this.field_h;
           var4 = this.field_c;
-          var5 = new mc(-1, 0);
+          var5 = new LobbyAcceptActionState(-1, 0);
           while (var2 != null) {
             var4 = var8.field_g;
             var3 = var8.field_k;
@@ -269,23 +269,23 @@ final class FridgeRoutePlanner {
             if (var9.field_k > var3 &&
               var5.field_f != 8) {
               this.field_e.addFirst(-21, var5);
-              var5 = new mc(8, 1);
+              var5 = new LobbyAcceptActionState(8, 1);
               continue;
             }
             if (var9.field_k < var3 &&
               2 != var5.field_f) {
               this.field_e.addFirst(-116, var5);
-              var5 = new mc(2, 1);
+              var5 = new LobbyAcceptActionState(2, 1);
               continue;
             }
             if (var9.field_g > var4) {
               this.field_e.addFirst(-57, var5);
-              var5 = new mc(1, 2);
+              var5 = new LobbyAcceptActionState(1, 2);
               continue;
             }
             if (var9.field_g < var4) {
               this.field_e.addFirst(param0 - 41, var5);
-              var5 = new mc(4, 2);
+              var5 = new LobbyAcceptActionState(4, 2);
               continue;
             }
             var5.field_j = var5.field_j + 1;
@@ -302,7 +302,7 @@ final class FridgeRoutePlanner {
           this.field_e = new IntrusiveDeque();
           var3 = this.field_h;
           var4 = this.field_c;
-          var5 = new mc(-1, 0);
+          var5 = new LobbyAcceptActionState(-1, 0);
           while (var2 != null) {
             var4 = var8.field_g;
             var3 = var8.field_k;
@@ -313,23 +313,23 @@ final class FridgeRoutePlanner {
             if (var12.field_k > var3 &&
               var5.field_f != 8) {
               this.field_e.addFirst(-21, var5);
-              var5 = new mc(8, 1);
+              var5 = new LobbyAcceptActionState(8, 1);
               continue;
             }
             if (var12.field_k < var3 &&
               2 != var5.field_f) {
               this.field_e.addFirst(-116, var5);
-              var5 = new mc(2, 1);
+              var5 = new LobbyAcceptActionState(2, 1);
               continue;
             }
             if (var12.field_g > var4) {
               this.field_e.addFirst(-57, var5);
-              var5 = new mc(1, 2);
+              var5 = new LobbyAcceptActionState(1, 2);
               continue;
             }
             if (var12.field_g < var4) {
               this.field_e.addFirst(param0 - 41, var5);
-              var5 = new mc(4, 2);
+              var5 = new LobbyAcceptActionState(4, 2);
               continue;
             }
             var5.field_j = var5.field_j + 1;

@@ -10,7 +10,7 @@ final class BoardTileChangeSequence extends BoardActionSequence {
     final boolean isFinished(byte param0) {
         int var4 = 0;
         IntPoint var5 = null;
-        mw var6 = null;
+        TileFlameBorderAnimation var6 = null;
         int var7 = BachelorFridge.field_y;
         RasterBuffer.playBattleSound(37, 7758);
         IntPoint[] var8 = this.field_n;
@@ -18,7 +18,7 @@ final class BoardTileChangeSequence extends BoardActionSequence {
         int var3 = -71 % ((param0 - 71) / 47);
         for (var4 = 0; var4 < var8.length; var4++) {
           var5 = var8[var4];
-          var6 = new mw(this.field_o, var5.field_c, var5.field_a);
+          var6 = new TileFlameBorderAnimation(this.field_o, var5.field_c, var5.field_a);
           ((TileEffect) ((Object) var6)).attachTileEffect(0);
           this.field_o.field_h.tiles[var5.field_c][var5.field_a].field_j = 2;
         }

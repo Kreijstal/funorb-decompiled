@@ -27,7 +27,7 @@ final class FridgeFoodTutorialLesson extends TutorialLesson {
     }
 
     final void resetLessonProgress(int param0) {
-        hp.field_a = true;
+        FridgeViewProgressState.field_a = true;
         int var2 = 125 / ((59 - param0) / 33);
         this.showTutorialTip(102);
     }

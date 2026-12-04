@@ -64,7 +64,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
           for (var3 = 0; pt.field_a.length > var3; var3++) {
             var4 = MessageMenuActionCodes.field_l[var3];
             if (var4 >= 0) {
-              if (var4 != fw.field_i.field_g) {
+              if (var4 != FoodDefinitionTableState.field_i.field_g) {
                 var5 = ScavengerSpecial.field_v;
               } else {
                 var5 = NanoGameClock.field_c;
@@ -78,7 +78,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
             var7 = AgeValidator.measureOverlayText(stackIn_12_0, stackIn_13_1, var6);
             var8 = -(var7 >> 1) + ByteArrayPoolSupport.field_a;
             if (var4 >= 0) {
-              if (fw.field_i.field_g == var4) {
+              if (FoodDefinitionTableState.field_i.field_g == var4) {
                 stackIn_18_0 = RisingTileIconEffect.field_j;
               } else {
                 stackIn_18_0 = HomingMissileAnimation.field_x;
@@ -91,7 +91,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
               var2 = var2 + ShieldEvent.field_r;
             }
             if (0 <= var4) {
-              lha.field_b.drawText(var6, var8, var2 + mha.field_g, var5, -1);
+              SlidingFoodIcon.field_b.drawText(var6, var8, var2 + mha.field_g, var5, -1);
               var2 = var2 + (ShieldEvent.field_r + (DraggableWidgetContainer.field_J + BoardView.field_t));
             } else {
               RasterBuffer.field_a.drawText(var6, var8, DirectionalCreatureParticleTrail.field_l + var2, var5, -1);

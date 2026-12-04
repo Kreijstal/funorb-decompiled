@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mc extends IntrusiveNode {
+final class LobbyAcceptActionState extends IntrusiveNode {
     static UiComponent field_g;
     int field_j;
     static String field_i;
@@ -61,7 +61,7 @@ final class mc extends IntrusiveNode {
         }
     }
 
-    mc(int param0, int param1) {
+    LobbyAcceptActionState(int param0, int param1) {
         this.field_f = param0;
         this.field_j = param1;
     }

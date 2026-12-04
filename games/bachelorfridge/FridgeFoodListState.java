@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mda {
+final class FridgeFoodListState {
     static UiComponent field_b;
     static QuickChatParameterType field_a;
     static UiComponent field_c;

@@ -95,7 +95,7 @@ final class GzipDecompressor {
           var3 = 0;
         }
         if (ChatComposerState.field_d == 2 &&
-          !hv.canUsePrivateChat(-19229)) {
+          !PrivateChatRecipientState.canUsePrivateChat(-19229)) {
           var3 = 0;
         }
         if (param1 != 1) {
@@ -107,11 +107,11 @@ final class GzipDecompressor {
               var4_ref_String = BoardChange.field_g.toString();
               var7 = var4_ref_String;
               var7Lifetime2 = var4_ref_String;
-              if (mw.containsCurrentPasswordIgnoringCase(var4_ref_String, -1)) {
+              if (TileFlameBorderAnimation.containsCurrentPasswordIgnoringCase(var4_ref_String, -1)) {
                 var13 = (String) null;
                 var12 = (String) null;
                 ModalDialog.a((String) null, 0, 125, (String) null, qo.field_b, 2);
-                ModalDialog.a((String) null, 0, param1 + 124, (String) null, mi.field_n, 2);
+                ModalDialog.a((String) null, 0, param1 + 124, (String) null, SequentialTileHighlight.field_n, 2);
                 if (var11 != 0) {
                   var5 = ChatComposerState.field_d;
                   if (var5 == 0 &&

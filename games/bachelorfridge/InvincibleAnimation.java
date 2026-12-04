@@ -18,7 +18,7 @@ final class InvincibleAnimation extends EventAnimation {
           if (25 != this.field_l) {
             return false;
           }
-          MusicPatchPcmStream.a(256, -1, 31);
+          MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 31);
           this.d(15084);
           return false;
         }

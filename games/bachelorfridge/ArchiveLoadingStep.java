@@ -15,7 +15,7 @@ final class ArchiveLoadingStep {
             param1 <= SnowAnimation.field_x) {
             param2 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
             param0 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param0, GreenCreatureParticleBurst.field_n, 0);
-            ColorGradientOperator.a(param2, param4, param1, 80, param0);
+            ColorGradientOperator.drawVerticalRasterSpan(param2, param4, param1, 80, param0);
           }
           return;
         }
@@ -24,7 +24,7 @@ final class ArchiveLoadingStep {
           param1 <= SnowAnimation.field_x) {
           param2 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param2, GreenCreatureParticleBurst.field_n, 0);
           param0 = IntHashTable.clampToRange(SpriteTileOperator.field_q, param0, GreenCreatureParticleBurst.field_n, 0);
-          ColorGradientOperator.a(param2, param4, param1, 80, param0);
+          ColorGradientOperator.drawVerticalRasterSpan(param2, param4, param1, 80, param0);
         }
     }
 

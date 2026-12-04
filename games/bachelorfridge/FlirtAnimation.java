@@ -7,12 +7,12 @@ final class FlirtAnimation extends EventAnimation {
     private FlirtEvent field_w;
     static boolean field_y;
 
-    final static void e(int param0) {
+    final static void showRemovedFromLobbyNotice(int param0) {
         String var2 = null;
         if (WhirlpoolDigest.field_b != null) {
           var2 = WhirlpoolDigest.field_b;
           String var1 = var2;
-          rg.a(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var2}, MouseInputHandler.field_a), param0 ^ 9943);
+          LeaderboardRequestAndNoticeState.a(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var2}, MouseInputHandler.field_a), param0 ^ 9943);
           WhirlpoolDigest.field_b = null;
         }
         if (param0 != 9941) {
@@ -34,7 +34,7 @@ final class FlirtAnimation extends EventAnimation {
           if (75 != this.field_l) {
             return false;
           }
-          MusicPatchPcmStream.a(256, -1, 18);
+          MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 18);
           this.g(-1);
           return false;
         }
@@ -160,7 +160,7 @@ final class FlirtAnimation extends EventAnimation {
         }
     }
 
-    final static void a(CreatureRef param0, int param1, PacketBuffer param2) {
+    final static void writePackedCreatureReference(CreatureRef param0, int param1, PacketBuffer param2) {
         if (param1 < 105) {
           return;
         }

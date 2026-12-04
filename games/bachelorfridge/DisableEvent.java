@@ -247,7 +247,7 @@ final class DisableEvent extends SpecialEvent {
             this.writeEventData((byte) 127, (PacketBuffer) null);
           }
           super.writeEventData((byte) -16, param1);
-          FlirtAnimation.a(this.field_q, 107, param1);
+          FlirtAnimation.writePackedCreatureReference(this.field_q, 107, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lca.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -304,7 +304,7 @@ final class DisableEvent extends SpecialEvent {
             if (var1 == null) {
               return true;
             }
-            if (mg.field_m.field_f[var1.field_h] + var1.field_g <= 255) {
+            if (CreatureBounceAnimation.field_m.field_f[var1.field_h] + var1.field_g <= 255) {
               var1 = (PendingFoodItemCount) (FoodBasketItemList.field_d.nextForward(0));
               continue;
             }

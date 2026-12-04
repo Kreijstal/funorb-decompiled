@@ -6,7 +6,7 @@ final class ModalDialogHost extends WidgetWrapper {
     static IntrusiveDeque field_C;
 
     public ModalDialogHost() {
-        super(0, 0, InvincibleAnimation.field_v, mi.field_k, (WidgetRenderer) null, (WidgetListener) null);
+        super(0, 0, InvincibleAnimation.field_v, SequentialTileHighlight.field_k, (WidgetRenderer) null, (WidgetListener) null);
         this.field_D = new IntrusiveDeque();
     }
 

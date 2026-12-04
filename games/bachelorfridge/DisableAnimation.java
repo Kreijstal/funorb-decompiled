@@ -14,13 +14,13 @@ final class DisableAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 < 0) {
           int var2 = -58 / ((71 - param0) / 47);
-          this.f((byte) -85);
+          this.checkDisableCompletionGuard((byte) -85);
           return true;
         }
         if (this.field_l != 25) {
           return false;
         }
-        this.e((byte) -86);
+        this.prepareDisableAnimationEffects((byte) -86);
         return false;
     }
 
@@ -77,7 +77,7 @@ final class DisableAnimation extends EventAnimation {
           }
           if (param0 > -19) {
             var6 = (String) null;
-            DisableAnimation.a((byte) -52, (String) null);
+            DisableAnimation.isPlayerIgnored((byte) -52, (String) null);
           }
           var3 = (nea) (wja.field_m.findFirstByKey((long)var2.hashCode(), (byte) -87));
           while (var3 != null) {
@@ -104,7 +104,7 @@ final class DisableAnimation extends EventAnimation {
         }
     }
 
-    private final void e(byte param0) {
+    private final void prepareDisableAnimationEffects(byte param0) {
         if (param0 < -69) {
           CurvePoint.prepareCreatureEffectApplications(-108, this.field_A, this.screen);
           return;
@@ -113,7 +113,7 @@ final class DisableAnimation extends EventAnimation {
         CurvePoint.prepareCreatureEffectApplications(-108, this.field_A, this.screen);
     }
 
-    private final void f(byte param0) {
+    private final void checkDisableCompletionGuard(byte param0) {
         int var2 = -50 / ((13 - param0) / 40);
     }
 
@@ -147,7 +147,7 @@ final class DisableAnimation extends EventAnimation {
         }
     }
 
-    final static boolean a(byte param0, String param1) {
+    final static boolean isPlayerIgnored(byte param0, String param1) {
         RuntimeException var2 = null;
         String var3 = null;
         boolean stackIn_5_0 = false;

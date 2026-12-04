@@ -159,7 +159,7 @@ final class MusicPatchPcmStream extends PcmStream {
         return this.nextChildStream();
     }
 
-    final static void d(byte param0) {
+    final static void openReportAbusePanel(byte param0) {
         if (param0 < 18) {
           return;
         }
@@ -199,11 +199,11 @@ final class MusicPatchPcmStream extends PcmStream {
     final static void c(int param0) {
         ArrayWidgetContainer.g(param0 - 20756);
         if (param0 != 20757) {
-          MusicPatchPcmStream.b(81);
+          MusicPatchPcmStream.readLocalDisplayName(81);
         }
     }
 
-    final static void b(int param0) {
+    final static void readLocalDisplayName(int param0) {
         CreatureViewerTutorialLesson.field_l = BrickPatternOperator.field_m.readString(76);
         CharSequence var2 = (CharSequence) ((Object) CreatureViewerTutorialLesson.field_l);
         JaggrabDownloader.field_a = HomingMissileSpecial.a(param0 ^ param0, var2);
@@ -233,7 +233,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void playBattleSampleWithGain(int param0, int param1, int param2) {
         if (param1 == -1) {
           ClearPendingPetAttackEffect.playSoundEffectAtVolume(param0, rt.field_a[param2], -31855);
           return;

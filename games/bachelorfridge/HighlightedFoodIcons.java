@@ -41,7 +41,7 @@ final class HighlightedFoodIcons {
             field_a = (Sprite[]) null;
           }
           if (ChatComposerState.field_d == 2 &&
-            !hv.canUsePrivateChat(-19229)) {
+            !PrivateChatRecipientState.canUsePrivateChat(-19229)) {
             if (!BirthDateValidator.a(3, MoveEvent.field_s)) {
               var2 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{AlternateUsernameCredentials.field_k}, ResetSpecial.field_r);
               if (var10 != 0) {

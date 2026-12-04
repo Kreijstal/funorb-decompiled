@@ -8,7 +8,7 @@ final class FlyCaptureAnimation extends AnimationNode {
     static EmailValidationError field_n;
     private boolean field_j;
     private ActorAnimation field_k;
-    private mr field_l;
+    private FlyCaptureFollowupAnimation field_l;
     private boolean field_q;
     static String field_r;
 
@@ -102,7 +102,7 @@ final class FlyCaptureAnimation extends AnimationNode {
         this.field_k = new ActorAnimation(this.field_p, var3);
         this.addChild(27799, this.field_k);
         this.field_j = true;
-        this.field_l = new mr(this.field_p, this.field_o, var3.field_s.tileX, var3.field_s.tileY);
+        this.field_l = new FlyCaptureFollowupAnimation(this.field_p, this.field_o, var3.field_s.tileX, var3.field_s.tileY);
         return false;
     }
 

@@ -45,7 +45,7 @@ final class QueuedByteAndShortPacket extends IntrusiveNode {
             SoftwareRasterizer.setTarget(var12, var7, var8);
             HomingMissileEvent.restoreSavedRasterClipBounds((byte) -121);
             if (param4) {
-              fw.a(param0, WrappedAngleInterpolator.field_i, var9, param2, true, oa.field_Bb, param1);
+              FoodDefinitionTableState.a(param0, WrappedAngleInterpolator.field_i, var9, param2, true, oa.field_Bb, param1);
             } else {
               EmbossOperator.a(param2, (byte) 11, var9, param0, param1, WrappedAngleInterpolator.field_i);
             }

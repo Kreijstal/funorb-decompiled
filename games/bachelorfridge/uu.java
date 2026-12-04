@@ -41,7 +41,7 @@ final class uu extends UiComponent {
           this.field_sb = 402;
           this.field_Ab = param0;
           this.field_Cb = param1;
-          this.field_xb = fw.field_h[this.field_Cb].field_c;
+          this.field_xb = FoodDefinitionTableState.field_h[this.field_Cb].field_c;
           this.field_v = this.b(true);
           this.addChildComponent(-1, new UiComponent("buy", (UiComponent) null, 294, 70, 80, 20, BacteriumVerticalSlideAnimation.field_l));
         } catch (RuntimeException runtimeException) {
@@ -70,7 +70,7 @@ final class uu extends UiComponent {
         TileCaptureFlash.field_g.drawCentred(BacteriumVerticalSlideAnimation.field_l, 334, 84, 16777215, -1);
         WidgetWrapper.field_z.drawCentred(BacteriumVerticalSlideAnimation.field_l, 334, 84, 16204, -1);
         if (ProxySocketConnector.field_f <= 0 &&
-          !fw.field_h[this.field_Cb].field_e) {
+          !FoodDefinitionTableState.field_h[this.field_Cb].field_e) {
           TileCaptureFlash.field_g.drawRightAligned(ActiveBattleScreenState.field_b, 288, 92, 16736256, -1);
         }
         SoftwareRasterizer.drawRectangleBorder(8, 10, 75, 83, 2, 16694784);

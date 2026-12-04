@@ -9,7 +9,7 @@ final class DiveBomberAnimation extends EventAnimation {
     private DiveBomberEvent field_v;
     static PalettedBitmapFont field_w;
 
-    final static Sprite[] a(Sprite[] param0, int param1) {
+    final static Sprite[] expandSpriteFramesToFullSize(Sprite[] param0, int param1) {
         int var3 = 0;
         Sprite[] var2 = null;
         RuntimeException var2_ref = null;
@@ -48,7 +48,7 @@ final class DiveBomberAnimation extends EventAnimation {
         }
     }
 
-    private final void e(byte param0) {
+    private final void spawnDoughnutDrop(byte param0) {
         CreaturePartAnimationReference.findMoveDefinitionById(109, this.field_v.moveId);
         BattleCreature var2 = this.field_v.creature.resolveCreature(36, this.screen.field_h);
         if (param0 != -60) {
@@ -99,7 +99,7 @@ final class DiveBomberAnimation extends EventAnimation {
         }
     }
 
-    final static AccountRequestField e(int param0) {
+    final static AccountRequestField createLoginNameAndPasswordPair(int param0) {
         if (param0 <= 44) {
           field_x = 70;
         }
@@ -119,9 +119,9 @@ final class DiveBomberAnimation extends EventAnimation {
         if (!param0) {
           field_x = 109;
         }
-        if (null != mn.field_l &&
+        if (null != GameChatAndStarterMenuState.field_l &&
           ua.field_b) {
-          mn.field_l.drawBoardMessagePanel((byte) 19);
+          GameChatAndStarterMenuState.field_l.drawBoardMessagePanel((byte) 19);
         }
         if (!ChangeAllCreaturesHealthEffect.d((byte) 81)) {
           if (!MatchResultCreatureEntry.field_h[CreatureType.field_n].field_i) {
@@ -133,7 +133,7 @@ final class DiveBomberAnimation extends EventAnimation {
         }
     }
 
-    private final void g(byte param0) {
+    private final void clearDiveBomberActionOnGuard(byte param0) {
         if (param0 != 23) {
           this.field_v = (DiveBomberEvent) null;
         }
@@ -147,7 +147,7 @@ final class DiveBomberAnimation extends EventAnimation {
         field_y = null;
     }
 
-    final static String f(int param0) {
+    final static String getStartupLoadingMessage(int param0) {
         if (!(SuperSpeedAllEvent.field_r >= 2)) {
           return PerlinNoiseOperator.field_m;
         }
@@ -180,7 +180,7 @@ final class DiveBomberAnimation extends EventAnimation {
 
     final boolean isFinished(byte param0) {
         if (100 == this.field_l) {
-          MusicPatchPcmStream.a(256, -1, 11);
+          MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 11);
           this.field_l = this.field_l - 1;
         }
         int var2 = -109 / ((param0 - 71) / 47);
@@ -191,11 +191,11 @@ final class DiveBomberAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 >= 0) {
           if (this.field_l == 25) {
-            this.e((byte) -60);
-            this.f((byte) 118);
+            this.spawnDoughnutDrop((byte) -60);
+            this.applyDiveBomberImpactEffects((byte) 118);
           }
           if (this.field_l == 15) {
-            MusicPatchPcmStream.a(128, -1, 12);
+            MusicPatchPcmStream.playBattleSampleWithGain(128, -1, 12);
           }
           if (15 <= this.field_l) {
             return false;
@@ -203,7 +203,7 @@ final class DiveBomberAnimation extends EventAnimation {
           this.screen.field_s.shakeBoardOrigin(-1907, 10 + this.field_l);
           return false;
         }
-        this.g((byte) 23);
+        this.clearDiveBomberActionOnGuard((byte) 23);
         return true;
     }
 
@@ -216,7 +216,7 @@ final class DiveBomberAnimation extends EventAnimation {
         }
     }
 
-    private final void f(byte param0) {
+    private final void applyDiveBomberImpactEffects(byte param0) {
         CreatureActor var4 = null;
         int var5 = BachelorFridge.field_y;
         BattleCreature var2 = this.field_v.creature.resolveCreature(53, this.screen.field_h);

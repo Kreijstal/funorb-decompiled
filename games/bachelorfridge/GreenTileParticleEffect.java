@@ -53,7 +53,7 @@ final class GreenTileParticleEffect extends TileEffect {
               ValidationStatusWidget.field_K = false;
               var3_int = 1;
             }
-            lha.drawStartupProgressBar(DiveBomberAnimation.f(param0 - 10284), ArenaBasicsTutorialLesson.field_o, MatchResultAnimation.getAccountAssetsLoadingPercent(false), var3_int != 0, 3);
+            SlidingFoodIcon.drawStartupProgressBar(DiveBomberAnimation.getStartupLoadingMessage(param0 - 10284), ArenaBasicsTutorialLesson.field_o, MatchResultAnimation.getAccountAssetsLoadingPercent(false), var3_int != 0, 3);
           }
           if (param0 != 0) {
             var5 = (java.awt.Canvas) null;

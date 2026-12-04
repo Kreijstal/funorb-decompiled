@@ -122,7 +122,7 @@ final class AgeValidator extends TextFieldValidator {
             stackIn_7_0 = RasterBuffer.field_a.stringWidth(param2);
             return stackIn_7_0;
           }
-          stackIn_5_0 = lha.field_b.stringWidth(param2);
+          stackIn_5_0 = SlidingFoodIcon.field_b.stringWidth(param2);
           return stackIn_5_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

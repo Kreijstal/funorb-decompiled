@@ -66,7 +66,7 @@ final class oe implements so {
           }
           if (0 == var7) {
             if (0 != var6_int) {
-              ColorGradientOperator.a(param0, param1, param5, 117, param4);
+              ColorGradientOperator.drawVerticalRasterSpan(param0, param1, param5, 117, param4);
             }
             return;
           }

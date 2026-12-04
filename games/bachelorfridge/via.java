@@ -104,7 +104,7 @@ final class via implements WidgetRenderer {
         }
         if (!param1) {
           EdgeDetectOperator.field_n = oka.readHuffmanCompressedText(var8, 80, (byte) -68);
-          hv.field_a = null;
+          PrivateChatRecipientState.field_a = null;
           return new LobbyChatEntry(param1);
         }
         var5 = var8.readUnsignedShort((byte) 123);
@@ -116,13 +116,13 @@ final class via implements WidgetRenderer {
           } else {
             stackIn_25_0 = null;
           }
-          hv.field_a = stackIn_25_0;
+          PrivateChatRecipientState.field_a = stackIn_25_0;
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
           SpiltMilkEvent.reportClientError(1, "CC1", (Throwable) ((Object) var6));
           EdgeDetectOperator.field_n = null;
-          hv.field_a = null;
+          PrivateChatRecipientState.field_a = null;
           return new LobbyChatEntry(param1);
         }
         return new LobbyChatEntry(param1);

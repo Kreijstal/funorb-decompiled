@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hv {
+final class PrivateChatRecipientState {
     static int[] field_a;
 
     final static boolean canUsePrivateChat(int param0) {

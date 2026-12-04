@@ -26,7 +26,7 @@ final class PlaceCreatureEffect extends EventEffect {
     final void write(PacketBuffer param0, byte param1) {
         try {
           super.write(param0, (byte) 100);
-          FlirtAnimation.a(this.target, 109, param0);
+          FlirtAnimation.writePackedCreatureReference(this.target, 109, param0);
           param0.writeByte(this.field_l, 0);
           int var3_int = -63 % ((param1 - 34) / 58);
           param0.writeByte(this.field_m, 0);

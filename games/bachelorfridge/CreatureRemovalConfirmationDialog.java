@@ -48,7 +48,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
           }
           SuperSpeedAllSpecial.makeQuickChatPlaceholder(0, var4);
           var13 = (BitmapFont) null;
-          mj.field_k = RisingStatusIconEffect.a(1513239, 1513239, 0, 1127256, 65793, 8947848, -24, (BitmapFont) null, 4020342, 2245737, 5138823, 65793, 65793);
+          SingleButtonNoticeDialog.field_k = RisingStatusIconEffect.a(1513239, 1513239, 0, 1127256, 65793, 8947848, -24, (BitmapFont) null, 4020342, 2245737, 5138823, 65793, 65793);
           RestoreOriginalTileChange.field_p = RisingStatusIconEffect.a(0, 0, 16764006, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
           DirectionalCreatureParticleBurst.field_i = RisingStatusIconEffect.a(0, 0, 16777215, 0, 0, 0, -24, param0, 0, 0, 0, 0, 0);
           var5 = SoftwareRasterizer.field_i;
@@ -64,7 +64,7 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
             SoftwareRasterizer.drawVerticalLine(var8, var8 + 1, 14 - (var8 << 1), 16777215);
           }
           SoftwareRasterizer.setTarget(var17, var5, var6);
-          BattleResultsTutorialLesson.field_m = CreatureActor.buildQuickChatCategoryMenu(mj.field_k, var4, RestoreOriginalTileChange.field_p, DirectionalCreatureParticleBurst.field_i, false);
+          BattleResultsTutorialLesson.field_m = CreatureActor.buildQuickChatCategoryMenu(SingleButtonNoticeDialog.field_k, var4, RestoreOriginalTileChange.field_p, DirectionalCreatureParticleBurst.field_i, false);
           QuickChatMenuRoot.field_a.children = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -189,11 +189,11 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
         }
     }
 
-    private final void a(byte param0) {
+    private final void addCreatureRemovalButtons(byte param0) {
         int var2 = 35 % ((15 - param0) / 49);
         this.field_a.children = null;
-        this.a(OneSpecial.field_s, 40, -4586, 72, 334, 260);
-        this.a(BananarangSpecial.field_s, 40, -4586, 72, 334, 366);
+        this.addDialogButton(OneSpecial.field_s, 40, -4586, 72, 334, 260);
+        this.addDialogButton(BananarangSpecial.field_s, 40, -4586, 72, 334, 366);
     }
 
     public static void clearCreatureDialogResources(int param0) {
@@ -210,31 +210,31 @@ final class CreatureRemovalConfirmationDialog extends FramedMessageDialog {
         try {
           this.field_j = param4 ? true : false;
           this.field_h = param5;
-          this.a((byte) 82);
+          this.addCreatureRemovalButtons((byte) 82);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "gaa.<init>(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + param4 + ',' + (param5 != null ? "{...}" : "null") + ')');
         }
     }
 
-    final void e(int param0) {
+    final void drawCreatureRemovalConfirmation(int param0) {
         NoEffectSpecialEvent.field_r.draw(this.field_g, this.field_f);
         SoftwareRasterizer.fillRoundedRectangleAlpha(this.field_g + 40, this.field_f + 20, this.field_d - 110, this.field_c - 30, 20, 65793, 64);
         this.field_h.field_v.drawCreature(false, false, 2048, 2048, param0, -28, 256, 230, 150);
         if (this.field_j) {
           ColorizeOperator.a(1, 14, 300, 16777215, this.field_f + 10, 300, 65793, true, qi.field_a, 0, this.field_g + 54);
-          BacteriumVerticalStepAnimation.a(284, (byte) -56, 310, 16777215, FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_g.field_o.field_h}, MultiplayerAccessMessages.field_o), 65793);
+          BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(284, (byte) -56, 310, 16777215, FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{this.field_h.field_g.field_o.field_h}, MultiplayerAccessMessages.field_o), 65793);
           EventAnimation.field_r.draw(244, 330);
-          BacteriumVerticalStepAnimation.a(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);
+          BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);
           EventAnimation.field_r.draw(350, 330);
-          BacteriumVerticalStepAnimation.a(356, (byte) -65, 402, 16777215, BananarangSpecial.field_s, 65793);
+          BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(356, (byte) -65, 402, 16777215, BananarangSpecial.field_s, 65793);
           return;
         }
         ColorizeOperator.a(1, 14, 300, 16777215, this.field_f + 16, 300, 65793, true, FishRainEvent.field_r, 0, this.field_g + 54);
-        BacteriumVerticalStepAnimation.a(284, (byte) -95, 310, 16777215, us.field_a, 65793);
+        BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(284, (byte) -95, 310, 16777215, us.field_a, 65793);
         EventAnimation.field_r.draw(244, 330);
-        BacteriumVerticalStepAnimation.a(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);
+        BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(356, (byte) -111, 298, !this.field_j ? 8421504 : 16777215, OneSpecial.field_s, 65793);
         EventAnimation.field_r.draw(350, 330);
-        BacteriumVerticalStepAnimation.a(356, (byte) -65, 402, 16777215, BananarangSpecial.field_s, 65793);
+        BacteriumVerticalStepAnimation.drawCenteredShadowedCaption(356, (byte) -65, 402, 16777215, BananarangSpecial.field_s, 65793);
     }
 
     static {

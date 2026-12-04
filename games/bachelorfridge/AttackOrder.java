@@ -563,7 +563,7 @@ final class AttackOrder extends CreatureOrder {
               if ((1 << ActiveBattleScreenState.field_c.field_h.playerCount) - 1 == (1 << ActiveBattleScreenState.field_c.field_n | ActiveBattleScreenState.field_c.field_V)) {
                 ArenaBoardLayout.field_k[12] = MissileLaunchTileReveal.field_k;
               } else {
-                ArenaBoardLayout.field_k[12] = mw.field_g;
+                ArenaBoardLayout.field_k[12] = TileFlameBorderAnimation.field_g;
               }
             }
           } else {

@@ -93,10 +93,10 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
         }
     }
 
-    private final int c(boolean param0) {
+    private final int getInterpolatedVerticalStepOffset(boolean param0) {
         int discarded$0 = 0;
         if (!param0) {
-          discarded$0 = this.c(false);
+          discarded$0 = this.getInterpolatedVerticalStepOffset(false);
         }
         return (int)((double)this.field_g * this.field_l) + this.field_k;
     }
@@ -104,7 +104,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
     final boolean advanceBacteriumAnimation(boolean param0) {
         int fieldTemp$1 = this.field_g + 1;
         this.field_g = this.field_g + 1;
-        if (fieldTemp$1 <= this.c((byte) 68) &&
+        if (fieldTemp$1 <= this.getBacteriumStepWaveAmount((byte) 68) &&
           this.field_o != 0) {
           if (this.field_g == 1) {
             this.field_f.field_l = this.field_f.field_l + this.field_o / 39;
@@ -113,14 +113,14 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
           if (!param0) {
             field_n = (Random) null;
           }
-          this.field_f.field_k = this.c(param0);
+          this.field_f.field_k = this.getInterpolatedVerticalStepOffset(param0);
           return false;
         }
-        this.c(39);
+        this.snapBacteriumToTilePosition(39);
         return true;
     }
 
-    private final void c(int param0) {
+    private final void snapBacteriumToTilePosition(int param0) {
         if (param0 != 39) {
           field_n = (Random) null;
         }
@@ -128,7 +128,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
         this.field_f.field_k = this.field_f.getTileScreenY(true);
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, String param4, int param5) {
+    final static void drawCenteredShadowedCaption(int param0, byte param1, int param2, int param3, String param4, int param5) {
         try {
           param2 = param2 - (WidgetWrapper.field_z.stringWidth(param4) >> 1);
           if (param1 > -44) {
@@ -166,7 +166,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
         }
     }
 
-    private final int c(byte param0) {
+    private final int getBacteriumStepWaveAmount(byte param0) {
         int var2 = -128 / ((-37 - param0) / 58);
         return (int)((double)Math.abs(this.field_o) * 20.0) / 39;
     }
@@ -176,7 +176,7 @@ final class BacteriumVerticalStepAnimation extends BacteriumAnimation {
           this.field_o = param1;
           this.field_f = param0;
           this.field_k = this.field_f.field_k;
-          this.field_l = (double)this.field_o / (double)this.c((byte) 107);
+          this.field_l = (double)this.field_o / (double)this.getBacteriumStepWaveAmount((byte) 107);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "laa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

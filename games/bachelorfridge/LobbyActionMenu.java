@@ -172,7 +172,7 @@ final class LobbyActionMenu extends UiComponent {
           CartoonExplosionAnimation.field_g = param5;
           BattleSpriteParticle.field_u = param1;
           ScavengerSpecial.field_s = param10;
-          md.field_p = param11;
+          FridgeFoodInstructionText.field_p = param11;
           BattleParticle.field_f = param4;
           if (!param9) {
             return;
@@ -190,15 +190,15 @@ final class LobbyActionMenu extends UiComponent {
           QuickChatCategoryArchive.field_d[2] = FullscreenFocusCanvas.field_c;
           QuickChatCategoryArchive.field_d[3] = BacteriumAnimation.field_h;
           QuickChatCategoryArchive.field_d[1] = oja.field_d;
-          tv.field_o = new UiComponent(0L, (UiComponent) null);
+          CreatureMovementDefinition.field_o = new UiComponent(0L, (UiComponent) null);
           MembershipBenefitsCaptionState.field_a = new UiComponent(0L, iia.field_m, DelayedGamePacket.field_j);
-          oca.field_n = new UiComponent(0L, GameConnectionBootstrap.field_a, tv.field_m);
+          oca.field_n = new UiComponent(0L, GameConnectionBootstrap.field_a, CreatureMovementDefinition.field_m);
           LocalizedTextResources.field_m = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), MatchResultBattleUpdate.field_k, MoveEventAnimation.field_y);
-          tv.field_o.addChildComponent(-1, MembershipBenefitsCaptionState.field_a);
+          CreatureMovementDefinition.field_o.addChildComponent(-1, MembershipBenefitsCaptionState.field_a);
           if (IntrusiveDeque.field_c) {
-            tv.field_o.addChildComponent(-1, oca.field_n);
+            CreatureMovementDefinition.field_o.addChildComponent(-1, oca.field_n);
           }
-          tv.field_o.addChildComponent(-1, LocalizedTextResources.field_m);
+          CreatureMovementDefinition.field_o.addChildComponent(-1, LocalizedTextResources.field_m);
           LocalizedTextResources.field_m.field_wb.inheritComponentStyle(qs.field_m, 11);
           LocalizedTextResources.field_m.field_wb.field_Y = 1;
           var23 = LocalizedTextResources.field_m.field_wb;
@@ -206,7 +206,7 @@ final class LobbyActionMenu extends UiComponent {
           var24.field_N = 1;
           ArenaBasicsTutorialLesson.field_m = new UiComponent(0L, qs.field_m);
           ArenaBasicsTutorialLesson.field_m.field_N = 1;
-          mc.field_g = new UiComponent(0L, LobbyEntryStyleAndIconState.field_a, pja.field_f.toUpperCase());
+          LobbyAcceptActionState.field_g = new UiComponent(0L, LobbyEntryStyleAndIconState.field_a, pja.field_f.toUpperCase());
           BoardTile.field_f = new UiComponent(0L, p.field_o, IceTrayTopSpriteState.field_b.toUpperCase());
           nea.field_yb = new UiComponent(0L, SlowAllAnimation.field_v);
           MartyrDefeatAnimation.field_m = new UiComponent(0L, iia.field_m, MoveDefinition.field_e);
@@ -225,7 +225,7 @@ final class LobbyActionMenu extends UiComponent {
           if (!IntrusiveDeque.field_c) {
             stackIn_9_0 = null;
             stackIn_9_1 = null;
-            stackIn_9_4 = mg.field_o;
+            stackIn_9_4 = CreatureBounceAnimation.field_o;
           } else {
             stackIn_9_0 = null;
             stackIn_9_1 = null;
@@ -264,7 +264,7 @@ final class LobbyActionMenu extends UiComponent {
           StampedeSpecial.field_t = new UiComponent(0L, qs.field_m);
           StampedeSpecial.field_t.field_N = 1;
           FlirtEvent.field_t = new UiComponent(0L, iia.field_m, DelayedGamePacket.field_j);
-          DirectionalCreatureParticleSweep.field_q = new UiComponent(0L, GameConnectionBootstrap.field_a, tv.field_m);
+          DirectionalCreatureParticleSweep.field_q = new UiComponent(0L, GameConnectionBootstrap.field_a, CreatureMovementDefinition.field_m);
           SnowEvent.field_q = new VerticalScrollPane(0L, new UiComponent(0L, (UiComponent) null), MatchResultBattleUpdate.field_k, MoveEventAnimation.field_y);
           ByteStorage.field_f.addChildComponent(-1, StampedeSpecial.field_t);
           ByteStorage.field_f.addChildComponent(-1, FlirtEvent.field_t);
@@ -369,7 +369,7 @@ final class LobbyActionMenu extends UiComponent {
           CreatureFoodSlotEntry.field_g.addChildComponent(-1, PlayerContextMenu.field_i);
           CreatureFoodSlotEntry.field_g.addChildComponent(-1, PlaceCreatureEffect.field_j);
           CreatureFoodSlotEntry.field_g.addChildComponent(-1, VerticalScrollbar.field_yb);
-          FridgeInterface.field_f = new UiComponent(0L, mda.field_c, VerticalGradientOperator.field_l.toUpperCase());
+          FridgeInterface.field_f = new UiComponent(0L, FridgeFoodListState.field_c, VerticalGradientOperator.field_l.toUpperCase());
           FloatingNotice.field_h = new UiComponent(0L, sn.field_l, HomingMissileEvent.field_t.toUpperCase());
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

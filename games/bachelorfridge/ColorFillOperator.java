@@ -101,7 +101,7 @@ final class ColorFillOperator extends TextureOperator {
         stackIn_15_3 = 15;
         stackIn_15_4 = var2;
         stackIn_15_5 = vc.field_a;
-        stackIn_16_6 = (md.field_l <= 50) ? false : true;
+        stackIn_16_6 = (FridgeFoodInstructionText.field_l <= 50) ? false : true;
         CreaturePartTransform.a(stackIn_13_0, stackIn_15_1, stackIn_15_2, stackIn_15_3, stackIn_15_4 != 0, stackIn_15_5, stackIn_16_6, param1, 0, true, 109, 11);
         if (TextFieldValidator.field_f) {
           StandardContentDialog.field_fb.writeCipheredByte(57, (byte) 100);
@@ -149,7 +149,7 @@ final class ColorFillOperator extends TextureOperator {
           PasswordMaskedTextRenderer.field_v = false;
         }
         if (CreatureType.field_n <= 2) {
-          hp.field_a = false;
+          FridgeViewProgressState.field_a = false;
         }
         if (CreatureType.field_n <= 7) {
           MartyrAnimation.field_x = false;

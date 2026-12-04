@@ -71,7 +71,7 @@ final class FridgeCreature extends IntrusiveNode {
           }
           var7_int = this.field_g.field_o.field_c[-2 + 3 * var6];
           if (var6 >= 5 - var5) {
-            return fw.field_h[var7_int].field_g.field_b;
+            return FoodDefinitionTableState.field_h[var7_int].field_g.field_b;
           }
           return var7_int;
         }
@@ -81,7 +81,7 @@ final class FridgeCreature extends IntrusiveNode {
         var6Lifetime1 = var9;
         while (var9 < var4Lifetime1) {
           if (!this.field_g.field_g[-2 + var9]) {
-            var7 = fw.field_h[this.field_g.field_o.field_c[-2 + var9]];
+            var7 = FoodDefinitionTableState.field_h[this.field_g.field_o.field_c[-2 + var9]];
             return var7.field_g.field_b;
           }
           var9++;
@@ -217,7 +217,7 @@ final class FridgeCreature extends IntrusiveNode {
           this.field_i.addLast(new BacteriumFoodContactAnimation(this, this.field_m[this.field_u][this.field_l].field_f), true);
           this.field_i.addLast(new BacteriumBubbleAnimation(this, true), true);
           this.field_y = -1;
-          HailAnimation.a(this.field_m[this.field_u][this.field_l].field_f, this, 89);
+          HailAnimation.sendPlaceFoodAction(this.field_m[this.field_u][this.field_l].field_f, this, 89);
           this.field_v = this.field_g.createCreatureModel((byte) -108);
           this.field_m[this.field_u][this.field_l].field_f.field_a = false;
         }

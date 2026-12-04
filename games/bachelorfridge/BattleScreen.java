@@ -2257,7 +2257,7 @@ final class BattleScreen extends BattleScreenBase {
     private final void confirmMovementTarget(byte param0) {
         CreatureActor var3;
         int var4;
-        tv var5;
+        CreatureMovementDefinition var5;
         int var6;
         int var7;
         int var8;
@@ -2278,7 +2278,7 @@ final class BattleScreen extends BattleScreenBase {
           this.field_H >= 0 &&
           this.field_h.height > this.field_H) {
           var4 = var3.field_s.getBaseMovementRange((byte) 127);
-          var5 = (tv) (WhirlpoolDigest.field_e[var9.moveId]);
+          var5 = (CreatureMovementDefinition) (WhirlpoolDigest.field_e[var9.moveId]);
           if (param0 <= 103) {
             this.beginAttackOrder(102, -121);
           }
@@ -2559,7 +2559,7 @@ final class BattleScreen extends BattleScreenBase {
 
     final void beginMoveOrder(byte param0, int param1) {
         boolean discarded$0 = false;
-        tv var4 = null;
+        CreatureMovementDefinition var4 = null;
         if (this.field_P != null) {
           if (!this.isCreatureOwnedLocally(this.field_P.field_s, (byte) 19) ||
             this.field_P.field_s.hasStatus(8, (byte) 55)) {
@@ -2573,7 +2573,7 @@ final class BattleScreen extends BattleScreenBase {
             discarded$0 = this.hasPointerMovedPastClickThreshold(107);
           }
           this.field_db = param1;
-          var4 = (tv) (CreaturePartAnimationReference.findMoveDefinitionById(-113, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
+          var4 = (CreatureMovementDefinition) (CreaturePartAnimationReference.findMoveDefinitionById(-113, this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]]));
           this.field_P.queueFloatingCreatureText(16776960, 89, var4.name);
           this.field_Z = (CreatureOrder) ((Object) new MoveOrder(this.field_P.field_s.field_o.field_g.field_b[this.field_P.field_s.field_m[this.field_db]], this.field_P.field_s));
           return;

@@ -41,7 +41,7 @@ abstract class IconButtonMenuScreen extends GameMenuScreen {
         String var27 = null;
         var26 = BachelorFridge.field_y;
         try {
-          var27 = param3.a((byte) 37);
+          var27 = param3.getMoveName((byte) 37);
           var11 = param3.description;
           stackIn_4_0 = (param3.kind != 1) ? 0 : 1;
           var12 = stackIn_4_0;
@@ -151,10 +151,10 @@ abstract class IconButtonMenuScreen extends GameMenuScreen {
           IconButtonMenuScreen.drawMoveTooltip(49, true, -128, (MoveDefinition) null, 0, 127, 48, false, -0.8479634019263611);
         }
         DirectionalCreatureSpriteReveal.field_m.closeAllDialogs((byte) -66);
-        if (null == hp.field_d) {
-          hp.field_d = new ProgressDialog(DirectionalCreatureSpriteReveal.field_m, AnimationNode.field_i);
+        if (null == FridgeViewProgressState.field_d) {
+          FridgeViewProgressState.field_d = new ProgressDialog(DirectionalCreatureSpriteReveal.field_m, AnimationNode.field_i);
         }
-        DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (hp.field_d), (byte) 111);
+        DirectionalCreatureSpriteReveal.field_m.showDialog((UiWidget) (FridgeViewProgressState.field_d), (byte) 111);
     }
 
     void drawMenuButton(boolean param0, int param1, int param2) {

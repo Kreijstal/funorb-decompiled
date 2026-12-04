@@ -15,7 +15,7 @@ class pu extends LobbyListAndActionState {
     }
 
     final static void a(ResourceArchive param0, ResourceArchive param1, int param2, ResourceArchive param3, ResourceArchive param4) {
-        db.field_a = param1;
+        StartupArchiveState.field_a = param1;
         if (param2 != -21201) {
           return;
         }

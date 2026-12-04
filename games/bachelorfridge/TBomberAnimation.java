@@ -127,7 +127,7 @@ final class TBomberAnimation extends EventAnimation {
             return stackIn_23_0;
           }
           if (var2_int == 11) {
-            stackIn_43_0 = ClamsEvent.a(-1547040176, param1);
+            stackIn_43_0 = ClamsEvent.decodeClearPendingPetAttackEffect(-1547040176, param1);
             return stackIn_43_0;
           }
           if (12 == var2_int) {

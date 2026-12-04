@@ -58,7 +58,7 @@ final class IndexedBattleSoundAction extends AnimationNode {
             ProceduralTextureGraph.field_t > var5) {
             var10_int = AccountRequestState.a(var8_ref_gs.field_p, 26291);
             if (var10_int <= var8_ref_gs.getChatDisplayPriority((byte) 122) && (var8_ref_gs.field_i ||
-              !DisableAnimation.a((byte) 5, var8_ref_gs.field_g))) {
+              !DisableAnimation.isPlayerIgnored((byte) 5, var8_ref_gs.field_g))) {
               var9 = 1;
             }
           }
@@ -256,7 +256,7 @@ final class IndexedBattleSoundAction extends AnimationNode {
     }
 
     final boolean isFinished(byte param0) {
-        MusicPatchPcmStream.a(this.field_j, -1, this.field_k);
+        MusicPatchPcmStream.playBattleSampleWithGain(this.field_j, -1, this.field_k);
         int var2 = 27 % ((71 - param0) / 47);
         return true;
     }
@@ -270,14 +270,14 @@ final class IndexedBattleSoundAction extends AnimationNode {
     }
 
     final static void createFoodListViewport(int param0) {
-        mda.field_b.setBounds(100 * FridgeCreature.field_q[BananarangAnimation.field_Q].field_d, 31407, 400, 105, 350);
+        FridgeFoodListState.field_b.setBounds(100 * FridgeCreature.field_q[BananarangAnimation.field_Q].field_d, 31407, 400, 105, 350);
         if (param0 > 6) {
-          RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
+          RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", FridgeFoodListState.field_b, ScoringTileFlash.field_j, nha.field_e);
           RasterBuffer.field_d.layoutTwoAxisScrollPane(0, 155, false, 19, 298, 20, 406);
           return;
         }
         field_l = (String) null;
-        RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
+        RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", FridgeFoodListState.field_b, ScoringTileFlash.field_j, nha.field_e);
         RasterBuffer.field_d.layoutTwoAxisScrollPane(0, 155, false, 19, 298, 20, 406);
     }
 

@@ -49,13 +49,13 @@ final class RatedQueueAndKeyboardState {
             }
             IntHashTable.field_c = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[1], 256, 96);
             sla.field_a = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[5], 256, 96);
-            m.field_b = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[4], 256, 96);
+            BattleSoundAndDisarmState.field_b = PcmSampleStream.createWithVolume(HslAdjustOperator.field_m[4], 256, 96);
             IntHashTable.field_c.setLoopCount(-1);
             sla.field_a.setLoopCount(-1);
-            m.field_b.setLoopCount(-1);
+            BattleSoundAndDisarmState.field_b.setLoopCount(-1);
             ofa.a(0, IntHashTable.field_c);
             ofa.a(~param1, sla.field_a);
-            ofa.a(0, m.field_b);
+            ofa.a(0, BattleSoundAndDisarmState.field_b);
             if (param1 == -1) {
               return;
             }

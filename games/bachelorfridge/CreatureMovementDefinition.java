@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class tv extends MoveDefinition {
+final class CreatureMovementDefinition extends MoveDefinition {
     static String field_n;
     static String field_p;
     static UiComponent field_o;
@@ -17,7 +17,7 @@ final class tv extends MoveDefinition {
         field_n = null;
     }
 
-    tv(int param0, int param1, int param2, String param3, String param4, int param5, int param6) {
+    CreatureMovementDefinition(int param0, int param1, int param2, String param3, String param4, int param5, int param6) {
         super(2, param0, param1, param2, param5, param6);
         try {
           this.description = param4;

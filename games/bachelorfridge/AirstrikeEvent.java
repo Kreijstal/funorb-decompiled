@@ -18,22 +18,22 @@ final class AirstrikeEvent extends SpecialEvent {
           if (sla.field_a != null) {
             ModalDialogHost.a(true, sla.field_a);
           }
-          if (null != m.field_b) {
-            ModalDialogHost.a(true, m.field_b);
+          if (null != BattleSoundAndDisarmState.field_b) {
+            ModalDialogHost.a(true, BattleSoundAndDisarmState.field_b);
           }
           var1 = -27 % ((param0 + 33) / 39);
           return;
         }
         if (sla.field_a == null) {
-          if (null != m.field_b) {
-            ModalDialogHost.a(true, m.field_b);
+          if (null != BattleSoundAndDisarmState.field_b) {
+            ModalDialogHost.a(true, BattleSoundAndDisarmState.field_b);
           }
           var1Lifetime1 = -27 % ((param0 + 33) / 39);
           return;
         }
         ModalDialogHost.a(true, sla.field_a);
-        if (null != m.field_b) {
-          ModalDialogHost.a(true, m.field_b);
+        if (null != BattleSoundAndDisarmState.field_b) {
+          ModalDialogHost.a(true, BattleSoundAndDisarmState.field_b);
         }
         var1Lifetime2 = -27 % ((param0 + 33) / 39);
         return;

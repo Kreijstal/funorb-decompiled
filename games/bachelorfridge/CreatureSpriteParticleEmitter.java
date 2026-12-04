@@ -122,9 +122,9 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
             }
           }
           stackIn_40_0 = (VerticalScrollPane) (param0);
-          stackIn_40_1 = 4 + rg.field_h * 2;
+          stackIn_40_1 = 4 + LeaderboardRequestAndNoticeState.field_h * 2;
           stackIn_40_2 = 2;
-          stackIn_40_3 = (rg.field_h * 4 + 8) * param4;
+          stackIn_40_3 = (LeaderboardRequestAndNoticeState.field_h * 4 + 8) * param4;
           stackIn_41_4 = (QuickChatAndRetryState.field_m == param0);
           stackIn_44_0 = (!((VerticalScrollPane) (Object) stackIn_40_0).handleVerticalScrollInput(stackIn_40_1, stackIn_40_2, stackIn_40_3, stackIn_41_4, param3, true)) ? 0 : 1;
           var9Lifetime1 = stackIn_44_0;
@@ -222,7 +222,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                     var12.field_Fb.field_Z = SpriteState.field_r;
                   } else {
                     var12.field_Ib.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var20}, HailSpecial.field_p);
-                    var12.field_Fb.field_Z = mc.field_i;
+                    var12.field_Fb.field_Z = LobbyAcceptActionState.field_i;
                     var12.field_Db.field_Z = MemberAccessMessages.field_b;
                   }
                 } else {
@@ -236,7 +236,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                 LabeledWidgetContainer.field_F != var12.field_Eb) {
                 if (var12.field_Fb.field_Z != null) {
                   var26 = var12.field_Fb.measurePreferredWidth(-1) + AxisScrollbar.field_Bb * 2;
-                  var12.field_Fb.setBounds(rg.field_h, 31407, var26, var25_int, var19);
+                  var12.field_Fb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, var26, var25_int, var19);
                   var25_int = var25_int + var26;
                 }
                 if (null != var12.field_Db.field_Z) {
@@ -245,12 +245,12 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   } else {
                     var26Lifetime2 = var12.field_Db.measurePreferredWidth(-1) + AxisScrollbar.field_Bb * 2;
                   }
-                  var12.field_Db.setBounds(rg.field_h, 31407, var26Lifetime2, var25_int, var19);
+                  var12.field_Db.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, var26Lifetime2, var25_int, var19);
                   var25_int = var25_int + var26Lifetime2;
                 }
               }
               stackIn_95_0 = var12.field_Ib;
-              stackIn_95_1 = rg.field_h;
+              stackIn_95_1 = LeaderboardRequestAndNoticeState.field_h;
               stackIn_95_2 = param2 + 31407;
               stackIn_95_3 = var12.field_sb;
               if (!IntrusiveDeque.field_c) {
@@ -260,7 +260,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
               }
               ((UiComponent) (Object) stackIn_95_0).setBounds(stackIn_95_1, stackIn_95_2, stackIn_95_3 - stackIn_96_4 - var25_int, var25_int, var19);
               var12.field_Bb.field_Z = Integer.toString(var12.field_Jb);
-              var12.field_Bb.setBounds(rg.field_h, param2 + 31407, 40, -40 + var12.field_sb, var19);
+              var12.field_Bb.setBounds(LeaderboardRequestAndNoticeState.field_h, param2 + 31407, 40, -40 + var12.field_sb, var19);
               if (var12.field_Ib.field_T &&
                 var22 != 0) {
                 MusicPatchPcmStream.field_m = var12.field_Nb;
@@ -275,7 +275,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                   MusicPatchPcmStream.field_m = SuperSpeedAllAnimation.field_y[var12.field_Kb];
                 }
               }
-              var19 = var19 + rg.field_h;
+              var19 = var19 + LeaderboardRequestAndNoticeState.field_h;
             }
             var23 = GzipDecompressor.a(var20, var12.field_yb, -1);
             var24 = var23;
@@ -286,8 +286,8 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
               var24_intLifetime1 = var12.field_vb.field_jb.lineCount(var23, -AxisScrollbar.field_Bb - AxisScrollbar.field_Bb + var12.field_sb);
               var12.field_vb.field_Z = var23;
               var12.field_vb.field_cb = 256 * var12.field_Mb / DiveBomberAnimation.field_x;
-              var12.field_vb.setBounds(rg.field_h * var24_intLifetime1, 31407, -(AxisScrollbar.field_Bb * 2) + var12.field_sb, AxisScrollbar.field_Bb, var19);
-              var19 = var19 + var24_intLifetime1 * rg.field_h;
+              var12.field_vb.setBounds(LeaderboardRequestAndNoticeState.field_h * var24_intLifetime1, 31407, -(AxisScrollbar.field_Bb * 2) + var12.field_sb, AxisScrollbar.field_Bb, var19);
+              var19 = var19 + var24_intLifetime1 * LeaderboardRequestAndNoticeState.field_h;
             }
             if (var9Lifetime1 == 0) {
               var12.field_hb = var19 - var12.field_p;

@@ -24,13 +24,13 @@ final class SetFriendlyEffect extends EventEffect {
           }
           var3_int = 0;
           var4 = HailSpecial.field_s;
-          while (mj.field_h.length > var3_int) {
+          while (SingleButtonNoticeDialog.field_h.length > var3_int) {
             var5 = LobbyConnectionMessages.field_l[var3_int];
             if (0 > var5) {
               var4 = var4 + FlyAnimation.field_z;
             } else {
-              var6 = FreezerPadlockSprite.measureMenuTextWidth(true, -103, mj.field_h[var3_int]);
-              var7 = mg.field_k - (var6 >> 1);
+              var6 = FreezerPadlockSprite.measureMenuTextWidth(true, -103, SingleButtonNoticeDialog.field_h[var3_int]);
+              var7 = CreatureBounceAnimation.field_k - (var6 >> 1);
               var4 = var4 + BagAndTileDropSprites.field_d;
               if (SleepAnimation.containsPointInRectangle((um.field_d << 1) + DialogMessagePane.field_D, param1, (CreatureSpriteParticleEmitter.field_k << 1) + var6, 1, var7 - CreatureSpriteParticleEmitter.field_k, var4, param0)) {
                 stackIn_8_0 = var5;
@@ -61,7 +61,7 @@ final class SetFriendlyEffect extends EventEffect {
     final void write(PacketBuffer param0, byte param1) {
         try {
           super.write(param0, (byte) -123);
-          FlirtAnimation.a(this.target, 117, param0);
+          FlirtAnimation.writePackedCreatureReference(this.target, 117, param0);
           param0.writeByte(this.field_j, 0);
           int var3_int = -78 / ((34 - param1) / 58);
         } catch (RuntimeException runtimeException) {

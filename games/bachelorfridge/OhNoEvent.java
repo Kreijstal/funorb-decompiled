@@ -64,7 +64,7 @@ final class OhNoEvent extends SpecialEvent {
         GasCloudEvent.field_q = null;
         KaleidoscopeOperator.field_k = null;
         FridgeRoutePlanner.field_k = null;
-        hp.field_b = null;
+        FridgeViewProgressState.field_b = null;
         nha.field_a = null;
         StripedProgressWidget.field_F = null;
         sia.field_g = null;
@@ -93,7 +93,7 @@ final class OhNoEvent extends SpecialEvent {
           FreezerAssetLoader.field_l = null;
           CurryArenaTheme.field_g = null;
           CreatureActionPanelState.field_l = null;
-          fw.field_f = null;
+          FoodDefinitionTableState.field_f = null;
           sv.field_c = null;
           HuffmanCodec.field_b = null;
           Runtime.getRuntime().gc();
@@ -105,7 +105,7 @@ final class OhNoEvent extends SpecialEvent {
         FreezerAssetLoader.field_l = null;
         CurryArenaTheme.field_g = null;
         CreatureActionPanelState.field_l = null;
-        fw.field_f = null;
+        FoodDefinitionTableState.field_f = null;
         sv.field_c = null;
         HuffmanCodec.field_b = null;
         Runtime.getRuntime().gc();

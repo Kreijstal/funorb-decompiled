@@ -26,7 +26,7 @@ final class DirectionalCreatureParticleTrail extends CreatureOverlayEffect {
         if (param1 != 25415) {
           return;
         }
-        ArenaBoardLayout.a(65280, param2, 100, this.field_n, param1 + 265923678, param0);
+        ArenaBoardLayout.drawDirectionalParticleSprites(65280, param2, 100, this.field_n, param1 + 265923678, param0);
     }
 
     final boolean advanceCreatureOverlay(int param0) {

@@ -11,7 +11,7 @@ final class ResetAnimation extends EventAnimation {
         }
     }
 
-    final static void a(int param0, Sprite[] param1) {
+    final static void setMembershipScreenshotFrames(int param0, Sprite[] param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -47,8 +47,8 @@ final class ResetAnimation extends EventAnimation {
         this.field_l = this.field_l - 1;
         if (fieldTemp$0 >= 0) {
           if (this.field_l == 25) {
-            MusicPatchPcmStream.a(256, -1, 48);
-            this.e(48);
+            MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 48);
+            this.resetMarkedBattleTiles(48);
           }
           return false;
         }
@@ -56,7 +56,7 @@ final class ResetAnimation extends EventAnimation {
         return true;
     }
 
-    private final void e(int param0) {
+    private final void resetMarkedBattleTiles(int param0) {
         int var2 = 0;
         int var3 = 0;
         BoardTile var4;
@@ -73,14 +73,14 @@ final class ResetAnimation extends EventAnimation {
         }
         if (param0 != 48) {
           var6 = (Sprite[]) null;
-          ResetAnimation.a(25, (Sprite[]) null);
+          ResetAnimation.setMembershipScreenshotFrames(25, (Sprite[]) null);
         }
     }
 
     public static void clearResetAnimationResources(int param0) {
         if (param0 != -6887) {
           Sprite[] var2 = (Sprite[]) null;
-          ResetAnimation.a(-14, (Sprite[]) null);
+          ResetAnimation.setMembershipScreenshotFrames(-14, (Sprite[]) null);
         }
         field_w = null;
         field_v = null;

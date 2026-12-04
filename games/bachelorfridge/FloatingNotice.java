@@ -51,7 +51,7 @@ final class FloatingNotice extends IntrusiveNode {
           this.field_g = new Sprite(var6_int, var7);
           ScoringTileFlash.a(0, this.field_g);
           ChargeAttackEvent.a(true, param0, 1 + param4.field_u, param3, 1, true);
-          db.restoreRasterState(119);
+          StartupArchiveState.restoreRasterState(119);
           this.field_g.addOutline((param0 & 16579836) >> 2);
           if (~param1 != param2) {
             var8 = var6_int;
@@ -59,7 +59,7 @@ final class FloatingNotice extends IntrusiveNode {
             var10 = new Sprite(var8, var9);
             ScoringTileFlash.a(0, var10);
             this.field_g.drawScaled(0, 0, var8, var9);
-            db.restoreRasterState(111);
+            StartupArchiveState.restoreRasterState(111);
             this.field_g = var10;
           }
         } catch (RuntimeException runtimeException) {

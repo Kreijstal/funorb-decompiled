@@ -136,7 +136,7 @@ final class ShuffleAnimation extends EventAnimation {
         }
     }
 
-    final static void a(LobbyChatEntry param0, byte param1) {
+    final static void openChatMessageContextMenu(LobbyChatEntry param0, byte param1) {
         int stackIn_3_0 = 0;
         RuntimeException stackIn_26_0 = null;
         StringBuilder stackIn_26_1 = null;
@@ -238,7 +238,7 @@ final class ShuffleAnimation extends EventAnimation {
         this.field_y = true;
     }
 
-    final static DefaultWidgetRenderer b(boolean param0) {
+    final static DefaultWidgetRenderer getOrCreateChatComposerRenderer(boolean param0) {
         if (null == ChatComposerState.field_e) {
           ChatComposerState.field_e = new DefaultWidgetRenderer(LoginBrowserState.field_l, 20, 0, 0, 0, 11579568, -1, 0, 0, LoginBrowserState.field_l.field_u, -1, 2147483647, true);
         }
@@ -310,7 +310,7 @@ final class ShuffleAnimation extends EventAnimation {
           }
           if (param1 <= 11) {
             var13 = (LobbyChatEntry) null;
-            ShuffleAnimation.a((LobbyChatEntry) null, (byte) -115);
+            ShuffleAnimation.openChatMessageContextMenu((LobbyChatEntry) null, (byte) -115);
           }
           stackIn_32_0 = var8_int;
           return stackIn_32_0;

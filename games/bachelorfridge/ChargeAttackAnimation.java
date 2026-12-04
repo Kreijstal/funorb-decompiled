@@ -46,7 +46,7 @@ final class ChargeAttackAnimation extends CreatureAttackAnimation {
           var5.field_s.applyMoveCooldown(this.field_q.moveId, (byte) -106);
           var5.playAnimation(-1, 1);
           if (this.field_q.field_r) {
-            var5.queueFloatingCreatureText(16777152, 14, m.field_c);
+            var5.queueFloatingCreatureText(16777152, 14, BattleSoundAndDisarmState.field_c);
           } else {
             if (!this.field_q.field_n) {
               CreaturePartAnimationReference.findMoveDefinitionById(109, this.field_q.moveId);

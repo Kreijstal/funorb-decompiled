@@ -72,7 +72,7 @@ final class TargetedAttackEvent extends AttackEvent {
           MassPoisonSpecial.field_s = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -93, "stats_tabs");
           FullHealEvent.loadFirstColorSpriteByName("splat_stat", param1, "basic", (byte) 105);
           DreamsEvent.field_r = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "stars");
-          DiveBomberAnimation.a(DreamsEvent.field_r, 122);
+          DiveBomberAnimation.expandSpriteFramesToFullSize(DreamsEvent.field_r, 122);
           GasCloudEvent.field_q = FullHealEvent.loadFirstColorSpriteByName("options_slime_b", param1, "basic", (byte) -15);
           ShieldAnimation.field_w = FullHealEvent.loadFirstColorSpriteByName("chat_splat", param1, "basic", (byte) -75);
           qn.field_g = FullHealEvent.loadFirstColorSpriteByName("clock_splat", param1, "basic", (byte) 121);
@@ -108,7 +108,7 @@ final class TargetedAttackEvent extends AttackEvent {
           HuffmanCodec.field_a = var10[15];
           ProxyAuthenticationRequiredException.field_a = var10[3];
           CreatureFoodSlotEntry.field_j = new IndexedSprite[]{var10[13], var10[14]};
-          fw.field_f = var10[5];
+          FoodDefinitionTableState.field_f = var10[5];
           ThreePieceButtonRenderer.field_u = var10[0];
           uu.field_vb = var10[1];
           ChangeCreatureStatOrHealthEffect.field_i[0] = var10[17];

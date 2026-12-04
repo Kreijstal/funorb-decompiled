@@ -1771,7 +1771,7 @@ final class BoardView {
         BasicMoveDefinition var11;
         int var12;
         int var13;
-        tv var14_ref_tv;
+        CreatureMovementDefinition var14_ref_tv;
         int var14;
         int var15;
         int var16;
@@ -1954,7 +1954,7 @@ final class BoardView {
           var12 = 0;
           var11_int = 0;
           var13 = var36.field_s.getBaseMovementRange((byte) 122);
-          var14_ref_tv = (tv) (WhirlpoolDigest.field_e[this.field_i.field_Z.moveId]);
+          var14_ref_tv = (CreatureMovementDefinition) (WhirlpoolDigest.field_e[this.field_i.field_Z.moveId]);
           if (AlphaWidgetContainer.a((byte) 109, this.field_i.field_Z.moveId)) {
             var13 = var13 << 1;
             var13 = var13 + var14_ref_tv.field_l;
@@ -2570,8 +2570,8 @@ final class BoardView {
         if (param0 != -1907) {
           return;
         }
-        this.field_b = this.field_b + (-(param1 >> 1) + DiveBomberAnimation.nextIntBelowBound(param1, m.field_a, -2147483648));
-        this.field_B = this.field_B + (-(param1 >> 1) + DiveBomberAnimation.nextIntBelowBound(param1, m.field_a, -2147483648));
+        this.field_b = this.field_b + (-(param1 >> 1) + DiveBomberAnimation.nextIntBelowBound(param1, BattleSoundAndDisarmState.field_a, -2147483648));
+        this.field_B = this.field_B + (-(param1 >> 1) + DiveBomberAnimation.nextIntBelowBound(param1, BattleSoundAndDisarmState.field_a, -2147483648));
     }
 
     BoardView(BattleScreen param0) {

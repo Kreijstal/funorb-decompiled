@@ -274,7 +274,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
               MouseInputHandler.field_b = param6;
               DreamsSpecial.field_q = param6;
               DropTargetWidgetContainer.field_C = this;
-              BoxBlurOperator.field_m = CreatureFeedingTutorialLesson.d(-31768);
+              BoxBlurOperator.field_m = CreatureFeedingTutorialLesson.getActiveClientApplet(-31768);
               var8_int = -118 / ((35 - param3) / 54);
               dupTemp$0 = new PlatformTaskDispatcher(param2, param0, param5, true);
               DiveBomberEvent.field_r = dupTemp$0;
@@ -377,7 +377,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             }
             System.out.println("error_game_" + param0);
             try {
-              JavaScriptBridge.callWithoutArguments(CreatureFeedingTutorialLesson.d(param1 ^ 31800), "loggedout", (byte) 64);
+              JavaScriptBridge.callWithoutArguments(CreatureFeedingTutorialLesson.getActiveClientApplet(param1 ^ 31800), "loggedout", (byte) 64);
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var3 = decompiledCaughtException;

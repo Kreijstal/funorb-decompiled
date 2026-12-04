@@ -135,11 +135,11 @@ final class rh {
             }
           }
           if (FullscreenFocusCanvas.field_a.field_R != 0) {
-            HslAdjustOperator.field_n = new ReportReasonDialog(FullscreenFocusCanvas.field_a.field_D, FullscreenFocusCanvas.field_a.field_M, FullscreenFocusCanvas.field_a.field_sb, FullscreenFocusCanvas.field_a.field_p, param3, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, (String) null, 0L);
+            HslAdjustOperator.field_n = new ReportReasonDialog(FullscreenFocusCanvas.field_a.field_D, FullscreenFocusCanvas.field_a.field_M, FullscreenFocusCanvas.field_a.field_sb, FullscreenFocusCanvas.field_a.field_p, param3, BoundedRandomAccessFile.field_d, FridgeFoodListState.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, (String) null, 0L);
           }
-          var10 = IndexedBattleSoundAction.rebuildChatHistoryRows(param0, (byte) 114, AxisScrollbar.field_Bb, rg.field_h);
+          var10 = IndexedBattleSoundAction.rebuildChatHistoryRows(param0, (byte) 114, AxisScrollbar.field_Bb, LeaderboardRequestAndNoticeState.field_h);
           if (var10 != null) {
-            ShuffleAnimation.a(var10, (byte) -111);
+            ShuffleAnimation.openChatMessageContextMenu(var10, (byte) -111);
           }
           var9 = HighlightedFoodIcons.a(2);
           if (var9 != null) {

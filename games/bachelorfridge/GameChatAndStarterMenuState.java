@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mn extends pu {
+final class GameChatAndStarterMenuState extends pu {
     static GameConnectionPhase field_m;
     static BoardMessagePanel field_l;
     static String field_n;

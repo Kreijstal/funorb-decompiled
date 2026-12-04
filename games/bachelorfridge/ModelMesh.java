@@ -570,8 +570,8 @@ final class ModelMesh extends ModelMeshBase {
               }
               if (param1 &&
                 this.isPointInTriangleBounds(TileParticleBurst.field_i + TriangleRasterizer.field_h, ProceduralTextureGraph.field_n + TriangleRasterizer.field_j, field_F[var9], field_F[var10], field_F[var11], var12, var13, var14_int)) {
-                fieldTemp$13 = dn.field_a;
-                dn.field_a = dn.field_a + 1;
+                fieldTemp$13 = LobbyGameCreationState.field_a;
+                LobbyGameCreationState.field_a = LobbyGameCreationState.field_a + 1;
                 p.field_l[fieldTemp$13] = param2;
                 param1 = false;
               }

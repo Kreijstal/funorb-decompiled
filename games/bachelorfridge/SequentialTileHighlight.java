@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class mi extends AnimationNode {
+final class SequentialTileHighlight extends AnimationNode {
     private BattleScreen field_j;
     static String field_n;
     private int field_o;
@@ -21,7 +21,7 @@ final class mi extends AnimationNode {
 
     private final void b(boolean param0) {
         if (param0) {
-          mi.releaseStatics((byte) 97);
+          SequentialTileHighlight.releaseStatics((byte) 97);
         }
     }
 
@@ -63,7 +63,7 @@ final class mi extends AnimationNode {
         return false;
     }
 
-    mi(BattleScreen param0, RestoreBaseTileFlags param1) {
+    SequentialTileHighlight(BattleScreen param0, RestoreBaseTileFlags param1) {
         int fieldTemp$0 = 0;
         RuntimeException stackIn_28_0 = null;
         StringBuilder stackIn_28_1 = null;
@@ -107,7 +107,7 @@ final class mi extends AnimationNode {
             }
           }
           for (var4Lifetime2 = 0; var4Lifetime2 < this.field_p; var4Lifetime2++) {
-            var5Lifetime2 = DiveBomberAnimation.nextIntBelowBound(this.field_p, m.field_a, -2147483648);
+            var5Lifetime2 = DiveBomberAnimation.nextIntBelowBound(this.field_p, BattleSoundAndDisarmState.field_a, -2147483648);
             if (var5Lifetime2 != var4Lifetime2) {
               var6 = this.field_m[var4Lifetime2];
               this.field_m[var4Lifetime2] = this.field_m[var5Lifetime2];

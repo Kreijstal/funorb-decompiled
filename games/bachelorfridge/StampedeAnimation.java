@@ -25,11 +25,11 @@ final class StampedeAnimation extends EventAnimation {
     final static void f(int param0) {
         if (param0 != -21522) {
           ResourceArchive var2 = (ResourceArchive) null;
-          StampedeAnimation.a((ResourceArchive) null, (ResourceArchive) null, -95, (ResourceArchive) null);
+          StampedeAnimation.loadCommonInterfaceArtwork((ResourceArchive) null, (ResourceArchive) null, -95, (ResourceArchive) null);
         }
     }
 
-    final static void a(ResourceArchive param0, ResourceArchive param1, int param2, ResourceArchive param3) {
+    final static void loadCommonInterfaceArtwork(ResourceArchive param0, ResourceArchive param1, int param2, ResourceArchive param3) {
         Sprite var17 = null;
         IndexedSprite[] var5 = null;
         IndexedSprite[][] var6 = null;
@@ -97,7 +97,7 @@ final class StampedeAnimation extends EventAnimation {
           var12 = new Sprite(-(2 * var9Lifetime1) + var17.field_q, var9Lifetime1);
           var12.bindAsRenderTarget();
           var17.drawOpaque(-var9Lifetime1, 0);
-          db.restoreRasterState(103);
+          StartupArchiveState.restoreRasterState(103);
           DamageTileEffect.field_k = new Sprite[]{var10, var12, var15};
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "nm.E(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
@@ -140,7 +140,7 @@ final class StampedeAnimation extends EventAnimation {
         if (var3 % this.field_D == this.field_D >> 1) {
           if (!this.field_w) {
             this.field_w = true;
-            MusicPatchPcmStream.a(256, -1, 56);
+            MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 56);
           }
           var5 = var3 / this.field_D + 1;
           this.a(var5, 41);
@@ -150,7 +150,7 @@ final class StampedeAnimation extends EventAnimation {
         return false;
     }
 
-    private final void a(int param0, int param1, int param2) {
+    private final void queueStampedeTile(int param0, int param1, int param2) {
         CreatureActor var4 = null;
         if (~param2 <= param0 &&
           param2 < this.screen.field_h.width &&
@@ -158,7 +158,7 @@ final class StampedeAnimation extends EventAnimation {
           param1 < this.screen.field_h.height) {
           var4 = this.screen.getCreatureActorAtTile(param1, false, param2);
           if (var4 != null) {
-            this.field_v.addLast(new mg(var4), true);
+            this.field_v.addLast(new CreatureBounceAnimation(var4), true);
           }
         }
         this.a(param2, param1, this.field_B, 0);
@@ -187,9 +187,9 @@ final class StampedeAnimation extends EventAnimation {
           } else {
             var3 = var3 - param0;
           }
-          this.a(-1, var4, var3);
-          this.a(-1, var4 - 1, var3);
-          this.a(-1, var4 + 1, var3);
+          this.queueStampedeTile(-1, var4, var3);
+          this.queueStampedeTile(-1, var4 - 1, var3);
+          this.queueStampedeTile(-1, var4 + 1, var3);
         }
         if (this.field_z.field_r == 1 ||
           this.field_z.field_r == 3) {
@@ -198,9 +198,9 @@ final class StampedeAnimation extends EventAnimation {
           } else {
             var4 = var4 + param0;
           }
-          this.a(-1, var4, var3);
-          this.a(-1, var4, var3 - 1);
-          this.a(-1, var4, 1 + var3);
+          this.queueStampedeTile(-1, var4, var3);
+          this.queueStampedeTile(-1, var4, var3 - 1);
+          this.queueStampedeTile(-1, var4, 1 + var3);
         }
     }
 

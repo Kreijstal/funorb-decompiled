@@ -38,7 +38,7 @@ final class BoardEdgeTile extends BoardTile {
           if (VerticalScrollbar.containsNameVariant(param0, param2, true)) {
             return false;
           }
-          if (!db.containsTextOrItsReverseIgnoringUnderscores(param2, param0, false)) {
+          if (!StartupArchiveState.containsTextOrItsReverseIgnoringUnderscores(param2, param0, false)) {
             return true;
           }
           return false;

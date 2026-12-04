@@ -98,7 +98,7 @@ final class WidgetStyle extends DefaultWidgetRenderer {
             }
           }
           this.field_y.drawStyledWidget(param3, this, param1, param2 - 32752, param0);
-          db.restoreRasterState(83);
+          StartupArchiveState.restoreRasterState(83);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

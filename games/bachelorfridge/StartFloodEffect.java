@@ -100,35 +100,35 @@ final class StartFloodEffect extends EventEffect {
             var3_int = DirectionalCreatureParticleSweep.a(LobbyInvitationMessages.field_a, FullHealEvent.field_s, oa.field_wb, CreaturePoseAnimation.field_o, -125);
             var4 = var3_int + 3;
             LobbyConnectionMessages.field_l = new int[var4];
-            mj.field_h = new String[var4];
+            SingleButtonNoticeDialog.field_h = new String[var4];
             for (var5 = 0; var5 < var4; var5++) {
               LobbyConnectionMessages.field_l[var5] = -1;
             }
             FridgePlayerProfile.field_l = new int[2];
             for (var5 = 0; var5 < var3_int; var5++) {
-              mj.field_h[var5] = LobbyInvitationMessages.field_a[var5];
+              SingleButtonNoticeDialog.field_h[var5] = LobbyInvitationMessages.field_a[var5];
             }
-            mj.field_h[-3 + var4] = "";
-            mj.field_h[-2 + var4] = IsaacRandom.field_h;
+            SingleButtonNoticeDialog.field_h[-3 + var4] = "";
+            SingleButtonNoticeDialog.field_h[-2 + var4] = IsaacRandom.field_h;
             LobbyConnectionMessages.field_l[var4 - 2] = 0;
             FridgePlayerProfile.field_l[0] = 4;
-            mj.field_h[-1 + var4] = EmailUpdateMessages.field_d;
+            SingleButtonNoticeDialog.field_h[-1 + var4] = EmailUpdateMessages.field_d;
             LobbyConnectionMessages.field_l[-1 + var4] = 1;
             FridgePlayerProfile.field_l[1] = 5;
           } else if (BoardChangeAnimation.field_j == 1) {
             var3_int = DirectionalCreatureParticleSweep.a(LobbyInvitationMessages.field_a, FullHealEvent.field_s, oa.field_wb, CreaturePoseAnimation.field_o, 125);
             var4 = var3_int + 2;
             LobbyConnectionMessages.field_l = new int[var4];
-            mj.field_h = new String[var4];
+            SingleButtonNoticeDialog.field_h = new String[var4];
             for (var5 = 0; var5 < var4; var5++) {
               LobbyConnectionMessages.field_l[var5] = -1;
             }
             FridgePlayerProfile.field_l = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
-              mj.field_h[var5] = LobbyInvitationMessages.field_a[var5];
+              SingleButtonNoticeDialog.field_h[var5] = LobbyInvitationMessages.field_a[var5];
             }
-            mj.field_h[-2 + var4] = "";
-            mj.field_h[-1 + var4] = EmailUpdateMessages.field_d;
+            SingleButtonNoticeDialog.field_h[-2 + var4] = "";
+            SingleButtonNoticeDialog.field_h[-1 + var4] = EmailUpdateMessages.field_d;
             LobbyConnectionMessages.field_l[-1 + var4] = 0;
             FridgePlayerProfile.field_l[0] = 5;
           } else if (2 != BoardChangeAnimation.field_j) {
@@ -140,32 +140,32 @@ final class StartFloodEffect extends EventEffect {
               }
               var4 = var3_int + 2;
               LobbyConnectionMessages.field_l = new int[var4];
-              mj.field_h = new String[var4];
+              SingleButtonNoticeDialog.field_h = new String[var4];
               for (var5 = 0; var5 < var4; var5++) {
                 LobbyConnectionMessages.field_l[var5] = -1;
               }
               FridgePlayerProfile.field_l = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                mj.field_h[var5] = LobbyInvitationMessages.field_a[var5];
+                SingleButtonNoticeDialog.field_h[var5] = LobbyInvitationMessages.field_a[var5];
               }
-              mj.field_h[var4 - 2] = "";
-              mj.field_h[-1 + var4] = EmailUpdateMessages.field_d;
+              SingleButtonNoticeDialog.field_h[var4 - 2] = "";
+              SingleButtonNoticeDialog.field_h[-1 + var4] = EmailUpdateMessages.field_d;
               LobbyConnectionMessages.field_l[var4 - 1] = 0;
               FridgePlayerProfile.field_l[0] = 5;
             } else if (BoardChangeAnimation.field_j == 4) {
               var3_int = DirectionalCreatureParticleSweep.a(LobbyInvitationMessages.field_a, FullHealEvent.field_s, PlaceCreatureEffect.field_k, CreaturePoseAnimation.field_o, 2);
               var4 = var3_int + 2;
-              mj.field_h = new String[var4];
+              SingleButtonNoticeDialog.field_h = new String[var4];
               LobbyConnectionMessages.field_l = new int[var4];
               for (var5 = 0; var5 < var4; var5++) {
                 LobbyConnectionMessages.field_l[var5] = -1;
               }
               FridgePlayerProfile.field_l = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
-                mj.field_h[var5] = LobbyInvitationMessages.field_a[var5];
+                SingleButtonNoticeDialog.field_h[var5] = LobbyInvitationMessages.field_a[var5];
               }
-              mj.field_h[var4 - 2] = "";
-              mj.field_h[-1 + var4] = EmailUpdateMessages.field_d;
+              SingleButtonNoticeDialog.field_h[var4 - 2] = "";
+              SingleButtonNoticeDialog.field_h[-1 + var4] = EmailUpdateMessages.field_d;
               LobbyConnectionMessages.field_l[-1 + var4] = 0;
               FridgePlayerProfile.field_l[0] = 5;
             } else {
@@ -175,19 +175,19 @@ final class StartFloodEffect extends EventEffect {
               var3_int = DirectionalCreatureParticleSweep.a(LobbyInvitationMessages.field_a, FullHealEvent.field_s, BoxBlurOperator.field_l, CreaturePoseAnimation.field_o, -126);
               var4 = var3_int + 3;
               LobbyConnectionMessages.field_l = new int[var4];
-              mj.field_h = new String[var4];
+              SingleButtonNoticeDialog.field_h = new String[var4];
               for (var5 = 0; var5 < var4; var5++) {
                 LobbyConnectionMessages.field_l[var5] = -1;
               }
               FridgePlayerProfile.field_l = new int[2];
               for (var5 = 0; var5 < var3_int; var5++) {
-                mj.field_h[var5] = LobbyInvitationMessages.field_a[var5];
+                SingleButtonNoticeDialog.field_h[var5] = LobbyInvitationMessages.field_a[var5];
               }
-              mj.field_h[var4 - 3] = "";
-              mj.field_h[var4 - 2] = DiveBomberSpecial.field_p;
+              SingleButtonNoticeDialog.field_h[var4 - 3] = "";
+              SingleButtonNoticeDialog.field_h[var4 - 2] = DiveBomberSpecial.field_p;
               LobbyConnectionMessages.field_l[-2 + var4] = 0;
               FridgePlayerProfile.field_l[0] = 3;
-              mj.field_h[-1 + var4] = EmailUpdateMessages.field_d;
+              SingleButtonNoticeDialog.field_h[-1 + var4] = EmailUpdateMessages.field_d;
               LobbyConnectionMessages.field_l[-1 + var4] = 1;
               FridgePlayerProfile.field_l[1] = 5;
             }
@@ -237,24 +237,24 @@ final class StartFloodEffect extends EventEffect {
             }
             var6 = stackIn_56_0;
             var7 = var6 + 7 + var5;
-            mj.field_h = new String[var7];
+            SingleButtonNoticeDialog.field_h = new String[var7];
             LobbyConnectionMessages.field_l = new int[var7];
             for (var8 = 0; var8 < var7; var8++) {
               LobbyConnectionMessages.field_l[var8] = -1;
             }
-            mj.field_h[0] = AirstrikeEvent.field_s;
+            SingleButtonNoticeDialog.field_h[0] = AirstrikeEvent.field_s;
             LobbyConnectionMessages.field_l[1] = 0;
-            mj.field_h[1] = StampedeSpecial.field_r;
+            SingleButtonNoticeDialog.field_h[1] = StampedeSpecial.field_r;
             FridgePlayerProfile.field_l = new int[2];
-            mj.field_h[2] = BattleUpdate.field_g;
+            SingleButtonNoticeDialog.field_h[2] = BattleUpdate.field_g;
             FridgePlayerProfile.field_l[0] = 5;
-            mj.field_h[5] = "";
+            SingleButtonNoticeDialog.field_h[5] = "";
             LobbyConnectionMessages.field_l[3] = 1;
-            mj.field_h[4] = GameAppletShell.field_e;
+            SingleButtonNoticeDialog.field_h[4] = GameAppletShell.field_e;
             FridgePlayerProfile.field_l[1] = 2;
-            mj.field_h[3] = LoginIdentifierType.field_b;
+            SingleButtonNoticeDialog.field_h[3] = LoginIdentifierType.field_b;
             for (var8Lifetime2 = 0; var5 > var8Lifetime2; var8Lifetime2++) {
-              stackIn_63_0 = mj.field_h;
+              stackIn_63_0 = SingleButtonNoticeDialog.field_h;
               stackIn_63_1 = var8Lifetime2 + 6;
               if (-var5 + var8Lifetime2 + SmallFoodCategoryIcons.field_a.length >= 0) {
                 stackIn_64_2 = SmallFoodCategoryIcons.field_a[SmallFoodCategoryIcons.field_a.length + (var8Lifetime2 - var5)];
@@ -263,10 +263,10 @@ final class StartFloodEffect extends EventEffect {
               }
               stackIn_63_0[stackIn_63_1] = stackIn_64_2;
             }
-            mj.field_h[6 + var5] = null;
+            SingleButtonNoticeDialog.field_h[6 + var5] = null;
             LobbyConnectionMessages.field_l[6 + var5] = -2;
             for (var8Lifetime3 = 0; var8Lifetime3 < var6; var8Lifetime3++) {
-              stackIn_69_0 = mj.field_h;
+              stackIn_69_0 = SingleButtonNoticeDialog.field_h;
               stackIn_69_1 = var8Lifetime3 + 7 + var5;
               if (SectorCacheStore.field_b.length > var8Lifetime3) {
                 stackIn_70_2 = SectorCacheStore.field_b[var8Lifetime3];
@@ -279,9 +279,9 @@ final class StartFloodEffect extends EventEffect {
           }
           ShoppingBagTutorialLesson.field_o.field_e = FridgePlayerProfile.field_l.length;
           var3_intLifetime1 = 0;
-          for (var4Lifetime1 = 0; mj.field_h.length > var4Lifetime1; var4Lifetime1++) {
+          for (var4Lifetime1 = 0; SingleButtonNoticeDialog.field_h.length > var4Lifetime1; var4Lifetime1++) {
             stackIn_91_0 = !(LobbyConnectionMessages.field_l[var4Lifetime1] < 0);
-            var5Lifetime1 = FreezerPadlockSprite.measureMenuTextWidth(stackIn_91_0, -54, mj.field_h[var4Lifetime1]);
+            var5Lifetime1 = FreezerPadlockSprite.measureMenuTextWidth(stackIn_91_0, -54, SingleButtonNoticeDialog.field_h[var4Lifetime1]);
             if (var5Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var5Lifetime1;
             }
@@ -305,10 +305,10 @@ final class StartFloodEffect extends EventEffect {
               }
             }
           }
-          RaiseSpecial.field_p = mg.field_k - (var3_intLifetime1 >> 1);
+          RaiseSpecial.field_p = CreatureBounceAnimation.field_k - (var3_intLifetime1 >> 1);
           EdgeDetectOperator.field_l = (um.field_d + BagAndTileDropSprites.field_d << 1) * ShoppingBagTutorialLesson.field_o.field_e;
-          TextureCubicCurve.field_i = var3_intLifetime1 + mg.field_k - (var3_intLifetime1 >> 1);
-          for (var4Lifetime2 = 0; mj.field_h.length > var4Lifetime2; var4Lifetime2++) {
+          TextureCubicCurve.field_i = var3_intLifetime1 + CreatureBounceAnimation.field_k - (var3_intLifetime1 >> 1);
+          for (var4Lifetime2 = 0; SingleButtonNoticeDialog.field_h.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_116_0 = EdgeDetectOperator.field_l;
             if (LobbyConnectionMessages.field_l[var4Lifetime2] < 0) {
               stackIn_117_1 = FlyAnimation.field_z;
@@ -318,17 +318,17 @@ final class StartFloodEffect extends EventEffect {
             EdgeDetectOperator.field_l = stackIn_116_0 + stackIn_117_1;
           }
           HailSpecial.field_s = BoundedRandomAccessFile.field_c - (EdgeDetectOperator.field_l >> 1);
-          a.field_m = new int[mj.field_h.length][];
+          a.field_m = new int[SingleButtonNoticeDialog.field_h.length][];
           var4Lifetime3 = 0;
           var5Lifetime3 = HailSpecial.field_s;
-          while (mj.field_h.length > var4Lifetime3) {
+          while (SingleButtonNoticeDialog.field_h.length > var4Lifetime3) {
             var6Lifetime1 = LobbyConnectionMessages.field_l[var4Lifetime3];
             if (0 > var6Lifetime1) {
               var5Lifetime3 = var5Lifetime3 + FlyAnimation.field_z;
             } else {
-              var7Lifetime2 = FreezerPadlockSprite.measureMenuTextWidth(true, -84, mj.field_h[var4Lifetime3]);
+              var7Lifetime2 = FreezerPadlockSprite.measureMenuTextWidth(true, -84, SingleButtonNoticeDialog.field_h[var4Lifetime3]);
               var5Lifetime3 = var5Lifetime3 + BagAndTileDropSprites.field_d;
-              var8Lifetime1 = mg.field_k - (var7Lifetime2 >> 1);
+              var8Lifetime1 = CreatureBounceAnimation.field_k - (var7Lifetime2 >> 1);
               a.field_m[var4Lifetime3] = new int[4];
               a.field_m[var4Lifetime3][0] = -CreatureSpriteParticleEmitter.field_k + var8Lifetime1;
               a.field_m[var4Lifetime3][1] = var5Lifetime3;

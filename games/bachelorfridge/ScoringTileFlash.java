@@ -18,7 +18,7 @@ final class ScoringTileFlash extends TileEffect {
           this.field_f = new Sprite(var5.field_q, var5.field_p);
           ScoringTileFlash.a(0, this.field_f);
           var5.drawGrayRampTinted(0, 0, 16777215);
-          db.restoreRasterState(62);
+          StartupArchiveState.restoreRasterState(62);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "bu.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

@@ -5,7 +5,7 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
     static Sprite[] field_l;
     static AudioOutput field_m;
 
-    final static int a(int param0, boolean param1) {
+    final static int countSignificantBits(int param0, boolean param1) {
         int var2;
         int var2Lifetime1;
         if (0 == param0) {
@@ -82,11 +82,11 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
           }
         }
         if (param1 != 73) {
-          CreatureFeedingTutorialLesson.d(124);
+          CreatureFeedingTutorialLesson.getActiveClientApplet(124);
         }
     }
 
-    final static java.applet.Applet d(int param0) {
+    final static java.applet.Applet getActiveClientApplet(int param0) {
         if (ov.field_f != null) {
           return ov.field_f;
         }
@@ -110,12 +110,12 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
         field_l = null;
         field_m = null;
         if (param0) {
-          CreatureFeedingTutorialLesson.a(-47, true);
+          CreatureFeedingTutorialLesson.countSignificantBits(-47, true);
         }
     }
 
     CreatureFeedingTutorialLesson() {
-        super(true, new String[]{md.field_m, HomingMissileSpecial.field_p}, PizzaArenaTheme.field_j);
+        super(true, new String[]{FridgeFoodInstructionText.field_m, HomingMissileSpecial.field_p}, PizzaArenaTheme.field_j);
         this.field_c = new int[][]{new int[]{320, 400}, new int[]{320, 390}};
     }
 
@@ -124,7 +124,7 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
         int var2 = -103 / ((59 - param0) / 33);
     }
 
-    final static void e(byte param0) {
+    final static void initializeFlameColorRamp(byte param0) {
         int var4 = 0;
         int var1_int = 0;
         int var2 = 0;
@@ -138,7 +138,7 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
           var1_int = (SetFriendlyEffect.getRedComponent(false, 16777088) - SetFriendlyEffect.getRedComponent(false, 16711680)) / 50;
           var2 = (UiNode.getGreenComponent(-6, 16777088) - UiNode.getGreenComponent(-127, 16711680)) / 50;
           if (param0 < 16) {
-            CreatureFeedingTutorialLesson.a(120, true);
+            CreatureFeedingTutorialLesson.countSignificantBits(120, true);
           }
           var3 = (InterfaceFrameSprites.toUnsignedByte(16777088, (byte) -36) - InterfaceFrameSprites.toUnsignedByte(16711680, (byte) -45)) / 50;
           for (var4 = 0; var4 < 50; var4++) {
@@ -152,7 +152,7 @@ final class CreatureFeedingTutorialLesson extends TutorialLesson {
         }
     }
 
-    final static String d(byte param0) {
+    final static String formatIncomingPacketDiagnostics(byte param0) {
         int var2 = 0;
         String var7 = null;
         int var3 = 0;

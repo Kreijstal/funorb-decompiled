@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mg extends AnimationNode {
+final class CreatureBounceAnimation extends AnimationNode {
     private int field_n;
     static UiComponent field_l;
     static FridgePlayerProfile field_m;
@@ -59,7 +59,7 @@ final class mg extends AnimationNode {
         field_m = null;
     }
 
-    mg(CreatureActor param0) {
+    CreatureBounceAnimation(CreatureActor param0) {
         try {
           this.field_n = 50;
           this.field_j = param0;

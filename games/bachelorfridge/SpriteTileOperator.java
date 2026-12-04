@@ -112,12 +112,12 @@ final class SpriteTileOperator extends SpriteSampleOperator {
           if (param1 > -40) {
             SpriteTileOperator.clearTileSpriteAndCaption((byte) 123);
           }
-          fw.field_h = new CreatureTableEntry[-1 + TextInputWidget.field_E.length];
+          FoodDefinitionTableState.field_h = new CreatureTableEntry[-1 + TextInputWidget.field_E.length];
           for (var2_int = 1; var2_int < TextInputWidget.field_E.length; var2_int++) {
             vc.a(var2_int, 0, -16306);
             var3 = TextInputWidget.field_E[var2_int][3];
             var4 = TextInputWidget.field_E[var2_int][16];
-            var5 = m.a(var2_int, (byte) -98, 1);
+            var5 = BattleSoundAndDisarmState.a(var2_int, (byte) -98, 1);
             var6 = ClientSurfaceAndLobbyLabels.a(var2_int, -114, 2);
             var7 = vc.a(var2_int, 9, -16306);
             var8 = lt.b(28427, var2_int) ? 1 : 0;

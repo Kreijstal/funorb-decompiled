@@ -8,7 +8,7 @@ final class FoodBasketIconWidget extends UiComponent {
     static String field_zb;
     static int field_vb;
 
-    final static void a(int param0, rg param1, int param2) {
+    final static void a(int param0, LeaderboardRequestAndNoticeState param1, int param2) {
         BitPacketBuffer var3 = StandardContentDialog.field_fb;
         var3.writeCipheredByte(param2, (byte) 126);
         var3.writeByte(2, 0);

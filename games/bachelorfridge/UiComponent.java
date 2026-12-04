@@ -488,9 +488,9 @@ class UiComponent extends UiNode {
         var21 = this.field_x + var19;
         var22 = this.field_O + var20;
         if (!this.field_qb) {
-          hp.drawNineSliceFrame(this.field_sb, this.field_D, (byte) -121, this.field_p, var16, this.field_M);
+          FridgeViewProgressState.drawNineSliceFrame(this.field_sb, this.field_D, (byte) -121, this.field_p, var16, this.field_M);
         } else {
-          hp.drawNineSliceFrame(param8, param5, (byte) -89, param6, var16, param2);
+          FridgeViewProgressState.drawNineSliceFrame(param8, param5, (byte) -89, param6, var16, param2);
         }
         if (var17 != null) {
           var23_int = var21 + this.field_D;

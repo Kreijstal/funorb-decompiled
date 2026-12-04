@@ -10,7 +10,7 @@ final class SetMoveSlotCooldownEffect extends EventEffect {
 
     final void write(PacketBuffer param0, byte param1) {
         try {
-          FlirtAnimation.a(this.target, 120, param0);
+          FlirtAnimation.writePackedCreatureReference(this.target, 120, param0);
           int var3_int = 51 % ((param1 - 34) / 58);
           param0.writeByte(this.field_l, 0);
         } catch (RuntimeException runtimeException) {

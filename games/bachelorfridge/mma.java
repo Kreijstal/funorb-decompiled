@@ -61,11 +61,11 @@ final class mma {
                 IncomingGamePacketState.field_a = var6_int;
                 ColorRowCache.field_a = FoodListSelectionState.field_a;
               } else {
-                ColorRowCache.field_a = mn.field_m;
+                ColorRowCache.field_a = GameChatAndStarterMenuState.field_m;
               }
               BrickPatternOperator.field_m.position = 0;
             }
-            if (ColorRowCache.field_a == mn.field_m &&
+            if (ColorRowCache.field_a == GameChatAndStarterMenuState.field_m &&
               CreatureEvent.pollIncomingBytes(8, 0)) {
               IconButtonMenuScreen.field_j = BrickPatternOperator.field_m.readLong(-121);
               BrickPatternOperator.field_m.position = 0;
@@ -139,27 +139,27 @@ final class mma {
               ChargeAttackAnimation.field_o = BrickPatternOperator.field_m.readUnsignedByte(16711935);
               ColorRowCache.field_a = Crc32Table.field_a;
               if (TileDamageParticleCloud.field_f.getLoginPacketKind((byte) -106) == DelayedGamePacket.field_g) {
-                DiskCacheRequest.field_u.rememberLoginMethod(94, CreatureFeedingTutorialLesson.d(-31768));
+                DiskCacheRequest.field_u.rememberLoginMethod(94, CreatureFeedingTutorialLesson.getActiveClientApplet(-31768));
               } else {
                 if (TileDamageParticleCloud.field_f.getLoginPacketKind((byte) -106) == DisableAnimation.field_x) {
-                  FlirtAnimation.field_x.rememberLoginMethod(103, CreatureFeedingTutorialLesson.d(-31768));
+                  FlirtAnimation.field_x.rememberLoginMethod(103, CreatureFeedingTutorialLesson.getActiveClientApplet(-31768));
                 }
               }
               DiskCacheRequest.field_x = false;
               if (var11 != null) {
-                hp.writeAppletSettingsCookie(CreatureFeedingTutorialLesson.d(-31768), var11, 3);
+                FridgeViewProgressState.writeAppletSettingsCookie(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), var11, 3);
               }
               if (ProxySocketConnector.field_f <= 0 &&
                 !FlirtAnimation.field_y) {
                 try {
-                  JavaScriptBridge.callWithoutArguments(CreatureFeedingTutorialLesson.d(-31768), "unzap", (byte) 64);
+                  JavaScriptBridge.callWithoutArguments(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), "unzap", (byte) 64);
                 } catch (java.lang.Throwable decompiledCaughtParameter0) {
                   decompiledCaughtException = decompiledCaughtParameter0;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments(CreatureFeedingTutorialLesson.d(-31768), "zap", new Object[]{FullHealAnimation.decodeBase37DisplayName(DefaultWidgetRenderer.field_a, 48)}, (byte) 73);
+                  JavaScriptBridge.callWithArguments(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), "zap", new Object[]{FullHealAnimation.decodeBase37DisplayName(DefaultWidgetRenderer.field_a, 48)}, (byte) 73);
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;

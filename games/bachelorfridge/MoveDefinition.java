@@ -28,7 +28,7 @@ class MoveDefinition {
         return this.kind == 4 ? true : false;
     }
 
-    final static void b(byte param0) {
+    final static void buildFridgeFoodList(byte param0) {
         int var3 = 0;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -42,7 +42,7 @@ class MoveDefinition {
         RuntimeException decompiledCaughtException = null;
         var9 = BachelorFridge.field_y;
         try {
-          mda.field_b = new UiComponent();
+          FridgeFoodListState.field_b = new UiComponent();
           var1_int = 100;
           var2 = FridgeCreature.field_q[BananarangAnimation.field_Q];
           for (var3 = 0; var2.field_d > var3; var3++) {
@@ -53,12 +53,12 @@ class MoveDefinition {
             var8 = new uu(var5, var4, var6, var7);
             var8.field_rb = var1_int * var3;
             var8.inheritComponentStyle(TimedCreaturePoseAnimation.field_m, param0 ^ -127);
-            mda.field_b.addChildComponent(param0 ^ 33, var8);
+            FridgeFoodListState.field_b.addChildComponent(param0 ^ 33, var8);
           }
           if (param0 == -34) {
             return;
           }
-          MoveDefinition.b((byte) -125);
+          MoveDefinition.buildFridgeFoodList((byte) -125);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -67,7 +67,7 @@ class MoveDefinition {
         }
     }
 
-    final String a(byte param0) {
+    final String getMoveName(byte param0) {
         if (param0 != 37) {
           return (String) null;
         }

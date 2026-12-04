@@ -43,7 +43,7 @@ final class ni extends BacteriumAnimation {
           var4 = new BattleSoundAndArtworkState[var3];
           for (var5 = 0; var5 < var3; var5++) {
             if (!CreatureHitFlashAnimation.readBooleanBit((byte) -75, param1)) {
-              var6 = param1.readBits(CreatureFeedingTutorialLesson.a(-1 + var5, false), (byte) 64);
+              var6 = param1.readBits(CreatureFeedingTutorialLesson.countSignificantBits(-1 + var5, false), (byte) 64);
               var4[var5] = var4[var6];
             } else {
               var6_ref_ai = new BattleSoundAndArtworkState();

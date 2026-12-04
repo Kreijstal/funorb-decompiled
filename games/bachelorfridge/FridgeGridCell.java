@@ -37,13 +37,13 @@ final class FridgeGridCell {
         try {
           var14 = BrickPatternOperator.field_m;
           var2 = var14.readUnsignedByte(16711935);
-          var3 = (LeaderboardQueryResult) (rg.field_f.beginForward((byte) 90));
+          var3 = (LeaderboardQueryResult) (LeaderboardRequestAndNoticeState.field_f.beginForward((byte) 90));
           if (param0 < 98) {
             return;
           }
           while (var3 != null) {
             if (var2 != var3.field_o) {
-              var3 = (LeaderboardQueryResult) (rg.field_f.nextForward(0));
+              var3 = (LeaderboardQueryResult) (LeaderboardRequestAndNoticeState.field_f.nextForward(0));
               continue;
             }
             break;

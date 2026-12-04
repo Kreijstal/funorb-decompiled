@@ -21,12 +21,12 @@ final class MiniCreatureStatsPanel {
         field_j = null;
     }
 
-    final void a(byte param0) {
+    final void advanceCreaturePreviewSlide(byte param0) {
         if (this.field_d) {
           this.field_a = this.field_a + ((float)this.field_e - this.field_a) * 0.1599999964237213f;
           this.field_i = this.field_i + 0.1599999964237213f * ((float)this.field_b - this.field_i);
         }
-        if (!this.a(this.field_i, (float)this.field_b, (byte) 110)) {
+        if (!this.isWithinTwoPixels(this.field_i, (float)this.field_b, (byte) 110)) {
           this.field_c.field_v.advanceAnimation(param0 ^ 118);
           if (param0 == 125) {
             return;
@@ -34,7 +34,7 @@ final class MiniCreatureStatsPanel {
           this.field_b = -90;
           return;
         }
-        if (!this.a(this.field_a, (float)this.field_e, (byte) 113)) {
+        if (!this.isWithinTwoPixels(this.field_a, (float)this.field_e, (byte) 113)) {
           this.field_c.field_v.advanceAnimation(param0 ^ 118);
           if (param0 == 125) {
             return;
@@ -50,23 +50,23 @@ final class MiniCreatureStatsPanel {
         this.field_b = -90;
     }
 
-    private final boolean a(float param0, float param1, byte param2) {
+    private final boolean isWithinTwoPixels(float param0, float param1, byte param2) {
         if (param2 >= 88) {
           return 2.0f > Math.abs(-param1 + param0) ? true : false;
         }
-        this.b(101);
+        this.drawSlidingCreaturePreview(101);
         return 2.0f > Math.abs(-param1 + param0) ? true : false;
     }
 
-    final void b(int param0) {
+    final void drawSlidingCreaturePreview(int param0) {
         boolean discarded$0 = false;
         this.field_c.field_v.drawCreature(false, false, 1600, 1600, 0, param0 ^ 17574, 256, -50 + (int)this.field_i, (int)this.field_a - 50);
         if (param0 != -17613) {
-          discarded$0 = this.a(0.9681364297866821f, -0.7274816632270813f, (byte) -55);
+          discarded$0 = this.isWithinTwoPixels(0.9681364297866821f, -0.7274816632270813f, (byte) -55);
         }
     }
 
-    final static void a(int param0, byte param1, String param2, int param3, boolean param4, long param5) {
+    final static void sendPlayerReport(int param0, byte param1, String param2, int param3, boolean param4, long param5) {
         int var7_int = 0;
         try {
           StandardContentDialog.field_fb.writeCipheredByte(param0, (byte) 110);

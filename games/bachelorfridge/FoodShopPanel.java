@@ -14,7 +14,7 @@ final class FoodShopPanel {
     private AxisScrollbar field_m;
     private UiComponent field_k;
     private TwoAxisScrollPane field_q;
-    lha field_p;
+    SlidingFoodIcon field_p;
     private int field_d;
     private UiComponent field_r;
     int field_a;
@@ -113,7 +113,7 @@ final class FoodShopPanel {
           this.drawFoodBasket(true);
           SoftwareRasterizer.resetClip();
           if (this.field_p != null) {
-            this.field_p.a(true);
+            this.field_p.drawSlidingFoodIcon(true);
           }
         }
         if (param1 != 8687) {
@@ -237,7 +237,7 @@ final class FoodShopPanel {
             decompiledFrameRemainder0 = (this.field_h != null);
           }
           if (decompiledFrameRemainder0) {
-            this.field_h.b(param1 - 26300);
+            this.field_h.drawSlidingCreaturePreview(param1 - 26300);
           }
           if (var11 != 0) {
             this.field_d = 0;
@@ -370,7 +370,7 @@ final class FoodShopPanel {
             }
             if (((decompiledFrameCompleted1) && (decompiledFrameCompleted0)) &&
               (decompiledFrameRemainder0 = (this.field_h != null))) {
-              this.field_h.a((byte) 125);
+              this.field_h.advanceCreaturePreviewSlide((byte) 125);
               stackIn_53_0 = this.field_c.field_h ? 1 : 0;
             }
             if (decompiledFrameRemainder0) {
@@ -419,7 +419,7 @@ final class FoodShopPanel {
                     var3Lifetime1 = (ona) (QuickChatCategoryArchive.field_b.children.nextForward(0));
                     continue;
                   }
-                  if (!fw.field_h[((ona) (var3Lifetime1)).field_wb].field_e &&
+                  if (!FoodDefinitionTableState.field_h[((ona) (var3Lifetime1)).field_wb].field_e &&
                     ProxySocketConnector.field_f <= 0) {
                     break;
                   }
@@ -429,7 +429,7 @@ final class FoodShopPanel {
               }
               if (var2 != null) {
                 this.field_c.field_h = true;
-                this.field_p = new lha(PointerXState.field_a, QuickChatCategoryDefinition.field_r, ((ona) (var2)).field_wb);
+                this.field_p = new SlidingFoodIcon(PointerXState.field_a, QuickChatCategoryDefinition.field_r, ((ona) (var2)).field_wb);
                 this.field_o[((ona) (var2)).field_wb] = this.field_o[((ona) (var2)).field_wb] - 1;
                 ((ona) (var2)).field_zb.c((byte) -126);
                 if (((ona) (var2)).field_zb.field_f == 0) {
@@ -439,7 +439,7 @@ final class FoodShopPanel {
               }
             }
             if (this.field_p != null) {
-              this.field_p.c((byte) 50);
+              this.field_p.advanceFoodIconSlide((byte) 50);
               if (!this.field_c.field_h) {
                 if (!this.field_p.field_e) {
                   this.field_o[this.field_p.field_g] = this.field_o[this.field_p.field_g] + 1;

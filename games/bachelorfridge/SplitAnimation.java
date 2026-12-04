@@ -60,14 +60,14 @@ final class SplitAnimation extends EventAnimation {
           return true;
         }
         if (this.field_l == 25) {
-          MusicPatchPcmStream.a(256, -1, 70);
+          MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 70);
           this.d(-18);
           return false;
         }
         return false;
     }
 
-    final static void a(int[][] param0, int param1) {
+    final static void setSoftwareRasterRows(int[][] param0, int param1) {
         try {
           if (param1 != -5) {
             field_x = (FullscreenNoticeType) null;

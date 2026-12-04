@@ -144,7 +144,7 @@ class SpriteSampleOperator extends TextureOperator {
           }
           var6 = stackIn_4_0;
           if (~PetAttackAnimation.field_w == param3) {
-            var7 = DirectionalCreatureParticleSweep.a(db.field_b, 480, var11, RasterBuffer.field_a, 127);
+            var7 = DirectionalCreatureParticleSweep.a(StartupArchiveState.field_b, 480, var11, RasterBuffer.field_a, 127);
             var8 = var7 + 3;
             MessageMenuActionCodes.field_l = new int[var8];
             pt.field_a = new String[var8];
@@ -153,7 +153,7 @@ class SpriteSampleOperator extends TextureOperator {
             }
             MembershipBenefitsPriceSpriteState.field_a = new int[2];
             for (var9 = 0; var9 < var7; var9++) {
-              pt.field_a[var9] = db.field_b[var9];
+              pt.field_a[var9] = StartupArchiveState.field_b[var9];
             }
             pt.field_a[-3 + var8] = "";
             pt.field_a[var8 - 2] = var6;
@@ -166,7 +166,7 @@ class SpriteSampleOperator extends TextureOperator {
             if (1 != PetAttackAnimation.field_w) {
               throw new IllegalArgumentException();
             }
-            var7 = DirectionalCreatureParticleSweep.a(db.field_b, 480, var11, RasterBuffer.field_a, -118);
+            var7 = DirectionalCreatureParticleSweep.a(StartupArchiveState.field_b, 480, var11, RasterBuffer.field_a, -118);
             var8 = var7 + 2;
             MessageMenuActionCodes.field_l = new int[var8];
             pt.field_a = new String[var8];
@@ -175,14 +175,14 @@ class SpriteSampleOperator extends TextureOperator {
             }
             MembershipBenefitsPriceSpriteState.field_a = new int[1];
             for (var9 = 0; var9 < var7; var9++) {
-              pt.field_a[var9] = db.field_b[var9];
+              pt.field_a[var9] = StartupArchiveState.field_b[var9];
             }
             pt.field_a[-2 + var8] = "";
             pt.field_a[-1 + var8] = EmailUpdateMessages.field_d;
             MessageMenuActionCodes.field_l[-1 + var8] = 0;
             MembershipBenefitsPriceSpriteState.field_a[0] = 2;
           }
-          fw.field_i.field_e = MembershipBenefitsPriceSpriteState.field_a.length;
+          FoodDefinitionTableState.field_i.field_e = MembershipBenefitsPriceSpriteState.field_a.length;
           var7Lifetime1 = 0;
           for (var8Lifetime1 = 0; var8Lifetime1 < pt.field_a.length; var8Lifetime1++) {
             stackIn_25_0 = true;
@@ -196,7 +196,7 @@ class SpriteSampleOperator extends TextureOperator {
             }
           }
           BattleScreenBase.field_b = -(var7Lifetime1 >> 1) + (var7Lifetime1 + ByteArrayPoolSupport.field_a);
-          MiniCreatureStatsPanel.field_f = (ShieldEvent.field_r + DraggableWidgetContainer.field_J << 1) * fw.field_i.field_e;
+          MiniCreatureStatsPanel.field_f = (ShieldEvent.field_r + DraggableWidgetContainer.field_J << 1) * FoodDefinitionTableState.field_i.field_e;
           StatusEffectInfo.field_a = ByteArrayPoolSupport.field_a - (var7Lifetime1 >> 1);
           for (var8Lifetime2 = 0; var8Lifetime2 < pt.field_a.length; var8Lifetime2++) {
             stackIn_37_0 = MiniCreatureStatsPanel.field_f;
@@ -208,7 +208,7 @@ class SpriteSampleOperator extends TextureOperator {
             MiniCreatureStatsPanel.field_f = stackIn_37_0 + stackIn_38_1;
           }
           GasCloudSpecial.field_q = FridgeCreature.field_w - (MiniCreatureStatsPanel.field_f >> 1);
-          fw.field_i.initializeMenuSelection(param4, param3 ^ -86, rh.findMenuItemAtPoint(CreatureProfileDialog.field_p, (byte) -126, PointerYAndBoardTileState.field_m), 0);
+          FoodDefinitionTableState.field_i.initializeMenuSelection(param4, param3 ^ -86, rh.findMenuItemAtPoint(CreatureProfileDialog.field_p, (byte) -126, PointerYAndBoardTileState.field_m), 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

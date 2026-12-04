@@ -156,7 +156,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
 
     final void write(PacketBuffer param0, byte param1) {
         try {
-          FlirtAnimation.a(this.target, 109, param0);
+          FlirtAnimation.writePackedCreatureReference(this.target, 109, param0);
           int var3_int = -94 % ((param1 - 34) / 58);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fda.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

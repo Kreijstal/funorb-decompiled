@@ -205,7 +205,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             }
             return true;
           }
-          BananarangAnimation.e(17035);
+          BananarangAnimation.releaseBattleSpriteBanks(17035);
           TargetedAttackEvent.a(true, IterableNodeHashTable.field_a);
           LobbyChatEntry.field_f = null;
           var1_int = BrickPatternOperator.field_m.readUnsignedByte(16711935);

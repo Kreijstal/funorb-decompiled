@@ -26,11 +26,11 @@ final class ByteArrayPoolSupport {
           return var2_ref_byte__;
         }
         if (param0 == param1 &&
-          mc.field_h > 0) {
-          fieldTemp$4 = mc.field_h - 1;
-          mc.field_h = mc.field_h - 1;
+          LobbyAcceptActionState.field_h > 0) {
+          fieldTemp$4 = LobbyAcceptActionState.field_h - 1;
+          LobbyAcceptActionState.field_h = LobbyAcceptActionState.field_h - 1;
           var2_ref_byte__Lifetime1 = BananarangEvent.field_q[fieldTemp$4];
-          BananarangEvent.field_q[mc.field_h] = null;
+          BananarangEvent.field_q[LobbyAcceptActionState.field_h] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param0 == 30000 &&
@@ -87,7 +87,7 @@ final class ByteArrayPoolSupport {
             ByteArrayPoolSupport.acquireByteArray(62, 123);
           }
           param1.writeShort(param2.moveId, -112);
-          FlirtAnimation.a(param2.creature, 110, param1);
+          FlirtAnimation.writePackedCreatureReference(param2.creature, 110, param1);
           param2.writeOrderPayload(param0 ^ 14, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "sd.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');

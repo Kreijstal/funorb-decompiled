@@ -34,20 +34,20 @@ final class CreaturePoseAnimation extends AnimationNode {
         try {
           var1_int = 0;
           while (ClientModeAndKeyboardState.pollKeyboardSnapshotEvent(127)) {
-            fw.field_i.handleVerticalMenuKeys(true);
-            if (!fw.field_i.isSelectionActivated(0)) {
+            FoodDefinitionTableState.field_i.handleVerticalMenuKeys(true);
+            if (!FoodDefinitionTableState.field_i.isSelectionActivated(0)) {
               continue;
             }
             var1_int = 1;
           }
-          fw.field_i.updatePointerSelection(rh.findMenuItemAtPoint(PointerXState.field_a, (byte) -128, QuickChatCategoryDefinition.field_r), -119, rh.findMenuItemAtPoint(CreatureProfileDialog.field_p, (byte) -123, PointerYAndBoardTileState.field_m));
-          if (fw.field_i.isSelectionActivated(0)) {
+          FoodDefinitionTableState.field_i.updatePointerSelection(rh.findMenuItemAtPoint(PointerXState.field_a, (byte) -128, QuickChatCategoryDefinition.field_r), -119, rh.findMenuItemAtPoint(CreatureProfileDialog.field_p, (byte) -123, PointerYAndBoardTileState.field_m));
+          if (FoodDefinitionTableState.field_i.isSelectionActivated(0)) {
             var1_int = 1;
           }
           var2 = 0;
           if (var1_int != 0 &&
-            fw.field_i.field_g >= 0) {
-            var2 = MembershipBenefitsPriceSpriteState.field_a[fw.field_i.field_g];
+            FoodDefinitionTableState.field_i.field_g >= 0) {
+            var2 = MembershipBenefitsPriceSpriteState.field_a[FoodDefinitionTableState.field_i.field_g];
             if (2 == var2) {
               SuperSpeedAllSpecial.b(param0 - 16);
             }

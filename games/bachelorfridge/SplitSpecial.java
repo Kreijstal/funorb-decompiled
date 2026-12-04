@@ -74,9 +74,9 @@ final class SplitSpecial extends SpecialOrder {
             return stackIn_3_0;
           }
           stackIn_7_0 = rba.field_a.field_xb;
-          stackIn_7_1 = rg.field_h + 2;
+          stackIn_7_1 = LeaderboardRequestAndNoticeState.field_h + 2;
           stackIn_7_2 = 2;
-          stackIn_7_3 = (rg.field_h * 3 + 6) * param1;
+          stackIn_7_3 = (LeaderboardRequestAndNoticeState.field_h * 3 + 6) * param1;
           stackIn_8_4 = (QuickChatAndRetryState.field_m == rba.field_a.field_xb);
           boolean decompiledFrameRemainder0 = true;
           var3_int = ((VerticalScrollPane) (Object) stackIn_7_0).handleVerticalScrollInput(stackIn_7_1, stackIn_7_2, stackIn_7_3, stackIn_8_4, param2, true) ? 1 : 0;
@@ -126,7 +126,7 @@ final class SplitSpecial extends SpecialOrder {
                   var7.field_zb.field_ab = var11;
                   var7.field_zb.field_v = TeleportAnimation.field_x;
                   var12 = 1;
-                  var7.field_zb.setBounds(rg.field_h, 31407, 3 + TeleportAnimation.field_x.field_n, 0, var9);
+                  var7.field_zb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, 3 + TeleportAnimation.field_x.field_n, 0, var9);
                 }
                 var7.field_Eb.field_gb = var10;
                 var7.field_Db.field_gb = var10;
@@ -149,7 +149,7 @@ final class SplitSpecial extends SpecialOrder {
                   stackIn_36_1 = var7.field_xb;
                 }
                 stackIn_35_0.field_Z = stackIn_36_1;
-                var7.field_Db.setBounds(rg.field_h, param0 + 31407, var14, var13, var9);
+                var7.field_Db.setBounds(LeaderboardRequestAndNoticeState.field_h, param0 + 31407, var14, var13, var9);
                 stackIn_39_0 = var7.field_Eb;
                 if (null != var7.field_vb) {
                   stackIn_40_1 = var7.field_vb;
@@ -157,10 +157,10 @@ final class SplitSpecial extends SpecialOrder {
                   stackIn_40_1 = HomingMissileAnimation.field_y;
                 }
                 stackIn_39_0.field_Z = stackIn_40_1;
-                var7.field_Eb.setBounds(rg.field_h, 31407, 80, var7.field_sb - 80, var9);
+                var7.field_Eb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, 80, var7.field_sb - 80, var9);
                 stackIn_44_0 = (var7.field_Db.field_Z.equals(var7.field_xb)) ? 0 : 1;
                 var15 = stackIn_44_0;
-                var9 = var9 + rg.field_h;
+                var9 = var9 + LeaderboardRequestAndNoticeState.field_h;
                 if (var3_int == 0) {
                   var7.field_hb = var9 - var7.field_p;
                 }

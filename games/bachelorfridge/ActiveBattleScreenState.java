@@ -26,7 +26,7 @@ final class ActiveBattleScreenState {
         ArchiveIndex.field_q = new UiComponent((long)param0, (UiComponent) null);
         ClientCanvasLayoutState.field_b.addChildComponent(-1, FridgeInterface.field_f);
         ClientCanvasLayoutState.field_b.addChildComponent(param0 - 1, ArchiveIndex.field_q);
-        ArchiveIndex.field_q.addChildComponent(-1, tv.field_o);
+        ArchiveIndex.field_q.addChildComponent(-1, CreatureMovementDefinition.field_o);
         ArchiveIndex.field_q.addChildComponent(-1, FloatingNotice.field_h);
         BacteriumAnimation.a(param1, true);
     }

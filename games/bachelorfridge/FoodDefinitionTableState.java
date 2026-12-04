@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fw extends IntrusiveNode {
+final class FoodDefinitionTableState extends IntrusiveNode {
     int field_k;
     static IndexedSprite field_f;
     int field_g;
@@ -35,7 +35,7 @@ final class fw extends IntrusiveNode {
         try {
           if (!param4) {
             var14 = (Sprite) null;
-            fw.createHorizontalThreeSliceFrame((byte) 13, (Sprite) null, (Sprite) null, (Sprite) null);
+            FoodDefinitionTableState.createHorizontalThreeSliceFrame((byte) 13, (Sprite) null, (Sprite) null, (Sprite) null);
           }
           param6 -= 3;
           if (param1.field_q < param2) {
@@ -176,7 +176,7 @@ final class fw extends IntrusiveNode {
         return var2;
     }
 
-    fw(int param0, int param1) {
+    FoodDefinitionTableState(int param0, int param1) {
         this.field_k = param0;
         this.field_g = param1;
     }

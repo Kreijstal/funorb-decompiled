@@ -16,7 +16,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        rg var5 = null;
+        LeaderboardRequestAndNoticeState var5 = null;
         int var5_int = 0;
         int var6 = 0;
         QuickChatLobbyMessages var6_ref_gea = null;
@@ -32,7 +32,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
           var3 = -49 / ((param0 + 10) / 41);
           var4 = var11.readUnsignedByte(16711935);
           if (var2 == 0) {
-            var5 = (rg) (ModalDialogHost.field_C.beginForward((byte) 90));
+            var5 = (LeaderboardRequestAndNoticeState) (ModalDialogHost.field_C.beginForward((byte) 90));
             if (var5 == null) {
               vc.a((byte) -124);
               return;
@@ -68,7 +68,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
             var6_ref_gea.unlink(false);
             return;
           }
-          SpiltMilkEvent.reportClientError(1, "LR1: " + CreatureFeedingTutorialLesson.d((byte) -116), (Throwable) null);
+          SpiltMilkEvent.reportClientError(1, "LR1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -116), (Throwable) null);
           vc.a((byte) -71);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

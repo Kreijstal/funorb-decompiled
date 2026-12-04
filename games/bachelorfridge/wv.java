@@ -44,7 +44,7 @@ final class wv extends pu {
             var3 = Integer.parseInt(TextInputWidget.field_E[var2_int][0]);
             var4 = TextInputWidget.field_E[var2_int][3];
             var5 = TextInputWidget.field_E[var2_int][4];
-            var6 = m.a(var2_int, (byte) 98, 1);
+            var6 = BattleSoundAndDisarmState.a(var2_int, (byte) 98, 1);
             var7 = ClientSurfaceAndLobbyLabels.a(var2_int, -55, 2);
             var8 = new int[13];
             var13 = ArchiveProceduralTextureProvider.field_h[var2_int - 1];
@@ -53,13 +53,13 @@ final class wv extends pu {
             var9 = TextInputWidget.field_E[var2_int][15];
             if (7 != var6) {
               if (var6 == 6) {
-                var8Lifetime1[1] = m.a(var2_int, (byte) 105, 5);
+                var8Lifetime1[1] = BattleSoundAndDisarmState.a(var2_int, (byte) 105, 5);
                 var8Lifetime1[4] = ClientSurfaceAndLobbyLabels.a(var2_int, -67, 6);
                 var8Lifetime1[7] = ClientSurfaceAndLobbyLabels.a(var2_int, -72, 7);
                 var8Lifetime1[10] = ClientSurfaceAndLobbyLabels.a(var2_int, -124, 8);
               } else {
-                var8Lifetime1[1] = m.a(var2_int, (byte) 30, 5);
-                var8Lifetime1[4] = m.a(var2_int, (byte) 99, 6);
+                var8Lifetime1[1] = BattleSoundAndDisarmState.a(var2_int, (byte) 30, 5);
+                var8Lifetime1[4] = BattleSoundAndDisarmState.a(var2_int, (byte) 99, 6);
                 var8Lifetime1[7] = ClientSurfaceAndLobbyLabels.a(var2_int, 68, 7);
                 var8Lifetime1[10] = ClientSurfaceAndLobbyLabels.a(var2_int, 61, 8);
               }

@@ -17,11 +17,11 @@ final class RisingStatusIconEffect extends TileEffect {
         RuntimeException decompiledCaughtException = null;
         try {
           var13 = new UiComponent(0L, (UiComponent) null);
-          var13.field_eb = GasCloudAnimation.a((byte) -85, param12, param0);
-          var13.field_A = GasCloudAnimation.a((byte) 119, param1, param5);
-          var13.field_db = GasCloudAnimation.a((byte) -38, param3, param9);
-          var13.field_K = GasCloudAnimation.a((byte) -115, param8, param10);
-          var13.field_X = GasCloudAnimation.a((byte) 73, param4, param11);
+          var13.field_eb = GasCloudAnimation.createStatusIconFrameSprites((byte) -85, param12, param0);
+          var13.field_A = GasCloudAnimation.createStatusIconFrameSprites((byte) 119, param1, param5);
+          var13.field_db = GasCloudAnimation.createStatusIconFrameSprites((byte) -38, param3, param9);
+          var13.field_K = GasCloudAnimation.createStatusIconFrameSprites((byte) -115, param8, param10);
+          var13.field_X = GasCloudAnimation.createStatusIconFrameSprites((byte) 73, param4, param11);
           var13.field_jb = param7;
           var13.field_gb = param2;
           if (param6 != -24) {

@@ -15,11 +15,11 @@ final class IncomingAnimation extends EventAnimation {
     private IncomingEvent field_E;
     private int field_A;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, String param6, String param7, int param8) {
+    final static void registerThirdCategoryMoveDefinition(int param0, int param1, int param2, int param3, int param4, int param5, String param6, String param7, int param8) {
         try {
           WhirlpoolDigest.field_e[VerticalGradientOperator.field_m] = (MoveDefinition) ((Object) new a(param1, param4, param0, param6, param7, param3, param5, param8));
           if (param2 != 12635) {
-            IncomingAnimation.f(-58);
+            IncomingAnimation.layoutSlidingLobbyControls(-58);
           }
           VerticalGradientOperator.field_m = VerticalGradientOperator.field_m + 1;
         } catch (RuntimeException runtimeException) {
@@ -46,23 +46,23 @@ final class IncomingAnimation extends EventAnimation {
           this.field_D = StripedProgressWidget.field_F.toRgbSprite();
           var3_int = this.screen.field_h.width;
           var4 = this.screen.field_h.height;
-          var5 = DiveBomberAnimation.nextIntBelowBound(4, m.field_a, -2147483648);
+          var5 = DiveBomberAnimation.nextIntBelowBound(4, BattleSoundAndDisarmState.field_a, -2147483648);
           if (var5 != 0) {
             if (var5 != 1) {
               if (var5 == 2) {
                 this.field_B = var3_int + 3;
-                this.field_C = -3 + DiveBomberAnimation.nextIntBelowBound(6 + var4 - 2, m.field_a, -2147483648) + 1;
+                this.field_C = -3 + DiveBomberAnimation.nextIntBelowBound(6 + var4 - 2, BattleSoundAndDisarmState.field_a, -2147483648) + 1;
               } else {
-                this.field_B = DiveBomberAnimation.nextIntBelowBound(4 + var3_int, m.field_a, -2147483648) - 3 + 1;
+                this.field_B = DiveBomberAnimation.nextIntBelowBound(4 + var3_int, BattleSoundAndDisarmState.field_a, -2147483648) - 3 + 1;
                 this.field_C = -3;
               }
             } else {
-              this.field_B = DiveBomberAnimation.nextIntBelowBound(5 + var3_int, m.field_a, -2147483648) - 2;
+              this.field_B = DiveBomberAnimation.nextIntBelowBound(5 + var3_int, BattleSoundAndDisarmState.field_a, -2147483648) - 2;
               this.field_C = 3 + var4;
             }
           } else {
             this.field_B = -3;
-            this.field_C = DiveBomberAnimation.nextIntBelowBound(-1 + var4 + 6, m.field_a, -2147483648) - 3;
+            this.field_C = DiveBomberAnimation.nextIntBelowBound(-1 + var4 + 6, BattleSoundAndDisarmState.field_a, -2147483648) - 3;
           }
           this.field_y = this.field_m;
           return;
@@ -127,7 +127,7 @@ final class IncomingAnimation extends EventAnimation {
         if (TutorialLesson.field_g == this.field_w) {
           this.field_x.c(-26450);
           this.field_w = SplitAnimation.field_w;
-          MusicPatchPcmStream.a(256, -1, 29);
+          MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 29);
         }
         if (ov.field_e.length <= this.field_A) {
           this.d(-73);
@@ -153,7 +153,7 @@ final class IncomingAnimation extends EventAnimation {
         this.field_E.apply(this.screen.field_h, false);
         if (param0 >= -22) {
           String var3 = (String) null;
-          IncomingAnimation.a(20, 100, 70, 26, 13, -84, (String) null, (String) null, -119);
+          IncomingAnimation.registerThirdCategoryMoveDefinition(20, 100, 70, 26, 13, -84, (String) null, (String) null, -119);
         }
     }
 
@@ -241,7 +241,7 @@ final class IncomingAnimation extends EventAnimation {
         }
     }
 
-    final static void f(int param0) {
+    final static void layoutSlidingLobbyControls(int param0) {
         int var1 = (FullscreenFocusCanvas.field_b - 640) / 2;
         int var2 = FridgeInterface.field_b * FridgeInterface.field_b;
         int var3 = var2 - CrossedSineBandsOperator.field_q * CrossedSineBandsOperator.field_q;

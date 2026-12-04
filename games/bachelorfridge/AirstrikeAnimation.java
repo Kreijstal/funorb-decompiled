@@ -84,7 +84,7 @@ final class AirstrikeAnimation extends EventAnimation {
         this.field_v = false;
         try {
           this.field_B = param1;
-          stackIn_4_0 = ((m.field_a.nextInt() & 1) != 0) ? 0 : 1;
+          stackIn_4_0 = ((BattleSoundAndDisarmState.field_a.nextInt() & 1) != 0) ? 0 : 1;
           var3_int = stackIn_4_0;
           var4 = this.field_B.field_u;
           var5 = this.field_B.field_t;
@@ -95,7 +95,7 @@ final class AirstrikeAnimation extends EventAnimation {
             dupTemp$1.field_w = dupTemp$1.field_w - var6 * this.field_y;
           }
           if (var4 > 0) {
-            this.field_F = this.field_I[var4 >> 1].e((byte) -120);
+            this.field_F = this.field_I[var4 >> 1].createAirstrikeActorAtProjectedPosition((byte) -120);
             this.addChild(27799, this.field_F);
           }
           return;
@@ -380,7 +380,7 @@ final class AirstrikeAnimation extends EventAnimation {
           var10 = this.field_I[this.field_B.field_u >> 1];
           var4_ref = var10;
           if (var4_ref != null) {
-            var10.d(320);
+            var10.updateAirstrikeProjectileScreenOffset(320);
           }
         }
         if (var3Lifetime1 == 0) {

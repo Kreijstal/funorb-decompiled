@@ -12,7 +12,7 @@ final class FoodBasketItemList {
         if (param2 > -81) {
           return;
         }
-        mg.field_k = param1;
+        CreatureBounceAnimation.field_k = param1;
     }
 
     public static void releaseStatics(int param0) {

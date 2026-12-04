@@ -355,7 +355,7 @@ class CreatureProfile extends IntrusiveNode {
           var3_int = param0.readUnsignedByte(16711935);
           this.field_h = new IntrusiveDeque();
           for (var4 = 0; var4 < var3_int; var4++) {
-            this.field_h.addLast(new CreatureFoodSlotEntry(fw.field_h[param0.readUnsignedByte(16711935)], param0.readUnsignedByte(16711935)), true);
+            this.field_h.addLast(new CreatureFoodSlotEntry(FoodDefinitionTableState.field_h[param0.readUnsignedByte(16711935)], param0.readUnsignedByte(16711935)), true);
           }
           var4Lifetime1 = param0.readUnsignedMedium(3);
           this.field_j = new int[MagnifierHoverSpriteState.countSetBits(param1, var4Lifetime1) + 1];

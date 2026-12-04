@@ -29,7 +29,7 @@ class FramedMessageDialog {
         }
     }
 
-    final void a(String param0, int param1, int param2, int param3, int param4, int param5) {
+    final void addDialogButton(String param0, int param1, int param2, int param3, int param4, int param5) {
         UiComponent var7 = null;
         if (param2 != -4586) {
           return;
@@ -71,7 +71,7 @@ class FramedMessageDialog {
         }
     }
 
-    final int b(int param0) {
+    final int pollDialogButtonIndex(int param0) {
         int var4 = BachelorFridge.field_y;
         this.field_a.updateComponentTreeInput(19842, true);
         UiComponent var2 = (UiComponent) (this.field_a.children.beginForward((byte) 90));

@@ -1,14 +1,14 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mw extends TileEffect {
+final class TileFlameBorderAnimation extends TileEffect {
     static String field_g;
     private int field_h;
     private int field_j;
     static String field_i;
     private int field_f;
 
-    private final int d(int param0) {
+    private final int advanceFlameHeight(int param0) {
         this.field_h = this.field_h + 1;
         if (param0 < 15) {
           return -105;
@@ -16,14 +16,14 @@ final class mw extends TileEffect {
         return (int)(30.0 * (Math.sin((double)this.field_h) * Math.sin((double)this.field_h / 10.0) * Math.cos((double)this.field_h / 23.0) * Math.sin((double)this.field_h / 3.4) + 1.0) * Math.max(Math.min(Math.pow(0.5 + Math.sin((double)this.field_j / 20.0), 6.0), 1.0), 0.0));
     }
 
-    private final void b(int param0, int param1, int param2, int param3) {
+    private final void drawHorizontalFlameEdge(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = BachelorFridge.field_y;
         if (param0 <= 7) {
           field_i = (String) null;
         }
         for (var5 = param2; param3 > var5; var5++) {
-          oaa.a(var5, (byte) -121, this.d(58), param1);
+          oaa.a(var5, (byte) -121, this.advanceFlameHeight(58), param1);
         }
     }
 
@@ -79,11 +79,11 @@ final class mw extends TileEffect {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3) {
+    private final void drawVerticalFlameEdge(int param0, int param1, int param2, int param3) {
         int var5 = 0;
         int var6 = BachelorFridge.field_y;
         for (var5 = param2; var5 < param1; var5++) {
-          oaa.a(param0, (byte) -113, this.d(param3 - 83), var5);
+          oaa.a(param0, (byte) -113, this.advanceFlameHeight(param3 - 83), var5);
         }
         if (param3 != 128) {
           this.a(93, -70, 105, 70, 45);
@@ -91,7 +91,7 @@ final class mw extends TileEffect {
     }
 
     final boolean advanceTileEffect(int param0) {
-        CreatureFeedingTutorialLesson.e((byte) 113);
+        CreatureFeedingTutorialLesson.initializeFlameColorRamp((byte) 113);
         if (Math.max(Math.min(Math.pow(0.5 + Math.sin((double)this.field_j / 20.0), 6.0), 1.0), 0.0) <= 0.1) {
           this.field_f = this.field_f + 1;
         } else {
@@ -115,21 +115,21 @@ final class mw extends TileEffect {
         param0 = param0 - param4;
         param3 = param3 - param2;
         if (param1 != 8192) {
-          this.a(-46, 96, 57, -19);
+          this.drawVerticalFlameEdge(-46, 96, 57, -19);
         }
         if (param0 == 0) {
           if (0 <= param3) {
-            this.b(117, param4, param2, 1 + param3);
+            this.drawHorizontalFlameEdge(117, param4, param2, 1 + param3);
           } else {
-            this.b(85, param4, param2 + param3, 1 - param3);
+            this.drawHorizontalFlameEdge(85, param4, param2 + param3, 1 - param3);
           }
           return;
         }
         if (param3 == 0) {
           if (param0 >= 0) {
-            this.a(param2, param0 + 1, param4, 128);
+            this.drawVerticalFlameEdge(param2, param0 + 1, param4, 128);
           } else {
-            this.a(param2, -param0 + 1, param0 + param4, 128);
+            this.drawVerticalFlameEdge(param2, -param0 + 1, param0 + param4, 128);
           }
           return;
         }
@@ -147,7 +147,7 @@ final class mw extends TileEffect {
           param0 = param0 + param4;
           while (param4 <= param0) {
             var7 = param2 >> 16;
-            oaa.a(var7, (byte) -127, this.d(param1 ^ 8296), param4);
+            oaa.a(var7, (byte) -127, this.advanceFlameHeight(param1 ^ 8296), param4);
             param2 = param2 + var6;
             param4++;
           }
@@ -159,30 +159,30 @@ final class mw extends TileEffect {
           param3 = param3 + param2;
           while (param3 >= param2) {
             var7 = param4 >> 16;
-            oaa.a(param2, (byte) -115, this.d(99), var7);
+            oaa.a(param2, (byte) -115, this.advanceFlameHeight(99), var7);
             param4 = param4 + var6;
             param2++;
           }
         }
     }
 
-    mw(BattleScreen param0, int param1, int param2) {
+    TileFlameBorderAnimation(BattleScreen param0, int param1, int param2) {
         super(param0, param1, param2);
         this.field_h = 0;
         try {
-          CreatureFeedingTutorialLesson.e((byte) 17);
+          CreatureFeedingTutorialLesson.initializeFlameColorRamp((byte) 17);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mw.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }
     }
 
-    final static void a(byte param0, int param1, int param2, int param3, String param4, String param5, int param6, int param7) {
+    final static void registerSimpleMoveDefinition(byte param0, int param1, int param2, int param3, String param4, String param5, int param6, int param7) {
         try {
-          WhirlpoolDigest.field_e[VerticalGradientOperator.field_m] = (MoveDefinition) ((Object) new tv(param7, param3, param1, param4, param5, param6, param2));
+          WhirlpoolDigest.field_e[VerticalGradientOperator.field_m] = (MoveDefinition) ((Object) new CreatureMovementDefinition(param7, param3, param1, param4, param5, param6, param2));
           VerticalGradientOperator.field_m = VerticalGradientOperator.field_m + 1;
           if (param0 > -117) {
             String var9 = (String) null;
-            mw.containsCurrentPasswordIgnoringCase((String) null, -49);
+            TileFlameBorderAnimation.containsCurrentPasswordIgnoringCase((String) null, -49);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mw.L(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + (param5 != null ? "{...}" : "null") + ',' + param6 + ',' + param7 + ')');

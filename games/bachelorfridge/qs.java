@@ -95,7 +95,7 @@ final class qs extends pu {
           }
         }
         if (CrossedSineBandsOperator.field_q > 0) {
-          IncomingAnimation.f(param0 + 11100);
+          IncomingAnimation.layoutSlidingLobbyControls(param0 + 11100);
         }
         if (CreatureActionPanelState.field_p > 0) {
           TabbedWidgetContainer.c(CreatureActionPanelState.field_p, false);

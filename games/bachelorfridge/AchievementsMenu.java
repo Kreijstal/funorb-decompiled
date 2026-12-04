@@ -32,9 +32,9 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             LobbyListAndActionState.field_f[param0]) {
             return false;
           }
-          return !hp.isPackedBitSet(param0, (byte) -99, BoardTileChangeSequence.field_l) ? true : false;
+          return !FridgeViewProgressState.isPackedBitSet(param0, (byte) -99, BoardTileChangeSequence.field_l) ? true : false;
         }
-        return hp.isPackedBitSet(param0, (byte) -102, TextureLine.field_i);
+        return FridgeViewProgressState.isPackedBitSet(param0, (byte) -102, TextureLine.field_i);
     }
 
     public static void releaseStatics(byte param0) {
@@ -307,7 +307,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
           var4 = new Sprite(32, 32);
           ScoringTileFlash.a(param0 ^ 18958, var4);
           this.getAchievementIcon(121, param1).drawQuarterSize(0, 0);
-          db.restoreRasterState(109);
+          StartupArchiveState.restoreRasterState(109);
           this.field_q[param1] = SlowAllSpecial.a(var4, var3, false, 255, 91, 8);
         }
         if (param0 != 18958) {
@@ -320,7 +320,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
         if (!param1) {
           this.drawMenu(-29);
         }
-        return hp.isPackedBitSet(param0, (byte) -121, ZombiesSpecial.field_q);
+        return FridgeViewProgressState.isPackedBitSet(param0, (byte) -121, ZombiesSpecial.field_q);
     }
 
     final void updateMenu(int param0) {
@@ -369,7 +369,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             var6 = ((BitmapFont) ((Object) var3)).field_u << 1;
             var7 = new Sprite(var5, var6);
             ScoringTileFlash.a(0, var7);
-            hp.drawNineSliceFrame(var5, 0, (byte) 108, var6, StripedProgressWidget.field_A, 0);
+            FridgeViewProgressState.drawNineSliceFrame(var5, 0, (byte) 108, var6, StripedProgressWidget.field_A, 0);
             for (var8 = 0; var7.field_v.length > var8; var8++) {
               if (0 != var7.field_v[var8]) {
                 var7.field_v[var8] = MassPoisonSpecial.bitwiseOr(var7.field_v[var8], -16777216);
@@ -377,10 +377,10 @@ final class AchievementsMenu extends IconButtonMenuScreen {
             }
             this.field_l = (Sprite) ((Object) new ArgbSprite(var5 << 1, var6 << 1));
             this.field_l.bindAsRenderTarget();
-            var8Lifetime1 = DiveBomberAnimation.nextIntBelowBound(768, m.field_a, -2147483648) - 384;
+            var8Lifetime1 = DiveBomberAnimation.nextIntBelowBound(768, BattleSoundAndDisarmState.field_a, -2147483648) - 384;
             MassPoisonEvent.a(false, var6 << 3, var5 << 4, 4096, 4096, var6 << 4, var5 << 3, var8Lifetime1, var7);
             ((BitmapFont) ((Object) var3)).drawCentred(param1, var5, (9 * var6 >> 3) - 2, -16711423, -1);
-            db.restoreRasterState(104);
+            StartupArchiveState.restoreRasterState(104);
             this.field_l.trimTransparentBorders();
             this.field_m = param1;
           }

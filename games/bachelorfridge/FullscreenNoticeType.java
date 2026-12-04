@@ -40,7 +40,7 @@ final class FullscreenNoticeType {
               BoundedRandomAccessFile.field_e[var2] = var2;
             }
             for (var2Lifetime1 = 0; var2Lifetime1 < -1 + var1_int; var2Lifetime1++) {
-              var3 = DiveBomberAnimation.nextIntBelowBound(var1_int - var2Lifetime1, m.field_a, -2147483648) + var2Lifetime1;
+              var3 = DiveBomberAnimation.nextIntBelowBound(var1_int - var2Lifetime1, BattleSoundAndDisarmState.field_a, -2147483648) + var2Lifetime1;
               if (~var3 != ~var2Lifetime1) {
                 var4 = BoundedRandomAccessFile.field_e[var2Lifetime1];
                 BoundedRandomAccessFile.field_e[var2Lifetime1] = BoundedRandomAccessFile.field_e[var3];
@@ -101,17 +101,17 @@ final class FullscreenNoticeType {
         var5 = BachelorFridge.field_y;
         try {
           if (78 == IncomingGamePacketState.field_a) {
-            if (null != mg.field_m) {
-              if (!mg.field_m.hasCompletedFridgeTutorial((byte) 127)) {
+            if (null != CreatureBounceAnimation.field_m) {
+              if (!CreatureBounceAnimation.field_m.hasCompletedFridgeTutorial((byte) 127)) {
                 ColorFillOperator.initializeFridgeTutorialStages(0, 20208);
               }
               var9 = CreatureStatusVisual.a(0, BrickPatternOperator.field_m);
               var1 = var9;
               var2_ref_int__ = SnowSpecial.a(true, BrickPatternOperator.field_m);
               var3_ref_rk__ = ShapeRasterState.a((byte) 124, BrickPatternOperator.field_m);
-              mg.field_m.field_e = var9;
-              mg.field_m.field_f = var2_ref_int__;
-              mg.field_m.field_i = var3_ref_rk__;
+              CreatureBounceAnimation.field_m.field_e = var9;
+              CreatureBounceAnimation.field_m.field_f = var2_ref_int__;
+              CreatureBounceAnimation.field_m.field_i = var3_ref_rk__;
               FlirtAnimation.e((byte) -66);
             }
             MatchingFieldValidator.field_j = false;
@@ -126,7 +126,7 @@ final class FullscreenNoticeType {
             for (var4 = 0; var3 > var4; var4++) {
               var6[BrickPatternOperator.field_m.readUnsignedByte(16711935)] = BrickPatternOperator.field_m.readUnsignedByte(16711935);
             }
-            mg.field_m.field_f = var2_ref_int__Lifetime1;
+            CreatureBounceAnimation.field_m.field_f = var2_ref_int__Lifetime1;
             LinkWidgetRenderer.a((byte) -111, var1_int != 0);
             if (var1_int != 0) {
               LobbyChatEntry.field_f.refreshFoodStockFromSave(11);

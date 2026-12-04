@@ -22,7 +22,7 @@ final class LobbyGameLogoState extends pu {
         RuntimeException var20 = null;
         try {
           RasterBuffer.field_a = param6;
-          lha.field_b = param5;
+          SlidingFoodIcon.field_b = param5;
           CreaturePoseAnimation.a(param15, param17, param13, (byte) -64, param3);
           LobbyDialogFrameState.configureLobbyDialogFrame(param2, param10, param14, param9);
           if (param9) {

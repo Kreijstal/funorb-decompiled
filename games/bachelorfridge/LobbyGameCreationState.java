@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dn {
+final class LobbyGameCreationState {
     static FullscreenNoticeType field_b;
     static int field_a;
 

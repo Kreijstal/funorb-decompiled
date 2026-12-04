@@ -73,7 +73,7 @@ final class DirectionalCreatureParticleBurst extends CreatureOverlayEffect {
             this.field_l.addLast(var9, true);
           }
         }
-        AirstrikeProjectileAnimation.a(121, this.field_l, this.field_g, this.field_f);
+        AirstrikeProjectileAnimation.randomizeProjectileParticleVelocities(121, this.field_l, this.field_g, this.field_f);
         return true;
     }
 

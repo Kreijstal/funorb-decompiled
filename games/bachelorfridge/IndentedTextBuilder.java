@@ -85,7 +85,7 @@ final class IndentedTextBuilder {
         WidgetRenderStyle.drawDepthSortedModels(-8144);
         if (var5 < 256) {
           SoftwareRasterizer.fillRectangleAlpha(0, 0, SoftwareRasterizer.field_i, SoftwareRasterizer.field_c, 0, -var5 + 256);
-          db.restoreRasterState(110);
+          StartupArchiveState.restoreRasterState(110);
           if (WhirlpoolDigest.field_d < 150) {
             BuffVendorSpecial.field_r.drawHalfSize(var3, var4);
           } else {
@@ -96,18 +96,18 @@ final class IndentedTextBuilder {
             var6 < 50) {
             if (var6 < 20) {
               var7 = var6 * 256 / 20;
-              rg.field_j.drawAdditive(var3, var4, var7);
+              LeaderboardRequestAndNoticeState.field_j.drawAdditive(var3, var4, var7);
             } else {
               if (30 > var6) {
-                rg.field_j.drawAdditive(var3, var4, 256);
+                LeaderboardRequestAndNoticeState.field_j.drawAdditive(var3, var4, 256);
               } else {
                 var7 = (-(256 * var6) + 12800) / 20;
-                rg.field_j.drawAdditive(var3, var4, var7);
+                LeaderboardRequestAndNoticeState.field_j.drawAdditive(var3, var4, var7);
               }
             }
           }
         } else {
-          db.restoreRasterState(110);
+          StartupArchiveState.restoreRasterState(110);
           if (WhirlpoolDigest.field_d >= 150) {
             nd.field_g.drawWithOpacity(var3 + 15, var4 + 10, var5);
             var6 = WhirlpoolDigest.field_d - 125;
@@ -118,12 +118,12 @@ final class IndentedTextBuilder {
                   var7 = var6 * 256 / 20;
                 } else {
                   if (30 > var6) {
-                    rg.field_j.drawAdditive(var3, var4, 256);
+                    LeaderboardRequestAndNoticeState.field_j.drawAdditive(var3, var4, 256);
                     break regionExit1;
                   }
                   var7 = (-(256 * var6) + 12800) / 20;
                 }
-                rg.field_j.drawAdditive(var3, var4, var7);
+                LeaderboardRequestAndNoticeState.field_j.drawAdditive(var3, var4, var7);
               }
             }
           } else {
@@ -133,13 +133,13 @@ final class IndentedTextBuilder {
               var6 < 50) {
               if (var6 < 20) {
                 var7 = var6 * 256 / 20;
-                rg.field_j.drawAdditive(var3, var4, var7);
+                LeaderboardRequestAndNoticeState.field_j.drawAdditive(var3, var4, var7);
               } else {
                 if (30 <= var6) {
                   var7 = (-(256 * var6) + 12800) / 20;
-                  rg.field_j.drawAdditive(var3, var4, var7);
+                  LeaderboardRequestAndNoticeState.field_j.drawAdditive(var3, var4, var7);
                 } else {
-                  rg.field_j.drawAdditive(var3, var4, 256);
+                  LeaderboardRequestAndNoticeState.field_j.drawAdditive(var3, var4, 256);
                 }
               }
             }

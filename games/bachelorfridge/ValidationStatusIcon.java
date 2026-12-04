@@ -31,7 +31,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             StatusEffectInfo.field_f = new Sprite(var10, var11);
             ScoringTileFlash.a(0, StatusEffectInfo.field_f);
             var16.drawRotatedAbout(112, 144, var16.field_n << 4, var16.field_o << 4, -this.field_D << 10, 4096);
-            db.restoreRasterState(89);
+            StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var16.field_n, var6 - var16.field_o, 256);
             return;
           }
@@ -39,7 +39,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             StatusEffectInfo.field_f = new Sprite(var10, var11);
             ScoringTileFlash.a(0, StatusEffectInfo.field_f);
             var16.drawRotatedAbout(112, 144, var16.field_n << 4, var16.field_o << 4, -this.field_D << 10, 4096);
-            db.restoreRasterState(89);
+            StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var16.field_n, var6 - var16.field_o, 256);
             return;
           }
@@ -47,14 +47,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             StatusEffectInfo.field_f = new Sprite(var10, var11);
             ScoringTileFlash.a(0, StatusEffectInfo.field_f);
             var16.drawRotatedAbout(112, 144, var16.field_n << 4, var16.field_o << 4, -this.field_D << 10, 4096);
-            db.restoreRasterState(89);
+            StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var16.field_n, var6 - var16.field_o, 256);
             return;
           }
           ScoringTileFlash.a(0, StatusEffectInfo.field_f);
           SoftwareRasterizer.clear();
           var16.drawRotatedAbout(112, 144, var16.field_n << 4, var16.field_o << 4, -this.field_D << 10, 4096);
-          db.restoreRasterState(89);
+          StartupArchiveState.restoreRasterState(89);
           StatusEffectInfo.field_f.drawAdditive(var5 - var16.field_n, var6 - var16.field_o, 256);
           return;
         }
@@ -66,7 +66,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             StatusEffectInfo.field_f = new Sprite(var10Lifetime1, var11Lifetime1);
             ScoringTileFlash.a(0, StatusEffectInfo.field_f);
             var17.drawRotatedAbout(112, 144, var17.field_n << 4, var17.field_o << 4, -this.field_D << 10, 4096);
-            db.restoreRasterState(89);
+            StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var17.field_n, var6 - var17.field_o, 256);
             return;
           }
@@ -74,7 +74,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
             StatusEffectInfo.field_f = new Sprite(var10Lifetime1, var11Lifetime1);
             ScoringTileFlash.a(0, StatusEffectInfo.field_f);
             var17.drawRotatedAbout(112, 144, var17.field_n << 4, var17.field_o << 4, -this.field_D << 10, 4096);
-            db.restoreRasterState(89);
+            StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var17.field_n, var6 - var17.field_o, 256);
             return;
           }
@@ -82,14 +82,14 @@ final class ValidationStatusIcon extends InteractiveWidget {
             StatusEffectInfo.field_f = new Sprite(var10Lifetime1, var11Lifetime1);
             ScoringTileFlash.a(0, StatusEffectInfo.field_f);
             var17.drawRotatedAbout(112, 144, var17.field_n << 4, var17.field_o << 4, -this.field_D << 10, 4096);
-            db.restoreRasterState(89);
+            StartupArchiveState.restoreRasterState(89);
             StatusEffectInfo.field_f.drawAdditive(var5 - var17.field_n, var6 - var17.field_o, 256);
             return;
           }
           ScoringTileFlash.a(0, StatusEffectInfo.field_f);
           SoftwareRasterizer.clear();
           var17.drawRotatedAbout(112, 144, var17.field_n << 4, var17.field_o << 4, -this.field_D << 10, 4096);
-          db.restoreRasterState(89);
+          StartupArchiveState.restoreRasterState(89);
           StatusEffectInfo.field_f.drawAdditive(var5 - var17.field_n, var6 - var17.field_o, 256);
           return;
         }

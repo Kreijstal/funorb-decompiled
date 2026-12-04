@@ -241,7 +241,7 @@ final class PlayerContextMenu {
             var7 = this.getTargetDisplayName(8510);
             var4 = var7;
             var5 = DisableAnimation.b(-100, this.field_j);
-            var6 = DisableAnimation.a((byte) 5, this.field_j) ? 1 : 0;
+            var6 = DisableAnimation.isPlayerIgnored((byte) 5, this.field_j) ? 1 : 0;
             if (var5 == null &&
               var6 == 0) {
               this.field_a.addTextAction(FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var7}, ClippedThickRectangleRasterizer.field_a), true, 4);
@@ -323,7 +323,7 @@ final class PlayerContextMenu {
               HomingMissileEvent.a(param0 ^ -117, this.field_b, param1, 0);
             }
           } else {
-            BufferedSocket.a(this.field_j, (byte) 89, this.field_e);
+            BufferedSocket.openPrivateMessageComposer(this.field_j, (byte) 89, this.field_e);
           }
         }
         return true;
@@ -389,7 +389,7 @@ final class PlayerContextMenu {
 
     private final boolean openPlayerReportDialog(int param0, int param1, int param2) {
         if (param0 == 17) {
-          HslAdjustOperator.field_n = new ReportReasonDialog(this.field_g.field_D, this.field_g.field_M, this.field_g.field_sb, this.field_g.field_p, param1, BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, this.field_j, this.field_e);
+          HslAdjustOperator.field_n = new ReportReasonDialog(this.field_g.field_D, this.field_g.field_M, this.field_g.field_sb, this.field_g.field_p, param1, BoundedRandomAccessFile.field_d, FridgeFoodListState.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k, this.field_j, this.field_e);
           return true;
         }
         if (param2 != -12211) {

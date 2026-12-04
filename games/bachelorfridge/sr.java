@@ -240,7 +240,7 @@ final class sr {
         }
     }
 
-    final static void a(byte param0) {
+    final static void decreaseMusicVolume(byte param0) {
         int var1 = 0;
         if (32 >= DelayedGamePacket.field_k) {
           FlyCaptureAnimation.setSharedAudioVolume(119, 0);
@@ -260,7 +260,7 @@ final class sr {
         return param0 | param1;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void selectLocalizedStartupStatusMessages(int param0, byte param1) {
         if (param1 < 5) {
           field_c = (boolean[]) null;
         }

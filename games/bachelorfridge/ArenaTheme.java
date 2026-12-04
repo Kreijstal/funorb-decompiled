@@ -588,7 +588,7 @@ abstract class ArenaTheme {
                 if (param4 != 33) {
                   return null;
                 }
-                return fw.field_f;
+                return FoodDefinitionTableState.field_f;
               }
               var7 = param3 * param0 % 3;
               return BagAndTileDropSprites.field_c[var7];

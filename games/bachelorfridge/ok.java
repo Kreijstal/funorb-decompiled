@@ -53,7 +53,7 @@ final class ok extends UiComponent {
         }
     }
 
-    final static UiComponent f(byte param0) {
+    final static UiComponent getContactListRowsWidget(byte param0) {
         if (param0 != -15) {
           return (UiComponent) null;
         }
@@ -82,7 +82,7 @@ final class ok extends UiComponent {
     }
 
     final static int c(int param0, int param1) {
-        PcmSample var2 = mg.getCreatureSoundSample((byte) -126, param0);
+        PcmSample var2 = CreatureBounceAnimation.getCreatureSoundSample((byte) -126, param0);
         if (var2 == null) {
           return 0;
         }

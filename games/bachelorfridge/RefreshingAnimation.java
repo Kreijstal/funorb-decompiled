@@ -19,7 +19,7 @@ final class RefreshingAnimation extends EventAnimation {
         return paa.a(15000);
     }
 
-    final static void a(ResourceArchive param0, boolean param1, boolean param2, ResourceArchive param3) {
+    final static void initializeLobbyChatResources(ResourceArchive param0, boolean param1, boolean param2, ResourceArchive param3) {
         try {
           if (!param1) {
             RefreshingAnimation.clearRefreshingAnimationSharedReference(126);
@@ -87,7 +87,7 @@ final class RefreshingAnimation extends EventAnimation {
     public static void clearRefreshingAnimationSharedReference(int param0) {
         if (param0 != -1) {
           ResourceArchive var2 = (ResourceArchive) null;
-          RefreshingAnimation.a((ResourceArchive) null, true, true, (ResourceArchive) null);
+          RefreshingAnimation.initializeLobbyChatResources((ResourceArchive) null, true, true, (ResourceArchive) null);
           field_v = null;
           return;
         }

@@ -85,13 +85,13 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
         field_r = null;
     }
 
-    final void d(int param0) {
+    final void updateAirstrikeProjectileScreenOffset(int param0) {
         int var2 = this.field_w * this.field_q + this.field_p;
         int var3 = this.field_u + this.field_k * this.field_w;
         this.field_j.field_s.setClampedBoardOrigin(107, 240 - var3, param0 - var2);
     }
 
-    final static void a(int param0, IntrusiveDeque param1, int param2, Random param3) {
+    final static void randomizeProjectileParticleVelocities(int param0, IntrusiveDeque param1, int param2, Random param3) {
         DirectionalBattleParticle var4 = null;
         int var5 = 0;
         RuntimeException stackIn_12_0 = null;
@@ -137,7 +137,7 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
         }
     }
 
-    final ActorAnimation e(byte param0) {
+    final ActorAnimation createAirstrikeActorAtProjectedPosition(byte param0) {
         int var2 = 0;
         int var3 = 0;
         ActorAnimation var4 = null;
@@ -176,7 +176,7 @@ final class AirstrikeProjectileAnimation extends AnimationNode {
           return true;
         }
         if (this.field_w == -15) {
-          MusicPatchPcmStream.a(192, -1, 1);
+          MusicPatchPcmStream.playBattleSampleWithGain(192, -1, 1);
         }
         if (this.field_w == 0) {
           this.d((byte) 95);

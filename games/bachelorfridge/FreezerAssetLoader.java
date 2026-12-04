@@ -56,7 +56,7 @@ final class FreezerAssetLoader extends pu {
         RageSpecial.field_p = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame_hover", param1, -68, "basic");
         BattleState.field_I = LoginIdentifierType.loadNineSliceTilesWithFullEdges("button_frame_pressed", param1, 60, "basic");
         DreamsEvent.field_r = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "stars");
-        DiveBomberAnimation.a(DreamsEvent.field_r, 96);
+        DiveBomberAnimation.expandSpriteFramesToFullSize(DreamsEvent.field_r, 96);
         ColorizeOperator.field_k = FullHealEvent.loadFirstColorSpriteByName("creatureviewer_bg", param1, "basic", (byte) -127);
         a.field_o = FullHealEvent.loadFirstColorSpriteByName("selected_splat", param1, "basic", (byte) 106);
         SnowAnimation.field_y = FullHealEvent.loadFirstColorSpriteByName("creatureviewer_button", param1, "basic", (byte) -46);
@@ -70,17 +70,17 @@ final class FreezerAssetLoader extends pu {
         SmallFoodCategoryIcons.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "category_icons_small", param1, -121);
         AccountRequestField.field_b = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "move_icons");
         CreatureFeedingTutorialLesson.field_l = pi.loadColorSpriteFramesByName(param1, -8845, "basic", "icon_frames");
-        hp.field_b = new Sprite[CreatureFeedingTutorialLesson.field_l.length];
+        FridgeViewProgressState.field_b = new Sprite[CreatureFeedingTutorialLesson.field_l.length];
         for (var2_intLifetime2 = 0; var2_intLifetime2 < CreatureFeedingTutorialLesson.field_l.length; var2_intLifetime2++) {
-          hp.field_b[var2_intLifetime2] = new Sprite(CreatureFeedingTutorialLesson.field_l[var2_intLifetime2].field_q, CreatureFeedingTutorialLesson.field_l[var2_intLifetime2].field_p);
-          hp.field_b[var2_intLifetime2].bindAsRenderTarget();
+          FridgeViewProgressState.field_b[var2_intLifetime2] = new Sprite(CreatureFeedingTutorialLesson.field_l[var2_intLifetime2].field_q, CreatureFeedingTutorialLesson.field_l[var2_intLifetime2].field_p);
+          FridgeViewProgressState.field_b[var2_intLifetime2].bindAsRenderTarget();
           FlyEvent.a(5587456, CreatureFeedingTutorialLesson.field_l[var2_intLifetime2], (byte) -116, 0, 0);
           ProgressDialog.field_U.setAsRasterTarget((byte) -41);
         }
         ZombiesAnimation.field_y = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, -79, "shop_cost_left");
         wja.field_l = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, param0 ^ -76, "shop_cost_right");
         us.field_b = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 104, "shop_cost_mid");
-        fw.createHorizontalThreeSliceFrame((byte) -122, us.field_b, wja.field_l, ZombiesAnimation.field_y);
+        FoodDefinitionTableState.createHorizontalThreeSliceFrame((byte) -122, us.field_b, wja.field_l, ZombiesAnimation.field_y);
         ZombiesEvent.field_q = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "shop_bg");
         BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "button_add_to_cart");
         FridgeControlIconState.field_a = BagpipeSpecial.loadFirstIndexedSpriteByName(param1, -1, "basic", "icon_buy");

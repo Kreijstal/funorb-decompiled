@@ -107,7 +107,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var5 = (CharSequence) ((Object) param1);
-          var3 = hp.a(var5, 0);
+          var3 = FridgeViewProgressState.a(var5, 0);
           if (var3 != null) {
             stackIn_2_0 = var3;
             return stackIn_2_0;

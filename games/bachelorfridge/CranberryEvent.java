@@ -49,7 +49,7 @@ final class CranberryEvent extends SpecialEvent {
           if (param0 > -12) {
             CranberryEvent.releaseStatics((byte) -104);
           }
-          FlirtAnimation.a(this.field_q, 117, param1);
+          FlirtAnimation.writePackedCreatureReference(this.field_q, 117, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "rb.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

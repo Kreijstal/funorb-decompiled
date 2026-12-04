@@ -79,7 +79,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
 
     public final jg getValidationStatus(int param0) {
         if (this.hasMissingInput((byte) 5)) {
-          return md.field_o;
+          return FridgeFoodInstructionText.field_o;
         }
         if (param0 != -19704) {
           return (jg) null;

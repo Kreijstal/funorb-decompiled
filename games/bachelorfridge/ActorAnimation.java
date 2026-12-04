@@ -51,7 +51,7 @@ final class ActorAnimation extends AnimationNode {
         this(param0, param1.field_s.tileX, param1.field_s.tileY);
     }
 
-    private final void b(boolean param0) {
+    private final void initializeActorMotionPath(boolean param0) {
         CurvePoint var12 = null;
         CurvePoint var13 = null;
         CurvePoint var14 = null;
@@ -89,7 +89,7 @@ final class ActorAnimation extends AnimationNode {
 
     final boolean isFinished(byte param0) {
         if (null == this.field_q) {
-          this.b(true);
+          this.initializeActorMotionPath(true);
         }
         CurvePoint var2 = this.field_q.sampleCurvePoint((double)this.field_s / 50.0, 91);
         int var3 = var2.field_c;

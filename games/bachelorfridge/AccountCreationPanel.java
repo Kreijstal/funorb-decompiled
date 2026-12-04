@@ -312,7 +312,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
             this.handleKey(65, 76, 'ￜ', (UiWidget) null);
           }
           if (this.field_M == param1) {
-            MusicPatchPcmStream.d((byte) 70);
+            MusicPatchPcmStream.openReportAbusePanel((byte) 70);
             return;
           }
           if (param1 != this.field_L) {
@@ -456,7 +456,7 @@ final class AccountCreationPanel extends WidgetContainer implements TextHotspotL
           if (var4 == ActiveSoundEffect.field_g) {
             return false;
           }
-          if (md.field_o != var4) {
+          if (FridgeFoodInstructionText.field_o != var4) {
             return true;
           }
           return false;

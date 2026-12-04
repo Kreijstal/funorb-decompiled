@@ -65,7 +65,7 @@ final class BufferedSocket implements Runnable {
             this.notifyAll();
             if (param0 < 26) {
               var5 = (ResourceArchive) null;
-              BufferedSocket.a(true, (ResourceArchive) null);
+              BufferedSocket.allocateFridgeModelCache(true, (ResourceArchive) null);
             }
           }
           if (null != this.field_m) {
@@ -87,7 +87,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(boolean param0, ResourceArchive param1) {
+    final static void allocateFridgeModelCache(boolean param0, ResourceArchive param1) {
         int var2_int = 0;
         int var3 = 0;
         int var4 = 0;
@@ -123,7 +123,7 @@ final class BufferedSocket implements Runnable {
         }
     }
 
-    final static void a(String param0, byte param1, long param2) {
+    final static void openPrivateMessageComposer(String param0, byte param1, long param2) {
         CharSequence var6 = null;
         try {
           ChatComposerState.field_d = 2;
@@ -134,7 +134,7 @@ final class BufferedSocket implements Runnable {
           DiscreteSliderWidget.restoreChatInputFocus(0);
           if (param1 <= 42) {
             ResourceArchive var5 = (ResourceArchive) null;
-            BufferedSocket.a(true, (ResourceArchive) null);
+            BufferedSocket.allocateFridgeModelCache(true, (ResourceArchive) null);
           }
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "pj.D(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
@@ -536,12 +536,12 @@ final class BufferedSocket implements Runnable {
         }
         if (param0 != -47) {
           ResourceArchive var3 = (ResourceArchive) null;
-          BufferedSocket.a(true, (ResourceArchive) null);
+          BufferedSocket.allocateFridgeModelCache(true, (ResourceArchive) null);
         }
         return this.field_f.read();
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, Sprite[] param5) {
+    final static void drawHorizontalThreeSliceStrip(int param0, int param1, int param2, int param3, int param4, Sprite[] param5) {
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
         String stackIn_14_2 = null;

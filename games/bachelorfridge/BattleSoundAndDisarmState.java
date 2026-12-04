@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class m {
+final class BattleSoundAndDisarmState {
     static String field_c;
     static Random field_a;
     static PcmSampleStream field_b;
@@ -24,7 +24,7 @@ final class m {
         field_c = null;
         field_b = null;
         if (param0 < 67) {
-          m.a(65, (byte) -106, 41);
+          BattleSoundAndDisarmState.a(65, (byte) -106, 41);
         }
     }
 

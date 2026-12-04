@@ -347,7 +347,7 @@ final class TargetedAttackAnimation extends CreatureAttackAnimation {
           var5.field_s.applyMoveCooldown(this.field_o.moveId, (byte) -87);
           this.field_j = 25;
           if (this.field_o.field_r) {
-            var5.queueFloatingCreatureText(16777152, 54, m.field_c);
+            var5.queueFloatingCreatureText(16777152, 54, BattleSoundAndDisarmState.field_c);
           } else {
             if (this.field_o.field_n) {
               var5.queueFloatingCreatureText(16761024, 89, PerlinNoiseOperator.field_o);

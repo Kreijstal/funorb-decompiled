@@ -288,7 +288,7 @@ final class WidgetRenderStyle {
         RuntimeException var6_ref = null;
         int var7 = 0;
         try {
-          hp.drawNineSliceFrame(param2.width, param4 + param2.x, (byte) -5, param2.height, this.field_c, param2.y + param0);
+          FridgeViewProgressState.drawNineSliceFrame(param2.width, param4 + param2.x, (byte) -5, param2.height, this.field_c, param2.y + param0);
           if (null != this.field_g) {
             var6_int = param4 + (param2.x + this.field_f);
             var7 = param0 - (-param2.y - this.field_d);
@@ -528,7 +528,7 @@ final class WidgetRenderStyle {
     final static void sendPendingClientRecords(int param0, int param1) {
         int var3 = 0;
         QuickChatLobbyMessages var4 = null;
-        rg var5 = null;
+        LeaderboardRequestAndNoticeState var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = BachelorFridge.field_y;
@@ -541,10 +541,10 @@ final class WidgetRenderStyle {
           if (param1 != -16482) {
             return;
           }
-          var5 = (rg) (ModalDialogHost.field_C.beginForward((byte) 90));
+          var5 = (LeaderboardRequestAndNoticeState) (ModalDialogHost.field_C.beginForward((byte) 90));
           while (var5 != null) {
             FoodBasketIconWidget.a(93, var5, param0);
-            var5 = (rg) (ModalDialogHost.field_C.nextForward(0));
+            var5 = (LeaderboardRequestAndNoticeState) (ModalDialogHost.field_C.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

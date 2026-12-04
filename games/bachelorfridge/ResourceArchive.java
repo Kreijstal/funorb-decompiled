@@ -659,10 +659,10 @@ final class ResourceArchive {
           if (param0 != 75) {
             field_b = 75;
           }
-          var4 = (LeaderboardQueryResult) (rg.field_f.beginForward((byte) 90));
+          var4 = (LeaderboardQueryResult) (LeaderboardRequestAndNoticeState.field_f.beginForward((byte) 90));
           while (var4 != null) {
             InterfaceSpriteBounds.sendLeaderboardRequest(param1, (byte) 58, var4);
-            var4 = (LeaderboardQueryResult) (rg.field_f.nextForward(0));
+            var4 = (LeaderboardQueryResult) (LeaderboardRequestAndNoticeState.field_f.nextForward(0));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

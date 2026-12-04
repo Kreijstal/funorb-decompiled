@@ -27,28 +27,28 @@ final class tka extends TileEffect {
               return false;
             }
             this.field_e.field_h.setTerrain((byte) 68, 36, this.field_d, this.field_c);
-            MusicPatchPcmStream.a(64, -1, 24);
+            MusicPatchPcmStream.playBattleSampleWithGain(64, -1, 24);
             return true;
           }
-          MusicPatchPcmStream.a(192, -1, 25);
+          MusicPatchPcmStream.playBattleSampleWithGain(192, -1, 25);
           fieldTemp$1 = this.field_f - 1;
           this.field_f = this.field_f - 1;
           if (fieldTemp$1 >= 0) {
             return false;
           }
           this.field_e.field_h.setTerrain((byte) 68, 36, this.field_d, this.field_c);
-          MusicPatchPcmStream.a(64, -1, 24);
+          MusicPatchPcmStream.playBattleSampleWithGain(64, -1, 24);
           return true;
         }
         if (this.field_f == 60) {
-          MusicPatchPcmStream.a(192, -1, 25);
+          MusicPatchPcmStream.playBattleSampleWithGain(192, -1, 25);
           fieldTemp$2 = this.field_f - 1;
           this.field_f = this.field_f - 1;
           if (fieldTemp$2 >= 0) {
             return false;
           }
           this.field_e.field_h.setTerrain((byte) 68, 36, this.field_d, this.field_c);
-          MusicPatchPcmStream.a(64, -1, 24);
+          MusicPatchPcmStream.playBattleSampleWithGain(64, -1, 24);
           return true;
         }
         int fieldTemp$3 = this.field_f - 1;
@@ -57,7 +57,7 @@ final class tka extends TileEffect {
           return false;
         }
         this.field_e.field_h.setTerrain((byte) 68, 36, this.field_d, this.field_c);
-        MusicPatchPcmStream.a(64, -1, 24);
+        MusicPatchPcmStream.playBattleSampleWithGain(64, -1, 24);
         return true;
     }
 
@@ -89,8 +89,8 @@ final class tka extends TileEffect {
         super(param0, param1, param2);
         try {
           this.field_f = 80;
-          this.field_g = DiveBomberAnimation.nextIntBelowBound(129, m.field_a, -2147483648) - 64;
-          this.field_h = DiveBomberAnimation.nextIntBelowBound(65, m.field_a, -2147483648) - 32;
+          this.field_g = DiveBomberAnimation.nextIntBelowBound(129, BattleSoundAndDisarmState.field_a, -2147483648) - 64;
+          this.field_h = DiveBomberAnimation.nextIntBelowBound(65, BattleSoundAndDisarmState.field_a, -2147483648) - 32;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "tka.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

@@ -160,7 +160,7 @@ final class ReportReasonDialog extends UiComponent {
     }
 
     final static void h(int param0) {
-        BananarangAnimation.e(17035);
+        BananarangAnimation.releaseBattleSpriteBanks(17035);
         TargetedAttackEvent.a(true, IterableNodeHashTable.field_a);
         LobbyChatEntry.field_f = null;
         int var1 = 3;
@@ -174,11 +174,11 @@ final class ReportReasonDialog extends UiComponent {
         }
         int var7 = 0;
         BattleState var8 = new BattleState(var1, var2, var3, var4, var5, var6);
-        IntrusiveDeque var9 = mg.field_m.field_e.field_m;
+        IntrusiveDeque var9 = CreatureBounceAnimation.field_m.field_e.field_m;
         CreatureProfile[] var10 = new CreatureProfile[var9.countWithOffset(param0 + 28716)];
         var9.copyToArray((byte) 88, var10);
         BattleScreen var11 = new BattleScreen(var8, var7, var10, false);
-        hp.field_c = 0;
+        FridgeViewProgressState.field_c = 0;
         ActiveBattleScreenState.field_c = var11;
         AttackOrder.c((byte) -124);
         qi.a((byte) 78);
@@ -417,16 +417,16 @@ final class ReportReasonDialog extends UiComponent {
             this.field_Gb.setBounds(24, 31407, var19 + 26, 0, 0);
             this.field_Fb.setBounds(15, 31407, 15, this.field_Gb.field_sb - 20, 5);
             var21 = 10;
-            this.field_wb.setBounds(rg.field_h * 2, 31407, var19, 13, var21);
-            var21 = var21 + 2 * rg.field_h;
-            this.field_xb.setBounds(2 * rg.field_h, 31407, var19, 13, var21);
-            var21 = var21 + (10 + rg.field_h * 2);
-            this.field_yb.setBounds(rg.field_h, 31407, 0, 0, var21);
-            var21 = var21 + (rg.field_h + 10);
+            this.field_wb.setBounds(LeaderboardRequestAndNoticeState.field_h * 2, 31407, var19, 13, var21);
+            var21 = var21 + 2 * LeaderboardRequestAndNoticeState.field_h;
+            this.field_xb.setBounds(2 * LeaderboardRequestAndNoticeState.field_h, 31407, var19, 13, var21);
+            var21 = var21 + (10 + LeaderboardRequestAndNoticeState.field_h * 2);
+            this.field_yb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, 0, 0, var21);
+            var21 = var21 + (LeaderboardRequestAndNoticeState.field_h + 10);
             if (null != this.field_Db) {
               var20Lifetime3 = this.field_Db.a((byte) -118, 4);
-              this.field_Db.a((byte) -42, rg.field_h, 13 + (var19 - var20Lifetime3) / 2, 4, var20Lifetime3, var21);
-              var21 = var21 + (10 + rg.field_h);
+              this.field_Db.a((byte) -42, LeaderboardRequestAndNoticeState.field_h, 13 + (var19 - var20Lifetime3) / 2, 4, var20Lifetime3, var21);
+              var21 = var21 + (10 + LeaderboardRequestAndNoticeState.field_h);
             }
             var28[0].setBounds(var17Lifetime5, 31407, var16Lifetime2, 13, var21);
             var28[1].setBounds(var17Lifetime5, 31407, var16Lifetime2, 13 - (-var16Lifetime2 - 13), var21);
@@ -448,8 +448,8 @@ final class ReportReasonDialog extends UiComponent {
           var15_int = 226;
           var16Lifetime1 = 10;
           var17Lifetime1 = this.field_wb.field_jb.lineCount(this.field_wb.field_Z, var15_int);
-          this.field_wb.setBounds(var17Lifetime1 * rg.field_h, 31407, var15_int, 13, var16Lifetime1);
-          var16Lifetime1 = var16Lifetime1 + var17Lifetime1 * rg.field_h;
+          this.field_wb.setBounds(var17Lifetime1 * LeaderboardRequestAndNoticeState.field_h, 31407, var15_int, 13, var16Lifetime1);
+          var16Lifetime1 = var16Lifetime1 + var17Lifetime1 * LeaderboardRequestAndNoticeState.field_h;
           this.field_Ab.setBounds(var16Lifetime1 + 10, 31407, 26 + var15_int, 0, 24);
           this.field_Ab.field_eb = FridgePlayerProfile.createRoundedPanelBorderSprites(11579568, 3, this.field_Ab.field_p, 8421504, 2105376, (byte) 17);
           var18Lifetime1 = 13 + var15_int + 13;
@@ -509,12 +509,12 @@ final class ReportReasonDialog extends UiComponent {
     }
 
     final static void g(byte param0) {
-        mg.field_m = new FridgePlayerProfile();
+        CreatureBounceAnimation.field_m = new FridgePlayerProfile();
         Random discarded$0 = new Random();
         int var1 = 63 % ((-7 - param0) / 47);
     }
 
-    final boolean g(int param0) {
+    final boolean isReportDetailsPanelExpanded(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 != 0) {
           return false;

@@ -55,7 +55,7 @@ final class RisingBeamAnimation extends TileEffect {
             stackIn_9_0 = DreamsEvent.field_q;
             return stackIn_9_0;
           }
-          if (DisableAnimation.a((byte) 5, param0)) {
+          if (DisableAnimation.isPlayerIgnored((byte) 5, param0)) {
             stackIn_12_0 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{param0}, ByteStorage.field_d);
             return stackIn_12_0;
           }

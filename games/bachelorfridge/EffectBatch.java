@@ -134,7 +134,7 @@ final class EffectBatch extends BattleUpdate {
               continue;
             }
             if (var3 == 2) {
-              this.field_m.addLast(db.decodeCreatureStatOrHealthEffect(param0, 95), true);
+              this.field_m.addLast(StartupArchiveState.decodeCreatureStatOrHealthEffect(param0, 95), true);
               continue;
             }
             if (var3 == 3) {
@@ -142,7 +142,7 @@ final class EffectBatch extends BattleUpdate {
               continue;
             }
             if (var3 == 4) {
-              this.field_m.addLast(uha.b(param0, -7), true);
+              this.field_m.addLast(uha.decodeCreaturePoseEffect(param0, -7), true);
               continue;
             }
             if (5 == var3) {
@@ -156,7 +156,7 @@ final class EffectBatch extends BattleUpdate {
             if (var3 != 7) {
               throw new RuntimeException();
             }
-            this.field_m.addLast(ClamsEvent.a(-1547040176, param0), true);
+            this.field_m.addLast(ClamsEvent.decodeClearPendingPetAttackEffect(-1547040176, param0), true);
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

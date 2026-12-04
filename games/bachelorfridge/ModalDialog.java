@@ -9,7 +9,7 @@ abstract class ModalDialog extends WidgetContainer {
     static UiComponent field_F;
 
     ModalDialog(ModalDialogHost param0, int param1, int param2) {
-        super(-param1 + InvincibleAnimation.field_v >> 1, mi.field_k - param2 >> 1, param1, param2, (WidgetRenderer) null);
+        super(-param1 + InvincibleAnimation.field_v >> 1, SequentialTileHighlight.field_k - param2 >> 1, param1, param2, (WidgetRenderer) null);
         try {
           this.field_G = param0;
           this.field_E = 0;
@@ -21,11 +21,11 @@ abstract class ModalDialog extends WidgetContainer {
 
     final void setCenteredSize(int param0, int param1, int param2) {
         if (param0 < -9) {
-          this.setBounds(-param2 + InvincibleAnimation.field_v >> 1, param1, (byte) 59, param2, mi.field_k - param1 >> 1);
+          this.setBounds(-param2 + InvincibleAnimation.field_v >> 1, param1, (byte) 59, param2, SequentialTileHighlight.field_k - param1 >> 1);
           return;
         }
         this.field_C = true;
-        this.setBounds(-param2 + InvincibleAnimation.field_v >> 1, param1, (byte) 59, param2, mi.field_k - param1 >> 1);
+        this.setBounds(-param2 + InvincibleAnimation.field_v >> 1, param1, (byte) 59, param2, SequentialTileHighlight.field_k - param1 >> 1);
     }
 
     boolean snapDialogAnimation(int param0) {
@@ -98,7 +98,7 @@ abstract class ModalDialog extends WidgetContainer {
           var5 = 42 % ((-20 - param0) / 54);
           this.drawDialogBackground(0, (byte) -109, 0);
           super.draw((byte) 43, -this.y - param1, param2, -param3 - this.x);
-          db.restoreRasterState(110);
+          StartupArchiveState.restoreRasterState(110);
           CrossedSineBandsOperator.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
           return;
         }
@@ -109,7 +109,7 @@ abstract class ModalDialog extends WidgetContainer {
           var5Lifetime1 = 42 % ((-20 - param0) / 54);
           this.drawDialogBackground(0, (byte) -109, 0);
           super.draw((byte) 43, -this.y - param1, param2, -param3 - this.x);
-          db.restoreRasterState(110);
+          StartupArchiveState.restoreRasterState(110);
           CrossedSineBandsOperator.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
           return;
         }
@@ -120,7 +120,7 @@ abstract class ModalDialog extends WidgetContainer {
           var5Lifetime2 = 42 % ((-20 - param0) / 54);
           this.drawDialogBackground(0, (byte) -109, 0);
           super.draw((byte) 43, -this.y - param1, param2, -param3 - this.x);
-          db.restoreRasterState(110);
+          StartupArchiveState.restoreRasterState(110);
           CrossedSineBandsOperator.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
           return;
         }
@@ -129,7 +129,7 @@ abstract class ModalDialog extends WidgetContainer {
         var5Lifetime3 = 42 % ((-20 - param0) / 54);
         this.drawDialogBackground(0, (byte) -109, 0);
         super.draw((byte) 43, -this.y - param1, param2, -param3 - this.x);
-        db.restoreRasterState(110);
+        StartupArchiveState.restoreRasterState(110);
         CrossedSineBandsOperator.field_u.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_E);
     }
 

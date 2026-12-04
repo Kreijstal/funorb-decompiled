@@ -12,7 +12,7 @@ final class CreatureProfileDialog {
     private int field_t;
     private UiComponent field_u;
     static GameConnectionPhase field_o;
-    private mj field_m;
+    private SingleButtonNoticeDialog field_m;
     private int field_e;
     private int[] field_d;
     private int[] field_n;
@@ -123,7 +123,7 @@ final class CreatureProfileDialog {
         if (this.field_u.field_R == 1 &&
           ClientException.field_a) {
           if (!this.hasValidMoveLoadout(true)) {
-            this.field_m = new mj(100, 150, 440, 160, wja.field_n);
+            this.field_m = new SingleButtonNoticeDialog(100, 150, 440, 160, wja.field_n);
             return;
           }
           RasterBuffer.playBattleSound(14, 7758);
@@ -139,7 +139,7 @@ final class CreatureProfileDialog {
           Crc32Table.a(18, (byte) -19);
         }
         if (this.field_m != null) {
-          if (this.field_m.b(0) == 0) {
+          if (this.field_m.pollDialogButtonIndex(0) == 0) {
             this.field_m = null;
           }
           return;
@@ -232,7 +232,7 @@ final class CreatureProfileDialog {
             if (var6 instanceof BasicMoveDefinition) {
               var3 = 1;
             }
-            if (var6 instanceof tv) {
+            if (var6 instanceof CreatureMovementDefinition) {
               var2 = 1;
             }
           }
@@ -342,7 +342,7 @@ final class CreatureProfileDialog {
               var7 = BuffVendorAnimation.field_A[var5][1];
               OneAnimation.field_E.drawRotated(0, var7, var6_int, -1049413117, 4096);
               var8_ref_oha = WhirlpoolDigest.field_e[IsaacRandom.field_f.field_b[BananarangEvent.field_s.field_g.field_m[var5]]];
-              if (!(var8_ref_oha instanceof tv)) {
+              if (!(var8_ref_oha instanceof CreatureMovementDefinition)) {
                 if (var8_ref_oha instanceof SpecialMoveDefinition) {
                   CreatureFeedingTutorialLesson.field_l[var8_ref_oha.field_b].drawGrayRampTinted(-(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var5].field_vb].field_b].field_q >> 1) - 1 + var6_int, -(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var5].field_vb].field_b].field_p >> 1) - 1 + var7, 14971949);
                 } else {
@@ -455,7 +455,7 @@ final class CreatureProfileDialog {
               }
               boolean decompiledFrameRemainder2 = true;
               OneAnimation.field_E.drawRotated(0, var5, var4, -1049413117, 4096);
-              if (!(var7 instanceof tv)) {
+              if (!(var7 instanceof CreatureMovementDefinition)) {
                 if (!(var7 instanceof SpecialMoveDefinition)) {
                   if (!(var7 instanceof a)) {
                     if (var7 instanceof BasicMoveDefinition) {
@@ -506,7 +506,7 @@ final class CreatureProfileDialog {
                 }
                 boolean decompiledFrameRemainder1 = true;
                 OneAnimation.field_E.drawRotated(0, var5, var4, -1049413117, 4096);
-                if (var7 instanceof tv) {
+                if (var7 instanceof CreatureMovementDefinition) {
                   CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].drawGrayRampTinted(var4 - (1 + (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].field_q >> 1)), -1 + (var5 - (CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].field_p >> 1)), 51233);
                 } else {
                   if (!(var7 instanceof SpecialMoveDefinition)) {
@@ -549,7 +549,7 @@ final class CreatureProfileDialog {
                 CreatureType.drawMoveIcon(true, MatchResultCreatureEntry.field_g[var3].field_rb, 1 + MatchResultCreatureEntry.field_g[var3].field_kb, MatchResultCreatureEntry.field_g[var3].field_vb, 106);
                 RefreshingAnimation.field_v.rotateNearest(RefreshingAnimation.field_v.field_n << 3, RefreshingAnimation.field_v.field_o << 3, 16 * var4, var5 * 16, 0, 4096);
               } else {
-                hp.field_b[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].rotateNearest(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].field_n << 3, CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].field_o << 3, 16 * var4, 16 * var5, 0, 4096);
+                FridgeViewProgressState.field_b[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].rotateNearest(CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].field_n << 3, CreatureFeedingTutorialLesson.field_l[WhirlpoolDigest.field_e[MatchResultCreatureEntry.field_g[var3].field_vb].field_b].field_o << 3, 16 * var4, 16 * var5, 0, 4096);
               }
             }
             decompiledFrameRemainder0 = false;
@@ -731,7 +731,7 @@ final class CreatureProfileDialog {
           var8 = new Sprite(350, 80);
           var8.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 330, 30, 5667119);
-          hp.drawNineSliceFrame(330, 0, (byte) -65, 30, StripedProgressWidget.field_A, 0);
+          FridgeViewProgressState.drawNineSliceFrame(330, 0, (byte) -65, 30, StripedProgressWidget.field_A, 0);
           this.field_i = new Sprite(340, 60);
           this.field_i.bindAsRenderTarget();
           var8.drawRotated(180, 60, 100, 4096);
@@ -739,7 +739,7 @@ final class CreatureProfileDialog {
           var9.bindAsRenderTarget();
           SoftwareRasterizer.clear();
           SoftwareRasterizer.fillRectangle(0, 0, 112, 30, 6127926);
-          hp.drawNineSliceFrame(112, 0, (byte) -42, 30, StripedProgressWidget.field_A, 0);
+          FridgeViewProgressState.drawNineSliceFrame(112, 0, (byte) -42, 30, StripedProgressWidget.field_A, 0);
           this.field_j = new Sprite(120, 60);
           this.field_j.bindAsRenderTarget();
           var9.drawRotated(60, 30, 0, 4096);
@@ -750,7 +750,7 @@ final class CreatureProfileDialog {
           var10.bindAsRenderTarget();
           SoftwareRasterizer.clear();
           SoftwareRasterizer.fillRectangle(0, 0, 100, 30, 6127926);
-          hp.drawNineSliceFrame(100, 0, (byte) 106, 30, StripedProgressWidget.field_A, 0);
+          FridgeViewProgressState.drawNineSliceFrame(100, 0, (byte) 106, 30, StripedProgressWidget.field_A, 0);
           this.field_c = new Sprite(120, 60);
           this.field_c.bindAsRenderTarget();
           var10.drawRotated(60, 30, 200, 4096);
@@ -760,7 +760,7 @@ final class CreatureProfileDialog {
           var11 = new Sprite(180, 30);
           var11.bindAsRenderTarget();
           SoftwareRasterizer.fillRectangle(0, 0, 180, 30, 6127926);
-          hp.drawNineSliceFrame(180, 0, (byte) -23, 30, StripedProgressWidget.field_A, 0);
+          FridgeViewProgressState.drawNineSliceFrame(180, 0, (byte) -23, 30, StripedProgressWidget.field_A, 0);
           this.field_g = new Sprite(200, 60);
           this.field_g.bindAsRenderTarget();
           var11.drawRotated(100, 30, 200, 4096);

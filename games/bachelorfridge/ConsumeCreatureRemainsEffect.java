@@ -42,7 +42,7 @@ final class ConsumeCreatureRemainsEffect extends EventEffect {
         try {
           int var3_int = 23 % ((param1 - 34) / 58);
           super.write(param0, (byte) 113);
-          FlirtAnimation.a(this.target, 115, param0);
+          FlirtAnimation.writePackedCreatureReference(this.target, 115, param0);
           param0.writeByte(this.field_j, 0);
           param0.writeByte(this.field_i, 0);
         } catch (RuntimeException runtimeException) {

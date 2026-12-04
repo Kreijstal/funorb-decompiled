@@ -98,7 +98,7 @@ final class WinningCreatureEntry extends MatchResultCreatureEntry {
 
     final void writeMatchResultCreature(int param0, PacketBuffer param1) {
         try {
-          FlirtAnimation.a(this.field_i, 123, param1);
+          FlirtAnimation.writePackedCreatureReference(this.field_i, 123, param1);
           int var3_int = -82 / ((param0 + 53) / 50);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "qja.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');

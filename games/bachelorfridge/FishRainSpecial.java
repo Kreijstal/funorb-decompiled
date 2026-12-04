@@ -130,7 +130,7 @@ final class FishRainSpecial extends SpecialOrder {
           RasterBuffer.field_d.drawComponentTree(true, 7802);
           TileCaptureFlash.field_g.drawText(SnowEvent.field_t, 22, 146, 16370176, -1);
           WidgetWrapper.field_z.drawText(SnowEvent.field_t, 22, 146, 65793, -1);
-          if (mg.field_m.field_a >= ArenaBasicsTutorialLesson.field_n) {
+          if (CreatureBounceAnimation.field_m.field_a >= ArenaBasicsTutorialLesson.field_n) {
             FridgeControlIconState.field_a.draw(48 + IntrusiveNode.field_a.field_kb, 4 + IntrusiveNode.field_a.field_rb);
             if (IntrusiveNode.field_a.field_T) {
               GreenTileParticleEffect.field_h.draw(48 + IntrusiveNode.field_a.field_kb, IntrusiveNode.field_a.field_rb + 4);
@@ -169,7 +169,7 @@ final class FishRainSpecial extends SpecialOrder {
           if (param1 != 36) {
             field_q = (String) null;
           }
-          var5 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{ti.a((byte) -120, 2, (long)mg.field_m.field_a, SetMoveSlotCooldownEffect.field_k, true)}, TimedAreaAttackAnimation.field_u);
+          var5 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{ti.a((byte) -120, 2, (long)CreatureBounceAnimation.field_m.field_a, SetMoveSlotCooldownEffect.field_k, true)}, TimedAreaAttackAnimation.field_u);
           TileCaptureFlash.field_g.drawRightAligned(var5, 600, 400, 16699649, -1);
           WidgetWrapper.field_z.drawRightAligned(var5, 600, 400, 65793, -1);
           ClamsAnimation.field_y.draw(412, 161);

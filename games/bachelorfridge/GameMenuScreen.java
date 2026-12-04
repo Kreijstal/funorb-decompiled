@@ -204,7 +204,7 @@ class GameMenuScreen {
           RasterBuffer.field_d.updateTwoAxisScrollPosition(vc.field_a * 32, false, 32, 105);
           BacteriumHorizontalSlideAnimation.field_q.updateComponentTreeInput(19842, true);
           BacteriumHorizontalSlideAnimation.field_q.updateTwoAxisScrollPosition(vc.field_a * 32, false, 32, 121);
-          var2 = (uu) (mda.field_b.children.beginForward((byte) 90));
+          var2 = (uu) (FridgeFoodListState.field_b.children.beginForward((byte) 90));
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (var2 == null))) {
             stackIn_11_0 = ~var2.field_R;
@@ -212,15 +212,15 @@ class GameMenuScreen {
             if (var3 == 0) {
               if (stackIn_11_0 == stackIn_11_1) {
                 if (ProxySocketConnector.field_f <= 0 &&
-                  !fw.field_h[var2.field_Cb].field_e) {
-                  var2 = (uu) (mda.field_b.children.nextForward(0));
+                  !FoodDefinitionTableState.field_h[var2.field_Cb].field_e) {
+                  var2 = (uu) (FridgeFoodListState.field_b.children.nextForward(0));
                   continue;
                 }
                 Crc32Table.a(32, (byte) 121);
                 RasterBuffer.playBattleSound(7, param1 ^ 29576);
                 ImageProducerRasterBuffer.a(param1 - 28204, var2.field_Cb, 1);
               }
-              var2 = (uu) (mda.field_b.children.nextForward(0));
+              var2 = (uu) (FridgeFoodListState.field_b.children.nextForward(0));
               continue;
             }
             break;
@@ -235,7 +235,7 @@ class GameMenuScreen {
           regionExit1: {
             IntrusiveNode.field_a.updateComponentTreeInput(19842, true);
             if (IntrusiveNode.field_a.field_R == 1) {
-              if (!(ArenaBasicsTutorialLesson.field_n <= mg.field_m.field_a) ||
+              if (!(ArenaBasicsTutorialLesson.field_n <= CreatureBounceAnimation.field_m.field_a) ||
                 !(LoginBufferAndProfileNoticeState.field_d > 0) ||
                 !DisableEvent.c(false)) {
                 RasterBuffer.playBattleSound(32, 7758);
@@ -265,7 +265,7 @@ class GameMenuScreen {
               if (!decompiledSharedTail0) {
                 LobbyChatEntry.field_f.sendFoodPurchaseRequest(false, FoodBasketItemList.field_d);
                 FoodBasketItemList.field_d = new IntrusiveDeque();
-                mg.field_m.field_a = mg.field_m.field_a - ArenaBasicsTutorialLesson.field_n;
+                CreatureBounceAnimation.field_m.field_a = CreatureBounceAnimation.field_m.field_a - ArenaBasicsTutorialLesson.field_n;
                 LoginBufferAndProfileNoticeState.field_d = 0;
                 ArenaBasicsTutorialLesson.field_n = 0;
                 decompiledSharedTail0 = (var3 != 0);
@@ -299,8 +299,8 @@ class GameMenuScreen {
               DreamsSpecial.field_p = LoginBufferAndProfileNoticeState.field_d - 1;
             }
           }
-          mg.field_l.updateComponentTreeInput(param1 - 8260, true);
-          if (mg.field_l.field_R == 1) {
+          CreatureBounceAnimation.field_l.updateComponentTreeInput(param1 - 8260, true);
+          if (CreatureBounceAnimation.field_l.field_R == 1) {
             Crc32Table.a(31, (byte) -127);
             RasterBuffer.playBattleSound(31, 7758);
             BananarangAnimation.field_Q = 1;
@@ -563,12 +563,12 @@ class GameMenuScreen {
             if (0 == var6 &&
               var9 == 0) {
               if (!(!this.field_e.isSelectionActivated(0))) {
-                if (mg.field_m != null &&
-                  !mg.field_m.hasCompletedFridgeTutorial((byte) 118)) {
+                if (CreatureBounceAnimation.field_m != null &&
+                  !CreatureBounceAnimation.field_m.hasCompletedFridgeTutorial((byte) 118)) {
                   if (!AttackUpAllAnimation.isAccountBackActionPending(param0 ^ 29947)) {
                     SpiltMilkSpecial.c((byte) -69);
                   }
-                  mg.field_m.resetToDefaultProfile(27185);
+                  CreatureBounceAnimation.field_m.resetToDefaultProfile(27185);
                 }
                 TileEffect.b((byte) -88);
               }
@@ -705,13 +705,13 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(0)) {
                 break regionExit1;
               }
-              if (null == mg.field_m) {
+              if (null == CreatureBounceAnimation.field_m) {
                 break regionExit2;
               }
-              if (!mg.field_m.hasCompletedFridgeTutorial((byte) 122)) {
+              if (!CreatureBounceAnimation.field_m.hasCompletedFridgeTutorial((byte) 122)) {
                 break regionExit2;
               }
-              if (mg.field_m.field_e.field_m.countWithOffset(0) == 0) {
+              if (CreatureBounceAnimation.field_m.field_e.field_m.countWithOffset(0) == 0) {
                 break regionExit2;
               }
               if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
@@ -1042,7 +1042,7 @@ class GameMenuScreen {
                 }
               }
               if (this.field_e.isLeftKey(param0 ^ 88)) {
-                sr.a((byte) -107);
+                sr.decreaseMusicVolume((byte) -107);
               }
               if (!this.field_e.isRightKey((byte) -73)) {
                 break regionExit2;
@@ -1103,13 +1103,13 @@ class GameMenuScreen {
               vs.field_d = false;
               sia.field_h = false;
               ByteStorage.field_b = true;
-              if (mg.field_m.hasCompletedFridgeTutorial((byte) 102)) {
+              if (CreatureBounceAnimation.field_m.hasCompletedFridgeTutorial((byte) 102)) {
                 break regionExit1;
               }
               if (!AttackUpAllAnimation.isAccountBackActionPending(param0 - 29881)) {
                 SpiltMilkSpecial.c((byte) -69);
               }
-              mg.field_m.resetToDefaultProfile(param0 ^ -27157);
+              CreatureBounceAnimation.field_m.resetToDefaultProfile(param0 ^ -27157);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1210,7 +1210,7 @@ class GameMenuScreen {
                 if (!this.canUseMenuButton(param1, 26891)) {
                   break regionExit2;
                 }
-                hp.field_c = -3;
+                FridgeViewProgressState.field_c = -3;
                 ((BattleScreenBase) ((Object) ActiveBattleScreenState.field_c)).leaveBattleView(8, param2);
                 vs.field_d = false;
                 Crc32Table.a(39, (byte) -97);
@@ -1310,7 +1310,7 @@ class GameMenuScreen {
               if (!this.field_e.isSelectionActivated(param0 + 38)) {
                 break regionExit1;
               }
-              ArmPetAttackEffect.openQuitPage(CreatureFeedingTutorialLesson.d(-31768), 124);
+              ArmPetAttackEffect.openQuitPage(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), 124);
               if (var9 == 0) {
                 break regionExit2;
               }
@@ -1562,10 +1562,10 @@ class GameMenuScreen {
             }
             var3 = stackIn_11_0;
             while (480 > var3) {
-              mr.field_f.draw(var2, var3);
-              var3 = var3 + mr.field_f.field_p;
+              FlyCaptureFollowupAnimation.field_f.draw(var2, var3);
+              var3 = var3 + FlyCaptureFollowupAnimation.field_f.field_p;
             }
-            var2 = var2 + mr.field_f.field_q;
+            var2 = var2 + FlyCaptureFollowupAnimation.field_f.field_q;
             continue scanLoop1;
           }
           SoftwareRasterizer.fillRoundedRectangleAlpha(10, 10, 620, 460, 10, 0, 192);
@@ -1687,7 +1687,7 @@ class GameMenuScreen {
             if (null != GameOptionValueList.field_c) {
               FridgeRoutePlanner.leaveFullscreen((byte) 119);
             }
-            TextureCubicCurve.openSubscriptionPage(param0 - 38592, CreatureFeedingTutorialLesson.d(-31768));
+            TextureCubicCurve.openSubscriptionPage(param0 - 38592, CreatureFeedingTutorialLesson.getActiveClientApplet(-31768));
           }
           if (1 == var2) {
             FramedMessageDialog.a(true, 0, false);
@@ -1899,8 +1899,8 @@ class GameMenuScreen {
           this.field_b != 2 &&
           this.field_b != 4) {
           if (1 == var4Lifetime1 &&
-            null != mg.field_m && (!mg.field_m.hasCompletedFridgeTutorial((byte) 103) ||
-            mg.field_m.field_e.field_m.countWithOffset(0) == 0)) {
+            null != CreatureBounceAnimation.field_m && (!CreatureBounceAnimation.field_m.hasCompletedFridgeTutorial((byte) 103) ||
+            CreatureBounceAnimation.field_m.field_e.field_m.countWithOffset(0) == 0)) {
             var12 = 5921370;
             var13 = 5921370;
             decompiledFrameRemainder0 = (var16 != 0);
@@ -2126,13 +2126,13 @@ class GameMenuScreen {
               if ((var3 != 0) &&
                 (this.field_b == 10)) {
                 var2 = LinkTextWidget.field_D.lineCount(LevitateEvent.field_s, 480);
-                hp.drawNineSliceFrame(NumericDateInputWidget.field_J[0].field_n + 480 + NumericDateInputWidget.field_J[2].field_n, -NumericDateInputWidget.field_J[0].field_n + 80, (byte) 113, 30 * var2 + (NumericDateInputWidget.field_J[0].field_o + NumericDateInputWidget.field_J[6].field_o), NumericDateInputWidget.field_J, -NumericDateInputWidget.field_J[0].field_o + (200 - LinkTextWidget.field_D.field_u));
+                FridgeViewProgressState.drawNineSliceFrame(NumericDateInputWidget.field_J[0].field_n + 480 + NumericDateInputWidget.field_J[2].field_n, -NumericDateInputWidget.field_J[0].field_n + 80, (byte) 113, 30 * var2 + (NumericDateInputWidget.field_J[0].field_o + NumericDateInputWidget.field_J[6].field_o), NumericDateInputWidget.field_J, -NumericDateInputWidget.field_J[0].field_o + (200 - LinkTextWidget.field_D.field_u));
                 LinkTextWidget.field_D.drawParagraph(LevitateEvent.field_s, 80, 188, 480, 1000, 3518976, -1, 0, 0, 30);
               }
             } else {
               if (this.field_b == 10) {
                 var2 = LinkTextWidget.field_D.lineCount(LevitateEvent.field_s, 480);
-                hp.drawNineSliceFrame(NumericDateInputWidget.field_J[0].field_n + 480 + NumericDateInputWidget.field_J[2].field_n, -NumericDateInputWidget.field_J[0].field_n + 80, (byte) 113, 30 * var2 + (NumericDateInputWidget.field_J[0].field_o + NumericDateInputWidget.field_J[6].field_o), NumericDateInputWidget.field_J, -NumericDateInputWidget.field_J[0].field_o + (200 - LinkTextWidget.field_D.field_u));
+                FridgeViewProgressState.drawNineSliceFrame(NumericDateInputWidget.field_J[0].field_n + 480 + NumericDateInputWidget.field_J[2].field_n, -NumericDateInputWidget.field_J[0].field_n + 80, (byte) 113, 30 * var2 + (NumericDateInputWidget.field_J[0].field_o + NumericDateInputWidget.field_J[6].field_o), NumericDateInputWidget.field_J, -NumericDateInputWidget.field_J[0].field_o + (200 - LinkTextWidget.field_D.field_u));
                 LinkTextWidget.field_D.drawParagraph(LevitateEvent.field_s, 80, 188, 480, 1000, 3518976, -1, 0, 0, 30);
               }
             }

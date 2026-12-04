@@ -177,7 +177,7 @@ final class TileDamageParticleCloud extends TileEffect {
         EffectBatch.field_l = new UiComponent("up", BacteriumBubbleAnimation.field_p, 440, 137, 140, 16, "");
         LoginIdentifierType.field_c = new UiComponent("down", BacteriumBubbleAnimation.field_p, 440, 328, 140, 16, "");
         DiskCacheRequest.field_s = new UiComponent[8];
-        mg.field_l = new UiComponent("bakery", BacteriumBubbleAnimation.field_p, 14, 90, 73, 34, "Bakery");
+        CreatureBounceAnimation.field_l = new UiComponent("bakery", BacteriumBubbleAnimation.field_p, 14, 90, 73, 34, "Bakery");
         LocalizedTextResources.field_l = new UiComponent("meat", BacteriumBubbleAnimation.field_p, 91, 90, 73, 34, "Meat");
         FisticuffsModeAssets.field_b = new UiComponent("fish", BacteriumBubbleAnimation.field_p, 168, 90, 73, 34, "Fish");
         ClamsEvent.field_u = new UiComponent("dairy", BacteriumBubbleAnimation.field_p, 245, 90, 73, 34, "Dairy");
@@ -186,7 +186,7 @@ final class TileDamageParticleCloud extends TileEffect {
         StampedeSpecial.field_q = new UiComponent("readymeal", BacteriumBubbleAnimation.field_p, 476, 90, 73, 34, "Ready Meal");
         MagnifierHoverSpriteState.field_b = new UiComponent("misc", BacteriumBubbleAnimation.field_p, 553, 90, 73, 34, "Misc.");
         DiskCacheRequest.field_s[3] = ClamsEvent.field_u;
-        DiskCacheRequest.field_s[0] = mg.field_l;
+        DiskCacheRequest.field_s[0] = CreatureBounceAnimation.field_l;
         DiskCacheRequest.field_s[4] = sea.field_k;
         DiskCacheRequest.field_s[6] = StampedeSpecial.field_q;
         DiskCacheRequest.field_s[7] = MagnifierHoverSpriteState.field_b;

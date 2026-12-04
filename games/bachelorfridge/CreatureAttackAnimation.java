@@ -463,14 +463,14 @@ class CreatureAttackAnimation extends AnimationNode {
             } else {
               if (!this.field_k.field_r) {
                 if (!this.field_k.field_n) {
-                  var4.queueFloatingCreatureText(12648384, 43, var6.a((byte) 37));
+                  var4.queueFloatingCreatureText(12648384, 43, var6.getMoveName((byte) 37));
                   this.field_j = 100;
                   var4.field_s.applyMoveCooldown(this.field_k.moveId, (byte) -120);
                 } else {
                   var4.queueFloatingCreatureText(16761024, 84, PerlinNoiseOperator.field_o);
                 }
               } else {
-                var4.queueFloatingCreatureText(16777152, 41, m.field_c);
+                var4.queueFloatingCreatureText(16777152, 41, BattleSoundAndDisarmState.field_c);
               }
             }
           }

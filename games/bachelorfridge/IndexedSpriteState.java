@@ -31,7 +31,7 @@ abstract class IndexedSpriteState {
         ArenaBoardLayout.field_k[17] = WidgetTheme.field_q;
         ArenaBoardLayout.field_k[33] = BitPacketBuffer.field_i;
         ArenaBoardLayout.field_k[34] = ShapeRasterState.field_a;
-        AlphaWidgetContainer.field_G = new String[]{HazmatAnimation.field_w, SetTileTerrainEffect.field_i, ArchiveNetworkClient.field_g, mg.field_p};
+        AlphaWidgetContainer.field_G = new String[]{HazmatAnimation.field_w, SetTileTerrainEffect.field_i, ArchiveNetworkClient.field_g, CreatureBounceAnimation.field_p};
         ArenaBoardLayout.field_k[11] = EffectBatchAnimation.field_m;
         ArenaBoardLayout.field_k[19] = WidgetWrapper.field_y;
         ArenaBoardLayout.field_k[13] = ArmPetAttackEffect.field_i;

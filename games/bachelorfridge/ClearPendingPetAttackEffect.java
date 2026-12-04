@@ -28,9 +28,9 @@ final class ClearPendingPetAttackEffect extends EventEffect {
     }
 
     final static void a(int param0) {
-        if (null != mn.field_l &&
+        if (null != GameChatAndStarterMenuState.field_l &&
           ua.field_b) {
-          mn.field_l.updateBoardMessageInput(-47);
+          GameChatAndStarterMenuState.field_l.updateBoardMessageInput(-47);
         }
         if (!MatchResultCreatureEntry.field_h[CreatureType.field_n].field_i) {
           ImageProducerRasterBuffer.field_h.field_c.updateComponentTreeInput(19842, true);

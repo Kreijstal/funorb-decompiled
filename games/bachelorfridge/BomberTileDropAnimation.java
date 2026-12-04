@@ -85,13 +85,13 @@ final class BomberTileDropAnimation extends TileEffect {
 
     final boolean advanceTileEffect(int param0) {
         if (this.field_g == 60) {
-          MusicPatchPcmStream.a(192, -1, 25);
+          MusicPatchPcmStream.playBattleSampleWithGain(192, -1, 25);
         }
         int fieldTemp$0 = this.field_g - 1;
         this.field_g = this.field_g - 1;
         if (fieldTemp$0 < 0) {
           this.field_e.field_h.setTerrain((byte) 106, 35, this.field_d, this.field_c);
-          MusicPatchPcmStream.a(128, -1, 24);
+          MusicPatchPcmStream.playBattleSampleWithGain(128, -1, 24);
           return true;
         }
         if (param0 > 21) {
@@ -135,8 +135,8 @@ final class BomberTileDropAnimation extends TileEffect {
         super(param0, param1, param2);
         try {
           this.field_g = 80;
-          this.field_i = DiveBomberAnimation.nextIntBelowBound(129, m.field_a, -2147483648) - 64;
-          this.field_h = -32 + DiveBomberAnimation.nextIntBelowBound(65, m.field_a, -2147483648);
+          this.field_i = DiveBomberAnimation.nextIntBelowBound(129, BattleSoundAndDisarmState.field_a, -2147483648) - 64;
+          this.field_h = -32 + DiveBomberAnimation.nextIntBelowBound(65, BattleSoundAndDisarmState.field_a, -2147483648);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "te.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ')');
         }

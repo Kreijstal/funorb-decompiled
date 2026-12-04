@@ -26,7 +26,7 @@ final class BananarangAnimation extends EventAnimation {
     static String field_E;
     static byte[][] field_P;
 
-    final static void e(int param0) {
+    final static void releaseBattleSpriteBanks(int param0) {
         GreenTileParticleEffect.field_h = null;
         FlySpecial.field_p = null;
         GameMenuScreen.field_d = null;
@@ -77,7 +77,7 @@ final class BananarangAnimation extends EventAnimation {
           return;
         }
         IntrusiveDeque var2 = (IntrusiveDeque) null;
-        BananarangAnimation.a((IntrusiveDeque) null, true, -4, -1, -110, -21);
+        BananarangAnimation.drawBattleEffectParticleTrails((IntrusiveDeque) null, true, -4, -1, -110, -21);
         pja.field_b = null;
         MouldyFoodIconState.field_c = null;
         OneAnimation.field_E = null;
@@ -168,11 +168,11 @@ final class BananarangAnimation extends EventAnimation {
           this.screen.field_s.setClampedBoardOrigin(2, -var5Lifetime1.field_a + 240, 320 - var5Lifetime1.field_c);
           return false;
         }
-        this.f(-126);
+        this.verifyBananarangEffectsDrained(-126);
         return true;
     }
 
-    private final void f(int param0) {
+    private final void verifyBananarangEffectsDrained(int param0) {
         if (param0 > -98) {
           this.field_R = (CreatureActor) null;
           if (!this.field_B.effects.isEmpty(12917)) {
@@ -185,7 +185,7 @@ final class BananarangAnimation extends EventAnimation {
         }
     }
 
-    final static void a(IntrusiveDeque param0, boolean param1, int param2, int param3, int param4, int param5) {
+    final static void drawBattleEffectParticleTrails(IntrusiveDeque param0, boolean param1, int param2, int param3, int param4, int param5) {
         BattleEffectParticle var6 = null;
         int var7 = 0;
         int var8 = 0;
@@ -199,7 +199,7 @@ final class BananarangAnimation extends EventAnimation {
         try {
           if (!param1) {
             var9 = (IntrusiveDeque) null;
-            BananarangAnimation.a((IntrusiveDeque) null, true, 50, 90, 110, 28);
+            BananarangAnimation.drawBattleEffectParticleTrails((IntrusiveDeque) null, true, 50, 90, 110, 28);
           }
           var6 = (BattleEffectParticle) (param0.beginForward((byte) 90));
           while (var6 != null) {

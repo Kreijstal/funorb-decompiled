@@ -132,7 +132,7 @@ final class PasswordValidator extends TextFieldValidator {
             stackIn_25_0 = LinkWidgetRenderer.field_a;
             return stackIn_25_0;
           }
-          if (!db.containsTextOrItsReverseIgnoringUnderscores(var7, var5, false)) {
+          if (!StartupArchiveState.containsTextOrItsReverseIgnoringUnderscores(var7, var5, false)) {
             return AirstrikeAnimation.field_E;
           }
           stackIn_29_0 = BuffVendorEvent.field_s;

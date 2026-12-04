@@ -9,7 +9,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
     static int field_f;
     static int field_l;
     private CreatureSpriteRenderer field_i;
-    static fw field_g;
+    static FoodDefinitionTableState field_g;
 
     final static boolean readBooleanBit(byte param0, BitPacketBuffer param1) {
         RuntimeException var2 = null;
@@ -86,7 +86,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
             stackIn_25_0 = CreatureFoodSlotEntry.field_g;
             stackIn_26_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
             ((UiComponent) (Object) stackIn_25_0).drawComponentTree(stackIn_26_1, 7802);
-            db.restoreRasterState(122);
+            StartupArchiveState.restoreRasterState(122);
             if (param1 == 26443) {
               return;
             }
@@ -95,7 +95,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
             return;
           }
         }
-        db.restoreRasterState(122);
+        StartupArchiveState.restoreRasterState(122);
         if (param1 == 26443) {
           return;
         }
@@ -111,7 +111,7 @@ final class CreatureHitFlashAnimation extends TileEffect {
           this.field_j = new Sprite(128, 64);
           ScoringTileFlash.a(0, this.field_j);
           param0.field_s.field_p.drawGrayRampTinted(0, 0, 16711680);
-          db.restoreRasterState(107);
+          StartupArchiveState.restoreRasterState(107);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "fa.<init>(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ')');
         }
@@ -158,6 +158,6 @@ final class CreatureHitFlashAnimation extends TileEffect {
     }
 
     static {
-        field_g = new fw(0, 0);
+        field_g = new FoodDefinitionTableState(0, 0);
     }
 }

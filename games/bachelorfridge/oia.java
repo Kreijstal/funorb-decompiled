@@ -89,7 +89,7 @@ final class oia extends TileEffect {
     }
 
     final void drawTileEffectUnderlay(int param0, int param1, int param2) {
-        BananarangAnimation.a(this.field_g, true, 65280, param2, param0, 10);
+        BananarangAnimation.drawBattleEffectParticleTrails(this.field_g, true, 65280, param2, param0, 10);
         if (param1 != 0) {
           oia.releaseStatics(85);
         }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class lha {
+final class SlidingFoodIcon {
     int field_a;
     int field_c;
     float field_d;
@@ -10,7 +10,7 @@ final class lha {
     boolean field_e;
     int field_g;
 
-    final static boolean b(int param0) {
+    final static boolean loadStartupMusicTracks(int param0) {
         int stackIn_32_0 = 0;
         int stackIn_36_0 = 0;
         int stackIn_40_0 = 0;
@@ -79,28 +79,28 @@ final class lha {
                           if (var2 != 9) {
                             if (var2 != 10) {
                               if (var2 == 11) {
-                                stackIn_76_0 = (!uf.field_c.prepareTrackSamples(db.field_a, HazmatSpecial.field_p, BattleSoundAndArtworkState.field_d, (byte) -98, 22050)) ? 0 : 1;
+                                stackIn_76_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, HazmatSpecial.field_p, BattleSoundAndArtworkState.field_d, (byte) -98, 22050)) ? 0 : 1;
                                 var1Lifetime1 = stackIn_76_0;
                               } else {
                                 if (var2 != 12) {
                                   if (var2 == 13) {
-                                    stackIn_84_0 = (!uf.field_c.prepareTrackSamples(db.field_a, TileSpriteRevealEffect.field_i, BattleSoundAndArtworkState.field_d, (byte) -13, 22050)) ? 0 : 1;
+                                    stackIn_84_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, TileSpriteRevealEffect.field_i, BattleSoundAndArtworkState.field_d, (byte) -13, 22050)) ? 0 : 1;
                                     var1Lifetime1 = stackIn_84_0;
                                   } else {
                                     if (14 == var2) {
-                                      stackIn_88_0 = (!uf.field_c.prepareTrackSamples(db.field_a, IncomingAnimation.field_z, BattleSoundAndArtworkState.field_d, (byte) 103, 22050)) ? 0 : 1;
+                                      stackIn_88_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, IncomingAnimation.field_z, BattleSoundAndArtworkState.field_d, (byte) 103, 22050)) ? 0 : 1;
                                       var1Lifetime1 = stackIn_88_0;
                                     } else {
                                       if (15 == var2) {
-                                        stackIn_92_0 = (!uf.field_c.prepareTrackSamples(db.field_a, LoginPacketKind.field_e[0], BattleSoundAndArtworkState.field_d, (byte) 107, 22050)) ? 0 : 1;
+                                        stackIn_92_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, LoginPacketKind.field_e[0], BattleSoundAndArtworkState.field_d, (byte) 107, 22050)) ? 0 : 1;
                                         var1Lifetime1 = stackIn_92_0;
                                       } else {
                                         if (var2 == 16) {
-                                          stackIn_96_0 = (!uf.field_c.prepareTrackSamples(db.field_a, LoginPacketKind.field_e[1], BattleSoundAndArtworkState.field_d, (byte) -91, 22050)) ? 0 : 1;
+                                          stackIn_96_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, LoginPacketKind.field_e[1], BattleSoundAndArtworkState.field_d, (byte) -91, 22050)) ? 0 : 1;
                                           var1Lifetime1 = stackIn_96_0;
                                         } else {
                                           if (17 == var2) {
-                                            stackIn_100_0 = (!uf.field_c.prepareTrackSamples(db.field_a, LoginPacketKind.field_e[2], BattleSoundAndArtworkState.field_d, (byte) 116, 22050)) ? 0 : 1;
+                                            stackIn_100_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, LoginPacketKind.field_e[2], BattleSoundAndArtworkState.field_d, (byte) 116, 22050)) ? 0 : 1;
                                             var1Lifetime1 = stackIn_100_0;
                                           } else {
                                             if (18 != var2) {
@@ -109,14 +109,14 @@ final class lha {
                                                   uf.field_c.releasePatchSampleIds(-5359);
                                                   return true;
                                                 }
-                                                stackIn_112_0 = (!uf.field_c.prepareTrackSamples(db.field_a, FridgePlayerProfile.field_d, BattleSoundAndArtworkState.field_d, (byte) -102, 22050)) ? 0 : 1;
+                                                stackIn_112_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, FridgePlayerProfile.field_d, BattleSoundAndArtworkState.field_d, (byte) -102, 22050)) ? 0 : 1;
                                                 var1Lifetime1 = stackIn_112_0;
                                               } else {
-                                                stackIn_108_0 = (!uf.field_c.prepareTrackSamples(db.field_a, ByteStorage.field_h, BattleSoundAndArtworkState.field_d, (byte) -89, 22050)) ? 0 : 1;
+                                                stackIn_108_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, ByteStorage.field_h, BattleSoundAndArtworkState.field_d, (byte) -89, 22050)) ? 0 : 1;
                                                 var1Lifetime1 = stackIn_108_0;
                                               }
                                             } else {
-                                              stackIn_104_0 = (!uf.field_c.prepareTrackSamples(db.field_a, ArenaCombatTutorialLesson.field_m, BattleSoundAndArtworkState.field_d, (byte) 118, 22050)) ? 0 : 1;
+                                              stackIn_104_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, ArenaCombatTutorialLesson.field_m, BattleSoundAndArtworkState.field_d, (byte) 118, 22050)) ? 0 : 1;
                                               var1Lifetime1 = stackIn_104_0;
                                             }
                                           }
@@ -125,7 +125,7 @@ final class lha {
                                     }
                                   }
                                 } else {
-                                  stackIn_80_0 = (!uf.field_c.prepareTrackSamples(db.field_a, PizzaPartyAnimation.field_z, BattleSoundAndArtworkState.field_d, (byte) -26, 22050)) ? 0 : 1;
+                                  stackIn_80_0 = (!uf.field_c.prepareTrackSamples(StartupArchiveState.field_a, PizzaPartyAnimation.field_z, BattleSoundAndArtworkState.field_d, (byte) -26, 22050)) ? 0 : 1;
                                   var1Lifetime1 = stackIn_80_0;
                                 }
                               }
@@ -166,28 +166,28 @@ final class lha {
         return false;
     }
 
-    final void a(boolean param0) {
+    final void drawSlidingFoodIcon(boolean param0) {
         if (!param0) {
           this.field_c = -117;
         }
         PerlinNoiseOperator.field_y[this.field_g].draw((int)this.field_f - 12, -12 + (int)this.field_d);
     }
 
-    private final boolean a(float param0, float param1, byte param2) {
+    private final boolean isWithinTwoPixels(float param0, float param1, byte param2) {
         if (param2 > -79) {
-          lha.b(-39);
+          SlidingFoodIcon.loadStartupMusicTracks(-39);
         }
         return 2.0f > Math.abs(-param1 + param0) ? true : false;
     }
 
     final static int a(byte param0) {
         if (param0 >= -47) {
-          lha.releaseStatics(-54);
+          SlidingFoodIcon.releaseStatics(-54);
         }
         return FloatingTileNumberEffect.field_f;
     }
 
-    lha(int param0, int param1, int param2) {
+    SlidingFoodIcon(int param0, int param1, int param2) {
         this.field_f = (float)param0;
         this.field_d = (float)param1;
         this.field_g = param2;
@@ -217,14 +217,14 @@ final class lha {
         field_b = null;
     }
 
-    final void c(byte param0) {
+    final void advanceFoodIconSlide(byte param0) {
         if (this.field_e) {
           this.field_d = this.field_d + (-this.field_d + (float)this.field_a) * 0.1599999964237213f;
           this.field_f = this.field_f + ((float)this.field_c - this.field_f) * 0.1599999964237213f;
         }
         if (param0 == 50) {
-          if (this.a(this.field_f, (float)this.field_c, (byte) -103) &&
-            this.a(this.field_d, (float)this.field_a, (byte) -98)) {
+          if (this.isWithinTwoPixels(this.field_f, (float)this.field_c, (byte) -103) &&
+            this.isWithinTwoPixels(this.field_d, (float)this.field_a, (byte) -98)) {
             this.field_e = false;
           }
           return;
@@ -338,7 +338,7 @@ final class lha {
               var2_ref.printStackTrace();
             }
             if (param1 != -17672) {
-              lha.releaseStatics(-63);
+              SlidingFoodIcon.releaseStatics(-63);
             }
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

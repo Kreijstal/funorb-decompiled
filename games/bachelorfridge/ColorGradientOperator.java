@@ -36,7 +36,7 @@ final class ColorGradientOperator extends TextureOperator {
                 this.field_n[var5][3] = param1.readUnsignedByte(16711935) << 4;
               }
             } else {
-              this.a(var4_int, (byte) 33);
+              this.loadColorGradientPreset(var4_int, (byte) 33);
             }
           }
           if (param0 != -71) {
@@ -137,7 +137,7 @@ final class ColorGradientOperator extends TextureOperator {
         }
     }
 
-    final static void a(boolean param0, int param1, int param2, boolean param3) {
+    final static void updateLobbyPrimaryControls(boolean param0, int param1, int param2, boolean param3) {
         UiComponent stackIn_9_0 = null;
         int stackIn_9_1 = 0;
         boolean stackIn_10_2 = false;
@@ -147,7 +147,7 @@ final class ColorGradientOperator extends TextureOperator {
         UiComponent stackIn_21_0 = null;
         int stackIn_21_1 = 0;
         boolean stackIn_22_2 = false;
-        IncomingAnimation.f(199);
+        IncomingAnimation.layoutSlidingLobbyControls(199);
         if (QuickChatPhraseArchive.field_a >= 0) {
           ArenaBasicsTutorialLesson.field_m.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(QuickChatPhraseArchive.field_a)}, RageSpecial.field_q);
         } else {
@@ -166,7 +166,7 @@ final class ColorGradientOperator extends TextureOperator {
         stackIn_22_2 = (param0) && (!param3) && (TileSpriteRevealEffect.field_j);
         ((UiComponent) (Object) stackIn_21_0).updateComponentTreeInput(stackIn_21_1, stackIn_22_2);
         ChangeHealthAndStatusEffect.field_j.field_a.updateSelectedTab(18632);
-        if (mc.field_g.field_R != 0) {
+        if (LobbyAcceptActionState.field_g.field_R != 0) {
           StickySpecial.field_p = true;
         }
         if (RatedGameButtonState.field_a.field_R != 0 && (MembershipAccentColorState.field_l ||
@@ -180,7 +180,7 @@ final class ColorGradientOperator extends TextureOperator {
             ScavengerSpecial.field_s != ArchiveLoadingProgress.field_c[0]) {
             ScavengerSpecial.field_s = ArchiveLoadingProgress.field_c[0];
           }
-          dn.sendLobbyGameCreationOptions(-25, ScavengerSpecial.field_s, 0, param2, true, ParticleLaunchAndGameOptions.field_a);
+          LobbyGameCreationState.sendLobbyGameCreationOptions(-25, ScavengerSpecial.field_s, 0, param2, true, ParticleLaunchAndGameOptions.field_a);
         }
         if (param1 != BacteriumHorizontalStepAnimation.field_l.field_R) {
           TileSpriteRevealEffect.field_j = false;
@@ -189,7 +189,7 @@ final class ColorGradientOperator extends TextureOperator {
 
     final void finishDecoding(byte param0) {
         if (null == this.field_n) {
-          this.a(1, (byte) 33);
+          this.loadColorGradientPreset(1, (byte) 33);
         }
         this.e(param0 ^ -514);
         if (param0 != -68) {
@@ -234,7 +234,7 @@ final class ColorGradientOperator extends TextureOperator {
         return var11;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void drawVerticalRasterSpan(int param0, int param1, int param2, int param3, int param4) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -265,7 +265,7 @@ final class ColorGradientOperator extends TextureOperator {
         }
     }
 
-    private final void a(int param0, byte param1) {
+    private final void loadColorGradientPreset(int param0, byte param1) {
         int var3;
         int var4;
         var4 = BachelorFridge.field_y;
@@ -478,7 +478,7 @@ final class ColorGradientOperator extends TextureOperator {
         field_p = null;
         field_l = null;
         if (param0 != -15840) {
-          ColorGradientOperator.a(false, -12, 60, true);
+          ColorGradientOperator.updateLobbyPrimaryControls(false, -12, 60, true);
         }
     }
 

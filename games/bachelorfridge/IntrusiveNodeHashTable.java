@@ -135,7 +135,7 @@ final class IntrusiveNodeHashTable {
     }
 
     final static void openQuickChatHelpOverlay(int param0) {
-        MeshFaceNormal.field_c = new ofa(BoundedRandomAccessFile.field_d, mda.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k);
+        MeshFaceNormal.field_c = new ofa(BoundedRandomAccessFile.field_d, FridgeFoodListState.field_c, SlowAllEvent.field_s, qs.field_m, RageAnimation.field_v, DefeatedCreatureEntry.field_k);
         int var1 = -49 % ((param0 - 46) / 59);
     }
 

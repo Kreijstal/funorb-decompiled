@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mia extends BattleParticle {
+final class TimedSpriteParticle extends BattleParticle {
     int field_s;
     int field_r;
 
@@ -15,7 +15,7 @@ final class mia extends BattleParticle {
             SectorCacheStore.field_d[var1_int] = 0L;
           }
           if (param0 != 32) {
-            mia.d((byte) 3);
+            TimedSpriteParticle.d((byte) 3);
           }
           for (var1_intLifetime1 = 0; var1_intLifetime1 < 32; var1_intLifetime1++) {
             BananarangAnimation.field_C[var1_intLifetime1] = 0L;
@@ -26,7 +26,7 @@ final class mia extends BattleParticle {
         }
     }
 
-    mia(int param0, int param1, int param2, int param3, int param4) {
+    TimedSpriteParticle(int param0, int param1, int param2, int param3, int param4) {
         super(param0, param1, param2);
         this.field_r = param3;
         this.field_l = -8;
@@ -36,7 +36,7 @@ final class mia extends BattleParticle {
 
     final static UiComponent d(byte param0) {
         if (param0 != -104) {
-          mia.b(-95);
+          TimedSpriteParticle.b(-95);
         }
         return InterfaceSpriteBounds.a((byte) 20);
     }

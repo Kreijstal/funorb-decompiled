@@ -13,7 +13,7 @@ final class FlirtEvent extends SpecialEvent {
           if (param0 > -12) {
             field_q = -39;
           }
-          FlirtAnimation.a(this.field_s, 112, param1);
+          FlirtAnimation.writePackedCreatureReference(this.field_s, 112, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "oga.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

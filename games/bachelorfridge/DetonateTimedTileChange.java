@@ -385,10 +385,10 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
               }
               if (var29.field_E &&
                 var6Lifetime2 > 0) {
-                if (null == md.field_p) {
+                if (null == FridgeFoodInstructionText.field_p) {
                   stackIn_154_0 = null;
                 } else {
-                  stackIn_154_0 = md.field_p[var6Lifetime2 - 1];
+                  stackIn_154_0 = FridgeFoodInstructionText.field_p[var6Lifetime2 - 1];
                 }
                 var8 = stackIn_154_0;
                 if (var8 != null) {
@@ -565,7 +565,7 @@ final class DetonateTimedTileChange extends RestoreOriginalTileChange {
                     if (var11 != 0) {
                       var22_int = -FullHealSpecial.field_q + ProceduralTextureMetadata.field_c[var7][var9];
                       if (1 != var22_int) {
-                        var21 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var22_int)}, tv.field_p);
+                        var21 = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{Integer.toString(var22_int)}, CreatureMovementDefinition.field_p);
                         var31 = var21;
                         var21 = var31;
                         var31Lifetime1 = var21;

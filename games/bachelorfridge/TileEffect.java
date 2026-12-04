@@ -27,7 +27,7 @@ abstract class TileEffect {
           }
           return;
         }
-        ColorFillOperator.initializeFridgeTutorialStages(mg.field_m.field_g, 20208);
+        ColorFillOperator.initializeFridgeTutorialStages(CreatureBounceAnimation.field_m.field_g, 20208);
         FlirtAnimation.e((byte) -93);
         if (param0 == -88) {
           Crc32Table.a(0, (byte) 101);

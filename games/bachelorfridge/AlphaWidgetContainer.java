@@ -197,7 +197,7 @@ final class AlphaWidgetContainer extends WidgetWrapper {
         int var6 = 59 % ((param0 + 20) / 54);
         ScoringTileFlash.a(0, var7);
         this.child.draw((byte) -85, 0, param2, 0);
-        db.restoreRasterState(111);
+        StartupArchiveState.restoreRasterState(111);
         var7.drawWithOpacity(param3 + this.x, param1 + this.y, this.field_F);
     }
 

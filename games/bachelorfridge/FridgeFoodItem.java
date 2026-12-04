@@ -29,8 +29,8 @@ final class FridgeFoodItem {
         if (param0 >= -13) {
           discarded$0 = this.getGridPixelY(95);
         }
-        this.field_k = DiveBomberAnimation.nextIntBelowBound(100, m.field_a, -2147483648);
-        this.field_q = DiveBomberAnimation.nextIntBelowBound(100, m.field_a, -2147483648);
+        this.field_k = DiveBomberAnimation.nextIntBelowBound(100, BattleSoundAndDisarmState.field_a, -2147483648);
+        this.field_q = DiveBomberAnimation.nextIntBelowBound(100, BattleSoundAndDisarmState.field_a, -2147483648);
     }
 
     public static void releaseStatics(int param0) {
@@ -80,7 +80,7 @@ final class FridgeFoodItem {
         if (param0 != 24981) {
           this.field_b = -103;
         }
-        if (!hp.field_a) {
+        if (!FridgeViewProgressState.field_a) {
           return;
         }
         this.field_b = this.field_b - 1;
@@ -142,7 +142,7 @@ final class FridgeFoodItem {
         this.field_e = param2;
         this.field_m = param1;
         this.field_h = param0;
-        this.field_d = fw.field_h[this.field_e];
+        this.field_d = FoodDefinitionTableState.field_h[this.field_e];
         this.field_p = this.getGridPixelX(120);
         this.field_j = this.getGridPixelY(-97);
         this.field_b = 1024;
@@ -154,7 +154,7 @@ final class FridgeFoodItem {
           this.field_e = param0.readUnsignedByte(16711935);
           this.field_h = param0.readUnsignedByte(16711935);
           this.field_m = param0.readUnsignedByte(16711935);
-          this.field_d = fw.field_h[this.field_e];
+          this.field_d = FoodDefinitionTableState.field_h[this.field_e];
           this.field_p = this.getGridPixelX(-19);
           this.field_j = this.getGridPixelY(98);
           this.field_b = param0.readUnsignedShort((byte) 87);

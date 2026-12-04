@@ -161,8 +161,8 @@ class WidgetContainer extends UiWidget implements WidgetContainerMarker {
           var3 = HslAdjustOperator.field_n.a(param1, true);
           if (var3 != -2) {
             if (var3 != -1) {
-              var4 = HslAdjustOperator.field_n.g(0) ? 1 : 0;
-              MiniCreatureStatsPanel.a(param2, (byte) 75, HslAdjustOperator.field_n.getReportedPlayerName((byte) 82), var3, var4 != 0, HslAdjustOperator.field_n.field_Eb);
+              var4 = HslAdjustOperator.field_n.isReportDetailsPanelExpanded(0) ? 1 : 0;
+              MiniCreatureStatsPanel.sendPlayerReport(param2, (byte) 75, HslAdjustOperator.field_n.getReportedPlayerName((byte) 82), var3, var4 != 0, HslAdjustOperator.field_n.field_Eb);
             }
             HslAdjustOperator.field_n = null;
             MembershipBenefitsAssets.c(-121);

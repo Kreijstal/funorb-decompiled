@@ -133,15 +133,15 @@ final class fu extends AnimationNode {
           qs.field_l[6] = dupTemp$10;
           TeleportSpecial.a(0, qs.field_l[6]);
           wo.field_k[6] = SocketArchiveNetworkClient.a(LobbyListAndActionState.field_h, param1);
-          dupTemp$11 = fw.buildFoodIconPaletteVariant(8, (byte) -74);
+          dupTemp$11 = FoodDefinitionTableState.buildFoodIconPaletteVariant(8, (byte) -74);
           RisingStatusIconEffect.field_g = dupTemp$11;
           qs.field_l[11] = dupTemp$11;
           wo.field_k[11] = SocketArchiveNetworkClient.a(RisingStatusIconEffect.field_g, false);
-          dupTemp$12 = fw.buildFoodIconPaletteVariant(9, (byte) -74);
+          dupTemp$12 = FoodDefinitionTableState.buildFoodIconPaletteVariant(9, (byte) -74);
           SauceOfFlameAnimation.field_w = dupTemp$12;
           qs.field_l[12] = dupTemp$12;
           wo.field_k[12] = SocketArchiveNetworkClient.a(SauceOfFlameAnimation.field_w, false);
-          dupTemp$13 = fw.buildFoodIconPaletteVariant(10, (byte) -74);
+          dupTemp$13 = FoodDefinitionTableState.buildFoodIconPaletteVariant(10, (byte) -74);
           ShapeRasterizerOperator.field_o = dupTemp$13;
           qs.field_l[13] = dupTemp$13;
           wo.field_k[13] = SocketArchiveNetworkClient.a(ShapeRasterizerOperator.field_o, false);
@@ -178,7 +178,7 @@ final class fu extends AnimationNode {
           sia.field_j = FullHealEvent.loadFirstColorSpriteByName("tutorial_arrow_black", param0, "basic", (byte) -96);
           WaveformOperator.field_p = FullHealEvent.loadFirstColorSpriteByName("tutorial_arrow_green", param0, "basic", (byte) 59);
           CloseButtonSpriteState.field_m = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, -80, "close_cross");
-          mr.field_f = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, 109, "instructions_back_tile");
+          FlyCaptureFollowupAnimation.field_f = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param0, 109, "instructions_back_tile");
           BasicMoveDefinition.a(0, param0);
           param0 = null;
         } catch (RuntimeException runtimeException) {

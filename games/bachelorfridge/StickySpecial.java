@@ -8,7 +8,7 @@ final class StickySpecial extends SpecialOrder {
         if (!param0) {
           StickySpecial.c(false);
         }
-        return ok.f((byte) -15);
+        return ok.getContactListRowsWidget((byte) -15);
     }
 
     final static void a(int param0, int param1, int param2, boolean param3, PlatformTaskDispatcher param4, int param5, java.awt.Component param6, MidiPcmStream param7) {

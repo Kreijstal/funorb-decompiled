@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class hp {
+final class FridgeViewProgressState {
     static ProgressDialog field_d;
     static boolean field_a;
     static Sprite[] field_b;
@@ -49,7 +49,7 @@ final class hp {
             ScavengerEvent.field_q = param1;
             try {
               if (param2 != 3) {
-                hp.releaseStatics(106);
+                FridgeViewProgressState.releaseStatics(106);
               }
               var6 = param0.getParameter("cookieprefix");
               var5 = var6;
@@ -96,9 +96,9 @@ final class hp {
         try {
           if (param1 != 0) {
             var3 = (String) null;
-            hp.writeAppletSettingsCookie((java.applet.Applet) null, (String) null, 0);
+            FridgeViewProgressState.writeAppletSettingsCookie((java.applet.Applet) null, (String) null, 0);
           }
-          stackIn_3_0 = mc.a(false, param0, param1 ^ 0);
+          stackIn_3_0 = LobbyAcceptActionState.a(false, param0, param1 ^ 0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

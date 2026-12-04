@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class rg extends IntrusiveNode {
+final class LeaderboardRequestAndNoticeState extends IntrusiveNode {
     int[] field_g;
     int field_i;
     static int field_h;
@@ -33,7 +33,7 @@ final class rg extends IntrusiveNode {
     public static void clearLeaderboardQueueAndAssets(int param0) {
         field_f = null;
         if (param0 != 0) {
-          rg.drawBenefitsButtonFrameWithIntGuard(-107, 55, -71, true);
+          LeaderboardRequestAndNoticeState.drawBenefitsButtonFrameWithIntGuard(-107, 55, -71, true);
           field_j = null;
           return;
         }
@@ -61,7 +61,7 @@ final class rg extends IntrusiveNode {
         }
     }
 
-    private rg() throws Throwable {
+    private LeaderboardRequestAndNoticeState() throws Throwable {
         throw new Error();
     }
 

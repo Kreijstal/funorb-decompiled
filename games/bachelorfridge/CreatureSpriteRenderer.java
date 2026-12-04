@@ -114,7 +114,7 @@ final class CreatureSpriteRenderer {
           this.field_l = (int[]) null;
         }
         if (0 == param4) {
-          this.field_u.field_d = this.field_u.field_d + DiveBomberAnimation.nextIntBelowBound(100, m.field_a, -2147483648);
+          this.field_u.field_d = this.field_u.field_d + DiveBomberAnimation.nextIntBelowBound(100, BattleSoundAndDisarmState.field_a, -2147483648);
         }
     }
 

@@ -11,12 +11,12 @@ final class ManifestFileEntry extends IntrusiveNode {
         if (IntrusiveDeque.field_c) {
           SetMoveSlotCooldownEffect.field_m.addChildComponent(-1, ArenaBasicsTutorialLesson.field_m);
         }
-        SetMoveSlotCooldownEffect.field_m.addChildComponent(-1, tv.field_o);
+        SetMoveSlotCooldownEffect.field_m.addChildComponent(-1, CreatureMovementDefinition.field_o);
         if (param0 == 2048) {
           ChangeHealthAndStatusEffect.field_j = new LobbyTabPanel(FlyEvent.field_r, SetMoveSlotCooldownEffect.field_m);
           MoveInfoPanel.field_e = new UiComponent(0L, (UiComponent) null);
           MoveInfoPanel.field_e.addChildComponent(-1, ChangeHealthAndStatusEffect.field_j.field_a);
-          MoveInfoPanel.field_e.addChildComponent(-1, mc.field_g);
+          MoveInfoPanel.field_e.addChildComponent(-1, LobbyAcceptActionState.field_g);
           ParticleRandomAndLobbyLayoutState.layoutLobbyMainPanel((byte) -6);
           return;
         }
@@ -24,7 +24,7 @@ final class ManifestFileEntry extends IntrusiveNode {
         ChangeHealthAndStatusEffect.field_j = new LobbyTabPanel(FlyEvent.field_r, SetMoveSlotCooldownEffect.field_m);
         MoveInfoPanel.field_e = new UiComponent(0L, (UiComponent) null);
         MoveInfoPanel.field_e.addChildComponent(-1, ChangeHealthAndStatusEffect.field_j.field_a);
-        MoveInfoPanel.field_e.addChildComponent(-1, mc.field_g);
+        MoveInfoPanel.field_e.addChildComponent(-1, LobbyAcceptActionState.field_g);
         ParticleRandomAndLobbyLayoutState.layoutLobbyMainPanel((byte) -6);
     }
 

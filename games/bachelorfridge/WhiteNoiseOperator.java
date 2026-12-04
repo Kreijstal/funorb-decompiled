@@ -9,7 +9,7 @@ final class WhiteNoiseOperator extends TextureOperator {
           return;
         }
         TeleportAnimation.e(-116);
-        hp.field_c = -3;
+        FridgeViewProgressState.field_c = -3;
         if (!AccountRequestState.field_a) {
           StatusEffectInfo.a(true);
           sia.field_h = false;

@@ -90,7 +90,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
         this.field_c = new int[][]{new int[]{150, 300}, new int[]{150, 300}, new int[]{150, 290}};
     }
 
-    final static void d(byte param0) {
+    final static void clearOpenClientDialogs(byte param0) {
         MembershipBenefitsAssets.c(67);
         HoveringStatusVisual.clearActiveAccountRequest((byte) 48);
         HslAdjustOperator.field_n = null;
@@ -98,7 +98,7 @@ final class FirstBattleTutorialLesson extends TutorialLesson {
         OhNoAnimation.g(-26);
     }
 
-    final static void d(int param0) {
+    final static void checkTutorialPacketGuard(int param0) {
         if (param0 != 15366) {
           field_l = 45;
         }

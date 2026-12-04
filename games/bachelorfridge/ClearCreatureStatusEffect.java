@@ -6,7 +6,7 @@ final class ClearCreatureStatusEffect extends EventEffect {
 
     final void write(PacketBuffer param0, byte param1) {
         try {
-          FlirtAnimation.a(this.target, 121, param0);
+          FlirtAnimation.writePackedCreatureReference(this.target, 121, param0);
           int var3_int = 30 / ((34 - param1) / 58);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ks.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

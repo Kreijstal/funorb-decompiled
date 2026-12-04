@@ -45,7 +45,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
         }
         nja.a(param6, (byte) 81);
         if (CrossedSineBandsOperator.field_q > 0) {
-          ColorGradientOperator.a(param9, 0, param4, param6);
+          ColorGradientOperator.updateLobbyPrimaryControls(param9, 0, param4, param6);
         }
         VerticalScrollbar.field_yb.field_L = BattleEffectParticle.field_g.field_L;
         VerticalScrollbar.field_yb.field_N = param5;
@@ -58,11 +58,11 @@ final class ArenaBoardLayout extends IntrusiveNode {
         if (ArchiveProceduralTextureProvider.field_e &&
           SnowAnimation.field_w.field_Pb <= SnowAnimation.field_w.field_Rb) {
           LocalizedTextResources.field_m.field_wb.field_Z = oia.field_i;
-          tv.field_o.field_u = false;
+          CreatureMovementDefinition.field_o.field_u = false;
           MouseInputHandler.a((byte) -126, LocalizedTextResources.field_m.field_vb);
         } else {
           LocalizedTextResources.field_m.field_wb.field_Z = null;
-          tv.field_o.field_u = true;
+          CreatureMovementDefinition.field_o.field_u = true;
           CreatureSpriteParticleEmitter.a(LocalizedTextResources.field_m, param4, 0, param8, param1);
         }
         GasCloudAnimation.a(param7, param8, -6, param1, param2, param4, param3);
@@ -88,7 +88,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
           var6 = (DirectionalBattleParticle) (param3.beginForward((byte) 90));
           if (param5 != -4) {
             var10 = (IntrusiveDeque) null;
-            ArenaBoardLayout.a(44, -29, -91, (IntrusiveDeque) null, 24, -68);
+            ArenaBoardLayout.drawDirectionalParticleSprites(44, -29, -91, (IntrusiveDeque) null, 24, -68);
           }
           var7 = 0;
           while (var6 != null) {
@@ -157,7 +157,7 @@ final class ArenaBoardLayout extends IntrusiveNode {
         return false;
     }
 
-    final static void a(int param0, int param1, int param2, IntrusiveDeque param3, int param4, int param5) {
+    final static void drawDirectionalParticleSprites(int param0, int param1, int param2, IntrusiveDeque param3, int param4, int param5) {
         DirectionalBattleParticle var6 = null;
         int var7 = 0;
         int var8 = 0;

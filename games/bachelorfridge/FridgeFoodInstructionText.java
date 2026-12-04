@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class md extends pu {
+final class FridgeFoodInstructionText extends pu {
     static String field_m;
     static String field_n;
     static jg field_o;

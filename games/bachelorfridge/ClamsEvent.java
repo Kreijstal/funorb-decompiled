@@ -116,7 +116,7 @@ final class ClamsEvent extends SpecialEvent {
         }
     }
 
-    final static EventEffect a(int param0, PacketBuffer param1) {
+    final static EventEffect decodeClearPendingPetAttackEffect(int param0, PacketBuffer param1) {
         RuntimeException var2 = null;
         ClearPendingPetAttackEffect stackIn_3_0 = null;
         RuntimeException stackIn_6_0 = null;
@@ -182,7 +182,7 @@ final class ClamsEvent extends SpecialEvent {
         return var2;
     }
 
-    final static void e(int param0) {
+    final static void drawFridgeBackdropAndControls(int param0) {
         int var6 = 0;
         int var1_int = 0;
         int var2 = 0;
@@ -229,7 +229,7 @@ final class ClamsEvent extends SpecialEvent {
         BoardChange.field_g.setLength(0);
         ChatComposerState.field_d = 0;
         if (param0 > -100) {
-          ClamsEvent.e(110);
+          ClamsEvent.drawFridgeBackdropAndControls(110);
         }
     }
 
@@ -252,7 +252,7 @@ final class ClamsEvent extends SpecialEvent {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, String param11, String param12) {
+    final static void registerExtendedMoveDefinition(int param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, String param11, String param12) {
         try {
           WhirlpoolDigest.field_e[VerticalGradientOperator.field_m] = (MoveDefinition) ((Object) new SpecialMoveDefinition(param5, param9, param10, param11, param12, param4, param2, param8, param7, param0, param3, param1));
           int var13_int = -79 % ((0 - param6) / 43);

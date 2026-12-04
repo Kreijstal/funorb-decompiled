@@ -99,7 +99,7 @@ final class sa extends pu {
     }
 
     final static void c(int param0) {
-        SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.d(-31768), (byte) 95);
+        SauceOfFlameSpecial.setAppletStartupMarker(CreatureFeedingTutorialLesson.getActiveClientApplet(-31768), (byte) 95);
         if (param0 >= -82) {
           sa.clearEntryMismatchMessage(116);
         }
@@ -351,7 +351,7 @@ final class sa extends pu {
                     LabeledWidgetContainer.field_F = ((PacketBuffer) ((Object) var1)).readLong(param0 ^ 108);
                     return;
                   }
-                  SpiltMilkEvent.reportClientError(1, "L1: " + CreatureFeedingTutorialLesson.d((byte) -106), (Throwable) null);
+                  SpiltMilkEvent.reportClientError(1, "L1: " + CreatureFeedingTutorialLesson.formatIncomingPacketDiagnostics((byte) -106), (Throwable) null);
                   vc.a((byte) -78);
                   return;
                 }

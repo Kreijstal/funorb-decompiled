@@ -69,8 +69,8 @@ final class HailAnimation extends EventAnimation {
           HailAnimation.releaseStatics(-36);
         }
         var8 = var6 - 1 >> 1;
-        var9 = DiveBomberAnimation.nextIntBelowBound(513, m.field_a, -2147483648) - 256;
-        var10 = -128 + DiveBomberAnimation.nextIntBelowBound(257, m.field_a, param0 + 2147483601);
+        var9 = DiveBomberAnimation.nextIntBelowBound(513, BattleSoundAndDisarmState.field_a, -2147483648) - 256;
+        var10 = -128 + DiveBomberAnimation.nextIntBelowBound(257, BattleSoundAndDisarmState.field_a, param0 + 2147483601);
         for (var11 = 0; var5 > var11; var11++) {
           for (var12 = 0; var12 < var6; var12++) {
             if (var21[var11][var12] == 1) {
@@ -108,7 +108,7 @@ final class HailAnimation extends EventAnimation {
         field_A = null;
     }
 
-    final static void a(FridgeFoodItem param0, FridgeCreature param1, int param2) {
+    final static void sendPlaceFoodAction(FridgeFoodItem param0, FridgeCreature param1, int param2) {
         int var3_int = 0;
         if (AttackUpAllAnimation.isAccountBackActionPending(-29919)) {
           return;
@@ -150,7 +150,7 @@ final class HailAnimation extends EventAnimation {
           param1.addMouseListener(uc.field_m);
           if (param0 != -30229) {
             FridgeCreature var3 = (FridgeCreature) null;
-            HailAnimation.a((FridgeFoodItem) null, (FridgeCreature) null, -106);
+            HailAnimation.sendPlaceFoodAction((FridgeFoodItem) null, (FridgeCreature) null, -106);
           }
           param1.addMouseMotionListener(uc.field_m);
           param1.addFocusListener(uc.field_m);

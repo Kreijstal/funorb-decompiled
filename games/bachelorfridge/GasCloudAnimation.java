@@ -44,7 +44,7 @@ final class GasCloudAnimation extends EventAnimation {
               }
             }
           }
-          MusicPatchPcmStream.a(256, -1, 23);
+          MusicPatchPcmStream.playBattleSampleWithGain(256, -1, 23);
         }
         int fieldTemp$0 = this.field_l - 1;
         this.field_l = this.field_l - 1;
@@ -66,7 +66,7 @@ final class GasCloudAnimation extends EventAnimation {
         field_H = null;
     }
 
-    final static Sprite[] a(byte param0, int param1, int param2) {
+    final static Sprite[] createStatusIconFrameSprites(byte param0, int param1, int param2) {
         int var3 = -126 % ((param0 - 14) / 52);
         return jna.createUniformNineSliceFrame(param2, 1, (byte) 106, param1);
     }
@@ -290,9 +290,9 @@ final class GasCloudAnimation extends EventAnimation {
         try {
           var8 = -121 % ((51 - param2) / 45);
           stackIn_3_0 = p.field_n;
-          stackIn_3_1 = 2 * (rg.field_h + 2);
+          stackIn_3_1 = 2 * (LeaderboardRequestAndNoticeState.field_h + 2);
           stackIn_3_2 = 2;
-          stackIn_3_3 = param3 * (rg.field_h * 4 + 8);
+          stackIn_3_3 = param3 * (LeaderboardRequestAndNoticeState.field_h * 4 + 8);
           stackIn_4_4 = (QuickChatAndRetryState.field_m == p.field_n);
           var7_int = ((VerticalScrollPane) (Object) stackIn_3_0).handleVerticalScrollInput(stackIn_3_1, stackIn_3_2, stackIn_3_3, stackIn_4_4, param1, true) ? 1 : 0;
           var9 = p.field_n.field_vb.children;
@@ -503,12 +503,12 @@ final class GasCloudAnimation extends EventAnimation {
                 }
               }
               if (var13.field_Ub.field_Z == null) {
-                var13.field_hc.setBounds(rg.field_h, 31407, 68, 0, var32);
+                var13.field_hc.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, 68, 0, var32);
               } else {
-                var13.field_Ub.setBounds(rg.field_h, 31407, 68, 0, var32);
+                var13.field_Ub.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, 68, 0, var32);
               }
               var13.field_Hb.field_Z = BitmapFont.truncateWithEllipsis(var13.field_Hb.field_jb, var33, 78);
-              var13.field_Hb.setBounds(rg.field_h, 31407, 78, 70, var32);
+              var13.field_Hb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, 78, 70, var32);
               if (var13.field_Hb.field_T &&
                 !var13.field_Hb.field_Z.equals(var33)) {
                 MusicPatchPcmStream.field_m = var33;
@@ -516,19 +516,19 @@ final class GasCloudAnimation extends EventAnimation {
               var13.field_yb.field_Z = Integer.toString(var13.field_Rb);
               if (!var13.field_Fb) {
                 var13.field_yb.field_N = 1;
-                var13.field_yb.setBounds(rg.field_h, 31407, 48, 150, var32);
+                var13.field_yb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, 48, 150, var32);
               } else {
                 var13.field_Yb.field_Z = "/" + var13.field_Pb;
                 var13.field_yb.field_N = 2;
                 var34_int = (-var13.field_Yb.field_jb.stringWidth("/") + 348) / 2;
-                var13.field_yb.setBounds(rg.field_h, 31407, var34_int - 150, 150, var32);
-                var13.field_Yb.setBounds(rg.field_h, 31407, -var34_int + 198, var34_int, var32);
+                var13.field_yb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, var34_int - 150, 150, var32);
+                var13.field_Yb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, -var34_int + 198, var34_int, var32);
               }
               var13.field_vb.field_Z = Integer.toString(var13.field_bc);
-              var13.field_vb.setBounds(rg.field_h, 31407, 48, 200, var32);
+              var13.field_vb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, 48, 200, var32);
               stackIn_70_0 = (IntrusiveDeque.field_c) ? 250 : 200;
               var34_intLifetime1 = stackIn_70_0;
-              var13.field_Db.setBounds(rg.field_h, 31407, -var34_intLifetime1 + 363, var34_intLifetime1, var32);
+              var13.field_Db.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, -var34_intLifetime1 + 363, var34_intLifetime1, var32);
               var35_int = LobbyTabPanel.field_d;
               if ((1 << LoginPacketKind.field_c & var15Lifetime1) != 0) {
                 var51_ref = DirectionalCreatureParticleSweep.field_r[var13.field_Kb];
@@ -611,8 +611,8 @@ final class GasCloudAnimation extends EventAnimation {
                   var13.field_Gb.field_Z = var40 + ":" + var39_int / 10 + var39_int % 10;
                 }
               }
-              var13.field_Gb.setBounds(rg.field_h, 31407, -365 + var13.field_sb, 365, var32);
-              var32 = var32 + rg.field_h;
+              var13.field_Gb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, -365 + var13.field_sb, 365, var32);
+              var32 = var32 + LeaderboardRequestAndNoticeState.field_h;
               if (var13.field_Cb != null) {
                 var32 += 2;
                 var38 = new StringBuilder(64);
@@ -625,18 +625,18 @@ final class GasCloudAnimation extends EventAnimation {
                 var39 = var38.toString();
                 var13.field_cc.field_Z = var39;
                 var40Lifetime1 = var13.field_cc.field_jb.lineCount(var39, -(var13.field_cc.field_L * 2) + var13.field_sb);
-                var13.field_cc.setBounds(rg.field_h * var40Lifetime1, 31407, var13.field_sb, 0, var32);
-                var32 = var32 + var40Lifetime1 * rg.field_h;
+                var13.field_cc.setBounds(LeaderboardRequestAndNoticeState.field_h * var40Lifetime1, 31407, var13.field_sb, 0, var32);
+                var32 = var32 + var40Lifetime1 * LeaderboardRequestAndNoticeState.field_h;
               }
               if (var13.field_Wb) {
                 var13.field_Tb.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var33}, MusicPatch.field_o);
-                var13.field_Tb.setBounds(rg.field_h, 31407, var13.field_sb - 2 * AxisScrollbar.field_Bb, AxisScrollbar.field_Bb, var32);
-                var32 = var32 + rg.field_h;
+                var13.field_Tb.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, var13.field_sb - 2 * AxisScrollbar.field_Bb, AxisScrollbar.field_Bb, var32);
+                var32 = var32 + LeaderboardRequestAndNoticeState.field_h;
               }
               if (var13.field_gc) {
                 var13.field_Ib.field_Z = FridgeRoutePlanner.substituteIndexedPlaceholders(true, new String[]{var33}, CreatureStatusCallout.field_l);
-                var13.field_Ib.setBounds(rg.field_h, 31407, var13.field_sb - 2 * AxisScrollbar.field_Bb, AxisScrollbar.field_Bb, var32);
-                var32 = var32 + rg.field_h;
+                var13.field_Ib.setBounds(LeaderboardRequestAndNoticeState.field_h, 31407, var13.field_sb - 2 * AxisScrollbar.field_Bb, AxisScrollbar.field_Bb, var32);
+                var32 = var32 + LeaderboardRequestAndNoticeState.field_h;
               }
             }
             var34 = NetworkArchiveRequest.a(var13.field_ec, var33, -83);
@@ -644,8 +644,8 @@ final class GasCloudAnimation extends EventAnimation {
               var35_intLifetime1 = var13.field_ac.field_jb.lineCount(var34, -AxisScrollbar.field_Bb + (var13.field_sb - AxisScrollbar.field_Bb));
               var13.field_ac.field_Z = var34;
               var13.field_ac.field_cb = var13.field_Mb * 256 / DiveBomberAnimation.field_x;
-              var13.field_ac.setBounds(rg.field_h * var35_intLifetime1, 31407, var13.field_sb - 2 * AxisScrollbar.field_Bb, AxisScrollbar.field_Bb, var32);
-              var32 = var32 + rg.field_h * var35_intLifetime1;
+              var13.field_ac.setBounds(LeaderboardRequestAndNoticeState.field_h * var35_intLifetime1, 31407, var13.field_sb - 2 * AxisScrollbar.field_Bb, AxisScrollbar.field_Bb, var32);
+              var32 = var32 + LeaderboardRequestAndNoticeState.field_h * var35_intLifetime1;
             }
             if (var7_int == 0) {
               var13.field_hb = var32 - var13.field_p;
@@ -751,7 +751,7 @@ final class GasCloudAnimation extends EventAnimation {
         }
     }
 
-    final static int e(int param0) {
+    final static int getClientInputTick(int param0) {
         if (param0 != 30) {
           field_I = (Random) null;
         }
@@ -843,7 +843,7 @@ final class GasCloudAnimation extends EventAnimation {
           }
           LobbyTabPanel.field_d = 2;
           MultiplayerAccessMessages.field_l = 2;
-          rg.field_h = 15;
+          LeaderboardRequestAndNoticeState.field_h = 15;
           AxisScrollbar.field_Bb = 4;
           MoveEvent.field_r = 11;
           var7 = ClamsSpecial.loadNamedArchiveResource("largefont", param2, 76, "lobby", param3);
@@ -854,7 +854,7 @@ final class GasCloudAnimation extends EventAnimation {
           AlphaWidgetContainer.field_H.setInlineSprites(var5, var25);
           var8 = new UiComponent(0L, (UiComponent) null);
           var8.field_gb = 16777215;
-          var8.field_B = rg.field_h;
+          var8.field_B = LeaderboardRequestAndNoticeState.field_h;
           var8.field_jb = (BitmapFont) ((Object) var7);
           var8.field_Y = 1;
           var9 = var8;
@@ -862,7 +862,7 @@ final class GasCloudAnimation extends EventAnimation {
           var10 = new UiComponent(0L, (UiComponent) null);
           var10.field_jb = (BitmapFont) ((Object) ArchiveSocketHandshakeState.field_l);
           var10.field_gb = 16777215;
-          var10.field_B = rg.field_h;
+          var10.field_B = LeaderboardRequestAndNoticeState.field_h;
           var11 = var10;
           var10.field_Y = 1;
           var11.field_N = 1;
@@ -877,8 +877,8 @@ final class GasCloudAnimation extends EventAnimation {
           var12 = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "popup_mouseover", param2, param0 - 30913), (byte) 125);
           var13 = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "button", param2, -96);
           var14 = ShapeRasterState.resetSpriteOffsetsAndCanvasSizes(CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "tab_active", param2, -128), (byte) -29);
-          mda.field_c = new UiComponent(0L, var8);
-          mda.field_c.field_eb = var14;
+          FridgeFoodListState.field_c = new UiComponent(0L, var8);
+          FridgeFoodListState.field_c.field_eb = var14;
           SlowAllEvent.field_s = new UiComponent(0L, (UiComponent) null);
           SlowAllEvent.field_s.field_v = BoardMessagePanel.loadFirstRgbSpriteByName("lobby", param2, -39, "closebutton");
           SlowAllEvent.field_s.field_U = BoardMessagePanel.loadFirstRgbSpriteByName("lobby", param2, param0 - 30996, "closebutton_mouseover");
@@ -896,7 +896,7 @@ final class GasCloudAnimation extends EventAnimation {
           qs.field_m = new UiComponent(0L, (UiComponent) null);
           qs.field_m.field_Y = 1;
           qs.field_m.field_gb = 13421772;
-          qs.field_m.field_B = rg.field_h;
+          qs.field_m.field_B = LeaderboardRequestAndNoticeState.field_h;
           qs.field_m.field_jb = (BitmapFont) ((Object) ArchiveSocketHandshakeState.field_l);
           DefeatedCreatureEntry.field_k = new UiComponent(0L, qs.field_m);
           DefeatedCreatureEntry.field_k.field_w = 16777215;
@@ -905,7 +905,7 @@ final class GasCloudAnimation extends EventAnimation {
           DefeatedCreatureEntry.field_k.field_o = 8421504;
           DefeatedCreatureEntry.field_k.field_ab = 16777215;
           var15 = new UiComponent(0L, DefeatedCreatureEntry.field_k);
-          var15.field_B = rg.field_h;
+          var15.field_B = LeaderboardRequestAndNoticeState.field_h;
           var15.field_jb = (BitmapFont) ((Object) var7);
           var15.field_gb = 16777215;
           BattleEffectParticle.field_g = new UiComponent(0L, qs.field_m);
@@ -919,7 +919,7 @@ final class GasCloudAnimation extends EventAnimation {
           ClientException.field_c = new UiComponent(0L, AchievementsMenu.field_n);
           ClientException.field_c.inheritComponentStyle(DefeatedCreatureEntry.field_k, 41);
           var16 = CubicBezierCurve.loadRgbSpriteFramesByName("lobby", "button_mouseover", param2, param0 - 30928);
-          SpecialOrder.field_o = new LobbyActionMenu(PendingFoodItemCount.field_i, var12, qs.field_m, DefeatedCreatureEntry.field_k, 3, 2, LobbyTabPanel.field_d, 3, rg.field_h);
+          SpecialOrder.field_o = new LobbyActionMenu(PendingFoodItemCount.field_i, var12, qs.field_m, DefeatedCreatureEntry.field_k, 3, 2, LobbyTabPanel.field_d, 3, LeaderboardRequestAndNoticeState.field_h);
           WidgetStyle.field_v = new UiComponent(0L, DefeatedCreatureEntry.field_k);
           WidgetStyle.field_v.field_V = 1;
           WidgetStyle.field_v.field_lb = 1;

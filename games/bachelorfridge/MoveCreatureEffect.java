@@ -59,7 +59,7 @@ final class MoveCreatureEffect extends EventEffect {
     final void write(PacketBuffer param0, byte param1) {
         try {
           super.write(param0, (byte) -28);
-          FlirtAnimation.a(this.target, 122, param0);
+          FlirtAnimation.writePackedCreatureReference(this.target, 122, param0);
           param0.writeByte(this.field_i, 0);
           int var3_int = -81 / ((34 - param1) / 58);
           param0.writeByte(this.field_l, 0);

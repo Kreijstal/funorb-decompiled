@@ -365,7 +365,7 @@ final class MoveInfoPanel {
               var24 = CreaturePartAnimationReference.findMoveDefinitionById(-95, var8.field_zb);
               var27 = var24;
               SoftwareRasterizer.fillCircle(11 + var8.field_kb + this.field_d.field_kb, 11 + var8.field_rb + this.field_d.field_rb, 15, 65793);
-              if (!(var27 instanceof tv)) {
+              if (!(var27 instanceof CreatureMovementDefinition)) {
                 if (var27 instanceof SpecialMoveDefinition) {
                   if ((var10 == null ||
                     var8.field_zb != var10.moveId) &&
@@ -553,7 +553,7 @@ final class MoveInfoPanel {
                 var31 = CreaturePartAnimationReference.findMoveDefinitionById(-128, var10.moveId);
                 var12 = CreatureProfileDialog.field_p + 4;
                 var13 = PointerYAndBoardTileState.field_m + 4;
-                var14 = var31.a((byte) 37);
+                var14 = var31.getMoveName((byte) 37);
                 var15 = var31.description;
                 stackIn_199_0 = (var31.kind != 1) ? 0 : 1;
                 var16 = stackIn_199_0;
@@ -951,7 +951,7 @@ final class MoveInfoPanel {
           this.field_j = new UiComponent();
           this.field_j.field_gb = 16777215;
           this.field_d = new UiComponent("moveselect", this.field_j, -15, 162, 192, 170, "");
-          this.field_l = new UiComponent("stats", param1, 0, 360, 60, 20, tv.field_n);
+          this.field_l = new UiComponent("stats", param1, 0, 360, 60, 20, CreatureMovementDefinition.field_n);
           this.field_i = new IndexedGameOptionWidget(0);
           this.field_h = new IndexedGameOptionWidget(0);
           this.field_d.addChildComponent(-1, this.field_i);

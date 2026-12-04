@@ -396,7 +396,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
           var12 = stackIn_6_0 + Math.min(stackIn_6_1, Math.min(stackIn_6_2, stackIn_7_3));
           DirectionalCreatureParticleTrail.pushAndIntersectRasterClip(param2.width + (param4 + param2.x), (byte) 114, param2.y + param1, param2.x + param4, param2.y + (param1 + param2.height));
           RemoveDefeatedCreatureEffect.field_i.drawThemeLine(var10, var10, var11, var12, this.field_p, 1);
-          db.restoreRasterState(82);
+          StartupArchiveState.restoreRasterState(82);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -451,7 +451,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
     }
 
     final static void setFridgeTutorialProgress(int param0, int param1) {
-        mg.field_m.field_g = param1;
+        CreatureBounceAnimation.field_m.field_g = param1;
         if (param0 != 8) {
           return;
         }
@@ -510,7 +510,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
               this.field_l.drawText(this.resolveDisplayText(param4, 1), this.getUnalignedTextOriginX((byte) 77, param4, param3, param1), this.getUnalignedTextOriginY(param0, param6, param4, (byte) 100) + var12, param7, param5);
             }
           }
-          db.restoreRasterState(105);
+          StartupArchiveState.restoreRasterState(105);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -659,7 +659,7 @@ class DefaultWidgetRenderer implements WidgetRenderer, WidgetMetrics {
               var15 = stackIn_20_0;
               RemoveDefeatedCreatureEffect.field_i.fillThemeRectangleAlpha(this.field_f, var13.field_c + (param5.y + (param4 + this.field_j)) + param5.field_o, 27209, this.field_f >>> 24, var13.field_d, var15 - var14, this.getUnalignedTextOriginX((byte) -115, param5, param2, var14));
             }
-            db.restoreRasterState(param1 + 17462);
+            StartupArchiveState.restoreRasterState(param1 + 17462);
             return;
           }
           return;

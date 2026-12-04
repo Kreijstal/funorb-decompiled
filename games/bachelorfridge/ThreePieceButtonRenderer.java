@@ -49,7 +49,7 @@ final class ThreePieceButtonRenderer extends DefaultWidgetRenderer {
             stackIn_13_0 = this.field_w;
           }
           var7 = stackIn_13_0;
-          BufferedSocket.a(param1.x + param0, var7, 447, param1.y + param3 + (param1.height - this.field_t[0].field_o >> 1), param1.width, this.field_t);
+          BufferedSocket.drawHorizontalThreeSliceStrip(param1.x + param0, var7, 447, param1.y + param3 + (param1.height - this.field_t[0].field_o >> 1), param1.width, this.field_t);
           stackIn_16_0 = (param4) ? 16777215 : 7105644;
           var8 = stackIn_16_0;
           if (param2 != 32679) {

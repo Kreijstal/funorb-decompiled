@@ -19,7 +19,7 @@ final class PizzaArenaTheme extends ArenaTheme {
     }
 
     final static void playAngryCreatureVoice(int param0, int param1) {
-        ol.playSoundEffect(pja.field_a[param1][DiveBomberAnimation.nextIntBelowBound(3, m.field_a, -2147483648)], true);
+        ol.playSoundEffect(pja.field_a[param1][DiveBomberAnimation.nextIntBelowBound(3, BattleSoundAndDisarmState.field_a, -2147483648)], true);
         if (param0 != 49) {
           PizzaArenaTheme.playAngryCreatureVoice(68, -5);
         }

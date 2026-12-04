@@ -91,7 +91,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
                 }
                 break regionExit1;
               }
-              var5 = mr.field_h;
+              var5 = FlyCaptureFollowupAnimation.field_h;
             }
             if (var5.equals(this.text)) {
               break regionExit1;
@@ -128,7 +128,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
             }
           }
           var19.drawRotatedAbout(112, 144, var19.field_n << 4, var19.field_o << 4, -this.field_Q << 10, 4096);
-          db.restoreRasterState(120);
+          StartupArchiveState.restoreRasterState(120);
           this.field_N.drawAdditive(-(var19.field_n >> 1) + var10, -var19.field_o + var11, 256);
           return;
         }
@@ -165,7 +165,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
           }
         }
         var18.drawRotatedAbout(112, 144, var18.field_n << 4, var18.field_o << 4, -this.field_Q << 10, 4096);
-        db.restoreRasterState(120);
+        StartupArchiveState.restoreRasterState(120);
         this.field_N.drawAdditive(-(var18.field_n >> 1) + var10, -var18.field_o + var11, 256);
         return;
     }
@@ -178,7 +178,7 @@ final class ValidationStatusWidget extends LinkTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, ShuffleAnimation.b(false));
+        super(param1, ShuffleAnimation.getOrCreateChatComposerRenderer(false));
         try {
           this.field_L = param0;
           this.field_O = param1;

@@ -91,7 +91,7 @@ final class RaiseEvent extends SpecialEvent {
         }
         try {
           super.writeEventData((byte) -107, param1);
-          FlirtAnimation.a(this.field_q, 112, param1);
+          FlirtAnimation.writePackedCreatureReference(this.field_q, 112, param1);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "hla.F(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

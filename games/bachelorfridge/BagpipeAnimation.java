@@ -203,14 +203,14 @@ final class BagpipeAnimation extends EventAnimation {
           return true;
         }
         if (25 == this.field_l) {
-          MusicPatchPcmStream.a(192, -1, 5);
+          MusicPatchPcmStream.playBattleSampleWithGain(192, -1, 5);
           this.e(0);
           return false;
         }
         return false;
     }
 
-    final static void a(int param0, String[] param1, int param2, int param3, int param4, java.applet.Applet param5) {
+    final static void initializeMembershipOffer(int param0, String[] param1, int param2, int param3, int param4, java.applet.Applet param5) {
         int var7 = 0;
         String var6 = null;
         int var8 = 0;

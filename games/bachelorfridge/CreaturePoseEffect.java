@@ -19,7 +19,7 @@ final class CreaturePoseEffect extends EventEffect {
     final void write(PacketBuffer param0, byte param1) {
         try {
           int var3_int = -92 / ((param1 - 34) / 58);
-          FlirtAnimation.a(this.target, 126, param0);
+          FlirtAnimation.writePackedCreatureReference(this.target, 126, param0);
           param0.writeByte(this.field_i ? 1 : 0, 0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "mh.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

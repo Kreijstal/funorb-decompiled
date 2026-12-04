@@ -96,7 +96,7 @@ class BattleScreenBase {
 
     final void leaveBattleView(int param0, boolean param1) {
         int var4 = BachelorFridge.field_y;
-        if (0 == hp.field_c) {
+        if (0 == FridgeViewProgressState.field_c) {
           if (CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {
             FramedMessageDialog.a(true, 8, param1);
             if (param0 != 8) {
@@ -112,7 +112,7 @@ class BattleScreenBase {
           }
           return;
         }
-        hp.field_c = 0;
+        FridgeViewProgressState.field_c = 0;
         TileEffect.b((byte) -88);
         if (param0 == 8) {
           return;
