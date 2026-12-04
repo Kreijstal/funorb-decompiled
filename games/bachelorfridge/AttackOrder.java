@@ -541,7 +541,7 @@ final class AttackOrder extends CreatureOrder {
         int var2;
         byte[] var3;
         var2 = BachelorFridge.field_y;
-        if (((dfa) ((Object) dj.field_c)).field_a) {
+        if (((BattleScreenBase) ((Object) dj.field_c)).field_a) {
           if ((dj.field_c.field_h.field_f & 1 << dj.field_c.field_n) == 0) {
             if (0 != dj.field_c.field_h.field_f) {
               lr.field_k[12] = IterableNodeHashTable.field_g;
@@ -561,7 +561,7 @@ final class AttackOrder extends CreatureOrder {
               lr.field_k[12] = iia.field_o;
             } else {
               if ((1 << dj.field_c.field_h.playerCount) - 1 == (1 << dj.field_c.field_n | dj.field_c.field_V)) {
-                lr.field_k[12] = dda.field_k;
+                lr.field_k[12] = MissileLaunchTileReveal.field_k;
               } else {
                 lr.field_k[12] = mw.field_g;
               }

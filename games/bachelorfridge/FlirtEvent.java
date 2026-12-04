@@ -29,9 +29,9 @@ final class FlirtEvent extends SpecialEvent {
           EffectBatch.field_n = null;
           SnowAnimation.field_w = null;
           ChargeAttackEvent.field_y = false;
-          if (null != aa.field_l) {
-            aa.field_l.clear(116);
-            aa.field_l = null;
+          if (null != SpectatorListState.field_l) {
+            SpectatorListState.field_l.clear(116);
+            SpectatorListState.field_l = null;
           }
           LoginCredentials.field_c = null;
           if (null != NumericDateInputWidget.field_M) {

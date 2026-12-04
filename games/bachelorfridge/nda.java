@@ -31,8 +31,8 @@ final class nda extends pu {
           BufferedCacheFile.a(param8, (byte) 124, param0, param1, param7, param19);
           stackIn_4_0 = param12;
           stackIn_5_1 = !(param9);
-          fg.a(stackIn_4_0, stackIn_5_1, param16);
-          cm.a(param4, param11, param18, -123);
+          MeshFacePriorityScratch.setMenuAnchorCoordinates(stackIn_4_0, stackIn_5_1, param16);
+          cm.setMenuItemTextColors(param4, param11, param18, -123);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

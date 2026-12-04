@@ -148,7 +148,7 @@ final class HorizontalGradientOperator extends TextureOperator {
           if (Crc32Table.field_a != ColorRowCache.field_a) {
             return false;
           }
-          var2_long = f.correctedCurrentTimeMillis((byte) 73);
+          var2_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
           if (param0 < 113) {
             return false;
           }
@@ -163,7 +163,7 @@ final class HorizontalGradientOperator extends TextureOperator {
               for (var5_int = 0; var5_int < dw.field_f; var5_int++) {
                 BrickPatternOperator.field_m.payload[var5_int] = var4_ref_bs.field_h[var5_int];
               }
-              f.field_b = RangeOperator.field_l;
+              MonotonicClientClock.field_b = RangeOperator.field_l;
               RangeOperator.field_l = AlternateUsernameCredentials.field_j;
               AlternateUsernameCredentials.field_j = ri.field_a;
               ri.field_a = var4_ref_bs.field_i;
@@ -184,7 +184,7 @@ final class HorizontalGradientOperator extends TextureOperator {
               return false;
             }
             if (0 == DisableEvent.field_s) {
-              f.field_b = RangeOperator.field_l;
+              MonotonicClientClock.field_b = RangeOperator.field_l;
               RangeOperator.field_l = AlternateUsernameCredentials.field_j;
               AlternateUsernameCredentials.field_j = ri.field_a;
               ri.field_a = SpecialMoveDefinition.field_m;

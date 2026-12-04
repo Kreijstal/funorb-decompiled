@@ -92,7 +92,7 @@ class DualLinkNode extends IntrusiveNode {
           ArenaIntroductionTutorialLesson.field_l = 0;
           StandardContentDialog.field_gb = null;
           SuperSpeedAnimation.field_v = 0;
-          es.field_j.clear(71);
+          FridgeStainPlacement.field_j.clear(71);
           HazmatAnimation.field_v.clear(59);
           var1 = wja.field_m.b((byte) -73);
           while (var1 != null) {

@@ -37,12 +37,12 @@ final class lla extends pu {
           ika.field_a = new AxisScrollbar("scrollbar", CreaturePartAnimationPose.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, CreaturePartAnimationPose.field_b, true);
           mda.field_b = new UiComponent();
           qg.field_b = new UiComponent();
-          dga.field_a = param2;
-          if (dga.field_a == 0) {
+          TileClipScratch.field_a = param2;
+          if (TileClipScratch.field_a == 0) {
             MoveDefinition.b((byte) -34);
           }
           MeshObject.a(-123);
-          if (dga.field_a == 0) {
+          if (TileClipScratch.field_a == 0) {
             mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
             RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             uaa.a(false);
@@ -52,7 +52,7 @@ final class lla extends pu {
             BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);
             return;
           }
-          if (dga.field_a == 1) {
+          if (TileClipScratch.field_a == 1) {
             mda.field_b.setBounds(400, 31407, 400, 105, 350);
             RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             uaa.a(false);
@@ -88,12 +88,12 @@ final class lla extends pu {
           ika.field_a = new AxisScrollbar("scrollbar", CreaturePartAnimationPose.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, CreaturePartAnimationPose.field_b, true);
           mda.field_b = new UiComponent();
           qg.field_b = new UiComponent();
-          dga.field_a = param2;
-          if (dga.field_a == 0) {
+          TileClipScratch.field_a = param2;
+          if (TileClipScratch.field_a == 0) {
             MoveDefinition.b((byte) -34);
           }
           MeshObject.a(-123);
-          if (dga.field_a == 0) {
+          if (TileClipScratch.field_a == 0) {
             mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
             RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             uaa.a(false);
@@ -103,7 +103,7 @@ final class lla extends pu {
             BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);
             return;
           }
-          if (dga.field_a == 1) {
+          if (TileClipScratch.field_a == 1) {
             mda.field_b.setBounds(400, 31407, 400, 105, 350);
             RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
             uaa.a(false);
@@ -137,12 +137,12 @@ final class lla extends pu {
         ika.field_a = new AxisScrollbar("scrollbar", CreaturePartAnimationPose.field_b, new Sprite(8, 8), new Sprite(8, 8), ScoringTileFlash.field_j, CreaturePartAnimationPose.field_b, true);
         mda.field_b = new UiComponent();
         qg.field_b = new UiComponent();
-        dga.field_a = param2;
-        if (dga.field_a == 0) {
+        TileClipScratch.field_a = param2;
+        if (TileClipScratch.field_a == 0) {
           MoveDefinition.b((byte) -34);
         }
         MeshObject.a(-123);
-        if (dga.field_a == 0) {
+        if (TileClipScratch.field_a == 0) {
           mda.field_b.setBounds(FridgeCreature.field_q[BananarangAnimation.field_Q].field_d * 100, param1 ^ 31436, 400, 105, 350);
           RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
           uaa.a(false);
@@ -152,7 +152,7 @@ final class lla extends pu {
           BacteriumHorizontalSlideAnimation.field_q.layoutTwoAxisScrollPane(0, 161, false, 19, 122, 442, 170);
           return;
         }
-        if (dga.field_a != 1) {
+        if (TileClipScratch.field_a != 1) {
           RasterBuffer.field_d = new TwoAxisScrollPane("foodlist", mda.field_b, ScoringTileFlash.field_j, nha.field_e);
           uaa.a(false);
           lf.a(114);

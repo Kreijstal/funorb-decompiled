@@ -31,11 +31,11 @@ final class FloatingNotice extends IntrusiveNode {
     final static void resetLobbyRequestThrottle(boolean param0) {
         if (!param0) {
           FloatingNotice.resetLobbyRequestThrottle(true);
-          DessertArenaTheme.field_g = f.correctedCurrentTimeMillis((byte) 73);
+          DessertArenaTheme.field_g = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
           RisingStatusIconEffect.field_f = 0;
           return;
         }
-        DessertArenaTheme.field_g = f.correctedCurrentTimeMillis((byte) 73);
+        DessertArenaTheme.field_g = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
         RisingStatusIconEffect.field_f = 0;
     }
 

@@ -56,9 +56,9 @@ final class ShapeRasterizerOperator extends TextureOperator {
             var13 = var31[2];
             for (var14 = 0; AccountRequestField.field_d > var14; var14++) {
               var15 = var32[var14];
-              var13[var14] = dda.bitwiseAnd(var15, 255) << 4;
-              var12[var14] = dda.bitwiseAnd(65280, var15) >> 4;
-              var11[var14] = dda.bitwiseAnd(var15 >> 12, 4080);
+              var13[var14] = MissileLaunchTileReveal.bitwiseAnd(var15, 255) << 4;
+              var12[var14] = MissileLaunchTileReveal.bitwiseAnd(65280, var15) >> 4;
+              var11[var14] = MissileLaunchTileReveal.bitwiseAnd(var15 >> 12, 4080);
             }
           }
         }
@@ -151,7 +151,7 @@ final class ShapeRasterizerOperator extends TextureOperator {
           var3_int = AccountRequestField.field_d;
           var4 = IconButtonMenuScreen.field_g;
           SplitAnimation.a(param1, -5);
-          SetTileTerrainEffect.a(it.field_r, 0, wp.field_r, -14702, 0);
+          SetTileTerrainEffect.setTextureShapeClipBounds(it.field_r, 0, wp.field_r, -14702, 0);
           if (this.field_n != null) {
             for (var5 = 0; var5 < this.field_n.length; var5++) {
               var6 = this.field_n[var5];

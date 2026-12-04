@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dt {
+final class FisticuffsModeAssets {
     static UiComponent field_b;
     static Sprite field_a;
     private static String field_z;

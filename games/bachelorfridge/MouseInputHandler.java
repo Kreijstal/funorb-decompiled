@@ -87,8 +87,8 @@ final class MouseInputHandler implements java.awt.event.MouseListener, java.awt.
           if (uc.field_m != null) {
             UiNode.field_n = 0;
             FishRainEvent.field_u = param0.getX();
-            dma.field_c = param0.getY();
-            f.correctedCurrentTimeMillis((byte) 73);
+            GameSocketState.field_c = param0.getY();
+            MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               BevelOperator.field_l = 1;
               FlirtEvent.field_q = 1;

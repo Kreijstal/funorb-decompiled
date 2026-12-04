@@ -163,7 +163,7 @@ abstract class ArchiveNetworkClient {
           WidgetTheme.clearSharedRasterBuffer((byte) 89);
           if (param3.field_n > 0 &&
             param3.field_d != null) {
-            ej.a(-11163);
+            ej.clearMeshFacePriorityScratch(-11163);
           }
           ArrayWidgetContainer.field_y = 0;
           var8 = 0;
@@ -219,7 +219,7 @@ abstract class ArchiveNetworkClient {
                         if (param3.field_n > 0 &&
                           param3.field_d != null) {
                           dupTemp$0 = param3.field_d[var8];
-                          fg.field_a[dupTemp$0] = fg.field_a[dupTemp$0] + 1;
+                          MeshFacePriorityScratch.field_a[dupTemp$0] = MeshFacePriorityScratch.field_a[dupTemp$0] + 1;
                         }
                         ArrayWidgetContainer.field_y = ArrayWidgetContainer.field_y + 1;
                         break;
@@ -240,9 +240,9 @@ abstract class ArchiveNetworkClient {
             param3.field_d != null) {
             var8Lifetime1 = 0;
             var9Lifetime1 = 0;
-            while (!(var9Lifetime1 >= fg.field_a.length)) {
-              var10Lifetime1 = fg.field_a[var9Lifetime1];
-              fg.field_a[var9Lifetime1] = var8Lifetime1;
+            while (!(var9Lifetime1 >= MeshFacePriorityScratch.field_a.length)) {
+              var10Lifetime1 = MeshFacePriorityScratch.field_a[var9Lifetime1];
+              MeshFacePriorityScratch.field_a[var9Lifetime1] = var8Lifetime1;
               var8Lifetime1 = var8Lifetime1 + var10Lifetime1;
               var9Lifetime1++;
               if (var19 != 0) {

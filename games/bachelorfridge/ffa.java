@@ -200,7 +200,7 @@ final class ffa extends TileEffect {
     final static void queueAccountPageAction(String param0, int param1) {
         try {
           DropTargetWidgetContainer.field_D = param0;
-          ep.a(param1, 8192);
+          ep.queueAccountUiAction(param1, 8192);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ffa.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

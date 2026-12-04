@@ -212,7 +212,7 @@ final class SplitSpecial extends SpecialOrder {
             decompiledFrameRemainder0 = false;
           }
           else {
-            FullscreenFocusCanvas.field_d.field_Z = fo.field_b;
+            FullscreenFocusCanvas.field_d.field_Z = QuickChatMenuRoot.field_b;
             ov.field_d.field_u = false;
             if (um.field_c == 1) {
               rba.field_a.field_xb.field_wb.field_Z = DamagePopupAnimation.field_m;

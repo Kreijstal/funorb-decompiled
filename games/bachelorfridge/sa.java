@@ -192,7 +192,7 @@ final class sa extends pu {
                   var17.setNames(var18, param0 + 7, var19);
                 }
               }
-              var8_ref_ema.field_Cb = f.correctedCurrentTimeMillis((byte) 73) - (long)((PacketBuffer) ((Object) var1)).readInt(-59);
+              var8_ref_ema.field_Cb = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) - (long)((PacketBuffer) ((Object) var1)).readInt(-59);
               var8_ref_ema.field_Jb = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 68);
               var10 = ((PacketBuffer) ((Object) var1)).readVarInt(-1);
               stackIn_19_0 = var8_ref_ema;
@@ -225,11 +225,11 @@ final class sa extends pu {
               return;
             }
             if (var2 == 7) {
-              var3_ref_ema = (LobbyPlayerEntry) (aa.field_l.beginForward((byte) 90));
+              var3_ref_ema = (LobbyPlayerEntry) (SpectatorListState.field_l.beginForward((byte) 90));
               while (var3_ref_ema != null) {
                 var3_ref_ema.unlink(false);
                 var3_ref_ema.unlinkSecondary(0);
-                var3_ref_ema = (LobbyPlayerEntry) (aa.field_l.nextForward(param0 + 7));
+                var3_ref_ema = (LobbyPlayerEntry) (SpectatorListState.field_l.nextForward(param0 + 7));
               }
               DialogMessagePane.field_J = 0;
               return;
@@ -336,7 +336,7 @@ final class sa extends pu {
                   if (var2 == 21) {
                     var3Lifetime5 = ((PacketBuffer) ((Object) var1)).readUnsignedShort((byte) 51);
                     if (var3Lifetime5 != 0) {
-                      wda.field_a = (long)var3Lifetime5 + f.correctedCurrentTimeMillis((byte) 73);
+                      wda.field_a = (long)var3Lifetime5 + MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
                       return;
                     }
                     wda.field_a = 0L;

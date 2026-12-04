@@ -30,7 +30,7 @@ final class gaa extends lg {
         var9 = BachelorFridge.field_y;
         try {
           var3_int = SetMoveSlotCooldownEffect.field_k;
-          fo.field_a = new UiComponent(0L, (UiComponent) null);
+          QuickChatMenuRoot.field_a = new UiComponent(0L, (UiComponent) null);
           if (param1 == null) {
             var11 = (Throwable) null;
             SpiltMilkEvent.a(1, "QC1", (Throwable) null);
@@ -65,7 +65,7 @@ final class gaa extends lg {
           }
           SoftwareRasterizer.setTarget(var17, var5, var6);
           BattleResultsTutorialLesson.field_m = CreatureActor.buildQuickChatCategoryMenu(mj.field_k, var4, tga.field_p, DirectionalCreatureParticleBurst.field_i, false);
-          fo.field_a.children = new IntrusiveDeque();
+          QuickChatMenuRoot.field_a.children = new IntrusiveDeque();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

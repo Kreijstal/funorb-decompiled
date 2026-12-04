@@ -70,14 +70,14 @@ final class bs extends IntrusiveNode {
         int var3Lifetime1;
         var4 = BachelorFridge.field_y;
         try {
-          if (dma.field_a) {
+          if (GameSocketState.field_a) {
             return;
           }
-          if (!dma.field_a &&
+          if (!GameSocketState.field_a &&
             null == TimedAreaAttackAnimation.field_x) {
             TimedAreaAttackAnimation.field_x = PlaceCreatureEffect.a((byte) -68, 4);
           }
-          if (!dma.field_a &&
+          if (!GameSocketState.field_a &&
             TimedAreaAttackAnimation.field_x.field_j) {
             var13 = ZombiesSpecial.field_q;
             var11 = var13;
@@ -95,17 +95,17 @@ final class bs extends IntrusiveNode {
             var10 = 0;
             var3Lifetime1 = var10;
             while (var10 < 8) {
-              var8[var10] = dda.bitwiseAnd(var14[var10], ~var18[var10]);
+              var8[var10] = MissileLaunchTileReveal.bitwiseAnd(var14[var10], ~var18[var10]);
               var10++;
             }
-            dma.field_a = true;
+            GameSocketState.field_a = true;
             TimedAreaAttackAnimation.field_x = null;
           }
           if (param0 > -106) {
             var5 = (Sprite) null;
             bs.a((Sprite) null, (byte) 34);
           }
-          if (dma.field_a) {
+          if (GameSocketState.field_a) {
             SlowAllSpecial.b(115);
             TBomberAnimation.d(-122);
             if (OhNoEvent.field_s == 8 &&

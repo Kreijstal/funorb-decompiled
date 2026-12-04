@@ -150,7 +150,7 @@ final class QuickChatCategoryArchive {
           if (var44.field_d != null &&
             var44.field_n > 1) {
             var60 = var44.field_d;
-            DefeatedCreatureEntry.groupMeshFacesByRenderPriority(0, fg.field_a, 72, var60, 0);
+            DefeatedCreatureEntry.groupMeshFacesByRenderPriority(0, MeshFacePriorityScratch.field_a, 72, var60, 0);
           } else {
             FloodEvent.d(-372);
           }

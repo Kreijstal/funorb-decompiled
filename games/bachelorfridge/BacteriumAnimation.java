@@ -81,10 +81,10 @@ class BacteriumAnimation extends IntrusiveNode {
           if (param0) {
             stackIn_6_0 = ld.field_p;
           } else {
-            stackIn_6_0 = dja.field_m;
+            stackIn_6_0 = FridgeFontState.field_m;
           }
           stackIn_9_1 = !(param1);
-          dna.c(stackIn_6_0, stackIn_9_1);
+          TabbedWidgetContainer.c(stackIn_6_0, stackIn_9_1);
           BitPacketBuffer.field_n.a(0, DisableMoveSlotEffect.field_i.field_p - 42, 0, DisableMoveSlotEffect.field_i.field_sb, (byte) 99);
           StampedeSpecial.field_t.setBounds(rg.field_h, 31407, ByteStorage.field_f.field_sb, 0, 0);
           stackIn_11_0 = FlirtEvent.field_t;

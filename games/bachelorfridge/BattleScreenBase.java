@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class dfa {
+class BattleScreenBase {
     static int field_b;
     static int[] field_c;
     boolean field_a;
 
-    final static void a(int param0, int param1, int param2, int param3, byte[] param4, int param5, UiComponent param6, UiComponent param7, int param8, UiComponent param9) {
+    final static void initializeLobbyCollections(int param0, int param1, int param2, int param3, byte[] param4, int param5, UiComponent param6, UiComponent param7, int param8, UiComponent param9) {
         int var11 = 0;
         RuntimeException stackIn_14_0 = null;
         StringBuilder stackIn_14_1 = null;
@@ -40,8 +40,8 @@ class dfa {
           if (param9.children == null) {
             param9.children = new IntrusiveDeque();
           }
-          aa.field_l = param9.children;
-          aa.field_l.clear(99);
+          SpectatorListState.field_l = param9.children;
+          SpectatorListState.field_l.clear(99);
           LoginCredentials.field_c = new DualLinkNodeHashTable(param2);
           QuickChatPhraseArchive.field_a = -1;
           FullHealSpecial.field_q = -1;
@@ -94,7 +94,7 @@ class dfa {
         }
     }
 
-    final void a(int param0, boolean param1) {
+    final void leaveBattleView(int param0, boolean param1) {
         int var4 = BachelorFridge.field_y;
         if (0 == hp.field_c) {
           if (CreaturePartAnimationSequence.a(false, TextureLine.field_i)) {

@@ -49,7 +49,7 @@ final class SleepingStatusVisual extends CreatureStatusVisual {
     public SleepingStatusVisual() {
         super(29);
         this.field_j = new IntrusiveDeque();
-        this.field_l = ff.field_u.toRgbSprite();
+        this.field_l = ThreePieceButtonRenderer.field_u.toRgbSprite();
     }
 
     public static void releaseStatics(int param0) {

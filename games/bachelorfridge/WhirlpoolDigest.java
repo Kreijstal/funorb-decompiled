@@ -79,7 +79,7 @@ final class WhirlpoolDigest {
                 this.field_c = 0;
                 this.field_l = 0;
               }
-              this.field_i[this.field_c] = (byte)dda.bitwiseAnd(255, var8 << 8 - var7);
+              this.field_i[this.field_c] = (byte)MissileLaunchTileReveal.bitwiseAnd(255, var8 << 8 - var7);
               var5_int++;
               this.field_l = this.field_l + var7;
               param1 = param1 - 8L;
@@ -102,7 +102,7 @@ final class WhirlpoolDigest {
               this.field_c = 0;
               this.field_l = 0;
             }
-            this.field_i[this.field_c] = (byte)dda.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
+            this.field_i[this.field_c] = (byte)MissileLaunchTileReveal.bitwiseAnd(255, var8Lifetime1 << -var7 + 8);
             this.field_l = this.field_l + (int)param1;
           } else {
             this.field_l = (int)((long)this.field_l + param1);
@@ -137,7 +137,7 @@ final class WhirlpoolDigest {
         int var9 = 0;
         var9 = BachelorFridge.field_y;
         try {
-          this.field_i[this.field_c] = (byte)MassPoisonSpecial.bitwiseOr((int) this.field_i[this.field_c], 128 >>> dda.bitwiseAnd(this.field_l, 7));
+          this.field_i[this.field_c] = (byte)MassPoisonSpecial.bitwiseOr((int) this.field_i[this.field_c], 128 >>> MissileLaunchTileReveal.bitwiseAnd(this.field_l, 7));
           this.field_c = this.field_c + 1;
           if (this.field_c > 32) {
             while (this.field_c < 64) {
@@ -255,7 +255,7 @@ final class WhirlpoolDigest {
             var4 = 0;
             var5 = 56;
             while (8 > var4) {
-              this.field_a[var3Lifetime1] = gv.bitwiseXor(this.field_a[var3Lifetime1], SleepAnimation.field_v[var4][dda.bitwiseAnd(255, (int)(this.field_g[dda.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
+              this.field_a[var3Lifetime1] = gv.bitwiseXor(this.field_a[var3Lifetime1], SleepAnimation.field_v[var4][MissileLaunchTileReveal.bitwiseAnd(255, (int)(this.field_g[MissileLaunchTileReveal.bitwiseAnd(var3Lifetime1 - var4, 7)] >>> var5))]);
               var4++;
               var5 -= 8;
             }
@@ -270,7 +270,7 @@ final class WhirlpoolDigest {
             var4Lifetime1 = var7;
             var5Lifetime1 = 56;
             while (8 > var7) {
-              this.field_a[var3Lifetime1Lifetime2] = gv.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], SleepAnimation.field_v[var7][dda.bitwiseAnd(255, (int)(this.field_n[dda.bitwiseAnd(7, var3Lifetime1Lifetime2 - var7)] >>> var5Lifetime1))]);
+              this.field_a[var3Lifetime1Lifetime2] = gv.bitwiseXor(this.field_a[var3Lifetime1Lifetime2], SleepAnimation.field_v[var7][MissileLaunchTileReveal.bitwiseAnd(255, (int)(this.field_n[MissileLaunchTileReveal.bitwiseAnd(7, var3Lifetime1Lifetime2 - var7)] >>> var5Lifetime1))]);
               var7++;
               var5Lifetime1 -= 8;
             }

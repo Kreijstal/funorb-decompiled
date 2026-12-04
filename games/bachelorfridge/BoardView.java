@@ -1209,7 +1209,7 @@ final class BoardView {
                   var11 = var11 * var10;
                   var12 = var9 & 65280;
                   var12 = var12 * var10;
-                  param4.field_v[var6_int] = MassPoisonSpecial.bitwiseOr(dda.bitwiseAnd(var12, 16711680), dda.bitwiseAnd(-16711936, var11)) >>> 8;
+                  param4.field_v[var6_int] = MassPoisonSpecial.bitwiseOr(MissileLaunchTileReveal.bitwiseAnd(var12, 16711680), MissileLaunchTileReveal.bitwiseAnd(-16711936, var11)) >>> 8;
                 }
               }
               var8++;
@@ -1457,7 +1457,7 @@ final class BoardView {
                   var16 = var16 * var15;
                   var17 = 65280 & var12;
                   var17 = var17 * var15;
-                  param2.field_v[var9_int] = MassPoisonSpecial.bitwiseOr(dda.bitwiseAnd(var17, 16711680), dda.bitwiseAnd(-16711936, var16)) >>> 8;
+                  param2.field_v[var9_int] = MassPoisonSpecial.bitwiseOr(MissileLaunchTileReveal.bitwiseAnd(var17, 16711680), MissileLaunchTileReveal.bitwiseAnd(-16711936, var16)) >>> 8;
                 }
               }
               var11++;
@@ -2320,7 +2320,7 @@ final class BoardView {
           for (var4 = 0; var4 < this.field_z; var4++) {
             var7 = this.getTileScreenPosition(var4, (byte) 52, var3);
             if (lf.field_c != 0 &&
-              this.field_p.isOpaqueAt(var7.field_c, var7.field_a, nfa.field_a, QuickChatCategoryDefinition.field_r)) {
+              this.field_p.isOpaqueAt(var7.field_c, var7.field_a, PointerXState.field_a, QuickChatCategoryDefinition.field_r)) {
               this.field_s = var3;
               this.field_h = var4;
             }

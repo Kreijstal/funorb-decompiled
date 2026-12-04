@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dda extends TileEffect {
+final class MissileLaunchTileReveal extends TileEffect {
     static int field_j;
     boolean field_h;
     static boolean field_f;
@@ -21,11 +21,11 @@ final class dda extends TileEffect {
 
     final void drawTileEffectOverlay(int param0, boolean param1, int param2) {
         if (!param1) {
-          this.c((byte) -29);
+          this.startMissileTileFadeOut((byte) -29);
         }
     }
 
-    dda(BattleScreen param0, int param1, int param2) {
+    MissileLaunchTileReveal(BattleScreen param0, int param1, int param2) {
         super(param0, param1, param2);
         try {
           this.field_i = 150;
@@ -81,20 +81,20 @@ final class dda extends TileEffect {
         field_k = null;
         field_l = null;
         if (param0) {
-          dda.c(52);
+          MissileLaunchTileReveal.initializeChatComposerWidgets(52);
         }
     }
 
-    final static void c(int param0) {
+    final static void initializeChatComposerWidgets(int param0) {
         if (param0 == -31033) {
           gaa.a(qs.field_m, MatchResultBattleUpdate.field_k, (byte) 55, mda.field_c, BoundedRandomAccessFile.field_d);
           return;
         }
-        dda.c(-99);
+        MissileLaunchTileReveal.initializeChatComposerWidgets(-99);
         gaa.a(qs.field_m, MatchResultBattleUpdate.field_k, (byte) 55, mda.field_c, BoundedRandomAccessFile.field_d);
     }
 
-    final void c(byte param0) {
+    final void startMissileTileFadeOut(byte param0) {
         if (param0 > -4) {
           this.field_h = true;
           this.field_g = true;
@@ -104,18 +104,18 @@ final class dda extends TileEffect {
     }
 
     final void drawTileEffectUnderlay(int param0, int param1, int param2) {
-        SoftwareRasterizer.saveClip(dga.field_b);
+        SoftwareRasterizer.saveClip(TileClipScratch.field_b);
         int var4 = this.field_i * 36 / 150;
         if (param1 == 0) {
           SoftwareRasterizer.setClip(param2, var4 + param0, 128 + param2, -var4 + (param0 + 64));
           this.field_e.field_s.field_k.field_b[109].draw(param2, param0);
-          SoftwareRasterizer.restoreClip(dga.field_b);
+          SoftwareRasterizer.restoreClip(TileClipScratch.field_b);
           return;
         }
         field_f = true;
         SoftwareRasterizer.setClip(param2, var4 + param0, 128 + param2, -var4 + (param0 + 64));
         this.field_e.field_s.field_k.field_b[109].draw(param2, param0);
-        SoftwareRasterizer.restoreClip(dga.field_b);
+        SoftwareRasterizer.restoreClip(TileClipScratch.field_b);
     }
 
     static {

@@ -302,7 +302,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
           var6 = new int[256];
           var3 = var6;
           for (var4_int = 0; var4_int < 256; var4_int++) {
-            var6[var4_int] = MassPoisonSpecial.bitwiseOr(var4_int << 7, dda.bitwiseAnd(4128768, var4_int << 14));
+            var6[var4_int] = MassPoisonSpecial.bitwiseOr(var4_int << 7, MissileLaunchTileReveal.bitwiseAnd(4128768, var4_int << 14));
           }
           var4 = new Sprite(32, 32);
           ScoringTileFlash.a(param0 ^ 18958, var4);
@@ -328,7 +328,7 @@ final class AchievementsMenu extends IconButtonMenuScreen {
         this.field_p = this.findAchievementAtPoint((byte) -117, CreatureProfileDialog.field_p, gd.field_m);
         if (1 == lf.field_c) {
           ol.a(AirstrikeSpecial.field_r[0], true);
-          var2 = this.findAchievementAtPoint((byte) -123, nfa.field_a, QuickChatCategoryDefinition.field_r);
+          var2 = this.findAchievementAtPoint((byte) -123, PointerXState.field_a, QuickChatCategoryDefinition.field_r);
           if (this.field_t == var2) {
             this.field_t = -1;
           } else {

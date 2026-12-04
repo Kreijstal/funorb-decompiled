@@ -323,12 +323,12 @@ final class NetworkArchiveRequest extends ArchiveRequest {
             field_t = (String) null;
           }
           var1 = StandardContentDialog.field_fb;
-          while (SuperSpeedSpecial.c(-43)) {
+          while (SuperSpeedSpecial.isPendingReflectionCheckReady(-43)) {
             var1.writeCipheredByte(8, (byte) 119);
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            sia.a(var1, 108);
+            sia.writeReflectionCheckReply(var1, 108);
             StandardContentDialog.field_fb.writeLengthByte((byte) -68, var1.position - var2);
           }
           return;

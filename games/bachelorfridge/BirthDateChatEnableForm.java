@@ -26,7 +26,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
         this.field_G.setDateValidator(new BirthDateValidator(), (byte) 112);
         this.field_C = new InteractiveWidget(tj.field_a, (WidgetListener) (this));
         this.field_B = new UiWidget[]{(UiWidget) ((Object) this.field_G), (UiWidget) ((Object) this.field_C)};
-        this.field_C.renderer = (WidgetRenderer) ((Object) new ff());
+        this.field_C.renderer = (WidgetRenderer) ((Object) new ThreePieceButtonRenderer());
         this.refreshLayout(6);
     }
 

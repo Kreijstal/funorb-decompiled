@@ -32,7 +32,7 @@ final class MenuSelectionState {
             }
             return;
           }
-          if (dja.field_m <= 0) {
+          if (FridgeFontState.field_m <= 0) {
             if (param1 < 67) {
               field_d = (String[]) null;
             }
@@ -50,7 +50,7 @@ final class MenuSelectionState {
                 qw.field_b.drawComponentTree(param0, 7802);
               }
             } else {
-              if (dja.field_m > 0 &&
+              if (FridgeFontState.field_m > 0 &&
                 ArchiveProceduralTextureProvider.field_e) {
                 SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
                 qw.field_b.drawComponentTree(param0, 7802);
@@ -65,7 +65,7 @@ final class MenuSelectionState {
                 qw.field_b.drawComponentTree(param0, 7802);
               }
             } else {
-              if (dja.field_m > 0) {
+              if (FridgeFontState.field_m > 0) {
                 if (ArchiveProceduralTextureProvider.field_e) {
                   SoftwareRasterizer.darkenRectangle(0, 0, SoftwareRasterizer.field_i, SoundCache.field_a.field_M);
                   qw.field_b.drawComponentTree(param0, 7802);
@@ -350,7 +350,7 @@ final class MenuSelectionState {
             if (LevitateEvent.field_t != 0) {
               if (this.field_f == 0) {
                 if (!this.field_c &&
-                  !dda.field_f) {
+                  !MissileLaunchTileReveal.field_f) {
                   return;
                 }
                 if (param2 < 0) {
@@ -387,7 +387,7 @@ final class MenuSelectionState {
             this.field_c = true;
             return;
           }
-          if (!dda.field_f) {
+          if (!MissileLaunchTileReveal.field_f) {
             return;
           }
           if (param2 < 0) {
@@ -409,7 +409,7 @@ final class MenuSelectionState {
             if (LevitateEvent.field_t != 0) {
               if (this.field_f == 0) {
                 if (!this.field_c &&
-                  !dda.field_f) {
+                  !MissileLaunchTileReveal.field_f) {
                   return;
                 }
                 if (param2 < 0) {
@@ -440,7 +440,7 @@ final class MenuSelectionState {
               }
               decompiledFrameRemainder0 = !(this.field_c);
               if (decompiledFrameRemainder0) {
-                if (!dda.field_f) {
+                if (!MissileLaunchTileReveal.field_f) {
                   return;
                 }
                 if (param2 < 0) {
@@ -467,7 +467,7 @@ final class MenuSelectionState {
             return;
           }
           if (!this.field_c &&
-            !dda.field_f) {
+            !MissileLaunchTileReveal.field_f) {
             return;
           }
         }

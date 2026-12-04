@@ -180,7 +180,7 @@ final class DamageEffect extends EventEffect {
             stackIn_3_0 = -75;
             return stackIn_3_0;
           }
-          if (null == dma.field_b &&
+          if (null == GameSocketState.field_b &&
             !LabeledWidgetContainer.a(-29510, false)) {
             stackIn_8_0 = -1;
             return stackIn_8_0;
@@ -300,7 +300,7 @@ final class DamageEffect extends EventEffect {
             stackIn_55_0 = ri.field_a;
             return stackIn_55_0;
           }
-          if (dma.field_b == null) {
+          if (GameSocketState.field_b == null) {
             if (DiskCacheRequest.field_x) {
               if (TileOperator.e(-9109) <= 30000L) {
                 CreatureSpriteParticleEmitter.field_m = BacteriumVerticalSlideAnimation.field_n;

@@ -76,7 +76,7 @@ final class fa extends TileEffect {
           stackIn_41_1 = (param0) && (!ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_40_0).drawComponentTree(stackIn_41_1, 7802);
         } else {
-          if (0 < dja.field_m) {
+          if (0 < FridgeFontState.field_m) {
             if (nda.field_l != null) {
               nda.field_l.drawOpaque(DisableMoveSlotEffect.field_i.field_kb, 0);
             }

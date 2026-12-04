@@ -149,7 +149,7 @@ final class ProgressDialog extends ResizableModalDialog {
             if (1 != var6) {
               if (2 != var6) {
                 if (var6 == 4) {
-                  var11 = dna.b(var2_int, false);
+                  var11 = TabbedWidgetContainer.lookupCreatureFamilyId(var2_int, false);
                   var12 = te.a(var2_int, (byte) 65);
                   var13 = vc.a(var2_int, 8, -16306);
                   var14 = vc.a(var2_int, 9, -16306);
@@ -171,7 +171,7 @@ final class ProgressDialog extends ResizableModalDialog {
               var11 = MusicPatch.a((byte) 125, var2_int);
               stackIn_7_0 = var2_int;
               stackIn_8_1 = !(param0);
-              var12 = dna.b(stackIn_7_0, stackIn_8_1);
+              var12 = TabbedWidgetContainer.lookupCreatureFamilyId(stackIn_7_0, stackIn_8_1);
               var13 = te.a(var2_int, (byte) 64);
               var14 = vc.a(var2_int, 8, -16306);
               var15 = vc.a(var2_int, 9, -16306);

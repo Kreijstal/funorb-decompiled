@@ -70,7 +70,7 @@ final class ji extends IntrusiveNode {
           ov.field_g = param1;
           if (!b.field_r &&
             BacteriumAnimation.field_i > MoveEvent.field_o &&
-            dda.field_f) {
+            MissileLaunchTileReveal.field_f) {
             SuperSpeedEvent.field_s = ld.field_n;
             MoveEvent.field_o = 0;
             IntrusiveDeque.field_b = StripeOperator.field_o;

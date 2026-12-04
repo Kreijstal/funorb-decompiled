@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dna extends UiComponent {
+final class TabbedWidgetContainer extends UiComponent {
     private UiComponent field_vb;
     private UiComponent[] field_xb;
     int field_yb;
     private UiComponent[] field_wb;
 
-    final void f(int param0) {
+    final void updateSelectedTab(int param0) {
         int var2 = 0;
         UiComponent dupTemp$0 = null;
         UiComponent dupTemp$1 = null;
@@ -26,11 +26,11 @@ final class dna extends UiComponent {
           }
         }
         if (param0 != 18632) {
-          dna.f((byte) 59);
+          TabbedWidgetContainer.f((byte) 59);
         }
     }
 
-    dna(long param0, UiComponent param1, String[] param2, UiComponent param3, UiComponent[] param4, int param5) {
+    TabbedWidgetContainer(long param0, UiComponent param1, String[] param2, UiComponent param3, UiComponent[] param4, int param5) {
         super(param0, (UiComponent) null);
         RuntimeException stackIn_11_0 = null;
         StringBuilder stackIn_11_1 = null;
@@ -105,30 +105,30 @@ final class dna extends UiComponent {
         int var4 = var3 - param0 * param0;
         DisableMoveSlotEffect.field_i.setBounds(SoftwareRasterizer.field_c - 124 - 90, 31407, 199, -(199 * var4 / var3) + var2, 90);
         if (param1) {
-          dna.f((byte) 74);
+          TabbedWidgetContainer.f((byte) 74);
         }
         ho.field_g.setBounds(-4 + SoftwareRasterizer.field_c - 120, 31407, 438, var4 * 438 / var3 + (var2 + 202), 0);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final void layoutTabbedContainer(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         this.field_kb = param1;
         this.field_rb = param5;
         this.field_p = param3;
         if (param2 != 0) {
-          dna.f((byte) -76);
+          TabbedWidgetContainer.f((byte) -76);
         }
         this.field_sb = param4;
-        this.a(false, param0, param6);
+        this.layoutTabsAndContentPanes(false, param0, param6);
     }
 
     final static void f(byte param0) {
         if (param0 != -12) {
           return;
         }
-        dda.c(param0 - 31021);
+        MissileLaunchTileReveal.initializeChatComposerWidgets(param0 - 31021);
     }
 
-    final static int b(int param0, boolean param1) {
+    final static int lookupCreatureFamilyId(int param0, boolean param1) {
         String var2 = TextInputWidget.field_E[param0][4];
         var2 = var2.trim();
         if (param1) {
@@ -138,7 +138,7 @@ final class dna extends UiComponent {
         return ((ji) (VerticalScrollbar.field_zb.get(!param1 ? true : false, (long)var2.hashCode()))).field_h;
     }
 
-    private final void a(boolean param0, int param1, int param2) {
+    private final void layoutTabsAndContentPanes(boolean param0, int param1, int param2) {
         UiComponent dupTemp$0 = null;
         int var4;
         int var5;

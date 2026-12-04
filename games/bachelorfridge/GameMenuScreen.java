@@ -243,8 +243,8 @@ class GameMenuScreen {
                   break regionExit1;
                 }
               }
-              if (dga.field_a != 0) {
-                if (dga.field_a == 1 &&
+              if (TileClipScratch.field_a != 0) {
+                if (TileClipScratch.field_a == 1 &&
                   ~(1 + gs.field_f.field_d.field_c.field_n) == ~StickyAnimation.field_v) {
                   gs.field_f.handleAlternateFoodCheckout((byte) 8);
                   StickyAnimation.field_v = -1;
@@ -252,7 +252,7 @@ class GameMenuScreen {
                     break regionExit1;
                   }
                 } else {
-                  if (((dga.field_a == 1)) &&
+                  if (((TileClipScratch.field_a == 1)) &&
                     (~(gs.field_f.field_d.field_c.field_n + 1) != ~StickyAnimation.field_v)) {
                     return;
                   }
@@ -313,8 +313,8 @@ class GameMenuScreen {
             BananarangAnimation.field_Q = 2;
             lf.a(106);
           }
-          dt.field_b.updateComponentTreeInput(19842, true);
-          if (dt.field_b.field_R == 1) {
+          FisticuffsModeAssets.field_b.updateComponentTreeInput(19842, true);
+          if (FisticuffsModeAssets.field_b.field_R == 1) {
             Crc32Table.a(31, (byte) -10);
             RasterBuffer.a(31, param1 ^ 29576);
             BananarangAnimation.field_Q = 3;
@@ -1095,7 +1095,7 @@ class GameMenuScreen {
                 break regionExit2;
               }
               if (null != dj.field_c) {
-                ((dfa) ((Object) dj.field_c)).a(8, param2);
+                ((BattleScreenBase) ((Object) dj.field_c)).leaveBattleView(8, param2);
               }
               if (gs.field_f != null) {
                 gs.field_f.resetFridgeView(param2, false);
@@ -1211,7 +1211,7 @@ class GameMenuScreen {
                   break regionExit2;
                 }
                 hp.field_c = -3;
-                ((dfa) ((Object) dj.field_c)).a(8, param2);
+                ((BattleScreenBase) ((Object) dj.field_c)).leaveBattleView(8, param2);
                 vs.field_d = false;
                 Crc32Table.a(39, (byte) -97);
                 if (var9 == 0) {
@@ -1758,7 +1758,7 @@ class GameMenuScreen {
                 continue;
               }
             } else {
-              this.field_e.updatePointerSelection(this.findMenuButtonAtPoint(false, nfa.field_a, QuickChatCategoryDefinition.field_r), -128, this.findMenuButtonAtPoint(false, CreatureProfileDialog.field_p, gd.field_m));
+              this.field_e.updatePointerSelection(this.findMenuButtonAtPoint(false, PointerXState.field_a, QuickChatCategoryDefinition.field_r), -128, this.findMenuButtonAtPoint(false, CreatureProfileDialog.field_p, gd.field_m));
             }
             if (-1 == this.field_e.field_g) {
               break;
@@ -1880,7 +1880,7 @@ class GameMenuScreen {
         }
         var4Lifetime1 = BufferedSocket.field_b[this.field_b][param1];
         var5 = this.getMenuButtonLabel(false, var4Lifetime1);
-        var6Lifetime1 = dja.field_l.stringWidth(var5);
+        var6Lifetime1 = FridgeFontState.field_l.stringWidth(var5);
         var7 = this.getButtonLeft(param1, true);
         var8 = this.getButtonRight(param1, 40);
         var9 = this.getButtonTop(param1, (byte) -121);
@@ -1946,7 +1946,7 @@ class GameMenuScreen {
           var4Lifetime1 == 21) {
           var10 = var10 + CreatureAttackAnimation.field_n;
           ls.field_c.drawOpaque(var10, var9);
-          SoftwareRasterizer.saveClip(dfa.field_c);
+          SoftwareRasterizer.saveClip(BattleScreenBase.field_c);
           if (var4Lifetime1 != 20) {
             stackIn_36_0 = 89 * bs.field_k / 230;
           } else {
@@ -1956,7 +1956,7 @@ class GameMenuScreen {
           var15 += 7;
           SoftwareRasterizer.setClip(var10, var9, var15 + var10, var9 + var11);
           ni.field_j.drawOpaque(var10, var9);
-          SoftwareRasterizer.restoreClip(dfa.field_c);
+          SoftwareRasterizer.restoreClip(BattleScreenBase.field_c);
           qw.field_c.draw(-qw.field_c.field_q + 2 * var15 + 2 * var10 >> 1, -var11 + (2 * qw.field_c.field_p + var9 * 2) >> 1);
         }
     }

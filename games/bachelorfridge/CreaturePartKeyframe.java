@@ -12,7 +12,7 @@ final class CreaturePartKeyframe {
         return FridgeInterface.field_a;
     }
 
-    final static void a(int param0, PacketBuffer param1, PlatformTaskDispatcher param2, boolean param3) {
+    final static void decodeAndQueueReflectionCheck(int param0, PacketBuffer param1, PlatformTaskDispatcher param2, boolean param3) {
         try {
           int var5 = 0;
           int var11_int = 0;
@@ -40,7 +40,7 @@ final class CreaturePartKeyframe {
           String var15 = null;
           String var16 = null;
           int var17 = 0;
-          fka var18 = null;
+          ReflectionCheckRequest var18 = null;
           byte[][] var19 = null;
           String var20 = null;
           String var21 = null;
@@ -48,7 +48,7 @@ final class CreaturePartKeyframe {
           int var13Lifetime1;
           var14 = BachelorFridge.field_y;
           try {
-            var18 = new fka();
+            var18 = new ReflectionCheckRequest();
             var18.field_k = param1.readUnsignedByte(16711935);
             var18.field_n = param1.readInt(82);
             var18.field_m = new int[var18.field_k];

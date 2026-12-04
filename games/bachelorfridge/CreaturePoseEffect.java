@@ -100,7 +100,7 @@ final class CreaturePoseEffect extends EventEffect {
         var18 = null;
         var19 = BachelorFridge.field_y;
         try {
-          dna.c(dja.field_m, false);
+          TabbedWidgetContainer.c(FridgeFontState.field_m, false);
           if (SnowAnimation.field_w != null) {
             boolean decompiledFrameRemainder1 = true;
             jj.field_wb.field_u = true;
@@ -433,7 +433,7 @@ final class CreaturePoseEffect extends EventEffect {
               }
             }
             if (wda.field_a != 0L) {
-              var9 = (int)(-f.correctedCurrentTimeMillis((byte) 73) + wda.field_a);
+              var9 = (int)(-MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + wda.field_a);
               var9 = (var9 + 999) / 1000;
               if (var9 < 1) {
                 var9 = 1;
@@ -454,7 +454,7 @@ final class CreaturePoseEffect extends EventEffect {
           stackIn_177_1 = 19842;
           stackIn_178_2 = (param2) && (!param1) && (ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_177_0).updateComponentTreeInput(stackIn_177_1, stackIn_178_2);
-          BitPacketBuffer.field_n.field_a.f(18632);
+          BitPacketBuffer.field_n.field_a.updateSelectedTab(18632);
           if (null != SnowAnimation.field_w) {
             if (0 != jj.field_wb.field_R) {
               ChargeAttackAnimation.a(param3, SnowAnimation.field_w.f((byte) -62), 1);

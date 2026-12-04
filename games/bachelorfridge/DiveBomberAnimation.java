@@ -175,7 +175,7 @@ final class DiveBomberAnimation extends EventAnimation {
         if (!FullscreenStatusDialog.field_T.tryLoadAllGroups((byte) 110)) {
           return SetFriendlyEffect.field_i + " - " + FullscreenStatusDialog.field_T.getLoadPercent(true) + "%";
         }
-        return fo.field_b;
+        return QuickChatMenuRoot.field_b;
     }
 
     final boolean isFinished(byte param0) {

@@ -148,7 +148,7 @@ final class StickyEvent extends SpecialEvent {
                 this.var4 = 0;
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
-                ft.field_h = param1;
+                ManifestFileEntry.field_h = param1;
                 var2 = LocalizedTextResources.readNamedClientText(17602, "loginm3");
                 if (var2 != null) {
                   nca.field_b = ChangeCreatureStatOrHealthEffect.a(var2, param0);
@@ -607,7 +607,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "find_opponent_singular");
                 if (null != var2) {
-                  fka.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  ReflectionCheckRequest.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "find_opponents_plural");
                 if (null != var2) {
@@ -759,7 +759,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "you_can_not_spectate");
                 if (null != var2) {
-                  aa.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SpectatorListState.field_n = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "spectate_xs_game");
                 if (var2 != null) {
@@ -2467,7 +2467,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mp_rematchnewgame");
                 if (null != var2) {
-                  dda.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  MissileLaunchTileReveal.field_k = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "mp_rematchnewgame_unrated");
                 if (null != var2) {
@@ -2654,7 +2654,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rating_lost");
                 if (var2 != null) {
-                  es.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  FridgeStainPlacement.field_h = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "rating_drawn");
                 if (null != var2) {
@@ -2930,7 +2930,7 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "pleasewait_dotdotdot");
                 if (null != var2) {
-                  fo.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  QuickChatMenuRoot.field_b = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "serviceunavailable");
                 if (var2 != null) {
@@ -3080,61 +3080,61 @@ final class StickyEvent extends SpecialEvent {
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,0");
                 if (null != var2) {
-                  aa.field_m[0] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  SpectatorListState.field_m[0] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,1");
                 if (var2 != null) {
-                  aa.field_m[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SpectatorListState.field_m[1] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,2");
                 if (var2 != null) {
-                  aa.field_m[2] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  SpectatorListState.field_m[2] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,3");
                 if (var2 != null) {
-                  aa.field_m[3] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  SpectatorListState.field_m[3] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,4");
                 if (var2 != null) {
-                  aa.field_m[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SpectatorListState.field_m[4] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,5");
                 if (null != var2) {
-                  aa.field_m[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SpectatorListState.field_m[5] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,6");
                 if (null != var2) {
-                  aa.field_m[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SpectatorListState.field_m[6] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,7");
                 if (null != var2) {
-                  aa.field_m[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SpectatorListState.field_m[7] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,8");
                 if (var2 != null) {
-                  aa.field_m[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SpectatorListState.field_m[8] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,9");
                 if (null != var2) {
-                  aa.field_m[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SpectatorListState.field_m[9] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,10");
                 if (var2 != null) {
-                  aa.field_m[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SpectatorListState.field_m[10] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,11");
                 if (var2 != null) {
-                  aa.field_m[11] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
+                  SpectatorListState.field_m[11] = ChangeCreatureStatOrHealthEffect.a(var2, param0);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "subscription_cost_monthly,12");
                 if (var2 != null) {
-                  aa.field_m[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
+                  SpectatorListState.field_m[12] = ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
                 var2 = LocalizedTextResources.readNamedClientText(17602, "sentence_separator");
                 if (null != var2) {
                   ChangeCreatureStatOrHealthEffect.a(var2, false);
                 }
-                ft.field_h = null;
+                ManifestFileEntry.field_h = null;
             }
             void run() {
                 var3 = BachelorFridge.field_y;

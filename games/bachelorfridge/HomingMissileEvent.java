@@ -142,12 +142,12 @@ final class HomingMissileEvent extends SpecialEvent {
               ri.field_c != param3) {
               ri.field_c = param3;
               BoardTile.field_e = true;
-              ei.a(4, param2);
+              LobbyInterfaceBootstrap.a(4, param2);
               if (param1 == 2) {
                 if (param3 != fj.field_g) {
                   BoardTile.field_e = true;
                   fj.field_g = param3;
-                  ei.a(4, param2);
+                  LobbyInterfaceBootstrap.a(4, param2);
                 }
                 return;
               }
@@ -161,13 +161,13 @@ final class HomingMissileEvent extends SpecialEvent {
             }
             BoardTile.field_e = true;
             fj.field_g = param3;
-            ei.a(4, param2);
+            LobbyInterfaceBootstrap.a(4, param2);
             return;
           }
           if (param3 != ShuffleSpecial.field_p) {
             ShuffleSpecial.field_p = param3;
             BoardTile.field_e = true;
-            ei.a(4, param2);
+            LobbyInterfaceBootstrap.a(4, param2);
           }
           if (1 != param1) {
             if (param1 != 2) {
@@ -176,7 +176,7 @@ final class HomingMissileEvent extends SpecialEvent {
             if (param3 != fj.field_g) {
               BoardTile.field_e = true;
               fj.field_g = param3;
-              ei.a(4, param2);
+              LobbyInterfaceBootstrap.a(4, param2);
               return;
             }
             return;
@@ -184,7 +184,7 @@ final class HomingMissileEvent extends SpecialEvent {
           if (ri.field_c != param3) {
             ri.field_c = param3;
             BoardTile.field_e = true;
-            ei.a(4, param2);
+            LobbyInterfaceBootstrap.a(4, param2);
             if (param1 != 2) {
               return;
             }
@@ -193,7 +193,7 @@ final class HomingMissileEvent extends SpecialEvent {
             }
             BoardTile.field_e = true;
             fj.field_g = param3;
-            ei.a(4, param2);
+            LobbyInterfaceBootstrap.a(4, param2);
             return;
           }
           if (param1 != 2) {
@@ -202,7 +202,7 @@ final class HomingMissileEvent extends SpecialEvent {
           if (param3 != fj.field_g) {
             BoardTile.field_e = true;
             fj.field_g = param3;
-            ei.a(4, param2);
+            LobbyInterfaceBootstrap.a(4, param2);
             return;
           }
           return;
@@ -216,7 +216,7 @@ final class HomingMissileEvent extends SpecialEvent {
               if (param3 != fj.field_g) {
                 BoardTile.field_e = true;
                 fj.field_g = param3;
-                ei.a(4, param2);
+                LobbyInterfaceBootstrap.a(4, param2);
                 return;
               }
               return;
@@ -228,41 +228,41 @@ final class HomingMissileEvent extends SpecialEvent {
               if (param3 != fj.field_g) {
                 BoardTile.field_e = true;
                 fj.field_g = param3;
-                ei.a(4, param2);
+                LobbyInterfaceBootstrap.a(4, param2);
                 return;
               }
               return;
             }
             ri.field_c = param3;
             BoardTile.field_e = true;
-            ei.a(4, param2);
+            LobbyInterfaceBootstrap.a(4, param2);
             if (param1 != 2) {
               return;
             }
             if (param3 != fj.field_g) {
               BoardTile.field_e = true;
               fj.field_g = param3;
-              ei.a(4, param2);
+              LobbyInterfaceBootstrap.a(4, param2);
               return;
             }
             return;
           }
           ShuffleSpecial.field_p = param3;
           BoardTile.field_e = true;
-          ei.a(4, param2);
+          LobbyInterfaceBootstrap.a(4, param2);
         }
         if (1 == param1 &&
           ri.field_c != param3) {
           ri.field_c = param3;
           BoardTile.field_e = true;
-          ei.a(4, param2);
+          LobbyInterfaceBootstrap.a(4, param2);
           if (param1 != 2) {
             return;
           }
           if (param3 != fj.field_g) {
             BoardTile.field_e = true;
             fj.field_g = param3;
-            ei.a(4, param2);
+            LobbyInterfaceBootstrap.a(4, param2);
             return;
           }
           return;
@@ -273,7 +273,7 @@ final class HomingMissileEvent extends SpecialEvent {
         if (param3 != fj.field_g) {
           BoardTile.field_e = true;
           fj.field_g = param3;
-          ei.a(4, param2);
+          LobbyInterfaceBootstrap.a(4, param2);
           return;
         }
     }

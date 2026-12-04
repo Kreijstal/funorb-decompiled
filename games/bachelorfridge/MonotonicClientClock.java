@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class f {
+final class MonotonicClientClock {
     static int field_b;
     static Sprite field_c;
     static BufferedCacheFile field_a;
@@ -17,7 +17,7 @@ final class f {
           fw.field_l = var1;
           return var1 + oia.field_f;
         }
-        f.correctedCurrentTimeMillis((byte) 126);
+        MonotonicClientClock.correctedCurrentTimeMillis((byte) 126);
         var1Lifetime1 = System.currentTimeMillis();
         if (!(var1Lifetime1 >= fw.field_l)) {
           oia.field_f = oia.field_f + (fw.field_l - var1Lifetime1);
@@ -26,17 +26,17 @@ final class f {
         return var1Lifetime1 + oia.field_f;
     }
 
-    final static void a(byte param0) {
+    final static void queueAccountBackAction(byte param0) {
         if (param0 < 88) {
           return;
         }
-        ep.a(4, 8192);
+        ep.queueAccountUiAction(4, 8192);
     }
 
-    public static void a(boolean param0) {
+    public static void releaseClockStatics(boolean param0) {
         field_a = null;
         if (!param0) {
-          f.correctedCurrentTimeMillis((byte) -90);
+          MonotonicClientClock.correctedCurrentTimeMillis((byte) -90);
           field_c = null;
           return;
         }

@@ -54,7 +54,7 @@ final class kf {
         String var5Lifetime1;
         String var5Lifetime2;
         if (gf.field_k == 9) {
-          if (!eu.a(dda.field_l, (byte) -126, ArchiveProceduralTextureProvider.field_g, cp.field_d, fl.field_p)) {
+          if (!eu.a(MissileLaunchTileReveal.field_l, (byte) -126, ArchiveProceduralTextureProvider.field_g, cp.field_d, fl.field_p)) {
             if (gf.field_k == 10) {
               if (var3 == 0) {
                 HomingMissileEvent.d(116);
@@ -70,7 +70,7 @@ final class kf {
             }
             if (EmailFormatValidator.field_h != 2) {
               if (EmailFormatValidator.field_h == 2) {
-                if (!IntrusiveDequeCursor.b(7)) {
+                if (!IntrusiveDequeCursor.allowRateLimitedChatAction(7)) {
                   return true;
                 }
                 var5 = (String) null;
@@ -78,7 +78,7 @@ final class kf {
                 return true;
               }
               if (var3 == 0) {
-                if (IntrusiveDequeCursor.b(7)) {
+                if (IntrusiveDequeCursor.allowRateLimitedChatAction(7)) {
                   var5 = (String) null;
                   PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
                   return true;
@@ -87,12 +87,12 @@ final class kf {
               }
               return false;
             }
-            if (eea.a(StripeOperator.field_l, we.field_b, 83)) {
+            if (eea.isAvailableChatContact(StripeOperator.field_l, we.field_b, 83)) {
               if (EmailFormatValidator.field_h != 2 &&
                 var3 != 0) {
                 return false;
               }
-              if (IntrusiveDequeCursor.b(7)) {
+              if (IntrusiveDequeCursor.allowRateLimitedChatAction(7)) {
                 var5Lifetime2 = (String) null;
                 PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
                 return true;
@@ -103,11 +103,11 @@ final class kf {
           }
           if (cp.field_d != 2) {
             if (var3 == 0) {
-              return NoEffectSpecialEvent.a(fl.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, dda.field_l);
+              return NoEffectSpecialEvent.a(fl.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, MissileLaunchTileReveal.field_l);
             }
             return false;
           }
-          return NoEffectSpecialEvent.a(fl.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, dda.field_l);
+          return NoEffectSpecialEvent.a(fl.field_p, ArchiveProceduralTextureProvider.field_g, cp.field_d, false, MissileLaunchTileReveal.field_l);
         }
         if (gf.field_k == 10) {
           if (var3 != 0) {
@@ -119,14 +119,14 @@ final class kf {
         if (11 == gf.field_k &&
           PasswordValidator.field_g) {
           if (EmailFormatValidator.field_h == 2 &&
-            !eea.a(StripeOperator.field_l, we.field_b, 83)) {
+            !eea.isAvailableChatContact(StripeOperator.field_l, we.field_b, 83)) {
             return false;
           }
           if (EmailFormatValidator.field_h != 2 &&
             var3 != 0) {
             return false;
           }
-          if (IntrusiveDequeCursor.b(7)) {
+          if (IntrusiveDequeCursor.allowRateLimitedChatAction(7)) {
             var5Lifetime1 = (String) null;
             PetAttackSpecial.a(oa.field_vb, EmailFormatValidator.field_h, 52, (String) null, StripeOperator.field_l, param2);
             return true;

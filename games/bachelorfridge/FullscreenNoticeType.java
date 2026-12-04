@@ -59,7 +59,7 @@ final class FullscreenNoticeType {
             rba.field_b = stackIn_21_0;
             DraggableWidgetContainer.e((byte) 31);
           }
-          if (f.correctedCurrentTimeMillis((byte) 73) > (3500L + IntHashTable.field_a)) {
+          if (MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) > (3500L + IntHashTable.field_a)) {
             fieldTemp$0 = rba.field_b + 1;
             rba.field_b = rba.field_b + 1;
             if (fieldTemp$0 == BoundedRandomAccessFile.field_e.length) {

@@ -392,14 +392,14 @@ final class WidgetTheme {
           LevitateEvent.field_t = FlirtEvent.field_q;
           CreatureProfileDialog.field_p = AccountCreationPanel.field_N;
           gd.field_m = dia.field_A;
-          dda.field_f = DirectionalCreatureSpriteReveal.field_j;
+          MissileLaunchTileReveal.field_f = DirectionalCreatureSpriteReveal.field_j;
           DirectionalCreatureSpriteReveal.field_j = false;
           lf.field_c = BevelOperator.field_l;
           if (param0 <= 103) {
             WidgetTheme.drawConnectorBrackets(94, -48, 114, -68, -92, -64, 34, 23);
           }
-          nfa.field_a = FishRainEvent.field_u;
-          QuickChatCategoryDefinition.field_r = dma.field_c;
+          PointerXState.field_a = FishRainEvent.field_u;
+          QuickChatCategoryDefinition.field_r = GameSocketState.field_c;
           BevelOperator.field_l = 0;
           nd.field_h = BattleUpdate.field_f;
         }

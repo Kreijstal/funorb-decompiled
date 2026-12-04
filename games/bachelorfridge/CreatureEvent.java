@@ -61,11 +61,11 @@ abstract class CreatureEvent extends BattleUpdate {
           if (param0 <= BrickPatternOperator.field_m.position) {
             return true;
           }
-          if (dma.field_b == null) {
+          if (GameSocketState.field_b == null) {
             return false;
           }
           try {
-            var2_int = dma.field_b.availableBytes(-42);
+            var2_int = GameSocketState.field_b.availableBytes(-42);
             if (var2_int <= param1) {
               if (var2_int < 0) {
                 vc.a((byte) -106);
@@ -80,8 +80,8 @@ abstract class CreatureEvent extends BattleUpdate {
             if (-BrickPatternOperator.field_m.position + param0 < var2_int) {
               var2_int = -BrickPatternOperator.field_m.position + param0;
             }
-            dma.field_b.readFully(BrickPatternOperator.field_m.position, (byte) 75, BrickPatternOperator.field_m.payload, var2_int);
-            DebouncedFieldValidator.field_c = f.correctedCurrentTimeMillis((byte) 73);
+            GameSocketState.field_b.readFully(BrickPatternOperator.field_m.position, (byte) 75, BrickPatternOperator.field_m.payload, var2_int);
+            DebouncedFieldValidator.field_c = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
             BrickPatternOperator.field_m.position = BrickPatternOperator.field_m.position + var2_int;
             if (param0 > BrickPatternOperator.field_m.position) {
               return false;
@@ -161,7 +161,7 @@ abstract class CreatureEvent extends BattleUpdate {
           if (param2 != -3) {
             field_m = (IntrusiveDeque) null;
           }
-          var5 = nfa.field_a;
+          var5 = PointerXState.field_a;
           var6 = QuickChatCategoryDefinition.field_r;
           var15.field_a.a(0, false, var5, 0, var6);
           return;

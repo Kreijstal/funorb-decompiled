@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fka extends IntrusiveNode {
+final class ReflectionCheckRequest extends IntrusiveNode {
     PlatformTask[] field_j;
     static String field_h;
     int[] field_g;
@@ -20,7 +20,7 @@ final class fka extends IntrusiveNode {
         field_h = null;
     }
 
-    fka() {
+    ReflectionCheckRequest() {
     }
 
     static {

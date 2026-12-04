@@ -68,7 +68,7 @@ final class TileOperator extends TextureOperator {
           FridgeCreature var2 = (FridgeCreature) null;
           TileOperator.a((FridgeCreature) null, (byte) 80);
         }
-        return -DebouncedFieldValidator.field_c + f.correctedCurrentTimeMillis((byte) 73);
+        return -DebouncedFieldValidator.field_c + MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
     }
 
     final int[] getMonochromeRow(int param0, int param1) {

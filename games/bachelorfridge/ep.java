@@ -33,7 +33,7 @@ final class ep extends pu {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void queueAccountUiAction(int param0, int param1) {
         TBomberEvent.field_r = param0;
         if (param1 != 8192) {
           ep.a(true, 42, 63);

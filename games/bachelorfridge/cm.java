@@ -59,7 +59,7 @@ final class cm extends oka {
         ActorAnimation.a(5, AxisScrollbar.field_Bb, 115, -24 + QuickChatPhraseDefinition.field_p, lm.field_d, 0, 640);
     }
 
-    final static void a(int param0, int param1, int param2, int param3) {
+    final static void setMenuItemTextColors(int param0, int param1, int param2, int param3) {
         int var4 = 103 % ((45 - param3) / 59);
         ScavengerSpecial.field_v = param2;
         QuickChatPhraseArchive.field_f = param0;

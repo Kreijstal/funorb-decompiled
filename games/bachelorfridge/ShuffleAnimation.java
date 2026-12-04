@@ -194,7 +194,7 @@ final class ShuffleAnimation extends EventAnimation {
           NetworkGameClient.field_u.addReportPlayerAction(21654);
           NetworkGameClient.field_u.addChatVisibilityActions(-120, param0);
           var14 = NetworkGameClient.field_u;
-          var3 = nfa.field_a;
+          var3 = PointerXState.field_a;
           var4 = QuickChatCategoryDefinition.field_r;
           var14.field_a.a(0, false, var3, 0, var4);
           if (param1 > -43) {

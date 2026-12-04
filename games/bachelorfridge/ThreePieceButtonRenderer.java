@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ff extends DefaultWidgetRenderer {
+final class ThreePieceButtonRenderer extends DefaultWidgetRenderer {
     static IndexedSprite field_u;
     private int field_x;
     private int field_v;
@@ -53,7 +53,7 @@ final class ff extends DefaultWidgetRenderer {
           stackIn_16_0 = (param4) ? 16777215 : 7105644;
           var8 = stackIn_16_0;
           if (param2 != 32679) {
-            ff.releaseStatics(122);
+            ThreePieceButtonRenderer.releaseStatics(122);
           }
           this.field_l.drawParagraph(param1.text, param1.x + param0, -2 + (param1.y + param3), param1.width, param1.height, var8, -1, 1, 1, this.field_l.field_u);
           return;
@@ -71,7 +71,7 @@ final class ff extends DefaultWidgetRenderer {
         }
     }
 
-    private ff(int param0, int param1, int param2) {
+    private ThreePieceButtonRenderer(int param0, int param1, int param2) {
         this.field_w = param2;
         this.field_x = param0;
         this.field_v = param1;
@@ -79,7 +79,7 @@ final class ff extends DefaultWidgetRenderer {
         this.field_t = DamageTileEffect.field_k;
     }
 
-    public ff() {
+    public ThreePieceButtonRenderer() {
         this(2188450, 2591221, 9543);
     }
 

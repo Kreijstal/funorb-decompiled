@@ -124,7 +124,7 @@ final class ej extends BoardChange {
         }
     }
 
-    final static String a(ResourceArchive param0, String param1, byte param2, String param3, String param4) {
+    final static String formatArchiveGroupProgress(ResourceArchive param0, String param1, byte param2, String param3, String param4) {
         RuntimeException var5 = null;
         String stackIn_5_0 = null;
         String stackIn_7_0 = null;
@@ -180,7 +180,7 @@ final class ej extends BoardChange {
         }
     }
 
-    final static void a(int param0) {
+    final static void clearMeshFacePriorityScratch(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;
@@ -193,7 +193,7 @@ final class ej extends BoardChange {
           if (param0 != -11163) {
             ej.releaseStatics(49);
           }
-          var5 = fg.field_a;
+          var5 = MeshFacePriorityScratch.field_a;
           var1 = var5;
           var2 = 0;
           var3 = var5.length;

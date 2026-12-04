@@ -7,7 +7,7 @@ final class HomingMissileAnimation extends EventAnimation {
     private ActorAnimation field_v;
     private cf field_z;
     private Sprite field_B;
-    private dda field_A;
+    private MissileLaunchTileReveal field_A;
     static ResourceArchive field_w;
     static Sprite field_E;
     static ArchiveNetworkClient field_G;
@@ -66,7 +66,7 @@ final class HomingMissileAnimation extends EventAnimation {
         }
         if (this.field_z == qn.field_i) {
           this.field_z = sv.field_a;
-          this.field_A.c((byte) -19);
+          this.field_A.startMissileTileFadeOut((byte) -19);
         }
         if (this.field_D >= MassPoisonSpecial.field_q.length) {
           this.d(14481);
@@ -197,7 +197,7 @@ final class HomingMissileAnimation extends EventAnimation {
           this.field_B = StripedProgressWidget.field_F.toRgbSprite();
           this.field_l = 150;
           var3 = this.field_C.creature.resolveCreature(34, this.screen.field_h);
-          this.field_A = new dda(this.screen, var3.tileX, var3.tileY);
+          this.field_A = new MissileLaunchTileReveal(this.screen, var3.tileX, var3.tileY);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "aka.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

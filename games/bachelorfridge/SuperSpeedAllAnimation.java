@@ -96,7 +96,7 @@ final class SuperSpeedAllAnimation extends EventAnimation {
           return;
         }
         IconButtonMenuScreen.showClientMessagePanel(2);
-        ep.a(4, 8192);
+        ep.queueAccountUiAction(4, 8192);
     }
 
     static {

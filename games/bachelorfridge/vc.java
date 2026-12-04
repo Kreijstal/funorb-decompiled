@@ -18,9 +18,9 @@ final class vc {
     }
 
     final static void a(byte param0) {
-        if (dma.field_b != null) {
-          dma.field_b.close((byte) 45);
-          dma.field_b = null;
+        if (GameSocketState.field_b != null) {
+          GameSocketState.field_b.close((byte) 45);
+          GameSocketState.field_b = null;
           if (param0 > -64) {
             field_b = (String) null;
             return;

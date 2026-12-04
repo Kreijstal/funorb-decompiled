@@ -211,7 +211,7 @@ public final class BachelorFridge extends NetworkGameClient {
               StampedeAnimation.field_A = StampedeAnimation.field_A + 1;
               if (StampedeAnimation.field_A == 16) {
                 if (LabeledWidgetContainer.field_L) {
-                  ft.c((byte) -41);
+                  ManifestFileEntry.reopenLoginAfterBackAction((byte) -41);
                   if (var8 != 0) {
                     PasswordValidator.a(false);
                   }
@@ -556,12 +556,12 @@ public final class BachelorFridge extends NetworkGameClient {
                 return false;
               }
               if (decompiledFrameRemainder0) {
-                ArenaBasicsTutorialLesson.a(ej.a(TextureRectangle.field_j, TileEffect.field_a, (byte) -12, "minimal", iea.field_b), 75.0f, param0 + 111);
+                ArenaBasicsTutorialLesson.a(ej.formatArchiveGroupProgress(TextureRectangle.field_j, TileEffect.field_a, (byte) -12, "minimal", iea.field_b), 75.0f, param0 + 111);
                 return false;
               }
             }
             if (decompiledFrameRemainder0) {
-              ArenaBasicsTutorialLesson.a(ej.a(TextureRectangle.field_j, TileEffect.field_a, (byte) -12, "minimal", iea.field_b), 75.0f, 118);
+              ArenaBasicsTutorialLesson.a(ej.formatArchiveGroupProgress(TextureRectangle.field_j, TileEffect.field_a, (byte) -12, "minimal", iea.field_b), 75.0f, 118);
               return false;
             }
           }
@@ -590,7 +590,7 @@ public final class BachelorFridge extends NetworkGameClient {
     final void releaseGame(int param0) {
         GameKeyHandler.releaseStatics(0);
         NamedPalettedFontLoader.releaseStatics(86);
-        fo.releaseStatics(-15135);
+        QuickChatMenuRoot.releaseStatics(-15135);
         ri.releaseStatics(false);
         vc.releaseStatics(-96);
         sv.releaseStatics(24173);
@@ -630,12 +630,12 @@ public final class BachelorFridge extends NetworkGameClient {
         BitmapFont.releaseStatics();
         vda.releaseStatics((byte) -62);
         PacketBuffer.clearStaticReferences((byte) -19);
-        f.a(true);
+        MonotonicClientClock.releaseClockStatics(true);
         um.resetStaticState((byte) 106);
         vw.releaseStatics(7130);
         rt.releaseStatics((byte) -91);
         ka.clearStaticReferences((byte) 40);
-        dt.releaseStatics((byte) -125);
+        FisticuffsModeAssets.releaseStatics((byte) -125);
         im.releaseStatics((byte) -66);
         gs.releaseStatics(0);
         jn.releaseStatics(-22089);
@@ -649,7 +649,7 @@ public final class BachelorFridge extends NetworkGameClient {
         da.releaseStatics(-47);
         mu.a(9072);
         IntrusiveNode.releaseStatics((byte) 127);
-        dga.clearStaticReferences((byte) -97);
+        TileClipScratch.clearStaticReferences((byte) -97);
         MenuSelectionState.releaseStatics((byte) 89);
         lda.releaseStatics((byte) -127);
         oaa.releaseStatics(-3681);
@@ -716,9 +716,9 @@ public final class BachelorFridge extends NetworkGameClient {
         CreatureSpriteRenderer.releaseStatics((byte) 126);
         BoundedRandomAccessFile.releaseStatics(false);
         ec.releaseStatics(-29584);
-        dma.releaseStatics(false);
+        GameSocketState.releaseStatics(false);
         mda.releaseStatics(15);
-        dq.releaseStatics(-19100);
+        MoveIconNames.releaseStatics(-19100);
         LoginPacketKind.releaseStatics(-96);
         LoginCredentials.releaseStatics(false);
         dn.releaseStatics(-114);
@@ -732,7 +732,7 @@ public final class BachelorFridge extends NetworkGameClient {
         bia.releaseStatics(56);
         pja.releaseStatics((byte) -120);
         dba.clearStaticReferences((byte) 62);
-        dfa.releaseStatics(false);
+        BattleScreenBase.releaseStatics(false);
         BoardTile.releaseStatics(788454);
         as.releaseStatics((byte) 121);
         wo.releaseStatics((byte) 96);
@@ -753,7 +753,7 @@ public final class BachelorFridge extends NetworkGameClient {
         SectorCacheStore.a(255);
         DiskCacheRequest.releaseStatics(103);
         CachedArchiveSource.releaseStatics(12);
-        fg.releaseStatics((byte) 127);
+        MeshFacePriorityScratch.releaseStatics((byte) 127);
         gg.releaseStatics((byte) -106);
         ArchiveRequest.releaseStatics(true);
         CurryArenaTheme.releaseStatics(50);
@@ -820,7 +820,7 @@ public final class BachelorFridge extends NetworkGameClient {
         eea.releaseStatics((byte) -79);
         ls.releaseStatics(-118);
         vl.releaseStatics((byte) 91);
-        fka.releaseStatics(-2779);
+        ReflectionCheckRequest.releaseStatics(-2779);
         ByteArrayPoolSupport.releaseStatics(0);
         nca.releaseStatics((byte) 87);
         sea.releaseStatics((byte) -78);
@@ -874,7 +874,7 @@ public final class BachelorFridge extends NetworkGameClient {
         qt.releaseStatics(-29205);
         CreatureStatusVisual.clearStaticReferences((byte) 113);
         oq.releaseStatics((byte) -47);
-        aa.releaseStatics(-124);
+        SpectatorListState.releaseStatics(-124);
         ld.resetStaticState(true);
         qs.releaseStatics(-5232);
         wm.releaseStatics(false);
@@ -888,7 +888,7 @@ public final class BachelorFridge extends NetworkGameClient {
         jf.releaseStatics(0);
         di.releaseStatics((byte) -53);
         vj.releaseStatics(106);
-        dja.resetStaticState(-14190);
+        FridgeFontState.resetStaticState(-14190);
         hp.releaseStatics(-107);
         oc.releaseStatics(32586);
         sb.releaseStatics(2630);
@@ -967,7 +967,7 @@ public final class BachelorFridge extends NetworkGameClient {
           gb.releaseStatics(-22615);
           ne.releaseStatics(18072);
           cq.releaseStatics((byte) 67);
-          ff.releaseStatics(16777215);
+          ThreePieceButtonRenderer.releaseStatics(16777215);
           LinkWidgetRenderer.resetStaticState(-8155);
           oka.releaseStatics((byte) 115);
           cm.releaseStatics(-75);
@@ -982,7 +982,7 @@ public final class BachelorFridge extends NetworkGameClient {
           bs.a(122);
           AccountRequestState.releaseStatics(9680);
           AccountServiceResult.releaseStatics(0);
-          ft.releaseStatics((byte) -73);
+          ManifestFileEntry.releaseStatics((byte) -73);
           ika.releaseStatics(true);
           si.releaseStatics(-28415);
           kga.releaseStatics(15238);
@@ -1013,7 +1013,7 @@ public final class BachelorFridge extends NetworkGameClient {
           EncodedUsernameCredentials.releaseStatics((byte) -91);
           AlternateUsernameCredentials.clearStaticReferences((byte) -124);
           EmailLoginCredentials.releaseStatics(0);
-          es.releaseStatics(true);
+          FridgeStainPlacement.releaseStatics(true);
           CreatureRef.releaseStatics((byte) -115);
           AnimationNode.releaseStatics(5849);
           iha.clearDeclaredStaticReferences(111);
@@ -1222,7 +1222,7 @@ public final class BachelorFridge extends NetworkGameClient {
           HomingMissileEvent.releaseStatics((byte) 49);
           cf.releaseStatics(0);
           HomingMissileAnimation.e((byte) -95);
-          dda.releaseStatics(false);
+          MissileLaunchTileReveal.releaseStatics(false);
           BananarangSpecial.releaseStatics(-116);
           BananarangEvent.releaseStatics(119);
           BananarangAnimation.releaseStatics(-122);
@@ -1574,8 +1574,8 @@ public final class BachelorFridge extends NetworkGameClient {
           ActorAnimation.field_u = RaiseEvent.buildAntialiasedFontFromIndexedGlyphs(4676, var3, var2);
           kca.field_c = LineNoiseOperator.buildRoundedOutlinePalettedFont(var2, 2, false, var3, 0, 0);
           kca.field_c.field_M = bfa.field_c;
-          dja.field_l = NamedPalettedFontLoader.loadNamedPalettedBitmapFont("basic", (byte) 110, TextureRectangle.field_j, "fridgefont", BoardTile.field_b);
-          TBomberEvent.a(3, dja.field_l);
+          FridgeFontState.field_l = NamedPalettedFontLoader.loadNamedPalettedBitmapFont("basic", (byte) 110, TextureRectangle.field_j, "fridgefont", BoardTile.field_b);
+          TBomberEvent.a(3, FridgeFontState.field_l);
           DiveBomberAnimation.field_w = NamedPalettedFontLoader.loadNamedPalettedBitmapFont("basic", (byte) 124, TextureRectangle.field_j, "smallfridgefont", BoardTile.field_b);
           iia.a(DiveBomberAnimation.field_w, 1);
           TileEffectAnimation.field_j = new String[2][2];
@@ -1819,7 +1819,7 @@ public final class BachelorFridge extends NetworkGameClient {
                     }
                     if (ri.field_a == 14) {
                       StatusEffectInfo.a(true);
-                      dfa.a(150, ul.roundUpPowerOfTwo(-58, 4), ul.roundUpPowerOfTwo(-51, 2000), 0, TileCaptureFlash.field_j, InsanoSauceAnimation.field_y.length, mia.d((byte) -104), StickySpecial.c(true), 1024, NetworkGameClient.getLobbyGameListContent(96));
+                      BattleScreenBase.initializeLobbyCollections(150, ul.roundUpPowerOfTwo(-58, 4), ul.roundUpPowerOfTwo(-51, 2000), 0, TileCaptureFlash.field_j, InsanoSauceAnimation.field_y.length, mia.d((byte) -104), StickySpecial.c(true), 1024, NetworkGameClient.getLobbyGameListContent(96));
                       MusicPatch.a(TextLayout.a(31185), -83, TileCaptureFlash.c(-31068));
                       UiWidget.field_g = true;
                       hm.field_b = true;
@@ -1871,10 +1871,10 @@ public final class BachelorFridge extends NetworkGameClient {
                       var5_ref_int__ = ZombiesSpecial.field_q;
                       var6 = 0;
                       while (var6 < 8) {
-                        var4_ref_int__[var6] = dda.bitwiseAnd(var4_ref_int__[var6], ~var5_ref_int__[var6]);
+                        var4_ref_int__[var6] = MissileLaunchTileReveal.bitwiseAnd(var4_ref_int__[var6], ~var5_ref_int__[var6]);
                         var6++;
                       }
-                      if (dma.field_a) {
+                      if (GameSocketState.field_a) {
                         var4 = 0;
                         while (!(EventEffect.field_g.length <= var4)) {
                           stackIn_120_0 = hp.a(var4, (byte) -66, var3_ref_int__);

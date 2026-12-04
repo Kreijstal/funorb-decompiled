@@ -19,15 +19,15 @@ final class qma extends pu {
               var6 = null;
               var7 = null;
               if (null != CreaturePoseEffect.field_l.field_h) {
-                f.field_a = new BufferedCacheFile(CreaturePoseEffect.field_l.field_h, 5200, 0);
+                MonotonicClientClock.field_a = new BufferedCacheFile(CreaturePoseEffect.field_l.field_h, 5200, 0);
                 CreaturePoseEffect.field_l.field_h = null;
-                var6 = new SectorCacheStore(255, f.field_a, new BufferedCacheFile(CreaturePoseEffect.field_l.field_n, 12000, 0), 2097152);
+                var6 = new SectorCacheStore(255, MonotonicClientClock.field_a, new BufferedCacheFile(CreaturePoseEffect.field_l.field_n, 12000, 0), 2097152);
               }
               if (param1 != 2097152) {
                 stackIn_5_0 = (ResourceArchive) null;
                 return stackIn_5_0;
               }
-              if (f.field_a != null) {
+              if (MonotonicClientClock.field_a != null) {
                 if (null == fr.field_m) {
                   fr.field_m = new BufferedCacheFile[CreaturePoseEffect.field_l.field_v.length];
                 }
@@ -35,7 +35,7 @@ final class qma extends pu {
                   fr.field_m[param5] = new BufferedCacheFile(CreaturePoseEffect.field_l.field_v[param5], 12000, 0);
                   CreaturePoseEffect.field_l.field_v[param5] = null;
                 }
-                var7 = new SectorCacheStore(param5, f.field_a, fr.field_m[param5], 2097152);
+                var7 = new SectorCacheStore(param5, MonotonicClientClock.field_a, fr.field_m[param5], 2097152);
               }
               var8 = ga.field_c.getOrCreateArchiveSource(param2, param5, (SectorCacheStore) (var7), (SectorCacheStore) (var6), 64);
               if (param4) {

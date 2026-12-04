@@ -89,8 +89,8 @@ final class qs extends pu {
           if (ld.field_p > 0) {
             ld.field_p = ld.field_p - 1;
           } else {
-            if (!(dja.field_m <= 0)) {
-              dja.field_m = dja.field_m - 1;
+            if (!(FridgeFontState.field_m <= 0)) {
+              FridgeFontState.field_m = FridgeFontState.field_m - 1;
             }
           }
         }
@@ -98,10 +98,10 @@ final class qs extends pu {
           IncomingAnimation.f(param0 + 11100);
         }
         if (ld.field_p > 0) {
-          dna.c(ld.field_p, false);
+          TabbedWidgetContainer.c(ld.field_p, false);
         }
-        if (!(dja.field_m <= 0)) {
-          dna.c(dja.field_m, false);
+        if (!(FridgeFontState.field_m <= 0)) {
+          TabbedWidgetContainer.c(FridgeFontState.field_m, false);
         }
         if (param0 != -10901) {
           PacketBuffer var3 = (PacketBuffer) null;

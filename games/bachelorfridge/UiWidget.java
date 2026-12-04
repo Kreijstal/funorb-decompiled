@@ -174,7 +174,7 @@ class UiWidget extends IntrusiveNode {
             }
           }
         } else {
-          if (this.pointerPressed(nfa.field_a, -7375, param1, lf.field_c, param2, this, QuickChatCategoryDefinition.field_r)) {
+          if (this.pointerPressed(PointerXState.field_a, -7375, param1, lf.field_c, param2, this, QuickChatCategoryDefinition.field_r)) {
             param0 = false;
             if (var7 == 0) {
               if (LevitateEvent.field_t == 0 &&

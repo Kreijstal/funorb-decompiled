@@ -13,7 +13,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
           if (param1 != 59) {
             field_G = (AccountRequestState) null;
           }
-          fo.field_a.addChildComponent(param1 ^ -60, param0);
+          QuickChatMenuRoot.field_a.addChildComponent(param1 ^ -60, param0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "dka.A(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -24,7 +24,7 @@ final class ReportAbusePanel extends WidgetContainer implements WidgetActionList
         this.field_E = new InteractiveWidget(MouseWheelInput.field_b, (WidgetListener) null);
         this.field_C = new InteractiveWidget(SuperSpeedAllAnimation.field_x, (WidgetListener) null);
         this.field_F = new InteractiveWidget(ArchiveProvider.field_b, (WidgetListener) null);
-        ff var1 = new ff();
+        ThreePieceButtonRenderer var1 = new ThreePieceButtonRenderer();
         this.field_E.renderer = (WidgetRenderer) ((Object) var1);
         this.field_C.renderer = (WidgetRenderer) ((Object) var1);
         this.field_F.renderer = (WidgetRenderer) ((Object) var1);

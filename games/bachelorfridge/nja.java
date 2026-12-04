@@ -20,8 +20,8 @@ final class nja {
         if (param0) {
           if (0 >= CrossedSineBandsOperator.field_q) {
             if (ld.field_p <= 0) {
-              if (dja.field_m > 0) {
-                dja.field_m = dja.field_m - 1;
+              if (FridgeFontState.field_m > 0) {
+                FridgeFontState.field_m = FridgeFontState.field_m - 1;
               }
             } else {
               ld.field_p = ld.field_p - 1;
@@ -33,8 +33,8 @@ final class nja {
           if (SnowAnimation.field_w == null) {
             if (EffectBatch.field_n != null) {
               if (CrossedSineBandsOperator.field_q <= 0) {
-                if (dja.field_m > 0) {
-                  dja.field_m = dja.field_m - 1;
+                if (FridgeFontState.field_m > 0) {
+                  FridgeFontState.field_m = FridgeFontState.field_m - 1;
                 } else {
                   if (FridgeInterface.field_b > ld.field_p) {
                     if (ld.field_p == 0) {
@@ -49,12 +49,12 @@ final class nja {
             } else {
               ArchiveProceduralTextureProvider.field_e = false;
               if (0 >= ld.field_p) {
-                if (0 < dja.field_m) {
-                  dja.field_m = dja.field_m - 1;
+                if (0 < FridgeFontState.field_m) {
+                  FridgeFontState.field_m = FridgeFontState.field_m - 1;
                 } else {
                   if (CrossedSineBandsOperator.field_q < FridgeInterface.field_b) {
                     if (CrossedSineBandsOperator.field_q == 0) {
-                      ft.a(2048);
+                      ManifestFileEntry.initializeLobbyTabContents(2048);
                     }
                     CrossedSineBandsOperator.field_q = CrossedSineBandsOperator.field_q + 1;
                   }
@@ -68,11 +68,11 @@ final class nja {
               CrossedSineBandsOperator.field_q = CrossedSineBandsOperator.field_q - 1;
             } else {
               if (ld.field_p <= 0) {
-                if (dja.field_m < FridgeInterface.field_b) {
-                  if (dja.field_m == 0) {
+                if (FridgeFontState.field_m < FridgeInterface.field_b) {
+                  if (FridgeFontState.field_m == 0) {
                     dj.a(param1 - 81, false);
                   }
-                  dja.field_m = dja.field_m + 1;
+                  FridgeFontState.field_m = FridgeFontState.field_m + 1;
                 }
               } else {
                 ld.field_p = ld.field_p - 1;
@@ -100,7 +100,7 @@ final class nja {
         if (!uf.field_b[0]) {
           var8 = new int[var1];
           for (var5_int = 0; var1 > var5_int; var5_int++) {
-            var8[var5_int] = LoginIdentifierType.field_f[dda.bitwiseAnd((int) var16[var5_int], 255)];
+            var8[var5_int] = LoginIdentifierType.field_f[MissileLaunchTileReveal.bitwiseAnd((int) var16[var5_int], 255)];
           }
           var3 = new Sprite(ok.field_Bb, MassPoisonEvent.field_r, fl.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], var8);
         } else {
@@ -109,7 +109,7 @@ final class nja {
           var11 = var13;
           var5 = var11;
           for (var6 = 0; var6 < var1; var6++) {
-            var5[var6] = MassPoisonSpecial.bitwiseOr(dda.bitwiseAnd(255, (int) var17[var6]) << 24, LoginIdentifierType.field_f[dda.bitwiseAnd(255, (int) var16[var6])]);
+            var5[var6] = MassPoisonSpecial.bitwiseOr(MissileLaunchTileReveal.bitwiseAnd(255, (int) var17[var6]) << 24, LoginIdentifierType.field_f[MissileLaunchTileReveal.bitwiseAnd(255, (int) var16[var6])]);
           }
           var3 = new ArgbSprite(ok.field_Bb, MassPoisonEvent.field_r, fl.field_j[0], AirstrikeAnimation.field_D[0], ArrayWidgetContainer.field_A[0], InsanoSauceSpecial.field_s[0], var13);
         }

@@ -43,7 +43,7 @@ final class CreatureDetailsPanel {
           var1_int = HailSpecial.field_s;
           var2 = 0;
           if (2 == BoardChangeAnimation.field_j) {
-            var3_long = f.correctedCurrentTimeMillis((byte) 73) - LoginPanel.field_P;
+            var3_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) - LoginPanel.field_P;
             var2 = (int)((-var3_long + 10999L) / 1000L);
             if (0 > var2) {
               var2 = 0;
@@ -280,7 +280,7 @@ final class CreatureDetailsPanel {
         WidgetWrapper.field_z.drawCentred(AlphaWidgetContainer.field_G[0], 334, 252, 65793, -1);
         TileCaptureFlash.field_g.drawCentred(AlphaWidgetContainer.field_G[1], 328, 280, 51233, -1);
         WidgetWrapper.field_z.drawCentred(AlphaWidgetContainer.field_G[1], 328, 280, 65793, -1);
-        this.drawClippedStatBar(dt.field_a, var10.field_k[2], -128, 400, 174, 2);
+        this.drawClippedStatBar(FisticuffsModeAssets.field_a, var10.field_k[2], -128, 400, 174, 2);
         this.drawClippedStatBar(DualLinkDeque.field_b, var10.field_k[3], -128, 400, 204, 3);
         this.drawClippedStatBar(HomingMissileEvent.field_s, var10.field_k[0], -128, 400, 236, 0);
         this.drawClippedStatBar(GzipDecompressor.field_b, var10.field_k[1], -128, 400, 263, 1);

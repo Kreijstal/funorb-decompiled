@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class aa extends pu {
+final class SpectatorListState extends pu {
     static String[] field_m;
     static String field_n;
     static IntrusiveDeque field_l;

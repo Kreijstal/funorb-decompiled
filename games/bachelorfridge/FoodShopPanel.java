@@ -429,7 +429,7 @@ final class FoodShopPanel {
               }
               if (var2 != null) {
                 this.field_c.field_h = true;
-                this.field_p = new lha(nfa.field_a, QuickChatCategoryDefinition.field_r, ((ona) (var2)).field_wb);
+                this.field_p = new lha(PointerXState.field_a, QuickChatCategoryDefinition.field_r, ((ona) (var2)).field_wb);
                 this.field_o[((ona) (var2)).field_wb] = this.field_o[((ona) (var2)).field_wb] - 1;
                 ((ona) (var2)).field_zb.c((byte) -126);
                 if (((ona) (var2)).field_zb.field_f == 0) {

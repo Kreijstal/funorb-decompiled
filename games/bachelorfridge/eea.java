@@ -6,7 +6,7 @@ final class eea {
     static String field_c;
     static boolean field_b;
 
-    final static void a(byte param0, String param1, java.applet.Applet param2) {
+    final static void openAppletRelativePage(byte param0, String param1, java.applet.Applet param2) {
         try {
           java.net.URL var3 = null;
           Exception var3_ref = null;
@@ -21,7 +21,7 @@ final class eea {
           try {
             if (param0 != 127) {
               var4 = (java.applet.Applet) null;
-              eea.a((byte) 106, (String) null, (java.applet.Applet) null);
+              eea.openAppletRelativePage((byte) 106, (String) null, (java.applet.Applet) null);
             }
             try {
               var3 = new java.net.URL(param2.getCodeBase(), param1);
@@ -67,7 +67,7 @@ final class eea {
         field_c = null;
     }
 
-    final static boolean a(String param0, long param1, int param2) {
+    final static boolean isAvailableChatContact(String param0, long param1, int param2) {
         nea var4 = null;
         RuntimeException var4_ref = null;
         int var5 = 0;

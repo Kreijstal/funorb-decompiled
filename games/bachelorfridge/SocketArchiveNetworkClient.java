@@ -36,7 +36,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
           NetworkArchiveRequest var2Lifetime1;
           var16 = BachelorFridge.field_y;
           if (null != this.field_q) {
-            var2_long = f.correctedCurrentTimeMillis((byte) 73);
+            var2_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
             var4 = (int)(-this.field_b + var2_long);
             this.field_b = var2_long;
             if (var4 > 200) {
@@ -306,7 +306,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
               }
             }
             this.field_j = 0;
-            this.field_b = f.correctedCurrentTimeMillis((byte) 73);
+            this.field_b = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter3) {
             decompiledCaughtException = decompiledCaughtParameter3;

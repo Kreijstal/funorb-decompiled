@@ -19,7 +19,7 @@ final class ActorAnimation extends AnimationNode {
     int field_j;
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6) {
-        fo.field_a.setBounds(param3, 31407, param6, param0, param5);
+        QuickChatMenuRoot.field_a.setBounds(param3, 31407, param6, param0, param5);
         if (param2 < 87) {
           field_m = (Sprite[]) null;
           if (null != da.field_d) {

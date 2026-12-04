@@ -247,7 +247,7 @@ final class CrossedSineBandsOperator extends TextureOperator {
             dj.field_c = var11;
             AttackOrder.c((byte) -119);
             qi.a((byte) 122);
-            dna.f((byte) -12);
+            TabbedWidgetContainer.f((byte) -12);
           } else {
             UiComponent.field_fb = var11;
             DirectionalCreatureSpriteReveal.field_n = true;

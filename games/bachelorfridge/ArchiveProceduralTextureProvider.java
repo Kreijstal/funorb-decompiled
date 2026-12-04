@@ -35,7 +35,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
         return this.field_c[param0];
     }
 
-    final static void a(boolean param0) {
+    final static void drawCenteredMenuEntries(boolean param0) {
         int var3 = 0;
         boolean stackIn_12_0 = false;
         boolean stackIn_13_1 = false;
@@ -54,12 +54,12 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
         var10 = BachelorFridge.field_y;
         try {
           if (!param0) {
-            ArchiveProceduralTextureProvider.a(true);
+            ArchiveProceduralTextureProvider.drawCenteredMenuEntries(true);
           }
-          var1_int = dfa.field_b - StatusEffectInfo.field_a;
+          var1_int = BattleScreenBase.field_b - StatusEffectInfo.field_a;
           StatusEffectInfo.field_a = ByteArrayPoolSupport.field_a - (var1_int >> 1);
           GasCloudSpecial.field_q = -(ula.field_f >> 1) + FridgeCreature.field_w;
-          dfa.field_b = var1_int + StatusEffectInfo.field_a;
+          BattleScreenBase.field_b = var1_int + StatusEffectInfo.field_a;
           var2 = GasCloudSpecial.field_q;
           for (var3 = 0; pt.field_a.length > var3; var3++) {
             var4 = gn.field_l[var3];
@@ -109,7 +109,7 @@ class ArchiveProceduralTextureProvider implements ProceduralTextureLookup {
     public static void releaseStatics(int param0) {
         field_h = (int[][]) null;
         if (param0 <= 29) {
-          ArchiveProceduralTextureProvider.a(true);
+          ArchiveProceduralTextureProvider.drawCenteredMenuEntries(true);
         }
     }
 

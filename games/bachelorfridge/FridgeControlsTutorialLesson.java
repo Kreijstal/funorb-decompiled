@@ -190,7 +190,7 @@ final class FridgeControlsTutorialLesson extends TutorialLesson {
               var14_ref_String = SleepEvent.field_r;
               var17.field_a.a(var14_ref_String, true, 7);
               var18 = NetworkGameClient.field_u;
-              var14 = nfa.field_a;
+              var14 = PointerXState.field_a;
               var15 = QuickChatCategoryDefinition.field_r;
               var18.field_a.a(0, false, var14, 0, var15);
             }

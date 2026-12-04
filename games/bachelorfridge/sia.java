@@ -41,7 +41,7 @@ final class sia extends TileEffect {
         return 0 >= fieldTemp$0 ? true : false;
     }
 
-    final static void a(BitPacketBuffer param0, int param1) {
+    final static void writeReflectionCheckReply(BitPacketBuffer param0, int param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -70,12 +70,12 @@ final class sia extends TileEffect {
           Object var10 = null;
           ObjectInputStream var11 = null;
           int var12 = 0;
-          fka var13 = null;
+          ReflectionCheckRequest var13 = null;
           java.lang.reflect.Field var15 = null;
           Object var16 = null;
           Object var17 = null;
           java.lang.reflect.Field var17_ref = null;
-          fka var18 = null;
+          ReflectionCheckRequest var18 = null;
           java.lang.reflect.Field var19 = null;
           Object var20 = null;
           Object var22 = null;
@@ -90,7 +90,7 @@ final class sia extends TileEffect {
           var22 = null;
           var12 = BachelorFridge.field_y;
           try {
-            var13 = (fka) (AirstrikeAnimation.field_z.beginForward((byte) 90));
+            var13 = (ReflectionCheckRequest) (AirstrikeAnimation.field_z.beginForward((byte) 90));
             var18 = var13;
             if (var18 == null) {
               return;
@@ -277,7 +277,7 @@ final class sia extends TileEffect {
         for (var5 = 0; 3 > var5; var5++) {
           var6 = 50 * ResourceArchive.field_b + 65536 * var5 / 3;
           var7 = via.sampleFixedPointSine(var6, (byte) 106);
-          var8 = ft.a(var6, (byte) -128);
+          var8 = ManifestFileEntry.lookupFixedPointCosine(var6, (byte) -128);
           var9 = this.field_l;
           var10 = var9.field_n >> 1;
           var11 = var9.field_o >> 1;

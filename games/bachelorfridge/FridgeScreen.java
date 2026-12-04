@@ -151,13 +151,13 @@ final class FridgeScreen {
         FridgeCreature var4;
         int var5;
         int var7;
-        es var8;
+        FridgeStainPlacement var8;
         int var5Lifetime1;
         var7 = BachelorFridge.field_y;
-        var8 = (es) (this.field_q.beginForward((byte) 90));
+        var8 = (FridgeStainPlacement) (this.field_q.beginForward((byte) 90));
         while (var8 != null) {
-          var8.a(128, param1);
-          var8 = (es) (this.field_q.nextForward(0));
+          var8.drawFridgeStain(128, param1);
+          var8 = (FridgeStainPlacement) (this.field_q.nextForward(0));
         }
         AxisScrollbar.field_xb.draw(10 + param1, 75);
         TeleportAnimation.field_v.draw(param1 + 14, 79);
@@ -465,7 +465,7 @@ final class FridgeScreen {
     }
 
     final static void requestQuitToWebsite(byte param0) {
-        ep.a(17, 8192);
+        ep.queueAccountUiAction(17, 8192);
         if (param0 > 0) {
           field_g = (DualLinkNodeHashTable) null;
         }
@@ -515,7 +515,7 @@ final class FridgeScreen {
                   this.field_m.addLast(new FridgeCreature(new CreatureProfile(CreaturePartTransform.field_a[this.field_i[var3][var4].field_f.field_e]), var3, var4, this.field_i), true);
                   MartyrAnimation.a(3909, var3, this.field_i[var3][var4].field_f.field_e, (FridgeCreature) (this.field_m.beginBackward(6)), var4);
                   Crc32Table.a(9, (byte) 99);
-                  this.field_q.addLast(new es(this.field_i[var3][var4].field_f.field_p, this.field_i[var3][var4].field_f.field_j, DiveBomberAnimation.a(6, m.field_a, -2147483648)), true);
+                  this.field_q.addLast(new FridgeStainPlacement(this.field_i[var3][var4].field_f.field_p, this.field_i[var3][var4].field_f.field_j, DiveBomberAnimation.a(6, m.field_a, -2147483648)), true);
                   this.field_i[var3][var4].field_f.field_a = false;
                 }
               }
@@ -871,7 +871,7 @@ final class FridgeScreen {
         int var5 = BachelorFridge.field_y;
         FridgeCreature var4 = (FridgeCreature) (this.field_m.beginForward((byte) 90));
         while (var4 != null) {
-          if (var4.containsScreenPoint(QuickChatCategoryDefinition.field_r, (byte) 119, nfa.field_a)) {
+          if (var4.containsScreenPoint(QuickChatCategoryDefinition.field_r, (byte) 119, PointerXState.field_a)) {
             return var4;
           }
           var4 = (FridgeCreature) (this.field_m.nextForward(0));

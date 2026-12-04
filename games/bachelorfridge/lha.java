@@ -253,7 +253,7 @@ final class lha {
             }
             if (param3) {
               var9.setColor(java.awt.Color.black);
-              var9.fillRect(0, 0, dda.field_j, MouseInputHandler.field_b);
+              var9.fillRect(0, 0, MissileLaunchTileReveal.field_j, MouseInputHandler.field_b);
             }
             if (param1 == null) {
               param1 = new java.awt.Color(140, 17, 17);
@@ -272,11 +272,11 @@ final class lha {
               var10.setFont(tb.field_b);
               var10.setColor(java.awt.Color.white);
               var10.drawString(param0, (304 - 6 * param0.length()) / 2, 22);
-              var9.drawImage(WaveformOperator.field_m, dda.field_j / 2 - 152, -18 + MouseInputHandler.field_b / 2, (java.awt.image.ImageObserver) null);
+              var9.drawImage(WaveformOperator.field_m, MissileLaunchTileReveal.field_j / 2 - 152, -18 + MouseInputHandler.field_b / 2, (java.awt.image.ImageObserver) null);
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var6 = (Exception) (Object) decompiledCaughtException;
-              var7 = -152 + dda.field_j / 2;
+              var7 = -152 + MissileLaunchTileReveal.field_j / 2;
               var8 = MouseInputHandler.field_b / 2 - 18;
               var9.setColor(param1);
               var9.drawRect(var7, var8, 303, 33);
@@ -291,7 +291,7 @@ final class lha {
             if (AchievementsMenu.field_r != null) {
               var9.setFont(tb.field_b);
               var9.setColor(java.awt.Color.white);
-              var9.drawString(AchievementsMenu.field_r, dda.field_j / 2 - 6 * AchievementsMenu.field_r.length() / 2, -26 + MouseInputHandler.field_b / 2);
+              var9.drawString(AchievementsMenu.field_r, MissileLaunchTileReveal.field_j / 2 - 6 * AchievementsMenu.field_r.length() / 2, -26 + MouseInputHandler.field_b / 2);
             }
           } catch (java.lang.Exception decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

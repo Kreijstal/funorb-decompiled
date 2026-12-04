@@ -45,7 +45,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
               var6 = var13.length << 2;
             }
             for (var8 = 0; var6 > var8; var8++) {
-              var7[var8 >> 2] = var7[var8 >> 2] + (var11.readUnsignedByte(16711935) << (dda.bitwiseAnd(var8, 3) << 8));
+              var7[var8 >> 2] = var7[var8 >> 2] + (var11.readUnsignedByte(16711935) << (MissileLaunchTileReveal.bitwiseAnd(var8, 3) << 8));
             }
             var5.unlink(false);
             return;
@@ -260,7 +260,7 @@ final class InsanoSauceSpecial extends SpecialOrder {
     final static void c(boolean param0) {
         CreaturePartTransform.field_i = false;
         eea.field_b = param0 ? true : false;
-        ep.a(-1, 8192);
+        ep.queueAccountUiAction(-1, 8192);
         FridgeScreen.field_p = GameClock.field_a;
         ReportAbusePanel.field_G = GameClock.field_a;
     }

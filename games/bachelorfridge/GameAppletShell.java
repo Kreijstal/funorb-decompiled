@@ -193,13 +193,13 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 }
                 MonochromeRowCache.recordMaximumHeapMegabytes((byte) -21);
                 this.createCanvas(50);
-                ProgressDialog.field_U = GasCloudEvent.a(dda.field_j, MouseInputHandler.field_b, (java.awt.Component) ((Object) TBomberAnimation.field_y), 29548);
+                ProgressDialog.field_U = GasCloudEvent.a(MissileLaunchTileReveal.field_j, MouseInputHandler.field_b, (java.awt.Component) ((Object) TBomberAnimation.field_y), 29548);
                 this.initialize((byte) 91);
                 ena.field_m = us.a(-4127);
                 do {
                   boolean decompiledFrameRemainder0 = true;
                   if (0L != ResizableModalDialog.field_K) {
-                    stackIn_98_0 = compareLongs(ResizableModalDialog.field_K, f.correctedCurrentTimeMillis((byte) 73));
+                    stackIn_98_0 = compareLongs(ResizableModalDialog.field_K, MonotonicClientClock.correctedCurrentTimeMillis((byte) 73));
                     decompiledFrameRemainder0 = (var5 == 0);
                     if ((decompiledFrameRemainder0) &&
                       (stackIn_98_0 <= 0)) {
@@ -266,7 +266,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 this.showErrorPage("alreadyloaded", (byte) -48);
                 return;
               }
-              dda.field_j = param4;
+              MissileLaunchTileReveal.field_j = param4;
               ArchiveSourceManager.field_h = param4;
               qw.field_d = 0;
               QuickChatPhraseArchive.field_g = 0;
@@ -321,7 +321,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           return;
         }
         try {
-          ResizableModalDialog.field_K = f.correctedCurrentTimeMillis((byte) 73) + 4000L;
+          ResizableModalDialog.field_K = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + 4000L;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ck.stop()");
         }
@@ -474,7 +474,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             !NameSuggestionsPanel.field_H) {
             ValidationStatusWidget.field_K = true;
             if (bha.field_n &&
-              -gd.field_l + f.correctedCurrentTimeMillis((byte) 73) > 1000L) {
+              -gd.field_l + MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) > 1000L) {
               var2 = param0.getClipBounds();
               if (var2 != null) {
                 if (var2.width < ArchiveSourceManager.field_h) {
@@ -510,7 +510,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         Throwable decompiledCaughtException = null;
         Object var6 = null;
         try {
-          var2_long = f.correctedCurrentTimeMillis((byte) 73);
+          var2_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
           var4 = BananarangAnimation.field_C[BacteriumVerticalStepAnimation.field_j];
           BananarangAnimation.field_C[BacteriumVerticalStepAnimation.field_j] = var2_long;
           BacteriumVerticalStepAnimation.field_j = 1 + BacteriumVerticalStepAnimation.field_j & 31;
@@ -596,7 +596,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ((java.awt.Container) (var2)).setLayout((java.awt.LayoutManager) null);
           TBomberAnimation.field_y = (java.awt.Canvas) ((Object) new DelegatingCanvas((java.awt.Component) (this)));
           ((java.awt.Container) (var2)).add((java.awt.Component) ((Object) TBomberAnimation.field_y));
-          TBomberAnimation.field_y.setSize(dda.field_j, MouseInputHandler.field_b);
+          TBomberAnimation.field_y.setSize(MissileLaunchTileReveal.field_j, MouseInputHandler.field_b);
           TBomberAnimation.field_y.setVisible(true);
           boolean decompiledSharedTail0 = (var2 == RemoveDefeatedCreatureEffect.field_j);
           if (!decompiledSharedTail0) {
@@ -616,7 +616,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           SetMoveSlotCooldownEffect.field_i = true;
           ValidationStatusWidget.field_K = true;
           daa.field_vb = false;
-          gd.field_l = f.correctedCurrentTimeMillis((byte) 73);
+          gd.field_l = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -703,7 +703,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           return;
         }
         try {
-          ResizableModalDialog.field_K = f.correctedCurrentTimeMillis((byte) 73);
+          ResizableModalDialog.field_K = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
           DisplayNameSelectionPanel.sleepMillis(false, 5000L);
           BufferedCacheFile.field_d = null;
           this.shutdown(0, false);
@@ -785,10 +785,10 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         try {
-          var2_long = f.correctedCurrentTimeMillis((byte) 73);
-          var4 = SectorCacheStore.field_d[ega.field_a];
-          SectorCacheStore.field_d[ega.field_a] = var2_long;
-          ega.field_a = 31 & 1 + ega.field_a;
+          var2_long = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
+          var4 = SectorCacheStore.field_d[FrameTimeHistoryCursor.field_a];
+          SectorCacheStore.field_d[FrameTimeHistoryCursor.field_a] = var2_long;
+          FrameTimeHistoryCursor.field_a = 31 & 1 + FrameTimeHistoryCursor.field_a;
           if (var4 != 0L &&
             var4 < var2_long) {
             var6_int = (int)(var2_long - var4);
@@ -799,7 +799,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           if (fieldTemp$1 > 50) {
             ValidationStatusWidget.field_K = true;
             QuickChatCategoryDefinition.field_v = QuickChatCategoryDefinition.field_v - 50;
-            TBomberAnimation.field_y.setSize(dda.field_j, MouseInputHandler.field_b);
+            TBomberAnimation.field_y.setSize(MissileLaunchTileReveal.field_j, MouseInputHandler.field_b);
             TBomberAnimation.field_y.setVisible(true);
             if (RemoveDefeatedCreatureEffect.field_j != null &&
               ve.field_n == null) {

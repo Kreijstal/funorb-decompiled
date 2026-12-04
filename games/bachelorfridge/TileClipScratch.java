@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dga {
+final class TileClipScratch {
     static int[] field_b;
     static int field_a;
     private static String field_z;
@@ -9,7 +9,7 @@ final class dga {
     public static void clearStaticReferences(byte param0) {
         field_b = null;
         if (param0 != -97) {
-          dga.clearStaticReferences((byte) -55);
+          TileClipScratch.clearStaticReferences((byte) -55);
         }
     }
 

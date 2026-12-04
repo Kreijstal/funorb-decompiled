@@ -58,7 +58,7 @@ final class SetTileTerrainEffect extends EventEffect {
         }
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4) {
+    final static void setTextureShapeClipBounds(int param0, int param1, int param2, int param3, int param4) {
         SpriteTileOperator.field_q = param1;
         GreenCreatureParticleBurst.field_n = param0;
         DualLinkNode.field_l = param4;

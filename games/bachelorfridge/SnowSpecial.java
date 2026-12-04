@@ -227,7 +227,7 @@ final class SnowSpecial extends SpecialOrder {
             fieldTemp$1 = SuperSpeedAnimation.field_v;
             SuperSpeedAnimation.field_v = SuperSpeedAnimation.field_v + 1;
             var6Lifetime1.field_wb = fieldTemp$1;
-            es.field_j.addLast(var6Lifetime1, true);
+            FridgeStainPlacement.field_j.addLast(var6Lifetime1, true);
           }
           if (null != var3Lifetime1) {
             var3Lifetime1 = ((String) (var3Lifetime1)).intern();
@@ -236,7 +236,7 @@ final class SnowSpecial extends SpecialOrder {
           var6Lifetime1.field_Ab = var5Lifetime1;
           var6Lifetime1.field_xb = var4_ref_StringLifetime1;
           var6Lifetime1.unlink(false);
-          var7_ref = (nea) (es.field_j.beginForward((byte) 90));
+          var7_ref = (nea) (FridgeStainPlacement.field_j.beginForward((byte) 90));
           scanLoop1: while (true) {
             if (var7_ref != null) {
               stackOut_49_0 = DropTargetWidgetContainer.a(param0 ^ -29797, var7_ref, var6Lifetime1);
@@ -246,12 +246,12 @@ final class SnowSpecial extends SpecialOrder {
                 break scanLoop1;
               }
               if (stackIn_50_0) {
-                var7_ref = (nea) (es.field_j.nextForward(0));
+                var7_ref = (nea) (FridgeStainPlacement.field_j.nextForward(0));
                 continue;
               }
             }
             if (var7_ref == null) {
-              es.field_j.addLast(var6Lifetime1, true);
+              FridgeStainPlacement.field_j.addLast(var6Lifetime1, true);
               if (var9 == 0) {
                 return;
               }

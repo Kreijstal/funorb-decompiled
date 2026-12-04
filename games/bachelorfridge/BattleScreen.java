@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-final class BattleScreen extends dfa {
+final class BattleScreen extends BattleScreenBase {
     int field_L;
     int field_db;
     BattleSessionController field_e;
@@ -1684,10 +1684,10 @@ final class BattleScreen extends dfa {
         var4 = BachelorFridge.field_y;
         try {
           param1.unlink(false);
-          var2 = (LobbyPlayerEntry) (aa.field_l.beginForward((byte) 90));
+          var2 = (LobbyPlayerEntry) (SpectatorListState.field_l.beginForward((byte) 90));
           while (var2 != null) {
             if (var2.ranksAheadOf(0, param1)) {
-              var2 = (LobbyPlayerEntry) (aa.field_l.nextForward(0));
+              var2 = (LobbyPlayerEntry) (SpectatorListState.field_l.nextForward(0));
               continue;
             }
             break;
@@ -1696,7 +1696,7 @@ final class BattleScreen extends dfa {
             stackIn_8_0 = -106;
             RageAnimation.insertAdjacentNodeWithIntGuard(stackIn_8_0, var2, param1);
           } else {
-            aa.field_l.addLast(param1, true);
+            SpectatorListState.field_l.addLast(param1, true);
           }
           var3 = 113 % ((param0 + 10) / 47);
           return;
@@ -2019,10 +2019,10 @@ final class BattleScreen extends dfa {
         if (null != this.field_A) {
           return;
         }
-        if (QuickChatCategoryDefinition.field_r > 3 && QuickChatCategoryDefinition.field_r < 50 && nfa.field_a > var2 &&
-          !(8 + this.field_h.field_k * 39 <= nfa.field_a)) {
+        if (QuickChatCategoryDefinition.field_r > 3 && QuickChatCategoryDefinition.field_r < 50 && PointerXState.field_a > var2 &&
+          !(8 + this.field_h.field_k * 39 <= PointerXState.field_a)) {
           var3 = -1;
-          var3Lifetime1 = (nfa.field_a - 4) / 39;
+          var3Lifetime1 = (PointerXState.field_a - 4) / 39;
           if (lf.field_c != 0 &&
             !(this.field_h.field_k <= var3Lifetime1)) {
             if (null == this.field_G[var3Lifetime1]) {

@@ -86,21 +86,21 @@ final class DraggableWidgetContainer extends WidgetWrapper {
           var1 = BoundedRandomAccessFile.field_e[rba.field_b];
           if (var1 != -1) {
             PizzaPartyAnimation.field_v = BoardChange.field_k[var1] + "...";
-            IntHashTable.field_a = f.correctedCurrentTimeMillis((byte) 73);
+            IntHashTable.field_a = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
             return;
           }
           PizzaPartyAnimation.field_v = BoardChange.field_k[0] + "... " + PizzaArenaTheme.field_g;
-          IntHashTable.field_a = f.correctedCurrentTimeMillis((byte) 73);
+          IntHashTable.field_a = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
           return;
         }
         var1Lifetime1 = BoundedRandomAccessFile.field_e[rba.field_b];
         if (var1Lifetime1 != -1) {
           PizzaPartyAnimation.field_v = BoardChange.field_k[var1Lifetime1] + "...";
-          IntHashTable.field_a = f.correctedCurrentTimeMillis((byte) 73);
+          IntHashTable.field_a = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
           return;
         }
         PizzaPartyAnimation.field_v = BoardChange.field_k[0] + "... " + PizzaArenaTheme.field_g;
-        IntHashTable.field_a = f.correctedCurrentTimeMillis((byte) 73);
+        IntHashTable.field_a = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
     }
 
     final StringBuilder appendDebugTree(Hashtable param0, int param1, byte param2, StringBuilder param3) {

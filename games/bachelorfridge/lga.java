@@ -154,8 +154,8 @@ final class lga {
         }
         try {
           da.field_d = param0;
-          fo.field_a.children.clear(82);
-          fo.field_a.addChildComponent(-1, da.field_d);
+          QuickChatMenuRoot.field_a.children.clear(82);
+          QuickChatMenuRoot.field_a.addChildComponent(-1, da.field_d);
           MoveOrder.field_k = param1 ? true : false;
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lga.H(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');

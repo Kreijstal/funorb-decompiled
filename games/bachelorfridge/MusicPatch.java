@@ -376,7 +376,7 @@ final class MusicPatch extends IntrusiveNode {
               }
               var22 = var38.readVarInt(-1);
             }
-            this.field_n[var23] = (short)(this.field_n[var23] + (dda.bitwiseAnd(2, var22 - 1) << 14));
+            this.field_n[var23] = (short)(this.field_n[var23] + (MissileLaunchTileReveal.bitwiseAnd(2, var22 - 1) << 14));
             var20Lifetime2--;
             this.field_k[var23] = var22;
           }
@@ -651,7 +651,7 @@ final class MusicPatch extends IntrusiveNode {
           return;
         }
         try {
-          es.field_j = param2.children;
+          FridgeStainPlacement.field_j = param2.children;
           HazmatAnimation.field_v = param0.children;
           DualLinkNode.c(-55);
         } catch (RuntimeException runtimeException) {

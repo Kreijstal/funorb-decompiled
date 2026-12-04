@@ -46,7 +46,7 @@ final class DamagePopupAnimation extends AnimationNode {
             var6 = param1;
             var7 = param4;
             var8 = param2;
-            var6[var7] = var8 + dda.bitwiseAnd(var6[var7] >> 1, 8355711);
+            var6[var7] = var8 + MissileLaunchTileReveal.bitwiseAnd(var6[var7] >> 1, 8355711);
             param4++;
           }
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -74,9 +74,9 @@ final class DamagePopupAnimation extends AnimationNode {
         int var10 = 0;
         if (!param2) {
           var3 = via.sampleFixedPointSine(param0, (byte) 73);
-          var4 = ft.a(param0, (byte) -128);
+          var4 = ManifestFileEntry.lookupFixedPointCosine(param0, (byte) -128);
           var5 = via.sampleFixedPointSine(param1, (byte) 84);
-          var6 = ft.a(param1, (byte) -128);
+          var6 = ManifestFileEntry.lookupFixedPointCosine(param1, (byte) -128);
           var7 = (int)((long)var3 * (long)var5 >> 16);
           var8 = (int)((long)var6 * (long)var3 >> 16);
           var9 = (int)((long)var4 * (long)var5 >> 16);
@@ -86,9 +86,9 @@ final class DamagePopupAnimation extends AnimationNode {
         int[] var11 = (int[]) null;
         DamagePopupAnimation.a((byte) -49, (int[]) null);
         var3 = via.sampleFixedPointSine(param0, (byte) 73);
-        var4 = ft.a(param0, (byte) -128);
+        var4 = ManifestFileEntry.lookupFixedPointCosine(param0, (byte) -128);
         var5 = via.sampleFixedPointSine(param1, (byte) 84);
-        var6 = ft.a(param1, (byte) -128);
+        var6 = ManifestFileEntry.lookupFixedPointCosine(param1, (byte) -128);
         var7 = (int)((long)var3 * (long)var5 >> 16);
         var8 = (int)((long)var6 * (long)var3 >> 16);
         var9 = (int)((long)var4 * (long)var5 >> 16);

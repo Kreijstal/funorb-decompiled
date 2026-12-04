@@ -26,7 +26,7 @@ final class ViewportSizingController {
 
     final FullscreenFocusCanvas enterFullscreen(byte param0) {
         this.field_t = MouseInputHandler.field_b;
-        this.field_f = dda.field_j;
+        this.field_f = MissileLaunchTileReveal.field_j;
         this.field_j.resizeViewport(this.field_b, (byte) 19, this.field_m);
         daa.field_vb = false;
         FullscreenFocusCanvas var2 = GameKeyHandler.a(true, this.field_m, 0, this.field_b, DiveBomberEvent.field_r, 0);
@@ -110,7 +110,7 @@ final class ViewportSizingController {
                   var2 = var4;
                 }
               }
-              if (var2 != dda.field_j) {
+              if (var2 != MissileLaunchTileReveal.field_j) {
                 this.field_j.resizeViewport(var3, (byte) 19, var2);
               } else {
                 if (var3 != MouseInputHandler.field_b) {
@@ -118,7 +118,7 @@ final class ViewportSizingController {
                 }
               }
               if (this.field_i > 0) {
-                qw.field_d = (this.field_i - dda.field_j) / 2;
+                qw.field_d = (this.field_i - MissileLaunchTileReveal.field_j) / 2;
               }
               return;
             }
@@ -135,7 +135,7 @@ final class ViewportSizingController {
             var3 = (int)((float)var2 / this.field_c);
           }
         }
-        if (var2 != dda.field_j) {
+        if (var2 != MissileLaunchTileReveal.field_j) {
           this.field_j.resizeViewport(var3, (byte) 19, var2);
         } else {
           if (var3 != MouseInputHandler.field_b) {
@@ -143,7 +143,7 @@ final class ViewportSizingController {
           }
         }
         if (this.field_i > 0) {
-          qw.field_d = (this.field_i - dda.field_j) / 2;
+          qw.field_d = (this.field_i - MissileLaunchTileReveal.field_j) / 2;
         }
     }
 
@@ -181,14 +181,14 @@ final class ViewportSizingController {
           }
           return;
         }
-        if (dda.field_j < this.field_i) {
-          qw.field_d = (this.field_i - dda.field_j) / 2;
+        if (MissileLaunchTileReveal.field_j < this.field_i) {
+          qw.field_d = (this.field_i - MissileLaunchTileReveal.field_j) / 2;
         } else {
           if (0 < this.field_i) {
             qw.field_d = 0;
           }
         }
-        if (dda.field_j == this.field_h &&
+        if (MissileLaunchTileReveal.field_j == this.field_h &&
           this.field_s == MouseInputHandler.field_b) {
           return;
         }

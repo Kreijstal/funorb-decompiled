@@ -13,12 +13,12 @@ abstract class BattleUpdate extends IntrusiveNode {
     final static boolean b(boolean param0) {
         if (!param0) {
           BattleUpdate.a(47, 23);
-          if (!dma.field_a) {
+          if (!GameSocketState.field_a) {
             return AttackUpAllAnimation.isAccountBackActionPending(-29919) ? true : false;
           }
           return true;
         }
-        if (dma.field_a) {
+        if (GameSocketState.field_a) {
           return true;
         }
         if (!AttackUpAllAnimation.isAccountBackActionPending(-29919)) {

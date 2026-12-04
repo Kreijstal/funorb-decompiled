@@ -18,7 +18,7 @@ class BattleParticle extends IntrusiveNode {
     final static boolean isLobbyConnectionReady(int param0) {
         if (param0 != 0) {
           field_f = (String[]) null;
-          if (dma.field_b == null) {
+          if (GameSocketState.field_b == null) {
             return false;
           }
           if (Crc32Table.field_a == ColorRowCache.field_a) {
@@ -26,7 +26,7 @@ class BattleParticle extends IntrusiveNode {
           }
           return false;
         }
-        if (dma.field_b == null) {
+        if (GameSocketState.field_b == null) {
           return false;
         }
         if (Crc32Table.field_a == ColorRowCache.field_a) {

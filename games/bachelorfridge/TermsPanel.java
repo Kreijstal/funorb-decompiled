@@ -116,7 +116,7 @@ final class TermsPanel extends WidgetContainer implements TextHotspotListener, W
         try {
           this.field_F = param0;
           this.field_E = new InteractiveWidget(tj.field_a, (WidgetListener) null);
-          this.field_E.renderer = (WidgetRenderer) ((Object) new ff());
+          this.field_E.renderer = (WidgetRenderer) ((Object) new ThreePieceButtonRenderer());
           var7 = lga.substituteIndexedPlaceholders(true, new String[]{this.getAgreementLinkOpeningTag((byte) -121), this.getAgreementLinkClosingTag(-28759)}, BacteriumHorizontalStepAnimation.field_m);
           var3 = 20;
           var4 = new DefaultWidgetRenderer(jca.field_a, 0, 0, 0, 0, 16777215, -1, 3, 0, jca.field_a.field_u, -1, 2147483647, true);

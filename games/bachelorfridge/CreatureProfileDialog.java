@@ -322,7 +322,7 @@ final class CreatureProfileDialog {
         while (var4 != null) {
           var4 = (ho) (BananarangEvent.field_s.field_g.field_h.nextForward(0));
         }
-        this.drawCreatureStatBar((byte) 21, this.field_d[2], dt.field_a, 154, 472, 2);
+        this.drawCreatureStatBar((byte) 21, this.field_d[2], FisticuffsModeAssets.field_a, 154, 472, 2);
         this.drawCreatureStatBar((byte) 21, this.field_d[3], DualLinkDeque.field_b, 184, 472, 3);
         this.drawCreatureStatBar((byte) 21, this.field_d[0], HomingMissileEvent.field_s, 216, 472, 0);
         this.drawCreatureStatBar((byte) 21, this.field_d[1], GzipDecompressor.field_b, 243, 472, 1);

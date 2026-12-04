@@ -64,7 +64,7 @@ final class BagpipeAnimation extends EventAnimation {
             return;
           }
           var20 = (String[]) null;
-          ei.a(param3, 1, param7, param9, (String[]) null, param17, param6, param15, param14, false, param13, param5, param12, param0, param1, param11, param16, param8, param2, param10);
+          LobbyInterfaceBootstrap.initializeLobbyInterface(param3, 1, param7, param9, (String[]) null, param17, param6, param15, param14, false, param13, param5, param12, param0, param1, param11, param16, param8, param2, param10);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

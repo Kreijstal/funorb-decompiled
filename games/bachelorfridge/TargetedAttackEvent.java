@@ -109,7 +109,7 @@ final class TargetedAttackEvent extends AttackEvent {
           ProxyAuthenticationRequiredException.field_a = var10[3];
           ho.field_j = new IndexedSprite[]{var10[13], var10[14]};
           fw.field_f = var10[5];
-          ff.field_u = var10[0];
+          ThreePieceButtonRenderer.field_u = var10[0];
           uu.field_vb = var10[1];
           ChangeCreatureStatOrHealthEffect.field_i[0] = var10[17];
           ChangeCreatureStatOrHealthEffect.field_i[2] = var10[19];
@@ -206,7 +206,7 @@ final class TargetedAttackEvent extends AttackEvent {
           SnowAnimation.field_y = FullHealEvent.loadFirstColorSpriteByName("creatureviewer_button", param1, "basic", (byte) 103);
           HomingMissileEvent.field_s = FullHealEvent.loadFirstColorSpriteByName("stamina", param1, "basic", (byte) 66);
           GzipDecompressor.field_b = FullHealEvent.loadFirstColorSpriteByName("speed", param1, "basic", (byte) 81);
-          dt.field_a = FullHealEvent.loadFirstColorSpriteByName("fisticuffs", param1, "basic", (byte) 67);
+          FisticuffsModeAssets.field_a = FullHealEvent.loadFirstColorSpriteByName("fisticuffs", param1, "basic", (byte) 67);
           DualLinkDeque.field_b = FullHealEvent.loadFirstColorSpriteByName("flingstuff", param1, "basic", (byte) 69);
           OneAnimation.field_E = FullHealEvent.loadFirstColorSpriteByName("action_bg", param1, "basic", (byte) 117);
           LoginPanel.field_C = BoardMessagePanel.loadFirstRgbSpriteByName("basic", param1, 76, "move_phase");

@@ -67,7 +67,7 @@ final class sr {
           }
           stackIn_5_0 = ld.field_p;
           stackIn_6_1 = !(param0);
-          dna.c(stackIn_5_0, stackIn_6_1);
+          TabbedWidgetContainer.c(stackIn_5_0, stackIn_6_1);
           if (null != EffectBatch.field_n) {
             PlayerContextMenu.field_i.field_p = 0;
             var15 = PlayerContextMenu.field_i;
@@ -118,7 +118,7 @@ final class sr {
               if (var8 != 0) {
                 stackIn_41_1 = bg.field_m;
               } else {
-                stackIn_41_1 = fka.field_h;
+                stackIn_41_1 = ReflectionCheckRequest.field_h;
               }
               stackIn_40_0.field_Z = ((String) (Object) stackIn_41_1).toUpperCase();
               stackIn_43_0 = (UiComponent) (field_b);
@@ -218,7 +218,7 @@ final class sr {
           stackIn_83_1 = 19842;
           stackIn_84_2 = (param3) && (!param1) && (ArchiveProceduralTextureProvider.field_e);
           ((UiComponent) (Object) stackIn_83_0).updateComponentTreeInput(stackIn_83_1, stackIn_84_2);
-          BitPacketBuffer.field_n.field_a.f(18632);
+          BitPacketBuffer.field_n.field_a.updateSelectedTab(18632);
           if (null != EffectBatch.field_n) {
             if (jj.field_wb.field_R != 0) {
               HslAdjustOperator.b(-22908, param2);

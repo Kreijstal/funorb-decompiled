@@ -81,18 +81,18 @@ class SpriteSampleOperator extends TextureOperator {
             for (var8 = 0; AccountRequestField.field_d > var8; var8++) {
               var9 = var8 * this.field_o / AccountRequestField.field_d;
               var10 = this.field_n[var9 + var7];
-              var6[var8] = dda.bitwiseAnd(255, var10) << 4;
-              var5[var8] = dda.bitwiseAnd(var10, 65280) >> 4;
-              var4[var8] = dda.bitwiseAnd(16711680, var10) >> 12;
+              var6[var8] = MissileLaunchTileReveal.bitwiseAnd(255, var10) << 4;
+              var5[var8] = MissileLaunchTileReveal.bitwiseAnd(var10, 65280) >> 4;
+              var4[var8] = MissileLaunchTileReveal.bitwiseAnd(16711680, var10) >> 12;
             }
           } else {
             for (var8 = 0; var8 < AccountRequestField.field_d; var8++) {
               incrementValue$0 = var7;
               var7++;
               var9 = this.field_n[incrementValue$0];
-              var6[var8] = dda.bitwiseAnd(255, var9) << 4;
-              var5[var8] = dda.bitwiseAnd(var9 >> 4, 4080);
-              var4[var8] = dda.bitwiseAnd(16711680, var9) >> 12;
+              var6[var8] = MissileLaunchTileReveal.bitwiseAnd(255, var9) << 4;
+              var5[var8] = MissileLaunchTileReveal.bitwiseAnd(var9 >> 4, 4080);
+              var4[var8] = MissileLaunchTileReveal.bitwiseAnd(16711680, var9) >> 12;
             }
           }
         }
@@ -195,7 +195,7 @@ class SpriteSampleOperator extends TextureOperator {
               var7Lifetime1 = var9Lifetime1;
             }
           }
-          dfa.field_b = -(var7Lifetime1 >> 1) + (var7Lifetime1 + ByteArrayPoolSupport.field_a);
+          BattleScreenBase.field_b = -(var7Lifetime1 >> 1) + (var7Lifetime1 + ByteArrayPoolSupport.field_a);
           ula.field_f = (ShieldEvent.field_r + DraggableWidgetContainer.field_J << 1) * fw.field_i.field_e;
           StatusEffectInfo.field_a = ByteArrayPoolSupport.field_a - (var7Lifetime1 >> 1);
           for (var8Lifetime2 = 0; var8Lifetime2 < pt.field_a.length; var8Lifetime2++) {

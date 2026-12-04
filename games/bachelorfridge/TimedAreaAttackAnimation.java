@@ -172,7 +172,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
           if (!MoveOrder.field_k) {
             return;
           }
-          fo.field_a.updateComponentTreeInput(19842, param3);
+          QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
           var4 = da.field_d.hasPressedMenuEntry(-16360) ? 1 : 0;
           if (lf.field_c != 0 &&
             var4 == 0) {
@@ -183,7 +183,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
             da.field_d.updateQuickChatMenu(param2, 30091, param1);
           }
           if (var4 != 0) {
-            fo.field_a.updateComponentTreeInput(19842, param3);
+            QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
           }
           var5 = da.field_d.getOpenMenuWidth(false) + da.field_d.field_D;
           if (var5 > 640) {
@@ -201,7 +201,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
         if (!MoveOrder.field_k) {
           return;
         }
-        fo.field_a.updateComponentTreeInput(19842, param3);
+        QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
         var4Lifetime1 = da.field_d.hasPressedMenuEntry(-16360) ? 1 : 0;
         if (lf.field_c != 0 &&
           var4Lifetime1 == 0) {
@@ -210,7 +210,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
         }
         if (!param3) {
           if (var4Lifetime1 != 0) {
-            fo.field_a.updateComponentTreeInput(19842, param3);
+            QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
             var5Lifetime1 = da.field_d.getOpenMenuWidth(false) + da.field_d.field_D;
             if (var5Lifetime1 > 640) {
               FullHealAnimation.field_x = FullHealAnimation.field_x + 5;
@@ -225,7 +225,7 @@ final class TimedAreaAttackAnimation extends CreatureAttackAnimation {
         } else {
           da.field_d.updateQuickChatMenu(param2, 30091, param1);
           if (var4Lifetime1 != 0) {
-            fo.field_a.updateComponentTreeInput(19842, param3);
+            QuickChatMenuRoot.field_a.updateComponentTreeInput(19842, param3);
           }
         }
         var5Lifetime2 = da.field_d.getOpenMenuWidth(false) + da.field_d.field_D;

@@ -35,7 +35,7 @@ final class mma {
           int var8Lifetime1;
           var9 = BachelorFridge.field_y;
           try {
-            if (dma.field_b == null &&
+            if (GameSocketState.field_b == null &&
               !LabeledWidgetContainer.a(-29510, param3)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
@@ -194,7 +194,7 @@ final class mma {
               return stackIn_94_0;
             }
             var6_intLifetime2 = 52 / ((-58 - param2) / 58);
-            if (null == dma.field_b) {
+            if (null == GameSocketState.field_b) {
               if (DiskCacheRequest.field_x) {
                 if (TileOperator.e(-9109) <= 30000L) {
                   CreatureSpriteParticleEmitter.field_m = BacteriumVerticalSlideAnimation.field_n;

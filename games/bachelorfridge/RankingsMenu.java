@@ -149,7 +149,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         if (param0 == 9) {
           this.drawRankingColumnHeader(2, IntPoint.field_b, 0);
           this.drawRankingColumnHeader(3, ej.field_n, param0 - 9);
-          this.drawRankingColumnHeader(4, es.field_h, 0);
+          this.drawRankingColumnHeader(4, FridgeStainPlacement.field_h, 0);
           this.drawRankingColumnHeader(5, LevitateSpecial.field_q, 0);
           for (var7 = 0; var7 < 10; var7++) {
             if (null != var3[var7] &&
@@ -190,7 +190,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         this.field_k = (BitmapFont) null;
         this.drawRankingColumnHeader(2, IntPoint.field_b, 0);
         this.drawRankingColumnHeader(3, ej.field_n, param0 - 9);
-        this.drawRankingColumnHeader(4, es.field_h, 0);
+        this.drawRankingColumnHeader(4, FridgeStainPlacement.field_h, 0);
         this.drawRankingColumnHeader(5, LevitateSpecial.field_q, 0);
         for (var7Lifetime1 = 0; var7Lifetime1 < 10; var7Lifetime1++) {
           if (null != var3[var7Lifetime1] &&
@@ -258,7 +258,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
         if (param0 != 1) {
           this.field_k = (BitmapFont) null;
           if (!ri.field_b.field_p) {
-            var5 = fo.field_b;
+            var5 = QuickChatMenuRoot.field_b;
             var3 = 95 + this.field_k.field_u + 253;
             this.field_k.drawCentred(var5, 320, var3, 3518976, -1);
             return;
@@ -275,7 +275,7 @@ final class RankingsMenu extends IconButtonMenuScreen {
           return;
         }
         if (!ri.field_b.field_p) {
-          var8 = fo.field_b;
+          var8 = QuickChatMenuRoot.field_b;
           var3Lifetime1 = 95 + this.field_k.field_u + 253;
           this.field_k.drawCentred(var8, 320, var3Lifetime1, 3518976, -1);
           return;

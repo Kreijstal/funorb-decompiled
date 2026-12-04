@@ -79,14 +79,14 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (0 != lf.field_c &&
               var3 < QuickChatCategoryDefinition.field_r &&
               QuickChatCategoryDefinition.field_r < PizzaArenaTheme.field_h.field_p + var3) {
-              if (269 - PizzaArenaTheme.field_h.field_q < nfa.field_a &&
-                nfa.field_a < 269) {
+              if (269 - PizzaArenaTheme.field_h.field_q < PointerXState.field_a &&
+                PointerXState.field_a < 269) {
                 var4 = 1;
                 ResetSpecial.field_p = false;
                 DreamsAnimation.field_A = LoginPanel.field_G;
               }
-              if (586 < nfa.field_a &&
-                nfa.field_a < 586 + PizzaArenaTheme.field_h.field_q) {
+              if (586 < PointerXState.field_a &&
+                PointerXState.field_a < 586 + PizzaArenaTheme.field_h.field_q) {
                 var4 = 1;
                 ResetSpecial.field_p = true;
                 DreamsAnimation.field_A = LoginPanel.field_G;
@@ -107,7 +107,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             }
           }
           if (param0) {
-            ClearPendingPetAttackEffect.field_i.updatePointerSelection(wja.a(QuickChatCategoryDefinition.field_r, nfa.field_a, false), -121, wja.a(gd.field_m, CreatureProfileDialog.field_p, false));
+            ClearPendingPetAttackEffect.field_i.updatePointerSelection(wja.a(QuickChatCategoryDefinition.field_r, PointerXState.field_a, false), -121, wja.a(gd.field_m, CreatureProfileDialog.field_p, false));
             if (ClearPendingPetAttackEffect.field_i.isSelectionActivated(0)) {
               if (ClearPendingPetAttackEffect.field_i.field_g == 0) {
                 stackIn_61_0 = 3;
@@ -182,7 +182,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
         RuntimeException decompiledCaughtException = null;
         try {
           var4 = new InteractiveWidget(param1, param2);
-          var4.renderer = (WidgetRenderer) ((Object) new ff());
+          var4.renderer = (WidgetRenderer) ((Object) new ThreePieceButtonRenderer());
           var6 = -85 % ((param0 + 69) / 54);
           var5 = this.height - 6;
           this.height = this.height + 38;

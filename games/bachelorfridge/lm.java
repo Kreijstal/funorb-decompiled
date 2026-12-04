@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class lm {
-    dna field_a;
+    TabbedWidgetContainer field_a;
     static String field_c;
     static int field_d;
     static Sprite field_b;
@@ -19,7 +19,7 @@ final class lm {
         try {
           var3 = new String[]{param0, StripedProgressWidget.field_K, HailEvent.field_v};
           var4 = new UiComponent[]{param1, ov.field_d, (UiComponent) ((Object) RageAnimation.field_w)};
-          this.field_a = new dna(0L, CreatureActor.field_q, var3, FridgeCreature.field_f, var4, 0);
+          this.field_a = new TabbedWidgetContainer(0L, CreatureActor.field_q, var3, FridgeCreature.field_f, var4, 0);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "lm.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -29,7 +29,7 @@ final class lm {
         int var6 = 24;
         int var7 = 5;
         if (param4 > 45) {
-          this.field_a.a(var7, param2, 0, param1, param3, param0, var6);
+          this.field_a.layoutTabbedContainer(var7, param2, 0, param1, param3, param0, var6);
           FullscreenFocusCanvas.field_d.setBounds(rg.field_h, 31407, ov.field_d.field_sb, 0, 0);
           TileSpriteRevealEffect.field_k.setBounds(18, 31407, -82 + ov.field_d.field_sb + (-TextureCubicCurve.field_j - 2), 0, 2 + rg.field_h);
           vl.field_d.setBounds(18, 31407, TextureCubicCurve.field_j + 82, -2 + ov.field_d.field_sb + (-TextureCubicCurve.field_j - 80), 2 + rg.field_h);

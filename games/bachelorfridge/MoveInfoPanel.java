@@ -729,7 +729,7 @@ final class MoveInfoPanel {
         int var3 = BachelorFridge.field_y;
         if (this.field_m.field_P != null) {
           for (var2 = 0; var2 < 128; var2++) {
-            this.field_o[var2] = (128 - var2) * dda.bitwiseAnd(65793, this.field_m.getTeamColor(this.field_m.field_P.field_s.ownerIndex, 2271));
+            this.field_o[var2] = (128 - var2) * MissileLaunchTileReveal.bitwiseAnd(65793, this.field_m.getTeamColor(this.field_m.field_P.field_s.ownerIndex, 2271));
           }
         }
         this.field_d.updateComponentTreeInput(19842, param0);

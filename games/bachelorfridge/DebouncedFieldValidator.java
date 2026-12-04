@@ -11,7 +11,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 != 574) {
           return;
         }
-        this.field_d = f.correctedCurrentTimeMillis((byte) 73);
+        this.field_d = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
     }
 
     abstract String evaluateValidationMessage(byte param0);
@@ -32,7 +32,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
           if (this.hasMissingInput((byte) 5)) {
             return null;
           }
-          if (f.correctedCurrentTimeMillis((byte) 73) >= (this.field_d + 350L)) {
+          if (MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) >= (this.field_d + 350L)) {
             return this.evaluateValidationMessage((byte) 115);
           }
           return null;
@@ -40,7 +40,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (this.hasMissingInput((byte) 5)) {
           return null;
         }
-        if (f.correctedCurrentTimeMillis((byte) 73) >= (this.field_d + 350L)) {
+        if (MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) >= (this.field_d + 350L)) {
           return this.evaluateValidationMessage((byte) 115);
         }
         return null;
@@ -84,7 +84,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
         if (param0 != -19704) {
           return (jg) null;
         }
-        if (f.correctedCurrentTimeMillis((byte) 73) >= (350L + this.field_d)) {
+        if (MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) >= (350L + this.field_d)) {
           return this.evaluateValidationStatus((byte) 35);
         }
         return cq.field_g;

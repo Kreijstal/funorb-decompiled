@@ -95,7 +95,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
           }
           if (TBomberEvent.field_r != -1) {
             var1_int = TBomberEvent.field_r;
-            ep.a(-1, param0 + 8191);
+            ep.queueAccountUiAction(-1, param0 + 8191);
             stackIn_6_0 = var1_int;
             return stackIn_6_0;
           }
@@ -192,7 +192,7 @@ final class RemoveDefeatedCreatureEffect extends EventEffect {
             }
           }
           if (param0.field_o != null) {
-            dda.field_l = param0.field_g;
+            MissileLaunchTileReveal.field_l = param0.field_g;
             cp.field_d = param0.field_p;
             ArchiveProceduralTextureProvider.field_g = param0.field_a;
             fl.field_p = param0.field_o;

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dma {
+final class GameSocketState {
     static volatile int field_c;
     static boolean field_a;
     static BufferedSocket field_b;

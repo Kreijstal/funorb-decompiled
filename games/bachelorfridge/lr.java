@@ -52,7 +52,7 @@ final class lr extends IntrusiveNode {
         if (0 < ld.field_p) {
           sr.a(true, param6, param4, param9);
         }
-        if (dja.field_m > 0) {
+        if (FridgeFontState.field_m > 0) {
           CreaturePoseEffect.a(param0, param6, param9, param4, (byte) -51);
         }
         if (ArchiveProceduralTextureProvider.field_e &&

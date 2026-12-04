@@ -133,7 +133,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             FirstBattleTutorialLesson.e(param0 ^ 1);
             ns.showAccountDialogResult(CreatureSpriteParticleEmitter.field_m, -11, var2);
             ViewportSizingController.field_l = true;
-            StandardContentDialog.field_hb = f.correctedCurrentTimeMillis((byte) 73) + 15000L;
+            StandardContentDialog.field_hb = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + 15000L;
           }
         }
         return var2;
@@ -187,7 +187,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             ns.showAccountDialogResult(bja.field_m, -11, 2);
             MusicPatch.c((byte) -69);
             ViewportSizingController.field_l = true;
-            StandardContentDialog.field_hb = f.correctedCurrentTimeMillis((byte) 73) + 15000L;
+            StandardContentDialog.field_hb = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + 15000L;
           }
         }
         if (AttackUpAllAnimation.field_x == -1 ||
@@ -203,7 +203,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (AttackUpAllAnimation.field_x != -1 &&
             AttackUpAllAnimation.field_x != 0) {
-            StandardContentDialog.field_hb = f.correctedCurrentTimeMillis((byte) 73) + 15000L;
+            StandardContentDialog.field_hb = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + 15000L;
           }
         }
         if (-1 != AttackUpAllAnimation.field_x &&
@@ -253,7 +253,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if ((AttackUpAllAnimation.field_x != -1 &&
           AttackUpAllAnimation.field_x != 0 ||
           FlirtAnimation.canPollAccountLoginFlow(11154)) &&
-          f.correctedCurrentTimeMillis((byte) 73) >= StandardContentDialog.field_hb) {
+          MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) >= StandardContentDialog.field_hb) {
           ViewportSizingController.field_l = false;
           if (-1 != AttackUpAllAnimation.field_x &&
             0 != AttackUpAllAnimation.field_x) {
@@ -408,7 +408,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 this.readSessionCookieUpdate(-1);
                 break;
               case 8:
-                CreaturePartKeyframe.a(dw.field_f, BrickPatternOperator.field_m, DiveBomberEvent.field_r, true);
+                CreaturePartKeyframe.decodeAndQueueReflectionCheck(dw.field_f, BrickPatternOperator.field_m, DiveBomberEvent.field_r, true);
                 break;
               case 16:
                 MusicPatchPcmStream.b(-1048576);
@@ -598,7 +598,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             NetworkArchiveRequest.reloadAppletPage(CreatureFeedingTutorialLesson.d(-31768), -61);
           }
           if (var4 == 12) {
-            eea.a((byte) 127, mg.getPendingAccountPagePath(320), CreatureFeedingTutorialLesson.d(-31768));
+            eea.openAppletRelativePage((byte) 127, mg.getPendingAccountPagePath(320), CreatureFeedingTutorialLesson.d(-31768));
           }
           var5Lifetime3 = 110 / ((-1 - param1) / 57);
           if (var4 == 13) {
@@ -791,7 +791,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                 discarded$8 = this.processAccountUiActions(false, 113, false);
               }
             } else {
-              ei.a((byte) -34);
+              LobbyInterfaceBootstrap.a((byte) -34);
             }
           }
         }

@@ -29,9 +29,9 @@ final class te extends TileEffect {
             if (null != oea.field_q) {
               oea.field_q.shutdown((byte) -36);
             }
-            if (null != f.field_a) {
+            if (null != MonotonicClientClock.field_a) {
               try {
-                f.field_a.close(-120);
+                MonotonicClientClock.field_a.close(-120);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 var1 = (IOException) (Object) decompiledCaughtException;
@@ -104,9 +104,9 @@ final class te extends TileEffect {
     final static int d(byte param0) {
         if (param0 != 89) {
           field_f = (String) null;
-          return dfa.field_b - StatusEffectInfo.field_a;
+          return BattleScreenBase.field_b - StatusEffectInfo.field_a;
         }
-        return dfa.field_b - StatusEffectInfo.field_a;
+        return BattleScreenBase.field_b - StatusEffectInfo.field_a;
     }
 
     final void drawTileEffectUnderlay(int param0, int param1, int param2) {

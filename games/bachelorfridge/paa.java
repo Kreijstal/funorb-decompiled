@@ -81,7 +81,7 @@ final class paa {
 
     final static boolean a(int param0) {
         CreatureSpriteRenderer.field_f = true;
-        StandardContentDialog.field_hb = f.correctedCurrentTimeMillis((byte) 73) + (long)param0;
+        StandardContentDialog.field_hb = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73) + (long)param0;
         return DirectionalCreatureParticleBurst.field_j == 11 ? true : false;
     }
 

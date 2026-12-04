@@ -165,7 +165,7 @@ final class ColorGradientOperator extends TextureOperator {
         stackIn_21_1 = 19842;
         stackIn_22_2 = (param0) && (!param3) && (TileSpriteRevealEffect.field_j);
         ((UiComponent) (Object) stackIn_21_0).updateComponentTreeInput(stackIn_21_1, stackIn_22_2);
-        ChangeHealthAndStatusEffect.field_j.field_a.f(18632);
+        ChangeHealthAndStatusEffect.field_j.field_a.updateSelectedTab(18632);
         if (mc.field_g.field_R != 0) {
           StickySpecial.field_p = true;
         }
@@ -223,9 +223,9 @@ final class ColorGradientOperator extends TextureOperator {
               var4 = 256;
             }
             var4 = this.field_o[var4];
-            var6[var9] = dda.bitwiseAnd(var4, 16711680) >> 12;
-            var7[var9] = dda.bitwiseAnd(4080, var4 >> 4);
-            var8[var9] = dda.bitwiseAnd(var4 << 4, 4080);
+            var6[var9] = MissileLaunchTileReveal.bitwiseAnd(var4, 16711680) >> 12;
+            var7[var9] = MissileLaunchTileReveal.bitwiseAnd(4080, var4 >> 4);
+            var8[var9] = MissileLaunchTileReveal.bitwiseAnd(var4 << 4, 4080);
           }
         }
         if (param0) {

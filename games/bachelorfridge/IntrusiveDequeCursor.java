@@ -44,7 +44,7 @@ final class IntrusiveDequeCursor {
         return null;
     }
 
-    final static boolean b(int param0) {
+    final static boolean allowRateLimitedChatAction(int param0) {
         long var1;
         long var3;
         int var5;
@@ -53,7 +53,7 @@ final class IntrusiveDequeCursor {
         if (param0 != 7) {
           return true;
         }
-        var1 = f.correctedCurrentTimeMillis((byte) 73);
+        var1 = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
         var3 = -DessertArenaTheme.field_g + var1;
         if (30000L < var3) {
           DessertArenaTheme.field_g = var1;

@@ -50,7 +50,7 @@ final class TextLineMetrics {
         LobbyPlayerEntry var1Lifetime1;
         var3 = BachelorFridge.field_y;
         try {
-          var1 = (LobbyPlayerEntry) (aa.field_l.beginForward((byte) 90));
+          var1 = (LobbyPlayerEntry) (SpectatorListState.field_l.beginForward((byte) 90));
           while (var1 != null) {
             if (0 < var1.field_Mb) {
               var1.field_Mb = var1.field_Mb - 1;
@@ -61,7 +61,7 @@ final class TextLineMetrics {
                 }
               }
             }
-            var1 = (LobbyPlayerEntry) (aa.field_l.nextForward(0));
+            var1 = (LobbyPlayerEntry) (SpectatorListState.field_l.nextForward(0));
           }
           var1_ref = (uha) (NumericDateInputWidget.field_M.beginForward((byte) 90));
           while (var1_ref != null) {

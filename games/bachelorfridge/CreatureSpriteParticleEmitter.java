@@ -301,7 +301,7 @@ final class CreatureSpriteParticleEmitter extends CreatureOverlayEffect {
                 if (var12.field_Db.field_R != 0) {
                   BuffVendorAnimation.a(var12.field_Eb, param1, 2);
                 } else {
-                  rda.a((byte) -104, 0, 0, param0, QuickChatCategoryDefinition.field_r, var12, nfa.field_a);
+                  rda.a((byte) -104, 0, 0, param0, QuickChatCategoryDefinition.field_r, var12, PointerXState.field_a);
                 }
               } else {
                 bia.a((byte) 90, var12.field_Eb, param1);

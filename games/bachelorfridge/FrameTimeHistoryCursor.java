@@ -1,10 +1,6 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class nfa {
+final class FrameTimeHistoryCursor {
     static int field_a;
-
-    static {
-        field_a = 0;
-    }
 }

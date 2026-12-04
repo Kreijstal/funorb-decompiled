@@ -64,7 +64,7 @@ final class ena extends pu {
         RefreshingAnimation.field_v = FullHealEvent.loadFirstColorSpriteByName("padlock", param1, "basic", (byte) 70);
         HomingMissileEvent.field_s = FullHealEvent.loadFirstColorSpriteByName("stamina", param1, "basic", (byte) 91);
         GzipDecompressor.field_b = FullHealEvent.loadFirstColorSpriteByName("speed", param1, "basic", (byte) -30);
-        dt.field_a = FullHealEvent.loadFirstColorSpriteByName("fisticuffs", param1, "basic", (byte) 74);
+        FisticuffsModeAssets.field_a = FullHealEvent.loadFirstColorSpriteByName("fisticuffs", param1, "basic", (byte) 74);
         DualLinkDeque.field_b = FullHealEvent.loadFirstColorSpriteByName("flingstuff", param1, "basic", (byte) 84);
         FlySpecial.field_p = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "category_icons", param1, -102);
         mq.field_b = CubicBezierCurve.loadRgbSpriteFramesByName("basic", "category_icons_small", param1, -121);

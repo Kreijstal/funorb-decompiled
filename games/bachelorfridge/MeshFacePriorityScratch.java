@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fg {
+final class MeshFacePriorityScratch {
     static int[] field_a;
 
-    final static void a(int param0, boolean param1, int param2) {
+    final static void setMenuAnchorCoordinates(int param0, boolean param1, int param2) {
         FridgeCreature.field_w = param0;
         if (!param1) {
-          fg.releaseStatics((byte) -12);
+          MeshFacePriorityScratch.releaseStatics((byte) -12);
           ByteArrayPoolSupport.field_a = param2;
           return;
         }

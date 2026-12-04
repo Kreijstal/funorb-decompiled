@@ -7,11 +7,11 @@ final class fba {
     public static void a(int param0) {
         field_a = null;
         if (param0 != 2) {
-          fba.a(false, (byte) 68);
+          fba.resetPointerInteraction(false, (byte) 68);
         }
     }
 
-    final static void a(boolean param0, byte param1) {
+    final static void resetPointerInteraction(boolean param0, byte param1) {
         FirstBattleTutorialLesson.field_l = 0;
         DreamsAnimation.field_A = LoginPanel.field_E;
         ArenaTheme.field_f = 0;

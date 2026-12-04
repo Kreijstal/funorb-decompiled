@@ -147,7 +147,7 @@ final class WidgetRenderStyle {
           var6Lifetime1 = WhirlpoolDigest.field_d << 4;
           var7Lifetime1 = 0;
           var8Lifetime1 = via.sampleFixedPointSine(var6Lifetime1, (byte) 59) >> 8;
-          var9Lifetime1 = ft.a(var6Lifetime1, (byte) -128) >> 8;
+          var9Lifetime1 = ManifestFileEntry.lookupFixedPointCosine(var6Lifetime1, (byte) -128) >> 8;
           if (-1 != CreatureProfileDialog.field_p &&
             gd.field_m != -1) {
             var9Lifetime1 = -128;

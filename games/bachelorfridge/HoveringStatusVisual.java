@@ -16,7 +16,7 @@ final class HoveringStatusVisual extends CreatureStatusVisual {
         int var3 = (255 & BananarangAnimation.field_v.nextInt()) + 128;
         int var4 = var3 * via.sampleFixedPointSine(var2, (byte) 72) >> 16;
         if (param0 == 99) {
-          var5 = var3 * ft.a(var2, (byte) -128) >> 16;
+          var5 = var3 * ManifestFileEntry.lookupFixedPointCosine(var2, (byte) -128) >> 16;
           var6 = new BattleParticle(var4, 0, var5, 0, 0, 0, 128, -2);
           this.field_l.addLast(var6, true);
           return;

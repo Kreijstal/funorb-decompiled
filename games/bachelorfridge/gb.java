@@ -100,7 +100,7 @@ final class gb extends IntrusiveNode {
           return;
         }
         try {
-          var7 = ft.a(8191 & 4096 - var5, (byte) -128);
+          var7 = ManifestFileEntry.lookupFixedPointCosine(8191 & 4096 - var5, (byte) -128);
           TextInputWidget.field_G = new int[]{-var4, 90, -42, var6, 0, -var7, 0, 65536, 0, var7, 0, var6};
           ni.field_l.projectAndDrawWithTransforms(mu.field_j, TextInputWidget.field_G);
         } catch (RuntimeException runtimeException) {

@@ -33,7 +33,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActionLis
             }
             var7 = this.field_G[var6_int];
             if (var7 != -1) {
-              ep.a(this.field_G[var6_int], 8192);
+              ep.queueAccountUiAction(this.field_G[var6_int], 8192);
             } else {
               this.field_I.closeDialog(-83);
             }
@@ -123,7 +123,7 @@ final class DialogMessagePane extends WidgetContainer implements WidgetActionLis
             this.addListenerButton((WidgetListener) null, (String) null, -17);
           }
           var4 = new InteractiveWidget(param1, param0);
-          var4.renderer = (WidgetRenderer) ((Object) new ff());
+          var4.renderer = (WidgetRenderer) ((Object) new ThreePieceButtonRenderer());
           var5 = -2 + this.height;
           this.setBounds(0, 34 + this.height, (byte) 59, this.width, 0);
           var4.setBounds(7, 30, (byte) 59, -14 + this.width, var5);

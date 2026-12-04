@@ -179,7 +179,7 @@ final class uaa extends TileEffect {
         DiskCacheRequest.field_s = new UiComponent[8];
         mg.field_l = new UiComponent("bakery", BacteriumBubbleAnimation.field_p, 14, 90, 73, 34, "Bakery");
         LocalizedTextResources.field_l = new UiComponent("meat", BacteriumBubbleAnimation.field_p, 91, 90, 73, 34, "Meat");
-        dt.field_b = new UiComponent("fish", BacteriumBubbleAnimation.field_p, 168, 90, 73, 34, "Fish");
+        FisticuffsModeAssets.field_b = new UiComponent("fish", BacteriumBubbleAnimation.field_p, 168, 90, 73, 34, "Fish");
         ClamsEvent.field_u = new UiComponent("dairy", BacteriumBubbleAnimation.field_p, 245, 90, 73, 34, "Dairy");
         sea.field_k = new UiComponent("fruitnveg", BacteriumBubbleAnimation.field_p, 322, 90, 73, 34, "Fruit & Veg");
         CreatureProfileDialog.field_h = new UiComponent("drinks", BacteriumBubbleAnimation.field_p, 399, 90, 73, 34, "Drinks");
@@ -190,7 +190,7 @@ final class uaa extends TileEffect {
         DiskCacheRequest.field_s[4] = sea.field_k;
         DiskCacheRequest.field_s[6] = StampedeSpecial.field_q;
         DiskCacheRequest.field_s[7] = rfa.field_b;
-        DiskCacheRequest.field_s[2] = dt.field_b;
+        DiskCacheRequest.field_s[2] = FisticuffsModeAssets.field_b;
         DiskCacheRequest.field_s[1] = LocalizedTextResources.field_l;
         DiskCacheRequest.field_s[5] = CreatureProfileDialog.field_h;
     }

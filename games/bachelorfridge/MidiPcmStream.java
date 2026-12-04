@@ -426,7 +426,7 @@ final class MidiPcmStream extends PcmStream {
         int var6 = 0;
         var3Lifetime1 = var6;
         while (16 > var6) {
-          this.field_F[var6] = dda.bitwiseAnd(-128, this.field_I[var6]);
+          this.field_F[var6] = MissileLaunchTileReveal.bitwiseAnd(-128, this.field_I[var6]);
           var6++;
         }
     }
@@ -477,7 +477,7 @@ final class MidiPcmStream extends PcmStream {
           return;
         }
         this.field_I[param0] = param2;
-        this.field_F[param0] = dda.bitwiseAnd(param2, -128);
+        this.field_F[param0] = MissileLaunchTileReveal.bitwiseAnd(param2, -128);
         this.setProgram((byte) -76, param2, param0);
     }
 
@@ -853,44 +853,44 @@ final class MidiPcmStream extends PcmStream {
         var5Lifetime4 = (32608 & param0) >> 8;
         var6Lifetime3 = param0 >> 16 & 127;
         if (var5Lifetime4 == 0) {
-          this.field_F[var4Lifetime4] = (var6Lifetime3 << 14) + dda.bitwiseAnd(-2080769, this.field_F[var4Lifetime4]);
+          this.field_F[var4Lifetime4] = (var6Lifetime3 << 14) + MissileLaunchTileReveal.bitwiseAnd(-2080769, this.field_F[var4Lifetime4]);
         }
         if (32 == var5Lifetime4) {
-          this.field_F[var4Lifetime4] = (var6Lifetime3 << 7) + dda.bitwiseAnd(this.field_F[var4Lifetime4], -16257);
+          this.field_F[var4Lifetime4] = (var6Lifetime3 << 7) + MissileLaunchTileReveal.bitwiseAnd(this.field_F[var4Lifetime4], -16257);
         }
         if (1 == var5Lifetime4) {
-          this.field_r[var4Lifetime4] = (var6Lifetime3 << 7) + dda.bitwiseAnd(this.field_r[var4Lifetime4], -16257);
+          this.field_r[var4Lifetime4] = (var6Lifetime3 << 7) + MissileLaunchTileReveal.bitwiseAnd(this.field_r[var4Lifetime4], -16257);
         }
         if (var5Lifetime4 == 33) {
-          this.field_r[var4Lifetime4] = var6Lifetime3 + dda.bitwiseAnd(-128, this.field_r[var4Lifetime4]);
+          this.field_r[var4Lifetime4] = var6Lifetime3 + MissileLaunchTileReveal.bitwiseAnd(-128, this.field_r[var4Lifetime4]);
         }
         if (var5Lifetime4 == 5) {
-          this.field_s[var4Lifetime4] = dda.bitwiseAnd(this.field_s[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
+          this.field_s[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(this.field_s[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
         }
         if (var5Lifetime4 == 37) {
-          this.field_s[var4Lifetime4] = var6Lifetime3 + dda.bitwiseAnd(this.field_s[var4Lifetime4], -128);
+          this.field_s[var4Lifetime4] = var6Lifetime3 + MissileLaunchTileReveal.bitwiseAnd(this.field_s[var4Lifetime4], -128);
         }
         if (var5Lifetime4 == 7) {
-          this.field_J[var4Lifetime4] = (var6Lifetime3 << 7) + dda.bitwiseAnd(this.field_J[var4Lifetime4], -16257);
+          this.field_J[var4Lifetime4] = (var6Lifetime3 << 7) + MissileLaunchTileReveal.bitwiseAnd(this.field_J[var4Lifetime4], -16257);
         }
         if (39 == var5Lifetime4) {
-          this.field_J[var4Lifetime4] = dda.bitwiseAnd(-128, this.field_J[var4Lifetime4]) + var6Lifetime3;
+          this.field_J[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(-128, this.field_J[var4Lifetime4]) + var6Lifetime3;
         }
         if (var5Lifetime4 == 10) {
-          this.field_D[var4Lifetime4] = (var6Lifetime3 << 7) + dda.bitwiseAnd(-16257, this.field_D[var4Lifetime4]);
+          this.field_D[var4Lifetime4] = (var6Lifetime3 << 7) + MissileLaunchTileReveal.bitwiseAnd(-16257, this.field_D[var4Lifetime4]);
         }
         if (42 == var5Lifetime4) {
-          this.field_D[var4Lifetime4] = var6Lifetime3 + dda.bitwiseAnd(this.field_D[var4Lifetime4], -128);
+          this.field_D[var4Lifetime4] = var6Lifetime3 + MissileLaunchTileReveal.bitwiseAnd(this.field_D[var4Lifetime4], -128);
         }
         if (11 == var5Lifetime4) {
-          this.field_N[var4Lifetime4] = (var6Lifetime3 << 7) + dda.bitwiseAnd(-16257, this.field_N[var4Lifetime4]);
+          this.field_N[var4Lifetime4] = (var6Lifetime3 << 7) + MissileLaunchTileReveal.bitwiseAnd(-16257, this.field_N[var4Lifetime4]);
         }
         if (43 == var5Lifetime4) {
-          this.field_N[var4Lifetime4] = var6Lifetime3 + dda.bitwiseAnd(this.field_N[var4Lifetime4], -128);
+          this.field_N[var4Lifetime4] = var6Lifetime3 + MissileLaunchTileReveal.bitwiseAnd(this.field_N[var4Lifetime4], -128);
         }
         if (var5Lifetime4 == 64) {
           if (64 > var6Lifetime3) {
-            this.field_u[var4Lifetime4] = dda.bitwiseAnd(this.field_u[var4Lifetime4], -2);
+            this.field_u[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(this.field_u[var4Lifetime4], -2);
           } else {
             this.field_u[var4Lifetime4] = MassPoisonSpecial.bitwiseOr(this.field_u[var4Lifetime4], 1);
           }
@@ -900,20 +900,20 @@ final class MidiPcmStream extends PcmStream {
             this.field_u[var4Lifetime4] = MassPoisonSpecial.bitwiseOr(this.field_u[var4Lifetime4], 2);
           } else {
             this.releaseUnmappedVoices(49, var4Lifetime4);
-            this.field_u[var4Lifetime4] = dda.bitwiseAnd(this.field_u[var4Lifetime4], -3);
+            this.field_u[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(this.field_u[var4Lifetime4], -3);
           }
         }
         if (var5Lifetime4 == 99) {
-          this.field_w[var4Lifetime4] = dda.bitwiseAnd(127, this.field_w[var4Lifetime4]) + (var6Lifetime3 << 7);
+          this.field_w[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(127, this.field_w[var4Lifetime4]) + (var6Lifetime3 << 7);
         }
         if (var5Lifetime4 == 98) {
-          this.field_w[var4Lifetime4] = dda.bitwiseAnd(this.field_w[var4Lifetime4], 16256) + var6Lifetime3;
+          this.field_w[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(this.field_w[var4Lifetime4], 16256) + var6Lifetime3;
         }
         if (var5Lifetime4 == 101) {
-          this.field_w[var4Lifetime4] = dda.bitwiseAnd(this.field_w[var4Lifetime4], 127) + (16384 + (var6Lifetime3 << 7));
+          this.field_w[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(this.field_w[var4Lifetime4], 127) + (16384 + (var6Lifetime3 << 7));
         }
         if (var5Lifetime4 == 100) {
-          this.field_w[var4Lifetime4] = dda.bitwiseAnd(16256, this.field_w[var4Lifetime4]) + (16384 + var6Lifetime3);
+          this.field_w[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(16256, this.field_w[var4Lifetime4]) + (16384 + var6Lifetime3);
         }
         if (var5Lifetime4 == 120) {
           this.removeChannelVoices((byte) 98, var4Lifetime4);
@@ -927,25 +927,25 @@ final class MidiPcmStream extends PcmStream {
         if (var5Lifetime4 == 6) {
           var7 = this.field_w[var4Lifetime4];
           if (16384 == var7) {
-            this.field_A[var4Lifetime4] = dda.bitwiseAnd(this.field_A[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
+            this.field_A[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(this.field_A[var4Lifetime4], -16257) + (var6Lifetime3 << 7);
           }
         }
         if (var5Lifetime4 == 38) {
           var7Lifetime1 = this.field_w[var4Lifetime4];
           if (16384 == var7Lifetime1) {
-            this.field_A[var4Lifetime4] = dda.bitwiseAnd(-128, this.field_A[var4Lifetime4]) + var6Lifetime3;
+            this.field_A[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(-128, this.field_A[var4Lifetime4]) + var6Lifetime3;
           }
         }
         if (var5Lifetime4 == 16) {
-          this.field_y[var4Lifetime4] = (var6Lifetime3 << 7) + dda.bitwiseAnd(-16257, this.field_y[var4Lifetime4]);
+          this.field_y[var4Lifetime4] = (var6Lifetime3 << 7) + MissileLaunchTileReveal.bitwiseAnd(-16257, this.field_y[var4Lifetime4]);
         }
         if (var5Lifetime4 == 48) {
-          this.field_y[var4Lifetime4] = dda.bitwiseAnd(-128, this.field_y[var4Lifetime4]) + var6Lifetime3;
+          this.field_y[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(-128, this.field_y[var4Lifetime4]) + var6Lifetime3;
         }
         if (var5Lifetime4 == 81) {
           if (var6Lifetime3 < 64) {
             this.resetChannelVoicePhases(-28068, var4Lifetime4);
-            this.field_u[var4Lifetime4] = dda.bitwiseAnd(this.field_u[var4Lifetime4], -5);
+            this.field_u[var4Lifetime4] = MissileLaunchTileReveal.bitwiseAnd(this.field_u[var4Lifetime4], -5);
           } else {
             this.field_u[var4Lifetime4] = MassPoisonSpecial.bitwiseOr(this.field_u[var4Lifetime4], 4);
           }

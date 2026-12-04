@@ -122,7 +122,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
               if (param1 == this.field_K) {
                 if (!this.field_J) {
                   if (!this.field_F) {
-                    f.a((byte) 101);
+                    MonotonicClientClock.queueAccountBackAction((byte) 101);
                   } else {
                     MusicPatchPcmStream.d((byte) 70);
                   }
@@ -205,7 +205,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
         StringBuilder stackIn_62_1 = null;
         String stackIn_63_2 = null;
         RuntimeException decompiledCaughtException = null;
-        ff var6 = null;
+        ThreePieceButtonRenderer var6 = null;
         RuntimeException var6_ref = null;
         BitmapFont var7 = null;
         String var8 = null;
@@ -250,7 +250,7 @@ final class LoginPanel extends WidgetContainer implements TextFieldListener, Wid
           }
           this.field_Q.renderer = (WidgetRenderer) ((Object) new oka(10000536));
           this.field_H.renderer = (WidgetRenderer) ((Object) new cm(10000536));
-          var6 = new ff();
+          var6 = new ThreePieceButtonRenderer();
           this.field_M.renderer = (WidgetRenderer) ((Object) var6);
           if (this.field_K != null) {
             this.field_K.renderer = (WidgetRenderer) ((Object) var6);

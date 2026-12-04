@@ -365,7 +365,7 @@ class CreatureProfile extends IntrusiveNode {
           for (var6 = 0; var6 < 13; var6++) {
             stackIn_8_0 = this.field_g;
             stackIn_8_1 = var6;
-            stackIn_9_2 = (dda.bitwiseAnd(var4Lifetime1, 1 << 1 + var6) == 1 << var6 + 1);
+            stackIn_9_2 = (MissileLaunchTileReveal.bitwiseAnd(var4Lifetime1, 1 << 1 + var6) == 1 << var6 + 1);
             stackIn_8_0[stackIn_8_1] = stackIn_9_2;
             if (this.field_g[var6]) {
               this.field_j[var5] = this.field_o.field_g.field_b[2 + var6];

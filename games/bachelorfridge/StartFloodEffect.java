@@ -275,7 +275,7 @@ final class StartFloodEffect extends EventEffect {
               }
               stackIn_69_0[stackIn_69_1] = stackIn_70_2;
             }
-            LoginPanel.field_P = f.correctedCurrentTimeMillis((byte) 73);
+            LoginPanel.field_P = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
           }
           ShoppingBagTutorialLesson.field_o.field_e = mu.field_l.length;
           var3_intLifetime1 = 0;

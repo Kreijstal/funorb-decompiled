@@ -1,12 +1,12 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ft extends IntrusiveNode {
+final class ManifestFileEntry extends IntrusiveNode {
     static ResourceArchive field_h;
     boolean field_f;
     int field_g;
 
-    final static void a(int param0) {
+    final static void initializeLobbyTabContents(int param0) {
         SetMoveSlotCooldownEffect.field_m = new UiComponent(0L, (UiComponent) null);
         if (IntrusiveDeque.field_c) {
           SetMoveSlotCooldownEffect.field_m.addChildComponent(-1, ArenaBasicsTutorialLesson.field_m);
@@ -20,7 +20,7 @@ final class ft extends IntrusiveNode {
           kf.a((byte) -6);
           return;
         }
-        ft.a(93);
+        ManifestFileEntry.initializeLobbyTabContents(93);
         ChangeHealthAndStatusEffect.field_j = new lm(FlyEvent.field_r, SetMoveSlotCooldownEffect.field_m);
         MoveInfoPanel.field_e = new UiComponent(0L, (UiComponent) null);
         MoveInfoPanel.field_e.addChildComponent(-1, ChangeHealthAndStatusEffect.field_j.field_a);
@@ -28,7 +28,7 @@ final class ft extends IntrusiveNode {
         kf.a((byte) -6);
     }
 
-    final static void c(byte param0) {
+    final static void reopenLoginAfterBackAction(byte param0) {
         if (qo.field_c) {
           ChangeHealthAndStatusEffect.field_i = true;
           int var1 = -76 % ((param0 - 32) / 42);
@@ -39,7 +39,7 @@ final class ft extends IntrusiveNode {
         throw new IllegalStateException();
     }
 
-    private final void a(PacketBuffer param0, int param1) {
+    private final void decodeManifestEntry(PacketBuffer param0, int param1) {
         RuntimeException var3 = null;
         boolean stackIn_3_1 = false;
         RuntimeException stackIn_8_0 = null;
@@ -53,7 +53,7 @@ final class ft extends IntrusiveNode {
           if (param1 == -26011) {
             return;
           }
-          ft.a(-71, (byte) 7);
+          ManifestFileEntry.lookupFixedPointCosine(-71, (byte) 7);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -74,7 +74,7 @@ final class ft extends IntrusiveNode {
         int var1 = -81 / ((param0 - 3) / 50);
     }
 
-    final static int a(int param0, byte param1) {
+    final static int lookupFixedPointCosine(int param0, byte param1) {
         if (param1 > -127) {
           return -124;
         }
@@ -85,9 +85,9 @@ final class ft extends IntrusiveNode {
         return 2048 > param0 ? ed.field_b[2048 - param0] : -ed.field_b[-2048 + param0];
     }
 
-    ft(PacketBuffer param0) {
+    ManifestFileEntry(PacketBuffer param0) {
         try {
-          this.a(param0, -26011);
+          this.decodeManifestEntry(param0, -26011);
         } catch (RuntimeException runtimeException) {
           throw VerticalGradientOperator.wrapException((Throwable) ((Object) runtimeException), "ft.<init>(" + (param0 != null ? "{...}" : "null") + ')');
         }

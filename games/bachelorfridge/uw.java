@@ -50,8 +50,8 @@ final class uw extends DualLinkNode {
           mu.field_j = new int[]{0, 0, -270, 65536, 0, 0, 0, 69632, 0, 0, 0, 65536};
           TextInputWidget.field_G = new int[]{0, 0, 0, 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};
           via.sampleFixedPointSine(6144, (byte) 71);
-          ft.a(6144, (byte) -128);
-          ft.a(6144, (byte) -128);
+          ManifestFileEntry.lookupFixedPointCosine(6144, (byte) -128);
+          ManifestFileEntry.lookupFixedPointCosine(6144, (byte) -128);
           via.sampleFixedPointSine(6144, (byte) 66);
           TriangleRasterizer.setProjectionCenter(320, 240);
           return;
@@ -60,8 +60,8 @@ final class uw extends DualLinkNode {
         mu.field_j = new int[]{0, 0, -270, 65536, 0, 0, 0, 69632, 0, 0, 0, 65536};
         TextInputWidget.field_G = new int[]{0, 0, 0, 65536, 0, 0, 0, 65536, 0, 0, 0, 65536};
         via.sampleFixedPointSine(6144, (byte) 71);
-        ft.a(6144, (byte) -128);
-        ft.a(6144, (byte) -128);
+        ManifestFileEntry.lookupFixedPointCosine(6144, (byte) -128);
+        ManifestFileEntry.lookupFixedPointCosine(6144, (byte) -128);
         via.sampleFixedPointSine(6144, (byte) 66);
         TriangleRasterizer.setProjectionCenter(320, 240);
     }

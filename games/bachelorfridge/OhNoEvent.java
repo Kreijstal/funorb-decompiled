@@ -74,7 +74,7 @@ final class OhNoEvent extends SpecialEvent {
         NormalMapOperator.field_l = null;
         CreatureDetailsPanel.field_g = null;
         cba.field_c = null;
-        ff.field_u = null;
+        ThreePieceButtonRenderer.field_u = null;
         MusicPatch.field_g = (IndexedSprite[][]) null;
         DisableMoveSlotEffect.field_j = null;
         ChangeCreatureStatOrHealthEffect.field_i = null;

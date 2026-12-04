@@ -96,7 +96,7 @@ final class LabeledWidgetContainer extends WidgetWrapper {
           if (0 == SauceOfFlameAnimation.field_x.status) {
             return false;
           }
-          dupTemp$1 = f.correctedCurrentTimeMillis((byte) 73);
+          dupTemp$1 = MonotonicClientClock.correctedCurrentTimeMillis((byte) 73);
           TimedAreaAttackAnimation.field_v = dupTemp$1;
           DebouncedFieldValidator.field_c = dupTemp$1;
           if (param0 != -29510) {
@@ -106,12 +106,12 @@ final class LabeledWidgetContainer extends WidgetWrapper {
             ColorRowCache.field_a = CreatureProfileDialog.field_o;
           } else {
             try {
-              dma.field_b = new BufferedSocket((java.net.Socket) (SauceOfFlameAnimation.field_x.result), QuickChatCategoryArchive.field_e);
+              GameSocketState.field_b = new BufferedSocket((java.net.Socket) (SauceOfFlameAnimation.field_x.result), QuickChatCategoryArchive.field_e);
               var4 = BrickPatternOperator.field_m;
               var5 = var4;
               StandardContentDialog.field_fb.position = 0;
               stackIn_13_0 = (!param1) ? -1 : -2;
-              f.field_b = stackIn_13_0;
+              MonotonicClientClock.field_b = stackIn_13_0;
               RangeOperator.field_l = stackIn_13_0;
               AlternateUsernameCredentials.field_j = stackIn_13_0;
               ColorRowCache.field_a = EmailValidationError.field_c;

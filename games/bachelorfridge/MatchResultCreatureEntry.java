@@ -107,7 +107,7 @@ abstract class MatchResultCreatureEntry extends IntrusiveNode {
           var6_ref_String = ClampOperator.field_p;
           var5.field_a.a(var6_ref_String, true, 5);
           var5Lifetime1 = NetworkGameClient.field_u;
-          var6 = nfa.field_a;
+          var6 = PointerXState.field_a;
           var7 = QuickChatCategoryDefinition.field_r;
           var5Lifetime1.field_a.a(0, false, var6, 0, var7);
         }

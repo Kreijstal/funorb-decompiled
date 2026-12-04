@@ -4,16 +4,16 @@
 final class SuperSpeedSpecial extends SpecialOrder {
     static java.math.BigInteger field_p;
 
-    final static boolean c(int param0) {
+    final static boolean isPendingReflectionCheckReady(int param0) {
         int var2 = 0;
-        fka var1 = null;
+        ReflectionCheckRequest var1 = null;
         RuntimeException var1_ref = null;
         int var3 = 0;
-        fka var4 = null;
+        ReflectionCheckRequest var4 = null;
         RuntimeException decompiledCaughtException = null;
         var3 = BachelorFridge.field_y;
         try {
-          var4 = (fka) (AirstrikeAnimation.field_z.beginForward((byte) 90));
+          var4 = (ReflectionCheckRequest) (AirstrikeAnimation.field_z.beginForward((byte) 90));
           var1 = var4;
           if (var1 == null) {
             return false;
@@ -52,7 +52,7 @@ final class SuperSpeedSpecial extends SpecialOrder {
           var3 = this.creature.resolveCreature(param1 ^ 104, param0);
           var4 = new SuperSpeedEvent(this.moveId, new CreatureRef(var3));
           if (param1 != 3) {
-            SuperSpeedSpecial.c(-1);
+            SuperSpeedSpecial.isPendingReflectionCheckReady(-1);
           }
           var4.effects.addLast(new DamageEffect(new CreatureRef(var3), false, 1, 0, 28), true);
           stackIn_3_0 = var4;
@@ -74,7 +74,7 @@ final class SuperSpeedSpecial extends SpecialOrder {
     public static void releaseStatics(int param0) {
         field_p = null;
         if (param0 != 1) {
-          SuperSpeedSpecial.c(-2);
+          SuperSpeedSpecial.isPendingReflectionCheckReady(-2);
         }
     }
 

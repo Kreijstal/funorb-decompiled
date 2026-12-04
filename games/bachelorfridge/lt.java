@@ -23,7 +23,7 @@ final class lt {
     final static boolean hasActiveLoginSocket(byte param0) {
         if (param0 != 99) {
           field_c = (String) null;
-          if (null == dma.field_b) {
+          if (null == GameSocketState.field_b) {
             return false;
           }
           if (ColorRowCache.field_a.hasSentLoginPacket(23716)) {
@@ -31,7 +31,7 @@ final class lt {
           }
           return false;
         }
-        if (null == dma.field_b) {
+        if (null == GameSocketState.field_b) {
           return false;
         }
         if (ColorRowCache.field_a.hasSentLoginPacket(23716)) {
