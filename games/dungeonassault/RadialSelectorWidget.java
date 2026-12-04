@@ -88,9 +88,9 @@ final class RadialSelectorWidget extends InteractiveWidget {
             var4Lifetime2 = var3;
           }
           var4Lifetime1 = null;
-          if (pa.field_b != null &&
-            !pa.field_b.equals(param2.getParameter("session"))) {
-            var4Lifetime1 = pa.field_b;
+          if (AppletSessionContext.field_b != null &&
+            !AppletSessionContext.field_b.equals(param2.getParameter("session"))) {
+            var4Lifetime1 = AppletSessionContext.field_b;
           }
           if (param0 >= 87) {
             stackIn_11_0 = ValidationStatusIcon.rewriteAppletUrlContext(-1, 0, (String) (var4Lifetime1), (String) (var3), param1);
@@ -167,72 +167,72 @@ final class RadialSelectorWidget extends InteractiveWidget {
         field_L = null;
     }
 
-    final static void f(byte param0) {
+    final static void registerDefaultRaiderTypes(byte param0) {
         FrameTimer.registerRaiderType(new int[]{}, 0, 0, (byte) 33, 1, 0, 1, 0, 1, 1, 1);
         FrameTimer.registerRaiderType(new int[]{}, 0, 0, (byte) 33, 3, 0, 2, 100, 2, 1, 1);
         FrameTimer.registerRaiderType(new int[]{}, 1, 0, (byte) 33, 4, 0, 2, 150, 1, 2, 1);
         FrameTimer.registerRaiderType(new int[]{}, -1, 0, (byte) 33, 2, 0, 1, 200, 3, 1, 2);
         FrameTimer.registerRaiderType(new int[]{}, -1, 0, (byte) 33, 13, 3500, 3, 300, 1, 4, 0);
-        FrameTimer.registerRaiderType(new int[]{ob.field_hc}, -1, 0, (byte) 33, 7, 4500, 1, 350, 3, 3, 1);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_hc}, -1, 0, (byte) 33, 7, 4500, 1, 350, 3, 3, 1);
         FrameTimer.registerRaiderType(new int[]{}, -1, 0, (byte) 33, 6, 6500, 4, 400, 1, 1, 3);
         if (param0 != -4) {
           field_L = (String[]) null;
-          FrameTimer.registerRaiderType(new int[]{ob.field_fc}, -1, 0, (byte) 33, 5, 7500, 2, 500, 2, 3, 3);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Jb}, -1, 1, (byte) 33, 34, 10000, 1, 550, 2, 3, 4);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Sb}, -1, 0, (byte) 33, 17, 12500, 4, 600, 2, 4, 0);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Wb}, 0, 1, (byte) 33, 11, 14500, 1, 800, 5, 4, 2);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_fc}, -1, 0, (byte) 33, 5, 7500, 2, 500, 2, 3, 3);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Jb}, -1, 1, (byte) 33, 34, 10000, 1, 550, 2, 3, 4);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Sb}, -1, 0, (byte) 33, 17, 12500, 4, 600, 2, 4, 0);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Wb}, 0, 1, (byte) 33, 11, 14500, 1, 800, 5, 4, 2);
           FrameTimer.registerRaiderType(new int[]{}, -1, 1, (byte) 33, 15, 16500, 3, 850, 4, 3, 4);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Ib}, 1, 0, (byte) 33, 16, 18500, 5, 900, 4, 3, 1);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Ib}, 1, 0, (byte) 33, 16, 18500, 5, 900, 4, 3, 1);
           FrameTimer.registerRaiderType(new int[]{}, -1, 1, (byte) 33, 8, 20000, 6, 1000, 1, 5, 1);
           FrameTimer.registerRaiderType(new int[]{}, 1, 1, (byte) 33, 10, 21500, 7, 1100, 1, 1, 5);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Hb}, -1, 0, (byte) 33, 20, 23000, 3, 1150, 6, 3, 5);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Hb}, -1, 0, (byte) 33, 20, 23000, 3, 1150, 6, 3, 5);
           FrameTimer.registerRaiderType(new int[]{}, -1, 0, (byte) 33, 24, 24500, 6, 1200, 1, 7, 0);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Nb}, -1, -1, (byte) 33, 12, 27500, 4, 1300, 2, 5, 4);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Nb}, -1, -1, (byte) 33, 12, 27500, 4, 1300, 2, 5, 4);
           FrameTimer.registerRaiderType(new int[]{}, -1, -1, (byte) 33, 32, 29000, 7, 1400, 7, 4, 2);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Mb}, -1, 0, (byte) 33, 9, 31000, 5, 1450, 3, 5, 3);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Gb}, -1, 0, (byte) 33, 19, 33000, 3, 1500, 2, 4, 2);
-          FrameTimer.registerRaiderType(new int[]{ob.field_dc}, -1, 1, (byte) 33, 28, 35000, 5, 1600, 5, 7, 0);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Lb}, -1, 0, (byte) 33, 25, 37500, 2, 1800, 8, 3, 8);
-          FrameTimer.registerRaiderType(new int[]{ob.field_pc}, -1, 1, (byte) 33, 14, 40000, 1, 1900, 4, 6, 6);
-          FrameTimer.registerRaiderType(new int[]{ob.field_gc}, -1, 0, (byte) 33, 21, 42500, 8, 2000, 7, 2, 0);
-          FrameTimer.registerRaiderType(new int[]{ob.field_jc}, -1, 1, (byte) 33, 18, 45000, 4, 2100, 7, 7, 5);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Ob, ob.field_Qb}, -1, 1, (byte) 33, 23, 47500, 10, 2200, 0, 0, 0);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Mb}, -1, 0, (byte) 33, 9, 31000, 5, 1450, 3, 5, 3);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Gb}, -1, 0, (byte) 33, 19, 33000, 3, 1500, 2, 4, 2);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_dc}, -1, 1, (byte) 33, 28, 35000, 5, 1600, 5, 7, 0);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Lb}, -1, 0, (byte) 33, 25, 37500, 2, 1800, 8, 3, 8);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_pc}, -1, 1, (byte) 33, 14, 40000, 1, 1900, 4, 6, 6);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_gc}, -1, 0, (byte) 33, 21, 42500, 8, 2000, 7, 2, 0);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_jc}, -1, 1, (byte) 33, 18, 45000, 4, 2100, 7, 7, 5);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Ob, LayeredWidgetTreeNode.field_Qb}, -1, 1, (byte) 33, 23, 47500, 10, 2200, 0, 0, 0);
           FrameTimer.registerRaiderType(new int[]{}, -1, -1, (byte) 33, 26, 50000, 6, 2300, 6, 6, 6);
-          FrameTimer.registerRaiderType(new int[]{ob.field_mc}, -1, 0, (byte) 33, 27, 52500, 8, 2400, 4, 9, 1);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_mc}, -1, 0, (byte) 33, 27, 52500, 8, 2400, 4, 9, 1);
           FrameTimer.registerRaiderType(new int[]{}, -1, 1, (byte) 33, 22, 55000, 8, 2500, 5, 5, 9);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Ub}, -1, 3, (byte) 33, 29, 59000, 7, 2700, 2, 6, 2);
-          FrameTimer.registerRaiderType(new int[]{ob.field_bc}, -1, 2, (byte) 33, 33, 63000, 6, 2800, 9, 6, 9);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Vb}, -1, -1, (byte) 33, 30, 67500, 9, 3000, 0, 9, 0);
-          FrameTimer.registerRaiderType(new int[]{ob.field_Zb, ob.field_ec}, -1, 3, (byte) 33, 31, 70000, 10, 5000, 10, 10, 10);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Ub}, -1, 3, (byte) 33, 29, 59000, 7, 2700, 2, 6, 2);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_bc}, -1, 2, (byte) 33, 33, 63000, 6, 2800, 9, 6, 9);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Vb}, -1, -1, (byte) 33, 30, 67500, 9, 3000, 0, 9, 0);
+          FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Zb, LayeredWidgetTreeNode.field_ec}, -1, 3, (byte) 33, 31, 70000, 10, 5000, 10, 10, 10);
           return;
         }
-        FrameTimer.registerRaiderType(new int[]{ob.field_fc}, -1, 0, (byte) 33, 5, 7500, 2, 500, 2, 3, 3);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Jb}, -1, 1, (byte) 33, 34, 10000, 1, 550, 2, 3, 4);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Sb}, -1, 0, (byte) 33, 17, 12500, 4, 600, 2, 4, 0);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Wb}, 0, 1, (byte) 33, 11, 14500, 1, 800, 5, 4, 2);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_fc}, -1, 0, (byte) 33, 5, 7500, 2, 500, 2, 3, 3);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Jb}, -1, 1, (byte) 33, 34, 10000, 1, 550, 2, 3, 4);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Sb}, -1, 0, (byte) 33, 17, 12500, 4, 600, 2, 4, 0);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Wb}, 0, 1, (byte) 33, 11, 14500, 1, 800, 5, 4, 2);
         FrameTimer.registerRaiderType(new int[]{}, -1, 1, (byte) 33, 15, 16500, 3, 850, 4, 3, 4);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Ib}, 1, 0, (byte) 33, 16, 18500, 5, 900, 4, 3, 1);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Ib}, 1, 0, (byte) 33, 16, 18500, 5, 900, 4, 3, 1);
         FrameTimer.registerRaiderType(new int[]{}, -1, 1, (byte) 33, 8, 20000, 6, 1000, 1, 5, 1);
         FrameTimer.registerRaiderType(new int[]{}, 1, 1, (byte) 33, 10, 21500, 7, 1100, 1, 1, 5);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Hb}, -1, 0, (byte) 33, 20, 23000, 3, 1150, 6, 3, 5);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Hb}, -1, 0, (byte) 33, 20, 23000, 3, 1150, 6, 3, 5);
         FrameTimer.registerRaiderType(new int[]{}, -1, 0, (byte) 33, 24, 24500, 6, 1200, 1, 7, 0);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Nb}, -1, -1, (byte) 33, 12, 27500, 4, 1300, 2, 5, 4);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Nb}, -1, -1, (byte) 33, 12, 27500, 4, 1300, 2, 5, 4);
         FrameTimer.registerRaiderType(new int[]{}, -1, -1, (byte) 33, 32, 29000, 7, 1400, 7, 4, 2);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Mb}, -1, 0, (byte) 33, 9, 31000, 5, 1450, 3, 5, 3);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Gb}, -1, 0, (byte) 33, 19, 33000, 3, 1500, 2, 4, 2);
-        FrameTimer.registerRaiderType(new int[]{ob.field_dc}, -1, 1, (byte) 33, 28, 35000, 5, 1600, 5, 7, 0);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Lb}, -1, 0, (byte) 33, 25, 37500, 2, 1800, 8, 3, 8);
-        FrameTimer.registerRaiderType(new int[]{ob.field_pc}, -1, 1, (byte) 33, 14, 40000, 1, 1900, 4, 6, 6);
-        FrameTimer.registerRaiderType(new int[]{ob.field_gc}, -1, 0, (byte) 33, 21, 42500, 8, 2000, 7, 2, 0);
-        FrameTimer.registerRaiderType(new int[]{ob.field_jc}, -1, 1, (byte) 33, 18, 45000, 4, 2100, 7, 7, 5);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Ob, ob.field_Qb}, -1, 1, (byte) 33, 23, 47500, 10, 2200, 0, 0, 0);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Mb}, -1, 0, (byte) 33, 9, 31000, 5, 1450, 3, 5, 3);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Gb}, -1, 0, (byte) 33, 19, 33000, 3, 1500, 2, 4, 2);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_dc}, -1, 1, (byte) 33, 28, 35000, 5, 1600, 5, 7, 0);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Lb}, -1, 0, (byte) 33, 25, 37500, 2, 1800, 8, 3, 8);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_pc}, -1, 1, (byte) 33, 14, 40000, 1, 1900, 4, 6, 6);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_gc}, -1, 0, (byte) 33, 21, 42500, 8, 2000, 7, 2, 0);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_jc}, -1, 1, (byte) 33, 18, 45000, 4, 2100, 7, 7, 5);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Ob, LayeredWidgetTreeNode.field_Qb}, -1, 1, (byte) 33, 23, 47500, 10, 2200, 0, 0, 0);
         FrameTimer.registerRaiderType(new int[]{}, -1, -1, (byte) 33, 26, 50000, 6, 2300, 6, 6, 6);
-        FrameTimer.registerRaiderType(new int[]{ob.field_mc}, -1, 0, (byte) 33, 27, 52500, 8, 2400, 4, 9, 1);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_mc}, -1, 0, (byte) 33, 27, 52500, 8, 2400, 4, 9, 1);
         FrameTimer.registerRaiderType(new int[]{}, -1, 1, (byte) 33, 22, 55000, 8, 2500, 5, 5, 9);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Ub}, -1, 3, (byte) 33, 29, 59000, 7, 2700, 2, 6, 2);
-        FrameTimer.registerRaiderType(new int[]{ob.field_bc}, -1, 2, (byte) 33, 33, 63000, 6, 2800, 9, 6, 9);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Vb}, -1, -1, (byte) 33, 30, 67500, 9, 3000, 0, 9, 0);
-        FrameTimer.registerRaiderType(new int[]{ob.field_Zb, ob.field_ec}, -1, 3, (byte) 33, 31, 70000, 10, 5000, 10, 10, 10);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Ub}, -1, 3, (byte) 33, 29, 59000, 7, 2700, 2, 6, 2);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_bc}, -1, 2, (byte) 33, 33, 63000, 6, 2800, 9, 6, 9);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Vb}, -1, -1, (byte) 33, 30, 67500, 9, 3000, 0, 9, 0);
+        FrameTimer.registerRaiderType(new int[]{LayeredWidgetTreeNode.field_Zb, LayeredWidgetTreeNode.field_ec}, -1, 3, (byte) 33, 31, 70000, 10, 5000, 10, 10, 10);
     }
 
     private RadialSelectorWidget() throws Throwable {

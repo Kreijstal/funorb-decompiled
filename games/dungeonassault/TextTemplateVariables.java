@@ -44,7 +44,7 @@ final class TextTemplateVariables {
           return GameSocketState.field_a;
         }
         if (param1 == 8) {
-          return ub.field_j;
+          return DecodedSpritePixelBuffers.field_j;
         }
         if (9 == param1) {
           return AchievementTitleArtwork.field_b;
@@ -98,13 +98,13 @@ final class TextTemplateVariables {
           return DungeonAssault.field_I;
         }
         if (param1 == 27) {
-          return ld.field_d;
+          return DungeonPreviewSelection.field_d;
         }
         if (param1 == 28) {
           return HighscoreSubmission.field_o;
         }
         if (param1 == 31) {
-          return ld.field_d;
+          return DungeonPreviewSelection.field_d;
         }
         if (33 == param1) {
           return SoundEffectVolumeSettings.field_c;
@@ -155,7 +155,7 @@ final class TextTemplateVariables {
             param2 * param1 != StripedProgressWidget.field_E.field_c.length) {
             var4 = new int[64];
             for (var5 = 0; var5 < 64; var5++) {
-              var4[var5] = mp.bitwiseOr(65793 * (var5 + 24), -2147483648);
+              var4[var5] = ClientSoundAndTextSupport.bitwiseOr(65793 * (var5 + 24), -2147483648);
             }
             var5_ref_cn = ProceduralTextureGenerator.buildNoiseTexture(param1, param2, var4, 16, 8, 0.125);
             StripedProgressWidget.field_E = new NormalMappedSprite(var5_ref_cn, ProceduralTextureGenerator.buildNoiseNormalMap(param1, param2, 0.125));
@@ -208,7 +208,7 @@ final class TextTemplateVariables {
                 SoftwareRasterizer.setClip(var20, var21, var22 + var20, var21 + var23);
                 DungeonTooltip.drawTextPanelBackdrop((byte) -1, var20, var22, 4 + var23, var21);
                 SoftwareRasterizer.resetClip();
-                rp.drawBeveledPanelBorder(4, var22, (byte) 108, var20, var23, DialogMessagePane.field_S, var21);
+                ClientSecureRandomState.drawBeveledPanelBorder(4, var22, (byte) 108, var20, var23, DialogMessagePane.field_S, var21);
               }
             }
           }
@@ -262,7 +262,7 @@ final class TextTemplateVariables {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean hasActiveStartupDialog(byte param0) {
         boolean stackIn_6_0 = false;
         if (param0 > -115) {
           field_i = 2;

@@ -18,7 +18,7 @@ final class SpriteAnimation {
     static int field_h;
     int field_c;
 
-    final static boolean b(int param0) {
+    final static boolean hasUsableGameConnection(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 < 83) {
           field_o = (ScrollableWidgetContainer) null;
@@ -37,7 +37,7 @@ final class SpriteAnimation {
         RuntimeException decompiledCaughtException = null;
         try {
           if (!param0) {
-            SpriteAnimation.b(-91);
+            SpriteAnimation.hasUsableGameConnection(-91);
           }
           var3 = (CharSequence) ((Object) param1);
           stackIn_3_0 = ButtonSelectionGroup.field_k.equals(ClientSocialListSupport.normalizeDisplayName((byte) 59, var3));

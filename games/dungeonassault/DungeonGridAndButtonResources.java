@@ -26,14 +26,14 @@ final class DungeonGridAndButtonResources {
         RgbSprite[] var1 = new RgbSprite[CheckboxRenderer.field_d];
         for (var2 = param0; var2 < CheckboxRenderer.field_d; var2++) {
           var3 = DialControlRenderer.field_k[var2] * DecodedSpriteMetrics.field_f[var2];
-          var4 = ub.field_q[var2];
+          var4 = DecodedSpritePixelBuffers.field_q[var2];
           var5 = new int[var3];
           for (var6 = 0; var6 < var3; var6++) {
-            var5[var6] = uo.field_b[ChatMessageBuffer.bitwiseAnd(255, (int) var4[var6])];
+            var5[var6] = CachedResourceArchiveFactory.field_b[ChatMessageBuffer.bitwiseAnd(255, (int) var4[var6])];
           }
           var1[var2] = new RgbSprite(FindDragonDialog.field_x, DualLinkHashTable.field_i, MusicPatchPcmStream.field_t[var2], RichTextLayout.field_g[var2], DecodedSpriteMetrics.field_f[var2], DialControlRenderer.field_k[var2], var5);
         }
-        sb.clearDecodedSpriteBuffers(500);
+        SpriteDecodeBufferCleanup.clearDecodedSpriteBuffers(500);
         return var1;
     }
 

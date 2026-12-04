@@ -52,7 +52,7 @@ final class TexturedTitleSprite {
           if (null != DungeonWidgetContainer.field_A) {
             SocketArchiveNetworkClient.setLoadingStatus(param1 ^ 1041792331, 84.0f, DungeonGridDimensions.field_i);
             RaidPresentationResources.drawStartupLoadingScreen(InstructionsScreen.getActiveCanvas(false), 18131);
-            sl.a((byte) -97, param0);
+            MembershipStartupResources.a((byte) -97, param0);
             ArchiveLoadStep.loadMainMenuGraphicsAndFonts((byte) -101);
             DungeonRoomDefinitions.field_c = null;
             DungeonWidgetContainer.field_A = null;
@@ -89,7 +89,7 @@ final class TexturedTitleSprite {
     }
 
     final void drawAt(int param0, int param1, int param2) {
-        GrowableIntArray.a(param0, this.field_c, param2, (byte) 99);
+        GrowableIntArray.drawClippedDarkeningMask(param0, this.field_c, param2, (byte) 99);
         this.field_b.draw(param2, param0);
         if (param1 != 32) {
           java.applet.Applet var5 = (java.applet.Applet) null;
@@ -138,7 +138,7 @@ final class TexturedTitleSprite {
               this.field_b.field_B[var5] = 0;
             }
           }
-          this.field_c = HorizontalScrollbar.a((byte) -112, 4, var8);
+          this.field_c = HorizontalScrollbar.createSpriteOutlineMask((byte) -112, 4, var8);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

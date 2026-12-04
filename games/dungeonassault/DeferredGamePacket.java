@@ -20,7 +20,7 @@ final class DeferredGamePacket extends IntrusiveNode {
         field_i = null;
     }
 
-    final static String a(int param0) {
+    final static String getRequestedPolicyPage(int param0) {
         if (param0 != -21) {
           DeferredGamePacket.clearDeclaredStaticReferences(85);
           return DungeonConstructionBudget.field_d;
@@ -38,7 +38,7 @@ final class DeferredGamePacket extends IntrusiveNode {
         }
     }
 
-    final static boolean a(byte param0) {
+    final static boolean shouldDrawStartupScreen(byte param0) {
         int var1 = -108 / ((param0 - 29) / 43);
         if (CheckboxRenderer.field_c < 20) {
           return true;

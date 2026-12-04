@@ -14,7 +14,7 @@ final class TextHotspotBounds extends IntrusiveNode {
     int field_p;
     int field_i;
 
-    final static PcmSample a(String param0, int param1) {
+    final static PcmSample findSoundSampleByName(String param0, int param1) {
         RuntimeException var2 = null;
         String var3 = null;
         PcmSample stackIn_3_0 = null;
@@ -37,7 +37,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             return null;
           }
           var3 = (String) null;
-          TextHotspotBounds.a((String) null, 40);
+          TextHotspotBounds.findSoundSampleByName((String) null, 40);
           stackIn_11_0 = null;
           return (PcmSample) (stackIn_11_0);
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -54,7 +54,7 @@ final class TextHotspotBounds extends IntrusiveNode {
         }
     }
 
-    final static void a(byte param0) {
+    final static void drawGameOverlayChoices(byte param0) {
         int var3 = 0;
         int stackIn_19_0 = 0;
         int stackIn_22_0 = 0;
@@ -90,7 +90,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             }
           }
           for (var3 = 0; var3 < DungeonRaidScreen.field_A.length; var3++) {
-            var4 = to.field_c[var3];
+            var4 = ClientOverlayActionSupport.field_c[var3];
             if (var4 < 0) {
               var5 = MembershipBenefitsResources.field_a;
             } else {
@@ -153,7 +153,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               var1_int = var1_int + RaiderDefinition.field_q;
             }
             if (var4 < 0) {
-              OverlayActionState.field_c.drawString(var6, var8Lifetime1, li.field_g + var1_int, var5, -1);
+              OverlayActionState.field_c.drawString(var6, var8Lifetime1, RaidRankingsQueue.field_g + var1_int, var5, -1);
               var1_int = var1_int + MasteryOrbTheme.field_a;
             } else {
               SavedRasterState.field_x.drawString(var6, var8Lifetime1, SavedRasterState.field_n + var1_int, var5, -1);

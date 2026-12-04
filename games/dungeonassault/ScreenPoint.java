@@ -43,7 +43,7 @@ final class ScreenPoint {
           stackIn_8_0.field_w = stackIn_9_1;
           return;
         }
-        var1Lifetime2 = MenuScreen.field_y - vd.field_a;
+        var1Lifetime2 = MenuScreen.field_y - RaidTargetSelectionState.field_a;
         if (var1Lifetime2 < 0) {
           var1Lifetime2 = 80 % ((-39 - param0) / 42);
           stackIn_13_0 = WeightedCacheEntry.field_w;
@@ -107,8 +107,8 @@ final class ScreenPoint {
           if (null != IntegerListNode.field_n) {
             IntegerListNode.field_n.closeDialog((byte) 51);
           }
-          wo.field_e = new LoginPanel(param2, param1, false, true, true);
-          ta.field_a.replaceContent(1, wo.field_e);
+          LoginDialogState.field_e = new LoginPanel(param2, param1, false, true, true);
+          GameRequestBuffers.field_a.replaceContent(1, LoginDialogState.field_e);
           if (param0 < -88) {
             return;
           }
@@ -175,11 +175,11 @@ final class ScreenPoint {
           if (IntegerListNode.field_n != null) {
             IntegerListNode.field_n.closeDialog((byte) 56);
           }
-          var1 = dm.getLoginStatusMessage(param0 + 121);
-          wo.field_e = new LoginPanel(var1, (String) null, true, false, false);
-          IndexedParticleEmitter.field_w.showDialog(ta.field_a, -1);
-          ta.field_a.replaceContent(1, wo.field_e);
-          ta.field_a.finishResize((byte) 59);
+          var1 = ClientSceneResources.getLoginStatusMessage(param0 + 121);
+          LoginDialogState.field_e = new LoginPanel(var1, (String) null, true, false, false);
+          IndexedParticleEmitter.field_w.showDialog(GameRequestBuffers.field_a, -1);
+          GameRequestBuffers.field_a.replaceContent(1, LoginDialogState.field_e);
+          GameRequestBuffers.field_a.finishResize((byte) 59);
           return;
         }
     }

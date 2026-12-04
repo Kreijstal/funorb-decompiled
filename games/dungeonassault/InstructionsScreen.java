@@ -97,7 +97,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         if (!param0) {
           stackIn_3_0 = RegistrationAgreementPane.field_M;
         } else {
-          stackIn_3_0 = ml.field_b;
+          stackIn_3_0 = RotatedInterfaceArtwork.field_b;
         }
         var14 = stackIn_3_0;
         var13 = var14;
@@ -134,7 +134,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         super.updateScreen(param0);
         if (!AccountNameAvailabilityValidator.field_s ||
           !param0) {
-          while (ProxySocketConnector.b((byte) 47)) {
+          while (ProxySocketConnector.pollKeyboardEvent((byte) 47)) {
             if (ProgressUpdateRequest.field_t == 13) {
               DungeonImageButton.switchDungeonScreen(LoginCredentials.field_f, 0, LoginCredentials.field_f, false);
               continue;
@@ -170,8 +170,8 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
         GlowingOrbAnimation.drawDecoratedInterfaceFrame(false, -128);
         ByteArrayPoolSupport.field_e = false;
-        AwtRasterBuffer.a(0, 640, 0, (byte) 44);
-        AwtRasterBuffer.a(0, 640, 40, (byte) 44);
+        AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 0, (byte) 44);
+        AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 40, (byte) 44);
         ArchiveRequest.a(432, true, 33, 125, 48);
         ArchiveRequest.a(432, true, 599, 117, 48);
         ArchiveRequest.a(32, true, 164, -110, 8);
@@ -248,7 +248,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         }
         this.field_A.drawAt(90, 32, 87);
         this.drawWrappedInstructionText(87, 3740, 200, DungeonTooltip.field_a[RaidActionResult.field_e], 446, 125);
-        ArchiveLoadQueue.drawRightAlignedTexturedTitle(552, DropTargetWidgetContainer.a(RaidActionResult.field_e, 77), IntrusiveNode.field_c, 366, MasteryOrbTheme.field_c, 31139);
+        ArchiveLoadQueue.drawRightAlignedTexturedTitle(552, DropTargetWidgetContainer.formatMembershipSlideNumber(RaidActionResult.field_e, 77), IntrusiveNode.field_c, 366, MasteryOrbTheme.field_c, 31139);
         if (ByteArrayPoolSupport.field_e) {
           this.field_z.renderDialogBackgroundBuffer((byte) -64);
           var2Lifetime2 = ProgressMessageDialog.field_Jb.field_i - 1;
@@ -260,12 +260,12 @@ final class InstructionsScreen extends DungeonAssaultScreen {
           var4 = null;
           if (this.field_B == 2) {
             var4 = ValidationStatusWidget.a((byte) -65, this.getMenuActionLabel(-13, 26));
-            var3 = sg.field_a;
+            var3 = GouraudTriangleDrawing.field_a;
           } else {
             if (1 != this.field_B) {
               if (this.field_B == 0) {
                 var4 = ValidationStatusWidget.a((byte) -76, this.getMenuActionLabel(-13, 24));
-                var3 = uj.field_b;
+                var3 = BoundedRandomSupport.field_b;
               }
             } else {
               var4 = ValidationStatusWidget.a((byte) -99, this.getMenuActionLabel(-13, 25));
@@ -321,9 +321,9 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         }
         var10 = stackIn_8_0;
         if (var10 != 0) {
-          rp.drawBeveledPanelBorder(4, -var4 + var5, (byte) 108, var4, var7, DialogMessagePane.field_V, -2 + var6);
+          ClientSecureRandomState.drawBeveledPanelBorder(4, -var4 + var5, (byte) 108, var4, var7, DialogMessagePane.field_V, -2 + var6);
         } else {
-          rp.drawBeveledPanelBorder(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
+          ClientSecureRandomState.drawBeveledPanelBorder(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
         }
         InstructionsScreen.drawInsetPanelShadow(var4, var6 - 2, var5 - var4, var7, 224, 64, 3, 128);
     }
@@ -586,7 +586,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         var9 = this.getInstructionOptionTop(false, param1);
         var10 = -var6 + (var8 + var7) >> 1;
         if (param2) {
-          stackIn_5_0 = ml.field_b;
+          stackIn_5_0 = RotatedInterfaceArtwork.field_b;
         } else {
           stackIn_5_0 = RegistrationAgreementPane.field_M;
         }

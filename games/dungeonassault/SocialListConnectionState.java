@@ -9,7 +9,7 @@ final class SocialListConnectionState {
     static String[] field_c;
 
     final static void a(int param0, int param1, int param2, int param3) {
-        DecodedSpriteMetrics.a(param2, param1, param3, 0, 2, 0);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(param2, param1, param3, 0, 2, 0);
         int var4 = 14 / ((-45 - param0) / 48);
     }
 
@@ -24,7 +24,7 @@ final class SocialListConnectionState {
         Object var1 = null;
         var1 = DungeonGridDimensions.field_f;
         synchronized (var1) {
-          ChatMessage.field_g = ua.field_a;
+          ChatMessage.field_g = DisplayNameValidationSupport.field_a;
           RaiderDetailsTooltip.field_m = RaiderDetailsTooltip.field_m + 1;
           RaiderSelectionWidget.field_S = ProgressDialog.field_tb;
           SpriteAnimation.field_h = IntrusiveDequeCursor.field_d;

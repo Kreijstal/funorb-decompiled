@@ -250,7 +250,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
           var3 = var2_int + 32;
           var4 = var2_int + 7 * var3;
           SoftwareRasterizer.fillRectangle(this.field_a - 4, this.field_d - 4, 8 + var4, var4 + 8, 0);
-          rp.drawBeveledPanelBorder(8, 2 + var4, (byte) 108, -1 + this.field_a, var4 + 2, DialogMessagePane.field_S, this.field_d - 1);
+          ClientSecureRandomState.drawBeveledPanelBorder(8, 2 + var4, (byte) 108, -1 + this.field_a, var4 + 2, DialogMessagePane.field_S, this.field_d - 1);
           if (this.field_j == null) {
             stackIn_5_0 = this.field_f;
           } else {

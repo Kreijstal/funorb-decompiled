@@ -78,7 +78,7 @@ final class RaidPresentationResources extends WidgetTreeNode {
                   if (0 < var10) {
                     if (var9 >= 31) {
                       var15 = var3 * 64 + var4;
-                      var22.field_B[var15] = mp.bitwiseOr(var14, var13);
+                      var22.field_B[var15] = ClientSoundAndTextSupport.bitwiseOr(var14, var13);
                       decompiledFrameRemainder0 = false;
                     }
                     else {
@@ -112,7 +112,7 @@ final class RaidPresentationResources extends WidgetTreeNode {
                 }
                 if (decompiledFrameRemainder0) {
                   var15Lifetime1 = var3 * 64 + var4;
-                  var22.field_B[var15Lifetime1] = mp.bitwiseOr(var14, var13);
+                  var22.field_B[var15Lifetime1] = ClientSoundAndTextSupport.bitwiseOr(var14, var13);
                 }
               }
             }
@@ -152,13 +152,13 @@ final class RaidPresentationResources extends WidgetTreeNode {
     final static void drawStartupLoadingScreen(java.awt.Canvas param0, int param1) {
         try {
           if (11 == AccountNameAvailabilityValidator.field_n) {
-            to.b(113);
+            ClientOverlayActionSupport.b(113);
           }
           if (param1 != 18131) {
             field_Hb = -115;
           }
           ProgressLookupRequest.a(IsometricDungeonViewport.field_e, RaiderTypeImageButton.field_O, -2958, SoundCache.field_e);
-          ob.drawRasterToCanvas(0, -102, param0, 0);
+          LayeredWidgetTreeNode.drawRasterToCanvas(0, -102, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "g.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }

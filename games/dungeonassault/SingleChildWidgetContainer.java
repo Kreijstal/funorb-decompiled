@@ -323,7 +323,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         try {
           if (param6 != -84) {
             var9 = (Random) null;
-            SingleChildWidgetContainer.a((PackedBitSet) null, (byte) 48, (Random) null);
+            SingleChildWidgetContainer.generateLocalDungeonRooms((PackedBitSet) null, (byte) 48, (Random) null);
           }
           stackIn_7_0 = (null != this.field_D) && (this.field_D.isFocused((byte) 82)) && (this.field_D.handleWheel(param0, param1, param2, param3, param4, param5, (byte) -84));
           return stackIn_7_0;
@@ -424,7 +424,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         }
     }
 
-    final static DungeonTileState[] a(PackedBitSet param0, byte param1, Random param2) {
+    final static DungeonTileState[] generateLocalDungeonRooms(PackedBitSet param0, byte param1, Random param2) {
         int var4 = 0;
         int var7 = 0;
         DungeonTileState[] stackIn_32_0 = null;
@@ -455,18 +455,18 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           DisplayNameAvailabilityCheck.field_g[6] = new DungeonTileState(3);
           DisplayNameAvailabilityCheck.field_g[42] = new DungeonTileState(3);
           DisplayNameAvailabilityCheck.field_g[48] = new DungeonTileState(3);
-          mp.a(param2, CachedSpriteReference.field_d, -127, 0, 2);
-          mp.a(param2, CachedSpriteReference.field_d, -127, 6, 2);
-          mp.a(param2, CachedSpriteReference.field_d, -127, 42, 2);
-          mp.a(param2, CachedSpriteReference.field_d, -128, 48, 2);
-          mp.a(param2, TextLinkRenderer.field_e, -128, 0, 1);
+          ClientSoundAndTextSupport.a(param2, CachedSpriteReference.field_d, -127, 0, 2);
+          ClientSoundAndTextSupport.a(param2, CachedSpriteReference.field_d, -127, 6, 2);
+          ClientSoundAndTextSupport.a(param2, CachedSpriteReference.field_d, -127, 42, 2);
+          ClientSoundAndTextSupport.a(param2, CachedSpriteReference.field_d, -128, 48, 2);
+          ClientSoundAndTextSupport.a(param2, TextLinkRenderer.field_e, -128, 0, 1);
           var3_int = -91 % ((-10 - param1) / 37);
-          mp.a(param2, TextLinkRenderer.field_e, -127, 6, 1);
-          mp.a(param2, TextLinkRenderer.field_e, -128, 42, 1);
-          mp.a(param2, TextLinkRenderer.field_e, -128, 48, 1);
+          ClientSoundAndTextSupport.a(param2, TextLinkRenderer.field_e, -127, 6, 1);
+          ClientSoundAndTextSupport.a(param2, TextLinkRenderer.field_e, -128, 42, 1);
+          ClientSoundAndTextSupport.a(param2, TextLinkRenderer.field_e, -128, 48, 1);
           for (var4 = 0; var4 < 49; var4++) {
             regionExit1: {
-              if (uj.nextBoundedRandomInt(param2, 37, 5) == 0 &&
+              if (BoundedRandomSupport.nextBoundedRandomInt(param2, 37, 5) == 0 &&
                 DisplayNameAvailabilityCheck.field_g[var4].field_a == 0) {
                 var5 = QuickChatPhraseDefinition.getConnectedNeighbourRooms(IntegerListNode.field_o, var4, (byte) 121);
                 var12 = var5;
@@ -488,12 +488,12 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
                       break;
                   }
                 }
-                if (uj.nextBoundedRandomInt(param2, 37, 2) != 0) {
+                if (BoundedRandomSupport.nextBoundedRandomInt(param2, 37, 2) != 0) {
                   var6 = TextLinkRenderer.field_e;
                 } else {
                   var6 = CachedSpriteReference.field_d;
                 }
-                DisplayNameAvailabilityCheck.field_g[var4] = new DungeonTileState(var6[uj.nextBoundedRandomInt(param2, 37, var6.length)]);
+                DisplayNameAvailabilityCheck.field_g[var4] = new DungeonTileState(var6[BoundedRandomSupport.nextBoundedRandomInt(param2, 37, var6.length)]);
               }
             }
           }
@@ -547,7 +547,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         try {
           var4_int = param3.getGroupIdByName(param0, 1000);
           var5 = param3.getFileIdByName(param2, param1, var4_int);
-          stackIn_1_0 = li.loadRgbSpriteFramesById(var4_int, var5, param3, 4);
+          stackIn_1_0 = RaidRankingsQueue.loadRgbSpriteFramesById(var4_int, var5, param3, 4);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

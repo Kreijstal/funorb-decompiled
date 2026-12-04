@@ -72,8 +72,8 @@ final class WeightedLruCache {
         return param0 & param1;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, RgbSprite param5, int param6, int param7, int param8, BitmapFont param9, int param10) {
-        ig.field_a = param6;
+    final static void configureMembershipChoiceFrames(int param0, int param1, int param2, int param3, int param4, RgbSprite param5, int param6, int param7, int param8, BitmapFont param9, int param10) {
+        ColoredTextLineSupport.field_a = param6;
         PlainTextTooltip.field_d = param10;
         PackedBitSet.field_b = param0;
         IntrusiveDeque.field_f = param8;
@@ -228,7 +228,7 @@ final class WeightedLruCache {
         }
     }
 
-    final static boolean a(SocialContactNode param0, int param1, SocialContactNode param2) {
+    final static boolean sortsAfterSocialContact(SocialContactNode param0, int param1, SocialContactNode param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -315,7 +315,7 @@ final class WeightedLruCache {
             var5 = (IntrusiveDeque) null;
             WeightedLruCache.processWidgetPointerInput((IntrusiveDeque) null, true);
           }
-          var6 = to.findTopLevelWidgetAt(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, param0, 0);
+          var6 = ClientOverlayActionSupport.findTopLevelWidgetAt(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, param0, 0);
           var2 = var6;
           if (ProgressDialog.field_ob != var6) {
             if (null != ProgressDialog.field_ob) {
@@ -332,10 +332,10 @@ final class WeightedLruCache {
             if (ChatMessage.field_g == 1) {
               SocketConnector.field_h = SocketConnector.field_h + 1;
               if (DungeonWidgetContainer.field_M == null) {
-                var3 = (rn.field_a - SpriteAnimation.field_h) * (rn.field_a - SpriteAnimation.field_h) + (-RaiderSelectionWidget.field_S + ClientShutdownSupport.field_c) * (-RaiderSelectionWidget.field_S + ClientShutdownSupport.field_c);
+                var3 = (TutorialScrollResources.field_a - SpriteAnimation.field_h) * (TutorialScrollResources.field_a - SpriteAnimation.field_h) + (-RaiderSelectionWidget.field_S + ClientShutdownSupport.field_c) * (-RaiderSelectionWidget.field_S + ClientShutdownSupport.field_c);
                 if (var3 > 5 &&
                   5 < SocketConnector.field_h) {
-                  DungeonWidgetContainer.field_M = pa.field_c;
+                  DungeonWidgetContainer.field_M = AppletSessionContext.field_c;
                 }
               }
               decompiledFrameRemainder0 = (null != DungeonWidgetContainer.field_M);
@@ -349,7 +349,7 @@ final class WeightedLruCache {
                 SocketConnector.field_h >= 5) {
                 DefaultTextWidgetRenderer.field_s = null;
               } else {
-                DefaultTextWidgetRenderer.field_s = pa.field_c;
+                DefaultTextWidgetRenderer.field_s = AppletSessionContext.field_c;
                 if (null != DefaultTextWidgetRenderer.field_s) {
                   DefaultTextWidgetRenderer.field_s.handleWidgetClick(-DefaultTextWidgetRenderer.field_s.field_i + SpriteAnimation.field_h, (byte) -98, -DefaultTextWidgetRenderer.field_s.field_t + RaiderSelectionWidget.field_S);
                   if (var4 != 0) {
@@ -358,7 +358,7 @@ final class WeightedLruCache {
                 }
               }
               DungeonWidgetContainer.field_M = null;
-              pa.field_c = null;
+              AppletSessionContext.field_c = null;
               decompiledSharedTail0 = (var4 != 0);
             }
           }
@@ -366,8 +366,8 @@ final class WeightedLruCache {
             (decompiledSharedTail0)) {
             SocketConnector.field_h = 0;
             ClientShutdownSupport.field_c = SoundCache.field_c;
-            rn.field_a = AchievementIconEntry.field_k;
-            pa.field_c = to.findTopLevelWidgetAt(SoundCache.field_c, AchievementIconEntry.field_k, param0, 0);
+            TutorialScrollResources.field_a = AchievementIconEntry.field_k;
+            AppletSessionContext.field_c = ClientOverlayActionSupport.findTopLevelWidgetAt(SoundCache.field_c, AchievementIconEntry.field_k, param0, 0);
           }
           if (CombatState.field_r != 0 &&
             null != ProgressDialog.field_ob) {

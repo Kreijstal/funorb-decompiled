@@ -51,7 +51,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
     IntroSequenceScreen() {
         String var1 = DequeWidgetContainer.field_E.toUpperCase();
         BinaryBitmapFont var2 = IntrusiveNode.field_c;
-        ModalDialog.field_O = new ob(0L, (WidgetTreeNode) null, (WidgetTreeNode) null, (WidgetTreeNode) null, ClientSocialListSupport.field_i, "");
+        ModalDialog.field_O = new LayeredWidgetTreeNode(0L, (WidgetTreeNode) null, (WidgetTreeNode) null, (WidgetTreeNode) null, ClientSocialListSupport.field_i, "");
         ModalDialog.field_O.field_D = 10;
         ModalDialog.field_O.field_gb = 630 - ModalDialog.field_O.field_Tb.field_L.field_y;
         ModalDialog.field_O.field_ic.field_fb = 16777215;
@@ -63,8 +63,8 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         ModalDialog.field_O.field_ic.field_ob = ModalDialog.field_O.field_Tb.field_L.field_y;
         ModalDialog.field_O.field_Tb.field_ob = ModalDialog.field_O.field_Tb.field_L.field_y;
         ModalDialog.field_O.field_ob = ModalDialog.field_O.field_Tb.field_L.field_y;
-        ub.field_i = new TexturedTitleSprite(IntrusiveNode.field_c, var1, MasteryOrbTheme.field_c);
-        WidgetTreeNode.field_Y = new TexturedTitleSprite(IntrusiveNode.field_c, var1, ml.field_b);
+        DecodedSpritePixelBuffers.field_i = new TexturedTitleSprite(IntrusiveNode.field_c, var1, MasteryOrbTheme.field_c);
+        WidgetTreeNode.field_Y = new TexturedTitleSprite(IntrusiveNode.field_c, var1, RotatedInterfaceArtwork.field_b);
         RaidSetupAndResultsDialog.field_B = false;
     }
 
@@ -116,9 +116,9 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
 
     final void initializeScreen(boolean param0) {
         VolumeAdjustedMusicTrack var3 = (VolumeAdjustedMusicTrack) null;
-        RaidPartySelectionDialog.a((byte) 121, (VolumeAdjustedMusicTrack) null);
+        RaidPartySelectionDialog.transitionMenuMusic((byte) 121, (VolumeAdjustedMusicTrack) null);
         OverheadDungeonViewport.field_g = 256;
-        ub.field_p = 0;
+        DecodedSpritePixelBuffers.field_p = 0;
     }
 
     public static void clearStaticReferences(byte param0) {
@@ -146,18 +146,18 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         } else {
           if (GuestPlayConfirmationForm.field_K.field_w > GuestPlayConfirmationForm.field_K.field_g) {
             SoftwareRasterizer.clearRaster();
-            var2 = -sg.field_b.field_y + 640 >> 1;
-            var3 = -sg.field_b.field_v + 480 >> 1;
-            sg.field_b.draw(var2, var3);
+            var2 = -GouraudTriangleDrawing.field_b.field_y + 640 >> 1;
+            var3 = -GouraudTriangleDrawing.field_b.field_v + 480 >> 1;
+            GouraudTriangleDrawing.field_b.draw(var2, var3);
             if (OverheadDungeonViewport.field_g != 0) {
               SoftwareRasterizer.fillRectangleAlpha(0, 0, 640, 480, 0, OverheadDungeonViewport.field_g);
             }
             ModalDialog.field_O.b(false, 84);
-            (ModalDialog.field_O.field_hb ? WidgetTreeNode.field_Y : ub.field_i).drawAt(ModalDialog.field_O.field_D, 32, ModalDialog.field_O.field_gb + ModalDialog.field_O.field_ob / 2 - WidgetTreeNode.field_Y.field_i / 2);
+            (ModalDialog.field_O.field_hb ? WidgetTreeNode.field_Y : DecodedSpritePixelBuffers.field_i).drawAt(ModalDialog.field_O.field_D, 32, ModalDialog.field_O.field_gb + ModalDialog.field_O.field_ob / 2 - WidgetTreeNode.field_Y.field_i / 2);
           } else {
             GuestPlayConfirmationForm.field_K.drawSlideshowAtTick(-101);
             ModalDialog.field_O.b(false, 125);
-            (!ModalDialog.field_O.field_hb ? ub.field_i : WidgetTreeNode.field_Y).drawAt(ModalDialog.field_O.field_D, 32, -(WidgetTreeNode.field_Y.field_i / 2) + (ModalDialog.field_O.field_ob / 2 + ModalDialog.field_O.field_gb));
+            (!ModalDialog.field_O.field_hb ? DecodedSpritePixelBuffers.field_i : WidgetTreeNode.field_Y).drawAt(ModalDialog.field_O.field_D, 32, -(WidgetTreeNode.field_Y.field_i / 2) + (ModalDialog.field_O.field_ob / 2 + ModalDialog.field_O.field_gb));
           }
         }
     }
@@ -175,7 +175,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
           this.finishIntroSequence(true, 4096);
           return;
         }
-        while (ProxySocketConnector.b((byte) 47)) {
+        while (ProxySocketConnector.pollKeyboardEvent((byte) 47)) {
           if (ProgressUpdateRequest.field_t != 13) {
             continue;
           }
@@ -198,8 +198,8 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
           }
           return;
         }
-        fieldTemp$0 = ub.field_p + 1;
-        ub.field_p = ub.field_p + 1;
+        fieldTemp$0 = DecodedSpritePixelBuffers.field_p + 1;
+        DecodedSpritePixelBuffers.field_p = DecodedSpritePixelBuffers.field_p + 1;
         if (fieldTemp$0 >= 150) {
           OverheadDungeonViewport.field_g = OverheadDungeonViewport.field_g + 8;
           if (OverheadDungeonViewport.field_g >= 256) {
@@ -294,7 +294,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
         GuestPlayConfirmationForm.field_K.field_w = 0;
         var57[4] = 3840;
         RegistrationAgreementPane.a(0.0f, 0.0f, -7788, 0.10000000149011612f, 0.0f);
-        t.transitionMusicWithVolume(1048576, QueuedGameServiceRequest.field_o, false, true);
+        RaidMusicPlayback.transitionMusicWithVolume(1048576, QueuedGameServiceRequest.field_o, false, true);
     }
 
     final static void detachKeyboardInput(java.awt.Component param0, int param1) {

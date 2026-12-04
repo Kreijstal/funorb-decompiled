@@ -180,7 +180,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
                       if (ResizableModalDialog.isSignedDecimalInteger((CharSequence) ((Object) var4), 10) &&
-                        !(ri.parseSignedDecimalInt((byte) 96, (CharSequence) ((Object) var4)) >= 10)) {
+                        !(AccountNameResponses.parseSignedDecimalInt((byte) 96, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage((byte) -112, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
                       }
@@ -370,7 +370,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          rn.field_b = false;
+          TutorialScrollResources.field_b = false;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -470,7 +470,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           AwtRasterBuffer.field_h.addFocusListener((java.awt.event.FocusListener) (this));
           AwtRasterBuffer.field_h.requestFocus();
           DungeonWidget.field_o = true;
-          rn.field_b = true;
+          TutorialScrollResources.field_b = true;
           LinearSliderRenderer.field_d = true;
           FixedPointVector3.field_a = false;
           if (param0 < 111) {
@@ -522,7 +522,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 if (var2.width < OverheadDungeonViewport.field_h) {
                   return;
                 }
-                if (var2.height < sl.field_d) {
+                if (var2.height < MembershipStartupResources.field_d) {
                   return;
                 }
               }
@@ -564,7 +564,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           ArchiveChecksumSupport.field_d = 1 + ArchiveChecksumSupport.field_d & 31;
           var6 = this;
           synchronized (var6) {
-            DungeonWidget.field_o = rn.field_b;
+            DungeonWidget.field_o = TutorialScrollResources.field_b;
           }
           this.updateGameTick(-100);
           return;
@@ -584,7 +584,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         String stackIn_6_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          rn.field_b = true;
+          TutorialScrollResources.field_b = true;
           LinearSliderRenderer.field_d = true;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -663,11 +663,11 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             ClientFrameRateCounter.field_a = (32000 + (var6_int >> 1)) / var6_int;
           }
           DungeonWidgetContainer.field_K = 31 & DungeonWidgetContainer.field_K + 1;
-          fieldTemp$1 = sb.field_b;
-          sb.field_b = sb.field_b + 1;
+          fieldTemp$1 = SpriteDecodeBufferCleanup.field_b;
+          SpriteDecodeBufferCleanup.field_b = SpriteDecodeBufferCleanup.field_b + 1;
           if (fieldTemp$1 > 50) {
             LinearSliderRenderer.field_d = true;
-            sb.field_b = sb.field_b - 50;
+            SpriteDecodeBufferCleanup.field_b = SpriteDecodeBufferCleanup.field_b - 50;
             AwtRasterBuffer.field_h.setSize(DualLinkDeque.field_d, WeightedLruCache.field_d);
             AwtRasterBuffer.field_h.setVisible(true);
             if (null != QuickChatParameterType.field_d &&
@@ -829,7 +829,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                 return;
               }
               WeightedLruCache.field_d = param3;
-              sl.field_d = param3;
+              MembershipStartupResources.field_d = param3;
               CheckboxWidget.field_L = 0;
               DualLinkDeque.field_d = param4;
               OverheadDungeonViewport.field_h = param4;

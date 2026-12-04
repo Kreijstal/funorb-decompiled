@@ -56,7 +56,7 @@ final class MenuSelectionInput {
     }
 
     final static void selectLocalizedLoadingText(int param0, int param1) {
-        to.field_g = ResizableModalDialog.field_cb[param0];
+        ClientOverlayActionSupport.field_g = ResizableModalDialog.field_cb[param0];
         if (param1 != -5) {
           return;
         }
@@ -196,9 +196,9 @@ final class MenuSelectionInput {
             var3_int = KeyboardInput.wrapBalancedText(OverlayActionState.field_c, (byte) 96, DungeonRoomPreviewState.field_e, IntrusiveNodeHashTable.field_l, DelegatingCanvas.field_k);
             var4 = var3_int + 3;
             DungeonRaidScreen.field_A = new String[var4];
-            to.field_c = new int[var4];
+            ClientOverlayActionSupport.field_c = new int[var4];
             for (var5 = 0; var5 < var4; var5++) {
-              to.field_c[var5] = -1;
+              ClientOverlayActionSupport.field_c[var5] = -1;
             }
             OverlayActionState.field_g = new int[2];
             for (var5 = 0; var3_int > var5; var5++) {
@@ -206,18 +206,18 @@ final class MenuSelectionInput {
             }
             DungeonRaidScreen.field_A[var4 - 3] = "";
             DungeonRaidScreen.field_A[var4 - 2] = ClientScreenTransitionState.field_a;
-            to.field_c[var4 - 2] = 0;
+            ClientOverlayActionSupport.field_c[var4 - 2] = 0;
             OverlayActionState.field_g[0] = 4;
             DungeonRaidScreen.field_A[-1 + var4] = GameSocketState.field_b;
-            to.field_c[var4 - 1] = 1;
+            ClientOverlayActionSupport.field_c[var4 - 1] = 1;
             OverlayActionState.field_g[1] = 5;
           } else if (AccountNameAvailabilityValidator.field_t == 1) {
             var3_int = KeyboardInput.wrapBalancedText(OverlayActionState.field_c, (byte) -114, DungeonRoomPreviewState.field_e, IntrusiveNodeHashTable.field_l, DelegatingCanvas.field_k);
             var4 = var3_int + 2;
-            to.field_c = new int[var4];
+            ClientOverlayActionSupport.field_c = new int[var4];
             DungeonRaidScreen.field_A = new String[var4];
             for (var5 = 0; var4 > var5; var5++) {
-              to.field_c[var5] = -1;
+              ClientOverlayActionSupport.field_c[var5] = -1;
             }
             OverlayActionState.field_g = new int[1];
             for (var5 = 0; var5 < var3_int; var5++) {
@@ -225,7 +225,7 @@ final class MenuSelectionInput {
             }
             DungeonRaidScreen.field_A[-2 + var4] = "";
             DungeonRaidScreen.field_A[var4 - 1] = GameSocketState.field_b;
-            to.field_c[var4 - 1] = 0;
+            ClientOverlayActionSupport.field_c[var4 - 1] = 0;
             OverlayActionState.field_g[0] = 5;
           } else if (AccountNameAvailabilityValidator.field_t != 2) {
             if (AccountNameAvailabilityValidator.field_t == 3) {
@@ -236,9 +236,9 @@ final class MenuSelectionInput {
               }
               var4 = 2 + var3_int;
               DungeonRaidScreen.field_A = new String[var4];
-              to.field_c = new int[var4];
+              ClientOverlayActionSupport.field_c = new int[var4];
               for (var5 = 0; var5 < var4; var5++) {
-                to.field_c[var5] = -1;
+                ClientOverlayActionSupport.field_c[var5] = -1;
               }
               OverlayActionState.field_g = new int[1];
               for (var5 = 0; var3_int > var5; var5++) {
@@ -246,15 +246,15 @@ final class MenuSelectionInput {
               }
               DungeonRaidScreen.field_A[var4 - 2] = "";
               DungeonRaidScreen.field_A[-1 + var4] = GameSocketState.field_b;
-              to.field_c[-1 + var4] = 0;
+              ClientOverlayActionSupport.field_c[-1 + var4] = 0;
               OverlayActionState.field_g[0] = 5;
             } else if (AccountNameAvailabilityValidator.field_t == 4) {
               var3_int = KeyboardInput.wrapBalancedText(OverlayActionState.field_c, (byte) 101, DungeonRoomPreviewState.field_e, IntrusiveNodeHashTable.field_l, FixedPointCosineLookup.field_b);
               var4 = var3_int + 2;
-              to.field_c = new int[var4];
+              ClientOverlayActionSupport.field_c = new int[var4];
               DungeonRaidScreen.field_A = new String[var4];
               for (var5 = 0; var5 < var4; var5++) {
-                to.field_c[var5] = -1;
+                ClientOverlayActionSupport.field_c[var5] = -1;
               }
               OverlayActionState.field_g = new int[1];
               for (var5 = 0; var5 < var3_int; var5++) {
@@ -262,7 +262,7 @@ final class MenuSelectionInput {
               }
               DungeonRaidScreen.field_A[var4 - 2] = "";
               DungeonRaidScreen.field_A[var4 - 1] = GameSocketState.field_b;
-              to.field_c[var4 - 1] = 0;
+              ClientOverlayActionSupport.field_c[var4 - 1] = 0;
               OverlayActionState.field_g[0] = 5;
             } else {
               if (AccountNameAvailabilityValidator.field_t != 5) {
@@ -270,10 +270,10 @@ final class MenuSelectionInput {
               }
               var3_int = KeyboardInput.wrapBalancedText(OverlayActionState.field_c, (byte) -68, DungeonRoomPreviewState.field_e, IntrusiveNodeHashTable.field_l, SecondaryNodeDequeIterator.field_g);
               var4 = 3 + var3_int;
-              to.field_c = new int[var4];
+              ClientOverlayActionSupport.field_c = new int[var4];
               DungeonRaidScreen.field_A = new String[var4];
               for (var5 = 0; var4 > var5; var5++) {
-                to.field_c[var5] = -1;
+                ClientOverlayActionSupport.field_c[var5] = -1;
               }
               OverlayActionState.field_g = new int[2];
               for (var5 = 0; var3_int > var5; var5++) {
@@ -281,10 +281,10 @@ final class MenuSelectionInput {
               }
               DungeonRaidScreen.field_A[var4 - 3] = "";
               DungeonRaidScreen.field_A[-2 + var4] = RaiderDetailsTooltip.field_j;
-              to.field_c[var4 - 2] = 0;
+              ClientOverlayActionSupport.field_c[var4 - 2] = 0;
               OverlayActionState.field_g[0] = 3;
               DungeonRaidScreen.field_A[-1 + var4] = GameSocketState.field_b;
-              to.field_c[-1 + var4] = 1;
+              ClientOverlayActionSupport.field_c[-1 + var4] = 1;
               OverlayActionState.field_g[1] = 5;
             }
           } else {
@@ -334,18 +334,18 @@ final class MenuSelectionInput {
             var6 = stackIn_35_0;
             var7 = var6 + (7 + var5);
             DungeonRaidScreen.field_A = new String[var7];
-            to.field_c = new int[var7];
+            ClientOverlayActionSupport.field_c = new int[var7];
             for (var8 = 0; var7 > var8; var8++) {
-              to.field_c[var8] = -1;
+              ClientOverlayActionSupport.field_c[var8] = -1;
             }
-            to.field_c[1] = 0;
+            ClientOverlayActionSupport.field_c[1] = 0;
             DungeonRaidScreen.field_A[0] = HighscorePlayerNameRecord.field_b;
             OverlayActionState.field_g = new int[2];
             DungeonRaidScreen.field_A[1] = IndexedParticleEmitter.field_l;
             DungeonRaidScreen.field_A[5] = "";
             OverlayActionState.field_g[0] = 5;
             DungeonRaidScreen.field_A[2] = ConnectionStage.field_c;
-            to.field_c[3] = 1;
+            ClientOverlayActionSupport.field_c[3] = 1;
             DungeonRaidScreen.field_A[3] = FixedPointCosineLookup.field_d;
             OverlayActionState.field_g[1] = 2;
             DungeonRaidScreen.field_A[4] = BoundedRandomAccessFile.field_e;
@@ -360,7 +360,7 @@ final class MenuSelectionInput {
               stackIn_42_0[stackIn_42_1] = stackIn_43_2;
             }
             DungeonRaidScreen.field_A[6 + var5] = null;
-            to.field_c[6 + var5] = -2;
+            ClientOverlayActionSupport.field_c[6 + var5] = -2;
             for (var8Lifetime3 = 0; var6 > var8Lifetime3; var8Lifetime3++) {
               stackIn_47_0 = DungeonRaidScreen.field_A;
               stackIn_47_1 = 7 - (-var5 - var8Lifetime3);
@@ -382,7 +382,7 @@ final class MenuSelectionInput {
             field_e = (String) null;
           }
           while (var4Lifetime1 < DungeonRaidScreen.field_A.length) {
-            stackIn_93_0 = !(to.field_c[var4Lifetime1] < 0);
+            stackIn_93_0 = !(ClientOverlayActionSupport.field_c[var4Lifetime1] < 0);
             var5Lifetime1 = KeyboardInput.measureMenuTextWidth(stackIn_93_0, DungeonRaidScreen.field_A[var4Lifetime1], param2 ^ 30632);
             if (var5Lifetime1 > var3_intLifetime1) {
               var3_intLifetime1 = var5Lifetime1;
@@ -413,7 +413,7 @@ final class MenuSelectionInput {
           GlowingOrbAnimation.field_b = -(var3_intLifetime1 >> 1) + PasswordValidator.field_r;
           for (var4Lifetime2 = 0; DungeonRaidScreen.field_A.length > var4Lifetime2; var4Lifetime2++) {
             stackIn_114_0 = DialControlRenderer.field_d;
-            if (to.field_c[var4Lifetime2] < 0) {
+            if (ClientOverlayActionSupport.field_c[var4Lifetime2] < 0) {
               stackIn_115_1 = MasteryOrbTheme.field_a;
             } else {
               stackIn_115_1 = HighscorePlayerNameRecord.field_g;
@@ -425,7 +425,7 @@ final class MenuSelectionInput {
           var4Lifetime3 = 0;
           var5Lifetime3 = ClientSocialListSupport.field_c;
           while (DungeonRaidScreen.field_A.length > var4Lifetime3) {
-            var6Lifetime1 = to.field_c[var4Lifetime3];
+            var6Lifetime1 = ClientOverlayActionSupport.field_c[var4Lifetime3];
             if (0 <= var6Lifetime1) {
               var7Lifetime2 = KeyboardInput.measureMenuTextWidth(true, DungeonRaidScreen.field_A[var4Lifetime3], param2 ^ 30632);
               var8Lifetime1 = -(var7Lifetime2 >> 1) + PasswordValidator.field_r;

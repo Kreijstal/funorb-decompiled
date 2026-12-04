@@ -96,7 +96,7 @@ final class PackedBitSet {
           if (DungeonViewSettings.nameContainsPasswordOrReverse(param0, param2 ^ -83, param1)) {
             return false;
           }
-          if (uo.containsNameOrReverseWithoutUnderscores((byte) -56, param0, param1)) {
+          if (CachedResourceArchiveFactory.containsNameOrReverseWithoutUnderscores((byte) -56, param0, param1)) {
             return false;
           }
           if (param2 == -83) {
@@ -138,7 +138,7 @@ final class PackedBitSet {
     }
 
     final void setBit(int param0, int param1) {
-        this.field_f[param0 >> 5] = mp.bitwiseOr(this.field_f[param0 >> 5], 1 << ChatMessageBuffer.bitwiseAnd(31, param0));
+        this.field_f[param0 >> 5] = ClientSoundAndTextSupport.bitwiseOr(this.field_f[param0 >> 5], 1 << ChatMessageBuffer.bitwiseAnd(31, param0));
         if (param1 < -59) {
           return;
         }

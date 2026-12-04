@@ -31,7 +31,7 @@ final class RaidPartySelectionState {
         if (param3 != -31) {
           field_e = (String[]) null;
         }
-        return uo.createCachedResourceArchive(param0, param4, param1, param2, 27847, false);
+        return CachedResourceArchiveFactory.createCachedResourceArchive(param0, param4, param1, param2, 27847, false);
     }
 
     public static void clearStaticReferences(boolean param0) {

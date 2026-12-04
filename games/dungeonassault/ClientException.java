@@ -50,7 +50,7 @@ final class ClientException extends RuntimeException {
           DefaultWidgetThemeAccess.clearMeshDepthBucketCounts(0);
           if (param4.field_w > 0 &&
             param4.field_y != null) {
-            uf.clearMeshPriorityCounts(28);
+            MeshPriorityBucketSupport.clearMeshPriorityCounts(28);
           }
           EmailValidationError.field_c = 0;
           var8 = 0;
@@ -156,7 +156,7 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static long a(int param0) {
+    final static long getElapsedClientMillis(int param0) {
         RuntimeException var1 = null;
         long stackIn_2_0 = 0L;
         long stackIn_4_0 = 0L;
@@ -179,11 +179,11 @@ final class ClientException extends RuntimeException {
         field_a = null;
         field_b = null;
         if (param0 != -30719) {
-          ClientException.a(-59);
+          ClientException.getElapsedClientMillis(-59);
         }
     }
 
-    final static void a(LoginCredentials param0, boolean param1, byte param2, int param3, boolean param4) {
+    final static void writeLoginHandshakePacket(LoginCredentials param0, boolean param1, byte param2, int param3, boolean param4) {
         RuntimeException stackIn_35_0 = null;
         StringBuilder stackIn_35_1 = null;
         String stackIn_36_2 = null;
@@ -195,16 +195,16 @@ final class ClientException extends RuntimeException {
         try {
           OverlayActionState.field_f[0] = ArchiveLoadStep.field_i.nextInt();
           OverlayActionState.field_f[1] = ArchiveLoadStep.field_i.nextInt();
-          ta.field_c.position = 0;
+          GameRequestBuffers.field_c.position = 0;
           OverlayActionState.field_f[2] = (int)(DungeonSoundEffectPlayback.field_j >> 32);
           OverlayActionState.field_f[3] = (int)DungeonSoundEffectPlayback.field_j;
-          ta.field_c.writeInt((byte) 63, OverlayActionState.field_f[0]);
-          ta.field_c.writeInt((byte) 63, OverlayActionState.field_f[1]);
-          ta.field_c.writeInt((byte) 63, OverlayActionState.field_f[2]);
-          ta.field_c.writeInt((byte) 63, OverlayActionState.field_f[3]);
-          mf.appendCachedClientSeed(-30463, ta.field_c);
-          ta.field_c.writeShort(param3, -112);
-          param0.writeLoginCredentials(ta.field_c, (byte) -79);
+          GameRequestBuffers.field_c.writeInt((byte) 63, OverlayActionState.field_f[0]);
+          GameRequestBuffers.field_c.writeInt((byte) 63, OverlayActionState.field_f[1]);
+          GameRequestBuffers.field_c.writeInt((byte) 63, OverlayActionState.field_f[2]);
+          GameRequestBuffers.field_c.writeInt((byte) 63, OverlayActionState.field_f[3]);
+          DungeonMaskArtwork.appendCachedClientSeed(-30463, GameRequestBuffers.field_c);
+          GameRequestBuffers.field_c.writeShort(param3, -112);
+          param0.writeLoginCredentials(GameRequestBuffers.field_c, (byte) -79);
           DungeonRoomType.field_B.position = 0;
           if (param4) {
             DungeonRoomType.field_B.writeByte(6, 18);
@@ -221,7 +221,7 @@ final class ClientException extends RuntimeException {
           DungeonRoomType.field_B.writeInt((byte) 63, ChatMessage.field_c);
           DungeonRoomType.field_B.writeLong(58, LoginPanel.field_Q);
           var6 = 0;
-          if (ld.field_g) {
+          if (DungeonPreviewSelection.field_g) {
             var6 = var6 | 1;
           }
           if (SoundEffectHandle.field_j) {
@@ -234,7 +234,7 @@ final class ClientException extends RuntimeException {
             var6 = var6 | 16;
           }
           DungeonRoomType.field_B.writeByte(6, var6);
-          var7 = oj.readSavedAppletSettings(DebouncedFieldValidator.c(true), (byte) 98);
+          var7 = MenuTextAndBackdropSupport.readSavedAppletSettings(DebouncedFieldValidator.c(true), (byte) 98);
           if (null == var7) {
             var7 = "";
           }
@@ -242,9 +242,9 @@ final class ClientException extends RuntimeException {
           if (null != VerticalScrollbar.field_E) {
             DungeonRoomType.field_B.writePrefixedString(2, VerticalScrollbar.field_E);
           }
-          MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, MembershipBenefitsResources.field_c, (byte) -114, ta.field_c);
+          MusicPatchEnvelope.a(DungeonRoomType.field_B, DungeonAssetInitialization.field_d, MembershipBenefitsResources.field_c, (byte) -114, GameRequestBuffers.field_c);
           DungeonRoomType.field_B.backpatchShortLength(-var5_int + DungeonRoomType.field_B.position, 1);
-          op.a(0, -1);
+          AccountCreationService.a(0, -1);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

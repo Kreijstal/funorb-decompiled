@@ -71,7 +71,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                 if (null == RegistrationAgreementPane.field_R) {
                                   var4 = param2 ? 1 : 0;
                                   AsyncUrlDownload.field_d = false;
-                                  IntegerListNode.a(320, IntrusiveNode.field_c.field_N, IntrusiveNode.field_c, true, var4 != 0, 8, 240, 2, 8, IntrusiveNode.field_c.field_E + IntrusiveNode.field_c.field_N, (RgbSprite[]) null, (RgbSprite[]) null);
+                                  IntegerListNode.configureStartupInterface(320, IntrusiveNode.field_c.field_N, IntrusiveNode.field_c, true, var4 != 0, 8, 240, 2, 8, IntrusiveNode.field_c.field_E + IntrusiveNode.field_c.field_N, (RgbSprite[]) null, (RgbSprite[]) null);
                                   if (null != RegistrationAgreementPane.field_R) {
                                     SavedRasterState.field_A.requestCursorVisibility((java.awt.Component) ((Object) RegistrationAgreementPane.field_R), (byte) 101, false);
                                   }
@@ -81,7 +81,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                               } else {
                                 if (11 == var4) {
                                   if (null != CurrentRaidView.field_e) {
-                                    AccountRequestState.a((byte) 37);
+                                    AccountRequestState.clearScreenWipeTransition((byte) 37);
                                     if (CurrentRaidView.field_e != null) {
                                       CurrentRaidView.field_e.leaveRaidScreen(17158, param2);
                                       DungeonRoomDefinitions.field_f = true;
@@ -125,7 +125,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                               stackIn_67_0 = (!FixedPointVector3.a(false)) ? 0 : 12;
                                               DungeonImageButton.switchDungeonScreen(stackIn_67_0, 0, -3, false);
                                             } else {
-                                              GlowingOrbAnimation.field_f[Bzip2State.field_z].field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(ub.field_k.toUpperCase(), ub.field_r, uo.field_e.toUpperCase(), RaiderSelectionWidget.field_X, 0));
+                                              GlowingOrbAnimation.field_f[Bzip2State.field_z].field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(DecodedSpritePixelBuffers.field_k.toUpperCase(), DecodedSpritePixelBuffers.field_r, CachedResourceArchiveFactory.field_e.toUpperCase(), RaiderSelectionWidget.field_X, 0));
                                             }
                                           }
                                         }
@@ -138,10 +138,10 @@ final class AchievementIconEntry extends IntrusiveNode {
                                   } else {
                                     if (ClientScreenTransitionState.field_b == 10) {
                                       var9 = (String) null;
-                                      CurrentRaidView.a((String) null, 24, 9);
+                                      CurrentRaidView.setLoadingPhase((String) null, 24, 9);
                                     } else {
                                       if (ClientScreenTransitionState.field_b == 8) {
-                                        CurrentRaidView.a(RichTextWidget.field_Q, 95, ClientScreenTransitionState.field_b);
+                                        CurrentRaidView.setLoadingPhase(RichTextWidget.field_Q, 95, ClientScreenTransitionState.field_b);
                                       }
                                     }
                                   }
@@ -308,7 +308,7 @@ final class AchievementIconEntry extends IntrusiveNode {
           if (!param0) {
             return 0;
           }
-          DungeonSoundEffectPlayback.field_i.updatePointerSelection(param1 ^ 7718, DungeonBuilderInterfaceSupport.a(SoundCache.field_c, field_k, param1 ^ -19), DungeonBuilderInterfaceSupport.a(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, 1));
+          DungeonSoundEffectPlayback.field_i.updatePointerSelection(param1 ^ 7718, DungeonBuilderInterfaceSupport.findMembershipButtonAt(SoundCache.field_c, field_k, param1 ^ -19), DungeonBuilderInterfaceSupport.findMembershipButtonAt(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, 1));
           if (DungeonSoundEffectPlayback.field_i.isActivationRequested(50)) {
             if (DungeonSoundEffectPlayback.field_i.field_b == 0) {
               stackIn_64_0 = 3;
@@ -320,7 +320,7 @@ final class AchievementIconEntry extends IntrusiveNode {
             }
           }
           while (true) {
-            if (!ProxySocketConnector.b((byte) 47)) {
+            if (!ProxySocketConnector.pollKeyboardEvent((byte) 47)) {
               stackIn_84_0 = 0;
               return stackIn_84_0;
             }
@@ -355,7 +355,7 @@ final class AchievementIconEntry extends IntrusiveNode {
           var2 = ProgressDialog.field_ob;
           if (var2 != null &&
             var2.field_n != null) {
-            uj.a(var2.field_n, 95);
+            BoundedRandomSupport.a(var2.field_n, 95);
           }
           if (DebouncedFieldValidator.field_e != null &&
             TutorialMessagePage.field_h == 20 &&

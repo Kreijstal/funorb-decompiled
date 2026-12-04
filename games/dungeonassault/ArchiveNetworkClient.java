@@ -40,7 +40,7 @@ abstract class ArchiveNetworkClient {
         field_l = null;
     }
 
-    final static RgbSprite[] a(int param0, boolean param1, int param2, int param3) {
+    final static RgbSprite[] createOnePixelBorderFrame(int param0, boolean param1, int param2, int param3) {
         if (param1) {
           return (RgbSprite[]) null;
         }

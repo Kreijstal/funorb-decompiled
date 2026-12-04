@@ -15,12 +15,12 @@ final class NetworkArchiveRequest extends ArchiveRequest {
         }
     }
 
-    final static String e(int param0) {
+    final static String getActiveAccountPassword(int param0) {
         if (WhirlpoolHasher.field_i == DelegatingCanvas.field_f) {
           return AccountCreationFlow.field_d;
         }
         if (param0 != 7142) {
-          NetworkArchiveRequest.e(-19);
+          NetworkArchiveRequest.getActiveAccountPassword(-19);
           return FullscreenFocusCanvas.field_i;
         }
         return FullscreenFocusCanvas.field_i;
@@ -52,7 +52,7 @@ final class NetworkArchiveRequest extends ArchiveRequest {
           var2 = new AccountServiceResult(false);
           var2.suggestions = args;
           if (param1 != 8082) {
-            NetworkArchiveRequest.e(7);
+            NetworkArchiveRequest.getActiveAccountPassword(7);
           }
           stackIn_3_0 = var2;
           return stackIn_3_0;

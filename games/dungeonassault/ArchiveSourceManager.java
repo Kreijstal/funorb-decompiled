@@ -129,7 +129,7 @@ final class ArchiveSourceManager {
         if (65 != var5.length) {
           throw new RuntimeException();
         }
-        var15 = rn.whirlpoolDigest(-5 + (var10.position - var13.length), 5, 8, var10.payload);
+        var15 = TutorialScrollResources.whirlpoolDigest(-5 + (var10.position - var13.length), 5, 8, var10.payload);
         for (var7 = 0; var7 < 64; var7++) {
           if (var5[var7 + 1] != var15[var7]) {
             throw new RuntimeException();
@@ -204,7 +204,7 @@ final class ArchiveSourceManager {
         this(param0, param1, (java.math.BigInteger) null, (java.math.BigInteger) null);
     }
 
-    final static void a(byte param0, int param1, int param2, RgbSprite param3, int param4, int param5) {
+    final static void tileSpriteInClippedRectangle(byte param0, int param1, int param2, RgbSprite param3, int param4, int param5) {
         int var6_int = 0;
         int var7 = 0;
         int var8 = DungeonAssault.field_K;

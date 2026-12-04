@@ -454,7 +454,7 @@ final class AsyncUrlDownload implements Runnable {
 
     final static String b(int param0) {
         if (~CheckboxRenderer.field_c > param0) {
-          return to.field_g;
+          return ClientOverlayActionSupport.field_g;
         }
         if (GuestPlayConfirmationForm.field_U != null) {
           if (!GuestPlayConfirmationForm.field_U.ensureIndexLoaded(-14354)) {
@@ -472,7 +472,7 @@ final class AsyncUrlDownload implements Runnable {
           return ModalDialog.field_L;
         }
         if (!GameAppletShell.field_b.tryLoadGroupByName(false, "commonui")) {
-          return mp.field_c + " - " + GameAppletShell.field_b.getGroupLoadPercentByName("commonui", param0 ^ 2) + "%";
+          return ClientSoundAndTextSupport.field_c + " - " + GameAppletShell.field_b.getGroupLoadPercentByName("commonui", param0 ^ 2) + "%";
         }
         if (!DungeonGridDimensions.field_b.ensureIndexLoaded(param0 - 14351)) {
           return NanoFrameTimer.field_m;

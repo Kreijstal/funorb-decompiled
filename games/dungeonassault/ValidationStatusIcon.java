@@ -102,2988 +102,2988 @@ final class ValidationStatusIcon extends InteractiveWidget {
             }
             void loadLoginLobbyAndChatText() throws java.lang.RuntimeException {
                 ArchiveNetworkClient.field_b = param1;
-                var2 = rp.readNamedGameTextBytes("loginm3", param0 ^ -27018);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loginm3", param0 ^ -27018);
                 if (var2 != null) {
                   ClientWidgetTheme.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loginm2", 45);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loginm2", 45);
                 if (null != var2) {
                   RaiderDetailsTooltip.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loginm1", 100);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loginm1", 100);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("idlemessage20min", param0 + 27178);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("idlemessage20min", param0 + 27178);
                 if (null != var2) {
                   ResizableModalDialog.field_V = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("error_js5crc", param0 ^ -27057);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("error_js5crc", param0 ^ -27057);
                 if (var2 != null) {
                   InteractiveWidget.field_D = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("error_js5io", 116);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("error_js5io", 116);
                 if (var2 != null) {
                   OverheadDungeonViewport.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("error_js5connect_full", 111);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("error_js5connect_full", 111);
                 if (var2 != null) {
                   ChatHistory.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("error_js5connect", 124);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("error_js5connect", 124);
                 if (null != var2) {
                   ClientException.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_gameupdated", 73);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_gameupdated", 73);
                 if (var2 != null) {
                   ScrollableWidgetContainer.field_W = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_unable", 70);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_unable", 70);
                 if (var2 != null) {
                   DebouncedFieldValidator.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_ineligible", 70);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_ineligible", 70);
                 if (null != var2) {
                   LinearSliderRenderer.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("usernameprompt", 110);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("usernameprompt", 110);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("passwordprompt", 115);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("passwordprompt", 115);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("andagainprompt", param0 + 27214);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("andagainprompt", param0 + 27214);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ticketing_read", 53);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ticketing_read", 53);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ticketing_ignore", 122);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ticketing_ignore", 122);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ticketing_oneunread", 79);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ticketing_oneunread", 79);
                 if (null != var2) {
                   WidgetTransitionPhase.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ticketing_xunread", 127);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ticketing_xunread", 127);
                 if (var2 != null) {
                   AchievementIconEntry.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ticketing_gotowebsite", param0 + 27194);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ticketing_gotowebsite", param0 + 27194);
                 if (null != var2) {
                   ArchiveProvider.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ticketing_waitingformessages", 67);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ticketing_waitingformessages", 67);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_on", 67);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_on", 67);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_friends", 51);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_friends", 51);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_off", param0 ^ -27010);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_off", param0 ^ -27010);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_lobby", 88);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_lobby", 88);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_public", param0 + 27141);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_public", param0 + 27141);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_ignore", param0 ^ -27012);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_ignore", param0 ^ -27012);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_tips", 117);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_tips", 117);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_game", 76);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_game", 76);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_private", 49);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_private", 49);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_x_entered_game", 106);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_x_entered_game", 106);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_x_joined_your_game", 120);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_x_joined_your_game", 120);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_x_entered_other_game", param0 ^ -27060);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_x_entered_other_game", param0 ^ -27060);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_x_left_lobby", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_x_left_lobby", 126);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_x_lost_con", 99);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_x_lost_con", 99);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_x_cannot_join_full", 84);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_x_cannot_join_full", 84);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_x_cannot_join_inprogress", 102);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_x_cannot_join_inprogress", 102);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_x_declined_invite", param0 ^ -27129);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_x_declined_invite", param0 ^ -27129);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_x_withdrew_request", 96);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_x_withdrew_request", 96);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_x_removed", 79);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_x_removed", 79);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_x_dropped_out", 48);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_x_dropped_out", 48);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_entered_other_game", 124);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_entered_other_game", 124);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_game_is_full", 66);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_game_is_full", 66);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_game_has_started", 57);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_game_has_started", 57);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_you_declined_invite", 88);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_you_declined_invite", 88);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_invite_withdrawn", param0 ^ -27044);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_invite_withdrawn", param0 ^ -27044);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_request_declined", 74);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_request_declined", 74);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_request_withdrawn", 70);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_request_withdrawn", 70);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_all_players_have_left", 104);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_all_players_have_left", 104);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_lobby_name", 44);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_lobby_name", 44);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_lobby_rating", 119);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_lobby_rating", 119);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_lobby_friend_add", 127);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_lobby_friend_add", 127);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_lobby_friend_rm", 63);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_lobby_friend_rm", 63);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_lobby_name_add", param0 + 27129);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_lobby_name_add", param0 + 27129);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_lobby_name_rm", 49);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_lobby_name_rm", 49);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_lobby_location", 120);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_lobby_location", 120);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gamelist_all_games", 46);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gamelist_all_games", 46);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gamelist_status", 122);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gamelist_status", 122);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gamelist_owner", 72);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gamelist_owner", 72);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gamelist_players", param0 + 27212);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gamelist_players", param0 + 27212);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gamelist_avg_rating", 115);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gamelist_avg_rating", 115);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gamelist_options", 46);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gamelist_options", 46);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gamelist_elapsed_time", 47);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gamelist_elapsed_time", 47);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_play_rated", 63);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_play_rated", 63);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_create_unrated", 55);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_create_unrated", 55);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_options", 76);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_options", 76);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_options_whocanjoin", 118);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_options_whocanjoin", 118);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_options_players", 46);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_options_players", 46);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_options_dontmind", 66);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_options_dontmind", 66);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_options_allow_spectate", 84);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_options_allow_spectate", 84);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 if (param0 != -27088) {
                   ValidationStatusIcon.exitFullscreenFrame((PlatformTaskDispatcher) null, 86, (java.awt.Frame) null);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_options_ratedgametype", 120);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_options_ratedgametype", 120);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("yes", param0 + 27147);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("yes", param0 + 27147);
                 if (var2 != null) {
-                  mp.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ClientSoundAndTextSupport.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("no", 69);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("no", 69);
                 if (var2 != null) {
                   SocketConnector.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_invite_players", 105);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_invite_players", 105);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("close", 107);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("close", 107);
                 if (var2 != null) {
                   MeshRenderTables.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("add_x_to_friends", 64);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("add_x_to_friends", 64);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("add_x_to_ignore", 93);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("add_x_to_ignore", 93);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rm_x_from_friends", 98);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rm_x_from_friends", 98);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rm_x_from_ignore", 116);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rm_x_from_ignore", 116);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("send_pm_to_x", 75);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("send_pm_to_x", 75);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("send_qc_to_x", 95);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("send_qc_to_x", 95);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("send_pm", 49);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("send_pm", 49);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("invite_accept_xs_game", 44);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("invite_accept_xs_game", 44);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("invite_decline_xs_game", 79);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("invite_decline_xs_game", 79);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("join_xs_game", 117);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("join_xs_game", 117);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("join_request_xs_game", param0 ^ -27061);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("join_request_xs_game", param0 ^ -27061);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("join_withdraw_request_xs_game", 77);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("join_withdraw_request_xs_game", 77);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gameopt_kick_x_from_this_game", 104);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gameopt_kick_x_from_this_game", 104);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gameopt_withdraw_invite_to_x", 127);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gameopt_withdraw_invite_to_x", 127);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gameopt_accept_x_into_game", 79);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gameopt_accept_x_into_game", 79);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gameopt_reject_x_from_game", 41);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gameopt_reject_x_from_game", 41);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_gameopt_invite_x_to_game", 118);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_gameopt_invite_x_to_game", 118);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("report_x_for_abuse", 54);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("report_x_for_abuse", 54);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unable_to_send_message_password_a", param0 + 27168);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unable_to_send_message_password_a", param0 + 27168);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unable_to_send_message_password_b", param0 + 27205);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unable_to_send_message_password_b", param0 + 27205);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_lobby_show_all", 50);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_lobby_show_all", 50);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_lobby_friends_only", 55);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_lobby_friends_only", 55);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_lobby_friends", 119);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_lobby_friends", 119);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_lobby_hide", param0 + 27199);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_lobby_hide", param0 + 27199);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_game_show_all", 68);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_game_show_all", 68);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_game_friends_only", 107);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_game_friends_only", 107);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_game_friends", param0 + 27149);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_game_friends", param0 + 27149);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_game_hide", 71);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_game_hide", 71);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_pm_show_all", 81);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_pm_show_all", 81);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_pm_friends_only", 107);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_pm_friends_only", 107);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_pm_friends", 86);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_pm_friends", 86);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mu_chat_invisible_and_silent_mode", 106);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mu_chat_invisible_and_silent_mode", 106);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("you_have_been_removed_from_xs_game", 103);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("you_have_been_removed_from_xs_game", 103);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("your_rating_is_x", param0 + 27210);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("your_rating_is_x", param0 + 27210);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("you_are_on_x_server", param0 + 27171);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("you_are_on_x_server", param0 + 27171);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rated_game", 81);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rated_game", 81);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unrated_game", 42);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unrated_game", 42);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rated_game_tips", 98);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rated_game_tips", 98);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("searching_for_opponent_singular", param0 ^ -27056);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("searching_for_opponent_singular", param0 ^ -27056);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("searching_for_opponents_plural", 91);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("searching_for_opponents_plural", 91);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("find_opponent_singular", 49);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("find_opponent_singular", 49);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("find_opponents_plural", 64);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("find_opponents_plural", 64);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rated_game_tips_setup_singular", 92);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rated_game_tips_setup_singular", 92);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rated_game_tips_setup_plural", 58);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rated_game_tips_setup_plural", 58);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waiting_to_start_hint", 53);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waiting_to_start_hint", 53);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("your_game", 102);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("your_game", 102);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("game_full", 64);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("game_full", 64);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("join_requests_one", param0 + 27214);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("join_requests_one", param0 + 27214);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("join_requests_many", param0 + 27190);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("join_requests_many", param0 + 27190);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("xs_game", 51);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("xs_game", 51);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waiting_for_x_to_start_game", param0 ^ -27026);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waiting_for_x_to_start_game", param0 ^ -27026);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("game_options_changed", 112);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("game_options_changed", 112);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("players_x_of_y", 63);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("players_x_of_y", 63);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("message_lobby", 79);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("message_lobby", 79);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_lobby", 54);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_lobby", 54);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("message_game", param0 ^ -27014);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("message_game", param0 ^ -27014);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("message_team", 59);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("message_team", 59);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_game", 74);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_game", 74);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("kick", 103);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("kick", 103);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("inviting_x", 116);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("inviting_x", 116);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("x_wants_to_join", 103);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("x_wants_to_join", 103);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("accept", 64);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("accept", 64);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reject", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reject", 126);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("invite", 116);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("invite", 116);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("status_concluded", param0 ^ -27070);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("status_concluded", param0 ^ -27070);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("status_spectate", 101);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("status_spectate", 101);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("status_playing", 42);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("status_playing", 42);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("status_join", 97);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("status_join", 97);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("status_private", 68);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("status_private", 68);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("status_full", 98);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("status_full", 98);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("players_in_game", 115);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("players_in_game", 115);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("you_are_invited_to_xs_game", 58);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("you_are_invited_to_xs_game", 58);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("asking_to_join_xs_game", 124);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("asking_to_join_xs_game", 124);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("who_can_join", 52);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("who_can_join", 52);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("you_can_join", 60);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("you_can_join", 60);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("you_can_ask_to_join", 52);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("you_can_ask_to_join", 52);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("you_cannot_join_in_progress", param0 ^ -27123);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("you_cannot_join_in_progress", param0 ^ -27123);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("you_can_spectate", 82);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("you_can_spectate", 82);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("you_can_not_spectate", 107);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("you_can_not_spectate", 107);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("spectate_xs_game", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("spectate_xs_game", 78);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("hide_players_in_xs_game", param0 ^ -27056);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hide_players_in_xs_game", param0 ^ -27056);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("show_players_in_xs_game", 87);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("show_players_in_xs_game", 87);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("connecting_to_friend_server_twoline", 63);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("connecting_to_friend_server_twoline", 63);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading", 97);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading", 97);
                 if (var2 != null) {
                   RenownRankingsScreen.field_t = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("offline", 48);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("offline", 48);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("multiconst_invite_only", param0 + 27161);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("multiconst_invite_only", param0 + 27161);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("multiconst_clan", 61);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("multiconst_clan", 61);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("multiconst_friends", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("multiconst_friends", 78);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("multiconst_similar_rating", 89);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("multiconst_similar_rating", 89);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("multiconst_open", 118);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("multiconst_open", 118);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("no_options_available", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("no_options_available", 126);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reportabuse", param0 + 27215);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reportabuse", param0 + 27215);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("presstabtochat", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("presstabtochat", 126);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pressf10toquickchat", param0 + 27150);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pressf10toquickchat", param0 + 27150);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("dob_chatdisabled", 49);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("dob_chatdisabled", 49);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("dob_enterforchat", param0 ^ -27034);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("dob_enterforchat", param0 ^ -27034);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("tab_hidechattemporarily", param0 + 27209);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("tab_hidechattemporarily", param0 + 27209);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("esc_cancelprivatemessage", 87);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("esc_cancelprivatemessage", 87);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("esc_cancelthisline", 69);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("esc_cancelthisline", 69);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("privatequickchat_from_x", 80);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("privatequickchat_from_x", 80);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("privatequickchat_to_x", 96);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("privatequickchat_to_x", 96);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("privatechat_blankarea_explanation", 98);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("privatechat_blankarea_explanation", 98);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("publicchat_unavailable_ratedgame", 91);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("publicchat_unavailable_ratedgame", 91);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("privatechat_friend_offline", 90);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("privatechat_friend_offline", 90);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("privatechat_friend_notlisted", 111);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("privatechat_friend_notlisted", 111);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("chatviewscrolledup", 67);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("chatviewscrolledup", 67);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("thisisrunescapeclan", 56);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("thisisrunescapeclan", 56);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("thisisrunescapeclan_notowner", 102);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("thisisrunescapeclan_notowner", 102);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("runescapeclan", 103);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("runescapeclan", 103);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rated_membersonly", param0 + 27178);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rated_membersonly", param0 + 27178);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_membersonly", 115);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_membersonly", 115);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_1moreratedgame", 79);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_1moreratedgame", 79);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_moreratedgames", 123);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_moreratedgames", 123);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_needrating", 61);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_needrating", 61);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_unratedonly", param0 + 27166);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_unratedonly", param0 + 27166);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_notunlocked", param0 + 27165);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_notunlocked", param0 + 27165);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_cannotbecombined1", 102);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_cannotbecombined1", 102);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_cannotbecombined2", param0 ^ -27045);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_cannotbecombined2", param0 ^ -27045);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_playernotmember", 116);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_playernotmember", 116);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_younotmember", param0 ^ -27067);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_younotmember", param0 ^ -27067);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_playerneedsrating", 73);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_playerneedsrating", 73);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_youneedrating", param0 + 27150);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_youneedrating", param0 + 27150);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_playerneedsratedgames", 91);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_playerneedsratedgames", 91);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_youneedratedgames", 96);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_youneedratedgames", 96);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_playerneeds1ratedgame", param0 ^ -27136);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_playerneeds1ratedgame", param0 ^ -27136);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_youneed1ratedgame", 49);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_youneed1ratedgame", 49);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_playerhasntunlocked", 61);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_playerhasntunlocked", 61);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_youhaventunlocked", 76);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_youhaventunlocked", 76);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_trychanging1", param0 ^ -27045);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_trychanging1", param0 ^ -27045);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_trychanging2", param0 ^ -27050);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_trychanging2", param0 ^ -27050);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_needchanging1", 47);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_needchanging1", 47);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_needchanging2", param0 + 27215);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_needchanging2", param0 + 27215);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_mightchange", 110);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_mightchange", 110);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_playersdontqualify", 104);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_playersdontqualify", 104);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_playersdontqualify_selectgametab", 53);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_playersdontqualify_selectgametab", 53);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_unselectedoptions", param0 + 27182);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_unselectedoptions", param0 + 27182);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_pleaseselectoption1", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_pleaseselectoption1", 126);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_pleaseselectoption2", param0 + 27213);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_pleaseselectoption2", param0 + 27213);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_badnumplayers", 88);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_badnumplayers", 88);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_inviteplayers_or_trychanging1", 60);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_inviteplayers_or_trychanging1", 60);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_inviteplayers_or_trychanging2", 42);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_inviteplayers_or_trychanging2", 42);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_novalidcombos", 124);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_novalidcombos", 124);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("gameopt_pleasetrychanging", 76);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameopt_pleasetrychanging", 76);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ra_title", 46);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ra_title", 46);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ra_mutethisplayer", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ra_mutethisplayer", 78);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ra_suggestmute", 62);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ra_suggestmute", 62);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ra_intro", param0 + 27152);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ra_intro", param0 + 27152);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ra_intro_no_name", 91);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ra_intro_no_name", 91);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ra_explanation", param0 ^ -27134);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ra_explanation", param0 ^ -27134);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_pillar_0", param0 ^ -27106);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_pillar_0", param0 ^ -27106);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_0_0", param0 + 27152);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_0_0", param0 + 27152);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_0_1", 57);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_0_1", 57);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_0_2", 101);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_0_2", 101);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_0_3", 69);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_0_3", 69);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_0_4", param0 ^ -27030);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_0_4", param0 ^ -27030);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_0_5", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_0_5", 126);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_pillar_1", 82);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_pillar_1", 82);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_1_0", 81);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_1_0", 81);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_1_1", 84);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_1_1", 84);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_1_2", param0 ^ -27108);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_1_2", param0 ^ -27108);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_1_3", param0 + 27176);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_1_3", param0 + 27176);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_1_4", 53);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_1_4", 53);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_pillar_2", param0 ^ -27065);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_pillar_2", param0 ^ -27065);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_2_0", param0 + 27150);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_2_0", param0 + 27150);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_2_1", param0 + 27155);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_2_1", param0 + 27155);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rule_2_2", param0 ^ -27071);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rule_2_2", param0 ^ -27071);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("createafreeaccount", 97);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("createafreeaccount", 97);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("cancel", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("cancel", 78);
                 if (null != var2) {
                   Bzip2State.field_v = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pleaselogintoplay", 72);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pleaselogintoplay", 72);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pleaselogin", 99);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pleaselogin", 99);
                 if (var2 != null) {
                   RichTextWidget.field_Q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pleaselogin_member", 88);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pleaselogin_member", 88);
                 if (null != var2) {
                   FixedPointVector3.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("invaliduserorpass", 86);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("invaliduserorpass", 86);
                 if (var2 != null) {
                   RaidPartySelectionDialog.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pleasetryagain", 61);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pleasetryagain", 61);
                 if (null != var2) {
                   MusicPatch.field_t = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pleasereenterpass", 71);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pleasereenterpass", 71);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("playfreeversion", 50);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("playfreeversion", 50);
                 if (var2 != null) {
                   NodeHashTableIterator.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reloadgame", 104);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reloadgame", 104);
                 if (var2 != null) {
                   InsetIconLabelRenderer.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("toserverlist", 84);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("toserverlist", 84);
                 if (var2 != null) {
                   RaidActionResult.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("tocustomersupport", param0 ^ -27135);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("tocustomersupport", param0 ^ -27135);
                 if (null != var2) {
                   TextFieldValidator.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("changedisplayname", param0 ^ -27126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("changedisplayname", param0 ^ -27126);
                 if (null != var2) {
                   LogoMeshDecoder.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
             }
             void loadAccountFormsAndLoadingText() throws java.lang.RuntimeException {
-                var2 = rp.readNamedGameTextBytes("returntohomepage", 125);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("returntohomepage", 125);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("justplay", param0 + 27139);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("justplay", param0 + 27139);
                 if (var2 != null) {
                   DungeonAssetInitialization.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("justplay_excl", 52);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("justplay_excl", 52);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login", param0 + 27196);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login", param0 + 27196);
                 if (var2 != null) {
-                  uo.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  CachedResourceArchiveFactory.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("goback", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("goback", 78);
                 if (var2 != null) {
                   MultiStateSpriteButton.field_I = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("otheroptions", param0 + 27194);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("otheroptions", param0 + 27194);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("proceed", 96);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("proceed", 96);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("connectingtoserver", 73);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("connectingtoserver", 73);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pleasewait", param0 + 27204);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pleasewait", param0 + 27204);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("logging_in", 125);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("logging_in", 125);
                 if (null != var2) {
-                  sl.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  MembershipStartupResources.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect", param0 + 27153);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect", param0 + 27153);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("backtoerror", 121);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("backtoerror", 121);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pleasecheckinternet", 51);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pleasecheckinternet", 51);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("attemptingtoreconnect", 96);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("attemptingtoreconnect", 96);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("connectionlost_reconnecting", 40);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("connectionlost_reconnecting", 40);
                 if (var2 != null) {
                   ProxySocketConnector.field_o = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("connectionlost_withreason", param0 + 27171);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("connectionlost_withreason", param0 + 27171);
                 if (var2 != null) {
                   DraggableWidgetContainer.field_G = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("passwordverificationrequired", 106);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("passwordverificationrequired", 106);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("invalidpass", 94);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("invalidpass", 94);
                 if (null != var2) {
                   DungeonLocalizationResources.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("retry", 116);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("retry", 116);
                 if (null != var2) {
                   ByteArrayPoolSupport.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("back", 102);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("back", 102);
                 if (null != var2) {
                   DisplayNameSelectionPanel.field_O = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("exitfullscreenmode", param0 ^ -27025);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("exitfullscreenmode", param0 ^ -27025);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quittowebsite", param0 + 27163);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quittowebsite", param0 + 27163);
                 if (var2 != null) {
                   DungeonOverviewScreen.field_u = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("connectionrestored", 100);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("connectionrestored", 100);
                 if (var2 != null) {
                   DungeonImageButton.field_J = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("warning_ifyouquit", 108);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("warning_ifyouquit", 108);
                 if (null != var2) {
                   DungeonImageButton.field_D = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("warning_ifyouquitorleavepage", 121);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("warning_ifyouquitorleavepage", 121);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("resubscribe_withoutlosing_fs", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("resubscribe_withoutlosing_fs", 78);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("resubscribe_withoutlosing", 114);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("resubscribe_withoutlosing", 114);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("customersupport_withoutlosing_fs", 66);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("customersupport_withoutlosing_fs", 66);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("customersupport_withoutlosing", 82);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("customersupport_withoutlosing", 82);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("js5help_withoutlosing_fs", 90);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("js5help_withoutlosing_fs", 90);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("js5help_withoutlosing", param0 + 27181);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("js5help_withoutlosing", param0 + 27181);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("checkinternet_withoutlosing_fs", 115);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("checkinternet_withoutlosing_fs", 115);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("checkinternet_withoutlosing", param0 + 27173);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("checkinternet_withoutlosing", param0 + 27173);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_intro", 77);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_intro", 77);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_sameaccounttip_unnamed", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_sameaccounttip_unnamed", 126);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("dateofbirthprompt", 58);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("dateofbirthprompt", 58);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fetchingcountrylist", 110);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fetchingcountrylist", 110);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("countryprompt", 48);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("countryprompt", 48);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("countrylisterror", 123);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("countrylisterror", 123);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("theonlypersonalquestions", 91);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("theonlypersonalquestions", 91);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_submittingdata", param0 ^ -27014);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_submittingdata", param0 ^ -27014);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("check", param0 + 27152);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("check", param0 + 27152);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_pleasechooseausername", 54);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_pleasechooseausername", 54);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_usernameblurb", 74);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_usernameblurb", 74);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("checkingavailability", 42);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("checkingavailability", 42);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("checking", 83);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("checking", 83);
                 if (null != var2) {
                   ProgressLookupRequest.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_namealreadytaken", 83);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_namealreadytaken", 83);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_sameaccounttip_named", param0 ^ -27122);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_sameaccounttip_named", param0 ^ -27122);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_nosuggestions", 97);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_nosuggestions", 97);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alternativelygoback", 63);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alternativelygoback", 63);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_available", 58);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_available", 58);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_willnowshowtermsandconditions", 74);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_willnowshowtermsandconditions", 74);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fetchingterms", param0 ^ -27037);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fetchingterms", param0 ^ -27037);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("termserror", 70);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("termserror", 70);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_iagree", 76);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_iagree", 76);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_idisagree", 56);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_idisagree", 56);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_pleasescrolldowntoaccept", 66);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_pleasescrolldowntoaccept", 66);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_linkaddress", 94);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_linkaddress", 94);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("openinpopupwindow", 114);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("openinpopupwindow", 114);
                 if (var2 != null) {
                   ByteArrayPoolSupport.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create", 65);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create", 65);
                 if (var2 != null) {
                   ConnectionStage.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_pleasechooseapassword", 100);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_pleasechooseapassword", 100);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_passwordblurb", 106);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_passwordblurb", 106);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_nevergivepassword", 66);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_nevergivepassword", 66);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("creatingyouraccount", param0 ^ -27036);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("creatingyouraccount", param0 ^ -27036);
                 if (null != var2) {
                   RaidPartySelectionState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_youmustaccept", param0 ^ -27106);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_youmustaccept", param0 ^ -27106);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_passwordsdifferent", 89);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_passwordsdifferent", 89);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_success", 71);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_success", 71);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("day", 102);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("day", 102);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("month", 123);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("month", 123);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("year", 77);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("year", 77);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,0", param0 ^ -27071);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,0", param0 ^ -27071);
                 if (var2 != null) {
-                  sg.field_e[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,1", 76);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,1", 76);
                 if (null != var2) {
-                  sg.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,2", 57);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,2", 57);
                 if (null != var2) {
-                  sg.field_e[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,3", param0 ^ -27070);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,3", param0 ^ -27070);
                 if (var2 != null) {
-                  sg.field_e[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,4", param0 ^ -27070);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,4", param0 ^ -27070);
                 if (var2 != null) {
-                  sg.field_e[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,5", 46);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,5", 46);
                 if (null != var2) {
-                  sg.field_e[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,6", param0 + 27186);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,6", param0 + 27186);
                 if (var2 != null) {
-                  sg.field_e[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,7", 73);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,7", 73);
                 if (var2 != null) {
-                  sg.field_e[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,8", 45);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,8", 45);
                 if (null != var2) {
-                  sg.field_e[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,9", 69);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,9", 69);
                 if (null != var2) {
-                  sg.field_e[9] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[9] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,10", 65);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,10", 65);
                 if (var2 != null) {
-                  sg.field_e[10] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[10] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("monthnames,11", param0 + 27138);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("monthnames,11", param0 + 27138);
                 if (null != var2) {
-                  sg.field_e[11] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  GouraudTriangleDrawing.field_e[11] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_welcome", param0 ^ -27058);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_welcome", param0 ^ -27058);
                 if (var2 != null) {
                   AgeValidator.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_u13_welcome", 41);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_u13_welcome", 41);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_createanaccount", 55);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_createanaccount", 55);
                 if (null != var2) {
                   BoundedRandomAccessFile.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_username", 114);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_username", 114);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_displayname", 116);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_displayname", 116);
                 if (var2 != null) {
                   WeightedCacheEntry.field_B = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_password", 56);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_password", 56);
                 if (null != var2) {
                   RaidPartySelectionDialog.field_r = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_password_confirm", 85);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_password_confirm", 85);
                 if (var2 != null) {
                   DungeonRoomPreviewState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_email", param0 + 27138);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_email", param0 + 27138);
                 if (null != var2) {
-                  mp.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ClientSoundAndTextSupport.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_email_confirm", 62);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_email_confirm", 62);
                 if (null != var2) {
                   RaiderTypeDefinitions.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_age", 82);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_age", 82);
                 if (null != var2) {
                   ScaledAnimationFrameCache.field_o = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_u13_email", 100);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_u13_email", 100);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_u13_email_confirm", 99);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_u13_email_confirm", 99);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_dob", 119);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_dob", 119);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_country", 89);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_country", 89);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alternatives_header", 90);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alternatives_header", 90);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alternatives_select", 72);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alternatives_select", 72);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_suggestions", param0 + 27155);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_suggestions", param0 + 27155);
                 if (var2 != null) {
                   AlternateUsernameLoginCredentials.field_p = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_more_suggestions", 98);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_more_suggestions", 98);
                 if (null != var2) {
-                  li.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  RaidRankingsQueue.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_select_alternative", 77);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_select_alternative", 77);
                 if (null != var2) {
                   SectorCacheStore.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_optin_news", 45);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_optin_news", 45);
                 if (null != var2) {
                   SaveChangesDialog.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_agreeterms", param0 ^ -27135);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_agreeterms", param0 ^ -27135);
                 if (var2 != null) {
                   MenuSelectionInput.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_u13terms", 94);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_u13terms", 94);
                 if (var2 != null) {
                   AchievementDisplayState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_username_email", 84);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_username_email", 84);
                 if (null != var2) {
                   RoomConstructionOptionWidget.field_T = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_username", 111);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_username", 111);
                 if (var2 != null) {
                   ContentTransitionDialog.field_ub = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_email", 76);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_email", 76);
                 if (var2 != null) {
                   DisplayNameAvailabilityCheck.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_username_tooltip", 74);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_username_tooltip", 74);
                 if (var2 != null) {
                   DungeonWidget.field_y = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_password_tooltip", 58);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_password_tooltip", 58);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_login_tooltip", 122);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_login_tooltip", 122);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_create_tooltip", 122);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_create_tooltip", 122);
                 if (null != var2) {
                   RaiderSelectionWidget.field_U = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_justplay_tooltip", 123);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_justplay_tooltip", 123);
                 if (null != var2) {
                   InsetIconLabelRenderer.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_back_tooltip", 120);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_back_tooltip", 120);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_no_displayname", 125);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_no_displayname", 125);
                 if (null != var2) {
                   PasswordValidator.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_username_tooltip", 113);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_username_tooltip", 113);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_username_hint", 89);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_username_hint", 89);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_displayname_tooltip", 51);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_displayname_tooltip", 51);
                 if (var2 != null) {
                   ByteStorage.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_displayname_hint", 59);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_displayname_hint", 59);
                 if (null != var2) {
                   StateStyledWidget.field_z = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_password_tooltip", 122);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_password_tooltip", 122);
                 if (var2 != null) {
                   FindDragonDialog.field_t = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_password_hint", 97);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_password_hint", 97);
                 if (var2 != null) {
                   AccountCreationFlow.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_password_confirm_tooltip", param0 + 27141);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_password_confirm_tooltip", param0 + 27141);
                 if (var2 != null) {
                   UiWidget.field_p = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_email_tooltip", 75);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_email_tooltip", 75);
                 if (var2 != null) {
                   MasteryOrbWidget.field_Q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_email_confirm_tooltip", 53);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_email_confirm_tooltip", 53);
                 if (null != var2) {
                   PcmOutputWorker.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_age_tooltip", 86);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_age_tooltip", 86);
                 if (var2 != null) {
                   AccountServiceResult.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_optin_news_tooltip", 90);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_optin_news_tooltip", 90);
                 if (var2 != null) {
                   AnimatedTooltipDisplay.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_u13_email_tooltip", 54);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_u13_email_tooltip", 54);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_u13_email_confirm_tooltip", 125);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_u13_email_confirm_tooltip", 125);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_dob_tooltip", 58);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_dob_tooltip", 58);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_country_tooltip", 71);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_country_tooltip", 71);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_optin_tooltip", 66);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_optin_tooltip", 66);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_continue", 91);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_continue", 91);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_username_unavailable", 48);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_username_unavailable", 48);
                 if (null != var2) {
                   MainMenuTitleArtwork.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_username_available", 64);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_username_available", 64);
                 if (var2 != null) {
                   field_N = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_namelength", param0 + 27197);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_namelength", param0 + 27197);
                 if (null != var2) {
                   ContentTransitionDialog.field_zb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_namechars", 120);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_namechars", 120);
                 if (null != var2) {
                   DisplayNameAvailabilityCheck.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_nameleadingspace", param0 ^ -27136);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_nameleadingspace", param0 ^ -27136);
                 if (null != var2) {
                   ClientSocialListSupport.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_doublespace", 102);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_doublespace", 102);
                 if (var2 != null) {
                   SecondaryNodeDequeIterator.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_passchars", 120);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_passchars", 120);
                 if (var2 != null) {
                   QuickChatParameterType.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_passrepeated", param0 ^ -27058);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_passrepeated", param0 ^ -27058);
                 if (var2 != null) {
                   RenownRankingEntry.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_passlength", param0 + 27138);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_passlength", param0 + 27138);
                 if (null != var2) {
                   TextTemplateVariables.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_passcontainsname", 125);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_passcontainsname", 125);
                 if (null != var2) {
                   RaidPartySelectionState.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_passcontainsemail", param0 ^ -27056);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_passcontainsemail", param0 ^ -27056);
                 if (var2 != null) {
                   SocketArchiveNetworkClient.field_x = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_passcontainsname_partial", 96);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_passcontainsname_partial", 96);
                 if (var2 != null) {
-                  mf.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DungeonMaskArtwork.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_checkname", 90);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_checkname", 90);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_invalidemail", 116);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_invalidemail", 116);
                 if (null != var2) {
-                  uj.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  BoundedRandomSupport.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_email_unavailable", 122);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_email_unavailable", 122);
                 if (null != var2) {
                   CombatState.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_invaliddate", param0 ^ -27037);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_invaliddate", param0 ^ -27037);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_invalidage", 95);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_invalidage", 95);
                 if (var2 != null) {
                   LogoMeshMaterial.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_yearrange", 48);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_yearrange", 48);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_alert_mismatch", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_alert_mismatch", 126);
                 if (null != var2) {
                   DirectByteStorage.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_passwordvalid", 84);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_passwordvalid", 84);
                 if (var2 != null) {
                   KeyboardQueueState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_emailvalid", 106);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_emailvalid", 106);
                 if (var2 != null) {
-                  sh.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DungeonTraversalAndSoundSupport.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("create_account_success", 46);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("create_account_success", 46);
                 if (null != var2) {
                   IntrusiveNodeHashTable.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("invalid_name", 56);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("invalid_name", 56);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("cannot_add_yourself", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("cannot_add_yourself", 78);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unable_to_add_friend", param0 + 27144);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unable_to_add_friend", param0 + 27144);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unable_to_add_ignore", 96);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unable_to_add_ignore", 96);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unable_to_delete_friend", 74);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unable_to_delete_friend", 74);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unable_to_delete_ignore", 93);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unable_to_delete_ignore", 93);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("friendlistfull", 47);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("friendlistfull", 47);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("friendlistdupe", 105);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("friendlistdupe", 105);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("friendnotfound", param0 ^ -27129);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("friendnotfound", param0 ^ -27129);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ignorelistfull", 61);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ignorelistfull", 61);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ignorelistdupe", 120);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ignorelistdupe", 120);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ignorenotfound", 67);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ignorenotfound", 67);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("removeignorefirst", param0 ^ -27068);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("removeignorefirst", param0 ^ -27068);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("removefriendfirst", 54);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("removefriendfirst", 54);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("enterfriend_add", 124);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("enterfriend_add", 124);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("enterfriend_del", 115);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("enterfriend_del", 115);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("enterignore_add", 89);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("enterignore_add", 89);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("enterignore_del", 53);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("enterignore_del", 53);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("text_removed_from_game", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("text_removed_from_game", 78);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("text_lobby_pleaselogin_free", param0 + 27173);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("text_lobby_pleaselogin_free", param0 + 27173);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("opengl", 101);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("opengl", 101);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("sse", 112);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("sse", 112);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("purejava", param0 ^ -27041);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("purejava", param0 ^ -27041);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waitingfor_graphics", param0 ^ -27105);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waitingfor_graphics", param0 ^ -27105);
                 if (var2 != null) {
                   SpriteFrameSkin.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waitingfor_models", 45);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waitingfor_models", 45);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waitingfor_fonts", param0 + 27170);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waitingfor_fonts", param0 + 27170);
                 if (null != var2) {
                   ModalDialog.field_L = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waitingfor_soundeffects", param0 + 27191);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waitingfor_soundeffects", param0 + 27191);
                 if (var2 != null) {
-                  wo.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  LoginDialogState.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waitingfor_music", 45);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waitingfor_music", 45);
                 if (var2 != null) {
                   SecondaryNodeDequeIterator.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waitingfor_instruments", param0 + 27159);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waitingfor_instruments", param0 + 27159);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waitingfor_levels", param0 ^ -27056);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waitingfor_levels", param0 ^ -27056);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waitingfor_extradata", 46);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waitingfor_extradata", 46);
                 if (var2 != null) {
                   NanoFrameTimer.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waitingfor_languages", 110);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waitingfor_languages", 110);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waitingfor_textures", 40);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waitingfor_textures", 40);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("waitingfor_animations", param0 + 27165);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("waitingfor_animations", param0 + 27165);
                 if (null != var2) {
                   StripedProgressWidget.field_L = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading_graphics", 93);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading_graphics", 93);
                 if (var2 != null) {
                   AnimatedTooltipDisplay.field_w = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading_models", 67);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading_models", 67);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading_fonts", param0 + 27183);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading_fonts", param0 + 27183);
                 if (var2 != null) {
-                  mp.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ClientSoundAndTextSupport.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading_soundeffects", param0 + 27193);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading_soundeffects", param0 + 27193);
                 if (null != var2) {
-                  rl.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  StableScreenAssets.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading_music", 57);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading_music", 57);
                 if (null != var2) {
                   LabeledWidgetContainer.field_P = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading_instruments", param0 + 27129);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading_instruments", param0 + 27129);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading_levels", 84);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading_levels", 84);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading_extradata", 62);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading_extradata", 62);
                 if (null != var2) {
                   ProgressLookupRequest.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading_languages", param0 + 27179);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading_languages", param0 + 27179);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading_textures", 68);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading_textures", 68);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("loading_animations", param0 ^ -27030);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("loading_animations", param0 ^ -27030);
                 if (null != var2) {
                   ChatMessageBuffer.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unpacking_graphics", param0 ^ -27042);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unpacking_graphics", param0 ^ -27042);
                 if (var2 != null) {
                   DungeonGridDimensions.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unpacking_models", param0 ^ -27058);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unpacking_models", param0 ^ -27058);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unpacking_soundeffects", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unpacking_soundeffects", 78);
                 if (var2 != null) {
                   SavedRasterState.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unpacking_music", param0 + 27149);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unpacking_music", param0 + 27149);
                 if (null != var2) {
                   CurrentRaidView.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unpacking_levels", 46);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unpacking_levels", 46);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unpacking_languages", 86);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unpacking_languages", 86);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unpacking_animations", 71);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unpacking_animations", 71);
                 if (null != var2) {
                   AgeValidator.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unpacking_toolkit", 62);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unpacking_toolkit", 62);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("instructions", 108);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("instructions", 108);
                 if (null != var2) {
                   QueuedBinaryServiceSubmission.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("tutorial", param0 ^ -27022);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("tutorial", param0 ^ -27022);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("playtutorial", 89);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("playtutorial", 89);
                 if (var2 != null) {
-                  ub.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DecodedSpritePixelBuffers.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("sound_colon", 85);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("sound_colon", 85);
                 if (null != var2) {
                   VerticalScrollbar.field_B = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("music_colon", 91);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("music_colon", 91);
                 if (var2 != null) {
                   HuffmanDecoder.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fullscreen", 48);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fullscreen", 48);
                 if (var2 != null) {
                   DungeonAssetInitialization.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("screensize", 108);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("screensize", 108);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("highscores", 93);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("highscores", 93);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rankings", param0 ^ -27014);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rankings", param0 ^ -27014);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("achievements", param0 + 27144);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("achievements", param0 + 27144);
                 if (var2 != null) {
                   ConnectionStage.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("achievementsthisgame", 73);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("achievementsthisgame", 73);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("achievementsthissession", 65);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("achievementsthissession", 65);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("watchintroduction", param0 + 27157);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("watchintroduction", param0 + 27157);
                 if (null != var2) {
                   ArchiveRequest.field_y = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quit", 117);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quit", 117);
                 if (null != var2) {
                   LoginIdentifier.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("login_createaccount", 99);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("login_createaccount", 99);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("tohighscores", 110);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("tohighscores", 110);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("returntomainmenu", param0 + 27180);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("returntomainmenu", param0 + 27180);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("returntopausemenu", param0 + 27174);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("returntopausemenu", param0 + 27174);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("returntooptionsmenu_notpaused", 101);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("returntooptionsmenu_notpaused", 101);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mainmenu", param0 + 27157);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mainmenu", param0 + 27157);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pausemenu", 102);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pausemenu", 102);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("optionsmenu_notpaused", 40);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("optionsmenu_notpaused", 40);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("menu", 125);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("menu", 125);
                 if (null != var2) {
-                  wo.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  LoginDialogState.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("selectlevel", param0 ^ -27036);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("nextlevel", 107);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("selectlevel", param0 ^ -27036);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("startgame", 96);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("nextlevel", 107);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("newgame", 61);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("startgame", 96);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("resumegame", param0 ^ -27033);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("newgame", 61);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("resumetutorial", 41);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("resumegame", param0 ^ -27033);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("resumetutorial", 41);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("skip", 82);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("skip", 82);
                 if (var2 != null) {
                   DequeWidgetContainer.field_E = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("skiptutorial", 43);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("skiptutorial", 43);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("skipending", param0 ^ -27072);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("skipending", param0 ^ -27072);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("restartlevel", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("restartlevel", 126);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("endtest", 112);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("endtest", 112);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("endgame", 70);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("endgame", 70);
                 if (var2 != null) {
-                  vd.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  RaidTargetSelectionState.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("endtutorial", 95);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("endtutorial", 95);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ok", 81);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ok", 81);
                 if (var2 != null) {
                   DebouncedFieldValidator.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("on", 86);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("on", 86);
             }
             void loadMatchDisplayAndMembershipText() throws java.lang.RuntimeException {
                 if (null != var2) {
                   Bzip2State.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("off", 47);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("off", 47);
                 if (null != var2) {
-                  ob.field_Kb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  LayeredWidgetTreeNode.field_Kb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("previous", 82);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("previous", 82);
                 if (null != var2) {
                   PlayerDungeonProfile.field_E = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("prev", param0 ^ -27136);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("prev", param0 ^ -27136);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("next", 42);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("next", 42);
                 if (null != var2) {
                   ArchiveLoadStep.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_colon", param0 + 27149);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_colon", param0 + 27149);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("hotseatmultiplayer", 73);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hotseatmultiplayer", 73);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("entermultiplayerlobby", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("entermultiplayerlobby", 78);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("singleplayergame", 113);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("singleplayergame", 113);
                 if (null != var2) {
                   DungeonSoundEffectPlayback.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("returntogame", 72);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("returntogame", 72);
                 if (null != var2) {
                   DisplayNameAvailabilityCheck.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("endgameresign", 118);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("endgameresign", 118);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("offerdraw", 98);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("offerdraw", 98);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("canceldraw", 46);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("canceldraw", 46);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("acceptdraw", 122);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("acceptdraw", 122);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("resign", 109);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("resign", 109);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("returntolobby", 103);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("returntolobby", 103);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("cont", 106);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("cont", 106);
                 if (null != var2) {
                   DungeonViewSettings.field_Jb = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("continue_spectating", 60);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("continue_spectating", 60);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("messages", 41);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("messages", 41);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_fastest", 68);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_fastest", 68);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_medium", 105);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_medium", 105);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_best", 86);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_best", 86);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_directx", 103);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_directx", 103);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_opengl", param0 + 27180);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_opengl", param0 + 27180);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_java", 56);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_java", 56);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_quality_high", 122);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_quality_high", 122);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_quality_low", 46);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_quality_low", 46);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_mode", 109);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_mode", 109);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_quality", 110);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_quality", 110);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mode", param0 ^ -27071);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mode", param0 ^ -27071);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quality", 115);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quality", 115);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("keys", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("keys", 126);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("objective", param0 ^ -27135);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("objective", param0 ^ -27135);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("currentobjective", 101);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("currentobjective", 101);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pressescforpausemenu", 62);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pressescforpausemenu", 62);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pressescforpausemenuortoskiptutorial", 86);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pressescforpausemenuortoskiptutorial", 86);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pressescforoptionsmenu_doesntpause", 60);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pressescforoptionsmenu_doesntpause", 60);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pressescforoptionsmenu_doesntpause_short", 85);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pressescforoptionsmenu_doesntpause_short", 85);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("powerups", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("powerups", 126);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("latestlevel_suffix", param0 + 27158);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("latestlevel_suffix", param0 + 27158);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unreachedlevel_name", 61);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unreachedlevel_name", 61);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unreachedlevel_cannotplayreason", 63);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unreachedlevel_cannotplayreason", 63);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unreachedlevel_cannotplayreason_shorter", 75);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unreachedlevel_cannotplayreason_shorter", 75);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unreachedworld_cannotplayreason", 114);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unreachedworld_cannotplayreason", 114);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("memberslevel_name", 51);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("memberslevel_name", 51);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("memberslevel_cannotplayreason", 121);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("memberslevel_cannotplayreason", 121);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("membersworld_cannotplayreason", param0 ^ -27021);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("membersworld_cannotplayreason", param0 ^ -27021);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unreachedlevel_createtip", param0 + 27141);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unreachedlevel_createtip", param0 + 27141);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unreachedlevel_createtip_line1", 83);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unreachedlevel_createtip_line1", 83);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unreachedlevel_createtip_line2", 55);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unreachedlevel_createtip_line2", 55);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("unreachedlevel_logintip", 113);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("unreachedlevel_logintip", 113);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("memberslevel_logintip", 79);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("memberslevel_logintip", 79);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("displayname_none", 81);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("displayname_none", 81);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("levelxofy1", 119);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("levelxofy1", 119);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("levelxofy2", param0 ^ -27055);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("levelxofy2", param0 ^ -27055);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("levelxofy", 123);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("levelxofy", 123);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ingame_level", 91);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ingame_level", 91);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mouseoveranicon", param0 + 27151);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mouseoveranicon", param0 + 27151);
                 if (var2 != null) {
                   DelegatingCanvas.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("notyetachieved", 118);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("notyetachieved", 118);
                 if (var2 != null) {
                   InstructionsScreen.field_x = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("achieved", 49);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("achieved", 49);
                 if (null != var2) {
                   SoundEffectHandle.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("orbpoints", 72);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("orbpoints", 72);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("orbcoins", 52);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("orbcoins", 52);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("orbpoints_colon", 53);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("orbpoints_colon", 53);
                 if (var2 != null) {
-                  op.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  AccountCreationService.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("orbcoins_colon", param0 ^ -27051);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("orbcoins_colon", param0 ^ -27051);
                 if (null != var2) {
-                  mp.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ClientSoundAndTextSupport.field_f = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("achieved_colon_description", 83);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("secretachievement", 120);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("achieved_colon_description", 83);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("no_highscores", 91);
-                if (var2 != null) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("hs_name", 57);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("secretachievement", 120);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("hs_level", param0 + 27206);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("hs_fromlevel", 42);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("hs_tolevel", param0 + 27173);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("no_highscores", 91);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("hs_score", 52);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hs_name", 57);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("hs_end", param0 + 27139);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hs_level", param0 + 27206);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("ingame_score", 115);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hs_fromlevel", 42);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hs_tolevel", param0 + 27173);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("score_colon", 45);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hs_score", 52);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hs_end", param0 + 27139);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("ingame_score", 115);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_leavegame", 50);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_offerrematch", param0 ^ -27044);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("score_colon", 45);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_offerrematch_unrated", 107);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_leavegame", 50);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_acceptrematch", 93);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_acceptrematch_unrated", 61);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_cancelrematch", 120);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_offerrematch", param0 ^ -27044);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_cancelrematch_unrated", param0 + 27141);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_offerrematch_unrated", 107);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_rematchnewgame", 63);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_acceptrematch", 93);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_rematchnewgame_unrated", 109);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_acceptrematch_unrated", 61);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_cancelrematch", 120);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_x_wantstodraw", param0 ^ -27040);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_cancelrematch_unrated", param0 + 27141);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_rematchnewgame", 63);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_rematchnewgame_unrated", 109);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_x_offersrematch", 116);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_x_wantstodraw", param0 ^ -27040);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_x_offersrematch_unrated", 124);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_x_offersrematch", 116);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_youofferrematch", 66);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_x_offersrematch_unrated", 124);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_youofferrematch_unrated", param0 + 27188);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_youofferdraw", param0 ^ -27028);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_youresigned", param0 + 27209);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_youofferrematch", 66);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_youresigned_rematch", 82);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_youofferrematch_unrated", param0 + 27188);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_x_hasresignedandleft", 64);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_youofferdraw", param0 ^ -27028);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_x_hasresigned_rematch", 62);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_x_hasresigned", 99);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_x_hasleft", 125);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_x_haswon", 105);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_youresigned", param0 + 27209);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_youhavewon", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_youresigned_rematch", 82);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_x_hasresignedandleft", 64);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_x_hasresigned_rematch", 62);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_x_hasresigned", 99);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_x_hasleft", 125);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_x_haswon", 105);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_gamedrawn", 74);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_timeremaining", param0 ^ -27029);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_youhavewon", 126);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_x_turn", 72);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_gamedrawn", 74);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_yourturn", 65);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("gameover", 90);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_hidechat", param0 + 27179);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_showchat_nounread", param0 + 27168);
-                if (null != var2) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("mp_showchat_unread1", param0 ^ -27029);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_timeremaining", param0 ^ -27029);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mp_showchat_unread2", param0 + 27213);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_x_turn", 72);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("click_to_quickchat", 71);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_yourturn", 65);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("gameover", 90);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_hidechat", param0 + 27179);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_showchat_nounread", param0 + 27168);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_showchat_unread1", param0 ^ -27029);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("autorespond", 76);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mp_showchat_unread2", param0 + 27213);
+                if (null != var2) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("click_to_quickchat", 71);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_help", 63);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("autorespond", 76);
+                if (var2 != null) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_help", 63);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_help_title", param0 ^ -27065);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_help_title", param0 ^ -27065);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_help,0", param0 ^ -27107);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_help,0", param0 ^ -27107);
                 if (null != var2) {
                   DequeWidgetContainer.field_I[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_help,1", 119);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_help,1", 119);
                 if (var2 != null) {
                   DequeWidgetContainer.field_I[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_help,2", param0 ^ -27040);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_help,2", param0 ^ -27040);
                 if (var2 != null) {
                   DequeWidgetContainer.field_I[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_help,3", 77);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_help,3", 77);
                 if (var2 != null) {
                   DequeWidgetContainer.field_I[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_help,4", 82);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_help,4", 82);
                 if (var2 != null) {
                   DequeWidgetContainer.field_I[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_help,5", 64);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_help,5", 64);
                 if (var2 != null) {
                   DequeWidgetContainer.field_I[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,0", 68);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_keys,0", 68);
                 if (var2 != null) {
                   SocialListConnectionState.field_c[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,1", 100);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_keys,1", 100);
                 if (var2 != null) {
                   SocialListConnectionState.field_c[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,2", 64);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_keys,2", 64);
                 if (var2 != null) {
                   SocialListConnectionState.field_c[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,3", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_keys,3", 78);
                 if (var2 != null) {
                   SocialListConnectionState.field_c[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,4", 106);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_keys,4", 106);
                 if (null != var2) {
                   SocialListConnectionState.field_c[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("quickchat_shortcut_keys,5", 118);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("quickchat_shortcut_keys,5", 118);
                 if (null != var2) {
                   SocialListConnectionState.field_c[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("keychar_the_character_under_questionmark", 62);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("keychar_the_character_under_questionmark", 62);
                 if (null != var2) {
                   IndexedParticleEmitter.decodeCp1252Byte(var2[0], 99);
                 }
-                var2 = rp.readNamedGameTextBytes("rating_noratings", 48);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rating_noratings", 48);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rating_rating", param0 + 27208);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rating_rating", param0 + 27208);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rating_played", param0 + 27161);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rating_played", param0 + 27161);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rating_won", 92);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rating_won", 92);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rating_lost", 79);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rating_lost", 79);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rating_drawn", 58);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rating_drawn", 58);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("benefits_fullscreen", param0 ^ -27046);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("benefits_fullscreen", param0 ^ -27046);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("benefits_noadverts", 48);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("benefits_noadverts", 48);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("benefits_price", param0 ^ -27035);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("benefits_price", param0 ^ -27035);
                 if (var2 != null) {
-                  rn.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  TutorialScrollResources.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("members_expansion_benefits,0", 69);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("members_expansion_benefits,0", 69);
                 if (var2 != null) {
                   TextLinkRenderer.field_d[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("members_expansion_benefits,1", 101);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("members_expansion_benefits,1", 101);
                 if (var2 != null) {
                   TextLinkRenderer.field_d[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("members_expansion_benefits,2", 60);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("members_expansion_benefits,2", 60);
                 if (null != var2) {
                   TextLinkRenderer.field_d[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("members_expansion_price_top", param0 ^ -27131);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("members_expansion_price_top", param0 ^ -27131);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("members_expansion_price_bottom", 79);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("members_expansion_price_bottom", 79);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_lost_seq,0", 122);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_lost_seq,0", 122);
                 if (var2 != null) {
                   RoomDetailsTooltip.field_e[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_lost_seq,1", 55);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_lost_seq,1", 55);
                 if (null != var2) {
                   RoomDetailsTooltip.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_lost_seq,2", param0 + 27207);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_lost_seq,2", param0 + 27207);
                 if (var2 != null) {
                   RoomDetailsTooltip.field_e[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_lost_seq,3", 108);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_lost_seq,3", 108);
                 if (var2 != null) {
                   RoomDetailsTooltip.field_e[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_lost", 84);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_lost", 84);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_restored", param0 + 27178);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_restored", param0 + 27178);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_please_check", param0 + 27165);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_please_check", param0 + 27165);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_wait", 44);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_wait", 44);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_retry", param0 + 27186);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_retry", param0 + 27186);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_resume", 95);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_resume", 95);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_or", param0 ^ -27111);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_or", param0 ^ -27111);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_exitfs", 49);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_exitfs", 49);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_exitfs_quit", 63);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_exitfs_quit", 63);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_quit", param0 + 27136);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_quit", param0 + 27136);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_check_fs", param0 + 27205);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_check_fs", param0 + 27205);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("reconnect_check_nonfs", 94);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("reconnect_check_nonfs", 94);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_accept_beforeaccept", 44);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_accept_beforeaccept", 44);
                 if (null != var2) {
                   HighscorePlayerNameRecord.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_button_accept", 50);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_button_accept", 50);
                 if (null != var2) {
                   IndexedParticleEmitter.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_accept_afteraccept", param0 + 27131);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_accept_afteraccept", param0 + 27131);
                 if (var2 != null) {
                   ConnectionStage.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_button_cancel", 104);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_button_cancel", 104);
                 if (null != var2) {
                   FixedPointCosineLookup.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_accept_aftercancel", 54);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_accept_aftercancel", 54);
                 if (var2 != null) {
                   BoundedRandomAccessFile.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_accept_countdown_sing", 43);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_accept_countdown_sing", 43);
                 if (var2 != null) {
                   ConnectionStage.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_accept_countdown_pl", 57);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_accept_countdown_pl", 57);
                 if (var2 != null) {
                   ViewportSizingController.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_nonmember", 51);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_nonmember", 51);
                 if (var2 != null) {
                   DelegatingCanvas.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_button_close", 88);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_button_close", 88);
                 if (var2 != null) {
                   GameSocketState.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_button_members", 68);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_button_members", 68);
                 if (var2 != null) {
                   ClientScreenTransitionState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_unavailable", param0 ^ -27130);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_unavailable", param0 ^ -27130);
                 if (null != var2) {
                   NanoFrameTimer.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_unavailable_try_signed_applet", param0 ^ -27012);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_unavailable_try_signed_applet", param0 ^ -27012);
                 if (null != var2) {
                   InsetIconLabelRenderer.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_focus", 50);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_focus", 50);
                 if (null != var2) {
                   FixedPointCosineLookup.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_focus_or_resolution", param0 ^ -27020);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_focus_or_resolution", param0 ^ -27020);
                 if (var2 != null) {
                   CachedArchiveSource.field_v = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_timeout", 91);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_timeout", 91);
                 if (null != var2) {
                   SecondaryNodeDequeIterator.field_g = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("fs_button_tryagain", 114);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("fs_button_tryagain", 114);
                 if (null != var2) {
                   RaiderDetailsTooltip.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_ui_fs_countdown", 108);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_ui_fs_countdown", 108);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mb_caption_title", 76);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mb_caption_title", 76);
                 if (var2 != null) {
-                  rp.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ClientSecureRandomState.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mb_including_gamename", param0 + 27187);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mb_including_gamename", param0 + 27187);
                 if (var2 != null) {
                   ArchiveSourceManager.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mb_full_access_1", 78);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mb_full_access_1", 78);
                 if (null != var2) {
                   IntrusiveDeque.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mb_full_access_2", 70);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mb_full_access_2", 70);
                 if (null != var2) {
                   AchievementIconEntry.field_t = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mb_achievement_count_1", 95);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mb_achievement_count_1", 95);
                 if (var2 != null) {
                   RichTextWidget.field_K = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mb_achievement_count_2", 52);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mb_achievement_count_2", 52);
                 if (var2 != null) {
                   ClientSocialListSupport.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mb_exclusive_1", 66);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mb_exclusive_1", 66);
                 if (null != var2) {
                   ArchiveSourceManager.field_l = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mb_exclusive_2", 89);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mb_exclusive_2", 89);
                 if (null != var2) {
                   AchievementTitleArtwork.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("me_extra_benefits", 49);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("me_extra_benefits", 49);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("hs_friend_tip", 107);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hs_friend_tip", 107);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("hs_friend_tip_multi", param0 + 27149);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hs_friend_tip_multi", param0 + 27149);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("hs_mode_name,0", 107);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hs_mode_name,0", 107);
                 if (null != var2) {
                   KeyboardInput.field_b[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("hs_mode_name,1", 57);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hs_mode_name,1", 57);
                 if (null != var2) {
                   KeyboardInput.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("hs_mode_name,2", 53);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("hs_mode_name,2", 53);
                 if (null != var2) {
                   KeyboardInput.field_b[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rating_mode_name,0", param0 ^ -27121);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rating_mode_name,0", param0 ^ -27121);
                 if (var2 != null) {
                   DirectByteStorage.field_f[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rating_mode_name,1", 87);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rating_mode_name,1", 87);
                 if (var2 != null) {
                   DirectByteStorage.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rating_mode_long_name,0", 61);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rating_mode_long_name,0", 61);
                 if (null != var2) {
                   RadialSelectorWidget.field_L[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("rating_mode_long_name,1", 100);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("rating_mode_long_name,1", 100);
                 if (var2 != null) {
                   RadialSelectorWidget.field_L[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_config_fixed_size", 91);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_config_fixed_size", 91);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_config_resizable", 43);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_config_resizable", 43);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_config_fullscreen", 59);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_config_fullscreen", 59);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_config_done", 45);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_config_done", 45);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_config_apply", param0 + 27206);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_config_apply", param0 + 27206);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_config_title", param0 + 27214);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_config_title", param0 + 27214);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_config_instruction", 120);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_config_instruction", 120);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("graphics_config_need_memory", 119);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("graphics_config_need_memory", 119);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("pleasewait_dotdotdot", 49);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("pleasewait_dotdotdot", 49);
                 if (null != var2) {
                   DungeonBuilderScreen.field_K = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("serviceunavailable", 63);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("serviceunavailable", 63);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("createtouse", 79);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("createtouse", 79);
                 if (var2 != null) {
-                  ld.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DungeonPreviewSelection.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("achievementsoffline", 76);
-                if (var2 != null) {
-                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
-                }
-                var2 = rp.readNamedGameTextBytes("warning", param0 + 27139);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("achievementsoffline", 76);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("DEFAULT_PLAYER_NAME", 77);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("warning", param0 + 27139);
+                if (var2 != null) {
+                  IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                }
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("DEFAULT_PLAYER_NAME", 77);
                 if (var2 != null) {
                   WidgetTransitionPhase.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin1", 122);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin1", 122);
                 if (null != var2) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin2,1", 121);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin2,1", 121);
                 if (null != var2) {
                   ProxySocketConnector.field_n[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin2,2", 50);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin2,2", 50);
                 if (var2 != null) {
                   ProxySocketConnector.field_n[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin2,3", 70);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin2,3", 70);
                 if (null != var2) {
                   ProxySocketConnector.field_n[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin2,4", param0 + 27189);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin2,4", param0 + 27189);
                 if (var2 != null) {
                   ProxySocketConnector.field_n[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin2,5", 60);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin2,5", 60);
                 if (var2 != null) {
                   ProxySocketConnector.field_n[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin2,6", 51);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin2,6", 51);
                 if (var2 != null) {
                   ProxySocketConnector.field_n[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin2,7", 97);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin2,7", 97);
                 if (null != var2) {
                   ProxySocketConnector.field_n[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin3,1", 45);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin3,1", 45);
                 if (var2 != null) {
-                  rl.field_g[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  StableScreenAssets.field_g[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin3,2", 52);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin3,2", 52);
                 if (null != var2) {
-                  rl.field_g[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  StableScreenAssets.field_g[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin3,3", param0 + 27184);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin3,3", param0 + 27184);
                 if (var2 != null) {
-                  rl.field_g[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  StableScreenAssets.field_g[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin3,4", 124);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin3,4", 124);
                 if (null != var2) {
-                  rl.field_g[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  StableScreenAssets.field_g[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin3,5", 66);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin3,5", 66);
                 if (null != var2) {
-                  rl.field_g[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  StableScreenAssets.field_g[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin3,6", 51);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin3,6", 51);
                 if (var2 != null) {
-                  rl.field_g[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  StableScreenAssets.field_g[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin3,7", param0 ^ -27109);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin3,7", param0 ^ -27109);
                 if (var2 != null) {
-                  rl.field_g[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  StableScreenAssets.field_g[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("discard", 105);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("discard", 105);
                 if (var2 != null) {
                   FixedPointCosineLookup.field_e = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin4,1", 83);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin4,1", 83);
                 if (var2 != null) {
                   MouseWheelInput.field_b[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin4,2", 103);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin4,2", 103);
                 if (var2 != null) {
                   MouseWheelInput.field_b[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin4,3", param0 ^ -27046);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin4,3", param0 ^ -27046);
                 if (null != var2) {
                   MouseWheelInput.field_b[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin4,4", param0 ^ -27128);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin4,4", param0 ^ -27128);
                 if (null != var2) {
                   MouseWheelInput.field_b[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin4,5", 108);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin4,5", 108);
                 if (var2 != null) {
                   MouseWheelInput.field_b[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin4,6", 49);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin4,6", 49);
                 if (null != var2) {
                   MouseWheelInput.field_b[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin4,7", 71);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin4,7", 71);
                 if (var2 != null) {
                   MouseWheelInput.field_b[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin_notloggedin", 66);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin_notloggedin", 66);
                 if (var2 != null) {
                   ClientShutdownSupport.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin_alternate,1", 121);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin_alternate,1", 121);
                 if (var2 != null) {
                   TextLinkRenderer.field_c[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin_alternate,2", param0 + 27138);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin_alternate,2", param0 + 27138);
                 if (var2 != null) {
                   TextLinkRenderer.field_c[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin_alternate,3", 50);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin_alternate,3", 50);
                 if (var2 != null) {
                   TextLinkRenderer.field_c[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin_alternate,4", 99);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin_alternate,4", 99);
                 if (var2 != null) {
                   TextLinkRenderer.field_c[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin_alternate,5", 126);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin_alternate,5", 126);
                 if (null != var2) {
                   TextLinkRenderer.field_c[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin_alternate,6", 66);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin_alternate,6", 66);
                 if (null != var2) {
                   TextLinkRenderer.field_c[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("mustlogin_alternate,7", 64);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("mustlogin_alternate,7", 64);
                 if (null != var2) {
                   TextLinkRenderer.field_c[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,0", param0 ^ -27050);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,0", param0 ^ -27050);
                 if (null != var2) {
                   DungeonModalDialog.field_c[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,1", 59);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,1", 59);
                 if (null != var2) {
                   DungeonModalDialog.field_c[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,2", param0 + 27171);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,2", param0 + 27171);
                 if (var2 != null) {
                   DungeonModalDialog.field_c[2] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,3", param0 + 27198);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,3", param0 + 27198);
                 if (var2 != null) {
                   DungeonModalDialog.field_c[3] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,4", 95);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,4", 95);
                 if (var2 != null) {
                   DungeonModalDialog.field_c[4] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,5", 44);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,5", 44);
                 if (null != var2) {
                   DungeonModalDialog.field_c[5] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,6", 61);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,6", 61);
                 if (var2 != null) {
                   DungeonModalDialog.field_c[6] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,7", 99);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,7", 99);
                 if (var2 != null) {
                   DungeonModalDialog.field_c[7] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,8", 121);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,8", 121);
             }
             void loadSubscriptionText() throws java.lang.RuntimeException {
                 if (var2 != null) {
                   DungeonModalDialog.field_c[8] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,9", 100);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,9", 100);
                 if (var2 != null) {
                   DungeonModalDialog.field_c[9] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,10", 67);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,10", 67);
                 if (null != var2) {
                   DungeonModalDialog.field_c[10] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,11", param0 + 27159);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,11", param0 + 27159);
                 if (var2 != null) {
                   DungeonModalDialog.field_c[11] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("subscription_cost_monthly,12", 106);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("subscription_cost_monthly,12", 106);
                 if (null != var2) {
                   DungeonModalDialog.field_c[12] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                var2 = rp.readNamedGameTextBytes("sentence_separator", 103);
+                var2 = ClientSecureRandomState.readNamedGameTextBytes("sentence_separator", 103);
                 if (var2 != null) {
                   IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
@@ -3332,26 +3332,26 @@ final class ValidationStatusIcon extends InteractiveWidget {
           var5_int = (this.field_x >> 1) + (param1 + this.field_q);
           var6 = (this.field_s >> 1) + (this.field_v + param3);
           var8 = this.field_M.getValidationStatus((byte) -127);
-          if (ub.field_s == var8 ||
+          if (DecodedSpritePixelBuffers.field_s == var8 ||
             RaidEncounterDialog.field_A == var8) {
-            var7 = sl.field_c[0];
+            var7 = MembershipStartupResources.field_c[0];
             var9 = var7.field_E << 1;
             var10 = var7.field_G << 1;
-            boolean decompiledSharedTail0 = (ta.field_b == null ||
-              !(var9 <= ta.field_b.field_y) ||
-              !(ta.field_b.field_v >= var10));
+            boolean decompiledSharedTail0 = (GameRequestBuffers.field_b == null ||
+              !(var9 <= GameRequestBuffers.field_b.field_y) ||
+              !(GameRequestBuffers.field_b.field_v >= var10));
             if (!decompiledSharedTail0) {
-              UiWidget.pushSpriteRasterTarget(ta.field_b, (byte) -111);
+              UiWidget.pushSpriteRasterTarget(GameRequestBuffers.field_b, (byte) -111);
               SoftwareRasterizer.clearRaster();
               decompiledSharedTail0 = (var11 != 0);
             }
             if (decompiledSharedTail0) {
-              ta.field_b = new RgbSprite(var9, var10);
-              UiWidget.pushSpriteRasterTarget(ta.field_b, (byte) 108);
+              GameRequestBuffers.field_b = new RgbSprite(var9, var10);
+              UiWidget.pushSpriteRasterTarget(GameRequestBuffers.field_b, (byte) 108);
             }
             var7.drawRotatedAboutBilinear(112, 144, var7.field_E << 4, var7.field_G << 4, -this.field_O << 10, 4096);
             CachedArchiveSource.c(true);
-            ta.field_b.drawAdditive(-var7.field_E + var5_int, -var7.field_G + var6, 256);
+            GameRequestBuffers.field_b.drawAdditive(-var7.field_E + var5_int, -var7.field_G + var6, 256);
             if (var11 == 0) {
               return;
             }
@@ -3360,13 +3360,13 @@ final class ValidationStatusIcon extends InteractiveWidget {
             if (AwtRasterBuffer.field_d != var8) {
               return;
             }
-            var7Lifetime1 = sl.field_c[1];
+            var7Lifetime1 = MembershipStartupResources.field_c[1];
             var7Lifetime1.drawAdditive(-(var7Lifetime1.field_y >> 1) + var5_int, var6 - (var7Lifetime1.field_v >> 1), 256);
             if (var11 == 0) {
               return;
             }
           }
-          var7Lifetime2 = sl.field_c[2];
+          var7Lifetime2 = MembershipStartupResources.field_c[2];
           var7Lifetime2.drawAdditive(var5_int - (var7Lifetime2.field_y >> 1), -(var7Lifetime2.field_v >> 1) + var6, 256);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

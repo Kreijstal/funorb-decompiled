@@ -10,7 +10,7 @@ final class SoundEffectHandle extends IntrusiveNode {
     static int field_i;
     PcmSampleStream field_n;
 
-    final static int a(byte param0, int param1, int param2) {
+    final static int interpolateTutorialPanelPosition(byte param0, int param1, int param2) {
         if (-1 == FindDragonDialog.field_p) {
           return IncomingGamePacketState.field_b;
         }
@@ -20,7 +20,7 @@ final class SoundEffectHandle extends IntrusiveNode {
         return (int)(var6 * (double)(param2 - param1)) + param1;
     }
 
-    final static RgbSprite a(int param0, byte param1, int param2, int param3, int param4, RgbSprite param5) {
+    final static RgbSprite captureRasterRegion(int param0, byte param1, int param2, int param3, int param4, RgbSprite param5) {
         int var12 = 0;
         RgbSprite stackIn_29_0 = null;
         RuntimeException stackIn_32_0 = null;
@@ -107,7 +107,7 @@ final class SoundEffectHandle extends IntrusiveNode {
         field_k = null;
         field_m = null;
         if (param0 != -28822) {
-          SoundEffectHandle.a((byte) -16, -26, 56);
+          SoundEffectHandle.interpolateTutorialPanelPosition((byte) -16, -26, 56);
         }
     }
 

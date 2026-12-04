@@ -18,7 +18,7 @@ final class DefaultWidgetThemeAccess {
         ClientSocialListSupport.field_h.field_i = 14;
         ClientSocialListSupport.field_h.field_k = 7697781;
         ClientSocialListSupport.field_h.field_j = 2763306;
-        ClientSocialListSupport.field_h.field_f = ta.field_e;
+        ClientSocialListSupport.field_h.field_f = GameRequestBuffers.field_e;
         ClientSocialListSupport.field_h.field_h = 4;
         ClientSocialListSupport.field_h.field_l = 0;
         ClientSocialListSupport.field_h.field_g = 5;

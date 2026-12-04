@@ -9,7 +9,7 @@ final class MeshCoordinateDecoding extends WidgetTreeNode {
         throw new Error();
     }
 
-    final static short[] a(CipherPacketBuffer param0, short[] param1, byte param2, int param3) {
+    final static short[] readPackedShortArray(CipherPacketBuffer param0, short[] param1, byte param2, int param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -39,7 +39,7 @@ final class MeshCoordinateDecoding extends WidgetTreeNode {
           var5 = param0.readBits(84, 4);
           if (param2 != 31) {
             var9 = (short[]) null;
-            MeshCoordinateDecoding.a((CipherPacketBuffer) null, (short[]) null, (byte) 18, -27);
+            MeshCoordinateDecoding.readPackedShortArray((CipherPacketBuffer) null, (short[]) null, (byte) 18, -27);
           }
           var6 = (short)param0.readBits(-93, 16);
           if (0 >= var5) {

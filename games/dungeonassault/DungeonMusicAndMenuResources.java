@@ -54,10 +54,10 @@ final class DungeonMusicAndMenuResources {
           }
           var10 = -var7.field_y + param4.field_y >> 1;
           var11 = -var7.field_v + param4.field_v >> 1;
-          var12 = HorizontalScrollbar.a((byte) -112, 4, var8);
+          var12 = HorizontalScrollbar.createSpriteOutlineMask((byte) -112, 4, var8);
           var13 = param4.copy();
           var13.bindAsRenderTarget();
-          GrowableIntArray.a(var11, var12, var10, (byte) 99);
+          GrowableIntArray.drawClippedDarkeningMask(var11, var12, var10, (byte) 99);
           var8.draw(var10, var11);
           var13.makeTransparentPixelsOpaque();
           var14 = var13.copy();
@@ -109,14 +109,14 @@ final class DungeonMusicAndMenuResources {
           MasteryOrbTheme.field_a = param4;
           HighscorePlayerNameRecord.field_g = param2;
           SavedRasterState.field_n = param0;
-          li.field_g = param3;
+          RaidRankingsQueue.field_g = param3;
           return;
         }
         field_b = (String) null;
         MasteryOrbTheme.field_a = param4;
         HighscorePlayerNameRecord.field_g = param2;
         SavedRasterState.field_n = param0;
-        li.field_g = param3;
+        RaidRankingsQueue.field_g = param3;
     }
 
     final static void loadDungeonMusicTracks(int param0) {

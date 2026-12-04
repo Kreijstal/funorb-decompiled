@@ -11,7 +11,7 @@ final class DirectByteStorage extends ByteStorage {
     final void setBytes(byte[] param0, int param1) {
         try {
           if (param1 < 30) {
-            DirectByteStorage.a((byte) -76, 4);
+            DirectByteStorage.resendPendingAchievementRequests((byte) -76, 4);
           }
           this.buffer = java.nio.ByteBuffer.allocateDirect(param0.length);
           this.buffer.position(0);
@@ -79,7 +79,7 @@ final class DirectByteStorage extends ByteStorage {
         }
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendPendingAchievementRequests(byte param0, int param1) {
         IntrusiveNode var2 = null;
         int var3 = 0;
         int var4 = 0;
@@ -96,7 +96,7 @@ final class DirectByteStorage extends ByteStorage {
           var3 = 97 % ((param0 - 67) / 59);
           var2 = OverheadDungeonViewport.field_c.beginBackward(-24172);
           while (var2 != null) {
-            RoomDetailsTooltip.a(param1, (byte) 113);
+            RoomDetailsTooltip.requestAchievementState(param1, (byte) 113);
             var2 = OverheadDungeonViewport.field_c.nextBackward(4);
           }
           return;

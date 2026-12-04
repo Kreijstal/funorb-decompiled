@@ -23,12 +23,12 @@ final class PasswordValidator extends TextFieldValidator {
           if (param0 < 44) {
             return;
           }
-          ArchiveSourceManager.a((byte) -96, param1, param2, GlowingOrbAnimation.field_d, param4, param3);
+          ArchiveSourceManager.tileSpriteInClippedRectangle((byte) -96, param1, param2, GlowingOrbAnimation.field_d, param4, param3);
           var5_int = param4 + SoftwareRasterizer.field_i * param2;
           var6 = -param3 + SoftwareRasterizer.field_i;
           for (var7 = -param1; var7 < 0; var7++) {
             for (var8 = -param3; var8 < 0; var8++) {
-              SoftwareRasterizer.field_b[var5_int] = mp.bitwiseOr(SoftwareRasterizer.field_b[var5_int], -2147483648);
+              SoftwareRasterizer.field_b[var5_int] = ClientSoundAndTextSupport.bitwiseOr(SoftwareRasterizer.field_b[var5_int], -2147483648);
               var5_int++;
             }
             var5_int = var5_int + var6;
@@ -100,10 +100,10 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_25_0;
           }
           if (DungeonViewSettings.nameContainsPasswordOrReverse(var6, 0, var5)) {
-            stackIn_28_0 = mf.field_a;
+            stackIn_28_0 = DungeonMaskArtwork.field_a;
             return stackIn_28_0;
           }
-          if (!uo.containsNameOrReverseWithoutUnderscores((byte) -69, var6, var5)) {
+          if (!CachedResourceArchiveFactory.containsNameOrReverseWithoutUnderscores((byte) -69, var6, var5)) {
             stackIn_33_0 = TextTemplateVariables.field_j;
             return stackIn_33_0;
           }

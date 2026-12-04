@@ -14,7 +14,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
         }
     }
 
-    final static void j(byte param0) {
+    final static void initializeDungeonRoomAnimations(byte param0) {
         DungeonTileState[] var5 = null;
         int var2 = 0;
         DungeonTileState var3 = null;
@@ -35,7 +35,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
             AccountNameAvailabilityValidator.e(108);
             IntHashTable.c(8);
           } else {
-            li.b(-107);
+            RaidRankingsQueue.b(-107);
             MusicPatchEnvelope.a(param0 ^ -98);
           }
           LogoMeshDecoder.refreshDungeonRoomSprites(16);
@@ -98,7 +98,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 continue;
               }
               var5++;
-              var8 = ri.parseSignedDecimalInt((byte) 113, (CharSequence) ((Object) var7_ref_String));
+              var8 = AccountNameResponses.parseSignedDecimalInt((byte) 113, (CharSequence) ((Object) var7_ref_String));
               var4 = var4 + (args[var8].length() - var5 + var6_int);
               continue;
             }
@@ -132,7 +132,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               continue;
             }
             var5Lifetime1++;
-            var10 = ri.parseSignedDecimalInt((byte) 118, (CharSequence) ((Object) var9));
+            var10 = AccountNameResponses.parseSignedDecimalInt((byte) 118, (CharSequence) ((Object) var9));
             discarded$0 = var6.append(param1.substring(var7, var8Lifetime1));
             var7 = var5Lifetime1;
             discarded$1 = var6.append(args[var10]);

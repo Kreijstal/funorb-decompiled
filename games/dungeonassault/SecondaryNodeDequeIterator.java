@@ -106,7 +106,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
           var5Lifetime1 = AlphaWidgetContainer.field_F[11] >> 8;
           var6Lifetime1 = MouseWheelInput.field_d << 4;
           var7Lifetime1 = 0;
-          var8Lifetime1 = oj.sampleFixedPointSine(var6Lifetime1, (byte) 51) >> 8;
+          var8Lifetime1 = MenuTextAndBackdropSupport.sampleFixedPointSine(var6Lifetime1, (byte) 51) >> 8;
           var9Lifetime1 = FixedPointCosineLookup.cosineWithAngleMask(8191, var6Lifetime1) >> 8;
           if (param0 != 439027688) {
             var20 = (String) null;
@@ -143,7 +143,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
               CombatState.field_e[var18] = CombatState.field_e[var18] + MasteryOrbWidget.field_R[var15][var18];
             }
             StrongCacheEntry.a(true, 0, AlphaWidgetContainer.field_F, false, var17, false, CombatState.field_e);
-            QuickChatParameterType.a(var13Lifetime1, var8Lifetime1, var7Lifetime1, var14, -106, var12Lifetime1, var9Lifetime1, var17);
+            QuickChatParameterType.drawLitStartupMeshFaces(var13Lifetime1, var8Lifetime1, var7Lifetime1, var14, -106, var12Lifetime1, var9Lifetime1, var17);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -243,7 +243,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
                 var11 = 255 & param1;
                 incrementValue$1 = param0;
                 param0++;
-                param8[incrementValue$1] = mp.bitwiseOr(ChatMessageBuffer.bitwiseAnd(ChatMessageBuffer.bitwiseAnd(65280, var10_int) * var11 >> 8, 65280), mp.bitwiseOr(ChatMessageBuffer.bitwiseAnd(ChatMessageBuffer.bitwiseAnd(16711935, var10_int) * var11 >> 8, 16711935), ChatMessageBuffer.bitwiseAnd(var10_int, -16777216)));
+                param8[incrementValue$1] = ClientSoundAndTextSupport.bitwiseOr(ChatMessageBuffer.bitwiseAnd(ChatMessageBuffer.bitwiseAnd(65280, var10_int) * var11 >> 8, 65280), ClientSoundAndTextSupport.bitwiseOr(ChatMessageBuffer.bitwiseAnd(ChatMessageBuffer.bitwiseAnd(16711935, var10_int) * var11 >> 8, 16711935), ChatMessageBuffer.bitwiseAnd(var10_int, -16777216)));
               } else {
                 param0++;
               }

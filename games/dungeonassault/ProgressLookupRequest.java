@@ -63,11 +63,11 @@ final class ProgressLookupRequest extends IntrusiveNode {
         RuntimeException var2 = null;
         var3 = DungeonAssault.field_K;
         try {
-          DequeWidgetContainer.a(SectorCacheStore.field_d, (byte) 93, DungeonGridDimensions.field_e, param1, param0, SoundCache.field_d, true);
+          DequeWidgetContainer.sortRankingsRowRange(SectorCacheStore.field_d, (byte) 93, DungeonGridDimensions.field_e, param1, param0, SoundCache.field_d, true);
           for (var2_int = 0; var2_int < SoundCache.field_d; var2_int++) {
             WhirlpoolHasher.field_k[param0 + var2_int] = var2_int;
           }
-          DequeWidgetContainer.a(OverlayActionState.field_d, (byte) -65, SingleChildWidgetContainer.field_B, param0, param0 + param0, SoundCache.field_d + param0, false);
+          DequeWidgetContainer.sortRankingsRowRange(OverlayActionState.field_d, (byte) -65, SingleChildWidgetContainer.field_B, param0, param0 + param0, SoundCache.field_d + param0, false);
           if (param0 < SoundCache.field_d) {
             SoundCache.field_d = param0;
           }
@@ -82,7 +82,7 @@ final class ProgressLookupRequest extends IntrusiveNode {
     final static void a(String param0, boolean param1, int param2, float param3) {
         try {
           if (null == MusicPatchPcmStream.field_r) {
-            MusicPatchPcmStream.field_r = new ProgressDialog(IndexedParticleEmitter.field_w, ub.field_o);
+            MusicPatchPcmStream.field_r = new ProgressDialog(IndexedParticleEmitter.field_w, DecodedSpritePixelBuffers.field_o);
             IndexedParticleEmitter.field_w.showDialog(MusicPatchPcmStream.field_r, -1);
           }
           MusicPatchPcmStream.field_r.setProgress(param1, param0, param3, (byte) 45);

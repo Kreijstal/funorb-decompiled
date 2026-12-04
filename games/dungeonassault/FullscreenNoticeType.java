@@ -29,8 +29,8 @@ final class FullscreenNoticeType {
             return false;
           }
           if (param0 == 2) {
-            var4 = CrossfadingMidiPcmStream.field_w[param2] + mf.field_d[param2] + IntrusiveNodeHashTable.field_m[param2];
-            var5 = mf.field_d[param3] - (-IntrusiveNodeHashTable.field_m[param3] - CrossfadingMidiPcmStream.field_w[param3]);
+            var4 = CrossfadingMidiPcmStream.field_w[param2] + DungeonMaskArtwork.field_d[param2] + IntrusiveNodeHashTable.field_m[param2];
+            var5 = DungeonMaskArtwork.field_d[param3] - (-IntrusiveNodeHashTable.field_m[param3] - CrossfadingMidiPcmStream.field_w[param3]);
             if (var5 > var4) {
               return true;
             }
@@ -40,8 +40,8 @@ final class FullscreenNoticeType {
             return !(param2 >= param3);
           }
           FullscreenNoticeType.a((byte) -57, 96);
-          var4Lifetime3 = CrossfadingMidiPcmStream.field_w[param2] + mf.field_d[param2] + IntrusiveNodeHashTable.field_m[param2];
-          var5Lifetime3 = mf.field_d[param3] - (-IntrusiveNodeHashTable.field_m[param3] - CrossfadingMidiPcmStream.field_w[param3]);
+          var4Lifetime3 = CrossfadingMidiPcmStream.field_w[param2] + DungeonMaskArtwork.field_d[param2] + IntrusiveNodeHashTable.field_m[param2];
+          var5Lifetime3 = DungeonMaskArtwork.field_d[param3] - (-IntrusiveNodeHashTable.field_m[param3] - CrossfadingMidiPcmStream.field_w[param3]);
           if (var5Lifetime3 > var4Lifetime3) {
             return true;
           }
@@ -63,8 +63,8 @@ final class FullscreenNoticeType {
           return false;
         }
         if (param0 == 2) {
-          var4Lifetime1 = CrossfadingMidiPcmStream.field_w[param2] + mf.field_d[param2] + IntrusiveNodeHashTable.field_m[param2];
-          var5Lifetime1 = mf.field_d[param3] - (-IntrusiveNodeHashTable.field_m[param3] - CrossfadingMidiPcmStream.field_w[param3]);
+          var4Lifetime1 = CrossfadingMidiPcmStream.field_w[param2] + DungeonMaskArtwork.field_d[param2] + IntrusiveNodeHashTable.field_m[param2];
+          var5Lifetime1 = DungeonMaskArtwork.field_d[param3] - (-IntrusiveNodeHashTable.field_m[param3] - CrossfadingMidiPcmStream.field_w[param3]);
           if (var5Lifetime1 > var4Lifetime1) {
             return true;
           }
@@ -74,8 +74,8 @@ final class FullscreenNoticeType {
           return !(param2 >= param3);
         }
         FullscreenNoticeType.a((byte) -57, 96);
-        var4Lifetime2 = CrossfadingMidiPcmStream.field_w[param2] + mf.field_d[param2] + IntrusiveNodeHashTable.field_m[param2];
-        var5Lifetime2 = mf.field_d[param3] - (-IntrusiveNodeHashTable.field_m[param3] - CrossfadingMidiPcmStream.field_w[param3]);
+        var4Lifetime2 = CrossfadingMidiPcmStream.field_w[param2] + DungeonMaskArtwork.field_d[param2] + IntrusiveNodeHashTable.field_m[param2];
+        var5Lifetime2 = DungeonMaskArtwork.field_d[param3] - (-IntrusiveNodeHashTable.field_m[param3] - CrossfadingMidiPcmStream.field_w[param3]);
         if (var5Lifetime2 > var4Lifetime2) {
           return true;
         }
@@ -94,7 +94,7 @@ final class FullscreenNoticeType {
 
     final static void a(byte param0, int param1) {
         UiWidget.field_k = (param1 & 54) >> 4;
-        mp.field_d = (12 & param1) >> 2;
+        ClientSoundAndTextSupport.field_d = (12 & param1) >> 2;
         if (param0 >= -58) {
           field_a = (String) null;
         }
@@ -102,8 +102,8 @@ final class FullscreenNoticeType {
           UiWidget.field_k = 2;
         }
         GzipDecompressor.field_c = param1 & 3;
-        if (2 < mp.field_d) {
-          mp.field_d = 2;
+        if (2 < ClientSoundAndTextSupport.field_d) {
+          ClientSoundAndTextSupport.field_d = 2;
         }
         if (2 < GzipDecompressor.field_c) {
           GzipDecompressor.field_c = 2;

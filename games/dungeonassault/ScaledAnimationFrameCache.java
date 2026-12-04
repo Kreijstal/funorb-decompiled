@@ -43,10 +43,10 @@ final class ScaledAnimationFrameCache extends IntrusiveNode {
         if (param1 >= 117) {
           return;
         }
-        ScaledAnimationFrameCache.a((byte) -71, -27);
+        ScaledAnimationFrameCache.resendPendingHighscoreRequests((byte) -71, -27);
     }
 
-    final static void a(byte param0, int param1) {
+    final static void resendPendingHighscoreRequests(byte param0, int param1) {
         int var3 = 0;
         HighscoreLookupRequest var4 = null;
         HighscoreSubmission var5 = null;
@@ -101,7 +101,7 @@ final class ScaledAnimationFrameCache extends IntrusiveNode {
           if (param0 != -1) {
             field_j = (RgbSprite) null;
           }
-          stackIn_6_0 = PacketBuffer.g(0);
+          stackIn_6_0 = PacketBuffer.buildFirstDecodedIndexedSprite(0);
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

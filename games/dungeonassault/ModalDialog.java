@@ -8,7 +8,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     boolean field_T;
     static int field_M;
     static RgbSprite field_Q;
-    static ob field_O;
+    static LayeredWidgetTreeNode field_O;
     static byte[][] field_P;
     private int field_U;
     static boolean field_S;

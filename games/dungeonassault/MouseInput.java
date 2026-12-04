@@ -28,10 +28,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
             DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {
               PackedBitSet.field_g = 1;
-              ua.field_a = 1;
+              DisplayNameValidationSupport.field_a = 1;
             } else {
               PackedBitSet.field_g = 2;
-              ua.field_a = 2;
+              DisplayNameValidationSupport.field_a = 2;
             }
             var2_int = param0.getModifiers();
             if ((8 & var2_int) != 0) {
@@ -93,7 +93,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
     public final synchronized void focusLost(java.awt.event.FocusEvent param0) {
         try {
           if (DungeonGridDimensions.field_f != null) {
-            ua.field_a = 0;
+            DisplayNameValidationSupport.field_a = 0;
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "mh.focusLost(" + (param0 != null ? "{...}" : "null") + ')');
@@ -173,8 +173,8 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         if (param0 < 76) {
           return false;
         }
-        if (!(param1 < uf.field_a)) {
-          return -uf.field_a + param1 < Raider.field_m.length ? true : false;
+        if (!(param1 < MeshPriorityBucketSupport.field_a)) {
+          return -MeshPriorityBucketSupport.field_a + param1 < Raider.field_m.length ? true : false;
         }
         if (PackedBitSet.field_a <= param1) {
           return Bzip2State.field_p.length > -PackedBitSet.field_a + param1 ? true : false;
@@ -258,7 +258,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (DungeonGridDimensions.field_f != null) {
             RaiderDetailsTooltip.field_m = 0;
-            ua.field_a = 0;
+            DisplayNameValidationSupport.field_a = 0;
             IsometricDungeonViewport.field_g = true;
             var2_int = param0.getModifiers();
             if (0 != (16 & var2_int)) {

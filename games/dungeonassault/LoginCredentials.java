@@ -57,7 +57,7 @@ abstract class LoginCredentials {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -119) {
-            LoginCredentials.a(true);
+            LoginCredentials.showLoginProgressNotice(true);
           }
           stackIn_3_0 = ProgressUpdateRequest.parseIntInRadix(param1, true, param2, 3703);
           return stackIn_3_0;
@@ -98,18 +98,18 @@ abstract class LoginCredentials {
 
     abstract LoginRequestType getLoginRequestType(int param0);
 
-    final static void a(boolean param0) {
+    final static void showLoginProgressNotice(boolean param0) {
         IndexedParticleEmitter.field_w.closeAllDialogs(1);
         if (param0) {
           if (MusicPatchPcmStream.field_r == null) {
-            MusicPatchPcmStream.field_r = new ProgressDialog(IndexedParticleEmitter.field_w, ub.field_o);
+            MusicPatchPcmStream.field_r = new ProgressDialog(IndexedParticleEmitter.field_w, DecodedSpritePixelBuffers.field_o);
           }
           IndexedParticleEmitter.field_w.showDialog(MusicPatchPcmStream.field_r, -1);
           return;
         }
         field_a = (ClientWidgetTheme) null;
         if (MusicPatchPcmStream.field_r == null) {
-          MusicPatchPcmStream.field_r = new ProgressDialog(IndexedParticleEmitter.field_w, ub.field_o);
+          MusicPatchPcmStream.field_r = new ProgressDialog(IndexedParticleEmitter.field_w, DecodedSpritePixelBuffers.field_o);
         }
         IndexedParticleEmitter.field_w.showDialog(MusicPatchPcmStream.field_r, -1);
     }

@@ -38,7 +38,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         if (!(param5 >= DungeonGridDimensions.field_e)) {
           SingleChildWidgetContainer.field_B = param5;
         }
-        mf.field_d[SoundCache.field_d] = param2;
+        DungeonMaskArtwork.field_d[SoundCache.field_d] = param2;
         IntrusiveNodeHashTable.field_m[SoundCache.field_d] = param3;
         CrossfadingMidiPcmStream.field_w[SoundCache.field_d] = param4;
         int var6 = param4 + param2 + param3;
@@ -105,7 +105,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           return;
         }
         if (this.field_x) {
-          t.transitionMusicWithVolume(1024, HorizontalScrollbar.field_B, false, true);
+          RaidMusicPlayback.transitionMusicWithVolume(1024, HorizontalScrollbar.field_B, false, true);
         }
         if (this.field_x) {
           TriangleMesh.a(-13716, this.field_z, 10);
@@ -122,7 +122,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         int[] var10 = new int[64];
         int[] var2 = var10;
         for (var3_int = 0; var3_int < 64; var3_int++) {
-          var10[var3_int] = mp.bitwiseOr(-2147483648, 1579032 + 65793 * var3_int);
+          var10[var3_int] = ClientSoundAndTextSupport.bitwiseOr(-2147483648, 1579032 + 65793 * var3_int);
         }
         RgbSprite var3 = ProceduralTextureGenerator.buildNoiseTexture(-32 + this.field_a, this.field_i - 28, var10, 16, 8, 0.125);
         int[] var4 = ProceduralTextureGenerator.buildNoiseNormalMap(-32 + this.field_a, this.field_i - 28, 0.125);
@@ -140,15 +140,15 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           this.advanceDialogAnimation((byte) -26);
         }
         DungeonAssaultScreen.drawInsetPanelShadow(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
-        DecodedSpriteMetrics.a(this.field_i - 26, 16, 14, 1, 2, 1);
-        DecodedSpriteMetrics.a(-26 + this.field_i, -24 + this.field_a, 14, 1, param0 - 35, 1);
-        vd.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
-        vd.a(this.field_a, 2, param0 ^ -14534, 2, 0, 6);
-        vd.a(this.field_a, 2, param0 - 14598, 2, 0, 54);
-        vd.a(-16 + this.field_a, 2, -14561, 2, 8, -16 + this.field_i);
-        vd.a(this.field_a, 2, param0 ^ -14534, 2, 0, -22 + this.field_i);
-        DecodedSpriteMetrics.a(40, 80, 14, 1, 2, 1);
-        DecodedSpriteMetrics.a(40, -88 + this.field_a, 14, 1, 2, 1);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(this.field_i - 26, 16, 14, 1, 2, 1);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, -24 + this.field_a, 14, 1, param0 - 35, 1);
+        RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
+        RaidTargetSelectionState.a(this.field_a, 2, param0 ^ -14534, 2, 0, 6);
+        RaidTargetSelectionState.a(this.field_a, 2, param0 - 14598, 2, 0, 54);
+        RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, -16 + this.field_i);
+        RaidTargetSelectionState.a(this.field_a, 2, param0 ^ -14534, 2, 0, -22 + this.field_i);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(40, 80, 14, 1, 2, 1);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(40, -88 + this.field_a, 14, 1, 2, 1);
         ReflectionCheckRequest.field_m.draw(8, 21);
         ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
         QuickChatParameterType.field_e.drawFlippedVertical(23, this.field_i - 38);
@@ -193,9 +193,9 @@ final class RaidEncounterDialog extends DungeonModalDialog {
           this.field_x = stackIn_4_1;
           this.field_C = 0;
           this.field_r = DraggableWidgetContainer.b(0, 4);
-          ub.a((byte) 15, this.field_r);
+          DecodedSpritePixelBuffers.a((byte) 15, this.field_r);
           this.field_H = DraggableWidgetContainer.b(0, 4);
-          ub.a((byte) 15, this.field_H);
+          DecodedSpritePixelBuffers.a((byte) 15, this.field_H);
           stackIn_7_1 = (0 == DraggableWidgetContainer.b(0, 2));
           this.field_s = stackIn_7_1;
           stackIn_10_1 = (DraggableWidgetContainer.b(0, 2) == 0);
@@ -324,7 +324,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         }
         var8 = new int[64];
         for (var9_int = 0; var9_int < 64; var9_int++) {
-          var8[var9_int] = mp.bitwiseOr(65793 * (24 + var9_int), -2147483648);
+          var8[var9_int] = ClientSoundAndTextSupport.bitwiseOr(65793 * (24 + var9_int), -2147483648);
         }
         var9 = null;
         if (this.field_C < 250) {
@@ -336,7 +336,7 @@ final class RaidEncounterDialog extends DungeonModalDialog {
         var13 = 79 % ((41 - param0) / 63);
         var14 = 230 + (var11 + (60 - this.field_o.field_v >> 1));
         SoftwareRasterizer.fillRectangle(-8 + var10, var11 - 8, 232, 232, 0);
-        rp.drawBeveledPanelBorder(4, 224, (byte) 108, var10 - 4, 224, DialogMessagePane.field_S, var11 - 4);
+        ClientSecureRandomState.drawBeveledPanelBorder(4, 224, (byte) 108, var10 - 4, 224, DialogMessagePane.field_S, var11 - 4);
         if (this.field_C >= 100) {
           this.field_p.drawAnimation(216, var11, (byte) 102, var10, 216);
           if (this.field_C >= 250) {

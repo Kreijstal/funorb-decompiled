@@ -28,11 +28,11 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
         try {
           var2_int = param1.length();
           if (var2_int == 0) {
-            stackIn_3_0 = ri.field_e;
+            stackIn_3_0 = AccountNameResponses.field_e;
             return stackIn_3_0;
           }
           if (var2_int > 63) {
-            stackIn_6_0 = ta.field_d;
+            stackIn_6_0 = GameRequestBuffers.field_d;
             return stackIn_6_0;
           }
           for (var3 = param0; var2_int > var3; var3++) {

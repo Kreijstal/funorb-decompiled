@@ -175,9 +175,9 @@ final class DiskCacheWorker implements Runnable {
         }
     }
 
-    final static int a(int param0, int param1, byte param2) {
+    final static int positiveModulo(int param0, int param1, byte param2) {
         if (param2 > -32) {
-          DiskCacheWorker.a(21, 83, (byte) -84);
+          DiskCacheWorker.positiveModulo(21, 83, (byte) -84);
         }
         int var3 = param1 >> 31 & param0 - 1;
         return ((param1 >>> 31) + param1) % param0 + var3;

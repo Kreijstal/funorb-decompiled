@@ -53,11 +53,11 @@ final class Bzip2State {
         field_v = null;
         field_e = null;
         if (param0 <= 76) {
-          Bzip2State.a(-94);
+          Bzip2State.getCurrentDisplayNameOrEmpty(-94);
         }
     }
 
-    final static String a(int param0) {
+    final static String getCurrentDisplayNameOrEmpty(int param0) {
         if (param0 >= -109) {
           Bzip2State.clearStaticReferences((byte) -113);
           if (CrossfadingMidiPcmStream.field_u == null) {

@@ -128,7 +128,7 @@ abstract class BitmapFont extends DualLinkNode {
                               if (!(!var8.startsWith("img="))) {
                                 try {
                                   var10 = (CharSequence) ((Object) var8.substring(4));
-                                  var9_int = ri.parseSignedDecimalInt((byte) 125, var10);
+                                  var9_int = AccountNameResponses.parseSignedDecimalInt((byte) 125, var10);
                                   var4 = var4 + this.field_x[var9_int].field_d;
                                   var3 = 0;
                                 } catch (java.lang.Exception decompiledCaughtParameter0) {
@@ -353,7 +353,7 @@ abstract class BitmapFont extends DualLinkNode {
                 }
               } else {
                 var4 = (CharSequence) ((Object) param0.substring(6));
-                field_F = ri.parseSignedDecimalInt((byte) 79, var4);
+                field_F = AccountNameResponses.parseSignedDecimalInt((byte) 79, var4);
               }
             } else {
               field_O = field_B;
@@ -438,7 +438,7 @@ abstract class BitmapFont extends DualLinkNode {
                               } else {
                                 try {
                                   var13 = (CharSequence) ((Object) var9_ref_String.substring(4));
-                                  var10 = ri.parseSignedDecimalInt((byte) 23, var13);
+                                  var10 = AccountNameResponses.parseSignedDecimalInt((byte) 23, var13);
                                   var11_ref_lo = this.field_x[var10];
                                   if (this.field_D == null) {
                                     stackIn_27_0 = var11_ref_lo.field_g;
@@ -605,7 +605,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 if (var15.startsWith("img=")) {
                                   try {
                                     var18 = (CharSequence) ((Object) var15.substring(4));
-                                    var16_int = ri.parseSignedDecimalInt((byte) 23, var18);
+                                    var16_int = AccountNameResponses.parseSignedDecimalInt((byte) 23, var18);
                                     var4 = var4 + this.field_x[var16_int].field_d;
                                     var10 = 0;
                                   } catch (java.lang.Exception decompiledCaughtParameter0) {

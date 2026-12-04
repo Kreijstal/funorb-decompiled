@@ -19,7 +19,7 @@ final class MusicPatch extends IntrusiveNode {
         if (param0 != 0) {
           field_l = (BinaryBitmapFont) null;
         }
-        return sl.b(15000);
+        return MembershipStartupResources.b(15000);
     }
 
     final boolean prepareSamples(byte param0, SoundCache param1, int[] param2, byte[] param3) {

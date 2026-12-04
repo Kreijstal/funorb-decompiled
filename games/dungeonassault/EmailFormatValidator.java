@@ -23,9 +23,9 @@ final class EmailFormatValidator extends TextFieldValidator {
             return stackIn_2_0;
           }
           if (this.getValidationStatus(param1, 52) != VerticalScrollbar.field_J) {
-            return sh.field_b;
+            return DungeonTraversalAndSoundSupport.field_b;
           }
-          stackIn_6_0 = uj.field_a;
+          stackIn_6_0 = BoundedRandomSupport.field_a;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -128,7 +128,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           }
           var7 = new LoginIdentifier(param4);
           var8 = new LoginIdentifier(param6);
-          stackIn_3_0 = op.a(var7, param0, param1, var8, param3, ~param5, param2);
+          stackIn_3_0 = AccountCreationService.a(var7, param0, param1, var8, param3, ~param5, param2);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

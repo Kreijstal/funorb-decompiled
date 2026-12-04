@@ -81,7 +81,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         RuntimeException var6 = null;
         try {
           if (this.field_V == param0) {
-            li.c(param1 + 218);
+            RaidRankingsQueue.c(param1 + 218);
           } else {
             if (this.field_N == param0) {
               discarded$1 = this.submitRegistration((byte) -124);
@@ -469,13 +469,13 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_K.field_o = (WidgetRenderer) ((Object) dupTemp$1);
         String var2 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{this.getLinkOpenMarkup((byte) -47), this.getLinkCloseMarkup((byte) -115)}, MenuSelectionInput.field_h, 30496);
         int var3 = 20;
-        var3 = var3 + this.addLabeledField(3, mp.field_b, this.field_O, var3, 170);
+        var3 = var3 + this.addLabeledField(3, ClientSoundAndTextSupport.field_b, this.field_O, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(-96, var3, RaiderTypeDefinitions.field_a, "", 170, this.field_U, 20) + 5);
         var3 = var3 + this.addLabeledField(3, RaidPartySelectionDialog.field_r, this.field_K, var3, 170);
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(DungeonRoomPreviewState.field_a, this.field_L, -126, AccountCreationFlow.field_b, 170, var3));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(WeightedCacheEntry.field_B, this.field_R, -123, StateStyledWidget.field_z, 170, var3));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(ScaledAnimationFrameCache.field_o, 170, var3, this.field_S, 3);
-        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_x, 25, this.field_T, true, this.field_x - 120, 5, ta.field_e, 11579568, SaveChangesDialog.field_q);
+        LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_x, 25, this.field_T, true, this.field_x - 120, 5, GameRequestBuffers.field_e, 11579568, SaveChangesDialog.field_q);
         this.addChild((byte) -117, var4);
         var3 = var3 + var4.field_s;
         DefaultTextWidgetRenderer var5 = new DefaultTextWidgetRenderer(MusicPatchNode.field_C, 0, 0, 0, 0, 16777215, -1, 0, 0, MusicPatchNode.field_C.field_H, -1, 2147483647, true);
@@ -571,7 +571,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (VerticalScrollbar.field_J == var4) {
             return false;
           }
-          if (ub.field_s == var4) {
+          if (DecodedSpritePixelBuffers.field_s == var4) {
             return false;
           }
           if (var4 != BufferedRandomAccessFile.field_g) {

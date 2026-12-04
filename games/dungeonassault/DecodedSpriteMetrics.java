@@ -9,7 +9,7 @@ final class DecodedSpriteMetrics {
     static int field_e;
     static String field_a;
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
+    final static void drawVerticalFrameTrim(int param0, int param1, int param2, int param3, int param4, int param5) {
         RuntimeException decompiledCaughtException = null;
         int var6_int = 0;
         RuntimeException var6 = null;

@@ -27,12 +27,12 @@ final class IntegerListNode extends IntrusiveNode {
         field_k = null;
     }
 
-    final static void a(int param0, int param1, BitmapFont param2, boolean param3, boolean param4, int param5, int param6, int param7, int param8, int param9, RgbSprite[] param10, RgbSprite[] param11) {
+    final static void configureStartupInterface(int param0, int param1, BitmapFont param2, boolean param3, boolean param4, int param5, int param6, int param7, int param8, int param9, RgbSprite[] param10, RgbSprite[] param11) {
         if (!param3) {
           return;
         }
         try {
-          AgeValidator.a(param6, 0, param8, param7, param1, param5, param9, param11, param1, param0, param10, param2, param2, param9, param4);
+          AgeValidator.configureAndOpenStartupOverlay(param6, 0, param8, param7, param1, param5, param9, param11, param1, param0, param10, param2, param2, param9, param4);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "a.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ',' + param4 + ',' + param5 + ',' + param6 + ',' + param7 + ',' + param8 + ',' + param9 + ',' + (param10 != null ? "{...}" : "null") + ',' + (param11 != null ? "{...}" : "null") + ')');
         }

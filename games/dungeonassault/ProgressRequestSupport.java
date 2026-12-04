@@ -18,12 +18,12 @@ class ProgressRequestSupport extends DualLinkNode {
           }
           var4 = (ProgressUpdateRequest) (DebouncedFieldValidator.field_a.beginBackward(-24172));
           while (var4 != null) {
-            oj.writeProgressUpdatePacket(param1, var4, true);
+            MenuTextAndBackdropSupport.writeProgressUpdatePacket(param1, var4, true);
             var4 = (ProgressUpdateRequest) (DebouncedFieldValidator.field_a.nextBackward(4));
           }
           var5 = (ProgressLookupRequest) (DiskCacheWorker.field_i.beginBackward(-24172));
           while (var5 != null) {
-            ta.writeProgressLookupPacket((byte) 11, param1, var5);
+            GameRequestBuffers.writeProgressLookupPacket((byte) 11, param1, var5);
             var5 = (ProgressLookupRequest) (DiskCacheWorker.field_i.nextBackward(4));
           }
           return;

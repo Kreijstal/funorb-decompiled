@@ -21,7 +21,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         this.field_O.clearText(72);
         this.field_R.clearText(50);
         if (param0 != 22377) {
-          LoginPanel.b(true);
+          LoginPanel.showLoginAndResetClientStage(true);
         }
     }
 
@@ -62,7 +62,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
                   if (!this.field_M) {
                     QueuedBinaryServiceSubmission.a(param1 - 178);
                   } else {
-                    li.c(param1 + 218);
+                    RaidRankingsQueue.c(param1 + 218);
                   }
                 }
               }
@@ -166,12 +166,12 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
         }
     }
 
-    final static void b(boolean param0) {
+    final static void showLoginAndResetClientStage(boolean param0) {
         if (!AsyncUrlDownload.field_l) {
           throw new IllegalStateException();
         }
-        oj.field_b = true;
-        t.requestLoginScreen(param0, 0);
+        MenuTextAndBackdropSupport.field_b = true;
+        RaidMusicPlayback.requestLoginScreen(param0, 0);
         AccountNameAvailabilityValidator.field_n = 0;
     }
 
@@ -295,7 +295,7 @@ final class LoginPanel extends DequeWidgetContainer implements TextFieldListener
           this.field_O = (EditableTextField) ((Object) new ValidatedTextField(param0, (WidgetEventListener) (this), 100));
           this.field_R = (EditableTextField) ((Object) new ValidatedTextField("", (WidgetEventListener) (this), 20));
           if (!this.field_X) {
-            this.field_U = new InteractiveWidget(uo.field_e, (WidgetEventListener) null);
+            this.field_U = new InteractiveWidget(CachedResourceArchiveFactory.field_e, (WidgetEventListener) null);
             stackIn_18_1 = null;
             stackIn_18_2 = null;
             if (!this.field_M) {

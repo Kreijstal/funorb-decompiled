@@ -71,7 +71,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         this(param0, param1, param1, param2, param2, param3, param4, param5, param6, param7, -1, 2147483647, false);
     }
 
-    final static int a(int param0, int param1) {
+    final static int signedBitLength(int param0, int param1) {
         int var2;
         int var2Lifetime1;
         if (param1 == 0) {
@@ -111,7 +111,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
           var2Lifetime1 += 8;
         }
         if (param0 != 1) {
-          DefaultTextWidgetRenderer.a(-47, -9);
+          DefaultTextWidgetRenderer.signedBitLength(-47, -9);
         }
         if (param1 < -16) {
           param1 = param1 >> 4;

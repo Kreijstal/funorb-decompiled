@@ -57,7 +57,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         int var2 = (this.field_a - 200 >> 1) + this.field_k;
         int var3 = this.field_j + 80;
         SoftwareRasterizer.fillRectangle(var2 - 5, -5 + var3, 210, 210, 0);
-        rp.drawBeveledPanelBorder(4, 202, (byte) 108, var2 - 1, 202, DialogMessagePane.field_S, -1 + var3);
+        ClientSecureRandomState.drawBeveledPanelBorder(4, 202, (byte) 108, var2 - 1, 202, DialogMessagePane.field_S, -1 + var3);
         this.field_o.drawAnimation(200, var3, (byte) 102, var2, 200);
         if (this.field_w == null) {
           this.drawRaidTreasureAndRiskSummary(this.field_k, -80 + (this.field_j + this.field_i), this.field_a, (byte) 4, 80);
@@ -392,7 +392,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         int[] var10 = new int[64];
         int[] var2 = var10;
         for (var3_int = 0; var3_int < 64; var3_int++) {
-          var10[var3_int] = mp.bitwiseOr(-2147483648, 1579032 + var3_int * 65793);
+          var10[var3_int] = ClientSoundAndTextSupport.bitwiseOr(-2147483648, 1579032 + var3_int * 65793);
         }
         RgbSprite var3 = ProceduralTextureGenerator.buildNoiseTexture(this.field_a - 32, this.field_i - 28, var10, 16, 8, 0.125);
         int[] var4 = ProceduralTextureGenerator.buildNoiseNormalMap(this.field_a - 32, -28 + this.field_i, 0.125);
@@ -408,15 +408,15 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         if (param0 == 37) {
           var6.drawOpaque(16, 16);
           DungeonAssaultScreen.drawInsetPanelShadow(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
-          DecodedSpriteMetrics.a(-26 + this.field_i, 16, 14, 1, 2, 1);
-          DecodedSpriteMetrics.a(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
-          vd.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
-          vd.a(this.field_a, 2, -14561, 2, 0, 6);
-          vd.a(this.field_a, 2, param0 - 14598, 2, 0, 54);
-          vd.a(-16 + this.field_a, 2, -14561, 2, 8, this.field_i - 16);
-          vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
-          DecodedSpriteMetrics.a(40, 70, 14, 1, 2, 1);
-          DecodedSpriteMetrics.a(40, this.field_a - 78, 14, 1, 2, 1);
+          DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, 16, 14, 1, 2, 1);
+          DecodedSpriteMetrics.drawVerticalFrameTrim(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
+          RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
+          RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, 6);
+          RaidTargetSelectionState.a(this.field_a, 2, param0 - 14598, 2, 0, 54);
+          RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, this.field_i - 16);
+          RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
+          DecodedSpriteMetrics.drawVerticalFrameTrim(40, 70, 14, 1, 2, 1);
+          DecodedSpriteMetrics.drawVerticalFrameTrim(40, this.field_a - 78, 14, 1, 2, 1);
           ReflectionCheckRequest.field_m.draw(8, 21);
           ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
           QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
@@ -428,15 +428,15 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         this.drawRaidTreasureAndRiskSummary(-55, 119, -92, (byte) -82, -62);
         var6.drawOpaque(16, 16);
         DungeonAssaultScreen.drawInsetPanelShadow(23, 13, this.field_a - 46, -34 + this.field_i, 256, 32, 8, 128);
-        DecodedSpriteMetrics.a(-26 + this.field_i, 16, 14, 1, 2, 1);
-        DecodedSpriteMetrics.a(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
-        vd.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
-        vd.a(this.field_a, 2, -14561, 2, 0, 6);
-        vd.a(this.field_a, 2, param0 - 14598, 2, 0, 54);
-        vd.a(-16 + this.field_a, 2, -14561, 2, 8, this.field_i - 16);
-        vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
-        DecodedSpriteMetrics.a(40, 70, 14, 1, 2, 1);
-        DecodedSpriteMetrics.a(40, this.field_a - 78, 14, 1, 2, 1);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, 16, 14, 1, 2, 1);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(this.field_i - 26, this.field_a - 24, 14, 1, param0 ^ 39, 1);
+        RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
+        RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, 6);
+        RaidTargetSelectionState.a(this.field_a, 2, param0 - 14598, 2, 0, 54);
+        RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, this.field_i - 16);
+        RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(40, 70, 14, 1, 2, 1);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(40, this.field_a - 78, 14, 1, 2, 1);
         ReflectionCheckRequest.field_m.draw(8, 21);
         ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
         QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
@@ -480,7 +480,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           this.field_D = 0;
           var2_int = this.field_p.field_Y.field_o;
           this.field_n = new HorizontalScrollbar(40 + this.field_k, this.field_i + this.field_j - 118, 0, this.field_a - 80, var2_int, this.field_D);
-          t.transitionMusicWithVolume(64, DungeonViewSettings.field_Ib, true, true);
+          RaidMusicPlayback.transitionMusicWithVolume(64, DungeonViewSettings.field_Ib, true, true);
           this.field_y = AccountRegistrationPanel.field_M[0];
           this.field_o = new SpriteAnimationPlayer(this.field_y);
           if (this.field_p.field_Y.field_l <= 0) {
@@ -656,7 +656,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                       var7 = 0;
                       while (true) {
                         if (var7 >= 4) {
-                          var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{((String) (var9)).toUpperCase()}, rp.field_a, 30496);
+                          var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{((String) (var9)).toUpperCase()}, ClientSecureRandomState.field_a, 30496);
                           break regionExit1;
                         }
                         if ((1 << var7 & var3) == 0) {
@@ -666,7 +666,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                         break;
                       }
                       var10 = this.field_p.field_Y.field_A[var7].field_n.field_F;
-                      var11 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var10.toUpperCase()}, rp.field_a, 30496);
+                      var11 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var10.toUpperCase()}, ClientSecureRandomState.field_a, 30496);
                       var5 = var11;
                       this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var11);
                       this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
@@ -760,7 +760,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             var7Lifetime1 = 0;
             while (true) {
               if (var7Lifetime1 >= 4) {
-                var15 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{((String) (var14)).toUpperCase()}, rp.field_a, 30496);
+                var15 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{((String) (var14)).toUpperCase()}, ClientSecureRandomState.field_a, 30496);
                 this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var15);
                 this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
                 this.d((byte) -88);
@@ -773,7 +773,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
               break;
             }
             var16 = this.field_p.field_Y.field_A[var7Lifetime1].field_n.field_F;
-            var17 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var16.toUpperCase()}, rp.field_a, 30496);
+            var17 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var16.toUpperCase()}, ClientSecureRandomState.field_a, 30496);
             this.showRaidResultMessage(true, 16711680, LogoMeshMaterial.field_e + "<br><br>" + var17);
             this.setRaidResultBanner(MusicPatchNode.field_n, 8421504, -103);
             this.d((byte) -88);
@@ -838,7 +838,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             DungeonOverviewScreen.field_v.drawRightAligned(EmailValidationError.field_b, var7, var8, this.field_r, -1);
             DungeonOverviewScreen.field_v.drawString(Integer.toString(this.field_D), var7, var8, this.field_r, -1);
             var8 = var8 + (2 + DungeonOverviewScreen.field_v.field_H);
-            DungeonOverviewScreen.field_v.drawRightAligned(li.field_e, var7, var8, this.field_r, -1);
+            DungeonOverviewScreen.field_v.drawRightAligned(RaidRankingsQueue.field_e, var7, var8, this.field_r, -1);
             DungeonOverviewScreen.field_v.drawString((int)(0.5 + 100.0 * this.field_p.field_Y.calculateDragonWakeRisk(DungeonProfileState.field_d.field_N, this.field_D, 82)) + "%", var7, var8, this.field_r, -1);
             var8 = var8 + (2 + DungeonOverviewScreen.field_v.field_H);
             if (var6 > this.field_p.field_Y.getMaximumHoardGoldToSteal(-82)) {

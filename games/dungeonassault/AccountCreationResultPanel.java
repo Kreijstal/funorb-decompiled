@@ -192,7 +192,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               var4 = param0.message;
               if (param0.statusCode == 248) {
                 if (!param2) {
-                  li.a(-8);
+                  RaidRankingsQueue.a(-8);
                 }
                 var4 = LinearSliderRenderer.field_l;
                 this.field_Wb = true;
@@ -246,7 +246,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         this.showAccountCreationResult(DungeonBuilderScreen.createAccountErrorResult(248, LinearSliderRenderer.field_l, -28323), true, true);
     }
 
-    final static void k(byte param0) {
+    final static void closeLoginAndProgressDialogs(byte param0) {
         if (IndexedParticleEmitter.field_w != null) {
           IndexedParticleEmitter.field_w.snapAndPruneDialogs(-33);
         }
@@ -265,7 +265,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
         DualLinkHashTable.a((byte) -81);
     }
 
-    final static RgbSprite a(byte param0, int param1) {
+    final static RgbSprite getDungeonPieceSprite(byte param0, int param1) {
         if (param1 == 0) {
           return null;
         }

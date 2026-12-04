@@ -14,8 +14,8 @@ final class VolumeAdjustedMusicTrack {
         if (param0 != 96) {
           return;
         }
-        if (null != ub.field_n) {
-          ub.field_n.dispose();
+        if (null != DecodedSpritePixelBuffers.field_n) {
+          DecodedSpritePixelBuffers.field_n.dispose();
           if (null != AchievementIconEntry.field_n) {
             AchievementIconEntry.field_n.dispose();
             return;
@@ -62,8 +62,8 @@ final class VolumeAdjustedMusicTrack {
             stackIn_4_0 = null;
             return (BinaryBitmapFont) (stackIn_4_0);
           }
-          var2 = new BinaryBitmapFont(param0, MusicPatchPcmStream.field_t, RichTextLayout.field_g, DecodedSpriteMetrics.field_f, DialControlRenderer.field_k, ub.field_q);
-          sb.clearDecodedSpriteBuffers(500);
+          var2 = new BinaryBitmapFont(param0, MusicPatchPcmStream.field_t, RichTextLayout.field_g, DecodedSpriteMetrics.field_f, DialControlRenderer.field_k, DecodedSpritePixelBuffers.field_q);
+          SpriteDecodeBufferCleanup.clearDecodedSpriteBuffers(500);
           stackIn_6_0 = var2;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

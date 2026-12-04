@@ -28,7 +28,7 @@ final class HighscoreServiceReplies {
             stackIn_16_0 = DungeonRaidScreen.field_V;
           }
           var3 = stackIn_16_0;
-          var2 = uf.field_b + var3;
+          var2 = MeshPriorityBucketSupport.field_b + var3;
         }
         return var2;
     }

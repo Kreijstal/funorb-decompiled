@@ -39,7 +39,7 @@ final class PcmOutputWorker implements Runnable {
         return null;
     }
 
-    final static int a(int param0) {
+    final static int pollArchiveNetworkConnection(int param0) {
         try {
           int stackIn_14_0 = 0;
           int stackIn_24_0 = 0;
@@ -66,7 +66,7 @@ final class PcmOutputWorker implements Runnable {
             }
             if (RememberedLoginMethod.field_f == 1) {
               if (IterableNodeHashTable.field_e.status == 2) {
-                stackIn_14_0 = KeyboardQueueState.a(-5, -1);
+                stackIn_14_0 = KeyboardQueueState.recordArchiveConnectionFailure(-5, -1);
                 return stackIn_14_0;
               }
               if (IterableNodeHashTable.field_e.status == 1) {
@@ -76,7 +76,7 @@ final class PcmOutputWorker implements Runnable {
             if (RememberedLoginMethod.field_f == 2) {
               QueuedAchievementQuery.field_l = new BufferedSocket((java.net.Socket) (IterableNodeHashTable.field_e.result), ByteArrayPoolSupport.field_f);
               var2 = new PacketBuffer(13);
-              AccountRegistrationPanel.a(ri.field_b, var2, CombatState.field_a, param0 + 127, RadialSelectorWidget.field_J);
+              AccountRegistrationPanel.a(AccountNameResponses.field_b, var2, CombatState.field_a, param0 + 127, RadialSelectorWidget.field_J);
               var2.writeByte(6, 15);
               var2.writeInt((byte) 63, ValidationStatusIcon.field_I);
               QueuedAchievementQuery.field_l.queueWrite(var2.payload, false, 0, 13);
@@ -86,13 +86,13 @@ final class PcmOutputWorker implements Runnable {
             if (RememberedLoginMethod.field_f == 3) {
               if (0 >= QueuedAchievementQuery.field_l.availableBytes(0)) {
                 if (DungeonAssetInitialization.correctedCurrentTimeMillis(-2456) > FindDragonDialog.field_s) {
-                  stackIn_29_0 = KeyboardQueueState.a(param0 - 5, -2);
+                  stackIn_29_0 = KeyboardQueueState.recordArchiveConnectionFailure(param0 - 5, -2);
                   return stackIn_29_0;
                 }
               } else {
                 var1_int = QueuedAchievementQuery.field_l.readSingleByte((byte) -108);
                 if (0 != var1_int) {
-                  stackIn_24_0 = KeyboardQueueState.a(-5, var1_int);
+                  stackIn_24_0 = KeyboardQueueState.recordArchiveConnectionFailure(-5, var1_int);
                   return stackIn_24_0;
                 }
                 RememberedLoginMethod.field_f = RememberedLoginMethod.field_f + 1;
@@ -114,7 +114,7 @@ final class PcmOutputWorker implements Runnable {
           } catch (java.io.IOException decompiledCaughtParameter0) {
             decompiledCaughtException = decompiledCaughtParameter0;
             var1 = (IOException) (Object) decompiledCaughtException;
-            return KeyboardQueueState.a(-5, -3);
+            return KeyboardQueueState.recordArchiveConnectionFailure(-5, -3);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

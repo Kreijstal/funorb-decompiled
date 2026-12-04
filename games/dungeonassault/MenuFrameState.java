@@ -10,7 +10,7 @@ final class MenuFrameState {
     static RgbSprite field_a;
     static QuickChatParameterType field_b;
 
-    final static void b(int param0) {
+    final static void checkMenuInitializationGuard(int param0) {
         if (param0 <= 34) {
           StringBuilder var2 = (StringBuilder) null;
           MenuFrameState.resizeBuilderWithPadding((StringBuilder) null, 'ﾍ', -124, false);
@@ -21,7 +21,7 @@ final class MenuFrameState {
         field_a = null;
         field_f = null;
         if (param0 != 30111) {
-          MenuFrameState.b(93);
+          MenuFrameState.checkMenuInitializationGuard(93);
           field_b = null;
           return;
         }

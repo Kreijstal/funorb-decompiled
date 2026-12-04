@@ -30,7 +30,7 @@ final class WhirlpoolHasher {
         int var8 = 0;
         var8 = DungeonAssault.field_K;
         try {
-          this.field_m[this.field_h] = (byte)mp.bitwiseOr((int) this.field_m[this.field_h], 128 >>> ChatMessageBuffer.bitwiseAnd(this.field_d, 7));
+          this.field_m[this.field_h] = (byte)ClientSoundAndTextSupport.bitwiseOr((int) this.field_m[this.field_h], 128 >>> ChatMessageBuffer.bitwiseAnd(this.field_d, 7));
           if (param0 != -88) {
             this.reset(-45);
           }
@@ -216,7 +216,7 @@ final class WhirlpoolHasher {
             var8 = 255 & param2[var5_int] << var6 | (param2[var5_int + 1] & 255) >>> -var6 + 8;
             if (0 <= var8 &&
               var8 < 256) {
-              this.field_m[this.field_h] = (byte)mp.bitwiseOr((int) this.field_m[this.field_h], var8 >>> var7);
+              this.field_m[this.field_h] = (byte)ClientSoundAndTextSupport.bitwiseOr((int) this.field_m[this.field_h], var8 >>> var7);
               this.field_h = this.field_h + 1;
               this.field_d = this.field_d + (8 - var7);
               if (this.field_d == 512) {
@@ -236,7 +236,7 @@ final class WhirlpoolHasher {
             var8Lifetime1 = 0;
           } else {
             var8Lifetime1 = param2[var5_int] << var6 & 255;
-            this.field_m[this.field_h] = (byte)mp.bitwiseOr((int) this.field_m[this.field_h], var8Lifetime1 >>> var7);
+            this.field_m[this.field_h] = (byte)ClientSoundAndTextSupport.bitwiseOr((int) this.field_m[this.field_h], var8Lifetime1 >>> var7);
           }
           if (param0 + (long)var7 < 8L) {
             this.field_d = (int)((long)this.field_d + param0);

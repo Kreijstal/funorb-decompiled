@@ -130,15 +130,15 @@ final class RaiderTypeImageButton extends DungeonImageButton {
           SoftwareRasterizer.clearRaster();
           var11.drawSilhouette(0, 0, 16744448);
           DisplayNameSelectionPanel.drawRaiderBaseStatLabels(52, this.field_Q, 95, 16744448, var14);
-          rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
+          ClientSecureRandomState.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           var13.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           var11.drawSilhouette(0, 0, 12690143);
           DisplayNameSelectionPanel.drawRaiderBaseStatLabels(52, this.field_Q, 118, 10449103, var14);
-          rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
+          ClientSecureRandomState.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           var11.bindAsRenderTarget();
           DisplayNameSelectionPanel.drawRaiderBaseStatLabels(52, this.field_Q, 115, 12632256, var14);
-          rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
+          ClientSecureRandomState.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           var16 = CheckboxWidget.a(16, var12, 255, (byte) 99);
           var17 = CheckboxWidget.a(16, var12, 16711680, (byte) -128);

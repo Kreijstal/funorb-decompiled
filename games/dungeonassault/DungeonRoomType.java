@@ -59,7 +59,7 @@ final class DungeonRoomType {
         return false;
     }
 
-    final static void a(String param0, int param1) {
+    final static void requestNamedRaidTarget(String param0, int param1) {
         int var2_int = 0;
         try {
           if (ScrollableWidgetContainer.c(true)) {

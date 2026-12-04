@@ -32,7 +32,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var4 = (CharSequence) ((Object) param1);
-          var3_int = this.field_h.field_a.findIndex(to.hashCp1252Text(123, var4), -117);
+          var3_int = this.field_h.field_a.findIndex(ClientOverlayActionSupport.hashCp1252Text(123, var4), -117);
           stackIn_8_0 = this.tryLoadGroup(param0, var3_int);
           return stackIn_8_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -81,14 +81,14 @@ final class ResourceArchive {
           field_a = (String) null;
         }
         LoginIdentifier.field_f = new AccountRegistrationPanel();
-        ta.field_a.replaceContent(1, LoginIdentifier.field_f);
+        GameRequestBuffers.field_a.replaceContent(1, LoginIdentifier.field_f);
     }
 
     final static void initializeLogoAnimation(byte param0, ResourceArchive param1, PcmStreamMixer param2, int param3) {
         DefaultTextWidgetRenderer.field_b = WeightedLruCache.getClientTicksPerSecond(1) * param3 / 1000;
         DungeonRoomType.preloadStartupLogoAudio((byte) -125, param1);
         DungeonAssetInitialization.loadStartupLogoMeshesAndMaterials(31913, param1);
-        ob.loadStartupLogoFinalFrame((byte) -53, param1);
+        LayeredWidgetTreeNode.loadStartupLogoFinalFrame((byte) -53, param1);
         InteractiveWidget.initializeLogoSpecularLookup((byte) 65);
         DungeonStatAllocationDialog.buildStartupLogoGlow((byte) -117);
         if (param0 >= -67) {
@@ -134,7 +134,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_h.field_a.findIndex(to.hashCp1252Text(param1 ^ 122, var4), -125);
+          var3_int = this.field_h.field_a.findIndex(ClientOverlayActionSupport.hashCp1252Text(param1 ^ 122, var4), -125);
           if (param1 <= var3_int) {
             return true;
           }
@@ -175,7 +175,7 @@ final class ResourceArchive {
             return stackIn_5_0;
           }
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_h.field_a.findIndex(to.hashCp1252Text(115, var4), -119);
+          var3_int = this.field_h.field_a.findIndex(ClientOverlayActionSupport.hashCp1252Text(115, var4), -119);
           stackIn_7_0 = this.getGroupLoadPercent(param1 ^ 123, var3_int);
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -277,12 +277,12 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var7 = (CharSequence) ((Object) param1);
-          var4_int = this.field_h.field_a.findIndex(to.hashCp1252Text(121, var7), -120);
+          var4_int = this.field_h.field_a.findIndex(ClientOverlayActionSupport.hashCp1252Text(121, var7), -120);
           if (var4_int < 0) {
             return false;
           }
           var8 = (CharSequence) ((Object) param0);
-          var5 = this.field_h.field_n[var4_int].findIndex(to.hashCp1252Text(121, var8), -126);
+          var5 = this.field_h.field_n[var4_int].findIndex(ClientOverlayActionSupport.hashCp1252Text(121, var8), -126);
           if (0 <= var5) {
             return true;
           }
@@ -370,12 +370,12 @@ final class ResourceArchive {
           param2 = param2.toLowerCase();
           param1 = param1.toLowerCase();
           var7 = (CharSequence) ((Object) param2);
-          var4_int = this.field_h.field_a.findIndex(to.hashCp1252Text(115, var7), -121);
+          var4_int = this.field_h.field_a.findIndex(ClientOverlayActionSupport.hashCp1252Text(115, var7), -121);
           if (!this.validateGroupId(param0 + 13702, var4_int)) {
             return false;
           }
           var8 = (CharSequence) ((Object) param1);
-          var5 = this.field_h.field_n[var4_int].findIndex(to.hashCp1252Text(117, var8), -117);
+          var5 = this.field_h.field_n[var4_int].findIndex(ClientOverlayActionSupport.hashCp1252Text(117, var8), -117);
           stackIn_9_0 = this.tryLoadFile(var5, 2, var4_int);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -424,13 +424,13 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var6 = (CharSequence) ((Object) param0);
-          var4_int = this.field_h.field_a.findIndex(to.hashCp1252Text(116, var6), -121);
+          var4_int = this.field_h.field_a.findIndex(ClientOverlayActionSupport.hashCp1252Text(116, var6), -121);
           if (!this.validateGroupId(-1, var4_int)) {
             stackIn_7_0 = null;
             return (byte[]) (stackIn_7_0);
           }
           var7 = (CharSequence) ((Object) param1);
-          var5 = this.field_h.field_n[var4_int].findIndex(to.hashCp1252Text(118, var7), -124);
+          var5 = this.field_h.field_n[var4_int].findIndex(ClientOverlayActionSupport.hashCp1252Text(118, var7), -124);
           stackIn_9_0 = this.getFile(5, var4_int, var5);
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -496,7 +496,7 @@ final class ResourceArchive {
           }
           param0 = param0.toLowerCase();
           var4 = (CharSequence) ((Object) param0);
-          var3_int = this.field_h.field_a.findIndex(to.hashCp1252Text(118, var4), param1 - 1119);
+          var3_int = this.field_h.field_a.findIndex(ClientOverlayActionSupport.hashCp1252Text(118, var4), param1 - 1119);
           if (!this.validateGroupId(param1 ^ -1001, var3_int)) {
             stackIn_6_0 = -1;
             return stackIn_6_0;
@@ -908,7 +908,7 @@ final class ResourceArchive {
           }
           param1 = param1.toLowerCase();
           var5 = (CharSequence) ((Object) param1);
-          var4_int = this.field_h.field_n[param2].findIndex(to.hashCp1252Text(121, var5), -125);
+          var4_int = this.field_h.field_n[param2].findIndex(ClientOverlayActionSupport.hashCp1252Text(121, var5), -125);
           if (this.validateFileId(var4_int, param2, (byte) -109)) {
             stackIn_10_0 = var4_int;
             return stackIn_10_0;

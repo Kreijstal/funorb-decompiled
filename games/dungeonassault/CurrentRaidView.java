@@ -8,7 +8,7 @@ final class CurrentRaidView {
     static String field_d;
     static DungeonRaidScreen field_e;
 
-    final static void a(String param0, int param1, int param2) {
+    final static void setLoadingPhase(String param0, int param1, int param2) {
         AnimatedTooltipDisplay.field_f = param2;
         if (param1 < 10) {
           return;
@@ -42,7 +42,7 @@ final class CurrentRaidView {
           return;
         }
         try {
-          uo.a(256, -1 + param2.length, param2, param0, 0);
+          CachedResourceArchiveFactory.a(256, -1 + param2.length, param2, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "ik.C(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

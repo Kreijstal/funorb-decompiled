@@ -141,8 +141,8 @@ final class VerticalScrollbar extends DungeonWidget {
         var7 = DungeonAssault.field_K;
         var4 = param0 + this.field_t;
         var5 = this.field_i + param2;
-        GrowableIntArray.a(var5, AchievementIconEntry.field_q, var4, (byte) 99);
-        GrowableIntArray.a(this.field_F + var5 + 10, TextTooltip.field_f, var4, (byte) 99);
+        GrowableIntArray.drawClippedDarkeningMask(var5, AchievementIconEntry.field_q, var4, (byte) 99);
+        GrowableIntArray.drawClippedDarkeningMask(this.field_F + var5 + 10, TextTooltip.field_f, var4, (byte) 99);
         for (var6 = 0; var6 < 7; var6++) {
           ProceduralTextureGenerator.drawVerticalNoiseLine(var6 + (6 + var4), var5 + 11, this.field_F - 2, DialogMessagePane.field_M);
         }
@@ -166,8 +166,8 @@ final class VerticalScrollbar extends DungeonWidget {
           }
           var6Lifetime3 = stackIn_19_0;
           SoftwareRasterizer.setClip(var4 + 4, var6Lifetime3 + var5 + 5, TriangleMesh.field_q.field_y + (4 + var4), TriangleMesh.field_q.field_v / 2 + (var6Lifetime3 + 10) + (var5 + 5));
-          GrowableIntArray.a(10 + var5 + var6Lifetime3, ModalDialogHost.field_G, var4 + 4, (byte) 99);
-          GrowableIntArray.a(var5 - (-10 - var6Lifetime3) - 23, ModalDialogHost.field_G, 4 + var4, (byte) 99);
+          GrowableIntArray.drawClippedDarkeningMask(10 + var5 + var6Lifetime3, ModalDialogHost.field_G, var4 + 4, (byte) 99);
+          GrowableIntArray.drawClippedDarkeningMask(var5 - (-10 - var6Lifetime3) - 23, ModalDialogHost.field_G, 4 + var4, (byte) 99);
           SoftwareRasterizer.resetClip();
           TriangleMesh.field_q.drawScaled(var4 + 4, var6Lifetime3 + var5 + 10, TriangleMesh.field_q.field_y, TriangleMesh.field_q.field_v / 2);
         } else {
@@ -177,7 +177,7 @@ final class VerticalScrollbar extends DungeonWidget {
             stackIn_15_0 = this.field_z * (this.field_F - 46) / this.field_C;
           }
           var6Lifetime3 = stackIn_15_0;
-          GrowableIntArray.a(var6Lifetime3 + (10 + var5), ModalDialogHost.field_G, 4 + var4, (byte) 99);
+          GrowableIntArray.drawClippedDarkeningMask(var6Lifetime3 + (10 + var5), ModalDialogHost.field_G, 4 + var4, (byte) 99);
           TriangleMesh.field_q.draw(var4 + 4, var6Lifetime3 + 10 + var5);
         }
     }

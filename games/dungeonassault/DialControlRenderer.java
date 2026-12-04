@@ -105,7 +105,7 @@ final class DialControlRenderer implements WidgetRenderer {
           for (var6 = 0; var6 < var4_int; var6++) {
             var9[var6] = new String(ArchiveLoadQueue.field_a[var6]);
           }
-          ig.carryTextColorAcrossLines(var10, (byte) -121);
+          ColoredTextLineSupport.carryTextColorAcrossLines(var10, (byte) -121);
           stackIn_15_0 = var5;
           return stackIn_15_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter1) {

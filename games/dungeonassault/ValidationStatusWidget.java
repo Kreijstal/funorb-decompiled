@@ -153,10 +153,10 @@ final class ValidationStatusWidget extends RichTextWidget {
           var10 = CheckboxWidget.a(16, var8, 16776960, (byte) 100);
           var11 = -var8.field_y + param3.field_y >> 1;
           var12 = param3.field_v - var8.field_v >> 1;
-          var13 = HorizontalScrollbar.a((byte) -112, 4, var9);
+          var13 = HorizontalScrollbar.createSpriteOutlineMask((byte) -112, 4, var9);
           var14 = param3.copy();
           var14.bindAsRenderTarget();
-          GrowableIntArray.a(var12, var13, var11, (byte) 99);
+          GrowableIntArray.drawClippedDarkeningMask(var12, var13, var11, (byte) 99);
           var9.draw(var11, var12);
           var14.makeTransparentPixelsOpaque();
           var15 = var14.copy();
@@ -199,7 +199,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     }
 
     ValidationStatusWidget(FieldValidator param0, String param1, int param2, int param3, int param4, int param5) {
-        super(param1, ri.getDefaultLabelRenderer((byte) 56));
+        super(param1, AccountNameResponses.getDefaultLabelRenderer((byte) 56));
         try {
           this.field_Z = param1;
           this.field_T = param0;
@@ -238,7 +238,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             regionExit3: {
               var13 = DungeonAssault.field_K;
               var6 = this.field_T.getValidationStatus((byte) -116);
-              if (ub.field_s != var6 &&
+              if (DecodedSpritePixelBuffers.field_s != var6 &&
                 var6 != RaidEncounterDialog.field_A) {
                 var5 = this.field_T.getValidationMessage(true);
                 if (var5 == null) {
@@ -264,17 +264,17 @@ final class ValidationStatusWidget extends RichTextWidget {
         var8 = (TextWidgetRenderer) ((Object) this.field_o);
         var9 = this.field_q + param1;
         var10 = var8.getTextOriginY((byte) 64, param3, (UiWidget) (this)) + (var8.getTextLayout(-2, (UiWidget) (this)).getLayoutHeight(263) >> 1);
-        if (ub.field_s != var6Lifetime1 &&
+        if (DecodedSpritePixelBuffers.field_s != var6Lifetime1 &&
           RaidEncounterDialog.field_A != var6Lifetime1) {
           if (var6Lifetime1 == VerticalScrollbar.field_J) {
-            var15 = sl.field_c[2];
+            var15 = MembershipStartupResources.field_c[2];
             var15.drawAdditive(var9, var10 - (var15.field_v >> 1), 256);
           } else if (var6Lifetime1 == AwtRasterBuffer.field_d) {
-            var16 = sl.field_c[1];
+            var16 = MembershipStartupResources.field_c[1];
             var16.drawAdditive(var9, var10 - (var16.field_v >> 1), 256);
           }
         } else {
-          var14 = sl.field_c[0];
+          var14 = MembershipStartupResources.field_c[0];
           var11 = var14.field_E << 1;
           var12 = var14.field_G << 1;
           if (this.field_V != null &&
@@ -335,7 +335,7 @@ final class ValidationStatusWidget extends RichTextWidget {
           var17.position = -2 + param1.length;
           CheckboxRenderer.field_d = var17.readUnsignedShort(0);
           DialControlRenderer.field_k = new int[CheckboxRenderer.field_d];
-          ub.field_q = new byte[CheckboxRenderer.field_d][];
+          DecodedSpritePixelBuffers.field_q = new byte[CheckboxRenderer.field_d][];
           DisplayNameSelectionPanel.field_Q = new boolean[CheckboxRenderer.field_d];
           MusicPatchPcmStream.field_t = new int[CheckboxRenderer.field_d];
           if (param0 <= 59) {
@@ -361,11 +361,11 @@ final class ValidationStatusWidget extends RichTextWidget {
             DialControlRenderer.field_k[var4Lifetime3] = var17.readUnsignedShort(0);
           }
           var17.position = -(3 * var3) + (-4 + param1.length - 8 * CheckboxRenderer.field_d);
-          uo.field_b = new int[var3];
+          CachedResourceArchiveFactory.field_b = new int[var3];
           for (var4Lifetime4 = 1; var4Lifetime4 < var3; var4Lifetime4++) {
-            uo.field_b[var4Lifetime4] = var17.readUnsignedMedium(-114);
-            if (uo.field_b[var4Lifetime4] == 0) {
-              uo.field_b[var4Lifetime4] = 1;
+            CachedResourceArchiveFactory.field_b[var4Lifetime4] = var17.readUnsignedMedium(-114);
+            if (CachedResourceArchiveFactory.field_b[var4Lifetime4] == 0) {
+              CachedResourceArchiveFactory.field_b[var4Lifetime4] = 1;
             }
           }
           var17.position = 0;
@@ -376,7 +376,7 @@ final class ValidationStatusWidget extends RichTextWidget {
             var20 = new byte[var7];
             var18 = var20;
             var8 = var18;
-            ub.field_q[var4Lifetime5] = var20;
+            DecodedSpritePixelBuffers.field_q[var4Lifetime5] = var20;
             var21 = new byte[var7];
             var19 = var21;
             var9 = var19;

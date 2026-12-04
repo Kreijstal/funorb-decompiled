@@ -83,10 +83,10 @@ final class SaveChangesDialog extends DungeonModalDialog {
         try {
           this.field_t = param0;
           this.field_r = param1;
-          var4_int = 88 - (-(2 * ClientSocialListSupport.field_i.field_v) - oj.countWrappedTextLines(this.field_r, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
+          var4_int = 88 - (-(2 * ClientSocialListSupport.field_i.field_v) - MenuTextAndBackdropSupport.countWrappedTextLines(this.field_r, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
           this.centerDialogInGameArea(param2, 0, var4_int);
           this.field_d = false;
-          this.field_o = ValidationStatusWidget.a(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), this.field_i + (this.field_j - 24 - ClientSocialListSupport.field_i.field_v * 2), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -81, mp.field_e);
+          this.field_o = ValidationStatusWidget.a(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), this.field_i + (this.field_j - 24 - ClientSocialListSupport.field_i.field_v * 2), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -81, ClientSoundAndTextSupport.field_e);
           this.field_s = ValidationStatusWidget.a(this.field_k + (-ClientSocialListSupport.field_i.field_y + this.field_a >> 1), -16 + this.field_j - (-this.field_i + ClientSocialListSupport.field_i.field_v), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -111, SocketConnector.field_d);
           this.field_f.addFirst(this.field_o, false);
           this.field_f.addFirst(this.field_s, false);
@@ -235,7 +235,7 @@ final class SaveChangesDialog extends DungeonModalDialog {
           var7_ref = (SocialContactNode) (ClientSocialListSupport.field_f.beginBackward(-24172));
           scanLoop1: while (true) {
             if (var7_ref != null) {
-              stackOut_56_0 = WeightedLruCache.a(var6_ref, param0 + 77, var7_ref);
+              stackOut_56_0 = WeightedLruCache.sortsAfterSocialContact(var6_ref, param0 + 77, var7_ref);
               stackIn_67_0 = stackOut_56_0 ? 1 : 0;
               stackIn_57_0 = stackOut_56_0;
               if (var8 != 0) {

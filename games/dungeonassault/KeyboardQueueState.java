@@ -17,7 +17,7 @@ final class KeyboardQueueState {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 <= 71) {
-            KeyboardQueueState.a(-15, -114);
+            KeyboardQueueState.recordArchiveConnectionFailure(-15, -114);
           }
           var4 = param2.getFlatFile(-6635, param1);
           var3 = var4;
@@ -51,7 +51,7 @@ final class KeyboardQueueState {
         field_c = null;
     }
 
-    final static int a(int param0, int param1) {
+    final static int recordArchiveConnectionFailure(int param0, int param1) {
         int var2;
         int var3;
         var3 = DungeonAssault.field_K;

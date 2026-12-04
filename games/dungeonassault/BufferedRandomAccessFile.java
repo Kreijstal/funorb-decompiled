@@ -178,13 +178,13 @@ final class BufferedRandomAccessFile {
     final static void openAccountLoginDialog(int param0, boolean param1, String param2, boolean param3) {
         ValidationStatusWidget.a(-1);
         IndexedParticleEmitter.field_w.closeAllDialogs(1);
-        wo.field_e = new LoginPanel(DiskArchiveRequest.field_C, (String) null, MenuScreen.field_t, param3, param1);
+        LoginDialogState.field_e = new LoginPanel(DiskArchiveRequest.field_C, (String) null, MenuScreen.field_t, param3, param1);
         if (param0 != 8192) {
           return;
         }
         try {
-          ta.field_a = new StandardContentDialog(IndexedParticleEmitter.field_w, wo.field_e);
-          IndexedParticleEmitter.field_w.showDialog(ta.field_a, -1);
+          GameRequestBuffers.field_a = new StandardContentDialog(IndexedParticleEmitter.field_w, LoginDialogState.field_e);
+          IndexedParticleEmitter.field_w.showDialog(GameRequestBuffers.field_a, -1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "hd.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ',' + param3 + ')');
         }
@@ -463,7 +463,7 @@ final class BufferedRandomAccessFile {
         String stackIn_11_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          var3 = TextHotspotBounds.a(param2, -10396);
+          var3 = TextHotspotBounds.findSoundSampleByName(param2, -10396);
           if (var3 == null) {
             stackIn_2_0 = null;
             return (SoundEffect) (stackIn_2_0);

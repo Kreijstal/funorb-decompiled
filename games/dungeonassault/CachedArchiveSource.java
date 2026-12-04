@@ -114,7 +114,7 @@ final class CachedArchiveSource extends ArchiveProvider {
               if (null != this.field_y.field_g &&
                 null != this.field_y.field_g[param1]) {
                 var29 = this.field_y.field_g[param1];
-                var30 = rn.whirlpoolDigest(var18.length - 2, 0, 8, var18);
+                var30 = TutorialScrollResources.whirlpoolDigest(var18.length - 2, 0, 8, var18);
                 var11 = 0;
                 var9 = var11;
                 while (var11 < 64) {
@@ -168,7 +168,7 @@ final class CachedArchiveSource extends ArchiveProvider {
             if (null != this.field_y.field_g &&
               null != this.field_y.field_g[param1]) {
               var28 = this.field_y.field_g[param1];
-              var27 = rn.whirlpoolDigest(-2 + var18.length, 0, 8, var18);
+              var27 = TutorialScrollResources.whirlpoolDigest(-2 + var18.length, 0, 8, var18);
               for (var9 = 0; 64 > var9; var9++) {
                 if (~var27[var9] != ~var28[var9]) {
                   throw new RuntimeException();

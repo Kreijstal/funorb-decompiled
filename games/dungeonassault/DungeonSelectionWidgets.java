@@ -15,7 +15,7 @@ final class DungeonSelectionWidgets {
         }
     }
 
-    final static void b(int param0) {
+    final static void refreshMasteryOrbWidgets(int param0) {
         RuntimeException var1 = null;
         int var2 = 0;
         MasteryOrbWidget var3 = null;

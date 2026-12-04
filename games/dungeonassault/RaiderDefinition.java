@@ -191,7 +191,7 @@ final class RaiderDefinition {
           var11_int = 0;
           for (var12 = 0; var12 < param9.length; var12++) {
             var13 = param9[var12];
-            if (ob.field_cc[var13] != 0) {
+            if (LayeredWidgetTreeNode.field_cc[var13] != 0) {
               if (this.field_s != -1) {
                 throw new RuntimeException("Multiple active abilities declared for: " + this.field_w);
               }
@@ -204,7 +204,7 @@ final class RaiderDefinition {
           var11_intLifetime1 = 0;
           for (var12Lifetime1 = 0; param9.length > var12Lifetime1; var12Lifetime1++) {
             var13Lifetime1 = param9[var12Lifetime1];
-            if (0 == ob.field_cc[var13Lifetime1]) {
+            if (0 == LayeredWidgetTreeNode.field_cc[var13Lifetime1]) {
               incrementValue$0 = var11_intLifetime1;
               var11_intLifetime1++;
               this.field_A[incrementValue$0] = var13Lifetime1;

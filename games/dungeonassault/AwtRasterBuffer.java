@@ -24,11 +24,11 @@ abstract class AwtRasterBuffer {
         SoftwareRasterizer.setRasterBuffer(this.field_g, this.field_b, this.field_f);
     }
 
-    final static void a(int param0, int param1, int param2, byte param3) {
+    final static void drawHorizontalFrameTrim(int param0, int param1, int param2, byte param3) {
         if (param3 < 26) {
           return;
         }
-        vd.a(param1, 0, -14561, 0, param0, param2);
+        RaidTargetSelectionState.a(param1, 0, -14561, 0, param0, param2);
     }
 
     public static void clearStaticReferences(int param0) {

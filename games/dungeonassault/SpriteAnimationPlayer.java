@@ -26,7 +26,7 @@ final class SpriteAnimationPlayer {
         if (this.field_k == ConfirmedEmailAvailabilityValidator.field_n) {
           return;
         }
-        if (this.field_k == li.field_h) {
+        if (this.field_k == RaidRankingsQueue.field_h) {
           this.field_e = this.field_e - (param1 >> 2);
           if (0 >= this.field_e) {
             this.field_e = 0;
@@ -81,7 +81,7 @@ final class SpriteAnimationPlayer {
           if (this.field_h < this.field_n.field_c) {
             return;
           }
-          if (this.field_a == rl.field_b) {
+          if (this.field_a == StableScreenAssets.field_b) {
             this.field_h = 0;
             return;
           }
@@ -96,7 +96,7 @@ final class SpriteAnimationPlayer {
         if (this.field_h < this.field_n.field_c) {
           return;
         }
-        if (this.field_a == rl.field_b) {
+        if (this.field_a == StableScreenAssets.field_b) {
           this.field_h = 0;
           return;
         }
@@ -149,9 +149,9 @@ final class SpriteAnimationPlayer {
           this.field_m = 0;
           this.field_n = param1;
           if (null != this.field_n) {
-            this.field_b = this.field_n.field_j[0] * ModalDialogHost.a(320, false, 192) >>> 8;
+            this.field_b = this.field_n.field_j[0] * ModalDialogHost.nextDungeonRandomIntInRange(320, false, 192) >>> 8;
             this.field_c = this.field_b;
-            this.field_k = rl.field_f;
+            this.field_k = StableScreenAssets.field_f;
             this.prepareNextFrame((byte) 28);
           } else {
             this.field_k = ConfirmedEmailAvailabilityValidator.field_n;
@@ -180,32 +180,32 @@ final class SpriteAnimationPlayer {
         if (this.field_n.field_c > this.field_m) {
           if (param0 != 0) {
             SpriteAnimationPlayer.clearAnimationPlayerGlobals(-49);
-            this.field_b = this.field_n.field_j[this.field_m] * ModalDialogHost.a(320, false, 192) >>> 8;
+            this.field_b = this.field_n.field_j[this.field_m] * ModalDialogHost.nextDungeonRandomIntInRange(320, false, 192) >>> 8;
             this.field_c = this.field_c + this.field_b;
             this.prepareNextFrame((byte) 28);
             return true;
           }
-          this.field_b = this.field_n.field_j[this.field_m] * ModalDialogHost.a(320, false, 192) >>> 8;
+          this.field_b = this.field_n.field_j[this.field_m] * ModalDialogHost.nextDungeonRandomIntInRange(320, false, 192) >>> 8;
           this.field_c = this.field_c + this.field_b;
           this.prepareNextFrame((byte) 28);
           return true;
         }
-        if (this.field_a == rl.field_b) {
+        if (this.field_a == StableScreenAssets.field_b) {
           this.field_m = 0;
           if (param0 != 0) {
             SpriteAnimationPlayer.clearAnimationPlayerGlobals(-49);
-            this.field_b = this.field_n.field_j[this.field_m] * ModalDialogHost.a(320, false, 192) >>> 8;
+            this.field_b = this.field_n.field_j[this.field_m] * ModalDialogHost.nextDungeonRandomIntInRange(320, false, 192) >>> 8;
             this.field_c = this.field_c + this.field_b;
             this.prepareNextFrame((byte) 28);
             return true;
           }
-          this.field_b = this.field_n.field_j[this.field_m] * ModalDialogHost.a(320, false, 192) >>> 8;
+          this.field_b = this.field_n.field_j[this.field_m] * ModalDialogHost.nextDungeonRandomIntInRange(320, false, 192) >>> 8;
           this.field_c = this.field_c + this.field_b;
           this.prepareNextFrame((byte) 28);
           return true;
         }
         if (ModalDialog.field_M == this.field_a) {
-          this.startAnimation(rl.field_b, this.field_i, -10872);
+          this.startAnimation(StableScreenAssets.field_b, this.field_i, -10872);
           return false;
         }
         this.field_m = this.field_m - 1;
@@ -222,7 +222,7 @@ final class SpriteAnimationPlayer {
         RuntimeException decompiledCaughtException = null;
         try {
           this.field_i = param0;
-          this.startAnimation(rl.field_b, this.field_i, -10872);
+          this.startAnimation(StableScreenAssets.field_b, this.field_i, -10872);
           if (null == this.field_i) {
             return;
           }
@@ -265,7 +265,7 @@ final class SpriteAnimationPlayer {
             var10 = this.field_g.getScaledAnimationFrame(param2, this.field_h, param4, param1 - 1);
             if (var10 != null) {
               var7 = -((this.field_c << 8) / this.field_b) + 256;
-              ob.a(var10, param3, var7, param0, true);
+              LayeredWidgetTreeNode.a(var10, param3, var7, param0, true);
             }
             return;
           }
@@ -276,7 +276,7 @@ final class SpriteAnimationPlayer {
           RgbSprite var9 = var11;
           if (var11 != null) {
             var7Lifetime3 = -((this.field_c << 8) / this.field_b) + 256;
-            ob.a(var11, param3, var7Lifetime3, param0, true);
+            LayeredWidgetTreeNode.a(var11, param3, var7Lifetime3, param0, true);
             return;
           }
           return;
@@ -290,7 +290,7 @@ final class SpriteAnimationPlayer {
             var12 = this.field_g.getScaledAnimationFrame(param2, this.field_h, param4, param1 - 1);
             if (var12 != null) {
               var7Lifetime1 = -((this.field_c << 8) / this.field_b) + 256;
-              ob.a(var12, param3, var7Lifetime1, param0, true);
+              LayeredWidgetTreeNode.a(var12, param3, var7Lifetime1, param0, true);
             }
             return;
           }
@@ -299,7 +299,7 @@ final class SpriteAnimationPlayer {
         RgbSprite var13 = this.field_g.getScaledAnimationFrame(param2, this.field_h, param4, param1 - 1);
         if (var13 != null) {
           var7Lifetime2 = -((this.field_c << 8) / this.field_b) + 256;
-          ob.a(var13, param3, var7Lifetime2, param0, true);
+          LayeredWidgetTreeNode.a(var13, param3, var7Lifetime2, param0, true);
           return;
         }
     }

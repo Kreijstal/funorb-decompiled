@@ -95,7 +95,7 @@ final class CheckboxWidget extends InteractiveWidget {
             CheckboxWidget.measureSelectedFontTextWidthWithIntGuard(-6, true, (String) null);
           }
           if (param1) {
-            stackIn_6_0 = mp.field_a.stringWidth(param2);
+            stackIn_6_0 = ClientSoundAndTextSupport.field_a.stringWidth(param2);
             return stackIn_6_0;
           }
           stackIn_4_0 = IncomingGamePacketState.field_e.stringWidth(param2);
@@ -162,7 +162,7 @@ final class CheckboxWidget extends InteractiveWidget {
             CheckboxWidget.measureSelectedFontTextWidthWithIntGuard(-6, true, (String) null);
           }
           if (param1) {
-            stackIn_6_0 = mp.field_a.stringWidth(param2);
+            stackIn_6_0 = ClientSoundAndTextSupport.field_a.stringWidth(param2);
             return stackIn_6_0;
           }
           stackIn_4_0 = IncomingGamePacketState.field_e.stringWidth(param2);

@@ -52,7 +52,7 @@ final class QuickChatPhraseRepository {
         try {
           var2 = DungeonTooltip.getCookieValue("jagex-last-login-method", (byte) 121, param0);
           if (var2 == null) {
-            stackIn_3_0 = rl.field_j;
+            stackIn_3_0 = StableScreenAssets.field_j;
             return stackIn_3_0;
           }
           if (param1 >= -74) {
@@ -67,7 +67,7 @@ final class QuickChatPhraseRepository {
               return stackIn_11_0;
             }
           }
-          stackIn_14_0 = rl.field_j;
+          stackIn_14_0 = StableScreenAssets.field_j;
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

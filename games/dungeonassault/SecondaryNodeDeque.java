@@ -62,7 +62,7 @@ final class SecondaryNodeDeque implements Iterable {
           }
           SoftwareRasterizer.restoreClip(var14);
           DeferredGamePacket.field_n.drawWithVerticalOpacityGradient(param1 + (-DeferredGamePacket.field_n.field_E + 200 >> 1), -(DeferredGamePacket.field_n.field_G >> 1) - 16 + param3, 500, 0);
-          rn.field_c.drawWithVerticalOpacityGradient((200 - rn.field_c.field_E >> 1) + param1, param2 + param3 + (20 - (rn.field_c.field_G >> 1)), 0, 500);
+          TutorialScrollResources.field_c.drawWithVerticalOpacityGradient((200 - TutorialScrollResources.field_c.field_E >> 1) + param1, param2 + param3 + (20 - (TutorialScrollResources.field_c.field_G >> 1)), 0, 500);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "dh.A(" + param0 + ',' + param1 + ',' + param2 + ',' + param3 + ')');
         }

@@ -14,7 +14,7 @@ final class HighscoreSubmission extends IntrusiveNode {
     int field_i;
     int field_l;
 
-    final static RgbSprite a(int param0) {
+    final static RgbSprite createLeftArrowSprite(int param0) {
         int var2 = 0;
         int var3 = DungeonAssault.field_K;
         int var2Lifetime1;

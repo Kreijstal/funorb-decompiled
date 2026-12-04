@@ -68,7 +68,7 @@ class DungeonModalDialog {
         int[] var7 = new int[64];
         int[] var2 = var7;
         for (var3_int = 0; 64 > var3_int; var3_int++) {
-          var7[var3_int] = mp.bitwiseOr(-2147483648, 65793 * (24 + var3_int));
+          var7[var3_int] = ClientSoundAndTextSupport.bitwiseOr(-2147483648, 65793 * (24 + var3_int));
         }
         RgbSprite var3 = ProceduralTextureGenerator.buildNoiseTexture(this.field_a, this.field_i, var7, 16, 8, 0.125);
         if (param0 == 37) {
@@ -192,7 +192,7 @@ class DungeonModalDialog {
         RuntimeException decompiledCaughtException = null;
         try {
           var2_int = -121 % ((param1 - 36) / 62);
-          var3 = uj.decodeBase37DisplayName(TextHotspotBounds.encodeBase37AccountName(param0, 2), -1);
+          var3 = BoundedRandomSupport.decodeBase37DisplayName(TextHotspotBounds.encodeBase37AccountName(param0, 2), -1);
           if (var3 == null) {
             var3 = "";
           }

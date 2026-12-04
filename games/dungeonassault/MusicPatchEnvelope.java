@@ -22,7 +22,7 @@ final class MusicPatchEnvelope {
 
     final static void a(PacketBuffer param0, java.math.BigInteger param1, java.math.BigInteger param2, byte param3, PacketBuffer param4) {
         try {
-          HighscoreSubmissionQueue.a(param1, param4.position, param4.payload, param0, 5471, param2, 0);
+          HighscoreSubmissionQueue.writeHybridEncryptedPayload(param1, param4.position, param4.payload, param0, 5471, param2, 0);
           if (param3 > -110) {
             field_k = false;
           }

@@ -66,7 +66,7 @@ class InteractiveWidget extends UiWidget {
     }
 
     final static void h(int param0) {
-        AccountCreationResultPanel.k((byte) -82);
+        AccountCreationResultPanel.closeLoginAndProgressDialogs((byte) -82);
         int var1 = 28 / ((param0 + 14) / 61);
     }
 

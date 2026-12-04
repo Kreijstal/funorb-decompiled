@@ -11,11 +11,11 @@ final class ConnectionStage {
     static String field_a;
     static SoundEffect field_d;
 
-    private final boolean a(int param0) {
+    private final boolean isEstablishedConnectionStage(int param0) {
         if (param0 >= -62) {
           ResourceArchive var3 = (ResourceArchive) null;
           ConnectionStage.loadBitmapFontById(92, -86, (ResourceArchive) null, 64, (ResourceArchive) null);
-          if (rp.field_d == this) {
+          if (ClientSecureRandomState.field_d == this) {
             return true;
           }
           if (TextTemplateBinding.field_e != this) {
@@ -23,7 +23,7 @@ final class ConnectionStage {
           }
           return true;
         }
-        if (rp.field_d == this) {
+        if (ClientSecureRandomState.field_d == this) {
           return true;
         }
         if (TextTemplateBinding.field_e == this) {
@@ -78,14 +78,14 @@ final class ConnectionStage {
         throw new IllegalStateException();
     }
 
-    final static boolean b(int param0) {
+    final static boolean canSendGamePackets(int param0) {
         if (param0 != 0) {
           return false;
         }
         if (GameSocketState.field_c == null) {
           return false;
         }
-        if (!VerticalScrollbar.field_A.a(-86)) {
+        if (!VerticalScrollbar.field_A.isEstablishedConnectionStage(-86)) {
           return false;
         }
         return true;

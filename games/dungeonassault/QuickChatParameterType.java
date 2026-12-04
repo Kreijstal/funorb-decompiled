@@ -81,7 +81,7 @@ final class QuickChatParameterType {
         this.field_a = param3;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, int param5, int param6, TriangleMesh param7) {
+    final static void drawLitStartupMeshFaces(int param0, int param1, int param2, int param3, int param4, int param5, int param6, TriangleMesh param7) {
         int stackIn_15_0 = 0;
         int[] stackIn_17_0 = null;
         int stackIn_18_1 = 0;
@@ -263,7 +263,7 @@ final class QuickChatParameterType {
               var37 = var37 + var31 * 65793;
               var38 = var38 + 65793 * var32;
               var39 = var39 + var33 * 65793;
-              NanoFrameTimer.a(var27, var39 & 255, var25, var23, 255 & var37 >> 8, var39 >> 16, var38 >> 16, var39 >> 8 & 255, (var38 & 65466) >> 8, var37 >> 16, 255 & var38, var22, (byte) -86, 255 & var37, var24, var26);
+              NanoFrameTimer.drawHalfBlendedGouraudTriangle(var27, var39 & 255, var25, var23, 255 & var37 >> 8, var39 >> 16, var38 >> 16, var39 >> 8 & 255, (var38 & 65466) >> 8, var37 >> 16, 255 & var38, var22, (byte) -86, 255 & var37, var24, var26);
             }
             var44++;
           }

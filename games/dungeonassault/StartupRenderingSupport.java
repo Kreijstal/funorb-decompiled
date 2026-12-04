@@ -42,7 +42,7 @@ final class StartupRenderingSupport {
         if (MouseWheelInput.field_d < 150) {
           IncomingGamePacketState.field_a.drawHalfSize(var3, var4);
         } else {
-          dm.field_g.drawWithOpacity(15 + var3, var4 + 10, var5);
+          ClientSceneResources.field_g.drawWithOpacity(15 + var3, var4 + 10, var5);
         }
         var6 = -125 + MouseWheelInput.field_d;
         if (var6 > 0 &&
@@ -220,7 +220,7 @@ final class StartupRenderingSupport {
     }
 
     final static void buildAchievementNotificationSprite(boolean param0, int param1) {
-        ri.field_g = PacketBuffer.field_j[param1].toRgbSprite();
+        AccountNameResponses.field_g = PacketBuffer.field_j[param1].toRgbSprite();
         String var5 = FindDragonDialog.field_o[param1];
         int var3 = 40 + IntrusiveNode.field_c.stringWidth(var5);
         RgbSprite var4 = new RgbSprite(var3, 32);
@@ -229,16 +229,16 @@ final class StartupRenderingSupport {
           field_a = (String) null;
         }
         var4.bindAsRenderTarget();
-        ri.field_g.drawScaled(0, 0, 32, 32);
+        AccountNameResponses.field_g.drawScaled(0, 0, 32, 32);
         IntrusiveNode.field_c.drawString(var5, 40, IntrusiveNode.field_c.field_H + 32 >> 1, 16777215, -1);
         var4.addOutline(16777215);
         var4.bindAsRenderTarget();
-        ri.field_g.drawScaledSilhouette(0, 0, 32, 32, 0);
+        AccountNameResponses.field_g.drawScaledSilhouette(0, 0, 32, 32, 0);
         IntrusiveNode.field_c.drawString(var5, 40, 32 + IntrusiveNode.field_c.field_H >> 1, 0, -1);
         NormalMappedRenderTargetStack.restoreRenderTarget();
         SocialListConnectionState.field_e = 0;
-        pa.field_a = var4;
-        sl.field_b = new FlickeringFlameEffect(12 + (var3 >> 1), 32, 8 + var3, 32, 16711680, 768, 224);
+        AppletSessionContext.field_a = var4;
+        MembershipStartupResources.field_b = new FlickeringFlameEffect(12 + (var3 >> 1), 32, 8 + var3, 32, 16711680, 768, 224);
     }
 
     static {

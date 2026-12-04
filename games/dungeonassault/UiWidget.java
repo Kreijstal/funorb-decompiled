@@ -650,7 +650,7 @@ class UiWidget extends IntrusiveNode {
 
     final static void pushSpriteRasterTarget(RgbSprite param0, byte param1) {
         try {
-          ButtonGroupLink.a(116);
+          ButtonGroupLink.pushRasterState(116);
           SoftwareRasterizer.setRasterBuffer(param0.field_B, param0.field_E, param0.field_G);
           int var2_int = -127 / ((param1 + 38) / 37);
         } catch (RuntimeException runtimeException) {

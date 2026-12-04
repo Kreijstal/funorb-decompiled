@@ -276,8 +276,8 @@ final class GuestPlayConfirmationForm extends DequeWidgetContainer implements Wi
         field_X = 0;
         field_P = IntrusiveNodeHashTable.createEightSlotWorkArray(-1);
         int[] var1 = field_P;
-        var1[0] = mp.bitwiseOr(var1[0], 131072);
+        var1[0] = ClientSoundAndTextSupport.bitwiseOr(var1[0], 131072);
         int[] var2 = field_P;
-        var2[1] = mp.bitwiseOr(var2[1], 8);
+        var2[1] = ClientSoundAndTextSupport.bitwiseOr(var2[1], 8);
     }
 }

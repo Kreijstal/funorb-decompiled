@@ -465,11 +465,11 @@ final class IsometricDungeonViewport implements DungeonViewport {
                   }
                   if (0 != var5 &&
                     6 != var5) {
-                    ri.field_d[5].drawSilhouette(var3, var4, var7);
+                    AccountNameResponses.field_d[5].drawSilhouette(var3, var4, var7);
                   }
                   if (6 != var5 &&
                     var5 != 48) {
-                    ri.field_d[4].drawSilhouette(32 + var3, var4, var7);
+                    AccountNameResponses.field_d[4].drawSilhouette(32 + var3, var4, var7);
                   }
                   this.drawDungeonRoomSilhouette(var4, var5, -75, var7, var3);
                   var5 += 8;
@@ -501,18 +501,18 @@ final class IsometricDungeonViewport implements DungeonViewport {
                       this.field_h.field_j.isBitSet(var5Lifetime1, (byte) 74)) {
                       var7Lifetime1 = 0;
                     }
-                    ri.field_d[5].drawSilhouette(var3Lifetime1, var4Lifetime1, var7Lifetime1);
-                    ri.field_d[4].drawSilhouette(var3Lifetime1 + 32, var4Lifetime1, var7Lifetime1);
+                    AccountNameResponses.field_d[5].drawSilhouette(var3Lifetime1, var4Lifetime1, var7Lifetime1);
+                    AccountNameResponses.field_d[4].drawSilhouette(var3Lifetime1 + 32, var4Lifetime1, var7Lifetime1);
                     this.drawDungeonRoomSilhouette(var4Lifetime1, var5Lifetime1, 115, var7Lifetime1, var3Lifetime1);
                     if (var6Lifetime1 == 0 &&
                       var5Lifetime1 != 0 &&
                       var5Lifetime1 != 42) {
-                      ri.field_d[5].drawSilhouette(var3Lifetime1 + 32, 24 + var4Lifetime1, 0);
+                      AccountNameResponses.field_d[5].drawSilhouette(var3Lifetime1 + 32, 24 + var4Lifetime1, 0);
                     }
                     if (var6Lifetime1 == 12 - var2_int &&
                       42 != var5Lifetime1 &&
                       48 != var5Lifetime1) {
-                      ri.field_d[4].drawSilhouette(var3Lifetime1, var4Lifetime1 + 24, 0);
+                      AccountNameResponses.field_d[4].drawSilhouette(var3Lifetime1, var4Lifetime1 + 24, 0);
                     }
                     var5Lifetime1 += 8;
                     var6Lifetime1++;
@@ -762,7 +762,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                 var16Lifetime1 = var16Lifetime1 * var6_int;
                 var18 = var18 * var8;
                 var15Lifetime1 = 65280 & var18 | (16711680 & var17 | var16Lifetime1 & -16777216);
-                SoftwareRasterizer.field_b[var11Lifetime1] = mp.bitwiseOr(var15Lifetime1 >>> 8, -16777216);
+                SoftwareRasterizer.field_b[var11Lifetime1] = ClientSoundAndTextSupport.bitwiseOr(var15Lifetime1 >>> 8, -16777216);
               }
               var11Lifetime1++;
               var13Lifetime1++;
@@ -805,8 +805,8 @@ final class IsometricDungeonViewport implements DungeonViewport {
           SoftwareRasterizer.clearRaster();
           var4_int = 0;
           var5 = 0;
-          ri.field_d[5].drawSilhouette(var4_int, var5, 16777215);
-          ri.field_d[4].drawSilhouette(var4_int + 32, var5, 16777215);
+          AccountNameResponses.field_d[5].drawSilhouette(var4_int, var5, 16777215);
+          AccountNameResponses.field_d[4].drawSilhouette(var4_int + 32, var5, 16777215);
           this.drawDungeonRoomSilhouette(var5, param2, -127, 16777215, var4_int);
           this.field_b.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
@@ -942,21 +942,21 @@ final class IsometricDungeonViewport implements DungeonViewport {
               var7_int = param2 - 7;
               if (this.field_h.field_p.isBitSet(var7_int, (byte) 110) &&
                 this.field_i.isBitSet(var7_int + 42, (byte) 78)) {
-                PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -80, mf.field_b[0], (ArchiveSourceManager.field_d[this.field_a[var7_int]] >> 1 & 8355711) + 8421504, this.getFlickeringRoomLightIntensity((byte) -11, var7_int) >> 2);
+                PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -80, DungeonMaskArtwork.field_b[0], (ArchiveSourceManager.field_d[this.field_a[var7_int]] >> 1 & 8355711) + 8421504, this.getFlickeringRoomLightIntensity((byte) -11, var7_int) >> 2);
               }
             }
             if (param2 % 7 != 6) {
               var7_intLifetime2 = 1 + param2;
               if (this.field_h.field_p.isBitSet(var7_intLifetime2, (byte) 93) &&
                 this.field_i.isBitSet(param2 - param2 / 7, (byte) 121)) {
-                PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -90, mf.field_b[1], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime2]] >> 1), this.getFlickeringRoomLightIntensity((byte) -8, var7_intLifetime2) >> 2);
+                PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -90, DungeonMaskArtwork.field_b[1], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime2]] >> 1), this.getFlickeringRoomLightIntensity((byte) -8, var7_intLifetime2) >> 2);
               }
             }
             if (param2 < 42) {
               var7_intLifetime3 = 7 + param2;
               if (this.field_h.field_p.isBitSet(var7_intLifetime3, (byte) 104) &&
                 this.field_i.isBitSet(param2 + 42, (byte) 97)) {
-                PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -128, mf.field_b[2], (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime3]] >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -67, var7_intLifetime3) >> 2);
+                PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -128, DungeonMaskArtwork.field_b[2], (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime3]] >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -67, var7_intLifetime3) >> 2);
               }
             }
             if (0 == param2 % 7) {
@@ -965,7 +965,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
             var7_intLifetime4 = -1 + param2;
             if (this.field_h.field_p.isBitSet(var7_intLifetime4, (byte) 114) &&
               this.field_i.isBitSet(var7_intLifetime4 - var7_intLifetime4 / 7, (byte) 101)) {
-              PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -105, mf.field_b[3], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime4]] & 16711422) >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -36, var7_intLifetime4) >> 2);
+              PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -105, DungeonMaskArtwork.field_b[3], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime4]] & 16711422) >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -36, var7_intLifetime4) >> 2);
             }
             if (var10 == 0) {
               return;
@@ -994,7 +994,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
               this.drawRoomSpriteWithLighting(SavedRasterState.field_r[var5_int], -32, param2, param0, param1 + 1);
               if (DungeonRoomDefinitions.field_i[var5_int].field_g == 2 && (this.field_h == null ||
                 !this.field_h.field_j.isBitSet(param2, (byte) 101))) {
-                var7_ref = AccountCreationResultPanel.a((byte) -70, var5_int);
+                var7_ref = AccountCreationResultPanel.getDungeonPieceSprite((byte) -70, var5_int);
                 if (var7_ref != null) {
                   if (null == this.field_h) {
                     if (null != var7_ref) {
@@ -1048,28 +1048,28 @@ final class IsometricDungeonViewport implements DungeonViewport {
                 var7_intLifetime1Lifetime1 = -7 + param2;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 106) &&
                   this.field_i.isBitSet(var7_intLifetime1Lifetime1 + 42, (byte) 86)) {
-                  PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -111, mf.field_b[0], 8421504 + ((16711422 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]]) >> 1), this.getFlickeringRoomLightIntensity((byte) -39, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -111, DungeonMaskArtwork.field_b[0], 8421504 + ((16711422 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]]) >> 1), this.getFlickeringRoomLightIntensity((byte) -39, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
               if (param2 % 7 != 6) {
                 var7_intLifetime1Lifetime1 = param2 + 1;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 110) &&
                   this.field_i.isBitSet(-(param2 / 7) + param2, (byte) 92)) {
-                  PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -82, mf.field_b[1], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -57, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -82, DungeonMaskArtwork.field_b[1], ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1) + 8421504, this.getFlickeringRoomLightIntensity((byte) -57, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
               if (param2 < 42) {
                 var7_intLifetime1Lifetime1 = 7 + param2;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 93) &&
                   this.field_i.isBitSet(param2 + 42, (byte) 92)) {
-                  PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -111, mf.field_b[2], 8421504 + ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1), this.getFlickeringRoomLightIntensity((byte) -56, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.drawClippedTintedMask(param1 + 18, param0, (byte) -111, DungeonMaskArtwork.field_b[2], 8421504 + ((ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] & 16711422) >> 1), this.getFlickeringRoomLightIntensity((byte) -56, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
               if (param2 % 7 != 0) {
                 var7_intLifetime1Lifetime1 = param2 - 1;
                 if (this.field_h.field_p.isBitSet(var7_intLifetime1Lifetime1, (byte) 69) &&
                   this.field_i.isBitSet(var7_intLifetime1Lifetime1 - var7_intLifetime1Lifetime1 / 7, (byte) 67)) {
-                  PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -104, mf.field_b[3], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] >> 1), this.getFlickeringRoomLightIntensity((byte) -52, var7_intLifetime1Lifetime1) >> 2);
+                  PacketBuffer.drawClippedTintedMask(18 + param1, param0, (byte) -104, DungeonMaskArtwork.field_b[3], 8421504 + (8355711 & ArchiveSourceManager.field_d[this.field_a[var7_intLifetime1Lifetime1]] >> 1), this.getFlickeringRoomLightIntensity((byte) -52, var7_intLifetime1Lifetime1) >> 2);
                 }
               }
             }
@@ -1248,7 +1248,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                 if (var6 == 0) {
                   if (var5 != 0 &&
                     var5 != 6) {
-                    this.drawLitSpriteAndNormals(var4, 9, var3, var5, ua.field_b[5]);
+                    this.drawLitSpriteAndNormals(var4, 9, var3, var5, DisplayNameValidationSupport.field_b[5]);
                   }
                 } else {
                   var8 = -7 + var5;
@@ -1279,12 +1279,12 @@ final class IsometricDungeonViewport implements DungeonViewport {
                       var10 = stackIn_68_0;
                     }
                   }
-                  this.drawLitSpriteAndNormals(var4, param0 ^ -31, var3, var5, ua.field_b[var10]);
+                  this.drawLitSpriteAndNormals(var4, param0 ^ -31, var3, var5, DisplayNameValidationSupport.field_b[var10]);
                 }
                 if (~var2_int == ~var6) {
                   if (var5 != 6 &&
                     var5 != 48) {
-                    this.drawLitSpriteAndNormals(var4, 121, 32 + var3, var5, ua.field_b[4]);
+                    this.drawLitSpriteAndNormals(var4, 121, 32 + var3, var5, DisplayNameValidationSupport.field_b[4]);
                   }
                 } else {
                   var8Lifetime2 = var5 + 1;
@@ -1315,7 +1315,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                       var10Lifetime2 = stackIn_113_0;
                     }
                   }
-                  this.drawLitSpriteAndNormals(var4, param0 + 85, 32 + var3, var5, ua.field_b[var10Lifetime2]);
+                  this.drawLitSpriteAndNormals(var4, param0 + 85, 32 + var3, var5, DisplayNameValidationSupport.field_b[var10Lifetime2]);
                 }
                 this.drawIsometricDungeonRoom(var3, var4, var5, -25);
                 var6++;
@@ -1374,7 +1374,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                 }
               }
               var8Lifetime1Lifetime1 = var5Lifetime1 + 1;
-              this.drawLitSpriteAndNormals(var4Lifetime1, 5, var3Lifetime1, var5Lifetime1, ua.field_b[var10Lifetime1]);
+              this.drawLitSpriteAndNormals(var4Lifetime1, 5, var3Lifetime1, var5Lifetime1, DisplayNameValidationSupport.field_b[var10Lifetime1]);
               var10Lifetime1Lifetime1 = 4;
               if (var7Lifetime1 == 0 &&
                 !this.field_h.field_p.isBitSet(var8Lifetime1Lifetime1, (byte) 95)) {
@@ -1402,17 +1402,17 @@ final class IsometricDungeonViewport implements DungeonViewport {
                   var10Lifetime1Lifetime1 = stackIn_199_0;
                 }
               }
-              this.drawLitSpriteAndNormals(var4Lifetime1, 115, var3Lifetime1 + 32, var5Lifetime1, ua.field_b[var10Lifetime1Lifetime1]);
+              this.drawLitSpriteAndNormals(var4Lifetime1, 115, var3Lifetime1 + 32, var5Lifetime1, DisplayNameValidationSupport.field_b[var10Lifetime1Lifetime1]);
               this.drawIsometricDungeonRoom(var3Lifetime1, var4Lifetime1, var5Lifetime1, -25);
               if (var6Lifetime1 == 0 &&
                 var5Lifetime1 != 0 &&
                 42 != var5Lifetime1) {
-                ua.field_b[4].draw(var3Lifetime1, var4Lifetime1 + 24);
+                DisplayNameValidationSupport.field_b[4].draw(var3Lifetime1, var4Lifetime1 + 24);
               }
               if (~var6Lifetime1 == ~(12 - var2_int) &&
                 var5Lifetime1 != 42 &&
                 var5Lifetime1 != 48) {
-                ua.field_b[5].draw(32 + var3Lifetime1, var4Lifetime1 + 24);
+                DisplayNameValidationSupport.field_b[5].draw(32 + var3Lifetime1, var4Lifetime1 + 24);
               }
               var3Lifetime1 += 64;
               var6Lifetime1++;

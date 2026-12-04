@@ -82,10 +82,10 @@ final class MasteryOrbWidget extends DungeonImageButton {
           var4 = var9;
           var4 = var9;
           if (var3 != 0) {
-            var4 = var9 + ", " + StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var3)}, to.field_a, 30496);
+            var4 = var9 + ", " + StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var3)}, ClientOverlayActionSupport.field_a, 30496);
           }
           if (!FixedPointVector3.a(false)) {
-            var10 = li.field_b[this.field_O];
+            var10 = RaidRankingsQueue.field_b[this.field_O];
             var6 = DungeonOverviewScreen.field_v.stringWidth(var10);
             var7 = DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_E;
             if (var4 != null) {
@@ -138,7 +138,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
             return;
           }
           if (!AchievementIconEntry.field_m[this.field_O]) {
-            var11 = li.field_b[this.field_O];
+            var11 = RaidRankingsQueue.field_b[this.field_O];
             var6Lifetime2 = DungeonOverviewScreen.field_v.stringWidth(var11);
             var7Lifetime2 = DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_E;
             if (var4 != null) {
@@ -191,7 +191,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
             return;
           }
           if (var2 < 5) {
-            var12 = li.field_b[this.field_O];
+            var12 = RaidRankingsQueue.field_b[this.field_O];
             var6Lifetime3 = DungeonOverviewScreen.field_v.stringWidth(var12);
             var7Lifetime3 = DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_E;
             if (var4 != null) {
@@ -244,7 +244,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
             return;
           }
           var14 = (String) (var4) + ", " + TriangleMesh.field_j;
-          var13 = li.field_b[this.field_O];
+          var13 = RaidRankingsQueue.field_b[this.field_O];
           var6Lifetime4 = DungeonOverviewScreen.field_v.stringWidth(var13);
           var7Lifetime4 = DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_E;
           if (var14 != null) {
@@ -297,9 +297,9 @@ final class MasteryOrbWidget extends DungeonImageButton {
           return;
         }
         if (var3 != 0) {
-          var4 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var3)}, to.field_a, 30496);
+          var4 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var3)}, ClientOverlayActionSupport.field_a, 30496);
         }
-        String var15 = li.field_b[this.field_O];
+        String var15 = RaidRankingsQueue.field_b[this.field_O];
         var6Lifetime1 = DungeonOverviewScreen.field_v.stringWidth(var15);
         var7Lifetime1 = DungeonOverviewScreen.field_v.field_H + ChatMessage.field_b.field_E;
         if (var4 != null) {
@@ -403,7 +403,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
 
     final static void f(int param0) {
         GuestPlayConfirmationForm.field_K = null;
-        sg.field_b = null;
+        GouraudTriangleDrawing.field_b = null;
         ConfirmedEmailAvailabilityValidator.field_o = null;
         RaidSetupAndResultsDialog.field_B = false;
         if (param0 != 16) {

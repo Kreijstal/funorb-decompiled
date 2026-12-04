@@ -165,12 +165,12 @@ abstract class DungeonWidget extends IntrusiveNode {
             stackIn_2_0 = null;
             return (CoverageBitmapFont) (stackIn_2_0);
           }
-          var2 = new CoverageBitmapFont(param0, MusicPatchPcmStream.field_t, RichTextLayout.field_g, DecodedSpriteMetrics.field_f, DialControlRenderer.field_k, uo.field_b, ub.field_q);
+          var2 = new CoverageBitmapFont(param0, MusicPatchPcmStream.field_t, RichTextLayout.field_g, DecodedSpriteMetrics.field_f, DialControlRenderer.field_k, CachedResourceArchiveFactory.field_b, DecodedSpritePixelBuffers.field_q);
           if (param1 != 18118) {
             stackIn_5_0 = (CoverageBitmapFont) null;
             return stackIn_5_0;
           }
-          sb.clearDecodedSpriteBuffers(500);
+          SpriteDecodeBufferCleanup.clearDecodedSpriteBuffers(500);
           stackIn_7_0 = var2;
           return stackIn_7_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -287,7 +287,7 @@ abstract class DungeonWidget extends IntrusiveNode {
               RaidEncounterDialog.field_E = !param1 ? -1 : -2;
               SpriteGeometry.field_C = !param1 ? -1 : -2;
               AccountRegistrationPanel.a(MouseInput.field_g, DungeonRoomType.field_B, ByteArrayPoolSupport.field_b, 119, SpriteGeometry.field_D);
-              op.a(0, -1);
+              AccountCreationService.a(0, -1);
             } catch (IOException iOException) {
               VerticalScrollbar.field_A = SocketArchiveNetworkClient.field_B;
             }
@@ -324,7 +324,7 @@ abstract class DungeonWidget extends IntrusiveNode {
         this.field_t = param0;
         this.field_u = null;
         this.field_v = param2;
-        rl.field_h.addLast((IntrusiveNode) (this), false);
+        StableScreenAssets.field_h.addLast((IntrusiveNode) (this), false);
     }
 
     static {

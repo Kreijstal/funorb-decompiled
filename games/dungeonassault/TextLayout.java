@@ -302,7 +302,7 @@ abstract class TextLayout {
             return stackIn_3_0;
           }
           var1_int = 0;
-          while (ProxySocketConnector.b((byte) 47)) {
+          while (ProxySocketConnector.pollKeyboardEvent((byte) 47)) {
             RaiderDefinition.field_h.handleVerticalNavigation(param0 - 4570);
             if (!RaiderDefinition.field_h.isActivationRequested(param0 - 4670)) {
               continue;
@@ -316,7 +316,7 @@ abstract class TextLayout {
           var2 = 0;
           if (var1_int != 0 &&
             0 <= RaiderDefinition.field_h.field_b) {
-            var2 = op.field_c[RaiderDefinition.field_h.field_b];
+            var2 = AccountCreationService.field_c[RaiderDefinition.field_h.field_b];
             if (var2 == 2) {
               AccountServiceResult.closeClientMessageDialog((byte) -31);
             }

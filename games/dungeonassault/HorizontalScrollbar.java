@@ -105,8 +105,8 @@ final class HorizontalScrollbar extends DungeonWidget {
         var7 = DungeonAssault.field_K;
         var4 = param0 + this.field_t;
         var5 = this.field_i + param2;
-        GrowableIntArray.a(var5, ArchiveLoadStep.field_o, var4, (byte) 99);
-        GrowableIntArray.a(this.field_D + var5 + 10, DungeonRaidScreen.field_S, var4, (byte) 99);
+        GrowableIntArray.drawClippedDarkeningMask(var5, ArchiveLoadStep.field_o, var4, (byte) 99);
+        GrowableIntArray.drawClippedDarkeningMask(this.field_D + var5 + 10, DungeonRaidScreen.field_S, var4, (byte) 99);
         for (var6 = 0; var6 < 7; var6++) {
           ProceduralTextureGenerator.drawHorizontalNoiseLine(var4 + 11, var6 + var5 + 6, -2 + this.field_D, DialogMessagePane.field_M);
         }
@@ -123,13 +123,13 @@ final class HorizontalScrollbar extends DungeonWidget {
           stackIn_12_0 = 0;
         }
         var6Lifetime3 = stackIn_12_0;
-        GrowableIntArray.a(4 + var5, LinearSliderRenderer.field_m, var6Lifetime3 + (var4 + 10), (byte) 99);
+        GrowableIntArray.drawClippedDarkeningMask(4 + var5, LinearSliderRenderer.field_m, var6Lifetime3 + (var4 + 10), (byte) 99);
         ValidationStatusWidget.field_W.draw(var4, var5);
         if (param1 != 8187) {
           field_C = (int[]) null;
         }
         Bzip2State.field_x.draw(this.field_D + var4 + 10, var5);
-        ml.field_a.draw(var4 + (10 + var6Lifetime3), 4 + var5);
+        RotatedInterfaceArtwork.field_a.draw(var4 + (10 + var6Lifetime3), 4 + var5);
     }
 
     final void handleWidgetMouseWheel(int param0, int param1) {
@@ -145,7 +145,7 @@ final class HorizontalScrollbar extends DungeonWidget {
         }
     }
 
-    final static RgbSprite a(byte param0, int param1, RgbSprite param2) {
+    final static RgbSprite createSpriteOutlineMask(byte param0, int param1, RgbSprite param2) {
         int var4 = 0;
         RuntimeException var3 = null;
         int var5 = 0;

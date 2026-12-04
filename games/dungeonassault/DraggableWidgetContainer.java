@@ -147,7 +147,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         if (param0 != 0) {
           return 121;
         }
-        return uj.nextBoundedRandomInt(ld.field_f, param0 ^ 37, param1);
+        return BoundedRandomSupport.nextBoundedRandomInt(DungeonPreviewSelection.field_f, param0 ^ 37, param1);
     }
 
     private DraggableWidgetContainer(int param0, int param1, int param2, int param3, WidgetRenderer param4, WidgetEventListener param5, UiWidget param6, boolean param7, boolean param8) {
@@ -245,7 +245,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
     final static void f(byte param0) {
         InsetIconLabelRenderer.field_s = 10;
         DialControlRenderer.field_c = false;
-        SocialListConnectionState.field_b = vd.field_a;
+        SocialListConnectionState.field_b = RaidTargetSelectionState.field_a;
         if (param0 != 100) {
           return;
         }
@@ -280,7 +280,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
               field_F = (IntrusiveDeque) null;
             }
             if (var2_int >= 0 &&
-              ClientException.a(124) <= 30000L) {
+              ClientException.getElapsedClientMillis(124) <= 30000L) {
               return false;
             }
             AsyncUrlDownload.a(-77);

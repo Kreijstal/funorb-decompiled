@@ -45,7 +45,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 31) {
-            stackIn_4_0 = ua.isValidDisplayName((byte) 122, false, param1);
+            stackIn_4_0 = DisplayNameValidationSupport.isValidDisplayName((byte) 122, false, param1);
             return stackIn_4_0;
           }
           return true;
@@ -146,7 +146,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
             stackIn_28_0 = !(TextHotspotBounds.field_s[param2 - TutorialMessagePage.field_d] > param3.field_z);
             return stackIn_28_0;
           }
-          if (uf.field_a > param2) {
+          if (MeshPriorityBucketSupport.field_a > param2) {
             if (PackedBitSet.field_a > param2) {
               return false;
             }
@@ -157,7 +157,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
           for (var6 = 0; var6 < 6; var6++) {
             var5_int = var5_int + param3.field_J[var6];
           }
-          stackIn_36_0 = !(var5_int < Raider.field_m[param2 - uf.field_a]);
+          stackIn_36_0 = !(var5_int < Raider.field_m[param2 - MeshPriorityBucketSupport.field_a]);
           return stackIn_36_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -220,7 +220,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
               var14 = param2[param7];
               incrementValue$1 = param7;
               param7++;
-              param2[incrementValue$1] = mp.bitwiseOr(ChatMessageBuffer.bitwiseAnd(param6 * ChatMessageBuffer.bitwiseAnd(65280, param1) + ChatMessageBuffer.bitwiseAnd(var14, 65280) * var11_int, 16711680), ChatMessageBuffer.bitwiseAnd(-16711936, ChatMessageBuffer.bitwiseAnd(16711935, param1) * param6 + ChatMessageBuffer.bitwiseAnd(16711935, var14) * var11_int)) >>> 8;
+              param2[incrementValue$1] = ClientSoundAndTextSupport.bitwiseOr(ChatMessageBuffer.bitwiseAnd(param6 * ChatMessageBuffer.bitwiseAnd(65280, param1) + ChatMessageBuffer.bitwiseAnd(var14, 65280) * var11_int, 16711680), ChatMessageBuffer.bitwiseAnd(-16711936, ChatMessageBuffer.bitwiseAnd(16711935, param1) * param6 + ChatMessageBuffer.bitwiseAnd(16711935, var14) * var11_int)) >>> 8;
             }
             param7 = param7 + param9;
             param3 = param3 + param10;

@@ -232,7 +232,7 @@ final class SoundCache {
               var3_int = 65 % ((47 - param1) / 58);
               return -1;
             }
-            param0 = param0 + (ig.b(31131) - 94);
+            param0 = param0 + (ColoredTextLineSupport.getAchievementListScrollOffset(31131) - 94);
             var3 = (AchievementIconEntry) (AchievementDisplayState.field_f.beginBackward(-24172));
             while (var3 != null) {
               if (var3.field_o <= param0 &&

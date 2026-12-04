@@ -13,7 +13,7 @@ class RichTextWidget extends InteractiveWidget {
     static String[] field_N;
     private IntrusiveDeque field_S;
 
-    final static int b(int param0, int param1, boolean param2) {
+    final static int getMenuOptionLeft(int param0, int param1, boolean param2) {
         int var3 = TextLineMetrics.field_f[param1][param0];
         if (param2) {
           return -123;
@@ -24,7 +24,7 @@ class RichTextWidget extends InteractiveWidget {
         return TextLineMetrics.field_b[param1];
     }
 
-    final static String a(int param0, int param1) {
+    final static String getIndexedMenuChoiceText(int param0, int param1) {
         if (param0 <= 116) {
           return (String) null;
         }
@@ -122,7 +122,7 @@ class RichTextWidget extends InteractiveWidget {
         }
     }
 
-    final static int a(boolean param0, String param1, int param2, int param3, boolean param4, String param5) {
+    final static int pollGameLoginHandshake(boolean param0, String param1, int param2, int param3, boolean param4, String param5) {
         try {
           int stackIn_5_0 = 0;
           int stackIn_32_0 = 0;
@@ -168,7 +168,7 @@ class RichTextWidget extends InteractiveWidget {
               DungeonRoomType.field_B.position = 0;
               DungeonRoomType.field_B.writeByte(6, 14);
               DungeonRoomType.field_B.writeByte(6, MatchingFieldValidator.field_n.getLoginRequestType(-110).field_c);
-              op.a(0, -1);
+              AccountCreationService.a(0, -1);
               VerticalScrollbar.field_A = CurrentRaidView.field_b;
             }
             if (VerticalScrollbar.field_A == CurrentRaidView.field_b &&
@@ -187,11 +187,11 @@ class RichTextWidget extends InteractiveWidget {
               DraggableWidgetContainer.a(-12929, 8)) {
               DungeonSoundEffectPlayback.field_j = IntHashTable.field_c.readLong((byte) 105);
               IntHashTable.field_c.position = 0;
-              ClientException.a(MatchingFieldValidator.field_n, param0, (byte) -27, param3, param4);
-              VerticalScrollbar.field_A = rp.field_d;
+              ClientException.writeLoginHandshakePacket(MatchingFieldValidator.field_n, param0, (byte) -27, param3, param4);
+              VerticalScrollbar.field_A = ClientSecureRandomState.field_d;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (rp.field_d == VerticalScrollbar.field_A &&
+            if (ClientSecureRandomState.field_d == VerticalScrollbar.field_A &&
               DraggableWidgetContainer.a(-12929, 1)) {
               var6_intLifetime1 = IntHashTable.field_c.readUnsignedByte(true);
               IntHashTable.field_c.position = 0;
@@ -274,14 +274,14 @@ class RichTextWidget extends InteractiveWidget {
                 }
               } else {
                 try {
-                  JavaScriptBridge.callWithArguments("zap", DebouncedFieldValidator.c(true), 15647, new Object[]{uj.decodeBase37DisplayName(MusicPatchPcmStream.field_s, -1)});
+                  JavaScriptBridge.callWithArguments("zap", DebouncedFieldValidator.c(true), 15647, new Object[]{BoundedRandomSupport.decodeBase37DisplayName(MusicPatchPcmStream.field_s, -1)});
                 } catch (java.lang.Throwable decompiledCaughtParameter1) {
                   decompiledCaughtException = decompiledCaughtParameter1;
                   var8_ref_Throwable = decompiledCaughtException;
                 }
               }
               if (StrongCacheEntry.field_G > 0) {
-                ld.field_g = true;
+                DungeonPreviewSelection.field_g = true;
               }
               DungeonRoomType.field_B.setCipherSeed(OverlayActionState.field_f, (byte) -86);
               for (var8Lifetime1 = 0; 4 > var8Lifetime1; var8Lifetime1++) {
@@ -310,7 +310,7 @@ class RichTextWidget extends InteractiveWidget {
             }
             if (null == GameSocketState.field_c) {
               if (ResourceArchive.field_e) {
-                if (ClientException.a(123) <= 30000L) {
+                if (ClientException.getElapsedClientMillis(123) <= 30000L) {
                   SocketArchiveNetworkClient.field_v = RaiderDetailsTooltip.field_l;
                 } else {
                   SocketArchiveNetworkClient.field_v = ClientWidgetTheme.field_r;
@@ -394,7 +394,7 @@ class RichTextWidget extends InteractiveWidget {
             this.field_O = this.findHotspotAt(var5_int, var6, true);
           }
           if (!param3) {
-            RichTextWidget.a(110, 28);
+            RichTextWidget.getIndexedMenuChoiceText(110, 28);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

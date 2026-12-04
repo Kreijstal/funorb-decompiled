@@ -22,7 +22,7 @@ final class SoundEffect {
         field_f = null;
     }
 
-    final static void a(boolean param0, int param1, int param2, int param3) {
+    final static void drawMembershipButton(boolean param0, int param1, int param2, int param3) {
         int var4;
         MouseWheelInput.field_g.draw(param1, param3);
         if (param2 < 125) {

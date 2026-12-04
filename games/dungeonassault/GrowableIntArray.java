@@ -84,7 +84,7 @@ final class GrowableIntArray {
         }
     }
 
-    final static void a(int param0, RgbSprite param1, int param2, byte param3) {
+    final static void drawClippedDarkeningMask(int param0, RgbSprite param1, int param2, byte param3) {
         RuntimeException stackIn_20_0 = null;
         StringBuilder stackIn_20_1 = null;
         String stackIn_21_2 = null;
@@ -168,7 +168,7 @@ final class GrowableIntArray {
         this.field_b = this.field_b - 1;
     }
 
-    final static void a(RgbSprite param0, byte param1, String param2) {
+    final static void setMembershipFrameAndTitle(RgbSprite param0, byte param1, String param2) {
         try {
           IndexedParticleEmitter.field_m = param2;
           ModalDialog.field_Q = param0;
@@ -196,7 +196,7 @@ final class GrowableIntArray {
         field_e = null;
         if (param0 != -1) {
           RgbSprite var2 = (RgbSprite) null;
-          GrowableIntArray.a(-29, (RgbSprite) null, 36, (byte) -4);
+          GrowableIntArray.drawClippedDarkeningMask(-29, (RgbSprite) null, 36, (byte) -4);
         }
     }
 
@@ -210,7 +210,7 @@ final class GrowableIntArray {
     final void append(int param0, int param1) {
         if (param1 > -66) {
           String var4 = (String) null;
-          GrowableIntArray.a((RgbSprite) null, (byte) 50, (String) null);
+          GrowableIntArray.setMembershipFrameAndTitle((RgbSprite) null, (byte) 50, (String) null);
         }
         this.set(1 + this.field_b, 0, param0);
     }

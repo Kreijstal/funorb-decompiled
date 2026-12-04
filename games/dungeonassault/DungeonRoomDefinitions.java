@@ -96,7 +96,7 @@ final class DungeonRoomDefinitions {
         }
     }
 
-    final static void a(int param0, int param1) {
+    final static void setClientOverlayMode(int param0, int param1) {
         if (param1 != 11) {
           return;
         }

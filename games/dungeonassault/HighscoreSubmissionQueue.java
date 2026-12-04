@@ -6,7 +6,7 @@ final class HighscoreSubmissionQueue {
     static IntrusiveDeque field_a;
     static String field_c;
 
-    final static void a(java.math.BigInteger param0, int param1, byte[] param2, PacketBuffer param3, int param4, java.math.BigInteger param5, int param6) {
+    final static void writeHybridEncryptedPayload(java.math.BigInteger param0, int param1, byte[] param2, PacketBuffer param3, int param4, java.math.BigInteger param5, int param6) {
         RuntimeException stackIn_23_0 = null;
         StringBuilder stackIn_23_1 = null;
         String stackIn_24_2 = null;
@@ -29,8 +29,8 @@ final class HighscoreSubmissionQueue {
         var10 = DungeonAssault.field_K;
         try {
           var7_int = ArchiveLoadQueue.alignLengthToEightBytes(param1, 18605);
-          if (rp.field_g == null) {
-            rp.field_g = new java.security.SecureRandom();
+          if (ClientSecureRandomState.field_g == null) {
+            ClientSecureRandomState.field_g = new java.security.SecureRandom();
           }
           var13 = new int[4];
           var12 = var13;
@@ -39,7 +39,7 @@ final class HighscoreSubmissionQueue {
             field_a = (IntrusiveDeque) null;
           }
           for (var9 = 0; var9 < 4; var9++) {
-            var8[var9] = rp.field_g.nextInt();
+            var8[var9] = ClientSecureRandomState.field_g.nextInt();
           }
           if (null == IntrusiveNodeHashTable.field_b ||
             !(IntrusiveNodeHashTable.field_b.payload.length >= var7_int)) {
@@ -49,21 +49,21 @@ final class HighscoreSubmissionQueue {
           IntrusiveNodeHashTable.field_b.writeBytes(param2, 1, param1, param6);
           IntrusiveNodeHashTable.field_b.padWithZeros(param4 - 5468, var7_int);
           IntrusiveNodeHashTable.field_b.encryptXtea(var13, true);
-          if (t.field_d == null ||
-            !(t.field_d.payload.length >= 100)) {
-            t.field_d = new PacketBuffer(100);
+          if (RaidMusicPlayback.field_d == null ||
+            !(RaidMusicPlayback.field_d.payload.length >= 100)) {
+            RaidMusicPlayback.field_d = new PacketBuffer(100);
           }
-          t.field_d.position = 0;
-          t.field_d.writeByte(6, 10);
+          RaidMusicPlayback.field_d.position = 0;
+          RaidMusicPlayback.field_d.writeByte(6, 10);
           var11 = 0;
           var9Lifetime1 = var11;
           while (var11 < 4) {
-            t.field_d.writeInt((byte) 63, var13[var11]);
+            RaidMusicPlayback.field_d.writeInt((byte) 63, var13[var11]);
             var11++;
           }
-          t.field_d.writeShort(param1, param4 ^ -5422);
-          t.field_d.applyRsa(param0, 2, param5);
-          param3.writeBytes(t.field_d.payload, 1, t.field_d.position, 0);
+          RaidMusicPlayback.field_d.writeShort(param1, param4 ^ -5422);
+          RaidMusicPlayback.field_d.applyRsa(param0, 2, param5);
+          param3.writeBytes(RaidMusicPlayback.field_d.payload, 1, RaidMusicPlayback.field_d.position, 0);
           param3.writeBytes(IntrusiveNodeHashTable.field_b.payload, param4 ^ 5470, IntrusiveNodeHashTable.field_b.position, 0);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

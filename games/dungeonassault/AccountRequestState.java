@@ -8,14 +8,14 @@ final class AccountRequestState {
         try {
           AudioOutput.configureAudio(param2, param0, 10);
           int var8_int = 6 % ((-86 - param5) / 39);
-          ub.field_n = AudioOutput.createOutput(param7, param4, 0, param3);
+          DecodedSpritePixelBuffers.field_n = AudioOutput.createOutput(param7, param4, 0, param3);
           AchievementIconEntry.field_n = AudioOutput.createOutput(param7, param4, 1, param6);
           IntrusiveNodeHashTable.field_j = new PcmStreamMixer();
           DialogMessagePane.field_U = param6;
           AchievementIconEntry.field_n.setRootStream(IntrusiveNodeHashTable.field_j);
           FullscreenFocusCanvas.field_b = param1;
           FullscreenFocusCanvas.field_b.setVolume(DelegatingCanvas.field_d, 256);
-          ub.field_n.setRootStream(FullscreenFocusCanvas.field_b);
+          DecodedSpritePixelBuffers.field_n.setRootStream(FullscreenFocusCanvas.field_b);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "af.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ',' + (param4 != null ? "{...}" : "null") + ',' + param5 + ',' + param6 + ',' + (param7 != null ? "{...}" : "null") + ')');
         }
@@ -32,7 +32,7 @@ final class AccountRequestState {
         throw new IllegalStateException();
     }
 
-    final static void a(byte param0) {
+    final static void clearScreenWipeTransition(byte param0) {
         int[] var4 = null;
         int[] var1 = null;
         int[] var5 = null;

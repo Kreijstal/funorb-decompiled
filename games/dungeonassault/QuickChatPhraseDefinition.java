@@ -105,7 +105,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
         }
         if (this.field_D != null) {
           for (var2 = 0; var2 < this.field_D.length; var2++) {
-            this.field_D[var2] = mp.bitwiseOr(this.field_D[var2], 32768);
+            this.field_D[var2] = ClientSoundAndTextSupport.bitwiseOr(this.field_D[var2], 32768);
           }
         }
     }
@@ -258,11 +258,11 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               } else {
                 param2 = DungeonLocalizationResources.field_b;
               }
-              wo.field_e.setAccountAndClearPassword(-12349, DiskArchiveRequest.field_C);
+              LoginDialogState.field_e.setAccountAndClearPassword(-12349, DiskArchiveRequest.field_C);
             }
             var3_int = 1;
             if (10 == param0) {
-              rp.a((byte) -61);
+              ClientSecureRandomState.a((byte) -61);
               var3_int = 0;
             }
             if (var3_int != 0) {
@@ -277,7 +277,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
             if (param0 != 256 &&
               param0 != 10 &&
               !MenuScreen.field_t) {
-              wo.field_e.clearCredentials(22377);
+              LoginDialogState.field_e.clearCredentials(22377);
             }
           }
           if (!param1) {

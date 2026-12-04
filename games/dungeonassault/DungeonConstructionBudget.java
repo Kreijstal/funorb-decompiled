@@ -20,7 +20,7 @@ final class DungeonConstructionBudget {
         if (param0 >= -87) {
           field_b = (RgbSprite) null;
         }
-        WeightedLruCache.processWidgetPointerInput(rl.field_h, true);
+        WeightedLruCache.processWidgetPointerInput(StableScreenAssets.field_h, true);
     }
 
     final static void a(int param0, int param1, int param2, int param3, int param4, int param5) {
@@ -68,7 +68,7 @@ final class DungeonConstructionBudget {
                   var10 = var8 & 65280;
                   var10 = 65280 & (var10 >> 1) - (var10 >> 5);
                   var11 = 31 & var8 >> 3;
-                  SoftwareRasterizer.field_b[var6_int] = mp.bitwiseOr(var11, mp.bitwiseOr(var9 << 16, var10));
+                  SoftwareRasterizer.field_b[var6_int] = ClientSoundAndTextSupport.bitwiseOr(var11, ClientSoundAndTextSupport.bitwiseOr(var9 << 16, var10));
                 }
                 var6_int++;
               }

@@ -7,7 +7,7 @@ final class EmailValidationError {
     static int field_c;
     static String[] field_d;
 
-    final static void a(int param0) {
+    final static void drawTutorialOverlay(int param0) {
         RuntimeException decompiledCaughtException = null;
         int var1_int = 0;
         RuntimeException var1 = null;
@@ -17,9 +17,9 @@ final class EmailValidationError {
         var2 = DungeonAssault.field_K;
         try {
           if (SecondaryNodeDequeIterator.field_l != null &&
-            RaiderDetailsTooltip.field_d == uo.field_f.length - 1) {
+            RaiderDetailsTooltip.field_d == CachedResourceArchiveFactory.field_f.length - 1) {
             if (SecondaryNodeDequeIterator.field_l != ArchiveLoadStep.field_l) {
-              RaiderDefinition.field_f = mf.a(16744448, SecondaryNodeDequeIterator.field_l.field_x, 8, SecondaryNodeDequeIterator.field_l.field_q, (byte) -124);
+              RaiderDefinition.field_f = DungeonMaskArtwork.a(16744448, SecondaryNodeDequeIterator.field_l.field_x, 8, SecondaryNodeDequeIterator.field_l.field_q, (byte) -124);
               ArchiveLoadStep.field_l = SecondaryNodeDequeIterator.field_l;
             }
             var1_int = 32 - RaidActionResult.field_a % 50 << 3;
@@ -37,14 +37,14 @@ final class EmailValidationError {
             SocialContactNode.drawTutorialMessagePage(param0 ^ 5, DisplayNameSelectionPanel.field_L, MenuScreen.field_w, ArchiveRequest.field_w);
           } else {
             if (!ArchiveLoadStep.field_k) {
-              var1_intLifetime1 = SoundEffectHandle.a((byte) 8, 0, -(20 + HighscoreServiceReplies.field_a));
+              var1_intLifetime1 = SoundEffectHandle.interpolateTutorialPanelPosition((byte) 8, 0, -(20 + HighscoreServiceReplies.field_a));
               if (DisplayNameSelectionPanel.field_L == null) {
                 var1_intLifetime1 = 0;
               }
               SocialContactNode.drawTutorialMessagePage(5, DialControlRenderer.field_l, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
               SocialContactNode.drawTutorialMessagePage(param0 ^ 5, DisplayNameSelectionPanel.field_L, 20 + (MenuScreen.field_w + var1_intLifetime1 + HighscoreServiceReplies.field_a), ArchiveRequest.field_w);
             } else {
-              var1_intLifetime1 = SoundEffectHandle.a((byte) -37, -(20 + IncomingGamePacketState.field_b), 0);
+              var1_intLifetime1 = SoundEffectHandle.interpolateTutorialPanelPosition((byte) -37, -(20 + IncomingGamePacketState.field_b), 0);
               if (null == DisplayNameSelectionPanel.field_L) {
                 var1_intLifetime1 = 0;
               }
@@ -85,7 +85,7 @@ final class EmailValidationError {
           var3_int = 0;
           var4 = ClientSocialListSupport.field_c;
           while (DungeonRaidScreen.field_A.length > var3_int) {
-            var5 = to.field_c[var3_int];
+            var5 = ClientOverlayActionSupport.field_c[var3_int];
             if (var5 >= 0) {
               var6 = KeyboardInput.measureMenuTextWidth(true, DungeonRaidScreen.field_A[var3_int], param0 ^ 776707894);
               var4 = var4 + TextHotspotBounds.field_j;

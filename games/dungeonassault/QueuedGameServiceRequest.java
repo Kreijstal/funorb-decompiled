@@ -10,7 +10,7 @@ final class QueuedGameServiceRequest extends IntrusiveNode {
     static String field_n;
     static String field_i;
 
-    final static void b(boolean param0) {
+    final static void decreaseMusicVolumeStep(boolean param0) {
         int var1 = 0;
         if (DelegatingCanvas.field_d <= 32) {
           SocketConnector.setMusicVolume(0, false);

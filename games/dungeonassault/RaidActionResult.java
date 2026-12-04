@@ -70,7 +70,7 @@ final class RaidActionResult {
             if (0 >= var5) {
               return false;
             }
-            var6 = uj.nextBoundedRandomInt(param2, 37, var5);
+            var6 = BoundedRandomSupport.nextBoundedRandomInt(param2, 37, var5);
             var7 = param0[var6];
             if (DisplayNameAvailabilityCheck.field_g[var7].field_a != 0) {
               var5--;
@@ -126,11 +126,11 @@ final class RaidActionResult {
         try {
           var2_int = param0.length();
           if (var2_int == 0) {
-            stackIn_4_0 = ri.field_e;
+            stackIn_4_0 = AccountNameResponses.field_e;
             return stackIn_4_0;
           }
           if (var2_int > 64) {
-            stackIn_7_0 = ta.field_d;
+            stackIn_7_0 = GameRequestBuffers.field_d;
             return stackIn_7_0;
           }
           if (34 == param0.charAt(0)) {

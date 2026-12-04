@@ -282,7 +282,7 @@ final class HuffmanDecoder {
                     decompiledFrameCompleted0 = false;
                     break;
                   }
-                  var3[var10] = mp.bitwiseOr(var11, var12);
+                  var3[var10] = ClientSoundAndTextSupport.bitwiseOr(var11, var12);
                   var10--;
                 }
                 if (decompiledFrameCompleted1) {
@@ -390,13 +390,13 @@ final class HuffmanDecoder {
             return;
           }
           KeyboardInput.field_f = param1;
-          vd.field_a = param1;
+          RaidTargetSelectionState.field_a = param1;
           DungeonSelectionWidgets.field_c.field_z = param1;
           for (var6Lifetime1 = 0; param4.length > var6Lifetime1; var6Lifetime1++) {
             param4[var6Lifetime1].field_b = param1 + var6Lifetime1;
             WidgetTransitionPhase.field_d[var6Lifetime1] = param4[var6Lifetime1];
             if (DungeonTutorialPages.haveSameNormalizedName(TextFieldValidator.field_j, WidgetTransitionPhase.field_d[var6Lifetime1].field_i, param2 ^ -127)) {
-              MenuScreen.field_y = var6Lifetime1 + vd.field_a;
+              MenuScreen.field_y = var6Lifetime1 + RaidTargetSelectionState.field_a;
               var5_intLifetime1 = 1;
             }
           }
@@ -474,13 +474,13 @@ final class HuffmanDecoder {
             return;
           }
           KeyboardInput.field_f = param1;
-          vd.field_a = param1;
+          RaidTargetSelectionState.field_a = param1;
           DungeonSelectionWidgets.field_c.field_z = param1;
           for (var6Lifetime1 = 0; param4.length > var6Lifetime1; var6Lifetime1++) {
             param4[var6Lifetime1].field_b = param1 + var6Lifetime1;
             WidgetTransitionPhase.field_d[var6Lifetime1] = param4[var6Lifetime1];
             if (DungeonTutorialPages.haveSameNormalizedName(TextFieldValidator.field_j, WidgetTransitionPhase.field_d[var6Lifetime1].field_i, param2 ^ -127)) {
-              MenuScreen.field_y = var6Lifetime1 + vd.field_a;
+              MenuScreen.field_y = var6Lifetime1 + RaidTargetSelectionState.field_a;
               var5_intLifetime1 = 1;
             }
           }

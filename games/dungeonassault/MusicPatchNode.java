@@ -48,7 +48,7 @@ final class MusicPatchNode extends IntrusiveNode {
         try {
           FullscreenFocusCanvas.field_i = param0;
           DiskArchiveRequest.field_C = param3;
-          DungeonRoomDefinitions.showLoginProgressDialog(23321, sl.field_a, param2);
+          DungeonRoomDefinitions.showLoginProgressDialog(23321, MembershipStartupResources.field_a, param2);
           if (param1 > -31) {
             field_q = (String[]) null;
           }

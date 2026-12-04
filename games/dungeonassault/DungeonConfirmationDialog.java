@@ -13,7 +13,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
     static int field_t;
 
     DungeonConfirmationDialog(String param0, String param1, int param2) {
-        this(param0, param1, mp.field_e.toUpperCase(), SocketConnector.field_d.toUpperCase(), param2);
+        this(param0, param1, ClientSoundAndTextSupport.field_e.toUpperCase(), SocketConnector.field_d.toUpperCase(), param2);
     }
 
     public static void clearConfirmationDialogReferences(int param0) {
@@ -30,7 +30,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
     final static void a(int param0, String param1) {
         try {
           DungeonTileState.setPendingLoginPlayerName(param1, 14);
-          DungeonRoomDefinitions.showLoginProgressDialog(23321, sl.field_a, false);
+          DungeonRoomDefinitions.showLoginProgressDialog(23321, MembershipStartupResources.field_a, false);
           if (param0 >= -1) {
             DungeonConfirmationDialog.d(79);
           }
@@ -124,7 +124,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         int[] var10 = new int[64];
         int[] var2 = var10;
         for (var3_int = 0; 64 > var3_int; var3_int++) {
-          var10[var3_int] = mp.bitwiseOr((24 + var3_int) * 65793, -2147483648);
+          var10[var3_int] = ClientSoundAndTextSupport.bitwiseOr((24 + var3_int) * 65793, -2147483648);
         }
         RgbSprite var3 = ProceduralTextureGenerator.buildNoiseTexture(-32 + this.field_a, this.field_i - 28, var10, 16, 8, 0.125);
         int[] var4 = ProceduralTextureGenerator.buildNoiseNormalMap(-32 + this.field_a, -28 + this.field_i, 0.125);
@@ -140,15 +140,15 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
           NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_l);
           var16.drawOpaque(16, 16);
           DungeonAssaultScreen.drawInsetPanelShadow(23, 13, -46 + this.field_a, this.field_i - 34, 256, 32, 8, 128);
-          DecodedSpriteMetrics.a(-26 + this.field_i, 16, 14, 1, 2, 1);
-          DecodedSpriteMetrics.a(-26 + this.field_i, this.field_a - 24, 14, 1, 2, 1);
-          vd.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
-          vd.a(this.field_a, 2, -14561, 2, 0, 6);
-          vd.a(this.field_a, 2, param0 ^ -14534, 2, 0, 54);
-          vd.a(this.field_a - 16, 2, param0 ^ -14534, 2, 8, this.field_i - 16);
-          vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
-          DecodedSpriteMetrics.a(40, 80, 14, 1, 2, 1);
-          DecodedSpriteMetrics.a(40, -88 + this.field_a, 14, 1, 2, 1);
+          DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, 16, 14, 1, 2, 1);
+          DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, this.field_a - 24, 14, 1, 2, 1);
+          RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
+          RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, 6);
+          RaidTargetSelectionState.a(this.field_a, 2, param0 ^ -14534, 2, 0, 54);
+          RaidTargetSelectionState.a(this.field_a - 16, 2, param0 ^ -14534, 2, 8, this.field_i - 16);
+          RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
+          DecodedSpriteMetrics.drawVerticalFrameTrim(40, 80, 14, 1, 2, 1);
+          DecodedSpriteMetrics.drawVerticalFrameTrim(40, -88 + this.field_a, 14, 1, 2, 1);
           ReflectionCheckRequest.field_m.draw(8, 21);
           ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
           QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
@@ -168,15 +168,15 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_l);
         var13.drawOpaque(16, 16);
         DungeonAssaultScreen.drawInsetPanelShadow(23, 13, -46 + this.field_a, this.field_i - 34, 256, 32, 8, 128);
-        DecodedSpriteMetrics.a(-26 + this.field_i, 16, 14, 1, 2, 1);
-        DecodedSpriteMetrics.a(-26 + this.field_i, this.field_a - 24, 14, 1, 2, 1);
-        vd.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
-        vd.a(this.field_a, 2, -14561, 2, 0, 6);
-        vd.a(this.field_a, 2, param0 ^ -14534, 2, 0, 54);
-        vd.a(this.field_a - 16, 2, param0 ^ -14534, 2, 8, this.field_i - 16);
-        vd.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
-        DecodedSpriteMetrics.a(40, 80, 14, 1, 2, 1);
-        DecodedSpriteMetrics.a(40, -88 + this.field_a, 14, 1, 2, 1);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, 16, 14, 1, 2, 1);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(-26 + this.field_i, this.field_a - 24, 14, 1, 2, 1);
+        RaidTargetSelectionState.a(-16 + this.field_a, 2, -14561, 2, 8, 0);
+        RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, 6);
+        RaidTargetSelectionState.a(this.field_a, 2, param0 ^ -14534, 2, 0, 54);
+        RaidTargetSelectionState.a(this.field_a - 16, 2, param0 ^ -14534, 2, 8, this.field_i - 16);
+        RaidTargetSelectionState.a(this.field_a, 2, -14561, 2, 0, -22 + this.field_i);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(40, 80, 14, 1, 2, 1);
+        DecodedSpriteMetrics.drawVerticalFrameTrim(40, -88 + this.field_a, 14, 1, 2, 1);
         ReflectionCheckRequest.field_m.draw(8, 21);
         ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
         QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
@@ -202,7 +202,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
           this.field_p = param0;
           this.field_u = param4;
           this.field_m = param1;
-          var6_int = 78 + (ClientSocialListSupport.field_i.field_v + oj.countWrappedTextLines(this.field_m, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
+          var6_int = 78 + (ClientSocialListSupport.field_i.field_v + MenuTextAndBackdropSupport.countWrappedTextLines(this.field_m, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H);
           this.centerDialogInGameArea(450, 0, var6_int);
           this.field_d = false;
           this.field_n = ValidationStatusWidget.a(-ClientSocialListSupport.field_i.field_y + (-10 + (this.field_a >> 1)) + this.field_k, this.field_i + (this.field_j - 16) - (ClientSocialListSupport.field_i.field_v >> 1), IntrusiveNode.field_c, ClientSocialListSupport.field_i, -67, param2);

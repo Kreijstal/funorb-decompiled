@@ -77,14 +77,14 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
             var4 = 199 + 83 * var3;
             var5 = 57 + var2 * 86;
             SoftwareRasterizer.fillRectangle(var4, var5, 72, 72, 65793);
-            rp.drawBeveledPanelBorder(4, 64, (byte) 108, 4 + var4, 64, DialogMessagePane.field_V, var5 + 4);
+            ClientSecureRandomState.drawBeveledPanelBorder(4, 64, (byte) 108, 4 + var4, 64, DialogMessagePane.field_V, var5 + 4);
           }
         }
         for (var2Lifetime1 = 0; 4 > var2Lifetime1; var2Lifetime1++) {
           var3Lifetime1 = var2Lifetime1 * 130 + 37;
           var4Lifetime1 = 227;
           SoftwareRasterizer.fillRectangle(var3Lifetime1, var4Lifetime1, 96, 96, 65793);
-          rp.drawBeveledPanelBorder(4, 88, (byte) 108, 4 + var3Lifetime1, 88, DialogMessagePane.field_S, var4Lifetime1 + 4);
+          ClientSecureRandomState.drawBeveledPanelBorder(4, 88, (byte) 108, 4 + var3Lifetime1, 88, DialogMessagePane.field_S, var4Lifetime1 + 4);
         }
     }
 
@@ -97,7 +97,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         }
     }
 
-    final static void a(byte param0, VolumeAdjustedMusicTrack param1) {
+    final static void transitionMenuMusic(byte param0, VolumeAdjustedMusicTrack param1) {
         if (param1 == null) {
           IndexedSpriteState.transitionToMusicTrack(param0 ^ 13, true, (MusicTrack) null, 64, 0);
           return;
@@ -432,7 +432,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         int[] var6 = new int[64];
         int[] var2 = var6;
         for (var3_int = 0; var3_int < 64; var3_int++) {
-          var6[var3_int] = mp.bitwiseOr(-2147483648, (var3_int + 24) * 65793);
+          var6[var3_int] = ClientSoundAndTextSupport.bitwiseOr(-2147483648, (var3_int + 24) * 65793);
         }
         RgbSprite var3 = new RgbSprite(this.field_a, this.field_i);
         RgbSprite var4 = new RgbSprite(this.field_a, this.field_i);
@@ -444,7 +444,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         SingleChildWidgetContainer.drawCenteredTexturedTitle(WidgetStyle.field_i, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (IntrusiveNode.field_c.field_H + 36 >> 1) + 7, IntrusiveNode.field_c);
         this.drawRaidPartySlotFrames((byte) -123);
         SoftwareRasterizer.fillRectangle(44, 64, 141, 53, 65793);
-        rp.drawBeveledPanelBorder(4, 133, (byte) 108, 48, 45, DialogMessagePane.field_S, 68);
+        ClientSecureRandomState.drawBeveledPanelBorder(4, 133, (byte) 108, 48, 45, DialogMessagePane.field_S, 68);
         NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
@@ -460,9 +460,9 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
           this.field_f.addFirst(this.field_p, false);
           this.field_f.addFirst(this.field_o, false);
           this.refreshStableRaiders((PlayerDungeonProfile) null, 83);
-          this.field_m = mf.a(10449103, 72, 6, 72, (byte) -102);
-          this.field_n = mf.a(255, 72, 12, 72, (byte) 71);
-          this.field_u = mf.a(16711680, 72, 12, 72, (byte) -83);
+          this.field_m = DungeonMaskArtwork.a(10449103, 72, 6, 72, (byte) -102);
+          this.field_n = DungeonMaskArtwork.a(255, 72, 12, 72, (byte) 71);
+          this.field_u = DungeonMaskArtwork.a(16711680, 72, 12, 72, (byte) -83);
           RaidPartySelectionState.field_c = new boolean[8];
           this.field_o.field_w = false;
           AlphaWidgetContainer.field_J = 0;

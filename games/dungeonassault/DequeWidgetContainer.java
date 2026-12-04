@@ -168,7 +168,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         int var4 = DungeonAssault.field_K;
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_B);
         if (param0 != 0) {
-          DequeWidgetContainer.a(22, (byte) 122, -68, -5, 99, -3, false);
+          DequeWidgetContainer.sortRankingsRowRange(22, (byte) 122, -68, -5, 99, -3, false);
         }
         UiWidget var3 = (UiWidget) (var2.beginBackward(-479592473));
         while (var3 != null) {
@@ -177,7 +177,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
         }
     }
 
-    final static void a(int param0, byte param1, int param2, int param3, int param4, int param5, boolean param6) {
+    final static void sortRankingsRowRange(int param0, byte param1, int param2, int param3, int param4, int param5, boolean param6) {
         int incrementValue$0 = 0;
         int stackIn_24_0 = 0;
         RuntimeException decompiledCaughtException = null;
@@ -232,8 +232,8 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
               }
             }
             var11Lifetime1 = 75 % ((param1 - 0) / 61);
-            DequeWidgetContainer.a(param0, (byte) 94, var9, param3, param4, var8, param6);
-            DequeWidgetContainer.a(var10, (byte) -127, param2, var8, param4, param5, param6);
+            DequeWidgetContainer.sortRankingsRowRange(param0, (byte) 94, var9, param3, param4, var8, param6);
+            DequeWidgetContainer.sortRankingsRowRange(var10, (byte) -127, param2, var8, param4, param5, param6);
             return;
           }
           for (var7_intLifetime1 = param5 - 1; param3 < var7_intLifetime1; var7_intLifetime1--) {
@@ -656,7 +656,7 @@ class DequeWidgetContainer extends UiWidget implements WidgetContainerMarker {
             break;
           }
           if (!param1) {
-            DequeWidgetContainer.a(-2, (byte) -30, 118, -44, -40, -125, false);
+            DequeWidgetContainer.sortRankingsRowRange(-2, (byte) -30, 118, -44, -40, -125, false);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

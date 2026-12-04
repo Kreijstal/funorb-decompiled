@@ -115,14 +115,14 @@ final class IntroSlideshow {
             var13 = param1[var11].field_v << 4;
             var14 = var12 / 2;
             var15 = var13 / 2;
-            this.field_c[var11] = -1024 + uj.nextBoundedRandomInt(var9, 37, 2048);
-            this.field_n[var11] = 6000 + uj.nextBoundedRandomInt(var9, IntrusiveDeque.bitwiseXor(param6, 2085), 2048);
+            this.field_c[var11] = -1024 + BoundedRandomSupport.nextBoundedRandomInt(var9, 37, 2048);
+            this.field_n[var11] = 6000 + BoundedRandomSupport.nextBoundedRandomInt(var9, IntrusiveDeque.bitwiseXor(param6, 2085), 2048);
             this.field_A[var11] = -var14 / 2;
             this.field_y[var11] = -var15 / 2;
             this.field_j[var11] = -(var14 * this.field_n[var11]) >> 12;
             this.field_q[var11] = -(var15 * this.field_n[var11]) >> 12;
-            this.field_h[var11] = -1024 + uj.nextBoundedRandomInt(var9, 37, 2048);
-            this.field_s[var11] = uj.nextBoundedRandomInt(var9, 37, 2048) + 6000;
+            this.field_h[var11] = -1024 + BoundedRandomSupport.nextBoundedRandomInt(var9, 37, 2048);
+            this.field_s[var11] = BoundedRandomSupport.nextBoundedRandomInt(var9, 37, 2048) + 6000;
             this.field_e[var11] = -var14 / 4;
             this.field_m[var11] = -var15 / 4;
             this.field_f[var11] = -(var14 * this.field_n[var11]) >> 12;
@@ -225,9 +225,9 @@ final class IntroSlideshow {
             var4 = this.field_d[var2] - this.field_z[var2];
             var5 = (double)var3 / (double)var4;
             if (12 <= ClientFrameRateCounter.field_a) {
-              this.field_l[var2].drawRotatedAboutBilinear((int)to.interpolateLinearly(this.field_A[var2], this.field_e[var2], var5, -94), (int)to.interpolateLinearly(this.field_y[var2], this.field_m[var2], var5, -92), (int)to.interpolateLinearly(this.field_j[var2], this.field_f[var2], var5, 122), (int)to.interpolateLinearly(this.field_q[var2], this.field_x[var2], var5, -104), (int)to.interpolateLinearly(this.field_c[var2], this.field_h[var2], var5, -82), (int)to.interpolateLinearly(this.field_n[var2], this.field_s[var2], var5, -95));
+              this.field_l[var2].drawRotatedAboutBilinear((int)ClientOverlayActionSupport.interpolateLinearly(this.field_A[var2], this.field_e[var2], var5, -94), (int)ClientOverlayActionSupport.interpolateLinearly(this.field_y[var2], this.field_m[var2], var5, -92), (int)ClientOverlayActionSupport.interpolateLinearly(this.field_j[var2], this.field_f[var2], var5, 122), (int)ClientOverlayActionSupport.interpolateLinearly(this.field_q[var2], this.field_x[var2], var5, -104), (int)ClientOverlayActionSupport.interpolateLinearly(this.field_c[var2], this.field_h[var2], var5, -82), (int)ClientOverlayActionSupport.interpolateLinearly(this.field_n[var2], this.field_s[var2], var5, -95));
             } else {
-              this.field_l[var2].drawRotatedAboutNearest((int)to.interpolateLinearly(this.field_A[var2], this.field_e[var2], var5, 127), (int)to.interpolateLinearly(this.field_y[var2], this.field_m[var2], var5, -109), (int)to.interpolateLinearly(this.field_j[var2], this.field_f[var2], var5, 76), (int)to.interpolateLinearly(this.field_q[var2], this.field_x[var2], var5, -110), (int)to.interpolateLinearly(this.field_c[var2], this.field_h[var2], var5, -45), (int)to.interpolateLinearly(this.field_n[var2], this.field_s[var2], var5, 77));
+              this.field_l[var2].drawRotatedAboutNearest((int)ClientOverlayActionSupport.interpolateLinearly(this.field_A[var2], this.field_e[var2], var5, 127), (int)ClientOverlayActionSupport.interpolateLinearly(this.field_y[var2], this.field_m[var2], var5, -109), (int)ClientOverlayActionSupport.interpolateLinearly(this.field_j[var2], this.field_f[var2], var5, 76), (int)ClientOverlayActionSupport.interpolateLinearly(this.field_q[var2], this.field_x[var2], var5, -110), (int)ClientOverlayActionSupport.interpolateLinearly(this.field_c[var2], this.field_h[var2], var5, -45), (int)ClientOverlayActionSupport.interpolateLinearly(this.field_n[var2], this.field_s[var2], var5, 77));
             }
             SoftwareRasterizer.fillRectangle(0, 0, SoftwareRasterizer.field_i, this.field_r, 0);
             SoftwareRasterizer.fillRectangle(0, SoftwareRasterizer.field_c - this.field_r, SoftwareRasterizer.field_i, this.field_r, 0);

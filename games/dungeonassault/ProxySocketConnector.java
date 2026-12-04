@@ -12,7 +12,7 @@ final class ProxySocketConnector extends SocketConnector {
     static SoundCache field_k;
     static String[] field_l;
 
-    final static void d(int param0) {
+    final static void resetTutorialPanel(int param0) {
         ArchiveRequest.field_w = 620;
         MenuScreen.field_w = 240;
         ByteArrayPoolSupport.field_g = true;
@@ -106,7 +106,7 @@ final class ProxySocketConnector extends SocketConnector {
           var6.close();
           var7.close();
           if (param1 < 6) {
-            ProxySocketConnector.d(66);
+            ProxySocketConnector.resetTutorialPanel(66);
           }
           var13.close();
           stackIn_27_0 = null;
@@ -321,7 +321,7 @@ final class ProxySocketConnector extends SocketConnector {
         }
     }
 
-    final static boolean b(byte param0) {
+    final static boolean pollKeyboardEvent(byte param0) {
         Object var1 = null;
         Throwable var2 = null;
         boolean stackIn_8_0 = false;
@@ -332,7 +332,7 @@ final class ProxySocketConnector extends SocketConnector {
             return false;
           }
           ProgressUpdateRequest.field_t = StandardContentDialog.field_Db[ArchiveSourceManager.field_i];
-          ob.field_Yb = ClientException.field_a[ArchiveSourceManager.field_i];
+          LayeredWidgetTreeNode.field_Yb = ClientException.field_a[ArchiveSourceManager.field_i];
           ArchiveSourceManager.field_i = 127 & ArchiveSourceManager.field_i + 1;
           if (param0 != 47) {
             field_j = (String[]) null;
@@ -342,11 +342,11 @@ final class ProxySocketConnector extends SocketConnector {
         return stackIn_8_0;
     }
 
-    final static double a(byte param0) {
+    final static double nextDungeonRandomDouble(byte param0) {
         if (param0 != -21) {
           return -1.090574406064165;
         }
-        return ld.field_f.nextDouble();
+        return DungeonPreviewSelection.field_f.nextDouble();
     }
 
     public static void clearStaticReferences(int param0) {

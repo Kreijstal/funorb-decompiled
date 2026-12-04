@@ -97,7 +97,7 @@ final class MusicPatchPcmStream extends PcmStream {
         }
     }
 
-    final static void a(int param0, int param1, int param2) {
+    final static void allocateRankingsRowBuffers(int param0, int param1, int param2) {
         if (null == DialogMessagePane.field_Q) {
           DialogMessagePane.field_Q = new int[param2 * 2];
           if (SavedRasterState.field_t == null) {
@@ -107,11 +107,11 @@ final class MusicPatchPcmStream extends PcmStream {
               SavedRasterState.field_t = new int[param2 * 2];
             }
           }
-          if (null == mf.field_d) {
-            mf.field_d = new int[param2 * 2];
+          if (null == DungeonMaskArtwork.field_d) {
+            DungeonMaskArtwork.field_d = new int[param2 * 2];
           } else {
-            if (param2 > mf.field_d.length) {
-              mf.field_d = new int[param2 * 2];
+            if (param2 > DungeonMaskArtwork.field_d.length) {
+              DungeonMaskArtwork.field_d = new int[param2 * 2];
             }
           }
           if (IntrusiveNodeHashTable.field_m == null) {
@@ -189,9 +189,9 @@ final class MusicPatchPcmStream extends PcmStream {
                 SavedRasterState.field_t = new int[param2 * 2];
               }
             }
-            if (null == mf.field_d ||
-              !(param2 <= mf.field_d.length)) {
-              mf.field_d = new int[param2 * 2];
+            if (null == DungeonMaskArtwork.field_d ||
+              !(param2 <= DungeonMaskArtwork.field_d.length)) {
+              DungeonMaskArtwork.field_d = new int[param2 * 2];
             }
             if (IntrusiveNodeHashTable.field_m == null ||
               !(param2 <= IntrusiveNodeHashTable.field_m.length)) {
@@ -265,9 +265,9 @@ final class MusicPatchPcmStream extends PcmStream {
                 SavedRasterState.field_t = new int[param2 * 2];
               }
             }
-            if (null == mf.field_d ||
-              !(param2 <= mf.field_d.length)) {
-              mf.field_d = new int[param2 * 2];
+            if (null == DungeonMaskArtwork.field_d ||
+              !(param2 <= DungeonMaskArtwork.field_d.length)) {
+              DungeonMaskArtwork.field_d = new int[param2 * 2];
             }
             if (IntrusiveNodeHashTable.field_m == null ||
               !(param2 <= IntrusiveNodeHashTable.field_m.length)) {
@@ -333,7 +333,7 @@ final class MusicPatchPcmStream extends PcmStream {
         DungeonGridDimensions.field_e = 2147483647;
         SingleChildWidgetContainer.field_B = 2147483647;
         if (param0 != 31751) {
-          MusicPatchPcmStream.a(59, -22, 8);
+          MusicPatchPcmStream.allocateRankingsRowBuffers(59, -22, 8);
         }
         SoundCache.field_d = 0;
     }

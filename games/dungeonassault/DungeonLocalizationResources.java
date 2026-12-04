@@ -56,9 +56,9 @@ final class DungeonLocalizationResources {
         }
         stackIn_11_0 = (var8.readUnsignedByte(true) != 1) ? 0 : 1;
         var4 = stackIn_11_0;
-        ri.field_f = var8.readString(-124);
+        AccountNameResponses.field_f = var8.readString(-124);
         if (var4 == 0) {
-          IntroSlideshow.field_v = ri.field_f;
+          IntroSlideshow.field_v = AccountNameResponses.field_f;
         } else {
           IntroSlideshow.field_v = var8.readString(-96);
         }
@@ -98,7 +98,7 @@ final class DungeonLocalizationResources {
     }
 
     final static void pushRasterClip(int param0, int param1, int param2, int param3, boolean param4) {
-        ButtonGroupLink.a(121);
+        ButtonGroupLink.pushRasterState(121);
         if (param4) {
           return;
         }

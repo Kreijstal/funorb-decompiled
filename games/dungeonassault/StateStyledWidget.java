@@ -120,7 +120,7 @@ final class StateStyledWidget extends DefaultTextWidgetRenderer {
     final static void initializeArchiveServices(int param0, int param1, int param2, int param3, String param4, int param5, int param6, int param7, PlatformTaskDispatcher param8) {
         try {
           MusicPatchEnvelope.field_d = param4;
-          ri.field_b = param0;
+          AccountNameResponses.field_b = param0;
           ValidationStatusIcon.field_I = param6;
           MasteryOrbWidget.field_T = param3;
           ByteArrayPoolSupport.field_f = param8;

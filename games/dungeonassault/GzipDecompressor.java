@@ -66,8 +66,8 @@ final class GzipDecompressor {
           while (RaiderDefinition.field_j > 0) {
             DungeonGridAndButtonResources.connectAdjacentDungeonRegions(-126, DungeonImageButton.removeRandomCandidate(param1, true));
           }
-          var2_intLifetime2 = uj.nextBoundedRandomInt(param1, param0 ^ 37, 4);
-          var3 = uj.nextBoundedRandomInt(param1, 37, 3);
+          var2_intLifetime2 = BoundedRandomSupport.nextBoundedRandomInt(param1, param0 ^ 37, 4);
+          var3 = BoundedRandomSupport.nextBoundedRandomInt(param1, 37, 3);
           if (var3 == var2_intLifetime2) {
             var3 = 3;
           }
@@ -118,7 +118,7 @@ final class GzipDecompressor {
                 var10 != 59 &&
                 var10 != 66 &&
                 10 <= MenuScreen.getMinimumAdjacentRoomDistance(var10, 122, var16)) {
-                var11 = sh.measureRoomDistanceDifferenceAcrossEdge(param0 + 123, var10, var16);
+                var11 = DungeonTraversalAndSoundSupport.measureRoomDistanceDifferenceAcrossEdge(param0 + 123, var10, var16);
                 if (-1 == var9 ||
                   var8 < var11) {
                   var8 = var11;
@@ -139,7 +139,7 @@ final class GzipDecompressor {
                 var7 != 59 &&
                 var7 != 66 &&
                 8 <= MenuScreen.getMinimumAdjacentRoomDistance(var7, -127, var4)) {
-                var8Lifetime1 = sh.measureRoomDistanceDifferenceAcrossEdge(120, var7, var4);
+                var8Lifetime1 = DungeonTraversalAndSoundSupport.measureRoomDistanceDifferenceAcrossEdge(120, var7, var4);
                 if (var5Lifetime1 < var8Lifetime1) {
                   var6Lifetime1 = var7;
                   var5Lifetime1 = var8Lifetime1;

@@ -60,8 +60,8 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
                   }
                 }
                 if (TutorialMessagePage.field_d > var6) {
-                  if (uf.field_a <= var6) {
-                    var7 = -uf.field_a + var6;
+                  if (MeshPriorityBucketSupport.field_a <= var6) {
+                    var7 = -MeshPriorityBucketSupport.field_a + var6;
                     if (var7 < Raider.field_m.length) {
                       var8_intLifetime1 = Raider.field_m[var7];
                       var9 = DungeonGridDimensions.applyDefaultTextColor((byte) -128, 16760960, Integer.toString(var8_intLifetime1));
@@ -173,14 +173,14 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var4 = TextLineMetrics.field_f[3][param1];
         var5 = this.getOverviewMenuLabel(var4, 0);
         var6 = IntrusiveNode.field_c.stringWidth(var5);
-        var7 = RichTextWidget.b(param1, 3, false);
+        var7 = RichTextWidget.getMenuOptionLeft(param1, 3, false);
         var8 = RaidPartySelectionState.getMenuChoiceWidth(param1, 380, 3);
         var9 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 101, param1);
         var10 = -var6 + (var7 + var8) >> 1;
         if (!SocialListConnectionState.a(97, var4)) {
           var9 += 4;
         }
-        var11 = rp.a(15204376, var4) ? 1 : 0;
+        var11 = ClientSecureRandomState.a(15204376, var4) ? 1 : 0;
         if (!param0) {
           if (var11 != 0) {
             var12 = MasteryOrbTheme.field_c;
@@ -191,7 +191,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           if (var11 == 0) {
             var12 = MidiPcmStream.field_E;
           } else {
-            var12 = ml.field_b;
+            var12 = RotatedInterfaceArtwork.field_b;
           }
         }
         regionExit1: {
@@ -291,7 +291,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
                 DungeonRoomType.field_B.writeByte(6, var2_int);
               }
             }
-            while (ProxySocketConnector.b((byte) 47)) {
+            while (ProxySocketConnector.pollKeyboardEvent((byte) 47)) {
               this.handleScreenKeyPress();
               if (var6 != 0) {
                 break scanLoop1;
@@ -363,7 +363,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         int var6;
         int var7;
         var3 = TextLineMetrics.field_f[3][param1];
-        var4 = RichTextWidget.b(param1, 3, false);
+        var4 = RichTextWidget.getMenuOptionLeft(param1, 3, false);
         var5 = RaidPartySelectionState.getMenuChoiceWidth(param1, 380, 3);
         if (param0 < 60) {
           this.processOverviewPointerInput((byte) -57);
@@ -373,7 +373,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (SocialListConnectionState.a(76, var3)) {
           SoftwareRasterizer.drawRectangleOutline(-4 + var4, -6 + var6, 8 + var5 - var4, var7 + 8, 0);
           DungeonOverviewScreen.blendFilledRectangleWithStoredAlpha(var4, var6 - 2, var5 - var4, var7, 8421504, 128, 128);
-          rp.drawBeveledPanelBorder(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
+          ClientSecureRandomState.drawBeveledPanelBorder(4, var5 - var4, (byte) 108, var4, var7, DialogMessagePane.field_S, var6 - 2);
           DungeonOverviewScreen.drawInsetPanelShadow(var4, -2 + var6, var5 - var4, var7, 224, 64, 3, 128);
           if (DungeonAssault.field_K != 0) {
             MusicPatchEnvelope.field_j.draw(-MusicPatchEnvelope.field_j.field_y + (var4 + var5) >> 1, var6);
@@ -460,7 +460,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           var7 = stackIn_5_0;
           var17 = this.a(var3, var6_int, 32, var7 != 0);
           var3 = var3 + (3 + var17.field_x);
-          stackOut_5_0 = RichTextWidget.a(126, var6_int).equals(RichTextWidget.a(123, var6_int + DungeonWidget.field_l));
+          stackOut_5_0 = RichTextWidget.getIndexedMenuChoiceText(126, var6_int).equals(RichTextWidget.getIndexedMenuChoiceText(123, var6_int + DungeonWidget.field_l));
           stackIn_10_0 = stackOut_5_0 ? 1 : 0;
           stackIn_6_0 = stackOut_5_0;
           if (var10 == 0) {
@@ -488,7 +488,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             var7Lifetime1 = stackIn_16_0;
             var19 = this.a(var3, var6_intLifetime1, 2, var7Lifetime1 != 0);
             var3 = var3 + (var19.field_x + 3);
-            stackOut_16_0 = RichTextWidget.a(117, var6_intLifetime1).equals(RichTextWidget.a(122, DungeonWidget.field_l + var6_intLifetime1));
+            stackOut_16_0 = RichTextWidget.getIndexedMenuChoiceText(117, var6_intLifetime1).equals(RichTextWidget.getIndexedMenuChoiceText(122, DungeonWidget.field_l + var6_intLifetime1));
             stackIn_24_0 = stackOut_16_0 ? 1 : 0;
             stackIn_17_0 = stackOut_16_0;
             if (var10 != 0) {
@@ -509,13 +509,13 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var5_intLifetime1 = stackIn_24_0;
         scanLoop2: while (true) {
           if (Raider.field_m.length > var5_intLifetime1) {
-            var6_intLifetime2 = uf.field_a + var5_intLifetime1;
+            var6_intLifetime2 = MeshPriorityBucketSupport.field_a + var5_intLifetime1;
             var13 = (int[]) null;
             stackIn_29_0 = (!DungeonSoundEffectPlayback.a(FrameTimer.field_c, (int[]) null, var6_intLifetime2, DungeonProfileState.field_d, true)) ? 0 : 1;
             var7Lifetime2 = stackIn_29_0;
             var21 = this.a(var3, var6_intLifetime2, -117, var7Lifetime2 != 0);
             var3 = var3 + (var21.field_x + 3);
-            stackOut_29_0 = RichTextWidget.a(120, var6_intLifetime2).equals(RichTextWidget.a(120, var6_intLifetime2 + DungeonWidget.field_l));
+            stackOut_29_0 = RichTextWidget.getIndexedMenuChoiceText(120, var6_intLifetime2).equals(RichTextWidget.getIndexedMenuChoiceText(120, var6_intLifetime2 + DungeonWidget.field_l));
             stackIn_36_0 = stackOut_29_0 ? 1 : 0;
             stackIn_30_0 = stackOut_29_0;
             if (var10 != 0) {
@@ -542,7 +542,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             var7Lifetime3 = stackIn_41_0;
             var23 = this.a(var3, var6_intLifetime3, -112, var7Lifetime3 != 0);
             var3 = var3 + (var23.field_x + 3);
-            stackOut_41_0 = RichTextWidget.a(120, var6_intLifetime3).equals(RichTextWidget.a(119, DungeonWidget.field_l + var6_intLifetime3));
+            stackOut_41_0 = RichTextWidget.getIndexedMenuChoiceText(120, var6_intLifetime3).equals(RichTextWidget.getIndexedMenuChoiceText(119, DungeonWidget.field_l + var6_intLifetime3));
             stackIn_49_0 = stackOut_41_0 ? 1 : 0;
             stackIn_42_0 = stackOut_41_0;
             if (var10 != 0) {
@@ -570,7 +570,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           var25 = this.a(var3, var6_intLifetime4, -121, var7Lifetime4 != 0);
           var3 = var3 + (3 + var25.field_x);
           if (var10 == 0) {
-            if (!RichTextWidget.a(122, var6_intLifetime4).equals(RichTextWidget.a(121, DungeonWidget.field_l + var6_intLifetime4))) {
+            if (!RichTextWidget.getIndexedMenuChoiceText(122, var6_intLifetime4).equals(RichTextWidget.getIndexedMenuChoiceText(121, DungeonWidget.field_l + var6_intLifetime4))) {
               var26 = this.a(var3, DungeonWidget.field_l + var6_intLifetime4, -111, var7Lifetime4 != 0);
               var3 = var3 + (3 + var26.field_x);
             }
@@ -632,7 +632,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         if (DefaultTextWidgetRenderer.field_s == ContentTransitionDialog.field_mb) {
           var2 = ((MasteryOrbWidget) (MidiNoteMask.field_j.field_l)).field_O;
           if (0 == DungeonProfileState.field_d.field_e) {
-            this.field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(MasteryOrbTheme.field_b, oj.field_c, var2));
+            this.field_b = (DungeonModalDialog) ((Object) new DungeonConfirmationDialog(MasteryOrbTheme.field_b, MenuTextAndBackdropSupport.field_c, var2));
             if (DungeonAssault.field_K != 0) {
               this.constructMasteryOrb((byte) 88, var2);
             }
@@ -655,7 +655,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           }
           DungeonRoomType.field_B.writeCipheredByte((byte) -79, 73);
           DungeonRoomType.field_B.writeByte(6, param1);
-          DungeonSelectionWidgets.b(1);
+          DungeonSelectionWidgets.refreshMasteryOrbWidgets(1);
           return;
         }
     }
@@ -781,7 +781,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
               decompiledFrameCompleted1 = false;
               break;
             }
-            var17 = uj.decodeBase37DisplayName(var15Lifetime1, param0 - 197377);
+            var17 = BoundedRandomSupport.decodeBase37DisplayName(var15Lifetime1, param0 - 197377);
             MusicPatch.field_l.drawString(var17, var3 + 10, var4, 14352640, -1);
             var4 = var4 + MusicPatch.field_l.field_H;
             if (var4 > 350 &&
@@ -817,7 +817,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         super.initializeScreen(param0);
         TextLineMetrics.field_f[3] = ChatMessageBuffer.field_e;
         this.field_w = new MenuSelectionInput(TextLineMetrics.field_f[3].length);
-        RaidPartySelectionDialog.a((byte) 121, SaveChangesDialog.field_w);
+        RaidPartySelectionDialog.transitionMenuMusic((byte) 121, SaveChangesDialog.field_w);
         NormalMappedRenderTargetStack.pushNormalMappedRenderTarget(this.field_e);
         GlowingOrbAnimation.drawDecoratedInterfaceFrame(false, -128);
         var7 = new int[4];
@@ -917,7 +917,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var2 = 0;
         boolean decompiledNaturalLoopExit1 = false;
         while (!(decompiledNaturalLoopExit1 = (!(this.field_w.field_i > var2)))) {
-          stackOut_2_0 = sg.a(3, 3, var2);
+          stackOut_2_0 = GouraudTriangleDrawing.a(3, 3, var2);
           stackIn_8_0 = stackOut_2_0 ? 1 : 0;
           stackIn_3_0 = stackOut_2_0;
           if (var7 == 0) {
@@ -966,7 +966,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var6 = 0;
         boolean decompiledNaturalLoopExit0 = false;
         while (!(decompiledNaturalLoopExit0 = (!(this.field_w.field_i > var6)))) {
-          stackIn_27_0 = sg.a(3, 3, var6);
+          stackIn_27_0 = GouraudTriangleDrawing.a(3, 3, var6);
           if (var7 == 0) {
             if (stackIn_27_0) {
               stackIn_24_1 = (this.field_w.field_b == var6);
@@ -1027,7 +1027,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           SoftwareRasterizer.fillRectangleAlpha(370, 110, 182, 124, 0, 208);
           var4_int = ((MasteryOrbWidget) (MidiNoteMask.field_j.field_l)).field_O;
           SpriteAnimationPlayer.field_l[var4_int].drawGlowingOrb(var3, var2, true, 100);
-          field_v.drawCentred(li.field_b[var4_int], var2, var3 + 90, 0, -1);
+          field_v.drawCentred(RaidRankingsQueue.field_b[var4_int], var2, var3 + 90, 0, -1);
           var5 = DungeonProfileState.field_d.field_J[var4_int] + DungeonProfileState.field_d.field_F[var4_int];
           if (FixedPointVector3.a(false)) {
             if (AchievementIconEntry.field_m[var4_int]) {
@@ -1077,7 +1077,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           field_u = (String) null;
         }
         if (this.field_w.isActivationRequested(97) &&
-          sg.a(3, 3, param0) && rp.a(param1 ^ -15204377, var4)) {
+          GouraudTriangleDrawing.a(3, 3, param0) && ClientSecureRandomState.a(param1 ^ -15204377, var4)) {
           AchievementIconEntry.a(var4, param0, param2, -64);
         }
     }
@@ -1089,7 +1089,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         }
         if (DualLinkNode.field_k &&
           ProgressUpdateRequest.field_t == 1) {
-          ld.field_b = !ld.field_b ? true : false;
+          DungeonPreviewSelection.field_b = !DungeonPreviewSelection.field_b ? true : false;
         }
         if (null != this.field_b) {
           this.field_b.handleDialogKey(false);
@@ -1121,12 +1121,12 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
             return -1;
           }
           var5 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 95, var4);
-          stackIn_7_0 = sg.a(3, 3, var4);
+          stackIn_7_0 = GouraudTriangleDrawing.a(3, 3, var4);
           if (var6 != 0) {
             return stackIn_7_0 ? 1 : 0;
           }
           if (stackIn_7_0 &&
-            param1 >= RichTextWidget.b(var4, 3, false) &&
+            param1 >= RichTextWidget.getMenuOptionLeft(var4, 3, false) &&
             RaidPartySelectionState.getMenuChoiceWidth(var4, param2 ^ -265, 3) > param1 &&
             param0 >= var5 &&
             param0 < var5 + ImageProducerRasterBuffer.a(var4, 3, -100)) {

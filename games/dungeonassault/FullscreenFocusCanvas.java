@@ -51,7 +51,7 @@ final class FullscreenFocusCanvas extends java.awt.Canvas implements java.awt.ev
     FullscreenFocusCanvas() {
     }
 
-    final static RgbSprite[] a(byte param0, int param1) {
+    final static RgbSprite[] createCenterOnlyFrame(byte param0, int param1) {
         int var2 = 36 % ((param0 - 13) / 57);
         RgbSprite[] var3 = new RgbSprite[9];
         var3[4] = ArchiveLoadStep.createSolidSquareSprite(false, param1, 64);

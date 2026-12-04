@@ -42,10 +42,10 @@ final class IndexedParticleEmitter {
           if (this.field_k[var3] <= 0) {
             param0--;
             if (0 <= param0) {
-              this.field_g[var3] = this.field_t + uj.nextBoundedRandomInt(this.field_o, 37, this.field_f);
-              this.field_i[var3] = this.field_j + uj.nextBoundedRandomInt(this.field_o, 37, this.field_B);
-              this.field_q[var3] = this.field_b + uj.nextBoundedRandomInt(this.field_o, 37, this.field_y);
-              this.field_p[var3] = this.field_A + uj.nextBoundedRandomInt(this.field_o, 37, this.field_z);
+              this.field_g[var3] = this.field_t + BoundedRandomSupport.nextBoundedRandomInt(this.field_o, 37, this.field_f);
+              this.field_i[var3] = this.field_j + BoundedRandomSupport.nextBoundedRandomInt(this.field_o, 37, this.field_B);
+              this.field_q[var3] = this.field_b + BoundedRandomSupport.nextBoundedRandomInt(this.field_o, 37, this.field_y);
+              this.field_p[var3] = this.field_A + BoundedRandomSupport.nextBoundedRandomInt(this.field_o, 37, this.field_z);
               this.field_k[var3] = 50;
             }
           } else {
@@ -124,7 +124,7 @@ final class IndexedParticleEmitter {
     }
 
     final static void consumeGameServiceReply(int param0) {
-        QueuedGameServiceRequest var1 = (QueuedGameServiceRequest) (ta.field_f.beginBackward(-24172));
+        QueuedGameServiceRequest var1 = (QueuedGameServiceRequest) (GameRequestBuffers.field_f.beginBackward(-24172));
         if (var1 == null) {
           AsyncUrlDownload.a(-63);
           return;

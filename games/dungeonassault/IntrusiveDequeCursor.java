@@ -47,7 +47,7 @@ final class IntrusiveDequeCursor {
           try {
             IntHashTable.field_c = new CipherPacketBuffer(param10);
             DungeonRoomType.field_B = new CipherPacketBuffer(param1);
-            ld.field_g = param9;
+            DungeonPreviewSelection.field_g = param9;
             MouseInput.field_g = param8;
             ByteArrayPoolSupport.field_b = param0;
             SoundEffectHandle.field_j = param11;

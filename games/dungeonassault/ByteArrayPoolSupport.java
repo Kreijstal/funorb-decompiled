@@ -25,8 +25,8 @@ final class ByteArrayPoolSupport {
           TextLineMetrics.field_g > 0) {
           fieldTemp$3 = TextLineMetrics.field_g - 1;
           TextLineMetrics.field_g = TextLineMetrics.field_g - 1;
-          var2_ref_byte__ = to.field_d[fieldTemp$3];
-          to.field_d[TextLineMetrics.field_g] = null;
+          var2_ref_byte__ = ClientOverlayActionSupport.field_d[fieldTemp$3];
+          ClientOverlayActionSupport.field_d[TextLineMetrics.field_g] = null;
           return var2_ref_byte__;
         }
         if (param1) {
@@ -36,8 +36,8 @@ final class ByteArrayPoolSupport {
           0 < IntrusiveDequeCursor.field_a) {
           fieldTemp$4 = IntrusiveDequeCursor.field_a - 1;
           IntrusiveDequeCursor.field_a = IntrusiveDequeCursor.field_a - 1;
-          var2_ref_byte__Lifetime1 = rp.field_c[fieldTemp$4];
-          rp.field_c[IntrusiveDequeCursor.field_a] = null;
+          var2_ref_byte__Lifetime1 = ClientSecureRandomState.field_c[fieldTemp$4];
+          ClientSecureRandomState.field_c[IntrusiveDequeCursor.field_a] = null;
           return var2_ref_byte__Lifetime1;
         }
         if (param0 == 30000 &&
@@ -51,12 +51,12 @@ final class ByteArrayPoolSupport {
         if (IndexedSpriteState.field_c != null) {
           for (var2 = 0; var2 < MainMenuTitleArtwork.field_c.length; var2++) {
             if (param0 == MainMenuTitleArtwork.field_c[var2] &&
-              0 < vc.field_c[var2]) {
-              dupTemp$6 = vc.field_c[var2] - 1;
+              0 < RaiderStatChangeText.field_c[var2]) {
+              dupTemp$6 = RaiderStatChangeText.field_c[var2] - 1;
               arrayValue$7 = IndexedSpriteState.field_c[var2];
-              vc.field_c[var2] = dupTemp$6;
+              RaiderStatChangeText.field_c[var2] = dupTemp$6;
               var3 = arrayValue$7[dupTemp$6];
-              IndexedSpriteState.field_c[var2][vc.field_c[var2]] = null;
+              IndexedSpriteState.field_c[var2][RaiderStatChangeText.field_c[var2]] = null;
               return var3;
             }
           }

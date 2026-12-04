@@ -117,7 +117,7 @@ final class InsetIconLabelRenderer implements WidgetRenderer {
           if (DebouncedFieldValidator.field_e != ByteStorage.field_e) {
             MusicPatchEnvelope.field_f = DebouncedFieldValidator.field_e.renderTooltipSprite((byte) -114);
             if (MusicPatchEnvelope.field_f != null) {
-              uo.field_a = HorizontalScrollbar.a((byte) -112, 8, MusicPatchEnvelope.field_f);
+              CachedResourceArchiveFactory.field_a = HorizontalScrollbar.createSpriteOutlineMask((byte) -112, 8, MusicPatchEnvelope.field_f);
             }
           }
           if (null != MusicPatchEnvelope.field_f) {
@@ -133,7 +133,7 @@ final class InsetIconLabelRenderer implements WidgetRenderer {
             }
             SoftwareRasterizer.fillRectangleAlpha(-8 + var3, -8 + var4, MusicPatchEnvelope.field_f.field_y + 16, MusicPatchEnvelope.field_f.field_v + 16, 16777215, 16);
             SoftwareRasterizer.fillRectangleAlpha(var3 - 4, -4 + var4, 8 + MusicPatchEnvelope.field_f.field_y, MusicPatchEnvelope.field_f.field_v + 8, 0, 64);
-            GrowableIntArray.a(var4, uo.field_a, var3, (byte) 99);
+            GrowableIntArray.drawClippedDarkeningMask(var4, CachedResourceArchiveFactory.field_a, var3, (byte) 99);
             MusicPatchEnvelope.field_f.draw(var3, var4);
           }
         }

@@ -13,9 +13,9 @@ abstract class ArchiveRequest extends DualLinkNode {
     abstract byte[] getData(boolean param0);
 
     final static int[] a(int param0, int param1, byte param2) {
-        int var3 = oj.sampleFixedPointSine(param1, (byte) 51);
+        int var3 = MenuTextAndBackdropSupport.sampleFixedPointSine(param1, (byte) 51);
         int var4 = FixedPointCosineLookup.cosineWithAngleMask(8191, param1);
-        int var5 = oj.sampleFixedPointSine(param0, (byte) 51);
+        int var5 = MenuTextAndBackdropSupport.sampleFixedPointSine(param0, (byte) 51);
         int var6 = FixedPointCosineLookup.cosineWithAngleMask(8191, param0);
         int var7 = (int)((long)var3 * (long)var5 >> 16);
         int var8 = (int)((long)var6 * (long)var3 >> 16);
@@ -118,9 +118,9 @@ abstract class ArchiveRequest extends DualLinkNode {
     final static void a(int param0, boolean param1, int param2, int param3, int param4) {
         int var5 = 117 / ((param3 - 57) / 40);
         if (param1) {
-          DecodedSpriteMetrics.a(param0, param2, param4, 1, 2, 1);
+          DecodedSpriteMetrics.drawVerticalFrameTrim(param0, param2, param4, 1, 2, 1);
         } else {
-          DecodedSpriteMetrics.a(param0, param2, param4, 0, 2, 0);
+          DecodedSpriteMetrics.drawVerticalFrameTrim(param0, param2, param4, 0, 2, 0);
         }
     }
 

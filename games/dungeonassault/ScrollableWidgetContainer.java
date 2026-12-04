@@ -39,16 +39,16 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         try {
           var2_int = param1.length();
           if (var2_int == 0) {
-            stackIn_4_0 = ri.field_e;
+            stackIn_4_0 = AccountNameResponses.field_e;
             return stackIn_4_0;
           }
           if (var2_int > 255) {
-            stackIn_8_0 = ta.field_d;
+            stackIn_8_0 = GameRequestBuffers.field_d;
             return stackIn_8_0;
           }
           var3 = RaiderRecruitmentScreen.splitOnCharacter(86, '.', param1);
           if (var3.length < 2) {
-            stackIn_11_0 = ri.field_e;
+            stackIn_11_0 = AccountNameResponses.field_e;
             return stackIn_11_0;
           }
           var4 = var3;
@@ -91,8 +91,8 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
           return;
         }
         this.synchronizeScrollLayout(76);
-        this.field_U = SoundEffectHandle.a(this.field_i + param1, (byte) 95, 7, param0 + this.field_t, this.field_q, this.field_U);
-        this.field_Q = SoundEffectHandle.a(this.field_i - (-param1 - this.field_x) - 7, (byte) 119, 7, param0 + this.field_t, this.field_q, this.field_Q);
+        this.field_U = SoundEffectHandle.captureRasterRegion(this.field_i + param1, (byte) 95, 7, param0 + this.field_t, this.field_q, this.field_U);
+        this.field_Q = SoundEffectHandle.captureRasterRegion(this.field_i - (-param1 - this.field_x) - 7, (byte) 119, 7, param0 + this.field_t, this.field_q, this.field_Q);
         int var4 = 83 % ((param2 - 41) / 61);
         super.drawWidgetBackground(param0, param1, (byte) -87);
         if (this.field_T.field_w) {
@@ -516,14 +516,14 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
           var5 = DungeonRoomPreviewState.field_c[param2].field_a;
         }
         if (DungeonRoomDefinitions.field_i[var5].field_g == 2) {
-          var6 = AccountCreationResultPanel.a((byte) -70, var5);
+          var6 = AccountCreationResultPanel.getDungeonPieceSprite((byte) -70, var5);
           if (var6 != null) {
             var7 = var6.field_E * 5 >> 3;
             var8 = 5 * var6.field_G >> 3;
             var6.drawScaledSilhouette(param1 + (-var7 + 48 >> 1), -var8 + (40 + param0), var7, var8, param4);
           }
         }
-        dm.field_a[var5].drawSilhouette(param1, param0 + 1, param4);
+        ClientSceneResources.field_a[var5].drawSilhouette(param1, param0 + 1, param4);
     }
 
     final DungeonWidget findWidgetAt(int param0, int param1, int param2) {

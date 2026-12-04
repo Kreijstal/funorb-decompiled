@@ -43,7 +43,7 @@ final class FindDragonDialog extends DungeonModalDialog {
         int var5 = 60 + var3;
         int var6 = -121 / ((41 - param0) / 63);
         SoftwareRasterizer.fillRectangle(-4 + var4, -4 + var5, 208, 28, 0);
-        rp.drawBeveledPanelBorder(4, 200, (byte) 108, var4, 20, DialogMessagePane.field_S, var5);
+        ClientSecureRandomState.drawBeveledPanelBorder(4, 200, (byte) 108, var4, 20, DialogMessagePane.field_S, var5);
         if (this.field_u != null) {
           var9 = this.field_u.toString();
           var7 = var9;
@@ -93,14 +93,14 @@ final class FindDragonDialog extends DungeonModalDialog {
           field_v = (SpriteAnimation) null;
           return;
         }
-        if (!QueuedAchievementQuery.canAppendDisplayNameCharacter((CharSequence) ((Object) this.field_u), ob.field_Yb, (byte) -105)) {
+        if (!QueuedAchievementQuery.canAppendDisplayNameCharacter((CharSequence) ((Object) this.field_u), LayeredWidgetTreeNode.field_Yb, (byte) -105)) {
           if (!param0) {
             return;
           }
           field_v = (SpriteAnimation) null;
           return;
         }
-        discarded$0 = this.field_u.append(ob.field_Yb);
+        discarded$0 = this.field_u.append(LayeredWidgetTreeNode.field_Yb);
         if (!param0) {
           return;
         }
@@ -122,7 +122,7 @@ final class FindDragonDialog extends DungeonModalDialog {
         int var2_int = 0;
         try {
           this.field_u = new StringBuilder(param0);
-          var2_int = 88 + 2 * ClientSocialListSupport.field_i.field_v + oj.countWrappedTextLines(LoginCredentials.field_k, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H;
+          var2_int = 88 + 2 * ClientSocialListSupport.field_i.field_v + MenuTextAndBackdropSupport.countWrappedTextLines(LoginCredentials.field_k, -1, new int[]{300}, ChatMessage.field_b) * ChatMessage.field_b.field_H;
           this.centerDialogInGameArea(350, 0, var2_int);
           this.field_d = false;
           this.field_r = ValidationStatusWidget.a(this.field_k + 10 + (-10 + (this.field_a >> 1) - ClientSocialListSupport.field_i.field_y >> 1), this.field_i + (this.field_j - 16) - ClientSocialListSupport.field_i.field_v, IntrusiveNode.field_c, ClientSocialListSupport.field_i, -85, Raider.field_l);

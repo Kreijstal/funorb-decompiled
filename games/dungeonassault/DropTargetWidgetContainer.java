@@ -9,11 +9,11 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
     static ConnectionStage field_K;
     static RgbSprite field_F;
 
-    final static String a(int param0, int param1) {
+    final static String formatMembershipSlideNumber(int param0, int param1) {
         if (param1 > 29) {
           return 1 + param0 + "/" + DungeonTooltip.field_a.length;
         }
-        DropTargetWidgetContainer.i(58);
+        DropTargetWidgetContainer.restartOfflineLoginPanel(58);
         return 1 + param0 + "/" + DungeonTooltip.field_a.length;
     }
 
@@ -68,12 +68,12 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static void i(int param0) {
+    final static void restartOfflineLoginPanel(int param0) {
         if (!AsyncUrlDownload.field_l) {
           throw new IllegalStateException();
         }
-        oj.field_b = true;
-        t.requestLoginScreen(true, 0);
+        MenuTextAndBackdropSupport.field_b = true;
+        RaidMusicPlayback.requestLoginScreen(true, 0);
         if (param0 > 71) {
           AccountNameAvailabilityValidator.field_n = 0;
           return;
@@ -91,7 +91,7 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
           field_F = null;
           return;
         }
-        DropTargetWidgetContainer.i(54);
+        DropTargetWidgetContainer.restartOfflineLoginPanel(54);
         field_K = null;
         field_H = null;
         field_I = null;

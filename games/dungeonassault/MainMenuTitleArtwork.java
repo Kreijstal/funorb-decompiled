@@ -19,19 +19,19 @@ final class MainMenuTitleArtwork {
         field_b = null;
     }
 
-    final static int a(byte param0) {
+    final static int pollStartupArchiveNetwork(byte param0) {
         ArchiveLoadStep.field_r.pollArchiveSources((byte) 62);
         if (param0 <= 51) {
-          MainMenuTitleArtwork.a((byte) 113);
+          MainMenuTitleArtwork.pollStartupArchiveNetwork((byte) 113);
           if (Raider.field_a.pollNetwork((byte) 60)) {
             return 0;
           }
-          return PcmOutputWorker.a(0);
+          return PcmOutputWorker.pollArchiveNetworkConnection(0);
         }
         if (Raider.field_a.pollNetwork((byte) 60)) {
           return 0;
         }
-        return PcmOutputWorker.a(0);
+        return PcmOutputWorker.pollArchiveNetworkConnection(0);
     }
 
     static {

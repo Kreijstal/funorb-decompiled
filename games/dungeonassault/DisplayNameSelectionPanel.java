@@ -319,7 +319,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
     public DisplayNameSelectionPanel() {
         super(0, 0, 496, 0, (WidgetRenderer) null);
         this.field_R = new ValidatedTextField("", (WidgetEventListener) null, 12);
-        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(ta.field_e, 0, 0, 0, 0, 16777215, -1, 3, 0, MusicPatchNode.field_C.field_H, -1, 2147483647, true);
+        DefaultTextWidgetRenderer var1 = new DefaultTextWidgetRenderer(GameRequestBuffers.field_e, 0, 0, 0, 0, 16777215, -1, 3, 0, MusicPatchNode.field_C.field_H, -1, 2147483647, true);
         UiWidget var2 = new UiWidget(PasswordValidator.field_q, var1, (WidgetEventListener) null);
         this.field_M = new InteractiveWidget(DebouncedFieldValidator.field_g, (WidgetEventListener) null);
         this.field_N = new InteractiveWidget(Bzip2State.field_v, (WidgetEventListener) null);
@@ -439,7 +439,7 @@ final class DisplayNameSelectionPanel extends DequeWidgetContainer implements Na
           if (param2 != 16777215) {
             field_O = (String) null;
           }
-          var3 = sh.reverseText((byte) -122, param0);
+          var3 = DungeonTraversalAndSoundSupport.reverseText((byte) -122, param0);
           if (-1 != param1.indexOf(param0)) {
             return true;
           }

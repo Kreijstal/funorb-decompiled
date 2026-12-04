@@ -134,15 +134,15 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
           SoftwareRasterizer.clearRaster();
           var11.drawSilhouette(0, 0, 16744448);
           HighscoreLookupRequest.drawRoomStatIconsAndValues(52, var14, false, this.field_S, 16744448);
-          rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
+          ClientSecureRandomState.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           var13.bindAsRenderTarget();
           SoftwareRasterizer.clearRaster();
           var11.drawSilhouette(0, 0, 12690143);
           HighscoreLookupRequest.drawRoomStatIconsAndValues(52, var14, false, this.field_S, 10449103);
-          rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
+          ClientSecureRandomState.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           var11.bindAsRenderTarget();
           HighscoreLookupRequest.drawRoomStatIconsAndValues(52, var14, false, this.field_S, 12632256);
-          rp.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
+          ClientSecureRandomState.drawBeveledPanelBorder(8, 40, (byte) 108, 2, 40, DialogMessagePane.field_S, var15Lifetime1);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           var16 = CheckboxWidget.a(16, var12, 255, (byte) -95);
           var17 = CheckboxWidget.a(16, var12, 16711680, (byte) -75);
@@ -189,17 +189,17 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
           }
           var6 = param1.getParameter("currency");
           if (var6 == null) {
-            wo.field_g = 2;
+            LoginDialogState.field_g = 2;
           } else {
             if (!ResizableModalDialog.isSignedDecimalInteger((CharSequence) ((Object) var6), 10)) {
-              wo.field_g = 2;
+              LoginDialogState.field_g = 2;
             } else {
-              wo.field_g = ri.parseSignedDecimalInt((byte) 87, (CharSequence) ((Object) var6));
+              LoginDialogState.field_g = AccountNameResponses.parseSignedDecimalInt((byte) 87, (CharSequence) ((Object) var6));
             }
           }
-          uj.field_d = param5;
+          BoundedRandomSupport.field_d = param5;
           IsometricDungeonViewport.field_u = param3;
-          ld.field_c = param0;
+          DungeonPreviewSelection.field_c = param0;
           DungeonTooltip.field_b = new RgbSprite[param4.length];
           var7 = 0;
           if (param2 != -36) {
@@ -247,13 +247,13 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
         field_T = null;
     }
 
-    final static void f(int param0) {
+    final static void processLoadingDialogInput(int param0) {
         int var2 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         var2 = DungeonAssault.field_K;
         try {
-          if (!TextTemplateVariables.a((byte) -123)) {
+          if (!TextTemplateVariables.hasActiveStartupDialog((byte) -123)) {
             if (RegistrationAgreementPane.field_R != null &&
               RegistrationAgreementPane.field_R.focusLost) {
               DungeonGridDimensions.exitFullscreen(930);
@@ -263,8 +263,8 @@ final class RoomConstructionOptionWidget extends DungeonImageButton {
           }
           SkinnedButtonRenderer.field_D.processPointerInput(MenuFrameState.field_e, (byte) 66, GrowableIntArray.field_d, true);
           SkinnedButtonRenderer.field_D.advanceDialogs(true);
-          while (ProxySocketConnector.b((byte) 47)) {
-            SkinnedButtonRenderer.field_D.processKeyInput(param0 + 30335, ProgressUpdateRequest.field_t, ob.field_Yb);
+          while (ProxySocketConnector.pollKeyboardEvent((byte) 47)) {
+            SkinnedButtonRenderer.field_D.processKeyInput(param0 + 30335, ProgressUpdateRequest.field_t, LayeredWidgetTreeNode.field_Yb);
           }
           if (param0 != -30208) {
             RoomConstructionOptionWidget.resetStaticState((byte) 49);

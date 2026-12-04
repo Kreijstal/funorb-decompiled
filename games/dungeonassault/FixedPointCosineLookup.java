@@ -45,10 +45,10 @@ final class FixedPointCosineLookup {
 
     final static RememberedLoginMethod[] listRememberedLoginMethods(byte param0) {
         if (param0 == 24) {
-          return new RememberedLoginMethod[]{RememberedLoginMethod.field_e, ScreenPoint.field_c, rl.field_j};
+          return new RememberedLoginMethod[]{RememberedLoginMethod.field_e, ScreenPoint.field_c, StableScreenAssets.field_j};
         }
         field_a = (ConnectionStage) null;
-        return new RememberedLoginMethod[]{RememberedLoginMethod.field_e, ScreenPoint.field_c, rl.field_j};
+        return new RememberedLoginMethod[]{RememberedLoginMethod.field_e, ScreenPoint.field_c, StableScreenAssets.field_j};
     }
 
     final static boolean isPointerInsideRectangle(boolean param0, int param1, int param2, int param3, int param4) {

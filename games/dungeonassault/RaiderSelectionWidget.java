@@ -75,7 +75,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
         }
         SoftwareRasterizer.drawRectangleOutline(var4, var5, 40, 40, 0);
         SoftwareRasterizer.drawRectangleOutline(4 + var4, 4 + var5, 32, 32, 0);
-        rp.drawBeveledPanelBorder(6, 32, (byte) 108, 4 + var4, 32, DialogMessagePane.field_S, 4 + var5);
+        ClientSecureRandomState.drawBeveledPanelBorder(6, 32, (byte) 108, 4 + var4, 32, DialogMessagePane.field_S, 4 + var5);
     }
 
     final static RgbSprite[] a(int param0, int param1, byte param2, int param3, int param4) {
@@ -248,7 +248,7 @@ final class RaiderSelectionWidget extends DungeonImageButton {
                 var13 = var10 + var12Lifetime1;
                 var10 = (16711935 & var10) + (var12Lifetime1 & 16711935);
                 var12Lifetime2 = (16777472 & var10) + (65536 & -var10 + var13);
-                SoftwareRasterizer.field_b[var6] = mp.bitwiseOr(var13 - var12Lifetime2, var12Lifetime2 - (var12Lifetime2 >>> 8));
+                SoftwareRasterizer.field_b[var6] = ClientSoundAndTextSupport.bitwiseOr(var13 - var12Lifetime2, var12Lifetime2 - (var12Lifetime2 >>> 8));
               }
               var7++;
               var5_intLifetime1++;

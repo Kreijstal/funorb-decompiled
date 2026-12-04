@@ -205,7 +205,7 @@ final class CombatState {
           for (var4 = 0; var7.length > var4; var4++) {
             var5 = var7[var4];
             if (var5 != null &&
-              var5.field_n.hasAbility(ob.field_ec, param0 ^ 32863)) {
+              var5.field_n.hasAbility(LayeredWidgetTreeNode.field_ec, param0 ^ 32863)) {
               var5.markDead(false);
             }
           }
@@ -251,7 +251,7 @@ final class CombatState {
           var3.field_i = this.rollOpposedSkillCheck(var9.field_p, (byte) 124, this.field_u.field_g);
         }
         if (1 == var9.field_h.field_g) {
-          if (this.field_u.field_n.hasAbility(ob.field_hc, -67) &&
+          if (this.field_u.field_n.hasAbility(LayeredWidgetTreeNode.field_hc, -67) &&
             var4.hasRoomModifier((byte) -68, 11)) {
             this.clearTargetRoomAndAdvance(false);
             return new RaidActionResult(66, 36864);
@@ -333,8 +333,8 @@ final class CombatState {
           param0.field_f[0] = param1.readUnsignedMedium(param2 + 22957);
           param0.field_f[1] = param1.readUnsignedShort(0);
           var4_int = param1.readUnsignedByte(true);
-          param0.field_f[1] = mp.bitwiseOr(param0.field_f[1], ChatMessageBuffer.bitwiseAnd(var4_int << 16, 65536));
-          param0.field_f[0] = mp.bitwiseOr(param0.field_f[0], ChatMessageBuffer.bitwiseAnd(254, var4_int) << 24);
+          param0.field_f[1] = ClientSoundAndTextSupport.bitwiseOr(param0.field_f[1], ChatMessageBuffer.bitwiseAnd(var4_int << 16, 65536));
+          param0.field_f[0] = ClientSoundAndTextSupport.bitwiseOr(param0.field_f[0], ChatMessageBuffer.bitwiseAnd(254, var4_int) << 24);
           if (param2 != -23082) {
             this.field_t = -3;
           }
@@ -558,7 +558,7 @@ final class CombatState {
           stackIn_4_0 = (param0) ? 0 : 1;
           var5_int = stackIn_4_0;
           var6 = this.field_u.field_n;
-          if (var6.hasAbility(ob.field_Ob, param3 - 223)) {
+          if (var6.hasAbility(LayeredWidgetTreeNode.field_Ob, param3 - 223)) {
             var5_int = 1;
           }
           if (param2 == 2) {
@@ -633,7 +633,7 @@ final class CombatState {
               }
               var17 = stackIn_50_0;
               if (param2 != 2 &&
-                var6.hasAbility(ob.field_jc, 87) &&
+                var6.hasAbility(LayeredWidgetTreeNode.field_jc, 87) &&
                 var7 == 0) {
                 var16 = var16 << 1;
                 var14 = var14 | 1024;
@@ -674,12 +674,12 @@ final class CombatState {
             if (!this.rollOpposedSkillCheck(var9, (byte) 127, var11)) {
               continue;
             }
-            if (var6.hasAbility(ob.field_kc, 87) &&
+            if (var6.hasAbility(LayeredWidgetTreeNode.field_kc, 87) &&
               this.field_u.field_o == 0) {
               this.field_u.field_o = this.field_u.field_o | 1;
               continue;
             }
-            if (var6.hasAbility(ob.field_mc, 119) &&
+            if (var6.hasAbility(LayeredWidgetTreeNode.field_mc, 119) &&
               var7 == 0) {
               var14 = var14 | 1024;
               var7 = 1;
@@ -773,7 +773,7 @@ final class CombatState {
         while (var9 < var8.length) {
           var10 = var8[var9];
           if (var10 != null &&
-            var10.field_n.hasAbility(ob.field_gc, -91) &&
+            var10.field_n.hasAbility(LayeredWidgetTreeNode.field_gc, -91) &&
             0 == (var10.field_o & 6)) {
             this.field_i = this.field_i + 1;
           }
@@ -801,15 +801,15 @@ final class CombatState {
     final void applyDragonFireToRaider(int param0, Raider param1) {
         int var3_int = 1;
         RaiderDefinition var4 = param1.field_n;
-        if (var4.hasAbility(ob.field_kc, -92) &&
+        if (var4.hasAbility(LayeredWidgetTreeNode.field_kc, -92) &&
           0 == (param1.field_o & 1)) {
           return;
         }
         try {
-          if (var4.hasAbility(ob.field_Vb, 101)) {
+          if (var4.hasAbility(LayeredWidgetTreeNode.field_Vb, 101)) {
             var3_int = 0;
           }
-          if (var4.hasAbility(ob.field_Sb, -88) &&
+          if (var4.hasAbility(LayeredWidgetTreeNode.field_Sb, -88) &&
             !(param1.field_g <= 1)) {
             param1.field_g = param1.field_g - 1;
             var3_int = 0;
@@ -897,8 +897,8 @@ final class CombatState {
             return false;
           }
           if (0 != (var3_int & 6)) {
-            if (var4 != ob.field_nc &&
-              var4 != ob.field_Ib) {
+            if (var4 != LayeredWidgetTreeNode.field_nc &&
+              var4 != LayeredWidgetTreeNode.field_Ib) {
               return false;
             }
             if (param1.field_g <= 0) {
@@ -906,8 +906,8 @@ final class CombatState {
             }
           }
           if (this.field_k == 128) {
-            if ((var4 == ob.field_nc ||
-              ob.field_Ib == var4) && var3_int == 12) {
+            if ((var4 == LayeredWidgetTreeNode.field_nc ||
+              LayeredWidgetTreeNode.field_Ib == var4) && var3_int == 12) {
               var9 = this.field_A;
               var5 = var9;
               for (var6 = 0; var6 < var9.length; var6++) {
@@ -918,14 +918,14 @@ final class CombatState {
                   if (var11.field_n.field_z == 0) {
                     return true;
                   }
-                  if (var4 == ob.field_Ib &&
+                  if (var4 == LayeredWidgetTreeNode.field_Ib &&
                     1 == var11.field_n.field_z) {
                     return true;
                   }
                 }
               }
             }
-            if (ob.field_Mb == var4) {
+            if (LayeredWidgetTreeNode.field_Mb == var4) {
               if (var3_int != 0) {
                 return false;
               }
@@ -945,33 +945,33 @@ final class CombatState {
             this.field_u != param1) {
             return false;
           }
-          if ((this.field_k & ob.field_cc[var4]) == 0) {
+          if ((this.field_k & LayeredWidgetTreeNode.field_cc[var4]) == 0) {
             return false;
           }
           if (this.field_u != param1) {
-            if (var4 == ob.field_Wb) {
+            if (var4 == LayeredWidgetTreeNode.field_Wb) {
               return false;
             }
-            if (ob.field_nc == var4) {
+            if (LayeredWidgetTreeNode.field_nc == var4) {
               return false;
             }
-            if (var4 == ob.field_Ib) {
+            if (var4 == LayeredWidgetTreeNode.field_Ib) {
               return false;
             }
-            if (var4 == ob.field_lc) {
+            if (var4 == LayeredWidgetTreeNode.field_lc) {
               return false;
             }
-            if (var4 == ob.field_Gb) {
+            if (var4 == LayeredWidgetTreeNode.field_Gb) {
               return false;
             }
-            if (ob.field_Ub == var4) {
+            if (LayeredWidgetTreeNode.field_Ub == var4) {
               return false;
             }
-            if (ob.field_Zb == var4) {
+            if (LayeredWidgetTreeNode.field_Zb == var4) {
               return false;
             }
           }
-          if (ob.field_Mb == var4) {
+          if (LayeredWidgetTreeNode.field_Mb == var4) {
             var12 = this.field_A;
             for (var6Lifetime1 = 0; var12.length > var6Lifetime1; var6Lifetime1++) {
               var13 = var12[var6Lifetime1];
@@ -983,12 +983,12 @@ final class CombatState {
             }
             return false;
           }
-          if (ob.field_lc == var4 &&
+          if (LayeredWidgetTreeNode.field_lc == var4 &&
             this.field_h[this.field_B].field_h.field_g == 1) {
             return false;
           }
-          if (var4 != ob.field_nc &&
-            var4 != ob.field_Ib) {
+          if (var4 != LayeredWidgetTreeNode.field_nc &&
+            var4 != LayeredWidgetTreeNode.field_Ib) {
             return true;
           }
           var10 = this.field_A;
@@ -1001,7 +1001,7 @@ final class CombatState {
               if (var14.field_n.field_z == 0) {
                 return true;
               }
-              if (var4 == ob.field_Ib &&
+              if (var4 == LayeredWidgetTreeNode.field_Ib &&
                 var14.field_n.field_z == 1) {
                 return true;
               }
@@ -1027,7 +1027,7 @@ final class CombatState {
         if (param2 != 36864) {
           this.applyRoomFailureEffects((byte) 20, -103, true);
         }
-        stackIn_7_0 = !(param4 >= param1) || ((ProxySocketConnector.a((byte) -21) < this.calculateAdjustedDragonWakeRisk(param3, param0, param1, 2, param4)));
+        stackIn_7_0 = !(param4 >= param1) || ((ProxySocketConnector.nextDungeonRandomDouble((byte) -21) < this.calculateAdjustedDragonWakeRisk(param3, param0, param1, 2, param4)));
         return stackIn_7_0;
     }
 
@@ -1136,7 +1136,7 @@ final class CombatState {
           field_e = (int[]) null;
         }
         if (var7.field_h.field_g == 1) {
-          if (this.field_u.field_n.hasAbility(ob.field_hc, 72) &&
+          if (this.field_u.field_n.hasAbility(LayeredWidgetTreeNode.field_hc, 72) &&
             var4.hasRoomModifier((byte) -49, 11)) {
             this.clearTargetRoomAndAdvance(false);
             return new RaidActionResult(66, 36864);
@@ -1450,23 +1450,23 @@ final class CombatState {
         var6 = stackIn_6_0;
         if (var6 != 0 &&
           !var3.hasRoomModifier((byte) -77, 12)) {
-          if (var5.hasAbility(ob.field_Vb, -100)) {
+          if (var5.hasAbility(LayeredWidgetTreeNode.field_Vb, -100)) {
             var6 = 0;
           }
-          if (var5.hasAbility(ob.field_kc, -69) &&
+          if (var5.hasAbility(LayeredWidgetTreeNode.field_kc, -69) &&
             var13.field_m &&
             this.field_u.field_o == 0) {
             this.field_u.field_o = this.field_u.field_o | 1;
             this.clearTargetRoomAndAdvance(false);
             return;
           }
-          if (var5.hasAbility(ob.field_Sb, 88) &&
+          if (var5.hasAbility(LayeredWidgetTreeNode.field_Sb, 88) &&
             this.field_u.field_g > 1) {
             var6 = 0;
             this.field_u.field_g = this.field_u.field_g - 1;
           }
         }
-        if (var5.hasAbility(ob.field_Qb, 89)) {
+        if (var5.hasAbility(LayeredWidgetTreeNode.field_Qb, 89)) {
           var6 = 1;
         }
         if (var6 == 0) {
@@ -1571,7 +1571,7 @@ final class CombatState {
           stackIn_4_0 = (param3) ? 0 : 1;
           var5_int = stackIn_4_0;
           var6 = this.field_u.field_n;
-          if (var6.hasAbility(ob.field_Ob, 70)) {
+          if (var6.hasAbility(LayeredWidgetTreeNode.field_Ob, 70)) {
             var5_int = 1;
           }
           if (param0 == 2) {
@@ -1645,7 +1645,7 @@ final class CombatState {
               }
               var17 = stackIn_50_0;
               if (param0 != 2 &&
-                var6.hasAbility(ob.field_jc, 76) &&
+                var6.hasAbility(LayeredWidgetTreeNode.field_jc, 76) &&
                 var7 == 0) {
                 var7 = 1;
                 var16 = var16 << 1;
@@ -1709,7 +1709,7 @@ final class CombatState {
         Raider var7 = null;
         var6 = DungeonAssault.field_K;
         try {
-          if (param2.field_n.hasAbility(ob.field_Ub, 53)) {
+          if (param2.field_n.hasAbility(LayeredWidgetTreeNode.field_Ub, 53)) {
             if (param1 <= param2.field_e) {
               param2.field_e = param2.field_e - param1;
             } else {
@@ -1838,7 +1838,7 @@ final class CombatState {
           if (this.field_A[var3] != null &&
             (6 & this.field_A[var3].field_o) == 0 &&
             0 == DraggableWidgetContainer.b(0, 3) &&
-            !this.field_A[var3].field_n.hasAbility(ob.field_bc, -85)) {
+            !this.field_A[var3].field_n.hasAbility(LayeredWidgetTreeNode.field_bc, -85)) {
             this.applyDragonFireToRaider(param0 + 60, this.field_A[var3]);
             var2 = var2 | 1 << var3;
           }
@@ -1910,7 +1910,7 @@ final class CombatState {
           var8 = this.field_A[var7];
           if (var8 != null &&
             (6 & var8.field_o) == 0 &&
-            var8.field_n.hasAbility(ob.field_Hb, 75)) {
+            var8.field_n.hasAbility(LayeredWidgetTreeNode.field_Hb, 75)) {
             var6++;
           }
         }
@@ -1969,7 +1969,7 @@ final class CombatState {
           }
           param0.field_o = param0.field_o | 1;
           var4_int = param0.field_n.field_s;
-          if (ob.field_Mb == var4_int) {
+          if (LayeredWidgetTreeNode.field_Mb == var4_int) {
             var12 = this.field_A[param1.readUnsignedByte(true)];
             var12.field_o = var12.field_o & -5;
             var12.markIncapacitated(3);
@@ -1985,11 +1985,11 @@ final class CombatState {
             stackIn_9_0 = new RaidActionResult(65, var13);
             return stackIn_9_0;
           }
-          if (ob.field_dc != var4_int &&
-            var4_int != ob.field_Nb) {
-            if (var4_int != ob.field_nc &&
-              var4_int != ob.field_Ib) {
-              if (var4_int == ob.field_Zb) {
+          if (LayeredWidgetTreeNode.field_dc != var4_int &&
+            var4_int != LayeredWidgetTreeNode.field_Nb) {
+            if (var4_int != LayeredWidgetTreeNode.field_nc &&
+              var4_int != LayeredWidgetTreeNode.field_Ib) {
+              if (var4_int == LayeredWidgetTreeNode.field_Zb) {
                 var17 = this.field_A[param1.readUnsignedByte(true)];
                 var17.markDead(false);
                 param0.field_o = param0.field_o & -2;
@@ -2001,9 +2001,9 @@ final class CombatState {
                 stackIn_25_0 = new RaidActionResult(65, var18);
                 return stackIn_25_0;
               }
-              if (var4_int != ob.field_lc &&
-                ob.field_Gb != var4_int) {
-                if (ob.field_Wb == var4_int) {
+              if (var4_int != LayeredWidgetTreeNode.field_lc &&
+                LayeredWidgetTreeNode.field_Gb != var4_int) {
+                if (LayeredWidgetTreeNode.field_Wb == var4_int) {
                   this.field_B = this.field_q;
                   this.setCombatMode(false, 8);
                   var20 = new PacketBuffer(2);
@@ -2012,7 +2012,7 @@ final class CombatState {
                   stackIn_33_0 = new RaidActionResult(65, var20);
                   return stackIn_33_0;
                 }
-                if (var4_int == ob.field_Lb) {
+                if (var4_int == LayeredWidgetTreeNode.field_Lb) {
                   var5 = param1.readUnsignedByte(true);
                   var6 = param1.readUnsignedByte(true);
                   this.field_p.setBit(var5, -88);
@@ -2031,7 +2031,7 @@ final class CombatState {
                   stackIn_37_0 = new RaidActionResult(65, var21);
                   return stackIn_37_0;
                 }
-                if (var4_int == ob.field_Pb) {
+                if (var4_int == LayeredWidgetTreeNode.field_Pb) {
                   this.field_t = this.field_t | 1;
                   this.setCombatMode(false, this.field_k);
                   var22 = new PacketBuffer(2);
@@ -2040,10 +2040,10 @@ final class CombatState {
                   stackIn_41_0 = new RaidActionResult(65, var22);
                   return stackIn_41_0;
                 }
-                if (var4_int != ob.field_fc &&
-                  ob.field_Jb != var4_int &&
-                  var4_int != ob.field_pc) {
-                  if (var4_int != ob.field_Ub) {
+                if (var4_int != LayeredWidgetTreeNode.field_fc &&
+                  LayeredWidgetTreeNode.field_Jb != var4_int &&
+                  var4_int != LayeredWidgetTreeNode.field_pc) {
+                  if (var4_int != LayeredWidgetTreeNode.field_Ub) {
                     throw new IllegalStateException("Invalid ability use!");
                   }
                   var5Lifetime2 = param1.readUnsignedByte(true);
@@ -2059,11 +2059,11 @@ final class CombatState {
                   return stackIn_57_0;
                 }
                 var23 = this.field_A[param1.readUnsignedByte(true)];
-                if (var4_int == ob.field_fc) {
+                if (var4_int == LayeredWidgetTreeNode.field_fc) {
                   var23.field_d = var23.field_d | 1;
                 } else {
-                  if (var4_int != ob.field_Jb) {
-                    if (var4_int != ob.field_pc) {
+                  if (var4_int != LayeredWidgetTreeNode.field_Jb) {
+                    if (var4_int != LayeredWidgetTreeNode.field_pc) {
                       this.setCombatMode(false, this.field_k);
                       var26 = new PacketBuffer(3);
                       var26.writeByte(6, 2);
@@ -2105,7 +2105,7 @@ final class CombatState {
           }
           var5Lifetime1 = param1.readUnsignedByte(true);
           this.field_p.setBit(var5Lifetime1, -128);
-          if (ob.field_Nb == var4_int) {
+          if (LayeredWidgetTreeNode.field_Nb == var4_int) {
             this.applyRoomEntryDetectionEffects(var5Lifetime1, false, -12331);
             this.applyRoomTriggerDetectionEffects(false, 115, var5Lifetime1);
             this.applyRoomFailureEffects((byte) -52, var5Lifetime1, false);

@@ -598,7 +598,7 @@ final class MidiPcmStream extends PcmStream {
           var4 = 0;
           boolean decompiledNaturalLoopExit0 = false;
           while (!(decompiledNaturalLoopExit0 = (!(var4 < param2.length())))) {
-            stackOut_6_0 = rp.isAllowedAsciiDisplayNameCharacter(param2.charAt(var4), (byte) -120);
+            stackOut_6_0 = ClientSecureRandomState.isAllowedAsciiDisplayNameCharacter(param2.charAt(var4), (byte) -120);
             stackIn_13_0 = stackOut_6_0 ? 1 : 0;
             stackIn_7_0 = stackOut_6_0;
             if (var5 == 0) {
@@ -1137,7 +1137,7 @@ final class MidiPcmStream extends PcmStream {
         }
         if (64 == var5Lifetime4) {
           if (var6Lifetime3 >= 64) {
-            this.field_G[var4Lifetime4] = mp.bitwiseOr(this.field_G[var4Lifetime4], 1);
+            this.field_G[var4Lifetime4] = ClientSoundAndTextSupport.bitwiseOr(this.field_G[var4Lifetime4], 1);
             if (var8 != 0) {
               this.field_G[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(this.field_G[var4Lifetime4], -2);
             }
@@ -1147,7 +1147,7 @@ final class MidiPcmStream extends PcmStream {
         }
         if (var5Lifetime4 == 65) {
           if (64 <= var6Lifetime3) {
-            this.field_G[var4Lifetime4] = mp.bitwiseOr(this.field_G[var4Lifetime4], 2);
+            this.field_G[var4Lifetime4] = ClientSoundAndTextSupport.bitwiseOr(this.field_G[var4Lifetime4], 2);
             if (var8 != 0) {
               this.releaseUnmappedVoices(var4Lifetime4, -1);
               this.field_G[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(this.field_G[var4Lifetime4], -3);
@@ -1201,10 +1201,10 @@ final class MidiPcmStream extends PcmStream {
             this.resetChannelVoicePhases(var4Lifetime4, param1 ^ 16418);
             this.field_G[var4Lifetime4] = ChatMessageBuffer.bitwiseAnd(this.field_G[var4Lifetime4], -5);
             if (var8 != 0) {
-              this.field_G[var4Lifetime4] = mp.bitwiseOr(this.field_G[var4Lifetime4], 4);
+              this.field_G[var4Lifetime4] = ClientSoundAndTextSupport.bitwiseOr(this.field_G[var4Lifetime4], 4);
             }
           } else {
-            this.field_G[var4Lifetime4] = mp.bitwiseOr(this.field_G[var4Lifetime4], 4);
+            this.field_G[var4Lifetime4] = ClientSoundAndTextSupport.bitwiseOr(this.field_G[var4Lifetime4], 4);
           }
         }
         if (var5Lifetime4 == 17) {

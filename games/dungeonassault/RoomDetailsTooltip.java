@@ -113,9 +113,9 @@ final class RoomDetailsTooltip extends DungeonTooltip {
         return var10;
     }
 
-    final static void a(int param0, byte param1) {
+    final static void requestAchievementState(int param0, byte param1) {
         if (param1 != 113) {
-          RoomDetailsTooltip.a(123, (byte) 56);
+          RoomDetailsTooltip.requestAchievementState(123, (byte) 56);
         }
         CipherPacketBuffer var2 = DungeonRoomType.field_B;
         var2.writeCipheredByte((byte) -82, param0);

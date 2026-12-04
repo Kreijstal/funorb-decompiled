@@ -43,11 +43,11 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         }
     }
 
-    final static int a(int param0, boolean param1, int param2) {
+    final static int nextDungeonRandomIntInRange(int param0, boolean param1, int param2) {
         if (param1) {
           return 48;
         }
-        return uj.nextBoundedRandomInt(ld.field_f, 37, 1 - param2 + param0) + param2;
+        return BoundedRandomSupport.nextBoundedRandomInt(DungeonPreviewSelection.field_f, 37, 1 - param2 + param0) + param2;
     }
 
     final static boolean openHttpUrlOnWindows(String param0, int param1) {
@@ -104,7 +104,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         int var4 = DungeonAssault.field_K;
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_I);
         if (!param0) {
-          ModalDialogHost.a(-59, true, -77);
+          ModalDialogHost.nextDungeonRandomIntInRange(-59, true, -77);
         }
         ModalDialog var3 = (ModalDialog) (var2.beginBackward(-479592473));
         while (var3 != null) {
@@ -125,7 +125,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         int var4 = DungeonAssault.field_K;
         IntrusiveDequeCursor var2 = new IntrusiveDequeCursor(this.field_I);
         if (param0 != -33) {
-          ModalDialogHost.a(-41, true, -105);
+          ModalDialogHost.nextDungeonRandomIntInRange(-41, true, -105);
         }
         ModalDialog var3 = (ModalDialog) (var2.beginBackward(-479592473));
         while (var3 != null) {

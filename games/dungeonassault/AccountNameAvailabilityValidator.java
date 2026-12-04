@@ -66,15 +66,15 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               if (null != DungeonRoomPreviewState.field_c[var4]) {
                 if (var4 != 0 &&
                   var4 != 6) {
-                  rl.field_d[5].drawSilhouette(var2, var3, var6);
+                  StableScreenAssets.field_d[5].drawSilhouette(var2, var3, var6);
                 }
                 if (var4 != 6 &&
                   48 != var4) {
-                  rl.field_d[4].drawSilhouette(27 + var2, var3, var6);
+                  StableScreenAssets.field_d[4].drawSilhouette(27 + var2, var3, var6);
                 }
                 ScrollableWidgetContainer.a(var3, var2, var4, (byte) -127, var6);
-                rl.field_d[4].drawSilhouette(var2, var3 + 20, var6);
-                rl.field_d[5].drawSilhouette(27 + var2, 20 + var3, var6);
+                StableScreenAssets.field_d[4].drawSilhouette(var2, var3 + 20, var6);
+                StableScreenAssets.field_d[5].drawSilhouette(27 + var2, 20 + var3, var6);
               }
               var4 += 8;
               var5++;
@@ -91,11 +91,11 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               stackIn_25_0 = null;
               stackIn_25_1 = DungeonRoomPreviewState.field_c[var4Lifetime1];
               if (stackIn_25_0 != stackIn_25_1) {
-                rl.field_d[5].drawSilhouette(var2Lifetime1, var3Lifetime1, var6Lifetime1);
-                rl.field_d[4].drawSilhouette(27 + var2Lifetime1, var3Lifetime1, var6Lifetime1);
+                StableScreenAssets.field_d[5].drawSilhouette(var2Lifetime1, var3Lifetime1, var6Lifetime1);
+                StableScreenAssets.field_d[4].drawSilhouette(27 + var2Lifetime1, var3Lifetime1, var6Lifetime1);
                 ScrollableWidgetContainer.a(var3Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -93, var6Lifetime1);
-                rl.field_d[5].drawSilhouette(27 + var2Lifetime1, var3Lifetime1 + 20 + 0, var6Lifetime1);
-                rl.field_d[4].drawSilhouette(var2Lifetime1, var3Lifetime1 + 20 - 0, var6Lifetime1);
+                StableScreenAssets.field_d[5].drawSilhouette(27 + var2Lifetime1, var3Lifetime1 + 20 + 0, var6Lifetime1);
+                StableScreenAssets.field_d[4].drawSilhouette(var2Lifetime1, var3Lifetime1 + 20 - 0, var6Lifetime1);
               }
               var4Lifetime1 += 8;
               var5Lifetime1++;

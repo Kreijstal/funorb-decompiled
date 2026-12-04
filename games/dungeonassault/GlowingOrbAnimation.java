@@ -138,13 +138,13 @@ final class GlowingOrbAnimation {
           } else {
             var2_int = DraggableWidgetContainer.b(0, 3);
             var3 = DraggableWidgetContainer.b(0, 3);
-            dm.field_d[var2_int].drawOpaque(41, 48);
+            ClientSceneResources.field_d[var2_int].drawOpaque(41, 48);
             IterableNodeHashTable.field_f[var3].drawOpaque(-IterableNodeHashTable.field_f[0].field_y + 599, 48);
-            LogoMeshDecoder.field_c.drawOpaque(41 + dm.field_d[var2_int].field_y, 48);
+            LogoMeshDecoder.field_c.drawOpaque(41 + ClientSceneResources.field_d[var2_int].field_y, 48);
           }
           SoftwareRasterizer.restoreClip(DungeonAssetInitialization.field_g);
-          AwtRasterBuffer.a(0, 640, 0, (byte) 80);
-          AwtRasterBuffer.a(0, 640, 40, (byte) 46);
+          AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 0, (byte) 80);
+          AwtRasterBuffer.drawHorizontalFrameTrim(0, 640, 40, (byte) 46);
           ArchiveRequest.a(432, true, 33, -75, 48);
           ArchiveRequest.a(432, true, 599, 113, 48);
           ArchiveRequest.a(32, true, 164, -113, 8);
@@ -244,10 +244,10 @@ final class GlowingOrbAnimation {
           if (param0 != 19664) {
             field_k = -97;
           }
-          var3 = (RaidRankingsRequest) (li.field_a.beginBackward(param0 ^ -4796));
+          var3 = (RaidRankingsRequest) (RaidRankingsQueue.field_a.beginBackward(param0 ^ -4796));
           while (var3 != null) {
             if (var3.field_j != var2) {
-              var3 = (RaidRankingsRequest) (li.field_a.nextBackward(4));
+              var3 = (RaidRankingsRequest) (RaidRankingsQueue.field_a.nextBackward(4));
               continue;
             }
             break;
@@ -263,7 +263,7 @@ final class GlowingOrbAnimation {
             for (var6_int = 1; var4 > var6_int; var6_int++) {
               StartupRenderingSupport.field_c[var6_int] = var13.readString(-108);
             }
-            MusicPatchPcmStream.a(param0 + 12087, var5, var4);
+            MusicPatchPcmStream.allocateRankingsRowBuffers(param0 + 12087, var5, var4);
             for (var6_intLifetime1 = 0; var4 > var6_intLifetime1; var6_intLifetime1++) {
               IntrusiveDequeCursor.readPackedScoreRow(var15, (byte) 123);
               if (var6_intLifetime1 != 0) {
@@ -282,11 +282,11 @@ final class GlowingOrbAnimation {
               var11 = WhirlpoolHasher.field_k[var9];
               var6[0][var10] = StartupRenderingSupport.field_c[var11];
               var19[0][var10 * 4] = SavedRasterState.field_t[var11];
-              var19[0][1 + var10 * 4] = mf.field_d[var11];
+              var19[0][1 + var10 * 4] = DungeonMaskArtwork.field_d[var11];
               var19[0][2 + var10 * 4] = IntrusiveNodeHashTable.field_m[var11];
               var19[0][4 * var10 + 3] = CrossfadingMidiPcmStream.field_w[var11];
               if (SpriteAnimation.matchesLocalDisplayName(true, StartupRenderingSupport.field_c[var11]) &&
-                IntrusiveNodeHashTable.field_m[var11] + mf.field_d[var11] + CrossfadingMidiPcmStream.field_w[var11] == 0) {
+                IntrusiveNodeHashTable.field_m[var11] + DungeonMaskArtwork.field_d[var11] + CrossfadingMidiPcmStream.field_w[var11] == 0) {
                 var6[0][var10] = null;
                 var10--;
               }
@@ -300,11 +300,11 @@ final class GlowingOrbAnimation {
               var11Lifetime1 = WhirlpoolHasher.field_k[var9Lifetime1 + var5];
               var6[1][var14] = StartupRenderingSupport.field_c[var11Lifetime1];
               var19[1][var14 * 4] = SavedRasterState.field_t[var11Lifetime1];
-              var19[1][4 * var14 + 1] = mf.field_d[var11Lifetime1];
+              var19[1][4 * var14 + 1] = DungeonMaskArtwork.field_d[var11Lifetime1];
               var19[1][4 * var14 + 2] = IntrusiveNodeHashTable.field_m[var11Lifetime1];
               var19[1][var14 * 4 + 3] = CrossfadingMidiPcmStream.field_w[var11Lifetime1];
               if (SpriteAnimation.matchesLocalDisplayName(true, StartupRenderingSupport.field_c[var11Lifetime1]) &&
-                CrossfadingMidiPcmStream.field_w[var11Lifetime1] + IntrusiveNodeHashTable.field_m[var11Lifetime1] + mf.field_d[var11Lifetime1] == 0) {
+                CrossfadingMidiPcmStream.field_w[var11Lifetime1] + IntrusiveNodeHashTable.field_m[var11Lifetime1] + DungeonMaskArtwork.field_d[var11Lifetime1] == 0) {
                 var6[1][var14] = null;
                 var14--;
               }

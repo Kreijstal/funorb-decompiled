@@ -43,7 +43,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
             var4 = (String) null;
             this.getValidationMessage((byte) 49, (String) null);
           }
-          stackIn_10_0 = sh.field_b;
+          stackIn_10_0 = DungeonTraversalAndSoundSupport.field_b;
           return stackIn_10_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

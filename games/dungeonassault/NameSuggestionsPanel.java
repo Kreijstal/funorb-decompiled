@@ -10,7 +10,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
     static java.awt.Canvas field_R;
     private InteractiveWidget[] field_O;
     static String field_Q;
-    static uo field_S;
+    static CachedResourceArchiveFactory field_S;
 
     final void setNameSuggestions(byte param0, String[] param1) {
         int var5_int = 0;
@@ -44,7 +44,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
               this.field_O[var6].setBounds(0, 80, var6 * 16 + 20, 0, 15);
               this.addChild((byte) -123, this.field_O[var6]);
             }
-            this.field_O[var3_int] = new InteractiveWidget(li.field_i, (WidgetEventListener) (this));
+            this.field_O[var3_int] = new InteractiveWidget(RaidRankingsQueue.field_i, (WidgetEventListener) (this));
             this.field_O[var3_int].field_o = (WidgetRenderer) ((Object) var5);
             this.field_O[var3_int].setBounds(0, 100, 16 + (16 * var3_int + 20), 0, 15);
             this.addChild((byte) -117, this.field_O[var3_int]);

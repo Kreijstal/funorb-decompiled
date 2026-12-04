@@ -26,8 +26,8 @@ abstract class SocketConnector {
         DelegatingCanvas.field_d = param0;
         if (param1) {
           SocketConnector.setMusicVolume(-85, false);
-          if (null != ob.field_Xb) {
-            ob.field_Xb.setMasterVolume(param0, 24509);
+          if (null != LayeredWidgetTreeNode.field_Xb) {
+            LayeredWidgetTreeNode.field_Xb.setMasterVolume(param0, 24509);
             if (FullscreenFocusCanvas.field_b != null) {
               FullscreenFocusCanvas.field_b.setVolume(param0, 256);
             }
@@ -38,13 +38,13 @@ abstract class SocketConnector {
           }
           return;
         }
-        if (null == ob.field_Xb) {
+        if (null == LayeredWidgetTreeNode.field_Xb) {
           if (FullscreenFocusCanvas.field_b != null) {
             FullscreenFocusCanvas.field_b.setVolume(param0, 256);
           }
           return;
         }
-        ob.field_Xb.setMasterVolume(param0, 24509);
+        LayeredWidgetTreeNode.field_Xb.setMasterVolume(param0, 24509);
         if (FullscreenFocusCanvas.field_b != null) {
           FullscreenFocusCanvas.field_b.setVolume(param0, 256);
         }

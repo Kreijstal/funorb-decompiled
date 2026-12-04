@@ -19,7 +19,7 @@ final class PasswordFieldRenderer extends TextFieldRenderer {
           if (ScrollableWidgetContainer.c(true)) {
             var2 = 0;
             if (CachedSpriteReference.field_c == null &&
-              wo.field_c) {
+              LoginDialogState.field_c) {
               MenuSelectionInput.openMenuDialog(param0, var2, -1);
               return;
             }
@@ -29,7 +29,7 @@ final class PasswordFieldRenderer extends TextFieldRenderer {
           if (CachedSpriteReference.field_c != null) {
             return;
           }
-          if (!wo.field_c) {
+          if (!LoginDialogState.field_c) {
             return;
           }
           MenuSelectionInput.openMenuDialog(param0, var2Lifetime2, -1);
@@ -54,7 +54,7 @@ final class PasswordFieldRenderer extends TextFieldRenderer {
           }
         }
         if (CachedSpriteReference.field_c == null &&
-          wo.field_c) {
+          LoginDialogState.field_c) {
           MenuSelectionInput.openMenuDialog(param0, var2Lifetime1, -1);
           return;
         }

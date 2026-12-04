@@ -19,7 +19,7 @@ final class TutorialMessagePage {
           param1.removeMouseMotionListener(DungeonGridDimensions.field_f);
           param1.removeFocusListener(DungeonGridDimensions.field_f);
           int var2_int = -90 % ((69 - param0) / 55);
-          ua.field_a = 0;
+          DisplayNameValidationSupport.field_a = 0;
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "gn.C(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -41,7 +41,7 @@ final class TutorialMessagePage {
         int var3Lifetime1;
         this.field_b = ModalDialog.field_K.substituteNamedPlaceholders(this.field_e, (byte) -48);
         this.field_f = ModalDialog.field_K.substituteNamedPlaceholders(this.field_j, (byte) -48);
-        int var2 = oj.countWrappedTextLines(this.field_f, -1, new int[]{194}, ChatMessage.field_b);
+        int var2 = MenuTextAndBackdropSupport.countWrappedTextLines(this.field_f, -1, new int[]{194}, ChatMessage.field_b);
         this.field_a = 10 + ChatMessage.field_b.field_H * var2;
         if (param0 > -68) {
           java.awt.Component var4 = (java.awt.Component) null;
@@ -50,7 +50,7 @@ final class TutorialMessagePage {
             this.field_g = 0;
             return;
           }
-          var3 = null != this.field_b ? oj.countWrappedTextLines(this.field_b, -1, new int[]{194}, IntrusiveNode.field_c) : 0;
+          var3 = null != this.field_b ? MenuTextAndBackdropSupport.countWrappedTextLines(this.field_b, -1, new int[]{194}, IntrusiveNode.field_c) : 0;
           this.field_g = var3 * IntrusiveNode.field_c.field_H;
           this.field_a = this.field_a + (IntrusiveNode.field_c.field_H * var3 + 10);
           return;
@@ -59,7 +59,7 @@ final class TutorialMessagePage {
           this.field_g = 0;
           return;
         }
-        var3Lifetime1 = null != this.field_b ? oj.countWrappedTextLines(this.field_b, -1, new int[]{194}, IntrusiveNode.field_c) : 0;
+        var3Lifetime1 = null != this.field_b ? MenuTextAndBackdropSupport.countWrappedTextLines(this.field_b, -1, new int[]{194}, IntrusiveNode.field_c) : 0;
         this.field_g = var3Lifetime1 * IntrusiveNode.field_c.field_H;
         this.field_a = this.field_a + (IntrusiveNode.field_c.field_H * var3Lifetime1 + 10);
     }

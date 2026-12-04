@@ -107,7 +107,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
             if (param1 == MusicPatchEnvelope.field_g) {
               var3 = FixedPointCosineLookup.field_b;
               this.field_s = this.field_s + 10;
-              if (SpriteAnimation.b(119)) {
+              if (SpriteAnimation.hasUsableGameConnection(119)) {
                 this.field_s = this.field_s + 20;
                 var3 = CachedArchiveSource.field_v;
               }
@@ -123,7 +123,7 @@ final class FullscreenStatusDialog extends ResizableModalDialog implements Widge
           var4.field_x = this.field_x;
           var4.field_v = 50;
           var4.field_q = 0;
-          var4.field_o = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(ta.field_e, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
+          var4.field_o = (WidgetRenderer) ((Object) new DefaultTextWidgetRenderer(GameRequestBuffers.field_e, 10, 10, 0, 10, 16777215, -1, 1, 0, 16, 0, 0, true));
           this.addChild((byte) -66, var4);
           this.field_kb = this.createCloseButton(26414, (WidgetEventListener) (this), GameSocketState.field_b);
           return;

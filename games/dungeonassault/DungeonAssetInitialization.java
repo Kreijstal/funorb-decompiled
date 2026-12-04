@@ -41,7 +41,7 @@ final class DungeonAssetInitialization {
     }
 
     final static void a(int param0) {
-        LoginCredentials.a(true);
+        LoginCredentials.showLoginProgressNotice(true);
         DungeonFrameDrawing.a(param0 ^ 61, param0);
     }
 

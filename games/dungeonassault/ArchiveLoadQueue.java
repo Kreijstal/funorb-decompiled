@@ -163,10 +163,10 @@ final class ArchiveLoadQueue {
         RuntimeException decompiledCaughtException = null;
         var2 = DungeonAssault.field_K;
         try {
-          IndexedParticleEmitter.field_w.processPointerInput(wo.field_b, (byte) 66, TextHotspotBounds.field_m, true);
+          IndexedParticleEmitter.field_w.processPointerInput(LoginDialogState.field_b, (byte) 66, TextHotspotBounds.field_m, true);
           IndexedParticleEmitter.field_w.advanceDialogs(true);
-          while (ProxySocketConnector.b((byte) 47)) {
-            IndexedParticleEmitter.field_w.processKeyInput(126, ProgressUpdateRequest.field_t, ob.field_Yb);
+          while (ProxySocketConnector.pollKeyboardEvent((byte) 47)) {
+            IndexedParticleEmitter.field_w.processKeyInput(126, ProgressUpdateRequest.field_t, LayeredWidgetTreeNode.field_Yb);
           }
           if (param0) {
             stackIn_6_0 = 11;

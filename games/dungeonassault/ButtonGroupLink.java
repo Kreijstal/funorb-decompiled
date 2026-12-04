@@ -17,7 +17,7 @@ final class ButtonGroupLink extends IntrusiveNode {
         }
     }
 
-    final static void a(int param0) {
+    final static void pushRasterState(int param0) {
         SavedRasterState var1 = null;
         SavedRasterState var1Lifetime1;
         if (param0 >= 89) {
@@ -45,7 +45,7 @@ final class ButtonGroupLink extends IntrusiveNode {
         field_k = null;
         field_l = null;
         if (param0 >= -33) {
-          ButtonGroupLink.a(54);
+          ButtonGroupLink.pushRasterState(54);
         }
     }
 
