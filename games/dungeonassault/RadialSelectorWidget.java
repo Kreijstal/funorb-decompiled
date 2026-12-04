@@ -66,7 +66,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static java.net.URL a(byte param0, java.net.URL param1, java.applet.Applet param2) {
+    final static java.net.URL applyAppletContextToNavigationUrl(byte param0, java.net.URL param1, java.applet.Applet param2) {
         Object var3 = null;
         Object var4 = null;
         java.net.URL stackIn_9_0 = null;
@@ -118,7 +118,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean hasUniformCharacters(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;

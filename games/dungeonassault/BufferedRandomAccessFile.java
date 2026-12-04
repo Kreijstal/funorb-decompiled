@@ -101,8 +101,8 @@ final class BufferedRandomAccessFile {
         try {
           try {
             var9 = AwtRasterBuffer.field_h.getGraphics();
-            if (td.field_a == null) {
-              td.field_a = new java.awt.Font("Helvetica", 1, 13);
+            if (AccountCreationFlow.field_a == null) {
+              AccountCreationFlow.field_a = new java.awt.Font("Helvetica", 1, 13);
             }
             if (param2) {
               var9.setColor(java.awt.Color.black);
@@ -122,7 +122,7 @@ final class BufferedRandomAccessFile {
               var10.setColor(java.awt.Color.black);
               var10.drawRect(1, 1, 301, 31);
               var10.fillRect(2 + param4 * 3, 2, 300 - param4 * 3, 30);
-              var10.setFont(td.field_a);
+              var10.setFont(AccountCreationFlow.field_a);
               if (param3 != 105) {
                 field_g = (od) null;
               }
@@ -140,12 +140,12 @@ final class BufferedRandomAccessFile {
               var9.setColor(java.awt.Color.black);
               var9.drawRect(var7 + 1, var8 + 1, 301, 31);
               var9.fillRect(2 + (var7 + param4 * 3), var8 + 2, -(param4 * 3) + 300, 30);
-              var9.setFont(td.field_a);
+              var9.setFont(AccountCreationFlow.field_a);
               var9.setColor(java.awt.Color.white);
               var9.drawString(param0, var7 + (-(6 * param0.length()) + 304) / 2, 22 + var8);
             }
             if (ArchiveNetworkClient.field_f != null) {
-              var9.setFont(td.field_a);
+              var9.setFont(AccountCreationFlow.field_a);
               var9.setColor(java.awt.Color.white);
               var9.drawString(ArchiveNetworkClient.field_f, DualLinkDeque.field_d / 2 - 6 * ArchiveNetworkClient.field_f.length() / 2, -26 + WeightedLruCache.field_d / 2);
             }
@@ -190,15 +190,15 @@ final class BufferedRandomAccessFile {
         }
     }
 
-    final static void a(boolean param0) {
+    final static void handleProgressServiceReply(boolean param0) {
         int var7 = 0;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        kj var4_ref_kj = null;
-        mm var5 = null;
+        ProgressLookupRequest var4_ref_kj = null;
+        ProgressUpdateRequest var5 = null;
         int var5_int = 0;
         int[] var6 = null;
         int var8 = 0;
@@ -214,7 +214,7 @@ final class BufferedRandomAccessFile {
           var2 = var9.readUnsignedByte(true);
           var3 = var9.readUnsignedByte(true);
           if (var2 == 0) {
-            var4_ref_kj = (kj) (DiskCacheWorker.field_i.beginBackward(-24172));
+            var4_ref_kj = (ProgressLookupRequest) (DiskCacheWorker.field_i.beginBackward(-24172));
             if (var4_ref_kj == null) {
               AsyncUrlDownload.a(-21);
               return;
@@ -234,11 +234,11 @@ final class BufferedRandomAccessFile {
           }
           if (1 == var2) {
             var4 = var9.readSignedSmart(0);
-            var5 = (mm) (DebouncedFieldValidator.field_a.beginBackward(-24172));
+            var5 = (ProgressUpdateRequest) (DebouncedFieldValidator.field_a.beginBackward(-24172));
             while (var5 != null) {
               if (var3 != var5.field_p ||
                 var5.field_r != var4) {
-                var5 = (mm) (DebouncedFieldValidator.field_a.nextBackward(4));
+                var5 = (ProgressUpdateRequest) (DebouncedFieldValidator.field_a.nextBackward(4));
                 continue;
               }
               break;
@@ -250,7 +250,7 @@ final class BufferedRandomAccessFile {
             var5.unlink(false);
             return;
           }
-          LogoMeshMaterial.a((Throwable) null, 1, "LR1: " + ResizableModalDialog.l(192));
+          LogoMeshMaterial.reportClientError((Throwable) null, 1, "LR1: " + ResizableModalDialog.l(192));
           AsyncUrlDownload.a(-51);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -507,7 +507,7 @@ final class BufferedRandomAccessFile {
               this.field_p = (long)param2 + this.field_k;
             }
             if (param1 >= -75) {
-              BufferedRandomAccessFile.a(true);
+              BufferedRandomAccessFile.handleProgressServiceReply(true);
             }
             if (-1L != this.field_c && (this.field_c > this.field_k ||
               this.field_k > this.field_c + (long)this.field_d)) {

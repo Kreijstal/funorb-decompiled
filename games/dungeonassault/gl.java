@@ -9,7 +9,7 @@ final class gl extends WidgetTreeNode {
     static String field_Hb;
     static boolean field_Lb;
 
-    final static boolean a(String param0, int param1, String param2) {
+    final static boolean nameContainsPasswordOrReverse(String param0, int param1, String param2) {
         String var3 = null;
         boolean stackIn_8_0 = false;
         RuntimeException stackIn_11_0 = null;

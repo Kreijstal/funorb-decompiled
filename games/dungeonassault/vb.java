@@ -16,13 +16,13 @@ final class vb {
         field_b = null;
     }
 
-    final static void a(int param0, byte param1, ak param2) {
+    final static void enqueueAndSendAchievementSubmission(int param0, byte param1, AchievementSubmission param2) {
         try {
           if (param1 != 84) {
             field_a = (String) null;
           }
           InsetIconLabelRenderer.field_j.addFirst(param2, false);
-          g.a(param0, param2, (byte) 50);
+          g.writeAchievementSubmissionPacket(param0, param2, (byte) 50);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "vb.A(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

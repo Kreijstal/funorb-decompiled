@@ -7,7 +7,7 @@ final class ClientException extends RuntimeException {
     String context;
     Throwable cause;
 
-    final static void a(int param0, int param1, byte param2, boolean param3, TriangleMesh param4) {
+    final static void bucketVisibleMeshFacesByDepth(int param0, int param1, byte param2, boolean param3, TriangleMesh param4) {
         byte dupTemp$0 = 0;
         boolean stackIn_10_0 = false;
         int stackIn_30_0 = 0;
@@ -47,10 +47,10 @@ final class ClientException extends RuntimeException {
           var5_int = ue.bitLength((-param0 + param1) * 3, -715);
           var6 = 3 * param0;
           var7 = var5_int - 10;
-          ea.c(0);
+          ea.clearMeshDepthBucketCounts(0);
           if (param4.field_w > 0 &&
             param4.field_y != null) {
-            uf.c(28);
+            uf.clearMeshPriorityCounts(28);
           }
           EmailValidationError.field_c = 0;
           var8 = 0;
@@ -260,7 +260,7 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static String a(String param0, int param1) {
+    final static String colorTextRed(String param0, int param1) {
         RuntimeException var2 = null;
         String stackIn_4_0 = null;
         RuntimeException stackIn_8_0 = null;

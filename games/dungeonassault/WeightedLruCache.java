@@ -77,7 +77,7 @@ final class WeightedLruCache {
         PlainTextTooltip.field_d = param10;
         PackedBitSet.field_b = param0;
         IntrusiveDeque.field_f = param8;
-        cb.field_b = param3;
+        HighscoreSubmissionQueue.field_b = param3;
         if (param4 != 5) {
           return;
         }
@@ -201,7 +201,7 @@ final class WeightedLruCache {
           try {
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "quit.ws");
-              param1.getAppletContext().showDocument(RadialSelectorWidget.a((byte) 93, var2, param1), "_top");
+              param1.getAppletContext().showDocument(RadialSelectorWidget.applyAppletContextToNavigationUrl((byte) 93, var2, param1), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;

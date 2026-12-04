@@ -40,7 +40,7 @@ final class MusicPatchNode extends IntrusiveNode {
           return;
         }
         BitmapFont var3 = (BitmapFont) null;
-        MusicPatchNode.a(32, 13, -24, -116, -76, (RgbSprite[]) null, 99, (BitmapFont) null, -88, 17, -20, -33, (RgbSprite[]) null, 46, 59, 87, (RgbSprite[]) null, -51, (BitmapFont) null, -61, 66);
+        MusicPatchNode.configureAccountThemeFromSprites(32, 13, -24, -116, -76, (RgbSprite[]) null, 99, (BitmapFont) null, -88, 17, -20, -33, (RgbSprite[]) null, 46, 59, 87, (RgbSprite[]) null, -51, (BitmapFont) null, -61, 66);
         this.field_v = null;
     }
 
@@ -48,7 +48,7 @@ final class MusicPatchNode extends IntrusiveNode {
         try {
           FullscreenFocusCanvas.field_i = param0;
           DiskArchiveRequest.field_C = param3;
-          DungeonRoomDefinitions.a(23321, sl.field_a, param2);
+          DungeonRoomDefinitions.showLoginProgressDialog(23321, sl.field_a, param2);
           if (param1 > -31) {
             field_q = (String[]) null;
           }
@@ -69,7 +69,7 @@ final class MusicPatchNode extends IntrusiveNode {
         field_n = null;
     }
 
-    final static void a(int param0, int param1, int param2, int param3, int param4, RgbSprite[] param5, int param6, BitmapFont param7, int param8, int param9, int param10, int param11, RgbSprite[] param12, int param13, int param14, int param15, RgbSprite[] param16, int param17, BitmapFont param18, int param19, int param20) {
+    final static void configureAccountThemeFromSprites(int param0, int param1, int param2, int param3, int param4, RgbSprite[] param5, int param6, BitmapFont param7, int param8, int param9, int param10, int param11, RgbSprite[] param12, int param13, int param14, int param15, RgbSprite[] param16, int param17, BitmapFont param18, int param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -87,7 +87,7 @@ final class MusicPatchNode extends IntrusiveNode {
           if (param3 < 68) {
             field_z = -40;
           }
-          RaiderDetailsTooltip.a(new SpriteFrameSkin(param5), param0, param6, param20, param9, param4, param15, param19, param8, param13, param10, new SpriteFrameSkin(param16), param1, param2, 124, param14, param7, new SpriteFrameSkin(param12), param11, param18, param17);
+          RaiderDetailsTooltip.configureMenuTheme(new SpriteFrameSkin(param5), param0, param6, param20, param9, param4, param15, param19, param8, param13, param10, new SpriteFrameSkin(param16), param1, param2, 124, param14, param7, new SpriteFrameSkin(param12), param11, param18, param17);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

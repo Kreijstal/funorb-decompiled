@@ -189,10 +189,10 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             return;
           }
           if (!this.field_Db) {
-            ReflectionCheckRequest.a("tochangedisplayname.ws", DebouncedFieldValidator.c(true), (byte) 96);
+            ReflectionCheckRequest.openAppletRelativeUrl("tochangedisplayname.ws", DebouncedFieldValidator.c(true), (byte) 96);
             return;
           }
-          sn.a(param1 ^ 60, 3);
+          DungeonFrameDrawing.a(param1 ^ 60, 3);
           this.closeDialog((byte) 123);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -228,9 +228,9 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         int var2_intLifetime1;
         var3 = DungeonAssault.field_K;
         try {
-          if (mm.field_q == -1 &&
+          if (ProgressUpdateRequest.field_q == -1 &&
             EmailLoginCredentials.field_m == -1) {
-            mm.field_q = RaiderSelectionWidget.field_S;
+            ProgressUpdateRequest.field_q = RaiderSelectionWidget.field_S;
             EmailLoginCredentials.field_m = SpriteAnimation.field_h;
           }
           boolean decompiledFrameRemainder0 = true;
@@ -264,7 +264,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
                 }
               }
             }
-            IntrusiveNodeHashTable.field_c = mm.field_q;
+            IntrusiveNodeHashTable.field_c = ProgressUpdateRequest.field_q;
             if (param0 == null) {
               if (var2_int != 0) {
                 CachedArchiveSource.field_f = true;
@@ -279,7 +279,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             RoomConstructionOptionWidget.field_U) {
             ScaledAnimationFrameCache.field_l = EmailLoginCredentials.field_m;
             no.field_a = 0;
-            IntrusiveNodeHashTable.field_c = mm.field_q;
+            IntrusiveNodeHashTable.field_c = ProgressUpdateRequest.field_q;
           }
           ScreenWipeTransition.field_c = param0;
           if (CachedArchiveSource.field_f &&
@@ -289,7 +289,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
           }
           EmailLoginCredentials.field_m = -1;
           var2_intLifetime1 = 76 % ((param1 + 27) / 44);
-          mm.field_q = -1;
+          ProgressUpdateRequest.field_q = -1;
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

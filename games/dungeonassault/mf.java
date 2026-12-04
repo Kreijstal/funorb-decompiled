@@ -119,17 +119,17 @@ final class mf {
           var1_int = 0;
           var2 = 0;
           while (ProxySocketConnector.b((byte) 47)) {
-            d.field_g.handleVerticalNavigation(0);
-            if (d.field_g.isActivationRequested(-94)) {
+            DungeonLocalizationResources.field_g.handleVerticalNavigation(0);
+            if (DungeonLocalizationResources.field_g.isActivationRequested(-94)) {
               var1_int = 1;
             }
-            if (mm.field_t != 13) {
+            if (ProgressUpdateRequest.field_t != 13) {
               continue;
             }
             var2 = 1;
           }
-          d.field_g.updatePointerSelection(-7734, EmailValidationError.findMenuActionAt(-776726687, SoundCache.field_c, AchievementIconEntry.field_k), EmailValidationError.findMenuActionAt(-776726687, RaiderSelectionWidget.field_S, SpriteAnimation.field_h));
-          if (d.field_g.isActivationRequested(77)) {
+          DungeonLocalizationResources.field_g.updatePointerSelection(-7734, EmailValidationError.findMenuActionAt(-776726687, SoundCache.field_c, AchievementIconEntry.field_k), EmailValidationError.findMenuActionAt(-776726687, RaiderSelectionWidget.field_S, SpriteAnimation.field_h));
+          if (DungeonLocalizationResources.field_g.isActivationRequested(77)) {
             var1_int = 1;
           }
           if (param0 != 12210) {
@@ -138,8 +138,8 @@ final class mf {
           }
           var3 = 0;
           if (var1_int != 0 &&
-            d.field_g.field_b >= 0) {
-            var3 = n.field_g[d.field_g.field_b];
+            DungeonLocalizationResources.field_g.field_b >= 0) {
+            var3 = n.field_g[DungeonLocalizationResources.field_g.field_b];
             if (var3 == 2 ||
               5 == var3) {
               AccountCreationResultPanel.q(61270);
@@ -194,7 +194,7 @@ final class mf {
           if (10 <= CheckboxRenderer.field_c) {
             if (TextLayout.a(true)) {
               if (AccountNameAvailabilityValidator.field_n == 0) {
-                mj.a(false, param1, false);
+                HighscorePlayerNameRecord.a(false, param1, false);
                 ob.drawRasterToCanvas(0, -84, param2, 0);
               } else {
                 g.a(param2, 18131);

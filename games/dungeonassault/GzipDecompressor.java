@@ -66,8 +66,8 @@ final class GzipDecompressor {
           while (RaiderDefinition.field_j > 0) {
             fo.a(-126, DungeonImageButton.removeRandomCandidate(param1, true));
           }
-          var2_intLifetime2 = uj.a(param1, param0 ^ 37, 4);
-          var3 = uj.a(param1, 37, 3);
+          var2_intLifetime2 = uj.nextBoundedRandomInt(param1, param0 ^ 37, 4);
+          var3 = uj.nextBoundedRandomInt(param1, 37, 3);
           if (var3 == var2_intLifetime2) {
             var3 = 3;
           }

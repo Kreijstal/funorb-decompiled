@@ -59,7 +59,7 @@ final class FindDragonDialog extends DungeonModalDialog {
         StringBuilder discarded$0 = null;
         int var3;
         var3 = DungeonAssault.field_K;
-        if (mm.field_t == 84) {
+        if (ProgressUpdateRequest.field_t == 84) {
           this.field_d = true;
           if (!param0) {
             return;
@@ -67,7 +67,7 @@ final class FindDragonDialog extends DungeonModalDialog {
           field_v = (SpriteAnimation) null;
           return;
         }
-        if (mm.field_t == 13) {
+        if (ProgressUpdateRequest.field_t == 13) {
           this.field_u = null;
           this.field_d = true;
           if (!param0) {
@@ -76,7 +76,7 @@ final class FindDragonDialog extends DungeonModalDialog {
           field_v = (SpriteAnimation) null;
           return;
         }
-        if (85 == mm.field_t) {
+        if (85 == ProgressUpdateRequest.field_t) {
           if (this.field_u.length() > 0) {
             am.resizeBuilderWithPadding(this.field_u, ' ', -1 + this.field_u.length(), false);
           }
@@ -93,7 +93,7 @@ final class FindDragonDialog extends DungeonModalDialog {
           field_v = (SpriteAnimation) null;
           return;
         }
-        if (!pe.a((CharSequence) ((Object) this.field_u), ob.field_Yb, (byte) -105)) {
+        if (!pe.canAppendDisplayNameCharacter((CharSequence) ((Object) this.field_u), ob.field_Yb, (byte) -105)) {
           if (!param0) {
             return;
           }

@@ -30,8 +30,8 @@ final class InsetIconLabelRenderer implements WidgetRenderer {
         int var3 = 0;
         var3 = DungeonAssault.field_K;
         try {
-          al.field_o.clearAllBits(1);
-          al.field_o.setBit(24, -92);
+          HighscoreLookupRequest.field_o.clearAllBits(1);
+          HighscoreLookupRequest.field_o.setBit(24, -92);
           AccountCreationResultPanel.field_Sb[24] = -1;
           if (param1 != 7) {
             field_b = (String) null;
@@ -41,7 +41,7 @@ final class InsetIconLabelRenderer implements WidgetRenderer {
           while (!ContentTransitionDialog.field_ob.isEmpty((byte) -88)) {
             var2_int = ((IntegerListNode) (ContentTransitionDialog.field_ob.removeLast((byte) -124))).field_j;
             if (DisplayNameAvailabilityCheck.field_g[var2_int].field_h.field_g == param0) {
-              al.field_o.clearBit(var2_int, param1 + 24);
+              HighscoreLookupRequest.field_o.clearBit(var2_int, param1 + 24);
               continue;
             }
             if (var2_int % 7 > 0) {
@@ -220,7 +220,7 @@ final class InsetIconLabelRenderer implements WidgetRenderer {
           }
           var4_int = param0.getGroupIdByName(param1, 1000);
           var5 = param0.getFileIdByName(0, param3, var4_int);
-          stackIn_3_0 = IconLabelTooltip.a(var5, param0, var4_int, (byte) 41);
+          stackIn_3_0 = IconLabelTooltip.loadFirstOpaqueSpriteById(var5, param0, var4_int, (byte) 41);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

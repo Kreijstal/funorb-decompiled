@@ -14,7 +14,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     int field_j;
     int[] field_l;
 
-    final static void a(byte param0, boolean param1, java.applet.Applet param2, String param3) {
+    final static void openExternalUrl(byte param0, boolean param1, java.applet.Applet param2, String param3) {
         try {
           RuntimeException var4 = null;
           RuntimeException stackIn_12_0 = null;
@@ -34,7 +34,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
             } catch (java.net.MalformedURLException decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var4_ref = (java.net.MalformedURLException) (Object) decompiledCaughtException;
-              LogoMeshMaterial.a((Throwable) null, 1, "MGR1: " + param3);
+              LogoMeshMaterial.reportClientError((Throwable) null, 1, "MGR1: " + param3);
             }
             if (param0 > 112) {
               return;
@@ -77,7 +77,7 @@ final class ReflectionCheckRequest extends IntrusiveNode {
     ReflectionCheckRequest() {
     }
 
-    final static void a(String param0, java.applet.Applet param1, byte param2) {
+    final static void openAppletRelativeUrl(String param0, java.applet.Applet param1, byte param2) {
         try {
           java.net.URL var3 = null;
           Exception var3_ref = null;
@@ -92,12 +92,12 @@ final class ReflectionCheckRequest extends IntrusiveNode {
           try {
             if (param2 <= 47) {
               var4 = (java.applet.Applet) null;
-              ReflectionCheckRequest.a((String) null, (java.applet.Applet) null, (byte) 72);
+              ReflectionCheckRequest.openAppletRelativeUrl((String) null, (java.applet.Applet) null, (byte) 72);
             }
             try {
               var3 = new java.net.URL(param1.getCodeBase(), param0);
-              var3 = RadialSelectorWidget.a((byte) 95, var3, param1);
-              ReflectionCheckRequest.a((byte) 126, true, param1, var3.toString());
+              var3 = RadialSelectorWidget.applyAppletContextToNavigationUrl((byte) 95, var3, param1);
+              ReflectionCheckRequest.openExternalUrl((byte) 126, true, param1, var3.toString());
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;

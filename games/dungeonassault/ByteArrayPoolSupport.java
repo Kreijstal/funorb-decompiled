@@ -149,7 +149,7 @@ final class ByteArrayPoolSupport {
         }
     }
 
-    final static RgbSprite[] a(ResourceArchive param0, String param1, String param2, int param3) {
+    final static RgbSprite[] loadOpaqueSpriteFramesByName(ResourceArchive param0, String param1, String param2, int param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -168,7 +168,7 @@ final class ByteArrayPoolSupport {
             field_c = true;
           }
           var5 = param0.getFileIdByName(0, param2, var4_int);
-          stackIn_3_0 = DraggableWidgetContainer.a(0, var4_int, var5, param0);
+          stackIn_3_0 = DraggableWidgetContainer.loadOpaqueSpriteFramesById(0, var4_int, var5, param0);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

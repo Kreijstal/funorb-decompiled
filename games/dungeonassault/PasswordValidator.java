@@ -75,15 +75,15 @@ final class PasswordValidator extends TextFieldValidator {
             return (String) (stackIn_4_0);
           }
           var5 = var4;
-          if (LogoMeshMaterial.a(1, var5)) {
+          if (LogoMeshMaterial.hasInvalidPasswordLength(1, var5)) {
             stackIn_7_0 = TextTemplateVariables.field_j;
             return stackIn_7_0;
           }
-          if (IntrusiveDequeCursor.a(6623, var5)) {
+          if (IntrusiveDequeCursor.containsNonAsciiAlphanumeric(6623, var5)) {
             stackIn_10_0 = QuickChatParameterType.field_c;
             return stackIn_10_0;
           }
-          if (RadialSelectorWidget.a(var5, (byte) -124)) {
+          if (RadialSelectorWidget.hasUniformCharacters(var5, (byte) -124)) {
             stackIn_14_0 = RenownRankingEntry.field_k;
             return stackIn_14_0;
           }
@@ -96,18 +96,18 @@ final class PasswordValidator extends TextFieldValidator {
             return stackIn_21_0;
           }
           if (DisplayNameSelectionPanel.containsNameOrReverse(var6, var5, 16777215)) {
-            stackIn_25_0 = qd.field_b;
+            stackIn_25_0 = RaidPartySelectionState.field_b;
             return stackIn_25_0;
           }
-          if (gl.a(var6, 0, var5)) {
+          if (gl.nameContainsPasswordOrReverse(var6, 0, var5)) {
             stackIn_28_0 = mf.field_a;
             return stackIn_28_0;
           }
-          if (!uo.a((byte) -69, var6, var5)) {
+          if (!uo.containsNameOrReverseWithoutUnderscores((byte) -69, var6, var5)) {
             stackIn_33_0 = TextTemplateVariables.field_j;
             return stackIn_33_0;
           }
-          stackIn_31_0 = qd.field_b;
+          stackIn_31_0 = RaidPartySelectionState.field_b;
           return stackIn_31_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

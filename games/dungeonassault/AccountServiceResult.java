@@ -86,11 +86,11 @@ final class AccountServiceResult {
         }
     }
 
-    final static void a(byte param0) {
+    final static void closeClientMessageDialog(byte param0) {
         if (param0 != -31) {
           return;
         }
-        d.field_f = false;
+        DungeonLocalizationResources.field_f = false;
     }
 
     public static void clearStaticReferences(byte param0) {

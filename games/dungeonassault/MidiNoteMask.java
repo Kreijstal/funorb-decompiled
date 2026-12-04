@@ -151,7 +151,7 @@ final class MidiNoteMask extends IntrusiveNode {
         if (param1 != 34) {
           MidiNoteMask.a(109, (byte) -40);
         }
-        return uo.a(false, 1, true, param0, param1 + 27813, false);
+        return uo.createCachedResourceArchive(false, 1, true, param0, param1 + 27813, false);
     }
 
     static {

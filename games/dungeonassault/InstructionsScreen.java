@@ -135,7 +135,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         if (!AccountNameAvailabilityValidator.field_s ||
           !param0) {
           while (ProxySocketConnector.b((byte) 47)) {
-            if (mm.field_t == 13) {
+            if (ProgressUpdateRequest.field_t == 13) {
               DungeonImageButton.switchDungeonScreen(LoginCredentials.field_f, 0, LoginCredentials.field_f, false);
               continue;
             }
@@ -386,7 +386,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         var2 = DungeonAssault.field_K;
         if (!ProgressMessageDialog.field_Jb.isPointerHeld((byte) -84) &&
           !ByteArrayPoolSupport.field_e) {
-          if (96 == mm.field_t) {
+          if (96 == ProgressUpdateRequest.field_t) {
             var1 = ProgressMessageDialog.field_Jb.field_b;
             while (true) {
               var1--;
@@ -400,7 +400,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             }
             ProgressMessageDialog.field_Jb.selectOption(var1, 3);
           }
-          if (mm.field_t == 97) {
+          if (ProgressUpdateRequest.field_t == 97) {
             var1Lifetime1 = ProgressMessageDialog.field_Jb.field_b;
             while (true) {
               var1Lifetime1++;
@@ -415,7 +415,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
             ProgressMessageDialog.field_Jb.selectOption(var1Lifetime1, 3);
           }
           if (6 == mo.field_e) {
-            if (98 == mm.field_t) {
+            if (98 == ProgressUpdateRequest.field_t) {
               var1Lifetime2 = ProgressMessageDialog.field_Jb.field_b;
               while (true) {
                 var1Lifetime2 -= 3;
@@ -429,7 +429,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
               }
               ProgressMessageDialog.field_Jb.selectOption(var1Lifetime2, 3);
             }
-            if (mm.field_t == 99) {
+            if (ProgressUpdateRequest.field_t == 99) {
               var1Lifetime2Lifetime1 = ProgressMessageDialog.field_Jb.field_b;
               while (true) {
                 var1Lifetime2Lifetime1 += 3;

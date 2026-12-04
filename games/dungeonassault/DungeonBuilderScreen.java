@@ -289,8 +289,8 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         var10 = DungeonProfileState.field_d;
         var5 = var10;
         var6 = var10.field_L[param3].field_a;
-        if (qj.field_c[param3] != null) {
-          var6 = qj.field_c[param3].field_a;
+        if (DungeonRoomPreviewState.field_c[param3] != null) {
+          var6 = DungeonRoomPreviewState.field_c[param3].field_a;
         }
         if (var6 != 0) {
           this.a(param1, 124, param3, -dm.field_a[var6].field_v + 56 + param0, dm.field_a[var6]);
@@ -373,7 +373,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         this.field_e.drawOpaque(0, 0);
         var2 = null;
         if (-1 != this.field_F) {
-          var2 = qj.field_c[this.field_F];
+          var2 = DungeonRoomPreviewState.field_c[this.field_F];
           if (var2 == null) {
             var2 = DungeonProfileState.field_d.field_L[this.field_F];
           }
@@ -452,15 +452,15 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
             if (this.field_F != -1 &&
               null != this.field_R.field_l) {
               var5Lifetime1 = 0;
-              if (qj.field_c[this.field_F] == null) {
+              if (DungeonRoomPreviewState.field_c[this.field_F] == null) {
                 if (null != DungeonProfileState.field_d.field_L[this.field_F]) {
                   var5Lifetime1 = DungeonProfileState.field_d.field_L[this.field_F].field_h.field_c >> 1;
                   if (var15 != 0) {
-                    var5Lifetime1 = qj.field_c[this.field_F].field_h.field_c;
+                    var5Lifetime1 = DungeonRoomPreviewState.field_c[this.field_F].field_h.field_c;
                   }
                 }
               } else {
-                var5Lifetime1 = qj.field_c[this.field_F].field_h.field_c;
+                var5Lifetime1 = DungeonRoomPreviewState.field_c[this.field_F].field_h.field_c;
               }
               if (var5Lifetime1 != 0) {
                 var6 = this.field_F / 7;
@@ -569,21 +569,21 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         int[][] var19 = null;
         var13 = DungeonAssault.field_K;
         try {
-          TutorialMessagePage.field_i = ByteArrayPoolSupport.a(param3, "commonui", "frame_top", -62);
-          RenownRankingEntry.field_l = ByteArrayPoolSupport.a(param3, "commonui", "frame_bottom", -91);
+          TutorialMessagePage.field_i = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(param3, "commonui", "frame_top", -62);
+          RenownRankingEntry.field_l = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(param3, "commonui", "frame_bottom", -91);
           ArchiveLoadStep.field_e = InsetIconLabelRenderer.loadRgbSpriteByName(param3, "commonui", 11091, "jagex_logo_grey");
-          SkinnedButtonRenderer.field_C = ByteArrayPoolSupport.a(param3, "commonui", "button", -94);
-          sl.field_c = SingleChildWidgetContainer.a("commonui", "validation", 0, param3);
-          ta.field_e = (BitmapFont) ((Object) MusicPatch.a(param2, param3, "arezzo12", 0, "commonui"));
-          MusicPatchNode.field_C = (BitmapFont) ((Object) MusicPatch.a(param2, param3, "arezzo14", 0, "commonui"));
-          hc.field_f = (BitmapFont) ((Object) MusicPatch.a(param2, param3, "arezzo14bold", 0, "commonui"));
+          SkinnedButtonRenderer.field_C = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(param3, "commonui", "button", -94);
+          sl.field_c = SingleChildWidgetContainer.loadRgbSpriteFramesByName("commonui", "validation", 0, param3);
+          ta.field_e = (BitmapFont) ((Object) MusicPatch.loadBitmapFontByName(param2, param3, "arezzo12", 0, "commonui"));
+          MusicPatchNode.field_C = (BitmapFont) ((Object) MusicPatch.loadBitmapFontByName(param2, param3, "arezzo14", 0, "commonui"));
+          hc.field_f = (BitmapFont) ((Object) MusicPatch.loadBitmapFontByName(param2, param3, "arezzo14bold", 0, "commonui"));
           var17 = new RgbSprite(param0.getFileByName("button.gif", "", (byte) -116), (java.awt.Component) ((Object) AwtRasterBuffer.field_h));
-          pa.a((byte) -94, param3, "commonui", "dropdown");
-          var5 = ArchiveProvider.a(15322, "screen_options", "commonui", param3);
-          d.field_c = new IndexedSprite[4];
+          pa.loadFirstIndexedSpriteByName((byte) -94, param3, "commonui", "dropdown");
+          var5 = ArchiveProvider.loadIndexedSpriteFramesByName(15322, "screen_options", "commonui", param3);
+          DungeonLocalizationResources.field_c = new IndexedSprite[4];
           QuickChatPhraseDefinition.field_v = new IndexedSprite[4];
           wo.field_a = new IndexedSprite[4];
-          var6 = new IndexedSprite[][]{d.field_c, QuickChatPhraseDefinition.field_v, wo.field_a};
+          var6 = new IndexedSprite[][]{DungeonLocalizationResources.field_c, QuickChatPhraseDefinition.field_v, wo.field_a};
           var19 = new int[4][];
           var16 = var19;
           var7 = var16;
@@ -730,7 +730,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         }
         this.field_F = this.findDungeonTileAt(RaiderSelectionWidget.field_S, SpriteAnimation.field_h, 162);
         if (this.field_F != -1) {
-          var2_ref_ai = qj.field_c[this.field_F];
+          var2_ref_ai = DungeonRoomPreviewState.field_c[this.field_F];
           if (var2_ref_ai == null) {
             var2_ref_ai = DungeonProfileState.field_d.field_L[this.field_F];
           }
@@ -781,23 +781,23 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
                             boolean decompiledFrameRemainder0 = true;
                             if ((no.field_d != 1) &&
                               (decompiledFrameRemainder0 = (2 == no.field_d))) {
-                              if (null != qj.field_c[var2]) {
-                                jj.field_c = jj.field_c - qj.field_c[var2].field_h.field_c;
+                              if (null != DungeonRoomPreviewState.field_c[var2]) {
+                                jj.field_c = jj.field_c - DungeonRoomPreviewState.field_c[var2].field_h.field_c;
                                 if (DungeonProfileState.field_d.field_L[var2] != null) {
                                   jj.field_c = jj.field_c + (DungeonProfileState.field_d.field_L[var2].field_h.field_c >> 1);
                                 }
                               }
-                              qj.field_c[var2] = null;
+                              DungeonRoomPreviewState.field_c[var2] = null;
                               this.field_H = null;
                               decompiledFrameRemainder0 = (var4 != 0);
                             }
                             if ((decompiledFrameRemainder0) &&
                               (this.field_R.field_l != null)) {
                               var3 = ((RoomConstructionOptionWidget) (this.field_R.field_l)).field_S;
-                              if (qj.field_c[var2] == null ||
-                                var3 != qj.field_c[var2].field_h) {
-                                if (null != qj.field_c[var2]) {
-                                  jj.field_c = jj.field_c - qj.field_c[var2].field_h.field_c;
+                              if (DungeonRoomPreviewState.field_c[var2] == null ||
+                                var3 != DungeonRoomPreviewState.field_c[var2].field_h) {
+                                if (null != DungeonRoomPreviewState.field_c[var2]) {
+                                  jj.field_c = jj.field_c - DungeonRoomPreviewState.field_c[var2].field_h.field_c;
                                   if ((var4 != 0) &&
                                     (DungeonProfileState.field_d.field_L[var2] != null)) {
                                     jj.field_c = jj.field_c - (DungeonProfileState.field_d.field_L[var2].field_h.field_c >> 1);
@@ -807,16 +807,16 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
                                     jj.field_c = jj.field_c - (DungeonProfileState.field_d.field_L[var2].field_h.field_c >> 1);
                                   }
                                 }
-                                qj.field_c[var2] = new DungeonTileState(var3.field_v);
-                                if (null == qj.field_c[var2].field_c ||
-                                  qj.field_c[var2].field_c.field_i != var3.field_d) {
-                                  qj.field_c[var2].field_c = new SpriteAnimationPlayer(var3.field_d);
+                                DungeonRoomPreviewState.field_c[var2] = new DungeonTileState(var3.field_v);
+                                if (null == DungeonRoomPreviewState.field_c[var2].field_c ||
+                                  DungeonRoomPreviewState.field_c[var2].field_c.field_i != var3.field_d) {
+                                  DungeonRoomPreviewState.field_c[var2].field_c = new SpriteAnimationPlayer(var3.field_d);
                                 }
                                 jj.field_c = jj.field_c + var3.field_c;
                                 TriangleMesh.a(param0 ^ 1380875597, this.field_Q, 19);
-                                if (var3.field_u != qj.field_c[var2].field_c.field_n) {
+                                if (var3.field_u != DungeonRoomPreviewState.field_c[var2].field_c.field_n) {
                                   if (null != var3.field_u) {
-                                    qj.field_c[var2].field_c.startAnimation(ModalDialog.field_M, var3.field_u, -10872);
+                                    DungeonRoomPreviewState.field_c[var2].field_c.startAnimation(ModalDialog.field_M, var3.field_u, -10872);
                                   }
                                   if (var3.field_a != null) {
                                     DungeonImageButton.playDungeonSoundEffect(64, var3.field_a);
@@ -1112,7 +1112,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
             stackIn_18_0 = ByteArrayPoolSupport.field_g ? 1 : 0;
             break;
           }
-          stackIn_18_0 = mm.field_t;
+          stackIn_18_0 = ProgressUpdateRequest.field_t;
           if (var5 == 0) {
             if (stackIn_18_0 == 13) {
               this.a(false, (byte) -94);
@@ -1134,7 +1134,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         var3 = 0;
         while (true) {
           if (var3 >= var6.length) {
-            var2 = qj.field_c;
+            var2 = DungeonRoomPreviewState.field_c;
             break;
           }
           var8 = var6[var3];
@@ -1212,7 +1212,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
             jj.field_c = 0;
             break;
           }
-          qj.field_c[var2] = null;
+          DungeonRoomPreviewState.field_c[var2] = null;
           var2++;
         } while (var3 == 0);
         if (param0 != -76) {
@@ -1237,7 +1237,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
             if (var5 != 0) {
               break scanLoop1;
             }
-            if (null == qj.field_c[var3] ||
+            if (null == DungeonRoomPreviewState.field_c[var3] ||
               var5 != 0) {
               var3++;
               continue;
@@ -1267,7 +1267,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
     }
 
     private final void refreshDungeonViewToggles(byte param0) {
-        this.refreshDungeonViewToggleSprites(this.field_w, Bzip2State.field_k, (byte) 125, ob.field_Kb, mm.field_s);
+        this.refreshDungeonViewToggleSprites(this.field_w, Bzip2State.field_k, (byte) 125, ob.field_Kb, ProgressUpdateRequest.field_s);
         this.refreshDungeonViewToggleSprites(this.field_t, Bzip2State.field_k, (byte) 122, ob.field_Kb, SoundEffect.field_d);
         if (param0 > -65) {
           this.releaseScreenResources();
@@ -1325,7 +1325,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         this.field_s = false;
         this.field_M.selectButton(this.field_A, -256);
         this.a((byte) -124, 0);
-        this.field_w = this.createDungeonViewToggle(ob.field_Kb, mm.field_s, 491, param0 ^ -18240, 438, Bzip2State.field_k);
+        this.field_w = this.createDungeonViewToggle(ob.field_Kb, ProgressUpdateRequest.field_s, 491, param0 ^ -18240, 438, Bzip2State.field_k);
         this.field_w.field_B = true;
         this.field_p.addFirst(this.field_w, false);
         this.field_t = this.createDungeonViewToggle(ob.field_Kb, SoundEffect.field_d, 491, -1, 401, Bzip2State.field_k);
@@ -1401,8 +1401,8 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
                   6 != var2 &&
                   var2 != 24 &&
                   var2 != 42 && var2 != 48) {
-                  if (null != qj.field_c[var2]) {
-                    DungeonRoomType.field_B.writeByte(6, qj.field_c[var2].field_a);
+                  if (null != DungeonRoomPreviewState.field_c[var2]) {
+                    DungeonRoomType.field_B.writeByte(6, DungeonRoomPreviewState.field_c[var2].field_a);
                   } else {
                     DungeonRoomType.field_B.writeByte(6, 0);
                   }
@@ -1435,10 +1435,10 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
                 var2Lifetime1 != 6 &&
                 24 != var2Lifetime1 &&
                 var2Lifetime1 != 42 && (var2Lifetime1 != 48 ||
-                var3 != 0) && null != qj.field_c[var2Lifetime1]) {
-                DungeonProfileState.field_d.field_L[var2Lifetime1] = new DungeonTileState(qj.field_c[var2Lifetime1].field_a);
-                DungeonProfileState.field_d.field_L[var2Lifetime1].field_c = qj.field_c[var2Lifetime1].field_c;
-                qj.field_c[var2Lifetime1] = null;
+                var3 != 0) && null != DungeonRoomPreviewState.field_c[var2Lifetime1]) {
+                DungeonProfileState.field_d.field_L[var2Lifetime1] = new DungeonTileState(DungeonRoomPreviewState.field_c[var2Lifetime1].field_a);
+                DungeonProfileState.field_d.field_L[var2Lifetime1].field_c = DungeonRoomPreviewState.field_c[var2Lifetime1].field_c;
+                DungeonRoomPreviewState.field_c[var2Lifetime1] = null;
               }
               var2Lifetime1++;
             }
@@ -1747,7 +1747,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         NormalMappedRenderTargetStack.restoreRenderTarget();
         this.buildDungeonBuilderSprites(2798);
         jj.field_c = 0;
-        qj.field_c = new DungeonTileState[49];
+        DungeonRoomPreviewState.field_c = new DungeonTileState[49];
         t.field_a = -1;
         ArchiveLoadStep.a((byte) 124);
         this.initializeDungeonBuilderControls(18239);

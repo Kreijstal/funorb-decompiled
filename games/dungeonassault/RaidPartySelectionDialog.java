@@ -31,9 +31,9 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
           for (var3_int = 0; var3_int < 8; var3_int++) {
             var4 = DungeonProfileState.field_d.field_a[var3_int];
             if ((var4 == null ||
-              255 == var4.field_p) && (null != qd.field_c &&
-              qd.field_c[var3_int])) {
-              qd.field_c[var3_int] = false;
+              255 == var4.field_p) && (null != RaidPartySelectionState.field_c &&
+              RaidPartySelectionState.field_c[var3_int])) {
+              RaidPartySelectionState.field_c[var3_int] = false;
               AlphaWidgetContainer.field_J = AlphaWidgetContainer.field_J - 1;
             }
             if (var4 != null) {
@@ -184,10 +184,10 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
                 var3 = DungeonProfileState.field_d.field_a[var2];
                 if (var3 != null &&
                   255 != var3.field_p) {
-                  if (!qd.field_c[var2]) {
+                  if (!RaidPartySelectionState.field_c[var2]) {
                     if (AlphaWidgetContainer.field_J < 4) {
                       AlphaWidgetContainer.field_J = AlphaWidgetContainer.field_J + 1;
-                      qd.field_c[var2] = true;
+                      RaidPartySelectionState.field_c[var2] = true;
                       if (var3.field_b.field_n == var3.field_b.field_i) {
                         var3.field_b.playOnceThenIdle(62, var3.field_n.field_u);
                         if (var3.field_n.field_p != null) {
@@ -197,7 +197,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
                     }
                   } else {
                     AlphaWidgetContainer.field_J = AlphaWidgetContainer.field_J - 1;
-                    qd.field_c[var2] = false;
+                    RaidPartySelectionState.field_c[var2] = false;
                     var3.field_b.playOnceThenIdle(107, var3.field_n.field_v);
                   }
                 }
@@ -214,7 +214,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
               for (var3_int = 0; var6.length > var3_int; var3_int++) {
                 var4 = var6[var3_int];
                 if (var4 != null &&
-                  qd.field_c[var4.field_j]) {
+                  RaidPartySelectionState.field_c[var4.field_j]) {
                   var4.field_b.playOnceThenIdle(62, var4.field_n.field_t);
                   if (var4.field_n.field_p != null) {
                     DungeonImageButton.playDungeonSoundEffect(64, var4.field_n.field_p);
@@ -224,7 +224,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
               stackIn_19_0 = this.field_w;
               stackIn_19_1 = this.field_t;
               stackIn_20_2 = !(param0);
-              TextFieldRenderer.a(stackIn_19_0, stackIn_19_1, stackIn_20_2, qd.field_c);
+              TextFieldRenderer.a(stackIn_19_0, stackIn_19_1, stackIn_20_2, RaidPartySelectionState.field_c);
             }
           }
         }
@@ -234,7 +234,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         if (param0) {
           return;
         }
-        if (mm.field_t == 13) {
+        if (ProgressUpdateRequest.field_t == 13) {
           this.requestDialogClose(false, (byte) 22);
         } else {
           super.handleDialogKey(param0);
@@ -283,7 +283,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         var10 = 0;
         var7Lifetime1 = var10;
         while (var10 < 8) {
-          if (qd.field_c[var10]) {
+          if (RaidPartySelectionState.field_c[var10]) {
             if (param0 >= var5Lifetime1 &&
               param2 >= var6Lifetime1 &&
               96 + var5Lifetime1 > param0 &&
@@ -321,7 +321,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
                 var4 = var4 + var2.substring(var3);
               }
               var5 = new java.net.URL(param1.getCodeBase(), var4);
-              param1.getAppletContext().showDocument(RadialSelectorWidget.a((byte) 94, var5, param1), "_self");
+              param1.getAppletContext().showDocument(RadialSelectorWidget.applyAppletContextToNavigationUrl((byte) 94, var5, param1), "_self");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;
@@ -376,7 +376,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
               if (var7 < 0) {
                 var7 = 0;
               }
-              if (qd.field_c[var2]) {
+              if (RaidPartySelectionState.field_c[var2]) {
                 this.field_u.drawAdditive(var5, var6, var7);
               }
               if (this.field_q == var2) {
@@ -391,7 +391,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
         var3Lifetime1 = this.field_k + 37;
         var4Lifetime1 = 227 + this.field_j;
         for (var5Lifetime1 = 0; var5Lifetime1 < 8; var5Lifetime1++) {
-          if (qd.field_c[var5Lifetime1] &&
+          if (RaidPartySelectionState.field_c[var5Lifetime1] &&
             null != DungeonProfileState.field_d.field_a[var5Lifetime1]) {
             stackIn_30_0 = DungeonProfileState.field_d.field_a[var5Lifetime1];
             ((SpriteAnimationPlayer) (Object) stackIn_30_0.field_b).drawAnimation(84, 6 + var4Lifetime1, (byte) 102, 6 + var3Lifetime1, 84);
@@ -463,7 +463,7 @@ final class RaidPartySelectionDialog extends DungeonModalDialog {
           this.field_m = mf.a(10449103, 72, 6, 72, (byte) -102);
           this.field_n = mf.a(255, 72, 12, 72, (byte) 71);
           this.field_u = mf.a(16711680, 72, 12, 72, (byte) -83);
-          qd.field_c = new boolean[8];
+          RaidPartySelectionState.field_c = new boolean[8];
           this.field_o.field_w = false;
           AlphaWidgetContainer.field_J = 0;
           discarded$0 = new FlickeringFlameEffect(58, 394, 80, 160, 16711680, 768, 249);

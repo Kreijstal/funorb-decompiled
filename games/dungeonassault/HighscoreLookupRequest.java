@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class al extends IntrusiveNode {
+final class HighscoreLookupRequest extends IntrusiveNode {
     int field_l;
     static RgbSprite field_j;
     static PackedBitSet field_o;
@@ -83,7 +83,7 @@ final class al extends IntrusiveNode {
           IntrusiveNodeHashTable.a(param3.field_y, -1, param4, DualLinkHashTable.field_c, param0, 18 + param1);
           IntrusiveNodeHashTable.a(param3.field_r, -1, param4, DungeonAssetInitialization.field_f, param0 + 40, 18 + param1);
           if (param2) {
-            al.clearStaticReferences((byte) -85);
+            HighscoreLookupRequest.clearStaticReferences((byte) -85);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "al.A(" + param0 + ',' + param1 + ',' + param2 + ',' + (param3 != null ? "{...}" : "null") + ',' + param4 + ')');
@@ -101,7 +101,7 @@ final class al extends IntrusiveNode {
         }
     }
 
-    private al() throws Throwable {
+    private HighscoreLookupRequest() throws Throwable {
         throw new Error();
     }
 

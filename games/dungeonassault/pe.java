@@ -31,7 +31,7 @@ final class pe extends IntrusiveNode {
         field_k = null;
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, int param3, int param4) {
+    final static RgbSprite[] createSolidNineSliceSprites(int param0, int param1, int param2, int param3, int param4) {
         RgbSprite dupTemp$1 = null;
         RgbSprite[] var6 = new RgbSprite[9];
         RgbSprite[] var5 = var6;
@@ -64,7 +64,7 @@ final class pe extends IntrusiveNode {
         return var5;
     }
 
-    final static boolean a(CharSequence param0, char param1, byte param2) {
+    final static boolean canAppendDisplayNameCharacter(CharSequence param0, char param1, byte param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;

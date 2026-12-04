@@ -12,12 +12,12 @@ final class ue extends IntrusiveNode {
         if (param0 >= -91) {
           ue.clearStaticReferences((byte) -63);
         }
-        return d.field_f;
+        return DungeonLocalizationResources.field_f;
     }
 
     final static void a(int param0) {
         int var1 = 95 % ((param0 - 38) / 34);
-        sn.a(97, 4);
+        DungeonFrameDrawing.a(97, 4);
     }
 
     final static int bitLength(int param0, int param1) {

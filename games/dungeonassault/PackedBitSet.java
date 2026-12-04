@@ -78,13 +78,13 @@ final class PackedBitSet {
         String stackIn_35_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (IntrusiveDequeCursor.a(param2 + 6706, param1)) {
+          if (IntrusiveDequeCursor.containsNonAsciiAlphanumeric(param2 + 6706, param1)) {
             return false;
           }
-          if (RadialSelectorWidget.a(param1, (byte) -124)) {
+          if (RadialSelectorWidget.hasUniformCharacters(param1, (byte) -124)) {
             return false;
           }
-          if (LogoMeshMaterial.a(1, param1)) {
+          if (LogoMeshMaterial.hasInvalidPasswordLength(1, param1)) {
             return false;
           }
           if (param0.length() == 0) {
@@ -93,10 +93,10 @@ final class PackedBitSet {
           if (DisplayNameSelectionPanel.containsNameOrReverse(param0, param1, 16777215)) {
             return false;
           }
-          if (gl.a(param0, param2 ^ -83, param1)) {
+          if (gl.nameContainsPasswordOrReverse(param0, param2 ^ -83, param1)) {
             return false;
           }
-          if (uo.a((byte) -56, param0, param1)) {
+          if (uo.containsNameOrReverseWithoutUnderscores((byte) -56, param0, param1)) {
             return false;
           }
           if (param2 == -83) {

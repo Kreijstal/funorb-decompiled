@@ -44,7 +44,7 @@ abstract class TextFieldValidator extends DebouncedFieldValidator implements Tex
                 return stackIn_16_0;
               }
             } else {
-              if (qj.field_b.indexOf(var4) == -1) {
+              if (DungeonRoomPreviewState.field_b.indexOf(var4) == -1) {
                 stackIn_20_0 = DungeonWidgetContainer.field_E;
                 return stackIn_20_0;
               }

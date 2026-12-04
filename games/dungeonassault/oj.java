@@ -87,7 +87,7 @@ final class oj {
         field_c = null;
     }
 
-    final static void a(int param0, mm param1, boolean param2) {
+    final static void writeProgressUpdatePacket(int param0, ProgressUpdateRequest param1, boolean param2) {
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         try {

@@ -248,7 +248,7 @@ final class BufferedSocket implements Runnable {
             decompiledCaughtException = decompiledCaughtParameter4;
             var1_ref = (Exception) (Object) decompiledCaughtException;
             var7 = (String) null;
-            LogoMeshMaterial.a((Throwable) ((Object) var1_ref), 1, (String) null);
+            LogoMeshMaterial.reportClientError((Throwable) ((Object) var1_ref), 1, (String) null);
           }
         } catch (RuntimeException | Error decompiledUncheckedException) {
           throw decompiledUncheckedException;

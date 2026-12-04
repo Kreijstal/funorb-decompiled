@@ -15,7 +15,7 @@ final class DungeonGridDimensions {
     static MouseInput field_f;
     static String field_c;
 
-    final static void a(int param0, RgbSprite[] param1) {
+    final static void setMembershipSlideshowSprites(int param0, RgbSprite[] param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -45,7 +45,7 @@ final class DungeonGridDimensions {
         }
     }
 
-    final static int b(byte param0) {
+    final static int getKeyboardIdleTicks(byte param0) {
         if (param0 != 31) {
           return -109;
         }
@@ -114,10 +114,10 @@ final class DungeonGridDimensions {
         try {
           var3 = "<col=" + Integer.toString(param1, 16) + ">";
           param2 = var3 + param2;
-          param2 = MusicPatch.a(param2, "</col>", var3, (byte) 48);
+          param2 = MusicPatch.replaceAllLiteral(param2, "</col>", var3, (byte) 48);
           param2 = param2 + "</col>";
           var4 = 108 % ((-74 - param0) / 49);
-          param2 = MusicPatch.a(param2, var3 + "<col=", "<col=", (byte) 48);
+          param2 = MusicPatch.replaceAllLiteral(param2, var3 + "<col=", "<col=", (byte) 48);
           stackIn_1_0 = (String) (param2);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

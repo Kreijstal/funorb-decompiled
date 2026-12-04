@@ -10,7 +10,7 @@ final class uj {
     static String field_b;
     static RgbSprite field_c;
 
-    final static int a(Random param0, int param1, int param2) {
+    final static int nextBoundedRandomInt(Random param0, int param1, int param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -88,7 +88,7 @@ final class uj {
           while (0L != param0) {
             var7 = param0;
             param0 = param0 / 37L;
-            var9 = ak.field_j[(int)(-(param0 * 37L) + var7)];
+            var9 = AchievementSubmission.field_j[(int)(-(param0 * 37L) + var7)];
             if (var9 == 95) {
               var10 = -1 + var13.length();
               var13.setCharAt(var10, Character.toUpperCase(var13.charAt(var10)));
@@ -111,7 +111,7 @@ final class uj {
         while (0L != param0) {
           var7Lifetime1 = param0;
           param0 = param0 / 37L;
-          var9Lifetime1 = ak.field_j[(int)(-(param0 * 37L) + var7Lifetime1)];
+          var9Lifetime1 = AchievementSubmission.field_j[(int)(-(param0 * 37L) + var7Lifetime1)];
           if (var9Lifetime1 == 95) {
             var10Lifetime1 = -1 + var12.length();
             var12.setCharAt(var10Lifetime1, Character.toUpperCase(var12.charAt(var10Lifetime1)));

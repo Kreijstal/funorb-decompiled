@@ -283,7 +283,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
         field_j = null;
     }
 
-    final static void a(SpriteFrameSkin param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, SpriteFrameSkin param11, int param12, int param13, int param14, int param15, BitmapFont param16, SpriteFrameSkin param17, int param18, BitmapFont param19, int param20) {
+    final static void configureMenuTheme(SpriteFrameSkin param0, int param1, int param2, int param3, int param4, int param5, int param6, int param7, int param8, int param9, int param10, SpriteFrameSkin param11, int param12, int param13, int param14, int param15, BitmapFont param16, SpriteFrameSkin param17, int param18, BitmapFont param19, int param20) {
         RuntimeException stackIn_6_0 = null;
         StringBuilder stackIn_6_1 = null;
         String stackIn_7_2 = null;
@@ -299,7 +299,7 @@ final class RaiderDetailsTooltip extends DungeonTooltip {
         RuntimeException var21 = null;
         try {
           PlayerDungeonProfile.a(param16, param19, param20, 2);
-          mi.a(param12, 25570, param9, param5, param15);
+          DungeonMusicAndMenuResources.a(param12, 25570, param9, param5, param15);
           PackedBitSet.setLayoutCenter((byte) -66, param3, param13);
           PcmOutputWorker.a(param11, (byte) -40, param18, param1, param6, param0);
           if (param14 <= 108) {

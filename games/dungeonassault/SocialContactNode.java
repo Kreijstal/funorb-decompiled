@@ -71,7 +71,7 @@ final class SocialContactNode extends WidgetTreeNode {
           PacketBuffer.field_k = null;
           QuickChatPhraseDefinition.resetFrameTimingHistory(0);
           SecondaryNodeDequeIterator.field_i = MidiNoteMask.a(3, (byte) 34);
-          mi.field_e = MidiNoteMask.a(4, (byte) 34);
+          DungeonMusicAndMenuResources.field_e = MidiNoteMask.a(4, (byte) 34);
           RaiderSelectionWidget.field_Z = RenownRankingsScreen.a(true, 9, false, false, true);
           DungeonWidgetContainer.field_A = MidiNoteMask.a(10, (byte) 34);
           ImageProducerRasterBuffer.field_p = RenownRankingsScreen.a(true, 11, false, false, true);
@@ -97,12 +97,12 @@ final class SocialContactNode extends WidgetTreeNode {
           MatchingFieldValidator.field_s.queueWholeArchive(wo.field_h, 237, rl.field_k, DualLinkNode.field_r);
           MatchingFieldValidator.field_s.queueWholeArchive(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, AsyncUrlDownload.field_k);
           MatchingFieldValidator.field_s.queueWholeArchive(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, ArchiveLoadStep.field_t);
-          MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, kj.field_m, SecondaryNodeDequeIterator.field_i);
-          MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, kj.field_m, mi.field_e);
+          MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, ProgressLookupRequest.field_m, SecondaryNodeDequeIterator.field_i);
+          MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, ProgressLookupRequest.field_m, DungeonMusicAndMenuResources.field_e);
           return;
         }
         SecondaryNodeDequeIterator.field_i = MidiNoteMask.a(3, (byte) 34);
-        mi.field_e = MidiNoteMask.a(4, (byte) 34);
+        DungeonMusicAndMenuResources.field_e = MidiNoteMask.a(4, (byte) 34);
         RaiderSelectionWidget.field_Z = RenownRankingsScreen.a(true, 9, false, false, true);
         DungeonWidgetContainer.field_A = MidiNoteMask.a(10, (byte) 34);
         ImageProducerRasterBuffer.field_p = RenownRankingsScreen.a(true, 11, false, false, true);
@@ -128,8 +128,8 @@ final class SocialContactNode extends WidgetTreeNode {
         MatchingFieldValidator.field_s.queueWholeArchive(wo.field_h, 237, rl.field_k, DualLinkNode.field_r);
         MatchingFieldValidator.field_s.queueWholeArchive(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, AsyncUrlDownload.field_k);
         MatchingFieldValidator.field_s.queueWholeArchive(SecondaryNodeDequeIterator.field_f, 237, LabeledWidgetContainer.field_P, ArchiveLoadStep.field_t);
-        MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, kj.field_m, SecondaryNodeDequeIterator.field_i);
-        MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, kj.field_m, mi.field_e);
+        MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, ProgressLookupRequest.field_m, SecondaryNodeDequeIterator.field_i);
+        MatchingFieldValidator.field_s.queueWholeArchive(NanoFrameTimer.field_m, 237, ProgressLookupRequest.field_m, DungeonMusicAndMenuResources.field_e);
     }
 
     public static void clearStaticReferences(byte param0) {

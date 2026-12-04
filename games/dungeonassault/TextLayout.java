@@ -318,7 +318,7 @@ abstract class TextLayout {
             0 <= RaiderDefinition.field_h.field_b) {
             var2 = op.field_c[RaiderDefinition.field_h.field_b];
             if (var2 == 2) {
-              AccountServiceResult.a((byte) -31);
+              AccountServiceResult.closeClientMessageDialog((byte) -31);
             }
           }
           stackIn_18_0 = var2;

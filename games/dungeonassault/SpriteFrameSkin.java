@@ -10,11 +10,11 @@ final class SpriteFrameSkin {
 
     final void drawFrame(int param0, int param1, int param2, int param3, int param4) {
         if (param3 == 112) {
-          sn.a(-87, param1, this.field_a, param4, param0, param2);
+          DungeonFrameDrawing.drawNineSliceFrame(-87, param1, this.field_a, param4, param0, param2);
           return;
         }
         field_e = (boolean[]) null;
-        sn.a(-87, param1, this.field_a, param4, param0, param2);
+        DungeonFrameDrawing.drawNineSliceFrame(-87, param1, this.field_a, param4, param0, param2);
     }
 
     public static void clearStaticReferences(byte param0) {

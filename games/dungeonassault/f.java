@@ -48,18 +48,18 @@ final class f {
             if (param0 >= MouseWheelInput.field_g.field_y + EditableTextField.field_T) {
               return -1;
             }
-            if (param1 < mi.field_f) {
+            if (param1 < DungeonMusicAndMenuResources.field_f) {
               return -1;
             }
-            if (MouseWheelInput.field_g.field_v + mi.field_f <= param1) {
+            if (MouseWheelInput.field_g.field_v + DungeonMusicAndMenuResources.field_f <= param1) {
               return -1;
             }
             return 1;
           }
           if (param0 >= EditableTextField.field_T &&
             param0 < MouseWheelInput.field_g.field_y + EditableTextField.field_T &&
-            param1 >= mi.field_f &&
-            MouseWheelInput.field_g.field_v + mi.field_f > param1) {
+            param1 >= DungeonMusicAndMenuResources.field_f &&
+            MouseWheelInput.field_g.field_v + DungeonMusicAndMenuResources.field_f > param1) {
             return 1;
           }
           return -1;
@@ -73,10 +73,10 @@ final class f {
             if (param0 >= MouseWheelInput.field_g.field_y + EditableTextField.field_T) {
               return -1;
             }
-            if (param1 < mi.field_f) {
+            if (param1 < DungeonMusicAndMenuResources.field_f) {
               return -1;
             }
-            if (MouseWheelInput.field_g.field_v + mi.field_f > param1) {
+            if (MouseWheelInput.field_g.field_v + DungeonMusicAndMenuResources.field_f > param1) {
               return 1;
             }
             return -1;
@@ -92,10 +92,10 @@ final class f {
         if (param0 >= MouseWheelInput.field_g.field_y + EditableTextField.field_T) {
           return -1;
         }
-        if (param1 < mi.field_f) {
+        if (param1 < DungeonMusicAndMenuResources.field_f) {
           return -1;
         }
-        if (MouseWheelInput.field_g.field_v + mi.field_f <= param1) {
+        if (MouseWheelInput.field_g.field_v + DungeonMusicAndMenuResources.field_f <= param1) {
           return -1;
         }
         return 1;

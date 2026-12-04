@@ -94,7 +94,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             if (var4 < 0) {
               var5 = om.field_a;
             } else {
-              if (d.field_g.field_b == var4) {
+              if (DungeonLocalizationResources.field_g.field_b == var4) {
                 var5 = AgeValidator.field_p;
               } else {
                 var5 = LogoMeshMaterial.field_c;
@@ -103,10 +103,10 @@ final class TextHotspotBounds extends IntrusiveNode {
             var6 = DungeonRaidScreen.field_A[var3];
             if (2 == AccountNameAvailabilityValidator.field_t &&
               var2 == 1) {
-              if (sn.field_a.length < mo.field_g.length) {
+              if (DungeonFrameDrawing.field_a.length < mo.field_g.length) {
                 stackIn_19_0 = mo.field_g.length;
               } else {
-                stackIn_19_0 = sn.field_a.length;
+                stackIn_19_0 = DungeonFrameDrawing.field_a.length;
               }
               var7 = stackIn_19_0;
               if (LoginRequestType.field_b.length <= RoomConstructionOptionWidget.field_Q.length) {
@@ -117,10 +117,10 @@ final class TextHotspotBounds extends IntrusiveNode {
               var8 = stackIn_22_0;
               if (6 <= var3 &&
                 6 + var7 > var3) {
-                if (-var7 + sn.field_a.length + (var3 - 6) < 0) {
+                if (-var7 + DungeonFrameDrawing.field_a.length + (var3 - 6) < 0) {
                   stackIn_27_0 = "";
                 } else {
-                  stackIn_27_0 = sn.field_a[-var7 + (-6 + var3 + sn.field_a.length)];
+                  stackIn_27_0 = DungeonFrameDrawing.field_a[-var7 + (-6 + var3 + DungeonFrameDrawing.field_a.length)];
                 }
                 var6 = stackIn_27_0;
               }
@@ -140,7 +140,7 @@ final class TextHotspotBounds extends IntrusiveNode {
             var7Lifetime1 = KeyboardInput.measureMenuTextWidth(!(var4 < 0), var6, -30633);
             var8Lifetime1 = -(var7Lifetime1 >> 1) + PasswordValidator.field_r;
             if (var4 >= 0) {
-              if (d.field_g.field_b == var4) {
+              if (DungeonLocalizationResources.field_g.field_b == var4) {
                 stackIn_46_0 = om.field_d;
               } else {
                 stackIn_46_0 = DungeonImageButton.field_G;
@@ -148,7 +148,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               var9 = stackIn_46_0;
               var1_int = var1_int + field_j;
               if (var9 != null) {
-                var9.drawFrame(var1_int, (RaiderDefinition.field_q << 1) + mj.field_g, (InsetIconLabelRenderer.field_t << 1) + var7Lifetime1, 112, var8Lifetime1 - InsetIconLabelRenderer.field_t);
+                var9.drawFrame(var1_int, (RaiderDefinition.field_q << 1) + HighscorePlayerNameRecord.field_g, (InsetIconLabelRenderer.field_t << 1) + var7Lifetime1, 112, var8Lifetime1 - InsetIconLabelRenderer.field_t);
               }
               var1_int = var1_int + RaiderDefinition.field_q;
             }
@@ -157,7 +157,7 @@ final class TextHotspotBounds extends IntrusiveNode {
               var1_int = var1_int + MasteryOrbTheme.field_a;
             } else {
               SavedRasterState.field_x.drawString(var6, var8Lifetime1, SavedRasterState.field_n + var1_int, var5, -1);
-              var1_int = var1_int + (field_j + RaiderDefinition.field_q + mj.field_g);
+              var1_int = var1_int + (field_j + RaiderDefinition.field_q + HighscorePlayerNameRecord.field_g);
             }
           }
           return;

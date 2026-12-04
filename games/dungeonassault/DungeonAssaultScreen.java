@@ -474,7 +474,7 @@ abstract class DungeonAssaultScreen {
 
     void handleScreenKeyPress() {
         if (DualLinkNode.field_k &&
-          mm.field_t == 1) {
+          ProgressUpdateRequest.field_t == 1) {
           ld.field_b = !ld.field_b ? true : false;
         }
         if (this.field_b != null) {

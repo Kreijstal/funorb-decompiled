@@ -28,7 +28,7 @@ final class DungeonRoomDefinitions {
         }
     }
 
-    final static void a(int param0, String param1, boolean param2) {
+    final static void showLoginProgressDialog(int param0, String param1, boolean param2) {
         try {
           LoginIdentifier.field_b = true;
           jd.field_l = param2 ? true : false;

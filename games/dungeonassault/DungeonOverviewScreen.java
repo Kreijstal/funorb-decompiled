@@ -174,7 +174,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         var5 = this.getOverviewMenuLabel(var4, 0);
         var6 = IntrusiveNode.field_c.stringWidth(var5);
         var7 = RichTextWidget.b(param1, 3, false);
-        var8 = qd.a(param1, 380, 3);
+        var8 = RaidPartySelectionState.a(param1, 380, 3);
         var9 = DungeonSoundEffectPlayback.getMenuOptionTop(3, (byte) 101, param1);
         var10 = -var6 + (var7 + var8) >> 1;
         if (!ke.a(97, var4)) {
@@ -215,7 +215,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         }
         this.field_s[param1].drawAt(var9, 32, var10);
         if (var4 == 22 &&
-          ak.field_o[0] > DungeonProfileState.field_d.field_m) {
+          AchievementSubmission.field_o[0] > DungeonProfileState.field_d.field_m) {
           RaiderSelectionWidget.field_T.draw(-20 + var10, IntrusiveNode.field_c.field_H + var9 - 15);
         }
         if (param0) {
@@ -364,7 +364,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         int var7;
         var3 = TextLineMetrics.field_f[3][param1];
         var4 = RichTextWidget.b(param1, 3, false);
-        var5 = qd.a(param1, 380, 3);
+        var5 = RaidPartySelectionState.a(param1, 380, 3);
         if (param0 < 60) {
           this.processOverviewPointerInput((byte) -57);
         }
@@ -599,7 +599,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           if (var10 != 0) {
             return;
           }
-          if (DungeonProfileState.field_d.field_m >= ak.field_o[var8] && (SoundEffect.field_b[var8] ||
+          if (DungeonProfileState.field_d.field_m >= AchievementSubmission.field_o[var8] && (SoundEffect.field_b[var8] ||
             var10 != 0)) {
             var9 = new MasteryOrbWidget(0, var3Lifetime1, 200, 40, var8);
             KeyboardInput.field_e.addChildWidget(var9, (byte) -101);
@@ -695,7 +695,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
         SoftwareRasterizer.fillRectangleAlpha(var3 - 3, var4 - 16, 186, 70, 16777215, var6);
         field_v.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{DungeonRoomDefinitions.formatSignedTenths(var19.field_N, (byte) -118)}, MusicPatch.field_s, 30496), var3, var4, 0, -1);
         var4 += 16;
-        field_v.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{DungeonRoomDefinitions.formatSignedTenths(var19.field_m, (byte) -101)}, mm.field_j, 30496), var3, var4, 0, -1);
+        field_v.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{DungeonRoomDefinitions.formatSignedTenths(var19.field_m, (byte) -101)}, ProgressUpdateRequest.field_j, 30496), var3, var4, 0, -1);
         var4 += 16;
         field_v.drawString(StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var19.field_s / 10)}, GrowableIntArray.field_h, 30496), var3, var4, 0, -1);
         var4 += 16;
@@ -1083,12 +1083,12 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
     }
 
     final void handleScreenKeyPress() {
-        if (mm.field_t == 13) {
+        if (ProgressUpdateRequest.field_t == 13) {
           DungeonImageButton.switchDungeonScreen(PacketBuffer.field_p, 0, PacketBuffer.field_p, false);
           return;
         }
         if (DualLinkNode.field_k &&
-          mm.field_t == 1) {
+          ProgressUpdateRequest.field_t == 1) {
           ld.field_b = !ld.field_b ? true : false;
         }
         if (null != this.field_b) {
@@ -1127,7 +1127,7 @@ final class DungeonOverviewScreen extends DungeonAssaultScreen {
           }
           if (stackIn_7_0 &&
             param1 >= RichTextWidget.b(var4, 3, false) &&
-            qd.a(var4, param2 ^ -265, 3) > param1 &&
+            RaidPartySelectionState.a(var4, param2 ^ -265, 3) > param1 &&
             param0 >= var5 &&
             param0 < var5 + ImageProducerRasterBuffer.a(var4, 3, -100)) {
             return var4;

@@ -88,7 +88,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
                 break;
               }
               var7_ref_String = param1.substring(2 + var6_int, var5);
-              if (!ResizableModalDialog.a((CharSequence) ((Object) var7_ref_String), param2 - 30486)) {
+              if (!ResizableModalDialog.isSignedDecimalInteger((CharSequence) ((Object) var7_ref_String), param2 - 30486)) {
                 continue;
               }
               if (var3_int <= var5) {
@@ -122,7 +122,7 @@ final class StandardContentDialog extends ContentTransitionDialog {
               break;
             }
             var9 = param1.substring(var8Lifetime1 + 2, var5Lifetime1);
-            if (!ResizableModalDialog.a((CharSequence) ((Object) var9), param2 - 30486)) {
+            if (!ResizableModalDialog.isSignedDecimalInteger((CharSequence) ((Object) var9), param2 - 30486)) {
               continue;
             }
             if (var5Lifetime1 >= var3_int) {

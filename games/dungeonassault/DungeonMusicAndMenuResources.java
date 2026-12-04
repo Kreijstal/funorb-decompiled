@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mi {
+final class DungeonMusicAndMenuResources {
     static String field_d;
     static String field_c;
     static String[] field_a;
@@ -107,14 +107,14 @@ final class mi {
     final static void a(int param0, int param1, int param2, int param3, int param4) {
         if (param1 == 25570) {
           MasteryOrbTheme.field_a = param4;
-          mj.field_g = param2;
+          HighscorePlayerNameRecord.field_g = param2;
           SavedRasterState.field_n = param0;
           li.field_g = param3;
           return;
         }
         field_b = (String) null;
         MasteryOrbTheme.field_a = param4;
-        mj.field_g = param2;
+        HighscorePlayerNameRecord.field_g = param2;
         SavedRasterState.field_n = param0;
         li.field_g = param3;
     }
@@ -127,7 +127,7 @@ final class mi {
         if (param0 >= -48) {
           field_b = (String) null;
           g.field_Lb = CheckboxRenderer.loadMusicTrackWithVolume(180, 1, "da_ingame_stealth");
-          kj.field_o = CheckboxRenderer.loadMusicTrackWithVolume(89, 1, "da_raid_win");
+          ProgressLookupRequest.field_o = CheckboxRenderer.loadMusicTrackWithVolume(89, 1, "da_raid_win");
           ArchiveIndex.field_b = CheckboxRenderer.loadMusicTrackWithVolume(131, 1, "da_raid_lose");
           gl.field_Ib = CheckboxRenderer.loadMusicTrackWithVolume(200, 1, "da_stressing_music");
           HorizontalScrollbar.field_B = CheckboxRenderer.loadMusicTrackWithVolume(100, 1, "da_defeat_monster");
@@ -136,7 +136,7 @@ final class mi {
           return;
         }
         g.field_Lb = CheckboxRenderer.loadMusicTrackWithVolume(180, 1, "da_ingame_stealth");
-        kj.field_o = CheckboxRenderer.loadMusicTrackWithVolume(89, 1, "da_raid_win");
+        ProgressLookupRequest.field_o = CheckboxRenderer.loadMusicTrackWithVolume(89, 1, "da_raid_win");
         ArchiveIndex.field_b = CheckboxRenderer.loadMusicTrackWithVolume(131, 1, "da_raid_lose");
         gl.field_Ib = CheckboxRenderer.loadMusicTrackWithVolume(200, 1, "da_stressing_music");
         HorizontalScrollbar.field_B = CheckboxRenderer.loadMusicTrackWithVolume(100, 1, "da_defeat_monster");
@@ -155,7 +155,7 @@ final class mi {
         if (param0 == 210041889) {
           return;
         }
-        mi.a(44, 123, 42, -24, 87);
+        DungeonMusicAndMenuResources.a(44, 123, 42, -24, 87);
     }
 
     public static void clearStaticReferences(int param0) {

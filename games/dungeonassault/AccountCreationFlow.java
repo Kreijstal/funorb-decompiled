@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class td {
+final class AccountCreationFlow {
     static String field_b;
     static boolean field_c;
     static String field_d;
@@ -22,11 +22,11 @@ final class td {
         ArchiveLoadQueue.pollAccountDialogAction(false);
         if (param1 <= 120) {
           String var3 = (String) null;
-          td.a((String) null, true, false, (String) null, (AccountRegistrationPanel) null, -5, (String) null);
+          AccountCreationFlow.beginAccountCreation((String) null, true, false, (String) null, (AccountRegistrationPanel) null, -5, (String) null);
         }
     }
 
-    final static boolean a(String param0, boolean param1, boolean param2, String param3, AccountRegistrationPanel param4, int param5, String param6) {
+    final static boolean beginAccountCreation(String param0, boolean param1, boolean param2, String param3, AccountRegistrationPanel param4, int param5, String param6) {
         RuntimeException var7 = null;
         AccountCreationResultPanel var8 = null;
         RuntimeException stackIn_16_0 = null;
@@ -44,7 +44,7 @@ final class td {
             return false;
           }
           if (!param2) {
-            td.clearStaticReferences(91);
+            AccountCreationFlow.clearStaticReferences(91);
           }
           var8 = new AccountCreationResultPanel(IndexedParticleEmitter.field_w, param4);
           IndexedParticleEmitter.field_w.showDialog(var8, -1);

@@ -54,7 +54,7 @@ final class GrowableIntArray {
         this.field_f = var5;
     }
 
-    final static SocketConnector a(int param0, byte param1, String param2) {
+    final static SocketConnector createProxySocketConnector(int param0, byte param1, String param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         ProxySocketConnector var4 = null;
@@ -215,7 +215,7 @@ final class GrowableIntArray {
         this.set(1 + this.field_b, 0, param0);
     }
 
-    final static void b(int param0) {
+    final static void consumeKeyboardQueue(int param0) {
         Object var1 = null;
         int var2 = 0;
         int var4 = 0;
@@ -263,6 +263,6 @@ final class GrowableIntArray {
     static {
         field_h = "Treasure: <col=DB0100><%0></col>";
         field_c = "Your raider was trapped and incapacitated.";
-        field_e = IntrusiveNodeHashTable.b(-1);
+        field_e = IntrusiveNodeHashTable.createEightSlotWorkArray(-1);
     }
 }

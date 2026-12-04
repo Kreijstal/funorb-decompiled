@@ -160,7 +160,7 @@ class RichTextWidget extends InteractiveWidget {
             }
             if (VerticalScrollbar.field_A == no.field_c) {
               if (!param4) {
-                MatchingFieldValidator.field_n = TextTooltip.a(96, false, param1, param5);
+                MatchingFieldValidator.field_n = TextTooltip.createLoginCredentialsFromText(96, false, param1, param5);
               } else {
                 var10 = (String) null;
                 MatchingFieldValidator.field_n = TextLayout.createLoginCredentials(param1, false, MusicPatchPcmStream.field_s, false, (String) null);

@@ -420,7 +420,7 @@ class EditableTextField extends InteractiveWidget {
         }
     }
 
-    final static int a(byte param0, CharSequence param1, char param2) {
+    final static int countCharacterOccurrences(byte param0, CharSequence param1, char param2) {
         int var6 = 0;
         int var3_int = 0;
         RuntimeException var3 = null;
@@ -621,7 +621,7 @@ class EditableTextField extends InteractiveWidget {
               AsyncUrlDownload.a(126);
               return;
             }
-            LogoMeshMaterial.a((Throwable) null, 1, "A1: " + ResizableModalDialog.l(192));
+            LogoMeshMaterial.reportClientError((Throwable) null, 1, "A1: " + ResizableModalDialog.l(192));
             AsyncUrlDownload.a(-85);
           }
           return;
@@ -684,7 +684,7 @@ class EditableTextField extends InteractiveWidget {
 
     final void clearText(int param0) {
         if (param0 <= 30) {
-          EditableTextField.a((byte) 6, (CharSequence) null, 'ﾫ');
+          EditableTextField.countCharacterOccurrences((byte) 6, (CharSequence) null, 'ﾫ');
         }
         this.field_M = 0;
         this.field_w = "";

@@ -58,7 +58,7 @@ class DungeonWidgetContainer extends DungeonWidget {
 
     final static void setAppletStartupMarker(byte param0, java.applet.Applet param1) {
         long var4 = 0L;
-        mm.field_k = true;
+        ProgressUpdateRequest.field_k = true;
         String var2 = "tuhstatbut";
         String var3 = "rvnadlm";
         if (param0 >= -121) {

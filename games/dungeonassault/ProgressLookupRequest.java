@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class kj extends IntrusiveNode {
+final class ProgressLookupRequest extends IntrusiveNode {
     int[] field_l;
     static QuickChatParameterType field_p;
     static int field_n;
@@ -28,7 +28,7 @@ final class kj extends IntrusiveNode {
           }
           if (param0) {
             var4 = (byte[]) null;
-            kj.storeBytes(false, true, (byte[]) null);
+            ProgressLookupRequest.storeBytes(false, true, (byte[]) null);
           }
           if (136 < param2.length) {
             var3 = new DirectByteStorage();
@@ -87,7 +87,7 @@ final class kj extends IntrusiveNode {
           }
           MusicPatchPcmStream.field_r.setProgress(param1, param0, param3, (byte) 45);
           if (param2 != -2958) {
-            kj.resetStaticState(93);
+            ProgressLookupRequest.resetStaticState(93);
           }
           SoftwareRasterizer.clearRaster();
           ByteStorage.a(true, (byte) -106);
@@ -107,7 +107,7 @@ final class kj extends IntrusiveNode {
         field_i = null;
     }
 
-    private kj() throws Throwable {
+    private ProgressLookupRequest() throws Throwable {
         throw new Error();
     }
 

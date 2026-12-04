@@ -478,7 +478,7 @@ final class AsyncUrlDownload implements Runnable {
           return NanoFrameTimer.field_m;
         }
         if (!DungeonGridDimensions.field_b.tryLoadAllGroups((byte) 59)) {
-          return kj.field_m + " - " + DungeonGridDimensions.field_b.getArchiveLoadPercent(100) + "%";
+          return ProgressLookupRequest.field_m + " - " + DungeonGridDimensions.field_b.getArchiveLoadPercent(100) + "%";
         }
         return DungeonBuilderScreen.field_K;
     }

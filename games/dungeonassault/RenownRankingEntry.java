@@ -15,7 +15,7 @@ final class RenownRankingEntry {
     static int field_d;
     static RgbSprite[] field_l;
 
-    final static boolean a(int[] param0, int param1) {
+    final static boolean pollIncomingGamePacket(int[] param0, int param1) {
         int var5_int = 0;
         int var6 = 0;
         RuntimeException stackIn_41_0 = null;
@@ -36,7 +36,7 @@ final class RenownRankingEntry {
           }
           if (param1 != -1) {
             var8 = (int[]) null;
-            RenownRankingEntry.a((int[]) null, -88);
+            RenownRankingEntry.pollIncomingGamePacket((int[]) null, -88);
           }
           var2_long = DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
           if (pm.field_p != 0 &&

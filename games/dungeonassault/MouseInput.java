@@ -23,7 +23,7 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         try {
           if (DungeonGridDimensions.field_f != null) {
             RaiderDetailsTooltip.field_m = 0;
-            ak.field_k = param0.getX();
+            AchievementSubmission.field_k = param0.getX();
             NetworkArchiveRequest.field_C = param0.getY();
             DungeonAssetInitialization.correctedCurrentTimeMillis(-2456);
             if (!javax.swing.SwingUtilities.isRightMouseButton(param0)) {

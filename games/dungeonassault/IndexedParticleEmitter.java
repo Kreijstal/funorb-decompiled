@@ -18,7 +18,7 @@ final class IndexedParticleEmitter {
     private int[] field_p;
     static String[] field_d;
     private int field_b;
-    static mj[] field_x;
+    static HighscorePlayerNameRecord[] field_x;
     private int field_a;
     private int field_B;
     static String field_r;
@@ -42,10 +42,10 @@ final class IndexedParticleEmitter {
           if (this.field_k[var3] <= 0) {
             param0--;
             if (0 <= param0) {
-              this.field_g[var3] = this.field_t + uj.a(this.field_o, 37, this.field_f);
-              this.field_i[var3] = this.field_j + uj.a(this.field_o, 37, this.field_B);
-              this.field_q[var3] = this.field_b + uj.a(this.field_o, 37, this.field_y);
-              this.field_p[var3] = this.field_A + uj.a(this.field_o, 37, this.field_z);
+              this.field_g[var3] = this.field_t + uj.nextBoundedRandomInt(this.field_o, 37, this.field_f);
+              this.field_i[var3] = this.field_j + uj.nextBoundedRandomInt(this.field_o, 37, this.field_B);
+              this.field_q[var3] = this.field_b + uj.nextBoundedRandomInt(this.field_o, 37, this.field_y);
+              this.field_p[var3] = this.field_A + uj.nextBoundedRandomInt(this.field_o, 37, this.field_z);
               this.field_k[var3] = 50;
             }
           } else {
@@ -310,13 +310,13 @@ final class IndexedParticleEmitter {
         int var0 = 0;
         field_s = "<col=FF0000>Lethal</col>";
         field_n = new QuickChatParameterType(15, 0, 1, 0);
-        field_x = new mj[255];
+        field_x = new HighscorePlayerNameRecord[255];
         field_r = "Found openly only in the courts of some of the more power-hungry human nobles, the dark spells of the necromancer grant her the ability to tackle a variety of situations.";
         field_e = "<%col_detect>Detect +2</col> in adjacent rooms.";
         field_d = new String[]{"Offering", "In a desperate barter with the spirits of his tribal elders, should the <%0> be about to die or be otherwise incapacitated, he can send another orc or goblin into the afterlife and gain another chance at life. (Multiple use)"};
         field_l = "Accept";
         for (var0 = 0; field_x.length > var0; var0++) {
-          field_x[var0] = new mj();
+          field_x[var0] = new HighscorePlayerNameRecord();
         }
         field_h = "RAIDER RECRUITMENT";
     }

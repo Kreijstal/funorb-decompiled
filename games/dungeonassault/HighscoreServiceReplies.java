@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ui {
+final class HighscoreServiceReplies {
     static int field_b;
     static int field_a;
 
@@ -10,7 +10,7 @@ final class ui {
         String var2;
         String var3;
         if (param1 != 19435) {
-          ui.a(65, -11);
+          HighscoreServiceReplies.a(65, -11);
         }
         var2 = DualLinkNode.field_m[param0];
         if (param0 == 10 && (g.field_Hb == 0 ||
@@ -33,7 +33,7 @@ final class ui {
         return var2;
     }
 
-    final static void a(int param0) {
+    final static void handleHighscoreServiceReply(int param0) {
         int var8_int = 0;
         int var19 = 0;
         int incrementValue$0 = 0;
@@ -43,8 +43,8 @@ final class ui {
         RuntimeException var1 = null;
         int var2 = 0;
         int var3 = 0;
-        fn var4 = null;
-        al var4_ref = null;
+        HighscoreSubmission var4 = null;
+        HighscoreLookupRequest var4_ref = null;
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -78,10 +78,10 @@ final class ui {
           var2 = var27.readUnsignedByte(true);
           if (var2 == 0) {
             var3 = var27.readUnsignedShort(param0 - 30592);
-            var4_ref = (al) (MusicPatchPcmStream.field_n.beginBackward(-24172));
+            var4_ref = (HighscoreLookupRequest) (MusicPatchPcmStream.field_n.beginBackward(-24172));
             while (var4_ref != null) {
               if (var3 != var4_ref.field_k) {
-                var4_ref = (al) (MusicPatchPcmStream.field_n.nextBackward(param0 ^ 30596));
+                var4_ref = (HighscoreLookupRequest) (MusicPatchPcmStream.field_n.nextBackward(param0 ^ 30596));
                 continue;
               }
               break;
@@ -174,10 +174,10 @@ final class ui {
           if (var2 == 1) {
             var3Lifetime1 = var27.readUnsignedShort(param0 - 30592);
             var27.readLong((byte) 68);
-            var4 = (fn) (cb.field_a.beginBackward(-24172));
+            var4 = (HighscoreSubmission) (HighscoreSubmissionQueue.field_a.beginBackward(-24172));
             while (var4 != null) {
               if (var3Lifetime1 != var4.field_r) {
-                var4 = (fn) (cb.field_a.nextBackward(4));
+                var4 = (HighscoreSubmission) (HighscoreSubmissionQueue.field_a.nextBackward(4));
                 continue;
               }
               break;
@@ -189,7 +189,7 @@ final class ui {
             AsyncUrlDownload.a(-96);
             return;
           }
-          LogoMeshMaterial.a((Throwable) null, 1, "HS1: " + ResizableModalDialog.l(192));
+          LogoMeshMaterial.reportClientError((Throwable) null, 1, "HS1: " + ResizableModalDialog.l(192));
           AsyncUrlDownload.a(-33);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

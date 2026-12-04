@@ -109,7 +109,7 @@ class DualLinkNode extends IntrusiveNode {
         DungeonTutorialPages.field_b[20] = SoundCache.a(-27711, new String[][]{DefaultTextWidgetRenderer.field_n, fj.field_a, TextTemplateBinding.field_a});
         DungeonTutorialPages.field_b[21] = SoundCache.a(-27711, new String[][]{rn.field_g});
         DungeonTutorialPages.field_b[22] = SoundCache.a(-27711, new String[][]{GameAppletShell.field_e});
-        DungeonTutorialPages.field_b[23] = SoundCache.a(-27711, new String[][]{ArchiveRequest.field_A, qd.field_e, BufferedSocket.field_k, ByteStorage.field_b});
+        DungeonTutorialPages.field_b[23] = SoundCache.a(-27711, new String[][]{ArchiveRequest.field_A, RaidPartySelectionState.field_e, BufferedSocket.field_k, ByteStorage.field_b});
         DungeonTutorialPages.field_b[24] = SoundCache.a(-27711, new String[][]{SocketArchiveNetworkClient.field_A});
         if (!(DungeonAssetInitialization.field_c <= 25)) {
           DungeonAssetInitialization.field_c = 0;
@@ -213,7 +213,7 @@ class DualLinkNode extends IntrusiveNode {
           if (param0 != -110) {
             return true;
           }
-          var4_int = uj.a(param1, 37, param3.length);
+          var4_int = uj.nextBoundedRandomInt(param1, 37, param3.length);
           stackIn_4_0 = mo.a(param2, param3[var4_int], param1, (byte) -74);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

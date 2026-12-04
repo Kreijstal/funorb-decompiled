@@ -134,7 +134,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
         if (param0 >= -91) {
           ResourceArchive var2 = (ResourceArchive) null;
-          DefaultTextWidgetRenderer.a((ResourceArchive) null, (ResourceArchive) null, 93, (byte) -9, 95);
+          DefaultTextWidgetRenderer.loadAlphaMaskFontById((ResourceArchive) null, (ResourceArchive) null, 93, (byte) -9, 95);
         }
         MenuSelectionInput.openMenuDialog(false, 4, -1);
     }
@@ -168,7 +168,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         }
     }
 
-    final static BinaryBitmapFont a(ResourceArchive param0, ResourceArchive param1, int param2, byte param3, int param4) {
+    final static BinaryBitmapFont loadAlphaMaskFontById(ResourceArchive param0, ResourceArchive param1, int param2, byte param3, int param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;
@@ -277,7 +277,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         try {
           if (param0 != 16) {
             var8 = (ResourceArchive) null;
-            DefaultTextWidgetRenderer.a((ResourceArchive) null, (ResourceArchive) null, 60, (byte) 22, -28);
+            DefaultTextWidgetRenderer.loadAlphaMaskFontById((ResourceArchive) null, (ResourceArchive) null, 60, (byte) 22, -28);
           }
           this.getTextLayout(-2, param4);
           stackIn_3_0 = param4.field_t.getTextOffsetAt(param2 - this.getTextOriginX(param4, (byte) 93, param3), -this.getTextOriginY((byte) -85, param1, param4) + param5, (byte) -118);
@@ -378,7 +378,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
         var14 = DungeonAssault.field_K;
         try {
           boolean decompiledFrameRemainder0 = true;
-          d.pushRasterClip(param5.field_q + param3, param7 + (param5.field_v + param5.field_s), param5.field_q + param3 + param5.field_x, param5.field_v + param7, false);
+          DungeonLocalizationResources.pushRasterClip(param5.field_q + param3, param7 + (param5.field_v + param5.field_s), param5.field_q + param3 + param5.field_x, param5.field_v + param7, false);
           var9_int = this.getTextAreaWidth(4, param5);
           var11 = 62 / ((param0 - 50) / 41);
           var10 = this.getTextAreaHeight(-106, param5);
@@ -473,7 +473,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
               stackIn_5_3 = var13.field_e[var7 + 1].field_m;
             }
             var12 = stackIn_4_0 + Math.min(stackIn_4_1, Math.min(stackIn_4_2, stackIn_5_3));
-            d.pushRasterClip(param0.field_q + param4, param0.field_v + param2 + param0.field_s, param0.field_q + param4 + param0.field_x, param2 + param0.field_v, false);
+            DungeonLocalizationResources.pushRasterClip(param0.field_q + param4, param0.field_v + param2 + param0.field_s, param0.field_q + param4 + param0.field_x, param2 + param0.field_v, false);
             LoginCredentials.field_a.drawThemeLine(var10, var12, var11, var10, this.field_j, true);
             CachedArchiveSource.c(true);
           }
@@ -729,7 +729,7 @@ class DefaultTextWidgetRenderer implements WidgetRenderer, TextWidgetRenderer {
             }
             var11 = var8.getLineIndexForTextOffset(0, var9);
             var12 = var8.getLineIndexForTextOffset(0, var10);
-            d.pushRasterClip(param1 + param3.field_q, param2 + param3.field_v + param3.field_s, param1 + param3.field_q + param3.field_x, param2 + param3.field_v, false);
+            DungeonLocalizationResources.pushRasterClip(param1 + param3.field_q, param2 + param3.field_v + param3.field_s, param1 + param3.field_q + param3.field_x, param2 + param3.field_v, false);
             for (var13 = var11; var13 <= var12; var13++) {
               var14 = var8.field_e[var13];
               if (var13 == var11) {

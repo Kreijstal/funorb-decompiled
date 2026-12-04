@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class d {
+final class DungeonLocalizationResources {
     static String field_b;
     static int field_e;
     static IndexedSprite[] field_c;
@@ -12,7 +12,7 @@ final class d {
 
     final static int measureFirstQuadrantAngle(int param0, int param1, int param2) {
         if (param0 >= -72) {
-          d.measureFirstQuadrantAngle(48, -124, 86);
+          DungeonLocalizationResources.measureFirstQuadrantAngle(48, -124, 86);
           if (param1 >= param2) {
             return FrameTimer.a((param2 << 16) / param1, -106);
           }
@@ -38,7 +38,7 @@ final class d {
         QuickChatPhraseDefinition var9 = null;
         var7 = DungeonAssault.field_K;
         if (param1 <= 40) {
-          d.pushRasterClip(-103, -28, 93, -59, false);
+          DungeonLocalizationResources.pushRasterClip(-103, -28, 93, -59, false);
         }
         var8 = IntHashTable.field_c;
         var3 = var8.readUnsignedByte(true);
@@ -89,7 +89,7 @@ final class d {
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
           var6 = (Exception) (Object) decompiledCaughtException;
-          LogoMeshMaterial.a((Throwable) ((Object) var6), 1, "CC1");
+          LogoMeshMaterial.reportClientError((Throwable) ((Object) var6), 1, "CC1");
           kp.field_a = null;
           AnimatedTooltipDisplay.field_t = null;
           return new ChatMessage(param0);

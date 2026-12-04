@@ -25,7 +25,7 @@ final class uo {
         field_b = null;
     }
 
-    final static boolean a(byte param0, String param1, String param2) {
+    final static boolean containsNameOrReverseWithoutUnderscores(byte param0, String param1, String param2) {
         String var3 = null;
         boolean stackIn_7_0 = false;
         RuntimeException stackIn_10_0 = null;
@@ -37,7 +37,7 @@ final class uo {
         RuntimeException var3_ref = null;
         try {
           if (param0 >= -41) {
-            uo.a(false, 29, true, -7, 35, false);
+            uo.createCachedResourceArchive(false, 29, true, -7, 35, false);
           }
           param1 = TextLineMetrics.replaceCharacter('_', param1, 3, "");
           var3 = sh.reverseText((byte) -121, param1);
@@ -85,7 +85,7 @@ final class uo {
         var13 = DungeonAssault.field_K;
         try {
           if (param0 != 256) {
-            uo.a(false, 117, false, -61, 4, ((boolean[]) (param3[1]))[6]);
+            uo.createCachedResourceArchive(false, 117, false, -61, 4, ((boolean[]) (param3[1]))[6]);
           }
           if (param4 < param1) {
             var5_int = (param1 + param4) / 2;
@@ -143,7 +143,7 @@ final class uo {
         throw new Error();
     }
 
-    final static ResourceArchive a(boolean param0, int param1, boolean param2, int param3, int param4, boolean param5) {
+    final static ResourceArchive createCachedResourceArchive(boolean param0, int param1, boolean param2, int param3, int param4, boolean param5) {
         try {
           Object var6 = null;
           Object var7 = null;

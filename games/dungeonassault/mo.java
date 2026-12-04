@@ -70,7 +70,7 @@ final class mo {
             if (0 >= var5) {
               return false;
             }
-            var6 = uj.a(param2, 37, var5);
+            var6 = uj.nextBoundedRandomInt(param2, 37, var5);
             var7 = param0[var6];
             if (DisplayNameAvailabilityCheck.field_g[var7].field_a != 0) {
               var5--;

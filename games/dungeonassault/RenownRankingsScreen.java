@@ -88,7 +88,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           return;
         }
         while (ProxySocketConnector.b((byte) 47)) {
-          if (mm.field_t == 13) {
+          if (ProgressUpdateRequest.field_t == 13) {
             DungeonImageButton.switchDungeonScreen(g.field_Hb, 0, g.field_Hb, false);
             continue;
           }
@@ -564,7 +564,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
           var7 = FullscreenFocusCanvas.a(0, (byte) -127, DungeonProfileState.field_d.field_N, ((RenownRankingEntry) (var2)).field_a);
           if (((RenownRankingEntry) (var2)).field_h > 0) {
             if (!(var7 > 0.0)) {
-              var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{DungeonRoomDefinitions.formatSignedTenths(((RenownRankingEntry) (var2)).field_h, (byte) -114)}, mi.field_c, 30496);
+              var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{DungeonRoomDefinitions.formatSignedTenths(((RenownRankingEntry) (var2)).field_h, (byte) -114)}, DungeonMusicAndMenuResources.field_c, 30496);
             } else {
               var12 = DungeonRoomDefinitions.formatSignedTenths((int)(1000.0 * var7), (byte) -112);
               var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{DungeonRoomDefinitions.formatSignedTenths(((RenownRankingEntry) (var2)).field_h, (byte) -112), var12, DungeonRoomDefinitions.formatSignedTenths(var4, (byte) -109)}, IntHashTable.field_a, 30496);
@@ -658,7 +658,7 @@ final class RenownRankingsScreen extends DungeonAssaultScreen {
         if (param3) {
           field_t = (String) null;
         }
-        return uo.a(param0, !param4 ? 0 : 1, param2, param1, 27847, false);
+        return uo.createCachedResourceArchive(param0, !param4 ? 0 : 1, param2, param1, 27847, false);
     }
 
     public static void clearStaticReferences(int param0) {

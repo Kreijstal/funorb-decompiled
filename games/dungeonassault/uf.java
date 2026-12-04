@@ -33,7 +33,7 @@ final class uf {
         ScaledAnimationFrameCache.field_m[61] = 27;
     }
 
-    final static void c(int param0) {
+    final static void clearMeshPriorityCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

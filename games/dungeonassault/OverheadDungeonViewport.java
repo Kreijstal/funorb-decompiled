@@ -13,7 +13,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
     static int field_g;
     private CombatState field_j;
 
-    final static void d(int param0) {
+    final static void compactMeshDepthBuckets(int param0) {
         RuntimeException runtimeException = null;
         int var1_int = 0;
         int var2 = 0;
@@ -139,7 +139,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
             }
             try {
               var2 = new java.net.URL(param1.getCodeBase(), "subscribe.ws");
-              param1.getAppletContext().showDocument(RadialSelectorWidget.a((byte) 124, var2, param1), "_top");
+              param1.getAppletContext().showDocument(RadialSelectorWidget.applyAppletContextToNavigationUrl((byte) 124, var2, param1), "_top");
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var2_ref = (Exception) (Object) decompiledCaughtException;
@@ -327,7 +327,7 @@ final class OverheadDungeonViewport implements DungeonViewport {
                 if (this.field_j != null) {
                   var11 = this.field_j.field_h[var6];
                 } else {
-                  var11 = qj.field_c[var6];
+                  var11 = DungeonRoomPreviewState.field_c[var6];
                   if (var11 == null) {
                     var11 = DungeonProfileState.field_d.field_L[var6];
                   }

@@ -48,7 +48,7 @@ final class IntroSlideshow {
         AgeValidator.field_s = true;
         MenuScreen.field_t = true;
         IndexedParticleEmitter.field_w.closeAllDialogs(1);
-        DungeonRoomDefinitions.a(23321, ProxySocketConnector.field_o, false);
+        DungeonRoomDefinitions.showLoginProgressDialog(23321, ProxySocketConnector.field_o, false);
     }
 
     private final int initializeSlideshowTimeline(RgbSprite[] param0, RgbSprite[] param1, int[] param2, BitmapFont param3, int param4, String[] param5, int param6) {
@@ -115,14 +115,14 @@ final class IntroSlideshow {
             var13 = param1[var11].field_v << 4;
             var14 = var12 / 2;
             var15 = var13 / 2;
-            this.field_c[var11] = -1024 + uj.a(var9, 37, 2048);
-            this.field_n[var11] = 6000 + uj.a(var9, IntrusiveDeque.bitwiseXor(param6, 2085), 2048);
+            this.field_c[var11] = -1024 + uj.nextBoundedRandomInt(var9, 37, 2048);
+            this.field_n[var11] = 6000 + uj.nextBoundedRandomInt(var9, IntrusiveDeque.bitwiseXor(param6, 2085), 2048);
             this.field_A[var11] = -var14 / 2;
             this.field_y[var11] = -var15 / 2;
             this.field_j[var11] = -(var14 * this.field_n[var11]) >> 12;
             this.field_q[var11] = -(var15 * this.field_n[var11]) >> 12;
-            this.field_h[var11] = -1024 + uj.a(var9, 37, 2048);
-            this.field_s[var11] = uj.a(var9, 37, 2048) + 6000;
+            this.field_h[var11] = -1024 + uj.nextBoundedRandomInt(var9, 37, 2048);
+            this.field_s[var11] = uj.nextBoundedRandomInt(var9, 37, 2048) + 6000;
             this.field_e[var11] = -var14 / 4;
             this.field_m[var11] = -var15 / 4;
             this.field_f[var11] = -(var14 * this.field_n[var11]) >> 12;
@@ -252,7 +252,7 @@ final class IntroSlideshow {
                   } else {
                     stackIn_25_5 = 0;
                   }
-                  sn.a(stackIn_21_0, stackIn_24_1, stackIn_24_2, stackIn_24_3, stackIn_24_4 - stackIn_25_5 - this.field_o.field_H, var8 + 22);
+                  DungeonFrameDrawing.drawNineSliceFrame(stackIn_21_0, stackIn_24_1, stackIn_24_2, stackIn_24_3, stackIn_24_4 - stackIn_25_5 - this.field_o.field_H, var8 + 22);
                 }
                 this.field_o.drawParagraph(this.field_t[var2], 12, 415, 616, 60, 16777215, 0, 1, 1, var7);
               }

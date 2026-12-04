@@ -299,7 +299,7 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         this.synchronizeScrollLayout(95);
     }
 
-    final static void a(boolean param0, CipherPacketBuffer param1) {
+    final static void writeReflectionCheckReplies(boolean param0, CipherPacketBuffer param1) {
         try {
           int var5 = 0;
           int var10_int = 0;
@@ -512,8 +512,8 @@ final class ScrollableWidgetContainer extends DungeonWidgetContainer {
         if (param3 >= -67) {
           field_P = -4;
         }
-        if (null != qj.field_c[param2]) {
-          var5 = qj.field_c[param2].field_a;
+        if (null != DungeonRoomPreviewState.field_c[param2]) {
+          var5 = DungeonRoomPreviewState.field_c[param2].field_a;
         }
         if (DungeonRoomDefinitions.field_i[var5].field_g == 2) {
           var6 = AccountCreationResultPanel.a((byte) -70, var5);

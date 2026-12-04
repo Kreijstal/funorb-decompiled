@@ -66,7 +66,7 @@ final class NodeHashTableIterator implements Iterator {
               }
             }
           }
-          stackIn_16_0 = sn.field_b;
+          stackIn_16_0 = DungeonFrameDrawing.field_b;
           stackIn_17_1 = !(DungeonProfileState.field_d.field_s < DungeonRoomType.field_s);
           stackIn_16_0.field_w = stackIn_17_1;
           PlayerDungeonProfile.refreshRaiderStatusIndicators(true);

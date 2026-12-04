@@ -66,7 +66,7 @@ final class jm {
           }
           if (null != param0.field_i) {
           }
-          ul.a(param0, -440);
+          ChatHistory.appendBoundedChatHistory(param0, -440);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -130,7 +130,7 @@ final class jm {
 
     final static void a(boolean param0) {
         ArchiveNetworkClient.field_e = null;
-        td.field_a = null;
+        AccountCreationFlow.field_a = null;
         if (param0) {
           ChatMessage var2 = (ChatMessage) null;
           jm.a((ChatMessage) null, (byte) -11);

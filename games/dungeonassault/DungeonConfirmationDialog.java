@@ -30,7 +30,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
     final static void a(int param0, String param1) {
         try {
           DungeonTileState.setPendingLoginPlayerName(param1, 14);
-          DungeonRoomDefinitions.a(23321, sl.field_a, false);
+          DungeonRoomDefinitions.showLoginProgressDialog(23321, sl.field_a, false);
           if (param0 >= -1) {
             DungeonConfirmationDialog.d(79);
           }
@@ -52,7 +52,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
         int var9 = 0;
         int[] var10 = null;
         int[] var11 = null;
-        ak var12 = null;
+        AchievementSubmission var12 = null;
         pe var13 = null;
         pe var14 = null;
         CipherPacketBuffer var15 = null;
@@ -62,7 +62,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
           var3 = -99 % ((72 - param0) / 50);
           var2 = var15.readUnsignedByte(true);
           if (var2 == 0) {
-            var11 = IntrusiveNodeHashTable.b(-1);
+            var11 = IntrusiveNodeHashTable.createEightSlotWorkArray(-1);
             var4 = var11;
             var10 = var11;
             var5 = var10;
@@ -80,7 +80,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
             return;
           }
           if (1 == var2) {
-            var12 = (ak) (InsetIconLabelRenderer.field_j.beginBackward(-24172));
+            var12 = (AchievementSubmission) (InsetIconLabelRenderer.field_j.beginBackward(-24172));
             if (var12 != null) {
               var12.unlink(false);
               return;
@@ -89,7 +89,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
             return;
           }
           if (var2 != 2) {
-            LogoMeshMaterial.a((Throwable) null, 1, "A1: " + ResizableModalDialog.l(192));
+            LogoMeshMaterial.reportClientError((Throwable) null, 1, "A1: " + ResizableModalDialog.l(192));
             AsyncUrlDownload.a(-16);
             return;
           }
@@ -98,7 +98,7 @@ final class DungeonConfirmationDialog extends DungeonModalDialog {
             AsyncUrlDownload.a(-43);
             return;
           }
-          IntrusiveNodeHashTable.b(-1);
+          IntrusiveNodeHashTable.createEightSlotWorkArray(-1);
           var14.unlink(false);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

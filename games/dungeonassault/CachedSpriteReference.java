@@ -71,7 +71,7 @@ final class CachedSpriteReference {
               return true;
             }
           }
-          var2Lifetime1 = ul.field_c;
+          var2Lifetime1 = ChatHistory.field_c;
           for (var3Lifetime1 = 0; var2Lifetime1.length > var3Lifetime1; var3Lifetime1++) {
             var4Lifetime1 = var2Lifetime1[var3Lifetime1];
             if (param1 == var4Lifetime1) {

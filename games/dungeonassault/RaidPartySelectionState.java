@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qd {
+final class RaidPartySelectionState {
     static RgbSprite field_d;
     static boolean[] field_c;
     static String field_a;
@@ -15,7 +15,7 @@ final class qd {
         QuickChatParameterType[] var5;
         var4 = DungeonAssault.field_K;
         if (param0 <= 75) {
-          qd.a(12, 55, 102);
+          RaidPartySelectionState.a(12, 55, 102);
         }
         var5 = QuickChatParameterType.listQuickChatParameterTypes(65280);
         var2 = var5;
@@ -31,12 +31,12 @@ final class qd {
         if (param3 != -31) {
           field_e = (String[]) null;
         }
-        return uo.a(param0, param4, param1, param2, 27847, false);
+        return uo.createCachedResourceArchive(param0, param4, param1, param2, 27847, false);
     }
 
     public static void clearStaticReferences(boolean param0) {
         if (!param0) {
-          qd.a(-11, -87, -69);
+          RaidPartySelectionState.a(-11, -87, -69);
         }
         field_a = null;
         field_e = null;
@@ -48,7 +48,7 @@ final class qd {
     final static int a(int param0, int param1, int param2) {
         int var3 = TextLineMetrics.field_f[param2][param0];
         if (param1 != 380) {
-          qd.a(false, false, 41, (byte) -8, 52);
+          RaidPartySelectionState.a(false, false, 41, (byte) -8, 52);
         }
         if (ke.a(param1 ^ 280, var3)) {
           return 380;

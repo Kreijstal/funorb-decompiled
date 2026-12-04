@@ -40,7 +40,7 @@ final class WidgetStyle {
         int var7 = 0;
         WidgetStyle var8 = null;
         try {
-          sn.a(param0 ^ 116, param1.field_s, this.field_e, param1.field_q + param3, param1.field_v + param2, param1.field_x);
+          DungeonFrameDrawing.drawNineSliceFrame(param0 ^ 116, param1.field_s, this.field_e, param1.field_q + param3, param1.field_v + param2, param1.field_x);
           if (this.field_d != null) {
             var6_int = param3 + (param1.field_q + this.field_j);
             var7 = this.field_k + (param2 + param1.field_v);
@@ -139,7 +139,7 @@ final class WidgetStyle {
         return this;
     }
 
-    final static void a(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void defineMenuPageLayout(int[] param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         try {
           TextLineMetrics.field_f[param2] = param0;
           TextLineMetrics.field_b[param2] = param1;

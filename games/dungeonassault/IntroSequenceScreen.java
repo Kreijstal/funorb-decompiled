@@ -176,7 +176,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
           return;
         }
         while (ProxySocketConnector.b((byte) 47)) {
-          if (mm.field_t != 13) {
+          if (ProgressUpdateRequest.field_t != 13) {
             continue;
           }
           this.finishIntroSequence(false, 4096);

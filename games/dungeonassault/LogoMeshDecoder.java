@@ -25,7 +25,7 @@ final class LogoMeshDecoder {
             LogoMeshDecoder.setChatHuffmanCodec((byte) 115, (HuffmanDecoder) null);
           }
           for (var1_int = 0; var1_int < 49; var1_int++) {
-            var2 = qj.field_c[var1_int];
+            var2 = DungeonRoomPreviewState.field_c[var1_int];
             if (var2 != null) {
               var2.field_f = DungeonAssaultScreen.createRoomStatAndStatusIndicators(var2, false, false, 0);
             }

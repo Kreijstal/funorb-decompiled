@@ -217,7 +217,7 @@ final class StrongCacheEntry extends WeightedCacheEntry {
             }
             break;
           }
-          ClientException.a(stackIn_62_0, stackIn_62_1, (byte) -84, param3, param4);
+          ClientException.bucketVisibleMeshFacesByDepth(stackIn_62_0, stackIn_62_1, (byte) -84, param3, param4);
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

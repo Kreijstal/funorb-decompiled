@@ -12,7 +12,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
     final static void a(String param0, byte param1) {
         try {
           jj.field_d = param0;
-          sn.a(93, 12);
+          DungeonFrameDrawing.a(93, 12);
           if (param1 != 58) {
             MasteryOrbWidget.f(87);
           }
@@ -351,7 +351,7 @@ final class MasteryOrbWidget extends DungeonImageButton {
         this.field_N = CheckboxWidget.a(16, this.field_H, 16711680, (byte) -18);
     }
 
-    final static String a(String param0, ResourceArchive param1, String param2, byte param3) {
+    final static String formatArchiveLoadingStatus(String param0, ResourceArchive param1, String param2, byte param3) {
         RuntimeException var4 = null;
         String stackIn_2_0 = null;
         String stackIn_5_0 = null;

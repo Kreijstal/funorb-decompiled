@@ -69,7 +69,7 @@ final class DialogMessagePane extends DequeWidgetContainer implements WidgetActi
             }
             var7 = this.field_N[var6_int];
             if (var7 != -1) {
-              sn.a(73, this.field_N[var6_int]);
+              DungeonFrameDrawing.a(73, this.field_N[var6_int]);
             } else {
               this.field_L.closeDialog((byte) 85);
             }

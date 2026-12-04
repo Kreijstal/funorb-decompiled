@@ -924,8 +924,8 @@ final class IsometricDungeonViewport implements DungeonViewport {
           boolean decompiledSharedTail0 = (null != this.field_h);
           if (!decompiledSharedTail0) {
             var7 = DungeonProfileState.field_d.field_L[param2];
-            if (qj.field_c[param2] != null) {
-              var7 = qj.field_c[param2];
+            if (DungeonRoomPreviewState.field_c[param2] != null) {
+              var7 = DungeonRoomPreviewState.field_c[param2];
             }
             var5_int = var7.field_a;
             var6 = 1;
@@ -1020,7 +1020,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
                   var8Lifetime1 = 0;
                   while (var8Lifetime1 < var7_array.length) {
                     var9_intLifetime1 = var7_array[var8Lifetime1];
-                    sn.field_c[var9_intLifetime1].draw(param0, param1);
+                    DungeonFrameDrawing.field_c[var9_intLifetime1].draw(param0, param1);
                     var8Lifetime1++;
                     if (var10 != 0) {
                       decompiledFrameCompleted1 = false;

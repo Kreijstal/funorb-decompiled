@@ -45,7 +45,7 @@ final class DungeonSoundEffectPlayback extends IntrusiveNode {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 == 31) {
-            stackIn_4_0 = ua.a((byte) 122, false, param1);
+            stackIn_4_0 = ua.isValidDisplayName((byte) 122, false, param1);
             return stackIn_4_0;
           }
           return true;

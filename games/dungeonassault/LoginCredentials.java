@@ -14,7 +14,7 @@ abstract class LoginCredentials {
     static String field_k;
     static String field_j;
 
-    final static void a(int param0, int param1, al param2) {
+    final static void writeHighscoreLookupPacket(int param0, int param1, HighscoreLookupRequest param2) {
         CipherPacketBuffer var3 = null;
         RuntimeException var3_ref = null;
         RuntimeException stackIn_5_0 = null;
@@ -59,7 +59,7 @@ abstract class LoginCredentials {
           if (param0 >= -119) {
             LoginCredentials.a(true);
           }
-          stackIn_3_0 = mm.parseIntInRadix(param1, true, param2, 3703);
+          stackIn_3_0 = ProgressUpdateRequest.parseIntInRadix(param1, true, param2, 3703);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -88,8 +88,8 @@ abstract class LoginCredentials {
           field_h = null;
           return;
         }
-        al var2 = (al) null;
-        LoginCredentials.a(110, 75, (al) null);
+        HighscoreLookupRequest var2 = (HighscoreLookupRequest) null;
+        LoginCredentials.writeHighscoreLookupPacket(110, 75, (HighscoreLookupRequest) null);
         field_j = null;
         field_h = null;
     }

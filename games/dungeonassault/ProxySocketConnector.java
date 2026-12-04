@@ -22,7 +22,7 @@ final class ProxySocketConnector extends SocketConnector {
         DialControlRenderer.field_l = null;
         hc.field_b = 0;
         RaiderDefinition.field_f = null;
-        ui.field_a = 0;
+        HighscoreServiceReplies.field_a = 0;
         FindDragonDialog.field_p = -1;
         ArchiveLoadStep.field_l = null;
         MultiStateSpriteButton.field_K = new IntrusiveDeque();
@@ -331,7 +331,7 @@ final class ProxySocketConnector extends SocketConnector {
           if (ArchiveSourceManager.field_i == CombatState.field_x) {
             return false;
           }
-          mm.field_t = StandardContentDialog.field_Db[ArchiveSourceManager.field_i];
+          ProgressUpdateRequest.field_t = StandardContentDialog.field_Db[ArchiveSourceManager.field_i];
           ob.field_Yb = ClientException.field_a[ArchiveSourceManager.field_i];
           ArchiveSourceManager.field_i = 127 & ArchiveSourceManager.field_i + 1;
           if (param0 != 47) {

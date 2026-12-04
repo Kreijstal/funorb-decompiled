@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ak extends IntrusiveNode {
+final class AchievementSubmission extends IntrusiveNode {
     static int field_n;
     int field_s;
     int field_r;
@@ -25,7 +25,7 @@ final class ak extends IntrusiveNode {
         field_p = null;
     }
 
-    private ak() throws Throwable {
+    private AchievementSubmission() throws Throwable {
         throw new Error();
     }
 

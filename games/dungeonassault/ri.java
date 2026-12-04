@@ -125,7 +125,7 @@ final class ri {
             var3 = (String) null;
             ri.requestDragonSearch((String) null, 93);
           }
-          stackIn_3_0 = mm.parseIntInRadix(param1, true, 10, 3703);
+          stackIn_3_0 = ProgressUpdateRequest.parseIntInRadix(param1, true, 10, 3703);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;
@@ -143,7 +143,7 @@ final class ri {
 
     static {
         field_c = "Raider attacks.";
-        field_a = IntrusiveNodeHashTable.b(-1);
+        field_a = IntrusiveNodeHashTable.createEightSlotWorkArray(-1);
         int[] var1 = field_a;
         var1[0] = mp.bitwiseOr(var1[0], 67108864);
         int[] var2 = field_a;

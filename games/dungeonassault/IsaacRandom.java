@@ -193,7 +193,7 @@ final class IsaacRandom {
         return;
     }
 
-    final static RgbSprite a(byte param0) {
+    final static RgbSprite buildFirstDecodedOpaqueSprite(byte param0) {
         int var4_int = 0;
         int var5 = DungeonAssault.field_K;
         int var1 = jc.field_f[0] * DialControlRenderer.field_k[0];

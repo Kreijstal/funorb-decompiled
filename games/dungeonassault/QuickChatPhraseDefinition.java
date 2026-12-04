@@ -205,7 +205,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
                 this.field_B = new int[var4_int][];
                 for (var5 = 0; var5 < var4_int; var5++) {
                   var6 = param0.readUnsignedShort(0);
-                  var7 = qd.findQuickChatParameterType(96, var6);
+                  var7 = RaidPartySelectionState.findQuickChatParameterType(96, var6);
                   if (var7 != null) {
                     this.field_E[var5] = var6;
                     array$0 = new int[var7.field_a];
@@ -256,7 +256,7 @@ final class QuickChatPhraseDefinition extends DualLinkNode {
               if (!MenuScreen.field_t) {
                 param2 = RaidPartySelectionDialog.field_s;
               } else {
-                param2 = d.field_b;
+                param2 = DungeonLocalizationResources.field_b;
               }
               wo.field_e.setAccountAndClearPassword(-12349, DiskArchiveRequest.field_C);
             }

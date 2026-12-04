@@ -7,7 +7,7 @@ final class TextTooltip extends DungeonTooltip {
     static RgbSprite field_f;
     private String field_e;
 
-    final static LoginCredentials a(int param0, boolean param1, String param2, String param3) {
+    final static LoginCredentials createLoginCredentialsFromText(int param0, boolean param1, String param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
@@ -53,7 +53,7 @@ final class TextTooltip extends DungeonTooltip {
         }
     }
 
-    final static String a(CharSequence param0, int param1) {
+    final static String normalizeRegistrationPassword(CharSequence param0, int param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         char[] var3 = null;
@@ -116,7 +116,7 @@ final class TextTooltip extends DungeonTooltip {
     public static void clearTextTooltipStatics(int param0) {
         if (param0 != -21) {
           String var2 = (String) null;
-          TextTooltip.a(94, true, (String) null, (String) null);
+          TextTooltip.createLoginCredentialsFromText(94, true, (String) null, (String) null);
         }
         field_f = null;
     }

@@ -339,7 +339,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           var2 = Integer.parseInt(this.field_S.field_w);
         } catch (NumberFormatException numberFormatException) {
         }
-        return td.a(this.field_K.field_w, this.field_T.field_E, true, this.field_R.field_w, this, var2, this.field_O.field_w);
+        return AccountCreationFlow.beginAccountCreation(this.field_K.field_w, this.field_T.field_E, true, this.field_R.field_w, this, var2, this.field_O.field_w);
     }
 
     final static void a(int param0, String param1) {
@@ -392,14 +392,14 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         int[] var8 = null;
         var6 = DungeonAssault.field_K;
         try {
-          var1_int = sn.field_c.length;
+          var1_int = DungeonFrameDrawing.field_c.length;
           FullscreenNoticeType.field_b = new int[var1_int];
           IntroSequenceScreen.field_w = new int[var1_int];
           for (var2 = 0; var2 < var1_int; var2++) {
-            var8 = sn.field_c[var2].field_B;
+            var8 = DungeonFrameDrawing.field_c[var2].field_B;
             var7 = var8;
             var3_ref_int__ = var7;
-            var4 = sn.field_c[var2].field_y;
+            var4 = DungeonFrameDrawing.field_c[var2].field_y;
             for (var5 = -1 + var8.length; 0 <= var5; var5--) {
               if (var8[var5] != 16776960) {
                 continue;
@@ -410,8 +410,8 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
             var3_ref_int__[-1 + var5] = 0;
             var3_ref_int__[-var4 + var5] = 0;
             var3_ref_int__[-1 - var4 + var5] = 0;
-            IntroSequenceScreen.field_w[var2] = sn.field_c[var2].field_w + var5 / var4 - 1;
-            FullscreenNoticeType.field_b[var2] = -1 + var5 % var4 + sn.field_c[var2].field_A;
+            IntroSequenceScreen.field_w[var2] = DungeonFrameDrawing.field_c[var2].field_w + var5 / var4 - 1;
+            FullscreenNoticeType.field_b[var2] = -1 + var5 % var4 + DungeonFrameDrawing.field_c[var2].field_A;
           }
           var3 = -33 / ((param0 + 41) / 61);
           return;
@@ -472,7 +472,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         var3 = var3 + this.addLabeledField(3, mp.field_b, this.field_O, var3, 170);
         var3 = var3 + (this.addLabeledFieldWithValidationMessage(-96, var3, RaiderTypeDefinitions.field_a, "", 170, this.field_U, 20) + 5);
         var3 = var3 + this.addLabeledField(3, RaidPartySelectionDialog.field_r, this.field_K, var3, 170);
-        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(qj.field_a, this.field_L, -126, td.field_b, 170, var3));
+        var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(DungeonRoomPreviewState.field_a, this.field_L, -126, AccountCreationFlow.field_b, 170, var3));
         var3 = var3 + (5 + this.addLabeledFieldWithDefaultValidationMessage(WeightedCacheEntry.field_B, this.field_R, -123, StateStyledWidget.field_z, 170, var3));
         var3 = var3 + this.addLabeledFieldWithValidationIcon(ScaledAnimationFrameCache.field_o, 170, var3, this.field_S, 3);
         LabeledWidgetContainer var4 = new LabeledWidgetContainer(46, var3, -90 + this.field_x, 25, this.field_T, true, this.field_x - 120, 5, ta.field_e, 11579568, SaveChangesDialog.field_q);

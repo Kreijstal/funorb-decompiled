@@ -466,7 +466,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
           mp.a(param2, TextLinkRenderer.field_e, -128, 48, 1);
           for (var4 = 0; var4 < 49; var4++) {
             regionExit1: {
-              if (uj.a(param2, 37, 5) == 0 &&
+              if (uj.nextBoundedRandomInt(param2, 37, 5) == 0 &&
                 DisplayNameAvailabilityCheck.field_g[var4].field_a == 0) {
                 var5 = QuickChatPhraseDefinition.a(IntegerListNode.field_o, var4, (byte) 121);
                 var12 = var5;
@@ -488,12 +488,12 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
                       break;
                   }
                 }
-                if (uj.a(param2, 37, 2) != 0) {
+                if (uj.nextBoundedRandomInt(param2, 37, 2) != 0) {
                   var6 = TextLinkRenderer.field_e;
                 } else {
                   var6 = CachedSpriteReference.field_d;
                 }
-                DisplayNameAvailabilityCheck.field_g[var4] = new DungeonTileState(var6[uj.a(param2, 37, var6.length)]);
+                DisplayNameAvailabilityCheck.field_g[var4] = new DungeonTileState(var6[uj.nextBoundedRandomInt(param2, 37, var6.length)]);
               }
             }
           }
@@ -531,7 +531,7 @@ abstract class SingleChildWidgetContainer extends UiWidget implements WidgetCont
         this.layoutChild((byte) -95);
     }
 
-    final static RgbSprite[] a(String param0, String param1, int param2, ResourceArchive param3) {
+    final static RgbSprite[] loadRgbSpriteFramesByName(String param0, String param1, int param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;

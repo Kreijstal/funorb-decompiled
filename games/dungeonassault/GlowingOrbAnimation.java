@@ -272,7 +272,7 @@ final class GlowingOrbAnimation {
                 RaidEncounterDialog.a(var6_intLifetime1, (byte) -66, SecondaryNodeDeque.field_g, RegistrationAgreementPane.field_P, TextTemplateVariables.field_g, SectorCacheStore.field_e);
               }
             }
-            kj.a(var5, 0);
+            ProgressLookupRequest.a(var5, 0);
             var6 = new String[2][var5];
             var19 = new int[2][var5 * 4];
             var8 = SoundCache.field_d;

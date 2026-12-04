@@ -28,17 +28,17 @@ final class RaiderTypeImageButton extends DungeonImageButton {
             return 4096;
           }
           if (param1 >= 0) {
-            return -d.measureFirstQuadrantAngle(-81, -param0, param1) + 4096;
+            return -DungeonLocalizationResources.measureFirstQuadrantAngle(-81, -param0, param1) + 4096;
           }
-          return d.measureFirstQuadrantAngle(-89, -param0, -param1) - 4096;
+          return DungeonLocalizationResources.measureFirstQuadrantAngle(-89, -param0, -param1) - 4096;
         }
         if (0 == param1) {
           return 0;
         }
         if (param1 >= 0) {
-          return d.measureFirstQuadrantAngle(-103, param0, param1);
+          return DungeonLocalizationResources.measureFirstQuadrantAngle(-103, param0, param1);
         }
-        return -d.measureFirstQuadrantAngle(-120, param0, -param1);
+        return -DungeonLocalizationResources.measureFirstQuadrantAngle(-120, param0, -param1);
     }
 
     RaiderTypeImageButton(int param0, int param1, RaiderDefinition param2) {

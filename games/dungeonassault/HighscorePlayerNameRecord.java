@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mj {
+final class HighscorePlayerNameRecord {
     String field_d;
     String field_a;
     static int field_g;
@@ -37,7 +37,7 @@ final class mj {
         }
     }
 
-    final static boolean a(String param0, byte param1) {
+    final static boolean isFriendByName(String param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;

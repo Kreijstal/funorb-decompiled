@@ -179,7 +179,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                     }
                     if (decompiledFrameCompleted0) {
                       var4 = var2.substring(6, var3);
-                      if (ResizableModalDialog.a((CharSequence) ((Object) var4), 10) &&
+                      if (ResizableModalDialog.isSignedDecimalInteger((CharSequence) ((Object) var4), 10) &&
                         !(ri.parseSignedDecimalInt((byte) 96, (CharSequence) ((Object) var4)) >= 10)) {
                         this.showErrorPage((byte) -112, "wrongjava");
                         decompiledFrameRemainder3 = (var5 != 0);
@@ -237,7 +237,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
                   }
                 }
                 WeightedLruCache.recordMaximumHeapMegabytes(116);
-                this.d((byte) 114);
+                this.recreateGameCanvas((byte) 114);
                 TextTemplateBinding.field_h = ViewportSizingController.createAwtRasterBuffer(-1, (java.awt.Component) ((Object) AwtRasterBuffer.field_h), DualLinkDeque.field_d, WeightedLruCache.field_d);
                 this.initializeGame((byte) -80);
                 DungeonSoundEffectPlayback.field_o = LoginRequestType.createFrameTimer((byte) 108);
@@ -270,7 +270,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter1) {
               decompiledCaughtException = decompiledCaughtParameter1;
               var1 = decompiledCaughtException;
-              LogoMeshMaterial.a((Throwable) (var1), 1, (String) null);
+              LogoMeshMaterial.reportClientError((Throwable) (var1), 1, (String) null);
               this.showErrorPage((byte) -112, "crash");
             }
             this.shutdownApplet((byte) 116, true);
@@ -414,7 +414,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
         }
     }
 
-    final synchronized void d(byte param0) {
+    final synchronized void recreateGameCanvas(byte param0) {
         Object var2 = null;
         java.awt.Insets var3 = null;
         int var4 = 0;
@@ -853,7 +853,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
             } catch (java.lang.Throwable decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
               var8_ref = decompiledCaughtException;
-              LogoMeshMaterial.a(var8_ref, 1, (String) null);
+              LogoMeshMaterial.reportClientError(var8_ref, 1, (String) null);
               this.showErrorPage((byte) -112, "crash");
             }
             return;

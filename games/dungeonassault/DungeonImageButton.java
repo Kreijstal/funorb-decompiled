@@ -303,7 +303,7 @@ class DungeonImageButton extends DungeonWidget {
           if (!param1) {
             field_G = (SpriteFrameSkin) null;
           }
-          var2_int = uj.a(param0, 37, RaiderDefinition.field_j);
+          var2_int = uj.nextBoundedRandomInt(param0, 37, RaiderDefinition.field_j);
           var3 = ProxyAuthenticationRequiredException.field_e[var2_int];
           fieldTemp$1 = RaiderDefinition.field_j - 1;
           RaiderDefinition.field_j = RaiderDefinition.field_j - 1;

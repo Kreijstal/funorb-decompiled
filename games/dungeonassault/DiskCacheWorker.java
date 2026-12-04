@@ -292,7 +292,7 @@ final class DiskCacheWorker implements Runnable {
               decompiledCaughtException = decompiledCaughtParameter1;
               var2_ref = (Exception) (Object) decompiledCaughtException;
               var6 = (String) null;
-              LogoMeshMaterial.a((Throwable) ((Object) var2_ref), 1, (String) null);
+              LogoMeshMaterial.reportClientError((Throwable) ((Object) var2_ref), 1, (String) null);
               decompiledRegionSelector1 = 0;
             }
             if (decompiledRegionSelector1 != 0) {

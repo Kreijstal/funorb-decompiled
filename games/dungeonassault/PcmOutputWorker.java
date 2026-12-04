@@ -15,7 +15,7 @@ final class PcmOutputWorker implements Runnable {
 
     public static void clearStaticReferences(boolean param0) {
         if (param0) {
-          PcmOutputWorker.b(89);
+          PcmOutputWorker.getVisibleTooltipText(89);
         }
         field_c = null;
         field_b = null;
@@ -23,7 +23,7 @@ final class PcmOutputWorker implements Runnable {
         field_f = null;
     }
 
-    final static String b(int param0) {
+    final static String getVisibleTooltipText(int param0) {
         if (param0 != 1) {
           field_e = (NormalMappedSprite) null;
         }
@@ -211,7 +211,7 @@ final class PcmOutputWorker implements Runnable {
           }
         } catch (Exception exception) {
           String var6 = (String) null;
-          LogoMeshMaterial.a((Throwable) ((Object) exception), 1, (String) null);
+          LogoMeshMaterial.reportClientError((Throwable) ((Object) exception), 1, (String) null);
         } finally {
           this.field_d = false;
         }

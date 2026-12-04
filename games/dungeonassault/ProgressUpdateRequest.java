@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class mm extends IntrusiveNode {
+final class ProgressUpdateRequest extends IntrusiveNode {
     int field_r;
     static int field_t;
     static int field_q;
@@ -28,7 +28,7 @@ final class mm extends IntrusiveNode {
           var2 = new RenownRankingEntry();
           if (param1) {
             var3 = (PacketBuffer) null;
-            mm.a((PacketBuffer) null, false);
+            ProgressUpdateRequest.a((PacketBuffer) null, false);
           }
           var2.readRenownRankingEntry(param0, -1);
           stackIn_3_0 = var2;
@@ -55,13 +55,13 @@ final class mm extends IntrusiveNode {
           return;
         }
         PacketBuffer var2 = (PacketBuffer) null;
-        mm.a((PacketBuffer) null, false);
+        ProgressUpdateRequest.a((PacketBuffer) null, false);
         field_m = null;
         field_j = null;
         field_s = null;
     }
 
-    private mm() throws Throwable {
+    private ProgressUpdateRequest() throws Throwable {
         throw new Error();
     }
 
@@ -91,7 +91,7 @@ final class mm extends IntrusiveNode {
             var7 = param0.length();
             if (param3 != 3703) {
               var12 = (PacketBuffer) null;
-              mm.a((PacketBuffer) null, false);
+              ProgressUpdateRequest.a((PacketBuffer) null, false);
             }
             for (var8 = 0; var7 > var8; var8++) {
               boolean decompiledFrameRemainder0 = true;

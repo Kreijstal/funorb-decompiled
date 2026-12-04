@@ -42,7 +42,7 @@ final class SocketArchiveNetworkClient extends ArchiveNetworkClient {
         this.field_j = (byte)(int)(1.0 + 255.0 * Math.random());
     }
 
-    final static boolean c(byte param0) {
+    final static boolean hasOptedInToAccountEmails(byte param0) {
         if (param0 >= -10) {
           return true;
         }

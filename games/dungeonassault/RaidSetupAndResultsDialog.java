@@ -337,7 +337,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         this.field_o.startAnimation(ConfirmedEmailAvailabilityValidator.field_n, SocialContactNode.field_Lb, -10872);
         this.field_A = 0;
         if (param0 == 2) {
-          this.showRaidResultMessage(true, 16711680, al.field_n);
+          this.showRaidResultMessage(true, 16711680, HighscoreLookupRequest.field_n);
           return;
         }
     }
@@ -421,7 +421,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
           ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
           QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
           QuickChatParameterType.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
-          SingleChildWidgetContainer.a(ak.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
+          SingleChildWidgetContainer.a(AchievementSubmission.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
           NormalMappedRenderTargetStack.restoreRenderTarget();
           return;
         }
@@ -441,7 +441,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         ReflectionCheckRequest.field_m.drawFlippedHorizontal(-63 + this.field_a, 21);
         QuickChatParameterType.field_e.drawFlippedVertical(23, -38 + this.field_i);
         QuickChatParameterType.field_e.drawFlippedBothAxes(-39 + this.field_a, this.field_i - 38);
-        SingleChildWidgetContainer.a(ak.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
+        SingleChildWidgetContainer.a(AchievementSubmission.field_p, RegistrationAgreementPane.field_M, this.field_a >> 1, 1917623617, (36 + IntrusiveNode.field_c.field_H >> 1) + 14, IntrusiveNode.field_c);
         NormalMappedRenderTargetStack.restoreRenderTarget();
     }
 
@@ -623,7 +623,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
                   }
                   return;
                 }
-                ArchiveSourceManager.a(0, MarkerSliderWidget.field_O);
+                ArchiveSourceManager.playRandomSoundEffect(0, MarkerSliderWidget.field_O);
               }
               if (this.field_x != -1 &&
                 this.field_A >= this.field_x) {
@@ -710,7 +710,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
             this.field_A = this.field_A + 1;
             if (18 <= this.field_A &&
               0 == (7 & -18 + this.field_A)) {
-              ArchiveSourceManager.a(0, MarkerSliderWidget.field_O);
+              ArchiveSourceManager.playRandomSoundEffect(0, MarkerSliderWidget.field_O);
             }
             if (this.field_x != -1 &&
               this.field_A >= this.field_x) {
@@ -796,7 +796,7 @@ final class RaidSetupAndResultsDialog extends DungeonModalDialog {
         }
         if (this.field_t == 5) {
           this.field_f.addFirst(this.field_n, param0);
-          mi.updateTextButtonArtwork(this.field_s, pe.field_n, IntrusiveNode.field_c, 13195, jm.field_i);
+          DungeonMusicAndMenuResources.updateTextButtonArtwork(this.field_s, pe.field_n, IntrusiveNode.field_c, 13195, jm.field_i);
           this.field_t = 0;
           return;
         }

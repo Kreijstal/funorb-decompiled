@@ -36,7 +36,7 @@ class UsernameLoginCredentials extends LoginCredentials {
         int var1 = -28 % ((param0 - 28) / 55);
     }
 
-    final static void writeProgressUpdatePacket(byte param0, fn param1, int param2) {
+    final static void writeProgressUpdatePacket(byte param0, HighscoreSubmission param1, int param2) {
         CipherPacketBuffer var7 = null;
         CipherPacketBuffer var8 = null;
         int var4 = 0;

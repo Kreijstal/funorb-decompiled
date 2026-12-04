@@ -12,7 +12,7 @@ final class LogoMeshMaterial {
     static String field_a;
     static int field_c;
 
-    final static void a(Throwable param0, int param1, String param2) {
+    final static void reportClientError(Throwable param0, int param1, String param2) {
         try {
           PlatformTaskDispatcher stackIn_14_0;
           int stackIn_14_1;
@@ -45,7 +45,7 @@ final class LogoMeshMaterial {
               }
               var3 = var3 + param2;
             }
-            sn.a(11580, var3);
+            DungeonFrameDrawing.a(11580, var3);
             var7 = WeightedLruCache.replaceLiteralText(var3, ":", "%3a", true);
             var8 = WeightedLruCache.replaceLiteralText(var7, "@", "%40", true);
             var9 = WeightedLruCache.replaceLiteralText(var8, "&", "%26", true);
@@ -88,7 +88,7 @@ final class LogoMeshMaterial {
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean hasInvalidPasswordLength(int param0, String param1) {
         RuntimeException var2 = null;
         RuntimeException stackIn_13_0 = null;
         StringBuilder stackIn_13_1 = null;
@@ -158,7 +158,7 @@ final class LogoMeshMaterial {
               var5Lifetime3 = var4;
               if (param1 != 31500) {
                 String var6 = (String) null;
-                LogoMeshMaterial.a((Throwable) null, 45, (String) null);
+                LogoMeshMaterial.reportClientError((Throwable) null, 45, (String) null);
               }
               var8 = var7 + "session=" + param2 + "; version=1; path=/; domain=" + var4;
               var5Lifetime4 = var8;

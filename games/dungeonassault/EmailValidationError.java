@@ -37,12 +37,12 @@ final class EmailValidationError {
             SocialContactNode.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, MenuScreen.field_w, ArchiveRequest.field_w);
           } else {
             if (!ArchiveLoadStep.field_k) {
-              var1_intLifetime1 = SoundEffectHandle.a((byte) 8, 0, -(20 + ui.field_a));
+              var1_intLifetime1 = SoundEffectHandle.a((byte) 8, 0, -(20 + HighscoreServiceReplies.field_a));
               if (DisplayNameSelectionPanel.field_L == null) {
                 var1_intLifetime1 = 0;
               }
               SocialContactNode.a(5, DialControlRenderer.field_l, var1_intLifetime1 + MenuScreen.field_w, ArchiveRequest.field_w);
-              SocialContactNode.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, 20 + (MenuScreen.field_w + var1_intLifetime1 + ui.field_a), ArchiveRequest.field_w);
+              SocialContactNode.a(param0 ^ 5, DisplayNameSelectionPanel.field_L, 20 + (MenuScreen.field_w + var1_intLifetime1 + HighscoreServiceReplies.field_a), ArchiveRequest.field_w);
             } else {
               var1_intLifetime1 = SoundEffectHandle.a((byte) -37, -(20 + hc.field_b), 0);
               if (null == DisplayNameSelectionPanel.field_L) {
@@ -90,11 +90,11 @@ final class EmailValidationError {
               var6 = KeyboardInput.measureMenuTextWidth(true, DungeonRaidScreen.field_A[var3_int], param0 ^ 776707894);
               var4 = var4 + TextHotspotBounds.field_j;
               var7 = PasswordValidator.field_r - (var6 >> 1);
-              if (PacketBuffer.containsPointInRectangle(var4, mj.field_g + (RaiderDefinition.field_q << 1), param1, (InsetIconLabelRenderer.field_t << 1) + var6, -InsetIconLabelRenderer.field_t + var7, param2, 100)) {
+              if (PacketBuffer.containsPointInRectangle(var4, HighscorePlayerNameRecord.field_g + (RaiderDefinition.field_q << 1), param1, (InsetIconLabelRenderer.field_t << 1) + var6, -InsetIconLabelRenderer.field_t + var7, param2, 100)) {
                 stackIn_10_0 = var5;
                 return stackIn_10_0;
               }
-              var4 = var4 + (mj.field_g + TextHotspotBounds.field_j + (RaiderDefinition.field_q << 1));
+              var4 = var4 + (HighscorePlayerNameRecord.field_g + TextHotspotBounds.field_j + (RaiderDefinition.field_q << 1));
             } else {
               var4 = var4 + MasteryOrbTheme.field_a;
             }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class qj {
+final class DungeonRoomPreviewState {
     static DungeonTileState[] field_c;
     static String field_a;
     static String field_b;
@@ -16,7 +16,7 @@ final class qj {
         field_d = null;
         if (param0 != -2418) {
           int[] var2 = (int[]) null;
-          qj.a(68, -99, 85, 14, (int[]) null, 57, 16, 52, 84, 64, 97, 118, (int[]) null, 57, -36, -28);
+          DungeonRoomPreviewState.a(68, -99, 85, 14, (int[]) null, 57, 16, 52, 84, 64, 97, 118, (int[]) null, 57, -36, -28);
         }
         field_e = null;
         field_f = null;
@@ -102,7 +102,7 @@ final class qj {
             param3 = param3 + param7;
           }
           if (param11 <= 68) {
-            qj.clearStaticReferences(-102);
+            DungeonRoomPreviewState.clearStaticReferences(-102);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

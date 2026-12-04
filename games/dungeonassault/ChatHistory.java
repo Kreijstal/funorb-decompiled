@@ -1,13 +1,13 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ul {
+final class ChatHistory {
     static String field_b;
     static String field_a;
     static String field_d;
     static char[] field_c;
 
-    final static void a(ChatMessage param0, int param1) {
+    final static void appendBoundedChatHistory(ChatMessage param0, int param1) {
         int dupTemp$3 = 0;
         int dupTemp$0 = 0;
         int var3 = 0;

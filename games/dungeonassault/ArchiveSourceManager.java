@@ -17,7 +17,7 @@ final class ArchiveSourceManager {
     static PcmStreamMixer field_c;
     static String field_a;
 
-    final static DungeonSoundEffectPlayback a(int param0, SoundEffect[] param1) {
+    final static DungeonSoundEffectPlayback playRandomSoundEffect(int param0, SoundEffect[] param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         DungeonSoundEffectPlayback stackIn_1_0 = null;

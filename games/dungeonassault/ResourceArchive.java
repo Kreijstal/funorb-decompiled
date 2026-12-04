@@ -51,7 +51,7 @@ final class ResourceArchive {
 
     private final synchronized void loadPackedGroup(int param0, int param1) {
         if (!this.field_d) {
-          this.field_j[param0] = kj.storeBytes(false, false, this.field_f.takeGroupData(param0, -7249));
+          this.field_j[param0] = ProgressLookupRequest.storeBytes(false, false, this.field_f.takeGroupData(param0, -7249));
         } else {
           this.field_j[param0] = this.field_f.takeGroupData(param0, -7249);
         }
@@ -743,7 +743,7 @@ final class ResourceArchive {
                 if (this.field_g != 0) {
                   var7[var18] = var39[var17];
                 } else {
-                  var7[var18] = kj.storeBytes(false, false, var39[var17]);
+                  var7[var18] = ProgressLookupRequest.storeBytes(false, false, var39[var17]);
                 }
               }
             }
@@ -754,7 +754,7 @@ final class ResourceArchive {
               var11 = 0;
             }
             if (0 == this.field_g) {
-              var7[var11] = kj.storeBytes(false, false, var36);
+              var7[var11] = ProgressLookupRequest.storeBytes(false, false, var36);
               return true;
             }
             var7[var11] = var43;

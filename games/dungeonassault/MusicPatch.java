@@ -116,7 +116,7 @@ final class MusicPatch extends IntrusiveNode {
         field_l = null;
     }
 
-    final static String a(String param0, String param1, String param2, byte param3) {
+    final static String replaceAllLiteral(String param0, String param1, String param2, byte param3) {
         StringBuilder discarded$0 = null;
         StringBuilder discarded$1 = null;
         StringBuilder discarded$2 = null;
@@ -203,7 +203,7 @@ final class MusicPatch extends IntrusiveNode {
         }
     }
 
-    final static CoverageBitmapFont a(ResourceArchive param0, ResourceArchive param1, String param2, int param3, String param4) {
+    final static CoverageBitmapFont loadBitmapFontByName(ResourceArchive param0, ResourceArchive param1, String param2, int param3, String param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         int var6 = 0;
@@ -221,7 +221,7 @@ final class MusicPatch extends IntrusiveNode {
         try {
           var5_int = param1.getGroupIdByName(param4, param3 + 1000);
           var6 = param1.getFileIdByName(param3, param2, var5_int);
-          stackIn_1_0 = ConnectionStage.a(param3 + 61, var5_int, param1, var6, param0);
+          stackIn_1_0 = ConnectionStage.loadBitmapFontById(param3 + 61, var5_int, param1, var6, param0);
           return stackIn_1_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

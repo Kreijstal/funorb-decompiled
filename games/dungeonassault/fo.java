@@ -16,7 +16,7 @@ final class fo {
         }
     }
 
-    final static RgbSprite[] a(int param0) {
+    final static RgbSprite[] buildDecodedOpaqueSprites(int param0) {
         int var2 = 0;
         int var3 = 0;
         byte[] var4 = null;

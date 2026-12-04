@@ -95,7 +95,7 @@ final class StripedProgressWidget extends UiWidget {
         var8 = DungeonAssault.field_K;
         try {
           var5_int = param2 + this.field_x;
-          d.pushRasterClip(this.field_D.field_y + param2, this.field_s + param1, var5_int - this.field_D.field_y, param1, false);
+          DungeonLocalizationResources.pushRasterClip(this.field_D.field_y + param2, this.field_s + param1, var5_int - this.field_D.field_y, param1, false);
           var6 = param2 - this.field_O;
           var7 = -26 / ((-35 - param0) / 41);
           while (var5_int > var6) {
@@ -290,7 +290,7 @@ final class StripedProgressWidget extends UiWidget {
         int var6 = param3 + this.field_v;
         this.drawStripeTexture(param2 ^ -97, var6, var5, this.field_M[param2]);
         if (this.field_S < 65536) {
-          d.pushRasterClip(var5 + (this.field_x * this.field_S >> 16), var6 + this.field_s, this.field_x + var5, var6, false);
+          DungeonLocalizationResources.pushRasterClip(var5 + (this.field_x * this.field_S >> 16), var6 + this.field_s, this.field_x + var5, var6, false);
           this.drawStripeTexture(-99, var6, var5, this.field_M[1]);
           CachedArchiveSource.c(true);
         }
@@ -300,7 +300,7 @@ final class StripedProgressWidget extends UiWidget {
         this(param0, param1, param2, param3, param4, param5, param6, param5 >> 1 & 8355711, 8355711 & param6 >> 1);
     }
 
-    final static boolean a(int param0, char param1) {
+    final static boolean isAsciiLetter(int param0, char param1) {
         boolean stackIn_10_0 = false;
         if (param0 != -854857176) {
           return true;

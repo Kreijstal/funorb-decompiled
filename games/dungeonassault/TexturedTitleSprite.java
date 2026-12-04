@@ -43,7 +43,7 @@ final class TexturedTitleSprite {
           if (null != ArchiveLoadStep.field_t) {
             SocketArchiveNetworkClient.setLoadingStatus(10, 80.0f, ik.field_a);
             g.a(InstructionsScreen.getActiveCanvas(false), 18131);
-            mi.loadDungeonMusicTracks(-114);
+            DungeonMusicAndMenuResources.loadDungeonMusicTracks(-114);
             AsyncUrlDownload.field_k = null;
             ArchiveLoadStep.field_t = null;
             QuickChatPhraseDefinition.resetFrameTimingHistory(0);

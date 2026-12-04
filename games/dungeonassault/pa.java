@@ -21,7 +21,7 @@ final class pa {
               if (param0 <= 64) {
                 return;
               }
-              param1.getAppletContext().showDocument(RadialSelectorWidget.a((byte) 115, var2, param1), "_top");
+              param1.getAppletContext().showDocument(RadialSelectorWidget.applyAppletContextToNavigationUrl((byte) 115, var2, param1), "_top");
               return;
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -57,7 +57,7 @@ final class pa {
         field_a = null;
     }
 
-    final static IndexedSprite a(byte param0, ResourceArchive param1, String param2, String param3) {
+    final static IndexedSprite loadFirstIndexedSpriteByName(byte param0, ResourceArchive param1, String param2, String param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -76,7 +76,7 @@ final class pa {
           }
           var4_int = param1.getGroupIdByName(param2, 1000);
           var5 = param1.getFileIdByName(0, param3, var4_int);
-          stackIn_3_0 = ScaledAnimationFrameCache.a(-1, param1, var5, var4_int);
+          stackIn_3_0 = ScaledAnimationFrameCache.loadFirstIndexedSpriteById(-1, param1, var5, var4_int);
           return stackIn_3_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

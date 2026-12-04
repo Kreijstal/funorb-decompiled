@@ -63,7 +63,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             var5 = 0;
             while (1 + var1_int > var5) {
               var6 = 16777215;
-              if (null != qj.field_c[var4]) {
+              if (null != DungeonRoomPreviewState.field_c[var4]) {
                 if (var4 != 0 &&
                   var4 != 6) {
                   rl.field_d[5].drawSilhouette(var2, var3, var6);
@@ -89,7 +89,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
             while (13 - var1_intLifetime1 > var5Lifetime1) {
               var6Lifetime1 = 16777215;
               stackIn_25_0 = null;
-              stackIn_25_1 = qj.field_c[var4Lifetime1];
+              stackIn_25_1 = DungeonRoomPreviewState.field_c[var4Lifetime1];
               if (stackIn_25_0 != stackIn_25_1) {
                 rl.field_d[5].drawSilhouette(var2Lifetime1, var3Lifetime1, var6Lifetime1);
                 rl.field_d[4].drawSilhouette(27 + var2Lifetime1, var3Lifetime1, var6Lifetime1);

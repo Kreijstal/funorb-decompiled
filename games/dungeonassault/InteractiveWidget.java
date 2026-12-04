@@ -315,7 +315,7 @@ class InteractiveWidget extends UiWidget {
         if (param0 != -1) {
           return true;
         }
-        stackIn_7_0 = (ProgressMessageDialog.field_Ib != null) || (td.field_c);
+        stackIn_7_0 = (ProgressMessageDialog.field_Ib != null) || (AccountCreationFlow.field_c);
         return stackIn_7_0;
     }
 

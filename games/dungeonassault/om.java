@@ -33,7 +33,7 @@ final class om {
           RuntimeException var2_ref2 = null;
           var7 = DungeonAssault.field_K;
           try {
-            if (mm.field_k) {
+            if (ProgressUpdateRequest.field_k) {
               return true;
             }
             try {
@@ -111,7 +111,7 @@ final class om {
           }
           GrowableIntArray.a(ArchiveLoadStep.field_j, (byte) 51, RememberedLoginMethod.field_h);
           WeightedLruCache.a(80, 15, 16744576, 40, 5, DungeonWidget.field_s, 2, 40, -2400, IntrusiveNode.field_c, 80);
-          DungeonGridDimensions.a(-4, g.field_Gb);
+          DungeonGridDimensions.setMembershipSlideshowSprites(-4, g.field_Gb);
           IntrusiveNodeHashTable.a(123, sh.field_a);
           return true;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

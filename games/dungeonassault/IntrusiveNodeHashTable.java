@@ -106,9 +106,9 @@ final class IntrusiveNodeHashTable {
         }
     }
 
-    final static int[] b(int param0) {
+    final static int[] createEightSlotWorkArray(int param0) {
         if (param0 != -1) {
-          IntrusiveNodeHashTable.b(20);
+          IntrusiveNodeHashTable.createEightSlotWorkArray(20);
           return new int[8];
         }
         return new int[8];

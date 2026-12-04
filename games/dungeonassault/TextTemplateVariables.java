@@ -26,7 +26,7 @@ final class TextTemplateVariables {
           return (RgbSprite) null;
         }
         if (2 == param1) {
-          return qd.field_d;
+          return RaidPartySelectionState.field_d;
         }
         if (3 == param1) {
           return LoginCredentials.field_h;
@@ -101,7 +101,7 @@ final class TextTemplateVariables {
           return ld.field_d;
         }
         if (param1 == 28) {
-          return fn.field_o;
+          return HighscoreSubmission.field_o;
         }
         if (param1 == 31) {
           return ld.field_d;

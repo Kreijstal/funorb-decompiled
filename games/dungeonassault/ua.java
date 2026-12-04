@@ -7,7 +7,7 @@ final class ua {
     static String[] field_c;
     static String field_d;
 
-    final static boolean a(byte param0, boolean param1, CharSequence param2) {
+    final static boolean isValidDisplayName(byte param0, boolean param1, CharSequence param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -67,7 +67,7 @@ final class ua {
           return;
         }
         CharSequence var2 = (CharSequence) null;
-        ua.a((byte) 109, true, (CharSequence) null);
+        ua.isValidDisplayName((byte) 109, true, (CharSequence) null);
         field_b = null;
     }
 

@@ -283,7 +283,7 @@ final class TriangleMesh {
         this.field_a = var4;
     }
 
-    final static int a(boolean param0, LoginIdentifier param1, LoginIdentifier param2) {
+    final static int pollAccountIdentifierValidation(boolean param0, LoginIdentifier param1, LoginIdentifier param2) {
         RuntimeException var3 = null;
         String var4 = null;
         int stackIn_3_0 = 0;

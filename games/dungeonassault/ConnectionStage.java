@@ -14,7 +14,7 @@ final class ConnectionStage {
     private final boolean a(int param0) {
         if (param0 >= -62) {
           ResourceArchive var3 = (ResourceArchive) null;
-          ConnectionStage.a(92, -86, (ResourceArchive) null, 64, (ResourceArchive) null);
+          ConnectionStage.loadBitmapFontById(92, -86, (ResourceArchive) null, 64, (ResourceArchive) null);
           if (rp.field_d == this) {
             return true;
           }
@@ -35,7 +35,7 @@ final class ConnectionStage {
         return true;
     }
 
-    final static CoverageBitmapFont a(int param0, int param1, ResourceArchive param2, int param3, ResourceArchive param4) {
+    final static CoverageBitmapFont loadBitmapFontById(int param0, int param1, ResourceArchive param2, int param3, ResourceArchive param4) {
         int var5_int = 0;
         RuntimeException var5 = null;
         Object stackIn_2_0 = null;

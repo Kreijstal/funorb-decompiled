@@ -160,7 +160,7 @@ final class StateStyledWidget extends DefaultTextWidgetRenderer {
             stackIn_3_0 = null;
           }
           var11 = (InteractiveWidget) (stackIn_3_0);
-          d.pushRasterClip(param1.field_q + param2, param1.field_s + (param1.field_v + param3), param1.field_x + param2 + param1.field_q, param1.field_v + param3, false);
+          DungeonLocalizationResources.pushRasterClip(param1.field_q + param2, param1.field_s + (param1.field_v + param3), param1.field_x + param2 + param1.field_q, param1.field_v + param3, false);
           if (var11 != null) {
             param4 = param4 & var11.field_B;
           }

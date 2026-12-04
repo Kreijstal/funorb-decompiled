@@ -10,7 +10,7 @@ final class QuickChatParameterType {
 
     final static QuickChatParameterType[] listQuickChatParameterTypes(int param0) {
         if (param0 == 65280) {
-          return new QuickChatParameterType[]{LoginCredentials.field_c, am.field_b, SocketArchiveNetworkClient.field_y, DebouncedFieldValidator.field_d, kj.field_p, RaiderTypeImageButton.field_U, KeyboardInput.field_c, DungeonGridDimensions.field_h, RegistrationAgreementPane.field_T, FixedPointVector3.field_e, pm.field_l, ContentTransitionDialog.field_wb, ResizableModalDialog.field_hb, IndexedParticleEmitter.field_n};
+          return new QuickChatParameterType[]{LoginCredentials.field_c, am.field_b, SocketArchiveNetworkClient.field_y, DebouncedFieldValidator.field_d, ProgressLookupRequest.field_p, RaiderTypeImageButton.field_U, KeyboardInput.field_c, DungeonGridDimensions.field_h, RegistrationAgreementPane.field_T, FixedPointVector3.field_e, pm.field_l, ContentTransitionDialog.field_wb, ResizableModalDialog.field_hb, IndexedParticleEmitter.field_n};
         }
         return (QuickChatParameterType[]) null;
     }
@@ -149,7 +149,7 @@ final class QuickChatParameterType {
             var61 = var45.field_y;
             DualLinkNode.groupMeshFacesByPriority(0, var61, true, 0, MeshRenderTables.field_b);
           } else {
-            OverheadDungeonViewport.d(3);
+            OverheadDungeonViewport.compactMeshDepthBuckets(3);
           }
           var55 = new int[param7.field_c];
           var50 = var55;

@@ -42,7 +42,7 @@ final class DungeonAssetInitialization {
 
     final static void a(int param0) {
         LoginCredentials.a(true);
-        sn.a(param0 ^ 61, param0);
+        DungeonFrameDrawing.a(param0 ^ 61, param0);
     }
 
     final static void loadStartupLogoMeshesAndMaterials(int param0, ResourceArchive param1) {

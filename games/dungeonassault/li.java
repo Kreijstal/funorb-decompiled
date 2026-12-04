@@ -101,7 +101,7 @@ final class li {
           var1_int = 0;
           for (var2 = 0; var2 < 7; var2++) {
             for (var3 = 0; var3 < 7; var3++) {
-              if (null != qj.field_c[var1_int]) {
+              if (null != DungeonRoomPreviewState.field_c[var1_int]) {
                 SoftwareRasterizer.fillRectangle(var3 * 36 + 4, 4 + 36 * var2, 32, 32, 16777215);
               }
               var1_int++;

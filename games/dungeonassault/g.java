@@ -157,7 +157,7 @@ final class g extends WidgetTreeNode {
           if (param1 != 18131) {
             field_Hb = -115;
           }
-          kj.a(IsometricDungeonViewport.field_e, RaiderTypeImageButton.field_O, -2958, SoundCache.field_e);
+          ProgressLookupRequest.a(IsometricDungeonViewport.field_e, RaiderTypeImageButton.field_O, -2958, SoundCache.field_e);
           ob.drawRasterToCanvas(0, -102, param0, 0);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "g.E(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
@@ -169,7 +169,7 @@ final class g extends WidgetTreeNode {
         throw new Error();
     }
 
-    final static String a(boolean param0, boolean param1, byte param2, boolean param3) {
+    final static String getSaveResultsPrompt(boolean param0, boolean param1, byte param2, boolean param3) {
         int var4 = 0;
         if (param3) {
           var4 += 4;
@@ -186,7 +186,7 @@ final class g extends WidgetTreeNode {
         return TextLinkRenderer.field_c[var4];
     }
 
-    final static void a(int param0, ak param1, byte param2) {
+    final static void writeAchievementSubmissionPacket(int param0, AchievementSubmission param1, byte param2) {
         CipherPacketBuffer var5 = null;
         int var4 = 0;
         try {

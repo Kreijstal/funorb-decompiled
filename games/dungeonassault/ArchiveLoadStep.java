@@ -117,7 +117,7 @@ final class ArchiveLoadStep {
           SaveChangesDialog.field_x = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_ext");
           SaveChangesDialog.field_n = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain_line");
           ContentTransitionDialog.field_Ab = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_chain");
-          AccountNameAvailabilityValidator.field_m = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "cursor", -49);
+          AccountNameAvailabilityValidator.field_m = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "cursor", -49);
           jg.field_c = new RgbSprite[AccountNameAvailabilityValidator.field_m.length];
           for (var1_intLifetime2 = 0; AccountNameAvailabilityValidator.field_m.length > var1_intLifetime2; var1_intLifetime2++) {
             jg.field_c[var1_intLifetime2] = CheckboxWidget.a(8, AccountNameAvailabilityValidator.field_m[var1_intLifetime2], 16711680, (byte) 124);
@@ -149,7 +149,7 @@ final class ArchiveLoadStep {
           WidgetStyle.field_b = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "interface_lattice");
           jm.field_i = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "button_152");
           InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "button_252");
-          DungeonRoomDefinitions.field_g = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "strategy_buttons", -98);
+          DungeonRoomDefinitions.field_g = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "strategy_buttons", -98);
           NormalMappedRenderTargetStack.saveRenderTarget();
           var5 = var19.field_y;
           var6 = var19.field_v;
@@ -207,7 +207,7 @@ final class ArchiveLoadStep {
             }
           }
           DungeonRoomType.field_w = new NormalMappedSprite(var4, var10);
-          PacketBuffer.field_j = ArchiveProvider.a(15322, "achievements_large", "", RaiderSelectionWidget.field_Z);
+          PacketBuffer.field_j = ArchiveProvider.loadIndexedSpriteFramesByName(15322, "achievements_large", "", RaiderSelectionWidget.field_Z);
           IntrusiveDeque.a(97, f.field_a);
           IntrusiveDeque.a(98, PlayerDungeonProfile.field_o);
           SoundEffect.field_f = new RgbSprite(32, 32);
@@ -216,11 +216,11 @@ final class ArchiveLoadStep {
           NormalMappedRenderTargetStack.restoreRenderTarget();
           PlayerDungeonProfile.field_o = null;
           nb.field_d = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "base");
-          var11 = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "room_icons", -66);
-          HuffmanDecoder.field_b = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "room_icons_2d", -105);
-          field_d = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "wall_icons_2d", -84);
-          ri.field_d = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "walls", -127);
-          TextFieldRenderer.field_w = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "room_floors", -78);
+          var11 = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "room_icons", -66);
+          HuffmanDecoder.field_b = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "room_icons_2d", -105);
+          field_d = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "wall_icons_2d", -84);
+          ri.field_d = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "walls", -127);
+          TextFieldRenderer.field_w = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "room_floors", -78);
           var20 = TextFieldRenderer.field_w;
           for (var13_int = 0; var13_int < var20.length; var13_int++) {
             var14_ref_cn = var20[var13_int];
@@ -249,9 +249,9 @@ final class ArchiveLoadStep {
           SavedRasterState.field_r[12] = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "room_crossbow");
           SavedRasterState.field_r[14] = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "room_gas");
           SavedRasterState.field_r[36] = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "room_hallofglass");
-          sn.field_c = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "torches", -86);
+          DungeonFrameDrawing.field_c = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "torches", -86);
           AccountRegistrationPanel.i(112);
-          mf.field_b = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "doormasks", -49);
+          mf.field_b = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "doormasks", -49);
           NormalMappedRenderTargetStack.saveRenderTarget();
           ua.field_b = new NormalMappedSprite[6];
           for (var13_intLifetime2 = 0; var13_intLifetime2 < 6; var13_intLifetime2++) {
@@ -287,7 +287,7 @@ final class ArchiveLoadStep {
           ViewportSizingController.field_h = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_hellbeast");
           ScaledAnimationFrameCache.field_j = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_imp");
           ub.field_j = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_merc");
-          fn.field_o = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_minotaur");
+          HighscoreSubmission.field_o = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_minotaur");
           g.field_Ib = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_necromancer");
           LogoMeshDecoder.field_e = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_northman");
           ConnectionStage.field_e = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_ogre");
@@ -299,7 +299,7 @@ final class ArchiveLoadStep {
           UiWidget.field_z = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_rat");
           DequeWidgetContainer.field_H = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_rotworm");
           GameSocketState.field_a = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_saurus_imp");
-          qd.field_d = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_saurus_spawn");
+          RaidPartySelectionState.field_d = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_saurus_spawn");
           SkinnedButtonRenderer.field_A = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_saurus_warrior");
           CheckboxRenderer.field_b = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_skeleton");
           n.field_b = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "pieces", 11091, "piece_snake");
@@ -319,14 +319,14 @@ final class ArchiveLoadStep {
           DualLinkHashTable.field_c = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "stat_snare");
           DungeonAssetInitialization.field_f = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "stat_detect");
           uj.field_c = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "stat_renown");
-          ue.field_i = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "modifier_icons", -80);
+          ue.field_i = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "modifier_icons", -80);
           InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "dead_icon");
           DungeonWidget.field_k = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "youarehere");
-          fj.field_d = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "spy_icon", -70);
-          GlowingOrbAnimation.field_e = ByteArrayPoolSupport.a(RaiderSelectionWidget.field_Z, "", "sac_icon", -44);
+          fj.field_d = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "spy_icon", -70);
+          GlowingOrbAnimation.field_e = ByteArrayPoolSupport.loadOpaqueSpriteFramesByName(RaiderSelectionWidget.field_Z, "", "sac_icon", -44);
           AccountNameAvailabilityValidator.field_r = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "revive_icon");
           RaiderSelectionWidget.field_T = InsetIconLabelRenderer.loadRgbSpriteByName(RaiderSelectionWidget.field_Z, "", 11091, "menu_locked");
-          n.field_e = pa.a((byte) -103, RaiderSelectionWidget.field_Z, "", "ingot");
+          n.field_e = pa.loadFirstIndexedSpriteByName((byte) -103, RaiderSelectionWidget.field_Z, "", "ingot");
           DualLinkHashTable.field_a = n.field_e.copyFlippedHorizontal();
           fb.field_f = n.field_e.copy();
           for (var13_intLifetime3 = 0; var13_intLifetime3 < 2; var13_intLifetime3++) {
@@ -354,7 +354,7 @@ final class ArchiveLoadStep {
             fb.field_f.field_b = 0;
           }
           ChatMessage.field_b.setInlineSprites(new IndexedSprite[]{fb.field_f, ModalDialog.a(10)}, new int[]{9, 10});
-          ScaledAnimationFrameCache.field_i = fn.a(2);
+          ScaledAnimationFrameCache.field_i = HighscoreSubmission.a(2);
           PackedBitSet.field_h = ScaledAnimationFrameCache.field_i.copyMirroredHorizontally();
           SecondaryNodeDeque.field_a = DungeonWidget.a((byte) 127);
           LogoMeshMaterial.field_g = BoundedRandomAccessFile.a(true);
@@ -459,10 +459,10 @@ final class ArchiveLoadStep {
           if (fieldTemp$0 >= 50) {
             DialControlRenderer.field_l = DisplayNameSelectionPanel.field_L;
             FindDragonDialog.field_p = -1;
-            ui.field_a = hc.field_b;
+            HighscoreServiceReplies.field_a = hc.field_b;
           }
         }
-        ProgressDialog.field_kb = SoundEffectHandle.a((byte) -127, ui.field_a, hc.field_b);
+        ProgressDialog.field_kb = SoundEffectHandle.a((byte) -127, HighscoreServiceReplies.field_a, hc.field_b);
         if (DisplayNameSelectionPanel.field_L == null) {
           stackIn_8_0 = 620;
         } else {

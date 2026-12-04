@@ -47,7 +47,7 @@ final class ModalDialogHost extends SingleChildWidgetContainer {
         if (param1) {
           return 48;
         }
-        return uj.a(ld.field_f, 37, 1 - param2 + param0) + param2;
+        return uj.nextBoundedRandomInt(ld.field_f, 37, 1 - param2 + param0) + param2;
     }
 
     final static boolean openHttpUrlOnWindows(String param0, int param1) {

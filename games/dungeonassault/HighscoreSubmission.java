@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fn extends IntrusiveNode {
+final class HighscoreSubmission extends IntrusiveNode {
     int field_n;
     int field_r;
     static String field_j;
@@ -37,12 +37,12 @@ final class fn extends IntrusiveNode {
         field_q = null;
         field_j = null;
         if (param0 != 1) {
-          fn.clearDeclaredStaticReferences(-32);
+          HighscoreSubmission.clearDeclaredStaticReferences(-32);
         }
         field_o = null;
     }
 
-    private fn() throws Throwable {
+    private HighscoreSubmission() throws Throwable {
         throw new Error();
     }
 

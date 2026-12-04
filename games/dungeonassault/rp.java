@@ -106,7 +106,7 @@ final class rp {
             }
             return true;
           }
-          stackIn_15_0 = (DungeonProfileState.field_d.field_m >= ak.field_o[0]) && (!MusicPatchEnvelope.field_k);
+          stackIn_15_0 = (DungeonProfileState.field_d.field_m >= AchievementSubmission.field_o[0]) && (!MusicPatchEnvelope.field_k);
           return stackIn_15_0;
         }
         stackIn_9_0 = (null != DungeonProfileState.field_d) && (DungeonProfileState.field_d.field_K != 0);

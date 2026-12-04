@@ -44,7 +44,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
         this.setBounds(0, param2, -param1 + ArchiveRequest.field_x >> 1, -param2 + DungeonStatAllocationDialog.field_t >> 1, param1);
     }
 
-    final static IndexedSprite[] a(int param0, byte param1, ResourceArchive param2, int param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesById(int param0, byte param1, ResourceArchive param2, int param3) {
         RuntimeException var4 = null;
         IndexedSprite[] stackIn_5_0 = null;
         IndexedSprite[] stackIn_7_0 = null;
@@ -140,7 +140,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
     private final int getTargetAlpha(int param0) {
         if (param0 < 61) {
           ResourceArchive var3 = (ResourceArchive) null;
-          ModalDialog.a(0, (byte) 10, (ResourceArchive) null, -24);
+          ModalDialog.loadIndexedSpriteFramesById(0, (byte) 10, (ResourceArchive) null, -24);
         }
         return this.field_T ? this.field_R.getTopOpenDialog(32) != this ? 0 : 256 : 0;
     }

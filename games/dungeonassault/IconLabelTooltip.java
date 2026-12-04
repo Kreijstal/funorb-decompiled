@@ -13,7 +13,7 @@ final class IconLabelTooltip extends DungeonTooltip {
         field_g = null;
         if (!param0) {
           ResourceArchive var2 = (ResourceArchive) null;
-          IconLabelTooltip.a(18, (ResourceArchive) null, -123, (byte) -39);
+          IconLabelTooltip.loadFirstOpaqueSpriteById(18, (ResourceArchive) null, -123, (byte) -39);
         }
     }
 
@@ -53,7 +53,7 @@ final class IconLabelTooltip extends DungeonTooltip {
         return var6;
     }
 
-    final static RgbSprite a(int param0, ResourceArchive param1, int param2, byte param3) {
+    final static RgbSprite loadFirstOpaqueSpriteById(int param0, ResourceArchive param1, int param2, byte param3) {
         RuntimeException var4 = null;
         RgbSprite stackIn_2_0 = null;
         Object stackIn_5_0 = null;
@@ -68,7 +68,7 @@ final class IconLabelTooltip extends DungeonTooltip {
             return stackIn_2_0;
           }
           if (MusicPatch.a(param1, 1, param2, param0)) {
-            stackIn_7_0 = IsaacRandom.a((byte) 86);
+            stackIn_7_0 = IsaacRandom.buildFirstDecodedOpaqueSprite((byte) 86);
             return stackIn_7_0;
           }
           stackIn_5_0 = null;

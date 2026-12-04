@@ -110,10 +110,10 @@ final class ArchiveLoadQueue {
     final static void a(int param0) {
         if (param0 != -1) {
           ArchiveLoadQueue.pollAccountDialogAction(true);
-          sn.a(66, 17);
+          DungeonFrameDrawing.a(66, 17);
           return;
         }
-        sn.a(66, 17);
+        DungeonFrameDrawing.a(66, 17);
     }
 
     final static RgbSprite[] a(RgbSprite[] param0, int param1) {
@@ -166,7 +166,7 @@ final class ArchiveLoadQueue {
           IndexedParticleEmitter.field_w.processPointerInput(wo.field_b, (byte) 66, TextHotspotBounds.field_m, true);
           IndexedParticleEmitter.field_w.advanceDialogs(true);
           while (ProxySocketConnector.b((byte) 47)) {
-            IndexedParticleEmitter.field_w.processKeyInput(126, mm.field_t, ob.field_Yb);
+            IndexedParticleEmitter.field_w.processKeyInput(126, ProgressUpdateRequest.field_t, ob.field_Yb);
           }
           if (param0) {
             stackIn_6_0 = 11;
@@ -174,7 +174,7 @@ final class ArchiveLoadQueue {
           }
           if (DisplayMode.field_f != -1) {
             var1_int = DisplayMode.field_f;
-            sn.a(16, -1);
+            DungeonFrameDrawing.a(16, -1);
             stackIn_10_0 = var1_int;
             return stackIn_10_0;
           }

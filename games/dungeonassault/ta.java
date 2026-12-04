@@ -62,7 +62,7 @@ final class ta {
         }
     }
 
-    final static void a(byte param0, int param1, kj param2) {
+    final static void writeProgressLookupPacket(byte param0, int param1, ProgressLookupRequest param2) {
         CipherPacketBuffer var3 = null;
         try {
           if (param0 != 11) {
@@ -97,7 +97,7 @@ final class ta {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            ScrollableWidgetContainer.a(false, var1);
+            ScrollableWidgetContainer.writeReflectionCheckReplies(false, var1);
             DungeonRoomType.field_B.backpatchByteLength(var1.position - var2, -1);
           }
           return;

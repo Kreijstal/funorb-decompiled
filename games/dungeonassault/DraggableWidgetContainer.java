@@ -147,7 +147,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         if (param0 != 0) {
           return 121;
         }
-        return uj.a(ld.field_f, param0 ^ 37, param1);
+        return uj.nextBoundedRandomInt(ld.field_f, param0 ^ 37, param1);
     }
 
     private DraggableWidgetContainer(int param0, int param1, int param2, int param3, WidgetRenderer param4, WidgetEventListener param5, UiWidget param6, boolean param7, boolean param8) {
@@ -214,7 +214,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
         }
     }
 
-    final static RgbSprite[] a(int param0, int param1, int param2, ResourceArchive param3) {
+    final static RgbSprite[] loadOpaqueSpriteFramesById(int param0, int param1, int param2, ResourceArchive param3) {
         RuntimeException var4 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
@@ -225,7 +225,7 @@ final class DraggableWidgetContainer extends SingleChildWidgetContainer {
             field_F = (IntrusiveDeque) null;
           }
           if (MusicPatch.a(param3, 1, param1, param2)) {
-            return fo.a(0);
+            return fo.buildDecodedOpaqueSprites(0);
           }
           return null;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

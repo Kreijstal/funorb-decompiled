@@ -12,7 +12,7 @@ final class ScaledAnimationFrameCache extends IntrusiveNode {
     static int[] field_m;
     int field_p;
 
-    final static boolean a(int param0, ResourceArchive param1) {
+    final static boolean tryLoadAllArchiveGroups(int param0, ResourceArchive param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         boolean stackIn_1_0 = false;
@@ -39,7 +39,7 @@ final class ScaledAnimationFrameCache extends IntrusiveNode {
     }
 
     final static void a(boolean param0, byte param1) {
-        mj.a(false, param0, true);
+        HighscorePlayerNameRecord.a(false, param0, true);
         if (param1 >= 117) {
           return;
         }
@@ -48,24 +48,24 @@ final class ScaledAnimationFrameCache extends IntrusiveNode {
 
     final static void a(byte param0, int param1) {
         int var3 = 0;
-        al var4 = null;
-        fn var5 = null;
+        HighscoreLookupRequest var4 = null;
+        HighscoreSubmission var5 = null;
         RuntimeException decompiledCaughtException = null;
         RuntimeException var2 = null;
         var3 = DungeonAssault.field_K;
         try {
-          var5 = (fn) (cb.field_a.beginBackward(-24172));
+          var5 = (HighscoreSubmission) (HighscoreSubmissionQueue.field_a.beginBackward(-24172));
           if (param0 >= -74) {
             field_i = (RgbSprite) null;
           }
           while (var5 != null) {
             UsernameLoginCredentials.writeProgressUpdatePacket((byte) -16, var5, param1);
-            var5 = (fn) (cb.field_a.nextBackward(4));
+            var5 = (HighscoreSubmission) (HighscoreSubmissionQueue.field_a.nextBackward(4));
           }
-          var4 = (al) (MusicPatchPcmStream.field_n.beginBackward(-24172));
+          var4 = (HighscoreLookupRequest) (MusicPatchPcmStream.field_n.beginBackward(-24172));
           while (var4 != null) {
-            LoginCredentials.a(param1, -124, var4);
-            var4 = (al) (MusicPatchPcmStream.field_n.nextBackward(4));
+            LoginCredentials.writeHighscoreLookupPacket(param1, -124, var4);
+            var4 = (HighscoreLookupRequest) (MusicPatchPcmStream.field_n.nextBackward(4));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -87,7 +87,7 @@ final class ScaledAnimationFrameCache extends IntrusiveNode {
         field_l = 29;
     }
 
-    final static IndexedSprite a(int param0, ResourceArchive param1, int param2, int param3) {
+    final static IndexedSprite loadFirstIndexedSpriteById(int param0, ResourceArchive param1, int param2, int param3) {
         RuntimeException var4 = null;
         IndexedSprite stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;

@@ -12,7 +12,7 @@ abstract class ArchiveProvider {
 
     abstract int getGroupRequestProgressPercent(int param0, int param1);
 
-    final static IndexedSprite[] a(int param0, String param1, String param2, ResourceArchive param3) {
+    final static IndexedSprite[] loadIndexedSpriteFramesByName(int param0, String param1, String param2, ResourceArchive param3) {
         int var4_int = 0;
         RuntimeException var4 = null;
         int var5 = 0;
@@ -33,7 +33,7 @@ abstract class ArchiveProvider {
           }
           var4_int = param3.getGroupIdByName(param2, 1000);
           var5 = param3.getFileIdByName(0, param1, var4_int);
-          stackIn_4_0 = ModalDialog.a(var5, (byte) -71, param3, var4_int);
+          stackIn_4_0 = ModalDialog.loadIndexedSpriteFramesById(var5, (byte) -71, param3, var4_int);
           return stackIn_4_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

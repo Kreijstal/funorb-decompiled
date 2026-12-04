@@ -247,7 +247,7 @@ abstract class ResizableModalDialog extends ModalDialog {
         }
     }
 
-    final static boolean a(CharSequence param0, int param1) {
+    final static boolean isSignedDecimalInteger(CharSequence param0, int param1) {
         RuntimeException var2 = null;
         boolean stackIn_3_0 = false;
         RuntimeException stackIn_6_0 = null;

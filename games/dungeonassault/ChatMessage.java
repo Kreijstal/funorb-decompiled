@@ -20,7 +20,7 @@ final class ChatMessage {
 
     final static int a(byte param0) {
         int var1 = 66 / ((param0 + 40) / 60);
-        return -GlowingOrbAnimation.field_b + d.field_e;
+        return -GlowingOrbAnimation.field_b + DungeonLocalizationResources.field_e;
     }
 
     final static int a(int param0, byte param1) {
@@ -43,7 +43,7 @@ final class ChatMessage {
           return 1;
         }
         if (ke.field_d == 2 &&
-          mj.a(this.field_e, (byte) -17)) {
+          HighscorePlayerNameRecord.isFriendByName(this.field_e, (byte) -17)) {
           return 1;
         }
         if (param0 >= 94) {

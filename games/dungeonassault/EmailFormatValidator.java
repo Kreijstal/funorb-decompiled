@@ -109,7 +109,7 @@ final class EmailFormatValidator extends TextFieldValidator {
         super(param0);
     }
 
-    final static int a(int param0, int param1, boolean param2, String param3, String param4, int param5, String param6) {
+    final static int pollAccountCreationRequest(int param0, int param1, boolean param2, String param3, String param4, int param5, String param6) {
         LoginIdentifier var7 = null;
         RuntimeException var7_ref = null;
         LoginIdentifier var8 = null;

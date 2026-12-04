@@ -156,7 +156,7 @@ abstract class FrameTimer {
 
     static {
         field_a = "Orc Warrior";
-        field_c = IntrusiveNodeHashTable.b(-1);
+        field_c = IntrusiveNodeHashTable.createEightSlotWorkArray(-1);
         field_b = "Demon Lord";
     }
 }

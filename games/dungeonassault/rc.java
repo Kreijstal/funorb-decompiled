@@ -111,7 +111,7 @@ final class rc {
           for (var3 = 0; StripedProgressWidget.field_K.length > var3; var3++) {
             var4 = HorizontalScrollbar.field_A[var3];
             if (var4 < 0) {
-              var5 = ui.field_b;
+              var5 = HighscoreServiceReplies.field_b;
             } else {
               if (var4 == RaiderDefinition.field_h.field_b) {
                 var5 = CachedSpriteReference.field_a;

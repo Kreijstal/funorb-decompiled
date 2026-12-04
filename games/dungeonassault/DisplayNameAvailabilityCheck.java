@@ -38,11 +38,11 @@ final class DisplayNameAvailabilityCheck {
         if (!IntegerListNode.field_o.isBitSet(param3, (byte) 99)) {
           return;
         }
-        if (al.field_o.isBitSet(param1, (byte) 118)) {
+        if (HighscoreLookupRequest.field_o.isBitSet(param1, (byte) 118)) {
           return;
         }
         AccountCreationResultPanel.field_Sb[param1] = param0;
-        al.field_o.setBit(param1, -128);
+        HighscoreLookupRequest.field_o.setBit(param1, -128);
         if (param2 > 65) {
           ContentTransitionDialog.field_ob.addFirst(new IntegerListNode(param1), false);
           return;

@@ -14,7 +14,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     static String field_Ub;
 
     AccountCreationResultPanel(ModalDialogHost param0, AccountRegistrationPanel param1) {
-        super(param0, hc.field_f, qd.field_a, false, false);
+        super(param0, hc.field_f, RaidPartySelectionState.field_a, false, false);
         try {
           this.field_Ob = param1;
         } catch (RuntimeException runtimeException) {
@@ -25,7 +25,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
     final static void q(int param0) {
         ProgressMessageDialog.field_Hb = false;
         mo.field_g = null;
-        sn.field_a = null;
+        DungeonFrameDrawing.field_a = null;
         if (param0 == 61270) {
           LoginRequestType.field_b = null;
           RoomConstructionOptionWidget.field_Q = null;

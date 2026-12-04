@@ -102,7 +102,7 @@ final class ValidationStatusWidget extends RichTextWidget {
     final static void a(int param0) {
         LoginIdentifier.field_b = false;
         MenuScreen.field_t = false;
-        sn.a(49, param0);
+        DungeonFrameDrawing.a(49, param0);
         SpriteAnimationPlayer.field_d = GameSocketState.field_e;
         WhirlpoolHasher.field_i = GameSocketState.field_e;
     }
@@ -250,7 +250,7 @@ final class ValidationStatusWidget extends RichTextWidget {
                 }
                 break regionExit1;
               }
-              var5 = kj.field_k;
+              var5 = ProgressLookupRequest.field_k;
             }
             if (var5.equals(this.field_w)) {
               break regionExit1;

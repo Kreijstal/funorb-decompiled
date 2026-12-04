@@ -68,7 +68,7 @@ class PacketBuffer extends IntrusiveNode {
           if (var9 > 0 &&
             var8 > 0) {
             if (param5 != 256) {
-              qj.a(param4, 0, 0, var7, param3.field_B, var10, param5, var11, 0, 0, 0, 105, SoftwareRasterizer.field_b, var9, var6_int, var8);
+              DungeonRoomPreviewState.a(param4, 0, 0, var7, param3.field_B, var10, param5, var11, 0, 0, 0, 105, SoftwareRasterizer.field_b, var9, var6_int, var8);
               if (DungeonAssault.field_K == 0) {
                 return;
               }
@@ -788,7 +788,7 @@ class PacketBuffer extends IntrusiveNode {
                 this.var3 = 0;
             }
             void loadAchievementsInstructionsAndAdventurerNames() throws java.lang.RuntimeException {
-                d.field_d = param0;
+                DungeonLocalizationResources.field_d = param0;
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_game_name", false);
                 if (var2 != null) {
                   RememberedLoginMethod.field_h = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
@@ -1551,7 +1551,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("tutorial_dragonsofrenown2,1", false);
                 if (var2 != null) {
-                  qd.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  RaidPartySelectionState.field_e[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("tutorial_dragonsofrenown3,1", false);
                 if (var2 != null) {
@@ -1571,7 +1571,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("goblin_runt", param1);
                 if (null != var2) {
-                  d.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  DungeonLocalizationResources.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("saurus_spawn", false);
                 if (null != var2) {
@@ -1773,7 +1773,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("rot_worms", false);
                 if (null != var2) {
-                  cb.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  HighscoreSubmissionQueue.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("troglodytes", false);
                 if (null != var2) {
@@ -1849,7 +1849,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("tripwire_bell", param1);
                 if (var2 != null) {
-                  mi.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  DungeonMusicAndMenuResources.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("hall_of_glass", param1);
                 if (null != var2) {
@@ -1869,7 +1869,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_goblin_cleaver", false);
                 if (null != var2) {
-                  mm.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ProgressUpdateRequest.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_orc_warrior", false);
                 if (var2 != null) {
@@ -1977,7 +1977,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_death_knight", false);
                 if (null != var2) {
-                  kj.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ProgressLookupRequest.field_i = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_chaos_champion", false);
                 if (null != var2) {
@@ -2013,7 +2013,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_nails", false);
                 if (null != var2) {
-                  fn.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  HighscoreSubmission.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_hidden_pit", false);
                 if (var2 != null) {
@@ -2053,7 +2053,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_rot_worms", false);
                 if (null != var2) {
-                  ul.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ChatHistory.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_troglodytes", false);
                 if (var2 != null) {
@@ -2101,7 +2101,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_banshee", false);
                 if (var2 != null) {
-                  mj.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  HighscorePlayerNameRecord.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("desc_raging_beast", param1);
                 if (var2 != null) {
@@ -2273,11 +2273,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("ability_thief,0", param1);
                 if (null != var2) {
-                  qj.field_f[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DungeonRoomPreviewState.field_f[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("ability_thief,1", false);
                 if (var2 != null) {
-                  qj.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  DungeonRoomPreviewState.field_f[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("ability_summon,0", param1);
                 if (var2 != null) {
@@ -2457,11 +2457,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("ability_thief_brief,0", false);
                 if (var2 != null) {
-                  al.field_i[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  HighscoreLookupRequest.field_i[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("ability_thief_brief,1", false);
                 if (null != var2) {
-                  al.field_i[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  HighscoreLookupRequest.field_i[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("ability_summon_brief,0", false);
                 if (var2 != null) {
@@ -2521,11 +2521,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("ability_ferocity_brief,0", param1);
                 if (null != var2) {
-                  mi.field_a[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DungeonMusicAndMenuResources.field_a[0] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("ability_ferocity_brief,1", false);
                 if (var2 != null) {
-                  mi.field_a[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DungeonMusicAndMenuResources.field_a[1] = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("ability_firststrike_brief,0", false);
                 if (null != var2) {
@@ -3259,7 +3259,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_bounty", param1);
                 if (null != var2) {
-                  mi.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DungeonMusicAndMenuResources.field_c = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_bounty_protection", false);
                 if (null != var2) {
@@ -3307,7 +3307,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_hoard_room", param1);
                 if (null != var2) {
-                  ak.field_p = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  AchievementSubmission.field_p = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_accept", param1);
                 if (var2 != null) {
@@ -3331,7 +3331,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_plan", false);
                 if (var2 != null) {
-                  mm.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ProgressUpdateRequest.field_s = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_3dview", false);
                 if (null != var2) {
@@ -3533,7 +3533,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_raider_dodges", false);
                 if (var2 != null) {
-                  al.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  HighscoreLookupRequest.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_success", false);
                 if (var2 != null) {
@@ -3545,7 +3545,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_party_sneaks_past", false);
                 if (var2 != null) {
-                  qj.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DungeonRoomPreviewState.field_d = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_monster_failed_to_trap", false);
                 if (null != var2) {
@@ -3593,7 +3593,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_party_defeated", false);
                 if (null != var2) {
-                  al.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  HighscoreLookupRequest.field_n = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_hoardroom_hint", false);
                 if (null != var2) {
@@ -3709,7 +3709,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_raiders", false);
                 if (null != var2) {
-                  ak.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  AchievementSubmission.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_monsters", param1);
                 if (null != var2) {
@@ -3753,7 +3753,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_highest_x", false);
                 if (var2 != null) {
-                  mm.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
+                  ProgressUpdateRequest.field_j = IntrusiveDequeCursor.decodeCp1252Bytes(var2, param1);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_renown_x", false);
                 if (null != var2) {
@@ -3917,7 +3917,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_acv_riches", false);
                 if (null != var2) {
-                  fn.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  HighscoreSubmission.field_q = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = DungeonProfileState.readNamedDungeonTextBytes("text_acv_habit", param1);
                 if (var2 != null) {
@@ -3951,7 +3951,7 @@ class PacketBuffer extends IntrusiveNode {
                 if (var2 != null) {
                   f.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
-                d.field_d = null;
+                DungeonLocalizationResources.field_d = null;
             }
             void run() {
                 var3 = DungeonAssault.field_K;

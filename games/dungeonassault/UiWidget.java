@@ -105,7 +105,7 @@ class UiWidget extends IntrusiveNode {
           try {
             try {
               var4 = param1.getCodeBase();
-              var3 = RadialSelectorWidget.a((byte) 116, var4, param1).getFile();
+              var3 = RadialSelectorWidget.applyAppletContextToNavigationUrl((byte) 116, var4, param1).getFile();
               JavaScriptBridge.callWithArguments("updatelinks", param1, param0 ^ -15735, new Object[]{"home", var3 + "home.ws"});
               if (param0 != -106) {
                 UiWidget.writeBrowserCookie(true, (String) null, 27L, (java.applet.Applet) null, (String) null);
@@ -347,14 +347,14 @@ class UiWidget extends IntrusiveNode {
         while (true) {
           if (var4 < var5_int) {
             if (param2 == 452) {
-              var5 = PcmOutputWorker.b(param2 ^ 453);
+              var5 = PcmOutputWorker.getVisibleTooltipText(param2 ^ 453);
               if (var5 != null) {
                 LoginCredentials.field_a.drawTooltip(var5, 6710886, ScaledAnimationFrameCache.field_l, IntrusiveNodeHashTable.field_c);
               }
               return;
             }
             this.pointerPressed((UiWidget) null, -108, -48, 123, 4, (byte) -62, -69);
-            var5Lifetime2 = PcmOutputWorker.b(param2 ^ 453);
+            var5Lifetime2 = PcmOutputWorker.getVisibleTooltipText(param2 ^ 453);
             if (var5Lifetime2 != null) {
               LoginCredentials.field_a.drawTooltip(var5Lifetime2, 6710886, ScaledAnimationFrameCache.field_l, IntrusiveNodeHashTable.field_c);
             }
@@ -363,7 +363,7 @@ class UiWidget extends IntrusiveNode {
           this.drawWidget(var5_int, param1, 0, param0);
           var5_int++;
           if (var6 != 0) {
-            var5Lifetime1 = PcmOutputWorker.b(param2 ^ 453);
+            var5Lifetime1 = PcmOutputWorker.getVisibleTooltipText(param2 ^ 453);
             if (var5Lifetime1 != null) {
               LoginCredentials.field_a.drawTooltip(var5Lifetime1, 6710886, ScaledAnimationFrameCache.field_l, IntrusiveNodeHashTable.field_c);
             }

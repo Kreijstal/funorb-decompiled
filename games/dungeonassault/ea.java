@@ -34,7 +34,7 @@ final class ea {
         return LabeledWidgetContainer.field_L;
     }
 
-    final static void c(int param0) {
+    final static void clearMeshDepthBucketCounts(int param0) {
         int[] var1 = null;
         int var2 = 0;
         int var3 = 0;

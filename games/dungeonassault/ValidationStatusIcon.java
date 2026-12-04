@@ -128,7 +128,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("error_js5connect_full", 111);
                 if (var2 != null) {
-                  ul.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ChatHistory.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("error_js5connect", 124);
                 if (null != var2) {
@@ -1189,7 +1189,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("invalidpass", 94);
                 if (null != var2) {
-                  d.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DungeonLocalizationResources.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("retry", 116);
                 if (null != var2) {
@@ -1301,7 +1301,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("checking", 83);
                 if (null != var2) {
-                  kj.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ProgressLookupRequest.field_k = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_namealreadytaken", 83);
                 if (var2 != null) {
@@ -1373,7 +1373,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("creatingyouraccount", param0 ^ -27036);
                 if (null != var2) {
-                  qd.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  RaidPartySelectionState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_youmustaccept", param0 ^ -27106);
                 if (null != var2) {
@@ -1473,7 +1473,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_password_confirm", 85);
                 if (var2 != null) {
-                  qj.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  DungeonRoomPreviewState.field_a = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_email", param0 + 27138);
                 if (null != var2) {
@@ -1597,7 +1597,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_password_hint", 97);
                 if (var2 != null) {
-                  td.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  AccountCreationFlow.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_password_confirm_tooltip", param0 + 27141);
                 if (var2 != null) {
@@ -1681,7 +1681,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("create_alert_passcontainsname", 125);
                 if (null != var2) {
-                  qd.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  RaidPartySelectionState.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("create_alert_passcontainsemail", param0 ^ -27056);
                 if (var2 != null) {
@@ -1897,7 +1897,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("loading_extradata", 62);
                 if (null != var2) {
-                  kj.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  ProgressLookupRequest.field_m = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("loading_languages", param0 + 27179);
                 if (null != var2) {
@@ -2711,7 +2711,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.readNamedGameTextBytes("fs_accept_beforeaccept", 44);
                 if (null != var2) {
-                  mj.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
+                  HighscorePlayerNameRecord.field_b = IntrusiveDequeCursor.decodeCp1252Bytes(var2, false);
                 }
                 var2 = rp.readNamedGameTextBytes("fs_button_accept", 50);
                 if (null != var2) {

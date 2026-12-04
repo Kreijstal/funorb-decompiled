@@ -103,7 +103,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                                               DungeonImageButton.switchDungeonScreen(Bzip2State.field_z, 0, 13, false);
                                             } else {
                                               if (var4 == 22) {
-                                                if (ak.field_o[0] <= DungeonProfileState.field_d.field_m) {
+                                                if (AchievementSubmission.field_o[0] <= DungeonProfileState.field_d.field_m) {
                                                   ka.a(1);
                                                 }
                                               } else {
@@ -335,7 +335,7 @@ final class AchievementIconEntry extends IntrusiveNode {
                 return stackIn_78_0;
               }
             }
-            if (mm.field_t != 13) {
+            if (ProgressUpdateRequest.field_t != 13) {
               continue;
             }
             break;

@@ -203,9 +203,9 @@ class WidgetTreeNode extends ko {
         var21 = var19 + this.field_M;
         var22 = this.field_yb + var20;
         if (!this.field_ib) {
-          sn.a(-33, this.field_B, var16, this.field_zb, this.field_ub, this.field_ob);
+          DungeonFrameDrawing.drawNineSliceFrame(-33, this.field_B, var16, this.field_zb, this.field_ub, this.field_ob);
         } else {
-          sn.a(param10 + 100, param1, var16, param0, param2, param9);
+          DungeonFrameDrawing.drawNineSliceFrame(param10 + 100, param1, var16, param0, param2, param9);
         }
         if (var17 != null) {
           var23_int = this.field_zb + var21;

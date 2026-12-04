@@ -98,7 +98,7 @@ final class IntrusiveDequeCursor {
         }
     }
 
-    final static boolean a(int param0, String param1) {
+    final static boolean containsNonAsciiAlphanumeric(int param0, String param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         int var3 = 0;
@@ -114,7 +114,7 @@ final class IntrusiveDequeCursor {
           }
           for (var2_int = 0; param1.length() > var2_int; var2_int++) {
             var3 = param1.charAt(var2_int);
-            if (!StripedProgressWidget.a(param0 - 854863799, (char) var3) &&
+            if (!StripedProgressWidget.isAsciiLetter(param0 - 854863799, (char) var3) &&
               !EmailFormatValidator.isAsciiDigit(57, (char) var3)) {
               return true;
             }
