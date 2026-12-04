@@ -3,13 +3,13 @@
  */
 import java.io.*;
 
-abstract class rj extends IntrusiveNode {
+abstract class DungeonWidget extends IntrusiveNode {
     static String[] field_j;
     int field_v;
     boolean field_w;
-    rj field_r;
+    DungeonWidget field_r;
     int field_m;
-    en field_n;
+    DungeonTooltip field_n;
     int field_t;
     static boolean field_o;
     int field_p;
@@ -22,7 +22,7 @@ abstract class rj extends IntrusiveNode {
     Object field_u;
     int field_i;
 
-    final static byte[] a(CipherPacketBuffer param0, boolean param1, int param2, byte[] param3) {
+    final static byte[] readPackedByteArray(CipherPacketBuffer param0, boolean param1, int param2, byte[] param3) {
         int var4_int = 0;
         int var5 = 0;
         int var6 = 0;
@@ -82,7 +82,7 @@ abstract class rj extends IntrusiveNode {
         }
     }
 
-    final boolean a(byte param0, int param1, int param2) {
+    final boolean containsPointer(byte param0, int param1, int param2) {
         boolean stackIn_10_0 = false;
         if (!this.field_w) {
           return false;
@@ -199,7 +199,7 @@ abstract class rj extends IntrusiveNode {
 
     void a(int param0, int param1) {
         if (param0 != 1) {
-          rj.a((byte) -122, true);
+          DungeonWidget.a((byte) -122, true);
         }
         if (null != this.field_r) {
           this.field_r.a(1, param1);
@@ -265,7 +265,7 @@ abstract class rj extends IntrusiveNode {
           }
           if (param0 <= 23) {
             byte[] var3 = (byte[]) null;
-            rj.a((CipherPacketBuffer) null, false, -48, (byte[]) null);
+            DungeonWidget.readPackedByteArray((CipherPacketBuffer) null, false, -48, (byte[]) null);
           }
           if (0 == ImageProducerRasterBuffer.field_m.status) {
             return false;
@@ -274,7 +274,7 @@ abstract class rj extends IntrusiveNode {
           wh.field_e = dupTemp$0;
           EmailFormatValidator.field_o = dupTemp$0;
           if (ImageProducerRasterBuffer.field_m.status != 1) {
-            pd.field_A = SocketArchiveNetworkClient.field_B;
+            VerticalScrollbar.field_A = SocketArchiveNetworkClient.field_B;
           } else {
             try {
               sp.field_c = new BufferedSocket((java.net.Socket) (ImageProducerRasterBuffer.field_m.result), AlternateUsernameLoginCredentials.field_q);
@@ -282,14 +282,14 @@ abstract class rj extends IntrusiveNode {
               var5 = IntHashTable.field_c;
               var6 = var5;
               var6.position = 0;
-              pd.field_A = no.field_c;
+              VerticalScrollbar.field_A = no.field_c;
               ProxyAuthenticationRequiredException.field_f = !param1 ? -1 : -2;
               oc.field_E = !param1 ? -1 : -2;
               SpriteGeometry.field_C = !param1 ? -1 : -2;
               AccountRegistrationPanel.a(MouseInput.field_g, ac.field_B, ByteArrayPoolSupport.field_b, 119, SpriteGeometry.field_D);
               op.a(0, -1);
             } catch (IOException iOException) {
-              pd.field_A = SocketArchiveNetworkClient.field_B;
+              VerticalScrollbar.field_A = SocketArchiveNetworkClient.field_B;
             }
           }
           ImageProducerRasterBuffer.field_m = null;
@@ -301,22 +301,22 @@ abstract class rj extends IntrusiveNode {
         }
     }
 
-    rj a(int param0, int param1, int param2) {
-        if (this.a((byte) 114, param1, param2)) {
+    DungeonWidget a(int param0, int param1, int param2) {
+        if (this.containsPointer((byte) 114, param1, param2)) {
           return this;
         }
         if (param0 <= -10) {
           return null;
         }
-        return (rj) null;
+        return (DungeonWidget) null;
     }
 
-    rj(int param0, int param1, int param2, int param3, int param4) {
+    DungeonWidget(int param0, int param1, int param2, int param3, int param4) {
         this(param0, param1, param4);
         this.c(2, param3, param2);
     }
 
-    private rj(int param0, int param1, int param2) {
+    private DungeonWidget(int param0, int param1, int param2) {
         this.field_q = 0;
         this.field_i = param1;
         this.field_w = true;

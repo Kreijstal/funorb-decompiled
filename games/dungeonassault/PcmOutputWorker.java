@@ -8,7 +8,7 @@ final class PcmOutputWorker implements Runnable {
     static BufferedRandomAccessFile field_b;
     static String[] field_f;
     static String field_c;
-    static ph field_e;
+    static NormalMappedSprite field_e;
     PlatformTaskDispatcher field_h;
     volatile boolean field_d;
     volatile boolean field_a;
@@ -25,7 +25,7 @@ final class PcmOutputWorker implements Runnable {
 
     final static String b(int param0) {
         if (param0 != 1) {
-          field_e = (ph) null;
+          field_e = (NormalMappedSprite) null;
         }
         if (CachedArchiveSource.field_f) {
           return null;

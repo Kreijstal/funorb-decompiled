@@ -349,7 +349,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         int stackIn_60_1 = 0;
         Object var2 = null;
         Object var3 = null;
-        rj var4 = null;
+        DungeonWidget var4 = null;
         int var5 = 0;
         int var6 = 0;
         int var7 = 0;
@@ -396,7 +396,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           DungeonBuilderScreen.drawFramedSpriteAnimation(488, 54, this.field_H, DialogMessagePane.field_V);
         }
         this.a(false, 484, 327);
-        var4 = (rj) (this.field_p.beginBackward(-24172));
+        var4 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         do {
           if (var4 == null) {
             ad.field_e.h(187, 48);
@@ -407,7 +407,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
             break;
           }
           var4.a(68);
-          var4 = (rj) (this.field_p.nextBackward(4));
+          var4 = (DungeonWidget) (this.field_p.nextBackward(4));
         } while (var15 == 0);
         if (gl.field_Lb) {
           this.field_u.drawDungeon((byte) -55);
@@ -440,11 +440,11 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
             PacketBuffer.a(-(im.field_e.field_v >> 1) + 265, -(im.field_e.field_y >> 1) + 354, (byte) -86, im.field_e, 16744448, 96);
           }
         }
-        var4 = (rj) (this.field_p.beginBackward(-24172));
+        var4 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (true) {
           if (var4 != null) {
             var4.d(0);
-            var4 = (rj) (this.field_p.nextBackward(4));
+            var4 = (DungeonWidget) (this.field_p.nextBackward(4));
             if (var15 == 0) {
               continue;
             }
@@ -736,7 +736,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           }
           if (var2_ref_ai != null) {
             if (var2_ref_ai != SpriteGeometry.field_x) {
-              DefaultTextWidgetRenderer.field_r = (en) ((Object) new bd(var2_ref_ai.field_h));
+              DefaultTextWidgetRenderer.field_r = (DungeonTooltip) ((Object) new bd(var2_ref_ai.field_h));
               SpriteGeometry.field_x = var2_ref_ai;
             }
             uj.a(DefaultTextWidgetRenderer.field_r, 95);
@@ -1244,7 +1244,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
             }
           }
           if (var3 == 49) {
-            if (!ed.c(true) &&
+            if (!ScrollableWidgetContainer.c(true) &&
               !gm.field_d.field_H) {
               ac.field_B.writeCipheredByte((byte) -106, 58);
             }
@@ -1262,7 +1262,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         if (!gm.field_d.field_H) {
           var4 = var6 + SecondaryNodeDeque.field_c;
         }
-        this.field_b = (kl) ((Object) new lf(oa.field_h, var4));
+        this.field_b = (DungeonModalDialog) ((Object) new lf(oa.field_h, var4));
         return;
     }
 
@@ -1297,7 +1297,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         this.resetScreenWidgets();
         this.field_R = new nn(true);
         this.field_M = new nn(false);
-        ContentTransitionDialog.field_nb = new ed(8, 90, 180, 382);
+        ContentTransitionDialog.field_nb = new ScrollableWidgetContainer(8, 90, 180, 382);
         this.field_Q = ValidationStatusWidget.a(16, 12, IntrusiveNode.field_c, jm.field_i, param0 ^ -18245, lk.field_P);
         this.field_O = ValidationStatusWidget.a(472, 12, IntrusiveNode.field_c, jm.field_i, param0 ^ -18248, MatchingFieldValidator.field_r.toUpperCase());
         this.field_A = ResizableModalDialog.a(24, 87, 66, uj.field_c, this.field_M);
@@ -1313,13 +1313,13 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         this.field_p.addFirst(this.field_C, false);
         this.field_p.addFirst(this.field_P, false);
         this.field_p.addFirst(this.field_y, false);
-        this.field_A.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{ValidationStatusWidget.field_U}, SocketArchiveNetworkClient.field_w, 30496)));
-        this.field_L.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{qk.field_d}, SocketArchiveNetworkClient.field_w, param0 + 12257)));
-        this.field_C.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{dj.field_c}, SocketArchiveNetworkClient.field_w, param0 + 12257)));
-        this.field_P.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{BufferedSocket.field_a}, SocketArchiveNetworkClient.field_w, 30496)));
-        this.field_y.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{eg.field_f}, SocketArchiveNetworkClient.field_w, 30496)));
-        this.field_O.field_n = (en) ((Object) new e((String) null, pm.field_o, ProgressMessageDialog.field_Lb));
-        this.field_Q.field_n = (en) ((Object) new e((String) null, IntroSequenceScreen.field_u, DraggableWidgetContainer.field_M));
+        this.field_A.field_n = (DungeonTooltip) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{ValidationStatusWidget.field_U}, SocketArchiveNetworkClient.field_w, 30496)));
+        this.field_L.field_n = (DungeonTooltip) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{qk.field_d}, SocketArchiveNetworkClient.field_w, param0 + 12257)));
+        this.field_C.field_n = (DungeonTooltip) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{dj.field_c}, SocketArchiveNetworkClient.field_w, param0 + 12257)));
+        this.field_P.field_n = (DungeonTooltip) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{BufferedSocket.field_a}, SocketArchiveNetworkClient.field_w, 30496)));
+        this.field_y.field_n = (DungeonTooltip) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{eg.field_f}, SocketArchiveNetworkClient.field_w, 30496)));
+        this.field_O.field_n = (DungeonTooltip) ((Object) new e((String) null, pm.field_o, ProgressMessageDialog.field_Lb));
+        this.field_Q.field_n = (DungeonTooltip) ((Object) new e((String) null, IntroSequenceScreen.field_u, DraggableWidgetContainer.field_M));
         this.b((byte) 26);
         this.field_z = 0;
         this.field_s = false;
@@ -1332,7 +1332,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
         this.field_t.field_B = !gl.field_Lb ? true : false;
         this.field_p.addFirst(this.field_t, false);
         if (param0 == 18239) {
-          this.field_q = new sa(186, 401, 288, 71);
+          this.field_q = new AnimatedTooltipDisplay(186, 401, 288, 71);
           this.field_q.a(true, f.field_c, (byte) 91, wh.field_c, 16777215);
           return;
         }
@@ -1390,7 +1390,7 @@ final class DungeonBuilderScreen extends DungeonAssaultScreen {
           boolean decompiledFrameCompleted1 = true;
           boolean decompiledFrameCompleted0 = true;
           boolean decompiledFrameCompleted2 = true;
-          if (!ed.c(true)) {
+          if (!ScrollableWidgetContainer.c(true)) {
             ac.field_B.writeCipheredByte((byte) -127, 57);
             var2 = 0;
             while (var2 < 49) {

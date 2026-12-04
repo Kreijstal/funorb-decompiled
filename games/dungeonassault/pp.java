@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pp extends rj {
+final class pp extends DungeonWidget {
     static IntrusiveDeque field_K;
     static String[] field_F;
     static String field_I;

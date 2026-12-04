@@ -1,18 +1,18 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class TextTooltip extends en {
+final class TextTooltip extends DungeonTooltip {
     private String field_d;
     private String field_g;
     static RgbSprite field_f;
     private String field_e;
 
-    final static hl a(int param0, boolean param1, String param2, String param3) {
+    final static LoginCredentials a(int param0, boolean param1, String param2, String param3) {
         long var4_long = 0L;
         RuntimeException var4 = null;
         Object var6 = null;
         CharSequence var7 = null;
-        hl stackIn_6_0 = null;
+        LoginCredentials stackIn_6_0 = null;
         RuntimeException stackIn_9_0 = null;
         StringBuilder stackIn_9_1 = null;
         String stackIn_10_2 = null;
@@ -193,7 +193,7 @@ final class TextTooltip extends en {
         this(param0, param1, param0);
     }
 
-    final void a(int param0, sa param1) {
+    final void a(int param0, AnimatedTooltipDisplay param1) {
         RgbSprite discarded$0 = null;
         RgbSprite var3 = null;
         try {
@@ -201,7 +201,7 @@ final class TextTooltip extends en {
             discarded$0 = this.a((byte) -60, 34);
           }
           var3 = this.a((byte) 32, -40 + param1.field_b);
-          param1.a(var3, var3.field_v + 8, false, 112, -la.field_b.field_H + param1.field_y >> 1);
+          param1.showTooltipSprite(var3, var3.field_v + 8, false, 112, -la.field_b.field_H + param1.field_y >> 1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "qf.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

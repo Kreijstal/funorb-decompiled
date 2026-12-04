@@ -22,7 +22,7 @@ final class ba {
         field_e = null;
     }
 
-    final static void a(rj param0, byte param1, int param2) {
+    final static void a(DungeonWidget param0, byte param1, int param2) {
         kd.field_c = param2;
         uo.field_f = le.field_b[kd.field_c];
         fc.field_d = 0;
@@ -40,8 +40,8 @@ final class ba {
     final void rememberLoginMethod(int param0, java.applet.Applet param1) {
         try {
           if (param0 != 64) {
-            rj var4 = (rj) null;
-            ba.a((rj) null, (byte) 20, -83);
+            DungeonWidget var4 = (DungeonWidget) null;
+            ba.a((DungeonWidget) null, (byte) 20, -83);
           }
           UiWidget.a(false, "jagex-last-login-method", 31536000L, param1, this.field_g);
         } catch (RuntimeException runtimeException) {

@@ -31,11 +31,11 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         String stackIn_14_2 = null;
         RuntimeException decompiledCaughtException = null;
         try {
-          if (this.field_q.getValidationStatus(param1, 65) == pd.field_J) {
+          if (this.field_q.getValidationStatus(param1, 65) == VerticalScrollbar.field_J) {
             stackIn_3_0 = this.field_q.getValidationMessage((byte) 96, param1);
             return stackIn_3_0;
           }
-          if (this.getValidationStatus(param1, 60) == pd.field_J) {
+          if (this.getValidationStatus(param1, 60) == VerticalScrollbar.field_J) {
             stackIn_6_0 = CombatState.field_n;
             return stackIn_6_0;
           }
@@ -72,8 +72,8 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
         RuntimeException decompiledCaughtException = null;
         try {
           var3_int = -10 / ((5 - param1) / 44);
-          if (this.field_q.getValidationStatus(param0, 104) == pd.field_J) {
-            stackIn_2_0 = pd.field_J;
+          if (this.field_q.getValidationStatus(param0, 104) == VerticalScrollbar.field_J) {
+            stackIn_2_0 = VerticalScrollbar.field_J;
             return stackIn_2_0;
           }
           if (!param0.equals(this.field_m)) {
@@ -88,7 +88,7 @@ final class ConfirmedEmailAvailabilityValidator extends TextFieldValidator {
           if (this.field_s) {
             stackIn_12_0 = AwtRasterBuffer.field_d;
           } else {
-            stackIn_12_0 = pd.field_J;
+            stackIn_12_0 = VerticalScrollbar.field_J;
           }
           return stackIn_12_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

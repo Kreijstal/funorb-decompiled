@@ -38,13 +38,13 @@ final class ig {
             if (var2_int != -1) {
               args[var4] = StandardContentDialog.substituteIndexedPlaceholders(new String[]{Integer.toString(var2_int, 16)}, "<col=<%0>>", 30496) + var5;
             }
-            var6 = en.a(var5, -8634, "<col=");
-            var7 = en.a(var5, -8634, "</col>");
+            var6 = DungeonTooltip.findLastSubstringIndex(var5, -8634, "<col=");
+            var7 = DungeonTooltip.findLastSubstringIndex(var5, -8634, "</col>");
             if (var6 > var7) {
               var8 = var5.indexOf('>', var6);
               if (var8 != -1) {
                 var9 = var5.substring(5 + var6, var8);
-                var2_int = hl.a(-120, (CharSequence) ((Object) var9), 16);
+                var2_int = LoginCredentials.parseSignedIntInRadix(-120, (CharSequence) ((Object) var9), 16);
               }
             } else {
               if (var7 != -1) {

@@ -8,7 +8,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
     static RgbSprite field_r;
     static int field_t;
     static int field_n;
-    static en field_u;
+    static DungeonTooltip field_u;
     static boolean field_s;
     static RgbSprite[] field_m;
 
@@ -72,7 +72,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
                   48 != var4) {
                   rl.field_d[4].drawSilhouette(27 + var2, var3, var6);
                 }
-                ed.a(var3, var2, var4, (byte) -127, var6);
+                ScrollableWidgetContainer.a(var3, var2, var4, (byte) -127, var6);
                 rl.field_d[4].drawSilhouette(var2, var3 + 20, var6);
                 rl.field_d[5].drawSilhouette(27 + var2, 20 + var3, var6);
               }
@@ -93,7 +93,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
               if (stackIn_25_0 != stackIn_25_1) {
                 rl.field_d[5].drawSilhouette(var2Lifetime1, var3Lifetime1, var6Lifetime1);
                 rl.field_d[4].drawSilhouette(27 + var2Lifetime1, var3Lifetime1, var6Lifetime1);
-                ed.a(var3Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -93, var6Lifetime1);
+                ScrollableWidgetContainer.a(var3Lifetime1, var2Lifetime1, var4Lifetime1, (byte) -93, var6Lifetime1);
                 rl.field_d[5].drawSilhouette(27 + var2Lifetime1, var3Lifetime1 + 20 + 0, var6Lifetime1);
                 rl.field_d[4].drawSilhouette(var2Lifetime1, var3Lifetime1 + 20 - 0, var6Lifetime1);
               }
@@ -164,7 +164,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
         try {
           var4 = (CharSequence) ((Object) param0);
           if (!o.a((byte) 31, var4)) {
-            stackIn_3_0 = pd.field_J;
+            stackIn_3_0 = VerticalScrollbar.field_J;
             return stackIn_3_0;
           }
           if (!param0.equals(this.checkedName)) {
@@ -182,7 +182,7 @@ final class AccountNameAvailabilityValidator extends TextFieldValidator {
           if (this.nameAvailable) {
             stackIn_14_0 = AwtRasterBuffer.field_d;
           } else {
-            stackIn_14_0 = pd.field_J;
+            stackIn_14_0 = VerticalScrollbar.field_J;
           }
           return stackIn_14_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

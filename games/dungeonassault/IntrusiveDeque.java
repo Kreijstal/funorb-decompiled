@@ -122,7 +122,7 @@ final class IntrusiveDeque {
         if (param0 != 20) {
           return false;
         }
-        return null == RegistrationAgreementPane.field_R ? rj.field_o : true;
+        return null == RegistrationAgreementPane.field_R ? DungeonWidget.field_o : true;
     }
 
     public static void clearStaticReferences(int param0) {

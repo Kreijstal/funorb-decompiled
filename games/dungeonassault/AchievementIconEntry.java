@@ -121,11 +121,11 @@ final class AchievementIconEntry extends IntrusiveNode {
                                               }
                                             }
                                           } else {
-                                            if (!ed.c(true)) {
+                                            if (!ScrollableWidgetContainer.c(true)) {
                                               stackIn_67_0 = (!ve.a(false)) ? 0 : 12;
                                               gd.a(stackIn_67_0, 0, -3, false);
                                             } else {
-                                              bf.field_f[Bzip2State.field_z].field_b = (kl) ((Object) new pk(ub.field_k.toUpperCase(), ub.field_r, uo.field_e.toUpperCase(), hj.field_X, 0));
+                                              bf.field_f[Bzip2State.field_z].field_b = (DungeonModalDialog) ((Object) new pk(ub.field_k.toUpperCase(), ub.field_r, uo.field_e.toUpperCase(), hj.field_X, 0));
                                             }
                                           }
                                         }
@@ -169,8 +169,8 @@ final class AchievementIconEntry extends IntrusiveNode {
 
     public static void d(int param0) {
         if (param0 != 269) {
-          sa var2 = (sa) null;
-          AchievementIconEntry.a((sa) null, 77);
+          AnimatedTooltipDisplay var2 = (AnimatedTooltipDisplay) null;
+          AchievementIconEntry.a((AnimatedTooltipDisplay) null, 77);
         }
         field_m = null;
         field_n = null;
@@ -190,8 +190,8 @@ final class AchievementIconEntry extends IntrusiveNode {
             }
           }
           if (param0 != 0) {
-            sa var3 = (sa) null;
-            AchievementIconEntry.a((sa) null, 35);
+            AnimatedTooltipDisplay var3 = (AnimatedTooltipDisplay) null;
+            AchievementIconEntry.a((AnimatedTooltipDisplay) null, 35);
           }
           DropTargetWidgetContainer.field_G = true;
         } catch (RuntimeException runtimeException) {
@@ -229,8 +229,8 @@ final class AchievementIconEntry extends IntrusiveNode {
           if (null != MusicPatchEnvelope.field_q) {
             var2_int = MusicPatchEnvelope.field_q.length;
           } else {
-            if (en.field_b != null) {
-              var2_int = en.field_b.length;
+            if (DungeonTooltip.field_b != null) {
+              var2_int = DungeonTooltip.field_b.length;
             }
           }
           if (param1 != -20) {
@@ -349,8 +349,8 @@ final class AchievementIconEntry extends IntrusiveNode {
         }
     }
 
-    final static void a(sa param0, int param1) {
-        rj var2 = null;
+    final static void a(AnimatedTooltipDisplay param0, int param1) {
+        DungeonWidget var2 = null;
         try {
           var2 = ProgressDialog.field_ob;
           if (var2 != null &&

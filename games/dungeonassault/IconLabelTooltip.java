@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class IconLabelTooltip extends en {
+final class IconLabelTooltip extends DungeonTooltip {
     static String[] field_e;
     static RgbSprite field_f;
     static long[] field_g;
@@ -87,11 +87,11 @@ final class IconLabelTooltip extends en {
         }
     }
 
-    final void a(int param0, sa param1) {
+    final void a(int param0, AnimatedTooltipDisplay param1) {
         RgbSprite var3 = null;
         try {
           var3 = this.renderIconLabelTooltip((byte) 44);
-          param1.a(var3, param0, false, -5, param1.field_y - var3.field_v >> 1);
+          param1.showTooltipSprite(var3, param0, false, -5, param1.field_y - var3.field_v >> 1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "jf.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

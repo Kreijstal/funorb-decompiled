@@ -13,12 +13,12 @@ final class ka {
         }
         nf.field_y = -1;
         MusicPatchEnvelope.field_k = true;
-        ed var4 = eh.field_o;
-        ed var5 = var4;
+        ScrollableWidgetContainer var4 = eh.field_o;
+        ScrollableWidgetContainer var5 = var4;
         eh.field_o.field_N = false;
         var5.field_w = false;
         KeyboardInput.field_e.field_N = true;
-        ed var2 = KeyboardInput.field_e;
+        ScrollableWidgetContainer var2 = KeyboardInput.field_e;
         var2.field_w = true;
     }
 

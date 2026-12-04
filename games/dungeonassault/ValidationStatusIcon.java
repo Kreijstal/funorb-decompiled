@@ -136,7 +136,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("login_gameupdated", 73);
                 if (var2 != null) {
-                  ed.field_W = dj.a(var2, false);
+                  ScrollableWidgetContainer.field_W = dj.a(var2, false);
                 }
                 var2 = rp.a("create_unable", 70);
                 if (var2 != null) {
@@ -1549,7 +1549,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("login_username_tooltip", 74);
                 if (var2 != null) {
-                  rj.field_y = dj.a(var2, false);
+                  DungeonWidget.field_y = dj.a(var2, false);
                 }
                 var2 = rp.a("login_password_tooltip", 58);
                 if (null != var2) {
@@ -1617,7 +1617,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("create_optin_news_tooltip", 90);
                 if (var2 != null) {
-                  sa.field_h = dj.a(var2, false);
+                  AnimatedTooltipDisplay.field_h = dj.a(var2, false);
                 }
                 var2 = rp.a("create_u13_email_tooltip", 54);
                 if (null != var2) {
@@ -1869,7 +1869,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("loading_graphics", 93);
                 if (var2 != null) {
-                  sa.field_w = dj.a(var2, false);
+                  AnimatedTooltipDisplay.field_w = dj.a(var2, false);
                 }
                 var2 = rp.a("loading_models", 67);
                 if (var2 != null) {
@@ -1957,7 +1957,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("sound_colon", 85);
                 if (null != var2) {
-                  pd.field_B = dj.a(var2, false);
+                  VerticalScrollbar.field_B = dj.a(var2, false);
                 }
                 var2 = rp.a("music_colon", 91);
                 if (var2 != null) {
@@ -3031,57 +3031,57 @@ final class ValidationStatusIcon extends InteractiveWidget {
                 }
                 var2 = rp.a("subscription_cost_monthly,0", param0 ^ -27050);
                 if (null != var2) {
-                  kl.field_c[0] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[0] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,1", 59);
                 if (null != var2) {
-                  kl.field_c[1] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[1] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,2", param0 + 27171);
                 if (var2 != null) {
-                  kl.field_c[2] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[2] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,3", param0 + 27198);
                 if (var2 != null) {
-                  kl.field_c[3] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[3] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,4", 95);
                 if (var2 != null) {
-                  kl.field_c[4] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[4] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,5", 44);
                 if (null != var2) {
-                  kl.field_c[5] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[5] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,6", 61);
                 if (var2 != null) {
-                  kl.field_c[6] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[6] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,7", 99);
                 if (var2 != null) {
-                  kl.field_c[7] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[7] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,8", 121);
             }
             void loadSubscriptionText() throws java.lang.RuntimeException {
                 if (var2 != null) {
-                  kl.field_c[8] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[8] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,9", 100);
                 if (var2 != null) {
-                  kl.field_c[9] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[9] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,10", 67);
                 if (null != var2) {
-                  kl.field_c[10] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[10] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,11", param0 + 27159);
                 if (var2 != null) {
-                  kl.field_c[11] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[11] = dj.a(var2, false);
                 }
                 var2 = rp.a("subscription_cost_monthly,12", 106);
                 if (null != var2) {
-                  kl.field_c[12] = dj.a(var2, false);
+                  DungeonModalDialog.field_c[12] = dj.a(var2, false);
                 }
                 var2 = rp.a("sentence_separator", 103);
                 if (var2 != null) {
@@ -3356,7 +3356,7 @@ final class ValidationStatusIcon extends InteractiveWidget {
               return;
             }
           }
-          if (var8 != pd.field_J) {
+          if (var8 != VerticalScrollbar.field_J) {
             if (AwtRasterBuffer.field_d != var8) {
               return;
             }

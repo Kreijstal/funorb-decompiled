@@ -241,7 +241,7 @@ final class jm {
 
     final static void a(int param0) {
         int var1 = 0;
-        if (ed.c(true)) {
+        if (ScrollableWidgetContainer.c(true)) {
           return;
         }
         if (!jn.field_c) {

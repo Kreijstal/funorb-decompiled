@@ -72,14 +72,14 @@ final class d {
           }
         }
         if (!param0) {
-          sa.field_t = AlternateUsernameLoginCredentials.readHuffmanCompressedText(80, var8, 5);
+          AnimatedTooltipDisplay.field_t = AlternateUsernameLoginCredentials.readHuffmanCompressedText(80, var8, 5);
           kp.field_a = null;
           return new la(param0);
         }
         var5 = var8.readUnsignedShort(0);
         try {
           var9 = fm.field_f.a(var5, -19256);
-          sa.field_t = var9.c((byte) -122);
+          AnimatedTooltipDisplay.field_t = var9.c((byte) -122);
           if (tk.field_v.equals(CrossfadingMidiPcmStream.field_u)) {
             stackIn_24_0 = null;
           } else {
@@ -91,7 +91,7 @@ final class d {
           var6 = (Exception) (Object) decompiledCaughtException;
           sm.a((Throwable) ((Object) var6), 1, "CC1");
           kp.field_a = null;
-          sa.field_t = null;
+          AnimatedTooltipDisplay.field_t = null;
           return new la(param0);
         }
         return new la(param0);

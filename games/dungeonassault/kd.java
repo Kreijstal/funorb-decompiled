@@ -41,7 +41,7 @@ final class kd {
     }
 
     final static void a(int param0) {
-        hl.a(true);
+        LoginCredentials.a(true);
         sn.a(param0 ^ 61, param0);
     }
 

@@ -177,7 +177,7 @@ final class IntHashTable {
     final static void b(int param0) {
         ProxySocketConnector.field_k = new SoundCache(GuestPlayConfirmationForm.field_W, DualLinkNode.field_r);
         BufferedRandomAccessFile.a(false, 30, "menu_select");
-        sa.field_v = sh.a(-77, "da_ambience_drip", new int[]{110, 110, 110, 110, 140});
+        AnimatedTooltipDisplay.field_v = sh.a(-77, "da_ambience_drip", new int[]{110, 110, 110, 110, 140});
         hp.field_c = sh.a(-95, "da_ambience_insect", new int[]{256, 256, 168});
         Bzip2State.field_q = sh.a(param0 ^ -92, "da_door_open", new int[]{110, 100});
         om.field_b = BufferedRandomAccessFile.a(false, 140, "da_ambience_burning_torches_loop_4000ms");
@@ -197,9 +197,9 @@ final class IntHashTable {
         u.field_T[6] = BufferedRandomAccessFile.a(false, 256, "07-take upon yourself");
         u.field_T[7] = BufferedRandomAccessFile.a(false, 256, "08-defend your hoard");
         u.field_T[8] = BufferedRandomAccessFile.a(false, 256, "09-become the dragon king");
-        ed.a("goblin_defeat", 139, 1, 31353, "goblin_runt_reveal", 136);
+        ScrollableWidgetContainer.a("goblin_defeat", 139, 1, 31353, "goblin_runt_reveal", 136);
         bf.a(256, 2, 256, -18228, "saurus");
-        ed.a("goblin_defeat", 139, 3, 31353, "goblin_cleaver_reveal", 125);
+        ScrollableWidgetContainer.a("goblin_defeat", 139, 3, 31353, "goblin_cleaver_reveal", 125);
         bf.a(197, 4, 170, -18228, "ork");
         to.a(119, -116, 136, 140, "witch", 5);
         bf.a(125, 6, 115, -18228, "beastman");
@@ -212,7 +212,7 @@ final class IntHashTable {
         bf.a(200, 13, 200, -18228, "ogre");
         to.a(138, -110, 214, 134, "enchantress", 14);
         bf.a(256, 15, 256, -18228, "saurus");
-        ed.a("ork_defeat", 197, 16, 31353, "ork_reveal", 170);
+        ScrollableWidgetContainer.a("ork_defeat", 197, 16, 31353, "ork_reveal", 170);
         ByteArrayPoolSupport.a(165, "troll_defeat", 17, 149, 127, 165, "troll_reveal", "troll_reveal");
         to.a(160, param0 ^ -119, 134, 130, "northman_ranger", 18);
         to.a(100, -120, 146, 134, "dwarf_renegade", 19);

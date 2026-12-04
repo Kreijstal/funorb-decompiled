@@ -6,7 +6,7 @@ final class ProgressDialog extends ResizableModalDialog {
     private String field_jb;
     private StripedProgressWidget field_ub;
     private String field_ib;
-    static rj field_ob;
+    static DungeonWidget field_ob;
     static String field_mb;
     static String field_rb;
     static String field_nb;
@@ -33,7 +33,7 @@ final class ProgressDialog extends ResizableModalDialog {
           if (param1 != 2113632) {
             field_tb = -43;
           }
-          var4 = en.field_c;
+          var4 = DungeonTooltip.field_c;
           while (StripedProgressWidget.field_K.length > var3_int) {
             var5 = dd.field_A[var3_int];
             if (var5 < 0) {

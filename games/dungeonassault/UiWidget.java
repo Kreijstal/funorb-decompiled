@@ -42,9 +42,9 @@ class UiWidget extends IntrusiveNode {
             if (null != na.field_y) {
               na.field_y.shutdown(-65);
             }
-            if (null != sa.field_x) {
+            if (null != AnimatedTooltipDisplay.field_x) {
               try {
-                sa.field_x.close((byte) -118);
+                AnimatedTooltipDisplay.field_x.close((byte) -118);
               } catch (java.io.IOException decompiledCaughtParameter0) {
                 decompiledCaughtException = decompiledCaughtParameter0;
                 iOException = (IOException) (Object) decompiledCaughtException;
@@ -349,14 +349,14 @@ class UiWidget extends IntrusiveNode {
             if (param2 == 452) {
               var5 = PcmOutputWorker.b(param2 ^ 453);
               if (var5 != null) {
-                hl.field_a.a(var5, 6710886, fl.field_l, IntrusiveNodeHashTable.field_c);
+                LoginCredentials.field_a.a(var5, 6710886, fl.field_l, IntrusiveNodeHashTable.field_c);
               }
               return;
             }
             this.pointerPressed((UiWidget) null, -108, -48, 123, 4, (byte) -62, -69);
             var5Lifetime2 = PcmOutputWorker.b(param2 ^ 453);
             if (var5Lifetime2 != null) {
-              hl.field_a.a(var5Lifetime2, 6710886, fl.field_l, IntrusiveNodeHashTable.field_c);
+              LoginCredentials.field_a.a(var5Lifetime2, 6710886, fl.field_l, IntrusiveNodeHashTable.field_c);
             }
             return;
           }
@@ -365,7 +365,7 @@ class UiWidget extends IntrusiveNode {
           if (var6 != 0) {
             var5Lifetime1 = PcmOutputWorker.b(param2 ^ 453);
             if (var5Lifetime1 != null) {
-              hl.field_a.a(var5Lifetime1, 6710886, fl.field_l, IntrusiveNodeHashTable.field_c);
+              LoginCredentials.field_a.a(var5Lifetime1, 6710886, fl.field_l, IntrusiveNodeHashTable.field_c);
             }
             return;
           }
@@ -377,7 +377,7 @@ class UiWidget extends IntrusiveNode {
     }
 
     UiWidget(String param0, WidgetEventListener param1) {
-        this(param0, hl.field_a.field_m, param1);
+        this(param0, LoginCredentials.field_a.field_m, param1);
     }
 
     final boolean beginDebugTreeEntry(Hashtable param0, int param1, int param2, StringBuilder param3) {

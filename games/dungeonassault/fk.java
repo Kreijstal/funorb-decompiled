@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fk extends kl {
+final class fk extends DungeonModalDialog {
     private RgbSprite field_m;
     private RgbSprite field_u;
     private RgbSprite field_n;
@@ -436,7 +436,7 @@ final class fk extends kl {
         }
         RgbSprite var3 = new RgbSprite(this.field_a, this.field_i);
         RgbSprite var4 = new RgbSprite(this.field_a, this.field_i);
-        this.field_l = new ph(var3, var4);
+        this.field_l = new NormalMappedSprite(var3, var4);
         jh.a(this.field_l);
         if (param0 != 37) {
           return;

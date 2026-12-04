@@ -5,11 +5,11 @@ final class StatusEffectIndicator {
     RgbSprite field_c;
     String field_b;
     int field_a;
-    private en field_d;
+    private DungeonTooltip field_d;
 
-    final en getTooltip() {
+    final DungeonTooltip getTooltip() {
         if (this.field_d == null) {
-          this.field_d = (en) ((Object) new IconLabelTooltip(this));
+          this.field_d = (DungeonTooltip) ((Object) new IconLabelTooltip(this));
         }
         return this.field_d;
     }

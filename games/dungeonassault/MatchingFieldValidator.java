@@ -4,10 +4,10 @@
 final class MatchingFieldValidator extends TextFieldValidator {
     static String field_m;
     static String field_r;
-    static hl field_n;
+    static LoginCredentials field_n;
     private EditableTextField field_p;
     static String field_q;
-    static ph field_o;
+    static NormalMappedSprite field_o;
     static wk field_s;
 
     final String getValidationMessage(byte param0, String param1) {
@@ -72,7 +72,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
             var3 = ((FieldValidatorProvider) ((Object) this.field_p)).getFieldValidator(-122);
             if (var3 != null &&
               var3.getValidationStatus((byte) -99) != AwtRasterBuffer.field_d) {
-              stackIn_5_0 = pd.field_J;
+              stackIn_5_0 = VerticalScrollbar.field_J;
               return stackIn_5_0;
             }
           }
@@ -80,7 +80,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           if (param0.equals(this.field_p.field_w)) {
             stackIn_9_0 = AwtRasterBuffer.field_d;
           } else {
-            stackIn_9_0 = pd.field_J;
+            stackIn_9_0 = VerticalScrollbar.field_J;
           }
           return stackIn_9_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -107,7 +107,7 @@ final class MatchingFieldValidator extends TextFieldValidator {
           field_r = null;
           return;
         }
-        field_n = (hl) null;
+        field_n = (LoginCredentials) null;
         field_o = null;
         field_r = null;
     }

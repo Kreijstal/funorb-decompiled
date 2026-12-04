@@ -326,7 +326,7 @@ abstract class BitmapFont extends DualLinkNode {
                                 }
                               } else {
                                 var7 = (CharSequence) ((Object) param0.substring(5));
-                                field_L = hl.a(-123, var7, 16);
+                                field_L = LoginCredentials.parseSignedIntInRadix(-123, var7, 16);
                               }
                             } else {
                               field_S = -1;
@@ -336,7 +336,7 @@ abstract class BitmapFont extends DualLinkNode {
                           }
                         } else {
                           var6 = (CharSequence) ((Object) param0.substring(2));
-                          field_S = hl.a(-120, var6, 16);
+                          field_S = LoginCredentials.parseSignedIntInRadix(-120, var6, 16);
                         }
                       } else {
                         field_w = -1;
@@ -346,7 +346,7 @@ abstract class BitmapFont extends DualLinkNode {
                     }
                   } else {
                     var5 = (CharSequence) ((Object) param0.substring(4));
-                    field_w = hl.a(-126, var5, 16);
+                    field_w = LoginCredentials.parseSignedIntInRadix(-126, var5, 16);
                   }
                 } else {
                   field_F = field_y;
@@ -360,7 +360,7 @@ abstract class BitmapFont extends DualLinkNode {
             }
           } else {
             var3 = (CharSequence) ((Object) param0.substring(4));
-            field_O = hl.a(-124, var3, 16);
+            field_O = LoginCredentials.parseSignedIntInRadix(-124, var3, 16);
           }
         } catch (java.lang.Exception decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

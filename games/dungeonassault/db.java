@@ -406,7 +406,7 @@ final class db extends DungeonAssaultScreen {
         int var2 = 0;
         int var3 = 0;
         int var5_int = 0;
-        ed var5 = null;
+        ScrollableWidgetContainer var5 = null;
         int var6_int = 0;
         pp var6 = null;
         int var7 = 0;
@@ -447,7 +447,7 @@ final class db extends DungeonAssaultScreen {
         this.resetScreenWidgets();
         var3 = 0;
         fo.field_d = new nn(true);
-        eh.field_o = new ed(90, var2 + 7, 250, -var2 + 328);
+        eh.field_o = new ScrollableWidgetContainer(90, var2 + 7, 250, -var2 + 328);
         this.field_p.addFirst(eh.field_o, false);
         var16 = this.a(var3, -1, -111, true);
         var3 = var3 + (var16.field_x + 3);
@@ -460,12 +460,12 @@ final class db extends DungeonAssaultScreen {
           var7 = stackIn_5_0;
           var17 = this.a(var3, var6_int, 32, var7 != 0);
           var3 = var3 + (3 + var17.field_x);
-          stackOut_5_0 = RichTextWidget.a(126, var6_int).equals(RichTextWidget.a(123, var6_int + rj.field_l));
+          stackOut_5_0 = RichTextWidget.a(126, var6_int).equals(RichTextWidget.a(123, var6_int + DungeonWidget.field_l));
           stackIn_10_0 = stackOut_5_0 ? 1 : 0;
           stackIn_6_0 = stackOut_5_0;
           if (var10 == 0) {
             if (!stackIn_6_0) {
-              var18 = this.a(var3, rj.field_l + var6_int, -7, var7 != 0);
+              var18 = this.a(var3, DungeonWidget.field_l + var6_int, -7, var7 != 0);
               var3 = var3 + (3 + var18.field_x);
             }
             var5_int++;
@@ -488,14 +488,14 @@ final class db extends DungeonAssaultScreen {
             var7Lifetime1 = stackIn_16_0;
             var19 = this.a(var3, var6_intLifetime1, 2, var7Lifetime1 != 0);
             var3 = var3 + (var19.field_x + 3);
-            stackOut_16_0 = RichTextWidget.a(117, var6_intLifetime1).equals(RichTextWidget.a(122, rj.field_l + var6_intLifetime1));
+            stackOut_16_0 = RichTextWidget.a(117, var6_intLifetime1).equals(RichTextWidget.a(122, DungeonWidget.field_l + var6_intLifetime1));
             stackIn_24_0 = stackOut_16_0 ? 1 : 0;
             stackIn_17_0 = stackOut_16_0;
             if (var10 != 0) {
               break scanLoop1;
             }
             if (!stackIn_17_0) {
-              var20 = this.a(var3, var6_intLifetime1 + rj.field_l, 99, var7Lifetime1 != 0);
+              var20 = this.a(var3, var6_intLifetime1 + DungeonWidget.field_l, 99, var7Lifetime1 != 0);
               var3 = var3 + (3 + var20.field_x);
             }
             if (var7Lifetime1 != 0) {
@@ -515,14 +515,14 @@ final class db extends DungeonAssaultScreen {
             var7Lifetime2 = stackIn_29_0;
             var21 = this.a(var3, var6_intLifetime2, -117, var7Lifetime2 != 0);
             var3 = var3 + (var21.field_x + 3);
-            stackOut_29_0 = RichTextWidget.a(120, var6_intLifetime2).equals(RichTextWidget.a(120, var6_intLifetime2 + rj.field_l));
+            stackOut_29_0 = RichTextWidget.a(120, var6_intLifetime2).equals(RichTextWidget.a(120, var6_intLifetime2 + DungeonWidget.field_l));
             stackIn_36_0 = stackOut_29_0 ? 1 : 0;
             stackIn_30_0 = stackOut_29_0;
             if (var10 != 0) {
               break scanLoop2;
             }
             if (!stackIn_30_0) {
-              var22 = this.a(var3, rj.field_l + var6_intLifetime2, 47, var7Lifetime2 != 0);
+              var22 = this.a(var3, DungeonWidget.field_l + var6_intLifetime2, 47, var7Lifetime2 != 0);
               var3 = var3 + (var22.field_x + 3);
             }
             if (var7Lifetime2 != 0) {
@@ -542,14 +542,14 @@ final class db extends DungeonAssaultScreen {
             var7Lifetime3 = stackIn_41_0;
             var23 = this.a(var3, var6_intLifetime3, -112, var7Lifetime3 != 0);
             var3 = var3 + (var23.field_x + 3);
-            stackOut_41_0 = RichTextWidget.a(120, var6_intLifetime3).equals(RichTextWidget.a(119, rj.field_l + var6_intLifetime3));
+            stackOut_41_0 = RichTextWidget.a(120, var6_intLifetime3).equals(RichTextWidget.a(119, DungeonWidget.field_l + var6_intLifetime3));
             stackIn_49_0 = stackOut_41_0 ? 1 : 0;
             stackIn_42_0 = stackOut_41_0;
             if (var10 != 0) {
               break scanLoop3;
             }
             if (!stackIn_42_0) {
-              var24 = this.a(var3, var6_intLifetime3 + rj.field_l, 18, var7Lifetime3 != 0);
+              var24 = this.a(var3, var6_intLifetime3 + DungeonWidget.field_l, 18, var7Lifetime3 != 0);
               var3 = var3 + (var24.field_x + 3);
             }
             if (var7Lifetime3 != 0) {
@@ -570,8 +570,8 @@ final class db extends DungeonAssaultScreen {
           var25 = this.a(var3, var6_intLifetime4, -121, var7Lifetime4 != 0);
           var3 = var3 + (3 + var25.field_x);
           if (var10 == 0) {
-            if (!RichTextWidget.a(122, var6_intLifetime4).equals(RichTextWidget.a(121, rj.field_l + var6_intLifetime4))) {
-              var26 = this.a(var3, rj.field_l + var6_intLifetime4, -111, var7Lifetime4 != 0);
+            if (!RichTextWidget.a(122, var6_intLifetime4).equals(RichTextWidget.a(121, DungeonWidget.field_l + var6_intLifetime4))) {
+              var26 = this.a(var3, DungeonWidget.field_l + var6_intLifetime4, -111, var7Lifetime4 != 0);
               var3 = var3 + (3 + var26.field_x);
             }
             var5_intLifetime3++;
@@ -581,7 +581,7 @@ final class db extends DungeonAssaultScreen {
         }
         if (decompiledNaturalLoopExit0) {
           MidiNoteMask.field_j = new nn(true);
-          KeyboardInput.field_e = new ed(90, 7 + var2, 250, -var2 + 328);
+          KeyboardInput.field_e = new ScrollableWidgetContainer(90, 7 + var2, 250, -var2 + 328);
         }
         var5 = KeyboardInput.field_e;
         KeyboardInput.field_e.field_N = false;
@@ -632,7 +632,7 @@ final class db extends DungeonAssaultScreen {
         if (DefaultTextWidgetRenderer.field_s == ContentTransitionDialog.field_mb) {
           var2 = ((lk) (MidiNoteMask.field_j.field_l)).field_O;
           if (0 == gm.field_d.field_e) {
-            this.field_b = (kl) ((Object) new pk(ag.field_b, oj.field_c, var2));
+            this.field_b = (DungeonModalDialog) ((Object) new pk(ag.field_b, oj.field_c, var2));
             if (DungeonAssault.field_K != 0) {
               this.a((byte) 88, var2);
             }
@@ -907,11 +907,11 @@ final class db extends DungeonAssaultScreen {
         int var2 = 0;
         int var3 = 0;
         int var4 = 0;
-        rj var5 = null;
+        DungeonWidget var5 = null;
         int var6 = 0;
         int var7 = 0;
         int[] var11 = null;
-        rj var5Lifetime1;
+        DungeonWidget var5Lifetime1;
         var7 = DungeonAssault.field_K;
         this.field_e.b(0, 0);
         var2 = 0;
@@ -942,11 +942,11 @@ final class db extends DungeonAssaultScreen {
         SoftwareRasterizer.restoreClip(var11);
         SoftwareRasterizer.fillRectangleAlpha(80, 250, 256, 85, 1118481, 128);
         SoftwareRasterizer.drawRectangleOutlineAlpha(80, 250, 256, 85, 5592405, 128);
-        var5 = (rj) (this.field_p.beginBackward(-24172));
+        var5 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         scanLoop1: while (true) {
           if (var5 != null) {
             var5.a(102);
-            var5 = (rj) (this.field_p.nextBackward(4));
+            var5 = (DungeonWidget) (this.field_p.nextBackward(4));
             if (var7 == 0) {
               continue;
             }
@@ -988,10 +988,10 @@ final class db extends DungeonAssaultScreen {
         } else {
           this.a(197376);
         }
-        var5Lifetime1 = (rj) (this.field_p.beginBackward(-24172));
+        var5Lifetime1 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (var5Lifetime1 != null) {
           var5Lifetime1.d(0);
-          var5Lifetime1 = (rj) (this.field_p.nextBackward(4));
+          var5Lifetime1 = (DungeonWidget) (this.field_p.nextBackward(4));
           if (var7 != 0) {
             return;
           }

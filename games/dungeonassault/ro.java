@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ro extends kl {
+final class ro extends DungeonModalDialog {
     private int field_r;
     private int field_A;
     private int field_t;
@@ -11,7 +11,7 @@ final class ro extends kl {
     private int field_z;
     private RgbSprite field_v;
     private pp field_s;
-    private sa field_w;
+    private AnimatedTooltipDisplay field_w;
     private RgbSprite field_q;
     private eh field_y;
     static boolean field_u;
@@ -364,7 +364,7 @@ final class ro extends kl {
           this.field_n = null;
           return;
         }
-        this.field_w = (sa) null;
+        this.field_w = (AnimatedTooltipDisplay) null;
         if (this.field_n != null) {
           this.field_n.b((byte) 30);
         }
@@ -400,10 +400,10 @@ final class ro extends kl {
         var5.field_B = var4;
         var5.field_v = this.field_i - 28;
         var5.field_y = this.field_a - 32;
-        ph var6 = new ph(var3, var5);
+        NormalMappedSprite var6 = new NormalMappedSprite(var3, var5);
         RgbSprite var7 = new RgbSprite(this.field_a, this.field_i);
         RgbSprite var8 = new RgbSprite(this.field_a, this.field_i);
-        this.field_l = new ph(var7, var8);
+        this.field_l = new NormalMappedSprite(var7, var8);
         jh.a(this.field_l);
         if (param0 == 37) {
           var6.b(16, 16);
@@ -536,7 +536,7 @@ final class ro extends kl {
         RgbSprite var5 = null;
         try {
           if (this.field_w == null) {
-            this.field_w = new sa(60 + this.field_k, (la.field_b.field_H >> 1) - 120 + (this.field_i + this.field_j), this.field_a - 120, 80);
+            this.field_w = new AnimatedTooltipDisplay(60 + this.field_k, (la.field_b.field_H >> 1) - 120 + (this.field_i + this.field_j), this.field_a - 120, 80);
             this.field_w.field_k = 0;
             var5 = new RgbSprite(this.field_a - 120, 80);
             jh.a(var5);
@@ -695,7 +695,7 @@ final class ro extends kl {
           }
           return;
         }
-        this.field_w.a(false);
+        this.field_w.advanceTooltipAnimation(false);
         var2Lifetime1 = 93 % ((-34 - param0) / 57);
         if (this.field_v != null) {
           this.field_z = this.field_z + 1;
@@ -849,7 +849,7 @@ final class ro extends kl {
                 db.field_v.drawString(gh.a(-var6, (byte) -123), var7, var8, this.field_r, -1);
                 var8 = var8 + (2 + db.field_v.field_H);
               } else {
-                db.field_v.drawRightAligned(kl.field_e, var7, var8, this.field_r, -1);
+                db.field_v.drawRightAligned(DungeonModalDialog.field_e, var7, var8, this.field_r, -1);
                 db.field_v.drawString(gh.a(var6, (byte) -122), var7, var8, this.field_r, -1);
                 var8 = var8 + (2 + db.field_v.field_H);
                 var9 = (double)gm.field_d.field_b / (double)gm.field_d.field_l;

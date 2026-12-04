@@ -120,7 +120,7 @@ final class vj {
     }
 
     final static void a(byte param0, int param1, int param2) {
-        vl.field_m = param1;
+        EmailLoginCredentials.field_m = param1;
         if (param0 <= 5) {
           field_c = (String) null;
         }

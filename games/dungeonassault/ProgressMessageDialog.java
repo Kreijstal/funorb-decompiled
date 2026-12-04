@@ -229,9 +229,9 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
         var3 = DungeonAssault.field_K;
         try {
           if (mm.field_q == -1 &&
-            vl.field_m == -1) {
+            EmailLoginCredentials.field_m == -1) {
             mm.field_q = hj.field_S;
-            vl.field_m = eh.field_h;
+            EmailLoginCredentials.field_m = eh.field_h;
           }
           boolean decompiledFrameRemainder0 = true;
           no.field_a = no.field_a + 1;
@@ -272,12 +272,12 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             } else {
               CachedArchiveSource.field_f = false;
             }
-            fl.field_l = vl.field_m;
+            fl.field_l = EmailLoginCredentials.field_m;
           }
           if (!CachedArchiveSource.field_f &&
             no.field_a < MusicPatchNode.field_z &&
             cp.field_U) {
-            fl.field_l = vl.field_m;
+            fl.field_l = EmailLoginCredentials.field_m;
             no.field_a = 0;
             IntrusiveNodeHashTable.field_c = mm.field_q;
           }
@@ -287,7 +287,7 @@ class ProgressMessageDialog extends ContentTransitionDialog implements WidgetAct
             no.field_a = 0;
             CachedArchiveSource.field_f = false;
           }
-          vl.field_m = -1;
+          EmailLoginCredentials.field_m = -1;
           var2_intLifetime1 = 76 % ((param1 + 27) / 44);
           mm.field_q = -1;
           return;

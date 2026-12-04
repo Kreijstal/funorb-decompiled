@@ -75,7 +75,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         int var2Lifetime1;
         var3 = DungeonAssault.field_K;
         if (gm.field_d.field_s >= ac.field_s) {
-          if (!ed.c(true)) {
+          if (!ScrollableWidgetContainer.c(true)) {
             ac.field_B.writeCipheredByte((byte) -112, 56);
             for (var2 = 0; var2 < 8; var2++) {
               if (SocketConnector.field_i[var2] == gm.field_d.field_a[var2]) {
@@ -109,13 +109,13 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         RgbSprite stackIn_36_0 = null;
         Object var2;
         Object var3;
-        rj var4;
+        DungeonWidget var4;
         RaiderDefinition var5;
         int var6;
         int var7;
         RgbSprite var8;
         int var9;
-        rj var4Lifetime1;
+        DungeonWidget var4Lifetime1;
         var9 = DungeonAssault.field_K;
         super.renderScreen(param0);
         this.field_e.b(0, 0);
@@ -149,10 +149,10 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           RaiderRecruitmentScreen.drawRaiderStatBars(339, 289, (Raider) (var2), 0);
         }
         this.drawRecruitmentCosts(286, 144, 476);
-        var4 = (rj) (this.field_p.beginBackward(-24172));
+        var4 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (var4 != null) {
           var4.a(93);
-          var4 = (rj) (this.field_p.nextBackward(4));
+          var4 = (DungeonWidget) (this.field_p.nextBackward(4));
         }
         ad.field_e.h(188, 48);
         ad.field_e.i(188, -ad.field_e.field_b + 40);
@@ -165,10 +165,10 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         }
         RaiderRecruitmentScreen.applyScreenLighting();
         this.field_q.a((byte) -40);
-        var4Lifetime1 = (rj) (this.field_p.beginBackward(-24172));
+        var4Lifetime1 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (var4Lifetime1 != null) {
           var4Lifetime1.d(0);
-          var4Lifetime1 = (rj) (this.field_p.nextBackward(4));
+          var4Lifetime1 = (DungeonWidget) (this.field_p.nextBackward(4));
         }
         this.g(0);
         this.field_y.d();
@@ -262,7 +262,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         Raider var2_ref_hb;
         StatusEffectIndicator[] var3;
         Raider var3_ref;
-        en var4;
+        DungeonTooltip var4;
         int var5;
         int var6;
         int var7;
@@ -297,7 +297,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           null != SocketConnector.field_i[this.field_t]) {
           var15 = SocketConnector.field_i[this.field_t];
           if (ld.field_e != var15) {
-            RadialSelectorWidget.field_Q = (en) ((Object) new fc((CombatState) null, var15));
+            RadialSelectorWidget.field_Q = (DungeonTooltip) ((Object) new fc((CombatState) null, var15));
             ld.field_e = var15;
           }
           var16 = var15.field_i;
@@ -351,13 +351,13 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
                   }
                   break regionExit1;
                 }
-                if (DefaultTextWidgetRenderer.field_s == hl.field_b) {
+                if (DefaultTextWidgetRenderer.field_s == LoginCredentials.field_b) {
                   this.a(0, 0);
                 } else {
                   if (DefaultTextWidgetRenderer.field_s == hi.field_a) {
                     this.a(1, 0);
                   } else {
-                    if (DefaultTextWidgetRenderer.field_s != kl.field_h) {
+                    if (DefaultTextWidgetRenderer.field_s != DungeonModalDialog.field_h) {
                       if (cd.field_d == DefaultTextWidgetRenderer.field_s) {
                         this.a(5, 0);
                       } else {
@@ -511,38 +511,38 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
         this.resetScreenWidgets();
         op.field_d = new nn(true);
         SpriteAnimationPlayer.field_f = new nn(false);
-        IntroSequenceScreen.field_t = new ed(8, 90, 180, 382);
+        IntroSequenceScreen.field_t = new ScrollableWidgetContainer(8, 90, 180, 382);
         sn.field_b = ValidationStatusWidget.a(16, 12, IntrusiveNode.field_c, jm.field_i, -107, lk.field_P);
         MouseWheelInput.field_a = ValidationStatusWidget.a(472, 12, IntrusiveNode.field_c, jm.field_i, -76, MatchingFieldValidator.field_r.toUpperCase());
-        NetworkGameClient.field_y = ValidationStatusWidget.a((164 - jm.field_i.field_y >> 1) + 340, 376, IntrusiveNode.field_c, jm.field_i, -100, sa.field_e);
-        hl.field_b = ResizableModalDialog.a(22, param0 ^ 38, 65, uj.field_c, SpriteAnimationPlayer.field_f);
+        NetworkGameClient.field_y = ValidationStatusWidget.a((164 - jm.field_i.field_y >> 1) + 340, 376, IntrusiveNode.field_c, jm.field_i, -100, AnimatedTooltipDisplay.field_e);
+        LoginCredentials.field_b = ResizableModalDialog.a(22, param0 ^ 38, 65, uj.field_c, SpriteAnimationPlayer.field_f);
         hi.field_a = ResizableModalDialog.a(55, 109, 65, gd.field_E, SpriteAnimationPlayer.field_f);
-        kl.field_h = ResizableModalDialog.a(86, 104, 65, jj.field_b, SpriteAnimationPlayer.field_f);
+        DungeonModalDialog.field_h = ResizableModalDialog.a(86, 104, 65, jj.field_b, SpriteAnimationPlayer.field_f);
         cd.field_d = ResizableModalDialog.a(117, 87, 65, ProxyAuthenticationRequiredException.field_d, SpriteAnimationPlayer.field_f);
         am.field_f = ResizableModalDialog.a(148, param0 + 54, param0, pk.field_o, SpriteAnimationPlayer.field_f);
         this.field_p.addFirst(IntroSequenceScreen.field_t, false);
         this.field_p.addFirst(sn.field_b, false);
         this.field_p.addFirst(MouseWheelInput.field_a, false);
         this.field_p.addFirst(NetworkGameClient.field_y, false);
-        this.field_p.addFirst(hl.field_b, false);
+        this.field_p.addFirst(LoginCredentials.field_b, false);
         this.field_p.addFirst(hi.field_a, false);
-        this.field_p.addFirst(kl.field_h, false);
+        this.field_p.addFirst(DungeonModalDialog.field_h, false);
         this.field_p.addFirst(cd.field_d, false);
         this.field_p.addFirst(am.field_f, false);
         this.buildRecruitmentOptions(-122);
         this.field_G = 0;
         this.field_E = false;
-        SpriteAnimationPlayer.field_f.a(hl.field_b, -256);
+        SpriteAnimationPlayer.field_f.a(LoginCredentials.field_b, -256);
         this.a(0, 0);
-        this.field_q = new sa(262, 412, 280, 56);
+        this.field_q = new AnimatedTooltipDisplay(262, 412, 280, 56);
         this.field_q.a(true, lg.field_h, (byte) 91, a.field_m, 16777215);
-        hl.field_b.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{ValidationStatusWidget.field_U}, ib.field_c, 30496)));
-        hi.field_a.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{qk.field_d}, ib.field_c, 30496)));
-        kl.field_h.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{dj.field_c}, ib.field_c, param0 ^ 30561)));
-        cd.field_d.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{pm.field_n}, ib.field_c, 30496)));
-        am.field_f.field_n = (en) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{nf.field_x}, ib.field_c, 30496)));
-        MouseWheelInput.field_a.field_n = (en) ((Object) new e((String) null, pm.field_o, ProgressMessageDialog.field_Lb));
-        sn.field_b.field_n = (en) ((Object) new e((String) null, IntroSequenceScreen.field_u, DraggableWidgetContainer.field_M));
+        LoginCredentials.field_b.field_n = (DungeonTooltip) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{ValidationStatusWidget.field_U}, ib.field_c, 30496)));
+        hi.field_a.field_n = (DungeonTooltip) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{qk.field_d}, ib.field_c, 30496)));
+        DungeonModalDialog.field_h.field_n = (DungeonTooltip) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{dj.field_c}, ib.field_c, param0 ^ 30561)));
+        cd.field_d.field_n = (DungeonTooltip) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{pm.field_n}, ib.field_c, 30496)));
+        am.field_f.field_n = (DungeonTooltip) ((Object) new e(StandardContentDialog.substituteIndexedPlaceholders(new String[]{nf.field_x}, ib.field_c, 30496)));
+        MouseWheelInput.field_a.field_n = (DungeonTooltip) ((Object) new e((String) null, pm.field_o, ProgressMessageDialog.field_Lb));
+        sn.field_b.field_n = (DungeonTooltip) ((Object) new e((String) null, IntroSequenceScreen.field_u, DraggableWidgetContainer.field_M));
         this.a((byte) -112, -1);
     }
 
@@ -601,7 +601,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           }
         }
         if (var3 != 8) {
-          this.field_b = (kl) ((Object) new lf(oa.field_h, pb.field_F));
+          this.field_b = (DungeonModalDialog) ((Object) new lf(oa.field_h, pb.field_F));
           return;
         }
         if (ByteArrayPoolSupport.field_g &&
@@ -807,7 +807,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
           var3 = SocketConnector.field_i[this.field_C];
         }
         if (var3 == null) {
-          mi.a(NetworkGameClient.field_y, sa.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
+          mi.a(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
           NetworkGameClient.field_y.field_w = false;
         } else {
           var4 = ((Raider) (var3)).field_n;
@@ -816,16 +816,16 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
               ((Raider) (var3)).field_g >= var4.field_r &&
               ((Raider) (var3)).field_f >= var4.field_b &&
               ((Raider) (var3)).field_k >= var4.field_o) {
-              mi.a(NetworkGameClient.field_y, sa.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
+              mi.a(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
               NetworkGameClient.field_y.field_w = false;
               return;
             }
             mi.a(NetworkGameClient.field_y, MenuSelectionInput.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
-            NetworkGameClient.field_y.field_n = (en) ((Object) new e((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), gh.a(FrameTimer.a(-1704798751, var4), (byte) -111)}, t.field_c, 30496), (String) null));
+            NetworkGameClient.field_y.field_n = (DungeonTooltip) ((Object) new e((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), gh.a(FrameTimer.a(-1704798751, var4), (byte) -111)}, t.field_c, 30496), (String) null));
             NetworkGameClient.field_y.field_w = true;
           } else {
-            mi.a(NetworkGameClient.field_y, sa.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
-            NetworkGameClient.field_y.field_n = (en) ((Object) new e((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), gh.a(FrameTimer.a(-1704798751, var4), (byte) -102)}, e.field_g, 30496), (String) null));
+            mi.a(NetworkGameClient.field_y, AnimatedTooltipDisplay.field_e, IntrusiveNode.field_c, 13195, jm.field_i);
+            NetworkGameClient.field_y.field_n = (DungeonTooltip) ((Object) new e((String) null, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var4.field_F.toUpperCase(), gh.a(FrameTimer.a(-1704798751, var4), (byte) -102)}, e.field_g, 30496), (String) null));
             NetworkGameClient.field_y.field_w = true;
           }
         }
@@ -853,7 +853,7 @@ final class RaiderRecruitmentScreen extends DungeonAssaultScreen {
             var5 = new u(10, var2, var4);
             var2 = var2 + (10 + var5.field_x);
             lf.field_y[var3] = var5;
-            var5.field_n = (en) ((Object) new fc(var4));
+            var5.field_n = (DungeonTooltip) ((Object) new fc(var4));
             op.field_d.a((gd) (var5), (byte) -20);
           }
         }

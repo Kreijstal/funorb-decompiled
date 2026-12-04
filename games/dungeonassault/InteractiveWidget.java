@@ -191,7 +191,7 @@ class InteractiveWidget extends UiWidget {
     }
 
     InteractiveWidget(String param0, WidgetEventListener param1) {
-        this(param0, hl.field_a.field_o, param1);
+        this(param0, LoginCredentials.field_a.field_o, param1);
     }
 
     boolean handleKey(UiWidget param0, char param1, int param2, byte param3) {
@@ -323,7 +323,7 @@ class InteractiveWidget extends UiWidget {
         this.field_C = true;
         this.field_B = true;
         this.field_F = false;
-        this.field_o = hl.field_a.field_d;
+        this.field_o = LoginCredentials.field_a.field_d;
     }
 
     static {

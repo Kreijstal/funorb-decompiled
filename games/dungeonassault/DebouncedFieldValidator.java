@@ -6,7 +6,7 @@ abstract class DebouncedFieldValidator implements FieldValidator {
     private long field_b;
     static String field_f;
     static ad field_d;
-    static en field_e;
+    static DungeonTooltip field_e;
     static String field_g;
     static RgbSprite field_c;
 

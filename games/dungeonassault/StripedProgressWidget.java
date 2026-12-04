@@ -5,7 +5,7 @@ final class StripedProgressWidget extends UiWidget {
     static String field_L;
     private int field_O;
     boolean field_R;
-    static ph field_E;
+    static NormalMappedSprite field_E;
     static String[] field_K;
     private RgbSprite field_D;
     private int field_H;

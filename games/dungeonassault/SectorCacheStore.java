@@ -201,7 +201,7 @@ final class SectorCacheStore {
     }
 
     final static cd a(byte param0) {
-        String var1 = vl.c(param0 - 29335);
+        String var1 = EmailLoginCredentials.c(param0 - 29335);
         if (var1 != null &&
           !(0 > var1.indexOf('@'))) {
           var1 = "";
@@ -209,7 +209,7 @@ final class SectorCacheStore {
         if (param0 != -120) {
           field_e = -79;
         }
-        return new cd(vl.c(param0 - 29335), pi.c(-555));
+        return new cd(EmailLoginCredentials.c(param0 - 29335), pi.c(-555));
     }
 
     public static void clearStaticReferences(int param0) {

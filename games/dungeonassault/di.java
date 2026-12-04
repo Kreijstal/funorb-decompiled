@@ -31,7 +31,7 @@ final class di {
         int[] var8 = null;
         var7 = DungeonAssault.field_K;
         try {
-          if (pd.field_A != ArchiveProvider.field_c) {
+          if (VerticalScrollbar.field_A != ArchiveProvider.field_c) {
             return false;
           }
           if (param1 != -1) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class dd extends rj {
+final class dd extends DungeonWidget {
     static dd field_E;
     static String field_z;
     static int[] field_A;

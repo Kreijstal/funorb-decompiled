@@ -63,7 +63,7 @@ final class qh {
         this.b(32767);
     }
 
-    final static void a(int param0, rj param1, int param2) {
+    final static void a(int param0, DungeonWidget param1, int param2) {
         int var4 = 0;
         RuntimeException stackIn_27_0 = null;
         StringBuilder stackIn_27_1 = null;

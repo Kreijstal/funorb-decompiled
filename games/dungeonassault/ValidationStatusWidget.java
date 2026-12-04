@@ -266,7 +266,7 @@ final class ValidationStatusWidget extends RichTextWidget {
         var10 = var8.getTextOriginY((byte) 64, param3, (UiWidget) (this)) + (var8.getTextLayout(-2, (UiWidget) (this)).getLayoutHeight(263) >> 1);
         if (ub.field_s != var6Lifetime1 &&
           oc.field_A != var6Lifetime1) {
-          if (var6Lifetime1 == pd.field_J) {
+          if (var6Lifetime1 == VerticalScrollbar.field_J) {
             var15 = sl.field_c[2];
             var15.drawAdditive(var9, var10 - (var15.field_v >> 1), 256);
           } else if (var6Lifetime1 == AwtRasterBuffer.field_d) {

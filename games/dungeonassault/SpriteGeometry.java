@@ -8,7 +8,7 @@ abstract class SpriteGeometry extends DualLinkNode {
     static DungeonTileState field_x;
     int field_y;
     static int field_D;
-    static en[] field_F;
+    static DungeonTooltip[] field_F;
     static RgbSprite field_z;
     int field_E;
     int field_G;

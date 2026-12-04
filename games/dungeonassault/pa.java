@@ -3,7 +3,7 @@
  */
 final class pa {
     static String field_b;
-    static rj field_c;
+    static DungeonWidget field_c;
     static RgbSprite field_a;
 
     final static void openServerListPage(int param0, java.applet.Applet param1) {

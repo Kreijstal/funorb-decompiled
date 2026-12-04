@@ -4,14 +4,14 @@
 final class hi {
     static gd field_a;
     static fb field_b;
-    static pd field_c;
+    static VerticalScrollbar field_c;
 
     public static void clearStaticReferences(int param0) {
         field_c = null;
         field_a = null;
         field_b = null;
         if (param0 > -81) {
-          field_c = (pd) null;
+          field_c = (VerticalScrollbar) null;
         }
     }
 
@@ -32,7 +32,7 @@ final class hi {
             if (param0 == 1) {
               return;
             }
-            field_c = (pd) null;
+            field_c = (VerticalScrollbar) null;
             return;
           }
           return;

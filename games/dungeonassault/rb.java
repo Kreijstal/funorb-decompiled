@@ -5,7 +5,7 @@ final class rb extends InteractiveWidget {
     static String[] field_J;
     static String field_M;
     static int field_N;
-    static en field_O;
+    static DungeonTooltip field_O;
     static int field_L;
     static String field_K;
     static String field_I;
@@ -115,9 +115,9 @@ final class rb extends InteractiveWidget {
     }
 
     private rb(String param0, WidgetEventListener param1) {
-        this(param0, hl.field_a.field_o, param1);
+        this(param0, LoginCredentials.field_a.field_o, param1);
         try {
-          this.field_o = hl.field_a.field_q;
+          this.field_o = LoginCredentials.field_a.field_q;
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "rb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ')');
         }
@@ -126,7 +126,7 @@ final class rb extends InteractiveWidget {
     private rb(String param0, WidgetRenderer param1, WidgetEventListener param2) {
         super(param0, param1, param2);
         try {
-          this.field_o = hl.field_a.field_q;
+          this.field_o = LoginCredentials.field_a.field_q;
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "rb.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + (param2 != null ? "{...}" : "null") + ')');
         }

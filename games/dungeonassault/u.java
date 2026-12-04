@@ -143,7 +143,7 @@ final class u extends gd {
           var16 = rb.a(16, var12, 255, (byte) 99);
           var17 = rb.a(16, var12, 16711680, (byte) -128);
           this.a(var12, var11, var17, var13, (byte) 106, var16);
-          this.field_n = (en) ((Object) new fc(this.field_Q));
+          this.field_n = (DungeonTooltip) ((Object) new fc(this.field_Q));
           if (var10 == 0) {
             return;
           }

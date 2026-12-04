@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class fc extends en {
+final class fc extends DungeonTooltip {
     static int[] field_g;
     private Raider field_f;
     static String field_e;
@@ -193,13 +193,13 @@ final class fc extends en {
         return 0 <= param0 ? true : false;
     }
 
-    final void a(int param0, sa param1) {
+    final void a(int param0, AnimatedTooltipDisplay param1) {
         RgbSprite var3 = this.a(16777215, -40 + param1.field_b);
         if (param0 != 0) {
           return;
         }
         try {
-          param1.a(var3, var3.field_v + 8, false, 110, -la.field_b.field_H + param1.field_y >> 1);
+          param1.showTooltipSprite(var3, var3.field_v + 8, false, 110, -la.field_b.field_H + param1.field_y >> 1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "fc.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

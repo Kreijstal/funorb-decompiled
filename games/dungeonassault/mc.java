@@ -64,7 +64,7 @@ class mc extends DefaultTextWidgetRenderer {
         RuntimeException var4 = null;
         var6 = DungeonAssault.field_K;
         try {
-          if (ed.c(param2)) {
+          if (ScrollableWidgetContainer.c(param2)) {
             var7 = (String) null;
             throw new RuntimeException((String) null);
           }

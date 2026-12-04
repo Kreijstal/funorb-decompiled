@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class ph {
+final class NormalMappedSprite {
     RgbSprite field_a;
     int[] field_c;
     int field_d;
@@ -49,7 +49,7 @@ final class ph {
           var5 <= 0) {
           return;
         }
-        ph.a(jh.field_f, this.field_c, var4, var3, var6, var5, var7, var8);
+        NormalMappedSprite.a(jh.field_f, this.field_c, var4, var3, var6, var5, var7, var8);
     }
 
     private final void g(int param0, int param1) {
@@ -93,7 +93,7 @@ final class ph {
           var5 <= 0) {
           return;
         }
-        ph.a(jh.field_f, this.field_c, 0, var4, var3, 65280, var6, var5, var7, var8);
+        NormalMappedSprite.a(jh.field_f, this.field_c, 0, var4, var3, 65280, var6, var5, var7, var8);
     }
 
     final void h(int param0, int param1) {
@@ -101,15 +101,15 @@ final class ph {
         this.d(param0, param1);
     }
 
-    final static ph a(ResourceArchive param0, String param1, String param2) {
+    final static NormalMappedSprite a(ResourceArchive param0, String param1, String param2) {
         RgbSprite var4 = null;
         RgbSprite var3 = oh.a(param0, param1, 11091, param2);
         param2 = param2 + field_z;
         if (param0.hasFileName(param2, param1, (byte) -82)) {
           var4 = oh.a(param0, param1, 11091, param2);
-          return new ph(var3, var4);
+          return new NormalMappedSprite(var3, var4);
         }
-        return new ph(var3, ph.a(var3));
+        return new NormalMappedSprite(var3, NormalMappedSprite.a(var3));
     }
 
     final void f(int param0, int param1) {
@@ -184,7 +184,7 @@ final class ph {
           var5 <= 0) {
           return;
         }
-        ph.b(jh.field_f, this.field_c, 0, var4, var3, 16776960, var6, var5, var7, var8);
+        NormalMappedSprite.b(jh.field_f, this.field_c, 0, var4, var3, 16776960, var6, var5, var7, var8);
     }
 
     final void d(int param0, int param1) {
@@ -228,7 +228,7 @@ final class ph {
           var5 <= 0) {
           return;
         }
-        ph.a(jh.field_f, this.field_c, 0, var4, var3, 0, var6, var5, var7, var8);
+        NormalMappedSprite.a(jh.field_f, this.field_c, 0, var4, var3, 0, var6, var5, var7, var8);
     }
 
     private final void a(int param0, int param1) {
@@ -272,7 +272,7 @@ final class ph {
           var5 <= 0) {
           return;
         }
-        ph.b(jh.field_f, this.field_c, 0, var4, var3, 16711680, var6, var5, var7, var8);
+        NormalMappedSprite.b(jh.field_f, this.field_c, 0, var4, var3, 16711680, var6, var5, var7, var8);
     }
 
     final void b(int param0, int param1) {
@@ -381,14 +381,14 @@ final class ph {
         return var1;
     }
 
-    ph(RgbSprite param0, RgbSprite param1) {
+    NormalMappedSprite(RgbSprite param0, RgbSprite param1) {
         this.field_a = param0;
         this.field_c = param1.field_B;
         this.field_d = param0.field_y;
         this.field_b = param0.field_v;
     }
 
-    ph(RgbSprite param0, int[] param1) {
+    NormalMappedSprite(RgbSprite param0, int[] param1) {
         this.field_a = param0;
         this.field_c = param1;
         this.field_d = param0.field_y;

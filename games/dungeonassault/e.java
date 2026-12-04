@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class e extends en {
+final class e extends DungeonTooltip {
     static boolean field_l;
     static RgbSprite field_j;
     static int field_d;
@@ -54,7 +54,7 @@ final class e extends en {
         }
     }
 
-    final void a(int param0, sa param1) {
+    final void a(int param0, AnimatedTooltipDisplay param1) {
         try {
           if (param0 != 0) {
             field_e = -78;

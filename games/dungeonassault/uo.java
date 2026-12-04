@@ -155,11 +155,11 @@ final class uo {
             var6 = null;
             var7 = null;
             if (null != ByteArrayPoolSupport.field_f.field_x) {
-              sa.field_x = new BufferedRandomAccessFile(ByteArrayPoolSupport.field_f.field_x, 5200, 0);
+              AnimatedTooltipDisplay.field_x = new BufferedRandomAccessFile(ByteArrayPoolSupport.field_f.field_x, 5200, 0);
               ByteArrayPoolSupport.field_f.field_x = null;
-              var6 = new SectorCacheStore(255, sa.field_x, new BufferedRandomAccessFile(ByteArrayPoolSupport.field_f.field_q, 12000, 0), 2097152);
+              var6 = new SectorCacheStore(255, AnimatedTooltipDisplay.field_x, new BufferedRandomAccessFile(ByteArrayPoolSupport.field_f.field_q, 12000, 0), 2097152);
             }
-            if (sa.field_x != null) {
+            if (AnimatedTooltipDisplay.field_x != null) {
               if (null == cf.field_c) {
                 cf.field_c = new BufferedRandomAccessFile[ByteArrayPoolSupport.field_f.field_v.length];
               }
@@ -167,7 +167,7 @@ final class uo {
                 cf.field_c[param3] = new BufferedRandomAccessFile(ByteArrayPoolSupport.field_f.field_v[param3], 12000, 0);
                 ByteArrayPoolSupport.field_f.field_v[param3] = null;
               }
-              var7 = new SectorCacheStore(param3, sa.field_x, cf.field_c[param3], 2097152);
+              var7 = new SectorCacheStore(param3, AnimatedTooltipDisplay.field_x, cf.field_c[param3], 2097152);
             }
             var8 = bl.field_r.getOrCreateArchiveSource(param5, 4210752, param3, (SectorCacheStore) (var6), (SectorCacheStore) (var7));
             if (param4 != 27847) {

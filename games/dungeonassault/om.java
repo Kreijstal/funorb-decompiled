@@ -98,7 +98,7 @@ final class om {
             return false;
           }
           bl.field_j = oh.a(hj.field_Z, "benefits", 11091, "members_benefits_borders");
-          rj.field_s = oh.a(hj.field_Z, "benefits", 11091, "members_benefits_price");
+          DungeonWidget.field_s = oh.a(hj.field_Z, "benefits", 11091, "members_benefits_price");
           var1_int = -103 / ((param0 - 15) / 37);
           sh.field_a = oh.a(hj.field_Z, "benefits", 11091, "members_benefits_logo");
           g.field_Gb = new RgbSprite[4];
@@ -110,7 +110,7 @@ final class om {
             g.field_Gb[var2].makeTransparentPixelsOpaque();
           }
           GrowableIntArray.a(bl.field_j, (byte) 51, ba.field_h);
-          eg.a(80, 15, 16744576, 40, 5, rj.field_s, 2, 40, -2400, IntrusiveNode.field_c, 80);
+          eg.a(80, 15, 16744576, 40, 5, DungeonWidget.field_s, 2, 40, -2400, IntrusiveNode.field_c, 80);
           ib.a(-4, g.field_Gb);
           IntrusiveNodeHashTable.a(123, sh.field_a);
           return true;

@@ -469,7 +469,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           }
           AwtRasterBuffer.field_h.addFocusListener((java.awt.event.FocusListener) (this));
           AwtRasterBuffer.field_h.requestFocus();
-          rj.field_o = true;
+          DungeonWidget.field_o = true;
           rn.field_b = true;
           im.field_d = true;
           ve.field_a = false;
@@ -564,7 +564,7 @@ public abstract class GameAppletShell extends java.applet.Applet implements Runn
           jl.field_d = 1 + jl.field_d & 31;
           var6 = this;
           synchronized (var6) {
-            rj.field_o = rn.field_b;
+            DungeonWidget.field_o = rn.field_b;
           }
           this.updateGameTick(-100);
           return;

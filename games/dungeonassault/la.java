@@ -79,7 +79,7 @@ final class la {
           this.field_i = null;
         }
         this.field_a = gg.field_d;
-        this.field_d = sa.field_t;
+        this.field_d = AnimatedTooltipDisplay.field_t;
         this.field_m = ce.field_w;
         this.field_k = ac.field_l;
     }

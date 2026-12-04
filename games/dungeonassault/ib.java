@@ -49,14 +49,14 @@ final class ib {
         if (param0 != 31) {
           return -109;
         }
-        return hl.field_g;
+        return LoginCredentials.field_g;
     }
 
     final static void a(int param0) {
         if (null == RegistrationAgreementPane.field_R) {
           return;
         }
-        pd.a(RegistrationAgreementPane.field_R, -32);
+        VerticalScrollbar.detachCanvasInputListeners(RegistrationAgreementPane.field_R, -32);
         RegistrationAgreementPane.field_R.exitFullscreen(i.field_A, 0);
         RegistrationAgreementPane.field_R = null;
         if (il.field_c != null) {

@@ -136,7 +136,7 @@ final class DungeonTileState {
 
     final static void setPendingLoginPlayerName(String param0, int param1) {
         try {
-          pd.field_E = param0;
+          VerticalScrollbar.field_E = param0;
           if (param1 != 14) {
             MusicTrack var3 = (MusicTrack) null;
             DungeonTileState.preloadMusicTrackSamples(38, (MusicTrack) null);

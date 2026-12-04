@@ -154,11 +154,11 @@ class RichTextWidget extends InteractiveWidget {
           var9 = DungeonAssault.field_K;
           try {
             if (null == sp.field_c &&
-              !rj.a((byte) 98, param4)) {
+              !DungeonWidget.a((byte) 98, param4)) {
               stackIn_5_0 = -1;
               return stackIn_5_0;
             }
-            if (pd.field_A == no.field_c) {
+            if (VerticalScrollbar.field_A == no.field_c) {
               if (!param4) {
                 MatchingFieldValidator.field_n = TextTooltip.a(96, false, param1, param5);
               } else {
@@ -169,38 +169,38 @@ class RichTextWidget extends InteractiveWidget {
               ac.field_B.writeByte(6, 14);
               ac.field_B.writeByte(6, MatchingFieldValidator.field_n.b(-110).field_c);
               op.a(0, -1);
-              pd.field_A = ik.field_b;
+              VerticalScrollbar.field_A = ik.field_b;
             }
-            if (pd.field_A == ik.field_b &&
+            if (VerticalScrollbar.field_A == ik.field_b &&
               DraggableWidgetContainer.a(-12929, 1)) {
               var6_int = IntHashTable.field_c.readUnsignedByte(true);
               if (var6_int != 0) {
                 hc.field_c = var6_int;
                 nj.field_b = -1;
-                pd.field_A = DropTargetWidgetContainer.field_K;
+                VerticalScrollbar.field_A = DropTargetWidgetContainer.field_K;
               } else {
-                pd.field_A = MouseInput.field_c;
+                VerticalScrollbar.field_A = MouseInput.field_c;
               }
               IntHashTable.field_c.position = 0;
             }
-            if (MouseInput.field_c == pd.field_A &&
+            if (MouseInput.field_c == VerticalScrollbar.field_A &&
               DraggableWidgetContainer.a(-12929, 8)) {
               o.field_j = IntHashTable.field_c.readLong((byte) 105);
               IntHashTable.field_c.position = 0;
               ClientException.a(MatchingFieldValidator.field_n, param0, (byte) -27, param3, param4);
-              pd.field_A = rp.field_d;
+              VerticalScrollbar.field_A = rp.field_d;
             }
             boolean decompiledFrameRemainder0 = true;
-            if (rp.field_d == pd.field_A &&
+            if (rp.field_d == VerticalScrollbar.field_A &&
               DraggableWidgetContainer.a(-12929, 1)) {
               var6_intLifetime1 = IntHashTable.field_c.readUnsignedByte(true);
               IntHashTable.field_c.position = 0;
               hc.field_c = var6_intLifetime1;
-              pd.field_E = null;
+              VerticalScrollbar.field_E = null;
               if (0 != var6_intLifetime1 &&
                 var6_intLifetime1 != 1) {
                 if (var6_intLifetime1 != 8) {
-                  pd.field_A = DropTargetWidgetContainer.field_K;
+                  VerticalScrollbar.field_A = DropTargetWidgetContainer.field_K;
                   nj.field_b = -1;
                   decompiledFrameRemainder0 = false;
                 }
@@ -213,13 +213,13 @@ class RichTextWidget extends InteractiveWidget {
               }
               if (decompiledFrameRemainder0) {
                 nj.field_b = -1;
-                pd.field_A = k.field_e;
+                VerticalScrollbar.field_A = k.field_e;
               }
             }
             if (param2 <= 99) {
               field_N = (String[]) null;
             }
-            if (k.field_e == pd.field_A &&
+            if (k.field_e == VerticalScrollbar.field_A &&
               AccountNameAvailabilityValidator.d((byte) -86)) {
               MusicPatchPcmStream.field_s = IntHashTable.field_c.readLong((byte) 53);
               ResourceArchive.field_k = IntHashTable.field_c.readUnsignedByte(true);
@@ -252,7 +252,7 @@ class RichTextWidget extends InteractiveWidget {
               var11 = (CharSequence) ((Object) CrossfadingMidiPcmStream.field_u);
               nn.field_k = jm.a((byte) 59, var11);
               ContentTransitionDialog.field_sb = IntHashTable.field_c.readUnsignedByte(true);
-              pd.field_A = ArchiveProvider.field_c;
+              VerticalScrollbar.field_A = ArchiveProvider.field_c;
               if (MatchingFieldValidator.field_n.b(65) != pe.field_j) {
                 if (MatchingFieldValidator.field_n.b(-104) == MidiPcmStream.field_w) {
                   gg.field_c.rememberLoginMethod(64, DebouncedFieldValidator.c(true));
@@ -291,7 +291,7 @@ class RichTextWidget extends InteractiveWidget {
               stackIn_77_0 = hc.field_c;
               return stackIn_77_0;
             }
-            if (pd.field_A == DropTargetWidgetContainer.field_K &&
+            if (VerticalScrollbar.field_A == DropTargetWidgetContainer.field_K &&
               AccountNameAvailabilityValidator.d((byte) -60)) {
               AsyncUrlDownload.a(-17);
               if (hc.field_c == 7 &&

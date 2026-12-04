@@ -225,7 +225,7 @@ final class GrowableIntArray {
         try {
           var1 = NetworkGameClient.field_C;
           synchronized (var1) {
-            hl.field_g = hl.field_g + 1;
+            LoginCredentials.field_g = LoginCredentials.field_g + 1;
             ArchiveSourceManager.field_i = CombatState.field_x;
             if (0 > GuestPlayConfirmationForm.field_M) {
               for (var2 = 0; var2 < 112; var2++) {

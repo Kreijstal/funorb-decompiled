@@ -22,7 +22,7 @@ final class EmailFormatValidator extends TextFieldValidator {
             stackIn_2_0 = (String) null;
             return stackIn_2_0;
           }
-          if (this.getValidationStatus(param1, 52) != pd.field_J) {
+          if (this.getValidationStatus(param1, 52) != VerticalScrollbar.field_J) {
             return sh.field_b;
           }
           stackIn_6_0 = uj.field_a;
@@ -89,7 +89,7 @@ final class EmailFormatValidator extends TextFieldValidator {
           if (var3_int != 0) {
             return AwtRasterBuffer.field_d;
           }
-          stackIn_6_0 = pd.field_J;
+          stackIn_6_0 = VerticalScrollbar.field_J;
           return stackIn_6_0;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
           decompiledCaughtException = decompiledCaughtParameter0;

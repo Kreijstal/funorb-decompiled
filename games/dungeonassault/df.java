@@ -104,7 +104,7 @@ final class df {
             var5.field_o = aj.a(param1, var5.field_o, (byte) 31, 16);
           }
           if (jl.a(param1, 95)) {
-            var5.field_y = rj.a(param1, false, 16, var5.field_y);
+            var5.field_y = DungeonWidget.readPackedByteArray(param1, false, 16, var5.field_y);
             var6 = 0;
             for (var7 = 0; var7 < var5.field_y.length; var7++) {
               if (var6 < (255 & var5.field_y[var7])) {

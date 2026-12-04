@@ -11,10 +11,10 @@ final class DropTargetWidgetContainer extends SingleChildWidgetContainer {
 
     final static String a(int param0, int param1) {
         if (param1 > 29) {
-          return 1 + param0 + "/" + en.field_a.length;
+          return 1 + param0 + "/" + DungeonTooltip.field_a.length;
         }
         DropTargetWidgetContainer.i(58);
-        return 1 + param0 + "/" + en.field_a.length;
+        return 1 + param0 + "/" + DungeonTooltip.field_a.length;
     }
 
     private DropTargetWidgetContainer(int param0, int param1, int param2, int param3, WidgetRenderer param4, WidgetEventListener param5, UiWidget param6) {

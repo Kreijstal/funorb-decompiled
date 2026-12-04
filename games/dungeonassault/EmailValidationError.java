@@ -12,7 +12,7 @@ final class EmailValidationError {
         int var1_int = 0;
         RuntimeException var1 = null;
         int var2 = 0;
-        rj var3 = null;
+        DungeonWidget var3 = null;
         int var1_intLifetime1;
         var2 = DungeonAssault.field_K;
         try {
@@ -53,10 +53,10 @@ final class EmailValidationError {
             }
           }
           SoftwareRasterizer.restoreClip(ib.field_a);
-          var3 = (rj) (pp.field_K.beginBackward(param0 ^ -24172));
+          var3 = (DungeonWidget) (pp.field_K.beginBackward(param0 ^ -24172));
           while (var3 != null) {
             var3.d(0);
-            var3 = (rj) (pp.field_K.nextBackward(4));
+            var3 = (DungeonWidget) (pp.field_K.nextBackward(4));
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {

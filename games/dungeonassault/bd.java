@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class bd extends en {
+final class bd extends DungeonTooltip {
     static RgbSprite field_g;
     static int field_f;
     private DungeonTileState field_d;
@@ -24,7 +24,7 @@ final class bd extends en {
         int var12;
         int var14;
         int var15;
-        sa var16;
+        AnimatedTooltipDisplay var16;
         int var17;
         String[] var18;
         String var19;
@@ -71,8 +71,8 @@ final class bd extends en {
         db.field_v.drawCentred(this.field_h.field_z.toUpperCase(), param1 >> 1, var7, 16777215, -1);
         var7 = var7 + la.field_b.field_H * 2;
         if (!param0) {
-          var16 = (sa) null;
-          this.a(80, (sa) null);
+          var16 = (AnimatedTooltipDisplay) null;
+          this.a(80, (AnimatedTooltipDisplay) null);
         }
         var18 = var4;
         for (var12 = 0; var12 < var18.length; var12++) {
@@ -177,14 +177,14 @@ final class bd extends en {
         return var5;
     }
 
-    final void a(int param0, sa param1) {
+    final void a(int param0, AnimatedTooltipDisplay param1) {
         RgbSprite var3 = null;
         try {
           if (param0 != 0) {
             this.field_d = (DungeonTileState) null;
           }
           var3 = this.a(true, -40 + param1.field_b);
-          param1.a(var3, 8 + var3.field_v, false, 111, -la.field_b.field_H + param1.field_y >> 1);
+          param1.showTooltipSprite(var3, 8 + var3.field_v, false, 111, -la.field_b.field_H + param1.field_y >> 1);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "bd.A(" + param0 + ',' + (param1 != null ? "{...}" : "null") + ')');
         }

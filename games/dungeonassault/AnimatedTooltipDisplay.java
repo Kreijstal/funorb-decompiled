@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class sa {
+final class AnimatedTooltipDisplay {
     private int field_m;
     static cf[] field_v;
     private int field_d;
@@ -28,7 +28,7 @@ final class sa {
     int field_y;
     static String field_e;
 
-    final void a(RgbSprite param0, int param1, boolean param2, int param3, int param4) {
+    final void showTooltipSprite(RgbSprite param0, int param1, boolean param2, int param3, int param4) {
         RgbSprite var7 = null;
         try {
           this.field_i = this.field_l;
@@ -77,7 +77,7 @@ final class sa {
           RgbSprite var3 = (RgbSprite) null;
           this.a(33, false, (RgbSprite) null);
         }
-        this.a(this.field_g, this.field_d, true, -89, this.field_q);
+        this.showTooltipSprite(this.field_g, this.field_d, true, -89, this.field_q);
     }
 
     final void a(byte param0) {
@@ -182,9 +182,9 @@ final class sa {
 
     final void a(int param0, boolean param1, RgbSprite param2) {
         try {
-          this.a(param2, 0, param1, 118, this.field_y - param2.field_v >> 1);
+          this.showTooltipSprite(param2, 0, param1, 118, this.field_y - param2.field_v >> 1);
           if (param0 != 1929) {
-            this.a(false);
+            this.advanceTooltipAnimation(false);
           }
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "sa.H(" + param0 + ',' + param1 + ',' + (param2 != null ? "{...}" : "null") + ')');
@@ -237,7 +237,7 @@ final class sa {
           this.a(1929, param0, var11);
           if (param2 != 91) {
             var16 = (int[]) null;
-            sa.a((byte) -10, -54, -25, -114, (int[]) null);
+            AnimatedTooltipDisplay.a((byte) -10, -54, -25, -114, (int[]) null);
           }
           return;
         } catch (java.lang.RuntimeException decompiledCaughtParameter0) {
@@ -260,7 +260,7 @@ final class sa {
         }
     }
 
-    final void a(boolean param0) {
+    final void advanceTooltipAnimation(boolean param0) {
         int fieldTemp$4 = 0;
         int fieldTemp$5 = 0;
         int fieldTemp$6 = 0;
@@ -294,7 +294,7 @@ final class sa {
           }
         }
         if (param0) {
-          this.a(true);
+          this.advanceTooltipAnimation(true);
         }
     }
 
@@ -317,7 +317,7 @@ final class sa {
             if (param1 < 0) {
               if (param0 != 45) {
                 var9 = (int[]) null;
-                sa.a((byte) 65, 42, 56, 44, (int[]) null);
+                AnimatedTooltipDisplay.a((byte) 65, 42, 56, 44, (int[]) null);
               }
               return;
             }
@@ -342,7 +342,7 @@ final class sa {
         }
     }
 
-    sa(int param0, int param1, int param2, int param3) {
+    AnimatedTooltipDisplay(int param0, int param1, int param2, int param3) {
         this.field_k = 16;
         this.field_b = param2;
         this.field_y = param3;

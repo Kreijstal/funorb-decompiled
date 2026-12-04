@@ -596,7 +596,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         var19 = var20;
         var4_array = var19;
         if (var3Lifetime1 != -1) {
-          stackIn_40_0 = (!vl.a(var3Lifetime1, -121, var22)) ? 0 : 1;
+          stackIn_40_0 = (!EmailLoginCredentials.a(var3Lifetime1, -121, var22)) ? 0 : 1;
           var5 = stackIn_40_0;
           var6 = la.field_b.field_E + la.field_b.field_H;
           array$1 = new String[3];
@@ -678,7 +678,7 @@ final class MenuScreen extends DungeonAssaultScreen {
           }
         } else {
           la.field_b.drawCentred(DelegatingCanvas.field_h, 392, 260, 16777215, -1);
-          if (ed.c(true)) {
+          if (ScrollableWidgetContainer.c(true)) {
             var5 = 300;
             db.field_v.drawParagraph(ld.field_a, 239, var5, 306, 100, 16777215, -1, 1, 0, db.field_v.field_H);
           }
@@ -806,7 +806,7 @@ final class MenuScreen extends DungeonAssaultScreen {
         super.initializeScreen(param0);
         if (this.field_B == 0) {
           o.a(121);
-          if (ed.c(true)) {
+          if (ScrollableWidgetContainer.c(true)) {
             gm.field_d = null;
           }
         }
@@ -848,10 +848,10 @@ final class MenuScreen extends DungeonAssaultScreen {
           nj.field_f = new IntrusiveDeque();
           var6 = 0;
           for (var7 = 0; var7 < 46; var7++) {
-            stackIn_26_0 = (!vl.a(var7, -124, var17)) ? 0 : 1;
+            stackIn_26_0 = (!EmailLoginCredentials.a(var7, -124, var17)) ? 0 : 1;
             var8 = stackIn_26_0;
             if (var4 == 0) {
-              stackIn_35_0 = (vl.a(var7, -63, GuestPlayConfirmationForm.field_P)) ? 0 : 1;
+              stackIn_35_0 = (EmailLoginCredentials.a(var7, -63, GuestPlayConfirmationForm.field_P)) ? 0 : 1;
               var9 = stackIn_35_0;
               if (var9 != 0 ||
                 var8 != 0) {
@@ -1007,7 +1007,7 @@ final class MenuScreen extends DungeonAssaultScreen {
 
     private final void b(byte param0) {
         int discarded$0 = 0;
-        int var2 = en.a(-1, GrowableIntArray.field_e) ? 1 : 0;
+        int var2 = DungeonTooltip.hasNonzeroOption(-1, GrowableIntArray.field_e) ? 1 : 0;
         String var3 = kp.field_d;
         if (param0 <= 49) {
           discarded$0 = this.a(-114, 14);

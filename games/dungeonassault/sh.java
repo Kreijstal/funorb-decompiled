@@ -45,7 +45,7 @@ final class sh {
     }
 
     final static void a(int param0, PlayerDungeonProfile param1) {
-        kl var2 = null;
+        DungeonModalDialog var2 = null;
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;

@@ -145,10 +145,10 @@ final class MouseInput implements java.awt.event.MouseListener, java.awt.event.M
         MusicPatchEnvelope.field_k = false;
         nf.field_y = param0;
         eh.field_o.field_N = true;
-        ed var4 = eh.field_o;
-        ed var5 = var4;
+        ScrollableWidgetContainer var4 = eh.field_o;
+        ScrollableWidgetContainer var5 = var4;
         var5.field_w = true;
-        ed var2 = KeyboardInput.field_e;
+        ScrollableWidgetContainer var2 = KeyboardInput.field_e;
         KeyboardInput.field_e.field_N = false;
         var2.field_w = false;
     }

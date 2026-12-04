@@ -8,7 +8,7 @@ final class SecondaryNodeDequeIterator implements Iterator {
     static String field_k;
     static long[] field_b;
     private SecondaryNodeDeque deque;
-    static rj field_l;
+    static DungeonWidget field_l;
     static String field_c;
     static String field_g;
     static IntrusiveDeque field_e;

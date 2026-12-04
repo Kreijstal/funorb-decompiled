@@ -3,8 +3,8 @@
  */
 import java.io.*;
 
-final class ed extends np {
-    private pd field_T;
+final class ScrollableWidgetContainer extends np {
+    private VerticalScrollbar field_T;
     static String field_R;
     private int field_S;
     static int field_P;
@@ -107,7 +107,7 @@ final class ed extends np {
     }
 
     private final void e(byte param0) {
-        this.field_T = new pd(-8 + this.field_t + this.field_q, this.field_i + 8, 5, this.field_x - 16, 65536, 0);
+        this.field_T = new VerticalScrollbar(-8 + this.field_t + this.field_q, this.field_i + 8, 5, this.field_x - 16, 65536, 0);
         if (param0 >= -30) {
           field_R = (String) null;
         }
@@ -123,7 +123,7 @@ final class ed extends np {
         }
         int var2 = 2147483647;
         int var3 = 0;
-        rj var4 = (rj) (this.field_J.beginBackward(-24172));
+        DungeonWidget var4 = (DungeonWidget) (this.field_J.beginBackward(-24172));
         while (var4 != null) {
           var5 = -this.field_i + var4.field_i;
           var6 = -this.field_i + var4.field_x + var4.field_i;
@@ -133,10 +133,10 @@ final class ed extends np {
           if (var3 < var6) {
             var3 = var6;
           }
-          var4 = (rj) (this.field_J.nextBackward(4));
+          var4 = (DungeonWidget) (this.field_J.nextBackward(4));
         }
         if (!param0) {
-          ed.c(true);
+          ScrollableWidgetContainer.c(true);
         }
         return -var2 + var3;
     }
@@ -145,9 +145,9 @@ final class ed extends np {
         int var2;
         int var3;
         int var4;
-        rj var5;
+        DungeonWidget var5;
         int var6;
-        rj var7;
+        DungeonWidget var7;
         int var4Lifetime1;
         var6 = DungeonAssault.field_K;
         var2 = this.d(true) + 15;
@@ -159,20 +159,20 @@ final class ed extends np {
             this.field_T.field_w = true;
             var4 = -(this.field_T.field_z * var3 / this.field_T.field_C) + this.field_O;
             if (this.field_J != null) {
-              var5 = (rj) (this.field_J.beginBackward(-24172));
+              var5 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var5 != null) {
                 var5.e(var4, 0, 101);
-                var5 = (rj) (this.field_J.nextBackward(4));
+                var5 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
             }
             this.field_O = this.field_O - var4;
           } else {
             this.field_T.field_w = false;
             if (null != this.field_J) {
-              var7 = (rj) (this.field_J.beginBackward(-24172));
+              var7 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var7 != null) {
                 var7.e(this.field_O, 0, 77);
-                var7 = (rj) (this.field_J.nextBackward(4));
+                var7 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
             }
             this.field_O = 0;
@@ -191,7 +191,7 @@ final class ed extends np {
           this.field_H = var2;
         }
         if (param0 < 32) {
-          this.field_T = (pd) null;
+          this.field_T = (VerticalScrollbar) null;
         }
     }
 
@@ -240,12 +240,12 @@ final class ed extends np {
         this.field_T.a(param0, param1);
     }
 
-    final void a(rj param0, byte param1) {
+    final void a(DungeonWidget param0, byte param1) {
         try {
           param0.e(10 + this.field_O, 0, 79);
           if (param1 > -27) {
             String var4 = (String) null;
-            ed.a(-69, (String) null);
+            ScrollableWidgetContainer.a(-69, (String) null);
           }
           super.a(param0, (byte) -76);
         } catch (RuntimeException runtimeException) {
@@ -273,7 +273,7 @@ final class ed extends np {
 
     final static boolean c(boolean param0) {
         if (!param0) {
-          ed.a(96, 83, -11, (byte) -90, -63);
+          ScrollableWidgetContainer.a(96, 83, -11, (byte) -90, -63);
         }
         return AsyncUrlDownload.field_l;
     }
@@ -526,8 +526,8 @@ final class ed extends np {
         dm.field_a[var5].drawSilhouette(param1, param0 + 1, param4);
     }
 
-    final rj a(int param0, int param1, int param2) {
-        rj var4 = null;
+    final DungeonWidget a(int param0, int param1, int param2) {
+        DungeonWidget var4 = null;
         if (param0 > -10) {
           this.e(-111, 75, 17);
         }
@@ -541,7 +541,7 @@ final class ed extends np {
         return super.a(-65, param1, param2);
     }
 
-    ed(int param0, int param1, int param2, int param3) {
+    ScrollableWidgetContainer(int param0, int param1, int param2, int param3) {
         super(param0, param1, param2, param3);
         this.field_B = new int[4];
         this.e((byte) -40);

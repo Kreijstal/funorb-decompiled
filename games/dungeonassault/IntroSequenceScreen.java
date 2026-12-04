@@ -6,7 +6,7 @@ final class IntroSequenceScreen extends DungeonAssaultScreen {
     static IntrusiveDeque field_v;
     static RgbSprite field_r;
     static int field_x;
-    static ed field_t;
+    static ScrollableWidgetContainer field_t;
     static int[] field_w;
     static RgbSprite field_y;
     static String field_u;

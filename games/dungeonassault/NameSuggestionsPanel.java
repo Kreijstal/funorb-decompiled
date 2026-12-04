@@ -33,7 +33,7 @@ final class NameSuggestionsPanel extends DequeWidgetContainer implements WidgetA
             var4 = -105 / ((-51 - param0) / 49);
             this.field_M = new String[var3_int];
             for (var5_int = 0; var5_int < var3_int; var5_int++) {
-              this.field_M[var5_int] = kl.a((CharSequence) ((Object) param1[var5_int]), (byte) -49).replace(' ', ' ');
+              this.field_M[var5_int] = DungeonModalDialog.formatCanonicalDisplayName((CharSequence) ((Object) param1[var5_int]), (byte) -49).replace(' ', ' ');
             }
             var5 = new oa(MusicPatchNode.field_C, 0, 1);
             this.field_O = new InteractiveWidget[var3_int + 1];

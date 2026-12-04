@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class ua {
-    static ph[] field_b;
+    static NormalMappedSprite[] field_b;
     static volatile int field_a;
     static String[] field_c;
     static String field_d;

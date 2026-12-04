@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.FocusListener {
-    static ed field_e;
+    static ScrollableWidgetContainer field_e;
     static ad field_c;
     static String[] field_b;
     static String[] field_a;
@@ -152,7 +152,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         RuntimeException var2 = null;
         try {
           if (null != NetworkGameClient.field_C) {
-            hl.field_g = 0;
+            LoginCredentials.field_g = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               fl.field_m.length > var2_int) {
@@ -298,7 +298,7 @@ final class KeyboardInput implements java.awt.event.KeyListener, java.awt.event.
         int var3Lifetime1;
         try {
           if (null != NetworkGameClient.field_C) {
-            hl.field_g = 0;
+            LoginCredentials.field_g = 0;
             var2_int = param0.getKeyCode();
             if (var2_int >= 0 &&
               fl.field_m.length > var2_int) {

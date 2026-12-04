@@ -7,26 +7,26 @@ abstract class DungeonAssaultScreen {
     static int field_n;
     static int field_l;
     static RgbSprite[] field_i;
-    ph field_e;
+    NormalMappedSprite field_e;
     private static int field_d;
     private static StatusEffectIndicator[] field_k;
-    sa field_q;
+    AnimatedTooltipDisplay field_q;
     static int field_f;
     private static int[][] field_g;
     static int field_c;
     IntrusiveDeque field_p;
     private static int[][] field_h;
-    kl field_b;
+    DungeonModalDialog field_b;
     private static RgbSprite[] field_o;
     private static int[] field_m;
 
     final void resetScreenWidgets() {
-        rj var1 = null;
+        DungeonWidget var1 = null;
         if (this.field_p != null) {
-          var1 = (rj) (this.field_p.beginBackward(-24172));
+          var1 = (DungeonWidget) (this.field_p.beginBackward(-24172));
           while (var1 != null) {
             var1.b((byte) 30);
-            var1 = (rj) (this.field_p.nextBackward(4));
+            var1 = (DungeonWidget) (this.field_p.nextBackward(4));
           }
         }
         this.field_p = new IntrusiveDeque();
@@ -170,7 +170,7 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    final static void b(ph param0, int param1, int param2, int param3, int param4) {
+    final static void b(NormalMappedSprite param0, int param1, int param2, int param3, int param4) {
         int var6 = 0;
         int var5 = 0;
         int var7 = 0;
@@ -194,7 +194,7 @@ abstract class DungeonAssaultScreen {
         }
     }
 
-    final static void a(ph param0, int param1, int param2, int param3, int param4, int param5, int param6) {
+    final static void a(NormalMappedSprite param0, int param1, int param2, int param3, int param4, int param5, int param6) {
         int var10 = 0;
         int var11 = 0;
         int var12 = 0;
@@ -240,16 +240,16 @@ abstract class DungeonAssaultScreen {
     }
 
     void releaseScreenResources() {
-        rj var1 = null;
+        DungeonWidget var1 = null;
         this.field_e = null;
         if (this.field_b != null) {
           this.field_b.c(-121);
         }
         if (this.field_p != null) {
-          var1 = (rj) (this.field_p.beginBackward(-24172));
+          var1 = (DungeonWidget) (this.field_p.beginBackward(-24172));
           while (var1 != null) {
             var1.b((byte) 30);
-            var1 = (rj) (this.field_p.nextBackward(4));
+            var1 = (DungeonWidget) (this.field_p.nextBackward(4));
           }
         }
         this.field_b = null;
@@ -321,7 +321,7 @@ abstract class DungeonAssaultScreen {
         if ((param0.field_d & 4) != 0) {
           incrementValue$4 = var3;
           var3++;
-          param2[incrementValue$4] = new StatusEffectIndicator(kl.field_b, ue.field_i[6], 16744703);
+          param2[incrementValue$4] = new StatusEffectIndicator(DungeonModalDialog.field_b, ue.field_i[6], 16744703);
         }
         if ((param0.field_o & 4) != 0) {
           incrementValue$5 = var3;
@@ -393,7 +393,7 @@ abstract class DungeonAssaultScreen {
         field_i = new RgbSprite[]{param0, param1, param2, param3};
     }
 
-    final static void a(ph param0, int param1, int param2, int param3, int param4) {
+    final static void a(NormalMappedSprite param0, int param1, int param2, int param3, int param4) {
         int var5;
         int var6;
         int var7;
@@ -522,7 +522,7 @@ abstract class DungeonAssaultScreen {
         }
         jh.b();
         int[] var11 = te.b(640, 480, 0.125);
-        this.field_e = new ph(var3, var11);
+        this.field_e = new NormalMappedSprite(var3, var11);
         field_m = new int[307200];
         int var7 = 0;
         var6Lifetime1 = var7;
@@ -556,7 +556,7 @@ abstract class DungeonAssaultScreen {
         int var2;
         int var3;
         int var4;
-        sa var5;
+        AnimatedTooltipDisplay var5;
         if (hj.field_S != -1) {
           field_f = hj.field_S << 16;
           field_l = eh.field_h << 16;
@@ -583,11 +583,11 @@ abstract class DungeonAssaultScreen {
           this.field_b.c((byte) 72);
         }
         if (this.field_q == null) {
-          var5 = (sa) null;
-          AchievementIconEntry.a((sa) null, -21);
+          var5 = (AnimatedTooltipDisplay) null;
+          AchievementIconEntry.a((AnimatedTooltipDisplay) null, -21);
         } else {
           AchievementIconEntry.a(this.field_q, -21);
-          this.field_q.a(false);
+          this.field_q.advanceTooltipAnimation(false);
         }
     }
 

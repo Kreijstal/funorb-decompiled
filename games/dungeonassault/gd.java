@@ -3,7 +3,7 @@
  */
 import java.util.*;
 
-class gd extends rj {
+class gd extends DungeonWidget {
     RgbSprite field_K;
     nn field_M;
     RgbSprite field_H;

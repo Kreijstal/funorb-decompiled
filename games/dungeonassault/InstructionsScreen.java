@@ -3,10 +3,10 @@
  */
 final class InstructionsScreen extends DungeonAssaultScreen {
     static String field_t;
-    static en[] field_r;
+    static DungeonTooltip[] field_r;
     private tf[] field_w;
     private RgbSprite field_v;
-    private kl field_z;
+    private DungeonModalDialog field_z;
     private tf field_A;
     private RgbSprite field_C;
     static ResourceArchive field_u;
@@ -136,7 +136,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
           !param0) {
           while (ProxySocketConnector.b((byte) 47)) {
             if (mm.field_t == 13) {
-              gd.a(hl.field_f, 0, hl.field_f, false);
+              gd.a(LoginCredentials.field_f, 0, LoginCredentials.field_f, false);
               continue;
             }
             this.handleScreenKeyPress();
@@ -166,7 +166,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
         this.field_D = new rh(58, 394, 80, 160, 255, 197376, 240);
         this.field_s = new rh(580, 394, 80, 160, 255, 197376, 240);
         this.field_w = new tf[ProgressMessageDialog.field_Jb.field_i];
-        this.field_z = new kl();
+        this.field_z = new DungeonModalDialog();
         jh.a(this.field_e);
         bf.a(false, -128);
         ByteArrayPoolSupport.field_e = false;
@@ -247,7 +247,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
           this.field_A = new tf(IntrusiveNode.field_c, ie.field_j[mo.field_e], ag.field_c);
         }
         this.field_A.b(90, 32, 87);
-        this.a(87, 3740, 200, en.field_a[mo.field_e], 446, 125);
+        this.a(87, 3740, 200, DungeonTooltip.field_a[mo.field_e], 446, 125);
         wk.a(552, DropTargetWidgetContainer.a(mo.field_e, 77), IntrusiveNode.field_c, 366, ag.field_c, 31139);
         if (ByteArrayPoolSupport.field_e) {
           this.field_z.a((byte) -64);
@@ -556,7 +556,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
                 var8 = 254;
                 var5 = 77;
               }
-              this.field_z.a(var6, var7, var5, -23241, var8);
+              this.field_z.setDialogBounds(var6, var7, var5, -23241, var8);
             }
           }
         }
@@ -623,7 +623,7 @@ final class InstructionsScreen extends DungeonAssaultScreen {
     private final String getMenuActionLabel(int param0, int param1) {
         String var3 = DualLinkNode.field_m[param1];
         if (param1 == 10 &&
-          (hl.field_f == 0 || 0 == Bzip2State.field_z || hl.field_f == 12 || Bzip2State.field_z == 12 || hl.field_f == 1 || Bzip2State.field_z == 1)) {
+          (LoginCredentials.field_f == 0 || 0 == Bzip2State.field_z || LoginCredentials.field_f == 12 || Bzip2State.field_z == 12 || LoginCredentials.field_f == 1 || Bzip2State.field_z == 1)) {
           var3 = DualLinkNode.field_m[9];
         }
         if (param0 != -13) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class hl {
+abstract class LoginCredentials {
     static RgbSprite field_h;
     static lh field_a;
     static gd field_b;
@@ -48,7 +48,7 @@ abstract class hl {
         }
     }
 
-    final static int a(int param0, CharSequence param1, int param2) {
+    final static int parseSignedIntInRadix(int param0, CharSequence param1, int param2) {
         RuntimeException var3 = null;
         int stackIn_3_0 = 0;
         RuntimeException stackIn_6_0 = null;
@@ -57,7 +57,7 @@ abstract class hl {
         RuntimeException decompiledCaughtException = null;
         try {
           if (param0 >= -119) {
-            hl.a(true);
+            LoginCredentials.a(true);
           }
           stackIn_3_0 = mm.parseIntInRadix(param1, true, param2, 3703);
           return stackIn_3_0;
@@ -75,7 +75,7 @@ abstract class hl {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearLoginSupportReferences(int param0) {
         field_b = null;
         field_d = null;
         field_a = null;
@@ -89,7 +89,7 @@ abstract class hl {
           return;
         }
         al var2 = (al) null;
-        hl.a(110, 75, (al) null);
+        LoginCredentials.a(110, 75, (al) null);
         field_j = null;
         field_h = null;
     }

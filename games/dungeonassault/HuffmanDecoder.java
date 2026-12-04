@@ -357,7 +357,7 @@ final class HuffmanDecoder {
         try {
           DropTargetWidgetContainer.field_G = false;
           ao.field_o = param0;
-          hi.field_c.b(4973, -10 + ao.field_o);
+          hi.field_c.setScrollbarRange(4973, -10 + ao.field_o);
           if (9 < hi.field_c.field_H) {
             hi.field_c.field_H = 9;
           }
@@ -441,7 +441,7 @@ final class HuffmanDecoder {
         try {
           DropTargetWidgetContainer.field_G = false;
           ao.field_o = param0;
-          hi.field_c.b(4973, -10 + ao.field_o);
+          hi.field_c.setScrollbarRange(4973, -10 + ao.field_o);
           if (9 < hi.field_c.field_H) {
             hi.field_c.field_H = 9;
           }

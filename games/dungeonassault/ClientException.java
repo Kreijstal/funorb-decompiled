@@ -183,7 +183,7 @@ final class ClientException extends RuntimeException {
         }
     }
 
-    final static void a(hl param0, boolean param1, byte param2, int param3, boolean param4) {
+    final static void a(LoginCredentials param0, boolean param1, byte param2, int param3, boolean param4) {
         RuntimeException stackIn_35_0 = null;
         StringBuilder stackIn_35_1 = null;
         String stackIn_36_2 = null;
@@ -230,7 +230,7 @@ final class ClientException extends RuntimeException {
           if (param1) {
             var6 = var6 | 8;
           }
-          if (pd.field_E != null) {
+          if (VerticalScrollbar.field_E != null) {
             var6 = var6 | 16;
           }
           ac.field_B.writeByte(6, var6);
@@ -239,8 +239,8 @@ final class ClientException extends RuntimeException {
             var7 = "";
           }
           ac.field_B.writeString(var7, (byte) -20);
-          if (null != pd.field_E) {
-            ac.field_B.writePrefixedString(2, pd.field_E);
+          if (null != VerticalScrollbar.field_E) {
+            ac.field_B.writePrefixedString(2, VerticalScrollbar.field_E);
           }
           MusicPatchEnvelope.a(ac.field_B, kd.field_d, om.field_c, (byte) -114, ta.field_c);
           ac.field_B.backpatchShortLength(-var5_int + ac.field_B.position, 1);

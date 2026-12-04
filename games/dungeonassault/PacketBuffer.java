@@ -1215,35 +1215,35 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("instructions_pages,0", false);
                 if (var2 != null) {
-                  en.field_a[0] = dj.a(var2, param1);
+                  DungeonTooltip.field_a[0] = dj.a(var2, param1);
                 }
                 var2 = gm.a("instructions_pages,1", param1);
                 if (null != var2) {
-                  en.field_a[1] = dj.a(var2, false);
+                  DungeonTooltip.field_a[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("instructions_pages,2", param1);
                 if (null != var2) {
-                  en.field_a[2] = dj.a(var2, false);
+                  DungeonTooltip.field_a[2] = dj.a(var2, false);
                 }
                 var2 = gm.a("instructions_pages,3", false);
                 if (var2 != null) {
-                  en.field_a[3] = dj.a(var2, false);
+                  DungeonTooltip.field_a[3] = dj.a(var2, false);
                 }
                 var2 = gm.a("instructions_pages,4", false);
                 if (null != var2) {
-                  en.field_a[4] = dj.a(var2, false);
+                  DungeonTooltip.field_a[4] = dj.a(var2, false);
                 }
                 var2 = gm.a("instructions_pages,5", false);
                 if (var2 != null) {
-                  en.field_a[5] = dj.a(var2, false);
+                  DungeonTooltip.field_a[5] = dj.a(var2, false);
                 }
                 var2 = gm.a("instructions_pages,6", false);
                 if (var2 != null) {
-                  en.field_a[6] = dj.a(var2, param1);
+                  DungeonTooltip.field_a[6] = dj.a(var2, param1);
                 }
                 var2 = gm.a("instructions_pages,7", param1);
                 if (var2 != null) {
-                  en.field_a[7] = dj.a(var2, false);
+                  DungeonTooltip.field_a[7] = dj.a(var2, false);
                 }
                 var2 = gm.a("instructions_monsterroom", false);
                 if (var2 != null) {
@@ -1785,7 +1785,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("giant_spider", false);
                 if (null != var2) {
-                  pd.field_G = dj.a(var2, param1);
+                  VerticalScrollbar.field_G = dj.a(var2, param1);
                 }
                 var2 = gm.a("skeleton_sentinels", false);
                 if (var2 != null) {
@@ -2025,7 +2025,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_hidden_nails", param1);
                 if (var2 != null) {
-                  hl.field_j = dj.a(var2, false);
+                  LoginCredentials.field_j = dj.a(var2, false);
                 }
                 var2 = gm.a("desc_bottomless_pit", param1);
                 if (var2 != null) {
@@ -2085,7 +2085,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("desc_vampire_bats", false);
                 if (var2 != null) {
-                  ed.field_R = dj.a(var2, false);
+                  ScrollableWidgetContainer.field_R = dj.a(var2, false);
                 }
                 var2 = gm.a("desc_imp", param1);
                 if (var2 != null) {
@@ -2213,7 +2213,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("tip_tripwire_bell", false);
                 if (var2 != null) {
-                  hl.field_d = dj.a(var2, false);
+                  LoginCredentials.field_d = dj.a(var2, false);
                 }
                 var2 = gm.a("tip_hall_of_glass", param1);
                 if (var2 != null) {
@@ -2545,11 +2545,11 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("ability_armoured_brief,0", false);
                 if (null != var2) {
-                  rj.field_j[0] = dj.a(var2, false);
+                  DungeonWidget.field_j[0] = dj.a(var2, false);
                 }
                 var2 = gm.a("ability_armoured_brief,1", false);
                 if (null != var2) {
-                  rj.field_j[1] = dj.a(var2, false);
+                  DungeonWidget.field_j[1] = dj.a(var2, false);
                 }
                 var2 = gm.a("ability_fireimmunity_brief,0", false);
                 if (null != var2) {
@@ -3199,7 +3199,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_search_tip", false);
                 if (var2 != null) {
-                  hl.field_k = dj.a(var2, param1);
+                  LoginCredentials.field_k = dj.a(var2, param1);
                 }
                 var2 = gm.a("text_recently_raided", false);
                 if (null != var2) {
@@ -3211,7 +3211,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_revive", param1);
                 if (null != var2) {
-                  sa.field_e = dj.a(var2, param1);
+                  AnimatedTooltipDisplay.field_e = dj.a(var2, param1);
                 }
                 var2 = gm.a("text_heal", false);
                 if (var2 != null) {
@@ -3255,7 +3255,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_protection", false);
                 if (null != var2) {
-                  vl.field_l = dj.a(var2, false);
+                  EmailLoginCredentials.field_l = dj.a(var2, false);
                 }
                 var2 = gm.a("text_bounty", param1);
                 if (null != var2) {
@@ -3287,7 +3287,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_renown_gained", false);
                 if (var2 != null) {
-                  kl.field_e = dj.a(var2, false);
+                  DungeonModalDialog.field_e = dj.a(var2, false);
                 }
                 var2 = gm.a("text_risk_of_waking", false);
                 if (null != var2) {
@@ -3645,7 +3645,7 @@ class PacketBuffer extends IntrusiveNode {
                 }
                 var2 = gm.a("text_modifier_glamour", false);
                 if (var2 != null) {
-                  kl.field_b = dj.a(var2, param1);
+                  DungeonModalDialog.field_b = dj.a(var2, param1);
                 }
                 var2 = gm.a("text_dead", false);
                 if (null != var2) {

@@ -16,7 +16,7 @@ final class ic extends mc {
           return;
         }
         if (0 >= pb.field_G) {
-          if (ed.c(true)) {
+          if (ScrollableWidgetContainer.c(true)) {
             var2 = 0;
             if (il.field_c == null &&
               wo.field_c) {

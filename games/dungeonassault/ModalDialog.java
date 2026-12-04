@@ -57,7 +57,7 @@ abstract class ModalDialog extends DequeWidgetContainer {
             return null;
           }
           if (param1 == -71) {
-            stackIn_7_0 = vl.d(-89);
+            stackIn_7_0 = EmailLoginCredentials.d(-89);
             return stackIn_7_0;
           }
           stackIn_5_0 = (IndexedSprite[]) null;

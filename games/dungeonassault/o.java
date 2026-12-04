@@ -131,11 +131,11 @@ final class o extends IntrusiveNode {
             return false;
           }
           if (param2 >= cp.field_R) {
-            stackIn_17_0 = (param1 != null) && (vl.a(param2 - cp.field_R, -109, param1));
+            stackIn_17_0 = (param1 != null) && (EmailLoginCredentials.a(param2 - cp.field_R, -109, param1));
             return stackIn_17_0;
           }
           if (ok.field_z <= param2) {
-            stackIn_20_0 = vl.a(bl.field_n[-ok.field_z + param2], -93, param0);
+            stackIn_20_0 = EmailLoginCredentials.a(bl.field_n[-ok.field_z + param2], -93, param0);
             return stackIn_20_0;
           }
           if (!param4) {

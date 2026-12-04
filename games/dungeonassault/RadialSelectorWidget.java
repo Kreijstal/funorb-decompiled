@@ -8,7 +8,7 @@ final class RadialSelectorWidget extends InteractiveWidget {
     int field_K;
     static String[] field_S;
     int field_R;
-    static en field_Q;
+    static DungeonTooltip field_Q;
     static String[] field_O;
     static String[] field_L;
     int field_M;

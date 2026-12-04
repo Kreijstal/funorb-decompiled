@@ -14,14 +14,14 @@ final class eh {
     private IntrusiveDeque field_n;
     int field_f;
     String field_i;
-    static ed field_o;
+    static ScrollableWidgetContainer field_o;
     static int field_h;
     int field_c;
 
     final static boolean b(int param0) {
         boolean stackIn_6_0 = false;
         if (param0 < 83) {
-          field_o = (ed) null;
+          field_o = (ScrollableWidgetContainer) null;
         }
         stackIn_6_0 = (il.field_c != null) && (il.field_c.canUseAdaptiveSize(-108));
         return stackIn_6_0;

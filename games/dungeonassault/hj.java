@@ -120,7 +120,7 @@ final class hj extends gd {
           this.field_H = this.a(var6, var5_int, 16744448, 3, var7);
           jh.b();
           this.field_Y = true;
-          this.field_n = (en) ((Object) new fc(this.field_R, this.field_V));
+          this.field_n = (DungeonTooltip) ((Object) new fc(this.field_R, this.field_V));
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "hj.<init>(" + (param0 != null ? "{...}" : "null") + ',' + (param1 != null ? "{...}" : "null") + ',' + param2 + ',' + param3 + ')');
         }

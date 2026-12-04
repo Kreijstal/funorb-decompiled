@@ -147,7 +147,7 @@ final class cp extends gd {
           var16 = rb.a(16, var12, 255, (byte) -95);
           var17 = rb.a(16, var12, 16711680, (byte) -75);
           this.a(var12, var11, var17, var13, (byte) 126, var16);
-          this.field_n = (en) ((Object) new bd(this.field_S));
+          this.field_n = (DungeonTooltip) ((Object) new bd(this.field_S));
           if (var10 != 0) {
             this.field_w = false;
           }
@@ -200,13 +200,13 @@ final class cp extends gd {
           uj.field_d = param5;
           IsometricDungeonViewport.field_u = param3;
           ld.field_c = param0;
-          en.field_b = new RgbSprite[param4.length];
+          DungeonTooltip.field_b = new RgbSprite[param4.length];
           var7 = 0;
           if (param2 != -36) {
             cp.floorDivideByPositiveDivisor(104, 12, -116);
           }
           while (var7 < param4.length) {
-            en.field_b[var7] = new RgbSprite(317, 34);
+            DungeonTooltip.field_b[var7] = new RgbSprite(317, 34);
             var7++;
           }
           PacketBuffer.field_l = param4;

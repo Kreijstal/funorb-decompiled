@@ -2,7 +2,7 @@
  * Decompiled by CFR-JS 0.4.0.
  */
 abstract class ByteStorage {
-    static en field_e;
+    static DungeonTooltip field_e;
     static String field_d;
     static byte[] field_c;
     static String[] field_b;

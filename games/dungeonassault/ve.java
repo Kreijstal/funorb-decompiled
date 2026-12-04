@@ -12,12 +12,12 @@ final class ve {
     final static boolean a(boolean param0) {
         if (param0) {
           ve.a(false);
-          if (!ed.c(true)) {
+          if (!ScrollableWidgetContainer.c(true)) {
             return pb.field_G <= 0 ? true : false;
           }
           return true;
         }
-        if (ed.c(true)) {
+        if (ScrollableWidgetContainer.c(true)) {
           return true;
         }
         if (pb.field_G > 0) {

@@ -15,7 +15,7 @@ final class ac {
     boolean field_C;
     private int[] field_e;
     int field_i;
-    static ph field_w;
+    static NormalMappedSprite field_w;
     int field_k;
     static String field_h;
     eh field_u;
@@ -62,7 +62,7 @@ final class ac {
     final static void a(String param0, int param1) {
         int var2_int = 0;
         try {
-          if (ed.c(true)) {
+          if (ScrollableWidgetContainer.c(true)) {
             String var3 = (String) null;
             throw new RuntimeException((String) null);
           }

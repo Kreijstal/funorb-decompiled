@@ -16,10 +16,10 @@ final class hc {
         if (param0 != 1) {
           hc.resetStaticState(-2);
           if (!wh.field_d) {
-            return ed.c(true) ? true : false;
+            return ScrollableWidgetContainer.c(true) ? true : false;
           }
           if (null == gm.field_d) {
-            return ed.c(true) ? true : false;
+            return ScrollableWidgetContainer.c(true) ? true : false;
           }
           return true;
         }
@@ -27,9 +27,9 @@ final class hc {
           if (null != gm.field_d) {
             return true;
           }
-          return ed.c(true) ? true : false;
+          return ScrollableWidgetContainer.c(true) ? true : false;
         }
-        if (!ed.c(true)) {
+        if (!ScrollableWidgetContainer.c(true)) {
           return false;
         }
         return true;

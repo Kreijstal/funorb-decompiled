@@ -138,7 +138,7 @@ final class uj {
         field_b = null;
     }
 
-    final static void a(en param0, int param1) {
+    final static void a(DungeonTooltip param0, int param1) {
         try {
           rb.field_O = param0;
           if (param1 != 95) {

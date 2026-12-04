@@ -32,7 +32,7 @@ abstract class MouseWheelInput {
           return 0 < mo.field_e ? true : false;
         }
         if (var2 == 19) {
-          return mo.field_e < -1 + en.field_a.length ? true : false;
+          return mo.field_e < -1 + DungeonTooltip.field_a.length ? true : false;
         }
         if (var2 == 26) {
           return mo.field_e == 6 ? true : false;

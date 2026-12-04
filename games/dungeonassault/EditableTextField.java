@@ -556,7 +556,7 @@ class EditableTextField extends InteractiveWidget {
         this.field_N = false;
         try {
           this.field_K = param2;
-          this.field_o = hl.field_a.field_c;
+          this.field_o = LoginCredentials.field_a.field_c;
           this.setText(param0, true, (byte) 57);
           this.field_Q = true;
           this.field_I = kd.correctedCurrentTimeMillis(-2456);
@@ -716,7 +716,7 @@ class EditableTextField extends InteractiveWidget {
               ResizableModalDialog.field_db = na.field_G;
             }
           } else {
-            ResizableModalDialog.field_db = hl.field_e;
+            ResizableModalDialog.field_db = LoginCredentials.field_e;
           }
           if (param0 != 22362) {
             EditableTextField.q(124);

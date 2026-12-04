@@ -14,7 +14,7 @@ abstract class ContentTransitionDialog extends ResizableModalDialog {
     private AlphaWidgetContainer field_rb;
     private fb field_kb;
     static ad field_wb;
-    static ed field_nb;
+    static ScrollableWidgetContainer field_nb;
     static eh field_ib;
     static RgbSprite field_Ab;
     private int field_vb;

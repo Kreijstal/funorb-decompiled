@@ -1,51 +1,51 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class kl {
+class DungeonModalDialog {
     static String field_e;
     boolean field_d;
     static String field_b;
     int field_j;
     IntrusiveDeque field_f;
-    private ph field_g;
+    private NormalMappedSprite field_g;
     static String[] field_c;
     int field_k;
     int field_a;
     static gd field_h;
     int field_i;
-    ph field_l;
+    NormalMappedSprite field_l;
 
-    private final void c(boolean param0) {
-        rj var4 = null;
+    private final void drawDialogAndChildren(boolean param0) {
+        DungeonWidget var4 = null;
         int var3 = DungeonAssault.field_K;
-        rj var4Lifetime1;
+        DungeonWidget var4Lifetime1;
         if (param0) {
           this.field_a = 126;
         } else {
           DungeonAssaultScreen.a(this.field_g, this.field_k, this.field_j, this.field_a, this.field_i);
           this.field_g.h(this.field_k, this.field_j);
-          var4 = (rj) (this.field_f.beginBackward(-24172));
+          var4 = (DungeonWidget) (this.field_f.beginBackward(-24172));
           while (var4 != null) {
             var4.d(0);
-            var4 = (rj) (this.field_f.nextBackward(4));
+            var4 = (DungeonWidget) (this.field_f.nextBackward(4));
           }
           return;
         }
         DungeonAssaultScreen.a(this.field_g, this.field_k, this.field_j, this.field_a, this.field_i);
         this.field_g.h(this.field_k, this.field_j);
-        var4Lifetime1 = (rj) (this.field_f.beginBackward(-24172));
+        var4Lifetime1 = (DungeonWidget) (this.field_f.beginBackward(-24172));
         while (var4Lifetime1 != null) {
           var4Lifetime1.d(0);
-          var4Lifetime1 = (rj) (this.field_f.nextBackward(4));
+          var4Lifetime1 = (DungeonWidget) (this.field_f.nextBackward(4));
         }
     }
 
-    kl(int param0, int param1, int param2, int param3) {
+    DungeonModalDialog(int param0, int param1, int param2, int param3) {
         this();
-        this.a(param1, param2, param0, -23241, param3);
+        this.setDialogBounds(param1, param2, param0, -23241, param3);
     }
 
-    final void a(int param0, int param1, int param2, int param3, int param4) {
+    final void setDialogBounds(int param0, int param1, int param2, int param3, int param4) {
         this.field_i = param4;
         this.field_j = param0;
         this.field_a = param1;
@@ -53,11 +53,11 @@ class kl {
         this.b((byte) 37);
         FullscreenStatusDialog.field_ib = new int[this.field_i * this.field_a];
         if (param3 == -23241) {
-          this.field_g = new ph(new RgbSprite(this.field_a, this.field_i), new RgbSprite(this.field_a, this.field_i));
+          this.field_g = new NormalMappedSprite(new RgbSprite(this.field_a, this.field_i), new RgbSprite(this.field_a, this.field_i));
           return;
         }
         this.a(true);
-        this.field_g = new ph(new RgbSprite(this.field_a, this.field_i), new RgbSprite(this.field_a, this.field_i));
+        this.field_g = new NormalMappedSprite(new RgbSprite(this.field_a, this.field_i), new RgbSprite(this.field_a, this.field_i));
     }
 
     void b(byte param0) {
@@ -77,7 +77,7 @@ class kl {
           var5.field_v = this.field_i;
           var5.field_B = var4;
           var5.field_y = this.field_a;
-          this.field_l = new ph(var3, var5);
+          this.field_l = new NormalMappedSprite(var3, var5);
           jh.a(this.field_l);
           ke.a(-101, 0, this.field_i, 0);
           ke.a(21, this.field_a - 8, this.field_i, 0);
@@ -96,92 +96,92 @@ class kl {
         }
     }
 
-    public static void a(int param0) {
+    public static void clearModalDialogReferences(int param0) {
         field_b = null;
         field_c = null;
         field_e = null;
         field_h = null;
         if (param0 <= 42) {
           CharSequence var2 = (CharSequence) null;
-          kl.a((CharSequence) null, (byte) 88);
+          DungeonModalDialog.formatCanonicalDisplayName((CharSequence) null, (byte) 88);
         }
     }
 
     void c(int param0) {
-        rj var4 = null;
+        DungeonWidget var4 = null;
         int var3 = DungeonAssault.field_K;
-        rj var4Lifetime1;
+        DungeonWidget var4Lifetime1;
         if (param0 > -115) {
           this.field_i = -43;
         } else {
-          var4 = (rj) (this.field_f.beginBackward(-24172));
+          var4 = (DungeonWidget) (this.field_f.beginBackward(-24172));
           while (var4 != null) {
             var4.b((byte) 30);
-            var4 = (rj) (this.field_f.nextBackward(4));
+            var4 = (DungeonWidget) (this.field_f.nextBackward(4));
           }
           return;
         }
-        var4Lifetime1 = (rj) (this.field_f.beginBackward(-24172));
+        var4Lifetime1 = (DungeonWidget) (this.field_f.beginBackward(-24172));
         while (var4Lifetime1 != null) {
           var4Lifetime1.b((byte) 30);
-          var4Lifetime1 = (rj) (this.field_f.nextBackward(4));
+          var4Lifetime1 = (DungeonWidget) (this.field_f.nextBackward(4));
         }
     }
 
-    kl(int param0, int param1) {
+    DungeonModalDialog(int param0, int param1) {
         this();
-        this.a(param0, 0, param1);
+        this.centerDialogInGameArea(param0, 0, param1);
     }
 
     void c(byte param0) {
         int var2 = -121 % ((-34 - param0) / 57);
     }
 
-    final void a(int param0, int param1, int param2) {
-        this.a(-param2 + 480 >> 1, param0, 640 - param0 >> 1, -23241, param2);
+    final void centerDialogInGameArea(int param0, int param1, int param2) {
+        this.setDialogBounds(-param2 + 480 >> 1, param0, 640 - param0 >> 1, -23241, param2);
         if (param1 != 0) {
           this.b(-9);
         }
     }
 
     final void a(byte param0) {
-        rj var2 = null;
+        DungeonWidget var2 = null;
         int var3 = DungeonAssault.field_K;
-        rj var2Lifetime1;
+        DungeonWidget var2Lifetime1;
         jh.a(this.field_g);
         if (param0 > -12) {
-          this.field_g = (ph) null;
+          this.field_g = (NormalMappedSprite) null;
         } else {
           this.field_l.b(0, 0);
-          var2 = (rj) (this.field_f.beginBackward(-24172));
+          var2 = (DungeonWidget) (this.field_f.beginBackward(-24172));
           while (var2 != null) {
             var2.a(-this.field_k, -this.field_j, (byte) -96);
-            var2 = (rj) (this.field_f.nextBackward(4));
+            var2 = (DungeonWidget) (this.field_f.nextBackward(4));
           }
           jh.b();
           return;
         }
         this.field_l.b(0, 0);
-        var2Lifetime1 = (rj) (this.field_f.beginBackward(-24172));
+        var2Lifetime1 = (DungeonWidget) (this.field_f.beginBackward(-24172));
         while (var2Lifetime1 != null) {
           var2Lifetime1.a(-this.field_k, -this.field_j, (byte) -96);
-          var2Lifetime1 = (rj) (this.field_f.nextBackward(4));
+          var2Lifetime1 = (DungeonWidget) (this.field_f.nextBackward(4));
         }
         jh.b();
     }
 
     void b(int param0) {
         int var2 = -91 / ((param0 - 41) / 63);
-        this.c(false);
+        this.drawDialogAndChildren(false);
     }
 
     void b(boolean param0) {
         if (param0) {
-          this.field_g = (ph) null;
+          this.field_g = (NormalMappedSprite) null;
         }
     }
 
-    final static String a(CharSequence param0, byte param1) {
+    final static String formatCanonicalDisplayName(CharSequence param0, byte param1) {
         int var2_int = 0;
         RuntimeException var2 = null;
         String var3 = null;
@@ -212,7 +212,7 @@ class kl {
         }
     }
 
-    public kl() {
+    public DungeonModalDialog() {
         this.field_f = new IntrusiveDeque();
         this.field_d = false;
     }

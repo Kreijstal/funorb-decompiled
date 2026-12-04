@@ -29,7 +29,7 @@ final class fm {
           return qd.field_d;
         }
         if (3 == param1) {
-          return hl.field_h;
+          return LoginCredentials.field_h;
         }
         if (param1 == 4) {
           return IsometricDungeonViewport.field_o;
@@ -158,7 +158,7 @@ final class fm {
               var4[var5] = mp.bitwiseOr(65793 * (var5 + 24), -2147483648);
             }
             var5_ref_cn = te.a(param1, param2, var4, 16, 8, 0.125);
-            StripedProgressWidget.field_E = new ph(var5_ref_cn, te.b(param1, param2, 0.125));
+            StripedProgressWidget.field_E = new NormalMappedSprite(var5_ref_cn, te.b(param1, param2, 0.125));
           }
           var4_int = -(param1 / 2) + 320;
           var5Lifetime1 = -(param2 / 2) + 240;
@@ -206,7 +206,7 @@ final class fm {
                 var20 += 2;
                 var23 -= 4;
                 SoftwareRasterizer.setClip(var20, var21, var22 + var20, var21 + var23);
-                en.a((byte) -1, var20, var22, 4 + var23, var21);
+                DungeonTooltip.drawTextPanelBackdrop((byte) -1, var20, var22, 4 + var23, var21);
                 SoftwareRasterizer.resetClip();
                 rp.a(4, var22, (byte) 108, var20, var23, DialogMessagePane.field_S, var21);
               }
@@ -478,8 +478,8 @@ final class fm {
     }
 
     final static void a(int param0, int param1) {
-        rj var3 = (rj) null;
-        ba.a((rj) null, (byte) 59, param1);
+        DungeonWidget var3 = (DungeonWidget) null;
+        ba.a((DungeonWidget) null, (byte) 59, param1);
         if (param0 <= 30) {
           fm.clearStaticReferences(true);
         }

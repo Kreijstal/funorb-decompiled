@@ -3,14 +3,14 @@
  */
 final class ad {
     int field_a;
-    static ph field_e;
+    static NormalMappedSprite field_e;
     static java.awt.Frame field_d;
     int field_b;
     static String field_c;
 
     final static ad[] b(int param0) {
         if (param0 == 65280) {
-          return new ad[]{hl.field_c, am.field_b, SocketArchiveNetworkClient.field_y, DebouncedFieldValidator.field_d, kj.field_p, u.field_U, KeyboardInput.field_c, ib.field_h, RegistrationAgreementPane.field_T, ve.field_e, pm.field_l, ContentTransitionDialog.field_wb, ResizableModalDialog.field_hb, lg.field_n};
+          return new ad[]{LoginCredentials.field_c, am.field_b, SocketArchiveNetworkClient.field_y, DebouncedFieldValidator.field_d, kj.field_p, u.field_U, KeyboardInput.field_c, ib.field_h, RegistrationAgreementPane.field_T, ve.field_e, pm.field_l, ContentTransitionDialog.field_wb, ResizableModalDialog.field_hb, lg.field_n};
         }
         return (ad[]) null;
     }

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class vl extends hl {
+final class EmailLoginCredentials extends LoginCredentials {
     private String field_n;
     private String field_o;
     static int field_m;
@@ -27,7 +27,7 @@ final class vl extends hl {
           return bf.field_o;
         }
         if (param0 != -29455) {
-          vl.a(32, (byte) 15);
+          EmailLoginCredentials.a(32, (byte) 15);
           if (im.field_b.b(36)) {
             return DiskArchiveRequest.field_C;
           }
@@ -42,7 +42,7 @@ final class vl extends hl {
     public static void a(byte param0) {
         field_l = null;
         if (param0 > -51) {
-          vl.a(-115, (byte) 61);
+          EmailLoginCredentials.a(-115, (byte) 61);
         }
     }
 
@@ -57,7 +57,7 @@ final class vl extends hl {
           sb.a(500);
           return var1;
         }
-        vl.c(-93);
+        EmailLoginCredentials.c(-93);
         sb.a(500);
         return var1;
     }
@@ -68,7 +68,7 @@ final class vl extends hl {
     }
 
     final static void a(int param0, byte param1) {
-        if (!ed.c(true)) {
+        if (!ScrollableWidgetContainer.c(true)) {
           if (!(param0 > gm.field_d.field_K)) {
             return;
           }
@@ -80,7 +80,7 @@ final class vl extends hl {
           return;
         }
         int[] var3 = (int[]) null;
-        vl.a(105, 115, (int[]) null);
+        EmailLoginCredentials.a(105, 115, (int[]) null);
     }
 
     final static boolean a(int param0, int param1, int[] param2) {
@@ -110,7 +110,7 @@ final class vl extends hl {
         }
     }
 
-    vl(String param0, String param1) {
+    EmailLoginCredentials(String param0, String param1) {
         try {
           this.field_o = param0;
           this.field_n = param1;

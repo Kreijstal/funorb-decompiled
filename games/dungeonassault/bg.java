@@ -16,8 +16,8 @@ final class bg extends DungeonAssaultScreen {
         int var4;
         int var5;
         int var6;
-        rj var7;
-        rj var8;
+        DungeonWidget var7;
+        DungeonWidget var8;
         int var3Lifetime1;
         var5 = DungeonAssault.field_K;
         super.renderScreen(param0);
@@ -29,10 +29,10 @@ final class bg extends DungeonAssaultScreen {
         SoftwareRasterizer.resetClip();
         this.a(117, 122);
         this.a(20, 84, 117);
-        var8 = (rj) (this.field_p.beginBackward(-24172));
+        var8 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (var8 != null) {
           var8.a(126);
-          var8 = (rj) (this.field_p.nextBackward(4));
+          var8 = (DungeonWidget) (this.field_p.nextBackward(4));
         }
         oe.field_m.h(24, 383);
         oe.field_m.j(560, 383);
@@ -42,10 +42,10 @@ final class bg extends DungeonAssaultScreen {
         bg.applyScreenLighting();
         this.field_r.d();
         this.field_w.d();
-        var7 = (rj) (this.field_p.beginBackward(-24172));
+        var7 = (DungeonWidget) (this.field_p.beginBackward(-24172));
         while (var7 != null) {
           var7.d(0);
-          var7 = (rj) (this.field_p.nextBackward(4));
+          var7 = (DungeonWidget) (this.field_p.nextBackward(4));
         }
         if (rb.field_N >= 0 &&
           ao.field_o > rb.field_N) {
@@ -118,7 +118,7 @@ final class bg extends DungeonAssaultScreen {
           this.field_b.c(-123);
           this.field_b = null;
           if (var2 != 0) {
-            this.field_b = (kl) ((Object) new fk(hj.field_Q, li.field_j));
+            this.field_b = (DungeonModalDialog) ((Object) new fk(hj.field_Q, li.field_j));
           }
         }
         this.a(5458);
@@ -143,7 +143,7 @@ final class bg extends DungeonAssaultScreen {
           fb.field_d = new di[10];
         }
         DropTargetWidgetContainer.field_G = false;
-        if (ed.c(true)) {
+        if (ScrollableWidgetContainer.c(true)) {
           DraggableWidgetContainer.f((byte) 100);
         } else {
           ri.a(CrossfadingMidiPcmStream.field_u, -113);
@@ -152,12 +152,12 @@ final class bg extends DungeonAssaultScreen {
         this.field_w = new rh(580, 394, 80, 160, 255, 197376, 240);
         this.a((byte) -111);
         this.a((byte) -124, 0);
-        if (!ed.c(true)) {
+        if (!ScrollableWidgetContainer.c(true)) {
           gh.a(23, 11);
         } else {
           gh.a(22, 11);
         }
-        vl.a(1, (byte) -49);
+        EmailLoginCredentials.a(1, (byte) -49);
     }
 
     private final void a(int param0, int param1, int param2, di param3) {
@@ -251,12 +251,12 @@ final class bg extends DungeonAssaultScreen {
         wf.field_w = ValidationStatusWidget.a(580 - jm.field_i.field_y, (-jm.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, jm.field_i, -52, GuestPlayConfirmationForm.field_Y);
         ic.field_y = ValidationStatusWidget.a(60, (-jm.field_i.field_v + 56 >> 1) + 424, IntrusiveNode.field_c, jm.field_i, -61, Raider.field_l.toUpperCase());
         wf.field_w.field_w = false;
-        ic.field_y.field_w = !ed.c(true) ? true : false;
+        ic.field_y.field_w = !ScrollableWidgetContainer.c(true) ? true : false;
         int var2 = ao.field_o - 10;
         if (var2 < 0) {
           var2 = 0;
         }
-        hi.field_c = new pd(552, 84, 0, 295, var2, vd.field_a);
+        hi.field_c = new VerticalScrollbar(552, 84, 0, 295, var2, vd.field_a);
         this.field_p.addFirst(le.field_g, false);
         this.field_p.addFirst(wf.field_w, false);
         this.field_p.addFirst(ic.field_y, false);
@@ -471,10 +471,10 @@ final class bg extends DungeonAssaultScreen {
           hj.field_Q = param5;
           li.field_j = param4;
           if (param0) {
-            this.field_b = (kl) ((Object) new pk(GuestPlayConfirmationForm.field_Y, DialogMessagePane.field_P, 0));
+            this.field_b = (DungeonModalDialog) ((Object) new pk(GuestPlayConfirmationForm.field_Y, DialogMessagePane.field_P, 0));
           } else {
             if (param1 == 0) {
-              this.field_b = (kl) ((Object) new fk(param5, param4));
+              this.field_b = (DungeonModalDialog) ((Object) new fk(param5, param4));
             } else {
               var7_int = 25 * param1;
               if (var7_int > 100) {
@@ -482,7 +482,7 @@ final class bg extends DungeonAssaultScreen {
               }
               var8 = var7_int + "%";
               var9 = StandardContentDialog.a(param2 + 127, param3);
-              this.field_b = (kl) ((Object) new pk(GuestPlayConfirmationForm.field_Y, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var8, var9}, no.field_e, 30496), 0));
+              this.field_b = (DungeonModalDialog) ((Object) new pk(GuestPlayConfirmationForm.field_Y, StandardContentDialog.substituteIndexedPlaceholders(new String[]{var8, var9}, no.field_e, 30496), 0));
             }
           }
           return;
@@ -574,7 +574,7 @@ final class bg extends DungeonAssaultScreen {
               var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{gh.a(var4, (byte) -102)}, le.field_a, 30496);
             } else {
               var11 = gh.a((int)(var7 * 1000.0), (byte) -118);
-              var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var11, gh.a(var4, (byte) -108)}, vl.field_l, 30496);
+              var5 = StandardContentDialog.substituteIndexedPlaceholders(new String[]{var11, gh.a(var4, (byte) -108)}, EmailLoginCredentials.field_l, 30496);
             }
           }
         } else {
@@ -812,11 +812,11 @@ final class bg extends DungeonAssaultScreen {
         } else {
           if (DefaultTextWidgetRenderer.field_s != wf.field_w) {
             if (ic.field_y == DefaultTextWidgetRenderer.field_s &&
-              !ed.c(true)) {
-              this.field_b = (kl) ((Object) new ce(CrossfadingMidiPcmStream.field_u.toLowerCase()));
+              !ScrollableWidgetContainer.c(true)) {
+              this.field_b = (DungeonModalDialog) ((Object) new ce(CrossfadingMidiPcmStream.field_u.toLowerCase()));
             }
           } else {
-            if (ed.c(true)) {
+            if (ScrollableWidgetContainer.c(true)) {
               var5 = (String) null;
               throw new RuntimeException((String) null);
             }

@@ -88,13 +88,13 @@ final class to {
         }
     }
 
-    final static rj a(int param0, int param1, IntrusiveDeque param2, int param3) {
-        rj dupTemp$1 = null;
-        rj var5 = null;
+    final static DungeonWidget a(int param0, int param1, IntrusiveDeque param2, int param3) {
+        DungeonWidget dupTemp$1 = null;
+        DungeonWidget var5 = null;
         int var6 = 0;
-        rj var7 = null;
-        rj stackIn_6_0 = null;
-        rj stackIn_11_0 = null;
+        DungeonWidget var7 = null;
+        DungeonWidget stackIn_6_0 = null;
+        DungeonWidget stackIn_11_0 = null;
         RuntimeException stackIn_16_0 = null;
         StringBuilder stackIn_16_1 = null;
         String stackIn_17_2 = null;
@@ -105,9 +105,9 @@ final class to {
           if (param2 == null) {
             return null;
           }
-          var7 = (rj) (param2.beginBackward(-24172));
+          var7 = (DungeonWidget) (param2.beginBackward(-24172));
           if (param3 != 0) {
-            stackIn_6_0 = (rj) null;
+            stackIn_6_0 = (DungeonWidget) null;
             return stackIn_6_0;
           }
           while (true) {
@@ -117,7 +117,7 @@ final class to {
             dupTemp$1 = var7.a(param3 - 115, param1, param0);
             var5 = dupTemp$1;
             if (null == dupTemp$1) {
-              var7 = (rj) (param2.nextBackward(4));
+              var7 = (DungeonWidget) (param2.nextBackward(4));
               continue;
             }
             break;

@@ -448,7 +448,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
         this.field_K.field_i = ce.field_t;
         this.field_L.field_i = UiWidget.field_p;
         this.field_S.field_i = AccountServiceResult.field_h;
-        this.field_T.field_i = sa.field_h;
+        this.field_T.field_i = AnimatedTooltipDisplay.field_h;
         this.field_R.setFieldValidator(new AccountNameAvailabilityValidator(this.field_R), 10508);
         this.field_O.setFieldValidator(new EmailFormatValidator(this.field_O), 10508);
         this.field_U.setFieldValidator(new ConfirmedEmailAvailabilityValidator(this.field_U, this.field_O), 10508);
@@ -568,7 +568,7 @@ final class AccountRegistrationPanel extends DequeWidgetContainer implements Tex
           if (param0 != 23786) {
             this.field_S = (ValidatedTextField) null;
           }
-          if (pd.field_J == var4) {
+          if (VerticalScrollbar.field_J == var4) {
             return false;
           }
           if (ub.field_s == var4) {

@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class UsernameLoginCredentials extends hl {
+class UsernameLoginCredentials extends LoginCredentials {
     private long field_m;
     static sm[] field_n;
     static String field_l;

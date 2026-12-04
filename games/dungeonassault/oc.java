@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class oc extends kl {
+final class oc extends DungeonModalDialog {
     static int field_E;
     DungeonRaidScreen field_w;
     private DungeonTileState field_F;
@@ -130,10 +130,10 @@ final class oc extends kl {
         var5.field_v = -28 + this.field_i;
         var5.field_y = -32 + this.field_a;
         var5.field_B = var4;
-        ph var6 = new ph(var3, var5);
+        NormalMappedSprite var6 = new NormalMappedSprite(var3, var5);
         RgbSprite var7 = new RgbSprite(this.field_a, this.field_i);
         RgbSprite var8 = new RgbSprite(this.field_a, this.field_i);
-        this.field_l = new ph(var7, var8);
+        this.field_l = new NormalMappedSprite(var7, var8);
         jh.a(this.field_l);
         var6.b(16, 16);
         if (param0 != 37) {

@@ -303,12 +303,12 @@ final class eg {
         StringBuilder stackIn_35_1 = null;
         String stackIn_36_2 = null;
         RuntimeException decompiledCaughtException = null;
-        rj var2 = null;
+        DungeonWidget var2 = null;
         RuntimeException var2_ref = null;
         int var3 = 0;
         int var4 = 0;
         IntrusiveDeque var5 = null;
-        rj var6 = null;
+        DungeonWidget var6 = null;
         var4 = DungeonAssault.field_K;
         try {
           if (!param1) {

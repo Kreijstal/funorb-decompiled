@@ -4,7 +4,7 @@
 final class oe extends IntrusiveNode {
     PlatformTask[] field_s;
     static String field_p;
-    static ph field_m;
+    static NormalMappedSprite field_m;
     byte[][][] field_k;
     static int field_i;
     PlatformTask[] field_o;
@@ -39,7 +39,7 @@ final class oe extends IntrusiveNode {
             if (param0 > 112) {
               return;
             }
-            field_m = (ph) null;
+            field_m = (NormalMappedSprite) null;
             return;
           } catch (java.lang.RuntimeException decompiledCaughtParameter1) {
             decompiledCaughtException = decompiledCaughtParameter1;

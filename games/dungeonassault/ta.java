@@ -97,7 +97,7 @@ final class ta {
             fieldTemp$0 = var1.position + 1;
             var1.position = var1.position + 1;
             var2 = fieldTemp$0;
-            ed.a(false, var1);
+            ScrollableWidgetContainer.a(false, var1);
             ac.field_B.backpatchByteLength(var1.position - var2, -1);
           }
           return;

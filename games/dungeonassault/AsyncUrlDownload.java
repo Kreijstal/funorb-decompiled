@@ -466,7 +466,7 @@ final class AsyncUrlDownload implements Runnable {
           return qk.field_c;
         }
         if (!InstructionsScreen.field_u.tryLoadGroupByName(false, "commonui")) {
-          return sa.field_w + " - " + InstructionsScreen.field_u.getGroupLoadPercentByName("commonui", -1) + "%";
+          return AnimatedTooltipDisplay.field_w + " - " + InstructionsScreen.field_u.getGroupLoadPercentByName("commonui", -1) + "%";
         }
         if (!GameAppletShell.field_b.ensureIndexLoaded(param0 ^ 14355)) {
           return ModalDialog.field_L;

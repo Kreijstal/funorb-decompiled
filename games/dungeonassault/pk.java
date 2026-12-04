@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pk extends kl {
+final class pk extends DungeonModalDialog {
     boolean field_r;
     private pp field_n;
     static RgbSprite field_o;
@@ -117,7 +117,7 @@ final class pk extends kl {
 
     final void b(byte param0) {
         int var3_int = 0;
-        ph var16 = null;
+        NormalMappedSprite var16 = null;
         RgbSprite var14 = null;
         RgbSprite var15 = null;
         int var9 = DungeonAssault.field_K;
@@ -133,10 +133,10 @@ final class pk extends kl {
           var5.field_y = -32 + this.field_a;
           var5.field_v = this.field_i - 28;
           var5.field_B = var4;
-          var16 = new ph(var3, var5);
+          var16 = new NormalMappedSprite(var3, var5);
           var14 = new RgbSprite(this.field_a, this.field_i);
           var15 = new RgbSprite(this.field_a, this.field_i);
-          this.field_l = new ph(var14, var15);
+          this.field_l = new NormalMappedSprite(var14, var15);
           jh.a(this.field_l);
           var16.b(16, 16);
           DungeonAssaultScreen.a(23, 13, -46 + this.field_a, this.field_i - 34, 256, 32, 8, 128);
@@ -161,10 +161,10 @@ final class pk extends kl {
         var5.field_y = -32 + this.field_a;
         var5.field_v = this.field_i - 28;
         var5.field_B = var4;
-        ph var13 = new ph(var3, var5);
+        NormalMappedSprite var13 = new NormalMappedSprite(var3, var5);
         RgbSprite var11 = new RgbSprite(this.field_a, this.field_i);
         RgbSprite var12 = new RgbSprite(this.field_a, this.field_i);
-        this.field_l = new ph(var11, var12);
+        this.field_l = new NormalMappedSprite(var11, var12);
         jh.a(this.field_l);
         var13.b(16, 16);
         DungeonAssaultScreen.a(23, 13, -46 + this.field_a, this.field_i - 34, 256, 32, 8, 128);
@@ -203,7 +203,7 @@ final class pk extends kl {
           this.field_u = param4;
           this.field_m = param1;
           var6_int = 78 + (jm.field_i.field_v + oj.a(this.field_m, -1, new int[]{300}, la.field_b) * la.field_b.field_H);
-          this.a(450, 0, var6_int);
+          this.centerDialogInGameArea(450, 0, var6_int);
           this.field_d = false;
           this.field_n = ValidationStatusWidget.a(-jm.field_i.field_y + (-10 + (this.field_a >> 1)) + this.field_k, this.field_i + (this.field_j - 16) - (jm.field_i.field_v >> 1), IntrusiveNode.field_c, jm.field_i, -67, param2);
           this.field_s = ValidationStatusWidget.a(this.field_k - (-(this.field_a >> 1) - 10), -(jm.field_i.field_v >> 1) - 16 + (this.field_j + this.field_i), IntrusiveNode.field_c, jm.field_i, -93, param3);

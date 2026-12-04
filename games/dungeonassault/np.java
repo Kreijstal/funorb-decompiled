@@ -1,10 +1,10 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-class np extends rj {
+class np extends DungeonWidget {
     static String field_G;
     static String[] field_z;
-    static rj field_M;
+    static DungeonWidget field_M;
     static EmailValidationError field_E;
     static ResourceArchive field_A;
     private int[] field_L;
@@ -18,10 +18,10 @@ class np extends rj {
 
     void a(int param0, int param1, byte param2) {
         int var4;
-        rj var5;
+        DungeonWidget var5;
         int var6;
         int var4Lifetime1;
-        rj var5Lifetime1;
+        DungeonWidget var5Lifetime1;
         var6 = DungeonAssault.field_K;
         if (!this.field_N) {
           return;
@@ -34,10 +34,10 @@ class np extends rj {
             SoftwareRasterizer.restoreClip(this.field_L);
             return;
           }
-          var5 = (rj) (this.field_J.beginBackward(-24172));
+          var5 = (DungeonWidget) (this.field_J.beginBackward(-24172));
           while (var5 != null) {
             var5.a(param0, param1, (byte) 122);
-            var5 = (rj) (this.field_J.nextBackward(4));
+            var5 = (DungeonWidget) (this.field_J.nextBackward(4));
           }
           SoftwareRasterizer.restoreClip(this.field_L);
           return;
@@ -47,10 +47,10 @@ class np extends rj {
         SoftwareRasterizer.intersectClip(param0 + this.field_t, param1 + this.field_i, this.field_q + this.field_t + param0, param1 + this.field_x + this.field_i);
         var4Lifetime1 = 56 % ((41 - param2) / 61);
         if (null != this.field_J) {
-          var5Lifetime1 = (rj) (this.field_J.beginBackward(-24172));
+          var5Lifetime1 = (DungeonWidget) (this.field_J.beginBackward(-24172));
           while (var5Lifetime1 != null) {
             var5Lifetime1.a(param0, param1, (byte) 122);
-            var5Lifetime1 = (rj) (this.field_J.nextBackward(4));
+            var5Lifetime1 = (DungeonWidget) (this.field_J.nextBackward(4));
           }
         }
         SoftwareRasterizer.restoreClip(this.field_L);
@@ -90,19 +90,19 @@ class np extends rj {
 
     void b(byte param0) {
         int var3;
-        rj var4;
+        DungeonWidget var4;
         var3 = DungeonAssault.field_K;
         if (null != this.field_J) {
-          var4 = (rj) (this.field_J.beginBackward(param0 ^ -24182));
+          var4 = (DungeonWidget) (this.field_J.beginBackward(param0 ^ -24182));
           while (var4 != null) {
             var4.b((byte) 30);
-            var4 = (rj) (this.field_J.nextBackward(4));
+            var4 = (DungeonWidget) (this.field_J.nextBackward(4));
           }
         }
         super.b(param0);
     }
 
-    void a(rj param0, byte param1) {
+    void a(DungeonWidget param0, byte param1) {
         int var3_int = 0;
         int var4 = 0;
         try {
@@ -122,7 +122,7 @@ class np extends rj {
             this.field_J = new IntrusiveDeque();
           }
           this.field_J.addLast(param0, false);
-          param0.field_r = (rj) (this);
+          param0.field_r = (DungeonWidget) (this);
         } catch (RuntimeException runtimeException) {
           throw AccountServiceResult.wrapClientException((Throwable) ((Object) runtimeException), "np.B(" + (param0 != null ? "{...}" : "null") + ',' + param1 + ')');
         }
@@ -149,14 +149,14 @@ class np extends rj {
 
     void e(int param0, int param1, int param2) {
         int var5;
-        rj var6;
+        DungeonWidget var6;
         var5 = DungeonAssault.field_K;
         if (param1 != 0) {
           if (null != this.field_J) {
-            var6 = (rj) (this.field_J.beginBackward(-24172));
+            var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
             while (var6 != null) {
               var6.e(param0, param1, 75);
-              var6 = (rj) (this.field_J.nextBackward(4));
+              var6 = (DungeonWidget) (this.field_J.nextBackward(4));
             }
           }
         } else {
@@ -164,10 +164,10 @@ class np extends rj {
             return;
           }
           if (null != this.field_J) {
-            var6 = (rj) (this.field_J.beginBackward(-24172));
+            var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
             while (var6 != null) {
               var6.e(param0, param1, 75);
-              var6 = (rj) (this.field_J.nextBackward(4));
+              var6 = (DungeonWidget) (this.field_J.nextBackward(4));
             }
           }
         }
@@ -194,11 +194,11 @@ class np extends rj {
         int var4;
         int var5;
         Object var6;
-        rj var6_ref;
+        DungeonWidget var6_ref;
         int var6_int;
         int var7;
         int var8;
-        rj var6_refLifetime1;
+        DungeonWidget var6_refLifetime1;
         var6 = null;
         var8 = DungeonAssault.field_K;
         var4 = param1 - this.field_q;
@@ -220,7 +220,7 @@ class np extends rj {
               var7 = stackIn_44_0;
               break regionExit1;
             }
-            var6_ref = (rj) (this.field_J.beginBackward(-24172));
+            var6_ref = (DungeonWidget) (this.field_J.beginBackward(-24172));
             while (var6_ref != null) {
               if ((var6_ref.field_v & 4) != 0) {
                 var6_ref.e(0, var4, 111);
@@ -228,7 +228,7 @@ class np extends rj {
               if ((8 & var6_ref.field_v) != 0) {
                 var6_ref.e(var5, 0, 92);
               }
-              var6_ref = (rj) (this.field_J.nextBackward(4));
+              var6_ref = (DungeonWidget) (this.field_J.nextBackward(4));
             }
             if (0 != (this.field_v & 1)) {
               stackIn_50_0 = -var4;
@@ -262,7 +262,7 @@ class np extends rj {
             }
             var7 = stackIn_8_0;
           } else {
-            var6_refLifetime1 = (rj) (this.field_J.beginBackward(-24172));
+            var6_refLifetime1 = (DungeonWidget) (this.field_J.beginBackward(-24172));
             while (var6_refLifetime1 != null) {
               stackIn_29_0 = ~(var6_refLifetime1.field_v & 4);
               stackIn_29_1 = -1;
@@ -272,7 +272,7 @@ class np extends rj {
               if ((8 & var6_refLifetime1.field_v) != 0) {
                 var6_refLifetime1.e(var5, 0, 92);
               }
-              var6_refLifetime1 = (rj) (this.field_J.nextBackward(4));
+              var6_refLifetime1 = (DungeonWidget) (this.field_J.nextBackward(4));
             }
             if (0 != (this.field_v & 1)) {
               stackIn_14_0 = -var4;
@@ -295,7 +295,7 @@ class np extends rj {
 
     void b(int param0, int param1, int param2) {
         int var5;
-        rj var6;
+        DungeonWidget var6;
         var5 = DungeonAssault.field_K;
         if (!this.field_N) {
           return;
@@ -305,10 +305,10 @@ class np extends rj {
           SoftwareRasterizer.intersectClip(this.field_t + param0, param2 + this.field_i, param0 + (this.field_q + this.field_t), this.field_i + this.field_x + param2);
           if (param1 == 8187) {
             if (null != this.field_J) {
-              var6 = (rj) (this.field_J.beginBackward(-24172));
+              var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var6 != null) {
                 var6.b(param0, 8187, param2);
-                var6 = (rj) (this.field_J.nextBackward(4));
+                var6 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
               SoftwareRasterizer.restoreClip(this.field_L);
               return;
@@ -316,10 +316,10 @@ class np extends rj {
           } else {
             this.a(-49, 0, 87);
             if (null != this.field_J) {
-              var6 = (rj) (this.field_J.beginBackward(-24172));
+              var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var6 != null) {
                 var6.b(param0, 8187, param2);
-                var6 = (rj) (this.field_J.nextBackward(4));
+                var6 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
             }
           }
@@ -329,19 +329,19 @@ class np extends rj {
           SoftwareRasterizer.intersectClip(this.field_t + param0, param2 + this.field_i, param0 + (this.field_q + this.field_t), this.field_i + this.field_x + param2);
           if (param1 == 8187) {
             if (null != this.field_J) {
-              var6 = (rj) (this.field_J.beginBackward(-24172));
+              var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var6 != null) {
                 var6.b(param0, 8187, param2);
-                var6 = (rj) (this.field_J.nextBackward(4));
+                var6 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
             }
           } else {
             this.a(-49, 0, 87);
             if (null != this.field_J) {
-              var6 = (rj) (this.field_J.beginBackward(-24172));
+              var6 = (DungeonWidget) (this.field_J.beginBackward(-24172));
               while (var6 != null) {
                 var6.b(param0, 8187, param2);
-                var6 = (rj) (this.field_J.nextBackward(4));
+                var6 = (DungeonWidget) (this.field_J.nextBackward(4));
               }
             }
           }
@@ -349,49 +349,49 @@ class np extends rj {
         SoftwareRasterizer.restoreClip(this.field_L);
     }
 
-    rj a(int param0, int param1, int param2) {
-        rj dupTemp$1 = null;
-        rj dupTemp$2 = null;
-        rj var5;
+    DungeonWidget a(int param0, int param1, int param2) {
+        DungeonWidget dupTemp$1 = null;
+        DungeonWidget dupTemp$2 = null;
+        DungeonWidget var5;
         int var6;
         java.applet.Applet var7;
-        rj var8;
-        rj var5Lifetime1;
-        rj var8Lifetime1;
+        DungeonWidget var8;
+        DungeonWidget var5Lifetime1;
+        DungeonWidget var8Lifetime1;
         var6 = DungeonAssault.field_K;
-        if (!this.a((byte) 117, param1, param2)) {
+        if (!this.containsPointer((byte) 117, param1, param2)) {
           return null;
         }
         if (param0 < -10) {
           if (this.field_J == null) {
-            return (rj) (this);
+            return (DungeonWidget) (this);
           }
-          var8 = (rj) (this.field_J.beginBackward(-24172));
+          var8 = (DungeonWidget) (this.field_J.beginBackward(-24172));
           while (var8 != null) {
             dupTemp$1 = var8.a(-31, param1, param2);
             var5 = dupTemp$1;
             if (dupTemp$1 != null) {
               return var5;
             }
-            var8 = (rj) (this.field_J.nextBackward(4));
+            var8 = (DungeonWidget) (this.field_J.nextBackward(4));
           }
-          return (rj) (this);
+          return (DungeonWidget) (this);
         }
         var7 = (java.applet.Applet) null;
         np.setAppletStartupMarker((byte) 33, (java.applet.Applet) null);
         if (this.field_J == null) {
-          return (rj) (this);
+          return (DungeonWidget) (this);
         }
-        var8Lifetime1 = (rj) (this.field_J.beginBackward(-24172));
+        var8Lifetime1 = (DungeonWidget) (this.field_J.beginBackward(-24172));
         while (var8Lifetime1 != null) {
           dupTemp$2 = var8Lifetime1.a(-31, param1, param2);
           var5Lifetime1 = dupTemp$2;
           if (dupTemp$2 != null) {
             return var5Lifetime1;
           }
-          var8Lifetime1 = (rj) (this.field_J.nextBackward(4));
+          var8Lifetime1 = (DungeonWidget) (this.field_J.nextBackward(4));
         }
-        return (rj) (this);
+        return (DungeonWidget) (this);
     }
 
     static {

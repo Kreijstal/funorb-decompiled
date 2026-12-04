@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class pd extends rj {
+final class VerticalScrollbar extends DungeonWidget {
     int field_H;
     private int field_F;
     static od field_J;
@@ -41,7 +41,7 @@ final class pd extends rj {
         if (0 == this.field_F) {
           return;
         }
-        int var4 = this.a(param2, true);
+        int var4 = this.mapTrackCoordinateToScrollPosition(param2, true);
         if (var4 > this.field_C) {
           var4 = this.field_C;
         }
@@ -50,15 +50,15 @@ final class pd extends rj {
         }
         this.field_z = var4;
         if (param1 != 128) {
-          pd.c(57, 88, (byte) -82);
+          VerticalScrollbar.c(57, 88, (byte) -82);
         }
     }
 
-    final void b(int param0, int param1) {
+    final void setScrollbarRange(int param0, int param1) {
         if (param0 != 4973) {
-          pd.c(-62, 37, (byte) -14);
+          VerticalScrollbar.c(-62, 37, (byte) -14);
         }
-        this.a(param1 >> 5, -18566, param1, param1 >> 4);
+        this.configureScrollbarSteps(param1 >> 5, -18566, param1, param1 >> 4);
     }
 
     final static boolean c(int param0, int param1, byte param2) {
@@ -69,7 +69,7 @@ final class pd extends rj {
         return stackIn_6_0;
     }
 
-    private final void a(int param0, int param1, int param2, int param3) {
+    private final void configureScrollbarSteps(int param0, int param1, int param2, int param3) {
         this.field_H = param0 <= 0 ? 1 : param0;
         if (param1 != -18566) {
           this.field_F = 45;
@@ -78,7 +78,7 @@ final class pd extends rj {
         this.field_C = param2;
     }
 
-    final static void a(java.awt.Canvas param0, int param1) {
+    final static void detachCanvasInputListeners(java.awt.Canvas param0, int param1) {
         RuntimeException stackIn_8_0 = null;
         StringBuilder stackIn_8_1 = null;
         String stackIn_9_2 = null;
@@ -108,11 +108,11 @@ final class pd extends rj {
         }
     }
 
-    final static void a(int param0, java.applet.Applet param1) {
+    final static void clearAppletSessionAndReload(int param0, java.applet.Applet param1) {
         try {
           sm.writeAppletSessionCookie(param1, 31500, "");
           if (param0 != 5189) {
-            pd.c(66, -39, (byte) -110);
+            VerticalScrollbar.c(66, -39, (byte) -110);
           }
           fk.reloadAppletPage(param0 ^ 5137, param1);
         } catch (RuntimeException runtimeException) {
@@ -182,11 +182,11 @@ final class pd extends rj {
         }
     }
 
-    pd(int param0, int param1, int param2, int param3, int param4, int param5) {
+    VerticalScrollbar(int param0, int param1, int param2, int param3, int param4, int param5) {
         super(param0, param1, 19, param3, param2);
         this.field_z = param5;
         this.field_F = param3 - 20;
-        this.b(4973, param4);
+        this.setScrollbarRange(4973, param4);
     }
 
     final void a(int param0, byte param1, int param2) {
@@ -197,7 +197,7 @@ final class pd extends rj {
         if (this.field_F == 0) {
           return;
         }
-        var4 = this.a(param0, true);
+        var4 = this.mapTrackCoordinateToScrollPosition(param0, true);
         if (var4 > this.field_z) {
           this.field_z = this.field_z + this.field_D;
         } else {
@@ -213,7 +213,7 @@ final class pd extends rj {
         }
     }
 
-    private final int a(int param0, boolean param1) {
+    private final int mapTrackCoordinateToScrollPosition(int param0, boolean param1) {
         int var3 = 0;
         if (!param1) {
           this.b(34, -43, 108);

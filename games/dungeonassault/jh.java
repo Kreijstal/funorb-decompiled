@@ -42,12 +42,12 @@ final class jh {
         field_l.field_v = field_k[field_b];
     }
 
-    final static void a(ph param0) {
+    final static void a(NormalMappedSprite param0) {
         jh.c();
         jh.b(param0);
     }
 
-    private final static void b(ph param0) {
+    private final static void b(NormalMappedSprite param0) {
         jh.a(param0.field_a, param0.field_c);
     }
 

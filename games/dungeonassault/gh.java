@@ -100,8 +100,8 @@ final class gh {
         if (param1 != 11) {
           return;
         }
-        rj var3 = (rj) null;
-        qh.a(-13716, (rj) null, param0);
+        DungeonWidget var3 = (DungeonWidget) null;
+        qh.a(-13716, (DungeonWidget) null, param0);
     }
 
     static {

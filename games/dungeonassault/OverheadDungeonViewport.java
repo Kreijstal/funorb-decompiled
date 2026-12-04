@@ -387,10 +387,10 @@ final class OverheadDungeonViewport implements DungeonViewport {
                 }
                 if (this.field_j != null) {
                   if (var6 == this.field_j.field_q) {
-                    rj.field_k.draw(var7 - (-2 - (var3 - rj.field_k.field_E >> 1)), 2 + (var8 + (-rj.field_k.field_G + var3 >> 1)));
+                    DungeonWidget.field_k.draw(var7 - (-2 - (var3 - DungeonWidget.field_k.field_E >> 1)), 2 + (var8 + (-DungeonWidget.field_k.field_G + var3 >> 1)));
                   } else {
                     if (~this.field_j.field_B == ~var6) {
-                      rj.field_k.drawWithOpacity((var3 - rj.field_k.field_E >> 1) + 2 + var7, (var3 - rj.field_k.field_G >> 1) + (2 + var8), 128);
+                      DungeonWidget.field_k.drawWithOpacity((var3 - DungeonWidget.field_k.field_E >> 1) + 2 + var7, (var3 - DungeonWidget.field_k.field_G >> 1) + (2 + var8), 128);
                     }
                   }
                 }

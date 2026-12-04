@@ -149,16 +149,16 @@ final class ue extends IntrusiveNode {
                     if (var18 == 0) {
                       if (0 <= var17 &&
                         var17 < re.field_b) {
-                        sa.a((byte) 45, var18, var16Lifetime2 + var17, param2, param1);
+                        AnimatedTooltipDisplay.a((byte) 45, var18, var16Lifetime2 + var17, param2, param1);
                       }
                     } else {
                       if (re.field_b <= var17 + var18) {
                         var18 = re.field_b - var17 - 1;
                       }
                       if (var17 >= 0) {
-                        sa.a((byte) 45, var18, var17 + var16Lifetime2, param2, param1);
+                        AnimatedTooltipDisplay.a((byte) 45, var18, var17 + var16Lifetime2, param2, param1);
                       } else {
-                        sa.a((byte) 45, var18 + var17, var16Lifetime2, param2, param1);
+                        AnimatedTooltipDisplay.a((byte) 45, var18 + var17, var16Lifetime2, param2, param1);
                       }
                     }
                   }
@@ -183,16 +183,16 @@ final class ue extends IntrusiveNode {
                     if (var18 == 0) {
                       if (0 <= var17 &&
                         var17 < re.field_b) {
-                        sa.a((byte) 45, var18, var16Lifetime2 + var17, param2, param1);
+                        AnimatedTooltipDisplay.a((byte) 45, var18, var16Lifetime2 + var17, param2, param1);
                       }
                     } else {
                       if (re.field_b <= var17 + var18) {
                         var18 = re.field_b - var17 - 1;
                       }
                       if (var17 >= 0) {
-                        sa.a((byte) 45, var18, var17 + var16Lifetime2, param2, param1);
+                        AnimatedTooltipDisplay.a((byte) 45, var18, var17 + var16Lifetime2, param2, param1);
                       } else {
-                        sa.a((byte) 45, var18 + var17, var16Lifetime2, param2, param1);
+                        AnimatedTooltipDisplay.a((byte) 45, var18 + var17, var16Lifetime2, param2, param1);
                       }
                     }
                   }
@@ -242,16 +242,16 @@ final class ue extends IntrusiveNode {
                 if (var17Lifetime1 == 0) {
                   if (var16Lifetime1 >= 0 &&
                     var16Lifetime1 < re.field_b) {
-                    sa.a((byte) 45, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param2, param1);
+                    AnimatedTooltipDisplay.a((byte) 45, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param2, param1);
                   }
                 } else {
                   if (var17Lifetime1 + var16Lifetime1 >= re.field_b) {
                     var17Lifetime1 = re.field_b - var16Lifetime1 - 1;
                   }
                   if (var16Lifetime1 >= 0) {
-                    sa.a((byte) 45, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param2, param1);
+                    AnimatedTooltipDisplay.a((byte) 45, var17Lifetime1, var16Lifetime1 + var15Lifetime1, param2, param1);
                   } else {
-                    sa.a((byte) 45, var16Lifetime1 + var17Lifetime1, var15Lifetime1, param2, param1);
+                    AnimatedTooltipDisplay.a((byte) 45, var16Lifetime1 + var17Lifetime1, var15Lifetime1, param2, param1);
                   }
                 }
               }

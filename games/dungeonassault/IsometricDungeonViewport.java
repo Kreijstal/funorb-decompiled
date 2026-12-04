@@ -83,7 +83,7 @@ final class IsometricDungeonViewport implements DungeonViewport {
         }
     }
 
-    private final void a(int param0, int param1, int param2, int param3, ph param4) {
+    private final void a(int param0, int param1, int param2, int param3, NormalMappedSprite param4) {
         RuntimeException runtimeException = null;
         RuntimeException stackIn_7_0 = null;
         StringBuilder stackIn_7_1 = null;

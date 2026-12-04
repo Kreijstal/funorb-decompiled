@@ -18,7 +18,7 @@ final class bl {
     static RgbSprite field_s;
     static int field_p;
     static RgbSprite field_o;
-    static rj field_l;
+    static DungeonWidget field_l;
     static RgbSprite field_e;
     static int field_c;
     static ArchiveSourceManager field_r;
@@ -144,8 +144,8 @@ final class bl {
           var3 = oh.a(hj.field_Z, "", 11091, "cracked_bar_endcap");
           var4 = var3.copy();
           var4.rotateClockwise();
-          ad.field_e = ph.a(hj.field_Z, "", "interface_crescent");
-          oe.field_m = ph.a(hj.field_Z, "", "interface_dragon");
+          ad.field_e = NormalMappedSprite.a(hj.field_Z, "", "interface_crescent");
+          oe.field_m = NormalMappedSprite.a(hj.field_Z, "", "interface_dragon");
           pi.field_b = oh.a(hj.field_Z, "", 11091, "interface_lattice");
           jm.field_i = oh.a(hj.field_Z, "", 11091, "button_152");
           oh.a(hj.field_Z, "", 11091, "button_252");
@@ -161,7 +161,7 @@ final class bl {
           SoftwareRasterizer.fillRectangle(0, 0, var5, 2, 16416);
           SoftwareRasterizer.fillRectangle(0, 2, var5, var6 - 4, 96);
           SoftwareRasterizer.fillRectangle(0, var6 - 2, var5, 2, 49184);
-          PcmOutputWorker.field_e = new ph(var19, var7);
+          PcmOutputWorker.field_e = new NormalMappedSprite(var19, var7);
           var5Lifetime1 = var2.field_y;
           var6Lifetime1 = var2.field_v;
           for (var8_int = 0; var8_int < var5Lifetime1 * var6Lifetime1; var8_int++) {
@@ -172,7 +172,7 @@ final class bl {
           SoftwareRasterizer.fillRectangle(0, 0, 2, var6Lifetime1, 4194336);
           SoftwareRasterizer.fillRectangle(2, 0, var5Lifetime1 - 4, var6Lifetime1, 96);
           SoftwareRasterizer.fillRectangle(-2 + var5Lifetime1, 0, 2, var6Lifetime1, 12582944);
-          MatchingFieldValidator.field_o = new ph(var2, var8);
+          MatchingFieldValidator.field_o = new NormalMappedSprite(var2, var8);
           var6Lifetime2 = var3.field_v;
           var5Lifetime2 = var3.field_y;
           for (var9_int = 0; var6Lifetime2 * var5Lifetime2 > var9_int; var9_int++) {
@@ -189,7 +189,7 @@ final class bl {
               var9.field_B[var10_int] = 0;
             }
           }
-          wh.field_g = new ph(var3, var9);
+          wh.field_g = new NormalMappedSprite(var3, var9);
           var6Lifetime3 = var4.field_v;
           var5Lifetime3 = var4.field_y;
           for (var10_intLifetime1 = 0; var10_intLifetime1 < var6Lifetime3 * var5Lifetime3; var10_intLifetime1++) {
@@ -206,7 +206,7 @@ final class bl {
               var10.field_B[var11_int] = 0;
             }
           }
-          ac.field_w = new ph(var4, var10);
+          ac.field_w = new NormalMappedSprite(var4, var10);
           PacketBuffer.field_j = ArchiveProvider.a(15322, "achievements_large", "", hj.field_Z);
           IntrusiveDeque.a(97, f.field_a);
           IntrusiveDeque.a(98, PlayerDungeonProfile.field_o);
@@ -253,7 +253,7 @@ final class bl {
           AccountRegistrationPanel.i(112);
           mf.field_b = ByteArrayPoolSupport.a(hj.field_Z, "", "doormasks", -49);
           jh.c();
-          ua.field_b = new ph[6];
+          ua.field_b = new NormalMappedSprite[6];
           for (var13_intLifetime2 = 0; var13_intLifetime2 < 6; var13_intLifetime2++) {
             var22Lifetime1 = ri.field_d[var13_intLifetime2];
             for (var15 = 0; var22Lifetime1.field_B.length > var15; var15++) {
@@ -264,7 +264,7 @@ final class bl {
             var15_ref_cn = new RgbSprite(var22Lifetime1.field_y, var22Lifetime1.field_v);
             var15_ref_cn.bindAsRenderTarget();
             var22Lifetime1.drawSilhouette(0, 0, (1 & var13_intLifetime2) == 0 ? 3199008 : 13684768);
-            ua.field_b[var13_intLifetime2] = new ph(var22Lifetime1, var15_ref_cn);
+            ua.field_b[var13_intLifetime2] = new NormalMappedSprite(var22Lifetime1, var15_ref_cn);
           }
           jh.b();
           jc.field_c = oh.a(hj.field_Z, "pieces", 11091, "piece_baeserker");
@@ -281,7 +281,7 @@ final class bl {
           fp.field_b = oh.a(hj.field_Z, "pieces", 11091, "piece_dryhad");
           DropTargetWidgetContainer.field_F = oh.a(hj.field_Z, "pieces", 11091, "piece_dwarf");
           ie.field_i = oh.a(hj.field_Z, "pieces", 11091, "piece_enchantress");
-          hl.field_h = oh.a(hj.field_Z, "pieces", 11091, "piece_goblin_cleaver");
+          LoginCredentials.field_h = oh.a(hj.field_Z, "pieces", 11091, "piece_goblin_cleaver");
           ValidationStatusWidget.field_I = oh.a(hj.field_Z, "pieces", 11091, "piece_goblin_club");
           jl.field_c = oh.a(hj.field_Z, "pieces", 11091, "piece_goblin_scout");
           ViewportSizingController.field_h = oh.a(hj.field_Z, "pieces", 11091, "piece_hellbeast");
@@ -321,7 +321,7 @@ final class bl {
           uj.field_c = oh.a(hj.field_Z, "", 11091, "stat_renown");
           ue.field_i = ByteArrayPoolSupport.a(hj.field_Z, "", "modifier_icons", -80);
           oh.a(hj.field_Z, "", 11091, "dead_icon");
-          rj.field_k = oh.a(hj.field_Z, "", 11091, "youarehere");
+          DungeonWidget.field_k = oh.a(hj.field_Z, "", 11091, "youarehere");
           fj.field_d = ByteArrayPoolSupport.a(hj.field_Z, "", "spy_icon", -70);
           bf.field_e = ByteArrayPoolSupport.a(hj.field_Z, "", "sac_icon", -44);
           AccountNameAvailabilityValidator.field_r = oh.a(hj.field_Z, "", 11091, "revive_icon");
@@ -356,7 +356,7 @@ final class bl {
           la.field_b.setInlineSprites(new IndexedSprite[]{fb.field_f, ModalDialog.a(10)}, new int[]{9, 10});
           fl.field_i = fn.a(2);
           PackedBitSet.field_h = fl.field_i.copyMirroredHorizontally();
-          SecondaryNodeDeque.field_a = rj.a((byte) 127);
+          SecondaryNodeDeque.field_a = DungeonWidget.a((byte) 127);
           sm.field_g = BoundedRandomAccessFile.a(true);
           fo.field_a = wo.a(5, 1, 6, 5, 16744448);
           BoundedRandomAccessFile.field_a = fo.field_a.copy();
@@ -430,7 +430,7 @@ final class bl {
             ub.field_o = nf.a(new CharSequence[]{(CharSequence) ((Object) ub.field_o), (CharSequence) ((Object) "<br>"), (CharSequence) ((Object) ArchiveProvider.field_b)}, (byte) 34);
           }
           a.field_n.closeDialog((byte) 79);
-          hl.a(true);
+          LoginCredentials.a(true);
         } else {
           a.field_n.showConnectionFailure(4210752);
         }
@@ -470,7 +470,7 @@ final class bl {
         }
         ArchiveRequest.field_w = stackIn_8_0;
         if (null != DisplayNameSelectionPanel.field_L) {
-          stackIn_11_0 = ed.field_P - (ProgressDialog.field_kb >> 1);
+          stackIn_11_0 = ScrollableWidgetContainer.field_P - (ProgressDialog.field_kb >> 1);
         } else {
           stackIn_11_0 = 480 - ProgressDialog.field_kb >> 1;
         }
@@ -483,7 +483,7 @@ final class bl {
           }
           var1 = stackIn_16_0;
           if (jn.field_l != null) {
-            stackIn_19_0 = -(ProgressDialog.field_kb >> 1) + ed.field_P;
+            stackIn_19_0 = -(ProgressDialog.field_kb >> 1) + ScrollableWidgetContainer.field_P;
           } else {
             stackIn_19_0 = 480 - ProgressDialog.field_kb >> 1;
           }

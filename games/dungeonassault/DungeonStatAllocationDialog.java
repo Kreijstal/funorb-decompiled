@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-final class DungeonStatAllocationDialog extends kl {
+final class DungeonStatAllocationDialog extends DungeonModalDialog {
     private pp field_m;
     private String field_p;
     private pp field_r;

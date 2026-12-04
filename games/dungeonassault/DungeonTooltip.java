@@ -1,7 +1,7 @@
 /*
  * Decompiled by CFR-JS 0.4.0.
  */
-abstract class en {
+abstract class DungeonTooltip {
     static String[] field_a;
     static RgbSprite[] field_b;
     static int field_c;
@@ -14,11 +14,11 @@ abstract class en {
         field_b = null;
     }
 
-    abstract void a(int param0, sa param1);
+    abstract void a(int param0, AnimatedTooltipDisplay param1);
 
     abstract RgbSprite b(byte param0);
 
-    final static void a(byte param0, int param1, int param2, int param3, int param4) {
+    final static void drawTextPanelBackdrop(byte param0, int param1, int param2, int param3, int param4) {
         int var5_int = 0;
         int var6 = 0;
         int var7 = 0;
@@ -47,7 +47,7 @@ abstract class en {
         }
     }
 
-    final static boolean a(int param0, int[] param1) {
+    final static boolean hasNonzeroOption(int param0, int[] param1) {
         int var2_int = 0;
         int var3 = 0;
         RuntimeException stackIn_16_0 = null;
@@ -88,7 +88,7 @@ abstract class en {
         }
     }
 
-    final static int a(String param0, int param1, String param2) {
+    final static int findLastSubstringIndex(String param0, int param1, String param2) {
         int var3_int = 0;
         RuntimeException var3 = null;
         int var4 = 0;
@@ -158,7 +158,7 @@ abstract class en {
               var3 = (String) (JavaScriptBridge.callWithoutArguments((byte) -21, param2, "getcookies"));
               var4 = RaiderRecruitmentScreen.splitOnCharacter(96, ';', var3);
               if (param1 < 53) {
-                en.a((byte) -57, 121, -52, 125, -83);
+                DungeonTooltip.drawTextPanelBackdrop((byte) -57, 121, -52, 125, -83);
               }
               for (var5 = 0; var5 < var4.length; var5++) {
                 var6 = var4[var5].indexOf('=');

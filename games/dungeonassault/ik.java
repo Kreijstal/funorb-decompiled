@@ -9,7 +9,7 @@ final class ik {
     static DungeonRaidScreen field_e;
 
     final static void a(String param0, int param1, int param2) {
-        sa.field_f = param2;
+        AnimatedTooltipDisplay.field_f = param2;
         if (param1 < 10) {
           return;
         }

@@ -3,7 +3,7 @@
  */
 final class wh {
     static String field_c;
-    static ph field_g;
+    static NormalMappedSprite field_g;
     static boolean field_d;
     static long field_e;
     static int field_a;

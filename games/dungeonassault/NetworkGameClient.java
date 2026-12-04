@@ -472,7 +472,7 @@ abstract class NetworkGameClient extends GameAppletShell {
             }
           }
           if (var4 == 2) {
-            var5_intLifetime1 = EmailFormatValidator.a(this.field_q, rn.a(-87), SocketArchiveNetworkClient.c((byte) -73), NetworkArchiveRequest.e(7142), vl.c(-29455), 57, DiskArchiveRequest.e((byte) 57));
+            var5_intLifetime1 = EmailFormatValidator.a(this.field_q, rn.a(-87), SocketArchiveNetworkClient.c((byte) -73), NetworkArchiveRequest.e(7142), EmailLoginCredentials.c(-29455), 57, DiskArchiveRequest.e((byte) 57));
             if (-1 != var5_intLifetime1) {
               FrameTimer.a(var5_intLifetime1, 29120, mf.field_c, SocketArchiveNetworkClient.field_v);
               SocketArchiveNetworkClient.field_v = null;
@@ -483,12 +483,12 @@ abstract class NetworkGameClient extends GameAppletShell {
             if (gm.field_c != -1 &&
               gm.field_c != 0) {
               gm.field_c = -1;
-              en.a((byte) -54);
+              DungeonTooltip.a((byte) -54);
             }
             if (param2) {
               DefaultTextWidgetRenderer.field_c = false;
             } else {
-              var5_intLifetime2 = RichTextWidget.a(this.field_u, NetworkArchiveRequest.e(7142), 106, this.field_q, false, vl.c(-29455));
+              var5_intLifetime2 = RichTextWidget.a(this.field_u, NetworkArchiveRequest.e(7142), 106, this.field_q, false, EmailLoginCredentials.c(-29455));
               if (var5_intLifetime2 != -1) {
                 if (var5_intLifetime2 == 0) {
                   IntrusiveNode.field_g = MusicPatchPcmStream.field_s;
@@ -507,7 +507,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               AsyncUrlDownload.field_l = true;
               AccountNameAvailabilityValidator.field_n = 10;
             } else {
-              pd.a(5189, DebouncedFieldValidator.c(true));
+              VerticalScrollbar.clearAppletSessionAndReload(5189, DebouncedFieldValidator.c(true));
             }
           }
           if (var4 == 5) {
@@ -523,7 +523,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (8 == var4) {
             stackIn_47_0 = 5189;
             stackIn_48_1 = (param0) ? false : true;
-            pd.a(stackIn_47_0, DebouncedFieldValidator.c(stackIn_48_1));
+            VerticalScrollbar.clearAppletSessionAndReload(stackIn_47_0, DebouncedFieldValidator.c(stackIn_48_1));
           }
           if (9 == var4) {
             jl.openSupportPage(DebouncedFieldValidator.c(true), false);
@@ -539,11 +539,11 @@ abstract class NetworkGameClient extends GameAppletShell {
           }
           if (13 == var4) {
             try {
-              if (null == hl.field_i) {
-                hl.field_i = new AsyncUrlDownload(i.field_A, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
+              if (null == LoginCredentials.field_i) {
+                LoginCredentials.field_i = new AsyncUrlDownload(i.field_A, new java.net.URL(this.getCodeBase(), "countrylist.ws"), 5000);
               }
-              if (hl.field_i.pollDownloadCompletion(34)) {
-                var12 = hl.field_i.c(3);
+              if (LoginCredentials.field_i.pollDownloadCompletion(34)) {
+                var12 = LoginCredentials.field_i.c(3);
                 if (var12 == null) {
                   var9 = (String) null;
                   AccountRegistrationPanel.a(15, (String) null);
@@ -551,7 +551,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                   var7 = MidiNoteMask.decodeCp1252String((byte) -24, var12.payload, var12.position, 0);
                   AccountRegistrationPanel.a(15, var7);
                 }
-                hl.field_i = null;
+                LoginCredentials.field_i = null;
               }
             } catch (java.lang.Exception decompiledCaughtParameter0) {
               decompiledCaughtException = decompiledCaughtParameter0;
@@ -559,7 +559,7 @@ abstract class NetworkGameClient extends GameAppletShell {
               sm.a((Throwable) ((Object) var5), 1, "S1");
               var10 = (String) null;
               AccountRegistrationPanel.a(15, (String) null);
-              hl.field_i = null;
+              LoginCredentials.field_i = null;
             }
           }
           if (var4 == 15) {
@@ -680,7 +680,7 @@ abstract class NetworkGameClient extends GameAppletShell {
                     if (gm.field_c != 5) {
                       nf.a(256, true, ClientException.field_b);
                     } else {
-                      nf.a(5, true, ed.field_W);
+                      nf.a(5, true, ScrollableWidgetContainer.field_W);
                     }
                   }
                 }
@@ -717,7 +717,7 @@ abstract class NetworkGameClient extends GameAppletShell {
           if (gm.field_c != -1 &&
             0 != gm.field_c) {
             gm.field_c = -1;
-            en.a((byte) -124);
+            DungeonTooltip.a((byte) -124);
           }
         }
         if (gm.field_c == 0 &&
@@ -822,7 +822,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         }
         if (!param0 &&
           ve.field_a) {
-          pd.a(AwtRasterBuffer.field_h, -32);
+          VerticalScrollbar.detachCanvasInputListeners(AwtRasterBuffer.field_h, -32);
           this.d((byte) 121);
           GzipDecompressor.a(AwtRasterBuffer.field_h, (byte) -124);
         }
@@ -845,7 +845,7 @@ abstract class NetworkGameClient extends GameAppletShell {
         if (DefaultTextWidgetRenderer.field_c) {
           return -1;
         }
-        var2 = RichTextWidget.a(this.field_u, NetworkArchiveRequest.e(7142), 116, this.field_q, true, vl.c(-29455));
+        var2 = RichTextWidget.a(this.field_u, NetworkArchiveRequest.e(7142), 116, this.field_q, true, EmailLoginCredentials.c(-29455));
         if (var2 == -1) {
           return -1;
         }

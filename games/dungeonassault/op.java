@@ -14,7 +14,7 @@ final class op {
           IOException iOException = null;
           Throwable decompiledCaughtException = null;
           if (null != sp.field_c && (param1 < 0 ||
-            pd.field_A == ArchiveProvider.field_c)) {
+            VerticalScrollbar.field_A == ArchiveProvider.field_c)) {
             if (param0 == ac.field_B.position &&
               kd.correctedCurrentTimeMillis(-2456) > 10000L + wh.field_e) {
               ac.field_B.writeCipheredByte((byte) -91, param1);
@@ -92,11 +92,11 @@ final class op {
           var11_ref_StringLifetime2 = var8;
           var11_ref_StringLifetime3 = var8;
           if (null == sp.field_c &&
-            !rj.a((byte) 83, false)) {
+            !DungeonWidget.a((byte) 83, false)) {
             stackIn_7_0 = -1;
             return stackIn_7_0;
           }
-          if (no.field_c == pd.field_A) {
+          if (no.field_c == VerticalScrollbar.field_A) {
             fj.field_e = null;
             ac.field_B.position = 0;
             if (param4 != null) {
@@ -151,15 +151,15 @@ final class op {
               ac.field_B.backpatchByteLength(ac.field_B.position - var9, -1);
             }
             op.a(0, -1);
-            pd.field_A = kp.field_b;
+            VerticalScrollbar.field_A = kp.field_b;
           }
-          if (pd.field_A == kp.field_b &&
+          if (VerticalScrollbar.field_A == kp.field_b &&
             DraggableWidgetContainer.a(-12929, 1)) {
             var9Lifetime1 = IntHashTable.field_c.readUnsignedByte(true);
             IntHashTable.field_c.position = 0;
             if (var9Lifetime1 >= 100 &&
               105 >= var9Lifetime1) {
-              pd.field_A = jg.field_a;
+              VerticalScrollbar.field_A = jg.field_a;
               mf.field_c = new String[-100 + var9Lifetime1];
             } else {
               if (248 == var9Lifetime1) {
@@ -177,11 +177,11 @@ final class op {
               } else {
                 nj.field_b = -1;
                 hc.field_c = var9Lifetime1;
-                pd.field_A = AlphaWidgetContainer.field_G;
+                VerticalScrollbar.field_A = AlphaWidgetContainer.field_G;
               }
             }
           }
-          if (pd.field_A == jg.field_a) {
+          if (VerticalScrollbar.field_A == jg.field_a) {
             var9Lifetime2 = 2;
             if (DraggableWidgetContainer.a(-12929, var9Lifetime2)) {
               var10Lifetime1 = IntHashTable.field_c.readUnsignedShort(0);
@@ -198,7 +198,7 @@ final class op {
               }
             }
           }
-          if (pd.field_A == AlphaWidgetContainer.field_G &&
+          if (VerticalScrollbar.field_A == AlphaWidgetContainer.field_G &&
             AccountNameAvailabilityValidator.d((byte) -75)) {
             if (hc.field_c != 255) {
               SocketArchiveNetworkClient.field_v = IntHashTable.field_c.readString(-101);
