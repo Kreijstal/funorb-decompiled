@@ -337,7 +337,7 @@ final class LobbyMatchSetupSupport {
                 scanLoop3: while (true) {
                   boolean frameRemainderLocal64 = true;
                   if (sceneWidgetPart012Local48 != null) {
-                    stackOut_134_0 = sceneWidgetPart012Local48.computeBoolean1611((byte) 68);
+                    stackOut_134_0 = sceneWidgetPart012Local48.isPlayerRowUnlinked((byte) 68);
                     stackIntegerLocal13 = stackOut_134_0 ? 1 : 0;
                     stackBooleanLocal12 = stackOut_134_0;
                     if (integerLocal49 != 0) {

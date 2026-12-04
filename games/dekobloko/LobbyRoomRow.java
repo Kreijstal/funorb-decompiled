@@ -80,7 +80,7 @@ final class LobbyRoomRow extends SceneWidget {
         return false;
     }
 
-    final boolean computeBoolean1713(byte byteArgument1) {
+    final boolean isLobbyRoomRowUnlinked(byte byteArgument1) {
         if (byteArgument1 > 98) {
           return !this.isSecondaryLinked((byte) -68) ? true : false;
         }

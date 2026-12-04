@@ -87,7 +87,7 @@ abstract class LoginCredentialPayload {
 
     abstract LoginCredentialKind getLoginCredentialKind(int integerArgument1);
 
-    final static void performAction0544(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
+    final static void drawFallingTileExample(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7) {
         int integerLocal1;
         int integerLocal2;
         int integerLocal3;

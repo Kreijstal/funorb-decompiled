@@ -392,7 +392,7 @@ final class GameplayControls {
         }
     }
 
-    final static void performAction1752(boolean booleanArgument1, byte byteArgument2) {
+    final static void startMasterChallengeOrShowUnlockNotice(boolean booleanArgument1, byte byteArgument2) {
         int stackIntegerLocal1 = 0;
         int integerLocal2;
         String stringLocal3;
@@ -406,7 +406,7 @@ final class GameplayControls {
           frameRemainderLocal4 = false;
         }
         else {
-          BirthDateTextFields.performAction1277(false, true, true);
+          BirthDateTextFields.startSinglePlayerChallengeSession(false, true, true);
         }
         if (byteArgument2 > -29) {
           GameplayControls.drawStartupLogoMeshes(-124);

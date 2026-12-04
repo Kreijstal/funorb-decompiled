@@ -48,7 +48,7 @@ final class MultiplayerRankingResponses {
             break;
           }
           if (mixedSupport020Local6 == null) {
-            NodeHashTable.performAction1498(122);
+            NodeHashTable.closeGameSocket(122);
             return;
           }
           integerLocal7 = cipherPacketBufferLocal18.readUnsignedByte((byte) -125);

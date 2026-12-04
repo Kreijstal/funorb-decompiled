@@ -117,7 +117,7 @@ final class NodeHashTable implements Iterable {
         LabeledWidgetContainer.uiComponentPart023State0001.replaceContent(WidgetStateStyle.uiComponentPart005State0001, (byte) 87);
     }
 
-    final static void performAction1498(int integerArgument1) {
+    final static void closeGameSocket(int integerArgument1) {
         if (null != GameSession.bufferedSocketState0002) {
           GameSession.bufferedSocketState0002.close(0);
           GameSession.bufferedSocketState0002 = null;

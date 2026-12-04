@@ -77,7 +77,7 @@ final class BirthDateChatEnableForm extends ArrayWidgetContainer implements Widg
     final static void performAction1048(int integerArgument1) {
         GameplayControls.integerState0859 = SoftwareRaster.integerState0284;
         AccountCreationResultPanel.integerState0934 = SoftwareRaster.integerState0285;
-        AccountFieldStatusIndicator.performAction1206((byte) 115);
+        AccountFieldStatusIndicator.layoutSlidingLobbyColumns((byte) 115);
         DisplayMode.mixedSupport006State0001.layoutLobbySocialTabs(ValidationStatusIcon.sceneWidgetState0035.integerState0915 - 42, ValidationStatusIcon.sceneWidgetState0035.integerState0896, 0, 107, 0);
         DirectByteStorage.sceneWidgetState0034.setBoundsAndResetScroll(AppletPageNavigation.sceneWidgetState0003.integerState0896, 0, 0, ComponentContainer.integerState0377, 0);
         int integerLocal1 = ComponentContainer.integerState0377 + 2;

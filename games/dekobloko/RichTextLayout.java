@@ -222,7 +222,7 @@ final class RichTextLayout extends TextLayout {
             this.integerState0164 = 1;
           }
           if (integerArgument7 < 8) {
-            RichTextLayout.computeString0397(true);
+            RichTextLayout.getVisibleTooltipText(true);
           }
           this.lines = new TextLineMetrics[integerLocal18];
           if (this.integerState0164 != 0) {
@@ -295,17 +295,17 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static String computeString0397(boolean booleanArgument1) {
+    final static String getVisibleTooltipText(boolean booleanArgument1) {
         if (TooltipAndAccountSupport.booleanState0222) {
           if (!booleanArgument1) {
-            RichTextLayout.computeString0397(true);
+            RichTextLayout.getVisibleTooltipText(true);
             return null;
           }
           return null;
         }
         if (EmailValidationError.integerState0341 < PopupAndWidgetState.integerState0545) {
           if (!booleanArgument1) {
-            RichTextLayout.computeString0397(true);
+            RichTextLayout.getVisibleTooltipText(true);
             return null;
           }
           return null;
@@ -314,7 +314,7 @@ final class RichTextLayout extends TextLayout {
           return LocalIdentityAndFriendsPanel.stringState0295;
         }
         if (!booleanArgument1) {
-          RichTextLayout.computeString0397(true);
+          RichTextLayout.getVisibleTooltipText(true);
           return null;
         }
         return null;
@@ -405,7 +405,7 @@ final class RichTextLayout extends TextLayout {
         }
     }
 
-    final static boolean computeBoolean0399(byte byteArgument1) {
+    final static boolean hasBlockingInterfaceOverlay(byte byteArgument1) {
         if (byteArgument1 <= 34) {
           stringState0135 = (String) null;
           if (SceneWidget.mixedSupport099State0001 != null) {

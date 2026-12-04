@@ -2226,7 +2226,7 @@ final class GameSession {
                 }
                 if (integerLocal10 < 0) {
                   NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "T2");
-                  NodeHashTable.performAction1498(67);
+                  NodeHashTable.closeGameSocket(67);
                   return true;
                 }
                 do {
@@ -2237,7 +2237,7 @@ final class GameSession {
                   integerLocal11 = stackIntegerLocal1;
                 } while (integerLocal11 != 0);
                 NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "T3");
-                NodeHashTable.performAction1498(59);
+                NodeHashTable.closeGameSocket(59);
                 return true;
               }
             }
@@ -2268,7 +2268,7 @@ final class GameSession {
             bucketBoardLocal15.applyControls(integerLocal10, -1674843007);
           } else {
             NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "T5: " + integerArgument2 + " " + bucketBoardLocal15.livesRemaining + " " + bucketBoardLocal15.landed);
-            NodeHashTable.performAction1498(107);
+            NodeHashTable.closeGameSocket(107);
             return true;
           }
         }
@@ -2522,7 +2522,7 @@ final class GameSession {
           stackIntegerLocal5 = this.mixedSupport028State0001.integerState0166;
           stackBooleanLocal6 = (!this.booleanState0140) && (!this.booleanState0145);
           ComponentContainer.renderingSupport007State0006 = GameMenuAndAccountSupport.buildGameMenu(stackBooleanLocal3, stackIntegerLocal4 != 0, stackIntegerLocal5, stackBooleanLocal6, false, 32357, integerLocal8 != 0, true);
-          VerticalScrollPane.performAction1129(-53);
+          VerticalScrollPane.playMenuMoveSound(-53);
           return true;
         }
         if (this.renderingSupport007State0008 != null) {
@@ -2717,7 +2717,7 @@ final class GameSession {
         }
     }
 
-    private final void performAction1302(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, boolean booleanArgument8) {
+    private final void drawPlayerBoardOverlay(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, boolean booleanArgument8) {
         int integerLocal1 = 0;
         BucketBoard bucketBoardLocal2 = null;
         if (!booleanArgument8) {
@@ -3321,7 +3321,7 @@ final class GameSession {
                             LoginAndBoardViewState.integerState0152 = (MatchSeedAndInterfaceState.integerArrayState0140[integerLocal160] + SecondaryNodeHashTable.integerArrayState0169[integerLocal160]) / 2 - integerLocal88;
                             QuickChatPhraseArchive.integerState0758 = (WhirlpoolHasher.integerArrayState0191[integerLocal160] + StrongObjectCacheEntry.integerArrayState0209[integerLocal160]) / 2;
                             this.interpolateBoardViewDepth((byte) -17, integerLocal35, integerLocal28 - integerLocal160, integerArrayLocal33);
-                            this.performAction1302(integerLocal161, LoginAndBoardViewState.integerState0152, 120, integerLocal24, QuickChatPhraseArchive.integerState0758, 4, integerLocal35, integerLocal86 != 0);
+                            this.drawPlayerBoardOverlay(integerLocal161, LoginAndBoardViewState.integerState0152, 120, integerLocal24, QuickChatPhraseArchive.integerState0758, 4, integerLocal35, integerLocal86 != 0);
                           }
                           stringLocal107 = this.mixedSupport028State0001.stringArrayState0009[integerLocal161];
                           integerLocal90 = (int)(floatLocal62 * (float)ArrayWidgetContainer.integerArrayState0175[integerLocal160] * 0.10000000149011612f);
@@ -3331,7 +3331,7 @@ final class GameSession {
                           QuickChatPhraseArchive.integerState0758 = StrongObjectCacheEntry.integerArrayState0209[integerLocal160];
                           ChatMessage.integerState0289 = ArrayWidgetContainer.integerArrayState0175[integerLocal160];
                           this.setPerspectiveBoardView(integerLocal28 - integerLocal160, AlternateUsernameLoginCredentials.floatArrayState0002[integerLocal160], integerLocal35, integerLocal86 != 0, integerArrayLocal33, 2);
-                          this.performAction1303(BufferedSocket.integerState0664, ChatMessage.integerState0289, stringLocal107, (byte) -43, -1500, integerLocal24, integerLocal161, 1740, LoginAndBoardViewState.integerState0152, integerLocal86 != 0, QuickChatPhraseArchive.integerState0758);
+                          this.drawPerspectivePlayerBoard(BufferedSocket.integerState0664, ChatMessage.integerState0289, stringLocal107, (byte) -43, -1500, integerLocal24, integerLocal161, 1740, LoginAndBoardViewState.integerState0152, integerLocal86 != 0, QuickChatPhraseArchive.integerState0758);
                         } else {
                           floatLocal62 = 0.0f;
                         }
@@ -3492,14 +3492,14 @@ final class GameSession {
                             QuickChatPhraseArchive.integerState0758 = StrongObjectCacheEntry.integerArrayState0209[integerLocal136];
                             ChatMessage.integerState0289 = ArrayWidgetContainer.integerArrayState0175[integerLocal136];
                             this.setPerspectiveBoardView(integerLocal28 + 1 + integerLocal136, AlternateUsernameLoginCredentials.floatArrayState0002[integerLocal136], integerLocal35, integerLocal140 != 0, integerArrayLocal33, 2);
-                            this.performAction1303(BufferedSocket.integerState0664, ChatMessage.integerState0289, stringLocal109, (byte) 118, -1500, integerLocal24, integerLocal138, 1740, LoginAndBoardViewState.integerState0152, integerLocal140 != 0, QuickChatPhraseArchive.integerState0758);
+                            this.drawPerspectivePlayerBoard(BufferedSocket.integerState0664, ChatMessage.integerState0289, stringLocal109, (byte) 118, -1500, integerLocal24, integerLocal138, 1740, LoginAndBoardViewState.integerState0152, integerLocal140 != 0, QuickChatPhraseArchive.integerState0758);
                           }
                           integerLocal142 = (int)(floatLocal63 * (float)WhirlpoolHasher.integerArrayState0191[integerLocal136] * 0.10000000149011612f);
                           floatLocal63 = 0.0f;
                           LoginAndBoardViewState.integerState0152 = (MatchSeedAndInterfaceState.integerArrayState0140[integerLocal136] + SecondaryNodeHashTable.integerArrayState0169[integerLocal136]) / 2 + integerLocal142;
                           QuickChatPhraseArchive.integerState0758 = (WhirlpoolHasher.integerArrayState0191[integerLocal136] + StrongObjectCacheEntry.integerArrayState0209[integerLocal136]) / 2;
                           this.interpolateBoardViewDepth((byte) -17, integerLocal35, integerLocal28 + 1 + integerLocal136, integerArrayLocal33);
-                          this.performAction1302(integerLocal138, LoginAndBoardViewState.integerState0152, 120, integerLocal24, QuickChatPhraseArchive.integerState0758, 4, integerLocal35, integerLocal140 != 0);
+                          this.drawPlayerBoardOverlay(integerLocal138, LoginAndBoardViewState.integerState0152, 120, integerLocal24, QuickChatPhraseArchive.integerState0758, 4, integerLocal35, integerLocal140 != 0);
                         } else {
                           floatLocal63 = 0.0f;
                         }
@@ -3753,7 +3753,7 @@ final class GameSession {
                           }
                           GameplayControls.performAction1750(this.integerState0636, 320, 3, this.integerState0632, this.integerState0628, integerLocal176, -22981);
                         } else {
-                          LoginCredentialPayload.performAction0544(2, 320, integerLocal176, this.integerState0632, this.integerState0628, 123, this.integerState0636);
+                          LoginCredentialPayload.drawFallingTileExample(2, 320, integerLocal176, this.integerState0632, this.integerState0628, 123, this.integerState0636);
                         }
                       }
                     } else {
@@ -3830,7 +3830,7 @@ final class GameSession {
                 stackIntegerLocal21 = 0;
               }
               integerLocal165 = stackIntegerLocal21;
-              renderingSupport006Local26.performAction0747(1000, 1, integerLocal24, 320, integerLocal165 != 0, this.mixedSupport028State0001.integerState0166, this.integerState0631);
+              renderingSupport006Local26.drawPerspectiveSpritePopup(1000, 1, integerLocal24, 320, integerLocal165 != 0, this.mixedSupport028State0001.integerState0166, this.integerState0631);
             }
             if (this.booleanState0140) {
               if (TextLineMetrics.booleanState0119 &&
@@ -5138,7 +5138,7 @@ final class GameSession {
         return;
     }
 
-    private final void performAction1303(int integerArgument1, int integerArgument2, String stringArgument3, byte byteArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, boolean booleanArgument10, int integerArgument11) {
+    private final void drawPerspectivePlayerBoard(int integerArgument1, int integerArgument2, String stringArgument3, byte byteArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, boolean booleanArgument10, int integerArgument11) {
         int integerLocal1 = 0;
         int integerLocal2 = 0;
         BucketBoard bucketBoardLocal3 = null;

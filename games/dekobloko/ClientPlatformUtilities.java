@@ -44,7 +44,7 @@ final class ClientPlatformUtilities {
     }
 
     final static void performAction0507(int integerArgument1, boolean booleanArgument2) {
-        if (RichTextLayout.computeBoolean0399((byte) 80)) {
+        if (RichTextLayout.hasBlockingInterfaceOverlay((byte) 80)) {
           booleanArgument2 = false;
         }
         TileSpriteRenderer.drawLobbyTransitionOverlays(booleanArgument2, 1);

@@ -150,7 +150,7 @@ final class AccountTextUtilities {
           integerLocal8 = -integerArgument6 + integerArgument1;
           integerLocal10 = 0;
           if (integerArgument3 != -8218) {
-            AccountTextUtilities.performAction0329(true, false);
+            AccountTextUtilities.drawChatOverlayAndTooltip(true, false);
           }
           while (integerLocal10 < integerLocal8) {
             {
@@ -272,7 +272,7 @@ final class AccountTextUtilities {
         }
     }
 
-    final static void performAction0329(boolean booleanArgument1, boolean booleanArgument2) {
+    final static void drawChatOverlayAndTooltip(boolean booleanArgument1, boolean booleanArgument2) {
         LoginPanel.drawChatOverlayPanel(booleanArgument2, -95);
         if (booleanArgument1) {
           return;

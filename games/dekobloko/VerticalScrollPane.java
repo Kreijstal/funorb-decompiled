@@ -9,7 +9,7 @@ final class VerticalScrollPane extends SceneWidget {
     static int[] integerArrayState0170;
     SceneWidget sceneWidgetState0090;
 
-    final static void performAction1129(int integerArgument1) {
+    final static void playMenuMoveSound(int integerArgument1) {
         int integerLocal1 = -114 % ((integerArgument1 - 79) / 35);
         ClientNoticeAndMenuFrameState.playCenteredSoundEffect(48, (byte) -89, MouseWheelInput.rawSoundState0009);
     }

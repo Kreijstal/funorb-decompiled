@@ -125,7 +125,7 @@ final class StrongObjectCacheEntry extends ObjectCacheEntry {
         DisplayNameAndMeshSupport mixedSupport129Local1 = (DisplayNameAndMeshSupport) (RichTextWidget.nodeDequeState0026.beginBackward((byte) -121));
         int integerLocal2 = -11 % ((byteArgument1 - 19) / 35);
         if (mixedSupport129Local1 == null) {
-          NodeHashTable.performAction1498(66);
+          NodeHashTable.closeGameSocket(66);
           return;
         }
         CipherPacketBuffer cipherPacketBufferLocal3 = LabeledWidgetContainer.cipherPacketBufferState0001;

@@ -281,7 +281,7 @@ final class WidgetStateStyle {
                   frameRemainderLocal31 = false;
                 }
                 else {
-                  NodeHashTable.performAction1498(byteArgument4 + 22);
+                  NodeHashTable.closeGameSocket(byteArgument4 + 22);
                   VerticalScrollbar.booleanState0083 = false;
                   stackIntegerLocal3 = integerLocal28;
                   return stackIntegerLocal3;
@@ -372,7 +372,7 @@ final class WidgetStateStyle {
             }
             if (StandardContentDialog.mixedSupport132State0009 == HashNode.mixedSupport132State0002 &&
               MenuEffectsAndRankingRequests.pollInboundPacketPayload((byte) 122)) {
-              NodeHashTable.performAction1498(119);
+              NodeHashTable.closeGameSocket(119);
               if (HashNode.integerState0070 == 7 &&
                 !VerticalScrollbar.booleanState0083) {
                 VerticalScrollbar.booleanState0083 = true;

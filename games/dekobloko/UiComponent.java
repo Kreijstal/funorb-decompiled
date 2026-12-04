@@ -236,7 +236,7 @@ class UiComponent extends HashNode {
           integerLocal1 = cipherPacketBufferLocal2.position;
           cipherPacketBufferLocal2.writeByte(true, integerArgument3);
           if (byteArgument2 != -85) {
-            UiComponent.performAction0227(9);
+            UiComponent.showPendingLobbyMessage(9);
           }
           if (2 == integerArgument3) {
             cipherPacketBufferLocal2.writeNullTerminatedString(0, stringArgument4);
@@ -320,7 +320,7 @@ class UiComponent extends HashNode {
         return 0;
     }
 
-    final static void performAction0227(int integerArgument1) {
+    final static void showPendingLobbyMessage(int integerArgument1) {
         String stringLocal1 = null;
         if (null != ClientNoticeAndOverlaySupport.stringState0552) {
           stringLocal1 = ClientNoticeAndOverlaySupport.stringState0552;
@@ -426,7 +426,7 @@ class UiComponent extends HashNode {
             }
             break;
           }
-          stringLocal4 = RichTextLayout.computeString0397(true);
+          stringLocal4 = RichTextLayout.getVisibleTooltipText(true);
           if (stringLocal4 != null) {
             DelayedInboundPacket.networkSupport002State0001.drawTooltip(stringLocal4, byteArgument3 + 71, ClientException.integerState0142, AccountFieldStatusIndicator.integerState0573);
           }
@@ -441,7 +441,7 @@ class UiComponent extends HashNode {
           }
           break;
         }
-        stringLocal5 = RichTextLayout.computeString0397(true);
+        stringLocal5 = RichTextLayout.getVisibleTooltipText(true);
         if (stringLocal5 != null) {
           DelayedInboundPacket.networkSupport002State0001.drawTooltip(stringLocal5, byteArgument3 + 71, ClientException.integerState0142, AccountFieldStatusIndicator.integerState0573);
         }
@@ -676,7 +676,7 @@ class UiComponent extends HashNode {
         }
     }
 
-    public static void performAction0224(int integerArgument1) {
+    public static void clearComponentSharedClientReferences(int integerArgument1) {
         rgbSpriteArrayState0005 = null;
         sceneWidgetState0009 = null;
         gameSessionState0001 = null;
@@ -764,7 +764,7 @@ class UiComponent extends HashNode {
 
     boolean isFocused(boolean booleanArgument1) {
         if (!booleanArgument1) {
-          UiComponent.performAction0227(120);
+          UiComponent.showPendingLobbyMessage(120);
           return false;
         }
         return false;

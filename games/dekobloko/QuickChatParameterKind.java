@@ -31,7 +31,7 @@ final class QuickChatParameterKind {
         boolean stackBooleanLocal18 = false;
         int integerLocal19;
         integerLocal19 = DekoBlokoClient.obfuscationControl ? 1 : 0;
-        AccountFieldStatusIndicator.performAction1206((byte) 104);
+        AccountFieldStatusIndicator.layoutSlidingLobbyColumns((byte) 104);
         if (LabeledWidgetContainer.integerState0137 < 0) {
           DirectByteStorage.sceneWidgetState0034.stringState0598 = null;
           stackSceneWidgetLocal10 = ValidationStatusIcon.sceneWidgetState0035;

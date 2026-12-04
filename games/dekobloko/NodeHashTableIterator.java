@@ -66,7 +66,7 @@ final class NodeHashTableIterator implements Iterator {
           if (integerLocal4 == 0) {
             mixedSupport113Local7 = (LevelProgressStateRequest) (AlphaWidgetContainer.nodeDequeState0008.beginBackward((byte) -68));
             if (mixedSupport113Local7 == null) {
-              NodeHashTable.performAction1498(78);
+              NodeHashTable.closeGameSocket(78);
               return;
             }
             integerLocal9 = QuickChatPhraseArchive.integerState0759 - cipherPacketBufferLocal12.position;
@@ -95,14 +95,14 @@ final class NodeHashTableIterator implements Iterator {
               break;
             }
             if (mixedSupport038Local8 == null) {
-              NodeHashTable.performAction1498(71);
+              NodeHashTable.closeGameSocket(71);
               return;
             }
             mixedSupport038Local8.unlink((byte) 124);
             return;
           }
           NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "LR1: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 74));
-          NodeHashTable.performAction1498(100);
+          NodeHashTable.closeGameSocket(100);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal15) {
           caughtExceptionLocal2 = caughtParameterLocal15;

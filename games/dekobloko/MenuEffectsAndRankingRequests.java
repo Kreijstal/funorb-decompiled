@@ -61,7 +61,7 @@ final class MenuEffectsAndRankingRequests {
     }
 
     final static void performAction0528(byte byteArgument1) {
-        LobbyListPane.performAction1467((byte) -115);
+        LobbyListPane.settleAccountAndProgressDialogs((byte) -115);
         if (byteArgument1 > -122) {
           MenuEffectsAndRankingRequests.performAction0526(-67);
         }

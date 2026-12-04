@@ -50,7 +50,7 @@ final class BirthDateTextFields extends BirthDateInput {
         RuntimeException runtimeExceptionLocal5 = null;
         try {
           if (integerArgument6 < 126) {
-            BirthDateTextFields.performAction1277(false, true, false);
+            BirthDateTextFields.startSinglePlayerChallengeSession(false, true, false);
           }
           if (0 != MenuSelectionInput.sceneWidgetState0111.integerState0891 &&
             !RasterStateSnapshot.booleanState0221) {
@@ -360,7 +360,7 @@ final class BirthDateTextFields extends BirthDateInput {
         }
     }
 
-    final static void performAction1277(boolean booleanArgument1, boolean booleanArgument2, boolean booleanArgument3) {
+    final static void startSinglePlayerChallengeSession(boolean booleanArgument1, boolean booleanArgument2, boolean booleanArgument3) {
         int[] integerArrayLocal1 = null;
         int[] integerArrayLocal2 = null;
         int[] integerArrayLocal3 = null;

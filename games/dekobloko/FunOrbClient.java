@@ -298,7 +298,7 @@ abstract class FunOrbClient extends GameApplet {
               !(integerLocal10 >= UiTextAndColourSupport.computeInteger0533((byte) -108)) &&
               !(integerLocal10 >= Js5ArchiveManager.getTicksSinceMouseInput((byte) -40))) {
               this.booleanState0009 = false;
-              NodeHashTable.performAction1498(79);
+              NodeHashTable.closeGameSocket(79);
               LoginCredentialKind.performAction0583(false);
               ArchiveNetworkClient.handleLoginResponse(HighscoreTableRequests.stringState0035, integerArgument2 ^ -11, 2);
               EmailValidationError.clearStaticReferences((byte) 84);
@@ -501,7 +501,7 @@ abstract class FunOrbClient extends GameApplet {
         }
     }
 
-    final int computeInteger0109(boolean booleanArgument1, byte byteArgument2) {
+    final int pollAccountAndSessionDialogs(boolean booleanArgument1, byte byteArgument2) {
         RuntimeException runtimeExceptionLocal1 = null;
         int stackIntegerLocal2 = 0;
         RuntimeException caughtExceptionLocal3 = null;
@@ -569,7 +569,7 @@ abstract class FunOrbClient extends GameApplet {
                                   return;
                                 }
                                 NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "MGS1: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 52));
-                                NodeHashTable.performAction1498(65);
+                                NodeHashTable.closeGameSocket(65);
                                 return;
                               }
                               stackIntegerLocal1 = 0;
@@ -598,7 +598,7 @@ abstract class FunOrbClient extends GameApplet {
             return;
           }
           NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "MGS2: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 127));
-          NodeHashTable.performAction1498(119);
+          NodeHashTable.closeGameSocket(119);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal8) {
           caughtExceptionLocal3 = caughtParameterLocal8;

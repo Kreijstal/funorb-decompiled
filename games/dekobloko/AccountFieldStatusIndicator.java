@@ -411,7 +411,7 @@ final class AccountFieldStatusIndicator extends RichTextWidget {
         return null;
     }
 
-    final static void performAction1206(byte byteArgument1) {
+    final static void layoutSlidingLobbyColumns(byte byteArgument1) {
         int integerLocal1 = (-640 + AccountCreationResultPanel.integerState0934) / 2;
         int integerLocal2 = CheckboxWidget.integerState0149 * CheckboxWidget.integerState0149;
         int integerLocal3 = integerLocal2 - GuestPlayConfirmationForm.integerState0437 * GuestPlayConfirmationForm.integerState0437;

@@ -38,7 +38,7 @@ final class LevelProgressStateRequest extends HashNode {
               sceneWidgetPart012Local2.integerState0785 = sceneWidgetPart012Local2.integerState0785 - 1;
               if (sceneWidgetPart012Local2.integerState0785 == 0) {
                 sceneWidgetPart012Local2.integerState0786 = 0;
-                if (sceneWidgetPart012Local2.computeBoolean1611((byte) 111)) {
+                if (sceneWidgetPart012Local2.isPlayerRowUnlinked((byte) 111)) {
                   sceneWidgetPart012Local2.unlink((byte) 112);
                 }
               }
@@ -51,7 +51,7 @@ final class LevelProgressStateRequest extends HashNode {
               sceneWidgetPart013Local3.integerState0846 = sceneWidgetPart013Local3.integerState0846 - 1;
               if (sceneWidgetPart013Local3.integerState0846 == 0) {
                 sceneWidgetPart013Local3.integerState0844 = 0;
-                if (sceneWidgetPart013Local3.computeBoolean1713((byte) 115)) {
+                if (sceneWidgetPart013Local3.isLobbyRoomRowUnlinked((byte) 115)) {
                   sceneWidgetPart013Local3.unlink((byte) 113);
                 }
               }
@@ -64,7 +64,7 @@ final class LevelProgressStateRequest extends HashNode {
               sceneWidgetPart012Local7.integerState0785 = sceneWidgetPart012Local7.integerState0785 - 1;
               if (sceneWidgetPart012Local7.integerState0785 == 0) {
                 sceneWidgetPart012Local7.integerState0786 = 0;
-                if (sceneWidgetPart012Local7.computeBoolean1611((byte) 59)) {
+                if (sceneWidgetPart012Local7.isPlayerRowUnlinked((byte) 59)) {
                   sceneWidgetPart012Local7.unlink((byte) 101);
                 }
               }

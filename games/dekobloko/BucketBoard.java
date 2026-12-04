@@ -1010,7 +1010,7 @@ final class BucketBoard {
 
     final static boolean handleInGameDialogInput(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7) {
         int integerLocal1 = -122 / ((integerArgument2 + 36) / 55);
-        if (RichTextLayout.computeBoolean0399((byte) 69)) {
+        if (RichTextLayout.hasBlockingInterfaceOverlay((byte) 69)) {
           CacheWorkQueue.performAction0740(-93, integerArgument7, booleanArgument5, integerArgument6);
           if (SceneWidget.mixedSupport099State0001 != null &&
             SceneWidget.mixedSupport099State0001.dispatchSelectedContextAction(booleanArgument5, integerArgument4, integerArgument1, 0, integerArgument6)) {
@@ -2133,7 +2133,7 @@ final class BucketBoard {
           LobbyLabelsAndMode.integerState0568 = integerArgument4;
           ClientThemeSetup.bitmapFontState0005 = bitmapFontArgument1;
           NetworkArchiveRequest.setNoticePanelCenter(31004, SoftwareRaster.integerState0285 / 2, SoftwareRaster.integerState0284 / 2);
-          LobbyListPane.performAction1460(bitmapFontArgument3.integerState0517, bitmapFontArgument1.integerState0523 + bitmapFontArgument1.integerState0517, (byte) -91, bitmapFontArgument1.integerState0517, bitmapFontArgument3.integerState0517 + bitmapFontArgument3.integerState0523);
+          LobbyListPane.setDialogFrameInsets(bitmapFontArgument3.integerState0517, bitmapFontArgument1.integerState0523 + bitmapFontArgument1.integerState0517, (byte) -91, bitmapFontArgument1.integerState0517, bitmapFontArgument3.integerState0517 + bitmapFontArgument3.integerState0523);
           if (!booleanArgument2) {
             stringState0336 = (String) null;
           }

@@ -139,7 +139,7 @@ final class CipherPacketBuffer extends PacketBuffer {
           }
         }
         if (!(GuestPlayConfirmationForm.integerState0437 <= 0)) {
-          AccountFieldStatusIndicator.performAction1206((byte) -89);
+          AccountFieldStatusIndicator.layoutSlidingLobbyColumns((byte) -89);
         }
         if (DelayedInboundPacket.integerState0064 > 0) {
           BirthDateValidator.performAction1350(DelayedInboundPacket.integerState0064, 114);

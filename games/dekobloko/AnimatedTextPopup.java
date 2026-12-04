@@ -13,7 +13,7 @@ final class AnimatedTextPopup extends HashNode {
     private int[] integerArrayState0110;
     static BinaryBitmapFont renderingSupport009State0003;
 
-    private final void performAction0746(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, int integerArgument13, int integerArgument14, boolean booleanArgument15, boolean booleanArgument16) {
+    private final void drawPerspectivePopupQuad(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, int integerArgument6, int integerArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, int integerArgument13, int integerArgument14, boolean booleanArgument15, boolean booleanArgument16) {
         int integerLocal1 = 0;
         Object stackObjectLocal2 = null;
         int stackIntegerLocal3 = 0;
@@ -420,7 +420,7 @@ final class AnimatedTextPopup extends HashNode {
         }
     }
 
-    private final void performAction0745(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, byte byteArgument6, boolean booleanArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, int integerArgument13) {
+    private final void projectAnimatedPopupSprite(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, int integerArgument5, byte byteArgument6, boolean booleanArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, int integerArgument12, int integerArgument13) {
         int integerLocal1;
         int integerLocal2;
         int integerLocal3;
@@ -459,23 +459,23 @@ final class AnimatedTextPopup extends HashNode {
         }
         for (integerLocal4 = 0; integerLocal4 < this.rgbSpriteState0022.integerState0254; integerLocal4++) {
           for (integerLocal5 = 0; this.rgbSpriteState0022.integerState0260 > integerLocal5; integerLocal5++) {
-            this.performAction0746(integerArgument10, integerArgument12, integerArgument2, integerArgument8, integerArgument4, integerArgument1, integerArgument13, integerArgument5, integerArgument11, integerArgument9, integerLocal4, integerLocal5, integerLocal3, integerArgument3, booleanArgument7, true);
+            this.drawPerspectivePopupQuad(integerArgument10, integerArgument12, integerArgument2, integerArgument8, integerArgument4, integerArgument1, integerArgument13, integerArgument5, integerArgument11, integerArgument9, integerLocal4, integerLocal5, integerLocal3, integerArgument3, booleanArgument7, true);
           }
         }
         for (integerLocal7 = 0; integerLocal1 > integerLocal7; integerLocal7++) {
           for (integerLocal9 = 0; integerLocal9 < integerLocal2; integerLocal9++) {
-            this.performAction0746(integerArgument10, integerArgument12, integerArgument2, integerArgument8, integerArgument4, integerArgument1, integerArgument13, integerArgument5, integerArgument11, integerArgument9, integerLocal7, integerLocal9, integerLocal3, integerArgument3, booleanArgument7, false);
+            this.drawPerspectivePopupQuad(integerArgument10, integerArgument12, integerArgument2, integerArgument8, integerArgument4, integerArgument1, integerArgument13, integerArgument5, integerArgument11, integerArgument9, integerLocal7, integerLocal9, integerLocal3, integerArgument3, booleanArgument7, false);
           }
           for (integerLocal11 = this.rgbSpriteState0022.integerState0260 - 1; integerLocal2 <= integerLocal11; integerLocal11--) {
-            this.performAction0746(integerArgument10, integerArgument12, integerArgument2, integerArgument8, integerArgument4, integerArgument1, integerArgument13, integerArgument5, integerArgument11, integerArgument9, integerLocal7, integerLocal11, integerLocal3, integerArgument3, booleanArgument7, false);
+            this.drawPerspectivePopupQuad(integerArgument10, integerArgument12, integerArgument2, integerArgument8, integerArgument4, integerArgument1, integerArgument13, integerArgument5, integerArgument11, integerArgument9, integerLocal7, integerLocal11, integerLocal3, integerArgument3, booleanArgument7, false);
           }
         }
         for (integerLocal8 = this.rgbSpriteState0022.integerState0254 - 1; integerLocal8 >= integerLocal1; integerLocal8--) {
           for (integerLocal10 = 0; integerLocal10 < integerLocal2; integerLocal10++) {
-            this.performAction0746(integerArgument10, integerArgument12, integerArgument2, integerArgument8, integerArgument4, integerArgument1, integerArgument13, integerArgument5, integerArgument11, integerArgument9, integerLocal8, integerLocal10, integerLocal3, integerArgument3, booleanArgument7, false);
+            this.drawPerspectivePopupQuad(integerArgument10, integerArgument12, integerArgument2, integerArgument8, integerArgument4, integerArgument1, integerArgument13, integerArgument5, integerArgument11, integerArgument9, integerLocal8, integerLocal10, integerLocal3, integerArgument3, booleanArgument7, false);
           }
           for (integerLocal12 = this.rgbSpriteState0022.integerState0260 - 1; integerLocal2 <= integerLocal12; integerLocal12--) {
-            this.performAction0746(integerArgument10, integerArgument12, integerArgument2, integerArgument8, integerArgument4, integerArgument1, integerArgument13, integerArgument5, integerArgument11, integerArgument9, integerLocal8, integerLocal12, integerLocal3, integerArgument3, booleanArgument7, false);
+            this.drawPerspectivePopupQuad(integerArgument10, integerArgument12, integerArgument2, integerArgument8, integerArgument4, integerArgument1, integerArgument13, integerArgument5, integerArgument11, integerArgument9, integerLocal8, integerLocal12, integerLocal3, integerArgument3, booleanArgument7, false);
           }
         }
         return;
@@ -500,7 +500,7 @@ final class AnimatedTextPopup extends HashNode {
         }
     }
 
-    final void performAction0747(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7) {
+    final void drawPerspectiveSpritePopup(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4, boolean booleanArgument5, int integerArgument6, int integerArgument7) {
         int integerLocal1 = 2000;
         int integerLocal2 = 1500;
         if (booleanArgument5) {
@@ -515,7 +515,7 @@ final class AnimatedTextPopup extends HashNode {
           integerLocal2 = this.rgbSpriteState0022.integerState0260 * integerLocal1 / this.rgbSpriteState0022.integerState0254;
         }
         int integerLocal3 = !!booleanArgument5 ? 5 * this.integerState0334 : 0;
-        this.performAction0745(-integerLocal2 - integerLocal3, integerArgument3, integerArgument7, -integerLocal1, integerLocal1, (byte) 72, booleanArgument5, integerArgument1, 10000, integerArgument6, -integerLocal3 + integerLocal2, integerArgument4, 10000);
+        this.projectAnimatedPopupSprite(-integerLocal2 - integerLocal3, integerArgument3, integerArgument7, -integerLocal1, integerLocal1, (byte) 72, booleanArgument5, integerArgument1, 10000, integerArgument6, -integerLocal3 + integerLocal2, integerArgument4, 10000);
     }
 
     final static void performAction0748(DisplayNameAndMeshSupport mixedSupport129Argument1, byte byteArgument2, int integerArgument3) {

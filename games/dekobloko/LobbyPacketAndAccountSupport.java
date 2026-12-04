@@ -43,7 +43,7 @@ final class LobbyPacketAndAccountSupport {
           if (integerLocal3 == 0) {
             mixedSupport053Local9 = (LobbyGameContextSupport) (WidgetThemeAndTooltipRenderer.nodeDequeState0002.beginBackward((byte) 80));
             if (mixedSupport053Local9 == null) {
-              NodeHashTable.performAction1498(67);
+              NodeHashTable.closeGameSocket(67);
               return;
             }
             integerLocal5 = cipherPacketBufferLocal10.readUnsignedByte((byte) -90);
@@ -55,7 +55,7 @@ final class LobbyPacketAndAccountSupport {
             }
             cipherPacketBufferLocal10.position = cipherPacketBufferLocal10.position + 4;
             if (!cipherPacketBufferLocal10.checkCrc32(0)) {
-              NodeHashTable.performAction1498(integerArgument1 ^ 14802);
+              NodeHashTable.closeGameSocket(integerArgument1 ^ 14802);
               return;
             }
             mixedSupport053Local9.unlink((byte) 109);
@@ -74,11 +74,11 @@ final class LobbyPacketAndAccountSupport {
                 mixedSupport034Local6.unlink((byte) 119);
                 return;
               }
-              NodeHashTable.performAction1498(60);
+              NodeHashTable.closeGameSocket(60);
               return;
             }
             NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "A1: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 47));
-            NodeHashTable.performAction1498(78);
+            NodeHashTable.closeGameSocket(78);
           }
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal12) {
@@ -118,17 +118,17 @@ final class LobbyPacketAndAccountSupport {
               return true;
             }
             if (integerLocal1 < 0) {
-              NodeHashTable.performAction1498(69);
+              NodeHashTable.closeGameSocket(69);
             } else {
               if (PlayerMenuAndTooltipSupport.computeLong1528(integerArgument1 - 25974) <= 30000L) {
                 return false;
               }
-              NodeHashTable.performAction1498(69);
+              NodeHashTable.closeGameSocket(69);
             }
           } catch (java.io.IOException caughtParameterLocal4) {
             caughtExceptionLocal2 = caughtParameterLocal4;
             iOExceptionLocal3 = (IOException) (Object) caughtExceptionLocal2;
-            NodeHashTable.performAction1498(96);
+            NodeHashTable.closeGameSocket(96);
           }
           return false;
         } catch (RuntimeException | Error uncheckedExceptionLocal5) {

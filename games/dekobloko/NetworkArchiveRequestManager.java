@@ -283,7 +283,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
               if (integerLocal39 == 248) {
                 LoginCredentials.setAppletStartupMarker(DraggableWidgetContainer.getActiveApplet(25144), 0);
                 EditableTextField.stringState0483 = LobbyPlayerRow.stringState0533;
-                NodeHashTable.performAction1498(89);
+                NodeHashTable.closeGameSocket(89);
                 VerticalScrollbar.booleanState0083 = false;
                 stackIntegerLocal9 = integerLocal39;
                 return stackIntegerLocal9;
@@ -309,7 +309,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
                 for (integerLocal1 = 0; integerLocal29 > integerLocal1; integerLocal1++) {
                   StandardContentDialog.stringArrayState0030[integerLocal1] = LabeledWidgetContainer.cipherPacketBufferState0001.readNullCircumfixedString(true);
                 }
-                NodeHashTable.performAction1498(60);
+                NodeHashTable.closeGameSocket(60);
                 VerticalScrollbar.booleanState0083 = false;
                 stackIntegerLocal10 = integerLocal29 + 100;
                 return stackIntegerLocal10;
@@ -326,7 +326,7 @@ final class NetworkArchiveRequestManager extends ArchiveNetworkClient {
             } else {
               EditableTextField.stringState0483 = LabeledWidgetContainer.cipherPacketBufferState0001.readNullTerminatedString((byte) -38);
             }
-            NodeHashTable.performAction1498(105);
+            NodeHashTable.closeGameSocket(105);
             VerticalScrollbar.booleanState0083 = false;
             stackIntegerLocal11 = HashNode.integerState0070;
             return stackIntegerLocal11;

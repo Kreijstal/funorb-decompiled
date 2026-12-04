@@ -12,7 +12,7 @@ final class ProxyAuthenticationRequiredException extends IOException {
     static RgbSprite rgbSpriteState0011;
     static int integerState0125;
 
-    public static void performAction0330(byte byteArgument1) {
+    public static void clearClientLoginAndWidgetReferences(byte byteArgument1) {
         integerArrayState0030 = null;
         sceneWidgetState0017 = null;
         characterArrayState0004 = null;

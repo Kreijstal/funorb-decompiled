@@ -316,7 +316,7 @@ final class GameMenuAndAccountSupport extends HashNode {
     }
 
     final static void drawLobbyPanelsAndChat(int integerArgument1, boolean booleanArgument2) {
-        if (RichTextLayout.computeBoolean0399((byte) 74)) {
+        if (RichTextLayout.hasBlockingInterfaceOverlay((byte) 74)) {
           booleanArgument2 = false;
         }
         LobbyPanelRenderer.drawLobbyPanels(booleanArgument2, 0);

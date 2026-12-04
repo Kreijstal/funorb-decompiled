@@ -153,7 +153,7 @@ final class AccountCreationResultPanel extends ProgressMessageDialog implements 
               } catch (java.io.IOException caughtParameterLocal3) {
                 caughtExceptionLocal2 = caughtParameterLocal3;
                 iOException = (IOException) (Object) caughtExceptionLocal2;
-                NodeHashTable.performAction1498(100);
+                NodeHashTable.closeGameSocket(100);
               }
               SocketFactory.cipherPacketBufferState0002.position = 0;
             }

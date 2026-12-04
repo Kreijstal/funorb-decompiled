@@ -120,7 +120,7 @@ final class LobbyPlayerRow extends SceneWidget {
         ChatFilterAndMembershipState.mixedSupport116State0003.initializeSelection(-1, 0, LobbySocialTabs.hitTestMembershipBenefitsButton(HashNode.integerState0069, PointerAndDialogHitTestState.integerState0590, (byte) 7), booleanArgument1);
     }
 
-    final boolean computeBoolean1611(byte byteArgument1) {
+    final boolean isPlayerRowUnlinked(byte byteArgument1) {
         if (byteArgument1 > 29) {
           return !this.isSecondaryLinked((byte) -68) ? true : false;
         }

@@ -12,7 +12,7 @@ abstract class SocketFactory {
     String stringState0614;
     static String stringState0615;
 
-    final static void performAction1792(byte byteArgument1) {
+    final static void clearStaleLobbyInterfaceState(byte byteArgument1) {
         if (StartupLogoAndNoticeState.booleanState0053) {
           LobbyAssetsAndLogoEffects.clearChatOverlays(true);
           VerticalScrollbar.clearLobbyState(74);
@@ -42,7 +42,7 @@ abstract class SocketFactory {
             return null;
           }
           if (integerArgument2 >= -123) {
-            SocketFactory.performAction1792((byte) 55);
+            SocketFactory.clearStaleLobbyInterfaceState((byte) 55);
           }
           stackRgbSpriteArrayLocal2 = LabeledWidgetContainer.buildDecodedRgbSpriteFrames(false);
           return stackRgbSpriteArrayLocal2;

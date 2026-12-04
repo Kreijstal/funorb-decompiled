@@ -38,7 +38,7 @@ final class KeyboardInputHandler implements java.awt.event.KeyListener, java.awt
         try {
           BucketBoard.configureClientNoticeFonts(bitmapFontArgument8, true, bitmapFontArgument3, integerArgument9);
           integerLocal13 = 80 % ((integerArgument13 + 81) / 39);
-          LobbyListPane.performAction1460(integerArgument7, integerArgument21, (byte) -91, integerArgument1, integerArgument17);
+          LobbyListPane.setDialogFrameInsets(integerArgument7, integerArgument21, (byte) -91, integerArgument1, integerArgument17);
           NetworkArchiveRequest.setNoticePanelCenter(31004, integerArgument16, integerArgument15);
           ChatAndSpriteSupport.configureNoticePanelFramesAndSpacing(mixedSupport015Argument11, integerArgument14, integerArgument5, (byte) -63, integerArgument12, mixedSupport015Argument6);
           ProgressMessageDialog.performAction0590(integerArgument20, integerArgument19, (byte) -75, mixedSupport015Argument2);

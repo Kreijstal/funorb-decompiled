@@ -107,7 +107,7 @@ final class EmailLoginCredentials extends LoginCredentialPayload {
         rawSoundState0015 = null;
     }
 
-    final static void performAction1146(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
+    final static void drawFadedMenuBackdropSprite(int integerArgument1, int integerArgument2, int integerArgument3, int integerArgument4) {
         if (256 == integerArgument3) {
           LoginResponseAndMatchAssets.rgbSpriteState0042.drawAdditive(integerArgument1, integerArgument4, 64);
         } else {

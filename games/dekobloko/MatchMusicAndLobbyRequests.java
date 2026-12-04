@@ -26,7 +26,7 @@ final class MatchMusicAndLobbyRequests {
 
     final static void updateInGameMenuInput(int integerArgument1, int integerArgument2, boolean booleanArgument3, int integerArgument4, boolean booleanArgument5, boolean booleanArgument6, boolean booleanArgument7, int integerArgument8, int integerArgument9, int integerArgument10, int integerArgument11, byte byteArgument12, int integerArgument13, boolean booleanArgument14) {
         PlayerMenuAndTooltipSupport.stringState0515 = null;
-        UiComponent.performAction0227(116);
+        UiComponent.showPendingLobbyMessage(116);
         booleanArgument14 = BucketBoard.handleInGameDialogInput(integerArgument9, -121, integerArgument2, integerArgument11, booleanArgument14, integerArgument10, integerArgument4);
         StandardContentDialog.performAction1240(booleanArgument6, integerArgument13, integerArgument8, booleanArgument7, booleanArgument14, booleanArgument3, booleanArgument5, -1, integerArgument1, integerArgument11);
         DefaultTextWidgetRenderer.performAction0010(integerArgument13, booleanArgument6, true);

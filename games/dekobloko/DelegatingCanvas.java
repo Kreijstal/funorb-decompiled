@@ -62,7 +62,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             }
             mixedSupport033Local15 = (GameMenuAndAccountSupport) (PcmPlayerService.nodeDequeState0028.beginBackward((byte) 92));
             if (mixedSupport033Local15 == null) {
-              NodeHashTable.performAction1498(95);
+              NodeHashTable.closeGameSocket(95);
               return;
             }
             mixedSupport033Local15.booleanState0041 = true;
@@ -72,7 +72,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
             if (integerLocal5 == 1) {
               networkSupport005Local16 = (AchievementSubmission) (TileSpriteRenderer.nodeDequeState0004.beginBackward((byte) -66));
               if (networkSupport005Local16 == null) {
-                NodeHashTable.performAction1498(127);
+                NodeHashTable.closeGameSocket(127);
                 return;
               }
               networkSupport005Local16.unlink((byte) 106);
@@ -82,7 +82,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
                 mixedSupport033Local14 = cachedMixedSupport033Local2;
                 mixedSupport033Local6 = cachedMixedSupport033Local2;
                 if (mixedSupport033Local14 == null) {
-                  NodeHashTable.performAction1498(115);
+                  NodeHashTable.closeGameSocket(115);
                   return;
                 }
                 mixedSupport033Local14.integerArrayState0042 = MarkerSliderWidget.computeIntegerArray0082(109);
@@ -90,7 +90,7 @@ final class DelegatingCanvas extends java.awt.Canvas {
                 mixedSupport033Local14.unlink((byte) 119);
               } else {
                 NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "A1: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 89));
-                NodeHashTable.performAction1498(90);
+                NodeHashTable.closeGameSocket(90);
               }
             }
           }

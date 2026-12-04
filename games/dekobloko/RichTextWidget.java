@@ -165,7 +165,7 @@ class RichTextWidget extends InteractiveComponent {
         }
     }
 
-    final static SceneWidget computeSceneWidget1365(byte byteArgument1) {
+    final static SceneWidget getLobbyGamePlayerListWidget(byte byteArgument1) {
         int integerLocal1 = 48 / ((64 - byteArgument1) / 52);
         return AlternateUsernameLoginCredentials.getCurrentGamePlayerRowsWidget(5);
     }

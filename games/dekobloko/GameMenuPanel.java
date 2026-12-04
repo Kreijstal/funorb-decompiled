@@ -91,7 +91,7 @@ final class GameMenuPanel {
             if (mixedSupport068Local15 == null) {
               stackByteLocal9 = byteArgument1;
               stackIntegerLocal10 = 121;
-              NodeHashTable.performAction1498(stackByteLocal9 ^ stackIntegerLocal10);
+              NodeHashTable.closeGameSocket(stackByteLocal9 ^ stackIntegerLocal10);
               return;
             }
             integerLocal17 = cipherPacketBufferLocal38.readUnsignedByte((byte) -19);
@@ -190,7 +190,7 @@ final class GameMenuPanel {
               break;
             }
             if (mixedSupport072Local19 == null) {
-              NodeHashTable.performAction1498(103);
+              NodeHashTable.closeGameSocket(103);
               return;
             }
             mixedSupport072Local19.longState0024 = longLocal16;
@@ -198,7 +198,7 @@ final class GameMenuPanel {
             return;
           }
           NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "HS1: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 30));
-          NodeHashTable.performAction1498(122);
+          NodeHashTable.closeGameSocket(122);
           return;
         } catch (java.lang.RuntimeException caughtParameterLocal42) {
           caughtExceptionLocal11 = caughtParameterLocal42;
@@ -217,7 +217,7 @@ final class GameMenuPanel {
         while (DualNodeDeque.pollKeyboardEventWithIntegerArgument(-128)) {
           this.mixedSupport116State0002.captureCurrentKey(0);
           if (KeyboardEventState.integerState0931 == 13) {
-            VerticalScrollPane.performAction1129(115);
+            VerticalScrollPane.playMenuMoveSound(115);
             SecondaryNodeHashTable.booleanState0121 = false;
             ComponentContainer.renderingSupport007State0006.resetMenuPointerSelection(integerArgument1 - 2825, false);
             return;
@@ -261,7 +261,7 @@ final class GameMenuPanel {
             return;
           }
           if (KeyboardEventState.integerState0931 == 13) {
-            VerticalScrollPane.performAction1129(-26);
+            VerticalScrollPane.playMenuMoveSound(-26);
             AbuseReportPanel.booleanState0114 = false;
             RichTextWidget.performAction1363(false, (byte) -108);
             return;
@@ -273,13 +273,13 @@ final class GameMenuPanel {
             if (KeyboardEventState.integerState0931 == 96) {
               ClientPlatformUtilities.integerState0222 = (3 + ClientPlatformUtilities.integerState0222 - 1) % 3;
               this.mixedSupport116State0002.selectOption(ClientPlatformUtilities.integerState0222, (byte) -79);
-              VerticalScrollPane.performAction1129(124);
+              VerticalScrollPane.playMenuMoveSound(124);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (KeyboardEventState.integerState0931 == 97) {
               ClientPlatformUtilities.integerState0222 = (1 + ClientPlatformUtilities.integerState0222) % 3;
               this.mixedSupport116State0002.selectOption(ClientPlatformUtilities.integerState0222, (byte) -81);
-              VerticalScrollPane.performAction1129(117);
+              VerticalScrollPane.playMenuMoveSound(117);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (KeyboardEventState.integerState0931 == 98) {
@@ -477,7 +477,7 @@ final class GameMenuPanel {
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SecondaryNodeHashTable.booleanState0121 = false;
           ComponentContainer.renderingSupport007State0006.resetMenuPointerSelection(-1, booleanArgument1);
-          VerticalScrollPane.performAction1129(123);
+          VerticalScrollPane.playMenuMoveSound(123);
           return true;
         }
         if (25 == integerLocal1 &&
@@ -678,14 +678,14 @@ final class GameMenuPanel {
         if (integerLocal2 == 20 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.setPostLoginRoute(false, 6, true);
-          VerticalScrollPane.performAction1129(124);
+          VerticalScrollPane.playMenuMoveSound(124);
           return true;
         }
         if ((integerLocal2 == 13 || !booleanArgument2) &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LobbyRoomRow.booleanState0203 = false;
           RichTextWidget.performAction1363(booleanArgument2, (byte) -111);
-          VerticalScrollPane.performAction1129(integerArgument1 ^ -14836);
+          VerticalScrollPane.playMenuMoveSound(integerArgument1 ^ -14836);
           return true;
         }
         if (booleanArgument2 &&
@@ -693,7 +693,7 @@ final class GameMenuPanel {
           this.mixedSupport116State0002.integerState0754 != -1) {
           LobbyMenuAndAudioState.integerState0114 = this.mixedSupport116State0002.integerState0754;
           this.mixedSupport116State0002.selectOption(LobbyMenuAndAudioState.integerState0114, (byte) -109);
-          VerticalScrollPane.performAction1129(125);
+          VerticalScrollPane.playMenuMoveSound(125);
           return true;
         }
         return false;
@@ -827,7 +827,7 @@ final class GameMenuPanel {
           }
           if (13 == KeyboardEventState.integerState0931 &&
             this.booleanState0093) {
-            VerticalScrollPane.performAction1129(27);
+            VerticalScrollPane.playMenuMoveSound(27);
             AccountValidationResult.clearMainMenuState(true);
             return;
           }
@@ -933,7 +933,7 @@ final class GameMenuPanel {
         }
         if (0 < this.integerState0367) {
           this.integerState0367 = this.integerState0367 - 1;
-          VerticalScrollPane.performAction1129(-65);
+          VerticalScrollPane.playMenuMoveSound(-65);
           QuickChatCategory.performAction0042((byte) -76);
         }
     }
@@ -947,15 +947,15 @@ final class GameMenuPanel {
         if (20 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.setPostLoginRoute(false, 4, true);
-          VerticalScrollPane.performAction1129(integerArgument1 + 37);
+          VerticalScrollPane.playMenuMoveSound(integerArgument1 + 37);
           return true;
         }
         if (integerLocal1 == 21 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          LobbyListPane.performAction1466(true);
+          LobbyListPane.resetLocalUnlockAndAchievementState(true);
           DebouncedFieldValidator.booleanState0006 = false;
           RichTextWidget.performAction1363(booleanArgument2, (byte) -104);
-          VerticalScrollPane.performAction1129(integerArgument1 ^ -126);
+          VerticalScrollPane.playMenuMoveSound(integerArgument1 ^ -126);
           return true;
         }
         return false;
@@ -1023,7 +1023,7 @@ final class GameMenuPanel {
         LocalPlayerAndMenuState.advanceOtherMenuClosingAnimations(this, (byte) 95);
         while (DualNodeDeque.pollKeyboardEventWithIntegerArgument(-18)) {
           if (KeyboardEventState.integerState0931 == 13) {
-            VerticalScrollPane.performAction1129(integerArgument1 + 8749);
+            VerticalScrollPane.playMenuMoveSound(integerArgument1 + 8749);
             LobbyRoomRow.booleanState0203 = false;
             RichTextWidget.performAction1363(false, (byte) -112);
             return;
@@ -1035,13 +1035,13 @@ final class GameMenuPanel {
             if (KeyboardEventState.integerState0931 == 96) {
               LobbyMenuAndAudioState.integerState0114 = (LobbyMenuAndAudioState.integerState0114 + 1) % 2;
               this.mixedSupport116State0002.selectOption(LobbyMenuAndAudioState.integerState0114, (byte) -91);
-              VerticalScrollPane.performAction1129(126);
+              VerticalScrollPane.playMenuMoveSound(126);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (KeyboardEventState.integerState0931 == 97) {
               LobbyMenuAndAudioState.integerState0114 = (LobbyMenuAndAudioState.integerState0114 + 1) % 2;
               this.mixedSupport116State0002.selectOption(LobbyMenuAndAudioState.integerState0114, (byte) -113);
-              VerticalScrollPane.performAction1129(integerArgument1 + 8601);
+              VerticalScrollPane.playMenuMoveSound(integerArgument1 + 8601);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (KeyboardEventState.integerState0931 == 98) {
@@ -1105,7 +1105,7 @@ final class GameMenuPanel {
         if (20 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.setPostLoginRoute(false, 5, true);
-          VerticalScrollPane.performAction1129(-72);
+          VerticalScrollPane.playMenuMoveSound(-72);
           return true;
         }
         if ((integerLocal1 == 19 ||
@@ -1124,7 +1124,7 @@ final class GameMenuPanel {
             AbuseReportPanel.booleanState0114 = false;
           }
           RichTextWidget.performAction1363(booleanArgument1, (byte) -102);
-          VerticalScrollPane.performAction1129(115);
+          VerticalScrollPane.playMenuMoveSound(115);
           return true;
         }
         if (integerArgument2 < 119) {
@@ -1390,7 +1390,7 @@ final class GameMenuPanel {
                     return;
                   }
                   NetworkArchiveRequestManager.reportClientError((Throwable) null, 16408, "L1: " + BufferedSocket.formatInboundPacketDiagnostic((byte) 49));
-                  NodeHashTable.performAction1498(117);
+                  NodeHashTable.closeGameSocket(117);
                   return;
                 }
                 longLocal49 = ((PacketBuffer) ((Object) cipherPacketBufferLocal7)).readLong((byte) -108);
@@ -1792,7 +1792,7 @@ final class GameMenuPanel {
             return;
           }
           if (KeyboardEventState.integerState0931 == 13) {
-            VerticalScrollPane.performAction1129(-77);
+            VerticalScrollPane.playMenuMoveSound(-77);
             LoginCredentialPayload.booleanState0048 = false;
             RichTextWidget.performAction1363(false, (byte) -107);
             return;
@@ -1805,13 +1805,13 @@ final class GameMenuPanel {
             if (KeyboardEventState.integerState0931 == 96) {
               ClientPlatformUtilities.integerState0222 = (-1 + (3 + ClientPlatformUtilities.integerState0222)) % 3;
               this.mixedSupport116State0002.selectOption(ClientPlatformUtilities.integerState0222, (byte) -113);
-              VerticalScrollPane.performAction1129(4);
+              VerticalScrollPane.playMenuMoveSound(4);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (KeyboardEventState.integerState0931 == 97) {
               ClientPlatformUtilities.integerState0222 = (ClientPlatformUtilities.integerState0222 + 1) % 3;
               this.mixedSupport116State0002.selectOption(ClientPlatformUtilities.integerState0222, (byte) -75);
-              VerticalScrollPane.performAction1129(-117);
+              VerticalScrollPane.playMenuMoveSound(-117);
               this.mixedSupport116State0002.booleanState0177 = false;
             }
             if (KeyboardEventState.integerState0931 == 98) {
@@ -1876,7 +1876,7 @@ final class GameMenuPanel {
         if (20 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ValidatedTextField.setPostLoginRoute(false, 8, true);
-          VerticalScrollPane.performAction1129(-11);
+          VerticalScrollPane.playMenuMoveSound(-11);
           return true;
         }
         if ((integerLocal1 == 3 || integerLocal1 == 13 || !booleanArgument1) &&
@@ -1886,7 +1886,7 @@ final class GameMenuPanel {
             LoginPanel.booleanState0066 = false;
           }
           RichTextWidget.performAction1363(booleanArgument1, (byte) -103);
-          VerticalScrollPane.performAction1129(11);
+          VerticalScrollPane.playMenuMoveSound(11);
           return true;
         }
         if (booleanArgument1 &&
@@ -1894,7 +1894,7 @@ final class GameMenuPanel {
           this.mixedSupport116State0002.integerState0754 != -1) {
           ClientPlatformUtilities.integerState0222 = this.mixedSupport116State0002.integerState0754;
           this.mixedSupport116State0002.selectOption(ClientPlatformUtilities.integerState0222, (byte) -103);
-          VerticalScrollPane.performAction1129(119);
+          VerticalScrollPane.playMenuMoveSound(119);
           return true;
         }
         if (byteArgument2 > -41) {
@@ -1969,7 +1969,7 @@ final class GameMenuPanel {
     private final void showNextInstructionPage(int integerArgument1) {
         if (this.integerState0367 < 3) {
           this.integerState0367 = this.integerState0367 + 1;
-          VerticalScrollPane.performAction1129(120);
+          VerticalScrollPane.playMenuMoveSound(120);
           QuickChatCategory.performAction0042((byte) -87);
         }
         int integerLocal1 = 116 % ((integerArgument1 - 18) / 61);
@@ -1984,7 +1984,7 @@ final class GameMenuPanel {
         if (17 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.sendRematchRequest(integerArgument1 ^ -77);
-          VerticalScrollPane.performAction1129(-72);
+          VerticalScrollPane.playMenuMoveSound(-72);
           return true;
         }
         if (integerLocal1 == 18 &&
@@ -1995,7 +1995,7 @@ final class GameMenuPanel {
           if (MultiplayerSessionState.booleanState0042) {
             EmailDomainLabelValidator.performAction0554(false, 0, 11);
           }
-          VerticalScrollPane.performAction1129(127);
+          VerticalScrollPane.playMenuMoveSound(127);
           return true;
         }
         return false;
@@ -2009,7 +2009,7 @@ final class GameMenuPanel {
         LocalPlayerAndMenuState.advanceOtherMenuClosingAnimations(this, (byte) 95);
         while (DualNodeDeque.pollKeyboardEventWithIntegerArgument(10)) {
           if (13 == KeyboardEventState.integerState0931) {
-            VerticalScrollPane.performAction1129(118);
+            VerticalScrollPane.playMenuMoveSound(118);
             BucketBoard.booleanState0109 = false;
             RichTextWidget.performAction1363(false, (byte) -117);
             return;
@@ -2077,19 +2077,19 @@ final class GameMenuPanel {
         }
         if (integerLocal1 == 1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          VerticalScrollPane.performAction1129(120);
-          BirthDateTextFields.performAction1277(false, false, true);
+          VerticalScrollPane.playMenuMoveSound(120);
+          BirthDateTextFields.startSinglePlayerChallengeSession(false, false, true);
           return true;
         }
         if (integerLocal1 == 2 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          VerticalScrollPane.performAction1129(40);
-          GameplayControls.performAction1752(booleanArgument2, (byte) -73);
+          VerticalScrollPane.playMenuMoveSound(40);
+          GameplayControls.startMasterChallengeOrShowUnlockNotice(booleanArgument2, (byte) -73);
           return true;
         }
         if (integerLocal1 == 3 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          VerticalScrollPane.performAction1129(-80);
+          VerticalScrollPane.playMenuMoveSound(-80);
           PlayerNameAvailabilityValidator.performAction0825(0, booleanArgument2);
           return true;
         }
@@ -2097,14 +2097,14 @@ final class GameMenuPanel {
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           SecondaryNodeHashTable.booleanState0121 = true;
           GameMenuAndAccountSupport.renderingSupport007State0004 = InteractiveComponent.createInstructionsMenu(booleanArgument2, this.booleanState0093, 640);
-          VerticalScrollPane.performAction1129(7);
+          VerticalScrollPane.playMenuMoveSound(7);
           return true;
         }
         if (integerLocal1 == 5 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.showTutorialHint((byte) -68);
           AccountValidationResult.clearMainMenuState(true);
-          VerticalScrollPane.performAction1129(116);
+          VerticalScrollPane.playMenuMoveSound(116);
           return true;
         }
         integerLocal2 = -97 / ((integerArgument1 + 46) / 55);
@@ -2219,46 +2219,46 @@ final class GameMenuPanel {
           } else {
             WidgetStateStyle.performAction1548(false);
           }
-          VerticalScrollPane.performAction1129(119);
+          VerticalScrollPane.playMenuMoveSound(119);
           return true;
         }
         if (integerLocal1 == 9 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LobbyRoomRow.booleanState0203 = true;
           ContentTransitionDialog.renderingSupport007State0002 = ArchiveHandshakeAndRasterSupport.createMultiplayerRankingsMenu(booleanArgument2, 415);
-          VerticalScrollPane.performAction1129(-105);
+          VerticalScrollPane.playMenuMoveSound(-105);
           return true;
         }
         if (integerLocal1 == 10 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           AbuseReportPanel.booleanState0114 = true;
           MultiplayerRankingTable.renderingSupport007State0003 = MarkerSliderPainter.createChallengeHighscoresMenu(-108, booleanArgument2);
-          VerticalScrollPane.performAction1129(127);
+          VerticalScrollPane.playMenuMoveSound(127);
           return true;
         }
         if (19 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           LoginCredentialPayload.booleanState0048 = true;
           HighscoreTableRequests.renderingSupport007State0001 = FullscreenStatusDialog.createStaminaHighscoresMenu((byte) -80, booleanArgument2);
-          VerticalScrollPane.performAction1129(-14);
+          VerticalScrollPane.playMenuMoveSound(-14);
           return true;
         }
         if (11 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           BucketBoard.booleanState0109 = true;
           LocalPlayerAndMenuState.renderingSupport007State0005 = IterableNodeCollection.createAchievementsMenu(PopupAndWidgetState.integerArrayState0172, booleanArgument2, 0, -128);
-          VerticalScrollPane.performAction1129(114);
+          VerticalScrollPane.playMenuMoveSound(114);
           return true;
         }
         if (12 == integerLocal1 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          VerticalScrollPane.performAction1129(-38);
+          VerticalScrollPane.playMenuMoveSound(-38);
           WidgetStateStyle.performAction1548(false);
           TextHotspotBounds.openQuitPage((byte) -17, DraggableWidgetContainer.getActiveApplet(25144));
         }
         if (integerLocal1 == 13 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
-          VerticalScrollPane.performAction1129(13);
+          VerticalScrollPane.playMenuMoveSound(13);
           AccountValidationResult.clearMainMenuState(true);
           return true;
         }
@@ -2269,28 +2269,28 @@ final class GameMenuPanel {
           ComponentContainer.renderingSupport007State0006 = GameMenuAndAccountSupport.buildGameMenu(false, false, 0, false, ComponentContainer.gameSessionState0002.booleanState0147, 32357, false, false);
           ModelDecodingAndLobbyLabels.clearActiveGameSessions((byte) -30);
           DisplayMode.performAction0341(booleanArgument2, 95);
-          VerticalScrollPane.performAction1129(126);
+          VerticalScrollPane.playMenuMoveSound(126);
           return true;
         }
         if (integerLocal1 == 15 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.sendDrawRequest(-62);
           AccountValidationResult.clearMainMenuState(true);
-          VerticalScrollPane.performAction1129(124);
+          VerticalScrollPane.playMenuMoveSound(124);
           return true;
         }
         if (integerLocal1 == 16 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.sendResignRequest(-49);
           AccountValidationResult.clearMainMenuState(true);
-          VerticalScrollPane.performAction1129(-19);
+          VerticalScrollPane.playMenuMoveSound(-19);
           return true;
         }
         if (integerLocal1 == 17 &&
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           ComponentContainer.gameSessionState0002.sendRematchRequest(-89);
           AccountValidationResult.clearMainMenuState(true);
-          VerticalScrollPane.performAction1129(122);
+          VerticalScrollPane.playMenuMoveSound(122);
           return true;
         }
         if (integerLocal1 == 18 &&
@@ -2302,7 +2302,7 @@ final class GameMenuPanel {
             EmailDomainLabelValidator.performAction0554(false, 0, 11);
           }
           AccountValidationResult.clearMainMenuState(true);
-          VerticalScrollPane.performAction1129(-42);
+          VerticalScrollPane.playMenuMoveSound(-42);
           return true;
         }
         return false;
@@ -2356,14 +2356,14 @@ final class GameMenuPanel {
           this.mixedSupport116State0002.isActivationRequested((byte) 114)) {
           AbuseReportPanel.booleanState0114 = false;
           RichTextWidget.performAction1363(booleanArgument1, (byte) -103);
-          VerticalScrollPane.performAction1129(122);
+          VerticalScrollPane.playMenuMoveSound(122);
           return true;
         }
         if (booleanArgument1 && QuickChatMenu.integerState0328 != 0 &&
           this.mixedSupport116State0002.integerState0754 != -1) {
           ClientPlatformUtilities.integerState0222 = this.mixedSupport116State0002.integerState0754;
           this.mixedSupport116State0002.selectOption(ClientPlatformUtilities.integerState0222, (byte) -112);
-          VerticalScrollPane.performAction1129(integerArgument2 - 34);
+          VerticalScrollPane.playMenuMoveSound(integerArgument2 - 34);
           return true;
         }
         if (integerArgument2 != 1) {

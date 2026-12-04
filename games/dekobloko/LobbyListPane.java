@@ -43,7 +43,7 @@ final class LobbyListPane extends SceneWidget {
             integerLocal9 = 0;
             integerLocal10 = 0;
             if (integerArgument2 != 4) {
-              LobbyListPane.performAction1466(true);
+              LobbyListPane.resetLocalUnlockAndAchievementState(true);
             }
             integerLocal11 = charSequenceArgument4.length();
             for (integerLocal1 = 0; integerLocal11 > integerLocal1; integerLocal1++) {
@@ -103,7 +103,7 @@ final class LobbyListPane extends SceneWidget {
         }
     }
 
-    final static void performAction1460(int integerArgument1, int integerArgument2, byte byteArgument3, int integerArgument4, int integerArgument5) {
+    final static void setDialogFrameInsets(int integerArgument1, int integerArgument2, byte byteArgument3, int integerArgument4, int integerArgument5) {
         DefaultTextWidgetRenderer.integerState0013 = integerArgument4;
         ClientNoticeLayout.integerState0531 = integerArgument1;
         if (byteArgument3 != -91) {
@@ -113,7 +113,7 @@ final class LobbyListPane extends SceneWidget {
         NineSliceSprite.integerState0100 = integerArgument2;
     }
 
-    final static void performAction1468(byte byteArgument1) {
+    final static void shutdownClientInputAndConnection(byte byteArgument1) {
         WidgetStateStyle.performAction1548(false);
         if (null != AchievementsAndQuickChatState.canvasState0001) {
           LobbyPlayerRow.detachCanvasKeyboardMouseAndWheelInput(false, AchievementsAndQuickChatState.canvasState0001);
@@ -125,7 +125,7 @@ final class LobbyListPane extends SceneWidget {
           SocketFactory.cipherPacketBufferState0002.writeCipheredByte(1, -4);
           AccountCreationResultPanel.flushOutgoingClientPackets(4792, 0);
         }
-        NodeHashTable.performAction1498(80);
+        NodeHashTable.closeGameSocket(80);
         if (byteArgument1 <= 69) {
           ResourceArchive resourceArchiveLocal1 = (ResourceArchive) null;
           LobbyListPane.initializeSharedLobbyInterface(-57, -79, (RgbSprite[][]) null, (byte[]) null, (RgbSprite[][]) null, -19, false, (String[][]) null, (int[]) null, (byte[]) null, (ResourceArchive) null, (int[]) null, (ResourceArchive) null, (IndexedSprite[]) null, (String[]) null, (String[][]) null, (ResourceArchive) null);
@@ -171,7 +171,7 @@ final class LobbyListPane extends SceneWidget {
         this.sceneWidgetState0107.integerState0915 = integerArgument2;
     }
 
-    final static void performAction1467(byte byteArgument1) {
+    final static void settleAccountAndProgressDialogs(byte byteArgument1) {
         if (RootInterfaceState.uiComponentPart016State0001 != null) {
           RootInterfaceState.uiComponentPart016State0001.snapAndPruneDialogs((byte) -66);
         }
@@ -213,7 +213,7 @@ final class LobbyListPane extends SceneWidget {
         this(longArgument1, sceneWidgetPart010Argument2, sceneWidgetPart010Argument2.sceneWidgetPart008State0005.sceneWidgetState0089, sceneWidgetPart010Argument2.sceneWidgetPart008State0005.sceneWidgetPart006State0001, sceneWidgetPart010Argument2.sceneWidgetState0106, stringArgument3, stringArgument4);
     }
 
-    final static void performAction1466(boolean booleanArgument1) {
+    final static void resetLocalUnlockAndAchievementState(boolean booleanArgument1) {
         int[] integerArrayLocal1 = null;
         int[] integerArrayLocal2 = null;
         int[] integerArrayLocal3 = null;
